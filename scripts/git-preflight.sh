@@ -30,7 +30,8 @@ for arg in "$@"; do
   esac
 done
 
-cd "${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null || echo .)}" || {
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$ROOT" && git rev-parse --is-inside-work-tree >/dev/null 2>&1 || {
   say "not a git repository; nothing to do"
   exit 1
 }

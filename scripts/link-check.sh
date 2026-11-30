@@ -40,84 +40,98 @@ if [[ ! -d "$DIR" ]]; then
   exit 1
 fi
 
-status=0
+exec python3 - "$DIR" "$SHOW_BASELINE" <<'PY'
+import os
+import re
+import sys
 
-# --- Check 1: wrapped links -------------------------------------------------------------------
+dir_arg = sys.argv[1].rstrip("/") or "."
+show_baseline = sys.argv[2] == "1"
 
-wrapped="$(find "$DIR" -name '*.md' -print0 | xargs -0 -r awk '
-  FNR==1 { fence=0 }
-  /^[[:space:]]*```/ { fence=!fence; next }
-  !fence { l=$0; gsub(/`[^`]*`/,"",l);
-           if (gsub(/\[\[/,"",l) != gsub(/\]\]/,"",l)) print FILENAME":"FNR }')"
+md_files = []
+for root, dirs, files in os.walk(dir_arg):
+    dirs.sort()
+    for name in sorted(files):
+        if name.endswith(".md"):
+            full = os.path.join(root, name)
+            rel_from_dir = os.path.relpath(full, dir_arg).replace(os.sep, "/")
+            display_path = (dir_arg + "/" + rel_from_dir) if dir_arg != "." else rel_from_dir
+            md_files.append((full, rel_from_dir, display_path))
 
-if [[ -n "$wrapped" ]]; then
-  echo "WRAPPED LINKS — a [[ and its ]] on different lines, so Obsidian sees no link at all:"
-  # Page filenames contain spaces, so read line by line rather than word-splitting.
-  while IFS= read -r hit; do printf '  %s\n' "$hit"; done <<<"$wrapped"
-  echo
-  status=1
-fi
+by_path = set()
+by_name = set()
+for _, rel, _ in md_files:
+    no_ext = rel[:-3]
+    by_path.add(no_ext)
+    by_name.add(no_ext.rsplit("/", 1)[-1])
 
-# --- Check 2: dangling targets ----------------------------------------------------------------
+fence_re = re.compile(r"^[ \t]*```")
+inline_code_re = re.compile(r"`[^`]*`")
+wikilink_re = re.compile(r"\[\[[^]]*\]\]")
 
-# Every page that exists, indexed under both link forms.
-declare -A by_path by_name
-while IFS= read -r p; do
-  by_path["${p%.md}"]=1
-  b="${p##*/}"
-  by_name["${b%.md}"]=1
-done < <(find "$DIR" -name '*.md' -printf '%P\n')
+wrapped = []
+sources = {}
 
-# Every link target, with the pages that link to it.
-declare -A sources
-while IFS=$'\t' read -r src tgt; do
-  [[ -n "$tgt" ]] || continue
-  [[ -n "${by_path[$tgt]:-}" || -n "${by_name[$tgt]:-}" ]] && continue
-  sources["$tgt"]+="${sources[$tgt]:+, }$src"
-done < <(find "$DIR" -name '*.md' -print0 | xargs -0 -r awk '
-  FNR==1 { fence=0 }
-  /^[[:space:]]*```/ { fence=!fence; next }
-  !fence { l=$0; gsub(/`[^`]*`/,"",l)
-           while (match(l, /\[\[[^]]*\]\]/)) {
-             t=substr(l,RSTART+2,RLENGTH-4); sub(/\|.*/,"",t); sub(/#.*/,"",t)
-             gsub(/^[ \t]+|[ \t]+$/,"",t)
-             if (t != "") print FILENAME"\t"t
-             l=substr(l,RSTART+RLENGTH) } }' | sort -u)
+for full, _, display_path in md_files:
+    fence = False
+    with open(full, "r", encoding="utf-8", errors="replace") as fh:
+        for lineno, raw_line in enumerate(fh, 1):
+            line = raw_line.rstrip("\r\n")
+            if fence_re.match(line):
+                fence = not fence
+                continue
+            if fence:
+                continue
+            cleaned = inline_code_re.sub("", line)
+            if cleaned.count("[[") != cleaned.count("]]"):
+                wrapped.append(f"{display_path}:{lineno}")
+            for match in wikilink_re.finditer(cleaned):
+                target = match.group(0)[2:-2]
+                target = target.split("|", 1)[0]
+                target = target.split("#", 1)[0]
+                target = target.strip(" \t")
+                if not target or target in by_path or target in by_name:
+                    continue
+                sources.setdefault(target, set()).add(display_path)
 
-# A dangling target that books/index.md links to is a book not yet ingested — the known baseline.
-BOOKS_INDEX="$DIR/books/index.md"
-baseline=()
-unexpected=()
-for tgt in "${!sources[@]}"; do
-  if [[ "${sources[$tgt]}" == *"$BOOKS_INDEX"* ]]; then
-    baseline+=("$tgt")
-  else
-    unexpected+=("$tgt")
-  fi
-done
+status = 0
 
-if ((${#unexpected[@]})); then
-  echo "DANGLING LINKS — target page does not exist:"
-  while IFS= read -r tgt; do
-    printf '  %s\n      linked from: %s\n' "$tgt" "${sources[$tgt]}"
-  done < <(printf '%s\n' "${unexpected[@]}" | sort)
-  echo
-  status=1
-fi
+if wrapped:
+    print("WRAPPED LINKS — a [[ and its ]] on different lines, so Obsidian sees no link at all:")
+    for hit in wrapped:
+        print(f"  {hit}")
+    print()
+    status = 1
 
-if ((${#baseline[@]})); then
-  if ((SHOW_BASELINE)); then
-    echo "Not-yet-started book pages (expected baseline, ${#baseline[@]}):"
-    printf '%s\n' "${baseline[@]}" | sort | sed 's/^/  /'
-    echo
-  else
-    echo "Not-yet-started book pages (expected baseline): ${#baseline[@]}  — pass -a to list them"
-    echo
-  fi
-fi
+books_index = f"{dir_arg}/books/index.md" if dir_arg != "." else "books/index.md"
+baseline = []
+unexpected = []
+for tgt, srcs in sources.items():
+    if books_index in srcs:
+        baseline.append(tgt)
+    else:
+        unexpected.append(tgt)
 
-if ((status == 0)); then
-  echo "link checks clean"
-fi
+if unexpected:
+    print("DANGLING LINKS — target page does not exist:")
+    for tgt in sorted(unexpected):
+        linked_from = ", ".join(sorted(sources[tgt]))
+        print(f"  {tgt}\n      linked from: {linked_from}")
+    print()
+    status = 1
 
-exit "$status"
+if baseline:
+    if show_baseline:
+        print(f"Not-yet-started book pages (expected baseline, {len(baseline)}):")
+        for tgt in sorted(baseline):
+            print(f"  {tgt}")
+        print()
+    else:
+        print(f"Not-yet-started book pages (expected baseline): {len(baseline)}  — pass -a to list them")
+        print()
+
+if status == 0:
+    print("link checks clean")
+
+sys.exit(status)
+PY
