@@ -222,7 +222,7 @@ would-be second, dies (31:2).
 - 1 Samuel 24:19–20 — Saul at En Gedi: *I know that you will surely be king* — [[David Spares Saul at En Gedi]]
 - 1 Samuel 26:1–3 — the Ziphites' second report; the hill of Hachilah — [[David Spares Saul at the Hill of Hachilah]],
   [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]]
-- 1 Samuel 30:6 — *David strengthened himself in Yahweh his God* (stored WEB; not yet ingested) —
+- [[David Recovers the Captives of Ziklag]] (1 Samuel 30:6) — *David strengthened himself in Yahweh his God* —
   [[Strengthened in God - Jonathan at Horesh and David at Ziklag]]
 - Judges 7:11; 9:24 — *your hands will be strengthened*; *strengthened his hands to kill* — [[The Dream of the Barley Loaf]],
   [[The Fall of Abimelech]]

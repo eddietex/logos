@@ -7,6 +7,15 @@ tags: [person]
 
 ## Overview
 
+### *The South of Caleb* — 1 Samuel 30:14
+
+The Egyptian slave lists the Amalekite raid's targets: *the South of the Cherethites*, *that which belongs to Judah*,
+and *the South of Caleb* (*neḡeḇ kālēḇ*, 30:14, WLC). Caleb's name has become a district of [[The Negev]], where
+Achsah had asked him for springs because *you have set me in the land of the South* (Joshua 15:19). [[Hebron]], the
+city he took (Joshua 14:13–15), is the last named in the list of David's gifts (30:31). See
+[[David Recovers the Captives of Ziklag]] and [[A Blessing for You - The Gift Called Berakah]]. Source: stored WEB Joshua 14:13–15;
+15:19; 1 Samuel 30:14, 31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Nabal, of the house of Caleb — 1 Samuel 25:3
 
 [[Nabal]] of Maon and Carmel is introduced as *of the house of Caleb* (25:3), following the Qere *kālibbî*, *Calebite*
@@ -135,6 +144,7 @@ the tags (1 Chronicles 7:38). The father has no page of his own, since he is onl
 
 ## Appears in
 
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:14; *the South of Caleb*, raided by Amalek.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3; Nabal is *of the house of Caleb* (Qere *Calebite*).
 - [[Othniel the First Judge]] — Judges 3:9; *Caleb's younger brother* identifies the first judge.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:12–15, 20; Achsah's springs, and Hebron received.

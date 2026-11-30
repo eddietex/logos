@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### The ephod at Ziklag — 1 Samuel 30:7–8
+
+*David said to Abiathar the priest, the son of Ahimelech, "Please bring the ephod here to me." Abiathar brought the
+ephod to David* (30:7). It is the last inquiry by ephod in 1 Samuel, and the answer is fuller than a yes: *Pursue; for
+you will surely overtake them, and will without fail recover all* (30:8). Two chapters earlier Yahweh had not answered
+Saul *by dreams, by Urim, or by prophets* (28:6). See [[Abiathar]] and
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The ephod comes to David — 1 Samuel 23:6, 9
 
 *When Abiathar the son of Ahimelech fled to David to Keilah, he came down with an ephod in his hand* (23:6). The one
@@ -953,6 +961,7 @@ when Saul inquires of Yahweh (28:6). When Saul recounts the silence to Samuel ni
 
 ## Key passages
 
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7–8; Abiathar brings the ephod; *Pursue … recover all*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15; *Urim* named among Yahweh's silent channels and omitted by Saul
   when speaking to Samuel after Nob.
 - [[David Saves Keilah]] — 1 Samuel 23:6, 9; Abiathar comes to David *with an ephod in his hand*; *Bring the ephod here*.

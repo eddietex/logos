@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### Bread for an abandoned slave — 1 Samuel 30:11–12
+
+David's men find *an Egyptian in the field*, three days and three nights without food or water, and *gave him bread,
+and he ate; and they gave him water to drink … a piece of a cake of figs, and two clusters of raisins* (30:11–12). His
+Amalekite master had *left* him because he fell sick (30:13). The feeding comes before any question about who he is.
+It turns out to help the pursuit, but the text does not give that as the reason. See
+[[Egyptian Servant (of the Amalekite raid)]]. See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *But I spared you* — 1 Samuel 24:10
 
 *Wattāḥos ʿāleyḵā* (WLC 24:11), literally *and it pitied you*, with *eye* understood. *Ḥûs* with *eye* is Deuteronomy's
@@ -485,6 +493,7 @@ sacrifice*. The text does not present it as mercy, and the wiki does not read it
 [[Saul Rejected over Amalek]]. Source: stored WEB Exodus 2:6; 1 Samuel 15:3, 8–9, 15. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:11–12; the abandoned Egyptian fed before he is questioned.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:10, 19; *but I spared you*, the one unnegated *ḥûs* in the files checked.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:3, 9, 15; *ḥāmal*, commanded not to spare, and sparing the king and the best.
 

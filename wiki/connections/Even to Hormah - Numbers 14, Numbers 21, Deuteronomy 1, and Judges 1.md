@@ -13,7 +13,9 @@ tags: [connection]
 - [[The Sentence and the Presumptuous Ascent]] — Deuteronomy 1:34–46.
 - Joshua 15:30; 19:4 *(WEB checked, not yet ingested)*
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:17; Zephath *(stored WEB, now ingested)*
-- 1 Samuel 30:30; 1 Chronicles 4:30 *(WEB checked, not yet ingested)*
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:30; Hormah sent a share of the plunder of Amalek, the people who beat
+  Israel to Hormah in Numbers 14:45
+- 1 Chronicles 4:30 *(WEB checked, not yet ingested)*
 
 ## Analysis
 

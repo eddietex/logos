@@ -14,7 +14,8 @@ tags: [connection]
 - [[The Fall of Jericho]] — Joshua 6:18–19; the warning (now ingested)
 - [[The Sin of Achan]] — Joshua 7:1, 20–26; Achan and the devoted spoil (now ingested)
 - [[Samuel's Farewell Address]] — 1 Samuel 12:3–5; Samuel's audit of his own tenure
-- 1 Samuel 30:21–25 — David's rule about the plunder
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:21–25; David's rule about the plunder, and his gifts from it to Judah
+  (30:26–31). See also [[Brought Back All - Abram's Pursuit and David's at Ziklag]].
 - 2 Kings 5:15–27 — Naaman's gift refused by Elisha and taken by Gehazi
 - Daniel 5:17 — *"Let your gifts be to yourself"*
 - Acts 8:18–24; 20:33–35; 1 Corinthians 9:12–18; 2 Corinthians 11:7–12 — refusing payment in the

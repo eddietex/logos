@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Last of the gift towns — 1 Samuel 30:31
+
+The list of places to which David sends Amalekite plunder ends *to those who were in Hebron, and to all the places where
+David himself and his men used to stay* (30:31). The next time David moves, Yahweh sends him to Hebron, and *the men of
+Judah came, and there they anointed David king over the house of Judah* (2 Samuel 2:1–4, WEB checked; not yet
+ingested). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:26–31. 2 Samuel 2:1–4 checked at
+bible-api.com (`translation=web`), 2026-11-30.
+
 ### The mountain before Hebron — Judges 16:3
 
 Samson carries the doors, posts, and bar of Gaza's gate *up to the top of the mountain that is before
@@ -130,6 +138,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:31; the last of the towns sent a share of the Amalekite plunder.
 - [[Samson at Gaza]] — Judges 16:3; the gate of Gaza carried to *the mountain that is before Hebron*.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:10, 20; Judah strikes the three, and the city is given to Caleb.
 - [[The Cities of the Levites]] — Joshua 21:1–42.

@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### Gifts to the elders of Judah — 1 Samuel 30:26–31
+
+From Ziklag David sends plunder *to the elders of Judah, even to his friends*, with the words *a present for you from
+the plunder of Yahweh's enemies* (30:26), to thirteen named places, the Jerahmeelite and Kenite cities, and *all the
+places where David himself and his men used to stay* (30:27–31). The list ends at [[Hebron]], where the men of Judah
+will anoint him king (2 Samuel 2:1–4, WEB checked; not yet ingested). The narrator states no motive. The gifts go to
+the very peoples David had claimed to raid (27:10). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *The enemies of my lord the king* — 1 Samuel 29:3, 8, 10
 
 [[Achish (son of Maoch)]] introduces David as *the servant of Saul the king of Israel* (29:3) and sends him off with
@@ -904,6 +912,7 @@ successor named aloud: *Yahweh has torn the kingdom out of your hand, and given 
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:26–31; gifts of plunder to the elders of Judah, ending at Hebron.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–10; *the servant of Saul the king of Israel*; *the enemies of
   my lord the king*, with two kings to choose from.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 14, 17–20; Saul disguised in *other clothing*, prostrate before dead

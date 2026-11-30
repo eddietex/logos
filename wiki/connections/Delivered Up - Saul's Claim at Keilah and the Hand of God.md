@@ -21,7 +21,8 @@ tags: [connection]
   me*.
 - [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:8, 23** — [[Abishai]]: *God has delivered up your enemy
   into your hand today*; David: *Yahweh delivered you into my hand today* *(stored WEB)*.
-- **1 Samuel 30:15** — the Egyptian: *not deliver me up into the hands of my master* *(stored WEB; not yet ingested)*.
+- **1 Samuel 30:15** — the Egyptian: *not deliver me up into the hands of my master* — [[David Recovers the Captives of Ziklag]]. The same
+  verb forbids handing an escaped slave back to his master (Deuteronomy 23:15; 23:16 WLC).
 
 ## Analysis
 

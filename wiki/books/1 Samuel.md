@@ -592,6 +592,24 @@ in Achish's oath. See [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles
 [[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]], and
 [[What Have I Done - David's Four Protests in 1 Samuel]].
 
+[[David Recovers the Captives of Ziklag]] (30:1–31) brings David home *on the third day* to find [[Ziklag]] burned by
+[[Amalek]] and every family carried off, his two wives among them, though the raiders *didn't kill any* (30:1–5). The
+men weep *until they had no more power to weep* and speak of stoning him, *but David strengthened himself in Yahweh his
+God* (30:6). For the first time since Keilah he calls for the ephod, and [[Abiathar]] brings it: *Pursue; for you will
+surely overtake them, and will without fail recover all* (30:7–8). Two hundred stop, too faint, at
+[[The Brook Besor]]; four hundred go on, guided by an Egyptian slave abandoned by his Amalekite master, whom they feed
+and who makes them swear not to hand him back (30:9–16). David strikes the feasting raiders from twilight to the next
+evening, only four hundred escaping on camels, and *brought back all* (30:17–20). When *the wicked men and worthless
+fellows* would exclude the two hundred, David answers *my brothers* and rules that *they shall share alike*, *a statute
+and an ordinance for Israel to this day* (30:21–25). Then he sends *a present … from the plunder of Yahweh's enemies* to
+the elders of Judah, town by town, ending at [[Hebron]] (30:26–31). The chapter reverses David's months at Ziklag: he
+had raided Amalek and left no one alive (27:8–11), had lied about raiding the Jerahmeelites and Kenites whom he now
+enriches (27:10; 30:29), and had not inquired of Yahweh. See
+[[Strengthened in God - Jonathan at Horesh and David at Ziklag]],
+[[Brought Back All - Abram's Pursuit and David's at Ziklag]],
+[[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]], and
+[[A Blessing for You - The Gift Called Berakah]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -659,7 +677,7 @@ merge, or reorder them freely.
 - [x] [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2
 - [x] [[Saul and the Medium at Endor]] — 1 Samuel 28:3–25
 - [x] [[The Philistines Send David Away]] — 1 Samuel 29:1–11
-- [ ] David Recovers the Captives of Ziklag — 1 Samuel 30:1–31
+- [x] [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–31
 - [ ] The Death of Saul and His Sons — 1 Samuel 31:1–13
 
 ## Key themes
@@ -885,7 +903,9 @@ merge, or reorder them freely.
 - [[Providence]] and [[Deception]] — David's dilemma lifted by Philistine suspicion; Achish swears to the uprightness of the man who has deceived him (29:3–9)
 - [[The Nations]] and [[Oaths and Vows]] — a Philistine king swears *As Yahweh lives* and calls David *as an angel of God* (29:6, 9)
 - [[Integrity]] and [[Kingship and Empire]] — *What have I done?*; *the enemies of my lord the king*, with two kings to choose from (29:8)
-
+- [[Mourning and Lament]] and [[Faith]] — weeping *until they had no more power to weep*; *David strengthened himself in Yahweh his God* (30:4–6)
+- [[Wealth and Possessions]], [[Brotherhood]], and [[Law and Obedience]] — *my brothers*; *they shall share alike*; *a statute and an ordinance for Israel* (30:22–25)
+- [[Compassion and Mercy]] and [[Slavery and Servitude]] — the abandoned Egyptian slave fed, revived, and sworn safe from his master (30:11–15)
 
 ## Key people
 - [[Samuel]]
@@ -951,7 +971,8 @@ merge, or reorder them freely.
 - [[The Geshurites]] and [[The Girzites]] — southern peoples toward Shur and Egypt raided by David from Ziklag alongside [[Amalek]] (27:8)
 - [[The Jerahmeelites]] — Judahite Negev clan named alongside Judah and the [[Kenites]] in David's cover story to Achish (27:10)
 - [[The Medium of Endor]] — unnamed *woman who has a familiar spirit* at Endor; unmasks the disguised Saul when Samuel appears, then slaughters a fattened calf and bakes unleavened bread for the collapsed king (28:7–25)
-
+- [[Egyptian Servant (of the Amalekite raid)]] — Amalekite's slave abandoned sick in the field; fed and revived, he guides David to the raiders on an oath not to be handed back (30:11–16)
+- [[The Cherethites]] — southern people whose part of the Negev Amalek raided (30:14); later David's guard
 
 ## Key places
 - [[Shiloh]]
@@ -1020,4 +1041,5 @@ merge, or reorder them freely.
 - [[Shunem]] and [[Gilboa]] — the Philistine and Israelite encampments on the eve of Saul's final battle (28:4)
 - [[Endor]] — town of the medium visited by Saul at night (28:7)
 - [[Aphek]] and [[Jezreel]] — the Philistine muster where David is sent away, and Israel's camp *by the spring which is in Jezreel* (29:1, 11)
-
+- [[The Brook Besor]] — where two hundred stay behind and the statute of shared plunder is made (30:9–10, 21–25)
+- [[Ziklag]] and [[The Negev]] — burned by Amalek; *the South of the Cherethites … of Judah … of Caleb* (30:1, 14)

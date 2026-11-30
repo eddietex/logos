@@ -76,6 +76,7 @@ Source: stored WEB Numbers 32.
 ## Related places
 - [[The Arnon]] — the valley by which Deuteronomy 3:12 and Joshua 13:16 place one Aroer.
 - [[Dibon]] and [[Ataroth]] — built by Gad with it (32:34).
+- [[Aroer (Negev)]] — the southern Aroer of David's gift list (1 Samuel 30:28); not these.
 
 ## Events here
 - Built by Gad (34). See [[Reuben, Gad, and the Land Beyond the Jordan]].

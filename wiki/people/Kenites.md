@@ -13,7 +13,7 @@ When [[Achish (son of Maoch)]] asks [[David]] where he has raided from [[Ziklag]
 Judah, against the South of the Jerahmeelites, and against the South of the Kenites* (27:10; WLC *neḡeḇ haqqênî*). The
 report is a cover story — David actually raided [[The Geshurites]], [[The Girzites]], and [[Amalek]] (27:8) — and it
 works because Achish recognizes the Kenites as part of Judah's southern sphere, so attacking them would make David
-*utterly abhorred* by Israel (27:12). At 30:29 (stored WEB; not yet ingested) David sends part of the Amalekite plunder
+*utterly abhorred* by Israel (27:12). At 30:29 ([[David Recovers the Captives of Ziklag]]) David sends part of the Amalekite plunder
 to *the cities of the Kenites*, confirming the alliance his lie protected. See
 [[David Among the Philistines at Ziklag]] and [[Hobab and the Kenites - Numbers 10, Judges 1 and 4, and 1 Samuel 15]].
 
@@ -83,8 +83,10 @@ Source: stored WEB Numbers 23:27–24:25.
 - 1 Samuel 15:6 — Warned by Saul to leave the Amalekites, for their kindness to Israel — [[Saul Rejected over Amalek]]
 - 1 Samuel 27:10 — *The South of the Kenites*, falsely named by David to Achish as a raid target —
   [[David Among the Philistines at Ziklag]]
+- Their cities sent a share of the Amalekite plunder by David — 1 Samuel 30:29, [[David Recovers the Captives of Ziklag]]
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:29; *the cities of the Kenites*, sent a share of the Amalekite plunder.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:10; *the South of the Kenites*, named in David's cover story
   to Achish.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:6; warned away from Amalek for their *kindness* to Israel.

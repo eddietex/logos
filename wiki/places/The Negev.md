@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Raided by Amalek, and the towns of the gifts — 1 Samuel 30:1, 14, 27–31
+
+*The Amalekites had made a raid on the South* (*neḡeḇ*, 30:1, WLC). The Egyptian slave divides it as the raiders
+did: *the South of the Cherethites*, *that which belongs to Judah*, and *the South of Caleb* (30:14). It is the second
+such division in four chapters; David's false report to Achish named *the South of Judah*, *of the Jerahmeelites*, and
+*of the Kenites* (27:10). [[The Cherethites]] appear here for the first time. David's gifts go to towns of the South and
+the southern hill country, among them [[Ramoth of the South]] (*rāmôṯ-neḡeḇ*, 30:27), [[Bethel (Negev)]],
+[[Aroer (Negev)]], and [[Hormah]] (30:27–31). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 27:10;
+30:1, 14, 27–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### David's cover story — 1 Samuel 27:10
 
 When [[Achish (son of Maoch)]] asks [[David]] where he has raided from [[Ziklag]], David names three Negev districts
@@ -99,6 +109,8 @@ water is promised to: *"Turn again our captivity, Yahweh, like the streams in th
 
 ## Appears in
 
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1, 14, 27; *the South*, raided by Amalek; *the South of the Cherethites … of
+  Caleb*; Ramoth of the South.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:10; *the South of Judah, against the South of the
   Jerahmeelites, and against the South of the Kenites*, David's cover story to Achish.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:9, 15–16; Judah's campaign, Achsah's dry land, and the Kenites south of Arad.

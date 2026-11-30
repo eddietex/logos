@@ -26,7 +26,7 @@ David becomes *captain over them*, *ləśār* (WLC), the title of his old post u
 Against Nabal, *about four hundred men followed David, and two hundred stayed by the baggage* (25:13). The six hundred
 cross with him to Achish, *every man with his household* (27:2–3, [[David Among the Philistines at Ziklag]]). After
 Ziklag, *all the wicked men and worthless fellows* among them refuse to share the plunder with the men left at the brook
-Besor (30:21–22, stored WEB; not yet ingested).
+Besor (30:21–22; see [[David Recovers the Captives of Ziklag]]).
 
 See [[The Cave of Adullam]] and [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]. Source: stored WEB
 1 Samuel 22:1–6; 23:13; 24:3; 25:13; 27:2–3; 30:22; Judges 11:3; 18:25. Hebrew WLC (OpenScriptures morphhb),
@@ -104,6 +104,19 @@ in his eyes. They rise early with David and leave at first light for the land of
 [[The Philistines Send David Away]] and [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
 Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Weeping, pursuit, and the share at the Besor — 1 Samuel 30:1–31
+
+The men come home from Aphek to find Ziklag burned and *their wives, their sons, and their daughters* taken (30:3). They
+weep *until they had no more power to weep*, and *the people spoke of stoning* David, *because the souls of all the
+people were grieved* (30:4–6). Six hundred set out; two hundred are *so faint* (*piggərû*) that they stop at
+[[The Brook Besor]], and four hundred pursue (30:9–10), the same split as at Carmel (25:13). They find and feed the
+Egyptian slave who leads them to the raiders (30:11–16). On the way back, *all the wicked men and worthless fellows*
+(*kol-ʾîš-rāʿ ûḇəliyyaʿal*, WLC) among the four hundred would give the two hundred only their wives and children (30:22).
+David calls them *my brothers* and rules that *as his share is who goes down to the battle, so shall his share be who
+stays with the baggage* (30:23–24). See [[David Recovers the Captives of Ziklag]] and
+[[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]]. Source: stored WEB 1 Samuel 25:13; 30:1–31.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -122,9 +135,13 @@ Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026
   Philistines against Israel — 1 Samuel 27:2–3, 8; 28:1, [[David Among the Philistines at Ziklag]]
 - March at the rear of the Philistine army with David and Achish; called *these Hebrews* and *the servants of your
   lord*; sent home at dawn — 1 Samuel 29:2–11, [[The Philistines Send David Away]]
-- Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
+- Weep at burned Ziklag and speak of stoning David; two hundred stay faint at the Besor; four hundred recover all;
+  some refuse to share the plunder, and David makes the share equal — 1 Samuel 30:1–25,
+  [[David Recovers the Captives of Ziklag]]
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–25; weeping at Ziklag; four hundred pursue and two hundred stay at
+  the Besor; *wicked men and worthless fellows* among them; *They shall share alike*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:2, 3, 10–11; at the rear with Achish; *these Hebrews*; *the
   servants of your lord*; sent home at dawn.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–3, 8; 28:1; six hundred men, *every man with his household*,

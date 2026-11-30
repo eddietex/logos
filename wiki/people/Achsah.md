@@ -32,6 +32,8 @@ Source: stored WEB Joshua 15:13–19.
 - [[Achsah Asks for Springs]] — Joshua 15:13–19.
 
 ## Related people
+- [[David]] — whose *present* (*bərāḵâ*) to the towns of the South uses the word of her request (1 Samuel 30:26); see
+  [[A Blessing for You - The Gift Called Berakah]]
 - [[Caleb (son of Jephunneh)]]
 - [[Othniel]]
 

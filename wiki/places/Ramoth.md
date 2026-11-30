@@ -33,6 +33,7 @@ Source: stored WEB Deuteronomy 4:41–43.
 
 ## Related places
 - [[Gilead]] · [[The Jordan]]
+- [[Ramoth of the South]] — David's gift town in the Negev (1 Samuel 30:27); not this city.
 
 ## Events here
 - [[Moses]] designates this city for the descendants of [[Gad (son of Jacob)]]. No individual

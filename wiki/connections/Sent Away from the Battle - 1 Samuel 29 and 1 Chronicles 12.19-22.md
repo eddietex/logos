@@ -31,7 +31,7 @@ of our heads* (12:19).
 **What Chronicles adds.** Men of Manasseh came over to David *as he went to Ziklag*. 1 Samuel 29:11 has David and *his
 men* leaving at dawn and says nothing of new arrivals. The Chronicler names seven Manassite *captains of thousands*
 (12:20) and ties them to the fight *against the band of rovers* (12:21), which is most naturally the Amalekite raid of
-1 Samuel 30 (stored WEB; not yet ingested), though the Chronicler does not name Amalek.
+1 Samuel 30 ([[David Recovers the Captives of Ziklag]]), though the Chronicler does not name Amalek.
 
 **What differs.** In 1 Samuel the *princes* (*śārîm*) object and decide (29:3–4, 9), while Achish says the *lords*
 (*sərānîm*) do not favor David (29:6–7). The Chronicler's WEB reads *the lords of the Philistines sent him away after

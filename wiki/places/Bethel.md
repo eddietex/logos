@@ -219,6 +219,7 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
 - [[The Negev]] — where he goes next
 - [[Bochim]] — the place of weeping in Judges 2, perhaps near Bethel.
 - [[The Oak of Tabor]] — where pilgrims going up to Bethel meet Saul (1 Samuel 10:3).
+- [[Bethel (Negev)]] — the southern Bethel of David's gift list (1 Samuel 30:27); not this city.
 
 ## Events here
 

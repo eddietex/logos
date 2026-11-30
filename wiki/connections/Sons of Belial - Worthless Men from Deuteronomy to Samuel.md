@@ -24,7 +24,8 @@ tags: [connection]
   man save us?"* Stored WEB.
 - [[David, Nabal, and Abigail]] — **1 Samuel 25:17, 25** — Nabal, *such a worthless fellow that one can't speak to him*;
   *this worthless fellow, Nabal*. Stored WEB.
-- **1 Samuel 30:22** — *all the wicked men and worthless fellows* among David's men. Stored WEB; not yet ingested. The
+- **1 Samuel 30:22** — *all the wicked men and worthless fellows* among David's men —
+  [[David Recovers the Captives of Ziklag]]. The
   band's first description, at 22:2, is by its distress, not its worth; see
   [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]] and [[The Cave of Adullam]].
 - [[The Surety, the Sluggard, and the Seven Abominations]] — **Proverbs 6:12** — *A worthless person, a man of

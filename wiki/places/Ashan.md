@@ -25,6 +25,7 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Related places
 - [[Ether]] · [[Iphtah]] — listed beside it (15:42).
+- [[Borashan]] — David's gift town (1 Samuel 30:30), commonly identified with Ashan; not stated.
 
 ## Events here
 - Allotted to Judah (15:42); nothing else is narrated.

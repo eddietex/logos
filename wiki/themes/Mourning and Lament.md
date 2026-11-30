@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### Weeping until there is no strength — 1 Samuel 30:3–6
+
+At burned [[Ziklag]], *David and the people who were with him lifted up their voice and wept until they had no more
+power to weep* (*ʿaḏ ʾăšer ʾên-bāhem kōaḥ liḇkôṯ*, 30:4, WLC). Grief turns to anger, *the souls of all the people were
+grieved* (*mārâ*, *bitter*), *every man for his sons and for his daughters*, and they speak of stoning David (30:6). The
+weeping ends not in comfort but in action: David *strengthened himself in Yahweh his God* and asks for the ephod
+(30:6–7). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *All Israel … mourned for him* — 1 Samuel 25:1
 
 *Samuel died; and all Israel gathered themselves together, and mourned for him, and buried him at his house at Ramah*
@@ -398,6 +406,7 @@ earth having eaten no bread *all day long or all night long* (28:20) — a king 
 death before the battle of [[Gilboa]] begins. Source: stored WEB 1 Samuel 25:1; 28:3, 20.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:3–6; weeping *until they had no more power to weep*; bitter souls and talk of stoning.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 20; all Israel's mourning for Samuel recalled; Saul fasts all day
   and night and falls his full length on the earth.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:1; Samuel dies, and *all Israel gathered themselves together, and mourned

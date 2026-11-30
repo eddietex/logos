@@ -12,7 +12,8 @@ tags: [connection]
   yaʿăqōb*** — [[Joseph Reveals Himself]]
 - **Judges 15:19** — Samson at Lehi: *"when he had drunk, **his spirit came again**, and he revived"* —
   [[Samson Against the Philistines at Lehi]]
-- **1 Samuel 30:12** — the abandoned Egyptian slave given a cake of figs and two clusters of raisins:
+- **1 Samuel 30:12** — [[David Recovers the Captives of Ziklag]]; the abandoned Egyptian slave given a cake of figs and two
+  clusters of raisins:
   *"when he had eaten, **his spirit came again to him**; for he had eaten no bread, nor drunk any
   water, three days and three nights"*
 - **Habakkuk 1:4** — *"the law is slacked"* — ***tāpûg*** — **the verb of Jacob's fainting heart**

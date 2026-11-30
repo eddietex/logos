@@ -268,7 +268,7 @@ Manassite warriors defected to David at Ziklag during this exile, a detail 1 Sam
   and the Amalekite reprisal on Ziklag — [[Saul Rejected over Amalek]], [[Saul Kills the Priests of Nob]],
   [[Amalek - From a Concubine's Son to Israel's First Enemy]],
   [[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]],
-  [[Hobab and the Kenites - Numbers 10, Judges 1 and 4, and 1 Samuel 15]] (chapter 30 stored WEB; not yet ingested)
+  [[Hobab and the Kenites - Numbers 10, Judges 1 and 4, and 1 Samuel 15]], [[David Recovers the Captives of Ziklag]]
 - Joshua 15:31; 19:5; 2 Samuel 1:1; 4:10; 1 Chronicles 4:30; 12:1, 20; Nehemiah 11:28 — Ziklag allotted to Judah and
   Simeon, and its later history — [[The Cities of Judah]], [[The Lots of Simeon, Zebulun, and Issachar]],
   [[Simeon's Lot Within Judah - Joshua 15 and 19]] (2 Samuel, 1 Chronicles, Nehemiah WEB checked; not yet ingested)

@@ -455,10 +455,11 @@ chapter's readers pass over.
 - Joshua 10:1 — *Adoni-Zedek king of Jerusalem*, the name that matches Melchizedek's formation.
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:4–9; Gideon, pursuing kings with three hundred men, asks Succoth and Penuel for bread
   and is refused. The inverse of 14:18.
-- 1 Samuel 30:1–25 — David pursues raiders who have carried off captives and goods, recovers
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–25; David pursues raiders who have carried off captives and goods, recovers
   everything, and makes a standing rule that those who stayed with the baggage share the spoil.
   The closest structural parallel in the Old Testament to Abram's raid, down to the division of
-  the plunder.
+  the plunder. See
+  [[Brought Back All - Abram's Pursuit and David's at Ziklag]].
 - 2 Samuel 18:18 — Absalom's pillar in the King's Valley.
 - Psalm 76:2 — *"His tabernacle is in Salem. His dwelling place in Zion"*: the identification the
   Melchizedek reading rests on.

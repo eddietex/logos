@@ -135,7 +135,8 @@ The chapter that began with a private grievance ends with a prayer answered and 
   the common noun *jaw* and the second, *which is in Lehi*, as the place. The WEB reads both as the place.
   The wiki notes the tagging and does not decide between *in the jaw* and *in Lehi*.
 - **His spirit came again.** *Wattāšāb rûḥô wayyeḥî* (19, WLC), *his spirit came again, and he revived*.
-  1 Samuel 30:12 has the same *wattāšāb rûḥô* of a starving Egyptian slave (WEB at bible-api.com; WLC).
+  1 Samuel 30:12 has the same *wattāšāb rûḥô* of a starving Egyptian slave (WEB; WLC); see
+  [[David Recovers the Captives of Ziklag]].
   Genesis 45:27, *the spirit of Jacob … revived*, uses the verb *ḥāyâ* with *rûaḥ* as its subject; here
   *ḥāyâ* has Samson as its subject and *rûaḥ* takes *šûb*. See
   [[The Spirit of Jacob Revived - Ruach Returning]].

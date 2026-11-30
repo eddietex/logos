@@ -30346,3 +30346,64 @@ checked 2026-11-30; occurrence claims cover those files only.
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
 links, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 30.1-31 — David Recovers the Captives of Ziklag
+
+Unattended run (`/ingest auto`). Created `wiki/passages/1 Samuel/David Recovers the Captives of Ziklag.md`; two people
+([[Egyptian Servant (of the Amalekite raid)]], [[The Cherethites]]); eight places ([[The Brook Besor]],
+[[Bethel (Negev)]], [[Ramoth of the South]], [[Aroer (Negev)]], [[Siphmoth]], [[Racal]], [[Borashan]], [[Athach]]);
+and two connections ([[Brought Back All - Abram's Pursuit and David's at Ziklag]],
+[[A Blessing for You - The Gift Called Berakah]]).
+
+Revised [[1 Samuel]] (overview paragraph, box checked, three key-theme lines, two key-people lines, two key-places
+lines); thirteen people ([[David]], [[David's Men]], [[Amalek]], [[Abiathar]], [[Ahimelech (son of Ahitub)]],
+[[Ahinoam (of Jezreel)]], [[Abigail (wife of David)]], [[Nabal]], [[Kenites]], [[The Jerahmeelites]],
+[[Caleb (son of Jephunneh)]], [[The Philistines]], [[Achsah]]); fourteen places ([[Ziklag]], [[The Negev]], [[Egypt]],
+[[The Land of the Philistines]], [[Hormah]], [[Hebron]], [[Jattir]], [[Eshtemoh]], and related-place lines on
+[[Ashan]], [[Baalath Beer]], [[Bethel]], [[Bethul]], [[Aroer]], [[Ramoth]]); eleven themes ([[Mourning and Lament]],
+[[Faith]], [[Priesthood]], [[War]], [[Compassion and Mercy]], [[Slavery and Servitude]], [[Oaths and Vows]],
+[[Wealth and Possessions]], [[Brotherhood]], [[Law and Obedience]], [[Kingship and Empire]]); and twelve existing
+connections ([[Strengthened in God - Jonathan at Horesh and David at Ziklag]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]],
+[[The Spirit of Jacob Revived - Ruach Returning]],
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]],
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]],
+[[Sons of Belial - Worthless Men from Deuteronomy to Samuel]],
+[[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]], [[Not a Thread nor a Sandal Strap]],
+[[Even to Hormah - Numbers 14, Numbers 21, Deuteronomy 1, and Judges 1]],
+[[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]],
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]], and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]). Forward references to 1 Samuel 30 marked *not yet
+ingested* were pointed at the new page in [[The Philistines Send David Away]], [[David Saves Keilah]],
+[[Jonathan Strengthens David at Horesh]], [[David, Nabal, and Abigail]], [[The Cave of Adullam]],
+[[Saul Rejected over Amalek]], [[David Among the Philistines at Ziklag]], [[The Rescue of Lot and Melchizedek]], and
+[[Samson Against the Philistines at Lehi]]; the bare 1 Samuel 30 line in [[War]]'s key passages was replaced by the
+linked one. Also updated `wiki/books/index.md` (46 / 47), People Index A-E (two new, eight revised), F-M (two revised),
+N-Z (two revised), `wiki/places/index.md` (eight new, eight revised), `wiki/themes/index.md` (eleven rows),
+Connections Index A-C (two new, one revised), D-H (four revised), I-N (one revised), O-S (six revised), and
+`wiki/index.md`. Frontmatter totals: 532 passages, 422 people, 637 places, 88 themes, 1005 connections.
+
+Judgment calls: the planned boundary 30:1–31 and title stand. The unnamed Egyptian is qualified by the raid,
+*(of the Amalekite raid)*, following the unnamed-figure rule. The southern Bethel and Aroer of the gift list get
+qualified pages, [[Bethel (Negev)]] and [[Aroer (Negev)]], rather than sections on the northern Bethel and the
+Transjordan Aroer page. *Eshtemoa* is filed on the existing [[Eshtemoh]], whose page already identifies the two
+spellings (Joshua 21:14). [[Ramoth of the South]] and [[Borashan]] get their own pages, since their identifications
+with *Ramah of the South* (Joshua 19:8) and [[Ashan]] are likely but not stated. *The elders of Judah* get no page.
+*The wicked men and worthless fellows* of 30:22 are kept on [[David's Men]] and the Belial connection, not on
+[[Worthless Fellows (of Saul's time)]], which is the 10:27 group. Two new connections for uncaptured threads: the
+Genesis 14 parallel already noted on that passage page, and the five uses of *bərāḵâ* for a gift.
+
+Recorded, not resolved: which Bethel 30:27 means (Bethul, Bethuel, and the Septuagint's Beth Zur proposed); Ramoth of
+the South vs. Ramah of the South; Borashan vs. Ashan; *nešep̄* (30:17) as dusk or dawn; the synchrony of chapters 30
+and 31; and whether the war was a *ḥērem* (the text does not call it one).
+
+Sources: 1 Samuel 30:1–31 from stored WEB (`raw/bible/1 Samuel.md`). Comparisons from stored WEB Genesis 14, 33,
+Numbers 14, 31, Deuteronomy 23, Joshua 2, 14–15, 19, 21, Judges 1, 15, and 1 Samuel as cited on the passage page.
+2 Samuel 1:1–2, 8–10; 2:1–4; 8:18; 15:18; 1 Chronicles 4:30–32; 6:59; Ezekiel 25:16; Zephaniah 2:5; and 2 Kings 5:15
+checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`
+through `2Sam`, `Ruth`, `Prov`, and `Ps`, checked 2026-11-30; occurrence claims cover those files only. Septuagint
+readings at 30:27, 29 and the reading *Chorashan* at 30:30 are recalled, not checked.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2),
+after check 1 has run clean. Check 2 was run through a line-for-line Python port of the script: no wrapped links, no
+dangling links, baseline 53 not-yet-started books.

@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Swear to me by God* — 1 Samuel 30:15
+
+The Egyptian slave asks David for an oath before he will help: *Swear to me by God that you will not kill me and not
+deliver me up into the hands of my master* (*hiššāḇəʿâ llî ḇēʾlōhîm*, 30:15, WLC). The text does not record David's
+oath, only that the Egyptian then *brought him down* (30:16). See
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]]. See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Two *As Yahweh lives* oaths and *Yahweh forbid* — 1 Samuel 26:10–11, 16
 
 At [[The Hill of Hachilah]], [[David]] backs his restraint and his rebuke with three solemn formulas. Over the sleeping
@@ -714,6 +721,7 @@ Israel in the mouth of a Philistine, sworn to vouch for a man who has been decei
 [[The Philistines Send David Away]] and [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:15; *Swear to me by God*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:6; Achish swears *As Yahweh lives* to David's uprightness.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:10; Saul's third *As Yahweh lives* oath, sworn *by Yahweh* to shield
   the medium from punishment for necromancy.

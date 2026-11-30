@@ -110,7 +110,7 @@ Deuteronomy 12:10; 24:9; 25:6, 17–19; Genesis 25:29–30; Joshua 10:19 at bibl
 | **1 Samuel 14:48** | Saul | *struck the Amalekites, and delivered Israel*; the summary credits the war |
 | **1 Samuel 15** | Saul | spares Agag; *"Yahweh has rejected you from being king"* |
 | **1 Samuel 27:8–9** | David | raids Amalek toward Shur and Egypt from Ziklag, leaving no witness alive and bringing spoil to Achish |
-| **1 Samuel 30** | David | an Amalekite raid on Ziklag, four hundred escape on camels |
+| **1 Samuel 30** | David | an Amalekite raid on Ziklag, killing no one; four hundred escape on camels; *the plunder of Yahweh's enemies* — [[David Recovers the Captives of Ziklag]] |
 | **2 Samuel 1** | an Amalekite | claims to have killed Saul, and is executed for it |
 | **Esther 3–9** | Haman **the Agagite** | the last attempt, and the reversal |
 | **1 Chronicles 4:43** | Simeonites in Hezekiah's reign | *"struck the remnant of the Amalekites who escaped"* |

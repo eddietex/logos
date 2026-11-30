@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### Plunder recovered, named, shared, and given away — 1 Samuel 30:16–31
+
+The Amalekites feast on *all the great plunder* of Philistia and Judah (30:16). David recovers it all, *nothing
+lacking … David brought back all* (30:18–19); the flocks and herds are hailed as *David's plunder* (30:20). The
+*wicked men and worthless fellows* would keep the rest from the men who stayed behind; David calls it *that which
+Yahweh has given to us* and rules that the shares are equal (30:22–24). Then he gives part away, *a present for you from
+the plunder of Yahweh's enemies*, to the elders of Judah (30:26–31). See
+[[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]] and
+[[A Blessing for You - The Gift Called Berakah]]. See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Crown land and southern plunder — 1 Samuel 27:6, 9
 
 Two acquisitions frame David's stay in Philistia. First, [[Achish (son of Maoch)]] grants him [[Ziklag]] *that day:
@@ -1006,6 +1016,7 @@ otherwise at Genesis 14:23, Abram's *lest you should say, 'I have made Abram ric
 Source: stored WEB 1 Samuel 17:12–40; Genesis 14:23; 1 Samuel 2:7; Hebrew WLC.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16–31; *David's plunder*; equal shares; gifts to Judah.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:6, 9; Ziklag granted and belonging *to the kings of Judah to
   this day*; plunder of sheep, cattle, donkeys, camels, and clothing.
 - [[David Comes to the Camp]] — 1 Samuel 17:25; *the king will give great riches to the man who kills him*.

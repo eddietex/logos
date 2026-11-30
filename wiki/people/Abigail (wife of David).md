@@ -7,6 +7,15 @@ tags: [person]
 
 ## Overview
 
+### Taken captive at Ziklag — 1 Samuel 30:5, 18
+
+When the Amalekites burn Ziklag, *David's two wives were taken captive, Ahinoam the Jezreelitess, and Abigail the wife
+of Nabal the Carmelite* (30:5); *David rescued his two wives* (30:18). She is still named by her first husband. Her
+*present*, *habbərāḵâ* (25:27), has its counterpart at the chapter's end, when David sends the elders of Judah *a
+present* (*bərāḵâ*, 30:26, WLC). See [[David Recovers the Captives of Ziklag]] and
+[[A Blessing for You - The Gift Called Berakah]]. Source: stored WEB 1 Samuel 25:27; 30:5, 18, 26. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *Intelligent and had a beautiful face* — 1 Samuel 25:3–42
 
 Wife of the wealthy Calebite [[Nabal]] of [[Maon]] and [[Carmel (Judah)]], and then wife of [[David]]. She is
@@ -70,11 +79,12 @@ morphhb), 2026-11-30.
   25:39–42.
 - Lives with David at Gath (and Ziklag) as *Abigail the Carmelitess, Nabal's wife* — 1 Samuel 27:3,
   [[David Among the Philistines at Ziklag]].
-- Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18 *(not yet ingested)*.
+- Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18, [[David Recovers the Captives of Ziklag]].
 - Goes up to Hebron and bears David's second son, Chileab / Daniel — 2 Samuel 2:2; 3:3; 1 Chronicles 3:1 *(not yet
   ingested)*.
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5, 18; *Abigail the wife of Nabal the Carmelite*, taken captive and rescued.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *Abigail the Carmelitess, Nabal's wife*, living with David
   at Gath.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 14, 18–42; intercepts David, delivers the speech on bloodguilt and a

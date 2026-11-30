@@ -223,8 +223,8 @@ him up* (23:19–20), and Jonathan finds David *in the wilderness of Ziph in the
 - 1 Samuel 14:18–19, 37 — Saul's *Bring God's ark here*, *Withdraw your hand*, and the unanswered inquiry —
   [[Jonathan's Attack at Michmash]], [[Saul's Rash Oath]],
   [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]
-- [[Saul and the Medium at Endor]] (1 Samuel 28:6); 1 Samuel 30:7–8; 2 Samuel 2:1; 5:19, 23 *(later inquiries not yet
-  ingested)* — Saul unanswered at Endor; David's later inquiries —
+- [[Saul and the Medium at Endor]] (1 Samuel 28:6); [[David Recovers the Captives of Ziklag]] (1 Samuel 30:7–8);
+  2 Samuel 2:1; 5:19, 23 *(not yet ingested)* — Saul unanswered at Endor; David's later inquiries —
   [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]
 - Judges 1:1–2; 20:18 — Israel asks of Yahweh before war — [[Judah Goes Up First]],
   [[Who Shall Go Up First - Judges 1.1-2 and 20.18]]

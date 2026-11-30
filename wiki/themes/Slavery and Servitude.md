@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *My master left me* — 1 Samuel 30:13–15
+
+*I am a young man of Egypt, servant to an Amalekite; and my master left me, because three days ago I got sick* (30:13).
+A slave who cannot march is abandoned. His condition for helping David is *not deliver me up into the hands of my
+master* (30:15), the verb (*sāḡar*) of Deuteronomy's law: *You shall not deliver to his master a servant who has
+escaped from his master to you* (Deuteronomy 23:15; 23:16 WLC). The narrative does not cite the law. See
+[[Egyptian Servant (of the Amalekite raid)]]. See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *My servant forever* — 1 Samuel 27:5, 12; 28:2
 
 Addressing [[Achish (son of Maoch)]], [[David]] repeatedly takes the courtly vassal style *your servant* (27:5; 28:2).
@@ -545,6 +553,7 @@ calls himself Saul's *servant* three times (17:32, 34, 36), the word Goliath use
 21:2–27; Deuteronomy 15:12–18; Hebrew WLC.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:13–15; a sick slave abandoned by his master; *not deliver me up into the hands of my master*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5, 12; 28:2; *your servant*; Achish's delusion that David will
   be *my servant forever* (*ʿeḇeḏ ʿôlām*).
 - [[David Comes to the Camp]] — 1 Samuel 17:25, 32–36; *make his father's house free*; *your servant*.

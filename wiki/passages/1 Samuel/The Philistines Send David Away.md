@@ -61,7 +61,7 @@ same lemma (*ʾăp̄ēq*, 663); the wiki does not on that basis claim a single s
 *by the spring* (*bāʿayin*) *in [[Jezreel]]* (29:1), and at the end the Philistines *went up to Jezreel* (29:11). This
 places the battle at the northern valley that 28:4 had already named, with the Philistines at [[Shunem]] and Saul on
 [[Gilboa]] (see [[The Valley of Jezreel]]). David's road runs the other way, back into
-[[The Land of the Philistines]] and on to Ziklag, which he reaches *on the third day* (30:1, stored WEB; not yet ingested).
+[[The Land of the Philistines]] and on to Ziklag, which he reaches *on the third day* (30:1, [[David Recovers the Captives of Ziklag]]).
 
 **What is going on.** Chapter 28 left David trapped. Achish had ordered him into the army, *you will go out with me in
 the army, you and your men*, and David's answer, *you will know what your servant can do* (28:1–2), committed him to
@@ -228,7 +228,7 @@ never met David, are right about him for the wrong reasons, and Achish, who know
 - [[Saul and the Medium at Endor]] (1 Samuel 28:10) — the oath *As Yahweh lives* the chapter before —
   [[As Yahweh Lives - The Three Oaths of Saul]]
 - [[David Spares Saul at En Gedi]] (1 Samuel 24:17) — Saul's verdict of *good* and *evil* on David
-- 1 Samuel 30:1–31 *(not yet ingested)* — what David finds when he reaches Ziklag
+- [[David Recovers the Captives of Ziklag]] (1 Samuel 30:1–31) — what David finds when he reaches Ziklag
 
 ## Notes
 

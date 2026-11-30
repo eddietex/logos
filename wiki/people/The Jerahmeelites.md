@@ -21,10 +21,10 @@ tribe of [[Judah]], brother to [[Ram (son of Hezron)]] (David's own ancestor) an
 descendants in 1 Chronicles 2:25–42 (2:9, 25–27 WEB checked; WLC `1Chr` lemma 3396). That kinship explains why
 [[The Jerahmeelites]] appear paired with Judah and the [[Kenites]] in the southern Negev.
 
-**Ahead (stored WEB; not yet ingested).** After David defeats the Amalekites who burned Ziklag, he sends part of the
+**The gift — 1 Samuel 30:29.** After David defeats the Amalekites who burned Ziklag, he sends part of the
 spoil to *the elders of Judah, even to his friends*, explicitly including *those who were in the cities of the
 Jerahmeelites, and to those who were in the cities of the Kenites* (1 Samuel 30:26, 29) — cementing with gifts the very
-neighbors he had pretended to plunder.
+neighbors he had pretended to plunder. See [[David Recovers the Captives of Ziklag]].
 
 See [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:8–12; 30:26, 29. 1 Chronicles 2:9, 25–27
 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), files `1Sam` and `1Chr`,
@@ -34,10 +34,11 @@ checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScript
 - Descended from Jerahmeel, firstborn son of Hezron of Judah — 1 Chronicles 2:9, 25–42 *(not yet ingested)*
 - Falsely named by David to Achish as a target of his raids (*the South of the Jerahmeelites*) — 1 Samuel 27:10,
   [[David Among the Philistines at Ziklag]]
-- Sent a share of the Amalekite plunder by David (*the cities of the Jerahmeelites*) — 1 Samuel 30:29 *(not yet
-  ingested)*
+- Sent a share of the Amalekite plunder by David (*the cities of the Jerahmeelites*) — 1 Samuel 30:29,
+  [[David Recovers the Captives of Ziklag]]
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:29; *the cities of the Jerahmeelites*, sent a share of the plunder.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:10; *the South of the Jerahmeelites*, named in David's false
   report to Achish.
 

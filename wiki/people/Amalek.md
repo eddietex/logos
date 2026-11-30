@@ -7,6 +7,24 @@ tags: [person]
 
 ## Overview
 
+### The raid on Ziklag, and the four hundred on camels — 1 Samuel 30:1–20
+
+While David is away at Aphek, *the Amalekites had made a raid on the South, and on Ziklag* (30:1), the same verb,
+*pāšaṭ*, that described David's raids on them (27:8, WLC). They burn the town and carry off *the women and all who were
+in it, both small and great*, but *didn't kill any* (30:2): the opposite of David's practice, who *saved no man or
+woman alive* (27:9, 11). Their route ran across *the South of the Cherethites*, Judah's South, and *the South of
+Caleb* (30:14). One of them leaves his sick Egyptian slave to die in the field (30:13), and the slave leads David to
+their camp, where they are *eating, drinking, and dancing* (*ḥōḡəḡîm*, *keeping festival*) over the plunder of
+Philistia and Judah (30:16). David strikes them *from the twilight even to the evening of the next day*; *not a man of
+them escaped … except four hundred young men, who rode on camels* (30:17). Everything they took is recovered (30:18–19).
+David calls their goods *the plunder of Yahweh's enemies* (30:26). The narrator does not call the war a *ḥērem*, and
+Amalek survives it: an Amalekite brings Saul's crown to David (2 Samuel 1:8–10, WEB checked; not yet ingested). See
+[[David Recovers the Captives of Ziklag]] and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]].
+
+Source: stored WEB 1 Samuel 27:8–11; 30:1–26. 2 Samuel 1:8–10 checked at bible-api.com (`translation=web`), 2026-11-30.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Cited in Samuel's final verdict on Saul — 1 Samuel 28:18
 
 At [[Endor]], the dead [[Samuel]] names Amalek as the decisive cause of Saul's ruin: *Because you didn't obey Yahweh's
@@ -39,7 +57,7 @@ Amalek, and utterly destroy all that they have* (3). Saul strikes them *from Hav
 Egypt* (7), the desert line of Genesis 25:18, and *utterly destroyed all the people with the edge of the sword* (8),
 but spares [[Agag]] their king and the best of the livestock (9). Samuel kills Agag at Gilgal (33). *Haḥaṭṭāʾîm*,
 *the sinners the Amalekites* (18, WLC), is Samuel's addition in retelling the command. The destruction is not
-complete in the narrative: Amalekites raid Ziklag (30:1, stored WEB; not yet ingested), and an Amalekite claims to
+complete in the narrative: Amalekites raid Ziklag (30:1, [[David Recovers the Captives of Ziklag]]), and an Amalekite claims to
 have killed Saul (2 Samuel 1:8–10, WEB checked at bible-api.com). See [[Saul Rejected over Amalek]].
 
 Source: stored WEB Genesis 25:18; Deuteronomy 25:17–19; 1 Samuel 15:1–35; 30:1. 2 Samuel 1:8–10 checked at
@@ -203,6 +221,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   clothing taken to Achish — 1 Samuel 27:8–11, [[David Among the Philistines at Ziklag]]
 - Cited by dead Samuel at Endor as the disobedience (*didn't execute his fierce wrath on Amalek*) behind Saul's ruin —
   1 Samuel 28:18, [[Saul and the Medium at Endor]]
+- Raid the Negev and Ziklag and take its families captive, killing none; struck by David, four hundred escaping on
+  camels; all their plunder recovered — 1 Samuel 30:1–20, [[David Recovers the Captives of Ziklag]]
 - Haman the Agagite — Esther 3:1
 - The Amalekite is *in the valley*, with the Canaanite — Numbers 14:25,
   [[The People Refuse the Land]]
@@ -210,6 +230,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   14:43–45, [[The Defeat at Hormah]]
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; raid Ziklag and take its families; feast on the plunder; struck
+  by David, four hundred escaping on camels.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:18; cited by Samuel as the disobedience behind Yahweh's judgment on
   Saul.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–9; raided by David toward Shur and Egypt; no man or woman

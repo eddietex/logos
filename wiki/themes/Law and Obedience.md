@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### A statute made in the field — 1 Samuel 30:25
+
+*It was so from that day forward, that he made it a statute and an ordinance for Israel to this day* (*ləḥōq
+ûləmišpāṭ*, 30:25, WLC). A ruling given on the spot about a single dispute becomes Israel's law, before David is king.
+In 27:11 David's *mišpāṭ* at Ziklag had been his way of killing every witness (*kōh mišpāṭô*); now his *mišpāṭ* at
+Ziklag is a law of fair shares. Numbers 31:27 had already divided plunder between fighters and congregation; 1 Samuel
+does not cite it. See [[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]]. See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Holy bread bent for need — 1 Samuel 21:4–6
 
 Leviticus 24:9 assigns the weekly show bread strictly to Aaron and his sons to eat *in a holy place: for it is most
@@ -1664,6 +1672,7 @@ servants over a meal. See [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-
 Source: stored WEB 1 Samuel 15:19–24; 28:3, 9, 18, 21–23. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:24–25; *a statute and an ordinance for Israel to this day*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 9, 18, 21–23; Saul breaks his own Torah-aligned purge; condemned for
   not obeying Yahweh's voice over Amalek, then *listened to their voice* over the medium's meal.
 - [[David at Nob]] — 1 Samuel 21:4–6; Leviticus 24:9's priestly bread given to David on condition of sexual abstinence, without narrated rebuke.

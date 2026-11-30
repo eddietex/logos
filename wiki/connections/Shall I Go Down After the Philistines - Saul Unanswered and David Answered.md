@@ -17,7 +17,7 @@ tags: [connection]
 - [[Saul and the Medium at Endor]] — **1 Samuel 28:6** — *When Saul inquired of Yahweh, Yahweh didn't answer him by
   dreams, by Urim, or by prophets* (stored WEB).
 - **1 Samuel 30:7–8** — *Please bring the ephod here to me* … *If I pursue after this troop, will I overtake them?* He
-  answered him, *Pursue* *(stored WEB; not yet ingested)*.
+  answered him, *Pursue* — [[David Recovers the Captives of Ziklag]].
 - **2 Samuel 2:1** — *Shall I go up into any of the cities of Judah?* … *Go up* … *To Hebron* *(checked at
   bible-api.com; not yet ingested)*.
 - **2 Samuel 5:19, 23** — *Shall I go up against the Philistines? Will you deliver them into my hand?* … *Go up; for I

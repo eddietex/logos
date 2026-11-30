@@ -7,6 +7,12 @@ tags: [place]
 
 ## Overview
 
+### Plundered by Amalek — 1 Samuel 30:16
+
+David finds the Amalekites feasting *because of all the great plunder that they had taken out of the land of the
+Philistines, and out of the land of Judah* (30:16). Their raid hit Philistine and Judahite country alike, and
+*the South of the Cherethites* (30:14). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:14–16.
+
 ### David's sixteen months — 1 Samuel 27:1, 7, 11
 
 Despairing of escaping Saul *in all the borders of Israel*, [[David]] determines to *escape into the land of the
@@ -105,6 +111,7 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 
 ## Appears in
 
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16; plunder taken *out of the land of the Philistines*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:11; David sent back *into the land of the Philistines*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 7, 11; David's sixteen-month refuge in *the land* / *country
   of the Philistines* under Achish.

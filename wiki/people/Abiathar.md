@@ -30,7 +30,10 @@ grieve your heart* (2:33). Abiathar is commonly read as that man: the one of Eli
 Yahweh's word, which he spoke concerning the house of Eli in Shiloh* (WEB checked at bible-api.com, 2026-11-17, as
 recorded on the connection page; not yet ingested).
 
-**Ahead in the stored text (not yet ingested).** David asks him again to bring the ephod at Ziklag (30:7).
+**At Ziklag.** David asks him again, *Please bring the ephod here to me*, and *Abiathar brought the ephod to David*
+(30:7). The answer is the fullest the ephod gives in 1 Samuel: *Pursue; for you will surely overtake them, and will
+without fail recover all* (30:8). He is named in full, *Abiathar the priest, the son of Ahimelech*, as at Keilah
+(23:6, 9). See [[David Recovers the Captives of Ziklag]].
 
 **Recorded, not resolved.** Mark 2:26 places David's eating of the show bread *at the time of Abiathar the high
 priest*, though 1 Samuel 21:1 names Ahimelech, and 22:20 makes Abiathar his son. See
@@ -57,10 +60,13 @@ Source: stored WEB 1 Samuel 23:1–14; 28:6; 30:7. Hebrew WLC (OpenScriptures mo
   [[Saul Kills the Priests of Nob]]
 - Comes to David at Keilah with the ephod, and brings it when David inquires of Yahweh — 1 Samuel 23:6, 9,
   [[David Saves Keilah]]
+- Brings the ephod to David at burned Ziklag; David is told to pursue and will recover all — 1 Samuel 30:7–8,
+  [[David Recovers the Captives of Ziklag]]
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7; *Please bring the ephod here to me*.
 - [[David Saves Keilah]] — 1 Samuel 23:6, 9; *he came down with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:20–23; the one son of Ahimelech who *escaped*; *you will be safe with me*.
 

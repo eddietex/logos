@@ -18,7 +18,7 @@ tags: [connection]
   to me by Yahweh, that you will not cut off my offspring after me, and that you will not destroy my name out of my
   father's house.* *David swore to Saul.*
 - **1 Samuel 30:15** — the Egyptian servant to David: *Swear to me by God that you will not kill me and not deliver me
-  up into the hands of my master* *(stored WEB; not yet ingested)*.
+  up into the hands of my master* — [[David Recovers the Captives of Ziklag]].
 - **2 Samuel 21:7** — *the king spared Mephibosheth … because of Yahweh's oath that was between them* *(WEB checked at
   bible-api.com, 2026-11-30; not yet ingested)*.
 

@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### The pursuit from Ziklag — 1 Samuel 30:1–20
+
+The Amalekites *made a raid* (*pāšaṭ*) on the South and burned [[Ziklag]] (30:1), the verb used of David's own raids
+(27:8). David pursues with six hundred; two hundred are too faint to cross [[The Brook Besor]] (30:9–10). A captured
+straggler, fed and sworn to safety, guides him to the enemy camp (30:11–16). The raiders are *eating, drinking, and
+dancing*; David strikes them *from the twilight even to the evening of the next day*, and *four hundred young men, who
+rode on camels* escape (30:16–17). The war ends in a ruling on who shares the plunder (30:22–25). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The muster at Aphek — 1 Samuel 29:1–2, 11
 
 [[The Philistines]] gather *all their armies* to [[Aphek]], the muster point of the book's first Philistine war (4:1),
@@ -1129,6 +1137,7 @@ David *killed them with a great slaughter*, *makkâ ḡǝḏôlâ*, the phrase u
 stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; the pursuit, the battle from twilight to evening, and the camels.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–4, 11; the Philistine muster at Aphek and review of the troops;
   David kept out of the battle.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–11; 28:1–2; covert southern raids with total slaughter and
@@ -1301,7 +1310,6 @@ stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebre
 - Exodus 14:14; 15:3 — Yahweh fights
 - Deuteronomy 20:1–20 — the laws of war, with their exemptions
 - Deuteronomy 7:1–5; Joshua 6:17–21 — the *ḥērem*
-- 1 Samuel 30:1–25 — David's rescue raid and his rule about the spoil
 - Psalm 20:7; 33:16–17; 1 Chronicles 22:8 — the distrust of arms
 - Isaiah 2:4; Micah 4:3; Zechariah 9:10 — the swords beaten down
 - Matthew 26:52; 2 Corinthians 10:3–5; Ephesians 6:10–17 — the weapons reassigned

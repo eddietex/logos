@@ -6,6 +6,12 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Do not do so, my brothers* — 1 Samuel 30:23
+
+When the worthless men in his band refuse the two hundred any plunder, David answers them as *my brothers* (*ʾeḥāy*,
+30:23, WLC) and argues from what Yahweh *has given to us*: the plunder is a gift to the whole band, so the men who stayed
+with the baggage share alike (30:23–24). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *His brothers … went down there to him* — 1 Samuel 22:1
 
 Eliab had said to David at the battle line, *I know your pride* (17:28). When David is a fugitive, *his brothers and all
@@ -468,6 +474,7 @@ harm, and David turns *toward another* (17:30). See [[David Comes to the Camp]] 
 [[Sent to See His Brothers - Joseph at Shechem and David at Elah]]. Source: stored WEB 1 Samuel 17:12–40; Genesis 37:14–20; Hebrew WLC.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:23; *my brothers*, said to the men who would exclude the two hundred.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; David's brothers come down to him.
 - [[David Comes to the Camp]] — 1 Samuel 17:17–30; sent to his brothers' *šālôm*; Eliab's anger.
 - [[Wives for Benjamin]] — Judges 21:6, 22; *Benjamin their brother*, and the brothers of Shiloh.

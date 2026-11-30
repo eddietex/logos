@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### *A young man of Egypt* — 1 Samuel 30:11–15
+
+David's men *found an Egyptian in the field* (30:11), *a young man of Egypt, servant to an Amalekite*, abandoned when
+he fell sick (30:13). Fed and revived, he guides David to the raiders on an oath that he will not be killed or handed
+back to his master (30:15). See [[Egyptian Servant (of the Amalekite raid)]] and [[David Recovers the Captives of Ziklag]].
+Source: stored WEB 1 Samuel 30:11–16.
+
 ### *Even to the land of Egypt* — 1 Samuel 27:8
 
 From [[Ziklag]], [[David]] and [[David's Men]] raid [[The Geshurites]], [[The Girzites]], and [[Amalek]], *on the way
@@ -546,6 +553,7 @@ The king *"shall not multiply horses to himself, nor cause the people to return 
 See [[The Law for the King]]. Source: stored WEB Deuteronomy 17:16.
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:11, 13; *an Egyptian*, *a young man of Egypt*, abandoned by his Amalekite master.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; *on the way to Shur, even to the land of Egypt*, the far
   border of David's southern raids.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2, 6–7; Amalek's attack and the Kenites' kindness *when they came up out of Egypt*; Shur *before Egypt*.

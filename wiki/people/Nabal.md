@@ -50,6 +50,7 @@ Source: stored WEB 1 Samuel 14:32; 15:19; 25:2–39; 27:3; 30:5. 2 Samuel 2:2; 3
 - Struck by Yahweh about ten days later and dies — 25:38.
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5; deceased, named in Abigail's designation (*the wife of Nabal the Carmelite*).
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; deceased, named in Abigail's designation (*Nabal's wife*).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:2–39; the surly Calebite fool who insults David, feasts like a king, turns
   like a stone, and is struck by Yahweh.

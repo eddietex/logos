@@ -25,8 +25,10 @@ Achish at Gath, he and his men, every man with his household, even David with hi
 and Abigail the Carmelitess, Nabal's wife* (27:3). That order — Ahinoam before Abigail — holds through the rest of her
 appearances. See [[David Among the Philistines at Ziklag]].
 
-**Ahead (not yet ingested).** She is taken captive by the Amalekites at Ziklag and recovered (30:5, 18), and goes up
-with David to Hebron (2 Samuel 2:2, WEB checked), where she bears David's firstborn son, Amnon (2 Samuel 3:2;
+**At Ziklag.** She is taken captive when the Amalekites burn Ziklag, named first of *David's two wives*, *Ahinoam the
+Jezreelitess* (30:5), and *David rescued his two wives* (30:18). See [[David Recovers the Captives of Ziklag]].
+
+**Ahead (not yet ingested).** She goes up with David to Hebron (2 Samuel 2:2, WEB checked), where she bears David's firstborn son, Amnon (2 Samuel 3:2;
 1 Chronicles 3:1, WEB checked).
 
 See [[David, Nabal, and Abigail]] and [[David Among the Philistines at Ziklag]]. Source: stored WEB Joshua 15:55–56;
@@ -37,10 +39,11 @@ See [[David, Nabal, and Abigail]] and [[David Among the Philistines at Ziklag]].
 - Taken by David as wife alongside Abigail — 1 Samuel 25:43, [[David, Nabal, and Abigail]].
 - Lives with David at Gath (and Ziklag) as *Ahinoam the Jezreelitess* — 1 Samuel 27:3,
   [[David Among the Philistines at Ziklag]].
-- Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18 *(not yet ingested)*.
+- Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18, [[David Recovers the Captives of Ziklag]].
 - Goes up to Hebron and bears David's firstborn, Amnon — 2 Samuel 2:2; 3:2; 1 Chronicles 3:1 *(not yet ingested)*.
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5, 18; *Ahinoam the Jezreelitess*, taken captive and rescued.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *Ahinoam the Jezreelitess*, living with David at Gath.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:43; taken by David as wife alongside Abigail.
 

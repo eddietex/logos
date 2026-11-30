@@ -10,7 +10,7 @@ tags: [connection]
 - [[Jonathan Strengthens David at Horesh]] — **1 Samuel 23:16–17** — *Jonathan, Saul's son, arose, and went to David
   into the woods, and strengthened his hand in God. He said to him, "Don't be afraid …"*
 - **1 Samuel 30:6** — *David was greatly distressed; for the people spoke of stoning him … but David strengthened
-  himself in Yahweh his God* *(stored WEB; not yet ingested)*.
+  himself in Yahweh his God* — [[David Recovers the Captives of Ziklag]].
 - [[The Dream of the Barley Loaf]] — **Judges 7:11** — *You will hear what they say; and afterward your hands will be
   strengthened to go down into the camp.*
 - [[The Fall of Abimelech]] — **Judges 9:24** — *the men of Shechem, who strengthened his hands to kill his brothers.*

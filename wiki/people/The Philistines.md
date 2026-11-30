@@ -347,6 +347,7 @@ back and the Philistines *went up to Jezreel* (29:11). See [[The Philistines Sen
 
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16; not present; Amalek's plunder taken *out of the land of the Philistines*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–11; muster at Aphek; the princes' *What about these Hebrews?*;
   David refused and sent home; they go up to Jezreel.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:4–5, 15, 19; encamp at Shunem, terrify Saul, and are named by Samuel as

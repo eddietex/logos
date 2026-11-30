@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Among David's gift towns — 1 Samuel 30:30
+
+*To those who were in Hormah* (30:30): the town whose name had marked Israel's defeat (Numbers 14:45) and the
+destruction of Zephath (Judges 1:17) receives a share of the plunder of Amalek, the people who beat Israel to Hormah in
+Numbers 14:45. The narrator makes nothing of it. See [[David Recovers the Captives of Ziklag]] and
+[[Even to Hormah - Numbers 14, Numbers 21, Deuteronomy 1, and Judges 1]]. Source: stored WEB Numbers 14:43–45;
+Judges 1:17; 1 Samuel 30:30.
+
 ### Zephath renamed — Judges 1:17
 
 *Judah went with Simeon his brother, and they struck the Canaanites who inhabited Zephath, and utterly
@@ -76,7 +84,8 @@ checked.
 - [[The Defeat at Hormah]] — Numbers 14:45; how far Israel was beaten down
 - Joshua 12:14; 15:30; 19:4 — the king and the town lists *(WEB checked, not yet ingested)*
 - Judges 1:17 — Zephath renamed *(WEB checked, not yet ingested)*
-- 1 Samuel 30:30; 1 Chronicles 4:30 — David's gifts, and Simeon *(WEB checked, not yet ingested)*
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:30; sent a share of the Amalekite plunder.
+- 1 Chronicles 4:30 — among Simeon's cities *(WEB checked, not yet ingested)*
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 
 ## Related places
@@ -92,3 +101,4 @@ checked.
   [[The Defeat at Hormah]]
 - Its king counted among Joshua's (12:14).
 - Judah and Simeon devote Zephath and name it Hormah — Judges 1:17 — [[Judah's Conquests and Achsah's Springs]]
+- David sends it a share of the Amalekite plunder — 1 Samuel 30:30, [[David Recovers the Captives of Ziklag]]

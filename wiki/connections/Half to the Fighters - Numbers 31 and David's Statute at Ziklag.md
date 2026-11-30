@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[The War Against Midian]] — Numbers 31:25–47; the plunder halved *between the men skilled in war, who
   went out to battle, and all the congregation* (27), with a levy from each half.
-- 1 Samuel 30:24–25 — *as his share is who goes down to the battle, so shall his share be who stays with
-  the baggage. They shall share alike.* … *he made it a statute and an ordinance for Israel to this day*
-  (WEB via bible-api.com, not yet ingested).
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:21–25; *as his share is who goes down to the battle, so shall
+  his share be who stays with the baggage. They shall share alike.* … *he made it a statute and an ordinance for
+  Israel to this day*.
 
 ## Analysis
 
@@ -34,4 +34,13 @@ The comparison is thematic, not a claim of literary dependence. Numbers grounds 
 Yahweh; 1 Samuel presents David's as a new ordinance *from that day forward*. The wiki records both as
 answers to one question and does not make one the source of the other.
 
-Sources: stored WEB Numbers 31; bible-api.com WEB for 1 Samuel 30:24–25, verified 2026-11-05.
+**The Hebrew of 1 Samuel 30.** *Kəḥēleq hayyōrēḏ bammilḥāmâ ûḵəḥēleq hayyōšēḇ ʿal-hakkēlîm yaḥdāw yaḥălōqû*
+(30:24, WLC): *ḥēleq*, *share*, and its verb *ḥālaq*, *share out*. The men who would exclude the two hundred are
+*kol-ʾîš-rāʿ ûḇəliyyaʿal* (30:22), and David answers them from *that which Yahweh has given to us* (30:23): the
+plunder is Yahweh's gift, as in Numbers it is divided at Yahweh's command. *Wayśimehā ləḥōq ûləmišpāṭ* (30:25) has the verb and
+the pair of Exodus 15:25 at Marah and Joshua 24:25 at Shechem, *śām lô ḥōq ûmišpāṭ*, *he made for them a statute and
+an ordinance* (WLC). See also
+[[Brought Back All - Abram's Pursuit and David's at Ziklag]].
+
+Sources: stored WEB Numbers 31; 1 Samuel 30:21–25 (stored WEB since this page was written). Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.

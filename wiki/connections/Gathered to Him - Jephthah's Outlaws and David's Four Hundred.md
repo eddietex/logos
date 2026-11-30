@@ -16,8 +16,8 @@ tags: [connection]
 - [[The Cave of Adullam]] — **1 Samuel 22:2** — *Everyone who was in distress, everyone who was in debt, and everyone
   who was discontented, gathered themselves to him; and he became captain over them*; *wayyiṯqabbəṣû ʾēlāyw* (WLC).
   Stored WEB.
-- **1 Samuel 30:22** — *all the wicked men and worthless fellows, of those who went with David*. Stored WEB; not yet
-  ingested.
+- **1 Samuel 30:22** — *all the wicked men and worthless fellows, of those who went with David* —
+  [[David Recovers the Captives of Ziklag]].
 
 ## Analysis
 
@@ -41,7 +41,7 @@ men who gather to David have nothing to ask for except relief. The narrator does
 verb is noted here as vocabulary, not as a claim about the author's intent.
 
 **The other side of the band.** At the Besor, *all the wicked men and worthless fellows* among David's men refuse to
-share the plunder (30:22, stored WEB; not yet ingested). The Hebrew there is *kol-ʾîš rāʿ ûḇəliyyaʿal* (30:22
+share the plunder (30:22). David answers them as *my brothers* and makes the shares equal (30:23–25). The Hebrew there is *kol-ʾîš rāʿ ûḇəliyyaʿal* (30:22
 WLC), the word traced in [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]. So 1 Samuel
 does in the end describe some of David's men as worthless. It does not do so in 22:2.
 

@@ -362,7 +362,7 @@ offer *to deliver him up into the king's hand* (23:19–20). David moves to *the
 rock*; Saul pursues, and on a single mountain David *hurried to get away for fear of Saul*, with Saul's men
 *surrounding* his (23:24–26). A Philistine raid calls Saul off, and the place is named Sela Hammahlekoth (23:27–28). David
 neither inquires nor speaks in the pericope; the Philistines he had just driven from Keilah are the means of his
-escape. When he is next without anyone, at Ziklag, *David strengthened himself in Yahweh his God* (30:6). See
+escape. When he is next without anyone, at Ziklag, *David strengthened himself in Yahweh his God* (30:6, [[David Recovers the Captives of Ziklag]]). See
 [[Jonathan Strengthens David at Horesh]],
 [[Strengthened in God - Jonathan at Horesh and David at Ziklag]], and
 [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]].
@@ -486,7 +486,31 @@ lifted without his choosing, and he leaves at dawn for Ziklag (29:11). See [[The
 
 Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Ziklag burned, and all brought back — 1 Samuel 30:1–31
+
+David comes home from Aphek *on the third day* to find [[Ziklag]] burned by [[Amalek]] and every family taken, his two
+wives among them (30:1–5). He weeps with his men *until they had no more power to weep*, and when they speak of stoning
+him, *David strengthened himself in Yahweh his God* (30:4–6). He asks for the ephod through [[Abiathar]] and is told
+*Pursue; for you will surely overtake them, and will without fail recover all* (30:7–8). With four hundred men, guided
+by an abandoned Egyptian slave he has fed and sworn to protect, he strikes the raiders and *brought back all* (30:9–19).
+Against *the wicked men and worthless fellows* who would shut out the two hundred left at the Besor, he rules *They
+shall share alike*, *a statute and an ordinance for Israel to this day* (30:22–25). He then sends *a present … from the
+plunder of Yahweh's enemies* to the elders of Judah, from Bethel in the South to [[Hebron]] (30:26–31).
+
+The chapter turns David's months at Ziklag inside out. He had raided Amalek and killed every witness (27:8–11); Amalek
+raids him and kills no one (30:1–2). He had lied to Achish about raiding the Jerahmeelites and the Kenites (27:10); he
+now sends them gifts (30:29). Through chapters 27–29 he had not inquired of Yahweh; here he does, and is answered. See
+[[David Recovers the Captives of Ziklag]],
+[[Strengthened in God - Jonathan at Horesh and David at Ziklag]],
+[[Brought Back All - Abram's Pursuit and David's at Ziklag]], and
+[[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]].
+
+Source: stored WEB 1 Samuel 27:8–12; 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 30:1–31 — finds Ziklag burned and the families taken; strengthens himself in Yahweh; inquires by the
+  ephod; pursues, recovers all, rules that the baggage-guards share alike, and sends plunder to the elders of Judah.
+  [[David Recovers the Captives of Ziklag]]
 - 1 Samuel 29:1–11 — marches at the rear of the Philistine army to Aphek; refused by the Philistine princes; praised
   by Achish *as an angel of God* and sent back to Ziklag at dawn. [[The Philistines Send David Away]]
 - 1 Samuel 28:17 — absent, but named aloud by dead Samuel to Saul for the first time as the *neighbor* given the torn
@@ -557,6 +581,8 @@ Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–31; Ziklag burned; *strengthened himself in Yahweh his God*;
+  the ephod, the pursuit, *David brought back all*; the statute of shared plunder; gifts to Judah.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–11; at the rear of the Philistine army; refused by the princes;
   *What have I done?*; sent home by Achish at dawn.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:17; not present, named aloud by Samuel to Saul as the *neighbor* given

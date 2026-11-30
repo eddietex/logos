@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### *David strengthened himself in Yahweh his God* — 1 Samuel 30:6
+
+With his town burned, his wives taken, and his own men speaking of stoning him, *David strengthened himself in Yahweh
+his God* (*wayyiṯḥazzēq dāwiḏ bayhwh ʾĕlōhāyw*, 30:6, WLC). At Horesh, Jonathan had come to strengthen David's hand
+*in God* (23:16); here no one comes. The narrator does not say how David strengthened himself; the next verse has him
+ask for the ephod (30:7). See [[Strengthened in God - Jonathan at Horesh and David at Ziklag]]. See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Despair in the heart and *Achish believed David* — 1 Samuel 27:1, 12
 
 One verse after Saul's parting blessing at Hachilah, [[David]] speaks *in his heart* with no prayer, no prophet, and
@@ -428,6 +435,7 @@ was no sword in the hand of David* (17:50), confirms the confession in the event
 prevail by strength* (2:9). See [[David Kills Goliath]]. Source: stored WEB 1 Samuel 2:9; 17:37, 45–50.
 
 ## Key passages
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
   while *Achish believed David* (*wayyaʾămēn*) in a lie.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–17; *strengthened his hand in God*; *Don't be afraid*.

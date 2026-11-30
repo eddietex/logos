@@ -307,7 +307,8 @@ ingested), begins with Samuel still mourning, and Yahweh telling him to go to Je
   [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]]
 - 1 Samuel 24:4–5; 28:17–18; 1 Kings 11:29–31 — the torn robe and the torn kingdom —
   [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]
-- 1 Samuel 30:1–20; 2 Samuel 1:8–10 — Amalekites after the ban
+- [[David Recovers the Captives of Ziklag]] (1 Samuel 30:1–20); 2 Samuel 1:8–10 *(not yet ingested)* — Amalekites after the
+  ban; David's livestock called *David's plunder* and given away
 - 2 Samuel 18:18 — Absalom's monument, *yaḏ ʾaḇšālôm*
 - Esther 3:1 — Haman *the Agagite*
 

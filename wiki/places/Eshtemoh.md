@@ -7,6 +7,12 @@ tags: [place]
 
 ## Overview
 
+### Among David's gift towns — 1 Samuel 30:28
+
+*To those who were in Eshtemoa* (30:28): one of the places to which David sends a share of the Amalekite plunder, *a
+present … from the plunder of Yahweh's enemies* (30:26). WEB spells it *Eshtemoa*, the spelling of Joshua 21:14; the Hebrew, *ʾeštəmōaʿ*, matches 21:14 (WLC). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel
+30:26–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Levitical cities — Joshua 21:1–42
 
 Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (21:14).  WEB here spells the name Eshtemoa; its identification with Eshtemoh in Joshua 15:50 remains likely, not expressly stated.
@@ -21,6 +27,7 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Appears in
 
+- [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:28; sent a share of the Amalekite plunder.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 
@@ -29,3 +36,4 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Events here
 - Allotted to Judah (15:50); nothing else is narrated.
+- David sends it a share of the Amalekite plunder — 1 Samuel 30:28, [[David Recovers the Captives of Ziklag]]
