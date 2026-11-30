@@ -464,7 +464,7 @@ Torah ends on is buried in the land.** See [[Burial and the Grave]] and
   leave for a foreign funeral on the strength of an oath to a dead shepherd.** The Pharaoh of
   Exodus 1:8, *"who didn't know Joseph"*, is the mirror of this verse
 - The eleven brothers — [[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Dan (person)]],
-  [[Naphtali]], [[Gad]], [[Asher]], [[Issachar]], [[Zebulun]], [[Benjamin]] — **who carry their
+  [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Issachar]], [[Zebulun]], [[Benjamin]] — **who carry their
   father's body themselves** (50:12–13) **and then, within two verses, decide their brother has been
   waiting seventeen years to kill them.** They send a message rather than come, quote a command from
   Jacob that Genesis never records, and fall down offering themselves as slaves

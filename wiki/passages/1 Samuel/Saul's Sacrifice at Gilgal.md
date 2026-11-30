@@ -56,7 +56,7 @@ Philistines. The people are called out after Saul to [[Gilgal]] (3–4).
 [[The Philistines]] muster thirty thousand chariots, six thousand horsemen, and foot soldiers *as the sand which is
 on the seashore*, and camp at Michmash, *eastward of* [[Beth Aven]] (5), in the position Saul had held. Israel's
 men see they are *in trouble*. They hide in caves, thickets, rocks, tombs, and pits, and some cross [[The Jordan]]
-to the land of [[Gad]] and [[Gilead]]. Saul is still at Gilgal, and the people with him *followed him trembling*
+to the land of [[Gad (son of Jacob)]] and [[Gilead]]. Saul is still at Gilgal, and the people with him *followed him trembling*
 (6–7).
 
 He waits *seven days, according to the time set by* [[Samuel]]. Samuel does not come, and the people are scattering
@@ -241,7 +241,7 @@ Amalek, end Saul's dynasty and then his reign.
 - [[Geba]] — the Philistine garrison struck by Jonathan (13:3)
 - [[Beth Aven]] — the Philistine camp is *eastward of* it (13:5)
 - [[The Jordan]] — some Hebrews cross it (13:7)
-- [[Gad]] and [[Gilead]] — *the land of Gad and Gilead*, where they go (13:7)
+- [[Gad (son of Jacob)]] and [[Gilead]] — *the land of Gad and Gilead*, where they go (13:7)
 
 ## Themes
 - [[Law and Obedience]] — *You have not kept the commandment of Yahweh* (13:13–14)
@@ -276,7 +276,7 @@ Amalek, end Saul's dynasty and then his reign.
 **Judgment calls.** The pericope runs 13:1–15 as planned; 13:16 shifts to the Philistine raiders and the lack of
 smiths, the next box. Verse 1 is kept with the pericope as the opening of Saul's reign. [[Jonathan (son of Saul)]]
 gets a page, qualified because [[Jonathan (son of Gershom)]] already exists. [[Michmash]] gets a page. *The Mount
-of Bethel* is filed under [[Bethel]], and *the land of Gad* under [[Gad]], the existing page for the son of Jacob
+of Bethel* is filed under [[Bethel]], and *the land of Gad* under [[Gad (son of Jacob)]], the existing page for the son of Jacob
 and his tribe. *The Hebrews* get no page. [[David]] is linked as the referent of 13:14, though the chapter does not
 name him. Two new connections: [[You Have Done Foolishly - Saul at Gilgal and David at the Census]] and
 [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]].

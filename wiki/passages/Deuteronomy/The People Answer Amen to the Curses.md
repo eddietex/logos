@@ -65,7 +65,7 @@ Complete unit, copied from stored WEB:
 - [[Moses]] — commands the ceremony.
 - [[God]] — Yahweh, whose covenant standards the people acknowledge.
 - Gerizim’s tribal groups: [[Simeon]], [[Levi]], [[Judah]], [[Issachar]], [[Joseph]], and [[Benjamin]].
-- Ebal’s tribal groups: [[Reuben]], [[Gad]], [[Asher]], [[Zebulun]], [[Dan (person)]], and [[Naphtali]].
+- Ebal’s tribal groups: [[Reuben]], [[Gad (son of Jacob)]], [[Asher]], [[Zebulun]], [[Dan (person)]], and [[Naphtali]].
 - These ancestral names designate communities; the patriarchs are not present. The Levites speak,
   and all the people answer; unnamed offenders are legal categories, not new named persons.
 

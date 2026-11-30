@@ -170,7 +170,7 @@ Israel"***, and the child that blessing produces is Obed, David's grandfather, o
 - *"Yahweh saw that Leah was hated, and he opened her womb"* — Genesis 29:31,
   [[The Birth of Jacob's Children]]
 - Bears and names [[Reuben]], [[Simeon]], [[Levi]], [[Judah]]; then stops bearing — Genesis 29:32–35
-- Gives [[Zilpah]] to Jacob and names her two sons, [[Gad]] and [[Asher]] — Genesis 30:9–13
+- Gives [[Zilpah]] to Jacob and names her two sons, [[Gad (son of Jacob)]] and [[Asher]] — Genesis 30:9–13
 - The mandrakes; *"Is it a small matter that you have taken away my husband?"*; *"I have surely hired
   you"* — Genesis 30:14–16
 - *"God listened to Leah"*; [[Issachar]] and [[Zebulun]] — Genesis 30:17–20
@@ -252,7 +252,7 @@ Israel"***, and the child that blessing produces is Obed, David's grandfather, o
 - [[Dinah]] — her daughter, and the only one of Jacob's daughters the Bible names; Genesis identifies
   her through Leah both at her birth (30:21) and at Genesis 34:1, and counts her among Leah's
   children at 46:15
-- [[Gad]] and [[Asher]] — Zilpah's sons, borne for her and named by her
+- [[Gad (son of Jacob)]] and [[Asher]] — Zilpah's sons, borne for her and named by her
 
 ## Themes associated
 

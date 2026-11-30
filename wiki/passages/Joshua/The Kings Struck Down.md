@@ -49,7 +49,7 @@ thirty-one* (9–24).
 - [[Sihon]] — king of the Amorites at Heshbon (2–3).
 - [[Og]] — king of Bashan, of the remnant of the Rephaim (4–5).
 - [[The Rephaim]] — Og's people (4).
-- [[Reuben]], [[Gad]], and [[Manasseh]] — the tribes that received the east bank (6), not the
+- [[Reuben]], [[Gad (son of Jacob)]], and [[Manasseh]] — the tribes that received the east bank (6), not the
   patriarchs.
 - The western kings, where the wiki already has a page for them:
   - [[King of Jericho (of Joshua's time)]] and [[King of Ai (of Joshua's time)]] (9).

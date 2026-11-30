@@ -51,7 +51,7 @@ Copied verbatim from stored WEB, raw/bible/Joshua.md.
 - [[Moses]] — named four times, as the one whose word binds the eastern tribes (13–15) and the
   measure of the obedience and presence the people promise (17).
 - [[Reuben]] — *the Reubenites* (12), the tribe, not the patriarch.
-- [[Gad]] — *the Gadites* (12), the tribe, not the patriarch.
+- [[Gad (son of Jacob)]] — *the Gadites* (12), the tribe, not the patriarch.
 - [[Manasseh]] — *the half-tribe of Manasseh* (12), the eastern half of the tribe.
 
 ## Places

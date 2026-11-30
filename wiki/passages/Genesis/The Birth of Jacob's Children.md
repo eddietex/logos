@@ -278,7 +278,7 @@ the margin) — **and *Gad*.** ***Gād*** is the ordinary Hebrew noun for *luck*
 also **the name of a deity**: Isaiah 65:11 arraigns those *"who prepare a table for **Fortune**"*, where
 the Hebrew is *Gad*. **Genesis records the exclamation and does not comment**, and the wiki notes only
 that this is the one tribal name in the list glossed by a word the prophets later have to argue with.
-See [[Gad]].
+See [[Gad (son of Jacob)]].
 
 ***"Happy am I, for the daughters will call me happy."*** ***Bəʾošrî… ʾiššərûnî*** — ***ʾāšar*** — **and
 *Asher*.** **The two names of this pair are the only ones in the twelve with no divine name and no
@@ -536,7 +536,7 @@ declines to connect them.**
   sister. The tribe's later migration gives its name to the city at 14:14.
 - [[Naphtali]] — *my wrestlings*; named in the sentence that pairs ***ʾĕlōhîm*** with a claim to have
   **prevailed**, two chapters before his father is renamed in a sentence that does the same.
-- [[Gad]] — *fortune*; **the one tribal name in the list glossed by a word Isaiah 65:11 has to argue
+- [[Gad (son of Jacob)]] — *fortune*; **the one tribal name in the list glossed by a word Isaiah 65:11 has to argue
   with**, where *Gad* is a deity with a table set for him.
 - [[Asher]] — *happy*; named from a village's future opinion rather than from anything God is said to
   have done.
@@ -707,7 +707,7 @@ twelve tribes of Israel are born outside the land**, in a country the book never
   that her name is the feminine of *Dan*, that Genesis glosses *Dan* four verses earlier, and that
   *ḥerpâ* at 30:23 recurs in Genesis only at 34:14.
 - **On what was created.** **Twelve person pages** — [[Reuben]], [[Simeon]], [[Levi]], [[Judah]],
-  [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Issachar]], [[Zebulun]], [[Dinah]], [[Joseph]] —
+  [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Issachar]], [[Zebulun]], [[Dinah]], [[Joseph]] —
   on the wiki's standing practice of giving a page to anyone Genesis names, and because eleven of them
   are tribes. **[[Dan (person)]] takes the qualifier because [[Dan (city)]] already exists**, per the
   person/place collision rule in `AGENTS.md`. **One theme page**, [[Names and Naming]]: Genesis glosses

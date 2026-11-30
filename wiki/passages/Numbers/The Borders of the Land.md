@@ -57,7 +57,7 @@ conquest or a record of fields already allocated.
 | [[Ahihud]] | Shelomi | [[Asher]] | 27 |
 | [[Pedahel]] | Ammihud | [[Naphtali]] | 28 |
 
-The tribal names refer to descendants: [[Judah]], [[Joseph]], [[Reuben]], and [[Gad]] also
+The tribal names refer to descendants: [[Judah]], [[Joseph]], [[Reuben]], and [[Gad (son of Jacob)]] also
 frame the list and its exceptions. Fathers other than the existing [[Nun]] page are recorded
 as patronymics here; the chapter gives them no actions. The two Ammihud references do not
 establish that Shemuel and Pedahel share a father.

@@ -35,5 +35,5 @@ Source: stored WEB Deuteronomy 4:41–43.
 - [[Gilead]] · [[The Jordan]]
 
 ## Events here
-- [[Moses]] designates this city for the descendants of [[Gad]]. No individual
+- [[Moses]] designates this city for the descendants of [[Gad (son of Jacob)]]. No individual
   refuge case is narrated; see [[Three Cities Beyond the Jordan]].

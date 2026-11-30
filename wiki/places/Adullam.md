@@ -7,6 +7,19 @@ tags: [place]
 
 ## Overview
 
+### The cave — 1 Samuel 22:1–2
+
+*David therefore departed from there, and escaped to the cave of Adullam*, *məʿāraṯ ʿăḏullām* (22:1 WLC). From Gath he
+comes back into Judah's Shephelah. His family comes to him: *his brothers and all his father's house … went down there
+to him* (22:1). Then about four hundred others, *in distress*, *in debt*, and *discontented*, gather to him, and he
+becomes their captain (22:2). The verb is *went down*, *wayyērəḏû*, the same verb used when Judah *went down from his
+brothers* to Adullam in Genesis 38:1. There Judah left his brothers. Here David's brothers come to him. The wiki notes
+the echo, which rests only on place and verb. Whether *the stronghold* of 22:4–5 is the cave itself is not said.
+2 Samuel 23:13–14 and 1 Chronicles 11:15 put the cave and *the stronghold* together (WEB checked at bible-api.com,
+2026-11-30; not yet ingested). See [[The Cave of Adullam]] and [[David's Men]].
+
+Source: stored WEB Genesis 38:1; 1 Samuel 22:1–5. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Judah’s cities — Joshua 15:20–63
 
 Listed in the first lowland group (35). This is the Shephelah setting the page already gives for Genesis 38, now as one of Judah's allotted towns.
@@ -49,6 +62,7 @@ which preserves the name.
 
 ## Appears in
 
+- [[The Cave of Adullam]] — 1 Samuel 22:1–2; David escapes here; his family and the four hundred come to him.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[Judah and Tamar]] — Genesis 38:1, 12, 20; where Judah settles, where [[Hirah the Adullamite]] is
   from, and where the marriage to [[Shua's Daughter]] takes place
@@ -61,11 +75,13 @@ which preserves the name.
 - [[Enaim]] — on the road between them
 - [[Hebron]] — the highland town the household was settled at, which he came down from
 - [[Canaan]] — the land he moves into the middle of
+- [[Mizpeh (Moab)]] — where David goes next, to lodge his parents (22:3)
+- [[The Forest of Hereth]] — where Gad sends him in Judah (22:5)
 
 ## Events here
 
 - Judah leaves his brothers and takes up with an Adullamite — Genesis 38:1
 - He marries [[Shua's Daughter]] and fathers [[Er]], [[Onan]], and [[Shelah (son of Judah)]] —
   Genesis 38:2–5
-- David's cave and his four hundred men — 1 Samuel 22:1–2 *(not yet ingested)*
+- David's cave and his four hundred men — 1 Samuel 22:1–2, [[The Cave of Adullam]]
 - Its king counted (12:15); no battle narrated.

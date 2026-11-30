@@ -519,7 +519,7 @@ tent and a curse on his grandson.** The chapter closes on ten men relaxing for t
   chapter does not so much as name him; **Judah's pledge occupies the space his would have.** He is
   seated first at 43:33, *"the firstborn according to his birthright"* — **a birthright the narrative
   has already transferred** (and which 49:3–4 will formally strip)
-- [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Issachar]], [[Zebulun]] — **the
+- [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Issachar]], [[Zebulun]] — **the
   plural again**, speaking once as a group at 43:7 and once at 43:19–22, **and then seated as
   individuals by a man who knows exactly what order they were born in.** Verse 33's *"the men
   marveled one with another"* is the whole of their inner life in this chapter

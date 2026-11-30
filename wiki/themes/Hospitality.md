@@ -6,6 +6,12 @@ tags: [theme]
 
 ## Definition / overview
 
+### A foreign king keeps David's parents — 1 Samuel 22:3–4
+
+Achish refused David his house (21:15). The king of Moab takes in David's father and mother, and *they lived with him
+all the time that David was in the stronghold* (22:4). The text gives no reason. See [[The Cave of Adullam]] and
+[[King of Moab (of David's time)]]. Source: stored WEB 1 Samuel 21:15; 22:3–4.
+
 ### *Should this fellow come into my house?* — 1 Samuel 21:15
 
 Hospitality refused. At Nob a priest fed the fugitive the only bread he had (21:6). At Gath the king will not let the
@@ -259,6 +265,7 @@ Reuel's house took in Moses at Exodus 2:20, and here Moses invites Reuel's son i
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:3–4; the king of Moab keeps Jesse and his wife.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:15; *Should this fellow come into my house?*; refuge refused.
 - [[David at Nob]] — 1 Samuel 21:1–6; Ahimelech feeds a lone, unarmed fugitive with the sanctuary's replaced show bread.
 - [[Saul Comes to the Seer]] — 1 Samuel 9:19–24; the stranger seated at the head of thirty guests and given the reserved portion.

@@ -870,7 +870,7 @@ merge, or reorder them freely.
 - [[Judah]]
 - [[Dan (person)]]
 - [[Naphtali]]
-- [[Gad]]
+- [[Gad (son of Jacob)]]
 - [[Asher]]
 - [[Issachar]]
 - [[Zebulun]]

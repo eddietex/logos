@@ -46,6 +46,10 @@ WLC of Genesis, Numbers, Deuteronomy, Joshua, and Judges the phrase occurs only 
 WEB translates it differently each time. Abimelech pays his men with silver from Baal Berith's house.
 Jephthah's men come to him, and the text does not say why.
 
+1 Samuel 22:2 gives David a band in the same circumstances, a man driven out who draws men from outside the order of
+the land. It uses a different verb and describes the men by their distress, debt, and bitterness, not as *empty*. See
+[[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]] and [[The Cave of Adullam]].
+
 **Where the threads part.** Ishmael is cast out and does not come back; God is *with the boy*
 (Genesis 21:20) and he becomes a nation elsewhere. Abimelech takes what he was not given and dies under
 a millstone. Jephthah is the excluded son who is called back, and he makes his return conditional:

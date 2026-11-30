@@ -77,7 +77,7 @@ Source: stored WEB, `raw/bible/Numbers.md`.
 - [[Nahshon]] — over the first army to move (14)
 - [[Gershon]] and [[Merari]] — their sons carry the tabernacle (17)
 - [[Kohath]] — his descendants carry the sanctuary (21)
-- [[Judah]], [[Issachar]], [[Zebulun]], [[Reuben]], [[Simeon]], [[Gad]], [[Ephraim]], [[Manasseh]], [[Benjamin]], [[Dan (person)]], [[Asher]], and [[Naphtali]] — the twelve tribes, in march order
+- [[Judah]], [[Issachar]], [[Zebulun]], [[Reuben]], [[Simeon]], [[Gad (son of Jacob)]], [[Ephraim]], [[Manasseh]], [[Benjamin]], [[Dan (person)]], [[Asher]], and [[Naphtali]] — the twelve tribes, in march order
 
 ## Places
 

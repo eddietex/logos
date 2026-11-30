@@ -433,6 +433,17 @@ heading of Psalm 34 attaches that psalm to it and calls the king *Abimelech*, th
 [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]] and
 [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
 
+[[The Cave of Adullam]] (22:1–5) gives the fugitive a following. David *escaped to the cave of Adullam*, back in
+Judah's Shephelah, and *his brothers and all his father's house … went down there to him* (22:1). Then *everyone who
+was in distress, everyone who was in debt, and everyone who was discontented, gathered themselves to him; and he became
+captain over them*, about four hundred men (22:2). The verb is the one the elders used when they gathered to demand a
+king (8:4), and *captain*, *śar*, was David's title under Saul (18:13). He takes his father and mother to the king of
+Moab at Mizpeh of Moab, *until I know what God will do for me* (22:3–4). The narrator gives no reason for Moab, though
+Ruth's genealogy supplies one. Then [[Gad (prophet)]], the first prophet named in the book apart from Samuel, tells him
+*Don't stay in the stronghold. Depart, and go into the land of Judah*, and David goes to the forest of Hereth (22:5).
+See [[David's Men]], [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]], and
+[[From Bethlehem to Moab - Elimelech's Household and David's Parents]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -490,7 +501,7 @@ merge, or reorder them freely.
 - [x] [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1–42
 - [x] [[David at Nob]] — 1 Samuel 21:1–9
 - [x] [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15
-- [ ] The Cave of Adullam — 1 Samuel 22:1–5
+- [x] [[The Cave of Adullam]] — 1 Samuel 22:1–5
 - [ ] Saul Kills the Priests of Nob — 1 Samuel 22:6–23
 - [ ] David Saves Keilah — 1 Samuel 23:1–14
 - [ ] Jonathan Strengthens David at Horesh — 1 Samuel 23:15–28
@@ -673,6 +684,14 @@ merge, or reorder them freely.
 - [[The Nations]] — Israel's anointed in refuge at a Philistine court (21:10–15)
 - [[Land and Sojourning]] — David's first flight out of Israel (21:10)
 - [[Hospitality]] — *Should this fellow come into my house?* (21:15)
+- [[Land and Sojourning]] — out of Judah to Moab, and *go into the land of Judah* (22:1–5)
+- [[The Poor and the Vulnerable]] — *in distress … in debt … discontented* (22:2)
+- [[Kingship and Empire]] — *he became captain over them* (22:2)
+- [[Brotherhood]] — *his brothers … went down there to him* (22:1)
+- [[Hospitality]] — the king of Moab keeps David's parents (22:3–4)
+- [[The Nations]] — Moab as refuge for the house of Jesse (22:3–4)
+- [[Providence]] — *until I know what God will do for me* (22:3)
+- [[Prophecy and Vision]] — *the prophet Gad* (22:5)
 
 ## Key people
 - [[Samuel]]
@@ -722,6 +741,9 @@ merge, or reorder them freely.
 - [[Ahimelech (son of Ahitub)]] — the priest at Nob; meets David trembling, gives him the replaced show bread on condition of sexual purity, and gives him Goliath's sword (21:1–9)
 - [[Doeg]] — *Doeg the Edomite*, *the best of the herdsmen who belonged to Saul*, silently present and *detained before Yahweh* at Nob (21:7)
 - [[Achish (son of Maoch)]] — *the king of Gath*, before whom David pretends to be mad; *Do I lack madmen?* (21:10–15)
+- [[David's Men]] — the distressed, indebted, and discontented who gather to David at Adullam, about four hundred (22:2)
+- [[King of Moab (of David's time)]] — keeps David's father and mother at Mizpeh of Moab (22:3–4)
+- [[Gad (prophet)]] — *the prophet Gad*; sends David out of the stronghold into Judah (22:5)
 
 ## Key places
 - [[Shiloh]]
@@ -769,3 +791,6 @@ merge, or reorder them freely.
 - [[Naioth]] and [[Secu]] — *Naioth in Ramah*, where David stays with Samuel (19:18–23) and from which he flees to Jonathan (20:1), and *the great well that is in Secu*, where Saul asks the way (19:22)
 - [[The Stone Ezel]] — the landmark in the field where David hides and waits for Jonathan's arrow signal (20:19)
 - [[Nob]] — the sanctuary town of Ahimelech, the show bread, the ephod, and Goliath's sword, where Doeg is *detained before Yahweh* (21:1–9)
+- [[Adullam]] — *the cave of Adullam*, where David's family and the four hundred come to him (22:1–2)
+- [[Mizpeh (Moab)]] and [[Moab (place)]] — where David leaves his parents with the king of Moab (22:3–4)
+- [[The Forest of Hereth]] — where David goes in Judah at Gad's word (22:5)

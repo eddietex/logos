@@ -56,7 +56,7 @@ Full pericope, WEB, copied from the stored source:
 - [[Joseph]] — His house retains its northern borders (5). This is the collective territory of his descendants, not the patriarch’s personal residence.
 - [[Ephraim]] — Included within the house of Joseph whose northern borders remain in place (5; compare 17:17). Ephraim is not separately named in this unit.
 - [[Manasseh]] — The eastern half-tribe retains Moses’ grant (7); the house of Joseph retains its northern borders (5). The corporate descendants, not the patriarch, are meant.
-- [[Gad]] — The descendant tribe already has its inheritance east of the Jordan through Moses and receives no new western lot here (7).
+- [[Gad (son of Jacob)]] — The descendant tribe already has its inheritance east of the Jordan through Moses and receives no new western lot here (7).
 - [[Reuben]] — The descendant tribe’s eastern inheritance through Moses is confirmed as already received (7), outside the seven new portions.
 - [[Levi]] — The Levites have no portion among the seven because Yahweh’s priesthood is their inheritance (7). This collective description does not explain the internal priest/Levite distinctions of Numbers 18:1–7; Joshua 14:4 already allows cities and surrounding land.
 

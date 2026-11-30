@@ -504,7 +504,7 @@ five.**
 - [[Er]] and [[Onan]] — **listed and then subtracted**: *"but Er and Onan died in the land of
   Canaan"* (46:12). **The only deaths the register reports**
 - [[Reuben]] — ***"Jacob's firstborn"*** (46:8), **stated plainly for the last time**
-- [[Simeon]], [[Levi]], [[Issachar]], [[Zebulun]], [[Gad]], [[Asher]], [[Dan (person)]],
+- [[Simeon]], [[Levi]], [[Issachar]], [[Zebulun]], [[Gad (son of Jacob)]], [[Asher]], [[Dan (person)]],
   [[Naphtali]], [[Benjamin]] — **each named with his sons and nothing else.** [[Dan (person)]] has
   one son to [[Benjamin]]'s ten; **the tribe that will be the larger of the two in Numbers gets the
   shorter entry here**

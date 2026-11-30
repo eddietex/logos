@@ -38,7 +38,7 @@ on both sides of the Jordan and locates the departure at Shiloh in Canaan, towar
 - [[God]] — Yahweh gives the brothers rest and remains the object of wholehearted service.
 - [[Joshua (son of Nun)]] — commends, exhorts, blesses, and dismisses the eastern tribes.
 - [[Moses]] — remembered giver of the eastern grant and mediator of the continuing command.
-- [[Reuben]], [[Gad]], and [[Manasseh]] — their descendants are addressed, not the patriarchs.
+- [[Reuben]], [[Gad (son of Jacob)]], and [[Manasseh]] — their descendants are addressed, not the patriarchs.
 - [[Jacob]] — the children of Israel are the collective descendants, not Jacob personally.
 
 ## Places

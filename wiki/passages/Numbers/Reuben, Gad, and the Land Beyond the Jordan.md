@@ -65,7 +65,7 @@ Copied verbatim from stored WEB, raw/bible/Numbers.md.
 
 - [[Reuben]] — the tribe, joint petitioner for the eastern land (1–5); later named second, after Gad,
   through most of the chapter (2, 6, 25, 29, 31, 33); builds and renames six towns (37–38).
-- [[Gad]] — the tribe, joint petitioner, named first from verse 2 on; builds eight towns (34–36).
+- [[Gad (son of Jacob)]] — the tribe, joint petitioner, named first from verse 2 on; builds eight towns (34–36).
 - [[Manasseh]] — *the half-tribe of Manasseh the son of Joseph*, given land without having asked (33).
 - [[Machir]] — his children take Gilead and dispossess the Amorites; Moses gives Gilead to Machir (39–40).
 - [[Jair (son of Manasseh)]] — takes villages and calls them Havvoth Jair (41).

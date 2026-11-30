@@ -45,7 +45,7 @@ Proverbs 23:18.** **The phrase means *later on*, and its weight comes entirely f
 **Genesis 49:1 is the first of about thirteen occurrences in the Old Testament, and the plainest.**
 [[Jacob]] means the tribal future — what will happen to the twelve when they are peoples rather than
 men — **and everything the poem then says is territorial, military and political.** [[Zebulun]] gets
-a coastline, [[Issachar]] gets a corvée, [[Gad]] gets raiders. **There is no world to come in it.**
+a coastline, [[Issachar]] gets a corvée, [[Gad (son of Jacob)]] gets raiders. **There is no world to come in it.**
 
 **Two features of the Torah's use are worth holding onto.** **First, it is rare**: three occurrences
 outside Genesis (Numbers 24:14; Deuteronomy 4:30; 31:29), **all of them in speeches and none in

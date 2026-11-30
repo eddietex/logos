@@ -6019,7 +6019,7 @@ Adonijah, where the later books state the political meaning Genesis withholds).
 
 **Updated (44).** People (21): [[Jacob]], [[Rachel]], [[Isaac]], [[Esau]], [[Reuben]], [[Bilhah]],
 [[Rebekah]], [[God]] (a new per-pericope section), [[Leah]], [[Zilpah]], [[Simeon]], [[Levi]],
-[[Judah]], [[Joseph]], [[Issachar]], [[Zebulun]], [[Dan (person)]], [[Naphtali]], [[Gad]],
+[[Judah]], [[Joseph]], [[Issachar]], [[Zebulun]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]],
 [[Asher]] — the last ten mostly for the roster at 35:23–26, the Bible's first complete list of the
 twelve. Places (7): [[Bethel]], [[Shechem (city)]], [[Mamre (place)]], [[Hebron]], [[Machpelah]],
 [[Canaan]], [[Aram Naharaim]]. Themes (17): [[Idolatry]], [[Names and Naming]],
@@ -6244,7 +6244,7 @@ Stephen a motive.
 
 **Revised.** People: [[Joseph]], [[Jacob]], [[Reuben]], [[Judah]] (new pericope sections, timelines,
 appears-in); [[Bilhah]], [[Zilpah]] (new pericope sections — 37:2 is the verse the Genesis 35 entry
-pointed forward to); [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Rachel]], [[Leah]],
+pointed forward to); [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Rachel]], [[Leah]],
 [[Benjamin]], [[Dinah]], [[Ishmael]], [[Keturah]]. Places: [[Shechem (city)]], [[Hebron]],
 [[Canaan]], [[Egypt]], [[Gilead]], [[Midian]], [[Sheol]] (the last of which had cited 37:35 in prose
 since the Job ingests but had no Genesis entry; **it is the word's first occurrence in the Bible**).
@@ -6306,7 +6306,7 @@ book page's Joseph-cycle overview, and all five indexes.
 - **[[Simeon]] and [[Levi]] were not given appears-in entries**, although their chapter is the reason
   Shechem is a strange errand. They are not named in Genesis 37; the observation lives on the passage
   page and on [[Shechem (city)]] instead.
-- **The four sons of the slave women did get entries** — [[Dan (person)]], [[Naphtali]], [[Gad]],
+- **The four sons of the slave women did get entries** — [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]],
   [[Asher]] — even though they too are unnamed, because 37:2 identifies them collectively as the
   subject of the *evil report*, which is the only grievance the chapter names between Joseph and any
   particular brothers.
@@ -7072,7 +7072,7 @@ rather than replacing it.
 ### Pages revised (49)
 
 - **People (15)**: [[Joseph]], [[Jacob]], [[Benjamin]], [[Reuben]], [[Simeon]], [[Judah]] in full;
-  [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Issachar]], [[Zebulun]] with the
+  [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Issachar]], [[Zebulun]] with the
   shared entry the chapter's grammar actually warrants — **the ten act and speak only as a plural, and
   the confession of 42:21 is attributed to no one**; plus [[Pharaoh (of Joseph's time)]] and [[God]].
   The `(not yet ingested)` markers pointing at 42 on Joseph, Jacob, Benjamin, Reuben, Simeon and Judah
@@ -7398,7 +7398,7 @@ serve the sentence — ***taḥat hannaʿar***, *instead of the boy*, the prepos
 - **People (17)**: [[Judah]] (new pericope section — the speech, the confession, the substitution),
   [[Joseph]], [[Benjamin]], [[Joseph's Steward]] (new section on the ruling at 44:10), [[Jacob]],
   [[Reuben]], [[Rachel]], [[Simeon]], [[God]], [[Pharaoh (of Joseph's time)]], and the seven who act
-  only as a plural — [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Issachar]],
+  only as a plural — [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Issachar]],
   [[Zebulun]].
 - **Places (3)**: [[Egypt]], [[Canaan]], [[Sheol]].
 - **Themes (17)**: [[Testing]], [[Mediation and Advocacy]], [[Guilt and Conscience]],
@@ -8213,7 +8213,7 @@ decide.** **It records that all four have been read messianically and does not a
 either.** Filed as [[The Scepter and Shiloh - Genesis 49.10 and Its Readings]].
 
 **4. 49:18 is the first *yəšûʿâ* in the Bible, and it interrupts.** Five words, first person,
-addressed to God, between [[Dan (person)]]'s serpent and [[Gad]]'s raiders — **the only prayer in the
+addressed to God, between [[Dan (person)]]'s serpent and [[Gad (son of Jacob)]]'s raiders — **the only prayer in the
 chapter and the only occurrence of the name *Yahweh* in it.** **Three placements are on record** (it
 belongs to Dan's saying; it divides the poem at its midpoint; it is unplaced), **and the wiki adopts
 none.** The noun is the root of *Joshua*, *Isaiah*, *Hosea* and *Jesus*, and Psalm 119:166 is close
@@ -8294,7 +8294,7 @@ Both were filed onto [[Buried at Machpelah - The Six Graves of Genesis]] and
 [[Jacob's Blessing and the Blessing of Moses - Genesis 49 and Deuteronomy 33]].
 
 **Revised — people (20):** all twelve sons — [[Reuben]], [[Simeon]], [[Levi]], [[Judah]],
-[[Zebulun]], [[Issachar]], [[Dan (person)]], [[Gad]], [[Asher]], [[Naphtali]], [[Joseph]],
+[[Zebulun]], [[Issachar]], [[Dan (person)]], [[Gad (son of Jacob)]], [[Asher]], [[Naphtali]], [[Joseph]],
 [[Benjamin]] — plus [[Jacob]], [[Leah]], [[Rebekah]], [[Abraham]], [[Sarah]], [[Isaac]],
 [[Ephron the Hittite]] and [[The Children of Heth]]. **Fifteen of those pages gained a
 `### In this pericope — Genesis 49` section**, carved out of the `### What is still ahead` material
@@ -28862,7 +28862,7 @@ wheat harvest; the derivation of *tôrâ* from *hôrâ*; the grouping of program
 Unattended run. Created [[Saul's Sacrifice at Gilgal]], [[Jonathan (son of Saul)]], [[Michmash]], and the
 connections [[You Have Done Foolishly - Saul at Gilgal and David at the Census]] and
 [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]]. Revised [[1 Samuel]] (box checked; overview
-paragraph; key themes, people, and places), [[Saul]], [[Samuel]], [[David]], [[The Philistines]], [[Gad]], and
+paragraph; key themes, people, and places), [[Saul]], [[Samuel]], [[David]], [[The Philistines]], [[Gad (son of Jacob)]], and
 [[Jonathan (son of Gershom)]] (related-people line only); the places [[Gilgal]], [[Geba]], [[Beth Aven]],
 [[Bethel]], [[Gibeah (Benjamin)]], [[Gilead]], and [[The Jordan]]; and eight themes: [[Law and Obedience]],
 [[Sacrifice and Offering]], [[Priesthood]], [[Kingship and Empire]], [[Folly]], [[Call and Election]], [[War]],
@@ -28873,7 +28873,7 @@ Index I-N and T-Z (one new row each), and the dashboard counts. Frontmatter tota
 
 Judgment calls: the boundary 13:1–15 stands, with the regnal formula of 13:1 kept as the pericope's opening.
 Jonathan's page is qualified *(son of Saul)* because [[Jonathan (son of Gershom)]] exists. *The Mount of Bethel* is
-filed under [[Bethel]] and *the land of Gad* under [[Gad]]; *the Hebrews* get no page. [[David]] is linked as the
+filed under [[Bethel]] and *the land of Gad* under [[Gad (son of Jacob)]]; *the Hebrews* get no page. [[David]] is linked as the
 referent of 13:14, though the chapter does not name him. The malformed places-index row for [[Gilgal]] (noted in
 the two previous entries) was extended again; its leading Joshua 5 text, displaced while appending, was restored
 into the summary cell, and the row still needs a rebuild in a lint pass. [[Priesthood]]'s existing statement that
@@ -29826,3 +29826,50 @@ Deuteronomy 6:9; 11:20; 28:28, 34; Joshua 11:22; Ruth 4:1, 11; 1 Samuel 5:8–9;
 Link check: `scripts/link-check.sh` ran check 1 with no findings, then stopped at line 64 (`declare: -A: invalid
 option`; macOS bash 3.2). Both checks were then run through a line-for-line Python port: no wrapped links, no dangling
 links, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 22.1-5 — The Cave of Adullam
+
+Unattended run (`/ingest auto`). Created [[The Cave of Adullam]]; people [[Gad (prophet)]],
+[[King of Moab (of David's time)]], and [[David's Men]]; places [[Mizpeh (Moab)]] and [[The Forest of Hereth]];
+connections [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]] and
+[[From Bethlehem to Moab - Elimelech's Household and David's Parents]]. Renamed `Gad` to [[Gad (son of Jacob)]] and
+qualified its inbound links in 53 files, this log included. Revised [[1 Samuel]] (overview paragraph, box checked, key
+themes, people, and places); people [[David]], [[Jesse]], [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]],
+[[Shammah (son of Jesse)]], and [[Gad (son of Jacob)]] (namesake note); places [[Adullam]], [[Moab (place)]], and
+[[Mizpeh]] (related place); themes [[Land and Sojourning]], [[The Poor and the Vulnerable]], [[Kingship and Empire]],
+[[Prophecy and Vision]], [[Providence]], [[Hospitality]], [[The Nations]], and [[Brotherhood]]; connections
+[[Moab and Ammon - The Two Nations Born in the Cave]], [[The Son of Another Woman - Ishmael, Abimelech, and Jephthah]],
+[[Honor Your Father and Mother - Exodus 20 and Ephesians 6]], and
+[[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]. Also `wiki/books/index.md` (36 / 47), People Index A-E
+(one new row, three revised), F-M (two new, one revised), N-Z (one revised), `wiki/places/index.md` (two new, two
+revised), `wiki/themes/index.md` (eight rows), Connections Index D-H (two new, one revised), I-N and O-S (one and two
+revised), and `wiki/index.md`. Frontmatter totals: 522 passages, 406 people, 625 places, 88 themes, 983 connections.
+
+Judgment calls: the boundary 22:1–5 stands; 22:6 turns to Saul at Gibeah and opens the next pericope. The prophet's
+name collides with Jacob's son, so both person pages are qualified, following the `Rekem` and `Jonathan` precedents for
+people. `Mizpeh of Moab` is [[Mizpeh (Moab)]], and the existing bare [[Mizpeh]] of Benjamin keeps its name, as it did
+when the other Mizpahs were qualified. The king of Moab is qualified by period, under the convention for unnamed
+figures known by title. [[David's Men]] is a group page, like [[Band of Prophets (of Samuel's time)]], because the band
+acts as one body through chapters 23–30. No pages for David's unnamed mother, for *the stronghold* (unlocated, and the
+text does not say whether it is Adullam or a place in Moab), or for *the land of Judah* as a territory. Two new
+connections: the gathering of outcasts (Judges 9:4; 11:3; 1 Samuel 8:4; 22:2; 30:22) and the Bethlehem-to-Moab
+parallel (Ruth 1; 4; 1 Samuel 22:3–4). The verbal links to Genesis 38:1 (*went down*, Adullam) and to 1 Samuel 8:4
+(the hithpael of *qāḇaṣ*) are recorded on the pages as echoes, not as claims about the author's intent.
+
+Recorded, not resolved: where *the stronghold* is (22:4–5 against 2 Samuel 23:13–14 and 1 Chronicles 11:15); why
+David chose Moab (Ruth's genealogy, Saul's war with Moab, or neither) and the later tradition that the king of Moab
+killed David's parents (recalled, not checked); why the brothers came; David's men described by their need (22:2) and
+as *wicked men and worthless fellows* (30:22); and which cave the headings of Psalms 57 and 142 mean (Adullam, 22:1, or
+En Gedi, 24:3).
+
+Sources: 1 Samuel 22:1–6 from stored WEB, with the not-yet-ingested 1 Samuel 22:11, 16; 23:1, 13; 24:3; 25:13; 27:2–3;
+30:21–22. Comparisons from stored WEB Genesis 30:11; 38:1; Exodus 20:12; Deuteronomy 23:3; Joshua 15:35; Judges 3:14;
+9:4; 11:1–11; 18:25; Ruth 1:1–6; 3:18; 4:10, 17–22; 1 Samuel 1:10; 2:8; 7:7; 8:4–5; 14:47; 15:35; 16:13; 17:12, 28;
+18:13; 20:27–31; 21:1, 15. Hebrew from the WLC (OpenScriptures morphhb), files `1Sam`, `Judg`, and `Ps`, downloaded
+2026-11-30; occurrence claims cover those files only. 2 Samuel 23:13–14; 24:11; 1 Chronicles 11:15; 12:8; 29:29; and
+Psalm 142:1 checked at bible-api.com (`translation=web`), 2026-11-30. 2 Samuel 2:3; 8:2; 23:15–17; 2 Chronicles 29:25;
+and the Jewish tradition about David's parents are recalled, not checked.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
+not-yet-started books.

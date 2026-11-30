@@ -54,7 +54,7 @@ plan for war (32–33). Reuben and Gad name the altar *A Witness Between Us that
   Shiloh (19), and his presence among Israel is what Phinehas concludes (31).
 - [[Phinehas (son of Eleazar)]] — leads the delegation and gives the verdict (13, 30–32).
 - [[Eleazar (son of Aaron)]] — named only as Phinehas's father, with the title *the priest* (13, 31).
-- [[Reuben]], [[Gad]], and [[Manasseh]] — their descendants build the altar and answer the charge.
+- [[Reuben]], [[Gad (son of Jacob)]], and [[Manasseh]] — their descendants build the altar and answer the charge.
   The patriarchs themselves do not act.
 - [[Achan]] — *the son of Zerah*, recalled as the man who *didn't perish alone* (20).
 - [[Zerah]] — named as Achan's ancestor in the shortened patronymic of 20.

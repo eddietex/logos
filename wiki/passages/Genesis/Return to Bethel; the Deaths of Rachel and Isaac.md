@@ -483,7 +483,7 @@ shown getting either of them back.
   verse exists and she is not in the chapter, and Genesis never narrates her death
 - [[Leah]], [[Zilpah]] — named in the roster as mothers of six and two of the twelve; neither speaks
 - [[Simeon]], [[Levi]], [[Judah]], [[Issachar]], [[Zebulun]], [[Joseph]], [[Dan (person)]],
-  [[Naphtali]], [[Gad]], [[Asher]] — listed at 35:23–26 in the Bible's first complete roster of the
+  [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]] — listed at 35:23–26 in the Bible's first complete roster of the
   twelve, ordered by mother rather than by age
 - [[Abraham]] — named twice: in the land promise God repeats (35:12) and in the sojourning at Hebron
   (35:27)
@@ -673,7 +673,7 @@ shown getting either of them back.
 - **On stale forward-reference markers cleared elsewhere in the wiki.** *(not yet ingested)* markers
   pointing at Genesis 35 were cleared on [[Bethel]], [[Shechem (city)]], [[Mamre (place)]],
   [[Rachel]], [[Jacob]], [[Isaac]], [[Esau]], [[Reuben]], [[Bilhah]], [[Zilpah]], [[Issachar]],
-  [[Zebulun]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Names and Naming]],
+  [[Zebulun]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Names and Naming]],
   [[The Trees of the Patriarchs]], and [[Sacrifice Before the Priesthood]].
 - **What was left for later pericopes.** Esau's *toledot* (36:1–43); Bilhah called a *wife* again
   (37:2); Jacob's own retelling of Rachel's death (48:7); Reuben's disinheriting, Rebekah's only

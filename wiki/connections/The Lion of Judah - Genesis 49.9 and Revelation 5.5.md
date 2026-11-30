@@ -13,7 +13,7 @@ tags: [connection]
 - Genesis 49:9 — *"Judah is a lion's cub. From the prey, my son, you have gone up. He stooped down,
   he crouched as a lion, as a lioness. Who will rouse him up?"*
 - Numbers 23:24; 24:9 — Balaam uses the same picture of Israel, the second time nearly word for word
-- Deuteronomy 33:20, 22 — Moses gives the lion to [[Gad]] and to [[Dan (person)]], not to [[Judah]]
+- Deuteronomy 33:20, 22 — Moses gives the lion to [[Gad (son of Jacob)]] and to [[Dan (person)]], not to [[Judah]]
 - Hosea 5:14 — *"I will be to Ephraim like a lion"* — God as the lion, and Judah's is the house he
   tears
 - Ezekiel 19:1–9 — a lament for the princes of Israel as a lioness and her cubs, taken in a pit
@@ -48,7 +48,7 @@ lion, as a lioness. Who shall rouse him up?"* — followed immediately by *"Bles
 blesses you"*, which is [[Abraham]]'s promise at 12:3. **A Mesopotamian diviner quotes Jacob's
 deathbed and Abram's call in consecutive lines, and Numbers does not say he knew he was doing it.**
 
-**Moses' blessing withholds the lion from Judah.** Deuteronomy 33 gives it to [[Gad]] (*"he dwells
+**Moses' blessing withholds the lion from Judah.** Deuteronomy 33 gives it to [[Gad (son of Jacob)]] (*"he dwells
 as a lioness"*, 33:20) and to [[Dan (person)]] (*"a lion's cub"*, 33:22), **and gives Judah four
 words about being heard and helped against his adversaries** (33:7). **The wiki records the
 reversal**: the tribe Genesis makes the lion is the one tribe Deuteronomy's blessing does not.

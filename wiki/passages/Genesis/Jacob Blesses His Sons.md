@@ -278,7 +278,7 @@ say.** Filed as [[I Have Waited for Your Salvation - The First Yeshuah in Script
 > **20** “Asher’s food will be rich. He will produce royal dainties.
 > **21** “Naphtali is a doe set free, who bears beautiful fawns.
 
-**[[Gad]]'s line is the densest wordplay in the Bible.** ***Gād gədûd yəgûdennû wəhûʾ yāgud ʿāqēb*** —
+**[[Gad (son of Jacob)]]'s line is the densest wordplay in the Bible.** ***Gād gədûd yəgûdennû wəhûʾ yāgud ʿāqēb*** —
 **five words, four of them built from the consonants of his name**, and the sense turns on itself:
 *raiders will raid him, and he will raid their heel*. **The tribe settles east of the Jordan, exposed
 on the frontier** (Numbers 32:34–36), **and 1 Chronicles 12:8 calls its men *"mighty men of valour …
@@ -432,7 +432,7 @@ face, wept on him, and kissed him"* (50:1) — **is the response 49:33 withholds
 | **49:14–15** | [[Issachar]] | 2 | strength spent on forced labour |
 | **49:16–17** | [[Dan (person)]] | 2 | a judge, and a snake on the path |
 | **49:18** | — | 1 | ***"I have waited for your salvation, Yahweh"*** |
-| **49:19** | [[Gad]] | 1 | four puns on his name in five words |
+| **49:19** | [[Gad (son of Jacob)]] | 1 | four puns on his name in five words |
 | **49:20** | [[Asher]] | 1 | rich food, royal dainties |
 | **49:21** | [[Naphtali]] | 1 | a doe set free |
 | **49:22–26** | [[Joseph]] | 5 | the archers, four titles of God, six blessings |
@@ -474,7 +474,7 @@ face, wept on him, and kissed him"* (50:1) — **is the response 49:33 withholds
   of the tribes of Israel"* (49:16) — **a maidservant's son told he counts.** Then the serpent on the
   trail (49:17): **the tribe of Samson, of the stolen shrine of Judges 18, and of one of Jeroboam's two
   calves — and the tribe Revelation 7:5–8 leaves out**
-- [[Gad]] — **five words, four of them puns on his name** (49:19), **and the only saying whose subject
+- [[Gad (son of Jacob)]] — **five words, four of them puns on his name** (49:19), **and the only saying whose subject
   is a raid.** ***ʿĀqēb***, *heel*, is the word of Jacob's own birth and his own name (25:26; 27:36)
 - [[Asher]] — **rich food and *royal dainties*** (49:20). **One line, no history, and Deuteronomy 33:24
   says the same thing as oil**
@@ -677,7 +677,7 @@ tree** — *a spreading terebinth putting forth goodly boughs* — **which requi
 
 **On the order of the twelve.** [[Leah]]'s six come first (49:3–15), **but with [[Zebulun]] ahead of
 [[Issachar]], reversing their birth order**; then the four sons of the maidservants in an alternating
-pattern — [[Dan (person)]] ([[Bilhah]]), [[Gad]] and [[Asher]] ([[Zilpah]]), [[Naphtali]] (Bilhah) —
+pattern — [[Dan (person)]] ([[Bilhah]]), [[Gad (son of Jacob)]] and [[Asher]] ([[Zilpah]]), [[Naphtali]] (Bilhah) —
 **which is neither the birth order nor the order by mother used at 35:23–26**; then [[Rachel]]'s two.
 **No arrangement Genesis has used before produces this sequence**, and **the poem's own logic — rank
 first, then the four short sayings, then the two long ones — accounts for it better than descent

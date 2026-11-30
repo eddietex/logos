@@ -43,4 +43,4 @@ Judges 11; it is given a voice. Source: stored WEB Judges 11:13–22.
 
 [[Land and Sojourning]] includes divine protection of other peoples’ land as well as Israel’s
 inheritance. [[Ammon]] preserves a boundary problem which the wiki should expose rather
-than solve by silently rewriting either source. See also [[Gad]] and [[The Nations]].
+than solve by silently rewriting either source. See also [[Gad (son of Jacob)]] and [[The Nations]].

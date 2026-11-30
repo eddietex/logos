@@ -83,7 +83,7 @@ in full. The rest of the unit is summarized above and in the table under Notes.
 - [[Aaron]] — named only as Ithamar's father (8)
 - [[Gershon]], [[Merari]], [[Kohath]] — the Levite houses, given two wagons, four wagons, and none (7–9)
 - [[Levi]] — the tribe that receives the wagons (5–6)
-- [[Judah]], [[Issachar]], [[Zebulun]], [[Reuben]], [[Simeon]], [[Gad]], [[Ephraim]], [[Manasseh]],
+- [[Judah]], [[Issachar]], [[Zebulun]], [[Reuben]], [[Simeon]], [[Gad (son of Jacob)]], [[Ephraim]], [[Manasseh]],
   [[Benjamin]], [[Dan (person)]], [[Asher]], [[Naphtali]] — the tribes in the order they give (12–83)
 - [[Cherubim]] — the two figures the voice comes from between (89)
 

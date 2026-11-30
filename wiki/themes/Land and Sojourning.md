@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### Out of Judah and back — 1 Samuel 22:1–5
+
+David returns from Gath to *the cave of Adullam* in Judah (22:1), then crosses to *Mizpeh of Moab* to leave his parents
+with its king (22:3–4). The prophet Gad sends him back: *Don't stay in the stronghold. Depart, and go into the land of
+Judah* (22:5). Leaving Judah was safer. Gad sends him back into his own tribe's land, where Saul can find him. See
+[[The Cave of Adullam]] and [[From Bethlehem to Moab - Elimelech's Household and David's Parents]]. Source: stored WEB
+1 Samuel 22:1–6.
+
 ### Out of the land *for fear of Saul* — 1 Samuel 21:10
 
 David's first flight takes him out of Israel. He goes from Nob to Gath, Philistine territory (21:10), before Adullam
@@ -1148,6 +1156,7 @@ and recites a father who *"lived there"* in Egypt, *wayyāgor*, as a sojourner (
 us"* (15). See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:1–15; Genesis 12:10.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:1–5; Adullam, Moab, and *go into the land of Judah*.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10; David's first flight out of the land, to Gath.
 - [[Boaz Redeems at the Gate]] — Ruth 4:3–10; Elimelech's parcel redeemed; *my own inheritance*; *the name of the dead on his inheritance*.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:11; *the land of your birth … a people that you didn't know*.

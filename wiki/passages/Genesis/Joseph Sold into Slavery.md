@@ -534,7 +534,7 @@ The descent that will become the Exodus starts as a freight consignment. See
 - [[Bilhah]], [[Zilpah]] — **called *his father's wives* at 37:2**, which is the third designation
   Genesis has used for them in three chapters: *concubine* (35:22), *servant* (35:25), *wife* (30:4;
   37:2). **The contradiction is flagged, not resolved.** Neither speaks
-- [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]] — **the sons of Bilhah and Zilpah**, named in
+- [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]] — **the sons of Bilhah and Zilpah**, named in
   37:2 only by their mothers, and the ones the *evil report* was about. **None of the four is named
   individually anywhere in the chapter**
 - [[Simeon]], [[Levi]] — not named, and their chapter is why Shechem is a strange place to send a boy

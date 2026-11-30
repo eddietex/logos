@@ -302,7 +302,25 @@ and David does not pray. The headings of Psalms 34 and 56 later make the scene a
 
 Source: stored WEB 1 Samuel 21:9–15; 22:1; 27:2–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *Captain over them* — 1 Samuel 22:1–5
+
+From Gath David *escaped to the cave of Adullam* (22:1), back in Judah's Shephelah. He is no longer alone. *His
+brothers and all his father's house* come down to him, and then *everyone who was in distress, everyone who was in
+debt, and everyone who was discontented*, about four hundred, *gathered themselves to him; and he became captain over
+them* (22:1–2). The title, *śar* (WLC), is the one Saul gave him when he sent him from court (18:13), and the verb is
+the one used for the elders who gathered to ask for a king (8:4). He takes his father and mother to the king of Moab,
+*until I know what God will do for me* (22:3), the first time he is shown caring for his parents. Then the prophet Gad
+tells him to leave *the stronghold* and *go into the land of Judah*, and he goes to the forest of Hereth (22:5). Here he
+receives a prophet's direction for the first time. See [[The Cave of Adullam]], [[David's Men]], [[Gad (prophet)]],
+[[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]], and
+[[From Bethlehem to Moab - Elimelech's Household and David's Parents]].
+
+Source: stored WEB 1 Samuel 8:4; 18:13; 21:15; 22:1–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 22:1–5 — escapes to the cave of Adullam; joined by his family and about four hundred distressed,
+  indebted, and discontented men, and becomes their captain; lodges his parents with the king of Moab; sent into Judah
+  by the prophet Gad. [[The Cave of Adullam]]
 - 1 Samuel 21:10–15 — flees to Achish of Gath; recognized as *the king of the land*; *very afraid*; feigns
   madness until Achish refuses him his house. [[David Feigns Madness at Gath]]
 - 1 Samuel 21:1–9 — arrives alone at Nob; deceives Ahimelech with a secret royal errand; declares three days' abstinence
@@ -343,6 +361,7 @@ Source: stored WEB 1 Samuel 21:9–15; 22:1; 27:2–6. Hebrew WLC (OpenScripture
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[The Cave of Adullam]] — 1 Samuel 22:1–5; the cave; *captain over* four hundred; his parents to Moab; Gad's word, and the forest of Hereth.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; flees to Achish; *the king of the land*; *very afraid*; scribbles on the gate and drools into his beard; refused.
 - [[David at Nob]] — 1 Samuel 21:1–9; flees to Nob alone; fabricates *the king's business*; receives the replaced show bread and Goliath's sword from Ahimelech while Doeg watches.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1–42; flees Naioth; *a step between me and death*; the new-moon test; perpetual covenant with Jonathan's house; bows three times and *wept the most*.
@@ -373,6 +392,9 @@ Source: stored WEB 1 Samuel 21:9–15; 22:1; 27:2–6. Hebrew WLC (OpenScripture
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[David's Men]] — the distressed, indebted, and discontented who gather to him, about four hundred (22:2)
+- [[Gad (prophet)]] — the prophet who sends him into Judah (22:5), and later *David's seer*
+- [[King of Moab (of David's time)]] — who keeps his father and mother (22:3–4)
 - [[Jonathan (son of Saul)]] — who loves him *as his own soul* and binds their houses in a covenant forever (18:1–4; 20:1–42)
 - [[Ahimelech (son of Ahitub)]] — the priest at Nob whom David deceives and who gives him the show bread and Goliath's sword (21:1–9)
 - [[Doeg]] — Saul's Edomite herdsman who witnesses David at Nob (21:7) and later denounces him and slaughters the priests (22:9–19)

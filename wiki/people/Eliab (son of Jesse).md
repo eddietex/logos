@@ -32,13 +32,23 @@ line. See [[David Comes to the Camp]] and [[Sent to See His Brothers - Joseph at
 Source: stored WEB 1 Samuel 9:2; 10:23–24; 15:23, 26; 16:1, 6–7; 17:13, 28. 1 Chronicles 2:13 checked at bible-api.com
 (`translation=web`), 2026-11-20. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### *His brothers … went down there to him* — 1 Samuel 22:1
+
+The firstborn had been angry with David at the battle line, *I know your pride* (17:28). When David escapes to the
+cave of Adullam, *his brothers and all his father's house* go down to him (22:1). The text names none of them and
+gives no reason. If Eliab was among them, his anger has given way to loyalty or to fear of Saul. See [[The Cave of Adullam]].
+
+Source: stored WEB 1 Samuel 17:28; 22:1.
+
 ## Timeline / key events
 
 - Looked at by Samuel as *Yahweh's anointed*, and rejected — 1 Samuel 16:6–7.
 - Follows Saul to the battle as Jesse's firstborn — 1 Samuel 17:13. [[David Comes to the Camp]]
 - Angry with David at the battle line: *I know your pride* — 1 Samuel 17:28. [[David Comes to the Camp]]
+- Presumably among *his brothers* who go down to David at the cave of Adullam — 1 Samuel 22:1. [[The Cave of Adullam]]
 
 ## Appears in
+- [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
 - [[David Comes to the Camp]] — 1 Samuel 17:13, 28; *the firstborn*, with Saul at the war; *Eliab's anger burned against David*.
 - [[Samuel Anoints David]] — 1 Samuel 16:6–7; the eldest, tall; *I have rejected him … Yahweh looks at the heart*.
 

@@ -49,7 +49,7 @@ merely forty years. Similarity does not establish their dates of composition.
 | [[Joseph]] | Fruitfulness, endurance, heaven, deep, hills (22–26) | Fertility and strength through Ephraim and Manasseh (13–17) |
 | [[Zebulun]] | Haven and ships (13) | Going out; paired with Issachar (18–19) |
 | [[Issachar]] | Rest and forced labor (14–15) | Tents, rejoicing, shared sacrifice and abundance (18–19) |
-| [[Gad]] | Raids and counterattack (19) | Lioness, portion, action with Israel (20–21) |
+| [[Gad (son of Jacob)]] | Raids and counterattack (19) | Lioness, portion, action with Israel (20–21) |
 | [[Dan (person)]] | Serpent (16–17) | Lion cub from Bashan (22) |
 | [[Naphtali]] | Doe and fawns in WEB (21) | Favor and possession (23) |
 | [[Asher]] | Rich food (20) | Children, acceptance, oil, security (24–25) |

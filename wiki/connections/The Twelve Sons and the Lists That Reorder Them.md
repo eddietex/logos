@@ -69,7 +69,7 @@ does its arguing.
 | 4 | [[Judah]] | Leah | *this time will I praise Yahweh* |
 | 5 | [[Dan (person)]] | [[Bilhah]] | *God has judged me* |
 | 6 | [[Naphtali]] | Bilhah | *I have wrestled with my sister… and have prevailed* |
-| 7 | [[Gad]] | [[Zilpah]] | *how fortunate!* |
+| 7 | [[Gad (son of Jacob)]] | [[Zilpah]] | *how fortunate!* |
 | 8 | [[Asher]] | Zilpah | *the daughters will call me happy* |
 | 9 | [[Issachar]] | Leah | *God has given me my hire* |
 | 10 | [[Zebulun]] | Leah | *God has endowed me with a good dowry* |

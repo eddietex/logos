@@ -31,7 +31,7 @@ of protection; it names the eastern cities left unnamed in Numbers 35:14.
 ## People
 
 - [[Moses]] — sets the cities apart.
-- [[Reuben]], [[Gad]], [[Manasseh]] — their descendants are the named tribal communities;
+- [[Reuben]], [[Gad (son of Jacob)]], [[Manasseh]] — their descendants are the named tribal communities;
   the patriarchs themselves are not present.
 
 The killer and neighbor are legal roles, not identifiable individuals.

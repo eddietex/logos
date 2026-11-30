@@ -25,7 +25,7 @@ guess; Genesis, which glosses so many names, does not gloss hers or her counterp
 
 When Leah *"saw that she had finished bearing"* (30:9) she does what [[Sarah]] did at 16:2 and what
 [[Rachel]] has just done with Bilhah: she gives her slave to her husband **as a wife** — *"She gave
-her to Jacob as a wife"* — and takes the children as her own. **Zilpah bears [[Gad]] and [[Asher]]**,
+her to Jacob as a wife"* — and takes the children as her own. **Zilpah bears [[Gad (son of Jacob)]] and [[Asher]]**,
 and Leah names both of them; the text records nothing Zilpah says at either birth.
 
 **And the difference from Bilhah's case is the whole point of hers.** Rachel produced Bilhah because she
@@ -45,7 +45,7 @@ Genesis has used for the pair in eight chapters**: *wife* at 30:9, *servant* at 
 Bilhah at 35:22, and *wives* here. **The wiki flags the inconsistency and adopts none of the terms.**
 
 **And the same clause makes her sons the subject of the chapter's first grievance.** Joseph's *evil
-report* — ***dibbâ rāʿâ*** — is about *"the sons of Bilhah and Zilpah"*: [[Gad]] and [[Asher]] with
+report* — ***dibbâ rāʿâ*** — is about *"the sons of Bilhah and Zilpah"*: [[Gad (son of Jacob)]] and [[Asher]] with
 [[Dan (person)]] and [[Naphtali]], **the four brothers with the least standing in the household.**
 Genesis does not say what the report alleged, whether it was true, or what the four had done. **Neither
 Zilpah nor any of her sons speaks in the chapter.** See [[Joseph Sold into Slavery]].
@@ -61,7 +61,7 @@ and the Bible never returns to her. See [[Slavery and Servitude]].
 - Given by [[Laban (person)]] to [[Leah]] at her wedding — Genesis 29:24, [[Jacob, Leah, and Rachel]]
 - Given by Leah to [[Jacob]] as a wife when Leah stops bearing — Genesis 30:9,
   [[The Birth of Jacob's Children]]
-- Bears [[Gad]] and [[Asher]], named by Leah — Genesis 30:10–13
+- Bears [[Gad (son of Jacob)]] and [[Asher]], named by Leah — Genesis 30:10–13
 - Her tent searched for the missing household gods; she is named only as one of *"the two female
   servants"* — Genesis 31:33, [[Jacob's Flight from Laban]]
 - Listed among the mothers of the twelve, as *"Leah's servant"* — Genesis 35:26,
@@ -92,7 +92,7 @@ and the Bible never returns to her. See [[Slavery and Servitude]].
   term.** She and [[Bilhah]] are *"his father's wives"*, and **their four sons are who the *evil report*
   was about** — the only grievance the chapter offers between Joseph and any particular brothers, and one
   the Hebrew declines to characterise as slander or as fact
-- [[Jacob's Family Settles in Egypt]] — Genesis 46:16–18; **sixteen souls, through [[Gad]] and [[Asher]]**, and the
+- [[Jacob's Family Settles in Egypt]] — Genesis 46:16–18; **sixteen souls, through [[Gad (son of Jacob)]] and [[Asher]]**, and the
   only line that produces a named granddaughter, [[Serah]] (46:17). **She is identified as *"whom Laban
   gave to Leah, his daughter"*** — thirty years and a border later, still by the transaction
 
@@ -103,7 +103,7 @@ and the Bible never returns to her. See [[Slavery and Servitude]].
 - [[Jacob]] — her master, and the father of her two sons
 - [[Bilhah]] — Rachel's slave, and her exact counterpart in the chapter's construction
 - [[Hagar]] — the *šipḥâ* of Genesis 16, and the precedent for what is done with both of them
-- [[Gad]] and [[Asher]] — her two sons, two of the twelve tribes, both named by Leah
+- [[Gad (son of Jacob)]] and [[Asher]] — her two sons, two of the twelve tribes, both named by Leah
 
 ## Themes associated
 

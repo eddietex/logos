@@ -7,6 +7,7 @@ tags: [connection]
 
 ## Passages involved
 
+- [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his parents with the king of Moab.
 - [[Famine and Death in Moab]] — Ruth 1:1–5; an Israelite family sojourns in Moab in a famine, and the
   sons marry Moabite women.
 
@@ -145,7 +146,8 @@ Sodom's fate.** No prophet says why the comparison is apt, and none of them has 
 with a genealogy that runs to David** (4:17–22). Matthew puts her in the ancestry of Jesus (1:5),
 one of four women named there. The other Moabite detail in David's story is quiet and never
 explained: hunted by Saul, he takes his father and mother to **the king of Moab** and asks him to
-keep them (1 Samuel 22:3–4). The text gives no reason. His great-grandmother was Moabite.
+keep them (1 Samuel 22:3–4; [[The Cave of Adullam]]). The text gives no reason. His great-grandmother was
+Moabite. See [[From Bethlehem to Moab - Elimelech's Household and David's Parents]].
 
 Ammon has its own smaller version. **Naamah the Ammonitess** is named twice as the mother of
 Rehoboam (1 Kings 14:21, 31), which makes an Ammonite woman the mother of the first king of Judah

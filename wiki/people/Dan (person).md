@@ -127,7 +127,7 @@ how the tribe fights in Judges. **Samson, the one judge Dan produces, wins every
 dies pulling a building onto himself** (Judges 13–16).
 
 **And then verse 18 stops the poem dead.** ***"I have waited for your salvation, Yahweh"*** — **five
-Hebrew words, first person, addressed to God, sitting between Dan's serpent and [[Gad]]'s raiders.**
+Hebrew words, first person, addressed to God, sitting between Dan's serpent and [[Gad (son of Jacob)]]'s raiders.**
 **It is the only prayer in the chapter and the only occurrence of the name *Yahweh* in it**, and it
 contains **the first appearance of the noun *yəšûʿâ*, salvation, in the Bible.** **Whether it belongs
 to Dan's saying, divides the poem in half, or is simply a dying man's interjection, the text does not

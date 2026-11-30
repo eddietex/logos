@@ -487,7 +487,7 @@ See [[Sheol]] and [[Hope]].
   are all along the line of her two sons**, exactly as 37:3 was
 - [[Joseph's Steward]] — **absent.** The man who executed every order in chapters 43 and 44 is not in
   the room at 45:1, because *"cause everyone to go out from me"* included him
-- [[Simeon]], [[Levi]], [[Reuben]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]],
+- [[Simeon]], [[Levi]], [[Reuben]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]],
   [[Issachar]], [[Zebulun]] — **the nine, plus Judah, who are addressed as a group and never
   individuated.** They cannot answer (45:3), come near when told (45:4), are kissed and wept on
   (45:15), *"did so"* (45:21), take one garment each, and deliver a report to their father that leaves

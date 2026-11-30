@@ -152,7 +152,7 @@ Source: stored WEB, `raw/bible/Numbers.md`. Complete unit:
 - [[The Twelve Tribal Princes]] — the twelve men and their fathers (5–15).
 - [[Nahshon]] — Judah's man (7), the only one of the twelve already in the wiki.
 - [[Reuben]], [[Simeon]], [[Judah]], [[Issachar]], [[Zebulun]], [[Joseph]], [[Ephraim]],
-  [[Manasseh]], [[Benjamin]], [[Dan (person)]], [[Asher]], [[Gad]], [[Naphtali]] — the tribal
+  [[Manasseh]], [[Benjamin]], [[Dan (person)]], [[Asher]], [[Gad (son of Jacob)]], [[Naphtali]] — the tribal
   ancestors whose names head the registers.
 - [[Levi]] — the tribe left out (47, 49).
 - [[Jacob]] — named only as *Israel*, in *Israel's firstborn* (20).

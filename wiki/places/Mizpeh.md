@@ -65,6 +65,7 @@ Source: stored WEB Joshua 18:11–28.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 
 ## Related places
+- [[Mizpeh (Moab)]] — *Mizpeh of Moab* (1 Samuel 22:3); same name, a different place
 - [[Gibeah (Benjamin)]] · [[Bethel]] — the war's town and its place of inquiry.
 - [[Mizpah (Gilead)]] — a different Mizpah, kept apart.
 - [[The Jordan]] — Benjamin’s eastern boundary.

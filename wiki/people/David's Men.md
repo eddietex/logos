@@ -1,0 +1,57 @@
+---
+type: person
+also_known_as: [the men who were with David, the four hundred, the six hundred]
+tags: [person, group]
+---
+# David's Men
+
+## Overview
+
+### Distressed, indebted, and bitter of soul — 1 Samuel 22:2
+
+*Everyone who was in distress, everyone who was in debt, and everyone who was discontented, gathered themselves to
+him; and he became captain over them. There were with him about four hundred men.* (22:2). The Hebrew gives three
+conditions: *ʾîš māṣôq*, a man *in distress* or under pressure; *ʾîš ʾăšer-lô nōšeʾ*, a man *who has a creditor*;
+and *ʾîš mar nep̄eš*, a man *bitter of soul* (WLC). In the WLC of 1 Samuel and Judges, *māṣôq* and *nōšeʾ* appear only
+here. *Mar nep̄eš* describes Hannah's grief (1:10) and the Danites' warning about *angry fellows* (Judges 18:25).
+
+They come after *his brothers and all his father's house* (22:1), so the band starts with Jesse's family and grows from
+there. The narrator describes them by their condition, not their character. The verb, *wayyiṯqabbəṣû ʾēlāyw* (22:2
+WLC), is the one used for the elders who *gathered themselves together* to ask Samuel for a king (8:4). Judges 11:3
+uses a different verb for the *empty men* who gathered to Jephthah.
+
+David becomes *captain over them*, *ləśār* (WLC), the title of his old post under Saul, *captain of a thousand*
+(18:13). The band acts as one body through the rest of the book. Saul hears of *David … with the men who were with him*
+(22:6). By Keilah they are *about six hundred* (23:13). They hide in the innermost part of the cave at En Gedi (24:3).
+Against Nabal, *about four hundred men followed David, and two hundred stayed by the baggage* (25:13). The six hundred
+cross with him to Achish, *every man with his household* (27:2–3). After Ziklag, *all the wicked men and worthless
+fellows* among them refuse to share the plunder with the men left at the brook Besor (30:21–22) (all stored WEB; not yet ingested).
+
+See [[The Cave of Adullam]] and [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]. Source: stored WEB
+1 Samuel 22:1–6; 23:13; 24:3; 25:13; 27:2–3; 30:22; Judges 11:3; 18:25. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
+**Contradiction recorded.** 22:2 describes the men by their need. 30:22 calls some of them *wicked men and worthless
+fellows*. Both are in the text. The wiki keeps both.
+
+## Timeline / key events
+
+- About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
+- About six hundred leave Keilah with him — 1 Samuel 23:13 *(not yet ingested)*
+- With him in the innermost part of the cave at En Gedi — 1 Samuel 24:3 *(not yet ingested)*
+- Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
+- Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
+
+## Appears in
+- [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, indebted, and discontented, about four hundred.
+
+## Related people
+- [[David]] — their captain
+- [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]], and [[Shammah (son of Jesse)]] — David's brothers, who come
+  to him first (22:1)
+- [[Band of Prophets (of Samuel's time)]] — another group the wiki tracks as one page
+
+## Themes associated
+- [[The Poor and the Vulnerable]] — the distressed and the indebted
+- [[Kingship and Empire]] — the anointed's first following
+- [[War]] — the band becomes David's fighting force

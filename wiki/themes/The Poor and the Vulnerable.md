@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### The distressed, the indebted, and the bitter — 1 Samuel 22:2
+
+*Everyone who was in distress, everyone who was in debt, and everyone who was discontented, gathered themselves to him;
+and he became captain over them* (22:2). The Hebrew is *ʾîš māṣôq*, *ʾîš ʾăšer-lô nōšeʾ* (*a man who has a creditor*),
+and *ʾîš mar nep̄eš* (*bitter of soul*) (WLC). The anointed king's first following is made of men in need. Hannah's song
+had said *He raises up the poor out of the dust* (2:8). See [[The Cave of Adullam]], [[David's Men]], and
+[[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]. Source: stored WEB 1 Samuel 2:8; 22:2; Hebrew WLC,
+2026-11-30.
+
 ### *He raises up the poor out of the dust* — 1 Samuel 2:5–8
 
 Hannah's song makes the poor the objects of God's lifting: *Those who were hungry are satisfied* (5); *He
@@ -575,6 +584,7 @@ David's poverty is fact or courtesy, the text does not say; he cannot pay a dowr
 2026-11-28; 2 Samuel 12:1–4 in the WLC only.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, the indebted, and the discontented gather to David.
 - [[David Marries Michal]] — 1 Samuel 18:23; *I am a poor man, and little known*; *rāš*, otherwise only in Nathan's parable.
 - [[The Song of Hannah]] — 1 Samuel 2:5–8; the hungry satisfied, the poor raised from the dust to *the throne of glory*.
 - [[Ruth at the Threshing Floor]] — Ruth 3:1, 14; Naomi seeks *rest* for a widow; Boaz guards her name.

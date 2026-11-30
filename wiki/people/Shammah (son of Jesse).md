@@ -23,12 +23,21 @@ Scripture, including the Edomite chief of Genesis 36:13.
 Source: stored WEB 1 Samuel 16:9; 17:13. 1 Chronicles 2:13 checked at bible-api.com (`translation=web`), 2026-11-20.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### *His brothers … went down there to him* — 1 Samuel 22:1
+
+When David escapes to the cave of Adullam, *his brothers and all his father's house* go down to him (22:1). The text
+names none of the brothers and gives no reason for their coming. See [[The Cave of Adullam]].
+
+Source: stored WEB 1 Samuel 17:28; 22:1.
+
 ## Timeline / key events
 
 - Passes before Samuel, and is not chosen — 1 Samuel 16:9.
 - Follows Saul to the battle — 1 Samuel 17:13. [[David Comes to the Camp]]
+- Presumably among *his brothers* who go down to David at the cave of Adullam — 1 Samuel 22:1. [[The Cave of Adullam]]
 
 ## Appears in
+- [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
 - [[David Comes to the Camp]] — 1 Samuel 17:13; *the third Shammah*, one of the three who followed Saul.
 - [[Samuel Anoints David]] — 1 Samuel 16:9; the third son; *Yahweh has not chosen this one, either*.
 

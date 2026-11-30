@@ -433,7 +433,7 @@ and the next pericope opens with the grain running out.
   and conceal his blood?"* (37:26) and **his brothers listened to him** — the verb whose failure they
   confess at 42:21. **He is silent through this whole chapter and speaks first thing in the next**,
   where the surety he offers is himself
-- [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Issachar]], [[Zebulun]] — **the rest
+- [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Issachar]], [[Zebulun]] — **the rest
   of the ten, who act and speak only as a plural.** Genesis has now told four consecutive chapters in
   which *"his brothers"* is a single character with one voice; **the confession of 42:21 is spoken by
   the group and attributed to no one**

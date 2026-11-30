@@ -92,7 +92,7 @@ say.**
 ***Bəʾošrî… ʾiššərûnî bānôt*** — from ***ʾāšar***, *to call happy, to pronounce blessed* — **and
 *ʾĀšēr*.** The root is the one behind the *"Blessed is the man"* that opens the Psalter (Psalm 1:1) and
 the Beatitudes. **[[Leah]]'s speech has no divine name and no divine act in it**, and neither does
-[[Gad]]'s, four verses earlier: **these two namings are the only ones in the passage without God.**
+[[Gad (son of Jacob)]]'s, four verses earlier: **these two namings are the only ones in the passage without God.**
 *Fortune has come*, and *the daughters will call me happy* — **luck, and reputation.** See
 [[The Birth of Jacob's Children]] and [[Names and Naming]].
 
@@ -244,7 +244,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
 - [[Zilpah]] — his mother
 - [[Leah]] — her mistress, who names him for what the women will say of her
-- [[Gad]] — his full brother, the first of Zilpah's two, and the other godless naming
+- [[Gad (son of Jacob)]] — his full brother, the first of Zilpah's two, and the other godless naming
 - [[Bilhah]] — Rachel's slave, whose two sons this pair answers
 - [[Jacob]] — his father
 

@@ -68,7 +68,7 @@ This verse is the one [[Return to Bethel; the Deaths of Rachel and Isaac]] point
 supplies the third term without reconciling the three.** The wiki continues to adopt none.
 
 **And it is the verse that identifies who [[Joseph]] was informing on.** The *evil report* — ***dibbâ
-rāʿâ*** — is about **the sons of Bilhah and Zilpah**: [[Dan (person)]], [[Naphtali]], [[Gad]], and
+rāʿâ*** — is about **the sons of Bilhah and Zilpah**: [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], and
 [[Asher]], **the four brothers with the least standing in the household**, reported on by the son of the
 loved wife. **The Hebrew will not say whether the report was slander or true**, and Genesis names no
 grievance on either side. See [[Joseph Sold into Slavery]].

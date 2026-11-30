@@ -41,7 +41,7 @@ After the tribal lots, the land is organized to protect life as well as distribu
 - [[Ephraim]] — Shechem is located in Ephraim’s hill country among the western refuge cities (7). This is tribal geography, not an appearance by the patriarch.
 - [[Judah]] — Kiriath Arba, expressly identified as Hebron, is the refuge in Judah’s hill country (7). The patriarch is not an actor.
 - [[Reuben]] — Bezer in the wilderness plain is assigned from Reuben’s tribe as an eastern refuge (8), repeating the city named in Deuteronomy 4:43. The descendants, not the patriarch, are meant.
-- [[Gad]] — Ramoth in Gilead is assigned from Gad’s tribe as an eastern refuge (8), repeating Deuteronomy 4:43. The patriarch is not present.
+- [[Gad (son of Jacob)]] — Ramoth in Gilead is assigned from Gad’s tribe as an eastern refuge (8), repeating Deuteronomy 4:43. The patriarch is not present.
 - [[Manasseh]] — Golan in Bashan is assigned from Manasseh’s tribe as an eastern refuge (8), repeating Deuteronomy 4:43. The name denotes the descendants.
 
 The elders, killer, avenger, congregation, and high priest are legal roles. No named

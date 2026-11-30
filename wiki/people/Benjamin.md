@@ -425,7 +425,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
   him out of his sight
 - [[Joseph]] — his only full brother, and the one whose test the whole second half of Genesis builds
   around him
-- [[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]],
+- [[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]],
   [[Issachar]], [[Zebulun]] — his half-brothers, ten of the eleven born in Paddan Aram
 - [[Leah]], [[Bilhah]], [[Zilpah]] — his father's other three wives, and the mothers of ten of his
   brothers

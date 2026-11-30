@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### Moab as refuge — 1 Samuel 22:3–4
+
+Israel's anointed puts his parents in the care of *the king of Moab* (22:3–4). Moab is a people barred from the
+assembly (Deuteronomy 23:3), a former oppressor (Judges 3:14), and an enemy of Saul (14:47). It is also the home of
+David's great-grandmother (Ruth 4:17–22). See [[The Cave of Adullam]] and
+[[From Bethlehem to Moab - Elimelech's Household and David's Parents]]. Source: stored WEB Deuteronomy 23:3; Judges
+3:14; 1 Samuel 14:47; 22:3–4; Ruth 4:17–22.
+
 ### Refuge with the Philistines — 1 Samuel 21:10–15
 
 Israel's anointed flees his own king and goes to a Philistine one, [[Achish (son of Maoch)]] of Gath (21:10). The
@@ -716,6 +724,7 @@ list, without explanation.
 See [[Laws for Going to War]]. Source: stored WEB Deuteronomy 20:1–20.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his parents with the king of Moab.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; David at the court of Achish, king of Gath.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47–48; Moab, Ammon, Edom, Zobah, the Philistines, and Amalek.
 - [[Israel Asks for a King]] — 1 Samuel 8:5, 20; *like all the nations*.

@@ -50,7 +50,7 @@ Copied verbatim from raw/bible/Deuteronomy.md (WEB).
 - [[Manasseh]]
 - [[Zebulun]]
 - [[Issachar]]
-- [[Gad]]
+- [[Gad (son of Jacob)]]
 - [[Dan (person)]]
 - [[Naphtali]]
 - [[Asher]]

@@ -51,7 +51,7 @@ Copied verbatim from stored WEB, raw/bible/Joshua.md.
 - [[Moses]]
 - [[Levi]]
 - [[Reuben]]
-- [[Gad]]
+- [[Gad (son of Jacob)]]
 - [[Manasseh]]
 
 ## Places

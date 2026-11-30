@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### A refuge for David's parents — 1 Samuel 22:3–4
+
+David goes *to Mizpeh of Moab* and asks *the king of Moab*, *Please let my father and my mother come out with you, until
+I know what God will do for me*. They stay with the king *all the time that David was in the stronghold* (22:3–4). Saul
+had fought Moab (14:47). Elimelech's household went from Bethlehem to Moab in famine (Ruth 1:1), and David's
+great-grandmother was Ruth the Moabitess (Ruth 4:17–22). The narrator gives no reason for the choice. See
+[[The Cave of Adullam]], [[Mizpeh (Moab)]], [[King of Moab (of David's time)]], and
+[[From Bethlehem to Moab - Elimelech's Household and David's Parents]].
+
+Source: stored WEB 1 Samuel 14:47; 22:3–4; Ruth 1:1; 4:17–22.
+
 ### Among Saul's enemies — 1 Samuel 14:47
 
 *He fought against all his enemies on every side, against Moab, and against the children of Ammon, and against
@@ -330,6 +341,7 @@ The prophets then write at length against it: Isaiah 15–16, Jeremiah 48 at for
 first time Moab appears in Exodus.** See [[The Song of the Sea]].
 
 ## Appears in
+- [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his father and mother with the king of Moab.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.
 - [[Famine and Death in Moab]] — Ruth 1:1–5; *the country of Moab*, where Elimelech's family sojourns ten years and the men die.
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:15, 17–18, 24–25; Moab's land not taken, an embassy refused, Chemosh, and Balak.
@@ -404,6 +416,7 @@ first time Moab appears in Exodus.** See [[The Song of the Sea]].
 
 ## Related places
 
+- [[Mizpeh (Moab)]] — *Mizpeh of Moab*, where David meets its king (1 Samuel 22:3)
 - [[Ammon]] — its northern neighbour across the Arnon, the other of the two nations from the cave
 - [[The Salt Sea]] — the sea its escarpment rises from, and the western edge of the plateau
 - [[Zoar]] — at its southwestern corner; the town Lot leaves in the verse before Moab's conception,
@@ -423,7 +436,7 @@ first time Moab appears in Exodus.** See [[The Song of the Sea]].
   Moab — Deuteronomy 1:5; 34:1–6
 - Eglon oppresses Israel eighteen years and is killed by Ehud — Judges 3:12–30
 - Elimelech's family sojourns there; Ruth marries into it — Ruth 1:1–4
-- David lodges his parents with its king while hunted by Saul — 1 Samuel 22:3–4
+- David lodges his parents with its king while hunted by Saul — 1 Samuel 22:3–4, [[The Cave of Adullam]]
 - Mesha rebels against Israel after Ahab's death and commemorates it on the Mesha Stele — 2 Kings 3
 - Sentenced to the fate of Sodom — Zephaniah 2:9
 - Its *"mighty men"* sung as trembling at the news of the sea — Exodus 15:15

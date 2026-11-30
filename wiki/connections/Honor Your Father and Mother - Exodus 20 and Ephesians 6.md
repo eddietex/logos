@@ -7,6 +7,7 @@ tags: [connection]
 
 ## Passages involved
 
+- [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his father and mother with the king of Moab.
 - [[The Worthy Woman]] — Proverbs 31:26, 28–31.
 
 - [[The Words of King Lemuel]] — Proverbs 31:1–2.
@@ -136,6 +137,13 @@ Whether the correspondence is meant — honor to a human mother, restraint towar
 not said, and the wiki does not argue it.
 
 See [[Care for the Neighbor and Ordered Distinctions]]. Source: stored WEB Deuteronomy 5:16; 22:7.
+
+### A fugitive provides for his parents — 1 Samuel 22:3–4
+
+David, hunted by Saul, does not leave his father and mother to face him. He takes them to the king of Moab: *Please let
+my father and my mother come out with you, until I know what God will do for me* (22:3). Jesse is *an elderly old man*
+(17:12). The narrator does not quote the commandment or praise the act, but it is the only place in 1 Samuel where
+David is shown caring for his parents. See [[The Cave of Adullam]]. Source: stored WEB 1 Samuel 17:12; 22:3–4.
 
 ## Significance
 

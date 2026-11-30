@@ -1186,7 +1186,7 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
 - [[Bilhah]] — [[Rachel]]'s slave, handed over a week later
 - [[Hamor]] — sells him the field at Shechem; does not speak or act on screen
 - [[Bethuel]] — his maternal grandfather
-- [[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]],
+- [[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]],
   [[Issachar]], [[Zebulun]], [[Joseph]] — his eleven sons born in Paddan Aram, **none of whom he names**
 - [[Benjamin]] — the twelfth and last, born in Canaan; **the only one of the twelve he does name**, and
   he does it by overruling the mother dying in front of him

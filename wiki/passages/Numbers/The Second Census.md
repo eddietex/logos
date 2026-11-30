@@ -82,7 +82,7 @@ Copied from stored WEB, raw/bible/Numbers.md.
 - [[Shaul (son of Simeon)]]
 - [[Reuben]]
 - [[Simeon]]
-- [[Gad]]
+- [[Gad (son of Jacob)]]
 - [[Judah]]
 - [[Issachar]]
 - [[Zebulun]]

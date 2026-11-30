@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### *The prophet Gad* — 1 Samuel 22:5
+
+*The prophet Gad said to David, "Don't stay in the stronghold. Depart, and go into the land of Judah."* (22:5). Apart
+from Samuel, he is the first prophet named in 1 Samuel. He gives the anointed fugitive directions, not an oracle about
+the kingdom, and David obeys. He returns as *David's seer* in 2 Samuel 24:11 (WEB checked at bible-api.com, 2026-11-30;
+not yet ingested). See [[Gad (prophet)]] and [[The Cave of Adullam]]. Source: stored WEB 1 Samuel 22:5.
+
 ### A band of prophets, and Saul among them — 1 Samuel 10:5–13
 
 The first group of prophets in the books stored so far comes *down from the high place with a lute, a tambourine, a
@@ -341,6 +348,7 @@ origin. In chapter 10 the prophesying confirmed Saul's anointing; here it keeps 
 Source: stored WEB 1 Samuel 10:5–13; 19:18–24.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:5; *the prophet Gad* sends David into Judah.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20–24; the company of the prophets; three groups of messengers and Saul prophesy; the proverb's second origin.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:10; Saul *prophesied in the middle of the house* under an evil spirit.
 - [[Samuel Anoints Saul]] — 1 Samuel 10:5–13; a band of prophets; *Is Saul also among the prophets?*; Samuel's signs all fulfilled.

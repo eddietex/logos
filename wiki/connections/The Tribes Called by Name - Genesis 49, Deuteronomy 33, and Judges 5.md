@@ -28,7 +28,7 @@ summons came. It is the only one of the three that praises and blames tribes for
 | [[Issachar]] | *lying down between the saddlebags* (14) | *in your tents* (18) | came; *with Deborah* (15) |
 | [[Naphtali]] | *a doe set free* (21) | *satisfied with favor* (23) | came; *on the high places of the field* (18) |
 | [[Reuben]] | *you shall not excel* (4) | *let Reuben live, and not die* (6) | stayed; *among the sheepfolds* (15–16) |
-| Gilead ([[Gad]]?) | Gad: raids (19) | Gad: *a lioness* (20) | stayed; *beyond the Jordan* (17) |
+| Gilead ([[Gad (son of Jacob)]]?) | Gad: raids (19) | Gad: *a lioness* (20) | stayed; *beyond the Jordan* (17) |
 | [[Dan (person)]] | *a serpent on the trail* (17) | *a lion's cub* (22) | stayed; *in ships* (17) |
 | [[Asher]] | *Asher's food will be rich* (20) | *blessed with children* (24) | stayed; *at the haven of the sea* (17) |
 | [[Judah]], [[Simeon]], [[Levi]] | named | Judah and Levi named | not named |

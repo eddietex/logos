@@ -63,7 +63,7 @@ The six refuge cities belong within this network, connecting settlement with pro
 - [[Naphtali]] — The tribe descended from him contributes cities and suburbs to the Levites (21:6, 32). The ancestor is not an actor in this distribution.
 - [[Zebulun]] — The tribe descended from him contributes cities and suburbs to the Levites (21:7, 34–35). The ancestor is not an actor in this distribution.
 - [[Reuben]] — The tribe descended from him contributes cities and suburbs to the Levites (21:7, 36–37). The ancestor is not an actor in this distribution.
-- [[Gad]] — The tribe descended from him contributes cities and suburbs to the Levites (21:7, 38–39). The ancestor is not an actor in this distribution.
+- [[Gad (son of Jacob)]] — The tribe descended from him contributes cities and suburbs to the Levites (21:7, 38–39). The ancestor is not an actor in this distribution.
 
 The unnamed household heads remain collective representatives; no new individual is invented.
 

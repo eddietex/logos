@@ -511,7 +511,7 @@ himself."***
 - [[Reuben]] — **not named in the chapter.** The group is *"Judah and his brothers"* (44:14); he is
   the eldest sack searched at 44:12 and has no recorded word. **His two-grandsons surety at 42:37 is
   the offer this chapter's speech is the answer to**, and it is not mentioned
-- [[Simeon]], [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]], [[Issachar]],
+- [[Simeon]], [[Levi]], [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]], [[Issachar]],
   [[Zebulun]] — **the plural, and they speak twice as one**: the protest and the fatal oath at
   44:7–9, **and nothing after the cup is found.** Their whole contribution after 44:13 is the act the
   narrator records without comment: **they load their donkeys and go back**

@@ -3,9 +3,17 @@ type: person
 also_known_as: [Gād]
 tags: [person]
 ---
-# Gad
+# Gad (son of Jacob)
 
 ## Overview
+
+### A namesake — 1 Samuel 22:5
+
+This page was `Gad` until 1 Samuel 22:5 brought in *the prophet Gad*, *gāḏ hannāḇîʾ* (WLC), David's prophet in
+the fugitive years. He is a different man, at [[Gad (prophet)]], and both pages are now qualified. The text never
+connects the prophet with the tribe. 1 Chronicles 12:8 says that *some Gadites joined David in the stronghold in the
+wilderness* (WEB checked at bible-api.com, 2026-11-30; not yet ingested), but the name is the only link between them.
+See [[The Cave of Adullam]].
 
 ### *The land of Gad and Gilead* — 1 Samuel 13:7
 

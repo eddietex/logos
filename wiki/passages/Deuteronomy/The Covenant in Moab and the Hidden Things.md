@@ -98,7 +98,7 @@ WEB text, copied from the stored source; the full unit is retained for context.
 - [[Isaac]] — Named with Abraham and Jacob in the ancestral oath (13). The covenant assembly inherits a promise made before its own generation.
 - [[Jacob]] — Named with Abraham and Isaac among the fathers to whom Yahweh swore (13). Jacob the ancestor is distinguished from the assembled people Israel.
 - [[Reuben]] — The Reubenites receive a share of the defeated kings’ land (8). The reference is to the tribe, not the patriarch personally.
-- [[Gad]] — The Gadites receive a share of the eastern inheritance (8). This recalls the descendants’ allotment rather than the patriarch’s own action.
+- [[Gad (son of Jacob)]] — The Gadites receive a share of the eastern inheritance (8). This recalls the descendants’ allotment rather than the patriarch’s own action.
 - [[Manasseh]] — The half-tribe of the Manassites shares the eastern inheritance (8). The statement does not assign the whole tribe east of the Jordan.
 
 ## Places

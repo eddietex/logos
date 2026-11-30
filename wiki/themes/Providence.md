@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Until I know what God will do for me* — 1 Samuel 22:3
+
+David asks the king of Moab to keep his parents *until I know what God will do for me* (22:3), *ʿaḏ ʾăšer ʾēḏaʿ
+mah-yyaʿăśeh-llî ʾĕlōhîm* (WLC). He has been anointed (16:13) but does not know the way forward. In the same way Naomi
+told Ruth, *Wait, my daughter, until you know what will happen* (Ruth 3:18). The next verse brings a prophet's word
+(22:5). See [[The Cave of Adullam]]. Source: stored WEB 1 Samuel 16:13; 22:3–5; Ruth 3:18; Hebrew WLC, 2026-11-30.
+
 ### Taken, and found hiding — 1 Samuel 10:20–22
 
 The selection at Mizpah is presented as Yahweh's: tribe, family, and man are *taken* (10:20–21), and when the man
@@ -603,6 +610,7 @@ oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, 
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:3; *until I know what God will do for me*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:40–42; *Show the right*; the lot takes Jonathan.
 - [[Saul Chosen by Lot at Mizpah]] — 1 Samuel 10:20–22; the lot, and Yahweh's answer to where the chosen man is hidden.
 - [[Saul Comes to the Seer]] — 1 Samuel 9:3–17; lost donkeys and a meeting arranged the day before.

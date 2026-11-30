@@ -89,6 +89,20 @@ using *the son of Jesse* in his speech to his servants at Gibeah (22:7, 8, 13, s
 
 Source: stored WEB 1 Samuel 20:6, 27–31; 22:7–8, 13.
 
+### Taken to Moab — 1 Samuel 22:1–4
+
+When David reaches the cave of Adullam, *his brothers and all his father's house heard it, they went down there
+to him* (22:1). Jesse is the head of that house. David then takes him and his wife to Mizpeh of Moab and asks the king,
+*Please let my father and my mother come out with you, until I know what God will do for me*; they stay *all the time
+that David was in the stronghold* (22:3–4). David's mother is mentioned here for the first time, unnamed. Jesse is *an
+elderly old man* (17:12). Saul has made *the son of Jesse* his name for the enemy (20:27–31), and in the next scene he
+kills a priest *and all his father's house* (22:16), so the danger to Jesse's house is real. Jesse's grandmother was
+Ruth the Moabitess (Ruth 4:17–22). 1 Samuel does not mention the connection. Nothing more is said of Jesse in
+1 Samuel after 22:4. See [[The Cave of Adullam]], [[King of Moab (of David's time)]], and
+[[From Bethlehem to Moab - Elimelech's Household and David's Parents]].
+
+Source: stored WEB 1 Samuel 17:12; 20:27–31; 22:1–4, 16; Ruth 4:17–22.
+
 ## Timeline / key events
 
 - Named as Obed's son and David's father — Ruth 4:17, 22
@@ -97,8 +111,10 @@ Source: stored WEB 1 Samuel 20:6, 27–31; 22:7–8, 13.
 - Old, with eight sons; sends David to the camp with food for his brothers — 1 Samuel 17:12–18
 - Named by David to Saul, *your servant Jesse the Bethlehemite*; David kept from his house — 1 Samuel 17:58; 18:2
 - Named three times by Saul in anger (*the son of Jesse*) at the new-moon feast — 1 Samuel 20:27, 30–31
+- Goes down to David at Adullam with his house, and is lodged with the king of Moab — 1 Samuel 22:1–4
 
 ## Appears in
+- [[The Cave of Adullam]] — 1 Samuel 22:1–4; *all his father's house* goes down to David; lodged in Moab with David's mother.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:27, 30–31; not present; Saul calls David *the son of Jesse* three times.
 - [[Jonathan Loves David]] — 1 Samuel 17:58; 18:2; *the son of your servant Jesse the Bethlehemite*.
 - [[David Comes to the Camp]] — 1 Samuel 17:12, 17–18; *that Ephrathite*, old; sends David to his brothers.
@@ -108,6 +124,7 @@ Source: stored WEB 1 Samuel 20:6, 27–31; 22:7–8, 13.
 - [[The Generations of Perez]] — Ruth 4:22; ninth of ten; *Jesse became the father of David*.
 
 ## Related people
+- [[King of Moab (of David's time)]] — who keeps him and his wife while David is in the stronghold (22:3–4)
 - [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]], and [[Shammah (son of Jesse)]] — his three eldest sons
 - [[Obed]] — his father
 - [[Boaz]] and [[Ruth (person)]] — his grandparents

@@ -78,7 +78,7 @@ makes Exodus a continuation, not a new beginning. Genesis 46 needed seventy name
 **The order is by mother**, and it is Genesis 35:23–26's order, not Genesis 46's: Leah's six
 ([[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Issachar]], [[Zebulun]]); Rachel's one, since
 [[Joseph]] is not among those who *came* ([[Benjamin]]); then Bilhah's ([[Dan (person)]],
-[[Naphtali]]) and Zilpah's ([[Gad]], [[Asher]]). Genesis 46 puts Zilpah's sons before Rachel's. See
+[[Naphtali]]) and Zilpah's ([[Gad (son of Jacob)]], [[Asher]]). Genesis 46 puts Zilpah's sons before Rachel's. See
 [[The Twelve Sons and the Lists That Reorder Them]].
 
 *"Every man and his household"* — ***ʾîš ûbêtô*** — **introduces the word the chapter will end on.**
@@ -359,7 +359,7 @@ the boys of a town (Matthew 2:16), and a child who escapes — by going *into* E
 - [[Jacob]] — *Israel*, whose sons and household open the book (1:1, 5)
 - [[Joseph]] — *"in Egypt already"* (1:5), dead (1:6), and not known (1:8)
 - [[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Issachar]], [[Zebulun]], [[Benjamin]],
-  [[Dan (person)]], [[Naphtali]], [[Gad]], [[Asher]] — the eleven who came (1:2–4)
+  [[Dan (person)]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]] — the eleven who came (1:2–4)
 - [[Pharaoh (of the oppression)]] — *"a new king over Egypt"* (1:8); **new page**
 - [[Pharaoh (of Joseph's time)]] — the king whose debt goes unacknowledged
 - [[Shiphrah and Puah]] — the midwives who feared God (1:15–21); **new page**

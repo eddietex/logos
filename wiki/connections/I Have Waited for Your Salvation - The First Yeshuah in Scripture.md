@@ -29,7 +29,7 @@ tags: [connection]
 
 The poem is twelve sayings addressed to twelve sons. **Verse 18 is five Hebrew words, in the first
 person, addressed to God** — ***lîšûʿātəkā qiwwîtî YHWH*** — **and it sits between [[Dan (person)]]'s
-serpent (49:17) and [[Gad]]'s raiders (49:19), with nothing to connect it to either.** It is **the
+serpent (49:17) and [[Gad (son of Jacob)]]'s raiders (49:19), with nothing to connect it to either.** It is **the
 only prayer in the chapter** and **the only occurrence of the name *Yahweh* in the chapter**, which
 otherwise names God three times in two verses and always by a title.
 

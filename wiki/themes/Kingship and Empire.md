@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### Captain of four hundred — 1 Samuel 22:2
+
+*He became captain over them*, *ləśār* (22:2 WLC). Saul had made David *captain of a thousand*, *śar ʾālep̄* (18:13),
+to keep him away from court. Now David leads a band of his own. The verb for the men who gather to him,
+*wayyiṯqabbəṣû*, is the one used for the elders who gathered to demand a king (8:4). See [[The Cave of Adullam]] and
+[[David's Men]]. Source: stored WEB 1 Samuel 8:4; 18:13; 22:2; Hebrew WLC, 2026-11-30.
+
 ### *The king of the land* — 1 Samuel 21:11
 
 The first public naming of David as king comes from the Philistines. *Isn't this David the king of the land?*,
@@ -803,6 +810,7 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:2; *he became captain over them*; the anointed gathers a following.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; *Isn't this David the king of the land?*; the first public naming, by the enemy.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:13–16, 30–33; Jonathan yields the succession; Saul warns *you will not be established, nor will your kingdom*.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:8, 13; *What can he have more but the kingdom?*; captain over a thousand.

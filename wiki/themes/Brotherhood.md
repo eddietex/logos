@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### *His brothers … went down there to him* — 1 Samuel 22:1
+
+Eliab had said to David at the battle line, *I know your pride* (17:28). When David is a fugitive, *his brothers and all
+his father's house heard it, they went down there to him* (22:1). The text does not say why they came. Judah left his
+brothers and went to Adullam (Genesis 38:1). Jephthah's brothers drove him out (Judges 11:2). David's brothers come to
+him in the same cave. See [[The Cave of Adullam]]. Source: stored WEB Genesis 38:1; Judges 11:2; 1 Samuel 17:28; 22:1.
+
 ### *Benjamin their brother*, and the brothers of Shiloh — Judges 21:6, 22
 
 After the war Israel *grieved for Benjamin their brother*, *binyāmin ʾāḥîw* (21:6, WLC), and the grief
@@ -461,6 +468,7 @@ harm, and David turns *toward another* (17:30). See [[David Comes to the Camp]] 
 [[Sent to See His Brothers - Joseph at Shechem and David at Elah]]. Source: stored WEB 1 Samuel 17:12–40; Genesis 37:14–20; Hebrew WLC.
 
 ## Key passages
+- [[The Cave of Adullam]] — 1 Samuel 22:1; David's brothers come down to him.
 - [[David Comes to the Camp]] — 1 Samuel 17:17–30; sent to his brothers' *šālôm*; Eliab's anger.
 - [[Wives for Benjamin]] — Judges 21:6, 22; *Benjamin their brother*, and the brothers of Shiloh.
 - [[The War Against Benjamin]] — Judges 20:13, 23, 28; *their brothers*, and *Benjamin my brother*.
