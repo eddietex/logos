@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *The enemies of my lord the king* — 1 Samuel 29:3, 8, 10
+
+[[Achish (son of Maoch)]] introduces David as *the servant of Saul the king of Israel* (29:3) and sends him off with
+*the servants of your lord* (29:10), still naming Saul as David's lord. Between the two, David protests that he wants to
+*fight against the enemies of my lord the king* (29:8). Achish hears himself; the reader has heard David call Saul *my
+lord the king* (24:8; 26:17, 19). The princes' question, *with what should this fellow reconcile himself to his lord?*
+(29:4), assumes the second reading. See [[The Philistines Send David Away]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Royal city, crown town, and vassal bodyguard — 1 Samuel 27:4–6, 12; 28:1–2
 
 David's flight to [[Gath]] ends [[Saul]]'s pursuit (*he sought no more again for him*, 27:4), yet places Israel's
@@ -896,6 +904,8 @@ successor named aloud: *Yahweh has torn the kingdom out of your hand, and given 
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[The Philistines Send David Away]] — 1 Samuel 29:3–10; *the servant of Saul the king of Israel*; *the enemies of
+  my lord the king*, with two kings to choose from.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 14, 17–20; Saul disguised in *other clothing*, prostrate before dead
   Samuel, told *Yahweh has torn the kingdom out of your hand, and given it to your neighbor, even to David*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:4–6, 12; 28:1–2; Saul's pursuit ends; *the royal city* of Gath

@@ -291,7 +291,18 @@ unrighteously, are an abomination to Yahweh"* (15–16). See [[Justice, Family D
 
 Samuel ends his judgeship by asking for an audit: *Witness against me before Yahweh, and before his anointed. Whose ox have I taken? Whose donkey have I taken? Whom have I defrauded? Whom have I oppressed? Of whose hand have I taken a ransom to make me blind my eyes? I will restore it to you* (12:3). The people clear him, and Yahweh and the king are named witnesses (12:4–5). It answers both his sons, who *took bribes* (8:3), and the king who *will take* (8:11–17). Moses made a similar defence, *I have not taken one donkey from them* (Numbers 16:15). See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
+### Upright in the eyes of the deceived — 1 Samuel 29:3–9
+
+[[Achish (son of Maoch)]] gives [[David]] every word of integrity he has: *no fault* (*məʾûmâ*, 29:3), *upright*
+(*yāšār*), *good*, *no evil* (29:6), *good … as an angel of God* (29:9). David answers *What have I done?* (29:8).
+After 27:8–12 the reader knows Achish's verdict rests on what David has hidden. The words echo Saul's verdict at En
+Gedi, *you have done good to me, whereas I have done evil to you* (24:17), and David's own *What evil is in my hand?*
+(26:18). See [[The Philistines Send David Away]] and [[What Have I Done - David's Four Protests in 1 Samuel]].
+Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *no fault*, *upright*, *no evil*, said of David by the king
+  he has deceived.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:11; *neither evil nor disobedience in my hand*, proved by the skirt.
 - [[Jotham's Fable]] — Judges 9:16, 19; *truly and righteously*, Joshua's pair turned on Shechem.
 

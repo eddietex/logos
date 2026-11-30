@@ -50,14 +50,25 @@ servant can do*), Achish names him *my bodyguard forever* — literally *keeper 
 … kol-hayyāmîm*, 28:2). See [[David Among the Philistines at Ziklag]], [[Made Odious - Baash from Shechem to Absalom]],
 and [[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]].
 
-**Later (stored WEB; not yet ingested).** At Aphek Achish defends David to the Philistine princes (*I have found no fault
-in him*, 29:3) and tells David *you are good in my sight, as an angel of God* (29:9), before sending him home at the
-princes' insistence — because the princes suspect David will reconcile himself to Saul *with the heads of these men*
-(29:4), the exact irony under Achish's title *keeper of my head*.
-
 See [[David Feigns Madness at Gath]] and [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel
-21:10–15; 22:1; 27:2–12; 28:1–2; 29:3–9. 1 Kings 2:39–40 checked at bible-api.com (`translation=web`), 2026-11-30.
+21:10–15; 22:1; 27:2–12; 28:1–2. 1 Kings 2:39–40 checked at bible-api.com (`translation=web`), 2026-11-30.
 Hebrew WLC (OpenScriptures morphhb), `1Sam`, `1Kgs`, and `Ps`, 2026-11-30.
+
+### *As an angel of God* — 1 Samuel 29:1–11
+
+At the muster at [[Aphek]], David and his men march *in the rear with Achish* (29:2). When the Philistine princes ask
+*What about these Hebrews?*, Achish defends him: *Isn't this David, the servant of Saul the king of Israel, who has been
+with me these days, or rather these years, and I have found no fault in him since he fell away to today?* (29:3). The
+princes overrule him. They fear David will turn in the battle and reconcile himself to his lord *with the heads of these
+men* (29:4), the word under Achish's own title for David, *keeper of my head* (28:2).
+
+Achish then does three things no other foreigner does in the book. He swears by Israel's God, *As Yahweh lives* (29:6);
+he gives David a full verdict of integrity, *upright*, *good in my sight*, *I have not found evil in you* (29:6); and he
+calls him *good in my sight, as an angel of God* (29:9). He also still names Saul as David's lord: *the servants of your
+lord who have come with you* (29:10). Every word of his praise follows sixteen months of being deceived (27:8–12). This
+is his last appearance in 1 Samuel. See [[The Philistines Send David Away]],
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]], and
+[[What Have I Done - David's Four Protests in 1 Samuel]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Timeline / key events
 - Receives the fugitive David at Gath, hears his servants call him *the king of the land*, and refuses the feigned
@@ -65,9 +76,12 @@ Hebrew WLC (OpenScriptures morphhb), `1Sam`, `1Kgs`, and `Ps`, 2026-11-30.
 - Receives David, six hundred men, and their households at Gath; grants him Ziklag; believes his false raid reports
   (*my servant forever*); summons him to war against Israel and makes him *my bodyguard forever* — 1 Samuel 27:2–28:2,
   [[David Among the Philistines at Ziklag]]
-- Defends David to the Philistine princes at Aphek, then sends him away — 1 Samuel 29:1–11 *(not yet ingested)*
+- Defends David to the Philistine princes at Aphek, swears *As Yahweh lives* to his uprightness, calls him *as an angel
+  of God*, and sends him away — 1 Samuel 29:1–11, [[The Philistines Send David Away]]
 
 ## Appears in
+- [[The Philistines Send David Away]] — 1 Samuel 29:2–10; *I have found no fault in him*; *As Yahweh lives*; *as an
+  angel of God*; sends David home.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–12; 28:1–2; *Achish the son of Maoch, king of Gath*; grants
   Ziklag; *believed David*; *my servant forever*; *my bodyguard forever*.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; *Achish the king of Gath*; *Do I lack madmen …? Should this

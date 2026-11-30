@@ -537,7 +537,18 @@ and Josiah disguising themselves before their fatal battles. See
 [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1 Samuel 19:17; 28:8, 12. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### Praised for honesty by the man he deceived — 1 Samuel 29:3–9
+
+After sixteen months of false raid reports (27:8–12), [[Achish (son of Maoch)]] tells the Philistine princes *I have
+found no fault in him* (29:3), swears *As Yahweh lives, you have been upright* and *I have not found evil in you*
+(29:6), and calls David *good in my sight, as an angel of God* (29:9). David asks *What have I done? What have you found
+in your servant …?* (29:8), the question he had honestly asked three times before. The princes, who never met David,
+judge him correctly for the wrong reasons. See [[The Philistines Send David Away]] and
+[[What Have I Done - David's Four Protests in 1 Samuel]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[The Philistines Send David Away]] — 1 Samuel 29:3–9; Achish vouches for David's honesty; David protests *What have I
+  done?*
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 12; Saul's disguise in *other clothing* unmasked by the medium's
   cry, *Why have you deceived me? For you are Saul!*
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–12; 28:2; false raid reports to Achish, total slaughter of

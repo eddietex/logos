@@ -70,7 +70,7 @@ glossed from the WLC, not from stored WEB). Both make the episode an occasion fo
   not said. See [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
 - **The song again.** The servants quote the women's song from 18:7 word for word, and add that it was sung *in dances*,
   *bamməḥōlôṯ* (21:12 WLC). It was the song that made Saul *very angry* (18:8). Now it puts David in danger in Gath,
-  as it will put him under suspicion again at Aphek (29:5, stored WEB; not yet ingested). The song does him harm in
+  as it will put him under suspicion again at Aphek (29:5, [[The Philistines Send David Away]]). The song does him harm in
   Israel and among the Philistines alike. See [[Singing Women (of Saul's time)]].
 - **He laid these words up in his heart.** *Wayyāśem dāwiḏ ʾeṯ-haddəḇārîm hāʾēlleh bilḇāḇô* (21:13 WLC). This is the
   first time in the book that David is called *very afraid*, *wayyiraʾ məʾōḏ* (21:13 WLC). Up to now fear belonged to
@@ -104,7 +104,7 @@ glossed from the WLC, not from stored WEB). Both make the episode an occasion fo
   said *zeh dāwiḏ*, *this is David*; Achish twice calls him only *zeh*, *this fellow* (21:12, 16 WLC). He refuses David
   his name and his house. Six chapters later he takes David into both. David *lived with Achish at Gath, he and his
   men* (27:3) and is given Ziklag (27:6, [[David Among the Philistines at Ziklag]]), and is later called *good in my
-  sight, as an angel of God* (29:9, stored WEB; not yet ingested).
+  sight, as an angel of God* (29:9, [[The Philistines Send David Away]]).
 - **The irony of the madman.** Achish says he has madmen enough. In Israel the reader has watched the anointed king
   tormented by *an evil spirit from God* that *came mightily on Saul, and he prophesied in the middle of the house*
   (18:10), and has seen Saul lie *naked all that day and all that night* at Naioth (19:24). Now the anointed successor
@@ -178,7 +178,7 @@ song of 18:7. It looks forward to David's return to Achish with six hundred men 
   [[The Burden of Wisdom]], [[Righteousness and Wisdom Under Question]]
 - 1 Samuel 22:1–5 — David escapes to the cave of Adullam — [[The Cave of Adullam]]
 - 1 Samuel 27:1–28:2; 29:1–11 — David returns to Achish and is trusted by him —
-  [[David Among the Philistines at Ziklag]] (29:1–11 not yet ingested)
+  [[David Among the Philistines at Ziklag]], [[The Philistines Send David Away]]
 
 ## Notes
 

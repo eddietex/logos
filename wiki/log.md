@@ -30300,3 +30300,49 @@ Psalm 83:10; 139:20, Isaiah 8:19; 29:4, Jeremiah 46:21, Amos 6:4, and Malachi 4:
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
 links, no duplicate basenames, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 29.1-11 — The Philistines Send David Away
+
+Unattended run (`/ingest auto`). Created `wiki/passages/1 Samuel/The Philistines Send David Away.md` and three
+connection pages: [[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]],
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]], and
+[[What Have I Done - David's Four Protests in 1 Samuel]].
+
+Revised [[1 Samuel]] (overview paragraph, box checked, three key-theme lines, one key-places line); seven people
+([[David]], [[Achish (son of Maoch)]], [[The Philistines]], [[David's Men]], [[Saul]],
+[[Singing Women (of Saul's time)]], [[Satan]]); six places ([[Aphek]], [[Jezreel]], [[The Valley of Jezreel]],
+[[The Land of the Philistines]], [[Ziklag]], [[Shunem]]); eight themes ([[Providence]], [[Deception]],
+[[The Nations]], [[War]], [[Oaths and Vows]], [[Kingship and Empire]], [[Integrity]], [[Praise and Song]]); and six
+existing connections: [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]],
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]],
+[[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]],
+[[Abram the Hebrew - The First Use of the Name]], [[As Yahweh Lives - The Three Oaths of Saul]], and
+[[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]]. Forward references to 1 Samuel 29
+marked *not yet ingested* were pointed at the new page in [[David Among the Philistines at Ziklag]],
+[[David Feigns Madness at Gath]], [[David Plays the Harp for Saul]], [[Jonathan's Attack at Michmash]],
+[[Saul's Jealousy of David]], and [[Saul and the Medium at Endor]]. Also updated `wiki/books/index.md` (45 / 47),
+People Index A-E (three rows) and N-Z (three rows), `wiki/places/index.md` (five rows), `wiki/themes/index.md` (eight
+rows), Connections Index A-C (one new, two revised), D-H (one revised), O-S (one new, three revised), and T-Z (one
+new), and `wiki/index.md`. Frontmatter totals: 531 passages, 420 people, 629 places, 88 themes, 1003 connections.
+
+Judgment calls: the planned boundary 29:1–11 and title stand. No new person or place pages: the Philistine *lords*
+(*sərānîm*) and *princes* (*śārîm*) are kept on [[The Philistines]], and *the spring which is in Jezreel* is filed on
+[[Jezreel]] (the Issachar town, not [[Jezreel (Judah)]]), with the valley noted on [[The Valley of Jezreel]]. Three new
+connections for uncaptured threads: the simile *kəmalʾaḵ (hā)ʾĕlōhîm* said of David by Achish, the woman of Tekoa,
+and Mephibosheth; the Chronicler's parallel to the dismissal (1 Chronicles 12:19–22); and David's four *meh ʿāśîṯî*
+protests (17:29; 20:1; 26:18; 29:8). [[Shunem]] got only an inline link, since chapter 29 does not name it.
+
+Recorded, not resolved: Philistine positions in 28:4 vs. 29:1, 11; whether David would have fought, and which king
+*my lord the king* (29:8) means; *princes* vs. *lords* in 29:3–9 and in 1 Chronicles 12:19 (Chronicles Hebrew not
+checked); Achish's *these days, or rather these years* (29:3) vs. *a full year and four months* (27:7); and the longer
+Septuagint of 29:10 (recalled, not checked).
+
+Sources: 1 Samuel 29:1–11 from stored WEB (`raw/bible/1 Samuel.md`). Comparisons from stored WEB Numbers 22, 27,
+Leviticus 7, 19, 22, Joshua 13, Judges 3, 8, 16, and 1 Samuel as cited on the passage page. 1 Chronicles 12:1, 19–22,
+2 Samuel 3:25; 14:17, 20; 19:22, 27, Psalm 121:8, and Galatians 4:14 checked at bible-api.com (`translation=web`),
+2026-11-30. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Sam`, `Ruth`, `Prov`, and `Ps`,
+checked 2026-11-30; occurrence claims cover those files only.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
+links, baseline 53 not-yet-started books.

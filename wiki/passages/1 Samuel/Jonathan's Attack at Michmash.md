@@ -208,7 +208,7 @@ intend.
 - **The Hebrews with the Philistines.** *Kᵊʾeṯmôl šilšôm* (21, WLC), *as before*, literally *as yesterday and the
   day before*. The verse distinguishes *Hebrews* from *Israel*: Hebrews who had been with the Philistines *turned to
   be with Israel* (WLC). Later the Philistine princes will ask of David's men, *What about these Hebrews?* (29:3,
-  stored WEB; not yet ingested).
+  [[The Philistines Send David Away]]).
 - **Followed hard.** *Wayyaḏbəqû* (22, WLC), hiphil of *dāḇaq*, *cling*, the verb of Ruth who *clung to* Naomi
   (Ruth 1:14, stored WEB; WLC *dāḇəqâ*, qal).
 - **So Yahweh saved Israel that day.** *Wayyôšaʿ YHWH bayyôm hahûʾ ʾeṯ-yiśrāʾēl* (23, WLC) is word for word the

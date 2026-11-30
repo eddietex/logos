@@ -20,7 +20,7 @@ The text does not say whether they meant the second line as a slight. In Hebrew 
 smaller one, as in *the ten thousands of Ephraim … the thousands of Manasseh* (Deuteronomy 33:17, stored WEB); Saul
 hears it as a ranking: *What can he have more but the kingdom?* (18:8). The couplet goes on without them: the servants
 of Achish quote it at Gath (21:11) and the Philistine princes at Aphek (29:5), each time as *they sang to one another
-… in dances* (stored WEB; 29:5 not yet ingested). At Gath the song is what identifies David, and it frightens him
+… in dances* (stored WEB; see [[The Philistines Send David Away]]). At Gath the song is what identifies David, and it frightens him
 into feigning madness (21:12–13; see [[David Feigns Madness at Gath]]). See [[Saul's Jealousy of David]] and
 [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
 
@@ -35,10 +35,11 @@ Source: stored WEB 1 Samuel 18:6–8; 21:11; 29:5; Exodus 15:20–21; Judges 11:
 - Come out of all the cities of Israel with tambourines, joy, and instruments to meet Saul; sing *Saul has slain his
   thousands, and David his ten thousands* — 1 Samuel 18:6–7.
 - Their song is quoted by Achish's servants at Gath — 21:11, [[David Feigns Madness at Gath]].
-- Their song is quoted by the Philistine princes at Aphek — 29:5 *(not yet ingested)*.
+- Their song is quoted by the Philistine princes at Aphek — 29:5, [[The Philistines Send David Away]].
 
 ## Appears in
 
+- [[The Philistines Send David Away]] — 1 Samuel 29:5; not present; their song quoted by the Philistine princes.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:6–7; the song of thousands and ten thousands.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; not present; their song quoted by the servants of Achish.
 

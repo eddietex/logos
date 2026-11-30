@@ -22,7 +22,12 @@ Amalekite messenger (2 Samuel 1:1; 4:10, WEB checked). 1 Chronicles 12:1–2, 20
 and Manassite warriors joined David at Ziklag; Nehemiah 11:28 (WEB checked) lists it among resettled Judean towns. See
 [[David Among the Philistines at Ziklag]].
 
-Source: stored WEB Joshua 15:31; 19:5; 1 Samuel 27:5–12; 30:1–5. 2 Samuel 1:1; 4:10; 1 Chronicles 12:1–2, 20–21;
+At Aphek the Philistine princes call it David's *place where you have appointed him* (*məqômô ʾăšer hip̄qaḏtô šām*,
+29:4, WLC) and send him back to it (29:11); he reaches it *on the third day* (30:1). 1 Chronicles 12:20 (WEB checked)
+says men of Manasseh joined him *as he went to Ziklag*. See [[The Philistines Send David Away]] and
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
+
+Source: stored WEB Joshua 15:31; 19:5; 1 Samuel 27:5–12; 29:4, 11; 30:1–5. 2 Samuel 1:1; 4:10; 1 Chronicles 12:1–2, 20–21;
 Nehemiah 11:28 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), files
 `Josh`, `1Sam`, `2Sam`, and `1Chr`, 2026-11-30.
 
@@ -39,6 +44,7 @@ Simeon's list in 19:5 also names Ziklag; see [[Simeon's Lot Within Judah - Joshu
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Appears in
+- [[The Philistines Send David Away]] — 1 Samuel 29:4, 11; *his place where you have appointed him*; David sent back to it.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:6; granted by Achish to David *that day*; *therefore Ziklag
   belongs to the kings of Judah to this day*.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.

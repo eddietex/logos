@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### Sent away by the enemy's suspicion — 1 Samuel 29:1–11
+
+[[David]] marches at the rear of the Philistine army, pledged to fight Israel (28:1–2). The way out comes from the
+Philistine princes, who will not take *these Hebrews* into battle (29:3–4). No one prays, inquires, or receives an
+oracle, and Yahweh's name occurs once, in [[Achish (son of Maoch)]]'s oath (29:6). The narrator does not attribute the
+escape to Yahweh, as he did not name Yahweh in 27:1–28:2; the reader sees the hand without being shown it, as in the
+Joseph chapters above. See [[The Philistines Send David Away]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *A deep sleep from Yahweh* and three ways Saul may die — 1 Samuel 26:8–12, 23
 
 In Saul's sleeping camp at [[The Hill of Hachilah]], [[Abishai]] repeats the cave men's reading of providence — *God
@@ -659,6 +667,8 @@ oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, 
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
 ## Key passages
+- [[The Philistines Send David Away]] — 1 Samuel 29:3–11; David's dilemma lifted by the Philistine princes' suspicion,
+  with Yahweh named only in Achish's oath.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:8–12, 23; *a deep sleep from Yahweh* (*tardēmaṯ yhwh*) on
   Saul's camp; *God has delivered up your enemy*, accepted yet not acted on; three ways Yahweh may end Saul's life.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:26, 32–34, 38–39; Yahweh sends Abigail to withhold David from bloodguilt,

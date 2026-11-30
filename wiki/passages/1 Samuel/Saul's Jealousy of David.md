@@ -94,7 +94,8 @@ that Saul stopped loving him (16:21); he says only what Saul feared and what he 
   Manasseh*; Judges 20:10; and 1 Samuel 18:7, 8; 21:11 WEB (21:12 WLC); 29:5 (stored WEB). Read as poetry, the second
   number may simply answer the first, as in Deuteronomy 33:17, where the larger number goes to the younger, Ephraim;
   Saul does not read it so. Whether the women meant a slight is not said. The couplet is quoted twice more, both times
-  by Philistines (21:11; 29:5, stored WEB; not yet ingested). See
+  by Philistines (21:11; 29:5,
+  [[The Philistines Send David Away]]). See
   [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
 - **Slain, slaughter, strike.** *Mēhakkôṯ*, *from the slaughter* (6); *hikkâ*, *has slain* (7); and Saul's *ʾakkeh*,
   *I will pin* (11, WLC): all *nāḵâ* (lemma 5221) in the *hiphil*. The WEB's *pin* is literally *I will strike David
@@ -200,7 +201,7 @@ Saul here; the text says *very angry*, *displeased*, *watched*, *afraid*, and *i
   (18:12, 15)
 
 ## Cross-references
-- 1 Samuel 21:11; 29:5 — the couplet quoted by the Philistines —
+- 1 Samuel 21:11; 29:5 — the couplet quoted by the Philistines — [[The Philistines Send David Away]],
   [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]]
 - Exodus 15:20–21; 32:18–19; Judges 11:34; 21:21 — women, tambourines, and dances —
   [[With Tambourines and with Dances - Miriam, Jephthah's Daughter, and the Daughters of Shiloh]]

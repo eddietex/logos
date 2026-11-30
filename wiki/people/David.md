@@ -471,7 +471,24 @@ and given it to your neighbor, even to David* (*ləḏāwiḏ*, 28:17, WLC). See
 
 Source: stored WEB 1 Samuel 15:28; 28:17. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Sent away from Aphek — 1 Samuel 29:1–11
+
+David marches *in the rear with Achish* when the Philistines muster at [[Aphek]] (29:2). The Philistine princes ask
+*What about these Hebrews?* and refuse him, fearing he will become *an adversary* (*śāṭān*) in the battle and win back
+his lord *with the heads of these men*, and they quote the women's song (29:3–5). [[Achish (son of Maoch)]] swears *As
+Yahweh lives* that David has been *upright* and calls him *good in my sight, as an angel of God*, but sends him home
+(29:6–10). David protests in the words of his earlier, honest protests, *What have I done?*, and asks why he may not
+*fight against the enemies of my lord the king* (29:8), a phrase that can mean Achish or Saul. The dilemma of 28:1–2 is
+lifted without his choosing, and he leaves at dawn for Ziklag (29:11). See [[The Philistines Send David Away]],
+[[What Have I Done - David's Four Protests in 1 Samuel]],
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]], and
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
+
+Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 29:1–11 — marches at the rear of the Philistine army to Aphek; refused by the Philistine princes; praised
+  by Achish *as an angel of God* and sent back to Ziklag at dawn. [[The Philistines Send David Away]]
 - 1 Samuel 28:17 — absent, but named aloud by dead Samuel to Saul for the first time as the *neighbor* given the torn
   kingdom. [[Saul and the Medium at Endor]]
 - 1 Samuel 27:1–28:2 — despairs of surviving Saul in Israel; crosses with six hundred men and their households to Achish
@@ -540,6 +557,8 @@ Source: stored WEB 1 Samuel 15:28; 28:17. Hebrew WLC (OpenScriptures morphhb), 2
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[The Philistines Send David Away]] — 1 Samuel 29:1–11; at the rear of the Philistine army; refused by the princes;
+  *What have I done?*; sent home by Achish at dawn.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:17; not present, named aloud by Samuel to Saul as the *neighbor* given
   the torn kingdom.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2; crosses to Achish of Gath with six hundred men;

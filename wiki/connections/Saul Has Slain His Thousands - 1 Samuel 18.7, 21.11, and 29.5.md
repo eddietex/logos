@@ -12,8 +12,8 @@ tags: [connection]
 - [[David Feigns Madness at Gath]] — **1 Samuel 21:11** (21:12 WLC) — *The servants of Achish said to him, "Isn't this David the king of the land? Didn't
   they sing to one another about him in dances, saying, 'Saul has slain his thousands, and David his ten
   thousands?'"* Stored WEB.
-- **1 Samuel 29:5** — *Isn't this David, of whom people sang to one another in dances, saying, 'Saul has slain his
-  thousands, and David his ten thousands?'* Stored WEB; not yet ingested.
+- [[The Philistines Send David Away]] — **1 Samuel 29:5** — *Isn't this David, of whom people sang to one another in
+  dances, saying, 'Saul has slain his thousands, and David his ten thousands?'* Stored WEB.
 
 ## Analysis
 
@@ -50,3 +50,12 @@ a song can do once a second name is in it. See [[Singing Women (of Saul's time)]
 Sources: stored WEB 1 Samuel 16:1; 18:7–8; 21:11; 29:4–5; Genesis 24:60; Numbers 10:36; Judges 20:10; Deuteronomy 32:30; 33:17. Hebrew from
 the WLC (OpenScriptures morphhb), files `Gen` through `2Sam` and `Ruth`, downloaded 2026-11-21; occurrence claims cover
 those files only, and lemma claims follow morphhb's tagging.
+
+### 1 Samuel 29:1–11 now ingested
+
+In [[The Philistines Send David Away]] the princes quote the song as their last argument, after asking *What about
+these Hebrews?* and fearing David will reconcile himself to his lord *with the heads of these men* (29:3–5). Achish had
+just called David *the servant of Saul the king of Israel* (29:3); the song answers that he was never only Saul's
+servant. At Gath the song put David in danger and he escaped by feigning madness (21:12–13). At Aphek it does the
+escaping for him: it keeps him out of a battle against Israel he had pledged to fight (28:1–2). Source: stored WEB
+1 Samuel 21:11–13; 28:1–2; 29:3–5. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

@@ -194,7 +194,7 @@ had declared metaphorically at Gilgal: *rebellion is as the sin of witchcraft* (
   post-mortem distinction.
 - **Philistine troop positions — 28:4 vs. 29:1–11.** Here the Philistines are already encamped at [[Shunem]] in the
   Jezreel Valley while Israel holds [[Gilboa]] (28:4); in the very next chapter they muster at Aphek (29:1) and only
-  march *up to Jezreel* at 29:11. The narrative interleaves Saul's and David's threads rather than keeping strict linear
+  march *up to Jezreel* at 29:11 ([[The Philistines Send David Away]]). The narrative interleaves Saul's and David's threads rather than keeping strict linear
   chronology.
 - **1 Samuel 15:35 vs. 19:24 and 28:12–19.** 15:35 states *Samuel came no more to see Saul until the day of his death*.
   Here Samuel is already dead, and Saul summons him rather than Samuel going to see Saul; the wiki notes the framing

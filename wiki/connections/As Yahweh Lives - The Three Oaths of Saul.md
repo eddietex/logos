@@ -93,3 +93,11 @@ Yahweh* (*bayhwh*, 28:10) that no guilt/punishment (*ʿāwōn*) will befall [[Th
 own decree had *cut off* (28:3, 9) and what Leviticus 20:27 makes capital. The oath stands untouched only because Saul
 falls on Gilboa the next day (28:19; 31:6). Source: stored WEB 1 Samuel 28:3–11, 19; 31:6; Leviticus 20:27. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### 1 Samuel 29:6 — the oath in a Philistine mouth
+
+One chapter after Saul's third oath, [[Achish (son of Maoch)]] swears the same formula, *ḥay-yhwh*, to [[David]]: *As
+Yahweh lives, you have been upright* (29:6, WLC). It is not one of Saul's oaths and does not change the three rows
+above, but it stands beside the last of them. Saul swore by Yahweh's life to shield a medium; a Philistine king swears
+by it to vouch for a man who has been deceiving him (27:8–12). See [[The Philistines Send David Away]]. Source: stored
+WEB 1 Samuel 27:8–12; 28:10; 29:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

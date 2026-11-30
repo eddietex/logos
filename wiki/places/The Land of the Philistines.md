@@ -105,6 +105,7 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 
 ## Appears in
 
+- [[The Philistines Send David Away]] — 1 Samuel 29:11; David sent back *into the land of the Philistines*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 7, 11; David's sixteen-month refuge in *the land* / *country
   of the Philistines* under Achish.
 - [[The Nations Left to Test Israel]] — Judges 3:3; the five lords of the Philistines.
@@ -159,3 +160,5 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
   [[The Angel Sent Ahead]]
 - David and his six hundred men escape here from Saul and dwell *in the country of the Philistines* a year and four
   months — 1 Samuel 27:1–11, [[David Among the Philistines at Ziklag]]
+- David, refused by the Philistine princes at Aphek, returns *into the land of the Philistines* — 1 Samuel 29:11,
+  [[The Philistines Send David Away]]

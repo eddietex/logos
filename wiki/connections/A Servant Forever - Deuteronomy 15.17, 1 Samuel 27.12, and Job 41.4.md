@@ -33,7 +33,8 @@ forever*, and 2 Samuel 7:29's *house of your servant forever*, *bêṯ ʿaḇdə
    ləʿeḇeḏ ʿôlām*, *and he will be to me for a servant forever*) over [[David]]. Unlike Deuteronomy's servant, David does
    not stay out of love for Achish's house; Achish believes David stays because he has burned every bridge to Israel
    (*haḇʾēš hiḇʾîš*, see [[Made Odious - Baash from Shechem to Absalom]]). And like Job imagining Leviathan on a leash,
-   Achish has misread whom he holds: within two chapters the Philistine princes see what Achish cannot (29:4), and
+   Achish has misread whom he holds: within two chapters the Philistine princes see what Achish cannot (29:4,
+   [[The Philistines Send David Away]]), and
    Israel's anointed returns to Ziklag and soon to the throne of Judah (2 Samuel 2:4).
 
 **What the link claims and does not claim.** Neither 1 Samuel 27:12 nor Job 41:4 quotes Deuteronomy 15:17 directly. The

@@ -21,7 +21,7 @@ any character, in heaven or on earth, including in the epilogue that settles eve
 **He is not called Satan.** All fourteen occurrences in Job 1–2 carry the definite article, and
 Hebrew proper names do not take the article. *Haśśāṭān* is a title — *the adversary*, *the accuser*,
 roughly *the Prosecutor* — and the noun behind it is an ordinary word for an opponent. David is
-called a *śāṭān* by the Philistine commanders at 1 Samuel 29:4; Hadad and Rezon are *śāṭān* to
+called a *śāṭān* by the Philistine commanders at 1 Samuel 29:4 ([[The Philistines Send David Away]]); Hadad and Rezon are *śāṭān* to
 Solomon at 1 Kings 11:14 and 11:23; Solomon says at 1 Kings 5:4 that he has no *śāṭān*; the psalmist
 asks for one to be set at his enemy's right hand at Psalm 109:6. **And at Numbers 22:22 and 32 the
 Angel of Yahweh himself stands in Balaam's road *ləśāṭān*, as an adversary** — the same word, used

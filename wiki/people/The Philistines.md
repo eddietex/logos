@@ -301,6 +301,17 @@ narrative threads interleave rather than running in strict linear order. See [[S
 
 Source: stored WEB 1 Samuel 28:4–5, 15, 19; 29:1, 11.
 
+### Lords and princes at Aphek — 1 Samuel 29:1–11
+
+The Philistines gather *all their armies* to [[Aphek]], their muster point in the book's first war (4:1), while Israel
+camps by the spring in [[Jezreel]] (29:1). Two offices appear. The *lords* (*sərānîm*, the title of the five city
+rulers in Joshua 13:3 and Judges 3:3) pass in review *by hundreds and by thousands* (29:2) and *don't favor* David
+(29:6–7). The *princes* (*śārîm*, commanders) challenge Achish, *What about these Hebrews?*, fear that David will become
+*an adversary* (*śāṭān*) in the battle and reconcile himself to Saul *with the heads of these men*, and quote the
+women's song (29:3–5). Their verdict stands: *He shall not go up with us to the battle* (29:9). At dawn David turns
+back and the Philistines *went up to Jezreel* (29:11). See [[The Philistines Send David Away]] and
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -331,9 +342,13 @@ Source: stored WEB 1 Samuel 28:4–5, 15, 19; 29:1, 11.
   with Israel* — 1 Samuel 27:1–28:2. [[David Among the Philistines at Ziklag]]
 - Gather and encamp in Shunem facing Saul at Gilboa; their camp terrifies Saul; Samuel foretells Yahweh will deliver
   Israel and Israel's army into their hand — 1 Samuel 28:4–5, 15, 19. [[Saul and the Medium at Endor]]
+- Muster at Aphek; their princes refuse to let David fight with them and he is sent home; they go up to Jezreel —
+  1 Samuel 29:1–11. [[The Philistines Send David Away]]
 
 
 ## Appears in
+- [[The Philistines Send David Away]] — 1 Samuel 29:1–11; muster at Aphek; the princes' *What about these Hebrews?*;
+  David refused and sent home; they go up to Jezreel.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:4–5, 15, 19; encamp at Shunem, terrify Saul, and are named by Samuel as
   the hand into which Yahweh will deliver Israel.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 7, 11; 28:1; David's sixteen-month refuge in their land;

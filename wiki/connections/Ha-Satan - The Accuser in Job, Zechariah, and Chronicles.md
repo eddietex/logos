@@ -24,7 +24,7 @@ tags: [connection]
 - **Numbers 22:22, 32** — *"God's angel placed himself in the way for an adversary against him"*
   (*ləśāṭān*) — [[The Angel of Yahweh]]
 - **1 Samuel 29:4** — the Philistine commanders on David: *"lest in the battle he become an
-  adversary to us"*
+  adversary to us"* — [[The Philistines Send David Away]]
 - **1 Kings 5:4; 11:14, 23, 25** — Solomon has no *śāṭān*, and then two of them, both raised up by
   Yahweh
 - **Psalm 109:6** — *"Set a wicked man over him. Let an adversary stand at his right hand."*

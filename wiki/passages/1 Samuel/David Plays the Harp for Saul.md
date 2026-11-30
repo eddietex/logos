@@ -125,7 +125,7 @@ loves him. The reader knows what Saul does not.
   (2 Samuel 18:15). Abimelech and Saul, the two men troubled by *an evil spirit from God* in those books, both die by
   asking their armor bearer to kill them; Abimelech's does, and Saul's refuses (Judges 9:54; 1 Samuel 31:4, stored
   WEB). The text does not say whether the armor bearer of 31:4 is David; by then David is with the Philistines
-  (29:1–11, not yet ingested). See [[Jonathan's Armor Bearer]].
+  (29:1–11, [[The Philistines Send David Away]]). See [[Jonathan's Armor Bearer]].
 - **Found favor in my sight.** *Kî-māṣāʾ ḥēn bəʿênāy* (22, WLC), the idiom of Noah (Genesis 6:8) and of Ruth before
   Boaz (Ruth 2:10) (stored WEB). See [[Favor and Grace]].
 - **The spirit is *on* Saul, and *to* Saul.** Verse 16 has *ʿālêḵā*, *on you*; verse 23 *ʾel-šāʾûl*, *to Saul*; 18:10

@@ -171,7 +171,7 @@ march against Israel and appointed *keeper of my head* to a Philistine king (28:
   days*. One chapter earlier David mocked [[Abner]] for failing to *keep watch* (*šāmar*, 26:15–16) over Saul's head
   (26:7, 11–12, 16); David himself took Goliath's *head* (17:51, 54, 57); and in 29:4 the Philistine princes will ask,
   *with what should this fellow reconcile himself to his lord? Should it not be with the heads of these men?* (29:4,
-  stored WEB; not yet ingested).
+  [[The Philistines Send David Away]]).
 
 **How it connects.** The pericope is the dark sequel to both [[David Feigns Madness at Gath]] (21:10–15) and
 [[David Spares Saul at the Hill of Hachilah]] (26:1–25). David's fear of perishing (*sāp̄â*, 27:1) echoes the verb he
@@ -281,8 +281,8 @@ Manassite warriors defected to David at Ziklag during this exile, a detail 1 Sam
 - 1 Samuel 25:42–43 — David's marriages to Abigail and Ahinoam — [[David, Nabal, and Abigail]]
 - 1 Samuel 23:13, 27 — six hundred men; *pāšaṭ* (raid) — [[David Saves Keilah]],
   [[Jonathan Strengthens David at Horesh]]
-- 1 Samuel 29:1–11 — the Philistine princes reject Achish's trust and send David back from Aphek (stored WEB; not yet
-  ingested)
+- 1 Samuel 29:1–11 — the Philistine princes reject Achish's trust and send David back from Aphek —
+  [[The Philistines Send David Away]]
 - 1 Kings 2:39–40 — *Achish, son of Maacah, king of Gath* in Solomon's reign (WEB and WLC checked; not yet ingested)
 - 1 Chronicles 2:9, 25–42 — genealogy of Jerahmeel son of Hezron (WEB checked; not yet ingested)
 - 1 Chronicles 12:1–2, 19–20 — Benjamite and Manassite warriors joining David at Ziklag (WEB checked; not yet ingested)

@@ -12,7 +12,7 @@ tags: [place]
 *The Philistines gathered themselves together, and came and encamped in Shunem* (*bəšûnēm*, lemma 7766, WLC), while
 [[Saul]] gathers all Israel and encamps in [[Gilboa]] (1 Samuel 28:4). Seeing the Philistine army from Gilboa, Saul
 trembles greatly, receives no answer from Yahweh, and slips away at night to [[Endor]] (28:5–8). In the very next
-chapter (29:1, 11) the Philistines muster at Aphek and march up to Jezreel, showing that chapter 28's Saul thread and
+chapter (29:1, 11; [[The Philistines Send David Away]]) the Philistines muster at Aphek and march up to Jezreel, showing that chapter 28's Saul thread and
 chapter 29's David thread interleave rather than running in strict linear sequence. See [[Saul and the Medium at Endor]].
 
 Later in the historical books *(not yet ingested)*, Shunem is the hometown of *Abishag the Shunammite*, brought to warm

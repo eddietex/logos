@@ -233,14 +233,22 @@ later *the sweet psalmist of Israel* (2 Samuel 23:1, WEB checked at bible-api.co
 The women come out *singing and dancing … with tambourines, with joy, and with instruments of music* (18:6), and *sang
 to one another*, *wattaʿănênâ* (morphhb lemma 6030 c), the verb of Miriam's *answered them* (Exodus 15:21) (WLC). It is
 the victory song of the sea and of Mizpah (Judges 11:34), and it praises two men, not Yahweh. The couplet outlives the
-day and is quoted at Gath and at Aphek (21:11; 29:5, stored WEB; not yet ingested). The same chapter keeps David's
+day and is quoted at Gath and at Aphek (21:11; 29:5, [[The Philistines Send David Away]]). The same chapter keeps David's
 harp, *as he did day by day* (18:10), and the music no longer calms the king. See [[Saul's Jealousy of David]],
 [[Singing Women (of Saul's time)]], and
 [[With Tambourines and with Dances - Miriam, Jephthah's Daughter, and the Daughters of Shiloh]]. Source: stored WEB
 Exodus 15:20–21; Judges 11:34; 1 Samuel 18:6–10; 21:11; 29:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+### The song at Aphek — 1 Samuel 29:5
+
+The Philistine princes quote the women's couplet word for word, *Saul has slain his thousands, and David his ten
+thousands*, as Achish's servants had at Gath (21:11). At Gath the song nearly cost David his life; at Aphek it costs him
+his place in the battle against Israel. See [[The Philistines Send David Away]] and
+[[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 
+- [[The Philistines Send David Away]] — 1 Samuel 29:5; the women's song quoted by the Philistine princes.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; the women's song quoted by Achish's servants; Psalm 34's heading.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:6–7, 10; the women's song of thousands and ten thousands; the harp again.
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16–23; David's harp, and Saul *refreshed*.

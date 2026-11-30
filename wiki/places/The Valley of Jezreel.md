@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### Saul's last battlefield — 1 Samuel 28:4; 29:1, 11
+
+The Philistines camp at [[Shunem]] and Saul on [[Gilboa]] (28:4); in the next chapter Israel is *by the spring which is
+in Jezreel* and the Philistines go up from [[Aphek]] *to Jezreel* (29:1, 11). The valley where Gideon routed Midian
+(Judges 7) is where Saul will fall (31:1, stored WEB; not yet ingested). See [[The Philistines Send David Away]] and
+[[Saul and the Medium at Endor]]. Source: stored WEB 1 Samuel 28:4; 29:1, 11; 31:1.
+
 ### Lying along the valley — Judges 7:12
 
 *The Midianites and the Amalekites and all the children of the east lay along in the valley like locusts
@@ -46,6 +53,8 @@ Source: stored WEB Joshua 17:14–18.
 
 ## Appears in
 
+- [[The Philistines Send David Away]] — 1 Samuel 29:1, 11; Israel by the spring in Jezreel; the Philistines go up to it.
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:4; the Philistines at Shunem, Saul on Gilboa.
 - [[The Dream of the Barley Loaf]] — Judges 7:12; the eastern army lying along the valley.
 - [[Gideon's Three Hundred]] — Judges 7:1, 8; Midian below, Gideon at the spring of Harod.
 - [[The Fleece]] — Judges 6:33; Midian, Amalek, and the children of the east encamp here.

@@ -672,9 +672,13 @@ Source: stored WEB 1 Samuel 9:2; 15:28; 16:7; 19:17, 24; 22:18; 28:3–25. 1 Chr
   shield her; hears dead Samuel name David, cite Amalek, and foretell his and his sons' death tomorrow; falls *his full
   length on the earth*; eats the medium's fattened calf and unleavened bread and departs into the night — 28:3–25,
   [[Saul and the Medium at Endor]].
+- Not present; named by Achish as David's former master, *Saul the king of Israel*, and as the lord David might
+  reconcile himself to *with the heads of these men* — 29:3–5, 10, [[The Philistines Send David Away]].
 
 
 ## Appears in
+- [[The Philistines Send David Away]] — 1 Samuel 29:3–5, 10; not present; *the servant of Saul the king of Israel*;
+  David's *lord*, in the princes' fear and in Achish's dismissal; named in the women's song.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3–25; camps at Gilboa, unanswered by Yahweh, disguised at Endor by
   night, sentenced by dead Samuel, collapses strengthless, eats the medium's meal, and departs into the night.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 4; told that David fled to Gath, he ends his pursuit for

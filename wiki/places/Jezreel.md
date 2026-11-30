@@ -7,15 +7,32 @@ tags: [place]
 
 ## Overview
 
+### The spring in Jezreel — 1 Samuel 29:1, 11
+
+*The Israelites encamped by the spring which is in Jezreel* (*bāʿayin ʾăšer bəyizrəʿeʾl*, 29:1, WLC) while the
+Philistines mustered at [[Aphek]], and after David was sent away *the Philistines went up to Jezreel* (29:11). The
+narrative has already set the two armies in the valley, the Philistines at [[Shunem]] and Saul on [[Gilboa]] (28:4), so
+the Jezreel of chapter 29 is the northern town and plain of Issachar, not [[Jezreel (Judah)]], the home of David's wife
+[[Ahinoam (of Jezreel)]] (25:43). Whether *in Jezreel* names the town or the valley the text does not settle. See
+[[The Philistines Send David Away]] and [[The Valley of Jezreel]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### Issachar's allotment — Joshua 19:18
+
 Named in Issachar’s border and city register (18–23), totaling sixteen cities with their villages and ending at the Jordan. No individual capture is narrated. Distinguished from Jezreel (Judah) in Joshua 15:56; the town is not the same page as The Valley of Jezreel.
 
 Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 
 ## Appears in
+- [[The Philistines Send David Away]] — 1 Samuel 29:1, 11; Israel's camp by the spring; the Philistines go up to it.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 
 ## Related places
 - [[The Jordan]] — see the same tribal register.
+- [[The Valley of Jezreel]] — the plain named for it
+- [[Aphek]], [[Shunem]], and [[Gilboa]] — the Philistine muster, the Philistine camp, and Saul's camp (1 Samuel 28:4; 29:1)
+- [[Jezreel (Judah)]] — the different Jezreel of Ahinoam (1 Samuel 25:43)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
+- Israel camps by its spring before the battle of Gilboa; the Philistines go up to it from Aphek — 1 Samuel 29:1, 11,
+  [[The Philistines Send David Away]]

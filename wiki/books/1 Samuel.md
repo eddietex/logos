@@ -579,6 +579,19 @@ before they rise up and walk away into the night (28:20–25). See
 [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]],
 [[As Yahweh Lives - The Three Oaths of Saul]], and [[All That Day and All That Night - Saul Fallen Before Samuel]].
 
+[[The Philistines Send David Away]] (29:1–11) returns to David where 28:2 left him, at the rear of the Philistine army
+with [[Achish (son of Maoch)]]. The Philistines muster at [[Aphek]], where the ark was lost in chapter 4, and Israel
+camps by the spring in [[Jezreel]] (29:1–2). The Philistine princes ask *What about these Hebrews?* Achish vouches
+for David, *I have found no fault in him*, but the princes fear he will *become an adversary* (*śāṭān*) in the battle
+and win back his lord *with the heads of these men*, and they quote the women's song a third time (29:3–5). Achish
+swears *As Yahweh lives* to David's uprightness, calls him *good in my sight, as an angel of God*, and sends him home;
+David protests, *What have I done? … that I may not go and fight against the enemies of my lord the king?*, leaving open
+which king he means (29:6–10). He leaves at first light for the land of the Philistines, and the Philistines go up to
+Jezreel (29:11). The dilemma of 28:1–2 is lifted by Philistine suspicion, with no inquiry or oracle and Yahweh named only
+in Achish's oath. See [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]],
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]], and
+[[What Have I Done - David's Four Protests in 1 Samuel]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -645,7 +658,7 @@ merge, or reorder them freely.
 - [x] [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25
 - [x] [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2
 - [x] [[Saul and the Medium at Endor]] — 1 Samuel 28:3–25
-- [ ] The Philistines Send David Away — 1 Samuel 29:1–11
+- [x] [[The Philistines Send David Away]] — 1 Samuel 29:1–11
 - [ ] David Recovers the Captives of Ziklag — 1 Samuel 30:1–31
 - [ ] The Death of Saul and His Sons — 1 Samuel 31:1–13
 
@@ -869,6 +882,9 @@ merge, or reorder them freely.
 - [[Prophecy and Vision]] and [[Idolatry]] — Yahweh silent by *dreams, by Urim, or by prophets*; Saul turns to a medium at Endor despite his own purge (28:3, 6–11)
 - [[Judgment]] and [[Life and Death]] — dead Samuel brought up *covered with a robe*, naming *even to David*, citing Amalek, and foretelling *tomorrow you and your sons will be with me* (28:13–19)
 - [[Hospitality]] and [[Light and Darkness]] — Saul fallen *his full length on the earth* after a day-and-night fast; fed a fattened calf and unleavened bread by the medium before walking away *that night* (28:20–25)
+- [[Providence]] and [[Deception]] — David's dilemma lifted by Philistine suspicion; Achish swears to the uprightness of the man who has deceived him (29:3–9)
+- [[The Nations]] and [[Oaths and Vows]] — a Philistine king swears *As Yahweh lives* and calls David *as an angel of God* (29:6, 9)
+- [[Integrity]] and [[Kingship and Empire]] — *What have I done?*; *the enemies of my lord the king*, with two kings to choose from (29:8)
 
 
 ## Key people
@@ -1003,4 +1019,5 @@ merge, or reorder them freely.
 - [[The Negev]] — *the South of Judah, against the South of the Jerahmeelites, and against the South of the Kenites*, David's false raid targets (27:10)
 - [[Shunem]] and [[Gilboa]] — the Philistine and Israelite encampments on the eve of Saul's final battle (28:4)
 - [[Endor]] — town of the medium visited by Saul at night (28:7)
+- [[Aphek]] and [[Jezreel]] — the Philistine muster where David is sent away, and Israel's camp *by the spring which is in Jezreel* (29:1, 11)
 

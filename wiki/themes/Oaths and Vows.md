@@ -706,7 +706,15 @@ here), the only one the narrative never contradicts is the one invoked to shield
 [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Samuel 14:39, 45; 19:6; 28:10. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### *As Yahweh lives* in a Philistine mouth — 1 Samuel 29:6
+
+One chapter after Saul swears by Yahweh to protect a medium (28:10), [[Achish (son of Maoch)]], king of Gath, swears
+*ḥay-yhwh* to [[David]]'s uprightness: *As Yahweh lives, you have been upright* (29:6, WLC). It is the oath formula of
+Israel in the mouth of a Philistine, sworn to vouch for a man who has been deceiving him. See
+[[The Philistines Send David Away]] and [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[The Philistines Send David Away]] — 1 Samuel 29:6; Achish swears *As Yahweh lives* to David's uprightness.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:10; Saul's third *As Yahweh lives* oath, sworn *by Yahweh* to shield
   the medium from punishment for necromancy.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:10–11, 16; *As Yahweh lives* twice (over Saul's fate and

@@ -66,3 +66,11 @@ claim it does; the phrase is also Moses' and Caleb's for fitness for war and lea
 14:11). What 1 Samuel adds is that the king who sends David out gives him, unwillingly, the shepherd's place. Source:
 stored WEB Numbers 27:17; Deuteronomy 31:2; Joshua 14:11; 1 Samuel 18:13, 16. Hebrew WLC (OpenScriptures morphhb),
 2026-11-21; this section adds a source-language claim to a page that had none.
+
+### 1 Samuel 29:6 — going out and coming in with Achish
+
+In [[The Philistines Send David Away]] the phrase comes back in a Philistine mouth. Achish tells David, *your going out
+and your coming in with me in the army is good in my sight* (*ṣēʾṯəḵā ûḇōʾăḵā ʾittî bammaḥăneh*, 29:6, WLC). The
+words that made Israel love David (18:16) now describe his service in the army marching against Israel, and in the same
+breath Achish sends him away from it. Source: stored WEB 1 Samuel 18:16; 29:6. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.

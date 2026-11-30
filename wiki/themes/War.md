@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### The muster at Aphek — 1 Samuel 29:1–2, 11
+
+[[The Philistines]] gather *all their armies* to [[Aphek]], the muster point of the book's first Philistine war (4:1),
+while Israel camps by the spring in [[Jezreel]] (29:1). The lords pass in review *by hundreds and by thousands*, with
+David's men at the rear (29:2). The princes keep David out of the battle for fear he will become *an adversary*
+(*śāṭān*) *in the battle* (29:4). At dawn David turns south and the Philistines go up to Jezreel (29:11), toward Gilboa.
+See [[The Philistines Send David Away]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Raids from Ziklag and the Philistine muster — 1 Samuel 27:8–11; 28:1–2
 
 From [[Ziklag]], [[David]] and [[David's Men]] habitually raid (*wayyip̄šəṭû*, *pāšaṭ*, 27:8, 10) [[The Geshurites]],
@@ -1121,6 +1129,8 @@ David *killed them with a great slaughter*, *makkâ ḡǝḏôlâ*, the phrase u
 stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[The Philistines Send David Away]] — 1 Samuel 29:1–4, 11; the Philistine muster at Aphek and review of the troops;
+  David kept out of the battle.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–11; 28:1–2; covert southern raids with total slaughter and
   livestock plunder; Philistine war muster *to fight with Israel*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:2–16; three thousand chosen men; the camp *within the

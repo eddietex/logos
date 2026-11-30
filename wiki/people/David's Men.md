@@ -95,6 +95,15 @@ From [[Ziklag]] they go up with David to raid [[The Geshurites]], [[The Girzites
 him in the army (28:1). See [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:2–3, 8; 28:1.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### At the rear at Aphek — 1 Samuel 29:2–11
+
+*David and his men passed on in the rear with Achish* (29:2). The Philistine princes call them *these Hebrews* (29:3),
+and Achish, sending them home, calls them *the servants of your lord who have come with you* (29:10), still Saul's men
+in his eyes. They rise early with David and leave at first light for the land of the Philistines (29:11). 1 Chronicles
+12:19–22 (WEB checked; not yet ingested) adds that men of Manasseh joined David on the way to Ziklag. See
+[[The Philistines Send David Away]] and [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
+Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -111,9 +120,13 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
   — 1 Samuel 26:4, 6, [[David Spares Saul at the Hill of Hachilah]]
 - Settle with their households at Gath and Ziklag under Achish; raid southern peoples; summoned to march with the
   Philistines against Israel — 1 Samuel 27:2–3, 8; 28:1, [[David Among the Philistines at Ziklag]]
+- March at the rear of the Philistine army with David and Achish; called *these Hebrews* and *the servants of your
+  lord*; sent home at dawn — 1 Samuel 29:2–11, [[The Philistines Send David Away]]
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[The Philistines Send David Away]] — 1 Samuel 29:2, 3, 10–11; at the rear with Achish; *these Hebrews*; *the
+  servants of your lord*; sent home at dawn.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–3, 8; 28:1; six hundred men, *every man with his household*,
   at Gath and Ziklag; raid southern peoples; summoned to the Philistine muster.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:4, 6; spies sent out; [[Ahimelech the Hittite]] and

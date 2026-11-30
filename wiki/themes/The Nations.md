@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### A Philistine king swears by Yahweh — 1 Samuel 29:1–11
+
+At [[Aphek]] the Philistine princes refuse to fight beside *these Hebrews* (29:3). [[Achish (son of Maoch)]] defends
+David and then dismisses him with an oath by Israel's God, *As Yahweh lives* (29:6), and the highest praise any
+foreigner gives David in the book, *as an angel of God* (29:9). The Philistines see David as an Israelite who will turn
+in battle; Achish sees him as his own man. See [[The Philistines Send David Away]] and
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Vassal to Achish, raider of the south, and mustered against Israel — 1 Samuel 27:1–28:2
 
 [[David]] and six hundred Israelite households dwell for sixteen months in [[The Land of the Philistines]] under
@@ -745,6 +753,8 @@ list, without explanation.
 See [[Laws for Going to War]]. Source: stored WEB Deuteronomy 20:1–20.
 
 ## Key passages
+- [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *What about these Hebrews?*; a Philistine king's *As Yahweh
+  lives* and *as an angel of God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2; David's sixteen-month vassalage to Achish, raids on
   the Geshurites, Girzites, and Amalekites, and Philistine war muster against Israel.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18; *Doeg the Edomite* kills the priests Israel's guard will not touch.
