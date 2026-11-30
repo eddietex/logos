@@ -9,9 +9,9 @@ tags: [person]
 
 The priest of Yahweh at [[Nob]], and the central priestly figure of 1 Samuel 21–22. In 21:1–9 he is called *Ahimelech
 the priest*; chapter 22 supplies his patronymic, *Ahimelech the priest, the son of Ahitub* (22:9, 11, 20, stored WEB). Qualified from the start by his father's name — matching [[Ahijah (son of Ahitub)]] and
-[[Ahitub (son of Phinehas)]] — because `Ahimelech the Hittite` appears later in the same book (1 Samuel 26:6, stored WEB;
-not yet ingested) and an `Ahimelech son of Abiathar` is named in 2 Samuel 8:17 and 1 Chronicles 24:3 (recalled, not
-checked).
+[[Ahitub (son of Phinehas)]] — because [[Ahimelech the Hittite]] appears later in the same book (1 Samuel 26:6,
+[[David Spares Saul at the Hill of Hachilah]]) and an `Ahimelech son of Abiathar` is named in 2 Samuel 8:17 and
+1 Chronicles 24:3 (recalled, not checked).
 
 By his patronymic *son of Ahitub*, Ahimelech belongs to the priestly house of [[Eli]] through [[Phinehas (son of Eli)]]
 and [[Ahitub (son of Phinehas)]] (14:3; 22:9, 20), and thus stands under the sentence spoken against Eli's house at

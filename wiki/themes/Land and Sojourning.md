@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### Driven out of *Yahweh's inheritance* — 1 Samuel 26:19–20
+
+From the ridge opposite Hachilah, [[David]] names what Saul's pursuit is doing to him: human slanderers *have driven
+me out today that I shouldn't cling to Yahweh's inheritance, saying, "Go, serve other gods!" Now therefore, don't let my
+blood fall to the earth away from the presence of Yahweh* (26:19–20). *Driven me out* (*gērəšûnî*) echoes Eden and
+Cain's expulsion from *the face* of Yahweh (Genesis 3:24; 4:14), and *Yahweh's inheritance* (*naḥălaṯ yhwh*) binds the
+land of Israel to Israel's worship just as Joshua 22:19–25 and Deuteronomy 4:28; 28:36, 64 do — on the eve of David's
+flight into Philistia (27:1–3). See [[David Spares Saul at the Hill of Hachilah]] and
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Genesis 3:24; 4:14; Deuteronomy
+4:28; 28:36, 64; Joshua 22:19–25; 1 Samuel 26:19–20; 27:1–3; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Out of Judah and back — 1 Samuel 22:1–5
 
 David returns from Gath to *the cave of Adullam* in Judah (22:1), then crosses to *Mizpeh of Moab* to leave his parents
@@ -1156,6 +1167,8 @@ and recites a father who *"lived there"* in Egypt, *wayyāgor*, as a sojourner (
 us"* (15). See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:1–15; Genesis 12:10.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19–20; *driven me out today that I shouldn't cling to
+  Yahweh's inheritance, saying, "Go, serve other gods!"*; *away from the presence of Yahweh*.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–5; Adullam, Moab, and *go into the land of Judah*.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10; David's first flight out of the land, to Gath.
 - [[Boaz Redeems at the Gate]] — Ruth 4:3–10; Elimelech's parcel redeemed; *my own inheritance*; *the name of the dead on his inheritance*.

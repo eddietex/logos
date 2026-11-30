@@ -58,8 +58,8 @@ At En Gedi the men are with David *in the innermost parts of the cave* when Saul
 time, and now they quote Yahweh: *Behold, the day of which Yahweh said to you, "Behold, I will deliver your enemy into
 your hand, and you shall do to him as it shall seem good to you"* (24:4). The book records no such word. David refuses,
 *and checked his men with these words, and didn't allow them to rise against Saul* (24:7); the verb, *wayšassaʿ* (WLC),
-elsewhere means *tear*. They go up with him to the stronghold (24:22). At the hill of Hachilah the same reading will come
-from Abishai, by name (26:8). See [[David Spares Saul at En Gedi]] and
+elsewhere means *tear*. They go up with him to the stronghold (24:22). At the hill of Hachilah the same reading returns from [[Abishai]], by name (26:8;
+[[David Spares Saul at the Hill of Hachilah]]). See [[David Spares Saul at En Gedi]] and
 [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel
 24:3–7, 22; 26:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
@@ -75,6 +75,16 @@ servants fetch Abigail from Carmel, and she offers *to wash the feet of the serv
 [[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:5–16, 20, 27, 40–41; 30:9–10, 24. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### Spies and named companions at Hachilah — 1 Samuel 26:4, 6
+
+When Saul comes down to the wilderness of Ziph a second time, David *sent out spies* (*məraggəlîm*) to confirm his
+arrival (26:4). Before descending into Saul's camp at night, David addresses two companions by name —
+[[Ahimelech the Hittite]] and [[Abishai]] the son of [[Zeruiah]], brother of [[Joab]] — the first individual members of
+his fugitive band to be named in 1 Samuel (26:6). Abishai goes down with him and repeats the cave men's reading of
+providence (*God has delivered up your enemy into your hand today*, 26:8), only to be restrained by David once more.
+See [[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB 1 Samuel 26:4–11. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -87,10 +97,14 @@ servants fetch Abigail from Carmel, and she offers *to wash the feet of the serv
   [[David Spares Saul at En Gedi]]
 - Praised as *a wall* to Nabal's shepherds; four hundred march against Nabal while two hundred stay by the baggage;
   receive Abigail's provisions and later fetch her to David — 1 Samuel 25:5–16, 27, 40, [[David, Nabal, and Abigail]]
+- Spies confirm Saul's arrival at Hachilah; Ahimelech the Hittite and Abishai are the first members named individually
+  — 1 Samuel 26:4, 6, [[David Spares Saul at the Hill of Hachilah]]
 - Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:4, 6; spies sent out; [[Ahimelech the Hittite]] and
+  [[Abishai]] named individually for the first time.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:5–16, 20, 27, 40–41; ten messengers; *a wall* to the shepherds; 400 with
   swords and 200 *by the baggage*; receive Abigail's gift and fetch her.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:3–7, 22; in the cave; *the day of which Yahweh said to you*; checked by David's words.

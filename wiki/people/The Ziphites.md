@@ -26,21 +26,28 @@ for you have had compassion on me* (23:21), and sends them back to find David's 
 say why they betray David, who is of their own tribe; David had just saved the Judahite town of Keilah from the
 Philistines (23:1–5). See [[Jonathan Strengthens David at Horesh]].
 
-Their report is repeated, nearly word for word, at 26:1 (stored WEB; not yet ingested), and Saul comes down again to
-the wilderness of Ziph (26:2). Psalm 54 is set by its superscription *when the Ziphites came and said to Saul, "Isn't
-David hiding himself among us?"* (recalled, not checked). See
-[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]] and
-[[Delivered Up - Saul's Claim at Keilah and the Hand of God]].
+### The second report — 1 Samuel 26:1
+
+After Samuel's death and the Nabal episode, *The Ziphites* (*hazzîp̄îm*, now with the article, WLC) *came to Saul to
+Gibeah, saying, "Doesn't David hide himself in the hill of Hachilah, which is before the desert?"* (26:1). The question
+is nearly word for word 23:19's, dropping *with us* (*ʿimmānû*), *in the strongholds in the woods*, and the offer to
+deliver him up, and shifting *on the south of the desert* to *before the desert* (*ʿal pənê hayəšîmōn*). Saul
+immediately comes down to the wilderness of Ziph with three thousand chosen men, setting up the second sparing of Saul.
+See [[David Spares Saul at the Hill of Hachilah]] and
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]]. Psalm 54's superscription follows 23:19's
+wording (*with us*) rather than 26:1's (WLC Psalm 54:2, checked 2026-11-30).
 
 Sources: stored WEB Joshua 15:55; 1 Samuel 23:1–24; 26:1–2. Hebrew from the WLC (OpenScriptures morphhb), file
-`1Sam`, 2026-11-30. Psalm 54's superscription recalled, not checked.
+`1Sam` and `Ps` 54:2, 2026-11-30.
 
 ## Timeline / key events
 - Go up to Saul at Gibeah, name David's hiding place, and offer to deliver him up — 1 Samuel 23:19–20.
 - Blessed by Saul and sent back to Ziph to make sure — 23:21–24.
-- Report David at the hill of Hachilah a second time — 26:1 (not yet ingested).
+- Report David at the hill of Hachilah a second time — 26:1, [[David Spares Saul at the Hill of Hachilah]].
 
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1; come to Saul at Gibeah a second time to report David in
+  the hill of Hachilah.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:19–24; *our part will be to deliver him up into the king's
   hand*.
 

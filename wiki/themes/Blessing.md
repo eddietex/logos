@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### Saul's final blessing on David — 1 Samuel 26:25
+
+The last words [[Saul]] ever speaks to [[David]] in Scripture are a blessing: *You are blessed, my son David. You will
+both do mightily, and will surely prevail* (*bārûḵ ʾattâ bənî ḏāwiḏ gam ʿāśōh ṯaʿăśeh wəḡam yāḵōl tûḵāl*, 26:25, WLC).
+Two emphatic infinitives absolute (*doing you will do, prevailing you will prevail*) replace his earlier pursuit with a
+pronouncement of David's inevitable triumph, right before the two separate for good. See
+[[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB 1 Samuel 26:25; Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### Abigail's *blessing* and David's fourfold *Blessed* — 1 Samuel 25:27, 32–33, 39
 
 The root *brk* frames the resolution of chapter 25. [[Abigail (wife of David)]] calls the provisions she brings *this
@@ -651,6 +660,8 @@ of two imperatives of *bārak* addressed to Yahweh in Deuteronomy; the other is 
 
 ## Key passages
 
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:25; Saul's final words to David: *You are blessed, my son
+  David. You will both do mightily, and will surely prevail.*
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:14, 27, 32–33, 39; Abigail's gift called *this blessing*; David blesses
   Yahweh, her discretion, and her, and blesses Yahweh again at Nabal's death.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:20–21; Eli blesses Elkanah and Hannah, and she bears five more.

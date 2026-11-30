@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh will strike him* — 1 Samuel 26:8–11
+
+Standing over the sleeping [[Saul]] at [[The Hill of Hachilah]], [[Abishai]] asks leave to pin him to the ground *at
+one stroke* with his own spear (26:8). Fresh from watching *Yahweh struck Nabal* (*nāḡap̄*, 25:38), [[David]] refuses
+and leaves Saul's death to Yahweh using the very same verb: *As Yahweh lives, Yahweh will strike him* (*yiggāp̄ennû*);
+*or his day shall come to die; or he shall go down into battle and perish* (26:10). Restraint against Saul now rests on
+both the boundary of *Yahweh's anointed* (26:9, 11) and the demonstrated reality that Yahweh executes his own judgments.
+See [[David Spares Saul at the Hill of Hachilah]] and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel
+25:38; 26:8–11; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *From avenging yourself with your own hand* — 1 Samuel 25:21–39
 
 One chapter after refusing to lift his hand against Saul at En Gedi, David sets out with four hundred swords to wipe
@@ -298,6 +309,8 @@ nearly cost Jonathan his life, here for a plan to cost David his. Four verses la
 morphhb), 2026-11-28.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:8–11; refuses Abishai's single spear-stroke and leaves
+  Saul's end to Yahweh (*Yahweh will strike him*).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:21–39; Abigail keeps David from *avenging yourself with your own hand*;
   Yahweh strikes Nabal ten days later.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:12–15; *may Yahweh avenge me of you; but my hand will not be on you*.

@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### Two *As Yahweh lives* oaths and *Yahweh forbid* — 1 Samuel 26:10–11, 16
+
+At [[The Hill of Hachilah]], [[David]] backs his restraint and his rebuke with three solemn formulas. Over the sleeping
+king he swears *As Yahweh lives* (*ḥay-yhwh*) that Yahweh himself will end Saul's life (26:10), and seals his refusal
+with *Yahweh forbid* (*ḥālîlâ llî mêyhwh*) *that I should stretch out my hand against Yahweh's anointed* (26:11, echoing
+24:6). Across the ravine he swears *As Yahweh lives* a second time to indict [[Abner]] and the guard as *worthy to die*
+(*bənê-māweṯ*, 26:16 — the exact oath-and-verdict David will pronounce on the rich man in Nathan's parable, 2 Samuel
+12:5, WEB and WLC checked). See [[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB 1 Samuel 24:6;
+26:10–11, 16; 2 Samuel 12:5 checked at bible-api.com (`translation=web`); Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### Three oaths on the mountain road — 1 Samuel 25:22, 26, 34
 
 Three solemn oaths turn the crisis of chapter 25. David swears a self-curse oath to wipe out every male of [[Nabal]]'s
@@ -687,6 +698,8 @@ is kept across generations (2 Samuel 9; 21:7, recalled, not checked). See [[Jona
 20:3, 13, 17, 21, 42.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:10–11, 16; *As Yahweh lives* twice (over Saul's fate and
+  Abner's negligence) and *Yahweh forbid* against touching *Yahweh's anointed*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:22, 26, 34; David's self-curse vow stopped by Abigail's *as Yahweh lives,
   and as your soul lives*, confirmed by David's third oath.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:21–22; *Swear now therefore to me by Yahweh*; *David swore to Saul*.

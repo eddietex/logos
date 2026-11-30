@@ -11,7 +11,8 @@ tags: [place]
 
 *Then the Ziphites came up to Saul to Gibeah*, *haggiḇʿāṯâ* (23:19, WLC), to offer to hand David over. Gibeah is still
 where Saul is found, as at 22:6; the Ziphites come *up* from Judah's hill-country wilderness, and Saul goes *down*
-(23:20). They return the same way at 26:1 (stored WEB; not yet ingested). See [[Jonathan Strengthens David at Horesh]].
+(23:20). They return the same way at 26:1 (*The Ziphites came to Saul to Gibeah*, [[David Spares Saul at the Hill of Hachilah]]).
+See [[Jonathan Strengthens David at Horesh]] and [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]].
 Source: stored WEB 1 Samuel 22:6; 23:19–20; 26:1. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ### Saul's court under the tamarisk — 1 Samuel 22:6–19
@@ -101,6 +102,7 @@ the stored text it is Hosea's byword, *as in the days of
 Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1; the Ziphites come to Saul here a second time.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:19; the Ziphites come up to Saul here.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; Saul's court under the tamarisk, where the priests of Nob are condemned.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:10; *the house* where Saul throws the spear is not named; Saul's house is at Gibeah (10:26; 15:34).
@@ -125,6 +127,8 @@ Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 - [[Sodom]] — the city whose night it repeats.
 
 ## Events here
+- The Ziphites come to Saul a second time to report David hiding at the hill of Hachilah (1 Samuel 26:1,
+  [[David Spares Saul at the Hill of Hachilah]]).
 - The Ziphites come up to Saul to offer to deliver David up (1 Samuel 23:19–21).
 - Saul holds court under the tamarisk; Doeg informs on Ahimelech; the priests of Nob are condemned (1 Samuel 22:6–18).
 - Saul goes up to his house at *Gibeah of Saul* after his rejection (1 Samuel 15:34).

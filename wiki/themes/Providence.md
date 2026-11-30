@@ -6,6 +6,19 @@ tags: [theme]
 
 ## Definition / overview
 
+### *A deep sleep from Yahweh* and three ways Saul may die — 1 Samuel 26:8–12, 23
+
+In Saul's sleeping camp at [[The Hill of Hachilah]], [[Abishai]] repeats the cave men's reading of providence — *God
+has delivered up your enemy into your hand today* (*siggar*, 26:8) — and [[David]] accepts the fact (*Yahweh delivered
+you into my hand today*, 26:23) while refusing the inference. Instead he swears that Yahweh governs Saul's end directly
+(*Yahweh will strike him; or his day shall come to die; or he shall go down into battle and perish*, 26:10, echoing
+*Yahweh struck Nabal* at 25:38). Only after David and Abishai walk out with the spear and water jar does the narrator
+explain why no one saw, knew, or woke: *because a deep sleep from Yahweh* (*tardēmaṯ yhwh*) *was fallen on them*
+(26:12). See [[David Spares Saul at the Hill of Hachilah]],
+[[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]], and
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]]. Source: stored WEB 1 Samuel 25:38; 26:8–12, 23; Hebrew
+WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Yahweh has withheld you* and *Yahweh struck Nabal* — 1 Samuel 25:26, 32, 34, 38–39
 
 Both speakers read a human intervention on a mountain road as Yahweh's direct restraint. [[Abigail (wife of David)]]
@@ -646,6 +659,8 @@ oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, 
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:8–12, 23; *a deep sleep from Yahweh* (*tardēmaṯ yhwh*) on
+  Saul's camp; *God has delivered up your enemy*, accepted yet not acted on; three ways Yahweh may end Saul's life.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:26, 32–34, 38–39; Yahweh sends Abigail to withhold David from bloodguilt,
   and strikes Nabal ten days later.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:4, 10, 18; *Yahweh had delivered you today into my hand*, accepted and not acted on.

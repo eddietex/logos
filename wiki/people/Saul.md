@@ -521,6 +521,31 @@ and [[Ahinoam (of Jezreel)]] (42–43), the notice severs David's marriage tie t
 
 Source: stored WEB 1 Samuel 25:42–44.
 
+### *I have played the fool* — 1 Samuel 26:1–25
+
+When [[The Ziphites]] come to him at [[Gibeah (Benjamin)]] a second time, Saul goes down to the wilderness of Ziph with
+*three thousand chosen men of Israel* and encamps on [[The Hill of Hachilah]] *before the desert, by the way* (26:1–3).
+He sleeps *within the place of the wagons* with his spear stuck in the ground at his head, surrounded by [[Abner]] and
+the army, all held fast by *a deep sleep from Yahweh* (*tardēmaṯ yhwh*, 26:5, 7, 12). [[David]] and [[Abishai]] enter
+the camp, David refuses Abishai's plea to pin Saul to the earth *at one stroke*, and David carries off the king's spear
+and water jar (26:8–12).
+
+Woken by David's rebuke of Abner from across the mountain, Saul recognizes the voice: *Is this your voice, my son
+David?* (26:17) — his exact words at En Gedi (24:16), without the weeping. Hearing David's plea against being driven
+from *Yahweh's inheritance* like *a flea* and *a partridge in the mountains*, Saul confesses: *I have sinned. Return, my
+son David; for I will no more do you harm, because my life was precious in your eyes today. Behold, I have played the
+fool, and have erred exceedingly* (26:21). It is his third *I have sinned* (15:24, 30; here), and *I have played the
+fool* (*hiskaltî*) echoes Samuel's verdict at Gilgal (13:13). Unlike En Gedi, he explicitly invites David to return;
+David ignores the offer, returns the spear through a young man, and commits his life to Yahweh's eyes rather than
+Saul's (26:22–24). Saul speaks his last words to David in Scripture as a blessing: *You are blessed, my son David. You
+will both do mightily, and will surely prevail.* Then *Saul returned to his place* (26:25), and the two never meet
+again. See [[David Spares Saul at the Hill of Hachilah]],
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]],
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]], and
+[[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]].
+
+Source: stored WEB 1 Samuel 13:13; 15:24, 30; 24:16; 26:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -591,9 +616,16 @@ Source: stored WEB 1 Samuel 25:42–44.
   home — 23:29–24:22.
 - Gives Michal his daughter, *David's wife*, to Palti the son of Laish, of Gallim — 25:44,
   [[David, Nabal, and Abigail]].
+- Informed again by the Ziphites at Gibeah; camps at the hill of Hachilah with three thousand men; spared in his sleep
+  under *a deep sleep from Yahweh* while David takes his spear and water jar; confesses *I have sinned … I have played
+  the fool*; blesses David for the last time and returns to his place — 26:1–25,
+  [[David Spares Saul at the Hill of Hachilah]].
 
 
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25; camps at Hachilah with three thousand; spared in his
+  sleep, loses his spear and water jar; *I have sinned … I have played the fool*; blesses David and parts from him for
+  good.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:44; not present in the story; reported as having given Michal to Palti.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:1–22; the three thousand; the cave and the cut skirt; *Is that your voice, my son David?*; *You are more righteous than I*; *I know that you will surely be king*; the oath for his offspring.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; *the hand of Saul my father won't find you*; *You are blessed by Yahweh*; *he deals very crafty*; the chase on the mountain, called off by the Philistines.
@@ -658,7 +690,8 @@ Source: stored WEB 1 Samuel 25:42–44.
 - [[Kenites]] — whom he warns away from Amalek for their kindness (15:6)
 - [[Goliath]] — the champion who calls Israel *servants to Saul* and defies its armies (17:8–10)
 - [[Pharaoh (of the Exodus)]] — the earlier king whose *I have sinned … please forgive my sin* he repeats (Exodus 10:16–17; 1 Samuel 15:24–25)
-- [[The Ziphites]] — who come up to him at Gibeah to offer David up, and whom he blesses (23:19–21)
+- [[The Ziphites]] — who come up to him at Gibeah twice to report David, and whom he blesses (23:19–21; 26:1)
+- [[Abishai]] — David's companion who asks to pin the sleeping Saul to the ground with his own spear (26:6–9)
 - [[Abimelech (of Abraham's time)]] — the earlier king who asked an oath for his descendants of the man God was with (Genesis 21:22–23)
 - [[Judah]] — whose *She is more righteous than I* (Genesis 38:26) Saul's confession resembles (24:17)
 

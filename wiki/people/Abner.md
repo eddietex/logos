@@ -22,9 +22,9 @@ of foreign commanders, Phicol to Abimelech (Genesis 21:22, 32; 26:26) and Sisera
 *captains of armies* Deuteronomy appoints for war (20:9) (stored WEB; WLC). See
 [[Saul's Wars and Household]].
 
-**Ahead (not yet ingested).** He sleeps beside Saul in the camp David enters, and is
-mocked by David for not guarding the king (26:5–15) (stored WEB). After Saul's death he makes *Ishbosheth the son
-of Saul* king (2 Samuel 2:8, WEB at bible-api.com).
+**Ahead (not yet ingested).** After Saul's death he makes *Ishbosheth the son of Saul* king (2 Samuel 2:8, WEB at
+bible-api.com), and is later killed at Hebron by [[Joab]] and [[Abishai]] for the blood of their brother Asahel
+(2 Samuel 3:27–30, WEB checked).
 
 Source: stored WEB 1 Samuel 9:1; 14:50–51; 20:25; 26:5–15; Judges 4:2, 7. 2 Samuel 2:8 checked at
 bible-api.com (`translation=web`), 2026-11-19. Hebrew WLC (OpenScriptures morphhb).
@@ -51,12 +51,34 @@ Saul's table. See [[Jonathan's Covenant and the Arrows]].
 
 Source: stored WEB 1 Samuel 20:25.
 
+### *Don't you answer, Abner?* — 1 Samuel 26:5–16
+
+At [[The Hill of Hachilah]], [[David]] sees where [[Saul]] lies sleeping *within the place of the wagons*, with *Abner
+the son of Ner, the captain of his army*, and the people encamped around him (26:5, 7). Held under *a deep sleep from
+Yahweh* (*tardēmaṯ yhwh*, 26:12), Abner neither sees nor hears as David and [[Abishai]] walk past him, debate Saul's
+life beside the king's head, and carry off Saul's spear and water jar (26:7–12).
+
+From *the top of the mountain afar off*, David calls directly to him: *Don't you answer, Abner?* Abner wakes and asks,
+*Who are you who cries to the king?* (26:13–14). David answers with biting irony: *Aren't you a man? Who is like you in
+Israel? Why then have you not kept watch over your lord, the king? For one of the people came in to destroy the king
+your lord* (26:15). He pronounces an oath of condemnation — *As Yahweh lives, you are worthy to die* (*bənê-māweṯ
+ʾattem*, literally *sons of death*, Saul's phrase for David at 20:31) — for failing to guard *Yahweh's anointed*, and
+tells him to look for *the king's spear* and *the jar of water* (26:16). Abner makes no reply; Saul recognizes David's
+voice and takes over the conversation (26:17). See [[David Spares Saul at the Hill of Hachilah]] and
+[[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]].
+
+Source: stored WEB 1 Samuel 20:31; 26:5–17. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
 - Sits *by Saul's side* at the new-moon meal while David's place stands empty — 20:25.
+- Sleeps around Saul at the hill of Hachilah under *a deep sleep from Yahweh* while David takes Saul's spear and water
+  jar; woken and mocked by David as *worthy to die* for failing to guard *Yahweh's anointed* — 26:5–16.
 
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:5, 7, 14–16; sleeps around Saul; woken and indicted by
+  David as *worthy to die* for failing to guard *Yahweh's anointed*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:50–51; *captain of his army*.
 - [[Jonathan Loves David]] — 1 Samuel 17:55–57; *As your soul lives, O king, I can't tell*; brings David to Saul.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:25; *Abner sat by Saul's side* at the new-moon table.
@@ -69,7 +91,9 @@ Source: stored WEB 1 Samuel 20:25.
 - [[Saul's Uncle]] — the unnamed uncle of 10:14, whom the text does not identify with him or with Ner
 - [[Phicol]] and [[Sisera]] — the earlier foreign holders of the title *captain of his army* (Genesis 21:22;
   Judges 4:2)
-- [[David]] — whom he brings to Saul (17:57)
+- [[David]] — whom he brings to Saul (17:57), and who mocks him from across the mountain at Hachilah (26:14–16)
+- [[Abishai]] and [[Joab]] — *the sons of Zeruiah*; Abishai enters Saul's camp beside the sleeping Abner (26:7), and
+  both brothers later kill Abner at Hebron (2 Samuel 3:27–30)
 
 ## Themes associated
 - [[War]]

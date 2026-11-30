@@ -173,7 +173,8 @@ Philistine raiders go out from Michmash (13:16–18, the next pericope). Jonatha
   act. See [[Joseph Reveals Himself]].
 - **You have done foolishly.** *Niskāltā* (13, WLC). *Sāḵal* occurs five times in the WLC of Genesis–2 Samuel:
   Laban to Jacob, *Now have you done foolishly* (Genesis 31:28, *hiskaltā*); here; Saul's own confession to
-  David, *Behold, I have played the fool* (1 Samuel 26:21, *hiskaltî*, stored WEB; not yet ingested); David's
+  David, *Behold, I have played the fool* (1 Samuel 26:21, *hiskaltî*,
+  [[David Spares Saul at the Hill of Hachilah]]); David's
   prayer about Ahithophel (2 Samuel 15:31); and David after the census, *I have done very foolishly*, *niskaltî
   məʾōḏ* (2 Samuel 24:10, WEB checked at bible-api.com, 2026-11-18; not stored). Only Saul here and David there
   have the Niphal. See [[You Have Done Foolishly - Saul at Gilgal and David at the Census]].

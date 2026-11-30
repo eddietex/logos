@@ -10,9 +10,9 @@ tags: [connection]
 - [[Jonathan Strengthens David at Horesh]] — **1 Samuel 23:19–20** — *Then the Ziphites came up to Saul to Gibeah,
   saying, "Doesn't David hide himself with us in the strongholds in the woods, in the hill of Hachilah, which is on the
   south of the desert? Now therefore, O king, come down …"*
-- **1 Samuel 26:1–2** — *The Ziphites came to Saul to Gibeah, saying, "Doesn't David hide himself in the hill of
-  Hachilah, which is before the desert?" Then Saul arose, and went down to the wilderness of Ziph* *(stored WEB; not yet
-  ingested)*.
+- [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:1–2** — *The Ziphites came to Saul to Gibeah, saying,
+  "Doesn't David hide himself in the hill of Hachilah, which is before the desert?" Then Saul arose, and went down to
+  the wilderness of Ziph* *(stored WEB)*.
 - **Psalm 54** — by its superscription, *when the Ziphites came and said to Saul, "Isn't David hiding himself among
   us?"*; *Violent men have sought after my soul* (54:3) *(superscription checked in the WLC, Psalm 54:2, 2026-11-30;
   54:1–3 WEB checked at bible-api.com; not yet ingested)*.

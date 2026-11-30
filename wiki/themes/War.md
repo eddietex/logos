@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### The night infiltration at Hachilah — 1 Samuel 26:2–16
+
+Saul marches down to the wilderness of Ziph with *three thousand chosen men of Israel* and encamps *within the place of
+the wagons* (*bammaʿgāl*, 26:2, 5, 7, matching 17:20), surrounded by [[Abner]] *the captain of his army* and the troops.
+David conducts disciplined reconnaissance — sending out *spies* (*məraggəlîm*, 26:4), scouting the perimeter himself,
+and leading [[Abishai]] in a night raid right to the king's head — yet turns a bloodless strike into an indictment of
+Abner's failed watch (26:6–16). He names death in battle (*go down into battle and perish*, 26:10) as one of the ways
+Yahweh may end Saul's reign, anticipating Gilboa (ch. 31). See [[David Spares Saul at the Hill of Hachilah]] and
+[[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]]. Source: stored WEB 1 Samuel
+17:20; 26:2–16; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### A raid that ends a pursuit — 1 Samuel 23:26–28
 
 Saul's men are closing on David's when *the Philistines have made a raid on the land* (23:27), *pāšəṭû* (WLC), the
@@ -1100,6 +1111,8 @@ David *killed them with a great slaughter*, *makkâ ḡǝḏôlâ*, the phrase u
 stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:2–16; three thousand chosen men; the camp *within the
+  place of the wagons*; spies, night infiltration, and Abner's failed watch.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:26–28; Saul called from pursuing David to meet a Philistine raid.
 - [[David Saves Keilah]] — 1 Samuel 23:1–13; battle after inquiry; *a great slaughter* of the Philistines; Saul's muster to besiege Keilah.
 - [[David at Nob]] — 1 Samuel 21:4–5, 8–9; war-camp abstinence from women; David asks for *spear or sword* and receives Goliath's sword from behind the ephod.

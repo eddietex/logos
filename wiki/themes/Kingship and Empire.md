@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh's anointed* four times, and Saul's final blessing — 1 Samuel 26:9–25
+
+At [[The Hill of Hachilah]], [[David]] names *Yahweh's anointed* (*məšîaḥ yhwh*) four times (26:9, 11, 16, 23) —
+forbidding [[Abishai]] to strike the sleeping king, indicting [[Abner]] as *worthy to die* for failing to guard him,
+and testifying to [[Saul]] that he would not stretch out his hand. Taking and returning *the king's spear* and water
+jar (26:7, 11–12, 16, 22) leaves Saul's kingship visibly intact even while his authority slips away. Saul closes their
+final meeting with a royal blessing on David's coming reign: *You are blessed, my son David. You will both do mightily,
+and will surely prevail* (26:25). See [[David Spares Saul at the Hill of Hachilah]] and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel
+26:7–25; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *A sure house*, *prince over Israel*, and *the feast of a king* — 1 Samuel 25:28–36
 
 [[Abigail (wife of David)]] delivers the book's fullest statement of David's coming dynasty since Samuel's anointing:
@@ -861,6 +872,8 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:7–25; *Yahweh's anointed* four times; the king's spear
+  taken and returned; Saul's final blessing (*You will both do mightily, and will surely prevail*).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:28–36; *a sure house*; *fights Yahweh's battles*; *prince over Israel*;
   Nabal's *feast like the feast of a king*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:6, 10, 20; *Yahweh's anointed*; *I know that you will surely be king*.

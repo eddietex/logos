@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Sons of death* and a life *precious* and *respected* — 1 Samuel 26:10, 16, 21, 24
+
+Three threads of life and death run through [[David Spares Saul at the Hill of Hachilah]]. Over the sleeping king,
+David names the three ways Saul's life belongs to Yahweh's hand — struck by Yahweh, his natural day to die, or falling
+in battle (26:10). Across the ravine, he pronounces Abner and the guard *worthy to die* (*bənê-māweṯ*, literally *sons
+of death*, 26:16, echoing Saul's verdict on David at 20:31 and anticipating David's on Nathan's rich man at 2 Samuel
+12:5, WEB and WLC checked). Finally, Saul confesses *my life* (*nap̄šî*) *was precious in your eyes today* (26:21), and
+David answers not by trusting Saul's eyes but by lifting his own life (*nap̄šî*) to Yahweh's: *as your life was
+respected today in my eyes, so let my life be respected in Yahweh's eyes* (26:24). Source: stored WEB 1 Samuel 20:31;
+26:10, 16, 21, 24; 2 Samuel 12:5 checked at bible-api.com (`translation=web`); Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### *He who seeks my life seeks your life* — 1 Samuel 22:23
 
 David to Abiathar, the one survivor of Nob: *Stay with me. Don't be afraid, for he who seeks my life seeks your life.
@@ -1035,6 +1047,8 @@ should he be put to death?* with a spear aimed at his own son (20:32–33). See 
 Source: stored WEB 1 Samuel 20:2–3, 14, 31–33.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:10, 16, 21, 24; three ways Saul may die; Abner called
+  *worthy to die* (*sons of death*); Saul's life *precious* in David's eyes and David's life entrusted to Yahweh's eyes.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:22–23; *he who seeks my life seeks your life*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:2–3, 14, 31–33; *there is but a step between me and death*; *for he shall surely die!*
 - [[Michal Helps David Escape]] — 1 Samuel 19:11; *If you don't save your life tonight, tomorrow you will be killed*.

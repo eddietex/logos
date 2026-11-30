@@ -19,7 +19,8 @@ tags: [connection]
 - [[David Spares Saul at En Gedi]] — **1 Samuel 24:4, 10, 18** — David's men: *I will deliver your enemy into your hand*; David: *Yahweh had
   delivered you today into my hand in the cave*; Saul: *when Yahweh had delivered me up into your hand, you didn't kill
   me*.
-- **1 Samuel 26:8** — Abishai: *God has delivered up your enemy into your hand today* *(stored WEB; not yet ingested)*.
+- [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:8, 23** — [[Abishai]]: *God has delivered up your enemy
+  into your hand today*; David: *Yahweh delivered you into my hand today* *(stored WEB)*.
 - **1 Samuel 30:15** — the Egyptian: *not deliver me up into the hands of my master* *(stored WEB; not yet ingested)*.
 
 ## Analysis

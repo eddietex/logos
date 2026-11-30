@@ -295,7 +295,7 @@ killed *Yahweh's anointed* (2 Samuel 1:14–16), and brings Jonathan's son to hi
 - 1 Samuel 23:17 — *Saul my father knows that also* — [[Jonathan Strengthens David at Horesh]]
 - 1 Samuel 20:14–17 — *not cut off your kindness from my house* — [[Jonathan's Covenant and the Arrows]],
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]
-- 1 Samuel 26:1–25 — the second sparing (stored WEB; not yet ingested) —
+- 1 Samuel 26:1–25 — the second sparing — [[David Spares Saul at the Hill of Hachilah]],
   [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]]
 - 1 Samuel 26:9, 11, 23; 2 Samuel 1:14–16 — *stretch out my hand against Yahweh's anointed* —
   [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]

@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh will render to every man* — 1 Samuel 26:23–24
+
+Answering Saul's plea *Return, my son David* (*šûḇ*, 26:21), [[David]] turns the same verb to Yahweh's repayment:
+*Yahweh will render* (*yāšîḇ*, Hiphil of *šûḇ*) *to every man his righteousness and his faithfulness* (26:23, WLC).
+He then asks for measure-for-measure protection not from Saul but from God: *as your life was respected today in my
+eyes, so let my life be respected in Yahweh's eyes, and let him deliver me out of all oppression* (26:24). See
+[[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB 1 Samuel 26:21–24; Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ### *Returned me evil for good* and *returned on his own head* — 1 Samuel 25:21, 38–39
 
 David's anger against [[Nabal]] is cast in the accounting formula of Genesis 44:4 and Proverbs 17:13: *He has returned
@@ -753,6 +762,9 @@ offense. It is also capped, at forty, for the sake of *"your brother"* (3). The 
 proportion run past the limit. See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deuteronomy 25.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:23–24; *Yahweh will render* (*yāšîḇ*) *to every man his
+  righteousness and his faithfulness*; *as your life was respected today in my eyes, so let my life be respected in
+  Yahweh's eyes*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:21, 38–39; *returned me evil for good*; *Yahweh struck Nabal*; *returned
   the evildoing of Nabal on his own head*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:17–19; *done good … done evil*; *may Yahweh reward you good*.

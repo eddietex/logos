@@ -25,8 +25,14 @@ Judges 3:5 puts the Hittites among the six peoples Israel *lived among*, and 3:6
 their daughters. Esau's Hittite wives in Genesis 26:34–35 were the first such marriage in the wiki.
 See [[Not from the Daughters of the Canaanites]].
 
+In 1 Samuel 26:6, a Hittite appears among [[David]]'s fugitive companions in the wilderness of Ziph:
+[[Ahimelech the Hittite]], whom David addresses alongside [[Abishai]] before going down to Saul's camp
+([[David Spares Saul at the Hill of Hachilah]]), anticipating Uriah the Hittite among David's warriors in
+2 Samuel 11:3 (WEB checked).
+
 Sources: stored WEB Genesis 10:15; 15:20; 23:10; 26:34; Exodus 3:8, 17; Numbers 13:29; Deuteronomy 7:1;
-20:17; Joshua 1:4; Judges 1:26; 3:5–6.
+20:17; Joshua 1:4; Judges 1:26; 3:5–6; 1 Samuel 26:6. 2 Samuel 11:3 checked at bible-api.com (`translation=web`),
+2026-11-30.
 
 ## Timeline / key events
 
@@ -36,9 +42,11 @@ Sources: stored WEB Genesis 10:15; 15:20; 23:10; 26:34; Exodus 3:8, 17; Numbers 
 - Esau marries two Hittite women — [[Isaac in Gerar]].
 - *All the land of the Hittites* in Israel's border — [[After the Death of Moses]].
 - Among the peoples Israel lived among and married — [[The Nations Left to Test Israel]].
+- [[Ahimelech the Hittite]] serves in David's fugitive band — [[David Spares Saul at the Hill of Hachilah]].
 
 ## Appears in
 
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; [[Ahimelech the Hittite]] among David's companions.
 - [[The Table of Nations]] — Genesis 10:15.
 - [[The Covenant Between the Pieces]] — Genesis 15:20.
 - [[Nahor's Line and the Burial of Sarah]] — Genesis 23.
@@ -53,7 +61,8 @@ Sources: stored WEB Genesis 10:15; 15:20; 23:10; 26:34; Exodus 3:8, 17; Numbers 
 
 ## Related people
 
-- [[Ephron the Hittite]], [[Beeri the Hittite]], [[Elon the Hittite]] — named Hittites in Genesis.
+- [[Ephron the Hittite]], [[Beeri the Hittite]], [[Elon the Hittite]], and [[Ahimelech the Hittite]] — named Hittites
+  in Genesis and 1 Samuel.
 - [[Judith]] and [[Basemath (daughter of Elon)]] — Esau's Hittite wives.
 - [[The Canaanites]], [[The Hivites]], [[The Amorites]], [[The Perizzites]], [[The Jebusites]] — the
   other peoples of the lists.

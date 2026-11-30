@@ -47,7 +47,8 @@ something. Psalm 34's heading has the king *drive him out*, *wayḡārăšēhû*
 Genesis uses it of Adam *driven out* of the garden (3:24), of Cain, *you have driven me out today* (4:14), and of
 Sarah's demand to *cast out* Hagar (21:10). Isaac's Abimelech sends Isaac away with *Go away from us* (26:16) without
 it. Later in 1 Samuel, David uses the verb of his own exile: *they have driven me out today that I shouldn't cling to
-Yahweh's inheritance, saying, 'Go, serve other gods!'* (26:19, stored WEB; not yet ingested). Read with that verse, the
+Yahweh's inheritance, saying, 'Go, serve other gods!'* (26:19, [[David Spares Saul at the Hill of Hachilah]]; see
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]). Read with that verse, the
 heading's *drove him out* puts Gath at the start of the exile David later complains of. Psalm 56's heading has the Philistines
 *seize* him, *ʾāḥaz* (WLC), going beyond 1 Samuel's *in their hands*, *bəyāḏām* (21:14 WLC). Both headings make the
 episode a setting for trust: Psalm 34 opens *I will bless Yahweh at all times* (34:2 WLC, glossed). The narrative and

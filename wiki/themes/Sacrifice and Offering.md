@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Let him accept an offering* — 1 Samuel 26:19
+
+In [[David Spares Saul at the Hill of Hachilah]], [[David]] distinguishes divine displeasure from human malice: *If it
+is so that Yahweh has stirred you up against me, let him accept an offering* (26:19). The Hebrew is *yāraḥ minḥâ*
+(WLC, *rûaḥ* Hiphil, only here in 1 Samuel) — literally *let him smell a grain offering*, the verb of Noah's altar
+(Genesis 8:21) and Leviticus 26:31. David treats an offering smelled and accepted by Yahweh as the proper remedy if
+God himself is behind Saul's hostility. See [[A Pleasing Aroma]]. Source: stored WEB Genesis 8:21; Leviticus 26:31;
+1 Samuel 26:19; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The show bread removed before Yahweh — 1 Samuel 21:4–6
 
 At [[Nob]], the only bread available is *the show bread that was taken from before Yahweh, to put hot bread in the day
@@ -998,6 +1007,8 @@ instruction. See [[Samuel Anoints David]]. Source: stored WEB 1 Samuel 15:22; 16
 morphhb), 2026-11-20.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; *If it is so that Yahweh has stirred you up against
+  me, let him accept an offering* (literally *smell a grain offering*, *yāraḥ minḥâ*).
 - [[David at Nob]] — 1 Samuel 21:3–6; the replaced show bread *taken from before Yahweh* given by Ahimelech to David.
 - [[Samuel Anoints David]] — 1 Samuel 16:2–5; the heifer, and the sacrifice to which Jesse is called.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:15, 21–22; *to obey is better than sacrifice, and to listen than the fat of rams*.

@@ -524,6 +524,28 @@ See [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]],
 [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]], and
 [[A Sure House - The Faithful Priest and the House of David]].
 
+[[David Spares Saul at the Hill of Hachilah]] (26:1–25) brings the second sparing of Saul and the last meeting between
+the two men. [[The Ziphites]] go to [[Saul]] at [[Gibeah (Benjamin)]] a second time with the same report (26:1; cf.
+23:19), and Saul comes down to the wilderness of [[Ziph (hill country)]] with *three thousand chosen men* and encamps
+on [[The Hill of Hachilah]] *before the desert* (26:2–3). [[David]] sends spies, reconnoiters the camp where Saul sleeps
+*within the place of the wagons* surrounded by [[Abner]] and the people, and asks [[Ahimelech the Hittite]] and
+[[Abishai]] the son of [[Zeruiah]], brother of [[Joab]], who will go down with him; Abishai volunteers (26:4–6). By
+night they enter the camp where Saul's spear stands *stuck in the ground at his head*. Abishai declares *God has
+delivered up your enemy into your hand today* and asks to pin him to the earth *at one stroke*, without a second (26:8).
+David forbids him: *who can stretch out his hand against Yahweh's anointed, and be guiltless?*, swears *Yahweh will
+strike him* (the verb of Nabal's death, 25:38) *or his day shall come to die; or he shall go down into battle and
+perish*, and takes Saul's spear and water jar while *a deep sleep from Yahweh* (*tardēmaṯ yhwh*) lies on the whole camp
+(26:9–12). From a distant ridge David mocks Abner as *worthy to die* for failing to guard *Yahweh's anointed*, then
+answers Saul's *Is this your voice, my son David?* with a plea: if Yahweh *stirred you up*, *let him accept an
+offering*; if men, *they are cursed before Yahweh*, for driving him from *Yahweh's inheritance* says *Go, serve other
+gods!* (26:13–20). Saul confesses *I have sinned. Return, my son David … I have played the fool, and have erred
+exceedingly*, but David does not return: he offers back the spear, commits his life to *Yahweh's eyes*, receives Saul's
+parting blessing (*You will both do mightily, and will surely prevail*), and *David went his way, and Saul returned to
+his place* (26:21–25). See [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]], and
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -587,7 +609,7 @@ merge, or reorder them freely.
 - [x] [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28
 - [x] [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22
 - [x] [[David, Nabal, and Abigail]] — 1 Samuel 25:1–44
-- [ ] David Spares Saul at the Hill of Hachilah — 1 Samuel 26:1–25
+- [x] [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25
 - [ ] David Among the Philistines at Ziklag — 1 Samuel 27:1–28:2
 - [ ] Saul and the Medium at Endor — 1 Samuel 28:3–25
 - [ ] The Philistines Send David Away — 1 Samuel 29:1–11
@@ -804,6 +826,10 @@ merge, or reorder them freely.
 - [[Kingship and Empire]] — *a sure house*, *fights Yahweh's battles*, *prince over Israel*; Nabal's *feast like the feast of a king* (25:28, 30, 36)
 - [[Retribution]] and [[Providence]] — *Yahweh struck Nabal, so that he died*; *returned the evildoing of Nabal on his own head* (25:38–39)
 - [[Marriage]] — Abigail, Ahinoam of Jezreel, and Saul giving Michal to Palti (25:39–44)
+- [[Providence]] — *a deep sleep from Yahweh* (*tardēmaṯ yhwh*) on Saul's camp; *Yahweh will strike him; or his day shall come to die; or he shall go down into battle and perish* (26:10, 12)
+- [[Land and Sojourning]] and [[Idolatry]] — driven out of *Yahweh's inheritance*, *saying, 'Go, serve other gods!'* (26:19–20)
+- [[Sin]] and [[Folly]] — Saul's confession: *I have sinned … I have played the fool, and have erred exceedingly* (26:21)
+- [[Righteousness]] and [[Blessing]] — *Yahweh will render to every man his righteousness and his faithfulness*; Saul's parting blessing, *You will both do mightily, and will surely prevail* (26:23, 25)
 
 
 ## Key people
@@ -841,7 +867,7 @@ merge, or reorder them freely.
 - [[Ishvi (son of Saul)]] and [[Malchishua]] — Saul's other sons (14:49)
 - [[Merab]] and [[Michal]] — Saul's daughters, *the firstborn* and *the younger* (14:49); Michal lets David down through the window and puts the teraphim in his bed (19:11–17)
 - [[Ahinoam (wife of Saul)]] and [[Ahimaaz (father of Ahinoam)]] — Saul's wife and her father (14:50)
-- [[Abner]] — captain of Saul's army (14:50); does not know *whose son* David is, and brings him to Saul (17:55–57); sits beside Saul at the new-moon meal (20:25)
+- [[Abner]] — captain of Saul's army (14:50); does not know *whose son* David is, and brings him to Saul (17:55–57); sits beside Saul at the new-moon meal (20:25); sleeps beside Saul at Hachilah and is mocked by David as *worthy to die* (26:5–16)
 - [[Ner]] and [[Abiel (father of Kish)]] — Abner's father, and the grandfather of Saul and Abner (9:1; 14:51)
 - [[Amalek]] — struck by Saul (14:48); devoted to destruction, the best spared (15:2–9)
 - [[Agag]] — king of the Amalekites, spared by Saul and killed by Samuel (15:8–9, 32–33)
@@ -864,6 +890,9 @@ merge, or reorder them freely.
 - [[Abigail (wife of David)]] — Nabal's intelligent, beautiful wife; intercepts David with provisions and speech to keep him from bloodguilt, and marries him after Nabal's death (25:3, 18–42)
 - [[Ahinoam (of Jezreel)]] — taken by David as wife alongside Abigail (25:43)
 - [[Palti (son of Laish)]] — man of Gallim to whom Saul gives Michal (25:44)
+- [[Abishai]] — *the son of Zeruiah, brother of Joab*; goes down with David into Saul's camp at Hachilah and asks to pin Saul to the ground *at one stroke* (26:6–11)
+- [[Ahimelech the Hittite]] — Hittite companion addressed by David alongside Abishai before the night raid (26:6)
+- [[Zeruiah]] and [[Joab]] — named for the first time in Abishai's lineage (26:6)
 
 
 ## Key places
@@ -920,7 +949,7 @@ merge, or reorder them freely.
   (23:1–13)
 - [[Ziph (hill country)]] — *the wilderness of Ziph*, where David stays in the strongholds (23:14)
 - [[Ziph (hill country)]] — Jonathan finds David *in the wilderness of Ziph in the wood* (23:15–18)
-- [[The Hill of Hachilah]] — *on the south of the desert*, where the Ziphites say David hides (23:19)
+- [[The Hill of Hachilah]] — *on the south of the desert*, where the Ziphites say David hides (23:19), and where Saul encamps *before the desert* and David takes his spear and water jar (26:1–12)
 - [[Maon]] and [[Arabah]] — *the wilderness of Maon, in the Arabah*, where Saul pursues David (23:24–25)
 - [[Sela Hammahlekoth]] — where Saul turns back for the Philistines (23:28)
 - [[En Gedi]] — *the strongholds of En Gedi*; the cave by the sheep pens where David spares Saul (23:29–24:22)

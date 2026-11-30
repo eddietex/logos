@@ -411,7 +411,39 @@ pleading *the cause of my reproach* and keeping him back from evil, and takes Ab
 
 Source: stored WEB 1 Samuel 21:13; 25:1–44. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The spear and the water jar at Hachilah — 1 Samuel 26:1–25
+
+When [[The Ziphites]] report him a second time and [[Saul]] comes down to the wilderness of Ziph with three thousand
+chosen men, David sends out spies, scouts the camp himself, and asks [[Ahimelech the Hittite]] and [[Abishai]] the son
+of [[Zeruiah]], brother of [[Joab]], *Who will go down with me to Saul to the camp?* (26:1–6). Entering the camp by
+night with Abishai, he finds Saul sleeping *within the place of the wagons* with his spear stuck in the ground at his
+head. Abishai urges him to let him pin Saul to the earth *at one stroke*, without a second (26:7–8). David refuses:
+*Don't destroy him; for who can stretch out his hand against Yahweh's anointed, and be guiltless?* (26:9). Swearing *As
+Yahweh lives*, he names three ways Saul may die — *Yahweh will strike him* (*nāḡap̄*, the verb of Nabal's death at
+25:38), *or his day shall come to die; or he shall go down into battle and perish* (*sāp̄â*) — and takes Saul's spear
+and water jar himself while *a deep sleep from Yahweh* (*tardēmaṯ yhwh*) lies on the camp (26:10–12).
+
+Crossing to a distant ridge with *a great space* between them, David taunts [[Abner]] as *worthy to die* (*sons of
+death*, Saul's phrase of 20:31) for failing to guard *Yahweh's anointed*, and shows the spear and water jar (26:13–16).
+Unlike En Gedi, he does not bow or call Saul *my father*; answering *my lord, O king*, he splits the blame in two — if
+Yahweh has *stirred you up*, *let him accept an offering* (literally *smell a grain offering*); if men, *they are
+cursed before Yahweh*, for driving him out of *Yahweh's inheritance* says *Go, serve other gods!* — and asks that his
+blood not fall *away from the presence of Yahweh* as Saul hunts *a flea* and *a partridge in the mountains* (26:17–20).
+When Saul confesses *I have sinned. Return, my son David … I have played the fool*, David declines the invitation to
+return, tells Saul to send a young man for the spear, and commits his vindication and life to *Yahweh's eyes*
+(26:21–24). After Saul's final blessing (*You will both do mightily, and will surely prevail*), *David went his way*
+(26:25) — and never meets Saul again. See [[David Spares Saul at the Hill of Hachilah]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]], and
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]].
+
+Source: stored WEB 1 Samuel 20:31; 24:1–22; 25:38; 26:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 26:1–25 — reported again by the Ziphites; scouts Saul's camp at Hachilah and enters it by night with Abishai;
+  refuses to let Abishai strike *Yahweh's anointed*, takes Saul's spear and water jar under *a deep sleep from Yahweh*,
+  rebukes Abner as *worthy to die*, protests being driven from *Yahweh's inheritance*, ignores Saul's invitation to
+  return, and parts from Saul for the last time. [[David Spares Saul at the Hill of Hachilah]]
 - 1 Samuel 25:1–44 — goes down to the wilderness of Paran after Samuel's death; insulted by Nabal and marches with four
   hundred swords to wipe out his house; restrained by Abigail's speech and blesses Yahweh and her discretion; blesses
   Yahweh at Nabal's death; marries Abigail and Ahinoam of Jezreel while Michal is given to Palti.
@@ -470,6 +502,9 @@ Source: stored WEB 1 Samuel 21:13; 25:1–44. Hebrew WLC (OpenScriptures morphhb
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25; enters Saul's camp by night with Abishai; refuses to
+  stretch out his hand against *Yahweh's anointed*; takes the spear and water jar; rebukes Abner; protests being driven
+  out of *Yahweh's inheritance*; ignores Saul's offer to return.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:1–44; sends ten young men to Nabal; marches with four hundred swords and
   swears a self-curse oath; stopped by Abigail's speech; blesses Yahweh at Nabal's death; marries Abigail and Ahinoam.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22; in the cave; the skirt of the robe; *Yahweh's anointed*; *my father*; *May Yahweh judge between me and you*; *A dead dog? A flea?*; the oath to Saul.
@@ -507,6 +542,11 @@ Source: stored WEB 1 Samuel 21:13; 25:1–44. Hebrew WLC (OpenScriptures morphhb
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Abishai]] — *son of Zeruiah, brother of Joab* (and David's nephew by 1 Chronicles 2:15–16); goes down with David into
+  Saul's camp at Hachilah and is restrained from striking Saul (26:6–12)
+- [[Ahimelech the Hittite]] — Hittite companion addressed alongside Abishai before the night raid (26:6)
+- [[Zeruiah]] — David's sister (1 Chronicles 2:15–16), mother of Abishai and Joab (26:6)
+- [[Joab]] — Abishai's brother, named ahead of his entrance as David's commander (26:6)
 - [[Abigail (wife of David)]] — Nabal's widow, whose speech keeps David from bloodguilt and whom he marries (25:23–42)
 - [[Ahinoam (of Jezreel)]] — taken as wife alongside Abigail (25:43)
 - [[Nabal]] — wealthy Calebite who insults his messengers and is struck by Yahweh (25:2–39)

@@ -38,8 +38,8 @@ the text.
 **From an unnamed king to a named one.** Hannah's *his king* has no name; the people have not yet asked
 for one. David's song names him: *to David and to his offspring*. Between the two songs, the book tests
 the anointed twice. Saul is anointed from *the vial of oil* (10:1) and called *Yahweh's anointed* by
-David even while Saul hunts him (24:6, 10, in [[David Spares Saul at En Gedi]]; 26:9, 11, 16, 23, stored WEB), and loses the
-kingdom. David is anointed from *the horn of oil* (16:13), and the song at the end is his. The contrast
+David even while Saul hunts him (24:6, 10, in [[David Spares Saul at En Gedi]]; 26:9, 11, 16, 23, in
+[[David Spares Saul at the Hill of Hachilah]]), and loses the kingdom. David is anointed from *the horn of oil* (16:13), and the song at the end is his. The contrast
 of vial and horn is often remarked on; the text does not comment on it.
 
 **Anointed.** In the WLC files of Genesis through Ruth, *māšîaḥ* is used only of *the anointed priest*
@@ -93,5 +93,6 @@ qarnəḵā šemen* (16:1), and Samuel takes *the horn of oil*, *qeren haššeme
 *qeren* is a vessel of oil only in these two verses (morphhb lemma 7161). Hannah's song had closed on *exalt the horn of
 his anointed*, *qeren məšîḥô* (2:10, WLC). The title *məšîḥô*, *his anointed*, is spoken in this chapter before any oil
 is poured, and about the wrong son: *Surely Yahweh's anointed is before him* (16:6), of Eliab. Its next uses in the book
-are David's own, for Saul, whom he will not harm (24:6, 10; 26:9–23, stored WEB; not yet ingested). Sources: stored WEB
+are David's own, for Saul, whom he will not harm (24:6, 10, [[David Spares Saul at En Gedi]]; 26:9–23,
+[[David Spares Saul at the Hill of Hachilah]]). Sources: stored WEB
 1 Samuel 2:10; 16:1, 6, 13; 24:6, 10. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.

@@ -24,6 +24,8 @@ tags: [connection]
   the ordination's burnt offering, consecration portions, and daily lamb ([[The Ordination of the Priests]])
 - Leviticus 26:31 — the threat: *"I will not take delight in the sweet fragrance of your offerings"*
   ([[Covenant Warnings and Remembered Promises]])
+- [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:19** — *If it is so that Yahweh has stirred you up
+  against me, let him accept an offering* (literally *let him smell a grain offering*, *yāraḥ minḥâ*, WLC)
 - 1 Samuel 15:22; Psalm 40:6; 50:8–13; 51:16–17; Isaiah 1:11–14; Hosea 6:6; Amos 5:21–22; Micah
   6:6–8 — the prophetic refusal of sacrifice offered without obedience
 - Ezekiel 20:41 — *"I will accept you as a pleasant aroma"*: the people themselves as the offering
@@ -144,6 +146,16 @@ explicitly promise forgiveness. This comparison concerns the stored WEB translat
 
 See [[The Sin Offering for Ruler and Individual]]. Source for this addition: stored WEB Leviticus
 4:22–35. No new quotation from an unstored book or source-language claim.
+
+### *Let him smell an offering* — 1 Samuel 26:19
+
+In [[David Spares Saul at the Hill of Hachilah]], David pleads with Saul: *If it is so that Yahweh has stirred you up
+against me, let him accept an offering* (26:19). Behind the WEB's *accept* sits *yāraḥ minḥâ* (WLC, *rûaḥ* Hiphil,
+lemma 7306, its only occurrence in 1 Samuel) — literally *let him smell a grain offering*, the exact verb of Noah's
+altar (*Yahweh smelled the pleasant aroma*, Genesis 8:21) and the covenant threat of Leviticus 26:31. David treats an
+accepted aroma-offering as the ordinary remedy if Yahweh himself has been angered against him, in contrast to human
+slanderers who are simply *cursed before Yahweh*. Source: stored WEB Genesis 8:21; Leviticus 26:31; 1 Samuel 26:19.
+Hebrew WLC (OpenScriptures morphhb), `1Sam`, 2026-11-30.
 
 ## Significance
 

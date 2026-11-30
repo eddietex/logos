@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Don't let my blood fall to the earth away from the presence of Yahweh* — 1 Samuel 26:20
+
+Having protested that Saul's informants are driving him out of *Yahweh's inheritance* to *serve other gods* (26:19),
+[[David]] pleads: *Now therefore, don't let my blood fall to the earth away from the presence of Yahweh* (*ʾal-yippōl
+dāmî ʾarṣâ minnegeḏ pənê yhwh*, 26:20, WLC). The pairing of blood on the ground, expulsion (*gāraš*, 19), and distance
+from Yahweh's face echoes Abel's blood and Cain's lament in Genesis 4:10, 14. See
+[[David Spares Saul at the Hill of Hachilah]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]].
+Source: stored WEB Genesis 4:10, 14; 1 Samuel 26:19–20; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Blood guiltiness* and *blood without cause* — 1 Samuel 25:26, 31, 33
 
 Abigail intercepts David on his way to slaughter [[Nabal]]'s house by naming what the sword would incur: *blood
@@ -451,6 +460,8 @@ against having *shed blood without cause*. See [[Jonathan Speaks for David]] and
 Deuteronomy 19:10, 13; 21:8–9; 27:25; 1 Samuel 19:5; 25:31. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:20; *don't let my blood fall to the earth away from the
+  presence of Yahweh*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:26, 31, 33; Abigail keeps David from *blood guiltiness* and shedding
   *blood without cause* (*dām ḥinnām*).
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *innocent blood*, *without a cause*, Deuteronomy's term in Jonathan's plea.

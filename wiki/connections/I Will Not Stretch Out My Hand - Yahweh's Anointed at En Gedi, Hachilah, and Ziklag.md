@@ -12,9 +12,10 @@ tags: [connection]
 - [[David Spares Saul at En Gedi]] — **1 Samuel 24:6, 10** — *Yahweh forbid that I should do this thing to my lord,
   Yahweh's anointed, to stretch out my hand against him, since he is Yahweh's anointed*; *I will not stretch out my hand
   against my lord; for he is Yahweh's anointed.*
-- **1 Samuel 26:9, 11, 16, 23** — at the hill of Hachilah: *Don't destroy him; for who can stretch out his hand against
-  Yahweh's anointed, and be guiltless?*; *Yahweh forbid that I should stretch out my hand against Yahweh's anointed*;
-  *you … have not kept watch over your lord, Yahweh's anointed* *(stored WEB; not yet ingested)*.
+- [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:9, 11, 16, 23** — at the hill of Hachilah: *Don't
+  destroy him; for who can stretch out his hand against Yahweh's anointed, and be guiltless?*; *Yahweh forbid that I
+  should stretch out my hand against Yahweh's anointed*; *you … have not kept watch over your lord, Yahweh's anointed*
+  *(stored WEB)*.
 - **2 Samuel 1:14–16** — at Ziklag, to the Amalekite who says he killed Saul: *Why were you not afraid to stretch out
   your hand to destroy Yahweh's anointed?* … *your mouth has testified against you, saying, "I have slain Yahweh's
   anointed"* *(WEB checked at bible-api.com, 2026-11-30; not yet ingested)*.
@@ -69,7 +70,7 @@ The thread makes the anointing a boundary David will not cross even when he has 
 records his refusal twice, with the same words, and 2 Samuel shows him enforcing it on the man who claimed to cross it.
 The narrative's interest is in the restraint, not only in Saul: the man who will be king is shown refusing to take the
 kingdom by the hand Yahweh has already, by every reading in the scene, put the king into. See [[David]], [[Saul]],
-[[Kingship and Empire]], [[Vengeance]], [[Delivered Up - Saul's Claim at Keilah and the Hand of God]], and
+[[Abishai]], [[Kingship and Empire]], [[Vengeance]], [[Delivered Up - Saul's Claim at Keilah and the Hand of God]], and
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]].
 
 **Sources.** Stored WEB Genesis 6:17; Exodus 12:23; 1 Samuel 10:1; 22:17–18; 24:4–10; 26:8–11, 16, 23. 2 Samuel

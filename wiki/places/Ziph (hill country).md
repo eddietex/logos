@@ -34,7 +34,18 @@ David is hiding *with us in the strongholds in the woods, in the hill of Hachila
 of [[Maon]]. See [[Jonathan Strengthens David at Horesh]], [[The Ziphites]], and [[The Hill of Hachilah]]. Source:
 stored WEB 1 Samuel 23:15–24. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The second pursuit — 1 Samuel 26:1–3
+
+[[The Ziphites]] go to [[Saul]] at [[Gibeah (Benjamin)]] a second time, and Saul *went down to the wilderness of Ziph,
+having three thousand chosen men of Israel with him, to seek David in the wilderness of Ziph* (26:1–2). Saul encamps on
+[[The Hill of Hachilah]], *by the way*, while David stays in the wilderness, sends out spies, and enters Saul's sleeping
+camp at night with [[Abishai]] to take the king's spear and water jar (26:3–12). See
+[[David Spares Saul at the Hill of Hachilah]] and
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]]. Source: stored WEB 1 Samuel 26:1–12.
+
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–3; the Ziphites inform again, and Saul comes down with
+  three thousand men to *the wilderness of Ziph*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–24; Jonathan finds David *in the wood*; the Ziphites inform on him.
 - [[David Saves Keilah]] — 1 Samuel 23:14; *the wilderness of Ziph*, where David stays in the strongholds.
 - [[The Cities of Judah]] — Joshua 15:20–63.
@@ -50,4 +61,6 @@ stored WEB 1 Samuel 23:15–24. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 - Allotted to Judah (Joshua 15:55).
 - David stays in the strongholds of its wilderness after leaving Keilah, sought by Saul every day (1 Samuel 23:14).
 - Jonathan strengthens David *in the wood*; the Ziphites go up to Saul to hand him over (1 Samuel 23:15–24).
+- Saul comes down a second time with three thousand men to seek David in its wilderness, camping on the hill of
+  Hachilah (1 Samuel 26:1–3, [[David Spares Saul at the Hill of Hachilah]]).
 

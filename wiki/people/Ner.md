@@ -28,6 +28,8 @@ Source: stored WEB 1 Samuel 9:1; 10:14; 14:50–51. 1 Chronicles 8:29–34; 9:35
 - Named as Abner's father and Abiel's son — 1 Samuel 14:50–51.
 
 ## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:5, 14; not present; named in his son's patronymic, *Abner
+  the son of Ner*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:50–51; *Ner the father of Abner was the son of Abiel*.
 
 ## Related people

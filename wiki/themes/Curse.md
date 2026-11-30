@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Cursed before Yahweh* — 1 Samuel 26:19
+
+In [[David Spares Saul at the Hill of Hachilah]], [[David]] divides the cause of Saul's pursuit in two: if Yahweh has
+stirred Saul up, let him accept an offering; *But if it is the children of men, they are cursed before Yahweh*
+(*ʾărûrîm hēm lip̄nê yhwh*, 26:19, WLC), *for they have driven me out today that I shouldn't cling to Yahweh's
+inheritance, saying, "Go, serve other gods!"* David puts those who slander an innocent Israelite into exile under
+covenant curse — echoing Deuteronomy 13:6's condemnation of anyone who entices Israel to *go and serve other gods*. See
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Deuteronomy 13:6; 1 Samuel 26:19;
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Tumors and confusion on the Philistines — 1 Samuel 5:6–12
 
 Two nouns of Deuteronomy's curses fall on the Philistines who hold the ark: *ṭəḥōrîm*, *tumors*, with the
@@ -419,6 +429,8 @@ not hear it (14:27). The curse is never carried out: the people refuse it (14:45
 stored WEB Joshua 6:26; Judges 21:18; 1 Samuel 14:24–45. Hebrew WLC.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; *cursed before Yahweh* on the men who drive David
+  from *Yahweh's inheritance* to *serve other gods*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:24–28; *Cursed is the man who eats any food until it is evening*.
 - [[The Ark Among the Philistines]] — 1 Samuel 5:6, 9, 11–12; the tumors and confusion of Deuteronomy 28 on the Philistines.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:13; *məqalləlîm lāhem*, the sons *brought a curse on themselves*.

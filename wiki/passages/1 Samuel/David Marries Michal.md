@@ -188,8 +188,8 @@ Philistines (25); four verses later the king's enemy is the king.
 - **More wisely than all.** *Śāḵal dāwiḏ mikkōl ʿaḇdê šāʾûl* (30, WLC), the fourth *śāḵal* of the chapter (5, 14, 15,
   30) and in the files checked the last in 1 Samuel. See [[Wisdom]].
 - **Highly esteemed.** *Wayyîqar šǝmô mǝʾōḏ* (30, WLC), *his name was precious*. *Yāqar* (lemma 3365) occurs in the
-  files checked only here and at 26:21, where Saul says *my life was precious in your eyes today* (stored WEB; not yet
-  ingested). David's name grows precious in Saul's war; Saul's life will be precious in David's eyes.
+  files checked only here and at 26:21, where Saul says *my life was precious in your eyes today*
+  ([[David Spares Saul at the Hill of Hachilah]]). David's name grows precious in Saul's war; Saul's life will be precious in David's eyes.
 
 **How it connects.** The pericope finishes chapter 18 on the contrast that ran through it: *Yahweh was with David*,
 and Saul feared him (12, 14–15, 28–29). The reward of 17:25, *the king … will give him his daughter*, is paid here,

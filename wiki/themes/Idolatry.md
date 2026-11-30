@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Saying, "Go, serve other gods!"* — 1 Samuel 26:19
+
+In [[David Spares Saul at the Hill of Hachilah]], [[David]] curses the men who have driven him out of *Yahweh's
+inheritance*, charging that their pursuit is equivalent to telling him *Go, serve other gods!* (26:19). The verse pairs
+*sûṯ* (*stir up / entice*) with *go, serve other gods* — the exact pair of Deuteronomy 13:6 (WLC 13:7) — and echoes
+Deuteronomy's exile warnings (4:28; 28:36, 64), where being thrust outside Israel means being cut off from Yahweh's
+sanctuary and exposed to foreign worship. See [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source:
+stored WEB Deuteronomy 4:28; 13:6; 28:36, 64; 1 Samuel 26:19; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The request for a king, set beside the other gods — 1 Samuel 8:7–8
 
 Yahweh puts the request for a king in the line of Israel's idolatry: *they have rejected me as the king over
@@ -669,6 +678,8 @@ Genesis they fit under a camel's saddle. See [[Michal Helps David Escape]] and
 Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; driving David from *Yahweh's inheritance* equated with
+  *saying, "Go, serve other gods!"*
 - [[Michal Helps David Escape]] — 1 Samuel 19:13, 16; *the teraphim* laid in David's bed as a decoy.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:23; *stubbornness is as idolatry and teraphim*.
 - [[Israel Asks for a King]] — 1 Samuel 8:7–8; *forsaken me, and served other gods, so they also do to you*.

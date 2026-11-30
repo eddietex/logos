@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *I have sinned … and have erred exceedingly* — 1 Samuel 26:21
+
+Hearing David across the ravine at [[The Hill of Hachilah]], [[Saul]] makes his third confession of *I have sinned*
+(*ḥāṭāʾṯî*) in the book (after 15:24, 30): *I have sinned. Return, my son David; for I will no more do you harm,
+because my life was precious in your eyes today. Behold, I have played the fool, and have erred exceedingly* (26:21).
+The added verb *wāʾešgeh* (*šāḡâ*, lemma 7686, only here in 1 Samuel) is the verb of wandering and inadvertent sin in
+Leviticus 4:13 and Numbers 15:22. Unlike 15:24–30, Saul confesses to David rather than to Yahweh or Samuel, and David
+does not accept his promise to return. See [[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB Leviticus
+4:13; Numbers 15:22; 1 Samuel 15:24, 30; 26:21; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *We have sinned against Yahweh* — 1 Samuel 7:6
 
 At Mizpah, with water poured out and a fast, Israel says *ḥāṭāʾnû laYHWH*, *We have sinned against Yahweh*
@@ -836,6 +846,8 @@ question with a spear (20:33). See [[Jonathan's Covenant and the Arrows]]. Sourc
 8, 31–33.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul's third *I have sinned*, paired with *I have
+  played the fool, and have erred exceedingly* (*wāʾešgeh*).
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1, 8, 32; *What is my iniquity? What is my sin?*; *Why should he be put to death? What has he done?*
 - [[Jonathan Speaks for David]] — 1 Samuel 19:4–5; *Don't let the king sin against his servant*; the king warned before the act.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:24–30; *I have sinned*, twice, after the defence fails.

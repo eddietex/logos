@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 - [[Saul's Sacrifice at Gilgal]] — **1 Samuel 13:13** — *Samuel said to Saul, "You have done foolishly. You have
   not kept the commandment of Yahweh your God, which he commanded you."* Stored WEB.
-- **1 Samuel 26:21** (not yet ingested) — *Then Saul said, "I have sinned … Behold, I have played the fool, and
-  have erred exceedingly."* Stored WEB.
+- [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:21** — *Then Saul said, "I have sinned … Behold, I have
+  played the fool, and have erred exceedingly."* Stored WEB.
 - **2 Samuel 24:10** (not yet stored) — *David's heart struck him after he had counted the people. David said to
   Yahweh, "I have sinned greatly in that which I have done. But now, Yahweh, put away, I beg you, the iniquity of
   your servant; for I have done very foolishly."* WEB checked at bible-api.com, 2026-11-18.

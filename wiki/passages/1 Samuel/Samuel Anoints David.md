@@ -136,7 +136,8 @@ God who sees* (Genesis 16:13, WLC; stored WEB). See [[Seeing and Being Seen]].
 - **Surely Yahweh's anointed.** *ʾAḵ neḡeḏ YHWH məšîḥô* (6, WLC). Samuel uses the title before the oil, and of the
   wrong man. *Məšîaḥ*, *anointed*, has been used in this book of the coming king in Hannah's song (2:10), of the
   faithful priest's king (2:35), and of Saul (12:3, 5). Its next uses are David's for Saul, *Yahweh's anointed*, whom
-  he will not touch (24:6, 10; 26:9–23, stored WEB; not yet ingested). See
+  he will not touch (24:6, 10, [[David Spares Saul at En Gedi]]; 26:9–23,
+  [[David Spares Saul at the Hill of Hachilah]]). See
   [[His King and His Anointed - Hannah's Song and David's]].
 - **The horn, not the vial.** *Malleʾ qarnəḵā šemen* (1) and *qeren haššemen* (13), *horn*, not the *pak*, *vial*, of
   Saul's anointing (10:1) (WLC). *Qeren* is the noun of Hannah's *My horn is exalted* (2:1) and of her last line, *exalt

@@ -30120,3 +30120,65 @@ passage page. Hebrew of 1 Samuel 25 from the WLC (OpenScriptures morphhb, `1Sam.
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
 links, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 26.1-25 — David Spares Saul at the Hill of Hachilah
+
+Unattended run (`/ingest auto`). Created [[David Spares Saul at the Hill of Hachilah]]; people [[Abishai]],
+[[Ahimelech the Hittite]], [[Zeruiah]], and [[Joab]]; and connections
+[[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]] and
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Revised [[1 Samuel]] (overview paragraph, box checked,
+key themes, key people, key places); people [[David]], [[Saul]], [[Abner]] (ahead note updated), [[Ner]],
+[[The Ziphites]], [[The Hittites]], [[Ahimelech (son of Ahitub)]] (link to [[Ahimelech the Hittite]]), and
+[[David's Men]]; places [[The Hill of Hachilah]], [[Ziph (hill country)]], and [[Gibeah (Benjamin)]]; themes
+[[Kingship and Empire]], [[Providence]], [[Vengeance]], [[Land and Sojourning]], [[Idolatry]], [[The Wilderness]],
+[[Oaths and Vows]], [[Curse]], [[Blessing]], [[Sin]], [[Folly]], [[Righteousness]], [[Retribution]],
+[[Sacrifice and Offering]], [[Blood]], [[Life and Death]], and [[War]]; and connections
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]],
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]],
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]],
+[[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]] (new section on Saul's spear
+taken from his head), [[His King and His Anointed - Hannah's Song and David's]], [[A Pleasing Aroma]] (new section on
+*yāraḥ minḥâ*, *let him smell a grain offering*, at 26:19), and
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]. Forward references marked *not yet ingested*
+were pointed at the new page in [[David Spares Saul at En Gedi]], [[Jonathan Strengthens David at Horesh]],
+[[Samuel Anoints David]], [[Saul's Sacrifice at Gilgal]], and [[David Marries Michal]]. Also `wiki/books/index.md`
+(42 / 47), People Index A-E (two new, three revised), F-M (one new, one revised), and N-Z (one new, three revised),
+`wiki/places/index.md` (three revised), `wiki/themes/index.md` (seventeen rows), Connections Index A-C (one revised),
+D-H (two new, four revised), I-N (one revised), O-S (one revised), and T-Z (two revised), and `wiki/index.md`.
+Frontmatter totals: 528 passages, 416 people, 628 places, 88 themes, 996 connections.
+
+Judgment calls: the planned boundary 26:1–25 and title *David Spares Saul at the Hill of Hachilah* stand. Four new
+person pages: [[Abishai]] (unique name), [[Ahimelech the Hittite]] (matching [[Ephron the Hittite]],
+[[Beeri the Hittite]], and [[Elon the Hittite]], distinct from [[Ahimelech (son of Ahitub)]]), [[Zeruiah]] (recurring
+matronymic *the sons of Zeruiah* across 2 Samuel and Chronicles), and [[Joab]] (major commander named here ahead of
+his entrance; bare name, with the minor 1 Chronicles 4:14 homonym noted for future disambiguation if reached). David's
+spies (26:4), Saul's three thousand chosen men (26:2), and the young man invited to fetch the spear (26:22) remain
+unnamed and get no pages. No new place pages: [[Gibeah (Benjamin)]], [[Ziph (hill country)]], and
+[[The Hill of Hachilah]] already exist, and *the desert* (*hayəšîmōn*) remains recorded on [[The Hill of Hachilah]]
+without a page of its own. Two new connections for uncaptured threads:
+[[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]] (all seven OT occurrences of *tardēmâ*) and
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]; nine existing connections touching chapter 26 were
+updated rather than duplicated. *Ben-māweṯ* (*sons of death*, 20:31; 26:16; 2 Samuel 12:5), *ṣappaḥaṯ hammayim* with
+*məraʾăšōṯāyw* (1 Kings 19:6), and *wəlōʾ ʾešneh lô* (2 Samuel 20:10) are recorded on the passage page without separate
+connection pages.
+
+Recorded, not resolved: whether chapters 24 and 26 narrate two distinct events or two tellings of one tradition
+(recalled; the wiki follows the book's sequence); whether David's *Go, serve other gods!* (26:19) reflects territorial
+cult assumptions (cf. 2 Kings 5:17) or practical exclusion from Israel's sanctuary and assembly; how Yahweh *stirring
+up* Saul (*sûṯ*, 26:19) relates to an offering and earlier notices of *an evil spirit from Yahweh*; David commanding
+Abishai *please take* (singular, 26:11) while the next verse says *So David took* (26:12); what happens to the water
+jar not mentioned in 26:22; WLC *bəyāḏ* (*into a hand*, without *my*) vs. WEB *into my hand* at 26:23; and Zeruiah's
+kinship to David (unstated in 1 Samuel, supplied by 1 Chronicles 2:15–16).
+
+Sources: 1 Samuel 26:1–25 from stored WEB (`raw/bible/1 Samuel.md`), with the not-yet-ingested 1 Samuel 27:1–3 and
+ch. 31. Comparisons from stored WEB Genesis–Joshua, 1 Samuel, Job, and Proverbs as cited on the passage page. Hebrew
+from the WLC (OpenScriptures morphhb), files `1Sam`, `Gen`, `Deut`, `Job`, `Prov`, `Isa`, `1Kgs`, `2Sam`, and `Jer`,
+checked 2026-11-30. 2 Samuel 2:18; 3:27–30, 39; 11:3; 12:5; 16:9–11; 19:21–22; 20:10; 21:16–17; 23:18–19; 24:1;
+1 Kings 17:12; 19:6; 2 Kings 1:13–14; 5:17; 1 Chronicles 2:15–16; Isaiah 29:10; and Jeremiah 17:11 checked at
+bible-api.com (`translation=web`), 2026-11-30.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
+links, baseline 53 not-yet-started books.

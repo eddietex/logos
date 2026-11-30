@@ -1,0 +1,74 @@
+---
+type: person
+also_known_as: [ʾĂḇîšay, Abishai the son of Zeruiah]
+tags: [person]
+---
+# Abishai
+
+## Overview
+
+A warrior of [[David]]'s band, introduced as *Abishai the son of Zeruiah, brother of Joab* (1 Samuel 26:6). By
+1 Chronicles 2:15–16 (WEB checked), [[Zeruiah]] is David's sister, making Abishai, [[Joab]], and Asahel David's
+nephews; 1 Samuel never states the family tie. Only one man in Scripture bears the name.
+
+### *I will go down with you* — 1 Samuel 26:6–12
+
+When David looks down on [[Saul]]'s camp at [[The Hill of Hachilah]] and asks [[Ahimelech the Hittite]] and Abishai,
+*Who will go down with me to Saul to the camp?*, Ahimelech says nothing and Abishai answers at once: *I will go down
+with you* (26:6). They slip into the camp by night and find Saul sleeping within the place of the wagons, his spear
+stuck in the ground at his head and [[Abner]] and the army asleep around him (26:7).
+
+Abishai reads the scene as God's gift: *God has delivered up your enemy into your hand today. Now therefore please let
+me strike him with the spear to the earth at one stroke, and I will not strike him the second time* (26:8). His verb
+*delivered up* is *siggar* (*sāḡar*, WLC), the verb Saul used at Keilah (23:7, 11–12); his offer to strike Saul *with
+the spear and into the earth* mirrors Saul's own throws at David (18:11; 19:10); and his boast *I will not strike him
+the second time* (*wəlōʾ ʾešneh lô*, WLC) returns in 2 Samuel 20:10, where his brother Joab stabs Amasa and *didn't
+strike him again* (*wəlōʾ šānâ lô*, WEB and WLC checked).
+
+David checks him: *Don't destroy him; for who can stretch out his hand against Yahweh's anointed, and be guiltless?*
+(26:9). David swears that Yahweh will bring Saul's end himself and tells Abishai *please take* (*qaḥ nāʾ*, singular)
+the spear and the jar of water — yet the next verse says *So David took* both (26:10–12). Standing across the ravine,
+David uses Abishai's unspoken threat to indict Abner: *one of the people came in to destroy the king your lord* (26:15).
+See [[David Spares Saul at the Hill of Hachilah]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]], and
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]].
+
+### Ahead in 2 Samuel and Chronicles (not yet ingested)
+
+Abishai remains fierce, loyal, and quick to the sword throughout David's reign. With Joab he pursues Abner and later
+kills him for the blood of their brother Asahel, drawing David's lament *these men, the sons of Zeruiah are too hard
+for me* (2 Samuel 2:18; 3:27–30, 39, WEB checked). Twice he asks to execute Shimei for cursing David — *Why should this
+dead dog curse my lord the king? Please let me go over and take off his head* (2 Samuel 16:9) and *Shouldn't Shimei be
+put to death for this, because he cursed Yahweh's anointed?* (2 Samuel 19:21, WEB checked) — and twice David stops him
+with the same words, *What have I to do with you, you sons of Zeruiah?* (16:10; 19:22). Notably, the man who wanted to
+kill *Yahweh's anointed* at Hachilah later invokes *Yahweh's anointed* to demand Shimei's death. He also rescues David
+from the Philistine giant Ishbibenob (2 Samuel 21:16–17) and stands as chief of the Thirty, having lifted his spear
+against three hundred (2 Samuel 23:18–19, WEB checked). See [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
+
+Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15. 2 Samuel 2:18; 3:27–30, 39; 16:9–11; 19:21–22; 20:10;
+21:16–17; 23:18–19; and 1 Chronicles 2:15–16 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
+(OpenScriptures morphhb), `1Sam` and `2Sam`, 2026-11-30.
+
+## Timeline / key events
+- Volunteers to go down with David into Saul's camp at Hachilah by night — 1 Samuel 26:6–7.
+- Urges David to let him pin Saul to the ground *at one stroke*, and is restrained because Saul is *Yahweh's anointed* —
+  1 Samuel 26:8–12.
+
+## Appears in
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6–12; volunteers for the night raid; urges David to let him
+  strike Saul with his own spear; restrained by David.
+
+## Related people
+- [[David]] — his leader (and uncle, by 1 Chronicles 2:15–16), who restrains him at Hachilah and later over Shimei
+- [[Zeruiah]] — his mother (26:6)
+- [[Joab]] — his brother (26:6)
+- [[Ahimelech the Hittite]] — addressed alongside him by David before the raid (26:6)
+- [[Saul]] — the sleeping king he offers to pin to the earth (26:7–9)
+- [[Abner]] — the commander sleeping beside Saul (26:7), whom Joab and Abishai later kill (2 Samuel 3:30)
+- [[David's Men]] — the fugitive band of which he and Ahimelech the Hittite are the first named members
+
+## Themes associated
+- [[War]]
+- [[Vengeance]]
+- [[Kingship and Empire]]
+- [[Providence]]

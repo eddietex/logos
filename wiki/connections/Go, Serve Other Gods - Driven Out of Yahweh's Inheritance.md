@@ -1,0 +1,74 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Go, Serve Other Gods - Driven Out of Yahweh's Inheritance
+
+## Passages involved
+
+- [[Cain and Abel]] — **Genesis 4:10, 14** — *The voice of your brother's blood cries to me from the ground* … *you have
+  driven me out today from the surface of the ground. I will be hidden from your face.* *(stored WEB)*
+- [[No Form Seen and No Image Made]] — **Deuteronomy 4:28** — in exile among the nations: *There you shall serve gods,
+  the work of men's hands, wood and stone.* *(stored WEB)*
+- [[Do Not Follow Other Gods]] — **Deuteronomy 13:6** *(WLC 13:7)* — *If your brother … entices you secretly, saying,
+  "Let's go and serve other gods" …* *(stored WEB)*
+- [[Curses for Disobedience]] — **Deuteronomy 28:36, 64** — *Yahweh will bring you, and your king whom you shall set
+  over you, to a nation that you have not known … and there you shall serve other gods, wood and stone.* *(stored WEB)*
+- [[The Altar of Witness by the Jordan]] — **Joshua 22:19, 25** — *if the land of your possession is unclean, then pass
+  over to the land of the possession of Yahweh, in which Yahweh's tabernacle dwells* … lest your children say, *You have
+  no portion in Yahweh.* *(stored WEB)*
+- [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:19–20** — *they have driven me out today that I
+  shouldn't cling to Yahweh's inheritance, saying, "Go, serve other gods!" Now therefore, don't let my blood fall to the
+  earth away from the presence of Yahweh.* *(stored WEB)*
+- **1 Samuel 27:1–3** — David flees *into the land of the Philistines* to Achish of Gath *(stored WEB; not yet
+  ingested)*.
+- **2 Kings 5:17** — Naaman asks Elisha for *two mules' burden of earth*, because *your servant will from now on offer
+  neither burnt offering nor sacrifice to other gods, but to Yahweh* *(WEB checked at bible-api.com, 2026-11-30; not
+  yet ingested)*.
+
+## Analysis
+
+**The vocabulary of exile.** In 1 Samuel 26:19–20 David layers four covenant idioms on top of each other to describe what
+Saul's informants are doing to him:
+
+1. ***Driven me out today.*** *Gērəšûnî hayyôm* (WLC) — the exact verb (*gāraš*, lemma 1644, only here in 1 Samuel) of
+   Adam driven from Eden (Genesis 3:24) and Cain's lament, *Behold, you have driven me out today from the surface of the
+   ground. I will be hidden from your face* (Genesis 4:14). Like Cain, David immediately pairs expulsion with *blood*
+   on the *earth* and distance from *the presence (face) of Yahweh* (*minnegeḏ pənê yhwh*, 26:20).
+2. ***Stirred you up … Go, serve other gods!*** David opens verse 19 with *hĕsîṯəḵā* (*sûṯ*, lemma 5496, *stir up /
+   incite*) and closes it with *lēḵ ʿăḇōḏ ʾĕlōhîm ʾăḥērîm* (*Go, serve other gods!*). Deuteronomy 13:6 (WLC 13:7) pairs
+   the same verb (*yəsîṯəḵā*) with the same quoted summons (*nēləḵâ wənaʿaḇḏâ ʾĕlōhîm ʾăḥērîm*, *Let's go and serve
+   other gods*, WLC checked) — an offense carrying the death penalty in Israel, here echoed in David's curse on the men
+   who drive him out (*they are cursed before Yahweh*).
+3. ***Yahweh's inheritance.*** *Naḥălaṯ yhwh* (26:19) names the land allotted to Israel where Yahweh's sanctuary,
+   priests, and covenant assembly belong. In Joshua 22:19–25 the western tribes call Canaan *the land of the possession
+   of Yahweh, in which Yahweh's tabernacle dwells*, and the eastern tribes build an altar of witness precisely so their
+   children will not be told *You have no portion in Yahweh* and be stopped from fearing him.
+4. ***Exile as serving other gods.*** Deuteronomy 4:28 and 28:36, 64 treat being scattered outside the land as being
+   handed over to *serve other gods* — not because Yahweh ceases to exist abroad (Deuteronomy 4:39 declares *Yahweh is
+   God in heaven above and on the earth beneath. There is no one else*), but because outside Israel a fugitive is cut
+   off from Yahweh's altar, feasts, and worshiping community, living under foreign rulers and foreign cults.
+
+**The immediate sequel.** Verse 26:19 is not abstract rhetoric. In the very next verse of the book (27:1–2), David
+concludes *There is nothing better for me than that I should escape into the land of the Philistines*, and settles
+under Achish of Gath for sixteen months. Earlier at Gath ([[David Feigns Madness at Gath]], 21:10–15), Yahweh was not
+named once; see [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]].
+
+**Recorded, not resolved — territoriality vs. access to worship.** Readers debate whether David's *Go, serve other
+gods!* reflects an ancient Near Eastern assumption that a deity's worship was bound to his own territory (often set
+beside Naaman asking for *two mules' burden of earth* from Israel so he can sacrifice to Yahweh in Aram, 2 Kings 5:17,
+WEB checked), or simply the practical reality of Deuteronomy 4:28 and Joshua 22:25 that exclusion from Israel's land
+means exclusion from Israel's sanctuary and worship. The text does not adjudicate between those readings; David speaks
+in the urgent language of someone being forced across the border.
+
+## Significance
+
+The thread shows why being hunted out of Israel is, for David, not merely a political hardship but a theological crisis.
+To sever a man from *Yahweh's inheritance* is to thrust him into the curse of Deuteronomy 28 while he is innocent, and
+to force him into the very Philistine refuge he enters in chapter 27. See [[Land and Sojourning]], [[Idolatry]],
+[[Curse]], [[David]], and [[Saul]].
+
+**Sources.** Stored WEB Genesis 3:24; 4:10, 14; Deuteronomy 4:28, 39; 13:6; 28:36, 64; Joshua 22:19, 25; 1 Samuel
+21:10–15; 26:19–20; 27:1–3. 2 Kings 5:17 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
+(OpenScriptures morphhb), files `1Sam` and `Deut`, checked 2026-11-30.

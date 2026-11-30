@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### The wilderness of Ziph, Hachilah before the desert, and a partridge in the mountains — 1 Samuel 26:1–20
+
+[[The Ziphites]] bring Saul back *to the wilderness of Ziph* and [[The Hill of Hachilah]], *which is before the desert*
+(*hayəšîmōn*, 26:1–3). David *stayed in the wilderness*, reconnoiters Saul's camp from the waste, enters it by night
+to take the king's spear and *jar of water* — desert life-support alongside the royal weapon — and speaks across *a
+great space* from *the top of the mountain afar off* (26:3–13). He names his life in the wilderness as being hunted
+like *a partridge in the mountains* (26:20). See [[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB
+1 Samuel 26:1–20; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The strongholds of En Gedi and the rocks of the wild goats — 1 Samuel 23:29–24:22
 
 From Maon David goes up to *the strongholds of En Gedi* (23:29), *məṣāḏôṯ* (WLC), the word of the strongholds of Ziph
@@ -285,6 +294,8 @@ again (2, 29, 32, 33, 35), and the children will be *shepherds* there for forty 
 direction is back *by the way to the Red Sea* (25). See [[The People Refuse the Land]].
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–20; the wilderness of Ziph and Hachilah *before the
+  desert*; the jar of water; hunted like *a partridge in the mountains*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22; the strongholds and wilderness of En Gedi; the cave by the sheep pens.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; the wildernesses of Ziph and Maon; the Jeshimon.
 - [[David Saves Keilah]] — 1 Samuel 23:13–14; David's band *went wherever they could go*; the strongholds of the wilderness of Ziph.

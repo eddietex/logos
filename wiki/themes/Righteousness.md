@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *His righteousness and his faithfulness* — 1 Samuel 26:23
+
+Returning Saul's spear across the ravine at [[The Hill of Hachilah]], [[David]] grounds his restraint in Yahweh's
+moral accounting: *Yahweh will render to every man his righteousness and his faithfulness* (*ṣiḏqāṯô wəʾeṯ-ʾĕmunāṯô*,
+26:23, WLC), *because Yahweh delivered you into my hand today, and I wouldn't stretch out my hand against Yahweh's
+anointed*. *Ṣəḏāqâ* appears in 1 Samuel only here and at 12:7 (*the righteous acts of Yahweh*); *ʾĕmûnâ*
+(*faithfulness*) appears only here in the book. Where Saul had declared David *more righteous than I* at En Gedi
+(24:17), here David appeals past Saul's verdict to Yahweh's repayment. See
+[[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB 1 Samuel 12:7; 24:17; 26:23; Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *You are more righteous than I* — 1 Samuel 24:17
 
 *Ṣaddîq ʾattâ mimmennî* (WLC 24:18): Saul's verdict on David after the cave, grounded in deeds, *you have done good to
@@ -451,6 +462,8 @@ See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deu
 Samuel pleads with Israel *concerning all the righteous acts of Yahweh*, *ṣiḏqôṯ YHWH* (12:7, WLC), the phrase of Deborah's song (Judges 5:11). The plural means acts of deliverance: the exodus, and each judge sent when Israel cried (12:8–11). See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:23; *Yahweh will render to every man his righteousness and
+  his faithfulness* (*ṣəḏāqâ* and *ʾĕmûnâ*).
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:17; *You are more righteous than I*, the comparison of Genesis 38:26.
 
 - [[Remember the Calf and Moses' Intercession]] — Deuteronomy 9:7–29.

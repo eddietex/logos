@@ -11,8 +11,8 @@ tags: [connection]
   sticks?"*
 - [[David Spares Saul at En Gedi]] — **1 Samuel 24:14** — *Against whom has the king of Israel come out? Whom do you
   pursue? A dead dog? A flea?*
-- **1 Samuel 26:20** — *the king of Israel has come out to seek a flea, as when one hunts a partridge in the mountains*
-  *(stored WEB; not yet ingested)*.
+- [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:20** — *the king of Israel has come out to seek a flea,
+  as when one hunts a partridge in the mountains* *(stored WEB)*.
 - **2 Samuel 3:8** — Abner to Ishbosheth: *Am I a dog's head that belongs to Judah?* *(WEB checked at bible-api.com,
   2026-11-30; not yet ingested)*.
 - **2 Samuel 9:8** — Mephibosheth to David: *What is your servant, that you should look at such a dead dog as I am?*

@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Behold, I have played the fool* — 1 Samuel 26:21
+
+Immediately after the chapter on [[Nabal]] (*Fool*), [[Saul]] pronounces Samuel's Gilgal verdict on himself: *Behold, I
+have played the fool, and have erred exceedingly* (*hinnēh hiskaltî wāʾešgeh harbēh məʾōḏ*, 26:21, WLC). *Sāḵal* is
+the verb Samuel used at 13:13 (*You have done foolishly*, *niskāltā*) and that David will later use before Yahweh at
+the census (*I have done very foolishly*, 2 Samuel 24:10, WEB checked). Here Saul confesses his folly aloud to the man
+he has been hunting, yet without returning to Yahweh. See [[David Spares Saul at the Hill of Hachilah]] and
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB 1 Samuel 13:13; 26:21;
+2 Samuel 24:10 checked at bible-api.com (`translation=web`); Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Nabal is his name, and folly is with him* — 1 Samuel 25:3–38
 
 [[Nabal]] embodies the moral fool (*nāḇāl*) of Israel's vocabulary: *surly and evil in his doings*, *a worthless
@@ -493,6 +503,8 @@ among the Philistines* (14:29–30). The pursuit ends early (14:46). See [[Saul'
 Samuel 13:13; 14:24–46.
 
 ## Key passages
+- [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul confesses *Behold, I have played the fool*
+  (*hiskaltî*) *and have erred exceedingly*, echoing Samuel's verdict at Gilgal (13:13).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3–38; *Nabal is his name, and folly is with him*; drunken feast and
   divine judgment.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:13–15; feigned madness; *Do I lack madmen?*
