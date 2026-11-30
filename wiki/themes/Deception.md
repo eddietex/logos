@@ -526,7 +526,20 @@ in the field by [[The Stone Ezel]]. As with Samuel's heifer at Bethlehem (16:2�
 narrator passes no judgment on the deception; it succeeds in drawing Saul's true intent into the open. See
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 16:2–5; 19:13–17; 20:5–6, 19, 28–33.
 
+### Disguise and unmasking at Endor — 1 Samuel 28:8, 12
+
+In [[Saul and the Medium at Endor]], Saul *disguised himself* (*wayyiṯḥappēś*) *and put on other clothing* to visit
+[[The Medium of Endor]] by night (28:8). The moment Samuel appears, she cries out and exposes him in the exact question
+Saul himself had asked Michal in 19:17: *Why have you deceived me?* (*lāmmâ rimmîṯānî*) *For you are Saul!* (28:12).
+The deceiver's disguise fails even in darkness, linking Saul both to the *Why have you deceived me?* thread and to Ahab
+and Josiah disguising themselves before their fatal battles. See
+[[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]] and
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1 Samuel 19:17; 28:8, 12. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 12; Saul's disguise in *other clothing* unmasked by the medium's
+  cry, *Why have you deceived me? For you are Saul!*
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–12; 28:2; false raid reports to Achish, total slaughter of
   witnesses to keep the cover, and a two-edged pledge when summoned to war.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:22; *he deals very crafty*, on hearsay.

@@ -21,8 +21,8 @@ tags: [connection]
   the judgment of the Urim before Yahweh"* *(verified WEB, not yet ingested)*.
 - **Deuteronomy 33:8** — *"Your Thummim and your Urim are with your godly one, whom you proved at
   Massah"*, in the blessing of Levi *(verified WEB, not yet ingested)*.
-- **1 Samuel 28:6** — *"Yahweh didn't answer him by dreams, by Urim, or by prophets"*
-  *(verified WEB, not yet ingested)*.
+- [[Saul and the Medium at Endor]] — **1 Samuel 28:6** — *"Yahweh didn't answer him by dreams, by Urim, or by prophets"*
+  *(stored WEB; now ingested)*.
 - **Ezra 2:63** — the most holy things withheld *"until a priest stood up to serve with Urim and
   with Thummim"* *(verified WEB, not yet ingested)*.
 - [[The Priestly Garments Made]] — Exodus 39:1–31; Breastplate manufactured without a notice about Urim and Thummim.
@@ -136,3 +136,13 @@ Urim were kept with the ephod, as the breastplate of Exodus 28 was fastened to i
 page does not assume it. See
 [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB Exodus 28:28–30;
 1 Samuel 14:3, 18–19; 23:6–12; 28:6; 30:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### Silence of the Urim at Endor — 1 Samuel 28:6, 15
+
+[[Saul and the Medium at Endor]] is now ingested. The narrator lists all three legitimate channels as silent for Saul:
+*by dreams, by Urim, or by prophets* (*gam baḥălōmôṯ gam bāʾûrîm gam bannəḇîʾîm*, 28:6, WLC — *hāʾûrîm* alone, without
+*Thummim*, as at Numbers 27:21). Nine verses later, when Saul tells Samuel his distress, he drops the middle term:
+*answers me no more, by prophets, or by dreams* (28:15). The text does not state why Saul omits the Urim, but the reader
+knows he had the priests of Nob killed (22:18) and [[Abiathar]] carried the ephod to David (22:20; 23:6). See also
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 22:18–20; 23:6;
+28:6, 15; Numbers 27:21. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

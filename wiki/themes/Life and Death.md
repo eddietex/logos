@@ -1056,7 +1056,22 @@ die* (20:14); and Saul pronounces sentence at the table, *for he shall surely di
 should he be put to death?* with a spear aimed at his own son (20:32–33). See [[Jonathan's Covenant and the Arrows]].
 Source: stored WEB 1 Samuel 20:2–3, 14, 31–33.
 
+### Disturbing the dead and *tomorrow you and your sons will be with me* — 1 Samuel 28:3, 13–15, 19–21
+
+Opening with Samuel's death and burial at [[Ramah]] (28:3), [[Saul and the Medium at Endor]] is the Old Testament's
+only narrated encounter with the dead brought up from below. [[The Medium of Endor]] reports *a god coming up out of
+the earth* (*ʾĕlōhîm … ʿōlîm min-hāʾāreṣ*, 28:13), *an old man … covered with a robe* (28:14). Samuel's first words
+treat death as rest broken by intrusion — *Why have you disturbed me, to bring me up?* (*hirgaztanî*, 28:15) — and his
+sentence places king and prophet together in death without defining moral standing there: *tomorrow you and your sons
+will be with me* (28:19). Afterward the woman invokes her own mortal risk (*I have put my life in my hand*, 28:21) to
+persuade the strengthless king to eat before going out to die. See
+[[My Life in My Hand - Jephthah, David, and the Medium of Endor]]. Source: stored WEB 1 Samuel 28:3, 13–21. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 13–15, 19–21; Samuel's death recalled; *ʾĕlōhîm* coming up out of
+  the earth; *Why have you disturbed me?*; *tomorrow you and your sons will be with me*; *I have put my life in my
+  hand*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 9, 11; *I will now perish one day by the hand of Saul*;
   *saved no man or woman alive* twice to protect David's cover.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:10, 16, 21, 24; three ways Saul may die; Abner called

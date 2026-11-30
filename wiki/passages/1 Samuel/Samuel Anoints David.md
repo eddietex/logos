@@ -98,7 +98,7 @@ God who sees* (Genesis 16:13, WLC; stored WEB). See [[Seeing and Being Seen]].
   and upward*, *gāḇōah* (9:2, WLC), and stood *higher than any of the people* at Mizpah (10:23). Samuel had pointed it
   out: *Do you see him whom Yahweh has chosen, that there is no one like him among all the people?* (10:24). Samuel
   looks at Eliab the same way. *Qômâ* is used of a person in Genesis–2 Samuel only here and at 28:20, where Saul
-  *fell … his full length*, *məlōʾ qômāṯô*, at Endor (WLC; stored WEB, not yet ingested). In the WLC files checked,
+  *fell … his full length*, *məlōʾ qômāṯô*, at Endor (WLC; [[Saul and the Medium at Endor]]). In the WLC files checked,
   every other occurrence measures an object: Noah's ark, or the tabernacle, its court, and its furniture
   (morphhb lemma 6967). See [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]].
 - **The heart.** *Lallēḇāḇ* (7, WLC) is the same noun as *kilḇāḇô*, *after his own heart* (13:14). Whether verse 7

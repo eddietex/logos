@@ -12,6 +12,9 @@ tags: [connection]
 - **Judges 19:5, 8** — the Levite's father-in-law in Bethlehem: *"Strengthen your heart with a morsel of
   bread, and afterward you shall go your way"*; *"Please strengthen your heart and stay until the day
   declines"* (stored WEB). See [[The Levite's Concubine at Gibeah]].
+- **1 Samuel 28:22, 24** — [[The Medium of Endor]] to the collapsed [[Saul]]: *"let me set a morsel of bread before
+  you. Eat, that you may have strength, when you go on your way"*, followed by a hurried fattened calf and unleavened
+  bread (stored WEB). See [[Saul and the Medium at Endor]].
 
 ## Analysis
 
@@ -43,3 +46,14 @@ Israel with Abraham's hospitality intact and his intercession missing. See [[Hos
 
 Sources: stored WEB Genesis 18:4–5, 16; Judges 19:4–9, 22–25. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb), downloaded 2026-11-17.
+
+### 1 Samuel 28:22–25 — a morsel of bread on Saul's last night
+
+[[Saul and the Medium at Endor]] extends the Mamre pattern to the night before Gilboa. [[The Medium of Endor]] offers
+the strengthless Saul *a morsel of bread* (*paṯ-leḥem*, 28:22; omitting *sāʿaḏ lēḇ*, asking instead *that you may have
+strength, when you go on your way*). Just as Abraham's promised *morsel of bread* turns into hurried flour, cakes, and a
+tender calf (Genesis 18:5–7), her *morsel of bread* turns into a hurried (*wattəmahēr*) *fattened calf* (*ʿēḡel-marbēq*)
+slaughtered in the house, kneaded flour, and *unleavened bread* (*maṣṣôṯ*, 28:24 — recalling Lot's night unleavened
+bread in Genesis 19:3 and Gideon's meal in Judges 6:19). Unlike Mamre's morning departure, Saul eats and walks out *that
+night* (28:25) toward his death. Source: stored WEB Genesis 18:5–7; 19:3; Judges 6:19; 1 Samuel 28:22–25. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.

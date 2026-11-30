@@ -114,7 +114,7 @@ ingested).
   the high priest's *robe of the ephod* (Exodus 28:31; 39:22), though a *məʿîl* in Samuel is also worn by
   Jonathan, Saul, and kings' daughters (1 Samuel 18:4; 24:4, 11 WEB numbering; 2 Samuel 13:18, WLC). Samuel's robe
   returns twice: Saul tears its skirt (15:27), and the medium at Endor sees *an old man … covered with a
-  robe* (28:14) (stored WEB; not yet ingested). The child's robe and the old man's are the same noun; the
+  robe* (28:14; [[Saul and the Medium at Endor]]). The child's robe and the old man's are the same noun; the
   narrative does not say they are the same garment.
 - **From year to year.** *Miyyāmîm yāmîmâ* (19, WLC), the phrase of the yearly visit (1:3) and of the
   lament for Jephthah's daughter (Judges 11:40). See

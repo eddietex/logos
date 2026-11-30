@@ -677,7 +677,22 @@ Genesis they fit under a camel's saddle. See [[Michal Helps David Escape]] and
 [[The Teraphim - Household Gods in Genesis and After]]. Source: stored WEB Genesis 31:19–35; 1 Samuel 15:23; 19:13–16.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### Consulting a medium at Endor — 1 Samuel 28:3, 7–14
+
+Saul had *sent away* (*hēsîr*) *those who had familiar spirits and the wizards out of the land* — *cut off* (*hiḵrîṯ*,
+28:9), matching the Torah bans of Leviticus 19:31; 20:6, 27 and Deuteronomy 18:10–11. When Yahweh stops answering him,
+Saul seeks *a woman who has a familiar spirit* (*ʾēšeṯ baʿălaṯ-ʾôḇ*) to *inquire* (*dāraš*) and *divine* (*qāsam*,
+28:7–8) — acting out literally what Samuel had compared to rebellion in 15:23 (*rebellion is as the sin of divination*,
+*qesem*) — and swears *As Yahweh lives* to shield her from punishment (28:10). 1 Chronicles 10:13–14 names consulting an
+*ʾôḇ* as a direct cause of Saul's death. See [[Saul and the Medium at Endor]], [[The Medium of Endor]],
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]], and
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 15:23; 28:3,
+7–14; Leviticus 19:31; 20:6, 27; Deuteronomy 18:10–11; 1 Chronicles 10:13–14 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 7–14; Saul consults a medium (*ʾôḇ*) at Endor after purging mediums
+  and wizards from Israel, swearing *As Yahweh lives* to shield her.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; driving David from *Yahweh's inheritance* equated with
   *saying, "Go, serve other gods!"*
 - [[Michal Helps David Escape]] — 1 Samuel 19:13, 16; *the teraphim* laid in David's bed as a decoy.

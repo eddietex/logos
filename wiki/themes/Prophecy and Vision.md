@@ -356,7 +356,21 @@ origin. In chapter 10 the prophesying confirmed Saul's anointing; here it keeps 
 
 Source: stored WEB 1 Samuel 10:5–13; 19:18–24.
 
+### Silence of dreams, Urim, and prophets, and dead Samuel's final oracle — 1 Samuel 28:6, 15–19
+
+At [[Gilboa]], all three legitimate channels of revelation close at once: *When Saul inquired of Yahweh, Yahweh didn't
+answer him by dreams, by Urim, or by prophets* (1 Samuel 28:6). Turning to [[The Medium of Endor]], Saul tells the
+risen [[Samuel]] that God answers no more *by prophets, or by dreams* — silently dropping *Urim* after Nob (28:15).
+Samuel's post-mortem oracle adds no new deliverance and only confirms and sharpens his living word from 15:28: Yahweh
+has torn the kingdom out of Saul's hand, given it *to your neighbor, even to David*, and will deliver Israel into the
+Philistines' hand, *and tomorrow you and your sons will be with me* (28:16–19). See [[Saul and the Medium at Endor]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]], and
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 15:28; 28:6,
+15–19.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15–19; dreams, Urim, and prophets silent; dead Samuel repeats the
+  torn-kingdom oracle naming David and foretells Gilboa.
 - [[David Saves Keilah]] — 1 Samuel 23:2, 4, 11–12; oracles by inquiry; two conditional answers that do not come to pass when David leaves.
 - [[The Cave of Adullam]] — 1 Samuel 22:5; *the prophet Gad* sends David into Judah.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20–24; the company of the prophets; three groups of messengers and Saul prophesy; the proverb's second origin.

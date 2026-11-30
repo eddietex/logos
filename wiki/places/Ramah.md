@@ -11,7 +11,8 @@ tags: [place]
 
 *Samuel died; and all Israel gathered themselves together, and mourned for him, and buried him at his house at Ramah*
 (25:1; *bəḇêṯô bārāmâ*, WLC). The town where he was born (1:19), judged Israel, and built an altar (7:17) is also his
-grave, recalled again at 28:3 (stored WEB; not yet ingested). See [[David, Nabal, and Abigail]] and [[Samuel]].
+grave, recalled almost verbatim at the opening of [[Saul and the Medium at Endor]] (*buried him in Ramah, even in his
+own city*, 28:3). See [[David, Nabal, and Abigail]], [[Saul and the Medium at Endor]], and [[Samuel]].
 
 Source: stored WEB 1 Samuel 1:19; 7:17; 25:1; 28:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
@@ -111,6 +112,8 @@ come *to Samuel to Ramah* to ask for a king (8:4, stored WEB; not yet ingested).
 Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
 ## Appears in
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3; Samuel's burial *in Ramah, even in his own city* recalled at the
+  opening of the pericope.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:1; all Israel mourns Samuel and buries him *at his house at Ramah*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *under the tamarisk tree in Ramah* (WEB), or *on the height* (left open).
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1; *David fled from Naioth in Ramah* to Jonathan.
@@ -140,6 +143,8 @@ Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptur
 - [[Secu]] — the great well on Saul's way to Ramah (1 Samuel 19:22)
 
 ## Events here
+- Samuel's burial *in Ramah, even in his own city* recalled before Saul's night visit to Endor — 1 Samuel 28:3,
+  [[Saul and the Medium at Endor]]
 - Samuel dies; all Israel gathers, mourns, and buries him *at his house at Ramah* — 1 Samuel 25:1,
   [[David, Nabal, and Abigail]]
 - Saul *under the tamarisk tree in Ramah* (WEB), holding court — 1 Samuel 22:6, [[Saul Kills the Priests of Nob]] (reading left open)

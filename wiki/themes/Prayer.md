@@ -539,7 +539,21 @@ answered him* (7:9), and of Samuel's warning that the people *will cry out* beca
 2199). The night's content is not given, and it does not change the word Samuel carries in the morning. See
 [[Saul Rejected over Amalek]]. Source: stored WEB 1 Samuel 7:8–9; 8:18; 15:10–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### Unanswered inquiry before Gilboa — 1 Samuel 28:6, 15
+
+In [[Saul and the Medium at Endor]], Saul's final inquiry of Yahweh meets complete silence: *When Saul inquired of
+Yahweh* (*wayyišʾal šāʾûl bayhwh*), *Yahweh didn't answer him by dreams, by Urim, or by prophets* (28:6). Together with
+14:37 (*he didn't answer him that day*), every inquiry 1 Samuel attributes to Saul goes unanswered, directly contrasting
+David's answered inquiries at Keilah and Ziklag (23:2, 4, 11–12; 30:8). **Tension flagged:** 1 Chronicles 10:14 states
+that Saul *didn't inquire of Yahweh* (*wəlōʾ-ḏāraš bayhwh*); see
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]] and
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB 1 Samuel 14:37;
+23:2–12; 28:6, 15; 30:8; 1 Chronicles 10:13–14 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15; Saul inquires of Yahweh and receives no answer *by dreams, by
+  Urim, or by prophets*.
 - [[David Saves Keilah]] — 1 Samuel 23:2–4, 9–12; David asks twice before battle and again by the ephod; *I beg you, tell your servant*; every question answered.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11; Samuel angry, crying to Yahweh all night.
 - [[Saul's Rash Oath]] — 1 Samuel 14:36–37; Saul asks counsel of God, and *he didn't answer him that day*.

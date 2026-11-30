@@ -254,7 +254,7 @@ Source: stored WEB 1 Samuel 9:2; 10:23–24; 15:23, 26; 16:1–7. Hebrew WLC (Op
 Jesse for David, *loved him greatly*, makes him his armor bearer, and asks to keep him (16:15–22). When David plays,
 *Saul was refreshed, and was well* (16:23). *Rāwaḥ*, *refreshed*, occurs in the Hebrew files checked only here (WLC).
 The same verb *sûr* returns in 18:12, *Yahweh … had departed from Saul*, and at Endor, *God has departed from me*
-(28:15) (stored WEB; 18:12 in [[Saul's Jealousy of David]], 28:15 not yet ingested). The only other man in the stored books troubled by *an evil spirit from God* is
+(28:15) (stored WEB; 18:12 in [[Saul's Jealousy of David]], 28:15 in [[Saul and the Medium at Endor]]). The only other man in the stored books troubled by *an evil spirit from God* is
 Abimelech (Judges 9:23); both die asking an armor bearer to kill them (Judges 9:54; 1 Samuel 31:4). See [[David Plays the Harp for Saul]] and
 [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]].
 
@@ -555,6 +555,43 @@ the next time he appears on stage is on the eve of Gilboa at Endor (28:3–25). 
 [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:1, 4. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### The night at Endor — 1 Samuel 28:3–25
+
+Before his last battle, the narrator notes that Saul had previously *sent away* (*hēsîr*, *sûr*, WLC) *those who had
+familiar spirits and the wizards out of the land* (28:3). Gathering all Israel at [[Gilboa]] opposite [[The Philistines]]
+at [[Shunem]], Saul sees the Philistine camp, *was afraid, and his heart trembled greatly* (28:4–5). He inquires
+(*wayyišʾal*) of Yahweh, and *Yahweh didn't answer him by dreams, by Urim, or by prophets* (28:6) — a direct tension
+with 1 Chronicles 10:14's verdict that he *didn't inquire of Yahweh* (*wəlōʾ-ḏāraš bayhwh*, recorded without resolving;
+see [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]). He tells his servants to find *a woman
+who has a familiar spirit*, disguises himself (*wayyiṯḥappēś*) in *other clothing*, and goes with two men by night to
+[[The Medium of Endor]] at [[Endor]] (28:7–8). When she recalls his purge (*cut off*, *hiḵrîṯ*) and fears a snare, Saul
+swears his third *As Yahweh lives* oath — *by Yahweh*, protecting an unlawful séance — and asks her to bring up Samuel
+(28:9–11).
+
+When Samuel appears, the woman screams and unmasks him: *Why have you deceived me? For you are Saul!* — turning back on
+Saul the exact question he asked Michal in 19:17 (28:12). Hearing her describe *a god coming up out of the earth*, *an
+old man … covered with a robe* (*məʿîl*), Saul perceives it is Samuel and bows to the ground (28:13–14). To Samuel's
+*Why have you disturbed me?*, Saul pleads that the Philistines make war against him and *God has departed from me*
+(*sār mēʿālay*) and answers *by prophets, or by dreams* — silently omitting *Urim* after the slaughter of Nob (28:15).
+Samuel asks why Saul asks him when Yahweh has departed and *become your adversary* (*ʿāreḵā*), repeats the torn-kingdom
+oracle of 15:28 while naming *even to David* for the first time, traces the day's ruin to Amalek, and delivers the
+sentence: Israel will be delivered into Philistine hands, *and tomorrow you and your sons will be with me* (28:16–19).
+
+Saul immediately falls *his full length on the earth* (*məlōʾ-qômāṯô*, recalling 9:2; 16:7), terrified and strengthless
+after fasting *all day long or all night long* — echoing his naked fall before Samuel at Naioth (19:24; 28:20). The
+woman appeals to the risk she took (*your servant has listened to your voice, and I have put my life in my hand*) and
+asks him to *listen also to the voice of your servant* and eat *a morsel of bread* (28:21–22). He refuses until his
+servants and the woman constrain him; *he listened to their voice*, rises onto the bed, eats her hurried fattened calf
+and unleavened bread, and walks back out into the night (28:23–25). See [[Saul and the Medium at Endor]],
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]],
+[[As Yahweh Lives - The Three Oaths of Saul]],
+[[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]],
+[[All That Day and All That Night - Saul Fallen Before Samuel]], and
+[[My Life in My Hand - Jephthah, David, and the Medium of Endor]].
+
+Source: stored WEB 1 Samuel 9:2; 15:28; 16:7; 19:17, 24; 22:18; 28:3–25. 1 Chronicles 10:13–14 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -630,9 +667,16 @@ the next time he appears on stage is on the eve of Gilboa at Endor (28:3–25). 
   the fool*; blesses David for the last time and returns to his place — 26:1–25,
   [[David Spares Saul at the Hill of Hachilah]].
 - Told that David fled to Gath; *he sought no more again for him* — 27:4, [[David Among the Philistines at Ziklag]].
+- Camps with all Israel at Gilboa facing the Philistines at Shunem; trembles greatly; receives no answer from Yahweh by
+  dreams, Urim, or prophets; disguises himself and visits the medium at Endor by night; swears *As Yahweh lives* to
+  shield her; hears dead Samuel name David, cite Amalek, and foretell his and his sons' death tomorrow; falls *his full
+  length on the earth*; eats the medium's fattened calf and unleavened bread and departs into the night — 28:3–25,
+  [[Saul and the Medium at Endor]].
 
 
 ## Appears in
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3–25; camps at Gilboa, unanswered by Yahweh, disguised at Endor by
+  night, sentenced by dead Samuel, collapses strengthless, eats the medium's meal, and departs into the night.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 4; told that David fled to Gath, he ends his pursuit for
   good.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25; camps at Hachilah with three thousand; spared in his
@@ -706,6 +750,8 @@ the next time he appears on stage is on the eve of Gilboa at Endor (28:3–25). 
 - [[Abishai]] — David's companion who asks to pin the sleeping Saul to the ground with his own spear (26:6–9)
 - [[Abimelech (of Abraham's time)]] — the earlier king who asked an oath for his descendants of the man God was with (Genesis 21:22–23)
 - [[Judah]] — whose *She is more righteous than I* (Genesis 38:26) Saul's confession resembles (24:17)
+- [[The Medium of Endor]] — the woman he visits disguised by night at Endor, swears immunity to by Yahweh, and eats his
+  last meal from (28:7–25)
 
 
 ## Themes associated
@@ -741,3 +787,6 @@ the next time he appears on stage is on the eve of Gilboa at Endor (28:3–25). 
 - [[Clean and Unclean]]
 - [[Nakedness and Covering]]
 - [[Envy]]
+- [[Life and Death]]
+- [[Light and Darkness]]
+- [[Mourning and Lament]]

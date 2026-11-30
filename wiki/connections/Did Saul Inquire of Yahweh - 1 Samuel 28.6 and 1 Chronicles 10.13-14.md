@@ -1,0 +1,63 @@
+---
+type: connection
+subtype: tension
+tags: [connection]
+---
+# Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14
+
+## Passages involved
+
+- [[Saul and the Medium at Endor]] — **1 Samuel 28:6–7** — *When Saul inquired of Yahweh, Yahweh didn't answer him by
+  dreams, by Urim, or by prophets. Then Saul said to his servants, "Seek for me a woman who has a familiar spirit, that
+  I may go to her, and inquire of her."* (stored WEB)
+- **1 Chronicles 10:13–14** — *So Saul died for his trespass which he committed against Yahweh, because of Yahweh's
+  word, which he didn't keep; and also because he asked counsel of one who had a familiar spirit, to inquire, and didn't
+  inquire of Yahweh. Therefore he killed him, and turned the kingdom over to David the son of Jesse.* (checked at
+  bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
+
+## Analysis
+
+**The direct tension.** 1 Samuel 28:6 says flatly that Saul *inquired of Yahweh* before turning to [[The Medium of Endor]],
+and turned to her only because Yahweh refused to answer by any of the three legitimate channels (*dreams*, *Urim*,
+*prophets*). 1 Chronicles 10:13–14, summarizing Saul's death on [[Gilboa]] without narrating the Endor episode, says
+Saul died because he consulted a medium *and didn't inquire of Yahweh*.
+
+**The Hebrew verb shift.** Comparing the WLC of both passages shows that the two texts share the same two inquiry verbs
+— *šāʾal* (*ask / inquire*, lemma 7592) and *dāraš* (*seek / inquire*, lemma 1875) — but deploy them differently:
+
+| | **1 Samuel 28:6–7** | **1 Chronicles 10:13–14** |
+|---|---|---|
+| **toward Yahweh** | *wayyišʾal šāʾûl bayhwh*, *Saul asked/inquired of Yahweh* (28:6) | *wəlōʾ-ḏāraš bayhwh*, *and he did not seek/inquire of Yahweh* (10:14) |
+| **toward the medium** | *wəʾeḏrəšâ bāh*, *that I may inquire of her* (28:7) | *lišʾôl bāʾôḇ liḏrôš*, *to ask of a familiar spirit, to inquire* (10:13) |
+| **outcome** | *Yahweh didn't answer him* (28:6); Samuel pronounces his death (28:19) | *Therefore he killed him, and turned the kingdom over to David* (10:14) |
+
+(WLC, `1Sam.xml` and `1Chr.xml`, checked 2026-11-30.)
+
+In 1 Samuel 28:6–7, Saul *asks* (*šāʾal*, echoing his own name *šāʾûl*) of Yahweh, gets silence, and then resolves to
+*seek/inquire* (*dāraš*, the verb of Deuteronomy 18:11's *dōrēš ʾel-hammēṯîm*, *necromancer*) of the woman at Endor. In
+1 Chronicles 10:13–14, the Chronicler combines both verbs on the medium (*lišʾôl bāʾôḇ liḏrôš* — recalling Deuteronomy
+18:11's *šōʾēl ʾôḇ* and *dōrēš ʾel-hammēṯîm* together) and negates *dāraš* with respect to Yahweh (*wəlōʾ-ḏāraš
+bayhwh*).
+
+**Recorded, not resolved.** Readers who harmonize the two texts generally note either the verb difference — that
+*dāraš* in Chronicles denotes sustained, faithful seeking of Yahweh rather than a panicked pre-battle consultation — or
+that Saul's slaughter of the priests of Nob (1 Samuel 22:18) and his turn to Endor amounted in effect to not seeking
+Yahweh. Readers who treat them as genuinely divergent note that 1 Samuel 28:6 explicitly records Saul inquiring of
+Yahweh and being met with divine silence, whereas the Chronicler omits the entire Endor narrative and sharpens the moral
+verdict into an unambiguous indictment (*didn't inquire of Yahweh*). The wiki keeps both statements visible and adopts
+neither harmonization.
+
+## Significance
+
+- **Two different portraits of Saul's end.** 1 Samuel 28 shows a terrified king whom God has already left (*God has
+  departed from me*, 28:15) trying the appointed channels first, finding silence, and descending into necromancy.
+  1 Chronicles 10 condenses the whole reign into unfaithfulness (*maʿal*, *trespass*) and credits Yahweh directly with
+  putting Saul to death (*wayəmîṯēhû*) and turning the kingdom to David.
+- **Part of the larger inquiry contrast.** Both passages stand opposite David's consistent, answered inquiries of Yahweh
+  at Keilah, Ziklag, Hebron, and Rephaim. See
+  [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]],
+  [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]], [[Saul]], [[Prayer]], and
+  [[Idolatry]].
+
+Sources: stored WEB 1 Samuel 22:18; 28:6–7, 15, 19; Deuteronomy 18:11. 1 Chronicles 10:13–14 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb, `1Sam.xml`, `1Chr.xml`), 2026-11-30.

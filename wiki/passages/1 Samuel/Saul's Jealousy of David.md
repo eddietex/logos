@@ -137,7 +137,7 @@ that Saul stopped loving him (16:21); he says only what Saul feared and what he 
 - **Yahweh was with him.** *Kî-hāyâ YHWH ʿimmô ûmēʿim šāʾûl sār* (12, WLC). Said of Samuel at 3:19, by Saul's servant
   of David at 16:18, *Yahweh is with him*, and by Saul himself at 17:37, *Yahweh will be with you* (stored WEB). Here the
   narrator says it, and again at 14. *Sār*, *had departed*, is the verb of 16:14, *Yahweh's Spirit departed from Saul*,
-  and of Saul at Endor, *God has departed from me* (28:15, stored WEB; not yet ingested). See
+  and of Saul at Endor, *God has departed from me* (28:15; [[Saul and the Medium at Endor]]). See
   [[I Will Be With You - The Promise of Presence]].
 - **Captain over a thousand.** *Śar ʾālep̄* (13, WLC). Jesse sent cheeses to *the captain of their thousand* (17:18,
   *śar-hāʾālep̄*), and Samuel's warning was that the king *will appoint them to him for captains of thousands* (8:12)

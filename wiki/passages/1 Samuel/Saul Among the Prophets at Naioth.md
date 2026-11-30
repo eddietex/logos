@@ -147,14 +147,14 @@ and leaves him lying before the prophet who had anointed him. See
   See [[Aaron's Garments Pass to Eleazar]] and [[Jonathan Loves David]].
 - **Before Samuel.** *Lip̄nê šǝmûʾēl* (24, WLC). This is the last time Saul and the living Samuel are in a scene
   together; the next notice of Samuel is his death (25:1, stored WEB), and Saul's last meeting with him is at Endor
-  (28:11–19, stored WEB; not yet ingested). On 15:35, see the Notes.
+  (28:11–19; [[Saul and the Medium at Endor]]). On 15:35, see the Notes.
 - **Naked.** *ʿĀrōm* (24, WLC). In the Hebrew files checked, the adjective *ʿārōm* (6174) occurs only here and at
   Genesis 2:25, *the man and his wife were both naked, and they were not ashamed*; Genesis 3:7, 10–11 use the related
   *ʿêrōm* (5903). The text passes no judgment on Saul's nakedness and gives no one's reaction to it. See
   [[Nakedness and Covering]] and [[Naked and Ashamed - Genesis 3 and Genesis 9]].
 - **He fell.** *Wayyippōl ʿārōm* (24, WLC), literally *he fell naked*; WEB *lay down naked*. Balaam describes himself
-  as *falling down, and having his eyes open* (Numbers 24:4, 16, *nōp̄ēl*). At Endor Saul will fall again, *his full
-  length on the earth*, *because of Samuel's words* (28:20, stored WEB; not yet ingested).
+  as *falling down, and having his eyes open* (Numbers 24:4, 16, *nōp̄ēl*). At Endor Saul falls again, *his full
+  length on the earth*, *because of Samuel's words* (28:20; [[Saul and the Medium at Endor]]).
 - **All that day and all that night.** *Kol-hayyôm hahûʾ wǝḵol-hallaylâ* (24, WLC). In the files checked the phrase
   occurs only here, of the east wind that brought the locusts (Exodus 10:13), and of the people gathering quail (Numbers
   11:32), the chapter in which the elders prophesied. At 28:20 Saul *had eaten no bread all day long or all night

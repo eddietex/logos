@@ -1223,7 +1223,19 @@ rejected you from being king* (23, 26), *Yahweh has torn the kingdom of Israel f
 reversed by confession (24–26) or by Samuel's night of crying to Yahweh (11). See [[Saul Rejected over Amalek]].
 Source: stored WEB 1 Samuel 13:13–14; 15:1–35. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### Yahweh becomes Saul's adversary — 1 Samuel 28:16–19
+
+At Endor, dead [[Samuel]] pronounces the execution of chapter 15's sentence: *Yahweh has departed from you and has
+become your adversary* (*ʿāreḵā*, rare noun lemma 6145, 28:16). Repeating that Yahweh has torn the kingdom from Saul's
+hand and given it *to your neighbor, even to David* because Saul did not execute his *fierce wrath on Amalek*
+(28:17–18), Samuel delivers the final verdict on both king and nation: Yahweh will deliver Israel and its army into the
+Philistines' hand, *and tomorrow you and your sons will be with me* (28:19). See [[Saul and the Medium at Endor]] and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Samuel 15:27–28; 28:16–19. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:16–19; Yahweh has become Saul's *adversary* (*ʿāreḵā*), confirming the
+  Amalek sentence and delivering Israel, Saul, and his sons into the Philistines' hand.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:12, 15; *May Yahweh judge between me and you*; *plead my cause*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:16–20; Saul's sentence on Ahimelech and *all your father's house*; one son left.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2–3, 23–28, 33; the ban on Amalek and the rejection of Saul.

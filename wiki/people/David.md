@@ -68,8 +68,9 @@ David the son of Jesse, a man after my heart, who will do all my will* (Acts 13:
 Still unnamed, David is the subject of the second sentence on Saul. When the skirt of Samuel's robe tears, Samuel
 says *Yahweh has torn the kingdom of Israel from you today, and has given it to a neighbor of yours who is better
 than you* (15:28). *Better*, *ṭôḇ*, was the word for Saul at his introduction, with no one in Israel better than he
-(9:2, WLC). At Endor Samuel will repeat the sentence and add the name: *given it to your neighbor, even to David*
-(28:17), and at En Gedi David will cut the skirt of Saul's robe (24:4) (stored WEB; not yet ingested). See
+(9:2, WLC). At Endor Samuel repeats the sentence and adds the name: *given it to your neighbor, even to David*
+(28:17; [[Saul and the Medium at Endor]]), and at En Gedi David cuts the skirt of Saul's robe (24:4;
+[[David Spares Saul at En Gedi]]). See
 [[Saul Rejected over Amalek]] and
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]].
 
@@ -461,7 +462,18 @@ him *my bodyguard forever* (literally *keeper of my head*, 28:1–2). See [[Davi
 
 Source: stored WEB 1 Samuel 26:10, 19, 25; 27:1–28:2. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Named at Endor — 1 Samuel 28:17
+
+David is absent from 28:3–25, but the dead [[Samuel]] names him aloud to [[Saul]]'s face for the first time, repeating
+the torn-kingdom oracle of 15:28 and supplying the name it had withheld: *Yahweh has torn the kingdom out of your hand,
+and given it to your neighbor, even to David* (*ləḏāwiḏ*, 28:17, WLC). See [[Saul and the Medium at Endor]] and
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]].
+
+Source: stored WEB 1 Samuel 15:28; 28:17. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 28:17 — absent, but named aloud by dead Samuel to Saul for the first time as the *neighbor* given the torn
+  kingdom. [[Saul and the Medium at Endor]]
 - 1 Samuel 27:1–28:2 — despairs of surviving Saul in Israel; crosses with six hundred men and their households to Achish
   of Gath; receives Ziklag for sixteen months; raids the Geshurites, Girzites, and Amalekites without leaving witnesses
   while reporting raids on Judah's Negev; gives an ambiguous pledge when summoned to war against Israel and is named
@@ -528,6 +540,8 @@ Source: stored WEB 1 Samuel 26:10, 19, 25; 27:1–28:2. Hebrew WLC (OpenScriptur
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:17; not present, named aloud by Samuel to Saul as the *neighbor* given
+  the torn kingdom.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2; crosses to Achish of Gath with six hundred men;
   receives Ziklag; raids southern peoples for sixteen months while deceiving Achish; summoned to war and appointed
   Achish's *bodyguard forever*.

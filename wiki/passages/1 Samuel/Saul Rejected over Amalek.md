@@ -86,8 +86,8 @@ desert *from Havilah as you go to Shur, that is before Egypt* (7), the line Gene
 Saul passes through Carmel (12), most likely the Judahite town by Maon (25:2; Joshua 15:55), though the text does not
 say which Carmel. The confrontation is at Gilgal (12, 21, 33), where Saul was made king (11:15) and sentenced the first
 time (13:8–15). The chapter ends with the two men going to their own towns, Ramah and Gibeah, a few miles apart, and
-never meeting again while Saul lives (34–35); the next time Samuel speaks to Saul, at Endor, he is dead (28:14–19,
-stored WEB; not yet ingested).
+never meeting again while Saul lives (34–35); the next time Samuel speaks to Saul, at Endor, he is dead (28:14–19;
+[[Saul and the Medium at Endor]]).
 
 **What is going on.** This is the second rejection, and the final one. At Gilgal in chapter 13 Saul lost his dynasty:
 *your kingdom will not continue* (13:14). Here he loses the kingship itself: *he has also rejected you from being
@@ -168,8 +168,8 @@ rejected because he listened to them.
   Genesis–2 Samuel the noun occurs only there, at Balaam's *rewards of divination* and *no divination* (Numbers 22:7;
   23:23), and here (morphhb lemma 7081). The teraphim were Laban's household gods, which Rachel stole (Genesis
   31:19), and Micah's (Judges 17:5); they recur in Saul's own house, in the bed Michal disguises (19:13, stored WEB; not
-  yet ingested). Saul, who *sent away those who had familiar spirits*, will consult one at Endor (28:3–25, stored WEB;
-  not yet ingested). See
+  yet ingested). Saul, who *sent away those who had familiar spirits*, consults one at Endor (28:3–25;
+  [[Saul and the Medium at Endor]]). See
   [[The Teraphim - Household Gods in Genesis and After]] and
   [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]].
 - **Rejected for rejecting.** *Yaʿan māʾastā ʾeṯ-dəḇar YHWH wayyimʾāsəḵā* (23, WLC): the verb is the one Yahweh
@@ -190,8 +190,8 @@ rejected because he listened to them.
   Hannah made for the boy Samuel each year, *a little robe* (2:19, WLC). Samuel turns the accident into the sign:
   *Yahweh has torn*, *qāraʿ*, *the kingdom … and has given it to a neighbor of yours who is better than you* (28). At
   En Gedi David will cut off *the skirt of Saul's robe*, *kənap̄ hamməʿîl* (24:4 WEB, 24:5 WLC), and Saul will
-  answer *I know that you will surely be king* (24:20; see [[David Spares Saul at En Gedi]]). At Endor Samuel will say the
-  sentence a third time with David's name in it (28:17, stored WEB; not yet ingested). See
+  answer *I know that you will surely be king* (24:20; see [[David Spares Saul at En Gedi]]). At Endor Samuel says the
+  sentence a third time with David's name in it (28:17; [[Saul and the Medium at Endor]]). See
   [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]].
 - **A neighbor … better than you.** *Ləreʿăḵā haṭṭôḇ mimmekkā* (28, WLC). Saul had been introduced as the man with
   no one in Israel *better*, *ṭôḇ*, than he (9:2, WLC). The successor is unnamed here as in 13:14.
@@ -221,7 +221,7 @@ rejected because he listened to them.
   them in chapter 30 (30:1, 17–18, stored WEB; not yet ingested), and an Amalekite tells David he killed Saul (2 Samuel
   1:8–10, WEB checked at bible-api.com). Whether verse 8 means the people in the battle, or overstates, the text
   does not reconcile. Samuel at Endor names this chapter as the cause of Saul's end: *Because you didn't obey Yahweh's
-  voice, and didn't execute his fierce wrath on Amalek* (28:18, stored WEB; not yet ingested).
+  voice, and didn't execute his fierce wrath on Amalek* (28:18; [[Saul and the Medium at Endor]]).
 - **The numbers.** *Two hundred thousand … and ten thousand men of Judah* (4), against the six hundred of 13:15 and
   14:2. Like the other large numbers of these books, the size is recorded, not explained.
 

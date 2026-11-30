@@ -30239,3 +30239,64 @@ the passage page. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` thro
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
 links, no duplicate basenames, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 28.3-25 — Saul and the Medium at Endor
+
+Unattended run (`/ingest auto`). Created `wiki/passages/1 Samuel/Saul and the Medium at Endor.md`, person page
+[[The Medium of Endor]], place page [[Gilboa]], and two connection pages:
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]] and
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]].
+
+Revised [[1 Samuel]], five people ([[Saul]], [[Samuel]], [[David]], [[The Philistines]], [[Amalek]]), three places
+([[Endor]], [[Shunem]], [[Ramah]]), thirteen themes ([[Prophecy and Vision]], [[Idolatry]], [[Kingship and Empire]],
+[[Life and Death]], [[Law and Obedience]], [[Oaths and Vows]], [[Deception]], [[Hospitality]], [[Prayer]],
+[[Priesthood]], [[Judgment]], [[Light and Darkness]], [[Mourning and Lament]]), and eleven existing connections:
+[[All That Day and All That Night - Saul Fallen Before Samuel]], [[As Yahweh Lives - The Three Oaths of Saul]],
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]],
+[[My Life in My Hand - Jephthah, David, and the Medium of Endor]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]],
+[[The Spirit Rushed on Him - Samson, Saul, and David]],
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]],
+[[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]],
+[[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]],
+[[A Morsel of Bread - Genesis 18.5 and Judges 19.5]], and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Forward references marked *not yet ingested* (or unlinked)
+were pointed at the new page in [[Jonathan Speaks for David]], [[Saul's Jealousy of David]], [[The Sins of Eli's Sons]],
+[[Samuel Anoints David]], [[David, Nabal, and Abigail]], [[Saul Rejected over Amalek]], [[David Saves Keilah]],
+[[Saul Among the Prophets at Naioth]], [[David Among the Philistines at Ziklag]], and [[A Prophet Like Moses]]. Also
+updated `wiki/books/index.md` (44 / 47), People Index A-E (two revised), F-M (one new: [[The Medium of Endor]]), and
+N-Z (three revised), `wiki/places/index.md` (one new: [[Gilboa]], three revised), `wiki/themes/index.md` (thirteen
+rows), Connections Index A-C (three revised), D-H (two new, one revised), I-N (two revised), O-S (two revised), and
+T-Z (three revised), and `wiki/index.md`. Frontmatter totals: 530 passages, 420 people, 629 places, 88 themes, 1000
+connections.
+
+Judgment calls: the planned boundary 28:3–25 and title *Saul and the Medium at Endor* stand, opening with Samuel's
+death notice and ending with Saul walking back out into the night before 29:1 cuts back to David at Aphek. One new
+person page: [[The Medium of Endor]] (matching existing wiki naming for unnamed figures such as [[The Woman of Thebez]]
+and [[The Old Man of Gibeah]], and the title of [[My Life in My Hand - Jephthah, David, and the Medium of Endor]]);
+Saul's unnamed servants and the two men who accompany him (28:7–8, 23, 25), the unnamed mediums/wizards purged in 28:3,
+and Saul's unnamed sons in 28:19 get no separate pages. One new place page: [[Gilboa]] (first appearance in Scripture;
+[[Endor]], [[Shunem]], and [[Ramah]] already existed and were expanded). Two new connection pages for uncaptured
+threads: [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]] (tension between *wayyišʾal bayhwh*
+and *wəlōʾ-ḏāraš bayhwh*) and [[The Disguised King Before Battle - Saul, Ahab, and Josiah]] (*hitḥappēś* across Samuel,
+Kings, and Chronicles); eleven existing connections touching 28:3–25 were updated rather than duplicated.
+
+Recorded, not resolved: 1 Samuel 28:6 (*Saul inquired of Yahweh*) vs. 1 Chronicles 10:14 (*didn't inquire of Yahweh*);
+the nature and mechanism of Samuel's appearance at Endor (the narrator calls the figure *Samuel* directly without
+qualification while the woman screams in shock and sees *ʾĕlōhîm* coming up out of the earth); how the woman recognized
+Saul at 28:12; MT *lô* (*for himself*, 28:17) vs. WEB/LXX *to you*; *tomorrow*, *your sons*, and *with me* in 28:19
+(against David's three-day march in 29:1–30:1 and Ish-bosheth's survival in 2 Samuel 2:8); the Philistine camp already
+at Shunem in 28:4 vs. marshaling at Aphek in 29:1 and marching to Jezreel in 29:11; and 15:35 (*Samuel came no more to
+see Saul*) alongside 19:24 and 28:12–19.
+
+Sources: 1 Samuel 28:3–25 from stored WEB (`raw/bible/1 Samuel.md`), with the not-yet-ingested 1 Samuel 29:1–31:13.
+Comparisons from stored WEB Genesis 18–19, Leviticus 19–20, Deuteronomy 12 and 18, Joshua 17 and 19, Judges 6, 12, 16,
+and 19, 1 Samuel, and Job 13 as cited on the passage page. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`
+through `2Chr`, `Isa`, `Jer`, `Ps`, `Amos`, and `Mal`, checked 2026-11-30; occurrence claims cover those files only.
+1 Chronicles 10:13–14, 1 Kings 1:3; 14:2; 20:38; 22:30, 2 Kings 4:8, 2 Chronicles 18:29; 35:22, 2 Samuel 1:6, 21,
+Psalm 83:10; 139:20, Isaiah 8:19; 29:4, Jeremiah 46:21, Amos 6:4, and Malachi 4:2 checked at bible-api.com
+(`translation=web`), 2026-11-30.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
+links, no duplicate basenames, baseline 53 not-yet-started books.

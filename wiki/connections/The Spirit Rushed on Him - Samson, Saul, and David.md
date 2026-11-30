@@ -155,3 +155,12 @@ At Naioth the Spirit comes on Saul a third time, and the verb is not *ṣālaḥ
 10:10. The effect is the one of 10:10, prophesying, but Saul is stopped by it rather than confirmed. See
 [[Saul Among the Prophets at Naioth]] and [[The Spirit Came on Him - Balaam, Othniel, and Jephthah]]. Source: stored
 WEB 1 Samuel 10:10; 19:23. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
+### 1 Samuel 28:15–16 now ingested — Yahweh has departed
+
+[[Saul and the Medium at Endor]] closes the *sûr* (*depart*, lemma 5493) thread that began with Samson (*he didn't know
+that Yahweh had departed from him*, Judges 16:20) and Saul's loss of the Spirit (1 Samuel 16:14; 18:12). Unlike Samson,
+Saul knows: *God has departed from me* (*sār mēʿālay*, 28:15), and dead Samuel repeats it with the covenant name,
+*Yahweh has departed from you and has become your adversary* (*sār mēʿāleḵā*, 28:16) — inverting 28:3, where Saul had
+*sent away* (*hēsîr*, *hiphil* of *sûr*) the mediums from the land. Source: stored WEB Judges 16:20; 1 Samuel 16:14;
+18:12; 28:3, 15–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

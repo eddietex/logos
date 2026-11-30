@@ -12,8 +12,8 @@ tags: [connection]
   there shall not one hair of his head fall to the ground*, and *rescued Jonathan* (stored WEB)
 - **1 Samuel 19:6** — [[Jonathan Speaks for David]] — *Saul listened to the voice of Jonathan: and Saul swore, "As
   Yahweh lives, he shall not be put to death."* (stored WEB)
-- **1 Samuel 28:10** — Saul to the medium at [[Endor]]: *Saul swore to her by Yahweh, saying, "As Yahweh lives, no
-  punishment will happen to you for this thing."* (stored WEB; not yet ingested)
+- **1 Samuel 28:10** — [[Saul and the Medium at Endor]] — Saul to [[The Medium of Endor]]: *Saul swore to her by Yahweh,
+  saying, "As Yahweh lives, no punishment will happen to you for this thing."* (stored WEB)
 
 ## Analysis
 
@@ -85,3 +85,11 @@ be put to death* (19:6); Michal tells David *māḥār ʾattâ mûmāṯ*, *tomo
 *hophal* (WLC). Saul's order is *Bring him up to me in the bed, that I may kill him* (19:15). The text records no
 word from Saul about the oath. See [[Michal Helps David Escape]]. Source: stored WEB 1 Samuel 19:6–17. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-28.
+
+### 1 Samuel 28:3–25 now ingested
+
+[[Saul and the Medium at Endor]] completes the third row. Disguised in *other clothing* at night, Saul swears *by
+Yahweh* (*bayhwh*, 28:10) that no guilt/punishment (*ʿāwōn*) will befall [[The Medium of Endor]] for practicing what his
+own decree had *cut off* (28:3, 9) and what Leviticus 20:27 makes capital. The oath stands untouched only because Saul
+falls on Gilboa the next day (28:19; 31:6). Source: stored WEB 1 Samuel 28:3–11, 19; 31:6; Leviticus 20:27. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.

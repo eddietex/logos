@@ -883,7 +883,21 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 [[Jonathan's Covenant and the Arrows]] and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
+### The disguised king stripped of his kingdom — 1 Samuel 28:8, 14, 17–20
+
+On the eve of [[Gilboa]], [[Saul]] sheds his royal clothing (*disguised himself and put on other clothing*, 28:8) to
+visit [[The Medium of Endor]] by night. Exposed even in disguise (*For you are Saul!*, 28:12), the king bows to the
+ground before the dead [[Samuel]] and hears the torn-kingdom oracle of 15:28 pronounced for the last time with the
+successor named aloud: *Yahweh has torn the kingdom out of your hand, and given it to your neighbor, even to David*
+(28:17). The king who once stood head and shoulders above Israel falls *his full length on the earth* (*məlōʾ-qômāṯô*,
+28:20) and rises only to eat a condemned woman's meal before walking out to die. See [[Saul and the Medium at Endor]],
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]], and
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1 Samuel 15:27–28; 28:8, 12–20.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 14, 17–20; Saul disguised in *other clothing*, prostrate before dead
+  Samuel, told *Yahweh has torn the kingdom out of your hand, and given it to your neighbor, even to David*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:4–6, 12; 28:1–2; Saul's pursuit ends; *the royal city* of Gath
   grants Ziklag, belonging *to the kings of Judah to this day*; David made Achish's *bodyguard forever*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:7–25; *Yahweh's anointed* four times; the king's spear

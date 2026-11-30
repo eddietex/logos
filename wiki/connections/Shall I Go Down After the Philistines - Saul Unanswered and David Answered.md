@@ -14,8 +14,8 @@ tags: [connection]
 - [[David Saves Keilah]] — **1 Samuel 23:2, 4** — *Shall I go and strike these Philistines?* … *Arise, go down to
   Keilah; for I will deliver the Philistines into your hand.*
 - [[David Saves Keilah]] — **1 Samuel 23:9–12** — *Bring the ephod here*; *Will Saul come down?* … *He will come down.*
-- **1 Samuel 28:6** — *When Saul inquired of Yahweh, Yahweh didn't answer him by dreams, by Urim, or by prophets*
-  *(stored WEB; not yet ingested)*.
+- [[Saul and the Medium at Endor]] — **1 Samuel 28:6** — *When Saul inquired of Yahweh, Yahweh didn't answer him by
+  dreams, by Urim, or by prophets* (stored WEB).
 - **1 Samuel 30:7–8** — *Please bring the ephod here to me* … *If I pursue after this troop, will I overtake them?* He
   answered him, *Pursue* *(stored WEB; not yet ingested)*.
 - **2 Samuel 2:1** — *Shall I go up into any of the cities of Judah?* … *Go up* … *To Hebron* *(checked at
@@ -61,7 +61,10 @@ two acts as king in 2 Samuel, the move to Hebron (2:1) and the battle in the val
 same inquiry. Judges opened with Israel asking *Who should go up for us first … ?* (Judges 1:1); see
 [[Who Shall Go Up First - Judges 1.1-2 and 20.18]].
 
-See also [[Prayer]], [[Prophecy and Vision]], [[Priesthood]], [[Saul]], [[David]], and [[Abiathar]].
+See also [[Prayer]], [[Prophecy and Vision]], [[Priesthood]], [[Saul]], [[David]], [[Abiathar]], and
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]] (on the tension between 1 Samuel 28:6 and
+1 Chronicles 10:14, where Saul is charged with not inquiring of Yahweh). Note also that in 28:15 Saul omits *Urim* when
+recounting the silence to Samuel (*by prophets, or by dreams*), after having killed the priests of Nob (22:18).
 
 **Sources.** Stored WEB 1 Samuel 1:20, 28; 10:22; 14:3, 18–19, 36–37; 22:18–20; 23:1–14; 28:6; 30:7–8; Judges 1:1.
 2 Samuel 2:1; 5:19, 23 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures

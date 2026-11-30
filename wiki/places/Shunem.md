@@ -1,21 +1,45 @@
 ---
 type: place
-also_known_as: []
+also_known_as: [Šûnēm]
 tags: [place]
 ---
 # Shunem
 
 ## Overview
 
-Named in Issachar’s border and city register (18–23), totaling sixteen cities with their villages and ending at the Jordan. No individual capture is narrated.
+### The Philistine encampment before Gilboa — 1 Samuel 28:4
 
-Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
+*The Philistines gathered themselves together, and came and encamped in Shunem* (*bəšûnēm*, lemma 7766, WLC), while
+[[Saul]] gathers all Israel and encamps in [[Gilboa]] (1 Samuel 28:4). Seeing the Philistine army from Gilboa, Saul
+trembles greatly, receives no answer from Yahweh, and slips away at night to [[Endor]] (28:5–8). In the very next
+chapter (29:1, 11) the Philistines muster at Aphek and march up to Jezreel, showing that chapter 28's Saul thread and
+chapter 29's David thread interleave rather than running in strict linear sequence. See [[Saul and the Medium at Endor]].
+
+Later in the historical books *(not yet ingested)*, Shunem is the hometown of *Abishag the Shunammite*, brought to warm
+the aged David (1 Kings 1:3), and of the *prominent woman* who feeds Elisha whenever he passes by and builds him an
+upper room (2 Kings 4:8; both checked at bible-api.com, `translation=web`, 2026-11-30).
+
+### Issachar's allotment — Joshua 19:18
+
+Named in Issachar's border and city register (Joshua 19:18–23), totaling sixteen cities with their villages and ending
+at the Jordan. No individual capture is narrated.
+
+Source: stored WEB Joshua 19:1–23; 1 Samuel 28:4; 29:1, 11. 1 Kings 1:3 and 2 Kings 4:8 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb, `1Sam.xml`), 2026-11-30. No precise modern site is
+assigned.
 
 ## Appears in
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:4; Philistine encampment facing Saul's army at Gilboa.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 
 ## Related places
-- [[The Jordan]] — see the same tribal register.
+- [[Gilboa]] — the Israelite encampment opposite Shunem (1 Samuel 28:4)
+- [[Endor]] — town visited by Saul by night during the standoff (1 Samuel 28:7–8)
+- [[The Valley of Jezreel]] — the valley bordering Shunem and Gilboa
+- [[The Jordan]] — eastern terminus of Issachar's tribal register (Joshua 19:22)
 
 ## Events here
-- Named in the allotment; no separate event is narrated.
+- [[The Philistines]] gather and encamp at Shunem facing Saul's Israelite camp at Gilboa — 1 Samuel 28:4,
+  [[Saul and the Medium at Endor]].
+- Named in Issachar's allotment; no separate conquest event is narrated — Joshua 19:18,
+  [[The Lots of Simeon, Zebulun, and Issachar]].

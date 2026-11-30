@@ -373,8 +373,19 @@ The appearance of fire stays over the tabernacle from evening until morning. Unl
 
 See [[The Cloud over the Tabernacle]]. Source: stored WEB Numbers 9.
 
+### Saul's last night at Endor — 1 Samuel 28:8, 20, 25
+
+In [[Saul and the Medium at Endor]], darkness frames the entire episode from start to finish. Disguised Saul and his two
+men come to [[The Medium of Endor]] *by night* (*lāylâ*, 28:8); after hearing Samuel's sentence he collapses having
+eaten nothing *all day long or all night long* (28:20); and after the hurried meal *they rose up, and went away that
+night* (*ballaylâ hahûʾ*, 28:25). Where Samuel's career opened in 1 Samuel 3:3 while *God's lamp hadn't yet gone out*,
+Saul's final encounter with Samuel takes place wholly under cover of night. Source: stored WEB 1 Samuel 3:3; 28:8, 20,
+25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 20, 25; Saul comes *by night*, fasts *all day long or all night
+  long*, and walks back out *that night* toward Gilboa.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:2–3; Eli's dim eyes and *God's lamp* not yet out.
 - [[The Sword of Yahweh and of Gideon]] — Judges 7:16–20; torches hidden in jars and shown at the middle watch.
 - [[The People's Request for a Mediator]] — Deuteronomy 5:23–33.

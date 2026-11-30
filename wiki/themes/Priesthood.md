@@ -942,8 +942,19 @@ reported to read *ephod*, recalled, not checked), then breaks off the inquiry as
 hand!* (14:19). The priest's office is used and then interrupted by the king. See [[Jonathan's Attack at Michmash]] and
 [[Ahijah (son of Ahitub)]]. Source: stored WEB 1 Samuel 2:27–36; 7:1–2; 14:3, 18–19.
 
+### Silent Urim after Nob — 1 Samuel 28:6, 15
+
+In [[Saul and the Medium at Endor]], the narrator lists *Urim* (*hāʾûrîm*, WLC) between dreams and prophets as silent
+when Saul inquires of Yahweh (28:6). When Saul recounts the silence to Samuel nine verses later, he mentions only
+*prophets* and *dreams* (28:15), omitting *Urim* — the priestly channel whose stewards he had slaughtered at Nob
+(22:18) and whose ephod [[Abiathar]] had carried to David (22:20; 23:6). See
+[[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]]. Source: stored WEB 1 Samuel 22:18–20; 23:6;
+28:6, 15. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15; *Urim* named among Yahweh's silent channels and omitted by Saul
+  when speaking to Samuel after Nob.
 - [[David Saves Keilah]] — 1 Samuel 23:6, 9; Abiathar comes to David *with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:11–23; eighty-five priests *who wore a linen ephod* killed at Saul's order; Abiathar escapes to David.
 - [[David at Nob]] — 1 Samuel 21:1–9; Ahimelech meets David trembling, gives him the replaced show bread on condition of sexual abstinence, and hands over Goliath's sword from behind the ephod.

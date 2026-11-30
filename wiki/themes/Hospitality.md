@@ -275,7 +275,20 @@ Reuel's house took in Moses at Exodus 2:20, and here Moses invites Reuel's son i
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### The medium's last meal for Saul — 1 Samuel 28:21–25
+
+When Samuel's sentence drops the fasted [[Saul]] full length on the floor, [[The Medium of Endor]] — a woman whose craft
+Saul had outlawed — steps into the role of Abraham at Mamre. Offering *a morsel of bread* (*paṯ-leḥem*, 28:22; compare
+Genesis 18:5; Judges 19:5), she joins his servants in constraining him to eat, then hurries (*wattəmahēr*) to kill a
+*fattened calf* (*ʿēḡel-marbēq*) in the house, knead flour, and bake *unleavened bread* (*maṣṣôṯ*, 28:24 — recalling
+Genesis 18:6–7; 19:3; Judges 6:19). Saul's reign opened with a reserved meal at Samuel's table (9:22–24); it closes with
+a hurried, generous feast from a medium before he walks out into the night to die (28:25). See
+[[Saul and the Medium at Endor]] and [[A Morsel of Bread - Genesis 18.5 and Judges 19.5]]. Source: stored WEB Genesis
+18:5–7; 19:3; Judges 6:19; 19:5; 1 Samuel 9:22–24; 28:21–25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:21–25; the medium offers *a morsel of bread*, urges the collapsed king
+  to eat, and hurries to kill a fattened calf and bake unleavened bread for Saul and his servants.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:5–41; Nabal refuses shearing hospitality; Abigail brings *this blessing*
   and offers *to wash the feet of the servants of my lord*.
 - [[The Cave of Adullam]] — 1 Samuel 22:3–4; the king of Moab keeps Jesse and his wife.

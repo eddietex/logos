@@ -42,8 +42,8 @@ will be the one who anoints the first two kings (10:1; 16:13, stored WEB; not ye
 The narrative alternates between Eli's sons and the boy. *But Samuel ministered before Yahweh, being a
 child, clothed with a linen ephod* (2:18); the phrase *ḥāḡûr ʾēp̄ôḏ bāḏ*, *girded with a linen ephod*,
 recurs in the WLC files of Genesis through 2 Samuel only of David before the ark (2 Samuel 6:14). Each year
-his mother brings him *a little robe*, *məʿîl* (2:19, WLC), the noun of the robe Saul will tear (15:27) and
-the robe the medium sees on the risen old man (28:14) (stored WEB; not yet ingested). *The child Samuel
+his mother brings him *a little robe*, *məʿîl* (2:19, WLC), the noun of the robe Saul tears (15:27) and
+the robe the medium sees on the risen old man (28:14; [[Saul and the Medium at Endor]]). *The child Samuel
 grew before Yahweh* (2:21), literally *with* Yahweh (*ʿim-YHWH*, WLC), and *grew on, and increased in
 favor both with Yahweh, and also with men* (2:26). Eli's sons *didn't know Yahweh* (2:12); Samuel *didn't
 yet know Yahweh* (3:7, stored WEB; not yet ingested). Eli's question, *who will intercede for him?* (2:25),
@@ -284,11 +284,35 @@ Source: stored WEB 1 Samuel 15:35; 16:13; 19:18–24; 25:1. Hebrew WLC (OpenScri
 (25:1). The prophet who has anchored the book since chapter 1 dies in a single verse, with no age given, no farewell
 speech beyond chapter 12, and no named successor. *All Israel gathered themselves together*, *wayyiqqāḇəṣû* (WLC), uses
 the verb of Mizpah (7:6) and of the elders' demand for a king (8:4). His burial *at his house at Ramah* (*bəḇêṯô
-bārāmâ*, WLC) returns him to the home of 7:17 and is recalled almost verbatim at 28:3 before Saul turns to the medium
-at Endor (stored WEB; not yet ingested). Immediately after his death, David nearly sheds blood in private vengeance,
+bārāmâ*, WLC) returns him to the home of 7:17 and is recalled almost verbatim at 28:3 before Saul turns to
+[[The Medium of Endor]] ([[Saul and the Medium at Endor]]). Immediately after his death, David nearly sheds blood in private vengeance,
 and Abigail steps into the prophetic role Samuel leaves vacant. See [[David, Nabal, and Abigail]].
 
 Source: stored WEB 1 Samuel 7:6, 17; 8:4; 25:1; 28:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### Brought up at Endor — 1 Samuel 28:3, 11–20
+
+Chapter 28 opens by recalling his death, national mourning, and burial *in Ramah, even in his own city* (28:3). When
+Yahweh refuses to answer Saul by dreams, Urim, or prophets, the disguised king goes at night to [[The Medium of Endor]]
+and says, *Bring Samuel up for me* (28:6–11). The narrator names the apparition *Samuel* directly without qualification:
+*When the woman saw Samuel, she cried with a loud voice* (28:12), describing *a god coming up out of the earth*
+(*ʾĕlōhîm … ʿōlîm*) and *an old man … covered with a robe* (*məʿîl*, 28:13–14 — the garment of 2:19 and 15:27). Saul
+perceives it is Samuel and bows with his face to the ground (28:14).
+
+Samuel's final speech is purely judgment. He opens with *Why have you disturbed me, to bring me up?* (*hirgaztanî*,
+28:15) and asks why Saul inquiries of him when *Yahweh has departed from you and has become your adversary* (*ʿāreḵā*,
+28:16). Repeating 15:28's torn-kingdom oracle, he names *even to David* (*ləḏāwiḏ*) aloud to Saul for the first time
+(28:17; MT reads *lô*, *for himself*, WEB *to you*), cites Saul's disobedience over [[Amalek]] as the cause of what
+Yahweh does *today* (28:18), and pronounces the doom of Gilboa: Yahweh will deliver Israel and Israel's army with Saul
+into the Philistines' hand, *and tomorrow you and your sons will be with me* (28:19). Saul falls *his full length on the
+earth* at his words (28:20), repeating in death the prostration of Naioth (19:24). **Recorded, not resolved:** how
+Samuel came up (the woman's art vs. unexpected divine intervention vs. other readings) is not stated by the text, which
+simply attributes the speech to *Samuel*. See [[Saul and the Medium at Endor]],
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]], and
+[[All That Day and All That Night - Saul Fallen Before Samuel]].
+
+Source: stored WEB 1 Samuel 2:19; 15:27–28, 35; 19:24; 25:1; 28:3, 11–20. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
 
 ## Timeline / key events
 
@@ -313,8 +337,13 @@ Source: stored WEB 1 Samuel 7:6, 17; 8:4; 25:1; 28:3. Hebrew WLC (OpenScriptures
   Saul, prophesy; Saul lies naked before him — 19:18–24.
 - Dies; all Israel gathers, mourns for him, and buries him *at his house at Ramah* — 25:1,
   [[David, Nabal, and Abigail]].
+- Death and burial in Ramah recalled; brought up at Endor *covered with a robe*; rebukes Saul, names *even to David*,
+  cites Amalek, and foretells tomorrow's defeat and death for Saul and his sons — 28:3, 11–20,
+  [[Saul and the Medium at Endor]].
 
 ## Appears in
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 11–20; death recalled; appears *covered with a robe*, repeats the
+  torn-kingdom sentence naming David, cites Amalek, and foretells Gilboa.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:1; dies, mourned by all Israel, and buried *at his house at Ramah*.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:18–24; shelters David; *standing as head over* the prophets; Saul naked *before Samuel*.
 - [[Samuel Anoints David]] — 1 Samuel 16:1–13; told to stop mourning, sent to Bethlehem, mistaken about Eliab, and anoints David.
@@ -351,6 +380,9 @@ Source: stored WEB 1 Samuel 7:6, 17; 8:4; 25:1; 28:3. Hebrew WLC (OpenScriptures
 - [[Deborah (prophetess)]] — the other prophet who *judged Israel*, between Ramah and Bethel (Judges 4:4–5)
 - [[Bedan]] — named with Jerubbaal, Jephthah, and himself among the deliverers (12:11)
 - [[Moses]] — whose sending he recites (12:6, 8), and with whom later Scripture pairs him (Psalm 99:6; Jeremiah 15:1)
+- [[David]] — anointed in secret at Bethlehem (16:13), sheltered at Naioth (19:18), and named aloud to Saul at Endor
+  (28:17)
+- [[The Medium of Endor]] — sees him coming up out of the earth wrapped in a robe when summoned by Saul (28:11–14)
 
 ## Themes associated
 

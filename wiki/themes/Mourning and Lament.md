@@ -390,7 +390,16 @@ no food the second day of the month; for he was grieved for David, because his f
 in the field, after the boy leaves, David and Jonathan *kissed one another, and wept one with another, and David wept
 the most* (20:41). See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 1:7; 20:34, 41.
 
+### Samuel's mourning recalled and Saul's fast on the earth — 1 Samuel 28:3, 20
+
+[[Saul and the Medium at Endor]] opens by repeating the national mourning for [[Samuel]] (*all Israel had mourned for
+him, and buried him in Ramah*, 28:3; echoing 25:1). By the end of the scene, [[Saul]] himself lies prostrate on the
+earth having eaten no bread *all day long or all night long* (28:20) — a king already in the posture of mourning and
+death before the battle of [[Gilboa]] begins. Source: stored WEB 1 Samuel 25:1; 28:3, 20.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 20; all Israel's mourning for Samuel recalled; Saul fasts all day
+  and night and falls his full length on the earth.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:1; Samuel dies, and *all Israel gathered themselves together, and mourned
   for him, and buried him at his house at Ramah*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:34, 41; Jonathan fasts in grief; both weep together, *and David wept the most*.

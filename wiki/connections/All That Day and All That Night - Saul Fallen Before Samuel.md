@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[Saul Among the Prophets at Naioth]] — **1 Samuel 19:24** — *He also stripped off his clothes, and he also
   prophesied before Samuel, and lay down naked all that day and all that night.* Stored WEB.
-- **1 Samuel 28:20** — *Then Saul fell immediately his full length on the earth, and was terrified, because of
-  Samuel's words. There was no strength in him; for he had eaten no bread all day long or all night long.* Stored WEB;
-  not yet ingested.
+- [[Saul and the Medium at Endor]] — **1 Samuel 28:20** — *Then Saul fell immediately his full length on the earth, and
+  was terrified, because of Samuel's words. There was no strength in him; for he had eaten no bread all day long or all
+  night long.* Stored WEB.
 - [[Locusts and Darkness]] — **Exodus 10:13** — *Yahweh brought an east wind on the land all that day, and all night*.
   Stored WEB.
 - [[The Seventy Elders and the Quail]] — **Numbers 11:32** — *The people rose up all that day, and all of that night,
@@ -49,8 +49,10 @@ no allusion.
 - **Without strength.** At 28:20 the narrator says *There was no strength in him*. At 19:24 the narrator gives no
   reason for the fall beyond the Spirit and the prophesying. The two scenes frame the king's last years as a king
   brought low before the prophet who anointed him.
-- **The Endor half is provisional.** 1 Samuel 28 is not yet ingested. This page will be revised when it is, and the
-  comparison may change.
+- **The Endor half is now ingested.** [[Saul and the Medium at Endor]] confirms the framing and adds the stature link:
+  *qômâ* (*his full length*, *məlōʾ-qômāṯô*) occurs in 1 Samuel otherwise only at 16:7 (*the height of his stature*),
+  recalling Saul's head-and-shoulders height (9:2; 10:23). After falling naked at Naioth (19:24) and full-length at
+  Endor (28:20), Saul rises here only when [[The Medium of Endor]] and his servants constrain him to eat (28:23–25).
 
 See [[Saul]], [[Samuel]], and [[Falling Down Under the Spirit - Balaam and Saul at Naioth]].
 

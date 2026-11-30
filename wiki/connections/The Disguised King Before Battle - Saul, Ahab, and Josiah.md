@@ -1,0 +1,63 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# The Disguised King Before Battle - Saul, Ahab, and Josiah
+
+## Passages involved
+
+- [[Saul and the Medium at Endor]] — **1 Samuel 28:8** — *Saul disguised himself and put on other clothing, and went, he
+  and two men with him, and they came to the woman by night.* (stored WEB)
+- **1 Kings 20:38** — *So the prophet departed, and waited for the king by the way, and disguised himself with his
+  headband over his eyes.* (checked at bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
+- **1 Kings 22:30 // 2 Chronicles 18:29** — *The king of Israel said to Jehoshaphat, "I will disguise myself, and go into
+  the battle; but you put on your robes." The king of Israel disguised himself, and went into the battle.* (checked at
+  bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
+- **2 Chronicles 35:22** — *Nevertheless Josiah would not turn his face from him, but disguised himself, that he might
+  fight with him, and didn't listen to the words of Neco from the mouth of God, and came to fight in the valley of
+  Megiddo.* (checked at bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
+
+## Analysis
+
+**One rare verbal stem.** In the Hebrew files checked (Genesis through 2 Chronicles in WLC), the *hithpael* of *ḥāpaś*
+(lemma 2664, *to search*; *hithpael*, *let oneself be searched for / disguise oneself*) occurs in only four narratives:
+1 Samuel 28:8 (*wayyiṯḥappēś*), 1 Kings 20:38 (*wayyiṯḥappēś*), 1 Kings 22:30 // 2 Chronicles 18:29 (*hiṯḥappēś …
+wayyiṯḥappēś*), and 2 Chronicles 35:22 (*hiṯḥappēś*). (Jeroboam's wife disguising herself to visit the prophet Ahijah in
+1 Kings 14:2 uses a different verb, *hištannîṯ*, from *šānâ*, *change*.)
+
+**Three kings shed their royal appearance on the eve of a fatal battle:**
+
+| | **Saul** (1 Samuel 28:8) | **Ahab** (1 Kings 22:30 // 2 Chr 18:29) | **Josiah** (2 Chronicles 35:22) |
+|---|---|---|---|
+| **battle** | [[Gilboa]] against [[The Philistines]] | Ramoth Gilead against Syria | Megiddo against Neco of Egypt |
+| **why he disguises himself** | to visit [[The Medium of Endor]] unrecognized after purging mediums | to escape the Aramean target while Jehoshaphat wears royal robes | to go into combat against Neco despite Neco's warning |
+| **what precedes or accompanies it** | Yahweh is silent; dead Samuel foretells his death tomorrow | Micaiah foretells Israel scattered without a shepherd | Neco's warning *from the mouth of God*, unheeded |
+| **outcome** | exposed by the medium (*For you are Saul!*); dies on Gilboa (ch. 31) | struck by an arrow drawn *at random*; dies at sunset | wounded by archers at Megiddo; dies in Jerusalem |
+
+(Stored WEB 1 Samuel 28; 31; Kings and Chronicles checked at bible-api.com, 2026-11-30; WLC checked for *ḥāpaś*
+*hithpael* across `Gen`–`2Chr`.)
+
+**The one non-royal occurrence sharpens the irony.** In 1 Kings 20:38, it is a prophet who disguises himself
+(*wayyiṯḥappēś*) with a headband over his eyes to trap Ahab into pronouncing his own sentence for sparing Ben-hadad —
+replaying the Amalek pattern of 1 Samuel 15. Two chapters later, Ahab himself puts on a disguise (*hiṯḥappēś*) to evade
+judgment in battle, and cannot.
+
+**What the thread does not claim.** The wiki records a verified lexical and narrative pattern across Samuel, Kings, and
+Chronicles without claiming that the later writers consciously modeled Josiah on Ahab or Ahab on Saul. In each case the
+text itself notes the disguise without commentary and lets the battle deliver the verdict.
+
+## Significance
+
+- **Stripping off royal clothing anticipates losing the kingdom.** Saul's *other clothing* (*bəḡāḏîm ʾăḥērîm*, 28:8)
+  visibly enacts what Samuel announces nine verses later — that Yahweh has torn the kingdom out of his hand (28:17). The
+  disguise fails even in the dark (*For you are Saul!*, 28:12), just as Ahab's fails against an arrow shot at random and
+  Josiah's fails at Megiddo.
+- **Disguise cannot outrun a spoken word of God.** All three disguised kings have already received a divine warning
+  before they shed their royal garments (Samuel's earlier and repeated sentence on Saul, Micaiah's oracle on Ahab, Neco's
+  word on Josiah). See [[Saul]], [[Kingship and Empire]], [[Deception]], [[Judgment]], and
+  [[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]].
+
+Sources: stored WEB 1 Samuel 28:8, 12, 17; 31:1–6. 1 Kings 14:2; 20:38; 22:30; 2 Chronicles 18:29; 35:22 checked at
+bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Chr`,
+2026-11-30; occurrence claims cover those files only.

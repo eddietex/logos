@@ -118,7 +118,7 @@ verse, 19:8, brings *war again*.
   the last word of verse 1 and of verse 4: Jonathan *greatly* delighted, and David's works are *very* good.
 - **His life in his hand.** *Wayyāśem ʾeṯ-napšô ḇǝḵappô* (5, WLC), *he set his soul in his palm*. In the files checked
   the idiom occurs only here, in Jephthah's defense to Ephraim, *I put my life in my hand* (Judges 12:3), and in the
-  medium's words to Saul at Endor, *I have put my life in my hand* (28:21, stored WEB; not yet ingested); Job uses it
+  medium's words to Saul at Endor, *I have put my life in my hand* (28:21; [[Saul and the Medium at Endor]]); Job uses it
   at 13:14 (stored WEB; Hebrew not checked). Jephthah and the medium say it of themselves. Here it is said of another
   man, to the king who had sent him out. See [[My Life in My Hand - Jephthah, David, and the Medium of Endor]].
 - **The Philistine.** *Wayyaḵ ʾeṯ-happǝlištî* (5, WLC), the singular, as 17:26–57 named [[Goliath]]. Jonathan does not

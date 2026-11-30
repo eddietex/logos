@@ -20,8 +20,9 @@ tags: [connection]
 - [[Balak Sends for Balaam]] — Numbers 22:7; *"the rewards of divination"*.
 - [[Balaam's First Two Oracles]] — Numbers 23:23; *"Surely there is no enchantment with Jacob; Neither is
   there any divination with Israel."*
-- 1 Samuel 28:3 — Saul had sent away *"those who had familiar spirits and the wizards out of the land"*
-  (WEB, checked at bible-api.com; not yet ingested).
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 7–9 — Saul had sent away *"those who had familiar spirits and the
+  wizards out of the land"*, then seeks *a woman who has a familiar spirit* (*ʾēšeṯ baʿălaṯ-ʾôḇ*) to *inquire*
+  (*dāraš*) and *divine* (*qāsam*) for him (stored WEB).
 - 2 Kings 21:6 — Manasseh *"made his son to pass through the fire, practiced sorcery, used enchantments,
   and dealt with those who had familiar spirits, and with wizards"* (WEB, checked at bible-api.com; not
   yet ingested).
@@ -74,9 +75,21 @@ and no lexicon was consulted.
 ## Significance
 
 The thread runs on into the histories: Saul expels the mediums and wizards and then consults one
-(1 Samuel 28:3, 7), and Manasseh does almost the whole of Deuteronomy 18:10–11 in one verse (2 Kings
-21:6). Both will need this page when they are ingested. See [[Idolatry]], [[The Nations]], and
-[[Prophecy and Vision]].
+(1 Samuel 28:3, 7; [[Saul and the Medium at Endor]]), and Manasseh does almost the whole of Deuteronomy 18:10–11 in one
+verse (2 Kings 21:6). See [[Idolatry]], [[The Nations]], and [[Prophecy and Vision]].
+
+### 1 Samuel 28:3–25 now ingested
+
+[[Saul and the Medium at Endor]] brings four of Deuteronomy 18:10–11's terms back together in one night. Saul had
+removed *hāʾōḇôṯ wəʾeṯ-hayyiddəʿōnîm* (*familiar spirits and wizards*, 28:3; *cut off*, *hiḵrîṯ*, 28:9 — the sanction
+verb of Leviticus 20:6), yet asks his servants for *ʾēšeṯ baʿălaṯ-ʾôḇ* (*a woman, mistress of a familiar spirit*) that
+he may *inquire* (*wəʾeḏrəšâ*, *dāraš*, the verb of Deuteronomy 18:11's *dōrēš ʾel-hammēṯîm*) of her (28:7), and tells
+[[The Medium of Endor]] to *divine* (*qŏsŏmî-nāʾ*, *qāsam*, 28:8 — the root of Deuteronomy 18:10 and of Samuel's rebuke
+in 1 Samuel 15:23, *rebellion is as the sin of divination*). 1 Chronicles 10:13–14 later cites Saul's consulting an
+*ʾôḇ* (*lišʾôl bāʾôḇ liḏrôš*) as a direct cause of his death; see
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 15:23; 28:3,
+7–9; Leviticus 20:6; Deuteronomy 18:10–11; 1 Chronicles 10:13–14 checked at bible-api.com (`translation=web`),
+2026-11-30. Hebrew WLC (OpenScriptures morphhb, `1Sam.xml`, `1Chr.xml`), 2026-11-30.
 
 Sources: stored WEB Genesis 30:27; 44:5, 15; Exodus 7:11; 22:18; Leviticus 19:26, 31; 20:6, 27;
 Numbers 22:7; 23:23; 24:1; Deuteronomy 18:9–18. 1 Samuel 28:3 and 2 Kings 21:6 checked at bible-api.com

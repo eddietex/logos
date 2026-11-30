@@ -289,6 +289,18 @@ and trapping David when Achish summons him to march with them and makes him *my 
 [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:1–28:2. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### Encamped at Shunem — 1 Samuel 28:4–5, 15, 19
+
+*The Philistines gathered themselves together, and came and encamped in [[Shunem]]* facing Saul's army at [[Gilboa]]
+(28:4). The sight of their camp terrifies Saul (*he was afraid, and his heart trembled greatly*, 28:5) and drives him to
+[[The Medium of Endor]], where he pleads *the Philistines make war against me* (28:15). Samuel pronounces the outcome in
+advance: *Moreover Yahweh will deliver Israel also with you into the hand of the Philistines … Yahweh will deliver the
+army of Israel also into the hand of the Philistines* (28:19). **Chronological note:** 28:4 places them already at
+Shunem in the Jezreel Valley, whereas 29:1 has them gathering at Aphek before marching *up to Jezreel* (29:11); the two
+narrative threads interleave rather than running in strict linear order. See [[Saul and the Medium at Endor]].
+
+Source: stored WEB 1 Samuel 28:4–5, 15, 19; 29:1, 11.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -317,9 +329,13 @@ and trapping David when Achish summons him to march with them and makes him *my 
 - Raid the land while Saul surrounds David in the wilderness of Maon, and call him away — 1 Samuel 23:27–28. [[Jonathan Strengthens David at Horesh]]
 - Shelter David and six hundred men at Gath and Ziklag for sixteen months under Achish; gather their armies *to fight
   with Israel* — 1 Samuel 27:1–28:2. [[David Among the Philistines at Ziklag]]
+- Gather and encamp in Shunem facing Saul at Gilboa; their camp terrifies Saul; Samuel foretells Yahweh will deliver
+  Israel and Israel's army into their hand — 1 Samuel 28:4–5, 15, 19. [[Saul and the Medium at Endor]]
 
 
 ## Appears in
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:4–5, 15, 19; encamp at Shunem, terrify Saul, and are named by Samuel as
+  the hand into which Yahweh will deliver Israel.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 7, 11; 28:1; David's sixteen-month refuge in their land;
   they muster their armies *to fight with Israel*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:1; Saul *had returned from following the Philistines*.

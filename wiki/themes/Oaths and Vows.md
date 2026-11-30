@@ -697,7 +697,18 @@ is kept across generations (2 Samuel 9; 21:7, recalled, not checked). See [[Jona
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB Ruth 1:17; 1 Samuel 19:6;
 20:3, 13, 17, 21, 42.
 
+### Swearing by Yahweh to protect necromancy — 1 Samuel 28:10
+
+In [[Saul and the Medium at Endor]], Saul swears his third and last *As Yahweh lives* (*ḥay-yhwh*) oath — and swears it
+explicitly *by Yahweh* (*bayhwh*, 28:10) — to assure [[The Medium of Endor]] that *no punishment will happen to you for
+this thing*. Of Saul's three oaths by Yahweh's life (14:39 overruled by the people; 19:6 broken by Saul himself; 28:10
+here), the only one the narrative never contradicts is the one invoked to shield an act Yahweh's law forbids. See
+[[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Samuel 14:39, 45; 19:6; 28:10. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:10; Saul's third *As Yahweh lives* oath, sworn *by Yahweh* to shield
+  the medium from punishment for necromancy.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:10–11, 16; *As Yahweh lives* twice (over Saul's fate and
   Abner's negligence) and *Yahweh forbid* against touching *Yahweh's anointed*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:22, 26, 34; David's self-curse vow stopped by Abigail's *as Yahweh lives,

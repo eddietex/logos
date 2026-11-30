@@ -561,6 +561,24 @@ know what your servant can do*), and Achish makes him *my bodyguard forever*, li
 See [[Made Odious - Baash from Shechem to Absalom]] and
 [[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]].
 
+[[Saul and the Medium at Endor]] (28:3–25) turns to Saul's last night alive. With [[Samuel]] dead and buried in
+[[Ramah]] and the mediums previously sent away out of the land (28:3), [[The Philistines]] encamp in [[Shunem]] and
+Saul gathers all Israel at [[Gilboa]] (28:4). Seeing the Philistine camp, Saul trembles greatly and inquires of Yahweh,
+who does not answer *by dreams, by Urim, or by prophets* (28:5–6). Disguising himself in *other clothing*, Saul goes
+with two men by night to [[The Medium of Endor]] at [[Endor]], swears *As Yahweh lives* by Yahweh that no punishment
+will befall her, and asks her to bring up Samuel (28:7–11). Seeing Samuel, the woman cries out and exposes him (*Why
+have you deceived me? For you are Saul!*), describing *a god coming up out of the earth*, *an old man … covered with a
+robe* (28:12–14). Samuel asks why Saul has disturbed him, repeats the torn-kingdom oracle of 15:28 while naming *even to
+David* for the first time, cites Amalek as the cause, and foretells that Yahweh will deliver Israel into the Philistines'
+hand and *tomorrow you and your sons will be with me* (28:15–19). Saul falls *his full length on the earth*, strengthless
+after fasting *all day long or all night long*; the woman appeals to the risk she took (*I have put my life in my hand*),
+joins his servants in constraining him to eat, hurries to kill a fattened calf and bake unleavened bread, and feeds them
+before they rise up and walk away into the night (28:20–25). See
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]],
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]],
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]],
+[[As Yahweh Lives - The Three Oaths of Saul]], and [[All That Day and All That Night - Saul Fallen Before Samuel]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -626,7 +644,7 @@ merge, or reorder them freely.
 - [x] [[David, Nabal, and Abigail]] — 1 Samuel 25:1–44
 - [x] [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25
 - [x] [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2
-- [ ] Saul and the Medium at Endor — 1 Samuel 28:3–25
+- [x] [[Saul and the Medium at Endor]] — 1 Samuel 28:3–25
 - [ ] The Philistines Send David Away — 1 Samuel 29:1–11
 - [ ] David Recovers the Captives of Ziklag — 1 Samuel 30:1–31
 - [ ] The Death of Saul and His Sons — 1 Samuel 31:1–13
@@ -848,6 +866,9 @@ merge, or reorder them freely.
 - [[Deception]] and [[Slavery and Servitude]] — sixteen months of covert southern raids, false reports to Achish, *my servant forever* (*ʿeḇeḏ ʿôlām*), and *my bodyguard forever* (27:8–12; 28:2)
 - [[Land and Sojourning]] and [[The Nations]] — flight out of *all the borders of Israel* into Philistia; Achish grants Ziklag, *therefore Ziklag belongs to the kings of Judah to this day* (27:1–7)
 - [[Faith]] and [[Language and Speech]] — David's inward despair (*said in his heart*, 27:1) with Yahweh unnamed; Achish *believed David* (27:12); David's ambiguous war pledge (28:2)
+- [[Prophecy and Vision]] and [[Idolatry]] — Yahweh silent by *dreams, by Urim, or by prophets*; Saul turns to a medium at Endor despite his own purge (28:3, 6–11)
+- [[Judgment]] and [[Life and Death]] — dead Samuel brought up *covered with a robe*, naming *even to David*, citing Amalek, and foretelling *tomorrow you and your sons will be with me* (28:13–19)
+- [[Hospitality]] and [[Light and Darkness]] — Saul fallen *his full length on the earth* after a day-and-night fast; fed a fattened calf and unleavened bread by the medium before walking away *that night* (28:20–25)
 
 
 ## Key people
@@ -913,6 +934,7 @@ merge, or reorder them freely.
 - [[Zeruiah]] and [[Joab]] — named for the first time in Abishai's lineage (26:6)
 - [[The Geshurites]] and [[The Girzites]] — southern peoples toward Shur and Egypt raided by David from Ziklag alongside [[Amalek]] (27:8)
 - [[The Jerahmeelites]] — Judahite Negev clan named alongside Judah and the [[Kenites]] in David's cover story to Achish (27:10)
+- [[The Medium of Endor]] — unnamed *woman who has a familiar spirit* at Endor; unmasks the disguised Saul when Samuel appears, then slaughters a fattened calf and bakes unleavened bread for the collapsed king (28:7–25)
 
 
 ## Key places
@@ -979,4 +1001,6 @@ merge, or reorder them freely.
 - [[Gallim]] — home of Palti the son of Laish (25:44)
 - [[Ziklag]] — country town granted to David by Achish, belonging *to the kings of Judah to this day*, base for his sixteen-month exile in [[The Land of the Philistines]] (27:6–7)
 - [[The Negev]] — *the South of Judah, against the South of the Jerahmeelites, and against the South of the Kenites*, David's false raid targets (27:10)
+- [[Shunem]] and [[Gilboa]] — the Philistine and Israelite encampments on the eve of Saul's final battle (28:4)
+- [[Endor]] — town of the medium visited by Saul at night (28:7)
 

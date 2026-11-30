@@ -1651,7 +1651,21 @@ lasts three verses (19:10). At Endor the idiom returns three times, in the mediu
 (28:21–23). See [[Jonathan Speaks for David]] and [[My Life in My Hand - Jephthah, David, and the Medium of Endor]].
 Source: stored WEB 1 Samuel 2:25; 15:1, 20, 24; 19:6–10; 28:21–23. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *You didn't obey Yahweh's voice* — and *he listened to their voice* — 1 Samuel 28:3, 9, 18, 21–23
+
+[[Saul and the Medium at Endor]] brings the *šāmaʿ bəqôl* (*listen to / obey the voice*) thread of 1 Samuel to its
+ironic close. Saul had enforced the Torah's prohibition on mediums and wizards (28:3, 9; Leviticus 19:31; 20:6, 27;
+Deuteronomy 18:11), only to break it himself. Dead Samuel names one root cause for the ruin of his reign: *Because you
+didn't obey Yahweh's voice* (*lōʾ šāmaʿtā bəqôl yhwh*) *and didn't execute his fierce wrath on Amalek* (28:18). Three
+verses later, [[The Medium of Endor]] reminds him *your servant has listened to your voice* (*šāməʿâ … bəqôleḵā*, 28:21)
+and pleads *please listen also to the voice of your servant* (28:22); after refusing, *he listened to their voice*
+(*wayyišmaʿ ləqōlām*, 28:23) — the king who could not listen to Yahweh's voice obeys the voice of a medium and his
+servants over a meal. See [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]].
+Source: stored WEB 1 Samuel 15:19–24; 28:3, 9, 18, 21–23. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 9, 18, 21–23; Saul breaks his own Torah-aligned purge; condemned for
+  not obeying Yahweh's voice over Amalek, then *listened to their voice* over the medium's meal.
 - [[David at Nob]] — 1 Samuel 21:4–6; Leviticus 24:9's priestly bread given to David on condition of sexual abstinence, without narrated rebuke.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:6; *Saul listened to the voice of Jonathan*, the idiom of obedience.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:1, 13, 19–24; *to obey is better than sacrifice*.

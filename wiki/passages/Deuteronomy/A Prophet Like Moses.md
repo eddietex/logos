@@ -173,8 +173,9 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
 - [[Refuge for the Unwitting Killer]] — Deuteronomy 19:1–13; the next pericope, the cities of refuge; the list of offices is finished.
 - Deuteronomy 34:10 *(stored, not yet ingested)* — *"there has not arisen a prophet in Israel like
   Moses"*.
+- [[Saul and the Medium at Endor]] (1 Samuel 28:3, 7–9) — Saul expels mediums and wizards and then consults one.
 - John 1:21, 25; 6:14; 7:40; Acts 3:22–23; 7:37; Matthew 17:5; Luke 9:35; Jeremiah 1:9; 28:9;
-  1 Samuel 28:3; 2 Kings 21:6 *(not yet ingested)* — WEB checked; quoted on the connection pages.
+  2 Kings 21:6 *(not yet ingested)* — WEB checked; quoted on the connection pages.
 
 ## Notes
 

@@ -11,8 +11,8 @@ tags: [connection]
   hand, and passed over against the children of Ammon, and Yahweh delivered them into my hand* (stored WEB)
 - **1 Samuel 19:5** — [[Jonathan Speaks for David]] — Jonathan to Saul, of David: *he put his life in his hand, and
   struck the Philistine, and Yahweh worked a great victory for all Israel* (stored WEB)
-- **1 Samuel 28:21** — the medium at [[Endor]] to Saul: *your servant has listened to your voice, and I have put my
-  life in my hand, and have listened to your words which you spoke to me* (stored WEB; not yet ingested)
+- **1 Samuel 28:21** — [[Saul and the Medium at Endor]] — [[The Medium of Endor]] to Saul: *your servant has listened to
+  your voice, and I have put my life in my hand, and have listened to your words which you spoke to me* (stored WEB)
 - **Job 13:14** — [[Though He Slay Me]] — *Why should I take my flesh in my teeth, and put my life in my hand?*
   (stored WEB; Hebrew not checked)
 
@@ -64,10 +64,12 @@ alive.
   creates a claim. Jonathan uses it as evidence that David *has not sinned*. See [[Jonathan Speaks for David]] and
   [[Mediation and Advocacy]].
 - **It shows a phrase about deliverance turned toward a king's guest.** Jephthah and David risked their lives against
-  Israel's enemies. The medium risked hers against Israel's law, at the request of the king who made it. See [[Saul]].
-- **It belongs with the book's language of life held in someone else's hand.** Abigail will say that David's life is
-  *bound in the bundle of life with Yahweh*, and his enemies' slung out *as from the hollow of a sling* (25:29, stored
-  WEB; not yet ingested), the other verse in the files checked with *nep̄eš* and *kap*. See
+  Israel's enemies. [[The Medium of Endor]] risked hers against Israel's law, at the request of the king who made it,
+  and invokes the risk only to urge the collapsed king to eat a meal before walking out into the night (28:21–25;
+  [[Saul and the Medium at Endor]]). See [[Saul]].
+- **It belongs with the book's language of life held in someone else's hand.** Abigail says that David's life is
+  *bound in the bundle of life with Yahweh*, and his enemies' slung out *as from the hollow of a sling* (25:29,
+  [[David, Nabal, and Abigail]]), the other verse in the files checked with *nep̄eš* and *kap*. See
   [[His Life Is Bound Up in the Boy's Life - Nephesh Tied to Nephesh]].
 
 Sources: stored WEB Deuteronomy 28:65; Judges 12:1–6; Job 13:14; 1 Samuel 17:1–54; 19:5–6; 25:29; 28:3, 9, 21–25.

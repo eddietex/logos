@@ -58,7 +58,8 @@ Third, the success of the ruse springs its own trap. *In those days*, [[The Phil
 with Israel*, and Achish tells David, *Know assuredly that you will go out with me in the army, you and your men* (28:1).
 David answers with a sentence that commits him to neither side — *Therefore you will know what your servant can do* —
 and Achish reads it as loyalty, promising, *Therefore I will make you my bodyguard forever* (28:2). The narrative breaks
-off there to turn to Saul at Endor (28:3–25), leaving David trapped in the Philistine muster until chapter 29.
+off there to turn to Saul at Endor (28:3–25; [[Saul and the Medium at Endor]]), leaving David trapped in the Philistine
+muster until chapter 29.
 
 **Where it happens.** David leaves *all the borders of Israel* for [[The Land of the Philistines]] (27:1, 7, 11). He
 comes first to [[Gath]], Achish's *royal city* (27:2–5, 11), and receives [[Ziklag]], a frontier town allotted to Judah

@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### Cited in Samuel's final verdict on Saul — 1 Samuel 28:18
+
+At [[Endor]], the dead [[Samuel]] names Amalek as the decisive cause of Saul's ruin: *Because you didn't obey Yahweh's
+voice, and didn't execute his fierce wrath on Amalek, therefore Yahweh has done this thing to you today* (28:18). The
+clause ties the defeat at [[Gilboa]] directly back to chapter 15, passing over Saul's later offenses (such as Nob) to
+anchor the loss of the kingdom in the spared Amalekites. See [[Saul and the Medium at Endor]] and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]].
+
+Source: stored WEB 1 Samuel 15:1–35; 28:18.
+
 ### Raided from Ziklag — 1 Samuel 27:8–9
 
 During his sixteen months under [[Achish (son of Maoch)]], [[David]] and [[David's Men]] raid [[The Geshurites]],
@@ -191,6 +201,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
 - Struck by Saul from Havilah to Shur; Agag and the best of the livestock spared, at the cost of Saul's kingdom — 1 Samuel 15, [[Saul Rejected over Amalek]]
 - Raided by David and his men from Ziklag on the way to Shur and Egypt; no man or woman left alive; livestock and
   clothing taken to Achish — 1 Samuel 27:8–11, [[David Among the Philistines at Ziklag]]
+- Cited by dead Samuel at Endor as the disobedience (*didn't execute his fierce wrath on Amalek*) behind Saul's ruin —
+  1 Samuel 28:18, [[Saul and the Medium at Endor]]
 - Haman the Agagite — Esther 3:1
 - The Amalekite is *in the valley*, with the Canaanite — Numbers 14:25,
   [[The People Refuse the Land]]
@@ -198,6 +210,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   14:43–45, [[The Defeat at Hormah]]
 
 ## Appears in
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:18; cited by Samuel as the disobedience behind Yahweh's judgment on
+  Saul.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–9; raided by David toward Shur and Egypt; no man or woman
   left alive; livestock taken to Achish.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2–9, 18–20, 32–33; the ban, the battle, and Agag.

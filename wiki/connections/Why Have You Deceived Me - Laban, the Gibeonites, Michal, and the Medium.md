@@ -13,8 +13,8 @@ tags: [connection]
   deceived us, saying, 'We are very far from you,' when you live among us?"* Stored WEB.
 - [[Michal Helps David Escape]] — **1 Samuel 19:17** — *Saul said to Michal, "Why have you deceived me thus, and let my
   enemy go, so that he is escaped?"* Stored WEB.
-- **1 Samuel 28:12** — *When the woman saw Samuel, she cried with a loud voice; and the woman spoke to Saul, saying,
-  "Why have you deceived me? For you are Saul!"* Stored WEB; not yet ingested.
+- [[Saul and the Medium at Endor]] — **1 Samuel 28:12** — *When the woman saw Samuel, she cried with a loud voice; and
+  the woman spoke to Saul, saying, "Why have you deceived me? For you are Saul!"* Stored WEB.
 - **2 Samuel 19:27** (English 19:26) — Mephibosheth to David: *my lord, O king, my servant deceived me*, Ziba having
   gone without him. WLC only; paraphrased; no 2 Samuel WEB stored.
 
@@ -58,8 +58,8 @@ these books is rarely judged by the narrator. It is named by the person deceived
 succeeded. The question is also how the deceived learns what is true. Jacob learns that the woman is Leah, Joshua
 that the Gibeonites live *among us*, Saul that his enemy has escaped, and the medium that her client is the king. The
 answers, where they come, are evasions: Laban's custom (Genesis 29:26), the Gibeonites' *we were very afraid for our
-lives* (Joshua 9:24), Michal's invented threat (1 Samuel 19:17), Saul's *Don't be afraid* (28:13). See [[Deception]],
-[[Michal]], [[Saul]], [[Jacob]], and [[Laban (person)]].
+lives* (Joshua 9:24), Michal's invented threat (1 Samuel 19:17), Saul's *Don't be afraid* (28:13). See [[Deception]], [[Michal]], [[Saul]], [[The Medium of Endor]], [[Jacob]], [[Laban (person)]], and
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]].
 
 Sources: stored WEB Genesis 27; 29:23–26; Joshua 9:4–5, 19–26; 1 Samuel 19:13–17; 28:8–13. 2 Samuel 19:27 read in the
 WLC only and paraphrased. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through

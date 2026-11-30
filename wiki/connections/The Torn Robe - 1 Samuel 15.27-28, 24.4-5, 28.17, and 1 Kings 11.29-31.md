@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:27–28; *Saul grabbed the skirt of his robe, and it tore*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:4–5, 11, 20; David cuts off *the skirt of Saul's robe* at En Gedi.
-- 1 Samuel 28:17 — *Yahweh has torn the kingdom out of your hand, and given it to your neighbor, even to David*
-  (stored WEB; not yet ingested).
+- [[Saul and the Medium at Endor]] — 1 Samuel 28:14, 17 — *an old man … covered with a robe* (*məʿîl*); *Yahweh has torn
+  the kingdom out of your hand, and given it to your neighbor, even to David* (stored WEB).
 - 1 Kings 11:29–31 — Ahijah tears his new garment into twelve pieces (WEB checked at bible-api.com, 2026-11-20; not
   stored).
 - 1 Samuel 2:19 — Hannah's *little robe* for Samuel (stored WEB).
@@ -70,3 +70,12 @@ in the WLC of 1 Samuel only at 15:27 and in chapter 24; it is also the *corner* 
 
 Sources: stored WEB Ruth 2:12; 3:9; 1 Samuel 2:19; 9:2; 15:27–28; 18:3–4; 20:15–16; 23:18; 24:4–6, 11, 20–21; 28:14–19. 1 Kings 11:29–31 checked at
 bible-api.com (`translation=web`), 2026-11-20, not stored. Hebrew WLC (OpenScriptures morphhb) for 1 Samuel only.
+
+### 1 Samuel 28:14, 17 now ingested
+
+[[Saul and the Medium at Endor]] closes the 1 Samuel arc of *məʿîl* (*robe*) and *qāraʿ* (*tear*). The medium identifies
+the risen old man by the single garment *covered with a robe* (*ʿōṭeh məʿîl*, 28:14), and Samuel repeats 15:28's verb
+*wayyiqraʿ* (*has torn*) with two sharpenings: *out of your hand* (*miyyāḏeḵā*, matching 1 Kings 11:31's *out of the
+hand of Solomon*) and the explicit name *even to David* (*ləḏāwiḏ*, 28:17; note WLC reads *wayyaʿaś yhwh lô*, *for
+himself*, where WEB renders *to you*). Source: stored WEB 1 Samuel 15:27–28; 28:14–17. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.

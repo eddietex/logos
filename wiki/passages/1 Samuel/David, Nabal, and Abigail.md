@@ -377,7 +377,7 @@ Hebron (2 Samuel 3:2–3), and his demand for Michal's return from weeping Palti
 - 1 Samuel 19:5 — *blood without cause* (*dām ḥinnām*) — [[Jonathan Speaks for David]]
 - 1 Samuel 21:13 — *ṭaʿam*, discernment/discretion — [[David Feigns Madness at Gath]]
 - 1 Samuel 14:32; 15:19 — *ʿîṭ*, swoop/rail upon — [[Saul's Rash Oath]], [[Saul Rejected over Amalek]]
-- 1 Samuel 28:3 — Samuel's death and burial at Ramah recalled (stored WEB; not yet ingested)
+- [[Saul and the Medium at Endor]] (1 Samuel 28:3) — Samuel's death and burial at Ramah recalled
 - 1 Samuel 30:9–10, 24 — four hundred marching and two hundred *by the baggage* (stored WEB; not yet ingested)
 - Genesis 20:6 — God *kept back* (*ḥāśaḵ*) Abimelech from sinning — [[Abraham and Abimelech]]
 - Genesis 24:61 — Rebekah riding with her maids — [[A Wife for Isaac]]

@@ -24,6 +24,8 @@ tags: [connection]
 - **1 Samuel 15** — Saul spares Agag and the best of the livestock, and loses the kingdom — [[Saul Rejected over Amalek]]
 - **1 Samuel 27:8–9** — David raids the Amalekites from Ziklag toward Shur and Egypt, leaves no man or woman alive, and
   brings the livestock to Achish — [[David Among the Philistines at Ziklag]]
+- **1 Samuel 28:18** — dead Samuel cites Saul's failure to execute Yahweh's fierce wrath on Amalek as the cause of the
+  kingdom's loss and the doom of Gilboa — [[Saul and the Medium at Endor]]
 - **Esther 3:1** — *"Haman the son of Hammedatha the Agagite"*
 - **Deuteronomy 23:7** — *"You shall not abhor an Edomite, for he is your brother"*
 
@@ -196,3 +198,11 @@ same four kinds of livestock listed in 15:3 (*sheep, the cattle, the donkeys, th
 end them in the narrative and prepares their retaliatory burning of Ziklag in chapter 30. See
 [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 15:3, 7–9; 27:8–11; 30:1. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### 1 Samuel 28:18 now ingested
+
+At Endor, dead Samuel reduces the whole downfall of Saul's reign to chapter 15: *Because you didn't obey Yahweh's voice,
+and didn't execute his fierce wrath on Amalek, therefore Yahweh has done this thing to you today* (28:18). Later sins —
+even the slaughter of Nob — are not named; Amalek remains the stated ground on which Yahweh tears the kingdom from Saul
+and delivers Israel to the Philistines. See [[Saul and the Medium at Endor]]. Source: stored WEB 1 Samuel 15:1–35;
+28:17–19.
