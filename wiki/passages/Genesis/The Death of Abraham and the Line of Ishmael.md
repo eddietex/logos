@@ -504,6 +504,8 @@ wife.
   standing at one grave.
 - Hebrews 11:13 — *"These all died in faith, not having received the promises"*: the New Testament's
   own reading of a man who died owning a burial plot.
+- Genesis 25:11; Joshua 1:1; Judges 1:1; 2 Samuel 1:1 — *wayhî ʾaḥărê môṯ*, *after the death of* —
+  [[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]]
 
 ## Notes
 

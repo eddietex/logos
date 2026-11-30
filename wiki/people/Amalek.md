@@ -152,6 +152,16 @@ among the sons of [[Adah (wife of Esau)]] because a concubine's child is reckone
 and then, four verses later, *chief Amalek* among the chiefs of Eliphaz (36:16). **That is the whole
 of his biblical biography.** Everything else the Bible has to say about Amalek is about the people.
 
+### An Amalekite at Ziklag — 2 Samuel 1:1–16
+
+2 Samuel opens with David *returned from the slaughter of the Amalekites* (1:1), and the man who arrives with Saul's
+crown names himself *an Amalekite* (1:8), then *the son of a foreigner, an Amalekite*, *ben-ʾîš gēr ʿămālēqî* (1:13,
+WLC): the son of a resident alien living among Israel. He claims to have killed Saul and is put to death by David's
+order (1:14–16). The narrator does not connect him with Saul's failure over Amalek (1 Samuel 15; 28:18) or with the
+four hundred who escaped David (30:17). See [[Amalekite Messenger (at Ziklag)]], [[David Hears of Saul's Death]], and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Samuel 15; 28:18; 30:17; 2 Samuel
+1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## The people, and the sentence on them
 
 **The Amalekites are the first nation to attack Israel after the Exodus**, and the Torah treats that
@@ -223,6 +233,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   1 Samuel 28:18, [[Saul and the Medium at Endor]]
 - Raid the Negev and Ziklag and take its families captive, killing none; struck by David, four hundred escaping on
   camels; all their plunder recovered — 1 Samuel 30:1–20, [[David Recovers the Captives of Ziklag]]
+- An Amalekite, *the son of a foreigner*, claims to have killed Saul and is executed by David — 2 Samuel 1:1–16,
+  [[David Hears of Saul's Death]]
 - Haman the Agagite — Esther 3:1
 - The Amalekite is *in the valley*, with the Canaanite — Numbers 14:25,
   [[The People Refuse the Land]]
@@ -230,6 +242,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   14:43–45, [[The Defeat at Hormah]]
 
 ## Appears in
+- [[David Hears of Saul's Death]] — 2 Samuel 1:1, 8, 13; *the slaughter of the Amalekites*; an Amalekite, *the son of a
+  foreigner*, brings Saul's crown to David and is executed.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; raid Ziklag and take its families; feast on the plunder; struck
   by David, four hundred escaping on camels.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:18; cited by Samuel as the disobedience behind Yahweh's judgment on

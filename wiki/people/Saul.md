@@ -625,6 +625,22 @@ and [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]].
 Source: stored WEB 1 Samuel 6:6; 11:1–11; 14:6, 22; 17:26, 36, 51, 54; 22:6; 31:1–13. 2 Samuel 1:6–10 and 1 Chronicles
 10:13–14 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The Amalekite's account — 2 Samuel 1:1–16
+
+2 Samuel opens *After the death of Saul* (1:1) and tells his death a second time, in another man's mouth. An Amalekite
+arrives at Ziklag and says he *happened by chance on Mount Gilboa* and found Saul *leaning on his spear*, with chariots
+and horsemen close behind; that Saul called him, asked who he was, and said *Please stand beside me, and kill me; for
+anguish has taken hold of me, because my life lingers in me*; and that he did, *because I was sure that he could not
+live after that he had fallen*, taking *the crown that was on his head and the bracelet that was on his arm* (1:6–10).
+The narrator of 1 Samuel 31 said Saul fell on the sword and his armor bearer *saw that Saul was dead* (31:4–5). The
+narrator of 2 Samuel neither confirms nor denies the second story. In it Saul's last request uses Abimelech's word,
+*kill me* (*ûmōṯəṯēnî*, Judges 9:54; 2 Samuel 1:9, WLC), and his spear, the weapon he held at Gibeah and threw at David
+and Jonathan, is what he leans on. David mourns him with torn clothes and a fast (1:11–12), and calls him *Yahweh's
+anointed* (1:14, 16). See [[David Hears of Saul's Death]] and
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
+
+Source: stored WEB Judges 9:54; 1 Samuel 31:4–5; 2 Samuel 1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -712,9 +728,13 @@ Source: stored WEB 1 Samuel 6:6; 11:1–11; 14:6, 22; 17:26, 36, 51, 54; 22:6; 3
   stripped the next day, his armor put in the house of the Ashtaroth and his body fastened to the wall of Beth Shan;
   taken down by the men of Jabesh Gilead, burned, and buried under the tamarisk — 31:1–13,
   [[The Death of Saul and His Sons]].
+- Said by an Amalekite to have died at his hand, at Saul's request; mourned by David at Ziklag — 2 Samuel 1:1–16,
+  [[David Hears of Saul's Death]].
 
 
 ## Appears in
+- [[David Hears of Saul's Death]] — 2 Samuel 1:1–16; dead; in the Amalekite's story, leaning on his spear and asking to
+  be killed; his crown and bracelet brought to David; mourned at Ziklag as *Yahweh's anointed*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; overtaken on Gilboa, falls on the sword, beheaded and displayed
   at Beth Shan, recovered and buried by Jabesh Gilead.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–5, 10; not present; *the servant of Saul the king of Israel*;

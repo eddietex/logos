@@ -17,7 +17,8 @@ receives no answer from Yahweh, and slips away in disguise by night to [[Endor]]
 In 31:1–8 it is the battlefield: *the men of Israel fled from before the Philistines, and fell down slain on Mount
 Gilboa* (*bəhar haggilbōaʿ*, 31:1, WLC); Jonathan, Abinadab, and Malchishua are killed, Saul falls on the sword, and the
 next day the Philistines find *Saul and his three sons fallen on Mount Gilboa* (31:8). See
-[[The Death of Saul and His Sons]]. The Amalekite of 2 Samuel 1:6 claims to have been there *by chance*, and David's
+[[The Death of Saul and His Sons]]. The Amalekite of 2 Samuel 1:6 claims to have been there *by chance*, *niqrōʾ niqrêṯî bəhar haggilbōaʿ* (WLC), and to
+have found Saul *leaning on his spear* with chariots and horsemen close behind (see [[David Hears of Saul's Death]]); David's
 lament curses it by name: *You mountains of Gilboa, let there be no dew or rain on you, and no fields of offerings*
 (2 Samuel 1:21, WEB checked; not yet ingested). See
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
@@ -37,6 +38,7 @@ Source: stored WEB 1 Samuel 28:4; 31:1–8; Judges 7:3. 2 Samuel 1:6, 21 checked
   Philistines at Shunem.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1, 8; Israel falls slain on Mount Gilboa; Saul and his three sons
   found there.
+- [[David Hears of Saul's Death]] — 2 Samuel 1:6; *Mount Gilboa*, where the Amalekite says he came on Saul by chance.
 
 ## Related places
 
@@ -52,4 +54,6 @@ Source: stored WEB 1 Samuel 28:4; 31:1–8; Judges 7:3. 2 Samuel 1:6, 21 checked
   of Yahweh without answer, and departs at night for Endor — 1 Samuel 28:4–8, [[Saul and the Medium at Endor]].
 - Battle of Gilboa: Israel flees and falls; Jonathan, Abinadab, Malchishua, and Saul die; the bodies found the next day
   — 1 Samuel 31:1–8, [[The Death of Saul and His Sons]].
+- The Amalekite's story: Saul leaning on his spear, asking to be killed — 2 Samuel 1:6–10,
+  [[David Hears of Saul's Death]].
 - Ahead *(not yet ingested)*: cursed in David's lament — 2 Samuel 1:21.

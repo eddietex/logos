@@ -666,7 +666,17 @@ then overrule the sentence the lot was meant to carry out (14:45). The narrative
 oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, and Jonathan]]. Source: stored WEB
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
+### *By chance* on Mount Gilboa — 2 Samuel 1:6
+
+*Niqrōʾ niqrêṯî*, *I happened by chance* (1:6, WLC), the root of Ruth's *hap* on Boaz's field (Ruth 2:3) and the
+Philistine priests' *chance* (1 Samuel 6:9). In Ruth the narrator's *chance* is the cover under which Yahweh works; at
+Beth Shemesh the Philistines name *chance* as the alternative to Yahweh's hand. Here the word is the Amalekite's, not the
+narrator's, and it is his explanation of why he was where the king died. The narrator neither adopts nor corrects it.
+See [[David Hears of Saul's Death]]. Source: stored WEB Ruth 2:3; 1 Samuel 6:9; 2 Samuel 1:6. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Key passages
+- [[David Hears of Saul's Death]] — 2 Samuel 1:6; *I happened by chance on Mount Gilboa*, the Amalekite's word, not the narrator's.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–11; David's dilemma lifted by the Philistine princes' suspicion,
   with Yahweh named only in Achish's oath.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:8–12, 23; *a deep sleep from Yahweh* (*tardēmaṯ yhwh*) on

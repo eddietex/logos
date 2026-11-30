@@ -1079,7 +1079,17 @@ the self-killing; 2 Samuel 1:6–10 gives a different account of the death (not 
 [[The Death of Saul and His Sons]] and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
 Source: stored WEB 1 Samuel 31:1–13. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *My life lingers in me* — 2 Samuel 1:9–10
+
+In the Amalekite's story Saul asks to die because he cannot: *kill me; for anguish has taken hold of me, because my life
+lingers in me* (*kî-ḵol-ʿôḏ napšî bî*, *all my life is still in me*, 1:9, WLC), and the Amalekite says he struck
+*because I was sure that he could not live after that he had fallen* (1:10). The account does not agree with 1 Samuel
+31:4–5. David's judgment treats the claim, true or not, as a killing: *I have slain Yahweh's anointed* (1:16). See
+[[David Hears of Saul's Death]] and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored
+WEB 1 Samuel 31:4–5; 2 Samuel 1:9–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[David Hears of Saul's Death]] — 2 Samuel 1:9–10, 16; *my life lingers in me*; the Amalekite's claimed killing judged as one.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 13–15, 19–21; Samuel's death recalled; *ʾĕlōhîm* coming up out of
   the earth; *Why have you disturbed me?*; *tomorrow you and your sons will be with me*; *I have put my life in my
   hand*.

@@ -459,7 +459,17 @@ against having *shed blood without cause*. See [[Jonathan Speaks for David]] and
 [[Washing the Hands of Innocent Blood - Deuteronomy 21, Psalms 26 and 73, and Matthew 27]]. Source: stored WEB
 Deuteronomy 19:10, 13; 21:8–9; 27:25; 1 Samuel 19:5; 25:31. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *Your blood be on your head* — 2 Samuel 1:16
+
+David's sentence on the Amalekite uses the formula that puts the guilt for a death on the one who dies: *dāməḵā
+ʿal-rōʾšeḵā* (1:16, WLC), the spies' *his blood will be on his head, and we will be guiltless* (Joshua 2:19). The ground
+given is the man's own words: *your mouth has testified against you*. It is the opposite direction from *dāraš*, which
+asks who must answer for blood spilled; David will use that one too, of Ishbosheth's murderers (4:11). See
+[[David Hears of Saul's Death]] and [[His Blood Is Required - Darash and the Reckoning for Blood]]. Source: stored WEB Joshua 2:19;
+2 Samuel 1:16; 4:11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[David Hears of Saul's Death]] — 2 Samuel 1:16; *Your blood be on your head; for your mouth has testified against you*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:20; *don't let my blood fall to the earth away from the
   presence of Yahweh*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:26, 31, 33; Abigail keeps David from *blood guiltiness* and shedding

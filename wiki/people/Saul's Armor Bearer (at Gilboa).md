@@ -19,8 +19,9 @@ with Saul's three sons and *all his men* (31:6).
 The narrator gives fear as the reason he refuses. David's refusals to lift his hand against *Yahweh's anointed*
 (24:6; 26:9–11) were given as reverence; here the text does not say whether the armor bearer's fear is of the
 Philistines, of the act, or of killing the king. David's question to the Amalekite in 2 Samuel 1:14 turns on the same
-verb: *Why were you not afraid* (*lōʾ yārēʾṯā*) *to stretch out your hand to destroy Yahweh's anointed?* (WLC; WEB
-checked at bible-api.com; not yet ingested).
+verb: *Why were you not afraid* (*lōʾ yārēʾṯā*) *to stretch out your hand to destroy Yahweh's anointed?* (WLC; stored
+WEB). In the Amalekite's account the armor bearer does not appear at all: Saul is alone, *leaning on his spear*, and
+asks a passing stranger for what he asked of this man (2 Samuel 1:6–10). See [[David Hears of Saul's Death]].
 
 **Who he is.** David was once Saul's armor bearer: *he became his armor bearer* (*wayhî-lô nōśēʾ kēlîm*, 16:21, WLC).
 This man is not David, who is at Ziklag (30:26; 2 Samuel 1:1). He is named by his role and his last battle so that his
@@ -35,6 +36,8 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Falls on his own sword and dies with Saul — 31:5–6.
 
 ## Appears in
+- [[David Hears of Saul's Death]] — 2 Samuel 1:6–14; absent from the Amalekite's story; his fear recalled in David's
+  question.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:4–6; refuses Saul's order and dies with him.
 
 ## Related people

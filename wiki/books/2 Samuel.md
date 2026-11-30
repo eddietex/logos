@@ -1,0 +1,116 @@
+---
+type: book
+testament: Old
+genre: Historical narrative — David's reign, from the news of Saul's death to the altar on Araunah's threshing floor
+author: Anonymous; the book names no author. In the Hebrew Bible 1 and 2 Samuel are one book, and the tradition that credits Samuel with part of it (recalled, not checked) cannot cover a book that opens after his death (1 Samuel 25:1)
+canonical_order: 10
+tags: [book]
+status: in-progress
+---
+# 2 Samuel
+
+## Overview
+
+2 Samuel is the book of [[David]]'s reign. It opens the way [[Joshua]] and [[Judges]] opened, on a death: *After the
+death of Saul* (1:1), as Joshua began *after the death of Moses* (Joshua 1:1) and Judges *After the death of Joshua*
+(Judges 1:1). See [[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]]. In the English
+canon it follows [[1 Samuel]], which ended on Saul's bones buried under the tamarisk at Jabesh (1 Samuel 31:13); in
+the Hebrew Bible the two are one book, and the division is reported here, not argued.
+
+[[David Hears of Saul's Death]] (1:1–16) opens the book where 1 Samuel left David, at [[Ziklag]], two days back from
+striking the Amalekites who burned it (1 Samuel 30). On the third day a man arrives *out of the camp from Saul, with his
+clothes torn, and earth on his head* (1:2), the dress of the Benjamite who ran from Aphek to Eli with the news that the
+ark was taken (1 Samuel 4:12). David's first question repeats Eli's, *How did it go?* (1:4; 1 Samuel 4:16), and the
+answer comes in the same shape: the people fled, *and also* many fell, *and also* Saul and Jonathan his son are dead.
+Asked how he knows, the young man tells a story that does not match 1 Samuel 31: he came *by chance* on Mount Gilboa,
+found Saul *leaning on his spear* with the chariots closing in, was asked to *stand beside me, and kill me*, and did;
+and he has brought the crown and the bracelet *to my lord* (1:6–10). He is *an Amalekite* (1:8), *the son of a
+foreigner* (1:13). David and his men tear their clothes, mourn, weep, and fast until evening for Saul, for Jonathan,
+for *the people of Yahweh*, and for *the house of Israel* (1:11–12). Then David asks *Why were you not afraid to stretch
+out your hand to destroy Yahweh's anointed?*, has him struck down, and pronounces *Your blood be on your head; for your
+mouth has testified against you* (1:14–16). The man who expected a reward is the first person killed at David's word in
+the book of his reign; David will recall the scene himself when Ishbosheth's murderers come to him (4:9–11). See
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]], and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]].
+
+## Structure
+
+1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
+2. **Two kings** (2–4) — David king over Judah at Hebron, Ishbosheth over Israel; the war of the houses, Abner's
+   defection and murder, and Ishbosheth's murder.
+3. **King over all Israel** (5–10) — Hebron's covenant, Jerusalem taken, the Philistines defeated, the ark brought up,
+   the covenant of a house, the wars, and kindness to Mephibosheth.
+4. **Bathsheba and its harvest** (11–14) — the sin and Uriah's death, Nathan's parable, the child, Amnon and Tamar,
+   Absalom's revenge and return.
+5. **Absalom's revolt** (15–20) — the conspiracy, David's flight, Ahithophel and Hushai, Absalom's death, the return,
+   and Sheba's revolt.
+6. **The appendix** (21–24) — the Gibeonites, the giants, David's song, his last words, the mighty men, and the census.
+
+## Pericopes
+
+Ingestion queue. `- [x]` = ingested (links to its passage page), `- [ ]` = not yet. The first
+unchecked box is what `/ingest` picks up next. Unchecked boxes are provisional — edit, split,
+merge, or reorder them freely.
+
+- [x] [[David Hears of Saul's Death]] — 2 Samuel 1:1–16
+- [ ] David's Lament for Saul and Jonathan — 2 Samuel 1:17–27
+- [ ] David Anointed King over Judah — 2 Samuel 2:1–7
+- [ ] Ishbosheth Made King over Israel — 2 Samuel 2:8–11
+- [ ] The Battle at the Pool of Gibeon — 2 Samuel 2:12–32
+- [ ] Sons Born to David in Hebron — 2 Samuel 3:1–5
+- [ ] Abner Comes Over to David — 2 Samuel 3:6–21
+- [ ] Joab Murders Abner — 2 Samuel 3:22–39
+- [ ] The Murder of Ishbosheth — 2 Samuel 4:1–12
+- [ ] David King over All Israel — 2 Samuel 5:1–5
+- [ ] David Takes Jerusalem — 2 Samuel 5:6–16
+- [ ] David Defeats the Philistines in the Valley of Rephaim — 2 Samuel 5:17–25
+- [ ] Uzzah and the Ark — 2 Samuel 6:1–11
+- [ ] The Ark Brought to the City of David — 2 Samuel 6:12–23
+- [ ] Yahweh's Covenant with David — 2 Samuel 7:1–17
+- [ ] David's Prayer Before Yahweh — 2 Samuel 7:18–29
+- [ ] David's Victories and Officials — 2 Samuel 8:1–18
+- [ ] David's Kindness to Mephibosheth — 2 Samuel 9:1–13
+- [ ] The War with Ammon and Aram — 2 Samuel 10:1–19
+- [ ] David and Bathsheba — 2 Samuel 11:1–27
+- [ ] Nathan's Parable — 2 Samuel 12:1–15a
+- [ ] The Death of Bathsheba's Child — 2 Samuel 12:15b–25
+- [ ] The Capture of Rabbah — 2 Samuel 12:26–31
+- [ ] Amnon and Tamar — 2 Samuel 13:1–22
+- [ ] Absalom Kills Amnon — 2 Samuel 13:23–39
+- [ ] The Wise Woman of Tekoa — 2 Samuel 14:1–24
+- [ ] Absalom Returns to the King — 2 Samuel 14:25–33
+- [ ] Absalom's Conspiracy — 2 Samuel 15:1–12
+- [ ] David Flees Jerusalem — 2 Samuel 15:13–37
+- [ ] Ziba and Shimei — 2 Samuel 16:1–14
+- [ ] The Counsel of Ahithophel and Hushai — 2 Samuel 16:15–17:23
+- [ ] David at Mahanaim — 2 Samuel 17:24–29
+- [ ] The Death of Absalom — 2 Samuel 18:1–18
+- [ ] David Mourns for Absalom — 2 Samuel 18:19–19:8
+- [ ] The King Returns: Shimei and Mephibosheth — 2 Samuel 19:9–30
+- [ ] Barzillai and the Quarrel over the King — 2 Samuel 19:31–43
+- [ ] Sheba's Revolt — 2 Samuel 20:1–26
+- [ ] The Gibeonites Avenged — 2 Samuel 21:1–14
+- [ ] The Philistine Giants Fall — 2 Samuel 21:15–22
+- [ ] David's Song of Deliverance — 2 Samuel 22:1–51
+- [ ] David's Last Words — 2 Samuel 23:1–7
+- [ ] David's Mighty Men — 2 Samuel 23:8–39
+- [ ] David's Census and the Threshing Floor — 2 Samuel 24:1–25
+
+## Key themes
+- [[Kingship and Empire]] — the book's subject; the crown brought to David by an Amalekite (1:10)
+- [[Mourning and Lament]] — torn clothes, mourning, weeping, and fasting *until evening* (1:11–12)
+- [[Blood]] — *Your blood be on your head* (1:16)
+- [[Deception]] — the Amalekite's account, which 1 Samuel 31 does not support (1:6–10)
+- [[Retribution]] — the man who expects a reward is put to death on his own testimony (1:15–16; 4:10)
+
+## Key people
+- [[David]] — king at Hebron, then over all Israel
+- [[Saul]] — dead at the opening; his house contests the throne (2–4)
+- [[Jonathan (son of Saul)]] — mourned with his father (1:4–12)
+- [[Amalekite Messenger (at Ziklag)]] — brings the news and the crown; executed (1:2–16)
+- [[Amalek]] — the people David has just struck, and the messenger's people (1:1, 8, 13)
+
+## Key places
+- [[Ziklag]] — where David hears the news (1:1)
+- [[Gilboa]] — where, the Amalekite says, he found Saul (1:6)

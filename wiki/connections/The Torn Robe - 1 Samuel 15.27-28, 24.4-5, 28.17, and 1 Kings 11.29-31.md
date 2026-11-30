@@ -14,6 +14,8 @@ tags: [connection]
 - 1 Kings 11:29–31 — Ahijah tears his new garment into twelve pieces (WEB checked at bible-api.com, 2026-11-20; not
   stored).
 - 1 Samuel 2:19 — Hannah's *little robe* for Samuel (stored WEB).
+- [[David Hears of Saul's Death]] — 2 Samuel 1:2, 11 — the messenger's *clothes torn*; David *tore* his clothes
+  (stored WEB).
 
 ## Analysis
 
@@ -79,3 +81,12 @@ the risen old man by the single garment *covered with a robe* (*ʿōṭeh məʿ�
 hand of Solomon*) and the explicit name *even to David* (*ləḏāwiḏ*, 28:17; note WLC reads *wayyaʿaś yhwh lô*, *for
 himself*, where WEB renders *to you*). Source: stored WEB 1 Samuel 15:27–28; 28:14–17. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
+
+### 2 Samuel 1:2, 11 — the torn clothes at Ziklag
+
+The first garment torn in 2 Samuel is the messenger's: he arrives *with his clothes torn*, *bəḡāḏāyw qərūʿîm* (1:2,
+WLC). The second is David's own: *David took hold on his clothes, and tore them*, *wayyiqrāʿēm* (1:11). *Qāraʿ* is the
+verb of the kingdom torn from Saul (15:28; 28:17). The kingdom that Samuel twice said Yahweh had *torn* from Saul for
+David reaches David here, in the person of a man who carries Saul's crown, and David's answer is to tear his clothes
+for Saul. The narrator does not draw the line; the verb does. See [[David Hears of Saul's Death]]. Source: stored WEB
+1 Samuel 15:28; 28:17; 2 Samuel 1:2, 10–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

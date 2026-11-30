@@ -274,7 +274,8 @@ The Philistine war that Samson *began* (Judges 13:5) is now Israel's open defeat
 - Numbers 16:48–50; 25:8–9 — the *maggēpâ* stopped — [[Two Priests Stop the Plague - Aaron and Phinehas]]
 - Numbers 10:35 — *Rise up, Yahweh, and let your enemies be scattered* —
   [[Rise Up, Yahweh - The Ark's Cry in Numbers 10, Psalm 68, and Psalm 132]]
-- 2 Samuel 1:2 — the second runner with torn clothes and earth on his head
+- [[David Hears of Saul's Death]] (2 Samuel 1:2–4) — the second runner with torn clothes and earth on his head —
+  [[How Did the Matter Go - The Runners from Aphek and Gilboa]]
 - Joshua 7:6 — dust on the head before the ark
 - Judges 13:1; 13:5 — the Philistine oppression
 - Ezekiel 10:18 — *Yahweh's glory went out*

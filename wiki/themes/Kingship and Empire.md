@@ -921,7 +921,20 @@ yet ingested). See [[The Death of Saul and His Sons]] and
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored WEB 1 Samuel 8:20;
 16:13; 30:26; 31:1–13. 2 Samuel 2:8–10 checked at bible-api.com (`translation=web`), 2026-11-30.
 
+### The crown brought by a stranger — 2 Samuel 1:1–16
+
+The first object of kingship 2 Samuel puts into David's hands is Saul's: *the crown that was on his head and the
+bracelet that was on his arm*, brought by an Amalekite *to my lord* (1:10). *Nēzer*, *crown*, is in the WLC files of
+Genesis through 2 Samuel otherwise the high priest's *holy crown* and the Nazirite's *separation*; this is its first use
+for a king. The insignia arrive before any tribe has come to David, before the word *king* is used of him, and from the
+hand of a man who claims to have killed the king they belonged to. David answers with mourning and with the title Saul
+still holds in death: *Yahweh's anointed* (1:14, 16). Judah makes him king at Hebron in the next chapter (2:4); Israel
+only at 5:3. See [[David Hears of Saul's Death]] and
+[[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]]. Source: stored WEB Exodus 29:6;
+Numbers 6; 2 Samuel 1:1–16; 2:4; 5:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[David Hears of Saul's Death]] — 2 Samuel 1:10, 14, 16; Saul's crown and bracelet brought to David; *Yahweh's anointed*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:26–31; gifts of plunder to the elders of Judah, ending at Hebron.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–10; *the servant of Saul the king of Israel*; *the enemies of
   my lord the king*, with two kings to choose from.

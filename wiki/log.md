@@ -30468,3 +30468,55 @@ not checked.
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2) after
 check 1 has run clean; it also uses GNU-only `find -printf`. Both checks were run through a line-for-line Python port
 of the script: no wrapped links, no dangling links, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 2 Samuel 1.1-16 — David Hears of Saul's Death
+
+Opened 2 Samuel (unattended run). The priority list (Proverbs, Ecclesiastes, Song of Solomon) and 1 Samuel are all
+complete and no book was `in-progress`, so the run fell through to the first `not-started` book in canonical order.
+Fetched `raw/bible/2 Samuel.md` (24 chapters) and created [[2 Samuel]] with a 43-pericope plan; status `in-progress`
+(1 / 43). Ingested 2 Samuel 1:1–16 as [[David Hears of Saul's Death]]: the Amalekite at Ziklag, his account of Saul's
+death, David's mourning, and the execution.
+
+Created [[Amalekite Messenger (at Ziklag)]] and two connections:
+[[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]] (*wayhî ʾaḥărê môṯ* occurs exactly
+four times in the WLC files checked, and in Judges and 2 Samuel the death is followed by asking Yahweh about *going
+up* and an answer pointing to Judah) and [[How Did the Matter Go - The Runners from Aphek and Gilboa]] (the same
+dress, the same question as Eli's, and the same *fled … and also … and also … dead* report as 1 Samuel 4:12–17).
+
+Revised: connections [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]] and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]] (now linked to the passage,
+with dated sections; the second adds *pāḡaʿ*, *fall upon*, the other verb the guard refused at Nob and the one David
+uses at 1:15), [[Draw Your Sword - The Deaths of Abimelech and Saul]] (the Amalekite's Saul uses Abimelech's
+*ûmōṯəṯēnî*), [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]],
+[[Amalek - From a Concubine's Son to Israel's First Enemy]], and
+[[His Blood Is Required - Darash and the Reckoning for Blood]]. People: [[David]], [[Saul]],
+[[Jonathan (son of Saul)]], [[Amalek]], [[David's Men]], [[Man of Benjamin (of Eli's time)]],
+[[Saul's Armor Bearer (at Gilboa)]]. Places: [[Ziklag]], [[Gilboa]]. Themes: [[Mourning and Lament]],
+[[Kingship and Empire]], [[Blood]], [[Deception]], [[Retribution]], [[Providence]], [[Life and Death]]. Passages,
+with forward references pointed at the new page: [[The Death of Saul and His Sons]], [[The Ark Is Captured]],
+[[David Recovers the Captives of Ziklag]], [[After the Death of Moses]], [[Judah Goes Up First]], and
+[[The Death of Abraham and the Line of Ishmael]]. Also updated `wiki/books/index.md`, People Index A-E (one new, three
+revised), F-M (two revised), N-Z (two revised), `wiki/places/index.md` (two revised), `wiki/themes/index.md` (seven
+rows), Connections Index A-C (one new, one revised), D-H (one new, two revised), I-N (one revised), T-Z (two revised),
+and `wiki/index.md`. Frontmatter totals: 534 passages, 425 people, 637 places, 88 themes, 1011 connections; 14 books
+started, 13 complete.
+
+Judgment calls: chapter 1 split at 1:16/17, so the lament (*David lamented with this lamentation*, 1:17) is its own
+pericope, next in the queue. The full 2 Samuel plan is provisional, notably 18:19–19:8 for David's mourning for
+Absalom and the split of 19:9–43 at 19:30/31. The messenger is named *(at Ziklag)* after
+[[Saul's Armor Bearer (at Gilboa)]], since *messenger* will recur through 2 Samuel. David's young man who strikes him
+gets no page and stays on [[David's Men]]. No contradiction against an existing page needed flagging: the Amalekite's
+account was already recorded as unresolved on [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
+and this pass adds to that page without deciding it. Older body text that says *2 Samuel 1 … not yet ingested* was
+left in place where a dated section or a cross-reference line now points to the passage.
+
+Recorded, not resolved: whether the Amalekite killed Saul; why he was on Gilboa; whether David's sentence rests on the
+man's *gēr* status, his confession, or David's own authority; the sentence spoken after the stroke, with one witness;
+where the crown and bracelet went; and how the *two days* and *third day* line up with the battle.
+
+Sources: 2 Samuel 1:1–16 from stored WEB (`raw/bible/2 Samuel.md`, fetched this pass). Comparisons from stored WEB as
+cited on the pages. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`,
+`1Sam`, and `2Sam`, checked 2026-11-30; occurrence claims cover those files only. The proposed meanings of *šāḇāṣ*
+and the readings of the Amalekite's account are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

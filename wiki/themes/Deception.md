@@ -546,7 +546,18 @@ in your servant …?* (29:8), the question he had honestly asked three times bef
 judge him correctly for the wrong reasons. See [[The Philistines Send David Away]] and
 [[What Have I Done - David's Four Protests in 1 Samuel]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### A story for a reward — 2 Samuel 1:6–10
+
+The Amalekite's account of Saul's death contradicts the narrator's of 1 Samuel 31:3–5, and he tells it to the man who
+gains most by the death, with the crown in hand. The narrator never says he lied. What the text gives is the shape of
+the scene: the story is only in his mouth, he calls his presence *chance*, and David, recalling him, says he *thought
+that he brought good news* (4:10). If it is a lie, it is the kind Genesis is full of, a false claim offered to win
+favor; it wins him death. If it is not, he dies for the truth. The text leaves the reader to hold both. See
+[[David Hears of Saul's Death]] and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored
+WEB 1 Samuel 31:3–5; 2 Samuel 1:6–10; 4:10.
+
 ## Key passages
+- [[David Hears of Saul's Death]] — 2 Samuel 1:6–10; the Amalekite's account, which 1 Samuel 31 does not support; told for a reward.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; Achish vouches for David's honesty; David protests *What have I
   done?*
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 12; Saul's disguise in *other clothing* unmasked by the medium's

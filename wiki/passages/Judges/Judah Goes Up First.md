@@ -86,6 +86,8 @@ there.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:8–21; Jerusalem taken, and Judah's promise
   to Simeon kept at Hormah (17).
 - [[Abram and Lot Separate]] — Genesis 13:7; *the Canaanites and the Perizzites lived in the land*.
+- [[David Hears of Saul's Death]] — 2 Samuel 1:1; 2:1, *After the death of Saul*, then *Shall I go up?* —
+  [[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]]
 
 ## Notes
 

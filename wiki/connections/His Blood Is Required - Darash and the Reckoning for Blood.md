@@ -12,6 +12,7 @@ tags: [connection]
   [[The Brothers' First Journey to Egypt]]
 - Genesis 4:10 — the blood that *cries* from the ground — [[Cain and Abel]]
 - 2 Samuel 4:11 — David on the murderers of Ishbosheth
+- [[David Hears of Saul's Death]] — 2 Samuel 1:16 — *Your blood be on your head*, the other formula
 - Ezekiel 3:18, 20; 33:6, 8 — the watchman
 - Luke 11:50–51 — *"that the blood of all the prophets … may be required of this generation"*
 
@@ -122,3 +123,14 @@ The brothers do not confess to murder — they did not commit one. **They confes
 *"We saw the distress of his soul … and we wouldn't listen"* is the offence Ezekiel will make a capital
 matter a thousand years later, and the brothers name it against themselves, unprompted, in a foreign
 jail.
+
+### 2 Samuel 1:16 — the other formula
+
+The first death at David's word in 2 Samuel uses not *dāraš* but the formula that moves the blood the other way.
+*Dāməḵā ʿal-rōʾšeḵā*, *Your blood be on your head* (2 Samuel 1:16, WLC), puts the guilt for a death on the one who
+dies, so that the one who kills is clear; the spies' version at Jericho says so outright, *his blood will be on his
+head, and we will be guiltless* (*dāmô ḇərōʾšô waʾănaḥnû nəqiyyim*, Joshua 2:19). *Dāraš* asks who must answer for
+spilled blood; *on your head* answers in advance that the killer need not. David uses the first of the Amalekite at
+Ziklag and, recalling him, the second of Ishbosheth's murderers (4:10–11). See [[David Hears of Saul's Death]] and
+[[Blood]]. Source: stored WEB Joshua 2:19; 2 Samuel 1:16; 4:10–11. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.

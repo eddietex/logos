@@ -15,6 +15,8 @@ tags: [connection]
   it, lest these uncircumcised come and thrust me through, and abuse me!" But his armor bearer would
   not; for he was terrified. Therefore Saul took his sword, and fell on it.* (WEB checked at
   bible-api.com, 2026-11-15; now ingested, stored WEB)
+- [[David Hears of Saul's Death]] — **2 Samuel 1:9** — the Amalekite's Saul: *Please stand beside me, and kill me*
+  (stored WEB).
 
 ## Analysis
 
@@ -63,3 +65,14 @@ where Abimelech's young man is given none; and Saul's attendant then falls on hi
 (31:5), which Abimelech's does not. See [[The Death of Saul and His Sons]],
 [[Saul's Armor Bearer (at Gilboa)]], and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
 Sources: stored WEB 1 Samuel 31:3–5; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 1:9 — Abimelech's verb in the Amalekite's story
+
+The Amalekite's account of Saul's death in [[David Hears of Saul's Death]] gives Saul the second half of Abimelech's
+order. Abimelech: *šəlōp̄ ḥarbəḵā ûmôṯəṯēnî*, *Draw your sword, and kill me* (Judges 9:54). Saul in 1 Samuel 31:4:
+*šəlōp̄ ḥarbəḵā wəḏāqərēnî*, *Draw your sword, and thrust me through*. Saul in the Amalekite's story: *ʿămāḏ-nāʾ ʿālay
+ûmōṯəṯēnî*, *Please stand beside me, and kill me* (2 Samuel 1:9, WLC). The narrator's Saul shares Abimelech's first
+two words; the Amalekite's Saul shares his last. The Amalekite then claims the part Abimelech's young man played and
+Saul's armor bearer refused: *So I stood beside him and killed him*, *wāʾămōṯəṯēhû* (1:10). See
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored WEB Judges 9:54;
+1 Samuel 31:4; 2 Samuel 1:9–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

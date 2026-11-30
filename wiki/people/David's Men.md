@@ -117,6 +117,15 @@ stays with the baggage* (30:23–24). See [[David Recovers the Captives of Zikla
 [[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]]. Source: stored WEB 1 Samuel 25:13; 30:1–31.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Mourning at Ziklag — 2 Samuel 1:11–15
+
+When David tears his clothes at the news of Saul's death, *all the men who were with him did likewise*; they mourn,
+weep, and fast until evening for Saul, Jonathan, *the people of Yahweh*, and *the house of Israel* (1:11–12). A short
+while earlier they had marched at the rear of the Philistine army (1 Samuel 29:2). One of *the young men*,
+*hannəʿārîm*, unnamed, carries out David's order against the Amalekite: *Go near, and cut him down!* (1:15). See
+[[David Hears of Saul's Death]]. Source: stored WEB 1 Samuel 29:2; 2 Samuel 1:11–15. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -138,8 +147,12 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 - Weep at burned Ziklag and speak of stoning David; two hundred stay faint at the Besor; four hundred recover all;
   some refuse to share the plunder, and David makes the share equal — 1 Samuel 30:1–25,
   [[David Recovers the Captives of Ziklag]]
+- Tear their clothes and fast for Saul and Jonathan; one strikes down the Amalekite — 2 Samuel 1:11–15,
+  [[David Hears of Saul's Death]]
 
 ## Appears in
+- [[David Hears of Saul's Death]] — 2 Samuel 1:11–15; tear their clothes and fast with David; one of the young men strikes
+  down the Amalekite.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–25; weeping at Ziklag; four hundred pursue and two hundred stay at
   the Besor; *wicked men and worthless fellows* among them; *They shall share alike*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:2, 3, 10–11; at the rear with Achish; *these Hebrews*; *the

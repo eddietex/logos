@@ -289,7 +289,7 @@ Judah. Neither chapter is made to comment on the other, and the narrator does no
   [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]],
   [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]
 - [[The Death of Saul and His Sons]] (1 Samuel 31:1–13) — Saul's death on Gilboa, told next
-- 2 Samuel 1:1–16 *(not yet ingested)* — David back at Ziklag; the Amalekite with Saul's crown
+- [[David Hears of Saul's Death]] (2 Samuel 1:1–16) — David back at Ziklag; the Amalekite with Saul's crown
 - 2 Samuel 2:1–4 *(not yet ingested)* — David goes up to Hebron and is anointed king of Judah
 - 2 Samuel 8:18; 15:18 *(not yet ingested)* — the Cherethites as David's guard
 

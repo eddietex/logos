@@ -507,7 +507,31 @@ now sends them gifts (30:29). Through chapters 27–29 he had not inquired of Ya
 
 Source: stored WEB 1 Samuel 27:8–12; 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The news at Ziklag — 2 Samuel 1:1–16
+
+*After the death of Saul*, two days back at [[Ziklag]] from striking the Amalekites, David receives a man *out of the
+camp from Saul, with his clothes torn, and earth on his head*, who bows to the ground before him (1:1–2). His first
+question is Eli's at Shiloh, *How did it go?* (1:4; 1 Samuel 4:16); the answer ends *Saul and Jonathan his son are
+dead also*. He asks *How do you know?* (1:5), and hears the man claim that he killed Saul at Saul's request and has
+brought *the crown* and *the bracelet … to my lord* (1:6–10). David's first act is mourning: he tears his clothes, and
+with his men mourns, weeps, and fasts until evening for Saul, Jonathan, *the people of Yahweh*, and *the house of
+Israel* (1:11–12). His second is judgment. He asks the man where he is from, hears *the son of a foreigner, an
+Amalekite*, asks *Why were you not afraid to stretch out your hand to destroy Yahweh's anointed?*, has one of his young
+men strike him down, and says *Your blood be on your head; for your mouth has testified against you* (1:13–16).
+
+The scene applies to someone else the rule David held himself to at En Gedi and Hachilah, and in his own words
+(24:6, 10; 26:9–11, 23). It is the first time the insignia of kingship are put into his hands, and the man who brings
+them dies for it; the text does not say what David did with them. Judah anoints him in the next chapter (2:4). See
+[[David Hears of Saul's Death]], [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]], and
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
+
+Source: stored WEB 1 Samuel 4:16; 24:6, 10; 26:9–11, 23; 2 Samuel 1:1–16; 2:4. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Timeline / key events
+- 2 Samuel 1:1–16 — hears of Saul's death from an Amalekite at Ziklag; tears his clothes and fasts; has the
+  messenger struck down on his own testimony. [[David Hears of Saul's Death]]
 - 1 Samuel 30:1–31 — finds Ziklag burned and the families taken; strengthens himself in Yahweh; inquires by the
   ephod; pursues, recovers all, rules that the baggage-guards share alike, and sends plunder to the elders of Judah.
   [[David Recovers the Captives of Ziklag]]
@@ -581,6 +605,8 @@ Source: stored WEB 1 Samuel 27:8–12; 30:1–31. Hebrew WLC (OpenScriptures mor
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Hears of Saul's Death]] — 2 Samuel 1:1–16; at Ziklag; *How did it go?*; the Amalekite's story and the crown;
+  tears his clothes, mourns and fasts; *Why were you not afraid …?*; *Your blood be on your head*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–31; Ziklag burned; *strengthened himself in Yahweh his God*;
   the ephod, the pursuit, *David brought back all*; the statute of shared plunder; gifts to Judah.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–11; at the rear of the Philistine army; refused by the princes;

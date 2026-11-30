@@ -11,7 +11,7 @@ tags: [connection]
   overtook him … Then Saul said to his armor bearer, "Draw your sword, and thrust me through with it …" But his armor
   bearer would not; for he was terrified. Therefore Saul took his sword, and fell on it. When his armor bearer saw that
   Saul was dead, he likewise fell on his sword, and died with him.* Stored WEB.
-- **2 Samuel 1:6–10, 13–16** *(not yet ingested; WEB checked at bible-api.com)* — the Amalekite: *As I happened by
+- [[David Hears of Saul's Death]] — **2 Samuel 1:6–10, 13–16** *(now ingested; stored WEB)* — the Amalekite: *As I happened by
   chance on Mount Gilboa, behold, Saul was leaning on his spear; and behold, the chariots and the horsemen followed close
   behind him … He said to me, "Please stand beside me, and kill me; for anguish has taken hold of me, because my life
   lingers in me." So I stood beside him and killed him, because I was sure that he could not live after that he had
@@ -69,3 +69,20 @@ Sources: stored WEB 1 Samuel 15:26–28; 28:18; 31:1–13. 2 Samuel 1:1–16; 4:
 bible-api.com (`translation=web`), 2026-11-30. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb,
 `1Sam.xml`, `2Sam.xml`), 2026-11-30. The three readings of the Amalekite's account are recalled from the literature,
 not checked.
+
+### 2 Samuel 1:1–16 now ingested
+
+[[David Hears of Saul's Death]] confirms the table's middle column against the stored WEB and the WLC, and adds four
+details. First, the narrator never calls the man anything but *a man* and *the young man who told him* (*hannaʿar
+hammaggîḏ lô*, 1:5, 6, 13), and gives his story only in his own mouth. Second, his Saul asks to be killed with the
+polel *ûmōṯəṯēnî*, *and kill me* (1:9), which is Abimelech's verb (Judges 9:54), where the narrator's Saul used
+*wəḏāqərēnî*, *thrust me through* (1 Samuel 31:4); see [[Draw Your Sword - The Deaths of Abimelech and Saul]]. Third,
+David's sentence rests on the man's words alone, *your mouth has testified against you* (1:16), with no inquiry and one
+witness, the accused (compare Deuteronomy 17:6). Fourth, David's own retelling at 4:10 calls the man *hammaggîḏ lî* and
+says *he thought that he brought good news*, *kimḇaśśēr bəʿênāyw*, *as a bearer of good news in his own eyes* (WLC):
+the phrase speaks to the man's motive, not to whether his story was true. The three readings above stand; none is
+settled by the chapter. See also [[Amalekite Messenger (at Ziklag)]] and
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]].
+
+Source: stored WEB Deuteronomy 17:6; Judges 9:54; 1 Samuel 31:3–5; 2 Samuel 1:1–16; 4:10. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.

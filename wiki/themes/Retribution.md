@@ -761,7 +761,17 @@ The beating is *"according to his wickedness, by number"* (25:2), so the penalty
 offense. It is also capped, at forty, for the sake of *"your brother"* (3). The law does not let
 proportion run past the limit. See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deuteronomy 25.
 
+### The reward for news — 2 Samuel 1:15–16; 4:10
+
+The messenger brings David the crown and expects, by David's later account, a reward for *good news*. What he receives
+is death, and David names it as payment: *which was the reward I gave him for his news*, *ləṯittî-lô bəśōrâ* (4:10,
+WLC), *bəśōrâ* being both the news and the fee for it. The sentence is spoken as a return of the man's own words on
+him, *your mouth has testified against you* (1:16). See [[David Hears of Saul's Death]]. Source: stored WEB 2 Samuel 1:10–16; 4:10.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[David Hears of Saul's Death]] — 2 Samuel 1:15–16; the bringer of good news is struck down on his own testimony; *the reward I gave
+  him for his news* (4:10).
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:23–24; *Yahweh will render* (*yāšîḇ*) *to every man his
   righteousness and his faithfulness*; *as your life was respected today in my eyes, so let my life be respected in
   Yahweh's eyes*.

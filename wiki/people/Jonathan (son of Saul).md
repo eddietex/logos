@@ -195,6 +195,16 @@ WEB checked; not yet ingested). See [[The Death of Saul and His Sons]] and
 Source: stored WEB 1 Samuel 23:17; 28:19; 31:2, 10–13. 2 Samuel 1:22–26 checked at bible-api.com
 (`translation=web`), 2026-11-30.
 
+### Mourned at Ziklag — 2 Samuel 1:4–12
+
+The news of his death reaches David at Ziklag joined to his father's: *Saul and Jonathan his son are dead also* (1:4),
+the words David repeats in his question, *How do you know that Saul and Jonathan his son are dead?* (1:5). The
+Amalekite's story is about Saul alone and says nothing of how Jonathan died. David and his men mourn, weep, and fast
+until evening *for Saul, and for Jonathan his son* (1:12). The lament that follows names Jonathan three times
+(1:22–26, stored WEB; the next pericope). See [[David Hears of Saul's Death]].
+
+Source: stored WEB 2 Samuel 1:4–12, 22–26.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -209,9 +219,11 @@ Source: stored WEB 1 Samuel 23:17; 28:19; 31:2, 10–13. 2 Samuel 1:22–26 chec
 - Accused by Saul before his court, as *my son*, of making a treaty with *the son of Jesse* and stirring him up — 22:8.
 - Goes to David in the wood of the wilderness of Ziph, *strengthened his hand in God*; *you will be king over Israel, and I will be next to you*; a third covenant *before Yahweh*; their last meeting — 23:15–18.
 - Killed by the Philistines on Gilboa with Abinadab and Malchishua; his body taken from the wall of Beth Shan and buried under the tamarisk at Jabesh — 31:2, 12–13.
+- Reported dead to David at Ziklag; mourned until evening — 2 Samuel 1:4–12.
 
 
 ## Appears in
+- [[David Hears of Saul's Death]] — 2 Samuel 1:4–12; reported dead with his father; mourned by David and his men.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2–3; commands at Gibeah, strikes the garrison at Geba.
 - [[No Smith in Israel]] — 1 Samuel 13:16, 22; at Geba, and one of two men with a sword.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:1–23; *It may be that Yahweh will work for us*; the sign and the climb.

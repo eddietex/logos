@@ -26,6 +26,8 @@ tags: [connection]
   brings the livestock to Achish — [[David Among the Philistines at Ziklag]]
 - **1 Samuel 28:18** — dead Samuel cites Saul's failure to execute Yahweh's fierce wrath on Amalek as the cause of the
   kingdom's loss and the doom of Gilboa — [[Saul and the Medium at Endor]]
+- **2 Samuel 1:1–16** — David back from *the slaughter of the Amalekites*; an Amalekite brings him Saul's crown and
+  is executed — [[David Hears of Saul's Death]]
 - **Esther 3:1** — *"Haman the son of Hammedatha the Agagite"*
 - **Deuteronomy 23:7** — *"You shall not abhor an Edomite, for he is your brother"*
 
@@ -206,3 +208,13 @@ and didn't execute his fierce wrath on Amalek, therefore Yahweh has done this th
 even the slaughter of Nob — are not named; Amalek remains the stated ground on which Yahweh tears the kingdom from Saul
 and delivers Israel to the Philistines. See [[Saul and the Medium at Endor]]. Source: stored WEB 1 Samuel 15:1–35;
 28:17–19.
+
+### 2 Samuel 1:1–16 — an Amalekite at the turn of the kingdom
+
+2 Samuel opens with David back from *the slaughter of the Amalekites* (1:1), and the man who arrives with Saul's crown
+is *an Amalekite*, *the son of a foreigner* (*ben-ʾîš gēr ʿămālēqî*, 1:8, 13, WLC). Saul lost the kingdom over Amalek
+(1 Samuel 15:26–28; 28:18), and its insignia now come to David from an Amalekite's hand. David has him killed for having
+stretched out his hand against *Yahweh's anointed* (1:14–16). The narrator connects none of this and does not say
+whether the man was one of the four hundred who escaped David at 1 Samuel 30:17; *gēr* makes him a resident among
+Israel, not a raider. See [[David Hears of Saul's Death]] and [[Amalekite Messenger (at Ziklag)]]. Source: stored WEB
+1 Samuel 15:26–28; 28:18; 30:17; 2 Samuel 1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

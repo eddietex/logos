@@ -410,11 +410,26 @@ death before the battle of [[Gilboa]] begins. Source: stored WEB 1 Samuel 25:1; 
 The book ends on a fast. Having buried the bones of Saul and his sons, the men of Jabesh Gilead *fasted seven days*
 (*wayyāṣumû šiḇʿaṯ yāmîm*, 31:13, WLC), the week of Joseph's mourning for Jacob (Genesis 50:10). It is the first
 mourning for Saul in the book; Samuel had mourned *for* him while he lived (15:35). David's mourning and lament follow
-in 2 Samuel 1:11–27 (WEB checked; not yet ingested). See [[The Death of Saul and His Sons]] and
+in 2 Samuel 1:11–27; see [[David Hears of Saul's Death]]. See [[The Death of Saul and His Sons]] and
 [[Seven Days and Seven Nights - The Week of Mourning]]. Source: stored WEB Genesis 50:10; 1 Samuel 15:35; 31:13.
 2 Samuel 1:11–27 checked at bible-api.com (`translation=web`), 2026-11-30.
 
+### Torn clothes, earth on the head, and a fast until evening — 2 Samuel 1:2, 11–12
+
+2 Samuel opens on the rite twice. The messenger arrives *with his clothes torn, and earth on his head* (1:2), the dress
+of the runner from Aphek (1 Samuel 4:12), worn before he says a word. When the news is told, David *took hold on his
+clothes, and tore them; and all the men who were with him did likewise*, and they *mourned, wept, and fasted until
+evening* (*wayyispəḏû wayyiḇkû wayyāṣumû ʿaḏ-hāʿāreḇ*, 1:11–12, WLC): three verbs, one day. Jabesh fasted seven (31:13).
+The objects of the mourning widen: *for Saul, and for Jonathan his son, and for the people of Yahweh, and for the house
+of Israel; because they had fallen by the sword*. The same signs are on both men in the scene, the stranger who brings
+the news and the hearer who receives it, and only the narrator's ordering, rite first and sentence after, separates the
+mourning David means from the mourning the Amalekite may have put on. The lament proper follows (1:17–27, the next
+pericope). See [[David Hears of Saul's Death]] and [[How Did the Matter Go - The Runners from Aphek and Gilboa]]. Source: stored WEB
+1 Samuel 4:12; 31:13; 2 Samuel 1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[David Hears of Saul's Death]] — 2 Samuel 1:2, 11–12; the messenger's torn clothes and earth on his head; David and his men tear
+  their clothes, mourn, weep, and fast until evening.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:3–6; weeping *until they had no more power to weep*; bitter souls and talk of stoning.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 20; all Israel's mourning for Samuel recalled; Saul fasts all day
   and night and falls his full length on the earth.

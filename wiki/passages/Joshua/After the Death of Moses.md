@@ -89,6 +89,7 @@ Copied verbatim from stored WEB, raw/bible/Joshua.md.
 - [[The Two Ways - Proverbs 4, Psalm 1, and Matthew 7]]
 - [[Joshua and Jesus - One Name]]
 - [[The Eastern Tribes Pledge to Cross]] — Joshua 1:10–18, the next pericope; the people return *Only be strong and courageous* (18).
+- [[David Hears of Saul's Death]] — 2 Samuel 1:1, *After the death of Saul* — [[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]]
 
 ## Notes
 

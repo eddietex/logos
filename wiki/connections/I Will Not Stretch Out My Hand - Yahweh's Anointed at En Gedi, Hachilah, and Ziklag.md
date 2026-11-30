@@ -16,9 +16,9 @@ tags: [connection]
   destroy him; for who can stretch out his hand against Yahweh's anointed, and be guiltless?*; *Yahweh forbid that I
   should stretch out my hand against Yahweh's anointed*; *you … have not kept watch over your lord, Yahweh's anointed*
   *(stored WEB)*.
-- **2 Samuel 1:14–16** — at Ziklag, to the Amalekite who says he killed Saul: *Why were you not afraid to stretch out
+- [[David Hears of Saul's Death]] — **2 Samuel 1:14–16** — at Ziklag, to the Amalekite who says he killed Saul: *Why were you not afraid to stretch out
   your hand to destroy Yahweh's anointed?* … *your mouth has testified against you, saying, "I have slain Yahweh's
-  anointed"* *(WEB checked at bible-api.com, 2026-11-30; not yet ingested)*.
+  anointed"* *(now ingested; stored WEB)*.
 - **2 Samuel 19:21** — Abishai: *Shouldn't Shimei be put to death for this, because he cursed Yahweh's anointed?*
   *(WEB checked; not yet ingested)*.
 - **Psalm 105:15** — *Don't touch my anointed ones! Do my prophets no harm!* *(WEB checked; not yet ingested)*.
@@ -77,3 +77,16 @@ kingdom by the hand Yahweh has already, by every reading in the scene, put the k
 1:10, 14–16; 19:21; Psalm 105:15 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC
 (OpenScriptures morphhb), files `Gen`, `Exod`, `1Sam`, `2Sam`, and `Ps`. 2 Samuel 19:22–23 and the other *ʾal-tašḥēṯ*
 headings are recalled, not checked.
+
+### 2 Samuel 1:14–16 now ingested — the second verb at Nob
+
+[[David Hears of Saul's Death]] adds a second word from Nob. Saul's guard *wouldn't put out their hand to fall on the
+priests*: *lišlōaḥ ʾeṯ-yāḏām lip̄gōaʿ bəḵōhănê yhwh* (1 Samuel 22:17, WLC), and Doeg then *fell on* them, *wayyip̄gaʿ*
+(22:18). At Ziklag the two verbs come back and are divided. The Amalekite is accused of the first, *to stretch out your
+hand* (*lišlōaḥ yāḏəḵā*, 2 Samuel 1:14); David gives the order in the second, *Go near, and fall upon him*, *gaš
+pəḡaʿ-bô* (1:15, WLC; WEB *cut him down*). At Nob the king ordered the stroke against Yahweh's priests and an Edomite
+carried it out; at Ziklag the coming king orders it against the man who says he struck Yahweh's anointed, and one of
+David's own young men carries it out. The narrator draws no comparison. Also: the Amalekite never used the phrase
+*Yahweh's anointed*; he said *I … killed him* (1:10), and David's sentence quotes him with the title added, *I have
+slain Yahweh's anointed* (1:16). Source: stored WEB 1 Samuel 22:17–18; 2 Samuel 1:10, 14–16. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
