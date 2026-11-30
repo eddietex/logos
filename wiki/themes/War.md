@@ -1136,6 +1136,17 @@ David *killed them with a great slaughter*, *makkâ ḡǝḏôlâ*, the phrase u
 18:5–11 and 18:27–29, David's victory is followed at once by Saul's spear. See [[Michal Helps David Escape]]. Source:
 stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### Gilboa — 1 Samuel 31:1–10
+
+The book's last battle is narrated in a clause: *the Philistines fought against Israel; and the men of Israel fled …
+and fell down slain on Mount Gilboa* (31:1). Nothing is said of a muster, an inquiry, or a tactic. The Philistines
+*overtook* Saul and his sons (*wayyaḏbəqû*, 31:2, WLC), the verb of Israel's pursuit at Michmash (14:22); the archers
+find Saul (31:3); the battle is *heavy* on him (*wattiḵbad*, 31:3, WLC). The aftermath is a war's ordinary business,
+stripping the slain, taking the king's head and armor, and occupying the abandoned cities (31:7–10), and it reverses
+Elah, where Israel's champion took the Philistine's head and armor (17:51, 54). See [[The Death of Saul and His Sons]]
+and [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]]. Source: stored WEB 1 Samuel 14:22; 17:51, 54;
+31:1–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; the pursuit, the battle from twilight to evening, and the camels.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–4, 11; the Philistine muster at Aphek and review of the troops;
@@ -1379,6 +1390,7 @@ stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebre
 - [[Samson Against the Philistines at Lehi]] — Judges 15:4–16; the foxes, the slaughter, and the jawbone.
 - [[Samson at Gaza]] — Judges 16:2–3; an ambush at the city gate, escaped at midnight.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2–15; the Philistine muster and Israel's scattering.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–10; the rout on Gilboa and its aftermath.
 
 ## Related themes
 

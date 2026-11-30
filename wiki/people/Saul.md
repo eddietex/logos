@@ -592,6 +592,39 @@ and unleavened bread, and walks back out into the night (28:23–25). See [[Saul
 Source: stored WEB 1 Samuel 9:2; 15:28; 16:7; 19:17, 24; 22:18; 28:3–25. 1 Chronicles 10:13–14 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Gilboa — 1 Samuel 31:1–13
+
+The battle Samuel foretold is told in one clause: the Philistines fight, Israel flees and falls *slain on Mount Gilboa*
+(31:1). The Philistines *overtook* Saul and his sons (*wayyaḏbəqû*, the verb of Israel's pursuit at Michmash, 14:22,
+WLC) and kill Jonathan, Abinadab, and Malchishua (31:2). *The battle went hard against Saul*, literally was *heavy* on
+him (*wattiḵbad*, WLC), and the archers find him; *he was greatly distressed by reason of the archers* (31:3), a verb
+(*ḥîl*) that leaves open whether he is wounded or afraid. His last words are an order to his armor bearer: *Draw your
+sword, and thrust me through with it, lest these uncircumcised come and thrust me through, and abuse me!* The man
+*would not; for he was terrified*, and *Saul took his sword, and fell on it* (31:4). The armor bearer follows him, and
+the narrator sums up: *So Saul died, and his three sons, and his armor bearer, and all his men, that same day
+together* (31:5–6).
+
+He is the one who says *these uncircumcised*, as Jonathan (14:6) and David (17:26, 36) had; the word he fears,
+*hiṯʿallēl*, *abuse*, is the one the Philistine priests used of Yahweh's dealings with Egypt (6:6). The next day the
+Philistines find him, cut off his head, strip off his armor, send the news round their land *to the house of their
+idols*, put the armor *in the house of the Ashtaroth*, and fasten his body to the wall of Beth Shan (31:8–10), as
+David had beheaded Goliath and kept his armor (17:51, 54). The men of Jabesh Gilead, whom he rescued in his first
+victory (11:1–11), go all night, take down his body and his sons', burn them, and bury the bones *under the tamarisk
+tree in Jabesh*, the tree he once held court under at Gibeah (22:6), and fast seven days (31:11–13).
+
+The chapter speaks no verdict and does not name Yahweh. 1 Chronicles 10:13–14 adds one: *So Saul died for his
+trespass … and didn't inquire of Yahweh. Therefore he killed him* (WEB checked; not yet ingested). 2 Samuel 1:6–10
+gives an Amalekite's contradictory account, in which Saul, *leaning on his spear*, asks the Amalekite to kill him
+(WEB checked; not yet ingested). Both are recorded, not resolved; see
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]] and
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. See also [[The Death of Saul and His Sons]],
+[[In One Day - The Sons of Eli and the Sons of Saul]], [[Draw Your Sword - The Deaths of Abimelech and Saul]],
+[[Lest They Abuse Me - Hitallel from Egypt to Gilboa]], [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]],
+and [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]].
+
+Source: stored WEB 1 Samuel 6:6; 11:1–11; 14:6, 22; 17:26, 36, 51, 54; 22:6; 31:1–13. 2 Samuel 1:6–10 and 1 Chronicles
+10:13–14 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -674,9 +707,16 @@ Source: stored WEB 1 Samuel 9:2; 15:28; 16:7; 19:17, 24; 22:18; 28:3–25. 1 Chr
   [[Saul and the Medium at Endor]].
 - Not present; named by Achish as David's former master, *Saul the king of Israel*, and as the lord David might
   reconcile himself to *with the heads of these men* — 29:3–5, 10, [[The Philistines Send David Away]].
+- Overtaken by the Philistines on Gilboa; his three sons killed; distressed by the archers; refused by his armor bearer,
+  falls on the sword; dies with his sons, his armor bearer, and all his men *that same day together*; beheaded and
+  stripped the next day, his armor put in the house of the Ashtaroth and his body fastened to the wall of Beth Shan;
+  taken down by the men of Jabesh Gilead, burned, and buried under the tamarisk — 31:1–13,
+  [[The Death of Saul and His Sons]].
 
 
 ## Appears in
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; overtaken on Gilboa, falls on the sword, beheaded and displayed
+  at Beth Shan, recovered and buried by Jabesh Gilead.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–5, 10; not present; *the servant of Saul the king of Israel*;
   David's *lord*, in the princes' fear and in Achish's dismissal; named in the women's song.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3–25; camps at Gilboa, unanswered by Yahweh, disguised at Endor by
@@ -756,6 +796,8 @@ Source: stored WEB 1 Samuel 9:2; 15:28; 16:7; 19:17, 24; 22:18; 28:3–25. 1 Chr
 - [[Judah]] — whose *She is more righteous than I* (Genesis 38:26) Saul's confession resembles (24:17)
 - [[The Medium of Endor]] — the woman he visits disguised by night at Endor, swears immunity to by Yahweh, and eats his
   last meal from (28:7–25)
+- [[Abinadab (son of Saul)]] — his son, killed with him on Gilboa (31:2)
+- [[Saul's Armor Bearer (at Gilboa)]] — who refuses to kill him and dies with him (31:4–5)
 
 
 ## Themes associated
@@ -794,3 +836,5 @@ Source: stored WEB 1 Samuel 9:2; 15:28; 16:7; 19:17, 24; 22:18; 28:3–25. 1 Chr
 - [[Life and Death]]
 - [[Light and Darkness]]
 - [[Mourning and Lament]]
+- [[Burial and the Grave]]
+- [[Circumcision]]

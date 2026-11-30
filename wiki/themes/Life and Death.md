@@ -1068,6 +1068,17 @@ persuade the strengthless king to eat before going out to die. See
 [[My Life in My Hand - Jephthah, David, and the Medium of Endor]]. Source: stored WEB 1 Samuel 28:3, 13–21. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### *So Saul died … that same day together* — 1 Samuel 31:1–6
+
+Samuel's *tomorrow you and your sons will be with me* (28:19) is carried out in six verses. Israel *fell down slain*
+(31:1); three sons are killed (31:2); Saul asks to be killed so as not to be taken alive, *lest these uncircumcised
+come … and abuse me*, and when refused takes his own life (31:4); his armor bearer *died with him* (*wayyāmāṯ ʿimmô*,
+31:5, WLC), as Samuel had said *with me* (*ʿimmî*, 28:19, WLC). The narrator closes with the summary: *So Saul died,
+and his three sons, and his armor bearer, and all his men, that same day together* (31:6). The text does not judge
+the self-killing; 2 Samuel 1:6–10 gives a different account of the death (not yet ingested). See
+[[The Death of Saul and His Sons]] and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
+Source: stored WEB 1 Samuel 31:1–13. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 13–15, 19–21; Samuel's death recalled; *ʾĕlōhîm* coming up out of
   the earth; *Why have you disturbed me?*; *tomorrow you and your sons will be with me*; *I have put my life in my
@@ -1572,6 +1583,7 @@ persuade the strengthless king to eat before going out to die. See
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:5–6; the dead brother's name continued.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:18–19; *shall I die of thirst*; *his spirit came again, and he revived*.
 - [[The Birth of Obed]] — Ruth 4:15; *a restorer of life* (*mēšîḇ nep̄eš*) for the woman Yahweh *brought home again empty*.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; Saul, his sons, his armor bearer, and his men die *that same day together*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

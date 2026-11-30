@@ -368,6 +368,16 @@ Philistines' hand, *and tomorrow you and your sons will be with me* (28:16–19)
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 15:28; 28:6,
 15–19.
 
+### Dead Samuel's oracle fulfilled — 1 Samuel 31:1–6
+
+*Yahweh will deliver Israel also with you into the hand of the Philistines; and tomorrow you and your sons will be
+with me* (28:19). The fulfilment is narrated without reference to the oracle: Israel falls, three sons die, and *Saul
+died … that same day together* (31:1–6). The chapter does not say *according to the word of Yahweh*; the reader
+supplies it. As at Aphek, where the man of God's sign was fulfilled in a battle that killed both of Eli's sons *in one
+day* (2:34; 4:11), the prophetic word in 1 Samuel closes over a house in battle. See
+[[The Death of Saul and His Sons]] and [[In One Day - The Sons of Eli and the Sons of Saul]]. Source: stored WEB
+1 Samuel 2:34; 4:11; 28:19; 31:1–6.
+
 ## Key passages
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15–19; dreams, Urim, and prophets silent; dead Samuel repeats the
   torn-kingdom oracle naming David and foretells Gilboa.
@@ -627,6 +637,7 @@ Philistines' hand, *and tomorrow you and your sons will be with me* (28:16–19)
 - [[A Prophet Like Moses]] — Deuteronomy 18:9–22; the prophet like Moses instead of the diviners, and the test of the word that does not happen.
 - [[Deborah and Barak]] — Judges 4:4–14; *a prophetess* who judges, sends Barak, and foretells *a woman's hand*.
 - [[Jael and Sisera]] — Judges 4:21–22; Deborah's *woman's hand* fulfilled by Jael.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; *tomorrow you and your sons will be with me* fulfilled.
 
 ## Related themes
 

@@ -314,6 +314,15 @@ simply attributes the speech to *Samuel*. See [[Saul and the Medium at Endor]],
 Source: stored WEB 1 Samuel 2:19; 15:27–28, 35; 19:24; 25:1; 28:3, 11–20. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### The sentence carried out — 1 Samuel 31:1–6
+
+Samuel does not appear in the last chapter, but it carries out his last word: *Yahweh will deliver Israel also with
+you into the hand of the Philistines; and tomorrow you and your sons will be with me* (28:19). Israel falls on Gilboa,
+and *Saul died, and his three sons … that same day together* (31:1, 6). The first word Yahweh gave him, the
+sentence on Eli's house delivered as a boy (3:11–18), was fulfilled in a Philistine battle in which a father and his sons died the
+same day (4:11, 18); so is his last. See [[The Death of Saul and His Sons]] and
+[[In One Day - The Sons of Eli and the Sons of Saul]]. Source: stored WEB 1 Samuel 3:11–18; 4:11, 18; 28:19; 31:1–6.
+
 ## Timeline / key events
 
 - Born after Hannah's vow; named *because I have asked him of Yahweh* — 1 Samuel 1:20.
@@ -340,8 +349,10 @@ Source: stored WEB 1 Samuel 2:19; 15:27–28, 35; 19:24; 25:1; 28:3, 11–20. He
 - Death and burial in Ramah recalled; brought up at Endor *covered with a robe*; rebukes Saul, names *even to David*,
   cites Amalek, and foretells tomorrow's defeat and death for Saul and his sons — 28:3, 11–20,
   [[Saul and the Medium at Endor]].
+- Not present; his sentence of 28:19 fulfilled on Gilboa — 31:1–6, [[The Death of Saul and His Sons]].
 
 ## Appears in
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; not present; his sentence on Saul and his sons fulfilled.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 11–20; death recalled; appears *covered with a robe*, repeats the
   torn-kingdom sentence naming David, cites Amalek, and foretells Gilboa.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:1; dies, mourned by all Israel, and buried *at his house at Ramah*.

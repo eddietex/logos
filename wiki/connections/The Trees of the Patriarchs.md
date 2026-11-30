@@ -33,6 +33,8 @@ tags: [connection]
   which you shall make for yourselves."* — [[Judges, Worship, and Difficult Cases]]
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *Saul was sitting in Gibeah, under the tamarisk tree in Ramah, with his
   spear in his hand*.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:13; Saul's bones buried *under the tamarisk tree in Jabesh*. See
+  [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]].
 - **Hosea 4:13; Isaiah 1:29; 57:5; Ezekiel 6:13** — the prophets on worship *"under every green
   tree"*.
 
@@ -198,5 +200,6 @@ Abraham's planted tamarisk at Beersheba (Genesis 21:33) and the tamarisk at Jabe
 (1 Samuel 31:13). It belongs with the trees in this thread under which someone rules or judges: Deborah under her palm
 (Judges 4:5), Saul earlier *under the pomegranate tree* at Gibeah (14:2). Abraham planted his tamarisk and *called there
 on the name of Yahweh*; Saul sits under his and sentences Yahweh's priests to death (22:16–18). Saul appears under the
-tamarisk twice, once holding court and once buried. See [[Saul Kills the Priests of Nob]]. Source: stored WEB
+tamarisk twice, once holding court and once buried. See [[Saul Kills the Priests of Nob]],
+[[The Death of Saul and His Sons]], and [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]]. Source: stored WEB
 Genesis 21:33; Judges 4:5; 1 Samuel 14:2; 22:6, 16–18; 31:13. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

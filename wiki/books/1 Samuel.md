@@ -5,7 +5,7 @@ genre: Historical narrative — the passage from the last judges to the first ki
 author: Anonymous; the book names no author. A rabbinic tradition (Bava Batra 14b, recalled not verified) credits Samuel with part of it; 1 Samuel 25:1 records his death
 canonical_order: 9
 tags: [book]
-status: in-progress
+status: complete
 ---
 # 1 Samuel
 
@@ -610,6 +610,24 @@ enriches (27:10; 30:29), and had not inquired of Yahweh. See
 [[Half to the Fighters - Numbers 31 and David's Statute at Ziklag]], and
 [[A Blessing for You - The Gift Called Berakah]].
 
+[[The Death of Saul and His Sons]] (31:1–13) ends the book on [[Gilboa]], with the sentence of 28:19 carried out.
+[[The Philistines]] rout Israel and kill [[Jonathan (son of Saul)]], [[Abinadab (son of Saul)]], and [[Malchishua]]
+(31:1–2). The archers find Saul, *greatly distressed*; he asks his armor bearer to *Draw your sword, and thrust me
+through with it, lest these uncircumcised come … and abuse me!*, and when the man *would not; for he was terrified*,
+Saul *took his sword, and fell on it*, and the armor bearer dies with him (31:3–5): *So Saul died, and his three sons,
+and his armor bearer, and all his men, that same day together* (31:6). Israelites across the valley and beyond
+[[The Jordan]] abandon their cities to the Philistines (31:7). The next day the Philistines cut off Saul's head, strip
+his armor, send the news *to the house of their idols*, put the armor *in the house of the Ashtaroth*, and fasten his
+body to the wall of [[Beth Shean]] (31:8–10). The valiant men of [[Jabesh Gilead]], the town his first victory saved
+(11:1–11), go all night, take the bodies down, burn them, bury the bones *under the tamarisk tree in Jabesh*, and fast
+seven days (31:11–13). No word of Yahweh and no verdict is spoken; the verdict is the Chronicler's (1 Chronicles
+10:13–14). The book that began with Eli's two sons dying *in one day* at Aphek (2:34; 4:11) ends with Saul and his sons
+dying *that same day together*. See [[In One Day - The Sons of Eli and the Sons of Saul]],
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
+[[Lest They Abuse Me - Hitallel from Egypt to Gilboa]], [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]],
+[[The Head and the Armor - Goliath at Elah and Saul at Gilboa]], and
+[[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -678,7 +696,7 @@ merge, or reorder them freely.
 - [x] [[Saul and the Medium at Endor]] — 1 Samuel 28:3–25
 - [x] [[The Philistines Send David Away]] — 1 Samuel 29:1–11
 - [x] [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–31
-- [ ] The Death of Saul and His Sons — 1 Samuel 31:1–13
+- [x] [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13
 
 ## Key themes
 - [[Barrenness]] — *Yahweh had shut up her womb* (1:5–6)
@@ -906,6 +924,11 @@ merge, or reorder them freely.
 - [[Mourning and Lament]] and [[Faith]] — weeping *until they had no more power to weep*; *David strengthened himself in Yahweh his God* (30:4–6)
 - [[Wealth and Possessions]], [[Brotherhood]], and [[Law and Obedience]] — *my brothers*; *they shall share alike*; *a statute and an ordinance for Israel* (30:22–25)
 - [[Compassion and Mercy]] and [[Slavery and Servitude]] — the abandoned Egyptian slave fed, revived, and sworn safe from his master (30:11–15)
+- [[War]] and [[Life and Death]] — Israel flees and falls on Gilboa; *So Saul died, and his three sons … that same day together* (31:1–6)
+- [[Prophecy and Vision]] and [[Judgment]] — Samuel's *tomorrow you and your sons will be with me* fulfilled, with no verdict spoken (28:19; 31:6)
+- [[Circumcision]] and [[Idolatry]] — *lest these uncircumcised come … and abuse me*; the armor *in the house of the Ashtaroth* (31:4, 9–10)
+- [[Land and Sojourning]] — *they abandoned the cities and fled; and the Philistines came and lived in them* (31:7)
+- [[Burial and the Grave]] and [[Mourning and Lament]] — the bodies taken from the wall, burned, buried *under the tamarisk*, and seven days of fasting (31:12–13)
 
 ## Key people
 - [[Samuel]]
@@ -973,6 +996,8 @@ merge, or reorder them freely.
 - [[The Medium of Endor]] — unnamed *woman who has a familiar spirit* at Endor; unmasks the disguised Saul when Samuel appears, then slaughters a fattened calf and bakes unleavened bread for the collapsed king (28:7–25)
 - [[Egyptian Servant (of the Amalekite raid)]] — Amalekite's slave abandoned sick in the field; fed and revived, he guides David to the raiders on an oath not to be handed back (30:11–16)
 - [[The Cherethites]] — southern people whose part of the Negev Amalek raided (30:14); later David's guard
+- [[Abinadab (son of Saul)]] — killed on Gilboa with Jonathan and Malchishua; absent from the list of 14:49 (31:2)
+- [[Saul's Armor Bearer (at Gilboa)]] — refuses to kill Saul, *for he was terrified*, and dies with him (31:4–6)
 
 ## Key places
 - [[Shiloh]]
@@ -1043,3 +1068,6 @@ merge, or reorder them freely.
 - [[Aphek]] and [[Jezreel]] — the Philistine muster where David is sent away, and Israel's camp *by the spring which is in Jezreel* (29:1, 11)
 - [[The Brook Besor]] — where two hundred stay behind and the statute of shared plunder is made (30:9–10, 21–25)
 - [[Ziklag]] and [[The Negev]] — burned by Amalek; *the South of the Cherethites … of Judah … of Caleb* (30:1, 14)
+- [[Gilboa]] — *Mount Gilboa*, where Israel falls and Saul and his sons are found (31:1, 8)
+- [[Beth Shean]] — *the wall of Beth Shan*, where the Philistines fasten Saul's body (31:10, 12)
+- [[Jabesh Gilead]] — whose valiant men recover the bodies and bury the bones under the tamarisk (31:11–13)

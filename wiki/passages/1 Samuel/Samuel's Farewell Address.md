@@ -262,7 +262,7 @@ two traditions differ; the text does not choose.
 - **You will be consumed, both you and your king.** *Gam-ʾattem gam-malkəḵem tissāp̄û* (25, WLC). *Sāp̄â* in the
   Niphal is the word of the warnings at Sodom, *lest you be consumed* (Genesis 19:15, 17), and at Korah's tents
   (Numbers 16:26) (stored WEB; WLC). The speech's last word puts the king under the same sentence as the people.
-  The book ends with Saul and his sons dead on Gilboa (31:1–6, stored WEB; not yet ingested); whether verse 25 is
+  The book ends with Saul and his sons dead on Gilboa (31:1–6; see [[The Death of Saul and His Sons]]); whether verse 25 is
   meant to anticipate that, the text does not say.
 
 **How it connects.** The pericope closes the section that began in [[Israel Asks for a King]] and ran through

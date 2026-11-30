@@ -11,10 +11,10 @@ tags: [connection]
   Abimelech's head, and broke his skull. Then he called hastily to the young man his armor bearer, and
   said to him, "Draw your sword, and kill me, that men not say of me, 'A woman killed him.' His young man
   thrust him through, and he died."* (stored WEB)
-- **1 Samuel 31:4** — *Then Saul said to his armor bearer, "Draw your sword, and thrust me through with
+- [[The Death of Saul and His Sons]] — **1 Samuel 31:4** — *Then Saul said to his armor bearer, "Draw your sword, and thrust me through with
   it, lest these uncircumcised come and thrust me through, and abuse me!" But his armor bearer would
   not; for he was terrified. Therefore Saul took his sword, and fell on it.* (WEB checked at
-  bible-api.com, 2026-11-15; not yet ingested)
+  bible-api.com, 2026-11-15; now ingested, stored WEB)
 
 ## Analysis
 
@@ -52,3 +52,14 @@ wording and does not claim more.
 Sources: stored WEB Judges 8:20; 9:53–54; 1 Samuel 31:4 and 2 Samuel 11:21 checked at bible-api.com
 (WEB), 2026-11-15; Hebrew WLC (OpenScriptures morphhb, `Judg.xml`, `1Sam.xml`), 2026-11-15. 1 Samuel 31:3
 is cited from memory and not checked.
+
+### 1 Samuel 31 now ingested — correction to the table
+
+The table above gave Saul's wound as *wounded by archers (31:3, not checked)*. The stored WEB reads *he was greatly
+distressed by reason of the archers* (31:3), and the Hebrew *wayyāḥel məʾōḏ* (WLC), from *ḥîl*, *writhe*, does not
+say he was hit: the verb is used of pain and of fear. The row should read *found by the archers; greatly distressed*.
+The rest stands. The armor bearer's refusal is given a reason, *kî yārēʾ məʾōḏ*, *for he was terrified* (31:4, WLC),
+where Abimelech's young man is given none; and Saul's attendant then falls on his own sword *and died with him*
+(31:5), which Abimelech's does not. See [[The Death of Saul and His Sons]],
+[[Saul's Armor Bearer (at Gilboa)]], and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
+Sources: stored WEB 1 Samuel 31:3–5; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

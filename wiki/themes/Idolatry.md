@@ -690,6 +690,17 @@ Saul seeks *a woman who has a familiar spirit* (*ʾēšeṯ baʿălaṯ-ʾôḇ*
 7–14; Leviticus 19:31; 20:6, 27; Deuteronomy 18:10–11; 1 Chronicles 10:13–14 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The house of their idols, the house of the Ashtaroth — 1 Samuel 31:9–10
+
+The Philistines send the news of Saul's death *to the house of their idols* (*bêṯ ʿăṣabbêhem*, 31:9, WLC), and put his
+armor *in the house of the Ashtaroth* (31:10). *ʿĀṣāḇ* occurs here for the first time in the WLC files checked; at
+2 Samuel 5:21 the Philistines abandon *their idols* on the field and David carries them off (WLC). The Ashtaroth are
+the goddesses Israel put away at Samuel's word (7:3–4). 1 Chronicles 10:10 has the head *in the house of Dagon* (WEB
+checked; not yet ingested), returning the story to the god who fell before the ark (5:3–4). See
+[[The Death of Saul and His Sons]], [[Ashtoreth (deity)]], and [[Dagon]]. Source: stored WEB 1 Samuel 5:3–4; 7:3–4;
+31:9–10. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ## Key passages
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 7–14; Saul consults a medium (*ʾôḇ*) at Endor after purging mediums
   and wizards from Israel, swearing *As Yahweh lives* to shield her.
@@ -846,6 +857,7 @@ Saul seeks *a woman who has a familiar spirit* (*ʾēšeṯ baʿălaṯ-ʾôḇ*
 - [[Laws for Going to War]] — Deuteronomy 20:18; *ḥērem* so that the nations *"not teach you to follow all their abominations"*.
 - [[The Song of Deborah]] — Judges 5:8; *they chose new gods. Then war was in the gates*.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10, 21; the Baals and the Ashtaroth; *tōhû*.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:9–10; the news sent to *the house of their idols*; the armor in *the house of the Ashtaroth*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

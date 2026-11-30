@@ -495,6 +495,7 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 - [[The Twelve Spies]] — Numbers 13:29; Canaanites along its side
 - [[The Song of Deborah]] — Judges 5:17; *Gilead lived beyond the Jordan*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; some Hebrews cross it to Gad and Gilead.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:7; Israelites *beyond the Jordan* abandon their cities to the Philistines.
 
 ## Related places
 
@@ -513,3 +514,5 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 - **Seven days of mourning for Jacob** at the threshing floor of Atad, *beyond* it — Genesis 50:10–11
 - Two tribes ask not to cross; the condition is that they will (5, 19, 21, 29, 32). See [[Reuben, Gad, and the Land Beyond the Jordan]].
 - Gideon and the three hundred cross after the kings of Midian — Judges 8:4, [[Ephraim, Succoth, and Penuel]]
+- After Gilboa, *those who were beyond the Jordan* abandon their cities, and the Philistines live in them — 1 Samuel 31:7,
+  [[The Death of Saul and His Sons]]

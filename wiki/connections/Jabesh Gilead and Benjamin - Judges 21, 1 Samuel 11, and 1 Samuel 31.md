@@ -13,7 +13,7 @@ tags: [connection]
 - [[Saul Rescues Jabesh Gilead]] — **1 Samuel 11:1–15** *(now ingested; stored WEB)* — Nahash the Ammonite besieges
   *Jabesh Gilead*; *the messengers came to Gibeah of Saul* (4); Saul cuts a yoke of oxen in pieces and
   sends them through Israel, and *they came out as one man* (7); Jabesh is *rescued* (9–11).
-- **1 Samuel 31:11–13** *(not yet ingested; WEB checked at bible-api.com)* — *When the inhabitants of
+- [[The Death of Saul and His Sons]] — **1 Samuel 31:11–13** *(now ingested; stored WEB)* — *When the inhabitants of
   Jabesh Gilead heard what the Philistines had done to Saul, all the valiant men arose, went all night, and
   took the body of Saul and the bodies of his sons from the wall of Beth Shan … They took their bones and
   buried them under the tamarisk tree in Jabesh, and fasted seven days.*
@@ -62,3 +62,14 @@ that did not come and last to men who would not accept the king. The *as one man
 confirmed in the WLC (*kəʾîš ʾeḥāḏ*), as are the elders' messengers sent *to all the borders of Israel* (11:3),
 the phrase of Judges 19:29. 1 Samuel 11 still never mentions Judges 21, and the wiki's reading remains a reading.
 Sources: stored WEB Judges 19:29; 21:5; 1 Samuel 11:3, 7, 13; Hebrew WLC (OpenScriptures morphhb), 2026-11-18.
+
+### 1 Samuel 31 now ingested — the night march answered
+
+The burial is now in [[The Death of Saul and His Sons]]. Saul answered Jabesh's messengers with *Tomorrow, by the time
+the sun is hot, you will be rescued* and came on the camp *in the morning watch* (11:9, 11); the valiant men of Jabesh,
+*kol-ʾîš ḥayil*, answer the news of Saul by going *all night*, *kol-hallaylâ* (31:12, WLC), to take his body from the
+wall. The text gives no motive. 2 Samuel 2:5 calls it *this kindness*, *haḥeseḏ hazzeh* (WLC; WEB *this
+kindness to your lord* checked; not yet ingested). The Judges 21 bond remains a reading, as above. See also
+[[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]] and [[Lest They Abuse Me - Hitallel from Egypt to Gilboa]].
+Sources: stored WEB 1 Samuel 11:9, 11; 31:11–13. 2 Samuel 2:5 checked at bible-api.com (`translation=web`),
+2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

@@ -12,7 +12,7 @@ tags: [connection]
   to Jerusalem; but he put his armor in his tent* (54). Stored WEB.
 - [[David at Nob]] — **1 Samuel 21:9** — *Behold, the sword of Goliath the Philistine, whom you killed in the valley of
   Elah, is here wrapped in a cloth behind the ephod.* Stored WEB.
-- **1 Samuel 31:4, 9–10** (not yet ingested) — *Therefore Saul took his sword, and fell on it* (4); *They cut off his
+- [[The Death of Saul and His Sons]] — **1 Samuel 31:4, 9–10** — *Therefore Saul took his sword, and fell on it* (4); *They cut off his
   head, stripped off his armor, and sent into the land of the Philistines all around, to carry the news to the house of
   their idols, and to the people* (9); *They put his armor in the house of the Ashtaroth, and they fastened his body to
   the wall of Beth Shan* (10). Stored WEB.
@@ -57,9 +57,21 @@ later goes into the Ashtaroth's.
 ## Significance
 
 The parallel is in the narrative and the vocabulary. The text does not say that Saul's death answers Goliath's or
-draw the comparison itself; the wiki records the shared words and sequence. It will be revisited when 1 Samuel 31 is
+draw the comparison itself; the wiki records the shared words and sequence. It is revisited below now that 1 Samuel 31 is
 ingested. See [[Goliath]], [[Saul]], [[War]], and [[Draw Your Sword - The Deaths of Abimelech and Saul]].
 
 Sources: stored WEB Judges 7:25; 1 Samuel 5:4; 13:22; 17:49–54; 21:9; 31:4, 9–10. Hebrew from the Westminster Leningrad
 Codex (OpenScriptures morphhb), files `Gen` through `2Sam` and `Ruth`, downloaded 2026-11-21; occurrence claims cover
 those files only. 1 Chronicles 10:10 as recorded on [[Dagon Fallen - Samson's Pillars and the Ark in Ashdod]].
+
+### 1 Samuel 31 now ingested — the stripping and the news
+
+The chapter is now in [[The Death of Saul and His Sons]], and two further points show in the stored text. The armor
+is *stripped*, *wayyap̄šîṭû* (31:9, WLC), the verb used when Jonathan *stripped himself of the robe* and gave it with
+his sword and bow to David (18:4) and when Saul *stripped off his clothes* at Naioth (19:24). And the news is carried
+*to the house of their idols*, *ləḇaśśēr* (31:9, WLC), the verb of the runner who brought Eli the news of Aphek (4:17).
+Goliath's head went to Jerusalem (17:54); Saul's, by 1 Chronicles 10:10, went to the house of Dagon (WEB checked; not
+yet ingested), the god whose own head lay on the threshold at Ashdod (5:4). 1 Samuel 31 itself says only that they cut
+it off (31:9). See also [[Lest They Abuse Me - Hitallel from Egypt to Gilboa]]. Sources: stored WEB 1 Samuel 4:17;
+5:4; 17:54; 18:4; 19:24; 31:9. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.

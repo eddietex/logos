@@ -11,7 +11,7 @@ tags: [place]
 
 The Philistines camp at [[Shunem]] and Saul on [[Gilboa]] (28:4); in the next chapter Israel is *by the spring which is
 in Jezreel* and the Philistines go up from [[Aphek]] *to Jezreel* (29:1, 11). The valley where Gideon routed Midian
-(Judges 7) is where Saul will fall (31:1, stored WEB; not yet ingested). See [[The Philistines Send David Away]] and
+(Judges 7) is where Saul will fall (31:1; see [[The Death of Saul and His Sons]]). See [[The Philistines Send David Away]] and
 [[Saul and the Medium at Endor]]. Source: stored WEB 1 Samuel 28:4; 29:1, 11; 31:1.
 
 ### Lying along the valley — Judges 7:12
@@ -53,6 +53,8 @@ Source: stored WEB Joshua 17:14–18.
 
 ## Appears in
 
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:7; probably *the valley* beyond which Israel abandons its cities (not
+  named).
 - [[The Philistines Send David Away]] — 1 Samuel 29:1, 11; Israel by the spring in Jezreel; the Philistines go up to it.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:4; the Philistines at Shunem, Saul on Gilboa.
 - [[The Dream of the Barley Loaf]] — Judges 7:12; the eastern army lying along the valley.
@@ -70,3 +72,5 @@ Source: stored WEB Joshua 17:14–18.
 - Gideon's army reduced to three hundred, above Midian's camp — [[Gideon's Three Hundred]] (Judges 7:1–8).
 - Gideon and Purah overhear the dream at the camp's edge — [[The Dream of the Barley Loaf]] (Judges 7:9–15).
 - The geography of the request in [[The Children of Joseph Ask for More]]; no battle is narrated.
+- Probably *the valley* of 1 Samuel 31:7, across which Israelites abandon their cities after Gilboa (the text does not
+  name it) — [[The Death of Saul and His Sons]].

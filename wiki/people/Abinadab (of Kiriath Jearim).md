@@ -21,7 +21,7 @@ the sons of Abinadab* (2 Samuel 6:3, WEB checked at bible-api.com; WLC *baggiḇ
 Ahio are brothers of Eleazar or the name stands for the household is not stated.
 
 **Name.** *ʾĂḇînāḏāḇ*, conventionally *my father is noble* or *generous*. Two other men in 1 Samuel bear it,
-Jesse's second son (16:8) and a son of Saul (31:2, stored WEB; not yet ingested); hence the qualifier.
+Jesse's second son (16:8) and [[Abinadab (son of Saul)]] (31:2); hence the qualifier.
 
 Source: stored WEB 1 Samuel 6:21–7:2; 16:8; 31:2. 2 Samuel 6:3 checked against the WEB at bible-api.com,
 2026-11-17. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.

@@ -312,6 +312,22 @@ women's song (29:3–5). Their verdict stands: *He shall not go up with us to th
 back and the Philistines *went up to Jezreel* (29:11). See [[The Philistines Send David Away]] and
 [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Gilboa — 1 Samuel 31:1–13
+
+*The Philistines fought against Israel* (31:1), and the book's last battle is theirs. They overtake Saul and his sons,
+kill Jonathan, Abinadab, and Malchishua, and their archers find Saul (31:2–3). Saul fears them as *these
+uncircumcised* who will *abuse* him (31:4). When Israel abandons the cities *on the other side of the valley* and
+*beyond the Jordan*, *the Philistines came and lived in them* (31:7). The next day they strip the slain, cut off Saul's
+head, strip his armor, and *sent into the land of the Philistines all around, to carry the news to the house of their
+idols, and to the people* (31:9), *ləḇaśśēr*, the verb of the messenger who brought Eli the news of Aphek (4:17, WLC).
+The armor goes *in the house of the Ashtaroth*; the body is fastened to the wall of Beth Shan (31:10). 1 Chronicles
+10:10 puts the head *in the house of Dagon* (WEB checked; not yet ingested). The book that opened its Philistine wars
+with the ark taken at Aphek (4:11) closes them with Israel's king on a Philistine wall. See
+[[The Death of Saul and His Sons]] and [[In One Day - The Sons of Eli and the Sons of Saul]].
+
+Source: stored WEB 1 Samuel 4:11, 17; 31:1–10. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`),
+2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -344,9 +360,11 @@ back and the Philistines *went up to Jezreel* (29:11). See [[The Philistines Sen
   Israel and Israel's army into their hand — 1 Samuel 28:4–5, 15, 19. [[Saul and the Medium at Endor]]
 - Muster at Aphek; their princes refuse to let David fight with them and he is sent home; they go up to Jezreel —
   1 Samuel 29:1–11. [[The Philistines Send David Away]]
+- Defeat Israel on Gilboa; kill Saul's three sons; occupy the abandoned cities; behead Saul, send the news to their idols' house, put his armor in the house of the Ashtaroth, and fasten his body to the wall of Beth Shan — 1 Samuel 31:1–10.
 
 
 ## Appears in
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–10; win on Gilboa, occupy the abandoned cities, and display Saul's head, armor, and body.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16; not present; Amalek's plunder taken *out of the land of the Philistines*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–11; muster at Aphek; the princes' *What about these Hebrews?*;
   David refused and sent home; they go up to Jezreel.

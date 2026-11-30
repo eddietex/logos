@@ -1178,6 +1178,14 @@ and recites a father who *"lived there"* in Egypt, *wayyāgor*, as a sojourner (
 12:10, WLC). The prayer that closes the chapter asks blessing on *"the ground which you have given
 us"* (15). See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:1–15; Genesis 12:10.
 
+### *The Philistines came and lived in them* — 1 Samuel 31:7
+
+After Gilboa, Israelites *on the other side of the valley* and *beyond the Jordan* *abandoned the cities and fled; and
+the Philistines came and lived in them* (31:7). Joshua's farewell had recalled *cities which you didn't build, and you
+live in them* (Joshua 24:13). The first king's last battle ends with the gift running backward: Israel leaves cities
+and others live in them. The narrator draws no comparison. See [[The Death of Saul and His Sons]]. Source: stored WEB
+Joshua 24:13; 1 Samuel 31:7.
+
 ## Key passages
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–7; flight out of *all the borders of Israel* into Philistia
   for sixteen months; Achish's grant of Ziklag, belonging *to the kings of Judah to this day*.
@@ -1665,6 +1673,7 @@ us"* (15). See [[First Fruits and the Tithe Declaration]]. Source: stored WEB De
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:1–15; *"I have come to the land"*; the sojourning father; blessing asked on the ground.
 - [[Judah Goes Up First]] — Judges 1:1–3; the land already *delivered*, and each tribe's lot still to be taken.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:12–21; Achsah's springs, Caleb's Hebron, the valley and Jerusalem not possessed.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:7; Israel abandons its cities, and the Philistines live in them.
 
 ## Related themes
 

@@ -1233,6 +1233,16 @@ Philistines' hand, *and tomorrow you and your sons will be with me* (28:19). See
 [[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Samuel 15:27–28; 28:16–19. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### No verdict spoken — 1 Samuel 31:1–13
+
+The sentence of 28:16–19 is carried out on Gilboa, but the chapter that narrates it names no cause and does not name
+Yahweh: Saul dies, his sons die, his body is displayed and buried (31:1–13). The verdict is supplied elsewhere, by
+1 Chronicles 10:13–14: *So Saul died for his trespass which he committed against Yahweh … Therefore he killed him, and
+turned the kingdom over to David* (WEB checked; not yet ingested). 1 Samuel leaves the judgment to the earlier words
+of Samuel (13:13–14; 15:23, 26; 28:16–19). See [[The Death of Saul and His Sons]] and
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 13:13–14;
+15:23, 26; 28:16–19; 31:1–13. 1 Chronicles 10:13–14 checked at bible-api.com (`translation=web`), 2026-11-30.
+
 ## Key passages
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:16–19; Yahweh has become Saul's *adversary* (*ʿāreḵā*), confirming the
   Amalek sentence and delivering Israel, Saul, and his sons into the Philistines' hand.
@@ -1682,6 +1692,7 @@ Philistines' hand, *and tomorrow you and your sons will be with me* (28:19). See
 - [[Marriage Accusations and Sexual Offenses]] — Deuteronomy 22:13–30; the elders try the bride's case, and stoning at the father's door and the city gate.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:1–3; the righteous justified, the wicked condemned, and the beating capped at forty.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:7, 17; the lawsuit and the sign.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the sentence carried out, with no verdict spoken in the chapter.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

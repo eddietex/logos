@@ -111,6 +111,8 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 
 ## Appears in
 
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:9; the news of Saul's death sent *into the land of the Philistines all
+  around*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16; plunder taken *out of the land of the Philistines*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:11; David sent back *into the land of the Philistines*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 7, 11; David's sixteen-month refuge in *the land* / *country
@@ -169,3 +171,5 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
   months — 1 Samuel 27:1–11, [[David Among the Philistines at Ziklag]]
 - David, refused by the Philistine princes at Aphek, returns *into the land of the Philistines* — 1 Samuel 29:11,
   [[The Philistines Send David Away]]
+- The news of Saul's death sent round it, *to the house of their idols, and to the people* —
+  1 Samuel 31:9, [[The Death of Saul and His Sons]]

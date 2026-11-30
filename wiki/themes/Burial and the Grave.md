@@ -285,6 +285,18 @@ threat is reported carried out; the chapter records only flight, pursuit, and pl
 [[David Kills Goliath]]. Source: stored WEB Genesis 15:11; Deuteronomy 28:26; 1 Samuel 17:44–53. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-21.
 
+### Taken from the wall and buried under the tamarisk — 1 Samuel 31:10–13
+
+Goliath had promised David's flesh *to the birds of the sky* (17:44). Saul's body is fastened to the wall of Beth Shan
+(31:10), and the men of Jabesh Gilead go all night to take it down with his sons' bodies, *burned them there*, and
+*took their bones and buried them under the tamarisk tree in Jabesh* (31:12–13). Burning a body is otherwise a
+punishment in the books stored so far (Joshua 7:15, 25; Leviticus 20:14; 21:9); the text gives no reason here, and
+1 Chronicles 10:12 omits it. The bones do not stay: David later brings *the bones of Saul and the bones of Jonathan*
+to *the tomb of Kish his father* in Zela (2 Samuel 21:12–14, WEB checked; not yet ingested). See
+[[The Death of Saul and His Sons]] and [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]]. Source: stored WEB
+Leviticus 20:14; 21:9; Joshua 7:15, 25; 1 Samuel 17:44; 31:10–13. 2 Samuel 21:12–14 and 1 Chronicles 10:12 checked at
+bible-api.com (`translation=web`), 2026-11-30.
+
 ## Key passages
 
 - [[David Kills Goliath]] — 1 Samuel 17:44, 46; the birds of the sky and the beasts promised the dead, each side to the other.
@@ -413,6 +425,7 @@ threat is reported carried out; the chapter records only flight, pursuit, and pl
   Egyptians dead on the seashore"* (14:30), with no burial recorded. **The people who carry a man out of Egypt
   rather than bury him there accuse Moses of bringing them out to die unburied**
 - [[The Seventy Elders and the Quail]] — Numbers 11:33–34; the graves of craving.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:10–13; the bodies taken from the wall of Beth Shan, burned, and the bones buried under the tamarisk.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

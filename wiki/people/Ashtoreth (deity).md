@@ -13,7 +13,7 @@ tags: [person]
 and the Ashtaroth* (7:4). In Samuel's order the Ashtaroth are named beside *the foreign gods* in general. In the
 WLC files searched (Genesis through 2 Kings, Ruth, Psalms) lemma 6252 names the goddesses at Judges 2:13; 10:6;
 1 Samuel 7:3, 4; 12:10; 31:10, and otherwise the town *Ashtaroth*. At 31:10 the Philistines put Saul's armor
-*in the house of the Ashtaroth* (stored WEB; not yet ingested). See [[Samuel Judges Israel at Mizpah]].
+*in the house of the Ashtaroth*; see below. See [[Samuel Judges Israel at Mizpah]].
 Source: stored WEB 1 Samuel 7:3–4; 12:10; 31:10. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
 ### The Ashtaroth again — Judges 10:6
@@ -37,16 +37,29 @@ neither takes the bare name of the other.
 Source: stored WEB Judges 2:13. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb),
 2026-11-13.
 
+### The house of the Ashtaroth — 1 Samuel 31:10
+
+*They put his armor in the house of the Ashtaroth* (*bêṯ ʿaštārôṯ*, 31:10, WLC). The goddesses Israel put away at
+Samuel's word (7:3–4) receive Israel's king's armor as a trophy, in a house the text does not locate; the body is
+fastened to the wall of Beth Shan in the same verse. 1 Chronicles 10:10 has instead *the house of their gods*, and puts
+the head *in the house of Dagon* (WEB checked; not yet ingested). See [[The Death of Saul and His Sons]] and
+[[The Head and the Armor - Goliath at Elah and Saul at Gilboa]].
+
+Source: stored WEB 1 Samuel 7:3–4; 31:10. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`), 2026-11-30.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - **Judges 2:13** — Israel serves *Baal and the Ashtaroth*.
 - **1 Samuel 7:3–4** — put away at Samuel's word, with the Baals.
+- **1 Samuel 31:10** — Saul's armor put *in the house of the Ashtaroth* by the Philistines.
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
 - [[Israel's Repentance Under Ammon]] — Judges 10:6; first in the list of gods served.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:3–4; put away with *the foreign gods* and *the Baals*.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10; *the Baals and the Ashtaroth* in Israel's remembered confession.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:10; Saul's armor put in her house.
 
 ## Related people
 - [[Baal (deity)]] — named with her.

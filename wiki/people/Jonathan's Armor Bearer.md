@@ -10,8 +10,8 @@ tags: [person]
 The unnamed young man, *hannaʿar nōśēʾ ḵēlāyw*, *the young man who bore his armor* (1 Samuel 14:1, WLC), who goes
 over the pass with [[Jonathan (son of Saul)]]. He is never named, and he is the only other person who knows that
 Jonathan has gone (14:1, 3). Named here by his role and his master, so that the page cannot collide with Saul's
-armour-bearer (31:4–6, stored WEB; not yet ingested) or David's appointment as one (16:21, stored WEB; not yet
-ingested).
+armour-bearer, [[Saul's Armor Bearer (at Gilboa)]] (31:4–6), or David's appointment as one (16:21; see
+[[David Plays the Harp for Saul]]).
 
 ### Over the pass — 1 Samuel 14:1–23
 

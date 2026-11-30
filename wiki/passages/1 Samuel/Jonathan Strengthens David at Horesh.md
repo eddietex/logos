@@ -236,7 +236,7 @@ would-be second, dies (31:2).
 - Numbers 21:20; 23:28 — *the Jeshimon*, *the desert* — see [[The Hill of Hachilah]]
 - Psalm 54 — the Ziphites, by its superscription (recalled, not checked; not yet ingested)
 - Micah 5:2 — *small among the clans of Judah* (checked at bible-api.com; not yet ingested)
-- 1 Samuel 31:2 — Jonathan dies on Gilboa (stored WEB; not yet ingested)
+- [[The Death of Saul and His Sons]] (1 Samuel 31:2) — Jonathan dies on Gilboa
 
 ## Notes
 

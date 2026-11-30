@@ -185,6 +185,16 @@ of the second circumcision at Gilgal (Joshua 5:3) (WLC). Here it is cut from the
 [[A Bride-Price of Foreskins - Shechem, Saul, and David]]. Source: stored WEB Genesis 17:11–25; 34:14; Exodus 4:25;
 Joshua 5:3; 1 Samuel 14:6; 17:26, 36; 18:25–27. Hebrew WLC (OpenScriptures morphhb), 2026-11-28; 2 Samuel 3:14 in the WLC only.
 
+### *These uncircumcised* — 1 Samuel 31:4
+
+Saul's last words name his enemies by what they lack: *lest these uncircumcised* (*hāʿărēlîm hāʾēlleh*, WLC) *come and
+thrust me through, and abuse me!* (31:4). In 1 Samuel the word is Jonathan's at Michmash (*these uncircumcised*,
+14:6), David's of Goliath (17:26, 36), and finally Saul's (WLC). Jonathan and David used it with confidence that
+Yahweh would save; Saul uses it in fear of being taken alive. David's lament returns it: *lest the daughters of the
+uncircumcised triumph* (2 Samuel 1:20, WEB checked; not yet ingested). See [[The Death of Saul and His Sons]].
+Source: stored WEB 1 Samuel 14:6; 17:26, 36; 31:4. 2 Samuel 1:20 checked at bible-api.com (`translation=web`),
+2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 - [[David Marries Michal]] — 1 Samuel 18:25–27; a bride-price of a hundred Philistine foreskins; two hundred brought.
 - [[David Comes to the Camp]] — 1 Samuel 17:26, 36; *this uncircumcised Philistine*.
@@ -258,6 +268,7 @@ Joshua 5:3; 1 Samuel 14:6; 17:26, 36; 18:25–27. Hebrew WLC (OpenScriptures mor
 - [[The Passover in the Second Year]] — Numbers 9:14; the rule of Exodus 12:48 not repeated.
 - [[Samson's Riddle]] — Judges 14:3; *a wife of the uncircumcised Philistines*.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:18; *the hands of the uncircumcised*.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:4; *lest these uncircumcised come … and abuse me*.
 
 ## Related themes
 

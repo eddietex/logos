@@ -1,11 +1,24 @@
 ---
 type: place
-also_known_as: []
+also_known_as: [Beth Shan, bêṯ šān, bêṯ šəʾān]
 tags: [place]
 ---
 # Beth Shean
 
 ## Overview
+
+### The wall of Beth Shan — 1 Samuel 31:10–12
+
+After Gilboa the Philistines *fastened his body to the wall of Beth Shan* (31:10), and the valiant men of Jabesh Gilead
+*took the body of Saul and the bodies of his sons from the wall of Beth Shan* by night (31:12). The WEB spells it
+*Beth Shan* here, following the Hebrew *bêṯ šān* (31:10, 12; 2 Samuel 21:12, WLC); Joshua and Judges have *bêṯ
+šəʾān* (Joshua 17:11, 16; Judges 1:27, WLC). Both are lemma 1052. A city Manasseh *couldn't drive out* (Judges 1:27)
+is now where the Philistines display Israel's king. 2 Samuel 21:12 recalls the place as *the street of Beth Shan,
+where the Philistines had hanged them* (WEB checked; not yet ingested), the open square rather than the wall;
+recorded, not resolved. See [[The Death of Saul and His Sons]].
+
+Source: stored WEB Joshua 17:11, 16; Judges 1:27; 1 Samuel 31:10–12. 2 Samuel 21:12 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ### Not driven out — Judges 1:27
 
@@ -26,12 +39,17 @@ attempted.
 Source: stored WEB Joshua 17:1–13.
 
 ## Appears in
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:10, 12; Saul's body fastened to its wall and taken down by Jabesh Gilead.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 
 ## Related places
 - [[Dor]] · [[Taanach]] · [[Megiddo]]
+- [[Gilboa]] — the battlefield (1 Samuel 31:1, 8)
+- [[Jabesh Gilead]] — whose men take the bodies from its wall (1 Samuel 31:11–12)
 
 ## Events here
 - Allotment described in [[The Inheritance of Manasseh]].
+- The bodies of Saul and his sons fastened to the wall by the Philistines and taken down by night by the men of Jabesh
+  Gilead — 1 Samuel 31:10–12, [[The Death of Saul and His Sons]].

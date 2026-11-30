@@ -846,7 +846,7 @@ Yahweh says *I have provided a king for myself*, *lî meleḵ* (16:1, WLC), in c
 for *like all the nations* (8:5). The law of the king allowed only *him whom Yahweh your God chooses … one from among
 your brothers* (Deuteronomy 17:15). Samuel says three times *Yahweh has not chosen* (16:8–10) and anoints the chosen
 one *in the middle of his brothers* (16:13). The new king is anointed while the old one reigns, and the book now has
-two anointed men; Saul remains king until his death (31:4–6, stored WEB; not yet ingested). See
+two anointed men; Saul remains king until his death (31:4–6; see [[The Death of Saul and His Sons]]). See
 [[Samuel Anoints David]] and [[Like All the Nations - Deuteronomy 17.14 and 1 Samuel 8.5, 20]]. Source: stored WEB
 Deuteronomy 17:15; 1 Samuel 8:5; 16:1–13; 31:4–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
@@ -910,6 +910,16 @@ successor named aloud: *Yahweh has torn the kingdom out of your hand, and given 
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]], and
 [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1 Samuel 15:27–28; 28:8, 12–20.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### The first king's end — 1 Samuel 31:1–13
+
+Israel asked for a king who would *go out before us, and fight our battles* (8:20). He dies in battle with three of his
+sons, falling on his own sword (31:2–6); the Philistines take his head and armor as trophies and display his body
+(31:9–10); and the town he saved buries him (31:11–13). The kingdom passes to no one in the chapter: David, anointed
+in 16:13, is at Ziklag (30:26), and Saul's son Ishbosheth will be made king by Abner (2 Samuel 2:8–10, WEB checked; not
+yet ingested). See [[The Death of Saul and His Sons]] and
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored WEB 1 Samuel 8:20;
+16:13; 30:26; 31:1–13. 2 Samuel 2:8–10 checked at bible-api.com (`translation=web`), 2026-11-30.
 
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:26–31; gifts of plunder to the elders of Judah, ending at Hebron.
@@ -1182,6 +1192,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 - [[The Generations of Perez]] — Ruth 4:18–22; ten generations from Perez, ending on *David*.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:12–15, 25; *when Yahweh your God was your king*; king and people under one condition.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13–14; the kingdom that would have been established forever.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the first king dies in battle, his head and armor taken as trophies.
 
 ## Related themes
 

@@ -181,6 +181,20 @@ him, he is dead on Gilboa (31:2), and he never becomes the second. See [[Jonatha
 Source: stored WEB Genesis 41:43; 1 Samuel 8:2; 14:49; 17:13; 18:3; 20:16, 31, 42; 23:15–18; 24:20; 31:2. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### Killed on Gilboa — 1 Samuel 31:2–13
+
+*The Philistines killed Jonathan, Abinadab, and Malchishua, the sons of Saul* (31:2). The narrator gives his death one
+name in a list, the first of three, and no words. He dies under his father's sentence, *tomorrow you and your sons
+will be with me* (28:19), not his own; the man who said at Horesh *I will be next to you* (23:17) does not live to see
+David king. His body is fastened with his father's to the wall of Beth Shan, taken down by the men of Jabesh Gilead,
+burned, and buried under the tamarisk (31:10–13). David's lament will remember him: *Jonathan's bow didn't turn back*;
+*In their death, they were not divided*; *Your love to me was wonderful, passing the love of women* (2 Samuel 1:22–26,
+WEB checked; not yet ingested). See [[The Death of Saul and His Sons]] and
+[[In One Day - The Sons of Eli and the Sons of Saul]].
+
+Source: stored WEB 1 Samuel 23:17; 28:19; 31:2, 10–13. 2 Samuel 1:22–26 checked at bible-api.com
+(`translation=web`), 2026-11-30.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -194,6 +208,7 @@ Source: stored WEB Genesis 41:43; 1 Samuel 8:2; 14:49; 17:13; 18:3; 20:16, 31, 4
 - Swears the self-curse oath and expands the covenant with David's house for *loving kindness* forever; cursed and attacked with Saul's spear at the new moon; shoots the signal arrow by the stone Ezel and sends David away *in peace* — 20:1–42.
 - Accused by Saul before his court, as *my son*, of making a treaty with *the son of Jesse* and stirring him up — 22:8.
 - Goes to David in the wood of the wilderness of Ziph, *strengthened his hand in God*; *you will be king over Israel, and I will be next to you*; a third covenant *before Yahweh*; their last meeting — 23:15–18.
+- Killed by the Philistines on Gilboa with Abinadab and Malchishua; his body taken from the wall of Beth Shan and buried under the tamarisk at Jabesh — 31:2, 12–13.
 
 
 ## Appears in
@@ -207,6 +222,7 @@ Source: stored WEB Genesis 41:43; 1 Samuel 8:2; 14:49; 17:13; 18:3; 20:16, 31, 4
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1–42; *Yahweh do so to Jonathan, and more also*; covenant for his house forever; Saul's spear; the arrow signal and final parting at the stone Ezel.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:8; not present; *my son makes a treaty with the son of Jesse*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–18; *strengthened his hand in God*; *you will be king over Israel, and I will be next to you*; the covenant *before Yahweh*.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:2, 6, 8, 12–13; killed on Gilboa with his father and brothers; buried at Jabesh.
 
 
 ## Related people
@@ -223,6 +239,7 @@ Source: stored WEB Genesis 41:43; 1 Samuel 8:2; 14:49; 17:13; 18:3; 20:16, 31, 4
 - [[Merab]] and [[Michal]] — his sisters (14:49)
 - [[Abner]] — his father's commander, and his cousin by 14:51 with 9:1
 - [[Reuben]] — the earlier brother who said *Don't sin against the child* (Genesis 42:22)
+- [[Abinadab (son of Saul)]] — his brother, killed with him (31:2)
 
 ## Themes associated
 - [[War]]

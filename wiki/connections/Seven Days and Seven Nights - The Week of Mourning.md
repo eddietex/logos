@@ -13,7 +13,7 @@ tags: [connection]
 - **Genesis 50:10** — *"there they lamented with a very great and severe lamentation. He mourned for
   his father seven days."* — [[The Deaths of Jacob and Joseph]], at [[Abel Mizraim]]
 - **Genesis 50:3** — the seventy days of Egyptian embalming and mourning that precede it
-- **1 Samuel 31:13** — the men of Jabesh Gilead bury Saul's bones under the tamarisk *"and fasted
+- [[The Death of Saul and His Sons]] — **1 Samuel 31:13** — the men of Jabesh Gilead bury Saul's bones under the tamarisk *"and fasted
   seven days"*
 - **Ezekiel 3:15** — *"I sat there overwhelmed among them seven days"*, the prophet among the exiles
   by the river Chebar

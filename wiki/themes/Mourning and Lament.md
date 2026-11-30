@@ -405,6 +405,15 @@ him, and buried him in Ramah*, 28:3; echoing 25:1). By the end of the scene, [[S
 earth having eaten no bread *all day long or all night long* (28:20) — a king already in the posture of mourning and
 death before the battle of [[Gilboa]] begins. Source: stored WEB 1 Samuel 25:1; 28:3, 20.
 
+### Fasted seven days — 1 Samuel 31:13
+
+The book ends on a fast. Having buried the bones of Saul and his sons, the men of Jabesh Gilead *fasted seven days*
+(*wayyāṣumû šiḇʿaṯ yāmîm*, 31:13, WLC), the week of Joseph's mourning for Jacob (Genesis 50:10). It is the first
+mourning for Saul in the book; Samuel had mourned *for* him while he lived (15:35). David's mourning and lament follow
+in 2 Samuel 1:11–27 (WEB checked; not yet ingested). See [[The Death of Saul and His Sons]] and
+[[Seven Days and Seven Nights - The Week of Mourning]]. Source: stored WEB Genesis 50:10; 1 Samuel 15:35; 31:13.
+2 Samuel 1:11–27 checked at bible-api.com (`translation=web`), 2026-11-30.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:3–6; weeping *until they had no more power to weep*; bitter souls and talk of stoning.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 20; all Israel's mourning for Samuel recalled; Saul fasts all day
@@ -523,6 +532,7 @@ death before the battle of [[Gilboa]] begins. Source: stored WEB 1 Samuel 25:1; 
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:13; the captive bewails her father and mother a full month.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:14; the tithe kept from mourning and from *"the dead"*.
 - [[The Song of Deborah]] — Judges 5:28–30; Sisera's mother waiting.
+- [[The Death of Saul and His Sons]] — 1 Samuel 31:13; the men of Jabesh Gilead fast seven days.
 
 ## Related themes
 

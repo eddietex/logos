@@ -30407,3 +30407,64 @@ readings at 30:27, 29 and the reading *Chorashan* at 30:30 are recalled, not che
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2),
 after check 1 has run clean. Check 2 was run through a line-for-line Python port of the script: no wrapped links, no
 dangling links, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 31.1-13 — The Death of Saul and His Sons
+
+Unattended run (`/ingest auto`). Created `wiki/passages/1 Samuel/The Death of Saul and His Sons.md`; two people
+([[Abinadab (son of Saul)]], [[Saul's Armor Bearer (at Gilboa)]]); and four connections
+([[In One Day - The Sons of Eli and the Sons of Saul]],
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
+[[Lest They Abuse Me - Hitallel from Egypt to Gilboa]], [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]]).
+
+This is the last of 1 Samuel's 47 pericopes: [[1 Samuel]] is marked `complete` in its frontmatter and in
+`wiki/books/index.md` (47 / 47). No book is now `in-progress`, and all three `## Priority` books (Proverbs,
+Ecclesiastes, Song of Solomon) are already complete, so the next `/ingest` falls through to canonical order and opens
+[[2 Samuel]], the first `not-started` book, drawing its pericope plan and fetching its raw text.
+
+Revised [[1 Samuel]] (overview paragraph, box checked, status, five key-theme lines, two key-people lines, three
+key-places lines); nine people ([[Saul]], [[Jonathan (son of Saul)]], [[Malchishua]], [[Ishvi (son of Saul)]],
+[[Samuel]], [[The Philistines]], [[Ashtoreth (deity)]], and forward-reference fixes on
+[[Abinadab (of Kiriath Jearim)]] and [[Jonathan's Armor Bearer]]); six places ([[Gilboa]], [[Beth Shean]],
+[[Jabesh Gilead]], [[The Jordan]], [[The Valley of Jezreel]], [[The Land of the Philistines]]); ten themes ([[War]],
+[[Life and Death]], [[Prophecy and Vision]], [[Judgment]], [[Kingship and Empire]], [[Circumcision]], [[Idolatry]],
+[[Land and Sojourning]], [[Burial and the Grave]], [[Mourning and Lament]]); and six existing connections
+([[Draw Your Sword - The Deaths of Abimelech and Saul]],
+[[The Head and the Armor - Goliath at Elah and Saul at Gilboa]],
+[[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]],
+[[Seven Days and Seven Nights - The Week of Mourning]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], [[The Trees of the Patriarchs]]). Forward
+references to 1 Samuel 31 marked *not yet ingested* were pointed at the new page in
+[[David Recovers the Captives of Ziklag]], [[Jonathan Strengthens David at Horesh]], [[Samuel's Farewell Address]],
+[[David Kills Goliath]], [[Kingship and Empire]], and [[The Valley of Jezreel]]. Also updated `wiki/books/index.md`,
+People Index A-E (one new, one revised), F-M (three revised), N-Z (one new, three revised), `wiki/places/index.md`
+(six revised), `wiki/themes/index.md` (ten rows), Connections Index D-H (three revised), I-N (two new, one revised),
+O-S (one revised), T-Z (two new, one revised), and `wiki/index.md`. Frontmatter totals: 533 passages, 424 people,
+637 places, 88 themes, 1009 connections; 13 books started, 13 complete.
+
+Correction flagged rather than overwritten: [[Draw Your Sword - The Deaths of Abimelech and Saul]] had given Saul as
+*wounded by archers (31:3, not checked)*. The stored WEB reads *greatly distressed*, and *wayyāḥel* does not say he was
+hit; a dated section on that page records the correction and leaves the original table in place.
+
+Judgment calls: the planned boundary 31:1–13 and title stand. Saul's armor bearer is qualified *(at Gilboa)* so that
+the page cannot be confused with David's appointment as Saul's armor bearer (16:21) or with [[Jonathan's Armor Bearer]].
+The third son is [[Abinadab (son of Saul)]], following the existing qualifier on [[Abinadab (of Kiriath Jearim)]].
+The men of Jabesh Gilead get no group page; they stay on [[Jabesh Gilead]]. Beth Shan is filed on the existing
+[[Beth Shean]] page (same lemma, 1052), with *Beth Shan* added to its aliases. *The valley* of 31:7 is linked to
+[[The Valley of Jezreel]] as probable, not stated. Dagon and David get no revision: Dagon appears only in the
+Chronicles parallel, and David is absent from the chapter.
+
+Recorded, not resolved: the Amalekite's contradictory account (2 Samuel 1:6–10); *wayyāḥel* as wounded or afraid;
+whose sword Saul fell on; *all his men* vs. Chronicles' *all his house*, with Ishbosheth surviving; the wall vs. *the
+street* of Beth Shan (2 Samuel 21:12); why the bodies were burned; the tamarisk vs. Chronicles' oak; the unnamed
+valley; and which son Ishvi is.
+
+Sources: 1 Samuel 31:1–13 from stored WEB (`raw/bible/1 Samuel.md`). Comparisons from stored WEB as cited on the
+passage page. 2 Samuel 1:1–16, 19–27; 2:4–10; 4:10; 21:12–14; 1 Kings 2:27; 1 Chronicles 8:33; 10:1–14 checked at
+bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through
+`2Sam`, `Ruth`, `Prov`, and `Ps`, checked 2026-11-30; occurrence claims cover those files only. The Hebrew of
+1 Chronicles 10 (no WLC file for it on hand), the *wounded* rendering, and the proposals for the burning are recalled,
+not checked.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2) after
+check 1 has run clean; it also uses GNU-only `find -printf`. Both checks were run through a line-for-line Python port
+of the script: no wrapped links, no dangling links, baseline 53 not-yet-started books.

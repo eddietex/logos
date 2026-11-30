@@ -61,3 +61,11 @@ neither harmonization.
 
 Sources: stored WEB 1 Samuel 22:18; 28:6–7, 15, 19; Deuteronomy 18:11. 1 Chronicles 10:13–14 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb, `1Sam.xml`, `1Chr.xml`), 2026-11-30.
+
+### 1 Samuel 31 now ingested
+
+The death the Chronicler's verdict explains is now in [[The Death of Saul and His Sons]]. 1 Samuel 31 itself gives
+no reason for it and does not name Yahweh; 1 Chronicles 10:1–12 retells the chapter nearly word for word and then adds
+10:13–14. The tension above is unchanged. See
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored WEB 1 Samuel
+31:1–13; 1 Chronicles 10:1–14 checked at bible-api.com (`translation=web`), 2026-11-30.
