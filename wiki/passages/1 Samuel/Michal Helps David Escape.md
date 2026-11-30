@@ -130,7 +130,7 @@ the window she watches him from. Her love is stated at 18:20, 28; it is not stat
   keep watch on David's door to kill him. At 26:15–16 David will mock Abner because he *has not kept watch over* his
   lord *Yahweh's anointed* (stored WEB; not yet ingested), the same verb.
 - **David's wife.** *Mîḵal ʾištô* (11, WLC). She is called *David's wife* here and in the narrator's voice at 25:44,
-  when Saul gives her to Palti (stored WEB; not yet ingested). In 19:11–17 David says nothing. He is told what to do,
+  when Saul gives her to Palti ([[David, Nabal, and Abigail]]). In 19:11–17 David says nothing. He is told what to do,
   let down, and gone; the only words given him are the false ones Michal invents.
 - **She told him.** *Wattaggēḏ lǝḏāwiḏ* (11, WLC), the *hiphil* of *nāḡaḏ* that Jonathan used three times in 19:2–7.
   Both of Saul's children *tell* David his danger.

@@ -504,6 +504,26 @@ swears; Saul goes home and David goes up to the stronghold (24:21–22). See
 [[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]], and
 [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
 
+[[David, Nabal, and Abigail]] (25:1–44) tests the restraint of En Gedi without Saul's anointing to enforce it. Samuel
+dies and is buried *at his house at Ramah*, and David goes down to the wilderness of Paran (25:1). In Maon and Carmel
+lives [[Nabal]], a wealthy, surly Calebite shearing three thousand sheep and a thousand goats, and his intelligent,
+beautiful wife [[Abigail (wife of David)]] (25:2–3). David sends ten young men with a triple greeting of *peace*; Nabal
+answers *Who is David? Who is the son of Jesse?* and refuses *my bread, my water, and my meat* (25:5–11). David straps
+on his sword with four hundred men (two hundred staying *by the baggage*) and swears a self-curse oath to leave no male
+alive in Nabal's house by morning because *he has returned me evil for good* (25:13, 21–22). Warned by a servant that
+David's men were *a wall* to them and Nabal is *a worthless fellow*, Abigail hurries with lavish provisions without
+telling Nabal, falls at David's feet, takes the blame on herself, reads Nabal's name (*Nabal is his name, and folly is
+with him*), and persuades David that Yahweh has kept him *from blood guiltiness, and from avenging yourself with your
+own hand* (25:14–26). She promises that Yahweh will make him *a sure house* because he *fights Yahweh's battles*, sets
+his soul *bound in the bundle of life*, and asks him to *remember your servant* when he is *prince over Israel*
+(25:28–31). David blesses Yahweh, her *discretion* (*ṭaʿam*), and her, and turns back (25:32–35). Nabal feasts *like
+the feast of a king*, turns *as a stone* when Abigail tells him in the morning, and ten days later *Yahweh struck Nabal,
+so that he died* (25:36–38). David blesses Yahweh for pleading *the cause of my reproach* and marries Abigail and
+[[Ahinoam (of Jezreel)]], while Saul has already given [[Michal]] to [[Palti (son of Laish)]] of [[Gallim]] (25:39–44).
+See [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]],
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]], and
+[[A Sure House - The Faithful Priest and the House of David]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -566,7 +586,7 @@ merge, or reorder them freely.
 - [x] [[David Saves Keilah]] — 1 Samuel 23:1–14
 - [x] [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28
 - [x] [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22
-- [ ] David, Nabal, and Abigail — 1 Samuel 25:1–44
+- [x] [[David, Nabal, and Abigail]] — 1 Samuel 25:1–44
 - [ ] David Spares Saul at the Hill of Hachilah — 1 Samuel 26:1–25
 - [ ] David Among the Philistines at Ziklag — 1 Samuel 27:1–28:2
 - [ ] Saul and the Medium at Endor — 1 Samuel 28:3–25
@@ -777,6 +797,13 @@ merge, or reorder them freely.
 - [[Judgment]] — *May Yahweh therefore be judge, and give sentence between me and you* (24:12, 15)
 - [[Righteousness]] — *You are more righteous than I* (24:17)
 - [[Oaths and Vows]] — *Swear now therefore to me by Yahweh*; *David swore to Saul* (24:21–22)
+- [[Mourning and Lament]] — *Samuel died; and all Israel gathered themselves together, and mourned for him* (25:1)
+- [[Folly]] and [[Names and Naming]] — *Nabal is his name, and folly is with him* (25:25)
+- [[Wisdom]] and [[Mediation and Advocacy]] — Abigail intercepts David; *Blessed is your discretion* (25:3, 23–35)
+- [[Vengeance]] and [[Blood]] — *withheld you from blood guiltiness, and from avenging yourself with your own hand* (25:26, 31, 33)
+- [[Kingship and Empire]] — *a sure house*, *fights Yahweh's battles*, *prince over Israel*; Nabal's *feast like the feast of a king* (25:28, 30, 36)
+- [[Retribution]] and [[Providence]] — *Yahweh struck Nabal, so that he died*; *returned the evildoing of Nabal on his own head* (25:38–39)
+- [[Marriage]] — Abigail, Ahinoam of Jezreel, and Saul giving Michal to Palti (25:39–44)
 
 
 ## Key people
@@ -833,6 +860,10 @@ merge, or reorder them freely.
 - [[Abiathar]] — the one son of Ahimelech who escapes Nob and flees to David (22:20–23); brings the ephod to David at
   Keilah (23:6, 9)
 - [[The Ziphites]] — go up to Saul at Gibeah and offer to deliver David up (23:19–20)
+- [[Nabal]] — wealthy, surly Calebite of Maon and Carmel; insults David's messengers, feasts *like a king*, turns like a stone, and is struck by Yahweh (25:2–39)
+- [[Abigail (wife of David)]] — Nabal's intelligent, beautiful wife; intercepts David with provisions and speech to keep him from bloodguilt, and marries him after Nabal's death (25:3, 18–42)
+- [[Ahinoam (of Jezreel)]] — taken by David as wife alongside Abigail (25:43)
+- [[Palti (son of Laish)]] — man of Gallim to whom Saul gives Michal (25:44)
 
 
 ## Key places
@@ -893,4 +924,8 @@ merge, or reorder them freely.
 - [[Maon]] and [[Arabah]] — *the wilderness of Maon, in the Arabah*, where Saul pursues David (23:24–25)
 - [[Sela Hammahlekoth]] — where Saul turns back for the Philistines (23:28)
 - [[En Gedi]] — *the strongholds of En Gedi*; the cave by the sheep pens where David spares Saul (23:29–24:22)
+- [[Paran]] — *the wilderness of Paran*, where David goes down after Samuel's death (25:1)
+- [[Carmel (Judah)]] and [[Maon]] — Nabal's shearing and Abigail's home (25:2–42)
+- [[Jezreel (Judah)]] — home of David's wife Ahinoam (25:43)
+- [[Gallim]] — home of Palti the son of Laish (25:44)
 

@@ -143,7 +143,7 @@ verse, 19:8, brings *war again*.
   [[Washing the Hands of Innocent Blood - Deuteronomy 21, Psalms 26 and 73, and Matthew 27]].
 - **Without a cause.** *Ḥinnām* (5, WLC; 2600), *for nothing*. In the files checked it is the wage-free service of
   Jacob (Genesis 29:15), the slave who goes out *free* (Exodus 21:2, 11), the fish of Egypt eaten *without cost*
-  (Numbers 11:5), here, Abigail's *that you have shed blood without cause* (25:31, stored WEB; not yet ingested), and
+  (Numbers 11:5), here, Abigail's *that you have shed blood without cause* (25:31, [[David, Nabal, and Abigail]]), and
   David's *offerings … which cost me nothing* (2 Samuel 24:24, WLC; paraphrased). Twice it qualifies a killing: here,
   said to Saul about David, and at 25:31, said to David about Nabal.
 - **Saul listened.** *Wayyišmaʿ šāʾûl bǝqôl yǝhônāṯān* (6, WLC). *Šāmaʿ bǝqôl* with Saul as subject occurs in the

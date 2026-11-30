@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Intelligent* and *Blessed is your discretion* — 1 Samuel 25:3, 23–35
+
+[[Abigail (wife of David)]] is introduced as *intelligent* (*ṭôḇaṯ śeḵel*, *good of understanding*, 25:3, WLC), and
+she proves it by reading both Nabal's folly and David's future throne at once. She acts swiftly without waking a
+drunkard, waits until morning when *the wine had gone out of Nabal* before speaking to him (36–37), and turns David's
+four hundred swords with a speech that joins practical provisions to theological foresight. David blesses her
+*discretion* (*ṭaʿmēḵ*, 33, WLC) — the same *ṭaʿam* (*taste, judgment*) he had feigned losing at Gath (21:13). See
+[[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 21:13; 25:3, 23–37; Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### A proverb is born — 1 Samuel 10:11–12
 
 *Therefore it became a proverb, "Is Saul also among the prophets?"* (10:12). *Māšāl* (WLC), elsewhere in the files
@@ -874,6 +884,8 @@ time in 1 Samuel (WLC). The wisdom is shown in war, and it makes his name *preci
 [[David Marries Michal]]. Source: stored WEB 1 Samuel 18:5, 14–15, 30. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 23–37; Abigail *good of understanding* (*ṭôḇaṯ śeḵel*); *Blessed is
+  your discretion* (*ṭaʿmēḵ*).
 - [[David Marries Michal]] — 1 Samuel 18:30; *behaved himself more wisely than all the servants of Saul*, the fourth *śāḵal* of chapter 18.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:14–15; *maśkîl*, the second and third in chapter 18; *Yahweh was with him*.
 - [[Jonathan Loves David]] — 1 Samuel 18:5; *behaved himself wisely*, *yaśkîl*, the first of four in chapter 18.

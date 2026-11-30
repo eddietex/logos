@@ -14,6 +14,8 @@ tags: [connection]
 - [[Through Wisdom a House Is Built]] — Proverbs 24:17–18.
 - [[The Field of the Sluggard]] — Proverbs 24:29.
 - [[The Glory of Kings]] — Proverbs 25:21–22.
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:12–15.
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:21–39.
 
 ## Analysis
 
@@ -78,6 +80,18 @@ my hand will not be on you* (24:12, twice by 24:13; WLC 24:13–14). He does not
 settlement to Yahweh, and asks to be *delivered … out of your hand* by Yahweh's judgment (24:15). See
 [[David Spares Saul at En Gedi]] and [[Vengeance]]. Source: stored WEB Proverbs 20:22; 1 Samuel 24:12–15. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### *From avenging yourself with your own hand* — 1 Samuel 25:21–39
+
+One chapter after En Gedi, David nearly breaks the restraint he just preached: insulted by [[Nabal]], he straps on his
+sword and vows to wipe out Nabal's house by morning because *he has returned me evil for good* (25:13, 21–22).
+[[Abigail (wife of David)]] stops him by naming private revenge as *avenging yourself with your own hand* (*hôšîaʿ
+yāḏəḵā lāḵ*, literally *your own hand saving for you*, 25:26, 33, WLC), and David blesses Yahweh for restraining him.
+Ten days later *Yahweh struck Nabal, so that he died*, and David blesses Yahweh *who has pleaded the cause of my
+reproach* and *returned the evildoing of Nabal on his own head* (25:38–39). What Proverbs 20:22 commands — *Wait for
+Yahweh, and he will save you* — is demonstrated here as a contrast between *your own hand saving you* and Yahweh
+pleading the cause himself. See [[David, Nabal, and Abigail]]. Source: stored WEB Proverbs 20:22; 1 Samuel 25:13,
+21–39; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Significance
 

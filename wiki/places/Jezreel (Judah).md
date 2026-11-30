@@ -13,11 +13,26 @@ Qualified because Issachar's border runs to a Jezreel (19:18); the two lie in di
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### Home of Ahinoam — 1 Samuel 25:43
+
+*David also took Ahinoam of Jezreel; and they both became his wives* (1 Samuel 25:43; *miyyizrəʿeʾl*, WLC). The verse
+does not specify which Jezreel, but Joshua 15:55–56 lists this southern Judean town directly beside [[Maon]],
+[[Carmel (Judah)]], and [[Ziph (hill country)]], the exact district where David is operating in chapters 23–25. The
+wiki files [[Ahinoam (of Jezreel)]] here while noting that Issachar's [[Jezreel]] shares the name. See
+[[David, Nabal, and Abigail]].
+
+Source: stored WEB Joshua 15:55–56; 1 Samuel 25:43. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:43; home of David's wife Ahinoam (identification with Judah's Jezreel
+  usual, not explicit).
 - [[The Cities of Judah]] — Joshua 15:20–63.
 
 ## Related places
 - [[Jutah]] · [[Jokdeam]] — listed beside it (15:56).
+- [[Maon]] · [[Carmel (Judah)]] · [[Ziph (hill country)]] — neighboring towns in the same hill-country group
+  (Joshua 15:55–56), where David operates in 1 Samuel 23–25.
 
 ## Events here
 - Allotted to Judah (15:56); nothing else is narrated.
+- Named as the home of David's wife Ahinoam (1 Samuel 25:43, [[David, Nabal, and Abigail]]).

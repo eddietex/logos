@@ -15,7 +15,7 @@ tags: [connection]
   surely die, Jonathan."*
 - [[Jonathan's Covenant and the Arrows]] — **1 Samuel 20:13** (stored WEB) — Jonathan to David: *"Yahweh do so to
   Jonathan, and more also, should it please my father to do you evil, if I don't disclose it to you."*
-- **1 Samuel 25:22** *(not yet ingested; WEB checked)* — David, of Nabal's house: *"God do so to the
+- [[David, Nabal, and Abigail]] — **1 Samuel 25:22** (stored WEB) — David, of Nabal's house: *"God do so to the
   enemies of David, and more also, if I leave of all that belongs to him by the morning light …"*
 
 ## Analysis

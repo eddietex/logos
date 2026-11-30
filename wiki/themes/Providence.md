@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh has withheld you* and *Yahweh struck Nabal* — 1 Samuel 25:26, 32, 34, 38–39
+
+Both speakers read a human intervention on a mountain road as Yahweh's direct restraint. [[Abigail (wife of David)]]
+tells David *Yahweh has withheld you from blood guiltiness* (25:26; *mənaʿăḵā*, WLC), and David answers *Blessed is
+Yahweh, the God of Israel, who sent you today to meet me!* and *who has withheld me from harming you* (32, 34). Ten
+days later the narrator confirms the other half of providence: *Yahweh struck Nabal, so that he died* (38), and David
+blesses Yahweh who *has kept back his servant from evil* (*ḥāśaḵ*, Genesis 20:6's verb to Abimelech) and *returned the
+evildoing of Nabal on his own head* (39). See [[David, Nabal, and Abigail]]. Source: stored WEB Genesis 20:6; 1 Samuel
+25:26, 32–34, 38–39; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Yahweh had delivered you today into my hand* — 1 Samuel 24:4, 10, 18
 
 The claim of Keilah comes back three times. David's men: *the day of which Yahweh said to you, "Behold, I will deliver
@@ -636,6 +646,8 @@ oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, 
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:26, 32–34, 38–39; Yahweh sends Abigail to withhold David from bloodguilt,
+  and strikes Nabal ten days later.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:4, 10, 18; *Yahweh had delivered you today into my hand*, accepted and not acted on.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:26–28; the Philistine raid at the moment of encirclement.
 - [[David Saves Keilah]] — 1 Samuel 23:7, 14; *God has delivered him into my hand*, and *God didn't deliver him into his hand*.

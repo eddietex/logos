@@ -7,6 +7,13 @@ tags: [person]
 
 ## Overview
 
+### Nabal, of the house of Caleb — 1 Samuel 25:3
+
+[[Nabal]] of Maon and Carmel is introduced as *of the house of Caleb* (25:3), following the Qere *kālibbî*, *Calebite*
+(the Ketiv reads *kəlibbô*, *according to his heart*, WLC). Caleb's inheritance lay in this southern hill country
+around Hebron (Joshua 14:13–15); the text does not trace Nabal's exact descent from Caleb. See
+[[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:3; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The first judge's kinsman — Judges 3:9
 
 Caleb is named only to identify the first judge: *Othniel the son of Kenaz, Caleb's younger brother*
@@ -128,6 +135,7 @@ the tags (1 Chronicles 7:38). The father has no page of his own, since he is onl
 
 ## Appears in
 
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:3; Nabal is *of the house of Caleb* (Qere *Calebite*).
 - [[Othniel the First Judge]] — Judges 3:9; *Caleb's younger brother* identifies the first judge.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:12–15, 20; Achsah's springs, and Hebron received.
 - [[The Cities of the Levites]] — Joshua 21:1–42.

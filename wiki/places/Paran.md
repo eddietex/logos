@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### David goes down to the wilderness of Paran — 1 Samuel 25:1
+
+Immediately after Samuel's death and burial at Ramah, *David arose, and went down to the wilderness of Paran* (1 Samuel
+25:1; *ʾel-miḏbar pāʾrān*, WLC). The rest of chapter 25 plays out in [[Maon]] and [[Carmel (Judah)]] in southern Judah,
+well north of the Sinai/Kadesh Paran of Genesis and Numbers; the Septuagint is widely reported to read *Maon* here
+(recalled, not checked). The wiki keeps the WEB/WLC text and notes the textual variant. See
+[[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:1–2; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Moses blesses the tribes — Deuteronomy 33:1–29
 
 Mount Paran is named in the radiance of Yahweh’s coming (2). No exact summit or modern
@@ -64,6 +72,8 @@ region of Mecca is late reception built on Genesis 21:21 and is not a reading av
 geography of the Torah, which puts Israel's spies in it.
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:1; David goes down to *the wilderness of Paran* after Samuel's death
+  (LXX variant *Maon* noted).
 - [[Moses Blesses the Tribes]] — Deuteronomy 33:1–29.
 
 - [[The Words of Moses Beyond the Jordan]] — Deuteronomy 1:1–5.
@@ -108,3 +118,5 @@ geography of the Torah, which puts Israel's spies in it.
 - The refusal, and the sentence of forty years — Numbers 14:1–38, [[The People Refuse the Land]]
 - The failed ascent starts from the camp here — Numbers 14:39–45,
   [[The Defeat at Hormah]]
+- David goes down to *the wilderness of Paran* after Samuel's death — 1 Samuel 25:1,
+  [[David, Nabal, and Abigail]]

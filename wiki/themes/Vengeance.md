@@ -6,13 +6,26 @@ tags: [theme]
 
 ## Definition / overview
 
+### *From avenging yourself with your own hand* — 1 Samuel 25:21–39
+
+One chapter after refusing to lift his hand against Saul at En Gedi, David sets out with four hundred swords to wipe
+out [[Nabal]]'s entire household before dawn for insulting his messengers (25:13, 21–22). [[Abigail (wife of David)]]
+stops him by naming self-revenge as *saving yourself with your own hand* (*hôšîaʿ yāḏəḵā lāḵ*, 26, 33; *hôšîaʿ ʾăḏōnî
+lô*, 31, WLC) — taking the work of Yahweh's salvation into private blood-revenge. David blesses Yahweh and Abigail for
+restraining him (32–34), and ten days later *Yahweh struck Nabal, so that he died*; David blesses Yahweh *who has
+pleaded the cause of my reproach* and *returned the evildoing of Nabal on his own head* (38–39). See
+[[David, Nabal, and Abigail]], [[Wait for Yahweh - Proverbs 20.22 and the Refusal of Revenge]], and
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]. Source: stored WEB 1 Samuel 25:13,
+21–39; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *May Yahweh avenge me of you; but my hand will not be on you* — 1 Samuel 24:12
 
 With Saul's life in his hand and his men urging him, David asks for vengeance and gives it to Yahweh: *May Yahweh judge
 between me and you, and may Yahweh avenge me of you*, *ûnəqāmanî yhwh mimmekkā* (WLC), *but my hand will not be on you*
 (24:12); he says the last clause twice (24:12–13). The request is not withdrawn; the act is. The song of Moses had
 *Vengeance is mine* (Deuteronomy 32:35), and Paul quotes it to forbid self-revenge (Romans 12:19, WEB checked). At
-Carmel, one chapter on, David sets out to avenge himself on Nabal and is stopped (25:21–34, not yet ingested). See
+Carmel, one chapter on, David sets out to avenge himself on Nabal and is stopped (25:21–34,
+[[David, Nabal, and Abigail]]). See
 [[David Spares Saul at En Gedi]] and [[Wait for Yahweh - Proverbs 20.22 and the Refusal of Revenge]]. Source: stored WEB 1 Samuel 23:29–24:22; Deuteronomy 32:35.
 Romans 12:19 checked at bible-api.com, 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
@@ -285,6 +298,8 @@ nearly cost Jonathan his life, here for a plan to cost David his. Four verses la
 morphhb), 2026-11-28.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:21–39; Abigail keeps David from *avenging yourself with your own hand*;
+  Yahweh strikes Nabal ten days later.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:12–15; *may Yahweh avenge me of you; but my hand will not be on you*.
 - [[David Marries Michal]] — 1 Samuel 18:25; *to be avenged of the king's enemies*; the king's enemy becomes the king (18:29).
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:32–33; Agag killed *before Yahweh in Gilgal*, a sentence in kind.

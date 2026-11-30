@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *A sure house*, *prince over Israel*, and *the feast of a king* — 1 Samuel 25:28–36
+
+[[Abigail (wife of David)]] delivers the book's fullest statement of David's coming dynasty since Samuel's anointing:
+*Yahweh will certainly make my lord a sure house* (*bayiṯ neʾĕmān*, the phrase of 2:35, anticipating 2 Samuel 7:16),
+*because my lord fights Yahweh's battles*, and Yahweh has *appointed you prince over Israel* (*nāḡîḏ*, 25:28, 30, WLC).
+The speech insists that David's throne must not be stained by private bloodguilt (31). In ironic contrast, [[Nabal]]
+holds *a feast in his house, like the feast of a king* (*kəmištēh hammeleḵ*, 36, WLC) on the night before his heart
+dies within him. See [[David, Nabal, and Abigail]] and [[A Sure House - The Faithful Priest and the House of David]].
+Source: stored WEB 1 Samuel 2:35; 25:28–36; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Yahweh's anointed* and *you will surely be king* — 1 Samuel 24:6, 10, 20
 
 David will not *stretch out my hand against him, since he is Yahweh's anointed* (24:6), and says it again to Saul's
@@ -851,6 +861,8 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:28–36; *a sure house*; *fights Yahweh's battles*; *prince over Israel*;
+  Nabal's *feast like the feast of a king*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:6, 10, 20; *Yahweh's anointed*; *I know that you will surely be king*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:17; *you will be king over Israel*; Jonathan as *second*; Saul turns back to the Philistines.
 - [[David Saves Keilah]] — 1 Samuel 23:2, 5, 8; David *saves* a town of Judah from the Philistines while Saul musters the people against him.

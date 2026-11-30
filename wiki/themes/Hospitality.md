@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### Nabal's refusal and Abigail's *blessing* — 1 Samuel 25:5–41
+
+At sheep-shearing — *a good day* of customary feast hospitality (25:8) — [[Nabal]] refuses to share *my bread, my
+water, and my meat* with the men who guarded his flocks like a wall (10–11, 16), then holds *a feast in his house,
+like the feast of a king* (36). [[Abigail (wife of David)]] overturns the refusal with lavish provisions — two hundred
+loaves, two skins of wine, five dressed sheep, parched grain, raisins, and fig cakes — calling the gift *this blessing*
+(*habbərāḵâ*, 18, 27, WLC). When David sends to marry her, she answers with Scripture's standing gesture of welcome:
+*your servant is a servant to wash the feet of the servants of my lord* (41; compare Genesis 18:4; 24:32; Judges 19:21).
+See [[David, Nabal, and Abigail]] and [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]]. Source: stored WEB
+1 Samuel 25:5–41; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### A foreign king keeps David's parents — 1 Samuel 22:3–4
 
 Achish refused David his house (21:15). The king of Moab takes in David's father and mother, and *they lived with him
@@ -265,6 +276,8 @@ Reuel's house took in Moses at Exodus 2:20, and here Moses invites Reuel's son i
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:5–41; Nabal refuses shearing hospitality; Abigail brings *this blessing*
+  and offers *to wash the feet of the servants of my lord*.
 - [[The Cave of Adullam]] — 1 Samuel 22:3–4; the king of Moab keeps Jesse and his wife.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:15; *Should this fellow come into my house?*; refuge refused.
 - [[David at Nob]] — 1 Samuel 21:1–6; Ahimelech feeds a lone, unarmed fugitive with the sanctuary's replaced show bread.

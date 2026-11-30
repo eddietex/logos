@@ -103,6 +103,12 @@ Ruth the Moabitess (Ruth 4:17–22). 1 Samuel does not mention the connection. N
 
 Source: stored WEB 1 Samuel 17:12; 20:27–31; 22:1–4, 16; Ruth 4:17–22.
 
+### *Who is the son of Jesse?* — 1 Samuel 25:10
+
+Jesse is not present in chapter 25, but [[Nabal]] echoes Saul's dismissive patronymic when refusing David's messengers:
+*Who is David? Who is the son of Jesse? There are many servants who break away from their masters these days* (25:10).
+See [[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:10.
+
 ## Timeline / key events
 
 - Named as Obed's son and David's father — Ruth 4:17, 22
@@ -113,8 +119,10 @@ Source: stored WEB 1 Samuel 17:12; 20:27–31; 22:1–4, 16; Ruth 4:17–22.
 - Named three times by Saul in anger (*the son of Jesse*) at the new-moon feast — 1 Samuel 20:27, 30–31
 - Goes down to David at Adullam with his house, and is lodged with the king of Moab — 1 Samuel 22:1–4
 - His name, *the son of Jesse*, used by Saul and Doeg for David at Gibeah — 1 Samuel 22:7–13, [[Saul Kills the Priests of Nob]]
+- *Who is the son of Jesse?* — used dismissively by Nabal — 1 Samuel 25:10, [[David, Nabal, and Abigail]]
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:10; not present; Nabal echoes Saul's *son of Jesse*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7, 8, 9, 13; not present; *the son of Jesse* is Saul's name for David, and Doeg's.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–4; *all his father's house* goes down to David; lodged in Moab with David's mother.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:27, 30–31; not present; Saul calls David *the son of Jesse* three times.

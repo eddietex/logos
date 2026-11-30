@@ -1,0 +1,89 @@
+---
+type: person
+also_known_as: [ʾĂḇîḡayil, Abigail the Carmelite, Abigail the wife of Nabal the Carmelite]
+tags: [person]
+---
+# Abigail (wife of David)
+
+## Overview
+
+### *Intelligent and had a beautiful face* — 1 Samuel 25:3–42
+
+Wife of the wealthy Calebite [[Nabal]] of [[Maon]] and [[Carmel (Judah)]], and then wife of [[David]]. She is
+introduced in direct contrast to her husband: *This woman was intelligent and had a beautiful face* (*ṭôḇaṯ śeḵel wîp̄aṯ
+tōʾar*, 25:3, WLC — the beauty phrase of Rachel in Genesis 29:17 and Joseph in Genesis 39:6). Qualified preemptively
+against the second Abigail in Samuel — *Abigail the daughter of Nahash, sister to Zeruiah, Joab's mother* (2 Samuel
+17:25, WEB checked; David's sister in 1 Chronicles 2:16–17, recalled).
+
+When one of Nabal's young men warns her that Nabal insulted David's messengers and *evil is determined against our
+master, and against all his house* (14–17), Abigail acts with a speed the narrator marks four times with *māhar*,
+*hurried* (18, 23, 34, 42, WLC). Without telling Nabal, she loads donkeys with two hundred loaves, two bottles of wine
+(*niḇlê-yayin*, sharing consonants with *Nabal*), five dressed sheep, five seahs of parched grain, a hundred clusters
+of raisins, and two hundred fig cakes, sends her servants ahead, and rides down *by the covert of the mountain* straight
+into David and four hundred armed men (18–20).
+
+Dismounting and falling at David's feet, she delivers one of the longest speeches by a woman in the narrative books
+(24–31). Calling David *my lord* fourteen times and herself *your servant* seven times, she takes the guilt on herself
+(*On me, my lord, on me be the blame!*, 24), dismisses Nabal by his name (*Nabal is his name, and folly is with him*,
+25), swears *as Yahweh lives, and as your soul lives* (26), and frames her own arrival as Yahweh's intervention
+keeping David *from blood guiltiness, and from avenging yourself with your own hand* (26). She calls her provisions
+*this blessing* (*habbərāḵâ*, 27), declares that *Yahweh will certainly make my lord a sure house, because my lord
+fights Yahweh's battles* (28), sets his soul *bound in the bundle of life with Yahweh your God* while his enemies are
+slung out *as from the hollow of a sling* (29), and warns that when Yahweh appoints him *prince over Israel* (*nāḡîḏ*,
+30), shedding *blood without cause* (*dām ḥinnām*, 31) must not become *grief* or *offense of heart*. She ends with
+*When Yahweh has dealt well with my lord, then remember your servant* (31).
+
+David blesses Yahweh who sent her, blesses her *discretion* (*ṭaʿmēḵ*, 33, WLC — the word David pretended to lose at
+Gath, 21:13), and blesses her for restraining him, sending her home *in peace* (32–35). Finding Nabal very drunk at a
+king-like feast, she waits until morning to tell him; his heart dies within him like a stone, and ten days later
+Yahweh strikes him dead (36–38). When David sends messengers to Carmel to take her as his wife, she bows to the earth,
+offers *to wash the feet of the servants of my lord*, and hurries after his messengers with *five ladies of hers*
+(39–42), echoing Rebekah (Genesis 24:61).
+
+**Ahead (not yet ingested).** She goes down with David and [[Ahinoam (of Jezreel)]] to Gath and Ziklag (1 Samuel 27:3),
+is taken captive by the Amalekites and rescued by David (30:5, 18), and goes up with him to Hebron (2 Samuel 2:2, WEB
+checked), where she bears David's second son — named *Chileab* in 2 Samuel 3:3 and *Daniel* in 1 Chronicles 3:1 (both
+WEB checked; the two names are recorded without resolving the difference).
+
+See [[David, Nabal, and Abigail]], [[A Sure House - The Faithful Priest and the House of David]],
+[[His Life Is Bound Up in the Boy's Life - Nephesh Tied to Nephesh]],
+[[By the Life of Pharaoh - Oaths Sworn by a King]], and
+[[Wait for Yahweh - Proverbs 20.22 and the Refusal of Revenge]].
+
+Source: stored WEB Genesis 24:61; 29:17; 39:6; 1 Samuel 21:13; 25:3, 14, 18–42; 27:3; 30:5, 18. 2 Samuel 2:2; 3:3;
+17:25; 1 Chronicles 3:1 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
+## Timeline / key events
+- Introduced as Nabal's wife, *intelligent and had a beautiful face* — 1 Samuel 25:3.
+- Warned by a servant; loads provisions without telling Nabal and rides to meet David — 25:14, 18–20.
+- Falls at David's feet and persuades him not to shed blood without cause; blessed for her discretion — 25:23–35.
+- Waits until Nabal is sober, tells him what happened; Nabal turns like a stone and dies ten days later — 25:36–38.
+- Receives David's marriage proposal in Carmel and rides after his messengers with five attendants to become his wife —
+  25:39–42.
+- Dwells with David at Gath and Ziklag; captured and rescued at Ziklag — 1 Samuel 27:3; 30:5, 18 *(not yet ingested)*.
+- Goes up to Hebron and bears David's second son, Chileab / Daniel — 2 Samuel 2:2; 3:3; 1 Chronicles 3:1 *(not yet
+  ingested)*.
+
+## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 14, 18–42; intercepts David, delivers the speech on bloodguilt and a
+  sure house, and becomes David's wife after Nabal's death.
+
+## Related people
+- [[Nabal]] — her first husband, whose household she saves from David's sword (25:3, 14–38)
+- [[David]] — whom she restrains from bloodguilt and later marries (25:23–42)
+- [[Ahinoam (of Jezreel)]] — David's other wife taken alongside her (25:43)
+- [[David's Men]] — to whom she brings *this blessing* and whose feet she offers to wash (25:27, 41)
+- [[Samuel]] — whose death opens the chapter and whose prophetic voice for David's future Abigail echoes (25:1, 28–30)
+
+## Themes associated
+- [[Wisdom]]
+- [[Mediation and Advocacy]]
+- [[Hospitality]]
+- [[Blessing]]
+- [[Vengeance]]
+- [[Blood]]
+- [[Kingship and Empire]]
+- [[Marriage]]
+- [[Remembrance]]
+- [[Oaths and Vows]]

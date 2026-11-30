@@ -11,7 +11,8 @@ tags: [connection]
 - Genesis 24:2–9; 47:29–31 — the patriarchal oath, sworn with a hand under the thigh —
   [[Put Your Hand Under My Thigh]] and [[Joseph and the Famine]]. **[[Joseph]] swore by the king's
   life; his father makes him swear by a gesture that has nothing to do with Egypt at all**
-- 1 Samuel 17:55; 20:3; 25:26; 2 Samuel 11:11; 15:21 — the formula in the Israelite monarchy
+- 1 Samuel 17:55; 20:3; 25:26 ([[David, Nabal, and Abigail]]); 2 Samuel 11:11; 15:21 — the formula in the Israelite
+  monarchy
 - Matthew 5:34–37 — *"don't swear at all"*
 
 ## Analysis
@@ -62,7 +63,7 @@ the divine form rather than replacing it.**
 |---|---|---|
 | **1 Samuel 17:55** | *"as your soul lives, O king"* | Abner to Saul ([[Jonathan Loves David]]) |
 | **1 Samuel 20:3** | *"as Yahweh lives, and as your soul lives"* | David to Jonathan ([[Jonathan's Covenant and the Arrows]]) |
-| **1 Samuel 25:26** | *"as Yahweh lives, and as your soul lives"* | Abigail to David |
+| **1 Samuel 25:26** | *"as Yahweh lives, and as your soul lives"* | Abigail to David ([[David, Nabal, and Abigail]]) |
 | **2 Samuel 11:11** | *"as you live, and as your soul lives"* | **Uriah to David** |
 | **2 Samuel 15:21** | *"as Yahweh lives, and as my lord the king lives"* | Ittai to David |
 

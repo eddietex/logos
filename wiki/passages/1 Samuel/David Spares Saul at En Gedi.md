@@ -246,7 +246,7 @@ king … and Saul my father knows that also* (23:17), Saul now says to David him
 a spear and a water jar instead of a skirt, Abishai instead of the unnamed men, *my son David* again, and Saul's *I have
 played the fool* (26:1–25); see
 [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]]. Between the two comes Nabal, where David is on
-the point of avenging himself and Abigail stops him (25:21–34). In 2 Samuel David executes the man who claims to have
+the point of avenging himself and Abigail stops him (25:21–34, [[David, Nabal, and Abigail]]). In 2 Samuel David executes the man who claims to have
 killed *Yahweh's anointed* (2 Samuel 1:14–16), and brings Jonathan's son to his table (2 Samuel 9).
 
 ## Key verses

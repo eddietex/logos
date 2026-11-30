@@ -170,8 +170,8 @@ great slaughter among the Philistines* (30), and the narrator's last sentence co
   narrator's.
 - **Pounced on the plunder.** *Wayyaʿaṭ hāʿām ʾel-haššālāl* (32, qere; WLC). The verb *ʿîṭ* occurs in Genesis–2
   Samuel only here, at 15:19, where Samuel asks Saul *Why … did you take the plunder*, literally *pounce on the
-  plunder*, *wattaʿaṭ ʾel-haššālāl*, and at 25:14, of Nabal *railing at* David's men (WLC; WEB stored, not yet
-  ingested). The next time the phrase is heard, it is Saul who is accused of it.
+  plunder*, *wattaʿaṭ ʾel-haššālāl*, and at 25:14, of Nabal *railing at* David's men (WLC;
+  [[David, Nabal, and Abigail]]). The next time the phrase is heard, it is Saul who is accused of it.
 - **On the ground.** *Wayyišḥăṭû ʾārṣâ* (32, WLC), *slaughtered them to the ground*. Deuteronomy allows slaughter
   for food away from the altar so long as the blood is poured *on the earth like water* (12:16, stored WEB). The
   people's fault is named as eating *with the blood*, not as slaughtering away from an altar.

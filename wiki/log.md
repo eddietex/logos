@@ -30063,3 +30063,60 @@ bible-api.com (`translation=web`), 2026-11-30.
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 25.1-44 — David, Nabal, and Abigail
+
+Unattended run (`/ingest auto`). Created [[David, Nabal, and Abigail]]; people [[Nabal]],
+[[Abigail (wife of David)]], [[Ahinoam (of Jezreel)]], and [[Palti (son of Laish)]]; place [[Gallim]]; and connections
+[[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]] and
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]. Revised [[1 Samuel]] (overview paragraph,
+box checked, key themes, key people, key places); people [[Samuel]] (death and burial at Ramah), [[David]],
+[[David's Men]], [[Saul]], [[Michal]] (not-yet-ingested note updated), [[Jesse]], [[Caleb (son of Jephunneh)]], and
+[[Ahinoam (wife of Saul)]] (link to [[Ahinoam (of Jezreel)]]); places [[Ramah]], [[Paran]], [[Maon]],
+[[Carmel (Judah)]], and [[Jezreel (Judah)]]; themes [[Vengeance]], [[Blood]], [[Folly]], [[Wisdom]],
+[[Mediation and Advocacy]], [[Hospitality]], [[Kingship and Empire]], [[Oaths and Vows]], [[Blessing]],
+[[Retribution]], [[Marriage]], [[Names and Naming]], [[Mourning and Lament]], [[Providence]], and
+[[Guilt and Conscience]]; connections [[A Sure House - The Faithful Priest and the House of David]],
+[[Sons of Belial - Worthless Men from Deuteronomy to Samuel]],
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]], [[By the Life of Pharaoh - Oaths Sworn by a King]],
+[[Rewarding Evil for Good - A False Charge That Is Exactly True]] (new Hebrew note: 25:21 uses *šûḇ*, matching
+Proverbs 17:13, and 25:39 returns *šûḇ* with Yahweh as subject),
+[[His Life Is Bound Up in the Boy's Life - Nephesh Tied to Nephesh]],
+[[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]],
+[[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]], and
+[[Wait for Yahweh - Proverbs 20.22 and the Refusal of Revenge]] (new section on *avenging yourself with your own
+hand*). Forward references marked *not yet ingested* were pointed at the new page in [[David Spares Saul at En Gedi]],
+[[David Marries Michal]], [[Jonathan Speaks for David]], [[Jonathan's Covenant and the Arrows]],
+[[Michal Helps David Escape]], [[Saul's Rash Oath]], [[David Feigns Madness at Gath]], [[Vengeance]], [[Folly]], and
+[[Marriage]]. Also `wiki/books/index.md` (41 / 47), People Index A-E (two new, four revised), F-M (two revised), and
+N-Z (two new, two revised), `wiki/places/index.md` (one new, five revised), `wiki/themes/index.md` (fifteen rows),
+Connections Index A-C (one revised), D-H (one new, three revised), O-S (one new, four revised), and T-Z (one revised),
+and `wiki/index.md`. Frontmatter totals: 527 passages, 412 people, 628 places, 88 themes, 994 connections.
+
+Judgment calls: the planned boundary 25:1–44 and title *David, Nabal, and Abigail* stand. Four new person pages:
+[[Nabal]], [[Abigail (wife of David)]] (qualified preemptively against David's sister Abigail, daughter of Nahash, in
+2 Samuel 17:25), [[Ahinoam (of Jezreel)]] (qualified against [[Ahinoam (wife of Saul)]]), and [[Palti (son of Laish)]]
+(qualified against the spy Palti son of Raphu in Numbers 13:9 and distinct from [[Paltiel]] son of Azzan in Numbers
+34:26, recording 2 Samuel 3:15's variant *Paltiel*). Laish (patronymic only, also colliding with Dan's former name),
+Nabal's unnamed servant (25:14–17), and Abigail's five attendants (25:42) are recorded on the relevant pages rather than
+given pages of their own. One new place page: [[Gallim]]. Two new connections for threads not yet captured:
+[[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]] and
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]; the nine existing connections touching
+chapter 25 were updated instead of duplicated.
+
+Recorded, not resolved: MT/WEB *wilderness of Paran* vs. Septuagint *Maon* at 25:1 (recalled); Ketiv *kəlibbô* vs. Qere
+*kālibbî* (*Calebite*) at 25:3; the crux *kōh leḥāy* at 25:6; whether David's request is shearing hospitality or a
+protection fee; *to the enemies of David* as a scribal softening (*tiqqun soferim*, recalled) at 25:22; the nature of
+Nabal's ten-day paralysis before Yahweh strikes him (25:37–38); whether *Ahinoam of Jezreel* comes from Judah's
+[[Jezreel (Judah)]] (filed there by proximity to Maon and Carmel in Joshua 15:55–56) or Issachar's [[Jezreel]]; and the
+name of Abigail's son (*Chileab* in 2 Samuel 3:3 vs. *Daniel* in 1 Chronicles 3:1, both WEB checked).
+
+Sources: 1 Samuel 25:1–44 from stored WEB (`raw/bible/1 Samuel.md`), with the not-yet-ingested 1 Samuel 26:2, 10; 27:3;
+28:3; 30:5, 9–10, 22, 24, 26. Comparisons from stored WEB Genesis–Ruth, 1 Samuel, Job, and Proverbs as cited on the
+passage page. Hebrew of 1 Samuel 25 from the WLC (OpenScriptures morphhb, `1Sam.xml`), checked 2026-11-30. 2 Samuel
+2:2; 3:2–3, 13–16; 13:23–28; 17:25; 1 Kings 14:10; 16:11; 21:21; 2 Kings 9:8; 1 Chronicles 3:1; Psalm 14:1; and Isaiah
+10:30 checked at bible-api.com (`translation=web`), 2026-11-30.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
+links, baseline 53 not-yet-started books.

@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Samuel buried at his house at Ramah — 1 Samuel 25:1
+
+*Samuel died; and all Israel gathered themselves together, and mourned for him, and buried him at his house at Ramah*
+(25:1; *bəḇêṯô bārāmâ*, WLC). The town where he was born (1:19), judged Israel, and built an altar (7:17) is also his
+grave, recalled again at 28:3 (stored WEB; not yet ingested). See [[David, Nabal, and Abigail]] and [[Samuel]].
+
+Source: stored WEB 1 Samuel 1:19; 7:17; 25:1; 28:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Under the tamarisk tree in Ramah* — 1 Samuel 22:6
 
 The WEB puts Saul *sitting in Gibeah, under the tamarisk tree in Ramah* (22:6). The Hebrew is *bārāmâ* (WLC), *in the
@@ -60,7 +68,7 @@ family *came to their house to Ramah* (1:19). The WLC has *hārāmāṯayim ṣ�
 two heights*, with *Zophim*, and *hārāmāṯâ*, *to Ramah*, in 1:19; the narrative treats them as one town.
 *Zophim* matches the ancestor named at the end of the verse, *Zuph*, and *the land of Zuph* of 9:5 (not yet
 ingested). This is Samuel's Ramah: his birthplace here, and later his home, his altar, and his grave (7:17;
-25:1; the grave not yet ingested).
+25:1, [[David, Nabal, and Abigail]]).
 
 **Which Ramah — flagged.** The wiki files Samuel's Ramah on this page, beside Benjamin's Ramah of Joshua
 18:25, because 1 Samuel calls it simply *Ramah* and gives no other qualifier. Whether the two are the same
@@ -103,6 +111,7 @@ come *to Samuel to Ramah* to ask for a king (8:4, stored WEB; not yet ingested).
 Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:1; all Israel mourns Samuel and buries him *at his house at Ramah*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *under the tamarisk tree in Ramah* (WEB), or *on the height* (left open).
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1; *David fled from Naioth in Ramah* to Jonathan.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:18–24; David's refuge with Samuel; Saul comes after him.
@@ -131,6 +140,8 @@ Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptur
 - [[Secu]] — the great well on Saul's way to Ramah (1 Samuel 19:22)
 
 ## Events here
+- Samuel dies; all Israel gathers, mourns, and buries him *at his house at Ramah* — 1 Samuel 25:1,
+  [[David, Nabal, and Abigail]]
 - Saul *under the tamarisk tree in Ramah* (WEB), holding court — 1 Samuel 22:6, [[Saul Kills the Priests of Nob]] (reading left open)
 - David flees *from Naioth in Ramah* to meet Jonathan — 1 Samuel 20:1, [[Jonathan's Covenant and the Arrows]]
 - David flees to Samuel here; they stay at Naioth in Ramah; Saul's messengers, then Saul, prophesy — 1 Samuel 19:18–24, [[Saul Among the Prophets at Naioth]]

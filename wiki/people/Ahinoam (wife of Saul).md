@@ -11,7 +11,7 @@ tags: [person]
 
 *The name of Saul's wife was Ahinoam the daughter of Ahimaaz* (14:50). She is the only wife of Saul named in 1
 Samuel, and she does nothing. The text does not say which of the five children of 14:49 are hers. Qualified because
-David also takes *Ahinoam of Jezreel* (25:43, stored WEB; not yet ingested); the text does not identify the two
+David also takes [[Ahinoam (of Jezreel)]] (25:43, [[David, Nabal, and Abigail]]); the text does not identify the two
 women, and the wiki keeps them apart. See [[Saul's Wars and Household]] and [[Ahimaaz (father of Ahinoam)]].
 
 When Saul curses Jonathan at the new moon he speaks of *the shame of your mother's nakedness* (20:30,

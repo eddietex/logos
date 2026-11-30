@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### Abigail's *blessing* and David's fourfold *Blessed* — 1 Samuel 25:27, 32–33, 39
+
+The root *brk* frames the resolution of chapter 25. [[Abigail (wife of David)]] calls the provisions she brings *this
+present* (*habbərāḵâ hazzōʾṯ*, literally *this blessing*, 25:27, WLC), using Jacob's word for his conciliatory gift to
+Esau (Genesis 33:11). David answers with a triple blessing — *Blessed is Yahweh, the God of Israel, who sent you today
+to meet me! Blessed is your discretion, and blessed are you* (25:32–33) — and adds a fourth when Nabal dies: *Blessed is
+Yahweh, who has pleaded the cause of my reproach* (25:39). Even Nabal's own servant says David originally sent
+messengers *to Greet* (*ləḇārēḵ*, literally *to bless*, 25:14, WLC) his master. See [[David, Nabal, and Abigail]].
+Source: stored WEB Genesis 33:11; 1 Samuel 25:14, 27, 32–33, 39; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Eli's blessing answered again — 1 Samuel 2:20–21
 
 *Eli blessed Elkanah and his wife*: *May Yahweh give you offspring from this woman for the petition
@@ -641,6 +651,8 @@ of two imperatives of *bārak* addressed to Yahweh in Deuteronomy; the other is 
 
 ## Key passages
 
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:14, 27, 32–33, 39; Abigail's gift called *this blessing*; David blesses
+  Yahweh, her discretion, and her, and blesses Yahweh again at Nabal's death.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:20–21; Eli blesses Elkanah and Hannah, and she bears five more.
 - [[Boaz Redeems at the Gate]] — Ruth 4:11–12; the town's blessing: *like Rachel and like Leah*; *like the house of Perez*.
 - [[Ruth at the Threshing Floor]] — Ruth 3:10; *You are blessed by Yahweh, my daughter*.

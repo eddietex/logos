@@ -15,8 +15,8 @@ tags: [connection]
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:20; *All Israel from Dan even to Beersheba knew that Samuel was
   established to be a prophet of Yahweh.* *(stored WEB)*
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:14; Ahimelech: *Who among all your servants is so faithful as David* *(stored WEB)*
-- 1 Samuel 25:28 — Abigail: *For Yahweh will certainly make my lord a sure house, because my lord fights
-  Yahweh's battles.* *(stored WEB; not yet ingested)*
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:28; Abigail: *For Yahweh will certainly make my lord a sure house,
+  because my lord fights Yahweh's battles.* *(stored WEB)*
 - 2 Samuel 7:16 — Nathan: *Your house and your kingdom will be made sure forever before you. Your throne
   will be established forever.* *(WEB checked at bible-api.com; not yet ingested)*
 - 1 Kings 11:38 — Ahijah to Jeroboam: *… that I will be with you, and will build you a sure house, as I

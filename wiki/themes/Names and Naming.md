@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Nabal is his name, and folly is with him* — 1 Samuel 25:25
+
+[[Abigail (wife of David)]] gives Scripture's bluntest equation of name and character: *for as his name is, so is he.
+Nabal is his name, and folly is with him* (*kî ḵišmô kēn-hûʾ nāḇāl šəmô ûnəḇālâ ʿimmô*, 25:25, WLC). Where Genesis
+explains names at birth from a parent's speech, here a wife reads her husband's name as a verdict on his conduct, tying
+*Nabal* directly to *nəḇālâ*, moral outrage/folly. See [[David, Nabal, and Abigail]] and
+[[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]]. Source: stored WEB 1 Samuel 25:25; Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *Sela Hammahlekoth* — 1 Samuel 23:28
 
 *Therefore they called that place Sela Hammahlekoth* (23:28), *selaʿ hammaḥləqôṯ* (WLC), *the rock of divisions* or
@@ -480,6 +489,7 @@ shoe removed'"* (10). The same verb, *māḥâ*, then commands Israel to *"blot 
 Amalek"* (19). See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deuteronomy 25.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:25; *as his name is, so is he. Nabal is his name, and folly is with him*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:28; *they called that place Sela Hammahlekoth*.
 - [[The Ark Is Captured]] — 1 Samuel 4:21; *Ichabod*, *The glory has departed from Israel*.
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:20, 28; *Samuel*, *because I have asked him of Yahweh*; *šāʾûl*, *given*

@@ -10,8 +10,8 @@ tags: [connection]
 - **Genesis 44:4** — [[The Silver Cup and Judah's Plea]]; *"Why have you rewarded evil for good?"* —
   ***lāmmâ šillamtem rāʿâ taḥat ṭôbâ***, **the phrase's first occurrence in Scripture**
 - **Genesis 37:3–4, 18–28** — [[Joseph Sold into Slavery]]; the coat, the errand, and the pit
-- **1 Samuel 24:17, 19; 25:21** — [[David Spares Saul at En Gedi]]; David on Nabal: *"he has returned me evil
-  for good"*
+- **1 Samuel 24:17, 19; 25:21** — [[David Spares Saul at En Gedi]]; [[David, Nabal, and Abigail]] — David on Nabal:
+  *"he has returned me evil for good"*
 - **Psalm 35:12; Psalm 38:20; Psalm 109:4–5** — the lament formula
 - **Proverbs 17:13** — *"Whoever rewards evil for good, evil shall not depart from his house"* —
   [[A Dry Morsel with Quietness]]
@@ -116,6 +116,15 @@ files checked (Genesis–2 Samuel) only at Genesis 44:4 and here; Psalm 35:12 (*
 the turning is in 24:19, not 24:17: where Joseph's steward charged *evil in place of good*, Saul prays that Yahweh pay
 David *good in place of* this day. The earlier wording is left in place and this note records the correction. Hebrew WLC
 (OpenScriptures morphhb), files `Gen` through `2Sam` and `Ps`, 2026-11-30.
+
+### 1 Samuel 25:21 checked against the Hebrew
+
+When [[David, Nabal, and Abigail]] was ingested (2026-11-30), the WLC confirmed that David's complaint about Nabal —
+*He has returned me evil for good* (25:21) — reads *wayyāšeḇ lî rāʿâ taḥaṯ ṭôḇâ*, using the verb *šûḇ* (*return*) rather
+than *šillēm* (*repay*). It thus matches Proverbs 17:13 (*mēšîḇ rāʿâ taḥaṯ ṭôḇâ*) word for word, while Genesis 44:4
+and 1 Samuel 24:19 use *šillēm*. Ten days after Abigail stops David's sword, David uses the same verb *šûḇ* for
+Yahweh's verdict: *Yahweh has returned* (*hēšîḇ*) *the evildoing of Nabal on his own head* (25:39). Source: stored WEB
+1 Samuel 25:21, 38–39; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Significance
 

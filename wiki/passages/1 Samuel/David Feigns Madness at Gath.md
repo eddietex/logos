@@ -79,7 +79,7 @@ glossed from the WLC, not from stored WEB). Both make the episode an occasion fo
   follows from both.
 - **He changed his taste.** WEB's *He changed his behavior* renders *wayšannô ʾeṯ-ṭaʿmô*, literally *he changed his
   taste* or *his discernment* (21:14 WLC). *Ṭaʿam* is the word Abigail is praised for: *Blessed is your discretion*
-  (25:33, stored WEB; not yet ingested). In the files searched (morphhb 1 Samuel, Deuteronomy, Psalms, Ecclesiastes) it
+  (25:33, [[David, Nabal, and Abigail]]). In the files searched (morphhb 1 Samuel, Deuteronomy, Psalms, Ecclesiastes) it
   otherwise appears only in Psalm 34:1's heading, which repeats the phrase *bəšannôṯô ʾeṯ-ṭaʿmô*, and in Psalm 119:66,
   *ṭûḇ ṭaʿam*, *good judgment*. David uses his discernment to pretend he has none.
 - **Madness, three times named.** Achish uses one root three times in two verses. The man is *mištaggēaʿ*, *insane*;

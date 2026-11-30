@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### Three oaths on the mountain road — 1 Samuel 25:22, 26, 34
+
+Three solemn oaths turn the crisis of chapter 25. David swears a self-curse oath to wipe out every male of [[Nabal]]'s
+house by morning (*God do so to the enemies of David, and more also*, 25:22), joining the formula of Ruth 1:17 and
+1 Samuel 3:17; 14:44; 20:13. [[Abigail (wife of David)]] answers with the doubled life-oath David once swore to Jonathan
+(*as Yahweh lives, and as your soul lives*, 25:26; 20:3), declaring that Yahweh has already restrained him. David then
+swears a third oath (*as Yahweh, the God of Israel, lives*, 25:34) confirming that only Abigail's haste stopped his
+first vow from being carried out — a rash oath left unfulfilled and praised as mercy. See [[David, Nabal, and Abigail]],
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]], and
+[[By the Life of Pharaoh - Oaths Sworn by a King]]. Source: stored WEB 1 Samuel 25:22, 26, 34; Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *Swear now therefore to me by Yahweh* — 1 Samuel 24:21–22
 
 Saul, having said *I know that you will surely be king*, asks David for an oath: *that you will not cut off my offspring
@@ -675,6 +687,8 @@ is kept across generations (2 Samuel 9; 21:7, recalled, not checked). See [[Jona
 20:3, 13, 17, 21, 42.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:22, 26, 34; David's self-curse vow stopped by Abigail's *as Yahweh lives,
+  and as your soul lives*, confirmed by David's third oath.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:21–22; *Swear now therefore to me by Yahweh*; *David swore to Saul*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:3, 13, 17, 21, 42; doubled life oath, self-curse oath, and perpetual oath *in Yahweh's name* between both houses.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:6; Saul's *As Yahweh lives, he shall not be put to death*, broken by 19:10.

@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *On me be the blame* and *no offense of heart* — 1 Samuel 25:24, 31
+
+One chapter after *David's heart struck him* over Saul's robe (24:5), [[Abigail (wife of David)]] appeals to David's
+future conscience as king: when Yahweh appoints him *prince over Israel*, refraining from Nabal's blood will be *no
+grief to you, nor offense of heart* (*ləp̄ûqâ ûləmiḵšôl lēḇ*, literally a tottering and a stumbling-block of heart,
+25:31, WLC). To open the path to that clean conscience, she first steps in front of the guilt herself: *On me, my lord,
+on me be the blame!* (*heʿāwōn*, 24, WLC). See [[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 24:5; 25:24,
+31; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *David's heart struck him* — 1 Samuel 24:5
 
 David cuts off the skirt of Saul's robe, and *afterward, David's heart struck him, because he had cut off Saul's skirt*
@@ -263,6 +272,8 @@ who breaks such an oath unknowing. The people's verdict is not about guilt at al
 Leviticus 5:4; 1 Samuel 14:24–45.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:24, 31; *On me, my lord, on me be the blame!*; *no grief to you, nor
+  offense of heart*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:5; *David's heart struck him*, over the cut skirt.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:22; *I am responsible for the death of all the persons of your father's house*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:27, 43; Jonathan found by the lot for an oath he did not hear.

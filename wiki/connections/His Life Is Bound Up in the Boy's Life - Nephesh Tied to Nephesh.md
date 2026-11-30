@@ -19,8 +19,8 @@ tags: [connection]
   he had to him; for he loved him as he loved his own soul*)
 - **1 Samuel 22:8** — Saul: *"all of you have conspired against me"* — *qəšartem*, the same verb, of
   Jonathan and David
-- **1 Samuel 25:29** — Abigail: *"bound in the bundle of life with Yahweh your God"* — a life bound up
-  with God, with a different verb, *ṣārar* (see the correction below)
+- **1 Samuel 25:29** — [[David, Nabal, and Abigail]]; Abigail: *"bound in the bundle of life with Yahweh your God"* —
+  a life bound up with God, with a different verb, *ṣārar* (see the correction below)
 
 ## Analysis
 

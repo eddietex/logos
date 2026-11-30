@@ -19,7 +19,7 @@ tags: [connection]
 **The word.** *Ḥerpâ*, *reproach, disgrace* (lemma 2781). In the WLC files of Genesis through 2 Samuel it occurs
 seven times: Rachel's *God has taken away my reproach* (Genesis 30:23); Jacob's sons on giving their sister to an
 uncircumcised man, *for that is a reproach to us* (Genesis 34:14); Joshua 5:9; 1 Samuel 11:2; 17:26; David's
-*the cause of my reproach* against Nabal (1 Samuel 25:39); and Tamar's plea to Amnon (2 Samuel 13:13).
+*the cause of my reproach* against Nabal (1 Samuel 25:39, [[David, Nabal, and Abigail]]); and Tamar's plea to Amnon (2 Samuel 13:13).
 Only three of these speak of a reproach on Israel as a people: Joshua 5:9, 1 Samuel 11:2, and 17:26.
 
 **The three.** At Gilgal the reproach is *of Egypt*, *ḥerpaṯ miṣrayim* (WLC), and Yahweh removes it after the

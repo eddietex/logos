@@ -388,7 +388,34 @@ off Saul's offspring, and goes back up to the stronghold (24:21–22). See [[Dav
 Source: stored WEB Genesis 16:5; 1 Samuel 18:18; 23:29–24:22. 2 Samuel 24:10 checked at bible-api.com (WEB). Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### Nabal, Abigail, and two new wives — 1 Samuel 25:1–44
+
+After Samuel's death David goes down to *the wilderness of Paran* (25:1). Hearing that the wealthy Calebite [[Nabal]]
+is shearing sheep in Carmel, he sends ten young men with a triple greeting of *peace*, reminds him that his shepherds
+were unharmed, and asks *whatever comes to your hand* for *your son David* (4–8). When Nabal answers *Who is David? Who
+is the son of Jesse?* and refuses provisions, David orders *Every man put on his sword!*, straps on his own, marches
+with four hundred men while two hundred stay *by the baggage*, and swears a self-curse oath to leave no male alive in
+Nabal's house by morning because *he has returned me evil for good* (10–13, 21–22).
+
+[[Abigail (wife of David)]] intercepts him with lavish provisions and a speech that names what En Gedi did not prevent:
+David is about to shed *blood without cause* and avenge himself with his own hand (24–31). She promises that Yahweh
+will build him *a sure house* because he *fights Yahweh's battles*, sets his soul *bound in the bundle of life*, and
+looks ahead to his appointment as *prince over Israel* (28–30). David blesses Yahweh who sent her, blesses her
+*discretion* (*ṭaʿam*, the word he feigned losing at Gath, 21:13), and blesses her for keeping him from *blood
+guiltiness*, sending her home *in peace* (32–35). When Yahweh strikes Nabal ten days later, David blesses Yahweh for
+pleading *the cause of my reproach* and keeping him back from evil, and takes Abigail as his wife, along with
+[[Ahinoam (of Jezreel)]], while Saul has already given [[Michal]] to [[Palti (son of Laish)]] (38–44). See
+[[David, Nabal, and Abigail]], [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]],
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]], and
+[[A Sure House - The Faithful Priest and the House of David]].
+
+Source: stored WEB 1 Samuel 21:13; 25:1–44. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 25:1–44 — goes down to the wilderness of Paran after Samuel's death; insulted by Nabal and marches with four
+  hundred swords to wipe out his house; restrained by Abigail's speech and blesses Yahweh and her discretion; blesses
+  Yahweh at Nabal's death; marries Abigail and Ahinoam of Jezreel while Michal is given to Palti.
+  [[David, Nabal, and Abigail]]
 - 1 Samuel 23:29–24:22 — spares Saul in the cave at En Gedi; cuts off the skirt of his robe and is struck in heart;
   *I will not stretch out my hand against my lord*; called *more righteous* and told *you will surely be king*; swears
   not to cut off Saul's offspring. [[David Spares Saul at En Gedi]]
@@ -443,6 +470,8 @@ Source: stored WEB Genesis 16:5; 1 Samuel 18:18; 23:29–24:22. 2 Samuel 24:10 c
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:1–44; sends ten young men to Nabal; marches with four hundred swords and
+  swears a self-curse oath; stopped by Abigail's speech; blesses Yahweh at Nabal's death; marries Abigail and Ahinoam.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22; in the cave; the skirt of the robe; *Yahweh's anointed*; *my father*; *May Yahweh judge between me and you*; *A dead dog? A flea?*; the oath to Saul.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; Jonathan *strengthened his hand in God*; *you will be king over Israel*; the covenant *before Yahweh*; the Ziphites' betrayal; the chase in Maon and the Philistine raid.
 - [[David Saves Keilah]] — 1 Samuel 23:1–14; *Shall I go and strike these Philistines?*; saves Keilah; *Bring the ephod here*; *I beg you, tell your servant*; into the wilderness of Ziph.
@@ -478,6 +507,10 @@ Source: stored WEB Genesis 16:5; 1 Samuel 18:18; 23:29–24:22. 2 Samuel 24:10 c
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Abigail (wife of David)]] — Nabal's widow, whose speech keeps David from bloodguilt and whom he marries (25:23–42)
+- [[Ahinoam (of Jezreel)]] — taken as wife alongside Abigail (25:43)
+- [[Nabal]] — wealthy Calebite who insults his messengers and is struck by Yahweh (25:2–39)
+- [[Palti (son of Laish)]] — man of Gallim to whom Saul gives Michal (25:44)
 - [[The Ziphites]] — men of his own tribe who offer to deliver him up to Saul (23:19–20)
 - [[Abiathar]] — the priest who escapes Nob to him, *you will be safe with me* (22:20–23), and brings him the ephod at
   Keilah (23:6, 9)

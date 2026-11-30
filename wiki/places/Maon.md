@@ -23,12 +23,18 @@ The town's first appearance in a story. *David and his men were in the wildernes
 the desert* (23:24), *bəmiḏbar māʿôn* (WLC). Saul follows; David *went down to the rock, and stayed in the wilderness of
 Maon*, and Saul *pursued David in the wilderness of Maon* (23:25). On one mountain the two bands are on either side,
 Saul's men *surrounding* David's, until a Philistine raid calls Saul away. The place is named [[Sela Hammahlekoth]]
-(23:26–28). Maon is listed beside Ziph and Carmel in Joshua 15:55, and the next chapter but one begins *There was a man
-in Maon, whose possessions were in Carmel* (25:2; stored WEB, not yet ingested). See
-[[Jonathan Strengthens David at Horesh]]. Source: stored WEB Joshua 15:55; 1 Samuel 23:24–28; 25:2. Hebrew WLC
-(OpenScriptures morphhb), 2026-11-30.
+(23:26–28). Maon is listed beside Ziph and Carmel in Joshua 15:55, and chapter 25 begins *There was a man in Maon, whose
+possessions were in Carmel* (25:2, [[David, Nabal, and Abigail]]). See [[Jonathan Strengthens David at Horesh]].
+Source: stored WEB Joshua 15:55; 1 Samuel 23:24–28; 25:2. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### Nabal's home — 1 Samuel 25:2
+
+*There was a man in Maon, whose possessions were in Carmel* (25:2; *bəmāʿôn*, WLC). [[Nabal]] lives here while shearing
+his three thousand sheep and a thousand goats in neighboring [[Carmel (Judah)]]. See [[David, Nabal, and Abigail]].
+Source: stored WEB 1 Samuel 25:2; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:2; home of Nabal, whose possessions are in Carmel.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24–28; the wilderness of Maon, where Saul pursues David.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[Israel's Repentance Under Ammon]] — Judges 10:12; the same name for a people; not connected.
@@ -43,3 +49,4 @@ in Maon, whose possessions were in Carmel* (25:2; stored WEB, not yet ingested).
 ## Events here
 - Allotted to Judah (Joshua 15:55).
 - Saul pursues David in its wilderness; called away by a Philistine raid at Sela Hammahlekoth (1 Samuel 23:24–28).
+- Home of Nabal, whose flocks and shearing are in Carmel (1 Samuel 25:2, [[David, Nabal, and Abigail]]).

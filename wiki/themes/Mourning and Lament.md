@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *All Israel … mourned for him* — 1 Samuel 25:1
+
+*Samuel died; and all Israel gathered themselves together, and mourned for him, and buried him at his house at Ramah*
+(25:1; *wayyispəḏû lô*, WLC). No period of days is counted (unlike Aaron and Moses' thirty days in Numbers 20:29;
+Deuteronomy 34:8), and no words of lament are recorded; the single verse gathers *all Israel* one last time around the
+prophet who judged and anointed them, and is recalled verbatim at 28:3 when Saul faces the Philistines without him. See
+[[David, Nabal, and Abigail]] and [[Samuel]]. Source: stored WEB 1 Samuel 25:1; 28:3; Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ### *Lamented after Yahweh* — 1 Samuel 7:2, 6
 
 Twenty years after the ark came to Kiriath Jearim, *all the house of Israel lamented after Yahweh* (7:2). The
@@ -382,6 +391,8 @@ in the field, after the boy leaves, David and Jonathan *kissed one another, and 
 the most* (20:41). See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 1:7; 20:34, 41.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:1; Samuel dies, and *all Israel gathered themselves together, and mourned
+  for him, and buried him at his house at Ramah*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:34, 41; Jonathan fasts in grief; both weep together, *and David wept the most*.
 - [[Samuel Anoints David]] — 1 Samuel 16:1; *How long will you mourn for Saul?*
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11, 35; Samuel cries all night, and mourns for Saul.

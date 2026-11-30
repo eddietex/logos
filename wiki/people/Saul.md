@@ -512,6 +512,15 @@ down after David again. See [[David Spares Saul at En Gedi]] and
 Source: stored WEB Genesis 21:23; 38:26; Judges 3:24; 1 Samuel 15:27; 23:17; 24:1–22; 26:1–2. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### Gives Michal to Palti — 1 Samuel 25:44
+
+Saul is absent from the Nabal narrative until its final verse: *Now Saul had given Michal his daughter, David's wife, to
+Palti the son of Laish, who was of Gallim* (25:44). Placed directly after David's marriages to [[Abigail (wife of David)]]
+and [[Ahinoam (of Jezreel)]] (42–43), the notice severs David's marriage tie to Saul's house while still calling
+[[Michal]] *David's wife*. See [[David, Nabal, and Abigail]] and [[Palti (son of Laish)]].
+
+Source: stored WEB 1 Samuel 25:42–44.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -580,9 +589,12 @@ morphhb), 2026-11-30.
 - Seeks David at En Gedi with three thousand chosen men; spared in the cave, the skirt of his robe cut off; weeps;
   *You are more righteous than I*; *I know that you will surely be king*; asks David's oath for his offspring; goes
   home — 23:29–24:22.
+- Gives Michal his daughter, *David's wife*, to Palti the son of Laish, of Gallim — 25:44,
+  [[David, Nabal, and Abigail]].
 
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:44; not present in the story; reported as having given Michal to Palti.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:1–22; the three thousand; the cave and the cut skirt; *Is that your voice, my son David?*; *You are more righteous than I*; *I know that you will surely be king*; the oath for his offspring.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; *the hand of Saul my father won't find you*; *You are blessed by Yahweh*; *he deals very crafty*; the chase on the mountain, called off by the Philistines.
 - [[David Saves Keilah]] — 1 Samuel 23:7–14; *God has delivered him into my hand*; musters the people to besiege Keilah; gives up; seeks David *every day*, *but God didn't deliver him into his hand*.

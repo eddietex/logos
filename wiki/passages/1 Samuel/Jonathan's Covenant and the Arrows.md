@@ -151,7 +151,7 @@ throne, and Saul treats his son as he treated David.
   chapter seam is not explained by the text; the wiki records the tension and does not resolve it.
 - **As Yahweh lives, and as your soul lives.** David's oath in verse 3 joins the divine oath (*as Yahweh lives*) to the
   royal or personal oath (*as your soul lives*). In the stored books this doubled form appears here for the first time;
-  Abigail uses the exact same pair to David at 25:26 (stored WEB; not yet ingested). See
+  Abigail uses the exact same pair to David at 25:26 ([[David, Nabal, and Abigail]]). See
   [[By the Life of Pharaoh - Oaths Sworn by a King]] and [[Oaths and Vows]].
 - **A step between me and death.** *There is but a step between me and death* (3) is David's sharpest statement of his
   danger so far. The contrast with Jonathan's *you will not die* (2) and Saul's later *he shall surely die!* (31) frames

@@ -58,21 +58,30 @@ scarlet line in her window. Michal's next scene in 1 Samuel is her father giving
 the ark, *and she despised him in her heart* (WLC; paraphrased; no 2 Samuel WEB stored). The phrase is the one of
 19:12. The love stated at 18:20 and 18:28 is not stated again after 19:17.
 
-**Ahead (not yet ingested).** While David is a fugitive, Saul gives her to *Palti the son of Laish, who was of
-Gallim* (25:44, stored WEB). David demands her back (2 Samuel 3:13–16), and her last scene is at the window (2 Samuel
-6:16–23) (WLC; paraphrased).
+**Given to Palti — 1 Samuel 25:44.** Immediately after David marries [[Abigail (wife of David)]] and
+[[Ahinoam (of Jezreel)]] (25:42–43), a closing notice reports: *Now Saul had given Michal his daughter, David's wife,
+to Palti the son of Laish, who was of Gallim* (25:44). She is still called *David's wife* (*ʾēšeṯ dāwiḏ*, WLC) even as
+her father gives her away, and she neither speaks nor acts. See [[David, Nabal, and Abigail]], [[Palti (son of Laish)]],
+and [[Gallim]].
 
-Source: stored WEB Genesis 31:19, 34–35; Joshua 2:4–5, 15, 21; 1 Samuel 19:6, 11–17; 25:44. Hebrew WLC
-(OpenScriptures morphhb), 2026-11-28; 2 Samuel 3:13–16; 6:16–23 in the WLC only.
+**Ahead (not yet ingested).** David demands her back from Ishbosheth as his condition for a treaty with Abner, and
+Paltiel follows her weeping to Bahurim (2 Samuel 3:13–16, WEB checked); her last scene is at the window (2 Samuel
+6:16–23, WLC paraphrased).
+
+Source: stored WEB Genesis 31:19, 34–35; Joshua 2:4–5, 15, 21; 1 Samuel 19:6, 11–17; 25:42–44. 2 Samuel 3:13–16 checked
+at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-28, 2026-11-30; 2 Samuel
+6:16–23 in the WLC only.
 
 ## Timeline / key events
 - Named as Saul's younger daughter — 1 Samuel 14:49.
 - Loves David; made *a snare*; given to David for two hundred Philistine foreskins — 18:20–28. [[David Marries Michal]]
 - Warns David, lets him down through the window, puts the teraphim in his bed, and lies to Saul's messengers and
   to Saul — 19:11–17. [[Michal Helps David Escape]]
-- Given by Saul to Palti son of Laish — 25:44 (not yet ingested).
+- Given by Saul to [[Palti (son of Laish)]], of Gallim — 25:44. [[David, Nabal, and Abigail]]
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:44; *Michal his daughter, David's wife*, given by Saul to Palti son of
+  Laish.
 - [[Michal Helps David Escape]] — 1 Samuel 19:11–17; *David's wife*; the window, the teraphim in the bed, *He is sick*, and *Why have you deceived me thus?*
 - [[David Marries Michal]] — 1 Samuel 18:20–28; *Michal, Saul's daughter, loved David*; *a snare*; given to David as wife.
 - [[Saul's Wars and Household]] — 1 Samuel 14:49; *the younger*.
@@ -82,6 +91,7 @@ Source: stored WEB Genesis 31:19, 34–35; Joshua 2:4–5, 15, 21; 1 Samuel 19:6
 - [[Merab]] — her elder sister
 - [[Jonathan (son of Saul)]], [[Ishvi (son of Saul)]], and [[Malchishua]] — her brothers
 - [[David]] — whom she loves and marries (18:20, 27)
+- [[Palti (son of Laish)]] — the man of Gallim to whom Saul gives her (25:44)
 - [[Adriel]] — her sister's husband; named with her in the WLC of 2 Samuel 21:8
 - [[Rachel]] — the earlier *younger* daughter (Genesis 29:26), and the earlier daughter who used her father's teraphim
   for a husband in flight (Genesis 31:19–35)

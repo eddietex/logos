@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### Abigail, Ahinoam, and Michal given to Palti — 1 Samuel 25:3, 39–44
+
+Chapter 25 redraws [[David]]'s household in six verses. After [[Nabal]] dies, David sends messengers to Carmel to take
+[[Abigail (wife of David)]] as his wife; she bows, offers *to wash the feet of the servants of my lord*, and rides after
+them with five attendants (25:39–42). The next verse records David's first narrated plural marriage: *David also took
+Ahinoam of Jezreel; and they both became his wives* (25:43, [[Ahinoam (of Jezreel)]]). The closing verse severs his
+marriage to Saul's house: *Now Saul had given Michal his daughter, David's wife, to Palti the son of Laish, who was of
+Gallim* (25:44, [[Michal]], [[Palti (son of Laish)]]). Both new wives come from Judah's southern hill country near
+Hebron, while the narrator still calls Michal *David's wife*. See [[David, Nabal, and Abigail]]. Source: stored WEB
+1 Samuel 25:3, 39–44; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *I have purchased to be my wife* — Ruth 4:1–12
 
 The marriage Ruth asked for at the threshing floor is made at the gate as part of a land transaction.
@@ -620,11 +631,13 @@ morphhb), 2026-11-28.
 The pericope calls her *Michal, David's wife* (19:11), and she acts as one against her father, the king who gave her
 as *a snare* (18:21). She warns her husband, lets him down through the window, and covers his escape with the
 teraphim and two lies (19:11–17). Saul's charge is that she *let my enemy go* (19:17). David says nothing to her, and
-the next time the narrator speaks of the marriage Saul has given her to Palti (25:44, stored WEB; not yet ingested).
+the next time the narrator speaks of the marriage Saul has given her to Palti (25:44, [[David, Nabal, and Abigail]]).
 Rachel, too, sided with her husband against her father with the teraphim (Genesis 31:14–16, 19, 34–35). See
 [[Michal Helps David Escape]]. Source: stored WEB Genesis 31:14–35; 1 Samuel 18:21; 19:11–17; 25:44.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 39–44; David marries Abigail and Ahinoam of Jezreel (first narrated
+  plural marriage); Saul gives Michal to Palti son of Laish.
 - [[Michal Helps David Escape]] — 1 Samuel 19:11–17; *Michal, David's wife*, saves him from her father.
 - [[David Marries Michal]] — 1 Samuel 18:17–27; Merab offered and given to Adriel; Michal given for a bride-price of foreskins.
 - [[Boaz Redeems at the Gate]] — Ruth 4:9–12; Ruth acquired as Boaz's wife before witnesses; *like Rachel and like Leah*.

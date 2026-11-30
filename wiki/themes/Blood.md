@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Blood guiltiness* and *blood without cause* — 1 Samuel 25:26, 31, 33
+
+Abigail intercepts David on his way to slaughter [[Nabal]]'s house by naming what the sword would incur: *blood
+guiltiness* (*mibbôʾ ḇəḏāmîm*, literally *entering into bloods*, 25:26, 33, WLC) and *shed[ding] blood without cause*
+(*lišpōḵ-dām ḥinnām*, 25:31, WLC) — echoing Jonathan's plea to Saul against *innocent blood … without a cause* (19:5).
+David accepts the verdict and blesses her for keeping him *from blood guiltiness* (33). See
+[[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 19:5; 25:26, 31, 33; Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### Their blood laid on Abimelech — Judges 9:24
 
 *That the violence done to the seventy sons of Jerubbaal might come, and that their blood might be laid
@@ -442,6 +451,8 @@ against having *shed blood without cause*. See [[Jonathan Speaks for David]] and
 Deuteronomy 19:10, 13; 21:8–9; 27:25; 1 Samuel 19:5; 25:31. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:26, 31, 33; Abigail keeps David from *blood guiltiness* and shedding
+  *blood without cause* (*dām ḥinnām*).
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *innocent blood*, *without a cause*, Deuteronomy's term in Jonathan's plea.
 - [[Saul's Rash Oath]] — 1 Samuel 14:32–34; the starving army eats *with the blood*, and Saul makes them slaughter at a great stone.
 - [[The Fall of Abimelech]] — Judges 9:24; the blood of the seventy laid on Abimelech and on Shechem.

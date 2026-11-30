@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Returned me evil for good* and *returned on his own head* — 1 Samuel 25:21, 38–39
+
+David's anger against [[Nabal]] is cast in the accounting formula of Genesis 44:4 and Proverbs 17:13: *He has returned
+me evil for good* (*wayyāšeḇ lî rāʿâ taḥaṯ ṭôḇâ*, 25:21, WLC — matching Proverbs 17:13's exact verb *šûḇ*). Stopped by
+[[Abigail (wife of David)]] from collecting the debt by sword, David watches Yahweh settle it himself ten days later:
+*Yahweh struck Nabal, so that he died*, and *Yahweh has returned the evildoing of Nabal on his own head* (25:38–39;
+*hēšîḇ … bərōʾšô*, echoing Judges 9:56–57 on Abimelech). See [[David, Nabal, and Abigail]] and
+[[Rewarding Evil for Good - A False Charge That Is Exactly True]]. Source: stored WEB Judges 9:56–57; 1 Samuel 25:21,
+38–39; Proverbs 17:13; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *May Yahweh reward you good* — 1 Samuel 24:17–19
 
 Saul states the account: *you have done good to me, whereas I have done evil to you*, with *gāmal* (24:17), the verb of
@@ -743,6 +753,8 @@ offense. It is also capped, at forty, for the sake of *"your brother"* (3). The 
 proportion run past the limit. See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deuteronomy 25.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:21, 38–39; *returned me evil for good*; *Yahweh struck Nabal*; *returned
+  the evildoing of Nabal on his own head*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:17–19; *done good … done evil*; *may Yahweh reward you good*.
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:30, 36; *those who honor me I will honor*; the fattened house begs bread.
 - [[The War Against Benjamin]] — Judges 20:37–48; Gibeah struck and burned, and then the tribe.

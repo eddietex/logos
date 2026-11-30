@@ -101,7 +101,7 @@ Philistines (25); four verses later the king's enemy is the king.
   now he offers him a daughter for the same quality.
 - **Yahweh's battles.** *Wǝhillāḥēm milḥămôṯ YHWH* (17, WLC). The phrase *milḥămôṯ YHWH* occurs in the Hebrew files
   checked at Numbers 21:14, *the book of the Wars of Yahweh*; here; and at 25:28, where Abigail tells David *my lord
-  fights Yahweh's battles* (stored WEB; not yet ingested). Saul says it as a cover; Abigail will say it as a blessing.
+  fights Yahweh's battles* ([[David, Nabal, and Abigail]]). Saul says it as a cover; Abigail will say it as a blessing.
   At Elah, David had said *the battle is Yahweh's* (17:47). See
   [[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]].
 - **My hand, and the hand of the Philistines.** *ʾAl-tǝhî yāḏî bô ûṯǝhî-ḇô yaḏ-pǝlištîm* (17), said again at 21 and
@@ -244,14 +244,14 @@ is the plan David will carry out against Uriah (2 Samuel 11:14–17, recalled, n
 - Exodus 23:33; Deuteronomy 7:16; Joshua 23:12–13; Judges 2:3; 8:27 — *a snare* —
   [[Little by Little - The Hornet, the Snare, and the Land Not Taken]]
 - Exodus 22:16–17 — the *dowry of virgins*
-- Numbers 21:14; 1 Samuel 25:28 — *Yahweh's battles*
+- Numbers 21:14; 1 Samuel 25:28 — *Yahweh's battles* — [[David, Nabal, and Abigail]]
 - 1 Samuel 14:24 — *avenged of my enemies*
 - 1 Samuel 14:52 — *any valiant man*
 - 1 Samuel 17:25 — the king's daughter promised — [[David Comes to the Camp]]
 - 1 Samuel 18:12–15 — *Yahweh was with him*; Saul's fear — [[Saul's Jealousy of David]],
   [[I Will Be With You - The Promise of Presence]]
 - 1 Samuel 19:11–17 — Michal saves David — [[Michal Helps David Escape]]
-- 1 Samuel 25:44; 2 Samuel 3:13–16; 6:16–23 — Michal after the marriage (not yet ingested)
+- 1 Samuel 25:44 ([[David, Nabal, and Abigail]]); 2 Samuel 3:13–16; 6:16–23 (not yet ingested) — Michal after the marriage
 - 2 Samuel 12:1–4 — *the poor man* of Nathan's parable (not yet ingested)
 - 2 Samuel 21:8 — Adriel's sons, and the Merab/Michal reading (not yet ingested)
 

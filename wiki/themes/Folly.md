@@ -6,10 +6,21 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Nabal is his name, and folly is with him* — 1 Samuel 25:3–38
+
+[[Nabal]] embodies the moral fool (*nāḇāl*) of Israel's vocabulary: *surly and evil in his doings*, *a worthless
+fellow* (*ben-bəliyyaʿal*, 17, 25), refusing provisions at shearing to the men who guarded his flocks like a wall, and
+feasting *like the feast of a king* in drunken ignorance while swords march toward his house (25:3, 10–11, 36).
+[[Abigail (wife of David)]] explicitly ties his name to the outrage-noun of Genesis 34:7 and Judges 19:23: *as his name
+is, so is he. Nabal is his name, and folly is with him* (*nāḇāl šəmô ûnəḇālâ ʿimmô*, 25, WLC). See
+[[David, Nabal, and Abigail]], [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]], and
+[[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]. Source: stored WEB 1 Samuel 25:3–38; Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *Do I lack madmen?* — 1 Samuel 21:13–15
 
 Madness performed rather than suffered. David *changed his ṭaʿam*, his *taste* or *discernment* (21:14 WLC), the word
-for which Abigail is later blessed (*Blessed is your discretion*, 25:33, stored WEB; not yet ingested). He *pretended
+for which Abigail is later blessed (*Blessed is your discretion*, 25:33, [[David, Nabal, and Abigail]]). He *pretended
 to be insane*, and Achish names the condition three times with the root *šāgaʿ* (*insane*, *madmen*, *play the madman*,
 21:15–16 WLC), the root of the covenant curse *Yahweh will strike you with madness* (Deuteronomy 28:28, 34). The
 narrator's verb for the pretending, *wayyiṯhōlēl* (21:14 WLC), shares its consonants *h-l-l* with the Preacher's
@@ -482,6 +493,8 @@ among the Philistines* (14:29–30). The pursuit ends early (14:46). See [[Saul'
 Samuel 13:13; 14:24–46.
 
 ## Key passages
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:3–38; *Nabal is his name, and folly is with him*; drunken feast and
+  divine judgment.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:13–15; feigned madness; *Do I lack madmen?*
 - [[Saul's Rash Oath]] — 1 Samuel 14:24–30; the oath that left the army faint; *My father has troubled the land*.
 - [[The War Against Benjamin]] — Judges 20:6, 10; *lewdness and folly in Israel*.

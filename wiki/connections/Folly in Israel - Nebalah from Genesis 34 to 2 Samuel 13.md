@@ -15,6 +15,8 @@ tags: [connection]
 - Judges 19:23–24 — the old man at Gibeah, *"don't do this folly"*. See [[The Levite's Concubine at Gibeah]]
 - [[The War Against Benjamin]] — Judges 20:6, 10; the Levite and the assembly, *"they have committed
   lewdness and folly in Israel"*
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:25; Abigail on her husband: *"Nabal is his name, and folly is with him"*
+  (*nāḇāl šəmô ûnəḇālâ ʿimmô*, WLC)
 - 2 Samuel 13:12 — Tamar to Amnon, *"don't do this folly… no such thing ought to be done in Israel"*
 - Jeremiah 29:23 — the false prophets in Babylon, *"they have done foolish things in Israel, and have
   committed adultery with their neighbors' wives"*

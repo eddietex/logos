@@ -15,12 +15,26 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 **Saul's monument — 1 Samuel 15:12.** Returning from Amalek, *Saul came to Carmel, and behold, he set up a monument
 for himself, and turned, and passed on, and went down to Gilgal*. The verse names no region; this Carmel, on a
-southern route near Maon, is the likely one, and 1 Samuel 25:2 places Nabal's flocks at *Carmel* with Maon (stored WEB;
-not yet ingested). The *monument* is *yāḏ*, a *hand* (WLC). See [[Saul Rejected over Amalek]].
+southern route near Maon, is the likely one, and 1 Samuel 25:2 places Nabal's flocks at *Carmel* with Maon
+([[David, Nabal, and Abigail]]). The *monument* is *yāḏ*, a *hand* (WLC). See [[Saul Rejected over Amalek]].
 
 Source: stored WEB 1 Samuel 15:12; 25:2. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### Nabal's shearing and Abigail's home — 1 Samuel 25:2–42
+
+[[Nabal]] of [[Maon]] holds his possessions here — *three thousand sheep and a thousand goats* — and shears his sheep
+*in Carmel* (25:2). [[David]]'s men protected Nabal's shepherds *all the while they were in Carmel* (25:7), and David
+sends ten young men *up to Carmel* to greet him (25:5). After [[Abigail (wife of David)]] intercepts David on the
+mountain road and Yahweh strikes Nabal, David's servants come *to Abigail to Carmel* to fetch her as his wife (25:40).
+Later notices remember her as *Abigail the wife of Nabal the Carmelite* (27:3; 30:5; 2 Samuel 2:2; 3:3). See
+[[David, Nabal, and Abigail]].
+
+Source: stored WEB 1 Samuel 25:2, 5, 7, 40; 27:3; 30:5. 2 Samuel 2:2; 3:3 checked at bible-api.com (`translation=web`),
+2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:2, 5, 7, 40; Nabal's shearing and possessions; where David's servants
+  fetch Abigail.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:12; presumably, where Saul sets up a monument for himself.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 
@@ -29,4 +43,6 @@ Source: stored WEB 1 Samuel 15:12; 25:2. Hebrew WLC (OpenScriptures morphhb), 20
 
 ## Events here
 - Saul sets up a monument for himself on the way back from Amalek (1 Samuel 15:12; identification presumed).
+- Nabal shears his flocks here and insults David's messengers; David's servants later fetch Abigail from here as his wife
+  (1 Samuel 25:2–42, [[David, Nabal, and Abigail]]).
 - Allotted to Judah (15:55); nothing else is narrated.

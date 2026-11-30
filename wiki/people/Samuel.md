@@ -273,11 +273,22 @@ the prophets prophesying, and Samuel standing as head over them*, *ʿōmēḏ ni
 is shown leading prophets. He says nothing in the pericope. The Spirit of God comes on each group of messengers, and
 then on Saul, who prophesies *before Samuel* and lies naked there all day and night (19:24). At 15:35 *Samuel came no
 more to see Saul until the day of his death*, *wǝlōʾ-yāsap̄ šǝmûʾēl lirʾôṯ ʾeṯ-šāʾûl* (WLC); here it is Saul who
-comes. **Recorded, not resolved:** whether the two verses conflict depends on how *see* is read. This is Samuel's last
-scene alive with either king; his death is reported at 25:1. See [[Saul Among the Prophets at Naioth]] and
-[[All That Day and All That Night - Saul Fallen Before Samuel]].
+comes. **Recorded, not resolved:** whether the two verses conflict depends on how *see* is read. This is Samuel's last scene alive with either king; his death is reported at 25:1. See
+[[Saul Among the Prophets at Naioth]] and [[All That Day and All That Night - Saul Fallen Before Samuel]].
 
 Source: stored WEB 1 Samuel 15:35; 16:13; 19:18–24; 25:1. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
+### Death and burial at Ramah — 1 Samuel 25:1
+
+*Samuel died; and all Israel gathered themselves together, and mourned for him, and buried him at his house at Ramah*
+(25:1). The prophet who has anchored the book since chapter 1 dies in a single verse, with no age given, no farewell
+speech beyond chapter 12, and no named successor. *All Israel gathered themselves together*, *wayyiqqāḇəṣû* (WLC), uses
+the verb of Mizpah (7:6) and of the elders' demand for a king (8:4). His burial *at his house at Ramah* (*bəḇêṯô
+bārāmâ*, WLC) returns him to the home of 7:17 and is recalled almost verbatim at 28:3 before Saul turns to the medium
+at Endor (stored WEB; not yet ingested). Immediately after his death, David nearly sheds blood in private vengeance,
+and Abigail steps into the prophetic role Samuel leaves vacant. See [[David, Nabal, and Abigail]].
+
+Source: stored WEB 1 Samuel 7:6, 17; 8:4; 25:1; 28:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Timeline / key events
 
@@ -300,8 +311,11 @@ Source: stored WEB 1 Samuel 15:35; 16:13; 19:18–24; 25:1. Hebrew WLC (OpenScri
 - Sent to Bethlehem with a horn of oil; looks at Eliab; anoints David *in the middle of his brothers* — 16:1–13.
 - Shelters David at Naioth in Ramah; stands at the head of the company of prophets while Saul's messengers, and then
   Saul, prophesy; Saul lies naked before him — 19:18–24.
+- Dies; all Israel gathers, mourns for him, and buries him *at his house at Ramah* — 25:1,
+  [[David, Nabal, and Abigail]].
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:1; dies, mourned by all Israel, and buried *at his house at Ramah*.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:18–24; shelters David; *standing as head over* the prophets; Saul naked *before Samuel*.
 - [[Samuel Anoints David]] — 1 Samuel 16:1–13; told to stop mourning, sent to Bethlehem, mistaken about Eliab, and anoints David.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:1–35; the commission, the night of crying out, the sentence, the robe, Agag, and mourning.

@@ -25,7 +25,8 @@ David becomes *captain over them*, *ləśār* (WLC), the title of his old post u
 (22:6). By Keilah they are *about six hundred* (23:13). They hide in the innermost part of the cave at En Gedi (24:3).
 Against Nabal, *about four hundred men followed David, and two hundred stayed by the baggage* (25:13). The six hundred
 cross with him to Achish, *every man with his household* (27:2–3). After Ziklag, *all the wicked men and worthless
-fellows* among them refuse to share the plunder with the men left at the brook Besor (30:21–22) (all stored WEB; not yet ingested).
+fellows* among them refuse to share the plunder with the men left at the brook Besor (30:21–22) (27:2–3 and 30:21–22
+stored WEB; not yet ingested).
 
 See [[The Cave of Adullam]] and [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]. Source: stored WEB
 1 Samuel 22:1–6; 23:13; 24:3; 25:13; 27:2–3; 30:22; Judges 11:3; 18:25. Hebrew WLC (OpenScriptures morphhb),
@@ -62,6 +63,18 @@ from Abishai, by name (26:8). See [[David Spares Saul at En Gedi]] and
 [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel
 24:3–7, 22; 26:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *A wall to us both by night and by day* — 1 Samuel 25:5–40
+
+Ten of David's *young men* go up to Carmel to greet [[Nabal]] in David's name and report his insult (25:5–12). One of
+Nabal's own young men testifies to [[Abigail (wife of David)]] that David's men *were very good to us, and we were not
+harmed, and we didn't miss anything … They were a wall to us both by night and by day* (25:15–16). When David commands
+*Every man put on his sword!*, every man straps on his sword: *About four hundred men followed David, and two hundred
+stayed by the baggage* (25:13), the first 400/200 split of the six hundred, anticipating the brook Besor (30:9–10, 24).
+Abigail directs her *present* (*blessing*) *to the young men who follow my lord* (25:27); after Nabal's death, David's
+servants fetch Abigail from Carmel, and she offers *to wash the feet of the servants of my lord* (25:40–41). See
+[[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:5–16, 20, 27, 40–41; 30:9–10, 24. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -72,10 +85,14 @@ from Abishai, by name (26:8). See [[David Spares Saul at En Gedi]] and
   [[Jonathan Strengthens David at Horesh]]
 - With him in the innermost part of the cave at En Gedi; urge him to strike Saul, and are checked — 1 Samuel 24:3–7,
   [[David Spares Saul at En Gedi]]
+- Praised as *a wall* to Nabal's shepherds; four hundred march against Nabal while two hundred stay by the baggage;
+  receive Abigail's provisions and later fetch her to David — 1 Samuel 25:5–16, 27, 40, [[David, Nabal, and Abigail]]
 - Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:5–16, 20, 27, 40–41; ten messengers; *a wall* to the shepherds; 400 with
+  swords and 200 *by the baggage*; receive Abigail's gift and fetch her.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:3–7, 22; in the cave; *the day of which Yahweh said to you*; checked by David's words.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24–26; in the wilderness of Maon; surrounded on the mountain.
 - [[David Saves Keilah]] — 1 Samuel 23:3, 5, 12–13; *afraid here in Judah*; the battle; *about six hundred*.

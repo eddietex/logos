@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *On me, my lord, on me be the blame!* — 1 Samuel 25:23–35
+
+After Samuel's death opens chapter 25, [[Abigail (wife of David)]] steps into the breach between David's four hundred
+armed men and [[Nabal]]'s house. She falls at David's feet and absorbs the guilt onto herself — *On me, my lord, on me
+be the blame!* (*bî-ʾănî ʾăḏōnî heʿāwōn*, 25:24, WLC; compare Rebekah at Genesis 27:13 and Judah at Genesis 44:33) —
+and advocates for both her household's survival and David's future conscience as *prince over Israel* (28–31). David
+answers *I have listened to your voice, and have granted your request* (literally *lifted up your face*, 35, WLC). See
+[[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:23–35; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Samuel cries for Israel — 1 Samuel 7:5–9
 
 The question of 2:25 is answered in narrative. Samuel promises *I will pray to Yahweh for you* (7:5); the people
@@ -578,6 +587,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
 
+- [[David, Nabal, and Abigail]] — 1 Samuel 25:23–35; Abigail takes the blame on herself and persuades David to turn back
+  from slaughter.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:2–7; Jonathan speaks for David to Saul, and is listened to.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:5–9; Samuel prays and cries *for Israel*, and is answered.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:25; *who will intercede for him?*; the question Samuel later answers.
