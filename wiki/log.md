@@ -29958,3 +29958,49 @@ Septuagint at 14:18, 23:6, and 23:7, and the use of 23:11–12 in debates about 
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 23.15-28 — Jonathan Strengthens David at Horesh
+
+Unattended run (`/ingest auto`). Created [[Jonathan Strengthens David at Horesh]]; person [[The Ziphites]]; places
+[[The Hill of Hachilah]] and [[Sela Hammahlekoth]]; connections
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]] and
+[[Strengthened in God - Jonathan at Horesh and David at Ziklag]]. Revised [[1 Samuel]] (overview paragraph, box
+checked, key themes, people, and places); people [[Jonathan (son of Saul)]], [[David]], [[Saul]], [[David's Men]], and
+[[The Philistines]]; places [[Ziph (hill country)]], [[Maon]] (its first story), [[Arabah]], and
+[[Gibeah (Benjamin)]]; themes [[Covenant]], [[Love]], [[Faith]], [[Kingship and Empire]], [[Providence]],
+[[Deception]], [[The Wilderness]], [[War]], and [[Names and Naming]]; connections
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]] (new section on the third covenant),
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]], and
+[[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]] (new section on Jonathan's *mišneh*). Also
+`wiki/books/index.md` (39 / 47), People Index A-E (two rows revised), F-M (one revised), and N-Z (one new, two
+revised), `wiki/places/index.md` (two new, four revised), `wiki/themes/index.md` (nine rows), Connections Index D-H
+(one new, one revised), I-N (one revised), and O-S (one new, one revised), and `wiki/index.md`. Frontmatter totals: 525
+passages, 408 people, 627 places, 88 themes, 989 connections.
+
+Judgment calls: the boundary 23:15–28 stands; WEB 23:29 is WLC 24:1 and opens the En Gedi pericope. The title keeps
+*Horesh* from the plan although the WEB translates *ḥōrəšâ* as *the wood*; the word (23:15, 16, 18, 19) may be a common
+noun or a place name, and it gets no page — it is recorded on [[Ziph (hill country)]]. *The desert*, *hayəšîmôn* (the
+Jeshimon), gets no page; it is recorded on [[The Hill of Hachilah]], which is named after the wiki's other hills (*The
+Hill of Moreh*) and returns at 26:1, 3. The Ziphites get a group page, after [[The Maonites]]. The messenger of 23:27
+gets no page. *In the Arabah* (23:24) is filed on [[Arabah]] with a note that the setting is southern Judah, not the
+rift valley. Two new connections: the Ziphites' doubled report (23:19; 26:1; Psalm 54), and *strengthened … in God*
+(23:16; 30:6; with Judges 7:11 and 9:24). *Mišneh* was added to the existing Signet Ring connection rather than given
+its own. The threads *ḥāmal* (15:3, 9, 15; 23:21), *bārûḵ ʾattâ layhwh* (15:13; 23:21), *ʿāram* (Genesis 3:1; Joshua
+9:4), *ḥāp̄aś* (Genesis 31:35; 44:12; 1 Samuel 28:8), and *pāšaṭ* (18:4; 19:24; 23:27; 31:8–9) are recorded on the
+pages, not given connections.
+
+Recorded, not resolved: *Horesh* or *the wood*; the meaning of *Sela Hammahlekoth* (*divisions* or *slipping away*);
+Psalm 54's superscription (bible-api.com's WEB omits superscriptions); whether 23:19–24:22 and 26:1–25 are two tellings
+of one event, recorded on the doublet connection without being adopted.
+
+Sources: 1 Samuel 23:15–28 from stored WEB, with the not-yet-ingested 1 Samuel 23:29; 24:19–20; 25:2; 26:1–3; 27:8, 10;
+28:8; 30:1, 6; 31:2, 8. Comparisons from stored WEB Genesis 3:1; 31:35; 41:43; 44:12; Numbers 21:20; 23:28;
+Deuteronomy 20:3; 32:10; Joshua 9:4; 15:55; Judges 7:9–15; 9:22–24; Ruth 3:10; 1 Samuel 8:2; 9:16; 10:7; 14:49; 15:3,
+9, 13, 15; 17:13; 18:1–8; 19:24; 20:1–42; 21:11; 22:8; 23:1–14. Hebrew from the WLC (OpenScriptures morphhb), files
+`Gen`, `Exod`, `Num`, `Deut`, `Josh`, `Judg`, `Ruth`, and `1Sam`; occurrence claims cover those files only. Psalm
+54:1–3, Micah 5:2, and Esther 10:3 checked at bible-api.com (`translation=web`), 2026-11-30. Psalm 54's superscription,
+Micah 5:2's Hebrew, the readings of *Sela Hammahlekoth*, and the doublet view are recalled, not checked.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
+not-yet-started books.

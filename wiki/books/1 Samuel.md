@@ -472,6 +472,21 @@ went unanswered (14:37); every one of David's here is answered. See
 [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]] and
 [[Delivered Up - Saul's Claim at Keilah and the Hand of God]].
 
+[[Jonathan Strengthens David at Horesh]] (23:15–28) sets two visits to David's hiding place side by side. In the
+wilderness of Ziph *in the wood*, [[Jonathan (son of Saul)]] *strengthened his hand in God* (23:16) and tells him *Don't
+be afraid; for the hand of Saul my father won't find you; and you will be king over Israel, and I will be next to you;
+and Saul my father knows that also* (23:17). It is the first time anyone tells David to his face that he will be king,
+and it comes from Saul's heir, who asks to be his *mišneh*, his *second*. *They both made a covenant before Yahweh*, and
+the two part for the last time (23:18). Then [[The Ziphites]], men of David's own tribe, go up to Saul at Gibeah and
+offer *to deliver him up into the king's hand* (23:19–20). Saul blesses them, *You are blessed by Yahweh; for you have
+had compassion on me* (23:21), and vows to *search him out among all the thousands of Judah* (23:23). He pursues David
+into the wilderness of Maon, and on one mountain his men are *surrounding* David's when a messenger brings word that *the
+Philistines have made a raid on the land* (23:26–27). Saul turns back, and the place is called
+[[Sela Hammahlekoth]] (23:28). The narrator does not name God in 23:19–28; Jonathan's *the hand of Saul my father won't
+find you* is borne out by the enemy David had just driven from Keilah. See
+[[Strengthened in God - Jonathan at Horesh and David at Ziklag]] and
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -532,7 +547,7 @@ merge, or reorder them freely.
 - [x] [[The Cave of Adullam]] — 1 Samuel 22:1–5
 - [x] [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23
 - [x] [[David Saves Keilah]] — 1 Samuel 23:1–14
-- [ ] Jonathan Strengthens David at Horesh — 1 Samuel 23:15–28
+- [x] [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28
 - [ ] David Spares Saul at En Gedi — 1 Samuel 23:29–24:22
 - [ ] David, Nabal, and Abigail — 1 Samuel 25:1–44
 - [ ] David Spares Saul at the Hill of Hachilah — 1 Samuel 26:1–25
@@ -733,6 +748,13 @@ merge, or reorder them freely.
 - [[Providence]] — *God has delivered him into my hand*; *God didn't deliver him into his hand* (23:7, 14)
 - [[War]] — the battle at Keilah, and Saul's muster to besiege it (23:5, 8)
 - [[The Wilderness]] — *the strongholds … in the wilderness of Ziph* (23:14)
+- [[Covenant]] — *They both made a covenant before Yahweh* (23:18)
+- [[Faith]] — *strengthened his hand in God*; *Don't be afraid* (23:16–17)
+- [[Kingship and Empire]] — *you will be king over Israel, and I will be next to you* (23:17)
+- [[Deception]] — *he deals very crafty* (23:22)
+- [[Providence]] — the Philistine raid as Saul's men surround David (23:26–28)
+- [[Names and Naming]] — *they called that place Sela Hammahlekoth* (23:28)
+
 
 ## Key people
 - [[Samuel]]
@@ -787,6 +809,8 @@ merge, or reorder them freely.
 - [[Gad (prophet)]] — *the prophet Gad*; sends David out of the stronghold into Judah (22:5)
 - [[Abiathar]] — the one son of Ahimelech who escapes Nob and flees to David (22:20–23); brings the ephod to David at
   Keilah (23:6, 9)
+- [[The Ziphites]] — go up to Saul at Gibeah and offer to deliver David up (23:19–20)
+
 
 ## Key places
 - [[Shiloh]]
@@ -841,3 +865,8 @@ merge, or reorder them freely.
 - [[Keilah]] — the walled town of Judah's lowland David saves from the Philistines, *a town that has gates and bars*
   (23:1–13)
 - [[Ziph (hill country)]] — *the wilderness of Ziph*, where David stays in the strongholds (23:14)
+- [[Ziph (hill country)]] — Jonathan finds David *in the wilderness of Ziph in the wood* (23:15–18)
+- [[The Hill of Hachilah]] — *on the south of the desert*, where the Ziphites say David hides (23:19)
+- [[Maon]] and [[Arabah]] — *the wilderness of Maon, in the Arabah*, where Saul pursues David (23:24–25)
+- [[Sela Hammahlekoth]] — where Saul turns back for the Philistines (23:28)
+

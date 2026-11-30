@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *In the Arabah on the south of the desert* — 1 Samuel 23:24
+
+When the Ziphites go back to find him, *David and his men were in the wilderness of Maon, in the Arabah on the south of
+the desert* (23:24). *Bāʿărāḇâ* (WLC) is the word Joshua and Deuteronomy use for the rift valley of the Jordan and the
+Dead Sea, but here it is attached to the wilderness of [[Maon]] in Judah's hill country, *on the south of* the
+Jeshimon. The wiki files it here, since the WEB uses the name, and notes that the setting is the dry country of
+southern Judah rather than the valley floor the earlier books describe; whether *ʿărāḇâ* is a common noun here, *the
+steppe*, is not decided. See [[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1 Samuel 23:24; Joshua
+15:55. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Benjamin’s inheritance — Joshua 18:11–28
 
 The south border passes the side facing the Arabah northward and descends to it (18), before passing north of Beth Hoglah (19).
@@ -75,6 +85,7 @@ Source: stored WEB Deuteronomy 1:1–5.
 **Joshua 12:1–24 — the list of kings.** The east-bank Arabah belongs to Sihon's realm down to the Salt Sea (12:1, 3), and *the Arabah* is also one of the western regions Joshua gives the tribes (8). See [[The Kings Struck Down]].
 
 ## Appears in
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24; *the wilderness of Maon, in the Arabah*.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[The Whole Land Taken]] — Joshua 11:16–23.
 - [[The Northern Kings at the Waters of Merom]] — Joshua 11:1–15.
@@ -96,3 +107,5 @@ Source: stored WEB Deuteronomy 1:1–5.
 ## Events here
 - Named in the introduction; no separate event here is narrated.
 - Listed among the regions of the land Israel is told to possess — Deuteronomy 1:7, [[Leave Horeb and Possess the Land]]
+- David and his men in the wilderness of Maon, *in the Arabah* — 1 Samuel 23:24, [[Jonathan Strengthens David at Horesh]]
+

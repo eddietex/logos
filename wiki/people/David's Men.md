@@ -43,17 +43,28 @@ says the men of Keilah would hand them over, David asks about *me and my men* (2
 about six hundred, arose and departed out of Keilah, and went wherever they could go* (23:13). The four hundred of
 22:2 have become six hundred. See [[David Saves Keilah]]. Source: stored WEB 1 Samuel 22:2; 23:1–14.
 
+### On that side of the mountain — 1 Samuel 23:24–26
+
+*David and his men were in the wilderness of Maon* (23:24). On the mountain *David and his men* are on one side and
+*Saul and his men* on the other, and Saul's men are *surrounding David and his men to take them* (23:26). The phrase
+*his men*, *ʾănāšāyw* (WLC), is used of both bands in the same verse. A Philistine raid calls Saul away (23:27–28). See
+[[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1 Samuel 23:24–28. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
 - Their discovery with David reported to Saul at Gibeah — 1 Samuel 22:6, [[Saul Kills the Priests of Nob]]
 - Afraid *here in Judah*; fight at Keilah; about six hundred leave with him — 1 Samuel 23:3–13,
   [[David Saves Keilah]]
+- With him in the wilderness of Maon; surrounded by Saul's men on the mountain — 1 Samuel 23:24–26,
+  [[Jonathan Strengthens David at Horesh]]
 - With him in the innermost part of the cave at En Gedi — 1 Samuel 24:3 *(not yet ingested)*
 - Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24–26; in the wilderness of Maon; surrounded on the mountain.
 - [[David Saves Keilah]] — 1 Samuel 23:3, 5, 12–13; *afraid here in Judah*; the battle; *about six hundred*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *the men who were with him*, whose discovery Saul hears of.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, indebted, and discontented, about four hundred.

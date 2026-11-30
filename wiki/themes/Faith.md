@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Strengthened his hand in God* — 1 Samuel 23:16–17
+
+*Wayḥazzēq ʾeṯ-yāḏô bēʾlōhîm* (23:16, WLC): Jonathan's encouragement is placed *in God*, and his *Don't be afraid*
+rests on what God has set, *you will be king over Israel* (23:17). The idiom *strengthen the hands* is Gideon's before
+the Midianite camp (Judges 7:11); at Ziklag David *strengthened himself in Yahweh his God* (30:6). See [[Jonathan Strengthens David at Horesh]] and
+[[Strengthened in God - Jonathan at Horesh and David at Ziklag]]. Source: stored WEB Judges 7:11; 1 Samuel 23:16–17;
+30:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### "If you will go with me" — Judges 4:8
 
 Barak will not go to Tabor unless Deborah goes: *If you will go with me, then I will go; but if you
@@ -409,6 +417,7 @@ was no sword in the hand of David* (17:50), confirms the confession in the event
 prevail by strength* (2:9). See [[David Kills Goliath]]. Source: stored WEB 1 Samuel 2:9; 17:37, 45–50.
 
 ## Key passages
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–17; *strengthened his hand in God*; *Don't be afraid*.
 - [[David Kills Goliath]] — 1 Samuel 17:45–47; *in the name of Yahweh of Armies*; *the battle is Yahweh's*.
 - [[David Comes to the Camp]] — 1 Samuel 17:34–37; *Yahweh who delivered me out of the paw of the lion … will deliver me*.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:6; *It may be that Yahweh will work for us … to save by many or by few*.

@@ -17,12 +17,29 @@ A town of Judah's inheritance, listed among the third group of the hill country 
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### The wilderness of Maon — 1 Samuel 23:24–28
+
+The town's first appearance in a story. *David and his men were in the wilderness of Maon, in the Arabah on the south of
+the desert* (23:24), *bəmiḏbar māʿôn* (WLC). Saul follows; David *went down to the rock, and stayed in the wilderness of
+Maon*, and Saul *pursued David in the wilderness of Maon* (23:25). On one mountain the two bands are on either side,
+Saul's men *surrounding* David's, until a Philistine raid calls Saul away. The place is named [[Sela Hammahlekoth]]
+(23:26–28). Maon is listed beside Ziph and Carmel in Joshua 15:55, and the next chapter but one begins *There was a man
+in Maon, whose possessions were in Carmel* (25:2; stored WEB, not yet ingested). See
+[[Jonathan Strengthens David at Horesh]]. Source: stored WEB Joshua 15:55; 1 Samuel 23:24–28; 25:2. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Appears in
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24–28; the wilderness of Maon, where Saul pursues David.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[Israel's Repentance Under Ammon]] — Judges 10:12; the same name for a people; not connected.
 
 ## Related places
 - [[Carmel (Judah)]] — listed beside it (15:55).
+- [[Ziph (hill country)]] — listed beside it (Joshua 15:55); David moves from its wilderness to Maon's (1 Samuel 23:24)
+- [[Sela Hammahlekoth]] — the rock in its wilderness where Saul turns back (23:28)
+- [[Arabah]] — *in the Arabah on the south of the desert* (23:24)
+
 
 ## Events here
-- Allotted to Judah (15:55); nothing else is narrated.
+- Allotted to Judah (Joshua 15:55).
+- Saul pursues David in its wilderness; called away by a Philistine raid at Sela Hammahlekoth (1 Samuel 23:24–28).

@@ -270,6 +270,15 @@ the Philistines* (9:16); here it is David who saves a town from them, while Saul
 See [[David Saves Keilah]]. Source: stored WEB 1 Samuel 9:16; 14:48; 23:1–8. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### A raid on the land — 1 Samuel 23:27–28
+
+*Hurry and come; for the Philistines have made a raid on the land!* (23:27). The raid comes as Saul's men are
+*surrounding* David on a mountain in the wilderness of Maon, and *Saul returned from pursuing David, and went against
+the Philistines* (23:28). *Made a raid* is *pāšəṭû* (WLC), the verb *pāšaṭ*, *strip*, that will describe the
+Philistines who *came to strip the slain* on Gilboa (31:8). The narrator does not name God; the enemy David had just
+driven from Keilah (23:5) draws Saul off him. See [[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1
+Samuel 23:5, 24–28; 31:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -295,9 +304,12 @@ See [[David Saves Keilah]]. Source: stored WEB 1 Samuel 9:16; 14:48; 23:1–8. H
 - Flee when their champion falls; pursued to Gai, Ekron, Shaaraim, and Gath; their camp plundered — 1 Samuel 17:51–53. [[David Kills Goliath]]
 - The *hand* Saul hopes will kill David; two hundred killed for the bride-price; their princes go out to war — 1 Samuel 18:17–30. [[David Marries Michal]]
 - Raid Keilah's threshing floors; struck *with a great slaughter* by David and his men — 1 Samuel 23:1–5. [[David Saves Keilah]]
+- Raid the land while Saul surrounds David in the wilderness of Maon, and call him away — 1 Samuel 23:27–28. [[Jonathan Strengthens David at Horesh]]
+
 
 ## Appears in
 
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:27–28; *have made a raid on the land*; Saul called away from David.
 - [[David Saves Keilah]] — 1 Samuel 23:1–5; rob Keilah's threshing floors; struck by David *with a great slaughter*.
 - [[David Marries Michal]] — 1 Samuel 18:17–30; *let the hand of the Philistines be on him*; a hundred foreskins asked, two hundred taken.
 - [[David Kills Goliath]] — 1 Samuel 17:41–53; their champion killed; the flight, the pursuit, and the plundered camp.

@@ -6,6 +6,11 @@ tags: [theme]
 
 ## Definition / overview
 
+### A raid that ends a pursuit — 1 Samuel 23:26–28
+
+Saul's men are closing on David's when *the Philistines have made a raid on the land* (23:27), *pāšəṭû* (WLC), the
+verb of stripping. *Saul returned from pursuing David, and went against the Philistines* (23:28). See [[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1 Samuel 23:26–28. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Inquiry before battle, and a siege that is never laid — 1 Samuel 23:1–13
 
 David's fight at Keilah follows two inquiries of Yahweh (23:2, 4), the second asked because his men are *afraid here in
@@ -1095,6 +1100,7 @@ David *killed them with a great slaughter*, *makkâ ḡǝḏôlâ*, the phrase u
 stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:26–28; Saul called from pursuing David to meet a Philistine raid.
 - [[David Saves Keilah]] — 1 Samuel 23:1–13; battle after inquiry; *a great slaughter* of the Philistines; Saul's muster to besiege Keilah.
 - [[David at Nob]] — 1 Samuel 21:4–5, 8–9; war-camp abstinence from women; David asks for *spear or sword* and receives Goliath's sword from behind the ephod.
 - [[Michal Helps David Escape]] — 1 Samuel 19:8; *There was war again*; *a great slaughter*, and then the spear.

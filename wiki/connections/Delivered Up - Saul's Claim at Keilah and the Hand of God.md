@@ -14,8 +14,8 @@ tags: [connection]
 - [[David Saves Keilah]] — **1 Samuel 23:11–12** — *Will the men of Keilah deliver me up into his hand?* … *They will
   deliver you up.*
 - [[David Saves Keilah]] — **1 Samuel 23:14** — *Saul sought him every day, but God didn't deliver him into his hand.*
-- **1 Samuel 23:20** — the Ziphites: *our part will be to deliver him up into the king's hand* *(stored WEB; not yet
-  ingested)*.
+- [[Jonathan Strengthens David at Horesh]] — **1 Samuel 23:20** — the Ziphites: *our part will be to deliver him up
+  into the king's hand*.
 - **1 Samuel 24:4, 18** — David's men: *I will deliver your enemy into your hand*; Saul: *when Yahweh had delivered me
   up into your hand, you didn't kill me* *(stored WEB; not yet ingested)*.
 - **1 Samuel 26:8** — Abishai: *God has delivered up your enemy into your hand today* *(stored WEB; not yet ingested)*.
@@ -38,7 +38,10 @@ hand* (23:4).
 
 **Who claims God has delivered whom.** David uses the verb before Goliath in faith, *Today, Yahweh will deliver you into
 my hand* (17:46), and the event bears him out. Saul uses its sense at Keilah, and the event does not bear him out
-(23:7, 14). The Ziphites offer to do the delivering themselves (23:20). At En Gedi and at the hill of Hachilah, David's
+(23:7, 14). The Ziphites offer to do the delivering themselves, *wəlānû hasgîrô*, *ours is to deliver him up* (23:20, WLC): what
+the oracle foretold of Keilah's men (23:12), men of Judah volunteer, and Jonathan has already told David *the hand of
+Saul my father won't find you* (23:17). See
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]]. At En Gedi and at the hill of Hachilah, David's
 own side reads the moment as God's handing-over of Saul: *I will deliver your enemy into your hand* (24:4, with *nāṯan*)
 and *God has delivered up your enemy into your hand today* (26:8, with *sāḡar*). David does not deny the reading. He says it himself, *Yahweh had delivered you today into my hand in the cave* (24:10;
 again at 26:23, with *nāṯan*), and refuses to act on it.

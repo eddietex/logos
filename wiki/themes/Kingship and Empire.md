@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *You will be king over Israel, and I will be next to you* — 1 Samuel 23:17
+
+The heir of Saul's house tells David, to his face, that he will be king, and offers to be his *mišneh*, his *second*
+(23:17, WLC). He adds that *Saul my father knows that also*, which Saul will say aloud at En Gedi (24:20). The king,
+meanwhile, blesses the Ziphites for offering to hand David over and leaves the chase only when the Philistines raid,
+the enemy he was anointed to fight (9:16; 23:21, 27–28). See [[Jonathan Strengthens David at Horesh]] and
+[[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]]. Source: stored WEB 1 Samuel 9:16; 23:15–28; 24:20. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Save Keilah* — 1 Samuel 23:1–8
 
 Saul was anointed because *He will save my people out of the hand of the Philistines* (9:16). At Keilah, Yahweh tells
@@ -832,6 +840,7 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:17; *you will be king over Israel*; Jonathan as *second*; Saul turns back to the Philistines.
 - [[David Saves Keilah]] — 1 Samuel 23:2, 5, 8; David *saves* a town of Judah from the Philistines while Saul musters the people against him.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7, 17; the king's patronage of *fields and vineyards*; the guard refuses the king.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; *he became captain over them*; the anointed gathers a following.

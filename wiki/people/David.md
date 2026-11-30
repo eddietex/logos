@@ -351,7 +351,27 @@ into his hand* (23:14). See [[David Saves Keilah]],
 
 Source: stored WEB 1 Samuel 9:16; 14:18, 37; 23:1–14; 28:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Strengthened his hand in God* — 1 Samuel 23:15–28
+
+In the wilderness of Ziph, knowing *Saul had come out to seek his life* (23:15), David is visited by Jonathan, who
+*strengthened his hand in God* and tells him *you will be king over Israel, and I will be next to you* (23:16–17). It
+is the first time anyone says to him that he will be king. *They both made a covenant before Yahweh*, the third
+covenant between them, and David stays in the wood (23:18). Then the Ziphites, men of his own tribe, go up to Saul and
+offer *to deliver him up into the king's hand* (23:19–20). David moves to *the wilderness of Maon* and goes down *to the
+rock*; Saul pursues, and on a single mountain David *hurried to get away for fear of Saul*, with Saul's men
+*surrounding* his (23:24–26). A Philistine raid calls Saul off, and the place is named Sela Hammahlekoth (23:27–28). David
+neither inquires nor speaks in the pericope; the Philistines he had just driven from Keilah are the means of his
+escape. When he is next without anyone, at Ziklag, *David strengthened himself in Yahweh his God* (30:6). See
+[[Jonathan Strengthens David at Horesh]],
+[[Strengthened in God - Jonathan at Horesh and David at Ziklag]], and
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]].
+
+Source: stored WEB 1 Samuel 23:15–28; 30:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 23:15–28 — strengthened by Jonathan in the wilderness of Ziph, *you will be king over Israel*; a covenant
+  *before Yahweh*; betrayed by the Ziphites; nearly surrounded by Saul in the wilderness of Maon; saved by a Philistine
+  raid. [[Jonathan Strengthens David at Horesh]]
 - 1 Samuel 23:1–14 — inquires of Yahweh twice and saves Keilah from the Philistines; calls for the ephod when Saul
   musters against the town; told the men of Keilah would hand him over; leaves with about six hundred for the
   wilderness of Ziph. [[David Saves Keilah]]
@@ -400,6 +420,7 @@ Source: stored WEB 1 Samuel 9:16; 14:18, 37; 23:1–14; 28:6. Hebrew WLC (OpenSc
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; Jonathan *strengthened his hand in God*; *you will be king over Israel*; the covenant *before Yahweh*; the Ziphites' betrayal; the chase in Maon and the Philistine raid.
 - [[David Saves Keilah]] — 1 Samuel 23:1–14; *Shall I go and strike these Philistines?*; saves Keilah; *Bring the ephod here*; *I beg you, tell your servant*; into the wilderness of Ziph.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23; absent from Saul's court, called *the son of Jesse*; Ahimelech's *faithful*; *I am responsible*; *you will be safe with me*.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–5; the cave; *captain over* four hundred; his parents to Moab; Gad's word, and the forest of Hereth.
@@ -433,6 +454,7 @@ Source: stored WEB 1 Samuel 9:16; 14:18, 37; 23:1–14; 28:6. Hebrew WLC (OpenSc
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[The Ziphites]] — men of his own tribe who offer to deliver him up to Saul (23:19–20)
 - [[Abiathar]] — the priest who escapes Nob to him, *you will be safe with me* (22:20–23), and brings him the ephod at
   Keilah (23:6, 9)
 - [[David's Men]] — the distressed, indebted, and discontented who gather to him, about four hundred (22:2)

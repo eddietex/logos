@@ -13,8 +13,8 @@ tags: [connection]
   loving kindness of Yahweh, that I not die; but you shall also not cut off your kindness from my house forever; no,
   not when Yahweh has cut off every one of the enemies of David from the surface of the earth*; *Yahweh is between me
   and you, and between my offspring and your offspring, forever* (stored WEB).
-- **1 Samuel 23:16–18** — Jonathan at Horesh: *you will be king over Israel, and I will be next to you*; *They both
-  made a covenant before Yahweh* (stored WEB; not yet ingested).
+- **1 Samuel 23:16–18** — [[Jonathan Strengthens David at Horesh]] — *you will be king over Israel, and I will be next
+  to you*; *They both made a covenant before Yahweh* (stored WEB).
 - **1 Samuel 24:20–22** — Saul at En Gedi: *Swear now therefore to me by Yahweh, that you will not cut off my offspring
   after me, and that you will not destroy my name out of my father's house.* *David swore to Saul* (stored WEB; not yet
   ingested).
@@ -65,6 +65,13 @@ Yahweh's oath that was between them, between David and Jonathan* (21:7). That ke
 Jonathan's house, while standing in sharp tension with David's oath to Saul at 1 Samuel 24:21–22 not to cut off Saul's
 offspring. The wiki notes that tension here ahead of 2 Samuel's ingestion and does not smooth it over.
 
+**The third covenant, and the last meeting.** At Horesh the covenant is made by *both*, *šənêhem*, and *before
+Yahweh* (23:18, WLC); the first had been Jonathan's alone (18:3), and the second Jonathan's *with David's house*
+(20:16). The terms Jonathan states are a reversal of rank: *you will be king over Israel, and I will be next to you*,
+*ləmišneh*, *as second* (23:17, WLC). That place is never taken. Jonathan dies with his father on Gilboa (31:2), and
+what the covenant secures in the end is not Jonathan's second place but his son's seat at the king's table (2 Samuel 9,
+recalled). Horesh is the last time the two men meet.
+
 ## Significance
 
 In the narratives of Samuel, Jonathan's covenant in chapter 20 is the hinge between two dynasties. It turns what would
@@ -73,5 +80,6 @@ generations — modeled on *the loving kindness of Yahweh* himself (20:14) and e
 and you, and between my offspring and your offspring, forever* (20:42). See [[Covenant]], [[Love]],
 [[Oaths and Vows]], [[Jonathan (son of Saul)]], [[David]], and [[Saul]].
 
-Sources: stored WEB 1 Samuel 18:3–4; 20:8, 13–17, 23, 25–34, 42; 23:16–18; 24:20–22. 2 Samuel 9:1–13 and 21:1–9 are
+Sources: stored WEB 1 Samuel 18:3–4; 20:8, 13–17, 23, 25–34, 42; 23:16–18; 24:20–22; 31:2. Hebrew of 23:17–18 from the
+WLC (OpenScriptures morphhb), 2026-11-30. 2 Samuel 9:1–13 and 21:1–9 are
 recalled, not checked; no 2 Samuel WEB or Hebrew WLC was consulted in this pass.

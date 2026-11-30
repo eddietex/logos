@@ -6,6 +6,12 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Sela Hammahlekoth* — 1 Samuel 23:28
+
+*Therefore they called that place Sela Hammahlekoth* (23:28), *selaʿ hammaḥləqôṯ* (WLC), *the rock of divisions* or
+*of slipping away*. The text names the occasion, Saul turning back from David, but not which sense is meant. See
+[[Jonathan Strengthens David at Horesh]] and [[Sela Hammahlekoth]]. Source: stored WEB 1 Samuel 23:25–28. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Ichabod* — 1 Samuel 4:21
 
 Phinehas' wife, dying, names her son *ʾÎ-ḵāḇôḏ*, *She named the child Ichabod, saying, "The glory has
@@ -474,6 +480,7 @@ shoe removed'"* (10). The same verb, *māḥâ*, then commands Israel to *"blot 
 Amalek"* (19). See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deuteronomy 25.
 
 ## Key passages
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:28; *they called that place Sela Hammahlekoth*.
 - [[The Ark Is Captured]] — 1 Samuel 4:21; *Ichabod*, *The glory has departed from Israel*.
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:20, 28; *Samuel*, *because I have asked him of Yahweh*; *šāʾûl*, *given*
 

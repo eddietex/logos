@@ -20,18 +20,34 @@ wilderness of Ziph* (23:14). The *hill country*, *bāhār* (WLC), matches the di
 which this Ziph is listed, beside Carmel and Maon (15:55); the wiki therefore files the wilderness of Ziph here and not
 under [[Ziph (Negev)]]. *Saul sought him every day, but God didn't deliver him into his hand* (23:14). The wilderness
 of Ziph is the setting of the next chapters: Jonathan finds David there *in the wood* (23:15–18), the Ziphites go to
-Saul at Gibeah to offer to hand him over (23:19–20; 26:1), and Saul comes down *to the wilderness of Ziph* (26:2) (all
-stored WEB; not yet ingested). See [[David Saves Keilah]]. Source: stored WEB Joshua 15:48, 55; 1 Samuel 23:14–20;
+Saul at Gibeah to offer to hand him over (23:19–20; 26:1), and Saul comes down *to the wilderness of Ziph* (26:2). See [[David Saves Keilah]]. Source: stored WEB Joshua 15:48, 55; 1 Samuel 23:14–20;
 26:1–2. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### In the wood, and the Ziphites — 1 Samuel 23:15–24
+
+*David was in the wilderness of Ziph in the wood* (23:15), *baḥōrəšâ* (WLC). *Ḥōrəšâ* means a *wood* or *thicket*; many
+English versions take it as a place name, *Horesh*. It occurs only in 23:15–19 in the WLC, and the wiki records it here
+rather than on a page of its own. Jonathan comes to David *into the woods* and *strengthened his hand in God*, and the
+two make a covenant (23:16–18). Then *the Ziphites*, *zîp̄îm*, the town's people, go *up to Saul to Gibeah* and tell him
+David is hiding *with us in the strongholds in the woods, in the hill of Hachilah* (23:19). Saul sends them back, and
+*They arose, and went to Ziph before Saul* (23:24), *zîp̄â* (WLC), the town itself; David has gone on to the wilderness
+of [[Maon]]. See [[Jonathan Strengthens David at Horesh]], [[The Ziphites]], and [[The Hill of Hachilah]]. Source:
+stored WEB 1 Samuel 23:15–24. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Appears in
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–24; Jonathan finds David *in the wood*; the Ziphites inform on him.
 - [[David Saves Keilah]] — 1 Samuel 23:14; *the wilderness of Ziph*, where David stays in the strongholds.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 
 ## Related places
 - [[Carmel (Judah)]] · [[Jutah]] — listed beside it (15:55).
 - [[Keilah]] — the town David leaves for its wilderness (1 Samuel 23:13–14).
+- [[The Hill of Hachilah]] — in its wilderness (23:19)
+- [[Maon]] — the wilderness David moves on to (23:24)
+
 
 ## Events here
 - Allotted to Judah (Joshua 15:55).
 - David stays in the strongholds of its wilderness after leaving Keilah, sought by Saul every day (1 Samuel 23:14).
+- Jonathan strengthens David *in the wood*; the Ziphites go up to Saul to hand him over (1 Samuel 23:15–24).
+

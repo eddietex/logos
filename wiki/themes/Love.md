@@ -6,6 +6,12 @@ tags: [theme]
 
 ## Definition / overview
 
+### The last visit — 1 Samuel 23:16–18
+
+The love of 18:1–3 is not named in the pericope, but it is what brings Jonathan *into the woods* to a fugitive his
+father is hunting. He *strengthened his hand in God*, tells David he will be king, asks to be his second, and makes a
+covenant with him, then *went to his house* (23:16–18). They do not meet again in the book. See [[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1 Samuel 18:1–3; 23:16–18; 31:2. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *More kindness in the latter end* — Ruth 3:10
 
 Boaz tells Ruth, *You have shown more kindness in the latter end than at the beginning, because you didn't
@@ -708,6 +714,7 @@ Source: stored WEB 1 Samuel 18:1, 3; 20:8, 14–17, 33.
 
 ## Key passages
 
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–18; Jonathan's last visit, *strengthened his hand in God*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:8, 14–17; *the loving kindness of Yahweh*; *loved him as he loved his own soul*.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:1; *Jonathan … greatly delighted in David*, against his father's order.
 - [[David Marries Michal]] — 1 Samuel 18:20, 22, 28; *Michal, Saul's daughter, loved David*, twice; *all his servants love you*.

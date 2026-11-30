@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### Ziph, Maon, and the Jeshimon — 1 Samuel 23:15–28
+
+David moves through the wildernesses of Judah's hill country: *the wilderness of Ziph in the wood* (23:15), *the hill
+of Hachilah, which is on the south of the desert* (23:19), and *the wilderness of Maon, in the Arabah on the south of the
+desert* (23:24). *The desert* is *hayəšîmôn* (WLC), the Jeshimon. Jonathan finds him there, the Ziphites betray him
+there, and Saul nearly takes him on a mountain there. See [[Jonathan Strengthens David at Horesh]], [[The Hill of Hachilah]], and [[Maon]]. Source: stored WEB 1 Samuel 23:15–28. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The strongholds of the wilderness of Ziph — 1 Samuel 23:13–14
 
 After Keilah, David's six hundred *went wherever they could go* (23:13), and he *stayed in the wilderness in the
@@ -270,6 +277,7 @@ again (2, 29, 32, 33, 35), and the children will be *shepherds* there for forty 
 direction is back *by the way to the Red Sea* (25). See [[The People Refuse the Land]].
 
 ## Key passages
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; the wildernesses of Ziph and Maon; the Jeshimon.
 - [[David Saves Keilah]] — 1 Samuel 23:13–14; David's band *went wherever they could go*; the strongholds of the wilderness of Ziph.
 - [[Passover at Gilgal and the End of the Manna]] — Joshua 5:10–12.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.

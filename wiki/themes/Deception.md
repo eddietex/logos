@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *He deals very crafty* — 1 Samuel 23:22
+
+Saul tells the Ziphites to make sure of David's *haunt* and *lurking places*, *for I have been told that he deals very
+crafty*, *ʿārôm yaʿrîm* (23:22, WLC). *ʿĀram* is the root of the serpent's *more subtle* (Genesis 3:1) and the
+Gibeonites' *ruse* (Joshua 9:4). Saul attributes cunning to David on hearsay; in the pericope David only hides and
+runs. See [[Jonathan Strengthens David at Horesh]]. Source: stored WEB Genesis 3:1; Joshua 9:4; 1 Samuel 23:22–23. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ### The lie's cost — 1 Samuel 22:9–22
 
 Doeg's report to Saul names everything Ahimelech gave David and leaves out David's cover story, *the king's business*
@@ -507,6 +515,7 @@ narrator passes no judgment on the deception; it succeeds in drawing Saul's true
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 16:2–5; 19:13–17; 20:5–6, 19, 28–33.
 
 ## Key passages
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:22; *he deals very crafty*, on hearsay.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–22; the lie at Nob paid for by the priests; Doeg omits it; David confesses the cost.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:13; feigned madness before Achish; *Do I lack madmen?*
 - [[David at Nob]] — 1 Samuel 21:1–9; David fabricates a secret, urgent errand from Saul and absent *young men* before Ahimelech at Nob.

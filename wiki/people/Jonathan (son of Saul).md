@@ -94,8 +94,8 @@ He *made a covenant* with David, and the only reason given is love (18:3). Then 
 reflexive *hitpael* of *pāšaṭ* in the files checked, WLC) of *the robe that was on him*, and gave it with his
 clothing, his sword, his bow, and his sash (18:4). The sword is one of the two of 13:22; the clothing, *maddîm*, is
 the word for the clothing of Saul's that David took off (17:38–39, WLC). The text does not say what the gift means. At
-Horesh Jonathan will say *you will be king over Israel, and I will be next to you* (23:17, stored WEB; not yet
-ingested), and the wiki reads the robe in that light. From 18:1 the WLC spells his name in the long form
+Horesh Jonathan says *you will be king over Israel, and I will be next to you* (23:17; see
+[[Jonathan Strengthens David at Horesh]]), and the wiki reads the robe in that light. From 18:1 the WLC spells his name in the long form
 *yəhônāṯān* almost throughout chapters 18–20 (except 19:1), where before it had used it only at 14:6, 8. See
 [[Jonathan Loves David]] and [[His Life Is Bound Up in the Boy's Life - Nephesh Tied to Nephesh]].
 
@@ -162,6 +162,25 @@ promised to *disclose it to you* (20:12–13). Saul does not use Jonathan's name
 
 Source: stored WEB 1 Samuel 18:1–3; 20:2, 12–16; 22:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *You will be king over Israel, and I will be next to you* — 1 Samuel 23:15–18
+
+With Saul out *to seek his life*, Jonathan *arose, and went to David into the woods*, in the wilderness of Ziph, *and
+strengthened his hand in God* (23:15–16), *wayḥazzēq ʾeṯ-yāḏô bēʾlōhîm* (WLC). His speech is four clauses: *Don't be
+afraid; for the hand of Saul my father won't find you; and you will be king over Israel, and I will be next to you; and
+Saul my father knows that also* (23:17). It is the first time anyone in the narrative tells David to his face that he
+will be king, and it comes from the heir to whom Saul had said *you will not be established, nor will your kingdom*
+(20:31). *Next to you* is *ləmišneh*, *as second* (WLC), the word for a second son (8:2; 17:13) and for Joseph's *second
+chariot* (Genesis 41:43): Saul's firstborn (14:49) asks to be David's second. Saul confirms what Jonathan says he knows
+at En Gedi, *I know that you will surely be king* (24:20). *They both made a covenant before Yahweh*, the third between
+them (18:3; 20:16), and Jonathan *went to his house* (23:18). It is their last meeting; the next time the book names
+him, he is dead on Gilboa (31:2), and he never becomes the second. See [[Jonathan Strengthens David at Horesh]],
+[[Strengthened in God - Jonathan at Horesh and David at Ziklag]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]], and
+[[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]].
+
+Source: stored WEB Genesis 41:43; 1 Samuel 8:2; 14:49; 17:13; 18:3; 20:16, 31, 42; 23:15–18; 24:20; 31:2. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -174,6 +193,8 @@ Source: stored WEB 1 Samuel 18:1–3; 20:2, 12–16; 22:8. Hebrew WLC (OpenScrip
 - Warns David of Saul's order, speaks for him to Saul, *Don't let the king sin against his servant*, and brings him back *as before* — 19:1–7.
 - Swears the self-curse oath and expands the covenant with David's house for *loving kindness* forever; cursed and attacked with Saul's spear at the new moon; shoots the signal arrow by the stone Ezel and sends David away *in peace* — 20:1–42.
 - Accused by Saul before his court, as *my son*, of making a treaty with *the son of Jesse* and stirring him up — 22:8.
+- Goes to David in the wood of the wilderness of Ziph, *strengthened his hand in God*; *you will be king over Israel, and I will be next to you*; a third covenant *before Yahweh*; their last meeting — 23:15–18.
+
 
 ## Appears in
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2–3; commands at Gibeah, strikes the garrison at Geba.
@@ -185,6 +206,8 @@ Source: stored WEB 1 Samuel 18:1–3; 20:2, 12–16; 22:8. Hebrew WLC (OpenScrip
 - [[Jonathan Speaks for David]] — 1 Samuel 19:1–7; warns David; *Don't let the king sin against his servant*; obtains Saul's oath.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1–42; *Yahweh do so to Jonathan, and more also*; covenant for his house forever; Saul's spear; the arrow signal and final parting at the stone Ezel.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:8; not present; *my son makes a treaty with the son of Jesse*.
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–18; *strengthened his hand in God*; *you will be king over Israel, and I will be next to you*; the covenant *before Yahweh*.
+
 
 ## Related people
 - [[Saul]] — his father (13:16)

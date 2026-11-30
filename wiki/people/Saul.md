@@ -475,6 +475,24 @@ in [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]
 
 Source: stored WEB 1 Samuel 9:3, 16; 10:21; 14:37; 23:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *You are blessed by Yahweh* — 1 Samuel 23:15–28
+
+Saul *had come out to seek his life* (23:15); his son goes to David and tells him *the hand of Saul my father won't find
+you … and Saul my father knows that also* (23:17), that David will be king. When the Ziphites come up to him at Gibeah
+and offer to *deliver him up*, Saul blesses them, *You are blessed by Yahweh; for you have had compassion on me*
+(23:21). *Blessed are you by Yahweh* is his greeting to Samuel at Gilgal, *I have performed the commandment of Yahweh*
+(15:13). *Compassion* is *ḥāmal*, *spare* (WLC), used in 1 Samuel otherwise only of Amalek: *don't spare them*, and
+*Saul and the people spared Agag* (15:3, 9, 15). He sends them to learn David's *haunt*, *for I have been told that he
+deals very crafty*, *ʿārôm yaʿrîm* (WLC), the root of the serpent's *subtle* (Genesis 3:1), and swears to *search him out
+among all the thousands of Judah* (23:22–23). He pursues David into the wilderness of Maon; on one mountain his men are
+*surrounding* David's *to take them* (23:26). Then *the Philistines have made a raid on the land*, and *Saul returned
+from pursuing David, and went against the Philistines* (23:27–28), the work he was anointed for (9:16). See
+[[Jonathan Strengthens David at Horesh]] and
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]].
+
+Source: stored WEB Genesis 3:1; 1 Samuel 9:16; 15:3, 9, 13, 15; 23:15–28. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -538,8 +556,12 @@ Source: stored WEB 1 Samuel 9:3, 16; 10:21; 14:37; 23:1–14. Hebrew WLC (OpenSc
   his father's house; his guard refuses, and Doeg kills eighty-five priests and strikes Nob — 22:6–19.
 - Hears David is in Keilah, says *God has delivered him into my hand*, and musters the people to besiege the town;
   gives up when David escapes; seeks him every day in the wilderness of Ziph — 23:7–14.
+- Seeks David's life in the wilderness of Ziph; blesses the Ziphites who offer to deliver him up; pursues David in the
+  wilderness of Maon until a Philistine raid calls him away at Sela Hammahlekoth — 23:15–28.
+
 
 ## Appears in
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; *the hand of Saul my father won't find you*; *You are blessed by Yahweh*; *he deals very crafty*; the chase on the mountain, called off by the Philistines.
 - [[David Saves Keilah]] — 1 Samuel 23:7–14; *God has delivered him into my hand*; musters the people to besiege Keilah; gives up; seeks David *every day*, *but God didn't deliver him into his hand*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–19; under the tamarisk with his spear; *fields and vineyards*; *all of you have conspired against me*; *You shall surely die, Ahimelech*; *Turn and attack the priests!*
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–11; not present; the king David flees *for fear of*, and the first name in the song quoted at Gath.
@@ -601,6 +623,8 @@ Source: stored WEB 1 Samuel 9:3, 16; 10:21; 14:37; 23:1–14. Hebrew WLC (OpenSc
 - [[Kenites]] — whom he warns away from Amalek for their kindness (15:6)
 - [[Goliath]] — the champion who calls Israel *servants to Saul* and defies its armies (17:8–10)
 - [[Pharaoh (of the Exodus)]] — the earlier king whose *I have sinned … please forgive my sin* he repeats (Exodus 10:16–17; 1 Samuel 15:24–25)
+- [[The Ziphites]] — who come up to him at Gibeah to offer David up, and whom he blesses (23:19–21)
+
 
 ## Themes associated
 - [[Kingship and Empire]]

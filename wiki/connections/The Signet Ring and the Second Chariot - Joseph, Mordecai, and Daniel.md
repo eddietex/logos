@@ -17,6 +17,8 @@ tags: [connection]
 - **Daniel 5:7, 16, 29** — scarlet, a chain of gold about the neck, and *"the third ruler in the
   kingdom"*
 - **Daniel 2:48** — Daniel made *"ruler over the whole province of Babylon"* after reading a dream
+- [[Jonathan Strengthens David at Horesh]] — **1 Samuel 23:17** — *you will be king over Israel, and I will be next
+  to you* — ***ləmišneh***, the second place offered and never taken
 - **Genesis 44:1–13** — [[The Silver Cup and Judah's Plea]]; Joseph's own *gābîaʿ*, the cup planted
   in Benjamin's sack
 
@@ -79,6 +81,17 @@ money"*, *kesep mišneh*, at 43:12, 15. **And the props come back as evidence**:
 in Benjamin's sack** (44:2) is the vizier's own tableware used to manufacture a crime, **which is the
 third time in Joseph's life that an object is produced against someone**, after the coat and the cloak.
 See [[A Garment Used as Evidence - The Coat and the Cloak]].
+
+### A second inside Israel
+
+**The one Israelite who asks for the *mišneh* in an Israelite court is Jonathan.** *You will be king over Israel, and I
+will be next to you*, *wəʾānōḵî ʾehyeh-ləḵā ləmišneh* (1 Samuel 23:17, WLC). Joseph, Mordecai, and Daniel are raised
+to the second place by a foreign king; **Jonathan, the king's firstborn (14:49), offers to step down to it** under the
+man his father is hunting. Elsewhere in 1 Samuel *mišneh* only numbers sons, Samuel's second (8:2) and Jesse's (17:13).
+**He never receives it:** he dies with Saul on Gilboa (31:2). There is no ring, robe, or herald in the scene, though
+Jonathan had already given David *the robe that was on him* (18:4). See
+[[Jonathan (son of Saul)]]. Source: stored WEB 1 Samuel 8:2; 14:49; 17:13; 18:4; 23:17; 31:2. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
 
 ## Significance
 

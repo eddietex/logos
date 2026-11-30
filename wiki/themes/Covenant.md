@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *They both made a covenant before Yahweh* — 1 Samuel 23:18
+
+Jonathan and David's third covenant is the first made by both together, *wayyiḵrəṯû šənêhem bərîṯ lip̄nê yhwh*
+(23:18, WLC). The first was Jonathan's, for love (18:3); the second, *with David's house*, bound the two families under
+Yahweh (20:16, 42). This one follows Jonathan's *you will be king over Israel, and I will be next to you* (23:17), and
+no other terms are recorded. It is the two men's last meeting. See [[Jonathan Strengthens David at Horesh]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 18:3; 20:16, 42; 23:16–18. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Baal Berith — Judges 8:33
 
 After Gideon's death Israel *made Baal Berith their god* (8:33), *baʿal bərît*, a title with the word
@@ -721,6 +729,7 @@ Jonathan's son Mephibosheth (2 Samuel 9; 21:7, recalled, not checked). See [[Jon
 
 ## Key passages
 
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–18; the third covenant, *before Yahweh*, after *you will be king over Israel, and I will be next to you*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:8, 14–17, 23, 42; *a covenant of Yahweh*, made *with David's house*, binding *my offspring and your offspring, forever*.
 - [[Jonathan Loves David]] — 1 Samuel 18:3; *Jonathan and David made a covenant*, grounded in love; no terms given.
 - [[Gideon's Ephod and Death]] — Judges 8:33; Israel makes *Baal Berith* its god.

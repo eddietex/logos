@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### The raid on the land — 1 Samuel 23:26–28
+
+Saul's men are *surrounding David and his men to take them* when *a messenger came to Saul*: *the Philistines have
+made a raid on the land!* (23:26–27). The narrator does not name God in 23:19–28, and gives no comment beyond the name
+of the place, Sela Hammahlekoth (23:28). The previous pericope had closed *God didn't deliver him into his hand*
+(23:14), and Jonathan had said *the hand of Saul my father won't find you* (23:17). See [[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1 Samuel 23:14–28. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *God has delivered him* / *God didn't deliver him* — 1 Samuel 23:7, 14
 
 Saul hears David is in a walled town and says *God has delivered him into my hand; for he is shut in by entering into a
@@ -620,6 +627,7 @@ oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, 
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
 ## Key passages
+- [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:26–28; the Philistine raid at the moment of encirclement.
 - [[David Saves Keilah]] — 1 Samuel 23:7, 14; *God has delivered him into my hand*, and *God didn't deliver him into his hand*.
 - [[The Cave of Adullam]] — 1 Samuel 22:3; *until I know what God will do for me*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:40–42; *Show the right*; the lot takes Jonathan.
