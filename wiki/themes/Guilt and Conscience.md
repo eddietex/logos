@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *I am responsible* — 1 Samuel 22:22
+
+When Abiathar tells him that Saul has killed the priests of Nob, David answers: *I knew on that day, when Doeg the
+Edomite was there, that he would surely tell Saul. I am responsible for the death of all the persons of your father's
+house* (22:22). No one accuses him. He does not name his lie to Ahimelech (21:2, 8); he names what he knew and what it
+cost. *I am responsible* is *sabbōṯî* (WLC), *I have turned* or *I have brought about*, the verb of Saul's *Turn* and
+Doeg's *turned* (22:17–18). What David can still do, he does: *Stay with me … you will be safe with me* (22:23). See
+[[Saul Kills the Priests of Nob]] and [[David at Nob]].
+
+Source: stored WEB 1 Samuel 21:2, 8; 22:17–23. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### A trespass offering from the Philistines — 1 Samuel 6:3–17
 
 The Philistine priests say the ark must not go back *empty* but with *a trespass offering*, *ʾāšām* (6:3,
@@ -241,6 +252,7 @@ who breaks such an oath unknowing. The people's verdict is not about guilt at al
 Leviticus 5:4; 1 Samuel 14:24–45.
 
 ## Key passages
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:22; *I am responsible for the death of all the persons of your father's house*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:27, 43; Jonathan found by the lot for an oath he did not hear.
 
 - [[The Ark Returns to Israel]] — 1 Samuel 6:3–4, 8, 17; the Philistines' trespass offering of gold.

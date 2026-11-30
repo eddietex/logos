@@ -14,8 +14,10 @@ is narrated. *ʾĂḥîṭûḇ* (WLC) is commonly glossed *my brother is good* 
 
 Qualified by his father from the start, because an Ahitub father of Zadok appears later (the name *ʾĂḥîṭûḇ* is at 2 Samuel 8:17
 in the WLC; 2 Samuel is not yet stored in WEB). [[Ahimelech (son of Ahitub)]], priest at [[Nob]] (1 Samuel 21:1–9;
-22:9, 11, 20, stored WEB; 21:1–9 in [[David at Nob]], ch. 22 not yet ingested), is presumably his son as well, and the
-[[Ithamar]] page already reads him so; whether that Ahitub is this one is left open until chapter 22 is ingested.
+22:9, 11, 12, 20, stored WEB), is presumably his son as well, and the [[Ithamar]] page already reads him so. Chapter
+22 does not settle it: it gives Ahimelech the patronymic four times (22:9, 11, 12, 20) and never names Ahitub's father.
+If they are the same Ahitub, his grandson is [[Abiathar]], the one priest to escape Nob (22:20). See
+[[Saul Kills the Priests of Nob]].
 
 His brother Ichabod was born the day the ark was taken and named *The glory has departed from Israel* (4:21–22,
 stored WEB). Ahitub's line is the one that continues in the priesthood, at Saul's side. See
@@ -26,14 +28,18 @@ Source: stored WEB 1 Samuel 4:21–22; 14:3; 22:9–20. Hebrew WLC (OpenScriptur
 ## Timeline / key events
 
 - Named as Ahijah's father and Ichabod's brother — 1 Samuel 14:3.
+- Named in Ahimelech's patronymic at Saul's court; *Hear now, you son of Ahitub* — 1 Samuel 22:9–20.
 
 ## Appears in
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3; in Ahijah's genealogy.
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 11, 12, 20; in Ahimelech's patronymic, *you son of Ahitub*.
 
 ## Related people
 - [[Phinehas (son of Eli)]] — his father
 - [[Ichabod]] — his brother
 - [[Ahijah (son of Ahitub)]] — his son
+- [[Ahimelech (son of Ahitub)]] — presumably his son (22:9, 20)
+- [[Abiathar]] — presumably his grandson (22:20)
 - [[Eli]] — his grandfather
 - [[Ithamar]] — the ancestor of Eli's line, as the Ithamar page reads it
 

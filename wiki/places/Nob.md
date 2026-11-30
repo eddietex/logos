@@ -7,6 +7,21 @@ tags: [place]
 
 ## Overview
 
+### *The city of the priests* struck — 1 Samuel 22:11–19
+
+Saul summons *Ahimelech the priest, the son of Ahitub, and all his father's house, the priests who were in Nob* to
+Gibeah (22:11), and condemns them all (22:16). After [[Doeg]] kills *eighty-five people who wore a linen ephod*, *he
+struck Nob, the city of the priests, with the edge of the sword, both men and women, children and nursing babies, and
+cattle and donkeys and sheep, with the edge of the sword* (22:18–19). The phrase *the city of the priests*, *ʿîr
+hakkōhănîm* (WLC), is the only description the book gives of the town. The list of victims is the one of the ban on
+Amalek (15:3); see [[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. One son of Ahimelech,
+[[Abiathar]], escapes (22:20). The sanctuary that had the show bread and the ephod is not mentioned again in 1 Samuel;
+the ephod goes with Abiathar to David (23:6, stored WEB; not yet ingested). See [[Saul Kills the Priests of Nob]].
+
+Source: stored WEB 1 Samuel 15:3; 22:11–20; 23:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### The town
+
 A sanctuary town where [[Ahimelech (son of Ahitub)]] and his priestly house minister *before Yahweh*, entered in the
 narrative for the first time at 1 Samuel 21:1. Distinct from [[Nobah (town)]] east of the Jordan (Numbers 32:42; Judges
 8:11). No precise modern site is assigned here; later books place Nob near Jerusalem in Benjamin's territory on an
@@ -31,7 +46,7 @@ Fleeing Saul's court after parting from [[Jonathan (son of Saul)]], [[David]] co
 [[Kiriath Jearim]] (7:1–2). 1 Samuel never narrates Shiloh's destruction or explains when the priestly establishment of
 Eli's descendants — with the table of show bread and the ephod, but without the ark — moved to Nob.
 
-In the next chapter (22:11, 18–19, stored WEB; not yet ingested), Saul summons *the priests who were in Nob*, and after
+In the next chapter (22:11, 18–19, stored WEB), Saul summons *the priests who were in Nob*, and after
 Doeg kills eighty-five men wearing a linen ephod, *he struck Nob, the city of the priests, with the edge of the sword,
 both men and women, children and nursing babies, and cattle and donkeys and sheep*.
 
@@ -40,6 +55,8 @@ See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 1
 24:5–9; 1 Samuel 1:3, 9; 4:3–11; 7:1–2; 21:1–9; 22:11, 18–19.
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–19; *the priests who were in Nob* summoned and killed; *the city of the priests*
+  struck with the edge of the sword.
 - [[David at Nob]] — 1 Samuel 21:1–9; David comes to Ahimelech for bread and a weapon; Doeg is *detained before Yahweh*;
   Goliath's sword is kept behind the ephod.
 
@@ -53,4 +70,5 @@ See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 1
 ## Events here
 - David arrives alone, deceives Ahimelech, receives five loaves of replaced show bread, and takes Goliath's sword from
   behind the ephod while Doeg watches — 1 Samuel 21:1–9, [[David at Nob]]
-- Destroyed by Doeg at Saul's command as *the city of the priests* — 1 Samuel 22:18–19 *(not yet ingested)*
+- Its priests summoned to Saul and condemned; eighty-five killed by Doeg, and the city struck with the edge of the
+  sword — 1 Samuel 22:11–19, [[Saul Kills the Priests of Nob]]

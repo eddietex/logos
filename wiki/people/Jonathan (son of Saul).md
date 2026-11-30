@@ -87,7 +87,7 @@ Unnamed since 14:49, and not said to have been at Elah, Jonathan returns the mom
 *the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul* (18:1). The verb is
 *qāšar*, *tie*, with *nepeš* on both sides; in the Hebrew files checked the idiom occurs otherwise only at Genesis
 44:30, Jacob's life *bound up in the boy's life* (WLC; stored WEB). Saul will use the same verb of his son and David,
-*all of you have conspired against me* (22:8, stored WEB; not yet ingested). *As his own soul*, *kənap̄šô*, is
+*all of you have conspired against me* (22:8, stored WEB). *As his own soul*, *kənap̄šô*, is
 Deuteronomy's phrase for the closest friend (13:6 WEB). He is the second person said to love David, after Saul (16:21).
 
 He *made a covenant* with David, and the only reason given is love (18:3). Then he *stripped himself* (the only
@@ -150,6 +150,18 @@ offspring and your offspring, forever'* (20:41–42). He goes back into the city
 
 Source: stored WEB Joshua 1:17; 1 Samuel 19:1, 6; 20:1–42.
 
+### Accused in absence — 1 Samuel 22:8
+
+Jonathan is not at Saul's court under the tamarisk, but Saul names him in the charge against his servants: *there is no
+one who discloses to me when my son makes a treaty with the son of Jesse … or discloses to me that my son has stirred up
+my servant against me, to lie in wait, as it is today* (22:8). *Makes a treaty* is *biḵrāṯ*, *cutting* a covenant
+(WLC), the verb of 18:3 and 20:16. *Discloses to me*, *gōleh ʾeṯ-ʾoznî*, *uncovers my ear*, is the phrase Jonathan used
+when he told David *my father does nothing either great or small, but that he discloses it to me* (20:2), and when he
+promised to *disclose it to you* (20:12–13). Saul does not use Jonathan's name; he says *my son*. *Conspired*, *qāšar*
+(22:8), is the verb of 18:1, *the soul of Jonathan was knit with the soul of David*. See [[Saul Kills the Priests of Nob]].
+
+Source: stored WEB 1 Samuel 18:1–3; 20:2, 12–16; 22:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -161,6 +173,7 @@ Source: stored WEB Joshua 1:17; 1 Samuel 19:1, 6; 20:1–42.
 - His soul *knit* with David's; loves him *as his own soul*; makes a covenant; gives him his robe, clothing, sword, bow, and sash — 18:1–4.
 - Warns David of Saul's order, speaks for him to Saul, *Don't let the king sin against his servant*, and brings him back *as before* — 19:1–7.
 - Swears the self-curse oath and expands the covenant with David's house for *loving kindness* forever; cursed and attacked with Saul's spear at the new moon; shoots the signal arrow by the stone Ezel and sends David away *in peace* — 20:1–42.
+- Accused by Saul before his court, as *my son*, of making a treaty with *the son of Jesse* and stirring him up — 22:8.
 
 ## Appears in
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2–3; commands at Gibeah, strikes the garrison at Geba.
@@ -171,6 +184,7 @@ Source: stored WEB Joshua 1:17; 1 Samuel 19:1, 6; 20:1–42.
 - [[Jonathan Loves David]] — 1 Samuel 18:1–4; *knit with the soul of David*; the covenant; the robe and the sword.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:1–7; warns David; *Don't let the king sin against his servant*; obtains Saul's oath.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1–42; *Yahweh do so to Jonathan, and more also*; covenant for his house forever; Saul's spear; the arrow signal and final parting at the stone Ezel.
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:8; not present; *my son makes a treaty with the son of Jesse*.
 
 ## Related people
 - [[Saul]] — his father (13:16)

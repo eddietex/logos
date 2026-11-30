@@ -14,6 +14,7 @@ tags: [connection]
   will walk before my anointed forever.* *(stored WEB)*
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:20; *All Israel from Dan even to Beersheba knew that Samuel was
   established to be a prophet of Yahweh.* *(stored WEB)*
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:14; Ahimelech: *Who among all your servants is so faithful as David* *(stored WEB)*
 - 1 Samuel 25:28 — Abigail: *For Yahweh will certainly make my lord a sure house, because my lord fights
   Yahweh's battles.* *(stored WEB; not yet ingested)*
 - 2 Samuel 7:16 — Nathan: *Your house and your kingdom will be made sure forever before you. Your throne
@@ -35,6 +36,13 @@ WEB's *established*). At 25:28 Abigail promises David *a sure house*, and in 2 S
 promise Yahweh's. At 1 Kings 11:38 the same promise is offered conditionally to Jeroboam, *as I built for
 David*. The priestly promise of 1 Samuel 2 thus stands at the head of a sequence that becomes the royal
 promise to David.
+
+**The faithful servant at Nob.** Between Samuel and Abigail the word is spoken once more. Ahimelech, priest of Eli's
+line, defends David before Saul: *Who among all your servants is so faithful as David* (22:14), *kəḏāwiḏ neʾĕmān*
+(WLC). Moments later Ahimelech and his father's house are condemned, and the one survivor, [[Abiathar]], goes to David
+(22:16–20). The priest of the house that lost its *sure house* calls David *faithful* on the day the sentence on his
+own house falls. In the WLC of 1 Samuel the form *neʾĕmān* occurs at 2:35 (twice), 3:20, 22:14, and 25:28. See
+[[Saul Kills the Priests of Nob]].
 
 **Whose house?** 1 Samuel 2:35 does not name the faithful priest. Readers identify him with Samuel (3:20),
 with Zadok, whom Solomon puts *in the place of Abiathar* (1 Kings 2:35, WEB checked), or, in Christian

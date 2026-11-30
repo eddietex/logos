@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Fields and vineyards*, and the guard who refused — 1 Samuel 22:7, 17
+
+Saul asks his court, *Hear now, you Benjamites! Will the son of Jesse give everyone of you fields and vineyards? Will
+he make you all captains of thousands and captains of hundreds?* (22:7). Samuel had said the king would *appoint them to
+him for captains of thousands* and *take your fields, your vineyards … and give them to his servants* (8:12, 14). The
+warning has become the king's own argument for loyalty. Then *the guard*, *hārāṣîm*, *the runners* (WLC), the word of
+8:11, *they will run before his chariots*, refuse the king's order to kill *the priests of Yahweh* (22:17). The text
+records the refusal and no consequence. See [[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]] and
+[[Saul Kills the Priests of Nob]].
+
+Source: stored WEB 1 Samuel 8:11–14; 22:7, 17. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Captain of four hundred — 1 Samuel 22:2
 
 *He became captain over them*, *ləśār* (22:2 WLC). Saul had made David *captain of a thousand*, *śar ʾālep̄* (18:13),
@@ -810,6 +822,7 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7, 17; the king's patronage of *fields and vineyards*; the guard refuses the king.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; *he became captain over them*; the anointed gathers a following.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; *Isn't this David the king of the land?*; the first public naming, by the enemy.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:13–16, 30–33; Jonathan yields the succession; Saul warns *you will not be established, nor will your kingdom*.

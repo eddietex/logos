@@ -8,8 +8,7 @@ tags: [person]
 ## Overview
 
 The priest of Yahweh at [[Nob]], and the central priestly figure of 1 Samuel 21–22. In 21:1–9 he is called *Ahimelech
-the priest*; chapter 22 supplies his patronymic, *Ahimelech the priest, the son of Ahitub* (22:9, 11, 20, stored WEB;
-not yet ingested). Qualified from the start by his father's name — matching [[Ahijah (son of Ahitub)]] and
+the priest*; chapter 22 supplies his patronymic, *Ahimelech the priest, the son of Ahitub* (22:9, 11, 20, stored WEB). Qualified from the start by his father's name — matching [[Ahijah (son of Ahitub)]] and
 [[Ahitub (son of Phinehas)]] — because `Ahimelech the Hittite` appears later in the same book (1 Samuel 26:6, stored WEB;
 not yet ingested) and an `Ahimelech son of Abiathar` is named in 2 Samuel 8:17 and 1 Chronicles 24:3 (recalled, not
 checked).
@@ -41,8 +40,7 @@ other except that here* (21:8–9). What Ahimelech does not know — or does not
 and that [[Doeg]] the Edomite, one of Saul's servants, is *detained before Yahweh* watching (21:7). In chapter 22 Doeg
 reports the bread, the sword, and an inquiry of Yahweh not narrated in chapter 21 (22:9–10); Ahimelech defends David as
 Saul's most faithful servant and protests his own ignorance (22:14–15), and Saul orders Doeg to slaughter Ahimelech and
-eighty-five priests wearing a linen ephod, leaving only his son Abiathar to escape to David (22:16–20, stored WEB; not
-yet ingested).
+eighty-five priests wearing a linen ephod, leaving only his son Abiathar to escape to David (22:16–20, stored WEB).
 
 **Discrepancies recorded, not resolved.**
 - **Mark 2:26 (Abiathar).** Mark 2:26 places David's eating of the show bread *at the time of Abiathar the high priest*
@@ -54,6 +52,21 @@ yet ingested).
 - **Relation to [[Ahijah (son of Ahitub)]].** Whether the two *sons of Ahitub* (14:3; 22:9) are brothers or the same
   priest is left open.
 
+### *Who … is so faithful as David?* — 1 Samuel 22:11–19
+
+Saul sends for *Ahimelech the priest, the son of Ahitub, and all his father's house, the priests who were in Nob*, and
+*they all came to the king* (22:11). To Saul's *Hear now, you son of Ahitub* he answers *Here I am, my lord* (22:12).
+Charged with conspiracy (22:13), he defends David before himself: *Who among all your servants is so faithful as
+David, who is the king's son-in-law, and is taken into your council, and is honorable in your house?* (22:14). The word
+is *neʾĕmān* (WLC), the word of the *faithful priest* promised in place of Eli's house (2:35); see
+[[A Sure House - The Faithful Priest and the House of David]]. He asks *Have I today begun to inquire of God for him?
+Be it far from me!*, and pleads that *your servant knows nothing of all this, less or more* (22:15). The question can
+be heard as denying any inquiry or as saying he had inquired for David many times before; the wiki leaves it open.
+Saul answers *You shall surely die, Ahimelech, you, and all your father's house* (22:16). The guard will not touch
+*the priests of Yahweh*; Doeg kills *eighty-five people who wore a linen ephod* and strikes Nob (22:17–19). One son,
+[[Abiathar]], escapes to David (22:20). See [[Saul Kills the Priests of Nob]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
+
 See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 12]], and
 [[Kept from Women - Consecration at Sinai, the Holy Camp, and Nob]]. Source: stored WEB 1 Samuel 2:27–36; 14:3; 16:4;
 21:1–9; 22:9–20; 26:6; Leviticus 22:10–16; 24:5–9.
@@ -62,15 +75,18 @@ See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 1
 - Meets David trembling at Nob, asks why he is alone, gives him the replaced show bread on condition of sexual abstinence,
   and gives him Goliath's sword from behind the ephod — 1 Samuel 21:1–9, [[David at Nob]]
 - Denounced by Doeg to Saul, defends David and his own innocence, and is killed with eighty-five priests of Nob — 1
-  Samuel 22:9–19 *(not yet ingested)*
+  Samuel 22:9–19, [[Saul Kills the Priests of Nob]]
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–19; summoned with his father's house; *Who … is so faithful as David?*; killed with
+  eighty-five priests.
 - [[David at Nob]] — 1 Samuel 21:1–9; meets David trembling, gives him holy show bread and Goliath's sword.
 
 ## Related people
 - [[Ahitub (son of Phinehas)]] — presumably his father (22:9, 11, 20; kept open beside [[Ahijah (son of Ahitub)]])
 - [[Ahijah (son of Ahitub)]] — priest with the ephod at 14:3; brother or same man (left open)
 - [[Eli]] — ancestor of his priestly house (by the Ahitub link of 14:3 and 22:9, 20)
+- [[Abiathar]] — his son, the one who escapes Nob (22:20)
 - [[Ithamar]] — Aaron's son through whom Chronicles (1 Chronicles 24:3) traces Ahimelech's line
 - [[David]] — whom he feeds with holy bread and arms with Goliath's sword, believing him on the king's errand (21:1–9)
 - [[Doeg]] — Saul's Edomite servant present at Nob, who watches and later betrays and kills him (21:7; 22:9–18)
@@ -83,3 +99,4 @@ See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 1
 - [[Hospitality]]
 - [[Sacrifice and Offering]]
 - [[Law and Obedience]]
+- [[Judgment]]

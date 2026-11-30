@@ -112,6 +112,17 @@ death. See [[The Ark Is Captured]].
 
 Source: stored WEB 1 Samuel 1:9; 2:8, 29–31; 3:2; 4:6, 12–22. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+### His house at Nob — 1 Samuel 22:11–20
+
+Eli is not named in chapter 22, but his house is: Saul condemns *Ahimelech … you, and all your father's house* (22:16),
+and Ahimelech's patronymic, *son of Ahitub* (22:9, 11, 12, 20), ties him to Eli's line through 14:3. Doeg kills
+*eighty-five people who wore a linen ephod* (22:18); one son, [[Abiathar]], escapes (22:20). The man of God had said
+*there will not be an old man in your house* and that one man left at the altar would *consume your eyes and grieve
+your heart* (2:31–33). The narrator does not cite the oracle at Nob. See [[Saul Kills the Priests of Nob]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
+
+Source: stored WEB 1 Samuel 2:31–33; 14:3; 22:9–20.
+
 ### The priest of Yahweh in Shiloh, after his death — 1 Samuel 14:3
 
 His title outlives him. The priest with Saul's army is introduced by a four-generation genealogy that ends with
@@ -135,6 +146,7 @@ Source: stored WEB 1 Samuel 2:32, 35; 13:13–14; 14:3, 18–19.
 - Teaches the boy Samuel to answer Yahweh; hears from him the sentence on his house, and accepts it: *It is Yahweh* — 3:1–18.
 - Waits on his seat for news of the ark; at the word that it is taken, falls backward and dies, at ninety-eight; *He had judged Israel forty years* — 4:12–18.
 - Named at the head of his great-grandson Ahijah's genealogy, *the priest of Yahweh in Shiloh* — 14:3.
+- His descendants the priests of Nob killed at Saul's order; Abiathar alone escapes — 22:11–20 (house only; not named).
 
 ## Appears in
 
@@ -145,6 +157,7 @@ Source: stored WEB 1 Samuel 2:32, 35; 13:13–14; 14:3, 18–19.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:2–18.
 - [[The Ark Is Captured]] — 1 Samuel 4:13–18.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3; at the head of Ahijah's genealogy.
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:11–20; not named; his house, the priests of Nob, killed, and Abiathar left.
 
 ## Related people
 
@@ -159,6 +172,7 @@ Source: stored WEB 1 Samuel 2:32, 35; 13:13–14; 14:3, 18–19.
 - [[Ahitub (son of Phinehas)]] — his grandson (14:3)
 - [[Ahijah (son of Ahitub)]] — his great-grandson, priest with Saul (14:3)
 - [[Man of Benjamin (of Eli's time)]] — who brings him the news
+- [[Abiathar]] — the descendant who escapes Nob (22:20)
 
 ## Themes associated
 

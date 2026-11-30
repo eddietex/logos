@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *The priests of Yahweh* killed — 1 Samuel 22:11–23
+
+Saul summons *Ahimelech the priest, the son of Ahitub, and all his father's house, the priests who were in Nob* (22:11)
+and condemns them for giving David bread, a sword, and an inquiry of God (22:13–16). His guard will not *fall on the
+priests of Yahweh*, a title said twice in one verse (22:17); [[Doeg]] the Edomite kills *eighty-five people who wore a
+linen ephod*, the garment of the boy Samuel at Shiloh (2:18), and strikes *Nob, the city of the priests* (22:18–19).
+The sentence against Eli's house (2:31–33) falls here without the narrator citing it. One priest survives:
+[[Abiathar]] *escaped, and fled after David* (22:20), and from 23:6 the ephod is with David, not with Saul, who had
+already cut off a priest's inquiry once (14:19). See [[Saul Kills the Priests of Nob]] and [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
+
+Source: stored WEB 1 Samuel 2:18, 31–33; 14:19; 22:11–23; 23:6.
+
 ### Priestly judgment at Nob — 1 Samuel 21:1–9
 
 At [[Nob]], [[Ahimelech (son of Ahitub)]] meets [[David]] *trembling* and administers Yahweh's sanctuary: he guards the
@@ -920,6 +932,7 @@ hand!* (14:19). The priest's office is used and then interrupted by the king. Se
 
 ## Key passages
 
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:11–23; eighty-five priests *who wore a linen ephod* killed at Saul's order; Abiathar escapes to David.
 - [[David at Nob]] — 1 Samuel 21:1–9; Ahimelech meets David trembling, gives him the replaced show bread on condition of sexual abstinence, and hands over Goliath's sword from behind the ephod.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3, 18–19; Eli's great-grandson with the ephod; the inquiry cut off.
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:27–36; the chosen house revoked; *a faithful priest* with *a sure house*.

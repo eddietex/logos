@@ -37,12 +37,14 @@ fellows*. Both are in the text. The wiki keeps both.
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
+- Their discovery with David reported to Saul at Gibeah — 1 Samuel 22:6, [[Saul Kills the Priests of Nob]]
 - About six hundred leave Keilah with him — 1 Samuel 23:13 *(not yet ingested)*
 - With him in the innermost part of the cave at En Gedi — 1 Samuel 24:3 *(not yet ingested)*
 - Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *the men who were with him*, whose discovery Saul hears of.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, indebted, and discontented, about four hundred.
 
 ## Related people

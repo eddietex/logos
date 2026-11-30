@@ -29873,3 +29873,50 @@ and the Jewish tradition about David's parents are recalled, not checked.
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 22.6-23 — Saul Kills the Priests of Nob
+
+Unattended run (`/ingest auto`). Created [[Saul Kills the Priests of Nob]]; person [[Abiathar]]; connections
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]] and
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. Revised [[1 Samuel]] (overview
+paragraph, box checked, key themes, people, and places); people [[Saul]], [[David]], [[Doeg]],
+[[Ahimelech (son of Ahitub)]], [[Ahitub (son of Phinehas)]], [[Eli]], [[Jonathan (son of Saul)]], [[Jesse]],
+[[Goliath]], [[David's Men]], and [[Benjamin]]; places [[Nob]], [[Gibeah (Benjamin)]], [[Ramah]], and [[Edom]]; themes
+[[Priesthood]], [[Kingship and Empire]], [[Judgment]], [[Guilt and Conscience]], [[Deception]], [[The Nations]],
+[[Envy]], [[Life and Death]], and [[Hospitality]] (forward reference resolved); connections
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]],
+[[A Sure House - The Faithful Priest and the House of David]],
+[[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]],
+[[The Trees of the Patriarchs]], and [[The Bread of the Presence - David's Hunger and Matthew 12]]; passages
+[[David at Nob]] and [[The Cave of Adullam]] (forward references to 22:6–23 now linked). Also `wiki/books/index.md`
+(37 / 47), People Index A-E (one new row, seven revised), F-M (three revised), N-Z (one revised),
+`wiki/places/index.md` (four revised), `wiki/themes/index.md` (nine rows), Connections Index D-H (two new, one
+revised), A-C, O-S (one revised each), T-Z (two revised), and `wiki/index.md`. Frontmatter totals: 523 passages, 407
+people, 625 places, 88 themes, 985 connections.
+
+Judgment calls: the boundary 22:6–23 stands; 22:6 turns from David at Hereth to Saul at Gibeah, and 23:1 opens Keilah.
+[[Abiathar]] takes the bare name; no other Abiathar is in Scripture. No pages for Saul's guard (*hārāṣîm*), his
+*Benjamites*, the eighty-five priests, or the people of Nob; their parts are recorded on the passage, [[Saul]], and
+[[Kingship and Empire]]. The tamarisk gets no place page; it is recorded on [[The Trees of the Patriarchs]] and
+[[Gibeah (Benjamin)]]. *Ramah* is listed as a place of the pericope because the WEB names it, with the reading left
+open. Two new connections: Samuel's *way of the king* (8:11–14) in Saul's mouth at 22:7, with *the runners* of 8:11 and
+22:17; and the victim list of 15:3 applied at Nob (22:19), without the ban verb. The verbal threads *qāšar* (18:1;
+22:8, 13), *gālâ ʾōzen* (9:15; 20:2, 12–13; 22:8, 17), *neʾĕmān* (2:35; 3:20; 22:14; 25:28), and *sāḇaḇ* (22:17–18,
+22) are recorded on the pages, not given connections of their own.
+
+Recorded, not resolved: whether Ahimelech's *Have I today begun to inquire of God for him?* (22:15) denies the inquiry
+Doeg reports (22:10) or admits a habit of it; *in Ramah* or *on the height* (22:6); *eighty-five* against the
+Septuagint's reported *three hundred and five* (recalled, not checked); why Saul's guard refused and why nothing
+befalls them; whether 22:19 reads as an inverted ban or a stock formula; Abiathar in Mark 2:26, unchanged; and whether
+the Ahitub of 14:3 is Ahimelech's father.
+
+Sources: 1 Samuel 22:6–23 from stored WEB, with the not-yet-ingested 1 Samuel 23:1, 6, 9; 25:28; 27:12; 30:7; 31:13.
+Comparisons from stored WEB Genesis 21:33; 36:12; Exodus 18:21; Deuteronomy 23:7; Judges 4:5; 1 Samuel 2:18, 27–36;
+3:11–14, 20; 8:11–20; 9:1, 15; 10:26; 14:2, 19, 45, 52; 15:3, 9, 15, 21–22; 18:1–3, 8–11; 19:10–18; 20:2, 12–16, 33;
+21:1–9; 22:1–5. Hebrew from the WLC (OpenScriptures morphhb), file `1Sam`, downloaded 2026-11-30; occurrence claims
+cover that file only. 1 Kings 2:26–27 as already recorded on its connection page. 2 Samuel 6:14, Psalm 52's heading,
+and the Septuagint are recalled, not checked.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
+not-yet-started books.

@@ -35,6 +35,8 @@ tags: [connection]
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:3, 9 — *"utterly destroy all that they have"*; Saul and the
   people *"were not willing to utterly destroy them."* (now ingested)
 - Ezekiel 44:29 — *"every devoted thing in Israel shall be theirs."* *(same)*
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:19; Nob struck *both men and women, children and nursing babies*, with no *ḥērem*
+  vocabulary.
 - [[The War Against Midian]] — Numbers 31; a war of vengeance with no *ḥērem* vocabulary, whose plunder is
   kept, divided, and levied.
 
@@ -225,3 +227,14 @@ not willing* to destroy what was *good*, and destroyed what was *vile and refuse
 command to kill *infant and nursing baby* stands in the text; the chapter's question is whether Saul obeyed it, and
 this page, as above, does not try to make it easier. See [[Saul Rejected over Amalek]]. Source: stored WEB Leviticus
 27:28; Joshua 7:21; 1 Samuel 15:3–22. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
+
+### 1 Samuel 22 now ingested — Nob, without the word
+
+Seven chapters after the ban on Amalek, Saul's order falls on *Nob, the city of the priests*: *both men and women,
+children and nursing babies, and cattle and donkeys and sheep, with the edge of the sword* (22:19). The list repeats
+15:3 class for class (*mēʾîš … ʿaḏ-ʾiššâ*, *mēʿôlēl … ʿaḏ-yônēq*, WLC), the camel excepted. But 22:19 has no form of
+*ḥāram*; the narrator says *struck … with the edge of the sword*, twice. The completeness of the ban is there and its
+vocabulary is not: no word of Yahweh commands it, Saul's own guard refuses it (22:17), and an Edomite carries it out
+(22:18). Like Numbers 31 above, it is a total killing that the text does not call *ḥērem*. See [[Saul Kills the Priests of Nob]] and
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. Source: stored WEB 1 Samuel 15:3;
+22:17–19. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

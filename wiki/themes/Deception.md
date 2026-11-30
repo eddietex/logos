@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### The lie's cost — 1 Samuel 22:9–22
+
+Doeg's report to Saul names everything Ahimelech gave David and leaves out David's cover story, *the king's business*
+(21:2, 8), the one fact that would have cleared the priest (22:9–10). Ahimelech, who believed it, pleads that *your
+servant knows nothing of all this, less or more* (22:15), and dies with his house. David, told by Abiathar, says *I am
+responsible for the death of all the persons of your father's house* (22:22). The narrator never passed a verdict on
+the lie in chapter 21; the cost is shown here, and the confession comes from David. See [[Saul Kills the Priests of Nob]] and
+[[David at Nob]].
+
+Source: stored WEB 1 Samuel 21:2, 8; 22:9–22.
+
 ### *He changed his behavior before them* — 1 Samuel 21:13
 
 At Nob David gave a false errand; at Gath, where he is recognized, he gives a false self. *He changed his behavior
@@ -24,8 +35,7 @@ about the business … I have sent the young men to a certain place* (21:2), add
 when asking for a weapon (21:8). Unlike earlier cover stories arranged by Samuel (16:2–5), Michal (19:13–17), or
 Jonathan and David together (20:5–6), David here deceives an unsuspecting priest on his own. The narrator passes no
 verdict in chapter 21, yet the lie draws Ahimelech into the catastrophe of chapter 22, where David confesses to
-Abiathar, *I am responsible for the death of all the persons of your father's house* (22:22, stored WEB; not yet
-ingested). See [[David at Nob]]. Source: stored WEB 1 Samuel 16:2–5; 19:13–17; 20:5–6; 21:1–9; 22:22.
+Abiathar, *I am responsible for the death of all the persons of your father's house* (22:22, stored WEB). See [[David at Nob]]. Source: stored WEB 1 Samuel 16:2–5; 19:13–17; 20:5–6; 21:1–9; 22:22.
 
 ### You have mocked me, and told me lies — Judges 16:5–18
 
@@ -497,6 +507,7 @@ narrator passes no judgment on the deception; it succeeds in drawing Saul's true
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 16:2–5; 19:13–17; 20:5–6, 19, 28–33.
 
 ## Key passages
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–22; the lie at Nob paid for by the priests; Doeg omits it; David confesses the cost.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:13; feigned madness before Achish; *Do I lack madmen?*
 - [[David at Nob]] — 1 Samuel 21:1–9; David fabricates a secret, urgent errand from Saul and absent *young men* before Ahimelech at Nob.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 28–29; the invented yearly family sacrifice at Bethlehem used to test Saul.

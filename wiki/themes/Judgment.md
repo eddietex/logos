@@ -6,6 +6,19 @@ tags: [theme]
 
 ## Definition / overview
 
+### The house of Eli at Nob — 1 Samuel 22:16–20
+
+*You shall surely die, Ahimelech, you, and all your father's house* (22:16). Saul pronounces it without inquiry of
+Yahweh, and Doeg carries it out: eighty-five priests, then the whole town, *both men and women, children and nursing
+babies* (22:18–19). The man of God had said *there will not be an old man in your house* and that one man left at the
+altar would *consume your eyes and grieve your heart* (2:31–33); at Nob one is left, [[Abiathar]] (22:20). The narrator
+does not cite the oracle, and the human judge here is Saul, acting on his own fear. The text holds both together and
+says nothing to reconcile them; 1 Kings 2:27 later names the fulfillment explicitly. See [[Saul Kills the Priests of Nob]],
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]], and
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]].
+
+Source: stored WEB 1 Samuel 2:31–33; 15:3; 22:16–20.
+
 ### Struck for looking — 1 Samuel 6:19
 
 *He struck of the men of Beth Shemesh, because they had looked into Yahweh's ark* (6:19). The blow falls
@@ -1201,6 +1214,7 @@ reversed by confession (24–26) or by Samuel's night of crying to Yahweh (11). 
 Source: stored WEB 1 Samuel 13:13–14; 15:1–35. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:16–20; Saul's sentence on Ahimelech and *all your father's house*; one son left.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2–3, 23–28, 33; the ban on Amalek and the rejection of Saul.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:19; the men of Beth Shemesh struck for looking into the ark.
 - [[The Ark Among the Philistines]] — 1 Samuel 5:6–12; Yahweh's hand on Ashdod, Gath, and Ekron, with tumors and confusion.

@@ -444,6 +444,20 @@ Ruth's genealogy supplies one. Then [[Gad (prophet)]], the first prophet named i
 See [[David's Men]], [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]], and
 [[From Bethlehem to Moab - Elimelech's Household and David's Parents]].
 
+[[Saul Kills the Priests of Nob]] (22:6–23) turns back to Saul, *sitting in Gibeah, under the tamarisk tree in Ramah, with his spear in
+his hand* (22:6). He asks his *Benjamites* whether *the son of Jesse* will give them *fields and vineyards* and make
+them *captains of thousands* (22:7), the patronage Samuel had warned the king would hand out (8:12, 14), and accuses them
+and his son of conspiracy (22:8). [[Doeg]] reports Ahimelech's bread, sword, and an inquiry of Yahweh (22:9–10). Saul
+summons the priests of Nob, rejects Ahimelech's defence, *Who among all your servants is so faithful as David*
+(22:14), and sentences *you, and all your father's house* (22:16). His guard will not *fall on the priests of Yahweh*
+(22:17); Doeg the Edomite kills *eighty-five people who wore a linen ephod* and strikes Nob, *both men and women,
+children and nursing babies* (22:18–19), the list of the ban on Amalek that Saul did not carry out (15:3). One son,
+[[Abiathar]], escapes to David, who says *I am responsible for the death of all the persons of your father's house*
+and *you will be safe with me* (22:20–23). The sentence on Eli's house (2:31–33) falls here, uncited. See
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]],
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]], and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -502,7 +516,7 @@ merge, or reorder them freely.
 - [x] [[David at Nob]] — 1 Samuel 21:1–9
 - [x] [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15
 - [x] [[The Cave of Adullam]] — 1 Samuel 22:1–5
-- [ ] Saul Kills the Priests of Nob — 1 Samuel 22:6–23
+- [x] [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23
 - [ ] David Saves Keilah — 1 Samuel 23:1–14
 - [ ] Jonathan Strengthens David at Horesh — 1 Samuel 23:15–28
 - [ ] David Spares Saul at En Gedi — 1 Samuel 23:29–24:22
@@ -692,6 +706,12 @@ merge, or reorder them freely.
 - [[The Nations]] — Moab as refuge for the house of Jesse (22:3–4)
 - [[Providence]] — *until I know what God will do for me* (22:3)
 - [[Prophecy and Vision]] — *the prophet Gad* (22:5)
+- [[Kingship and Empire]] — *fields and vineyards … captains of thousands*; the guard refuses the king (22:7, 17)
+- [[Priesthood]] — *eighty-five people who wore a linen ephod*; Abiathar escapes (22:18–20)
+- [[Judgment]] — *You shall surely die, Ahimelech, you, and all your father's house* (22:16)
+- [[Guilt and Conscience]] — *I am responsible for the death of all the persons of your father's house* (22:22)
+- [[Envy]] — *all of you have conspired against me* (22:8)
+- [[The Nations]] — Doeg the Edomite does what Israel's guard will not (22:18)
 
 ## Key people
 - [[Samuel]]
@@ -738,12 +758,13 @@ merge, or reorder them freely.
 - [[Goliath]] — the champion of Gath who defies Israel (17:4–10), killed with a stone and beheaded with his own sword (17:49–51); his sword kept behind the ephod at Nob and given to David (21:9)
 - [[Singing Women (of Saul's time)]] — *Saul has slain his thousands, and David his ten thousands* (18:6–7)
 - [[Adriel]] — *the Meholathite*, given Merab when she should have gone to David (18:19)
-- [[Ahimelech (son of Ahitub)]] — the priest at Nob; meets David trembling, gives him the replaced show bread on condition of sexual purity, and gives him Goliath's sword (21:1–9)
-- [[Doeg]] — *Doeg the Edomite*, *the best of the herdsmen who belonged to Saul*, silently present and *detained before Yahweh* at Nob (21:7)
+- [[Ahimelech (son of Ahitub)]] — the priest at Nob; meets David trembling, gives him the replaced show bread on condition of sexual purity, and gives him Goliath's sword (21:1–9); condemned by Saul with his father's house (22:11–16)
+- [[Doeg]] — *Doeg the Edomite*, *the best of the herdsmen who belonged to Saul*, silently present and *detained before Yahweh* at Nob (21:7); informs on Ahimelech and kills the priests of Nob (22:9–19)
 - [[Achish (son of Maoch)]] — *the king of Gath*, before whom David pretends to be mad; *Do I lack madmen?* (21:10–15)
 - [[David's Men]] — the distressed, indebted, and discontented who gather to David at Adullam, about four hundred (22:2)
 - [[King of Moab (of David's time)]] — keeps David's father and mother at Mizpeh of Moab (22:3–4)
 - [[Gad (prophet)]] — *the prophet Gad*; sends David out of the stronghold into Judah (22:5)
+- [[Abiathar]] — the one son of Ahimelech who escapes Nob and flees to David (22:20–23)
 
 ## Key places
 - [[Shiloh]]
@@ -790,7 +811,8 @@ merge, or reorder them freely.
 - [[Abel Meholah]] — commonly taken as the home of *Adriel the Meholathite* (18:19; recalled, not checked)
 - [[Naioth]] and [[Secu]] — *Naioth in Ramah*, where David stays with Samuel (19:18–23) and from which he flees to Jonathan (20:1), and *the great well that is in Secu*, where Saul asks the way (19:22)
 - [[The Stone Ezel]] — the landmark in the field where David hides and waits for Jonathan's arrow signal (20:19)
-- [[Nob]] — the sanctuary town of Ahimelech, the show bread, the ephod, and Goliath's sword, where Doeg is *detained before Yahweh* (21:1–9)
+- [[Nob]] — the sanctuary town of Ahimelech, the show bread, the ephod, and Goliath's sword, where Doeg is *detained before Yahweh* (21:1–9); *the city of the priests*, struck with the edge of the sword (22:19)
 - [[Adullam]] — *the cave of Adullam*, where David's family and the four hundred come to him (22:1–2)
 - [[Mizpeh (Moab)]] and [[Moab (place)]] — where David leaves his parents with the king of Moab (22:3–4)
 - [[The Forest of Hereth]] — where David goes in Judah at Gad's word (22:5)
+- [[Gibeah (Benjamin)]] — Saul's court *under the tamarisk tree*, where the priests of Nob are condemned (22:6–18)

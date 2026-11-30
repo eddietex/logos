@@ -30,7 +30,7 @@ Three details stand out in that single sentence:
 - **Herdsman to Saul.** *The best of the herdsmen who belonged to Saul* (WEB; chief or mightiest of Saul's herdsmen)
   makes Doeg a senior royal official — an ironic parallel to David, the former shepherd of Bethlehem (16:11; 17:15, 34).
 
-In the next chapter (22:9–10, 18–19, stored WEB; not yet ingested), Doeg breaks his silence at Gibeah: he tells Saul he
+In the next chapter (22:9–10, 18–19, stored WEB), Doeg breaks his silence at Gibeah: he tells Saul he
 saw *the son of Jesse* come to Nob, claiming Ahimelech *inquired of Yahweh for him, gave him food, and gave him the sword
 of Goliath the Philistine* (adding the inquiry not narrated in 21:1–9). When Saul's own guards refuse to lift a hand
 against *the priests of Yahweh* (22:17), Doeg obeys Saul's order alone, killing eighty-five men wearing a linen ephod and
@@ -40,13 +40,34 @@ Psalm 52's superscription attaches that psalm to Doeg's report to Saul (recalled
 
 See [[David at Nob]]. Source: stored WEB Deuteronomy 23:7–8; 1 Samuel 14:47; 21:7; 22:9–10, 17–22.
 
+### Informer and executioner — 1 Samuel 22:9–22
+
+At Gibeah, when Saul complains that no one *discloses* anything to him, Doeg, *who stood by the servants of Saul*,
+answers (22:9). His report is accurate in what it names: *the son of Jesse* came *to Nob, to Ahimelech the son of
+Ahitub*; the priest *inquired of Yahweh for him, gave him food, and gave him the sword of Goliath the Philistine*
+(22:9–10). The inquiry is not in chapter 21. What he leaves out is David's claim to be on *the king's business*
+(21:2, 8), the one fact that would have cleared Ahimelech.
+
+When *the servants of the king wouldn't put out their hand to fall on the priests of Yahweh* (22:17), Saul turns to
+him: *Turn and attack the priests!* *Doeg the Edomite turned, and he attacked the priests, and he killed on that day
+eighty-five people who wore a linen ephod* (22:18). He then struck Nob *with the edge of the sword, both men and women,
+children and nursing babies, and cattle and donkeys and sheep* (22:19), the list Saul had been commanded to apply to
+Amalek at 15:3 and had not; see
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. Israel's guard refuses; an Edomite
+obeys. David's confession to Abiathar names him: *I knew on that day, when Doeg the Edomite was there, that he would
+surely tell Saul* (22:22). Doeg does not appear again in 1 Samuel. See [[Saul Kills the Priests of Nob]].
+
+Source: stored WEB 1 Samuel 15:3; 21:2, 7–8; 22:9–22. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 - Present at Nob, *detained before Yahweh*, on the day David receives show bread and Goliath's sword from Ahimelech — 1
   Samuel 21:7, [[David at Nob]]
 - Reports David's visit to Saul at Gibeah; slaughters eighty-five priests wearing a linen ephod and destroys Nob — 1
-  Samuel 22:9–10, 18–19 *(not yet ingested)*
+  Samuel 22:9–10, 18–19, [[Saul Kills the Priests of Nob]]
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–10, 18–19, 22; reports David's visit to Nob; kills eighty-five priests and strikes the
+  city.
 - [[David at Nob]] — 1 Samuel 21:7; *Doeg the Edomite*, *the best of the herdsmen who belonged to Saul*, *detained before
   Yahweh* at Nob.
 
@@ -54,9 +75,11 @@ See [[David at Nob]]. Source: stored WEB Deuteronomy 23:7–8; 1 Samuel 14:47; 2
 - [[Saul]] — his master, whose herdsmen he leads (21:7), and whose order against Nob he carries out (22:18)
 - [[David]] — whom he silently observes at Nob (21:7) and denounces as *the son of Jesse* (22:9)
 - [[Ahimelech (son of Ahitub)]] — the priest whose aid to David he observes (21:7) and whom he kills in ch. 22
+- [[Abiathar]] — the one son of Ahimelech who escapes him (22:20)
 - [[Esau]] — ancestor of [[Edom]], Doeg's nation
 
 ## Themes associated
 - [[The Nations]] — an Edomite serving Israel's king and standing *before Yahweh* (21:7)
 - [[The Dwelling of God]] — *detained before Yahweh* at Nob (21:7)
 - [[Priesthood]] — witness at Nob who becomes the executioner of Yahweh's priests (21:7; 22:18)
+- [[Judgment]] — the hand by which the sentence on Eli's house falls at Nob (22:18–19)

@@ -165,7 +165,7 @@ checked). The three mighty men come to *the cave of Adullam* at harvest time to 
   [[Hannah Asks Yahweh for a Son]], [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]
 - 1 Samuel 18:13 — *captain of a thousand* — [[Saul's Jealousy of David]]
 - 1 Samuel 21:10–15 — Achish refuses David, who departs — [[David Feigns Madness at Gath]]
-- 1 Samuel 22:6–23 — Saul hears that David is discovered, and the priests of Nob die (not yet ingested)
+- 1 Samuel 22:6–23 — Saul hears that David is discovered, and the priests of Nob die — [[Saul Kills the Priests of Nob]]
 - 1 Samuel 30:22 — *wicked men and worthless fellows* among David's men (not yet ingested) —
   [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]
 - 2 Samuel 23:13–17; 1 Chronicles 11:15–19; 12:8 — the cave, the stronghold, and the Gadites (not yet ingested)

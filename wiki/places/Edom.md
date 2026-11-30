@@ -7,13 +7,23 @@ tags: [place]
 
 ## Overview
 
+### The Edomite who obeys — 1 Samuel 22:9–22
+
+*Doeg the Edomite* reports David's visit to Nob (22:9), and when *the servants of the king wouldn't put out their hand
+to fall on the priests of Yahweh*, Doeg *the Edomite* kills eighty-five of them and strikes Nob (22:17–19). The
+gentilic is repeated each time the narrator names him in the chapter (22:9, 18, 22). Edom's ancestor Esau was also
+Amalek's (Genesis 36:12), and the list Doeg applies to Nob is the list of the ban on Amalek (15:3); the wiki notes
+both and draws nothing from them. See [[Saul Kills the Priests of Nob]] and
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. Source: stored WEB Genesis 36:12;
+1 Samuel 15:3; 22:9–22.
+
 ### Doeg the Edomite at Nob — 1 Samuel 21:7
 
 At [[Nob]], one of *the servants of Saul* is *detained before Yahweh*: *his name was Doeg the Edomite, the best of the
 herdsmen who belonged to Saul* (21:7). Saul had fought Edom among his enemies *on every side* (14:47), yet an Edomite
 now directs Saul's herdsmen and stands *before Yahweh* at Israel's sanctuary — sitting beside Deuteronomy 23:7–8's rule
 that Israel not abhor an Edomite and admit his third generation to Yahweh's assembly. In the next chapter [[Doeg]] alone
-will carry out Saul's order to slaughter the priests of Nob (22:18–19, stored WEB; not yet ingested). See
+will carry out Saul's order to slaughter the priests of Nob (22:18–19, stored WEB). See
 [[David at Nob]]. Source: stored WEB Deuteronomy 23:7–8; 1 Samuel 14:47; 21:7; 22:18–19.
 
 ### Among Saul's enemies — 1 Samuel 14:47
@@ -214,6 +224,7 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 **Joshua 12:1–24 — the list of kings.** Seir again names the direction of Mount Halak's ascent (12:7), not Edomite land taken. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18, 22; *Doeg the Edomite* reports to Saul and kills the priests of Nob.
 - [[David at Nob]] — 1 Samuel 21:7; *Doeg the Edomite*, Saul's chief herdsman, *detained before Yahweh* at Nob.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:17–18; *the king of Edom didn't listen*.

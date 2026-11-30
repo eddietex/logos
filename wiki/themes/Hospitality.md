@@ -26,7 +26,7 @@ When [[David]] arrives alone at [[Nob]] asking for *five loaves of bread … or 
 Rather than turning the hungry traveler away (contrast Succoth and Penuel refusing bread to Gideon's faint men in Judges
 8:5–8), the priest shares the sanctuary's just-replaced show bread once ritual abstinence is affirmed (21:4–6). In
 chapter 22 that act of hospitality is twisted by [[Doeg]] and [[Saul]] into treason and paid for with the lives of
-eighty-five priests (22:9–19, stored WEB; not yet ingested). See [[David at Nob]]. Source: stored WEB Judges 8:5–8; 1
+eighty-five priests (22:9–19, stored WEB; [[Saul Kills the Priests of Nob]]). See [[David at Nob]]. Source: stored WEB Judges 8:5–8; 1
 Samuel 21:1–6; 22:9–19.
 
 ### The best place and the portion kept — 1 Samuel 9:19–24

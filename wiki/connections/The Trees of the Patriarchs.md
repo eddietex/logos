@@ -31,6 +31,8 @@ tags: [connection]
   is made king; the *oak of the diviners*. See [[The Call of Gideon]].
 - **Deuteronomy 16:21** — *"You shall not plant for yourselves an Asherah of any kind of tree beside Yahweh your God's altar,
   which you shall make for yourselves."* — [[Judges, Worship, and Difficult Cases]]
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *Saul was sitting in Gibeah, under the tamarisk tree in Ramah, with his
+  spear in his hand*.
 - **Hosea 4:13; Isaiah 1:29; 57:5; Ezekiel 6:13** — the prophets on worship *"under every green
   tree"*.
 
@@ -115,7 +117,7 @@ Once the pattern is visible it runs through the historical books:
 - **Ruled from under a tree.** Abimelech son of Gideon crowned *"by the oak of the pillar that was in
   Shechem"* (Judges 9:6); Deborah the judge under her palm (Judges 4:5; see
   [[Deborah's Palm Tree]], ingested at [[Deborah and Barak]]); Saul with his spear under the tamarisk
-  at Gibeah (1 Samuel 22:6).
+  at Gibeah (1 Samuel 22:6; see [[Saul Kills the Priests of Nob]]).
 
 **Shechem's tree collects most of it** — Abram's first altar, Jacob's buried gods, Joshua's covenant,
 Abimelech's coronation — which is why the wiki treats that site separately. See
@@ -187,3 +189,14 @@ it anywhere. See [[Jacob's Flocks]].
 so is ***Lābān*** — the wordplay of the pericope. ***Lûz***, the almond, **is the name Bethel went by
 before Jacob renamed it** (28:19), which puts a tree's name on the one place in this thread the
 patriarch met God rather than camped. **Genesis supplies both and glosses neither.**
+
+## 1 Samuel 22:6 now ingested — the second tamarisk
+
+*Saul was sitting in Gibeah, under the tamarisk tree in Ramah, with his spear in his hand, and all his servants were
+standing around him* (22:6). The tree is *hāʾešel* (WLC), the second of the three *ʾēšel* in the Hebrew Bible, between
+Abraham's planted tamarisk at Beersheba (Genesis 21:33) and the tamarisk at Jabesh where Saul's bones are buried
+(1 Samuel 31:13). It belongs with the trees in this thread under which someone rules or judges: Deborah under her palm
+(Judges 4:5), Saul earlier *under the pomegranate tree* at Gibeah (14:2). Abraham planted his tamarisk and *called there
+on the name of Yahweh*; Saul sits under his and sentences Yahweh's priests to death (22:16–18). Saul appears under the
+tamarisk twice, once holding court and once buried. See [[Saul Kills the Priests of Nob]]. Source: stored WEB
+Genesis 21:33; Judges 4:5; 1 Samuel 14:2; 22:6, 16–18; 31:13. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

@@ -69,9 +69,10 @@ Source: stored WEB 1 Samuel 5:4; 17:4–6, 23, 41–54; 21:9. Hebrew WLC (OpenSc
 - Disdains and curses David; struck in the forehead by a stone; beheaded with his own sword; his head brought to
   Jerusalem and his armor to David's tent — 1 Samuel 17:41–54, [[David Kills Goliath]]
 - His head carried by David before Saul, after Abner brings him — 1 Samuel 17:57, [[Jonathan Loves David]]
-- His sword kept at Nob behind the ephod and given to David — 1 Samuel 21:9, [[David at Nob]] (also recalled by Doeg at 22:10, not yet ingested)
+- His sword kept at Nob behind the ephod and given to David — 1 Samuel 21:9, [[David at Nob]] (also recalled by Doeg at 22:10, [[Saul Kills the Priests of Nob]])
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:10; not present; *the sword of Goliath the Philistine* in Doeg's report.
 - [[David at Nob]] — 1 Samuel 21:9; *the sword of Goliath the Philistine, whom you killed in the valley of Elah*, kept wrapped in a cloth behind the ephod and given to David (*There is none like that. Give it to me*).
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *struck the Philistine*, recalled by Jonathan without his name.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:6; *the slaughter of the Philistine*, which the women's song celebrates.

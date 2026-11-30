@@ -67,8 +67,7 @@ it quotes Hosea: *"I desire mercy, and not sacrifice"* (12:7).
 
 **A known difficulty.** Mark's version says David entered *"at the time of Abiathar the high priest"*
 (Mark 2:26; *epi Abiathar archiereōs*, SBLGNT). 1 Samuel 21:1 names the priest at Nob as *Ahimelech*.
-Abiathar is Ahimelech's son, who escapes the massacre at Nob in the next chapter *(1 Samuel 22:20; not
-fetched in this pass)*. Readers explain the difference in several ways: *in the passage about
+Abiathar is Ahimelech's son, who escapes the massacre at Nob in the next chapter *(1 Samuel 22:20; see [[Saul Kills the Priests of Nob]])*. Readers explain the difference in several ways: *in the passage about
 Abiathar*, a loose dating by the better-known name, or an error. Matthew and Luke do not have the
 phrase. The wiki records the difficulty and does not resolve it.
 

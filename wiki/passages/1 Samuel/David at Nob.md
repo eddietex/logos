@@ -68,7 +68,7 @@ the ark remains at [[Kiriath Jearim]] (7:1–2). The [[Valley of Elah]] is recal
 hungry, unarmed, and lying. Every earlier deception in David's story either came from someone else (Samuel's heifer at
 16:2–5, Michal's teraphim at 19:13–17) or was arranged jointly with Jonathan to test Saul (20:5–6). Here David deceives an
 innocent priest on his own initiative, invoking *the king's business* to get bread and a sword — and the lie will cost
-Ahimelech and eighty-five priests their lives in the next chapter (22:9–19, stored WEB; not yet ingested).
+Ahimelech and eighty-five priests their lives in the next chapter (22:9–19, stored WEB).
 
 Yet the narrator passes no verdict on David's lie here, and neither does Ahimelech suspect it. Instead, the scene hinges
 on two transfers from the sanctuary into the fugitive's hands: **bread from before Yahweh** and **a sword from behind the
@@ -118,7 +118,7 @@ brief stop for provisions into the trap that closes on Nob in chapter 22.
   Deuteronomy 23:7–8 (*You shall not abhor an Edomite; for he is your brother*, admissible to Yahweh's assembly in the
   third generation) and Saul's war with Edom (14:47). In chapter 22 Doeg reports what he saw — adding that Ahimelech
   *inquired of Yahweh for him* (22:10), an act 21:1–9 never narrates — and when Saul's own guards refuse to touch the
-  priests, Doeg kills eighty-five men wearing a linen ephod and destroys Nob (22:9–19, stored WEB; not yet ingested). At
+  priests, Doeg kills eighty-five men wearing a linen ephod and destroys Nob (22:9–19, stored WEB). At
   22:22 David will confess to Abiathar, *I knew on that day, when Doeg the Edomite was there, that he would surely tell
   Saul. I am responsible for the death of all the persons of your father's house.*
 - **Spear or sword, and the sword of Goliath.** David asks, *Isn't there here under your hand spear or sword?* (8) —
@@ -219,7 +219,7 @@ with Goliath's sword to Achish king of Gath.
 - 1 Samuel 20:1–42 — David's final flight from Saul's court that brings him to Nob —
   [[Jonathan's Covenant and the Arrows]]
 - 1 Samuel 21:10–15 — David flees Nob to Achish king of Gath (not yet ingested)
-- 1 Samuel 22:9–23 — Doeg's report, the slaughter of Nob, and Abiathar's escape (not yet ingested)
+- 1 Samuel 22:9–23 — Doeg's report, the slaughter of Nob, and Abiathar's escape — [[Saul Kills the Priests of Nob]]
 
 ## Notes
 

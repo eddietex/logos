@@ -159,8 +159,7 @@ Source: stored WEB 1 Samuel 9:16, 20; 11:11; 13:16–23. Hebrew WLC (OpenScriptu
 
 While Jonathan goes over the pass, Saul *stayed in the uttermost part of Gibeah under the pomegranate tree which is in
 Migron* with six hundred men and Ahijah the priest *wearing an ephod* (14:2–3). The verb is *yôšēḇ*, *sitting*
-(WLC); later he will be *sitting in Gibeah, under the tamarisk tree* with his spear (22:6, stored WEB; not yet
-ingested). Jonathan *didn't tell his father* (14:1), *lōʾ higgîḏ* (WLC), the words used when Saul kept *the matter of
+(WLC); later he will be *sitting in Gibeah, under the tamarisk tree* with his spear (22:6, stored WEB; [[Saul Kills the Priests of Nob]]). Jonathan *didn't tell his father* (14:1), *lōʾ higgîḏ* (WLC), the words used when Saul kept *the matter of
 the kingdom* from his uncle (10:16).
 
 He learns of the battle from his watchmen (14:16). His first response is to count the people, *piqḏû-nāʾ* (14:17,
@@ -308,7 +307,7 @@ David out, and David *behaved himself wisely*, and Saul *set him over the men of
 it was good *in the sight of all the people, and also in the sight of Saul's servants*, and says nothing of Saul's own
 sight, which the next verses turn to: *Saul watched David from that day and forward* (18:9, stored WEB;
 [[Saul's Jealousy of David]]). His son, meanwhile, loves David, makes a covenant with him, and gives him the robe and the sword (18:1–4);
-Saul will call it conspiracy, *qāšar*, the verb of 18:1 (22:8, stored WEB; not yet ingested). See
+Saul will call it conspiracy, *qāšar*, the verb of 18:1 (22:8, stored WEB). See
 [[Jonathan Loves David]].
 
 Source: stored WEB 1 Samuel 8:11; 16:19–22; 17:25, 55–58; 18:1–9; 22:8. Hebrew WLC (OpenScriptures morphhb),
@@ -424,7 +423,7 @@ business required haste*, 21:2, 8), and [[Ahimelech (son of Ahitub)]] accepts th
 of *the servants of Saul* — [[Doeg]] the Edomite, *the best of the herdsmen who belonged to Saul* — is *detained before
 Yahweh* at Nob that very day (21:7). Saul's absent court is thus present through a silent observer who will report the
 bread and Goliath's sword to Saul in chapter 22 and carry out the slaughter of the priests when Saul's own guards refuse
-(22:9–19, stored WEB; not yet ingested). See [[David at Nob]].
+(22:9–19, stored WEB). See [[David at Nob]].
 
 Source: stored WEB 1 Samuel 21:1–9; 22:9–19.
 
@@ -436,6 +435,29 @@ slain his thousands* (21:11). The song that made Saul *very angry* (18:8) now pu
 See [[David Feigns Madness at Gath]].
 
 Source: stored WEB 1 Samuel 18:8; 21:10–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
+### Under the tamarisk, and the priests of Yahweh — 1 Samuel 22:6–19
+
+Saul hears *that David was discovered* and holds court *sitting in Gibeah, under the tamarisk tree in Ramah, with his
+spear in his hand* (22:6), as he had sat *under the pomegranate tree* at 14:2. He speaks to his servants as *Benjamites*
+and asks whether *the son of Jesse* will give them *fields and vineyards* and make them *captains of thousands and
+captains of hundreds* (22:7), almost word for word the patronage Samuel had warned the king would hand out (8:12, 14).
+See [[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]]. He charges them all with conspiracy, *qāšar*,
+the verb of Jonathan's soul *knit* to David's (18:1), and complains that no one *discloses to me*, literally *uncovers
+my ear* (22:8), the phrase Jonathan had used of him at 20:2: *my father does nothing … but that he discloses it to me*.
+
+When [[Doeg]] reports what he saw at Nob, Saul summons [[Ahimelech (son of Ahitub)]] and the priests, repeats the charge
+of conspiracy, and passes sentence himself without inquiry: *You shall surely die, Ahimelech, you, and all your
+father's house* (22:13–16). His guard, *the runners* (*hārāṣîm*, WLC), will not *put out their hand to fall on the
+priests of Yahweh* (22:17), the second time Saul's own people have refused his sentence of death (14:45). He turns to
+Doeg, who kills eighty-five priests and strikes Nob, *both men and women, children and nursing babies, and cattle and
+donkeys and sheep* (22:18–19): the list of the ban on Amalek that Saul had not carried out (15:3, 9). See
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. The king rejected for sparing Agag and the best of
+the flock *to sacrifice to Yahweh* (15:15, 21) kills the men who sacrifice. From now on he has no priest; the one
+survivor, [[Abiathar]], goes to David (22:20). See [[Saul Kills the Priests of Nob]].
+
+Source: stored WEB 1 Samuel 8:11–14; 14:2, 45; 15:3, 9, 15, 21; 18:1; 20:2; 22:6–20. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
 
 ## Timeline / key events
 
@@ -496,8 +518,11 @@ Source: stored WEB 1 Samuel 18:8; 21:10–11. Hebrew WLC (OpenScriptures morphhb
   at Jonathan — 20:24–33.
 - Absent at Nob while David uses *the king's business* as a pretext before Ahimelech and Saul's chief herdsman Doeg
   silently observes — 21:2, 7–8.
+- Holds court under the tamarisk at Gibeah; accuses his Benjamites and Jonathan of conspiracy; condemns Ahimelech and
+  his father's house; his guard refuses, and Doeg kills eighty-five priests and strikes Nob — 22:6–19.
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–19; under the tamarisk with his spear; *fields and vineyards*; *all of you have conspired against me*; *You shall surely die, Ahimelech*; *Turn and attack the priests!*
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–11; not present; the king David flees *for fear of*, and the first name in the song quoted at Gath.
 - [[David at Nob]] — 1 Samuel 21:2, 7–8; not present; invoked by David as *the king* whose secret, urgent business explains his arrival, and named as Doeg's master.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:24–33; the new-moon feast; assumes ritual uncleanness; *the son of Jesse*; *you will not be established, nor will your kingdom*; casts his spear at Jonathan.
@@ -527,7 +552,10 @@ Source: stored WEB 1 Samuel 18:8; 21:10–11. Hebrew WLC (OpenScriptures morphhb
 - [[Kish (father of Saul)]] — his father (9:1–3)
 - [[Saul's Servant (of the lost donkeys)]] — who suggests the seer and pays (9:3–10)
 - [[Samuel]] — the seer told to anoint him (9:15–25)
-- [[Benjamin]] — his tribe, *the smallest of the tribes of Israel* (9:21)
+- [[Benjamin]] — his tribe, *the smallest of the tribes of Israel* (9:21); his court addressed as *Benjamites* (22:7)
+- [[Doeg]] — his Edomite chief herdsman, who informs on Nob and carries out the killing (21:7; 22:9–19)
+- [[Ahimelech (son of Ahitub)]] — the priest he condemns with *all your father's house* (22:11–16)
+- [[Abiathar]] — the priest who escapes him to David (22:20)
 - [[Gideon]] — the earlier deliverer who called himself *the least in my father's house* (Judges 6:15)
 - [[Shaul (son of Simeon)]] — the earlier bearer of the same Hebrew name
 - [[The Philistines]] — whom he is to save Israel from (9:16); their garrison at the hill of God (10:5)
@@ -587,3 +615,4 @@ Source: stored WEB 1 Samuel 18:8; 21:10–11. Hebrew WLC (OpenScriptures morphhb
 - [[Deception]]
 - [[Clean and Unclean]]
 - [[Nakedness and Covering]]
+- [[Envy]]

@@ -84,7 +84,7 @@ Saul refuses to speak David's name and calls him *the son of Jesse* three times:
 eat …?*, *you have chosen the son of Jesse to your own shame*, and *as long as the son of Jesse lives on the earth, you
 will not be established, nor will your kingdom* (20:27, 30–31). The fabricated excuse that triggers Saul's outburst
 also invokes Jesse's household — *the yearly sacrifice there for all the family* at Bethlehem (20:6, 29). Saul keeps
-using *the son of Jesse* in his speech to his servants at Gibeah (22:7, 8, 13, stored WEB; not yet ingested). See
+using *the son of Jesse* in his speech to his servants at Gibeah (22:7, 8, 13, stored WEB). See
 [[Jonathan's Covenant and the Arrows]].
 
 Source: stored WEB 1 Samuel 20:6, 27–31; 22:7–8, 13.
@@ -112,8 +112,10 @@ Source: stored WEB 1 Samuel 17:12; 20:27–31; 22:1–4, 16; Ruth 4:17–22.
 - Named by David to Saul, *your servant Jesse the Bethlehemite*; David kept from his house — 1 Samuel 17:58; 18:2
 - Named three times by Saul in anger (*the son of Jesse*) at the new-moon feast — 1 Samuel 20:27, 30–31
 - Goes down to David at Adullam with his house, and is lodged with the king of Moab — 1 Samuel 22:1–4
+- His name, *the son of Jesse*, used by Saul and Doeg for David at Gibeah — 1 Samuel 22:7–13, [[Saul Kills the Priests of Nob]]
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7, 8, 9, 13; not present; *the son of Jesse* is Saul's name for David, and Doeg's.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–4; *all his father's house* goes down to David; lodged in Moab with David's mother.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:27, 30–31; not present; Saul calls David *the son of Jesse* three times.
 - [[Jonathan Loves David]] — 1 Samuel 17:58; 18:2; *the son of your servant Jesse the Bethlehemite*.

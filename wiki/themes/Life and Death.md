@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *He who seeks my life seeks your life* — 1 Samuel 22:23
+
+David to Abiathar, the one survivor of Nob: *Stay with me. Don't be afraid, for he who seeks my life seeks your life.
+For you will be safe with me* (22:23). *Life* is *nep̄eš* both times (*nap̄šî … nap̄šeḵā*, WLC), so the two men's
+lives are bound in one sentence, as Jonathan's soul was *knit* to David's (18:1). *Safe*, *mišmereṯ*, is *a charge
+kept*. Just before, David has said *I am responsible for the death of all the persons*, *nep̄eš*, *of your father's
+house* (22:22). See [[Saul Kills the Priests of Nob]].
+
+Source: stored WEB 1 Samuel 18:1; 22:22–23. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *To kill us and our people* — 1 Samuel 5:10–12
 
 The Ekronites cry out that the ark has come *to kill us and our people* (5:10); the lords ask that it be
@@ -1025,6 +1035,7 @@ should he be put to death?* with a spear aimed at his own son (20:32–33). See 
 Source: stored WEB 1 Samuel 20:2–3, 14, 31–33.
 
 ## Key passages
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:22–23; *he who seeks my life seeks your life*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:2–3, 14, 31–33; *there is but a step between me and death*; *for he shall surely die!*
 - [[Michal Helps David Escape]] — 1 Samuel 19:11; *If you don't save your life tonight, tomorrow you will be killed*.
 - [[The Ark Among the Philistines]] — 1 Samuel 5:10–12; *to kill us and our people*; *a deadly confusion*.

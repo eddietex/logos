@@ -14,8 +14,9 @@ tags: [connection]
   falls and dies
 - [[David at Nob]] — 1 Samuel 21:1–9: [[Ahimelech (son of Ahitub)]] ministers at [[Nob]] and aids [[David]] under the
   silent watch of [[Doeg]] the Edomite, setting up the slaughter of the next chapter
-- 1 Samuel 22:18–20 — [[Doeg]] kills *eighty-five people who wore a linen ephod*; *One of the sons of
-  Ahimelech, the son of Ahitub, named Abiathar, escaped* *(stored WEB; not yet ingested)*
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:16–20 — Saul's sentence on *Ahimelech … and all your father's house*;
+  [[Doeg]] kills *eighty-five people who wore a linen ephod*; *One of the sons of Ahimelech, the son of Ahitub, named
+  Abiathar, escaped* *(stored WEB)*
 - 1 Kings 2:26–27, 35 — *So Solomon thrust Abiathar out from being priest to Yahweh, that he might fulfill
   Yahweh's word, which he spoke concerning the house of Eli in Shiloh*; *the king put Zadok the priest in
   the place of Abiathar* *(WEB checked at bible-api.com, 2026-11-17; not yet ingested)*
@@ -63,6 +64,24 @@ adds two details the oracle implied but did not state. Eli dies *for he was an o
 *zāqēn*, the *old man* that 2:31–32 said the house would not have after him, and *kāḇēḏ*, the root of *you
 honor your sons above me* (2:29, WLC). And the ark is lost with them, which neither oracle had named. 1 Samuel
 4 itself does not cite the oracle; the fulfilment is shown by sequence. See [[The Ark Is Captured]].
+
+### 1 Samuel 22 now ingested — Nob
+
+Saul's sentence is pronounced on the whole house: *You shall surely die, Ahimelech, you, and all your father's house*
+(22:16). Doeg kills *eighty-five people who wore a linen ephod* (22:18) and strikes Nob, *both men and women, children
+and nursing babies* (22:19). One is left: [[Abiathar]] (22:20). Read beside 2:31–33, that is *there will not be an old
+man in your house*, carried out on a whole generation of priests at once, and *the man of yours, whom I don't cut off
+from my altar*, left alive. Chapter 22 does not cite the oracle; as at 4:11, the fulfilment is shown by sequence, and
+the human agent is Saul, judging by his own fear and without inquiry of Yahweh. The two are not reconciled in the text.
+
+A verbal note: Ahimelech defends David as *faithful*, *neʾĕmān* (22:14, WLC), the word of the *faithful priest* who
+would replace Eli's house (2:35). The last priest of Eli's line to speak in the book gives the word to David. See
+[[A Sure House - The Faithful Priest and the House of David]].
+
+The list of the dead at Nob is the list Saul was given for Amalek (15:3); see
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. See [[Saul Kills the Priests of Nob]], [[Abiathar]], and [[Eli]].
+
+Source: stored WEB 1 Samuel 2:31–35; 4:11; 15:3; 22:14–20. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Significance
 

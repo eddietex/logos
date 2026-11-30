@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *All of you have conspired against me* — 1 Samuel 22:7–8
+
+The envy that began with the women's song (18:8–9) has become suspicion of everyone. Saul tells his own tribe that
+*all of you have conspired against me*, that *there is none of you who is sorry for me*, and that his son *has stirred
+up my servant against me, to lie in wait* (22:8). He asks whether *the son of Jesse* will outbid him with *fields and
+vineyards* (22:7). Nothing in the text has David lying in wait. See [[Saul Kills the Priests of Nob]].
+
+Source: stored WEB 1 Samuel 18:8–9; 22:7–8.
+
 ### The rival — 1 Samuel 1:6–7
 
 *Her rival provoked her severely, to irritate her, because Yahweh had shut up her womb* (1:6). The
@@ -236,6 +245,7 @@ at the youngest brother (17:28) came first; Saul's is a king's, and it has a thr
 [[Saul's Jealousy of David]] and [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]]. Source: stored WEB 1 Samuel 18:6–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
 ## Key passages
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7–8; *all of you have conspired against me*; Saul's suspicion of his court and his son.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:8–9, 12, 15; *What can he have more but the kingdom?*; *Saul watched David*.
 - [[David Comes to the Camp]] — 1 Samuel 17:28; Eliab's anger, unexplained, at the youngest brother.
 

@@ -270,7 +270,7 @@ David invents a secret, urgent commission from [[Saul]], claims he has stationed
 and asks for *five loaves of bread … or whatever is available* (21:2–3). Unlike earlier ruses arranged by Samuel
 (16:2–5), Michal (19:13–17), or David and Jonathan together (20:5–6), this lie is David's own, aimed at an innocent
 priest — and in the next chapter David confesses to Abiathar, *I am responsible for the death of all the persons of your
-father's house* (22:22, stored WEB; not yet ingested).
+father's house* (22:22, stored WEB).
 
 When Ahimelech offers *holy bread* on condition that *the young men have kept themselves from women*, David assures him
 that *women have been kept from us as usual these three days* and that their *vessels* are holy even on a common journey
@@ -317,7 +317,25 @@ receives a prophet's direction for the first time. See [[The Cave of Adullam]], 
 
 Source: stored WEB 1 Samuel 8:4; 18:13; 21:15; 22:1–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *I am responsible* — 1 Samuel 22:6–23
+
+David is absent from Saul's court at Gibeah, but every speech there is about him. Saul calls him *the son of Jesse*
+(22:7, 8, 13) and *my servant* (22:8), and says his name only in the death order, *their hand also is with David*
+(22:17). Ahimelech, defending him, calls him the most *faithful* of all Saul's servants, *the king's son-in-law*, *taken
+into your council*, *honorable in your house* (22:14). The priests of Nob die for the bread and the sword they gave him
+(22:18–19). When [[Abiathar]] escapes and tells him, David says: *I knew on that day, when Doeg the Edomite was there,
+that he would surely tell Saul. I am responsible for the death of all the persons of your father's house* (22:22). It
+is the first time 1 Samuel has him take blame on himself; he does not mention the lie of 21:2, 8, only that he knew.
+The verb behind *I am responsible* is *sabbōṯî* (WLC), from *sāḇaḇ*, *turn*, the verb of Saul's *Turn* to his guard and
+to Doeg and of Doeg's *turned* (22:17–18). Then he takes Abiathar in: *Stay with me. Don't be afraid, for he who seeks
+my life seeks your life. For you will be safe with me* (22:23). From here on David has a priest of Eli's line and, from
+23:6, the ephod. See [[Saul Kills the Priests of Nob]] and [[Guilt and Conscience]].
+
+Source: stored WEB 1 Samuel 21:2, 8; 22:6–23; 23:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 22:20–23 — hears from Abiathar that Saul has killed the priests of Nob; *I am responsible*; takes Abiathar
+  under his protection. [[Saul Kills the Priests of Nob]]
 - 1 Samuel 22:1–5 — escapes to the cave of Adullam; joined by his family and about four hundred distressed,
   indebted, and discontented men, and becomes their captain; lodges his parents with the king of Moab; sent into Judah
   by the prophet Gad. [[The Cave of Adullam]]
@@ -361,6 +379,7 @@ Source: stored WEB 1 Samuel 8:4; 18:13; 21:15; 22:1–6. Hebrew WLC (OpenScriptu
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23; absent from Saul's court, called *the son of Jesse*; Ahimelech's *faithful*; *I am responsible*; *you will be safe with me*.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–5; the cave; *captain over* four hundred; his parents to Moab; Gad's word, and the forest of Hereth.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; flees to Achish; *the king of the land*; *very afraid*; scribbles on the gate and drools into his beard; refused.
 - [[David at Nob]] — 1 Samuel 21:1–9; flees to Nob alone; fabricates *the king's business*; receives the replaced show bread and Goliath's sword from Ahimelech while Doeg watches.
@@ -392,6 +411,7 @@ Source: stored WEB 1 Samuel 8:4; 18:13; 21:15; 22:1–6. Hebrew WLC (OpenScriptu
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Abiathar]] — the priest who escapes Nob to him, *you will be safe with me* (22:20–23)
 - [[David's Men]] — the distressed, indebted, and discontented who gather to him, about four hundred (22:2)
 - [[Gad (prophet)]] — the prophet who sends him into Judah (22:5), and later *David's seer*
 - [[King of Moab (of David's time)]] — who keeps his father and mother (22:3–4)

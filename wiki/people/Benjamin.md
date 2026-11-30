@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### *Hear now, you Benjamites!* — 1 Samuel 22:7
+
+At Gibeah Saul addresses the servants standing around him by tribe: *Hear now, you Benjamites! Will the son of Jesse
+give everyone of you fields and vineyards? Will he make you all captains of thousands and captains of hundreds?* (22:7).
+*Bənê yəmînî* (WLC) uses the gentilic *yəmînî*, the form used of Kish at 9:1 (*a Benjamite*). The king Israel asked for argues for his
+court's loyalty as the patron of his own tribe, against a rival from Judah. See [[Saul Kills the Priests of Nob]] and
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]].
+
+Source: stored WEB 1 Samuel 9:1; 22:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The tribe chosen at Mizpah — 1 Samuel 10:20–21
 
 *Samuel brought all the tribes of Israel near, and the tribe of Benjamin was chosen* (10:20), and then the family of
@@ -320,9 +330,12 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Judges 1:21 — Does not drive out the Jebusites of Jerusalem — [[Judah's Conquests and Achsah's Springs]]
 - 1 Samuel 10:2 — Rachel's tomb marks the border of Benjamin, where Saul's first sign is given — [[Samuel Anoints Saul]]
 - 1 Samuel 10:20–21 — The tribe chosen at Mizpah, then the Matrites, then Saul — [[Saul Chosen by Lot at Mizpah]]
+- 1 Samuel 22:7 — Saul addresses his court as *Benjamites* and asks whether David will give them fields and
+  captaincies — [[Saul Kills the Priests of Nob]]
 
 ## Appears in
 
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7; *Hear now, you Benjamites!*, *bənê yəmînî*; Saul's court addressed by tribe.
 - [[Saul Comes to the Seer]] — 1 Samuel 9:1, 4, 16, 21; Kish's tribe; *the smallest of the tribes of Israel*.
 - [[Samuel Anoints Saul]] — 1 Samuel 10:2; Rachel's tomb *on the border of Benjamin*.
 - [[Saul Chosen by Lot at Mizpah]] — 1 Samuel 10:20–21; the tribe chosen, and the Matrites within it.

@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### Saul's court under the tamarisk — 1 Samuel 22:6–19
+
+*Saul was sitting in Gibeah, under the tamarisk tree in Ramah, with his spear in his hand, and all his servants were
+standing around him* (22:6). Gibeah is where Saul holds court for the trial of the priests of Nob: he accuses his
+*Benjamites* of conspiracy (22:7–8), hears [[Doeg]]'s report (22:9–10), summons Ahimelech and his father's house
+(22:11), and orders their death (22:16–18). The tree is *hāʾešel*, the tamarisk (WLC), as at Beersheba (Genesis 21:33)
+and Jabesh, where Saul's bones are buried (31:13). As at 14:2, the king is shown *sitting* under a tree at Gibeah. The
+WEB's *in Ramah* is *bārāmâ*, which may be the common noun *on the height*; see [[Ramah]]. See
+[[Saul Kills the Priests of Nob]] and [[The Trees of the Patriarchs]].
+
+Source: stored WEB Genesis 21:33; 1 Samuel 14:2; 22:6–18; 31:13. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Saul under the pomegranate, and the watchmen — 1 Samuel 14:2, 16
 
 While Jonathan crosses the pass, *Saul stayed in the uttermost part of Gibeah under the pomegranate tree which is in
@@ -82,6 +94,7 @@ the stored text it is Hosea's byword, *as in the days of
 Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 
 ## Appears in
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; Saul's court under the tamarisk, where the priests of Nob are condemned.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:10; *the house* where Saul throws the spear is not named; Saul's house is at Gibeah (10:26; 15:34).
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:34; *Gibeah of Saul*, his house.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:2, 16; Saul under the pomegranate, and his watchmen.
@@ -92,6 +105,7 @@ Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2, 15; Jonathan's post, and Samuel's destination.
 
 ## Related places
+- [[Nob]] — the priests' town, whose priests are summoned to Gibeah and condemned (22:11–19)
 - [[Migron]] — the pomegranate tree *in the uttermost part of Gibeah* (1 Samuel 14:2)
 - [[Jerusalem]] — Jebus, passed by for Gibeah (19:10–12).
 - [[Ramah]] — the other town the Levite names (19:13).
@@ -103,6 +117,7 @@ Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 - [[Sodom]] — the city whose night it repeats.
 
 ## Events here
+- Saul holds court under the tamarisk; Doeg informs on Ahimelech; the priests of Nob are condemned (1 Samuel 22:6–18).
 - Saul goes up to his house at *Gibeah of Saul* after his rejection (1 Samuel 15:34).
 - Saul sits under the pomegranate tree at its edge; his watchmen see the Philistine camp melt away (1 Samuel 14:2, 16).
 - Saul goes home here after he is made king at Mizpah, with the men whose hearts God touched (1 Samuel 10:26).

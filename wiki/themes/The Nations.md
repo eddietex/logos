@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### The Edomite who obeys — 1 Samuel 22:17–18
+
+*The servants of the king wouldn't put out their hand to fall on the priests of Yahweh* (22:17). Saul turns to *Doeg
+the Edomite*, who does it (22:18). Israel's guard refuses to kill Israel's priests; a man of Edom, Israel's
+*brother* whom Deuteronomy 23:7 forbids Israel to abhor, kills them. The narrator repeats *the Edomite* each time
+(22:9, 18, 22). See [[Saul Kills the Priests of Nob]], [[Doeg]], and [[Edom]].
+
+Source: stored WEB Deuteronomy 23:7; 1 Samuel 22:9, 17–18, 22.
+
 ### Moab as refuge — 1 Samuel 22:3–4
 
 Israel's anointed puts his parents in the care of *the king of Moab* (22:3–4). Moab is a people barred from the
@@ -724,6 +733,7 @@ list, without explanation.
 See [[Laws for Going to War]]. Source: stored WEB Deuteronomy 20:1–20.
 
 ## Key passages
+- [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18; *Doeg the Edomite* kills the priests Israel's guard will not touch.
 - [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his parents with the king of Moab.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; David at the court of Achish, king of Gath.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47–48; Moab, Ammon, Edom, Zobah, the Philistines, and Amalek.
