@@ -182,7 +182,7 @@ night to recover him. See [[Saul Rescues Jabesh Gilead]] and
 - **Whose sword.** *Wayyiqqaḥ šāʾûl ʾeṯ-haḥereḇ*, *Saul took the sword* (31:4, WLC); the WEB's *his sword* reads Saul's
   own, and the Hebrew does not specify. The armor bearer falls *on his sword*, *ʿal-ḥarbô* (31:5, WLC).
 - **All his men, all his house.** 31:6 has *all his men*; 1 Chronicles 10:6 *all his house died together* (WEB checked).
-  Ishbosheth, Saul's son, reigns two years afterward (2 Samuel 2:8–10, WEB checked), and Mephibosheth, Jonathan's son,
+  [[Ishbosheth]], Saul's son, reigns two years afterward (2 Samuel 2:8–10; [[Ishbosheth Made King over Israel]]), and Mephibosheth, Jonathan's son,
   survives (2 Samuel 4:4, recalled; not checked). The Chronicler's *house* is usually read as the dynasty, not every
   member of it.
 - **The wall, or the square.** 31:10, 12: *the wall of Beth Shan*, *ḥômaṯ bêṯ šān*. 2 Samuel 21:12: the men of Jabesh

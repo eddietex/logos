@@ -7,6 +7,13 @@ tags: [person]
 
 ## Overview
 
+### Saul's tribe under Saul's son — 2 Samuel 2:9
+
+Fifth of the six names in Ishbosheth's kingdom, the last before *all Israel* (2:9). The tribe that gave Israel its first
+king keeps his son as its king; Ishbosheth's men at Gibeon are counted *twelve for Benjamin and for Ishbosheth the son of
+Saul* (2:15, stored WEB; not yet ingested). See [[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:9,
+15.
+
 ### *Hear now, you Benjamites!* — 1 Samuel 22:7
 
 At Gibeah Saul addresses the servants standing around him by tribe: *Hear now, you Benjamites! Will the son of Jesse
@@ -332,9 +339,11 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - 1 Samuel 10:20–21 — The tribe chosen at Mizpah, then the Matrites, then Saul — [[Saul Chosen by Lot at Mizpah]]
 - 1 Samuel 22:7 — Saul addresses his court as *Benjamites* and asks whether David will give them fields and
   captaincies — [[Saul Kills the Priests of Nob]]
+- 2 Samuel 2:9 — Under Ishbosheth, Saul's son. [[Ishbosheth Made King over Israel]]
 
 ## Appears in
 
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; Saul's tribe, in his son's kingdom.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7; *Hear now, you Benjamites!*, *bənê yəmînî*; Saul's court addressed by tribe.
 - [[Saul Comes to the Seer]] — 1 Samuel 9:1, 4, 16, 21; Kish's tribe; *the smallest of the tribes of Israel*.
 - [[Samuel Anoints Saul]] — 1 Samuel 10:2; Rachel's tomb *on the border of Benjamin*.

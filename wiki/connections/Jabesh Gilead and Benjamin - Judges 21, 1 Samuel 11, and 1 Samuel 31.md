@@ -80,7 +80,7 @@ David's message to Jabesh is the fourth link in the thread, and the first that c
 house. He blesses the men *by Yahweh* for *this kindness to your lord, even to Saul* (2:5), calls Saul *your lord* twice,
 and asks them to be *liḇnê-ḥayil* (2:7, WLC), *valiant*, the word of the *kol-ʾîš ḥayil* who went to Beth Shan (1 Samuel
 31:12). He ends with the news that *the house of Judah have anointed me king over them* (2:7). No answer is recorded, and
-Abner makes Ishbosheth king *over Gilead* first (2:9, stored WEB; not yet ingested): the bond between Jabesh and Saul's
+Abner makes Ishbosheth king *over Gilead* first (2:9; see [[Ishbosheth Made King over Israel]]): the bond between Jabesh and Saul's
 house holds past Saul's death. See [[David Anointed King over Judah]] and
 [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]].
 Sources: stored WEB 1 Samuel 31:11–13; 2 Samuel 2:4–9. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

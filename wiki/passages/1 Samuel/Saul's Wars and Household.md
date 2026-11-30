@@ -104,8 +104,8 @@ the court the narrator has just catalogued are the ones David enters.
   chapter 15 in advance or records a separate campaign, the text does not say.
 - **Ishvi.** *Yišwî* (49, WLC). The list of sons differs from the list of the dead at Gilboa (*Jonathan, Abinadab,
   and Malchishua*, 31:2) and from Chronicles (*Jonathan, Malchishua, Abinadab, and Eshbaal*, 1 Chronicles 8:33;
-  9:39, WEB at bible-api.com), and none of the three names Ishbosheth, *the son of Saul* whom Abner makes king
-  (2 Samuel 2:8, WEB at bible-api.com). Whether Ishvi is another name for one of them, the text does not say. See
+  9:39, WEB at bible-api.com), and none of the three names [[Ishbosheth]], *the son of Saul* whom Abner
+  makes king (2 Samuel 2:8; see [[Ishbosheth Made King over Israel]]). Whether Ishvi is another name for one of them, the text does not say. See
   [[Ishvi (son of Saul)]].
 - **Two daughters, firstborn and younger.** *Habbəḵîrâ* and *haqqəṭannâ* (49, WLC), the pair used of Leah and
   Rachel (Genesis 29:26, *the younger before the firstborn*, stored WEB). Here too the elder is promised and the

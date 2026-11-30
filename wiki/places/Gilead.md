@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### First in Ishbosheth's kingdom — 2 Samuel 2:9
+
+Abner *made him king over Gilead, and over the Ashurites, and over Jezreel, and over Ephraim, and over Benjamin, and over
+all Israel* (2:9). Gilead is first, and Ishbosheth's seat, [[Mahanaim]], is in it. The verses before end with David's
+message to [[Jabesh Gilead]] (2:4–7); no reply is recorded, and the region of Jabesh goes to Saul's son. See
+[[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:4–9.
+
 ### A refuge from the Philistines — 1 Samuel 13:7
 
 *Some of the Hebrews had gone over the Jordan to the land of Gad and Gilead* (13:7). The town Saul had just
@@ -219,6 +226,7 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 
 ## Appears in
 
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; first of the territories Abner makes Ishbosheth king over.
 - [[Wives for Benjamin]] — Judges 21:8–14; Jabesh Gilead, a town of Gilead, destroyed.
 - [[The War Against Benjamin]] — Judges 20:1; *with the land of Gilead*.
 - [[Shibboleth]] — Judges 12:1–7; Gilead's men fight Ephraim, and Jephthah is buried in its cities.
@@ -274,6 +282,7 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 - [[Aram Naharaim]] — the country left behind; Gilead is where the two branches of the family agree
   never to cross to each other
 - [[Shechem (city)]] — the next place named on this journey, once the Jordan is behind him
+- [[The Ashurites]] — named after it in Ishbosheth's kingdom (2 Samuel 2:9)
 
 ## Events here
 
@@ -288,4 +297,5 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 - Goats stream down from it in the Song's picture of the woman's hair — Song of Solomon 4:1; 6:5
 - Requested by Reuben and Gad; promised on condition; taken by Machir (1, 26, 29, 39–40). See [[Reuben, Gad, and the Land Beyond the Jordan]].
 - Jair the Gileadite judges Israel twenty-two years; his sons hold thirty cities here — Judges 10:3–4
+- Ishbosheth made king over it by Abner — 2 Samuel 2:9, [[Ishbosheth Made King over Israel]]
 

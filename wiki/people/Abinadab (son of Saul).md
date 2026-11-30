@@ -38,6 +38,7 @@ Source: stored WEB 1 Samuel 14:49; 31:2, 6, 8, 12–13. 1 Chronicles 8:33; 10:2 
 - [[Jonathan (son of Saul)]] and [[Malchishua]] — his brothers, killed the same day
 - [[Ishvi (son of Saul)]] — the son of 14:49 absent from this list
 - [[Abinadab (son of Jesse)]] and [[Abinadab (of Kiriath Jearim)]] — others of the same name
+- [[Ishbosheth]] — the son of Saul who survives Gilboa and is made king (2 Samuel 2:8–10)
 
 ## Themes associated
 - [[Life and Death]]

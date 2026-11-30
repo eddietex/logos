@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### In Ishbosheth's kingdom — 2 Samuel 2:9
+
+Third of the six names in Ishbosheth's kingdom, after [[Gilead]] and [[The Ashurites]] (2:9). It is the northern Jezreel,
+where Israel camped before Gilboa (1 Samuel 29:1), not [[Jezreel (Judah)]], Ahinoam's town, named seven verses earlier
+(2:2). Whether the name means the town or the valley is not said. See [[Ishbosheth Made King over Israel]]. Source:
+stored WEB 1 Samuel 29:1; 2 Samuel 2:2, 9.
+
 ### The spring in Jezreel — 1 Samuel 29:1, 11
 
 *The Israelites encamped by the spring which is in Jezreel* (*bāʿayin ʾăšer bəyizrəʿeʾl*, 29:1, WLC) while the
@@ -23,6 +30,7 @@ Named in Issachar’s border and city register (18–23), totaling sixteen citie
 Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 
 ## Appears in
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; one of the territories of Ishbosheth's kingdom.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1, 11; Israel's camp by the spring; the Philistines go up to it.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 
@@ -31,8 +39,10 @@ Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 - [[The Valley of Jezreel]] — the plain named for it
 - [[Aphek]], [[Shunem]], and [[Gilboa]] — the Philistine muster, the Philistine camp, and Saul's camp (1 Samuel 28:4; 29:1)
 - [[Jezreel (Judah)]] — the different Jezreel of Ahinoam (1 Samuel 25:43)
+- [[The Ashurites]] and [[Gilead]] — named with it under *ʾel* in Ishbosheth's kingdom (2 Samuel 2:9)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
 - Israel camps by its spring before the battle of Gilboa; the Philistines go up to it from Aphek — 1 Samuel 29:1, 11,
   [[The Philistines Send David Away]]
+- Placed under Ishbosheth by Abner — 2 Samuel 2:9, [[Ishbosheth Made King over Israel]]

@@ -271,6 +271,8 @@ Amalek, end Saul's dynasty and then his reign.
 - Judges 6:2 — hiding in caves from Midian
 - Judges 18:11; 20:47 — six hundred men
 - Acts 13:21 — Saul's forty years (WEB checked at bible-api.com; not stored)
+- [[Ishbosheth Made King over Israel]] (2 Samuel 2:10) — Saul's son given the same formula and the same *two years* —
+  [[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]]
 
 ## Notes
 

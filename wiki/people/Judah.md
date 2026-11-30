@@ -7,6 +7,17 @@ tags: [person]
 
 ## Overview
 
+### *But the house of Judah followed David* — 2 Samuel 2:10–11
+
+Abner makes Ishbosheth king over *Gilead … the Ashurites … Jezreel … Ephraim … Benjamin, and … all Israel* (2:9), and
+Judah is not on the list: *But the house of Judah followed David* (2:10). For seven years and six months the tribe is a
+kingdom of its own, with its king in Hebron (2:11). After Solomon the same words describe the same tribe standing alone:
+*There was no one who followed David's house, except for the tribe of Judah only* (1 Kings 12:20, WEB checked; not yet
+ingested). See [[Ishbosheth Made King over Israel]] and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
+
+Source: stored WEB 2 Samuel 2:9–11. WEB 1 Kings 12:20 checked at bible-api.com (`translation=web`), 2026-11-30.
+
 ### *The men of Judah … anointed David king* — 2 Samuel 2:4
 
 *The men of Judah came, and there they anointed David king over the house of Judah* (2:4). *ʾAnšê yəhûḏâ* (WLC) had bound
@@ -491,9 +502,11 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Judges 1:8–21 — Takes Jerusalem, Hebron, Debir, Zephath, and three coastal cities; cannot take the valley — [[Judah's Conquests and Achsah's Springs]]
 - 2 Samuel 1:18 — *The children of Judah* to be taught David's lament. [[David's Lament for Saul and Jonathan]]
 - 2 Samuel 2:4 — *The men of Judah* anoint David king over *the house of Judah* at Hebron. [[David Anointed King over Judah]]
+- 2 Samuel 2:10–11 — *The house of Judah followed David*, seven years and six months, while Israel has Ishbosheth. [[Ishbosheth Made King over Israel]]
 
 ## Appears in
 
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:10–11; *the house of Judah followed David*.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4, 7; *the men of Judah* anoint David; *the house of Judah*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:18; *the children of Judah*, to be taught the song.
 - [[The War Against Benjamin]] — Judges 20:18; *Judah first*.

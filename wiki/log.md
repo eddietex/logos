@@ -30614,3 +30614,53 @@ Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`
 checked 2026-11-30; occurrence claims cover those files only.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-11-30] ingest | 2 Samuel 2.8-11 — Ishbosheth Made King over Israel
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its fourth pericope, 2 Samuel 2:8–11, as
+[[Ishbosheth Made King over Israel]]: Abner, *captain of Saul's army*, takes Ishbosheth across the Jordan to Mahanaim and
+makes him king over Gilead, the Ashurites, Jezreel, Ephraim, Benjamin, and all Israel; Ishbosheth's regnal formula
+(*forty years old … he reigned two years*); *But the house of Judah followed David*; and David's *seven years and six
+months* in Hebron. Book status now `in-progress` (4 / 43).
+
+Created: person [[Ishbosheth]]; place [[The Ashurites]]; connections
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]] (the age-and-years formula: three times in
+Samuel, of the first three kings, then seventeen times in Kings, all of them kings of Judah; Saul and Ishbosheth share
+*two years* in the Hebrew), [[The Number of the Days - David at Ziklag and at Hebron]] (*wayhî mispar hayyāmîm ʾăšer*
+only at 1 Samuel 27:7 and 2 Samuel 2:11), and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]] (a king made *over all Israel*, Judah *after David*;
+the division after Solomon told in the same words).
+
+Revised: people [[Abner]], [[Ner]], [[Saul]], [[David]], [[Judah]], [[Ephraim]], [[Benjamin]],
+[[Ishvi (son of Saul)]], [[Abinadab (son of Saul)]]. Places [[Mahanaim]], [[Gilead]], [[Jezreel]], [[Hebron]],
+[[Jabesh Gilead]], [[Geshur]]. Themes [[Kingship and Empire]], [[Names and Naming]], [[War]]. Connections
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]] (the king who was not anointed),
+[[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]], and
+[[In One Day - The Sons of Eli and the Sons of Saul]] (forward references pointed at the new page). Passages, with
+forward references or cross-references pointed at the new page: [[David Anointed King over Judah]],
+[[Saul's Sacrifice at Gilgal]], [[David Among the Philistines at Ziklag]], [[Abimelech Made King at Shechem]],
+[[Samuel's Farewell Address]], [[The Death of Saul and His Sons]], and [[Saul's Wars and Household]]. Also updated
+`wiki/books/index.md`, People Index A-E (four rows), F-M (one new, two revised), N-Z (two), `wiki/places/index.md` (one
+new, five revised), `wiki/themes/index.md` (three), Connections Index A-C (one revised), I-N (two new, two revised), T-Z
+(one new), and `wiki/index.md`. Frontmatter totals: 537 passages, 426 people, 638 places, 88 themes, 1017 connections;
+14 books started, 13 complete.
+
+Judgment calls: the boundary stands as planned (2:8 opens with Abner as subject, off David's line; 2:12 begins the
+Gibeon narrative). The page is named *Ishbosheth*, the WEB spelling; *Ish-bosheth*, used in older prose on several
+pages, and *Eshbaal* are recorded in `also_known_as`, and the hyphenated mentions were left as written except where a
+link was added. *The Ashurites* got a place page rather than being folded into Asher or Geshur, because the text does
+not identify them. *All Israel* gets no page; the tribes named have theirs. No contradiction against an existing page
+needed flagging; the tension between Ishbosheth's two years and David's seven and a half is recorded as unresolved on
+the passage, person, and connection pages, not as a contradiction between wiki pages.
+
+Recorded, not resolved: how Ishbosheth's two years fit David's seven years and six months; where Ishbosheth was at
+Gilboa (1 Chronicles 10:6, *all his house died together*); who the Ashurites are; the shift from *ʾel* to *ʿal* in 2:9;
+Abner's motive; and which form of Ishbosheth's name he bore in life.
+
+Sources: 2 Samuel 2:8–11 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 12:20; 15:25, 33; 16:21; 2 Kings 21:23; 1 Chronicles 8:33; 9:39; 10:6 checked at bible-api.com, 2026-11-30;
+not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`,
+`2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-11-30; occurrence claims cover those files only. The Targum, Syriac,
+and Vulgate readings of 2:9 and the *bōšeṯ*/*baʿal* explanation are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

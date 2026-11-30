@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Ishbosheth's seat — 2 Samuel 2:8
+
+*Abner the son of Ner … had taken Ishbosheth the son of Saul, and brought him over to Mahanaim* (2:8). *Wayyaʿăḇirēhû*,
+*brought him over* (WLC), is the causative of *ʿāḇar*, *cross*: the house of Saul is set up east of the Jordan, after
+the Philistines had taken the abandoned cities on the other side (1 Samuel 31:7). The place Jacob named for *God's
+army*, *two camps* (Genesis 32:2), becomes the capital of one of two kings. The text makes no play on the name. Abner
+returns there after Gibeon (2:29), and David will take refuge there from Absalom (17:24, 27) (stored WEB; not yet
+ingested). See [[Ishbosheth Made King over Israel]] and [[Ishbosheth]]. Source: stored WEB Genesis 32:2; 1 Samuel
+31:7; 2 Samuel 2:8, 29; 17:24, 27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Levitical cities — Joshua 21:1–42
 
 Allocated with its suburbs from Gad to Merari’s descendants (21:38).
@@ -30,7 +40,7 @@ Jacob's camp*, or looks forward to the two companies Jacob is about to create, G
 this page adopts neither reading over the other. See [[Wrestling at the Jabbok]].
 
 Later in the historical books it is a real administrative town east of the Jordan in Gilead — a
-Levitical city (Joshua 21:38), the place Ish-bosheth is made king over Israel (2 Samuel 2:8–9), a
+Levitical city (Joshua 21:38), the place [[Ishbosheth]] is made king over Israel (2 Samuel 2:8–9), a
 stop on David's flight from Absalom (2 Samuel 17:24, 27), and one of Solomon's twelve provincial
 districts (1 Kings 4:14). Its exact site is not archaeologically fixed.
 
@@ -42,6 +52,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 
 ## Appears in
 
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; where Abner brings Ishbosheth to make him king.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 
@@ -55,7 +66,9 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[Gilead]] — the highland region Mahanaim sits in
 - [[The Jabbok]] — the river a short distance south, crossed later the same chapter
 - [[Peniel]] — the place named at the far end of the same night's journey
+- [[Hebron]] — David's seat while Ishbosheth reigns from Mahanaim (2 Samuel 2:8–11)
 
 ## Events here
 
 - Angels of God meet Jacob, unsought, on his way to face Esau — Genesis 32:1–2
+- Abner brings Ishbosheth here across the Jordan and makes him king — 2 Samuel 2:8–9, [[Ishbosheth Made King over Israel]]

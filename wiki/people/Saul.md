@@ -666,6 +666,18 @@ makes Saul's son king over Gilead first in the next verses (2:8–9, stored WEB;
 
 Source: stored WEB 1 Samuel 23:21; 31:11–13; 2 Samuel 2:4–9. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### His son made king — 2 Samuel 2:8–10
+
+Saul is named twice in the four verses, both times as a title for others: Abner is *captain of Saul's army*, and the
+new king is *Ishbosheth the son of Saul* (2:8, 10). [[Abner]] makes [[Ishbosheth]] king over Israel at Mahanaim, across
+the Jordan (2:8–9). The son is given his father's regnal formula, and in the Hebrew his father's length of reign: *and
+two years he reigned* (2:10; 1 Samuel 13:1, WLC). The list of his son's territories ends with Benjamin, Saul's tribe,
+and *all Israel*; Judah, which Saul had mustered as a separate count (1 Samuel 11:8; 15:4), *followed David* (2:10).
+See [[Ishbosheth Made King over Israel]] and
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]].
+
+Source: stored WEB 1 Samuel 11:8; 13:1; 15:4; 2 Samuel 2:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -759,9 +771,12 @@ Source: stored WEB 1 Samuel 23:21; 31:11–13; 2 Samuel 2:4–9. Hebrew WLC (Ope
   2 Samuel 1:17–27, [[David's Lament for Saul and Jonathan]].
 - His burial by the men of Jabesh Gilead blessed by David as *this kindness to your lord* — 2 Samuel 2:4–7,
   [[David Anointed King over Judah]].
+- His son Ishbosheth made king over Israel by Abner at Mahanaim; given Saul's *two years* — 2 Samuel 2:8–10,
+  [[Ishbosheth Made King over Israel]].
 
 
 ## Appears in
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8, 10; dead; *captain of Saul's army*, *Ishbosheth the son of Saul*.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–7; dead; buried by the men of Jabesh Gilead; *your lord*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; lamented; his shield *not anointed with oil*, his sword, his gifts to the
   daughters of Israel; *not divided* from Jonathan in death.
@@ -850,6 +865,7 @@ Source: stored WEB 1 Samuel 23:21; 31:11–13; 2 Samuel 2:4–9. Hebrew WLC (Ope
   last meal from (28:7–25)
 - [[Abinadab (son of Saul)]] — his son, killed with him on Gilboa (31:2)
 - [[Saul's Armor Bearer (at Gilboa)]] — who refuses to kill him and dies with him (31:4–5)
+- [[Ishbosheth]] — his son, made king over Israel by Abner (2 Samuel 2:8–10)
 
 
 ## Themes associated

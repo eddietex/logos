@@ -564,6 +564,20 @@ anointed me king over them* (2:6–7). The text does not say whether the message
 
 Source: stored WEB 1 Samuel 16:13; 23:21; 27:3; 2 Samuel 2:1–7; 5:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *But the house of Judah followed David* — 2 Samuel 2:10–11
+
+While David reigns at Hebron, [[Abner]] makes [[Ishbosheth]] king *over all Israel* at Mahanaim (2:8–9). *But the house of
+Judah followed David*, *ʾaḵ bêṯ yəhûḏâ hāyû ʾaḥărê dāwiḏ* (2:10, WLC): two kings, and only Judah his. The narrator then
+gives the whole length of his reign in Hebron before telling any of it: *seven years and six months* (2:11; again
+5:5). The sentence opens as the summary of his time in Philistia did, *wayhî mispar hayyāmîm*, *the number of the days*
+(1 Samuel 27:7; 2 Samuel 2:11, WLC). 1 Kings 12:20 tells the division after Solomon in the same words: *There was no one
+who followed David's house, except for the tribe of Judah only* (WEB checked; not yet ingested). See
+[[Ishbosheth Made King over Israel]], [[The Number of the Days - David at Ziklag and at Hebron]], and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
+
+Source: stored WEB 1 Samuel 27:7; 2 Samuel 2:8–11; 5:5. WEB 1 Kings 12:20 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 - 2 Samuel 2:1–7 — inquires of Yahweh and is sent to Hebron; anointed king over the house of Judah; blesses the men of
   Jabesh Gilead for burying Saul. [[David Anointed King over Judah]]
@@ -642,8 +656,11 @@ Source: stored WEB 1 Samuel 16:13; 23:21; 27:3; 2 Samuel 2:1–7; 5:3. Hebrew WL
 - Song of Solomon 4:4 — *"David's tower built for an armory"*, a landmark in a love poem.
   [[You Are All Beautiful]]
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
+- King over Judah in Hebron seven years and six months, while Ishbosheth reigns over Israel — 2 Samuel 2:10–11,
+  [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:10–11; *the house of Judah followed David*; seven years and six months in Hebron.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1–7; *Shall I go up?* … *To Hebron*; anointed by the men of Judah;
   *Blessed are you by Yahweh* to Jabesh Gilead; *Saul your lord is dead*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the *qînâ*; *How the mighty have fallen!*; *Don't tell it in Gath*;
@@ -731,6 +748,7 @@ Source: stored WEB 1 Samuel 16:13; 23:21; 27:3; 2 Samuel 2:1–7; 5:3. Hebrew WL
 - [[God]] — who chose him and promised him a house
 - [[Jesse]] — his father
 - [[Obed]] — his grandfather
+- [[Ishbosheth]] — Saul's son, king over Israel while David reigns over Judah (2 Samuel 2:8–11)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise

@@ -79,8 +79,8 @@ end of the long refusal of 1 Samuel 24–26: David does not reach for the kingdo
 dies, and accepts the crown of his own tribe only after Yahweh has said *Go up*. Read with 1 Samuel 30:26–31, the gifts
 to the elders of Judah, and with 2:7, it is also a man securing the south and making the first approach to Saul's most
 loyal town. The text supplies both readings and adjudicates neither. The next verses answer the message to Jabesh
-without mentioning it: Abner makes Ishbosheth king *over Gilead* first of all his territories (2:8–9, stored WEB; not
-yet ingested).
+without mentioning it: Abner makes Ishbosheth king *over Gilead* first of all his territories (2:8–9; see
+[[Ishbosheth Made King over Israel]]).
 
 **What is notable.**
 
@@ -225,7 +225,7 @@ yet ingested).
   [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]
 - [[Ruth Clings to Naomi]] (Ruth 1:8) and [[Ruth Gleans in the Field of Boaz]] (Ruth 2:20) — kindness to
   the dead
-- 2 Samuel 2:8–11 *(not yet ingested)* — Abner makes Ishbosheth king over Gilead and all Israel
+- [[Ishbosheth Made King over Israel]] (2 Samuel 2:8–11) — Abner makes Ishbosheth king over Gilead and all Israel
 - 2 Samuel 5:1–5 *(not yet ingested)* — the elders of Israel anoint David at Hebron
 - 2 Samuel 21:12–14 *(not yet ingested)* — Saul's bones taken from Jabesh to the tomb of Kish
 

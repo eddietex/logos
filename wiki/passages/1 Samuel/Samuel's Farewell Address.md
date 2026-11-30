@@ -350,6 +350,8 @@ resigns as judge and keeps praying and teaching, and the next chapter brings him
 - Genesis 1:2; Deuteronomy 32:10 — *tōhû*
 - Joshua 7:9 — *your great name*
 - Psalm 99:6 — *Samuel among those who call on his name* (WEB checked at bible-api.com; not stored)
+- [[Ishbosheth Made King over Israel]] (2 Samuel 2:10) — *the house of Judah followed David*, the phrase of 12:14 —
+  [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]
 
 ## Notes
 

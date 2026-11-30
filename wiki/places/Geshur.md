@@ -41,6 +41,7 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 
 ## Related places
 - [[Maacath]] — always paired with it on Bashan's border. · [[Bashan]] · [[Argob]]
+- [[The Ashurites]] — *Geshur* is the Syriac and Vulgate reading of 2 Samuel 2:9 (recalled, not checked)
 
 ## Events here
 - Named as the edge of Og's realm (Joshua 12:5); never conquered (13:13).

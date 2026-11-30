@@ -1,0 +1,54 @@
+---
+type: connection
+subtype: parallel
+tags: [connection]
+---
+# Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20
+
+## Passages involved
+
+- [[Ishbosheth Made King over Israel]] — **2 Samuel 2:9–10** — *and he made him king … over all Israel. … But the house
+  of Judah followed David.*
+- **1 Kings 12:20** *(not yet ingested; WEB checked at bible-api.com)* — *When all Israel heard that Jeroboam had
+  returned, they sent and called him to the congregation, and made him king over all Israel. There was no one who
+  followed David's house, except for the tribe of Judah only.*
+- Compare **1 Kings 16:21** *(not yet ingested; WEB checked)* — *half of the people followed Tibni the son of Ginath, to
+  make him king; and half followed Omri* — and **2 Samuel 15:13** *(not yet ingested; stored WEB)* — *The hearts of the
+  men of Israel are after Absalom.*
+
+## Analysis
+
+**Two divisions, one sentence.** The kingdom is split twice in the narrative, once before David reigns over Israel and
+once after Solomon, and both times in the same words (WLC):
+
+| | 2 Samuel 2:9–10 | 1 Kings 12:20 |
+|---|---|---|
+| who makes the king | Abner, *wayyamliḵēhû* | *all Israel*, *wayyamliḵû ʾōṯô* |
+| over what | *ʿal-yiśrāʾēl kullōh*, *over all Israel* | *ʿal-kol-yiśrāʾēl*, *over all Israel* |
+| the king | Ishbosheth, son of Saul | Jeroboam, son of Nebat |
+| the exception | *ʾaḵ bêṯ yəhûḏâ*, *but the house of Judah* | *zûlāṯî šēḇeṭ-yəhûḏâ ləḇaddô*, *except the tribe of Judah only* |
+| the verb | *hāyû ʾaḥărê dāwiḏ*, *followed David* | *lōʾ hāyâ ʾaḥărê bêṯ-dāwiḏ*, *no one followed David's house* |
+
+In both, a king is *made* over *all Israel* by the causative of *mālaḵ*, and Judah stands apart *after David*.
+
+**The reverse direction.** In 2 Samuel the house of Judah follows David himself, and Israel is held for Saul's house; in
+1 Kings it follows *David's house*, and Israel leaves it. The first division ends when the elders of Israel come to
+Hebron (5:1–3, stored WEB; not yet ingested). The second does not end in the books of Kings.
+
+***Hāyâ ʾaḥărê*, *to be after*.** In the WLC files checked (Genesis through 2 Kings and 1 Chronicles), the phrase is used
+of following a person who holds or seeks the throne at 2 Samuel 2:10; 15:13 (*The hearts of the men of Israel are after
+Absalom*); 1 Kings 12:20; and 16:21 (Tibni and Omri). Samuel had used it of the people and their king together: *both
+you and also the king who reigns over you are followers of Yahweh your God*, *wihyîṯem … ʾaḥar YHWH* (1 Samuel 12:14,
+WLC). Exodus 23:2 forbids it in court: *You shall not follow a crowd to do evil*. See [[Samuel's Farewell Address]].
+
+## Significance
+
+The division of Solomon's kingdom has a precedent inside David's own story: before he ruled Israel, Israel had a king of
+its own and only Judah was his. The narrator of Kings uses the words of the first division for the second. Whether the
+later account echoes the earlier on purpose, or both are the standard way of saying it, cannot be decided from these
+two verses; the wiki records the parallel.
+
+Sources: stored WEB Exodus 23:2; 1 Samuel 12:14; 2 Samuel 2:8–10; 5:1–3; 15:13. WEB 1 Kings 12:20; 16:21 checked at
+bible-api.com (`translation=web`), 2026-11-30; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
+morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked
+2026-11-30; occurrence claims cover those files only.

@@ -55,6 +55,16 @@ the house of Judah have anointed me king over them* (2:5–7). See
 [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]], and
 [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]].
 
+[[Ishbosheth Made King over Israel]] (2:8–11) turns from Hebron to the other side of the Jordan. [[Abner]], still *captain
+of Saul's army*, *had taken Ishbosheth the son of Saul, and brought him over to Mahanaim*, and made him king *over Gilead,
+and over the Ashurites, and over Jezreel, and over Ephraim, and over Benjamin, and over all Israel* (2:8–9): one man
+makes the king, and no inquiry of Yahweh or anointing is reported. [[Ishbosheth]] is *forty years old when he began to
+reign over Israel, and he reigned two years*, the regnal formula of Saul and of David, *But the house of Judah followed
+David* (2:10), and David's time in Hebron is given in full before it is told: *seven years and six months* (2:11). See
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]],
+[[The Number of the Days - David at Ziklag and at Hebron]], and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -77,7 +87,7 @@ merge, or reorder them freely.
 - [x] [[David Hears of Saul's Death]] — 2 Samuel 1:1–16
 - [x] [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27
 - [x] [[David Anointed King over Judah]] — 2 Samuel 2:1–7
-- [ ] Ishbosheth Made King over Israel — 2 Samuel 2:8–11
+- [x] [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11
 - [ ] The Battle at the Pool of Gibeon — 2 Samuel 2:12–32
 - [ ] Sons Born to David in Hebron — 2 Samuel 3:1–5
 - [ ] Abner Comes Over to David — 2 Samuel 3:6–21

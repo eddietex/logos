@@ -286,6 +286,8 @@ Manassite warriors defected to David at Ziklag during this exile, a detail 1 Sam
 - 1 Kings 2:39–40 — *Achish, son of Maacah, king of Gath* in Solomon's reign (WEB and WLC checked; not yet ingested)
 - 1 Chronicles 2:9, 25–42 — genealogy of Jerahmeel son of Hezron (WEB checked; not yet ingested)
 - 1 Chronicles 12:1–2, 19–20 — Benjamite and Manassite warriors joining David at Ziklag (WEB checked; not yet ingested)
+- [[Ishbosheth Made King over Israel]] (2 Samuel 2:11) — *the number of the days* David was king in Hebron —
+  [[The Number of the Days - David at Ziklag and at Hebron]]
 
 ## Notes
 

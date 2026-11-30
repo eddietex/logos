@@ -1157,7 +1157,16 @@ have perished!* (1:27). *Kəlê milḥāmâ* (WLC) can be the weapons themselves
 [[David's Lament for Saul and Jonathan]]. Source: stored WEB Leviticus 3:16–17; 2 Samuel 1:21–27. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### The two houses set up — 2 Samuel 2:8–11
+
+Before the war of the houses is told (2:12–4:12, stored WEB; not yet ingested), the narrator sets the sides: Abner, *captain
+of Saul's army*, makes Ishbosheth king over Israel at Mahanaim; *the house of Judah followed David* at Hebron (2:8–11).
+The commander outlasts his king and makes the next one; the army that was Saul's is still called his (2:8). 3:1 will
+sum up what follows: *long war between Saul's house and David's house* (stored WEB). See
+[[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:8–11; 3:1.
+
 ## Key passages
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11; the two kingdoms whose war follows.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:21–22, 27; the shield, the bow, the sword; *the weapons of war have perished*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; the pursuit, the battle from twilight to evening, and the camels.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–4, 11; the Philistine muster at Aphek and review of the troops;

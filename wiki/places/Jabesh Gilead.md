@@ -14,8 +14,8 @@ messengers: *Blessed are you by Yahweh, that you have shown this kindness to you
 him. Now may Yahweh show loving kindness and truth to you. I also will reward you for this kindness* (2:5–6). He ends
 *Now therefore let your hands be strong, and be valiant*, *liḇnê-ḥayil* (WLC), the men of 1 Samuel 31:12 having been *kol-ʾîš
 ḥayil*, *all the valiant men*; *for Saul your lord is dead, and also the house of Judah have anointed me king over them*
-(2:7). No answer is recorded. In the next verses Abner makes Ishbosheth king *over Gilead* first of all (2:9, stored WEB;
-not yet ingested). The town Saul's first battle saved is the first town David's first message reaches across the
+(2:7). No answer is recorded. In the next verses Abner makes [[Ishbosheth]] king *over Gilead* first of all (2:9; see
+[[Ishbosheth Made King over Israel]]). The town Saul's first battle saved is the first town David's first message reaches across the
 Jordan. See [[David Anointed King over Judah]] and
 [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]. Source: stored WEB 1 Samuel 11:1–11;
 31:11–13; 2 Samuel 2:4–9. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
@@ -75,6 +75,7 @@ See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1�
 2:4–7 from bible-api.com (WEB), 2026-11-17; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
 ## Appears in
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; not named; its region, Gilead, is the first Abner gives Ishbosheth.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–7; its men, who buried Saul, blessed by David and told that Judah has a king.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:11–13; its valiant men recover, burn, and bury Saul and his sons.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11; besieged by Nahash, rescued by Saul.

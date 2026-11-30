@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *King in Hebron … seven years and six months* — 2 Samuel 2:11
+
+*The time that David was king in Hebron over the house of Judah was seven years and six months* (2:11), given before the
+war of the two houses is told and repeated at 5:5. *Bəḥeḇrôn*, *in Hebron* (WLC). The other king of the time reigns from
+[[Mahanaim]], across the Jordan (2:8). See [[Ishbosheth Made King over Israel]] and
+[[The Number of the Days - David at Ziklag and at Hebron]]. Source: stored WEB 2 Samuel 2:8–11; 5:5. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *To Hebron* — 2 Samuel 2:1–4
 
 David asks Yahweh *Where shall I go up?* and the answer is one word, *ḥeḇrōnâ*, *To Hebron* (2:1, WLC). He goes up with his
@@ -150,6 +158,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:11; David king there over Judah seven years and six months.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1–4; *To Hebron*; David anointed king over the house of Judah there.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:31; the last of the towns sent a share of the Amalekite plunder.
 - [[Samson at Gaza]] — Judges 16:3; the gate of Gaza carried to *the mountain that is before Hebron*.
@@ -204,6 +213,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
   four thousand feet down
 - [[Zoan]] — the Egyptian city it is dated by
 - [[The Valley of Eshcol]] — reached just after it
+- [[Mahanaim]] — Ishbosheth's seat while David reigns at Hebron (2 Samuel 2:8–11)
 
 ## Events here
 

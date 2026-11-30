@@ -927,8 +927,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 Israel asked for a king who would *go out before us, and fight our battles* (8:20). He dies in battle with three of his
 sons, falling on his own sword (31:2–6); the Philistines take his head and armor as trophies and display his body
 (31:9–10); and the town he saved buries him (31:11–13). The kingdom passes to no one in the chapter: David, anointed
-in 16:13, is at Ziklag (30:26), and Saul's son Ishbosheth will be made king by Abner (2 Samuel 2:8–10, WEB checked; not
-yet ingested). See [[The Death of Saul and His Sons]] and
+in 16:13, is at Ziklag (30:26), and Saul's son [[Ishbosheth]] will be made king by Abner (2 Samuel 2:8–10; see
+[[Ishbosheth Made King over Israel]]). See [[The Death of Saul and His Sons]] and
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored WEB 1 Samuel 8:20;
 16:13; 30:26; 31:1–13. 2 Samuel 2:8–10 checked at bible-api.com (`translation=web`), 2026-11-30.
 
@@ -944,7 +944,23 @@ only at 5:3. See [[David Hears of Saul's Death]] and
 [[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]]. Source: stored WEB Exodus 29:6;
 Numbers 6; 2 Samuel 1:1–16; 2:4; 5:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Two kings, and a king made by one man — 2 Samuel 2:8–11
+
+In the same chapter as David's anointing by the men of Judah, Abner *made* Ishbosheth *king* over Israel (2:9). The
+causative *himlîḵ*, *make king*, first appears in the WLC files checked (Genesis through 2 Kings and 1 Chronicles) when
+the leaders of Shechem make Abimelech king (Judges 9:6, 16, 18); in 1 Samuel its subjects are Samuel at Yahweh's word,
+the people *before Yahweh in Gilgal*, and Yahweh himself (1 Samuel 8:22; 11:15; 12:1; 15:11, 35). Here it is one
+man, with no inquiry, no anointing, and no assembly reported. The new king receives the formula that will open every
+reign in Judah in the books of Kings, *forty years old when he began to reign … and he reigned two years* (2:10), as
+Saul and David do (1 Samuel 13:1; 2 Samuel 5:4). *But the house of Judah followed David* (2:10): for the first time
+*Israel* and *the house of Judah* are two kingdoms, as they will be again after Solomon (1 Kings 12:20, WEB checked; not
+yet ingested). See [[Ishbosheth Made King over Israel]],
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]], and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB Judges 9:6, 16, 18; 1 Samuel
+8:22; 11:15; 12:1; 13:1; 15:11, 35; 2 Samuel 2:8–11; 5:4. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11; Abner makes Ishbosheth king over Israel; Judah follows David; two kings.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:10, 14, 16; Saul's crown and bracelet brought to David; *Yahweh's anointed*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:26–31; gifts of plunder to the elders of Judah, ending at Hebron.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–10; *the servant of Saul the king of Israel*; *the enemies of

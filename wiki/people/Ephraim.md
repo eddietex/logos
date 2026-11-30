@@ -12,6 +12,13 @@ anticipation; **the later pass should rename this page and fix its inbound links
 
 ## Overview
 
+### In Ishbosheth's kingdom — 2 Samuel 2:9
+
+Fourth of the six names Abner makes Ishbosheth king over: *over Gilead, and over the Ashurites, and over Jezreel, and over
+Ephraim, and over Benjamin, and over all Israel* (2:9). With Ephraim the list turns from *ʾel* to *ʿal* (WLC), and from
+the regions east and north to the tribes at the middle of the land. See [[Ishbosheth Made King over Israel]]. Source:
+stored WEB 2 Samuel 2:9. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### A judge buried in Ephraim — Judges 12:13–15
 
 The verses after the fords: Abdon the son of Hillel *the Pirathonite* judged Israel eight years and *was
@@ -274,9 +281,11 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Numbers 2 — Heads the west camp and sets out third. [[The Camp Around the Tent]]
 - Numbers 7:48–53 — Ephraim gives seventh at the altar's dedication, through Elishama. [[The Offerings of the Twelve Princes]]
 - Numbers 10:22 — Ephraim's camp sets out third. [[The March from Sinai]]
+- 2 Samuel 2:9 — Under Ishbosheth's rule, by Abner's making. [[Ishbosheth Made King over Israel]]
 
 ## Appears in
 
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; one of the territories of Ishbosheth's kingdom.
 - [[Ibzan, Elon, and Abdon]] — Judges 12:15; Abdon buried *in the land of Ephraim*.
 - [[Shibboleth]] — Judges 12:1–6; threatens Jephthah, insults Gilead, and falls at the fords.
 - [[Israel's Repentance Under Ammon]] — Judges 10:9; attacked by Ammon west of the Jordan.

@@ -488,7 +488,18 @@ refuses is given a name instead: *"His name shall be called in Israel, 'The hous
 shoe removed'"* (10). The same verb, *māḥâ*, then commands Israel to *"blot out the memory of
 Amalek"* (19). See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deuteronomy 25.
 
+### *Man of shame* — 2 Samuel 2:8
+
+Saul's son is *ʾÎš-bōšeṯ*, *man of shame*, in 2 Samuel (2:8, WLC) and *ʾEšbaʿal*, *Eshbaal*, in 1 Chronicles 8:33 and
+9:39 (WEB checked; WLC). The same pair runs through other names: Jonathan's son *Mephibosheth* (2 Samuel 4:4) and
+*Merib-baal* (1 Chronicles 8:34, WLC); Gideon *Jerubbaal* (Judges 6:32) and *Jerubbesheth* (2 Samuel 11:21). That
+*bōšeṯ* replaced *baʿal* is the usual explanation (recalled, not checked). Here the naming is not narrated; the variants
+are recorded and the wiki does not choose between them. See [[Ishbosheth]] and [[Ishbosheth Made King over Israel]].
+Source: stored WEB Judges 6:32; 2 Samuel 2:8; 4:4; 11:21. WEB 1 Chronicles 8:33; 9:39 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; *Ishbosheth*, *man of shame*, and *Eshbaal* in Chronicles.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:25; *as his name is, so is he. Nabal is his name, and folly is with him*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:28; *they called that place Sela Hammahlekoth*.
 - [[The Ark Is Captured]] — 1 Samuel 4:21; *Ichabod*, *The glory has departed from Israel*.

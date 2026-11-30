@@ -22,9 +22,8 @@ of foreign commanders, Phicol to Abimelech (Genesis 21:22, 32; 26:26) and Sisera
 *captains of armies* Deuteronomy appoints for war (20:9) (stored WEB; WLC). See
 [[Saul's Wars and Household]].
 
-**Ahead (not yet ingested).** After Saul's death he makes *Ishbosheth the son of Saul* king (2 Samuel 2:8, WEB at
-bible-api.com), and is later killed at Hebron by [[Joab]] and [[Abishai]] for the blood of their brother Asahel
-(2 Samuel 3:27–30, WEB checked).
+**Ahead (not yet ingested).** After making Ishbosheth king (2 Samuel 2:8–9, below), he is killed at Hebron by
+[[Joab]] and [[Abishai]] for the blood of their brother Asahel (2 Samuel 3:27–30, WEB checked).
 
 Source: stored WEB 1 Samuel 9:1; 14:50–51; 20:25; 26:5–15; Judges 4:2, 7. 2 Samuel 2:8 checked at
 bible-api.com (`translation=web`), 2026-11-19. Hebrew WLC (OpenScriptures morphhb).
@@ -69,14 +68,34 @@ voice and takes over the conversation (26:17). See [[David Spares Saul at the Hi
 
 Source: stored WEB 1 Samuel 20:31; 26:5–17. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The king-maker — 2 Samuel 2:8–9
+
+His first act after Gilboa is the passage's every verb: he *had taken* [[Ishbosheth]] *the son of Saul*, *brought him over
+to Mahanaim*, and *made him king over Gilead, and over the Ashurites, and over Jezreel, and over Ephraim, and over
+Benjamin, and over all Israel* (2:8–9). He is still *captain of Saul's army*, *śar-ṣāḇāʾ ʾăšer ləšāʾûl*, *of the army
+that was Saul's* (2:8, WLC), the title of 1 Samuel 14:50 held for a king who is dead. *Wayyamliḵēhû*, *he made him
+king* (WLC), is the causative used in 1 and 2 Samuel otherwise of Samuel, of the people at Gilgal, and of Yahweh (1 Samuel 8:22; 11:15;
+12:1; 15:11, 35); he is the only other single human who makes a king in the two books. No inquiry
+of Yahweh and no anointing are reported, against David's at Hebron in the verses before (2:1–4). The text does not give
+his motive; his own words later are *Today I show kindness to Saul's house … and have not delivered you into the hand
+of David* (3:8, stored WEB; not yet ingested). See [[Ishbosheth Made King over Israel]] and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
+
+Source: stored WEB 1 Samuel 8:22; 11:15; 12:1; 14:50; 15:11, 35; 2 Samuel 2:1–10; 3:8. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
 - Sits *by Saul's side* at the new-moon meal while David's place stands empty — 20:25.
 - Sleeps around Saul at the hill of Hachilah under *a deep sleep from Yahweh* while David takes Saul's spear and water
   jar; woken and mocked by David as *worthy to die* for failing to guard *Yahweh's anointed* — 26:5–16.
+- Takes Ishbosheth across the Jordan to Mahanaim and makes him king over Gilead, the Ashurites, Jezreel, Ephraim,
+  Benjamin, and all Israel — 2 Samuel 2:8–9.
 
 ## Appears in
+- [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–9; *captain of Saul's army*; takes Ishbosheth to Mahanaim and
+  makes him king.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:5, 7, 14–16; sleeps around Saul; woken and indicted by
   David as *worthy to die* for failing to guard *Yahweh's anointed*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:50–51; *captain of his army*.
@@ -94,6 +113,7 @@ Source: stored WEB 1 Samuel 20:31; 26:5–17. Hebrew WLC (OpenScriptures morphhb
 - [[David]] — whom he brings to Saul (17:57), and who mocks him from across the mountain at Hachilah (26:14–16)
 - [[Abishai]] and [[Joab]] — *the sons of Zeruiah*; Abishai enters Saul's camp beside the sleeping Abner (26:7), and
   both brothers later kill Abner at Hebron (2 Samuel 3:27–30)
+- [[Ishbosheth]] — Saul's son, whom he makes king over Israel (2 Samuel 2:8–9)
 
 ## Themes associated
 - [[War]]

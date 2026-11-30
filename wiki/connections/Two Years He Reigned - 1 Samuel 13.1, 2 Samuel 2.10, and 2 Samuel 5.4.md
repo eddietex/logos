@@ -1,0 +1,63 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4
+
+## Passages involved
+
+- [[Saul's Sacrifice at Gilgal]] — **1 Samuel 13:1** — *Saul was thirty years old when he became king, and he reigned
+  over Israel forty-two years.* (WEB; the numbers are supplied, see below)
+- [[Ishbosheth Made King over Israel]] — **2 Samuel 2:10** — *Ishbosheth, Saul's son, was forty years old when he began to
+  reign over Israel, and he reigned two years.*
+- **2 Samuel 5:4** *(not yet ingested; stored WEB)* — *David was thirty years old when he began to reign, and he reigned
+  forty years.*
+- Compare **1 Kings 14:21 through 2 Kings 24:18** *(not yet ingested)* — the same formula for every king of Judah from
+  Rehoboam to Zedekiah.
+
+## Analysis
+
+**One formula, three first kings.** The books of Kings open each reign in Judah with the king's age at accession and
+the length of his reign, in a fixed shape: *ben X šānâ … bəmolḵô … wə-Y šānîm mālaḵ*, *X years old … when he began to
+reign … and Y years he reigned* (WLC). In the WLC files checked (Genesis through 2 Kings and 1 Chronicles), the shape
+occurs twenty times: three in Samuel, and seventeen in Kings, every one of them a king of Judah. The three in Samuel are
+the first three kings over Israel:
+
+| | 1 Samuel 13:1 | 2 Samuel 2:10 | 2 Samuel 5:4 |
+|---|---|---|---|
+| king | Saul | Ishbosheth | David |
+| age (Hebrew) | *ben-šānâ*, *a son of a year* | *ben-ʾarbāʿîm šānâ*, *forty years old* | *ben-šəlōšîm šānâ*, *thirty years old* |
+| reign (Hebrew) | *ûštê šānîm mālaḵ*, *and two years he reigned* | *ûštayim šānîm mālāḵ*, *and two years he reigned* | *ʾarbāʿîm šānâ mālāḵ*, *forty years he reigned* |
+| over | *ʿal-yiśrāʾēl* | *ʿal-yiśrāʾēl* | not named in 5:4; *Judah* and *all Israel and Judah* in 5:5 |
+| WEB | *thirty … forty-two* (supplied) | *forty … two* | *thirty … forty* |
+
+**Saul's numbers.** The Hebrew of 1 Samuel 13:1 lacks the tens: *a son of a year* is not an age, and *two years* is short
+for the reign the chapters narrate. The WEB supplies *thirty* and *forty-two*; Acts 13:21 gives Saul *forty years*
+(WEB checked at bible-api.com, 2026-11-18). See [[Saul's Sacrifice at Gilgal]]. Read as it stands, the Hebrew gives
+father and son the same *two years*, and only the son's age.
+
+**Ishbosheth inside the formula.** The formula is given to Saul's son as it is to Saul and David, though he was made king
+by Abner alone and over Israel without Judah. In Kings no king of the northern kingdom receives it; their reigns are
+dated by the year of the king of Judah instead, as *Nadab the son of Jeroboam began to reign over Israel in the second
+year of Asa king of Judah; and he reigned over Israel two years* (1 Kings 15:25, WEB checked; compare 15:33). The one
+man in Samuel and Kings who reigns over *Israel* without Judah and is given the Judahite formula is Ishbosheth. One
+later king of Judah has his exact *ûštayim šānîm mālaḵ*: Amon (2 Kings 21:19, WLC), whose servants *put the king to
+death in his own house* (21:23, WEB checked). Ishbosheth is killed on his bed by two captains of his own raiding bands
+(2 Samuel 4:2, 5–7, stored WEB; not yet ingested).
+
+**David's numbers.** *Thirty years old … forty years* (5:4), then split in 5:5: *In Hebron he reigned over Judah seven
+years and six months; and in Jerusalem he reigned thirty-three years over all Israel and Judah*. The seven and a half
+repeat 2:11. See [[The Number of the Days - David at Ziklag and at Hebron]].
+
+## Significance
+
+The formula is the narrator's way of saying that a reign has begun and will end. Saul's is placed at the start of his
+first battle against the Philistines and before the sentence *now your kingdom will not continue* (1 Samuel 13:14);
+Ishbosheth's at the moment Abner makes him king; David's at the moment all Israel does (5:1–4). Of the three,
+Ishbosheth's is the only one whose numbers are both given and short, and the only one with no word of Yahweh in its
+chapter. The two years the Hebrew gives his father and him alike are the length of a reign that does not last.
+
+Sources: stored WEB 1 Samuel 13:1, 14; 2 Samuel 2:8–11; 4:2, 5–7; 5:1–5. WEB Acts 13:21 checked at bible-api.com
+(`translation=web`), 2026-11-18; WEB 1 Kings 15:25, 33 and 2 Kings 21:23 checked there 2026-11-30. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`,
+`Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-11-30; occurrence claims cover those files only.

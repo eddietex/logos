@@ -45,6 +45,10 @@ neither prophet nor priest anointing a king.
 **Hebron twice.** The second and third anointings are at the same place, seven years and six months apart (2:11; 5:5,
 stored WEB). Between them come the war between the houses (2:12–4:12, stored WEB; not yet ingested).
 
+**The king who was not anointed.** In the verses right after David's second anointing, Abner *made* Ishbosheth *king*
+over Israel at Mahanaim (2:9), and no oil, prophet, or assembly is mentioned. See
+[[Ishbosheth Made King over Israel]].
+
 ## Significance
 
 The three anointings separate what Yahweh chose from what the people acknowledged. The Spirit came on David at the
