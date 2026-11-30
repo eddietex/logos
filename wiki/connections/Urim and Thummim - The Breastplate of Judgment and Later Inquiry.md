@@ -27,6 +27,7 @@ tags: [connection]
   with Thummim"* *(verified WEB, not yet ingested)*.
 - [[The Priestly Garments Made]] — Exodus 39:1–31; Breastplate manufactured without a notice about Urim and Thummim.
 - [[The Plans of the Heart]] — Proverbs 16:33; the lot's *mišpāṭ* from Yahweh.
+- [[David Saves Keilah]] — 1 Samuel 23:6, 9–12; Abiathar brings the ephod to David, and David inquires by it.
 
 ## Analysis
 
@@ -123,3 +124,15 @@ says. The same verb, *šāʾal*, returns for the inquiries against Benjamin (Jud
 20:27–28 the ark is at hand and Phinehas stands before it. See [[Judah Goes Up First]], [[The War Against Benjamin]], and
 [[Who Shall Go Up First - Judges 1.1-2 and 20.18]]. Source: stored WEB Judges 1:1–2; 20:18–28;
 Numbers 27:21; Joshua 24:33. Hebrew from WLC (OpenScriptures morphhb), 2026-11-12.
+
+### The ephod at Keilah — 1 Samuel 23:6, 9–12
+
+[[David Saves Keilah]] is the first inquiry in 1 Samuel in which a priest is told to bring the ephod and the
+inquiry is carried through. Abiathar *came down with an ephod in his hand* (23:6), and David says *Bring the ephod here*
+(23:9; again at 30:7). He asks two questions and gets two short answers: *He will come down*, *They will deliver you up*
+(23:11–12). Saul had called for the ark through Ahijah, who was *wearing an ephod* (14:3, 18), and broke the inquiry off
+(14:19). The Urim are not named at Keilah; only the ephod is. 28:6 names the Urim for Saul, unanswered. Whether the
+Urim were kept with the ephod, as the breastplate of Exodus 28 was fastened to it, is not said in 1 Samuel, and this
+page does not assume it. See
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB Exodus 28:28–30;
+1 Samuel 14:3, 18–19; 23:6–12; 28:6; 30:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

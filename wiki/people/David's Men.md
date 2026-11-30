@@ -34,16 +34,27 @@ See [[The Cave of Adullam]] and [[Gathered to Him - Jephthah's Outlaws and David
 **Contradiction recorded.** 22:2 describes the men by their need. 30:22 calls some of them *wicked men and worthless
 fellows*. Both are in the text. The wiki keeps both.
 
+### *Afraid here in Judah* — 1 Samuel 23:3–13
+
+At Keilah the men speak for the first time: *Behold, we are afraid here in Judah. How much more then if we go to Keilah
+against the armies of the Philistines?* (23:3). Their fear is not rebuked; David takes it back to Yahweh and asks again
+(23:4). They fight, drive off the Philistines' livestock, and kill them *with a great slaughter* (23:5). When the oracle
+says the men of Keilah would hand them over, David asks about *me and my men* (23:12), and *David and his men, who were
+about six hundred, arose and departed out of Keilah, and went wherever they could go* (23:13). The four hundred of
+22:2 have become six hundred. See [[David Saves Keilah]]. Source: stored WEB 1 Samuel 22:2; 23:1–14.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
 - Their discovery with David reported to Saul at Gibeah — 1 Samuel 22:6, [[Saul Kills the Priests of Nob]]
-- About six hundred leave Keilah with him — 1 Samuel 23:13 *(not yet ingested)*
+- Afraid *here in Judah*; fight at Keilah; about six hundred leave with him — 1 Samuel 23:3–13,
+  [[David Saves Keilah]]
 - With him in the innermost part of the cave at En Gedi — 1 Samuel 24:3 *(not yet ingested)*
 - Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[David Saves Keilah]] — 1 Samuel 23:3, 5, 12–13; *afraid here in Judah*; the battle; *about six hundred*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *the men who were with him*, whose discovery Saul hears of.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, indebted, and discontented, about four hundred.
 

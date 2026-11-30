@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Save Keilah* — 1 Samuel 23:1–8
+
+Saul was anointed because *He will save my people out of the hand of the Philistines* (9:16). At Keilah, Yahweh tells
+David *Go strike the Philistines, and save Keilah*, and *David saved the inhabitants of Keilah* (23:2, 5), with the same
+verb, *yāšaʿ* (WLC). 14:48 had credited Saul with delivering Israel *out of the hands of those who plundered them*; the
+Philistines at Keilah are *robbing*, the same participle, *šōsîm* (23:1, WLC). The king's work is being done by the
+fugitive. Saul, hearing of it, *summoned all the people to war*, *to go down to Keilah, to besiege David and his men*
+(23:8): the muster of Israel turned against a town of Judah and the man who saved it. See [[David Saves Keilah]].
+Source: stored WEB 1 Samuel 23:1–14; 9:16; 14:48. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Fields and vineyards*, and the guard who refused — 1 Samuel 22:7, 17
 
 Saul asks his court, *Hear now, you Benjamites! Will the son of Jesse give everyone of you fields and vineyards? Will
@@ -822,6 +832,7 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[David Saves Keilah]] — 1 Samuel 23:2, 5, 8; David *saves* a town of Judah from the Philistines while Saul musters the people against him.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7, 17; the king's patronage of *fields and vineyards*; the guard refuses the king.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; *he became captain over them*; the anointed gathers a following.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; *Isn't this David the king of the land?*; the first public naming, by the enemy.

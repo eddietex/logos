@@ -259,6 +259,17 @@ See [[David Marries Michal]].
 
 Source: stored WEB 1 Samuel 6:16; 14:6; 17:26, 36; 18:17–30. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### Robbing the threshing floors — 1 Samuel 23:1–5
+
+*The Philistines are fighting against Keilah, and are robbing the threshing floors* (23:1), a harvest raid on a walled
+town of Judah's lowland. David, a fugitive from Saul, inquires of Yahweh and is told *Go strike the Philistines, and
+save Keilah* (23:2); *I will deliver the Philistines into your hand* (23:4). He drives off *their livestock* and kills
+them *with a great slaughter* (23:5). The participle *robbing*, *šōsîm* (WLC), is the word of 14:48, where Saul
+*delivered Israel out of the hands of those who plundered them*. Saul was anointed to *save my people out of the hand of
+the Philistines* (9:16); here it is David who saves a town from them, while Saul calls up the people against David.
+See [[David Saves Keilah]]. Source: stored WEB 1 Samuel 9:16; 14:48; 23:1–8. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -283,9 +294,11 @@ Source: stored WEB 1 Samuel 6:16; 14:6; 17:26, 36; 18:17–30. Hebrew WLC (OpenS
 - Their battle line faces Israel's in the valley of Elah; called *uncircumcised* by David — 1 Samuel 17:19–26. [[David Comes to the Camp]]
 - Flee when their champion falls; pursued to Gai, Ekron, Shaaraim, and Gath; their camp plundered — 1 Samuel 17:51–53. [[David Kills Goliath]]
 - The *hand* Saul hopes will kill David; two hundred killed for the bride-price; their princes go out to war — 1 Samuel 18:17–30. [[David Marries Michal]]
+- Raid Keilah's threshing floors; struck *with a great slaughter* by David and his men — 1 Samuel 23:1–5. [[David Saves Keilah]]
 
 ## Appears in
 
+- [[David Saves Keilah]] — 1 Samuel 23:1–5; rob Keilah's threshing floors; struck by David *with a great slaughter*.
 - [[David Marries Michal]] — 1 Samuel 18:17–30; *let the hand of the Philistines be on him*; a hundred foreskins asked, two hundred taken.
 - [[David Kills Goliath]] — 1 Samuel 17:41–53; their champion killed; the flight, the pursuit, and the plundered camp.
 - [[David Comes to the Camp]] — 1 Samuel 17:19–21, 26, 36; *army against army*; *this uncircumcised Philistine*.
@@ -325,6 +338,7 @@ Source: stored WEB 1 Samuel 6:16; 14:6; 17:26, 36; 18:17–30. Hebrew WLC (OpenS
 
 - [[Goliath]] — their champion, of Gath (1 Samuel 17:4).
 - [[Saul]] — sent to *save my people out of the hand of the Philistines* (1 Samuel 9:16).
+- [[David]] — who *saved the inhabitants of Keilah* from them (1 Samuel 23:5).
 - [[Shamgar]] — the first in Judges to fight them (3:31).
 - [[Jonathan (son of Saul)]] — climbs into their garrison at the pass (1 Samuel 14:13).
 - [[Delilah]] — paid by their lords (16:5, 18).

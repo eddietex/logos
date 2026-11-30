@@ -1,0 +1,68 @@
+---
+type: connection
+subtype: contrast
+tags: [connection]
+---
+# Shall I Go Down After the Philistines - Saul Unanswered and David Answered
+
+## Passages involved
+
+- [[Saul's Rash Oath]] — **1 Samuel 14:37** — *Saul asked counsel of God, "Shall I go down after the Philistines? Will you
+  deliver them into the hand of Israel?" But he didn't answer him that day.*
+- [[Jonathan's Attack at Michmash]] — **1 Samuel 14:18–19** — *Bring God's ark here*; then, as the tumult grows,
+  *Withdraw your hand!*
+- [[David Saves Keilah]] — **1 Samuel 23:2, 4** — *Shall I go and strike these Philistines?* … *Arise, go down to
+  Keilah; for I will deliver the Philistines into your hand.*
+- [[David Saves Keilah]] — **1 Samuel 23:9–12** — *Bring the ephod here*; *Will Saul come down?* … *He will come down.*
+- **1 Samuel 28:6** — *When Saul inquired of Yahweh, Yahweh didn't answer him by dreams, by Urim, or by prophets*
+  *(stored WEB; not yet ingested)*.
+- **1 Samuel 30:7–8** — *Please bring the ephod here to me* … *If I pursue after this troop, will I overtake them?* He
+  answered him, *Pursue* *(stored WEB; not yet ingested)*.
+- **2 Samuel 2:1** — *Shall I go up into any of the cities of Judah?* … *Go up* … *To Hebron* *(checked at
+  bible-api.com; not yet ingested)*.
+- **2 Samuel 5:19, 23** — *Shall I go up against the Philistines? Will you deliver them into my hand?* … *Go up; for I
+  will certainly deliver the Philistines into your hand*; and later *You shall not go up* *(checked at bible-api.com;
+  not yet ingested)*.
+
+## Analysis
+
+**The same question, put by two kings.** At Michmash, with the Philistines in disorder, Saul proposes a night raid and
+the priest says *Let us draw near here to God* (14:36). Saul asks, *Shall I go down after the Philistines? Will you
+deliver them into the hand of Israel?* (14:37). The Hebrew is *hăʾērēḏ ʾaḥărê p̄əlištîm hăṯittənēm bəyaḏ yiśrāʾēl*
+(WLC). At Keilah David asks, *Shall I go and strike these Philistines?* (23:2), and is told the second time, *Arise, go
+down*, *rēḏ*, *for I will deliver*, *nōṯēn*, *the Philistines into your hand* (23:4). Saul's two verbs, *yāraḏ* and
+*nāṯan … bəyaḏ*, are in Yahweh's answer to David. In 2 Samuel 5:19 David puts Saul's second question almost as Saul
+had worded it, *Will you deliver them into my hand?*, and is answered.
+
+**Answered and unanswered.** Every inquiry 1 Samuel attributes to Saul is met with silence: *he didn't answer him that
+day* (14:37), and at the end *Yahweh didn't answer him by dreams, by Urim, or by prophets* (28:6). Every inquiry it
+attributes to David is answered, at Keilah three times (23:2, 4, 11–12) and at Ziklag once (30:8). In the WLC of 1
+Samuel, *šāʾal* with Yahweh or God as the one asked occurs at 10:22; 14:37; 22:10, 13, 15; 23:2, 4; 28:6; and 30:8.
+At 10:22 the people asked and were answered, and the answer found Saul hidden among the baggage. Saul's name is the
+passive participle of this verb, *šāʾûl*, *asked* (1:20, 28).
+
+**The priest at hand.** Both kings have a priest of Eli's line at their side: Ahijah, *wearing an ephod* (14:3), and
+Abiathar, *with an ephod in his hand* (23:6). Both use the same imperative, *haggîšâ*, *bring here*: Saul for *God's
+ark* (14:18), David for *the ephod* (23:9; 30:7). Saul breaks the inquiry off when events move faster than the priest,
+*Withdraw your hand!* (14:19). David waits for the answer, then acts on it. Between the two scenes Saul has had the
+priests of Nob killed (22:18), and the one survivor has brought the ephod to David (22:20; 23:6).
+
+**What the texts do not say.** None of these passages describes how an answer was given. 1 Samuel 28:6 names *Urim*
+for Saul, but 23:9–12 and 30:7–8 name only the ephod. The yes-or-no shape of the answers at Keilah fits the proposal
+that an ephod inquiry gave a binary answer by lot, but the answers at 23:4 and 2 Samuel 5:23 are fuller than yes or no.
+This page does not reconstruct the mechanism. See
+[[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]].
+
+## Significance
+
+The narrator never says that Yahweh has stopped answering Saul or started answering David. He shows it by giving the two
+men the same question. The contrast is made in Saul's own vocabulary, and it runs on into David's reign, where his first
+two acts as king in 2 Samuel, the move to Hebron (2:1) and the battle in the valley of Rephaim (5:19, 23), begin with the
+same inquiry. Judges opened with Israel asking *Who should go up for us first … ?* (Judges 1:1); see
+[[Who Shall Go Up First - Judges 1.1-2 and 20.18]].
+
+See also [[Prayer]], [[Prophecy and Vision]], [[Priesthood]], [[Saul]], [[David]], and [[Abiathar]].
+
+**Sources.** Stored WEB 1 Samuel 1:20, 28; 10:22; 14:3, 18–19, 36–37; 22:18–20; 23:1–14; 28:6; 30:7–8; Judges 1:1.
+2 Samuel 2:1; 5:19, 23 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures
+morphhb), file `1Sam`; the occurrence list for *šāʾal* covers that file only.

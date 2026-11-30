@@ -459,6 +459,22 @@ survivor, [[Abiathar]], goes to David (22:20). See [[Saul Kills the Priests of N
 Source: stored WEB 1 Samuel 8:11–14; 14:2, 45; 15:3, 9, 15, 21; 18:1; 20:2; 22:6–20. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### *God has delivered him into my hand* — 1 Samuel 23:7–14
+
+*Saul was told that David had come to Keilah* (23:7), the town David had just saved from the Philistines. Saul was
+anointed to *save my people out of the hand of the Philistines* (9:16); now he calls up *all the people to war*, not
+against them but *to go down to Keilah, to besiege David and his men* (23:8). He does not inquire of anyone. He
+concludes: *God has delivered him into my hand; for he is shut in by entering into a town that has gates and bars*
+(23:7). The verb of *delivered* is the odd *nikkar* (WLC); *shut in* is *nisgar*, from *sāḡar*, the verb David then uses
+when he asks whether the men of Keilah will *deliver me up* (23:11–12). When David leaves, Saul *gave up going there*
+(23:13). The pericope ends *Saul sought him every day, but God didn't deliver him into his hand* (23:14). The man whose
+story began with a search for donkeys (9:3), and who was himself sought and not found (10:21), is now the one who
+seeks. See [[David Saves Keilah]] and [[Delivered Up - Saul's Claim at Keilah and the Hand of God]]. His earlier
+unanswered inquiry, *Shall I go down after the Philistines?* (14:37), is set against David's answered ones at Keilah
+in [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]].
+
+Source: stored WEB 1 Samuel 9:3, 16; 10:21; 14:37; 23:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -520,8 +536,11 @@ morphhb), 2026-11-30.
   silently observes — 21:2, 7–8.
 - Holds court under the tamarisk at Gibeah; accuses his Benjamites and Jonathan of conspiracy; condemns Ahimelech and
   his father's house; his guard refuses, and Doeg kills eighty-five priests and strikes Nob — 22:6–19.
+- Hears David is in Keilah, says *God has delivered him into my hand*, and musters the people to besiege the town;
+  gives up when David escapes; seeks him every day in the wilderness of Ziph — 23:7–14.
 
 ## Appears in
+- [[David Saves Keilah]] — 1 Samuel 23:7–14; *God has delivered him into my hand*; musters the people to besiege Keilah; gives up; seeks David *every day*, *but God didn't deliver him into his hand*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–19; under the tamarisk with his spear; *fields and vineyards*; *all of you have conspired against me*; *You shall surely die, Ahimelech*; *Turn and attack the priests!*
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–11; not present; the king David flees *for fear of*, and the first name in the song quoted at Gath.
 - [[David at Nob]] — 1 Samuel 21:2, 7–8; not present; invoked by David as *the king* whose secret, urgent business explains his arrival, and named as Doeg's master.

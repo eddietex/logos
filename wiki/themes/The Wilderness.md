@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### The strongholds of the wilderness of Ziph — 1 Samuel 23:13–14
+
+After Keilah, David's six hundred *went wherever they could go* (23:13), and he *stayed in the wilderness in the
+strongholds, and remained in the hill country in the wilderness of Ziph* (23:14). In 1 Samuel the wilderness is where
+the anointed king waits, hunted by the reigning one: *Saul sought him every day, but God didn't deliver him into his
+hand* (23:14). The *strongholds*, *məṣāḏôṯ* (WLC), recur at 23:19 and at En Gedi (WEB 23:29; WLC 24:1). See
+[[David Saves Keilah]] and [[Ziph (hill country)]]. Source: stored WEB 1 Samuel 23:1–14; 23:19, 29. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### Circumcision at Gilgal — Joshua 5:1–9
 
 The journey is remembered both as forty years of judgment and as the period in which children grew up without circumcision (4–7). The text reports the omission without explaining its cause.
@@ -261,6 +270,7 @@ again (2, 29, 32, 33, 35), and the children will be *shepherds* there for forty 
 direction is back *by the way to the Red Sea* (25). See [[The People Refuse the Land]].
 
 ## Key passages
+- [[David Saves Keilah]] — 1 Samuel 23:13–14; David's band *went wherever they could go*; the strongholds of the wilderness of Ziph.
 - [[Passover at Gilgal and the End of the Manna]] — Joshua 5:10–12.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
 

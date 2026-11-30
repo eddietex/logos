@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### The ephod comes to David — 1 Samuel 23:6, 9
+
+*When Abiathar the son of Ahimelech fled to David to Keilah, he came down with an ephod in his hand* (23:6). The one
+priest of Eli's line who escaped Nob brings David the means of inquiry; when Saul musters against Keilah, David says *to
+Abiathar the priest, "Bring the ephod here"* (23:9), the imperative Saul used for the ark with Ahijah (14:18). In the
+WLC of 1 Samuel the *ʾēp̄ôḏ* has been the linen garment of Samuel (2:18) and of the priests of Nob (22:18), the priestly
+ephod given to Eli's house (2:28), the one Ahijah wore at Saul's side (14:3), and the one Goliath's sword lay behind
+(21:9). From 23:6 on it is with David (23:9; 30:7), and Saul's last inquiry gets no answer *by Urim* (28:6). The
+priest is not shown speaking. See [[David Saves Keilah]], [[Abiathar]], and
+[[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]]. Source: stored WEB 1 Samuel 23:1–14; 2:18, 28; 14:3, 18; 21:9; 22:18;
+28:6; 30:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *The priests of Yahweh* killed — 1 Samuel 22:11–23
 
 Saul summons *Ahimelech the priest, the son of Ahitub, and all his father's house, the priests who were in Nob* (22:11)
@@ -932,6 +944,7 @@ hand!* (14:19). The priest's office is used and then interrupted by the king. Se
 
 ## Key passages
 
+- [[David Saves Keilah]] — 1 Samuel 23:6, 9; Abiathar comes to David *with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:11–23; eighty-five priests *who wore a linen ephod* killed at Saul's order; Abiathar escapes to David.
 - [[David at Nob]] — 1 Samuel 21:1–9; Ahimelech meets David trembling, gives him the replaced show bread on condition of sexual abstinence, and hands over Goliath's sword from behind the ephod.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3, 18–19; Eli's great-grandson with the ephod; the inquiry cut off.

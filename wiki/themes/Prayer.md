@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *I beg you, tell your servant* — 1 Samuel 23:2–4, 9–12
+
+David's first recorded inquiries of Yahweh come at Keilah. *Shall I go and strike these Philistines?* is answered *Go
+strike the Philistines, and save Keilah* (23:2). When his men are afraid, he asks *yet again* and is answered more fully
+(23:3–4); their fear is taken to Yahweh, not overruled. With Saul coming, he has the ephod brought and prays in the form
+of a petition: *O Yahweh, the God of Israel, your servant has surely heard … I beg you, tell your servant* (23:10–11).
+Every question is answered. The contrast is with Saul, whose *Shall I go down after the Philistines?* met silence
+(14:37), and whom Yahweh will not answer *by dreams, by Urim, or by prophets* (28:6). The answers David receives are
+conditional: Saul *will come down*, and the men of Keilah *will deliver you up* (23:11–12), and neither happens,
+because David acts on what he is told. See [[David Saves Keilah]] and
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB 1 Samuel 23:1–14; 14:37; 28:6.
+
 ### Prayer that is answered, and a cry that will not be — 1 Samuel 8:6, 18, 21
 
 When the elders ask for a king, *Samuel prayed to Yahweh* (8:6), with the verb of his intercession at Mizpah
@@ -528,6 +540,7 @@ answered him* (7:9), and of Samuel's warning that the people *will cry out* beca
 [[Saul Rejected over Amalek]]. Source: stored WEB 1 Samuel 7:8–9; 8:18; 15:10–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[David Saves Keilah]] — 1 Samuel 23:2–4, 9–12; David asks twice before battle and again by the ephod; *I beg you, tell your servant*; every question answered.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11; Samuel angry, crying to Yahweh all night.
 - [[Saul's Rash Oath]] — 1 Samuel 14:36–37; Saul asks counsel of God, and *he didn't answer him that day*.
 

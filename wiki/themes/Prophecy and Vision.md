@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### True answers that do not come to pass — 1 Samuel 23:11–12
+
+At Keilah David asks by the ephod whether Saul will come down and whether the men of Keilah will hand him over. Yahweh
+answers *He will come down* and *They will deliver you up* (23:11–12). Then David leaves, and *Saul … gave up going
+there* (23:13). Neither answer is fulfilled, and the text does not treat either as false: they describe what would
+happen if David stayed. 1 Samuel records the oracle and its non-fulfilment side by side without comment. The answers at
+23:2 and 23:4 are of another kind, a command and a promise, and are carried out at once (23:5). See
+[[David Saves Keilah]]. Source: stored WEB 1 Samuel 23:1–14.
+
 ### *The prophet Gad* — 1 Samuel 22:5
 
 *The prophet Gad said to David, "Don't stay in the stronghold. Depart, and go into the land of Judah."* (22:5). Apart
@@ -348,6 +357,7 @@ origin. In chapter 10 the prophesying confirmed Saul's anointing; here it keeps 
 Source: stored WEB 1 Samuel 10:5–13; 19:18–24.
 
 ## Key passages
+- [[David Saves Keilah]] — 1 Samuel 23:2, 4, 11–12; oracles by inquiry; two conditional answers that do not come to pass when David leaves.
 - [[The Cave of Adullam]] — 1 Samuel 22:5; *the prophet Gad* sends David into Judah.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20–24; the company of the prophets; three groups of messengers and Saul prophesy; the proverb's second origin.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:10; Saul *prophesied in the middle of the house* under an evil spirit.

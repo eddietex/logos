@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### Inquiry before battle, and a siege that is never laid — 1 Samuel 23:1–13
+
+David's fight at Keilah follows two inquiries of Yahweh (23:2, 4), the second asked because his men are *afraid here in
+Judah … against the armies of the Philistines*, *maʿarḵôṯ pəlištîm* (23:3, WLC), the *battle lines* of the Goliath
+chapter (17:8, 10, 21). The battle is told in one verse: they *fought with the Philistines, and brought away their
+livestock, and killed them with a great slaughter* (23:5). Then Saul *summoned all the people to war*, *lammilḥāmâ*, *to
+besiege*, *lāṣûr*, David in Keilah (23:8). The war is Israel's against David, and it ends without a blow when David
+leaves (23:13). See [[David Saves Keilah]]. Source: stored WEB 1 Samuel 23:1–14; 17:8–21. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Goliath's sword behind the ephod — 1 Samuel 21:4–5, 8–9
 
 Two war customs meet at [[Nob]]. First, [[David]]'s assurance that *women have been kept from us as usual these three
@@ -1086,6 +1095,7 @@ David *killed them with a great slaughter*, *makkâ ḡǝḏôlâ*, the phrase u
 stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David Saves Keilah]] — 1 Samuel 23:1–13; battle after inquiry; *a great slaughter* of the Philistines; Saul's muster to besiege Keilah.
 - [[David at Nob]] — 1 Samuel 21:4–5, 8–9; war-camp abstinence from women; David asks for *spear or sword* and receives Goliath's sword from behind the ephod.
 - [[Michal Helps David Escape]] — 1 Samuel 19:8; *There was war again*; *a great slaughter*, and then the spear.
 - [[David Kills Goliath]] — 1 Samuel 17:41–54; *the battle is Yahweh's*; the stone, the champion beheaded, the rout and the plunder.

@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *God has delivered him* / *God didn't deliver him* — 1 Samuel 23:7, 14
+
+Saul hears David is in a walled town and says *God has delivered him into my hand; for he is shut in by entering into a
+town that has gates and bars* (23:7). He reads the circumstance as God's act without asking God. The narrator answers
+seven verses later, in the closing sentence of the pericope: *Saul sought him every day, but God didn't deliver him into
+his hand* (23:14). Between the two, David asks, is told, and leaves. The book keeps returning to the phrase: David's
+*Yahweh will deliver you into my hand* to Goliath (17:46); Yahweh's *I will deliver the Philistines into your hand*
+(23:4); and, ahead, the readings of En Gedi and Hachilah (24:4, 18; 26:8). See [[David Saves Keilah]] and
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]]. Source: stored WEB 1 Samuel 23:1–14; 17:46; 24:4, 18; 26:8.
+
 ### *Until I know what God will do for me* — 1 Samuel 22:3
 
 David asks the king of Moab to keep his parents *until I know what God will do for me* (22:3), *ʿaḏ ʾăšer ʾēḏaʿ
@@ -610,6 +620,7 @@ oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, 
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
 ## Key passages
+- [[David Saves Keilah]] — 1 Samuel 23:7, 14; *God has delivered him into my hand*, and *God didn't deliver him into his hand*.
 - [[The Cave of Adullam]] — 1 Samuel 22:3; *until I know what God will do for me*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:40–42; *Show the right*; the lot takes Jonathan.
 - [[Saul Chosen by Lot at Mizpah]] — 1 Samuel 10:20–22; the lot, and Yahweh's answer to where the chosen man is hidden.

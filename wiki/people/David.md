@@ -333,7 +333,28 @@ my life seeks your life. For you will be safe with me* (22:23). From here on Dav
 
 Source: stored WEB 1 Samuel 21:2, 8; 22:6–23; 23:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Save Keilah* — 1 Samuel 23:1–14
+
+David hears that the Philistines are *robbing the threshing floors* of Keilah and *inquired of Yahweh*: *Shall I go and
+strike these Philistines?* (23:1–2). When his men say they are *afraid here in Judah*, he asks *yet again*, and is told
+*Arise, go down to Keilah; for I will deliver the Philistines into your hand* (23:3–4). *So David saved the inhabitants
+of Keilah* (23:5), with the verb of Saul's commission, *He will save my people out of the hand of the Philistines*
+(9:16, *yāšaʿ*, WLC). Then Abiathar's ephod is at hand. With Saul coming to besiege the town, David says *Bring the ephod
+here* (23:9), Saul's imperative to Ahijah at 14:18, and prays: *O Yahweh, the God of Israel … I beg you, tell your
+servant* (23:10–11). He is told that Saul *will come down* and the men of Keilah *will deliver you up*, and he leaves
+with about six hundred men for the strongholds of the wilderness of Ziph (23:11–14). It is the first time 1 Samuel
+shows David inquiring of Yahweh, and every answer is given; Saul's inquiries are not answered (14:37; 28:6). Saul
+reads the moment as *God has delivered him into my hand* (23:7); the narrator's last word is *God didn't deliver him
+into his hand* (23:14). See [[David Saves Keilah]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]], and
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]].
+
+Source: stored WEB 1 Samuel 9:16; 14:18, 37; 23:1–14; 28:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 23:1–14 — inquires of Yahweh twice and saves Keilah from the Philistines; calls for the ephod when Saul
+  musters against the town; told the men of Keilah would hand him over; leaves with about six hundred for the
+  wilderness of Ziph. [[David Saves Keilah]]
 - 1 Samuel 22:20–23 — hears from Abiathar that Saul has killed the priests of Nob; *I am responsible*; takes Abiathar
   under his protection. [[Saul Kills the Priests of Nob]]
 - 1 Samuel 22:1–5 — escapes to the cave of Adullam; joined by his family and about four hundred distressed,
@@ -379,6 +400,7 @@ Source: stored WEB 1 Samuel 21:2, 8; 22:6–23; 23:6. Hebrew WLC (OpenScriptures
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Saves Keilah]] — 1 Samuel 23:1–14; *Shall I go and strike these Philistines?*; saves Keilah; *Bring the ephod here*; *I beg you, tell your servant*; into the wilderness of Ziph.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23; absent from Saul's court, called *the son of Jesse*; Ahimelech's *faithful*; *I am responsible*; *you will be safe with me*.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–5; the cave; *captain over* four hundred; his parents to Moab; Gad's word, and the forest of Hereth.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; flees to Achish; *the king of the land*; *very afraid*; scribbles on the gate and drools into his beard; refused.
@@ -411,7 +433,8 @@ Source: stored WEB 1 Samuel 21:2, 8; 22:6–23; 23:6. Hebrew WLC (OpenScriptures
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
-- [[Abiathar]] — the priest who escapes Nob to him, *you will be safe with me* (22:20–23)
+- [[Abiathar]] — the priest who escapes Nob to him, *you will be safe with me* (22:20–23), and brings him the ephod at
+  Keilah (23:6, 9)
 - [[David's Men]] — the distressed, indebted, and discontented who gather to him, about four hundred (22:2)
 - [[Gad (prophet)]] — the prophet who sends him into Judah (22:5), and later *David's seer*
 - [[King of Moab (of David's time)]] — who keeps his father and mother (22:3–4)
@@ -432,3 +455,4 @@ Source: stored WEB 1 Samuel 21:2, 8; 22:6–23; 23:6. Hebrew WLC (OpenScriptures
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise
 - [[Covenant]] — the promise of 2 Samuel 7
+- [[Prayer]] — the inquiries at Keilah, all answered (23:2, 4, 10–12)

@@ -30,8 +30,7 @@ grieve your heart* (2:33). Abiathar is commonly read as that man: the one of Eli
 Yahweh's word, which he spoke concerning the house of Eli in Shiloh* (WEB checked at bible-api.com, 2026-11-17, as
 recorded on the connection page; not yet ingested).
 
-**Ahead in the stored text (not yet ingested).** Abiathar comes to David at Keilah *with an ephod in his hand* (23:6),
-and David asks him to bring it when he inquires of Yahweh (23:9; 30:7).
+**Ahead in the stored text (not yet ingested).** David asks him again to bring the ephod at Ziklag (30:7).
 
 **Recorded, not resolved.** Mark 2:26 places David's eating of the show bread *at the time of Abiathar the high
 priest*, though 1 Samuel 21:1 names Ahimelech, and 22:20 makes Abiathar his son. See
@@ -40,14 +39,29 @@ priest*, though 1 Samuel 21:1 names Ahimelech, and 22:20 makes Abiathar his son.
 See [[Saul Kills the Priests of Nob]]. Source: stored WEB 1 Samuel 2:31–36; 14:3; 19:12, 18; 21:1; 22:18–23; 23:6, 9;
 30:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *An ephod in his hand* — 1 Samuel 23:6, 9
+
+*When Abiathar the son of Ahimelech fled to David to Keilah, he came down with an ephod in his hand* (23:6). The verse
+interrupts the Keilah story to say where the fugitive priest caught up with David and what he carried. The Hebrew makes
+the ephod the subject, *ʾēp̄ôḏ yāraḏ bəyāḏô*, *an ephod came down in his hand* (WLC). When Saul musters against Keilah,
+David says to *Abiathar the priest*, *Bring the ephod here* (23:9), and inquires of Yahweh, who tells him that Saul
+*will come down* and that the men of Keilah *will deliver you up* (23:10–12). Abiathar is not shown speaking. From here
+on the ephod is at David's side: the priest Saul tried to destroy at Nob brings David the means of inquiry Saul no
+longer has (28:6). Whether David's first inquiries at Keilah (23:2, 4) were made by the ephod is not said. See
+[[David Saves Keilah]] and [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]].
+
+Source: stored WEB 1 Samuel 23:1–14; 28:6; 30:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
-- Comes to David at Keilah with the ephod — 1 Samuel 23:6 *(not yet ingested)*
+- Comes to David at Keilah with the ephod, and brings it when David inquires of Yahweh — 1 Samuel 23:6, 9,
+  [[David Saves Keilah]]
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
 
 ## Appears in
+- [[David Saves Keilah]] — 1 Samuel 23:6, 9; *he came down with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:20–23; the one son of Ahimelech who *escaped*; *you will be safe with me*.
 
 ## Related people

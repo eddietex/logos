@@ -78,6 +78,7 @@ See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 1
   Samuel 22:9–19, [[Saul Kills the Priests of Nob]]
 
 ## Appears in
+- [[David Saves Keilah]] — 1 Samuel 23:6; not present; named in his son's patronymic, *Abiathar the son of Ahimelech*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–19; summoned with his father's house; *Who … is so faithful as David?*; killed with
   eighty-five priests.
 - [[David at Nob]] — 1 Samuel 21:1–9; meets David trembling, gives him holy show bread and Goliath's sword.

@@ -458,6 +458,20 @@ and *you will be safe with me* (22:20–23). The sentence on Eli's house (2:31�
 [[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]], and
 [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
 
+[[David Saves Keilah]] (23:1–14) shows what Abiathar's arrival gives David. *The Philistines are fighting against
+Keilah, and are robbing the threshing floors* (23:1), and David *inquired of Yahweh*: *Shall I go and strike these
+Philistines?* (23:2). His men are *afraid here in Judah*; he asks *yet again* and is told *Arise, go down to Keilah; for
+I will deliver the Philistines into your hand* (23:3–4). *So David saved the inhabitants of Keilah* (23:5), the verb of
+Saul's commission to *save my people out of the hand of the Philistines* (9:16). [[Abiathar]] has come *with an ephod
+in his hand* (23:6). Saul hears, and says *God has delivered him into my hand; for he is shut in by entering into a town
+that has gates and bars* (23:7); he musters *all the people* to besiege David (23:8). David has the ephod brought and
+asks whether Saul will come and whether *the men of Keilah* will hand him over; both answers are yes (23:9–12). He
+leaves with about six hundred men for the strongholds of *the wilderness of Ziph*, and *Saul sought him every day, but
+God didn't deliver him into his hand* (23:13–14). Saul's inquiry at Michmash, *Shall I go down after the Philistines?*,
+went unanswered (14:37); every one of David's here is answered. See
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]] and
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -517,7 +531,7 @@ merge, or reorder them freely.
 - [x] [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15
 - [x] [[The Cave of Adullam]] — 1 Samuel 22:1–5
 - [x] [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23
-- [ ] David Saves Keilah — 1 Samuel 23:1–14
+- [x] [[David Saves Keilah]] — 1 Samuel 23:1–14
 - [ ] Jonathan Strengthens David at Horesh — 1 Samuel 23:15–28
 - [ ] David Spares Saul at En Gedi — 1 Samuel 23:29–24:22
 - [ ] David, Nabal, and Abigail — 1 Samuel 25:1–44
@@ -712,6 +726,13 @@ merge, or reorder them freely.
 - [[Guilt and Conscience]] — *I am responsible for the death of all the persons of your father's house* (22:22)
 - [[Envy]] — *all of you have conspired against me* (22:8)
 - [[The Nations]] — Doeg the Edomite does what Israel's guard will not (22:18)
+- [[Prayer]] — *Shall I go and strike these Philistines?*; *I beg you, tell your servant* (23:2, 4, 10–12)
+- [[Prophecy and Vision]] — *He will come down*; *They will deliver you up*, true and not fulfilled (23:11–13)
+- [[Priesthood]] — Abiathar *came down with an ephod in his hand* (23:6, 9)
+- [[Kingship and Empire]] — *So David saved the inhabitants of Keilah* (23:5)
+- [[Providence]] — *God has delivered him into my hand*; *God didn't deliver him into his hand* (23:7, 14)
+- [[War]] — the battle at Keilah, and Saul's muster to besiege it (23:5, 8)
+- [[The Wilderness]] — *the strongholds … in the wilderness of Ziph* (23:14)
 
 ## Key people
 - [[Samuel]]
@@ -764,7 +785,8 @@ merge, or reorder them freely.
 - [[David's Men]] — the distressed, indebted, and discontented who gather to David at Adullam, about four hundred (22:2)
 - [[King of Moab (of David's time)]] — keeps David's father and mother at Mizpeh of Moab (22:3–4)
 - [[Gad (prophet)]] — *the prophet Gad*; sends David out of the stronghold into Judah (22:5)
-- [[Abiathar]] — the one son of Ahimelech who escapes Nob and flees to David (22:20–23)
+- [[Abiathar]] — the one son of Ahimelech who escapes Nob and flees to David (22:20–23); brings the ephod to David at
+  Keilah (23:6, 9)
 
 ## Key places
 - [[Shiloh]]
@@ -816,3 +838,6 @@ merge, or reorder them freely.
 - [[Mizpeh (Moab)]] and [[Moab (place)]] — where David leaves his parents with the king of Moab (22:3–4)
 - [[The Forest of Hereth]] — where David goes in Judah at Gad's word (22:5)
 - [[Gibeah (Benjamin)]] — Saul's court *under the tamarisk tree*, where the priests of Nob are condemned (22:6–18)
+- [[Keilah]] — the walled town of Judah's lowland David saves from the Philistines, *a town that has gates and bars*
+  (23:1–13)
+- [[Ziph (hill country)]] — *the wilderness of Ziph*, where David stays in the strongholds (23:14)

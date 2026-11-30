@@ -29920,3 +29920,41 @@ and the Septuagint are recalled, not checked.
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 23.1-14 — David Saves Keilah
+
+Unattended run (`/ingest auto`). Created [[David Saves Keilah]]; connections
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]] and
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]]. Revised [[1 Samuel]] (overview paragraph, box checked,
+key themes, people, and places); people [[David]], [[Saul]], [[Abiathar]], [[David's Men]], [[The Philistines]], and
+[[Ahimelech (son of Ahitub)]]; places [[Keilah]] (rewritten: its one story) and [[Ziph (hill country)]]; themes
+[[Prayer]], [[Prophecy and Vision]], [[Priesthood]], [[Kingship and Empire]], [[Providence]], [[War]], and
+[[The Wilderness]]; connection [[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]]. Also
+`wiki/books/index.md` (38 / 47), People Index A-E (four rows revised) and N-Z (two revised), `wiki/places/index.md`
+(two revised), `wiki/themes/index.md` (seven rows), Connections Index D-H and O-S (one new row each), T-Z (one
+revised), and `wiki/index.md`. Frontmatter totals: 524 passages, 407 people, 625 places, 88 themes, 987 connections.
+
+Judgment calls: the boundary 23:1–14 stands; 23:14 is kept here because *God didn't deliver him into his hand*
+answers Saul's *God has delivered him into my hand* (23:7), and 23:15 opens the Jonathan scene. No new person or place
+pages. *The wilderness of Ziph* is filed on [[Ziph (hill country)]], not [[Ziph (Negev)]], because 23:14 says *in the
+hill country* and Joshua 15:48, 55 lists that Ziph beside Carmel and Maon. The strongholds (*məṣāḏôṯ*) and *the men of
+Keilah* (*baʿălê qəʿîlâ*) get no pages. Two new connections: Saul's unanswered *Shall I go down after the Philistines?*
+(14:37) against David's answered inquiries (23:2–12; 30:8; 2 Samuel 2:1; 5:19); and the verb *sāḡar* from Saul's *shut
+in* at Keilah to *delivered up* at 24:18 and 26:8. The threads *yāšaʿ* (9:16; 23:2, 5), *šāsâ* (14:48; 23:1), *haggîšâ*
+(14:18; 23:9; 30:7), *mālaṭ*, and *bāqaš* are recorded on the pages, not given connections of their own.
+
+Recorded, not resolved: how David inquired at 23:2 and 23:4, given that 23:6 places Abiathar's arrival with the ephod at
+Keilah; the verb *nikkar* at 23:7 and the proposed emendation *mākar*, *sold*; Yahweh's two conditional answers at
+23:11–12, which are true and do not come to pass; Keilah's intent, known only from the oracle.
+
+Sources: 1 Samuel 23:1–14 from stored WEB, with the not-yet-ingested 1 Samuel 23:15–20, 29; 24:4, 6, 10, 18; 26:1–2, 8,
+23; 27:1; 28:6; 30:7–8, 15. Comparisons from stored WEB Exodus 28:28–30; Deuteronomy 3:5; Joshua 15:42–48, 55; Judges
+1:1; 6:3–4, 11, 36–40; 15:11–13; 16:3; Ruth 3; 1 Samuel 1:5–6, 20, 28; 2:18, 28; 9:3, 16; 10:19, 21–22, 27; 14:3,
+6, 18–19, 23, 36–37, 48; 17:8–21, 45–47; 19:10–18; 20:1, 29; 21:9; 22:1–23. Hebrew from the WLC (OpenScriptures
+morphhb), files `1Sam` and `Judg`; occurrence claims cover the `1Sam` file only. 2 Samuel 2:1; 5:19, 23; Nehemiah
+3:17–18; and 1 Chronicles 4:19 checked at bible-api.com (`translation=web`), 2026-11-30. Judges 9's *baʿălê*, the
+Septuagint at 14:18, 23:6, and 23:7, and the use of 23:11–12 in debates about foreknowledge are recalled, not checked.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
+not-yet-started books.
