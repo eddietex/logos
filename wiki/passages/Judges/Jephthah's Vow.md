@@ -282,6 +282,8 @@ fords (12:6).
 - [[Remembrance]] — a statute in Israel, to recount her every year (39–40).
 
 ## Cross-references
+- [[David's Lament for Saul and Jonathan]] (2 Samuel 1:24) — *You daughters of Israel, weep over Saul*; *bənôṯ yiśrāʾēl* again, as at
+  11:40
 - [[Your Only Son - Genesis 22 and Judges 11]] — *yāḥîd*, and the burnt offering of an only child.
 - [[Child Sacrifice and the Redemption of the Firstborn]] — the story where no angel comes.
 - [[The Binding of Isaac]] — Genesis 22:1–19.

@@ -188,8 +188,8 @@ name in a list, the first of three, and no words. He dies under his father's sen
 will be with me* (28:19), not his own; the man who said at Horesh *I will be next to you* (23:17) does not live to see
 David king. His body is fastened with his father's to the wall of Beth Shan, taken down by the men of Jabesh Gilead,
 burned, and buried under the tamarisk (31:10–13). David's lament will remember him: *Jonathan's bow didn't turn back*;
-*In their death, they were not divided*; *Your love to me was wonderful, passing the love of women* (2 Samuel 1:22–26,
-WEB checked; not yet ingested). See [[The Death of Saul and His Sons]] and
+*In their death, they were not divided*; *Your love to me was wonderful, passing the love of women* (2 Samuel 1:22–26;
+see [[David's Lament for Saul and Jonathan]]). See [[The Death of Saul and His Sons]] and
 [[In One Day - The Sons of Eli and the Sons of Saul]].
 
 Source: stored WEB 1 Samuel 23:17; 28:19; 31:2, 10–13. 2 Samuel 1:22–26 checked at bible-api.com
@@ -201,9 +201,25 @@ The news of his death reaches David at Ziklag joined to his father's: *Saul and 
 the words David repeats in his question, *How do you know that Saul and Jonathan his son are dead?* (1:5). The
 Amalekite's story is about Saul alone and says nothing of how Jonathan died. David and his men mourn, weep, and fast
 until evening *for Saul, and for Jonathan his son* (1:12). The lament that follows names Jonathan three times
-(1:22–26, stored WEB; the next pericope). See [[David Hears of Saul's Death]].
+(1:22–26; see [[David's Lament for Saul and Jonathan]]). See [[David Hears of Saul's Death]].
 
 Source: stored WEB 2 Samuel 1:4–12, 22–26.
+
+### *My brother Jonathan* — 2 Samuel 1:17–27
+
+David's lament names Jonathan three times. With his father: *Jonathan's bow didn't turn back* (1:22), the bow he gave
+David with his robe and sword (1 Samuel 18:4); *Saul and Jonathan were lovely and pleasant in their lives. In their
+death, they were not divided* (1:23). Then alone, in the second refrain, in the line that opened the song with *Your
+glory*: *Jonathan was slain on your high places* (1:25; compare 1:19). Then to him: *I am distressed for you, my brother
+Jonathan. You have been very pleasant to me. Your love to me was wonderful, passing the love of women* (1:26). The noun
+*ʾahăḇâ*, *love*, is in 1 Samuel only Jonathan's for David (18:3; 20:17, WLC); here David names it as Jonathan's love
+*to me*. *Not divided*, *lōʾ nip̄rāḏû* (WLC), has an edge: Jonathan had taken David's side against his father (19:1–7;
+20:30–34) and died at his father's side. What *passing the love of women* means is recorded on the passage page, not
+decided. See [[David's Lament for Saul and Jonathan]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
+
+Source: stored WEB 1 Samuel 18:3–4; 19:1–7; 20:17, 30–34; 2 Samuel 1:17–27. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
 
 ## Timeline / key events
 
@@ -220,9 +236,11 @@ Source: stored WEB 2 Samuel 1:4–12, 22–26.
 - Goes to David in the wood of the wilderness of Ziph, *strengthened his hand in God*; *you will be king over Israel, and I will be next to you*; a third covenant *before Yahweh*; their last meeting — 23:15–18.
 - Killed by the Philistines on Gilboa with Abinadab and Malchishua; his body taken from the wall of Beth Shan and buried under the tamarisk at Jabesh — 31:2, 12–13.
 - Reported dead to David at Ziklag; mourned until evening — 2 Samuel 1:4–12.
+- Lamented by David: his bow; *not divided* from his father in death; *my brother Jonathan … passing the love of women* — 2 Samuel 1:22–26.
 
 
 ## Appears in
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; lamented with his father, then alone; *Jonathan's bow*; *my brother Jonathan*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:4–12; reported dead with his father; mourned by David and his men.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2–3; commands at Gibeah, strikes the garrison at Geba.
 - [[No Smith in Israel]] — 1 Samuel 13:16, 22; at Geba, and one of two men with a sword.

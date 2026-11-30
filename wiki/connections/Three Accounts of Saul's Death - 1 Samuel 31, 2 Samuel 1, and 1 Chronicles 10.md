@@ -86,3 +86,11 @@ settled by the chapter. See also [[Amalekite Messenger (at Ziklag)]] and
 
 Source: stored WEB Deuteronomy 17:6; Judges 9:54; 1 Samuel 31:3–5; 2 Samuel 1:1–16; 4:10. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
+
+### 2 Samuel 1:17–27 now ingested — the lament takes no side
+
+David's lament follows the Amalekite's execution and does not say how Saul died. It names the place, *You mountains of
+Gilboa* (1:21), the shield and the sword (1:21–22), and the fall, *How the mighty have fallen!* (1:19, 25, 27), and
+nothing about a spear, an armor bearer, or an Amalekite. *Saul's sword didn't return empty* (1:22) is praise of the
+sword in battle, not an account of the sword Saul fell on (1 Samuel 31:4). The three readings above are not touched by
+it. See [[David's Lament for Saul and Jonathan]]. Source: stored WEB 1 Samuel 31:4; 2 Samuel 1:17–27.

@@ -59,3 +59,13 @@ just called David *the servant of Saul the king of Israel* (29:3); the song answ
 servant. At Gath the song put David in danger and he escaped by feigning madness (21:12–13). At Aphek it does the
 escaping for him: it keeps him out of a battle against Israel he had pledged to fight (28:1–2). Source: stored WEB
 1 Samuel 21:11–13; 28:1–2; 29:3–5. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 1:17–27 now ingested — the song turned round
+
+David's lament for Saul answers the couplet without quoting it. The women of Israel had come out singing when the
+Philistine fell (18:6–7); the lament fears the women of Philistia: *Don't tell it in Gath. Don't publish it in the
+streets of Ashkelon, lest the daughters of the Philistines rejoice, lest the daughters of the uncircumcised triumph*
+(1:20). Gath is the city where Achish's servants had quoted the couplet (21:11). And the women of Israel, who had sung
+Saul's thousands, are now told *You daughters of Israel, weep over Saul* (1:24). The couplet had set David above Saul;
+the lament sets Saul and Jonathan together, *swifter than eagles … stronger than lions* (1:23), and gives David no
+place in the praise at all. See [[David's Lament for Saul and Jonathan]]. Source: stored WEB 1 Samuel 18:6–7; 21:11; 2 Samuel 1:20–24.

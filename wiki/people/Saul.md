@@ -641,6 +641,19 @@ anointed* (1:14, 16). See [[David Hears of Saul's Death]] and
 
 Source: stored WEB Judges 9:54; 1 Samuel 31:4–5; 2 Samuel 1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Lamented — 2 Samuel 1:17–27
+
+David's lament gives Saul the praise 1 Samuel never gave him. *Saul's sword didn't return empty* (1:22); Saul and
+Jonathan were *lovely and pleasant in their lives*, *swifter than eagles*, *stronger than lions* (1:23); *You daughters of
+Israel, weep over Saul, who clothed you delicately in scarlet, who put ornaments of gold on your clothing* (1:24). The
+shield of Saul lies on Gilboa *not anointed with oil* (1:21), with *māšîaḥ*, the word of *Yahweh's anointed* (WLC),
+which can be read of the shield or of the king. Samuel had warned that a king would *take your daughters* (8:13); the
+lament remembers a king who gave to them. The poem names no fault of Saul's: not the rejection (15:23–28), not the spear
+thrown at David and Jonathan, not Nob, not Endor. His last fear, *these uncircumcised* (31:4), returns as *the daughters
+of the uncircumcised* who must not triumph (1:20). See [[David's Lament for Saul and Jonathan]].
+
+Source: stored WEB 1 Samuel 8:13; 15:23–28; 31:4; 2 Samuel 1:17–27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -730,9 +743,13 @@ Source: stored WEB Judges 9:54; 1 Samuel 31:4–5; 2 Samuel 1:1–16. Hebrew WLC
   [[The Death of Saul and His Sons]].
 - Said by an Amalekite to have died at his hand, at Saul's request; mourned by David at Ziklag — 2 Samuel 1:1–16,
   [[David Hears of Saul's Death]].
+- Lamented by David with Jonathan; *Saul's sword didn't return empty*; the daughters of Israel called to weep for him —
+  2 Samuel 1:17–27, [[David's Lament for Saul and Jonathan]].
 
 
 ## Appears in
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; lamented; his shield *not anointed with oil*, his sword, his gifts to the
+  daughters of Israel; *not divided* from Jonathan in death.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:1–16; dead; in the Amalekite's story, leaning on his spear and asking to
   be killed; his crown and bracelet brought to David; mourned at Ziklag as *Yahweh's anointed*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; overtaken on Gilboa, falls on the sword, beheaded and displayed

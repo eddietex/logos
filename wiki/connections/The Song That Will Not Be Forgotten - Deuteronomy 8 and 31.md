@@ -48,3 +48,13 @@ and warning as well as celebration; [[Wealth and Possessions]] remains a test of
 
 Source: comparison of stored WEB Deuteronomy 8:1–20 and 31:9–23. No claim about exact
 Hebrew wording or later fulfillment is required by this comparison.
+
+### 2 Samuel 1:18 — a second song written and taught
+
+Moses was told to *write this song … and teach it to the children of Israel*, and *wrote this song the same day, and
+taught it* (Deuteronomy 31:19, 22), *wəlammədāh ʾeṯ-bənê-yiśrāʾēl* (WLC). David *commanded them to teach the children of
+Judah* his lament, *ləlammēḏ bənê-yəhûḏâ*, and it *is written in the book of Jashar* (2 Samuel 1:18, WLC). Both songs
+are written and taught to the *children* of a people, so that they outlive their singer. Moses' song was to be a
+witness against Israel; David's is a lament, taught to the tribe that will make him king. See
+[[David's Lament for Saul and Jonathan]] and [[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]]. Source: stored WEB Deuteronomy
+31:19, 22; 2 Samuel 1:18; 2:4. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

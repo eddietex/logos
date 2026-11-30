@@ -138,3 +138,9 @@ gold* in a coffer (6:8). In the WLC files of Genesis through 2 Kings, Ruth, Psal
 occurs twelve times, adding 2 Samuel 1:22 and Psalms 7:5 and 25:3 to the Genesis–Ruth and 1 Samuel occurrences
 counted above (lemma search; Job was not in this file set). Source: stored WEB 1 Samuel 6:3–8; Exodus
 12:35–36. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
+
+**2 Samuel 1:22 is now ingested**, in [[David's Lament for Saul and Jonathan]]. *Saul's sword didn't return empty*, *wəḥereḇ šāʾûl lōʾ
+ṯāšûḇ rêqām* (WLC). The word that kept Israel from leaving Egypt, and worshipers from appearing before Yahweh, with
+nothing in hand is here a weapon's praise: the sword came back from battle full. It is the sword Saul fell on (1 Samuel
+31:4). Source: stored WEB Exodus 3:21; 23:15; 1 Samuel 31:4; 2 Samuel 1:22. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.

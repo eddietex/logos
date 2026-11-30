@@ -203,6 +203,8 @@ Saul here; the text says *very angry*, *displeased*, *watched*, *afraid*, and *i
 ## Cross-references
 - 1 Samuel 21:11; 29:5 — the couplet quoted by the Philistines — [[The Philistines Send David Away]],
   [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]]
+- [[David's Lament for Saul and Jonathan]] (2 Samuel 1:20, 24) — the Philistine women not to rejoice; *You daughters of Israel, weep
+  over Saul*
 - Exodus 15:20–21; 32:18–19; Judges 11:34; 21:21 — women, tambourines, and dances —
   [[With Tambourines and with Dances - Miriam, Jephthah's Daughter, and the Daughters of Shiloh]]
 - Genesis 24:60; Deuteronomy 32:30; 33:17 — thousands and ten thousands

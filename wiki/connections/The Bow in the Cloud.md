@@ -93,3 +93,12 @@ bow *"in the cloud"* as *"the appearance of the likeness of Yahweh's glory"* (Ez
 *not yet ingested*). See [[Manna and Quail]] and [[The Glory of God]].
 
 See also [[Covenant]], [[Remembrance]], and [[Judgment]].
+
+### 2 Samuel 1:18, 22 — the bow of Jonathan
+
+David's lament is introduced as something to teach *the children of Judah*, followed in the Hebrew by the single word
+*qāšeṯ*, *bow* (1:18, WLC); the WEB supplies *the song of the bow*. Inside the song the word returns as *Jonathan's bow
+didn't turn back* (1:22), *qešeṯ yəhônāṯān*, the bow Jonathan took off and gave to David (1 Samuel 18:4). Hannah had
+sung *The bows of the mighty men are broken* (1 Samuel 2:4, *qešeṯ gibbōrîm*); the lament puts a bow with *the mighty*
+and praises it for not breaking. Here *qešeṯ* is plainly a weapon. See [[David's Lament for Saul and Jonathan]]. Source: stored WEB
+1 Samuel 2:4; 18:4; 2 Samuel 1:18, 22. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

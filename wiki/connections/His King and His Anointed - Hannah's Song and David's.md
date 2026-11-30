@@ -96,3 +96,13 @@ is poured, and about the wrong son: *Surely Yahweh's anointed is before him* (16
 are David's own, for Saul, whom he will not harm (24:6, 10, [[David Spares Saul at En Gedi]]; 26:9–23,
 [[David Spares Saul at the Hill of Hachilah]]). Sources: stored WEB
 1 Samuel 2:10; 16:1, 6, 13; 24:6, 10. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
+
+### 2 Samuel 1:21 — the shield *not anointed*
+
+David's lament uses the word once more, after the anointed is dead: *The shield of Saul was not anointed with oil*,
+*bəlî māšîaḥ baššāmen* (1:21, WLC). *Māšîaḥ* is the word of *Yahweh's anointed*, which David had used of Saul at En
+Gedi and Hachilah and twice at Ziklag (1:14, 16), and *šemen*, *oil*, is the word of Samuel's *vial of oil* (1 Samuel
+10:1). The line can be read of the shield, left unoiled on the mountain, or of Saul, as though never anointed. The
+same song has *the mighty* and a bow together (*Jonathan's bow*, 1:22), as Hannah's had (*The bows of the mighty men are
+broken*, 2:4). See [[David's Lament for Saul and Jonathan]]. Source: stored WEB 1 Samuel 2:4; 10:1; 2 Samuel 1:14–22. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.

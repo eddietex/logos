@@ -423,11 +423,25 @@ evening* (*wayyispəḏû wayyiḇkû wayyāṣumû ʿaḏ-hāʿāreḇ*, 1:11�
 The objects of the mourning widen: *for Saul, and for Jonathan his son, and for the people of Yahweh, and for the house
 of Israel; because they had fallen by the sword*. The same signs are on both men in the scene, the stranger who brings
 the news and the hearer who receives it, and only the narrator's ordering, rite first and sentence after, separates the
-mourning David means from the mourning the Amalekite may have put on. The lament proper follows (1:17–27, the next
-pericope). See [[David Hears of Saul's Death]] and [[How Did the Matter Go - The Runners from Aphek and Gilboa]]. Source: stored WEB
+mourning David means from the mourning the Amalekite may have put on. The lament proper follows (1:17–27; see
+[[David's Lament for Saul and Jonathan]]). See [[David Hears of Saul's Death]] and [[How Did the Matter Go - The Runners from Aphek and Gilboa]]. Source: stored WEB
 1 Samuel 4:12; 31:13; 2 Samuel 1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *David lamented with this lamentation* — 2 Samuel 1:17–27
+
+The first lament in canonical order to be called a *qînâ*: *wayqōnēn dāwiḏ ʾeṯ-haqqînâ hazzōʾṯ* (1:17, WLC), the verb with its own noun. In
+the files checked (Genesis through 2 Samuel, Ruth) the noun occurs only here and the verb only here and at 3:33, over
+Abner. The rite of 1:11–12 was torn clothes, weeping, and a fast; the lament is its speech half, a poem with a refrain,
+*How the mighty have fallen!* (1:19, 25, 27), a curse on the place of death (1:21), praise of the dead (1:22–23), a call
+to the women to weep (1:24), and grief in the first person (1:26). It is to be taught (1:18), so the mourning outlives the
+day. The call *You daughters of Israel, weep* recalls the daughters of Israel who went yearly *to celebrate*
+Jephthah's daughter, *ləṯannôṯ* (Judges 11:40, WLC). See [[David's Lament for Saul and Jonathan]] and
+[[With Tambourines and with Dances - Miriam, Jephthah's Daughter, and the Daughters of Shiloh]]. Source: stored WEB
+Judges 11:40; 2 Samuel 1:11–27; 3:33. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the *qînâ*; *How the mighty have fallen!*; *You daughters of Israel, weep
+  over Saul*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:2, 11–12; the messenger's torn clothes and earth on his head; David and his men tear
   their clothes, mourn, weep, and fast until evening.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:3–6; weeping *until they had no more power to weep*; bitter souls and talk of stoning.

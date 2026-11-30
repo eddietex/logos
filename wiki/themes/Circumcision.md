@@ -191,11 +191,12 @@ Saul's last words name his enemies by what they lack: *lest these uncircumcised*
 thrust me through, and abuse me!* (31:4). In 1 Samuel the word is Jonathan's at Michmash (*these uncircumcised*,
 14:6), David's of Goliath (17:26, 36), and finally Saul's (WLC). Jonathan and David used it with confidence that
 Yahweh would save; Saul uses it in fear of being taken alive. David's lament returns it: *lest the daughters of the
-uncircumcised triumph* (2 Samuel 1:20, WEB checked; not yet ingested). See [[The Death of Saul and His Sons]].
-Source: stored WEB 1 Samuel 14:6; 17:26, 36; 31:4. 2 Samuel 1:20 checked at bible-api.com (`translation=web`),
-2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+uncircumcised triumph* (2 Samuel 1:20), *bənôṯ hāʿărēlîm* (WLC), the Philistine women who would rejoice over Saul. See
+[[The Death of Saul and His Sons]] and [[David's Lament for Saul and Jonathan]].
+Source: stored WEB 1 Samuel 14:6; 17:26, 36; 31:4; 2 Samuel 1:20. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; *lest the daughters of the uncircumcised triumph*.
 - [[David Marries Michal]] — 1 Samuel 18:25–27; a bride-price of a hundred Philistine foreskins; two hundred brought.
 - [[David Comes to the Camp]] — 1 Samuel 17:26, 36; *this uncircumcised Philistine*.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:6; *the garrison of these uncircumcised*.

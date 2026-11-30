@@ -106,8 +106,8 @@ night to recover him. See [[Saul Rescues Jabesh Gilead]] and
   hit him. Compare Saul's last night: *was afraid, and his heart trembled greatly* (28:5).
 - ***These uncircumcised.*** *Hāʿărēlîm hāʾēlleh* (31:4, WLC). Jonathan said it at Michmash, *the garrison of these
   uncircumcised* (14:6), and David of Goliath, *this uncircumcised Philistine* (17:26, 36). Saul says it once, at the
-  end. David's lament takes it up: *lest the daughters of the uncircumcised triumph* (2 Samuel 1:20, WEB checked; not
-  yet ingested). See [[Circumcision]] and [[Uncircumcised Lips, Ears, and Heart]].
+  end. David's lament takes it up: *lest the daughters of the uncircumcised triumph* (2 Samuel 1:20; see
+  [[David's Lament for Saul and Jonathan]]). See [[Circumcision]] and [[Uncircumcised Lips, Ears, and Heart]].
 - ***Abuse me.*** *Wəhiṯʿallû-ḇî* (31:4, WLC), *ʿālal* in the hitpael, *make sport of, deal ruthlessly with*. Yahweh
   uses it of what he did *to Egypt* (Exodus 10:2); the Philistine priests recall it at the ark's return (1 Samuel 6:6,
   *worked wonderfully among them*); Balaam says it to his donkey (Numbers 22:29, *mocked me*); and it is what the men of
@@ -124,8 +124,8 @@ night to recover him. See [[Saul Rescues Jabesh Gilead]] and
   connect him to David. See [[Saul's Armor Bearer (at Gilboa)]].
 - ***Fell on it.*** *Wayyippōl ʿālêhā* (31:4, WLC). Saul *fell … his full length on the earth* at Endor (28:20); here he
   falls on the sword; Israel *fell down slain* (31:1); and the Philistines find Saul and his sons *fallen*, *nōp̄əlîm*
-  (31:8). *How the mighty have fallen!* is the refrain of David's lament (2 Samuel 1:19, 25, 27, WEB checked; not yet
-  ingested). See [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]].
+  (31:8). *How the mighty have fallen!* is the refrain of
+  [[David's Lament for Saul and Jonathan]] (2 Samuel 1:19, 25, 27). See [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]].
 - ***That same day together.*** *Bayyôm hahûʾ yaḥdāw* (31:6, WLC). Eli's sign was *bəyôm ʾeḥāḏ*, *in one day*
   (2:34). 1 Chronicles 10:6 says *all his house died together*, where 1 Samuel has *all his men*. See
   [[In One Day - The Sons of Eli and the Sons of Saul]].
@@ -266,8 +266,8 @@ night to recover him. See [[Saul Rescues Jabesh Gilead]] and
 - [[Jonathan's Attack at Michmash]] (1 Samuel 14:6, 22) — *these uncircumcised*; *followed hard after*
 - [[Saul's Wars and Household]] (1 Samuel 14:49) — the sons listed
 - [[David Plays the Harp for Saul]] (1 Samuel 16:21) — David made Saul's armor bearer
-- [[David Hears of Saul's Death]] (2 Samuel 1:1–16) — the Amalekite's account; David's lament (1:17–27) not yet
-  ingested —
+- [[David Hears of Saul's Death]] (2 Samuel 1:1–16) — the Amalekite's account; [[David's Lament for Saul and Jonathan]]
+  (1:17–27) —
   [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]
 - 2 Samuel 2:4–7 *(not yet ingested)* — David blesses the men of Jabesh Gilead
 - 2 Samuel 21:12–14 *(not yet ingested)* — the bones of Saul and Jonathan moved to the tomb of Kish

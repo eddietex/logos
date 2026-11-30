@@ -246,8 +246,20 @@ thousands*, as Achish's servants had at Gath (21:11). At Gath the song nearly co
 his place in the battle against Israel. See [[The Philistines Send David Away]] and
 [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### A song to be taught — 2 Samuel 1:17–18
+
+David's lament is the first song of 2 Samuel, and the narrator says three things about it besides its words: David
+made it (*lamented with this lamentation*), David ordered it taught (*to teach the children of Judah*), and it was
+written down (*behold, it is written in the book of Jashar*) (1:17–18). Moses' song was also written and taught
+(Deuteronomy 31:19, 22). The women's song of 1 Samuel 18:7 had celebrated a victory; this one mourns a defeat and
+reverses it, asking that the Philistine women be given nothing to sing (1:20). See [[David's Lament for Saul and Jonathan]],
+[[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]], and
+[[The Song That Will Not Be Forgotten - Deuteronomy 8 and 31]]. Source: stored WEB Deuteronomy 31:19, 22; 1 Samuel
+18:6–7; 2 Samuel 1:17–20.
+
 ## Key passages
 
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the lament taught to Judah and written in the book of Jashar.
 - [[The Philistines Send David Away]] — 1 Samuel 29:5; the women's song quoted by the Philistine princes.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; the women's song quoted by Achish's servants; Psalm 34's heading.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:6–7, 10; the women's song of thousands and ten thousands; the harp again.

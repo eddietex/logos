@@ -80,6 +80,7 @@ reports the return to Gilgal.
 
 ## Cross-references
 
+- [[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]] — the book cited again for [[David's Lament for Saul and Jonathan]]
 - [[Hail from Heaven - Egypt and Gibeon]]
 - [[Yahweh Fights for Israel - The Promise and the Day at Gibeon]]
 - [[No Covenant Yet a Binding Oath - Deuteronomy and Gibeon]]

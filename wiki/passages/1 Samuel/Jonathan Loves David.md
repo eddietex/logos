@@ -204,7 +204,7 @@ yet ingested). The text of 18:4 does not say what the gift means; that reading i
   [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]
 - 1 Samuel 13:22; 17:38–39 — the only swords; Saul's clothing —
   [[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]]
-- 2 Samuel 1:18, 22 — the bow of Jonathan — [[The Bow in the Cloud]]
+- [[David's Lament for Saul and Jonathan]] (2 Samuel 1:18, 22) — the bow of Jonathan — [[The Bow in the Cloud]]
 - 1 Samuel 1:26 — *as your soul lives* — [[By the Life of Pharaoh - Oaths Sworn by a King]]
 - 1 Samuel 8:11; 14:52 — the king who takes
 - Joshua 1:7–8 — *śāḵal*, *good success*

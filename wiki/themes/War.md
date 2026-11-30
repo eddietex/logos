@@ -1147,7 +1147,18 @@ Elah, where Israel's champion took the Philistine's head and armor (17:51, 54). 
 and [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]]. Source: stored WEB 1 Samuel 14:22; 17:51, 54;
 31:1–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The weapons of war — 2 Samuel 1:21–22, 27
+
+David's lament remembers the dead by their weapons. *The shield of the mighty was defiled and cast away, The shield of
+Saul was not anointed with oil* (1:21). *From the blood of the slain, from the fat of the mighty, Jonathan's bow didn't
+turn back. Saul's sword didn't return empty* (1:22): blood and fat, the parts of the sacrifice kept for Yahweh (Leviticus
+3:16–17), are what the weapons took. The last refrain ends on them: *How the mighty have fallen, and the weapons of war
+have perished!* (1:27). *Kəlê milḥāmâ* (WLC) can be the weapons themselves or the men. See
+[[David's Lament for Saul and Jonathan]]. Source: stored WEB Leviticus 3:16–17; 2 Samuel 1:21–27. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Key passages
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:21–22, 27; the shield, the bow, the sword; *the weapons of war have perished*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; the pursuit, the battle from twilight to evening, and the camels.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–4, 11; the Philistine muster at Aphek and review of the troops;
   David kept out of the battle.

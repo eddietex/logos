@@ -260,7 +260,7 @@ only in 2:4. The text does not say what David did with them. See [[Kingship and 
   from Saul over Amalek — [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]
 - [[The Blasphemer and One Law for All]] (Leviticus 24:10–23) — *one kind of law for the foreigner*
 - [[Rahab and the Spies]] (Joshua 2:19) — *his blood will be on his head*
-- 2 Samuel 1:17–27 *(not yet ingested)* — David's lament for Saul and Jonathan
+- [[David's Lament for Saul and Jonathan]] (2 Samuel 1:17–27) — the lament that follows
 - 2 Samuel 4:9–11 *(not yet ingested)* — David recalls the Amalekite to Ishbosheth's murderers
 - 1 Chronicles 10:1–14 *(not yet ingested)* — the Chronicler's account of the death, which does not include the
   Amalekite

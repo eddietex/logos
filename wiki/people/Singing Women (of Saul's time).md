@@ -30,15 +30,29 @@ nothing about who they were beyond what 18:6 says.
 Source: stored WEB 1 Samuel 18:6–8; 21:11; 29:5; Exodus 15:20–21; Judges 11:34; Deuteronomy 33:17. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-21.
 
+### The song answered — 2 Samuel 1:20, 24
+
+Their song is not quoted again after Aphek, but David's lament for Saul turns its scene around. The women of Israel had
+sung over a dead Philistine; now David fears the *daughters of the Philistines* rejoicing over a dead Saul and asks that
+nothing be told in Gath (1:20), the city where their couplet had been quoted against him (21:11). And he calls *You
+daughters of Israel* to *weep over Saul* (1:24), the king they had gone out to meet with tambourines (18:6). Whether the
+same women are meant, the text does not say. See [[David's Lament for Saul and Jonathan]].
+
+Source: stored WEB 1 Samuel 18:6–7; 21:11; 2 Samuel 1:20, 24.
+
 ## Timeline / key events
 
 - Come out of all the cities of Israel with tambourines, joy, and instruments to meet Saul; sing *Saul has slain his
   thousands, and David his ten thousands* — 1 Samuel 18:6–7.
 - Their song is quoted by Achish's servants at Gath — 21:11, [[David Feigns Madness at Gath]].
 - Their song is quoted by the Philistine princes at Aphek — 29:5, [[The Philistines Send David Away]].
+- The daughters of Israel called to weep over Saul, and the Philistine women feared rejoicing — 2 Samuel 1:20, 24,
+  [[David's Lament for Saul and Jonathan]].
 
 ## Appears in
 
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20, 24; not present; the women's song reversed, *You daughters of Israel, weep over
+  Saul*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:5; not present; their song quoted by the Philistine princes.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:6–7; the song of thousands and ten thousands.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; not present; their song quoted by the servants of Achish.

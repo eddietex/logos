@@ -121,7 +121,7 @@ whom David had just driven from Keilah, are the means.
 - **The parting.** *David stayed in the woods, and Jonathan went to his house* (18). Their parting at the stone Ezel
   ended *He arose and departed; and Jonathan went into the city* (20:42). Here it is said again, and it is final; the
   next time Jonathan is named in the book is among the dead on Gilboa (31:2). David's lament for him comes in 2 Samuel
-  1 (not yet ingested).
+  1:17–27; see [[David's Lament for Saul and Jonathan]].
 - ***Doesn't David hide himself with us?*** *Hălôʾ dāwiḏ mistattēr ʿimmānû* (19, WLC). The Ziphites' question is
   repeated almost word for word at 26:1, *Doesn't David hide himself in the hill of Hachilah, which is before the
   desert?*, with the same *mistattēr* and the same *hill of Hachilah*. In the WLC of 1 Samuel the root *sāṯar*, *hide*,

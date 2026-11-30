@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *The streets of Ashkelon* — 2 Samuel 1:20
+
+*Don't tell it in Gath. Don't publish it in the streets of Ashkelon, lest the daughters of the Philistines rejoice*
+(1:20). *Bəḥûṣōṯ ʾašqəlôn* (WLC), *in the streets*, *ḥûṣ*, the outside of a city where news is spoken aloud. With Gath it
+stands for the Philistine cities that had already been sent the news (1 Samuel 31:9). See [[David's Lament for Saul and Jonathan]].
+
+Source: stored WEB 1 Samuel 31:9; 2 Samuel 1:20. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### A golden tumor for Ashkelon — 1 Samuel 6:17
 
 *These are the golden tumors which the Philistines returned for a trespass offering to Yahweh: for Ashdod
@@ -38,6 +46,7 @@ The Ashkelonites appear among the five Philistine lordships in land still remain
 Source: stored WEB Joshua 13:1–7.
 
 ## Appears in
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; *the streets of Ashkelon*.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:17; one golden tumor for Ashkelon.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:18; taken by Judah, *with its border*.
 - [[The Land That Remains]] — Joshua 13:1–7.
@@ -51,3 +60,5 @@ Source: stored WEB Joshua 13:1–7.
 - Taken by Judah — Judges 1:18 — [[Judah's Conquests and Achsah's Springs]]
 - Thirty men struck by Samson — Judges 14:19 — [[Samson's Riddle]]
 - Counted in the Philistine trespass offering — 1 Samuel 6:17, [[The Ark Returns to Israel]]
+- Named in David's lament: the news of Saul's death not to be published in its streets — 2 Samuel 1:20,
+  [[David's Lament for Saul and Jonathan]]

@@ -30520,3 +30520,49 @@ cited on the pages. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` th
 and the readings of the Amalekite's account are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-11-30] ingest | 2 Samuel 1.17-27 — David's Lament for Saul and Jonathan
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its second pericope, 2 Samuel 1:17–27, as
+[[David's Lament for Saul and Jonathan]]: the *qînâ*, the order to teach it to Judah, the book of Jashar, the refrain
+*How the mighty have fallen!*, Gath and Ashkelon, the curse on Gilboa, the bow and the sword, the daughters of Israel,
+and *my brother Jonathan*. Book status now `in-progress` (2 / 43).
+
+Created one connection: [[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]] (*kəṯûḇâ ʿal-sēp̄er hayyāšār* at the
+only two places the book is named in the WLC files checked; both cite poetry from Israel's wars, one a victory and one a
+defeat).
+
+Revised: connections [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]] (the lament turns the women's
+song round: Philistine daughters not to rejoice, Israel's daughters to weep),
+[[With Tambourines and with Dances - Miriam, Jephthah's Daughter, and the Daughters of Shiloh]] (*bənôṯ yiśrāʾēl* only
+at Deuteronomy 23:17, Judges 11:40, and 2 Samuel 1:24), [[The Song That Will Not Be Forgotten - Deuteronomy 8 and 31]]
+(a second song written and taught), [[The Bow in the Cloud]], [[You Shall Not Go Empty-Handed - The Plunder of Egypt]],
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]] (the lament takes no side), and
+[[His King and His Anointed - Hannah's Song and David's]] (*not anointed with oil*; Hannah's *bows of the mighty*).
+People: [[David]], [[Saul]], [[Jonathan (son of Saul)]], [[The Philistines]], [[Singing Women (of Saul's time)]],
+[[Judah]]. Places: [[Gilboa]], [[Gath]], [[Ashkelon]]. Themes: [[Mourning and Lament]], [[Love]], [[Praise and Song]],
+[[War]], [[Circumcision]], [[Brotherhood]]. Passages, with forward references pointed at the new page:
+[[David Hears of Saul's Death]], [[The Death of Saul and His Sons]], [[The Sun Stands Still at Gibeon]],
+[[Jonathan Loves David]], [[Jonathan Strengthens David at Horesh]], [[Saul's Jealousy of David]], and
+[[Jephthah's Vow]]. Also updated `wiki/books/index.md`, People Index A-E (one row), F-M (two), N-Z (three),
+`wiki/places/index.md` (three rows), `wiki/themes/index.md` (six rows), Connections Index A-C (one new, one revised),
+D-H (one revised), O-S (two revised), T-Z (three revised), and `wiki/index.md`. Frontmatter totals: 535 passages, 425
+people, 637 places, 88 themes, 1012 connections; 14 books started, 13 complete.
+
+Judgment calls: the boundary stands as planned (1:17–27; 2:1 opens *After this* with a new inquiry). *The daughters of
+the Philistines* and *the daughters of Israel* are addressed, not present, and get no person page; they are recorded on
+[[The Philistines]], [[Singing Women (of Saul's time)]], and the connection pages. No new person or place page was
+needed. No contradiction against an existing page needed flagging; the lament says nothing about how Saul died, and
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]] now records that it leaves the three
+readings untouched. The Judges 11:40 verb is given as the WEB's *celebrate* (*ləṯannôṯ*), not as *lament*.
+
+Recorded, not resolved: whether 2 Samuel quotes the poem from the book of Jashar; *the bow* of 1:18 (title, archery, or
+damaged text); *glory* or *gazelle* (*haṣṣəḇî*, 1:19); whether *not anointed with oil* (1:21) speaks of the shield or of
+Saul; what *passing the love of women* (1:26) means; and why the lament names none of Saul's faults.
+
+Sources: 2 Samuel 1:17–27 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, and `2Sam`,
+checked 2026-11-30; occurrence claims cover those files only. The Septuagint of 2 Samuel 1:18 and 1 Kings 8:53, the
+proposed emendations of 1:21, the meaning of *Jashar* as a title, and the readings of 1:26 are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

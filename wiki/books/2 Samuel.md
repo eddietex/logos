@@ -34,6 +34,16 @@ the book of his reign; David will recall the scene himself when Ishbosheth's mur
 [[How Did the Matter Go - The Runners from Aphek and Gilboa]], and
 [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]].
 
+[[David's Lament for Saul and Jonathan]] (1:17–27) is David's other answer to the news: a song, which he orders taught to
+*the children of Judah* and which the narrator says *is written in the book of Jashar* (1:18), the source Joshua cites for
+the sun standing still at Gibeon (Joshua 10:13). Its refrain, *How the mighty have fallen!*, comes three times (1:19, 25,
+27). It forbids the news to Gath and Ashkelon *lest the daughters of the Philistines rejoice* (1:20), curses the
+mountains of Gilboa (1:21), praises Saul and Jonathan together, *In their death, they were not divided* (1:23), calls the
+daughters of Israel to weep for Saul (1:24), and ends on Jonathan in the first person: *Your love to me was wonderful,
+passing the love of women* (1:26). It does not name Yahweh, and it says nothing against Saul. See
+[[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]] and
+[[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -54,7 +64,7 @@ unchecked box is what `/ingest` picks up next. Unchecked boxes are provisional �
 merge, or reorder them freely.
 
 - [x] [[David Hears of Saul's Death]] — 2 Samuel 1:1–16
-- [ ] David's Lament for Saul and Jonathan — 2 Samuel 1:17–27
+- [x] [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27
 - [ ] David Anointed King over Judah — 2 Samuel 2:1–7
 - [ ] Ishbosheth Made King over Israel — 2 Samuel 2:8–11
 - [ ] The Battle at the Pool of Gibeon — 2 Samuel 2:12–32

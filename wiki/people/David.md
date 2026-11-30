@@ -529,7 +529,26 @@ them dies for it; the text does not say what David did with them. Judah anoints 
 Source: stored WEB 1 Samuel 4:16; 24:6, 10; 26:9–11, 23; 2 Samuel 1:1–16; 2:4. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### The lament — 2 Samuel 1:17–27
+
+*David lamented with this lamentation over Saul and over Jonathan his son*, and *commanded them to teach the children of
+Judah* the song (1:17–18). David had played the harp before Saul (1 Samuel 16:23); this is the first song the book gives
+in his words, and the narrator says it was also *written in the book of Jashar* (1:18). Its refrain is *How the mighty
+have fallen!* (1:19, 25, 27). It does not name Yahweh and does not mention anything Saul did against David: Saul is
+praised for his sword, his speed and strength, and his gifts to the daughters of Israel (1:22–24). David had refused to
+stretch out his hand against Saul; he will not speak against him either. To Jonathan he speaks directly, the only *I*
+in the poem: *I am distressed for you, my brother Jonathan. You have been very pleasant to me. Your love to me was
+wonderful, passing the love of women* (1:26). *Ṣar-lî*, *I am distressed*, was Saul's word to Samuel at Endor (1 Samuel
+28:15, WLC). The song also asks that nothing be told in Gath (1:20), the Philistine city where David had lived as
+Achish's man (27:2–5). See [[David's Lament for Saul and Jonathan]],
+[[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]], and
+[[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
+
+Source: stored WEB 1 Samuel 16:23; 27:2–5; 28:15; 2 Samuel 1:17–27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 2 Samuel 1:17–27 — laments Saul and Jonathan; orders the song taught to Judah; *my brother Jonathan*.
+  [[David's Lament for Saul and Jonathan]]
 - 2 Samuel 1:1–16 — hears of Saul's death from an Amalekite at Ziklag; tears his clothes and fasts; has the
   messenger struck down on his own testimony. [[David Hears of Saul's Death]]
 - 1 Samuel 30:1–31 — finds Ziklag burned and the families taken; strengthens himself in Yahweh; inquires by the
@@ -605,6 +624,8 @@ Source: stored WEB 1 Samuel 4:16; 24:6, 10; 26:9–11, 23; 2 Samuel 1:1–16; 2:
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the *qînâ*; *How the mighty have fallen!*; *Don't tell it in Gath*;
+  *my brother Jonathan … passing the love of women*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:1–16; at Ziklag; *How did it go?*; the Amalekite's story and the crown;
   tears his clothes, mourns and fasts; *Why were you not afraid …?*; *Your blood be on your head*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–31; Ziklag burned; *strengthened himself in Yahweh his God*;

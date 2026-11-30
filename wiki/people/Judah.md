@@ -7,6 +7,15 @@ tags: [person]
 
 ## Overview
 
+### *Teach the children of Judah* — 2 Samuel 1:18
+
+David *commanded them to teach the children of Judah* his lament for Saul and Jonathan (1:18), *ləlammēḏ bənê-yəhûḏâ*
+(WLC). Moses had taught his song to *the children of Israel* (Deuteronomy 31:22); this one is given to one tribe, the
+tribe whose men will anoint David king at Hebron in the next chapter (2:4, stored WEB; not yet ingested). The text does
+not say why Judah alone. See [[David's Lament for Saul and Jonathan]].
+
+Source: stored WEB Deuteronomy 31:22; 2 Samuel 1:18; 2:4. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Judah first* against Benjamin — Judges 20:18
 
 At Bethel Israel asks, *Who shall go up for us first to battle against the children of Benjamin?* Yahweh
@@ -467,9 +476,11 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Numbers 10:14 — Judah's camp sets out first. [[The March from Sinai]]
 - Judges 1:1–7 — Named by Yahweh to go up first after Joshua's death; with Simeon, wins at Bezek. [[Judah Goes Up First]]
 - Judges 1:8–21 — Takes Jerusalem, Hebron, Debir, Zephath, and three coastal cities; cannot take the valley — [[Judah's Conquests and Achsah's Springs]]
+- 2 Samuel 1:18 — *The children of Judah* to be taught David's lament. [[David's Lament for Saul and Jonathan]]
 
 ## Appears in
 
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:18; *the children of Judah*, to be taught the song.
 - [[The War Against Benjamin]] — Judges 20:18; *Judah first*.
 - [[Micah's Idol and Levite]] — Judges 17:7; the Levite *of the family of Judah*, from Bethlehem Judah.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:9–13; three thousand men bind Samson for the Philistines.

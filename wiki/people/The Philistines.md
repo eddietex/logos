@@ -328,6 +328,19 @@ with the ark taken at Aphek (4:11) closes them with Israel's king on a Philistin
 Source: stored WEB 1 Samuel 4:11, 17; 31:1–10. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`),
 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Lest the daughters of the Philistines rejoice* — 2 Samuel 1:20
+
+David's lament asks that the news be kept from them: *Don't tell it in Gath. Don't publish it in the streets of Ashkelon,
+lest the daughters of the Philistines rejoice, lest the daughters of the uncircumcised triumph* (1:20). It is already too
+late; they had sent through their land *to carry the news* (31:9), and the lament uses the same verb, *təḇaśśərû*
+(WLC). *The daughters of the Philistines* occurs otherwise in the files checked only of the woman Samson saw at Timnah
+(Judges 14:1–2), and *the uncircumcised* was Saul's last word for them (31:4). The women of Israel had once sung over a
+dead Philistine (18:6–7); David fears the women of Philistia singing over a dead king. See
+[[David's Lament for Saul and Jonathan]] and [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
+
+Source: stored WEB Judges 14:1–2; 1 Samuel 18:6–7; 31:4, 9; 2 Samuel 1:20. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -361,9 +374,11 @@ Source: stored WEB 1 Samuel 4:11, 17; 31:1–10. 1 Chronicles 10:10 checked at b
 - Muster at Aphek; their princes refuse to let David fight with them and he is sent home; they go up to Jezreel —
   1 Samuel 29:1–11. [[The Philistines Send David Away]]
 - Defeat Israel on Gilboa; kill Saul's three sons; occupy the abandoned cities; behead Saul, send the news to their idols' house, put his armor in the house of the Ashtaroth, and fasten his body to the wall of Beth Shan — 1 Samuel 31:1–10.
+- Named in David's lament: the news to be kept from Gath and Ashkelon, *lest the daughters of the Philistines rejoice* — 2 Samuel 1:20.
 
 
 ## Appears in
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; not present; *the daughters of the Philistines*, *the daughters of the uncircumcised*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–10; win on Gilboa, occupy the abandoned cities, and display Saul's head, armor, and body.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16; not present; Amalek's plunder taken *out of the land of the Philistines*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1–11; muster at Aphek; the princes' *What about these Hebrews?*;

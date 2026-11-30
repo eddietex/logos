@@ -473,7 +473,17 @@ whether it is well with your brothers* (37:14), and the brothers plot against hi
 harm, and David turns *toward another* (17:30). See [[David Comes to the Camp]] and
 [[Sent to See His Brothers - Joseph at Shechem and David at Elah]]. Source: stored WEB 1 Samuel 17:12–40; Genesis 37:14–20; Hebrew WLC.
 
+### *My brother Jonathan* — 2 Samuel 1:26
+
+*I am distressed for you, my brother Jonathan* (1:26), *ʾāḥî yəhônāṯān* (WLC). Jonathan was Saul's son and David's
+brother-in-law through Michal (1 Samuel 18:27), but the lament does not reach for that tie. Their brotherhood was made:
+a covenant *because he loved him as his own soul* (18:3), renewed *with the house of David* (20:16) and *before Yahweh*
+(23:18). The word *brother* names what the covenant made them. See [[David's Lament for Saul and Jonathan]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 18:3, 27; 20:16;
+23:18; 2 Samuel 1:26. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:26; *my brother Jonathan*, a brother by covenant.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:23; *my brothers*, said to the men who would exclude the two hundred.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; David's brothers come down to him.
 - [[David Comes to the Camp]] — 1 Samuel 17:17–30; sent to his brothers' *šālôm*; Eliab's anger.

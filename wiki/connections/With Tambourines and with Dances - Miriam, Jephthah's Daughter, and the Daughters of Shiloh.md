@@ -79,3 +79,15 @@ this one song (18:6; 21:12 WLC; 29:5). The victory song that at the sea praised 
 of them hears it as a threat. See [[Saul's Jealousy of David]], [[Singing Women (of Saul's time)]], and
 [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]]. Source: stored WEB Exodus 15:21; 32:18; Numbers
 21:17; 1 Samuel 18:6–8; 21:11; 29:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
+
+### 2 Samuel 1:24 now ingested — the daughters of Israel weep
+
+*You daughters of Israel, weep over Saul* (1:24). *Bənôṯ yiśrāʾēl* (WLC) occurs in the files checked (Genesis through
+2 Samuel, Ruth) only here, at Deuteronomy 23:17 (WLC 23:18), and at Judges 11:40, where *the daughters of Israel went
+yearly to celebrate the daughter of Jephthah*. The women who came out with tambourines and dances to meet the victor
+(Exodus 15:20; Judges 11:34; 1 Samuel 18:6) are called, at the end of Saul's story, to the other office the thread has
+already shown them in: Jephthah's daughter went out dancing, and the daughters of Israel went yearly *ləṯannôṯ* (WLC),
+*to celebrate* or *to recount* her. In the same verse
+of the lament the *daughters of the Philistines* are the ones who would *rejoice* (1:20). See
+[[David's Lament for Saul and Jonathan]]. Source: stored WEB Exodus 15:20; Deuteronomy 23:17; Judges 11:34, 40; 1 Samuel 18:6; 2 Samuel
+1:20, 24. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

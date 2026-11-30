@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *Don't tell it in Gath* — 2 Samuel 1:20
+
+David's lament opens its first plea with the city: *Don't tell it in Gath. Don't publish it in the streets of Ashkelon,
+lest the daughters of the Philistines rejoice* (1:20), *ʾal-taggîḏû ḇəḡaṯ* (WLC). Gath is where Goliath came from
+(1 Samuel 17:4), where the servants of Achish quoted the women's song against David (21:11), and where David lived with
+his six hundred men under Achish (27:2–5). The text gives no reason for naming Gath first. See
+[[David's Lament for Saul and Jonathan]] and [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
+
+Source: stored WEB 1 Samuel 17:4; 21:11; 27:2–5; 2 Samuel 1:20. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### David's return and *the royal city* — 1 Samuel 27:2–5, 11
 
 After fleeing Gath once by feigning madness at its gate (21:10–15), [[David]] returns openly with *the six hundred men
@@ -81,6 +91,7 @@ One of three cities where some of the Anakim remain after Joshua cuts them off f
 Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 
 ## Appears in
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; *Don't tell it in Gath*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–5, 11; *the royal city* of Achish, where David settles with
   six hundred men before receiving Ziklag, and from which he keeps all raid witnesses away.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; Achish's city, where David feigns madness at the gate.
@@ -106,3 +117,5 @@ Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 - David feigns madness at the doors of the gate before Achish — 1 Samuel 21:10–15, [[David Feigns Madness at Gath]]
 - David returns with six hundred men and their households, dwells with Achish in *the royal city*, and receives Ziklag —
   1 Samuel 27:2–6, 11, [[David Among the Philistines at Ziklag]]
+- Named in David's lament: the news of Saul's death not to be told there — 2 Samuel 1:20,
+  [[David's Lament for Saul and Jonathan]]

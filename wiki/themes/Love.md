@@ -712,8 +712,22 @@ attachment in 18:1 now becomes sworn, multi-generational fidelity under a father
 [[Jonathan's Covenant and the Arrows]] and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
 Source: stored WEB 1 Samuel 18:1, 3; 20:8, 14–17, 33.
 
+### *Passing the love of women* — 2 Samuel 1:23, 26
+
+David's lament uses both the verb and the noun. Saul and Jonathan were *lovely*, *hanneʾĕhāḇîm*, *the loved ones*
+(1:23, WLC). And to Jonathan: *Your love to me was wonderful, passing the love of women*, *nip̄ləʾaṯâ ʾahăḇāṯəḵā lî
+mēʾahăḇaṯ nāšîm* (1:26, WLC). The noun *ʾahăḇâ* is in 1 Samuel only Jonathan's love for David (18:3; 20:17), so the
+lament names it in its own word. *Nip̄ləʾaṯâ*, *wonderful*, is *pālāʾ*, *beyond reach* (*Is anything too hard for
+Yahweh?*, Genesis 18:14). The comparison is not explained; the readings (covenant loyalty above marriage, the grief of
+the moment, an erotic bond) are recorded on the passage page, not decided. 2 Samuel will measure love by comparison once
+more, when Amnon's hatred of Tamar is *greater than the love with which he had loved her* (13:15, stored WEB; not yet
+ingested). See [[David's Lament for Saul and Jonathan]]. Source: stored WEB Genesis 18:14; 1 Samuel 18:3; 20:17; 2 Samuel 1:23, 26;
+13:15. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 
+- [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:23, 26; *lovely and pleasant*; *Your love to me was wonderful, passing the love
+  of women*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–18; Jonathan's last visit, *strengthened his hand in God*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:8, 14–17; *the loving kindness of Yahweh*; *loved him as he loved his own soul*.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:1; *Jonathan … greatly delighted in David*, against his father's order.
