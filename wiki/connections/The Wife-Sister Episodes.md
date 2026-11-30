@@ -131,3 +131,7 @@ They also establish the pattern the rest of Genesis runs on: deceit inside the c
 detected by outsiders, never disowned, and inherited. Isaac repeats his father's ruse; Jacob will
 out-do both of them; Jacob's sons will use a covenant sign as an ambush. The line the Bible follows
 is not the line the Bible defends.
+
+The pattern of a man afraid before a Philistine king and getting through by a ruse comes back once more, without a
+wife, when David feigns madness before Achish of Gath. Psalm 34's heading names that king *Abimelech*. See
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]].

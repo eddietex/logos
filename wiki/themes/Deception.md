@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *He changed his behavior before them* — 1 Samuel 21:13
+
+At Nob David gave a false errand; at Gath, where he is recognized, he gives a false self. *He changed his behavior
+before them, and pretended to be insane in their hands*, scribbling on the gate and drooling into his beard (21:13). The
+ruse is born of fear (*very afraid of Achish*, 21:12), it endangers no one but David, and it works: Achish blames his
+own servants (21:14–15). It sets David beside Abraham and Isaac, who also met a Philistine king's danger with a ruse
+(Genesis 20:2, 11; 26:7). See [[David Feigns Madness at Gath]] and
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]. Source: stored WEB Genesis 20:2, 11; 26:7;
+1 Samuel 21:10–15.
+
 ### *The king's business required haste* — 1 Samuel 21:1–9
 
 Arriving alone and unarmed at [[Nob]], [[David]] invents a secret, urgent royal mission from [[Saul]] to answer
@@ -487,6 +497,7 @@ narrator passes no judgment on the deception; it succeeds in drawing Saul's true
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 16:2–5; 19:13–17; 20:5–6, 19, 28–33.
 
 ## Key passages
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:13; feigned madness before Achish; *Do I lack madmen?*
 - [[David at Nob]] — 1 Samuel 21:1–9; David fabricates a secret, urgent errand from Saul and absent *young men* before Ahimelech at Nob.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 28–29; the invented yearly family sacrifice at Bethlehem used to test Saul.
 - [[Michal Helps David Escape]] — 1 Samuel 19:13–17; the teraphim in the bed; *He is sick*; *Why have you deceived me thus …?*

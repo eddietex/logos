@@ -29787,3 +29787,42 @@ Septuagint, or non-stored WEB text was newly consulted in this pass.
 Link check: `scripts/link-check.sh` still fails on this host before checking anything (`declare: -A: invalid option`;
 macOS bash 3.2); its two checks were run via a line-for-line Python port — no wrapped links, no dangling links,
 baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 21.10-15 — David Feigns Madness at Gath
+
+Unattended run (`/ingest auto`). Created [[David Feigns Madness at Gath]], [[Achish (son of Maoch)]], and
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]. Revised [[1 Samuel]] (overview paragraph, box
+checked, key themes, people, and places); people [[David]], [[Saul]], [[Singing Women (of Saul's time)]],
+[[Abimelech (of Abraham's time)]], and [[Abimelech (of Isaac's time)]]; place [[Gath]]; themes [[Deception]],
+[[Folly]], [[Kingship and Empire]], [[Praise and Song]], [[The Nations]], [[Land and Sojourning]], and
+[[Hospitality]]; connections [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]] (21:11 now linked) and
+[[The Wife-Sister Episodes]] (closing paragraph); passage [[Curses for Disobedience]] (cross-reference for the madness
+root). Also `wiki/books/index.md` (35 / 47), People Index A-E (one new row), `wiki/places/index.md` (Gath revised),
+`wiki/themes/index.md` (seven rows), Connections Index A-C (one new row) and O-S (one revised), and `wiki/index.md`.
+Frontmatter totals: 521 passages, 403 people, 623 places, 88 themes, 981 connections.
+
+Judgment calls: the boundary 21:10–15 stands; 22:1 (*David therefore departed from there*) opens Adullam. WEB 21:10–15
+is WLC 21:11–16, and Hebrew citations say which numbering they use. [[Achish (son of Maoch)]] is qualified from the
+start, with the patronymic taken from 27:2, because 1 Kings 2:39 names *Achish the son of Maacah, king of Gath*
+(recalled, not checked). This follows the precedent of [[Ahimelech (son of Ahitub)]]. *The servants of Achish* get no
+page. [[Nob]] and [[Adullam]] are named in the passage prose but are not listed as places of the pericope, because
+21:10–15 names neither. One new connection ties Gerar (Genesis 20; 26) to Gath through the name *Abimelech* in Psalm
+34's heading. The madness root (*šāgaʿ*: Deuteronomy 28:28, 34; 1 Samuel 21:15–16 WLC) and *h-l-l* (Ecclesiastes 1:17;
+7:7, 25) are recorded on the passage page and on [[Folly]], not given their own connection.
+
+Recorded, not resolved: *Achish* (1 Samuel) against *Abimelech* (Psalm 34's heading), whether a royal title or a
+confusion; Psalm 34's *drove him out* and Psalm 56's *seized him* against 1 Samuel's silence on both (*in their hands*,
+21:13; David *departed*, 22:1); what the servants meant by *the king of the land*; fear (21:12) against the headings'
+praise; one Achish or two (27:2 against 1 Kings 2:39); and *wayṯāw*, *made marks*, against the Septuagint's reported
+*drummed* (recalled, not checked).
+
+Sources: 1 Samuel 21:10–15 from stored WEB, with the not-yet-ingested 1 Samuel 22:1; 23:17; 25:33; 26:19; 27:1–12;
+28:1–2; 29:2–9. Comparisons from stored WEB Genesis 3:24; 4:14; 12:17; 20:2–11; 21:10; 26:1–16; Leviticus 21:5;
+Deuteronomy 6:9; 11:20; 28:28, 34; Joshua 11:22; Ruth 4:1, 11; 1 Samuel 5:8–9; 6:17; 16:1–13; 17:4, 11, 52; 18:7–15, 29;
+19:24; 21:9; Ecclesiastes 1:17; 7:7, 25. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`, `1Sam`, `Deut`,
+`Ps`, and `Eccl`, downloaded 2026-11-28. Psalm 34:1–3 and 56:1 are glossed from the WLC because Psalms is not yet stored.
+1 Kings 2:39; 2 Samuel 10:4–5; 2 Kings 9:11; Jeremiah 29:26; Hosea 9:7; and the Septuagint are recalled, not checked.
+
+Link check: `scripts/link-check.sh` ran check 1 with no findings, then stopped at line 64 (`declare: -A: invalid
+option`; macOS bash 3.2). Both checks were then run through a line-for-line Python port: no wrapped links, no dangling
+links, baseline 53 not-yet-started books.

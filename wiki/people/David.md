@@ -286,7 +286,25 @@ Yahweh* (21:7). See [[David at Nob]], [[The Bread of the Presence - David's Hung
 
 Source: stored WEB Leviticus 24:5–9; 1 Samuel 17:47, 50; 21:1–9; 22:22.
 
+### *Very afraid of Achish* — 1 Samuel 21:10–15
+
+From Nob David goes the same day out of Israel altogether, *for fear of Saul*, to [[Achish (son of Maoch)]] at [[Gath]]
+(21:10), Goliath's city, carrying Goliath's sword (21:9). He is known there by the song: *Isn't this David the king of
+the land? Didn't they sing to one another about him in dances …?* (21:11). It is the first time anyone calls him king
+aloud, and the people who say it are his enemies. For the first time the narrator calls David afraid: he *laid up these
+words in his heart, and was very afraid of Achish* (21:12). He *changed his behavior* (literally *his taste*,
+*ṭaʿmô*, 21:14 WLC), *pretended to be insane in their hands*, scribbled on the doors of the gate, and let his spittle
+run into his beard (21:13). Achish refuses him: *Should this fellow come into my house?* (21:15). Yahweh is not named,
+and David does not pray. The headings of Psalms 34 and 56 later make the scene an occasion for praise and trust
+(WLC; Psalms not yet stored). Six chapters later he returns to the same king with six hundred men and is taken in
+(27:2–6, stored WEB; not yet ingested). See [[David Feigns Madness at Gath]] and
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]].
+
+Source: stored WEB 1 Samuel 21:9–15; 22:1; 27:2–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
 ## Timeline / key events
+- 1 Samuel 21:10–15 — flees to Achish of Gath; recognized as *the king of the land*; *very afraid*; feigns
+  madness until Achish refuses him his house. [[David Feigns Madness at Gath]]
 - 1 Samuel 21:1–9 — arrives alone at Nob; deceives Ahimelech with a secret royal errand; declares three days' abstinence
   to receive five loaves of the replaced show bread; takes Goliath's sword from behind the ephod while Doeg watches.
   [[David at Nob]]
@@ -325,6 +343,7 @@ Source: stored WEB Leviticus 24:5–9; 1 Samuel 17:47, 50; 21:1–9; 22:22.
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; flees to Achish; *the king of the land*; *very afraid*; scribbles on the gate and drools into his beard; refused.
 - [[David at Nob]] — 1 Samuel 21:1–9; flees to Nob alone; fabricates *the king's business*; receives the replaced show bread and Goliath's sword from Ahimelech while Doeg watches.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1–42; flees Naioth; *a step between me and death*; the new-moon test; perpetual covenant with Jonathan's house; bows three times and *wept the most*.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:18–22; *fled and escaped*; tells Samuel all that Saul had done; stays at Naioth; sought by three groups of messengers.
@@ -357,6 +376,7 @@ Source: stored WEB Leviticus 24:5–9; 1 Samuel 17:47, 50; 21:1–9; 22:22.
 - [[Jonathan (son of Saul)]] — who loves him *as his own soul* and binds their houses in a covenant forever (18:1–4; 20:1–42)
 - [[Ahimelech (son of Ahitub)]] — the priest at Nob whom David deceives and who gives him the show bread and Goliath's sword (21:1–9)
 - [[Doeg]] — Saul's Edomite herdsman who witnesses David at Nob (21:7) and later denounces him and slaughters the priests (22:9–19)
+- [[Achish (son of Maoch)]] — the king of Gath before whom he feigns madness (21:10–15), and later his overlord at Ziklag (27:2–6)
 - [[Saul]] — his father-in-law and king, whose spear and enmity drive him into exile (16:14–20:42)
 - [[Michal]] — his wife, who *loved David* (18:20, 27–28)
 - [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]], and [[Shammah (son of Jesse)]] — his three eldest brothers

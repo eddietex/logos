@@ -422,6 +422,17 @@ is none like that. Give it to me* (21:8–9). See [[The Bread of the Presence - 
 [[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]].
 
 
+[[David Feigns Madness at Gath]] (21:10–15) takes David out of Israel. He flees *that day for fear of Saul* to
+[[Achish (son of Maoch)]], *the king of Gath*, Goliath's city (21:10). Achish's servants know him at once: *Isn't this
+David the king of the land?*, and they quote the women's song (21:11), the first public naming of David as king, made by
+the enemy. David *laid up these words in his heart, and was very afraid* (21:12). This is the first time the book calls
+him afraid. He *changed his behavior before them*, literally *his taste* or *discernment*, *ṭaʿam*, pretends to be
+insane, scribbles on the doors of the gate, and lets *his spittle fall down on his beard* (21:13). Achish turns on his
+servants: *Do I lack madmen …? Should this fellow come into my house?* (21:15). Yahweh is not named in the scene. The
+heading of Psalm 34 attaches that psalm to it and calls the king *Abimelech*, the name of the kings of Gerar. See
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]] and
+[[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -478,7 +489,7 @@ merge, or reorder them freely.
 - [x] [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:18–24
 - [x] [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1–42
 - [x] [[David at Nob]] — 1 Samuel 21:1–9
-- [ ] David Feigns Madness at Gath — 1 Samuel 21:10–15
+- [x] [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15
 - [ ] The Cave of Adullam — 1 Samuel 22:1–5
 - [ ] Saul Kills the Priests of Nob — 1 Samuel 22:6–23
 - [ ] David Saves Keilah — 1 Samuel 23:1–14
@@ -655,6 +666,13 @@ merge, or reorder them freely.
 - [[War]] — *spear or sword*; Goliath's sword kept behind the ephod; purity of warriors on a journey (21:4–5, 8–9)
 - [[Law and Obedience]] — Leviticus 24:9's priestly bread given to David without narrated rebuke (21:4–6)
 - [[Sabbath]] — *in the day when it was taken away*, the Sabbath renewal day of Leviticus 24:8 (21:6)
+- [[Deception]] — a false self before Achish: feigned madness at Gath (21:13)
+- [[Folly]] — *Do I lack madmen?*; discernment used to act out its loss (21:13–15)
+- [[Kingship and Empire]] — *Isn't this David the king of the land?* (21:11)
+- [[Praise and Song]] — the women's song quoted at Gath (21:11)
+- [[The Nations]] — Israel's anointed in refuge at a Philistine court (21:10–15)
+- [[Land and Sojourning]] — David's first flight out of Israel (21:10)
+- [[Hospitality]] — *Should this fellow come into my house?* (21:15)
 
 ## Key people
 - [[Samuel]]
@@ -703,6 +721,7 @@ merge, or reorder them freely.
 - [[Adriel]] — *the Meholathite*, given Merab when she should have gone to David (18:19)
 - [[Ahimelech (son of Ahitub)]] — the priest at Nob; meets David trembling, gives him the replaced show bread on condition of sexual purity, and gives him Goliath's sword (21:1–9)
 - [[Doeg]] — *Doeg the Edomite*, *the best of the herdsmen who belonged to Saul*, silently present and *detained before Yahweh* at Nob (21:7)
+- [[Achish (son of Maoch)]] — *the king of Gath*, before whom David pretends to be mad; *Do I lack madmen?* (21:10–15)
 
 ## Key places
 - [[Shiloh]]
@@ -743,7 +762,7 @@ merge, or reorder them freely.
 - [[Bethlehem]] — Jesse's town, where David is anointed (16:1–13) and keeps the sheep (17:15)
 - [[Socoh (lowland)]], [[Azekah]], and [[Ephes Dammim]] — the Philistine muster and camp (17:1)
 - [[Valley of Elah]] — Israel's camp, and the valley between the armies (17:2–3)
-- [[Gath]] — Goliath's city (17:4)
+- [[Gath]] — Goliath's city (17:4); where David pretends to be mad before Achish (21:10–15)
 - [[Gai]], [[Ekron]], and [[Shaaraim]] — the pursuit after Goliath's death (17:52)
 - [[Jerusalem]] — where David brings Goliath's head, the city's only mention in the book (17:54)
 - [[Abel Meholah]] — commonly taken as the home of *Adriel the Meholathite* (18:19; recalled, not checked)

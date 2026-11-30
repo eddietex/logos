@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### Out of the land *for fear of Saul* — 1 Samuel 21:10
+
+David's first flight takes him out of Israel. He goes from Nob to Gath, Philistine territory (21:10), before Adullam
+(22:1). Later he will complain that his pursuers *have driven me out today that I shouldn't cling to Yahweh's
+inheritance, saying, "Go, serve other gods!"* (26:19), and he will settle among the Philistines at Ziklag (27:1–6)
+(stored WEB; not yet ingested). The Gath episode is the first step of that exile. See
+[[David Feigns Madness at Gath]]. Source: stored WEB 1 Samuel 21:10; 22:1; 26:19; 27:1–6.
+
 ### *The parcel of land, which was our brother Elimelech's* — Ruth 4:1–12
 
 The family that left the land in a famine (1:1) turns out to have kept a stake in it: *Naomi … is selling
@@ -1140,6 +1148,7 @@ and recites a father who *"lived there"* in Egypt, *wayyāgor*, as a sojourner (
 us"* (15). See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:1–15; Genesis 12:10.
 
 ## Key passages
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:10; David's first flight out of the land, to Gath.
 - [[Boaz Redeems at the Gate]] — Ruth 4:3–10; Elimelech's parcel redeemed; *my own inheritance*; *the name of the dead on his inheritance*.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:11; *the land of your birth … a people that you didn't know*.
 - [[Famine and Death in Moab]] — Ruth 1:1–4; a man of Bethlehem Judah sojourns in Moab about ten years.

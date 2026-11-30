@@ -14,7 +14,8 @@ then travels inland to ask him for an oath.**
 **On the name and the page.** *ʾĂbî-melek* is **my father is king**, or, read as a confession,
 *the (divine) king is my father*. It is borne by the king of Gerar in Genesis 20–21, by this king
 here, by Gideon's son in Judges 9, and — in the superscription of Psalm 34 — by the Philistine king
-1 Samuel 21 calls Achish, which is the clearest evidence that the word served as a royal title and
+1 Samuel 21 calls Achish ([[Achish (son of Maoch)]]; see
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]), which is the clearest evidence that the word served as a royal title and
 not only as a personal name. **This wiki therefore qualifies both Gerar pages by the patriarch they
 appear with**, exactly as it does for [[Pharaoh (of Abram's time)]], and **does not decide** between
 one long-lived man, a father and a son, a hereditary office, and one tradition attached to two

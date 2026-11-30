@@ -11,7 +11,8 @@ tags: [person]
 than a family fact, *the (divine) king is my father*. It is borne by the king of [[Gerar]] here, by
 a king of Gerar in Isaac's episode a generation later (26:1), by Gideon's son who massacres his
 brothers in Judges 9, and — in the superscription of Psalm 34 — by the Philistine king 1 Samuel 21
-calls Achish. That last case is the clearest evidence that the word was used as a royal title rather
+calls Achish ([[Achish (son of Maoch)]]; see
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]). That last case is the clearest evidence that the word was used as a royal title rather
 than only as a personal name, and it is why this wiki qualifies the page by the patriarch he appears
 with, exactly as it does for [[Pharaoh (of Abram's time)]]. The Abimelech of Genesis 26 has his own page at
 [[Abimelech (of Isaac's time)]]. Whether the two are one long-lived man, father and son, or one

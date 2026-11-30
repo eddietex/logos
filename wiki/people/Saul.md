@@ -428,6 +428,15 @@ bread and Goliath's sword to Saul in chapter 22 and carry out the slaughter of t
 
 Source: stored WEB 1 Samuel 21:1–9; 22:9–19.
 
+### *For fear of Saul* — 1 Samuel 21:10–11
+
+Saul is absent from Gath but drives the scene. David *fled that day for fear of Saul* (21:10), *mippənê šāʾûl*, *from
+before Saul* (21:11 WLC), out of Israel altogether. The first name in the song Achish's servants quote is his: *Saul has
+slain his thousands* (21:11). The song that made Saul *very angry* (18:8) now puts David in danger at a foreign court.
+See [[David Feigns Madness at Gath]].
+
+Source: stored WEB 1 Samuel 18:8; 21:10–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -489,6 +498,7 @@ Source: stored WEB 1 Samuel 21:1–9; 22:9–19.
   silently observes — 21:2, 7–8.
 
 ## Appears in
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:10–11; not present; the king David flees *for fear of*, and the first name in the song quoted at Gath.
 - [[David at Nob]] — 1 Samuel 21:2, 7–8; not present; invoked by David as *the king* whose secret, urgent business explains his arrival, and named as Doeg's master.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:24–33; the new-moon feast; assumes ritual uncleanness; *the son of Jesse*; *you will not be established, nor will your kingdom*; casts his spear at Jonathan.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:19–24; three sendings; *Where are Samuel and David?*; the Spirit of God on him; naked before Samuel all day and night; the proverb's second origin.

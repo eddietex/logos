@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### Refuge with the Philistines — 1 Samuel 21:10–15
+
+Israel's anointed flees his own king and goes to a Philistine one, [[Achish (son of Maoch)]] of Gath (21:10). The
+foreign court recognizes what Israel's court will not say aloud, *the king of the land* (21:11), and the recognition is
+the danger. Achish turns the feigned madman away (21:15). Later he takes David in and trusts him (27:2–12; 29:6–9,
+stored WEB; not yet ingested). See [[David Feigns Madness at Gath]]. Source: stored WEB 1 Samuel 21:10–15.
+
 ### Enemies on every side — 1 Samuel 14:47–48
 
 The people asked for a king *like all the nations* (8:5, 20); the summary of his reign lists the nations he
@@ -709,6 +716,7 @@ list, without explanation.
 See [[Laws for Going to War]]. Source: stored WEB Deuteronomy 20:1–20.
 
 ## Key passages
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; David at the court of Achish, king of Gath.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47–48; Moab, Ammon, Edom, Zobah, the Philistines, and Amalek.
 - [[Israel Asks for a King]] — 1 Samuel 8:5, 20; *like all the nations*.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:2–9; the Philistine priests counsel glory to the God of Israel.

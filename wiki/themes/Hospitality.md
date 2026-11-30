@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Should this fellow come into my house?* — 1 Samuel 21:15
+
+Hospitality refused. At Nob a priest fed the fugitive the only bread he had (21:6). At Gath the king will not let the
+feigned madman over his threshold: *Do I lack madmen …? Should this fellow come into my house?* (21:15). The refusal
+saves David's life. The same king later receives him and his household (27:2–3, stored WEB; not yet ingested). See
+[[David Feigns Madness at Gath]]. Source: stored WEB 1 Samuel 21:6, 15; 27:2–3.
+
 ### Holy bread for a lone fugitive — 1 Samuel 21:1–6
 
 When [[David]] arrives alone at [[Nob]] asking for *five loaves of bread … or whatever is available* (21:3),
@@ -252,6 +259,7 @@ Reuel's house took in Moses at Exodus 2:20, and here Moses invites Reuel's son i
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
 ## Key passages
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:15; *Should this fellow come into my house?*; refuge refused.
 - [[David at Nob]] — 1 Samuel 21:1–6; Ahimelech feeds a lone, unarmed fugitive with the sanctuary's replaced show bread.
 - [[Saul Comes to the Seer]] — 1 Samuel 9:19–24; the stranger seated at the head of thirty guests and given the reserved portion.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:9, 14; water and bread for the foreign gleaner.

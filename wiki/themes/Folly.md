@@ -6,6 +6,19 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Do I lack madmen?* — 1 Samuel 21:13–15
+
+Madness performed rather than suffered. David *changed his ṭaʿam*, his *taste* or *discernment* (21:14 WLC), the word
+for which Abigail is later blessed (*Blessed is your discretion*, 25:33, stored WEB; not yet ingested). He *pretended
+to be insane*, and Achish names the condition three times with the root *šāgaʿ* (*insane*, *madmen*, *play the madman*,
+21:15–16 WLC), the root of the covenant curse *Yahweh will strike you with madness* (Deuteronomy 28:28, 34). The
+narrator's verb for the pretending, *wayyiṯhōlēl* (21:14 WLC), shares its consonants *h-l-l* with the Preacher's
+*madness*, *hôlēlôṯ* (Ecclesiastes 1:17; 7:25; morphhb 1947), and with *makes the wise man foolish*, *yəhôlēl*
+(Ecclesiastes 7:7; morphhb 1984 b, a different lemma from 21:14's 1984 c). The Preacher fears oppression may make a wise
+man mad; at Gath a wise man under threat pretends to be mad on purpose. See [[David Feigns Madness at Gath]].
+Source: stored WEB Deuteronomy 28:28, 34; 1 Samuel 21:13–15; 25:33; Ecclesiastes 1:17; 7:7, 25. Hebrew WLC
+(OpenScriptures morphhb), `1Sam`, `Deut`, `Eccl`, 2026-11-28.
+
 ### *Lewdness and folly in Israel* — Judges 20:6, 10
 
 The Levite gives the assembly its charge in two words, *zimmâ ûnəḇālâ*, *lewdness and folly* (20:6, WLC),
@@ -469,6 +482,7 @@ among the Philistines* (14:29–30). The pursuit ends early (14:46). See [[Saul'
 Samuel 13:13; 14:24–46.
 
 ## Key passages
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:13–15; feigned madness; *Do I lack madmen?*
 - [[Saul's Rash Oath]] — 1 Samuel 14:24–30; the oath that left the army faint; *My father has troubled the land*.
 - [[The War Against Benjamin]] — Judges 20:6, 10; *lewdness and folly in Israel*.
 - [[The Levite's Concubine at Gibeah]] — Judges 19:23–24; *nəḇālâ* at Gibeah.

@@ -181,6 +181,7 @@ Complete unit copied from stored WEB:
 - [[Let Him Return to His House - Deuteronomy 20, 24.5, 28.30, Judges 7, and Luke 14]]
 - [[Lend and Not Borrow - Deuteronomy 15 and 28]]
 - [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]]
+- 1 Samuel 21:13–15 — *madness*, *šiggāʿôn* (28:28), and *drive you mad* (28:34) share the root of Achish's *madmen*; David feigns the curse — [[David Feigns Madness at Gath]]
 
 ## Notes
 

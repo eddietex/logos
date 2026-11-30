@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### A song repeated at a foreign court — 1 Samuel 21:11
+
+The women's couplet of 18:7 travels into Gath word for word, with the dances, *bamməḥōlôṯ*, named (21:12 WLC). In
+Israel it angered Saul; in Gath it identifies David and sends him into feigned madness (21:12–13). No song is sung in
+1 Samuel 21:10–15 itself, but the heading of Psalm 34 attaches a song of praise to it, *I will bless Yahweh at all times*
+(34:2 WLC, glossed; Psalms not yet stored). See [[David Feigns Madness at Gath]] and
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]. Source: stored WEB 1 Samuel 18:7–8; 21:11–13.
+Hebrew WLC, 2026-11-28.
+
 ### *My heart exults in Yahweh* — 1 Samuel 2:1–10
 
 Hannah's song is the first song in 1 Samuel, and the narrator calls it a prayer: *Hannah prayed, and said*
@@ -232,6 +241,7 @@ Exodus 15:20–21; Judges 11:34; 1 Samuel 18:6–10; 21:11; 29:5. Hebrew WLC (Op
 
 ## Key passages
 
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:11; the women's song quoted by Achish's servants; Psalm 34's heading.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:6–7, 10; the women's song of thousands and ten thousands; the harp again.
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16–23; David's harp, and Saul *refreshed*.
 - [[The Song of Hannah]] — 1 Samuel 2:1–10; Hannah's song, from the Rock to *his anointed*.

@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### *Achish the king of Gath* — 1 Samuel 21:10–15
+
+David flees there from Nob *for fear of Saul* (21:10), carrying Goliath's sword (21:9) into Goliath's city. It is the
+first time an Israelite in the stored books goes to Gath for refuge rather than to fight. The king is
+[[Achish (son of Maoch)]]; his servants recognize David as *the king of the land* (21:11). David pretends to be mad,
+scribbling *on the doors of the gate*, the city's public place (21:13). The gate, *dalṯôṯ haššaʿar* (21:14 WLC), is
+where he is seen, not the palace: Achish asks *Should this fellow come into my house?* (21:15), and David never gets
+inside. He returns later with six hundred men and lives *with Achish at Gath* (27:2–3, stored WEB; not yet ingested).
+See [[David Feigns Madness at Gath]].
+
+Source: stored WEB 1 Samuel 17:4; 21:9–15; 27:2–3. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
 ### *Even to Gath* — 1 Samuel 17:52
 
 When Goliath is dead, the Philistine wounded fall *by the way to Shaaraim, even to Gath and to Ekron* (17:52). The
@@ -57,6 +69,7 @@ One of three cities where some of the Anakim remain after Joshua cuts them off f
 Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 
 ## Appears in
+- [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; Achish's city, where David feigns madness at the gate.
 - [[David Kills Goliath]] — 1 Samuel 17:52; the Philistine wounded fall on the road *even to Gath*.
 - [[Goliath Defies Israel]] — 1 Samuel 17:4; Goliath's city.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:14; *from Ekron even to Gath*, the towns restored.
@@ -76,3 +89,4 @@ Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 - Towns *from Ekron even to Gath* restored to Israel — 1 Samuel 7:14, [[Samuel Judges Israel at Mizpah]]
 - Home of Goliath, the Philistine champion — 1 Samuel 17:4, [[Goliath Defies Israel]]
 - The road of the Philistine wounded reaches it — 1 Samuel 17:52, [[David Kills Goliath]]
+- David feigns madness at the doors of the gate before Achish — 1 Samuel 21:10–15, [[David Feigns Madness at Gath]]

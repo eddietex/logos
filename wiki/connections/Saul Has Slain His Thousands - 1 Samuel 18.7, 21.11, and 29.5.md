@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[Saul's Jealousy of David]] — **1 Samuel 18:7–8** — *The women sang to one another as they played, and said, "Saul
   has slain his thousands, and David his ten thousands." Saul was very angry, and this saying displeased him.* Stored WEB.
-- **1 Samuel 21:11** (21:12 WLC) — *The servants of Achish said to him, "Isn't this David the king of the land? Didn't
+- [[David Feigns Madness at Gath]] — **1 Samuel 21:11** (21:12 WLC) — *The servants of Achish said to him, "Isn't this David the king of the land? Didn't
   they sing to one another about him in dances, saying, 'Saul has slain his thousands, and David his ten
-  thousands?'"* Stored WEB; not yet ingested.
+  thousands?'"* Stored WEB.
 - **1 Samuel 29:5** — *Isn't this David, of whom people sang to one another in dances, saying, 'Saul has slain his
   thousands, and David his ten thousands?'* Stored WEB; not yet ingested.
 
@@ -35,6 +35,8 @@ count, it ranks them. 1 Samuel lets Saul read it as a count (18:8) and never say
 **What the Philistines add.** Achish's servants call David *the king of the land*, *meleḵ hāʾāreṣ* (21:12 WLC). Saul
 had asked *What can he have more but the kingdom?* (18:8); the Philistines answer as if he already has it. Yahweh had told Samuel *I have provided a
 king for myself among his sons* (16:1, stored WEB); at Gath a foreign court says it of David aloud.
+At Gath the song is dangerous: David *laid up these words in his heart, and was very afraid of Achish* (21:12), and
+pretends to be mad to get out (21:13). See [[David Feigns Madness at Gath]].
 
 ## Significance
 
