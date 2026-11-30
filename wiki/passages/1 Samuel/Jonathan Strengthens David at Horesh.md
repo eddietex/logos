@@ -218,7 +218,7 @@ and the Philistines on Gilboa, where Jonathan, Saul's heir and David's would-be 
 - 1 Samuel 18:1–4; 20:13–17, 42 — the earlier covenants — [[Jonathan Loves David]],
   [[Jonathan's Covenant and the Arrows]],
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]
-- 1 Samuel 24:19–20 — Saul at En Gedi: *I know that you will surely be king* (stored WEB; not yet ingested)
+- 1 Samuel 24:19–20 — Saul at En Gedi: *I know that you will surely be king* — [[David Spares Saul at En Gedi]]
 - 1 Samuel 26:1–3 — the Ziphites' second report; the hill of Hachilah (stored WEB; not yet ingested) —
   [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]]
 - 1 Samuel 30:6 — *David strengthened himself in Yahweh his God* (stored WEB; not yet ingested) —

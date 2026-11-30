@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh's anointed* and *you will surely be king* — 1 Samuel 24:6, 10, 20
+
+David will not *stretch out my hand against him, since he is Yahweh's anointed* (24:6), and says it again to Saul's
+face (24:10). The title restrains the man to whom the kingdom is promised. Saul, spared, says the promise aloud: *I know
+that you will surely be king, and that the kingdom of Israel will be established in your hand* (24:20). *Mālōḵ timlôḵ*
+(WLC 24:21), *reigning you will reign*, is the construction of Joseph's brothers' scornful *Will you indeed reign over
+us?* (Genesis 37:8), and in the WLC files checked (Genesis–2 Samuel) *mālaḵ* takes it only in those two verses. The king
+who was told his kingdom *will not continue* (13:14) now tells his successor so. See [[David Spares Saul at En Gedi]] and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel 23:29–24:22; Genesis 37:8;
+1 Samuel 13:14. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *You will be king over Israel, and I will be next to you* — 1 Samuel 23:17
 
 The heir of Saul's house tells David, to his face, that he will be king, and offers to be his *mišneh*, his *second*
@@ -840,6 +851,7 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:6, 10, 20; *Yahweh's anointed*; *I know that you will surely be king*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:17; *you will be king over Israel*; Jonathan as *second*; Saul turns back to the Philistines.
 - [[David Saves Keilah]] — 1 Samuel 23:2, 5, 8; David *saves* a town of Judah from the Philistines while Saul musters the people against him.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7, 17; the king's patronage of *fields and vineyards*; the guard refuses the king.

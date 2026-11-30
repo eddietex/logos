@@ -14,8 +14,8 @@ tags: [connection]
   Hachilah, which is before the desert?" Then Saul arose, and went down to the wilderness of Ziph* *(stored WEB; not yet
   ingested)*.
 - **Psalm 54** — by its superscription, *when the Ziphites came and said to Saul, "Isn't David hiding himself among
-  us?"*; *Violent men have sought after my soul* (54:3) *(superscription recalled, not checked; 54:1–3 checked at
-  bible-api.com; not yet ingested)*.
+  us?"*; *Violent men have sought after my soul* (54:3) *(superscription checked in the WLC, Psalm 54:2, 2026-11-30;
+  54:1–3 WEB checked at bible-api.com; not yet ingested)*.
 
 ## Analysis
 
@@ -48,6 +48,17 @@ and 26:1. Its body complains that *strangers have risen up against me. Violent m
 *sought* is the verb of *Saul had come out to seek his life* (23:15), if the Hebrew of the psalm uses *bāqaš* as the
 WEB suggests (recalled, not checked). The psalm will be examined when Psalms is ingested.
 
+**The superscription, checked.** The WLC gives Psalm 54's heading as verse 2: *bəḇôʾ hazzîp̄îm wayyōʾmərû ləšāʾûl
+hălōʾ dāwiḏ mistattēr ʿimmānû*, *when the Ziphites came and said to Saul, "Isn't David hiding himself with us?"*. Its
+question is 1 Samuel 23:19's word for word, *hălōʾ dāwiḏ mistattēr ʿimmānû*, including *ʿimmānû*, which 26:1 lacks.
+The heading therefore follows the first report, not the second.
+
+**Between the reports.** The first report leads to the chase in Maon and then to En Gedi, where David spares Saul and
+Saul confesses *I know that you will surely be king* and asks David's oath (24:20–22); see
+[[David Spares Saul at En Gedi]]. The second report leads to the hill of Hachilah and the second sparing (26:1–25).
+Both sparings turn on the same words, *stretch out my hand against Yahweh's anointed* (24:6; 26:9, 11, 23); see
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]].
+
 ## Significance
 
 The Ziphites are Judahites, of David's own tribe, and their district is the one David has fled to. Their report is the
@@ -58,4 +69,5 @@ repetition at 26:1 frames the two sparings of Saul: each begins with a report fr
 
 **Sources.** Stored WEB 1 Samuel 20:2, 5, 19, 24; 23:12, 15, 19–24, 28; 24:1–22; 25:1; 26:1–12. Hebrew from the WLC
 (OpenScriptures morphhb), file `1Sam`; occurrence claims cover that file only. Psalm 54:1–3 checked at bible-api.com
-(`translation=web`), 2026-11-30; its superscription, its Hebrew, and the doublet view are recalled, not checked.
+(`translation=web`), 2026-11-30; its superscription checked in the WLC (file `Ps`, verse 54:2), 2026-11-30. The
+Hebrew of the psalm's body and the doublet view are recalled, not checked.

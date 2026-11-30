@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:27–28; *Saul grabbed the skirt of his robe, and it tore*.
-- 1 Samuel 24:4–5, 11, 20 — David cuts off *the skirt of Saul's robe* at En Gedi (stored WEB; not yet ingested).
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:4–5, 11, 20; David cuts off *the skirt of Saul's robe* at En Gedi.
 - 1 Samuel 28:17 — *Yahweh has torn the kingdom out of your hand, and given it to your neighbor, even to David*
   (stored WEB; not yet ingested).
 - 1 Kings 11:29–31 — Ahijah tears his new garment into twelve pieces (WEB checked at bible-api.com, 2026-11-20; not
@@ -50,6 +50,15 @@ recalls 15:28.
 **The neighbor.** *Ləreʿăḵā*, *to your neighbor* (15:28; 28:17, WLC). Saul had been introduced as the man than
 whom there was none *better* in Israel (9:2); the neighbor is *better than you* (15:28).
 
+**Cut, and not cut off.** At En Gedi the verb of the cut is *kārat* (24:4, 5, 11; WLC 24:5, 6, 12), and Saul's last
+request uses it again: *that you will not cut off my offspring after me*, *ʾim-takrîṯ ʾeṯ-zarʿî* (24:21; WLC 24:22).
+*Kārat* is also the verb of *making* the covenant between Jonathan and David (18:3; 20:16; 23:18) and of Jonathan's
+*you shall also not cut off your kindness from my house* (20:15). David cuts the robe and not the man, and Saul, having
+read the cut as the kingdom passing (24:20), asks him to swear the cutting goes no further. *Kānāp̄*, the *skirt*, occurs
+in the WLC of 1 Samuel only at 15:27 and in chapter 24; it is also the *corner* Ruth asked Boaz to spread over her (Ruth
+3:9) and the *wings* under which she came to take refuge (Ruth 2:12). See [[David Spares Saul at En Gedi]] and
+[[Under His Wings - Ruth 2.12, 3.9, and the Refuge of the Psalms]]. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Significance
 
 - The kingdom passes in 1 Samuel by a garment before it passes by a battle. Saul's last scene with Samuel alive
@@ -59,5 +68,5 @@ whom there was none *better* in Israel (9:2); the neighbor is *better than you* 
 - See [[Kingship and Empire]], [[Signs and Wonders]], and
   [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]].
 
-Sources: stored WEB 1 Samuel 2:19; 9:2; 15:27–28; 18:4; 24:4–6, 11, 20; 28:14–19. 1 Kings 11:29–31 checked at
+Sources: stored WEB Ruth 2:12; 3:9; 1 Samuel 2:19; 9:2; 15:27–28; 18:3–4; 20:15–16; 23:18; 24:4–6, 11, 20–21; 28:14–19. 1 Kings 11:29–31 checked at
 bible-api.com (`translation=web`), 2026-11-20, not stored. Hebrew WLC (OpenScriptures morphhb) for 1 Samuel only.

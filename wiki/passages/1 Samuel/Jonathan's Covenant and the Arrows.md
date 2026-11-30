@@ -174,7 +174,7 @@ throne, and Saul treats his son as he treated David.
   sealed by a second oath (17) and a perpetual witness formula — *Yahweh is between me and you, and between my offspring
   and your offspring, forever* (23, 42). The covenant governs David's later sparing of and provision for Jonathan's son
   Mephibosheth (2 Samuel 9:1–13; 21:7, recalled, not checked), and Saul himself will ask David for the same promise not
-  to cut off his offspring at En Gedi (24:21–22, stored WEB; not yet ingested). See
+  to cut off his offspring at En Gedi (24:21–22; see [[David Spares Saul at En Gedi]]). See
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
   [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]], and
   [[A Witness Between Us - Galeed, the Jordan Altar, and the Shechem Stone]].

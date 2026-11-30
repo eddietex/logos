@@ -101,7 +101,7 @@ is the word he uses for some of them at Ziklag (30:22, stored WEB; not yet inges
   and En Gedi.
 - **The cave psalms.** Two psalm headings put David in a cave: Psalm 57, *when he fled from Saul, in the cave*,
   *bəḇorḥô mippənê-šāʾûl bamməʿārâ*, and Psalm 142, *when he was in the cave; a prayer* (57:1; 142:1 WLC, glossed,
-  since Psalms is not stored). Neither heading names Adullam, and 24:3 has a second cave at En Gedi. Psalm 142 says *I
+  since Psalms is not stored). Neither heading names Adullam, and 24:3 has a second cave at En Gedi ([[David Spares Saul at En Gedi]]). Psalm 142 says *I
   cry with my voice to Yahweh* (142:1 WEB, checked at bible-api.com, 2026-11-30). The narrator of 22:1–5 records no
   prayer.
 

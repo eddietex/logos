@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### The strongholds of En Gedi and the rocks of the wild goats — 1 Samuel 23:29–24:22
+
+From Maon David goes up to *the strongholds of En Gedi* (23:29), *məṣāḏôṯ* (WLC), the word of the strongholds of Ziph
+(23:14, 19). Saul seeks him in *the wilderness of En Gedi*, *on the rocks of the wild goats*, by *the sheep pens by the
+way* where there is a cave (24:1–3): the wilderness is pasture, crag, and cave, and the hunted know it better than the
+hunter. At the end David goes up again *to the stronghold* (24:22). See [[David Spares Saul at En Gedi]] and [[En Gedi]].
+Source: stored WEB 1 Samuel 23:29–24:22; 23:14, 19. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Ziph, Maon, and the Jeshimon — 1 Samuel 23:15–28
 
 David moves through the wildernesses of Judah's hill country: *the wilderness of Ziph in the wood* (23:15), *the hill
@@ -277,6 +285,7 @@ again (2, 29, 32, 33, 35), and the children will be *shepherds* there for forty 
 direction is back *by the way to the Red Sea* (25). See [[The People Refuse the Land]].
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22; the strongholds and wilderness of En Gedi; the cave by the sheep pens.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; the wildernesses of Ziph and Maon; the Jeshimon.
 - [[David Saves Keilah]] — 1 Samuel 23:13–14; David's band *went wherever they could go*; the strongholds of the wilderness of Ziph.
 - [[Passover at Gilgal and the End of the Manna]] — Joshua 5:10–12.

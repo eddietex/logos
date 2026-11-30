@@ -38,7 +38,7 @@ the text.
 **From an unnamed king to a named one.** Hannah's *his king* has no name; the people have not yet asked
 for one. David's song names him: *to David and to his offspring*. Between the two songs, the book tests
 the anointed twice. Saul is anointed from *the vial of oil* (10:1) and called *Yahweh's anointed* by
-David even while Saul hunts him (24:6; 26:9, 11, 16, 23, stored WEB; not yet ingested), and loses the
+David even while Saul hunts him (24:6, 10, in [[David Spares Saul at En Gedi]]; 26:9, 11, 16, 23, stored WEB), and loses the
 kingdom. David is anointed from *the horn of oil* (16:13), and the song at the end is his. The contrast
 of vial and horn is often remarked on; the text does not comment on it.
 
@@ -82,7 +82,8 @@ inheritance?* (10:1). The vessel is *pak haššemen* (WLC). *Pak* occurs only he
 (2:1, 10). The wiki notes the difference in vessels and does not read a judgment into it. Yahweh's verb in 9:16 was
 *ûməšaḥtô*, *you shall anoint him*; in 10:1 Yahweh is the subject, *məšāḥăḵā YHWH*, *Yahweh has anointed you* (WLC).
 Samuel pours the oil, but the anointing is said to be Yahweh's. That is why Saul is later *Yahweh's anointed*, whom
-David will not touch (24:6; 26:9–23, stored WEB; not yet ingested). Sources: stored WEB 1 Samuel 2:1, 10; 9:16;
+David will not touch (24:6; 26:9–23; see
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]). Sources: stored WEB 1 Samuel 2:1, 10; 9:16;
 10:1; 16:13; 24:6. Hebrew WLC (`1Sam.xml`), 2026-11-17.
 
 ### 1 Samuel 16:1–13 — the horn of oil, and the anointed mistaken

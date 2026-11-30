@@ -190,7 +190,7 @@ rejected because he listened to them.
   Hannah made for the boy Samuel each year, *a little robe* (2:19, WLC). Samuel turns the accident into the sign:
   *Yahweh has torn*, *qāraʿ*, *the kingdom … and has given it to a neighbor of yours who is better than you* (28). At
   En Gedi David will cut off *the skirt of Saul's robe*, *kənap̄ hamməʿîl* (24:4 WEB, 24:5 WLC), and Saul will
-  answer *I know that you will surely be king* (24:20, stored WEB; not yet ingested). At Endor Samuel will say the
+  answer *I know that you will surely be king* (24:20; see [[David Spares Saul at En Gedi]]). At Endor Samuel will say the
   sentence a third time with David's name in it (28:17, stored WEB; not yet ingested). See
   [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]].
 - **A neighbor … better than you.** *Ləreʿăḵā haṭṭôḇ mimmekkā* (28, WLC). Saul had been introduced as the man with

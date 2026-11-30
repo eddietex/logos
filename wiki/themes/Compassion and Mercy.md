@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *But I spared you* — 1 Samuel 24:10
+
+*Wattāḥos ʿāleyḵā* (WLC 24:11), literally *and it pitied you*, with *eye* understood. *Ḥûs* with *eye* is Deuteronomy's
+formula for pity withheld: *Your eye shall not pity him* (Deuteronomy 19:13, 21; 25:12). In the WLC files checked
+(Genesis–2 Samuel) every other use of *ḥûs* is negated; at En Gedi alone the eye pities. Saul names the act as
+unheard-of: *if a man finds his enemy, will he let him go away unharmed?* (24:19). In chapter 15 he had spared what he
+was told not to spare, with *ḥāmal* (15:9); here David spares what he was urged to strike. See [[David Spares Saul at En Gedi]].
+Source: stored WEB 1 Samuel 23:29–24:22; 15:9; Deuteronomy 19:13, 21; 25:12. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *No man shall be put to death today* — 1 Samuel 11:12–13
 
 After the victory the people demand the death of those who had despised Saul. Saul refuses: *No man shall be put
@@ -476,6 +485,7 @@ sacrifice*. The text does not present it as mercy, and the wiki does not read it
 [[Saul Rejected over Amalek]]. Source: stored WEB Exodus 2:6; 1 Samuel 15:3, 8–9, 15. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:10, 19; *but I spared you*, the one unnegated *ḥûs* in the files checked.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:3, 9, 15; *ḥāmal*, commanded not to spare, and sparing the king and the best.
 
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:13; *No man shall be put to death today*.

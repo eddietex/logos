@@ -41,3 +41,6 @@ The comparison makes no claim about Hebrew terms or distinct compositional voice
 [[Hope]], [[Life and Death]], and [[Joy and Enjoyment]] must retain both judgments.
 The hope of remaining life is real in 9:4, yet it cannot be used to dismiss the
 oppression mourned in chapter 4 or the absence of good in chapter 6.
+
+The opposite figure, *a dead dog*, is a phrase of abasement in Samuel; see
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].

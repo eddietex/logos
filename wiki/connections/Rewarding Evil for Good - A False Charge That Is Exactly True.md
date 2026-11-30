@@ -10,7 +10,7 @@ tags: [connection]
 - **Genesis 44:4** — [[The Silver Cup and Judah's Plea]]; *"Why have you rewarded evil for good?"* —
   ***lāmmâ šillamtem rāʿâ taḥat ṭôbâ***, **the phrase's first occurrence in Scripture**
 - **Genesis 37:3–4, 18–28** — [[Joseph Sold into Slavery]]; the coat, the errand, and the pit
-- **1 Samuel 24:17; 25:21** — David and Saul in the cave; David on Nabal: *"he has returned me evil
+- **1 Samuel 24:17, 19; 25:21** — [[David Spares Saul at En Gedi]]; David on Nabal: *"he has returned me evil
   for good"*
 - **Psalm 35:12; Psalm 38:20; Psalm 109:4–5** — the lament formula
 - **Proverbs 17:13** — *"Whoever rewards evil for good, evil shall not depart from his house"* —
@@ -102,6 +102,20 @@ kindness he has already decided on.**
 place of good*, is identical; the verbs, *šlm* (*repay*) and *šwb* (*return*), differ (Hebrew of both from
 Sefaria's *Miqra according to the Masorah*). See
 [[A Dry Morsel with Quietness]]. Source: stored WEB Genesis 44:4; Proverbs 17:13.
+
+### En Gedi, checked against the Hebrew — a correction
+
+The list of uses above treats Saul's *you have done good to me, whereas I have done evil to you* (1 Samuel 24:17) as
+the idiom spoken in reverse. Checked against the WLC on ingesting [[David Spares Saul at En Gedi]], **24:17 does not use
+the idiom's verb**: it is *ʾattâ gəmaltanî haṭṭôḇâ waʾănî gəmaltîḵā hārāʿâ* (WLC 24:18), with *gāmal*, *deal out*, the
+verb of Joseph's brothers' *fully pay us back for all the evil* (Genesis 50:15, 17), not *šillēm*. **The idiom's own
+vocabulary comes two verses later, with Yahweh as subject:** *wayhwh yəšallemḵā ṭôḇâ taḥaṯ hayyôm hazzeh*, *may Yahweh
+reward you good for that which you have done to me today* (24:19; WLC 24:20). *Šillēm … ṭôḇâ … taḥaṯ* appears in the WLC
+files checked (Genesis–2 Samuel) only at Genesis 44:4 and here; Psalm 35:12 (*yəšalləmûnî rāʿâ taḥaṯ ṭôḇâ*) and 38:21
+(WLC) have the lament form. So the claim above stands in substance, that at En Gedi the sentence is turned around, but
+the turning is in 24:19, not 24:17: where Joseph's steward charged *evil in place of good*, Saul prays that Yahweh pay
+David *good in place of* this day. The earlier wording is left in place and this note records the correction. Hebrew WLC
+(OpenScriptures morphhb), files `Gen` through `2Sam` and `Ps`, 2026-11-30.
 
 ## Significance
 

@@ -70,6 +70,15 @@ and [[Help for an Enemy - Exodus 23, Proverbs 25, and Matthew 5]].
 
 Source: stored WEB Proverbs 20:22; 25:21–22.
 
+### *May Yahweh avenge me of you* — 1 Samuel 24:12
+
+The narrative case of the proverb's *Wait for Yahweh, and he will save you*. With Saul in his power, David asks Yahweh
+to judge and to avenge, *ûnəqāmanî yhwh mimmekkā*, *and may Yahweh avenge me of you*, and refuses the act himself: *but
+my hand will not be on you* (24:12, twice by 24:13; WLC 24:13–14). He does not give up the claim; he leaves its
+settlement to Yahweh, and asks to be *delivered … out of your hand* by Yahweh's judgment (24:15). See
+[[David Spares Saul at En Gedi]] and [[Vengeance]]. Source: stored WEB Proverbs 20:22; 1 Samuel 24:12–15. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Significance
 
 The command gives [[Vengeance]] a limit and [[Faith]] a concrete practice. It joins [[Strife and Peacemaking]] to

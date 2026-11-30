@@ -51,6 +51,17 @@ about six hundred, arose and departed out of Keilah, and went wherever they coul
 [[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1 Samuel 23:24–28. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### *The day of which Yahweh said to you* — 1 Samuel 24:3–7
+
+At En Gedi the men are with David *in the innermost parts of the cave* when Saul comes in (24:3). They speak a second
+time, and now they quote Yahweh: *Behold, the day of which Yahweh said to you, "Behold, I will deliver your enemy into
+your hand, and you shall do to him as it shall seem good to you"* (24:4). The book records no such word. David refuses,
+*and checked his men with these words, and didn't allow them to rise against Saul* (24:7); the verb, *wayšassaʿ* (WLC),
+elsewhere means *tear*. They go up with him to the stronghold (24:22). At the hill of Hachilah the same reading will come
+from Abishai, by name (26:8). See [[David Spares Saul at En Gedi]] and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel
+24:3–7, 22; 26:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -59,11 +70,13 @@ about six hundred, arose and departed out of Keilah, and went wherever they coul
   [[David Saves Keilah]]
 - With him in the wilderness of Maon; surrounded by Saul's men on the mountain — 1 Samuel 23:24–26,
   [[Jonathan Strengthens David at Horesh]]
-- With him in the innermost part of the cave at En Gedi — 1 Samuel 24:3 *(not yet ingested)*
+- With him in the innermost part of the cave at En Gedi; urge him to strike Saul, and are checked — 1 Samuel 24:3–7,
+  [[David Spares Saul at En Gedi]]
 - Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:3–7, 22; in the cave; *the day of which Yahweh said to you*; checked by David's words.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24–26; in the wilderness of Maon; surrounded on the mountain.
 - [[David Saves Keilah]] — 1 Samuel 23:3, 5, 12–13; *afraid here in Judah*; the battle; *about six hundred*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6; *the men who were with him*, whose discovery Saul hears of.

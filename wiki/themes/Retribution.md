@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *May Yahweh reward you good* — 1 Samuel 24:17–19
+
+Saul states the account: *you have done good to me, whereas I have done evil to you*, with *gāmal* (24:17), the verb of
+Joseph's brothers' fear that he would *fully pay us back for all the evil which we did to him* (Genesis 50:15). He then
+leaves the repayment to Yahweh: *may Yahweh reward you good for that which you have done to me today*, *yəšallemḵā ṭôḇâ
+taḥaṯ hayyôm hazzeh* (24:19; WLC 24:20). *Šillēm … ṭôḇâ … taḥaṯ* is the vocabulary of *Why have you rewarded evil for
+good?* (Genesis 44:4), turned the other way. See [[David Spares Saul at En Gedi]] and
+[[Rewarding Evil for Good - A False Charge That Is Exactly True]]. Source: stored WEB 1 Samuel 23:29–24:22; Genesis 44:4; 50:15. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Those who honor me I will honor* — 1 Samuel 2:30
 
 *Those who honor me I will honor, and those who despise me will be cursed* (2:30). The retribution is
@@ -734,6 +743,7 @@ offense. It is also capped, at forty, for the sake of *"your brother"* (3). The 
 proportion run past the limit. See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deuteronomy 25.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:17–19; *done good … done evil*; *may Yahweh reward you good*.
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:30, 36; *those who honor me I will honor*; the fattened house begs bread.
 - [[The War Against Benjamin]] — Judges 20:37–48; Gibeah struck and burned, and then the tribe.
 - [[Shibboleth]] — Judges 12:4–5; *fugitives of Ephraim*, the insult turned back.

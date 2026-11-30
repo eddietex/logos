@@ -487,6 +487,23 @@ find you* is borne out by the enemy David had just driven from Keilah. See
 [[Strengthened in God - Jonathan at Horesh and David at Ziklag]] and
 [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]].
 
+[[David Spares Saul at En Gedi]] (23:29–24:22) turns the hunt around. David lives *in the strongholds of En Gedi*, and
+Saul, back from the Philistines, takes *three thousand chosen men* to seek him *on the rocks of the wild goats*
+(23:29–24:2). Saul goes into a cave by the sheep pens to relieve himself, and David and his men are *in the innermost
+parts of the cave* (24:3). The men say *Behold, the day of which Yahweh said to you, "Behold, I will deliver your enemy
+into your hand"*, a word the book has not recorded (24:4). David cuts off *the skirt of Saul's robe secretly*, the
+*kənap̄ hamməʿîl* that tore at Gilgal (15:27), and then *David's heart struck him*: *Yahweh forbid that I should do this
+thing to my lord, Yahweh's anointed, to stretch out my hand against him* (24:4–6). He follows Saul out, calls *My lord
+the king!*, bows to the ground, and holds up the piece of the robe: *my father … know and see that there is neither evil
+nor disobedience in my hand* (24:8–11). He leaves judgment and vengeance to Yahweh, *but my hand will not be on you*, and
+asks whom the king is chasing, *A dead dog? A flea?* (24:12–15). Saul answers *Is that your voice, my son David?*, weeps,
+and says *You are more righteous than I* and *I know that you will surely be king* (24:16–20), what Jonathan had said he
+knew (23:17). He asks David to swear not to *cut off my offspring after me*, with the verb of the cut skirt, and David
+swears; Saul goes home and David goes up to the stronghold (24:21–22). See
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]], and
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -548,7 +565,7 @@ merge, or reorder them freely.
 - [x] [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23
 - [x] [[David Saves Keilah]] — 1 Samuel 23:1–14
 - [x] [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28
-- [ ] David Spares Saul at En Gedi — 1 Samuel 23:29–24:22
+- [x] [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22
 - [ ] David, Nabal, and Abigail — 1 Samuel 25:1–44
 - [ ] David Spares Saul at the Hill of Hachilah — 1 Samuel 26:1–25
 - [ ] David Among the Philistines at Ziklag — 1 Samuel 27:1–28:2
@@ -754,6 +771,12 @@ merge, or reorder them freely.
 - [[Deception]] — *he deals very crafty* (23:22)
 - [[Providence]] — the Philistine raid as Saul's men surround David (23:26–28)
 - [[Names and Naming]] — *they called that place Sela Hammahlekoth* (23:28)
+- [[Kingship and Empire]] — *Yahweh's anointed*; *I know that you will surely be king* (24:6, 10, 20)
+- [[Guilt and Conscience]] — *David's heart struck him* (24:5)
+- [[Vengeance]] — *may Yahweh avenge me of you; but my hand will not be on you* (24:12)
+- [[Judgment]] — *May Yahweh therefore be judge, and give sentence between me and you* (24:12, 15)
+- [[Righteousness]] — *You are more righteous than I* (24:17)
+- [[Oaths and Vows]] — *Swear now therefore to me by Yahweh*; *David swore to Saul* (24:21–22)
 
 
 ## Key people
@@ -869,4 +892,5 @@ merge, or reorder them freely.
 - [[The Hill of Hachilah]] — *on the south of the desert*, where the Ziphites say David hides (23:19)
 - [[Maon]] and [[Arabah]] — *the wilderness of Maon, in the Arabah*, where Saul pursues David (23:24–25)
 - [[Sela Hammahlekoth]] — where Saul turns back for the Philistines (23:28)
+- [[En Gedi]] — *the strongholds of En Gedi*; the cave by the sheep pens where David spares Saul (23:29–24:22)
 

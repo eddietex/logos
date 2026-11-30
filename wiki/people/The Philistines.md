@@ -308,7 +308,7 @@ Samuel 23:5, 24–28; 31:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 
 ## Appears in
-
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:1; Saul *had returned from following the Philistines*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:27–28; *have made a raid on the land*; Saul called away from David.
 - [[David Saves Keilah]] — 1 Samuel 23:1–5; rob Keilah's threshing floors; struck by David *with a great slaughter*.
 - [[David Marries Michal]] — 1 Samuel 18:17–30; *let the hand of the Philistines be on him*; a hundred foreskins asked, two hundred taken.

@@ -13,6 +13,7 @@ tags: [connection]
 - **2 Samuel 24:10** (not yet stored) — *David's heart struck him after he had counted the people. David said to
   Yahweh, "I have sinned greatly in that which I have done. But now, Yahweh, put away, I beg you, the iniquity of
   your servant; for I have done very foolishly."* WEB checked at bible-api.com, 2026-11-18.
+- [[David Spares Saul at En Gedi]] — **1 Samuel 24:5** — *Afterward, David's heart struck him, because he had cut off Saul's skirt.*
 - **Genesis 31:28** — Laban to Jacob: *Now have you done foolishly.* Stored WEB. See
   [[Jacob's Flight from Laban]].
 
@@ -41,6 +42,13 @@ punishment falls on the people (2 Samuel 24, recalled, not checked).
 **Laban's use is the odd one.** Laban says it to the man who ran from him, not as a judgment from God but as a
 grievance, *you didn't allow me to kiss my sons and my daughters* (Genesis 31:28, stored WEB). He goes on to say God
 told him not to harm Jacob (31:29).
+
+**David's heart struck him, twice.** 2 Samuel 24:10 opens *David's heart struck him*, *wayyaḵ lēḇ-dāwiḏ ʾōṯô* (WLC), and
+the same clause is used of him at En Gedi after he cuts off the skirt of Saul's robe (1 Samuel 24:5; WLC 24:6). In the
+WLC files checked (Genesis–2 Samuel) the idiom, *heart* as subject of *nāḵâ* with the man as object, occurs only in these
+two verses, both in a chapter 24. At En Gedi the blow comes before any word from a prophet and over a deed that stopped
+short; at the census it comes before Gad arrives and over a deed done. Saul is not described this way at Gilgal or at
+Hachilah. See [[David Spares Saul at En Gedi]] and [[Guilt and Conscience]].
 
 ## Significance
 

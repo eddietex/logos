@@ -15,9 +15,9 @@ tags: [connection]
   and you, and between my offspring and your offspring, forever* (stored WEB).
 - **1 Samuel 23:16–18** — [[Jonathan Strengthens David at Horesh]] — *you will be king over Israel, and I will be next
   to you*; *They both made a covenant before Yahweh* (stored WEB).
-- **1 Samuel 24:20–22** — Saul at En Gedi: *Swear now therefore to me by Yahweh, that you will not cut off my offspring
-  after me, and that you will not destroy my name out of my father's house.* *David swore to Saul* (stored WEB; not yet
-  ingested).
+- **1 Samuel 24:20–22** — [[David Spares Saul at En Gedi]] — *Swear now therefore to me by Yahweh, that you will not cut off my
+  offspring after me, and that you will not destroy my name out of my father's house.* *David swore to Saul* (stored
+  WEB).
 - **2 Samuel 9:1–13** — David asks whether anyone is left of Saul's house so that he may show *the kindness of God*
   for Jonathan's sake, finds Jonathan's lame son Mephibosheth, restores Saul's land to him, and brings him to eat
   continually at the king's table (recalled, not checked; no 2 Samuel WEB stored).
@@ -71,6 +71,18 @@ Yahweh* (23:18, WLC); the first had been Jonathan's alone (18:3), and the second
 *ləmišneh*, *as second* (23:17, WLC). That place is never taken. Jonathan dies with his father on Gilboa (31:2), and
 what the covenant secures in the end is not Jonathan's second place but his son's seat at the king's table (2 Samuel 9,
 recalled). Horesh is the last time the two men meet.
+
+**Saul's oath, now ingested.** At En Gedi Saul's request follows his confession *I know that you will surely be king*
+(24:20), as Jonathan's had followed *May Yahweh be with you, as he has been with my father* (20:13). Jonathan's verb
+was *lōʾ-ṯaḵrîṯ*, *you shall not cut off* your kindness (20:15); Saul's is *ʾim-takrîṯ ʾeṯ-zarʿî*, *that you will not
+cut off my offspring* (24:21, WLC 24:22), the verb with which David had *cut off* the skirt of Saul's robe in the same
+chapter (24:4–5, 11). Saul also asks that David *not destroy my name out of my father's house*, *tašmîḏ ʾeṯ-šəmî*
+(WLC), the concern for a surviving name that the woman of Tekoa will voice (2 Samuel 14:7, WEB checked). The form of
+the request, *And now, swear to me by Yahweh*, is Abimelech's to Abraham and Rahab's to the spies; see
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]]. The oath David swears has no recorded terms beyond
+Saul's (24:22). The tension with 2 Samuel 21 noted above stands: there, the oath named is Jonathan's (21:7, WEB checked
+at bible-api.com, 2026-11-30), and seven of Saul's descendants are handed over (21:8–9, recalled beyond 21:8). See
+[[David Spares Saul at En Gedi]] and [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
 
 ## Significance
 

@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *David's heart struck him* — 1 Samuel 24:5
+
+David cuts off the skirt of Saul's robe, and *afterward, David's heart struck him, because he had cut off Saul's skirt*
+(24:5). *Wayyaḵ lēḇ-dāwiḏ ʾōṯô* (WLC 24:6) is the conscience as a blow from within, and in the WLC files checked
+(Genesis–2 Samuel) the idiom occurs once more, also of David, after the census: *David's heart struck him after he had
+counted the people* (2 Samuel 24:10, WEB checked). What struck him at En Gedi was a piece of cloth; the text does not
+say whether the offence was the indignity, the sign of the kingdom (15:27–28), or the first step toward killing. The
+guilty party of the chapter, by his own confession, is Saul: *I have done evil to you* (24:17). See [[David Spares Saul at En Gedi]] and
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB 1 Samuel 23:29–24:22; 15:27–28. 2 Samuel 24:10 checked
+at bible-api.com, 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *I am responsible* — 1 Samuel 22:22
 
 When Abiathar tells him that Saul has killed the priests of Nob, David answers: *I knew on that day, when Doeg the
@@ -252,6 +263,7 @@ who breaks such an oath unknowing. The people's verdict is not about guilt at al
 Leviticus 5:4; 1 Samuel 14:24–45.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:5; *David's heart struck him*, over the cut skirt.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:22; *I am responsible for the death of all the persons of your father's house*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:27, 43; Jonathan found by the lot for an oath he did not hear.
 

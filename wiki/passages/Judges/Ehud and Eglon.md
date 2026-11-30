@@ -221,7 +221,7 @@ English; WLC). There the WEB translates the idiom: *Saul went in to relieve hims
 WEB, checked against bible-api.com). In Judges 3:24 the WEB keeps it literal. The servants assume the
 king is using the latrine, and their embarrassment, *until they were ashamed* (*ʿad-bôš*, 25),
 gives Ehud the time he needs. The text says only that they *assumed* it; it does not say where Eglon
-died except *the upper room* and *the floor*.
+died except *the upper room* and *the floor*. See [[David Spares Saul at En Gedi]].
 
 **The key.** *Hammaptēaḥ* (25, WLC). They have a key; Ehud did not need one to lock the doors (23,
 *nāʿāl*). How he locked them from outside, or whether he went out some other way, depends on the two

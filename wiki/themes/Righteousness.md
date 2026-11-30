@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *You are more righteous than I* — 1 Samuel 24:17
+
+*Ṣaddîq ʾattâ mimmennî* (WLC 24:18): Saul's verdict on David after the cave, grounded in deeds, *you have done good to
+me, whereas I have done evil to you* (24:17). It is the comparison Judah made of Tamar, *ṣāḏəqâ mimmennî*, *She is more
+righteous than I* (Genesis 38:26), with the adjective for the verb. Both are spoken by the one with power over the
+other, on evidence the other produced: Judah's seal, cord, and staff, and the skirt of Saul's robe. David's later song
+gives the same pair of words from his side, *Yahweh rewarded me according to my righteousness*, *yiḡməlēnî … kəṣiḏqāṯî*
+(2 Samuel 22:21, WEB checked; WLC), with *gāmal*, Saul's verb for *done good* and *done evil*. See [[David Spares Saul at En Gedi]].
+Source: stored WEB 1 Samuel 23:29–24:22; Genesis 38:26. 2 Samuel 22:21 checked at bible-api.com, 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The calf and intercession — Deuteronomy 9:7–29
 
 The recollection of rebellion supplies the concrete evidence for the denial of merit in 9:4–6.
@@ -441,6 +451,7 @@ See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deu
 Samuel pleads with Israel *concerning all the righteous acts of Yahweh*, *ṣiḏqôṯ YHWH* (12:7, WLC), the phrase of Deborah's song (Judges 5:11). The plural means acts of deliverance: the exodus, and each judge sent when Israel cried (12:8–11). See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:17; *You are more righteous than I*, the comparison of Genesis 38:26.
 
 - [[Remember the Calf and Moses' Intercession]] — Deuteronomy 9:7–29.
 

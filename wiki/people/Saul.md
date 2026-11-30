@@ -493,6 +493,25 @@ from pursuing David, and went against the Philistines* (23:27–28), the work he
 Source: stored WEB Genesis 3:1; 1 Samuel 9:16; 15:3, 9, 13, 15; 23:15–28. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### *You are more righteous than I* — 1 Samuel 23:29–24:22
+
+Back from the Philistine raid, Saul takes *three thousand chosen men out of all Israel* to seek David *on the rocks of
+the wild goats* (24:1–2), and goes alone into a cave by the sheep pens to relieve himself (24:3), the idiom of Eglon in
+his upper room (Judges 3:24). David cuts off *the skirt of his robe*, the *kənap̄ hamməʿîl* that tore when he grabbed
+Samuel at Gilgal (15:27; 24:4). Outside, David calls him *my lord the king* and *my father* (24:8, 11). Saul's first words
+are *Is that your voice, my son David?*, and he *lifted up his voice, and wept* (24:16). He confesses: *You are more
+righteous than I; for you have done good to me, whereas I have done evil to you* (24:17), the comparison Judah made of
+Tamar (Genesis 38:26). He states the rule, *if a man finds his enemy, will he let him go away unharmed?*, and asks Yahweh
+to *reward you good* (24:19). Then he says what Jonathan said he knew: *I know that you will surely be king, and that the
+kingdom of Israel will be established in your hand* (24:20; 23:17). Like Abimelech before Abraham (Genesis 21:23), he
+asks an oath for his house: *Swear now therefore to me by Yahweh, that you will not cut off my offspring after me* (24:21).
+David swears, and *Saul went home* (24:22). The chapter does not say that anything he does changes; at 26:1–2 he goes
+down after David again. See [[David Spares Saul at En Gedi]] and
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]].
+
+Source: stored WEB Genesis 21:23; 38:26; Judges 3:24; 1 Samuel 15:27; 23:17; 24:1–22; 26:1–2. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -558,9 +577,13 @@ Source: stored WEB Genesis 3:1; 1 Samuel 9:16; 15:3, 9, 13, 15; 23:15–28. Hebr
   gives up when David escapes; seeks him every day in the wilderness of Ziph — 23:7–14.
 - Seeks David's life in the wilderness of Ziph; blesses the Ziphites who offer to deliver him up; pursues David in the
   wilderness of Maon until a Philistine raid calls him away at Sela Hammahlekoth — 23:15–28.
+- Seeks David at En Gedi with three thousand chosen men; spared in the cave, the skirt of his robe cut off; weeps;
+  *You are more righteous than I*; *I know that you will surely be king*; asks David's oath for his offspring; goes
+  home — 23:29–24:22.
 
 
 ## Appears in
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:1–22; the three thousand; the cave and the cut skirt; *Is that your voice, my son David?*; *You are more righteous than I*; *I know that you will surely be king*; the oath for his offspring.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; *the hand of Saul my father won't find you*; *You are blessed by Yahweh*; *he deals very crafty*; the chase on the mountain, called off by the Philistines.
 - [[David Saves Keilah]] — 1 Samuel 23:7–14; *God has delivered him into my hand*; musters the people to besiege Keilah; gives up; seeks David *every day*, *but God didn't deliver him into his hand*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–19; under the tamarisk with his spear; *fields and vineyards*; *all of you have conspired against me*; *You shall surely die, Ahimelech*; *Turn and attack the priests!*
@@ -624,6 +647,8 @@ Source: stored WEB Genesis 3:1; 1 Samuel 9:16; 15:3, 9, 13, 15; 23:15–28. Hebr
 - [[Goliath]] — the champion who calls Israel *servants to Saul* and defies its armies (17:8–10)
 - [[Pharaoh (of the Exodus)]] — the earlier king whose *I have sinned … please forgive my sin* he repeats (Exodus 10:16–17; 1 Samuel 15:24–25)
 - [[The Ziphites]] — who come up to him at Gibeah to offer David up, and whom he blesses (23:19–21)
+- [[Abimelech (of Abraham's time)]] — the earlier king who asked an oath for his descendants of the man God was with (Genesis 21:22–23)
+- [[Judah]] — whose *She is more righteous than I* (Genesis 38:26) Saul's confession resembles (24:17)
 
 
 ## Themes associated

@@ -368,7 +368,30 @@ escape. When he is next without anyone, at Ziklag, *David strengthened himself i
 
 Source: stored WEB 1 Samuel 23:15–28; 30:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *I will not stretch out my hand against my lord* — 1 Samuel 23:29–24:22
+
+From the strongholds of En Gedi David and his men hide *in the innermost parts of the cave* while Saul, hunting him with
+three thousand, comes in alone to relieve himself (23:29–24:3). His men call it *the day of which Yahweh said to you,
+"Behold, I will deliver your enemy into your hand"* (24:4). David cuts off *the skirt of Saul's robe secretly*, and then
+*David's heart struck him* (24:4–5), the idiom used once more of him, at the census (2 Samuel 24:10). *Yahweh forbid that
+I should do this thing to my lord, Yahweh's anointed, to stretch out my hand against him* (24:6). He *checked his men*
+and let Saul go (24:7). Then he speaks to Saul in the open for the first time since 18:18: *My lord the king!*, a bow to
+the ground, *my father*, and the skirt held up as proof of *neither evil nor disobedience in my hand* (24:8–11). He gives
+the case to Yahweh, *May Yahweh judge between me and you, and may Yahweh avenge me of you; but my hand will not be on
+you*, the words of Sarai's appeal (Genesis 16:5), and calls himself *A dead dog? A flea?* (24:12–15). Saul calls him *my
+son David*, declares him *more righteous than I*, and says *you will surely be king* (24:16–20). David swears not to cut
+off Saul's offspring, and goes back up to the stronghold (24:21–22). See [[David Spares Saul at En Gedi]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]], and
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]].
+
+Source: stored WEB Genesis 16:5; 1 Samuel 18:18; 23:29–24:22. 2 Samuel 24:10 checked at bible-api.com (WEB). Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 23:29–24:22 — spares Saul in the cave at En Gedi; cuts off the skirt of his robe and is struck in heart;
+  *I will not stretch out my hand against my lord*; called *more righteous* and told *you will surely be king*; swears
+  not to cut off Saul's offspring. [[David Spares Saul at En Gedi]]
 - 1 Samuel 23:15–28 — strengthened by Jonathan in the wilderness of Ziph, *you will be king over Israel*; a covenant
   *before Yahweh*; betrayed by the Ziphites; nearly surrounded by Saul in the wilderness of Maon; saved by a Philistine
   raid. [[Jonathan Strengthens David at Horesh]]
@@ -420,6 +443,7 @@ Source: stored WEB 1 Samuel 23:15–28; 30:6. Hebrew WLC (OpenScriptures morphhb
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22; in the cave; the skirt of the robe; *Yahweh's anointed*; *my father*; *May Yahweh judge between me and you*; *A dead dog? A flea?*; the oath to Saul.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–28; Jonathan *strengthened his hand in God*; *you will be king over Israel*; the covenant *before Yahweh*; the Ziphites' betrayal; the chase in Maon and the Philistine raid.
 - [[David Saves Keilah]] — 1 Samuel 23:1–14; *Shall I go and strike these Philistines?*; saves Keilah; *Bring the ephod here*; *I beg you, tell your servant*; into the wilderness of Ziph.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:6–23; absent from Saul's court, called *the son of Jesse*; Ahimelech's *faithful*; *I am responsible*; *you will be safe with me*.
@@ -478,3 +502,5 @@ Source: stored WEB 1 Samuel 23:15–28; 30:6. Hebrew WLC (OpenScriptures morphhb
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise
 - [[Covenant]] — the promise of 2 Samuel 7
 - [[Prayer]] — the inquiries at Keilah, all answered (23:2, 4, 10–12)
+- [[Vengeance]] — *may Yahweh avenge me of you; but my hand will not be on you* (24:12)
+- [[Guilt and Conscience]] — *David's heart struck him* (24:5)

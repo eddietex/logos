@@ -90,6 +90,17 @@ as withdrawing the Exodus duty to the enemy, which Deuteronomy does not repeal. 
 
 Source: stored WEB Deuteronomy 22:1–4; Exodus 23:4–5. Hebrew from WLC (morphhb), retrieved 2026-11-08.
 
+### *If a man finds his enemy* — 1 Samuel 24:19
+
+Saul, spared in the cave at En Gedi, states the expectation these laws work against: *For if a man finds his enemy, will
+he let him go away unharmed?*, literally *send him on a good road*, *wəšilləḥô bəḏereḵ ṭôḇâ* (24:19; WLC 24:20). Exodus
+23:4–5 assumes a man may *meet your enemy's ox* and requires him to bring it back; Proverbs 25:21–22 requires bread and
+water for an enemy and promises that *Yahweh will reward you*. Saul's next words are the proverb's: *may Yahweh reward
+you good for that which you have done to me today* (24:19). David's own reason is different from either law. He does not
+cite help owed to an enemy; he refuses because Saul is *Yahweh's anointed* (24:6, 10). See [[David Spares Saul at En Gedi]].
+Source: stored WEB Exodus 23:4–5; Proverbs 25:21–22; 1 Samuel 24:6, 10, 19. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Significance
 
 [[Compassion and Mercy]], [[Love]], and [[Strife and Peacemaking]] concern required actions toward

@@ -30004,3 +30004,62 @@ Micah 5:2's Hebrew, the readings of *Sela Hammahlekoth*, and the doublet view ar
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 23.29-24.22 — David Spares Saul at En Gedi
+
+Unattended run (`/ingest auto`). Created [[David Spares Saul at En Gedi]]; connections
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]], and
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]]. Revised [[1 Samuel]] (overview paragraph, box
+checked, key themes, key places); people [[David]], [[Saul]], [[David's Men]], and [[The Philistines]]; place
+[[En Gedi]] (its first narrated event; the not-yet-ingested note removed); themes [[Kingship and Empire]],
+[[Vengeance]], [[Judgment]], [[Righteousness]], [[Guilt and Conscience]], [[Compassion and Mercy]], [[Integrity]],
+[[Retribution]], [[Oaths and Vows]], [[Providence]], and [[The Wilderness]]; connections
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]] (new section on *kārat* and *kānāp̄*),
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]] (new section on Saul's oath),
+[[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]] (Psalm 54's superscription now checked),
+[[Rewarding Evil for Good - A False Charge That Is Exactly True]] (correction, below),
+[[His King and His Anointed - Hannah's Song and David's]],
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]] (new section, *David's heart struck him*),
+[[Help for an Enemy - Exodus 23, Proverbs 25, and Matthew 5]] (new section), and
+[[Wait for Yahweh - Proverbs 20.22 and the Refusal of Revenge]] (new section), with a see-also on
+[[A Living Dog and the Praise of the Dead]]. Forward references marked *not yet ingested* were pointed at the new page
+in [[Saul Rejected over Amalek]], [[Jonathan's Covenant and the Arrows]], [[Jonathan Strengthens David at Horesh]],
+[[The Cave of Adullam]], and [[Ehud and Eglon]]. Also `wiki/books/index.md` (40 / 47), People Index A-E (two rows
+revised) and N-Z (two revised), `wiki/places/index.md` (one revised), `wiki/themes/index.md` (eleven rows), Connections
+Index D-H (one new, four revised), I-N (one new, one revised), O-S (one new, one revised), and T-Z (three revised), and
+`wiki/index.md`. Frontmatter totals: 526 passages, 408 people, 627 places, 88 themes, 992 connections.
+
+Judgment calls: the boundary 23:29–24:22 stands; WEB 23:29 is WLC 24:1, and the WLC of chapter 24 runs one verse ahead
+of the WEB throughout. No new person or place pages: David's men are unnamed, and *the rocks of the wild goats*, *the
+sheep pens*, *the cave*, and *the stronghold* (24:2–3, 22) are descriptive and are recorded on [[En Gedi]]. Three new
+connections, for the threads the pericope opens most clearly: *stretch out my hand against Yahweh's anointed* (22:17;
+24:6, 10; 26:9–23; 2 Samuel 1:14–16; 19:21), *a dead dog* (17:43; 24:14; 2 Samuel 3:8; 9:8; 16:9; 2 Kings 8:13), and
+*wəʿattâ hiššāḇəʿâ lî* (Genesis 21:23; Joshua 2:12; 1 Samuel 24:21). Recorded on the pages without connections of their
+own: *mālōḵ timlōḵ* (Genesis 37:8; 1 Samuel 24:20, its only two uses with *mālaḵ* in Genesis–2 Samuel); *ṣaddîq …
+mimmennî* (Genesis 38:26); *yišpōṭ yhwh bênî ûḇênêḵā* (Genesis 16:5); *ḥûs* unnegated (Deuteronomy 19:13, 21; 25:12);
+*ṣāḏâ* (Exodus 21:13); *šāsaʿ* (Judges 14:6; Leviticus 1:17); *kārat* across 1 Samuel. *David's heart struck him* (24:5;
+2 Samuel 24:10, the idiom's only two uses in the files checked) was added to the existing *You Have Done Foolishly*
+connection rather than given its own.
+
+Correction flagged: [[Rewarding Evil for Good - A False Charge That Is Exactly True]] read 24:17 as the *šillēm rāʿâ
+taḥat ṭôḇâ* idiom spoken in reverse. The WLC has *gāmal* at 24:17 (WLC 24:18); the idiom's own *šillēm … ṭôḇâ … taḥaṯ*
+comes at 24:19 (WLC 24:20), with Yahweh as subject. The page's original wording is kept and a dated correction section
+added beneath it, so both claims and their sources are visible.
+
+Recorded, not resolved: the unrecorded word of Yahweh the men cite at 24:4; why David's heart struck him; *šāsaʿ* as
+*checked* or *tore into*; the attestation of *the proverb of the ancients*; which cave Psalms 57 and 142 mean (their
+superscriptions checked in the WLC); David's oath against 2 Samuel 21 (recalled); the doublet view of chapters 24 and 26
+(recalled).
+
+Sources: 1 Samuel 23:29–24:22 from stored WEB, with the not-yet-ingested 1 Samuel 25:21–34; 26:1–25; 28:17; 30:4, 15;
+31:9. Comparisons from stored WEB Genesis–Ruth and 1 Samuel as cited on the passage page. Hebrew from the WLC
+(OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`, `Num`, `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `Ps`, and
+`Prov`; occurrence claims are scoped on each page to the files they cover. 2 Samuel 1:10, 14–16; 3:8; 9:1–8; 14:7;
+16:5–11; 19:21; 21:7–8; 22:21; 24:10; 2 Kings 8:13; Psalm 35:12; 57:1–4; 105:15; 142:1–7; and Romans 12:19 checked at
+bible-api.com (`translation=web`), 2026-11-30.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port: no wrapped links, no dangling links, baseline 53
+not-yet-started books.

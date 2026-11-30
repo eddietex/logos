@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Neither evil nor disobedience in my hand* — 1 Samuel 24:11
+
+David holds up the piece of the robe as evidence: *in that I cut off the skirt of your robe, and didn't kill you, know
+and see that there is neither evil nor disobedience in my hand, and I have not sinned against you* (24:11). *Pešaʿ*,
+*disobedience*, is rebellion against an overlord, the conspiracy Saul had charged at the tamarisk (22:8, 13). The proof
+of innocence is the evidence of an act not done. Samuel had made the same kind of audit of his own hands, *Whose ox have I
+taken?* (12:3). See [[David Spares Saul at En Gedi]]. Source: stored WEB 1 Samuel 23:29–24:22; 12:3; 22:8, 13. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Truly and righteously — Judges 9:16, 19
 
 Jotham's test of Shechem is *beʾĕmet ûbətāmîm*, which WEB renders *truly and righteously*. *Tāmîm* is
@@ -284,6 +292,7 @@ unrighteously, are an abomination to Yahweh"* (15–16). See [[Justice, Family D
 Samuel ends his judgeship by asking for an audit: *Witness against me before Yahweh, and before his anointed. Whose ox have I taken? Whose donkey have I taken? Whom have I defrauded? Whom have I oppressed? Of whose hand have I taken a ransom to make me blind my eyes? I will restore it to you* (12:3). The people clear him, and Yahweh and the king are named witnesses (12:4–5). It answers both his sons, who *took bribes* (8:3), and the king who *will take* (8:11–17). Moses made a similar defence, *I have not taken one donkey from them* (Numbers 16:15). See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:11; *neither evil nor disobedience in my hand*, proved by the skirt.
 - [[Jotham's Fable]] — Judges 9:16, 19; *truly and righteously*, Joshua's pair turned on Shechem.
 
 - [[The People Answer Amen to the Curses]] — Deuteronomy 27:11–26.

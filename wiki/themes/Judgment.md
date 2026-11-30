@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *May Yahweh judge between me and you* — 1 Samuel 24:12, 15
+
+David turns his speech to Saul into a case at law: *May Yahweh therefore be judge, and give sentence between me and you,
+and see, and plead my cause, and deliver me out of your hand* (24:15). *Dayyān*, *judge*, occurs in the WLC files checked
+(Genesis–2 Samuel) only here; *rîḇ* is the lawsuit; and *wəyišpəṭēnî miyyāḏeḵā*, *may he judge me out of your hand*, makes
+the verdict and the rescue one act. *Yišpōṭ yhwh bênî ûḇênêḵā* (24:12, WLC) is the formula of Sarai to Abram (Genesis
+16:5), and Jephthah appealed to *Yahweh the Judge* (Judges 11:27). The accused gives his own verdict before Yahweh
+does: *You are more righteous than I* (24:17). See [[David Spares Saul at En Gedi]]. Source: stored WEB 1 Samuel 23:29–24:22; Genesis 16:5; Judges 11:27.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The house of Eli at Nob — 1 Samuel 22:16–20
 
 *You shall surely die, Ahimelech, you, and all your father's house* (22:16). Saul pronounces it without inquiry of
@@ -1214,6 +1224,7 @@ reversed by confession (24–26) or by Samuel's night of crying to Yahweh (11). 
 Source: stored WEB 1 Samuel 13:13–14; 15:1–35. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:12, 15; *May Yahweh judge between me and you*; *plead my cause*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:16–20; Saul's sentence on Ahimelech and *all your father's house*; one son left.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2–3, 23–28, 33; the ban on Amalek and the rejection of Saul.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:19; the men of Beth Shemesh struck for looking into the ark.

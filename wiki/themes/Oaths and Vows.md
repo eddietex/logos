@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Swear now therefore to me by Yahweh* — 1 Samuel 24:21–22
+
+Saul, having said *I know that you will surely be king*, asks David for an oath: *that you will not cut off my offspring
+after me, and that you will not destroy my name out of my father's house*. *David swore to Saul* (24:21–22). The form,
+*wəʿattâ hiššāḇəʿâ llî ḇayhwh* (WLC), is Abimelech's to Abraham (Genesis 21:23) and Rahab's to the spies (Joshua 2:12),
+each asked of the one whose future the asker has just acknowledged. The oath's terms are Saul's alone; its keeping is a
+question for 2 Samuel 21 (recalled, not checked). See [[David Spares Saul at En Gedi]] and
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]]. Source: stored WEB 1 Samuel 23:29–24:22; Genesis 21:23; Joshua 2:12.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Yahweh's oath, and Eli's on Samuel — 1 Samuel 3:14, 17
 
 Two oaths in one chapter. Yahweh's: *Therefore I have sworn to the house of Eli, that the iniquity of
@@ -665,6 +675,7 @@ is kept across generations (2 Samuel 9; 21:7, recalled, not checked). See [[Jona
 20:3, 13, 17, 21, 42.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:21–22; *Swear now therefore to me by Yahweh*; *David swore to Saul*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:3, 13, 17, 21, 42; doubled life oath, self-curse oath, and perpetual oath *in Yahweh's name* between both houses.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:6; Saul's *As Yahweh lives, he shall not be put to death*, broken by 19:10.
 - [[Jonathan Loves David]] — 1 Samuel 17:55; Abner's *As your soul lives, O king, I can't tell*.

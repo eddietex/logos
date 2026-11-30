@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh had delivered you today into my hand* — 1 Samuel 24:4, 10, 18
+
+The claim of Keilah comes back three times. David's men: *the day of which Yahweh said to you, "Behold, I will deliver
+your enemy into your hand"* (24:4). David: *Yahweh had delivered you today into my hand in the cave* (24:10). Saul:
+*when Yahweh had delivered me up into your hand, you didn't kill me* (24:18). No one disputes that it was Yahweh's doing;
+the chapter's question is what the one handed an enemy should do with him. Saul's own *God has delivered him into my
+hand* (23:7) was wrong; at En Gedi the same reading is right and is refused. See [[David Spares Saul at En Gedi]] and
+[[Delivered Up - Saul's Claim at Keilah and the Hand of God]]. Source: stored WEB 1 Samuel 23:29–24:22; 23:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The raid on the land — 1 Samuel 23:26–28
 
 Saul's men are *surrounding David and his men to take them* when *a messenger came to Saul*: *the Philistines have
@@ -627,6 +636,7 @@ oath as not binding. See [[Saul's Rash Oath]] and [[Taken by Lot - Achan, Saul, 
 Joshua 7:14–18; 1 Samuel 10:20–22; 14:38–45.
 
 ## Key passages
+- [[David Spares Saul at En Gedi]] — 1 Samuel 24:4, 10, 18; *Yahweh had delivered you today into my hand*, accepted and not acted on.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:26–28; the Philistine raid at the moment of encirclement.
 - [[David Saves Keilah]] — 1 Samuel 23:7, 14; *God has delivered him into my hand*, and *God didn't deliver him into his hand*.
 - [[The Cave of Adullam]] — 1 Samuel 22:3; *until I know what God will do for me*.

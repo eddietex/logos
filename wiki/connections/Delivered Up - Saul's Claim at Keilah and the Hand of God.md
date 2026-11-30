@@ -16,8 +16,9 @@ tags: [connection]
 - [[David Saves Keilah]] — **1 Samuel 23:14** — *Saul sought him every day, but God didn't deliver him into his hand.*
 - [[Jonathan Strengthens David at Horesh]] — **1 Samuel 23:20** — the Ziphites: *our part will be to deliver him up
   into the king's hand*.
-- **1 Samuel 24:4, 18** — David's men: *I will deliver your enemy into your hand*; Saul: *when Yahweh had delivered me
-  up into your hand, you didn't kill me* *(stored WEB; not yet ingested)*.
+- [[David Spares Saul at En Gedi]] — **1 Samuel 24:4, 10, 18** — David's men: *I will deliver your enemy into your hand*; David: *Yahweh had
+  delivered you today into my hand in the cave*; Saul: *when Yahweh had delivered me up into your hand, you didn't kill
+  me*.
 - **1 Samuel 26:8** — Abishai: *God has delivered up your enemy into your hand today* *(stored WEB; not yet ingested)*.
 - **1 Samuel 30:15** — the Egyptian: *not deliver me up into the hands of my master* *(stored WEB; not yet ingested)*.
 
@@ -49,8 +50,8 @@ Then Saul himself, at En Gedi, confesses *Yahweh had delivered me up into your h
 claim Saul made about David at Keilah comes back to him as a confession about himself.
 
 **What the texts do not say.** The narrator does not tell the reader that Saul's reading at Keilah was impious or that
-Abishai's at Hachilah was. He reports the outcome: God *didn't deliver him into his hand* (23:14), and David will not *stretch out my hand against him, since he is Yahweh's anointed* (24:6, stored WEB; not
-yet ingested).
+Abishai's at Hachilah was. He reports the outcome: God *didn't deliver him into his hand* (23:14), and David will not *stretch out my hand against him, since he is Yahweh's anointed* (24:6; see [[David Spares Saul at En Gedi]] and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]).
 
 ## Significance
 

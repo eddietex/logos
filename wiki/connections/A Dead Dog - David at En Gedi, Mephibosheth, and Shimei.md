@@ -1,0 +1,73 @@
+---
+type: connection
+subtype: idiom
+tags: [connection]
+---
+# A Dead Dog - David at En Gedi, Mephibosheth, and Shimei
+
+## Passages involved
+
+- [[David Kills Goliath]] — **1 Samuel 17:43** — *The Philistine said to David, "Am I a dog, that you come to me with
+  sticks?"*
+- [[David Spares Saul at En Gedi]] — **1 Samuel 24:14** — *Against whom has the king of Israel come out? Whom do you
+  pursue? A dead dog? A flea?*
+- **1 Samuel 26:20** — *the king of Israel has come out to seek a flea, as when one hunts a partridge in the mountains*
+  *(stored WEB; not yet ingested)*.
+- **2 Samuel 3:8** — Abner to Ishbosheth: *Am I a dog's head that belongs to Judah?* *(WEB checked at bible-api.com,
+  2026-11-30; not yet ingested)*.
+- **2 Samuel 9:8** — Mephibosheth to David: *What is your servant, that you should look at such a dead dog as I am?*
+  *(WEB checked; not yet ingested)*.
+- **2 Samuel 16:9** — Abishai of Shimei: *Why should this dead dog curse my lord the king? Please let me go over and take
+  off his head.* *(WEB checked; not yet ingested)*.
+- **2 Kings 8:13** — Hazael to Elisha: *But what is your servant, who is but a dog, that he could do this great thing?*
+  *(WEB checked; not yet ingested)*.
+- [[A Living Dog and the Praise of the Dead]] — **Ecclesiastes 9:4** — *a living dog is better than a dead lion*.
+
+## Analysis
+
+**The phrase.** *Keleḇ mēṯ*, *a dead dog*, is the lowest thing a speaker can name. In the WLC of 1 and 2 Samuel
+*keleḇ*, *dog*, occurs only at 1 Samuel 17:43; 24:14 (WLC 24:15); 2 Samuel 3:8; 9:8; and 16:9. *Keleḇ mēṯ* occurs in
+the WLC files checked (Genesis through 2 Samuel, and Psalms) only at 1 Samuel 24:14, 2 Samuel 9:8, and 2 Samuel 16:9.
+It is used two ways: of oneself, as abasement before someone greater, and of someone else, as contempt.
+
+| | speaker | of whom | before whom | use |
+|---|---|---|---|---|
+| 1 Samuel 17:43 | Goliath | himself, indignant | David | *Am I a dog …?*, refused |
+| 1 Samuel 24:14 | David | himself | Saul | *A dead dog? A flea?*, abasement |
+| 2 Samuel 3:8 | Abner | himself, indignant | Ishbosheth | *Am I a dog's head …?*, refused |
+| 2 Samuel 9:8 | Mephibosheth | himself | David | *such a dead dog as I am*, abasement |
+| 2 Samuel 16:9 | Abishai | Shimei | David | *this dead dog*, contempt |
+| 2 Kings 8:13 | Hazael | himself | Elisha | *who is but a dog*, abasement |
+
+**Saul's house on both sides.** Every use after Goliath's is spoken by, to, or about the house of Saul. David uses it of
+himself before Saul. Abner, Saul's commander and kinsman, refuses it before Saul's son. Mephibosheth, Saul's grandson,
+uses it of himself before David, the man who once used it before his grandfather. Shimei, *a man of the family of Saul's
+house* (2 Samuel 16:5, WEB checked), is called it by Abishai. The phrase passes from the fugitive before the king, to
+the king's heirs before the new king.
+
+**David's use is an argument.** At En Gedi the phrase is not only humility. David asks *Against whom has the king of
+Israel come out?*: a king with three thousand chosen men (24:2) is chasing something not worth chasing. At Hachilah he
+repeats the *flea* and adds *as when one hunts a partridge in the mountains* (26:20). In the WLC files checked,
+*parʿōš*, *flea*, occurs only in these two verses.
+
+**The restraint repeats with Shimei.** When Abishai calls Shimei *this dead dog* and asks to *take off his head*, David
+refuses him: *Leave him alone, and let him curse; for Yahweh has invited him* (2 Samuel 16:9–11, WEB checked). It is the
+same Abishai who at Hachilah asked to strike Saul (26:8), and David refuses him with the same kind of reason, that the
+matter is Yahweh's. David also says *my son … seeks my life* (16:11), the words he had used of Saul (20:1; 24:11).
+
+**Hazael.** The last use in the table pairs the dog with the kingdom: Hazael calls himself *but a dog*, and Elisha
+answers *you will be king over Syria* (2 Kings 8:13, WEB checked). At En Gedi the self-styled dead dog is told by Saul
+*you will surely be king* (24:20). The wiki notes the pattern and does not claim that Kings alludes to Samuel.
+
+## Significance
+
+The phrase gives the reader a measure of how the positions reverse. At En Gedi David is the dead dog and Saul the king;
+in 2 Samuel the king is David, and the man who calls himself a dead dog before him is Saul's grandson, whom David seats
+at his table for Jonathan's sake (2 Samuel 9:7). The idiom of abasement is kept, and the speakers change places. See
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[A Living Dog and the Praise of the Dead]], [[David]], and [[Saul]].
+
+**Sources.** Stored WEB 1 Samuel 17:43; 20:1; 24:2, 11, 14, 20; 26:8, 20; Ecclesiastes 9:4. 2 Samuel 3:8; 9:1–8;
+16:5–11; and 2 Kings 8:13 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `2Sam` and `Ps`; occurrence claims cover those files only.
