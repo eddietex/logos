@@ -30566,3 +30566,51 @@ checked 2026-11-30; occurrence claims cover those files only. The Septuagint of 
 proposed emendations of 1:21, the meaning of *Jashar* as a title, and the readings of 1:26 are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-11-30] ingest | 2 Samuel 2.1-7 — David Anointed King over Judah
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its third pericope, 2 Samuel 2:1–7, as
+[[David Anointed King over Judah]]: David's inquiry (*Shall I go up?* … *To Hebron*), the going up with his two wives and
+his men *every man with his household*, the anointing by *the men of Judah* over *the house of Judah*, and the message
+to Jabesh Gilead (*Blessed are you by Yahweh*; *this kindness to your lord*; *loving kindness and truth*; *Saul your lord
+is dead*). Book status now `in-progress` (3 / 43).
+
+Created two connections: [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]] (Samuel at
+Bethlehem, the men of Judah at Hebron, the elders of Israel at Hebron; each wider than the last, oil named only at the
+first) and [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]] (*ḥesed* with *qāḇar* only at
+Genesis 47:29 and 2 Samuel 2:5; *yaʿaś YHWH ʿimmāḵem ḥesed* only at Ruth 1:8 and 2 Samuel 2:6, in the WLC files checked).
+
+Revised: connections [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]],
+[[Who Shall Go Up First - Judges 1.1-2 and 20.18]],
+[[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]],
+[[Caleb and Hebron - Numbers 13, Joshua 14-15, and Judges 1]] (*ʾānâ* with *ʿālâ* only at Deuteronomy 1:28 and
+2 Samuel 2:1), [[Put Your Hand Under My Thigh]] (*ḥesed wəʾĕmeṯ* occurrences),
+[[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]], and
+[[A Blessing for You - The Gift Called Berakah]] (forward references pointed at the new page). People: [[David]],
+[[Saul]], [[Judah]], [[Ahinoam (of Jezreel)]], [[Abigail (wife of David)]], [[Nabal]], [[David's Men]]. Places:
+[[Hebron]], [[Jabesh Gilead]], [[Jezreel (Judah)]], [[Carmel (Judah)]]. Themes: [[Kingship and Empire]], [[Prayer]],
+[[Blessing]], [[Favor and Grace]], [[Burial and the Grave]]. Passages, with forward references or cross-references
+pointed at the new page: [[The Death of Saul and His Sons]], [[David's Lament for Saul and Jonathan]],
+[[David Recovers the Captives of Ziklag]], [[David Saves Keilah]], [[Samuel Anoints David]],
+[[Saul Rescues Jabesh Gilead]], [[Jonathan Strengthens David at Horesh]], [[Ruth Clings to Naomi]], and
+[[Joseph and the Famine]]. Also updated `wiki/books/index.md`, People Index A-E (four rows), F-M (one), N-Z (two),
+`wiki/places/index.md` (four rows), `wiki/themes/index.md` (five rows), Connections Index A-C (one new, three revised),
+I-N (one new, one revised), O-S (two revised), T-Z (one revised), and `wiki/index.md`. Frontmatter totals: 536
+passages, 425 people, 637 places, 88 themes, 1014 connections; 14 books started, 13 complete.
+
+Judgment calls: the boundary stands as planned (2:1–7; 2:8 turns to Abner and Ishbosheth). The men of Jabesh and David's
+messengers get no person page; they are recorded on [[Jabesh Gilead]]. [[Favor and Grace]] carries the *ḥesed* thread,
+as it already discussed *ḥesed wəʾĕmeṯ*; no separate theme page was created. No new person or place page was needed. No
+contradiction against an existing page needed flagging. Pre-existing malformed index rows were left as found: the
+[[Judah]] row in People Index F-M has four cells, and the [[Caleb and Hebron - Numbers 13, Joshua 14-15, and Judges 1]]
+row in Connections Index A-C is missing the pipe after its type; the new links were appended to their last cells.
+
+Recorded, not resolved: how David inquired (no ephod named); who poured the oil at Hebron; whether the message to Jabesh
+is gratitude, diplomacy, or both; what reward David sent; and whether the report about Jabesh came after the anointing
+or the narrator placed it there.
+
+Sources: 2 Samuel 2:1–7 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, and `2Sam`,
+checked 2026-11-30; occurrence claims cover those files only.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

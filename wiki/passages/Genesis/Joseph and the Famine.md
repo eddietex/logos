@@ -453,6 +453,8 @@ records the vocabulary and declines the identification. See
 - [[A Stranger and a Foreigner - The Sojourner's Confession]] — **Jacob called his life a
   *pilgrimage* at 47:9 and proves he meant it at 47:29**, by refusing a grave in the only country
   that ever gave him a deed
+- [[David Anointed King over Judah]] (2 Samuel 2:5–6) — *ḥesed* and burial —
+  [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]
 
 ## Notes
 

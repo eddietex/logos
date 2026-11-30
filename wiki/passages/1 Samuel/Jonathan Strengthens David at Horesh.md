@@ -237,6 +237,8 @@ would-be second, dies (31:2).
 - Psalm 54 — the Ziphites, by its superscription (recalled, not checked; not yet ingested)
 - Micah 5:2 — *small among the clans of Judah* (checked at bible-api.com; not yet ingested)
 - [[The Death of Saul and His Sons]] (1 Samuel 31:2) — Jonathan dies on Gilboa
+- [[David Anointed King over Judah]] (2 Samuel 2:5, 7) — *Blessed are you by Yahweh*, Saul's words to the Ziphites, in
+  David's mouth to Jabesh; *let your hands be strong*
 
 ## Notes
 

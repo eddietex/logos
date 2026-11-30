@@ -7,6 +7,13 @@ tags: [person]
 
 ## Overview
 
+### Up to Hebron — 2 Samuel 2:2
+
+*So David went up there with his two wives, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite* (2:2).
+She is still named second and still named by her dead husband. [[Nabal]] *was of the house of Caleb* (1 Samuel 25:3), and
+[[Hebron]] was Caleb's inheritance (Joshua 14:13–14); the text does not connect the two. See
+[[David Anointed King over Judah]]. Source: stored WEB Joshua 14:13–14; 1 Samuel 25:3; 2 Samuel 2:2.
+
 ### Taken captive at Ziklag — 1 Samuel 30:5, 18
 
 When the Amalekites burn Ziklag, *David's two wives were taken captive, Ahinoam the Jezreelitess, and Abigail the wife
@@ -80,10 +87,11 @@ morphhb), 2026-11-30.
 - Lives with David at Gath (and Ziklag) as *Abigail the Carmelitess, Nabal's wife* — 1 Samuel 27:3,
   [[David Among the Philistines at Ziklag]].
 - Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18, [[David Recovers the Captives of Ziklag]].
-- Goes up to Hebron and bears David's second son, Chileab / Daniel — 2 Samuel 2:2; 3:3; 1 Chronicles 3:1 *(not yet
-  ingested)*.
+- Goes up with David to Hebron — 2 Samuel 2:2, [[David Anointed King over Judah]].
+- Bears David's second son, Chileab / Daniel — 2 Samuel 3:3; 1 Chronicles 3:1 *(not yet ingested)*.
 
 ## Appears in
+- [[David Anointed King over Judah]] — 2 Samuel 2:2; *Abigail the wife of Nabal the Carmelite*, goes up with David to Hebron.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5, 18; *Abigail the wife of Nabal the Carmelite*, taken captive and rescued.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *Abigail the Carmelitess, Nabal's wife*, living with David
   at Gath.

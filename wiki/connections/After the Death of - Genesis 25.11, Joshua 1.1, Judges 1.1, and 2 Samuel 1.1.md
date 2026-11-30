@@ -49,7 +49,7 @@ only when David asks for it, in the next chapter.
 **Going up, and Judah.** Judges and 2 Samuel go on the same way. After the death, someone *asked of Yahweh* (*wayyišʾălû
 … ḇayhwh*, Judges 1:1; *wayyišʾal dāwiḏ bayhwh*, 2 Samuel 2:1, WLC) about *going up*, *ʿālâ*: *Who should go up for us?*
 and *Shall I go up?* Both times the answer points to Judah: *Judah shall go up* (Judges 1:2), and David is sent to
-Hebron, where *the men of Judah* anoint him (2 Samuel 2:1–4, stored WEB; not yet ingested). In Judges the death is of a
+Hebron, where *the men of Judah* anoint him (2 Samuel 2:1–4; see [[David Anointed King over Judah]]). In Judges the death is of a
 leader with no successor; in 2 Samuel it is of a king whose successor has already been anointed by Samuel (1 Samuel
 16:13) and now has to be made king by men.
 

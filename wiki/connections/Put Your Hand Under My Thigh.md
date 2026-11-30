@@ -102,3 +102,12 @@ It also marks the two moments Genesis chooses to end a patriarch on. **Abraham's
 administering this oath** — he does not appear again in the book after 24:9 except to die — and
 Jacob's, nearly, is the same. Neither man lives to see either oath kept; both are kept. See
 [[Oaths and Vows]].
+
+### *Ḥesed wəʾĕmeṯ* in 2 Samuel 2:6
+
+The pair returns in David's message to the men of Jabesh Gilead who buried Saul: *Now may Yahweh show loving kindness
+and truth to you* (2 Samuel 2:6, WLC *ḥesed wəʾĕmeṯ*). In the WLC files checked (Genesis through 2 Samuel, with Ruth) it
+occurs at Genesis 24:27, 49; 32:10 (WLC 32:11); 47:29; Exodus 34:6; Joshua 2:12, 14; 2 Samuel 2:6; and 15:20. Genesis
+47:29 and 2 Samuel 2:5–6 are the two where it is tied to a burial. See [[David Anointed King over Judah]] and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]].
+Source: stored WEB Genesis 47:29; 2 Samuel 2:5–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

@@ -546,7 +546,27 @@ Achish's man (27:2–5). See [[David's Lament for Saul and Jonathan]],
 
 Source: stored WEB 1 Samuel 16:23; 27:2–5; 28:15; 2 Samuel 1:17–27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### King over the house of Judah — 2 Samuel 2:1–7
+
+*After this, David inquired of Yahweh*: *Shall I go up into any of the cities of Judah?* … *Where shall I go up?* The
+answers are *Go up* and *To Hebron* (2:1). He goes up with [[Ahinoam (of Jezreel)]] and [[Abigail (wife of David)]] and
+brings up his men, *every man with his household*, the phrase that took them to Gath (1 Samuel 27:3; 2 Samuel 2:3, WLC
+*ʾîš ûḇêṯô*). *The men of Judah came, and there they anointed David king over the house of Judah* (2:4). It is his second
+anointing: Samuel's at Bethlehem named no office (1 Samuel 16:13); the elders of Israel will make the third (5:3, stored
+WEB; not yet ingested). His first act as king is a message to [[Jabesh Gilead]], whose men buried Saul: *Blessed are you
+by Yahweh, that you have shown this kindness to your lord, even to Saul* (2:5), the plural blessing Saul spoke to the
+Ziphites who offered to hand David over (1 Samuel 23:21, WLC *bərûḵîm ʾattem laYHWH*). He wishes them Yahweh's *loving
+kindness and truth*, promises his own reward, and closes with *Saul your lord is dead, and also the house of Judah have
+anointed me king over them* (2:6–7). The text does not say whether the message is gratitude, an invitation, or both. See
+[[David Anointed King over Judah]],
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]], and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]].
+
+Source: stored WEB 1 Samuel 16:13; 23:21; 27:3; 2 Samuel 2:1–7; 5:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 2 Samuel 2:1–7 — inquires of Yahweh and is sent to Hebron; anointed king over the house of Judah; blesses the men of
+  Jabesh Gilead for burying Saul. [[David Anointed King over Judah]]
 - 2 Samuel 1:17–27 — laments Saul and Jonathan; orders the song taught to Judah; *my brother Jonathan*.
   [[David's Lament for Saul and Jonathan]]
 - 2 Samuel 1:1–16 — hears of Saul's death from an Amalekite at Ziklag; tears his clothes and fasts; has the
@@ -624,6 +644,8 @@ Source: stored WEB 1 Samuel 16:23; 27:2–5; 28:15; 2 Samuel 1:17–27. Hebrew W
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Anointed King over Judah]] — 2 Samuel 2:1–7; *Shall I go up?* … *To Hebron*; anointed by the men of Judah;
+  *Blessed are you by Yahweh* to Jabesh Gilead; *Saul your lord is dead*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the *qînâ*; *How the mighty have fallen!*; *Don't tell it in Gath*;
   *my brother Jonathan … passing the love of women*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:1–16; at Ziklag; *How did it go?*; the Amalekite's story and the crown;

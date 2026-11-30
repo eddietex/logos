@@ -70,3 +70,14 @@ leaves a remnant at Gaza, Gath, and Ashdod. See [[The Nephilim and the Giants of
 - Caleb's one sentence in Numbers 13:30 is answered by Joshua 14–15 in fact. He was able.
 - Hebron is already the wiki's place of the promise, through [[Abram and Lot Separate]] and
   [[Machpelah]], so the one man who wanted to go up received the town where the fathers were buried.
+
+### 2 Samuel 2:1–4 — *Where shall I go up?*
+
+At Kadesh Israel refused to go up: *Where are we going up? Our brothers have made our heart melt, saying … we have seen
+the sons of the Anakim there!* (Deuteronomy 1:28). The sons of Anak were at Hebron (Numbers 13:22), and Caleb, who had
+said *Let's go up at once* (13:30), was given it (Joshua 14:13–14). David asks Yahweh *Where shall I go up?*, *ʾānâ
+ʾeʿĕleh*, and is told *To Hebron* (2 Samuel 2:1). In the WLC files checked, *ʾānâ* with *ʿālâ* occurs only at Deuteronomy
+1:28 and 2 Samuel 2:1. Abigail, the widow of Nabal, who *was of the house of Caleb* (1 Samuel 25:3), goes up with him
+(2:2). The men of Judah anoint David king in Caleb's city (2:4). See [[David Anointed King over Judah]].
+Sources: stored WEB Numbers 13:22, 30; Deuteronomy 1:28; Joshua 14:13–14; 1 Samuel 25:3; 2 Samuel 2:1–4. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.

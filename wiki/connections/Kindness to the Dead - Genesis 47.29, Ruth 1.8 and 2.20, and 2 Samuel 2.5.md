@@ -1,0 +1,70 @@
+---
+type: connection
+subtype: verbal-parallel
+tags: [connection]
+---
+# Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5
+
+## Passages involved
+
+- [[Joseph and the Famine]] — **Genesis 47:29** — *deal kindly and truly with me. Please don't bury me in Egypt*
+- [[Ruth Clings to Naomi]] — **Ruth 1:8** — *May Yahweh deal kindly with you, as you have dealt with the dead, and with
+  me.*
+- [[Ruth Gleans in the Field of Boaz]] — **Ruth 2:20** — *May he be blessed by Yahweh, who has not abandoned his kindness
+  to the living and to the dead.*
+- [[David Anointed King over Judah]] — **2 Samuel 2:5–6** — *Blessed are you by Yahweh, that you have shown this kindness
+  to your lord, even to Saul, and have buried him. Now may Yahweh show loving kindness and truth to you.*
+- Compare **Ruth 3:10** — *You are blessed by Yahweh, my daughter. You have shown more kindness in the latter end than at
+  the beginning* — [[Ruth at the Threshing Floor]]
+
+## Analysis
+
+**Ḥesed owed to someone who cannot repay it.** *Ḥesed* is the loyalty owed inside a relationship. In these four places
+it is shown to the dead, or asked of the living on the dead's behalf (Hebrew WLC):
+
+| | who shows it | to whom | what is done | who will repay |
+|---|---|---|---|---|
+| Genesis 47:29 | Joseph (asked) | Jacob, about to die | carry him out of Egypt and bury him | — |
+| Ruth 1:8 | Orpah and Ruth | *the dead*, *hammēṯîm*, and Naomi | not stated | *May Yahweh deal kindly with you* |
+| Ruth 2:20 | Yahweh (or Boaz; see below) | *the living and … the dead* | Boaz's kindness to Ruth | — |
+| 2 Samuel 2:5–6 | the men of Jabesh Gilead | Saul, *your lord* | *and have buried him* | *May Yahweh … I also will reward you* |
+
+**The burial verb.** In the WLC files checked (Genesis through 2 Samuel, with Ruth), *ḥesed* and *qāḇar*, *bury*, stand
+in the same verse only at Genesis 47:29 and 2 Samuel 2:5. Jacob asks for *ḥesed wəʾĕmeṯ* and in the next breath *don't
+bury me in Egypt*; David names the men of Jabesh blessed for *this kindness* and for having *buried him*. In both, the
+kindness is the grave.
+
+**Naomi's words in David's mouth.** Ruth 1:8 and 2 Samuel 2:6 share four words (WLC):
+
+| | Ruth 1:8 | 2 Samuel 2:6 |
+|---|---|---|
+| the wish | *yaʿaś YHWH ʿimmāḵem ḥesed* (qere) | *yaʿaś YHWH ʿimmāḵem ḥesed wəʾĕmeṯ* |
+| the reason | *kaʾăšer ʿăśîṯem ʿim-hammēṯîm*, *as you have dealt with the dead* | *ʾăšer ʿăśîṯem haḥeseḏ hazzeh ʿim-ʾăḏōnêḵem*, *that you have shown this kindness to your lord* (2:5) |
+
+In the files checked, *yaʿaś YHWH ʿimmāḵem ḥesed* occurs only in these two verses. Both speakers ask Yahweh to return
+to the living the kindness they showed the dead, and in both *ʿāśâ ʿim*, *do with*, is used of the people's act and of
+Yahweh's. David adds *ʾĕmeṯ*, the pair of Genesis 24:27, 49; 47:29; and Exodus 34:6.
+
+**Blessed by Yahweh.** Naomi blesses Boaz *by Yahweh* for kindness *to the living and to the dead* (Ruth 2:20); Boaz
+blesses Ruth *by Yahweh* for her latest *ḥesed* (3:10, *bərûḵâ ʾat laYHWH … ḥasdēḵ*); David blesses the men of Jabesh *by
+Yahweh* for theirs (2 Samuel 2:5, *bərûḵîm ʾattem laYHWH … haḥeseḏ*). In the files checked, Ruth 3:10 and 2 Samuel 2:5 are
+the only places someone is blessed *by Yahweh* for a *ḥesed* named in the same verse. The plural form *bərûḵîm ʾattem
+laYHWH* occurs elsewhere only in Saul's mouth to the Ziphites who offered to give David up (1 Samuel 23:21).
+
+**Whose kindness at Ruth 2:20.** *Who has not abandoned his kindness* can refer to Yahweh or to Boaz; the Hebrew
+*ʾăšer* allows either. The page records both.
+
+## Significance
+
+The four texts make kindness to the dead a test of *ḥesed* precisely because the dead cannot return it. Jacob makes
+Joseph swear; Naomi and David leave the return to Yahweh. In Ruth the kindness to the dead is fulfilled by a marriage
+that raises up *the name of the dead on his inheritance* (Ruth 4:5, 10). In 2 Samuel it is answered by a new king's
+promise, *I also will reward you*, which the narrative does not show being kept; David will himself carry Saul's bones
+from Jabesh to the tomb of Kish (2 Samuel 21:12–14, stored WEB; not yet ingested). See
+[[Burial and the Grave]], [[Favor and Grace]], [[Put Your Hand Under My Thigh]],
+[[Carry Up My Bones - Joseph's Oath and Its Keeping]], and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
+
+Sources: stored WEB Genesis 24:27, 49; 47:29; Exodus 34:6; Ruth 1:8; 2:20; 3:10; 4:5, 10; 1 Samuel 23:21; 2 Samuel
+2:5–6; 21:12–14. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`,
+`Josh`, `Judg`, `Ruth`, `1Sam`, and `2Sam`, checked 2026-11-30; occurrence claims cover those files only.

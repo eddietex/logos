@@ -254,6 +254,7 @@ stored WEB; not yet ingested).
 - 1 Samuel 10:27 — *How could this man save us?*
 - 1 Samuel 12:12 — Nahash named as the occasion of the request for a king
 - 2 Samuel 10:2 — *Hanun the son of Nahash* (WEB checked at bible-api.com; not stored)
+- [[David Anointed King over Judah]] (2 Samuel 2:4–7) — David blesses the men of Jabesh for burying Saul
 
 ## Notes
 

@@ -7,6 +7,19 @@ tags: [place]
 
 ## Overview
 
+### *This kindness to your lord* — 2 Samuel 2:4–7
+
+*They told David, "The men of Jabesh Gilead were those who buried Saul"* (2:4). David, just anointed at Hebron, sends
+messengers: *Blessed are you by Yahweh, that you have shown this kindness to your lord, even to Saul, and have buried
+him. Now may Yahweh show loving kindness and truth to you. I also will reward you for this kindness* (2:5–6). He ends
+*Now therefore let your hands be strong, and be valiant*, *liḇnê-ḥayil* (WLC), the men of 1 Samuel 31:12 having been *kol-ʾîš
+ḥayil*, *all the valiant men*; *for Saul your lord is dead, and also the house of Judah have anointed me king over them*
+(2:7). No answer is recorded. In the next verses Abner makes Ishbosheth king *over Gilead* first of all (2:9, stored WEB;
+not yet ingested). The town Saul's first battle saved is the first town David's first message reaches across the
+Jordan. See [[David Anointed King over Judah]] and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]. Source: stored WEB 1 Samuel 11:1–11;
+31:11–13; 2 Samuel 2:4–9. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The valiant men take Saul down — 1 Samuel 31:11–13
 
 *When the inhabitants of Jabesh Gilead heard what the Philistines had done to Saul, all the valiant men arose, went all
@@ -55,13 +68,14 @@ town did not come. It is the third and worst case in Judges of a part of Israel 
 **In 1 Samuel** (both now ingested, above): Nahash the Ammonite besieges *Jabesh Gilead*, and Saul, a Benjamite,
 musters Israel and saves it (1 Samuel 11:1–11). When Saul dies, *the inhabitants of Jabesh Gilead* take his body from
 the wall of Beth Shan, bury his bones *under the tamarisk tree in Jabesh, and fasted seven days* (31:11–13), and
-David blesses them for it (2 Samuel 2:4–7, not yet ingested). Whether the women of Judges 21 explain the bond, the text
+David blesses them for it (2 Samuel 2:4–7, now ingested, above). Whether the women of Judges 21 explain the bond, the text
 does not say. See [[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]].
 
 See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1–11; 31:11–13; 2 Samuel
 2:4–7 from bible-api.com (WEB), 2026-11-17; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
 ## Appears in
+- [[David Anointed King over Judah]] — 2 Samuel 2:4–7; its men, who buried Saul, blessed by David and told that Judah has a king.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:11–13; its valiant men recover, burn, and bury Saul and his sons.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11; besieged by Nahash, rescued by Saul.
 - [[Wives for Benjamin]] — Judges 21:8–14; absent from Mizpah, destroyed, four hundred taken.
@@ -74,6 +88,7 @@ See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1�
 - [[Gibeah (Benjamin)]] — *Gibeah of Saul*, where its messengers came (1 Samuel 11:4).
 - [[Bezek]] — where Saul counted the army that relieved it (1 Samuel 11:8).
 - [[Beth Shean]] — from whose wall its men take the bodies (1 Samuel 31:12).
+- [[Hebron]] — from which David sends his messengers to it (2 Samuel 2:1–5).
 
 ## Events here
 - No one comes from it to Mizpah (21:8–9).
@@ -83,3 +98,5 @@ See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1�
 - Rescued by Saul in the morning watch (1 Samuel 11:9–11).
 - Its valiant men go all night to Beth Shean, take down the bodies of Saul and his sons, burn them, bury the bones
   under the tamarisk, and fast seven days (1 Samuel 31:11–13).
+- David sends messengers to bless its men for burying Saul, wish them Yahweh's *loving kindness and truth*, and tell
+  them Judah has anointed him (2 Samuel 2:4–7).

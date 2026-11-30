@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Blessed are you by Yahweh* — 2 Samuel 2:5
+
+David's first message as king of Judah is a blessing: *Blessed are you by Yahweh, that you have shown this kindness to
+your lord, even to Saul, and have buried him* (2:5). *Bərûḵîm ʾattem laYHWH* (WLC) is word for word Saul's blessing on the
+Ziphites, *You are blessed by Yahweh; for you have had compassion on me* (1 Samuel 23:21), spoken when they offered to
+hand David over. In the WLC files checked, the singular *bārûḵ/bərûḵâ … laYHWH* addressed to a person is Saul's to
+Samuel (15:13) and Boaz's to Ruth (Ruth 3:10); Ruth 3:10 and 2 Samuel 2:5 are the two that bless someone *by Yahweh* for
+a *ḥesed*. See [[David Anointed King over Judah]] and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]. Source: stored WEB Ruth 3:10; 1 Samuel
+15:13; 23:21; 2 Samuel 2:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Saul's final blessing on David — 1 Samuel 26:25
 
 The last words [[Saul]] ever speaks to [[David]] in Scripture are a blessing: *You are blessed, my son David. You will
@@ -992,6 +1003,7 @@ of two imperatives of *bārak* addressed to Yahweh in Deuteronomy; the other is 
 - [[The Song of Deborah]] — Judges 5:2, 9, 24; Yahweh blessed; Jael *blessed above women*.
 - [[The Announcement of Samson's Birth]] — Judges 13:24; *the child grew, and Yahweh blessed him*.
 - [[The Birth of Obed]] — Ruth 4:14; the women's *Blessed be Yahweh* over Naomi.
+- [[David Anointed King over Judah]] — 2 Samuel 2:5; *Blessed are you by Yahweh*, to the men of Jabesh Gilead for burying Saul.
 
 ## Related themes
 

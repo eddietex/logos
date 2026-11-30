@@ -271,7 +271,7 @@ fears the singing of the Philistine women, and calls the women of Israel to weep
 - [[The Peace Offering]] (Leviticus 3:16–17) — fat and blood
 - [[Samuel Anoints Saul]] (1 Samuel 10:1) — the vial of oil
 - 2 Samuel 3:33–34 *(not yet ingested)* — David's lament for Abner, the only other *qônēn* in the files checked
-- 2 Samuel 2:4–7 *(not yet ingested)* — Judah anoints David; his message to Jabesh Gilead
+- [[David Anointed King over Judah]] (2 Samuel 2:4–7) — Judah anoints David; his message to Jabesh Gilead
 - 2 Samuel 9:1–13 *(not yet ingested)* — kindness to Jonathan's son —
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]
 

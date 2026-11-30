@@ -269,7 +269,7 @@ night to recover him. See [[Saul Rescues Jabesh Gilead]] and
 - [[David Hears of Saul's Death]] (2 Samuel 1:1–16) — the Amalekite's account; [[David's Lament for Saul and Jonathan]]
   (1:17–27) —
   [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]
-- 2 Samuel 2:4–7 *(not yet ingested)* — David blesses the men of Jabesh Gilead
+- [[David Anointed King over Judah]] (2 Samuel 2:4–7) — David blesses the men of Jabesh Gilead
 - 2 Samuel 21:12–14 *(not yet ingested)* — the bones of Saul and Jonathan moved to the tomb of Kish
 - 1 Chronicles 10:1–14 *(not yet ingested)* — the parallel account and its verdict
 

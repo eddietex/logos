@@ -203,6 +203,8 @@ of it is Naomi's arrival in Bethlehem *empty* (1:21), with Ruth beside her and n
 - 1 Samuel 3:17; 14:44; 20:13; 25:22 — *God do so … and more also* —
   [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]
 - Ruth 1:20–21 — *Call me Mara*; 2:11 — *left your father and your mother*; 3:1 — *rest*
+- [[David Anointed King over Judah]] (2 Samuel 2:6) — *May Yahweh show loving kindness … to you*, Naomi's wish in David's
+  mouth — [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]
 
 ## Notes
 

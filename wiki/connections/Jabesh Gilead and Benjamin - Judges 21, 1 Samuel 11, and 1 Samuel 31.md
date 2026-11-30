@@ -17,8 +17,8 @@ tags: [connection]
   Jabesh Gilead heard what the Philistines had done to Saul, all the valiant men arose, went all night, and
   took the body of Saul and the bodies of his sons from the wall of Beth Shan … They took their bones and
   buried them under the tamarisk tree in Jabesh, and fasted seven days.*
-- **2 Samuel 2:4–7** *(not yet ingested; WEB checked at bible-api.com)* — *The men of Jabesh Gilead were
-  those who buried Saul*; David blesses them for *this kindness to your lord*.
+- [[David Anointed King over Judah]] — **2 Samuel 2:4–7** — *The men of Jabesh Gilead were those who buried Saul*;
+  David blesses them for *this kindness to your lord*.
 
 ## Analysis
 
@@ -73,3 +73,14 @@ kindness to your lord* checked; not yet ingested). The Judges 21 bond remains a 
 [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]] and [[Lest They Abuse Me - Hitallel from Egypt to Gilboa]].
 Sources: stored WEB 1 Samuel 11:9, 11; 31:11–13. 2 Samuel 2:5 checked at bible-api.com (`translation=web`),
 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 2:4–7 now ingested
+
+David's message to Jabesh is the fourth link in the thread, and the first that comes from outside Benjamin and Saul's
+house. He blesses the men *by Yahweh* for *this kindness to your lord, even to Saul* (2:5), calls Saul *your lord* twice,
+and asks them to be *liḇnê-ḥayil* (2:7, WLC), *valiant*, the word of the *kol-ʾîš ḥayil* who went to Beth Shan (1 Samuel
+31:12). He ends with the news that *the house of Judah have anointed me king over them* (2:7). No answer is recorded, and
+Abner makes Ishbosheth king *over Gilead* first (2:9, stored WEB; not yet ingested): the bond between Jabesh and Saul's
+house holds past Saul's death. See [[David Anointed King over Judah]] and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]].
+Sources: stored WEB 1 Samuel 31:11–13; 2 Samuel 2:4–9. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

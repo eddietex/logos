@@ -7,6 +7,19 @@ tags: [person]
 
 ## Overview
 
+### *The men of Judah … anointed David king* — 2 Samuel 2:4
+
+*The men of Judah came, and there they anointed David king over the house of Judah* (2:4). *ʾAnšê yəhûḏâ* (WLC) had bound
+Samson for the Philistines (Judges 15:10–13) and been counted apart in Saul's musters (1 Samuel 11:8; 15:4); here they act
+for themselves and make a king of their own tribe at Hebron, Caleb's city. *The house of Judah*, *bêṯ yəhûḏâ*, is a
+kingdom for the first time (2:4, 7), and the rest of Israel is left to Saul's house (2:8–10, stored WEB; not yet
+ingested). Judges began with Yahweh's *Judah shall go up* (Judges 1:2); David's reign over Judah begins with *Go up …
+To Hebron* (2:1). See [[David Anointed King over Judah]] and
+[[Who Shall Go Up First - Judges 1.1-2 and 20.18]].
+
+Source: stored WEB Judges 1:1–2; 15:10–13; 1 Samuel 11:8; 15:4; 2 Samuel 2:1–10. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### *Teach the children of Judah* — 2 Samuel 1:18
 
 David *commanded them to teach the children of Judah* his lament for Saul and Jonathan (1:18), *ləlammēḏ bənê-yəhûḏâ*
@@ -477,9 +490,11 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Judges 1:1–7 — Named by Yahweh to go up first after Joshua's death; with Simeon, wins at Bezek. [[Judah Goes Up First]]
 - Judges 1:8–21 — Takes Jerusalem, Hebron, Debir, Zephath, and three coastal cities; cannot take the valley — [[Judah's Conquests and Achsah's Springs]]
 - 2 Samuel 1:18 — *The children of Judah* to be taught David's lament. [[David's Lament for Saul and Jonathan]]
+- 2 Samuel 2:4 — *The men of Judah* anoint David king over *the house of Judah* at Hebron. [[David Anointed King over Judah]]
 
 ## Appears in
 
+- [[David Anointed King over Judah]] — 2 Samuel 2:4, 7; *the men of Judah* anoint David; *the house of Judah*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:18; *the children of Judah*, to be taught the song.
 - [[The War Against Benjamin]] — Judges 20:18; *Judah first*.
 - [[Micah's Idol and Levite]] — Judges 17:7; the Levite *of the family of Judah*, from Bethlehem Judah.

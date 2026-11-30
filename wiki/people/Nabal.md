@@ -41,6 +41,10 @@ See [[David, Nabal, and Abigail]], [[Sons of Belial - Worthless Men from Deutero
 Source: stored WEB 1 Samuel 14:32; 15:19; 25:2–39; 27:3; 30:5. 2 Samuel 2:2; 3:3; Psalm 14:1 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+**Hebron.** Nabal *was of the house of Caleb* (1 Samuel 25:3). His widow goes up with David to [[Hebron]], Caleb's
+inheritance (Joshua 14:13–14), still called *the wife of Nabal the Carmelite* (2 Samuel 2:2); the text does not connect
+the two. See [[David Anointed King over Judah]]. Source: stored WEB Joshua 14:13–14; 1 Samuel 25:3; 2 Samuel 2:2.
+
 ## Timeline / key events
 - Wealthy Calebite of Maon shearing three thousand sheep and a thousand goats in Carmel — 1 Samuel 25:2–4.
 - Insults David's ten messengers and refuses provisions — 25:9–11, 14.
@@ -50,6 +54,8 @@ Source: stored WEB 1 Samuel 14:32; 15:19; 25:2–39; 27:3; 30:5. 2 Samuel 2:2; 3
 - Struck by Yahweh about ten days later and dies — 25:38.
 
 ## Appears in
+- [[David Anointed King over Judah]] — 2 Samuel 2:2; deceased, named in Abigail's designation (*the wife of Nabal the
+  Carmelite*); his widow goes up to Hebron, Caleb's city.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5; deceased, named in Abigail's designation (*the wife of Nabal the Carmelite*).
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; deceased, named in Abigail's designation (*Nabal's wife*).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:2–39; the surly Calebite fool who insults David, feasts like a king, turns

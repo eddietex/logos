@@ -233,6 +233,8 @@ From here to the end of 2 Samuel, David is the main figure of the narrative.
 - 1 Chronicles 2:13–15 — Jesse's sons, with *David the seventh*
 - 1 Samuel 9:2; 10:23–24 — Saul's height
 - 1 Samuel 10:1 — Saul anointed in private — [[Samuel Anoints Saul]]
+- [[David Anointed King over Judah]] (2 Samuel 2:4) — the second anointing, by the men of Judah at Hebron —
+  [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]]
 
 ## Notes
 

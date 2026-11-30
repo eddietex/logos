@@ -126,6 +126,15 @@ while earlier they had marched at the rear of the Philistine army (1 Samuel 29:2
 [[David Hears of Saul's Death]]. Source: stored WEB 1 Samuel 29:2; 2 Samuel 1:11–15. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### Every man with his household, in the cities of Hebron — 2 Samuel 2:3
+
+*David brought up his men who were with him, every man with his household. They lived in the cities of Hebron* (2:3).
+*ʾÎš ûḇêṯô*, *every man with his household* (WLC), is the phrase of their crossing to Gath (1 Samuel 27:3) and, in the WLC
+files checked, otherwise only of the sons of Israel going down to Egypt with Jacob (Exodus 1:1). The men who came to
+the cave of Adullam *in distress*, *in debt*, and *discontented* (22:2) are settled with their families in the towns of
+the city where David is anointed. See [[David Anointed King over Judah]]. Source: stored WEB Exodus 1:1; 1 Samuel 22:2;
+27:3; 2 Samuel 2:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -149,8 +158,10 @@ morphhb), 2026-11-30.
   [[David Recovers the Captives of Ziklag]]
 - Tear their clothes and fast for Saul and Jonathan; one strikes down the Amalekite — 2 Samuel 1:11–15,
   [[David Hears of Saul's Death]]
+- Brought up to Hebron with their households and settled in its towns — 2 Samuel 2:3, [[David Anointed King over Judah]]
 
 ## Appears in
+- [[David Anointed King over Judah]] — 2 Samuel 2:3; brought up with their households and settled in the cities of Hebron.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:11–15; tear their clothes and fast with David; one of the young men strikes
   down the Amalekite.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–25; weeping at Ziklag; four hundred pursue and two hundred stay at

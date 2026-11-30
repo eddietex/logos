@@ -30,7 +30,7 @@ a gift from your servant*, is commonly cited as another (Hebrew not checked).
 God has dealt graciously with me* (Genesis 33:11). Achsah asks her father for land with water to go with the dry South
 she has been given. Abigail's gift is meant to turn David away from bloodshed against her house. David's gifts go to
 the elders of Judah whose towns he had pretended to raid (27:10), and the list ends at Hebron, where they will anoint
-him (2 Samuel 2:1–4, WEB checked; not yet ingested).
+him (2 Samuel 2:1–4; see [[David Anointed King over Judah]]).
 
 **The South.** Achsah's blessing is asked *because you have set me in the land of the South* (*ʾereṣ hanneḡeḇ*);
 David's goes to the towns of the South, including those of *the South of Caleb* (1 Samuel 30:14) and of the Kenites

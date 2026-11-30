@@ -14,6 +14,8 @@ tags: [connection]
   the children of Benjamin?" Yahweh said, "Judah first."*
 - [[The War Against Benjamin]] — **Judges 20:23, 27–28** — two further inquiries in the same war,
   the second with Phinehas standing before the ark.
+- [[David Anointed King over Judah]] — **2 Samuel 2:1** — *David inquired of Yahweh, saying, "Shall I go up into any of
+  the cities of Judah?" Yahweh said to him, "Go up."*
 - [[Israel's Repentance Under Ammon]] — **Judges 10:18** — *"Who is the man who will begin to fight against the children of Ammon?"*, asked by the princes of Gilead of one another.
 
 ## Analysis
@@ -83,3 +85,13 @@ the last offers to stop, and only the last receives a promise. The parallel the 
 where the congregation gathered against brothers and did not fight, is on
 [[Gathered to Go Up Against Their Brothers - Joshua 22 and Judges 20]]. See [[The War Against Benjamin]].
 Source: stored WEB Judges 20:18–28; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
+### 2 Samuel 2:1 — the question asked by one man
+
+After Saul's death David asks the Judges question in the first person: *wayyišʾal dāwiḏ bayhwh … haʾeʿĕleh*, *David
+inquired of Yahweh … Shall I go up?* (2:1, WLC), as Israel had asked *wayyišʾălû … bayhwh … mî yaʿăleh-lānû* (Judges 1:1).
+The place he is to go up to is in Judah: *into any of the cities of Judah*, and then *To Hebron*, the city Judah took in
+Judges 1:10. There the men of Judah anoint him (2:4). In Judges the question was asked after a leader's death and
+answered with a tribe; here it is asked after a king's death and answered with a city of that tribe. See
+[[David Anointed King over Judah]] and
+[[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]].
+Source: stored WEB Judges 1:1–2, 10; 2 Samuel 2:1–4. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

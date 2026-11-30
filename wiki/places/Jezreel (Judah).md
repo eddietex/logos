@@ -24,6 +24,7 @@ wiki files [[Ahinoam (of Jezreel)]] here while noting that Issachar's [[Jezreel]
 Source: stored WEB Joshua 15:55–56; 1 Samuel 25:43. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Appears in
+- [[David Anointed King over Judah]] — 2 Samuel 2:2; *Ahinoam the Jezreelitess* goes up with David to Hebron.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:43; home of David's wife Ahinoam (identification with Judah's Jezreel
   usual, not explicit).
 - [[The Cities of Judah]] — Joshua 15:20–63.

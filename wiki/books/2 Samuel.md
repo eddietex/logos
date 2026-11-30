@@ -44,6 +44,17 @@ passing the love of women* (1:26). It does not name Yahweh, and it says nothing 
 [[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]] and
 [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]].
 
+[[David Anointed King over Judah]] (2:1–7) is the first thing David does after the news. He asks Yahweh *Shall I go up
+into any of the cities of Judah?* and *Where shall I go up?*, and is answered *Go up* and *To Hebron* (2:1). He goes up
+with his two wives and his men, *every man with his household* (2:2–3), and *the men of Judah came, and there they
+anointed David king over the house of Judah* (2:4), the second of his three anointings (1 Samuel 16:13; 2 Samuel 5:3).
+Told that the men of Jabesh Gilead buried Saul, he sends to bless them *by Yahweh* for *this kindness to your lord*,
+wishes them Yahweh's *loving kindness and truth*, promises his own reward, and ends: *Saul your lord is dead, and also
+the house of Judah have anointed me king over them* (2:5–7). See
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]],
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]], and
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -65,7 +76,7 @@ merge, or reorder them freely.
 
 - [x] [[David Hears of Saul's Death]] — 2 Samuel 1:1–16
 - [x] [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27
-- [ ] David Anointed King over Judah — 2 Samuel 2:1–7
+- [x] [[David Anointed King over Judah]] — 2 Samuel 2:1–7
 - [ ] Ishbosheth Made King over Israel — 2 Samuel 2:8–11
 - [ ] The Battle at the Pool of Gibeon — 2 Samuel 2:12–32
 - [ ] Sons Born to David in Hebron — 2 Samuel 3:1–5
@@ -113,6 +124,9 @@ merge, or reorder them freely.
 - [[Blood]] — *Your blood be on your head* (1:16)
 - [[Deception]] — the Amalekite's account, which 1 Samuel 31 does not support (1:6–10)
 - [[Retribution]] — the man who expects a reward is put to death on his own testimony (1:15–16; 4:10)
+- [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1)
+- [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6)
+- [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -120,7 +134,11 @@ merge, or reorder them freely.
 - [[Jonathan (son of Saul)]] — mourned with his father (1:4–12)
 - [[Amalekite Messenger (at Ziklag)]] — brings the news and the crown; executed (1:2–16)
 - [[Amalek]] — the people David has just struck, and the messenger's people (1:1, 8, 13)
+- [[Ahinoam (of Jezreel)]] and [[Abigail (wife of David)]] — David's two wives, who go up with him to Hebron (2:2)
+- [[Judah]] — *the men of Judah*, who anoint David king over *the house of Judah* (2:4)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
 - [[Gilboa]] — where, the Amalekite says, he found Saul (1:6)
+- [[Hebron]] — David's royal city over Judah for seven years and six months (2:1–4, 11)
+- [[Jabesh Gilead]] — whose men buried Saul, and to whom David sends (2:4–7)

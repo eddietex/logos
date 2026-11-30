@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Shall I go up?* … *To Hebron* — 2 Samuel 2:1
+
+*After this, David inquired of Yahweh, saying, "Shall I go up into any of the cities of Judah?" Yahweh said to him, "Go
+up." David said, "Where shall I go up?" He said, "To Hebron"* (2:1). Two questions, two answers, the last a single word,
+*ḥeḇrōnâ* (WLC). The means is not named; at Ziklag it had been the ephod (1 Samuel 30:7–8). Saul's last inquiry went
+unanswered *by dreams, by Urim, or by prophets* (28:6); David's first act after mourning Saul is to ask, and he is
+answered. The verb and the preposition, *šāʾal bayhwh*, are those of Judges 1:1. See [[David Anointed King over Judah]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]], and
+[[Who Shall Go Up First - Judges 1.1-2 and 20.18]]. Source: stored WEB Judges 1:1; 1 Samuel 28:6; 30:7–8; 2 Samuel 2:1.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *I beg you, tell your servant* — 1 Samuel 23:2–4, 9–12
 
 David's first recorded inquiries of Yahweh come at Keilah. *Shall I go and strike these Philistines?* is answered *Go
@@ -788,6 +799,7 @@ that Saul *didn't inquire of Yahweh* (*wəlōʾ-ḏāraš bayhwh*); see
 - [[The Announcement of Samson's Birth]] — Judges 13:8–9; *Manoah entreated Yahweh … God listened to the voice of Manoah*.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:18–19; Samson calls on Yahweh, and the spring is opened.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:18–23; Samuel calls, and will not cease to pray.
+- [[David Anointed King over Judah]] — 2 Samuel 2:1; *Shall I go up?* … *Where?* … *To Hebron*.
 
 ## Related themes
 

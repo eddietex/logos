@@ -33,6 +33,7 @@ Source: stored WEB 1 Samuel 25:2, 5, 7, 40; 27:3; 30:5. 2 Samuel 2:2; 3:3 checke
 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Appears in
+- [[David Anointed King over Judah]] — 2 Samuel 2:2; *Abigail the wife of Nabal the Carmelite* goes up with David to Hebron.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:2, 5, 7, 40; Nabal's shearing and possessions; where David's servants
   fetch Abigail.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:12; presumably, where Saul sets up a monument for himself.

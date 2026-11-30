@@ -18,8 +18,8 @@ tags: [connection]
   dreams, by Urim, or by prophets* (stored WEB).
 - **1 Samuel 30:7–8** — *Please bring the ephod here to me* … *If I pursue after this troop, will I overtake them?* He
   answered him, *Pursue* — [[David Recovers the Captives of Ziklag]].
-- **2 Samuel 2:1** — *Shall I go up into any of the cities of Judah?* … *Go up* … *To Hebron* *(checked at
-  bible-api.com; not yet ingested)*.
+- [[David Anointed King over Judah]] — **2 Samuel 2:1** — *Shall I go up into any of the cities of Judah?* … *Go up* …
+  *To Hebron*.
 - **2 Samuel 5:19, 23** — *Shall I go up against the Philistines? Will you deliver them into my hand?* … *Go up; for I
   will certainly deliver the Philistines into your hand*; and later *You shall not go up* *(checked at bible-api.com;
   not yet ingested)*.
@@ -69,3 +69,10 @@ recounting the silence to Samuel (*by prophets, or by dreams*), after having kil
 **Sources.** Stored WEB 1 Samuel 1:20, 28; 10:22; 14:3, 18–19, 36–37; 22:18–20; 23:1–14; 28:6; 30:7–8; Judges 1:1.
 2 Samuel 2:1; 5:19, 23 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures
 morphhb), file `1Sam`; the occurrence list for *šāʾal* covers that file only.
+
+### 2 Samuel 2:1 now ingested
+
+The first inquiry of David's reign is the shortest in the series: two questions and two answers, *Go up* and *ḥeḇrōnâ*,
+*To Hebron* (2:1, WLC). No ephod or priest is named. Saul had asked *Shall I go down?* (*hăʾērēḏ*, 1 Samuel 14:37) and
+heard nothing; David asks *Shall I go up?* (*haʾeʿĕleh*) and is answered. See [[David Anointed King over Judah]].
+Source: stored WEB 1 Samuel 14:37; 2 Samuel 2:1. Hebrew WLC (OpenScriptures morphhb), file `2Sam`, 2026-11-30.

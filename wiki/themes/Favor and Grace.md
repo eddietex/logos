@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *This kindness to your lord* — 2 Samuel 2:5–6
+
+The men of Jabesh Gilead buried Saul, and David calls it *haḥeseḏ hazzeh*, *this kindness* (2:5, WLC). He answers with a
+wish, *Now may Yahweh show loving kindness and truth to you*, *yaʿaś YHWH ʿimmāḵem ḥesed wəʾĕmeṯ* (2:6), whose first four
+words are Naomi's over the daughters-in-law who had dealt kindly *with the dead* (Ruth 1:8), and whose pair, *ḥesed
+wəʾĕmeṯ*, is Jacob's request about his own burial (Genesis 47:29). *Ḥesed* shown to someone who cannot return it is left
+for Yahweh to return; David adds his own *good* (2:6). See [[David Anointed King over Judah]] and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]. Source: stored WEB Genesis 47:29; Ruth
+1:8; 2 Samuel 2:5–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *If now I have found favor in your eyes* — 1 Samuel 27:5–6
 
 Addressing [[Achish (son of Maoch)]] at [[Gath]], [[David]] deploys the classic courtly plea — *If now I have found
@@ -412,6 +422,7 @@ servant, and it will not last. See [[David Plays the Harp for Saul]]. Source: st
 - [[Wisdom at the Creation]] — Proverbs 8:35; *"will obtain favor from Yahweh"*, the phrase of 18:22
 - [[A Good Name]] — Proverbs 22:1, 11; Loving favor above silver; gracious speech wins the king.
 - [[Yahweh Bless You and Keep You]] — Numbers 6:25; grace as the content of a blessing.
+- [[David Anointed King over Judah]] — 2 Samuel 2:5–6; *this kindness* of Jabesh to Saul; *loving kindness and truth*.
 
 ## Related themes
 

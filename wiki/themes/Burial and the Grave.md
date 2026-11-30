@@ -297,6 +297,16 @@ to *the tomb of Kish his father* in Zela (2 Samuel 21:12–14, WEB checked; not 
 Leviticus 20:14; 21:9; Joshua 7:15, 25; 1 Samuel 17:44; 31:10–13. 2 Samuel 21:12–14 and 1 Chronicles 10:12 checked at
 bible-api.com (`translation=web`), 2026-11-30.
 
+### *Those who buried Saul* — 2 Samuel 2:4–7
+
+The report David hears at Hebron gives only the burial: *The men of Jabesh Gilead were those who buried Saul* (2:4).
+David blesses them *by Yahweh* for *this kindness to your lord … and have buried him* (2:5). In the WLC files checked,
+*ḥesed* and *qāḇar* stand in one verse only here and at Genesis 47:29, where Jacob asks Joseph for *ḥesed wəʾĕmeṯ* and
+not to be buried in Egypt; David's wish for Jabesh is the same pair (2:6). The burial is a kindness because the dead
+cannot repay it; the reward is left to Yahweh, and to the king. See [[David Anointed King over Judah]] and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]. Source: stored WEB Genesis 47:29; 1 Samuel
+31:11–13; 2 Samuel 2:4–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Key passages
 
 - [[David Kills Goliath]] — 1 Samuel 17:44, 46; the birds of the sky and the beasts promised the dead, each side to the other.
@@ -426,6 +436,7 @@ bible-api.com (`translation=web`), 2026-11-30.
   rather than bury him there accuse Moses of bringing them out to die unburied**
 - [[The Seventy Elders and the Quail]] — Numbers 11:33–34; the graves of craving.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10–13; the bodies taken from the wall of Beth Shan, burned, and the bones buried under the tamarisk.
+- [[David Anointed King over Judah]] — 2 Samuel 2:4–6; the men of Jabesh blessed for burying Saul, *this kindness to your lord*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

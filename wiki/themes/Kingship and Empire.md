@@ -6,12 +6,23 @@ tags: [theme]
 
 ## Definition / overview
 
+### *King over the house of Judah* — 2 Samuel 2:1–7
+
+*The men of Judah came, and there they anointed David king over the house of Judah* (2:4). It is the first time in the
+narrative that men who are neither prophet nor priest anoint a king: Samuel anointed Saul and David (1 Samuel 10:1;
+16:13), and the only earlier *māšaḥ … meleḵ* outside Samuel's mouth is Jotham's fable of the trees (Judges 9:8, 15, WLC).
+The kingdom is a tribe's, *the house of Judah* (2:4, 7), and David tells Jabesh Gilead so in the message that blesses it
+for burying Saul (2:7). Israel is left to Saul's house under Abner (2:8–10, stored WEB; not yet ingested). See
+[[David Anointed King over Judah]] and
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]]. Source: stored WEB Judges 9:8, 15; 1 Samuel
+10:1; 16:13; 2 Samuel 2:1–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Gifts to the elders of Judah — 1 Samuel 30:26–31
 
 From Ziklag David sends plunder *to the elders of Judah, even to his friends*, with the words *a present for you from
 the plunder of Yahweh's enemies* (30:26), to thirteen named places, the Jerahmeelite and Kenite cities, and *all the
 places where David himself and his men used to stay* (30:27–31). The list ends at [[Hebron]], where the men of Judah
-will anoint him king (2 Samuel 2:1–4, WEB checked; not yet ingested). The narrator states no motive. The gifts go to
+will anoint him king (2 Samuel 2:1–4; see [[David Anointed King over Judah]]). The narrator states no motive. The gifts go to
 the very peoples David had claimed to raid (27:10). See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 30:1–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ### *The enemies of my lord the king* — 1 Samuel 29:3, 8, 10
@@ -1206,6 +1217,7 @@ Numbers 6; 2 Samuel 1:1–16; 2:4; 5:3. Hebrew WLC (OpenScriptures morphhb), 202
 - [[Samuel's Farewell Address]] — 1 Samuel 12:12–15, 25; *when Yahweh your God was your king*; king and people under one condition.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13–14; the kingdom that would have been established forever.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the first king dies in battle, his head and armor taken as trophies.
+- [[David Anointed King over Judah]] — 2 Samuel 2:1–7; the men of Judah anoint David king over *the house of Judah* at Hebron.
 
 ## Related themes
 
