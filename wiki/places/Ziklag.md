@@ -7,6 +7,25 @@ tags: [place]
 
 ## Overview
 
+### Granted to David by Achish — 1 Samuel 27:6
+
+When [[David]] asks [[Achish (son of Maoch)]] for *a place in one of the cities in the country* rather than dwelling in
+*the royal city* ([[Gath]]), *Achish gave him Ziklag that day: therefore Ziklag belongs to the kings of Judah to this
+day* (1 Samuel 27:5–6). The notice carries a double irony and an internal chronological marker: Ziklag had already been
+allotted to Judah (Joshua 15:31) and Simeon (Joshua 19:5), yet here it sits in Philistine hands and enters crown
+possession of *the kings of Judah* (plural, presupposing the divided monarchy) as a Philistine king's fief to David.
+
+From Ziklag, David and his six hundred men raid [[The Geshurites]], [[The Girzites]], and [[Amalek]] toward [[Shur]] and
+[[Egypt]] for *a full year and four months* (27:7–11). Later in the book, Amalek burns Ziklag and takes its families
+captive (30:1–5, stored WEB; not yet ingested), and David returns there to hear of Saul's death and execute the
+Amalekite messenger (2 Samuel 1:1; 4:10, WEB checked). 1 Chronicles 12:1–2, 20–21 (WEB checked) notes that Benjamite
+and Manassite warriors joined David at Ziklag; Nehemiah 11:28 (WEB checked) lists it among resettled Judean towns. See
+[[David Among the Philistines at Ziklag]].
+
+Source: stored WEB Joshua 15:31; 19:5; 1 Samuel 27:5–12; 30:1–5. 2 Samuel 1:1; 4:10; 1 Chronicles 12:1–2, 20–21;
+Nehemiah 11:28 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), files
+`Josh`, `1Sam`, `2Sam`, and `1Chr`, 2026-11-30.
+
 ### Three tribal lots — Joshua 19:1–23
 
 Listed among Simeon’s towns within Judah’s inheritance (19:5); verse 9 explains the shared territory by Judah’s oversized portion. No new capture is narrated.
@@ -20,11 +39,17 @@ Simeon's list in 19:5 also names Ziklag; see [[Simeon's Lot Within Judah - Joshu
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:6; granted by Achish to David *that day*; *therefore Ziklag
+  belongs to the kings of Judah to this day*.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 
 ## Related places
+- [[Gath]] — Achish's royal city, from which David requests a country town and receives Ziklag (1 Samuel 27:5–6).
+- [[The Land of the Philistines]] and [[The Negev]] — the border country in which Ziklag sits.
 - [[Chesil]] · [[Madmannah]] — listed beside it (15:31).
 
 ## Events here
-- Allotted to Judah (15:31); nothing else is narrated.
+- Allotted to Judah (Joshua 15:31) and to Simeon within Judah (Joshua 19:5).
+- Granted by Achish king of Gath to David and his six hundred men, becoming David's sixteen-month base and crown
+  property of *the kings of Judah to this day* — 1 Samuel 27:6–11, [[David Among the Philistines at Ziklag]].

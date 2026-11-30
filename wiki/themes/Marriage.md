@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### Households and David's two wives at Gath — 1 Samuel 27:3
+
+Crossing into Philistia, [[David]] and his six hundred men settle with [[Achish (son of Maoch)]] at [[Gath]], *every
+man with his household, even David with his two wives, Ahinoam the Jezreelitess, and Abigail the Carmelitess, Nabal's
+wife* (27:3). The notice establishes the fixed order of David's two wives from chapter 25 ([[Ahinoam (of Jezreel)]]
+first, [[Abigail (wife of David)]] still carrying [[Nabal]]'s name, with [[Michal]] absent) and shows the fugitive
+band now traveling with entire households — setting up the Amalekite capture of those families in chapter 30. See
+[[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 25:42–44; 27:3; 30:1–5.
+
 ### Abigail, Ahinoam, and Michal given to Palti — 1 Samuel 25:3, 39–44
 
 Chapter 25 redraws [[David]]'s household in six verses. After [[Nabal]] dies, David sends messengers to Carmel to take
@@ -636,6 +645,8 @@ Rachel, too, sided with her husband against her father with the teraphim (Genesi
 [[Michal Helps David Escape]]. Source: stored WEB Genesis 31:14–35; 1 Samuel 18:21; 19:11–17; 25:44.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *every man with his household*, and David with his two
+  wives, Ahinoam and Abigail.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 39–44; David marries Abigail and Ahinoam of Jezreel (first narrated
   plural marriage); Saul gives Michal to Palti son of Laish.
 - [[Michal Helps David Escape]] — 1 Samuel 19:11–17; *Michal, David's wife*, saves him from her father.

@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### Royal city, crown town, and vassal bodyguard — 1 Samuel 27:4–6, 12; 28:1–2
+
+David's flight to [[Gath]] ends [[Saul]]'s pursuit (*he sought no more again for him*, 27:4), yet places Israel's
+anointed under a Philistine throne. Calling Gath *the royal city* (*ʿîr hammamlāḵâ*) and himself *your servant*, David
+receives [[Ziklag]] from [[Achish (son of Maoch)]] *that day: therefore Ziklag belongs to the kings of Judah to this
+day* (27:5–6) — an etiology presupposing the divided monarchy, by which a foreign king's feudal grant becomes Judahite
+crown property. Achish assumes David is *my servant forever* (27:12) and promotes him to *keeper of my head all the
+days* (*my bodyguard forever*, 28:2), ironically echoing David's rebuke of [[Abner]] for failing to guard Saul's head in
+26:15–16. See [[David Among the Philistines at Ziklag]] and
+[[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]]. Source: stored WEB 1 Samuel 26:15–16;
+27:4–6, 12; 28:1–2; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Yahweh's anointed* four times, and Saul's final blessing — 1 Samuel 26:9–25
 
 At [[The Hill of Hachilah]], [[David]] names *Yahweh's anointed* (*məšîaḥ yhwh*) four times (26:9, 11, 16, 23) —
@@ -872,6 +884,8 @@ defending his son's kingdom, Saul throws his spear at his own heir (20:33). See
 Source: stored WEB Joshua 1:17; 1 Samuel 13:13–14; 20:13–16, 30–33.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:4–6, 12; 28:1–2; Saul's pursuit ends; *the royal city* of Gath
+  grants Ziklag, belonging *to the kings of Judah to this day*; David made Achish's *bodyguard forever*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:7–25; *Yahweh's anointed* four times; the king's spear
   taken and returned; Saul's final blessing (*You will both do mightily, and will surely prevail*).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:28–36; *a sure house*; *fights Yahweh's battles*; *prince over Israel*;

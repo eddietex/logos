@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *I will now perish* and *saved no man or woman alive* — 1 Samuel 27:1, 9, 11
+
+Opening with fear of death (*I will now perish one day by the hand of Saul*, *ʾessāp̄eh*, 27:1 — applying to himself
+the exact verb *sāp̄â* he just used for Saul's death in battle at 26:10), [[David]] secures his own survival in
+Philistia by systematic killing on the southern frontier: twice the narrator states that David *saved no man or woman
+alive* (*lōʾ yəḥayyeh ʾîš wəʾiššâ*, 27:9, 11, WLC — habitual imperfect). No ban (*ḥērem*) is cited; life is erased
+solely to silence witnesses before they can reach [[Gath]] (*Lest they should tell about us*, 27:11). See
+[[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 26:10; 27:1, 9, 11; Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ### *Sons of death* and a life *precious* and *respected* — 1 Samuel 26:10, 16, 21, 24
 
 Three threads of life and death run through [[David Spares Saul at the Hill of Hachilah]]. Over the sleeping king,
@@ -1047,6 +1057,8 @@ should he be put to death?* with a spear aimed at his own son (20:32–33). See 
 Source: stored WEB 1 Samuel 20:2–3, 14, 31–33.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 9, 11; *I will now perish one day by the hand of Saul*;
+  *saved no man or woman alive* twice to protect David's cover.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:10, 16, 21, 24; three ways Saul may die; Abner called
   *worthy to die* (*sons of death*); Saul's life *precious* in David's eyes and David's life entrusted to Yahweh's eyes.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:22–23; *he who seeks my life seeks your life*.

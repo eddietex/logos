@@ -106,6 +106,7 @@ said; release from royal taxes or service is the usual reading (recalled, not ch
 of a servant's term marks here a release granted by the king whom Samuel warned would make Israel *his servants*
 (1 Samuel 8:17). See [[David Comes to the Camp]].
 
-See also [[The Land Is Mine - Pharaoh's Freehold and the Jubilee]],
+See also [[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]],
+[[The Land Is Mine - Pharaoh's Freehold and the Jubilee]],
 [[With Harshness - Exodus 1.13-14 and Leviticus 25]], and
 [[Served, Released, Pursued - The Laban Years as Proto-Exodus]].

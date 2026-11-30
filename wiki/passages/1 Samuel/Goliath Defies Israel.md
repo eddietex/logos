@@ -137,7 +137,8 @@ out* (4), calls for *a man*, and Saul hears and is afraid with everyone else (11
 **How it connects.** The pericope sets up the rest of chapter 17. 17:12–40 brings David from the sheep with bread for
 his brothers, to hear the same words (17:23); 17:41–54 is the fight ([[David Comes to the Camp]]; [[David Kills Goliath]]). Goliath's sword is
 kept at [[Nob]] *wrapped in a cloth behind the ephod* and given to David (21:9, [[David at Nob]]; 22:10, stored WEB; not yet ingested).
-Gath, Goliath's city, will be David's refuge twice, under Achish (21:10; 27:2, stored WEB; not yet ingested). The
+Gath, Goliath's city, will be David's refuge twice, under Achish (21:10, [[David Feigns Madness at Gath]]; 27:2,
+[[David Among the Philistines at Ziklag]]). The
 scene also closes the long line of the giants of Canaan: the Anakim of the spies' report, cut off by Joshua except in
 Gaza, Gath, and Ashdod (Numbers 13:33; Joshua 11:22). 1 Samuel 17 does not call Goliath one of the Anakim; the link
 is the city.

@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### David's southern raids — 1 Samuel 27:8
+
+From [[Ziklag]], [[David]] and [[David's Men]] raid [[The Geshurites]], [[The Girzites]], and [[Amalek]], *the
+inhabitants of the land, who were of old, on the way to Shur, even to the land of Egypt* (*bôʾăḵā šûrâ wəʿaḏ-ʾereṣ
+miṣrāyim*, 27:8, WLC). It is the same desert frontier where Ishmael's line ranged (Genesis 25:18) and where Saul struck
+Amalek in 1 Samuel 15:7. See [[David Among the Philistines at Ziklag]]. Source: stored WEB Genesis 25:18; 1 Samuel
+15:7; 27:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Comparison with Numbers 33
 
 Exodus 15:22 names Shur for the three-day journey after the sea; Numbers 33:8 names Etham. Both descriptions are retained without asserting that the regions are identical.
@@ -62,6 +70,8 @@ stretch *"the wilderness of Etham"* (WEB; *not yet ingested*); the wiki records 
 [[Bitter Water at Marah]] and [[Etham]].
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; *on the way to Shur, even to the land of Egypt*, the
+  territory of the Geshurites, Girzites, and Amalekites raided by David.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:7; *as you go to Shur, that is before Egypt*, the bounds of Saul's battle.
 
 - [[The Stages of the Journey]] — Numbers 33:1–49, comparison rather than an explicit identification.
@@ -96,5 +106,6 @@ stretch *"the wilderness of Etham"* (WEB; *not yet ingested*); the wiki records 
   25:18, [[The Death of Abraham and the Line of Ishmael]]
 - Israel enters the wilderness of Shur after crossing the sea, and finds no water for three days —
   Exodus 15:22, [[Bitter Water at Marah]]
-- Saul strikes the Amalekites *"from Havilah as you go to Shur"* — 1 Samuel 15:7; David raids in the
-  same country — 1 Samuel 27:8
+- Saul strikes the Amalekites *"from Havilah as you go to Shur"* — 1 Samuel 15:7, [[Saul Rejected over Amalek]]; David
+  raids the Geshurites, Girzites, and Amalekites in the same country — 1 Samuel 27:8,
+  [[David Among the Philistines at Ziklag]]

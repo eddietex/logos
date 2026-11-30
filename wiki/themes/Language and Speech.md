@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### Inward speech, silenced witnesses, and double meaning — 1 Samuel 27:1, 10–11; 28:2
+
+Speech drives every turn of [[David Among the Philistines at Ziklag]]. The pericope opens with inward monologue — *David
+said in his heart* (*ʾāmar … ʾel-libbô*, 27:1, WLC, an exact idiom used in Genesis–2 Samuel otherwise only of Yahweh at
+Genesis 8:21) — and ends on a masterpiece of calculated ambiguity: told he must march against Israel, David answers
+[[Achish (son of Maoch)]], *Therefore you will know what your servant can do* (28:2), promising nothing about which
+side he will strike while Achish hears devotion. Between them sit David's false raid report (27:10) and his brutal
+silencing of competing testimony — leaving no survivor *Lest they should tell about us* (27:11). Source: stored WEB
+Genesis 8:21; 1 Samuel 27:1, 10–11; 28:1–2; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### A riddle at a wedding — Judges 14:12–18
 
 *Let me tell you a riddle now*, *ʾāḥûdâ-nnāʾ lākem ḥîdâ* (14:12, WLC). *Out of the eater came out food.
@@ -752,6 +762,8 @@ in the book written by one person for another. See
 
 ## Key passages
 
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 10–11; 28:2; *said in his heart*, cover story, silenced
+  witnesses (*Lest they should tell about us*), and two-edged war pledge.
 - [[Shibboleth]] — Judges 12:4–6; an insult starts a war, and a word decides who dies.
 - [[Jephthah's Vow]] — Judges 11:35–36; *I have opened my mouth to Yahweh*.
 - [[The Word Is Near and the Choice Is Life]] — Deuteronomy 30:11–20.

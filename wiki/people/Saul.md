@@ -546,6 +546,15 @@ again. See [[David Spares Saul at the Hill of Hachilah]],
 
 Source: stored WEB 1 Samuel 13:13; 15:24, 30; 24:16; 26:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The pursuit ends — 1 Samuel 27:1, 4
+
+David's despairing calculation (*Saul will despair of me, to seek me any more in all the borders of Israel*, 27:1) is
+answered in one bare verse: *Saul was told that David had fled to Gath: and he sought no more again for him* (27:4;
+WLC Ketiv *yôsēp̄*, Qere *yāsap̄*). The wilderness chase that began in chapter 19 ends without another word from Saul;
+the next time he appears on stage is on the eve of Gilboa at Endor (28:3–25). See
+[[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:1, 4. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -620,9 +629,12 @@ Source: stored WEB 1 Samuel 13:13; 15:24, 30; 24:16; 26:1–25. Hebrew WLC (Open
   under *a deep sleep from Yahweh* while David takes his spear and water jar; confesses *I have sinned … I have played
   the fool*; blesses David for the last time and returns to his place — 26:1–25,
   [[David Spares Saul at the Hill of Hachilah]].
+- Told that David fled to Gath; *he sought no more again for him* — 27:4, [[David Among the Philistines at Ziklag]].
 
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 4; told that David fled to Gath, he ends his pursuit for
+  good.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25; camps at Hachilah with three thousand; spared in his
   sleep, loses his spear and water jar; *I have sinned … I have played the fool*; blesses David and parts from him for
   good.

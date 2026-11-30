@@ -7,14 +7,15 @@ tags: [person]
 
 ## Overview
 
-*Achish the king of Gath* (1 Samuel 21:10, 12), later named in full as *Achish the son of Maoch, king of Gath* (27:2,
-stored WEB). He is the Philistine king David flees to twice, once alone, when Achish refuses him, and once with six
-hundred men, when Achish takes him in.
+*Achish the king of Gath* (1 Samuel 21:10, 12), named in full as *Achish the son of Maoch, king of Gath* (27:2). He is
+the Philistine king [[David]] flees to twice: once alone, when Achish refuses him, and once with six hundred men, when
+Achish takes him in, gives him [[Ziklag]], and trusts him completely.
 
-**On the name and the page.** The qualifier comes from 27:2 and is applied from the start, because 1 Kings 2:39 names
-*Achish the son of Maacah, king of Gath* in Solomon's reign (recalled, not checked). That may be the same man some forty
-years on, his grandson, or a namesake; 1 Samuel cannot settle it. The heading of Psalm 34 calls the king of this episode
-*Abimelech* (*lip̄nê ʾăḇîmeleḵ*, 34:1 WLC), the name of the kings of Gerar. This is usually read as a royal title. See
+**On the name and the page.** The qualifier comes from 27:2 (*ben-māʿôḵ*, WLC lemma 4582, only here in the Hebrew
+Bible) and is applied from the start because 1 Kings 2:39 names *Achish, son of Maacah, king of Gath* (*maʿăḵâ*, WEB
+and WLC checked) in Solomon's reign. That may be the same man some forty years on, his grandson, or a namesake; 1 Samuel
+cannot settle it. The heading of Psalm 34 calls the king of chapter 21 *Abimelech* (*lip̄nê ʾăḇîmeleḵ*, 34:1 WLC), the
+name of the kings of Gerar. This is usually read as a royal title. See
 [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]], [[Abimelech (of Abraham's time)]], and
 [[Abimelech (of Isaac's time)]].
 
@@ -32,36 +33,62 @@ refuses David his name and his house. The narrator does not say whether Achish b
 want the trouble. The heading of Psalm 34 says the king *drove him out* (*wayḡārăšēhû*, 34:1 WLC), which 1 Samuel does
 not narrate. In 22:1 David simply *departed from there*.
 
-**Later (stored WEB; not yet ingested).** When David comes back with six hundred men, Achish lets him live at Gath and
-gives him Ziklag (27:2–6). He believes David's reports of raids against Judah, saying *He has made his people Israel
-utterly to abhor him. Therefore he will be my servant forever* (27:12), and makes him *my bodyguard forever* (28:2). At
-Aphek he defends David to the Philistine princes, *I have found no fault in him* (29:3), and tells David *you are good
-in my sight, as an angel of God* (29:9), before sending him home at the princes' insistence. The king who would not let
-a madman into his house later trusts David more than his own lords do, and is deceived by him more thoroughly.
+### Ziklag, the raids, and the bodyguard — 1 Samuel 27:2–28:2
 
-See [[David Feigns Madness at Gath]]. Source: stored WEB 1 Samuel 21:10–15; 22:1; 27:2–12; 28:1–2; 29:3–9. Hebrew WLC
-(OpenScriptures morphhb), `1Sam` and `Ps`, 2026-11-28.
+When David returns openly with *the six hundred men who were with him* and their households, the king who once refused a
+lone madman entry to his house (21:15) lets David live *with Achish at Gath* (27:2–3). When David asks politely for a
+country town instead of *the royal city*, Achish gives him [[Ziklag]] *that day* (27:5–6). For *a full year and four
+months* (27:7) Achish receives livestock and clothing from David's raids, asks where he raided (WLC *ʾal-pəšaṭtem
+hayyôm*; WEB *Against whom have you made a raid today?*, 27:10), and accepts David's cover story of raiding Judah,
+[[The Jerahmeelites]], and the [[Kenites]] because David leaves no witness alive to reach Gath (27:8–11).
+
+Achish *believed David* (*wayyaʾămēn*, the root of *faithful* and *sure* in 1 Samuel, here placed in a lie): *He has
+made his people Israel utterly to abhor him* (*haḇʾēš hiḇʾîš*). *Therefore he will be my servant forever* (*ʿeḇeḏ
+ʿôlām*, 27:12). When [[The Philistines]] gather to fight Israel, Achish tells David *Know assuredly that you will go out
+with me in the army, you and your men* (28:1). Hearing David's two-edged reply (*Therefore you will know what your
+servant can do*), Achish names him *my bodyguard forever* — literally *keeper of my head all the days* (*šōmēr lərōʾšî
+… kol-hayyāmîm*, 28:2). See [[David Among the Philistines at Ziklag]], [[Made Odious - Baash from Shechem to Absalom]],
+and [[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]].
+
+**Later (stored WEB; not yet ingested).** At Aphek Achish defends David to the Philistine princes (*I have found no fault
+in him*, 29:3) and tells David *you are good in my sight, as an angel of God* (29:9), before sending him home at the
+princes' insistence — because the princes suspect David will reconcile himself to Saul *with the heads of these men*
+(29:4), the exact irony under Achish's title *keeper of my head*.
+
+See [[David Feigns Madness at Gath]] and [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel
+21:10–15; 22:1; 27:2–12; 28:1–2; 29:3–9. 1 Kings 2:39–40 checked at bible-api.com (`translation=web`), 2026-11-30.
+Hebrew WLC (OpenScriptures morphhb), `1Sam`, `1Kgs`, and `Ps`, 2026-11-30.
 
 ## Timeline / key events
 - Receives the fugitive David at Gath, hears his servants call him *the king of the land*, and refuses the feigned
   madman his house — 1 Samuel 21:10–15, [[David Feigns Madness at Gath]]
-- Receives David and six hundred men, gives him Ziklag, and is deceived about his raids — 1 Samuel 27:1–28:2 *(not yet
-  ingested)*
+- Receives David, six hundred men, and their households at Gath; grants him Ziklag; believes his false raid reports
+  (*my servant forever*); summons him to war against Israel and makes him *my bodyguard forever* — 1 Samuel 27:2–28:2,
+  [[David Among the Philistines at Ziklag]]
 - Defends David to the Philistine princes at Aphek, then sends him away — 1 Samuel 29:1–11 *(not yet ingested)*
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–12; 28:1–2; *Achish the son of Maoch, king of Gath*; grants
+  Ziklag; *believed David*; *my servant forever*; *my bodyguard forever*.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; *Achish the king of Gath*; *Do I lack madmen …? Should this
   fellow come into my house?*
 
 ## Related people
-- [[David]] — the fugitive he refuses (21:10–15), and later his vassal at Ziklag (27:2–6)
-- [[Saul]] — the king David flees to reach him (21:10)
+- [[David]] — the fugitive he refuses (21:10–15), then takes in as vassal at Ziklag and names *my bodyguard forever*
+  (27:2–28:2)
+- [[David's Men]] — David's six hundred men and households whom he shelters at Gath and Ziklag and summons to war
+  (27:2–3; 28:1)
+- [[Saul]] — the king David flees to reach him (21:10; 27:2–4)
 - [[Goliath]] — the champion of his city, Gath (17:4)
 - [[Abimelech (of Abraham's time)]] and [[Abimelech (of Isaac's time)]] — the kings of Gerar whose name Psalm 34's
   heading gives him
 
 ## Themes associated
 - [[The Nations]] — a Philistine king sheltering, then refusing, then sheltering Israel's anointed
-- [[Deception]] — fooled by feigned madness (21:13) and later by false reports (27:10–12)
-- [[Kingship and Empire]] — his court is the first to call David *the king of the land* (21:11)
-- [[Hospitality]] — *Should this fellow come into my house?* (21:15)
+- [[Deception]] — fooled by feigned madness (21:13), by sixteen months of false raid reports (27:10–12), and by David's
+  ambiguous pledge (28:2)
+- [[Kingship and Empire]] — his court is the first to call David *the king of the land* (21:11); he grants Ziklag, which
+  becomes crown property of *the kings of Judah* (27:6)
+- [[Slavery and Servitude]] — assumes David will be *my servant forever* (27:12)
+- [[Faith]] — *Achish believed David* (*wayyaʾămēn*, 27:12)
+- [[Hospitality]] — *Should this fellow come into my house?* (21:15), reversed at 27:3–6

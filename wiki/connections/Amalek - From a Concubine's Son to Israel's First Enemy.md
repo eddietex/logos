@@ -22,6 +22,8 @@ tags: [connection]
   Amalek from under the sky. You shall not forget."* — [[Justice, Family Duty, Honest Weights, and Amalek]]
 - **1 Samuel 14:48** — *He did valiantly, and struck the Amalekites* — [[Saul's Wars and Household]]
 - **1 Samuel 15** — Saul spares Agag and the best of the livestock, and loses the kingdom — [[Saul Rejected over Amalek]]
+- **1 Samuel 27:8–9** — David raids the Amalekites from Ziklag toward Shur and Egypt, leaves no man or woman alive, and
+  brings the livestock to Achish — [[David Among the Philistines at Ziklag]]
 - **Esther 3:1** — *"Haman the son of Hammedatha the Agagite"*
 - **Deuteronomy 23:7** — *"You shall not abhor an Edomite, for he is your brother"*
 
@@ -105,6 +107,7 @@ Deuteronomy 12:10; 24:9; 25:6, 17–19; Genesis 25:29–30; Joshua 10:19 at bibl
 | **Deuteronomy 25:17–19** | the law | the memory to be blotted out, and not forgotten |
 | **1 Samuel 14:48** | Saul | *struck the Amalekites, and delivered Israel*; the summary credits the war |
 | **1 Samuel 15** | Saul | spares Agag; *"Yahweh has rejected you from being king"* |
+| **1 Samuel 27:8–9** | David | raids Amalek toward Shur and Egypt from Ziklag, leaving no witness alive and bringing spoil to Achish |
 | **1 Samuel 30** | David | an Amalekite raid on Ziklag, four hundred escape on camels |
 | **2 Samuel 1** | an Amalekite | claims to have killed Saul, and is executed for it |
 | **Esther 3–9** | Haman **the Agagite** | the last attempt, and the reversal |
@@ -181,3 +184,15 @@ Saul destroys *all the people* and spares the king and the best animals (8–9);
 later rows (chapter 30; 2 Samuel 1) show that *all the people* did not end the Amalekites in the narrative, and the
 chapter does not reconcile its verse 8 with them. See [[Saul Rejected over Amalek]]. Source: stored WEB Genesis 25:18;
 Deuteronomy 25:17–19; 1 Samuel 14:47; 15:1–35. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
+
+### 1 Samuel 27:8–9 now ingested
+
+From [[Ziklag]], David raids [[The Geshurites]], [[The Girzites]], and *the Amalekites; for those were the inhabitants of
+the land, who were of old, on the way to Shur, even to the land of Egypt* (27:8) — the exact desert line of 15:7 and
+Genesis 25:18. The scene inverts chapter 15: without any narrated command or *ḥērem* verb, David kills *no man or woman
+alive* purely to keep witnesses from [[Gath]] (*Lest they should tell about us*, 27:11), while carrying off the exact
+same four kinds of livestock listed in 15:3 (*sheep, the cattle, the donkeys, the camels*, plus *clothing*, 27:9) to
+[[Achish (son of Maoch)]]. The Amalekites' presence here confirms that 15:8 (*utterly destroyed all the people*) did not
+end them in the narrative and prepares their retaliatory burning of Ziklag in chapter 30. See
+[[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 15:3, 7–9; 27:8–11; 30:1. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.

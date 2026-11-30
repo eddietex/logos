@@ -33,7 +33,10 @@ him to me?* (1 Samuel 21:14). In Gerar the king's rebuke falls on the deceiver. 
 servants, because the deception works.
 
 **The name that joins them.** 1 Samuel calls the king of Gath *Achish* in every verse it names him (21:10, 11, 12, 14;
-27:2; 29:2–9, stored WEB). The heading of Psalm 34 attaches the psalm to this episode with the phrase 1 Samuel uses,
+27:2–12; 28:1–2, [[David Among the Philistines at Ziklag]]; 29:2–9, stored WEB). In chapter 27 David returns openly
+with six hundred men to the same king who refused him his house in 21:15, and again Yahweh is never named — this time
+Achish welcomes him, grants him [[Ziklag]], and trusts his deceptive reports completely (*Achish believed David*,
+27:12). The heading of Psalm 34 attaches the psalm to chapter 21 with the phrase 1 Samuel uses,
 *šannôṯô ʾeṯ-ṭaʿmô*, *changing his ṭaʿam* (compare *wayšannô ʾeṯ-ṭaʿmô*, 1 Samuel 21:14 WLC), but names the king
 *ʾăḇîmeleḵ*, *Abimelech*. Gerar's kings are the only other Abimelechs before Judges 9, and Genesis 26:1 makes one of
 them a *king of the Philistines*. Most readers take the heading as evidence that *Abimelech* was a Philistine royal title

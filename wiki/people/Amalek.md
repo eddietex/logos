@@ -7,6 +7,20 @@ tags: [person]
 
 ## Overview
 
+### Raided from Ziklag — 1 Samuel 27:8–9
+
+During his sixteen months under [[Achish (son of Maoch)]], [[David]] and [[David's Men]] raid [[The Geshurites]],
+[[The Girzites]], and *the Amalekites; for those were the inhabitants of the land, who were of old, on the way to Shur,
+even to the land of Egypt* (27:8) — the exact frontier where Saul fought them in 15:7. David *saved no man or woman
+alive* (27:9, 11) and carries off *the sheep, the cattle, the donkeys, the camels, and the clothing* to Achish (27:9),
+telling Achish he raided Judah and its southern neighbors instead (27:10). No *ḥērem* verb is used: the narrator gives
+David's motive as operational secrecy (*Lest they should tell about us*, 27:11). The survival of Amalekites here after
+15:8 said Saul *utterly destroyed all the people* stands in the text without reconciliation, and sets up the Amalekites'
+retaliatory raid on [[Ziklag]] in chapter 30. See [[David Among the Philistines at Ziklag]] and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]].
+
+Source: stored WEB 1 Samuel 15:3, 7–9; 27:8–11; 30:1. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The ban, and Agag — 1 Samuel 15
 
 Samuel gives Saul Yahweh's word: *I remember what Amalek did to Israel, how he set himself against him on the way,
@@ -175,6 +189,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   [[Justice, Family Duty, Honest Weights, and Amalek]]
 - Struck by Saul, in the summary of his reign — 1 Samuel 14:48, [[Saul's Wars and Household]]
 - Struck by Saul from Havilah to Shur; Agag and the best of the livestock spared, at the cost of Saul's kingdom — 1 Samuel 15, [[Saul Rejected over Amalek]]
+- Raided by David and his men from Ziklag on the way to Shur and Egypt; no man or woman left alive; livestock and
+  clothing taken to Achish — 1 Samuel 27:8–11, [[David Among the Philistines at Ziklag]]
 - Haman the Agagite — Esther 3:1
 - The Amalekite is *in the valley*, with the Canaanite — Numbers 14:25,
   [[The People Refuse the Land]]
@@ -182,6 +198,8 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   14:43–45, [[The Defeat at Hormah]]
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–9; raided by David toward Shur and Egypt; no man or woman
+  left alive; livestock taken to Achish.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2–9, 18–20, 32–33; the ban, the battle, and Agag.
 
 - [[Saul's Wars and Household]] — 1 Samuel 14:48; *struck the Amalekites*.
@@ -219,6 +237,7 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
 - [[Saul]] — who strikes his people (1 Samuel 14:48; 15:7)
 - [[Agag]] — their king, spared by Saul and killed by Samuel (1 Samuel 15:8, 33)
 - [[Samuel]] — who brings the order and kills Agag (1 Samuel 15:1–3, 33)
+- [[David]] — who raids them from Ziklag alongside [[The Geshurites]] and [[The Girzites]] (1 Samuel 27:8–9)
 
 ## Themes associated
 

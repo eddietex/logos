@@ -30182,3 +30182,60 @@ bible-api.com (`translation=web`), 2026-11-30.
 Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
 Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
 links, baseline 53 not-yet-started books.
+
+## [2026-11-30] ingest | 1 Samuel 27.1-28.2 — David Among the Philistines at Ziklag
+
+Unattended run (`/ingest auto`). Created [[David Among the Philistines at Ziklag]]; people [[The Geshurites]],
+[[The Girzites]], and [[The Jerahmeelites]]; and connections [[Made Odious - Baash from Shechem to Absalom]] and
+[[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]]. Revised [[1 Samuel]] (overview paragraph, box
+checked, key themes, key people, key places); people [[David]], [[Achish (son of Maoch)]] (1 Kings 2:39 checked, ahead
+note trimmed to ch. 29), [[Saul]], [[David's Men]], [[Ahinoam (of Jezreel)]], [[Abigail (wife of David)]], [[Nabal]],
+[[Amalek]], [[Kenites]], and [[The Philistines]]; places [[Ziklag]], [[Gath]], [[The Land of the Philistines]],
+[[Shur]], [[The Negev]], [[Egypt]], and [[Geshur]]; themes [[Deception]], [[Land and Sojourning]], [[The Nations]],
+[[War]], [[Kingship and Empire]], [[Slavery and Servitude]], [[Faith]], [[Life and Death]], [[Favor and Grace]],
+[[Language and Speech]], [[Marriage]], and [[Wealth and Possessions]]; and connections
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]],
+[[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]],
+[[Amalek - From a Concubine's Son to Israel's First Enemy]],
+[[Hobab and the Kenites - Numbers 10, Judges 1 and 4, and 1 Samuel 15]],
+[[The Hebrew Servant Goes Free - Exodus 21, Deuteronomy 15, and Jeremiah 34]],
+[[A Sure House - The Faithful Priest and the House of David]], and
+[[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. Forward references marked *not yet
+ingested* were pointed at the new page in [[David Spares Saul at the Hill of Hachilah]],
+[[David Feigns Madness at Gath]], [[Goliath Defies Israel]], [[Saul Kills the Priests of Nob]],
+[[Jonathan Strengthens David at Horesh]], [[David, Nabal, and Abigail]], and [[Saul's Sacrifice at Gilgal]]. Also
+`wiki/books/index.md` (43 / 47), People Index A-E (six revised), F-M (three new, one revised), and N-Z (three revised),
+`wiki/places/index.md` (seven revised), `wiki/themes/index.md` (twelve rows), Connections Index A-C (two revised), D-H
+(four revised), I-N (one new), and O-S (one new, one revised), and `wiki/index.md`. Frontmatter totals: 529 passages,
+419 people, 628 places, 88 themes, 998 connections.
+
+Judgment calls: the planned boundary 27:1–28:2 and title *David Among the Philistines at Ziklag* stand, keeping 28:1–2
+with the Ziklag vassalage arc before 28:3 shifts to Samuel's death notice and Saul at Endor. Three new people pages:
+[[The Geshurites]] (southern people of Joshua 13:2 and 1 Samuel 27:8, kept distinct in filename from the place page
+[[Geshur]]), [[The Girzites]] (hapax people of 27:8, paralleling [[The Maonites]]), and [[The Jerahmeelites]] (Judahite
+Negev clan recurring at 30:29 and traced to Jerahmeel son of Hezron in 1 Chronicles 2:9, 25–42). *Maoch* (27:2) is
+patronymic-only and gets no separate page (recorded on [[Achish (son of Maoch)]]); the unnamed households of David's
+men (27:3) and the unnamed informants to Saul (27:4) get no pages. No new place pages: [[The Land of the Philistines]],
+[[Gath]], [[Ziklag]], [[Shur]], [[Egypt]], and [[The Negev]] already exist, and *the royal city* (27:5) is Gath. Two
+new connections for uncaptured threads: [[Made Odious - Baash from Shechem to Absalom]] (*bāʾaš*, lemma 887) and
+[[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]] (*ʿeḇeḏ ʿôlām*); seven existing connections
+touching the pericope were updated rather than duplicated.
+
+Recorded, not resolved: duration *yāmîm wəʾarbāʿâ ḥŏḏāšîm* (27:7 — idiomatic *a full year and four months* vs. literal
+*days and four months*); MT *ʾal-pəšaṭtem* (*Did you not raid?*, 27:10) vs. versions/WEB *Against whom have you made a
+raid?*; Ketiv *Girzites* (*wəhaggirzî*) vs. Qere *Gizrites* (*wəhaggizrî*, 27:8); relation between southern Geshurites
+(Joshua 13:2; 1 Samuel 27:8) and northern [[Geshur]] beside Bashan; Amalekites surviving on the Shur frontier after
+1 Samuel 15:8 (*utterly destroyed all the people*); narrator's non-evaluation of David's despair, slaughter for secrecy,
+and deception with Yahweh unnamed throughout 27:1–28:2; *Achish son of Maoch* (27:2) vs. *Achish son of Maacah* (1 Kings
+2:39); and Ziklag allotted to Judah/Simeon in Joshua 15:31; 19:5 yet held by Achish and granted to David in 27:6.
+
+Sources: 1 Samuel 27:1–28:2 from stored WEB (`raw/bible/1 Samuel.md`), with the not-yet-ingested 1 Samuel 29:1–11 and
+30:1–31. Comparisons from stored WEB Genesis–Joshua, Judges 17:10, 1 Samuel, Job, Proverbs, and Ecclesiastes as cited on
+the passage page. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Sam`, `1Kgs`, `1Chr`, `Job`,
+`Prov`, and `Eccl`, checked 2026-11-30; occurrence claims cover those files only. 2 Samuel 1:1; 2:4; 4:10; 10:6; 16:21;
+1 Kings 2:39–40; 1 Chronicles 2:9, 25–27; 12:1–2, 19–20; and Nehemiah 11:28 checked at bible-api.com (`translation=web`),
+2026-11-30. Greek variants on 27:8 and 27:10 are recalled, not checked.
+
+Link check: `scripts/link-check.sh` stops at line 64 on this host (`declare: -A: invalid option`; macOS bash 3.2).
+Both checks were run through a line-for-line Python port of `scripts/link-check.sh`: no wrapped links, no dangling
+links, no duplicate basenames, baseline 53 not-yet-started books.

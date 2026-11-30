@@ -321,8 +321,8 @@ against Amasa repeats Abishai's *not a second time* (2 Samuel 20:10).
 - 1 Samuel 23:7, 11–14, 20; 24:4, 10, 18 — *delivered up into your hand* (*sāḡar* and *nāṯan*) —
   [[David Saves Keilah]], [[Delivered Up - Saul's Claim at Keilah and the Hand of God]]
 - 1 Samuel 25:38 — *Yahweh struck Nabal* (*nāḡap̄*) — [[David, Nabal, and Abigail]]
-- 1 Samuel 12:25; 27:1 — *perish* / *consumed* (*sāp̄â*) — [[Samuel's Farewell Address]] (27:1 stored WEB; not yet
-  ingested)
+- 1 Samuel 12:25; 27:1 — *perish* / *consumed* (*sāp̄â*) — [[Samuel's Farewell Address]],
+  [[David Among the Philistines at Ziklag]]
 - Genesis 2:21; 15:12; Job 4:13; 33:15; Proverbs 19:15; Isaiah 29:10 — *tardēmâ*, *deep sleep* —
   [[The Garden of Eden]], [[The Covenant Between the Pieces]], [[Eliphaz's First Speech]],
   [[Elihu Speaks in Anger]], [[Better Is the Poor Who Walks in Integrity]],
@@ -330,7 +330,7 @@ against Amasa repeats Abishai's *not a second time* (2 Samuel 20:10).
 - Genesis 4:10, 14; Deuteronomy 4:28; 13:6; 28:36, 64; Joshua 22:19, 25; 1 Samuel 27:1–3; 2 Kings 5:17 — driven out of
   *Yahweh's inheritance* to *serve other gods* — [[Cain and Abel]], [[No Form Seen and No Image Made]],
   [[Do Not Follow Other Gods]], [[Curses for Disobedience]], [[The Altar of Witness by the Jordan]],
-  [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]
+  [[David Among the Philistines at Ziklag]], [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]
 - Genesis 8:21; Leviticus 26:31 — *smell* (*rûaḥ* Hiphil) an offering — [[The Waters Recede]],
   [[Covenant Warnings and Remembered Promises]], [[A Pleasing Aroma]]
 - 1 Samuel 13:13; 2 Samuel 24:10 — *played the fool* (*sāḵal*) — [[Saul's Sacrifice at Gilgal]],
@@ -357,7 +357,7 @@ against Amasa repeats Abishai's *not a second time* (2 Samuel 20:10).
 - Jeremiah 17:11 — *the partridge* (*qōrēʾ*) (WEB and WLC checked; not yet ingested)
 - Genesis 31:55; Numbers 24:25 — *returned to his place* — [[Jacob's Flight from Laban]], [[Balaam's Last Oracles]]
 - 1 Samuel 21:10–15; 27:1–3 — fleeing Israel for foreign ground — [[David Feigns Madness at Gath]],
-  [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]
+  [[David Among the Philistines at Ziklag]], [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]
 
 ## Notes
 

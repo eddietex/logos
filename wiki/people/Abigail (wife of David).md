@@ -40,12 +40,19 @@ Yahweh strikes him dead (36–38). When David sends messengers to Carmel to take
 offers *to wash the feet of the servants of my lord*, and hurries after his messengers with *five ladies of hers*
 (39–42), echoing Rebekah (Genesis 24:61).
 
-**Ahead (not yet ingested).** She goes down with David and [[Ahinoam (of Jezreel)]] to Gath and Ziklag (1 Samuel 27:3),
-is taken captive by the Amalekites and rescued by David (30:5, 18), and goes up with him to Hebron (2 Samuel 2:2, WEB
-checked), where she bears David's second son — named *Chileab* in 2 Samuel 3:3 and *Daniel* in 1 Chronicles 3:1 (both
-WEB checked; the two names are recorded without resolving the difference).
+### At Gath with David — 1 Samuel 27:3
 
-See [[David, Nabal, and Abigail]], [[A Sure House - The Faithful Priest and the House of David]],
+When [[David]] crosses into Philistia to [[Achish (son of Maoch)]], Abigail goes with him and [[Ahinoam (of Jezreel)]]
+to [[Gath]]: *even David with his two wives, Ahinoam the Jezreelitess, and Abigail the Carmelitess, Nabal's wife*
+(27:3). She is still identified by her late husband [[Nabal]]'s name and placed second after Ahinoam. See
+[[David Among the Philistines at Ziklag]].
+
+**Ahead (not yet ingested).** She is taken captive by the Amalekites at Ziklag and rescued by David (30:5, 18), and goes
+up with him to Hebron (2 Samuel 2:2, WEB checked), where she bears David's second son — named *Chileab* in 2 Samuel 3:3
+and *Daniel* in 1 Chronicles 3:1 (both WEB checked; the two names are recorded without resolving the difference).
+
+See [[David, Nabal, and Abigail]], [[David Among the Philistines at Ziklag]],
+[[A Sure House - The Faithful Priest and the House of David]],
 [[His Life Is Bound Up in the Boy's Life - Nephesh Tied to Nephesh]],
 [[By the Life of Pharaoh - Oaths Sworn by a King]], and
 [[Wait for Yahweh - Proverbs 20.22 and the Refusal of Revenge]].
@@ -61,11 +68,15 @@ morphhb), 2026-11-30.
 - Waits until Nabal is sober, tells him what happened; Nabal turns like a stone and dies ten days later — 25:36–38.
 - Receives David's marriage proposal in Carmel and rides after his messengers with five attendants to become his wife —
   25:39–42.
-- Dwells with David at Gath and Ziklag; captured and rescued at Ziklag — 1 Samuel 27:3; 30:5, 18 *(not yet ingested)*.
+- Lives with David at Gath (and Ziklag) as *Abigail the Carmelitess, Nabal's wife* — 1 Samuel 27:3,
+  [[David Among the Philistines at Ziklag]].
+- Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18 *(not yet ingested)*.
 - Goes up to Hebron and bears David's second son, Chileab / Daniel — 2 Samuel 2:2; 3:3; 1 Chronicles 3:1 *(not yet
   ingested)*.
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *Abigail the Carmelitess, Nabal's wife*, living with David
+  at Gath.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 14, 18–42; intercepts David, delivers the speech on bloodguilt and a
   sure house, and becomes David's wife after Nabal's death.
 

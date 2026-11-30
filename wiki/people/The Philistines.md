@@ -279,6 +279,16 @@ Philistines who *came to strip the slain* on Gilboa (31:8). The narrator does no
 driven from Keilah (23:5) draws Saul off him. See [[Jonathan Strengthens David at Horesh]]. Source: stored WEB 1
 Samuel 23:5, 24–28; 31:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Refuge and muster — 1 Samuel 27:1–28:2
+
+Despairing of surviving Saul *in all the borders of Israel*, [[David]] escapes into [[The Land of the Philistines]] with
+six hundred men and their households and lives under [[Achish (son of Maoch)]] at [[Gath]] and [[Ziklag]] for *a full
+year and four months* (27:1–7). *In those days, the Philistines gathered their armies together for warfare, to fight
+with Israel* (28:1), setting in motion the campaign that leads to Endor (28:3–25), Aphek (ch. 29), and Gilboa (ch. 31),
+and trapping David when Achish summons him to march with them and makes him *my bodyguard forever* (28:1–2). See
+[[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:1–28:2. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -305,9 +315,13 @@ Samuel 23:5, 24–28; 31:8. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 - The *hand* Saul hopes will kill David; two hundred killed for the bride-price; their princes go out to war — 1 Samuel 18:17–30. [[David Marries Michal]]
 - Raid Keilah's threshing floors; struck *with a great slaughter* by David and his men — 1 Samuel 23:1–5. [[David Saves Keilah]]
 - Raid the land while Saul surrounds David in the wilderness of Maon, and call him away — 1 Samuel 23:27–28. [[Jonathan Strengthens David at Horesh]]
+- Shelter David and six hundred men at Gath and Ziklag for sixteen months under Achish; gather their armies *to fight
+  with Israel* — 1 Samuel 27:1–28:2. [[David Among the Philistines at Ziklag]]
 
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 7, 11; 28:1; David's sixteen-month refuge in their land;
+  they muster their armies *to fight with Israel*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:1; Saul *had returned from following the Philistines*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:27–28; *have made a raid on the land*; Saul called away from David.
 - [[David Saves Keilah]] — 1 Samuel 23:1–5; rob Keilah's threshing floors; struck by David *with a great slaughter*.

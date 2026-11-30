@@ -546,6 +546,21 @@ his place* (26:21–25). See [[Doesn't David Hide Himself with Us - The Ziphites
 [[A Deep Sleep from Yahweh - Tardemah from Eden to Hachilah]], and
 [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]].
 
+[[David Among the Philistines at Ziklag]] (27:1–28:2) carries David out of Israel for sixteen months. Saying *in his
+heart*, *I will now perish one day by the hand of Saul* (turning 26:10's verb *sāp̄â* onto himself), David crosses with
+his six hundred men and their households — including [[Ahinoam (of Jezreel)]] and [[Abigail (wife of David)]] — to
+[[Achish (son of Maoch)]], *king of Gath* (27:1–3). Saul hears he fled to [[Gath]] and stops seeking him for good
+(27:4). David asks for a country town and receives [[Ziklag]] *that day*, *therefore Ziklag belongs to the kings of
+Judah to this day* (27:5–6). For *a full year and four months* (27:7) he raids [[The Geshurites]], [[The Girzites]], and
+[[Amalek]] toward [[Shur]] and [[Egypt]], leaving *no man or woman alive* lest word reach Gath, bringing livestock and
+clothing to Achish, and telling him he raided *the South of Judah*, [[The Jerahmeelites]], and the [[Kenites]]
+(27:8–11). Achish *believed David*: *He has made his people Israel utterly to abhor him* (*haḇʾēš hiḇʾîš*). *Therefore
+he will be my servant forever* (*ʿeḇeḏ ʿôlām*, 27:12). Neither *Yahweh* nor *God* is named once. When [[The Philistines]]
+muster *to fight with Israel*, Achish orders David into the army; David gives a two-edged reply (*Therefore you will
+know what your servant can do*), and Achish makes him *my bodyguard forever*, literally *keeper of my head* (28:1–2).
+See [[Made Odious - Baash from Shechem to Absalom]] and
+[[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]].
+
 ## Structure
 
 1. **Samuel and the house of Eli** (1–3) — Hannah's prayer and song, the corruption of Eli's sons, and
@@ -610,7 +625,7 @@ merge, or reorder them freely.
 - [x] [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22
 - [x] [[David, Nabal, and Abigail]] — 1 Samuel 25:1–44
 - [x] [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25
-- [ ] David Among the Philistines at Ziklag — 1 Samuel 27:1–28:2
+- [x] [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2
 - [ ] Saul and the Medium at Endor — 1 Samuel 28:3–25
 - [ ] The Philistines Send David Away — 1 Samuel 29:1–11
 - [ ] David Recovers the Captives of Ziklag — 1 Samuel 30:1–31
@@ -830,6 +845,9 @@ merge, or reorder them freely.
 - [[Land and Sojourning]] and [[Idolatry]] — driven out of *Yahweh's inheritance*, *saying, 'Go, serve other gods!'* (26:19–20)
 - [[Sin]] and [[Folly]] — Saul's confession: *I have sinned … I have played the fool, and have erred exceedingly* (26:21)
 - [[Righteousness]] and [[Blessing]] — *Yahweh will render to every man his righteousness and his faithfulness*; Saul's parting blessing, *You will both do mightily, and will surely prevail* (26:23, 25)
+- [[Deception]] and [[Slavery and Servitude]] — sixteen months of covert southern raids, false reports to Achish, *my servant forever* (*ʿeḇeḏ ʿôlām*), and *my bodyguard forever* (27:8–12; 28:2)
+- [[Land and Sojourning]] and [[The Nations]] — flight out of *all the borders of Israel* into Philistia; Achish grants Ziklag, *therefore Ziklag belongs to the kings of Judah to this day* (27:1–7)
+- [[Faith]] and [[Language and Speech]] — David's inward despair (*said in his heart*, 27:1) with Yahweh unnamed; Achish *believed David* (27:12); David's ambiguous war pledge (28:2)
 
 
 ## Key people
@@ -893,6 +911,8 @@ merge, or reorder them freely.
 - [[Abishai]] — *the son of Zeruiah, brother of Joab*; goes down with David into Saul's camp at Hachilah and asks to pin Saul to the ground *at one stroke* (26:6–11)
 - [[Ahimelech the Hittite]] — Hittite companion addressed by David alongside Abishai before the night raid (26:6)
 - [[Zeruiah]] and [[Joab]] — named for the first time in Abishai's lineage (26:6)
+- [[The Geshurites]] and [[The Girzites]] — southern peoples toward Shur and Egypt raided by David from Ziklag alongside [[Amalek]] (27:8)
+- [[The Jerahmeelites]] — Judahite Negev clan named alongside Judah and the [[Kenites]] in David's cover story to Achish (27:10)
 
 
 ## Key places
@@ -957,4 +977,6 @@ merge, or reorder them freely.
 - [[Carmel (Judah)]] and [[Maon]] — Nabal's shearing and Abigail's home (25:2–42)
 - [[Jezreel (Judah)]] — home of David's wife Ahinoam (25:43)
 - [[Gallim]] — home of Palti the son of Laish (25:44)
+- [[Ziklag]] — country town granted to David by Achish, belonging *to the kings of Judah to this day*, base for his sixteen-month exile in [[The Land of the Philistines]] (27:6–7)
+- [[The Negev]] — *the South of Judah, against the South of the Jerahmeelites, and against the South of the Kenites*, David's false raid targets (27:10)
 

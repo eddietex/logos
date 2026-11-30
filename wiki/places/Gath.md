@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### David's return and *the royal city* — 1 Samuel 27:2–5, 11
+
+After fleeing Gath once by feigning madness at its gate (21:10–15), [[David]] returns openly with *the six hundred men
+who were with him* to [[Achish (son of Maoch)]], *king of Gath* (27:2). This time Achish welcomes him: *David lived with
+Achish at Gath, he and his men, every man with his household*, including [[Ahinoam (of Jezreel)]] and
+[[Abigail (wife of David)]] (27:3). When [[Saul]] hears *that David had fled to Gath*, he stops hunting him altogether
+(27:4). David calls Gath *the royal city* (*ʿîr hammamlāḵâ*) when asking for a country town instead, and receives
+[[Ziklag]] (27:5–6). Throughout his sixteen months of southern raids, David leaves no man or woman alive *to bring them
+to Gath*, lest survivors expose his true targets to Achish (27:11). See [[David Among the Philistines at Ziklag]].
+
+Source: stored WEB 1 Samuel 21:10–15; 27:2–6, 11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Achish the king of Gath* — 1 Samuel 21:10–15
 
 David flees there from Nob *for fear of Saul* (21:10), carrying Goliath's sword (21:9) into Goliath's city. It is the
@@ -14,8 +26,8 @@ first time an Israelite in the stored books goes to Gath for refuge rather than 
 [[Achish (son of Maoch)]]; his servants recognize David as *the king of the land* (21:11). David pretends to be mad,
 scribbling *on the doors of the gate*, the city's public place (21:13). The gate, *dalṯôṯ haššaʿar* (21:14 WLC), is
 where he is seen, not the palace: Achish asks *Should this fellow come into my house?* (21:15), and David never gets
-inside. He returns later with six hundred men and lives *with Achish at Gath* (27:2–3, stored WEB; not yet ingested).
-See [[David Feigns Madness at Gath]].
+inside. He returns later with six hundred men and lives *with Achish at Gath* (27:2–3,
+[[David Among the Philistines at Ziklag]]). See [[David Feigns Madness at Gath]].
 
 Source: stored WEB 1 Samuel 17:4; 21:9–15; 27:2–3. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
@@ -30,8 +42,8 @@ Source: stored WEB 1 Samuel 17:52.
 
 *A champion out of the camp of the Philistines named Goliath, of Gath*, *miggaṯ* (17:4, WLC). The battle is not at
 Gath but in Judah's lowland, between Socoh and Azekah (17:1). Gath is one of the cities where the Anakim remnant stayed
-(Joshua 11:22); 1 Samuel 17 does not call Goliath one of them. Gath will later be David's refuge under Achish (21:10;
-27:2, stored WEB; not yet ingested). See [[Goliath Defies Israel]] and [[Goliath]].
+(Joshua 11:22); 1 Samuel 17 does not call Goliath one of them. Gath will later be David's refuge under Achish (21:10, [[David Feigns Madness at Gath]]; 27:2,
+[[David Among the Philistines at Ziklag]]). See [[Goliath Defies Israel]] and [[Goliath]].
 
 Source: stored WEB Joshua 11:22; 1 Samuel 17:1, 4; 21:10; 27:2. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
@@ -69,6 +81,8 @@ One of three cities where some of the Anakim remain after Joshua cuts them off f
 Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–5, 11; *the royal city* of Achish, where David settles with
+  six hundred men before receiving Ziklag, and from which he keeps all raid witnesses away.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; Achish's city, where David feigns madness at the gate.
 - [[David Kills Goliath]] — 1 Samuel 17:52; the Philistine wounded fall on the road *even to Gath*.
 - [[Goliath Defies Israel]] — 1 Samuel 17:4; Goliath's city.
@@ -90,3 +104,5 @@ Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 - Home of Goliath, the Philistine champion — 1 Samuel 17:4, [[Goliath Defies Israel]]
 - The road of the Philistine wounded reaches it — 1 Samuel 17:52, [[David Kills Goliath]]
 - David feigns madness at the doors of the gate before Achish — 1 Samuel 21:10–15, [[David Feigns Madness at Gath]]
+- David returns with six hundred men and their households, dwells with Achish in *the royal city*, and receives Ziklag —
+  1 Samuel 27:2–6, 11, [[David Among the Philistines at Ziklag]]

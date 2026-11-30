@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### David's cover story — 1 Samuel 27:10
+
+When [[Achish (son of Maoch)]] asks [[David]] where he has raided from [[Ziklag]], David names three Negev districts
+(WLC *neḡeḇ* three times): *Against the South of Judah, against the South of the Jerahmeelites, and against the South of
+the Kenites* (27:10). The report is false — David has been raiding southern non-Israelite peoples toward [[Shur]] and
+[[Egypt]] (27:8) — and relies on Achish recognizing these Negev clans as Israel's own southern flank. See
+[[David Among the Philistines at Ziklag]], [[The Jerahmeelites]], and [[Kenites]]. Source: stored WEB 1 Samuel
+27:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The land of the South — Judges 1:9, 15–16
 
 Judah goes down against the Canaanites *in the South* (9). Achsah's request names its dryness: *you
@@ -90,6 +99,8 @@ water is promised to: *"Turn again our captivity, Yahweh, like the streams in th
 
 ## Appears in
 
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:10; *the South of Judah, against the South of the
+  Jerahmeelites, and against the South of the Kenites*, David's cover story to Achish.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:9, 15–16; Judah's campaign, Achsah's dry land, and the Kenites south of Arad.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[Achsah Asks for Springs]] — Joshua 15:13–19.
@@ -141,3 +152,5 @@ water is promised to: *"Turn again our captivity, Yahweh, like the streams in th
   [[The Defeat at Hormah]]
 - Listed as *the South* among the regions to be possessed — Deuteronomy 1:7,
   [[Leave Horeb and Possess the Land]]
+- David falsely tells Achish he raided *the South of Judah*, *the South of the Jerahmeelites*, and *the South of the
+  Kenites* — 1 Samuel 27:10, [[David Among the Philistines at Ziklag]]

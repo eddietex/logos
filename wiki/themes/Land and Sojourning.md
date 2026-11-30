@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### Escape into Philistia and the grant of Ziklag — 1 Samuel 27:1–7
+
+One verse after protesting that being driven from *Yahweh's inheritance* says *Go, serve other gods!* (26:19), [[David]]
+chooses exile himself: *There is nothing better for me than that I should escape into the land of the Philistines; and
+Saul will despair of me, to seek me any more in all the borders of Israel* (27:1). Crossing with six hundred men and
+their households to [[Achish (son of Maoch)]] at [[Gath]], he asks for a country town and receives [[Ziklag]] *that day:
+therefore Ziklag belongs to the kings of Judah to this day* (27:2–6) — a town Joshua 15:31 and 19:5 had already
+allotted to Judah and Simeon, now acquired as crown property through a Philistine grant. He dwells *in the country of
+the Philistines* (*biśḏēh p̄əlištîm*, the phrase of the ark's seven-month stay in 6:1) *a full year and four months*
+(27:7). See [[David Among the Philistines at Ziklag]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]].
+Source: stored WEB Joshua 15:31; 19:5; 1 Samuel 6:1; 26:19; 27:1–7; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Driven out of *Yahweh's inheritance* — 1 Samuel 26:19–20
 
 From the ridge opposite Hachilah, [[David]] names what Saul's pursuit is doing to him: human slanderers *have driven
@@ -1167,6 +1179,8 @@ and recites a father who *"lived there"* in Egypt, *wayyāgor*, as a sojourner (
 us"* (15). See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:1–15; Genesis 12:10.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–7; flight out of *all the borders of Israel* into Philistia
+  for sixteen months; Achish's grant of Ziklag, belonging *to the kings of Judah to this day*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19–20; *driven me out today that I shouldn't cling to
   Yahweh's inheritance, saying, "Go, serve other gods!"*; *away from the presence of Yahweh*.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–5; Adullam, Moab, and *go into the land of Judah*.

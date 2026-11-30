@@ -18,20 +18,30 @@ marks David's first narrated plural marriage — *and they both became his wives
 and the wiki keeps them apart. Her town *Jezreel* is filed under [[Jezreel (Judah)]], listed beside [[Carmel (Judah)]]
 and [[Maon]] in Joshua 15:55–56, though the verse itself does not qualify it against Issachar's [[Jezreel]].
 
-**Ahead (not yet ingested).** She is consistently listed before Abigail in later notices: with David at Gath and Ziklag
-(1 Samuel 27:3), taken captive by the Amalekites and recovered (30:5, 18), and going up with David to Hebron (2 Samuel
-2:2, WEB checked), where she bears David's firstborn son, Amnon (2 Samuel 3:2; 1 Chronicles 3:1, WEB checked).
+### At Gath with David — 1 Samuel 27:3
 
-See [[David, Nabal, and Abigail]]. Source: stored WEB Joshua 15:55–56; 1 Samuel 14:50; 25:43–44; 27:3; 30:5, 18. 2
-Samuel 2:2; 3:2; 1 Chronicles 3:1 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures
-morphhb), 2026-11-30.
+When [[David]] crosses into Philistia with his six hundred men, she is named first of his two wives: *David lived with
+Achish at Gath, he and his men, every man with his household, even David with his two wives, Ahinoam the Jezreelitess,
+and Abigail the Carmelitess, Nabal's wife* (27:3). That order — Ahinoam before Abigail — holds through the rest of her
+appearances. See [[David Among the Philistines at Ziklag]].
+
+**Ahead (not yet ingested).** She is taken captive by the Amalekites at Ziklag and recovered (30:5, 18), and goes up
+with David to Hebron (2 Samuel 2:2, WEB checked), where she bears David's firstborn son, Amnon (2 Samuel 3:2;
+1 Chronicles 3:1, WEB checked).
+
+See [[David, Nabal, and Abigail]] and [[David Among the Philistines at Ziklag]]. Source: stored WEB Joshua 15:55–56;
+1 Samuel 14:50; 25:43–44; 27:3; 30:5, 18. 2 Samuel 2:2; 3:2; 1 Chronicles 3:1 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Timeline / key events
-- Taken by David as wife alongside Abigail — 1 Samuel 25:43.
-- Lives with David at Gath and Ziklag; captured and rescued — 1 Samuel 27:3; 30:5, 18 *(not yet ingested)*.
+- Taken by David as wife alongside Abigail — 1 Samuel 25:43, [[David, Nabal, and Abigail]].
+- Lives with David at Gath (and Ziklag) as *Ahinoam the Jezreelitess* — 1 Samuel 27:3,
+  [[David Among the Philistines at Ziklag]].
+- Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18 *(not yet ingested)*.
 - Goes up to Hebron and bears David's firstborn, Amnon — 2 Samuel 2:2; 3:2; 1 Chronicles 3:1 *(not yet ingested)*.
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *Ahinoam the Jezreelitess*, living with David at Gath.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:43; taken by David as wife alongside Abigail.
 
 ## Related people

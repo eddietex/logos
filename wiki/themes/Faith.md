@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### Despair in the heart and *Achish believed David* — 1 Samuel 27:1, 12
+
+One verse after Saul's parting blessing at Hachilah, [[David]] speaks *in his heart* with no prayer, no prophet, and
+no inquiry of Yahweh — *I will now perish one day by the hand of Saul* (27:1), turning 26:10's verb (*sāp̄â*) onto
+himself. Neither *Yahweh* nor *God* appears once in 27:1–28:2. Yet the root of biblical trust (*ʾāman*, lemma 539)
+appears once, in sharp irony: *Achish believed David* (*wayyaʾămēn ʾāḵîš bəḏāwiḏ*, 27:12, WLC) — the sixth and final
+occurrence of *ʾāman* in 1 Samuel (after *faithful* priest/servant and *sure house*, 2:35; 3:20; 22:14; 25:28), here
+describing a Philistine king placing complete confidence in a fabricated raid report. See
+[[David Among the Philistines at Ziklag]] and [[A Sure House - The Faithful Priest and the House of David]]. Source:
+stored WEB 1 Samuel 26:10, 25; 27:1, 12; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Strengthened his hand in God* — 1 Samuel 23:16–17
 
 *Wayḥazzēq ʾeṯ-yāḏô bēʾlōhîm* (23:16, WLC): Jonathan's encouragement is placed *in God*, and his *Don't be afraid*
@@ -417,6 +428,8 @@ was no sword in the hand of David* (17:50), confirms the confession in the event
 prevail by strength* (2:9). See [[David Kills Goliath]]. Source: stored WEB 1 Samuel 2:9; 17:37, 45–50.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
+  while *Achish believed David* (*wayyaʾămēn*) in a lie.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–17; *strengthened his hand in God*; *Don't be afraid*.
 - [[David Kills Goliath]] — 1 Samuel 17:45–47; *in the name of Yahweh of Armies*; *the battle is Yahweh's*.
 - [[David Comes to the Camp]] — 1 Samuel 17:34–37; *Yahweh who delivered me out of the paw of the lion … will deliver me*.

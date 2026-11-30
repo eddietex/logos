@@ -7,6 +7,12 @@ tags: [place]
 
 ## Overview
 
+### *Even to the land of Egypt* — 1 Samuel 27:8
+
+From [[Ziklag]], [[David]] and [[David's Men]] raid [[The Geshurites]], [[The Girzites]], and [[Amalek]], *on the way
+to Shur, even to the land of Egypt* (27:8) — naming Egypt as the southern border of the desert raiding corridor, as at
+Genesis 25:18 and 1 Samuel 15:7. See [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:8.
+
 ### *I brought Israel up out of Egypt* — 1 Samuel 10:18
 
 Samuel opens the assembly at Mizpah with Yahweh's words: *I brought Israel up out of Egypt, and I delivered you out
@@ -540,6 +546,8 @@ The king *"shall not multiply horses to himself, nor cause the people to return 
 See [[The Law for the King]]. Source: stored WEB Deuteronomy 17:16.
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; *on the way to Shur, even to the land of Egypt*, the far
+  border of David's southern raids.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2, 6–7; Amalek's attack and the Kenites' kindness *when they came up out of Egypt*; Shur *before Egypt*.
 
 - [[Saul Chosen by Lot at Mizpah]] — 1 Samuel 10:18; *I brought Israel up out of Egypt*.

@@ -7,6 +7,18 @@ tags: [person]
 
 ## Overview
 
+### *The South of the Kenites* — 1 Samuel 27:10
+
+When [[Achish (son of Maoch)]] asks [[David]] where he has raided from [[Ziklag]], David answers, *Against the South of
+Judah, against the South of the Jerahmeelites, and against the South of the Kenites* (27:10; WLC *neḡeḇ haqqênî*). The
+report is a cover story — David actually raided [[The Geshurites]], [[The Girzites]], and [[Amalek]] (27:8) — and it
+works because Achish recognizes the Kenites as part of Judah's southern sphere, so attacking them would make David
+*utterly abhorred* by Israel (27:12). At 30:29 (stored WEB; not yet ingested) David sends part of the Amalekite plunder
+to *the cities of the Kenites*, confirming the alliance his lie protected. See
+[[David Among the Philistines at Ziklag]] and [[Hobab and the Kenites - Numbers 10, Judges 1 and 4, and 1 Samuel 15]].
+
+Source: stored WEB 1 Samuel 27:8–12; 30:29. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Spared for their kindness — 1 Samuel 15:6
 
 Before he strikes Amalek, Saul warns the Kenites: *Go, depart, go down from among the Amalekites, lest I destroy you
@@ -69,8 +81,12 @@ Source: stored WEB Numbers 23:27–24:25.
 - Numbers 23:27–24:25 — named in Balaam’s oracle, not a separate narrated encounter.
 - Judges 1:16 — Go up from Jericho with Judah and settle south of Arad — [[Judah's Conquests and Achsah's Springs]]
 - 1 Samuel 15:6 — Warned by Saul to leave the Amalekites, for their kindness to Israel — [[Saul Rejected over Amalek]]
+- 1 Samuel 27:10 — *The South of the Kenites*, falsely named by David to Achish as a raid target —
+  [[David Among the Philistines at Ziklag]]
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:10; *the South of the Kenites*, named in David's cover story
+  to Achish.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:6; warned away from Amalek for their *kindness* to Israel.
 - [[Jael and Sisera]] — Judges 4:17–22; the house of Heber at peace with Jabin; Jael kills Sisera.
 - [[Deborah and Barak]] — Judges 4:11; Heber separates from them and pitches near Kedesh.
@@ -83,6 +99,8 @@ Source: stored WEB Numbers 23:27–24:25.
 - [[Balaam]]
 - [[Jael]] — wife of Heber the Kenite (Judges 4:17).
 - [[Saul]] — who warns them to leave the Amalekites (1 Samuel 15:6).
+- [[David]] — who falsely claims to Achish to have raided them (1 Samuel 27:10) and later sends them spoil (30:29).
+- [[The Jerahmeelites]] — named beside them in David's cover story (27:10) and spoil list (30:29).
 
 ## Themes associated
 - [[Kingship and Empire]]

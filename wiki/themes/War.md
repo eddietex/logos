@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### Raids from Ziklag and the Philistine muster — 1 Samuel 27:8–11; 28:1–2
+
+From [[Ziklag]], [[David]] and [[David's Men]] habitually raid (*wayyip̄šəṭû*, *pāšaṭ*, 27:8, 10) [[The Geshurites]],
+[[The Girzites]], and [[Amalek]] toward [[Shur]] and [[Egypt]], leaving *no man or woman alive* to prevent witnesses
+from reaching [[Gath]] and carrying off *the sheep, the cattle, the donkeys, the camels, and the clothing* (27:8–11).
+Unlike chapter 15, no command or *ḥērem* verb is given: the slaughter serves operational secrecy (*Lest they should tell
+about us*). Then [[The Philistines]] gather *their armies together for warfare, to fight with Israel*, and Achish orders
+David into the field and makes him *my bodyguard forever* (28:1–2). See [[David Among the Philistines at Ziklag]].
+Source: stored WEB 1 Samuel 27:8–11; 28:1–2; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The night infiltration at Hachilah — 1 Samuel 26:2–16
 
 Saul marches down to the wilderness of Ziph with *three thousand chosen men of Israel* and encamps *within the place of
@@ -1111,6 +1121,8 @@ David *killed them with a great slaughter*, *makkâ ḡǝḏôlâ*, the phrase u
 stored WEB Joshua 10:10, 20; Judges 11:33; 15:8; 1 Samuel 4:10; 19:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–11; 28:1–2; covert southern raids with total slaughter and
+  livestock plunder; Philistine war muster *to fight with Israel*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:2–16; three thousand chosen men; the camp *within the
   place of the wagons*; spies, night infiltration, and Abner's failed watch.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:26–28; Saul called from pursuing David to meet a Philistine raid.

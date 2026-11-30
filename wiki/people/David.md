@@ -439,7 +439,33 @@ return, tells Saul to send a young man for the spear, and commits his vindicatio
 
 Source: stored WEB 1 Samuel 20:31; 24:1–22; 25:38; 26:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Among the Philistines at Ziklag — 1 Samuel 27:1–28:2
+
+Immediately after Saul's parting blessing at Hachilah, David *said in his heart*, *I will now perish one day by the
+hand of Saul* (27:1), turning 26:10's verb *sāp̄â* onto himself without inquiring of Yahweh. Neither *Yahweh* nor *God*
+appears once in 27:1–28:2. Crossing over with his six hundred men and their households — including
+[[Ahinoam (of Jezreel)]] and [[Abigail (wife of David)]] — to [[Achish (son of Maoch)]], *king of Gath*, David
+achieves his goal at once: Saul hears he fled to Gath *and he sought no more again for him* (27:2–4). Asking for a
+country town, he receives [[Ziklag]] *that day*, *therefore Ziklag belongs to the kings of Judah to this day* (27:5–6).
+
+For *a full year and four months* (27:7) David conducts a covert double life from Ziklag: raiding [[The Geshurites]],
+[[The Girzites]], and [[Amalek]] toward [[Shur]] and [[Egypt]], leaving *no man or woman alive* lest witnesses reach
+Gath, bringing livestock and clothing to Achish, and reporting that he raided *the South of Judah*,
+[[The Jerahmeelites]], and the [[Kenites]] (27:8–11). Achish *believed David* (*wayyaʾămēn*): *He has made his people
+Israel utterly to abhor him* (*haḇʾēš hiḇʾîš*). *Therefore he will be my servant forever* (*ʿeḇeḏ ʿôlām*, 27:12). The
+ruse succeeds so thoroughly that when [[The Philistines]] muster *to fight with Israel*, Achish orders David into the
+army; David answers with calculated ambiguity (*Therefore you will know what your servant can do*), and Achish appoints
+him *my bodyguard forever* (literally *keeper of my head*, 28:1–2). See [[David Among the Philistines at Ziklag]],
+[[Made Odious - Baash from Shechem to Absalom]], and
+[[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]].
+
+Source: stored WEB 1 Samuel 26:10, 19, 25; 27:1–28:2. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 1 Samuel 27:1–28:2 — despairs of surviving Saul in Israel; crosses with six hundred men and their households to Achish
+  of Gath; receives Ziklag for sixteen months; raids the Geshurites, Girzites, and Amalekites without leaving witnesses
+  while reporting raids on Judah's Negev; gives an ambiguous pledge when summoned to war against Israel and is named
+  Achish's bodyguard. [[David Among the Philistines at Ziklag]]
 - 1 Samuel 26:1–25 — reported again by the Ziphites; scouts Saul's camp at Hachilah and enters it by night with Abishai;
   refuses to let Abishai strike *Yahweh's anointed*, takes Saul's spear and water jar under *a deep sleep from Yahweh*,
   rebukes Abner as *worthy to die*, protests being driven from *Yahweh's inheritance*, ignores Saul's invitation to
@@ -502,6 +528,9 @@ Source: stored WEB 1 Samuel 20:31; 24:1–22; 25:38; 26:1–25. Hebrew WLC (Open
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2; crosses to Achish of Gath with six hundred men;
+  receives Ziklag; raids southern peoples for sixteen months while deceiving Achish; summoned to war and appointed
+  Achish's *bodyguard forever*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–25; enters Saul's camp by night with Abishai; refuses to
   stretch out his hand against *Yahweh's anointed*; takes the spear and water jar; rebukes Abner; protests being driven
   out of *Yahweh's inheritance*; ignores Saul's offer to return.
@@ -542,6 +571,10 @@ Source: stored WEB 1 Samuel 20:31; 24:1–22; 25:38; 26:1–25. Hebrew WLC (Open
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[The Geshurites]], [[The Girzites]], and [[Amalek]] — southern peoples raided by David from Ziklag without leaving
+  witnesses (27:8–11)
+- [[The Jerahmeelites]] and [[Kenites]] — Judahite and Negev allies David falsely claims to Achish to have raided
+  (27:10)
 - [[Abishai]] — *son of Zeruiah, brother of Joab* (and David's nephew by 1 Chronicles 2:15–16); goes down with David into
   Saul's camp at Hachilah and is restrained from striking Saul (26:6–12)
 - [[Ahimelech the Hittite]] — Hittite companion addressed alongside Abishai before the night raid (26:6)

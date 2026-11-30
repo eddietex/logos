@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### Sixteen months of covert raids and a two-edged pledge — 1 Samuel 27:8–12; 28:2
+
+From [[Ziklag]], [[David]] conducts a sustained double life under [[Achish (son of Maoch)]]. Raiding
+[[The Geshurites]], [[The Girzites]], and [[Amalek]] toward [[Shur]] and [[Egypt]], he leaves *no man or woman alive*
+to reach [[Gath]] (*Lest they should tell about us*, 27:9, 11) and tells Achish he raided *the South of Judah*,
+[[The Jerahmeelites]], and the [[Kenites]] (27:10). Achish *believed David* (*wayyaʾămēn*) and concludes *He has made
+his people Israel utterly to abhor him* (*haḇʾēš hiḇʾîš*, 27:12). When the Philistines muster against Israel, David
+replies with calculated ambiguity — *Therefore you will know what your servant can do* — and Achish makes him *my
+bodyguard forever* (28:1–2). The narrator neither praises nor rebukes the ruse. See
+[[David Among the Philistines at Ziklag]] and [[Made Odious - Baash from Shechem to Absalom]]. Source: stored WEB
+1 Samuel 27:8–12; 28:1–2; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *He deals very crafty* — 1 Samuel 23:22
 
 Saul tells the Ziphites to make sure of David's *haunt* and *lurking places*, *for I have been told that he deals very
@@ -515,6 +527,8 @@ narrator passes no judgment on the deception; it succeeds in drawing Saul's true
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 16:2–5; 19:13–17; 20:5–6, 19, 28–33.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8–12; 28:2; false raid reports to Achish, total slaughter of
+  witnesses to keep the cover, and a two-edged pledge when summoned to war.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:22; *he deals very crafty*, on hearsay.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–22; the lie at Nob paid for by the priests; Doeg omits it; David confesses the cost.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:13; feigned madness before Achish; *Do I lack madmen?*

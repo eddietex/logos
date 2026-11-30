@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### Crown land and southern plunder — 1 Samuel 27:6, 9
+
+Two acquisitions frame David's stay in Philistia. First, [[Achish (son of Maoch)]] grants him [[Ziklag]] *that day:
+therefore Ziklag belongs to the kings of Judah to this day* (27:6) — a Philistine fief that becomes permanent royal
+property of Judah's dynasty. Second, on his raids against [[The Geshurites]], [[The Girzites]], and [[Amalek]], David
+*took away the sheep, the cattle, the donkeys, the camels, and the clothing* and brings the spoil back to Achish
+(27:9) — the exact four kinds of Amalekite livestock Saul was forbidden to keep in 15:3, 9, here taken as tribute and
+cover. See [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 15:3, 9; 27:6, 9.
+
 ### Dishonest gain, and what the king will take — 1 Samuel 8:3, 11–17
 
 Samuel's sons *turned away after dishonest gain*, *beṣaʿ*, and *took bribes*, *šōḥaḏ* (8:3, WLC), the gain
@@ -997,6 +1006,8 @@ otherwise at Genesis 14:23, Abram's *lest you should say, 'I have made Abram ric
 Source: stored WEB 1 Samuel 17:12–40; Genesis 14:23; 1 Samuel 2:7; Hebrew WLC.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:6, 9; Ziklag granted and belonging *to the kings of Judah to
+  this day*; plunder of sheep, cattle, donkeys, camels, and clothing.
 - [[David Comes to the Camp]] — 1 Samuel 17:25; *the king will give great riches to the man who kills him*.
 
 - [[Israel Asks for a King]] — 1 Samuel 8:3, 11–17; dishonest gain and bribes; the king's taking.

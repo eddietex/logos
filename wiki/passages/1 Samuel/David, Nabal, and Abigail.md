@@ -271,7 +271,8 @@ speech gathers threads from across 1 Samuel — *a sure house* (2:35; [[A Man of
 over Israel* (9:16; 13:14), *fights Yahweh's battles* (18:17; [[David Marries Michal]]), *blood without cause* (19:5;
 [[Jonathan Speaks for David]]), *as Yahweh lives, and as your soul lives* (20:3; [[Jonathan's Covenant and the Arrows]]),
 and *discretion* (*ṭaʿam*, 21:13; [[David Feigns Madness at Gath]]) — and points forward to Nathan's covenant promise in
-2 Samuel 7:16. The marriage notices at 42–44 prepare for David's household at Ziklag (27:3; 30:5), his sons born at
+2 Samuel 7:16. The marriage notices at 42–44 prepare for David's household at Ziklag (27:3,
+[[David Among the Philistines at Ziklag]]; 30:5), his sons born at
 Hebron (2 Samuel 3:2–3), and his demand for Michal's return from weeping Paltiel (2 Samuel 3:13–16, WEB checked).
 
 ## Key verses

@@ -21,8 +21,8 @@ tags: [connection]
 - [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:19–20** — *they have driven me out today that I
   shouldn't cling to Yahweh's inheritance, saying, "Go, serve other gods!" Now therefore, don't let my blood fall to the
   earth away from the presence of Yahweh.* *(stored WEB)*
-- **1 Samuel 27:1–3** — David flees *into the land of the Philistines* to Achish of Gath *(stored WEB; not yet
-  ingested)*.
+- [[David Among the Philistines at Ziklag]] — **1 Samuel 27:1–28:2** — David flees *into the land of the Philistines* to
+  Achish of Gath for sixteen months; neither *Yahweh* nor *God* is named once in the pericope. *(stored WEB)*
 - **2 Kings 5:17** — Naaman asks Elisha for *two mules' burden of earth*, because *your servant will from now on offer
   neither burnt offering nor sacrifice to other gods, but to Yahweh* *(WEB checked at bible-api.com, 2026-11-30; not
   yet ingested)*.
@@ -50,10 +50,12 @@ Saul's informants are doing to him:
    God in heaven above and on the earth beneath. There is no one else*), but because outside Israel a fugitive is cut
    off from Yahweh's altar, feasts, and worshiping community, living under foreign rulers and foreign cults.
 
-**The immediate sequel.** Verse 26:19 is not abstract rhetoric. In the very next verse of the book (27:1–2), David
-concludes *There is nothing better for me than that I should escape into the land of the Philistines*, and settles
-under Achish of Gath for sixteen months. Earlier at Gath ([[David Feigns Madness at Gath]], 21:10–15), Yahweh was not
-named once; see [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]].
+**The immediate sequel.** Verse 26:19 is not abstract rhetoric. In the very next verse of the book (27:1–2,
+[[David Among the Philistines at Ziklag]]), David concludes *There is nothing better for me than that I should escape
+into the land of the Philistines*, and settles under Achish of Gath for sixteen months. Just as during his earlier
+flight to Gath ([[David Feigns Madness at Gath]], 21:10–15), neither *Yahweh* nor *God* is named once across all of
+27:1–28:2; see [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]. David does not serve Philistine
+gods, yet he leaves Israel without inquiring of Yahweh and survives by deception and slaughter.
 
 **Recorded, not resolved — territoriality vs. access to worship.** Readers debate whether David's *Go, serve other
 gods!* reflects an ancient Near Eastern assumption that a deity's worship was bound to his own territory (often set

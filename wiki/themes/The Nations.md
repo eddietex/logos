@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### Vassal to Achish, raider of the south, and mustered against Israel — 1 Samuel 27:1–28:2
+
+[[David]] and six hundred Israelite households dwell for sixteen months in [[The Land of the Philistines]] under
+[[Achish (son of Maoch)]] at [[Gath]] and [[Ziklag]] (27:1–7). From Ziklag David raids three non-Israelite peoples of
+the southern frontier — [[The Geshurites]], [[The Girzites]], and [[Amalek]], *the inhabitants of the land, who were of
+old, on the way to Shur, even to the land of Egypt* (27:8) — while pretending to Achish to raid Judah,
+[[The Jerahmeelites]], and the [[Kenites]] (27:10). Achish concludes David is *my servant forever* (27:12) and, when
+[[The Philistines]] muster *to fight with Israel*, calls David into the Philistine army as *my bodyguard forever*
+(28:1–2). Israel's anointed lives under a foreign king and faces marching against his own people. See
+[[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:1–28:2; Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### The Edomite who obeys — 1 Samuel 22:17–18
 
 *The servants of the king wouldn't put out their hand to fall on the priests of Yahweh* (22:17). Saul turns to *Doeg
@@ -733,6 +745,8 @@ list, without explanation.
 See [[Laws for Going to War]]. Source: stored WEB Deuteronomy 20:1–20.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2; David's sixteen-month vassalage to Achish, raids on
+  the Geshurites, Girzites, and Amalekites, and Philistine war muster against Israel.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18; *Doeg the Edomite* kills the priests Israel's guard will not touch.
 - [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his parents with the king of Moab.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:10–15; David at the court of Achish, king of Gath.

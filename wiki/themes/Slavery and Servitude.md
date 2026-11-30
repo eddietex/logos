@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *My servant forever* — 1 Samuel 27:5, 12; 28:2
+
+Addressing [[Achish (son of Maoch)]], [[David]] repeatedly takes the courtly vassal style *your servant* (27:5; 28:2).
+Believing David's false report of raids against Judah, Achish concludes: *He has made his people Israel utterly to abhor
+him. Therefore he will be my servant forever* (*wəhāyâ lî ləʿeḇeḏ ʿôlām*, 27:12, WLC). In the WLC files checked
+(Genesis through 2 Samuel, Job, Proverbs, Ecclesiastes), the exact phrase *ʿeḇeḏ ʿôlām* occurs otherwise only in the
+pierced-ear slave law of Deuteronomy 15:17 and Yahweh's ironic question to Job about domesticating Leviathan (Job 41:4
+[WLC 40:28]). Achish projects permanent domestic servitude onto Israel's future king at the height of David's deception.
+See [[David Among the Philistines at Ziklag]] and
+[[A Servant Forever - Deuteronomy 15.17, 1 Samuel 27.12, and Job 41.4]]. Source: stored WEB Deuteronomy 15:17; 1 Samuel
+27:5, 12; 28:2; Job 41:4; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *You will be his servants* — 1 Samuel 8:11–17
 
 Samuel's account of *the way of the king* ends: *you will be his servants*, *wəʾattem tihyû-lô laʿăḇāḏîm*
@@ -533,6 +545,8 @@ calls himself Saul's *servant* three times (17:32, 34, 36), the word Goliath use
 21:2–27; Deuteronomy 15:12–18; Hebrew WLC.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5, 12; 28:2; *your servant*; Achish's delusion that David will
+  be *my servant forever* (*ʿeḇeḏ ʿôlām*).
 - [[David Comes to the Camp]] — 1 Samuel 17:25, 32–36; *make his father's house free*; *your servant*.
 
 - [[Goliath Defies Israel]] — 1 Samuel 17:8–9; *you servants to Saul*; *you will be our servants and serve us*.

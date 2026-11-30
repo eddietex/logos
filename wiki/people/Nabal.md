@@ -30,8 +30,8 @@ Nabal; for as his name is, so is he. Nabal is his name, and folly is with him* (
 of a king. Nabal's heart was merry within him, for he was very drunk* (36). In the morning, *when the wine had gone out
 of Nabal*, Abigail tells him what happened, *and his heart died within him, and he became as a stone* (37). *About ten
 days later, Yahweh struck Nabal, so that he died* (*wayyiggōp̄ yhwh ʾeṯ-nāḇāl wayyāmoṯ*, 38, WLC). David blesses Yahweh
-for pleading *the cause of my reproach* and returning *the evildoing of Nabal on his own head* (39). After his death he
-is remembered in his widow's designation: *Abigail the wife of Nabal the Carmelite* (27:3; 30:5; 2 Samuel 2:2; 3:3).
+for pleading *the cause of my reproach* and returning *the evildoing of Nabal on his own head* (39). After his death he is remembered in his widow's designation: *Abigail the Carmelitess, Nabal's wife* (27:3,
+[[David Among the Philistines at Ziklag]]; 30:5; 2 Samuel 2:2; 3:3).
 
 See [[David, Nabal, and Abigail]], [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]],
 [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]],
@@ -50,6 +50,7 @@ Source: stored WEB 1 Samuel 14:32; 15:19; 25:2–39; 27:3; 30:5. 2 Samuel 2:2; 3
 - Struck by Yahweh about ten days later and dies — 25:38.
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; deceased, named in Abigail's designation (*Nabal's wife*).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:2–39; the surly Calebite fool who insults David, feasts like a king, turns
   like a stone, and is struck by Yahweh.
 

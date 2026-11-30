@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *If now I have found favor in your eyes* — 1 Samuel 27:5–6
+
+Addressing [[Achish (son of Maoch)]] at [[Gath]], [[David]] deploys the classic courtly plea — *If now I have found
+favor in your eyes* (*ʾim-nāʾ māṣāʾṯî ḥēn bəʿêneyḵā*, 27:5, WLC) — to ask for a country town rather than living under
+the king's eye in *the royal city*. The plea works at once: Achish grants him [[Ziklag]] *that day* (27:6), giving
+David the autonomy he needs for sixteen months of covert southern raids. See [[David Among the Philistines at Ziklag]].
+Source: stored WEB 1 Samuel 27:5–6; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### With Yahweh and with men — 1 Samuel 2:26
 
 *The child Samuel grew on, and increased in favor both with Yahweh, and also with men* (2:26). The WEB's
@@ -276,6 +284,8 @@ idiom of Noah before Yahweh (Genesis 6:8) and of Ruth before Boaz (Ruth 2:10). H
 servant, and it will not last. See [[David Plays the Harp for Saul]]. Source: stored WEB 1 Samuel 16:14–23; Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
 ## Key passages
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5–6; *If now I have found favor in your eyes*, securing
+  Ziklag from Achish.
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:22; *he has found favor in my sight*.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:26; *increased in favor both with Yahweh, and also with men*.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:2, 10, 13; *ḥēn* three times; *Why have I found favor … since I am a foreigner?*

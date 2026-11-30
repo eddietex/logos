@@ -24,9 +24,9 @@ David becomes *captain over them*, *ləśār* (WLC), the title of his old post u
 (18:13). The band acts as one body through the rest of the book. Saul hears of *David … with the men who were with him*
 (22:6). By Keilah they are *about six hundred* (23:13). They hide in the innermost part of the cave at En Gedi (24:3).
 Against Nabal, *about four hundred men followed David, and two hundred stayed by the baggage* (25:13). The six hundred
-cross with him to Achish, *every man with his household* (27:2–3). After Ziklag, *all the wicked men and worthless
-fellows* among them refuse to share the plunder with the men left at the brook Besor (30:21–22) (27:2–3 and 30:21–22
-stored WEB; not yet ingested).
+cross with him to Achish, *every man with his household* (27:2–3, [[David Among the Philistines at Ziklag]]). After
+Ziklag, *all the wicked men and worthless fellows* among them refuse to share the plunder with the men left at the brook
+Besor (30:21–22, stored WEB; not yet ingested).
 
 See [[The Cave of Adullam]] and [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]. Source: stored WEB
 1 Samuel 22:1–6; 23:13; 24:3; 25:13; 27:2–3; 30:22; Judges 11:3; 18:25. Hebrew WLC (OpenScriptures morphhb),
@@ -85,6 +85,16 @@ providence (*God has delivered up your enemy into your hand today*, 26:8), only 
 See [[David Spares Saul at the Hill of Hachilah]]. Source: stored WEB 1 Samuel 26:4–11. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### With Achish at Gath and Ziklag — 1 Samuel 27:2–28:1
+
+*The six hundred men who were with him* cross into Philistia with David to [[Achish (son of Maoch)]] at [[Gath]],
+*every man with his household* (*ʾîš ûḇêṯô*, 27:2–3, WLC) — the first time the narrative explicitly mentions their
+families traveling with the band, setting up the catastrophe when Amalek captures their wives and children in chapter 30.
+From [[Ziklag]] they go up with David to raid [[The Geshurites]], [[The Girzites]], and [[Amalek]] toward [[Shur]] and
+[[Egypt]] (27:8). When the Philistines gather for war against Israel, Achish summons David *and your men* to march with
+him in the army (28:1). See [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:2–3, 8; 28:1.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -99,10 +109,13 @@ morphhb), 2026-11-30.
   receive Abigail's provisions and later fetch her to David — 1 Samuel 25:5–16, 27, 40, [[David, Nabal, and Abigail]]
 - Spies confirm Saul's arrival at Hachilah; Ahimelech the Hittite and Abishai are the first members named individually
   — 1 Samuel 26:4, 6, [[David Spares Saul at the Hill of Hachilah]]
-- Settle at Gath and Ziklag under Achish — 1 Samuel 27:2–3 *(not yet ingested)*
+- Settle with their households at Gath and Ziklag under Achish; raid southern peoples; summoned to march with the
+  Philistines against Israel — 1 Samuel 27:2–3, 8; 28:1, [[David Among the Philistines at Ziklag]]
 - Some refuse to share the plunder at the Besor — 1 Samuel 30:22 *(not yet ingested)*
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–3, 8; 28:1; six hundred men, *every man with his household*,
+  at Gath and Ziklag; raid southern peoples; summoned to the Philistine muster.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:4, 6; spies sent out; [[Ahimelech the Hittite]] and
   [[Abishai]] named individually for the first time.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:5–16, 20, 27, 40–41; ten messengers; *a wall* to the shepherds; 400 with

@@ -103,8 +103,8 @@ glossed from the WLC, not from stored WEB). Both make the episode an occasion fo
   you brought him to me?* (14). Behind it is real disdain, *Should this fellow come into my house?* (15). The servants
   said *zeh dāwiḏ*, *this is David*; Achish twice calls him only *zeh*, *this fellow* (21:12, 16 WLC). He refuses David
   his name and his house. Six chapters later he takes David into both. David *lived with Achish at Gath, he and his
-  men* (27:3), is given Ziklag (27:6), and is called *good in my sight, as an angel of God* (29:9) (all stored WEB; not
-  yet ingested).
+  men* (27:3) and is given Ziklag (27:6, [[David Among the Philistines at Ziklag]]), and is later called *good in my
+  sight, as an angel of God* (29:9, stored WEB; not yet ingested).
 - **The irony of the madman.** Achish says he has madmen enough. In Israel the reader has watched the anointed king
   tormented by *an evil spirit from God* that *came mightily on Saul, and he prophesied in the middle of the house*
   (18:10), and has seen Saul lie *naked all that day and all that night* at Naioth (19:24). Now the anointed successor
@@ -176,8 +176,9 @@ song of 18:7. It looks forward to David's return to Achish with six hundred men 
   [[David at Nob]]
 - Ecclesiastes 1:17; 7:7, 25 — *madness* and *makes the wise man foolish*, the root *h-l-l* —
   [[The Burden of Wisdom]], [[Righteousness and Wisdom Under Question]]
-- 1 Samuel 22:1–5 — David escapes to the cave of Adullam (not yet ingested)
-- 1 Samuel 27:1–28:2; 29:1–11 — David returns to Achish and is trusted by him (not yet ingested)
+- 1 Samuel 22:1–5 — David escapes to the cave of Adullam — [[The Cave of Adullam]]
+- 1 Samuel 27:1–28:2; 29:1–11 — David returns to Achish and is trusted by him —
+  [[David Among the Philistines at Ziklag]] (29:1–11 not yet ingested)
 
 ## Notes
 

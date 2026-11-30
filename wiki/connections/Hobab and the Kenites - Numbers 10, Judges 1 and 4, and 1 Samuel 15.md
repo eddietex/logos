@@ -17,6 +17,8 @@ tags: [connection]
 - [[Deborah and Barak]] — Judges 4:11; *the children of Hobab*, and Heber's tent by Kedesh *(stored WEB, now ingested)*
 - [[Jael and Sisera]] — Judges 4:17–22; Jael's tent, and Heber's peace with Jabin *(stored WEB, now ingested)*
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:6; Saul spares the Kenites for their kindness to Israel *(stored WEB, now ingested)*
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:10; David falsely tells Achish he raided *the South of the
+  Kenites* alongside Judah and the Jerahmeelites *(stored WEB, now ingested)*
 
 ## Analysis
 
@@ -112,3 +114,12 @@ warning sets their *ḥeseḏ* and Amalek's attack on the same occasion, *when t
 one people is spared and one destroyed for what each did on the same journey. The chapter still does not name Hobab or
 say what the kindness was. See [[Saul Rejected over Amalek]]. Source: stored WEB Judges 1:16; 1 Samuel 15:2, 6.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
+
+### 1 Samuel 27:10 now ingested
+
+When Achish asks where David has raided from Ziklag, David answers *Against the South of Judah, against the South of the
+Jerahmeelites, and against the South of the Kenites* (27:10). The lie works only because Achish already counts the
+Kenites inside Israel's southern sphere, so raiding them would make David *utterly abhorred* by Israel (27:12). At 30:29
+(stored WEB; not yet ingested) David sends Amalekite plunder to *the cities of the Kenites*, sealing the southern
+friendship his cover story protected. See [[David Among the Philistines at Ziklag]] and [[The Jerahmeelites]]. Source:
+stored WEB 1 Samuel 27:10–12; 30:29. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.

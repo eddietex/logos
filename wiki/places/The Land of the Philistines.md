@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### David's sixteen months — 1 Samuel 27:1, 7, 11
+
+Despairing of escaping Saul *in all the borders of Israel*, [[David]] determines to *escape into the land of the
+Philistines* (*ʾereṣ pəlištîm*, 27:1, WLC) and lives *in the country of the Philistines* (*biśḏēh p̄əlištîm*, 27:7, 11,
+WLC) for *a full year and four months* (literally *days and four months*). The phrase *biśḏēh p̄əlištîm* repeats 6:1's
+notice of the ark's seven-month stay: Israel's ark stayed seven months in Philistia's country, and Israel's anointed
+stays sixteen, holding [[Ziklag]] as a grant from [[Achish (son of Maoch)]]. See
+[[David Among the Philistines at Ziklag]].
+
+Source: stored WEB 1 Samuel 6:1; 27:1, 7, 11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The ark sent home — 1 Samuel 6:1–18
 
 *Yahweh's ark was in the country of the Philistines seven months* (6:1). Its priests and diviners send it
@@ -94,6 +105,8 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 
 ## Appears in
 
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 7, 11; David's sixteen-month refuge in *the land* / *country
+  of the Philistines* under Achish.
 - [[The Nations Left to Test Israel]] — Judges 3:3; the five lords of the Philistines.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:18; Gaza, Ashkelon, and Ekron taken by Judah.
 - [[The Treaty at Beersheba]] — Genesis 21:32, 34; where Abimelech and Phicol go home to, and where
@@ -144,3 +157,5 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 - Its inhabitants sung as seized with pangs at the news of the sea — Exodus 15:14
 - *"The sea of the Philistines"* named as the promised border — Exodus 23:31,
   [[The Angel Sent Ahead]]
+- David and his six hundred men escape here from Saul and dwell *in the country of the Philistines* a year and four
+  months — 1 Samuel 27:1–11, [[David Among the Philistines at Ziklag]]

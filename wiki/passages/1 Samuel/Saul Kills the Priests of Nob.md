@@ -135,7 +135,7 @@ who had stopped a priest mid-inquiry once already (14:19), now has none.
 - **The faithful servant.** Ahimelech's defence uses the word *faithful*, *neʾĕmān* (14, WLC). In 1 Samuel that form
   occurs at 2:35 (twice: *a faithful priest* and *a sure house*, promised to replace Eli's house), 3:20 (Samuel
   *established* as prophet), here, and 25:28 (*a sure house* for David); the root returns at 27:12, where Achish
-  *believed* David. The last priest of Eli's line to speak in the book calls David the
+  *believed* David ([[David Among the Philistines at Ziklag]]). The last priest of Eli's line to speak in the book calls David the
   faithful one, moments before the sentence on Eli's house falls on him. *Honorable in your house*, *nikbāḏ* (14), is
   from *kāḇēḏ*, the verb of *you honor your sons above me* (2:29). See
   [[A Sure House - The Faithful Priest and the House of David]].

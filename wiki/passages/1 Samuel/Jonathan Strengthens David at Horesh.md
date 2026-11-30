@@ -170,8 +170,9 @@ wilderness of Ziph (23:14), and now Jonathan finds David there and the Ziphites 
 back to [[Jonathan Loves David]] (the robe and the covenant, 18:3–4) and [[Jonathan's Covenant and the Arrows]] (the
 covenant with David's house, 20:13–17, 42). The Ziphites' offer repeats Keilah's foretold betrayal (23:12) and will be
 repeated at 26:1. Ahead, Saul says at En Gedi what Jonathan here says he knows (24:20), and at Ziklag David strengthens
-himself in Yahweh (30:6). The Philistine raid that saves David here anticipates David's own raids from Ziklag (27:8–10)
-and the Philistines on Gilboa, where Jonathan, Saul's heir and David's would-be second, dies (31:2).
+himself in Yahweh (30:6). The Philistine raid that saves David here anticipates David's own raids from Ziklag (27:8–10,
+[[David Among the Philistines at Ziklag]]) and the Philistines on Gilboa, where Jonathan, Saul's heir and David's
+would-be second, dies (31:2).
 
 ## Key verses
 

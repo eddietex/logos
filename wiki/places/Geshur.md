@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### Southern Geshurites raided from Ziklag — 1 Samuel 27:8
+
+[[David]] and [[David's Men]] raid [[The Geshurites]] alongside [[The Girzites]] and [[Amalek]], *on the way to Shur,
+even to the land of Egypt* (1 Samuel 27:8) — matching the southern Geshurites listed beside the Philistine regions in
+Joshua 13:2. As with Joshua 13:2, the text does not state whether these southern Geshurites are related to the northern
+territory of Geshur beside Bashan (Deuteronomy 3:14; Joshua 12:5; 13:11–13). See
+[[David Among the Philistines at Ziklag]] and [[The Geshurites]]. Source: stored WEB Joshua 13:2; 1 Samuel 27:8. Hebrew
+WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Eastern allotments — Joshua 13:8–33
 
 The eastern border population remains within Israel, not driven out (11, 13). The conquered-kingdom summary of verse 12 does not erase this explicit exception. Its relation to the southern Geshurites of 13:2 remains unspecified.
@@ -24,6 +33,8 @@ The land of the Geshurites, named as a border of Og's kingdom of Bashan (Joshua 
 Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; southern [[The Geshurites]] raided by David toward Shur and
+  Egypt (relation to northern Geshur unresolved).
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Land That Remains]] — Joshua 13:1–7.
 - [[The Kings Struck Down]] — Joshua 12:1–24

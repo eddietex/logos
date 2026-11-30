@@ -204,7 +204,7 @@ Philistine raiders go out from Michmash (13:16–18, the next pericope). Jonatha
   WLC *lənāḡîḏ*).
 - **About six hundred men.** *Kəšēš mēʾôṯ ʾîš* (15, WLC). Three thousand were chosen in verse 2. Six hundred is
   the Danites' number (Judges 18:11), the Benjamites left at the rock of Rimmon (Judges 20:47), Saul's again at
-  14:2, and David's band (23:13; 27:2) (stored WEB). Gideon fought with three hundred.
+  14:2, and David's band (23:13, [[David Saves Keilah]]; 27:2, [[David Among the Philistines at Ziklag]]). Gideon fought with three hundred.
 - **Samuel went from Gilgal to Gibeah of Benjamin.** *Wayyaʿal min-haggilgāl giḇʿaṯ binyāmin* (15, WLC). The
   Septuagint is commonly reported to have a longer verse here, in which Saul and the people also go up from Gilgal
   to Gibeah (recalled, not checked). In the WLC, Samuel goes up, and Saul is next found at Geba of Benjamin (16).

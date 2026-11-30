@@ -57,6 +57,11 @@ to settle the narrator's intent.
 - The killing of Eli's priestly line at Nob falls under the old oracle against the house of Eli (2:27–36), but the
   hand that carries it out is Saul's. See
   [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
+- **David's raids on Amalek from Ziklag (1 Samuel 27:8–11).** A third total-slaughter notice in the same book uses
+  neither *ḥērem* nor the infant-and-nursing-baby pair, yet echoes 15:3's livestock list (*sheep, the cattle, the
+  donkeys, the camels*, 27:9): David raids [[Amalek]] alongside [[The Geshurites]] and [[The Girzites]], *saved no man
+  or woman alive* purely to keep witnesses from [[Gath]] (27:9, 11), and brings the animals to [[Achish (son of Maoch)]].
+  See [[David Among the Philistines at Ziklag]].
 - See also [[War]], [[Judgment]], [[Priesthood]], and [[Saul]].
 
 Sources: stored WEB Genesis 36:12; 1 Samuel 2:27–36; 15:3, 8–9, 15, 21–22; 22:16–19. Hebrew WLC (OpenScriptures
