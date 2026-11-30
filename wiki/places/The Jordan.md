@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Abner crosses in the night — 2 Samuel 2:29
+
+Retreating from Gibeon after Joab's trumpet ends the pursuit, *Abner and his men went all that night through the
+Arabah; and they passed over the Jordan, and went through all Bithron, and came to Mahanaim* (2:29, *wayyaʿaḇrû
+ʾeṯ-hayyardēn*, WLC). The river divides Ishbosheth's Transjordanian seat from the western hill country where David's
+servants just routed him. See [[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:29. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *Hebrews crossed the Jordan* — 1 Samuel 13:7
 
 *Wəʿiḇrîm ʿāḇərû ʾeṯ-hayyardēn* (13:7, WLC): the noun *Hebrews* and the verb *ʿāḇar*, *cross*, side by side. With
@@ -404,6 +412,8 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 
 ## Appears in
 
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:29; Abner and his men pass over the Jordan by night retreating to
+  Mahanaim.
 - [[Shibboleth]] — Judges 12:5–6; the fords held against Ephraim.
 - [[Israel's Repentance Under Ammon]] — Judges 10:8–9; Ammon crosses west.
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:4; Gideon and the three hundred cross, *faint, yet pursuing*.
@@ -516,3 +526,5 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 - Gideon and the three hundred cross after the kings of Midian — Judges 8:4, [[Ephraim, Succoth, and Penuel]]
 - After Gilboa, *those who were beyond the Jordan* abandon their cities, and the Philistines live in them — 1 Samuel 31:7,
   [[The Death of Saul and His Sons]]
+- Abner and his men cross the Jordan by night retreating from Gibeon to Mahanaim — 2 Samuel 2:29,
+  [[The Battle at the Pool of Gibeon]]

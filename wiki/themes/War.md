@@ -6,6 +6,23 @@ tags: [theme]
 
 ## Definition / overview
 
+### Civil war opens at the pool of Gibeon — 2 Samuel 2:12–31
+
+The first pitched battle between the two houses is fought without either king on the field. [[Abner]] and [[Joab]] meet
+across *the pool of Gibeon*, and Abner proposes *Please let the young men arise and play before us!* (*wîśaḥăqû*,
+2:14, WLC). Twelve champions for Benjamin and Ishbosheth and twelve of David's servants seize one another by the head,
+thrust their swords into their fellows' sides, and fall together at [[Helkath Hazzurim]] (2:15–16). *The battle was
+very severe that day* (2:17); Israel breaks before David's servants, Abner reluctantly kills the pursuing [[Asahel]]
+with the butt of his spear *in the body* (*ʾel-haḥōmeš*, 2:23), and at sunset Benjamin rallies into *one band*
+(*laʾăḡuddâ ʾeḥāṯ*, 2:25) on a hilltop. Abner calls out *Shall the sword devour forever?* (2:26), and Joab blows the
+*šôp̄ār* to halt pursuit (2:28) — the first of three times Joab uses the horn to end an Israelite civil war (2:28;
+18:16; 20:22). The tally is lopsided — nineteen of David's men and Asahel to three hundred sixty of Benjamin and
+Abner's men (2:30–31) — yet the war is only beginning (3:1). See [[The Battle at the Pool of Gibeon]],
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]],
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]], and
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]]. Source: stored WEB 2 Samuel 2:12–31; 3:1; 18:16; 20:22.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The pursuit from Ziklag — 1 Samuel 30:1–20
 
 The Amalekites *made a raid* (*pāšaṭ*) on the South and burned [[Ziklag]] (30:1), the verb used of David's own raids
@@ -1166,6 +1183,8 @@ sum up what follows: *long war between Saul's house and David's house* (stored W
 [[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:8–11; 3:1.
 
 ## Key passages
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–31; the twelve-on-twelve *play* at Helkath Hazzurim, Asahel's
+  pursuit and death, *Shall the sword devour forever?*, Joab's trumpet, and 360 to 20 dead.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11; the two kingdoms whose war follows.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:21–22, 27; the shield, the bow, the sword; *the weapons of war have perished*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; the pursuit, the battle from twilight to evening, and the camels.

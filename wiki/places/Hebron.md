@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### Daybreak after Gibeon — 2 Samuel 2:32
+
+After burying [[Asahel]] in Bethlehem, *Joab and his men went all night, and the day broke on them at Hebron*
+(*wayyēʾōr lāhem bəḥeḇrôn*, 2:32, WLC), returning to David's royal seat while Abner's men reached [[Mahanaim]] across
+the Jordan (2:29). See [[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:29, 32. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### *King in Hebron … seven years and six months* — 2 Samuel 2:11
 
 *The time that David was king in Hebron over the house of Judah was seven years and six months* (2:11), given before the
@@ -158,6 +165,8 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; *the day broke on them at Hebron* after Joab and his men bury
+  Asahel and march all night.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:11; David king there over Judah seven years and six months.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1–4; *To Hebron*; David anointed king over the house of Judah there.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:31; the last of the towns sent a share of the Amalekite plunder.
@@ -238,6 +247,8 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - The spies find the children of Anak in it — Numbers 13:22, [[The Twelve Spies]]
 - Caleb takes it and is given it as an inheritance — Joshua 14:13–15; 15:13–14
 - David anointed king over Judah, and reigns there seven and a half years — 2 Samuel 2:1–4; 5:5, [[David Anointed King over Judah]]
+- Joab and his men reach Hebron at daybreak after the battle at Gibeon and Asahel's burial — 2 Samuel 2:32,
+  [[The Battle at the Pool of Gibeon]]
 - Absalom raises his revolt there — 2 Samuel 15:7–10
 - Its king counted (12:10).
 - Judah strikes the three; the city given to Caleb *as Moses had said* — Judges 1:10, 20 — [[Judah's Conquests and Achsah's Springs]]

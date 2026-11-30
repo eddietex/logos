@@ -29,6 +29,9 @@ tags: [connection]
 - [[Joshua's Farewell to the Leaders]] — Joshua 23:6: *"Therefore be very courageous to keep and to do
   all that is written in the book of the law of Moses, that you not turn away from it to the right
   hand or to the left"* (stored WEB).
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:19, 21: *"Asahel pursued Abner; and in going he
+  didn't turn to the right hand or to the left from following Abner"* and Abner's plea *"Turn away
+  to your right hand or to your left"* (stored WEB).
 
 ## Analysis
 
@@ -71,6 +74,19 @@ gods of the nations (23:7). In 1:7 the object was *all the law*; here it is *all
 the book of the law of Moses*. The road is now a written one. No Hebrew claim is made for Joshua.
 
 Source: stored WEB Joshua 1:7 and 23:6–7.
+
+### Asahel's lethal refusal to swerve — 2 Samuel 2:19, 21–23
+
+In [[The Battle at the Pool of Gibeon]], the phrase returns to a literal chase — and turns grimly
+ironic. [[Asahel]] chases [[Abner]] and *didn't turn to the right hand or to the left* (*wəlōʾ nāṭâ
+lāleḵeṯ ʿal-hayyāmîn wəʿal-haśśəmōʾwl*, 2:19, WLC). Abner begs him *Turn away to your right hand or
+to your left* (*nəṭēh ləḵā ʿal-yəmînəḵā ʾô ʿal-śəmōʾleḵā*, 2:21), and the narrator then switches to
+Deuteronomy's own verb *sûr* (*turn aside*) three times in three verses: Asahel *would not turn
+away* (*lāsûr*, 2:21), Abner pleads *Turn away from following me* (*sûr ləḵā*, 2:22), and Asahel
+*refused to turn away* (*waymāʾēn lāsûr*, 2:23). The language of unwavering covenant obedience is
+here spent on stubborn pursuit that gets Asahel killed with the butt of Abner's spear.
+
+Source: stored WEB 2 Samuel 2:19–23; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Significance
 

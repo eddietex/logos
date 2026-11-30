@@ -24,16 +24,17 @@ see [[Saul's Uncle]].
 Source: stored WEB 1 Samuel 9:1; 10:14; 14:50–51. 1 Chronicles 8:29–34; 9:35–40 checked at bible-api.com
 (`translation=web`), 2026-11-19. Hebrew WLC (OpenScriptures morphhb).
 
-### Named in his son's title — 2 Samuel 2:8
+### Named in his son's title — 2 Samuel 2:8, 12
 
-*Abner the son of Ner, captain of Saul's army* (2:8). The patronymic is the only thing said of him; Abner is named by it
-again at 2:12 (stored WEB; not yet ingested). See [[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel
-2:8, 12.
+*Abner the son of Ner, captain of Saul's army* (2:8), and again as Abner marches out from Mahanaim to Gibeon, *Abner
+the son of Ner* (2:12). The patronymic is the only thing said of him. See [[Ishbosheth Made King over Israel]] and
+[[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:8, 12.
 
 ## Timeline / key events
 - Named as Abner's father and Abiel's son — 1 Samuel 14:50–51.
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12; not present; *Abner the son of Ner*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; *Abner the son of Ner*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:5, 14; not present; named in his son's patronymic, *Abner
   the son of Ner*.

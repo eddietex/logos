@@ -7,6 +7,19 @@ tags: [place]
 
 ## Overview
 
+### The pool and wilderness of Gibeon — 2 Samuel 2:12–24
+
+[[Abner]] marches *the servants of Ishbosheth* from [[Mahanaim]] to Gibeon, where [[Joab]] and *David's servants* meet
+them *by the pool of Gibeon* (*ʿal bərēḵaṯ giḇʿôn*, 2:12–13, WLC — the first use of *bərēḵâ*, *pool*, in Genesis
+through 2 Samuel; compare *the great waters that are in Gibeon*, Jeremiah 41:12, WEB checked). Seated on opposite sides
+of the pool, the two captains agree to let twelve young men from each side *arise and play*; all twenty-four strike one
+another down, naming *that place in Gibeon* [[Helkath Hazzurim]] (2:14–16). The severe battle that follows drives
+Abner east along *the way of the wilderness of Gibeon* past [[The Hill of Ammah]] and [[Giah]] until sunset (2:17–24).
+Where Joshua's sun stood still over Gibeon to finish the fight against Canaanite kings (Joshua 10:12), here sunset
+ends Israelite brothers chasing one another. See [[The Battle at the Pool of Gibeon]]. Source: stored WEB Joshua
+10:12; 2 Samuel 2:12–28. WEB Jeremiah 41:12 checked at bible-api.com (`translation=web`), 2026-11-30; not stored.
+Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Levitical cities — Joshua 21:1–42
 
 Allocated with its suburbs from Benjamin to Aaron’s descendants (21:17).
@@ -47,6 +60,8 @@ Source: stored WEB Joshua 9:1–27.
 
 ## Appears in
 
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–13, 16, 24; *the pool of Gibeon*, [[Helkath Hazzurim]], and *the
+  wilderness of Gibeon*, scene of the first battle between Saul's house and David's.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 
@@ -60,6 +75,10 @@ Source: stored WEB Joshua 9:1–27.
 - [[Chephirah]]
 - [[Beeroth]]
 - [[Kiriath Jearim]]
+- [[Helkath Hazzurim]] — the place in Gibeon named from the twelve-on-twelve combat (2 Samuel 2:16)
+- [[The Hill of Ammah]] and [[Giah]] — along *the way of the wilderness of Gibeon* (2 Samuel 2:24)
 
 ## Events here
 - Discovery of the cities and preservation under oath; labor assigned to the congregation and altar.
+- Abner and Joab meet at *the pool of Gibeon*; twelve from each side fall at [[Helkath Hazzurim]], and David's
+  servants rout Israel — 2 Samuel 2:12–24, [[The Battle at the Pool of Gibeon]]

@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### Asahel buried in his father's tomb — 2 Samuel 2:32
+
+After the battle at Gibeon, Joab and his men *took up Asahel, and buried him in the tomb of his father, which was in
+Bethlehem* (*bəqeḇer ʾāḇîw ʾăšer bêṯ lāḥem*, 2:32, WLC), before marching all night to [[Hebron]]. Scripture never names
+the father of [[Joab]], [[Abishai]], and [[Asahel]] — they are always *the sons of Zeruiah*, David's sister (1
+Chronicles 2:16, WEB checked) — yet their father's family tomb stands in David's own town of Bethlehem. See
+[[The Battle at the Pool of Gibeon]] and [[Asahel]]. Source: stored WEB 2 Samuel 2:32. 1 Chronicles 2:16 checked at
+bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### The neighbor women — Ruth 4:13–17
 
 The town's women, who asked *Is this Naomi?* when she came home (1:19), speak again at the birth of Obed:
@@ -162,6 +171,8 @@ David never goes to Bethlehem — he hides in the field by [[The Stone Ezel]] �
 against Jonathan. See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 20:6, 19, 28–30.
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; Asahel buried *in the tomb of his father, which was in
+  Bethlehem*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:6, 28–29; *Bethlehem his city*, named as the pretext of a yearly family sacrifice.
 - [[Jonathan Loves David]] — 1 Samuel 17:58; *your servant Jesse the Bethlehemite*.
 - [[David Comes to the Camp]] — 1 Samuel 17:12, 15; *that Ephrathite of Bethlehem Judah*; David's father's sheep.
@@ -202,6 +213,8 @@ against Jonathan. See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB
 - [[Canaan]] — the land the road runs through
 
 ## Events here
+- Asahel buried *in the tomb of his father, which was in Bethlehem* — 2 Samuel 2:32,
+  [[The Battle at the Pool of Gibeon]]
 - David anointed by Samuel — 1 Samuel 16:1–13, [[Samuel Anoints David]]
 - David sent from his father's sheep to his brothers at the war — 1 Samuel 17:15–20, [[David Comes to the Camp]]
 

@@ -7,10 +7,17 @@ tags: [person]
 
 ## Overview
 
-The mother of [[Abishai]] and [[Joab]] (1 Samuel 26:6), and of Asahel (2 Samuel 2:18, WEB checked). She never acts or
-speaks on stage in Samuel or Chronicles, yet her name becomes one of the most frequent matronymics in the Old
-Testament: her sons are repeatedly identified as *the sons of Zeruiah* rather than by their father's name, which
-Scripture never records.
+The mother of [[Joab]], [[Abishai]], and [[Asahel]] (1 Samuel 26:6; 2 Samuel 2:18). She never acts or speaks on stage
+in Samuel or Chronicles, yet her name becomes one of the most frequent matronymics in the Old Testament: her sons are
+repeatedly identified as *the sons of Zeruiah* rather than by their father's name, which Scripture never records — even
+when Asahel is buried *in the tomb of his father, which was in Bethlehem* (2 Samuel 2:32).
+
+### *The three sons of Zeruiah* — 2 Samuel 2:13, 18, 32
+
+At the pool of Gibeon, Joab enters as *Joab the son of Zeruiah* (2:13), and in the pursuit all three brothers are named
+together under her name: *The three sons of Zeruiah were there, Joab, and Abishai, and Asahel* (2:18). After Abner
+kills Asahel, Joab and his men bury him *in the tomb of his father, which was in Bethlehem* (2:32) — confirming a
+Bethlehemite father whose name the text still withholds. See [[The Battle at the Pool of Gibeon]].
 
 ### Named in Abishai's lineage — 1 Samuel 26:6
 
@@ -22,24 +29,28 @@ Asahel*) David's nephews.
 
 ### Ahead in 2 Samuel (not yet ingested)
 
-*The three sons of Zeruiah* appear together at the pool of Gibeon (2 Samuel 2:18), and David repeatedly invokes her
-name when recoiling from her sons' ruthlessness: after Abner's murder, *These men, the sons of Zeruiah are too hard
-for me* (2 Samuel 3:39), and twice when Abishai demands Shimei's execution, *What have I to do with you, you sons of
-Zeruiah?* (2 Samuel 16:10; 19:22, all WEB checked). See [[David Spares Saul at the Hill of Hachilah]].
+David repeatedly invokes her name when recoiling from her sons' ruthlessness: after Abner's murder, *These men, the
+sons of Zeruiah are too hard for me* (2 Samuel 3:39), and twice when Abishai demands Shimei's execution, *What have I
+to do with you, you sons of Zeruiah?* (2 Samuel 16:10; 19:22, stored WEB). See [[David Spares Saul at the Hill of Hachilah]].
 
-Sources: stored WEB 1 Samuel 26:6. 2 Samuel 2:18; 3:39; 16:10; 19:22; and 1 Chronicles 2:15–16 checked at bible-api.com
-(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), `1Sam`, 2026-11-30.
+Sources: stored WEB 1 Samuel 26:6; 2 Samuel 2:13, 18, 32; 3:39; 16:10; 19:22. 1 Chronicles 2:15–16 checked at
+bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), `1Sam` and `2Sam`, 2026-11-30.
 
 ## Timeline / key events
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
+- Named as the mother of Joab and *the three sons of Zeruiah* — Joab, Abishai, and Asahel — at the battle of Gibeon;
+  Asahel buried in his unnamed father's tomb at Bethlehem — 2 Samuel 2:13, 18, 32.
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 18; not present; *Joab the son of Zeruiah* and *the three sons
+  of Zeruiah*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; not present; named in Abishai's matronymic, *Abishai
   the son of Zeruiah*.
 
 ## Related people
-- [[Abishai]] — her son (26:6)
-- [[Joab]] — her son (26:6; 2 Samuel 2:18)
+- [[Abishai]] — her son (26:6; 2 Samuel 2:18)
+- [[Joab]] — her son (26:6; 2 Samuel 2:13, 18)
+- [[Asahel]] — her son, killed at Gibeon and buried in his father's tomb at Bethlehem (2 Samuel 2:18–23, 32)
 - [[David]] — her brother (1 Chronicles 2:15–16)
 - [[Jesse]] — her father's house (1 Chronicles 2:15–16)
 

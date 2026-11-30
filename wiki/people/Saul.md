@@ -678,6 +678,14 @@ See [[Ishbosheth Made King over Israel]] and
 
 Source: stored WEB 1 Samuel 11:8; 13:1; 15:4; 2 Samuel 2:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Named in Ishbosheth's patronymic at Gibeon — 2 Samuel 2:12, 15
+
+Dead since 1 Samuel 31, Saul is still carried in his son's name as the civil war opens: *the servants of Ishbosheth
+the son of Saul* march to Gibeon, and *twelve for Benjamin and for Ishbosheth the son of Saul* step out by the pool
+(2:12, 15). See [[The Battle at the Pool of Gibeon]].
+
+Source: stored WEB 2 Samuel 2:12, 15.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -776,6 +784,7 @@ Source: stored WEB 1 Samuel 11:8; 13:1; 15:4; 2 Samuel 2:8–10. Hebrew WLC (Ope
 
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 15; dead; named in *Ishbosheth the son of Saul*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8, 10; dead; *captain of Saul's army*, *Ishbosheth the son of Saul*.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–7; dead; buried by the men of Jabesh Gilead; *your lord*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; lamented; his shield *not anointed with oil*, his sword, his gifts to the

@@ -350,8 +350,9 @@ against Amasa repeats Abishai's *not a second time* (2 Samuel 20:10).
 - 1 Samuel 2:36 — *sāp̄aḥ* (*attach / cling*) — [[A Man of God Against the House of Eli]]
 - 1 Samuel 18:30; 2 Kings 1:13–14 — *precious* (*yāqar*) — [[David Marries Michal]] (2 Kings 1:13–14 WEB checked; not
   yet ingested)
-- 2 Samuel 2:18; 3:27–30, 39; 16:9–11; 19:21–22; 20:10; 21:16–17; 23:18–19; 1 Chronicles 2:15–16 — *the sons of
-  Zeruiah*, Abishai, and Joab (WEB checked; not yet ingested)
+- [[The Battle at the Pool of Gibeon]] (2 Samuel 2:18) and 2 Samuel 3:27–30, 39; 16:9–11; 19:21–22; 20:10; 21:16–17;
+  23:18–19; 1 Chronicles 2:15–16 — *the sons of Zeruiah*, Abishai, Joab, and [[Asahel]] (remaining verses not yet
+  ingested)
 - 2 Samuel 24:1; Job 2:3 — *incite / stir up* (*sûṯ*) — [[The Second Test]] (2 Samuel 24:1 WEB and WLC checked; not yet
   ingested)
 - Jeremiah 17:11 — *the partridge* (*qōrēʾ*) (WEB and WLC checked; not yet ingested)

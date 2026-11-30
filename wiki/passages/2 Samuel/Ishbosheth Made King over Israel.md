@@ -101,8 +101,8 @@ supports him.
   (15:11, 35). In 1 and 2 Samuel, 2:9 is the one time it has a single human subject who is neither Samuel nor
   Yahweh, and the only time in 2 Samuel. Abimelech was *the son of Jerubbaal* (Judges 9:1), whom Joab will call
   *Jerubbesheth* (11:21). See [[Abimelech Made King at Shechem]] and [[Kingship and Empire]].
-- ***Brought him over to Mahanaim.*** Abner will make the crossing again after the defeat at Gibeon, *all that night
-  through the Arabah … over the Jordan … and came to Mahanaim* (2:29, stored WEB; not yet ingested).
+- ***Brought him over to Mahanaim.*** Abner makes the crossing again after the defeat at Gibeon, *all that night
+  through the Arabah … over the Jordan … and came to Mahanaim* (2:29, [[The Battle at the Pool of Gibeon]]).
 - ***The Ashurites.*** *Hāʾăšûrî* (2:9, WLC), singular with the article. The same consonants name *Asshurim*, the sons of
   Dedan (Genesis 25:3, WLC *ʾaššûrim*), who are not this people. The Targum reads *Asher* and the Syriac and Vulgate
   *Geshur* (recalled, not checked). Geshur had its own king, Talmai, whose daughter bore David Absalom (2 Samuel 3:3,
@@ -194,7 +194,7 @@ supports him.
 - [[Wrestling at the Jabbok]] (Genesis 32:1–2) — Mahanaim named
 - 1 Kings 12:20 *(not yet ingested)* — Israel makes Jeroboam king; *no one … followed David's house, except for the tribe
   of Judah only* — [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]
-- 2 Samuel 2:12–32 *(not yet ingested)* — Abner and Joab at the pool of Gibeon; Abner back to Mahanaim
+- [[The Battle at the Pool of Gibeon]] (2 Samuel 2:12–32) — Abner and Joab at the pool of Gibeon; Abner back to Mahanaim
 - 2 Samuel 3:6–21 *(not yet ingested)* — Ishbosheth accuses Abner; Abner turns to David
 - 2 Samuel 4:1–12 *(not yet ingested)* — Ishbosheth murdered at noon; his head buried in Abner's grave at Hebron
 - 2 Samuel 5:1–5 *(not yet ingested)* — David king over all Israel; thirty years old; seven years and six months in

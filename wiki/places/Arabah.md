@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### Abner's night march — 2 Samuel 2:29
+
+After Joab's trumpet ends the battle at Gibeon, *Abner and his men went all that night through the Arabah; and they
+passed over the Jordan, and went through all Bithron, and came to Mahanaim* (2:29). Here *bāʿărāḇâ* (WLC) is once
+more the Jordan rift valley, the lowland corridor east of Gibeon's wilderness leading to the river fords. (Later
+Ishbosheth's killers travel *by the way of the Arabah all night* carrying his head to Hebron, 4:7, stored WEB; not yet
+ingested.) See [[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:29; 4:7. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ### *In the Arabah on the south of the desert* — 1 Samuel 23:24
 
 When the Ziphites go back to find him, *David and his men were in the wilderness of Maon, in the Arabah on the south of
@@ -85,6 +94,8 @@ Source: stored WEB Deuteronomy 1:1–5.
 **Joshua 12:1–24 — the list of kings.** The east-bank Arabah belongs to Sihon's realm down to the Salt Sea (12:1, 3), and *the Arabah* is also one of the western regions Joshua gives the tribes (8). See [[The Kings Struck Down]].
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:29; Abner and his men march *all that night through the Arabah* to
+  cross the Jordan.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24; *the wilderness of Maon, in the Arabah*.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[The Whole Land Taken]] — Joshua 11:16–23.
@@ -108,4 +119,6 @@ Source: stored WEB Deuteronomy 1:1–5.
 - Named in the introduction; no separate event here is narrated.
 - Listed among the regions of the land Israel is told to possess — Deuteronomy 1:7, [[Leave Horeb and Possess the Land]]
 - David and his men in the wilderness of Maon, *in the Arabah* — 1 Samuel 23:24, [[Jonathan Strengthens David at Horesh]]
+- Abner and his surviving men march through the Arabah all night retreating from Gibeon to Mahanaim — 2 Samuel 2:29,
+  [[The Battle at the Pool of Gibeon]]
 

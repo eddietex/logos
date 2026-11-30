@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *In the tomb of his father, which was in Bethlehem* — 2 Samuel 2:32
+
+After counting the dead at Gibeon, Joab and his men *took up Asahel, and buried him in the tomb of his father, which
+was in Bethlehem* (*bəqeḇer ʾāḇîw ʾăšer bêṯ lāḥem*, 2:32, WLC), before marching all night to Hebron. The formula
+matches Gideon's (*in the tomb of Joash his father*, Judges 8:32) and Samson's (*in the burial site of Manoah his
+father*, Judges 16:31) — except that here the father's name is never told, because the three sons are always identified
+by their mother [[Zeruiah]]. See [[The Battle at the Pool of Gibeon]] and [[Asahel]]. Source: stored WEB Judges 8:32;
+16:31; 2 Samuel 2:32. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *There I will be buried* — Ruth 1:17
 
 *Where you die, I will die, and there I will be buried* (1:17). Ruth's vow ends with her grave. Jacob and
@@ -309,6 +318,8 @@ cannot repay it; the reward is left to Yahweh, and to the king. See [[David Anoi
 
 ## Key passages
 
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; Asahel carried home and buried *in the tomb of his father,
+  which was in Bethlehem*.
 - [[David Kills Goliath]] — 1 Samuel 17:44, 46; the birds of the sky and the beasts promised the dead, each side to the other.
 - [[Ruth Clings to Naomi]] — Ruth 1:17; *there I will be buried*, Ruth's grave chosen in Naomi's land.
 - [[The Death of Samson]] — Judges 16:31; buried in Manoah's tomb between Zorah and Eshtaol.

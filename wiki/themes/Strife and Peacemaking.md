@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Shall the sword devour forever?* — 2 Samuel 2:26–28
+
+Pinned on a hilltop at sunset with Benjamin rallied behind him, [[Abner]] calls across to [[Joab]]: *Shall the sword
+devour forever? Don't you know that it will be bitterness in the latter end? How long will it be then, before you ask
+the people to return from following their brothers?* (2:26). Joab answers with an oath blaming Abner's earlier words
+(2:27) and blows the *šôp̄ār*; the army halts and fights no more that day (2:28). The truce ends the battle without
+ending the war (3:1) or healing the blood feud over [[Asahel]] (3:27). See [[The Battle at the Pool of Gibeon]],
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]], and
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]]. Source: stored WEB 2 Samuel 2:25–28; 3:1, 27. Hebrew WLC
+(OpenScriptures morphhb), 2026-11-30.
+
 ### Peace with the Amorites — 1 Samuel 7:14
 
 After the Philistines are subdued, *There was peace between Israel and the Amorites* (7:14), *šālôm* (WLC). The
@@ -490,6 +501,8 @@ table ends in curses and a thrown spear (20:30–33), yet the two men part in sw
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 20:7, 13, 21, 30–33, 42.
 
 ## Key passages
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:26–28; Abner's plea against *bitterness in the latter end* and
+  Joab's trumpet halting the pursuit of Israel.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:7, 13, 21, 42; *peace* as the test of Saul and the parting word of Jonathan's covenant.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:14; *peace between Israel and the Amorites*.
 - [[Wives for Benjamin]] — Judges 21:13; *proclaimed peace* to the six hundred.

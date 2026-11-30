@@ -65,6 +65,21 @@ David* (2:10), and David's time in Hebron is given in full before it is told: *s
 [[The Number of the Days - David at Ziklag and at Hebron]], and
 [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
 
+[[The Battle at the Pool of Gibeon]] (2:12–32) opens the war between the two houses with neither king on the field.
+[[Abner]] marches from [[Mahanaim]] to [[Gibeon]], and [[Joab]] meets him across *the pool of Gibeon* (2:12–13). At
+Abner's proposal — *let the young men arise and play before us* — twelve for Benjamin and Ishbosheth and twelve of
+David's servants seize one another by the head, drive their swords into one another's sides, and fall together at
+[[Helkath Hazzurim]] (2:14–16). In the severe battle that follows, Abner and Israel are beaten; *the three sons of
+Zeruiah* — [[Joab]], [[Abishai]], and [[Asahel]] — pursue, and Asahel, *light of foot as a wild gazelle*, chases Abner
+without turning right or left (2:17–19). Warned twice by Abner, who dreads facing Joab, Asahel refuses to swerve, and
+Abner drives the butt of his spear through his body (*haḥōmeš*, 2:20–23). At sunset by [[The Hill of Ammah]], Benjamin
+rallies into *one band*, Abner cries *Shall the sword devour forever?*, Joab swears *As God lives* and blows the
+trumpet to halt the pursuit, and both armies march all night back to Mahanaim and Hebron — twenty dead for David
+(nineteen and Asahel, buried in his father's tomb at [[Bethlehem]]) to three hundred sixty for Israel (2:24–32). See
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]],
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]], and
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -88,7 +103,7 @@ merge, or reorder them freely.
 - [x] [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27
 - [x] [[David Anointed King over Judah]] — 2 Samuel 2:1–7
 - [x] [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11
-- [ ] The Battle at the Pool of Gibeon — 2 Samuel 2:12–32
+- [x] [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–32
 - [ ] Sons Born to David in Hebron — 2 Samuel 3:1–5
 - [ ] Abner Comes Over to David — 2 Samuel 3:6–21
 - [ ] Joab Murders Abner — 2 Samuel 3:22–39
@@ -136,7 +151,9 @@ merge, or reorder them freely.
 - [[Retribution]] — the man who expects a reward is put to death on his own testimony (1:15–16; 4:10)
 - [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1)
 - [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6)
-- [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5)
+- [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
+- [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31)
+- [[Brotherhood]] — Israel fighting *their brothers* (2:26–27), and the blood feud of Zeruiah's three sons (2:18–24)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -146,9 +163,13 @@ merge, or reorder them freely.
 - [[Amalek]] — the people David has just struck, and the messenger's people (1:1, 8, 13)
 - [[Ahinoam (of Jezreel)]] and [[Abigail (wife of David)]] — David's two wives, who go up with him to Hebron (2:2)
 - [[Judah]] — *the men of Judah*, who anoint David king over *the house of Judah* (2:4)
+- [[Abner]] and [[Ishbosheth]] — Saul's captain and son at Mahanaim (2:8–29)
+- [[Joab]], [[Abishai]], and [[Asahel]] — *the three sons of Zeruiah*, fighting for David at Gibeon (2:13–32)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
 - [[Gilboa]] — where, the Amalekite says, he found Saul (1:6)
-- [[Hebron]] — David's royal city over Judah for seven years and six months (2:1–4, 11)
+- [[Hebron]] — David's royal city over Judah for seven years and six months (2:1–4, 11, 32)
 - [[Jabesh Gilead]] — whose men buried Saul, and to whom David sends (2:4–7)
+- [[Mahanaim]] — Ishbosheth's seat across the Jordan (2:8, 12, 29)
+- [[Gibeon]] — *the pool of Gibeon* and [[Helkath Hazzurim]], site of the first civil-war battle (2:12–24)

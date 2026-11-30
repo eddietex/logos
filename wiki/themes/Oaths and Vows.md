@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *As God lives* — 2 Samuel 2:27
+
+When Abner calls from the hilltop for an end to the pursuit, [[Joab]] answers with an oath found nowhere else in
+Genesis through 2 Kings and 1 Chronicles (WLC): *As God lives* (*ḥay hāʾĕlōhîm*, 2:27), where every other speaker in
+Samuel swears *As Yahweh lives* (*ḥay YHWH*). Joab's oath is also the only reference to God in the entire pericope,
+and its clause — *if you had not spoken, surely then in the morning the people would have gone away* — is famously
+ambiguous (whether blaming Abner's morning challenge in 2:14 or claiming the chase would have run till morning without
+2:26). See [[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:14, 26–27. Hebrew WLC (OpenScriptures
+morphhb), `Gen`–`2Kgs` and `1Chr`, 2026-11-30.
+
 ### *Swear to me by God* — 1 Samuel 30:15
 
 The Egyptian slave asks David for an oath before he will help: *Swear to me by God that you will not kill me and not
@@ -721,6 +731,7 @@ Israel in the mouth of a Philistine, sworn to vouch for a man who has been decei
 [[The Philistines Send David Away]] and [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:27; Joab's unique oath *As God lives* (*ḥay hāʾĕlōhîm*).
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:15; *Swear to me by God*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:6; Achish swears *As Yahweh lives* to David's uprightness.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:10; Saul's third *As Yahweh lives* oath, sworn *by Yahweh* to shield

@@ -7,15 +7,22 @@ tags: [place]
 
 ## Overview
 
+### Departure for Gibeon and night retreat — 2 Samuel 2:12, 29
+
+From Mahanaim [[Abner]] and *the servants of Ishbosheth the son of Saul* march west to [[Gibeon]] (2:12). After the
+defeat at the pool and the sunset truce, Abner and his surviving men march *all that night through the Arabah*, cross
+[[The Jordan]], pass through all [[Bithron]], and return to Mahanaim (2:29). See [[The Battle at the Pool of Gibeon]].
+Source: stored WEB 2 Samuel 2:12, 29.
+
 ### Ishbosheth's seat — 2 Samuel 2:8
 
 *Abner the son of Ner … had taken Ishbosheth the son of Saul, and brought him over to Mahanaim* (2:8). *Wayyaʿăḇirēhû*,
 *brought him over* (WLC), is the causative of *ʿāḇar*, *cross*: the house of Saul is set up east of the Jordan, after
 the Philistines had taken the abandoned cities on the other side (1 Samuel 31:7). The place Jacob named for *God's
 army*, *two camps* (Genesis 32:2), becomes the capital of one of two kings. The text makes no play on the name. Abner
-returns there after Gibeon (2:29), and David will take refuge there from Absalom (17:24, 27) (stored WEB; not yet
-ingested). See [[Ishbosheth Made King over Israel]] and [[Ishbosheth]]. Source: stored WEB Genesis 32:2; 1 Samuel
-31:7; 2 Samuel 2:8, 29; 17:24, 27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+returns there after Gibeon (2:29; now ingested, above), and David will take refuge there from Absalom (17:24, 27)
+(stored WEB; not yet ingested). See [[Ishbosheth Made King over Israel]] and [[Ishbosheth]]. Source: stored WEB
+Genesis 32:2; 1 Samuel 31:7; 2 Samuel 2:8, 29; 17:24, 27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ### Levitical cities — Joshua 21:1–42
 
@@ -52,6 +59,8 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 
 ## Appears in
 
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 29; Abner marches out from here to Gibeon and retreats back
+  through the Arabah, across the Jordan, and through Bithron all night.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; where Abner brings Ishbosheth to make him king.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
@@ -67,8 +76,11 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[The Jabbok]] — the river a short distance south, crossed later the same chapter
 - [[Peniel]] — the place named at the far end of the same night's journey
 - [[Hebron]] — David's seat while Ishbosheth reigns from Mahanaim (2 Samuel 2:8–11)
+- [[Bithron]] — crossed immediately before reaching Mahanaim on Abner's retreat (2 Samuel 2:29)
 
 ## Events here
 
 - Angels of God meet Jacob, unsought, on his way to face Esau — Genesis 32:1–2
 - Abner brings Ishbosheth here across the Jordan and makes him king — 2 Samuel 2:8–9, [[Ishbosheth Made King over Israel]]
+- Abner marches out to Gibeon and returns here after an all-night retreat — 2 Samuel 2:12, 29,
+  [[The Battle at the Pool of Gibeon]]

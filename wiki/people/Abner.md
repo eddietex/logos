@@ -22,8 +22,8 @@ of foreign commanders, Phicol to Abimelech (Genesis 21:22, 32; 26:26) and Sisera
 *captains of armies* Deuteronomy appoints for war (20:9) (stored WEB; WLC). See
 [[Saul's Wars and Household]].
 
-**Ahead (not yet ingested).** After making Ishbosheth king (2 Samuel 2:8–9, below), he is killed at Hebron by
-[[Joab]] and [[Abishai]] for the blood of their brother Asahel (2 Samuel 3:27–30, WEB checked).
+**Ahead (not yet ingested).** After the battle at Gibeon (below), he is killed at Hebron by [[Joab]] and [[Abishai]] for
+the blood of their brother [[Asahel]] (2 Samuel 3:27–30, stored WEB).
 
 Source: stored WEB 1 Samuel 9:1; 14:50–51; 20:25; 26:5–15; Judges 4:2, 7. 2 Samuel 2:8 checked at
 bible-api.com (`translation=web`), 2026-11-19. Hebrew WLC (OpenScriptures morphhb).
@@ -84,6 +84,29 @@ of David* (3:8, stored WEB; not yet ingested). See [[Ishbosheth Made King over I
 Source: stored WEB 1 Samuel 8:22; 11:15; 12:1; 14:50; 15:11, 35; 2 Samuel 2:1–10; 3:8. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### At the pool of Gibeon — 2 Samuel 2:12–29
+
+Abner marches *the servants of Ishbosheth the son of Saul* from [[Mahanaim]] to [[Gibeon]], where [[Joab]] and *David's
+servants* meet them across *the pool of Gibeon* (2:12–13). Abner speaks first: *Please let the young men arise and play
+before us!* (*wîśaḥăqû*, 2:14, WLC). Twelve of Benjamin and twelve of David's servants kill one another at
+[[Helkath Hazzurim]], and in the severe battle that follows *Abner was beaten, and the men of Israel, before David's
+servants* (2:15–17).
+
+Pursued by the swift-footed [[Asahel]], Abner knows him by name (*Is that you, Asahel?*) and tries twice to avoid
+killing him — urging him first to take the *armor* (*ḥăliṣāṯô*) of one of the young men, and then asking, *Why should
+I strike you to the ground? How then could I look Joab your brother in the face?* (2:19–22). When Asahel refuses to
+turn aside, Abner drives *the back end of the spear* into Asahel's *body* (*ʾel-haḥōmeš*, 2:23, WLC), killing him on
+the spot — the reluctant stroke Joab will repay in kind at the gate of Hebron (*haḥōmeš*, 3:27). Chased by Joab and
+[[Abishai]] until sunset at [[The Hill of Ammah]], Abner rallies *the children of Benjamin* into *one band* on a
+hilltop and appeals to Joab: *Shall the sword devour forever? Don't you know that it will be bitterness in the latter
+end? How long will it be then, before you ask the people to return from following their brothers?* (2:24–26). Once
+Joab blows the trumpet, Abner marches his survivors all night through the [[Arabah]], across [[The Jordan]], and
+through all [[Bithron]] back to [[Mahanaim]], having lost three hundred sixty men (2:28–29, 31). See
+[[The Battle at the Pool of Gibeon]], [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]], and
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]].
+
+Source: stored WEB 2 Samuel 2:12–31; 3:27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
@@ -92,8 +115,13 @@ morphhb), 2026-11-30.
   jar; woken and mocked by David as *worthy to die* for failing to guard *Yahweh's anointed* — 26:5–16.
 - Takes Ishbosheth across the Jordan to Mahanaim and makes him king over Gilead, the Ashurites, Jezreel, Ephraim,
   Benjamin, and all Israel — 2 Samuel 2:8–9.
+- Leads Ishbosheth's servants to Gibeon; proposes the contest of twelve against twelve; beaten in battle; reluctantly
+  kills Asahel with the butt of his spear after two warnings; rallies Benjamin on a hilltop, calls for a truce (*Shall
+  the sword devour forever?*), and marches all night back to Mahanaim — 2 Samuel 2:12–29.
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–29, 31; proposes the deadly contest, beaten in battle, kills
+  Asahel after two warnings, appeals for truce, and retreats all night to Mahanaim.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–9; *captain of Saul's army*; takes Ishbosheth to Mahanaim and
   makes him king.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:5, 7, 14–16; sleeps around Saul; woken and indicted by
@@ -111,11 +139,15 @@ morphhb), 2026-11-30.
 - [[Phicol]] and [[Sisera]] — the earlier foreign holders of the title *captain of his army* (Genesis 21:22;
   Judges 4:2)
 - [[David]] — whom he brings to Saul (17:57), and who mocks him from across the mountain at Hachilah (26:14–16)
-- [[Abishai]] and [[Joab]] — *the sons of Zeruiah*; Abishai enters Saul's camp beside the sleeping Abner (26:7), and
-  both brothers later kill Abner at Hebron (2 Samuel 3:27–30)
+- [[Abishai]] and [[Joab]] — *the sons of Zeruiah*; Abishai enters Saul's camp beside the sleeping Abner (26:7); both
+  pursue him at Gibeon (2 Samuel 2:24) and later kill him at Hebron (3:27–30)
+- [[Asahel]] — brother of Joab and Abishai, whom Abner reluctantly kills with the butt of his spear after two warnings
+  (2 Samuel 2:19–23)
 - [[Ishbosheth]] — Saul's son, whom he makes king over Israel (2 Samuel 2:8–9)
 
 ## Themes associated
 - [[War]]
 - [[Kingship and Empire]]
 - [[Oaths and Vows]]
+- [[Brotherhood]]
+- [[Vengeance]]

@@ -578,7 +578,20 @@ who followed David's house, except for the tribe of Judah only* (WEB checked; no
 Source: stored WEB 1 Samuel 27:7; 2 Samuel 2:8–11; 5:5. WEB 1 Kings 12:20 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Absent from the pool of Gibeon — 2 Samuel 2:13–31
+
+Neither king fights at Gibeon. [[Joab]] leads *David's servants* (*ʿaḇḏê ḏāwiḏ*, 2:13, 15, 17, 30–31, WLC) against
+[[Abner]] and *the servants of Ishbosheth*. Twelve of David's servants fall at [[Helkath Hazzurim]]; his men rout
+Israel and kill three hundred sixty of Benjamin and Abner's troops while losing nineteen men and his nephew [[Asahel]]
+(2:15–17, 30–31). Joab and his men bury Asahel in Bethlehem and reach David's seat at [[Hebron]] at daybreak (2:32).
+See [[The Battle at the Pool of Gibeon]].
+
+Source: stored WEB 2 Samuel 2:13–32. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 2 Samuel 2:13–32 — absent from the field while Joab and *David's servants* defeat Abner and Israel at the pool of
+  Gibeon, losing nineteen men and Asahel to 360 of Israel's dead, and returning to Hebron at daybreak.
+  [[The Battle at the Pool of Gibeon]]
 - 2 Samuel 2:1–7 — inquires of Yahweh and is sent to Hebron; anointed king over the house of Judah; blesses the men of
   Jabesh Gilead for burying Saul. [[David Anointed King over Judah]]
 - 2 Samuel 1:17–27 — laments Saul and Jonathan; orders the song taught to Judah; *my brother Jonathan*.
@@ -660,6 +673,8 @@ Source: stored WEB 1 Samuel 27:7; 2 Samuel 2:8–11; 5:5. WEB 1 Kings 12:20 chec
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 15, 17, 30–31; not present; *David's servants* defeat Abner
+  and Israel under Joab, losing nineteen men and Asahel.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:10–11; *the house of Judah followed David*; seven years and six months in Hebron.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1–7; *Shall I go up?* … *To Hebron*; anointed by the men of Judah;
   *Blessed are you by Yahweh* to Jabesh Gilead; *Saul your lord is dead*.
@@ -723,8 +738,9 @@ Source: stored WEB 1 Samuel 27:7; 2 Samuel 2:8–11; 5:5. WEB 1 Kings 12:20 chec
 - [[Abishai]] — *son of Zeruiah, brother of Joab* (and David's nephew by 1 Chronicles 2:15–16); goes down with David into
   Saul's camp at Hachilah and is restrained from striking Saul (26:6–12)
 - [[Ahimelech the Hittite]] — Hittite companion addressed alongside Abishai before the night raid (26:6)
-- [[Zeruiah]] — David's sister (1 Chronicles 2:15–16), mother of Abishai and Joab (26:6)
-- [[Joab]] — Abishai's brother, named ahead of his entrance as David's commander (26:6)
+- [[Zeruiah]] — David's sister (1 Chronicles 2:15–16), mother of Abishai, Joab, and Asahel (26:6; 2 Samuel 2:18)
+- [[Joab]] — Abishai's brother, who commands David's servants at Gibeon (26:6; 2 Samuel 2:13–32)
+- [[Asahel]] — David's nephew (1 Chronicles 2:15–16), killed by Abner at Gibeon and buried in Bethlehem (2 Samuel 2:18–23, 32)
 - [[Abigail (wife of David)]] — Nabal's widow, whose speech keeps David from bloodguilt and whom he marries (25:23–42)
 - [[Ahinoam (of Jezreel)]] — taken as wife alongside Abigail (25:43)
 - [[Nabal]] — wealthy Calebite who insults his messengers and is struck by Yahweh (25:2–39)

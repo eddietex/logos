@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *How then could I look Joab your brother in the face?* — 2 Samuel 2:22–24
+
+When [[Asahel]] refuses to stop pursuing him at Gibeon, [[Abner]] warns him twice precisely because he sees the blood
+feud waiting behind the blow: *Why should I strike you to the ground? How then could I look Joab your brother in the
+face?* (2:22). Driven to strike Asahel *in the body* (*ʾel-haḥōmeš*, 2:23, WLC) with the butt of his spear, Abner sets
+in motion the vengeance he feared: [[Joab]] and [[Abishai]] pursue him until sunset (2:24), and one chapter later Joab
+draws Abner aside in the gate of Hebron and strikes him with the exact same rare wound-word (*haḥōmeš*) *for the blood
+of Asahel his brother* (3:27, 30, stored WEB; not yet ingested). See [[The Battle at the Pool of Gibeon]] and
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]]. Source: stored WEB 2 Samuel 2:21–24; 3:27, 30. Hebrew
+WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Yahweh will strike him* — 1 Samuel 26:8–11
 
 Standing over the sleeping [[Saul]] at [[The Hill of Hachilah]], [[Abishai]] asks leave to pin him to the ground *at
@@ -309,6 +320,8 @@ nearly cost Jonathan his life, here for a plan to cost David his. Four verses la
 morphhb), 2026-11-28.
 
 ## Key passages
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:22–24; Abner's dread of Joab's face before killing Asahel, planting
+  the blood feud paid in 3:27.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:8–11; refuses Abishai's single spear-stroke and leaves
   Saul's end to Yahweh (*Yahweh will strike him*).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:21–39; Abigail keeps David from *avenging yourself with your own hand*;

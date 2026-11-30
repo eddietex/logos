@@ -11,6 +11,7 @@ tags: [connection]
 - [[The Fleece]] — Judges 6:34; Gideon's *šôpār* muster (now ingested).
 - [[Gideon's Three Hundred]] — Judges 7:8; the three hundred keep the *šôpārôt* (now ingested).
 - [[The Sword of Yahweh and of Gideon]] — Judges 7:16–22; three hundred *šôpārôt* blown around the camp (now ingested).
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:28; Joab's *šôp̄ār* halting the pursuit of Israel (now ingested).
 
 - [[The Two Silver Trumpets]] — Numbers 10:1–10; *ḥăṣōṣərâ*
 - [[Israel at Mount Sinai]] — Exodus 19:13, 16, 19; *yôbēl* and *šôpār*
@@ -107,6 +108,17 @@ his fellow* (22, stored WEB). The closest use is Jericho, where the priests' hor
 the wall (Joshua 6:4–5, 20). See [[The Sword of Yahweh and of Gideon]] and
 [[Horns, a Shout, and a Fallen Enemy - Jericho and the Camp of Midian]]. Source: stored WEB Joshua 6;
 Judges 7:16–22; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
+
+### Joab's horn halting civil war — 2 Samuel 2:28
+
+At the close of the battle at Gibeon, *Joab blew the trumpet; and all the people stood still, and
+pursued Israel no more, and they fought no more* (2:28, stored WEB). The Hebrew is *wayyiṯqaʿ
+yôʾāḇ baššôp̄ār* (WLC), the exact verb-and-horn phrase Ehud and Gideon used to *muster* Israel
+(Judges 3:27; 6:34), used here in reverse to *stop* Israel from killing brothers. Joab repeats the
+same *šôp̄ār* signal to end two later civil wars (2 Samuel 18:16; 20:22, stored WEB; not yet
+ingested). See [[The Battle at the Pool of Gibeon]] and
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]]. Source: stored WEB 2 Samuel 2:28;
+18:16; 20:22; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Significance
 

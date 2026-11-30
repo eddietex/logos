@@ -36,13 +36,21 @@ died together* (WEB checked). Whether [[Ishvi (son of Saul)]] is another name fo
 six months* in Hebron (2:11; 5:5), and the narrative does not reconcile them. See
 [[The Number of the Days - David at Ziklag and at Hebron]].
 
-**Ahead (not yet ingested).** His men go out from Mahanaim with Abner to Gibeon, *twelve for Benjamin and for Ishbosheth
-the son of Saul* (2:12, 15). He accuses Abner over Saul's concubine Rizpah, *and he could not answer Abner another word,
-because he was afraid of him* (3:7–11); he gives Michal back to David at David's demand (3:14–15). When Abner is dead,
-*his hands became feeble* (4:1). Rechab and Baanah kill him on his bed at noon and bring his head to David, who has them
-executed and buries the head *in Abner's grave in Hebron* (4:5–12). Stored WEB.
+### Absent from Gibeon — 2 Samuel 2:12, 15
 
-Source: stored WEB 2 Samuel 2:1–12, 15; 3:7–15; 4:1–12; 5:4–5; 11:21; Judges 6:32; 1 Samuel 13:1; 14:49; 31:2. WEB
+When [[Abner]] marches from [[Mahanaim]] to [[Gibeon]], he leads *the servants of Ishbosheth the son of Saul* (2:12),
+and twelve champions step forward at the pool *for Benjamin and for Ishbosheth the son of Saul* (2:15). Ishbosheth
+himself does not go to the battle — just as David does not — and his forces lose three hundred sixty men before Abner
+brings the survivors back to Mahanaim (2:29, 31). See [[The Battle at the Pool of Gibeon]].
+
+**Ahead (not yet ingested).** He accuses Abner over Saul's concubine Rizpah, *and he could not answer Abner another word,
+because he was afraid of him* (3:7–11); he gives Michal back to David at David's demand (3:14–15). When Abner is dead,
+*his hands became feeble* (4:1). Rechab and Baanah kill him on his bed at noon, striking him *in the body* (*haḥōmeš*,
+4:6, the same rare word as Asahel's and Abner's deaths), and bring his head to David, who has them executed and buries
+the head *in Abner's grave in Hebron* (4:5–12). Stored WEB. See
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]].
+
+Source: stored WEB 2 Samuel 2:1–15, 29, 31; 3:7–15; 4:1–12; 5:4–5; 11:21; Judges 6:32; 1 Samuel 13:1; 14:49; 31:2. WEB
 1 Chronicles 8:33; 9:39; 10:6 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
@@ -50,8 +58,12 @@ morphhb), 2026-11-30.
 - Not named among Saul's sons at 1 Samuel 14:49, nor among those killed on Gilboa — 31:2.
 - Taken by Abner across the Jordan to Mahanaim and made king over Gilead, the Ashurites, Jezreel, Ephraim, Benjamin, and
   all Israel; forty years old; reigns two years — 2 Samuel 2:8–10.
+- Absent while Abner leads his servants to the pool of Gibeon, where his forces are beaten with 360 dead — 2 Samuel
+  2:12, 15, 31.
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 15; not present; *the servants of Ishbosheth the son of Saul*
+  and *twelve for Benjamin and for Ishbosheth*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–10; made king by Abner at Mahanaim; *forty years old … he
   reigned two years*.
 

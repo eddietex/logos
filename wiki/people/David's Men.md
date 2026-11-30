@@ -135,6 +135,18 @@ the cave of Adullam *in distress*, *in debt*, and *discontented* (22:2) are sett
 the city where David is anointed. See [[David Anointed King over Judah]]. Source: stored WEB Exodus 1:1; 1 Samuel 22:2;
 27:3; 2 Samuel 2:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *David's servants* at the pool of Gibeon — 2 Samuel 2:13–32
+
+Now settled around Hebron under a king, David's fighting band marches out under [[Joab]] as *David's servants* (*ʿaḇḏê
+ḏāwiḏ*, 2:13, 15, 17, 30–31, WLC) — matching *the servants of Ishbosheth* across *the pool of Gibeon*. Twelve of them
+step forward for the deadly *play* at [[Helkath Hazzurim]] (2:14–16); in the severe battle that follows, Abner and
+the men of Israel are beaten before *David's servants* (2:17). As they pursue Abner, everyone who reaches the spot
+where [[Asahel]] fell stands still (2:23); at sunset Joab's trumpet stops them from chasing Israel (2:28). When Joab
+musters them, *nineteen men of David's and Asahel were missing*, while they have killed *three hundred sixty men* of
+Benjamin and Abner's force (2:30–31). They bury Asahel in Bethlehem and march all night until day breaks at Hebron
+(2:32). See [[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:13–32. Hebrew WLC (OpenScriptures
+morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -159,8 +171,12 @@ the city where David is anointed. See [[David Anointed King over Judah]]. Source
 - Tear their clothes and fast for Saul and Jonathan; one strikes down the Amalekite — 2 Samuel 1:11–15,
   [[David Hears of Saul's Death]]
 - Brought up to Hebron with their households and settled in its towns — 2 Samuel 2:3, [[David Anointed King over Judah]]
+- Fight as *David's servants* under Joab at the pool of Gibeon; twelve enter the contest; defeat Abner and Israel,
+  killing 360 while losing nineteen men and Asahel — 2 Samuel 2:13–32, [[The Battle at the Pool of Gibeon]]
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 15, 17, 23, 28, 30–32; *David's servants*; twelve at the pool;
+  rout Israel, lose nineteen men and Asahel, kill 360, bury Asahel, and march all night to Hebron.
 - [[David Anointed King over Judah]] — 2 Samuel 2:3; brought up with their households and settled in the cities of Hebron.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:11–15; tear their clothes and fast with David; one of the young men strikes
   down the Amalekite.

@@ -8,8 +8,18 @@ tags: [person]
 ## Overview
 
 A warrior of [[David]]'s band, introduced as *Abishai the son of Zeruiah, brother of Joab* (1 Samuel 26:6). By
-1 Chronicles 2:15–16 (WEB checked), [[Zeruiah]] is David's sister, making Abishai, [[Joab]], and Asahel David's
+1 Chronicles 2:15–16 (WEB checked), [[Zeruiah]] is David's sister, making Abishai, [[Joab]], and [[Asahel]] David's
 nephews; 1 Samuel never states the family tie. Only one man in Scripture bears the name.
+
+### Pursuing Abner at Gibeon — 2 Samuel 2:18, 24
+
+Abishai stands with his two brothers at the battle by the pool of Gibeon: *The three sons of Zeruiah were there, Joab,
+and Abishai, and Asahel* (2:18). When [[Abner]] kills [[Asahel]] and the passing soldiers stand still at his body,
+*Joab and Abishai pursued Abner* until sunset brings them to [[The Hill of Ammah]] (2:23–24). Abishai says nothing in
+the chapter; his shared chase with Joab prefigures their joint killing of Abner in 3:30. See
+[[The Battle at the Pool of Gibeon]].
+
+Source: stored WEB 2 Samuel 2:18, 23–24; 3:30.
 
 ### *I will go down with you* — 1 Samuel 26:6–12
 
@@ -35,33 +45,38 @@ See [[David Spares Saul at the Hill of Hachilah]],
 
 ### Ahead in 2 Samuel and Chronicles (not yet ingested)
 
-Abishai remains fierce, loyal, and quick to the sword throughout David's reign. With Joab he pursues Abner and later
-kills him for the blood of their brother Asahel, drawing David's lament *these men, the sons of Zeruiah are too hard
-for me* (2 Samuel 2:18; 3:27–30, 39, WEB checked). Twice he asks to execute Shimei for cursing David — *Why should this
-dead dog curse my lord the king? Please let me go over and take off his head* (2 Samuel 16:9) and *Shouldn't Shimei be
-put to death for this, because he cursed Yahweh's anointed?* (2 Samuel 19:21, WEB checked) — and twice David stops him
-with the same words, *What have I to do with you, you sons of Zeruiah?* (16:10; 19:22). Notably, the man who wanted to
-kill *Yahweh's anointed* at Hachilah later invokes *Yahweh's anointed* to demand Shimei's death. He also rescues David
-from the Philistine giant Ishbibenob (2 Samuel 21:16–17) and stands as chief of the Thirty, having lifted his spear
-against three hundred (2 Samuel 23:18–19, WEB checked). See [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
+Abishai remains fierce, loyal, and quick to the sword throughout David's reign. With Joab he later kills Abner for the
+blood of their brother [[Asahel]], drawing David's lament *these men, the sons of Zeruiah are too hard for me* (2 Samuel
+3:27–30, 39, stored WEB). Twice he asks to execute Shimei for cursing David — *Why should this dead dog curse my lord
+the king? Please let me go over and take off his head* (2 Samuel 16:9) and *Shouldn't Shimei be put to death for this,
+because he cursed Yahweh's anointed?* (2 Samuel 19:21, stored WEB) — and twice David stops him with the same words,
+*What have I to do with you, you sons of Zeruiah?* (16:10; 19:22). Notably, the man who wanted to kill *Yahweh's
+anointed* at Hachilah later invokes *Yahweh's anointed* to demand Shimei's death. He also rescues David from the
+Philistine giant Ishbibenob (2 Samuel 21:16–17) and stands as chief of the Thirty, having lifted his spear against three
+hundred (2 Samuel 23:18–19, stored WEB). See [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
 
-Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15. 2 Samuel 2:18; 3:27–30, 39; 16:9–11; 19:21–22; 20:10;
-21:16–17; 23:18–19; and 1 Chronicles 2:15–16 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
+Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:18, 24; 3:27–30, 39; 16:9–11; 19:21–22;
+20:10; 21:16–17; 23:18–19. 1 Chronicles 2:15–16 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
 (OpenScriptures morphhb), `1Sam` and `2Sam`, 2026-11-30.
 
 ## Timeline / key events
 - Volunteers to go down with David into Saul's camp at Hachilah by night — 1 Samuel 26:6–7.
 - Urges David to let him pin Saul to the ground *at one stroke*, and is restrained because Saul is *Yahweh's anointed* —
   1 Samuel 26:8–12.
+- Fights at the pool of Gibeon with Joab and Asahel; pursues Abner with Joab after Asahel is killed — 2 Samuel 2:18,
+  24.
 
 ## Appears in
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18, 24; one of *the three sons of Zeruiah*; pursues Abner with Joab
+  until sunset after Asahel's death.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6–12; volunteers for the night raid; urges David to let him
   strike Saul with his own spear; restrained by David.
 
 ## Related people
 - [[David]] — his leader (and uncle, by 1 Chronicles 2:15–16), who restrains him at Hachilah and later over Shimei
-- [[Zeruiah]] — his mother (26:6)
-- [[Joab]] — his brother (26:6)
+- [[Zeruiah]] — his mother (26:6; 2 Samuel 2:18)
+- [[Joab]] — his brother (26:6; 2 Samuel 2:18, 24)
+- [[Asahel]] — his brother, killed by Abner at Gibeon (2 Samuel 2:18–23)
 - [[Ahimelech the Hittite]] — addressed alongside him by David before the raid (26:6)
 - [[Saul]] — the sleeping king he offers to pin to the earth (26:7–9)
 - [[Abner]] — the commander sleeping beside Saul (26:7), whom Joab and Abishai later kill (2 Samuel 3:30)

@@ -7,11 +7,23 @@ tags: [person]
 
 ## Overview
 
+### Twelve champions and *one band* at Gibeon — 2 Samuel 2:15, 25, 31
+
+In the battle at [[Gibeon]] — itself a Benjamite city (Joshua 18:25) — the twelve young men who step out for Saul's
+house are counted *twelve for Benjamin and for Ishbosheth the son of Saul* (2:15). After the severe battle breaks
+against Israel and [[Abner]] kills [[Asahel]], *the children of Benjamin gathered themselves together after Abner, and
+became one band, and stood on the top of a hill* (2:25) — *laʾăḡuddâ ʾeḥāṯ* (WLC), a noun (*ʾăḡuddâ*) used earlier
+in the files checked only for the *bunch of hyssop* at Passover (Exodus 12:22). When the day's losses are tallied,
+*David's servants had struck Benjamin and of Abner's men so that three hundred sixty men died* (2:31). Once again, as
+in Judges 20, Israel fights its brother tribe Benjamin (2:26–27). See [[The Battle at the Pool of Gibeon]]. Source:
+stored WEB Exodus 12:22; Joshua 18:25; Judges 20; 2 Samuel 2:15, 25–27, 31. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### Saul's tribe under Saul's son — 2 Samuel 2:9
 
 Fifth of the six names in Ishbosheth's kingdom, the last before *all Israel* (2:9). The tribe that gave Israel its first
 king keeps his son as its king; Ishbosheth's men at Gibeon are counted *twelve for Benjamin and for Ishbosheth the son of
-Saul* (2:15, stored WEB; not yet ingested). See [[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:9,
+Saul* (2:15; now ingested, above). See [[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:9,
 15.
 
 ### *Hear now, you Benjamites!* — 1 Samuel 22:7
@@ -340,9 +352,13 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - 1 Samuel 22:7 — Saul addresses his court as *Benjamites* and asks whether David will give them fields and
   captaincies — [[Saul Kills the Priests of Nob]]
 - 2 Samuel 2:9 — Under Ishbosheth, Saul's son. [[Ishbosheth Made King over Israel]]
+- 2 Samuel 2:15, 25, 31 — Supplies twelve champions at Gibeon, rallies behind Abner as *one band* on a hilltop, and
+  suffers with Abner's men 360 dead. [[The Battle at the Pool of Gibeon]]
 
 ## Appears in
 
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:15, 25, 31; twelve champions at the pool; *one band* on a hilltop
+  behind Abner; 360 dead of Benjamin and Abner's men.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; Saul's tribe, in his son's kingdom.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7; *Hear now, you Benjamites!*, *bənê yəmînî*; Saul's court addressed by tribe.
 - [[Saul Comes to the Seer]] — 1 Samuel 9:1, 4, 16, 21; Kish's tribe; *the smallest of the tribes of Israel*.

@@ -30664,3 +30664,60 @@ not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `D
 and Vulgate readings of 2:9 and the *bōšeṯ*/*baʿal* explanation are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-11-30] ingest | 2 Samuel 2.12-32 — The Battle at the Pool of Gibeon
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its fifth pericope, 2 Samuel 2:12–32, as
+[[The Battle at the Pool of Gibeon]]: [[Abner]] leads *the servants of Ishbosheth* from [[Mahanaim]] to [[Gibeon]],
+where [[Joab]] and *David's servants* meet them across *the pool of Gibeon*; twelve young men from each side *arise
+and play* and fall together at [[Helkath Hazzurim]]; Israel breaks in a *very severe* battle; [[Asahel]], *light of
+foot as a wild gazelle*, pursues Abner without turning right or left, ignores two warnings, and is killed with the back
+end of Abner's spear (*ʾel-haḥōmeš*); at sunset by [[The Hill of Ammah]], Benjamin rallies into *one band* and Abner
+asks *Shall the sword devour forever?*; Joab swears *As God lives* (*ḥay hāʾĕlōhîm*) and blows the *šôp̄ār* to end the
+pursuit; Abner marches all night through the [[Arabah]], over [[The Jordan]], and through [[Bithron]] to Mahanaim, while
+Joab buries Asahel in his father's tomb at [[Bethlehem]] and reaches [[Hebron]] at daybreak (nineteen men and Asahel
+missing against 360 dead of Benjamin and Abner's men). Book status now `in-progress` (5 / 43).
+
+Created: person [[Asahel]]; places [[Helkath Hazzurim]], [[The Hill of Ammah]], [[Giah]], and [[Bithron]]; connections
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]] (*haḥōmeš*, morphhb lemma 2570, four times in Genesis–2
+Kings and 1 Chronicles, all four in 2 Samuel: Asahel, Abner, Ishbosheth, and Amasa, plus the *stood still* echo in 2:23
+and 20:12), [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]] (*ʾāḵal* + *ḥereḇ* from the
+Song of Moses through Gibeon, Uriah's death, and the forest of Ephraim), and
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]] (Joab's *šôp̄ār* halting Israelite civil war three times,
+against the horn that starts revolt in 15:10 and 20:1).
+
+Revised: book [[2 Samuel]]; people [[Abner]], [[Joab]], [[Abishai]], [[Zeruiah]], [[Ishbosheth]], [[David]],
+[[David's Men]], [[Benjamin]], [[Ner]], [[Saul]]; places [[Gibeon]], [[Mahanaim]], [[Arabah]], [[The Jordan]],
+[[Bethlehem]], [[Hebron]]; themes [[War]], [[Brotherhood]], [[Burial and the Grave]], [[Oaths and Vows]],
+[[Names and Naming]], [[Vengeance]], [[Strife and Peacemaking]]; connections
+[[Neither to the Right Hand nor to the Left - Deuteronomy 5.32, 17.11, 17.20, and 28.14]] and
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]]; passages with forward references updated to link the
+new page: [[Ishbosheth Made King over Israel]], [[David's Lament for Saul and Jonathan]],
+[[Saul Rejected over Amalek]], and [[David Spares Saul at the Hill of Hachilah]]. Also updated `wiki/books/index.md`,
+People Index A-E (one new, five revised), F-M (two revised), N-Z (three revised), `wiki/places/index.md` (four new, six
+revised), `wiki/themes/index.md` (seven revised), Connections Index I-N (one new, one revised), O-S (two new), T-Z (one
+revised), and `wiki/index.md`. Frontmatter totals: 538 passages, 427 people, 642 places, 88 themes, 1020 connections;
+14 books started, 13 complete.
+
+Judgment calls: the planned boundary 2:12–32 and title *The Battle at the Pool of Gibeon* stand. [[Asahel]] keeps the
+bare name (matching [[Joab]] and [[Abishai]], with minor Chronicles/Ezra homonyms noted for future disambiguation).
+Asahel's unnamed father (*the tomb of his father*, 2:32) and the twenty-four unnamed combatants at the pool get no
+separate person pages. [[Helkath Hazzurim]], [[The Hill of Ammah]], [[Giah]], and [[Bithron]] get place pages; *the pool
+of Gibeon* and *the wilderness of Gibeon* are covered under [[Gibeon]]. *The Sword Devours* files under S in Connections
+Index O-S (ignoring leading *The*). No contradiction against an existing wiki page needed flagging; the tension between
+Asahel's death here and his fourth-month division in 1 Chronicles 27:7 is recorded as unresolved on [[Asahel]] and the
+passage page.
+
+Recorded, not resolved: what Abner meant by *play before us* (2:14); whether all twenty-four champions died at the pool
+against the total of nineteen men and Asahel missing (2:16, 30); the meaning of *Helkath Hazzurim* (2:16); the two
+opposite readings of Joab's *if you had not spoken … in the morning* (2:27); the locations of the hill of Ammah, Giah,
+and Bithron, and whether *habbiṯrôn* is a place name or *the cleft*/*forenoon* (2:24, 29); why Zeruiah's husband stays
+unnamed though his tomb is in Bethlehem (2:32); and how Asahel's death fits 1 Chronicles 27:7.
+
+Sources: 2 Samuel 2:12–32 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Chronicles 2:15–16; 11:26; 12:8; 27:7; and Jeremiah 41:12 checked at bible-api.com (`translation=web`),
+2026-11-30; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`,
+`Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-11-30; occurrence claims cover those files only.
+Septuagint rendering of *Helkath Hazzurim* and minor homonyms of Asahel are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

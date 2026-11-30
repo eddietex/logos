@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Return from following their brothers* — 2 Samuel 2:16, 22, 26–27
+
+Brotherhood runs on two scales across the battle at Gibeon. On the national scale, the young men at the pool stab
+*his fellow* (*rēʿēhû*, 2:16, WLC), and at sunset Abner begs Joab to *ask the people to return from following their
+brothers* (*ʾăḥêhem*, 2:26), which Joab answers with *each followed his brother* (*ʾāḥîw*, 2:27) — echoing Israel's
+earlier civil war against *Benjamin my brother* in Judges 20. On the family scale, *the three sons of Zeruiah* —
+[[Joab]], [[Abishai]], and [[Asahel]] — fight together (2:18); Abner warns Asahel twice because *How then could I look
+Joab your brother in the face?* (2:22); and when Asahel dies anyway, Joab and Abishai take up the chase until dark and
+carry the blood debt forward to Hebron (2:24; 3:27, 30). See [[The Battle at the Pool of Gibeon]] and
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]]. Source: stored WEB Judges 20:23, 28;
+2 Samuel 2:16–28; 3:27, 30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Do not do so, my brothers* — 1 Samuel 30:23
 
 When the worthless men in his band refuse the two hundred any plunder, David answers them as *my brothers* (*ʾeḥāy*,
@@ -483,6 +495,8 @@ a covenant *because he loved him as his own soul* (18:3), renewed *with the hous
 23:18; 2 Samuel 1:26. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18, 22, 24, 26–27; *the three sons of Zeruiah*, Abner's dread of
+  *Joab your brother*, and Israel called back *from following their brothers*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:26; *my brother Jonathan*, a brother by covenant.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:23; *my brothers*, said to the men who would exclude the two hundred.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; David's brothers come down to him.

@@ -146,8 +146,9 @@ rejected because he listened to them.
   just spoken: the decision to tear the kingdom will not be revoked. That reading is the usual one, not the text's
   own explanation. See [[God Does Not Repent - Balaam and the Golden Calf]] and [[Divine Grief and Relenting]].
 - **The Strength of Israel.** *Nēṣaḥ yiśrāʾēl* (29, WLC), a title of God found nowhere else in Genesis–2 Samuel. The
-  noun *nēṣaḥ* occurs in that range only here and at 2 Samuel 2:26, where Abner asks *Shall the sword devour
-  forever?*, *lāneṣaḥ* (morphhb lemma 5331; WEB checked at bible-api.com). Whether the title means *strength*,
+  noun *nēṣaḥ* occurs in that range only here and at 2 Samuel 2:26 ([[The Battle at the Pool of Gibeon]]), where Abner
+  asks *Shall the sword devour forever?*, *lāneṣaḥ* (morphhb lemma 5331; stored WEB). Whether the title means
+  *strength*,
   *glory*, *endurance*, or *eternity* is disputed (recalled, not checked); the WEB has *Strength*.
 - **A monument for himself.** *Maṣṣîḇ lô yāḏ* (12, WLC), literally *setting up a hand for himself*. Absalom, who
   had no son *to keep my name in memory*, set up a pillar that *is called Absalom's monument*, *yaḏ ʾaḇšālôm*

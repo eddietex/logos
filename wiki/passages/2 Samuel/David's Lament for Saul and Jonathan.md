@@ -106,8 +106,8 @@ fears the singing of the Philistine women, and calls the women of Israel to weep
   [[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]].
 - ***Your glory.*** *Haṣṣəḇî* (1:19, WLC). The WEB reads *ṣəḇî* as *glory*, *beauty*. In the WLC files checked its other
   occurrences are all the *gazelle*, the clean animal that may be eaten *as the gazelle and as the deer* (Deuteronomy
-  12:15, 22; 14:5; 15:22), and, in the next chapter, Asahel, *as light of foot as a wild gazelle* (2:18, stored WEB;
-  not yet ingested). Either sense fits a song that calls its dead *swifter than eagles* (1:23).
+  12:15, 22; 14:5; 15:22), and, in the next chapter, [[Asahel]], *as light of foot as a wild gazelle* (2:18,
+  [[The Battle at the Pool of Gibeon]]). Either sense fits a song that calls its dead *swifter than eagles* (1:23).
 - ***On your high places.*** *ʿAl-bāmôṯeyḵā* (1:19, 25, WLC). In 1 Samuel *bāmâ* was *the high place* where Samuel
   blessed the sacrifice and Saul first ate with him (9:12–25; 10:5, 13). Here it is the heights of the battle.
 - ***How the mighty have fallen.*** *ʾÊḵ nāp̄əlû ḡibbôrîm* (1:19, 25, 27, WLC). *Fall* runs through 2 Samuel 1 and
