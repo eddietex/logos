@@ -349,8 +349,19 @@ both *armies*. In the files checked, *bəšēm YHWH ṣəḇāʾôṯ* occurs on
 brought up (WLC; 2 Samuel paraphrased). Against it Goliath *cursed David by his gods* (17:43). See
 [[David Kills Goliath]]. Source: stored WEB 1 Samuel 17:10, 43, 45. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+### A *baʿal* name for Yahweh's act — 2 Samuel 5:20
+
+David names the site of his victory *Baal Perazim*, *lord of breaches*, because *Yahweh has broken my enemies before me*
+(5:20). *Baʿal* is the ordinary noun *owner*, *lord*, and here it names Yahweh's act, on the field where the Philistines
+left their idols (5:21). The Chronicles parallel changes *Yahweh* to *God* in the breach and the going out (1 Chronicles
+14:11, 15, WLC) and keeps the name. See [[David Defeats the Philistines in the Valley of Rephaim]] and [[Baal Perazim]]. Source: stored WEB 2 Samuel
+5:20–21. WEB 1 Chronicles 14:11, 15 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ## Key passages
 
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Baal Perazim*, a *baʿal* name for Yahweh's breach; *God* for
+  *Yahweh* in Chronicles.
 - [[David Takes Jerusalem]] — 2 Samuel 5:10; *Yahweh, the God of Armies*, *yhwh ʾĕlōhê ṣəḇāʾôṯ*: here and 1 Kings 19:10, 14 only.
 - [[David Kills Goliath]] — 1 Samuel 17:45; *in the name of Yahweh of Armies, the God of the armies of Israel*.
 - [[The Song of Hannah]] — 1 Samuel 2:2–3; *rock like our God*; *a God of knowledge*, *ʾēl dēʿôṯ*.

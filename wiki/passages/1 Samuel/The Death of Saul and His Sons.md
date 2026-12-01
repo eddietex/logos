@@ -145,7 +145,9 @@ night to recover him. See [[Saul Rescues Jabesh Gilead]] and
   (2 Samuel 1:20, WLC).
 - ***The house of their idols.*** *Bêṯ ʿăṣabbêhem* (31:9, WLC). *ʿĀṣāḇ*, *idol*, occurs in the WLC files checked
   (Genesis through 2 Samuel, Ruth, Proverbs, Psalms) here first, then at 2 Samuel 5:21, where the Philistines leave
-  their idols on the field and David carries them away, and in Psalms 106, 115, and 135.
+  their idols on the field and David carries them away, and in Psalms 106, 115, and 135. See
+  [[David Defeats the Philistines in the Valley of Rephaim]] and
+  [[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]].
 - ***The house of the Ashtaroth.*** *Bêṯ ʿaštārôṯ* (31:10, WLC). Israel put the Ashtaroth away at Samuel's word (7:3–4)
   and confessed serving them (12:10); the king's armor ends in their house. 1 Chronicles 10:10 has *the house of their
   gods*, and adds that his head was fastened *in the house of Dagon* (WEB checked). See [[Ashtoreth (deity)]] and

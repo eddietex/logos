@@ -709,7 +709,32 @@ Source: stored WEB Numbers 32:41–42; Joshua 15:63; Judges 1:8, 21; 1 Samuel 13
 3:1; 5:6–16; 7:2. WEB 1 Chronicles 11:4 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb),
 2026-12-01.
 
+### The valley of Rephaim — 2 Samuel 5:17–25
+
+The Philistines come up because *they had anointed David king over Israel* (5:17), and they come *to seek David*, the
+phrase of Saul's long pursuit (1 Samuel 23:14, 25; 24:2; 27:4). David *went down to the stronghold*, Zion or the
+stronghold of Adullam (23:13–14); the text does not say which. Then he asks the question Saul once asked and was not
+answered, *Will you deliver them into my hand?* (*hăṯittənēm*, 1 Samuel 14:37; 2 Samuel 5:19, WLC), and is answered
+*Go up; for I will certainly deliver*. He strikes them and names the place [[Baal Perazim]], *Yahweh has broken my
+enemies before me, like the breach of waters* (5:20). He and his men carry off the idols the Philistines leave behind
+(5:21). The second time the answer is *You shall not go up*. He circles behind them and waits for *the sound of
+marching in the tops of the mulberry trees*, *for then Yahweh has gone out before you* (5:23–24), the words Deborah
+spoke to Barak (Judges 4:14). *David did so, as Yahweh commanded him* (5:25), the obedience formula of Noah and Moses,
+in the terms in which Saul was rejected (1 Samuel 13:13–14). The king the people asked for was to *go out before us,
+and fight our battles* (1 Samuel 8:20); David goes out after Yahweh has gone out before him. See
+[[David Defeats the Philistines in the Valley of Rephaim]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]], and
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]].
+
+Source: stored WEB Genesis 6:22; Exodus 7:6; Judges 4:14; 1 Samuel 8:20; 13:13–14; 14:37; 23:14, 25; 24:2; 27:4;
+2 Samuel 5:17–25; 23:13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 5:17–25 — the Philistines come up to seek him; goes down to the stronghold; inquires of Yahweh twice;
+  strikes them at Baal Perazim and names it; carries off their idols; waits for the sound of marching in the trees;
+  *did so, as Yahweh commanded him*; strikes them from Geba to Gezer.
+  [[David Defeats the Philistines in the Valley of Rephaim]]
 - 2 Samuel 5:6–16 — takes the stronghold of Zion from the Jebusites with his own men; names it *David's city*; builds
   from the Millo inward; *grew greater and greater*; Hiram builds him a house of cedar; *perceived that Yahweh had
   established him*; more concubines and wives; eleven sons born in Jerusalem. [[David Takes Jerusalem]]
@@ -809,6 +834,9 @@ Source: stored WEB Numbers 32:41–42; Joshua 15:63; Judges 1:8, 21; 1 Samuel 13
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; *went down to the stronghold*; *Shall I
+  go up against the Philistines?*; Baal Perazim named; the idols carried off; *You shall not go up*; the sound of
+  marching; *as Yahweh commanded him*.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–16; *David took the stronghold of Zion*; the blind and the lame; *David's
   city*; *Yahweh, the God of Armies, was with him*; Hiram's cedar; *established him king over Israel*; the Jerusalem sons.
 - [[David King over All Israel]] — 2 Samuel 5:1–5; *your bone and your flesh*; *you who led Israel out and in*;

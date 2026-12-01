@@ -1192,7 +1192,21 @@ The commander outlasts his king and makes the next one; the army that was Saul's
 sum up what follows: *long war between Saul's house and David's house* (stored WEB). See
 [[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:8–11; 3:1.
 
+### *Yahweh has gone out before you* — 2 Samuel 5:17–25
+
+David's first war as king of all Israel is two battles in [[The Valley of Rephaim]], and both are told as Yahweh's. In
+the first, David is told *Go up* and strikes the Philistines at [[Baal Perazim]]: *Yahweh has broken my enemies before
+me, like the breach of waters* (5:19–20). In the second he is told *You shall not go up*, to circle behind them, and to
+move only *when you hear the sound of marching in the tops of the mulberry trees … for then Yahweh has gone out before
+you* (5:23–24). The tactics change from a frontal strike to an ambush on a signal, and the order to attack comes with
+it. Deborah said the same to Barak (Judges 4:14), and the people had asked for a king to *go out before us, and fight
+our battles* (1 Samuel 8:20). See [[David Defeats the Philistines in the Valley of Rephaim]] and
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]]. Source: stored WEB Judges 4:14;
+1 Samuel 8:20; 2 Samuel 5:17–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; two battles with the Philistines in the valley of Rephaim; *Yahweh
+  has gone out before you*; *from Geba to Gezer*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1; *long war between Saul's house and David's house*, summarized, not narrated.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–31; the twelve-on-twelve *play* at Helkath Hazzurim, Asahel's
   pursuit and death, *Shall the sword devour forever?*, Joab's trumpet, and 360 to 20 dead.

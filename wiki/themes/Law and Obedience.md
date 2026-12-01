@@ -1671,7 +1671,18 @@ and pleads *please listen also to the voice of your servant* (28:22); after refu
 servants over a meal. See [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]].
 Source: stored WEB 1 Samuel 15:19–24; 28:3, 9, 18, 21–23. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *As Yahweh commanded him* — 2 Samuel 5:25
+
+*David did so, as Yahweh commanded him* (*wayyaʿaś dāwiḏ kēn kaʾăšer ṣiwwāhû yhwh*, 5:25, WLC), after Yahweh's order to
+wait for the sound in the treetops. It is the obedience formula of Noah (Genesis 6:22), of Moses and Aaron before
+Pharaoh (Exodus 7:6), and of the tabernacle (Exodus 39:42–43; 40:16), and in the WLC files checked (Genesis through 2
+Chronicles) it is not used again with *kēn* after Joshua 14:5 until this verse. Saul was rejected in the same terms:
+*You have not kept the commandment of Yahweh your God, which he commanded you* (1 Samuel 13:13). See
+[[David Defeats the Philistines in the Valley of Rephaim]]. Source: stored WEB Genesis 6:22; Exodus 7:6; 39:42–43; 40:16; Joshua 14:5;
+1 Samuel 13:13–14; 2 Samuel 5:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; *David did so, as Yahweh commanded him*, the Torah's obedience formula.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:24–25; *a statute and an ordinance for Israel to this day*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 9, 18, 21–23; Saul breaks his own Torah-aligned purge; condemned for
   not obeying Yahweh's voice over Amalek, then *listened to their voice* over the medium's meal.

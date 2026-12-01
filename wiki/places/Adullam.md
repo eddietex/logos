@@ -60,7 +60,17 @@ is conceived there**, and Genesis makes no remark about the geography at all.
 The site is generally identified with **Tell esh-Sheikh Madhkur**, near modern Khirbet ʿId el-Mâ,
 which preserves the name.
 
+### *Down to the stronghold*? — 2 Samuel 5:17
+
+When the Philistines come up to seek the new king, *David heard about it and went down to the stronghold* (5:17). The
+text does not say which stronghold. Zion has just been called *the stronghold* (5:7, 9), but 2 Samuel 23:13–14 puts
+David *in the stronghold* by *the cave of Adullam* while the Philistines are *in the valley of Rephaim*, the valley of
+5:18, and *went down* suits a move from the hills to the lowland. The wiki records Adullam as one of two candidates. See
+[[David Defeats the Philistines in the Valley of Rephaim]]. Source: stored WEB 2 Samuel 5:7–9, 17–18; 23:13–14.
+
 ## Appears in
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17; possibly *the stronghold* David goes down
+  to (compare 23:13–14).
 
 - [[The Cave of Adullam]] — 1 Samuel 22:1–2; David escapes here; his family and the four hundred come to him.
 - [[The Cities of Judah]] — Joshua 15:20–63.

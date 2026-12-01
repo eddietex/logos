@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *From Geba to Gezer* — 2 Samuel 5:25
+
+The far end of David's pursuit of the Philistines from the valley of Rephaim: *struck the Philistines all the way from
+Geba to Gezer* (5:25), *ʿaḏ-bōʾăḵā gāzer*, *until you come to Gezer* (WLC). The pursuit comes down out of the hills to
+the edge of the lowland. Gezer is the city whose Canaanites Ephraim did not drive out (Joshua 16:10; Judges 1:29), and
+2 Samuel does not say that David took it. 1 Kings 9:16 says that Pharaoh later captured and burned it and gave it as a
+wedding gift to his daughter, Solomon's wife (WEB checked; not yet ingested), and Solomon rebuilt it (9:17). See
+[[David Defeats the Philistines in the Valley of Rephaim]]. Source: stored WEB Joshua 16:10; Judges 1:29; 2 Samuel 5:25.
+WEB 1 Kings 9:16 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Not driven out — Judges 1:29
 
 *Ephraim didn't drive out the Canaanites who lived in Gezer, but the Canaanites lived in Gezer among them* (29). Joshua 16:10 adds forced labor and *to this day*; Judges 1:29 has neither, which makes Gezer the one city in the list whose Canaanites are not said to become forced laborers. The observation is recorded without drawing a conclusion from it.
@@ -38,10 +48,13 @@ Source: stored WEB Joshua 10:28–43. No modern identification or dynasty is ass
 - [[The Inheritance of Ephraim]] — Joshua 16:1–10.
 - [[The Southern Cities Taken]] — Joshua 10:28–43.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; the end of the pursuit.
 
 ## Related places
 - [[Lachish]]
+- [[Geba]] — the other end of David's pursuit (2 Samuel 5:25)
 
 ## Events here
 - [[The Southern Cities Taken]] — Horam’s royal city (33). Its king and relief force are defeated while helping Lachish; this is not an explicit report of Gezer’s capture. Joshua 16:10 later records Canaanites continuing to live there.
 - Its king counted (12:12).
+- The Philistines struck *all the way from Geba to Gezer* — 2 Samuel 5:25

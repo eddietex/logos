@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### *From Geba to Gezer* — 2 Samuel 5:25
+
+The start of David's second pursuit of the Philistines from the valley of Rephaim: *David … struck the Philistines all
+the way from Geba to Gezer*, *miggeḇaʿ ʿaḏ-bōʾăḵā gāzer* (5:25, WLC). The place where Jonathan struck the Philistine
+garrison and Saul's war began (1 Samuel 13:3) marks one end of the pursuit in David's first war as king. 1 Chronicles
+14:16 reads *from Gibeon* (*miggiḇʿôn*, WLC; WEB checked), and Isaiah 28:21 pairs *Mount Perazim* with *the valley of
+Gibeon*. Which reading is older is not settled by the texts. See
+[[David Defeats the Philistines in the Valley of Rephaim]] and
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]]. Source: stored WEB 1 Samuel 13:3;
+2 Samuel 5:25. WEB 1 Chronicles 14:16; Isaiah 28:21 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ### The Philistine garrison struck — 1 Samuel 13:3
 
 *Jonathan struck the garrison of the Philistines that was in Geba*, *bəḡeḇaʿ* (13:3, WLC, lemma 1387), while his
@@ -64,10 +76,14 @@ Source: stored WEB Joshua 18:11–28.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:3; the garrison Jonathan strikes.
 - [[No Smith in Israel]] — 1 Samuel 13:16; Saul and Jonathan's position.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:5; the crag on the south faces it.
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; *from Geba to Gezer*.
 
 ## Related places
 - [[Seneh]] — the crag *in front of Geba* (1 Samuel 14:5)
+- [[Gezer]] — the other end of David's pursuit (2 Samuel 5:25)
+- [[Gibeon]] — *from Gibeon* in the Chronicles parallel (1 Chronicles 14:16)
 - [[The Jordan]] — Benjamin’s eastern boundary.
 
 ## Events here
 - Named in Benjamin’s allotment; no separate conquest is narrated.
+- One end of David's pursuit of the Philistines — 2 Samuel 5:25

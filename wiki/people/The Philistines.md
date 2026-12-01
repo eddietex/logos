@@ -353,6 +353,24 @@ the promise to David is that he will do what Saul was anointed to do. See [[Abne
 Source: stored WEB Judges 13:5; 1 Samuel 9:16; 18:25–27; 2 Samuel 3:14, 18. Hebrew WLC (OpenScriptures morphhb),
 2026-12-01.
 
+### The valley of Rephaim — 2 Samuel 5:17–25
+
+The first time they act in 2 Samuel. They had won on Gilboa and taken over the cities Israel abandoned (1 Samuel
+31:7), and nothing in 2 Samuel 1–4 says they went home. What moves them is the news *that they had anointed David king
+over Israel* (5:17): David had lived among them under Achish (1 Samuel 27), and a king of Judah at Hebron had not
+troubled them, but a king of all Israel does. *All the Philistines went up to seek David*, and twice *spread themselves
+in the valley of Rephaim* (5:18, 22), the verb of their camp at Lehi against Samson (Judges 15:9). They are struck at
+[[Baal Perazim]] and leave *their idols* there, which David and his men carry off (5:20–21). *ʿĂṣabbêhem* is the word of
+*the house of their idols* where they sent the news of Saul's death (1 Samuel 31:9, WLC), and the loss reverses the
+ark's capture at Aphek (1 Samuel 4:11; 5:2). The second time they are struck *from Geba to Gezer* (5:25), driven out of
+the hills towards their own plain. Chronicles says the idols were burned (1 Chronicles 14:12, WEB checked). See
+[[David Defeats the Philistines in the Valley of Rephaim]],
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]], and
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]].
+
+Source: stored WEB Judges 15:9; 1 Samuel 4:11; 5:2; 27:1–12; 31:7, 9; 2 Samuel 5:17–25. WEB 1 Chronicles 14:12 checked at
+bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -388,9 +406,11 @@ Source: stored WEB Judges 13:5; 1 Samuel 9:16; 18:25–27; 2 Samuel 3:14, 18. He
 - Defeat Israel on Gilboa; kill Saul's three sons; occupy the abandoned cities; behead Saul, send the news to their idols' house, put his armor in the house of the Ashtaroth, and fasten his body to the wall of Beth Shan — 1 Samuel 31:1–10.
 - Named in David's lament: the news to be kept from Gath and Ashkelon, *lest the daughters of the Philistines rejoice* — 2 Samuel 1:20.
 - Named in Abner's word of Yahweh: David will save Israel *out of the hand of the Philistines* — 2 Samuel 3:18.
+- Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
 
 
 ## Appears in
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; come up to seek David; spread out twice in the valley of Rephaim; their idols left at Baal Perazim; struck from Geba to Gezer.
 - [[Abner Comes Over to David]] — 2 Samuel 3:14, 18; not present; *one hundred foreskins of the Philistines*; *out of the hand of the Philistines*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; not present; *the daughters of the Philistines*, *the daughters of the uncircumcised*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–10; win on Gilboa, occupy the abandoned cities, and display Saul's head, armor, and body.

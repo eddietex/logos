@@ -518,7 +518,17 @@ are recorded and the wiki does not choose between them. See [[Ishbosheth]] and [
 Source: stored WEB Judges 6:32; 2 Samuel 2:8; 4:4; 11:21. WEB 1 Chronicles 8:33; 9:39 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Lord of breaches* — 2 Samuel 5:20
+
+*Yahweh has broken my enemies before me, like the breach of waters. Therefore he called the name of that place Baal
+Perazim* (5:20). David names the place for what Yahweh did there, with the noun *pereṣ*, the breach that named Perez
+(Genesis 38:29). A chapter later he names another place with the same root, *Perez Uzzah*, where *Yahweh had broken out
+against Uzzah* (6:8). See [[David Defeats the Philistines in the Valley of Rephaim]], [[Baal Perazim]], and
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB Genesis 38:29; 2 Samuel 5:20; 6:8.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Therefore he called the name of that place Baal Perazim*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Chileab*, called *Daniel* in 1 Chronicles 3:1.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:16; *therefore that place in Gibeon was called Helkath Hazzurim*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; *Ishbosheth*, *man of shame*, and *Eshbaal* in Chronicles.

@@ -694,14 +694,28 @@ Saul seeks *a woman who has a familiar spirit* (*ʾēšeṯ baʿălaṯ-ʾôḇ*
 
 The Philistines send the news of Saul's death *to the house of their idols* (*bêṯ ʿăṣabbêhem*, 31:9, WLC), and put his
 armor *in the house of the Ashtaroth* (31:10). *ʿĀṣāḇ* occurs here for the first time in the WLC files checked; at
-2 Samuel 5:21 the Philistines abandon *their idols* on the field and David carries them off (WLC). The Ashtaroth are
+2 Samuel 5:21 the Philistines abandon *their idols* on the field and David carries them off (WLC; see below). The Ashtaroth are
 the goddesses Israel put away at Samuel's word (7:3–4). 1 Chronicles 10:10 has the head *in the house of Dagon* (WEB
 checked; not yet ingested), returning the story to the god who fell before the ark (5:3–4). See
 [[The Death of Saul and His Sons]], [[Ashtoreth (deity)]], and [[Dagon]]. Source: stored WEB 1 Samuel 5:3–4; 7:3–4;
 31:9–10. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### Idols left on the field — 2 Samuel 5:21
+
+At [[Baal Perazim]] the Philistines *left their images there; and David and his men took them away* (5:21). The word is
+*ʿăṣabbêhem* (WLC), the idols of 1 Samuel 31:9 to whose house the Philistines sent the news of Saul's death. They had
+brought them to battle, as Israel brought the ark to Aphek, and lost them as Israel lost the ark (1 Samuel 4:4, 11).
+Samuel does not say what David did with them. 1 Chronicles 14:12 says *David gave a command, and they were burned with
+fire* (WEB checked), as the law requires (Deuteronomy 7:5, 25). The place itself gets a *baʿal* name, *lord of
+breaches*, for Yahweh's act. See [[David Defeats the Philistines in the Valley of Rephaim]] and
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]]. Source: stored WEB Deuteronomy 7:5, 25;
+1 Samuel 4:4, 11; 31:9; 2 Samuel 5:20–21. WEB 1 Chronicles 14:12 checked at bible-api.com, 2026-12-01. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
+  1 Chronicles 14:12.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 7–14; Saul consults a medium (*ʾôḇ*) at Endor after purging mediums
   and wizards from Israel, swearing *As Yahweh lives* to shield her.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; driving David from *Yahweh's inheritance* equated with

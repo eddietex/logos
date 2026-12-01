@@ -31057,3 +31057,61 @@ meaning *fill* for *millôʾ*, the older conditional reading of the taunt, the G
 1 Kings 4:5's sons of Nathan are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 5.17-25 — David Defeats the Philistines in the Valley of Rephaim
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its twelfth pericope, 2 Samuel 5:17–25, as
+[[David Defeats the Philistines in the Valley of Rephaim]]: the Philistines come up *to seek David* (Saul's verb for his
+hunt) when they hear *they had anointed David king over Israel*; David *went down to the stronghold* (Zion or Adullam;
+not resolved); two campaigns in the valley of Rephaim, each opened by an inquiry of Yahweh; the first answered *Go up*
+in Saul's unanswered words (*hăṯittənēm*, 1 Samuel 14:37) and won at [[Baal Perazim]], *Yahweh has broken my enemies
+before me, like the breach of waters*; the Philistines' idols (*ʿăṣabbêhem*, the word of 1 Samuel 31:9) left and carried
+off; the second answered *You shall not go up*, with the ambush by the *bəḵāʾîm* trees and *the sound of marching*
+(*ṣəʿāḏâ*); *for then Yahweh has gone out before you* (Judges 4:14); *David did so, as Yahweh commanded him*; the pursuit
+*from Geba to Gezer*. Book status now `in-progress` (12 / 43).
+
+Created: place [[Baal Perazim]]; connections
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]] (the Chronicles parallel: *went
+out*, *made a raid*, *God* for *Yahweh*, *by my hand* for *before me*, the idols burned, *Gibeon* for *Geba*, the fame
+of David; and Chronicles' placing of the battles after Uzza's death),
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]] (*pāraṣ … pereṣ* at Genesis 38:29, 2 Samuel 5:20, 6:8 and
+the Chronicles parallels; Exodus 19:22, 24; Isaiah 28:21),
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]] (*yāṣāʾ ləp̄ənê* with Yahweh at
+Judges 4:14, here, 1 Chronicles 14:15, Psalm 68:7; *ṣāʿaḏ* at Judges 5:4 and Psalm 68:7; the king of 1 Samuel 8:20), and
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]].
+
+Revised: book [[2 Samuel]]; people [[David]], [[The Philistines]]; places [[The Valley of Rephaim]] (its first
+narrated events; the old note that no event happens there superseded), [[Geba]], [[Gezer]], [[Adullam]], [[Zion]]; themes
+[[War]], [[Prayer]], [[Idolatry]], [[Names and Naming]], [[The Names of God]], [[Law and Obedience]],
+[[Kingship and Empire]]; connection
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]] (2 Samuel 5:19, 23 now linked; new
+section). Stale *not yet ingested* pointers to 2 Samuel 5:17–25 replaced with links on [[David Takes Jerusalem]] and
+[[David Saves Keilah]]; a link added on [[The Death of Saul and His Sons]] where it already cited 5:21. Also updated
+`wiki/books/index.md`, People Index A-E (one revised), N-Z (one revised), `wiki/places/index.md` (one new, five
+revised), `wiki/themes/index.md` (seven revised), Connections Index A-C (one new), O-S (one revised), T-Z (three new),
+and `wiki/index.md`. Frontmatter totals: 545 passages, 445 people, 647 places, 88 themes, 1039 connections; 14 books
+started, 13 complete.
+
+Judgment calls: the planned boundary 5:17–25 and title stand; the two battles are kept together because they are built
+as a pair, and 6:1 turns to the ark. *Baal Perazim* gets a place page (named and explained, and recalled in Isaiah
+28:21 as *Mount Perazim*, kept as an alias); the *bəḵāʾîm* trees do not, being a landmark and not a named place. The
+stronghold of 5:17 is entered on both [[Zion]] and [[Adullam]] as a possibility and identified with neither. The
+Isaiah 28:21 reading and 1 Chronicles 14 are recorded from checked WEB without ingesting those books. The connection
+subtype for *Yahweh Broke Out* is `idiom`. No contradiction against an existing wiki page needed flagging; the Valley of
+Rephaim page's earlier *no new battle or settlement event is narrated here* was true of Joshua and is now qualified
+rather than contradicted.
+
+Recorded, not resolved: which stronghold David went down to; whether the Philistine campaigns came before or after the
+capture of Jerusalem (both books begin from the anointing); whether 23:13–17 belongs to this campaign; whether the idols
+were carried off and then burned, or the two books tell different outcomes; what the *bəḵāʾîm* were and whether Psalm
+84:6 is related; what the sound in the treetops was; *Geba* or *Gibeon* at 5:25 / 1 Chronicles 14:16; how the inquiry
+was made.
+
+Sources: 2 Samuel 5:17–25 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 9:16; 1 Chronicles 10:9; 11:15–16; 13:11–14; 14:1–17; 15:13; Psalm 68:7; 84:6; Isaiah 3:20; 17:5; 28:21
+checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`
+through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and `Isa`, checked
+2026-12-01; occurrence claims cover those files only. The renderings *balsam* and *aspen*, the "weeping" resin, and
+the older identification of 23:13–17 with this campaign are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

@@ -164,6 +164,21 @@ that he had exalted his kingdom for his people Israel's sake* (5:12), the verb o
 [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], and
 [[Established King over Israel - Saul, David, and Solomon]].
 
+[[David Defeats the Philistines in the Valley of Rephaim]] (5:17–25) is the first war of the new king, and the
+Philistines start it. *When the Philistines heard that they had anointed David king over Israel, all the Philistines
+went up to seek David* (5:17), with Saul's word for his hunt; David *went down to the stronghold*, which the text does
+not identify. Twice they spread out in [[The Valley of Rephaim]], and twice David inquires of Yahweh. The first time he
+asks Saul's unanswered question, *Will you deliver them into my hand?* (1 Samuel 14:37), and is told *Go up*. He wins
+at a place he names [[Baal Perazim]], *Yahweh has broken my enemies before me, like the breach of waters* (5:19–20), and
+carries off the idols the Philistines leave on the field (5:21). The second time he is told *You shall not go up*: he
+is to circle behind them and move when he hears *the sound of marching in the tops of the mulberry trees*, *for then
+Yahweh has gone out before you* (5:23–24). *David did so, as Yahweh commanded him*, and strikes them *from [[Geba]] to
+[[Gezer]]* (5:25). See [[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]],
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]], and
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -194,7 +209,7 @@ merge, or reorder them freely.
 - [x] [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12
 - [x] [[David King over All Israel]] — 2 Samuel 5:1–5
 - [x] [[David Takes Jerusalem]] — 2 Samuel 5:6–16
-- [ ] David Defeats the Philistines in the Valley of Rephaim — 2 Samuel 5:17–25
+- [x] [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25
 - [ ] Uzzah and the Ark — 2 Samuel 6:1–11
 - [ ] The Ark Brought to the City of David — 2 Samuel 6:12–23
 - [ ] Yahweh's Covenant with David — 2 Samuel 7:1–17
@@ -234,10 +249,12 @@ merge, or reorder them freely.
 - [[Blood]] — *Your blood be on your head* (1:16)
 - [[Deception]] — the Amalekite's account, which 1 Samuel 31 does not support (1:6–10)
 - [[Retribution]] — the man who expects a reward is put to death on his own testimony (1:15–16; 4:10)
-- [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1)
+- [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1); two inquiries in the valley of Rephaim, and two
+  different answers (5:19, 23)
 - [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6)
 - [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
-- [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31)
+- [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31); the Philistines
+  defeated twice in the valley of Rephaim, *Yahweh has gone out before you* (5:17–25)
 - [[Brotherhood]] — Israel fighting *their brothers* (2:26–27), and the blood feud of Zeruiah's three sons (2:18–24)
 - [[Marriage]] — six wives at Hebron, among them a king's daughter from Geshur (3:2–5); *more concubines and wives* in
   Jerusalem (5:13)
@@ -250,6 +267,9 @@ merge, or reorder them freely.
 - [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4); *the blind and the lame* (5:6, 8)
 - [[City and Civilization]] — the stronghold of Zion named *David's city* and built *from Millo and inward* (5:7–9)
 - [[The Names of God]] — *Yahweh, the God of Armies, was with him* (5:10)
+- [[Idolatry]] — the Philistines' idols left at Baal Perazim and carried off (5:21)
+- [[Names and Naming]] — *Therefore he called the name of that place Baal Perazim* (5:20)
+- [[Law and Obedience]] — *David did so, as Yahweh commanded him* (5:25)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -271,6 +291,7 @@ merge, or reorder them freely.
 - [[The Jebusites]] — *the inhabitants of the land*, who hold Jerusalem until David takes it (5:6–8)
 - [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build David's house (5:11)
 - [[Solomon]] and [[Nathan (son of David)]] — among the eleven sons born in Jerusalem (5:14)
+- [[The Philistines]] — come up twice to the valley of Rephaim and are struck twice (5:17–25)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -289,3 +310,6 @@ merge, or reorder them freely.
 - [[Zion]] — *the stronghold of Zion*, *David's city* (5:7, 9)
 - [[Millo (Jerusalem)]] — *David built around from Millo and inward* (5:9)
 - [[Tyre]] — Hiram's kingdom (5:11)
+- [[The Valley of Rephaim]] — where the Philistines spread out, twice (5:18, 22)
+- [[Baal Perazim]] — *lord of breaches*, named by David for his first victory as king (5:20)
+- [[Geba]] and [[Gezer]] — the ends of the second pursuit (5:25)

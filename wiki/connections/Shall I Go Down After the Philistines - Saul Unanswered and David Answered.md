@@ -20,9 +20,9 @@ tags: [connection]
   answered him, *Pursue* — [[David Recovers the Captives of Ziklag]].
 - [[David Anointed King over Judah]] — **2 Samuel 2:1** — *Shall I go up into any of the cities of Judah?* … *Go up* …
   *To Hebron*.
-- **2 Samuel 5:19, 23** — *Shall I go up against the Philistines? Will you deliver them into my hand?* … *Go up; for I
-  will certainly deliver the Philistines into your hand*; and later *You shall not go up* *(checked at bible-api.com;
-  not yet ingested)*.
+- [[David Defeats the Philistines in the Valley of Rephaim]] — **2 Samuel 5:19, 23** — *Shall I go up against the Philistines?
+  Will you deliver them into my hand?* … *Go up; for I will certainly deliver the Philistines into your hand*; and
+  later *You shall not go up*.
 
 ## Analysis
 
@@ -76,3 +76,15 @@ The first inquiry of David's reign is the shortest in the series: two questions 
 *To Hebron* (2:1, WLC). No ephod or priest is named. Saul had asked *Shall I go down?* (*hăʾērēḏ*, 1 Samuel 14:37) and
 heard nothing; David asks *Shall I go up?* (*haʾeʿĕleh*) and is answered. See [[David Anointed King over Judah]].
 Source: stored WEB 1 Samuel 14:37; 2 Samuel 2:1. Hebrew WLC (OpenScriptures morphhb), file `2Sam`, 2026-11-30.
+
+### 2 Samuel 5:19, 23 now ingested
+
+In the valley of Rephaim David's second question is Saul's in the same words: *hăṯittənēm bəyāḏî*, *Will you deliver
+them into my hand?* (5:19), against Saul's *hăṯittənēm bəyaḏ yiśrāʾēl* (1 Samuel 14:37, WLC). Saul's first verb was
+*go down*, *hăʾērēḏ*; David's is *go up*, *haʾeʿĕleh*, as at Hebron (2:1). The answer is emphatic, *nāṯōn ʾettēn*, *I
+will certainly give*. When the Philistines come back, the second inquiry gets a different answer, *You shall not go
+up*, with orders to circle behind them and wait for *the sound of marching* (5:23–24), and *David did so, as Yahweh
+commanded him* (5:25). Again no priest or ephod is named. The two answers show that the inquiry decides the action and
+does not merely approve it. See [[David Defeats the Philistines in the Valley of Rephaim]] and
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]]. Source: stored WEB 1 Samuel 14:37;
+2 Samuel 2:1; 5:19–25. Hebrew WLC (OpenScriptures morphhb), file `2Sam`, 2026-12-01.

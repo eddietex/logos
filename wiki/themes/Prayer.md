@@ -562,7 +562,20 @@ that Saul *didn't inquire of Yahweh* (*wəlōʾ-ḏāraš bayhwh*); see
 23:2–12; 28:6, 15; 30:8; 1 Chronicles 10:13–14 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### Two inquiries, two answers — 2 Samuel 5:19, 23
+
+In the valley of Rephaim David asks Yahweh twice. The first question is Saul's at Michmash in nearly his words, *Will
+you deliver them into my hand?* (*hăṯittənēm*, 1 Samuel 14:37; 2 Samuel 5:19, WLC), and where Saul was not answered,
+David is told *Go up; for I will certainly deliver the Philistines into your hand*. When the Philistines come back, the
+same situation gets a different answer: *You shall not go up. Circle around behind them* (5:23). The inquiry is not a
+formality: Yahweh's answer changes, and David follows it, *David did so, as Yahweh commanded him* (5:25). No priest or
+ephod is named. See [[David Defeats the Philistines in the Valley of Rephaim]] and
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB 1 Samuel 14:37;
+2 Samuel 5:19–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:19, 23; *Shall I go up against the Philistines?*; *Go up*, then *You shall
+  not go up*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15; Saul inquires of Yahweh and receives no answer *by dreams, by
   Urim, or by prophets*.
 - [[David Saves Keilah]] — 1 Samuel 23:2–4, 9–12; David asks twice before battle and again by the ephod; *I beg you, tell your servant*; every question answered.

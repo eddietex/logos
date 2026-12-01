@@ -28,6 +28,14 @@ the text. See [[David Takes Jerusalem]] and
 Source: stored WEB 1 Samuel 22:4–5; 24:22; 2 Samuel 5:7, 9; 22:2. WEB 1 Kings 8:1 checked at bible-api.com, 2026-12-01.
 Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Chr`, 2026-12-01.
 
+### *Down to the stronghold*? — 2 Samuel 5:17
+
+*David heard about it and went down to the stronghold* (5:17), with the article, *hamməṣûḏâ* (WLC). Coming two verses
+after *David lived in the stronghold* (5:9), it can be read as Zion. But *went down* is an odd verb for entering a hilltop
+fortress, and 23:13–14 has David *in the stronghold* near the cave of [[Adullam]] while the Philistines hold the valley
+of Rephaim. The wiki records both readings. See [[David Defeats the Philistines in the Valley of Rephaim]]. Source:
+stored WEB 2 Samuel 5:7–9, 17; 23:13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Daughters of Zion* — Song of Solomon 3:11
 
 **Its first appearance in the wiki's ingested text was in [[Solomon's Wedding Procession]]**, before Samuel was reached. *"Go
@@ -49,6 +57,8 @@ was not fetched.
 
 ## Appears in
 
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17; possibly *the stronghold* David goes
+  down to.
 - [[David Takes Jerusalem]] — 2 Samuel 5:7, 9; *the stronghold of Zion*, taken, and named *David's city*.
 - [[Solomon's Wedding Procession]] — Song of Solomon 3:11; *"daughters of Zion"*, summoned to see
   king Solomon.

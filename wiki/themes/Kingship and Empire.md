@@ -1033,7 +1033,20 @@ them on his own precedent from Ziklag (4:10–12). The house of Saul has no king
 is a lame five-year-old (4:4). See [[The Murder of Ishbosheth]] and
 [[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]]. Source: stored WEB 2 Samuel 4:1–12.
 
+### The king who goes out after Yahweh — 2 Samuel 5:17–25
+
+The people asked for a king who would *go out before us, and fight our battles* (1 Samuel 8:20). In his first war as
+king of all Israel, David goes out only after asking, twice, and the second time only on the signal that *Yahweh has
+gone out before you* (5:24). The news that sets the Philistines moving is the anointing itself, *that they had anointed
+David king over Israel* (5:17): a king of all Israel is a threat that a king of Judah at Hebron was not. Saul was
+anointed to save Israel *out of the hand of the Philistines* (1 Samuel 9:16) and died doing it; David does it here. See
+[[David Defeats the Philistines in the Valley of Rephaim]] and
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]]. Source: stored WEB 1 Samuel 8:20;
+9:16; 2 Samuel 5:17–25.
+
 ## Key passages
+- [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; the Philistines come up at the news of the anointing; the king goes
+  out after Yahweh *has gone out before* him.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–16; a capital taken by the king's men; Hiram's cedar palace; *Yahweh had established him king … for his people Israel's sake*.
 - [[David King over All Israel]] — 2 Samuel 5:1–5; the tribes' three reasons; covenant *before Yahweh*; the third anointing; the regnal formula.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12; Ishbosheth killed by his captains; David executes the killers.
