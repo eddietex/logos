@@ -13,6 +13,31 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### Abner killed in the gate — 2 Samuel 3:22–39
+
+Joab comes back *from a raid* with *a great plunder* and is told three times over that Abner *went in peace* (3:22–23).
+He goes in to the king without a title: *What have you done? … Why is it that you have sent him away, and he is
+already gone? You know Abner the son of Ner. He came to deceive you, and to know your going out and your coming in*
+(3:24–25; *ləp̄attōṯəḵā*, *to entice you*, WLC). David's answer, if any, is not recorded. Joab sends messengers, brings
+Abner back from [[The Well of Sirah]] — *but David didn't know it* — and *took him aside into the middle of the gate to
+speak with him quietly, and struck him there in the body, so that he died, for the blood of Asahel his brother* (3:26–27;
+*baššelî*, *quietly*, and *haḥōmeš*, the wound Abner gave Asahel at 2:23, WLC). The narrator names Abishai with him in
+the summary, *because he had killed their brother Asahel at Gibeon in the battle* (3:30), and gives no other motive;
+a rivalry for command of the army is often proposed (recalled, not checked), and the text does not state it.
+
+David puts the blood on him by name: *Let it fall on the head of Joab, and on all his father's house*, with five
+afflictions never to fail from his house (3:29). Then he orders Joab first among the mourners, *Tear your clothes, and
+clothe yourselves with sackcloth, and mourn in front of Abner* (3:31), and ends the day saying *These men, the sons of
+Zeruiah are too hard for me. May Yahweh reward the evildoer according to his wickedness* (3:39). No punishment follows
+in David's reign. On his deathbed David names *what Joab the son of Zeruiah did … to Abner the son of Ner* to Solomon
+(1 Kings 2:5–6), and Solomon has him killed at the altar, returning *their blood … on the head of Joab* (2:31–34) (WEB
+checked; not yet ingested). See [[Joab Murders Abner]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]], and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]].
+
+Source: stored WEB 2 Samuel 2:23; 3:21–39. WEB 1 Kings 2:5–6, 31–34 checked at bible-api.com (`translation=web`),
+2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### At the pool of Gibeon — 2 Samuel 2:13–32
 
 Joab steps on stage for the first time leading *David's servants* to meet [[Abner]] across *the pool of Gibeon*
@@ -42,9 +67,7 @@ belly *and didn't strike him again* (*wəlōʾ šānâ lô*, WEB and WLC checked
 
 ### Ahead in 2 Samuel (not yet ingested)
 
-After Asahel's death at Gibeon, Joab and Abishai murder Abner in the gate of Hebron (*haḥōmeš*, repeating the wound
-that killed Asahel) — drawing David's curse on Joab's house and the lament *these men, the sons of Zeruiah are too
-hard for me* (2 Samuel 3:27–30, 39, stored WEB). He commands David's armies through Ammon, Absalom's rebellion, and
+After Abner's murder (above), he commands David's armies through Ammon, Absalom's rebellion, and
 Sheba's revolt, blowing the trumpet to end both later civil wars (2 Samuel 18:16; 20:10, 22, stored WEB; other
 campaigns recalled, not checked). See [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]].
 
@@ -56,8 +79,13 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
   with Abishai after Asahel's death; swears *As God lives* and blows the trumpet to halt the pursuit; buries Asahel in
   Bethlehem and marches all night to Hebron — 2 Samuel 2:13–32.
+- Returns from a raid; accuses Abner of coming to deceive David; has him brought back from the well of Sirah and kills
+  him in the gate of Hebron *for the blood of Asahel his brother*; cursed by David and ordered to mourn — 2 Samuel
+  3:22–39.
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:22–31, 39; accuses Abner, recalls him from the well of Sirah, and kills him in the
+  gate; David's curse on his house; ordered to mourn; *the sons of Zeruiah are too hard for me*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13–14, 18, 22, 24, 26–28, 30, 32; first appearance in action; leads
   David's servants, halts the pursuit with the trumpet, and buries Asahel in Bethlehem.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; not present; named in Abishai's introduction, *brother
@@ -76,3 +104,5 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Vengeance]]
 - [[Brotherhood]]
 - [[Oaths and Vows]]
+- [[Curse]]
+- [[Blood]]

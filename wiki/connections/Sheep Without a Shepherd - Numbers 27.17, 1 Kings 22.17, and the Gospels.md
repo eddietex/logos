@@ -74,3 +74,10 @@ and your coming in with me in the army is good in my sight* (*ṣēʾṯəḵā 
 words that made Israel love David (18:16) now describe his service in the army marching against Israel, and in the same
 breath Achish sends him away from it. Source: stored WEB 1 Samuel 18:16; 29:6. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
+
+### 2 Samuel 3:25 — going out and coming in as a spy's target
+
+In [[Joab Murders Abner]] Joab tells David that Abner *came to deceive you, and to know your going out and your coming in,
+and to know all that you do* (*môṣāʾăḵā … mōḇāʾeḵā*, 3:25, WLC; Ketiv *məḇôʾeḵā*). The phrase that named David's fitness
+to lead (1 Samuel 18:13, 16) and his service with Achish (29:6) is here the thing an enemy would want to learn. Source:
+stored WEB 1 Samuel 18:13, 16; 29:6; 2 Samuel 3:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

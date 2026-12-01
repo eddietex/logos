@@ -428,7 +428,17 @@ Benjamin* (Judges 21:18), took the same word (stored WEB; WLC). The man who fall
 not hear it (14:27). The curse is never carried out: the people refuse it (14:45). See [[Saul's Rash Oath]]. Source:
 stored WEB Joshua 6:26; Judges 21:18; 1 Samuel 14:24–45. Hebrew WLC.
 
+### On Joab's house — 2 Samuel 3:29
+
+David's curse on Joab names five things never to fail from his house: *one who has an issue* (*zāḇ*, Leviticus 15), *or
+who is a leper* (*məṣōrāʿ*, Leviticus 14:2), *or who leans on a staff* (*maḥăzîq bappeleḵ*, perhaps *holds a spindle*),
+*or who falls by the sword, or who lacks bread* (3:29, WLC). Two are the impurities of Leviticus, which put a man outside
+the camp and the sanctuary; the others are weakness, violent death, and hunger. The curse is a word, not a sentence:
+no punishment follows in David's reign, and the text does not report its fulfilment. See [[Joab Murders Abner]]. Source:
+stored WEB Leviticus 14:2; 15:2; 2 Samuel 3:29. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:29; five afflictions never to fail from the house of Joab.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; *cursed before Yahweh* on the men who drive David
   from *Yahweh's inheritance* to *serve other gods*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:24–28; *Cursed is the man who eats any food until it is evening*.

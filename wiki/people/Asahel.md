@@ -35,11 +35,17 @@ Bethlehem* (2:32) — a father whose name Scripture never records, though his to
 [[The Battle at the Pool of Gibeon]], [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]], and
 [[Neither to the Right Hand nor to the Left - Deuteronomy 5.32, 17.11, 17.20, and 28.14]].
 
+### Avenged in the gate of Hebron — 2 Samuel 3:27, 30
+
+His death is the only motive the narrator gives for Abner's: Joab strikes Abner *in the body* (*haḥōmeš*, the same rare
+word as 2:23) *for the blood of Asahel his brother* (3:27), and the summary repeats it, *because he had killed their
+brother Asahel at Gibeon in the battle* (3:30, WLC). *In the battle* is the narrator's last word on how he died. See
+[[Joab Murders Abner]] and [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]]. Source: stored WEB 2 Samuel
+2:19–23; 3:27, 30. Hebrew WLC, 2026-12-01.
+
 ### Ahead in 2 Samuel and Chronicles (not yet ingested)
 
-Asahel's death becomes the stated motive for Joab's murder of Abner at Hebron: Joab draws Abner aside in the gate and
-strikes him *in the body* (*haḥōmeš*, the same rare word as 2:23) *for the blood of Asahel his brother* (2 Samuel
-3:27, 30, stored WEB; WLC). At the close of the book he heads the list of the Thirty: *Asahel the brother of Joab was
+At the close of the book he heads the list of the Thirty: *Asahel the brother of Joab was
 one of the thirty* (2 Samuel 23:24, stored WEB; 1 Chronicles 11:26, WEB checked).
 
 **Recorded, not resolved — 1 Chronicles 27:7.** In Chronicles' roster of David's twelve monthly military divisions,
@@ -58,8 +64,11 @@ morphhb), `2Sam` and `1Chr`, 2026-11-30.
   *in the body* — 2 Samuel 2:19–23.
 - Counted apart from the nineteen other dead of David's men; buried in his father's tomb in Bethlehem — 2 Samuel 2:30,
   32.
+- His blood avenged on Abner by Joab and Abishai in the gate of Hebron — 2 Samuel 3:27, 30.
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:27, 30; dead; *for the blood of Asahel his brother*, the stated motive for
+  Abner's murder.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18–23, 30, 32; pursues Abner, ignores two warnings, killed with the
   butt of Abner's spear, and buried in his father's tomb at Bethlehem.
 

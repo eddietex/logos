@@ -45,6 +45,12 @@ Source: stored WEB 1 Samuel 14:32; 15:19; 25:2–39; 27:3; 30:5. 2 Samuel 2:2; 3
 inheritance (Joshua 14:13–14), still called *the wife of Nabal the Carmelite* (2 Samuel 2:2); the text does not connect
 the two. See [[David Anointed King over Judah]]. Source: stored WEB Joshua 14:13–14; 1 Samuel 25:3; 2 Samuel 2:2.
 
+**As a fool dies.** David's lament over Abner asks *Should Abner die as a fool dies?* (*hakkəmôṯ nāḇāl yāmûṯ ʾaḇnēr*,
+2 Samuel 3:33, WLC). *Nāḇāl* is the common noun Abigail glossed in Nabal's name (25:25), and Nabal had died when
+*Yahweh struck* him (25:38). The text does not say the lament means him. See [[Joab Murders Abner]] and
+[[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]]. Source: stored WEB 1 Samuel 25:25, 38; 2 Samuel
+3:33. Hebrew WLC, 2026-12-01.
+
 ## Timeline / key events
 - Wealthy Calebite of Maon shearing three thousand sheep and a thousand goats in Carmel — 1 Samuel 25:2–4.
 - Insults David's ten messengers and refuses provisions — 25:9–11, 14.
@@ -54,6 +60,8 @@ the two. See [[David Anointed King over Judah]]. Source: stored WEB Joshua 14:13
 - Struck by Yahweh about ten days later and dies — 25:38.
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:33; not named; *nāḇāl*, *a fool*, the word of his name, in David's lament for
+  Abner.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; deceased, named in Abigail's designation (*the wife of Nabal the
   Carmelite*) as she bears Chileab.
 - [[David Anointed King over Judah]] — 2 Samuel 2:2; deceased, named in Abigail's designation (*the wife of Nabal the

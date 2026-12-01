@@ -22,8 +22,8 @@ of foreign commanders, Phicol to Abimelech (Genesis 21:22, 32; 26:26) and Sisera
 *captains of armies* Deuteronomy appoints for war (20:9) (stored WEB; WLC). See
 [[Saul's Wars and Household]].
 
-**Ahead (not yet ingested).** After the battle at Gibeon (below), he is killed at Hebron by [[Joab]] and [[Abishai]] for
-the blood of their brother [[Asahel]] (2 Samuel 3:27–30, stored WEB).
+**Death.** After coming over to David, he is killed at Hebron by [[Joab]] and [[Abishai]] for the blood of their brother
+[[Asahel]] (2 Samuel 3:27–30; below).
 
 Source: stored WEB 1 Samuel 9:1; 14:50–51; 20:25; 26:5–15; Judges 4:2, 7. 2 Samuel 2:8 checked at
 bible-api.com (`translation=web`), 2026-11-19. Hebrew WLC (OpenScriptures morphhb).
@@ -132,6 +132,30 @@ his own words. See [[Abner Comes Over to David]],
 
 Source: stored WEB 1 Samuel 9:16; 2 Samuel 3:1, 6–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### Killed in the gate of Hebron — 2 Samuel 3:22–39
+
+*He went in peace* (3:21), and the narrator and Joab's informants say it twice more (3:22–23). Joab calls him a spy,
+*He came to deceive you, and to know your going out and your coming in* (3:25); the narrator neither confirms nor denies
+it. Joab's messengers overtake him at [[The Well of Sirah]] and bring him back, *but David didn't know it* (3:26). In
+*the middle of the gate* Joab takes him aside *to speak with him quietly*, and strikes him *in the body* (*haḥōmeš*),
+the word for the wound he gave Asahel at Gibeon, *for the blood of Asahel his brother* (3:27; 2:23, WLC). The narrator's
+summary names two killers, *Joab and Abishai his brother*, and gives the reason, *because he had killed their brother
+Asahel at Gibeon in the battle* (3:30).
+
+David declares himself and his kingdom *guiltless before Yahweh forever of the blood of Abner the son of Ner* (3:28),
+commands Joab and the people to tear their clothes and mourn *in front of Abner*, and himself follows the bier (3:31).
+*They buried Abner in Hebron; and the king lifted up his voice, and wept at Abner's grave* (3:32). David's lament for
+him is four lines: *Should Abner die as a fool dies? Your hands weren't bound, and your feet weren't put into fetters. As
+a man falls before the children of iniquity, so you fell* (3:33–34). David fasts until sunset under oath, and tells his
+servants *a prince and a great man has fallen today in Israel* (3:35, 38). Ishbosheth's head will be buried *in Abner's
+grave in Hebron* (4:12, stored WEB; not yet ingested), and Solomon will name him first of *two men more righteous and
+better than* Joab (1 Kings 2:32, WEB checked). See [[Joab Murders Abner]],
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]], and
+[[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]].
+
+Source: stored WEB 2 Samuel 2:23; 3:21–39; 4:12. WEB 1 Kings 2:5, 32 checked at bible-api.com (`translation=web`),
+2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
@@ -146,8 +170,12 @@ Source: stored WEB 1 Samuel 9:16; 2 Samuel 3:1, 6–23. Hebrew WLC (OpenScriptur
 - Accused by Ishbosheth over Saul's concubine Rizpah; swears to transfer the kingdom to David *from Dan even to
   Beersheba*; offers David a covenant, sends Paltiel back from Bahurim, canvasses Israel's elders and Benjamin, and is
   feasted at Hebron; *he went in peace* — 2 Samuel 3:6–21.
+- Called a spy by Joab; brought back from the well of Sirah and killed in the gate of Hebron *for the blood of Asahel*;
+  buried in Hebron, followed by David and lamented — 2 Samuel 3:22–39.
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:22–38; *he went in peace*; recalled from the well of Sirah, killed in the gate,
+  buried in Hebron, and lamented by David: *Should Abner die as a fool dies?*
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; *made himself strong in Saul's house*; *Am I a dog's head?*; swears
   the kingdom to David; covenant offered and accepted; feasted at Hebron; *he went in peace*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–29, 31; proposes the deadly contest, beaten in battle, kills
@@ -185,3 +213,5 @@ Source: stored WEB 1 Samuel 9:16; 2 Samuel 3:1, 6–23. Hebrew WLC (OpenScriptur
 - [[Brotherhood]]
 - [[Vengeance]]
 - [[Covenant]]
+- [[Mourning and Lament]]
+- [[Burial and the Grave]]

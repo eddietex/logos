@@ -108,6 +108,21 @@ in peace* (3:17–21). See
 [[Lying with the Father's Concubine - A Claim on the Succession]], and
 [[A Bride-Price of Foreskins - Shechem, Saul, and David]].
 
+[[Joab Murders Abner]] (3:22–39) turns on the words that ended the last scene. *He went in peace* is said twice more as
+[[Joab]] comes back from a raid (3:22–23), and Joab goes in to the king: *What have you done? … He came to deceive you,
+and to know your going out and your coming in* (3:24–25). Without David's knowledge he brings Abner back from
+[[The Well of Sirah]], takes him aside *into the middle of the gate to speak with him quietly*, and strikes him *in the
+body*, the word for Asahel's wound, *for the blood of Asahel his brother* (3:26–27); the summary names [[Abishai]] with
+him (3:30). David speaks first of his own standing: *I and my kingdom are guiltless before Yahweh forever of the blood of
+Abner the son of Ner. Let it fall on the head of Joab* (3:28–29). He orders Joab to mourn, follows the bier, weeps at the
+grave in [[Hebron]], laments *Should Abner die as a fool dies?*, and swears a fast until sunset (3:31–35). *All the
+people and all Israel understood that day that it was not of the king to kill Abner* (3:37). The passage ends on David's
+own words for his position: *I am weak today, though anointed king. These men, the sons of Zeruiah are too hard for me*
+(3:39). See
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]], and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -134,7 +149,7 @@ merge, or reorder them freely.
 - [x] [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–32
 - [x] [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5
 - [x] [[Abner Comes Over to David]] — 2 Samuel 3:6–21
-- [ ] Joab Murders Abner — 2 Samuel 3:22–39
+- [x] [[Joab Murders Abner]] — 2 Samuel 3:22–39
 - [ ] The Murder of Ishbosheth — 2 Samuel 4:1–12
 - [ ] David King over All Israel — 2 Samuel 5:1–5
 - [ ] David Takes Jerusalem — 2 Samuel 5:6–16
@@ -184,6 +199,8 @@ merge, or reorder them freely.
 - [[Brotherhood]] — Israel fighting *their brothers* (2:26–27), and the blood feud of Zeruiah's three sons (2:18–24)
 - [[Marriage]] — six wives at Hebron, among them a king's daughter from Geshur (3:2–5)
 - [[Birthright and the Firstborn]] — *his firstborn was Amnon*; the six heirs in order (3:2–5)
+- [[Vengeance]] — *for the blood of Asahel his brother* (3:27, 30)
+- [[Curse]] — David's curse on the house of Joab (3:29)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -208,3 +225,4 @@ merge, or reorder them freely.
 - [[Mahanaim]] — Ishbosheth's seat across the Jordan (2:8, 12, 29)
 - [[Gibeon]] — *the pool of Gibeon* and [[Helkath Hazzurim]], site of the first civil-war battle (2:12–24)
 - [[Geshur]] — the kingdom of Talmai, Absalom's grandfather (3:3)
+- [[The Well of Sirah]] — where Joab's messengers bring Abner back (3:26)

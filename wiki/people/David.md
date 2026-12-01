@@ -624,7 +624,31 @@ peace* (3:21). See [[Abner Comes Over to David]], [[Michal]], and
 
 Source: stored WEB 1 Samuel 9:16; 18:25–27; 2 Samuel 3:6–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### Abner killed in his gate — 2 Samuel 3:22–39
+
+He sent Abner away *in peace* (3:21), and the narrator is careful about what he did not know: Joab brought Abner back
+from the well of Sirah *but David didn't know it* (3:26). Joab's accusation, *He came to deceive you* (3:25), gets no
+recorded reply. When he hears of the killing he speaks first of his own standing: *I and my kingdom are guiltless before
+Yahweh forever of the blood of Abner the son of Ner* (3:28), and moves the blood onto *the head of Joab, and on all his
+father's house* with a curse of five afflictions (3:29). He orders Joab himself to *tear your clothes … and mourn in
+front of Abner*, walks behind the bier, weeps aloud at the grave in Hebron, and laments, *Should Abner die as a fool
+dies?* (3:31–34; *wayqōnēn*, the verb of 1:17 and only these two in the files checked, WLC). When the people urge food,
+he swears *God do so to me, and more also*, not to eat until sunset (3:35), the first time he swears the self-curse of
+himself. The people *took notice of it, and it pleased them; as whatever the king did pleased all the people*, and
+*understood that day that it was not of the king to kill Abner* (3:36–37). To his servants he says *a prince and a great
+man has fallen today in Israel*, and of himself, *I am weak today, though anointed king. These men, the sons of Zeruiah
+are too hard for me. May Yahweh reward the evildoer according to his wickedness* (3:38–39). He leaves Joab unpunished;
+he names him to Solomon at the end (1 Kings 2:5–6, WEB checked; not yet ingested). See [[Joab Murders Abner]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]], and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]].
+
+Source: stored WEB 1 Samuel 25:22; 2 Samuel 1:12, 17; 3:21–39. WEB 1 Kings 2:5–6 checked at bible-api.com
+(`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 3:22–39 — does not know of Abner's recall; declares himself and his kingdom *guiltless* of Abner's blood;
+  curses Joab's house; follows the bier, laments, and fasts; *weak today, though anointed king*. [[Joab Murders Abner]]
 - 2 Samuel 3:6–21 — accepts Abner's covenant on the condition of Michal's return; demands her from Ishbosheth; feasts
   Abner and twenty men at Hebron and sends him away *in peace*. [[Abner Comes Over to David]]
 - 2 Samuel 3:1–5 — *grew stronger and stronger* in the long war with Saul's house; six sons born to him at Hebron by
@@ -713,6 +737,8 @@ Source: stored WEB 1 Samuel 9:16; 18:25–27; 2 Samuel 3:6–21. Hebrew WLC (Ope
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:21, 26, 28–39; *David didn't know it*; *guiltless*; the curse on Joab's house; the
+  bier, the lament, the fast; *the sons of Zeruiah are too hard for me*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:12–14, 20–21; *Good*; *Deliver me my wife Michal*; the feast for Abner;
   *he went in peace*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5; *David grew stronger and stronger*; Amnon, Chileab, Absalom, Adonijah,
@@ -783,7 +809,8 @@ Source: stored WEB 1 Samuel 9:16; 18:25–27; 2 Samuel 3:6–21. Hebrew WLC (Ope
   Saul's camp at Hachilah and is restrained from striking Saul (26:6–12)
 - [[Ahimelech the Hittite]] — Hittite companion addressed alongside Abishai before the night raid (26:6)
 - [[Zeruiah]] — David's sister (1 Chronicles 2:15–16), mother of Abishai, Joab, and Asahel (26:6; 2 Samuel 2:18)
-- [[Joab]] — Abishai's brother, who commands David's servants at Gibeon (26:6; 2 Samuel 2:13–32)
+- [[Joab]] — Abishai's brother, who commands David's servants at Gibeon (26:6; 2 Samuel 2:13–32) and kills Abner in
+  David's gate at Hebron (2 Samuel 3:27)
 - [[Asahel]] — David's nephew (1 Chronicles 2:15–16), killed by Abner at Gibeon and buried in Bethlehem (2 Samuel 2:18–23, 32)
 - [[Abigail (wife of David)]] — Nabal's widow, whose speech keeps David from bloodguilt and whom he marries (25:23–42)
 - [[Ahinoam (of Jezreel)]] — taken as wife alongside Abigail (25:43)

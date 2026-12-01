@@ -7,6 +7,19 @@ tags: [place]
 
 ## Overview
 
+### Abner killed in the gate — 2 Samuel 3:22–39
+
+The covenant feast is followed by a killing in the same city. Joab's messengers bring Abner back to Hebron from
+[[The Well of Sirah]], and Joab *took him aside into the middle of the gate to speak with him quietly, and struck him
+there in the body* (3:26–27; *ʾel-tôḵ haššaʿar*, WLC). The gate is the city's most public place (Ruth 4:1–11), and
+Hebron is one of the six cities of refuge (Joshua 20:7; 21:13); the narrative mentions neither. *They buried Abner in
+Hebron; and the king lifted up his voice, and wept at Abner's grave* (3:32). Saul's captain is buried in David's royal
+city, and Ishbosheth's head will be buried in the same grave (4:12, stored WEB; not yet ingested). See
+[[Joab Murders Abner]].
+
+Source: stored WEB Joshua 20:7; 21:13; Ruth 4:1–11; 2 Samuel 3:22–39; 4:12. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ### Abner's feast — 2 Samuel 3:19–21
 
 [[Abner]] *went also to speak in the ears of David in Hebron all that seemed good to Israel* (3:19), and *came to David
@@ -187,6 +200,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[Joab Murders Abner]] — 2 Samuel 3:22, 27, 32; Abner killed *in the middle of the gate*, buried, and mourned.
 - [[Abner Comes Over to David]] — 2 Samuel 3:19–21; Abner comes with twenty men and is given a feast.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2, 5; David's six sons born here, the first and last word of the list.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; *the day broke on them at Hebron* after Joab and his men bury
@@ -278,3 +292,4 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - Judah strikes the three; the city given to Caleb *as Moses had said* — Judges 1:10, 20 — [[Judah's Conquests and Achsah's Springs]]
 - Abner comes to David with twenty men and is feasted; *he went in peace* — 2 Samuel 3:20–21,
   [[Abner Comes Over to David]]
+- Abner killed by Joab in the gate, buried, and lamented by David — 2 Samuel 3:27–35, [[Joab Murders Abner]]

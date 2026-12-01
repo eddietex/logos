@@ -447,7 +447,19 @@ Jephthah's daughter, *ləṯannôṯ* (Judges 11:40, WLC). See [[David's Lament 
 [[With Tambourines and with Dances - Miriam, Jephthah's Daughter, and the Daughters of Shiloh]]. Source: stored WEB
 Judges 11:40; 2 Samuel 1:11–27; 3:33. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Mourning commanded, and a lament for Abner — 2 Samuel 3:31–35
+
+David commands the rite and names the killer first: *Tear your clothes, and clothe yourselves with sackcloth, and mourn
+in front of Abner* (3:31). He follows the bier, weeps aloud at the grave with all the people, and laments, *Should Abner
+die as a fool dies? Your hands weren't bound, and your feet weren't put into fetters. As a man falls before the children
+of iniquity, so you fell* (3:31–34). *Wayqōnēn*, *he lamented*, occurs only here and at 1:17 in the files checked
+(WLC). Then a fast under oath *until the sun goes down* (3:35), as at Ziklag *until evening* (1:12). The narrator reports
+its reception: *it pleased them* (3:36). See [[Joab Murders Abner]] and
+[[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]]. Source: stored WEB 2 Samuel 1:12, 17; 3:31–36.
+Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:31–35; torn clothes and sackcloth commanded; the bier; the lament for Abner; the fast until sunset.
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal *weeping as he went* to Bahurim.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the *qînâ*; *How the mighty have fallen!*; *You daughters of Israel, weep
   over Saul*.

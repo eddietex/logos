@@ -319,7 +319,18 @@ nearly cost Jonathan his life, here for a plan to cost David his. Four verses la
 (18:29). See [[David Marries Michal]]. Source: stored WEB 1 Samuel 14:24; 18:25–29. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-28.
 
+### *For the blood of Asahel his brother* — 2 Samuel 3:27–30
+
+Joab avenges his brother on the man who killed him, and the narrator states the motive twice: *for the blood of Asahel
+his brother* (3:27) and *because he had killed their brother Asahel at Gibeon in the battle* (3:30). The blow repeats
+the wound, *haḥōmeš*, *in the body* (2:23; 3:27, WLC). The circumstances do not match: Asahel died in open battle,
+pursuing a man who warned him twice; Abner dies in a city gate under the king's peace, spoken to *quietly*. David's
+answer is not to avenge Abner but to leave it to Yahweh, *May Yahweh reward the evildoer according to his wickedness*
+(3:39). See [[Joab Murders Abner]] and [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]]. Source: stored WEB
+2 Samuel 2:19–23; 3:27–39. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:27, 30, 39; Joab kills Abner *for the blood of Asahel his brother*; David leaves the evildoer to Yahweh.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:22–24; Abner's dread of Joab's face before killing Asahel, planting
   the blood feud paid in 3:27.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:8–11; refuses Abishai's single spear-stroke and leaves

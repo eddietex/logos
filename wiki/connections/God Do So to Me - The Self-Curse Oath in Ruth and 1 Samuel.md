@@ -20,6 +20,8 @@ tags: [connection]
 - [[Abner Comes Over to David]] — **2 Samuel 3:9** (stored WEB) — Abner: *"God do so to Abner, and more also, if, as
   Yahweh has sworn to David, I don't do even so to him"*
 
+- [[Joab Murders Abner]] — **2 Samuel 3:35** (stored WEB) — David: *"God do so to me, and more also, if I taste bread, or
+  anything else, until the sun goes down."*
 ## Analysis
 
 **The form.** *Kōh yaʿăśeh … wəḵōh yōsîp*, *so may he do … and so may he add*. The speaker calls on God to
@@ -65,6 +67,14 @@ this page names only the first two books and is kept. See [[Abner Comes Over to 
 
 Source: stored WEB 2 Samuel 3:9–10, 35; 19:13. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`,
 `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, 2026-12-01; the count covers those files only.
+
+### 2 Samuel 3:35 — David swears it of himself
+
+At Carmel David swore the formula against *the enemies of David* (*ləʾōyəḇê ḏāwiḏ*, 1 Samuel 25:22, WLC), and a
+promise of slaughter followed. At Abner's funeral he swears it of himself, *kōh yaʿăśeh-llî ʾĕlōhîm wəḵōh yōsîp̄*
+(2 Samuel 3:35, WLC), and the promise is a fast: no bread *until the sun goes down*. It is the second use in the
+chapter, after Abner's own (3:9). Abner swore to bring David the kingdom; David swears to mourn the man who would have
+brought it. See [[Joab Murders Abner]]. Source: stored WEB 1 Samuel 25:22; 2 Samuel 3:9, 35. Hebrew WLC, 2026-12-01.
 
 ## Significance
 

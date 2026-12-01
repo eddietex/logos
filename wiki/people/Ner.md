@@ -30,10 +30,18 @@ Source: stored WEB 1 Samuel 9:1; 10:14; 14:50–51. 1 Chronicles 8:29–34; 9:35
 the son of Ner* (2:12). The patronymic is the only thing said of him. See [[Ishbosheth Made King over Israel]] and
 [[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:8, 12.
 
+### *Abner the son of Ner* at his son's death — 2 Samuel 3:23–37
+
+The patronymic comes four times in the account of Abner's death: in the report to Joab (3:23), in Joab's charge, *You
+know Abner the son of Ner* (3:25), in David's *guiltless … of the blood of Abner the son of Ner* (3:28), and in the
+people's conclusion, *it was not of the king to kill Abner the son of Ner* (3:37). See [[Joab Murders Abner]]. Source:
+stored WEB 2 Samuel 3:23–37.
+
 ## Timeline / key events
 - Named as Abner's father and Abiel's son — 1 Samuel 14:50–51.
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:23, 25, 28, 37; not present; *Abner the son of Ner*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12; not present; *Abner the son of Ner*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; *Abner the son of Ner*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:5, 14; not present; named in his son's patronymic, *Abner

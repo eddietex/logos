@@ -11,6 +11,14 @@ A warrior of [[David]]'s band, introduced as *Abishai the son of Zeruiah, brothe
 1 Chronicles 2:15–16 (WEB checked), [[Zeruiah]] is David's sister, making Abishai, [[Joab]], and [[Asahel]] David's
 nephews; 1 Samuel never states the family tie. Only one man in Scripture bears the name.
 
+### Named in Abner's death — 2 Samuel 3:30, 39
+
+The account of the killing names only Joab (3:27). The narrator's summary adds Abishai: *So Joab and Abishai his brother
+killed Abner, because he had killed their brother Asahel at Gibeon in the battle* (3:30; *hārəḡû*, plural, WLC). The text
+does not say what he did. David's complaint at the end of the day is in the plural, *These men, the sons of Zeruiah are
+too hard for me* (3:39). See [[Joab Murders Abner]] and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 3:27–39. Hebrew WLC, 2026-12-01.
+
 ### Pursuing Abner at Gibeon — 2 Samuel 2:18, 24
 
 Abishai stands with his two brothers at the battle by the pool of Gibeon: *The three sons of Zeruiah were there, Joab,
@@ -45,9 +53,7 @@ See [[David Spares Saul at the Hill of Hachilah]],
 
 ### Ahead in 2 Samuel and Chronicles (not yet ingested)
 
-Abishai remains fierce, loyal, and quick to the sword throughout David's reign. With Joab he later kills Abner for the
-blood of their brother [[Asahel]], drawing David's lament *these men, the sons of Zeruiah are too hard for me* (2 Samuel
-3:27–30, 39, stored WEB). Twice he asks to execute Shimei for cursing David — *Why should this dead dog curse my lord
+Abishai remains fierce, loyal, and quick to the sword throughout David's reign. After Abner's death (above), twice he asks to execute Shimei for cursing David — *Why should this dead dog curse my lord
 the king? Please let me go over and take off his head* (2 Samuel 16:9) and *Shouldn't Shimei be put to death for this,
 because he cursed Yahweh's anointed?* (2 Samuel 19:21, stored WEB) — and twice David stops him with the same words,
 *What have I to do with you, you sons of Zeruiah?* (16:10; 19:22). Notably, the man who wanted to kill *Yahweh's
@@ -65,8 +71,11 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
   1 Samuel 26:8–12.
 - Fights at the pool of Gibeon with Joab and Asahel; pursues Abner with Joab after Asahel is killed — 2 Samuel 2:18,
   24.
+- Named with Joab as Abner's killer, for Asahel's blood — 2 Samuel 3:30, 39.
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:30, 39; named with Joab as Abner's killer; one of *the sons of Zeruiah* who are
+  *too hard* for David.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18, 24; one of *the three sons of Zeruiah*; pursues Abner with Joab
   until sunset after Asahel's death.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6–12; volunteers for the night raid; urges David to let him

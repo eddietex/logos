@@ -13,6 +13,7 @@ tags: [connection]
 - Genesis 4:10 — the blood that *cries* from the ground — [[Cain and Abel]]
 - 2 Samuel 4:11 — David on the murderers of Ishbosheth
 - [[David Hears of Saul's Death]] — 2 Samuel 1:16 — *Your blood be on your head*, the other formula
+- [[Joab Murders Abner]] — 2 Samuel 3:28–29 — *guiltless … of the blood of Abner*; *Let it fall on the head of Joab*
 - Ezekiel 3:18, 20; 33:6, 8 — the watchman
 - Luke 11:50–51 — *"that the blood of all the prophets … may be required of this generation"*
 
@@ -134,3 +135,13 @@ spilled blood; *on your head* answers in advance that the killer need not. David
 Ziklag and, recalling him, the second of Ishbosheth's murderers (4:10–11). See [[David Hears of Saul's Death]] and
 [[Blood]]. Source: stored WEB Joshua 2:19; 2 Samuel 1:16; 4:10–11. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
+
+### 2 Samuel 3:28–29 — the blood moved to the killer's head
+
+At 1:16 David puts a man's blood on his own head. At 3:28–29 he puts another man's blood on the killer's: *I and my
+kingdom are guiltless before Yahweh forever of the blood of Abner the son of Ner. Let it fall on the head of Joab, and on
+all his father's house* (*nāqî … middəmê ʾaḇnēr; yāḥulû ʿal-rōʾš yôʾāḇ*, WLC). Neither *dāraš* nor an executed sentence
+follows; David asks Yahweh to *reward the evildoer* (3:39). Solomon later speaks of the same blood as returned *on the
+head of Joab* (1 Kings 2:33, WEB checked). See [[Joab Murders Abner]] and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 2 Samuel 1:16;
+3:28–29, 39. WEB 1 Kings 2:33 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC, 2026-12-01.

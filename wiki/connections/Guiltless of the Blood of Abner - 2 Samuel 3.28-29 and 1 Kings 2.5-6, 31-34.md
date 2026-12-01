@@ -1,0 +1,65 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34
+
+## Passages involved
+
+- [[Joab Murders Abner]] — **2 Samuel 3:26, 28–29** — *but David didn't know it* … *I and my kingdom are guiltless
+  before Yahweh forever of the blood of Abner the son of Ner. Let it fall on the head of Joab, and on all his father's
+  house.*
+- **1 Kings 2:5–6** *(not yet ingested; WEB checked at bible-api.com)* — David to Solomon: *you know also what Joab the
+  son of Zeruiah did to me, even what he did to the two captains of the armies of Israel, to Abner the son of Ner, and
+  to Amasa the son of Jether, whom he killed, and shed the blood of war in peace … don't let his gray head go down to
+  Sheol in peace.*
+- **1 Kings 2:31–34** *(not yet ingested; WEB checked at bible-api.com)* — Solomon to Benaiah: *take away the blood,
+  which Joab shed without cause, from me and from my father's house. Yahweh will return his blood on his own head …
+  and my father David didn't know it … So their blood will return on the head of Joab, and on the head of his offspring
+  forever. But for David … there will be peace forever from Yahweh.*
+
+## Analysis
+
+**Two kings, one sentence.** David at Abner's death and Solomon at Joab's speak in the same terms, and the second
+answers the first:
+
+| | 2 Samuel 3 | 1 Kings 2 |
+|---|---|---|
+| The king did not know | *wəḏāwiḏ lōʾ yāḏāʿ*, *but David didn't know it* (3:26) | *wəʾāḇî ḏāwiḏ lōʾ yāḏāʿ*, *and my father David didn't know it* (2:32) |
+| The king's house cleared | *nāqî ʾānōḵî ûmamlaḵtî … ʿaḏ-ʿôlām*, *I and my kingdom are guiltless … forever* (3:28) | *ûlḏāwiḏ … ûləḵisʾô yihyeh šālôm ʿaḏ-ʿôlām*, *for David … and for his throne, there will be peace forever* (2:33) |
+| The blood moved to Joab's head | *yāḥulû ʿal-rōʾš yôʾāḇ*, *let it fall on the head of Joab* (3:29) | *wəšāḇû ḏəmêhem bərōʾš yôʾāḇ*, *their blood will return on the head of Joab* (2:33) |
+| And to his house | *wəʾel kol-bêṯ ʾāḇîw*, *and on all his father's house* (3:29) | *ûḇərōʾš zarʿô ləʿōlām*, *and on the head of his offspring forever* (2:33) |
+| Peace | *wayyēleḵ bəšālôm*, *he went in peace* (3:21–23) | *wayyāśem dəmê-milḥāmâ bəšālōm*, *shed the blood of war in peace* (2:5); *don't let his gray head go down to Sheol in peace* (2:6) |
+
+(Hebrew WLC.) *Forever* is on both sides of 3:28 and 2:33: David's kingdom guiltless *forever*, and Solomon's sentence
+giving David's throne peace *forever* while Joab's offspring carry the blood *forever*.
+
+**Deferred, not dropped.** At Hebron David pronounces the guilt and does not execute it: *I am weak today, though
+anointed king. These men, the sons of Zeruiah are too hard for me. May Yahweh reward the evildoer according to his
+wickedness* (2 Samuel 3:39). The reckoning he leaves to Yahweh he later hands to his son by name (1 Kings 2:5–6), and
+Solomon carries it out as *Yahweh will return his blood on his own head* (2:32). Joab is killed holding the horns of
+the altar, and *he was buried in his own house in the wilderness* (2:34) (WEB checked). Abner was buried in Hebron with
+the king following the bier (2 Samuel 3:31–32).
+
+**A second captain.** By 1 Kings 2:5 the charge has two names, Abner and Amasa, *the two captains of the armies of
+Israel*; 2:32 calls them *two men more righteous and better than he*. Amasa's death is told at 2 Samuel 20:8–10, with
+the same blow *in the body* (stored WEB; not yet ingested). See
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]].
+
+**The formula.** *On the head* is the formula that puts the guilt for a death where it belongs so that others are
+clear, as in the spies' oath, *his blood will be on his head, and we will be guiltless* (*nəqiyyim*, Joshua 2:19, WLC),
+and David's sentence on the Amalekite, *Your blood be on your head* (2 Samuel 1:16). At 2 Samuel 3:29 the blood is not
+the dead man's own: Abner's is moved onto the head of the man who shed it. See
+[[His Blood Is Required - Darash and the Reckoning for Blood]].
+
+## Significance
+
+David's declaration at Hebron is not left as words. The books of Samuel and Kings carry it across the whole of his
+reign and pay it in the first chapter of Solomon's, in the same vocabulary: the king who did not know, the house kept
+clear, the blood on Joab's head. The text does not say whether David's delay was weakness, prudence, or both; it records
+that he named the weakness himself (3:39). See [[Blood]], [[Retribution]], [[Joab]], and [[Abner]].
+
+Sources: stored WEB Joshua 2:19; 2 Samuel 1:16; 3:21–39; 20:8–10. WEB 1 Kings 2:5–6, 28–34 checked at bible-api.com
+(`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), `Josh`,
+`2Sam`, and `1Kgs`, checked 2026-12-01.

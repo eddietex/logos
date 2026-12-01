@@ -468,7 +468,18 @@ asks who must answer for blood spilled; David will use that one too, of Ishboshe
 [[David Hears of Saul's Death]] and [[His Blood Is Required - Darash and the Reckoning for Blood]]. Source: stored WEB Joshua 2:19;
 2 Samuel 1:16; 4:11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Guiltless … of the blood of Abner* — 2 Samuel 3:28–29
+
+David's first words on Abner's death are about whose the blood is: *I and my kingdom are guiltless before Yahweh forever
+of the blood of Abner the son of Ner. Let it fall on the head of Joab, and on all his father's house* (3:28–29; *nāqî*,
+*middəmê ʾaḇnēr*, *yāḥulû ʿal-rōʾš yôʾāḇ*, WLC). *Nāqî* is the *guiltless* of the spies' oath (Joshua 2:19–20) and the
+*innocent* of *innocent blood* (Deuteronomy 19:10; 21:8–9). Solomon closes the account in the same terms, *their blood
+will return on the head of Joab* (1 Kings 2:33, WEB checked). See [[Joab Murders Abner]] and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB Joshua 2:19–20;
+Deuteronomy 19:10; 21:8–9; 2 Samuel 3:28–29. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:28–29; *guiltless … of the blood of Abner*; *let it fall on the head of Joab*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:16; *Your blood be on your head; for your mouth has testified against you*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:20; *don't let my blood fall to the earth away from the
   presence of Yahweh*.

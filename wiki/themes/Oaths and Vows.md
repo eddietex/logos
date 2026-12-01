@@ -740,7 +740,16 @@ One chapter after Saul swears by Yahweh to protect a medium (28:10), [[Achish (s
 Israel in the mouth of a Philistine, sworn to vouch for a man who has been deceiving him. See
 [[The Philistines Send David Away]] and [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *God do so to me* — 2 Samuel 3:35
+
+When the people urge him to eat, David swears *God do so to me, and more also, if I taste bread, or anything else, until
+the sun goes down* (*kōh yaʿăśeh-llî ʾĕlōhîm wəḵōh yōsîp̄*, 3:35, WLC). Abner had sworn the same form of himself
+earlier in the chapter (3:9); David's earlier use of it was *to the enemies of David* (1 Samuel 25:22, WLC). See
+[[Joab Murders Abner]] and [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB
+1 Samuel 25:22; 2 Samuel 3:9, 35. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:35; *God do so to me, and more also*, David's fast until sunset.
 - [[Abner Comes Over to David]] — 2 Samuel 3:9–10; *God do so to Abner, and more also*; *as Yahweh has sworn to David*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:27; Joab's unique oath *As God lives* (*ḥay hāʾĕlōhîm*).
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:15; *Swear to me by God*.

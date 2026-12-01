@@ -12,6 +12,13 @@ in Samuel or Chronicles, yet her name becomes one of the most frequent matronymi
 repeatedly identified as *the sons of Zeruiah* rather than by their father's name, which Scripture never records — even
 when Asahel is buried *in the tomb of his father, which was in Bethlehem* (2 Samuel 2:32).
 
+### *Too hard for me* — 2 Samuel 3:39
+
+The first time David speaks her name, it is of her sons, after Joab and Abishai have killed Abner: *I am weak today,
+though anointed king. These men, the sons of Zeruiah are too hard for me* (*bənê ṣərûyâ qāšîm mimmennî*, 3:39, WLC).
+See [[Joab Murders Abner]] and [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel
+3:30, 39. Hebrew WLC, 2026-12-01.
+
 ### *The three sons of Zeruiah* — 2 Samuel 2:13, 18, 32
 
 At the pool of Gibeon, Joab enters as *Joab the son of Zeruiah* (2:13), and in the pursuit all three brothers are named
@@ -29,8 +36,7 @@ Asahel*) David's nephews.
 
 ### Ahead in 2 Samuel (not yet ingested)
 
-David repeatedly invokes her name when recoiling from her sons' ruthlessness: after Abner's murder, *These men, the
-sons of Zeruiah are too hard for me* (2 Samuel 3:39), and twice when Abishai demands Shimei's execution, *What have I
+David repeatedly invokes her name when recoiling from her sons' ruthlessness: after Abner's murder (above), and twice when Abishai demands Shimei's execution, *What have I
 to do with you, you sons of Zeruiah?* (2 Samuel 16:10; 19:22, stored WEB). See [[David Spares Saul at the Hill of Hachilah]].
 
 Sources: stored WEB 1 Samuel 26:6; 2 Samuel 2:13, 18, 32; 3:39; 16:10; 19:22. 1 Chronicles 2:15–16 checked at
@@ -40,8 +46,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
 - Named as the mother of Joab and *the three sons of Zeruiah* — Joab, Abishai, and Asahel — at the battle of Gibeon;
   Asahel buried in his unnamed father's tomb at Bethlehem — 2 Samuel 2:13, 18, 32.
+- Named in David's complaint after Abner's murder, *the sons of Zeruiah are too hard for me* — 2 Samuel 3:39.
 
 ## Appears in
+- [[Joab Murders Abner]] — 2 Samuel 3:39; not present; *These men, the sons of Zeruiah are too hard for me*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 18; not present; *Joab the son of Zeruiah* and *the three sons
   of Zeruiah*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; not present; named in Abishai's matronymic, *Abishai

@@ -7,6 +7,12 @@ tags: [place]
 
 ## Overview
 
+### *At Gibeon in the battle* — 2 Samuel 3:30
+
+Recalled as the place of Asahel's death when Joab and Abishai kill Abner: *because he had killed their brother Asahel
+at Gibeon in the battle* (3:30, *bəḡiḇʿôn bammilḥāmâ*, WLC). See [[Joab Murders Abner]]. Source: stored WEB 2 Samuel
+3:30.
+
 ### The pool and wilderness of Gibeon — 2 Samuel 2:12–24
 
 [[Abner]] marches *the servants of Ishbosheth* from [[Mahanaim]] to Gibeon, where [[Joab]] and *David's servants* meet
@@ -60,6 +66,7 @@ Source: stored WEB Joshua 9:1–27.
 
 ## Appears in
 
+- [[Joab Murders Abner]] — 2 Samuel 3:30; recalled as where Abner killed Asahel *in the battle*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–13, 16, 24; *the pool of Gibeon*, [[Helkath Hazzurim]], and *the
   wilderness of Gibeon*, scene of the first battle between Saul's house and David's.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -82,3 +89,4 @@ Source: stored WEB Joshua 9:1–27.
 - Discovery of the cities and preservation under oath; labor assigned to the congregation and altar.
 - Abner and Joab meet at *the pool of Gibeon*; twelve from each side fall at [[Helkath Hazzurim]], and David's
   servants rout Israel — 2 Samuel 2:12–24, [[The Battle at the Pool of Gibeon]]
+- Recalled as the place of Asahel's death when Abner is killed for it — 2 Samuel 3:30, [[Joab Murders Abner]]

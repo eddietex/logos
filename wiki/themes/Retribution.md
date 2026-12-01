@@ -769,7 +769,17 @@ WLC), *bəśōrâ* being both the news and the fee for it. The sentence is spoke
 him, *your mouth has testified against you* (1:16). See [[David Hears of Saul's Death]]. Source: stored WEB 2 Samuel 1:10–16; 4:10.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *May Yahweh reward the evildoer* — 2 Samuel 3:39
+
+*Yəšallēm yhwh ləʿōśēh hārāʿâ kərāʿāṯô*, *May Yahweh repay the doer of evil according to his evil* (3:39, WLC). David
+names no one and executes no one; he states the principle and leaves the payment to Yahweh. It comes in Solomon's
+reign, in the language of return: *Yahweh will return his blood on his own head* (1 Kings 2:32, WEB checked). See
+[[Joab Murders Abner]] and [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source:
+stored WEB 2 Samuel 3:39. WEB 1 Kings 2:32 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC,
+2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:39; *May Yahweh reward the evildoer according to his wickedness*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:15–16; the bringer of good news is struck down on his own testimony; *the reward I gave
   him for his news* (4:10).
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:23–24; *Yahweh will render* (*yāšîḇ*) *to every man his

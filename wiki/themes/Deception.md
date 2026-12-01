@@ -556,7 +556,16 @@ favor; it wins him death. If it is not, he dies for the truth. The text leaves t
 [[David Hears of Saul's Death]] and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored
 WEB 1 Samuel 31:3–5; 2 Samuel 1:6–10; 4:10.
 
+### *He came to deceive you* — 2 Samuel 3:25–27
+
+Joab accuses Abner of deceit, *He came to deceive you* (*ləp̄attōṯəḵā*, *to entice you*, 3:25, WLC), the verb of the
+Philistines to Samson's wife and to Delilah (Judges 14:15; 16:5). The charge is never answered. The deceit the narrative
+does show is Joab's own: he sends for Abner without David's knowledge (3:26) and takes him aside *to speak with him
+quietly* (*baššelî*, 3:27) before striking him. See [[Joab Murders Abner]]. Source: stored WEB Judges 14:15; 16:5;
+2 Samuel 3:25–27. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:25–27; Joab's charge that Abner came *to deceive*; Joab's own *quietly* in the gate.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6–10; the Amalekite's account, which 1 Samuel 31 does not support; told for a reward.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; Achish vouches for David's honesty; David protests *What have I
   done?*

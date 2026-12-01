@@ -216,3 +216,13 @@ duty of a kinsman for you, as Yahweh lives* (13). The redeemer's right is ranked
 Leviticus 25:48–49's brother, uncle, cousin, and near relative (stored WEB), and Boaz will not take it out of
 turn. Here the thing to be redeemed is named as Ruth herself — *redeem you* (*yiḡʾālēḵ*, 13) — before the
 field is mentioned at 4:3. Source: stored WEB Ruth 3:9–13; 4:3; Leviticus 25:48–49; Hebrew WLC, 2026-11-17.
+
+### 2 Samuel 3:27 — a brother's blood avenged in a city of refuge
+
+In [[Joab Murders Abner]] Joab kills Abner *for the blood of Asahel his brother* (2 Samuel 3:27), in *the middle of the
+gate* of Hebron, which Joshua 20:7 and 21:13 name a city of refuge. The narrative never uses *gōʾēl haddām* of Joab, and
+the case does not fit the law: Numbers 35 protects the man who kills *unwittingly* (35:11, 15), and Asahel died in battle
+after two warnings (2 Samuel 2:19–23). In the WLC files of 2 Samuel and 1 Kings, *gōʾēl* occurs at 2 Samuel 14:11 (*the
+avenger of blood*, in the wise woman of Tekoa's plea) and 1 Kings 16:11, not in 2 Samuel 3. The wiki records the
+setting and does not read the law into it. Source: stored WEB Numbers 35:11, 15; Joshua 20:7; 21:13; 2 Samuel 2:19–23;
+3:27; 14:11. Hebrew WLC (OpenScriptures morphhb), `2Sam` and `1Kgs`, 2026-12-01.

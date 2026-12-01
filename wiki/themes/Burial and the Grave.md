@@ -316,8 +316,16 @@ cannot repay it; the reward is left to Yahweh, and to the king. See [[David Anoi
 [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]. Source: stored WEB Genesis 47:29; 1 Samuel
 31:11–13; 2 Samuel 2:4–6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *They buried Abner in Hebron* — 2 Samuel 3:31–32
+
+*King David followed the bier. They buried Abner in Hebron; and the king lifted up his voice, and wept at Abner's grave;
+and all the people wept* (3:31–32). Asahel was carried to his father's tomb at Bethlehem (2:32); Abner, Saul's captain
+and a Benjamite, is buried in David's city, and Ishbosheth's head will be laid *in Abner's grave in Hebron* (4:12,
+stored WEB; not yet ingested). See [[Joab Murders Abner]]. Source: stored WEB 2 Samuel 2:32; 3:31–32; 4:12.
+
 ## Key passages
 
+- [[Joab Murders Abner]] — 2 Samuel 3:31–32; the king follows the bier; Abner buried in Hebron, and the king weeps at his grave.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; Asahel carried home and buried *in the tomb of his father,
   which was in Bethlehem*.
 - [[David Kills Goliath]] — 1 Samuel 17:44, 46; the birds of the sky and the beasts promised the dead, each side to the other.

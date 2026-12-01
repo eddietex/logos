@@ -986,7 +986,17 @@ yet ingested). See [[Ishbosheth Made King over Israel]],
 [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB Judges 9:6, 16, 18; 1 Samuel
 8:22; 11:15; 12:1; 13:1; 15:11, 35; 2 Samuel 2:8–11; 5:4. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Weak today, though anointed king* — 2 Samuel 3:36–39
+
+The narrator records the king's standing with the people, *whatever the king did pleased all the people*, and their
+conclusion, *it was not of the king to kill Abner the son of Ner* (3:36–37). David records his own weakness: *I am weak
+today, though anointed king* (*raḵ ûmāšûaḥ meleḵ*, 3:39, WLC). *Raḵ* is *tender, soft*, the *fainthearted* of
+Deuteronomy 20:8. The king who has the people cannot command his commanders: *These men, the sons of Zeruiah are too
+hard for me* (3:39). See [[Joab Murders Abner]] and [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source:
+stored WEB Deuteronomy 20:8; 2 Samuel 3:36–39. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Joab Murders Abner]] — 2 Samuel 3:36–39; *whatever the king did pleased all the people*; *weak today, though anointed king*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; Abner swears to transfer the kingdom; Rizpah and Michal as claims on Saul's house; *my servant David*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5; Saul's house weaker, David's stronger; the six heirs born at Hebron.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11; Abner makes Ishbosheth king over Israel; Judah follows David; two kings.

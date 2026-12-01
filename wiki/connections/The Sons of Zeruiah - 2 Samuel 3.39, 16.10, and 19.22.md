@@ -1,0 +1,58 @@
+---
+type: connection
+subtype: motif
+tags: [connection]
+---
+# The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22
+
+## Passages involved
+
+- [[Joab Murders Abner]] — **2 Samuel 3:39** — *I am weak today, though anointed king. These men, the sons of Zeruiah
+  are too hard for me. May Yahweh reward the evildoer according to his wickedness.*
+- **2 Samuel 16:9–10** *(not yet ingested; stored WEB)* — Abishai: *Why should this dead dog curse my lord the king?
+  Please let me go over and take off his head.* The king: *What have I to do with you, you sons of Zeruiah?*
+- **2 Samuel 19:21–22** *(not yet ingested; stored WEB; WLC 19:22–23)* — Abishai: *Shouldn't Shimei be put to death for
+  this, because he cursed Yahweh's anointed?* David: *What have I to do with you, you sons of Zeruiah, that you should
+  be adversaries to me today?*
+- **1 Kings 2:5** *(not yet ingested; WEB checked at bible-api.com)* — *you know also what Joab the son of Zeruiah did
+  to me*
+
+## Analysis
+
+**A matronymic as a verdict.** Joab, Abishai, and Asahel are named by their mother, [[Zeruiah]], and almost never by a
+father; their father appears only as the owner of a tomb in Bethlehem (2:32). David uses the plural, *bənê ṣərûyâ*,
+*sons of Zeruiah*, three times, and each time it is to set himself apart from them (WLC):
+
+| Verse | Occasion | David's words |
+|---|---|---|
+| **3:39** | Joab (with Abishai, 3:30) has killed Abner | *wəhāʾănāšîm hāʾēlleh bənê ṣərûyâ qāšîm mimmennî*, *these men, the sons of Zeruiah are too hard for me* |
+| **16:10** | Abishai asks to kill Shimei, who is cursing David | *mah-llî wəlāḵem bənê ṣərūyâ*, *What have I to do with you, you sons of Zeruiah?* |
+| **19:22** (WLC 19:23) | Abishai asks again for Shimei's death | *mah-llî wəlāḵem bənê ṣərûyâ kî-ṯihyû-lî hayyôm ləśāṭān*, *… that you should be adversaries to me today?* |
+
+The first is a complaint, the second and third are refusals. At 3:39 the killing is already done and David can only
+disown it and leave it to Yahweh; at 16:10 and 19:22 the brothers ask first, and David says no. *Ləśāṭān*, *for an
+adversary* (19:23, WLC), is the noun of the angel who stood in Balaam's way (Numbers 22:22, 32) and of what the
+Philistine lords fear David will become in battle (1 Samuel 29:4); with 2 Samuel 19:23 those are the four occurrences
+of *ləśāṭān* in the files checked (WLC).
+
+**Hard.** *Qāšîm*, *hard* (3:39), is the adjective the narrator gave [[Nabal]], *surly and evil in his doings* (*qāšeh*,
+1 Samuel 25:3, WLC). David sets it against himself, *raḵ*, *weak* or *tender*: *I am weak today, though anointed king*.
+
+**Who is meant.** 3:39 follows 3:30, *Joab and Abishai his brother killed Abner*, so *these men* are the two. At 16:10
+and 19:22 it is Abishai who speaks, and David answers in the plural.
+
+**After David.** On his deathbed David uses the matronymic once more, of Joab alone, to Solomon: *what Joab the son of
+Zeruiah did to me* (1 Kings 2:5). Solomon has Joab killed (2:34). See
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]].
+
+## Significance
+
+David's distance from his nephews is said through their mother's name every time, and it is the reverse of how the brothers
+see themselves: they act, as they understand it, for David — Abishai over the sleeping Saul (1 Samuel 26:8) and over
+Shimei, Joab against Abner, whom he calls a spy against the king (2 Samuel 3:25). Each time David refuses the service.
+The phrase records a king who cannot rule his own commanders and says so. See [[Joab]], [[Abishai]], [[Zeruiah]], and
+[[Kingship and Empire]].
+
+Sources: stored WEB 1 Samuel 25:3; 26:8; 2 Samuel 2:32; 3:25, 30, 39; 16:9–10; 19:21–22. WEB 1 Kings 2:5, 34 checked at
+bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
+morphhb), `Num`, `1Sam`, `2Sam`, and `1Kgs`, checked 2026-12-01.

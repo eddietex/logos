@@ -10,7 +10,7 @@ tags: [connection]
 - [[The Battle at the Pool of Gibeon]] — **2 Samuel 2:23** — *Therefore Abner with the back end of the spear struck him
   in the body, so that the spear came out behind him; and he fell down there, and died in the same place. As many as
   came to the place where Asahel fell down and died stood still.*
-- **2 Samuel 3:27** *(not yet ingested; stored WEB)* — *When Abner was returned to Hebron, Joab took him aside into the
+- [[Joab Murders Abner]] — **2 Samuel 3:27** — *When Abner was returned to Hebron, Joab took him aside into the
   middle of the gate to speak with him quietly, and struck him there in the body, so that he died, for the blood of
   Asahel his brother.*
 - **2 Samuel 4:6** *(not yet ingested; stored WEB)* — *They came there into the middle of the house, as though they
@@ -46,6 +46,14 @@ commander (20:10). And the fourth death explicitly replays the first: where *as 
 fell down and died stood still* (*kol-habbāʾ ʾel-hammāqôm … wayyaʿămōḏû*, 2:23, WLC), Amasa's body stops Joab's army
 with the same words, *everyone who came by him stood still* (*kol-habbāʾ ʿālāyw wəʿāmāḏ*, 20:12, WLC), until a young
 man drags Amasa off the highway and covers him with a cloth.
+
+### 2 Samuel 3:27 now ingested
+
+In [[Joab Murders Abner]] the setting of the second blow is fuller than the table gives it. Joab *took him aside into the
+middle of the gate to speak with him quietly* (*baššelî*, 3:27, WLC, a word found only here in the files checked), and
+the narrator's summary adds Abishai as a killer and a last phrase for Asahel's death, *at Gibeon in the battle* (3:30).
+The text sets the open battle against the quiet in the gate; it does not mention Hebron's standing as a city of refuge
+(Joshua 20:7). Source: stored WEB Joshua 20:7; 2 Samuel 3:26–30. Hebrew WLC, 2026-12-01.
 
 ## Significance
 

@@ -30820,3 +30820,54 @@ only. The sense of *dog's head*, the *taḥtāw* debate, the variant *ʾôšîa�
 at 3:7, the meanings of *Rizpah* and *Aiah*, and the location of Bahurim are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 3.22-39 — Joab Murders Abner
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its eighth pericope, 2 Samuel 3:22–39, as
+[[Joab Murders Abner]]: *he went in peace* three times (3:21–23); [[Joab]] back from a raid, *He came to deceive you, and
+to know your going out and your coming in*; Abner brought back from [[The Well of Sirah]], *but David didn't know it*;
+taken aside *into the middle of the gate to speak with him quietly* and struck *in the body*, *for the blood of Asahel
+his brother*; [[Abishai]] named in the summary; *I and my kingdom are guiltless*; the curse on Joab's house; the bier, the
+grave in [[Hebron]], the lament *Should Abner die as a fool dies?*, the fast sworn until sunset; *weak today, though
+anointed king. These men, the sons of Zeruiah are too hard for me*. Book status now `in-progress` (8 / 43).
+
+Created: place [[The Well of Sirah]]; connections
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]] (David's *didn't know*, *guiltless …
+forever*, and *on the head of Joab* answered in Solomon's sentence),
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]], and
+[[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]] (*wayqōnēn* only at 1:17 and 3:33 in the WLC files
+checked; *nāp̄al* in both laments).
+
+Revised: book [[2 Samuel]]; people [[Joab]], [[Abner]], [[Abishai]], [[Asahel]], [[Zeruiah]], [[Ner]], [[David]],
+[[Nabal]]; places [[Hebron]], [[Gibeon]]; themes [[Vengeance]], [[Blood]], [[Curse]], [[Deception]],
+[[Mourning and Lament]], [[Burial and the Grave]], [[Oaths and Vows]], [[Kingship and Empire]], [[Retribution]];
+connections [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]] (3:27 now ingested),
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]] (David's oath of himself, 3:35),
+[[His Blood Is Required - Darash and the Reckoning for Blood]] (the blood moved to the killer's head),
+[[The Redeemer and the Avenger of Blood]] (Hebron a refuge city; the law's case not read into the killing), and
+[[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]] (*going out and coming in*, 3:25). Also
+updated `wiki/books/index.md`, People Index A-E (four revised), F-M (one revised), N-Z (three revised),
+`wiki/places/index.md` (one new, two revised), `wiki/themes/index.md` (nine revised), Connections Index D-H (two new, two
+revised), O-S (one new, three revised), and `wiki/index.md`. Frontmatter totals: 541 passages, 439 people, 644 places,
+88 themes, 1026 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 3:22–39 and title stand (3:22 opens on Joab's return; 4:1 turns to Ishbosheth).
+[[The Well of Sirah]] takes the WEB's *well* though the Hebrew is *bôr*, *cistern*, and files under W in the places index.
+[[Nabal]]'s page takes a note and an `Appears in` line for the *nāḇāl* of 3:33, marked *not named*; the wiki does not
+claim the lament means him. Amasa (20:10; 1 Kings 2:5, 32) gets no page yet; left for 2 Samuel 17:25. No new theme for
+fasting; it is carried on [[Mourning and Lament]]. No contradiction against an existing wiki page needed flagging; the
+*Ahead* paragraphs on Joab, Abner, Abishai, Asahel, and Zeruiah were cut back to what is still ahead, their content
+moved into ingested sections.
+
+Recorded, not resolved: who struck Abner (3:27 Joab alone, 3:30 Joab and Abishai); whether Joab's charge of deceit was
+true; Joab's motive beyond Asahel's blood; whether Hebron's standing as a city of refuge is in view; why David does not
+punish Joab; the sense of *maḥăzîq bappeleḵ* (staff or spindle); the location of Sirah.
+
+Sources: 2 Samuel 3:22–39 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 2:5–6, 28–34; 2 Kings 25:7; Proverbs 31:19 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew
+from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`,
+`2Kgs`, and `1Chr`, checked 2026-12-01; occurrence claims cover those files only. The sense of *maḥăzîq bappeleḵ*, the
+Hebrew of Proverbs 31:19, the rival-commander reading of Joab's motive, and the location of Sirah are recalled, not
+checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
