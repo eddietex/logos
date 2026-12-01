@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *God struck him there for his error* — 2 Samuel 6:6–7
+
+The ark is on a new cart, the oxen stumble, and [[Uzzah (son of Abinadab)]] takes hold of it to steady it: *Yahweh's
+anger burned against Uzzah; and God struck him there for his error; and he died there by God's ark* (6:6–7). The text
+gives his reason (*for the cattle stumbled*) and no fault but *haššal*, a word found only here. Numbers had said of the
+sanctuary's bearers *they shall not touch the sanctuary, lest they die* (4:15), and Beth Shemesh died for looking
+(1 Samuel 6:19). Here the holy is touched to keep it from falling, and the touch kills. Chronicles names the touch as the
+cause (1 Chronicles 13:10) and the carrying as the fault (15:13). See [[Uzzah and the Ark]],
+[[Lest They Die - The Ark Carried and the Ark Looked Into]], and
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]]. Source: stored WEB Numbers 4:15;
+1 Samuel 6:19; 2 Samuel 6:6–7. WEB 1 Chronicles 13:10; 15:13 checked at bible-api.com, 2026-12-01. Hebrew WLC.
+
 ### *Common bread* and *holy bread* at Nob — 1 Samuel 21:4–6
 
 [[Ahimelech (son of Ahitub)]] draws the basic sanctuary line: *I have no common bread, but there is holy bread; if only
@@ -851,6 +863,7 @@ At Bethlehem Samuel tells the elders *Sanctify yourselves, and come with me to t
 2026-11-20.
 
 ## Key passages
+- [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
 - [[David at Nob]] — 1 Samuel 21:4–6; *common bread* vs. *holy bread*; *vessels* kept holy; the show bread given to David.
 - [[Samuel Anoints David]] — 1 Samuel 16:5; *Sanctify yourselves*, and Jesse's sons sanctified.
 

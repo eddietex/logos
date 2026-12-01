@@ -645,7 +645,17 @@ mippǝnê ḏāwiḏ ʿôḏ* (WLC), *Saul added to fear David yet*. It is the f
 presence of Yahweh with another man, and he fears the man. See [[David Marries Michal]]. Source: stored WEB
 1 Samuel 18:8–29. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *David was afraid of Yahweh that day* — 2 Samuel 6:9
+
+*Wayyirāʾ dāwiḏ ʾeṯ-yhwh bayyôm hahûʾ* (WLC). In the WLC of 1–2 Samuel this is the only verse where David is said to
+fear Yahweh, and the fear follows a death: Uzzah struck at the ark (6:7). It comes after anger, *David was displeased*
+(6:8), and it takes the form of Beth Shemesh's question: *How could Yahweh's ark come to me?* (6:9; compare 1 Samuel
+6:20). Here the fear of Yahweh is not a virtue commended but a reaction to his holiness, and it keeps the ark out of
+David's city (6:10). See [[Uzzah and the Ark]]. Source: stored WEB 1 Samuel 6:20; 2 Samuel 6:7–10. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
 - [[David Marries Michal]] — 1 Samuel 18:28–29; *Saul saw and knew that Yahweh was with David*; *Saul was even more afraid of David*.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:12, 15; *Saul was afraid of David, because Yahweh was with him*; *he stood in awe of him*.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:24; *I feared the people, and obeyed their voice*.

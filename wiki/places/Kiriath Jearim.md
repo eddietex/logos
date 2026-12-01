@@ -1,11 +1,24 @@
 ---
 type: place
-also_known_as: []
+also_known_as: [Baalah, Kiriath Baal, Baale Judah]
 tags: [place]
 ---
 # Kiriath Jearim
 
 ## Overview
+
+### *Baale Judah* — 2 Samuel 6:2–4
+
+David goes *from Baale Judah, to bring up from there God's ark* (6:2), *mibbaʿălê yəhûḏâ* (WLC), and brings it *out of
+Abinadab's house that was on the hill* (6:3–4), the house of 1 Samuel 7:1. Chronicles names the town: *to Baalah, that
+is, to Kiriath Jearim, which belonged to Judah* (1 Chronicles 13:6, WEB checked). The wiki takes *Baale Judah*, *the
+lords* or *citizens of Judah*, as a further name for the town Joshua calls *Baalah* (15:9) and *Kiriath Baal* (15:60;
+18:14). The ark leaves the town for the first time since it came, and goes no farther than the threshing floor of
+[[Perez Uzzah]] and Obed-Edom's house. See [[Uzzah and the Ark]] and
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]].
+
+Source: stored WEB Joshua 15:9, 60; 18:14; 1 Samuel 7:1; 2 Samuel 6:2–4, 10. WEB 1 Chronicles 13:5–6 checked at
+bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ### Twenty years — 1 Samuel 7:2
 
@@ -61,6 +74,7 @@ No later sanctuary history or modern site identification is asserted by this cha
 Source: stored WEB Joshua 9:1–27.
 
 ## Appears in
+- [[Uzzah and the Ark]] — 2 Samuel 6:2–4; *Baale Judah*; the ark brought out of Abinadab's house on a new cart.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:2; the ark there *twenty years*.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:21–7:1; the ark brought to Abinadab's house on the hill.
 - [[The Danite Migration]] — Judges 18:12; the six hundred camp *in Kiriath Jearim, in Judah*, at Mahaneh Dan.
@@ -71,6 +85,7 @@ Source: stored WEB Joshua 9:1–27.
 - [[The Announcement of Samson's Birth]] — Judges 13:25; Mahaneh Dan, which 18:12 places *behind Kiriath Jearim*.
 
 ## Related places
+- [[Perez Uzzah]] — where the ark's first journey out of the town ended
 - [[Gibeon]]
 - [[Chephirah]]
 - [[Beeroth]]
@@ -79,3 +94,4 @@ Source: stored WEB Joshua 9:1–27.
 - Discovery of the cities and preservation under oath; labor assigned to the congregation and altar.
 - The ark housed with Abinadab, Eleazar consecrated to keep it — 1 Samuel 7:1, [[The Ark Returns to Israel]]
 - The ark stays *twenty years*; Israel laments after Yahweh — 1 Samuel 7:2, [[Samuel Judges Israel at Mizpah]]
+- David and thirty thousand bring the ark out of Abinadab's house on a new cart — 2 Samuel 6:1–4, [[Uzzah and the Ark]]

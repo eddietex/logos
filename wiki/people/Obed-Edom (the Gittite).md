@@ -1,0 +1,50 @@
+---
+type: person
+also_known_as: [Obed-Edom, ʿŌḇēḏ-ʾĕḏôm]
+tags: [person]
+---
+# Obed-Edom (the Gittite)
+
+## Overview
+
+### The ark in his house three months — 2 Samuel 6:10–11
+
+After Uzzah's death, [[David]] *would not move Yahweh's ark to be with him in David's city; but David carried it aside
+into Obed-Edom the Gittite's house* (6:10). *Yahweh's ark remained in Obed-Edom the Gittite's house three months; and
+Yahweh blessed Obed-Edom and all his house* (6:11). The next verse tells David of it, *because of God's ark* (6:12, not
+yet ingested). Nothing is said of whether he was asked, or what he thought of receiving the ark that had just killed a
+man. The text gives the blessing only. See [[Uzzah and the Ark]] and
+[[Blessed for His Sake - Laban's House and Potiphar's]].
+
+**The Gittite.** *Haggittî*, *the man of Gath* (WLC). Samuel uses the word of [[Goliath]]'s brother (2 Samuel 21:19) and
+of Ittai and the six hundred *who came after him from Gath*, a *foreigner* and *exile* (15:18–19, stored WEB; not yet
+ingested). If Obed-Edom is a Philistine of [[Gath]], the ark that brought tumors on that city (1 Samuel 5:8–9) now
+blesses a Gittite's house. But Joshua lists a Gath Rimmon among the cities of the Kohathite Levites (Joshua 21:20–26),
+and Chronicles names an Obed-Edom among the Levite doorkeepers and musicians of the ark (1 Chronicles 15:18, 21, 24;
+16:38), with eight sons, *for God blessed him* (26:4–5) (WEB checked). Whether that Levite is this man, and which Gath
+made him a Gittite, are not settled by Samuel. The wiki records both readings and chooses neither.
+
+**Name.** *ʿŌḇēḏ-ʾĕḏôm* (WLC), *servant of Edom*. What *Edom* means in a personal name of this kind is not explained by
+the text.
+
+Source: stored WEB 1 Samuel 5:8–9; 2 Samuel 6:10–12; 15:18–19; 21:19; Joshua 21:20–26. WEB 1 Chronicles 13:13–14;
+15:18, 21, 24–25; 16:38; 26:4–8 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+## Timeline / key events
+
+- Receives the ark into his house when David turns it aside — 2 Samuel 6:10.
+- Blessed by Yahweh, with all his house, while it stays three months — 2 Samuel 6:11.
+
+## Appears in
+
+- [[Uzzah and the Ark]] — 2 Samuel 6:10–11.
+
+## Related people
+
+- [[David]] — who turned the ark aside to his house.
+- [[Uzzah (son of Abinadab)]] — whose death sent the ark there.
+
+## Themes associated
+
+- [[Blessing]]
+- [[The Dwelling of God]]

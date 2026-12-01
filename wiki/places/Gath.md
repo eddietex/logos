@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Obed-Edom the Gittite* — 2 Samuel 6:10–11
+
+The ark, turned aside after Uzzah's death, goes into *Obed-Edom the Gittite's house* (6:10), and *Yahweh blessed
+Obed-Edom and all his house* (6:11). *Haggittî* is *the man of Gath*. If the Gath is this city, the ark that struck its
+people with tumors (1 Samuel 5:8–9) now blesses a Gittite's household. Joshua also lists a Gath Rimmon among the
+Kohathite Levites' cities (Joshua 21:20–26), and Chronicles counts an Obed-Edom among the Levites (1 Chronicles 15:18,
+21, 24); the wiki does not choose. See [[Obed-Edom (the Gittite)]] and [[Uzzah and the Ark]]. Source: stored WEB
+Joshua 21:20–26; 1 Samuel 5:8–9; 2 Samuel 6:10–11. WEB 1 Chronicles 15 checked at bible-api.com, 2026-12-01.
+
 ### *Don't tell it in Gath* — 2 Samuel 1:20
 
 David's lament opens its first plea with the city: *Don't tell it in Gath. Don't publish it in the streets of Ashkelon,
@@ -91,6 +100,7 @@ One of three cities where some of the Anakim remain after Joshua cuts them off f
 Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 
 ## Appears in
+- [[Uzzah and the Ark]] — 2 Samuel 6:10–11; Obed-Edom *the Gittite*, possibly of this city.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; *Don't tell it in Gath*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–5, 11; *the royal city* of Achish, where David settles with
   six hundred men before receiving Ziklag, and from which he keeps all raid witnesses away.
@@ -119,3 +129,5 @@ Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
   1 Samuel 27:2–6, 11, [[David Among the Philistines at Ziklag]]
 - Named in David's lament: the news of Saul's death not to be told there — 2 Samuel 1:20,
   [[David's Lament for Saul and Jonathan]]
+- A Gittite's house receives the ark and is blessed — 2 Samuel 6:10–11, [[Uzzah and the Ark]] (if Obed-Edom's Gath is
+  this city)

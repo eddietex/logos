@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### From one house to another — 2 Samuel 6:1–11
+
+David, newly housed in his own city (5:9, 11), goes to bring the ark up from *Abinadab's house that was on the hill*
+(6:3), and it gets no farther than a threshing floor. After Uzzah's death *David would not move Yahweh's ark to be with
+him in David's city*, and it goes into *Obed-Edom the Gittite's house* (6:10). The ark moves from one private house to
+another; the city of David is not yet its place. The title it carries is a throne's, *Yahweh of Armies who sits above
+the cherubim* (6:2). See [[Uzzah and the Ark]] and
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]. Source: stored WEB 2 Samuel 5:9, 11;
+6:2–11.
+
 ### The sanctuary at Nob — 1 Samuel 21:1–9
 
 Without explaining when or how Yahweh's house moved after [[Shiloh]] — while the ark still sits in Abinadab's house at
@@ -723,6 +733,7 @@ The basket goes *"to the place which Yahweh your God shall choose, to cause his 
 by side and does not reconcile them. See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:2, 15.
 
 ## Key passages
+- [[Uzzah and the Ark]] — 2 Samuel 6:2–11; the ark brought out of Abinadab's house, kept out of David's city, and lodged with Obed-Edom.
 - [[David at Nob]] — 1 Samuel 21:6–7, 9; the sanctuary at Nob with show bread *before Yahweh*, the ephod, and Doeg *detained before Yahweh*.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:2; 7:1; the ark sent *to its place*, housed with Abinadab.
 - [[The Ark Among the Philistines]] — 1 Samuel 5:2, 11; the ark in Dagon's house, and sent *to its own place*.

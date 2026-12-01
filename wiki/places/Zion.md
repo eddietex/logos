@@ -36,6 +36,13 @@ fortress, and 23:13–14 has David *in the stronghold* near the cave of [[Adulla
 of Rephaim. The wiki records both readings. See [[David Defeats the Philistines in the Valley of Rephaim]]. Source:
 stored WEB 2 Samuel 5:7–9, 17; 23:13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### The ark kept out — 2 Samuel 6:10
+
+After Uzzah's death *David would not move Yahweh's ark to be with him in David's city* (6:10), *lōʾ-ʾāḇâ … ʿal-ʿîr
+dāwiḏ* (WLC): not *could not* but *was not willing*. The city David named for himself (5:9) is not yet the ark's, and the
+ark goes to Obed-Edom's house instead. See [[Uzzah and the Ark]]. Source: stored WEB 2 Samuel 5:9; 6:9–10. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
+
 ### *Daughters of Zion* — Song of Solomon 3:11
 
 **Its first appearance in the wiki's ingested text was in [[Solomon's Wedding Procession]]**, before Samuel was reached. *"Go
@@ -57,6 +64,7 @@ was not fetched.
 
 ## Appears in
 
+- [[Uzzah and the Ark]] — 2 Samuel 6:10; *David's city*, which David will not let the ark enter.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17; possibly *the stronghold* David goes
   down to.
 - [[David Takes Jerusalem]] — 2 Samuel 5:7, 9; *the stronghold of Zion*, taken, and named *David's city*.
@@ -73,3 +81,4 @@ was not fetched.
 
 - David takes the stronghold of Zion from the Jebusites, lives in it, and calls it *David's city* — 2 Samuel 5:7, 9,
   [[David Takes Jerusalem]].
+- David refuses to bring the ark into *David's city* after Uzzah's death — 2 Samuel 6:10, [[Uzzah and the Ark]].

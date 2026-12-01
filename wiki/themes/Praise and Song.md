@@ -257,8 +257,19 @@ reverses it, asking that the Philistine women be given nothing to sing (1:20). S
 [[The Song That Will Not Be Forgotten - Deuteronomy 8 and 31]]. Source: stored WEB Deuteronomy 31:19, 22; 1 Samuel
 18:6–7; 2 Samuel 1:17–20.
 
+### *Played before Yahweh* — 2 Samuel 6:5
+
+*David and all the house of Israel played before Yahweh with all kinds of instruments made of cypress wood, with harps,
+with stringed instruments, with tambourines, with castanets, and with cymbals* (6:5). The verb, *śāḥaq*, is the women's
+*played* of 1 Samuel 18:7 and Abner's deadly *play* at Gibeon (2:14). The instruments are the *kinnōr* David played for Saul (1 Samuel 16:23), the *neḇel* and *tōp̄* of the prophets' band (10:5),
+*mənaʿanʿîm* (found only here), and *ṣelṣəlîm*, the *cymbals* of Psalm 150:5. Chronicles has *with all their might, even
+with songs* and adds *trumpets* (1 Chronicles 13:8). The music stops at the threshing floor. See [[Uzzah and the Ark]].
+Source: stored WEB 1 Samuel 10:5; 16:23; 18:7; 2 Samuel 2:14; 6:5. WEB 1 Chronicles 13:8 checked at bible-api.com,
+2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
 
+- [[Uzzah and the Ark]] — 2 Samuel 6:5; David and all Israel *played before Yahweh* with harps, lyres, tambourines, castanets, and cymbals.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the lament taught to Judah and written in the book of Jashar.
 - [[The Philistines Send David Away]] — 1 Samuel 29:5; the women's song quoted by the Philistine princes.
 - [[David Feigns Madness at Gath]] — 1 Samuel 21:11; the women's song quoted by Achish's servants; Psalm 34's heading.

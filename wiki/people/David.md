@@ -730,7 +730,29 @@ and fight our battles* (1 Samuel 8:20); David goes out after Yahweh has gone out
 Source: stored WEB Genesis 6:22; Exodus 7:6; Judges 4:14; 1 Samuel 8:20; 13:13–14; 14:37; 23:14, 25; 24:2; 27:4;
 2 Samuel 5:17–25; 23:13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### The ark and Perez Uzzah — 2 Samuel 6:1–11
+
+*David again gathered together all the chosen men of Israel, thirty thousand* (6:1), the number who fell when the ark
+was lost at Aphek (1 Samuel 4:10), and goes to [[Kiriath Jearim]] to bring up *God's ark, which is called by the Name,
+even the name of Yahweh of Armies who sits above the cherubim* (6:2). He sets it on a new cart, as the Philistines had
+(1 Samuel 6:7), and he and all Israel *played before Yahweh* with every instrument (6:5). No inquiry of Yahweh is
+reported, though he asked before each battle in the chapter before (5:19, 23). When [[Uzzah (son of Abinadab)]] takes
+hold of the ark and is struck dead, *David was displeased*, *wayyiḥar ləḏāwiḏ* (WLC), the verb of Yahweh's anger in the
+verse before and of Samuel's when Saul was rejected (1 Samuel 15:11); it is the first time David is said to be angry, and
+he is angry with God. He names the place [[Perez Uzzah]], a chapter after he named [[Baal Perazim]] (6:8). Then *David
+was afraid of Yahweh that day* (6:9), the only verse in 1–2 Samuel where he is said to fear Yahweh (WLC), and he asks
+Beth Shemesh's question, *How could Yahweh's ark come to me?* (1 Samuel 6:20). He will not take it into *David's city*
+and turns it aside to the house of [[Obed-Edom (the Gittite)]], which Yahweh blesses (6:10–11). See
+[[Uzzah and the Ark]], [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]], and
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]].
+
+Source: stored WEB 1 Samuel 4:10; 6:7, 20; 15:11; 2 Samuel 5:19, 23; 6:1–11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 6:1–11 — gathers thirty thousand to bring up the ark from Kiriath Jearim on a new cart; plays before Yahweh;
+  angry when Yahweh breaks out against Uzzah, and names Perez Uzzah; *afraid of Yahweh that day*; will not take the ark
+  into David's city; turns it aside to Obed-Edom's house. [[Uzzah and the Ark]]
 - 2 Samuel 5:17–25 — the Philistines come up to seek him; goes down to the stronghold; inquires of Yahweh twice;
   strikes them at Baal Perazim and names it; carries off their idols; waits for the sound of marching in the trees;
   *did so, as Yahweh commanded him*; strikes them from Geba to Gezer.
@@ -834,6 +856,8 @@ Source: stored WEB Genesis 6:22; Exodus 7:6; Judges 4:14; 1 Samuel 8:20; 13:13�
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Uzzah and the Ark]] — 2 Samuel 6:1–11; gathers thirty thousand; the new cart; *played before Yahweh*; *David was
+  displeased*; Perez Uzzah named; *afraid of Yahweh*; the ark turned aside to Obed-Edom.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; *went down to the stronghold*; *Shall I
   go up against the Philistines?*; Baal Perazim named; the idols carried off; *You shall not go up*; the sound of
   marching; *as Yahweh commanded him*.
@@ -908,6 +932,9 @@ Source: stored WEB Genesis 6:22; Exodus 7:6; Judges 4:14; 1 Samuel 8:20; 13:13�
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Uzzah (son of Abinadab)]] and [[Ahio (son of Abinadab)]] — drive the ark's new cart; Uzzah struck at the threshing
+  floor, and David names the place for him (2 Samuel 6:3–8)
+- [[Obed-Edom (the Gittite)]] — into whose house he turns the ark aside, and whom Yahweh blesses (2 Samuel 6:10–11)
 - [[The Jebusites]] — the inhabitants of Jerusalem, from whom he takes the stronghold of Zion (2 Samuel 5:6–8)
 - [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build his house (2 Samuel 5:11); *had always loved David*
   (1 Kings 5:1)

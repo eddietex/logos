@@ -1,0 +1,53 @@
+---
+type: connection
+subtype: idiom
+tags: [connection]
+---
+# Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15
+
+## Passages involved
+
+- [[The Ark, the Table, and the Lampstand]] — **Exodus 25:22** — *There I will meet with you, and I will tell you from
+  above the mercy seat, from between the two cherubim which are on the ark of the testimony* (the source of the image;
+  not the title).
+- [[The Ark Is Captured]] — **1 Samuel 4:4** — *they brought from there the ark of the covenant of Yahweh of Armies, who
+  sits above the cherubim*.
+- [[Uzzah and the Ark]] — **2 Samuel 6:2** — *God's ark, which is called by the Name, even the name of Yahweh of Armies
+  who sits above the cherubim*.
+- **1 Chronicles 13:6** *(not yet ingested; WEB checked)* — *God Yahweh's ark that sits above the cherubim, that is
+  called by the Name*.
+- **2 Kings 19:15** and **Isaiah 37:16** *(not yet ingested; WEB checked)* — Hezekiah's prayer: *Yahweh, the God of
+  Israel, who sit above the cherubim, you are the God, even you alone, of all the kingdoms of the earth*.
+- **Psalm 80:1** and **99:1** *(not yet ingested; WEB checked)* — *you who sit above the cherubim, shine out*; *Yahweh
+  reigns! … He sits enthroned among the cherubim*.
+
+## Analysis
+
+**The phrase.** *Yōšēḇ hakkərûḇîm* (WLC), *the one sitting* (or *enthroned*) *on the cherubim*. In the WLC files checked
+(Genesis through 2 Chronicles, Psalms, Isaiah), the participle of *yāšaḇ* with *kərûḇîm* in one verse occurs at
+1 Samuel 4:4; 2 Samuel 6:2; 2 Kings 19:15; 1 Chronicles 13:6; Psalm 80:1 (WLC 80:2); 99:1; and Isaiah 37:16. Exodus
+gives the cherubim on the ark and the voice *from between* them (25:18–22), but never calls Yahweh the one who *sits*
+on them; the title is the later name for the same picture: the ark as the footstool or throne of an invisible king.
+
+**Twice with the ark on the move.** In Samuel the title is used only when the ark is carried out of the place where it
+rests: from Shiloh to the battle at Aphek (1 Samuel 4:4), and from Abinadab's house to Jerusalem (2 Samuel 6:2). Both
+times it is joined to *Yahweh of Armies*, and both journeys end in death: the ark taken and thirty thousand fallen (4:10–11),
+and Uzzah struck at the threshing floor (6:7). The title is given at the start of each journey, before anything goes
+wrong. The narrator does not comment; the name is full, and the danger follows it.
+
+**In prayer.** Hezekiah uses it before the Assyrian threat, and joins it to *you alone* and to creation: *you have made
+heaven and earth* (2 Kings 19:15; Isaiah 37:16). The psalms use it as a cry (*shine out*, 80:1) and as a confession
+(*Yahweh reigns*, 99:1). The title that in Samuel announces a dangerous journey becomes, in the later texts, the ground of
+an appeal.
+
+## Significance
+
+The ark is a box; the title says who is enthroned on it. The two Samuel scenes show what happens when Israel moves the
+throne as if it were baggage: at Aphek as a talisman (*that it may come among us, and save us*, 1 Samuel 4:3), and at
+Nacon as freight on a cart. See [[Cherubim]], [[The Names of God]], [[The Dwelling of God]], and
+[[The Voice from Between the Cherubim - Exodus 25.22 and Numbers 7.89]].
+
+**Sources.** Stored WEB Exodus 25:18–22; 1 Samuel 4:3–4, 10–11; 2 Samuel 6:2, 7. WEB 1 Chronicles 13:6; 2 Kings 19:15;
+Psalm 80:1; 99:1; Isaiah 37:16 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and
+`Isa`, 2026-12-01; occurrence claims cover those files only.

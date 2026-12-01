@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh blessed Obed-Edom and all his house* — 2 Samuel 6:11
+
+The ark that has just killed Uzzah is turned aside into the house of [[Obed-Edom (the Gittite)]], and in three months
+*Yahweh blessed Obed-Edom and all his house* (6:11): *wayḇāreḵ yhwh ʾeṯ-ʿōḇēḏ ʾĕḏōm wəʾeṯ-kol-bêṯô* (WLC). The next verse
+gives the reason, *because of God's ark* (6:12). It is the pattern of Laban's house and Potiphar's, blessed *for your
+sake* and *for Joseph's sake* (Genesis 30:27; 39:5), with the ark in the place of the patriarch, and it is the blessing,
+not a command or an oracle, that moves David to bring the ark up after all. See [[Uzzah and the Ark]] and
+[[Blessed for His Sake - Laban's House and Potiphar's]]. Source: stored WEB Genesis 30:27; 39:5; 2 Samuel 6:11–12.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Blessed are you by Yahweh* — 2 Samuel 2:5
 
 David's first message as king of Judah is a blessing: *Blessed are you by Yahweh, that you have shown this kindness to
@@ -671,6 +681,7 @@ of two imperatives of *bārak* addressed to Yahweh in Deuteronomy; the other is 
 
 ## Key passages
 
+- [[Uzzah and the Ark]] — 2 Samuel 6:11; *Yahweh blessed Obed-Edom and all his house*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:25; Saul's final words to David: *You are blessed, my son
   David. You will both do mightily, and will surely prevail.*
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:14, 27, 32–33, 39; Abigail's gift called *this blessing*; David blesses

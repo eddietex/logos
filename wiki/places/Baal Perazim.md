@@ -38,6 +38,7 @@ Source: stored WEB Genesis 38:29; 2 Samuel 5:18–21; 6:8. WEB 1 Chronicles 14:1
 
 - [[The Valley of Rephaim]] — where the Philistines had spread out (5:18)
 - [[Geba]] and [[Gezer]] — the ends of the second pursuit in the same campaign (5:25)
+- [[Perez Uzzah]] — the next place David names with *pāraṣ*, where Yahweh breaks out against Uzzah (6:8)
 - [[Gibeon]] — paired with *Mount Perazim* in Isaiah 28:21; *from Gibeon* in 1 Chronicles 14:16
 
 ## Events here

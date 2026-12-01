@@ -76,6 +76,16 @@ The full title is given as the ark is carried into the battle where it is captur
 
 Source: stored WEB 1 Samuel 4:4, 11; Exodus 25:18–22. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+### The title again — 2 Samuel 6:2
+
+When David brings the ark out of Kiriath Jearim it is named in full again: *God's ark, which is called by the Name, even
+the name of Yahweh of Armies who sits above the cherubim* (6:2; *yōšēḇ hakkərûḇîm*, WLC). In Samuel the title is
+used only at these two departures (the one other cherub is the one Yahweh rides in 2 Samuel 22:11), and both journeys
+end in death (1 Samuel 4:10–11; 2 Samuel 6:7). See
+[[Uzzah and the Ark]] and [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]].
+
+Source: stored WEB 1 Samuel 4:4, 10–11; 2 Samuel 6:2, 7. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Figures made on the curtains and inner veil (36:8, 35).
@@ -90,6 +100,7 @@ Source: stored WEB 1 Samuel 4:4, 11; Exodus 25:18–22. Hebrew WLC (OpenScriptur
 - Moses hears the voice *"from between the two cherubim"* — Numbers 7:89, [[The Offerings of the Twelve Princes]]
 - Numbers 7:89 — The voice heard from between them. [[The Offerings of the Twelve Princes]]
 - God *"who sits above the cherubim"* — 1 Samuel 4:4, [[The Ark Is Captured]]; Psalm 80:1, *not yet ingested*
+- The title given again as the ark leaves Kiriath Jearim — 2 Samuel 6:2, [[Uzzah and the Ark]]
 - *"Cherubim of glory overshadowing the mercy seat"* — Hebrews 9:5, *not yet ingested*
 
 ## Appears in
@@ -107,6 +118,7 @@ Source: stored WEB 1 Samuel 4:4, 11; Exodus 25:18–22. Hebrew WLC (OpenScriptur
 - [[The Tabernacle Curtains and Frames]] — Exodus 26:1–37; represented on the inner curtains and the separating veil.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:89; the voice comes from between them.
 - [[The Ark Is Captured]] — 1 Samuel 4:4; *Yahweh of Armies, who sits above the cherubim*.
+- [[Uzzah and the Ark]] — 2 Samuel 6:2; *the name of Yahweh of Armies who sits above the cherubim*.
 
 ## Related people
 

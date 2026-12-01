@@ -527,7 +527,16 @@ against Uzzah* (6:8). See [[David Defeats the Philistines in the Valley of Repha
 [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB Genesis 38:29; 2 Samuel 5:20; 6:8.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Perez Uzzah* — 2 Samuel 6:8
+
+The second place David names in two chapters, and with the same root: *he called that place Perez Uzzah, to this day*,
+because *Yahweh had broken out against Uzzah* (6:8; *pāraṣ … pereṣ*, WLC). [[Baal Perazim]] named a breach *for* David;
+[[Perez Uzzah]] names one *against* his own man, and the name is given in anger (*David was displeased*). See
+[[Uzzah and the Ark]] and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB 2 Samuel 5:20;
+6:8.
+
 ## Key passages
+- [[Uzzah and the Ark]] — 2 Samuel 6:8; *he called that place Perez Uzzah, to this day*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Therefore he called the name of that place Baal Perazim*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Chileab*, called *Daniel* in 1 Chronicles 3:1.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:16; *therefore that place in Gibeon was called Helkath Hazzurim*.

@@ -65,8 +65,9 @@ Hiram notice. Both books put David's standing down to Yahweh.
 The Chronicler tells the story with the law and the ark more in view. The idols are burned as Deuteronomy requires, and
 the two battles are told between Uzza's death and the ark's coming to Jerusalem, so that the God who *broke out*
 against Uzza is next seen breaking out for David. Samuel puts Perazim first and Perez Uzzah second. See
-[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]], [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]],
-and [[Baal Perazim]].
+[[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]], and [[Baal Perazim]].
 
 **Sources.** Stored WEB Deuteronomy 7:5, 25; 1 Samuel 31:9; 2 Samuel 5:6–25. WEB 1 Chronicles 13:11–14; 14:1–17; Isaiah
 28:21 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and

@@ -209,7 +209,7 @@ departed*, and they send it with gold, as Egypt did (Exodus 12:35–36; see
 [[You Shall Not Go Empty-Handed - The Plunder of Egypt]]). The death at Beth Shemesh fulfils, in narrative,
 the warning of Numbers 4:20 ([[Lest They Die - The Ark Carried and the Ark Looked Into]]). The ark will stay
 at Kiriath Jearim *twenty years* (7:2, [[Samuel Judges Israel at Mizpah]]) and is next moved by David, on another *new cart*, at
-the cost of Uzzah's life (2 Samuel 6:3–7, not yet ingested).
+the cost of Uzzah's life (2 Samuel 6:3–7, [[Uzzah and the Ark]]).
 
 ## Key verses
 
@@ -266,7 +266,7 @@ the cost of Uzzah's life (2 Samuel 6:3–7, not yet ingested).
 - Joshua 9:17; 15:9 — Kiriath Jearim, a Gibeonite city of Judah
 - Joshua 21:16 — Beth Shemesh, a city of the priests
 - Leviticus 11:29 — the *rat*, *ʿaḵbār*, unclean
-- 2 Samuel 6:3–7 — the ark taken from Abinadab's house on a new cart
+- [[Uzzah and the Ark]] (2 Samuel 6:3–7) — the ark taken from Abinadab's house on a new cart
 - Psalm 132:6 — *We found it in the field of Jaar*
 
 ## Notes

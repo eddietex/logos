@@ -358,8 +358,20 @@ left their idols (5:21). The Chronicles parallel changes *Yahweh* to *God* in th
 5:20–21. WEB 1 Chronicles 14:11, 15 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb),
 2026-12-01.
 
+### *Called by the Name* — 2 Samuel 6:2
+
+The ark is introduced with the fullest title in Samuel: *God's ark, which is called by the Name, even the name of Yahweh
+of Armies who sits above the cherubim* (6:2), *ʾăšer-niqrāʾ šēm šēm yhwh ṣəḇāʾôṯ yōšēḇ hakkərûḇîm ʿālāyw* (WLC). *The
+name is called over* it marks the ark as Yahweh's own, the idiom of Deuteronomy 28:10, *you are called by Yahweh's
+name*. *Who sits above the cherubim* is the title of 1 Samuel 4:4, and later of Hezekiah's prayer (2 Kings 19:15). The
+pericope then names God two ways in one verse, *Yahweh's anger burned … God struck him* (6:7). See [[Uzzah and the Ark]]
+and [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]. Source: stored WEB Deuteronomy
+28:10; 1 Samuel 4:4; 2 Samuel 6:2, 7. WEB 2 Kings 19:15 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
 
+- [[Uzzah and the Ark]] — 2 Samuel 6:2; *called by the Name, even the name of Yahweh of Armies who sits above the cherubim*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Baal Perazim*, a *baʿal* name for Yahweh's breach; *God* for
   *Yahweh* in Chronicles.
 - [[David Takes Jerusalem]] — 2 Samuel 5:10; *Yahweh, the God of Armies*, *yhwh ʾĕlōhê ṣəḇāʾôṯ*: here and 1 Kings 19:10, 14 only.

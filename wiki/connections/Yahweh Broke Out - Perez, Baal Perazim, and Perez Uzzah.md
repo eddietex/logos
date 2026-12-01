@@ -13,8 +13,8 @@ tags: [connection]
   up to Yahweh, lest he break out against them* (stored WEB; see [[Israel at Mount Sinai]]).
 - [[David Defeats the Philistines in the Valley of Rephaim]] — **2 Samuel 5:20** — *"Yahweh has broken my enemies
   before me, like the breach of waters." Therefore he called the name of that place Baal Perazim.*
-- **2 Samuel 6:8** *(not yet ingested)* — *David was displeased, because Yahweh had broken out against Uzzah; and he
-  called that place Perez Uzzah, to this day* (stored WEB).
+- [[Uzzah and the Ark]] — **2 Samuel 6:8** — *David was displeased, because Yahweh had broken out against Uzzah; and he
+  called that place Perez Uzzah, to this day.*
 - **1 Chronicles 13:11; 14:11; 15:13** *(not yet ingested; WEB checked)* — Perez Uzza, Baal Perazim, and *Yahweh our God
   broke out in anger against us, because we didn't seek him according to the ordinance*.
 - **Isaiah 28:21** *(not yet ingested; WEB checked)* — *Yahweh will rise up as on Mount Perazim. He will be angry as in
@@ -41,7 +41,9 @@ and David names the place *lord of breaches*.
 
 **Perez Uzzah.** Within a chapter, the ark is on a new cart, the oxen stumble, Uzzah takes hold of it, and *Yahweh had
 broken out against Uzzah*, *pāraṣ yhwh pereṣ bəʿuzzâ*, and David names that place too, *Perez Uzzah* (6:8, WLC). This
-time David *was displeased*. Yahweh breaks out *against* David's man, as Exodus 19 warned he would against those who
+time David *was displeased*, *wayyiḥar ləḏāwiḏ*, with the verb of Yahweh's own anger in the verse before (*wayyiḥar-ʾap̄
+yhwh*, 6:7): Yahweh's anger burns against Uzzah, and David's against Yahweh. See [[Uzzah and the Ark]] and
+[[Perez Uzzah]]. Yahweh breaks out *against* David's man, as Exodus 19 warned he would against those who
 came near unsanctified. Chronicles makes the connection explicit in David's own words when the ark is brought up the
 second time: *because you didn't carry it at first, Yahweh our God broke out in anger against us, because we
 didn't seek him according to the ordinance* (1 Chronicles 15:13, WEB checked).

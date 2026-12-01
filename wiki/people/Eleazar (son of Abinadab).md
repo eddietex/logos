@@ -23,6 +23,12 @@ shared name and verb.
 
 Source: stored WEB 1 Samuel 6:19–7:1; Numbers 3:32. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+### Not named at the ark's departure — 2 Samuel 6:3
+
+When David brings the ark out of Abinadab's house, the drivers are *Uzzah and Ahio, the sons of Abinadab* (6:3), and
+Eleazar is not mentioned. Whether he had died, whether the keeping had passed to his brothers, or whether these are
+later sons of the house is not said. See [[Uzzah and the Ark]]. Source: stored WEB 2 Samuel 6:3.
+
 ## Timeline / key events
 
 - Consecrated by the men of Kiriath Jearim to keep the ark — 1 Samuel 7:1.
@@ -30,10 +36,12 @@ Source: stored WEB 1 Samuel 6:19–7:1; Numbers 3:32. Hebrew WLC (OpenScriptures
 ## Appears in
 
 - [[The Ark Returns to Israel]] — 1 Samuel 7:1.
+- [[Uzzah and the Ark]] — 2 Samuel 6:3; not named among the sons who drive the cart.
 
 ## Related people
 
 - [[Abinadab (of Kiriath Jearim)]] — his father.
+- [[Uzzah (son of Abinadab)]] and [[Ahio (son of Abinadab)]] — *sons of Abinadab* who drive the ark's cart (2 Samuel 6:3).
 - [[Eleazar (son of Aaron)]] — the priest of the same name.
 
 ## Themes associated

@@ -15,7 +15,7 @@ tags: [connection]
 - Deuteronomy 10:8 — now ingested above; 31:9 remains ahead in the stored WEB.
 - Joshua 3:3 — *the priests the Levites bearing it* *(not yet ingested; WEB verified)*
 - [[The Ark Returns to Israel]] — 1 Samuel 6:13–19; the Levites take the ark down, and the men of Beth Shemesh look into it
-- 2 Samuel 6:6–7 — Uzzah *(not yet ingested; WEB verified)*
+- [[Uzzah and the Ark]] — 2 Samuel 6:3–7; the new cart, and Uzzah struck for touching the ark
 - 1 Chronicles 15:2, 13–15 — David's correction *(not yet ingested; WEB verified)*
 - 1 Kings 8:3–4 — the ark brought into the temple *(not yet ingested; WEB verified)*
 
@@ -75,6 +75,20 @@ seventy*. The cart, too, enters here: the Philistines send the ark on *a new car
 WLC), and nothing in the chapter faults them for it; David's *new cart* at 2 Samuel 6:3 (WEB checked at
 bible-api.com) repeats the phrase, and there the cart is followed by Uzzah's death. Source: stored WEB 1 Samuel
 6:7–19; Numbers 4:20; Joshua 21:16. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
+
+### 2 Samuel 6 now ingested
+
+The touching story is now ingested. The ark is set on *a new cart*, *ʿăḡālâ ḥăḏāšâ* (6:3, WLC), the Philistines'
+conveyance of 1 Samuel 6:7, and brought out of Abinadab's house; at the threshing floor of Nacon *the cattle stumbled*,
+*Uzzah reached for God's ark, and took hold of it*, and *God struck him there for his error* (6:6–7). Samuel's word for
+the fault, *haššal*, occurs in the WLC files checked only here; Chronicles replaces it with *because he put his hand on
+the ark* (1 Chronicles 13:10). Uzzah is a *son of Abinadab* and is not called a Levite; the house's earlier keeper,
+Eleazar, was *consecrated* (1 Samuel 7:1) but not called one either. 2 Samuel 6 still does not cite Numbers 4 or 7; the
+reading of the death as a breach of the carrying rule remains the Chronicler's (15:2, 13–15). See
+[[Uzzah and the Ark]], [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]], and
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]]. Source: stored WEB 1 Samuel 6:7;
+7:1; 2 Samuel 6:3–7. WEB 1 Chronicles 13:10; 15:2, 13–15 checked at bible-api.com, 2026-12-01. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
 
 ## Significance
 

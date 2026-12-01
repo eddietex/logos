@@ -31115,3 +31115,63 @@ through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, 
 the older identification of 23:13–17 with this campaign are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 6.1-11 — Uzzah and the Ark
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its thirteenth pericope, 2 Samuel 6:1–11, as
+[[Uzzah and the Ark]]: David *again* gathers *thirty thousand* chosen men (the number who fell at Aphek, 1 Samuel 4:10)
+and goes to *Baale Judah* (Kiriath Jearim) for the ark *called by the Name, even the name of Yahweh of Armies who sits
+above the cherubim* (the title of 1 Samuel 4:4); the ark on *a new cart* (the Philistines' *ʿăḡālâ ḥăḏāšâ*, 1 Samuel
+6:7) out of Abinadab's house, Uzzah and Ahio driving; *played before Yahweh* (*śāḥaq*, as at 2:14); at the threshing
+floor of Nacon *the cattle stumbled* (*šāmṭû*), Uzzah takes hold of the ark, and *God struck him there for his error*
+(*haššal*, found only here); *David was displeased* (*wayyiḥar*, the verb of Yahweh's anger in 6:7) and names
+[[Perez Uzzah]]; *David was afraid of Yahweh that day* and asks Beth Shemesh's question (1 Samuel 6:20); the ark kept
+out of *David's city* and turned aside to Obed-Edom *the Gittite*, whose house Yahweh blesses in three months. Book
+status now `in-progress` (13 / 43).
+
+Created: people [[Uzzah (son of Abinadab)]], [[Ahio (son of Abinadab)]], [[Obed-Edom (the Gittite)]]; place
+[[Perez Uzzah]]; connections [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]] (the Chronicles parallel:
+the council, *Baalah*, *with all their might, even with songs*, *Chidon*, *his hand*, *because he put his hand on the
+ark*, and the Chronicler's explanation at 15:2, 13–15),
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]] (the two ark journeys as one
+sequence: new cart, rejoicing, death, question, the ark sent into a private house), and
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]] (*yōšēḇ hakkərûḇîm* at its seven
+occurrences in the files checked).
+
+Revised: book [[2 Samuel]]; people [[David]], [[Abinadab (of Kiriath Jearim)]], [[Eleazar (son of Abinadab)]],
+[[Cherubim]]; places [[Kiriath Jearim]] (*Baale Judah* added as an alias), [[Zion]], [[Gath]], [[Baal Perazim]]; themes
+[[Holiness]], [[The Fear of God]], [[The Dwelling of God]], [[Blessing]], [[Praise and Song]], [[Names and Naming]],
+[[The Names of God]]; connections [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]] (6:8 now linked; David's
+*wayyiḥar*), [[Lest They Die - The Ark Carried and the Ark Looked Into]] (new section for 2 Samuel 6),
+[[Blessed for His Sake - Laban's House and Potiphar's]], and
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]]. Stale *not yet ingested* pointers
+to 2 Samuel 6:3–7 replaced with links on [[The Ark Returns to Israel]]. Also updated `wiki/books/index.md`, People Index
+A-E (one new, four revised), N-Z (two new), `wiki/places/index.md` (one new, three revised), `wiki/themes/index.md`
+(seven revised), Connections Index A-C (one revised), I-N (one new, one revised), T-Z (two new, one revised), and
+`wiki/index.md`. Frontmatter totals: 546 passages, 448 people, 648 places, 88 themes, 1042 connections; 14 books
+started, 13 complete.
+
+Judgment calls: the planned boundary 6:1–11 and title stand; 6:12 opens a new scene with the report of the blessing.
+*Baale Judah* is taken as Kiriath Jearim with Chronicles and entered there rather than given its own page; *the
+threshing floor of Nacon* is entered on [[Perez Uzzah]] rather than given a separate page. Uzzah and Ahio take the
+`(son of Abinadab)` qualifier because Chronicles has another Uzzah (1 Chronicles 6:29) and, as recalled, Benjamite
+Ahios; Obed-Edom takes `(the Gittite)` because Chronicles may distinguish a Levite of the name. *Ahio* is kept as a name
+with the WEB. Connection subtypes: `parallel`, `typology`, `idiom`. No contradiction against an existing wiki page needed
+flagging; the Abinadab page's *Later* note, written ahead from WEB checked at bible-api.com, now stands as a section
+sourced from stored WEB.
+
+Recorded, not resolved: the *from Baale Judah … from there* wording; whether Uzzah and Ahio are Eleazar's brothers or
+later sons of the house, and whether *Ahio* means *his brother*; *Nacon* as name or description (*Chidon* in
+Chronicles); what the oxen did (*šāmaṭ*); what *haššal* was; Samuel's silence against Chronicles' blame of the cart
+and the failure to seek Yahweh *according to the ordinance*; whether Obed-Edom was a Philistine of Gath or a Levite of
+Gath Rimmon, and whether he is Chronicles' Levite doorkeeper; the order of the ark journey and the Philistine battles
+(Chronicles places this first).
+
+Sources: 2 Samuel 6:1–11 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Chronicles 6:29; 13:1–14; 15:1–29; 16:37–38; 26:4–8; 2 Kings 19:15; Psalm 80:1; 99:1; Isaiah 37:16 checked at
+bible-api.com (`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`,
+`Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and `Isa`, checked 2026-12-01; occurrence
+claims cover those files only. The ancient versions' readings at 6:2–3, the scribal explanations of *šēm šēm* and of
+6:3–4, the sense of *šal*, and the alternatives for *Nacon* are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

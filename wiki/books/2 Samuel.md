@@ -179,6 +179,25 @@ Yahweh has gone out before you* (5:23–24). *David did so, as Yahweh commanded 
 [[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]], and
 [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]].
 
+[[Uzzah and the Ark]] (6:1–11) brings Israel's God toward the new capital, and stops short of it. *David again gathered
+together all the chosen men of Israel, thirty thousand* (6:1), the number who fell when the ark was taken at Aphek
+(1 Samuel 4:10), and goes to *Baale Judah*, [[Kiriath Jearim]], *to bring up from there God's ark, which is called by the
+Name, even the name of Yahweh of Armies who sits above the cherubim* (6:2), the title it bore on the way to Aphek
+(1 Samuel 4:4). They set it on *a new cart*, the Philistines' conveyance (1 Samuel 6:7), and bring it out of the house of
+[[Abinadab (of Kiriath Jearim)]], his sons [[Uzzah (son of Abinadab)]] and [[Ahio (son of Abinadab)]] driving (6:3–4),
+while David and all Israel *played before Yahweh* with every instrument (6:5). At *the threshing floor of Nacon* the oxen
+stumble, Uzzah takes hold of the ark, and *God struck him there for his error* (*ʿal-haššal*, a word found only here)
+(6:6–7). David is angry, *because Yahweh had broken out against Uzzah*, and names the place [[Perez Uzzah]] (6:8), a
+chapter after [[Baal Perazim]]; then he is afraid, *How could Yahweh's ark come to me?* (6:9), Beth Shemesh's question
+(1 Samuel 6:20). He will not take it into *David's city*, and turns it aside to the house of
+[[Obed-Edom (the Gittite)]], where it stays three months, and *Yahweh blessed Obed-Edom and all his house* (6:10–11).
+Samuel gives no reason but *his error*; Chronicles blames the cart and the failure to *seek him according to the
+ordinance* (1 Chronicles 15:13). See [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]],
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]],
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]], and
+[[Lest They Die - The Ark Carried and the Ark Looked Into]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -210,7 +229,7 @@ merge, or reorder them freely.
 - [x] [[David King over All Israel]] — 2 Samuel 5:1–5
 - [x] [[David Takes Jerusalem]] — 2 Samuel 5:6–16
 - [x] [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25
-- [ ] Uzzah and the Ark — 2 Samuel 6:1–11
+- [x] [[Uzzah and the Ark]] — 2 Samuel 6:1–11
 - [ ] The Ark Brought to the City of David — 2 Samuel 6:12–23
 - [ ] Yahweh's Covenant with David — 2 Samuel 7:1–17
 - [ ] David's Prayer Before Yahweh — 2 Samuel 7:18–29
