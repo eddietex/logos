@@ -30721,3 +30721,53 @@ WEB 1 Chronicles 2:15–16; 11:26; 12:8; 27:7; and Jeremiah 41:12 checked at bib
 Septuagint rendering of *Helkath Hazzurim* and minor homonyms of Asahel are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 3.1-5 — Sons Born to David in Hebron
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its sixth pericope, 2 Samuel 3:1–5, as
+[[Sons Born to David in Hebron]]: the war of the two houses summarized, *long war between Saul's house and David's
+house*, with *David grew stronger and stronger, but Saul's house grew weaker and weaker* (*hōlēḵ wəḥāzēq … hōləḵîm
+wəḏallîm*); then the six sons born at [[Hebron]], each by a different mother — [[Amnon]] of [[Ahinoam (of Jezreel)]],
+[[Chileab]] of [[Abigail (wife of David)]], [[Absalom]] of [[Maacah (daughter of Talmai)]], daughter of
+[[Talmai (king of Geshur)]], [[Adonijah]] of [[Haggith]], [[Shephatiah (son of David)]] of [[Abital]], and [[Ithream]] of
+[[Eglah]], *David's wife*. Book status now `in-progress` (6 / 43).
+
+Created: people [[Amnon]], [[Chileab]], [[Absalom]], [[Maacah (daughter of Talmai)]], [[Talmai (king of Geshur)]],
+[[Adonijah]], [[Haggith]], [[Shephatiah (son of David)]], [[Abital]], [[Ithream]], and [[Eglah]]; connections
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]] (the *hālaḵ* + second-word
+idiom of continuing growth, participle and infinitive forms; *hôlēḵ wəḥāzēq* only at Exodus 19:19 and 2 Samuel 3:1 in
+the files checked) and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]] (Chileab/Daniel; eleven
+Jerusalem names against thirteen; *Beeliada*).
+
+Revised: book [[2 Samuel]]; people [[David]], [[Saul]], [[Ahinoam (of Jezreel)]], [[Abigail (wife of David)]],
+[[Nabal]]; places [[Hebron]], [[Geshur]], [[Jezreel (Judah)]], [[Carmel (Judah)]]; themes [[War]],
+[[Kingship and Empire]], [[Marriage]], [[Birthright and the Firstborn]], [[Names and Naming]]. Also updated
+`wiki/books/index.md`, People Index A-E (six new, three revised), F-M (three new), N-Z (two new, two revised),
+`wiki/places/index.md` (four revised), `wiki/themes/index.md` (five revised), Connections Index D-H (two new), and
+`wiki/index.md`. Frontmatter totals: 539 passages, 438 people, 642 places, 88 themes, 1022 connections; 14 books
+started, 13 complete.
+
+Judgment calls: the planned boundary 3:1–5 and title stand (3:6 takes up 3:1's *war between Saul's house and David's
+house* to open Abner's quarrel). Every son and every new mother gets a page, though Chileab, Shephatiah, Ithream,
+Haggith, Abital, and Eglah are named nowhere else in Samuel–Kings. Qualifiers from the start: *Talmai (king of Geshur)*
+against the Anakite Talmai of Numbers 13:22 (covered by [[The Anakim]], no page of his own); *Maacah (daughter of
+Talmai)* against the many Maacahs and the kingdom [[Maacath]]; *Shephatiah (son of David)* against the later
+Shephatiahs. [[Amnon]], [[Absalom]], and [[Adonijah]] keep bare names (minor homonyms in 1 Chronicles 4:20 and
+2 Chronicles 17:8 noted on their pages). Chileab is filed under the 2 Samuel name with *Daniel* as an alias. No
+contradiction against an existing wiki page needed flagging. The passage page's `date_ingested` is 2026-12-01; the
+source checks were made on 2026-11-30, when the run began.
+
+Recorded, not resolved: Chileab or Daniel (3:3; 1 Chronicles 3:1); the order of the six wives; which Geshur (northern
+Geshur of 13:37 and 15:8 against the southern Geshurites of 1 Samuel 27:8); why Eglah alone is called *David's wife*,
+and the Eglah–Michal tradition; why Chileab, Shephatiah, and Ithream disappear; whether *Abishalom* (1 Kings 15:2) is
+Absalom.
+
+Sources: 2 Samuel 3:1–5 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 1:5–6; 2:15, 22; 15:2; 1 Chronicles 3:1–9; 11:9; 14:3–7; 2 Chronicles 17:12 checked at bible-api.com
+(`translation=web`), 2026-11-30; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`,
+`Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, and `2Chr`, checked 2026-11-30; occurrence claims cover
+those files only. Name meanings, the Septuagint reading of *Chileab*, and the Eglah–Michal tradition are recalled, not
+checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

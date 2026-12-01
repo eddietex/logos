@@ -80,6 +80,18 @@ trumpet to halt the pursuit, and both armies march all night back to Mahanaim an
 [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]], and
 [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]].
 
+[[Sons Born to David in Hebron]] (3:1–5) steps back from the field. *Now there was long war between Saul's house and David's house*, and
+it ran one way: *David grew stronger and stronger, but Saul's house grew weaker and weaker* (3:1), the Hebrew idiom of
+*going and growing* that is also the trumpet at Sinai and the boy Samuel (Exodus 19:19; 1 Samuel 2:26), and the word for
+*weaker* is *dal*, Hannah's *poor* raised from the dust (1 Samuel 2:8). Then six sons *born to David in Hebron*, each by a
+different mother: [[Amnon]] of [[Ahinoam (of Jezreel)]], [[Chileab]] of [[Abigail (wife of David)]] (*Daniel* in
+1 Chronicles 3:1), [[Absalom]] of [[Maacah (daughter of Talmai)]], daughter of the king of [[Geshur]], [[Adonijah]] of
+[[Haggith]], [[Shephatiah (son of David)]] of [[Abital]], and [[Ithream]] of [[Eglah]], *David's wife* (3:2–5). David came
+to Hebron with two wives (2:2); the list has six. Its first, third, and fourth names are the sons who will fight over
+his throne. See
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]] and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -104,7 +116,7 @@ merge, or reorder them freely.
 - [x] [[David Anointed King over Judah]] — 2 Samuel 2:1–7
 - [x] [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11
 - [x] [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–32
-- [ ] Sons Born to David in Hebron — 2 Samuel 3:1–5
+- [x] [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5
 - [ ] Abner Comes Over to David — 2 Samuel 3:6–21
 - [ ] Joab Murders Abner — 2 Samuel 3:22–39
 - [ ] The Murder of Ishbosheth — 2 Samuel 4:1–12
@@ -154,6 +166,8 @@ merge, or reorder them freely.
 - [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
 - [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31)
 - [[Brotherhood]] — Israel fighting *their brothers* (2:26–27), and the blood feud of Zeruiah's three sons (2:18–24)
+- [[Marriage]] — six wives at Hebron, among them a king's daughter from Geshur (3:2–5)
+- [[Birthright and the Firstborn]] — *his firstborn was Amnon*; the six heirs in order (3:2–5)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -165,6 +179,10 @@ merge, or reorder them freely.
 - [[Judah]] — *the men of Judah*, who anoint David king over *the house of Judah* (2:4)
 - [[Abner]] and [[Ishbosheth]] — Saul's captain and son at Mahanaim (2:8–29)
 - [[Joab]], [[Abishai]], and [[Asahel]] — *the three sons of Zeruiah*, fighting for David at Gibeon (2:13–32)
+- [[Amnon]], [[Chileab]], [[Absalom]], [[Adonijah]], [[Shephatiah (son of David)]], and [[Ithream]] — the six sons born
+  at Hebron (3:2–5)
+- [[Maacah (daughter of Talmai)]], [[Haggith]], [[Abital]], and [[Eglah]] — their four new mothers;
+  [[Talmai (king of Geshur)]], Maacah's father (3:3–5)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -173,3 +191,4 @@ merge, or reorder them freely.
 - [[Jabesh Gilead]] — whose men buried Saul, and to whom David sends (2:4–7)
 - [[Mahanaim]] — Ishbosheth's seat across the Jordan (2:8, 12, 29)
 - [[Gibeon]] — *the pool of Gibeon* and [[Helkath Hazzurim]], site of the first civil-war battle (2:12–24)
+- [[Geshur]] — the kingdom of Talmai, Absalom's grandfather (3:3)

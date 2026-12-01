@@ -1,0 +1,67 @@
+---
+type: connection
+subtype: verbal
+tags: [connection]
+---
+# Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10
+
+## Passages involved
+
+- [[Isaac in Gerar]] — **Genesis 26:13** — *The man grew great, and grew more and more until he became very great.*
+- [[Israel at Mount Sinai]] — **Exodus 19:19** — *When the sound of the trumpet grew louder and louder, Moses spoke, and
+  God answered him by a voice.*
+- [[The Sins of Eli's Sons]] — **1 Samuel 2:26** — *The child Samuel grew on, and increased in favor both with Yahweh, and
+  also with men.*
+- [[Jonathan's Attack at Michmash]] — **1 Samuel 14:19** — *the tumult that was in the camp of the Philistines went on
+  and increased*
+- [[Sons Born to David in Hebron]] — **2 Samuel 3:1** — *David grew stronger and stronger, but Saul's house grew weaker
+  and weaker.*
+- **2 Samuel 5:10** *(not yet ingested; stored WEB)* — *David grew greater and greater; for Yahweh, the God of Armies, was
+  with him.* Repeated at 1 Chronicles 11:9 (WEB checked).
+- **2 Samuel 15:12** *(not yet ingested; stored WEB)* — *The conspiracy was strong; for the people increased continually
+  with Absalom.*
+
+## Analysis
+
+**The idiom.** Hebrew says *kept growing* by putting *hālaḵ*, *go*, beside a second word joined by *and*: *going and
+great*, *going and strong*. It takes two forms. With the participle, *hōlēḵ* + *wə-* + adjective or participle; with the
+infinitive absolute, *wayyēleḵ hālôḵ* + *wə-* + a second infinitive (WLC):
+
+| verse | form | Hebrew | WEB |
+|---|---|---|---|
+| Genesis 26:13 | infinitive | *wayyēleḵ hālôḵ wəḡāḏēl* | *grew more and more* |
+| Exodus 19:19 | participle | *hôlēḵ wəḥāzēq məʾōḏ* | *grew louder and louder* |
+| 1 Samuel 2:26 | participle | *hōlēḵ wəḡāḏēl wāṭôḇ* | *grew on, and increased in favor* |
+| 1 Samuel 14:19 | infinitive | *wayyēleḵ hālôḵ wārāḇ* | *went on and increased* |
+| 2 Samuel 3:1 | participle ×2 | *hōlēḵ wəḥāzēq … hōləḵîm wəḏallîm* | *stronger and stronger … weaker and weaker* |
+| 2 Samuel 5:10 | infinitive | *wayyēleḵ dāwiḏ hālôḵ wəḡāḏôl* | *grew greater and greater* |
+| 2 Samuel 15:12 | participle | *hôlēḵ wārāḇ* | *increased continually* |
+
+In the WLC files checked (Genesis through 2 Chronicles), the same pattern also marks movement that simply continues —
+the waters *going and returning* (Genesis 8:3, 5), Abram *still going on toward the South* (12:9), the cows lowing as
+they went (1 Samuel 6:12), Goliath *came on and drew near* (17:41) — and 2 Chronicles 17:12 uses *hōlēḵ wəḡāḏēl* of
+Jehoshaphat. The list above keeps only the verses where something grows.
+
+**Two of David.** 2 Samuel 3:1 and 5:10 frame the war of the houses and the taking of Jerusalem. In 3:1 David is *going
+and strong* and Saul's house *going and poor* — *dal*, the word of Hannah's *He raises up the poor out of the dust*
+(1 Samuel 2:8). In 5:10, with Saul's house gone, David is *going and great*, and the narrator gives the reason he did
+not give at 3:1: *for Yahweh, the God of Armies, was with him*.
+
+**Exactly the same words.** *Hôlēḵ wəḥāzēq*, *going and strong*, occurs twice in the files checked: the trumpet at
+Sinai (Exodus 19:19) and David (2 Samuel 3:1). The narrator does not draw the comparison.
+
+**Samuel and David.** *Hōlēḵ wəḡāḏēl* is said of the boy Samuel while Eli's house goes down (1 Samuel 2:26, in the
+chapter of the man of God's oracle against it); *hōlēḵ wəḥāzēq* of David while Saul's house goes down (3:1). Both times
+one figure grows while a priestly or royal house falls. And Absalom's conspiracy grows the same way (15:12), at
+Hebron, the city where David's house had grown.
+
+## Significance
+
+A small idiom, but the books of Samuel use it at the turning points of their two transitions of power — Eli's house to
+Samuel, Saul's house to David — and again when David's own son turns the people against him. It records a process
+rather than an event: no battle decides the war of 3:1, and no single act makes David great in 5:10.
+
+Sources: stored WEB Genesis 8:3, 5; 12:9; 26:13; Exodus 19:19; 1 Samuel 2:8, 26; 6:12; 14:19; 17:41; 2 Samuel 3:1; 5:10;
+15:12. WEB 1 Chronicles 11:9; 2 Chronicles 17:12 checked at bible-api.com (`translation=web`), 2026-11-30; not stored.
+Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`,
+`Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, and `2Chr`, checked 2026-11-30; occurrence claims cover those files only.

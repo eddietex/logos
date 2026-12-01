@@ -6,6 +6,18 @@ tags: [theme]
 
 ## Definition / overview
 
+### *His firstborn was Amnon* — 2 Samuel 3:2–5
+
+*Bəḵōrô ʾamnôn*, *his firstborn, Amnon* (3:2, WLC), then *his second*, *the third*, and on to *the sixth*: the list ranks
+David's sons by birth, each by a different mother. Rank by birth does not decide the throne. [[Amnon]] the firstborn is
+killed by [[Absalom]] the third (13); Absalom dies in revolt (18); [[Adonijah]], the fourth, claims the kingdom as the
+eldest living, *born after Absalom* (1 Kings 1:5–6, WEB checked), and loses it to Solomon, a younger son born in
+Jerusalem, *for it was his from Yahweh* (2:15). David himself was the youngest of Jesse's sons (1 Samuel 16:11). See
+[[Sons Born to David in Hebron]].
+
+Source: stored WEB 1 Samuel 16:11; 2 Samuel 3:2–5. WEB 1 Kings 1:5–6; 2:15 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### No inheritance for the son of another woman — Judges 11:2
 
 *You will not inherit in our father's house, for you are the son of another woman* (11:2, *lōʾ-tinḥal*,
@@ -188,6 +200,7 @@ The word *ʾaḏmônî*, *ruddy*, used of David here, is used at Genesis 25:25 o
 16:6–13; 17:13. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
 - [[Samuel Anoints David]] — 1 Samuel 16:6–13; the firstborn rejected, the youngest anointed.
 
 - [[Jephthah Called from Tob]] — Judges 11:2; *You will not inherit in our father's house*.

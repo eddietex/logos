@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### Six wives at Hebron — 2 Samuel 3:2–5
+
+David went up to Hebron *with his two wives* (2:2); the list of sons born there names six mothers: [[Ahinoam (of Jezreel)]],
+[[Abigail (wife of David)]], [[Maacah (daughter of Talmai)]], [[Haggith]], [[Abital]], and [[Eglah]] (3:2–5). None of the
+four new marriages is narrated. Maacah is *the daughter of Talmai king of Geshur*, the only mother in the list given a
+father, and he a foreign king; Abigail is still *the wife of Nabal the Carmelite*; Eglah alone is called *David's wife*.
+The law of the king, *He shall not multiply wives to himself* (Deuteronomy 17:17), is not cited. See [[Sons Born to David in Hebron]].
+
+Source: stored WEB Deuteronomy 17:17; 2 Samuel 2:2; 3:2–5.
+
 ### Households and David's two wives at Gath — 1 Samuel 27:3
 
 Crossing into Philistia, [[David]] and his six hundred men settle with [[Achish (son of Maoch)]] at [[Gath]], *every
@@ -645,6 +655,7 @@ Rachel, too, sided with her husband against her father with the teraphim (Genesi
 [[Michal Helps David Escape]]. Source: stored WEB Genesis 31:14–35; 1 Samuel 18:21; 19:11–17; 25:44.
 
 ## Key passages
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; six mothers of David's six Hebron sons, four of them new, one a king's daughter.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *every man with his household*, and David with his two
   wives, Ahinoam and Abigail.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 39–44; David marries Abigail and Ahinoam of Jezreel (first narrated

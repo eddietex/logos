@@ -54,6 +54,8 @@ the two. See [[David Anointed King over Judah]]. Source: stored WEB Joshua 14:13
 - Struck by Yahweh about ten days later and dies — 25:38.
 
 ## Appears in
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:3; deceased, named in Abigail's designation (*the wife of Nabal the
+  Carmelite*) as she bears Chileab.
 - [[David Anointed King over Judah]] — 2 Samuel 2:2; deceased, named in Abigail's designation (*the wife of Nabal the
   Carmelite*); his widow goes up to Hebron, Caleb's city.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5; deceased, named in Abigail's designation (*the wife of Nabal the Carmelite*).

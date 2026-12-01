@@ -588,7 +588,28 @@ See [[The Battle at the Pool of Gibeon]].
 
 Source: stored WEB 2 Samuel 2:13–32. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Stronger and stronger*, and six sons — 2 Samuel 3:1–5
+
+*Now there was long war between Saul's house and David's house. David grew stronger and stronger, but Saul's house grew
+weaker and weaker* (3:1; WLC *wəḏāwiḏ hōlēḵ wəḥāzēq*). The war is between *houses*, and David is set against a house:
+one man growing, a dynasty dwindling (*dallîm*, plural, the word for *poor*). The idiom returns at 5:10, *David grew
+greater and greater*, with its reason, *for Yahweh, the God of Armies, was with him* (stored WEB; not yet ingested).
+See [[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
+
+Then his own house: *Sons were born to David in Hebron* (3:2), six, each by a different mother — [[Amnon]] of
+[[Ahinoam (of Jezreel)]], [[Chileab]] of [[Abigail (wife of David)]], [[Absalom]] of [[Maacah (daughter of Talmai)]],
+[[Adonijah]] of [[Haggith]], [[Shephatiah (son of David)]] of [[Abital]], [[Ithream]] of [[Eglah]] (3:2–5). He went up
+to Hebron *with his two wives* (2:2); four more marriages are implied and none is narrated, among them a king's
+daughter from [[Geshur]]. The law of the king forbids him to *multiply wives* (Deuteronomy 17:17); the narrator does not
+cite it. See [[Sons Born to David in Hebron]] and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+
+Source: stored WEB Deuteronomy 17:17; 2 Samuel 2:2; 3:1–5; 5:10. WEB 1 Chronicles 3:1–4 checked at bible-api.com
+(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
+- 2 Samuel 3:1–5 — *grew stronger and stronger* in the long war with Saul's house; six sons born to him at Hebron by
+  six mothers. [[Sons Born to David in Hebron]]
 - 2 Samuel 2:13–32 — absent from the field while Joab and *David's servants* defeat Abner and Israel at the pool of
   Gibeon, losing nineteen men and Asahel to 360 of Israel's dead, and returning to Hebron at daybreak.
   [[The Battle at the Pool of Gibeon]]
@@ -673,6 +694,8 @@ Source: stored WEB 2 Samuel 2:13–32. Hebrew WLC (OpenScriptures morphhb), 2026
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5; *David grew stronger and stronger*; Amnon, Chileab, Absalom, Adonijah,
+  Shephatiah, and Ithream born to him at Hebron.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 15, 17, 30–31; not present; *David's servants* defeat Abner
   and Israel under Joab, losing nineteen men and Asahel.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:10–11; *the house of Judah followed David*; seven years and six months in Hebron.
@@ -743,6 +766,10 @@ Source: stored WEB 2 Samuel 2:13–32. Hebrew WLC (OpenScriptures morphhb), 2026
 - [[Asahel]] — David's nephew (1 Chronicles 2:15–16), killed by Abner at Gibeon and buried in Bethlehem (2 Samuel 2:18–23, 32)
 - [[Abigail (wife of David)]] — Nabal's widow, whose speech keeps David from bloodguilt and whom he marries (25:23–42)
 - [[Ahinoam (of Jezreel)]] — taken as wife alongside Abigail (25:43)
+- [[Amnon]], [[Chileab]], [[Absalom]], [[Adonijah]], [[Shephatiah (son of David)]], and [[Ithream]] — his six sons born
+  at Hebron (2 Samuel 3:2–5)
+- [[Maacah (daughter of Talmai)]], [[Haggith]], [[Abital]], and [[Eglah]] — the mothers of his third through sixth sons
+  (2 Samuel 3:3–5); [[Talmai (king of Geshur)]], his father-in-law (3:3)
 - [[Nabal]] — wealthy Calebite who insults his messengers and is struck by Yahweh (25:2–39)
 - [[Palti (son of Laish)]] — man of Gallim to whom Saul gives Michal (25:44)
 - [[The Ziphites]] — men of his own tribe who offer to deliver him up to Saul (23:19–20)

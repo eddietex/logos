@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Chileab* and *Daniel* — 2 Samuel 3:3
+
+Abigail's son is *Kilʾāḇ* in 2 Samuel 3:3 and *Dāniyyēʾl* in 1 Chronicles 3:1 (WLC; WEB checked); the text does not
+say why. The same list names a king *Talmai* (3:3), the name of an Anakite of Hebron (Numbers 13:22), and two sons
+whose names end in the divine *-yâ* (*Adonijah*, *Shephatiah*). See [[Sons Born to David in Hebron]],
+[[Chileab]], and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+
+Source: stored WEB Numbers 13:22; 2 Samuel 3:2–5. WEB 1 Chronicles 3:1 checked at bible-api.com (`translation=web`),
+2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### *Helkath Hazzurim* — 2 Samuel 2:16
 
 After twelve champions of Benjamin and twelve of David's servants seize one another by the head, drive their swords
@@ -508,6 +519,7 @@ Source: stored WEB Judges 6:32; 2 Samuel 2:8; 4:4; 11:21. WEB 1 Chronicles 8:33;
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Chileab*, called *Daniel* in 1 Chronicles 3:1.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:16; *therefore that place in Gibeon was called Helkath Hazzurim*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; *Ishbosheth*, *man of shame*, and *Eshbaal* in Chronicles.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:25; *as his name is, so is he. Nabal is his name, and folly is with him*.

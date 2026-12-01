@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### *Sons were born to David in Hebron* — 2 Samuel 3:2–5
+
+The list of David's first six sons opens and closes on the city: *Sons were born to David in Hebron* (3:2) … *These were
+born to David in Hebron* (3:5; *bəḥeḇrôn* both times, WLC). [[Amnon]], [[Chileab]], [[Absalom]], [[Adonijah]],
+[[Shephatiah (son of David)]], and [[Ithream]] are all born here during the seven years and six months of 2:11.
+Absalom, born here, will be made king here against his father (15:7–10, stored WEB; not yet ingested). The grandson of
+*Talmai king of Geshur* is born in the city where the Anakite *Talmai* once lived (Numbers 13:22); the text does not
+connect them. See [[Sons Born to David in Hebron]] and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+
+Source: stored WEB Numbers 13:22; 2 Samuel 2:11; 3:2–5; 15:7–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Daybreak after Gibeon — 2 Samuel 2:32
 
 After burying [[Asahel]] in Bethlehem, *Joab and his men went all night, and the day broke on them at Hebron*
@@ -165,6 +177,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:2, 5; David's six sons born here, the first and last word of the list.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; *the day broke on them at Hebron* after Joab and his men bury
   Asahel and march all night.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:11; David king there over Judah seven years and six months.

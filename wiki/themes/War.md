@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Long war between Saul's house and David's house* — 2 Samuel 3:1
+
+After Gibeon the narrator gives the rest of the civil war in one sentence: *Now there was long war between Saul's house
+and David's house* (*hammilḥāmâ ʾărukkâ*, WLC). No battle is told; the war is measured by its direction, *David grew
+stronger and stronger, but Saul's house grew weaker and weaker*. The sides are *houses*, not peoples, and the next
+verses list the sons of one of them. See [[Sons Born to David in Hebron]] and
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
+
+Source: stored WEB 2 Samuel 3:1. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Civil war opens at the pool of Gibeon — 2 Samuel 2:12–31
 
 The first pitched battle between the two houses is fought without either king on the field. [[Abner]] and [[Joab]] meet
@@ -1183,6 +1193,7 @@ sum up what follows: *long war between Saul's house and David's house* (stored W
 [[Ishbosheth Made King over Israel]]. Source: stored WEB 2 Samuel 2:8–11; 3:1.
 
 ## Key passages
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:1; *long war between Saul's house and David's house*, summarized, not narrated.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–31; the twelve-on-twelve *play* at Helkath Hazzurim, Asahel's
   pursuit and death, *Shall the sword devour forever?*, Joab's trumpet, and 360 to 20 dead.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11; the two kingdoms whose war follows.

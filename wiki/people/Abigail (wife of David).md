@@ -7,6 +7,17 @@ tags: [person]
 
 ## Overview
 
+### Mother of Chileab — 2 Samuel 3:3
+
+*And his second, Chileab, of Abigail the wife of Nabal the Carmelite* (3:3). She bears David's second son,
+[[Chileab]], at Hebron, and is still named by her dead first husband (the Ketiv spells her name *ʾăḇîḡal*, WLC).
+1 Chronicles 3:1 names the son *Daniel* and her *Abigail the Carmelitess* (WEB checked), without Nabal. See
+[[Sons Born to David in Hebron]] and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+
+Source: stored WEB 2 Samuel 3:3. WEB 1 Chronicles 3:1 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew
+WLC (OpenScriptures morphhb), 2026-11-30.
+
 ### Up to Hebron — 2 Samuel 2:2
 
 *So David went up there with his two wives, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite* (2:2).
@@ -88,9 +99,10 @@ morphhb), 2026-11-30.
   [[David Among the Philistines at Ziklag]].
 - Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18, [[David Recovers the Captives of Ziklag]].
 - Goes up with David to Hebron — 2 Samuel 2:2, [[David Anointed King over Judah]].
-- Bears David's second son, Chileab / Daniel — 2 Samuel 3:3; 1 Chronicles 3:1 *(not yet ingested)*.
+- Bears David's second son, Chileab (*Daniel* in 1 Chronicles 3:1) — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 
 ## Appears in
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Abigail the wife of Nabal the Carmelite*, mother of Chileab.
 - [[David Anointed King over Judah]] — 2 Samuel 2:2; *Abigail the wife of Nabal the Carmelite*, goes up with David to Hebron.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5, 18; *Abigail the wife of Nabal the Carmelite*, taken captive and rescued.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *Abigail the Carmelitess, Nabal's wife*, living with David
@@ -102,6 +114,7 @@ morphhb), 2026-11-30.
 - [[Nabal]] — her first husband, whose household she saves from David's sword (25:3, 14–38)
 - [[David]] — whom she restrains from bloodguilt and later marries (25:23–42)
 - [[Ahinoam (of Jezreel)]] — David's other wife taken alongside her (25:43)
+- [[Chileab]] — her son by David (2 Samuel 3:3)
 - [[David's Men]] — to whom she brings *this blessing* and whose feet she offers to wash (25:27, 41)
 - [[Samuel]] — whose death opens the chapter and whose prophetic voice for David's future Abigail echoes (25:1, 28–30)
 

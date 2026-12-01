@@ -32,7 +32,16 @@ Later notices remember her as *Abigail the wife of Nabal the Carmelite* (27:3; 3
 Source: stored WEB 1 Samuel 25:2, 5, 7, 40; 27:3; 30:5. 2 Samuel 2:2; 3:3 checked at bible-api.com (`translation=web`),
 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Nabal the Carmelite*, again — 2 Samuel 3:3
+
+*His second, Chileab, of Abigail the wife of Nabal the Carmelite* (3:3; *hakkarməlî*, WLC). The town survives in the dead
+husband's gentilic as Abigail bears David's son at Hebron; 1 Chronicles 3:1 gives it to her instead, *Abigail the
+Carmelitess* (WEB checked). See [[Abigail (wife of David)]] and [[Sons Born to David in Hebron]].
+
+Source: stored WEB 2 Samuel 3:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30. WEB 1 Chronicles 3:1 checked at bible-api.com (`translation=web`), 2026-11-30.
+
 ## Appears in
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Abigail the wife of Nabal the Carmelite*, mother of Chileab.
 - [[David Anointed King over Judah]] — 2 Samuel 2:2; *Abigail the wife of Nabal the Carmelite* goes up with David to Hebron.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:2, 5, 7, 40; Nabal's shearing and possessions; where David's servants
   fetch Abigail.

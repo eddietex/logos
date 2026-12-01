@@ -1,0 +1,71 @@
+---
+type: connection
+subtype: parallel
+tags: [connection]
+---
+# David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7
+
+## Passages involved
+
+- [[Sons Born to David in Hebron]] — **2 Samuel 3:2–5** — six sons born in Hebron, each with his mother.
+- **2 Samuel 5:13–16** *(not yet ingested; stored WEB)* — *David took more concubines and wives for himself out of
+  Jerusalem … These are the names of those who were born to him in Jerusalem* — eleven names.
+- **1 Chronicles 3:1–9** *(not yet ingested; WEB checked)* — both groups together: six in Hebron, *four, of Bathshua the
+  daughter of Ammiel*, then nine more; *besides the sons of the concubines; and Tamar was their sister*.
+- **1 Chronicles 14:3–7** *(not yet ingested; WEB checked)* — the Jerusalem sons again, thirteen names.
+
+## Analysis
+
+**The Hebron sons (2 Samuel 3:2–5; 1 Chronicles 3:1–4).** The two lists agree on order, mothers, and five of six names
+(WEB; WLC):
+
+| | 2 Samuel 3 | 1 Chronicles 3 | mother |
+|---|---|---|---|
+| 1 | Amnon | Amnon | Ahinoam *the Jezreelitess* |
+| 2 | **Chileab** (*kilʾāḇ*) | **Daniel** (*dāniyyēʾl*) | Abigail — *the wife of Nabal the Carmelite* / *the Carmelitess* |
+| 3 | Absalom | Absalom | Maacah daughter of Talmai king of Geshur |
+| 4 | Adonijah | Adonijah | Haggith |
+| 5 | Shephatiah | Shephatiah | Abital |
+| 6 | Ithream | Ithream | Eglah — *David's wife* / *his wife* |
+
+Chronicles drops Nabal from Abigail's name and adds the sum, *six were born to him in Hebron*, with David's reign there,
+*seven years and six months* (1 Chronicles 3:4), the figure of 2 Samuel 2:11 and 5:5 (see
+[[The Number of the Days - David at Ziklag and at Hebron]]).
+
+**The Jerusalem sons (2 Samuel 5:14–16; 1 Chronicles 3:5–8; 14:4–7).** Recorded here ahead of their ingest:
+
+| 2 Samuel 5 | 1 Chronicles 3 | 1 Chronicles 14 |
+|---|---|---|
+| Shammua | Shimea | Shammua |
+| Shobab | Shobab | Shobab |
+| Nathan | Nathan | Nathan |
+| Solomon | Solomon | Solomon |
+| Ibhar | Ibhar | Ibhar |
+| Elishua | Elishama | Elishua |
+| — | Eliphelet | Elpelet |
+| — | Nogah | Nogah |
+| Nepheg | Nepheg | Nepheg |
+| Japhia | Japhia | Japhia |
+| Elishama | Elishama | Elishama |
+| Eliada | Eliada | Beeliada |
+| Eliphelet | Eliphelet | Eliphelet |
+
+2 Samuel has eleven names; both Chronicles lists have thirteen, adding an Eliphelet/Elpelet and Nogah. 1 Chronicles 3
+gives the first four a mother, *Bathshua the daughter of Ammiel* (3:5), the woman 2 Samuel calls *Bathsheba, the daughter
+of Eliam* (11:3, stored WEB). 1 Chronicles 14:7 has *Beeliada* where the others have *Eliada*, *bəʿelyāḏāʿ*, *baʿal* where
+they have *ʾēl* (WLC; compare *Ishbosheth* and *Eshbaal*, [[Ishbosheth]]).
+
+**What the lists leave out.** None of them names a daughter except Tamar (1 Chronicles 3:9), and none names the sons of
+the concubines. Michal has no son (2 Samuel 6:23).
+
+## Significance
+
+2 Samuel splits David's sons into two lists and sets them at two moments: the Hebron sons while Saul's house is still
+standing (3:1), the Jerusalem sons once David has taken the city (5:13). The first list names the men who will contend
+for the throne — Amnon, Absalom, Adonijah — and the second names the one who will hold it, fourth of Bathsheba's
+sons. Chronicles joins the two into one genealogy of the royal line. The differences in names are recorded here and
+not resolved.
+
+Sources: stored WEB 2 Samuel 2:11; 3:2–5; 5:5, 13–16; 6:23; 11:3. WEB 1 Chronicles 3:1–9; 14:3–7 checked at
+bible-api.com (`translation=web`), 2026-11-30; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
+morphhb), files `2Sam` and `1Chr`, checked 2026-11-30.

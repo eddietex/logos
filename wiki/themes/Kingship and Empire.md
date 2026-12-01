@@ -6,6 +6,20 @@ tags: [theme]
 
 ## Definition / overview
 
+### Two houses, and the heirs of one — 2 Samuel 3:1–5
+
+*Saul's house* and *David's house* (3:1): kingship is now dynastic on both sides, and the war is between families. The
+one grows, *hōlēḵ wəḥāzēq*, the other dwindles, *dallîm* (WLC), with the word for *poor* that Hannah's song set beside
+*the throne of glory* (1 Samuel 2:8). Then the narrator lists the heirs: six sons born at Hebron, in order, three of
+whom — Amnon, Absalom, Adonijah — will die in or over the struggle for David's throne (2 Samuel 13–1 Kings 2, not yet
+ingested). Six wives where David came with two (2:2) is also the first sign of the king who *multiplies wives*
+(Deuteronomy 17:17), though the narrator makes no comment. See [[Sons Born to David in Hebron]],
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]], and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+
+Source: stored WEB Deuteronomy 17:17; 1 Samuel 2:8; 2 Samuel 2:2; 3:1–5. Hebrew WLC (OpenScriptures morphhb),
+2026-11-30.
+
 ### *King over the house of Judah* — 2 Samuel 2:1–7
 
 *The men of Judah came, and there they anointed David king over the house of Judah* (2:4). It is the first time in the
@@ -960,6 +974,7 @@ yet ingested). See [[Ishbosheth Made King over Israel]],
 8:22; 11:15; 12:1; 13:1; 15:11, 35; 2 Samuel 2:8–11; 5:4. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5; Saul's house weaker, David's stronger; the six heirs born at Hebron.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11; Abner makes Ishbosheth king over Israel; Judah follows David; two kings.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:10, 14, 16; Saul's crown and bracelet brought to David; *Yahweh's anointed*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:26–31; gifts of plunder to the elders of Judah, ending at Hebron.

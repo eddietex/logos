@@ -686,6 +686,16 @@ the son of Saul* march to Gibeon, and *twelve for Benjamin and for Ishbosheth th
 
 Source: stored WEB 2 Samuel 2:12, 15.
 
+### *Saul's house grew weaker and weaker* — 2 Samuel 3:1
+
+*Now there was long war between Saul's house and David's house. David grew stronger and stronger, but Saul's house grew
+weaker and weaker* (3:1). *Bêṯ šāʾûl*, *the house of Saul*, is now the subject: the dead king's dynasty, its verbs
+plural, *hōləḵîm wəḏallîm*, *going and poor* (WLC), with *dal*, the word Hannah's song used for the poor Yahweh raises
+*to make them sit with princes* (1 Samuel 2:8). See [[Sons Born to David in Hebron]] and
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
+
+Source: stored WEB 1 Samuel 2:8; 2 Samuel 3:1. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -781,9 +791,11 @@ Source: stored WEB 2 Samuel 2:12, 15.
   [[David Anointed King over Judah]].
 - His son Ishbosheth made king over Israel by Abner at Mahanaim; given Saul's *two years* — 2 Samuel 2:8–10,
   [[Ishbosheth Made King over Israel]].
+- His house *grew weaker and weaker* in the long war with David's — 2 Samuel 3:1, [[Sons Born to David in Hebron]].
 
 
 ## Appears in
+- [[Sons Born to David in Hebron]] — 2 Samuel 3:1; dead; *Saul's house grew weaker and weaker*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 15; dead; named in *Ishbosheth the son of Saul*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8, 10; dead; *captain of Saul's army*, *Ishbosheth the son of Saul*.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–7; dead; buried by the men of Jabesh Gilead; *your lord*.
