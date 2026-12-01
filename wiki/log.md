@@ -30938,3 +30938,60 @@ only. The Greek reading of 4:6, the Gibeonite explanation of the Beerothites' fl
 Rechab, Baanah, and Rimmon, 2 Kings 6:12; 10:6, 9, and 2 Samuel 16:3; 19:29 are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 5.1-5 — David King over All Israel
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its tenth pericope, 2 Samuel 5:1–5, as
+[[David King over All Israel]]: *all the tribes of Israel* come to David at [[Hebron]] with three reasons, *we are your
+bone and your flesh*, *when Saul was king over us, it was you who led Israel out and in* (the hiphil pair of Numbers
+27:17, and nowhere else with people as object in the files checked), and a word of Yahweh no earlier scene narrates,
+*You will be shepherd of my people Israel, and you will be prince over Israel* (*nāḡîḏ*, Abigail's title at 1 Samuel
+25:30); *all the elders of Israel* come *to the king*, *king David made a covenant with them in Hebron before Yahweh*,
+and *they anointed David king over Israel*; the regnal formula, *thirty years old … forty years*, divided into seven
+years and six months over Judah and thirty-three *over all Israel and Judah* in [[Jerusalem]], named before it is taken.
+Book status now `in-progress` (10 / 43).
+
+Created: connections [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] (the Chronicles parallel; *all
+Israel* for *all the tribes*, no *over us*, and *according to Yahweh's word by Samuel*),
+[[Prince over My People - Nagid from Saul to Hezekiah]] (all eleven *nāḡîḏ* in Samuel and Kings; Yahweh's title against
+the people's *meleḵ*), and [[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]] (*kāraṯ bərîṯ
+lip̄nê yhwh* only at Horesh, Hebron, and Josiah's pillar, with 1 Chronicles 11:3; Abner's promised covenant reversed in
+its subject).
+
+Revised: book [[2 Samuel]]; people [[David]], [[Saul]], [[Abner]] (not named in 5:1–5; a section on his canvass of the
+elders answered), [[Judah]]; places [[Hebron]], [[Jerusalem]]; themes [[Kingship and Empire]], [[Covenant]],
+[[Brotherhood]], [[Call and Election]]; connections
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]],
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]] (Joseph and the Levites at thirty; Joash's
+*forty years he reigned*), [[The Number of the Days - David at Ziklag and at Hebron]] (forty and a half against forty;
+1 Kings 2:11 drops the months), [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]] (2 Samuel
+19:12–13 added), [[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]] (*rāʿâ* with *my
+people* only at 5:2 and 7:7), [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]] (new section on
+5:2), and [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Stale *not yet ingested* pointers to 2 Samuel
+5:1–5 replaced with links on [[The Murder of Ishbosheth]], [[Abner Comes Over to David]],
+[[David Anointed King over Judah]] (three places), [[Ishbosheth Made King over Israel]], and
+[[Abimelech Made King at Shechem]], and in the prose of [[David]] and [[Covenant]]. Also updated `wiki/books/index.md`,
+People Index A-E (two revised), F-M (one revised), N-Z (one revised), `wiki/places/index.md` (two revised),
+`wiki/themes/index.md` (four revised), Connections Index A-C (two new, one revised), I-N (two revised), O-S (one new, one
+revised), T-Z (three revised), and `wiki/index.md`. Frontmatter totals: 543 passages, 443 people, 645 places, 88
+themes, 1032 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 5:1–5 and title stand (5:1 turns from Ishbosheth's burial to the tribes; 5:6 turns to
+Jerusalem). No new person or place page: the tribes and the elders of Israel are collective, and the Jebusites wait for
+5:6. Abner gets a section and an *Appears in* entry although he is not named, because the scene fulfils his 3:17–21
+canvass; marked as such on his page. Abimelech Made King at Shechem's source note now links 2 Samuel 5:1–3 and keeps 2
+Kings as not yet ingested. No contradiction against an existing wiki page needed flagging.
+
+Recorded, not resolved: when Yahweh spoke the word quoted at 5:2 (no narrated occasion; Chronicles says *by Samuel*);
+whether the tribes (5:1) and the elders (5:3) are one arrival or two; the covenant's terms; what *before Yahweh* consisted
+of at Hebron; *forty years* (5:4) against forty and a half (5:5), and *seven years* in 1 Kings 2:11 and 1 Chronicles
+29:27; how Ishbosheth's two years fit; David's age at earlier points.
+
+Sources: 2 Samuel 5:1–5 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 1:35; 2:11; 12:16; 14:7–11; 16:2–4; 2 Kings 11:17, 21; 20:5; 23:2–4; 1 Chronicles 3:4; 10:14; 11:1–3; 12:38;
+29:26–27 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures morphhb), files
+`Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; occurrence
+claims cover those files only. Whether Chronicles narrates Samuel's anointing of David, and the extent of Josiah's purge
+beyond 2 Kings 23:4, are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

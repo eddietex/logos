@@ -215,7 +215,8 @@ killing his seventy brothers*. See [[The Fall of Abimelech]].
 - [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]].
 - [[Jotham's Fable]] and [[The Fall of Abimelech]] — Judges 9:7–21, 22–57; Jotham's fable and curse, and God's repayment.
 - Judges 11:3 — Jephthah's *ʾănāšîm rêqîm* (stored WEB; not yet ingested).
-- 2 Samuel 5:1–3; 2 Kings 10:1–7; 11:1–2 — WEB checked at bible-api.com; not yet ingested.
+- 2 Samuel 5:1–3 ([[David King over All Israel]]); 2 Kings 10:1–7; 11:1–2 — WEB checked at bible-api.com; 2 Kings not yet
+  ingested.
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:9) — Abner *made him king*; the causative of *mālaḵ* with one man as subject
 
 ## Notes

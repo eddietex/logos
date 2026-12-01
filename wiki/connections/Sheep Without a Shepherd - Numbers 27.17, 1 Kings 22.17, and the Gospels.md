@@ -81,3 +81,15 @@ In [[Joab Murders Abner]] Joab tells David that Abner *came to deceive you, and 
 and to know all that you do* (*môṣāʾăḵā … mōḇāʾeḵā*, 3:25, WLC; Ketiv *məḇôʾeḵā*). The phrase that named David's fitness
 to lead (1 Samuel 18:13, 16) and his service with Achish (29:6) is here the thing an enemy would want to learn. Source:
 stored WEB 1 Samuel 18:13, 16; 29:6; 2 Samuel 3:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 2 Samuel 5:2 — *it was you who led Israel out and in*
+
+In [[David King over All Israel]] the tribes give David's record as their second reason: *when Saul was king over us, it
+was you who led Israel out and in* (*ʾattâ hāyîṯā hammôṣîʾ wəhammēḇîʾ ʾeṯ-yiśrāʾēl*, 5:2, WLC Qere). These are the
+causative (hiphil) forms, *the one who brought out and brought in*, and in the WLC files checked (Genesis through 2 Kings,
+Ruth, and 1 Chronicles) the pair with people as its object occurs only in Moses' prayer, *who may lead them out, and who
+may bring them in* (*yôṣîʾēm … yəḇîʾēm*, Numbers 27:17), and here, with 1 Chronicles 11:2. Moses' sentence ends *that the
+congregation of Yahweh may not be as sheep which have no shepherd*; the tribes' next sentence is Yahweh's word, *You will
+be shepherd of my people Israel*. The simple forms of 1 Samuel 18:13, 16 described David's own going out and coming in;
+5:2 says he took Israel with him. Source: stored WEB Numbers 27:17; 1 Samuel 18:13, 16; 2 Samuel 5:2. WEB 1 Chronicles
+11:2 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

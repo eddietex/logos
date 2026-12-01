@@ -6,14 +6,27 @@ tags: [theme]
 
 ## Definition / overview
 
+### *King David made a covenant with them … before Yahweh* — 2 Samuel 5:3
+
+The covenant Abner promised, *that they may make a covenant with you* (3:21), is made at Hebron with its subject reversed:
+*wayyiḵrōṯ lāhem hammeleḵ dāwiḏ bərîṯ*, *the king, David, cut a covenant for them* (5:3, WLC). It is made *before
+Yahweh*, a phrase used with *kāraṯ bərîṯ* in the WLC files checked only at Horesh (1 Samuel 23:18), here, and at
+Josiah's covenant (2 Kings 23:3), with 1 Chronicles 11:3. Its terms are not recorded. It comes between the elders'
+arrival and the anointing, so that David is bound to the elders before they make him king. See
+[[David King over All Israel]] and
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]].
+
+Source: stored WEB 1 Samuel 23:18; 2 Samuel 3:21; 5:3. WEB 2 Kings 23:3 checked at bible-api.com, 2026-12-01. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Make your covenant with me* — 2 Samuel 3:12–21
 
 *Kāraṯ bərîṯ*, *cut a covenant*, three times in one negotiation (WLC): [[Abner]] offers it, *Make your alliance with me*
 (*kārəṯâ ḇərîṯəḵā ʾittî*, 3:12); [[David]] accepts, *I will make a treaty with you*, with one condition, the return of
 [[Michal]] (3:13); and Abner promises that *all Israel* will *make a covenant with you* (3:21). The first two are between
 two men, a captain and a king, and no oath *before Yahweh* is reported for them, unlike Jonathan's covenants (1 Samuel
-23:18). The third is made at 5:3, *before Yahweh*, with Abner dead (stored WEB; not yet ingested). See
-[[Abner Comes Over to David]].
+23:18). The third is made at 5:3, *before Yahweh*, with Abner dead. See
+[[Abner Comes Over to David]] and [[David King over All Israel]].
 
 Source: stored WEB 1 Samuel 23:18; 2 Samuel 3:12–21; 5:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
@@ -740,6 +753,7 @@ Jonathan's son Mephibosheth (2 Samuel 9; 21:7, recalled, not checked). See [[Jon
 
 ## Key passages
 
+- [[David King over All Israel]] — 2 Samuel 5:3; *king David made a covenant with them in Hebron before Yahweh*, then the anointing.
 - [[Abner Comes Over to David]] — 2 Samuel 3:12–13, 21; *kāraṯ bərîṯ* three times: Abner's offer, David's acceptance, and the covenant promised with all Israel.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–18; the third covenant, *before Yahweh*, after *you will be king over Israel, and I will be next to you*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:8, 14–17, 23, 42; *a covenant of Yahweh*, made *with David's house*, binding *my offspring and your offspring, forever*.

@@ -164,6 +164,16 @@ Source: stored WEB 2 Samuel 2:23; 3:21–39; 4:12. WEB 1 Kings 2:5, 32 checked a
 3:32 and here in the files checked, WLC). See [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 3:27, 32; 4:1,
 6, 12. Hebrew WLC, 2026-12-01.
 
+### His canvass answered — 2 Samuel 5:1–3
+
+Abner is not named in [[David King over All Israel]], but the scene is the one he arranged. He had *communication with the
+elders of Israel*, telling them *In times past, you sought for David to be king over you* (3:17), and promised David
+*I will … gather all Israel to my lord the king, that they may make a covenant with you* (3:21). At 5:1–3 *all the tribes
+of Israel* come to Hebron using his idiom, *gam-ʾeṯmôl gam-šilšôm*, *in times past* (WLC), and *all the elders of Israel*
+come and receive a covenant. The covenant is made by the king *with them* rather than by them with him, and Abner is in
+his grave in the same city. See [[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]]. Source:
+stored WEB 2 Samuel 3:17–21; 4:12; 5:1–3. Hebrew WLC, 2026-12-01.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
@@ -183,6 +193,8 @@ Source: stored WEB 2 Samuel 2:23; 3:21–39; 4:12. WEB 1 Kings 2:5, 32 checked a
 - His death unnerves Ishbosheth; Ishbosheth's head is buried in his grave — 2 Samuel 4:1, 12.
 
 ## Appears in
+- [[David King over All Israel]] — 2 Samuel 5:1–3; not named; the elders he canvassed come to Hebron, and the
+  covenant he promised is made.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1, 12; *Abner was dead in Hebron*; Ishbosheth's head buried *in Abner's
   grave*.
 - [[Joab Murders Abner]] — 2 Samuel 3:22–38; *he went in peace*; recalled from the well of Sirah, killed in the gate,

@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *We are your bone and your flesh* — 2 Samuel 5:1
+
+After the war in which Israel *followed their brothers* (2:26), the tribes open their case to David with kinship:
+*Behold, we are your bone and your flesh* (*ʿaṣməḵā ûḇəśārəḵā*, 5:1, WLC). It answers Deuteronomy's requirement of a
+king *from among your brothers* (17:15). Abimelech had made the same claim to Shechem from the other side, *I am your
+bone and your flesh* (Judges 9:2), and David will make it to Judah when he needs them back: *You are my brothers. You
+are my bone and my flesh* (19:12). See [[David King over All Israel]] and
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]]. Source: stored WEB Deuteronomy 17:15;
+Judges 9:2; 2 Samuel 2:26; 5:1; 19:12. Hebrew WLC, 2026-12-01.
+
 ### *Return from following their brothers* — 2 Samuel 2:16, 22, 26–27
 
 Brotherhood runs on two scales across the battle at Gibeon. On the national scale, the young men at the pool stab
@@ -495,6 +505,7 @@ a covenant *because he loved him as his own soul* (18:3), renewed *with the hous
 23:18; 2 Samuel 1:26. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[David King over All Israel]] — 2 Samuel 5:1; *we are your bone and your flesh*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18, 22, 24, 26–27; *the three sons of Zeruiah*, Abner's dread of
   *Joab your brother*, and Israel called back *from following their brothers*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:26; *my brother Jonathan*, a brother by covenant.

@@ -225,7 +225,7 @@ Michal come to him.
 - [[Yahweh Calls Samuel]] (1 Samuel 3:20) and [[The War Against Benjamin]] (Judges 20:1) — *from Dan even to Beersheba*
 - 2 Samuel 3:22–39 *(not yet ingested)* — Joab returns, brings Abner back from the well of Sirah, and kills him in the
   gate of Hebron
-- 2 Samuel 5:1–3 *(not yet ingested)* — the elders of Israel come to Hebron and David makes a covenant with them
+- [[David King over All Israel]] (2 Samuel 5:1–3) — the elders of Israel come to Hebron and David makes a covenant with them
 - 2 Samuel 16:21–22 and 21:8–14 *(not yet ingested)* — Absalom and his father's concubines; Rizpah on the rock
 
 ## Notes

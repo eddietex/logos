@@ -11,7 +11,7 @@ tags: [connection]
   over Israel forty-two years.* (WEB; the numbers are supplied, see below)
 - [[Ishbosheth Made King over Israel]] — **2 Samuel 2:10** — *Ishbosheth, Saul's son, was forty years old when he began to
   reign over Israel, and he reigned two years.*
-- **2 Samuel 5:4** *(not yet ingested; stored WEB)* — *David was thirty years old when he began to reign, and he reigned
+- [[David King over All Israel]] — **2 Samuel 5:4** — *David was thirty years old when he began to reign, and he reigned
   forty years.*
 - Compare **1 Kings 14:21 through 2 Kings 24:18** *(not yet ingested)* — the same formula for every king of Judah from
   Rehoboam to Zedekiah.
@@ -50,6 +50,14 @@ death in his own house* (21:23, WEB checked). Ishbosheth is killed on his bed by
 **David's numbers.** *Thirty years old … forty years* (5:4), then split in 5:5: *In Hebron he reigned over Judah seven
 years and six months; and in Jerusalem he reigned thirty-three years over all Israel and Judah*. The seven and a half
 repeat 2:11. See [[The Number of the Days - David at Ziklag and at Hebron]].
+
+**David's formula, ingested.** In [[David King over All Israel]] the formula follows the anointing directly (5:3–4).
+*Ben-šəlōšîm šānâ*, *thirty years old*, is used in the WLC files checked for one other man, Joseph standing before
+Pharaoh (Genesis 41:46), and otherwise for the Levites' age of service (Numbers 4:3–47; 1 Chronicles 23:3). *ʾArbāʿîm
+šānâ mālāḵ*, *forty years he reigned*, occurs once more, for Joash of Judah (2 Kings 12:1, WLC 12:2). 5:5's halves add up
+to forty years and six months; 1 Kings 2:11 and 1 Chronicles 29:27 give *seven years* in Hebron, without the months (WEB
+checked). Source: stored WEB Genesis 41:46; Numbers 4:3; 2 Samuel 5:3–5. WEB 1 Kings 2:11; 1 Chronicles 29:27 checked
+at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
 ## Significance
 

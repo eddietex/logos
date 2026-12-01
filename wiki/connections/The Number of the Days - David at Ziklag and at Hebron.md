@@ -11,7 +11,7 @@ tags: [connection]
   of the Philistines was a full year and four months.*
 - [[Ishbosheth Made King over Israel]] — **2 Samuel 2:11** — *The time that David was king in Hebron over the house of
   Judah was seven years and six months.*
-- **2 Samuel 5:5** *(not yet ingested; stored WEB)* — *In Hebron he reigned over Judah seven years and six months; and in
+- [[David King over All Israel]] — **2 Samuel 5:5** — *In Hebron he reigned over Judah seven years and six months; and in
   Jerusalem he reigned thirty-three years over all Israel and Judah.*
 
 ## Analysis
@@ -35,13 +35,19 @@ open with *wayhî* and count a stay.
 among the Philistines, *a full year and four months* (the WEB reads *yāmîm* as *a full year*; *days and four months*
 is also possible, see [[David Among the Philistines at Ziklag]]). At Hebron he waits out the house of Saul, king of one
 tribe, *seven years and six months*. Both stays end in Hebron: the first when Yahweh says *To Hebron* (2:1), the second
-when *all the tribes of Israel came to David at Hebron* (5:1, stored WEB; not yet ingested).
+when *all the tribes of Israel came to David at Hebron* (5:1; see [[David King over All Israel]]).
 
 **Where the second is placed.** 2:11 is given before the war of the two houses is told, and 5:5 repeats it after the war
 is over. The narrator states the full length of David's reign in Hebron before narrating any of it.
 
 **Recorded, not resolved — Ishbosheth's two years.** The same paragraph gives Ishbosheth *two years* (2:10) and David
 *seven years and six months* (2:11). The text does not say how the two fit; see [[Ishbosheth Made King over Israel]].
+
+**The third count.** 5:5 repeats 2:11's *seven years and six months* for Hebron and adds *thirty-three years* for
+Jerusalem. Together they make forty years and six months against the *forty* of 5:4. Later summaries keep only the
+years: *he reigned seven years in Hebron, and he reigned thirty-three years in Jerusalem* (1 Kings 2:11; 1 Chronicles
+29:27); 1 Chronicles 3:4 keeps the six months (WEB checked). See [[David King over All Israel]]. Source: stored WEB
+2 Samuel 2:11; 5:4–5. WEB 1 Kings 2:11; 1 Chronicles 3:4; 29:27 checked at bible-api.com, 2026-12-01.
 
 ## Significance
 

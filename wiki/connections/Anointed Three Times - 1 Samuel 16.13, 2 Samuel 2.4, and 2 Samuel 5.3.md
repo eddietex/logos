@@ -11,7 +11,7 @@ tags: [connection]
   his brothers. Then Yahweh's Spirit came mightily on David from that day forward.*
 - [[David Anointed King over Judah]] — **2 Samuel 2:4** — *The men of Judah came, and there they anointed David king
   over the house of Judah.*
-- **2 Samuel 5:3** *(not yet ingested; stored WEB)* — *So all the elders of Israel came to the king to Hebron, and king
+- [[David King over All Israel]] — **2 Samuel 5:3** — *So all the elders of Israel came to the king to Hebron, and king
   David made a covenant with them in Hebron before Yahweh; and they anointed David king over Israel.*
 - Compare [[Samuel Anoints Saul]] — **1 Samuel 10:1** — *Samuel took the vial of oil, and poured it on his head* — and
   Saul's later public making at Mizpah and Gilgal (10:24; 11:15).
@@ -49,6 +49,15 @@ stored WEB). Between them come the war between the houses (2:12–4:12), ending 
 **The king who was not anointed.** In the verses right after David's second anointing, Abner *made* Ishbosheth *king*
 over Israel at Mahanaim (2:9), and no oil, prophet, or assembly is mentioned. See
 [[Ishbosheth Made King over Israel]].
+
+**The third, ingested.** In [[David King over All Israel]] the third anointing comes last in a sequence of four acts:
+the elders come *to the king*, the king makes a covenant *with them*, the covenant is *before Yahweh*, and *they anointed
+David king over Israel* (5:3). The tribes first give their reasons, and the last of them is a word of Yahweh, *you will
+be prince over Israel* (*nāḡîḏ*, 5:2, WLC), which no earlier scene narrates; 1 Chronicles 11:3 adds *according to
+Yahweh's word by Samuel* (WEB checked), so Chronicles explicitly ties the third anointing back to the first. See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]]. Source: stored WEB 2 Samuel 5:1–3. WEB
+1 Chronicles 11:3 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
 ## Significance
 

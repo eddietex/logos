@@ -47,7 +47,7 @@ The six hundred of Gath and Ziklag (1 Samuel 27:2) are settled with their famili
 **The anointing (2:4a).** *The men of Judah came, and there they anointed David king over the house of Judah.* Samuel had
 anointed him privately, *in the middle of his brothers* (1 Samuel 16:13); now men of his tribe do it, at a named place,
 and the office is named, *ləmeleḵ ʿal-bêṯ yəhûḏâ*, *as king over the house of Judah* (WLC). The elders of all Israel will
-do it a third time, at the same place (5:3, stored WEB; not yet ingested). No prophet or priest is named, and the oil is
+do it a third time, at the same place (5:3; see [[David King over All Israel]]). No prophet or priest is named, and the oil is
 not mentioned. See [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]].
 
 **The message to Jabesh (2:4b–7).** *They told David, "The men of Jabesh Gilead were those who buried Saul"* — the
@@ -156,7 +156,7 @@ without mentioning it: Abner makes Ishbosheth king *over Gilead* first of all hi
 - **How David inquired.** The ephod and Abiathar are not mentioned (2:1). 1 Samuel 23:6–9 and 30:7–8 would suggest the
   ephod; the text does not say.
 - **Who anointed.** *The men of Judah* (2:4). Whether elders, a priest, or a prophet poured the oil is not said;
-  2 Samuel 5:3 names *the elders of Israel* for the third anointing (stored WEB; not yet ingested).
+  2 Samuel 5:3 names *the elders of Israel* for the third anointing; see [[David King over All Israel]].
 - **The message to Jabesh.** Gratitude, diplomacy, or both. David blesses the men for loyalty to Saul and in the same
   breath tells them Judah has a king (2:5–7). The text records no reply, and the next verses put Gilead under Ishbosheth
   (2:9).
@@ -226,7 +226,7 @@ without mentioning it: Abner makes Ishbosheth king *over Gilead* first of all hi
 - [[Ruth Clings to Naomi]] (Ruth 1:8) and [[Ruth Gleans in the Field of Boaz]] (Ruth 2:20) — kindness to
   the dead
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:8–11) — Abner makes Ishbosheth king over Gilead and all Israel
-- 2 Samuel 5:1–5 *(not yet ingested)* — the elders of Israel anoint David at Hebron
+- [[David King over All Israel]] (2 Samuel 5:1–5) — the elders of Israel anoint David at Hebron
 - 2 Samuel 21:12–14 *(not yet ingested)* — Saul's bones taken from Jabesh to the tomb of Kish
 
 ## Notes

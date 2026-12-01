@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Named before it is taken — 2 Samuel 5:5
+
+The summary of David's reign puts the larger part of it here: *in Jerusalem he reigned thirty-three years over all Israel
+and Judah* (*ûḇîrûšālaim*, 5:5, WLC). The city is still the Jebusites' when the verse is spoken, and the next verses tell
+how David took it (5:6–9). 1 Kings 2:11 and 1 Chronicles 29:27 repeat the thirty-three years (WEB checked). See
+[[David King over All Israel]]. Source: stored WEB 2 Samuel 5:5–9. WEB 1 Kings 2:11; 1 Chronicles 29:27 checked at
+bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
+
 ### Goliath's head brought there — 1 Samuel 17:54
 
 *David took the head of the Philistine, and brought it to Jerusalem; but he put his armor in his tent* (17:54). In the
@@ -133,6 +141,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[David King over All Israel]] — 2 Samuel 5:5; *in Jerusalem he reigned thirty-three years*, named before it is taken.
 - [[Jonathan Loves David]] — 1 Samuel 17:57; the head still in David's hand, after 17:54.
 - [[David Kills Goliath]] — 1 Samuel 17:54; David brings Goliath's head there, while the city is still Jebusite in the narrative.
 - [[The Levite's Concubine at Gibeah]] — Judges 19:10–12; *Jebus*, passed by as *the city of a foreigner*.
@@ -170,6 +179,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 ## Events here
 
 - David brings Goliath's head here — 1 Samuel 17:54, [[David Kills Goliath]]
+- David reigns here thirty-three years over all Israel and Judah — 2 Samuel 5:5, [[David King over All Israel]]
 - The Levite refuses to lodge in Jebus, *the city of a foreigner* — Judges 19:10–12, [[The Levite's Concubine at Gibeah]]
 - The heading locates [[The Preacher (Ecclesiastes)]]'s kingship here (Ecclesiastes 1:1).
   The opening poem supplies observations about all human life, not a scene set in a named street.

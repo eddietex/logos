@@ -718,6 +718,16 @@ executed. Of Saul's line through Jonathan the chapter names one survivor, [[Meph
 the news of Saul's death came from Jezreel (4:4). See [[The Murder of Ishbosheth]]. Source: stored WEB 1 Samuel
 24:21–22; 2 Samuel 4:1–12. Hebrew WLC, 2026-12-01.
 
+### *When Saul was king over us* — 2 Samuel 5:2
+
+The tribes who come to David at Hebron name Saul once, as the king of their past: *In times past, when Saul was king over
+us, it was you who led Israel out and in* (*bihyôṯ šāʾûl meleḵ ʿālênû*, 5:2, WLC). They do not name his son. The
+record they cite is the one Saul himself made possible when he *removed him from his presence, and made him his captain
+over a thousand; and he went out and came in before the people* (1 Samuel 18:13). The title they give David, *nāḡîḏ*,
+*prince*, was Saul's at his anointing (9:16; 10:1). See [[David King over All Israel]] and
+[[Prince over My People - Nagid from Saul to Hezekiah]]. Source: stored WEB 1 Samuel 9:16; 10:1; 18:13; 2 Samuel 5:2.
+Hebrew WLC, 2026-12-01.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -821,6 +831,7 @@ the news of Saul's death came from Jezreel (4:4). See [[The Murder of Ishbosheth
   his grandson Mephibosheth lame — 2 Samuel 4:1–12, [[The Murder of Ishbosheth]].
 
 ## Appears in
+- [[David King over All Israel]] — 2 Samuel 5:2; *when Saul was king over us*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1–10; dead; his son murdered; *Yahweh has avenged my lord the king today of
   Saul, and of his offspring*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–15; dead; his house, his concubine Rizpah, and his daughter Michal.

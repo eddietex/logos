@@ -10,8 +10,8 @@ tags: [connection]
   sheep.* Stored WEB.
 - **1 Samuel 17:15, 34** (not yet ingested) — *Now David went back and forth from Saul to feed his father's sheep at
   Bethlehem*; *Your servant was keeping his father's sheep*. Stored WEB.
-- **2 Samuel 5:2** (not yet stored) — *Yahweh said to you, 'You will be shepherd of my people Israel, and you will be
-  prince over Israel.'* WEB checked at bible-api.com, 2026-11-20.
+- [[David King over All Israel]] — **2 Samuel 5:2** — *Yahweh said to you, 'You will be shepherd of my people Israel, and you will be
+  prince over Israel.'* Stored WEB.
 - **2 Samuel 7:8** (not yet stored) — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* WEB checked at bible-api.com, 2026-11-20.
 - **Psalm 78:70–72** (not yet stored) — *He also chose David his servant, and took him from the sheepfolds; from
@@ -40,6 +40,14 @@ WEB). Jacob calls God *the God who has fed me*, the first time God is a shepherd
 [[The God Who Has Fed Me - The First Time God Is a Shepherd]]). Moses asked for a leader so that the congregation would
 not be *as sheep which have no shepherd* (Numbers 27:17; see
 [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]]).
+
+**2 Samuel 5:2, ingested.** In [[David King over All Israel]] the tribes quote the shepherd word as Yahweh's, *Yahweh said
+to you*, though no earlier scene narrates it. In the WLC files checked *rāʿâ* with *ʿammî*, *my people*, as its object
+occurs only at 2 Samuel 5:2 and 7:7, with the Chronicles parallels (1 Chronicles 11:2; 17:6). The word is paired with
+*nāḡîḏ*, *prince*; see [[Prince over My People - Nagid from Saul to Hezekiah]]. Just before it, the tribes recall that
+David *led Israel out and in* (*hammôṣîʾ wəhammēḇîʾ*), the hiphil pair of Moses' prayer for a shepherd (Numbers 27:17);
+see [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]]. Source: stored WEB Numbers 27:17;
+2 Samuel 5:2; 7:7. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Significance
 

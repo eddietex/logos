@@ -6,6 +6,20 @@ tags: [theme]
 
 ## Definition / overview
 
+### Covenant, anointing, and formula — 2 Samuel 5:1–5
+
+The kingship over Israel is conferred in a fixed order. The tribes give reasons, kinship (*your bone and your flesh*),
+record (*you who led Israel out and in*), and a word of Yahweh (*shepherd of my people*, *prince over Israel*) (5:1–2);
+the elders come *to the king*; *king David made a covenant with them in Hebron before Yahweh*; and *they anointed David
+king over Israel* (5:3). Yahweh's title is *nāḡîḏ*, *prince*; the people anoint a *meleḵ*, *king* (WLC). The regnal
+formula then gives the reign a beginning and an end, *thirty years old … forty years* (5:4), and divides it between
+*Judah* and *all Israel and Judah* (5:5). Saul was chosen by lot (1 Samuel 10:20–24) and Ishbosheth was made king by one
+man (2:8–9). David is made king over Israel by the elders, under a covenant he makes with them. See
+[[David King over All Israel]], [[Prince over My People - Nagid from Saul to Hezekiah]], and
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]].
+
+Source: stored WEB 1 Samuel 10:20–24; 2 Samuel 2:8–9; 5:1–5. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *To transfer the kingdom* — 2 Samuel 3:6–21
 
 The kingdom of Israel passes by a captain's oath. [[Abner]] swears *to transfer the kingdom from Saul's house, and to set
@@ -1004,6 +1018,7 @@ is a lame five-year-old (4:4). See [[The Murder of Ishbosheth]] and
 [[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]]. Source: stored WEB 2 Samuel 4:1–12.
 
 ## Key passages
+- [[David King over All Israel]] — 2 Samuel 5:1–5; the tribes' three reasons; covenant *before Yahweh*; the third anointing; the regnal formula.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12; Ishbosheth killed by his captains; David executes the killers.
 - [[Joab Murders Abner]] — 2 Samuel 3:36–39; *whatever the king did pleased all the people*; *weak today, though anointed king*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; Abner swears to transfer the kingdom; Rizpah and Michal as claims on Saul's house; *my servant David*.

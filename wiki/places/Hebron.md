@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### King over Israel at Hebron — 2 Samuel 5:1–5
+
+*All the tribes of Israel came to David at Hebron* (*ḥeḇrônâ*, 5:1, WLC), and *all the elders of Israel came to the king
+to Hebron, and king David made a covenant with them in Hebron before Yahweh; and they anointed David king over Israel*
+(5:3). The town is named three times in three verses, and twice more in the summary: *In Hebron he reigned over Judah
+seven years and six months* (5:5). It is the place of both of David's public anointings (2:4; 5:3), and the covenant
+*before Yahweh* is made there though no sanctuary is named in it. Abner and Ishbosheth's head lie in one grave in the
+same town (4:12). See [[David King over All Israel]] and
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]. Source: stored WEB 2 Samuel 2:4; 4:12; 5:1–5. Hebrew
+WLC, 2026-12-01.
+
 ### The head, the pool, and Abner's grave — 2 Samuel 4:8–12
 
 Ishbosheth's killers walk all night by the Arabah and *brought the head of Ishbosheth to David to Hebron* (4:8). David
@@ -210,6 +221,8 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[David King over All Israel]] — 2 Samuel 5:1, 3, 5; the tribes and elders come; the covenant *before Yahweh*; David
+  anointed king over Israel; seven years and six months.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1, 8, 12; the head brought here; the killers hanged *beside the pool*; the
   head buried in Abner's grave.
 - [[Joab Murders Abner]] — 2 Samuel 3:22, 27, 32; Abner killed *in the middle of the gate*, buried, and mourned.
@@ -307,3 +320,5 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - Abner killed by Joab in the gate, buried, and lamented by David — 2 Samuel 3:27–35, [[Joab Murders Abner]]
 - Ishbosheth's head brought to David; Rechab and Baanah executed and hanged beside the pool; the head buried in Abner's
   grave — 2 Samuel 4:8–12, [[The Murder of Ishbosheth]]
+- All the tribes of Israel come; David makes a covenant with the elders before Yahweh and is anointed king over Israel —
+  2 Samuel 5:1–3, [[David King over All Israel]]

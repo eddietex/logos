@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh said to you* — 2 Samuel 5:2
+
+The tribes' last reason for making David king is a word of election they attribute to Yahweh: *You will be shepherd of
+my people Israel, and you will be prince over Israel* (5:2). The narrative has no scene in which Yahweh says it. The
+choice was made at Bethlehem without a word of office (1 Samuel 16:12–13), and others spoke of it afterward: Jonathan
+(23:17), Saul (24:20), Abigail (25:30), and Abner (3:18). 1 Chronicles 11:3 attaches it to *Yahweh's word by Samuel*
+(WEB checked). At Hebron the people acknowledge Yahweh's choice before they make their own, in the covenant and the
+anointing (5:3). See [[David King over All Israel]] and [[Prince over My People - Nagid from Saul to Hezekiah]]. Source:
+stored WEB 1 Samuel 16:12–13; 23:17; 24:20; 25:30; 2 Samuel 3:18; 5:2–3. WEB 1 Chronicles 11:3 checked at bible-api.com,
+2026-12-01.
+
 ### *Him whom Yahweh has chosen* — 1 Samuel 10:20–24
 
 The choosing at Mizpah narrows from tribe to family to man, and the result is marked each time with *wayyillāḵēḏ*,
@@ -408,6 +419,7 @@ reason for passing over Eliab, *Yahweh looks at the heart* (16:7), and none for 
 16:6–13. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[David King over All Israel]] — 2 Samuel 5:2; *Yahweh said to you, 'You will be shepherd of my people Israel'*.
 - [[Samuel Anoints David]] — 1 Samuel 16:6–13; *rejected*; *Yahweh has not chosen*, three times; *this is he*.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:17, 23, 26–28; *rejected*, *māʾas*, and a neighbor *better than you*.
 

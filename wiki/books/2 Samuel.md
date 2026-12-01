@@ -138,6 +138,18 @@ by the pool; the head is buried in Abner's grave (4:9–12). See
 [[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]], and
 [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]].
 
+[[David King over All Israel]] (5:1–5) ends the war of the houses without a battle. *All the tribes of Israel* come to
+[[Hebron]] with three reasons: *we are your bone and your flesh* (5:1); *when Saul was king over us, it was you who led
+Israel out and in*; and a word of Yahweh no earlier scene narrates, *You will be shepherd of my people Israel, and you
+will be prince over Israel* (5:2). *All the elders of Israel* come *to the king*, *king David made a covenant with them
+in Hebron before Yahweh*, and *they anointed David king over Israel* (5:3), his third anointing and the first over
+Israel. The regnal formula follows, *thirty years old … forty years* (5:4), divided into *seven years and six months*
+over Judah in Hebron and *thirty-three years over all Israel and Judah* in [[Jerusalem]], a city not yet taken (5:5).
+See [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
+[[Prince over My People - Nagid from Saul to Hezekiah]],
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]], and
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -166,7 +178,7 @@ merge, or reorder them freely.
 - [x] [[Abner Comes Over to David]] — 2 Samuel 3:6–21
 - [x] [[Joab Murders Abner]] — 2 Samuel 3:22–39
 - [x] [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12
-- [ ] David King over All Israel — 2 Samuel 5:1–5
+- [x] [[David King over All Israel]] — 2 Samuel 5:1–5
 - [ ] David Takes Jerusalem — 2 Samuel 5:6–16
 - [ ] David Defeats the Philistines in the Valley of Rephaim — 2 Samuel 5:17–25
 - [ ] Uzzah and the Ark — 2 Samuel 6:1–11
@@ -217,6 +229,8 @@ merge, or reorder them freely.
 - [[Vengeance]] — *for the blood of Asahel his brother* (3:27, 30)
 - [[Curse]] — David's curse on the house of Joab (3:29)
 - [[Righteousness]] — *wicked men have slain a righteous person in his own house on his bed* (4:11)
+- [[Covenant]] — *king David made a covenant with them in Hebron before Yahweh* (5:3)
+- [[Call and Election]] — *Yahweh said to you, 'You will be shepherd of my people Israel'* (5:2)
 - [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4)
 
 ## Key people
@@ -240,7 +254,7 @@ merge, or reorder them freely.
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
 - [[Gilboa]] — where, the Amalekite says, he found Saul (1:6)
-- [[Hebron]] — David's royal city over Judah for seven years and six months (2:1–4, 11, 32)
+- [[Hebron]] — David's royal city over Judah for seven years and six months; anointed there king over Israel (2:1–4, 11, 32; 5:1–5)
 - [[Jabesh Gilead]] — whose men buried Saul, and to whom David sends (2:4–7)
 - [[Mahanaim]] — Ishbosheth's seat across the Jordan (2:8, 12, 29)
 - [[Gibeon]] — *the pool of Gibeon* and [[Helkath Hazzurim]], site of the first civil-war battle (2:12–24)
@@ -249,3 +263,4 @@ merge, or reorder them freely.
 - [[Beeroth]] and [[Gittaim]] — the murderers' town, and where its people fled (4:2–3)
 - [[Jezreel]] — whence the news of Saul and Jonathan came (4:4)
 - [[Arabah]] — *the way of the Arabah*, walked all night with Ishbosheth's head (4:7)
+- [[Jerusalem]] — *in Jerusalem he reigned thirty-three years over all Israel and Judah* (5:5)

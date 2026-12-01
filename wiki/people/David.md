@@ -552,8 +552,8 @@ Source: stored WEB 1 Samuel 16:23; 27:2–5; 28:15; 2 Samuel 1:17–27. Hebrew W
 answers are *Go up* and *To Hebron* (2:1). He goes up with [[Ahinoam (of Jezreel)]] and [[Abigail (wife of David)]] and
 brings up his men, *every man with his household*, the phrase that took them to Gath (1 Samuel 27:3; 2 Samuel 2:3, WLC
 *ʾîš ûḇêṯô*). *The men of Judah came, and there they anointed David king over the house of Judah* (2:4). It is his second
-anointing: Samuel's at Bethlehem named no office (1 Samuel 16:13); the elders of Israel will make the third (5:3, stored
-WEB; not yet ingested). His first act as king is a message to [[Jabesh Gilead]], whose men buried Saul: *Blessed are you
+anointing: Samuel's at Bethlehem named no office (1 Samuel 16:13); the elders of Israel will make the third (5:3; see
+[[David King over All Israel]]). His first act as king is a message to [[Jabesh Gilead]], whose men buried Saul: *Blessed are you
 by Yahweh, that you have shown this kindness to your lord, even to Saul* (2:5), the plural blessing Saul spoke to the
 Ziphites who offered to hand David over (1 Samuel 23:21, WLC *bərûḵîm ʾattem laYHWH*). He wishes them Yahweh's *loving
 kindness and truth*, promises his own reward, and closes with *Saul your lord is dead, and also the house of Judah have
@@ -664,7 +664,31 @@ and feet, and hang them by the pool in Hebron; the head goes into Abner's grave 
 Source: stored WEB Deuteronomy 19:13; 2 Samuel 1:15; 3:39; 4:8–12. WEB 1 Kings 1:29 checked at bible-api.com
 (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### King over all Israel — 2 Samuel 5:1–5
+
+*All the tribes of Israel* come to him at Hebron with three reasons: *we are your bone and your flesh*; *when Saul was
+king over us, it was you who led Israel out and in*; and *Yahweh said to you, "You will be shepherd of my people Israel,
+and you will be prince over Israel"* (5:1–2). The first is the kinship of Deuteronomy 17:15, *one from among your
+brothers*. The second takes the *went out and came in before them* that made *all Israel and Judah* love him under Saul
+(1 Samuel 18:16) and puts it in the causative, *hammôṣîʾ wəhammēḇîʾ*, the pair of Moses' prayer for a shepherd
+(Numbers 27:17, WLC). The third quotes a word of Yahweh that no earlier scene narrates; its title, *nāḡîḏ ʿal-yiśrāʾēl*,
+is Abigail's (1 Samuel 25:30, WLC). Then *all the elders of Israel came to the king to Hebron, and king David made a
+covenant with them in Hebron before Yahweh; and they anointed David king over Israel* (5:3). He is called *the king*
+before the oil, and he is the subject of the covenant. This is his third anointing and the first over Israel. No inquiry
+of Yahweh is reported this time, as one was before Judah's (2:1). The narrator closes with his age and the length of
+his reign, *thirty years old … forty years*, and divides it: *seven years and six months* over Judah in Hebron,
+*thirty-three years over all Israel and Judah* in Jerusalem (5:4–5). Only here does the text give his age. See
+[[David King over All Israel]], [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
+[[Prince over My People - Nagid from Saul to Hezekiah]], and
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]].
+
+Source: stored WEB Numbers 27:17; Deuteronomy 17:15; 1 Samuel 18:16; 25:30; 2 Samuel 2:1; 5:1–5. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 5:1–5 — all the tribes of Israel come to Hebron; makes a covenant with the elders *before Yahweh* and is
+  anointed king over Israel; thirty years old; reigns forty years, seven and a half in Hebron and thirty-three in
+  Jerusalem. [[David King over All Israel]]
 - 2 Samuel 4:8–12 — receives Ishbosheth's head; swears *As Yahweh lives, who has redeemed my soul*; cites the
   Amalekite at Ziklag; has Rechab and Baanah executed and hanged by the pool in Hebron; buries the head in Abner's grave.
   [[The Murder of Ishbosheth]]
@@ -758,6 +782,9 @@ Source: stored WEB Deuteronomy 19:13; 2 Samuel 1:15; 3:39; 4:8–12. WEB 1 Kings
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David King over All Israel]] — 2 Samuel 5:1–5; *your bone and your flesh*; *you who led Israel out and in*;
+  *shepherd of my people Israel* and *prince over Israel*; the covenant *before Yahweh*; anointed king over Israel; the
+  regnal formula.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:8–12; the head brought to Hebron; *a righteous person … on his bed*; the
   killers executed.
 - [[Joab Murders Abner]] — 2 Samuel 3:21, 26, 28–39; *David didn't know it*; *guiltless*; the curse on Joab's house; the

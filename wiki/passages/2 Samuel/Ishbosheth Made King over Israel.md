@@ -197,8 +197,7 @@ supports him.
 - [[The Battle at the Pool of Gibeon]] (2 Samuel 2:12–32) — Abner and Joab at the pool of Gibeon; Abner back to Mahanaim
 - 2 Samuel 3:6–21 *(not yet ingested)* — Ishbosheth accuses Abner; Abner turns to David
 - [[The Murder of Ishbosheth]] (2 Samuel 4:1–12) — Ishbosheth murdered at noon; his head buried in Abner's grave at Hebron
-- 2 Samuel 5:1–5 *(not yet ingested)* — David king over all Israel; thirty years old; seven years and six months in
-  Hebron
+- [[David King over All Israel]] (2 Samuel 5:1–5) — David king over all Israel; thirty years old; seven years and six months in Hebron
 
 ## Notes
 

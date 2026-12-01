@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### *Over all Israel and Judah* — 2 Samuel 5:5
+
+The summary of David's reign names Judah twice: *In Hebron he reigned over Judah seven years and six months; and in
+Jerusalem he reigned thirty-three years over all Israel and Judah* (*ʿal kol-yiśrāʾēl wîhûḏâ*, 5:5, WLC). Even after the
+union the narrator keeps the two names apart, as in *all Israel and Judah loved David* (1 Samuel 18:16) and Abner's oath
+*over Israel and over Judah* (3:10). David will make Solomon *prince over Israel and over Judah* (1 Kings 1:35, WEB
+checked). See [[David King over All Israel]] and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB 1 Samuel 18:16; 2 Samuel 3:10;
+5:5. WEB 1 Kings 1:35 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
+
 ### *But the house of Judah followed David* — 2 Samuel 2:10–11
 
 Abner makes Ishbosheth king over *Gilead … the Ashurites … Jezreel … Ephraim … Benjamin, and … all Israel* (2:9), and
@@ -503,9 +513,11 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - 2 Samuel 1:18 — *The children of Judah* to be taught David's lament. [[David's Lament for Saul and Jonathan]]
 - 2 Samuel 2:4 — *The men of Judah* anoint David king over *the house of Judah* at Hebron. [[David Anointed King over Judah]]
 - 2 Samuel 2:10–11 — *The house of Judah followed David*, seven years and six months, while Israel has Ishbosheth. [[Ishbosheth Made King over Israel]]
+- 2 Samuel 5:5 — David reigns over Judah in Hebron, then *over all Israel and Judah* in Jerusalem. [[David King over All Israel]]
 
 ## Appears in
 
+- [[David King over All Israel]] — 2 Samuel 5:5; *over Judah seven years and six months*; *over all Israel and Judah*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:10–11; *the house of Judah followed David*.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4, 7; *the men of Judah* anoint David; *the house of Judah*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:18; *the children of Judah*, to be taught the song.

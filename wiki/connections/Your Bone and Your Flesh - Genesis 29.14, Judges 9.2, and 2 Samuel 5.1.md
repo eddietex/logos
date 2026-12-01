@@ -17,9 +17,10 @@ tags: [connection]
   your brothers. You may not put a foreigner over you, who is not your brother."* (stored WEB)
 - [[Abimelech Made King at Shechem]] — **Judges 9:2–3** — *"Remember also that I am your bone and your
   flesh."* … *for they said, "He is our brother."* (stored WEB)
-- **2 Samuel 5:1–3** — *Then all the tribes of Israel came to David at Hebron, and spoke, saying,
-  "Behold, we are your bone and your flesh."* … *and they anointed David king over Israel.* (WEB checked
-  at bible-api.com, 2026-11-15; not yet ingested)
+- [[David King over All Israel]] — **2 Samuel 5:1–3** — *Then all the tribes of Israel came to David at Hebron, and spoke, saying,
+  "Behold, we are your bone and your flesh."* … *and they anointed David king over Israel.* (stored WEB)
+- **2 Samuel 19:12–13** *(not yet ingested)* — *You are my brothers. You are my bone and my flesh. Why then are you
+  the last to bring back the king?* … *Say to Amasa, 'Aren't you my bone and my flesh?'* (stored WEB)
 
 ## Analysis
 
@@ -53,6 +54,16 @@ Hebrew of 2 Samuel was checked only for 5:1's pair of nouns.
 Genesis 37:27 is not the same formula. Judah says *our brother, our flesh*, without *bone*. It belongs
 here because its *he is our brother* (*ʾāḥînû hûʾ*, WLC) is exactly Shechem's two words in Judges 9:3.
 Judah used kinship to stop a killing and arrange a sale. Shechem uses it to back a killing.
+
+**2 Samuel 5, ingested.** In [[David King over All Israel]] the formula is the first of three reasons the tribes give,
+before David's record (*it was you who led Israel out and in*) and Yahweh's word (*you will be shepherd of my people
+Israel*) (5:1–2). The Hebrew is *hinnənû ʿaṣməḵā ûḇəśārəḵā ʾănāḥnû* (WLC). In the WLC files checked the formula occurs
+in 2 Samuel at 5:1 and at 19:13–14 (WEB 19:12–13), where David turns it around: he sends to the elders of Judah, *You
+are my brothers. You are my bone and my flesh. Why then are you the last to bring back the king?*, and to Amasa,
+*Aren't you my bone and my flesh?* At Hebron the tribes use kinship to ask him to be king; after Absalom's revolt the
+king uses it to ask for his return. 1 Chronicles 11:1 keeps the words, with *all Israel* in place of *all the tribes*
+(WEB checked). See [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]. Source: stored WEB 2 Samuel 5:1–3;
+19:12–13. WEB 1 Chronicles 11:1 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
 ## Significance
 

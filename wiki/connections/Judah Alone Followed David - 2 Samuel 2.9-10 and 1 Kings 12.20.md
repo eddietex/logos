@@ -33,7 +33,8 @@ In both, a king is *made* over *all Israel* by the causative of *mālaḵ*, and 
 
 **The reverse direction.** In 2 Samuel the house of Judah follows David himself, and Israel is held for Saul's house; in
 1 Kings it follows *David's house*, and Israel leaves it. The first division ends when the elders of Israel come to
-Hebron (5:1–3, stored WEB; not yet ingested). The second does not end in the books of Kings.
+Hebron (5:1–3; see [[David King over All Israel]]), and the narrator still names the two apart: *over all Israel
+and Judah* (5:5). The second does not end in the books of Kings.
 
 ***Hāyâ ʾaḥărê*, *to be after*.** In the WLC files checked (Genesis through 2 Kings and 1 Chronicles), the phrase is used
 of following a person who holds or seeks the throne at 2 Samuel 2:10; 15:13 (*The hearts of the men of Israel are after
