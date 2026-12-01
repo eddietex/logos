@@ -229,8 +229,26 @@ In [[Our Sister and My Own Vineyard]], He owns a vineyard at [[Baal Hamon]], lea
 identify him as her beloved or narrate his purchase of her.
 Source: stored WEB Song 8:8–12.
 
+### Fourth of the Jerusalem sons — 2 Samuel 5:14
+
+The narrative of Samuel names him for the first time in a list: *These are the names of those who were born to him in
+Jerusalem: Shammua, Shobab, Nathan, Solomon* (5:14; WLC *ûšəlōmōh*). He is fourth of eleven, the list gives no mother,
+and his birth is not narrated until 12:24, after the Bathsheba chapters; the list looks ahead. The verses around it
+anticipate his reign. Hiram of Tyre sends cedar to David (5:11), as he will to Solomon for the temple *for Hiram had
+always loved David* (1 Kings 5:1, WEB checked). David *perceived that Yahweh had established him king* (5:12), the verb
+that closes the succession story: *The kingdom was established in the hand of Solomon* (1 Kings 2:46, WEB checked).
+1 Chronicles 3:5 gives the first four sons a mother, *Bathshua the daughter of Ammiel*, so [[Nathan (son of David)]],
+named just before him, would be his full brother (WEB checked 2026-11-30). See [[David Takes Jerusalem]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], and
+[[Established King over Israel - Saul, David, and Solomon]].
+
+Source: stored WEB 2 Samuel 5:11–14; 12:24. WEB 1 Kings 2:46; 5:1 checked at bible-api.com (`translation=web`),
+2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 
+- 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
+  [[David Takes Jerusalem]]
 - Song of Solomon 1:1 — named in the heading; literary attribution, not a dated event. [[Love Better Than Wine]]
 - Song of Solomon 1:5 — *"Solomon's curtains"* as a comparison for the woman's beauty. [[Dark and Lovely]]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
@@ -247,6 +265,7 @@ Source: stored WEB Song 8:8–12.
 
 ## Appears in
 
+- [[David Takes Jerusalem]] — 2 Samuel 5:14; fourth of the eleven sons born in Jerusalem.
 - [[Love Better Than Wine]] — Song of Solomon 1:1; named attribution, not an identified speaking part.
 - [[Dark and Lovely]] — Song of Solomon 1:5; named in a comparison, *"like Solomon's curtains"*.
 - [[Solomon's Wedding Procession]] — Song of Solomon 3:6–11; present for the first time: his carriage,
@@ -303,6 +322,8 @@ Source: stored WEB Song 8:8–12.
 
 ## Related people
 
+- [[Nathan (son of David)]] — his brother, named just before him (2 Samuel 5:14)
+- [[Hiram (king of Tyre)]] — king of Tyre, who supplies cedar for the temple (1 Kings 5)
 - [[The Preacher (Ecclesiastes)]] — traditionally identified with him; the heading leaves the name unstated.
 
 - [[David]] — his father

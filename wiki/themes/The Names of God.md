@@ -6,6 +6,19 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh, the God of Armies* — 2 Samuel 5:10
+
+*David grew greater and greater; for Yahweh, the God of Armies, was with him* (5:10). The Hebrew is *yhwh ʾĕlōhê
+ṣəḇāʾôṯ*, the title *Yahweh of Armies* (1 Samuel 1:3) with *ʾĕlōhê*, *God of*, between its two words (WLC). In the files
+checked (Genesis through 2 Chronicles) this longer form occurs only here and in Elijah's complaint at Horeb, *I have been
+very jealous for Yahweh, the God of Armies* (1 Kings 19:10, 14). The Chronicles parallel has the usual *Yahweh of Armies*
+(1 Chronicles 11:9, WLC). The title is given in the narrator's voice, as the reason for David's growth. See
+[[David Takes Jerusalem]] and
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
+
+Source: stored WEB 1 Samuel 1:3; 2 Samuel 5:10. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Chr`,
+2026-12-01.
+
 ### *Rock* and *a God of knowledge* — 1 Samuel 2:2–3
 
 Hannah calls God *rock*, *ṣûr*, the name that dominates the Song of Moses (Deuteronomy 32:4, 15, 18, 30,
@@ -338,6 +351,7 @@ brought up (WLC; 2 Samuel paraphrased). Against it Goliath *cursed David by his 
 
 ## Key passages
 
+- [[David Takes Jerusalem]] — 2 Samuel 5:10; *Yahweh, the God of Armies*, *yhwh ʾĕlōhê ṣəḇāʾôṯ*: here and 1 Kings 19:10, 14 only.
 - [[David Kills Goliath]] — 1 Samuel 17:45; *in the name of Yahweh of Armies, the God of the armies of Israel*.
 - [[The Song of Hannah]] — 1 Samuel 2:2–3; *rock like our God*; *a God of knowledge*, *ʾēl dēʿôṯ*.
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:3, 11; *Yahweh of Armies*, its first occurrence in the books stored so far; Hannah the first to use it

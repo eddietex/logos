@@ -7,6 +7,25 @@ tags: [place]
 
 ## Overview
 
+### Taken from the Jebusites — 2 Samuel 5:6–16
+
+*The king and his men went to Jerusalem against the Jebusites, the inhabitants of the land* (5:6). The defenders boast
+that *the blind and the lame* will keep David out; *Nevertheless David took the stronghold of Zion. This is David's
+city* (5:7). The verb is *wayyilkōḏ*, the *wayyilkədû* of Judah's capture and burning (Judges 1:8, WLC), but this time
+the text does not go on to say the Jebusites still hold it (though *Araunah the Jebusite* owns a threshing floor there
+at 24:16). The city had been allotted to Benjamin (Joshua 18:28) and
+bounded Judah (15:8), and neither tribe held it; David takes it with his own men, not with *all Israel* (contrast
+1 Chronicles 11:4, WEB checked), and so it becomes *David's city* in name (5:9). How the capture was made is not
+narrated, only David's order to *go up to the watercourse* (*ṣinnôr*, 5:8, a word otherwise found in the files checked
+only at Psalm 42:7). David lives in the stronghold, builds *from Millo and inward* (5:9), receives cedar and craftsmen
+from Hiram of Tyre for a house (5:11), takes *more concubines and wives … out of Jerusalem* (5:13), and has eleven sons
+born there, Solomon among them (5:14–16). The city's names in the passage are *Jerusalem*, *the stronghold of Zion*, and
+*David's city*; Chronicles adds *Jebus* (11:4). See [[David Takes Jerusalem]], [[Zion]], [[Millo (Jerusalem)]], and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]].
+
+Source: stored WEB Joshua 15:8; 18:28; Judges 1:8; 2 Samuel 5:6–16; 24:16. WEB 1 Chronicles 11:4–9; Psalm 42:7 checked at
+bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Named before it is taken — 2 Samuel 5:5
 
 The summary of David's reign puts the larger part of it here: *in Jerusalem he reigned thirty-three years over all Israel
@@ -19,8 +38,8 @@ bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
 *David took the head of the Philistine, and brought it to Jerusalem; but he put his armor in his tent* (17:54). In the
 books stored so far the city is still Jebusite, *the Jebusites dwell with the children of Benjamin in Jerusalem to this
-day* (Judges 1:21), and *Jebus* to the Levite (Judges 19:10–12); David's capture of it is 2 Samuel 5:6–9 (not yet
-ingested; not quoted). The verse is the only mention of Jerusalem in 1 Samuel (stored WEB), and it is not explained: it may look
+day* (Judges 1:21), and *Jebus* to the Levite (Judges 19:10–12); David's capture of it is 2 Samuel 5:6–9, in
+[[David Takes Jerusalem]]. The verse is the only mention of Jerusalem in 1 Samuel (stored WEB), and it is not explained: it may look
 ahead to David's city, record a later act, or come from a later hand (the usual explanations, recalled, not checked).
 The wiki records the tension and does not choose. See [[David Kills Goliath]].
 
@@ -141,6 +160,8 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[David Takes Jerusalem]] — 2 Samuel 5:6–16; taken from the Jebusites; *the stronghold of Zion*, *David's city*; the
+  Millo; Hiram's cedar house; David's wives and sons born there.
 - [[David King over All Israel]] — 2 Samuel 5:5; *in Jerusalem he reigned thirty-three years*, named before it is taken.
 - [[Jonathan Loves David]] — 1 Samuel 17:57; the head still in David's hand, after 17:54.
 - [[David Kills Goliath]] — 1 Samuel 17:54; David brings Goliath's head there, while the city is still Jebusite in the narrative.
@@ -170,6 +191,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 
 ## Related places
 
+- [[Millo (Jerusalem)]] — *David built around from Millo and inward* (2 Samuel 5:9).
 - [[Salem]] — the earlier city-name associated with Jerusalem; see that page for the evidence.
 - [[Kedar]] — compared in the same verse that addresses Jerusalem's daughters (Song 1:5).
 - [[Zion]] — its hill, and its name in poetry; *"daughters of Zion"* beside *"daughters of Jerusalem"* (Song 3:10–11).
@@ -180,6 +202,8 @@ identified. Source: stored WEB Song 7:10–8:4.
 
 - David brings Goliath's head here — 1 Samuel 17:54, [[David Kills Goliath]]
 - David reigns here thirty-three years over all Israel and Judah — 2 Samuel 5:5, [[David King over All Israel]]
+- David takes the stronghold of Zion from the Jebusites, names it *David's city*, and builds from the Millo inward —
+  2 Samuel 5:6–9, [[David Takes Jerusalem]]
 - The Levite refuses to lodge in Jebus, *the city of a foreigner* — Judges 19:10–12, [[The Levite's Concubine at Gibeah]]
 - The heading locates [[The Preacher (Ecclesiastes)]]'s kingship here (Ecclesiastes 1:1).
   The opening poem supplies observations about all human life, not a scene set in a named street.

@@ -685,7 +685,34 @@ his reign, *thirty years old … forty years*, and divides it: *seven years and 
 Source: stored WEB Numbers 27:17; Deuteronomy 17:15; 1 Samuel 18:16; 25:30; 2 Samuel 2:1; 5:1–5. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### The stronghold of Zion — 2 Samuel 5:6–16
+
+*The king and his men went to Jerusalem against the Jebusites* (5:6): his own band, not *all Israel* as in 1 Chronicles
+11:4. Taunted that *the blind and the lame* would keep him out, *David took the stronghold of Zion* (5:7), the city that
+Judah had captured and burned but neither Judah nor Benjamin could hold (Judges 1:8, 21; Joshua 15:63). His order of the
+day, *go up to the watercourse and strike those lame and blind, who are hated by David's soul*, throws the defenders'
+taunt back at them and leaves a saying behind (5:8). The fugitive who lived *in the stronghold* (*məṣûḏâ*, 1 Samuel
+22:4–5; 24:22) now *lived in the stronghold* of a city (5:9), and names it for himself, as Jair and Nobah named their
+conquests (Numbers 32:41–42): *wayyiqrāʾ-lāh ʿîr dāwiḏ* (WLC). He builds *from Millo and inward*. *David grew greater and greater; for
+Yahweh, the God of Armies, was with him* (5:10): the *going and growing* of 3:1 with its reason, and the *Yahweh was with
+him* of 1 Samuel 16:18 and 18:12–28. Hiram of Tyre sends cedar and craftsmen and they build him a house, the *house of
+cedar* of 7:2 (5:11). Then the one thing this passage says David knew: *David perceived
+that Yahweh had established him king over Israel, and that he had exalted his kingdom for his people Israel's sake*
+(5:12), the verb *hēḵîn* that Saul was told he would have had and did not (1 Samuel 13:13; 20:31). He takes *more
+concubines and wives* from Jerusalem, the first concubines the text gives him (5:13), and eleven sons are born there,
+Solomon fourth (5:14–16). See [[David Takes Jerusalem]],
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], and
+[[Established King over Israel - Saul, David, and Solomon]].
+
+Source: stored WEB Numbers 32:41–42; Joshua 15:63; Judges 1:8, 21; 1 Samuel 13:13; 16:18; 18:12–28; 20:31; 22:4–5; 24:22; 2 Samuel
+3:1; 5:6–16; 7:2. WEB 1 Chronicles 11:4 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 5:6–16 — takes the stronghold of Zion from the Jebusites with his own men; names it *David's city*; builds
+  from the Millo inward; *grew greater and greater*; Hiram builds him a house of cedar; *perceived that Yahweh had
+  established him*; more concubines and wives; eleven sons born in Jerusalem. [[David Takes Jerusalem]]
 - 2 Samuel 5:1–5 — all the tribes of Israel come to Hebron; makes a covenant with the elders *before Yahweh* and is
   anointed king over Israel; thirty years old; reigns forty years, seven and a half in Hebron and thirty-three in
   Jerusalem. [[David King over All Israel]]
@@ -782,6 +809,8 @@ Source: stored WEB Numbers 27:17; Deuteronomy 17:15; 1 Samuel 18:16; 25:30; 2 Sa
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David Takes Jerusalem]] — 2 Samuel 5:6–16; *David took the stronghold of Zion*; the blind and the lame; *David's
+  city*; *Yahweh, the God of Armies, was with him*; Hiram's cedar; *established him king over Israel*; the Jerusalem sons.
 - [[David King over All Israel]] — 2 Samuel 5:1–5; *your bone and your flesh*; *you who led Israel out and in*;
   *shepherd of my people Israel* and *prince over Israel*; the covenant *before Yahweh*; anointed king over Israel; the
   regnal formula.
@@ -851,6 +880,10 @@ Source: stored WEB Numbers 27:17; Deuteronomy 17:15; 1 Samuel 18:16; 25:30; 2 Sa
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[The Jebusites]] — the inhabitants of Jerusalem, from whom he takes the stronghold of Zion (2 Samuel 5:6–8)
+- [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build his house (2 Samuel 5:11); *had always loved David*
+  (1 Kings 5:1)
+- [[Nathan (son of David)]] — third of his eleven sons born in Jerusalem (2 Samuel 5:14)
 - [[The Geshurites]], [[The Girzites]], and [[Amalek]] — southern peoples raided by David from Ziklag without leaving
   witnesses (27:8–11)
 - [[The Jerahmeelites]] and [[Kenites]] — Judahite and Negev allies David falsely claims to Achish to have raided

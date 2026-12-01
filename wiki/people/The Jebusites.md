@@ -7,6 +7,27 @@ tags: [person]
 
 ## Overview
 
+### The stronghold of Zion taken — 2 Samuel 5:6–8
+
+*The king and his men went to Jerusalem against the Jebusites, the inhabitants of the land* (5:6). The Hebrew is the
+collective singular, *hayəḇusî yôšēḇ hāʾāreṣ*, the phrase the conquest books use for *the Canaanite* (Genesis 50:11) and
+*the Amorite* (Joshua 24:18; Judges 11:21) (WLC). They speak to David first: *You will not come in here*, with the boast that *the blind and the lame* would be enough to turn him away. The
+narrator adds what they were thinking, *David can't come in here* (5:6). *Nevertheless David took the stronghold of
+Zion* (5:7). David's order, *Whoever strikes the Jebusites, let him go up to the watercourse and strike those lame and
+blind* (5:8), turns their own words on them. 1 Chronicles 11:4–6 calls the city *Jebus* and its people *the inhabitants of
+Jebus*, and makes the first man to strike them, Joab, *chief* (WEB checked).
+
+This is where the Jebusites stop being said to hold Jerusalem. Judah captured and burned the city (Judges 1:8), but it
+was still theirs *to this day* (Joshua 15:63; Judges 1:21), and the Levite would not lodge in it (Judges 19:12). The text
+does not say what became of them after the capture: whether they were killed, driven out, or stayed in the city. David's
+*concubines and wives … out of Jerusalem* (5:13) are not said to be Jebusite. *Araunah the Jebusite* still owns a threshing
+floor there at the end of the book (24:16, 18; stored WEB, not yet ingested).
+
+See [[David Takes Jerusalem]], [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]], and
+[[The City of a Foreigner - Jebus Passed By for Gibeah]]. Source: stored WEB Genesis 50:11; Joshua 15:63; 24:18;
+Judges 1:8, 21; 11:21; 19:12; 2 Samuel 5:6–8, 13; 24:16, 18. WEB 1 Chronicles 11:4–6 checked at bible-api.com, 2026-12-01. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Lived among — Judges 3:1–6
 
 Last of the six peoples Israel *lived among* (5). Judges 1:21 had already said they *dwell with the
@@ -55,9 +76,11 @@ See [[Judah's Conquests and Achsah's Springs]]. Source: stored WEB Genesis 10:15
 - Not driven out by Judah — [[The Cities of Judah]]
 - Not driven out by Benjamin — [[Judah's Conquests and Achsah's Springs]]
 - Among the peoples Israel lives among and marries — [[The Nations Left to Test Israel]]
+- Taunt David from Jerusalem with *the blind and the lame*; the stronghold of Zion taken from them — [[David Takes Jerusalem]]
 
 ## Appears in
 
+- [[David Takes Jerusalem]] — 2 Samuel 5:6–8; *the inhabitants of the land*; the taunt; the stronghold of Zion taken.
 - [[The Nations Left to Test Israel]] — Judges 3:5–6; among the six peoples Israel lived among and married.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:21; they remain in Jerusalem with Benjamin.
 - [[The Inheritance of Benjamin]] — Joshua 18:16, 28; *the Jebusite (also called Jerusalem)*.
@@ -70,6 +93,7 @@ See [[Judah's Conquests and Achsah's Springs]]. Source: stored WEB Genesis 10:15
 
 ## Related people
 
+- [[David]] — who takes the stronghold of Zion from them (2 Samuel 5:6–8)
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.
 - [[Adoni-Zedek]] — king of Jerusalem in Joshua 10; the text does not call him a Jebusite.
 - [[Benjamin]] and [[Judah]] — the two tribes said not to have driven them out.

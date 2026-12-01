@@ -102,7 +102,7 @@ says *Yahweh doesn't save with sword and spear* (17:47), and *there was no sword
 - **No blacksmith.** *Ḥārāš* (19, WLC). The WEB's *blacksmith* specifies more than the Hebrew does. In Genesis–2
   Samuel *ḥārāš* is the *engraver* of the priest's stones and the tabernacle (Exodus 28:11; 35:35; 38:23), the
   *craftsman* of the idol in the curses of Ebal (Deuteronomy 27:15), and Hiram's carpenters and masons, *ḥārāšê ʿēṣ
-  wəḥārāšê ʾeḇen* (2 Samuel 5:11, WLC; not yet stored). The occupiers forbid the trade, not one metal.
+  wəḥārāšê ʾeḇen* (2 Samuel 5:11, WLC; [[David Takes Jerusalem]]). The occupiers forbid the trade, not one metal.
 - **The Philistines said.** The written text (*kethiv*) is *ʾmr*, singular, and the read text (*qere*) *ʾāmrû*,
   plural (WLC). Either way the policy is quoted as Philistine speech, and it calls Israel *the Hebrews*, the
   Philistines' word for them throughout Samuel (4:6, 9; 14:11; 29:3, stored WEB). See [[Saul's Sacrifice at Gilgal]]

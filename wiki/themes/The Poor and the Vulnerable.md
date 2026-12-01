@@ -6,6 +6,20 @@ tags: [theme]
 
 ## Definition / overview
 
+### *The blind and the lame* — 2 Samuel 5:6, 8
+
+The blind and the lame enter 2 Samuel as a boast. The Jebusites say they will be enough to keep David out of
+Jerusalem (5:6). David turns the boast into an order, *strike those lame and blind, who are hated by David's soul*
+(5:8; Ketiv *they hate*, Qere *hated by*, WLC), and the narrator records a saying that came from it: *The blind and the
+lame can't come into the house* (5:8). *Pissēaḥ*, *lame*, is the word that bars a priest from the altar (Leviticus 21:18)
+and an animal from sacrifice (Deuteronomy 15:21). The narrative has already introduced a lame boy, Jonathan's son,
+lamed at five (4:4), and four chapters later he eats *continually at the king's table* in the same city (9:13). The
+text does not set the saying against the table. See [[David Takes Jerusalem]] and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]].
+
+Source: stored WEB Leviticus 21:18; Deuteronomy 15:21; 2 Samuel 4:4; 5:6, 8; 9:13. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ### The distressed, the indebted, and the bitter — 1 Samuel 22:2
 
 *Everyone who was in distress, everyone who was in debt, and everyone who was discontented, gathered themselves to him;
@@ -593,6 +607,7 @@ house's fall; *pissēaḥ*, *lame*, is elsewhere in the files checked the defect
 stored WEB Leviticus 21:18; Deuteronomy 15:21; 2 Samuel 4:4. Hebrew WLC, 2026-12-01.
 
 ## Key passages
+- [[David Takes Jerusalem]] — 2 Samuel 5:6, 8; *the blind and the lame*, the Jebusites' boast, David's order, and the saying *can't come into the house*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; Mephibosheth, *lame in his feet* from the age of five.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, the indebted, and the discontented gather to David.
 - [[David Marries Michal]] — 1 Samuel 18:23; *I am a poor man, and little known*; *rāš*, otherwise only in Nathan's parable.

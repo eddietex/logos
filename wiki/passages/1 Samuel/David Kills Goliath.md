@@ -174,7 +174,7 @@ Goliath's, and it cuts off its owner's head.
 - **Jerusalem, and the tent.** David *brought it to Jerusalem* (54), the only time 1 Samuel names the city
   (stored WEB). Jerusalem is still Jebusite in the books stored so
   far, *the Jebusites dwell with the children of Benjamin in Jerusalem to this day* (Judges 1:21; 19:10–12), and the
-  city's capture is narrated in 2 Samuel 5:6–9 (not yet ingested; not quoted). So either the verse looks ahead, or the
+  city's capture is narrated in 2 Samuel 5:6–9 ([[David Takes Jerusalem]]). So either the verse looks ahead, or the
   head was brought there later, or the verse comes from a later hand; those are the usual explanations (recalled, not
   checked), and the wiki does not choose. David has no tent of his own in the narrative so far. Goliath's sword turns
   up later at [[Nob]], *wrapped in a cloth behind the ephod* (21:9; see [[David at Nob]]), so the armor and the
@@ -238,7 +238,7 @@ Saul falls on *the sword*, and the Philistines cut off his head and put his armo
 - 2 Samuel 6:2, 18 — *the name of Yahweh of Armies*
 - 1 Samuel 16:7, 12 — the outward appearance — [[Samuel Anoints David]]
 - 1 Samuel 21:9 — Goliath's sword at Nob — [[David at Nob]]
-- Judges 1:21; 19:10–12; 2 Samuel 5:6–9 — Jerusalem still Jebusite
+- Judges 1:21; 19:10–12 — Jerusalem still Jebusite; taken in [[David Takes Jerusalem]] (2 Samuel 5:6–9)
 
 ## Notes
 

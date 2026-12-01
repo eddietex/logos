@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Murder of Ishbosheth]] — **2 Samuel 4:4** — *Now Jonathan, Saul's son, had a son who was lame in his feet …
   As she hurried to flee, he fell and became lame. His name was Mephibosheth.* Stored WEB.
-- **2 Samuel 5:6, 8** *(not yet ingested)* — *"The blind and the lame will keep you out of here"* … *"Whoever strikes the
+- [[David Takes Jerusalem]] — **2 Samuel 5:6, 8** — *"The blind and the lame will keep you out of here"* … *"Whoever strikes the
   Jebusites, let him go up to the watercourse and strike those lame and blind, who are hated by David's soul." Therefore
   they say, "The blind and the lame can't come into the house."* Stored WEB.
 - **2 Samuel 9:3, 13** *(not yet ingested)* — *"Jonathan still has a son, who is lame in his feet."* … *So Mephibosheth
@@ -40,6 +40,12 @@ order turns the phrase on them, and a saying comes out of it: *The blind and the
 Four chapters later a lame man *ate continually at the king's table* in Jerusalem (9:13), and the narrator ends the
 chapter on his feet. The text does not set the saying against the table; the two stand four chapters apart, and the
 house of 5:8 is not identified (the temple, the palace, or the city are all readings, recalled, not checked).
+
+**The pair reversed, and a Ketiv.** The Jebusites say *the blind and the lame* (5:6); David's order has *the lame and the
+blind* (5:8). The order throws their words back at them. The Ketiv of 5:8 reads *śānəʾû*, *they hate* David's soul; the
+Qere, which the WEB follows, *śənuʾê*, *hated by* David's soul (WLC). The defenders' verb in 5:6, *hĕsîrəḵā*, *will turn
+you away*, is singular with the plural pair as subject, and the WEB's *will keep you out* smooths it. See
+[[David Takes Jerusalem]].
 
 **Lameness as a plea.** At 19:26 Mephibosheth's lameness is his defense: he could not saddle the donkey himself, and his
 servant deceived him. Ziba had told David the opposite (16:3, recalled). David divides the land between them (19:29,

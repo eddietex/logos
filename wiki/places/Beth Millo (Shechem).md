@@ -23,7 +23,7 @@ fulfilment of the curse at all, and the narrator says only that *the curse of Jo
 (9:57). See [[The Fall of Abimelech]].
 
 The page is qualified from the start because Jerusalem also has a *Millo*: *David built around from
-Millo and inward* (2 Samuel 5:9, WEB checked at bible-api.com; not yet ingested). The wiki does not
+Millo and inward* (2 Samuel 5:9), now in [[David Takes Jerusalem]]; see [[Millo (Jerusalem)]]. The wiki does not
 assume the two are related beyond the common word.
 
 See [[Abimelech Made King at Shechem]]. Source: stored WEB Judges 9:6, 20, 46–49; 2 Samuel 5:9 checked
@@ -37,6 +37,7 @@ at bible-api.com (WEB), 2026-11-15; Hebrew WLC (OpenScriptures morphhb), 2026-11
 ## Related places
 - [[Shechem (city)]] — the town it belongs to, or stands beside.
 - [[The Tower of Shechem]] — sometimes identified with it; not by the text.
+- [[Millo (Jerusalem)]] — the only other *Millo* in the files checked; not assumed related.
 
 ## Events here
 - Assembles with the men of Shechem to make Abimelech king — Judges 9:6

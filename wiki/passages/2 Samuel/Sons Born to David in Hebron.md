@@ -191,7 +191,7 @@ will never depart from your house* (12:10, stored WEB; not yet ingested) is stil
   [[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]]
 - [[The Law for the King]] (Deuteronomy 17:17) — *He shall not multiply wives to himself*
 - [[David Among the Philistines at Ziklag]] (1 Samuel 27:8) — the Geshurites raided
-- 2 Samuel 5:13–16 *(not yet ingested)* — the sons born in Jerusalem —
+- [[David Takes Jerusalem]] (2 Samuel 5:13–16) — the sons born in Jerusalem —
   [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]]
 - 2 Samuel 13–18 *(not yet ingested)* — Amnon, Tamar, and Absalom; Absalom's flight to Talmai in Geshur
 - 1 Kings 1–2 *(not yet ingested)* — Adonijah's claim, *born after Absalom*

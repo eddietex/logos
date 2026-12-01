@@ -30995,3 +30995,65 @@ claims cover those files only. Whether Chronicles narrates Samuel's anointing of
 beyond 2 Kings 23:4, are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 5.6-16 — David Takes Jerusalem
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its eleventh pericope, 2 Samuel 5:6–16, as
+[[David Takes Jerusalem]]: *the king and his men* march on the Jebusites, *the inhabitants of the land*, who taunt that
+*the blind and the lame* will turn David away (a singular verb, *hĕsîrəḵā*, with the plural pair); *Nevertheless David
+took the stronghold of Zion*, the first occurrence of *ṣiyyôn* in the Bible's order and its only one in Samuel; David's
+order to *go up to the watercourse* (*ṣinnôr*, elsewhere in the files checked only Psalm 42:7) and the saying *The blind
+and the lame can't come into the house* (Ketiv *they hate*, Qere *hated by* David's soul); *David's city*, the Millo,
+and *Yahweh, the God of Armies* (*yhwh ʾĕlōhê ṣəḇāʾôṯ*, otherwise only 1 Kings 19:10, 14); Hiram's cedar and craftsmen;
+*David perceived that Yahweh had established him* (*hĕḵînô*, the verb of 1 Samuel 13:13 and 20:31) *for his people
+Israel's sake*; more concubines and wives; eleven sons born in Jerusalem, Solomon fourth. Book status now `in-progress`
+(11 / 43).
+
+Created: people [[Hiram (king of Tyre)]] and [[Nathan (son of David)]]; place [[Millo (Jerusalem)]]; connections
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]] (the Chronicles parallel: *all Israel*, *Jebus*,
+no blind and lame, Joab first up and made *chief*, *they called* for *he called*),
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]] (*ʾerez* in 2 Samuel only at 5:11; 7:2, 7; Hiram's cedar for
+David's house and Solomon's temple), and [[Established King over Israel - Saul, David, and Solomon]] (*kûn* with the
+kingdom from 1 Samuel 13:13 to 1 Kings 2:46).
+
+Revised: book [[2 Samuel]]; people [[David]], [[Solomon]], [[The Jebusites]], [[Joab]] (not named in 2 Samuel 5; a
+section on 1 Chronicles 11:6, 8); places [[Jerusalem]], [[Zion]] (new lead section; the Song of Solomon section kept and
+relabelled), [[Tyre]], [[Hebron]], [[Beth Millo (Shechem)]]; themes [[Kingship and Empire]], [[City and Civilization]],
+[[The Poor and the Vulnerable]], [[The Names of God]], [[Marriage]]; connections
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]],
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]] (the reversed pair and the Ketiv),
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]], and
+[[The City of a Foreigner - Jebus Passed By for Gibeah]] (*Jebus* only at Judges 19:10–11 and 1 Chronicles 11:4–5).
+Stale *not yet ingested* pointers to 2 Samuel 5:6–16 replaced with links on [[David King over All Israel]],
+[[Sons Born to David in Hebron]], [[David Kills Goliath]] (two places), and [[No Smith in Israel]], and in the prose of
+[[Jerusalem]] and [[Beth Millo (Shechem)]]. Also updated `wiki/books/index.md`, People Index A-E (one revised), F-M (one
+new, two revised), N-Z (one new, one revised), `wiki/places/index.md` (one new, four revised), `wiki/themes/index.md`
+(five revised), Connections Index A-C (one revised), D-H (two new, two revised), I-N (one revised), O-S (one new), and
+`wiki/index.md`. Frontmatter totals: 544 passages, 445 people, 646 places, 88 themes, 1035 connections; 14 books
+started, 13 complete.
+
+Judgment calls: the planned boundary 5:6–16 and title stand; the Hiram notice and the son list (5:11–16) stay with the
+capture because they describe what David established in the city, and 5:17 turns to the Philistines. *Hiram (king of
+Tyre)* is qualified from the start against the bronze worker Hiram of 1 Kings 7:13; *Nathan (son of David)* ahead of
+the prophet at 7:2; *Millo (Jerusalem)* to match the existing Shechem page. The nine other Jerusalem sons get no page:
+each appears only in the three son lists, and *Japhia* would collide with [[Japhia (person)]], the king of Lachish. Joab
+gets a section and an *Appears in* entry although 2 Samuel 5 does not name him, because the Chronicles parallel builds
+the capture around him; marked as such on his page. Three claims were checked against the text during writing and
+narrowed: David is not the first to name a conquest for himself (Jair and Nobah, Numbers 32:41–42), the house Hiram's men
+build is not David's first (Saul watched *David's house*, 1 Samuel 19:11), and Hiram is not called the first foreign
+king to come to David with gifts. No contradiction against an existing wiki page needed flagging.
+
+Recorded, not resolved: the grammar of the taunt (prediction or condition); what the *ṣinnôr* was and what *reach* it
+means; Ketiv against Qere at 5:8; which *house* the saying bars; Joab's appointment (Chronicles places it here, Samuel
+has him in command at 2:13); what the Millo was; when Hiram's embassy came, given his reign into Solomon's twentieth
+year; the mothers of the Jerusalem sons; eleven names against thirteen; what became of the Jebusites after the capture.
+
+Sources: 2 Samuel 5:6–16 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 2:12, 24, 46; 5:1–12; 7:13–14; 8:1; 9:10–15, 24; 11:27; 2 Kings 12:20; 1 Chronicles 11:1–9; 14:1–7;
+2 Chronicles 2:3; 32:5; Psalm 42:7; Zechariah 12:12; Luke 3:31 checked at bible-api.com (`translation=web`), 2026-12-01.
+Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`,
+`1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and `Isa`, checked 2026-12-01; occurrence claims cover those files only. The
+meaning *fill* for *millôʾ*, the older conditional reading of the taunt, the Gihon water-shaft identification, and
+1 Kings 4:5's sons of Nathan are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

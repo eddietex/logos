@@ -150,6 +150,20 @@ See [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
 [[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]], and
 [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]].
 
+[[David Takes Jerusalem]] (5:6–16) gives the new king a capital. *The king and his men*, not all Israel, march on the
+city the Jebusites had held through Joshua and Judges, and [[The Jebusites]] taunt that *the blind and the lame* will keep
+David out (5:6). *Nevertheless David took the stronghold of Zion. This is David's city* (5:7), the first occurrence of
+*Zion* in the Bible's order. The only detail of the capture is David's order, *go up to the watercourse and strike those
+lame and blind, who are hated by David's soul*, and the saying left by it, *The blind and the lame can't come into the
+house* (5:8). David lives in the stronghold, names it for himself, and builds *from Millo and inward* (5:9). *David grew
+greater and greater; for Yahweh, the God of Armies, was with him* (5:10). [[Hiram (king of Tyre)]] sends cedar and
+craftsmen and they build David a house (5:11); *David perceived that Yahweh had established him king over Israel, and
+that he had exalted his kingdom for his people Israel's sake* (5:12), the verb of the kingdom Saul would have had
+(1 Samuel 13:13). He takes more concubines and wives, and eleven sons are born in Jerusalem, [[Solomon]] fourth
+(5:13–16). See [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], and
+[[Established King over Israel - Saul, David, and Solomon]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -179,7 +193,7 @@ merge, or reorder them freely.
 - [x] [[Joab Murders Abner]] — 2 Samuel 3:22–39
 - [x] [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12
 - [x] [[David King over All Israel]] — 2 Samuel 5:1–5
-- [ ] David Takes Jerusalem — 2 Samuel 5:6–16
+- [x] [[David Takes Jerusalem]] — 2 Samuel 5:6–16
 - [ ] David Defeats the Philistines in the Valley of Rephaim — 2 Samuel 5:17–25
 - [ ] Uzzah and the Ark — 2 Samuel 6:1–11
 - [ ] The Ark Brought to the City of David — 2 Samuel 6:12–23
@@ -214,7 +228,8 @@ merge, or reorder them freely.
 - [ ] David's Census and the Threshing Floor — 2 Samuel 24:1–25
 
 ## Key themes
-- [[Kingship and Empire]] — the book's subject; the crown brought to David by an Amalekite (1:10)
+- [[Kingship and Empire]] — the book's subject; the crown brought to David by an Amalekite (1:10); a capital, a palace,
+  and a kingdom *established … for his people Israel's sake* (5:6–12)
 - [[Mourning and Lament]] — torn clothes, mourning, weeping, and fasting *until evening* (1:11–12)
 - [[Blood]] — *Your blood be on your head* (1:16)
 - [[Deception]] — the Amalekite's account, which 1 Samuel 31 does not support (1:6–10)
@@ -224,14 +239,17 @@ merge, or reorder them freely.
 - [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
 - [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31)
 - [[Brotherhood]] — Israel fighting *their brothers* (2:26–27), and the blood feud of Zeruiah's three sons (2:18–24)
-- [[Marriage]] — six wives at Hebron, among them a king's daughter from Geshur (3:2–5)
+- [[Marriage]] — six wives at Hebron, among them a king's daughter from Geshur (3:2–5); *more concubines and wives* in
+  Jerusalem (5:13)
 - [[Birthright and the Firstborn]] — *his firstborn was Amnon*; the six heirs in order (3:2–5)
 - [[Vengeance]] — *for the blood of Asahel his brother* (3:27, 30)
 - [[Curse]] — David's curse on the house of Joab (3:29)
 - [[Righteousness]] — *wicked men have slain a righteous person in his own house on his bed* (4:11)
 - [[Covenant]] — *king David made a covenant with them in Hebron before Yahweh* (5:3)
 - [[Call and Election]] — *Yahweh said to you, 'You will be shepherd of my people Israel'* (5:2)
-- [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4)
+- [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4); *the blind and the lame* (5:6, 8)
+- [[City and Civilization]] — the stronghold of Zion named *David's city* and built *from Millo and inward* (5:7–9)
+- [[The Names of God]] — *Yahweh, the God of Armies, was with him* (5:10)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -250,6 +268,9 @@ merge, or reorder them freely.
 - [[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]], sons of [[Rimmon (the Beerothite)]] — Ishbosheth's
   captains and murderers, executed at Hebron (4:2–12)
 - [[Mephibosheth (son of Jonathan)]] — Jonathan's son, lame from the age of five (4:4)
+- [[The Jebusites]] — *the inhabitants of the land*, who hold Jerusalem until David takes it (5:6–8)
+- [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build David's house (5:11)
+- [[Solomon]] and [[Nathan (son of David)]] — among the eleven sons born in Jerusalem (5:14)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -263,4 +284,8 @@ merge, or reorder them freely.
 - [[Beeroth]] and [[Gittaim]] — the murderers' town, and where its people fled (4:2–3)
 - [[Jezreel]] — whence the news of Saul and Jonathan came (4:4)
 - [[Arabah]] — *the way of the Arabah*, walked all night with Ishbosheth's head (4:7)
-- [[Jerusalem]] — *in Jerusalem he reigned thirty-three years over all Israel and Judah* (5:5)
+- [[Jerusalem]] — *in Jerusalem he reigned thirty-three years over all Israel and Judah* (5:5); taken from the Jebusites
+  (5:6–9)
+- [[Zion]] — *the stronghold of Zion*, *David's city* (5:7, 9)
+- [[Millo (Jerusalem)]] — *David built around from Millo and inward* (5:9)
+- [[Tyre]] — Hiram's kingdom (5:11)

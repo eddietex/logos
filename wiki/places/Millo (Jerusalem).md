@@ -1,0 +1,53 @@
+---
+type: place
+also_known_as: [the Millo, the house of Millo]
+tags: [place]
+---
+# Millo (Jerusalem)
+
+## Overview
+
+### Built *from Millo and inward* — 2 Samuel 5:9
+
+*David lived in the stronghold, and called it David's city. David built around from Millo and inward* (5:9). The Hebrew
+has the article, *min-hammillôʾ*, *from the Millo* (WLC): a structure the reader is assumed to know, named before
+anything else in the city except the stronghold. *Wāḇāyṯâ*, *and inward* (literally *houseward*), gives the
+direction of the building but not its extent. The text does not describe the Millo.
+
+**The word.** *Millôʾ* is usually derived from *mālēʾ*, *to fill*, and taken to mean an earthwork, a terrace fill, or a
+filled-in rampart (reported, not checked against a lexicon). In the WLC files checked (Genesis through 2 Chronicles,
+Psalms, Isaiah) it occurs at Shechem's *Beth Millo* (Judges 9:6, 20) and otherwise only in Jerusalem:
+
+| verse | what is said |
+|---|---|
+| 2 Samuel 5:9 | David builds *from Millo and inward* |
+| 1 Kings 9:15 | Solomon's levy builds *Yahweh's house, his own house, Millo, Jerusalem's wall* |
+| 1 Kings 9:24 | after Pharaoh's daughter moves to her house, *Then he built Millo* |
+| 1 Kings 11:27 | *Solomon built Millo, and repaired the breach of his father David's city*, the occasion of Jeroboam's revolt |
+| 2 Kings 12:20 (WLC 12:21) | Joash struck *at the house of Millo, on the way that goes down to Silla* |
+| 1 Chronicles 11:8 | David *built the city all around, from Millo even around; and Joab repaired the rest of the city* |
+| 2 Chronicles 32:5 | Hezekiah *strengthened Millo in David's city* |
+
+(WEB checked at bible-api.com, 2026-12-01, except 2 Samuel 5:9, stored.) David begins it, Solomon builds it, and
+Hezekiah strengthens it, so it is part of the city's defences across the monarchy. Whether Solomon's *built Millo*
+means a new work or a rebuilding of David's, the texts do not say.
+
+The page is qualified to match [[Beth Millo (Shechem)]]. The wiki does not assume the two are related beyond the common
+word. See [[David Takes Jerusalem]] and [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]].
+
+Source: stored WEB 2 Samuel 5:9; Judges 9:6, 20. WEB 1 Kings 9:15, 24; 11:27; 2 Kings 12:20; 1 Chronicles 11:8;
+2 Chronicles 32:5 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01; occurrence claims cover the files named.
+
+## Appears in
+- [[David Takes Jerusalem]] — 2 Samuel 5:9; *David built around from Millo and inward*.
+
+## Related places
+- [[Zion]] — *the stronghold of Zion*, *David's city*, which David builds around from the Millo (5:7, 9)
+- [[Jerusalem]] — the city
+- [[Beth Millo (Shechem)]] — the only other place called *Millo* in the files checked
+
+## Events here
+- David builds *from Millo and inward* after taking the stronghold — 2 Samuel 5:9.
+- Built again by Solomon (1 Kings 9:15, 24; 11:27), the scene of Joash's murder (2 Kings 12:20), and strengthened by
+  Hezekiah (2 Chronicles 32:5) — not yet ingested.

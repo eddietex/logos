@@ -16,7 +16,7 @@ tags: [connection]
   and increased*
 - [[Sons Born to David in Hebron]] — **2 Samuel 3:1** — *David grew stronger and stronger, but Saul's house grew weaker
   and weaker.*
-- **2 Samuel 5:10** *(not yet ingested; stored WEB)* — *David grew greater and greater; for Yahweh, the God of Armies, was
+- [[David Takes Jerusalem]] — **2 Samuel 5:10** — *David grew greater and greater; for Yahweh, the God of Armies, was
   with him.* Repeated at 1 Chronicles 11:9 (WEB checked).
 - **2 Samuel 15:12** *(not yet ingested; stored WEB)* — *The conspiracy was strong; for the people increased continually
   with Absalom.*
@@ -45,7 +45,9 @@ Jehoshaphat. The list above keeps only the verses where something grows.
 **Two of David.** 2 Samuel 3:1 and 5:10 frame the war of the houses and the taking of Jerusalem. In 3:1 David is *going
 and strong* and Saul's house *going and poor* — *dal*, the word of Hannah's *He raises up the poor out of the dust*
 (1 Samuel 2:8). In 5:10, with Saul's house gone, David is *going and great*, and the narrator gives the reason he did
-not give at 3:1: *for Yahweh, the God of Armies, was with him*.
+not give at 3:1: *for Yahweh, the God of Armies, was with him*. The title, *yhwh ʾĕlōhê ṣəḇāʾôṯ*, occurs in the files
+checked only here and at 1 Kings 19:10, 14; the Chronicles parallel has *Yahweh of Armies* (1 Chronicles 11:9, WLC). The
+growth follows the capture of Jerusalem in the same pericope (5:6–9), but 5:10 names no event as its cause.
 
 **Exactly the same words.** *Hôlēḵ wəḥāzēq*, *going and strong*, occurs twice in the files checked: the trumpet at
 Sinai (Exodus 19:19) and David (2 Samuel 3:1). The narrator does not draw the comparison.

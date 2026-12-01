@@ -13,6 +13,20 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### Not named at Jerusalem; *chief* in Chronicles — 2 Samuel 5:6–10
+
+2 Samuel's account of the capture of Jerusalem does not name him: *The king and his men* go up, *David took the
+stronghold of Zion*, and David's order is that *whoever strikes the Jebusites* should *go up to the watercourse* (5:6–8).
+The Chronicles parallel builds the scene around him. David says *Whoever strikes the Jebusites first shall be chief and
+captain*, and *Joab the son of Zeruiah went up first, and was made chief*; afterwards *Joab repaired the rest of the
+city* (1 Chronicles 11:6, 8, WEB checked; *wayhî ləroʾš*, *yəḥayyeh*, WLC). In 2 Samuel he already commands David's
+servants at Gibeon (2:13) and the narrator never says how he was appointed. Chronicles places the appointment here.
+The two accounts are recorded side by side, not reconciled. See [[David Takes Jerusalem]] and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]].
+
+Source: stored WEB 2 Samuel 2:13; 5:6–8. WEB 1 Chronicles 11:4–9 checked at bible-api.com (`translation=web`),
+2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Abner killed in the gate — 2 Samuel 3:22–39
 
 Joab comes back *from a raid* with *a great plunder* and is told three times over that Abner *went in peace* (3:22–23).
@@ -82,8 +96,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Returns from a raid; accuses Abner of coming to deceive David; has him brought back from the well of Sirah and kills
   him in the gate of Hebron *for the blood of Asahel his brother*; cursed by David and ordered to mourn — 2 Samuel
   3:22–39.
+- Not named in the capture of Jerusalem; in the Chronicles parallel, first up against the Jebusites and made *chief* —
+  2 Samuel 5:6–10; 1 Chronicles 11:6–8.
 
 ## Appears in
+- [[David Takes Jerusalem]] — 2 Samuel 5:6–10; not named; in 1 Chronicles 11:6, 8 he goes up first, is made *chief*, and
+  repairs the rest of the city.
 - [[Joab Murders Abner]] — 2 Samuel 3:22–31, 39; accuses Abner, recalls him from the well of Sirah, and kills him in the
   gate; David's curse on his house; ordered to mourn; *the sons of Zeruiah are too hard for me*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13–14, 18, 22, 24, 26–28, 30, 32; first appearance in action; leads

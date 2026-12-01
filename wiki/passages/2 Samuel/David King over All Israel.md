@@ -210,7 +210,7 @@ The elders of Israel and the tribes have no page. Abner, who canvassed the elder
 - [[Joshua Commissioned]] (Numbers 27:17) — *who may lead them out, and who may bring them in*
 - [[Abimelech Made King at Shechem]] (Judges 9:2) — *I am your bone and your flesh*
 - [[The Law for the King]] (Deuteronomy 17:15) — *one from among your brothers*
-- 2 Samuel 5:6–16 *(not yet ingested)* — Jerusalem taken
+- [[David Takes Jerusalem]] (2 Samuel 5:6–16) — the verses after; Jerusalem taken
 - 2 Samuel 7:7–8 *(not yet ingested)* — *shepherd of my people Israel*; *prince over my people*
 - 2 Samuel 19:12–13 *(not yet ingested)* — *You are my bone and my flesh*
 - 1 Chronicles 11:1–3 *(not yet ingested)* — the parallel, with *according to Yahweh's word by Samuel*

@@ -6,6 +6,19 @@ tags: [theme]
 
 ## Definition / overview
 
+### *David's city* — 2 Samuel 5:6–11
+
+A captured city is renamed for its captor: *David lived in the stronghold, and called it David's city* (5:9;
+*wayyiqrāʾ-lāh ʿîr dāwiḏ*, WLC). The first city in Genesis was named by its builder for his son, *Enoch* (Genesis 4:17); Dan named
+Laish for their father (Judges 18:29); Jair and Nobah named their conquests *after his own name* (Numbers 32:41–42).
+David's naming joins that pattern, and *ʿîr dāwiḏ* occurs about forty more times through 2 Chronicles (WLC). The city is
+then built up: *from Millo and inward* (5:9), and by the *craftsmen of wood* and *craftsmen of wall-stone* sent by
+Hiram of Tyre (5:11). The Jebusites thought their walls could be held by the blind and the lame (5:6). See
+[[David Takes Jerusalem]], [[Millo (Jerusalem)]], and [[Zion]].
+
+Source: stored WEB Genesis 4:17; Numbers 32:41–42; Judges 18:29; 2 Samuel 5:6–11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ### Levitical cities — Joshua 21:1–42
 
 The cities include surrounding land for livestock (2, 42). This is settlement provision, not a register of new conquests.
@@ -226,6 +239,7 @@ See [[Return, Return, Shulammite]]. Source: stored WEB Song of Solomon 6:11–7:
 
 ## Key passages
 
+- [[David Takes Jerusalem]] — 2 Samuel 5:6–11; the stronghold of Zion taken and named *David's city*; built from the Millo inward.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 

@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *After he had come from Hebron* — 2 Samuel 5:13
+
+Once Jerusalem is taken, Hebron is named only as the place David left: *David took more concubines and wives for himself
+out of Jerusalem, after he had come from Hebron* (5:13; *ʾaḥărê bōʾô mēḥeḇrôn*, WLC). The verse divides his sons into
+those born in Hebron (3:2–5) and those born in Jerusalem (5:14–16). The royal city of seven and a half years becomes, in
+the narrative, a point of departure. See [[David Takes Jerusalem]]. Source: stored WEB 2 Samuel 3:2–5; 5:13–16. Hebrew
+WLC, 2026-12-01.
+
 ### King over Israel at Hebron — 2 Samuel 5:1–5
 
 *All the tribes of Israel came to David at Hebron* (*ḥeḇrônâ*, 5:1, WLC), and *all the elders of Israel came to the king
@@ -221,6 +229,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[David Takes Jerusalem]] — 2 Samuel 5:13; *after he had come from Hebron*.
 - [[David King over All Israel]] — 2 Samuel 5:1, 3, 5; the tribes and elders come; the covenant *before Yahweh*; David
   anointed king over Israel; seven years and six months.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1, 8, 12; the head brought here; the killers hanged *beside the pool*; the

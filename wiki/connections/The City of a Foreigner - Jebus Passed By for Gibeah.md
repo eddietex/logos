@@ -15,8 +15,8 @@ tags: [connection]
   [[Judah's Conquests and Achsah's Springs]].
 - **Judges 19:10–15** — *"We won't enter into the city of a foreigner that is not of the children of
   Israel; but we will pass over to Gibeah"* (stored WEB). See [[The Levite's Concubine at Gibeah]].
-- **2 Samuel 5:6** — David's men go *"to Jerusalem against the Jebusites, the inhabitants of the land"*
-  (WEB checked at bible-api.com; not in raw). The capture that follows is paraphrased here, not quoted.
+- [[David Takes Jerusalem]] — **2 Samuel 5:6–7** — *"The king and his men went to Jerusalem against the Jebusites, the
+  inhabitants of the land"* … *"Nevertheless David took the stronghold of Zion. This is David's city"* (stored WEB).
 
 ## Analysis
 
@@ -36,9 +36,11 @@ gloss *hîʾ yərûšālāim*, *that is Jerusalem*.
 take Jebus. That the chapter means the reader to weigh Jebus against Gibeah — the foreigner presumed
 dangerous, the brother proved so — is the wiki's reading, and a common one; the text gives no comment.
 
-**Afterward.** Jebus stays Jebusite until David takes it (2 Samuel 5:6–9, paraphrased; only 5:6 checked),
+**Afterward.** Jebus stays Jebusite until David takes it (2 Samuel 5:6–9, [[David Takes Jerusalem]]),
 and Gibeah becomes the town of Saul (1 Samuel 10:26, WEB checked). The two places the Levite chose between
-become the seats of Israel's first two kings. The text of Judges does not look ahead to either.
+become the seats of Israel's first two kings. The Chronicles parallel uses the Levite's name for the city, *Jerusalem
+(also called Jebus)* (1 Chronicles 11:4, WEB checked 2026-12-01); in the WLC files checked, *Jebus* occurs only at Judges
+19:10–11 and 1 Chronicles 11:4–5. The text of Judges does not look ahead to either.
 
 ## Significance
 
@@ -47,6 +49,6 @@ treatment of a stranger at night. It is the same verdict [[Gibeah and Sodom - Ju
 reaches by wording, reached here by geography. See [[Jerusalem]], [[Gibeah (Benjamin)]], and
 [[The Nations]].
 
-Sources: stored WEB Deuteronomy 17:15; Joshua 15:63; 18:28; Judges 1:21; 19:10–15; 1 Samuel 10:26 and 2
-Samuel 5:6 from bible-api.com (WEB), 2026-11-17. Hebrew from the Westminster Leningrad Codex
+Sources: stored WEB Deuteronomy 17:15; Joshua 15:63; 18:28; Judges 1:21; 19:10–15; 1 Samuel 10:26 from
+bible-api.com (WEB), 2026-11-17; 2 Samuel 5:6–9 stored WEB, 2026-12-01. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb), downloaded 2026-11-17.

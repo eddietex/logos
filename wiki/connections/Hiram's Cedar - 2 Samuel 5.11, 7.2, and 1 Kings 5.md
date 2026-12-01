@@ -1,0 +1,59 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5
+
+## Passages involved
+
+- [[David Takes Jerusalem]] — **2 Samuel 5:11** — *Hiram king of Tyre sent messengers to David, with cedar trees,
+  carpenters, and masons; and they built David a house.* Stored WEB.
+- **2 Samuel 7:2, 7** *(not yet ingested; stored WEB)* — *See now, I dwell in a house of cedar, but God's ark dwells
+  within curtains.* … *Why have you not built me a house of cedar?*
+- **1 Kings 5:1–12** *(not yet ingested; WEB checked; WLC 5:15–26)* — *Hiram had always loved David* … *command that
+  cedar trees be cut for me out of Lebanon* … *the two of them made a treaty together.*
+- **2 Chronicles 2:3** *(not yet ingested; WEB checked)* — *As you dealt with David my father, and sent him cedars to
+  build him a house in which to dwell, so deal with me.*
+
+## Analysis
+
+**Cedar in 2 Samuel.** *ʾErez*, *cedar*, occurs in 2 Samuel only at 5:11 and 7:2, 7 (WLC). The first is wood for the
+king's house; the second is David comparing his own house with the ark's tent; the third is Yahweh's answer that he
+never asked for one. So the three uses make a short argument: Hiram's gift gives David the house, David notices that
+the ark has none, and Yahweh says the ark never needed one.
+
+| verse | Hebrew | WEB |
+|---|---|---|
+| 5:11 | *waʿăṣê ʾărāzîm … wayyiḇnû-ḇayiṯ ləḏāwiḏ* | *cedar trees … and they built David a house* |
+| 7:2 | *ʾānōḵî yôšēḇ bəḇêṯ ʾărāzîm* | *I dwell in a house of cedar* |
+| 7:7 | *lāmmâ lōʾ-ḇənîṯem lî bêṯ ʾărāzîm* | *Why have you not built me a house of cedar?* |
+
+**The builders.** *Ḥārāšê ʿēṣ wəḥārāšê ʾeḇen qîr*, *craftsmen of wood and craftsmen of wall-stone* (5:11, WLC). In the files
+checked *ḥārāšê ʾeḇen* recurs only in David's stockpile for the temple, *cutters and workers of stone and timber*
+(1 Chronicles 22:15). The kind of crew that builds the king's house is the kind David gathers for Yahweh's.
+
+**Hiram to Solomon.** In 1 Kings Hiram sends to Solomon first, *for he had heard that they had anointed him king in the
+place of his father, and Hiram had always loved David* (5:1). Solomon's reply picks up the house theme from 2 Samuel 7:
+David *could not build a house for the name of Yahweh his God because of the wars* (5:3), and now *I intend to build a
+house for the name of Yahweh my God* (5:5). Hiram supplies *timber of cedar* and *cypress* from Lebanon by sea, Solomon
+pays in wheat and oil, and *the two of them made a treaty* (5:8–12, WEB checked). In 2 Chronicles Solomon makes the link
+himself: *As you dealt with David my father, and sent him cedars to build him a house in which to dwell, so deal with
+me* (2:3).
+
+**Love and brotherhood.** *Hiram had always loved David*, *ʾōhēḇ hāyâ ḥîrām lədāwiḏ kol-hayyāmîm* (1 Kings 5:15 WLC).
+Later Hiram calls Solomon *my brother* over the cities of Cabul (9:13, WEB checked). The texts give the alliance the
+words of kinship and affection. Whether *love* here is treaty language (recalled, not checked) or personal, the text
+does not say.
+
+## Significance
+
+The cedar Hiram sends David at 5:11 is the first step in a thread that runs to the temple. The king's house is built
+first, and David's discomfort at living in it while the ark has only curtains starts the conversation in 2 Samuel 7
+about who builds whose house. Then the same foreign king supplies the same wood for the house of Yahweh. The texts do
+not comment on the order. See [[Hiram (king of Tyre)]], [[Tyre]], [[Lebanon]], [[The Dwelling of God]], and
+[[Kingship and Empire]].
+
+Sources: stored WEB 2 Samuel 5:11; 7:2, 7. WEB 1 Kings 5:1–12; 9:10–14; 2 Chronicles 2:3 checked at bible-api.com
+(`translation=web`), 2026-12-01; not stored. 1 Chronicles 22:15 Hebrew only. Hebrew from the Westminster Leningrad
+Codex (OpenScriptures morphhb), files `Gen` through `2Chr`, checked 2026-12-01; occurrence claims cover those files only.

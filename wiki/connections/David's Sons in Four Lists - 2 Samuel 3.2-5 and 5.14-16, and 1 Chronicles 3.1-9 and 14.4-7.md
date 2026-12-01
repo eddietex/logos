@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[Sons Born to David in Hebron]] — **2 Samuel 3:2–5** — six sons born in Hebron, each with his mother.
-- **2 Samuel 5:13–16** *(not yet ingested; stored WEB)* — *David took more concubines and wives for himself out of
+- [[David Takes Jerusalem]] — **2 Samuel 5:13–16** — *David took more concubines and wives for himself out of
   Jerusalem … These are the names of those who were born to him in Jerusalem* — eleven names.
 - **1 Chronicles 3:1–9** *(not yet ingested; WEB checked)* — both groups together: six in Hebron, *four, of Bathshua the
   daughter of Ammiel*, then nine more; *besides the sons of the concubines; and Tamar was their sister*.
@@ -32,7 +32,8 @@ Chronicles drops Nabal from Abigail's name and adds the sum, *six were born to h
 *seven years and six months* (1 Chronicles 3:4), the figure of 2 Samuel 2:11 and 5:5 (see
 [[The Number of the Days - David at Ziklag and at Hebron]]).
 
-**The Jerusalem sons (2 Samuel 5:14–16; 1 Chronicles 3:5–8; 14:4–7).** Recorded here ahead of their ingest:
+**The Jerusalem sons (2 Samuel 5:14–16; 1 Chronicles 3:5–8; 14:4–7).** Ingested with [[David Takes Jerusalem]]. Of the eleven, [[Solomon]] and [[Nathan (son of David)]] have pages; the other nine
+appear only in these lists:
 
 | 2 Samuel 5 | 1 Chronicles 3 | 1 Chronicles 14 |
 |---|---|---|
@@ -55,6 +56,10 @@ gives the first four a mother, *Bathshua the daughter of Ammiel* (3:5), the woma
 of Eliam* (11:3, stored WEB). 1 Chronicles 14:7 has *Beeliada* where the others have *Eliada*, *bəʿelyāḏāʿ*, *baʿal* where
 they have *ʾēl* (WLC; compare *Ishbosheth* and *Eshbaal*, [[Ishbosheth]]).
 
+**Wives and concubines.** 2 Samuel 5:13 introduces the Jerusalem sons with *more concubines and wives … out of
+Jerusalem*; 1 Chronicles 14:3 has *more wives at Jerusalem* and no concubines (WEB; WLC *mîrûšālaim* against
+*bîrûšālaim*).
+
 **What the lists leave out.** None of them names a daughter except Tamar (1 Chronicles 3:9), and none names the sons of
 the concubines. Michal has no son (2 Samuel 6:23).
 
@@ -67,5 +72,5 @@ sons. Chronicles joins the two into one genealogy of the royal line. The differe
 not resolved.
 
 Sources: stored WEB 2 Samuel 2:11; 3:2–5; 5:5, 13–16; 6:23; 11:3. WEB 1 Chronicles 3:1–9; 14:3–7 checked at
-bible-api.com (`translation=web`), 2026-11-30; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
+bible-api.com (`translation=web`), 2026-11-30 (14:3–7 again 2026-12-01); not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), files `2Sam` and `1Chr`, checked 2026-11-30.

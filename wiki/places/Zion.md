@@ -12,7 +12,25 @@ the Psalms and the Prophets into the city of God, the place of his dwelling, and
 there. The wiki has not yet ingested any of those books, so this page records only what has been
 read so far.
 
-**Its first appearance in the wiki's ingested text is in [[Solomon's Wedding Procession]].** *"Go
+### *The stronghold of Zion* — 2 Samuel 5:7, 9
+
+*Nevertheless David took the stronghold of Zion. This is David's city* (5:7). *Wayyilkōḏ dāwiḏ ʾēṯ məṣuḏaṯ ṣiyyôn hîʾ
+ʿîr dāwiḏ* (WLC). This is the name's first occurrence in the Bible's order. In the WLC files checked (Genesis through 2
+Chronicles), *ṣiyyôn* occurs otherwise only at 1 Kings 8:1, 2 Kings 19:21 and 31, 1 Chronicles 11:5 (the parallel), and
+2 Chronicles 5:2, and in 1–2 Samuel only here. In the narrative books, then, Zion first names a fortress, *məṣuḏaṯ
+ṣiyyôn*, and the narrator glosses it at once with David's name. David *lived in the stronghold, and called it David's
+city* (5:9). The fortress was the Jebusites'; the narrator does not say who named it Zion. The word *məṣûḏâ* is the one for David's own refuges in his fugitive years (1 Samuel 22:4–5; 24:22), and for
+Yahweh in his song, *my rock, my fortress* (2 Samuel 22:2). 1 Kings 8:1 brings the ark up *out of David's city, which is
+Zion* (WEB checked). Where on the ridge the stronghold stood is not given by
+the text. See [[David Takes Jerusalem]] and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]].
+
+Source: stored WEB 1 Samuel 22:4–5; 24:22; 2 Samuel 5:7, 9; 22:2. WEB 1 Kings 8:1 checked at bible-api.com, 2026-12-01.
+Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Chr`, 2026-12-01.
+
+### *Daughters of Zion* — Song of Solomon 3:11
+
+**Its first appearance in the wiki's ingested text was in [[Solomon's Wedding Procession]]**, before Samuel was reached. *"Go
 out, you daughters of Zion, and see king Solomon"* (Song of Solomon 3:11). This is the only time the
 Song names Zion. The phrase, *bǝnôṯ ṣiyyôn* (Sefaria, *Miqra according to the Masorah*), stands in
 parallel with *"the daughters of Jerusalem"* in the verse before it (3:10). So Zion here is another
@@ -22,8 +40,7 @@ as the same group as [[The Daughters of Jerusalem]], and marks that as a reading
 Zion is not a setting in the Song. The procession of 3:6–11 comes up from the wilderness, and the
 poem does not say where it arrives.
 
-How Zion came to be part of Jerusalem is told in 2 Samuel 5: *"David took the stronghold of Zion.
-This is David's city"* (5:7). Micah 4:8 calls [[The Tower of Eder]] *"the hill of the daughter of
+How Zion came to be part of Jerusalem is told in 2 Samuel 5, above. Micah 4:8 calls [[The Tower of Eder]] *"the hill of the daughter of
 Zion"*, as quoted on that page; Micah is not yet ingested.
 
 Sources: Song of Solomon 3:10–11 from the stored WEB; Hebrew from Sefaria's *Miqra according to the
@@ -32,14 +49,17 @@ was not fetched.
 
 ## Appears in
 
+- [[David Takes Jerusalem]] — 2 Samuel 5:7, 9; *the stronghold of Zion*, taken, and named *David's city*.
 - [[Solomon's Wedding Procession]] — Song of Solomon 3:11; *"daughters of Zion"*, summoned to see
   king Solomon.
 
 ## Related places
 
 - [[Jerusalem]] — the city whose hill Zion is; named beside it in Song 3:10–11.
+- [[Millo (Jerusalem)]] — *David built around from Millo and inward*, from the stronghold (2 Samuel 5:9).
 - [[The Tower of Eder]] — *"the hill of the daughter of Zion"* in Micah 4:8.
 
 ## Events here
 
-None narrated yet.
+- David takes the stronghold of Zion from the Jebusites, lives in it, and calls it *David's city* — 2 Samuel 5:7, 9,
+  [[David Takes Jerusalem]].

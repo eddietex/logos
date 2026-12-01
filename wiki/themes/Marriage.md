@@ -6,6 +6,21 @@ tags: [theme]
 
 ## Definition / overview
 
+### More concubines and wives — 2 Samuel 5:13
+
+*David took more concubines and wives for himself out of Jerusalem, after he had come from Hebron; and more sons and
+daughters were born to David* (5:13). This is the first time the text gives David concubines, *pîlaḡšîm* (WLC), and the
+word will recur around his house: the ten he leaves *to keep the house* (15:16), Absalom going in to them (16:21–22), and
+their confinement (20:3). In 2 Samuel it was first used for Saul's concubine Rizpah (3:7). *Out of Jerusalem*,
+*mîrûšālaim*: women of the newly taken city; 1 Chronicles 14:3 has *more wives at Jerusalem* and no concubines (WEB
+checked; WLC). The Hebron list named a mother for each son (3:2–5); the Jerusalem list names none (5:14–16). The law of
+the king, *He shall not multiply wives to himself* (Deuteronomy 17:17), is again not cited. See
+[[David Takes Jerusalem]] and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+
+Source: stored WEB Deuteronomy 17:17; 2 Samuel 3:2–7; 5:13–16; 15:16; 16:21–22; 20:3. WEB 1 Chronicles 14:3 checked at
+bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### A concubine and a wife taken back — 2 Samuel 3:7, 13–16
 
 Two of Saul's women are moved by the politics of his house. His concubine [[Rizpah]] is named only as the subject of a
@@ -666,6 +681,7 @@ Rachel, too, sided with her husband against her father with the teraphim (Genesi
 [[Michal Helps David Escape]]. Source: stored WEB Genesis 31:14–35; 1 Samuel 18:21; 19:11–17; 25:44.
 
 ## Key passages
+- [[David Takes Jerusalem]] — 2 Samuel 5:13; *more concubines and wives … out of Jerusalem*; the first mention of David's concubines.
 - [[Abner Comes Over to David]] — 2 Samuel 3:7, 13–16; Saul's concubine Rizpah; Michal taken from *her husband* Paltiel and returned to David.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; six mothers of David's six Hebron sons, four of them new, one a king's daughter.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *every man with his household*, and David with his two

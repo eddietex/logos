@@ -6,6 +6,22 @@ tags: [theme]
 
 ## Definition / overview
 
+### A capital, a palace, and an established kingdom — 2 Samuel 5:6–16
+
+The new king's first act is to take a city. *The king and his men* (5:6), David's own band rather than the tribes, take
+the Jebusite stronghold, and so it becomes *David's city* (5:7, 9), a capital that neither Judah nor the northern tribes
+can claim against him. Then the narrator lists what a king acquires: fortifications (*from Millo and inward*, 5:9), a
+foreign ally who sends cedar and builders (5:11), a palace (*they built David a house*), and a larger household of
+concubines, wives, and heirs (5:13–16). Between the palace and the household stands what David *perceived*: *that
+Yahweh had established him king over Israel, and that he had exalted his kingdom for his people Israel's sake* (5:12).
+The verb *hēḵîn* is the one Samuel used of the kingdom Saul would have had (1 Samuel 13:13), and *for his people's
+sake* (*baʿăḇûr ʿammô*, WLC) puts the kingdom's purpose outside the king. The law for the king forbade a king to
+*multiply wives* (Deuteronomy 17:17), and the narrator records *more concubines and wives* without comment. See
+[[David Takes Jerusalem]], [[Established King over Israel - Saul, David, and Solomon]], and
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]].
+
+Source: stored WEB Deuteronomy 17:17; 1 Samuel 13:13; 2 Samuel 5:6–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Covenant, anointing, and formula — 2 Samuel 5:1–5
 
 The kingship over Israel is conferred in a fixed order. The tribes give reasons, kinship (*your bone and your flesh*),
@@ -1018,6 +1034,7 @@ is a lame five-year-old (4:4). See [[The Murder of Ishbosheth]] and
 [[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]]. Source: stored WEB 2 Samuel 4:1–12.
 
 ## Key passages
+- [[David Takes Jerusalem]] — 2 Samuel 5:6–16; a capital taken by the king's men; Hiram's cedar palace; *Yahweh had established him king … for his people Israel's sake*.
 - [[David King over All Israel]] — 2 Samuel 5:1–5; the tribes' three reasons; covenant *before Yahweh*; the third anointing; the regnal formula.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12; Ishbosheth killed by his captains; David executes the killers.
 - [[Joab Murders Abner]] — 2 Samuel 3:36–39; *whatever the king did pleased all the people*; *weak today, though anointed king*.
