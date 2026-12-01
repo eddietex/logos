@@ -64,3 +64,10 @@ and the man who would not stretch out his hand against Saul mourns him and execu
 
 Sources: stored WEB 1 Samuel 2:34; 4:12–18; 17:38; 18:3; 20:42; 31:9; 2 Samuel 1:1–16, 20; 4:10. Hebrew from the
 Westminster Leningrad Codex (OpenScriptures morphhb), files `1Sam` and `2Sam`, checked 2026-11-30.
+
+### 2 Samuel 4:10 now ingested
+
+*Wəhûʾ hāyâ ḵiməḇaśśēr bəʿênāyw*, *thinking that he brought good news*, literally *he was as a bearer of good news in
+his own eyes* (4:10, WLC). *Məḇaśśēr* is the noun for the runner from Aphek, *He who brought the news* (1 Samuel 4:17).
+In David's retelling the Amalekite is a *məḇaśśēr* only *in his own eyes*. See [[The Murder of Ishbosheth]]. Source:
+stored WEB 1 Samuel 4:17; 2 Samuel 4:10. Hebrew WLC, 2026-12-01.

@@ -145,3 +145,14 @@ follows; David asks Yahweh to *reward the evildoer* (3:39). Solomon later speaks
 head of Joab* (1 Kings 2:33, WEB checked). See [[Joab Murders Abner]] and
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 2 Samuel 1:16;
 3:28–29, 39. WEB 1 Kings 2:33 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC, 2026-12-01.
+
+### 2 Samuel 4:11 — *biqqēš*, the blood required at once
+
+David to Ishbosheth's killers: *should I not now require his blood from your hand, and rid the earth of you?*
+(*ʾăḇaqqēš ʾeṯ-dāmô miyyeḏḵem ûḇiʿartî ʾeṯḵem min-hāʾāreṣ*, 4:11, WLC). The verb is *biqqēš*, *seek*, not the *dāraš* of
+Genesis 9:5 and 42:22, and this time the reckoning is not left to Yahweh: the killers are executed that day (4:12). The
+second verb is Deuteronomy's for purging *the innocent blood from Israel* (19:13). Set beside 1:16 and 3:28–29, David's
+three answers to killings in 2 Samuel 1–4 run: blood on the killer's own head by his testimony and execution (1:16);
+blood moved to the killer's head and left to Yahweh (3:28–29, 39); blood required from the killers' hands and executed
+(4:11–12). See [[The Murder of Ishbosheth]]. Source: stored WEB Genesis 9:5; 42:22; Deuteronomy 19:13; 2 Samuel 1:16;
+3:28–29, 39; 4:11–12. Hebrew WLC, 2026-12-01.

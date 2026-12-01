@@ -995,7 +995,16 @@ Deuteronomy 20:8. The king who has the people cannot command his commanders: *Th
 hard for me* (3:39). See [[Joab Murders Abner]] and [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source:
 stored WEB Deuteronomy 20:8; 2 Samuel 3:36–39. Hebrew WLC, 2026-12-01.
 
+### The end of Saul's house as a kingdom — 2 Samuel 4:1–12
+
+The king Abner made loses heart at Abner's death, *his hands became feeble* (4:1), and is killed on his bed by two of
+his own captains (4:2–7). The killers bring his head to the king they expect to reward them (4:8), and David executes
+them on his own precedent from Ziklag (4:10–12). The house of Saul has no king left, and the one heir the chapter names
+is a lame five-year-old (4:4). See [[The Murder of Ishbosheth]] and
+[[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]]. Source: stored WEB 2 Samuel 4:1–12.
+
 ## Key passages
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12; Ishbosheth killed by his captains; David executes the killers.
 - [[Joab Murders Abner]] — 2 Samuel 3:36–39; *whatever the king did pleased all the people*; *weak today, though anointed king*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; Abner swears to transfer the kingdom; Rizpah and Michal as claims on Saul's house; *my servant David*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5; Saul's house weaker, David's stronger; the six heirs born at Hebron.

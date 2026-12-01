@@ -328,6 +328,13 @@ Gibeon (2:15) and rallied behind Abner as *one band* (2:25). See [[Abner Comes O
 
 Source: stored WEB 2 Samuel 2:15, 25; 3:17–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Of the children of Benjamin* — 2 Samuel 4:2–3
+
+Ishbosheth's killers, Rechab and Baanah, are *sons of Rimmon the Beerothite, of the children of Benjamin*, with the
+narrator's note that *Beeroth also is considered a part of Benjamin* (4:2): a Gibeonite city (Joshua 9:17) in
+Benjamin's lot (Joshua 18:25). The Benjamite king of Israel is killed by Benjamites of his own. See
+[[The Murder of Ishbosheth]]. Source: stored WEB Joshua 9:17; 18:25; 2 Samuel 4:2–3.
+
 ## Timeline / key events
 
 - Born on the road to Ephrath; [[Rachel]] dies in the labour — Genesis 35:16–19,
@@ -365,9 +372,12 @@ Source: stored WEB 2 Samuel 2:15, 25; 3:17–19. Hebrew WLC (OpenScriptures morp
   suffers with Abner's men 360 dead. [[The Battle at the Pool of Gibeon]]
 - 2 Samuel 3:19 — canvassed separately by Abner for David; *all that seemed good … to the whole house of Benjamin*.
   [[Abner Comes Over to David]]
+- 2 Samuel 4:2–3 — Ishbosheth's killers *of the children of Benjamin*; Beeroth *considered a part of Benjamin*.
+  [[The Murder of Ishbosheth]]
 
 ## Appears in
 
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:2; Rechab and Baanah *of the children of Benjamin*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:19; Abner speaks *in the ears of Benjamin*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:15, 25, 31; twelve champions at the pool; *one band* on a hilltop
   behind Abner; 360 dead of Benjamin and Abner's men.

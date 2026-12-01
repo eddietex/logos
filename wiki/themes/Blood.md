@@ -478,7 +478,16 @@ will return on the head of Joab* (1 Kings 2:33, WEB checked). See [[Joab Murders
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB Joshua 2:19–20;
 Deuteronomy 19:10; 21:8–9; 2 Samuel 3:28–29. Hebrew WLC, 2026-12-01.
 
+### *Should I not now require his blood from your hand?* — 2 Samuel 4:11
+
+David's sentence on Ishbosheth's killers: *ʾăḇaqqēš ʾeṯ-dāmô miyyeḏḵem*, with *biqqēš*, not the *dāraš* of Genesis 9:5,
+*and rid the earth of you*, *ûḇiʿartî*, the verb of Deuteronomy's purge of *the innocent blood* (Deuteronomy 19:13)
+(WLC). Unlike Abner's blood, which David moved to Joab's head and left to Yahweh (3:28–29, 39), this blood is required
+the same day. See [[The Murder of Ishbosheth]] and [[His Blood Is Required - Darash and the Reckoning for Blood]].
+Source: stored WEB Genesis 9:5; Deuteronomy 19:13; 2 Samuel 3:28–29, 39; 4:11. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:11; *should I not now require his blood from your hand, and rid the earth of you?*
 - [[Joab Murders Abner]] — 2 Samuel 3:28–29; *guiltless … of the blood of Abner*; *let it fall on the head of Joab*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:16; *Your blood be on your head; for your mouth has testified against you*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:20; *don't let my blood fall to the earth away from the

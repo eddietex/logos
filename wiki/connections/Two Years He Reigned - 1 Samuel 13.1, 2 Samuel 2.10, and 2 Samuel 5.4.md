@@ -44,7 +44,8 @@ year of Asa king of Judah; and he reigned over Israel two years* (1 Kings 15:25,
 man in Samuel and Kings who reigns over *Israel* without Judah and is given the Judahite formula is Ishbosheth. One
 later king of Judah has his exact *ûštayim šānîm mālaḵ*: Amon (2 Kings 21:19, WLC), whose servants *put the king to
 death in his own house* (21:23, WEB checked). Ishbosheth is killed on his bed by two captains of his own raiding bands
-(2 Samuel 4:2, 5–7, stored WEB; not yet ingested).
+(2 Samuel 4:2, 5–7). See
+[[The Murder of Ishbosheth]].
 
 **David's numbers.** *Thirty years old … forty years* (5:4), then split in 5:5: *In Hebron he reigned over Judah seven
 years and six months; and in Jerusalem he reigned thirty-three years over all Israel and Judah*. The seven and a half

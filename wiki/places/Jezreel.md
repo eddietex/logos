@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### The news from Jezreel — 2 Samuel 4:4
+
+*He was five years old when the news came about Saul and Jonathan out of Jezreel; and his nurse picked him up and fled*
+(4:4). The camp by the spring (1 Samuel 29:1) is where the report of Gilboa came from, and the flight it caused lamed
+[[Mephibosheth (son of Jonathan)]]. See [[The Murder of Ishbosheth]]. Source: stored WEB 1 Samuel 29:1, 11; 2 Samuel
+4:4.
+
 ### In Ishbosheth's kingdom — 2 Samuel 2:9
 
 Third of the six names in Ishbosheth's kingdom, after [[Gilead]] and [[The Ashurites]] (2:9). It is the northern Jezreel,
@@ -30,6 +37,7 @@ Named in Issachar’s border and city register (18–23), totaling sixteen citie
 Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:4; *the news came about Saul and Jonathan out of Jezreel*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; one of the territories of Ishbosheth's kingdom.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1, 11; Israel's camp by the spring; the Philistines go up to it.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.

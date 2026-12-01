@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### The head carried all night — 2 Samuel 4:7
+
+After killing Ishbosheth, Rechab and Baanah *went by the way of the Arabah all night* (*dereḵ hāʿărāḇâ kol-hallāylâ*,
+WLC) and brought his head to Hebron (4:7–8): the Jordan valley route, the reverse of Abner's night march *all that
+night through the Arabah* back to Mahanaim (2:29). The house is not named; the route fits Mahanaim. See
+[[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 2:29; 4:7–8. Hebrew WLC, 2026-12-01.
+
 ### Abner's night march — 2 Samuel 2:29
 
 After Joab's trumpet ends the battle at Gibeon, *Abner and his men went all that night through the Arabah; and they
@@ -94,6 +101,8 @@ Source: stored WEB Deuteronomy 1:1–5.
 **Joshua 12:1–24 — the list of kings.** The east-bank Arabah belongs to Sihon's realm down to the Salt Sea (12:1, 3), and *the Arabah* is also one of the western regions Joshua gives the tribes (8). See [[The Kings Struck Down]].
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:7; Rechab and Baanah carry Ishbosheth's head *by the way of the Arabah all
+  night*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:29; Abner and his men march *all that night through the Arabah* to
   cross the Jordan.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24; *the wilderness of Maon, in the Arabah*.
@@ -121,4 +130,4 @@ Source: stored WEB Deuteronomy 1:1–5.
 - David and his men in the wilderness of Maon, *in the Arabah* — 1 Samuel 23:24, [[Jonathan Strengthens David at Horesh]]
 - Abner and his surviving men march through the Arabah all night retreating from Gibeon to Mahanaim — 2 Samuel 2:29,
   [[The Battle at the Pool of Gibeon]]
-
+- Ishbosheth's killers walk it all night with his head — 2 Samuel 4:7, [[The Murder of Ishbosheth]]

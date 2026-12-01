@@ -75,3 +75,11 @@ yet ingested), the god whose own head lay on the threshold at Ashdod (5:4). 1 Sa
 it off (31:9). See also [[Lest They Abuse Me - Hitallel from Egypt to Gilboa]]. Sources: stored WEB 1 Samuel 4:17;
 5:4; 17:54; 18:4; 19:24; 31:9. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 4:8 — a third head brought to a king
+
+Ishbosheth's head is brought to David at Hebron by his killers (4:8) and buried in the grave of Abner (4:12), the man
+who had brought David to Saul *with the head of the Philistine in his hand* (1 Samuel 17:57). The heads brought to kings
+across Judges, Samuel, and Kings are gathered on
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]]. Source: stored WEB
+1 Samuel 17:57; 2 Samuel 4:8, 12.

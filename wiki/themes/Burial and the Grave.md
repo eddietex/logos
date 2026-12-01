@@ -320,11 +320,20 @@ cannot repay it; the reward is left to Yahweh, and to the king. See [[David Anoi
 
 *King David followed the bier. They buried Abner in Hebron; and the king lifted up his voice, and wept at Abner's grave;
 and all the people wept* (3:31–32). Asahel was carried to his father's tomb at Bethlehem (2:32); Abner, Saul's captain
-and a Benjamite, is buried in David's city, and Ishbosheth's head will be laid *in Abner's grave in Hebron* (4:12,
-stored WEB; not yet ingested). See [[Joab Murders Abner]]. Source: stored WEB 2 Samuel 2:32; 3:31–32; 4:12.
+and a Benjamite, is buried in David's city, and Ishbosheth's head will be laid *in Abner's grave in Hebron* (4:12).
+See [[Joab Murders Abner]] and [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 2:32; 3:31–32; 4:12.
+
+### A head in Abner's grave — 2 Samuel 4:12
+
+*They took the head of Ishbosheth, and buried it in Abner's grave in Hebron* (4:12; *bəqeḇer ʾaḇnēr*, only at 3:32 and
+here in the files checked, WLC). The king and the captain who made him share one grave in David's city; nothing is said
+of the body. The killers are hanged by the pool, and the text does not say whether they were taken down by evening as
+Deuteronomy 21:23 requires. See [[The Murder of Ishbosheth]]. Source: stored WEB Deuteronomy 21:22–23; 2 Samuel 3:32;
+4:12. Hebrew WLC, 2026-12-01.
 
 ## Key passages
 
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:12; Ishbosheth's head buried *in Abner's grave in Hebron*.
 - [[Joab Murders Abner]] — 2 Samuel 3:31–32; the king follows the bier; Abner buried in Hebron, and the king weeps at his grave.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; Asahel carried home and buried *in the tomb of his father,
   which was in Bethlehem*.

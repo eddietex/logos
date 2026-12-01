@@ -29,7 +29,7 @@ you, saying, "I have slain Yahweh's anointed"* (1:14–16).
 **Whether he told the truth.** His account contradicts 1 Samuel 31:3–5, where Saul falls on his own sword and his armor
 bearer *saw that Saul was dead*. The narrator never says he lied, and David does not ask. David's own later account
 describes him as one who *thought that he brought good news* and was killed *which was the reward I gave him for his
-news* (2 Samuel 4:10, stored WEB; not yet ingested). The page records both accounts and does not decide between them.
+news* (2 Samuel 4:10; see [[The Murder of Ishbosheth]]). The page records both accounts and does not decide between them.
 See [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
 
 **Who he is.** An Amalekite at the moment when [[Amalek]] stands behind every turn of the story: Saul lost the kingdom
@@ -42,15 +42,24 @@ throughout 2 Samuel. His dress and the shape of his report repeat the runner fro
 Source: stored WEB Leviticus 24:22; 1 Samuel 4:12–17; 15:26–28; 28:18; 30:17; 31:3–5; 2 Samuel 1:1–16; 4:10. Hebrew
 WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Cited as precedent — 2 Samuel 4:10
+
+David tells Ishbosheth's killers: *when someone told me, "Behold, Saul is dead," thinking that he brought good news, I
+seized him and killed him in Ziklag, which was the reward I gave him for his news* (4:10). *Kiməḇaśśēr bəʿênāyw*, *as a
+bearer of good news in his own eyes* (WLC). In this account David is the one who seized and killed him; at 1:15 *one of
+the young men* struck him at David's order. The charge at 1:14–16 was stretching out the hand against *Yahweh's
+anointed*; here it is the man's expectation of a reward. See [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel
+1:14–16; 4:10. Hebrew WLC, 2026-12-01.
+
 ## Timeline / key events
 - Arrives at Ziklag from Saul's camp, clothes torn and earth on his head; bows to David — 2 Samuel 1:2.
 - Reports the rout and the deaths of Saul and Jonathan — 1:3–4.
 - Claims he killed Saul at Saul's request, and presents the crown and bracelet — 1:6–10.
 - Struck down at David's order, on his own testimony — 1:13–16.
-- Recalled by David to Ishbosheth's murderers as one who *thought that he brought good news* — 4:10 *(not yet
-  ingested)*.
+- Recalled by David to Ishbosheth's murderers as one who *thought that he brought good news* — 4:10.
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:10; recalled by David: *thinking that he brought good news*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:2–16; brings the news, the story, and the crown; executed.
 
 ## Related people

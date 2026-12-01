@@ -147,3 +147,11 @@ See [[The Capture of Ai]]. The wording is checked against WLC (morphhb): the kin
 the king died, and the order of Deuteronomy 21:22 (death, then display) makes display the natural
 reading. The body is then thrown at the city gate and covered with a heap of stones, so the burial
 the law requires is a cairn, not a tomb. Source: stored WEB Joshua 8:29; WLC retrieved 2026-11-10.
+
+### 2 Samuel 4:12 — hanged by the pool
+
+*David commanded his young men, and they killed them, cut off their hands and their feet, and hanged them up beside the
+pool in Hebron* (4:12). *Wayyiṯlû ʿal-habbərēḵâ* (WLC): the verb of Deuteronomy 21:22 and Joshua 10:26, the order death
+then display. No tree is named, and the text does not say when the bodies were taken down; Deuteronomy 21:23's limit is
+not mentioned. Ishbosheth's head, by contrast, is buried the same day (4:12). See [[The Murder of Ishbosheth]]. Source:
+stored WEB Deuteronomy 21:22–23; Joshua 10:26; 2 Samuel 4:12. Hebrew WLC, 2026-12-01.

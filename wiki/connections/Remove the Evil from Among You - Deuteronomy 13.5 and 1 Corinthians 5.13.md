@@ -129,3 +129,13 @@ Benjamite town burned (20:48). The formula meant the offender's death, and in Ju
 beyond the offenders. See [[The War Against Benjamin]] and
 [[The Whole City Went Up - Deuteronomy 13 and Gibeah]]. Source: stored WEB Judges 20:13, 48; Deuteronomy
 17:12; 22:22; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
+
+### 2 Samuel 4:11 — the verb in a king's sentence
+
+*Ûḇiʿartî ʾeṯḵem min-hāʾāreṣ*, *and rid the earth of you* (4:11, WLC): David's sentence on Ishbosheth's killers uses the
+formula's verb in the first person, with the killers themselves as object. The same form, *ûḇiʿartî*, is in the
+prophetic sentences on the houses of Jeroboam and Ahab (1 Kings 14:10; 21:21, WLC; WEB 14:10 checked, *utterly sweep
+away*). Deuteronomy 19:13 applies the formula to a
+deliberate murderer: *you shall purge the innocent blood from Israel*. See [[The Murder of Ishbosheth]]. Source: stored
+WEB Deuteronomy 19:13; 2 Samuel 4:11. WEB 1 Kings 14:10 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew
+WLC, 2026-12-01.

@@ -71,7 +71,7 @@ him. The narrator does not adjudicate. He reports the story only in the young ma
 *chance*, and has David judge him on his own words without asking whether they are true. The usual readings are that he
 lied for a reward, having found the body and the regalia; that Saul's fall had not killed him; or that two traditions
 stand side by side. David's later words lean toward the first, since he recalls the man as one who *thought that he
-brought good news* and got his *reward* (4:10, stored WEB; not yet ingested). The text decides nothing. See
+brought good news* and got his *reward* (4:10; see [[The Murder of Ishbosheth]]). The text decides nothing. See
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]].
 
 The scene is built on the runner who came from Aphek to Shiloh in 1 Samuel 4. Both men come *out of* the battle with
@@ -261,7 +261,7 @@ only in 2:4. The text does not say what David did with them. See [[Kingship and 
 - [[The Blasphemer and One Law for All]] (Leviticus 24:10–23) — *one kind of law for the foreigner*
 - [[Rahab and the Spies]] (Joshua 2:19) — *his blood will be on his head*
 - [[David's Lament for Saul and Jonathan]] (2 Samuel 1:17–27) — the lament that follows
-- 2 Samuel 4:9–11 *(not yet ingested)* — David recalls the Amalekite to Ishbosheth's murderers
+- [[The Murder of Ishbosheth]] (2 Samuel 4:9–11) — David recalls the Amalekite to Ishbosheth's murderers
 - 1 Chronicles 10:1–14 *(not yet ingested)* — the Chronicler's account of the death, which does not include the
   Amalekite
 

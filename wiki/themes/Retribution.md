@@ -778,7 +778,17 @@ reign, in the language of return: *Yahweh will return his blood on his own head*
 stored WEB 2 Samuel 3:39. WEB 1 Kings 2:32 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC,
 2026-12-01.
 
+### Hands and feet — 2 Samuel 4:10–12
+
+David cites the Amalekite's *reward … for his news* (4:10) and then has Ishbosheth's killers put to death, *cut off
+their hands and their feet*, and hanged by the pool in Hebron (4:12). *Qiṣṣēṣ* with hands and feet occurs elsewhere in
+the files checked only at Adoni-Bezek's thumbs and big toes, *As I have done, so God has done to me* (Judges 1:6–7, WLC).
+The text gives no reason for the mutilation. See [[The Murder of Ishbosheth]] and
+[[God Repaid - Adoni-Bezek, Joseph's Brothers, and Abimelech]]. Source: stored WEB Judges 1:6–7; 2 Samuel 4:10–12.
+Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:10–12; the reward for good news; the killers' hands and feet cut off.
 - [[Joab Murders Abner]] — 2 Samuel 3:39; *May Yahweh reward the evildoer according to his wickedness*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:15–16; the bringer of good news is struck down on his own testimony; *the reward I gave
   him for his news* (4:10).

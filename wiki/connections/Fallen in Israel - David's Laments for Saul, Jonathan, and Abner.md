@@ -47,7 +47,7 @@ The text records both laments as David's own, and in the second also records the
 
 David laments three men in the first three chapters of his reign, each one a man whose death cleared his way to the
 throne: Saul, Jonathan, and Abner. Ishbosheth's murder follows in chapter 4, and David's answer there is an execution,
-not a lament (4:9–12, stored WEB; not yet ingested). The wiki records the pattern and does not judge the grief: the text
+not a lament (4:9–12; see [[The Murder of Ishbosheth]]). The wiki records the pattern and does not judge the grief: the text
 calls it lament, and the narrator shows both the weeping and its public reception. See [[Mourning and Lament]],
 [[David]], [[Abner]], and [[Saul]].
 

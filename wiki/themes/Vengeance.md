@@ -329,7 +329,18 @@ answer is not to avenge Abner but to leave it to Yahweh, *May Yahweh reward the 
 (3:39). See [[Joab Murders Abner]] and [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]]. Source: stored WEB
 2 Samuel 2:19–23; 3:27–39. Hebrew WLC, 2026-12-01.
 
+### *Yahweh has avenged my lord the king* — 2 Samuel 4:8–12
+
+Ishbosheth's killers present his head as Yahweh's vengeance: *wayyittēn yhwh … nəqāmôṯ*, *Yahweh has given … vengeances
+today of Saul, and of his offspring* (4:8, WLC). The plural occurs elsewhere in the files checked only in Jephthah's
+daughter's words, *Yahweh has taken vengeance for you on your enemies* (Judges 11:36). David rejects the claim, names the
+dead man *righteous* and the killers *wicked*, and executes them (4:9–12). Men who killed in Yahweh's name for the king's
+benefit are punished by the king. See [[The Murder of Ishbosheth]] and
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]]. Source: stored WEB
+Judges 11:36; 2 Samuel 4:8–12. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:8; *Yahweh has avenged my lord the king today of Saul, and of his offspring*; the claim rejected.
 - [[Joab Murders Abner]] — 2 Samuel 3:27, 30, 39; Joab kills Abner *for the blood of Asahel his brother*; David leaves the evildoer to Yahweh.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:22–24; Abner's dread of Joab's face before killing Asahel, planting
   the blood feud paid in 3:27.

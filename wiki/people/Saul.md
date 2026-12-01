@@ -709,6 +709,15 @@ of Saul, *he will save my people out of the hand of the Philistines* (1 Samuel 9
 
 Source: stored WEB 1 Samuel 9:16; 25:44; 2 Samuel 3:6–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Of Saul, and of his offspring* — 2 Samuel 4:1–12
+
+His son is called only *Saul's son* in 4:1–2 (*ben-šāʾûl*, WLC). The killers present Ishbosheth's head to David as
+Yahweh's vengeance *of Saul, and of his offspring*, *ûmizzarʿô* (4:8), the word of Saul's own request at En Gedi, *that
+you will not cut off my offspring after me* (1 Samuel 24:21), and David had sworn it (24:22). David has the killers
+executed. Of Saul's line through Jonathan the chapter names one survivor, [[Mephibosheth (son of Jonathan)]], lame since
+the news of Saul's death came from Jezreel (4:4). See [[The Murder of Ishbosheth]]. Source: stored WEB 1 Samuel
+24:21–22; 2 Samuel 4:1–12. Hebrew WLC, 2026-12-01.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -808,8 +817,12 @@ Source: stored WEB 1 Samuel 9:16; 25:44; 2 Samuel 3:6–19. Hebrew WLC (OpenScri
 - His concubine Rizpah the occasion of Abner's quarrel with Ishbosheth; Abner swears *to transfer the kingdom from
   Saul's house*; his daughter Michal taken back for David — 2 Samuel 3:6–21, [[Abner Comes Over to David]].
 
+- His son Ishbosheth murdered and the killers executed; the head presented as vengeance *of Saul, and of his offspring*;
+  his grandson Mephibosheth lame — 2 Samuel 4:1–12, [[The Murder of Ishbosheth]].
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:1–10; dead; his son murdered; *Yahweh has avenged my lord the king today of
+  Saul, and of his offspring*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–15; dead; his house, his concubine Rizpah, and his daughter Michal.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1; dead; *Saul's house grew weaker and weaker*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 15; dead; named in *Ishbosheth the son of Saul*.

@@ -13,7 +13,7 @@ tags: [connection]
 - [[Joab Murders Abner]] — **2 Samuel 3:27** — *When Abner was returned to Hebron, Joab took him aside into the
   middle of the gate to speak with him quietly, and struck him there in the body, so that he died, for the blood of
   Asahel his brother.*
-- **2 Samuel 4:6** *(not yet ingested; stored WEB)* — *They came there into the middle of the house, as though they
+- [[The Murder of Ishbosheth]] — **2 Samuel 4:6** — *They came there into the middle of the house, as though they
   would have fetched wheat; and they struck him in the body: and Rechab and Baanah his brother escaped.*
 - **2 Samuel 20:10, 12** *(not yet ingested; stored WEB)* — *So he struck him with it in the body, and shed out his
   bowels to the ground, and didn't strike him again; and he died … when he saw that everyone who came by him stood
@@ -54,6 +54,16 @@ middle of the gate to speak with him quietly* (*baššelî*, 3:27, WLC, a word f
 the narrator's summary adds Abishai as a killer and a last phrase for Asahel's death, *at Gibeon in the battle* (3:30).
 The text sets the open battle against the quiet in the gate; it does not mention Hebron's standing as a city of refuge
 (Joshua 20:7). Source: stored WEB Joshua 20:7; 2 Samuel 3:26–30. Hebrew WLC, 2026-12-01.
+
+### 2 Samuel 4:6 now ingested
+
+In [[The Murder of Ishbosheth]] the killers are two of Ishbosheth's own *captains of raiding bands*,
+[[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]] (4:2). They come at noon, *as though they would have fetched
+wheat*, and *wayyakkuhû ʾel-haḥōmeš* (4:6, WLC); the killing is then told a second time, *on his bed in his bedroom*,
+with the beheading (4:7). The blow is the same as Abner's, and the aftermath is the reverse of Joab's: David has the
+killers executed the same day (4:9–12), where he had called Joab *too hard for me* (3:39). Ishbosheth's head is buried in
+Abner's grave (4:12), so the second and third victims of *ḥōmeš* lie together. The table above has *Rechab and Baanah*
+unlinked; their pages now exist. Source: stored WEB 2 Samuel 3:39; 4:2–12. Hebrew WLC, 2026-12-01.
 
 ## Significance
 

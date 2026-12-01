@@ -90,3 +90,10 @@ David's own young men carries it out. The narrator draws no comparison. Also: th
 *Yahweh's anointed*; he said *I … killed him* (1:10), and David's sentence quotes him with the title added, *I have
 slain Yahweh's anointed* (1:16). Source: stored WEB 1 Samuel 22:17–18; 2 Samuel 1:10, 14–16. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 4:9–11 — Ziklag retold
+
+David retells the Ziklag execution to Ishbosheth's killers: *I seized him and killed him in Ziklag, which was the reward
+I gave him for his news* (4:10). In the retelling David is the one who seized and killed, and the charge is the man's
+expectation of reward; *Yahweh's anointed* is not mentioned, and Ishbosheth, never anointed in the text, is called *a
+righteous person* (4:11). See [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 1:14–16; 4:9–11.

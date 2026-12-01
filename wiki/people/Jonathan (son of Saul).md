@@ -221,6 +221,15 @@ decided. See [[David's Lament for Saul and Jonathan]] and
 Source: stored WEB 1 Samuel 18:3–4; 19:1–7; 20:17, 30–34; 2 Samuel 1:17–27. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### His son — 2 Samuel 4:4
+
+*Now Jonathan, Saul's son, had a son who was lame in his feet. He was five years old when the news came about Saul and
+Jonathan out of Jezreel* (4:4). The news of Jonathan's death is what lamed his son: the nurse fled with the child, and
+he fell. His name is [[Mephibosheth (son of Jonathan)]]; the covenant Jonathan asked for his house (1 Samuel 20:14–15)
+will be kept with him (2 Samuel 9; 21:7). See [[The Murder of Ishbosheth]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 20:14–15;
+2 Samuel 4:4; 21:7.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -238,8 +247,10 @@ Source: stored WEB 1 Samuel 18:3–4; 19:1–7; 20:17, 30–34; 2 Samuel 1:17–
 - Reported dead to David at Ziklag; mourned until evening — 2 Samuel 1:4–12.
 - Lamented by David: his bow; *not divided* from his father in death; *my brother Jonathan … passing the love of women* — 2 Samuel 1:22–26.
 
+- His five-year-old son Mephibosheth lamed in the flight at the news of his death — 2 Samuel 4:4.
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:4; his son Mephibosheth, *lame in his feet*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; lamented with his father, then alone; *Jonathan's bow*; *my brother Jonathan*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:4–12; reported dead with his father; mourned by David and his men.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2–3; commands at Gibeah, strikes the garrison at Geba.
@@ -256,6 +267,7 @@ Source: stored WEB 1 Samuel 18:3–4; 19:1–7; 20:17, 30–34; 2 Samuel 1:17–
 
 
 ## Related people
+- [[Mephibosheth (son of Jonathan)]] — his son, lame from the age of five (2 Samuel 4:4)
 - [[Saul]] — his father (13:16)
 - [[David]] — whom he loves *as his own soul*, and with whom he makes a covenant (18:1–3)
 - [[Jonathan's Armor Bearer]] — *I am with you according to your heart* (14:7)

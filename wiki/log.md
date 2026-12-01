@@ -30871,3 +30871,70 @@ Hebrew of Proverbs 31:19, the rival-commander reading of Joab's motive, and the 
 checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 4.1-12 — The Murder of Ishbosheth
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its ninth pericope, 2 Samuel 4:1–12, as
+[[The Murder of Ishbosheth]]: *Saul's son*, unnamed in the Hebrew of 4:1–2, *his hands became feeble* at Abner's death;
+[[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]], captains of his raiding bands, Benjamites of [[Beeroth]], and
+the Beerothites' flight to [[Gittaim]]; [[Mephibosheth (son of Jonathan)]], lamed at five when his nurse fell fleeing
+the news from [[Jezreel]]; the killing at noon, *as though they would have fetched wheat*, struck *in the body*
+(*haḥōmeš*) and told twice; the head carried all night *by the way of the Arabah* to [[Hebron]]; *Yahweh has avenged my
+lord the king today of Saul, and of his offspring*; David's oath *As Yahweh lives, who has redeemed my soul*, the
+precedent of [[Ziklag]], *wicked men have slain a righteous person in his own house on his bed*; hands and feet cut off,
+the killers hanged by the pool, the head buried in Abner's grave. Book status now `in-progress` (9 / 43).
+
+Created: people [[Mephibosheth (son of Jonathan)]], [[Rechab (son of Rimmon)]], [[Baanah (son of Rimmon)]],
+[[Rimmon (the Beerothite)]]; place [[Gittaim]]; connections
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]] (Oreb and Zeeb, Goliath,
+Ishbosheth, Sheba, and Ahab's seventy sons; David's answer set against Jehu's),
+[[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]] (a king alone, a blow to the body, and
+*nimlaṭ*; Benjamite killers in Judges 3 and 2 Samuel 4), and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]] (*nəḵēh raḡlāyim* only at 4:4 and 9:3; *pissēaḥ* in
+Leviticus 21:18 and Deuteronomy 15:21).
+
+Revised: book [[2 Samuel]]; people [[Ishbosheth]] (the *Ahead* paragraph moved into an ingested section), [[Abner]],
+[[David]], [[Saul]], [[Jonathan (son of Saul)]], [[Amalekite Messenger (at Ziklag)]], [[Benjamin]]; places [[Hebron]],
+[[Beeroth]], [[Arabah]], [[Jezreel]], [[Ziklag]]; themes [[Vengeance]], [[Blood]], [[Retribution]],
+[[Burial and the Grave]], [[Kingship and Empire]], [[Righteousness]], [[The Poor and the Vulnerable]]; connections
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]] (4:6 now ingested),
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]] (the heir introduced; *zarʿô*, 4:8),
+[[His Blood Is Required - Darash and the Reckoning for Blood]] (*biqqēš*, and David's three answers in 2 Samuel 1–4),
+[[Remove the Evil from Among You - Deuteronomy 13.5 and 1 Corinthians 5.13]] (*ûḇiʿartî*, 4:11),
+[[Hanged on a Tree - Genesis 40, Deuteronomy 21, and Galatians 3]], [[God Repaid - Adoni-Bezek, Joseph's Brothers, and Abimelech]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]] (Ziklag retold),
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]] (*məḇaśśēr … in his own eyes*), and
+[[The Head and the Armor - Goliath at Elah and Saul at Gilboa]] (pointer to the new head connection). Stale
+*not yet ingested* pointers to 2 Samuel 4 replaced with links on [[David Hears of Saul's Death]],
+[[Sons Born to David in Hebron]], [[Abner Comes Over to David]], [[Ishbosheth Made King over Israel]],
+[[The Battle at the Pool of Gibeon]], [[Joab Murders Abner]], [[War]], and the connections
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]],
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]], and
+[[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]]. Also updated `wiki/books/index.md`, People Index
+A-E (one new, four revised), F-M (one new, two revised), N-Z (two new, one revised), `wiki/places/index.md` (one new,
+five revised), `wiki/themes/index.md` (seven revised), Connections Index A-C (one revised), D-H (one new, six revised),
+I-N (one new, two revised), O-S (one new, two revised), T-Z (one revised), and `wiki/index.md`. Frontmatter totals: 542
+passages, 443 people, 645 places, 88 themes, 1029 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 4:1–12 and title stand (4:1 opens on the news of Abner; 5:1 turns to the tribes at
+Hebron). Mephibosheth takes `(son of Jonathan)` from the start because 2 Samuel 21:8 names Saul's son Mephibosheth by
+Rizpah; Rechab and Baanah take `(son of Rimmon)` because the names recur (Rechab father of Jonadab; Baanah father of
+Heleb); Rimmon takes `(the Beerothite)`, the narrator's designation, against the place pages `Rimmon (Negev)` and
+`Rimmon (Zebulun)`. Mephibosheth's nurse gets no page (unnamed, one verse). Ziba is named in prose without a link, left
+for 2 Samuel 9. No page for *the pool in Hebron*; it is carried on [[Hebron]]. The *ḥōmeš* table on the Struck-in-the-Belly
+page leaves *Rechab and Baanah* unlinked, with a note. No contradiction against an existing wiki page needed flagging;
+the difference between David's two accounts of the Amalekite's execution (1:15 *one of the young men*; 4:10 *I seized
+him and killed him*) is recorded, not resolved.
+
+Recorded, not resolved: why 4:4 introduces Mephibosheth here; why the Beerothites fled to Gittaim; the Greek's doorkeeper
+at 4:6; where Ishbosheth's house was (Mahanaim fits the Arabah route; not stated); the chronology of Ishbosheth's age
+and Mephibosheth's; David's two accounts of Ziklag; the reason for the mutilation and whether Deuteronomy 21:23 was kept.
+
+Sources: 2 Samuel 4:1–12 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 1:29; 14:10; 2 Kings 10:7–8; 19:37; Nehemiah 11:31–33; 1 Chronicles 8:34; 9:40 checked at bible-api.com
+(`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`,
+`Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; occurrence claims cover those files
+only. The Greek reading of 4:6, the Gibeonite explanation of the Beerothites' flight, the other bearers of the names
+Rechab, Baanah, and Rimmon, 2 Kings 6:12; 10:6, 9, and 2 Samuel 16:3; 19:29 are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

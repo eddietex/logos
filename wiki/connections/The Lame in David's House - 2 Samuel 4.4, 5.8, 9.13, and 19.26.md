@@ -1,0 +1,62 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26
+
+## Passages involved
+
+- [[The Murder of Ishbosheth]] — **2 Samuel 4:4** — *Now Jonathan, Saul's son, had a son who was lame in his feet …
+  As she hurried to flee, he fell and became lame. His name was Mephibosheth.* Stored WEB.
+- **2 Samuel 5:6, 8** *(not yet ingested)* — *"The blind and the lame will keep you out of here"* … *"Whoever strikes the
+  Jebusites, let him go up to the watercourse and strike those lame and blind, who are hated by David's soul." Therefore
+  they say, "The blind and the lame can't come into the house."* Stored WEB.
+- **2 Samuel 9:3, 13** *(not yet ingested)* — *"Jonathan still has a son, who is lame in his feet."* … *So Mephibosheth
+  lived in Jerusalem; for he ate continually at the king's table. He was lame in both his feet.* Stored WEB.
+- **2 Samuel 19:26** *(not yet ingested)* — *"My lord, O king, my servant deceived me. For your servant said, I will
+  saddle me a donkey, that I may ride on it, and go with the king; because your servant is lame."* Stored WEB.
+- Background: **Leviticus 21:18** — a priest who is *a blind man, or a lame* may *not draw near*; **Deuteronomy 15:21** —
+  an animal that *is lame or blind* is not to be sacrificed. Stored WEB.
+
+## Analysis
+
+**The words.** Two expressions carry the thread in 2 Samuel (WLC):
+
+| Verse | Hebrew | WEB |
+|---|---|---|
+| 4:4 | *nəḵēh raḡlāyim*; *wayyippāsēaḥ* | *lame in his feet*; *became lame* |
+| 5:6 | *hāʿiwrîm wəhappissəḥîm* | *The blind and the lame* |
+| 5:8 | *ʾeṯ-happissəḥîm wəʾeṯ-haʿiwrîm*; *ʿiwwēr ûp̄issēaḥ lōʾ yāḇôʾ ʾel-habbāyiṯ* | *those lame and blind*; *The blind and the lame can't come into the house* |
+| 9:3 | *nəḵēh raḡlāyim* | *lame in his feet* |
+| 9:13 | *pissēaḥ šətê raḡlāyw* | *lame in both his feet* |
+| 19:26 (WLC 19:27) | *kî p̄issēaḥ ʿaḇdeḵā* | *because your servant is lame* |
+
+*Nəḵēh raḡlāyim* occurs only at 4:4 and 9:3 in the files checked; *pissēaḥ* elsewhere in those files only at Leviticus
+21:18 and Deuteronomy 15:21, where it bars a priest from the altar and an animal from it.
+
+**A saying, and a man at the table.** Jerusalem's defenders taunt David with *the blind and the lame* (5:6), David's
+order turns the phrase on them, and a saying comes out of it: *The blind and the lame can't come into the house* (5:8).
+Four chapters later a lame man *ate continually at the king's table* in Jerusalem (9:13), and the narrator ends the
+chapter on his feet. The text does not set the saying against the table; the two stand four chapters apart, and the
+house of 5:8 is not identified (the temple, the palace, or the city are all readings, recalled, not checked).
+
+**Lameness as a plea.** At 19:26 Mephibosheth's lameness is his defense: he could not saddle the donkey himself, and his
+servant deceived him. Ziba had told David the opposite (16:3, recalled). David divides the land between them (19:29,
+recalled), and the text does not say which of them was telling the truth.
+
+**Where it starts.** 4:4 gives the cause, a nurse's flight at the news from Jezreel, and places it inside the account of
+Ishbosheth's murder, before the house of Saul has any other heir in the story. See
+[[Mephibosheth (son of Jonathan)]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
+
+## Significance
+
+The lame in Leviticus and Deuteronomy are kept from the altar; the lame in 2 Samuel 5 are kept from *the house*; the
+lame son of Jonathan is kept at the king's table for his father's sake. The wiki records the sequence and the shared
+words; the narrator does not comment on them. See [[The Poor and the Vulnerable]], [[Holiness]], and [[Covenant]].
+
+Sources: stored WEB Leviticus 21:18; Deuteronomy 15:21; 2 Samuel 4:4; 5:6, 8; 9:3, 13; 19:26. 2 Samuel 16:3 and
+19:29 recalled, not checked. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through
+`Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; occurrence claims cover
+those files only.

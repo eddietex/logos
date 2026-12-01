@@ -461,7 +461,16 @@ See [[Justice, Family Duty, Honest Weights, and Amalek]]. Source: stored WEB Deu
 
 Samuel pleads with Israel *concerning all the righteous acts of Yahweh*, *ṣiḏqôṯ YHWH* (12:7, WLC), the phrase of Deborah's song (Judges 5:11). The plural means acts of deliverance: the exodus, and each judge sent when Israel cried (12:8–11). See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
+### *A righteous person in his own house on his bed* — 2 Samuel 4:11
+
+David calls Ishbosheth *ʾîš ṣaddîq*, *a righteous man*, and his killers *ʾănāšîm rəšāʿîm*, *wicked men* (4:11, WLC).
+*ʾÎš ṣaddîq* occurs elsewhere in the files checked only of Noah (Genesis 6:9). The pair is the courtroom pair of
+Deuteronomy 25:1, *justify the righteous, and condemn the wicked*: the word judges the killing, not Ishbosheth's life.
+See [[The Murder of Ishbosheth]]. Source: stored WEB Genesis 6:9; Deuteronomy 25:1; 2 Samuel 4:11. Hebrew WLC,
+2026-12-01.
+
 ## Key passages
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:11; *wicked men have slain a righteous person in his own house on his bed*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:23; *Yahweh will render to every man his righteousness and
   his faithfulness* (*ṣəḏāqâ* and *ʾĕmûnâ*).
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:17; *You are more righteous than I*, the comparison of Genesis 38:26.

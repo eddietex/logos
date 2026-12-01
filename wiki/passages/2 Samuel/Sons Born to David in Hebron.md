@@ -26,7 +26,7 @@ One verse of summary and four of names. The battle at Gibeon was one day of the 
 [[The Battle at the Pool of Gibeon]]); 3:1 says that it went on, and which way it was going, without telling any more
 of it. Then the narrator turns from the field to the house: six sons, six mothers, born *in Hebron*, and the list closes
 on the word it opened with (*bəḥeḇrôn*, 3:2, 5, WLC). The war is measured by the houses, and the houses by their sons.
-Saul's house is about to lose its captain (3:6–39) and its king (4:1–12, stored WEB; not yet ingested); David's house
+Saul's house is about to lose its captain (3:6–39) and its king (4:1–12; see [[The Murder of Ishbosheth]]); David's house
 is growing.
 
 **The war that went on (3:1).** *Wattəhî hammilḥāmâ ʾărukkâ bên bêṯ šāʾûl ûḇên bêṯ dāwiḏ*, *Now the war was long

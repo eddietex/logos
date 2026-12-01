@@ -583,7 +583,17 @@ David's poverty is fact or courtesy, the text does not say; he cannot pay a dowr
 [[David Marries Michal]]. Source: stored WEB 1 Samuel 2:7–8; 18:23–25. Hebrew WLC (OpenScriptures morphhb),
 2026-11-28; 2 Samuel 12:1–4 in the WLC only.
 
+### A lame child — 2 Samuel 4:4
+
+*Jonathan, Saul's son, had a son who was lame in his feet. He was five years old when the news came … and his nurse
+picked him up and fled. As she hurried to flee, he fell and became lame* (4:4). A prince's son is made lame by his
+house's fall; *pissēaḥ*, *lame*, is elsewhere in the files checked the defect that bars a priest from the altar
+(Leviticus 21:18) and a beast from sacrifice (Deuteronomy 15:21). See [[The Murder of Ishbosheth]],
+[[Mephibosheth (son of Jonathan)]], and [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source:
+stored WEB Leviticus 21:18; Deuteronomy 15:21; 2 Samuel 4:4. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:4; Mephibosheth, *lame in his feet* from the age of five.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, the indebted, and the discontented gather to David.
 - [[David Marries Michal]] — 1 Samuel 18:23; *I am a poor man, and little known*; *rāš*, otherwise only in Nathan's parable.
 - [[The Song of Hannah]] — 1 Samuel 2:5–8; the hungry satisfied, the poor raised from the dust to *the throne of glory*.

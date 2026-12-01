@@ -18,6 +18,8 @@ tags: [connection]
 - **1 Samuel 24:20–22** — [[David Spares Saul at En Gedi]] — *Swear now therefore to me by Yahweh, that you will not cut off my
   offspring after me, and that you will not destroy my name out of my father's house.* *David swore to Saul* (stored
   WEB).
+- [[The Murder of Ishbosheth]] — **2 Samuel 4:4** — *Now Jonathan, Saul's son, had a son who was lame in his feet …
+  His name was Mephibosheth* (stored WEB).
 - **2 Samuel 9:1–13** — David asks whether anyone is left of Saul's house so that he may show *the kindness of God*
   for Jonathan's sake, finds Jonathan's lame son Mephibosheth, restores Saul's land to him, and brings him to eat
   continually at the king's table (recalled, not checked; no 2 Samuel WEB stored).
@@ -83,6 +85,18 @@ the request, *And now, swear to me by Yahweh*, is Abimelech's to Abraham and Rah
 Saul's (24:22). The tension with 2 Samuel 21 noted above stands: there, the oath named is Jonathan's (21:7, WEB checked
 at bible-api.com, 2026-11-30), and seven of Saul's descendants are handed over (21:8–9, recalled beyond 21:8). See
 [[David Spares Saul at En Gedi]] and [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
+
+### 2 Samuel 4:4 now ingested — the heir introduced
+
+[[Mephibosheth (son of Jonathan)]] enters the story in a single verse set inside the account of Ishbosheth's murder:
+five years old at the news from Jezreel, dropped by his nurse in flight, *lame in his feet* (4:4). The killers present
+Ishbosheth's head as Yahweh's vengeance *of Saul, and of his offspring*, *zarʿô* (4:8, WLC), the word of Saul's request
+at En Gedi; David executes them. With 2 Samuel 4 stored, 9:3, 13 and 21:7–8 can now be read in the stored WEB
+(`raw/bible/2 Samuel.md`): *Jonathan still has a son, who is lame in his feet* (9:3); *the king spared Mephibosheth, the son of
+Jonathan the son of Saul, because of Yahweh's oath that was between them* (21:7). The table's *(recalled)* rows for 2
+Samuel 9 and 21 are unchanged in substance. See [[The Murder of Ishbosheth]] and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source: stored WEB 1 Samuel 24:21; 2 Samuel 4:4, 8;
+9:3; 21:7. Hebrew WLC, 2026-12-01.
 
 ## Significance
 

@@ -148,13 +148,21 @@ commands Joab and the people to tear their clothes and mourn *in front of Abner*
 him is four lines: *Should Abner die as a fool dies? Your hands weren't bound, and your feet weren't put into fetters. As
 a man falls before the children of iniquity, so you fell* (3:33–34). David fasts until sunset under oath, and tells his
 servants *a prince and a great man has fallen today in Israel* (3:35, 38). Ishbosheth's head will be buried *in Abner's
-grave in Hebron* (4:12, stored WEB; not yet ingested), and Solomon will name him first of *two men more righteous and
+grave in Hebron* (4:12), and Solomon will name him first of *two men more righteous and
 better than* Joab (1 Kings 2:32, WEB checked). See [[Joab Murders Abner]],
 [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]], and
 [[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]].
 
 Source: stored WEB 2 Samuel 2:23; 3:21–39; 4:12. WEB 1 Kings 2:5, 32 checked at bible-api.com (`translation=web`),
 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### His grave receives Ishbosheth's head — 2 Samuel 4:1, 12
+
+*When Saul's son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were troubled*
+(4:1): the king Abner made does not outlast him by a chapter. Ishbosheth is struck *in the body*, as Abner was (4:6;
+3:27), and *they took the head of Ishbosheth, and buried it in Abner's grave in Hebron* (4:12; *bəqeḇer ʾaḇnēr*, only at
+3:32 and here in the files checked, WLC). See [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 3:27, 32; 4:1,
+6, 12. Hebrew WLC, 2026-12-01.
 
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
@@ -172,8 +180,11 @@ Source: stored WEB 2 Samuel 2:23; 3:21–39; 4:12. WEB 1 Kings 2:5, 32 checked a
   feasted at Hebron; *he went in peace* — 2 Samuel 3:6–21.
 - Called a spy by Joab; brought back from the well of Sirah and killed in the gate of Hebron *for the blood of Asahel*;
   buried in Hebron, followed by David and lamented — 2 Samuel 3:22–39.
+- His death unnerves Ishbosheth; Ishbosheth's head is buried in his grave — 2 Samuel 4:1, 12.
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:1, 12; *Abner was dead in Hebron*; Ishbosheth's head buried *in Abner's
+  grave*.
 - [[Joab Murders Abner]] — 2 Samuel 3:22–38; *he went in peace*; recalled from the well of Sirah, killed in the gate,
   buried in Hebron, and lamented by David: *Should Abner die as a fool dies?*
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; *made himself strong in Saul's house*; *Am I a dog's head?*; swears

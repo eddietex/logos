@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### The head, the pool, and Abner's grave — 2 Samuel 4:8–12
+
+Ishbosheth's killers walk all night by the Arabah and *brought the head of Ishbosheth to David to Hebron* (4:8). David
+has them killed, their hands and feet cut off, *and hanged them up beside the pool in Hebron* (*ʿal-habbərēḵâ
+bəḥeḇrôn*, WLC); *bərēḵâ* occurs in 2 Samuel only here and at *the pool of Gibeon* where the civil war opened (2:13).
+*But they took the head of Ishbosheth, and buried it in Abner's grave in Hebron* (4:12). The city where Abraham sat at
+his tent door *in the heat of the day* (Genesis 18:1) receives the head of a king killed *at about the heat of the day*
+(4:5). See [[The Murder of Ishbosheth]]. Source: stored WEB Genesis 18:1; 2 Samuel 2:13; 4:5–12. Hebrew WLC,
+2026-12-01.
+
 ### Abner killed in the gate — 2 Samuel 3:22–39
 
 The covenant feast is followed by a killing in the same city. Joab's messengers bring Abner back to Hebron from
@@ -14,8 +24,8 @@ The covenant feast is followed by a killing in the same city. Joab's messengers 
 there in the body* (3:26–27; *ʾel-tôḵ haššaʿar*, WLC). The gate is the city's most public place (Ruth 4:1–11), and
 Hebron is one of the six cities of refuge (Joshua 20:7; 21:13); the narrative mentions neither. *They buried Abner in
 Hebron; and the king lifted up his voice, and wept at Abner's grave* (3:32). Saul's captain is buried in David's royal
-city, and Ishbosheth's head will be buried in the same grave (4:12, stored WEB; not yet ingested). See
-[[Joab Murders Abner]].
+city, and Ishbosheth's head will be buried in the same grave (4:12). See
+[[Joab Murders Abner]] and [[The Murder of Ishbosheth]].
 
 Source: stored WEB Joshua 20:7; 21:13; Ruth 4:1–11; 2 Samuel 3:22–39; 4:12. Hebrew WLC (OpenScriptures morphhb),
 2026-12-01.
@@ -200,6 +210,8 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:1, 8, 12; the head brought here; the killers hanged *beside the pool*; the
+  head buried in Abner's grave.
 - [[Joab Murders Abner]] — 2 Samuel 3:22, 27, 32; Abner killed *in the middle of the gate*, buried, and mourned.
 - [[Abner Comes Over to David]] — 2 Samuel 3:19–21; Abner comes with twenty men and is given a feast.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2, 5; David's six sons born here, the first and last word of the list.
@@ -293,3 +305,5 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - Abner comes to David with twenty men and is feasted; *he went in peace* — 2 Samuel 3:20–21,
   [[Abner Comes Over to David]]
 - Abner killed by Joab in the gate, buried, and lamented by David — 2 Samuel 3:27–35, [[Joab Murders Abner]]
+- Ishbosheth's head brought to David; Rechab and Baanah executed and hanged beside the pool; the head buried in Abner's
+  grave — 2 Samuel 4:8–12, [[The Murder of Ishbosheth]]

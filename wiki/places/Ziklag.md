@@ -7,13 +7,19 @@ tags: [place]
 
 ## Overview
 
+### Named by David as precedent — 2 Samuel 4:10
+
+*When someone told me, "Behold, Saul is dead," thinking that he brought good news, I seized him and killed him in
+Ziklag* (4:10): David's own words to Ishbosheth's killers, citing the execution of 1:15 as the rule he now applies. See
+[[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 1:15; 4:10.
+
 ### Where David hears of Saul's death — 2 Samuel 1:1–16
 
 *After the death of Saul, when David had returned from the slaughter of the Amalekites, and David had stayed two days in
 Ziklag* (2 Samuel 1:1): the town is where 2 Samuel begins. The text does not say it was rebuilt after the burning of
 30:1–3, only that David *stayed* there (*wayyēšeḇ*, WLC). On the third day the Amalekite arrives with the news, the
 crown, and the bracelet; David and his men mourn there, and the messenger is executed there (1:2–16). David names the
-place himself when he recalls it: *I seized him and killed him in Ziklag* (4:10, stored WEB; not yet ingested). From
+place himself when he recalls it: *I seized him and killed him in Ziklag* (4:10; see [[The Murder of Ishbosheth]]). From
 Ziklag David goes up to Hebron (2:1–3). See [[David Hears of Saul's Death]]. Source: stored WEB 1 Samuel 30:1–3;
 2 Samuel 1:1–16; 2:1–3; 4:10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
@@ -65,6 +71,7 @@ Simeon's list in 19:5 also names Ziklag; see [[Simeon's Lot Within Judah - Joshu
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:10; *I seized him and killed him in Ziklag*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:1; David's two days there; the Amalekite brings the news and is executed.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–3, 14, 26; burned by Amalek and its families taken; David sends the gifts from it.
 - [[The Philistines Send David Away]] — 1 Samuel 29:4, 11; *his place where you have appointed him*; David sent back to it.
@@ -85,3 +92,4 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
   property of *the kings of Judah to this day* — 1 Samuel 27:6–11, [[David Among the Philistines at Ziklag]].
 - Burned by the Amalekites, its families carried off and recovered; David's gifts to Judah sent from it — 1 Samuel
   30:1–31, [[David Recovers the Captives of Ziklag]]
+- David cites the Amalekite's execution there to Ishbosheth's killers — 2 Samuel 4:10, [[The Murder of Ishbosheth]]

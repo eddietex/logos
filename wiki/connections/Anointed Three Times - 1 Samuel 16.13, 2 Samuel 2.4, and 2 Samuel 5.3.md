@@ -43,7 +43,8 @@ Samuel's commission over Saul (1 Samuel 15:1, 17). 2 Samuel 2:4 is the first tim
 neither prophet nor priest anointing a king.
 
 **Hebron twice.** The second and third anointings are at the same place, seven years and six months apart (2:11; 5:5,
-stored WEB). Between them come the war between the houses (2:12–4:12, stored WEB; not yet ingested).
+stored WEB). Between them come the war between the houses (2:12–4:12), ending with
+[[The Murder of Ishbosheth]].
 
 **The king who was not anointed.** In the verses right after David's second anointing, Abner *made* Ishbosheth *king*
 over Israel at Mahanaim (2:9), and no oil, prophet, or assembly is mentioned. See

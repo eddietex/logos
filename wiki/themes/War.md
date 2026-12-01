@@ -1186,7 +1186,7 @@ have perished!* (1:27). *Kəlê milḥāmâ* (WLC) can be the weapons themselves
 
 ### The two houses set up — 2 Samuel 2:8–11
 
-Before the war of the houses is told (2:12–4:12, stored WEB; not yet ingested), the narrator sets the sides: Abner, *captain
+Before the war of the houses is told (2:12–4:12, through [[The Murder of Ishbosheth]]), the narrator sets the sides: Abner, *captain
 of Saul's army*, makes Ishbosheth king over Israel at Mahanaim; *the house of Judah followed David* at Hebron (2:8–11).
 The commander outlasts his king and makes the next one; the army that was Saul's is still called his (2:8). 3:1 will
 sum up what follows: *long war between Saul's house and David's house* (stored WEB). See

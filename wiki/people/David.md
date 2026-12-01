@@ -646,7 +646,28 @@ he names him to Solomon at the end (1 Kings 2:5–6, WEB checked; not yet ingest
 Source: stored WEB 1 Samuel 25:22; 2 Samuel 1:12, 17; 3:21–39. WEB 1 Kings 2:5–6 checked at bible-api.com
 (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### The head of Ishbosheth — 2 Samuel 4:8–12
+
+The sons of Rimmon bring him the head of Saul's son with a speech made of his own past: *your enemy, who sought your
+life! Yahweh has avenged my lord the king today of Saul, and of his offspring* (4:8). He answers with an oath, *As
+Yahweh lives, who has redeemed my soul out of all adversity* (4:9), the oath he will swear again to Bathsheba for
+Solomon (1 Kings 1:29, WEB checked; the only two in the files checked, WLC), and with a precedent he states himself:
+the man who thought he brought *good news* of Saul's death, *I seized him and killed him in Ziklag* (4:10). At 1:15 he
+had had *one of the young men* do it. *How much more, when wicked men have slain a righteous person in his own house on
+his bed, should I not now require his blood from your hand, and rid the earth of you?* (4:11): *biqqēš* for the blood,
+and *bāʿar*, Deuteronomy's verb for purging the evil (Deuteronomy 19:13). His young men kill them, cut off their hands
+and feet, and hang them by the pool in Hebron; the head goes into Abner's grave (4:12). Where he left Joab to Yahweh
+(3:39), he executes these the same day. See [[The Murder of Ishbosheth]],
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]], and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]].
+
+Source: stored WEB Deuteronomy 19:13; 2 Samuel 1:15; 3:39; 4:8–12. WEB 1 Kings 1:29 checked at bible-api.com
+(`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 4:8–12 — receives Ishbosheth's head; swears *As Yahweh lives, who has redeemed my soul*; cites the
+  Amalekite at Ziklag; has Rechab and Baanah executed and hanged by the pool in Hebron; buries the head in Abner's grave.
+  [[The Murder of Ishbosheth]]
 - 2 Samuel 3:22–39 — does not know of Abner's recall; declares himself and his kingdom *guiltless* of Abner's blood;
   curses Joab's house; follows the bier, laments, and fasts; *weak today, though anointed king*. [[Joab Murders Abner]]
 - 2 Samuel 3:6–21 — accepts Abner's covenant on the condition of Michal's return; demands her from Ishbosheth; feasts
@@ -737,6 +758,8 @@ Source: stored WEB 1 Samuel 25:22; 2 Samuel 1:12, 17; 3:21–39. WEB 1 Kings 2:5
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:8–12; the head brought to Hebron; *a righteous person … on his bed*; the
+  killers executed.
 - [[Joab Murders Abner]] — 2 Samuel 3:21, 26, 28–39; *David didn't know it*; *guiltless*; the curse on Joab's house; the
   bier, the lament, the fast; *the sons of Zeruiah are too hard for me*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:12–14, 20–21; *Good*; *Deliver me my wife Michal*; the feast for Abner;

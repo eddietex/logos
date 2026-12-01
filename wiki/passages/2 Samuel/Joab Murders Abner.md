@@ -99,7 +99,7 @@ yourselves with sackcloth, and mourn in front of Abner"* (3:31). The killer is o
 *King David followed the bier* (*hōlēḵ ʾaḥărê hammiṭṭâ*): the king walks behind the body of the man his commander
 killed. *They buried Abner in Hebron; and the king lifted up his voice, and wept at Abner's grave; and all the people
 wept* (3:32). Abner, Saul's cousin and Saul's captain, is buried in David's city, and Ishbosheth's head will be buried
-in the same grave (4:12, stored WEB; not yet ingested).
+in the same grave (4:12; see [[The Murder of Ishbosheth]]).
 
 **The lament (3:33–34).** *Wayqōnēn hammeleḵ*, *The king lamented* (3:33, WLC). The verb *qônēn* occurs twice in the
 files checked: here and at 1:17, *David lamented with this lamentation over Saul and over Jonathan his son*. The lament
@@ -239,7 +239,7 @@ mourn, buries Abner with honor, and leaves the reckoning to Yahweh.
   oath *God do so to the enemies of David*
 - [[Saul's Jealousy of David]] (1 Samuel 18:13, 16) — David *went out and came in* before the people
 - [[The Cities of Refuge Appointed]] (Joshua 20:7) — Hebron among the six cities
-- 2 Samuel 4:1–12 *(not yet ingested)* — Ishbosheth's hands grow feeble at the news; his head buried *in Abner's grave in
+- [[The Murder of Ishbosheth]] (2 Samuel 4:1–12) — Ishbosheth's hands grow feeble at the news; his head buried *in Abner's grave in
   Hebron*
 - 2 Samuel 16:10; 19:22 *(not yet ingested)* — *What have I to do with you, you sons of Zeruiah?*
 - 2 Samuel 20:8–10 *(not yet ingested)* — Joab kills Amasa *in the body*

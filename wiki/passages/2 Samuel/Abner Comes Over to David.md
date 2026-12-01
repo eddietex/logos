@@ -66,7 +66,8 @@ yours* (1 Samuel 15:28). See
 
 **The king who could not answer (3:11).** *He could not answer Abner another word, because he was afraid of him*
 (*mîyyirʾāṯô ʾōṯô*, WLC). It is Ishbosheth's last speech in the book. The man made king by Abner (2:8–9) is silenced by
-him; in 4:1, when Abner is dead, *his hands became feeble* (stored WEB; not yet ingested).
+him; in 4:1, when Abner is dead, *his hands became feeble*; see
+[[The Murder of Ishbosheth]].
 
 **Whose is the land? (3:12).** Abner sends messengers to David *taḥtāw*, which the WEB renders *on his behalf*; the
 Ketiv *taḥtô* and the Qere *taḥtāyw* are both *in his place, where he was* (WLC), and the sense is disputed (recalled,

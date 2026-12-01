@@ -123,6 +123,21 @@ own words for his position: *I am weak today, though anointed king. These men, t
 [[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]], and
 [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]].
 
+[[The Murder of Ishbosheth]] (4:1–12) ends the house of Saul as a kingdom. *When Saul's son heard that Abner was dead in
+Hebron, his hands became feeble* (4:1); the Hebrew does not name him until his killers reach his house. Two captains of
+his raiding bands, [[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]], Benjamites of [[Beeroth]], are introduced
+with a note on the Beerothites' flight to [[Gittaim]] (4:2–3); then, in a verse the narrator does not explain,
+[[Mephibosheth (son of Jonathan)]], lamed at five when his nurse fell fleeing the news from [[Jezreel]] (4:4). The
+brothers come *at about the heat of the day*, while the king sleeps at noon, strike him *in the body* (*haḥōmeš*, the
+word for Asahel's and Abner's deaths), behead him, and walk all night *by the way of the Arabah* to [[Hebron]] (4:5–7).
+They offer the head as Yahweh's vengeance *of Saul, and of his offspring* (4:8). David swears *As Yahweh lives, who has
+redeemed my soul out of all adversity*, cites the man he killed at [[Ziklag]] for bringing *good news*, calls the dead
+king *a righteous person* and the killers *wicked men*, and has them executed, their hands and feet cut off, and hanged
+by the pool; the head is buried in Abner's grave (4:9–12). See
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]],
+[[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]], and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -150,7 +165,7 @@ merge, or reorder them freely.
 - [x] [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5
 - [x] [[Abner Comes Over to David]] — 2 Samuel 3:6–21
 - [x] [[Joab Murders Abner]] — 2 Samuel 3:22–39
-- [ ] The Murder of Ishbosheth — 2 Samuel 4:1–12
+- [x] [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12
 - [ ] David King over All Israel — 2 Samuel 5:1–5
 - [ ] David Takes Jerusalem — 2 Samuel 5:6–16
 - [ ] David Defeats the Philistines in the Valley of Rephaim — 2 Samuel 5:17–25
@@ -201,6 +216,8 @@ merge, or reorder them freely.
 - [[Birthright and the Firstborn]] — *his firstborn was Amnon*; the six heirs in order (3:2–5)
 - [[Vengeance]] — *for the blood of Asahel his brother* (3:27, 30)
 - [[Curse]] — David's curse on the house of Joab (3:29)
+- [[Righteousness]] — *wicked men have slain a righteous person in his own house on his bed* (4:11)
+- [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -216,6 +233,9 @@ merge, or reorder them freely.
   at Hebron (3:2–5)
 - [[Maacah (daughter of Talmai)]], [[Haggith]], [[Abital]], and [[Eglah]] — their four new mothers;
   [[Talmai (king of Geshur)]], Maacah's father (3:3–5)
+- [[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]], sons of [[Rimmon (the Beerothite)]] — Ishbosheth's
+  captains and murderers, executed at Hebron (4:2–12)
+- [[Mephibosheth (son of Jonathan)]] — Jonathan's son, lame from the age of five (4:4)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -226,3 +246,6 @@ merge, or reorder them freely.
 - [[Gibeon]] — *the pool of Gibeon* and [[Helkath Hazzurim]], site of the first civil-war battle (2:12–24)
 - [[Geshur]] — the kingdom of Talmai, Absalom's grandfather (3:3)
 - [[The Well of Sirah]] — where Joab's messengers bring Abner back (3:26)
+- [[Beeroth]] and [[Gittaim]] — the murderers' town, and where its people fled (4:2–3)
+- [[Jezreel]] — whence the news of Saul and Jonathan came (4:4)
+- [[Arabah]] — *the way of the Arabah*, walked all night with Ishbosheth's head (4:7)

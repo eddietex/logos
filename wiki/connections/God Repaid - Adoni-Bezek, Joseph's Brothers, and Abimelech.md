@@ -50,3 +50,10 @@ leaves repayment to God and forgives. See [[Retribution]] and [[Brotherhood]].
 Sources: stored WEB Genesis 50:15, 20; Judges 1:7; 8:35; 9:16, 23, 56–57; Exodus 32:12. Hebrew WLC
 (OpenScriptures morphhb, `Gen.xml`, `Exod.xml`, `Judg.xml`), 2026-11-15, by a lemma search for *šûb*
 (7725) with *rāʿâ* (7451) across Genesis–Judges.
+
+### 2 Samuel 4:12 — hands and feet again
+
+The piel *qiṣṣēṣ* with *hands and feet* occurs in the WLC files checked at Judges 1:6–7 and at 2 Samuel 4:12, where
+David's young men *cut off their hands and their feet* of Ishbosheth's killers. Adoni-Bezek names the principle himself,
+*As I have done, so God has done to me*; in 2 Samuel 4 no one names it, and the text does not say why hands and feet were
+chosen. See [[The Murder of Ishbosheth]]. Source: stored WEB Judges 1:6–7; 2 Samuel 4:12. Hebrew WLC, 2026-12-01.

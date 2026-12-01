@@ -43,12 +43,6 @@ and twelve champions step forward at the pool *for Benjamin and for Ishbosheth t
 himself does not go to the battle — just as David does not — and his forces lose three hundred sixty men before Abner
 brings the survivors back to Mahanaim (2:29, 31). See [[The Battle at the Pool of Gibeon]].
 
-**Ahead (not yet ingested).** When Abner is dead,
-*his hands became feeble* (4:1). Rechab and Baanah kill him on his bed at noon, striking him *in the body* (*haḥōmeš*,
-4:6, the same rare word as Asahel's and Abner's deaths), and bring his head to David, who has them executed and buries
-the head *in Abner's grave in Hebron* (4:5–12). Stored WEB. See
-[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]].
-
 ### Silenced by Abner — 2 Samuel 3:7–15
 
 He speaks once in the book. *Why have you gone in to my father's concubine?* (3:7), of [[Rizpah]]; the Hebrew does not
@@ -63,6 +57,30 @@ Source: stored WEB 2 Samuel 2:1–15, 29, 31; 3:7–15; 4:1–12; 5:4–5; 11:21
 1 Chronicles 8:33; 9:39; 10:6 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### Killed on his bed — 2 Samuel 4:1–12
+
+*When Saul's son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were troubled*
+(4:1). The Hebrew does not name him in 4:1–2, only *ben-šāʾûl*, *the son of Saul*; his name returns at 4:5 as the house
+the killers go to and at 4:8 and 4:12 as the name on the head (WLC). Two *captains of raiding bands* of his own,
+[[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]], Benjamites of [[Beeroth]], come *at about the heat of the
+day … as he took his rest at noon*, get into the middle of the house *as though they would have fetched wheat*, and
+strike him *in the body*, *ʾel-haḥōmeš*, the word for Asahel's and Abner's deaths (4:5–6; 2:23; 3:27). The killing is
+told again: *as he lay on his bed in his bedroom, they struck him, killed him, beheaded him* (4:7). His head is carried
+all night by the Arabah to David at [[Hebron]], and presented as Yahweh's vengeance *of Saul, and of his offspring*:
+*your enemy, who sought your life* (4:8), though in the text he never sought it. David calls him *a righteous person*,
+*ʾîš ṣaddîq*, killed *in his own house on his bed* by *wicked men* (4:11; the phrase elsewhere in the files checked
+only of Noah, Genesis 6:9, WLC), has the killers executed, and buries the head *in Abner's grave in Hebron* (4:12).
+Nothing is said of the body.
+
+He dies as his captain died, struck *in the body* by men he had reason to trust, and his head lies in the same grave.
+He leaves no son in the text; the verse set between his captains' introduction and his death names the one male heir of
+Jonathan's line, [[Mephibosheth (son of Jonathan)]], lame since he was five (4:4). See [[The Murder of Ishbosheth]],
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]],
+[[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]], and
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]].
+
+Source: stored WEB Genesis 6:9; 2 Samuel 2:23; 3:27; 4:1–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 - Not named among Saul's sons at 1 Samuel 14:49, nor among those killed on Gilboa — 31:2.
 - Taken by Abner across the Jordan to Mahanaim and made king over Gilead, the Ashurites, Jezreel, Ephraim, Benjamin, and
@@ -71,8 +89,12 @@ morphhb), 2026-11-30.
   2:12, 15, 31.
 - Accuses Abner over Saul's concubine Rizpah and cannot answer him; takes Michal from Paltiel and gives her back to
   David at David's demand — 2 Samuel 3:7–15.
+- His hands go feeble at Abner's death; killed on his bed at noon by Rechab and Baanah, beheaded; the head buried in
+  Abner's grave at Hebron — 2 Samuel 4:1–12.
 
 ## Appears in
+- [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12; *Saul's son*; killed on his bed at noon; *a righteous person*; his
+  head buried in Abner's grave.
 - [[Abner Comes Over to David]] — 2 Samuel 3:7–11, 14–15; *Why have you gone in to my father's concubine?*; *he could
   not answer Abner another word*; takes Michal from Paltiel.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 15; not present; *the servants of Ishbosheth the son of Saul*
@@ -88,9 +110,13 @@ morphhb), 2026-11-30.
 - [[Michal]] — his sister, whom he takes from Paltiel and returns to David (3:14–15)
 - [[Rizpah]] — his father's concubine, over whom he accuses Abner (3:7)
 - [[Palti (son of Laish)]] — *Paltiel*, from whom he takes Michal (3:15)
+- [[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]] — captains of his raiding bands, who kill him (4:2–7)
+- [[Mephibosheth (son of Jonathan)]] — his nephew, lame from the age of five (4:4)
 - [[David]] — king over Judah in Hebron while he reigns over Israel
 
 ## Themes associated
 - [[Kingship and Empire]]
 - [[Names and Naming]]
 - [[War]]
+- [[Righteousness]]
+- [[Burial and the Grave]]
