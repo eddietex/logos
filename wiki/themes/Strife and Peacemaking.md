@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *He went in peace* — 2 Samuel 3:6–21
+
+The war of the two houses (3:1, 6) is ended not on the field but by a quarrel inside one house and a negotiation
+between the two. [[Abner]], who asked *Shall the sword devour forever?* at Gibeon (2:26), now offers David a covenant
+and brings Israel to it; *David sent Abner away; and he went in peace* (*bəšālôm*, 3:21), repeated in 3:22–23. The
+blood of [[Asahel]] (2:23) is not mentioned in the passage, and it is what breaks the peace (3:27). See
+[[Abner Comes Over to David]].
+
+Source: stored WEB 2 Samuel 2:23, 26; 3:1, 6–27. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Shall the sword devour forever?* — 2 Samuel 2:26–28
 
 Pinned on a hilltop at sunset with Benjamin rallied behind him, [[Abner]] calls across to [[Joab]]: *Shall the sword
@@ -501,6 +511,7 @@ table ends in curses and a thrown spear (20:30–33), yet the two men part in sw
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 20:7, 13, 21, 30–33, 42.
 
 ## Key passages
+- [[Abner Comes Over to David]] — 2 Samuel 3:6–21; the war ended by negotiation; *he went in peace*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:26–28; Abner's plea against *bitterness in the latter end* and
   Joab's trumpet halting the pursuit of Israel.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:7, 13, 21, 42; *peace* as the test of Saul and the parting word of Jonathan's covenant.

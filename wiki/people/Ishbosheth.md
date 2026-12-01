@@ -43,12 +43,21 @@ and twelve champions step forward at the pool *for Benjamin and for Ishbosheth t
 himself does not go to the battle — just as David does not — and his forces lose three hundred sixty men before Abner
 brings the survivors back to Mahanaim (2:29, 31). See [[The Battle at the Pool of Gibeon]].
 
-**Ahead (not yet ingested).** He accuses Abner over Saul's concubine Rizpah, *and he could not answer Abner another word,
-because he was afraid of him* (3:7–11); he gives Michal back to David at David's demand (3:14–15). When Abner is dead,
+**Ahead (not yet ingested).** When Abner is dead,
 *his hands became feeble* (4:1). Rechab and Baanah kill him on his bed at noon, striking him *in the body* (*haḥōmeš*,
 4:6, the same rare word as Asahel's and Abner's deaths), and bring his head to David, who has them executed and buries
 the head *in Abner's grave in Hebron* (4:5–12). Stored WEB. See
 [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]].
+
+### Silenced by Abner — 2 Samuel 3:7–15
+
+He speaks once in the book. *Why have you gone in to my father's concubine?* (3:7), of [[Rizpah]]; the Hebrew does not
+name the speaker of 3:7 (*wayyōʾmer*, WLC), and 3:8 names him (*ʿal-diḇrê ʾîš-bōšeṯ*). [[Abner]], *very angry*, answers
+with *Am I a dog's head?*, a claim of loyalty, and an oath to give the kingdom to David, and *He could not answer Abner
+another word, because he was afraid of him* (3:8–11). When David sends *to Ishbosheth, Saul's son*, demanding *my wife
+Michal*, he complies: *Ishbosheth sent and took her from her husband, even from Paltiel the son of Laish* (3:14–15).
+The king carries out the condition of the treaty by which his captain is handing his kingdom to David. Saul's son takes
+Saul's daughter from the man Saul gave her to. See [[Abner Comes Over to David]] and [[Michal]].
 
 Source: stored WEB 2 Samuel 2:1–15, 29, 31; 3:7–15; 4:1–12; 5:4–5; 11:21; Judges 6:32; 1 Samuel 13:1; 14:49; 31:2. WEB
 1 Chronicles 8:33; 9:39; 10:6 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures
@@ -60,8 +69,12 @@ morphhb), 2026-11-30.
   all Israel; forty years old; reigns two years — 2 Samuel 2:8–10.
 - Absent while Abner leads his servants to the pool of Gibeon, where his forces are beaten with 360 dead — 2 Samuel
   2:12, 15, 31.
+- Accuses Abner over Saul's concubine Rizpah and cannot answer him; takes Michal from Paltiel and gives her back to
+  David at David's demand — 2 Samuel 3:7–15.
 
 ## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:7–11, 14–15; *Why have you gone in to my father's concubine?*; *he could
+  not answer Abner another word*; takes Michal from Paltiel.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 15; not present; *the servants of Ishbosheth the son of Saul*
   and *twelve for Benjamin and for Ishbosheth*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–10; made king by Abner at Mahanaim; *forty years old … he
@@ -72,7 +85,9 @@ morphhb), 2026-11-30.
 - [[Abner]] — Saul's captain, his cousin by 1 Samuel 14:50–51 with 9:1, who makes him king
 - [[Jonathan (son of Saul)]], [[Malchishua]], and [[Abinadab (son of Saul)]] — his brothers, killed on Gilboa
 - [[Ishvi (son of Saul)]] — named among Saul's sons where he is not; perhaps the same man
-- [[Michal]] — his sister, whom he returns to David (3:14–15, not yet ingested)
+- [[Michal]] — his sister, whom he takes from Paltiel and returns to David (3:14–15)
+- [[Rizpah]] — his father's concubine, over whom he accuses Abner (3:7)
+- [[Palti (son of Laish)]] — *Paltiel*, from whom he takes Michal (3:15)
 - [[David]] — king over Judah in Hebron while he reigns over Israel
 
 ## Themes associated

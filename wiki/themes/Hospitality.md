@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### A feast for Abner — 2 Samuel 3:20–21
+
+*Abner came to David to Hebron, and twenty men with him. David made Abner and the men who were with him a feast* (3:20;
+*mištê*, WLC). The meal seals the negotiation; Abner then promises to gather all Israel, and *David sent Abner away; and
+he went in peace* (3:21). Joab brings the guest back from the well of Sirah and kills him in the gate of the same city (3:26–27). Compare the
+feast and departure *in peace* of Isaac with Abimelech at Beersheba (Genesis 26:30–31). See
+[[Abner Comes Over to David]].
+
+Source: stored WEB Genesis 26:30–31; 2 Samuel 3:20–21, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Nabal's refusal and Abigail's *blessing* — 1 Samuel 25:5–41
 
 At sheep-shearing — *a good day* of customary feast hospitality (25:8) — [[Nabal]] refuses to share *my bread, my
@@ -287,6 +297,7 @@ a hurried, generous feast from a medium before he walks out into the night to di
 18:5–7; 19:3; Judges 6:19; 19:5; 1 Samuel 9:22–24; 28:21–25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[Abner Comes Over to David]] — 2 Samuel 3:20–21; David makes Abner and his twenty men a feast and sends him away in peace.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:21–25; the medium offers *a morsel of bread*, urges the collapsed king
   to eat, and hurries to kill a fattened calf and bake unleavened bread for Saul and his servants.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:5–41; Nabal refuses shearing hospitality; Abigail brings *this blessing*

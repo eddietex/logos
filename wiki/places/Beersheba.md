@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### David's throne *from Dan even to Beersheba* — 2 Samuel 3:10
+
+Abner swears *to transfer the kingdom from Saul's house, and to set up David's throne over Israel and over Judah, from
+Dan even to Beersheba* (3:10), the formula's third use in the WLC files checked, after Judges 20:1 and 1 Samuel 3:20.
+It is the first time it measures a kingdom; the south end of the throne. See [[Abner Comes Over to David]], [[Dan (city)]], and
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]].
+
+Source: stored WEB Judges 20:1; 1 Samuel 3:20; 2 Samuel 3:10. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Samuel's sons judge there — 1 Samuel 8:2
 
 Samuel's sons Joel and Abijah *were judges in Beersheba* (8:2), far south of their father's circuit of Bethel,
@@ -102,6 +111,7 @@ is the standing formula for the whole land, north to south, and Beersheba is the
 every one of them.
 
 ## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:10; *from Dan even to Beersheba*, David's throne sworn by Abner.
 - [[Israel Asks for a King]] — 1 Samuel 8:2; Samuel's sons judge there.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:20; *from Dan even to Beersheba*.
 - [[The War Against Benjamin]] — Judges 20:1; *from Dan even to Beersheba*.

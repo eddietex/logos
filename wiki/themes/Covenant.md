@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Make your covenant with me* — 2 Samuel 3:12–21
+
+*Kāraṯ bərîṯ*, *cut a covenant*, three times in one negotiation (WLC): [[Abner]] offers it, *Make your alliance with me*
+(*kārəṯâ ḇərîṯəḵā ʾittî*, 3:12); [[David]] accepts, *I will make a treaty with you*, with one condition, the return of
+[[Michal]] (3:13); and Abner promises that *all Israel* will *make a covenant with you* (3:21). The first two are between
+two men, a captain and a king, and no oath *before Yahweh* is reported for them, unlike Jonathan's covenants (1 Samuel
+23:18). The third is made at 5:3, *before Yahweh*, with Abner dead (stored WEB; not yet ingested). See
+[[Abner Comes Over to David]].
+
+Source: stored WEB 1 Samuel 23:18; 2 Samuel 3:12–21; 5:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *They both made a covenant before Yahweh* — 1 Samuel 23:18
 
 Jonathan and David's third covenant is the first made by both together, *wayyiḵrəṯû šənêhem bərîṯ lip̄nê yhwh*
@@ -729,6 +740,7 @@ Jonathan's son Mephibosheth (2 Samuel 9; 21:7, recalled, not checked). See [[Jon
 
 ## Key passages
 
+- [[Abner Comes Over to David]] — 2 Samuel 3:12–13, 21; *kāraṯ bərîṯ* three times: Abner's offer, David's acceptance, and the covenant promised with all Israel.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–18; the third covenant, *before Yahweh*, after *you will be king over Israel, and I will be next to you*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:8, 14–17, 23, 42; *a covenant of Yahweh*, made *with David's house*, binding *my offspring and your offspring, forever*.
 - [[Jonathan Loves David]] — 1 Samuel 18:3; *Jonathan and David made a covenant*, grounded in love; no terms given.

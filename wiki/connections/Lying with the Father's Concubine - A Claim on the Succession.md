@@ -17,8 +17,8 @@ tags: [connection]
   it."*
 - **1 Chronicles 5:1–2** — the redistribution stated flatly: *"he was the firstborn; but, because he
   defiled his father's couch, his birthright was given to the sons of Joseph."*
-- **2 Samuel 3:7–8** — Abner and **Rizpah**, Saul's concubine, and Ish-bosheth's accusation: *"Why
-  have you gone in to my father's concubine?"*
+- [[Abner Comes Over to David]] — **2 Samuel 3:7–8** — Abner and [[Rizpah]], Saul's concubine, and Ish-bosheth's
+  accusation: *"Why have you gone in to my father's concubine?"*
 - **2 Samuel 16:21–22** — Ahithophel's counsel to **Absalom**: *"Go in to your father's concubines …
   then the hands of all who are with you will be strong"*, performed *"on the roof, in the sight of
   all Israel."*
@@ -130,6 +130,20 @@ up to your father's bed"* (Genesis 49:4).
 
 Source: stored WEB Genesis 49:4; Leviticus 18:8; 20:11; Deuteronomy 22:30; 27:20. Hebrew from WLC (morphhb),
 retrieved 2026-11-09.
+
+### 2 Samuel 3:7–11 now ingested
+
+Ingested as [[Abner Comes Over to David]]. Three details of the Hebrew refine the table above. **The accuser is not
+named in 3:7.** *Wayyōʾmer ʾel-ʾaḇnēr*, *and he said to Abner* (WLC), with no subject; the WEB supplies *Ishbosheth*
+from 3:8, *ʿal-diḇrê ʾîš-bōšeṯ*, *at the words of Ishbosheth*. **The act is never confirmed.** The narrator does not
+say Abner went in to [[Rizpah]], and Abner's answer, *you charge me today with a fault concerning this woman* (*ʿăwōn
+hāʾiššâ*, 3:8), neither admits nor denies it. Of the four cases it is the only one where the act itself is in doubt;
+Adonijah's is the only other where it does not happen. **The answer is about the kingdom.** Abner replies with his
+loyalty to *Saul's house* and an oath *to transfer the kingdom from Saul's house* (3:8–10), which is the reading the
+table gives the act: both men speak as if a claim on the house were at stake. Rizpah is named again at 21:8–11, where
+her watch over her sons' bodies moves David to bury Saul (stored WEB; not yet ingested).
+
+Source: stored WEB 2 Samuel 3:7–11; 16:21–22; 21:8–11. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Significance
 

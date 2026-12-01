@@ -6,6 +6,19 @@ tags: [theme]
 
 ## Definition / overview
 
+### *To transfer the kingdom* — 2 Samuel 3:6–21
+
+The kingdom of Israel passes by a captain's oath. [[Abner]] swears *to transfer the kingdom from Saul's house, and to set
+up David's throne over Israel and over Judah, from Dan even to Beersheba* (3:10), and claims Yahweh has *sworn* it to
+David (3:9). Two signs of a claim on a throne appear: a dead king's concubine (3:7; see
+[[Lying with the Father's Concubine - A Claim on the Succession]]) and a dead king's daughter, whom David demands back as
+the condition of the covenant (3:13–14). The king on the throne, [[Ishbosheth]], *could not answer Abner another word*
+(3:11) and himself hands Michal over (3:15). Abner tells the elders the king they want is the one Yahweh named *my
+servant David* (3:18). See [[Abner Comes Over to David]] and
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]].
+
+Source: stored WEB 2 Samuel 3:6–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Two houses, and the heirs of one — 2 Samuel 3:1–5
 
 *Saul's house* and *David's house* (3:1): kingship is now dynastic on both sides, and the war is between families. The
@@ -974,6 +987,7 @@ yet ingested). See [[Ishbosheth Made King over Israel]],
 8:22; 11:15; 12:1; 13:1; 15:11, 35; 2 Samuel 2:8–11; 5:4. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[Abner Comes Over to David]] — 2 Samuel 3:6–21; Abner swears to transfer the kingdom; Rizpah and Michal as claims on Saul's house; *my servant David*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5; Saul's house weaker, David's stronger; the six heirs born at Hebron.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11; Abner makes Ishbosheth king over Israel; Judah follows David; two kings.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:10, 14, 16; Saul's crown and bracelet brought to David; *Yahweh's anointed*.

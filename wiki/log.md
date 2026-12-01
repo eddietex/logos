@@ -30771,3 +30771,52 @@ those files only. Name meanings, the Septuagint reading of *Chileab*, and the Eg
 checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 3.6-21 — Abner Comes Over to David
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its seventh pericope, 2 Samuel 3:6–21, as
+[[Abner Comes Over to David]]: *Abner made himself strong in Saul's house* (*miṯḥazzēq*); [[Ishbosheth]] accuses him over
+Saul's concubine [[Rizpah]]; *Am I a dog's head that belongs to Judah?*; Abner swears *God do so to Abner* to transfer
+the kingdom to David *from Dan even to Beersheba*; *Whose is the land?*; David's one condition, [[Michal]], taken by
+Ishbosheth from [[Palti (son of Laish)]], who follows her weeping to [[Bahurim]]; the elders and Benjamin canvassed with
+a word of Yahweh, *By the hand of my servant David, I will save my people Israel*; the feast at [[Hebron]]; *he went in
+peace*. Book status now `in-progress` (7 / 43).
+
+Created: person [[Rizpah]]; place [[Bahurim]]; connection
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]] (seven verses of Judges–Kings in the WLC
+files checked, plus 1 Chronicles 21:2 and 2 Chronicles 30:5 reversed).
+
+Revised: book [[2 Samuel]]; people [[Abner]], [[Ishbosheth]], [[Michal]], [[Palti (son of Laish)]], [[David]], [[Saul]],
+[[Benjamin]], [[The Philistines]]; places [[Hebron]], [[Dan (city)]], [[Beersheba]]; themes [[Covenant]],
+[[Kingship and Empire]], [[Marriage]], [[Oaths and Vows]], [[Mourning and Lament]], [[Hospitality]],
+[[Strife and Peacemaking]]; connections [[Lying with the Father's Concubine - A Claim on the Succession]] (3:7 names no
+speaker in the MT; the act is never confirmed), [[A Bride-Price of Foreskins - Shechem, Saul, and David]] (3:14 now
+stored WEB, no longer a WLC paraphrase), [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]] (Abner's oath
+added; with `2Sam`, `1Kgs`, `2Kgs` searched the formula occurs in twelve verses), and
+[[He Shall Begin to Save - Judges 13.5 and the Philistine Wars of Samuel]] (1 Samuel 9:16's word moved to David at
+3:18). Also updated `wiki/books/index.md`, People Index A-E (three revised), F-M (two revised), N-Z (one new, three
+revised), `wiki/places/index.md` (one new, three revised), `wiki/themes/index.md` (seven revised), Connections Index
+A-C (one revised), D-H (one new, two revised), I-N (one revised), and `wiki/index.md`. Frontmatter totals: 540 passages,
+439 people, 643 places, 88 themes, 1023 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 3:6–21 and title stand (3:21 ends on *he went in peace*; 3:22 opens with Joab's
+return). The WEB's *Ishbosheth* at 3:7 is followed, with the MT's unnamed speaker recorded. [[Rizpah]] keeps a bare name
+(no other Rizpah in Scripture); *Aiah* and *Laish* stay patronymics without pages, as Palti's page already did for
+Laish. [[Paltiel]] (son of Azzan, Numbers 34:26) is not the man of 3:15; the patronymic identifies him with
+[[Palti (son of Laish)]], and no rename was needed. The connection title *God Do So to Me … in Ruth and 1 Samuel* is
+kept though the formula now reaches 2 Samuel, to avoid renaming a page with many inbound links. No contradiction against
+an existing wiki page needed flagging; the Lying-with-the-Concubine page's *Ish-bosheth's accusation* stands, with the
+MT detail added beside it.
+
+Recorded, not resolved: who speaks at 3:7; whether Abner went in to Rizpah; why Abner turns (pride or plan); where
+Yahweh *swore* to David (3:9) and said 3:18; *he saved* (MT *hôšîaʿ*) or *I will save* (3:18); the sense of *taḥtāw*
+(3:12); why David demands Michal.
+
+Sources: 2 Samuel 3:6–21 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 2:8, 22; 4:25; 1 Chronicles 21:2; 2 Chronicles 30:5; 2 Samuel 21:8–11 checked at bible-api.com
+(`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`,
+`Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; occurrence claims cover those files
+only. The sense of *dog's head*, the *taḥtāw* debate, the variant *ʾôšîaʿ*, the ancient witnesses naming Mephibosheth
+at 3:7, the meanings of *Rizpah* and *Aiah*, and the location of Bahurim are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

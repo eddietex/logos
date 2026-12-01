@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *God do so to Abner* — 2 Samuel 3:9–10
+
+[[Abner]] swears the self-curse with his own name, *kōh-yaʿăśeh ʾĕlōhîm ləʾaḇnēr wəḵōh yōsîp lô* (3:9, WLC), as Jonathan
+had (*Yahweh do so to Jonathan*, 1 Samuel 20:13), and the condition is the transfer of the kingdom to David. He grounds
+it in another oath, *as Yahweh has sworn to David*, which no earlier verse records. David uses the same formula at 3:35
+over Abner's death (stored WEB; not yet ingested). See [[Abner Comes Over to David]] and
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]].
+
+Source: stored WEB 1 Samuel 20:13; 2 Samuel 3:9–10, 35. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *As God lives* — 2 Samuel 2:27
 
 When Abner calls from the hilltop for an end to the pursuit, [[Joab]] answers with an oath found nowhere else in
@@ -731,6 +741,7 @@ Israel in the mouth of a Philistine, sworn to vouch for a man who has been decei
 [[The Philistines Send David Away]] and [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[Abner Comes Over to David]] — 2 Samuel 3:9–10; *God do so to Abner, and more also*; *as Yahweh has sworn to David*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:27; Joab's unique oath *As God lives* (*ḥay hāʾĕlōhîm*).
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:15; *Swear to me by God*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:6; Achish swears *As Yahweh lives* to David's uprightness.

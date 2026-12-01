@@ -17,6 +17,8 @@ tags: [connection]
   Jonathan, and more also, should it please my father to do you evil, if I don't disclose it to you."*
 - [[David, Nabal, and Abigail]] — **1 Samuel 25:22** (stored WEB) — David, of Nabal's house: *"God do so to the
   enemies of David, and more also, if I leave of all that belongs to him by the morning light …"*
+- [[Abner Comes Over to David]] — **2 Samuel 3:9** (stored WEB) — Abner: *"God do so to Abner, and more also, if, as
+  Yahweh has sworn to David, I don't do even so to him"*
 
 ## Analysis
 
@@ -50,6 +52,19 @@ side.
 
 **Wording.** David's form in 25:22, *to the enemies of David*, is generally read as a scribal softening of
 *to David* (a common explanation, reported, not verified). The wiki notes it and does not build on it.
+
+### 2 Samuel 3:9 — Abner
+
+The first use in 2 Samuel, and the second, after Jonathan's, where the speaker names himself: *kōh-yaʿăśeh ʾĕlōhîm
+ləʾaḇnēr wəḵōh yōsîp lô* (WLC), *God do so to Abner, and more also*. Like Jonathan's, it binds the speaker to David's
+cause against Saul's house; unlike Jonathan's, its condition is the kingdom itself, *to transfer the kingdom from Saul's
+house* (3:10), and it rests on another oath, *as Yahweh has sworn to David*, which no earlier verse records. With
+`2Sam`, `1Kgs`, and `2Kgs` added to the files searched, the full formula with *wəḵōh yōsîp* occurs in twelve verses:
+the five above, 2 Samuel 3:9, 35; 19:14 (WEB 19:13); 1 Kings 2:23; 19:2; 20:10; and 2 Kings 6:31 (WLC). The title of
+this page names only the first two books and is kept. See [[Abner Comes Over to David]] and [[Abner]].
+
+Source: stored WEB 2 Samuel 3:9–10, 35; 19:13. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`,
+`Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, 2026-12-01; the count covers those files only.
 
 ## Significance
 

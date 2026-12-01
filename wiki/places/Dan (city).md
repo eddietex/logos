@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### David's throne *from Dan even to Beersheba* — 2 Samuel 3:10
+
+Abner swears *to transfer the kingdom from Saul's house, and to set up David's throne over Israel and over Judah, from
+Dan even to Beersheba* (3:10), the formula's third use in the WLC files checked, after Judges 20:1 and 1 Samuel 3:20.
+It is the first time it measures a kingdom; the north end of the throne. See [[Abner Comes Over to David]], [[Beersheba]], and
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]].
+
+Source: stored WEB Judges 20:1; 1 Samuel 3:20; 2 Samuel 3:10. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### All Israel knows a prophet — 1 Samuel 3:20
 
 *All Israel from Dan even to Beersheba knew that Samuel was established to be a prophet of Yahweh* (3:20).
@@ -77,6 +86,7 @@ See [[The Death of Moses]]. Source: stored WEB Deuteronomy 34:1–12.
 
 ## Appears in
 
+- [[Abner Comes Over to David]] — 2 Samuel 3:10; *from Dan even to Beersheba*, David's throne sworn by Abner.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:20; *from Dan even to Beersheba*.
 - [[The War Against Benjamin]] — Judges 20:1; *from Dan even to Beersheba*.
 - [[The Danite Migration]] — Judges 18:7–10, 27–31; Laish spied out, struck, burned, rebuilt, and renamed Dan.

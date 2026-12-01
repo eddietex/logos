@@ -64,13 +64,26 @@ to Palti the son of Laish, who was of Gallim* (25:44). She is still called *Davi
 her father gives her away, and she neither speaks nor acts. See [[David, Nabal, and Abigail]], [[Palti (son of Laish)]],
 and [[Gallim]].
 
-**Ahead (not yet ingested).** David demands her back from Ishbosheth as his condition for a treaty with Abner, and
-Paltiel follows her weeping to Bahurim (2 Samuel 3:13–16, WEB checked); her last scene is at the window (2 Samuel
-6:16–23, WLC paraphrased).
+**Ahead (not yet ingested).** Her last scene is at the window (2 Samuel 6:16–23, stored WEB).
 
 Source: stored WEB Genesis 31:19, 34–35; Joshua 2:4–5, 15, 21; 1 Samuel 19:6, 11–17; 25:42–44. 2 Samuel 3:13–16 checked
 at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-28, 2026-11-30; 2 Samuel
 6:16–23 in the WLC only.
+
+### Taken back — 2 Samuel 3:13–16
+
+David's one condition for Abner's covenant is *Michal, Saul's daughter* (3:13), and he sends for her to her brother:
+*Deliver me my wife Michal, whom I was given to marry for one hundred foreskins of the Philistines* (3:14). *ʾĒraśtî lî*,
+*I betrothed to myself* (WLC): the price Saul asked, a hundred (1 Samuel 18:25), not the two hundred David brought
+(18:27). [[Ishbosheth]] *took her from her husband, even from Paltiel the son of Laish* (3:15). The narrator calls
+[[Palti (son of Laish)]] *her husband*, *ʾîšāh*, twice (3:15–16), as it went on calling her *David's wife* while she was
+given to him (1 Samuel 25:44). *Her husband went with her, weeping as he went, and followed her to Bahurim*, until
+[[Abner]] says *Go! Return!* (3:16). She says nothing, and no feeling of hers is reported; the love of 18:20, 28 is not
+mentioned. David's reasons for demanding her are not given. See [[Abner Comes Over to David]], [[Bahurim]], and
+[[A Bride-Price of Foreskins - Shechem, Saul, and David]].
+
+Source: stored WEB 1 Samuel 18:20–28; 25:44; 2 Samuel 3:13–16; 6:16–23. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
 
 ## Timeline / key events
 - Named as Saul's younger daughter — 1 Samuel 14:49.
@@ -78,8 +91,12 @@ at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures mor
 - Warns David, lets him down through the window, puts the teraphim in his bed, and lies to Saul's messengers and
   to Saul — 19:11–17. [[Michal Helps David Escape]]
 - Given by Saul to [[Palti (son of Laish)]], of Gallim — 25:44. [[David, Nabal, and Abigail]]
+- Demanded back by David as the condition of Abner's covenant; taken from Paltiel by Ishbosheth; Paltiel follows
+  weeping to Bahurim — 2 Samuel 3:13–16. [[Abner Comes Over to David]]
 
 ## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:13–16; *my wife Michal*; taken from *her husband* Paltiel and brought
+  back to David.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:44; *Michal his daughter, David's wife*, given by Saul to Palti son of
   Laish.
 - [[Michal Helps David Escape]] — 1 Samuel 19:11–17; *David's wife*; the window, the teraphim in the bed, *He is sick*, and *Why have you deceived me thus?*
@@ -96,6 +113,8 @@ at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures mor
 - [[Rachel]] — the earlier *younger* daughter (Genesis 29:26), and the earlier daughter who used her father's teraphim
   for a husband in flight (Genesis 31:19–35)
 - [[Rahab]] — the other woman who let men down *through the window* (Joshua 2:15)
+- [[Ishbosheth]] — her brother, who takes her from Paltiel at David's demand (2 Samuel 3:14–15)
+- [[Abner]] — whose covenant with David is conditioned on her return (2 Samuel 3:12–16)
 
 ## Themes associated
 - [[Marriage]]

@@ -17,6 +17,8 @@ tags: [connection]
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:13; *So the Philistines were subdued, and they stopped
   coming within the border of Israel. Yahweh's hand was against the Philistines all the days of Samuel.*
 - 1 Samuel 9:16 — of Saul: *He will save my people out of the hand of the Philistines* (same)
+- [[Abner Comes Over to David]] — 2 Samuel 3:18; of David: *By the hand of my servant David, I will save my people
+  Israel out of the hand of the Philistines* (stored WEB)
 - 2 Samuel 8:1 — *After this, David struck the Philistines and subdued them* (same)
 - [[Saul's Wars and Household]] — 1 Samuel 14:52; *severe war against the Philistines all the days of Saul*.
 - [[Samson's Riddle]] — Judges 14:4, 19; *he sought an occasion against the Philistines*, and thirty struck at Ashkelon.
@@ -121,3 +123,16 @@ Samuel, *Yahweh's hand was against the Philistines all the days of Samuel*, *kō
 14:23, and the war did not end. The verb of subduing, *kānaʿ*, waits for David (2 Samuel 8:1, WLC). See
 [[Saul's Wars and Household]]. Sources: stored WEB Judges 2:18; 1 Samuel 7:13; 9:16; 14:23, 52. 2 Samuel 8:1
 checked at bible-api.com, 2026-11-19. Hebrew WLC (OpenScriptures morphhb).
+
+### 2 Samuel 3:18 — the word moved to David
+
+Abner tells the elders of Israel that Yahweh has said, *By the hand of my servant David, I will save my people Israel
+out of the hand of the Philistines, and out of the hand of all their enemies* (3:18, stored WEB). The Hebrew is close to
+the word spoken to Samuel about Saul: *wəhôšîaʿ ʾeṯ-ʿammî miyyaḏ pəlištîm* (1 Samuel 9:16) against *bəyaḏ dāwiḏ ʿaḇdî
+hôšîaʿ ʾeṯ-ʿammî yiśrāʾēl miyyaḏ pəlištîm* (2 Samuel 3:18, WLC). The MT pointing at 3:18 is *hôšîaʿ*, which morphhb
+parses as a perfect, *he saved*; the WEB's *I will save* follows the reading *ʾôšîaʿ* (recalled, not checked). No such
+word to David is recorded before this verse. The promise of Judges 13:5 was that Samson would *begin*; 9:16 gave it to
+Saul, under whom there was *severe war* all his days (14:52); 3:18 gives it to David, and 2 Samuel 8:1 will report the
+Philistines *subdued*. See [[Abner Comes Over to David]] and [[David]].
+
+Source: stored WEB 1 Samuel 9:16; 14:52; 2 Samuel 3:18; 8:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

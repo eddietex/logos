@@ -6,6 +6,14 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Weeping as he went* — 2 Samuel 3:16
+
+*Her husband went with her, weeping as he went, and followed her to Bahurim* (3:16; *hālôḵ ûḇāḵōh*, WLC).
+[[Palti (son of Laish)]] is the only one who weeps in a passage of negotiation, and his grief ends at a word from
+Abner: *Go! Return!* and he returned. Michal's own feeling is not reported. See [[Abner Comes Over to David]] and [[Bahurim]].
+
+Source: stored WEB 2 Samuel 3:13–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Weeping until there is no strength — 1 Samuel 30:3–6
 
 At burned [[Ziklag]], *David and the people who were with him lifted up their voice and wept until they had no more
@@ -440,6 +448,7 @@ Jephthah's daughter, *ləṯannôṯ* (Judges 11:40, WLC). See [[David's Lament 
 Judges 11:40; 2 Samuel 1:11–27; 3:33. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Key passages
+- [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal *weeping as he went* to Bahurim.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the *qînâ*; *How the mighty have fallen!*; *You daughters of Israel, weep
   over Saul*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:2, 11–12; the messenger's torn clothes and earth on his head; David and his men tear

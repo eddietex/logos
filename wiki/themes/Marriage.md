@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### A concubine and a wife taken back — 2 Samuel 3:7, 13–16
+
+Two of Saul's women are moved by the politics of his house. His concubine [[Rizpah]] is named only as the subject of a
+charge, *Why have you gone in to my father's concubine?* (3:7). His daughter [[Michal]], given to David for *one hundred
+foreskins of the Philistines* (3:14) and then by Saul to Palti (1 Samuel 25:44), is taken from *her husband* (*ʾîšāh*,
+3:15–16) and returned to David as the condition of a covenant. The narrator gives the second husband the grief: *her
+husband went with her, weeping as he went* (3:16). Neither woman speaks. See [[Abner Comes Over to David]],
+[[Palti (son of Laish)]], and [[A Bride-Price of Foreskins - Shechem, Saul, and David]].
+
+Source: stored WEB 1 Samuel 18:25–27; 25:44; 2 Samuel 3:7, 13–16.
+
 ### Six wives at Hebron — 2 Samuel 3:2–5
 
 David went up to Hebron *with his two wives* (2:2); the list of sons born there names six mothers: [[Ahinoam (of Jezreel)]],
@@ -655,6 +666,7 @@ Rachel, too, sided with her husband against her father with the teraphim (Genesi
 [[Michal Helps David Escape]]. Source: stored WEB Genesis 31:14–35; 1 Samuel 18:21; 19:11–17; 25:44.
 
 ## Key passages
+- [[Abner Comes Over to David]] — 2 Samuel 3:7, 13–16; Saul's concubine Rizpah; Michal taken from *her husband* Paltiel and returned to David.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; six mothers of David's six Hebron sons, four of them new, one a king's daughter.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *every man with his household*, and David with his two
   wives, Ahinoam and Abigail.

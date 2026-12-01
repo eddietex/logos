@@ -607,7 +607,26 @@ cite it. See [[Sons Born to David in Hebron]] and
 Source: stored WEB Deuteronomy 17:17; 2 Samuel 2:2; 3:1–5; 5:10. WEB 1 Chronicles 3:1–4 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Abner comes over — 2 Samuel 3:6–21
+
+The kingdom comes to him by negotiation, and he does not go out to get it. [[Abner]], quarrelling with [[Ishbosheth]]
+over Saul's concubine, swears *to set up David's throne over Israel and over Judah, from Dan even to Beersheba*, and
+cites an oath of Yahweh to David that is not recorded earlier (3:9–10). He sends to David, *Make your alliance with me*
+(3:12). David's whole answer is *Good* and one condition: *you will not see my face unless you first bring Michal,
+Saul's daughter* (3:13). He sends for her not to Abner but to Ishbosheth, *Deliver me my wife Michal, whom I was given
+to marry for one hundred foreskins of the Philistines* (3:14), naming the price Saul set (1 Samuel 18:25) and not the two
+hundred he paid (18:27). The text gives no reason for the demand. Abner tells the elders of Israel that Yahweh has said,
+*By the hand of my servant David, I will save my people Israel out of the hand of the Philistines* (3:18), the words
+spoken to Samuel of Saul at 1 Samuel 9:16. At [[Hebron]] David makes Abner and his twenty men *a feast* (3:20), is
+called *my lord the king*, and is promised *all that your soul desires* (3:21). *David sent Abner away; and he went in
+peace* (3:21). See [[Abner Comes Over to David]], [[Michal]], and
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]].
+
+Source: stored WEB 1 Samuel 9:16; 18:25–27; 2 Samuel 3:6–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 3:6–21 — accepts Abner's covenant on the condition of Michal's return; demands her from Ishbosheth; feasts
+  Abner and twenty men at Hebron and sends him away *in peace*. [[Abner Comes Over to David]]
 - 2 Samuel 3:1–5 — *grew stronger and stronger* in the long war with Saul's house; six sons born to him at Hebron by
   six mothers. [[Sons Born to David in Hebron]]
 - 2 Samuel 2:13–32 — absent from the field while Joab and *David's servants* defeat Abner and Israel at the pool of
@@ -694,6 +713,8 @@ Source: stored WEB Deuteronomy 17:17; 2 Samuel 2:2; 3:1–5; 5:10. WEB 1 Chronic
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:12–14, 20–21; *Good*; *Deliver me my wife Michal*; the feast for Abner;
+  *he went in peace*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5; *David grew stronger and stronger*; Amnon, Chileab, Absalom, Adonijah,
   Shephatiah, and Ithream born to him at Hebron.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 15, 17, 30–31; not present; *David's servants* defeat Abner
@@ -792,6 +813,8 @@ Source: stored WEB Deuteronomy 17:17; 2 Samuel 2:2; 3:1–5; 5:10. WEB 1 Chronic
 - [[Jesse]] — his father
 - [[Obed]] — his grandfather
 - [[Ishbosheth]] — Saul's son, king over Israel while David reigns over Judah (2 Samuel 2:8–11)
+- [[Abner]] — Saul's captain, whom he taunts at Hachilah (1 Samuel 26:14–16); makes Ishbosheth king, then swears the
+  kingdom to David and comes to him at Hebron (2 Samuel 2:8–9; 3:6–21)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise

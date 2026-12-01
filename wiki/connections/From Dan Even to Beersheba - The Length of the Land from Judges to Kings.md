@@ -1,0 +1,69 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# From Dan Even to Beersheba - The Length of the Land from Judges to Kings
+
+## Passages involved
+
+- [[The War Against Benjamin]] — **Judges 20:1** — *the congregation was assembled as one man, from Dan even to
+  Beersheba, with the land of Gilead, to Yahweh at Mizpah* (stored WEB)
+- [[Yahweh Calls Samuel]] — **1 Samuel 3:20** — *All Israel from Dan even to Beersheba knew that Samuel was established
+  to be a prophet of Yahweh* (stored WEB)
+- [[Abner Comes Over to David]] — **2 Samuel 3:10** — *to set up David's throne over Israel and over Judah, from Dan even
+  to Beersheba* (stored WEB)
+- **2 Samuel 17:11** *(not yet ingested)* — Hushai to Absalom: *all Israel be gathered together to you, from Dan even to
+  Beersheba, as the sand that is by the sea for multitude* (stored WEB)
+- **2 Samuel 24:2, 15** *(not yet ingested)* — the census, *from Dan even to Beersheba*, and the pestilence: *seventy
+  thousand men died of the people from Dan even to Beersheba* (stored WEB)
+- **1 Kings 4:25** (WLC 5:5) — *Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan
+  even to Beersheba, all the days of Solomon* (WEB checked)
+- **1 Chronicles 21:2; 2 Chronicles 30:5** — reversed: *from Beersheba even to Dan* (WEB checked)
+
+## Analysis
+
+**A formula for all Israel, north to south.** *Middān wəʿaḏ-bəʾēr šāḇaʿ*, *from Dan and up to Beersheba* (WLC). In the
+files checked (Genesis through 2 Kings, Ruth, and 1 Chronicles), the two names occur together in seven verses of
+Judges, Samuel, and Kings, always in this order, and in one verse of 1 Chronicles in the reverse order (morphhb lemmas
+1835 and 884 in the same verse; 2 Chronicles 30:5, also reversed, is from the WEB only). It never occurs in Genesis
+through Joshua: the northern city took the name *Dan* only when the Danites burned Laish (Judges 18:29), though Genesis
+14:14 and Deuteronomy 34:1 already use the name. See [[Dan (city)]], [[Beersheba]], and
+[[Leshem Becomes Dan - Joshua 19 and Judges 18]].
+
+**What it is used to measure.** The formula always stands for the whole people, and never for a journey.
+
+| | verse | what reaches from Dan to Beersheba |
+|---|---|---|
+| 1 | Judges 20:1 | the congregation gathered against Benjamin |
+| 2 | 1 Samuel 3:20 | the knowledge that Samuel is a prophet |
+| 3 | 2 Samuel 3:10 | David's throne, sworn by Abner |
+| 4 | 2 Samuel 17:11 | the army Hushai urges Absalom to muster |
+| 5 | 2 Samuel 24:2 | David's census |
+| 6 | 2 Samuel 24:15 | the dead of the pestilence |
+| 7 | 1 Kings 4:25 (5:5) | Solomon's peace, *every man under his vine* |
+| 8 | 1 Chronicles 21:2 | the census again, *from Beersheba even to Dan* |
+
+**Three uses for David's kingdom, and none good.** In 2 Samuel the formula is used once for the kingdom promised (3:10),
+once for the army raised against David by his son (17:11), and twice in the census chapter, first for the counting
+and then for the seventy thousand dead (24:2, 15). The man who swears it at 3:10 is killed before he can deliver it
+(3:27). Only in 1 Kings 4:25 does it measure peace.
+
+**Over Israel and over Judah.** At 3:10 the formula is joined to *over Israel and over Judah*, the two names for the
+two kingdoms of 2:9–10 (see [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]). Dan was in the north
+and Beersheba in Judah's south (Joshua 15:28; 19:2); the formula says the two halves will be one throne. 1 Kings 4:25
+joins the same two names, *Judah and Israel*.
+
+## Significance
+
+- **The judge's assembly, the prophet's recognition, and the king's throne** are each measured by the same phrase:
+  the formula marks the same whole under three kinds of leadership. See [[Kingship and Empire]].
+- **The last use in Samuel is a death toll** (24:15), which sets the census's counted people beside its counted dead
+  across the same span.
+- **Chronicles reverses the order** in both of its uses (recorded, not explained).
+
+Sources: stored WEB Genesis 14:14; Deuteronomy 34:1; Joshua 15:28; 19:2; Judges 18:29; 20:1; 1 Samuel 3:20; 2 Samuel
+2:9–10; 3:10, 27; 17:11; 24:2, 15. WEB 1 Kings 4:25; 1 Chronicles 21:2; 2 Chronicles 30:5 checked at bible-api.com
+(`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files
+`Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; the
+occurrence count covers those files only.

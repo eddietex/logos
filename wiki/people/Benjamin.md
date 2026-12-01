@@ -319,6 +319,15 @@ In Ephraim's camp, under Abidan son of Gideoni.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### *In the ears of Benjamin* — 2 Samuel 3:19
+
+After speaking to *the elders of Israel*, [[Abner]] *also spoke in the ears of Benjamin* (*bəʾāznê ḇinyāmîn*, 3:19, WLC),
+and reported to David at Hebron *all that seemed good to Israel, and to the whole house of Benjamin*. Saul's tribe is
+treated apart from the rest of Israel: it had supplied the twelve who fought *for Benjamin and for Ishbosheth* at
+Gibeon (2:15) and rallied behind Abner as *one band* (2:25). See [[Abner Comes Over to David]].
+
+Source: stored WEB 2 Samuel 2:15, 25; 3:17–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 
 - Born on the road to Ephrath; [[Rachel]] dies in the labour — Genesis 35:16–19,
@@ -354,9 +363,12 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - 2 Samuel 2:9 — Under Ishbosheth, Saul's son. [[Ishbosheth Made King over Israel]]
 - 2 Samuel 2:15, 25, 31 — Supplies twelve champions at Gibeon, rallies behind Abner as *one band* on a hilltop, and
   suffers with Abner's men 360 dead. [[The Battle at the Pool of Gibeon]]
+- 2 Samuel 3:19 — canvassed separately by Abner for David; *all that seemed good … to the whole house of Benjamin*.
+  [[Abner Comes Over to David]]
 
 ## Appears in
 
+- [[Abner Comes Over to David]] — 2 Samuel 3:19; Abner speaks *in the ears of Benjamin*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:15, 25, 31; twelve champions at the pool; *one band* on a hilltop
   behind Abner; 360 dead of Benjamin and Abner's men.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; Saul's tribe, in his son's kingdom.

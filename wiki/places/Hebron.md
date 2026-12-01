@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Abner's feast — 2 Samuel 3:19–21
+
+[[Abner]] *went also to speak in the ears of David in Hebron all that seemed good to Israel* (3:19), and *came to David
+to Hebron, and twenty men with him. David made Abner and the men who were with him a feast* (3:20). Hebron is where the
+covenant with *all Israel* is promised (3:21), and where it will be made, *King David made a covenant with them in
+Hebron before Yahweh* (5:3, stored WEB; not yet ingested). It is also where Abner is killed, *in the middle of the gate*
+(3:27), and buried (3:32). See [[Abner Comes Over to David]].
+
+Source: stored WEB 2 Samuel 3:19–21, 27, 32; 5:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Sons were born to David in Hebron* — 2 Samuel 3:2–5
 
 The list of David's first six sons opens and closes on the city: *Sons were born to David in Hebron* (3:2) … *These were
@@ -177,6 +187,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[Abner Comes Over to David]] — 2 Samuel 3:19–21; Abner comes with twenty men and is given a feast.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2, 5; David's six sons born here, the first and last word of the list.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; *the day broke on them at Hebron* after Joab and his men bury
   Asahel and march all night.
@@ -265,3 +276,5 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - Absalom raises his revolt there — 2 Samuel 15:7–10
 - Its king counted (12:10).
 - Judah strikes the three; the city given to Caleb *as Moses had said* — Judges 1:10, 20 — [[Judah's Conquests and Achsah's Springs]]
+- Abner comes to David with twenty men and is feasted; *he went in peace* — 2 Samuel 3:20–21,
+  [[Abner Comes Over to David]]

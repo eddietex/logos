@@ -696,6 +696,19 @@ plural, *hōləḵîm wəḏallîm*, *going and poor* (WLC), with *dal*, the wor
 
 Source: stored WEB 1 Samuel 2:8; 2 Samuel 3:1. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### His concubine, his daughter, his house — 2 Samuel 3:6–21
+
+Everything of Saul's is handed over in this passage. His captain *made himself strong in Saul's house* (3:6); his
+concubine [[Rizpah]], *the daughter of Aiah*, named for the first time, is the occasion of the quarrel (3:7); Abner swears
+*to transfer the kingdom from Saul's house* (3:10); his daughter [[Michal]] is taken by his son from the husband Saul
+gave her to (3:14–15; 1 Samuel 25:44); and his own tribe, Benjamin, is canvassed for David (3:19). The word of Yahweh
+Abner quotes for David, *I will save my people Israel out of the hand of the Philistines* (3:18), is the word once spoken
+of Saul, *he will save my people out of the hand of the Philistines* (1 Samuel 9:16). See
+[[Abner Comes Over to David]] and
+[[He Shall Begin to Save - Judges 13.5 and the Philistine Wars of Samuel]].
+
+Source: stored WEB 1 Samuel 9:16; 25:44; 2 Samuel 3:6–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -792,9 +805,12 @@ Source: stored WEB 1 Samuel 2:8; 2 Samuel 3:1. Hebrew WLC (OpenScriptures morphh
 - His son Ishbosheth made king over Israel by Abner at Mahanaim; given Saul's *two years* — 2 Samuel 2:8–10,
   [[Ishbosheth Made King over Israel]].
 - His house *grew weaker and weaker* in the long war with David's — 2 Samuel 3:1, [[Sons Born to David in Hebron]].
+- His concubine Rizpah the occasion of Abner's quarrel with Ishbosheth; Abner swears *to transfer the kingdom from
+  Saul's house*; his daughter Michal taken back for David — 2 Samuel 3:6–21, [[Abner Comes Over to David]].
 
 
 ## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:6–15; dead; his house, his concubine Rizpah, and his daughter Michal.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1; dead; *Saul's house grew weaker and weaker*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 15; dead; named in *Ishbosheth the son of Saul*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8, 10; dead; *captain of Saul's army*, *Ishbosheth the son of Saul*.
@@ -887,6 +903,7 @@ Source: stored WEB 1 Samuel 2:8; 2 Samuel 3:1. Hebrew WLC (OpenScriptures morphh
 - [[Abinadab (son of Saul)]] — his son, killed with him on Gilboa (31:2)
 - [[Saul's Armor Bearer (at Gilboa)]] — who refuses to kill him and dies with him (31:4–5)
 - [[Ishbosheth]] — his son, made king over Israel by Abner (2 Samuel 2:8–10)
+- [[Rizpah]] — his concubine, *the daughter of Aiah* (2 Samuel 3:7)
 
 
 ## Themes associated

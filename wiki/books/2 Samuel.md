@@ -92,6 +92,22 @@ his throne. See
 [[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]] and
 [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
 
+[[Abner Comes Over to David]] (3:6–21) takes up the war again, *While there was war between Saul's house and David's
+house*, and names the man who held Saul's house up: *Abner made himself strong in Saul's house* (3:6). Charged by
+[[Ishbosheth]] with going in to Saul's concubine [[Rizpah]] (3:7; the Hebrew does not name the speaker, and 3:8 does),
+[[Abner]] answers *Am I a dog's head that belongs to Judah?*, claims his *kindness* to Saul's house, and swears *God do so
+to Abner, and more also* to give David the throne *over Israel and over Judah, from Dan even to Beersheba*, as *Yahweh has
+sworn to David* (3:8–10). The king *could not answer Abner another word, because he was afraid of him* (3:11). Abner
+offers David a covenant, *Whose is the land?* (3:12); David's one condition is [[Michal]], and it is Ishbosheth who takes
+her *from her husband*, [[Palti (son of Laish)]], who follows her *weeping as he went* to [[Bahurim]] until Abner sends
+him home (3:13–16). Abner tells the elders of Israel that Yahweh has said *By the hand of my servant David, I will save my
+people Israel out of the hand of the Philistines*, the word once spoken of Saul (1 Samuel 9:16), speaks *in the ears of
+Benjamin*, and comes to [[Hebron]] with twenty men, where David makes them a feast. *David sent Abner away; and he went
+in peace* (3:17–21). See
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]],
+[[Lying with the Father's Concubine - A Claim on the Succession]], and
+[[A Bride-Price of Foreskins - Shechem, Saul, and David]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -117,7 +133,7 @@ merge, or reorder them freely.
 - [x] [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–11
 - [x] [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–32
 - [x] [[Sons Born to David in Hebron]] — 2 Samuel 3:1–5
-- [ ] Abner Comes Over to David — 2 Samuel 3:6–21
+- [x] [[Abner Comes Over to David]] — 2 Samuel 3:6–21
 - [ ] Joab Murders Abner — 2 Samuel 3:22–39
 - [ ] The Murder of Ishbosheth — 2 Samuel 4:1–12
 - [ ] David King over All Israel — 2 Samuel 5:1–5

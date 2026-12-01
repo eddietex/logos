@@ -341,6 +341,18 @@ dead Philistine (18:6–7); David fears the women of Philistia singing over a de
 Source: stored WEB Judges 14:1–2; 1 Samuel 18:6–7; 31:4, 9; 2 Samuel 1:20. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### *Out of the hand of the Philistines* — 2 Samuel 3:14, 18
+
+Not present, named twice. David's price for Michal was *one hundred foreskins of the Philistines* (3:14), and Abner
+tells the elders that Yahweh has said, *By the hand of my servant David, I will save my people Israel out of the hand of
+the Philistines, and out of the hand of all their enemies* (3:18). *Miyyaḏ pəlištîm* is the phrase of Samson's
+annunciation (Judges 13:5) and of Saul's (1 Samuel 9:16) (WLC). The Philistines had won on Gilboa (1 Samuel 31), and
+the promise to David is that he will do what Saul was anointed to do. See [[Abner Comes Over to David]] and
+[[He Shall Begin to Save - Judges 13.5 and the Philistine Wars of Samuel]].
+
+Source: stored WEB Judges 13:5; 1 Samuel 9:16; 18:25–27; 2 Samuel 3:14, 18. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -375,9 +387,11 @@ Source: stored WEB Judges 14:1–2; 1 Samuel 18:6–7; 31:4, 9; 2 Samuel 1:20. H
   1 Samuel 29:1–11. [[The Philistines Send David Away]]
 - Defeat Israel on Gilboa; kill Saul's three sons; occupy the abandoned cities; behead Saul, send the news to their idols' house, put his armor in the house of the Ashtaroth, and fasten his body to the wall of Beth Shan — 1 Samuel 31:1–10.
 - Named in David's lament: the news to be kept from Gath and Ashkelon, *lest the daughters of the Philistines rejoice* — 2 Samuel 1:20.
+- Named in Abner's word of Yahweh: David will save Israel *out of the hand of the Philistines* — 2 Samuel 3:18.
 
 
 ## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:14, 18; not present; *one hundred foreskins of the Philistines*; *out of the hand of the Philistines*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; not present; *the daughters of the Philistines*, *the daughters of the uncircumcised*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–10; win on Gilboa, occupy the abandoned cities, and display Saul's head, armor, and body.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16; not present; Amalek's plunder taken *out of the land of the Philistines*.

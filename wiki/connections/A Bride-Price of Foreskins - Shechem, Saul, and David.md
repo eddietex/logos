@@ -16,8 +16,8 @@ tags: [connection]
 - **1 Samuel 18:20–27** — [[David Marries Michal]] — *that she may be a snare to him*; *the king has delight in you*;
   *The king desires no dowry except one hundred foreskins of the Philistines*; *Saul thought he would make David fall by
   the hand of the Philistines*; two hundred brought (stored WEB)
-- **2 Samuel 3:14** — David to Ish-bosheth: *my wife Michal, whom I betrothed to me for a hundred foreskins of the
-  Philistines* (WLC; paraphrased; not yet ingested)
+- [[Abner Comes Over to David]] — **2 Samuel 3:14** — David to Ish-bosheth: *Deliver me my wife Michal, whom I was given
+  to marry for one hundred foreskins of the Philistines* (stored WEB)
 
 ## Analysis
 
@@ -80,3 +80,14 @@ Sources: stored WEB Genesis 34:8–30; Exodus 22:16–17; Deuteronomy 7:3; Joshu
 17:26, 36; 18:17–27. 2 Samuel 3:14 in the WLC only, paraphrased. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb), files `Gen` through `2Sam` and `Ruth`, downloaded 2026-11-28; occurrence claims cover those
 files only. Recalled, not checked: the Greek *hundred* at 18:27.
+
+### 2 Samuel 3:14 now ingested
+
+In [[Abner Comes Over to David]] the price is named a third time, by David, as the ground of his claim: *Deliver me my
+wife Michal, whom I was given to marry for one hundred foreskins of the Philistines* (3:14). *ʾĒraśtî lî bəmēʾâ ʿorlôṯ
+pəlištîm* (WLC): *ʾāraś*, *betroth*, not *mōhar*, and *a hundred*, the number Saul asked (1 Samuel 18:25), not the two
+hundred 18:27 says David brought. The payment is now the evidence of a marriage the bride's father had undone (1 Samuel
+25:44), and the bride's brother, [[Ishbosheth]], honors it (3:15). Of the three parties to the trap of 1 Samuel 18, the
+one who set it is dead, and the price is claimed against his son.
+
+Source: stored WEB 1 Samuel 18:25–27; 25:44; 2 Samuel 3:14–15. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

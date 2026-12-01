@@ -1,0 +1,42 @@
+---
+type: place
+also_known_as: [Baḥurîm]
+tags: [place]
+---
+# Bahurim
+
+## Overview
+
+### Where Paltiel turned back — 2 Samuel 3:16
+
+*Her husband went with her, weeping as he went, and followed her to Bahurim. Then Abner said to him, "Go! Return!" and
+he returned* (3:16). [[Michal]] is being brought from [[Palti (son of Laish)]] to David at Hebron, and Bahurim is as far
+as her husband is allowed to come. *ʿAḏ-baḥurîm* (WLC): the town is named as the limit of his following, and nothing
+more is said of it here. See [[Abner Comes Over to David]].
+
+**Where it is.** The text does not locate it. Its later appearances put it on the road from Jerusalem down toward the
+Jordan, in Benjamin: David passes it fleeing Absalom east over the Mount of Olives (16:5), and it is the home of a
+Benjamite of Saul's house (19:16; 1 Kings 2:8). The usual identification is a site just east of Jerusalem, near
+Mount Scopus (recalled, not checked). Palti's own town, [[Gallim]], is named with Anathoth and Laishah in Isaiah 10:30,
+in the same country.
+
+**Ahead (not yet ingested).** Five verses name it in the WLC files checked (2 Samuel 3:16; 16:5; 17:18; 19:17 [WEB
+19:16]; 1 Kings 2:8). *Shimei, the son of Gera*, *a man of the family of Saul's house*, comes out of Bahurim cursing
+David as he flees (16:5); Jonathan and Ahimaaz hide in a well in a courtyard there (17:18); Shimei hurries down to meet
+the returning king (19:16); and David, dying, charges Solomon with Shimei *of Bahurim* (1 Kings 2:8). Each time it is a
+Benjamite place and a Saulide one. Stored WEB 2 Samuel; 1 Kings 2:8 checked.
+
+Source: stored WEB 2 Samuel 3:16; 16:5; 17:18; 19:16. WEB 1 Kings 2:8 and Isaiah 10:30 checked at bible-api.com
+(`translation=web`), 2026-12-01 and 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal weeping *to Bahurim*, and Abner sends him back.
+
+## Related places
+- [[Gallim]] — Palti's town, in the same Benjamite country (1 Samuel 25:44; Isaiah 10:30)
+- [[Hebron]] — where Michal is being taken (3:13–16)
+
+## Events here
+- Paltiel turns back from following Michal — 2 Samuel 3:16, [[Abner Comes Over to David]]
+- Shimei comes out cursing David — 2 Samuel 16:5 *(not yet ingested)*
+- Jonathan and Ahimaaz hide in a well — 2 Samuel 17:18 *(not yet ingested)*

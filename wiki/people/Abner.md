@@ -107,6 +107,31 @@ through all [[Bithron]] back to [[Mahanaim]], having lost three hundred sixty me
 
 Source: stored WEB 2 Samuel 2:12–31; 3:27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Comes over to David — 2 Samuel 3:6–21
+
+*Abner made himself strong in Saul's house* (3:6; *miṯḥazzēq*, WLC, the reflexive of the *ḥāzēq* said of David in 3:1).
+Charged by [[Ishbosheth]] with going in to Saul's concubine [[Rizpah]] (3:7), he neither admits nor denies it. *Am I a
+dog's head that belongs to Judah?* (*rōʾš keleḇ*, 3:8, WLC, the only *dog's head* in the files checked). He claims to
+have shown *kindness* (*ḥeseḏ*) to Saul's house and its friends and not to have handed the king over to David, and he
+swears in the self-curse form, with his own name: *God do so to Abner, and more also, if, as Yahweh has sworn to David,
+I don't do even so to him; to transfer the kingdom from Saul's house, and to set up David's throne over Israel and over
+Judah, from Dan even to Beersheba* (3:9–10). The king he made *could not answer Abner another word, because he was afraid
+of him* (3:11).
+
+He sends to David, *Whose is the land? … Make your alliance with me* (3:12). When David's one condition is Michal, it is
+Ishbosheth who takes her from [[Palti (son of Laish)]], and Abner who sends the weeping husband home from [[Bahurim]]:
+*Go! Return!* (3:14–16). He tells *the elders of Israel* that they had long wanted David, and cites a word of Yahweh
+not recorded earlier, *By the hand of my servant David, I will save my people Israel out of the hand of the
+Philistines* (3:17–18); he speaks separately *in the ears of Benjamin*, Saul's own tribe (3:19). Then he comes to
+[[Hebron]] with twenty men, is given a feast, calls David *my lord the king*, and promises to gather all Israel to make
+a covenant with him. *David sent Abner away; and he went in peace* (3:20–21). The narrator gives his reasons only in
+his own words. See [[Abner Comes Over to David]],
+[[Lying with the Father's Concubine - A Claim on the Succession]],
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]], and
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]].
+
+Source: stored WEB 1 Samuel 9:16; 2 Samuel 3:1, 6–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
@@ -118,8 +143,13 @@ Source: stored WEB 2 Samuel 2:12–31; 3:27. Hebrew WLC (OpenScriptures morphhb)
 - Leads Ishbosheth's servants to Gibeon; proposes the contest of twelve against twelve; beaten in battle; reluctantly
   kills Asahel with the butt of his spear after two warnings; rallies Benjamin on a hilltop, calls for a truce (*Shall
   the sword devour forever?*), and marches all night back to Mahanaim — 2 Samuel 2:12–29.
+- Accused by Ishbosheth over Saul's concubine Rizpah; swears to transfer the kingdom to David *from Dan even to
+  Beersheba*; offers David a covenant, sends Paltiel back from Bahurim, canvasses Israel's elders and Benjamin, and is
+  feasted at Hebron; *he went in peace* — 2 Samuel 3:6–21.
 
 ## Appears in
+- [[Abner Comes Over to David]] — 2 Samuel 3:6–21; *made himself strong in Saul's house*; *Am I a dog's head?*; swears
+  the kingdom to David; covenant offered and accepted; feasted at Hebron; *he went in peace*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–29, 31; proposes the deadly contest, beaten in battle, kills
   Asahel after two warnings, appeals for truce, and retreats all night to Mahanaim.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–9; *captain of Saul's army*; takes Ishbosheth to Mahanaim and
@@ -144,6 +174,9 @@ Source: stored WEB 2 Samuel 2:12–31; 3:27. Hebrew WLC (OpenScriptures morphhb)
 - [[Asahel]] — brother of Joab and Abishai, whom Abner reluctantly kills with the butt of his spear after two warnings
   (2 Samuel 2:19–23)
 - [[Ishbosheth]] — Saul's son, whom he makes king over Israel (2 Samuel 2:8–9)
+- [[Rizpah]] — Saul's concubine, whom Ishbosheth accuses him of going in to (2 Samuel 3:7)
+- [[Michal]] and [[Palti (son of Laish)]] — the wife David demands and the husband Abner sends home from Bahurim
+  (2 Samuel 3:13–16)
 
 ## Themes associated
 - [[War]]
@@ -151,3 +184,4 @@ Source: stored WEB 2 Samuel 2:12–31; 3:27. Hebrew WLC (OpenScriptures morphhb)
 - [[Oaths and Vows]]
 - [[Brotherhood]]
 - [[Vengeance]]
+- [[Covenant]]
