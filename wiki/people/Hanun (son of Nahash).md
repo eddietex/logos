@@ -1,0 +1,53 @@
+---
+type: person
+also_known_as: [Ḥānûn, Hanun the son of Nahash, king of the children of Ammon]
+tags: [person]
+---
+# Hanun (son of Nahash)
+
+## Overview
+
+The king of Ammon who succeeds his father and shames David's envoys. *The king of the children of Ammon died, and Hanun
+his son reigned in his place* (2 Samuel 10:1). *Ḥānûn* (WLC; morphhb lemma 2586) is commonly glossed *favored* or
+*gracious*, from *ḥānan* (recalled, not checked); the text makes nothing of it. The page is qualified by patronymic
+because Nehemiah names two other men called Hanun, repairers of the wall (Nehemiah 3:13, 30, recalled, not checked), and
+because his father's page is itself qualified, [[Nahash (king of Ammon)]].
+
+### The comforters shamed — 2 Samuel 10:1–6
+
+David sends servants *to comfort him concerning his father*, saying *I will show kindness to Hanun the son of Nahash, as
+his father showed kindness to me* (10:2). Hanun does not speak. His princes speak to him, *Hanun their lord*: *Do you
+think that David honors your father … ? Hasn't David sent his servants to you to search the city, to spy it out, and to
+overthrow it?* (10:3). He acts on their reading. He *took David's servants, shaved off one half of their beards, and cut
+off their garments in the middle, even to their buttocks, and sent them away* (10:4). The narrator says the men were
+*greatly ashamed* (10:5) and that *the children of Ammon* saw *they had become odious to David* (10:6), but does not say
+whether the princes were right about David's purpose; nothing in chapters 8–10 suggests they were.
+
+After 10:4 Hanun is not named again. Samuel speaks of *the children of Ammon*; Chronicles keeps him in the hiring, *Hanun
+and the children of Ammon sent one thousand talents of silver* (1 Chronicles 19:6). At the fall of Rabbah David takes
+*the crown of their king from off his head* (12:30), and that king is not named. Two chapters later, *Shobi the son of
+Nahash of Rabbah of the children of Ammon* brings supplies to David at Mahanaim (17:27); if he is Hanun's brother, the
+text does not say. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:1–6; 12:30; 17:27. WEB 1 Chronicles 19:1–6 checked at bible-api.com, 2026-12-02. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-02.
+
+## Timeline / key events
+- Succeeds his father as king of Ammon — 2 Samuel 10:1
+- Receives David's comforters; on his princes' advice shaves half their beards and cuts their garments — 10:2–4
+- His people hire Arameans against David — 10:6; with silver in 1 Chronicles 19:6
+
+## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:1–4; *Hanun the son of Nahash*; shames David's servants.
+
+## Related people
+- [[Nahash (king of Ammon)]] — his father, whose *kindness* to David is cited (10:2)
+- [[David]] — who offers him kindness and condolence (10:2)
+- [[Hadadezer]] — whose Arameans Ammon hires (10:6, 16)
+
+## Themes associated
+- [[Nakedness and Covering]]
+- [[Deception]]
+- [[Love]]
+- [[War]]
+- [[The Nations]]

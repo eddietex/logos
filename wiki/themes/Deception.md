@@ -564,7 +564,18 @@ does show is Joab's own: he sends for Abner without David's knowledge (3:26) and
 quietly* (*baššelî*, 3:27) before striking him. See [[Joab Murders Abner]]. Source: stored WEB Judges 14:15; 16:5;
 2 Samuel 3:25–27. Hebrew WLC, 2026-12-01.
 
+### Comforters accused as spies — 2 Samuel 10:3
+
+The princes of Ammon charge David with deceit: *Hasn't David sent his servants to you to search the city, to spy it out,
+and to overthrow it?* (10:3). *Ləraggəlāh*, *to spy it out*, is the verb of Joseph's charge against his brothers, *You
+are spies!* (Genesis 42:9). In both, the accused have come honestly, as far as the narrator tells; the charge of
+deception is itself the misreading. The narrator gives David's own words (10:2) and does not endorse the princes'. See
+[[The War with Ammon and Aram]].
+
+Source: stored WEB Genesis 42:9; 2 Samuel 10:2–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:3; the princes' charge that David's comforters came *to spy it out*.
 - [[Joab Murders Abner]] — 2 Samuel 3:25–27; Joab's charge that Abner came *to deceive*; Joab's own *quietly* in the gate.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6–10; the Amalekite's account, which 1 Samuel 31 does not support; told for a reward.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; Achish vouches for David's honesty; David protests *What have I

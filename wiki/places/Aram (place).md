@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### Hired by Ammon, beaten twice, and made to serve — 2 Samuel 10:6–19
+
+*The Syrians*, *ʾărām* (WLC), are hired by Ammon from four places: *the Syrians of Beth Rehob, and the Syrians of Zobah*,
+*the king of Maacah*, and *the men of Tob* (10:6). They stand *by themselves in the field* and flee before Joab
+(10:8, 13). Then [[Hadadezer]] brings out *the Syrians who were beyond the River* under [[Shobach]] to [[Helam]], and
+David defeats them (10:16–18). *All the kings who were servants to Hadadezer* make peace with Israel *and served them*,
+*and the Syrians were afraid to help the children of Ammon any more* (10:19). Chronicles calls the sources *Mesopotamia*
+(*ʾăram nahărayim*), *Aram-maacah*, and *Zobah* (1 Chronicles 19:6). See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:6–19. WEB 1 Chronicles 19:6 checked at bible-api.com, 2026-12-02. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-02.
+
 ### The gods of Syria — Judges 10:6
 
 *The gods of Syria*, *ʾĕlōhê ʾărām* (WLC), are third in the list of seven kinds of god Israel serves (6).
@@ -35,13 +47,18 @@ Hadadezer, is helped by *the Syrians of Damascus* (WEB at bible-api.com). See [[
 [[Saul's Wars and Household]].
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
+  with Israel, and served them*.
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6, 12–13; *the Syrians*, struck, garrisoned, and tributary.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, an Aramean kingdom by 2 Samuel 8.
 - [[Balaam's First Two Oracles]] — Numbers 22:36–23:26
 - [[Israel's Repentance Under Ammon]] — Judges 10:6; *the gods of Syria*.
 
 ## Related places
-- [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]]
+- [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
+  [[Helam]]
 
 ## Events here
 - Recalled origin of Balaam — [[Balaam's First Two Oracles]].
+- Hired by Ammon; beaten before Joab and at Helam; Hadadezer's vassals make peace with Israel — 2 Samuel 10:6–19,
+  [[The War with Ammon and Aram]].

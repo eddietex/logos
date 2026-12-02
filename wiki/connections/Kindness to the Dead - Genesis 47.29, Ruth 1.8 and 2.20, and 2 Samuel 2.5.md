@@ -18,6 +18,7 @@ tags: [connection]
   the beginning* — [[Ruth at the Threshing Floor]]
 - Compare [[David's Kindness to Mephibosheth]] — **2 Samuel 9:1, 7** — *that I may show him kindness for Jonathan's
   sake*; *I will surely show you kindness for Jonathan your father's sake*
+- [[The War with Ammon and Aram]] — 2 Samuel 10:2; kindness offered to Hanun for his dead father's sake, and refused.
 
 ## Analysis
 
@@ -65,6 +66,14 @@ construction, *ʿāśâ ʿim … ḥeseḏ*, are those of Naomi's blessing in Ru
 2:6 (WLC). See [[David's Kindness to Mephibosheth]] and
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB Ruth 1:8; 2:20; 2 Samuel
 2:5–6; 9:1, 7. Hebrew WLC, 2026-12-02.
+
+### For the dead father's sake, refused — 2 Samuel 10:2
+
+The next chapter repeats the shape across a border: *I will show kindness to Hanun the son of Nahash, as his father
+showed kindness to me* (10:2), with the same *ʿāśâ ḥeseḏ ʿim* (WLC). The dead father is the reason, and the living son
+is offered it, as with Mephibosheth; this time it is refused, and the comforters are shamed (10:3–4). The kindness that
+grounds the offer, Nahash's to David, is never narrated. See [[The War with Ammon and Aram]]. Source: stored WEB 2 Samuel 10:1–4. Hebrew WLC,
+2026-12-02.
 
 ## Significance
 

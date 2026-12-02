@@ -733,8 +733,18 @@ land, bread, a seat. *Ḥeseḏ ʾĕlōhîm*, *the kindness of God*, answers Jon
 [[David's Kindness to Mephibosheth]]. Source: stored WEB 1 Samuel 18:1–3; 20:14; 2 Samuel 1:26; 9:1–7. Hebrew WLC,
 2026-12-02.
 
+### Kindness refused — 2 Samuel 10:2
+
+The chapter after Mephibosheth opens on the same phrase: *I will show kindness to Hanun the son of Nahash, as his father
+showed kindness to me* (*ʾeʿĕśeh-ḥeseḏ … kaʾăšer ʿāśâ ʾāḇîw ʿimmāḏî ḥeseḏ*, 10:2, WLC). Kindness to a son for his
+father's sake, offered this time across a border, and refused: the princes call it spying, and the envoys are shamed
+(10:3–4). Chapter 9 showed *ḥeseḏ* received; chapter 10 shows it rejected, and the rejection becomes a war. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ## Key passages
 
+- [[The War with Ammon and Aram]] — 2 Samuel 10:2; *I will show kindness to Hanun … as his father showed kindness to me*; refused.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 7; *kindness for Jonathan's sake*; *the kindness of God*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:23, 26; *lovely and pleasant*; *Your love to me was wonderful, passing the love
   of women*.

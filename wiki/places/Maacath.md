@@ -1,11 +1,22 @@
 ---
 type: place
-also_known_as: []
+also_known_as: [Maacah, Aram-maacah, the Maacathites]
 tags: [place]
 ---
 # Maacath
 
 ## Overview
+
+### *The king of Maacah* — 2 Samuel 10:6, 8
+
+Ammon hires *the king of Maacah with one thousand men* (10:6), who stands with Zobah, Rehob, and Tob in the field (10:8).
+The WEB spells the land *Maacah* here, *maʿăḵâ* (WLC), and *Maacath* in Joshua 13:13, *maʿăḵāṯ*; morphhb gives both
+the same lemma (4601), which it also uses for the women and men named Maacah. Chronicles calls it *Aram-maacah*
+(1 Chronicles 19:6). The king is not named. Geshur, always paired with this land, is the kingdom of Talmai, whose
+daughter [[Maacah (daughter of Talmai)]] bore Absalom (3:3); the text does not connect the two Maacahs. See [[The War with Ammon and Aram]].
+
+Source: stored WEB Joshua 13:13; 2 Samuel 3:3; 10:6, 8. WEB 1 Chronicles 19:6–7 checked at bible-api.com, 2026-12-02.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
 ### Eastern allotments — Joshua 13:8–33
 
@@ -18,6 +29,7 @@ The land of the Maacathites, named with Geshur as a border of Og's kingdom of Ba
 Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:6, 8; *the king of Maacah with one thousand men*, hired by Ammon.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Kings Struck Down]] — Joshua 12:1–24
 
@@ -26,3 +38,4 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 
 ## Events here
 - Named as the edge of Og's realm (Joshua 12:5); never conquered (13:13).
+- Its king hired by Ammon against David — 2 Samuel 10:6, 8.

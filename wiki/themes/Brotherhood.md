@@ -504,7 +504,17 @@ a covenant *because he loved him as his own soul* (18:3), renewed *with the hous
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 18:3, 27; 20:16;
 23:18; 2 Samuel 1:26. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Then I will come and help you* — 2 Samuel 10:9–11
+
+Joab, caught between two armies, gives half the people *into the hand of Abishai his brother* (10:10) and makes a pact of
+mutual rescue: *If the Syrians are too strong for me, then you shall help me; but if the children of Ammon are too strong
+for you, then I will come and help you* (10:11). The sons of Zeruiah, whose blood feud with Abner opened the civil war
+(2:18–23; 3:27, 30), fight here as a pair. The pact is never called on; both fronts break. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:1–19.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:9–11; Joab and Abishai's pact of mutual rescue.
 - [[David King over All Israel]] — 2 Samuel 5:1; *we are your bone and your flesh*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18, 22, 24, 26–27; *the three sons of Zeruiah*, Abner's dread of
   *Joab your brother*, and Israel called back *from following their brothers*.

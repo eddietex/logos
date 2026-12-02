@@ -13,6 +13,21 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### Two fronts, and *what seems good to him* — 2 Samuel 10:7–14
+
+David sends *Joab, and all the army of the mighty men* against Ammon and its hired Arameans (10:7). Seeing *the battle was
+set against him before and behind*, he takes the picked men against the Arameans himself and gives the rest to his
+brother [[Abishai]] against Ammon, with a pact: *If the Syrians are too strong for me, then you shall help me; but if the
+children of Ammon are too strong for you, then I will come and help you* (10:9–11). His charge is the longest speech the
+narrative has given him: *Be courageous, and let us be strong for our people, and for the cities of our God; and may
+Yahweh do what seems good to him* (10:12). The last clause is Eli's at Shiloh (1 Samuel 3:18) and will be David's
+leaving Jerusalem (15:26). The Arameans flee before him, the Ammonites before Abishai, and Joab goes back to Jerusalem
+without besieging the city (10:13–14); he returns to it *at the return of the year* (11:1). The narrator sets the pious
+words in the mouth of the man who killed Abner, without comment. See [[The War with Ammon and Aram]] and
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]].
+
+Source: stored WEB 1 Samuel 3:18; 2 Samuel 10:7–14; 11:1; 15:26. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ### *Over the army* — 2 Samuel 8:16
 
 First in the list of David's officers: *Joab the son of Zeruiah was over the army*, *ʿal-haṣṣāḇāʾ* (8:16, WLC). The man
@@ -114,8 +129,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Not named in the capture of Jerusalem; in the Chronicles parallel, first up against the Jebusites and made *chief* —
   2 Samuel 5:6–10; 1 Chronicles 11:6–8.
 - *Over the army* in David's list of officers; credited in Psalm 60's title with the Valley of Salt — 2 Samuel 8:16.
+- Commands against Ammon and Aram; divides the army with Abishai; *may Yahweh do what seems good to him*; the
+  Arameans flee before him — 2 Samuel 10:7–14.
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:7–14; commands *all the army of the mighty men*; the battle on two fronts; *Be
+  courageous, and let us be strong*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; *Joab the son of Zeruiah was over the army*.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–10; not named; in 1 Chronicles 11:6, 8 he goes up first, is made *chief*, and
   repairs the rest of the city.

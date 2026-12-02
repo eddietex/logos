@@ -675,7 +675,18 @@ narrator's, and it is his explanation of why he was where the king died. The nar
 See [[David Hears of Saul's Death]]. Source: stored WEB Ruth 2:3; 1 Samuel 6:9; 2 Samuel 1:6. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
 
+### *May Yahweh do what seems good to him* — 2 Samuel 10:12
+
+Joab, having divided the army and made his pact with Abishai, ends his charge with *may Yahweh do what seems good to him*
+(*wayhwh yaʿăśeh haṭṭôḇ bəʿênāyw*, WLC). Eli said it on hearing the judgment on his house (1 Samuel 3:18); David will
+say it leaving Jerusalem (15:26). Here the outcome of a battle already planned is left to Yahweh: the plan is made, and
+the result is not presumed. See [[The War with Ammon and Aram]] and
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]].
+
+Source: stored WEB 1 Samuel 3:18; 2 Samuel 10:12; 15:26. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:12; *may Yahweh do what seems good to him*, Joab's charge before battle.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6; *I happened by chance on Mount Gilboa*, the Amalekite's word, not the narrator's.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–11; David's dilemma lifted by the Philistine princes' suspicion,
   with Yahweh named only in Achish's oath.

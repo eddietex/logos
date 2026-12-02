@@ -246,8 +246,22 @@ One chapter after Saul lay physically naked before Samuel without recorded shame
 nakedness to heap public dishonor on his own son — so that Jonathan leaves the table *because his father had treated
 him shamefully* (20:34). See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 19:24; 20:30, 34.
 
+### Half a beard and a cut garment — 2 Samuel 10:4–5
+
+Hanun *shaved off one half of their beards, and cut off their garments in the middle, even to their buttocks* (10:4).
+*Šəṯôṯêhem*, *their buttocks*, occurs in the WLC files checked only here and in Isaiah 20:4, where Egypt's captives go
+*with buttocks uncovered, to the shame of Egypt* (*ʿerwaṯ miṣrāyim*, *the nakedness of Egypt*). The envoys are *greatly
+ashamed*, *niḵlāmîm* (10:5), and David's response is cover: he sends to meet them on the road and keeps them at Jericho
+*until your beards have grown*. Four chapters after Michal's *uncovered himself today* (6:20), exposure is again a
+matter of royal honor, this time inflicted by an enemy. See [[The War with Ammon and Aram]] and
+[[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]].
+
+Source: stored WEB 2 Samuel 6:20; 10:4–5. WEB Isaiah 20:4 checked at bible-api.com, 2026-12-02. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-02.
+
 ## Key passages
 
+- [[The War with Ammon and Aram]] — 2 Samuel 10:4–5; beards half shaved and garments cut *to their buttocks*; *greatly ashamed*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20; *who uncovered himself today in the eyes of the servants of his servants*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:30; *the shame of your mother's nakedness* in Saul's curse against Jonathan.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:24; *stripped off his clothes … lay down naked all that day and all that night*.

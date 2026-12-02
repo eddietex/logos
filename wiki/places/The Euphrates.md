@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *The Syrians who were beyond the River* — 2 Samuel 10:16
+
+*Hadadezer sent, and brought out the Syrians who were beyond the River* (*mēʿēḇer hannāhār*, WLC) to Helam (10:16). *The
+River* without a name, as at 8:3; Chronicles keeps *beyond the River* (1 Chronicles 19:16). Hadadezer's reach extends to
+the Euphrates, the bound of the land promised to Abram (Genesis 15:18), and his levy from there is beaten. See [[The War with Ammon and Aram]].
+
+Source: stored WEB Genesis 15:18; 2 Samuel 8:3; 10:16. WEB 1 Chronicles 19:16 checked at bible-api.com, 2026-12-02.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ### *At the River* — 2 Samuel 8:3
 
 *David struck also Hadadezer … as he went to recover his dominion at the River* (8:3). In the Leningrad Codex the word
@@ -91,6 +100,7 @@ See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
 
 ## Appears in
 
+- [[The War with Ammon and Aram]] — 2 Samuel 10:16; *the Syrians who were beyond the River*.
 - [[David's Victories and Officials]] — 2 Samuel 8:3; *the River*, toward which Hadadezer, or David, was going.
 - [[The Covenant at Shechem]] — Joshua 24:1–28; *beyond the River*, where the fathers served other gods (2, 14–15).
 - [[After the Death of Moses]] — Joshua 1:1–9; *the great river, the river Euphrates* in the border given Joshua (4).

@@ -14,6 +14,22 @@ Ammonite*, *nāḥāš hāʿammônî* (11:1–2, WLC); Samuel's farewell calls h
 (Genesis 3:1, WLC), though the lexical data gives the proper name its own lemma (5176); the text makes nothing of
 it.
 
+### *His father showed kindness to me* — 2 Samuel 10:1–2
+
+*After this, the king of the children of Ammon died, and Hanun his son reigned in his place* (10:1). Samuel does not name
+the dead king; David's words name him in the patronymic, *Hanun the son of Nahash*, and Chronicles names him outright,
+*Nahash the king of the children of Ammon died* (1 Chronicles 19:1). The wiki files him here, with the Nahash of
+Jabesh: both are *king of the children of Ammon*, and the text gives no second one. It also gives no link between them,
+and the whole of Saul's reign lies between 1 Samuel 11 and 2 Samuel 10. Recorded, not resolved.
+
+David's reason for the embassy is *as his father showed kindness to me*, *kaʾăšer ʿāśâ ʾāḇîw ʿimmāḏî ḥeseḏ* (10:2,
+WLC). No kindness of Nahash to David is narrated in the books ingested; the Nahash the reader knows demanded the right
+eyes of Jabesh. The text does not explain it, and the wiki does not supply an explanation. His son answers the embassy by
+shaving the envoys (10:4). See [[The War with Ammon and Aram]] and [[Hanun (son of Nahash)]].
+
+Source: stored WEB 2 Samuel 10:1–19. WEB 1 Chronicles 19 checked at bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-02.
+
 ### The right eyes of Jabesh — 1 Samuel 11:1–11
 
 He comes up and camps against [[Jabesh Gilead]]. Offered the town's service under a covenant, he sets as its
@@ -30,11 +46,8 @@ stored WEB; not yet ingested). In the narrative order, the elders asked for a ki
 old and his sons were corrupt, and Nahash first appears after Saul is chosen (10:17–27). The text leaves both
 accounts standing, and so does the wiki.
 
-**Ahead** (not yet ingested): at 2 Samuel 10:1–2 *the king of the children of Ammon died, and Hanun his son
-reigned*, and David says *I will show kindness to Hanun the son of Nahash, as his father showed kindness to me*;
-at 17:27 *Shobi the son of Nahash of Rabbah of the children of Ammon* brings supplies to David (WEB checked at
-bible-api.com, 2026-11-18). Whether that Nahash is this one the text does not say; the wiki will decide when it
-reaches 2 Samuel 10.
+**Ahead** (not yet ingested): at 2 Samuel 17:27 *Shobi the son of Nahash of Rabbah of the children of Ammon* brings supplies to David (WEB checked at
+bible-api.com, 2026-11-18). Whether Shobi is a son of this Nahash, and so Hanun's brother, the text does not say.
 
 Source: stored WEB 1 Samuel 8:1–5; 11:1–11; 12:12; Genesis 3:1. 2 Samuel 10:1–2; 17:25–27 checked at
 bible-api.com (WEB), 2026-11-18. Hebrew WLC (OpenScriptures morphhb), 2026-11-18.
@@ -42,14 +55,17 @@ bible-api.com (WEB), 2026-11-18. Hebrew WLC (OpenScriptures morphhb), 2026-11-18
 ## Timeline / key events
 - Besieges Jabesh Gilead; demands every man's right eye as the price of a covenant — 1 Samuel 11:1–2.
 - Grants seven days; his army is broken by Saul — 11:3–11.
-- Named by Samuel as the threat that preceded the request for a king — 12:12 (not yet ingested).
 - Named by Samuel as the occasion of the people's request for a king — 1 Samuel 12:12.
+- Dies; his son Hanun reigns; David cites his *kindness* and sends comforters — 2 Samuel 10:1–2.
 
 ## Appears in
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:12; *Nahash the king of the children of Ammon*.
+- [[The War with Ammon and Aram]] — 2 Samuel 10:1–2; dies; *Hanun the son of Nahash*; *his father showed kindness to me*.
 
 ## Related people
+- [[Hanun (son of Nahash)]] — his son and successor (2 Samuel 10:1–2)
+- [[David]] — to whom he *showed kindness*, by David's account (10:2)
 - [[Saul]] — who musters Israel against him (11:6–11)
 - [[King of Ammon (of Jephthah's time)]] — the earlier Ammonite king who claimed Gilead (Judges 11:12–28)
 - [[Samson]] — the earlier Israelite whose eyes the Philistines *put out*, the same verb (Judges 16:21)

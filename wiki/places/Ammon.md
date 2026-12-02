@@ -7,6 +7,21 @@ tags: [place]
 
 ## Overview
 
+### Hanun, the comforters, and the hired Arameans — 2 Samuel 10:1–19
+
+*The land of the children of Ammon* receives David's comforters when its king dies (10:2). Its princes, *śārê ḇənê
+ʿammôn*, read the embassy as spying, and its new king [[Hanun (son of Nahash)]] shaves and strips the envoys (10:3–4).
+Seeing *they had become odious to David*, the children of Ammon hire Aramean armies, Beth Rehob, Zobah, Maacah, and Tob
+(10:6), and draw up *at the entrance of the gate* of their city (10:8). They flee before Abishai *into the city* (10:14),
+which is not named and not taken; at 11:1 it is [[Rabbah]]. After Helam, *the Syrians were afraid to help the children
+of Ammon any more* (10:19). Deuteronomy's ground for excluding Ammon from the assembly was that *they hired against you
+Balaam* (23:4); here they hire an army. The plunder *of the children of Ammon* already listed at 8:12 belongs, in the
+narrative, to the war that begins here and ends at 12:26–31. See [[The War with Ammon and Aram]] and
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+
+Source: stored WEB Deuteronomy 23:4; 2 Samuel 8:12; 10:1–19; 11:1; 12:26–31. WEB 1 Chronicles 19 checked at
+bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ### In the plunder list — 2 Samuel 8:12
 
 *Of the children of Ammon* is in the list of silver and gold dedicated to Yahweh (8:12), though no war with Ammon has
@@ -182,6 +197,7 @@ displaced five chapters before either of them is born.** See
 **Joshua 12:1–24 — the list of kings.** Ammon's border at the Jabbok bounds Sihon's realm (12:2); no Ammonite land is counted among what Israel took. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Hanun shames David's envoys; Ammon hires Aram, and is beaten at its gate.
 - [[David's Victories and Officials]] — 2 Samuel 8:12; *of the children of Ammon*, in the dedicated spoil.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11; Nahash besieges Jabesh Gilead and is routed by Saul.
@@ -225,8 +241,8 @@ displaced five chapters before either of them is born.** See
 - Its territory is granted to *"the children of Lot"* and closed to Israel — Deuteronomy 2:19–21
 - Jephthah's war over the Gilead border — Judges 11:4–33
 - Nahash besieges Jabesh Gilead; Saul relieves it — 1 Samuel 11:1–11
-- David's envoys humiliated at Rabbah; Uriah dies at its wall; the crown of Milcom taken —
-  2 Samuel 10; 11:14–17; 12:26–31
+- David's envoys shamed by Hanun; Ammon hires Aram and is beaten at its gate — 2 Samuel 10, [[The War with Ammon and Aram]]
+- Rabbah besieged; Uriah dies at its wall; the crown of Milcom taken — 2 Samuel 11:1, 14–17; 12:26–31
 - Solomon's high place for Milcom on the hill east of Jerusalem, torn down by Josiah —
   1 Kings 11:7; 2 Kings 23:13
 - Sentenced to the fate of Gomorrah — Zephaniah 2:9

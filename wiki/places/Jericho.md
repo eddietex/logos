@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *Wait at Jericho* — 2 Samuel 10:5
+
+David's envoys, half-shaved and in cut garments, are told *Wait at Jericho until your beards have grown, and then
+return* (10:5). The town lies on the road from Ammon to Jerusalem, west of the Jordan crossing. Joshua cursed the man who
+would rebuild it (Joshua 6:26), and its rebuilding is recorded under Ahab (1 Kings 16:34, WEB checked); between them
+it is *the city of palm trees* (Judges 1:16; 3:13). The text does not say what stood there in David's day; it is a place
+for the men to wait out of sight. Chronicles has the same words (1 Chronicles 19:5). See [[The War with Ammon and Aram]].
+
+Source: stored WEB Joshua 6:26; Judges 1:16; 3:13; 2 Samuel 10:5. WEB 1 Kings 16:34; 1 Chronicles 19:5 checked at
+bible-api.com, 2026-12-02.
+
 ### Possessed by Moab — Judges 3:13
 
 Eglon and his allies *possessed the city of palm trees* (13), *ʿîr hattəmārîm* (WLC), the title
@@ -196,6 +207,7 @@ Israel does not enter or conquer Jericho in this unit.
 
 ## Appears in
 
+- [[The War with Ammon and Aram]] — 2 Samuel 10:5; *Wait at Jericho until your beards have grown*.
 - [[Ehud and Eglon]] — Judges 3:13; *the city of palm trees*, possessed by Eglon of Moab.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:16; *the city of palm trees*, which the Kenites leave.
 - [[The Covenant at Shechem]] — Joshua 24:1–28; *the men of Jericho fought against you* (11).
@@ -252,3 +264,4 @@ Israel does not enter or conquer Jericho in this unit.
 - [[Rahab and the Spies]] — Joshua 2:1–24; concealment, pursuit, and escape within the city.
 - [[The Sin of Achan]] — Joshua 7:1, 21; devoted things taken from its plunder.
 - Its king counted first among the thirty-one (12:9).
+- David's shamed envoys wait here until their beards grow — 2 Samuel 10:5, [[The War with Ammon and Aram]].

@@ -294,6 +294,22 @@ David's seat once stood empty (1 Samuel 20:29) now has Saul's grandson at it. Se
 [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]], and
 [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]].
 
+[[The War with Ammon and Aram]] (10:1–19) carries the same kindness across the Jordan and has it refused. When the king
+of Ammon dies, David says *I will show kindness to Hanun the son of Nahash, as his father showed kindness to me* and sends
+comforters (10:2; see [[Hanun (son of Nahash)]] and [[Nahash (king of Ammon)]]). The princes of Ammon call them spies;
+Hanun shaves half their beards and cuts their garments *even to their buttocks*; David keeps the *greatly ashamed* men
+at Jericho *until your beards have grown* (10:3–5). Ammon, *odious to David*, hires Arameans from Beth Rehob, Zobah,
+Maacah, and Tob (10:6; see [[Rehob]], [[Maacath]], and [[Tob]]). Joab, caught *before and behind*, splits the army with
+Abishai and charges him *Be courageous, and let us be strong for our people, and for the cities of our God; and may
+Yahweh do what seems good to him* (10:9–12). Both enemies flee, but the Ammonite city is not taken (10:13–14). Hadadezer
+brings out the Arameans *beyond the River* under [[Shobach]]; David crosses the Jordan, wins at [[Helam]], and
+Hadadezer's vassal kings *made peace with Israel, and served them* (10:15–19). The Ammonite war stays open into chapter
+11, where the siege of Rabbah frames Bathsheba and Uriah. See
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]],
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]], and
+[[Made Odious - Baash from Shechem to Absalom]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -331,7 +347,7 @@ merge, or reorder them freely.
 - [x] [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29
 - [x] [[David's Victories and Officials]] — 2 Samuel 8:1–18
 - [x] [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13
-- [ ] The War with Ammon and Aram — 2 Samuel 10:1–19
+- [x] [[The War with Ammon and Aram]] — 2 Samuel 10:1–19
 - [ ] David and Bathsheba — 2 Samuel 11:1–27
 - [ ] Nathan's Parable — 2 Samuel 12:1–15a
 - [ ] The Death of Bathsheba's Child — 2 Samuel 12:15b–25
@@ -377,7 +393,8 @@ merge, or reorder them freely.
 - [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
 - [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31); the Philistines
   defeated twice in the valley of Rephaim, *Yahweh has gone out before you* (5:17–25); the wars of every border, *Yahweh
-  gave victory to David wherever he went* (8:1–14)
+  gave victory to David wherever he went* (8:1–14); Ammon and its hired Arameans beaten *before and behind*, then at
+  Helam (10:6–19)
 - [[Brotherhood]] — Israel fighting *their brothers* (2:26–27), and the blood feud of Zeruiah's three sons (2:18–24)
 - [[Marriage]] — six wives at Hebron, among them a king's daughter from Geshur (3:2–5); *more concubines and wives* in
   Jerusalem (5:13)
@@ -410,8 +427,12 @@ merge, or reorder them freely.
   house *servants to Mephibosheth* (9:12)
 - [[Remembrance]] — Jehoshaphat the *mazkîr*, *recorder* (8:16)
 - [[Hospitality]] — *You will eat bread at my table continually* (9:7–13)
-- [[Love]] — *kindness for Jonathan's sake* (9:1, 7)
+- [[Love]] — *kindness for Jonathan's sake* (9:1, 7); *kindness to Hanun the son of Nahash*, refused (10:2–4)
 - [[Land and Sojourning]] — *all the land of Saul your father* restored (9:7–10)
+- [[Nakedness and Covering]] — beards half shaved and garments cut *even to their buttocks* (10:4–5)
+- [[Deception]] — *to spy it out*: the princes' charge against David's comforters (10:3)
+- [[Providence]] — *may Yahweh do what seems good to him* (10:12)
+- [[Strife and Peacemaking]] — *they made peace with Israel, and served them* (10:19)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -422,14 +443,15 @@ merge, or reorder them freely.
 - [[Ahinoam (of Jezreel)]] and [[Abigail (wife of David)]] — David's two wives, who go up with him to Hebron (2:2)
 - [[Judah]] — *the men of Judah*, who anoint David king over *the house of Judah* (2:4)
 - [[Abner]] and [[Ishbosheth]] — Saul's captain and son at Mahanaim (2:8–29)
-- [[Joab]], [[Abishai]], and [[Asahel]] — *the three sons of Zeruiah*, fighting for David at Gibeon (2:13–32)
+- [[Joab]], [[Abishai]], and [[Asahel]] — *the three sons of Zeruiah*, fighting for David at Gibeon (2:13–32); Joab and
+  Abishai on two fronts against Aram and Ammon (10:9–14)
 - [[Amnon]], [[Chileab]], [[Absalom]], [[Adonijah]], [[Shephatiah (son of David)]], and [[Ithream]] — the six sons born
   at Hebron (3:2–5)
 - [[Maacah (daughter of Talmai)]], [[Haggith]], [[Abital]], and [[Eglah]] — their four new mothers;
   [[Talmai (king of Geshur)]], Maacah's father (3:3–5)
 - [[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]], sons of [[Rimmon (the Beerothite)]] — Ishbosheth's
   captains and murderers, executed at Hebron (4:2–12)
-- [[Mephibosheth (son of Jonathan)]] — Jonathan's son, lame from the age of five (4:4); seated at David's table (9:1–13); seated at David's table (9:1–13)
+- [[Mephibosheth (son of Jonathan)]] — Jonathan's son, lame from the age of five (4:4); seated at David's table (9:1–13)
 - [[The Jebusites]] — *the inhabitants of the land*, who hold Jerusalem until David takes it (5:6–8)
 - [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build David's house (5:11)
 - [[Solomon]] and [[Nathan (son of David)]] — among the eleven sons born in Jerusalem (5:14); Solomon the unnamed heir of
@@ -438,7 +460,8 @@ merge, or reorder them freely.
 - [[Michal]] — *the daughter of Saul*, who despises David from the window and has no child (6:16–23)
 - [[Obed-Edom (the Gittite)]] — whose house Yahweh blesses *because of God's ark* (6:10–12)
 - [[Nathan (prophet)]] — *Go, do all that is in your heart*; brings Yahweh's word of a house (7:2–17)
-- [[Hadadezer]] — *the son of Rehob, king of Zobah*, beaten by David (8:3–12)
+- [[Hadadezer]] — *the son of Rehob, king of Zobah*, beaten by David (8:3–12); his army and vassals beaten at Helam
+  (10:16–19)
 - [[Toi]] and [[Joram (son of Toi)]] — the king of Hamath and his son, who greet and bless David (8:9–10)
 - [[Jehoshaphat (son of Ahilud)]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]],
   [[Seraiah (scribe of David)]], and [[Benaiah (son of Jehoiada)]] — David's officers (8:16–18)
@@ -446,6 +469,9 @@ merge, or reorder them freely.
 - [[Ziba]] — Saul's servant, steward of Saul's land for Mephibosheth (9:2–12)
 - [[Machir (son of Ammiel)]] — Mephibosheth's host at Lo Debar (9:4–5)
 - [[Mica (son of Mephibosheth)]] — Mephibosheth's young son (9:12)
+- [[Hanun (son of Nahash)]] — king of Ammon, who shames David's comforters (10:1–4); [[Nahash (king of Ammon)]], his
+  father, whose *kindness* David cites (10:2)
+- [[Shobach]] — *captain of the army of Hadadezer*, killed at Helam (10:16, 18)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -470,7 +496,7 @@ merge, or reorder them freely.
 - [[Zion]] — *David's city*, which the ark enters at last, into *the tent that David had pitched for it* (6:12–17)
 - [[Egypt]] — *since the day that I brought the children of Israel up out of Egypt* (7:6); *whom you redeemed to yourself out of Egypt* (7:23)
 - [[Moab (place)]] — measured with the line; servants bringing tribute (8:2)
-- [[Zobah]] — Hadadezer's kingdom (8:3)
+- [[Zobah]] — Hadadezer's kingdom (8:3); its Arameans hired by Ammon (10:6, 8)
 - [[The Euphrates]] — *the River* (8:3)
 - [[Damascus]] and [[Aram (place)]] — the Arameans struck and garrisoned (8:5–6)
 - [[Betah]] and [[Berothai]] — Hadadezer's cities, whose bronze David takes (8:8)
@@ -478,3 +504,8 @@ merge, or reorder them freely.
 - [[The Valley of Salt]] — eighteen thousand struck (8:13)
 - [[Edom]] — garrisoned throughout (8:14)
 - [[Lo Debar]] — where Mephibosheth was found (9:4–5)
+- [[Ammon]] — whose new king refuses David's kindness and hires Aram (10:1–14)
+- [[Jericho]] — where the shamed envoys wait (10:5)
+- [[Rehob]], [[Maacath]], and [[Tob]] — Aramean contingents hired with Zobah (10:6, 8)
+- [[Helam]] — David's victory over Hadadezer's army (10:16–17)
+- [[Rabbah]] — the unnamed city of 10:8, 14; named at 11:1

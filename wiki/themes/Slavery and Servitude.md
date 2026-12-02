@@ -567,7 +567,16 @@ The chapter is full of the word. Ziba answers *I am your servant* (9:2), Mephibo
 (9:10), and *All that lived in Ziba's house were servants to Mephibosheth* (9:12): the steward of a fallen house made
 servant to its heir. See [[David's Kindness to Mephibosheth]] and [[Ziba]]. Source: stored WEB 2 Samuel 9:2–12.
 
+### The vassals change masters — 2 Samuel 10:19
+
+*All the kings who were servants to Hadadezer*, *hammelāḵîm ʿaḇdê hăḏaḏʿezer*, make peace with Israel *and served them*,
+*wayyaʿaḇḏûm* (10:19, WLC). The kings are *servants* before the battle and after it; only the master changes. The
+chapter's first use of the word is David's envoys, *David's servants* (10:2–4), whose shaming begins the war. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:19; *the kings who were servants to Hadadezer* serve Israel.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:2, 6, 8, 10–12; *your servant*; Ziba's house *servants to Mephibosheth*.
 - [[David's Victories and Officials]] — 2 Samuel 8:2, 6, 14; Moab, Aram, and Edom *became servants to David, and brought tribute*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:13–15; a sick slave abandoned by his master; *not deliver me up into the hands of my master*.

@@ -12,6 +12,8 @@ tags: [connection]
   2026-12-01).
 - [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] and
   [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] — the parallels just before.
+- [[The War with Ammon and Aram]] and [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]] — the war
+  with Hadadezer narrated at length; whether 8:3–8 summarizes it is not stated, and the numbers differ again.
 
 ## Analysis
 

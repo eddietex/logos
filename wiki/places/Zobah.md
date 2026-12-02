@@ -7,13 +7,22 @@ tags: [place]
 
 ## Overview
 
+### *The Syrians of Zobah* hired — 2 Samuel 10:6–19
+
+Ammon hires *the Syrians of Beth Rehob, and the Syrians of Zobah, twenty thousand footmen* (10:6); they stand in the field
+with Rehob, Tob, and Maacah and flee before Joab (10:8, 13). Zobah's king [[Hadadezer]] then brings out *the Syrians who
+were beyond the River* to [[Helam]], where they are beaten and his commander [[Shobach]] dies (10:16–18). Zobah is not
+named in 10:16–19; Hadadezer is. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ### Hadadezer's kingdom — 2 Samuel 8:3–12
 
 *Hadadezer the son of Rehob, king of Zobah* is beaten *as he went to recover his dominion at the River* (8:3); Chronicles
 adds *to Hamath* (1 Chronicles 18:3). David takes his horsemen and footmen, hamstrings his chariot horses, carries off
 his gold shields, and takes bronze from his cities [[Betah]] and [[Berothai]] (8:4–8). *The Syrians of Damascus* come to
 help him (8:5), and his rival [[Toi]] of [[Hamath]] sends gifts to David (8:9–10). The text still gives no location.
-*The River* is the Euphrates by the *qere* of 8:3 and by Chronicles. Zobah returns at 10:6–8 and 23:36 (not yet
+*The River* is the Euphrates by the *qere* of 8:3 and by Chronicles. Zobah returns at 10:6–8 (above) and 23:36 (not yet
 ingested). See [[Hadadezer]] and [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
@@ -35,6 +44,7 @@ Source: stored WEB 1 Samuel 14:47. 2 Samuel 8:1–18 checked at bible-api.com (`
 stored. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Sam`.
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:6, 8; *the Syrians of Zobah*, hired by Ammon.
 - [[David's Victories and Officials]] — 2 Samuel 8:3, 5, 12; Hadadezer's kingdom.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, among Saul's enemies.
 
@@ -44,7 +54,11 @@ stored. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Sam`.
 - [[The Euphrates]] — *the River* of 2 Samuel 8:3 (a *qere* in the WLC; named in 1 Chronicles 18:3)
 - [[Betah]] and [[Berothai]] — its cities (2 Samuel 8:8)
 - [[Hamath]] — whose king was at war with Zobah's (8:10)
+- [[Rehob]], [[Tob]], and [[Maacath]] — the other Aramean contingents hired with it (2 Samuel 10:6, 8)
+- [[Helam]] — where Hadadezer's army is beaten (10:16–17)
 
 ## Events here
 - Saul fights *the kings of Zobah* — 1 Samuel 14:47.
 - David defeats Hadadezer king of Zobah — 2 Samuel 8:3–12, [[David's Victories and Officials]].
+- Its Arameans hired by Ammon, beaten before Joab; Hadadezer's army beaten at Helam — 2 Samuel 10:6–18,
+  [[The War with Ammon and Aram]].

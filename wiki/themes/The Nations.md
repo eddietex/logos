@@ -772,7 +772,18 @@ without being cited. See [[David's Victories and Officials]] and
 [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### Ammon and its hired Arameans — 2 Samuel 10:1–19
+
+Two nations from David's list of conquests (8:3–12) are narrated at length. Ammon's princes refuse David's condolence and
+shame his envoys (10:3–4); Ammon then hires Aram from Beth Rehob, Zobah, Maacah, and Tob (10:6), and Hadadezer adds the
+Arameans *beyond the River* (10:16). The land of Tob, which gave Israel Jephthah against Ammon (Judges 11:3–5), now
+sells soldiers to Ammon. Aram leaves the war: *the Syrians were afraid to help the children of Ammon any more* (10:19).
+See [[The War with Ammon and Aram]].
+
+Source: stored WEB Judges 11:3–5; 2 Samuel 8:3–12; 10:1–19.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Ammon refuses David's kindness and hires Aram; Aram makes peace and withdraws.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–14; Philistines, Moab, Zobah, Damascus, Hamath, Ammon, Amalek, and Edom subdued or at peace.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *What one nation in the earth is like your people*; *from the nations and their gods*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *What about these Hebrews?*; a Philistine king's *As Yahweh

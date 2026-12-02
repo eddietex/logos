@@ -16,8 +16,8 @@ tags: [connection]
   by the Philistines.* *(stored WEB)*
 - [[David Among the Philistines at Ziklag]] — **1 Samuel 27:12** — Achish about David: *He has made his people Israel
   utterly to abhor him. Therefore he will be my servant forever.* *(stored WEB)*
-- **2 Samuel 10:6** — *When the children of Ammon saw that they had become odious to David*, they hired Syrian armies.
-  *(WEB checked at bible-api.com, 2026-11-30; not yet ingested)*
+- [[The War with Ammon and Aram]] — **2 Samuel 10:6** — *When the children of Ammon saw that they had become odious to
+  David*, they hired Syrian armies. *(stored WEB)*
 - **2 Samuel 16:21** — Ahithophel to Absalom: *Go in to your father's concubines … Then all Israel will hear that you are
   abhorred by your father. Then the hands of all who are with you will be strong.* *(WEB checked at bible-api.com,
   2026-11-30; not yet ingested)*
@@ -52,6 +52,15 @@ will later prescribe a real stench to lock Absalom's supporters into rebellion (
 man brings shame and disgrace*, [[Hope Deferred]]) and Ecclesiastes 10:1 (*Dead flies cause the oil of the perfumer to
 produce an evil odor*, [[The Forgotten Wise Man]] — where literal stench becomes a proverb for a small folly ruining
 reputation).
+
+### Ammon's stench — 2 Samuel 10:6
+
+Ingested 2026-12-02. The niphal *niḇʾăšû ḇəḏāwiḏ* follows the shaming of David's comforters (10:4), and the narrator
+gives it as Ammon's own perception: *the children of Ammon saw that they had become odious*. The consequence is
+immediate, the hiring of four Aramean armies. The Chronicles parallel has the hithpael, *hiṯbāʾăšû ʿim-dāwîḏ*
+(1 Chronicles 19:6, WLC), the only hithpael of the verb in the files checked. See [[The War with Ammon and Aram]]. Source: stored WEB 2 Samuel
+10:1–6. Hebrew WLC (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`, `Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`,
+`1Chr`, `Isa`, `Jer`, 2026-12-02.
 
 ## Significance
 

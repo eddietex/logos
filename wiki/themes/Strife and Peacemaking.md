@@ -510,7 +510,19 @@ warn him *that you may go in peace* (20:13), sets the near arrow as the sign *th
 table ends in curses and a thrown spear (20:30–33), yet the two men part in sworn peace. See
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 20:7, 13, 21, 30–33, 42.
 
+### *They made peace with Israel* — 2 Samuel 10:19
+
+After Helam, *all the kings who were servants to Hadadezer … made peace with Israel, and served them* (*wayyašlimû
+ʾeṯ-yiśrāʾēl*, 10:19, WLC). The hiphil of *šālam* is Gibeon's (Joshua 10:1, 4) and Deuteronomy's for the city that will
+*make no peace* (20:12); the city that answers peace serves (20:11). The peace is a vassal's: it comes with service. The
+same chapter began with an offer of comfort refused (10:2–4), so the chapter that opened on a refused kindness closes on
+an imposed peace. See [[The War with Ammon and Aram]].
+
+Source: stored WEB Deuteronomy 20:11–12; Joshua 10:1, 4; 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb),
+2026-12-02.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:19; Hadadezer's vassal kings *made peace with Israel, and served them*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; the war ended by negotiation; *he went in peace*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:26–28; Abner's plea against *bitterness in the latter end* and
   Joab's trumpet halting the pursuit of Israel.

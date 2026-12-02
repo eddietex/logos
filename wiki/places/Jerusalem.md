@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Joab comes home — 2 Samuel 10:14
+
+*Then Joab returned from the children of Ammon, and came to Jerusalem* (10:14). The Ammonite city is left untaken, and
+the army comes back to the capital. At 11:1 the direction reverses: David sends Joab out again *but David stayed at
+Jerusalem*. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:14; 11:1.
+
 ### A lame man at the king's table — 2 Samuel 9:13
 
 *So Mephibosheth lived in Jerusalem; for he ate continually at the king's table. He was lame in both his feet* (9:13).
@@ -176,6 +184,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:14; Joab returns there from the Ammonite war.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:13; Mephibosheth lives there, at the king's table.
 - [[David's Victories and Officials]] — 2 Samuel 8:7; the gold shields of Hadadezer's servants brought there.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; not named; the king's *house of cedar* and the ark's tent, where the house *for my name* is

@@ -848,7 +848,24 @@ gives kindness for Jonathan's sake as his only reason. See [[David's Kindness to
 
 Source: stored WEB 1 Samuel 20:14–15, 29, 34, 42; 23:17; 24:14; 2 Samuel 9:1–13. Hebrew WLC, 2026-12-02.
 
+### *As his father showed kindness to me* — 2 Samuel 10:1–19
+
+The kindness of chapter 9 crosses the border. When the king of Ammon dies, David says *I will show kindness to Hanun the
+son of Nahash, as his father showed kindness to me*, and sends servants to comfort him (10:2); no such kindness of Nahash
+is narrated. Hanun's princes call the comforters spies, and Hanun shaves half their beards and cuts their garments to
+the buttocks (10:3–4). David sends to meet them *for the men were greatly ashamed* and tells them to wait at Jericho
+*until your beards have grown* (10:5): the king's first act is to cover his servants' shame. He sends Joab with *all the
+army of the mighty men* (10:7), and when Hadadezer brings out the Arameans beyond the River, he goes himself, gathers
+*all Israel*, crosses the Jordan, and wins at Helam (10:17–18). Hadadezer's vassal kings make peace with Israel and serve
+them (10:19). Ammon remains, untaken, for 11:1. See [[The War with Ammon and Aram]],
+[[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]], and
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+
+Source: stored WEB 2 Samuel 10:1–19; 11:1. Hebrew WLC, 2026-12-02.
+
 ## Timeline / key events
+- 2 Samuel 10:1–19 — sends comforters to Hanun of Ammon, who shames them; sends Joab against Ammon and its hired
+  Arameans; defeats Hadadezer's Arameans at Helam himself. [[The War with Ammon and Aram]]
 - 2 Samuel 9:1–13 — asks after Saul's house *for Jonathan's sake*; restores Saul's land to Mephibosheth and seats him at
   his table *continually*; sets Ziba to till the land. [[David's Kindness to Mephibosheth]]
 - 2 Samuel 8:1–18 — subdues the Philistines; measures Moab with the line; defeats Hadadezer and the Arameans of
@@ -967,6 +984,8 @@ Source: stored WEB 1 Samuel 20:14–15, 29, 34, 42; 23:17; 24:14; 2 Samuel 9:1�
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; *I will show kindness to Hanun the son of Nahash*; *Wait at Jericho until your
+  beards have grown*; the victory at Helam.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; *that I may show him kindness for Jonathan's sake*; *You will
   eat bread at my table continually*.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–18; *Yahweh gave victory to David wherever he went*; *dedicated
@@ -1053,6 +1072,9 @@ Source: stored WEB 1 Samuel 20:14–15, 29, 34, 42; 23:17; 24:14; 2 Samuel 9:1�
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Hanun (son of Nahash)]] and [[Nahash (king of Ammon)]] — the Ammonite king who shames his envoys, and his father,
+  whose *kindness* David cites (2 Samuel 10:1–4)
+- [[Shobach]] — Hadadezer's commander, whom he strikes at Helam (10:18)
 - [[Hadadezer]] — king of Zobah, whom he defeats (2 Samuel 8:3–12)
 - [[Toi]] and [[Joram (son of Toi)]] — the king of Hamath and his son, who send to greet and bless him (8:9–10)
 - [[Jehoshaphat (son of Ahilud)]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]],

@@ -1074,7 +1074,18 @@ one of the king's sons* (9:7, 11, 13). The text gives kindness for Jonathan's sa
 new dynasty usually does with the last of the old one, though Jonathan had (1 Samuel 20:15). See
 [[David's Kindness to Mephibosheth]]. Source: stored WEB 1 Samuel 20:15; 2 Samuel 9:1–13.
 
+### A new king in Ammon, and the vassals of Zobah — 2 Samuel 10:1–19
+
+Two pictures of kingship at the edge of David's. In Ammon, a new king, *Hanun his son reigned in his place* (10:1), is
+counselled by *the princes of the children of Ammon* and acts on their suspicion (10:3–4). In Aram, Hadadezer is an
+overlord with *kings who were servants to* him (10:19), and when he is beaten they transfer their service to Israel. The
+kingdom David receives at Helam is a network of client kings, the shape the promise of 7:9 (*I have cut off all your
+enemies*) and the summary of 8:6 (*the Syrians became servants to David*) describe. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 7:9; 8:6; 10:1–19.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:1, 19; Hanun's accession; Hadadezer's vassal kings change masters.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; the new king and the last of Saul's house; *at my table continually*.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–18; *David reigned over all Israel*; borders, garrisons, tribute, and the first list of officers.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:25–29; *the house of your servant David will be established before you*; the king asks only that the promise stand.

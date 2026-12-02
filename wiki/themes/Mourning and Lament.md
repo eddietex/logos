@@ -458,7 +458,17 @@ its reception: *it pleased them* (3:36). See [[Joab Murders Abner]] and
 [[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]]. Source: stored WEB 2 Samuel 1:12, 17; 3:31–36.
 Hebrew WLC, 2026-12-01.
 
+### Comforters for a dead king — 2 Samuel 10:2–3
+
+David sends servants *to comfort him concerning his father*, *lənaḥămô*, when the king of Ammon dies (10:2), the verb of
+Jacob's children who *rose up to comfort him* (Genesis 37:35). Condolence is a courtesy between kings, and the princes
+of Ammon turn it into its opposite: *Do you think that David honors your father, in that he has sent comforters to you?*
+(10:3). The mourning rite is received as espionage. See [[The War with Ammon and Aram]].
+
+Source: stored WEB Genesis 37:35; 2 Samuel 10:2–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:2–3; *to comfort him concerning his father*; the comforters called spies.
 - [[Joab Murders Abner]] — 2 Samuel 3:31–35; torn clothes and sackcloth commanded; the bier; the lament for Abner; the fast until sunset.
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal *weeping as he went* to Bahurim.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the *qînâ*; *How the mighty have fallen!*; *You daughters of Israel, weep

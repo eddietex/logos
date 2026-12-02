@@ -11,6 +11,16 @@ A warrior of [[David]]'s band, introduced as *Abishai the son of Zeruiah, brothe
 1 Chronicles 2:15–16 (WEB checked), [[Zeruiah]] is David's sister, making Abishai, [[Joab]], and [[Asahel]] David's
 nephews; 1 Samuel never states the family tie. Only one man in Scripture bears the name.
 
+### Against Ammon at the gate — 2 Samuel 10:10, 14
+
+Joab gives *the rest of the people … into the hand of Abishai his brother*, to face the children of Ammon drawn up at
+the gate while Joab turns on the Arameans behind (10:9–10). The two brothers agree to rescue each other, *If the
+children of Ammon are too strong for you, then I will come and help you* (10:11). When the Arameans break, the Ammonites
+*likewise fled before Abishai, and entered into the city* (10:14). It is his first command in the narrative. He will hold a third of the
+army against Absalom (18:2) and lead the pursuit of Sheba with Joab (20:6–10). See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:9–14; 18:2; 20:6–10.
+
 ### The Valley of Salt in Chronicles — 1 Chronicles 18:12
 
 2 Samuel 8 does not name him. Its parallel does: *Moreover Abishai the son of Zeruiah struck eighteen thousand of the
@@ -81,8 +91,12 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
 - Fights at the pool of Gibeon with Joab and Asahel; pursues Abner with Joab after Asahel is killed — 2 Samuel 2:18,
   24.
 - Named with Joab as Abner's killer, for Asahel's blood — 2 Samuel 3:30, 39.
+- Commands half of Joab's army against Ammon at the gate; the Ammonites flee before him into the city — 2 Samuel
+  10:10–14.
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:10, 14; *the rest of the people … into the hand of Abishai his brother*; Ammon
+  flees before him.
 - [[David's Victories and Officials]] — 2 Samuel 8:13; not named; the Chronicles parallel credits him with the Valley of
   Salt (1 Chronicles 18:12).
 - [[Joab Murders Abner]] — 2 Samuel 3:30, 39; named with Joab as Abner's killer; one of *the sons of Zeruiah* who are

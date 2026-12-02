@@ -1,0 +1,50 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26
+
+## Passages involved
+
+- [[Yahweh Calls Samuel]] — **1 Samuel 3:18** — Eli, told the word against his house: *It is Yahweh. Let him do what
+  seems good to him.* *(stored WEB)*
+- [[The War with Ammon and Aram]] — **2 Samuel 10:12** — Joab before the battle on two fronts: *Be courageous, and let
+  us be strong for our people, and for the cities of our God; and may Yahweh do what seems good to him.* *(stored WEB)*
+- **2 Samuel 15:26** — David leaving Jerusalem, sending the ark back: *but if he says, 'I have no delight in you;'
+  behold, here am I. Let him do to me as seems good to him.* *(stored WEB; not yet ingested)*
+- 1 Chronicles 19:13 *(not yet ingested)* — Joab's words again, in the parallel.
+
+## Analysis
+
+**One clause, three speakers.** *Haṭṭôḇ bəʿênāw yaʿăśeh*, *what is good in his eyes he will do* (1 Samuel 3:18);
+*wayhwh yaʿăśeh haṭṭôḇ bəʿênāyw* (2 Samuel 10:12); *yaʿăśeh-llî kaʾăšer ṭôḇ bəʿênāyw* (15:26, WLC). In the WLC files
+checked (`Gen`, `Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`, `1Chr`), *ṭôḇ* followed by *bəʿênāyw*,
+*in his eyes*, with Yahweh as the one whose eyes are meant, occurs only in these three verses and the Chronicles
+parallel. The same construction with the king as subject is the ferry sent over *to bring over the king's household, and to
+do what he thought good* (19:18, WEB; WLC 19:19) and Araunah's *let my lord the king take and offer up what seems good to him* (24:22).
+
+| Speaker | Occasion | What precedes the clause |
+|---|---|---|
+| **Eli** (1 Samuel 3:18) | Samuel has told him *every bit* of the judgment on his house | Nothing: *It is Yahweh* |
+| **Joab** (2 Samuel 10:12) | Caught *before and behind* by Ammon and Aram | A plan, a pact with his brother, and a charge to be strong |
+| **David** (2 Samuel 15:26) | Fleeing Absalom, sending the ark back | *If I find favor in Yahweh's eyes, he will bring me again* |
+
+**Resignation and resolve.** Eli's clause is surrender to a word already spoken; he does nothing after it. David's is
+surrender to a word not yet spoken, and he goes on to plan, sending Hushai back to the city (15:32–37). Joab's sits at the
+end of a battle plan: the men are deployed, the brothers have agreed to rescue each other, and the outcome is left to
+Yahweh. The same words close off very different amounts of human effort.
+
+**The speaker in 2 Samuel 10.** The wiki records, without drawing a moral, that the pious form falls to Joab, who killed
+Abner in the gate (3:27) and will kill Absalom and Amasa (18:14; 20:10). The narrator neither praises nor comments.
+
+## Significance
+
+The clause marks moments when a leader hands the result to Yahweh. It connects the end of Eli's house to two crises of
+David's reign, a war that could be lost on either front and a flight that could end the dynasty, and it shows the same
+submission in the mouth of a priest, a general, and a king.
+
+See [[Providence]], [[Eli]], [[Joab]], and [[David]].
+
+Source: stored WEB 1 Samuel 3:18; 2 Samuel 3:27; 10:9–12; 15:25–26, 32–37; 18:14; 19:18; 20:10; 24:22. WEB 1 Chronicles
+19:13 checked at bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures morphhb), files as listed above, 2026-12-02.

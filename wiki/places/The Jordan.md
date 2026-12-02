@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### David crosses to Helam — 2 Samuel 10:17
+
+*He gathered all Israel together, passed over the Jordan, and came to Helam* (10:17). Abner crossed westward by night in
+retreat (2:29); David crosses eastward to fight the Arameans whom Hadadezer has brought from beyond the River. It is his
+first crossing as king, and the battle is his own: Joab had fought the first round without him (10:7–14). The crossing
+also explains why the shamed envoys wait at Jericho (10:5), on the west bank. See [[The War with Ammon and Aram]].
+
+Source: stored WEB 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ### Abner crosses in the night — 2 Samuel 2:29
 
 Retreating from Gibeon after Joab's trumpet ends the pursuit, *Abner and his men went all that night through the
@@ -412,6 +421,7 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 
 ## Appears in
 
+- [[The War with Ammon and Aram]] — 2 Samuel 10:17; David *passed over the Jordan* to Helam.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:29; Abner and his men pass over the Jordan by night retreating to
   Mahanaim.
 - [[Shibboleth]] — Judges 12:5–6; the fords held against Ephraim.

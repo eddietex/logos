@@ -21,6 +21,12 @@ at Judges 18:28), and the identification is reported, not checked.
 files the name here, as an alias, rather than on a page of its own. See [[The Danite Migration]] and
 [[The Land Is Very Good - The Spies of Numbers 13-14 and Judges 18]].
 
+**2 Samuel 10:6, 8 — the Syrians of Beth Rehob.** Ammon hires *the Syrians of Beth Rehob* (*ʾăram bêṯ rəḥôḇ*, 10:6) with
+Zobah, Maacah, and Tob; at 10:8 the same contingent is *Rehob* (*rəḥôḇ*). morphhb tags 10:6 with the lemma of Judges
+18:28 (1050), and in the WLC files checked that lemma occurs only in those two verses. The text calls this Beth Rehob
+Aramean, and Judges sets the Beth Rehob near Laish; whether they are one place is not stated, and the wiki keeps both
+here, as it keeps the spies' Rehob. See [[The War with Ammon and Aram]].
+
 **A collision held off.** 2 Samuel 8:3, 12 has *Hadadezer the son of Rehob*. When 2 Samuel 8 was
 ingested the man got no page: he is named only in his son's patronymic. If he ever gets one, this page
 and his both take qualifiers under the person-and-place rule in `AGENTS.md`, and the inbound links are
@@ -30,6 +36,7 @@ fixed in that pass. See [[Hadadezer]].
 
 ## Appears in
 
+- [[The War with Ammon and Aram]] — 2 Samuel 10:6, 8; *the Syrians of Beth Rehob*, hired by Ammon.
 - [[The Danite Migration]] — Judges 18:28; Laish lay *in the valley that lies by Beth Rehob*.
 - [[The Twelve Spies]] — Numbers 13:21
 
@@ -38,7 +45,9 @@ fixed in that pass. See [[Hadadezer]].
 - [[Hamath]] — named with it
 - [[The Wilderness of Zin]] — the other end of the search
 - [[Canaan]] — the land between them
+- [[Zobah]], [[Tob]], and [[Maacath]] — hired with it (2 Samuel 10:6, 8)
 
 ## Events here
 
 - The northern limit of the search — Numbers 13:21
+- Its Arameans hired by Ammon against David — 2 Samuel 10:6, 8

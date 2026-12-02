@@ -14,6 +14,26 @@ in the WLC files checked, so the page takes the bare name. The older English *Ha
 (recalled, not checked) is not a second man. His father *Rehob* has no page: he is named only in the patronymic, and a
 page would collide with the place [[Rehob]] under the person-and-place rule.
 
+### The Syrians beyond the River — 2 Samuel 10:6–19
+
+His kingdom is hired before he is named: *the Syrians of Zobah* stand with Beth Rehob, Maacah, and Tob in the field
+outside Ammon's gate, and flee before Joab (10:6–13). Then he acts in person, for the only time in the narrative:
+*Hadadezer sent, and brought out the Syrians who were beyond the River*, under *Shobach the captain of the army of
+Hadadezer* (10:16). David meets them at Helam; seven hundred chariots and forty thousand horsemen fall, and Shobach dies
+(10:17–18). *All the kings who were servants to Hadadezer*, *ʿaḇdê hăḏaḏʿezer*, make peace with Israel and serve them
+(10:19). The text names him as an overlord of kings, and the battle as the moment his vassals change masters. What
+becomes of him is again not said.
+
+**Chapter 8 and chapter 10.** 8:3–8 already had David strike Hadadezer, taking *one thousand seven hundred horsemen,
+and twenty thousand footmen*; 10:18 has *seven hundred charioteers … and forty thousand horsemen* killed, and Chronicles
+*one thousand chariots, seven thousand horsemen, and twenty thousand footmen* (18:4) and *seven thousand chariots, and
+forty thousand footmen* (19:18). Whether chapter 8 summarizes this war or an earlier one, the text does not say; the
+four sets of numbers are recorded, not reconciled. See [[The War with Ammon and Aram]] and
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+
+Source: stored WEB 2 Samuel 8:3–8; 10:6–19. WEB 1 Chronicles 18:4; 19:16–19 checked at bible-api.com, 2026-12-02.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+
 ### Beaten on the way to the River — 2 Samuel 8:3–12
 
 *David struck also Hadadezer … as he went to recover his dominion at the River* (8:3). The Hebrew does not say whether
@@ -25,9 +45,7 @@ of them fall (8:5). The *shields of gold that were on the servants of Hadadezer*
 cities [[Betah]] and [[Berothai]] (8:7–8). He *had wars with Toi* king of [[Hamath]] (8:10), whose son brings David
 gifts for having struck him. His plunder heads the dedicated spoil (8:12).
 
-He does not speak, and the chapter does not say what became of him. He returns in 2 Samuel 10:16–19, bringing out *the
-Syrians who were beyond the River* under his commander Shobach, and *all the kings who were servants to Hadadezer* make
-peace with Israel (stored WEB, not yet ingested). 1 Kings 11:23–24 names *Rezon the son of Eliada, who had fled from his
+He does not speak, and the chapter does not say what became of him. He returns in 2 Samuel 10 (above). 1 Kings 11:23–24 names *Rezon the son of Eliada, who had fled from his
 lord Hadadezer king of Zobah*, and who reigned in [[Damascus]] as Solomon's adversary (WEB checked).
 
 See [[David's Victories and Officials]] and [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]]. Source:
@@ -39,9 +57,13 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
   hamstrung; his Damascene allies beaten; his gold shields and bronze carried off — 2 Samuel 8:3–8,
   [[David's Victories and Officials]]
 - His rival Toi of Hamath sends gifts to David — 2 Samuel 8:9–10
-- Brings out the Syrians beyond the River in the Ammonite war — 2 Samuel 10:16–19 *(not yet ingested)*
+- His Arameans hired by Ammon and beaten before Joab — 2 Samuel 10:6–13
+- Brings out the Syrians beyond the River under Shobach; beaten at Helam; his vassal kings make peace with Israel —
+  2 Samuel 10:16–19, [[The War with Ammon and Aram]]
 
 ## Appears in
+- [[The War with Ammon and Aram]] — 2 Samuel 10:16, 19; brings out *the Syrians who were beyond the River*; *all the kings who were
+  servants to Hadadezer* make peace with Israel.
 - [[David's Victories and Officials]] — 2 Samuel 8:3–12; *the son of Rehob, king of Zobah*; beaten; his shields, bronze,
   and plunder taken; *had wars with Toi*.
 
@@ -49,6 +71,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 - [[David]] — who defeats him (8:3)
 - [[Toi]] — king of Hamath, with whom he *had wars* (8:10)
 - [[Hadad (son of Bedad)]] — an Edomite king whose name carries the same divine name
+- [[Shobach]] — *the captain of the army of Hadadezer*, killed at Helam (10:16, 18)
+- [[Hanun (son of Nahash)]] — the Ammonite king whose people hire his Arameans (10:6)
 
 ## Themes associated
 - [[War]]

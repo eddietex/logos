@@ -31497,3 +31497,53 @@ bible-api.com (`translation=web`), 2026-12-02. Hebrew from the WLC (OpenScriptur
 `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Neh`, `Ps`, `Prov`, `Isa`, `Jer`, `Ezek`, and
 `Dan`, checked 2026-12-02; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages:
 the Amos 6:13 pun on *Lo Debar*; the Greek *at David's table* at 9:11.
+
+## [2026-12-02] ingest | 2 Samuel 10.1-19 — The War with Ammon and Aram
+
+Unattended run (`/ingest auto`). Created [[The War with Ammon and Aram]] (2 Samuel 10:1–19): Hanun's shaming of David's
+comforters, Ammon's hired Arameans, Joab and Abishai on two fronts, and David's victory at Helam. New person pages
+[[Hanun (son of Nahash)]] and [[Shobach]]; new place page [[Helam]]; new connections
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]] (parallel),
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]] (thread), and
+[[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]] (thread). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes/people/places; a duplicated *seated at David's table* clause in the Mephibosheth
+line removed); people [[Nahash (king of Ammon)]] (new section; the *Ahead* note that deferred the identification to this
+chapter resolved as below; a duplicated 12:12 timeline line removed), [[Hadadezer]] (new section; *not yet ingested*
+pointer replaced), [[Joab]], [[Abishai]], [[David]] (new sections, timeline, appears-in, related people); places
+[[Ammon]], [[Aram (place)]], [[Zobah]], [[Rehob]], [[Tob]], [[Maacath]] (aliases *Maacah*, *Aram-maacah* added),
+[[Jericho]], [[The Jordan]], [[The Euphrates]], [[Jerusalem]], [[Rabbah]] (new sections, appears-in, events); themes
+[[Love]], [[Mourning and Lament]], [[Deception]], [[Nakedness and Covering]], [[War]], [[Brotherhood]], [[Providence]],
+[[Strife and Peacemaking]], [[Slavery and Servitude]], [[The Nations]], [[Kingship and Empire]] (new sections and key
+passages); connections [[Made Odious - Baash from Shechem to Absalom]] (the *not yet ingested* 2 Samuel 10:6 entry
+replaced with the passage link; new section),
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]] (new section), and
+[[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]] (passage linked). Also updated `wiki/books/index.md`
+(19 / 43), People Index A-E (two revised), F-M (one new, two revised), N-Z (one new, one revised),
+`wiki/places/index.md` (one new, eleven revised), `wiki/themes/index.md` (eleven revised), Connections Index I-N (two
+revised), O-S (one new), T-Z (two new, one revised), and `wiki/index.md`. Frontmatter totals: 552 passages, 463 people,
+653 places, 88 themes, 1064 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 10:1–19 and title stand (*Aram*, following [[Aram (place)]], rather than the WEB's
+*Syrians*). Hanun's father is filed on the existing [[Nahash (king of Ammon)]] page rather than a new one: both are *king
+of the children of Ammon* and the text supplies no second, but the identity is recorded as unstated. Hanun is qualified
+by patronymic (Nehemiah's Hanuns, recalled). *Beth Rehob* (10:6) and *Rehob* (10:8) are filed on [[Rehob]], whose alias
+already covered Judges 18:28's Beth Rehob; not identified with it. *The king of Maacah* is filed on [[Maacath]], same
+lemma, not connected with [[Maacah (daughter of Talmai)]]. [[Helam]] gets a place page despite the possible *their army*
+reading at 10:16, because 10:17's *ḥēlāʾmâ* is unambiguous. The unnamed city of 10:8, 14 is linked to [[Rabbah]] as an
+inference from 11:1, marked so on both pages. No pages for the king of Maacah or the princes of Ammon (unnamed). No new
+theme for honor and shame; the shaming is filed under [[Nakedness and Covering]].
+
+Contradictions flagged, not resolved: the numbers at Helam (700 chariots and 40,000 horsemen, 10:18, against 7,000
+chariots and 40,000 footmen, 1 Chronicles 19:18); the hired force (33,000 men, 10:6, against 32,000 chariots and the
+king of Maacah's people, 19:6–7); *Shobach* against *Shophach*; and chapter 8's Hadadezer figures (8:4; 1 Chronicles
+18:4) beside chapter 10's, recorded on [[Hadadezer]] and the parallel page.
+
+Recorded, not resolved: whether Hanun's father is the Nahash of Jabesh; what kindness Nahash showed David (never
+narrated); whether 8:3–8 summarizes this war; *Helam* or *their army* at 10:16; whether Beth Rehob is Judges 18:28's.
+
+Sources: 2 Samuel 10:1–19 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Chronicles 18:4; 19:1–19; 1 Kings 16:34; Isaiah 15:2; 20:4; 45:8; 61:11; Jeremiah 33:15; 48:37 checked at
+bible-api.com (`translation=web`), 2026-12-02. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`,
+`Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`, `1Chr`, `Isa`, and `Jer`, checked 2026-12-02; occurrence claims cover
+those files only. Recalled, not checked, and marked so on the pages: *Ish-tob* in older English; *their army* as an
+ancient reading at 10:16; Nehemiah's two Hanuns.

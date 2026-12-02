@@ -1214,7 +1214,20 @@ horses hamstrung as Joshua's were at Merom, all but a hundred chariots' worth (8
 [[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### Two fronts, then Helam — 2 Samuel 10:6–19
+
+The first narrated battle of David's foreign wars. Ammon hires four Aramean contingents (10:6) and draws up at its gate
+while the Arameans hold the field behind, so that Joab's army is caught *before and behind* (10:8–9). He splits it with
+his brother, the two agreeing to rescue each other, and both enemies flee (10:9–14). The city is not besieged. The
+Arameans regroup under Hadadezer with men *from beyond the River*, and David himself crosses the Jordan and wins at Helam
+(10:15–18). The war ends not in conquest but in a change of allegiance: Hadadezer's vassal kings *made peace with Israel,
+and served them* (10:19). Ammon's own war is left open for 11:1 and 12:26–31. See [[The War with Ammon and Aram]] and
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+
+Source: stored WEB 2 Samuel 10:1–19; 11:1; 12:26–31. WEB 1 Chronicles 19 checked at bible-api.com, 2026-12-02.
+
 ## Key passages
+- [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; Ammon's hired Arameans; the battle *before and behind*; Helam; the vassals' peace.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–14; the wars of every border; hamstrung horses; *Yahweh gave victory to David wherever he went*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; two battles with the Philistines in the valley of Rephaim; *Yahweh
   has gone out before you*; *from Geba to Gezer*.
