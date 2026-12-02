@@ -12,8 +12,8 @@ tags: [connection]
   Bethlehem*; *Your servant was keeping his father's sheep*. Stored WEB.
 - [[David King over All Israel]] — **2 Samuel 5:2** — *Yahweh said to you, 'You will be shepherd of my people Israel, and you will be
   prince over Israel.'* Stored WEB.
-- **2 Samuel 7:8** (not yet stored) — *I took you from the sheep pen, from following the sheep, to be prince over my
-  people, over Israel.* WEB checked at bible-api.com, 2026-11-20.
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
+  people, over Israel.* (stored WEB)
 - **Psalm 78:70–72** (not yet stored) — *He also chose David his servant, and took him from the sheepfolds; from
   following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his
   inheritance. So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness

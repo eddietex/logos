@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[David Takes Jerusalem]] — **2 Samuel 5:11** — *Hiram king of Tyre sent messengers to David, with cedar trees,
   carpenters, and masons; and they built David a house.* Stored WEB.
-- **2 Samuel 7:2, 7** *(not yet ingested; stored WEB)* — *See now, I dwell in a house of cedar, but God's ark dwells
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:2, 7** (stored WEB) — *See now, I dwell in a house of cedar, but God's ark dwells
   within curtains.* … *Why have you not built me a house of cedar?*
 - **1 Kings 5:1–12** *(not yet ingested; WEB checked; WLC 5:15–26)* — *Hiram had always loved David* … *command that
   cedar trees be cut for me out of Lebanon* … *the two of them made a treaty together.*

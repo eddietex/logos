@@ -81,8 +81,8 @@ end the book dwelling in a tent at its foot** (40:34–35).
 forty years Stephen counts (Acts 7:30) are told: as one unbroken activity.** The prince of Egypt is a
 shepherd of someone else's sheep, which is what Joseph's brothers told Pharaoh their family had always
 been, and what Egypt despised (Genesis 46:34). **The future shepherd of Israel learns the trade on a
-Midianite's flock** — David, too, will be taken *"from following the sheep"* (the wiki records this as
-an allusion for when 2 Samuel 7:8 is reached).
+Midianite's flock** — David, too, will be taken *"from following the sheep"* (2 Samuel 7:8, *mēʾaḥar haṣṣōʾn*; see
+{P}). The wiki records the shared picture and does not claim a deliberate allusion.
 
 ***"The back of the wilderness"*** — ***ʾaḥar hammidbār*** — **is *behind* the wilderness**, or, since
 Hebrew orients by facing east, *to the west of it*. The phrase is used nowhere else. **Moses has gone

@@ -17,7 +17,7 @@ tags: [connection]
 
 Each of Israel's first two kings gets a summary notice: a paragraph that steps out of the story to list the
 king's wars, then his household or officials. Saul's comes early, at 1 Samuel 14:47–52, before his rejection;
-David's comes at 2 Samuel 8, after the promise of a house (2 Samuel 7, recalled). The two are built from the same
+David's comes at 2 Samuel 8, after the promise of a house (2 Samuel 7; see [[Yahweh's Covenant with David]]). The two are built from the same
 parts, and the differences are in what each says about who wins.
 
 | | Saul — 1 Samuel 14:47–52 | David — 2 Samuel 8 |

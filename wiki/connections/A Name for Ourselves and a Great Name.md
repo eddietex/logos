@@ -15,7 +15,7 @@ tags: [connection]
   You will be a blessing."* — [[The Call of Abram]]
 - **Proverbs 18:10** — *"Yahweh's name is a strong tower: the righteous run to him, and are safe."* —
   [[A Strong Tower]]
-- **2 Samuel 7:9** — *"I will make you a great name, like the name of the great ones who are in the
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:9** — *"I will make you a great name, like the name of the great ones who are in the
   earth"*, said to David.
 - **Isaiah 56:5** — to the eunuchs, *"an everlasting name that will not be cut off"*.
 - **Philippians 2:6–11** — one who did not consider equality with God something to be grasped, and is

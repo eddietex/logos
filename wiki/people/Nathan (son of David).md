@@ -8,7 +8,7 @@ tags: [person]
 ## Overview
 
 Third of the eleven sons born to [[David]] in [[Jerusalem]]: *Shammua, Shobab, Nathan, Solomon* (2 Samuel 5:14). The page
-is qualified because the prophet Nathan, who brings the oracle of 7:4–17 and the parable of 12:1–14, enters the story at
+is qualified because [[Nathan (prophet)]], who brings the oracle of 7:4–17 and the parable of 12:1–14, enters the story at
 7:2 (*the king said to Nathan the prophet*), and a bare `Nathan.md` would collide with him.
 
 ### Born in Jerusalem — 2 Samuel 5:14
@@ -38,6 +38,7 @@ Source: stored WEB 2 Samuel 5:14; 7:2. WEB 1 Chronicles 14:4; Zechariah 12:12; L
 - [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]]
 
 ## Related people
+- [[Nathan (prophet)]] — the prophet with the same name, who enters at 7:2; the text does not connect them
 - [[David]] — his father
 - [[Solomon]] — his brother, the next in the list (5:14); by 1 Chronicles 3:5, of the same mother
 

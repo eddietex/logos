@@ -908,6 +908,7 @@ promise persists even when the terms of divine accompaniment are disputed. See
 
 ## Appears in
 
+- [[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]] — the promise of an heir from his body, repeated word for word to David.
 - [[The Covenant at Shechem]] — Joshua 24:1–28; *I took your father Abraham from beyond the River* (3).
 - [[Not One Good Thing Failed]] — Joshua 21:43–45.
 

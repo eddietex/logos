@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *My loving kindness will not depart from him* — 2 Samuel 7:15
+
+*Wəḥasdî lōʾ-yāsûr mimmennû kaʾăšer hăsirōṯî mēʿim šāʾûl* (WLC). *Ḥesed* is promised to David's heir as the thing
+that discipline will not remove, measured against Saul: the verb *sûr* is the one used when *Yahweh's Spirit departed
+from Saul* (1 Samuel 16:14). Isaiah 55:3 later speaks of *the sure mercies of David*, *ḥasdê dāwiḏ hanneʾĕmānîm*, the
+*ḥesed* of 7:15 with the *neʾĕmān* of 7:16 (WLC). The chapter that follows the next is David's own *kindness* to
+Jonathan's son (2 Samuel 9, not yet ingested). See [[Yahweh's Covenant with David]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+
+Source: stored WEB 2 Samuel 7:1–17; 1 Samuel 16:14. WEB Isaiah 55:3 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
+
 ### *This kindness to your lord* — 2 Samuel 2:5–6
 
 The men of Jabesh Gilead buried Saul, and David calls it *haḥeseḏ hazzeh*, *this kindness* (2:5, WLC). He answers with a
@@ -294,6 +305,7 @@ idiom of Noah before Yahweh (Genesis 6:8) and of Ruth before Boaz (Ruth 2:10). H
 servant, and it will not last. See [[David Plays the Harp for Saul]]. Source: stored WEB 1 Samuel 16:14–23; Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
 ## Key passages
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:15; *my loving kindness will not depart from him, as I took it from Saul*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5–6; *If now I have found favor in your eyes*, securing
   Ziklag from Achish.
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:22; *he has found favor in my sight*.

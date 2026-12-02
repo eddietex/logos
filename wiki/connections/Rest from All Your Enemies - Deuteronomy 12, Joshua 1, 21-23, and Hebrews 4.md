@@ -18,6 +18,8 @@ tags: [connection]
 - [[Joshua's Farewell to the Leaders]] — Joshua 23:1; rest reported as given (stored WEB).
 - [[The Whole Land Taken]] — Joshua 11:23, *the land had rest from war*, a different verb
   (stored WEB); 14:15 repeats the clause in [[Caleb Claims Hebron]] (stored WEB).
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:1, 11; *Yahweh had given him rest from all his enemies all around*; *I will cause you to
+  rest from all your enemies* (stored WEB).
 - Psalm 95:11 — *"They won't enter into my rest"* *(WEB via bible-api.com, not yet ingested)*.
 - Hebrews 4:8–9 — *"if Joshua had given them rest"* *(WEB via bible-api.com, not yet ingested)*.
 
@@ -111,3 +113,18 @@ Hebrew checked against the Miqra according to the Masorah at Sefaria for Deutero
 Judges' recurring *the land had rest* (3:11, 30; 5:31; 8:28) uses *šāqaṭ*, not the *nûaḥ* of this thread
 (WLC). It continues Joshua 11:23 and 14:15 instead; see
 [[The Land Had Rest - Joshua 11.23, 14.15, and the Judges Formula]]. Source: stored WEB; Hebrew WLC.
+
+### David's rest — 2 Samuel 7:1, 11
+
+*Wayhwh hēnîaḥ-lô missāḇîḇ mikkol-ʾōyəḇāyw*, *Yahweh had given him rest from all his enemies all around* (2 Samuel 7:1,
+WLC): Deuteronomy's formula, given now to the king rather than the people, and the condition Deuteronomy 12:10–11 set for
+*the place which Yahweh your God shall choose, to cause his name to dwell there*. David's wish to build follows it. In the
+WLC files checked (Genesis through 2 Chronicles, Ruth, Psalms, Isaiah), *hēnîaḥ* with *ʾōyēḇ* occurs only at Deuteronomy
+12:10; 25:19; Joshua 21:44; 23:1; 2 Samuel 7:1, 11; and 1 Chronicles 22:9. The oracle promises the same rest in the
+future tense (7:11), and the next chapter is David's wars (8:1, stored WEB). Solomon tells Hiram that David could not
+build *because of the wars which were around him*, and that *now Yahweh my God has given me rest on every side* (1 Kings
+5:3–4, WEB checked); Chronicles gives rest to Solomon, *a man of rest* (*ʾîš mənûḥâ*, 1 Chronicles 22:9, WLC). The
+texts place the rest with David (Samuel) and with Solomon (Kings, Chronicles), and the wiki records both. See [[Yahweh's Covenant with David]] and
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 2 Samuel 7:1,
+11; 8:1; WEB 1 Kings 5:3–4; 1 Chronicles 22:9 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.

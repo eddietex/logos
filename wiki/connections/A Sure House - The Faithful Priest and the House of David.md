@@ -19,8 +19,8 @@ tags: [connection]
   because my lord fights Yahweh's battles.* *(stored WEB)*
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:12; *Achish believed David* (*wayyaʾămēn*, the Hiphil of the
   same root *ʾāman*, here placed in a lie). *(stored WEB)*
-- 2 Samuel 7:16 — Nathan: *Your house and your kingdom will be made sure forever before you. Your throne
-  will be established forever.* *(WEB checked at bible-api.com; not yet ingested)*
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:16 — Nathan: *Your house and your kingdom will be made sure forever before you. Your
+  throne will be established forever.* (stored WEB)
 - 1 Kings 11:38 — Ahijah to Jeroboam: *… that I will be with you, and will build you a sure house, as I
   built for David, and will give Israel to you.* *(WEB checked at bible-api.com; not yet ingested)*
 

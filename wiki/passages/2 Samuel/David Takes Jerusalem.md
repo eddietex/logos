@@ -276,7 +276,7 @@ the lists of David's sons (5:14–16; 1 Chronicles 3:5–8; 14:4–7); see
 - [[The Murder of Ishbosheth]] (2 Samuel 4:4) — Mephibosheth, *lame in his feet*
 - [[No Smith in Israel]] (1 Samuel 13:19) — the trades of 5:11 against the Philistine ban
 - [[David Defeats the Philistines in the Valley of Rephaim]] (2 Samuel 5:17–25) — the Philistines come up; David *went down to the stronghold*
-- 2 Samuel 7:2, 7, 12–16 *(not yet ingested)* — *a house of cedar*; *I will establish his kingdom*
+- [[Yahweh's Covenant with David]] (2 Samuel 7:2, 7, 12–16) — *a house of cedar*; *I will establish his kingdom*
 - 2 Samuel 9:13 *(not yet ingested)* — Mephibosheth at the king's table
 - 2 Samuel 12:24 *(not yet ingested)* — Solomon born
 - 2 Samuel 15:16; 16:21–22; 20:3 *(not yet ingested)* — the ten concubines

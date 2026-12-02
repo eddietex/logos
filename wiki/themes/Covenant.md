@@ -6,6 +6,24 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yahweh will make you a house* — 2 Samuel 7:1–17
+
+Nathan's oracle is the promise later texts call the covenant with David, though the word *bərîṯ* does not occur in it
+(WLC). David proposes a house for Yahweh; Yahweh answers that he never asked for one, and that he will make David a
+house: an heir *who will proceed out of your body*, a kingdom established, a throne *forever* (7:11–16). Every verb of
+the promise has Yahweh as its subject, and nothing is required of David. The son's sin is foreseen and punished *with
+the rod of men*, but *my loving kindness will not depart from him, as I took it from Saul* (7:14–15). The heir clause
+repeats the promise to Abram word for word, *ʾăšer yēṣēʾ mimmēʿêḵā* (Genesis 15:4), and joins it to *your offspring
+after you* (17:7). 2 Samuel 23:5 calls it *an everlasting covenant*; Psalm 89:3 *a covenant with my chosen one*; Psalm
+132:11 an oath. Psalm 132:12, 1 Kings 2:4, and 9:4–7 attach a condition the oracle does not have, and the wiki records
+the difference rather than resolving it. See [[Yahweh's Covenant with David]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]], and
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]].
+
+Source: stored WEB 2 Samuel 7:1–17; Genesis 15:4; 17:7; 2 Samuel 23:5. WEB Psalm 89; 132; 1 Kings 2:4; 9:4–7 checked at bible-api.com, 2026-12-01.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *King David made a covenant with them … before Yahweh* — 2 Samuel 5:3
 
 The covenant Abner promised, *that they may make a covenant with you* (3:21), is made at Hebron with its subject reversed:
@@ -753,6 +771,7 @@ Jonathan's son Mephibosheth (2 Samuel 9; 21:7, recalled, not checked). See [[Jon
 
 ## Key passages
 
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the promise of a house, an heir, and a throne *forever*; called a covenant in 2 Samuel 23:5 and Psalm 89:3, though not here.
 - [[David King over All Israel]] — 2 Samuel 5:3; *king David made a covenant with them in Hebron before Yahweh*, then the anointing.
 - [[Abner Comes Over to David]] — 2 Samuel 3:12–13, 21; *kāraṯ bərîṯ* three times: Abner's offer, David's acceptance, and the covenant promised with all Israel.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–18; the third covenant, *before Yahweh*, after *you will be king over Israel, and I will be next to you*.

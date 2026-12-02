@@ -245,10 +245,26 @@ named just before him, would be his full brother (WEB checked 2026-11-30). See [
 Source: stored WEB 2 Samuel 5:11–14; 12:24. WEB 1 Kings 2:46; 5:1 checked at bible-api.com (`translation=web`),
 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### The unnamed heir — 2 Samuel 7:12–15
+
+Nathan's oracle speaks of him without his name: *I will set up your offspring after you, who will proceed out of your
+body, and I will establish his kingdom. He will build a house for my name, and I will establish the throne of his
+kingdom forever. I will be his father, and he will be my son. If he commits iniquity, I will chasten him with the rod of
+men* (7:12–14). The text does not say which of David's sons is meant. Chronicles names him, *his name shall be
+Solomon* (1 Chronicles 22:9), and Solomon claims the promise for himself twice, to Hiram (*Your son, whom I will set on
+your throne in your place shall build the house for my name*, 1 Kings 5:5) and at the dedication (8:19–20) (WEB checked).
+Later texts make his throne conditional on obedience (1 Kings 9:4–7; 1 Chronicles 28:7), where 2 Samuel 7 does not. See
+[[Yahweh's Covenant with David]], [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+
+Source: stored WEB 2 Samuel 7:12–15. WEB 1 Kings 5:5; 8:19–20; 9:4–7; 1 Chronicles 22:9; 28:7 checked at bible-api.com
+(`translation=web`), 2026-12-01.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
   [[David Takes Jerusalem]]
+- 2 Samuel 7:12–15 — promised, unnamed, as David's offspring who will build the house and be Yahweh's son. [[Yahweh's Covenant with David]]
 - Song of Solomon 1:1 — named in the heading; literary attribution, not a dated event. [[Love Better Than Wine]]
 - Song of Solomon 1:5 — *"Solomon's curtains"* as a comparison for the woman's beauty. [[Dark and Lovely]]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
@@ -265,6 +281,7 @@ Source: stored WEB 2 Samuel 5:11–14; 12:24. WEB 1 Kings 2:46; 5:1 checked at b
 
 ## Appears in
 
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:12–15; not named; *your offspring after you … He will build a house for my name*.
 - [[David Takes Jerusalem]] — 2 Samuel 5:14; fourth of the eleven sons born in Jerusalem.
 - [[Love Better Than Wine]] — Song of Solomon 1:1; named attribution, not an identified speaking part.
 - [[Dark and Lovely]] — Song of Solomon 1:5; named in a comparison, *"like Solomon's curtains"*.
@@ -322,6 +339,7 @@ Source: stored WEB 2 Samuel 5:11–14; 12:24. WEB 1 Kings 2:46; 5:1 checked at b
 
 ## Related people
 
+- [[Nathan (prophet)]] — whose oracle promises the heir (2 Samuel 7:12–15), and who later names him Jedidiah (12:25)
 - [[Nathan (son of David)]] — his brother, named just before him (2 Samuel 5:14)
 - [[Hiram (king of Tyre)]] — king of Tyre, who supplies cedar for the temple (1 Kings 5)
 - [[The Preacher (Ecclesiastes)]] — traditionally identified with him; the heading leaves the name unstated.

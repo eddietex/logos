@@ -1186,7 +1186,17 @@ live in them* (Joshua 24:13). The first king's last battle ends with the gift ru
 and others live in them. The narrator draws no comparison. See [[The Death of Saul and His Sons]]. Source: stored WEB
 Joshua 24:13; 1 Samuel 31:7.
 
+### *I will plant them* — 2 Samuel 7:10
+
+*I will appoint a place for my people Israel, and will plant them, that they may dwell in their own place, and be moved
+no more* (7:10). *Nāṭaʿ*, *plant*, is the verb of Moses' song, *You shall bring them in, and plant them in the mountain
+of your inheritance* (Exodus 15:17, WLC). *The children of wickedness will not afflict them any more, as at the first*:
+*ʿinnâ*, the verb of Egypt (Genesis 15:13; Exodus 1:11–12, WLC), and *as from the day that I commanded judges*, the time
+of Judges. The promise is made to David about the people, in the chapter where the king has rest. See [[Yahweh's Covenant with David]].
+Source: stored WEB 2 Samuel 7:1–17; Genesis 15:13; Exodus 1:11–12; 15:17. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:10; *a place for my people Israel*, planted and *moved no more*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–7; flight out of *all the borders of Israel* into Philistia
   for sixteen months; Achish's grant of Ziklag, belonging *to the kings of Judah to this day*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19–20; *driven me out today that I shouldn't cling to

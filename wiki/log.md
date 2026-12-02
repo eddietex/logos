@@ -31244,3 +31244,78 @@ whether *David offered* means he officiated, and the identification of 1 Chronic
 106 are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 7.1-17 — Yahweh's Covenant with David
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its fifteenth pericope, 2 Samuel 7:1–17, as
+[[Yahweh's Covenant with David]]: *the king* in his house with *rest from all his enemies all around* (Deuteronomy
+12:10's condition for the place of the name; *hēnîaḥ* with *ʾōyēḇ* only in Deuteronomy 12:10; 25:19, Joshua 21:44; 23:1,
+here, 7:11, and 1 Chronicles 22:9 in the WLC files checked); *a house of cedar* against the ark *within curtains*
+(*yərîʿâ*, the tabernacle's word); Nathan's *Go, do all that is in your heart; for Yahweh is with you* (1 Samuel 14:7 and
+10:7 joined) reversed that night; *Should you build me a house for me to dwell in?*; Yahweh *walking about in a tent and
+in a tabernacle* (the hithpael of Genesis 3:8, Leviticus 26:12, Deuteronomy 23:14); *the tribes* (Chronicles *judges*);
+*from following the sheep*; *a great name* (Babel's verb, Abram's promise); *plant them* (Exodus 15:17's plant, dwell,
+establish); *Yahweh will make you a house* (eight *bayiṯ*: palace, temple, dynasty); *who will proceed out of your body*
+(Genesis 15:4 word for word, with Genesis 17:7's *offspring after you*); *a house for my name*; *I will be his father, and
+he will be my son*; *the rod of men* (*hôḵîaḥ*, Proverbs 3:12); *as I took it from Saul* (*sûr* three times, 1 Samuel
+16:14); *made sure forever* (*neʾĕman*); *ḥizzāyôn*. Book status now `in-progress` (15 / 43).
+
+Created: passage [[Yahweh's Covenant with David]]; person [[Nathan (prophet)]]; connections
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] (the parallel point by point; Chronicles drops the
+rest clause, Egypt, *great*, the rod clause, and Saul's name, and ends *I will settle him in my house and in my kingdom*),
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]] (Yahweh never asked; wars;
+bloodshed; *you did well that it was in your heart*), [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], and
+[[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]] (*yāṣāʾ* with *mēʿeh* of a child only at Genesis
+15:4, 2 Samuel 7:12, and 16:11 in the WLC files checked).
+
+Revised: book [[2 Samuel]] (overview paragraph, box, themes, people, places); people [[David]] (new section; stale
+*not yet ingested* timeline line removed), [[Solomon]], [[Saul]], [[Nathan (son of David)]] (now links the prophet),
+[[Gad (prophet)]], [[Abraham]]; places [[Egypt]], [[Jerusalem]]; themes [[Covenant]], [[Kingship and Empire]],
+[[The Dwelling of God]], [[Adoption]], [[Favor and Grace]], [[Prophecy and Vision]], [[Names and Naming]],
+[[Land and Sojourning]], [[Call and Election]], [[Walking with God]], [[Burial and the Grave]]; connections
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]] (new section on David's rest),
+[[The Rod of Discipline - Proverbs 13.24 and the Father's Correction]] (new section),
+[[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]],
+[[Prince over My People - Nagid from Saul to Hezekiah]], [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+[[Established King over Israel - Saul, David, and Solomon]],
+[[A Sure House - The Faithful Priest and the House of David]], [[A Name for Ourselves and a Great Name]],
+[[Kings Will Come Out of You]], and [[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]]. Stale *not yet
+ingested* pointers to 2 Samuel 7 replaced with links on [[The Ark Brought to the City of David]],
+[[David King over All Israel]], [[David Takes Jerusalem]], [[Sons Born to David in Hebron]], and [[The Burning Bush]]
+(whose *allusion for when 2 Samuel 7:8 is reached* now reads as a recorded likeness, not a claimed allusion). Also
+updated `wiki/books/index.md`, People Index A-E (one row revised), N-Z (one new, three revised), `wiki/places/index.md`
+(two revised), `wiki/themes/index.md` (eleven revised), Connections Index D-H (two new, two revised), I-N (one new, two
+revised), O-S (five revised), T-Z (two new, one revised), and `wiki/index.md`. Frontmatter totals: 548 passages, 449
+people, 648 places, 88 themes, 1050 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 7:1–17 stands; 7:18 opens a new scene. The planned title stands although the
+pericope never uses *bərîṯ*; the passage page says so and cites 23:5 and Psalm 89 for the naming. The prophet is
+[[Nathan (prophet)]], following [[Gad (prophet)]]. No new place pages. The title collision check found no other passage
+named *Yahweh's Covenant with David*; when 1 Chronicles 17 is ingested, its pericope will need a different title or the
+`(Book)` qualifier. Connection subtypes: `parallel`, `thread`, `verbal-parallel`.
+
+Contradictions flagged, not resolved: 7:1 (David has rest) against 1 Kings 5:3–4 (wars around David; rest given to
+Solomon) and 1 Chronicles 22:9 (rest for Solomon); the reasons David did not build (2 Samuel 7: Yahweh never asked;
+1 Kings 5:3: wars; 1 Chronicles 22:8; 28:3: bloodshed); 7:14–16's unconditional throne against the conditions of Psalm
+132:12, 1 Kings 2:4; 9:4–7, and 1 Chronicles 28:7, with Psalm 89 holding both. All recorded on the new connection pages
+and the passage page.
+
+Recorded, not resolved: *tribes* (Samuel *šiḇṭê*) or *judges* (Chronicles *šōp̄əṭê*) at 7:7; *for me to dwell in* (7:5)
+and *for my name* (7:13); *before you* at 7:16 against a reading *before me*; whether chapters 7 and 8 are in topical
+order; the identity of the offspring (unnamed; Solomon in Chronicles and Kings; the Christ in Luke 1:32–33 and Acts 2:30).
+
+Sources: 2 Samuel 7:1–17 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Chronicles 17:1–15; 22:7–10; 28:2–7; 1 Kings 1:21; 2:4; 5:3–5; 8:15–20; 9:4–7; Psalm 2:7; 78:67–72; 89:3–4,
+19–37; 132:1–18; Isaiah 55:3; Leviticus 26:11–12; Luke 1:32–33; Acts 2:29–31; 7:44–50; 2 Corinthians 6:16–18; Hebrews
+1:5 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`
+through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, `Isa`, and (new this pass)
+`Prov`, checked 2026-12-01; occurrence claims cover those files only. The *tribes*/*judges* question, the reading
+*before me*, the topical order of chapters 7–8, Psalm 89:38–39, Isaiah 66:1–2, and Nathan's later appearances in
+1 Kings 1, Chronicles, and the heading of Psalm 51 are recalled, not checked.
+
+Noticed, not fixed: the Connections Index O-S row for
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]] has an older note fused into its Type
+cell (*thread Joshua 14:6–15: …*); left for a lint pass.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

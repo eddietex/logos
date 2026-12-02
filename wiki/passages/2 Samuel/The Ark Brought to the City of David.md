@@ -123,8 +123,8 @@ of Moses' *tent of meeting* outside the camp (Exodus 33:7) (WLC). *Its place*, *
 *place* at Beth Shemesh and in Dagon's house (1 Samuel 5:3, 11; 6:2) (WLC). Chronicles says David *prepared a place*
 for the ark and *pitched a tent for it* before the procession (1 Chronicles 15:1, WEB checked). The ark is in *David's
 city* at last, the city it was kept out of three months earlier (6:10), and it is under a tent, not a house. The next
-pericope opens on that difference: *I dwell in a house of cedar, but God's ark dwells within curtains* (7:2, stored WEB;
-not yet ingested). See [[The Dwelling of God]] and [[Zion]].
+pericope opens on that difference: *I dwell in a house of cedar, but God's ark dwells within curtains* (7:2). See
+[[Yahweh's Covenant with David]], [[The Dwelling of God]] and [[Zion]].
 
 **Burnt offerings and peace offerings (6:17–18).** *Wayyaʿal dāwiḏ ʿōlôṯ lip̄nê yhwh ûšəlāmîm* (WLC). The pair is the
 one Saul offered at Gilgal without Samuel, for which he was told *you have done foolishly* (1 Samuel 13:9, 13), and the
@@ -296,7 +296,7 @@ David's house.
 - [[Abimelech Made King at Shechem]] (Judges 9:4) — *vain and light fellows*
 - [[Abner Comes Over to David]] (2 Samuel 3:13–16) — *my wife Michal*, taken back from Paltiel
 - [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]] — the Chronicles parallel, point by point
-- 2 Samuel 7:1–2 *(not yet ingested)* — *God's ark dwells within curtains*
+- [[Yahweh's Covenant with David]] (2 Samuel 7:1–2) — *God's ark dwells within curtains*
 - 2 Samuel 21:8 *(not yet ingested)* — *the five sons of Michal*
 - 1 Chronicles 15:1–16:3, 37–43 *(not yet ingested)* — the parallel; the tabernacle *in the high place that was at
   Gibeon*

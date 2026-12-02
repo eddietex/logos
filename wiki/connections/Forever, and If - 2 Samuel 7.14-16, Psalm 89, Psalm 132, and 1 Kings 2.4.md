@@ -1,0 +1,68 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4
+
+## Passages involved
+
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:14–16** — *If he commits iniquity, I will chasten him … but my loving
+  kindness will not depart from him … Your throne will be established forever* (stored WEB)
+- **Psalm 89:3–4, 28–37** *(not yet ingested; WEB checked)* — *I have made a covenant with my chosen one … If his
+  children forsake my law … then I will punish their sin with the rod … But I will not completely take my loving kindness
+  from him*
+- **Psalm 132:11–12** *(not yet ingested; WEB checked)* — *Yahweh has sworn to David in truth … If your children will
+  keep my covenant … their children also will sit on your throne forever more*
+- **1 Kings 2:4; 9:4–7** *(not yet ingested; WEB checked)* — *If your children are careful of their way … there shall not
+  fail you … a man on the throne of Israel*; *But if you turn away from following me … I will cut off Israel*
+- **1 Chronicles 28:7** *(not yet ingested; WEB checked)* — *I will establish his kingdom forever if he continues to do my
+  commandments*
+- **2 Samuel 23:5** *(not yet ingested; stored WEB)* — *he has made with me an everlasting covenant, ordered in all
+  things, and sure*
+- **Isaiah 55:3** *(not yet ingested; WEB checked)* — *an everlasting covenant with you, even the sure mercies of David*
+
+## Analysis
+
+**Samuel: discipline, not removal.** In Nathan's oracle the son's sin has a consequence and a limit. *If he commits
+iniquity, I will chasten him with the rod of men* (7:14); *but my loving kindness will not depart from him, as I took it
+from Saul* (7:15); *Your house and your kingdom will be made sure forever* (7:16). The *if* governs the punishment, not
+the promise. No obedience is required for the throne to last.
+
+**Psalm 89: both at once.** The psalm calls the promise a covenant and an oath (89:3, 35) and repeats 7:14–15 with the
+same words: *I will punish* (*ûp̄āqaḏtî*) *their sin with the rod* (*bəšēḇeṭ*), *and their iniquity with stripes*
+(*ûḇinḡāʿîm*); *But I will not completely take my loving kindness* (*wəḥasdî lōʾ-ʾāp̄îr*) *from him* (89:32–33; WLC
+89:33–34). It puts the condition in the plural, *If his children forsake my law* (89:30), and keeps the promise
+unconditional: *I will not break my covenant … I will not lie to David. His offspring will endure forever* (89:34–36).
+The psalm then goes on to say the covenant has been renounced and the crown thrown to the ground (89:38–39, recalled,
+not checked), so it holds both claims against each other.
+
+**Psalm 132, Kings, Chronicles: the throne made conditional.** *If your children will keep my covenant … their children
+also will sit on your throne forever more* (Psalm 132:12). David to Solomon: *If your children are careful of their way
+… there shall not fail you … a man on the throne of Israel* (1 Kings 2:4). Yahweh to Solomon: *if you will walk before me,
+as David your father walked … then I will establish the throne of your kingdom … But if you turn away … I will cut off
+Israel* (9:4–7). David on Solomon: *I will establish his kingdom forever if he continues to do my commandments* (1
+Chronicles 28:7). In each the continuance of the throne depends on obedience.
+
+**Flagged, not resolved.** 2 Samuel 7 makes the throne *forever* with no condition on it. Psalm 132:12, 1 Kings 2:4;
+9:4–7, and 1 Chronicles 28:7 make it conditional. Psalm 89 says both. The texts can be read together, the dynasty sure
+and each heir accountable, but none of them says so in those words, and the wiki records each claim with its source
+rather than harmonizing them.
+
+**Called a covenant.** 2 Samuel 7 does not use *bərîṯ*. 2 Samuel 23:5, Psalm 89:3, 28, 34, and Psalm 132:12 call it a
+covenant, and Psalm 89:3, 35 and 132:11 call it an oath. Isaiah 55:3 offers *an everlasting covenant with you, even the
+sure mercies of David*, *ḥasdê dāwiḏ hanneʾĕmānîm* (WLC): the *ḥesed* of 2 Samuel 7:15 and the *neʾĕmān* of 7:16,
+extended to the people Isaiah addresses.
+
+## Significance
+
+The promise to David is the most unconditional royal promise in the ingested text, and the texts that remember it most
+often attach conditions to it. The tension is not settled inside the Old Testament; it runs through the Kings narrative
+of the dynasty's end, which is not yet ingested. See [[Covenant]], [[Kingship and Empire]], [[Favor and Grace]],
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]],
+[[A Sure House - The Faithful Priest and the House of David]], and [[Kings Will Come Out of You]].
+
+Sources: stored WEB 2 Samuel 7:14–16; 23:5. WEB Psalm 89:3–4, 19–37; 132:1–18; 1 Kings 2:4; 9:4–7; 1 Chronicles 28:2–7;
+Isaiah 55:3 checked at bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad
+Codex (OpenScriptures morphhb), files `2Sam`, `Ps`, and `Isa`, checked 2026-12-01. Psalm 89:38–39 is recalled, not
+checked.

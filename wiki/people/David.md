@@ -772,7 +772,31 @@ She has no child to the day of her death (6:23). See [[The Ark Brought to the Ci
 Source: stored WEB 1 Samuel 2:18; 18:23; 2 Samuel 6:9, 12–23. WEB 1 Chronicles 15:1–16:3 checked at bible-api.com,
 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### A house promised — 2 Samuel 7:1–17
+
+*When the king lived in his house, and Yahweh had given him rest from all his enemies all around* (7:1), the narrator
+calls him *the king*, and Yahweh calls him *my servant David* (7:5, 8). He tells [[Nathan (prophet)]] only that he
+lives *in a house of cedar, but God's ark dwells within curtains* (7:2); he does not say he will build, and Nathan says
+it for him. The answer that comes that night is addressed to him and is about him from start to finish: *I took you
+from the sheep pen … I have been with you wherever you went, and have cut off all your enemies … I will make you a great
+name* (7:8–9). Yahweh will not take a house from David; he will make one for him: an heir *who will proceed out of your
+body*, Yahweh's words to Abram (Genesis 15:4, WLC), whose kingdom Yahweh will establish, who will build the house for the
+name, and who will be Yahweh's son, disciplined *with the rod of men* but never put away *as I took it from Saul*;
+*Your house and your kingdom will be made sure forever before you* (7:12–16). Abigail had said *Yahweh will certainly
+make my lord a sure house* (1 Samuel 25:28). Nothing in the oracle is asked of David, and the text does not record what
+he says until he goes in and sits before Yahweh (7:18, not yet ingested). Later texts give other reasons he did not
+build: wars (1 Kings 5:3) and bloodshed (1 Chronicles 22:8; 28:3). See [[Yahweh's Covenant with David]],
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+
+Source: stored WEB Genesis 15:4; 1 Samuel 25:28; 2 Samuel 7:1–18. WEB 1 Kings 5:3; 1 Chronicles 22:8; 28:3 checked at
+bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 7:1–17 — in his house of cedar with rest from his enemies; tells Nathan the ark is *within curtains*; told by
+  Yahweh through Nathan that his son will build the house, and that Yahweh will make David a house, a kingdom, and a
+  throne *forever*. [[Yahweh's Covenant with David]]
 - 2 Samuel 6:12–23 — told of Obed-Edom's blessing; brings the ark up with joy, carried; sacrifices at six paces; dances
   before Yahweh in a linen ephod; sets the ark in the tent he pitched; offers, blesses the people, and feeds them;
   answers Michal, *who chose me above your father*. [[The Ark Brought to the City of David]]
@@ -872,7 +896,6 @@ Source: stored WEB 1 Samuel 2:18; 18:23; 2 Samuel 6:9, 12–23. WEB 1 Chronicles
 - 1 Samuel 16:1–13 — the youngest of Jesse's sons, keeping the sheep; anointed by Samuel at Bethlehem, and the
   Spirit comes on him *from that day forward*. [[Samuel Anoints David]]
 
-- 2 Samuel 7 *(not yet ingested)* — the promise of a lasting house.
 - 2 Samuel 12:24 *(not yet ingested)* — Solomon born to him and Bathsheba.
 - Proverbs 1:1 — named as Solomon's father. [[The Purpose of the Proverbs]]
 - Song of Solomon 4:4 — *"David's tower built for an armory"*, a landmark in a love poem.
@@ -882,6 +905,8 @@ Source: stored WEB 1 Samuel 2:18; 18:23; 2 Samuel 6:9, 12–23. WEB 1 Chronicles
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; *the king*, in a house of cedar; *my servant David*; *I took you from the sheep pen*; *a
+  great name*; *Yahweh will make you a house*; *your offspring after you*; *made sure forever*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12–23; *with joy*; *danced before Yahweh with all his might*; *a
   linen ephod*; the tent he pitched; *blessed the people*; *who chose me above your father*; *yet more vile than this*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:1–11; gathers thirty thousand; the new cart; *played before Yahweh*; *David was
@@ -960,6 +985,7 @@ Source: stored WEB 1 Samuel 2:18; 18:23; 2 Samuel 6:9, 12–23. WEB 1 Chronicles
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Nathan (prophet)]] — who tells him *Do all that is in your heart*, and then brings Yahweh's word of a house (2 Samuel 7)
 - [[Uzzah (son of Abinadab)]] and [[Ahio (son of Abinadab)]] — drive the ark's new cart; Uzzah struck at the threshing
   floor, and David names the place for him (2 Samuel 6:3–8)
 - [[Obed-Edom (the Gittite)]] — into whose house he turns the ark aside, and whom Yahweh blesses (2 Samuel 6:10–11)
@@ -1012,7 +1038,7 @@ Source: stored WEB 1 Samuel 2:18; 18:23; 2 Samuel 6:9, 12–23. WEB 1 Chronicles
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise
-- [[Covenant]] — the promise of 2 Samuel 7
+- [[Covenant]] — the promise of 2 Samuel 7, [[Yahweh's Covenant with David]]
 - [[Prayer]] — the inquiries at Keilah, all answered (23:2, 4, 10–12)
 - [[Vengeance]] — *may Yahweh avenge me of you; but my hand will not be on you* (24:12)
 - [[Guilt and Conscience]] — *David's heart struck him* (24:5)

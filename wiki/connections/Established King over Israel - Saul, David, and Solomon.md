@@ -13,7 +13,7 @@ tags: [connection]
   established, nor will your kingdom.* Stored WEB.
 - [[David Takes Jerusalem]] — **2 Samuel 5:12** — *David perceived that Yahweh had established him king over Israel,
   and that he had exalted his kingdom for his people Israel's sake.* Stored WEB.
-- **2 Samuel 7:12–16** *(not yet ingested; stored WEB)* — *I will establish his kingdom … I will establish the throne of
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:12–16** (stored WEB) — *I will establish his kingdom … I will establish the throne of
   his kingdom forever … Your throne will be established forever.*
 - **1 Kings 2:12, 24, 45–46** *(not yet ingested; WEB checked)* — *his kingdom was firmly established* … *Yahweh lives,
   who has established me* … *the throne of David shall be established before Yahweh forever* … *The kingdom was

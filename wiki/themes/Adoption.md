@@ -112,8 +112,21 @@ into one category.
 See [[Where There Is No Vision]]. Source: stored WEB Proverbs 29:21; the passage page records the
 cross-reference sources and interpretive limits.
 
+### *I will be his father, and he will be my son* — 2 Samuel 7:14
+
+The formula listed above is now ingested. *ʾĂnî ʾehyeh-lô ləʾāḇ wəhûʾ yihyeh-lî ləḇēn* (WLC) uses the construction of
+*I will be your God, and you will be my people* (Exodus 6:7; Leviticus 26:12), with *father* and *son* in place of
+*God* and *people*. It is spoken of David's unnamed heir, not of David, and it is followed at once by discipline:
+*If he commits iniquity, I will chasten him with the rod of men*, *hôḵîaḥ*, the verb of Proverbs 3:12, *even as a father
+reproves the son in whom he delights* (WLC). The sonship survives the discipline: *my loving kindness will not depart
+from him* (7:15). Chronicles keeps the formula and drops the discipline (1 Chronicles 17:13), and names Solomon as the
+son (28:6). See [[Yahweh's Covenant with David]] and
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:1–17; Proverbs 3:12. WEB 1 Chronicles
+17:13; 28:6 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
+
 ## Key passages
 
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:14; *I will be his father, and he will be my son*, with the rod of discipline.
 - [[The Division of the Land Begins]] — Joshua 14:1–5.
 
 

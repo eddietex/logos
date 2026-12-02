@@ -82,8 +82,8 @@ will never depart from your house* (12:10, stored WEB; not yet ingested) is stil
   subject of the war. David had sworn to Saul *that you will not cut off my offspring after me* (1 Samuel 24:21–22); the
   narrator does not recall the oath here.
 - ***David's house.*** *Bêṯ dāwiḏ* (3:1, WLC). Abigail had told him *Yahweh will certainly make my lord a sure house*
-  (1 Samuel 25:28), and Yahweh will promise him a house in 2 Samuel 7 (stored WEB; not yet ingested). This is the first
-  time 2 Samuel uses the phrase.
+  (1 Samuel 25:28), and Yahweh will promise him a house in 2 Samuel 7; see
+  [[Yahweh's Covenant with David]]. This is the first time 2 Samuel uses the phrase.
 - ***Sons were born.*** The passive, with David as the one *to* whom they were born, *lədāwiḏ* (3:2, 5): David begets
   no one in the passage and is not said to take any wife. The wives are named only as mothers.
 - ***His firstborn, Amnon.*** *ʾAmnôn*, from the root of *ʾāman*, *be firm, faithful* (recalled, not checked). The

@@ -19,7 +19,7 @@ tags: [connection]
   over Israel.* (stored WEB)
 - [[The Ark Brought to the City of David]] — **2 Samuel 6:21** — *before Yahweh, who chose me above your father, and
   above all his house, to appoint me prince over the people of Yahweh, over Israel.* (stored WEB)
-- **2 Samuel 7:8** *(not yet ingested)* — *I took you from the sheep pen, from following the sheep, to be prince over my
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* (stored WEB)
 - **1 Kings 1:35; 14:7; 16:2; 2 Kings 20:5** *(not yet ingested)* — Solomon, Jeroboam, Baasha, and Hezekiah (WEB
   checked).

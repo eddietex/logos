@@ -45,6 +45,7 @@ mentioned.
 - [[David]] — the king he advises, from the fugitive years to the census
 - [[Samuel]] — the prophet who anointed David; Gad is the next prophet named in the book
 - [[Gad (son of Jacob)]] — the son of Jacob with the same name; no connection is made in the text
+- [[Nathan (prophet)]] — the other prophet at David's court, introduced the same way, *the prophet* (2 Samuel 7:2)
 
 ## Themes associated
 - [[Prophecy and Vision]] — the prophet who guides the anointed in flight

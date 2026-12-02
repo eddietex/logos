@@ -331,8 +331,16 @@ of the body. The killers are hanged by the pool, and the text does not say wheth
 Deuteronomy 21:23 requires. See [[The Murder of Ishbosheth]]. Source: stored WEB Deuteronomy 21:22–23; 2 Samuel 3:32;
 4:12. Hebrew WLC, 2026-12-01.
 
+### *When you sleep with your fathers* — 2 Samuel 7:12
+
+*Kî yimləʾû yāmêḵā wəšāḵaḇtā ʾeṯ-ʾăḇōṯêḵā* (WLC). The promise of the heir is dated by David's death. *Šāḵaḇ* with
+*fathers* occurs in the WLC files checked at Genesis 47:30 (Jacob) and Deuteronomy 31:16 (Moses), then here; from
+1 Kings 1:21 it becomes the formula for the death of kings, David first (1 Kings 2:10). Chronicles has *go to be with
+your fathers* (1 Chronicles 17:11). See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 47:30; Deuteronomy 31:16. Hebrew WLC, 2026-12-01.
+
 ## Key passages
 
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:12; *when your days are fulfilled, and you sleep with your fathers*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:12; Ishbosheth's head buried *in Abner's grave in Hebron*.
 - [[Joab Murders Abner]] — 2 Samuel 3:31–32; the king follows the bier; Abner buried in Hebron, and the king weeps at his grave.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; Asahel carried home and buried *in the tomb of his father,

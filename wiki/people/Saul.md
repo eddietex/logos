@@ -728,6 +728,16 @@ over a thousand; and he went out and came in before the people* (1 Samuel 18:13)
 [[Prince over My People - Nagid from Saul to Hezekiah]]. Source: stored WEB 1 Samuel 9:16; 10:1; 18:13; 2 Samuel 5:2.
 Hebrew WLC, 2026-12-01.
 
+### *As I took it from Saul* — 2 Samuel 7:15
+
+Nathan's oracle names him as the measure of what will not happen to David's heir: *my loving kindness will not depart
+from him, as I took it from Saul, whom I put away before you* (7:15). The verb, *sûr*, three times in the verse, is the
+one used when *Yahweh's Spirit departed from Saul* (1 Samuel 16:14), when *Yahweh … had departed from Saul* (18:12), and
+in Saul's own *God has departed from me* (28:15) (WLC). Chronicles does not name him: *as I took it from him that was
+before you* (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]. Source: stored WEB 1 Samuel 16:14; 18:12;
+28:15–16; 2 Samuel 7:15. WEB 1 Chronicles 17:13 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -831,8 +841,10 @@ Hebrew WLC, 2026-12-01.
   his grandson Mephibosheth lame — 2 Samuel 4:1–12, [[The Murder of Ishbosheth]].
 - Named by David to his daughter: *Yahweh, who chose me above your father, and above all his house*; Michal, *the
   daughter of Saul*, has no child — 2 Samuel 6:21–23, [[The Ark Brought to the City of David]].
+- Named in Nathan's oracle: *as I took it from Saul, whom I put away before you* — 2 Samuel 7:15, [[Yahweh's Covenant with David]].
 
 ## Appears in
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:15; *as I took it from Saul, whom I put away before you*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–23; named only as Michal's father; *who chose me
   above your father, and above all his house*.
 - [[David King over All Israel]] — 2 Samuel 5:2; *when Saul was king over us*.

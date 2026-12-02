@@ -1044,7 +1044,19 @@ anointed to save Israel *out of the hand of the Philistines* (1 Samuel 9:16) and
 [[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]]. Source: stored WEB 1 Samuel 8:20;
 9:16; 2 Samuel 5:17–25.
 
+### A house, a kingdom, and a throne forever — 2 Samuel 7:1–17
+
+The king is settled in a house of cedar with rest from his enemies (7:1), and the oracle turns the institution Samuel
+called a rejection of Yahweh (1 Samuel 8:7) into a dynasty Yahweh promises: *I will establish his kingdom … I will
+establish the throne of his kingdom forever … Your house and your kingdom will be made sure forever before you* (7:12–16).
+*Kissēʾ mamlaḵtô*, *the throne of his kingdom*, is the phrase of the law of the king (Deuteronomy 17:18, WLC). The king
+is Yahweh's *son* (7:14), and Saul is named as the measure: the kindness taken from him will not be taken from David's
+heir (7:15). See [[Yahweh's Covenant with David]], [[Established King over Israel - Saul, David, and Solomon]],
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:1–17; 1 Samuel 8:7; Deuteronomy 17:18.
+
 ## Key passages
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the dynastic promise: *I will establish the throne of his kingdom forever*; the king as Yahweh's son.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; the Philistines come up at the news of the anointing; the king goes
   out after Yahweh *has gone out before* him.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–16; a capital taken by the king's men; Hiram's cedar palace; *Yahweh had established him king … for his people Israel's sake*.

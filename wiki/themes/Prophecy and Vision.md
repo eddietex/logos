@@ -378,7 +378,17 @@ day* (2:34; 4:11), the prophetic word in 1 Samuel closes over a house in battle.
 [[The Death of Saul and His Sons]] and [[In One Day - The Sons of Eli and the Sons of Saul]]. Source: stored WEB
 1 Samuel 2:34; 4:11; 28:19; 31:1–6.
 
+### Nathan's first answer and the night word — 2 Samuel 7:3–4, 17
+
+[[Nathan (prophet)]] enters as *the prophet* and answers the king, *Go, do all that is in your heart; for Yahweh is
+with you* (7:3). *That same night* Yahweh's word comes to him with a different message, and he delivers it, *according
+to all these words, and according to all this vision* (7:4, 17). The prophet's own judgment is corrected by Yahweh's
+word to the same prophet, and the text does not fault him. *Ḥizzāyôn*, *vision*, occurs in the WLC files checked only
+here and in Isaiah 22:1, 5; Chronicles has the common *ḥāzôn* (1 Chronicles 17:15), and Psalm 89 opens its retelling
+with it, *Then you spoke in vision to your saints* (89:19). See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:3–4, 17; Nathan's own answer reversed by the night word; *according to all this vision*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15–19; dreams, Urim, and prophets silent; dead Samuel repeats the
   torn-kingdom oracle naming David and foretells Gilboa.
 - [[David Saves Keilah]] — 1 Samuel 23:2, 4, 11–12; oracles by inquiry; two conditional answers that do not come to pass when David leaves.

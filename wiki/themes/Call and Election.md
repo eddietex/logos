@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *I took you from the sheep pen* — 2 Samuel 7:8
+
+*ʾĂnî ləqaḥtîḵā min-hannāweh mēʾaḥar haṣṣōʾn lihyôṯ nāḡîḏ ʿal-ʿammî* (WLC). The choice David claimed before Michal,
+*who chose me above your father* (6:21), is stated by Yahweh: the youngest *keeping the sheep* (1 Samuel 16:11) taken to
+be *prince over my people*. Yahweh calls him *my servant David* (7:5, 8), the phrase Abner had put in Yahweh's mouth
+(3:18). See [[Yahweh's Covenant with David]] and
+[[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]].
+
+Source: stored WEB 2 Samuel 7:1–17; 1 Samuel 16:11; 2 Samuel 3:18; 6:21. Hebrew WLC, 2026-12-01.
+
 ### *Who chose me above your father* — 2 Samuel 6:21
 
 David's answer to Michal is a claim of election: *It was before Yahweh, who chose me above your father, and above all his
@@ -428,6 +438,7 @@ reason for passing over Eliab, *Yahweh looks at the heart* (16:7), and none for 
 16:6–13. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:8; *I took you from the sheep pen, from following the sheep, to be prince over my people*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:21; *Yahweh, who chose me above your father, and above all his house, to appoint me prince*.
 - [[David King over All Israel]] — 2 Samuel 5:2; *Yahweh said to you, 'You will be shepherd of my people Israel'*.
 - [[Samuel Anoints David]] — 1 Samuel 16:6–13; *rejected*; *Yahweh has not chosen*, three times; *this is he*.

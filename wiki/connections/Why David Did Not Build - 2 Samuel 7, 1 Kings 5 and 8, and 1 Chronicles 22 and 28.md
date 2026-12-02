@@ -1,0 +1,73 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28
+
+## Passages involved
+
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:1–13** — *Should you build me a house for me to dwell in? … He will
+  build a house for my name* (stored WEB)
+- **1 Kings 5:3–5** *(not yet ingested; WEB checked)* — Solomon to Hiram: *David my father could not build a house for
+  the name of Yahweh his God because of the wars which were around him on every side*
+- **1 Kings 8:17–19** *(not yet ingested; WEB checked)* — Solomon at the dedication: *you did well that it was in your
+  heart. Nevertheless, you shall not build the house*
+- **1 Chronicles 22:7–10** *(not yet ingested; WEB checked)* — David to Solomon: *You have shed blood abundantly, and have
+  made great wars. You shall not build a house to my name*
+- **1 Chronicles 28:2–7** *(not yet ingested; WEB checked)* — David to the assembly: *because you are a man of war, and
+  have shed blood*
+- **Acts 7:46–50** *(not yet ingested; WEB checked)* — Stephen: *But Solomon built him a house. However, the Most High
+  doesn't dwell in temples made with hands*
+
+## Analysis
+
+**Five accounts, four reasons.** Every text agrees on the facts: David wanted to build, he did not, and his son did. The
+reasons differ.
+
+| Text | Speaker | The reason given |
+|---|---|---|
+| 2 Samuel 7:5–7, 13 | Yahweh, through Nathan | Yahweh never asked for a house; he has always moved in a tent; the son will build it |
+| 1 Kings 5:3 | Solomon | *the wars which were around him on every side, until Yahweh put his enemies under the soles of his feet* |
+| 1 Kings 8:18–19 | Solomon, quoting Yahweh | none; *you did well that it was in your heart. Nevertheless, you shall not build the house* |
+| 1 Chronicles 22:8 | David, quoting Yahweh | *You have shed blood abundantly … because you have shed much blood on the earth in my sight* |
+| 1 Chronicles 28:3 | David, quoting God | *because you are a man of war, and have shed blood* |
+
+**Samuel gives no fault.** In 2 Samuel 7 nothing is said against David. The objection is to the idea, not the man:
+*did I say a word … Why have you not built me a house of cedar?* (7:7). The oracle then turns the question round, so
+that Yahweh builds David a house (7:11) and David's son builds the house for the name (7:13). No war and no bloodshed is
+mentioned as a disqualification; the wars David has fought are given as Yahweh's gift, *I … have cut off all your enemies
+from before you* (7:9).
+
+**Kings gives circumstance.** Solomon tells Hiram it was a matter of time: David was at war, and *now Yahweh my God has
+given me rest on every side* (1 Kings 5:4, WEB checked). This stands against 2 Samuel 7:1, which says that Yahweh *had
+given him rest from all his enemies all around* before David spoke. At the dedication Solomon gives no reason at all and
+adds Yahweh's approval of the intention (8:18).
+
+**Chronicles gives blood.** In David's own two retellings the reason is moral or ritual: he has *shed blood*. His son
+will be *a man of peace* (*ʾîš mənûḥâ*, *a man of rest*), whose name *Solomon* the text links to *peace and quietness*
+(*šālôm wāšeqeṭ*, 22:9, WEB; *šəlōmōh* and *šālôm* stand side by side in the verse, WLC). Chronicles also
+places rest with Solomon rather than David (22:9), where Samuel placed it with David (7:1, 11).
+
+**Flagged, not resolved.** The texts are not easily made one. 2 Samuel 7:1 says David had rest; 1 Kings 5:3–4 says
+he had wars, and Solomon has the rest. 2 Samuel 7 gives no fault in David; 1 Chronicles 22:8 and 28:3 give bloodshed.
+The wiki records all of them and their speakers: Yahweh through Nathan in Samuel; Solomon in Kings; David quoting Yahweh
+in Chronicles, a word the Chronicles text reports as said to him but which 2 Samuel 7 does not contain.
+
+**Stephen's reading.** Acts 7:46–50 tells it in one sentence each, David asking *to find a habitation for the God of
+Jacob* and *Solomon built him a house*, and then quotes Isaiah 66:1–2, *What kind of house will you build me?* (WEB
+checked). The question is close in form to Nathan's *Should you build me a house?*; the wiki notes the likeness and does
+not claim Acts has 2 Samuel 7 in view.
+
+## Significance
+
+The thread shows the same event explained three ways: by the initiative of God (Samuel), by the circumstances of war
+(Kings), and by the character of the warrior (Chronicles). None of them denies that the son will build. See
+[[Yahweh's Covenant with David]], [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]],
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]], [[The Dwelling of God]], [[David]],
+and [[Solomon]].
+
+Sources: stored WEB 2 Samuel 7:1–17. WEB 1 Kings 5:3–5; 8:15–20; 1 Chronicles 22:7–10; 28:2–7; Acts 7:44–50 checked at
+bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
+morphhb), files `2Sam`, `1Kgs`, and `1Chr`, checked 2026-12-01 for the rest formula (*hēnîaḥ* with *ʾōyēḇ*) and 1 Chronicles 22:9. The text of Isaiah 66:1–2 is
+recalled, not checked.

@@ -24,7 +24,7 @@ tags: [connection]
   copy of the law beside him.
 - **1 Samuel 8:4–22** — Israel asks for a king *"like all the nations"*, and is told the request is a
   rejection of God's own kingship, and is granted it anyway.
-- **2 Samuel 7:8–17** — the promise landed on David: a house, a throne, and a kingdom *forever*.
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:8–17** — the promise landed on David: a house, a throne, and a kingdom *forever*.
 - **Psalm 72:11, 17** — a king before whom *"all kings shall fall down"*, in a psalm that ends by
   quoting the promise to Abraham.
 - **Matthew 1:1; Luke 1:32–33; Revelation 21:24** — the genealogy that begins *"the son of David, the

@@ -37,6 +37,8 @@ tags: [connection]
 - **Proverbs 29:15, 17** — *"The rod of correction gives wisdom, but a child left to himself causes
   shame to his mother."* … *"Correct your son, and he will give you peace; yes, he will bring delight
   to your soul."* — [[Where There Is No Vision]]
+- **2 Samuel 7:14** — *I will be his father, and he will be my son. If he commits iniquity, I will chasten him
+  with the rod of men* — [[Yahweh's Covenant with David]]
 - **Job 5:17** — Eliphaz: *"Behold, happy is the man whom God corrects. Therefore do not despise the
   chastening of the Almighty."* — [[Eliphaz's First Speech]]
 - **Hebrews 12:5–11** — cites Proverbs 3:11–12 and applies it to believers' hardship as God's
@@ -142,3 +144,14 @@ source-language claim.
 The thread shows Proverbs treating discipline as the shape love takes in a household, and the book
 of Job showing the limit of that teaching when it is turned into an explanation of suffering. See
 [[Love]], [[Law and Obedience]], [[Wisdom]], [[Suffering]], and [[Retribution]].
+
+### The rod of men — 2 Samuel 7:14
+
+Nathan's oracle applies the father's correction to a king. *ʾĂnî ʾehyeh-lô ləʾāḇ wəhûʾ yihyeh-lî ləḇēn ʾăšer
+bəhaʿăwōṯô wəhōḵaḥtîw bəšēḇeṭ ʾănāšîm* (WLC): *I will be his father, and he will be my son. If he commits iniquity, I
+will chasten him with the rod of men*. *Hôḵîaḥ* is the verb of Proverbs 3:12, *as a father reproves the son*, and
+*šēḇeṭ* the *rod* of 13:24 (WLC). The correction has a limit: *but my loving kindness will not depart from him* (7:15).
+Proverbs 3:12 grounds the father's reproof in love; 2 Samuel 7:14–15 sets it inside a promise that will not be
+withdrawn. Chronicles leaves the discipline clause out of its parallel (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:14–15;
+Proverbs 3:12; 13:24. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and `Prov`, 2026-12-01.

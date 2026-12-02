@@ -218,6 +218,24 @@ sons of Michal* at 21:8. See [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chron
 [[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]], and
 [[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]].
 
+[[Yahweh's Covenant with David]] (7:1–17) turns from Yahweh's house to David's. *When the king lived in his house, and Yahweh had given him
+rest from all his enemies all around* (7:1), Deuteronomy's condition for the place of the name (Deuteronomy 12:10–11),
+he tells [[Nathan (prophet)]], who has not appeared before, *I dwell in a house of cedar, but God's ark dwells within
+curtains* (7:2). Nathan answers *Go, do all that is in your heart; for Yahweh is with you* (7:3), and that night Yahweh's
+word reverses him: *Should you build me a house for me to dwell in?* Yahweh has *moved around in a tent and in a
+tabernacle* since Egypt and never asked for a house of cedar (7:5–7). He took David *from following the sheep*, will make
+him *a great name*, will plant Israel in its place, and *Yahweh will make you a house* (7:8–11). David's offspring, *who
+will proceed out of your body* (Abram's promise, Genesis 15:4), will build *a house for my name*; *I will be his father,
+and he will be my son*; if he sins he will be chastened *with the rod of men*, but *my loving kindness will not depart from
+him, as I took it from Saul*; *Your house and your kingdom will be made sure forever* (7:12–16). The word *covenant* is
+not used; 23:5 and Psalm 89 use it. Chronicles drops the rest clause and the rod, and ends with the son set *in my house
+and in my kingdom* (1 Chronicles 17); Kings and Chronicles give wars and bloodshed as the reason David did not build.
+See [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]],
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], and
+[[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -251,7 +269,7 @@ merge, or reorder them freely.
 - [x] [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25
 - [x] [[Uzzah and the Ark]] — 2 Samuel 6:1–11
 - [x] [[The Ark Brought to the City of David]] — 2 Samuel 6:12–23
-- [ ] Yahweh's Covenant with David — 2 Samuel 7:1–17
+- [x] [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17
 - [ ] David's Prayer Before Yahweh — 2 Samuel 7:18–29
 - [ ] David's Victories and Officials — 2 Samuel 8:1–18
 - [ ] David's Kindness to Mephibosheth — 2 Samuel 9:1–13
@@ -306,7 +324,8 @@ merge, or reorder them freely.
 - [[Vengeance]] — *for the blood of Asahel his brother* (3:27, 30)
 - [[Curse]] — David's curse on the house of Joab (3:29)
 - [[Righteousness]] — *wicked men have slain a righteous person in his own house on his bed* (4:11)
-- [[Covenant]] — *king David made a covenant with them in Hebron before Yahweh* (5:3)
+- [[Covenant]] — *king David made a covenant with them in Hebron before Yahweh* (5:3); the promise of a house, an heir, and a throne
+  *forever* (7:11–16), not called a covenant until 23:5
 - [[Call and Election]] — *Yahweh said to you, 'You will be shepherd of my people Israel'* (5:2)
 - [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4); *the blind and the lame* (5:6, 8)
 - [[City and Civilization]] — the stronghold of Zion named *David's city* and built *from Millo and inward* (5:7–9)
@@ -314,6 +333,11 @@ merge, or reorder them freely.
 - [[Idolatry]] — the Philistines' idols left at Baal Perazim and carried off (5:21)
 - [[Names and Naming]] — *Therefore he called the name of that place Baal Perazim* (5:20)
 - [[Law and Obedience]] — *David did so, as Yahweh commanded him* (5:25)
+- [[The Dwelling of God]] — *Should you build me a house for me to dwell in?*; *a tent and a tabernacle*; *a house for my
+  name* (7:5–7, 13)
+- [[Adoption]] — *I will be his father, and he will be my son* (7:14)
+- [[Prophecy and Vision]] — Nathan's first answer reversed by the night word; *according to all this vision* (7:3–4, 17)
+- [[Walking with God]] — *In all places in which I have walked with all the children of Israel* (7:7)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel
@@ -334,10 +358,12 @@ merge, or reorder them freely.
 - [[Mephibosheth (son of Jonathan)]] — Jonathan's son, lame from the age of five (4:4)
 - [[The Jebusites]] — *the inhabitants of the land*, who hold Jerusalem until David takes it (5:6–8)
 - [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build David's house (5:11)
-- [[Solomon]] and [[Nathan (son of David)]] — among the eleven sons born in Jerusalem (5:14)
+- [[Solomon]] and [[Nathan (son of David)]] — among the eleven sons born in Jerusalem (5:14); Solomon the unnamed heir of
+  Nathan's oracle (7:12–15)
 - [[The Philistines]] — come up twice to the valley of Rephaim and are struck twice (5:17–25)
 - [[Michal]] — *the daughter of Saul*, who despises David from the window and has no child (6:16–23)
 - [[Obed-Edom (the Gittite)]] — whose house Yahweh blesses *because of God's ark* (6:10–12)
+- [[Nathan (prophet)]] — *Go, do all that is in your heart*; brings Yahweh's word of a house (7:2–17)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -360,3 +386,4 @@ merge, or reorder them freely.
 - [[Baal Perazim]] — *lord of breaches*, named by David for his first victory as king (5:20)
 - [[Geba]] and [[Gezer]] — the ends of the second pursuit (5:25)
 - [[Zion]] — *David's city*, which the ark enters at last, into *the tent that David had pitched for it* (6:12–17)
+- [[Egypt]] — *since the day that I brought the children of Israel up out of Egypt* (7:6)

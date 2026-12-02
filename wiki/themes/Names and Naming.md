@@ -535,7 +535,16 @@ because *Yahweh had broken out against Uzzah* (6:8; *pāraṣ … pereṣ*, WLC)
 [[Uzzah and the Ark]] and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB 2 Samuel 5:20;
 6:8.
 
+### *A great name* and *a house for my name* — 2 Samuel 7:9, 13
+
+*I will make you a great name, like the name of the great ones who are in the earth* (7:9): *wəʿāśiṯî ləḵā šēm gāḏôl*,
+Babel's verb, *naʿăśeh-lānû šēm* (Genesis 11:4), with Yahweh as the maker, and Abram's promise, *I will make your name
+great* (12:2) (WLC). Four verses later the son *will build a house for my name* (7:13), the name of Yahweh at the place
+(Deuteronomy 12:5, 11). David's name and Yahweh's name are both in the oracle, one made great and one housed. See
+[[Yahweh's Covenant with David]] and [[A Name for Ourselves and a Great Name]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 11:4; 12:2. Hebrew WLC, 2026-12-01.
+
 ## Key passages
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:9, 13; *a great name*; *a house for my name*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:8; *he called that place Perez Uzzah, to this day*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Therefore he called the name of that place Baal Perazim*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Chileab*, called *Daniel* in 1 Chronicles 3:1.

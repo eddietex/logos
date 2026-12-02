@@ -6,6 +6,22 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Should you build me a house for me to dwell in?* — 2 Samuel 7:1–17
+
+David contrasts his *house of cedar* with *God's ark … within curtains* (7:2), using *yərîʿâ*, the tabernacle's word
+(Exodus 26:1–13, WLC). Yahweh answers that he has not *dwelt* in a house since Egypt, but has been *walking about in a
+tent and in a tabernacle* (*miṯhallēḵ bəʾōhel ûḇəmiškān*, 7:6), the verb of Leviticus 26:12 and Deuteronomy 23:14, and
+that he never asked anyone to build him *a house of cedar* (7:7). The oracle declines a house *for me to dwell in*
+(*ləšiḇtî*, 7:5) and grants one *for my name* (*lišmî*, 7:13), Deuteronomy's language for the place (Deuteronomy 12:5,
+11); it does not say how the two differ. The house it promises first is David's, not Yahweh's (7:11). Moses' song had
+Yahweh plant his people in *the place … which you have made for yourself to dwell in* (Exodus 15:17); Nathan's oracle
+has the planting (7:10) without the dwelling. See [[Yahweh's Covenant with David]],
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]], and
+[[The Tent Outside the Camp and the Promised Dwelling]].
+
+Source: stored WEB 2 Samuel 7:1–17; Exodus 15:17; 26:1–13; Leviticus 26:12; Deuteronomy 12:5, 11; 23:14. Hebrew WLC (OpenScriptures morphhb),
+2026-12-01.
+
 ### In the middle of the tent — 2 Samuel 6:17
 
 *They brought in Yahweh's ark, and set it in its place, in the middle of the tent that David had pitched for it* (6:17),
@@ -742,6 +758,7 @@ The basket goes *"to the place which Yahweh your God shall choose, to cause his 
 by side and does not reconcile them. See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:2, 15.
 
 ## Key passages
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:2–7, 13; *God's ark dwells within curtains*; *Should you build me a house?*; *a tent and a tabernacle*; *a house for my name*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:17; the ark set *in the middle of the tent that David had pitched for it*, in David's city.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2–11; the ark brought out of Abinadab's house, kept out of David's city, and lodged with Obed-Edom.
 - [[David at Nob]] — 1 Samuel 21:6–7, 9; the sanctuary at Nob with show bread *before Yahweh*, the ephod, and Doeg *detained before Yahweh*.

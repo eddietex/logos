@@ -291,8 +291,19 @@ See [[The Law for the King]]. Source: stored WEB Deuteronomy 17:14–20.
 
 *The king walks before you … I have walked before you from my youth to this day*, the Hithpael of *hālaḵ* for both (12:2, WLC). The verb that described walking *before* Yahweh is used here of leaders walking before the people; the man of God had used it of a priestly house that would *walk before me* (2:30, 35). See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
+### God walking with his people — 2 Samuel 7:6–7
+
+Here the walking is Yahweh's. *I have not lived in a house … but have moved around in a tent and in a tabernacle. In all
+places in which I have walked with all the children of Israel* (7:6–7): *miṯhallēḵ*, *hiṯhallaḵtî* (WLC), the hithpael
+used of Yahweh *walking in the garden* (Genesis 3:8), of *I will walk among you, and will be your God* (Leviticus 26:12),
+and of *Yahweh your God walks in the middle of your camp* (Deuteronomy 23:14). A search of the WLC files checked found no
+other verse with Yahweh as its subject, apart from the Chronicles parallel. The reason Yahweh gives for not needing a house
+is that he has been walking with Israel. See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 3:8; Leviticus 26:12; Deuteronomy 23:14. Hebrew WLC,
+2026-12-01.
+
 ## Key passages
 
+- [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:30, 35; *walk before me forever* withdrawn; *walk before my anointed*.
 - [[Another Generation Arose]] — Judges 2:17, 22; *the way in which their fathers walked*.
 - [[The Word Is Near and the Choice Is Life]] — Deuteronomy 30:11–20.
