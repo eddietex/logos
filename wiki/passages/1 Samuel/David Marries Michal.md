@@ -111,7 +111,8 @@ Philistines (25); four verses later the king's enemy is the king.
   [[Jonathan Speaks for David]]).
 - **Who am I.** *Mî ʾānōḵî ûmî ḥayyay* (18, WLC). *Mî ʾānōḵî* occurs in the files checked only at Exodus 3:11, Moses
   at the bush, *Who am I, that I should go to Pharaoh*; here; and at 2 Samuel 7:18, David before Yahweh, *Who am I,
-  Lord Yahweh, and what is my house* (WLC; paraphrased; no 2 Samuel WEB stored). Saul's own answer to Samuel was the
+  Lord Yahweh, and what is my house* (stored WEB; see
+  [[David's Prayer Before Yahweh]]). Saul's own answer to Samuel was the
   same in substance, *Am I not a Benjamite, of the smallest of the tribes* (9:21, stored WEB). Here the question is put
   to a king, not to God, and the call it answers is a marriage. See [[Who Am I - The Objections of the Called]].
 - **Son-in-law.** *Ḥāṯān lammeleḵ* (18) and the verb *hiṯḥattēn*, *become son-in-law* (21, 22, 23, 26, 27, WLC;
@@ -254,6 +255,7 @@ is the plan David will carry out against Uriah (2 Samuel 11:14–17, recalled, n
 - 1 Samuel 25:44 ([[David, Nabal, and Abigail]]); 2 Samuel 3:13–16; 6:16–23 (not yet ingested) — Michal after the marriage
 - 2 Samuel 12:1–4 — *the poor man* of Nathan's parable (not yet ingested)
 - 2 Samuel 21:8 — Adriel's sons, and the Merab/Michal reading (not yet ingested)
+- [[David's Prayer Before Yahweh]] (2 Samuel 7:18) — *Who am I, Lord Yahweh, and what is my house*
 
 ## Notes
 

@@ -369,8 +369,19 @@ and [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.1
 28:10; 1 Samuel 4:4; 2 Samuel 6:2, 7. WEB 2 Kings 19:15 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### *Lord Yahweh*, seven times — 2 Samuel 7:18–29
+
+David addresses Yahweh as *ʾăḏōnāy yhwh*, *Lord Yahweh*, seven times in twelve verses (7:18, 19 twice, 20, 22, 28, 29),
+and also as *Yahweh God* (7:22, 25) and *Yahweh of Armies, the God of Israel* (7:27). The petition asks that the name
+itself be the saying: *Let your name be magnified forever, saying, 'Yahweh of Armies is God over Israel'* (7:26). In the
+WLC files checked from Genesis through 2 Chronicles, *ʾăḏōnāy yhwh* occurs seventeen times, first in Abram's mouth
+(Genesis 15:2, 8), and the Chronicles parallel has none of David's seven (1 Chronicles 17:16–27). See
+[[David's Prayer Before Yahweh]] and [[Lord Yahweh - The Address of Abram, Moses, and David]]. Source: stored WEB
+Genesis 15:2, 8; 2 Samuel 7:18–29. WEB 1 Chronicles 17:16–27 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
 
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *Lord Yahweh* seven times; *Yahweh God*; *Let your name be magnified forever, saying, 'Yahweh of Armies is God over Israel'*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2; *called by the Name, even the name of Yahweh of Armies who sits above the cherubim*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Baal Perazim*, a *baʿal* name for Yahweh's breach; *God* for
   *Yahweh* in Chronicles.

@@ -1,0 +1,56 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27
+
+## Passages involved
+
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:12–16**; *I will set up your offspring … Your house and your kingdom
+  will be made sure forever before you*
+- [[David's Prayer Before Yahweh]] — **2 Samuel 7:25–29**; *the word that you have spoken concerning your servant, and
+  concerning his house, confirm it forever, and do as you have spoken*
+- **1 Chronicles 17:23–27** *(not yet ingested; WEB checked)* — *let the word … be established forever*
+- **1 Kings 8:24–26** *(not yet ingested; WEB checked)* — Solomon: *please let your word be verified, which you spoke to
+  your servant David my father*
+
+## Analysis
+
+**A prayer made of the promise.** David's petition asks for nothing the oracle did not already say. It quotes the oracle
+back: *the word that you have spoken … do as you have spoken* (7:25); *I will build you a house* (7:27); *you have
+promised this good thing to your servant* (7:28); *for you, Lord Yahweh, have spoken it* (7:29). *Dibbartā*, *you have
+spoken*, three times (7:25 twice, 29; WLC), with *watəḏabbēr* at 7:19 and 7:28.
+
+**The verbs of making sure.** Each version uses a verb from the oracle.
+
+| | the petition | the verb | from |
+|---|---|---|---|
+| 2 Samuel 7:25 | *confirm it forever* | *hāqēm*, *raise up* | *I will set up* (*wahăqîmōṯî*) *your offspring* (7:12) |
+| 2 Samuel 7:26 | *the house of your servant David will be established* | *nāḵôn* | *Your throne will be established* (*nāḵôn*, 7:16) |
+| 1 Chronicles 17:23–24 | *be established … Let your name be established* | *yēʾāmēn*, *be made sure* | *will be made sure* (*neʾman*, 2 Samuel 7:16) |
+| 1 Kings 8:26 | *please let your word be verified* | *yēʾāmen nāʾ* | the same |
+
+(WLC.) David asks Yahweh to *raise up* the word as Yahweh promised to raise up the son. Chronicles and Solomon ask that
+it be *made sure*, *ʾāman*, the word of *a sure house* (1 Samuel 2:35; 25:28) and of 2 Samuel 7:16, which Chronicles'
+own oracle did not use (1 Chronicles 17:14).
+
+**What Solomon adds.** Solomon's prayer gives thanks first, *you spoke with your mouth, and have fulfilled it with your
+hand, as it is today* (1 Kings 8:24), and then asks for the rest, quoting the promise in a conditional form: *There shall
+not fail from you a man in my sight to sit on the throne of Israel, if only your children take heed to their way*
+(8:25) (WEB checked). David's prayer has no *if*; neither does the oracle it answers, beyond the rod for a son who sins
+(2 Samuel 7:14). See [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+
+**Asking and having.** Samuel's David ends asking, *let it please you to bless* (7:29). Chronicles' David ends with the
+thing given, *you, Yahweh, have blessed, and it is blessed forever* (1 Chronicles 17:27). Solomon, a generation on, has
+seen part of it done and asks for the rest. See
+[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]].
+
+## Significance
+
+The prayers that answer the promise to David are built out of its own words. They do not bargain or add; they ask
+Yahweh to do what he said, in the verbs he used, and the later the prayer, the more of the promise it can count as kept.
+
+Sources: stored WEB 1 Samuel 2:35; 25:28; 2 Samuel 7:12–16, 18–29. WEB 1 Chronicles 17:14, 23–27; 1 Kings 8:24–26
+checked at bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex
+(OpenScriptures morphhb), files `1Sam`, `2Sam`, `1Kgs`, and `1Chr`, checked 2026-12-01.

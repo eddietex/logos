@@ -403,6 +403,7 @@ which makes this verse a report of a practice rather than a law establishing one
   are the Torah's only two niphals of *nāṣal* (WLC, morphhb).
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:8–9, 17; Gideon breaks down Penuel's tower. See
   [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]].
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:19; *This was yet a small thing in your eyes*, *wattiqṭan*, the verb of Jacob's *I am not worthy* (*qāṭōntî*, 32:10), elsewhere only in the Chronicles parallel in the Hebrew files checked.
 
 ## Notes
 

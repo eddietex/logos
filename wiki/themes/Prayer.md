@@ -573,7 +573,21 @@ ephod is named. See [[David Defeats the Philistines in the Valley of Rephaim]] a
 [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB 1 Samuel 14:37;
 2 Samuel 5:19–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *This prayer* — 2 Samuel 7:18–29
+
+*Then David the king went in, and sat before Yahweh* (7:18). After the inquiries of Hebron and Rephaim, which asked
+Yahweh what to do, David's first recorded prayer of his own asks nothing new. It opens on himself, *Who am I, Lord
+Yahweh, and what is my house?*, turns to Yahweh and Israel, *there is no one like you … What one nation in the earth is
+like your people* (7:22–23), and ends in petition made of the promise's own words: *the word that you have spoken …
+confirm it forever, and do as you have spoken* (7:25); *let it please you to bless the house of your servant* (7:29). He
+calls it *this prayer*, *hattəp̄illâ hazzōʾṯ* (7:27), the first occurrence of the noun in the Bible's order in the WLC
+files checked; the next is Solomon's at the dedication (1 Kings 8:28). The posture is sitting, which the text names and
+does not explain. See [[David's Prayer Before Yahweh]] and
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]]. Source: stored WEB
+2 Samuel 7:18–29. WEB 1 Kings 8:28 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *sat before Yahweh*; *your servant has found in his heart to pray this prayer*, the first *təp̄illâ*; petition made of the promise's words.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:19, 23; *Shall I go up against the Philistines?*; *Go up*, then *You shall
   not go up*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15; Saul inquires of Yahweh and receives no answer *by dreams, by

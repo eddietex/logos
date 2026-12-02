@@ -236,6 +236,24 @@ See [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]],
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], and
 [[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]].
 
+[[David's Prayer Before Yahweh]] (7:18–29) is David's answer, given not to Nathan but to Yahweh. *David the king went in, and
+sat before Yahweh* (7:18), the king who *lived in his house* (7:1) now seated before the God who asked no house. He asks
+*Who am I, Lord Yahweh, and what is my house, that you have brought me this far?*, the question he once put to Saul
+(1 Samuel 18:18) and Moses to God at the bush (Exodus 3:11). *Lord Yahweh*, *ʾăḏōnāy yhwh*, comes seven times, Abram's
+address in Genesis 15, and David calls himself *your servant* ten times. All Yahweh had done was *a small thing in your
+eyes* (7:19); it was done *for your word's sake, and according to your own heart* (7:21). Then praise, in Moses' words:
+*there is no one like you, neither is there any God besides you*; *What one nation in the earth is like your people …
+whom God went to redeem to himself for a people … out of Egypt*; *you, Yahweh, became their God* (7:22–24; Deuteronomy
+4:7, 34–35; 33:29). The petition asks only for what was promised: *confirm it forever, and do as you have spoken*; *Let
+your name be magnified forever*; *let it please you to bless the house of your servant* (7:25–29). He quotes the promise
+as *I will build you a house* (7:27), with *build* for the oracle's *make*, and calls his words *this prayer*, the first
+*təp̄illâ* in the Hebrew files checked. Chronicles ends the same prayer with the blessing given, *you, Yahweh, have
+blessed, and it is blessed forever* (1 Chronicles 17:27); Samuel ends asking. See
+[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]],
+[[Lord Yahweh - The Address of Abram, Moses, and David]],
+[[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]], and
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -270,7 +288,7 @@ merge, or reorder them freely.
 - [x] [[Uzzah and the Ark]] — 2 Samuel 6:1–11
 - [x] [[The Ark Brought to the City of David]] — 2 Samuel 6:12–23
 - [x] [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17
-- [ ] David's Prayer Before Yahweh — 2 Samuel 7:18–29
+- [x] [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29
 - [ ] David's Victories and Officials — 2 Samuel 8:1–18
 - [ ] David's Kindness to Mephibosheth — 2 Samuel 9:1–13
 - [ ] The War with Ammon and Aram — 2 Samuel 10:1–19
@@ -312,7 +330,7 @@ merge, or reorder them freely.
 - [[Priesthood]] — the king *girded with a linen ephod*, offering and blessing (6:14, 17–18)
 - [[Barrenness]] — *Michal the daughter of Saul had no child to the day of her death* (6:23)
 - [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1); two inquiries in the valley of Rephaim, and two
-  different answers (5:19, 23)
+  different answers (5:19, 23); *your servant has found in his heart to pray this prayer* (7:27)
 - [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6)
 - [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
 - [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31); the Philistines
@@ -329,7 +347,7 @@ merge, or reorder them freely.
 - [[Call and Election]] — *Yahweh said to you, 'You will be shepherd of my people Israel'* (5:2)
 - [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4); *the blind and the lame* (5:6, 8)
 - [[City and Civilization]] — the stronghold of Zion named *David's city* and built *from Millo and inward* (5:7–9)
-- [[The Names of God]] — *Yahweh, the God of Armies, was with him* (5:10)
+- [[The Names of God]] — *Yahweh, the God of Armies, was with him* (5:10); *Lord Yahweh* seven times in David's prayer (7:18–29)
 - [[Idolatry]] — the Philistines' idols left at Baal Perazim and carried off (5:21)
 - [[Names and Naming]] — *Therefore he called the name of that place Baal Perazim* (5:20)
 - [[Law and Obedience]] — *David did so, as Yahweh commanded him* (5:25)
@@ -338,9 +356,12 @@ merge, or reorder them freely.
 - [[Adoption]] — *I will be his father, and he will be my son* (7:14)
 - [[Prophecy and Vision]] — Nathan's first answer reversed by the night word; *according to all this vision* (7:3–4, 17)
 - [[Walking with God]] — *In all places in which I have walked with all the children of Israel* (7:7)
+- [[Redemption]] — *whom God went to redeem to himself for a people … out of Egypt* (7:23)
+- [[The Nations]] — *What one nation in the earth is like your people*; *the nations and their gods* (7:23)
+- [[Blessing]] — *let it please you to bless the house of your servant* (7:29)
 
 ## Key people
-- [[David]] — king at Hebron, then over all Israel
+- [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
 - [[Saul]] — dead at the opening; his house contests the throne (2–4)
 - [[Jonathan (son of Saul)]] — mourned with his father (1:4–12)
 - [[Amalekite Messenger (at Ziklag)]] — brings the news and the crown; executed (1:2–16)
@@ -386,4 +407,4 @@ merge, or reorder them freely.
 - [[Baal Perazim]] — *lord of breaches*, named by David for his first victory as king (5:20)
 - [[Geba]] and [[Gezer]] — the ends of the second pursuit (5:25)
 - [[Zion]] — *David's city*, which the ark enters at last, into *the tent that David had pitched for it* (6:12–17)
-- [[Egypt]] — *since the day that I brought the children of Israel up out of Egypt* (7:6)
+- [[Egypt]] — *since the day that I brought the children of Israel up out of Egypt* (7:6); *whom you redeemed to yourself out of Egypt* (7:23)

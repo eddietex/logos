@@ -784,7 +784,7 @@ body*, Yahweh's words to Abram (Genesis 15:4, WLC), whose kingdom Yahweh will es
 name, and who will be Yahweh's son, disciplined *with the rod of men* but never put away *as I took it from Saul*;
 *Your house and your kingdom will be made sure forever before you* (7:12–16). Abigail had said *Yahweh will certainly
 make my lord a sure house* (1 Samuel 25:28). Nothing in the oracle is asked of David, and the text does not record what
-he says until he goes in and sits before Yahweh (7:18, not yet ingested). Later texts give other reasons he did not
+he says until he goes in and sits before Yahweh (7:18; see the next section). Later texts give other reasons he did not
 build: wars (1 Kings 5:3) and bloodshed (1 Chronicles 22:8; 28:3). See [[Yahweh's Covenant with David]],
 [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
 [[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]], and
@@ -793,7 +793,28 @@ build: wars (1 Kings 5:3) and bloodshed (1 Chronicles 22:8; 28:3). See [[Yahweh'
 Source: stored WEB Genesis 15:4; 1 Samuel 25:28; 2 Samuel 7:1–18. WEB 1 Kings 5:3; 1 Chronicles 22:8; 28:3 checked at
 bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Who am I, Lord Yahweh?* — 2 Samuel 7:18–29
+
+*David the king went in, and sat before Yahweh* (7:18). His answer to the oracle is a prayer, and the first thing in it
+is the question he asked Saul about a king's daughter, *Who am I … ?* (1 Samuel 18:18), now asked of Yahweh about a
+dynasty: *Who am I, Lord Yahweh, and what is my house, that you have brought me this far?* He addresses Yahweh as *Lord
+Yahweh*, Abram's address in Genesis 15, seven times, and calls himself *your servant* ten times and *David* once, in the
+third person: *What more can David say to you? For you know your servant* (7:20). He gives the reason for all of it as
+Yahweh's own, *for your word's sake, and according to your own heart* (7:21), the phrase of the king Yahweh sought, *a
+man after his own heart* (1 Samuel 13:14). He praises in Moses' words (*no one like you … What one nation … redeem … out
+of Egypt*, 7:22–23; Deuteronomy 4:7, 34–35; 9:26; 33:29), and asks nothing beyond the oracle: *confirm it forever, and
+do as you have spoken* (7:25); *let it please you to bless the house of your servant* (7:29). He makes no vow and says
+nothing more of building. The man who spoke of *a house of cedar* (7:2) quotes the promise as *I will build you a house*
+(7:27). See [[David's Prayer Before Yahweh]], [[Who Am I - The Objections of the Called]],
+[[Lord Yahweh - The Address of Abram, Moses, and David]], and
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]].
+
+Source: stored WEB Deuteronomy 4:7, 34–35; 9:26; 33:29; 1 Samuel 13:14; 18:18; 2 Samuel 7:1–29. WEB 1 Chronicles
+17:16–27 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 7:18–29 — goes in and sits before Yahweh; *Who am I, Lord Yahweh?*; praises Yahweh and Israel in Moses'
+  words; asks Yahweh to *do as you have spoken* and to bless his house forever. [[David's Prayer Before Yahweh]]
 - 2 Samuel 7:1–17 — in his house of cedar with rest from his enemies; tells Nathan the ark is *within curtains*; told by
   Yahweh through Nathan that his son will build the house, and that Yahweh will make David a house, a kingdom, and a
   throne *forever*. [[Yahweh's Covenant with David]]
@@ -905,6 +926,8 @@ bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *sat before Yahweh*; *Who am I, Lord Yahweh*; *your servant* ten
+  times; *confirm it forever, and do as you have spoken*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; *the king*, in a house of cedar; *my servant David*; *I took you from the sheep pen*; *a
   great name*; *Yahweh will make you a house*; *your offspring after you*; *made sure forever*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12–23; *with joy*; *danced before Yahweh with all his might*; *a
@@ -1039,6 +1062,6 @@ bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise
 - [[Covenant]] — the promise of 2 Samuel 7, [[Yahweh's Covenant with David]]
-- [[Prayer]] — the inquiries at Keilah, all answered (23:2, 4, 10–12)
+- [[Prayer]] — the inquiries at Keilah, all answered (23:2, 4, 10–12); the prayer before Yahweh after the promise (2 Samuel 7:18–29)
 - [[Vengeance]] — *may Yahweh avenge me of you; but my hand will not be on you* (24:12)
 - [[Guilt and Conscience]] — *David's heart struck him* (24:5)

@@ -491,6 +491,7 @@ it in every direction.
 - James 2:21–24 — 15:6 quoted for the opposite conclusion, with the binding of Isaac as the works
   that complete the faith.
 - [[A Dry Morsel with Quietness]] — Proverbs 17:2; the wise servant who shares the inheritance, beside Abram's *"one born in my house is my heir"* (15:3).
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; David answers the promise of an heir *who will proceed out of your body* with Abram's *Lord Yahweh*, seven times. See [[Lord Yahweh - The Address of Abram, Moses, and David]].
 
 ## Notes
 

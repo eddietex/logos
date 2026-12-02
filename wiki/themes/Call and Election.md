@@ -438,6 +438,7 @@ reason for passing over Eliab, *Yahweh looks at the heart* (16:7), and none for 
 16:6–13. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:8; *I took you from the sheep pen, from following the sheep, to be prince over my people*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:21; *Yahweh, who chose me above your father, and above all his house, to appoint me prince*.
 - [[David King over All Israel]] — 2 Samuel 5:2; *Yahweh said to you, 'You will be shepherd of my people Israel'*.

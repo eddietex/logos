@@ -21,6 +21,7 @@ tags: [connection]
 - **2 Samuel 23:5** *(not yet ingested; stored WEB)* — *he has made with me an everlasting covenant, ordered in all
   things, and sure*
 - **Isaiah 55:3** *(not yet ingested; WEB checked)* — *an everlasting covenant with you, even the sure mercies of David*
+- [[David's Prayer Before Yahweh]] — **2 Samuel 7:24–29** — *forever* five times; *confirm it forever, and do as you have spoken*
 
 ## Analysis
 
@@ -66,3 +67,14 @@ Sources: stored WEB 2 Samuel 7:14–16; 23:5. WEB Psalm 89:3–4, 19–37; 132:1
 Isaiah 55:3 checked at bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad
 Codex (OpenScriptures morphhb), files `2Sam`, `Ps`, and `Isa`, checked 2026-12-01. Psalm 89:38–39 is recalled, not
 checked.
+
+### The prayer's *forever* — 2 Samuel 7:24–29
+
+David's prayer says *forever* five times (7:24, 25, 26, 29 twice; WLC) and *if* not at all. It asks that the word be
+confirmed *forever* (7:25), the name magnified *forever* (7:26), and the house blessed *forever* (7:29), and it grounds
+the request in Israel established *to be your people forever* (7:24). Solomon's prayer at the dedication, which asks for
+the same thing in the same verb as Chronicles' version (*yēʾāmen*, 1 Kings 8:26; 1 Chronicles 17:23), quotes the promise
+with *if only your children take heed to their way* (1 Kings 8:25, WEB checked). The condition the later texts attach
+is absent from both the oracle's *forever* and the prayer's. See [[David's Prayer Before Yahweh]] and
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]]. Source: stored WEB
+2 Samuel 7:24–29. WEB 1 Kings 8:25–26; 1 Chronicles 17:23 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

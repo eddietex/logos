@@ -1056,6 +1056,7 @@ heir (7:15). See [[Yahweh's Covenant with David]], [[Established King over Israe
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:1–17; 1 Samuel 8:7; Deuteronomy 17:18.
 
 ## Key passages
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:25–29; *the house of your servant David will be established before you*; the king asks only that the promise stand.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the dynastic promise: *I will establish the throne of his kingdom forever*; the king as Yahweh's son.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; the Philistines come up at the news of the anointing; the king goes
   out after Yahweh *has gone out before* him.

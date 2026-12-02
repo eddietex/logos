@@ -771,6 +771,7 @@ Jonathan's son Mephibosheth (2 Samuel 9; 21:7, recalled, not checked). See [[Jon
 
 ## Key passages
 
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:24–29; *to be your people forever; and you, Yahweh, became their God*; the promise to David asked to stand *forever*; still no *bərîṯ*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the promise of a house, an heir, and a throne *forever*; called a covenant in 2 Samuel 23:5 and Psalm 89:3, though not here.
 - [[David King over All Israel]] — 2 Samuel 5:3; *king David made a covenant with them in Hebron before Yahweh*, then the anointing.
 - [[Abner Comes Over to David]] — 2 Samuel 3:12–13, 21; *kāraṯ bərîṯ* three times: Abner's offer, David's acceptance, and the covenant promised with all Israel.

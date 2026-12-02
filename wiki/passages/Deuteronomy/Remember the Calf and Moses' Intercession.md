@@ -85,6 +85,7 @@ destruction as inability or hatred. They remain Yahweh’s people and inheritanc
 - [[The Golden Calf Retold - Deuteronomy 9, Psalm 106, and Acts 7]]
 - [[Taberah Remembered - Numbers 11, Deuteronomy 9, and Psalm 78]]
 - [[Not for Your Righteousness - The Ancestral Oath and the Gift of the Land]]
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *Lord Yahweh … your people … redeemed … out of Egypt*, the words of 9:26 in David's prayer. See [[Lord Yahweh - The Address of Abram, Moses, and David]].
 
 ## Notes
 

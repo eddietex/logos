@@ -476,7 +476,19 @@ and Yahweh delivered them into my hand* (Judges 12:3). See [[Jonathan Speaks for
 [[The Spirit Rushed on Him - Samson, Saul, and David]]. Source: stored WEB Judges 12:3; 15:18; 1 Samuel 11:9, 13;
 19:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *Whom God went to redeem* — 2 Samuel 7:23
+
+David's praise of Israel is a sentence about redemption: *whom God went to redeem to himself for a people … whom you
+redeemed to yourself out of Egypt, from the nations and their gods* (7:23). *Pāḏâ* twice, with Egypt, as in Deuteronomy's
+uses (Deuteronomy 7:8; 9:26; 13:5; 15:15; 24:18; and Exodus 13:15, WLC), and closest to Moses' prayer at the calf, *Lord
+Yahweh, don't destroy your people and your inheritance, that you have redeemed through your greatness, that you have
+brought out of Egypt* (Deuteronomy 9:26). The redemption is the ground of the petition: the people Yahweh redeemed he
+*established … forever* (7:24), and David asks the same for his house. See [[David's Prayer Before Yahweh]] and
+[[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]]. Source: stored WEB
+Exodus 13:15; Deuteronomy 7:8; 9:26; 13:5; 15:15; 24:18; 2 Samuel 7:23–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom God went to redeem to himself for a people … out of Egypt*.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *Yahweh worked a great victory for all Israel*, *tǝšûʿâ*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:48; *delivered Israel out of the hands of those who plundered them*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:45; *the people rescued Jonathan*, *wayyip̄dû*.

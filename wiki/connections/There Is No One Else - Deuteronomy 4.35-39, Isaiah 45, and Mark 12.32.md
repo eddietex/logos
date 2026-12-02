@@ -16,6 +16,7 @@ tags: [connection]
 - Deuteronomy 32:39 — *There is no god with me.* (stored WEB; not yet ingested)
 - Isaiah 45:5–6, 18, 21–22 — *I am Yahweh, and there is no one else.* (WEB, verified via bible-api.com; not yet ingested)
 - Mark 12:29–33 — the scribe's *he is one, and there is none other but he.* (WEB, verified via bible-api.com; not yet ingested)
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:22, 28; *there is no one like you, neither is there any God besides you*; *you are God*.
 
 ## Analysis
 
@@ -76,3 +77,15 @@ The thread shows the first commandment's *no other gods* becoming a confession t
 else*. It runs from Deuteronomy's account of the exodus, through Isaiah's address to the nations, to a
 scribe's conversation with Jesus. Each time the confession is tied to a demand, whether obedience, turning
 to be saved, or love. It belongs with [[The Names of God]] and [[Idolatry]].
+
+### David's prayer — 2 Samuel 7:22, 28
+
+David's praise uses both halves of Moses' confession. *There is no one like you* (*ʾên kāmôḵā*) *neither is there any
+God besides you* (*ʾên ʾĕlōhîm zûlāṯeḵā*), *according to all that we have heard with our ears* (7:22): the *no one
+else besides him* of Deuteronomy 4:35, said to Yahweh instead of about him, and grounded, as Moses grounded it, in what
+Israel heard. *You are God* (*ʾattâ-hûʾ hāʾĕlōhîm*, 7:28) is Moses' *Yahweh is God* (*yhwh hûʾ hāʾĕlōhîm*, 4:35, 39)
+in the second person (WLC). Here the confession is tied to a request rather than a demand: Yahweh, who is unlike any
+god, is asked to do what he has said. Solomon's prayer opens the same way, *there is no God like you, in heaven above,
+or on earth beneath* (1 Kings 8:23, WEB checked). See [[David's Prayer Before Yahweh]] and
+[[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]]. Source: stored WEB
+Deuteronomy 4:35, 39; 2 Samuel 7:22, 28. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

@@ -245,7 +245,7 @@ two traditions differ; the text does not choose.
   name?* (Joshua 7:9, stored WEB; WLC *ləšimḵā haggāḏôl*). See [[The Names of God]].
 - **It has pleased Yahweh to make you a people for himself.** *Hôʾîl YHWH* (22, WLC). *Hôʾîl* elsewhere means
   *undertake, be willing* (Genesis 18:27; Deuteronomy 1:5; Judges 19:6); in 2 Samuel 7:29 David asks Yahweh to
-  *be pleased* to bless his house (lemma 2974). See [[Call and Election]].
+  *be pleased* to bless his house (lemma 2974; [[David's Prayer Before Yahweh]]). See [[Call and Election]].
 - **Far be it from me that I should sin against Yahweh in ceasing to pray for you.** *Ḥālîlâ llî mēḥăṭōʾ
   laYHWH mēḥăḏōl ləhiṯpallēl baʿaḏḵem* (23, WLC). *Ḥālîlâ* is the people's word at Shechem, *Far be it from us that
   we should forsake Yahweh* (Joshua 24:16, stored WEB; WLC). Not praying is called a sin. *Ḥāḏal*, *cease*, is the
@@ -352,6 +352,7 @@ resigns as judge and keeps praying and teaching, and the next chapter brings him
 - Psalm 99:6 — *Samuel among those who call on his name* (WEB checked at bible-api.com; not stored)
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:10) — *the house of Judah followed David*, the phrase of 12:14 —
   [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]
+- [[David's Prayer Before Yahweh]] (2 Samuel 7:23–29) — *for a people*; *let it please you* (*hôʾēl*) *to bless*, after *it has pleased Yahweh to make you a people for himself* (12:22)
 
 ## Notes
 

@@ -544,6 +544,7 @@ great* (12:2) (WLC). Four verses later the son *will build a house for my name* 
 [[Yahweh's Covenant with David]] and [[A Name for Ourselves and a Great Name]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 11:4; 12:2. Hebrew WLC, 2026-12-01.
 
 ## Key passages
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23, 26; *to make himself a name*; *Let your name be magnified forever*, the *great name* of 7:9 turned back to Yahweh.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:9, 13; *a great name*; *a house for my name*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:8; *he called that place Perez Uzzah, to this day*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Therefore he called the name of that place Baal Perazim*.

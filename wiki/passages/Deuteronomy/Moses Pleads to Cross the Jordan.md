@@ -74,7 +74,7 @@ Source: stored WEB, Deuteronomy 3:23–29. Full unit copied verbatim.
 - [[The Sentence and the Presumptuous Ascent]] — Deuteronomy 1:37–38 anticipates exclusion and encouragement of Joshua; 1:45 also reports a refusal to hear.
 - [[The Eastern Inheritance and the Charge to Joshua]] — the preceding encouragement in 3:21–22.
 - [[Joshua Commissioned]] — Numbers 27:12–23.
-
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–22; *Lord Yahweh*, *your servant*, *greatness*, and *no one like you*, as in 3:24. See [[Lord Yahweh - The Address of Abram, Moses, and David]].
 
 ## Notes
 

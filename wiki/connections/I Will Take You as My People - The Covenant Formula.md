@@ -31,6 +31,7 @@ tags: [connection]
 - **2 Corinthians 6:16; Hebrews 8:10; Revelation 21:3** — the formula in the New Testament: the
   church as God's temple, Jeremiah's new covenant quoted, and God dwelling with people in the new
   creation *(not yet ingested; paraphrased)*
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever; and you, Yahweh, became their God*
 
 ## Analysis
 
@@ -76,3 +77,14 @@ wording when its book is ingested.
 - **It ties the exodus to the tabernacle.** Exodus 6:7 and 29:45–46 are the same sentence at two ends
   of the book's story, the first about bringing out and the second about dwelling. See [[Covenant]]
   and [[Call and Election]].
+
+### Told as done — 2 Samuel 7:24
+
+In David's prayer the formula is past: *You established for yourself your people Israel to be your people forever; and
+you, Yahweh, became their God* (*wattəḵônēn ləḵā ʾeṯ-ʿamməḵā yiśrāʾēl ləḵā ləʿām ʿaḏ-ʿôlām wəʾattâ yhwh hāyîṯā lāhem
+lēʾlōhîm*, WLC). Both halves, with *forever* added, and with *established*, *kûn*, the oracle's verb for the son's
+kingdom and throne (7:12, 13, 16). The prayer uses the people's settled standing as the pattern for what it asks for
+David's house: *the house of your servant David will be established before you* (7:26). Nathan's oracle had given the
+formula a filial form for the king, *I will be his father, and he will be my son* (7:14). See [[David's Prayer Before Yahweh]] and
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:12–26.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

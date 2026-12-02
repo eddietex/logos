@@ -19,6 +19,7 @@ tags: [connection]
   a man of the tribe of Benjamin, for forty years. When he had removed him, he raised up David to be their king, to
   whom he also testified, 'I have found David the son of Jesse, a man after my heart, who will do all my will.'*
   WEB checked at bible-api.com, 2026-11-18.
+- [[David's Prayer Before Yahweh]] — **2 Samuel 7:21** — *For your word's sake, and according to your own heart, you have worked all this greatness*
 
 ## Analysis
 
@@ -67,3 +68,12 @@ by his looks (16:12), not his heart. This favours neither reading of *kilḇā�
 Samuel, the heart is first of all what Yahweh *sees*, *yirʾeh … lallēḇāḇ*. Eliab later claims to see David's heart,
 *the naughtiness of your heart*, *rōaʿ ləḇāḇeḵā* (17:28, stored WEB; not yet ingested). Sources: stored WEB 1 Samuel
 9:2; 10:23–24; 16:6–12; 17:28. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
+
+### *According to your own heart* — 2 Samuel 7:21
+
+David's prayer uses the phrase of 13:14 of Yahweh himself: *For your word's sake, and according to your own heart*
+(*ûḵəlibbəḵā*), *you have worked all this greatness* (2 Samuel 7:21; 1 Samuel 13:14 *kilḇāḇô*, WLC). The preposition
+and noun are the same; here the heart is plainly Yahweh's own will, the reason for the promise, set beside *your word*.
+That fits the reading of 13:14 as *a man of Yahweh's own choosing*, and does not decide it: 7:21 speaks of what Yahweh
+did *according to* his heart, not of a man who matches it. Chronicles has *for your servant's sake, and according to
+your own heart* (1 Chronicles 17:19, WEB checked). See [[David's Prayer Before Yahweh]]. Source: stored WEB 1 Samuel 13:14; 2 Samuel 7:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

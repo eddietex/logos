@@ -31319,3 +31319,56 @@ Noticed, not fixed: the Connections Index O-S row for
 cell (*thread Joshua 14:6–15: …*); left for a lint pass.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 7.18-29 — David's Prayer Before Yahweh
+
+Created: passage [[David's Prayer Before Yahweh]]; connections
+[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] (the parallel point by point; Chronicles has
+*Yahweh God* for all seven *Lord Yahweh*, reads *a man of high degree* for *tôraṯ hāʾāḏām*, has *for your servant's sake*
+for *for your word's sake*, drops *their gods*, uses *ʾāman* twice, and ends with the house already blessed),
+[[Lord Yahweh - The Address of Abram, Moses, and David]] (*ʾăḏōnāy yhwh*, lemma 3069, seventeen times in Genesis–2
+Chronicles in the WLC files checked; seven in this prayer; first at Genesis 15:2, 8),
+[[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]], and
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]].
+
+Revised: book [[2 Samuel]] (overview paragraph, box, themes, people, places); person [[David]] (new section, timeline,
+appears-in, themes; stale *not yet ingested* pointer to 7:18 replaced); place [[Egypt]]; themes [[Prayer]],
+[[The Names of God]], [[Redemption]], [[The Nations]], [[Blessing]] (new sections), [[Covenant]], [[Call and Election]],
+[[Names and Naming]], [[Kingship and Empire]] (key passages); connections [[Who Am I - The Objections of the Called]],
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]],
+[[I Will Take You as My People - The Covenant Formula]], [[A Name for Ourselves and a Great Name]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]] (new sections), and
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] (points to the prayer's parallel); passages
+[[Yahweh's Covenant with David]] (stale *not yet ingested* pointer replaced), [[David Marries Michal]] (the *no 2 Samuel
+WEB stored* note corrected), [[Samuel's Farewell Address]], [[The Covenant Between the Pieces]],
+[[Wrestling at the Jabbok]], [[Moses Pleads to Cross the Jordan]], [[Remember the Calf and Moses' Intercession]],
+[[Has Any People Heard God and Lived]], [[Hear the Statutes and Remember Horeb]], and [[Moses Blesses the Tribes]]
+(cross-references). Also updated `wiki/books/index.md` (16 / 43), People Index A-E (one row revised),
+`wiki/places/index.md` (one revised), `wiki/themes/index.md` (nine revised), Connections Index D-H (two revised), I-N
+(two new, three revised), T-Z (two new, two revised), and `wiki/index.md`. Frontmatter totals: 549 passages, 449 people,
+648 places, 88 themes, 1054 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 7:18–29 and the planned title stand. No new person or place pages: the pericope
+names only David, Israel, and Egypt. The parallel connection is titled from the prayer's first words, following
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]. No other passage is titled *David's Prayer Before
+Yahweh*; when 1 Chronicles 17:16–27 is ingested its pericope will need a different title or the `(Book)` qualifier.
+Connection subtypes: `parallel`, `verbal-parallel`, `thread`.
+
+Contradictions flagged, not resolved: Samuel's prayer ends in petition (*let it please you to bless*, 7:29) where
+Chronicles' ends in statement (*you have blessed, and it is blessed forever*, 1 Chronicles 17:27); recorded on the
+parallel page and the passage page.
+
+Recorded, not resolved: where David *went in* (7:18; the tent of 6:17 is the nearest place named); *wəzōʾṯ tôraṯ
+hāʾāḏām* at 7:19 (morphhb lemma 8452, only here in the files checked) against Chronicles' *kəṯôr hāʾāḏām hammaʿălâ*;
+the plural verb with *ʾĕlōhîm* at 7:23 against Chronicles' singular; *nations and their gods* and the plural *lāḵem* at
+7:23 (the passage page notes that *lāḵem* is also Moses' word at Deuteronomy 4:34); *bərîṯ* still absent.
+
+Sources: 2 Samuel 7:18–29 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Chronicles 17:16–27; 29:10–14; 1 Kings 2:26; 8:23–26, 53; 2 Chronicles 2:6; Psalm 44:1; 89:3–4; Nehemiah 9:10;
+Isaiah 63:12 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures morphhb),
+files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Neh`, `Ps`, `Prov`,
+`Isa`, `Jer`, `Ezek`, and `Dan`, checked 2026-12-01; occurrence claims cover those files only. The Masoretic pointing of
+*ʾăḏōnāy yhwh* as *yĕhōwih* to avoid a doubled *ʾăḏōnāy* is recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

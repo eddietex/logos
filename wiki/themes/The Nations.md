@@ -752,7 +752,19 @@ list, without explanation.
 
 See [[Laws for Going to War]]. Source: stored WEB Deuteronomy 20:1–20.
 
+### *What one nation* — 2 Samuel 7:23
+
+*What one nation in the earth is like your people, even like Israel …?* (7:23). David takes Moses' question, *what great
+nation is there, that has a god so near to them* (Deuteronomy 4:7), and *has God tried to go and take a nation for
+himself from among another nation* (4:34), and ends on *the nations and their gods*, *gôyim wēʾlōhāyw*. Chronicles has
+*in driving out nations from before your people* and no gods (1 Chronicles 17:21). Israel is set against the nations
+here not by its king, as in *like all the nations* (1 Samuel 8:5, 20), but by its God. See
+[[David's Prayer Before Yahweh]] and
+[[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]]. Source: stored WEB
+Deuteronomy 4:7, 34; 1 Samuel 8:5, 20; 2 Samuel 7:23. WEB 1 Chronicles 17:21 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *What one nation in the earth is like your people*; *from the nations and their gods*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *What about these Hebrews?*; a Philistine king's *As Yahweh
   lives* and *as an angel of God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–28:2; David's sixteen-month vassalage to Achish, raids on

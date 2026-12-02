@@ -20,6 +20,7 @@ tags: [connection]
 - **Isaiah 56:5** — to the eunuchs, *"an everlasting name that will not be cut off"*.
 - **Philippians 2:6–11** — one who did not consider equality with God something to be grasped, and is
   given *"the name which is above every name"*.
+- [[David's Prayer Before Yahweh]] — **2 Samuel 7:23, 26** — *to make himself a name*; *Let your name be magnified forever*
 
 ## Analysis
 
@@ -96,3 +97,13 @@ It also supplies the standing biblical answer to the ambition itself, which is n
 wrong but that it is not something you can build for yourself. *"What do you have that you didn't
 receive?"* (1 Corinthians 4:7) is the same argument in one line, and Philippians 2 is the same
 argument as a hymn about someone who went the other way down.
+
+### The great name returned — 2 Samuel 7:23, 26
+
+David's prayer answers 7:9 in two places. God went to redeem Israel *to make himself a name* (*lāśûm lô šēm*, 7:23), the
+exodus as Yahweh's own name-making, which Nehemiah 9:10 (*made a name for yourself*) and Isaiah 63:12 (*to make himself
+an everlasting name*) repeat (WEB checked). And David asks *Let your name be magnified forever* (*wəyiḡdal šiməḵā*,
+7:26), with *gāḏal*, the root of the *great name*, *šēm gāḏôl*, he had just been promised (7:9) (WLC). Babel wanted to
+make a name for itself; Yahweh promised David a great one; David asks that Yahweh's be the great one, and his house be
+established beside it. See [[David's Prayer Before Yahweh]]. Source: stored WEB Genesis 11:4; 2 Samuel 7:9, 23, 26. WEB Nehemiah 9:10; Isaiah 63:12
+checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

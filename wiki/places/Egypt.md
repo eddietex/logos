@@ -553,6 +553,7 @@ The king *"shall not multiply horses to himself, nor cause the people to return 
 See [[The Law for the King]]. Source: stored WEB Deuteronomy 17:16.
 
 ## Appears in
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6; *since the day that I brought the children of Israel up out of Egypt*, the start of Yahweh's moving about *in a tent and in a tabernacle*; Chronicles omits the name (1 Chronicles 17:5).
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:11, 13; *an Egyptian*, *a young man of Egypt*, abandoned by his Amalekite master.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; *on the way to Shur, even to the land of Egypt*, the far

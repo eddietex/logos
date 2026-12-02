@@ -88,6 +88,7 @@ Copied verbatim from raw/bible/Deuteronomy.md (WEB).
 - [[The Burning Bush]]
 - [[The Golden Calf]]
 - [[The Song of Moses]]
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *who is like your people*, after *Who is like you, a people saved by Yahweh?* (33:29). See [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
 
 ## Notes
 

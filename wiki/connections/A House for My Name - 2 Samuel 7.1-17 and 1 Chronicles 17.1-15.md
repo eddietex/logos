@@ -10,6 +10,8 @@ tags: [connection]
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:1–17**
 - **1 Chronicles 17:1–15** *(not yet ingested; WEB checked)* — the same oracle, with Chronicles' differences
 - [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]] — the chapter before, compared the same way
+- [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] — David's prayer that follows, compared the same
+  way
 
 ## Analysis
 

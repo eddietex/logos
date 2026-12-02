@@ -689,8 +689,20 @@ the one who feeds the four, *"that Yahweh your God may bless you in all the work
 of two imperatives of *bārak* addressed to Yahweh in Deuteronomy; the other is 33:11 (WLC). See
 [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 14:29; 26:15; 33:11.
 
+### *Let it please you to bless* — 2 Samuel 7:29
+
+The prayer's last verse has *bless* three times: *let it please you to bless the house of your servant … Let the house of
+your servant be blessed forever with your blessing* (7:29; *bārēḵ*, *birḵāṯəḵā*, *yəḇōraḵ*, WLC). *Hôʾîl*, *be pleased*,
+is Samuel's word for Yahweh's choice of Israel, *it has pleased Yahweh to make you a people for himself* (1 Samuel
+12:22). The chapter before ended with David returning *to bless his household* (6:20); here he asks Yahweh to bless his
+house. Chronicles ends with the blessing already given: *you, Yahweh, have blessed, and it is blessed forever*
+(1 Chronicles 17:27). See [[David's Prayer Before Yahweh]] and
+[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]]. Source: stored WEB 1 Samuel 12:22; 2 Samuel
+6:20; 7:29. WEB 1 Chronicles 17:27 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Key passages
 
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:29; *let it please you to bless the house of your servant*; *bless* three times; Chronicles has it already blessed.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12, 18, 20; *because of God's ark*; *blessed the people in the name of Yahweh of Armies*; *returned
   to bless his household*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:11; *Yahweh blessed Obed-Edom and all his house*.

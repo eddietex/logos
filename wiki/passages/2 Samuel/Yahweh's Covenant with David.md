@@ -336,7 +336,7 @@ the kindness stays.
 - [[The Tower of Babel]] (Genesis 11:4) — *let's make a name for ourselves*
 - [[Moses Returns to Egypt]] (Exodus 4:22) — *Israel is my son, my firstborn*
 - [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] — the parallel, point by point
-- 2 Samuel 7:18–29 *(not yet ingested)* — David's prayer: *Who am I, Lord Yahweh, and what is my house?*
+- [[David's Prayer Before Yahweh]] (2 Samuel 7:18–29) — David's answer: *Who am I, Lord Yahweh, and what is my house?*
 - 2 Samuel 8:1 *(not yet ingested)* — *After this, David struck the Philistines*
 - 2 Samuel 23:5 *(not yet ingested)* — *an everlasting covenant*
 - Psalm 89 and Psalm 132 *(not yet ingested)* — the oracle retold as a covenant and an oath

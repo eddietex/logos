@@ -108,6 +108,7 @@ Source: stored WEB, Deuteronomy 4:1–14. Full unit copied verbatim.
 - [[Moses Pleads to Cross the Jordan]] — the preceding unit; Moses will not enter, but teaches for the land.
 - [[Do Not Follow Other Gods]] — Deuteronomy 12:32; the prohibition on adding or taking away,
   repeated before the cases of enticement to other gods.
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *What one nation in the earth is like your people*, after 4:7–8. See [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
 
 ## Notes
 
