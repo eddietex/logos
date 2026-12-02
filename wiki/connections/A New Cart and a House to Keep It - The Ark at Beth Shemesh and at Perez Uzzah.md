@@ -57,3 +57,11 @@ the size of the procession but the blessing on Obed-Edom's house. See [[Holiness
 **Sources.** Stored WEB Numbers 4:15, 20; 7:9; 1 Samuel 6:7–7:2; 2 Samuel 6:3–12. WEB 1 Chronicles 13:7; 15:13, 15
 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01; occurrence
 claims cover the files named on [[Uzzah and the Ark]].
+
+### Where the sequences part — 2 Samuel 6:12–17
+
+The Beth Shemesh sequence ended with the ark in Abinadab's house for twenty years (1 Samuel 7:1–2). The Perez Uzzah
+sequence ends after three months: the blessing on Obed-Edom's house is reported to David, *because of God's ark*, and
+he brings it up, carried this time and not carted, into *the tent that David had pitched for it* (2 Samuel 6:12–17).
+The private house that kept the ark is replaced by a tent in the king's city. See
+[[The Ark Brought to the City of David]]. Source: stored WEB 1 Samuel 7:1–2; 2 Samuel 6:12–17.

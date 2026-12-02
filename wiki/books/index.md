@@ -33,7 +33,7 @@ canonical order below. Edit this list to reprioritize.
 - [x] [[Judges]] — complete (42 / 42 pericopes)
 - [x] [[Ruth]] — complete (8 / 8 pericopes)
 - [x] [[1 Samuel]] — complete (47 / 47 pericopes)
-- [ ] [[2 Samuel]] — in-progress (13 / 43 pericopes)
+- [ ] [[2 Samuel]] — in-progress (14 / 43 pericopes)
 - [ ] [[1 Kings]] — not-started
 - [ ] [[2 Kings]] — not-started
 - [ ] [[1 Chronicles]] — not-started

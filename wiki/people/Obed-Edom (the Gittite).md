@@ -11,8 +11,7 @@ tags: [person]
 
 After Uzzah's death, [[David]] *would not move Yahweh's ark to be with him in David's city; but David carried it aside
 into Obed-Edom the Gittite's house* (6:10). *Yahweh's ark remained in Obed-Edom the Gittite's house three months; and
-Yahweh blessed Obed-Edom and all his house* (6:11). The next verse tells David of it, *because of God's ark* (6:12, not
-yet ingested). Nothing is said of whether he was asked, or what he thought of receiving the ark that had just killed a
+Yahweh blessed Obed-Edom and all his house* (6:11). The next verse tells David of it, *because of God's ark* (6:12). Nothing is said of whether he was asked, or what he thought of receiving the ark that had just killed a
 man. The text gives the blessing only. See [[Uzzah and the Ark]] and
 [[Blessed for His Sake - Laban's House and Potiphar's]].
 
@@ -30,13 +29,25 @@ the text.
 Source: stored WEB 1 Samuel 5:8–9; 2 Samuel 6:10–12; 15:18–19; 21:19; Joshua 21:20–26. WEB 1 Chronicles 13:13–14;
 15:18, 21, 24–25; 16:38; 26:4–8 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Because of God's ark* — 2 Samuel 6:12
+
+*King David was told, "Yahweh has blessed the house of Obed-Edom, and all that belongs to him, because of God's ark." So
+David went and brought up God's ark from the house of Obed-Edom into David's city with joy* (6:12). The blessing on his
+house is the only reason Samuel gives for David's second attempt; Obed-Edom himself does nothing and says nothing, and
+the narrative does not mention him again in Samuel. Chronicles goes on to name an Obed-Edom among the Levites who play
+before the ark and keep its door (1 Chronicles 15:18, 21, 24; 16:5, 38, WEB checked); whether that is this man is
+recorded above, not resolved. See [[The Ark Brought to the City of David]] and
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]].
+
 ## Timeline / key events
 
 - Receives the ark into his house when David turns it aside — 2 Samuel 6:10.
 - Blessed by Yahweh, with all his house, while it stays three months — 2 Samuel 6:11.
+- The blessing reported to David, who brings the ark up from his house — 2 Samuel 6:12.
 
 ## Appears in
 
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:12; *because of God's ark*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:10–11.
 
 ## Related people
@@ -48,3 +59,4 @@ Source: stored WEB 1 Samuel 5:8–9; 2 Samuel 6:10–12; 15:18–19; 21:19; Josh
 
 - [[Blessing]]
 - [[The Dwelling of God]]
+- [[Joy and Enjoyment]]

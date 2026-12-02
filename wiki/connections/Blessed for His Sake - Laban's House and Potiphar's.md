@@ -99,3 +99,12 @@ Abram in the name of God Most High; [[Abimelech (of Abraham's time)]] is told he
 answers with a plea of integrity; Laban divines Yahweh's hand and Potiphar sees it. **Genesis keeps
 giving accurate theology to people outside the covenant line and never explains where they got it.**
 See [[The Nations]].
+
+### *Because of God's ark* — 2 Samuel 6:12
+
+The pattern's next member says its cause aloud: *Yahweh has blessed the house of Obed-Edom, and all that belongs to him,
+because of God's ark* (2 Samuel 6:12), *baʿăḇûr ʾărôn hāʾĕlōhîm* (WLC). Laban's house and Potiphar's were blessed
+*biḡlal*, *for the sake of* Jacob and Joseph (Genesis 30:27; 39:5); Obed-Edom's is blessed *baʿăḇûr*, a synonym, for
+the sake of the ark. Laban learned it by divination and Potiphar's house by the narrator; here the report is carried to
+the king, and it moves him to act. See [[The Ark Brought to the City of David]]. Source: stored WEB Genesis 30:27;
+39:5; 2 Samuel 6:11–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

@@ -50,3 +50,12 @@ Numbers 15:31; 1 Samuel 2:30; 10:27; 17:42; and 2 Samuel 6:16; 12:9, 10 (WLC). T
 birthright; at 17:42 the despiser is Goliath, who sees David's looks and judges by them, against 16:7. See
 [[David Kills Goliath]]. Source: stored WEB Genesis 25:34; Numbers 15:31; 1 Samuel 2:30; 10:27; 16:7; 17:42; Hebrew
 WLC (OpenScriptures morphhb), 2026-11-21.
+
+### 2 Samuel 6:16 ingested
+
+The next *bāzâ* in the list is Michal's: *she despised him in her heart* (2 Samuel 6:16), as the ark comes into David's
+city and he dances before it. Goliath despised David for how he looked (1 Samuel 17:42); Michal despises him for what he
+did and how it looked, *who uncovered himself today in the eyes of the servants of his servants* (6:20). See
+[[The Ark Brought to the City of David]] and
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]]. Source: stored WEB 1 Samuel 17:42; 2 Samuel
+6:16, 20. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

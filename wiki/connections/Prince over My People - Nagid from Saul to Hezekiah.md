@@ -17,8 +17,8 @@ tags: [connection]
   he has spoken concerning you, and has appointed you prince over Israel* (stored WEB)
 - [[David King over All Israel]] — **2 Samuel 5:2** — *You will be shepherd of my people Israel, and you will be prince
   over Israel.* (stored WEB)
-- **2 Samuel 6:21** *(not yet ingested)* — *before Yahweh, who chose me above your father, and above all his house, to
-  appoint me prince over the people of Yahweh, over Israel.* (stored WEB)
+- [[The Ark Brought to the City of David]] — **2 Samuel 6:21** — *before Yahweh, who chose me above your father, and
+  above all his house, to appoint me prince over the people of Yahweh, over Israel.* (stored WEB)
 - **2 Samuel 7:8** *(not yet ingested)* — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* (stored WEB)
 - **1 Kings 1:35; 14:7; 16:2; 2 Kings 20:5** *(not yet ingested)* — Solomon, Jeroboam, Baasha, and Hezekiah (WEB
@@ -84,3 +84,12 @@ Sources: stored WEB 1 Samuel 8:5; 9:16; 10:1; 13:14; 25:30; 2 Samuel 2:4; 5:2–
 Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`,
 `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; occurrence claims cover those files only. The twelve uses of
 *nāḡîḏ* in 1 Chronicles, several of them for temple and army officers, are left out of the table.
+
+### 2 Samuel 6:21 ingested
+
+David's one use of the title for himself is spoken to Saul's daughter, and it names her father: *who chose me above your
+father, and above all his house, to appoint me prince* (6:21). *Bāḥar*, *choose*, is the verb of Samuel's *Do you see
+him whom Yahweh has chosen?* of Saul (1 Samuel 10:24), so the verse sets the two *nāḡîḏ*s side by side and says which
+was chosen *above* the other. *Ləṣawwōṯ*, *to appoint*, *to command*, is the verb of 1 Samuel 13:14, *Yahweh has
+appointed him to be prince over his people*, *wayṣawwēhû* (WLC). See [[The Ark Brought to the City of David]].
+Source: stored WEB 1 Samuel 10:24; 13:14; 2 Samuel 6:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

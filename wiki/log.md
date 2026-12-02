@@ -31175,3 +31175,72 @@ claims cover those files only. The ancient versions' readings at 6:2–3, the sc
 6:3–4, the sense of *šal*, and the alternatives for *Nacon* are recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 6.12-23 — The Ark Brought to the City of David
+
+Unattended run. [[2 Samuel]] was the first `in-progress` book; ingested its fourteenth pericope, 2 Samuel 6:12–23, as
+[[The Ark Brought to the City of David]]: David is told Yahweh has blessed Obed-Edom's house *because of God's ark*
+(*baʿăḇûr*, the word of 5:12) and brings the ark up *with joy* (*bəśimḥâ*, in 1–2 Samuel only here and 1 Samuel 18:6);
+*those who bore* it go six paces and he sacrifices an ox and a fatling (*ṣāʿaḏ*, the verb of Yahweh's march in Judges
+5:4); he dances (*kirkēr*, found only in this chapter) *girded with a linen ephod* (*ḥāḡûr ʾēp̄ôḏ bāḏ*, the boy
+Samuel's phrase, 1 Samuel 2:18); *with shouting, and with the sound of the trumpet* (Psalm 47:5 nearly word for word);
+Michal, *the daughter of Saul* three times and never *David's wife*, *looked out through the window* (*nišqəp̄â bəʿaḏ
+haḥallôn*, Judges 5:28) and *despised him in her heart* (*bāzâ*, Goliath's verb); the ark set in *the tent that David had
+pitched for it*; burnt and peace offerings, the people blessed *in the name of Yahweh of Armies*, bread, *ʾešpār*, and a
+raisin cake to every man and woman; Michal's *How glorious the king of Israel was today, who uncovered himself*, and
+David's *who chose me above your father … I will be yet more vile than this … they will honor me* (*kāḇēḏ*, *bāzâ*,
+*qālal*, the three verbs of 1 Samuel 2:30); *no child to the day of her death*. Book status now `in-progress` (14 / 43).
+
+Created: connections [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]] (the Chronicles parallel: the
+Levites, the ordinance, *seven bulls and seven rams*, the robe of fine linen, *dancing and playing*, the Levites before
+the ark and the tabernacle at Gibeon, and the omission of Michal's words and childlessness),
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]] (*kāḇēḏ*, *bāzâ*, *qālal*: all three in one
+verse only at 1 Samuel 2:30 in the files checked, and across 2 Samuel 6:16–22; David's earlier *light thing*, 1 Samuel
+18:23), and [[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]] (*ʾēp̄ôḏ bāḏ* in its four
+occurrences: Samuel, the priests of Nob, David, and 1 Chronicles 15:27).
+
+Revised: book [[2 Samuel]]; people [[David]], [[Michal]] (new section for 6:16–23; stale *no 2 Samuel WEB stored* notes
+corrected and the *Ahead* pointer removed), [[Obed-Edom (the Gittite)]], [[Saul]], [[Samuel]]; places [[Zion]],
+[[Jerusalem]]; themes [[Joy and Enjoyment]], [[Praise and Song]], [[Sacrifice and Offering]], [[Blessing]],
+[[The Dwelling of God]], [[Priesthood]], [[Seeing and Being Seen]], [[Nakedness and Covering]],
+[[Pride and Self-Exaltation]], [[Call and Election]], [[Barrenness]]; connections
+[[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]] (the full *šāqap̄*–*ḥallôn* set, with 2 Kings
+9:30), [[Let Down Through the Window - Rahab and Michal]],
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]],
+[[Prince over My People - Nagid from Saul to Hezekiah]], [[Ruddy - Esau and David]],
+[[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]],
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]],
+[[Blessed for His Sake - Laban's House and Potiphar's]], and
+[[Lest They Die - The Ark Carried and the Ark Looked Into]]. Stale *not yet ingested* / *recalled* pointers to 2 Samuel
+6:12–23 replaced with links on [[Uzzah and the Ark]], [[Michal Helps David Escape]], [[The Sins of Eli's Sons]],
+[[Saul Kills the Priests of Nob]], and [[Saul's Sacrifice at Gilgal]]. Also updated `wiki/books/index.md`, People Index
+A-E, F-M, N-Z (four rows revised), `wiki/places/index.md` (two revised), `wiki/themes/index.md` (eleven revised),
+Connections Index A-C (one new, one revised), D-H (one new), I-N (three revised), O-S (two revised), T-Z (one new, three
+revised), and `wiki/index.md`. Frontmatter totals: 547 passages, 448 people, 648 places, 88 themes, 1045 connections;
+14 books started, 13 complete.
+
+Judgment calls: the planned boundary 6:12–23 and title stand; 7:1 opens a new scene. No new person or place pages: *the
+tent that David had pitched* is entered on [[Zion]] and [[The Dwelling of God]]; the bearers and the maidservants get no
+pages. The title collision check found no other passage named *The Ark Brought to the City of David*; when 1 Chronicles
+15–16 is ingested, its pericope will need a different title or the `(Book)` qualifier. Connection subtypes: `parallel`,
+`verbal-parallel`.
+
+Contradiction flagged, not resolved: 6:23 (*Michal … had no child to the day of her death*) against 21:8 in the stored
+WEB (*the five sons of Michal the daughter of Saul, whom she bore to Adriel*); both recorded on [[Michal]], the passage
+page, and [[Barrenness]], with the reading *Merab* at 21:8 noted as recalled. [[Michal]]'s earlier text said 2 Samuel
+WEB was not stored; that was true when written and is now corrected.
+
+Recorded, not resolved: what changed between the two attempts (Samuel's blessing report against Chronicles' ordinance);
+once or every six paces; the unnamed bearers; whether *David offered* means he officiated, and what the linen ephod
+signifies on a king; what Michal saw; *ʾešpār* (*dates* here, *a portion of meat* in the WEB of 1 Chronicles 16:3); the
+cause of Michal's childlessness; David's tent and the tabernacle at Gibeon (1 Chronicles 16:39).
+
+Sources: 2 Samuel 6:12–23 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Chronicles 15:1–29; 16:1–8, 37–43; 1 Kings 8:14, 55–56; 12:10; 2 Kings 9:30–32; Psalm 15:4; 47:5; 132:6–8;
+138:6; Isaiah 9:1; 23:9 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and
+`Isa`, checked 2026-12-01; occurrence claims cover those files only. The sense of *kirkēr*, the reading *Merab* at 21:8,
+whether *David offered* means he officiated, and the identification of 1 Chronicles 16:8–36 with Psalms 105, 96, and
+106 are recalled, not checked.
+
+Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.

@@ -73,6 +73,20 @@ Two more windows in the WLC belong beside these. At 1 Samuel 19:12 Michal lets D
 the window*, to escape her father; nothing is watched there, and the scene belongs with Rahab's (Joshua 2:15). At
 2 Samuel 6:16 she is a watcher of the kind this page collects: *Michal the daughter of Saul looked out through the
 window*, *nišqǝp̄â bǝʿaḏ haḥallôn*, the verb and stem of Judges 5:28, saw David dancing, and *despised him in her heart*
-(WLC; paraphrased; no 2 Samuel WEB stored). The Hebrew of these two was read from the Westminster Leningrad Codex
+(stored WEB; WLC). The Hebrew of these two was read from the Westminster Leningrad Codex
 (OpenScriptures morphhb), 2026-11-28, not from Sefaria. See [[Michal Helps David Escape]] and
 [[Let Down Through the Window - Rahab and Michal]].
+
+### 2 Samuel 6:16 ingested
+
+With [[The Ark Brought to the City of David]] ingested, the WLC count can be stated: in the files checked (Genesis
+through 2 Chronicles, Ruth, Psalms, and Isaiah) *šāqap̄* and *ḥallôn* stand in one verse at Genesis 26:8, Judges 5:28,
+2 Samuel 6:16, its parallel 1 Chronicles 15:29, and 2 Kings 9:30, where Jezebel *painted her eyes, and adorned her head,
+and looked out at the window* as Jehu came in at the gate (WEB checked). (1 Kings 6:4's *windows of fixed lattice-work*,
+*ḥallônê šəqup̄îm*, uses a related noun, not the verb.) Michal is the fourth watcher: like Sisera's mother she is a
+woman of the losing house, and like Abimelech of Gerar she sees a man doing what he would not want seen, by her account
+(6:20). Chronicles gives what she saw as *dancing and playing*, *məraqqēḏ ûməśaḥēq* (15:29), the verb *śāḥaq*; at
+Gerar Abimelech saw Isaac *caressing* Rebekah, *məṣaḥēq*, which morphhb tags under the related *ṣāḥaq* (WLC). Each
+window-watcher in the set sees something, and of Michal alone the narrator reports the heart: *she despised him in her
+heart* (6:16). Source: stored WEB Genesis 26:8; Judges 5:28; 2 Samuel 6:16, 20. WEB 1 Chronicles 15:29; 2 Kings 9:30–32
+checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

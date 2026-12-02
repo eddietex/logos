@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Into David's city with joy* — 2 Samuel 6:12
+
+*So David went and brought up God's ark from the house of Obed-Edom into David's city with joy* (6:12), *bəśimḥâ*
+(WLC). The first procession had music and no joy named, and ended in anger and fear (6:5–9); the second has the word,
+and Chronicles keeps it (1 Chronicles 15:25, 16, WEB checked). In the WLC of 1–2 Samuel *bəśimḥâ* occurs only here and
+of the women who came out to meet Saul after Goliath, *with joy, and with instruments of music* (1 Samuel 18:6). The joy
+runs through the dancing, the shouting, and the gift of food to every man and woman (6:14–19), and stops at the door of
+the king's house (6:20). See [[The Ark Brought to the City of David]]. Source: stored WEB 2 Samuel 6:12–23; 1 Samuel 18:6. WEB 1 Chronicles 15:16, 25 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Jabesh glad, and all Israel rejoicing — 1 Samuel 11:9, 15
 
 When the messengers bring the promise of rescue, *they were glad*, *wayyiśmāḥû* (11:9, WLC). After the
@@ -356,6 +365,7 @@ men of Israel rejoiced greatly* (11:15) (WLC). Chapter 17 does not record that j
 18:6–8; 19:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:12; *brought up God's ark … into David's city with joy*.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *You saw it, and rejoiced*, Saul's joy at Elah made evidence.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:9, 15; Jabesh glad; Saul and all Israel *rejoiced greatly* at Gilgal.
 - [[The Song of Hannah]] — 1 Samuel 2:1; *My heart exults in Yahweh … I rejoice in your salvation*.

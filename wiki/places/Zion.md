@@ -43,6 +43,16 @@ dāwiḏ* (WLC): not *could not* but *was not willing*. The city David named for
 ark goes to Obed-Edom's house instead. See [[Uzzah and the Ark]]. Source: stored WEB 2 Samuel 5:9; 6:9–10. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### The ark brought in — 2 Samuel 6:12–17
+
+Three months later David *brought up God's ark from the house of Obed-Edom into David's city with joy* (6:12). *As
+Yahweh's ark came into David's city*, Michal watched from a window (6:16), and *they brought in Yahweh's ark, and set it
+in its place, in the middle of the tent that David had pitched for it* (6:17). The ark is in the city it was refused
+three months earlier, and it is under a tent David pitched, not in the tabernacle and not in a house; Chronicles places
+*Yahweh's tabernacle* *in the high place that was at Gibeon* at the same time (1 Chronicles 16:39, WEB checked). David's
+next words will be about that difference (7:2, not yet ingested). See [[The Ark Brought to the City of David]] and
+[[The Dwelling of God]]. Source: stored WEB 2 Samuel 6:12–17; 7:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Daughters of Zion* — Song of Solomon 3:11
 
 **Its first appearance in the wiki's ingested text was in [[Solomon's Wedding Procession]]**, before Samuel was reached. *"Go
@@ -64,6 +74,8 @@ was not fetched.
 
 ## Appears in
 
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:12, 16–17; *David's city*, into which the ark is
+  brought, and set in the tent David pitched.
 - [[Uzzah and the Ark]] — 2 Samuel 6:10; *David's city*, which David will not let the ark enter.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17; possibly *the stronghold* David goes
   down to.
@@ -82,3 +94,5 @@ was not fetched.
 - David takes the stronghold of Zion from the Jebusites, lives in it, and calls it *David's city* — 2 Samuel 5:7, 9,
   [[David Takes Jerusalem]].
 - David refuses to bring the ark into *David's city* after Uzzah's death — 2 Samuel 6:10, [[Uzzah and the Ark]].
+- The ark brought into *David's city* with joy and set in the tent David pitched — 2 Samuel 6:12–17,
+  [[The Ark Brought to the City of David]].

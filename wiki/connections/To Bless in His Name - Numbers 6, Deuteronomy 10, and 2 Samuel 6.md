@@ -14,7 +14,8 @@ tags: [connection]
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:5; the priests chosen *"to minister to him, and to bless in Yahweh’s
   name"* (stored WEB).
 - 1 Chronicles 23:13 — Aaron and his sons *"to bless in his name, forever."* *(same)*
-- 2 Samuel 6:18 — David *"blessed the people in the name of Yahweh of Armies."* *(same)*
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:18, 20 — David *"blessed the people in the name of Yahweh of
+  Armies"*, and *"returned to bless his household."* (stored WEB)
 - 1 Kings 8:55 — Solomon *"stood, and blessed all the assembly of Israel with a loud voice."* *(same)*
 - 2 Chronicles 30:27 — *"the priests the Levites arose and blessed the people. Their voice was heard."*
   *(same)*
@@ -58,3 +59,14 @@ does not cite Numbers, so any link is only one of form and is not asserted here.
 Blessing starts in Numbers 6 as an act with assigned words and a clear limit: the priest speaks, and
 Yahweh blesses. Later texts widen who speaks but keep that limit. Hebrew from WLC (morphhb); WEB of 1
 Kings 8:56 from bible-api.com; no commentary consulted.
+
+### 2 Samuel 6:18 ingested
+
+The scene is now [[The Ark Brought to the City of David]]. David's blessing comes after he has *finished offering the
+burnt offering and the peace offerings* (6:18), as Aaron's came after the offerings of the eighth day (Leviticus 9:22),
+and it uses the name the narrator gave the ark at the start of the chapter, *Yahweh of Armies* (6:2, 18). Chronicles has
+*in Yahweh's name* (1 Chronicles 16:2, WEB checked). A second blessing follows: *David returned to bless his household*
+(6:20; 1 Chronicles 16:43), which Michal meets at the door. No words are given for either. See also
+[[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]] for the king's priestly dress in the same scene.
+Source: stored WEB Leviticus 9:22; 2 Samuel 6:2, 18, 20. WEB 1 Chronicles 16:2, 43 checked at bible-api.com,
+2026-12-01.

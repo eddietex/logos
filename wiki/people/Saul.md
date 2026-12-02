@@ -829,8 +829,12 @@ Hebrew WLC, 2026-12-01.
 
 - His son Ishbosheth murdered and the killers executed; the head presented as vengeance *of Saul, and of his offspring*;
   his grandson Mephibosheth lame — 2 Samuel 4:1–12, [[The Murder of Ishbosheth]].
+- Named by David to his daughter: *Yahweh, who chose me above your father, and above all his house*; Michal, *the
+  daughter of Saul*, has no child — 2 Samuel 6:21–23, [[The Ark Brought to the City of David]].
 
 ## Appears in
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–23; named only as Michal's father; *who chose me
+  above your father, and above all his house*.
 - [[David King over All Israel]] — 2 Samuel 5:2; *when Saul was king over us*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1–10; dead; his son murdered; *Yahweh has avenged my lord the king today of
   Saul, and of his offspring*.

@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### In the middle of the tent — 2 Samuel 6:17
+
+*They brought in Yahweh's ark, and set it in its place, in the middle of the tent that David had pitched for it* (6:17),
+*bəṯôḵ hāʾōhel ʾăšer nāṭâ-lô dāwiḏ* (WLC). The ark is in *David's city*, which it was kept out of three months earlier
+(6:10), and it is under a tent the king pitched. The tabernacle of Moses is not mentioned in Samuel; Chronicles places
+*Yahweh's tabernacle* *in the high place that was at Gibeon*, with Zadok and the priests offering there (1 Chronicles
+16:39–40, WEB checked). The king's house is of cedar (5:11); the ark's is of curtains, and the next chapter opens on that
+difference (7:2, not yet ingested). See [[The Ark Brought to the City of David]] and [[Zion]]. Source: stored WEB 2 Samuel 6:12–23; 5:11; 7:2. WEB 1 Chronicles 16:39–40 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### From one house to another — 2 Samuel 6:1–11
 
 David, newly housed in his own city (5:9, 11), goes to bring the ark up from *Abinadab's house that was on the hill*
@@ -733,6 +742,7 @@ The basket goes *"to the place which Yahweh your God shall choose, to cause his 
 by side and does not reconcile them. See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:2, 15.
 
 ## Key passages
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:17; the ark set *in the middle of the tent that David had pitched for it*, in David's city.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2–11; the ark brought out of Abinadab's house, kept out of David's city, and lodged with Obed-Edom.
 - [[David at Nob]] — 1 Samuel 21:6–7, 9; the sanctuary at Nob with show bread *before Yahweh*, the ephod, and Doeg *detained before Yahweh*.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:2; 7:1; the ark sent *to its place*, housed with Abinadab.

@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### From the window, and in the eyes of the maidservants — 2 Samuel 6:16, 20, 22
+
+*Michal the daughter of Saul looked out through the window, and saw king David leaping and dancing before Yahweh; and
+she despised him in her heart* (6:16): the watcher's phrase, *nišqəp̄â bəʿaḏ haḥallôn*, of Genesis 26:8 and Judges 5:28
+(WLC). Her charge is about being seen: he *uncovered himself today in the eyes of the servants of his servants* (6:20),
+*ləʿênê ʾamhôṯ ʿăḇāḏāyw*. David answers with other eyes: *It was before Yahweh*, and *I will be … worthless in my own
+sight*, *šāp̄āl bəʿênāy*, and the maidservants *will honor me* (6:21–22). Three audiences, Michal, the maidservants, and
+Yahweh, and David names the last as the one he danced for. See [[The Ark Brought to the City of David]] and
+[[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]]. Source: stored WEB 2 Samuel 6:12–23; Genesis 26:8; Judges 5:28. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Do you see him?* — 1 Samuel 10:23–24
 
 Brought out from the baggage, Saul stands among the people *higher than any of the people from his shoulders and
@@ -544,6 +554,8 @@ who accepts it. It is Samson's of his Philistine bride, *she pleases me well* (J
 Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
 ## Key passages
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–22; Michal *looked out through the window, and saw*; *in the eyes of the servants of his
+  servants*; *worthless in my own sight*.
 - [[David Marries Michal]] — 1 Samuel 18:20, 26, 28; *right in his eyes*, of Saul and of David; *Saul saw and knew*.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:8–9, 15; *evil in his eyes*; *Saul watched David*; *when Saul saw*.
 - [[Jonathan Loves David]] — 1 Samuel 17:55; 18:5; *When Saul saw*; *good in the sight of all the people*.

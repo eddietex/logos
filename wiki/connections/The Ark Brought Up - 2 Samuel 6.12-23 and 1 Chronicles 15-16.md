@@ -1,0 +1,79 @@
+---
+type: connection
+subtype: parallel
+tags: [connection]
+---
+# The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16
+
+## Passages involved
+
+- [[The Ark Brought to the City of David]] — **2 Samuel 6:12–23**
+- **1 Chronicles 15:1–16:3, 37–43** *(not yet ingested; WEB checked)* — the preparation, the procession, the offerings,
+  and the Levites left before the ark
+- [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]] — the first attempt, compared the same way
+
+## Analysis
+
+**What Chronicles adds before the procession.** Samuel moves from the report of Obed-Edom's blessing straight to *So
+David went* (6:12). Chronicles puts fifteen verses first: David *made himself houses in David's city; and he prepared a
+place for God's ark, and pitched a tent for it* (15:1); he rules that *No one ought to carry God's ark but the Levites*
+(15:2); he assembles all Israel and the Levites by family, tells them to sanctify themselves, and gives the reason the
+first attempt failed, *because you didn't carry it at first, Yahweh our God broke out in anger against us, because we
+didn't seek him according to the ordinance* (15:12–13); and *the children of the Levites bore God's ark on their
+shoulders with its poles, as Moses commanded according to Yahweh's word* (15:15). Then the singers and players are
+appointed by name (15:16–24), among them *Obed-Edom* as a doorkeeper and a harpist (15:18, 21, 24).
+
+**Point by point** (Samuel first; WEB, with WLC where the wording turns on it).
+
+| | 2 Samuel 6 | 1 Chronicles 15–16 |
+|---|---|---|
+| Why now | *Yahweh has blessed the house of Obed-Edom … because of God's ark* (12) | no report; the preparation of 15:1–24 |
+| Who goes | *David went* (12) | *David, the elders of Israel, and the captains over thousands* (15:25) |
+| The ark | *God's ark* (12) | *the ark of Yahweh's covenant* (15:25–29) |
+| With joy | *bəśimḥâ* (12) | *bəśimḥâ* (15:25) |
+| The bearers | *those who bore Yahweh's ark* (13) | *the Levites who bore the ark of Yahweh's covenant*, *when God helped* them (15:26) |
+| Sacrifice | *when … they had gone six paces, he sacrificed an ox and a fattened calf* (13) | *they sacrificed seven bulls and seven rams* (15:26) |
+| David | *danced before Yahweh with all his might … clothed in a linen ephod* (14) | *clothed with a robe of fine linen, as were all the Levites … and David had an ephod of linen on him* (15:27) |
+| Sound | *with shouting, and with the sound of the trumpet* (15) | *with shouting, with sound of the cornet, with trumpets, and with cymbals, sounding aloud with stringed instruments and harps* (15:28) |
+| Michal | *looked out through the window, and saw king David leaping and dancing before Yahweh; and she despised him in her heart* (16) | *looked out at the window, and saw king David dancing and playing; and she despised him in her heart* (15:29) |
+| The tent | *set it in its place, in the middle of the tent that David had pitched for it* (17) | *set it in the middle of the tent that David had pitched for it* (16:1) |
+| Offerings | *David offered burnt offerings and peace offerings before Yahweh* (17) | *they offered burnt offerings and peace offerings before God* (16:1) |
+| Blessing | *in the name of Yahweh of Armies* (18) | *in Yahweh's name* (16:2) |
+| The gift | *a portion of bread, dates, and raisins* (19); *ḥallaṯ leḥem* | *a loaf of bread, a portion of meat, and a cake of raisins* (16:3); *kikkar leḥem* |
+| Between | — | the Levites appointed before the ark; the psalm of thanks; Zadok at *the tabernacle in the high place that was at Gibeon* (16:4–42) |
+| Going home | *all the people departed … David returned to bless his household* (19–20) | *All the people departed … and David returned to bless his house* (16:43) |
+| Michal's words | *How glorious the king of Israel was today …* and David's answer (20–22) | absent |
+| No child | *Michal the daughter of Saul had no child to the day of her death* (23) | absent |
+
+**The verbs of the dance.** Samuel has *məḵarkēr* (6:14, 16), a word found in the WLC files checked only in this
+chapter, and *məp̄azzēz*, *leaping* (6:16). Chronicles has *məraqqēḏ ûməśaḥēq*, *dancing and playing* (15:29): *rāqaḏ*,
+the ordinary verb for skipping or dancing, and *śāḥaq*, the verb of Samuel's 6:5 and 6:21 (WLC).
+
+**The garment.** In Samuel David alone is named in the linen ephod. In Chronicles he wears *a robe of fine linen*, *məʿîl
+bûṣ*, *as were all the Levites who bore the ark*, and the ephod as well (15:27, WLC). The king is dressed as the bearers
+are dressed.
+
+**The two arks of joy.** *Bəśimḥâ*, *with joy*, stands in both (2 Samuel 6:12; 1 Chronicles 15:25); in the Chronicler's
+list of singers the Levites lift up their voices *with joy* as well (15:16, WEB).
+
+**Where the narratives part.** Chronicles keeps Michal at the window, seeing and despising, and stops there. It does not
+give her words, David's answer, or the notice of her childlessness. Between the blessing of the people and David's return
+home it sets a long account of the Levites he left *to minister before the ark continually* (16:4–6, 37–38), the psalm
+sung that day (16:8–36), and the priests left at Gibeon *before Yahweh's tabernacle in the high place* (16:39–40). Samuel
+moves from *each to his own house* to David's house and Michal at its door; Chronicles moves from the ark to the
+Levites and the worship, and reaches David's house only in the last verse (16:43).
+
+## Significance
+
+Samuel tells the second procession as the answer to a blessing; Chronicles tells it as the answer to an ordinance. Both
+keep the dancing king, the fine or plain linen, the joy, and the despising daughter of Saul. Samuel then follows the
+quarrel into the house, where *honor*, *despise*, and *be light* meet (see
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]]); Chronicles follows the ark into its liturgy.
+See [[The Ark Brought to the City of David]], [[Uzzah and the Ark]], [[Michal]], [[Obed-Edom (the Gittite)]],
+[[The Dwelling of God]], and [[Praise and Song]].
+
+Sources: stored WEB 2 Samuel 6:12–23. WEB 1 Chronicles 15:1–29; 16:1–8, 37–43 checked at bible-api.com
+(`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files
+`2Sam` and `1Chr`, checked 2026-12-01. 1 Chronicles 15:4–11, 17–24 are summarized from the WEB of 15:1–29, which the
+previous ingest checked in full, and 16:9–36 is not quoted; the identification of 16:8–36 with parts of Psalms 105, 96, and 106 is recalled, not checked, and is
+not asserted above.

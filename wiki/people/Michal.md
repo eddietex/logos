@@ -26,9 +26,10 @@ hundred, and *Saul gave him Michal his daughter as wife* (18:27), in nearly the 
 [[David Marries Michal]], [[A Bride-Price of Foreskins - Shechem, Saul, and David]], and
 [[The Younger Before the Firstborn - Jacob and Laban]].
 
-**The two readings of 2 Samuel 21:8.** The WLC there names *the five sons of Michal the daughter of Saul, whom she bore
-to Adriel*, and 2 Samuel 6:23 says she had no child to the day of her death (both WLC; paraphrased; no 2 Samuel WEB
-stored). Many translations read *Merab* at 21:8 (recalled, not checked). Both are recorded; neither is chosen.
+**The two readings of 2 Samuel 21:8.** The WLC and the stored WEB there name *the five sons of Michal the daughter of
+Saul, whom she bore to Adriel the son of Barzillai the Meholathite*, and 2 Samuel 6:23 says *Michal the daughter of Saul
+had no child to the day of her death* (both stored WEB; WLC). Many translations read *Merab* at 21:8 (recalled, not
+checked). Both are recorded; neither is chosen. See [[The Ark Brought to the City of David]].
 
 Source: stored WEB 1 Samuel 14:49; 18:17–30; Genesis 25:28; 29:26, 28; Ruth 4:15. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-28; 2 Samuel 6:23; 21:8 in the WLC only.
@@ -55,16 +56,14 @@ scarlet line in her window. Michal's next scene in 1 Samuel is her father giving
 [[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]].
 
 **The two windows.** At 2 Samuel 6:16 she *looked out through the window*, *bǝʿaḏ haḥallôn*, saw David dancing before
-the ark, *and she despised him in her heart* (WLC; paraphrased; no 2 Samuel WEB stored). The phrase is the one of
-19:12. The love stated at 18:20 and 18:28 is not stated again after 19:17.
+the ark, *and she despised him in her heart* (stored WEB; WLC). The phrase is the one of 19:12. The love stated at 18:20
+and 18:28 is not stated again after 19:17. See the section on 2 Samuel 6:16–23 below.
 
 **Given to Palti — 1 Samuel 25:44.** Immediately after David marries [[Abigail (wife of David)]] and
 [[Ahinoam (of Jezreel)]] (25:42–43), a closing notice reports: *Now Saul had given Michal his daughter, David's wife,
 to Palti the son of Laish, who was of Gallim* (25:44). She is still called *David's wife* (*ʾēšeṯ dāwiḏ*, WLC) even as
 her father gives her away, and she neither speaks nor acts. See [[David, Nabal, and Abigail]], [[Palti (son of Laish)]],
 and [[Gallim]].
-
-**Ahead (not yet ingested).** Her last scene is at the window (2 Samuel 6:16–23, stored WEB).
 
 Source: stored WEB Genesis 31:19, 34–35; Joshua 2:4–5, 15, 21; 1 Samuel 19:6, 11–17; 25:42–44. 2 Samuel 3:13–16 checked
 at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-28, 2026-11-30; 2 Samuel
@@ -85,6 +84,38 @@ mentioned. David's reasons for demanding her are not given. See [[Abner Comes Ov
 Source: stored WEB 1 Samuel 18:20–28; 25:44; 2 Samuel 3:13–16; 6:16–23. Hebrew WLC (OpenScriptures morphhb),
 2026-12-01.
 
+### The daughter of Saul at the window — 2 Samuel 6:16–23
+
+Her last scene names her three times, and each time as *Michal the daughter of Saul* (6:16, 20, 23), never *David's
+wife*, the title she kept even while Saul gave her to Palti (1 Samuel 25:44) and that David used in demanding her back
+(2 Samuel 3:14). As the ark comes into David's city she *looked out through the window*, *nišqəp̄â bəʿaḏ haḥallôn*, the
+stock phrase of the watcher at a window (Genesis 26:8; Judges 5:28; later 2 Kings 9:30), and the *bəʿaḏ haḥallôn* of
+the night she let him down to escape (1 Samuel 19:12), *and saw king David leaping and dancing before Yahweh; and she despised him in her
+heart* (6:16). *Bāzâ* is Goliath's verb for David (1 Samuel 17:42) and Esau's for his birthright (Genesis 25:34) (WLC).
+The narrator reports the contempt before she speaks. When David comes home *to bless his household*, she comes out to
+meet him: *How glorious the king of Israel was today, who uncovered himself today in the eyes of the servants of his
+servants, as one of the vain fellows shamelessly uncovers himself!* (6:20). *The servants of his servants* is *ʾamhôṯ*,
+*maidservants*; *the vain fellows*, *hāreqîm*, are the hired men of Abimelech and the men who gathered to Jephthah
+(Judges 9:4; 11:3) (WLC). David answers her with her father, *before Yahweh, who chose me above your father, and above all
+his house*, and with her own word: she said *honored*, and he will be *yet more vile*, *lighter*, and *honored* by the
+maidservants (6:21–22). The narrator closes: *Michal the daughter of Saul had no child to the day of her death* (6:23).
+No cause is given, neither Yahweh closing her womb, as with Hannah (1 Samuel 1:5–6), nor David's absence. No son of
+Saul's daughter will inherit David's throne. Against 6:23 stands *the five sons of Michal* at 21:8 (above). Chronicles
+keeps her at the window, despising (1 Chronicles 15:29, WEB checked), and omits the quarrel and the notice. See
+[[The Ark Brought to the City of David]],
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]],
+[[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]],
+[[Let Down Through the Window - Rahab and Michal]], and
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]].
+
+**What the text does not say.** Why she despised him: whether for the dancing, the uncovering, the ark, or the throne
+that had been her father's. The narrator gives no motive, only the heart and the words. Her love was stated twice
+(1 Samuel 18:20, 28) and has not been stated since; David's for her was never stated.
+
+Source: stored WEB Genesis 25:34; 26:8; Judges 5:28; 9:4; 11:3; 1 Samuel 1:5–6; 17:42; 18:20, 28; 19:12; 25:44;
+2 Samuel 3:14; 6:16–23; 21:8. WEB 1 Chronicles 15:29; 2 Kings 9:30 checked at bible-api.com, 2026-12-01. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 - Named as Saul's younger daughter — 1 Samuel 14:49.
 - Loves David; made *a snare*; given to David for two hundred Philistine foreskins — 18:20–28. [[David Marries Michal]]
@@ -93,8 +124,13 @@ Source: stored WEB 1 Samuel 18:20–28; 25:44; 2 Samuel 3:13–16; 6:16–23. He
 - Given by Saul to [[Palti (son of Laish)]], of Gallim — 25:44. [[David, Nabal, and Abigail]]
 - Demanded back by David as the condition of Abner's covenant; taken from Paltiel by Ishbosheth; Paltiel follows
   weeping to Bahurim — 2 Samuel 3:13–16. [[Abner Comes Over to David]]
+- Looks out through the window as the ark comes into David's city and despises him; mocks his *uncovering*; answered
+  *who chose me above your father*; has no child to the day of her death — 2 Samuel 6:16–23.
+  [[The Ark Brought to the City of David]]
 
 ## Appears in
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–23; *the daughter of Saul* at the window; *she despised
+  him in her heart*; *How glorious the king of Israel was today*; *no child to the day of her death*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:13–16; *my wife Michal*; taken from *her husband* Paltiel and brought
   back to David.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:44; *Michal his daughter, David's wife*, given by Saul to Palti son of
@@ -121,3 +157,5 @@ Source: stored WEB 1 Samuel 18:20–28; 25:44; 2 Samuel 3:13–16; 6:16–23. He
 - [[Love]]
 - [[Deception]]
 - [[Idolatry]]
+- [[Barrenness]]
+- [[Seeing and Being Seen]]

@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Yet more vile than this* — 2 Samuel 6:22
+
+Michal's sarcasm is about honor, *How glorious the king of Israel was today* (6:20, *niḵbaḏ*), and David answers by
+lowering himself further: *I will be yet more vile than this, and will be worthless in my own sight. But of the servants
+of whom you have spoken, they will honor me* (6:22). *Nəqallōṯî*, *I will be light*, and *šāp̄āl*, *low*, are the words
+of the lowly whom Yahweh *looks after* (Psalm 138:6) and of the oracle against Eli's house, *those who despise me will
+be* made light (1 Samuel 2:30) (WLC). The king who has just been given a city, a palace, and an established kingdom
+(5:9–12) chooses the low place before Yahweh. See [[The Ark Brought to the City of David]] and
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]]. Source: stored WEB 2 Samuel 6:12–23; 1 Samuel 2:30; 2 Samuel 5:9–12. WEB Psalm 138:6 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Don't keep talking so exceedingly proudly* — 1 Samuel 2:3–10
 
 Hannah's song turns from praise to warning: *Don't keep talking so exceedingly proudly. Don't let arrogance
@@ -362,6 +372,7 @@ to look at (16:7); the accused is the boy whose *heart* Yahweh had looked at. Se
 Deuteronomy 17:12; 18:22; Hebrew WLC (OpenScriptures morphhb).
 
 ## Key passages
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
 - [[David Comes to the Camp]] — 1 Samuel 17:28; Eliab's *I know your pride*, *zāḏôn*.
 
 - [[The Song of Hannah]] — 1 Samuel 2:3–10; *Don't keep talking so exceedingly proudly*; *no man shall prevail by strength*.

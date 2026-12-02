@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Who chose me above your father* — 2 Samuel 6:21
+
+David's answer to Michal is a claim of election: *It was before Yahweh, who chose me above your father, and above all his
+house, to appoint me prince over the people of Yahweh, over Israel* (6:21). *Bāḥar*, *choose*, is the verb Samuel used of
+Saul, *Do you see him whom Yahweh has chosen?* (1 Samuel 10:24), and *nāḡîḏ*, the title Yahweh gave Saul first (9:16) and
+then took for *a man after his own heart* (13:14). David says it to Saul's daughter in terms of her father, and it is the
+only time in Samuel that he calls himself *nāḡîḏ* (WLC). See [[The Ark Brought to the City of David]] and
+[[Prince over My People - Nagid from Saul to Hezekiah]]. Source: stored WEB 2 Samuel 6:12–23; 1 Samuel 9:16; 10:24; 13:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Yahweh said to you* — 2 Samuel 5:2
 
 The tribes' last reason for making David king is a word of election they attribute to Yahweh: *You will be shepherd of
@@ -419,6 +428,7 @@ reason for passing over Eliab, *Yahweh looks at the heart* (16:7), and none for 
 16:6–13. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
 ## Key passages
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:21; *Yahweh, who chose me above your father, and above all his house, to appoint me prince*.
 - [[David King over All Israel]] — 2 Samuel 5:2; *Yahweh said to you, 'You will be shepherd of my people Israel'*.
 - [[Samuel Anoints David]] — 1 Samuel 16:6–13; *rejected*; *Yahweh has not chosen*, three times; *this is he*.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:17, 23, 26–28; *rejected*, *māʾas*, and a neighbor *better than you*.

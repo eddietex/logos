@@ -198,6 +198,26 @@ ordinance* (1 Chronicles 15:13). See [[Uzzah and the New Cart - 2 Samuel 6.1-11 
 [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]], and
 [[Lest They Die - The Ark Carried and the Ark Looked Into]].
 
+[[The Ark Brought to the City of David]] (6:12–23) finishes the journey. *King David was told, "Yahweh has blessed the
+house of Obed-Edom, and all that belongs to him, because of God's ark"* (6:12), and that report is the only reason Samuel
+gives for the second attempt; Chronicles gives Levites, sanctification, and *the ordinance* (1 Chronicles 15:2–15). This
+time the ark is carried, *those who bore Yahweh's ark*, and after six paces David sacrifices an ox and a fatling (6:13).
+He dances *before Yahweh with all his might*, *girded with a linen ephod*, the boy Samuel's garment at Shiloh (6:14;
+1 Samuel 2:18), and the ark comes up *with shouting, and with the sound of the trumpet* (6:15), the words of Psalm 47:5.
+[[Michal]], called *the daughter of Saul* three times and never *David's wife*, *looked out through the window*, the
+watcher's phrase of Genesis 26:8 and Judges 5:28, *and she despised him in her heart* (6:16). The ark is set *in the
+middle of the tent that David had pitched for it*; David offers burnt offerings and peace offerings, blesses the people
+*in the name of Yahweh of Armies*, and gives every man and woman bread, a portion, and a raisin cake (6:17–19). When he
+returns *to bless his household*, Michal meets him with *How glorious the king of Israel was today, who uncovered
+himself*, and David answers *It was before Yahweh, who chose me above your father … I will be yet more vile than this*
+(6:20–22): *honor*, *despise*, and *be light*, the three verbs of the oracle against Eli's house (1 Samuel 2:30). The
+last word is the narrator's: *Michal the daughter of Saul had no child to the day of her death* (6:23), against *the five
+sons of Michal* at 21:8. See [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]],
+[[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]],
+[[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]], and
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -230,7 +250,7 @@ merge, or reorder them freely.
 - [x] [[David Takes Jerusalem]] — 2 Samuel 5:6–16
 - [x] [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25
 - [x] [[Uzzah and the Ark]] — 2 Samuel 6:1–11
-- [ ] The Ark Brought to the City of David — 2 Samuel 6:12–23
+- [x] [[The Ark Brought to the City of David]] — 2 Samuel 6:12–23
 - [ ] Yahweh's Covenant with David — 2 Samuel 7:1–17
 - [ ] David's Prayer Before Yahweh — 2 Samuel 7:18–29
 - [ ] David's Victories and Officials — 2 Samuel 8:1–18
@@ -268,6 +288,11 @@ merge, or reorder them freely.
 - [[Blood]] — *Your blood be on your head* (1:16)
 - [[Deception]] — the Amalekite's account, which 1 Samuel 31 does not support (1:6–10)
 - [[Retribution]] — the man who expects a reward is put to death on his own testimony (1:15–16; 4:10)
+- [[Joy and Enjoyment]] — *brought up God's ark … into David's city with joy* (6:12)
+- [[Praise and Song]] — David dances *before Yahweh with all his might*; *with shouting, and with the sound of the trumpet*
+  (6:14–15)
+- [[Priesthood]] — the king *girded with a linen ephod*, offering and blessing (6:14, 17–18)
+- [[Barrenness]] — *Michal the daughter of Saul had no child to the day of her death* (6:23)
 - [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1); two inquiries in the valley of Rephaim, and two
   different answers (5:19, 23)
 - [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6)
@@ -311,6 +336,8 @@ merge, or reorder them freely.
 - [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build David's house (5:11)
 - [[Solomon]] and [[Nathan (son of David)]] — among the eleven sons born in Jerusalem (5:14)
 - [[The Philistines]] — come up twice to the valley of Rephaim and are struck twice (5:17–25)
+- [[Michal]] — *the daughter of Saul*, who despises David from the window and has no child (6:16–23)
+- [[Obed-Edom (the Gittite)]] — whose house Yahweh blesses *because of God's ark* (6:10–12)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -332,3 +359,4 @@ merge, or reorder them freely.
 - [[The Valley of Rephaim]] — where the Philistines spread out, twice (5:18, 22)
 - [[Baal Perazim]] — *lord of breaches*, named by David for his first victory as king (5:20)
 - [[Geba]] and [[Gezer]] — the ends of the second pursuit (5:25)
+- [[Zion]] — *David's city*, which the ark enters at last, into *the tent that David had pitched for it* (6:12–17)

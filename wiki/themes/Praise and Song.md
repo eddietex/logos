@@ -6,6 +6,17 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Danced before Yahweh with all his might* — 2 Samuel 6:14–16
+
+The second procession is the first one's music made into dance: *David danced before Yahweh with all his might*
+(6:14), *məḵarkēr bəḵol-ʿōz*, a verb found in the WLC files checked only in this chapter, and *leaping and dancing*
+(6:16). *David and all the house of Israel brought up Yahweh's ark with shouting, and with the sound of the trumpet*
+(6:15): *bitrûʿâ ûḇəqôl šôp̄ār*, the words of *God has gone up with a shout, Yahweh with the sound of a trumpet* (Psalm
+47:5, WLC 47:6). When Michal mocks him, David names it with the verb of 6:5: *I will celebrate before Yahweh*,
+*wəśiḥaqtî* (6:21). Chronicles has *dancing and playing* and a fuller orchestra, and gives the psalm sung that day (1
+Chronicles 15:28–29; 16:8–36, WEB checked). See [[The Ark Brought to the City of David]] and
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]]. Source: stored WEB 2 Samuel 6:12–23. WEB Psalm 47:5; 1 Chronicles 15:28–29 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### A song repeated at a foreign court — 1 Samuel 21:11
 
 The women's couplet of 18:7 travels into Gath word for word, with the dances, *bamməḥōlôṯ*, named (21:12 WLC). In
@@ -269,6 +280,8 @@ Source: stored WEB 1 Samuel 10:5; 16:23; 18:7; 2 Samuel 2:14; 6:5. WEB 1 Chronic
 
 ## Key passages
 
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:14–16, 21; *danced before Yahweh with all his might*; *with shouting, and with the sound of the
+  trumpet*; *I will celebrate before Yahweh*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:5; David and all Israel *played before Yahweh* with harps, lyres, tambourines, castanets, and cymbals.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; the lament taught to Judah and written in the book of Jashar.
 - [[The Philistines Send David Away]] — 1 Samuel 29:5; the women's song quoted by the Philistine princes.

@@ -41,7 +41,9 @@ will be the one who anoints the first two kings (10:1; 16:13, stored WEB; not ye
 
 The narrative alternates between Eli's sons and the boy. *But Samuel ministered before Yahweh, being a
 child, clothed with a linen ephod* (2:18); the phrase *ḥāḡûr ʾēp̄ôḏ bāḏ*, *girded with a linen ephod*,
-recurs in the WLC files of Genesis through 2 Samuel only of David before the ark (2 Samuel 6:14). Each year
+recurs in the WLC files of Genesis through 2 Samuel only of David before the ark (2 Samuel 6:14;
+[[The Ark Brought to the City of David]]). See
+[[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]]. Each year
 his mother brings him *a little robe*, *məʿîl* (2:19, WLC), the noun of the robe Saul tears (15:27) and
 the robe the medium sees on the risen old man (28:14; [[Saul and the Medium at Endor]]). *The child Samuel
 grew before Yahweh* (2:21), literally *with* Yahweh (*ʿim-YHWH*, WLC), and *grew on, and increased in

@@ -268,8 +268,8 @@ moves David to try again (6:12).
 - [[Judah and Tamar]] (Genesis 38:29) — Perez, *a breach*
 - [[Joseph in Potiphar's House]] (Genesis 39:5) — *Yahweh blessed the Egyptian's house for Joseph's sake*
 - [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]] — the Chronicles parallel, point by point
-- 2 Samuel 6:12–23 *(not yet ingested)* — *because of God's ark*; the ark brought up with joy; *I will celebrate before
-  Yahweh*
+- [[The Ark Brought to the City of David]] (2 Samuel 6:12–23) — *because of God's ark*; the ark brought up with joy; *I
+  will celebrate before Yahweh*
 - 2 Samuel 15:18–19; 21:19 *(not yet ingested)* — Ittai *the Gittite*; Goliath *the Gittite*
 - 2 Samuel 24:16–25 *(not yet ingested)* — Araunah's threshing floor
 - 1 Chronicles 13:1–14; 15:2, 13–15; 16:38; 26:4–8 *(not yet ingested)* — the parallel; *according to the ordinance*;

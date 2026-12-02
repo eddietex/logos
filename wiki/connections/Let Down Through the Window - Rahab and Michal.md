@@ -14,8 +14,8 @@ tags: [connection]
 - [[Michal Helps David Escape]] — **1 Samuel 19:11–17** — *Saul sent messengers to David's house, to watch him, and to
   kill him in the morning* (11); *So Michal let David down through the window. He went away, fled, and escaped* (12);
   *Why have you deceived me thus, and let my enemy go …?* (17). Stored WEB.
-- **2 Samuel 6:16** — *Michal the daughter of Saul looked out through the window*, saw David dancing before Yahweh,
-  *and she despised him in her heart*. WLC only; paraphrased; no 2 Samuel WEB stored.
+- [[The Ark Brought to the City of David]] — **2 Samuel 6:16** — *Michal the daughter of Saul looked out through the
+  window, and saw king David leaping and dancing before Yahweh; and she despised him in her heart.* Stored WEB.
 - **Acts 9:23–25; 2 Corinthians 11:32–33** — *They watched the gates both day and night that they might kill him, but
   his disciples took him by night, and let him down through the wall, lowering him in a basket* (Acts 9:24–25);
   *Through a window I was let down in a basket by the wall, and escaped his hands* (2 Corinthians 11:33). WEB checked
@@ -49,7 +49,7 @@ Saul's spear struck the wall of the room where he sat. The wiki records the shar
 her own king. Michal is the king's daughter, and she sides with her husband against her father. The king's men in
 both stories are deceived at the door. Rahab's story ends with her household saved by the scarlet line *in the
 window* (Joshua 2:18, 21; 6:22–25). Michal's does not end with a reward. Saul gives her to another man while David is
-in flight (25:44, stored WEB; not yet ingested), and the window returns at 2 Samuel 6:16 as the place she looks out from
+in flight (25:44, stored WEB), and the window returns at 2 Samuel 6:16 as the place she looks out from
 and despises him. The scarlet line marks Rahab's window for rescue. The narrator gives Michal's window no sign.
 
 **The New Testament.** The Damascus escape repeats the pieces once more: men who *watched the gates both day and night
@@ -69,7 +69,7 @@ praises the lie told to the king's men. Both commend, or at least record, the sa
 [[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]] for the window as a place of watching,
 [[Rahab]], [[Michal]], [[David]], [[Deception]], and [[Marriage]].
 
-Sources: stored WEB Joshua 2:1–24; 6:22–25; 1 Samuel 19:10–17; 25:44. 2 Samuel 6:16 read in the WLC only and
-paraphrased. Acts 9:23–25 and 2 Corinthians 11:32–33 checked at bible-api.com (`translation=web`), 2026-11-28. Hebrew
+Sources: stored WEB Joshua 2:1–24; 6:22–25; 1 Samuel 19:10–17; 25:44; 2 Samuel 6:16 (first read in the WLC only;
+stored WEB since 2026-12-01). Acts 9:23–25 and 2 Corinthians 11:32–33 checked at bible-api.com (`translation=web`), 2026-11-28. Hebrew
 from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `2Sam` and `Ruth`; occurrence
 claims cover those files only. The Greek of Acts and 2 Corinthians was not checked.

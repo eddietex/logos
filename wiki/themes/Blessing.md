@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### Blessed because of the ark, and three blessings more — 2 Samuel 6:12, 18, 20
+
+The chapter's second half is held together by *bāraḵ*. *Yahweh has blessed the house of Obed-Edom … because of God's
+ark* (6:12) is what sends David back for the ark. With the ark in its tent he *blessed the people in the name of Yahweh
+of Armies* (6:18), the act Deuteronomy gives the priests and Levites (Deuteronomy 10:8; 21:5), and then *David returned to
+bless his household* (6:20), *ləḇārēḵ ʾeṯ-bêṯô* (WLC). That last blessing is met at the door by Michal's contempt, and the
+chapter ends on her childlessness (6:23). The house that only sheltered the ark is blessed; the king's house, as the
+narrative leaves it, is not shown receiving his blessing. See [[The Ark Brought to the City of David]] and
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]]. Source: stored WEB 2 Samuel 6:12–23; Deuteronomy 10:8; 21:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Yahweh blessed Obed-Edom and all his house* — 2 Samuel 6:11
 
 The ark that has just killed Uzzah is turned aside into the house of [[Obed-Edom (the Gittite)]], and in three months
@@ -681,6 +691,8 @@ of two imperatives of *bārak* addressed to Yahweh in Deuteronomy; the other is 
 
 ## Key passages
 
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:12, 18, 20; *because of God's ark*; *blessed the people in the name of Yahweh of Armies*; *returned
+  to bless his household*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:11; *Yahweh blessed Obed-Edom and all his house*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:25; Saul's final words to David: *You are blessed, my son
   David. You will both do mightily, and will surely prevail.*

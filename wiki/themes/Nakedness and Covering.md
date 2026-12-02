@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Who uncovered himself today* — 2 Samuel 6:20
+
+Michal's charge: *How glorious the king of Israel was today, who uncovered himself today in the eyes of the servants of
+his servants, as one of the vain fellows shamelessly uncovers himself!* (6:20). *Niḡlâ … kəhiggālôṯ niḡlôṯ*, *uncovered
+… as one uncovers himself* (WLC), from *gālâ*, the verb of Noah *uncovered within his tent* (Genesis 9:21) and of the law
+against steps to the altar, *that your nakedness may not be exposed to it* (Exodus 20:26). David had been *girded with a
+linen ephod* (6:14). The narrator does not say what Michal saw, and David's answer does not deny it: *It was before
+Yahweh* (6:21). See [[The Ark Brought to the City of David]]. Source: stored WEB 2 Samuel 6:12–23; Genesis 9:21; Exodus 20:26. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Naked before Samuel — 1 Samuel 19:24
 
 *He also stripped off his clothes, and he also prophesied before Samuel, and lay down naked all that day and all that
@@ -239,6 +248,7 @@ him shamefully* (20:34). See [[Jonathan's Covenant and the Arrows]]. Source: sto
 
 ## Key passages
 
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:20; *who uncovered himself today in the eyes of the servants of his servants*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:30; *the shame of your mother's nakedness* in Saul's curse against Jonathan.
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:24; *stripped off his clothes … lay down naked all that day and all that night*.
 - [[Ruth at the Threshing Floor]] — Ruth 3:4, 7, 9, 14; *uncover his feet*; *spread the corner of your garment*.

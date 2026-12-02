@@ -100,3 +100,13 @@ who come nearest can survive. See [[Holiness]], [[The Dwelling of God]], and
 
 WEB of Numbers and Exodus from `raw/bible/`; the rest checked at bible-api.com, 2026-10-31. The comparisons
 are the wiki's.
+
+### 2 Samuel 6:13 — *those who bore Yahweh's ark*
+
+The second procession carries the ark: *When those who bore Yahweh's ark had gone six paces* (6:13), *nōśʾê
+ʾărôn-yhwh*, the participle of *nāśāʾ*, the verb of Kohath's charge, *they carried it on their shoulders* (Numbers 7:9,
+WLC). Samuel does not say who the bearers were or why the cart was given up. Chronicles says both: *No one ought to
+carry God's ark but the Levites*, and *the children of the Levites bore God's ark on their shoulders with its poles, as
+Moses commanded* (1 Chronicles 15:2, 15, WEB checked). See [[The Ark Brought to the City of David]] and
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]]. Source: stored WEB Numbers 7:9; 2 Samuel 6:13. WEB
+1 Chronicles 15:2, 15 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

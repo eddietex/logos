@@ -151,7 +151,7 @@ who had stopped a priest mid-inquiry once already (14:19), now has none.
   act.
 - **Eighty-five who wore a linen ephod.** Doeg kills *eighty-five people who wore a linen ephod* (18), *nōśēʾ ʾēp̄ôḏ
   bāḏ* (WLC). The boy Samuel wore *a linen ephod* at Shiloh (2:18), and so would David before the ark (2 Samuel 6:14,
-  recalled, not checked). The Septuagint is reported to read *three hundred and five* (recalled, not checked).
+  stored WEB, checked 2026-12-01; [[The Ark Brought to the City of David]]). The Septuagint is reported to read *three hundred and five* (recalled, not checked).
 - **Man and woman, infant and nursing baby.** Nob is struck *both men and women, children and nursing babies, and
   cattle and donkeys and sheep, with the edge of the sword* (19). The list is the one Saul was commanded to apply to
   Amalek and did not: *kill both man and woman, infant and nursing baby, ox and sheep, camel and donkey* (15:3). In the

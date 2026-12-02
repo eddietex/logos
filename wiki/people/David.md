@@ -749,7 +749,33 @@ and turns it aside to the house of [[Obed-Edom (the Gittite)]], which Yahweh ble
 Source: stored WEB 1 Samuel 4:10; 6:7, 20; 15:11; 2 Samuel 5:19, 23; 6:1–11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-01.
 
+### The ark brought up, and Michal — 2 Samuel 6:12–23
+
+*King David was told, "Yahweh has blessed the house of Obed-Edom … because of God's ark"* (6:12), and on that report
+alone, in Samuel, he goes back for it; Chronicles puts Levites and *the ordinance* between (1 Chronicles 15:2–15). He
+brings it up *with joy*, the bearers carrying it, and sacrifices an ox and a fatling after six paces (6:12–13). Then *David
+danced before Yahweh with all his might; and David was clothed in a linen ephod* (6:14), *ḥāḡûr ʾēp̄ôḏ bāḏ*, the boy
+Samuel's garment word for word (1 Samuel 2:18, WLC). The king who was afraid of Yahweh three months earlier (6:9) is
+now the most unguarded person in the procession. He sets the ark *in the middle of the tent that David had pitched for
+it*, offers burnt offerings and peace offerings, blesses the people *in the name of Yahweh of Armies*, and gives every
+man and woman bread, a portion, and a raisin cake (6:17–19): the king doing what the law gives to priests, without
+comment from the narrator. At home [[Michal]] meets him with *How glorious the king of Israel was today, who uncovered
+himself*, and he answers with Yahweh's choice of him over her father: *before Yahweh, who chose me
+above your father, and above all his house, to appoint me prince over the people of Yahweh* (6:21), the only time in
+Samuel he calls himself *nāḡîḏ* (WLC). *I will be yet more vile than this, and will be worthless in my own sight* (6:22):
+*nəqallōṯî*, the verb he used of himself as *a poor man, and little known* before he married her (1 Samuel 18:23, WLC).
+She has no child to the day of her death (6:23). See [[The Ark Brought to the City of David]],
+[[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]],
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]], and
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]].
+
+Source: stored WEB 1 Samuel 2:18; 18:23; 2 Samuel 6:9, 12–23. WEB 1 Chronicles 15:1–16:3 checked at bible-api.com,
+2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 6:12–23 — told of Obed-Edom's blessing; brings the ark up with joy, carried; sacrifices at six paces; dances
+  before Yahweh in a linen ephod; sets the ark in the tent he pitched; offers, blesses the people, and feeds them;
+  answers Michal, *who chose me above your father*. [[The Ark Brought to the City of David]]
 - 2 Samuel 6:1–11 — gathers thirty thousand to bring up the ark from Kiriath Jearim on a new cart; plays before Yahweh;
   angry when Yahweh breaks out against Uzzah, and names Perez Uzzah; *afraid of Yahweh that day*; will not take the ark
   into David's city; turns it aside to Obed-Edom's house. [[Uzzah and the Ark]]
@@ -856,6 +882,8 @@ Source: stored WEB 1 Samuel 4:10; 6:7, 20; 15:11; 2 Samuel 5:19, 23; 6:1–11. H
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:12–23; *with joy*; *danced before Yahweh with all his might*; *a
+  linen ephod*; the tent he pitched; *blessed the people*; *who chose me above your father*; *yet more vile than this*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:1–11; gathers thirty thousand; the new cart; *played before Yahweh*; *David was
   displeased*; Perez Uzzah named; *afraid of Yahweh*; the ark turned aside to Obed-Edom.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; *went down to the stronghold*; *Shall I
@@ -969,7 +997,8 @@ Source: stored WEB 1 Samuel 4:10; 6:7, 20; 15:11; 2 Samuel 5:19, 23; 6:1–11. H
 - [[Doeg]] — Saul's Edomite herdsman who witnesses David at Nob (21:7) and later denounces him and slaughters the priests (22:9–19)
 - [[Achish (son of Maoch)]] — the king of Gath before whom he feigns madness (21:10–15), and later his overlord at Ziklag (27:2–6)
 - [[Saul]] — his father-in-law and king, whose spear and enmity drive him into exile (16:14–20:42)
-- [[Michal]] — his wife, who *loved David* (18:20, 27–28)
+- [[Michal]] — his wife, who *loved David* (18:20, 27–28); *the daughter of Saul*, who despised him at the window
+  and had no child (2 Samuel 6:16–23)
 - [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]], and [[Shammah (son of Jesse)]] — his three eldest brothers
 
 - [[The Preacher (Ecclesiastes)]] — described as his son in Ecclesiastes 1:1; historical identity not settled here.

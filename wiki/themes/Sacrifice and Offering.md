@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### Six paces, and burnt offerings in the tent — 2 Samuel 6:13, 17–18
+
+*When those who bore Yahweh's ark had gone six paces, he sacrificed an ox and a fattened calf* (6:13), *šôr ûmərîʾ*; then,
+the ark in its tent, *David offered burnt offerings and peace offerings before Yahweh* (6:17). The pair *ʿōlôṯ ûšəlāmîm*
+is the one Saul offered at Gilgal and was condemned for (1 Samuel 13:9–13). No priest is named, and the narrator neither
+approves nor objects; whether *David offered* means he officiated is not settled by the verb. Chronicles has *seven bulls
+and seven rams* offered when *God helped the Levites who bore the ark* (1 Chronicles 15:26, WEB checked). *Mərîʾ*, the
+fatling, is next the beast of Adonijah's feast (1 Kings 1:9, WLC). See [[The Ark Brought to the City of David]] and [[Saul's Sacrifice at Gilgal]]. Source: stored WEB 2 Samuel 6:12–23; 1 Samuel 13:9–13. WEB 1 Chronicles 15:26 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Let him accept an offering* — 1 Samuel 26:19
 
 In [[David Spares Saul at the Hill of Hachilah]], [[David]] distinguishes divine displeasure from human malice: *If it
@@ -1007,6 +1016,7 @@ instruction. See [[Samuel Anoints David]]. Source: stored WEB 1 Samuel 15:22; 16
 morphhb), 2026-11-20.
 
 ## Key passages
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:13, 17–18; an ox and a fatling at six paces; burnt offerings and peace offerings before Yahweh.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; *If it is so that Yahweh has stirred you up against
   me, let him accept an offering* (literally *smell a grain offering*, *yāraḥ minḥâ*).
 - [[David at Nob]] — 1 Samuel 21:3–6; the replaced show bread *taken from before Yahweh* given by Ahimelech to David.

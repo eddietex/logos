@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### *No child to the day of her death* — 2 Samuel 6:23
+
+*Michal the daughter of Saul had no child to the day of her death* (6:23). Unlike Sarah, Rebekah, Rachel, and Manoah's wife,
+Michal is not called barren, *ʿăqārâ*, and unlike Hannah she is not said to have had her womb shut by Yahweh (1 Samuel
+1:5–6).
+The verse gives the fact without a cause, after the quarrel and not before it, and no visitation follows. *Yeleḏ*,
+*child*, was last used in Samuel of Hannah, *Hannah had no children* (1 Samuel 1:2, WLC). The consequence the reader can
+draw is dynastic: no grandson of Saul will be David's heir. 2 Samuel 21:8 names *the five sons of Michal*, whom she bore
+to Adriel; the conflict is recorded on [[Michal]] and not resolved. See [[The Ark Brought to the City of David]] and [[The Barren Matriarchs]]. Source: stored WEB 2 Samuel 6:12–23; 21:8; 1 Samuel 1:2, 5–6. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *Yahweh visited Hannah* — 1 Samuel 2:21
 
 *Yahweh visited Hannah, and she conceived, and bore three sons and two daughters* (2:21). The verb is
@@ -166,6 +176,7 @@ See [[The Suspected Wife]]. Source: stored WEB Numbers 5.
 
 ## Key passages
 
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:23; *Michal the daughter of Saul had no child to the day of her death*.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:21; *Yahweh visited Hannah*; three sons and two daughters.
 - [[The Song of Hannah]] — 1 Samuel 2:5; *the barren has borne seven*, one reversal among many.
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:2–20; *Yahweh had shut up her womb*, twice; Hannah asks, and Yahweh remembers

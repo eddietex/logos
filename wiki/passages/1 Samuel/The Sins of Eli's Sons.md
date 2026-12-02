@@ -241,7 +241,8 @@ sons above Yahweh (2:29). Its picture of Samuel growing *with Yahweh and with me
   [[Did Not Listen to the Voice of Their Father - Deuteronomy 21.18 and 1 Samuel 2.25]]
 - Judges 13:23 — *if Yahweh were pleased to kill us* — [[Pleased to Kill - Manoah's Wife and Eli's Sons]]
 - Job 9:33; 16:21 — the arbiter Job looks for — [[Mediation and Advocacy]]
-- 2 Samuel 6:14 — David *girded with a linen ephod*
+- [[The Ark Brought to the City of David]] (2 Samuel 6:14) — David *girded with a linen ephod*; see
+  [[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]]
 - Proverbs 3:4; Luke 2:52 — favour with God and men —
   [[Favor with God and Man - Proverbs 3.4, 1 Samuel 2.26, and Luke 2.52]]
 

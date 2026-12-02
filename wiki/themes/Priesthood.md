@@ -6,6 +6,16 @@ tags: [theme]
 
 ## Definition / overview
 
+### The king in a linen ephod — 2 Samuel 6:14, 17–18
+
+*David was clothed in a linen ephod* (6:14), *ḥāḡûr ʾēp̄ôḏ bāḏ*, the phrase of the boy Samuel ministering at Shiloh
+(1 Samuel 2:18) and, with *nōśēʾ*, of the eighty-five priests of Nob (22:18) (WLC). He then offers burnt offerings and
+peace offerings and blesses the people in Yahweh's name (6:17–18), all acts the law assigns to priests, and Saul's
+burnt offering at Gilgal was condemned (1 Samuel 13:9–13). Samuel neither approves nor objects, and names no priest in
+the scene. Chronicles has Levites carry the ark, dresses them in fine linen like the king, and leaves Zadok and the
+priests at Gibeon (1 Chronicles 15:15, 27; 16:39, WEB checked). See [[The Ark Brought to the City of David]] and
+[[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]]. Source: stored WEB 2 Samuel 6:12–23; 1 Samuel 2:18; 13:9–13; 22:18. WEB 1 Chronicles 15:15, 27; 16:39 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### The ephod at Ziklag — 1 Samuel 30:7–8
 
 *David said to Abiathar the priest, the son of Ahimelech, "Please bring the ephod here to me." Abiathar brought the
@@ -961,6 +971,7 @@ when Saul inquires of Yahweh (28:6). When Saul recounts the silence to Samuel ni
 
 ## Key passages
 
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:14, 17–18; the king *girded with a linen ephod*, offering, and blessing the people.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7–8; Abiathar brings the ephod; *Pursue … recover all*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15; *Urim* named among Yahweh's silent channels and omitted by Saul
   when speaking to Samuel after Nob.

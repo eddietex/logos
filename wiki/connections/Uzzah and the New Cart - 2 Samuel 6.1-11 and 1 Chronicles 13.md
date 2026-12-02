@@ -56,3 +56,9 @@ applies. The wiki records both and does not read Chronicles' reason back into Sa
 
 **Sources.** Stored WEB 2 Samuel 6:1–11. WEB 1 Chronicles 13:1–14; 15:1–29; 16:37–38; 26:4–8 checked at bible-api.com
 (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and `1Chr`, 2026-12-01.
+
+### The second attempt
+
+The comparison continues for 2 Samuel 6:12–23 and 1 Chronicles 15–16, where the Chronicler's explanation is given and
+the Levites carry the ark, on [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]]. See
+[[The Ark Brought to the City of David]].

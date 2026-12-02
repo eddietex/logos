@@ -160,6 +160,8 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[The Ark Brought to the City of David]] — 2 Samuel 6:12–19; not named; the ark brought into *David's city* and set
+  in a tent David pitched. See [[Zion]].
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–16; taken from the Jebusites; *the stronghold of Zion*, *David's city*; the
   Millo; Hiram's cedar house; David's wives and sons born there.
 - [[David King over All Israel]] — 2 Samuel 5:5; *in Jerusalem he reigned thirty-three years*, named before it is taken.
