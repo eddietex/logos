@@ -142,6 +142,8 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:1–8; the next pericope. The priests the Levites, keepers of the
   law the king copies, and their due.
 - [[A Prophet Like Moses]] — Deuteronomy 18:9–22; the prophet, the last office in the list, also raised *"of your brothers"*.
+- [[David's Victories and Officials]] (2 Samuel 8:4, 11) — David keeps horses for a hundred chariots and dedicates the
+  silver and gold to Yahweh; see [[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]]
 
 ## Notes
 

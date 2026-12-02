@@ -9,6 +9,16 @@ tags: [person, group]
 
 A people of the southern coast and Negev, linked with [[The Philistines]]. WLC lemma 3774, *kərēṯî*.
 
+### David's guard — 2 Samuel 8:18
+
+*Benaiah the son of Jehoiada was over the Cherethites and the Pelethites* (8:18). The Hebrew has no *over* here,
+*wəhakkərēṯî wəhappəlēṯî*, *and the Cherethites and the Pelethites*; 20:23 and 1 Chronicles 18:17 have *ʿal* (WLC). The
+people of *the South of the Cherethites* (1 Samuel 30:14) are now a body of men at the king's side, always paired with
+[[The Pelethites]], who never appear alone. The text does not say how men of a southern people came into David's
+service; Ziklag, his base under Achish, lay in that country (27:6). See [[David's Victories and Officials]] and
+[[Benaiah (son of Jehoiada)]]. Source: stored WEB 1 Samuel 27:6; 30:14; 2 Samuel 8:18; 20:23. WEB 1 Chronicles 18:17
+checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### *The South of the Cherethites* — 1 Samuel 30:14
 
 The Egyptian slave names three parts of [[The Negev]] that the Amalekites raided: *the South of the Cherethites*
@@ -16,8 +26,7 @@ The Egyptian slave names three parts of [[The Negev]] that the Amalekites raided
 the books stored so far. The Cherethite South stands beside Judah's and Caleb's, and Ziklag, which Achish had held to
 give, lay in that border country (27:6).
 
-**Ahead (WEB checked; not yet ingested).** The name returns as part of David's own guard, *the Cherethites and the
-Pelethites*, under Benaiah son of Jehoiada (2 Samuel 8:18; 20:7, 23), and *all the Cherethites, and all the Pelethites*
+**Ahead (WEB checked; not yet ingested).** After 2 Samuel 8:18 (above), the guard returns under Benaiah at 20:7, 23, and *all the Cherethites, and all the Pelethites*
 march out with David when he flees Absalom (2 Samuel 15:18). The prophets set them beside the Philistines on the coast:
 *I will cut off the Cherethites, and destroy the remnant of the sea coast* (Ezekiel 25:16); *Woe to the inhabitants of
 the sea coast, the nation of the Cherethites! … Canaan, the land of the Philistines* (Zephaniah 2:5). In the WLC files
@@ -30,10 +39,12 @@ through `2Sam`, 2026-11-30.
 
 ## Timeline / key events
 - Their part of the South raided by the Amalekites — 1 Samuel 30:14, [[David Recovers the Captives of Ziklag]]
-- Cherethites and Pelethites as David's guard — 2 Samuel 8:18; 15:18; 20:7, 23 *(not yet ingested)*
+- Under Benaiah with the Pelethites, David's guard — 2 Samuel 8:18, [[David's Victories and Officials]]
+- With David in his flight, and after Sheba — 2 Samuel 15:18; 20:7, 23 *(not yet ingested)*
 - Named with the Philistines in prophetic oracles — Ezekiel 25:16; Zephaniah 2:5 *(not yet ingested)*
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*, under Benaiah.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:14; *the South of the Cherethites*, raided by Amalek.
 
 ## Related people
@@ -41,6 +52,8 @@ through `2Sam`, 2026-11-30.
 - [[Amalek]] — who raided their South
 - [[Caleb (son of Jephunneh)]] — whose South is named beside theirs (30:14)
 - [[David]] — whose guard later bears their name
+- [[The Pelethites]] — always named with them in David's guard
+- [[Benaiah (son of Jehoiada)]] — their commander (2 Samuel 8:18)
 
 ## Themes associated
 - [[The Nations]]

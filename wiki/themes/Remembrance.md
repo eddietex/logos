@@ -876,7 +876,15 @@ king *set up a monument for himself*, *maṣṣîḇ lô yāḏ* (12, WLC), a *h
 bible-api.com). See [[Saul Rejected over Amalek]] and [[Blot Out - The Flood, Amalek, and God's Book]]. Source:
 stored WEB Exodus 17:14; Deuteronomy 25:17–19; 1 Samuel 2:21; 15:2–4, 12. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### The recorder — 2 Samuel 8:16
+
+*Jehoshaphat the son of Ahilud was recorder*, *mazkîr* (8:16, WLC), a hiphil participle of *zāḵar*, *the one who
+causes to remember*. The office is in every list of royal officers and is never described. See
+[[David's Victories and Officials]] and [[Jehoshaphat (son of Ahilud)]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2, 12; *I remember*, *pāqaḏtî*; and a monument for himself.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:12; the stone named Ebenezer, *Yahweh helped us until now*.
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:11, 19; *remember me, and not forget*; *Yahweh remembered her*

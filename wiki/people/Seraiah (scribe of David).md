@@ -1,0 +1,48 @@
+---
+type: person
+also_known_as: [Śərāyâ, Sheva, Shavsha, Shisha]
+tags: [person]
+---
+# Seraiah (scribe of David)
+
+## Overview
+
+David's scribe in the list of 2 Samuel 8:17, *Seraiah was scribe*, *ûśərāyâ sôp̄ēr* (WLC). Qualified by his office,
+because several later Seraiahs appear, among them the chief priest taken by Nebuchadnezzar (2 Kings 25:18, recalled, not
+checked). In the WLC files of Samuel and Kings the name *Śərāyâ* (lemma 8304) occurs in 2 Samuel only here.
+
+### Four names for one office — 2 Samuel 8:17
+
+The scribe's name varies in every list (WLC):
+
+| list | name |
+|---|---|
+| 2 Samuel 8:17 | *Śərāyâ*, Seraiah |
+| 2 Samuel 20:25 | *Šəwāʾ*, Sheva (written *šyʾ*, read *šwʾ*) |
+| 1 Chronicles 18:16 | *Šawšāʾ*, Shavsha |
+| 1 Kings 4:3 | *Šîšāʾ*, Shisha, father of Solomon's scribes Elihoreph and Ahijah |
+
+Whether these are one man whose name the copyists spelled four ways, or more than one man, the text does not say; the
+wiki keeps one page for the scribe of 8:17 and records the others here. If Shisha is the same man, his two sons held
+the office after him under Solomon. *Sôp̄ēr*, *scribe*, *secretary*, is the participle of *sāp̄ar*, *count*, *recount*
+(recalled, not checked).
+
+See [[David's Victories and Officials]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 8:17; 20:25. WEB 1 Kings 4:3; 1 Chronicles 18:16 checked at bible-api.com, 2026-12-01. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
+
+## Timeline / key events
+- Scribe in David's court — 2 Samuel 8:17, [[David's Victories and Officials]]
+- *Sheva* scribe after Absalom's revolt — 2 Samuel 20:25 *(not yet ingested)*
+
+## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:17; *Seraiah was scribe*.
+
+## Related people
+- [[David]] — his king
+- [[Jehoshaphat (son of Ahilud)]] — the recorder listed with him (8:16)
+
+## Themes associated
+- [[Kingship and Empire]]
+- [[Language and Speech]]

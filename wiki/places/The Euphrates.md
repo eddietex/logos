@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *At the River* — 2 Samuel 8:3
+
+*David struck also Hadadezer … as he went to recover his dominion at the River* (8:3). In the Leningrad Codex the word
+*pərāṯ*, *Euphrates*, is a *qere*: read, not written (morphhb marks it `x-qere`). The WEB's *the River* follows the written
+text; Chronicles writes *by the river Euphrates* (1 Chronicles 18:3). Whose dominion, David's or Hadadezer's, the
+Hebrew does not say. It is the nearest the narrative comes to the border of Genesis 15:18 before Solomon. See
+[[David's Victories and Officials]] and [[Hadadezer]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ### The covenant at Shechem — Joshua 24:1–28
 
 *The River* (2–3, 14–15): the fathers *lived of old time beyond the River* and *served other gods*, and Yahweh *took* Abraham from there. The gods *beyond the River* are one of the options Joshua sets before Israel, with Egypt's and the Amorites' (14–15). The WEB does not name the Euphrates in this chapter; the identification follows the wiki's reading of *the River* elsewhere.
@@ -82,6 +91,7 @@ See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
 
 ## Appears in
 
+- [[David's Victories and Officials]] — 2 Samuel 8:3; *the River*, toward which Hadadezer, or David, was going.
 - [[The Covenant at Shechem]] — Joshua 24:1–28; *beyond the River*, where the fathers served other gods (2, 14–15).
 - [[After the Death of Moses]] — Joshua 1:1–9; *the great river, the river Euphrates* in the border given Joshua (4).
 
@@ -119,7 +129,8 @@ See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
   [[Jacob's Flight from Laban]]
 - The boundary formula repeated to Israel — Exodus 23:31; Deuteronomy 1:7 ([[Leave Horeb and Possess the Land]]),
   11:24; Joshua 1:4
-- David strikes Hadadezer *"as he went to recover his dominion at the River"* — 2 Samuel 8:3
+- David strikes Hadadezer *"as he went to recover his dominion at the River"* — 2 Samuel 8:3,
+  [[David's Victories and Officials]]
 - Solomon's rule reaches from it to the border of Egypt — 1 Kings 4:21, 24
 - Jeremiah's ruined loincloth — Jeremiah 13:1–7
 - Nebuchadnezzar takes everything from the brook of Egypt to it — 2 Kings 24:7

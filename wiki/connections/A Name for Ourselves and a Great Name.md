@@ -21,6 +21,7 @@ tags: [connection]
 - **Philippians 2:6–11** — one who did not consider equality with God something to be grasped, and is
   given *"the name which is above every name"*.
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:23, 26** — *to make himself a name*; *Let your name be magnified forever*
+- [[David's Victories and Officials]] — **2 Samuel 8:13** — *David made a name* (WEB *earned a reputation*)
 
 ## Analysis
 
@@ -107,3 +108,12 @@ an everlasting name*) repeat (WEB checked). And David asks *Let your name be mag
 make a name for itself; Yahweh promised David a great one; David asks that Yahweh's be the great one, and his house be
 established beside it. See [[David's Prayer Before Yahweh]]. Source: stored WEB Genesis 11:4; 2 Samuel 7:9, 23, 26. WEB Nehemiah 9:10; Isaiah 63:12
 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### David made a name — 2 Samuel 8:13
+
+The next chapter says it happened, in Babel's words: *wayyaʿaś dāwiḏ šēm*, *David made a name* (8:13, WLC; WEB *David
+earned a reputation*), *ʿāśâ* and *šēm* as in *let's make a name for ourselves* (*naʿăśeh-lānû šēm*, Genesis 11:4) and
+*I will make you a great name* (*wəʿāśiṯî ləḵā šēm gāḏôl*, 7:9). The subject is David, not Yahweh, in a list whose
+refrain is *Yahweh gave victory to David wherever he went* (8:6, 14). The narrator puts the two side by side and does not
+reconcile them; the name David makes is the one Yahweh promised to make. See [[David's Victories and Officials]].
+Source: stored WEB Genesis 11:4; 2 Samuel 7:9; 8:6, 13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

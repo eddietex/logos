@@ -73,13 +73,16 @@ established by the stored texts and is retained only as an interpretive possibil
 | Genesis 15:18 | the Euphrates | never held |
 | Numbers 34:7–9 | Mount Hor / Lebo-hamath | the working survey; roughly Canaan proper |
 | Joshua 13–19 | tribal allotments | smaller still; the coast and valleys unconquered |
+| 2 Samuel 8:3–6 | *at the River* (*Euphrates* a *qere*) | Hadadezer beaten on his way there; garrisons in Damascus, not at the river |
 | 1 Kings 4:21, 24 | *"from the River"* | tribute-paying vassals, not settled territory, for one reign |
 | Ezekiel 47:15–20 | Lebo-hamath again | the restoration draws Numbers 34, not Genesis 15 |
 
 The pattern is that **the Bible's own working definition of the land is Numbers 34, and Genesis
 15:18 is a horizon.** Even Solomon's empire, the closest approach, is described as rule *over kings*
 between the River and Egypt — an imperial sphere, not an occupied country — and it lasts one
-generation.
+generation. David's summary comes nearest before it: Hadadezer is struck *as he went to recover his
+dominion at the River* (2 Samuel 8:3), where the written text has only *the River* and *Euphrates* is
+supplied for reading; see [[David's Victories and Officials]].
 
 Scripture also states the outcome both ways without embarrassment. Joshua 21:43–45 declares the
 promise fully kept, *"not a word failed of any good thing which Yahweh had spoken"*; Judges 1 lists,

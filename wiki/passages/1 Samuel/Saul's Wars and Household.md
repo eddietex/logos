@@ -165,7 +165,7 @@ unrevoked. The next pericope, *Saul Rejected over Amalek* (15:1–35, planned, n
 - [[The Nations]] — the six enemies around Israel (14:47–48)
 
 ## Cross-references
-- 2 Samuel 8:1–18 — David's wars and officials; *wherever he went* —
+- [[David's Victories and Officials]] (2 Samuel 8:1–18) — David's wars and officials; *wherever he went* —
   [[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]]
 - Judges 2:14, 16 — *enemies all around*; *saved them out of the hand of those who plundered them*
 - 1 Samuel 7:13 — *all the days of Samuel*, against *all the days of Saul* (14:52) —

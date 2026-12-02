@@ -69,6 +69,8 @@ command from Yahweh through Moses to Joshua and declares that Joshua carried it 
 - [[Yahweh Fights for Israel - The Promise and the Day at Gibeon]]
 - [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
 - [[Hazor Burned and the Northern Land Still Remaining]]
+- [[David's Victories and Officials]] (2 Samuel 8:4) — *David hamstrung all the chariot horses, but reserved of them for
+  one hundred chariots*; see [[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]]
 
 ## Notes
 

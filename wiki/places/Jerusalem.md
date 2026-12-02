@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### The shields of gold — 2 Samuel 8:7
+
+*David took the shields of gold that were on the servants of Hadadezer, and brought them to Jerusalem* (8:7), the first
+spoil brought to the new capital. Generations later the priest Jehoiada arms the captains with *the spears and shields
+that had been king David's, which were in Yahweh's house* (2 Kings 11:10, WEB checked; not yet ingested). See
+[[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:7. WEB 2 Kings 11:10 checked at bible-api.com,
+2026-12-01.
+
 ### Taken from the Jebusites — 2 Samuel 5:6–16
 
 *The king and his men went to Jerusalem against the Jebusites, the inhabitants of the land* (5:6). The defenders boast
@@ -160,6 +168,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:7; the gold shields of Hadadezer's servants brought there.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; not named; the king's *house of cedar* and the ark's tent, where the house *for my name* is
   promised.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12–19; not named; the ark brought into *David's city* and set
@@ -205,6 +214,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 ## Events here
 
 - David brings Goliath's head here — 1 Samuel 17:54, [[David Kills Goliath]]
+- David brings Hadadezer's gold shields here — 2 Samuel 8:7, [[David's Victories and Officials]]
 - David reigns here thirty-three years over all Israel and Judah — 2 Samuel 5:5, [[David King over All Israel]]
 - David takes the stronghold of Zion from the Jebusites, names it *David's city*, and builds from the Millo inward —
   2 Samuel 5:6–9, [[David Takes Jerusalem]]

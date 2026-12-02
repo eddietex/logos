@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### Measured with the line — 2 Samuel 8:2, 12
+
+*He struck Moab, and measured them with the line, making them to lie down on the ground; and he measured two lines to
+put to death, and one full line to keep alive. The Moabites became servants to David, and brought tribute* (8:2). The
+narrator gives no reason, and does not connect it with the king who sheltered David's parents (1 Samuel 22:3–4) or with
+Ruth. Chronicles omits the measuring (1 Chronicles 18:2). *Bring tribute*, *nōśəʾê minḥâ*, reverses Ehud's errand, when
+Israel brought tribute to Eglon of Moab (Judges 3:15–18). Balaam saw a scepter that *shall strike through the corners of
+Moab* (Numbers 24:17). Moab's silver and gold are dedicated to Yahweh (8:12). See [[David's Victories and Officials]]
+and [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ### A refuge for David's parents — 1 Samuel 22:3–4
 
 David goes *to Mizpeh of Moab* and asks *the king of Moab*, *Please let my father and my mother come out with you, until
@@ -341,6 +352,7 @@ The prophets then write at length against it: Isaiah 15–16, Jeremiah 48 at for
 first time Moab appears in Exodus.** See [[The Song of the Sea]].
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:2, 12; struck, measured with the line, servants bringing tribute.
 - [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his father and mother with the king of Moab.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.
 - [[Famine and Death in Moab]] — Ruth 1:1–5; *the country of Moab*, where Elimelech's family sojourns ten years and the men die.

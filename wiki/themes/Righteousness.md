@@ -469,7 +469,18 @@ Deuteronomy 25:1, *justify the righteous, and condemn the wicked*: the word judg
 See [[The Murder of Ishbosheth]]. Source: stored WEB Genesis 6:9; Deuteronomy 25:1; 2 Samuel 4:11. Hebrew WLC,
 2026-12-01.
 
+### *Justice and righteousness for all his people* — 2 Samuel 8:15
+
+*David executed justice and righteousness for all his people*, *ʿōśeh mišpāṭ ûṣəḏāqâ* (8:15, WLC). In the files
+checked the pair with *do* first stands in Yahweh's charge to Abraham's household, *to do righteousness and justice*
+(Genesis 18:19), and next comes here; then in the queen of Sheba's words to Solomon (1 Kings 10:9) and in Jeremiah's
+charge to the kings and promise of a righteous Branch (Jeremiah 22:3; 23:5). Samuel says it of David once, between the
+wars and the officers. See [[David's Victories and Officials]] and
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:15; *David executed justice and righteousness for all his people*; the pair of Genesis 18:19.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:11; *wicked men have slain a righteous person in his own house on his bed*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:23; *Yahweh will render to every man his righteousness and
   his faithfulness* (*ṣəḏāqâ* and *ʾĕmûnâ*).

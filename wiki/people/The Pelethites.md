@@ -1,0 +1,42 @@
+---
+type: person
+also_known_as: [Pelethites, happəlēṯî]
+tags: [person, group]
+---
+# The Pelethites
+
+## Overview
+
+A body of David's men always named with [[The Cherethites]]: *the Cherethites and the Pelethites*. WLC lemma 6432,
+*pəlēṯî*. Unlike the Cherethites, they are never named on their own and have no territory in the text.
+
+### With the Cherethites under Benaiah — 2 Samuel 8:18
+
+*Benaiah the son of Jehoiada was over the Cherethites and the Pelethites* (8:18). Their first mention. In the WLC files
+checked, *pəlēṯî* occurs only in that pair, at 2 Samuel 8:18; 15:18; 20:7, 23; 1 Kings 1:38, 44; and 1 Chronicles 18:17.
+They march out with David from Jerusalem when he flees Absalom (15:18), go out with Joab's men after Sheba (20:7), and
+escort Solomon on David's mule to Gihon to be anointed (1 Kings 1:38, 44) (stored WEB for 2 Samuel; 1 Kings from
+the WLC only; not yet ingested). A connection between *pəlēṯî* and *pəlištî*, *Philistine*, is often proposed (recalled, not checked); the
+Hebrew lemmas are distinct, and the wiki does not adopt it.
+
+See [[David's Victories and Officials]] and [[Benaiah (son of Jehoiada)]]. Source: stored WEB 2 Samuel 8:18; 15:18;
+20:7, 23. WEB 1 Chronicles 18:17 checked at bible-api.com, 2026-12-01. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-01.
+
+## Timeline / key events
+- Under Benaiah with the Cherethites — 2 Samuel 8:18, [[David's Victories and Officials]]
+- March out with David in his flight from Absalom — 2 Samuel 15:18 *(not yet ingested)*
+- Pursue Sheba — 2 Samuel 20:7 *(not yet ingested)*
+- Escort Solomon to Gihon — 1 Kings 1:38, 44 *(not yet ingested)*
+
+## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*.
+
+## Related people
+- [[The Cherethites]] — always named with them
+- [[Benaiah (son of Jehoiada)]] — their commander
+- [[David]] — whose guard they are
+
+## Themes associated
+- [[War]]
+- [[Kingship and Empire]]

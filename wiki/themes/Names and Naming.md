@@ -543,7 +543,16 @@ great* (12:2) (WLC). Four verses later the son *will build a house for my name* 
 (Deuteronomy 12:5, 11). David's name and Yahweh's name are both in the oracle, one made great and one housed. See
 [[Yahweh's Covenant with David]] and [[A Name for Ourselves and a Great Name]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 11:4; 12:2. Hebrew WLC, 2026-12-01.
 
+### *David made a name* — 2 Samuel 8:13
+
+*Wayyaʿaś dāwiḏ šēm* (8:13, WLC), WEB *David earned a reputation*. Yahweh promised *I will make you a great name* (7:9);
+here the narrator makes David the subject, in a chapter whose refrain gives the victories to Yahweh. Babel's builders
+said *let's make a name for ourselves* (Genesis 11:4). See [[David's Victories and Officials]] and
+[[A Name for Ourselves and a Great Name]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:13; *David made a name*; the promise of 7:9 with David as subject.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23, 26; *to make himself a name*; *Let your name be magnified forever*, the *great name* of 7:9 turned back to Yahweh.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:9, 13; *a great name*; *a house for my name*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:8; *he called that place Perez Uzzah, to this day*.

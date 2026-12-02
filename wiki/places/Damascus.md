@@ -42,8 +42,19 @@ In [[Return, Return, Shulammite]]: The tower of Lebanon looks toward Damascus in
 movement is narrated. [[Lebanon]] is now linked to Damascus through this comparison.
 Source: stored WEB Song of Solomon 6:11–7:9.
 
+### *The Syrians of Damascus* — 2 Samuel 8:5–6
+
+The city's first part in Israel's own wars. *When the Syrians of Damascus came to help Hadadezer king of Zobah, David
+struck twenty two thousand men of the Syrians. Then David put garrisons in Syria of Damascus; and the Syrians became
+servants to David, and brought tribute* (8:5–6). *Garrisons*, *nəṣîḇîm*, is the word of the Philistine posts in Saul's
+day (1 Samuel 10:5; 13:3). Chronicles spells the name *darmeśeq* (1 Chronicles 18:5–6, WLC). A generation later Rezon,
+a fugitive from Hadadezer, reigns there as Solomon's adversary (1 Kings 11:23–25, WEB checked). See
+[[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Appears in
 
+- [[David's Victories and Officials]] — 2 Samuel 8:5–6; its Arameans help Hadadezer, are struck, and are garrisoned.
 - [[The Rescue of Lot and Melchizedek]] — Genesis 14:15; the landmark for Hobah, and the far end of
   Abram's pursuit
 - [[The Covenant Between the Pieces]] — Genesis 15:2; the city of Eliezer, Abram's steward and, until
@@ -58,6 +69,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[Mamre (place)]] — where the march began
 - [[The Euphrates]] — the great river beyond it, and the far edge of the promise made four verses
   after Eliezer is named
+- [[Zobah]] — whose king its Arameans came to help (2 Samuel 8:5)
 
 ## Events here
 

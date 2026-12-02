@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### In the plunder list — 2 Samuel 8:12
+
+*Of the children of Ammon* is in the list of silver and gold dedicated to Yahweh (8:12), though no war with Ammon has
+been told in 2 Samuel; it follows in chapters 10–12. The summary lists what the narrative will narrate later. See
+[[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ### Among Saul's enemies — 1 Samuel 14:47
 
 *He fought against all his enemies on every side, against Moab, and against the children of Ammon, and against
@@ -175,6 +182,7 @@ displaced five chapters before either of them is born.** See
 **Joshua 12:1–24 — the list of kings.** Ammon's border at the Jabbok bounds Sihon's realm (12:2); no Ammonite land is counted among what Israel took. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:12; *of the children of Ammon*, in the dedicated spoil.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11; Nahash besieges Jabesh Gilead and is routed by Saul.
 - [[Shibboleth]] — Judges 12:1–3; the war Ephraim says it was not called to.

@@ -1015,7 +1015,17 @@ otherwise at Genesis 14:23, Abram's *lest you should say, 'I have made Abram ric
 *Yahweh makes poor, and makes rich*. David asks about the reward but speaks of the reproach (17:26). See [[David Comes to the Camp]].
 Source: stored WEB 1 Samuel 17:12–40; Genesis 14:23; 1 Samuel 2:7; Hebrew WLC.
 
+### Gold shields and bronze — 2 Samuel 8:7–12
+
+The spoil of the north: *the shields of gold that were on the servants of Hadadezer*, *a great quantity of brass*
+from Betah and Berothai, and Toi's *vessels of silver, vessels of gold, and vessels of brass* (8:7–10). None of it is
+kept as the king's: it is dedicated to Yahweh (8:11). Chronicles says the bronze became Solomon's sea and pillars
+(1 Chronicles 18:8). The law of the king forbade him to *greatly multiply to himself silver and gold* (Deuteronomy
+17:17). See [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:7–12; gold shields, bronze, silver and gold vessels, all dedicated to Yahweh.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16–31; *David's plunder*; equal shares; gifts to Judah.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:6, 9; Ziklag granted and belonging *to the kings of Judah to
   this day*; plunder of sheep, cattle, donkeys, camels, and clothing.

@@ -55,6 +55,16 @@ longer has (28:6). Whether David's first inquiries at Keilah (23:2, 4) were made
 
 Source: stored WEB 1 Samuel 23:1–14; 28:6; 30:7. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Ahimelech the son of Abiathar* — 2 Samuel 8:17
+
+David's list of officers names *Zadok the son of Ahitub and Ahimelech the son of Abiathar* as priests (8:17). That makes
+Abiathar the father of an Ahimelech, where 1 Samuel 22:20 made him the son of one. The second list has *Zadok and
+Abiathar were priests* (20:25), and so does Solomon's (1 Kings 4:4); 1 Chronicles 24:6 agrees with 8:17, and 1 Chronicles
+18:16 reads *Abimelech the son of Abiathar*. Either 8:17 has the names inverted, or Abiathar had a son named for his
+father. The wiki records both on [[Ahimelech (son of Abiathar)]] and does not choose. See
+[[David's Victories and Officials]]. Source: stored WEB 1 Samuel 22:20; 2 Samuel 8:17; 20:25. WEB 1 Kings 4:4;
+1 Chronicles 18:16; 24:6 checked at bible-api.com, 2026-12-01.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -62,10 +72,12 @@ Source: stored WEB 1 Samuel 23:1–14; 28:6; 30:7. Hebrew WLC (OpenScriptures mo
   [[David Saves Keilah]]
 - Brings the ephod to David at burned Ziklag; David is told to pursue and will recover all — 1 Samuel 30:7–8,
   [[David Recovers the Captives of Ziklag]]
+- Named as the father of *Ahimelech*, priest with Zadok — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:17; named only as the father of *Ahimelech*, priest with Zadok.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7; *Please bring the ephod here to me*.
 - [[David Saves Keilah]] — 1 Samuel 23:6, 9; *he came down with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:20–23; the one son of Ahimelech who *escaped*; *you will be safe with me*.
@@ -79,6 +91,8 @@ Source: stored WEB 1 Samuel 23:1–14; 28:6; 30:7. Hebrew WLC (OpenScriptures mo
 - [[Saul]] — who ordered it (22:16–18)
 - [[Ahijah (son of Ahitub)]] — the priest with the ephod at Saul's side (14:3); his uncle, or his father under another
   name (left open)
+- [[Ahimelech (son of Abiathar)]] — his son by 2 Samuel 8:17, or his father under an inverted reading
+- [[Zadok (son of Ahitub)]] — the priest beside him (20:25), who replaces him (1 Kings 2:35)
 
 ## Themes associated
 - [[Priesthood]] — the surviving priest of Eli's line, and the ephod with David

@@ -16,8 +16,9 @@ tags: [connection]
 - **Romans 9:10–13** — Paul quotes **both**, in that order, as one argument; his next Torah examples
   are Moses (Exodus 33:19) and Pharaoh (Exodus 9:16), at 9:15–18 —
   [[For This Very Purpose - Exodus 9.16 in Romans 9.17]]
-- 2 Samuel 8:13–14; 1 Kings 11:14–22; 2 Kings 8:20–22 — the political relation the oracle forecast,
-  established and then lost
+- [[David's Victories and Officials]] (2 Samuel 8:13–14); 1 Kings 11:14–22; 2 Kings 8:20–22 — the political relation
+  the oracle forecast, established and then lost; see also
+  [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]]
 - Genesis 27:29, 37, 40 — Isaac's blessing over Jacob (*"Be lord over your brothers"*) and the
   remainder given to Esau (*"you shall shake his yoke from off your neck"*)
 - Obadiah 10–14; Amos 1:11; Psalm 137:7 — the prophets on Edom, always in the language of brotherhood

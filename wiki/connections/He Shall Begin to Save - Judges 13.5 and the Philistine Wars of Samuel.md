@@ -19,7 +19,8 @@ tags: [connection]
 - 1 Samuel 9:16 — of Saul: *He will save my people out of the hand of the Philistines* (same)
 - [[Abner Comes Over to David]] — 2 Samuel 3:18; of David: *By the hand of my servant David, I will save my people
   Israel out of the hand of the Philistines* (stored WEB)
-- 2 Samuel 8:1 — *After this, David struck the Philistines and subdued them* (same)
+- [[David's Victories and Officials]] — 2 Samuel 8:1; *After this, David struck the Philistines and subdued them*
+  (stored WEB)
 - [[Saul's Wars and Household]] — 1 Samuel 14:52; *severe war against the Philistines all the days of Saul*.
 - [[Samson's Riddle]] — Judges 14:4, 19; *he sought an occasion against the Philistines*, and thirty struck at Ashkelon.
 - [[The Ark Is Captured]] — 1 Samuel 4:1b–11; the Philistines still dominant: *that you not be servants to the

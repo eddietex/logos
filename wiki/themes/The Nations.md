@@ -763,7 +763,17 @@ here not by its king, as in *like all the nations* (1 Samuel 8:5, 20), but by it
 [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]]. Source: stored WEB
 Deuteronomy 4:7, 34; 1 Samuel 8:5, 20; 2 Samuel 7:23. WEB 1 Chronicles 17:21 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### Every border — 2 Samuel 8:1–14
+
+Eight peoples in fourteen verses: the Philistines, Moab, Zobah, the Arameans of Damascus, Hamath, Ammon, Amalek, and
+Edom (8:1–14). Most become *servants to David* and bring tribute; one, Toi of Hamath, sends to bless him (8:10). Five
+of Saul's six enemies (1 Samuel 14:47) are here; Balaam's oracle of Moab and Edom struck (Numbers 24:17–18) is matched
+without being cited. See [[David's Victories and Officials]] and
+[[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:1–14; Philistines, Moab, Zobah, Damascus, Hamath, Ammon, Amalek, and Edom subdued or at peace.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *What one nation in the earth is like your people*; *from the nations and their gods*.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *What about these Hebrews?*; a Philistine king's *As Yahweh
   lives* and *as an angel of God*.

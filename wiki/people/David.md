@@ -812,7 +812,31 @@ nothing more of building. The man who spoke of *a house of cedar* (7:2) quotes t
 Source: stored WEB Deuteronomy 4:7, 34–35; 9:26; 33:29; 1 Samuel 13:14; 18:18; 2 Samuel 7:1–29. WEB 1 Chronicles
 17:16–27 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Wherever he went* — 2 Samuel 8:1–18
+
+The summary of his wars. He strikes the Philistines and *subdues* them, the verb last used of them under Samuel
+(1 Samuel 7:13); strikes Moab and has the captives lie on the ground and measured with a line, *two lines to put to
+death, and one full line to keep alive* (8:2), the country where he once lodged his father and mother (1 Samuel 22:3–4),
+with no reason given; beats [[Hadadezer]] of Zobah and the Arameans of Damascus, hamstrings the chariot horses but keeps
+a hundred chariots' worth, garrisons Aram and Edom, and brings the gold shields to Jerusalem (8:3–8, 14). He receives
+[[Toi]]'s son with gifts and *dedicated these to Yahweh*, with the silver and gold of every nation he subdued (8:9–12):
+the king who will not build the house gathers its metal (1 Kings 7:51). Twice the narrator says *Yahweh gave victory to
+David wherever he went* (8:6, 14), the promise of 7:9, *I have been with you wherever you went*; once, *David made a
+name* (8:13), the promise of 7:9 again, *I will make you a great name*, with David as the subject. Then the only verse in
+Samuel that says it of him: *David executed justice and righteousness for all his people* (8:15), Yahweh's charge to
+Abraham's household (Genesis 18:19). His court follows, Joab over the army and *David's sons* called *kōhănîm*,
+*priests* (8:16–18). See [[David's Victories and Officials]],
+[[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]],
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]], and
+[[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]].
+
+Source: stored WEB Genesis 18:19; 1 Samuel 7:13; 22:3–4; 2 Samuel 7:9; 8:1–18. WEB 1 Kings 7:51; 1 Chronicles 18 checked
+at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
+- 2 Samuel 8:1–18 — subdues the Philistines; measures Moab with the line; defeats Hadadezer and the Arameans of
+  Damascus; hamstrings the chariot horses; garrisons Aram and Edom; dedicates the spoil to Yahweh; *made a name*;
+  *executed justice and righteousness for all his people*; his officers listed. [[David's Victories and Officials]]
 - 2 Samuel 7:18–29 — goes in and sits before Yahweh; *Who am I, Lord Yahweh?*; praises Yahweh and Israel in Moses'
   words; asks Yahweh to *do as you have spoken* and to bless his house forever. [[David's Prayer Before Yahweh]]
 - 2 Samuel 7:1–17 — in his house of cedar with rest from his enemies; tells Nathan the ark is *within curtains*; told by
@@ -926,6 +950,8 @@ Source: stored WEB Deuteronomy 4:7, 34–35; 9:26; 33:29; 1 Samuel 13:14; 18:18;
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:1–18; *Yahweh gave victory to David wherever he went*; *dedicated
+  these to Yahweh*; *executed justice and righteousness for all his people*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *sat before Yahweh*; *Who am I, Lord Yahweh*; *your servant* ten
   times; *confirm it forever, and do as you have spoken*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; *the king*, in a house of cedar; *my servant David*; *I took you from the sheep pen*; *a
@@ -1008,6 +1034,12 @@ Source: stored WEB Deuteronomy 4:7, 34–35; 9:26; 33:29; 1 Samuel 13:14; 18:18;
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Hadadezer]] — king of Zobah, whom he defeats (2 Samuel 8:3–12)
+- [[Toi]] and [[Joram (son of Toi)]] — the king of Hamath and his son, who send to greet and bless him (8:9–10)
+- [[Jehoshaphat (son of Ahilud)]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]],
+  [[Seraiah (scribe of David)]], and [[Benaiah (son of Jehoiada)]] — his recorder, priests, scribe, and the commander of
+  his guard (8:16–18)
+- [[The Pelethites]] — with the Cherethites, his guard (8:18)
 - [[Nathan (prophet)]] — who tells him *Do all that is in your heart*, and then brings Yahweh's word of a house (2 Samuel 7)
 - [[Uzzah (son of Abinadab)]] and [[Ahio (son of Abinadab)]] — drive the ark's new cart; Uzzah struck at the threshing
   floor, and David names the place for him (2 Samuel 6:3–8)
@@ -1060,8 +1092,10 @@ Source: stored WEB Deuteronomy 4:7, 34–35; 9:26; 33:29; 1 Samuel 13:14; 18:18;
   kingdom to David and comes to him at Hebron (2 Samuel 2:8–9; 3:6–21)
 
 ## Themes associated
-- [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise
+- [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise; borders, tribute, and a court
+  (2 Samuel 8)
 - [[Covenant]] — the promise of 2 Samuel 7, [[Yahweh's Covenant with David]]
 - [[Prayer]] — the inquiries at Keilah, all answered (23:2, 4, 10–12); the prayer before Yahweh after the promise (2 Samuel 7:18–29)
 - [[Vengeance]] — *may Yahweh avenge me of you; but my hand will not be on you* (24:12)
 - [[Guilt and Conscience]] — *David's heart struck him* (24:5)
+- [[Righteousness]] — *David executed justice and righteousness for all his people* (2 Samuel 8:15)

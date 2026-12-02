@@ -46,7 +46,8 @@ twelve princes and Jacob's twelve sons, and by the same arithmetic of a wife plu
 Job 1:1; 32:2; Lamentations 4:21; Jeremiah 25:23 — Buz the clan of [[Elihu the Buzite]]); Kemuel is *"the father of Aram"*, so the Arameans are his
 grandsons; **Chesed** stands behind *Kaśdîm*, the **Chaldeans** of [[Ur of the Chaldees]], the city
 his brother left; Maacah is a small Aramean kingdom below Hermon (Deuteronomy 3:14; 2 Samuel 10:6);
-Tebah is plausibly the town David plunders at 2 Samuel 8:8. Hazo, Pildash, Jidlaph, Gaham, and Tahash
+Tebah is plausibly the town David plunders at 2 Samuel 8:8, written there *Betah* with the
+consonants reordered and *Tibhath* in 1 Chronicles 18:8 (see [[Betah]]). Hazo, Pildash, Jidlaph, Gaham, and Tahash
 are attested nowhere else. **The genealogy is Genesis describing the Aramean peoples as a household**,
 and none of the eleven has a page in this wiki; they are handled on the passage page, on the
 precedent of [[The Table of Nations]].

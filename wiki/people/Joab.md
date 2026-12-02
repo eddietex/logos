@@ -13,6 +13,21 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### *Over the army* — 2 Samuel 8:16
+
+First in the list of David's officers: *Joab the son of Zeruiah was over the army*, *ʿal-haṣṣāḇāʾ* (8:16, WLC). The man
+David cursed at Abner's grave (3:29) and called *too hard for me* (3:39) holds the first office of the kingdom, and the
+narrator does not say how; Chronicles' account of Jerusalem gives a reason, *Whoever strikes the Jebusites first shall be
+chief and captain* (1 Chronicles 11:6). The Valley of Salt, which Samuel credits to David and Chronicles to Abishai, is
+Joab's in the title of Psalm 60: *when Joab returned, and struck of Edom in the Valley of Salt twelve thousand* (WLC
+60:2). He keeps the office in the second list (20:23); in Solomon's, Benaiah has it (1 Kings 4:4). See
+[[David's Victories and Officials]],
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]], and
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]].
+
+Source: stored WEB 2 Samuel 3:29, 39; 8:16; 20:23. WEB 1 Chronicles 11:6; 1 Kings 4:4 checked at bible-api.com,
+2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Not named at Jerusalem; *chief* in Chronicles — 2 Samuel 5:6–10
 
 2 Samuel's account of the capture of Jerusalem does not name him: *The king and his men* go up, *David took the
@@ -98,8 +113,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   3:22–39.
 - Not named in the capture of Jerusalem; in the Chronicles parallel, first up against the Jebusites and made *chief* —
   2 Samuel 5:6–10; 1 Chronicles 11:6–8.
+- *Over the army* in David's list of officers; credited in Psalm 60's title with the Valley of Salt — 2 Samuel 8:16.
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:16; *Joab the son of Zeruiah was over the army*.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–10; not named; in 1 Chronicles 11:6, 8 he goes up first, is made *chief*, and
   repairs the rest of the city.
 - [[Joab Murders Abner]] — 2 Samuel 3:22–31, 39; accuses Abner, recalls him from the well of Sirah, and kills him in the
@@ -115,6 +132,7 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Zeruiah]] — his mother (26:6; 2 Samuel 2:13, 18)
 - [[David]] — his uncle (1 Chronicles 2:15–16) and king
 - [[Abner]] — Saul's army captain, whom Joab fights at Gibeon (2 Samuel 2:13–28) and later kills at Hebron (3:27–30)
+- [[Benaiah (son of Jehoiada)]] — commander of the guard in the same list (8:18), and later in Joab's place (1 Kings 2:35)
 
 ## Themes associated
 - [[War]]

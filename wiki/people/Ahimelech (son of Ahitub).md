@@ -10,8 +10,9 @@ tags: [person]
 The priest of Yahweh at [[Nob]], and the central priestly figure of 1 Samuel 21–22. In 21:1–9 he is called *Ahimelech
 the priest*; chapter 22 supplies his patronymic, *Ahimelech the priest, the son of Ahitub* (22:9, 11, 20, stored WEB). Qualified from the start by his father's name — matching [[Ahijah (son of Ahitub)]] and
 [[Ahitub (son of Phinehas)]] — because [[Ahimelech the Hittite]] appears later in the same book (1 Samuel 26:6,
-[[David Spares Saul at the Hill of Hachilah]]) and an `Ahimelech son of Abiathar` is named in 2 Samuel 8:17 and
-1 Chronicles 24:3 (recalled, not checked).
+[[David Spares Saul at the Hill of Hachilah]]) and an *Ahimelech the son of Abiathar* is named in 2 Samuel 8:17 and
+1 Chronicles 24:6 (WEB checked); he has his own page, [[Ahimelech (son of Abiathar)]], where the inversion of
+1 Samuel 22:20 is recorded.
 
 By his patronymic *son of Ahitub*, Ahimelech belongs to the priestly house of [[Eli]] through [[Phinehas (son of Eli)]]
 and [[Ahitub (son of Phinehas)]] (14:3; 22:9, 20), and thus stands under the sentence spoken against Eli's house at
@@ -94,6 +95,8 @@ See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 1
 - [[David]] — whom he feeds with holy bread and arms with Goliath's sword, believing him on the king's errand (21:1–9)
 - [[Doeg]] — Saul's Edomite servant present at Nob, who watches and later betrays and kills him (21:7; 22:9–18)
 - [[Saul]] — the king whose business Ahimelech believes David is carrying out (21:2, 8), and who condemns him in ch. 22
+- [[Ahimelech (son of Abiathar)]] — *Ahimelech the son of Abiathar*, priest with Zadok (2 Samuel 8:17); his grandson
+  and namesake, or himself with the names inverted (left open)
 
 ## Themes associated
 - [[Priesthood]]

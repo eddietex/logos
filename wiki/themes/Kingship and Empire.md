@@ -1055,7 +1055,19 @@ heir (7:15). See [[Yahweh's Covenant with David]], [[Established King over Israe
 [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]], and
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:1–17; 1 Samuel 8:7; Deuteronomy 17:18.
 
+### Borders, tribute, and a court — 2 Samuel 8:1–18
+
+The reign in summary. Every border is subdued in one sweep: Philistines, Moab, Zobah, Damascus, Edom, with garrisons in
+Aram and Edom and tribute from Moab and Aram (8:1–14). Then the inside of the kingdom: *David reigned over all Israel;
+and David executed justice and righteousness for all his people* (8:15), and the first list of royal officers, army,
+recorder, priests, scribe, guard (8:16–18). Saul's summary named a commander and a family (1 Samuel 14:49–51); David's
+names a government, the shape Samuel warned of in *the manner of the king* (1 Samuel 8:11–17). See
+[[David's Victories and Officials]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:1–18; *David reigned over all Israel*; borders, garrisons, tribute, and the first list of officers.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:25–29; *the house of your servant David will be established before you*; the king asks only that the promise stand.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the dynastic promise: *I will establish the throne of his kingdom forever*; the king as Yahweh's son.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; the Philistines come up at the news of the anointing; the king goes

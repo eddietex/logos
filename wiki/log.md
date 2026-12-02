@@ -31372,3 +31372,74 @@ files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kg
 *ʾăḏōnāy yhwh* as *yĕhōwih* to avoid a doubled *ʾăḏōnāy* is recalled, not checked.
 
 Link check: `scripts/link-check.sh` exits 0; no wrapped or dangling links; baseline 52 not-yet-started books.
+
+## [2026-12-01] ingest | 2 Samuel 8.1-18 — David's Victories and Officials
+
+Created: passage [[David's Victories and Officials]]; people [[Hadadezer]], [[Toi]], [[Joram (son of Toi)]],
+[[Jehoshaphat (son of Ahilud)]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]],
+[[Seraiah (scribe of David)]], [[Benaiah (son of Jehoiada)]], and [[The Pelethites]]; places [[Betah]], [[Berothai]],
+and [[The Valley of Salt]]; connections [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]] (the parallel
+point by point),
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]] (the four lists of officers;
+the non-Levitical *kōhēn* in three of them),
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]] (*ʿāśâ mišpāṭ ûṣəḏāqâ*;
+six verses Genesis–2 Chronicles in the WLC files checked),
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]],
+[[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]] (*ʿiqqēr*, lemma 6131, only in these verses
+and 1 Chronicles 18:4), and [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]].
+
+Revised: book [[2 Samuel]] (overview paragraph, box, themes, people, places); people [[David]] (new section, timeline,
+appears-in, related people, themes), [[Joab]], [[Abishai]], [[Abiathar]], [[The Cherethites]], [[The Philistines]],
+[[Amalek]] (new sections), [[Ahimelech (son of Ahitub)]], [[Ahitub (son of Phinehas)]], [[King of Moab (of David's time)]]
+(the *recalled, not checked* note on 8:2 replaced with the stored text), [[Zeruiah]], [[Nahor (brother of Abram)]], and
+[[Reumah]]; places [[Zobah]], [[Hamath]], [[Damascus]], [[Aram (place)]], [[Moab (place)]], [[Ammon]], [[Edom]],
+[[The Euphrates]], [[Jerusalem]] (new sections), [[The Land of the Philistines]], and [[Rehob]]; themes
+[[Kingship and Empire]], [[War]], [[Righteousness]], [[The Nations]], [[Holiness]], [[Wealth and Possessions]],
+[[Slavery and Servitude]], [[Priesthood]], [[Names and Naming]], [[Redemption]], [[Remembrance]] (new sections and key
+passages); connections [[A Name for Ourselves and a Great Name]] (new section),
+[[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]] (passage linked; *wherever you went* of 7:9),
+[[From the River of Egypt to the Euphrates]] (table row), [[He Shall Begin to Save - Judges 13.5 and the Philistine Wars of Samuel]],
+and [[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]] (passage linked); passages
+[[Saul's Wars and Household]], [[Yahweh's Covenant with David]], [[David Recovers the Captives of Ziklag]] (stale *not yet
+ingested* pointers replaced), [[David at Nob]], [[Nahor's Line and the Burial of Sarah]], [[The Northern Kings at the Waters of Merom]],
+[[Jacob Blesses His Sons]], [[Balaam's Last Oracles]], [[The Law for the King]], and
+[[The Three Visitors and Abraham's Intercession]] (cross-references). Also updated `wiki/books/index.md` (17 / 43), People
+Index A-E (two new, eight revised), F-M (three new, two revised), N-Z (four new, two revised), `wiki/places/index.md` (three
+new, ten revised), `wiki/themes/index.md` (eleven revised), Connections Index D-H (two new, three revised), I-N (one new,
+one revised), O-S (one new, one revised), T-Z (two new), and `wiki/index.md`. Frontmatter totals: 550 passages, 458 people,
+651 places, 88 themes, 1060 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 8:1–18 and the planned title stand. No page for *Rehob*, Hadadezer's father: he is
+named only in the patronymic, and a page would force the person-and-place renaming of [[Rehob]], whose note now says the
+collision is held off rather than coming. No pages for *Ahilud*, *Jehoiada* (Benaiah's father), or Zadok's father
+*Ahitub*, all patronymic only; Zadok's Ahitub is not identified with [[Ahitub (son of Phinehas)]]. No place page for
+*the bridle of the mother city* (*meṯeḡ hāʾammâ*). Qualifiers: Zadok and the second Ahimelech by patronymic, matching
+[[Ahimelech (son of Ahitub)]]; Joram by father (later kings of the name); Seraiah by office (many later Seraiahs);
+Jehoshaphat and Benaiah by father. Hadadezer and Toi take bare names (unique in the WLC files checked). The Pelethites
+get a group page like [[The Cherethites]]. Connection subtypes: `parallel`, `thread`, `verbal-parallel`,
+`prophecy-fulfillment`.
+
+Correction: three pages ([[Nahor's Line and the Burial of Sarah]], [[Nahor (brother of Abram)]], [[Reumah]]) said Nahor's
+son *Tebah* stood at 2 Samuel 8:8. The WEB and the WLC have *Betah* (*Beṭaḥ*, lemma 984), the consonants of *Ṭeḇaḥ*
+(lemma 2875) in another order; Chronicles has *Tibhath*. The pages now say so and link [[Betah]].
+
+Contradictions flagged, not resolved: 1,700 horsemen (8:4) against 1,000 chariots and 7,000 horsemen (1 Chronicles 18:4);
+the Valley of Salt's *Syrians* struck by David (8:13) against *Edomites* struck by Abishai (1 Chronicles 18:12) and Edom
+struck by Joab, twelve thousand (Psalm 60 title); *Ahimelech the son of Abiathar* (8:17; 1 Chronicles 24:6) against
+*Abiathar the son of Ahimelech* (1 Samuel 22:20) and *Zadok and Abiathar* (20:25; 1 Kings 4:4), with *Abimelech* in
+1 Chronicles 18:16. Recorded on the passage page, the parallel, and the person pages.
+
+Recorded, not resolved: *After this* introducing wars not yet told (Ammon, 8:12); whether *he* who went to the River
+(8:3) is David or Hadadezer; *pərāṯ* at 8:3 a *qere* without consonants (morphhb `x-qere`); *David's sons were
+kōhănîm* (8:18; WEB *chief ministers*, Chronicles *chief officials*); the missing *over* before the Cherethites at 8:18;
+the scribe as Seraiah, Sheva, Shavsha, or Shisha; the Yahwistic *Joram* against Chronicles' *Hadoram*; no reason given for
+the measuring of Moab.
+
+Sources: 2 Samuel 8:1–18 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Chronicles 18; 24:6; 1 Kings 2:35; 4:1–6; 7:51; 10:9; 11:23–25; 2 Kings 11:10; 14:7; Psalm 60:1–12;
+Jeremiah 22:3; 23:5 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and
+`Jer`, checked 2026-12-01; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages:
+*Metheg-ammah* as a transliteration; the meaning of *Hadadezer*, *Joram*, and *Hadoram*; Psalm 16:6; 1 Kings 10:26;
+1 Chronicles 6:8, 11–12; 24:3; the *r*/*d* confusion as the usual explanation of 8:13.
+

@@ -337,7 +337,8 @@ the kindness stays.
 - [[Moses Returns to Egypt]] (Exodus 4:22) — *Israel is my son, my firstborn*
 - [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] — the parallel, point by point
 - [[David's Prayer Before Yahweh]] (2 Samuel 7:18–29) — David's answer: *Who am I, Lord Yahweh, and what is my house?*
-- 2 Samuel 8:1 *(not yet ingested)* — *After this, David struck the Philistines*
+- [[David's Victories and Officials]] (2 Samuel 8:1–18) — *After this, David struck the Philistines*; *Yahweh gave
+  victory to David wherever he went* (8:6, 14), the *wherever you went* of 7:9
 - 2 Samuel 23:5 *(not yet ingested)* — *an everlasting covenant*
 - Psalm 89 and Psalm 132 *(not yet ingested)* — the oracle retold as a covenant and an oath
 - 1 Kings 5:3–5; 8:15–20 *(not yet ingested)* — Solomon's account of the promise

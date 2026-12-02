@@ -12,8 +12,9 @@ brother, the son of Phinehas, the son of Eli* (1 Samuel 14:3, stored WEB). So he
 [[Phinehas (son of Eli)]], the brother of [[Ichabod]], and the father of [[Ahijah (son of Ahitub)]]. Nothing he does
 is narrated. *ʾĂḥîṭûḇ* (WLC) is commonly glossed *my brother is good* (recalled, not checked).
 
-Qualified by his father from the start, because an Ahitub father of Zadok appears later (the name *ʾĂḥîṭûḇ* is at 2 Samuel 8:17
-in the WLC; 2 Samuel is not yet stored in WEB). [[Ahimelech (son of Ahitub)]], priest at [[Nob]] (1 Samuel 21:1–9;
+Qualified by his father from the start, because an Ahitub father of Zadok appears later (*Zadok the son of Ahitub*, 2 Samuel 8:17, stored
+WEB; see [[Zadok (son of Ahitub)]]). The text does not identify Zadok's father with this Ahitub, and the wiki keeps
+them apart. [[Ahimelech (son of Ahitub)]], priest at [[Nob]] (1 Samuel 21:1–9;
 22:9, 11, 12, 20, stored WEB), is presumably his son as well, and the [[Ithamar]] page already reads him so. Chapter
 22 does not settle it: it gives Ahimelech the patronymic four times (22:9, 11, 12, 20) and never names Ahitub's father.
 If they are the same Ahitub, his grandson is [[Abiathar]], the one priest to escape Nob (22:20). See

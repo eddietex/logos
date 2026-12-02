@@ -111,6 +111,8 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 
 ## Appears in
 
+- [[David's Victories and Officials]] — 2 Samuel 8:1; *the bridle of the mother city* taken *out of the hand of the
+  Philistines* (Chronicles: *Gath and its towns*).
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:9; the news of Saul's death sent *into the land of the Philistines all
   around*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16; plunder taken *out of the land of the Philistines*.

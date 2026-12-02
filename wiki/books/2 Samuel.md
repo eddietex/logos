@@ -254,6 +254,30 @@ blessed, and it is blessed forever* (1 Chronicles 17:27); Samuel ends asking. Se
 [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]], and
 [[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]].
 
+[[David's Victories and Officials]] (8:1–18) is a summary, not a story: no scene, no speech, and nothing dated beyond
+*After this* (8:1). It runs the borders in one sweep. [[The Philistines]] are *subdued*, the judges' verb, and *the bridle
+of the mother city* taken (Chronicles: *Gath and its towns*); [[Moab (place)]] is made to lie on the ground and measured
+with a line, *two lines to put to death, and one full line to keep alive*, and brings tribute (8:1–2). In the north
+[[Hadadezer]] of [[Zobah]] is beaten *as he went to recover his dominion at the River* (*Euphrates* is a *qere*, read
+and not written); his chariot horses are hamstrung, as Joshua's were at Merom, all but a hundred chariots' worth; the
+Arameans of [[Damascus]] who come to help him are struck and garrisoned; his gold shields go to Jerusalem and his bronze
+from [[Betah]] and [[Berothai]] (8:3–8). [[Toi]] of [[Hamath]] sends his son [[Joram (son of Toi)]] to bless David, and
+all of it is *dedicated to Yahweh* (8:9–12). *David made a name* in [[The Valley of Salt]], striking eighteen thousand
+*Syrians* (Chronicles: *Edomites*, by Abishai; Psalm 60's title: Edom, twelve thousand, by Joab), and *all the Edomites
+became servants to David* (8:13–14). Twice the list stops on *Yahweh gave victory to David wherever he went* (8:6, 14),
+the words of 7:9, *I have been with you wherever you went*. Then *David executed justice and righteousness for all his
+people* (8:15), the pair of Genesis 18:19, and the officers: [[Joab]] over the army, [[Jehoshaphat (son of Ahilud)]]
+recorder, [[Zadok (son of Ahitub)]] and [[Ahimelech (son of Abiathar)]] priests (1 Samuel 22:20 has *Abiathar the son of
+Ahimelech*), [[Seraiah (scribe of David)]] scribe, [[Benaiah (son of Jehoiada)]] with [[The Cherethites]] and
+[[The Pelethites]], and *David's sons were priests*, *kōhănîm*, which the WEB renders *chief ministers* (8:16–18). See
+[[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]],
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]],
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]],
+[[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]],
+[[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]], and
+[[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -289,7 +313,7 @@ merge, or reorder them freely.
 - [x] [[The Ark Brought to the City of David]] — 2 Samuel 6:12–23
 - [x] [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17
 - [x] [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29
-- [ ] David's Victories and Officials — 2 Samuel 8:1–18
+- [x] [[David's Victories and Officials]] — 2 Samuel 8:1–18
 - [ ] David's Kindness to Mephibosheth — 2 Samuel 9:1–13
 - [ ] The War with Ammon and Aram — 2 Samuel 10:1–19
 - [ ] David and Bathsheba — 2 Samuel 11:1–27
@@ -327,21 +351,24 @@ merge, or reorder them freely.
 - [[Joy and Enjoyment]] — *brought up God's ark … into David's city with joy* (6:12)
 - [[Praise and Song]] — David dances *before Yahweh with all his might*; *with shouting, and with the sound of the trumpet*
   (6:14–15)
-- [[Priesthood]] — the king *girded with a linen ephod*, offering and blessing (6:14, 17–18)
+- [[Priesthood]] — the king *girded with a linen ephod*, offering and blessing (6:14, 17–18); Zadok and Ahimelech
+  priests, and *David's sons were priests* (8:17–18)
 - [[Barrenness]] — *Michal the daughter of Saul had no child to the day of her death* (6:23)
 - [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1); two inquiries in the valley of Rephaim, and two
   different answers (5:19, 23); *your servant has found in his heart to pray this prayer* (7:27)
 - [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6)
 - [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
 - [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31); the Philistines
-  defeated twice in the valley of Rephaim, *Yahweh has gone out before you* (5:17–25)
+  defeated twice in the valley of Rephaim, *Yahweh has gone out before you* (5:17–25); the wars of every border, *Yahweh
+  gave victory to David wherever he went* (8:1–14)
 - [[Brotherhood]] — Israel fighting *their brothers* (2:26–27), and the blood feud of Zeruiah's three sons (2:18–24)
 - [[Marriage]] — six wives at Hebron, among them a king's daughter from Geshur (3:2–5); *more concubines and wives* in
   Jerusalem (5:13)
 - [[Birthright and the Firstborn]] — *his firstborn was Amnon*; the six heirs in order (3:2–5)
 - [[Vengeance]] — *for the blood of Asahel his brother* (3:27, 30)
 - [[Curse]] — David's curse on the house of Joab (3:29)
-- [[Righteousness]] — *wicked men have slain a righteous person in his own house on his bed* (4:11)
+- [[Righteousness]] — *wicked men have slain a righteous person in his own house on his bed* (4:11); *David executed
+  justice and righteousness for all his people* (8:15)
 - [[Covenant]] — *king David made a covenant with them in Hebron before Yahweh* (5:3); the promise of a house, an heir, and a throne
   *forever* (7:11–16), not called a covenant until 23:5
 - [[Call and Election]] — *Yahweh said to you, 'You will be shepherd of my people Israel'* (5:2)
@@ -359,6 +386,10 @@ merge, or reorder them freely.
 - [[Redemption]] — *whom God went to redeem to himself for a people … out of Egypt* (7:23)
 - [[The Nations]] — *What one nation in the earth is like your people*; *the nations and their gods* (7:23)
 - [[Blessing]] — *let it please you to bless the house of your servant* (7:29)
+- [[Holiness]] — *King David also dedicated these to Yahweh* (8:11)
+- [[Wealth and Possessions]] — shields of gold, bronze, and vessels of silver and gold (8:7–12)
+- [[Slavery and Servitude]] — Moab, Aram, and Edom *became servants to David, and brought tribute* (8:2, 6, 14)
+- [[Remembrance]] — Jehoshaphat the *mazkîr*, *recorder* (8:16)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -385,6 +416,11 @@ merge, or reorder them freely.
 - [[Michal]] — *the daughter of Saul*, who despises David from the window and has no child (6:16–23)
 - [[Obed-Edom (the Gittite)]] — whose house Yahweh blesses *because of God's ark* (6:10–12)
 - [[Nathan (prophet)]] — *Go, do all that is in your heart*; brings Yahweh's word of a house (7:2–17)
+- [[Hadadezer]] — *the son of Rehob, king of Zobah*, beaten by David (8:3–12)
+- [[Toi]] and [[Joram (son of Toi)]] — the king of Hamath and his son, who greet and bless David (8:9–10)
+- [[Jehoshaphat (son of Ahilud)]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]],
+  [[Seraiah (scribe of David)]], and [[Benaiah (son of Jehoiada)]] — David's officers (8:16–18)
+- [[The Cherethites]] and [[The Pelethites]] — the guard (8:18)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -408,3 +444,11 @@ merge, or reorder them freely.
 - [[Geba]] and [[Gezer]] — the ends of the second pursuit (5:25)
 - [[Zion]] — *David's city*, which the ark enters at last, into *the tent that David had pitched for it* (6:12–17)
 - [[Egypt]] — *since the day that I brought the children of Israel up out of Egypt* (7:6); *whom you redeemed to yourself out of Egypt* (7:23)
+- [[Moab (place)]] — measured with the line; servants bringing tribute (8:2)
+- [[Zobah]] — Hadadezer's kingdom (8:3)
+- [[The Euphrates]] — *the River* (8:3)
+- [[Damascus]] and [[Aram (place)]] — the Arameans struck and garrisoned (8:5–6)
+- [[Betah]] and [[Berothai]] — Hadadezer's cities, whose bronze David takes (8:8)
+- [[Hamath]] — Toi's kingdom (8:9)
+- [[The Valley of Salt]] — eighteen thousand struck (8:13)
+- [[Edom]] — garrisoned throughout (8:14)

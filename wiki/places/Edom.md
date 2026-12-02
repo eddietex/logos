@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### Garrisoned throughout — 2 Samuel 8:13–14
+
+*He put garrisons in Edom. Throughout all Edom put he garrisons, and all the Edomites became servants to David* (8:14).
+The battle before it is in [[The Valley of Salt]], where Samuel's text has *the Syrians*, *ʾărām*, and Chronicles and
+the title of Psalm 60 have *Edom*, *ʾĕḏôm* (1 Chronicles 18:12; WLC Psalm 60:2); see
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. *Servants* is Isaac's word to
+Esau, *you will serve your brother* (Genesis 27:40), and Balaam's oracle made *Edom a possession* (Numbers 24:18); the
+narrator cites neither. See [[David's Victories and Officials]],
+[[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]], and
+[[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ### The Edomite who obeys — 1 Samuel 22:9–22
 
 *Doeg the Edomite* reports David's visit to Nob (22:9), and when *the servants of the king wouldn't put out their hand
@@ -224,6 +236,7 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 **Joshua 12:1–24 — the list of kings.** Seir again names the direction of Mount Halak's ascent (12:7), not Edomite land taken. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:13–14; *all the Edomites became servants to David*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18, 22; *Doeg the Edomite* reports to Saul and kills the priests of Nob.
 - [[David at Nob]] — 1 Samuel 21:7; *Doeg the Edomite*, Saul's chief herdsman, *detained before Yahweh* at Nob.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.

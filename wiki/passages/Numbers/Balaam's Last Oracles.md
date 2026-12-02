@@ -100,6 +100,8 @@ destruction. Balaam and Balak part company (24:15–25).
 - [[The Counsel of Balaam - Numbers 31.16 and Its Later Readings]]
 - [[The Spirit Came on Him - Balaam, Othniel, and Jephthah]] — 24:2's clause, used of Othniel (Judges 3:10).
 - [[Falling Down Under the Spirit - Balaam and Saul at Naioth]] — 24:2, 4, 10, 16; the same Spirit clause on Saul's messengers and Saul (1 Samuel 19:20, 23), three times, and *falling down*.
+- [[David's Victories and Officials]] (2 Samuel 8:2, 14) — Moab struck and Edom garrisoned in one chapter; see
+  [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]]
 
 ## Notes
 

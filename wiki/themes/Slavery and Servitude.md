@@ -552,7 +552,16 @@ calls himself Saul's *servant* three times (17:32, 34, 36), the word Goliath use
 [[David Comes to the Camp]] and [[The Hebrew Servant Goes Free - Exodus 21, Deuteronomy 15, and Jeremiah 34]]. Source: stored WEB 1 Samuel 17:12–40; Exodus
 21:2–27; Deuteronomy 15:12–18; Hebrew WLC.
 
+### *Servants to David, and brought tribute* — 2 Samuel 8:2, 6, 14
+
+Moab, Aram, and Edom *became servants to David* (*laʿăḇāḏîm*, 8:2, 6; *ʿăḇāḏîm*, 8:14), Moab and Aram *bringing
+tribute*, *nōśəʾê minḥâ*. It is the outcome Goliath set on his duel, *then will we be your servants* (1 Samuel 17:9),
+and the word Isaac spoke to Esau, *you will serve your brother* (Genesis 27:40). See
+[[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:2, 6, 14; Moab, Aram, and Edom *became servants to David, and brought tribute*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:13–15; a sick slave abandoned by his master; *not deliver me up into the hands of my master*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5, 12; 28:2; *your servant*; Achish's delusion that David will
   be *my servant forever* (*ʿeḇeḏ ʿôlām*).

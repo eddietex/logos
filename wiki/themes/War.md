@@ -1204,7 +1204,18 @@ our battles* (1 Samuel 8:20). See [[David Defeats the Philistines in the Valley 
 [[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]]. Source: stored WEB Judges 4:14;
 1 Samuel 8:20; 2 Samuel 5:17–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Yahweh gave victory to David wherever he went* — 2 Samuel 8:1–14
+
+The wars of the reign told as a list, by region, without a single battle scene. The refrain twice gives the victory
+to Yahweh (*wayyōšaʿ yhwh ʾeṯ-dāwiḏ*, 8:6, 14), as the oracle promised, *I have been with you wherever you went* (7:9).
+Two details stand out: Moab's captives measured with a line, two lines to die and one to live (8:2), and the chariot
+horses hamstrung as Joshua's were at Merom, all but a hundred chariots' worth (8:4; Joshua 11:6, 9). See
+[[David's Victories and Officials]], [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]], and
+[[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:1–14; the wars of every border; hamstrung horses; *Yahweh gave victory to David wherever he went*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; two battles with the Philistines in the valley of Rephaim; *Yahweh
   has gone out before you*; *from Geba to Gezer*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:1; *long war between Saul's house and David's house*, summarized, not narrated.

@@ -487,7 +487,16 @@ brought out of Egypt* (Deuteronomy 9:26). The redemption is the ground of the pe
 [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]]. Source: stored WEB
 Exodus 13:15; Deuteronomy 7:8; 9:26; 13:5; 15:15; 24:18; 2 Samuel 7:23–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Yahweh saved David* — 2 Samuel 8:6, 14
+
+*Wayyōšaʿ yhwh ʾeṯ-dāwiḏ bəḵōl ʾăšer hālāḵ* (8:6, 14, WLC): the WEB's *gave victory* is *yāšaʿ*, *save*, the verb
+of Abner's *By the hand of my servant David, I will save my people Israel* (3:18). Saul's summary has the king as subject
+of a different verb (1 Samuel 14:47). See [[David's Victories and Officials]] and
+[[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:6, 14; *Yahweh gave victory* (*yōšaʿ*) *to David wherever he went*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom God went to redeem to himself for a people … out of Egypt*.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *Yahweh worked a great victory for all Israel*, *tǝšûʿâ*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:48; *delivered Israel out of the hands of those who plundered them*.

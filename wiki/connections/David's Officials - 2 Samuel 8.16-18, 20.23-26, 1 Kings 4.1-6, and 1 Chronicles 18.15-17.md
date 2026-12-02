@@ -1,0 +1,51 @@
+---
+type: connection
+subtype: parallel
+tags: [connection]
+---
+# David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17
+
+## Passages involved
+
+- [[David's Victories and Officials]] — 2 Samuel 8:16–18; the first list.
+- 2 Samuel 20:23–26 *(not yet ingested)* — the list after Absalom's and Sheba's revolts (stored WEB).
+- 1 Kings 4:1–6 *(not yet ingested)* — Solomon's *princes* (WEB checked at bible-api.com, 2026-12-01).
+- 1 Chronicles 18:15–17 *(not yet ingested)* — the parallel to 2 Samuel 8 (WEB checked).
+- [[Saul's Wars and Household]] — 1 Samuel 14:50; Saul's one named officer, *Abner the son of Ner*.
+
+## Analysis
+
+| office | 2 Samuel 8:16–18 | 2 Samuel 20:23–26 | 1 Chronicles 18:15–17 | 1 Kings 4:2–6 |
+|---|---|---|---|---|
+| army | Joab son of Zeruiah | Joab | Joab son of Zeruiah | Benaiah son of Jehoiada |
+| guard | Benaiah son of Jehoiada, *and* the Cherethites and Pelethites | Benaiah, *over* the Cherethites and Pelethites | Benaiah, *over* the Cherethites and Pelethites | — |
+| forced labor | — | Adoram | — | Adoniram son of Abda |
+| recorder | Jehoshaphat son of Ahilud | Jehoshaphat son of Ahilud | Jehoshaphat son of Ahilud | Jehoshaphat son of Ahilud |
+| scribe | Seraiah | Sheva | Shavsha | Elihoreph and Ahijah, sons of Shisha |
+| priests | Zadok son of Ahitub, Ahimelech son of Abiathar | Zadok and Abiathar | Zadok son of Ahitub, Abimelech son of Abiathar | Azariah son of Zadok, *the priest*; Zadok and Abiathar |
+| *kōhēn* outside Levi | *David's sons were kōhănîm* | *Ira the Jairite was kōhēn to David* | *the sons of David were chief officials* | *Zabud the son of Nathan was kōhēn, the king's friend* |
+| others | — | — | — | Azariah son of Nathan over the officers; Ahishar over the household |
+
+WEB from stored 2 Samuel and bible-api.com; Hebrew WLC (OpenScriptures morphhb). The WEB renders the non-Levitical
+*kōhēn* as *chief minister* in all three places.
+
+### What stays and what moves
+
+Jehoshaphat the recorder is in every list, the one office held by the same man throughout. Joab commands David's army
+in both of David's lists; Solomon's list has Benaiah, who killed him (1 Kings 2:34–35). Abiathar is in Solomon's list
+though 1 Kings 2:26–27 has just removed him, a tension the wiki records for when 1 Kings is ingested. Forced labor first
+appears in the second list, after the revolts. The scribe's name is spelled four ways.
+
+### Priests who are not Levites
+
+Each list but Chronicles has a *kōhēn* outside the line of Aaron: David's sons (8:18), Ira the Jairite (20:26), Zabud
+son of Nathan (1 Kings 4:5). Chronicles replaces the word. The wiki records the Hebrew and the WEB's rendering, and does
+not decide whether the word here means *priest* in the sense of 8:17 or a royal office. See [[Priesthood]].
+
+## Significance
+
+- **A kingdom has offices.** Saul's summary names a commander and a family (1 Samuel 14:49–51); David's names a
+  government. The list marks the change *the manner of the king* foretold (1 Samuel 8:11–17).
+- **The lists date the court.** Read in order, they show Adoram's forced labor arriving after the revolts, and Joab and
+  Abiathar gone under Solomon.
+- **The word *kōhēn* is stretched.** Three lists use it of men outside Levi; Chronicles does not.

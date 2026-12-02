@@ -95,7 +95,9 @@ sons and makes a nation out of exactly one of them.** See
   coincidence it declines to notice.
 - **Maacah** — later a small Aramean kingdom below Hermon, named beside Geshur (Deuteronomy 3:14;
   2 Samuel 10:6).
-- **Tebah** — compare *Tebah*, a city of Hadadezer of Zobah taken by David (2 Samuel 8:8).
+- **Tebah** — compare *Betah* (*Beṭaḥ*), a city of Hadadezer of Zobah taken by David (2 Samuel 8:8), the same three
+  consonants in another order, and *Tibhath* in the Chronicles parallel (1 Chronicles 18:8). See [[Betah]]. (Corrected
+  2026-12-01: this line said *Tebah* stood at 2 Samuel 8:8.)
 - **Hazo, Pildash, Jidlaph, Gaham, Tahash** — attested nowhere else in the Bible as anything.
 
 **And then the clause the whole list exists for.** *"Bethuel became the father of Rebekah."* One

@@ -1,0 +1,57 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5
+
+## Passages involved
+
+- [[The Three Visitors and Abraham's Intercession]] — Genesis 18:19; *to do righteousness and justice*.
+- [[Moses Blesses the Tribes]] — Deuteronomy 33:21; Gad *executed the righteousness of Yahweh, his ordinances with
+  Israel*.
+- [[David's Victories and Officials]] — 2 Samuel 8:15; *David executed justice and righteousness for all his people*.
+- 1 Kings 10:9; 2 Chronicles 9:8 *(not yet ingested)* — the queen of Sheba to Solomon (WEB checked).
+- Jeremiah 22:3, 15; 23:5; 33:15 *(not yet ingested)* — the charge to Judah's kings and the righteous Branch (WEB checked
+  for 22:3 and 23:5).
+- 1 Chronicles 18:14 *(not yet ingested)* — the parallel to 2 Samuel 8:15.
+
+## Analysis
+
+*Mišpāṭ*, *justice*, and *ṣəḏāqâ*, *righteousness*, are each common; the two in one verse with the verb *ʿāśâ*, *do*, are
+not. In the WLC files checked from Genesis to 2 Chronicles the pair occurs in six verses: Genesis 18:19; Deuteronomy
+33:21; 2 Samuel 8:15; 1 Kings 10:9; 1 Chronicles 18:14; 2 Chronicles 9:8. In Jeremiah and the Psalms it is at Jeremiah
+9:24 (WLC 9:23); 22:3, 15; 23:5; 33:15; Psalm 99:4; 103:6; 106:3 (WLC).
+
+| text | who does it | words |
+|---|---|---|
+| Genesis 18:19 | Abraham's children and household, as *the way of Yahweh* | *laʿăśôṯ ṣəḏāqâ ûmišpāṭ* |
+| 2 Samuel 8:15 | David, *for all his people* | *ʿōśeh mišpāṭ ûṣəḏāqâ* |
+| 1 Kings 10:9 | Solomon, *made king, to do* it | *laʿăśôṯ mišpāṭ ûṣəḏāqâ* |
+| Jeremiah 22:3 | the king of Judah, commanded | *ʿăśû mišpāṭ ûṣəḏāqâ* |
+| Jeremiah 23:5 | *a righteous Branch* raised to David | *wəʿāśâ mišpāṭ ûṣəḏāqâ bāʾāreṣ* |
+
+(WLC; WEB as quoted on the pages.)
+
+### From a household to a throne
+
+Yahweh says he *has known* Abraham *to the end that he may command his children and his household after him, that they
+may keep the way of Yahweh, to do righteousness and justice* (Genesis 18:19), the verse that introduces Abraham's plea for
+Sodom. The next time the pair is a narrator's statement about a person, it is David's reign: *David executed justice
+and righteousness for all his people* (2 Samuel 8:15). The third is a foreign queen's account of why Solomon is king
+(1 Kings 10:9). Then Jeremiah turns it into a command the kings did not keep (22:3, 15), and a promise for a king to come
+(23:5; 33:15).
+
+### Said once of David
+
+Samuel says it of David once, between the wars and the officials, and never again. The next chapters will set it beside
+Uriah (2 Samuel 11), Tamar (13), and Absalom at the gate, *there is no man deputized by the king to hear you … Oh that I
+were made judge in the land* (15:3–4, stored WEB). The narrator does not withdraw the statement; the story tests it.
+
+## Significance
+
+- **It names what a king is for.** In Samuel, Kings, and Jeremiah, the pair is the king's work; in Genesis it is the
+  household's.
+- **It ties David to Abraham.** The way of Yahweh taught to Abraham's household is what David is said to do for his
+  people.
+- **It looks forward to the Branch.** Jeremiah's promise uses David's verse for David's descendant.

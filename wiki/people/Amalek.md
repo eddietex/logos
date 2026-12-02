@@ -162,6 +162,14 @@ four hundred who escaped David (30:17). See [[Amalekite Messenger (at Ziklag)]],
 [[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Samuel 15; 28:18; 30:17; 2 Samuel
 1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### In the plunder list — 2 Samuel 8:12
+
+The silver and gold David dedicates to Yahweh includes the spoil *of Amalek* (8:12). No war with Amalek is narrated in
+2 Samuel; the nearest is the recovery of Ziklag, when David took *all the flocks and the herds* and sent part of the
+plunder to the elders of Judah (1 Samuel 30:20, 26). Chronicles lists Amalek last as well (1 Chronicles 18:11). See
+[[David's Victories and Officials]]. Source: stored WEB 1 Samuel 30:20, 26; 2 Samuel 8:12. WEB 1 Chronicles 18:11
+checked at bible-api.com, 2026-12-01.
+
 ## The people, and the sentence on them
 
 **The Amalekites are the first nation to attack Israel after the Exodus**, and the Torah treats that
@@ -242,6 +250,7 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   14:43–45, [[The Defeat at Hormah]]
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:12; *of Amalek*, in the list of spoil dedicated to Yahweh.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:1, 8, 13; *the slaughter of the Amalekites*; an Amalekite, *the son of a
   foreigner*, brings Saul's crown to David and is executed.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–20; raid Ziklag and take its families; feast on the plunder; struck

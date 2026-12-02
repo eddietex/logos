@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Toi king of Hamath — 2 Samuel 8:9–10
+
+*When Toi king of Hamath heard that David had struck all the army of Hadadezer*, he sent his son Joram *to greet him, and
+to bless him … for Hadadezer had wars with Toi*, with vessels of silver, gold, and bronze (8:9–10). Hamath's first king
+in the narrative; the city that marked the far north of the land (Numbers 34:8) sends gifts to Israel's king. See
+[[Toi]], [[Joram (son of Toi)]], and [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ### The entrance of Hamath — Judges 3:1–6
 
 The Hivites' range runs *from Mount Baal Hermon to the entrance of Hamath* (3). The phrase *ləbôʾ
@@ -42,11 +50,11 @@ the families of [[Canaan (son of Ham)]]. So verse 21's far point lies in the Can
 Genesis 10, though it lies beyond any border Israel held for long. The spies are said to have walked
 the whole promised frontier and back in forty days. See tension 3 of [[The Twelve Spies]].
 
-Later texts (WEB and tags; *not yet ingested*): David's dealings with Toi king of Hamath (2 Samuel
-8:9), Jeroboam II's restoration from the entrance of Hamath (2 Kings 14:25), Assyrian conquest (2
+Later texts (WEB and tags; *not yet ingested*): Jeroboam II's restoration from the entrance of Hamath (2 Kings 14:25), Assyrian conquest (2
 Kings 18:34; Isaiah 10:9), and Ezekiel's northern border (Ezekiel 47:16–20).
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:9–10; *Toi king of Hamath* sends his son to David.
 - [[The Nations Left to Test Israel]] — Judges 3:3; the northern limit of the Hivites.
 - [[The Land That Remains]] — Joshua 13:1–7.
 
@@ -59,6 +67,7 @@ Kings 18:34; Isaiah 10:9), and Ezekiel's northern border (Ezekiel 47:16–20).
 - [[Rehob]] — named with it
 - [[Canaan]] — whose north it marks
 - [[The Wilderness of Zin]] — the south end of the same verse
+- [[Zobah]] — whose king *had wars with Toi* (2 Samuel 8:10)
 
 ## Events here
 

@@ -969,8 +969,19 @@ when Saul inquires of Yahweh (28:6). When Saul recounts the silence to Samuel ni
 [[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]]. Source: stored WEB 1 Samuel 22:18–20; 23:6;
 28:6, 15. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Zadok, Ahimelech, and *David's sons were priests* — 2 Samuel 8:17–18
+
+The first list of David's priests: *Zadok the son of Ahitub and Ahimelech the son of Abiathar* (8:17), Zadok's first
+appearance, and an Ahimelech who reverses 1 Samuel 22:20's *Abiathar the son of Ahimelech*. Then *David's sons were
+priests*, *kōhănîm* (8:18, WLC), the same word, used of men of Judah; the WEB has *chief ministers*, and Chronicles
+*chief officials serving the king* (1 Chronicles 18:17). The wiki records the word and does not decide what office it
+names. See [[David's Victories and Officials]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]], and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
 
+- [[David's Victories and Officials]] — 2 Samuel 8:17–18; Zadok's first appearance; *Ahimelech the son of Abiathar*; *David's sons were priests*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:14, 17–18; the king *girded with a linen ephod*, offering, and blessing the people.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7–8; Abiathar brings the ephod; *Pursue … recover all*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15; *Urim* named among Yahweh's silent channels and omitted by Saul

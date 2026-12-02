@@ -643,6 +643,9 @@ face, wept on him, and kissed him"* (50:1) — **is the response 49:33 withholds
   up the shrine of Judges 18** and gives its name to the northern calf-sanctuary of 1 Kings 12:29
 - [[Kings Will Come Out of You]] — **49:10 is where the kings promised at 17:6 and 35:11 acquire a
   tribe**
+- [[David's Victories and Officials]] (2 Samuel 8:4) — *David hamstrung all the chariot horses*; *ʿiqqēr* otherwise
+  only at Joshua 11:6, 9 and 1 Chronicles 18:4; see
+  [[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]]
 
 ## Notes
 

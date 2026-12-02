@@ -862,7 +862,16 @@ At Bethlehem Samuel tells the elders *Sanctify yourselves, and come with me to t
 [[Samuel Anoints David]]. Source: stored WEB Joshua 3:5; 7:13; 1 Samuel 16:5. Hebrew WLC (OpenScriptures morphhb),
 2026-11-20.
 
+### *Dedicated these to Yahweh* — 2 Samuel 8:11
+
+*King David also dedicated these to Yahweh, with the silver and gold that he dedicated of all the nations which he
+subdued* (8:11). *Hiqdîš*, *made holy*, the verb of a house or field sanctified to Yahweh (Leviticus 27:14–22) and of
+Micah's mother's silver (Judges 17:3). Jericho's metal was *holy to Yahweh* (Joshua 6:19); David's dedicated things go
+into the house Solomon builds (1 Kings 7:51, WEB checked). See [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ## Key passages
+- [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
 - [[David at Nob]] — 1 Samuel 21:4–6; *common bread* vs. *holy bread*; *vessels* kept holy; the show bread given to David.
 - [[Samuel Anoints David]] — 1 Samuel 16:5; *Sanctify yourselves*, and Jesse's sons sanctified.

@@ -11,6 +11,15 @@ A warrior of [[David]]'s band, introduced as *Abishai the son of Zeruiah, brothe
 1 Chronicles 2:15–16 (WEB checked), [[Zeruiah]] is David's sister, making Abishai, [[Joab]], and [[Asahel]] David's
 nephews; 1 Samuel never states the family tie. Only one man in Scripture bears the name.
 
+### The Valley of Salt in Chronicles — 1 Chronicles 18:12
+
+2 Samuel 8 does not name him. Its parallel does: *Moreover Abishai the son of Zeruiah struck eighteen thousand of the
+Edomites in the Valley of Salt* (1 Chronicles 18:12, WEB checked), where Samuel has *David … striking down eighteen
+thousand men of the Syrians* (8:13) and the title of Psalm 60 has Joab and twelve thousand. See
+[[David's Victories and Officials]] and
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 2 Samuel
+8:13. WEB 1 Chronicles 18:12 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
 ### Named in Abner's death — 2 Samuel 3:30, 39
 
 The account of the killing names only Joab (3:27). The narrator's summary adds Abishai: *So Joab and Abishai his brother
@@ -74,6 +83,8 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
 - Named with Joab as Abner's killer, for Asahel's blood — 2 Samuel 3:30, 39.
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:13; not named; the Chronicles parallel credits him with the Valley of
+  Salt (1 Chronicles 18:12).
 - [[Joab Murders Abner]] — 2 Samuel 3:30, 39; named with Joab as Abner's killer; one of *the sons of Zeruiah* who are
   *too hard* for David.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18, 24; one of *the three sons of Zeruiah*; pursues Abner with Joab

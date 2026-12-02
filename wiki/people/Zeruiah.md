@@ -49,6 +49,7 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named in David's complaint after Abner's murder, *the sons of Zeruiah are too hard for me* — 2 Samuel 3:39.
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:16; not present; *Joab the son of Zeruiah was over the army*.
 - [[Joab Murders Abner]] — 2 Samuel 3:39; not present; *These men, the sons of Zeruiah are too hard for me*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 18; not present; *Joab the son of Zeruiah* and *the three sons
   of Zeruiah*.

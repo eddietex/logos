@@ -21,9 +21,10 @@ at Judges 18:28), and the identification is reported, not checked.
 files the name here, as an alias, rather than on a page of its own. See [[The Danite Migration]] and
 [[The Land Is Very Good - The Spies of Numbers 13-14 and Judges 18]].
 
-**A collision is coming.** 2 Samuel 8:3 has *Hadadezer the son of Rehob*. When that man gets a page,
-this page and his both take qualifiers under the person-and-place rule in `AGENTS.md`, and the
-inbound links are fixed in that pass.
+**A collision held off.** 2 Samuel 8:3, 12 has *Hadadezer the son of Rehob*. When 2 Samuel 8 was
+ingested the man got no page: he is named only in his son's patronymic. If he ever gets one, this page
+and his both take qualifiers under the person-and-place rule in `AGENTS.md`, and the inbound links are
+fixed in that pass. See [[Hadadezer]].
 
 **It is not [[Rehoboth]]**, Isaac's well, or [[Rehoboth by the River]], though the word is related.
 

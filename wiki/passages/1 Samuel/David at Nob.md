@@ -226,7 +226,7 @@ with Goliath's sword to Achish king of Gath.
 **Judgment calls.** The pericope runs 21:1–9 as planned: 21:1 opens David's arrival at Nob, 21:9 closes the exchange with
 Ahimelech over Goliath's sword, and 21:10 opens David's flight to Achish of Gath. Three new entity pages:
 [[Ahimelech (son of Ahitub)]] (qualified from the start because `Ahimelech the Hittite` appears at 1 Samuel 26:6 and
-`Ahimelech son of Abiathar` in 2 Samuel 8:17 / 1 Chronicles 24:3, matching [[Ahijah (son of Ahitub)]]), [[Doeg]] (bare
+*Ahimelech the son of Abiathar* in 2 Samuel 8:17 / 1 Chronicles 24:6, now [[Ahimelech (son of Abiathar)]], matching [[Ahijah (son of Ahitub)]]), [[Doeg]] (bare
 name, unique in Scripture), and [[Nob]] (bare name, no collision with [[Nobah (town)]]). *The young men* (21:2, 4, 5) get
 no person page: they never appear in the scene, are unnamed, and may be David's invention. One new connection:
 [[Kept from Women - Consecration at Sinai, the Holy Camp, and Nob]], linking the three-day sexual abstinence and vessel

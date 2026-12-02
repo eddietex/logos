@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Hadadezer's kingdom — 2 Samuel 8:3–12
+
+*Hadadezer the son of Rehob, king of Zobah* is beaten *as he went to recover his dominion at the River* (8:3); Chronicles
+adds *to Hamath* (1 Chronicles 18:3). David takes his horsemen and footmen, hamstrings his chariot horses, carries off
+his gold shields, and takes bronze from his cities [[Betah]] and [[Berothai]] (8:4–8). *The Syrians of Damascus* come to
+help him (8:5), and his rival [[Toi]] of [[Hamath]] sends gifts to David (8:9–10). The text still gives no location.
+*The River* is the Euphrates by the *qere* of 8:3 and by Chronicles. Zobah returns at 10:6–8 and 23:36 (not yet
+ingested). See [[Hadadezer]] and [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-01.
+
 ### *The kings of Zobah* — 1 Samuel 14:47
 
 Among the enemies Saul fought *on every side* are *the kings of Zobah*, *malḵê ṣôḇâ* (14:47, WLC), plural. It is
@@ -25,13 +35,16 @@ Source: stored WEB 1 Samuel 14:47. 2 Samuel 8:1–18 checked at bible-api.com (`
 stored. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Sam`.
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:3, 5, 12; Hadadezer's kingdom.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, among Saul's enemies.
 
 ## Related places
 - [[Aram (place)]] — the wider Aramean region; Zobah is one of its kingdoms in 2 Samuel 8 and 10
 - [[Damascus]] — whose Arameans come to help Zobah's king (2 Samuel 8:5)
-- [[The Euphrates]] — probably *the River* of 2 Samuel 8:3 (the WEB does not name it)
+- [[The Euphrates]] — *the River* of 2 Samuel 8:3 (a *qere* in the WLC; named in 1 Chronicles 18:3)
+- [[Betah]] and [[Berothai]] — its cities (2 Samuel 8:8)
+- [[Hamath]] — whose king was at war with Zobah's (8:10)
 
 ## Events here
 - Saul fights *the kings of Zobah* — 1 Samuel 14:47.
-- David defeats Hadadezer king of Zobah — 2 Samuel 8:3–12 (not yet ingested).
+- David defeats Hadadezer king of Zobah — 2 Samuel 8:3–12, [[David's Victories and Officials]].

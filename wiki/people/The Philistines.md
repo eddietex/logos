@@ -371,6 +371,19 @@ the hills towards their own plain. Chronicles says the idols were burned (1 Chro
 Source: stored WEB Judges 15:9; 1 Samuel 4:11; 5:2; 27:1–12; 31:7, 9; 2 Samuel 5:17–25. WEB 1 Chronicles 14:12 checked at
 bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Subdued* — 2 Samuel 8:1, 12
+
+*After this, David struck the Philistines and subdued them; and David took the bridle of the mother city out of the hand
+of the Philistines* (8:1). *Wayyaḵnîʿēm*, *subdued*: the verb of Samuel's victory, *So the Philistines were subdued*
+(1 Samuel 7:13), and of the judges (Judges 3:30; 4:23); Samson only *began to save* from them (Judges 13:5). *The bridle
+of the mother city*, *meṯeḡ hāʾammâ*, is not explained; Chronicles has *Gath and its towns* (1 Chronicles 18:1). Their
+silver and gold are among the spoil David dedicates to Yahweh (8:12). Abner's word, *By the hand of my servant David, I
+will save my people Israel out of the hand of the Philistines* (3:18), is answered with *out of the hand of the
+Philistines* (8:1). See [[David's Victories and Officials]] and
+[[He Shall Begin to Save - Judges 13.5 and the Philistine Wars of Samuel]]. Source: stored WEB Judges 3:30; 4:23; 13:5;
+1 Samuel 7:13; 2 Samuel 3:18; 8:1, 12. WEB 1 Chronicles 18:1 checked at bible-api.com, 2026-12-01. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -410,6 +423,8 @@ bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 
 ## Appears in
+- [[David's Victories and Officials]] — 2 Samuel 8:1, 12; struck and *subdued*; *the bridle of the mother city* taken
+  out of their hand; their silver and gold dedicated.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; come up to seek David; spread out twice in the valley of Rephaim; their idols left at Baal Perazim; struck from Geba to Gezer.
 - [[Abner Comes Over to David]] — 2 Samuel 3:14, 18; not present; *one hundred foreskins of the Philistines*; *out of the hand of the Philistines*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; not present; *the daughters of the Philistines*, *the daughters of the uncircumcised*.

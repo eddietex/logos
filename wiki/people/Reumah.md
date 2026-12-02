@@ -38,7 +38,7 @@ etymology.
 Her four sons — **Tebah, Gaham, Tahash, and Maacah** — are, like Milcah's eight, tribal and
 geographical names rather than characters. *Maacah* is a small Aramean kingdom below Hermon
 (Deuteronomy 3:14; 2 Samuel 10:6); *Tebah* is plausibly the city of Hadadezer's that David plunders
-at 2 Samuel 8:8; *Gaham* and *Tahash* are otherwise unattested. **Her line is the Aramean periphery,
+at 2 Samuel 8:8, written there *Betah* with the consonants reordered (*Tibhath* in 1 Chronicles 18:8; see [[Betah]]); *Gaham* and *Tahash* are otherwise unattested. **Her line is the Aramean periphery,
 where Milcah's is the Aramean centre** — and the family tree is doing the work of a map.
 
 ## Timeline / key events

@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[Saul's Wars and Household]] — 1 Samuel 14:47–52; *Wherever he turned himself, he defeated them*.
-- 2 Samuel 8:1–18 — David's wars and officials; *Yahweh gave victory to David wherever he went* (not yet ingested;
-  WEB checked at bible-api.com, 2026-11-19).
+- [[David's Victories and Officials]] — 2 Samuel 8:1–18; David's wars and officials; *Yahweh gave victory to David
+  wherever he went* (stored WEB).
 - Judges 2:14, 16 — *their enemies all around*; *saved them out of the hand of those who plundered them* (stored
   WEB).
 
@@ -70,3 +70,6 @@ righteousness* (8:15) and a list of officers of state.
 - **It places Saul's summary before his rejection.** David's notice follows Yahweh's promise to his house; Saul's
   follows the sentence that his kingdom *will not continue* (13:14) and precedes chapter 15. The parallel is not
   in the same narrative position.
+- **It sets David's refrain inside the promise.** *Wherever he went*, *bəḵōl ʾăšer hālāḵ* (8:6, 14), is the oracle's
+  *I have been with you wherever you went*, *bəḵōl ʾăšer hālaḵtā* (7:9, WLC): Saul's frame, filled with Yahweh's word to
+  David. See [[David's Victories and Officials]] and [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].

@@ -291,7 +291,9 @@ Judah. Neither chapter is made to comment on the other, and the narrator does no
 - [[The Death of Saul and His Sons]] (1 Samuel 31:1–13) — Saul's death on Gilboa, told next
 - [[David Hears of Saul's Death]] (2 Samuel 1:1–16) — David back at Ziklag; the Amalekite with Saul's crown
 - [[David Anointed King over Judah]] (2 Samuel 2:1–4) — David goes up to Hebron and is anointed king of Judah
-- 2 Samuel 8:18; 15:18 *(not yet ingested)* — the Cherethites as David's guard
+- [[David's Victories and Officials]] (2 Samuel 8:18) — the Cherethites as David's guard, with the Pelethites under
+  Benaiah; and the plunder of Amalek dedicated to Yahweh (8:12)
+- 2 Samuel 15:18 *(not yet ingested)* — the Cherethites march out with David
 
 ## Notes
 
