@@ -23,7 +23,7 @@ summons came. It is the only one of the three that praises and blames tribes for
 |---|---|---|---|
 | [[Ephraim]] | within Joseph (22–26) | *the ten thousands of Ephraim* (17) | came; *whose root is in Amalek* (14) |
 | [[Benjamin]] | *a ravenous wolf* (27) | *the beloved of Yahweh* (12) | came, *after you, Benjamin* (14) |
-| [[Machir]] | — | within Joseph (*the thousands of Manasseh*, 17) | *governors come down out of Machir* (14) |
+| [[Machir (son of Manasseh)]] | — | within Joseph (*the thousands of Manasseh*, 17) | *governors come down out of Machir* (14) |
 | [[Zebulun]] | *at the haven of the sea* (13) | *rejoice … in your going out* (18) | came; *jeopardized their lives to the death* (14, 18) |
 | [[Issachar]] | *lying down between the saddlebags* (14) | *in your tents* (18) | came; *with Deborah* (15) |
 | [[Naphtali]] | *a doe set free* (21) | *satisfied with favor* (23) | came; *on the high places of the field* (18) |

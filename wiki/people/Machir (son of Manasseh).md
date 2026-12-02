@@ -3,9 +3,13 @@ type: person
 also_known_as: [Mākîr]
 tags: [person]
 ---
-# Machir
+# Machir (son of Manasseh)
 
 ## Overview
+
+**Name.** This page was `Machir` until 2 Samuel 9 introduced a second man of the name, *Machir the son of Ammiel*, of
+Lo Debar, who housed Jonathan's son (9:4–5; 17:27). The two are not connected in the text; see
+[[Machir (son of Ammiel)]].
 
 ### *Governors come down out of Machir* — Judges 5:14
 

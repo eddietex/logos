@@ -28,7 +28,7 @@ See [[Reuben, Gad, and the Land Beyond the Jordan]]. Source: stored WEB Numbers 
 
 ## Related people
 - [[Jair (son of Manasseh)]] — the conqueror named before him, who also names land after himself
-- [[Machir]] — the Manassite clan named first in the sequence
+- [[Machir (son of Manasseh)]] — the Manassite clan named first in the sequence
 
 ## Themes associated
 - [[Names and Naming]]

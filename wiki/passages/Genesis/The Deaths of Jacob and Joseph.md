@@ -386,7 +386,7 @@ been falling since 930** (5:5) **and they stop falling here.**
 fourth generation is the Bible's standard picture of a finished life** — Job gets four (Job 42:16),
 Psalm 128:6 makes it the blessing of the man who fears Yahweh. **Joseph gets it in Egypt.**
 
-***"The children also of [[Machir]], the son of [[Manasseh]], were born on Joseph's knees."***
+***"The children also of [[Machir (son of Manasseh)]], the son of [[Manasseh]], were born on Joseph's knees."***
 ***ʿal-birkê yōsēp.*** **The adoption idiom, and Genesis uses it exactly twice** — here, and at
 30:3, where [[Rachel]] gives [[Bilhah]] to Jacob *"that she may bear on my knees"*
 (in [[The Birth of Jacob's Children]]). **The book that opened its Jacob cycle with a barren woman
@@ -468,9 +468,9 @@ Torah ends on is buried in the land.** See [[Burial and the Grave]] and
   father's body themselves** (50:12–13) **and then, within two verses, decide their brother has been
   waiting seventeen years to kill them.** They send a message rather than come, quote a command from
   Jacob that Genesis never records, and fall down offering themselves as slaves
-- [[Manasseh]] — named once, as [[Machir]]'s father; his line is the one Genesis follows to the end
+- [[Manasseh]] — named once, as [[Machir (son of Manasseh)]]'s father; his line is the one Genesis follows to the end
 - [[Ephraim]] — named once, whose children Joseph sees *"to the third generation"*
-- [[Machir]] — **the last person named in Genesis**; his children are born on Joseph's knees, and his
+- [[Machir (son of Manasseh)]] — **the last person named in Genesis**; his children are born on Joseph's knees, and his
   clan will take Gilead
 - [[Abraham]] — named in the deed at 50:13 as the buyer of the field, and in the oath at 50:24 as one
   of the three the land was sworn to

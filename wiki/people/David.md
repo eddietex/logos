@@ -833,7 +833,24 @@ Abraham's household (Genesis 18:19). His court follows, Joab over the army and *
 Source: stored WEB Genesis 18:19; 1 Samuel 7:13; 22:3–4; 2 Samuel 7:9; 8:1–18. WEB 1 Kings 7:51; 1 Chronicles 18 checked
 at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *For Jonathan's sake* — 2 Samuel 9:1–13
+
+He asks twice whether anyone is *left of Saul's house*, *that I may show him kindness for Jonathan's sake* and *the
+kindness of God* (9:1, 3), and keeps the oath Jonathan asked of him at the stone Ezel (1 Samuel 20:14–15, 42) in its own
+word, *ḥeseḏ*. Told by [[Ziba]] of Jonathan's lame son at Lo Debar, he sends for him; says his name; tells him *Don't be
+afraid*, as Jonathan once told him (1 Samuel 23:17); restores *all the land of Saul*; and seats him *at my table
+continually* (9:5–7, 13). When Mephibosheth calls himself *a dead dog*, he is using David's own words before Saul (1 Samuel
+24:14). David makes the grant over again to Ziba, sets Ziba's household to farm it, and Mephibosheth eats *like one of the
+king's sons* (9:9–11). Driven from Saul's table, he now sets Saul's grandson at his own (1 Samuel 20:29, 34). The text
+gives kindness for Jonathan's sake as his only reason. See [[David's Kindness to Mephibosheth]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]], and
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]].
+
+Source: stored WEB 1 Samuel 20:14–15, 29, 34, 42; 23:17; 24:14; 2 Samuel 9:1–13. Hebrew WLC, 2026-12-02.
+
 ## Timeline / key events
+- 2 Samuel 9:1–13 — asks after Saul's house *for Jonathan's sake*; restores Saul's land to Mephibosheth and seats him at
+  his table *continually*; sets Ziba to till the land. [[David's Kindness to Mephibosheth]]
 - 2 Samuel 8:1–18 — subdues the Philistines; measures Moab with the line; defeats Hadadezer and the Arameans of
   Damascus; hamstrings the chariot horses; garrisons Aram and Edom; dedicates the spoil to Yahweh; *made a name*;
   *executed justice and righteousness for all his people*; his officers listed. [[David's Victories and Officials]]
@@ -950,6 +967,8 @@ at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; *that I may show him kindness for Jonathan's sake*; *You will
+  eat bread at my table continually*.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–18; *Yahweh gave victory to David wherever he went*; *dedicated
   these to Yahweh*; *executed justice and righteousness for all his people*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *sat before Yahweh*; *Who am I, Lord Yahweh*; *your servant* ten
@@ -1090,6 +1109,8 @@ at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 - [[Ishbosheth]] — Saul's son, king over Israel while David reigns over Judah (2 Samuel 2:8–11)
 - [[Abner]] — Saul's captain, whom he taunts at Hachilah (1 Samuel 26:14–16); makes Ishbosheth king, then swears the
   kingdom to David and comes to him at Hebron (2 Samuel 2:8–9; 3:6–21)
+- [[Mephibosheth (son of Jonathan)]] — Jonathan's son, whom he seats at his table (2 Samuel 9:1–13)
+- [[Ziba]] — Saul's servant, whom he sets over Saul's land for Mephibosheth (2 Samuel 9:2–11)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise; borders, tribute, and a court

@@ -230,6 +230,18 @@ will be kept with him (2 Samuel 9; 21:7). See [[The Murder of Ishbosheth]] and
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 20:14–15;
 2 Samuel 4:4; 21:7.
 
+### *For Jonathan's sake* — 2 Samuel 9:1–13
+
+Dead, he is the reason given for the chapter. David asks *Is there yet any who is left of Saul's house, that I may show
+him kindness for Jonathan's sake?* (9:1), and tells his son *I will surely show you kindness for Jonathan your father's
+sake* (9:7). The words keep Jonathan's own: *show me the loving kindness of Yahweh … you shall also not cut off your
+kindness from my house forever* (1 Samuel 20:14–15), and David's first words to the son, *Don't be afraid*, are what
+Jonathan said to David at Horesh (23:17). The table at which his son now eats *continually* is the king's table Jonathan
+left *in fierce anger* when David's seat stood empty (1 Samuel 20:29, 34; 2 Samuel 9:13). See
+[[David's Kindness to Mephibosheth]] and
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Samuel 20:14–15,
+29, 34; 23:17; 2 Samuel 9:1–13.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -248,8 +260,10 @@ will be kept with him (2 Samuel 9; 21:7). See [[The Murder of Ishbosheth]] and
 - Lamented by David: his bow; *not divided* from his father in death; *my brother Jonathan … passing the love of women* — 2 Samuel 1:22–26.
 
 - His five-year-old son Mephibosheth lamed in the flight at the news of his death — 2 Samuel 4:4.
+- His son shown kindness *for Jonathan's sake*, given Saul's land, and seated at David's table — 2 Samuel 9:1–13.
 
 ## Appears in
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 6–7; the kindness shown *for Jonathan's sake*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; his son Mephibosheth, *lame in his feet*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:17–27; lamented with his father, then alone; *Jonathan's bow*; *my brother Jonathan*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:4–12; reported dead with his father; mourned by David and his men.
@@ -267,7 +281,8 @@ will be kept with him (2 Samuel 9; 21:7). See [[The Murder of Ishbosheth]] and
 
 
 ## Related people
-- [[Mephibosheth (son of Jonathan)]] — his son, lame from the age of five (2 Samuel 4:4)
+- [[Mephibosheth (son of Jonathan)]] — his son, lame from the age of five (2 Samuel 4:4), seated at David's table (9:13)
+- [[Mica (son of Mephibosheth)]] — his grandson (2 Samuel 9:12)
 - [[Saul]] — his father (13:16)
 - [[David]] — whom he loves *as his own soul*, and with whom he makes a covenant (18:1–3)
 - [[Jonathan's Armor Bearer]] — *I am with you according to your heart* (14:7)

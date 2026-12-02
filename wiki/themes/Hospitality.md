@@ -296,7 +296,17 @@ a hurried, generous feast from a medium before he walks out into the night to di
 [[Saul and the Medium at Endor]] and [[A Morsel of Bread - Genesis 18.5 and Judges 19.5]]. Source: stored WEB Genesis
 18:5–7; 19:3; Judges 6:19; 19:5; 1 Samuel 9:22–24; 28:21–25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *At my table continually* — 2 Samuel 9:7–13
+
+The king's table as a permanent place: *You will eat bread at my table continually* (9:7), repeated at 9:10, 11, and 13,
+and Mephibosheth eats there *like one of the king's sons* (9:11). It is hospitality as an estate rather than a meal, and
+it reverses 1 Samuel 20, where David's seat at Saul's table stood empty (20:25–29). Solomon is charged to keep the
+same table for Barzillai's sons (1 Kings 2:7, WEB checked). See [[David's Kindness to Mephibosheth]] and
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Samuel
+20:25–29; 2 Samuel 9:7–13.
+
 ## Key passages
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:7–13; *You will eat bread at my table continually*; *like one of the king's sons*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:20–21; David makes Abner and his twenty men a feast and sends him away in peace.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:21–25; the medium offers *a morsel of bread*, urges the collapsed king
   to eat, and hurries to kill a fattened calf and bake unleavened bread for Saul and his servants.

@@ -70,7 +70,7 @@ Copied from stored WEB, raw/bible/Numbers.md.
 - [[Gershon]]
 - [[Kohath]]
 - [[Merari]]
-- [[Machir]]
+- [[Machir (son of Manasseh)]]
 - [[Serah]]
 - [[Er]]
 - [[Onan]]

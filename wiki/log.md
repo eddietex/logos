@@ -8419,7 +8419,7 @@ the later one names it and forgives it.**
 again.**
 
 **8. A hundred and ten is the Egyptian ideal lifespan**, and the shortest of the four patriarchs'
-(175, 180, 147, 110). **[[Machir]]'s children *"born on Joseph's knees"* is the adoption idiom's
+(175, 180, 147, 110). **[[Machir (son of Manasseh)]]'s children *"born on Joseph's knees"* is the adoption idiom's
 second and last use in Genesis**, after Rachel and Bilhah at 30:3.
 
 **9. *Ḥānaṭ*, to embalm, occurs three times in the Hebrew Bible and all three are in this chapter.**
@@ -8430,7 +8430,7 @@ ark of the covenant.** The book's last three Hebrew words are *in a coffin in Eg
 ### Pages created
 
 - **Passage** — [[The Deaths of Jacob and Joseph]]
-- **Person** — [[Machir]], **the last person named in Genesis**; his clan takes Gilead in Numbers 32
+- **Person** — [[Machir (son of Manasseh)]], **the last person named in Genesis**; his clan takes Gilead in Numbers 32
   and Joshua 17, so the final name in a book about a promised land belongs to the family that settles
   outside it
 - **Places** — [[Abel Mizraim]] (the threshing floor of Atad, and the one Genesis place name given by
@@ -8453,7 +8453,7 @@ status `complete`), [[books/index|Books]] (Genesis → `complete`, 59 / 59).
 
 People: [[Joseph]] (the `### What is still ahead` section replaced by a full
 `### In this pericope — Genesis 50:1–26`, eleven timeline entries in place of two placeholders, an
-`## Appears in` entry, [[Machir]] added to related people, five themes added), [[Jacob]] (same
+`## Appears in` entry, [[Machir (son of Manasseh)]] added to related people, five themes added), [[Jacob]] (same
 treatment — `### What is still ahead` replaced by `### In this pericope — Genesis 50:1–14`),
 [[Manasseh]], [[Ephraim]], [[Pharaoh (of Joseph's time)]], [[Ephron the Hittite]], [[Abraham]],
 [[Isaac]].
@@ -26212,7 +26212,7 @@ Created one passage; one person ([[Sisera's Mother]]); one place ([[Meroz]]); an
 [[Prose and Song - The Sea in Exodus 14-15 and the Kishon in Judges 4-5]]). Revised twenty-one people
 ([[Deborah (prophetess)]], [[Barak]], [[Jael]], [[Sisera]], [[Shamgar]], [[Heber the Kenite]], [[Kenites]],
 [[Jabin (of Deborah's time)]], [[The Canaanites]], [[Amalek]], [[The Angel of Yahweh]], [[God]],
-[[Ephraim]], [[Benjamin]], [[Machir]], [[Zebulun]], [[Issachar]], [[Naphtali]], [[Reuben]],
+[[Ephraim]], [[Benjamin]], [[Machir (son of Manasseh)]], [[Zebulun]], [[Issachar]], [[Naphtali]], [[Reuben]],
 [[Dan (person)]], [[Asher]]), seven places ([[Edom]], [[Horeb]], [[Gilead]], [[The Jordan]], [[Taanach]],
 [[Megiddo]], [[Kishon]]), ten themes ([[Praise and Song]], [[War]], [[The Glory of God]], [[Idolatry]],
 [[Blessing]], [[Curse]], [[Hospitality]], [[Providence]], [[Mourning and Lament]],
@@ -31443,3 +31443,57 @@ morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1
 *Metheg-ammah* as a transliteration; the meaning of *Hadadezer*, *Joram*, and *Hadoram*; Psalm 16:6; 1 Kings 10:26;
 1 Chronicles 6:8, 11–12; 24:3; the *r*/*d* confusion as the usual explanation of 8:13.
 
+## [2026-12-02] ingest | 2 Samuel 9.1-13 — David's Kindness to Mephibosheth
+
+Created: passage [[David's Kindness to Mephibosheth]]; people [[Ziba]], [[Machir (son of Ammiel)]], and
+[[Mica (son of Mephibosheth)]]; place [[Lo Debar]]; connection
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]] (*šulḥan hammeleḵ* only at 1 Samuel
+20:29, 2 Samuel 9:13, and 1 Kings 5:7 in the WLC files checked; David's empty seat at Saul's table, Mephibosheth at
+David's, Barzillai's sons at Solomon's, Jehoiachin at Babylon's).
+
+Renamed: `Machir` → [[Machir (son of Manasseh)]], because 2 Samuel 9:4 introduces a second Machir, the son of Ammiel.
+Inbound links fixed in the same pass across 22 files (Genesis, Numbers, Deuteronomy, Joshua, and Judges passages;
+Joseph, Manasseh, Jair, Nobah, and the Families of Manasseh; the Adoption theme; two connections; People Index F-M; the
+book pages for Genesis and Numbers; and earlier entries of this log). The renamed page gets a note saying why.
+
+Revised: book [[2 Samuel]] (overview paragraph, box, themes, people, places); people [[Mephibosheth (son of Jonathan)]]
+(new section; the *Ahead* paragraph trimmed to chapters 16 and 19; timeline, appears-in, related people, themes),
+[[Jonathan (son of Saul)]], [[Saul]], [[David]] (new sections, timeline, appears-in, related people); place
+[[Jerusalem]] (new section, appears-in, events); themes [[Covenant]], [[Love]], [[Favor and Grace]] (its *not yet
+ingested* pointer to 2 Samuel 9 replaced), [[Hospitality]], [[The Poor and the Vulnerable]], [[Land and Sojourning]],
+[[Slavery and Servitude]], [[Kingship and Empire]] (new sections and key passages); connections
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]] (the *recalled, not checked* 2 Samuel 9 entry
+and table row replaced with stored text; new section),
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]] (passage linked; new section on the article and the *What
+is your servant* form), [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]] (passage linked; new section;
+*pissēaḥ* in `Prov`, `Isa`, `Jer` added), and
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]] (passage linked; new section). Also
+updated `wiki/books/index.md` (18 / 43), People Index A-E (one revised), F-M (two new, two revised), N-Z (one new, one
+revised), `wiki/places/index.md` (one new, one revised), `wiki/themes/index.md` (eight revised), Connections Index A-C
+(one new), D-H (one revised), I-N (three revised), and `wiki/index.md`. Frontmatter totals: 551 passages, 461 people,
+652 places, 88 themes, 1061 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 9:1–13 and the planned title stand. The second Machir is qualified by patronymic,
+and the existing page renamed rather than left bare, following the `Jonathan (son of Gershom)` precedent. Mephibosheth's
+son is filed as `Mica`, the Samuel spelling (*Mîḵāʾ*), with *Micah* (Chronicles) as an alias, and qualified by his
+father to keep him apart from [[Micah (of Ephraim)]]. No page for *Ammiel*: patronymic only, and not identified with the
+spy of Numbers 13:12 or Bathsheba's father in 1 Chronicles 3:5. [[Lo Debar]] gets a place page; it is not identified with
+the *Debir* of Joshua 13:26. Ziba's later accusation and the land's division (16:1–4; 19:24–30) are given on [[Ziba]] as
+*ahead*, from the stored WEB, without deciding who told the truth. Connection subtype: `thread`. A cross-reference to
+[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] was considered and dropped: that page is a
+Samuel–Chronicles parallel, and *What is your servant* is linked through [[David's Prayer Before Yahweh]] instead.
+
+Contradictions flagged, not resolved: none new. The tension between David's oath to Saul (1 Samuel 24:21–22) and the
+seven of Saul's house handed over at 21:8–9 stays recorded on the Kindness connection.
+
+Recorded, not resolved: David's motive beyond *for Jonathan's sake* (the table as surveillance is noted as a reading and
+not adopted); when the scene happens; who held Saul's land before 9:7; *at my table* (*šulḥānî*) in the narrator's
+sentence at 9:11 (WLC) against the WEB's *the king's table*; what *the kindness of God* (9:3) means; *lô* (9:4–5) against
+*lōʾ* (17:27) in *Lo Debar*; the grant's later reversals (16:4; 19:29).
+
+Sources: 2 Samuel 9:1–13 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages.
+WEB 1 Kings 2:7; 4:27; 18:19; 2 Kings 25:27–30; 1 Chronicles 3:5; 8:34–35; 9:40–41; Psalm 52:8; Amos 6:13 checked at
+bible-api.com (`translation=web`), 2026-12-02. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `Deut`,
+`Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Neh`, `Ps`, `Prov`, `Isa`, `Jer`, `Ezek`, and
+`Dan`, checked 2026-12-02; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages:
+the Amos 6:13 pun on *Lo Debar*; the Greek *at David's table* at 9:11.

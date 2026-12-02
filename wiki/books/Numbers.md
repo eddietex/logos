@@ -358,7 +358,7 @@ merge, or reorder them freely.
 
 ## Key people
 
-- [[Reuben]], [[Gad (son of Jacob)]], [[Machir]], [[Jair (son of Manasseh)]], and [[Nobah (person)]] — [[Reuben, Gad, and the Land Beyond the Jordan]].
+- [[Reuben]], [[Gad (son of Jacob)]], [[Machir (son of Manasseh)]], [[Jair (son of Manasseh)]], and [[Nobah (person)]] — [[Reuben, Gad, and the Land Beyond the Jordan]].
 
 - [[The Daughters of Zelophehad]] and [[Zelophehad]] — the inheritance petition (27:1–11).
 

@@ -15,8 +15,8 @@ tags: [connection]
   as when one hunts a partridge in the mountains* *(stored WEB)*.
 - **2 Samuel 3:8** — Abner to Ishbosheth: *Am I a dog's head that belongs to Judah?* *(WEB checked at bible-api.com,
   2026-11-30; not yet ingested)*.
-- **2 Samuel 9:8** — Mephibosheth to David: *What is your servant, that you should look at such a dead dog as I am?*
-  *(WEB checked; not yet ingested)*.
+- [[David's Kindness to Mephibosheth]] — **2 Samuel 9:8** — Mephibosheth to David: *What is your servant, that you should
+  look at such a dead dog as I am?* *(stored WEB)*.
 - **2 Samuel 16:9** — Abishai of Shimei: *Why should this dead dog curse my lord the king? Please let me go over and take
   off his head.* *(WEB checked; not yet ingested)*.
 - **2 Kings 8:13** — Hazael to Elisha: *But what is your servant, who is but a dog, that he could do this great thing?*
@@ -58,6 +58,16 @@ matter is Yahweh's. David also says *my son … seeks my life* (16:11), the word
 **Hazael.** The last use in the table pairs the dog with the kingdom: Hazael calls himself *but a dog*, and Elisha
 answers *you will be king over Syria* (2 Kings 8:13, WEB checked). At En Gedi the self-styled dead dog is told by Saul
 *you will surely be king* (24:20). The wiki notes the pattern and does not claim that Kings alludes to Samuel.
+
+### 2 Samuel 9:8 now ingested
+
+The WLC reads *meh ʿaḇdeḵā kî p̄āniṯā ʾel-hakkeleḇ hammēṯ ʾăšer kāmônî*, *that you have turned to the dead dog that is
+like me*: the article on both words, as in Abishai's *hakkeleḇ hammēṯ hazzeh* (16:9), where David at En Gedi had *keleḇ
+mēṯ* without it (1 Samuel 24:14, WLC 24:15). The question form, *What is your servant*, is the shape of David's own *Who
+am I, and what is my life* before Saul (1 Samuel 18:18) and *Who am I, Lord Yahweh, and what is my house* (2 Samuel
+7:18), one chapter earlier. Mephibosheth says it after David has promised him land and a seat at the table (9:7); the
+abasement answers a gift, not a threat. See [[David's Kindness to Mephibosheth]] and [[David's Prayer Before Yahweh]]. Source: stored WEB 1 Samuel 18:18; 24:14;
+2 Samuel 7:18; 9:7–8; 16:9. Hebrew WLC, 2026-12-02.
 
 ## Significance
 

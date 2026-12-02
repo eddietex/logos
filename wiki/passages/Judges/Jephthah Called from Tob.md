@@ -56,7 +56,7 @@ and the clan: Numbers 26:29 says *Machir became the father of Gilead; of Gilead,
 Gileadites*. That Gilead belongs to a generation long before Judges. Here Gilead has a wife and sons
 (11:2), so the text treats him as a man. Whether a man of Jephthah's day bore the clan's name, or the
 verse means only that Jephthah was born a Gileadite, the text does not settle. The wiki gives the father
-no separate page. See [[Gilead]], [[Machir]], and [[The Families of Manasseh]].
+no separate page. See [[Gilead]], [[Machir (son of Manasseh)]], and [[The Families of Manasseh]].
 
 > **11:2** Gilead's wife bore him sons. When his wife's sons grew up, they drove Jephthah out, and said to him, "You will not inherit in our father's house, for you are the son of another woman."
 

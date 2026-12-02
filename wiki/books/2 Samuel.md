@@ -278,6 +278,22 @@ Ahimelech*), [[Seraiah (scribe of David)]] scribe, [[Benaiah (son of Jehoiada)]]
 [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]], and
 [[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]].
 
+[[David's Kindness to Mephibosheth]] (9:1–13) turns from the wars to Saul's house. David asks *Is there yet any who is
+left of Saul's house, that I may show him kindness for Jonathan's sake?* and again, *the kindness of God* (9:1, 3): the
+*ḥeseḏ* Jonathan asked of him (1 Samuel 20:14–15), in Jonathan's words. [[Ziba]], a servant of Saul's house, names the
+one survivor, *lame in his feet*, and where he is, *in the house of Machir the son of Ammiel, in Lo Debar* (9:3–4; see
+[[Machir (son of Ammiel)]] and [[Lo Debar]]). David brings [[Mephibosheth (son of Jonathan)]] to Jerusalem, tells him
+*Don't be afraid*, Jonathan's words at Horesh, restores *all the land of Saul your father*, and gives him bread *at my
+table continually* (9:6–7); he answers *What is your servant, that you should look at such a dead dog as I am?* (9:8),
+David's phrase before Saul at En Gedi. Ziba and his fifteen sons and twenty servants are set to till the land (9:9–10).
+Mephibosheth eats *like one of the king's sons* (9:11; the Hebrew has *at my table*), has a young son,
+[[Mica (son of Mephibosheth)]], and the chapter ends *He was lame in both his feet* (9:12–13). The king's table where
+David's seat once stood empty (1 Samuel 20:29) now has Saul's grandson at it. See
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]],
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]], and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -314,7 +330,7 @@ merge, or reorder them freely.
 - [x] [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17
 - [x] [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29
 - [x] [[David's Victories and Officials]] — 2 Samuel 8:1–18
-- [ ] David's Kindness to Mephibosheth — 2 Samuel 9:1–13
+- [x] [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13
 - [ ] The War with Ammon and Aram — 2 Samuel 10:1–19
 - [ ] David and Bathsheba — 2 Samuel 11:1–27
 - [ ] Nathan's Parable — 2 Samuel 12:1–15a
@@ -356,7 +372,8 @@ merge, or reorder them freely.
 - [[Barrenness]] — *Michal the daughter of Saul had no child to the day of her death* (6:23)
 - [[Prayer]] — David inquires of Yahweh and is told *To Hebron* (2:1); two inquiries in the valley of Rephaim, and two
   different answers (5:19, 23); *your servant has found in his heart to pray this prayer* (7:27)
-- [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6)
+- [[Favor and Grace]] — *ḥesed*: the kindness of Jabesh to Saul, and Yahweh's *loving kindness and truth* (2:5–6);
+  *the kindness of God* to Jonathan's son (9:3)
 - [[Burial and the Grave]] — *the men of Jabesh Gilead were those who buried Saul* (2:4–5); Asahel buried *in the tomb of his father, which was in Bethlehem* (2:32)
 - [[War]] — the civil war opens at the pool of Gibeon and ends the day on Joab's trumpet blast (2:12–31); the Philistines
   defeated twice in the valley of Rephaim, *Yahweh has gone out before you* (5:17–25); the wars of every border, *Yahweh
@@ -372,7 +389,8 @@ merge, or reorder them freely.
 - [[Covenant]] — *king David made a covenant with them in Hebron before Yahweh* (5:3); the promise of a house, an heir, and a throne
   *forever* (7:11–16), not called a covenant until 23:5
 - [[Call and Election]] — *Yahweh said to you, 'You will be shepherd of my people Israel'* (5:2)
-- [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4); *the blind and the lame* (5:6, 8)
+- [[The Poor and the Vulnerable]] — Jonathan's son, *lame in his feet* (4:4); *the blind and the lame* (5:6, 8); *lame in
+  both his feet*, at the king's table (9:13)
 - [[City and Civilization]] — the stronghold of Zion named *David's city* and built *from Millo and inward* (5:7–9)
 - [[The Names of God]] — *Yahweh, the God of Armies, was with him* (5:10); *Lord Yahweh* seven times in David's prayer (7:18–29)
 - [[Idolatry]] — the Philistines' idols left at Baal Perazim and carried off (5:21)
@@ -388,8 +406,12 @@ merge, or reorder them freely.
 - [[Blessing]] — *let it please you to bless the house of your servant* (7:29)
 - [[Holiness]] — *King David also dedicated these to Yahweh* (8:11)
 - [[Wealth and Possessions]] — shields of gold, bronze, and vessels of silver and gold (8:7–12)
-- [[Slavery and Servitude]] — Moab, Aram, and Edom *became servants to David, and brought tribute* (8:2, 6, 14)
+- [[Slavery and Servitude]] — Moab, Aram, and Edom *became servants to David, and brought tribute* (8:2, 6, 14); Ziba's
+  house *servants to Mephibosheth* (9:12)
 - [[Remembrance]] — Jehoshaphat the *mazkîr*, *recorder* (8:16)
+- [[Hospitality]] — *You will eat bread at my table continually* (9:7–13)
+- [[Love]] — *kindness for Jonathan's sake* (9:1, 7)
+- [[Land and Sojourning]] — *all the land of Saul your father* restored (9:7–10)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -407,7 +429,7 @@ merge, or reorder them freely.
   [[Talmai (king of Geshur)]], Maacah's father (3:3–5)
 - [[Rechab (son of Rimmon)]] and [[Baanah (son of Rimmon)]], sons of [[Rimmon (the Beerothite)]] — Ishbosheth's
   captains and murderers, executed at Hebron (4:2–12)
-- [[Mephibosheth (son of Jonathan)]] — Jonathan's son, lame from the age of five (4:4)
+- [[Mephibosheth (son of Jonathan)]] — Jonathan's son, lame from the age of five (4:4); seated at David's table (9:1–13); seated at David's table (9:1–13)
 - [[The Jebusites]] — *the inhabitants of the land*, who hold Jerusalem until David takes it (5:6–8)
 - [[Hiram (king of Tyre)]] — sends cedar and craftsmen to build David's house (5:11)
 - [[Solomon]] and [[Nathan (son of David)]] — among the eleven sons born in Jerusalem (5:14); Solomon the unnamed heir of
@@ -421,6 +443,9 @@ merge, or reorder them freely.
 - [[Jehoshaphat (son of Ahilud)]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]],
   [[Seraiah (scribe of David)]], and [[Benaiah (son of Jehoiada)]] — David's officers (8:16–18)
 - [[The Cherethites]] and [[The Pelethites]] — the guard (8:18)
+- [[Ziba]] — Saul's servant, steward of Saul's land for Mephibosheth (9:2–12)
+- [[Machir (son of Ammiel)]] — Mephibosheth's host at Lo Debar (9:4–5)
+- [[Mica (son of Mephibosheth)]] — Mephibosheth's young son (9:12)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -435,7 +460,7 @@ merge, or reorder them freely.
 - [[Jezreel]] — whence the news of Saul and Jonathan came (4:4)
 - [[Arabah]] — *the way of the Arabah*, walked all night with Ishbosheth's head (4:7)
 - [[Jerusalem]] — *in Jerusalem he reigned thirty-three years over all Israel and Judah* (5:5); taken from the Jebusites
-  (5:6–9)
+  (5:6–9); Mephibosheth lives there at the king's table (9:13)
 - [[Zion]] — *the stronghold of Zion*, *David's city* (5:7, 9)
 - [[Millo (Jerusalem)]] — *David built around from Millo and inward* (5:9)
 - [[Tyre]] — Hiram's kingdom (5:11)
@@ -452,3 +477,4 @@ merge, or reorder them freely.
 - [[Hamath]] — Toi's kingdom (8:9)
 - [[The Valley of Salt]] — eighteen thousand struck (8:13)
 - [[Edom]] — garrisoned throughout (8:14)
+- [[Lo Debar]] — where Mephibosheth was found (9:4–5)

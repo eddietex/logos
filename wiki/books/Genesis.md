@@ -647,7 +647,7 @@ every item of whose evidence is mercy, **which the book does not correct for fiv
   turned from a refusal of help into a refusal of judgement, and ***"you meant evil against me, but
   God meant it for good"***, **one verb, *ḥāšab*, used twice for two intentions attached to the same
   act.** **The last section is a death**: a hundred and ten years, the Egyptian ideal lifespan;
-  [[Ephraim]]'s children to the third generation and [[Machir]]'s born on Joseph's knees, **the
+  [[Ephraim]]'s children to the third generation and [[Machir (son of Manasseh)]]'s born on Joseph's knees, **the
   adoption idiom's second and last use in the book**; ***pāqōd yipqōd*** — *God will surely visit
   you* — **said twice by the one patriarch God never speaks to**; an oath about bones that Exodus
   13:19 and Joshua 24:32 take four hundred years to keep; and a coffin. **The book's last three words

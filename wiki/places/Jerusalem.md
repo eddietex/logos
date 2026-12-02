@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### A lame man at the king's table — 2 Samuel 9:13
+
+*So Mephibosheth lived in Jerusalem; for he ate continually at the king's table. He was lame in both his feet* (9:13).
+Jonathan's son is brought from Lo Debar east of the Jordan to live in the capital. Four chapters earlier the taking of the
+city produced the saying *The blind and the lame can't come into the house* (5:8); the text does not set the two verses
+side by side. See [[David's Kindness to Mephibosheth]] and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source: stored WEB 2 Samuel 5:8; 9:13.
+
 ### The shields of gold — 2 Samuel 8:7
 
 *David took the shields of gold that were on the servants of Hadadezer, and brought them to Jerusalem* (8:7), the first
@@ -168,6 +176,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:13; Mephibosheth lives there, at the king's table.
 - [[David's Victories and Officials]] — 2 Samuel 8:7; the gold shields of Hadadezer's servants brought there.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; not named; the king's *house of cedar* and the ark's tent, where the house *for my name* is
   promised.
@@ -215,6 +224,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 
 - David brings Goliath's head here — 1 Samuel 17:54, [[David Kills Goliath]]
 - David brings Hadadezer's gold shields here — 2 Samuel 8:7, [[David's Victories and Officials]]
+- Mephibosheth lives here, eating continually at the king's table — 2 Samuel 9:13, [[David's Kindness to Mephibosheth]]
 - David reigns here thirty-three years over all Israel and Judah — 2 Samuel 5:5, [[David King over All Israel]]
 - David takes the stronghold of Zion from the Jebusites, names it *David's city*, and builds from the Millo inward —
   2 Samuel 5:6–9, [[David Takes Jerusalem]]

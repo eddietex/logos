@@ -1066,7 +1066,16 @@ names a government, the shape Samuel warned of in *the manner of the king* (1 Sa
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### The old king's house — 2 Samuel 9:1–13
+
+After the summary of the reign (2 Samuel 8), the new king asks *Is there yet any who is left of Saul's house?* (9:1).
+The answer is a lame grandson; the king restores Saul's land to him and seats him at the royal table *continually*, *like
+one of the king's sons* (9:7, 11, 13). The text gives kindness for Jonathan's sake as the reason; it does not say what a
+new dynasty usually does with the last of the old one, though Jonathan had (1 Samuel 20:15). See
+[[David's Kindness to Mephibosheth]]. Source: stored WEB 1 Samuel 20:15; 2 Samuel 9:1–13.
+
 ## Key passages
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; the new king and the last of Saul's house; *at my table continually*.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–18; *David reigned over all Israel*; borders, garrisons, tribute, and the first list of officers.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:25–29; *the house of your servant David will be established before you*; the king asks only that the promise stand.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the dynastic promise: *I will establish the throne of his kingdom forever*; the king as Yahweh's son.

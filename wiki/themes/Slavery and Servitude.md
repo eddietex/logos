@@ -560,7 +560,15 @@ and the word Isaac spoke to Esau, *you will serve your brother* (Genesis 27:40).
 [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### *Your servant* — 2 Samuel 9:1–13
+
+The chapter is full of the word. Ziba answers *I am your servant* (9:2), Mephibosheth *Behold, your servant!* and
+*What is your servant …?* (9:6, 8), and Ziba again *so your servant will do* (9:11). Ziba himself has *twenty servants*
+(9:10), and *All that lived in Ziba's house were servants to Mephibosheth* (9:12): the steward of a fallen house made
+servant to its heir. See [[David's Kindness to Mephibosheth]] and [[Ziba]]. Source: stored WEB 2 Samuel 9:2–12.
+
 ## Key passages
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:2, 6, 8, 10–12; *your servant*; Ziba's house *servants to Mephibosheth*.
 - [[David's Victories and Officials]] — 2 Samuel 8:2, 6, 14; Moab, Aram, and Edom *became servants to David, and brought tribute*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:13–15; a sick slave abandoned by his master; *not deliver me up into the hands of my master*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5, 12; 28:2; *your servant*; Achish's delusion that David will

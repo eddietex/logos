@@ -141,7 +141,7 @@ son (28:6). See [[Yahweh's Covenant with David]] and
   borne**
 - [[The Covenant Between the Pieces]] — Genesis 15:2–4. **[[Eliezer of Damascus]] as heir, and God's
   refusal of the arrangement**
-- **Genesis 50:23 — the idiom's second and last use in Genesis**: [[Machir]]'s children *"born on
+- **Genesis 50:23 — the idiom's second and last use in Genesis**: [[Machir (son of Manasseh)]]'s children *"born on
   Joseph's knees"*, the phrase [[Rachel]] used of [[Bilhah]] at 30:3 —
   [[The Deaths of Jacob and Joseph]]
 - [[The Birth of Moses]] — Exodus 2:10; ***"he became her son"*** — *wayhî-lāh ləbēn*. **A Hebrew

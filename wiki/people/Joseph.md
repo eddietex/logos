@@ -380,7 +380,7 @@ never records** — *"my grave which I have dug for myself"* (50:5) **against th
 double portion: **[[Ephraim]] and [[Manasseh]] were adopted by Jacob as his own** (48:5, in
 [[Jacob Blesses Ephraim and Manasseh]]) and counted as two tribes, which is why most later lists have
 twelve names without Joseph's own. **He sees his great-grandchildren *"born on Joseph's knees"***
-(50:23) — [[Machir]]'s children — **the only other use in Genesis of the adoption idiom [[Rachel]]
+(50:23) — [[Machir (son of Manasseh)]]'s children — **the only other use in Genesis of the adoption idiom [[Rachel]]
 used of [[Bilhah]] at 30:3.**
 
 **He dies at a hundred and ten, which is the Egyptian ideal lifespan and the shortest of the four
@@ -507,7 +507,7 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
 - Refuses the brothers' offer of servitude for the second time (compare 44:16–17) — Genesis 50:18
 - *"Am I in the place of God? … you meant evil against me, but God meant it for good, to save many
   people alive"*; *"I will nourish you and your little ones"* — Genesis 50:19–21
-- Lives a hundred and ten years; sees [[Ephraim]]'s third generation, and [[Machir]]'s children
+- Lives a hundred and ten years; sees [[Ephraim]]'s third generation, and [[Machir (son of Manasseh)]]'s children
   *"born on Joseph's knees"* — Genesis 50:22–23
 - *"God will surely visit you"*, twice; the oath about his bones — Genesis 50:24–25
 - Dies, is embalmed, and is put in a coffin in Egypt — **the last verse of Genesis** — Genesis 50:26;
@@ -687,7 +687,7 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
   time and forgives it** (*"you meant evil against me, but God meant it for good"*, 50:20), **refuses
   their servitude for the second time**, and repeats the promise of 45:11 word for word —
   *"I will nourish you and your little ones."* **He dies at a hundred and ten, the Egyptian ideal
-  span**, having seen [[Ephraim]]'s third generation and taken [[Machir]]'s children on his knees,
+  span**, having seen [[Ephraim]]'s third generation and taken [[Machir (son of Manasseh)]]'s children on his knees,
   **and his last act is to decline a grave**: *pāqōd yipqōd*, *God will surely visit you*, and
   *"you shall carry up my bones from here."* **Hebrews 11:22 credits him with that one thing and
   nothing else**
@@ -730,7 +730,7 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
   negotiation, no consent and no objection**
 - [[Potiphera]] — his father-in-law, *priest of On*, **whose name is the full form of [[Potiphar]]'s**
 - [[Manasseh]] — his firstborn, named for forgetting the house Joseph then spent five chapters recovering
-- [[Machir]] — his grandson through Manasseh, **the last person named in Genesis**; Joseph takes his
+- [[Machir (son of Manasseh)]] — his grandson through Manasseh, **the last person named in Genesis**; Joseph takes his
   children onto his knees at 50:23
 - [[Ephraim]] — his second son, named with the creation verb in a country he calls an affliction
 - [[The Chief Cupbearer]] — the prisoner he waits on, reads correctly, and asks for help; **the only

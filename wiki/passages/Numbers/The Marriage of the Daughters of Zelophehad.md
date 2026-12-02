@@ -58,7 +58,7 @@ Copied verbatim from stored WEB, raw/bible/Numbers.md.
 
 - [[The Daughters of Zelophehad]]
 - [[Zelophehad]]
-- [[Machir]]
+- [[Machir (son of Manasseh)]]
 - [[Manasseh]]
 - [[Joseph]]
 - [[The Families of the Second Census]]

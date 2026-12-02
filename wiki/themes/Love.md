@@ -724,8 +724,18 @@ more, when Amnon's hatred of Tamar is *greater than the love with which he had l
 ingested). See [[David's Lament for Saul and Jonathan]]. Source: stored WEB Genesis 18:14; 1 Samuel 18:3; 20:17; 2 Samuel 1:23, 26;
 13:15. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *The kindness of God* — 2 Samuel 9:1–13
+
+*Ḥeseḏ* three times in seven verses: *that I may show him kindness for Jonathan's sake* (9:1), *that I may show the
+kindness of God to him* (9:3), *I will surely show you kindness for Jonathan your father's sake* (9:7). The love of
+David and Jonathan (1 Samuel 18:1–3; 2 Samuel 1:26) reaches the next generation as *ḥeseḏ*, and it is given concrete form:
+land, bread, a seat. *Ḥeseḏ ʾĕlōhîm*, *the kindness of God*, answers Jonathan's *ḥeseḏ yhwh* (1 Samuel 20:14). See
+[[David's Kindness to Mephibosheth]]. Source: stored WEB 1 Samuel 18:1–3; 20:14; 2 Samuel 1:26; 9:1–7. Hebrew WLC,
+2026-12-02.
+
 ## Key passages
 
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 7; *kindness for Jonathan's sake*; *the kindness of God*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:23, 26; *lovely and pleasant*; *Your love to me was wonderful, passing the love
   of women*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:16–18; Jonathan's last visit, *strengthened his hand in God*.

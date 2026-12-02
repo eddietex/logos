@@ -47,7 +47,7 @@ Source: stored WEB Judges 6:11, 15, 24; Hebrew WLC (OpenScriptures morphhb), 202
 - [[The Fleece]] — Judges 6:34; *Abiezer was gathered together to follow him*.
 
 ## Related people
-- [[Manasseh]] · [[Machir]] · [[Zelophehad]] · [[The Daughters of Zelophehad]] · [[Gideon]] · [[Joash (father of Gideon)]]
+- [[Manasseh]] · [[Machir (son of Manasseh)]] · [[Zelophehad]] · [[The Daughters of Zelophehad]] · [[Gideon]] · [[Joash (father of Gideon)]]
 
 ## Themes associated
 - [[Land and Sojourning]] · [[Names and Naming]]

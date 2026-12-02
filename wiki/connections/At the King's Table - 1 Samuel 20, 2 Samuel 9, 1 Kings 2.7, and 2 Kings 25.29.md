@@ -1,0 +1,76 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29
+
+## Passages involved
+
+- [[Jonathan's Covenant and the Arrows]] — **1 Samuel 20:25–29, 34** — David's place at Saul's table *empty* at the new
+  moon; *Therefore he has not come to the king's table*; *Jonathan arose from the table in fierce anger, and ate no food*.
+  Stored WEB.
+- [[David's Kindness to Mephibosheth]] — **2 Samuel 9:7, 10, 11, 13** — *You will eat bread at my table continually*; *So
+  Mephibosheth ate at the king's table, like one of the king's sons*; *he ate continually at the king's table. He was lame
+  in both his feet.* Stored WEB.
+- **2 Samuel 19:28** *(not yet ingested)* — Mephibosheth: *all my father's house were but dead men before my lord the
+  king; yet you set your servant among those who ate at your own table.* Stored WEB.
+- **1 Kings 2:7** *(not yet ingested)* — David to Solomon: *show kindness to the sons of Barzillai the Gileadite, and let
+  them be among those who eat at your table; for so they came to me when I fled from Absalom your brother.* WEB checked.
+- **1 Kings 4:27** *(not yet ingested)* — *all who came to king Solomon's table*. WEB checked.
+- **2 Kings 25:27–30** *(not yet ingested)* — Evil-merodach *lifted up the head of Jehoiachin king of Judah out of
+  prison … Jehoiachin ate bread before him continually all the days of his life; and for his allowance, there was a
+  continual allowance given him from the king*. WEB checked.
+
+## Analysis
+
+**The phrase.** *Šulḥan hammeleḵ*, *the king's table*, occurs in the WLC files checked only at 1 Samuel 20:29, 2 Samuel
+9:13, and 1 Kings 5:7 (WEB 4:27). *ʾŌḵlê šulḥāneḵā*, *those who eat at your table*, occurs only at 2 Samuel 19:28 (WLC
+19:29) and 1 Kings 2:7; Jezebel's prophets *eat at Jezebel's table* (*ʾōḵlê šulḥan ʾîzāḇel*, 1 Kings 18:19). The
+adverb *tāmîḏ*, *continually*, goes with the king's bread at 2 Samuel 9:7, 10, 13 and 2 Kings 25:29–30 (WLC).
+
+| | Whose table | Who eats, or does not | Why | Words |
+|---|---|---|---|---|
+| 1 Samuel 20:25–34 | Saul's | David absent; Jonathan rises and eats nothing | Saul means to kill David | *he has not come to the king's table* |
+| 2 Samuel 9:7–13 | David's | Mephibosheth, Saul's grandson | *for Jonathan your father's sake* | *at my table continually*; *like one of the king's sons* |
+| 2 Samuel 19:28 | David's | Mephibosheth, recalling it | a defense against Ziba | *you set your servant among those who ate at your own table* |
+| 1 Kings 2:7 | Solomon's | Barzillai's sons | *for so they came to me when I fled* | *show kindness … among those who eat at your table* |
+| 2 Kings 25:29–30 | The king of Babylon's | Jehoiachin, a captive king of Judah | not stated | *ate bread before him continually all the days of his life* |
+
+**The seat that changes hands.** In 1 Samuel 20 the king's table is where David's absence is noticed and his death
+decided; the narrator calls it *the king's table* in Jonathan's report (20:29). In 2 Samuel 9 the table is David's, and
+the one seated at it *continually* is the grandson of the king who sat at the first. Jonathan, who left his father's
+table *in fierce anger* for David's sake (20:34), is the reason given for his son's seat (9:1, 7).
+
+**Kindness and the table.** At 2 Samuel 9 and 1 Kings 2:7 the table is the form *ḥeseḏ* takes: *I will surely show you
+kindness … You will eat bread at my table* (9:7); *show kindness to the sons of Barzillai … let them be among those who
+eat at your table* (1 Kings 2:7). Barzillai the Gileadite was one of the three who fed David at Mahanaim; another was
+*Machir the son of Ammiel of Lodebar*, in whose house Mephibosheth had been found (2 Samuel 17:27; 9:4). The tables of
+2 Samuel 9 and 1 Kings 2 are thus linked through the same small company east of the Jordan, though the text does not
+point it out.
+
+**A seat that is also a place.** The man at the king's table eats by the king's gift and lives where the king can see
+him. 2 Samuel 9 gives only kindness as the motive, and the wiki does not supply another. 2 Kings 25 gives no motive at all
+for Evil-merodach's act. In both the honored man is a survivor of a fallen royal house: Saul's in Samuel, David's own in
+Kings.
+
+**The end of Kings.** Samuel gives David's house the promise *Your throne will be established forever* (2 Samuel 7:16),
+and Kings ends with David's descendant eating *continually* at a foreign king's table, *all the days of his life*
+(2 Kings 25:29–30). The phrase *lifted up the head* at 25:27 is
+recorded on [[Lift Up Your Head - One Idiom and Two Verdicts]]. Whether the last verses of Kings are meant to recall
+Mephibosheth is not said, and the wiki records the shared words without claiming an allusion.
+
+## Significance
+
+The king's table measures the turns of the story: David missing from Saul's, Saul's grandson at David's, David's
+helpers' sons at Solomon's, and David's heir at Babylon's. Each time the one who eats there is dependent on the one who
+feeds him, and each time the text calls it kindness or leaves it unexplained. See
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]], [[Hospitality]], [[Covenant]], and
+[[Kingship and Empire]].
+
+Sources: stored WEB 1 Samuel 20:25–34; 2 Samuel 7:16; 9:1–13; 17:27; 19:28. WEB 1 Kings 2:7; 4:27; 18:19 and 2 Kings
+25:27–30 checked at bible-api.com (`translation=web`), 2026-12-02. Hebrew from the WLC
+(OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`,
+`2Chr`, `Neh`, `Ps`, `Prov`, `Isa`, `Jer`, `Ezek`, and `Dan`, checked 2026-12-02; occurrence claims cover those files
+only.

@@ -20,9 +20,9 @@ tags: [connection]
   WEB).
 - [[The Murder of Ishbosheth]] — **2 Samuel 4:4** — *Now Jonathan, Saul's son, had a son who was lame in his feet …
   His name was Mephibosheth* (stored WEB).
-- **2 Samuel 9:1–13** — David asks whether anyone is left of Saul's house so that he may show *the kindness of God*
-  for Jonathan's sake, finds Jonathan's lame son Mephibosheth, restores Saul's land to him, and brings him to eat
-  continually at the king's table (recalled, not checked; no 2 Samuel WEB stored).
+- [[David's Kindness to Mephibosheth]] — **2 Samuel 9:1–13** — *Is there yet any who is left of Saul's house, that I
+  may show him kindness for Jonathan's sake?*; *I will surely show you kindness for Jonathan your father's sake, and will
+  restore to you all the land of Saul your father. You will eat bread at my table continually* (stored WEB).
 - **2 Samuel 21:7** — When seven of Saul's sons are handed over to the Gibeonites during the famine, *the king spared
   Mephibosheth, the son of Jonathan the son of Saul*, because of Yahweh's oath between David and Jonathan (recalled,
   not checked; no 2 Samuel WEB stored).
@@ -46,7 +46,7 @@ surface of the earth* (20:14–15). *So Jonathan made a covenant with David's ho
 | **Field covenant** | 1 Samuel 20:8, 14–17, 42 | Jonathan and David's house; *my offspring and your offspring, forever* | *Loving kindness of Yahweh* while Jonathan lives; *kindness* never cut off from Jonathan's house |
 | **Third covenant** | 1 Samuel 23:16–18 | Jonathan and David *before Yahweh* | Jonathan confesses *you will be king over Israel, and I will be next to you* |
 | **Saul's parallel oath** | 1 Samuel 24:20–22 | Saul and David *by Yahweh* | David swears not to *cut off my offspring after me* or destroy Saul's name |
-| **Kept at the table** | 2 Samuel 9:1–13 *(recalled)* | David and Mephibosheth (son of Jonathan) | David shows *the kindness of God* for Jonathan's sake; Mephibosheth eats at David's table |
+| **Kept at the table** | 2 Samuel 9:1–13 | David and Mephibosheth (son of Jonathan) | David shows *the kindness of God* for Jonathan's sake; Saul's land restored; Mephibosheth eats at David's table *continually* |
 | **Kept in judgment** | 2 Samuel 21:7 *(recalled)* | David spares Mephibosheth | Spared explicitly because of Yahweh's oath between David and Jonathan |
 
 **Both father and son ask the same verb.** Jonathan asks David *not cut off your kindness from my house forever*
@@ -98,6 +98,23 @@ Samuel 9 and 21 are unchanged in substance. See [[The Murder of Ishbosheth]] and
 [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source: stored WEB 1 Samuel 24:21; 2 Samuel 4:4, 8;
 9:3; 21:7. Hebrew WLC, 2026-12-01.
 
+### 2 Samuel 9 now ingested — the oath kept
+
+The chapter keeps the covenant in the covenant's own words. Jonathan had asked *wəlōʾ-ṯaʿăśeh ʿimmāḏî ḥeseḏ yhwh*, that
+David *show me the loving kindness of Yahweh*, and that he *not cut off your kindness from my house forever* (1 Samuel
+20:14–15, WLC); David asks whether anyone is *left of Saul's house*, *that I may show him kindness for Jonathan's sake*,
+*wəʾeʿĕśeh ʿimmô ḥeseḏ*, and then *the kindness of God*, *ḥeseḏ ʾĕlōhîm* (9:1, 3, WLC). To the son he says *ʿāśōh
+ʾeʿĕśeh ʿimməḵā ḥeseḏ*, *I will surely show you kindness, for Jonathan your father's sake* (9:7). The verb *cut off* of
+1 Samuel 20:15 and 24:21 does not appear in the chapter; *nôṯar*, *left*, does (9:1).
+
+What the kindness consists of is spelled out: *Don't be afraid*, Jonathan's words at Horesh (1 Samuel 23:17); *all the
+land of Saul your father*; and bread *at my table continually* (9:7). The empty seat of 1 Samuel 20:25–29 and the
+filled seat of 2 Samuel 9:13 are traced on
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. The table's *(recalled)* row for
+2 Samuel 9 is replaced with the stored text; the *Kept in judgment* row for 21:7 stays until that chapter is ingested, and
+the tension with Saul's oath recorded above stands. See [[David's Kindness to Mephibosheth]]. Source: stored WEB
+1 Samuel 20:14–15, 25–29; 23:17; 24:21; 2 Samuel 9:1–13. Hebrew WLC, 2026-12-02.
+
 ## Significance
 
 In the narratives of Samuel, Jonathan's covenant in chapter 20 is the hinge between two dynasties. It turns what would
@@ -107,5 +124,5 @@ and you, and between my offspring and your offspring, forever* (20:42). See [[Co
 [[Oaths and Vows]], [[Jonathan (son of Saul)]], [[David]], and [[Saul]].
 
 Sources: stored WEB 1 Samuel 18:3–4; 20:8, 13–17, 23, 25–34, 42; 23:16–18; 24:20–22; 31:2. Hebrew of 23:17–18 from the
-WLC (OpenScriptures morphhb), 2026-11-30. 2 Samuel 9:1–13 and 21:1–9 are
-recalled, not checked; no 2 Samuel WEB or Hebrew WLC was consulted in this pass.
+WLC (OpenScriptures morphhb), 2026-11-30. 2 Samuel 9:1–13 from stored WEB and the WLC, 2026-12-02; 2 Samuel 21:1–9 as
+cited in the sections above.

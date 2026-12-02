@@ -1195,7 +1195,17 @@ of your inheritance* (Exodus 15:17, WLC). *The children of wickedness will not a
 of Judges. The promise is made to David about the people, in the chapter where the king has rest. See [[Yahweh's Covenant with David]].
 Source: stored WEB 2 Samuel 7:1–17; Genesis 15:13; Exodus 1:11–12; 15:17. Hebrew WLC, 2026-12-01.
 
+### *All the land of Saul* — 2 Samuel 9:7–10
+
+*I … will restore to you all the land of Saul your father* (9:7), *kol-śəḏēh šāʾûl*, *all the field of Saul*; *All
+that belonged to Saul and to all his house I have given to your master's son. Till the land for him* (9:9–10). Samuel
+had warned that a king would *take your fields … and give them to his servants* (1 Samuel 8:14), and Saul had asked
+*Will the son of Jesse give everyone of you fields and vineyards?* (22:7). The son of Jesse restores a family field. The
+grant will be given to the servant at 16:4 and divided at 19:29 (not yet ingested). See
+[[David's Kindness to Mephibosheth]]. Source: stored WEB 1 Samuel 8:14; 22:7; 2 Samuel 9:7–10; 16:4; 19:29.
+
 ## Key passages
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:7–10; *all the land of Saul your father* restored; Ziba to till it.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:10; *a place for my people Israel*, planted and *moved no more*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–7; flight out of *all the borders of Israel* into Philistia
   for sixteen months; Achish's grant of Ziklag, belonging *to the kings of Judah to this day*.

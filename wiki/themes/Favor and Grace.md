@@ -12,7 +12,7 @@ tags: [theme]
 that discipline will not remove, measured against Saul: the verb *sûr* is the one used when *Yahweh's Spirit departed
 from Saul* (1 Samuel 16:14). Isaiah 55:3 later speaks of *the sure mercies of David*, *ḥasdê dāwiḏ hanneʾĕmānîm*, the
 *ḥesed* of 7:15 with the *neʾĕmān* of 7:16 (WLC). The chapter that follows the next is David's own *kindness* to
-Jonathan's son (2 Samuel 9, not yet ingested). See [[Yahweh's Covenant with David]] and
+Jonathan's son (2 Samuel 9; see below). See [[Yahweh's Covenant with David]] and
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
 
 Source: stored WEB 2 Samuel 7:1–17; 1 Samuel 16:14. WEB Isaiah 55:3 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
@@ -304,7 +304,15 @@ Saul asks Jesse to let David stay, *for he has found favor in my sight*, *kî-m�
 idiom of Noah before Yahweh (Genesis 6:8) and of Ruth before Boaz (Ruth 2:10). Here it is a king's favor for his
 servant, and it will not last. See [[David Plays the Harp for Saul]]. Source: stored WEB 1 Samuel 16:14–23; Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+### Kindness to *a dead dog* — 2 Samuel 9:1–13
+
+The *ḥeseḏ* that 7:15 promised David's heir, David now shows to Saul's: *the kindness of God* (9:3), to a man who
+answers *What is your servant, that you should look at such a dead dog as I am?* (9:8). Nothing in the chapter is owed to
+Mephibosheth by his own claim; the reason given is his father (9:1, 7). See [[David's Kindness to Mephibosheth]] and
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]]. Source: stored WEB 2 Samuel 7:15; 9:1–8.
+
 ## Key passages
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 7–8; *the kindness of God*, shown to one who calls himself *a dead dog*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:15; *my loving kindness will not depart from him, as I took it from Saul*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5–6; *If now I have found favor in your eyes*, securing
   Ziklag from Achish.

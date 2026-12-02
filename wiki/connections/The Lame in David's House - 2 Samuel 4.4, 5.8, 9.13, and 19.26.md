@@ -12,8 +12,9 @@ tags: [connection]
 - [[David Takes Jerusalem]] — **2 Samuel 5:6, 8** — *"The blind and the lame will keep you out of here"* … *"Whoever strikes the
   Jebusites, let him go up to the watercourse and strike those lame and blind, who are hated by David's soul." Therefore
   they say, "The blind and the lame can't come into the house."* Stored WEB.
-- **2 Samuel 9:3, 13** *(not yet ingested)* — *"Jonathan still has a son, who is lame in his feet."* … *So Mephibosheth
-  lived in Jerusalem; for he ate continually at the king's table. He was lame in both his feet.* Stored WEB.
+- [[David's Kindness to Mephibosheth]] — **2 Samuel 9:3, 13** — *"Jonathan still has a son, who is lame in his feet."* …
+  *So Mephibosheth lived in Jerusalem; for he ate continually at the king's table. He was lame in both his feet.* Stored
+  WEB.
 - **2 Samuel 19:26** *(not yet ingested)* — *"My lord, O king, my servant deceived me. For your servant said, I will
   saddle me a donkey, that I may ride on it, and go with the king; because your servant is lame."* Stored WEB.
 - Background: **Leviticus 21:18** — a priest who is *a blind man, or a lame* may *not draw near*; **Deuteronomy 15:21** —
@@ -55,6 +56,15 @@ recalled), and the text does not say which of them was telling the truth.
 Ishbosheth's murder, before the house of Saul has any other heir in the story. See
 [[Mephibosheth (son of Jonathan)]] and
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
+
+### 2 Samuel 9 now ingested
+
+In chapter 9 the lameness frames the scene. It is the first thing Ziba says of the survivor, before his name or where he
+is (9:3), and the last thing the narrator says of him, after his seat at the table (9:13); the WEB's *lame in both his
+feet* renders *pissēaḥ šətê raḡlāyw*. In between, nobody mentions it, and David's grant does not refer to it. In the
+wider set of WLC files checked for this pass (adding `Prov`, `Isa`, and `Jer`), *pissēaḥ* also occurs at Proverbs 26:7,
+Isaiah 33:23 and 35:6, and Jeremiah 31:8 (*the blind and the lame* gathered from the north). See
+[[David's Kindness to Mephibosheth]]. Source: stored WEB 2 Samuel 9:3, 13. Hebrew WLC, 2026-12-02.
 
 ## Significance
 

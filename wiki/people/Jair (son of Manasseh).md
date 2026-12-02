@@ -60,7 +60,7 @@ See [[Reuben, Gad, and the Land Beyond the Jordan]]. Source: stored WEB Numbers 
 
 ## Related people
 - [[Manasseh]] — his tribe and named ancestor
-- [[Machir]] — the Manassite clan whose conquest of Gilead precedes his (32:39–40)
+- [[Machir (son of Manasseh)]] — the Manassite clan whose conquest of Gilead precedes his (32:39–40)
 - [[Nobah (person)]] — the next Manassite conqueror (32:42)
 - [[Jair (the Gileadite)]] — the later judge whose sons held the Havvoth Jair of Judges 10:4
 

@@ -16,6 +16,8 @@ tags: [connection]
   to your lord, even to Saul, and have buried him. Now may Yahweh show loving kindness and truth to you.*
 - Compare **Ruth 3:10** — *You are blessed by Yahweh, my daughter. You have shown more kindness in the latter end than at
   the beginning* — [[Ruth at the Threshing Floor]]
+- Compare [[David's Kindness to Mephibosheth]] — **2 Samuel 9:1, 7** — *that I may show him kindness for Jonathan's
+  sake*; *I will surely show you kindness for Jonathan your father's sake*
 
 ## Analysis
 
@@ -53,6 +55,16 @@ laYHWH* occurs elsewhere only in Saul's mouth to the Ziphites who offered to giv
 
 **Whose kindness at Ruth 2:20.** *Who has not abandoned his kindness* can refer to Yahweh or to Boaz; the Hebrew
 *ʾăšer* allows either. The page records both.
+
+### For the dead man's sake — 2 Samuel 9
+
+Seven chapters after blessing Jabesh for its kindness to dead Saul, David shows kindness to a living man *for Jonathan's
+sake*, *baʿăḇûr yəhônāṯān* (9:1, 7, WLC). It is the other half of Naomi's phrase, *kindness to the living and to the
+dead* (Ruth 2:20): the dead man is the reason, and the living son receives it, in land and bread. The verb and
+construction, *ʿāśâ ʿim … ḥeseḏ*, are those of Naomi's blessing in Ruth 1:8 and of David's wish for Jabesh in 2 Samuel
+2:6 (WLC). See [[David's Kindness to Mephibosheth]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB Ruth 1:8; 2:20; 2 Samuel
+2:5–6; 9:1, 7. Hebrew WLC, 2026-12-02.
 
 ## Significance
 

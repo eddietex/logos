@@ -247,7 +247,7 @@ says nothing of Meroz, of Reuben, or of the stars.
 - [[Heber the Kenite]] — *the wife of Heber the Kenite* (24).
 - [[Kenites]] — Jael's people (24).
 - [[Shamgar]] — *in the days of Shamgar the son of Anath* (6).
-- [[Ephraim]], [[Benjamin]], [[Machir]], [[Zebulun]], [[Issachar]], [[Naphtali]] — the tribes that came
+- [[Ephraim]], [[Benjamin]], [[Machir (son of Manasseh)]], [[Zebulun]], [[Issachar]], [[Naphtali]] — the tribes that came
   (14–15, 18).
 - [[Reuben]], [[Dan (person)]], [[Asher]] — the tribes that stayed (15–17); with Gilead (17).
 - [[Amalek]] — *those whose root is in Amalek came out of Ephraim* (14).

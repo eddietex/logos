@@ -606,7 +606,16 @@ house's fall; *pissēaḥ*, *lame*, is elsewhere in the files checked the defect
 [[Mephibosheth (son of Jonathan)]], and [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source:
 stored WEB Leviticus 21:18; Deuteronomy 15:21; 2 Samuel 4:4. Hebrew WLC, 2026-12-01.
 
+### *Lame in both his feet* — 2 Samuel 9:3, 13
+
+Ziba's first fact about the survivor is that he is *lame in his feet* (9:3), and the chapter's last words are *He was
+lame in both his feet* (9:13). Between them the lame grandson of a dead king is given his grandfather's land, servants
+to farm it, and a permanent place at the king's table. The text does not say his lameness is the reason; it says Jonathan
+is. See [[David's Kindness to Mephibosheth]] and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source: stored WEB 2 Samuel 9:3, 13.
+
 ## Key passages
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 13; *lame in both his feet*, seated at the king's table.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6, 8; *the blind and the lame*, the Jebusites' boast, David's order, and the saying *can't come into the house*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; Mephibosheth, *lame in his feet* from the age of five.
 - [[The Cave of Adullam]] — 1 Samuel 22:2; the distressed, the indebted, and the discontented gather to David.

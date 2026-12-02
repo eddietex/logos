@@ -769,8 +769,18 @@ Jonathan's son Mephibosheth (2 Samuel 9; 21:7, recalled, not checked). See [[Jon
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 18:3; 20:8,
 14–17, 23, 42.
 
+### Kept to the son — 2 Samuel 9:1–13
+
+David keeps the covenant Jonathan asked for *with David's house* (1 Samuel 20:14–17, 42) without naming it: the word
+*bərîṯ* does not occur in the chapter, but its content does, *kindness for Jonathan's sake* (9:1, 7), in the verb and
+noun Jonathan used, *ʿāśâ … ḥeseḏ* (1 Samuel 20:14, WLC). The oath is named only at 21:7, *because of Yahweh's oath
+that was between them* (not yet ingested). See [[David's Kindness to Mephibosheth]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 20:14–17, 42;
+2 Samuel 9:1–7; 21:7. Hebrew WLC, 2026-12-02.
+
 ## Key passages
 
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 7; *kindness for Jonathan's sake*, the oath of 1 Samuel 20 kept to his son; no *bərîṯ* named.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24–29; *to be your people forever; and you, Yahweh, became their God*; the promise to David asked to stand *forever*; still no *bərîṯ*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the promise of a house, an heir, and a throne *forever*; called a covenant in 2 Samuel 23:5 and Psalm 89:3, though not here.
 - [[David King over All Israel]] — 2 Samuel 5:3; *king David made a covenant with them in Hebron before Yahweh*, then the anointing.

@@ -46,7 +46,7 @@ Full pericope, copied from the stored WEB:
 - [[God]]
 - [[Joseph]]
 - [[Manasseh]]
-- [[Machir]]
+- [[Machir (son of Manasseh)]]
 - [[Zelophehad]]
 - [[The Daughters of Zelophehad]]
 - [[Eleazar (son of Aaron)]]

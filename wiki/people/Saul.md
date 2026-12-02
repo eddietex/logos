@@ -738,6 +738,17 @@ before you* (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
 [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]. Source: stored WEB 1 Samuel 16:14; 18:12;
 28:15–16; 2 Samuel 7:15. WEB 1 Chronicles 17:13 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
+### *Any who is left of Saul's house* — 2 Samuel 9:1–13
+
+David asks after *Saul's house* three times (9:1–3) and finds a servant of it, [[Ziba]], and a grandson,
+[[Mephibosheth (son of Jonathan)]]. To the grandson he restores *all the land of Saul your father* (9:7), and to Ziba he
+says *All that belonged to Saul and to all his house I have given to your master's son* (9:9). Saul had asked his
+Benjamites *Will the son of Jesse give everyone of you fields and vineyards?* (1 Samuel 22:7); the son of Jesse gives
+Saul's own fields back to Saul's heir. The table where the grandson eats *continually* answers the one where Saul
+noticed David's empty seat (1 Samuel 20:25–29). Saul had made David swear *that you will not cut off my offspring after
+me* (24:21); chapter 9 cites Jonathan, not that oath. See [[David's Kindness to Mephibosheth]]. Source: stored WEB
+1 Samuel 20:25–29; 22:7; 24:21; 2 Samuel 9:1–13.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -842,8 +853,12 @@ before you* (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
 - Named by David to his daughter: *Yahweh, who chose me above your father, and above all his house*; Michal, *the
   daughter of Saul*, has no child — 2 Samuel 6:21–23, [[The Ark Brought to the City of David]].
 - Named in Nathan's oracle: *as I took it from Saul, whom I put away before you* — 2 Samuel 7:15, [[Yahweh's Covenant with David]].
+- His house asked after; his land restored to his grandson Mephibosheth, and Ziba set to till it — 2 Samuel 9:1–13,
+  [[David's Kindness to Mephibosheth]].
 
 ## Appears in
+- [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–3, 7, 9; *any who is left of Saul's house*; *all the land of Saul
+  your father*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:15; *as I took it from Saul, whom I put away before you*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–23; named only as Michal's father; *who chose me
   above your father, and above all his house*.
