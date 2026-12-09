@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Battle at the Pool of Gibeon]] — **2 Samuel 2:28** — *So Joab blew the trumpet; and all the people stood still,
   and pursued Israel no more, and they fought no more.*
-- **2 Samuel 18:16** *(not yet ingested; stored WEB)* — *Joab blew the trumpet, and the people returned from pursuing
+- [[The Death of Absalom]] — **2 Samuel 18:16** — *Joab blew the trumpet, and the people returned from pursuing
   after Israel; for Joab held the people back.*
 - **2 Samuel 20:22** *(not yet ingested; stored WEB)* — *Then the woman went to all the people in her wisdom. They cut
   off the head of Sheba the son of Bichri, and threw it out to Joab. He blew the trumpet, and they were dispersed from
@@ -41,6 +41,20 @@ home. Each time he blows it only once the decisive threat is neutralized or pinn
 commander who repeatedly halts slaughter between Israelite brothers once the political obstacle is removed. In 2:28 he
 answers Abner's warning about *bitterness in the latter end* by stopping the pursuit — yet keeps the private blood
 feud for Asahel alive until Hebron.
+
+### 2 Samuel 18:14–16 now ingested — *thrust* and *blew*
+
+In [[The Death of Absalom]] the horn comes two verses after the darts, and the verb is the same. *He took three darts in
+his hand, and thrust them through the heart of Absalom*, *wayyiṯqāʿēm bəlēḇ ʾaḇšālôm* (18:14), and *Joab blew the
+trumpet*, *wayyiṯqaʿ yôʾāḇ baššôp̄ār* (18:16, WLC). *Tāqaʿ* is to drive in, fasten, or strike, whether a weapon, a tent
+peg, or a blast on a horn. Ehud is the one other man who does both in one scene: he *thrust* the sword into Eglon's
+body, *wayyiṯqāʿehā* (Judges 3:21), and then *blew a trumpet in the hill country of Ephraim*, *wayyiṯqaʿ baššôp̄ār*
+(3:27, WLC). Ehud's horn summoned Israel to a war; Joab's, in another place bearing Ephraim's name, ends one. Jael drives
+the peg with the same verb (Judges 4:21). *For Joab held the people back*, *kî-ḥāśaḵ yôʾāḇ ʾeṯ-hāʿām*: at Gibeon the horn
+stopped a pursuit after Abner's appeal (2:26–28); here it stops one after Absalom's death, and the narrator gives Joab the
+reason as an act of restraint. Ahithophel's *I will strike the king only, and I will bring back all the people* (17:2–3)
+is what Joab's darts and horn carry out, against Absalom. Source: stored WEB Judges 3:21, 27; 4:21; 2 Samuel 2:26–28;
+17:2–3; 18:14–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Significance
 

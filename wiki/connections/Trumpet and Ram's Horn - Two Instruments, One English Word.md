@@ -115,8 +115,8 @@ At the close of the battle at Gibeon, *Joab blew the trumpet; and all the people
 pursued Israel no more, and they fought no more* (2:28, stored WEB). The Hebrew is *wayyiṯqaʿ
 yôʾāḇ baššôp̄ār* (WLC), the exact verb-and-horn phrase Ehud and Gideon used to *muster* Israel
 (Judges 3:27; 6:34), used here in reverse to *stop* Israel from killing brothers. Joab repeats the
-same *šôp̄ār* signal to end two later civil wars (2 Samuel 18:16; 20:22, stored WEB; not yet
-ingested). See [[The Battle at the Pool of Gibeon]] and
+same *šôp̄ār* signal to end two later civil wars (2 Samuel 18:16, [[The Death of Absalom]]; 20:22,
+stored WEB; not yet ingested). See [[The Battle at the Pool of Gibeon]] and
 [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]]. Source: stored WEB 2 Samuel 2:28;
 18:16; 20:22; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 

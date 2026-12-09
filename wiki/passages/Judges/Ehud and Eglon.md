@@ -130,6 +130,7 @@ him at all.
 - [[Joshua’s Curse on Jericho and Hiel’s Sons]] — the curse on rebuilding it.
 - [[Pharaoh's Dreams and Joseph's Rise]] — Genesis 41:2; *fat* cattle, the same adjective as Eglon's.
 - [[Rahab and the Spies]] — Joshua 2:7; the king's men pursue the spies *to the fords of the Jordan*.
+- [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]] — *tāqaʿ*, thrust and blew: Ehud's sword and horn (3:21, 27), Joab's darts and horn (2 Samuel 18:14, 16)
 
 ## Notes
 

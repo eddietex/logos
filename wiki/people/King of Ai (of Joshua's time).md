@@ -40,6 +40,12 @@ list of defeated kings, *the king of Ai, which is beside Bethel* (12:9).
 See [[The Capture of Ai]]. Source: stored WEB Joshua 8:1–29; 12:9; WLC (morphhb) where Hebrew is
 named on the passage page.
 
+**A third heap — 2 Samuel 18:17.** Absalom, *hanging in an oak* (*tālûy*, 2 Samuel 18:10) and killed there, is *cast*
+(*wayyašlîḵû*, the verb used of the king's body at the gate) into a pit, and *a very great heap of stones* is raised over
+him (18:17, WLC). The king of Ai was hanged after death and Absalom before it. See
+[[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]] and [[The Death of Absalom]]. Source: stored WEB
+Joshua 8:29; 2 Samuel 18:10, 17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 **Joshua 12:1–24 — the list of kings.** Counted second, *the king of Ai, which is beside Bethel, one* (12:9). See [[The Kings Struck Down]].
 
 ## Timeline / key events

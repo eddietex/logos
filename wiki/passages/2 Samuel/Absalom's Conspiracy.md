@@ -318,8 +318,9 @@ grew. See [[The Sword Will Never Depart - Nathan's Sentence on David's House]].
 - [[David Flees Jerusalem]] (2 Samuel 15:13, 31) — *The hearts of the men of Israel are after Absalom*; *Ahithophel is
   among the conspirators*
 - 2 Samuel 16:23; 17:23 *(not yet ingested; stored WEB)* — Ahithophel's counsel, and his death
-- 2 Samuel 18:5, 33; 19:3, 41 *(not yet ingested; stored WEB)* — *Deal gently … with the young man*; *My son Absalom!*;
-  *steal away*; *stolen you away*
+- [[The Death of Absalom]] (2 Samuel 18:4–5, 14) — the king *beside the gate*; *Deal gently … with the young man*; the
+  darts in *the heart of Absalom*
+- 2 Samuel 18:33; 19:3, 41 *(not yet ingested; stored WEB)* — *My son Absalom!*; *steal away*; *stolen you away*
 - 2 Samuel 23:34 *(not yet ingested; stored WEB)* — *Eliam the son of Ahithophel the Gilonite*
 - 1 Kings 1:5–6, 9, 11, 34, 39, 41, 49 *(not yet ingested; WEB checked)* — Adonijah's chariots, runners, sacrifice, and
   guests; Solomon's horn

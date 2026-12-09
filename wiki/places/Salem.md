@@ -53,6 +53,8 @@ Source: stored WEB Ecclesiastes 1:1; Genesis 14:18.
 
 - [[Jerusalem]] — explicit name now ingested in Ecclesiastes 1:1; linked here without merging the textual occurrences.
 
+- [[The King's Valley]] — *the valley of Shaveh (that is, the King's Valley)*, where the kings meet Abram (Genesis
+  14:17); Absalom's pillar stands there (2 Samuel 18:18)
 - [[Sodom]] — the other king in the valley of Shaveh comes from there; the chapter sets the two
   cities' rulers side by side and lets the comparison stand
 - [[Hebron]] — Abram's own address, some nineteen miles south

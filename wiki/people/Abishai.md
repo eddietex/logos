@@ -16,8 +16,8 @@ nephews; 1 Samuel never states the family tie. Only one man in Scripture bears t
 Joab gives *the rest of the people … into the hand of Abishai his brother*, to face the children of Ammon drawn up at
 the gate while Joab turns on the Arameans behind (10:9–10). The two brothers agree to rescue each other, *If the
 children of Ammon are too strong for you, then I will come and help you* (10:11). When the Arameans break, the Ammonites
-*likewise fled before Abishai, and entered into the city* (10:14). It is his first command in the narrative. He will hold a third of the
-army against Absalom (18:2) and lead the pursuit of Sheba with Joab (20:6–10). See [[The War with Ammon and Aram]].
+*likewise fled before Abishai, and entered into the city* (10:14). It is his first command in the narrative. He holds a third of the
+army against Absalom (18:2; below) and will lead the pursuit of Sheba with Joab (20:6–10). See [[The War with Ammon and Aram]].
 
 Source: stored WEB 2 Samuel 10:9–14; 18:2; 20:6–10.
 
@@ -81,6 +81,17 @@ threat to Goliath (1 Samuel 17:46) and what Ishbosheth's murderers did (4:7). Da
 [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 1 Samuel 17:46; 24:14; 2 Samuel 4:7; 9:8;
 16:9–11. Hebrew WLC, 2026-12-09.
 
+### *A third part under the hand of Abishai* — 2 Samuel 18:2, 5, 12
+
+*Abishai the son of Zeruiah, Joab's brother* commands a third of the army that goes out from Mahanaim (18:2), and is
+named with Joab and Ittai in the king's charge, *Deal gently for my sake with the young man, even with Absalom* (18:5).
+The soldier who will not touch Absalom names him again: *the king commanded you and Abishai and Ittai* (18:12). The man
+who asked at Hachilah to pin Saul to the earth *at one stroke*, and was told *who can stretch out his hand against
+Yahweh's anointed?* (1 Samuel 26:8–9), is now one of those charged to protect the king's son. He is not said to do
+anything in the battle; his brother kills Absalom (18:14). See [[The Death of Absalom]] and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel
+26:8–9; 2 Samuel 18:2, 5, 12, 14.
+
 ### Ahead in 2 Samuel and Chronicles (not yet ingested)
 
 Abishai remains fierce, loyal, and quick to the sword throughout David's reign. After Abner's death (above), twice he asks to execute Shimei for cursing David — *Why should this dead dog curse my lord
@@ -105,8 +116,12 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
 - Commands half of Joab's army against Ammon at the gate; the Ammonites flee before him into the city — 2 Samuel
   10:10–14.
 - Asks leave to take off Shimei's head; refused, *you sons of Zeruiah* — 2 Samuel 16:9–11, [[Ziba and Shimei]].
+- Commands a third of David's army against Absalom; named in the king's charge — 2 Samuel 18:2, 5, 12,
+  [[The Death of Absalom]].
 
 ## Appears in
+- [[The Death of Absalom]] — 2 Samuel 18:2, 5, 12; *a third part under the hand of Abishai*; *Deal gently for my sake
+  with the young man*.
 - [[Ziba and Shimei]] — 2 Samuel 16:9–11; *Why should this dead dog curse my lord the king?*; refused.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:10, 14; *the rest of the people … into the hand of Abishai his brother*; Ammon
   flees before him.
@@ -127,6 +142,8 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
 - [[Ahimelech the Hittite]] — addressed alongside him by David before the raid (26:6)
 - [[Saul]] — the sleeping king he offers to pin to the earth (26:7–9)
 - [[Abner]] — the commander sleeping beside Saul (26:7), whom Joab and Abishai later kill (2 Samuel 3:30)
+- [[Ittai (the Gittite)]] — the third captain beside him and Joab (18:2)
+- [[Absalom]] — whom he is charged to deal gently with (18:5)
 - [[David's Men]] — the fugitive band of which he and Ahimelech the Hittite are the first named members
 
 ## Themes associated

@@ -18,6 +18,7 @@ tags: [connection]
 - [[The Capture of Ai]] — Joshua 8:29, the king of Ai, hanged on a tree and taken down at sunset
 - Joshua 10:26–27 — the five kings, hanged on five trees and taken down at sunset
 - 2 Samuel 4:12 — the hands and feet of Rechab and Baanah, hung up by the pool at Hebron
+- [[The Death of Absalom]] — 2 Samuel 18:10 — *I saw Absalom hanging in an oak*
 - 2 Samuel 21:9–13 — Saul's seven descendants left exposed, and Rizpah keeping the birds off them
 - Esther 2:23; 5:14; 7:9–10; 9:13–14 — the gallows, and a courtier hanged on the one he built
 - Numbers 25:4 — the chiefs ordered exposed before Yahweh and the sun (WEB paraphrase)
@@ -155,3 +156,14 @@ pool in Hebron* (4:12). *Wayyiṯlû ʿal-habbərēḵâ* (WLC): the verb of Deu
 then display. No tree is named, and the text does not say when the bodies were taken down; Deuteronomy 21:23's limit is
 not mentioned. Ishbosheth's head, by contrast, is buried the same day (4:12). See [[The Murder of Ishbosheth]]. Source:
 stored WEB Deuteronomy 21:22–23; Joshua 10:26; 2 Samuel 4:12. Hebrew WLC, 2026-12-01.
+
+### 2 Samuel 18:10 — *hanging in an oak*
+
+*Behold, I saw Absalom hanging in an oak*: *tālûy bāʾēlâ* (18:10, WLC). *Tālûy* is the passive participle of Deuteronomy
+21:23, *he who is hanged is accursed of God*, and of the five kings *hanging on the trees* (Joshua 10:26). The order is the
+reverse of the law's and of Joshua's: Absalom is caught alive by the head, *taken up between the sky and earth*, and
+killed on the tree, *while he was yet alive in the middle of the oak* (18:9, 14). Nobody hangs him; the oak does. His body
+is then thrown into a pit under a great heap of stones the same day (18:17), as the king of Ai's was (Joshua 8:29). The
+narrator does not cite the law or call him accursed. See [[The Death of Absalom]] and
+[[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]]. Source: stored WEB Deuteronomy 21:22–23; Joshua 8:29;
+10:26; 2 Samuel 18:9–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

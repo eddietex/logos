@@ -312,6 +312,7 @@ ingested), begins with Samuel still mourning, and Yahweh telling him to go to Je
   ban; David's livestock called *David's plunder* and given away
 - 2 Samuel 18:18 — Absalom's monument, *yaḏ ʾaḇšālôm*
 - Esther 3:1 — Haman *the Agagite*
+- [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]] — Saul's *yāḏ* at Carmel and *Absalom's monument* (2 Samuel 18:18)
 
 ## Notes
 

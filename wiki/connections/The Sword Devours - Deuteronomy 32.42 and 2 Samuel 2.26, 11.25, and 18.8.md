@@ -15,7 +15,7 @@ tags: [connection]
 - [[David and Bathsheba]] — **2 Samuel 11:25** — *Then David said to the messenger, "Tell Joab, 'Don't let this
   thing displease you, for the sword devours one as well as another. Make your battle stronger against the city, and
   overthrow it.' Encourage him."*
-- **2 Samuel 18:8** *(not yet ingested; stored WEB)* — *For the battle was there spread over the surface of all the
+- [[The Death of Absalom]] — **2 Samuel 18:8** — *For the battle was there spread over the surface of all the
   country, and the forest devoured more people that day than the sword devoured.*
 
 ## Analysis
@@ -66,6 +66,16 @@ landscape itself joining the sword to consume Israel in civil war (18:8). See [[
 Sources: stored WEB Deuteronomy 32:42; 2 Samuel 2:26; 11:25; 12:10; 18:8. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and
 `1Chr`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 2 Samuel 18:8 now ingested
+
+In [[The Death of Absalom]] the phrase is the narrator's, and the sword is set beside a second eater: *wayyereḇ hayyaʿar
+leʾĕḵōl bāʿām mēʾăšer ʾāḵəlâ haḥereḇ*, *the forest multiplied to devour among the people more than the sword devoured*
+(18:8, WLC). The verse before gives the count, *a great slaughter … of twenty thousand men* (18:7), with *maggēpâ*, the
+word of Hushai's invented rumor, *There is a slaughter among the people who follow Absalom!* (17:9). How the forest
+killed the text does not say; the next verse shows a man caught in an oak. Abner's *Shall the sword devour forever?* was
+asked of a battle among brothers (2:26), and this one is the same: *Israel* against *David's servants*. Source: stored
+WEB 2 Samuel 2:26; 17:9; 18:6–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ### 2 Samuel 11:25 in its chapter
 

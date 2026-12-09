@@ -24,9 +24,15 @@ over*, and Ittai crosses *and all his men, and all the little ones who were with
 families into exile with him. See [[David Flees Jerusalem]] and
 [[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]].
 
-**Ahead (not yet ingested).** At Mahanaim David divides the army in three, *a third part under the hand of Ittai the
-Gittite*, beside Joab and Abishai (18:2), and Ittai hears the king's charge, *Deal gently for my sake with the young
-man, even with Absalom* (18:5, 12; stored WEB).
+### *A third part under the hand of Ittai the Gittite* — 2 Samuel 18:2, 5, 12
+
+At Mahanaim David divides the army in three, *a third part under the hand of Ittai the Gittite*, beside Joab and Abishai
+(18:2). A Philistine of Gath, *a foreigner, and also an exile* (15:19), is given a third of Israel's king's army against
+*Israel* (18:6–7), and the narrator does not remark on it. He hears the king's charge, *Deal gently for my sake with the
+young man, even with Absalom* (18:5), and the soldier who will not touch Absalom names him in quoting it: *the king
+commanded you and Abishai and Ittai* (18:12). He is not said to do anything in the battle. He swore to be where the king
+was, *whether for death or for life* (15:21); in the battle the king stays in the city at the people's insistence
+(18:3–4), and Ittai goes out without him. See [[The Death of Absalom]]. Source: stored WEB 2 Samuel 15:19–21; 18:2–7, 12.
 
 **Not the mighty man.** Among David's mighty men is *Ittai the son of Ribai of Gibeah of the children of Benjamin*
 (23:29, stored WEB; *Ithai*, 1 Chronicles 11:31), a Benjamite and a different man; hence the qualifier. Whether
@@ -38,15 +44,18 @@ Source: stored WEB Ruth 1:8–17; 2 Samuel 15:18–22; 18:2, 5, 12; 23:29. Hebre
 ## Timeline / key events
 - Passes before the king with six hundred Gittites; told to return; swears to go with David *whether for death or for
   life*; crosses with his men and their little ones — 2 Samuel 15:18–22, [[David Flees Jerusalem]].
-- Commands a third of David's army at Mahanaim — 2 Samuel 18:2, 5, 12 *(not yet ingested)*.
+- Commands a third of David's army at Mahanaim; named in the king's charge concerning Absalom — 2 Samuel 18:2, 5, 12,
+  [[The Death of Absalom]].
 
 ## Appears in
+- [[The Death of Absalom]] — 2 Samuel 18:2, 5, 12; *a third part under the hand of Ittai the Gittite*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18–22; *a foreigner, and also an exile*; *whether for death or for life*.
 
 ## Related people
 - [[David]] — the king he follows into flight (15:19–22)
 - [[Absalom]] — *the king* David tells him to stay with (15:19)
 - [[Obed-Edom (the Gittite)]] — the other *Gittite* in 2 Samuel (6:10)
+- [[Joab]] and [[Abishai]] — the other two captains (18:2)
 - [[Ruth (person)]] — whose answer to Naomi his oath repeats (Ruth 1:16–17)
 
 ## Themes associated
@@ -54,3 +63,4 @@ Source: stored WEB Ruth 1:8–17; 2 Samuel 15:18–22; 18:2, 5, 12; 23:29. Hebre
 - [[Oaths and Vows]]
 - [[Favor and Grace]]
 - [[Love]]
+- [[War]]

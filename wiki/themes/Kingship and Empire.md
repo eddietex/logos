@@ -1153,7 +1153,18 @@ Hebron (5:3), approve it (17:4). Hushai's treats it as a people, *all Israel …
 [[The Counsel of Ahithophel and Hushai]] and [[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]]. Source: stored WEB 1 Samuel 10:24;
 2 Samuel 5:3; 16:16; 17:1–11. WEB 1 Kings 1:39 checked, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *You are worth ten thousand of us* — 2 Samuel 18:1–5
+
+At Mahanaim the king counts the people and sets *captains of thousands and captains of hundreds* over them (18:1), the
+officers Saul told his Benjamites the son of Jesse would never give them (1 Samuel 22:7). He proposes to lead them out
+himself and is refused: the enemy *will not care* for the deaths of half of them, *But you are worth ten thousand of us*
+(18:3, WEB; the WLC reads *now there are ten thousand like us*). The king's life is the war's object on both sides, as
+Ahithophel had said (17:2). David answers *I will do what seems best to you* and stands at the gate (18:4). His order
+about the enemy's king, his son, is given publicly, and its being public is what the soldier who obeys it cites (18:5,
+12). See [[The Death of Absalom]]. Source: stored WEB 1 Samuel 22:7; 2 Samuel 17:2; 18:1–5, 12. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:1–5; *you are worth ten thousand of us*; the king at the gate; *Deal gently for my sake with the young man*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16; 17:2–4, 11; *Long live the king!*; *I will strike the king only*.
 - [[Ziba and Shimei]] — 2 Samuel 16:3, 8; *the kingdom of my father*; *the kingdom into the hand of Absalom your son*.

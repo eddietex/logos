@@ -313,7 +313,8 @@ the firstborn dead, the third son in exile at his grandfather's court, and the k
 - [[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]] — the torn garments
 - [[The Wise Woman of Tekoa]] (2 Samuel 14:1–2, 24) — *the king's heart was toward Absalom*; *act like a mourner*; *let
   him not see my face*
-- 2 Samuel 18:9, 24–27 *(not yet ingested; stored WEB)* — Absalom's mule; the watchman
+- [[The Death of Absalom]] (2 Samuel 18:9) — Absalom's mule
+- 2 Samuel 18:24–27 *(not yet ingested; stored WEB)* — the watchman
 - 2 Samuel 19:1 *(not yet ingested; stored WEB)* — *the king weeps and mourns for Absalom*
 - 1 Kings 1:33 *(not yet ingested; WEB checked)* — *cause Solomon my son to ride on my own mule*
 - [[Absalom Returns to the King]] (2 Samuel 14:28) — the second *two full years*; see

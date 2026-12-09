@@ -372,7 +372,8 @@ chapter's readers pass over.
   for a place further on. Abram's steward Eliezer is *of Damascus* at 15:2, the next chapter.
 - [[Mamre (place)]] and [[Hebron]] — where he is living when the news reaches him (14:13), and where
   he returns to.
-- **The valley of Shaveh, the King's Valley** — the meeting place of 14:17, glossed by the narrator.
+- **The valley of Shaveh, the King's Valley** — the meeting place of 14:17, glossed by the narrator. See
+  [[The King's Valley]], where Absalom later sets up his pillar (2 Samuel 18:18).
   Absalom raises his pillar in a *King's Valley* at 2 Samuel 18:18, near Jerusalem, which fits the
   Salem identification. No page yet.
 - [[Kadesh]] — named here as *En Mishpat*, the spring of judgment, on the coalition's turn back north.

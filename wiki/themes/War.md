@@ -1258,7 +1258,21 @@ head, falling on David *as the dew falls on the ground*, leaving *not so much as
 (17:11–13). The second is chosen, and by morning David's people are across the Jordan with *not one* lacking (17:22). See
 [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 17:1–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### The forest devoured — 2 Samuel 18:1–17
+
+David's army goes out from Mahanaim in three parts, a captain of thousands and of hundreds over each company, with the
+king kept behind in the city: *you are worth ten thousand of us* (18:1–4). The battle in [[The Forest of Ephraim]] is
+told in three verses: *Israel* struck before *David's servants*, *a great slaughter … of twenty thousand men*, and *the
+battle was there spread over the surface of all the country, and the forest devoured more people that day than the sword
+devoured* (18:6–8). *Maggēpâ*, *slaughter*, is the word of the rumor Hushai had scripted, *There is a slaughter among the
+people who follow Absalom!* (17:9), and of the rout at Aphek (1 Samuel 4:17). The war ends as Ahithophel had said it
+would, with one man struck, but on the other side: Joab kills Absalom and blows the trumpet, and *the people returned
+from pursuing after Israel* (18:14–16; 17:2–3); *all Israel fled, each to his own tent* (18:17). See
+[[The Death of Absalom]] and [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]]. Source:
+stored WEB 1 Samuel 4:10, 17; 2 Samuel 17:2–3, 9; 18:1–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:1–17; the army in three parts; twenty thousand dead; *the forest devoured more people that day than the sword devoured*.
 - [[David at Mahanaim]] — 2 Samuel 17:24–26; Absalom's army across the Jordan; Amasa over it; the camp in Gilead.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:1–13; Ahithophel's night strike and Hushai's muster.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; the royal city and the city of waters; David summoned to take the rest; the Ammonite war ended.

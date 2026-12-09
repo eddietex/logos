@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### The forest of Ephraim — 2 Samuel 18:6
+
+The battle between David's army and Absalom's is fought *in the forest of Ephraim* (18:6), joined from Mahanaim against
+the army camped *in the land of Gilead* (17:26), and so, by the run of the narrative, east of the Jordan. The text does not
+explain why a forest in Gilead bears Ephraim's name; Judges 12:4, where the Ephraimites taunt the Gileadites as
+*fugitives of Ephraim*, is often cited (recalled, not checked). See [[The Forest of Ephraim]] and
+[[The Death of Absalom]]. Source: stored WEB Judges 12:4; 2 Samuel 17:26; 18:6.
+
 ### Absalom's camp and Barzillai's country — 2 Samuel 17:26–27
 
 *Israel and Absalom encamped in the land of Gilead* (17:26), while David is in Mahanaim, a town of the same country
@@ -233,6 +241,7 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 
 ## Appears in
 
+- [[The Death of Absalom]] — 2 Samuel 18:6; the battle in the forest of Ephraim, east of the Jordan.
 - [[David at Mahanaim]] — 2 Samuel 17:26–27; Absalom's camp; Barzillai *the Gileadite*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; first of the territories Abner makes Ishbosheth king over.
 - [[Wives for Benjamin]] — Judges 21:8–14; Jabesh Gilead, a town of Gilead, destroyed.
@@ -281,6 +290,7 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; where some Hebrews flee.
 
 ## Related places
+- [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)
 - [[Rogelim]] — Barzillai's town (2 Samuel 17:27)
 
 - [[Galeed]] — the heap raised on it, whose Hebrew name is one vowel from its own

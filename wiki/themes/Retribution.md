@@ -807,7 +807,19 @@ own head* (1 Kings 2:44, WEB checked). See [[Ziba and Shimei]],
 [[Rewarding Evil for Good - A False Charge That Is Exactly True]]. Source: stored WEB 1 Samuel 25:21, 39; 2 Samuel
 16:8, 12. Hebrew WLC, 2026-12-09.
 
+### Struck in the heart — 2 Samuel 18:14
+
+*He took three darts in his hand, and thrust them through the heart of Absalom* (18:14): *bəlēḇ ʾaḇšālôm … bəlēḇ hāʾēlâ*,
+*into the heart of Absalom … in the heart of the oak* (WLC). The man who *stole the hearts of the men of Israel* (15:6),
+after whom *the hearts of the men of Israel* went (15:13), dies by darts in the heart. The narrator states the repeated
+word and does not draw the moral; the death is against the king's order (18:5) and at the hand of the man who brought
+Absalom home (14:23). Nathan's sentence on David's house, *the sword will never depart* (12:10), is the frame the book
+itself gives. See [[The Death of Absalom]] and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 12:10; 14:23; 15:6,
+13; 18:5, 14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
 - [[Ziba and Shimei]] — 2 Samuel 16:8, 12; *Yahweh has returned on you*; *Yahweh will repay me good for the cursing*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–12; the sword for the sword, wives for a wife, public for secret.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:10–12; the reward for good news; the killers' hands and feet cut off.

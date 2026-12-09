@@ -592,7 +592,18 @@ his own name* (18:18, stored WEB). The two statements are recorded on [[Absalom]
 [[Absalom Returns to the King]] and [[Tamar (daughter of Absalom)]]. Source: stored WEB 2 Samuel 13:1; 14:27;
 18:18.
 
+### *He called the pillar after his own name* — 2 Samuel 18:18
+
+Absalom *called the pillar after his own name* (*wayyiqrāʾ lammaṣṣeḇeṯ ʿal-šəmô*), and *it is called Absalom's monument*
+(*wayyiqqārēʾ lāh yaḏ ʾaḇšālōm*), *to this day* (18:18, WLC), because *I have no son to keep my name in memory*. The
+naming of a place for a man is the pattern of Joab's fear at Rabbah, *lest I take the city, and it be called by my name*
+(12:28). *Wayyiqqārēʾ*, *it is called*, is spelled and pointed exactly like the *wayyiqqārēʾ* of 18:9, *Absalom happened
+to meet*, from a different root; the chapter's account of his end begins and closes on the same written word. See
+[[The Death of Absalom]] and [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. Source: stored
+WEB 2 Samuel 12:28; 14:27; 18:9, 18. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:18; *He called the pillar after his own name. It is called Absalom's monument*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:27; the unnamed sons and *one daughter, whose name was Tamar*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:7; *neither name nor remainder on the surface of the earth*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:28; *lest I take the city, and it be called by my name*.

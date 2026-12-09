@@ -21,7 +21,7 @@ tags: [connection]
 - [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 16:21–22** — Ahithophel: *Go in to your father's concubines*; *So they
   spread a tent for Absalom on the top of the house, and Absalom went in to his father's concubines in the sight of all
   Israel.*
-- **2 Samuel 18:14–15** *(not yet ingested; stored WEB)* — Joab *thrust them through the heart of Absalom*; ten armor
+- [[The Death of Absalom]] — **2 Samuel 18:14–15** — Joab *thrust them through the heart of Absalom*; ten armor
   bearers *struck Absalom, and killed him*.
 - **1 Kings 2:24–25** *(not yet ingested)* — Solomon: *surely Adonijah shall be put to death today*; Benaiah *fell on
   him, so that he died*. (WEB checked at bible-api.com, 2026-12-09.)

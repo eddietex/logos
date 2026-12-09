@@ -35,7 +35,8 @@ text does not explain and which occurs only here.
 judgment on Jerusalem: shaved with a sword, weighed, and divided for fire, sword, and wind. The text of 2 Samuel draws no
 such meaning from Absalom's scale. It records the number.
 
-**The head in the oak.** Absalom dies when *his head caught hold of the oak* (18:9, stored WEB). The text says *head*.
+**The head in the oak.** Absalom dies when *his head caught hold of the oak* (18:9; [[The Death of Absalom]]),
+*wayyeḥĕzaq rōʾšô bāʾēlâ* (WLC). The text says *head*.
 That it was his hair is an inference, and an old one (recalled, not checked); the narrator's interest in his hair at
 14:26 is what makes it natural.
 

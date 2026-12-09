@@ -102,7 +102,7 @@ stored WEB). See [[Absalom Returns to the King]],
 [[No Blemish in You - Song of Solomon 4.7, Leviticus 22.21, and 2 Samuel 14.25]].
 
 **Contradiction recorded: three sons, and *I have no son*.** 2 Samuel 14:27 says *Three sons were born to Absalom*;
-2 Samuel 18:18 (stored WEB; not yet ingested) has him raise a pillar *for he said, "I have no son to keep my name in
+2 Samuel 18:18 has him raise a pillar *for he said, "I have no son to keep my name in
 memory."* Both statements are in the stored WEB of the same book. The wiki records both and does not reconcile them; the
 proposals that the sons died young, or that 18:18 reports something said earlier, are recalled, not checked. The Greek
 addition at 14:27 making Tamar the mother of Abijah, and the relation of *Maacah the daughter of Abishalom* (1 Kings
@@ -180,6 +180,34 @@ army instead of Joab* (17:25), giving his own army the shape of his father's: a 
 (8:16; 1 Chronicles 2:16–17). See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 8:16; 17:11, 24–26. WEB
 1 Chronicles 2:16–17 checked, 2026-12-09.
 
+### *While he was yet alive in the middle of the oak* — 2 Samuel 18:1–18
+
+His father's last order about him is given in the hearing of the whole army: *Deal gently for my sake with the young
+man, even with Absalom* (18:5), *ləʾaṭ-lî lannaʿar* (WLC), *the young man* of 14:21. His army, *Israel*, is beaten in
+[[The Forest of Ephraim]], twenty thousand dead (18:6–8). He *happened to meet David's servants* (18:9), the niphal of
+*qārāʾ* used of the Amalekite on Gilboa (1:6). Riding his mule, the mount of the king's sons (13:29), he goes under *the
+thick boughs of a great oak*; *his head caught hold of the oak*, and he is left *between the sky and earth* while *the
+mule that was under him went on* (18:9). The text says *head*, not hair (14:26).
+
+[[The Man Who Saw Absalom]] reports him *hanging in an oak*, *tālûy*, the word of Deuteronomy 21:23, and will not touch
+him for a thousand pieces of silver (18:10–13). [[Joab]], who brought him home from Geshur and to the king's kiss
+(14:23, 33), thrusts three *šəḇāṭîm* *through the heart of Absalom, while he was yet alive in the middle of the oak*:
+*bəlēḇ ʾaḇšālôm … bəlēḇ hāʾēlâ*. The man who stole *the hearts of the men of Israel* (15:6) is struck in the heart. Ten
+of Joab's armor bearers *struck Absalom, and killed him* (18:14–15). He is the third of David's house to die after
+Nathan's *the sword will never depart from your house* (12:10).
+
+He is not buried. They *cast him into the great pit in the forest*, the *paḥaṯ* of Hushai's picture of David *hidden in
+some pit* (17:9), *and raised over him a very great heap of stones* (18:17), the burial of Achan and of the king of Ai
+(Joshua 7:26; 8:29). The narrator then turns back to his lifetime: he had set up a pillar *in the king's valley*, *for he
+said, "I have no son to keep my name in memory." He called the pillar after his own name. It is called Absalom's
+monument, to this day* (18:18). The heap over his body is not said to remain; the pillar is. See [[The Death of Absalom]],
+[[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]],
+[[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]],
+[[Hanged on a Tree - Genesis 40, Deuteronomy 21, and Galatians 3]], and [[The King's Valley]].
+
+Source: stored WEB Genesis 35:20; Deuteronomy 21:23; Joshua 7:26; 8:29; 2 Samuel 1:6; 12:10; 13:29; 14:21, 23, 26–27,
+33; 15:6; 17:9; 18:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -202,9 +230,13 @@ army instead of Joab* (17:25), giving his own army the shape of his father's: a 
   Ahithophel's — 2 Samuel 16:15–17:14, [[The Counsel of Ahithophel and Hushai]].
 - Crosses the Jordan with all Israel; sets Amasa over the army in Joab's place; camps in Gilead — 2 Samuel 17:24–26,
   [[David at Mahanaim]].
-- Dies in the oak — 2 Samuel 18 *(not yet ingested)*.
+- Caught by the head in an oak in the forest of Ephraim; killed by Joab's darts and his armor bearers; cast into a pit
+  under a great heap of stones; his pillar in the king's valley, *I have no son* — 2 Samuel 18:1–18,
+  [[The Death of Absalom]].
 
 ## Appears in
+- [[The Death of Absalom]] — 2 Samuel 18:5, 9–18; *Deal gently for my sake with the young man*; *hanging in an oak*;
+  three darts *through the heart of Absalom*; the heap of stones; *Absalom's monument*.
 - [[David at Mahanaim]] — 2 Samuel 17:24–26; crosses the Jordan; *Absalom set Amasa over the army instead of Joab*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–23; 17:1–14, 18, 20; *Absalom went in to his father's concubines in the
   sight of all Israel*; *that Yahweh might bring evil on Absalom*.
@@ -246,6 +278,8 @@ army instead of Joab* (17:25), giving his own army the shape of his father's: a 
 - [[Ittai (the Gittite)]] — told by David to *stay with the king* (15:19), and refuses
 - [[David's Ten Concubines]] — his father's, left *to keep the house* (15:16; 16:21–22)
 - [[The Woman of Bahurim]] — who turns his servants aside (17:20)
+- [[The Man Who Saw Absalom]] — who sees him in the oak and will not touch him (18:10–13)
+- [[Abishai]] — one of the three captains charged to deal gently with him (18:2, 5)
 
 ## Themes associated
 - [[Kingship and Empire]]
@@ -258,5 +292,7 @@ army instead of Joab* (17:25), giving his own army the shape of his father's: a 
 - [[Names and Naming]]
 - [[Judgment]]
 - [[Oaths and Vows]]
+- [[Burial and the Grave]]
+- [[Remembrance]]
 - [[Sexual Sin]]
 - [[Providence]]

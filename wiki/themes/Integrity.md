@@ -319,7 +319,17 @@ Sarah not knowing she was married (Genesis 20:5–6), and the archer's *at rando
 the new king's sacrifice. See [[Absalom's Conspiracy]] and [[Sinning Unwittingly - Integrity, Ignorance, and Guilt]].
 Source: stored WEB Genesis 20:5–6; 2 Samuel 15:11. Hebrew WLC, 2026-12-09.
 
+### *Though I should receive a thousand pieces of silver* — 2 Samuel 18:12–13
+
+An unnamed soldier sees Absalom hanging in the oak and tells Joab, who asks why he did not strike him for *ten pieces of
+silver, and a sash*. He answers that he would not *stretch out my hand against the king's son* for a thousand, because
+*in our hearing the king commanded* it, and that *there is no matter hidden from the king* (18:11–13). His reason is
+obedience to a known command, and he adds a frank estimate of his own risk: *you yourself would have set yourself against
+me*. The narrator neither commends him nor blames Joab here. See [[The Man Who Saw Absalom]] and
+[[The Death of Absalom]]. Source: stored WEB 2 Samuel 18:10–14.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:11; *they went in their simplicity; and they didn't know anything*.
 - [[David and Bathsheba]] — 2 Samuel 11:9–13; Uriah refuses to go down to his house, sober and drunk.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *no fault*, *upright*, *no evil*, said of David by the king

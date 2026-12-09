@@ -1105,7 +1105,28 @@ Olives (16:1), he is fed by others in flight; this time no one asks him for anyt
 
 Source: stored WEB 1 Samuel 25:18; 2 Samuel 2:8; 8:16; 9:4–5; 12:26–31; 16:1; 17:24–29. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Deal gently for my sake with the young man* — 2 Samuel 18:1–18
+
+At Mahanaim he counts the people and sets captains of thousands and of hundreds over them (18:1), *pāqaḏ*, the verb of
+his census at the end of the book (24:2). He divides them in three, under [[Joab]], [[Abishai]], and
+[[Ittai (the Gittite)]], and says *I will also surely go out with you myself* (18:2). The people refuse: if they flee or
+half of them die, the enemy will not care, *but you are worth ten thousand of us* (18:3; the WLC reads *now there are ten
+thousand like us*); the women's *ten thousands* (1 Samuel 18:7) is another word, *rəḇāḇōṯ*. He answers *I will do what seems best to
+you*, the words he had said of Yahweh (15:26), and stands *beside the gate* while the army goes out (18:4), where Absalom
+had stood *beside the way of the gate* (15:2).
+
+His one order about the battle concerns the enemy commander: *Deal gently for my sake with the young man, even with
+Absalom*, given to the three captains and heard by *all the people* (18:5). *Young man* is the *naʿar* of *bring the young
+man Absalom back* (14:21). The order is disobeyed by the nephew he gave it to first. While twenty thousand fall in the
+forest and his son dies in the oak (18:6–17), he is not in the narrative; the chapter leaves him at the gate, not yet
+told. See [[The Death of Absalom]].
+
+Source: stored WEB 1 Samuel 18:7; 2 Samuel 14:21; 15:2, 26; 18:1–18; 24:2. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 18:1–18 — musters the army in three parts at Mahanaim; kept in the city, *you are worth ten thousand of us*;
+  *Deal gently for my sake with the young man*; Absalom killed by Joab. [[The Death of Absalom]]
 - 2 Samuel 17:24–29 — comes to Mahanaim; Absalom crosses the Jordan after him; fed by Shobi, Machir, and Barzillai,
   *The people are hungry, and weary, and thirsty in the wilderness*. [[David at Mahanaim]]
 - 2 Samuel 16:15–17:22 — his concubines taken on his roof; Ahithophel's plan to strike him alone defeated by Hushai's;
@@ -1256,6 +1277,8 @@ Source: stored WEB 1 Samuel 25:18; 2 Samuel 2:8; 8:16; 9:4–5; 12:26–31; 16:1
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Death of Absalom]] — 2 Samuel 18:1–5; counts and divides the army; *I will do what seems best to you*; *Deal
+  gently for my sake with the young man, even with Absalom*.
 - [[David at Mahanaim]] — 2 Samuel 17:24, 27–29; comes to Mahanaim; *for David, and for the people who were with him,
   to eat*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; 17:1–3, 8–12, 16, 21–22; the concubines; *I will strike the king

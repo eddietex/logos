@@ -19,6 +19,8 @@ tags: [connection]
 - [[David Hears of Saul's Death]] — **2 Samuel 1:14–16** — at Ziklag, to the Amalekite who says he killed Saul: *Why were you not afraid to stretch out
   your hand to destroy Yahweh's anointed?* … *your mouth has testified against you, saying, "I have slain Yahweh's
   anointed"* *(now ingested; stored WEB)*.
+- [[The Death of Absalom]] — **2 Samuel 18:12** — an unnamed soldier to Joab: *Though I should receive a thousand
+  pieces of silver in my hand, I still wouldn't stretch out my hand against the king's son.*
 - **2 Samuel 19:21** — Abishai: *Shouldn't Shimei be put to death for this, because he cursed Yahweh's anointed?*
   *(WEB checked; not yet ingested)*.
 - **Psalm 105:15** — *Don't touch my anointed ones! Do my prophets no harm!* *(WEB checked; not yet ingested)*.
@@ -97,3 +99,16 @@ David retells the Ziklag execution to Ishbosheth's killers: *I seized him and ki
 I gave him for his news* (4:10). In the retelling David is the one who seized and killed, and the charge is the man's
 expectation of reward; *Yahweh's anointed* is not mentioned, and Ishbosheth, never anointed in the text, is called *a
 righteous person* (4:11). See [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 1:14–16; 4:9–11.
+
+### 2 Samuel 18:12 — *against the king's son*
+
+In [[The Death of Absalom]] the phrase passes to a soldier with no name. Offered ten pieces of silver and a sash by Joab
+for striking Absalom, he answers *I still wouldn't stretch out my hand against the king's son*, *lōʾ-ʾešlaḥ yāḏî
+ʾel-ben-hammeleḵ* (18:12, WLC), the verb and noun of 1 Samuel 24:6 and 26:9. The object is not *Yahweh's anointed* but
+*the king's son*, a rebel in arms (whom Israel will afterward call *Absalom, whom we anointed over us*, 19:10, stored
+WEB; not yet ingested), and the reason is not sanctity but the king's spoken command, *in our hearing*. The scene answers Ziklag: there *the young man who told him* (*hannaʿar
+hammaggîḏ lô*, 1:5–6) claimed to have killed the king and expected a reward; here *the man who told him* (*hāʾîš
+hammaggîḏ lô*, 18:11) is offered a reward and will not kill. Abishai, who wanted to pin Saul to the earth at Hachilah
+(1 Samuel 26:8), is one of the three captains named in the command the soldier quotes (18:12). Joab, who has no such
+scruple, does it himself (18:14). See [[The Man Who Saw Absalom]]. Source: stored WEB 1 Samuel 24:6; 26:8–9; 2 Samuel
+1:5–16; 18:10–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

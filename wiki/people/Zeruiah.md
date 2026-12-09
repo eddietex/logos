@@ -55,6 +55,12 @@ is Amasa's mother, so her son Joab and [[Amasa]] are first cousins. 2 Samuel mak
 1 Chronicles 2:16 makes both women the sisters of Jesse's sons (WEB checked). Recorded, not resolved; see
 [[David at Mahanaim]]. Source: stored WEB 2 Samuel 17:25. WEB 1 Chronicles 2:16–17 checked, 2026-12-09.
 
+### *Abishai the son of Zeruiah, Joab's brother* — 2 Samuel 18:2
+
+Named once more in a son's description, when David divides the army against Absalom: *a third part under the hand of
+Abishai the son of Zeruiah, Joab's brother* (18:2). Two of the three captains charged to *deal gently* with Absalom are
+her sons, and one of them kills him (18:5, 14). See [[The Death of Absalom]]. Source: stored WEB 2 Samuel 18:2, 5, 14.
+
 ### Ahead in 2 Samuel (not yet ingested)
 
 David repeatedly invokes her name when recoiling from her sons' ruthlessness: after Abner's murder (above), and twice when Abishai demands Shimei's execution, *What have I
@@ -71,8 +77,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named as Joab's mother when he perceives the king's heart toward Absalom — 2 Samuel 14:1.
 - Named in Abishai's patronymic and in David's refusal, *you sons of Zeruiah* — 2 Samuel 16:9–10.
 - Named as Joab's mother and sister of Abigail, Amasa's mother — 2 Samuel 17:25.
+- Named as Abishai's mother when he takes a third of the army against Absalom — 2 Samuel 18:2.
 
 ## Appears in
+- [[The Death of Absalom]] — 2 Samuel 18:2; not present; *Abishai the son of Zeruiah, Joab's brother*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; not present; *Abigail … sister to Zeruiah, Joab's mother*.
 - [[Ziba and Shimei]] — 2 Samuel 16:9–10; not present; *What have I to do with you, you sons of Zeruiah?*
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1; not present; *Joab the son of Zeruiah*.

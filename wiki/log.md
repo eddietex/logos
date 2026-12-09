@@ -32325,3 +32325,68 @@ bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptur
 `Zeph`; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the explanations of
 *the daughter of Nahash*; the preference for *Ishmaelite*; Shobi as governor of Rabbah; *barzel* in Barzillai's name;
 *Rogelim* as a plural of *rōḡēl*; the WEB wording of Ezekiel 4:9 and Isaiah 7:15.
+
+## [2026-12-09] ingest | 2 Samuel 18.1-18 — The Death of Absalom
+
+Unattended run (`/ingest auto`). Ingested [[The Death of Absalom]]: David counts the people at Mahanaim and sends them out
+in three parts under Joab, Abishai, and Ittai; the people keep him in the city, *you are worth ten thousand of us*; *Deal
+gently for my sake with the young man, even with Absalom*, in the hearing of all; Israel beaten in the forest of Ephraim,
+twenty thousand dead, *the forest devoured more people that day than the sword devoured*; Absalom's head caught in a great
+oak, *between the sky and earth*; a soldier will not strike him for a thousand pieces of silver; Joab thrusts three darts
+into his heart *while he was yet alive in the middle of the oak*, his armor bearers kill him, and he blows the trumpet;
+Absalom cast into a pit under *a very great heap of stones*; and the narrator's note on the pillar in the king's valley,
+*I have no son to keep my name in memory … Absalom's monument, to this day*. New person [[The Man Who Saw Absalom]]; new
+places [[The Forest of Ephraim]] and [[The King's Valley]]; new connections
+[[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]] (phrase) and
+[[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]] (phrase). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes, people, and places); people [[Absalom]] (new section; *not yet ingested*
+markers replaced), [[Joab]] (new section; three forward markers replaced), [[Abishai]], [[Ittai (the Gittite)]] (*Ahead*
+paragraph replaced), [[David]], and [[Zeruiah]] (new sections), [[Achan]], [[King of Ai (of Joshua's time)]], and
+[[Rachel]] (paragraphs added), [[Amalekite Messenger (at Ziklag)]] (link only); places [[Mahanaim]] and [[Gilead]] (new
+sections), [[Salem]] (link only); themes [[War]], [[Compassion and Mercy]], [[Integrity]], [[Burial and the Grave]],
+[[Remembrance]], [[Names and Naming]], [[Kingship and Empire]], and [[Retribution]] (new sections); connections
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]],
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]],
+[[Hanged on a Tree - Genesis 40, Deuteronomy 21, and Galatians 3]], and
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]] (new sections),
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]],
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]], and
+[[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]] (*not yet ingested* markers
+replaced); passages [[David at Mahanaim]], [[The Counsel of Ahithophel and Hushai]], [[Absalom Returns to the King]],
+[[Absalom's Conspiracy]], [[Absalom Kills Amnon]], and [[The Wise Woman of Tekoa]] (forward markers replaced), and
+[[The Rescue of Lot and Melchizedek]], [[The Sin of Achan]], [[The Capture of Ai]],
+[[Return to Bethel; the Deaths of Rachel and Isaac]], [[Saul Rejected over Amalek]], and [[Ehud and Eglon]]
+(cross-references added). Also updated `wiki/books/index.md` (33 / 43), People Index A-E (five revised), F-M (one new,
+three revised), N-Z (two revised), `wiki/places/index.md` (two new, three revised), `wiki/themes/index.md` (eight
+revised), Connections Index D-H (one new, two revised), I-N (two revised), O-S (one new, two revised), T-Z (one
+revised), and `wiki/index.md`. Frontmatter totals: 566 passages, 484 people, 661 places, 88 themes, 1113 connections;
+14 books started, 13 complete.
+
+Judgment calls: the planned boundary 18:1–18 and title stand; 18:18, the narrator's note on the pillar, closes the unit,
+and 18:19 turns to Ahimaaz and the runners. The soldier of 18:10–13 gets a page, as the Amalekite of 2 Samuel 1 did,
+because he speaks three verses and his refusal shapes the scene; he is named by what the text says he did,
+*The Man Who Saw Absalom*, and files under M. Joab's ten armor bearers act once and together and get no page. The
+forest and the king's valley get place pages; Gilead holds the battle's location note. *Ten thousand* (18:3) is not
+linked to the women's song: the WEB's English matches 1 Samuel 18:7 but the Hebrew does not (*ʿăśārâ ʾălāp̄îm* against
+*rəḇāḇōṯ*), and [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]] was left unchanged for that reason. The
+thrust-and-blew pairing of *tāqaʿ* (18:14, 16; Judges 3:21, 27) went into the existing
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]] rather than a new page. Several readings are recorded as
+lexical links with no allusion claimed: *ḥāśaḵ* (18:16; Genesis 22:12), Isaiah 56:5's *yāḏ wāšēm*, the double *lēḇ* of
+18:14 against the stolen hearts of 15:6, 13, the two *wayyiqqārēʾ* of 18:9 and 18:18 (lemmas 7122 and 7121), and
+Ahithophel's *strike the king only … bring back all the people* (17:2–3) carried out against Absalom.
+
+No contradiction between existing pages found. Recorded, not resolved: *now there are ten thousand like us* (WLC
+*ʿattâ*) against *you are worth ten thousand of us* (WEB, reading *ʾattâ*); where the forest of Ephraim was, east of the
+Jordan, and why it bears Ephraim's name; how *the forest devoured*; the sense of *šəḇāṭîm*; whether Absalom was alive when
+the armor bearers struck; *whoever you are* (WLC) or *for me* (versions, recalled) at 18:12; *three sons* (14:27) against
+*I have no son* (18:18), already flagged on [[Absalom]] and now marked ingested; the location of the king's valley and the
+relation of the Kidron *Absalom's Tomb* to the pillar.
+
+Sources: 2 Samuel 18:1–18 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel). 1 Kings 1:33; 2:5; Isaiah 56:3–5 checked at
+bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`,
+`Ruth`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, `Hos`, `Amos`, `Nah`, and
+`Zeph`; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: versional support for
+*ʾattâ* and *lî*; the explanations of the forest's name and of how it devoured; the sense of *šəḇāṭîm*; explanations of
+14:27 against 18:18; Josephus on the pillar's distance from Jerusalem; the date of the Kidron *Absalom's Tomb*; the WEB
+wording of 1 Kings 21:27, Isaiah 8:6, and Job 15:11.

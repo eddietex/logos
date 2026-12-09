@@ -499,7 +499,17 @@ One verb, *ḥāmal*, carries the rich man's two choices: *he spared to take of 
 of the sheep, of the cattle* (1 Samuel 15:9). Pity spent on one's own flock is the parable's picture of its absence. See
 [[Nathan's Parable]]. Source: stored WEB 1 Samuel 15:3, 9; 2 Samuel 12:4–6. Hebrew WLC, 2026-12-09.
 
+### *Deal gently for my sake with the young man* — 2 Samuel 18:5
+
+The king's one order for the battle is mercy for the enemy commander, his son: *ləʾaṭ-lî lannaʿar ləʾaḇšālôm* (18:5,
+WLC), *gently, for me*. *ʾAṭ* is the pace of Jacob's *I will lead on gently, according to the pace of the livestock … and
+… of the children* (Genesis 33:14). The charge is given in the hearing of *all the people*, and one soldier keeps it at a
+cost, refusing a reward to strike Absalom (18:10–13); the commander it was given to first does not (18:14). The text does
+not call the order right or wrong, nor say whether it was wise for a king at war. See [[The Death of Absalom]] and
+[[The Man Who Saw Absalom]]. Source: stored WEB Genesis 33:14; 2 Samuel 18:5, 10–14. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
 - [[Nathan's Parable]] — 2 Samuel 12:4, 6; *he spared … he had no pity*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:11–12; the abandoned Egyptian fed before he is questioned.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:10, 19; *but I spared you*, the one unnegated *ḥûs* in the files checked.

@@ -58,6 +58,12 @@ Achan the son of Zerah commit a trespass in the devoted thing, and wrath fell on
 congregation of Israel? That man didn't perish alone in his iniquity.* He becomes Israel's standing
 example of one man's sin bringing wrath on the whole community.
 
+**A third heap — 2 Samuel 18:17.** *A great heap of stones* over a dead man occurs once more in the files checked: over
+Absalom, cast into a pit in the forest of Ephraim, *a very great heap of stones* (*gal ʾăḇānîm gāḏôl məʾōḏ*, WLC). It is
+not said to remain *to this day*, as Achan's is. See
+[[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]] and [[The Death of Absalom]]. Source: stored WEB
+Joshua 7:26; 2 Samuel 18:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 **Carmi** his father shares a name with a son of Reuben (Genesis 46:9); the two are different men in
 different tribes. Neither Carmi nor Zabdi has a page.
 

@@ -148,6 +148,12 @@ sets over a person** — and the narrator adds *"to this day."* **The loved wife
 roadside and the unloved one is buried with the patriarchs.** See
 [[Buried at Machpelah - The Six Graves of Genesis]] and [[Leah]].
 
+**The pillar in 2 Samuel.** The rare form *maṣṣeḇeṯ* of *the Pillar of Rachel's grave* (Genesis 35:20, WLC) returns
+with the same verb and the same *to this day* for the pillar Absalom set up for himself *in the king's valley*, *for he
+said, "I have no son to keep my name in memory"* (2 Samuel 18:18). Hers marks where she lies; his stands apart from the
+pit where he was buried. See [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. Source: stored
+WEB Genesis 35:20; 2 Samuel 18:17–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 **And where that roadside is, is disputed.** 1 Samuel 10:2 puts her tomb *"on the border of Benjamin
 at Zelzah"* and Jeremiah 31:15 hears her at **Ramah**, both ten miles north of Bethlehem and on the
 other side of Jerusalem; Matthew 2:18 reads the southern identification. **The wiki lays out all

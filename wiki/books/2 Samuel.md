@@ -511,6 +511,27 @@ of them of Judah, asking nothing. See
 [[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]] and
 [[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]].
 
+[[The Death of Absalom]] (18:1–18) is the battle Hushai's counsel made possible. David counts the people, sets captains
+over them, and sends them out in three parts under [[Joab]], [[Abishai]], and [[Ittai (the Gittite)]]; the people refuse
+to let him go out, *you are worth ten thousand of us* (the WLC has *now there are ten thousand like us*), and he stands
+beside the gate of Mahanaim, where Absalom once stood beside the gate of Jerusalem (18:1–4; 15:2). In the hearing of all
+the people he charges the three, *Deal gently for my sake with the young man, even with Absalom* (18:5). In
+[[The Forest of Ephraim]] Israel is struck before *David's servants*, twenty thousand fall, and *the forest devoured
+more people that day than the sword devoured* (18:6–8). Absalom, riding his mule under a great oak, is caught by the head
+*between the sky and earth*, and the mule goes on (18:9). [[The Man Who Saw Absalom]] tells Joab and will not touch him
+for a thousand pieces of silver, *I still wouldn't stretch out my hand against the king's son*, because *there is no
+matter hidden from the king* (18:10–13). Joab thrusts three darts *through the heart of Absalom, while he was yet alive
+in the middle of the oak*, his ten armor bearers kill him, and Joab blows the trumpet: one man struck and the people
+turned back, Ahithophel's plan done to the other side (18:14–16; 17:2–3). Absalom is cast into a great pit in the forest
+under *a very great heap of stones*, the heap of Achan and the king of Ai, and all Israel flees, each to his tent (18:17).
+The narrator closes on the pillar Absalom set up for himself in [[The King's Valley]], *for he said, "I have no son to
+keep my name in memory"*, which does not agree with the three sons of 14:27; the wiki records both. It is called
+*Absalom's monument, to this day* (18:18). See
+[[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]],
+[[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]],
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]], and
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -562,7 +583,7 @@ merge, or reorder them freely.
 - [x] [[Ziba and Shimei]] — 2 Samuel 16:1–14
 - [x] [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–17:23
 - [x] [[David at Mahanaim]] — 2 Samuel 17:24–29
-- [ ] The Death of Absalom — 2 Samuel 18:1–18
+- [x] [[The Death of Absalom]] — 2 Samuel 18:1–18
 - [ ] David Mourns for Absalom — 2 Samuel 18:19–19:8
 - [ ] The King Returns: Shimei and Mephibosheth — 2 Samuel 19:9–30
 - [ ] Barzillai and the Quarrel over the King — 2 Samuel 19:31–43
@@ -728,6 +749,13 @@ merge, or reorder them freely.
 - [[The Wilderness]] — *The people are hungry, and weary, and thirsty in the wilderness* (17:29)
 - [[The Nations]] — *Shobi the son of Nahash of Rabbah of the children of Ammon* (17:27)
 - [[Kingship and Empire]] — Amasa *over the army instead of Joab* (17:25)
+- [[War]] — the muster in three parts; twenty thousand dead; *the forest devoured more people that day than the sword
+  devoured* (18:1–8)
+- [[Compassion and Mercy]] — *Deal gently for my sake with the young man, even with Absalom* (18:5)
+- [[Integrity]] — *I still wouldn't stretch out my hand against the king's son* (18:12)
+- [[Burial and the Grave]] — *the great pit in the forest*, and *a very great heap of stones* (18:17)
+- [[Remembrance]] and [[Names and Naming]] — *I have no son to keep my name in memory*; *Absalom's monument, to this day*
+  (18:18)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -809,6 +837,11 @@ merge, or reorder them freely.
 - [[Amasa]] — set *over the army instead of Joab*; Joab's cousin (17:25)
 - [[Abigail (sister of Zeruiah)]] — Amasa's mother, *the daughter of Nahash* (17:25)
 - [[Shobi]], [[Machir (son of Ammiel)]], and [[Barzillai (the Gileadite)]] — bring provisions to Mahanaim (17:27–29)
+- [[Joab]], [[Abishai]], and [[Ittai (the Gittite)]] — each over *a third part* of the army; charged to deal gently with
+  Absalom (18:2, 5)
+- [[The Man Who Saw Absalom]] — *I saw Absalom hanging in an oak*; refuses to strike him (18:10–13)
+- [[Joab]] — thrusts three darts into Absalom's heart and blows the trumpet (18:14–16)
+- [[Absalom]] — caught in the oak, killed, and buried under a heap of stones; his pillar (18:9–18)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -879,3 +912,6 @@ merge, or reorder them freely.
 - [[Mahanaim]] — where David comes and is fed (17:24, 27)
 - [[Gilead]] — *the land of Gilead*, where Israel and Absalom camp (17:26)
 - [[Rabbah]], [[Lo Debar]], and [[Rogelim]] — the towns of Shobi, Machir, and Barzillai (17:27)
+- [[Mahanaim]] — *the city*, at whose gate the king stands as the army goes out (18:3–4)
+- [[The Forest of Ephraim]] — the battle, the oak, and the great pit (18:6–17)
+- [[The King's Valley]] — Absalom's pillar, *Absalom's monument, to this day* (18:18)

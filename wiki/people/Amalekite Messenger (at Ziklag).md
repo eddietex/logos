@@ -68,6 +68,7 @@ anointed*; here it is the man's expectation of a reward. See [[The Murder of Ish
 - [[Amalek]] — his people
 - [[Saul's Armor Bearer (at Gilboa)]] — who refused to kill Saul *for he was terrified* (1 Samuel 31:4)
 - [[Man of Benjamin (of Eli's time)]] — the runner from Aphek, whose dress and report his repeat
+- [[The Man Who Saw Absalom]] — the other *man who told him* in 2 Samuel, who refuses the reward and the deed (18:10–13)
 
 ## Themes associated
 - [[Deception]]

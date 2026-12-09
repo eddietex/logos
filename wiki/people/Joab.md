@@ -13,12 +13,38 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### *Three darts in his hand* — 2 Samuel 18:1–17
+
+Passed over in Absalom's army (17:25), he is with David at Mahanaim, *a third part under the hand of Joab* (18:2), with
+no word of how he came. He is named first in the king's charge, *Deal gently for my sake with the young man, even with
+Absalom*, which *all the people heard* (18:5). When a man tells him he saw Absalom *hanging in an oak*, he asks *why
+didn't you strike him there to the ground? I would have given you ten pieces of silver, and a sash* (18:10–11), the
+*ḥăḡōrâ* on which Solomon's charge will say he put *the blood of war* (1 Kings 2:5, WEB checked). The man refuses, quotes
+the king's command back to him, and adds *you yourself would have set yourself against me* (18:12–13).
+
+Joab answers only *I'm not going to wait like this with you*. *He took three darts in his hand, and thrust them through
+the heart of Absalom, while he was yet alive in the middle of the oak*, and ten young men who bore his armor *struck
+Absalom, and killed him* (18:14–15). Then *Joab blew the trumpet … for Joab held the people back* (18:16): *wayyiṯqāʿēm*
+and *wayyiṯqaʿ*, *thrust* and *blew*, the same verb two verses apart, as with Ehud's sword and horn (Judges 3:21, 27). As
+at Gibeon (2:28), he stops the pursuit once the man the war was about is dead; Ahithophel's *I will strike the king only,
+and I will bring back all the people* (17:2–3) is carried out by Joab against Absalom. His men cast the body into a pit
+and raise a heap of stones over it (18:17).
+
+The man who arranged Absalom's return (14:1–23) and carried his demand to the king (14:33) kills him against the king's
+explicit order. The narrator gives no motive and passes no judgment here; David's answer comes in the next chapters. See
+[[The Death of Absalom]], [[The Man Who Saw Absalom]],
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]].
+
+Source: stored WEB Judges 3:21, 27; 2 Samuel 2:28; 14:1–23, 33; 17:2–3, 25; 18:1–17. WEB 1 Kings 2:5 checked at
+bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### *Instead of Joab* — 2 Samuel 17:25
 
 Named, but not present: *Absalom set Amasa over the army instead of Joab* (17:25), *taḥaṯ yôʾāḇ ʿal-haṣṣāḇāʾ* (WLC), the
 title Joab holds in David's list (8:16). The verse goes on to make [[Amasa]] his first cousin, son of
 [[Abigail (sister of Zeruiah)]], *sister to Zeruiah, Joab's mother*. Joab himself has not been named since he brought
-Absalom to the king (14:33); he is with David at 18:2 (stored WEB; not yet ingested). The cousin who replaces him here is
+Absalom to the king (14:33); he is with David at 18:2 (see below). The cousin who replaces him here is
 the man he will kill at Gibeon (20:8–10). See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 8:16; 14:33; 17:25;
 18:2; 20:8–10. Hebrew WLC, 2026-12-09.
 
@@ -31,7 +57,7 @@ house: *Why have your servants set my field on fire?* (14:30–31). He is given 
 and if there is iniquity in me, let him kill me*, and carries it: *So Joab came to the king, and told him* (14:32–33).
 What he said is not reported. The law makes the one who kindled a fire repay (Exodus 22:6); nothing is said of it. His
 field is a *ḥelqâ*, the word of Helkath Hazzurim, *the field of sharp edges*, where he fought his first battle (2:16). He
-will kill Absalom in the oak (18:14, stored WEB). See [[Absalom Returns to the King]] and
+will kill Absalom in the oak (18:14; see below). See [[Absalom Returns to the King]] and
 [[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]].
 
 Source: stored WEB Exodus 22:6; 2 Samuel 2:16; 14:29–33; 18:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
@@ -47,7 +73,7 @@ your servant Joab done this thing* (14:19–20). David grants the request anyway
 Absalom back*. Joab falls on his face, blesses the king, and says *Today your servant knows that I have found favor in
 your sight* (14:21–22), and goes to [[Geshur]] himself (14:23). This is the first time Joab uses words rather than force
 on the king's behalf, and the first time the narrator shows him reading David (*perceived*, *wayyēḏaʿ*). His motive is not
-given. The man who brings Absalom home will kill him in the oak with three darts (18:14, stored WEB). See
+given. The man who brings Absalom home will kill him in the oak with three darts (18:14; see below). See
 [[The Wise Woman of Tekoa]], [[The Woman of Tekoa]], and
 [[You Are the Man - Parables That Make the Hearer Judge]].
 
@@ -212,8 +238,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   his request and brings Absalom from Geshur — 2 Samuel 14:1–23.
 - Refuses twice to carry Absalom's message; comes when Absalom burns his barley; takes Absalom's demand to the king —
   2 Samuel 14:29–33.
+- Commands a third of David's army; offers a reward for Absalom's death; kills him in the oak with three darts; blows the
+  trumpet and holds the people back — 2 Samuel 18:1–17, [[The Death of Absalom]].
 
 ## Appears in
+- [[The Death of Absalom]] — 2 Samuel 18:2, 5, 10–17; *ten pieces of silver, and a sash*; *I'm not going to wait like
+  this with you*; three darts; *Joab blew the trumpet*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; not present; *Absalom set Amasa over the army instead of Joab*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:29–33; *he would not come*; his barley field burned; *Why have your
   servants set my field on fire?*; carries Absalom's demand to the king.
@@ -246,7 +276,9 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Benaiah (son of Jehoiada)]] — commander of the guard in the same list (8:18), and later in Joab's place (1 Kings 2:35)
 - [[Uriah the Hittite]] — his soldier, whom he places at the wall on David's order (2 Samuel 11:11, 16–17)
 - [[The Woman of Tekoa]] — the wise woman he hires to speak for Absalom (14:2–3, 19)
-- [[Absalom]] — whom he brings back from Geshur (14:23)
+- [[Absalom]] — whom he brings back from Geshur (14:23) and kills in the oak (18:14)
+- [[The Man Who Saw Absalom]] — who refuses his reward (18:10–13)
+- [[Ittai (the Gittite)]] — the third captain beside him and Abishai (18:2)
 
 ## Themes associated
 - [[War]]

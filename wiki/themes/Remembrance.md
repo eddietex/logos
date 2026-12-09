@@ -883,7 +883,19 @@ causes to remember*. The office is in every list of royal officers and is never 
 [[David's Victories and Officials]] and [[Jehoshaphat (son of Ahilud)]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### *To keep my name in memory* — 2 Samuel 18:18
+
+*Now Absalom in his lifetime had taken and reared up for himself the pillar which is in the king's valley, for he said,
+"I have no son to keep my name in memory"* (18:18): *baʿăḇûr hazkîr šəmî* (WLC), *for the sake of causing my name to be
+remembered*, the causative of *zāḵar*. The pillar is called *Absalom's monument* (*yāḏ*), *to this day*. It is the *yāḏ*
+Saul set up for himself at Carmel (1 Samuel 15:12, above), and its two nouns, *yāḏ* and *šēm*, are Isaiah's *a memorial
+and a name better than of sons and of daughters* for the eunuchs (Isaiah 56:5, WEB checked). The statement *I have no
+son* stands against *Three sons were born to Absalom* (14:27), and the wiki records both. See [[The Death of Absalom]]
+and [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. Source: stored WEB 1 Samuel 15:12;
+2 Samuel 14:27; 18:18. WEB Isaiah 56:5 checked at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2, 12; *I remember*, *pāqaḏtî*; and a monument for himself.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:12; the stone named Ebenezer, *Yahweh helped us until now*.

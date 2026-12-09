@@ -159,7 +159,7 @@ will not lodge with the people* (*wəlōʾ yālîn*): Hushai's message to David 
 17:16). See [[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]].
 
 **Hidden in some pit (17:9–10).** *Neḥbāʾ bəʾaḥaṯ happəḥāṯîm*. Absalom's own body will be thrown *into the great pit in
-the forest* (*ʾel-happaḥaṯ haggāḏôl*, 18:17, stored WEB). *Maggēp̄â*, *slaughter*, is elsewhere most often a plague (Exodus
+the forest* (*ʾel-happaḥaṯ haggāḏôl*, 18:17; [[The Death of Absalom]]). *Maggēp̄â*, *slaughter*, is elsewhere most often a plague (Exodus
 9:14; Numbers 14:37; 16:48–50; 1 Samuel 6:4). *Hemmēs yimmās*, *will utterly melt*, is the conquest's word for fear: Rahab's
 *our hearts melted* (Joshua 2:11), the kings who heard of the Jordan (5:1), Israel at Ai (7:5), and the fearful man sent
 home *lest his brothers' heart melt as his heart* (Deuteronomy 20:8).
@@ -366,8 +366,9 @@ goes home to die.
 - [[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]] — inquiring of God
 - [[Swallowed Up - Pharaoh's Dream, Aaron's Staff, and the Sea]] — *lest the king be swallowed up*
 - [[A Multitude of Counselors - Proverbs 11.14 and Exodus 18]] — counsel and its outcome
-- 2 Samuel 18:9–17; 19:26; 23:34 *(not yet ingested; stored WEB)* — Absalom in battle and in the pit; Mephibosheth's
-  donkey; *Eliam the son of Ahithophel*
+- [[The Death of Absalom]] (2 Samuel 18:7, 9–17) — the *slaughter*; Absalom in battle and in the pit; the people turned
+  back after one man is struck
+- 2 Samuel 19:26; 23:34 *(not yet ingested; stored WEB)* — Mephibosheth's donkey; *Eliam the son of Ahithophel*
 - 1 Kings 1:9, 25, 34, 39; 2:40; 4:20; 6:16; 13:13; 2 Kings 11:12; 20:1 *(WEB checked)*
 - Psalm 33:10; 105:39; Isaiah 8:10; 40:26; Ezra 4:5; Nehemiah 4:15; Hosea 13:8; Amos 9:9; Nahum 2:12 *(WEB checked)*
 - Matthew 27:5 *(WEB checked)* — *He went away and hanged himself*

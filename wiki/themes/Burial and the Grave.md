@@ -341,11 +341,23 @@ your fathers* (1 Chronicles 17:11). See [[Yahweh's Covenant with David]]. Source
 ### *Buried in the tomb of his father* — 2 Samuel 17:23
 
 Ahithophel, a traitor dead by his own hand, *was buried in the tomb of his father* (17:23), as Asahel was (2:32) and as
-Gideon and Samson were (Judges 8:32; 16:31). No rite is denied him and no comment made. Absalom, whom he served, will be
-thrown *into the great pit in the forest* under a heap of stones (18:17, stored WEB). See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB
+Gideon and Samson were (Judges 8:32; 16:31). No rite is denied him and no comment made. Absalom, whom he served, is
+thrown *into the great pit in the forest* under a heap of stones (18:17; see below). See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB
 Judges 8:32; 16:31; 2 Samuel 2:32; 17:23; 18:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The great pit in the forest* — 2 Samuel 18:17
+
+Absalom is not buried in a tomb. *They took Absalom and cast him into the great pit in the forest, and raised over him a
+very great heap of stones* (18:17). The heap is the burial of Achan (Joshua 7:26) and of the king of Ai (Joshua 8:29),
+the only other two verses in the files checked with *a great heap of stones* over a body; unlike theirs, his is not said
+to remain *to this day*. The next verse gives that to the pillar he had raised for himself in the king's valley (18:18),
+which stands apart from where he lies, unlike Rachel's pillar *on her grave* (Genesis 35:20). See
+[[The Death of Absalom]], [[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]], and
+[[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. Source: stored WEB Genesis 35:20; Joshua
+7:26; 8:29; 2 Samuel 18:17–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Absalom]] — 2 Samuel 18:17; *the great pit in the forest* and *a very great heap of stones*.
 
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:23; Ahithophel *buried in the tomb of his father*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:12; *when your days are fulfilled, and you sleep with your fathers*.

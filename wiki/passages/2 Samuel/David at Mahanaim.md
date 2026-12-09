@@ -52,7 +52,7 @@ narrator draws no line between the three; see [[Mahanaim]].
 genealogy that follows makes Amasa Joab's first cousin, both born of daughters of the same house, and 1 Chronicles
 2:16–17 makes him David's nephew as Joab is (WEB checked). The verse explains Joab's absence by implication: Joab is not
 named in this chapter, and the narrator has not said where he went after he brought Absalom to the king (14:33). He
-will be with David at 18:2 (stored WEB; not yet ingested).
+is with David at 18:2, commanding a third of the army ([[The Death of Absalom]]).
 
 Amasa is named in twelve verses of the WLC files checked (listed under Notes): ten in 2 Samuel 17–20 and 1 Kings 2, one
 in 1 Chronicles 2:17, and one of a different man, *Amasa the son of Hadlai* (2 Chronicles 28:12). David will offer him Joab's place in his own turn, *Aren't
@@ -236,8 +236,9 @@ is promised; the only speech is about the people. See
 - [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]] — Amasa's death
 - [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]] — *Amasa the son of Jether*
 - [[The Dance of Mahanaim - Genesis 32.1-2 and Song of Solomon 6.13]] — the name
-- 2 Samuel 18:2; 19:13, 31–40; 20:4–10; 23:11 *(not yet ingested; stored WEB)* — Joab with David; Amasa offered the
-  army; Barzillai at the Jordan; Amasa killed; the field of lentils
+- [[The Death of Absalom]] (2 Samuel 18:2) — Joab with David
+- 2 Samuel 19:13, 31–40; 20:4–10; 23:11 *(not yet ingested; stored WEB)* — Amasa offered the army; Barzillai at the
+  Jordan; Amasa killed; the field of lentils
 - 1 Chronicles 2:13–17; 1 Kings 2:5, 7, 32; 4:14; Ezra 2:61; Isaiah 21:14; 29:8; Psalm 107:4–5; Matthew 25:35
   *(WEB checked)*
 

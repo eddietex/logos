@@ -412,7 +412,9 @@ his death. See [[The Sword Will Never Depart - Nathan's Sentence on David's Hous
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]] — the sentence behind the pardon
 - [[Absalom Returns to the King]] (2 Samuel 14:25–33) — two years without the king's face; the barley field burned; *the
   king kissed Absalom*
-- 2 Samuel 18:5, 9, 14, 29, 32 *(not yet ingested; stored WEB)* — *the young man Absalom*; the oak; Joab's three darts
+- [[The Death of Absalom]] (2 Samuel 18:5, 9, 13–14) — *the young man Absalom*; the oak; *no matter hidden from the
+  king*; Joab's three darts
+- 2 Samuel 18:29, 32 *(not yet ingested; stored WEB)* — *Is it well with the young man Absalom?*
 - 2 Samuel 19:27, 35 *(not yet ingested; stored WEB)* — *as an angel of God*; *Can I discern between good and bad?*
 - 2 Samuel 20:16–22 *(not yet ingested; stored WEB)* — the wise woman of Abel and Joab
 - 2 Samuel 23:26 *(not yet ingested; stored WEB)* — *Ira the son of Ikkesh the Tekoite*

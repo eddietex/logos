@@ -90,6 +90,7 @@ remains to this day* (29).
 - [[Hanged on a Tree - Genesis 40, Deuteronomy 21, and Galatians 3]]
 - [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
 - [[The Battle with Amalek]]
+- [[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]] — the heap over the king, over Achan, and over Absalom (2 Samuel 18:17)
 
 ## Notes
 

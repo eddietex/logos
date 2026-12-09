@@ -91,6 +91,7 @@ Yahweh turns from his anger; the place is called *The valley of Achor* — *trou
 - [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]]
 - [[Not a Thread nor a Sandal Strap]]
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:18; *Please don't hide anything from me*
+- [[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]] — the heap over Achan, over the king of Ai, and over Absalom (2 Samuel 18:17)
 
 ## Notes
 

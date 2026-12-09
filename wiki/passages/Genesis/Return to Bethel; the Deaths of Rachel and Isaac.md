@@ -602,6 +602,7 @@ shown getting either of them back.
   household, repeated by Joshua to the nation at Shechem in [[The Covenant at Shechem]].
 - [[The Place of Weepers - Allon Bacuth, Bochim, and Bethel]] — Genesis 35:8 beside Bochim and
   the weeping at Bethel in Judges.
+- [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]] — *maṣṣeḇeṯ* and *to this day*: Rachel's pillar and Absalom's
 
 ## Notes
 
