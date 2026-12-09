@@ -696,6 +696,7 @@ The descent that will become the Exodus starts as a freight consignment. See
 - [[What Profit Is It - Joseph's Brothers and the Ambush of Proverbs 1]] — Proverbs 1:10–19; a gang's
   ambush in the vocabulary of 37:20–26 — *come*, the pit, shedding blood, *beṣaʿ* — set beside the
   brothers' plot.
+- [[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]] — the only other *kəṯōneṯ passîm*, Tamar's
 
 ## Notes
 

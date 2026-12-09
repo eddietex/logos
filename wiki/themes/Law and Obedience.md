@@ -1681,7 +1681,20 @@ Chronicles) it is not used again with *kēn* after Joshua 14:5 until this verse.
 [[David Defeats the Philistines in the Valley of Rephaim]]. Source: stored WEB Genesis 6:22; Exodus 7:6; 39:42–43; 40:16; Joshua 14:5;
 1 Samuel 13:13–14; 2 Samuel 5:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *He will not withhold me from you* — 2 Samuel 13:12–16
+
+Tamar appeals to the community's standard, *no such thing ought to be done in Israel* (13:12), and then proposes what
+the Torah forbids: *speak to the king; for he will not withhold me from you* (13:13), against Leviticus 18:9, 11; 20:17
+and Deuteronomy 27:22, which forbid a man his father's daughter. Abraham's half-sister marriage (Genesis 20:12) stands
+on the other side. Afterward she claims what Deuteronomy 22:29 grants the seized virgin, not to be *put away*
+(*šalləḥāh*; *ləšalləḥēnî*, 13:16). The narrator does not say whether the sister laws were known or kept in David's
+court, or whether the proposal was a plea for time. Recorded, not resolved. See [[Amnon and Tamar]] and
+[[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]]. Source: stored WEB Genesis
+20:12; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 27:22; 2 Samuel 13:12–16. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
+  against Leviticus 18; *sending me away*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; *David did so, as Yahweh commanded him*, the Torah's obedience formula.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:24–25; *a statute and an ordinance for Israel to this day*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 9, 18, 21–23; Saul breaks his own Torah-aligned purge; condemned for

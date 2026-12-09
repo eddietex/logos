@@ -23,7 +23,7 @@ two full paragraphs of speech *about* him, to two different audiences.
 
 **She is the only woman in the Bible who propositions a man in the imperative, unveiled, in plain
 terms.** The usual comparisons do not hold: **[[Lot]]'s daughters** act on a sleeping man and say nothing
-to him (19:32–35); **[[Tamar]]** negotiates a price behind a veil and asks for a pledge (38:16–18); Ruth
+to him (19:32–35); **[[Tamar (daughter-in-law of Judah)]]** negotiates a price behind a veil and asks for a pledge (38:16–18); Ruth
 uncovers feet at a threshing floor and asks for a redeemer. **This woman states the request to a man she
 owns.** The power in the scene runs the same direction as the property — **which is the one fact almost
 every retelling of the chapter inverts.**
@@ -127,7 +127,7 @@ Genesis withholds the name on purpose, and **a wiki that supplies it is writing 
   at length, and never again**
 - [[Potiphar]] — her husband, who hears her account and imprisons rather than executes the accused.
   **Genesis never says whether he believed her**, and never gives him a line of dialogue
-- [[Tamar]] — the other woman in two consecutive chapters who uses a man's property as testimony about
+- [[Tamar (daughter-in-law of Judah)]] — the other woman in two consecutive chapters who uses a man's property as testimony about
   him. **Tamar's object tells the truth and saves her life; this one's tells a lie and costs a man
   thirteen years**, and Genesis puts the two chapters back to back
 - [[Lot]]'s daughters, [[Bilhah]] — the other Genesis episodes of illicit sex inside a household, both

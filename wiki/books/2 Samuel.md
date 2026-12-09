@@ -371,6 +371,25 @@ Ammonite war that began with Hanun's insult (10:4) is over. See
 [[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]], and
 [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
 
+[[Amnon and Tamar]] (13:1–22) brings the sword inside the house. *After this*, David's firstborn [[Amnon]] *loved*
+[[Tamar (daughter of David)]], *Absalom's sister*, and on the counsel of his cousin [[Jonadab (son of Shimeah)]], *a very
+subtle* (*ḥāḵām*, *wise*) *man*, feigned sickness so that the king himself would send her to make cakes *in my sight*
+(13:1–7). He cleared the house with Joseph's words, *Have all men leave me* (13:9; Genesis 45:1), and demanded *Come,
+lie with me, my sister!*, Potiphar's wife's words (13:11; Genesis 39:7). Tamar refused in the vocabulary of Genesis 34
+and Judges 19, *No, my brother, do not force me! … Don't you do this folly*, named her shame and his place *as one of
+the fools in Israel*, and proposed marriage through the king, which the sister laws forbid (13:12–13; Leviticus 18:9,
+11). *Being stronger than she, he forced her*, and then *hated her with exceedingly great hatred*, and had her put out
+and the door bolted (13:14–18). She tore her *garment of various colors*, the *kəṯōneṯ passîm* otherwise worn only by
+Joseph, and went away crying aloud (13:18–19). Absalom told her *hold your peace*, and she *remained desolate* in his
+house; David *was very angry*, and the Hebrew records nothing else; Absalom *spoke to Amnon neither good nor bad*, *for
+Absalom hated Amnon* (13:20–22). See [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]],
+[[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]],
+[[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]],
+[[Cause Everyone to Go Out - Genesis 45.1 and 2 Samuel 13.9]], [[Lie with Me - Potiphar's Wife and Amnon]],
+[[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]],
+[[Neither Good nor Bad - Genesis 31.24, 29 and 2 Samuel 13.22]], and
+[[Give Me Bread to Eat - Barah in 2 Samuel 3, 12, and 13]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -413,7 +432,7 @@ merge, or reorder them freely.
 - [x] [[Nathan's Parable]] — 2 Samuel 12:1–15a
 - [x] [[The Death of Bathsheba's Child]] — 2 Samuel 12:15b–25
 - [x] [[The Capture of Rabbah]] — 2 Samuel 12:26–31
-- [ ] Amnon and Tamar — 2 Samuel 13:1–22
+- [x] [[Amnon and Tamar]] — 2 Samuel 13:1–22
 - [ ] Absalom Kills Amnon — 2 Samuel 13:23–39
 - [ ] The Wise Woman of Tekoa — 2 Samuel 14:1–24
 - [ ] Absalom Returns to the King — 2 Samuel 14:25–33
@@ -521,6 +540,18 @@ merge, or reorder them freely.
 - [[Wealth and Possessions]] — a talent of gold; *a great quantity of plunder* (12:30)
 - [[Slavery and Servitude]] — *under saws, under iron picks, under axes of iron … the brick kiln* (12:31)
 - [[Idolatry]] — *malkām*, *their king*, or *Milcom*, the god of Ammon (12:30)
+- [[Sexual Sin]] — *Come, lie with me, my sister*; *he forced her, and lay with her* (13:11, 14)
+- [[Love]] — *the hatred … was greater than the love with which he had loved her* (13:15)
+- [[Deception]] — *pretend to be sick* (13:5–6)
+- [[Wisdom]] — *Jonadab was a very subtle man* (*ḥāḵām*, 13:3)
+- [[Folly]] — *Don't you do this folly*; *one of the fools in Israel* (13:12–13)
+- [[Law and Obedience]] — *no such thing ought to be done in Israel*; *he will not withhold me from you* (13:12–13)
+- [[Brotherhood]] — *He is your brother* (13:20)
+- [[Seeing and Being Seen]] — *in my sight, that I may see it* (13:5–8)
+- [[Mourning and Lament]] — ashes, the torn robe, the hand on the head (13:19)
+- [[The Poor and the Vulnerable]] — *Tamar remained desolate* (13:20)
+- [[Marriage]] — *speak to the king*; *sending me away* (13:13, 16)
+- [[Vengeance]] — *Absalom hated Amnon* (13:22)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -568,6 +599,10 @@ merge, or reorder them freely.
 - [[Bathsheba's First Son]] — struck by Yahweh; dies on the seventh day, unnamed (12:15–18)
 - [[Solomon]] — born to Bathsheba; *Yahweh loved him*; named *Jedidiah* through Nathan (12:24–25)
 - [[Joab]] — takes *the royal city* and sends for David, *lest … it be called by my name* (12:26–28)
+- [[Amnon]] — David's firstborn; feigns sickness and forces his half-sister (13:1–17)
+- [[Tamar (daughter of David)]] — *Absalom's sister*; refuses, is forced, put out, and *desolate* (13:1–20)
+- [[Absalom]] — *hold your peace, my sister*; hates Amnon (13:20–22)
+- [[Jonadab (son of Shimeah)]] — Amnon's cousin, *a very subtle man* (13:3–5)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -610,4 +645,5 @@ merge, or reorder them freely.
 - [[Ammon]] — *the sword of the children of Ammon*, by which Uriah was slain (12:9); *all the cities of the children of
   Ammon* (12:31)
 - [[Rabbah]] — *the royal city*, *the city of waters*; taken by Joab and David (12:26–29)
-- [[Jerusalem]] — *Then David and all the people returned to Jerusalem* (12:31)
+- [[Jerusalem]] — *Then David and all the people returned to Jerusalem* (12:31); Amnon's house and Absalom's
+  (13:7–20)

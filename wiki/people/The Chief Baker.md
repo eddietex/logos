@@ -85,7 +85,7 @@ and he hanged him"* (41:13).
 - [[The Cupbearer and the Baker]] — Genesis 40:1–23; **the other half of the diptych, and the half that
   makes it evidence.** He volunteers his dream because his colleague's answer was favourable, hears the
   same sentence with two Hebrew words added, and is disposed of in half a verse. **His is the only
-  judicial execution actually carried out in Genesis** — [[Judah]] sentences [[Tamar]] to burning at
+  judicial execution actually carried out in Genesis** — [[Judah]] sentences [[Tamar (daughter-in-law of Judah)]] to burning at
   38:24 and revokes it — and the narration gives him no last word
 - [[Pharaoh's Dreams and Joseph's Rise]] — Genesis 41:13; **half a clause, two years after his death, and
   it is the reason a king sends for a prisoner.** The cupbearer's case for Joseph is *"as he interpreted

@@ -571,7 +571,15 @@ and before the sun* (12:12), and on the roof (16:22). See [[Nathan's Parable]] a
 [[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]]. Source: stored WEB 2 Samuel 11:2; 12:9–12; 16:22.
 Hebrew WLC, 2026-12-09.
 
+### *In my sight, that I may see it* — 2 Samuel 13:5–8
+
+Jonadab's plan asks that Tamar *prepare the food in my sight, that I may see it* (13:5); Amnon asks for cakes *in my
+sight* (13:6); she *made cakes in his sight* (13:8). *Ləʿênay*, *before my eyes*, three times: Amnon wants to watch. The
+phrase follows Nathan's sentence, *I will take your wives before your eyes (ləʿênêḵā)* (12:11). See [[Amnon and Tamar]].
+Source: stored WEB 2 Samuel 12:11; 13:5–8. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:5–8; *in my sight, that I may see it*; Amnon watches Tamar bake.
 - [[Nathan's Parable]] — 2 Samuel 12:9–12; *before your eyes … in the sight of this sun*.
 - [[David and Bathsheba]] — 2 Samuel 11:2, 25, 27; seen from the roof; *evil in the eyes of Yahweh*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–22; Michal *looked out through the window, and saw*; *in the eyes of the servants of his
@@ -754,7 +762,7 @@ Hebrew WLC, 2026-12-09.
   *"since I have seen your face, that you are still alive"* — see
   [[Fell on His Neck and Wept - The Running Embrace in Genesis and Luke]]
 - [[Judah and Tamar]] — Genesis 38:14–15, 25–26; **a chapter built on what a man can and cannot make
-  out.** [[Tamar]] sits at *petaḥ ʿênayim*, **the opening of [[Enaim]] — and *ʿênayim* is the Hebrew
+  out.** [[Tamar (daughter-in-law of Judah)]] sits at *petaḥ ʿênayim*, **the opening of [[Enaim]] — and *ʿênayim* is the Hebrew
   for *two eyes*** — and Judah *"thought that she was a prostitute, **for she had covered her face**."*
   **Genesis never says a veil marked a prostitute; it says he could not see her face**, and supplies
   the grounds of his inference so the reader can weigh them. **The chapter turns when he is finally

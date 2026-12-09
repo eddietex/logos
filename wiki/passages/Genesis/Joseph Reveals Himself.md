@@ -644,6 +644,7 @@ See [[Sheol]] and [[Hope]].
   chapter.** He is *Joseph* to his brothers, *your son Joseph* to his father, and *"Joseph's brothers"*
   in Pharaoh's house (45:16) — **the court refers to him by the Hebrew name in the one chapter where
   his family is present**
+- [[Cause Everyone to Go Out - Genesis 45.1 and 2 Samuel 13.9]] — Amnon's *Have all men leave me* (2 Samuel 13:9), the same words
 
 ## Notes
 

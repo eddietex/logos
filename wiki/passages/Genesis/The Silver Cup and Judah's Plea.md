@@ -294,7 +294,7 @@ shall we justify ourselves* — **three verbs of speech collapsing into one of l
 from ***ṣādēq***, and **the root appears in this reflexive stem nowhere else in the Hebrew Bible.**
 **It is also Judah's own word**: *"She is more righteous than I"* — ***ṣādəqâ mimmennî*** (38:26),
 **the first unqualified admission of fault in Genesis, and his.** The man who could not justify
-himself to [[Tamar]] says here that he cannot justify himself at all. See [[Righteousness]].
+himself to [[Tamar (daughter-in-law of Judah)]] says here that he cannot justify himself at all. See [[Righteousness]].
 
 ***"God has found out the iniquity of your servants."*** — ***hāʾĕlōhîm māṣāʾ ʾet-ʿăwōn ʿăbādeykā.***
 

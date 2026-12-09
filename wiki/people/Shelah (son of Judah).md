@@ -20,7 +20,7 @@ See [[The Second Census]]. Source: stored WEB Numbers 26.
 > (38:5)
 
 **He never speaks, never acts, and is never in a scene.** He is born in a half-verse, held back from
-[[Tamar]] in another — *"Remain a widow in your father's house, until Shelah, my son, is grown up"*
+[[Tamar (daughter-in-law of Judah)]] in another — *"Remain a widow in your father's house, until Shelah, my son, is grown up"*
 (38:11) — and named once more in the clause that says he was grown and she had not been given to him
 (38:14). **Judah's confession at 38:26 is about him**: *"she is more righteous than I, because I didn't
 give her to Shelah, my son."*
@@ -55,7 +55,7 @@ double failure that `AGENTS.md` makes the qualifier mandatory for.**
 ## Timeline / key events
 
 - Born to [[Judah]] and [[Shua's Daughter]] at [[Chezib]] — Genesis 38:5, [[Judah and Tamar]]
-- Withheld from [[Tamar]]: *"until Shelah, my son, is grown up"* — Genesis 38:11
+- Withheld from [[Tamar (daughter-in-law of Judah)]]: *"until Shelah, my son, is grown up"* — Genesis 38:11
 - Grown, and still not given — Genesis 38:14
 - Named in Judah's confession — Genesis 38:26
 - Goes down to Egypt in the roster — Genesis 46:12,
@@ -76,7 +76,7 @@ double failure that `AGENTS.md` makes the qualifier mandatory for.**
 ## Related people
 
 - [[Judah]] — his father, who withholds him and later says so
-- [[Tamar]] — the widow he was owed to
+- [[Tamar (daughter-in-law of Judah)]] — the widow he was owed to
 - [[Er]] and [[Onan]] — his brothers, whose deaths make him the levir
 - [[Perez]] and [[Zerah]] — his half-brothers, born of the arrangement his absence forced
 - [[Shua's Daughter]] — his mother

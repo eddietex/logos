@@ -256,7 +256,7 @@ and his teaching (7:1–2), and the vocabulary of Sinai (*miṣwâ*, *tôrâ*, *
   the strange woman of 2:16, chapter 5, and 6:24–35; as on [[If You Seek Her as Silver]],
   [[Sexual Sin]] is her page and she gets no person page.
 - [[God]] — not named in this chapter; see the Summary.
-- [[Tamar]], [[Potiphar's Wife]] — not named; the wiki's Genesis comparisons for the prostitute's
+- [[Tamar (daughter-in-law of Judah)]], [[Potiphar's Wife]] — not named; the wiki's Genesis comparisons for the prostitute's
   dress (Genesis 38:14–15) and the seizing (Genesis 39:12).
 
 ## Places

@@ -260,7 +260,7 @@ See [[Purification After Childbirth]]. Source: stored WEB Leviticus 12.
 
 **Genesis shows the condition without naming it as a category.** Abram's offspring are told they
 will be *gēr* in a land not theirs and afflicted there (Genesis 15:13); see
-[[The Covenant Between the Pieces]]. [[Tamar]] is sent to *"Remain a widow in your father's house"*
+[[The Covenant Between the Pieces]]. [[Tamar (daughter-in-law of Judah)]] is sent to *"Remain a widow in your father's house"*
 (Genesis 38:11) and left there by the man responsible for her, until she takes off *"the garments
 of her widowhood"* (38:14) and makes him answer; see [[Judah and Tamar]]. **No law protects either;
 the narrative shows what their lack of protection costs.**
@@ -621,7 +621,17 @@ Now ingested: *the poor man had nothing, except one little ewe lamb, which he ha
 little known*; the man who said it is now the rich man of the story. The rich man's sin is that he *had no pity* (12:6).
 See [[Nathan's Parable]]. Source: stored WEB 1 Samuel 18:23; 2 Samuel 12:1–6. Hebrew WLC, 2026-12-09.
 
+### *Desolate in her brother Absalom's house* — 2 Samuel 13:20
+
+A king's daughter, forced, put out, and told by her brother to be silent: *So Tamar remained desolate (šōmēmâ) in her
+brother Absalom's house* (13:20). *Šōmēmâ* is the word of a desolated land and of the forsaken woman of Isaiah 54:1 (the
+latter recalled, not checked). Neither her father, who *was very angry* (13:21), nor her brother, who *spoke to Amnon
+neither good nor bad* (13:22), acts on her behalf in the pericope; the law's provision for her (Deuteronomy 22:28–29) is
+not invoked. Her last words in the text are a protest against being *sent away* (13:16). See [[Amnon and Tamar]] and
+[[Tamar (daughter of David)]]. Source: stored WEB Deuteronomy 22:28–29; 2 Samuel 13:16–22. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:20; *Tamar remained desolate in her brother Absalom's house*.
 - [[Nathan's Parable]] — 2 Samuel 12:1–4; *the poor man had nothing, except one little ewe lamb*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 13; *lame in both his feet*, seated at the king's table.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6, 8; *the blind and the lame*, the Jebusites' boast, David's order, and the saying *can't come into the house*.
@@ -761,5 +771,5 @@ See [[Nathan's Parable]]. Source: stored WEB 1 Samuel 18:23; 2 Samuel 12:1–6. 
 - [[Agur]] — his confession, prayer, and warnings in [[The Words of Agur]].
 
 - [[God]] — the one who hears the cry
-- [[Tamar]] — the first widow Genesis follows
+- [[Tamar (daughter-in-law of Judah)]] — the first widow Genesis follows
 - [[Job (person)]] — who claims to have been *"a father to the needy"* (Job 29:16)

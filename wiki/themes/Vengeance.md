@@ -339,7 +339,17 @@ benefit are punished by the king. See [[The Murder of Ishbosheth]] and
 [[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]]. Source: stored WEB
 Judges 11:36; 2 Samuel 4:8–12. Hebrew WLC, 2026-12-01.
 
+### *Absalom hated Amnon* — 2 Samuel 13:20–22
+
+The vengeance is not in this pericope; its beginning is. Absalom tells Tamar *hold your peace* (13:20), and *spoke to
+Amnon neither good nor bad; for Absalom hated Amnon, because he had forced his sister Tamar* (13:22). The idiom is God's
+restraint on Laban (Genesis 31:24, 29); here it is a restraint kept for *two full years* (13:23) before Amnon is
+killed. At Shechem the brothers waited three days (Genesis 34:25). See [[Amnon and Tamar]] and
+[[Neither Good nor Bad - Genesis 31.24, 29 and 2 Samuel 13.22]]. Source: stored WEB Genesis 31:24, 29; 34:25; 2 Samuel
+13:20–23.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:20–22; *hold your peace*; *Absalom hated Amnon*; the silence before the revenge.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:8; *Yahweh has avenged my lord the king today of Saul, and of his offspring*; the claim rejected.
 - [[Joab Murders Abner]] — 2 Samuel 3:27, 30, 39; Joab kills Abner *for the blood of Asahel his brother*; David leaves the evildoer to Yahweh.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:22–24; Abner's dread of Joab's face before killing Asahel, planting

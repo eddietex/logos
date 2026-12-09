@@ -22,14 +22,14 @@ is not named once. God speaks not a word**, exactly as in the chapter before, **
 the only two times in Genesis the narrator says outright that Yahweh killed a named individual.**
 
 **The chapter is the Bible's most sustained account of a woman with no legal standing getting what she
-is owed by a man who has all of it.** [[Tamar]] is twice widowed, sent back to her father's house, and
+is owed by a man who has all of it.** [[Tamar (daughter-in-law of Judah)]] is twice widowed, sent back to her father's house, and
 left there while the third son grows up and is not given to her. **She has no advocate, no property,
 and no voice in the household that owes her a child.** What she has is a road, a veil, and the
 knowledge that her father-in-law will be on that road. **She takes a pledge instead of a price**, and
 three months later the pledge is the whole of her defence.
 
 **The hinge is two words Judah has heard before.** *Hakker-nāʾ* — *"discern, please"* — is what
-[[Tamar]] sends to him with his own signet, cord, and staff (38:25). **It is also what Judah and his
+[[Tamar (daughter-in-law of Judah)]] sends to him with his own signet, cord, and staff (38:25). **It is also what Judah and his
 brothers said to their father one chapter earlier**, handing him a bloodied coat: *"Examine it, now,
 whether it is your son's coat or not"* (37:32). **The man who composed the question is handed it
 back**, and the wiki takes the pairing as the reason Genesis 38 sits exactly where it does. See
@@ -133,7 +133,7 @@ place called Lie**, and makes no remark. The wiki records the wordplay as a feat
 town, and no people.** Genesis names the nationality of Judah's wife in one clause and is silent about
 Tamar's, and the silence has been filled both ways for two thousand years: **the text does not say she
 is a Canaanite and does not say she is not.** She is the only person in the chapter whose origin is
-withheld, and **she is the one the genealogies keep.** See [[Tamar]].
+withheld, and **she is the one the genealogies keep.** See [[Tamar (daughter-in-law of Judah)]].
 
 ***"Er, Judah's firstborn, was wicked in Yahweh's sight. Yahweh killed him."*** **The first divine act
 in fourteen chapters of narrative, and it is an execution with no charge specified.** Genesis says
@@ -405,7 +405,7 @@ comparison himself. See
   own signet — says **the first unqualified admission of fault by anyone in the book**: *"She is more
   righteous than I, because I didn't give her to Shelah, my son."* **The man who priced his brother at
   38:26 stops pricing**
-- [[Tamar]] — **new page.** Twice widowed, sent home, and left there. **The only motive Genesis states
+- [[Tamar (daughter-in-law of Judah)]] — **new page.** Twice widowed, sent home, and left there. **The only motive Genesis states
   in the chapter is hers** — *"she saw that Shelah was grown up, and she wasn't given to him as a wife"*
   — and it is a breach of contract, not desire or revenge. She takes a pledge instead of a price,
   names no one when she could have, and **is the first person in Scripture declared righteous in
@@ -603,7 +603,7 @@ comparison himself. See
   `Tamar (daughter of David)` — and the inbound links are fixed in the same pass, exactly as `Shelah`
   was here.
 - **On what was created, and the judgment calls in it.**
-  - **[[Tamar]], [[Er]], [[Onan]], [[Shelah (son of Judah)]], [[Perez]], [[Zerah]]** — all six are
+  - **[[Tamar (daughter-in-law of Judah)]], [[Er]], [[Onan]], [[Shelah (son of Judah)]], [[Perez]], [[Zerah]]** — all six are
     named, all six are in the genealogies at Genesis 46:12, Numbers 26:19–22, and 1 Chronicles 2:3–5,
     and **four of the six carry a name the chapter plays on.** None was a close call.
   - **[[Shua's Daughter]]** — a page for a woman named only as her father's daughter. **The wiki's

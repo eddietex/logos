@@ -883,7 +883,17 @@ esteemed* (18:30): *śāḵal* for the fourth time in the chapter (18:5, 14, 15,
 time in 1 Samuel (WLC). The wisdom is shown in war, and it makes his name *precious*, *yāqar*. See
 [[David Marries Michal]]. Source: stored WEB 1 Samuel 18:5, 14–15, 30. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *A very subtle man* — 2 Samuel 13:3
+
+*Jonadab was a very subtle man*: *ʾîš ḥāḵām məʾōḏ*, *a very wise man* (13:3, WLC). The adjective is Joseph's (*discreet
+and wise*, Genesis 41:33, 39) and the wise woman of Tekoa's in the next chapter (14:2). Jonadab's wisdom is a plan for
+access, and it works. The narrator does not withdraw the word or condemn the counsel; it shows what the counsel was
+used for. Wisdom in 2 Samuel's court is a skill, and the chapters ahead give it to Ahithophel and Hushai as well. See
+[[Amnon and Tamar]] and [[Jonadab (son of Shimeah)]]. Source: stored WEB Genesis 41:33, 39; 2 Samuel 13:3–5; 14:2.
+Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:3; *Jonadab was a very subtle (wise) man*; wisdom as a plan for access.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 23–37; Abigail *good of understanding* (*ṭôḇaṯ śeḵel*); *Blessed is
   your discretion* (*ṭaʿmēḵ*).
 - [[David Marries Michal]] — 1 Samuel 18:30; *behaved himself more wisely than all the servants of Saul*, the fourth *śāḵal* of chapter 18.

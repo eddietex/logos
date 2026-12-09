@@ -32,7 +32,7 @@ had it. Twice it is a blessing and once it is a curse, and the first of the thre
 
 **All three name a pair rather than an individual**, and in all three the pair is drawn from Genesis
 or its immediate descendants: **[[Ephraim]] and [[Manasseh]]; [[Rachel]] and [[Leah]]; and, in Ruth's
-second clause, [[Perez]] son of [[Tamar]].**
+second clause, [[Perez]] son of [[Tamar (daughter-in-law of Judah)]].**
 
 ### What the formula does in Genesis 48
 

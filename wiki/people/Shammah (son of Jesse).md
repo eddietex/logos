@@ -1,6 +1,6 @@
 ---
 type: person
-also_known_as: [Šammâ, Shimea]
+also_known_as: [Šammâ, Shimea, Shimeah, Šimʿâ]
 tags: [person]
 ---
 # Shammah (son of Jesse)
@@ -30,13 +30,23 @@ names none of the brothers and gives no reason for their coming. See [[The Cave 
 
 Source: stored WEB 1 Samuel 17:28; 22:1.
 
+### *Shimeah, David's brother* — 2 Samuel 13:3
+
+*Jonadab, the son of Shimeah, David's brother* (13:3; again 13:32). *Šimʿâ* (WLC), a third form of the name, closer to
+Chronicles' *Shimea* than to 1 Samuel's *Shammah*; *David's brother* settles which man is meant. His son is
+[[Jonadab (son of Shimeah)]], Amnon's friend and *a very subtle man*, who devises the feigned sickness. See
+[[Amnon and Tamar]]. Source: stored WEB 2 Samuel 13:3, 32; Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Passes before Samuel, and is not chosen — 1 Samuel 16:9.
 - Follows Saul to the battle — 1 Samuel 17:13. [[David Comes to the Camp]]
 - Presumably among *his brothers* who go down to David at the cave of Adullam — 1 Samuel 22:1. [[The Cave of Adullam]]
 
+- Named as father of Jonadab — 2 Samuel 13:3, [[Amnon and Tamar]].
+
 ## Appears in
+- [[Amnon and Tamar]] — 2 Samuel 13:3; *Shimeah, David's brother*, Jonadab's father.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
 - [[David Comes to the Camp]] — 1 Samuel 17:13; *the third Shammah*, one of the three who followed Saul.
 - [[Samuel Anoints David]] — 1 Samuel 16:9; the third son; *Yahweh has not chosen this one, either*.
@@ -45,6 +55,7 @@ Source: stored WEB 1 Samuel 17:28; 22:1.
 - [[Jesse]] — his father
 - [[Eliab (son of Jesse)]] and [[Abinadab (son of Jesse)]] — his elder brothers
 - [[David]] — his youngest brother
+- [[Jonadab (son of Shimeah)]] — his son
 
 ## Themes associated
 - [[Call and Election]] — not chosen

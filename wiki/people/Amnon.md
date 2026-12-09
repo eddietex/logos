@@ -15,11 +15,8 @@ the wife named first in every list since 1 Samuel 27:3, [[Ahinoam (of Jezreel)]]
 firstborn, Amnon* (WEB checked). The name is usually connected with *ʾāman*, *be firm, faithful* (recalled, not
 checked). See [[Sons Born to David in Hebron]].
 
-**Ahead (not yet ingested).** He is the subject of 2 Samuel 13: he *loved* his half-sister Tamar, *Absalom's sister*
-(13:1); his cousin Jonadab asks him *Why, son of the king, are you so sad (dal) from day to day?* (13:4, stored WEB;
-WLC *dal*), the word 3:1 uses for Saul's house growing *weaker*. He rapes Tamar, and Absalom has him killed at the
-sheep-shearing at Baal Hazor two years later (13:23–29); see
-[[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]]. In 13:20 Absalom calls him *Aminon* (*ʾămînôn*, WLC).
+**Ahead (not yet ingested).** Absalom has him killed at the sheep-shearing at Baal Hazor two years after Tamar
+(13:23–29); see [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]].
 
 **Homonym.** A Judahite *Amnon*, son of Shimon, is listed in 1 Chronicles 4:20 (WLC); the wiki keeps the bare name for
 David's son and will qualify if the other is ever given a page.
@@ -27,20 +24,50 @@ David's son and will qualify if the other is ever given a page.
 Source: stored WEB 1 Samuel 27:3; 2 Samuel 3:2; 13:1, 4, 20, 23–29. WEB 1 Chronicles 3:1 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Amnon … loved her* — 2 Samuel 13:1–22
+
+He *loved* his half-sister [[Tamar (daughter of David)]], *Absalom's sister* (13:1), and grew sick over it, *for she was
+a virgin; and it seemed hard to Amnon to do anything to her* (13:2). His cousin [[Jonadab (son of Shimeah)]] asks him
+*Why, son of the king, are you so sad (dal) from day to day?* (13:4; WLC *dal*), the word 3:1 uses for Saul's house
+growing *weaker*, and gives him the plan. He feigns sickness (*wayyiṯḥāl*, the same reflexive verb as his real
+lovesickness, 13:2, 6), asks the visiting king for Tamar to make cakes *in my sight*, clears the house with Joseph's
+words, *Have all men leave me* (13:9; Genesis 45:1), and says *Come, lie with me, my sister!* (13:11), Potiphar's wife's
+*Lie with me* (Genesis 39:7, 12). *He would not listen to her voice; but being stronger than she, he forced her, and lay
+with her* (13:14). Then *Amnon hated her with exceedingly great hatred; for the hatred with which he hated her was
+greater than the love with which he had loved her* (13:15). He orders her out, *Arise, be gone!*, refuses her plea that
+sending her away is the greater wrong, and has his servant *put this woman out from me, and bolt the door after her*
+(13:15–17).
+
+Tamar names him in advance: *you will be as one of the fools (nəḇālîm) in Israel* (13:13). David is *very angry* and does
+nothing the Hebrew records; the Greek and a Qumran text add that he would not grieve Amnon *because he loved him,
+because he was his firstborn* (recalled, not checked). In 13:20 Absalom calls him *Aminon* (*ʾămînôn*, WLC), a form found
+only there. Absalom *spoke to Amnon neither good nor bad; for Absalom hated Amnon* (13:22). See [[Amnon and Tamar]],
+[[Dinah and Tamar - Two Rapes and Two Avenging Brothers]], [[Cause Everyone to Go Out - Genesis 45.1 and 2 Samuel 13.9]],
+and [[Lie with Me - Potiphar's Wife and Amnon]].
+
+Source: stored WEB Genesis 39:7, 12; 45:1; 2 Samuel 3:1; 13:1–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's firstborn, of Ahinoam — 2 Samuel 3:2, [[Sons Born to David in Hebron]].
-- Rapes his half-sister Tamar — 2 Samuel 13:1–22 *(not yet ingested)*.
+- Feigns sickness, rapes his half-sister Tamar, and has her put out — 2 Samuel 13:1–22, [[Amnon and Tamar]].
 - Killed at Absalom's order at the sheep-shearing — 2 Samuel 13:23–29 *(not yet ingested)*.
 
 ## Appears in
+- [[Amnon and Tamar]] — 2 Samuel 13:1–22; *loved her*; *pretend to be sick*; *he forced her*; *hated her with
+  exceedingly great hatred*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2; *his firstborn was Amnon, of Ahinoam the Jezreelitess*.
 
 ## Related people
 - [[David]] — his father
 - [[Ahinoam (of Jezreel)]] — his mother
-- [[Absalom]] — his half-brother, third son, who will kill him (13:28–29)
+- [[Absalom]] — his half-brother, third son, who hates him and will kill him (13:22, 28–29)
+- [[Tamar (daughter of David)]] — his half-sister, whom he forces
+- [[Jonadab (son of Shimeah)]] — his cousin and friend, who devises the plan
 - [[Chileab]], [[Adonijah]], [[Shephatiah (son of David)]], [[Ithream]] — his half-brothers born at Hebron
 
 ## Themes associated
 - [[Birthright and the Firstborn]]
 - [[Kingship and Empire]]
+- [[Sexual Sin]]
+- [[Love]]
+- [[Folly]]

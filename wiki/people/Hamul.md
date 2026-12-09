@@ -46,7 +46,7 @@ list only goes that deep once. See [[Names and Naming]].
 
 - [[Perez]] — his father
 - [[Hezron (son of Perez)]] — his brother
-- [[Judah]], [[Tamar]] — his grandparents
+- [[Judah]], [[Tamar (daughter-in-law of Judah)]] — his grandparents
 
 ## Themes associated
 

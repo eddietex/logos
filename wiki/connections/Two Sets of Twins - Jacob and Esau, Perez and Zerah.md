@@ -25,7 +25,7 @@ tags: [connection]
 
 | | **Genesis 25** | **Genesis 38** |
 |---|---|---|
-| the mother | **[[Rebekah]]**, barren twenty years, and prayed for | **[[Tamar]]**, withheld from the man who owed her a child |
+| the mother | **[[Rebekah]]**, barren twenty years, and prayed for | **[[Tamar (daughter-in-law of Judah)]]**, withheld from the man who owed her a child |
 | the conception | *"Yahweh was entreated by him"* (25:21) | **no divine involvement stated at all** |
 | in the womb | *"the children struggled together within her"* (25:22) | — |
 | an oracle | *"the elder will serve the younger"* (25:23) | **none** |

@@ -483,7 +483,7 @@ tent and a curse on his grandson.** The chapter closes on ten men relaxing for t
   sons, and *"forever"*, not until the boy is back.** He backs it with Jacob's own argument from 42:2
   (*"so that we may live, and not die"*) **widened to three generations**, and closes with the one
   reproach in the chapter (43:10). **He is the man who proposed the sale at 37:26–27 and the man who
-  fathered Perez by [[Tamar]] after she showed him what *hakker-nāʾ* costs (38:25–26)**; this verse
+  fathered Perez by [[Tamar (daughter-in-law of Judah)]] after she showed him what *hakker-nāʾ* costs (38:25–26)**; this verse
   is where that turn becomes a liability he signs. **He keeps it at 44:32–33.** [[Reuben]] is not
   mentioned in this chapter at all
 - [[Jacob]] — **called *Israel* whenever he acts and *their father* whenever he is acted on**, and
@@ -690,7 +690,7 @@ tent and a curse on his grandson.** The chapter closes on ten men relaxing for t
 - [[Down to Egypt and Up Again - Abram's Descent as Proto-Exodus]] — ***yārad* for famine, the third
   time in Genesis** (12:10; 42:2–3; 43:15) **and the second by this family in two chapters**
 - [[Levirate Marriage - Genesis 38, Deuteronomy 25, and Ruth]] — **[[Judah]]'s arc runs through it.**
-  The man who withheld [[Shelah (son of Judah)]] from [[Tamar]] to protect a son (38:11) **stands
+  The man who withheld [[Shelah (son of Judah)]] from [[Tamar (daughter-in-law of Judah)]] to protect a son (38:11) **stands
   surety for a brother here** — the same risk, accepted instead of dodged
 - [[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]] — **Simeon's release at 43:23** is
   his last appearance in the narrative before 46:10 and 49:5–7; **he passes through this chapter

@@ -931,7 +931,7 @@ WEB 1 Samuel 26:16; 2 Samuel 11:11; 12:5. Hebrew WLC, 2026-12-09.
   against Jacob's *"the fear of his father, Isaac"* (31:53). ***ʿĒd***, *witness*, occurs **five
   times in eight verses**, because there is no king, no priest, and no third party on the mountain
 - [[Judah and Tamar]] — Genesis 38:17–20, 25: the ***ʿērābôn***, **a word that occurs in the Hebrew
-  Bible only in this chapter.** [[Tamar]] declines the offered price and asks for security instead, and
+  Bible only in this chapter.** [[Tamar (daughter-in-law of Judah)]] declines the offered price and asks for security instead, and
   **what she asks for is not money but identity**: the ***signet, cord, and staff*** — the seal that
   signs a man's contracts, worn at the neck, and the staff that shows his standing in the open.
   Scripture's image for what is most inalienably one's own is exactly this object (*"set me as a seal

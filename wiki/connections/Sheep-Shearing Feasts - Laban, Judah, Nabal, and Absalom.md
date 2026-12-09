@@ -26,7 +26,7 @@ four the shearing festival is the cover or catalyst for a crisis that overturns 
 | Passage | Owner of the flock | What happens during the shearing | Outcome |
 |---|---|---|---|
 | **Genesis 31:19** | [[Laban (person)]] | [[Jacob]] flees with his household; [[Rachel]] steals her father's teraphim | Laban pursues and is stopped; the boundary stone is set at Mizpah |
-| **Genesis 38:12–13** | [[Judah]] (at [[Timnah]]) | [[Tamar]] disguises herself at the gate of Enaim while Judah goes up to his shearers | Judah's pledge exposes his guilt: *She is more righteous than I* |
+| **Genesis 38:12–13** | [[Judah]] (at [[Timnah]]) | [[Tamar (daughter-in-law of Judah)]] disguises herself at the gate of Enaim while Judah goes up to his shearers | Judah's pledge exposes his guilt: *She is more righteous than I* |
 | **1 Samuel 25:2–36** | [[Nabal]] (at [[Carmel (Judah)]]) | [[David]] asks hospitality; Nabal refuses and feasts *like a king*; [[Abigail (wife of David)]] intercepts David | David is kept from bloodguilt; Yahweh strikes Nabal; Abigail marries David |
 | **2 Samuel 13:23–28** | Absalom (at Baal Hazor) | Absalom invites the king's sons; waits until Amnon's heart is *merry with wine* | Absalom's servants kill Amnon in vengeance for Tamar |
 

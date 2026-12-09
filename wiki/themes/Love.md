@@ -752,7 +752,18 @@ chapter's first verse, *Amnon the son of David loved her* (13:1). Nehemiah 13:26
 [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Greater than the love* — 2 Samuel 13:1, 4, 15
+
+*Amnon the son of David loved her* (13:1); *I love Tamar* (13:4). The verb is Jacob's for Rachel and Shechem's for
+Dinah (Genesis 29:18; 34:3), and the narrator used it last of *Yahweh loved him* (12:24). It is a love that makes Amnon
+sick and plans access; when it has what it wanted, *Amnon hated her with exceedingly great hatred; for the hatred with
+which he hated her was greater than the love with which he had loved her* (13:15). Love and hatred side by side recall
+Leah (*Leah was hated*, Genesis 29:31) and the husband of Deuteronomy 22:13 who *goes in to her, hates her*. The chapter
+then gives the hatred to Absalom: *Absalom hated Amnon* (13:22). See [[Amnon and Tamar]]. Source: stored WEB Genesis
+29:18, 31; 34:3; Deuteronomy 22:13; 2 Samuel 12:24; 13:1–22. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:1, 4, 15; *Amnon … loved her*; *the hatred … was greater than the love*.
 
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; *Yahweh loved him*; *Jedidiah*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:2; *I will show kindness to Hanun … as his father showed kindness to me*; refused.

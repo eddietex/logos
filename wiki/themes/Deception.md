@@ -584,7 +584,16 @@ is asked (11:23–24). David's reply to Joab covers the death with a proverb, *t
 (11:25). See [[David and Bathsheba]] and [[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]]. Source: stored WEB
 2 Samuel 11:6–25.
 
+### *Pretend to be sick* — 2 Samuel 13:5–6
+
+Jonadab's plan: *Lay down on your bed, and pretend to be sick* (*wəhiṯḥāl*, 13:5), and ask the visiting king to send
+Tamar to cook *in my sight*. Amnon carries it out word for word, and the king is deceived into sending his daughter
+(13:6–7). The narrator uses the same reflexive verb for Amnon's real lovesickness (13:2), and Michal's ruse used the
+plain *He is sick* to keep Saul's messengers from David's bed (1 Samuel 19:14). See [[Amnon and Tamar]] and
+[[Michal Helps David Escape]]. Source: stored WEB 1 Samuel 19:14; 2 Samuel 13:2–7. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:5–7; *pretend to be sick*; the king deceived into sending Tamar.
 - [[David and Bathsheba]] — 2 Samuel 11:6–25; the three invitations home; the letter; Joab's scripted report.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:3; the princes' charge that David's comforters came *to spy it out*.
 - [[Joab Murders Abner]] — 2 Samuel 3:25–27; Joab's charge that Abner came *to deceive*; Joab's own *quietly* in the gate.

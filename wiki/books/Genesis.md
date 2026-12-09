@@ -898,7 +898,7 @@ merge, or reorder them freely.
 - [[Er]]
 - [[Onan]]
 - [[Shelah (son of Judah)]]
-- [[Tamar]]
+- [[Tamar (daughter-in-law of Judah)]]
 - [[Perez]]
 - [[Zerah]]
 - [[Potiphar]]

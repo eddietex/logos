@@ -36,7 +36,7 @@ See [[Seeing and Being Seen]] and [[Judah and Tamar]].
 **The gate is where business is done.** *Petaḥ*, an opening or entrance, is the standard place for
 transactions and judgments in the Hebrew Bible — **Boaz settles the redemption of Ruth at a town gate
 with ten elders sitting** (Ruth 4:1–2), in the story whose elders bless his marriage in
-[[Tamar]]'s name. **Tamar conducts her negotiation at a gate too**, and there are no witnesses and no
+[[Tamar (daughter-in-law of Judah)]]'s name. **Tamar conducts her negotiation at a gate too**, and there are no witnesses and no
 elders, which is the whole of her problem. See
 [[Levirate Marriage - Genesis 38, Deuteronomy 25, and Ruth]].
 
@@ -60,7 +60,7 @@ again.**
 
 ## Events here
 
-- [[Tamar]] removes the garments of her widowhood, veils herself, and sits at the gate —
+- [[Tamar (daughter-in-law of Judah)]] removes the garments of her widowhood, veils herself, and sits at the gate —
   Genesis 38:14
 - The bargain and the pledge: the signet, the cord, and the staff — Genesis 38:16–18
 - [[Hirah the Adullamite]] asks the townsmen for a *qədēšâ* and is told there was none —

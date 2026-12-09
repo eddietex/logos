@@ -691,7 +691,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
   *what profit*, and *"his brothers listened to him"* — **which the chapter never says of Reuben.** The
   successful advocate saves a life by arranging a sale; the sincere one comes back to an empty pit
 - [[Judah and Tamar]] — Genesis 38:11, 14, 25; **the theme by its absence, which is the sharpest form
-  the wiki has recorded it in.** [[Tamar]] is owed a son by a household that will not produce one, and
+  the wiki has recorded it in.** [[Tamar (daughter-in-law of Judah)]] is owed a son by a household that will not produce one, and
   **there is nobody to take her part**: no brother, no father who acts, no elder, no forum. **The
   remedy that will eventually exist is the one Deuteronomy 25:7–10 creates — and it makes the widow her
   own advocate**, bringing the refusing brother before the elders herself, pulling off his sandal,

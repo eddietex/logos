@@ -139,7 +139,7 @@ begins, *"I was asleep, but my heart was awake"*. The planned boundary held, and
 
 **Bride and sister.** *Kallâ*, *bride*, is in 4:8, 9, 10, 11, 12 and 5:1, and nowhere else in the
 Song (stored WEB, six uses of *bride*; Hebrew read at each from Sefaria). The word can also mean
-*daughter-in-law*, as [[Tamar]] is to Judah (Genesis 38:11, *kallāṯô*; Sefaria), but here it is
+*daughter-in-law*, as [[Tamar (daughter-in-law of Judah)]] is to Judah (Genesis 38:11, *kallāṯô*; Sefaria), but here it is
 plainly the man's bride. *ʾĂḥōṯî ḵallâ*, *my sister, my bride*, is said four times (4:9, 10, 12; 5:1), and *ʾăḥōṯî*, *my sister*,
 again with other names at 5:2. *Sister* is a term of affection, not a family claim. In 8:1 the woman
 wishes the man were *"like my brother"*, so that she could kiss him in the street without anyone

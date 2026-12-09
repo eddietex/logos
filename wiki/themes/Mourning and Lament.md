@@ -488,7 +488,17 @@ look like a mourner (14:2, not yet ingested). See [[The Death of Bathsheba's Chi
 [[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Ashes, the torn robe, and the hand on the head — 2 Samuel 13:19
+
+*Tamar put ashes on her head, and tore her garment of various colors that was on her; and she laid her hand on her head,
+and went her way, crying aloud as she went* (13:19). The rites of mourning for a death, kept by a living woman for what
+was done to her. Messengers of disaster in Samuel come with dirt on their heads and clothes torn (1 Samuel 4:12; 2 Samuel
+1:2); the hand on the head is Jeremiah's image of shame (2:37, WEB checked). Absalom's answer is *hold your peace*, and
+she *remained desolate* (13:20). See [[Amnon and Tamar]] and [[Sitting in Dust and Ashes]]. Source: stored WEB 1 Samuel
+4:12; 2 Samuel 1:2; 13:19–20. WEB Jeremiah 2:37 checked at bible-api.com, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:19; ashes, the torn *kəṯōneṯ passîm*, the hand on the head, the cry.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:16–23; the fast kept while the child lives and broken when he dies; *why should I fast?*
 - [[David and Bathsheba]] — 2 Samuel 11:26–27; Uriah's wife mourns for her husband.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:2–3; *to comfort him concerning his father*; the comforters called spies.

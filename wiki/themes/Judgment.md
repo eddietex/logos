@@ -1537,7 +1537,7 @@ Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 202
   The sanction meanwhile is neither fire nor plague but withheld fertility, disclosed only in the
   last verse, and lifted by prayer- [[Judah and Tamar]] — Genesis 38:24–26; **a capital sentence pronounced on hearsay and reversed by
   the defendant's evidence in two verses.** *"Bring her out, and let her be burned"* — **no hearing, no
-  witnesses, no interval, and no jurisdiction**: [[Tamar]] is living in her father's house, not
+  witnesses, no interval, and no jurisdiction**: [[Tamar (daughter-in-law of Judah)]] is living in her father's house, not
   Judah's, and Judah is a resident alien at [[Adullam]] with no office at all. **He pronounces, and it
   is carried out** — she is brought out. **The penalty is also the severest the Torah knows**, reserved
   there for a priest's daughter (Leviticus 21:9) and for a man who marries a woman and her mother

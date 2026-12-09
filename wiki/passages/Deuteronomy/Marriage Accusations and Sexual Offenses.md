@@ -240,6 +240,7 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
   wife"*.
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:1–14; the next pericope, beginning after 22:30
   (WLC 23:1) with who may enter Yahweh's assembly.
+- [[Amnon and Tamar]] (2 Samuel 13:11–16) — *took hold of her … lay with her*; *sending me away*; [[Lie with Me - Potiphar's Wife and Amnon]]
 
 ## Notes
 

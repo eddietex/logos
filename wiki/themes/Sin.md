@@ -1082,7 +1082,7 @@ WLC), Saul's word (1 Samuel 15:24, 30; 26:21) with nothing after it but the name
 - [[Judah and Tamar]] — Genesis 38:7, 10, 26; **three wrongs named in one chapter, ranked by nobody.**
   [[Er]] is *raʿ bəʿênê YHWH* with **no offence specified**; [[Onan]]'s is specified in the same
   sentence as his act — *"lest he should give offspring to his brother"* — and [[Judah]]'s is specified
-  by himself: *"because I didn't give her to Shelah, my son."* **The deceptions [[Tamar]] commits are
+  by himself: *"because I didn't give her to Shelah, my son."* **The deceptions [[Tamar (daughter-in-law of Judah)]] commits are
   never named as wrong at all**, by the narrator or by God, and the only verdict in the chapter goes
   the other way. **On Onan, the wiki states plainly what the verse contains**: the act described is
   coitus interruptus and **the reason given is the defrauded brother**, not the spilled seed; the later

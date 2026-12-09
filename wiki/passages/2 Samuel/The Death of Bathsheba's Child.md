@@ -324,8 +324,9 @@ says only that both things were Yahweh's.
   Jerusalem sons
 - [[A Royal Wedding Song - Psalm 45 and Song of Solomon 3.6-11]] — *yəḏîḏōṯ* and Jedidiah
 - [[The Capture of Rabbah]] (2 Samuel 12:26–31) — Rabbah taken
-- 2 Samuel 13:1, 5–16, 25, 31 *(not yet ingested; stored WEB)* — *Amnon … loved her*; *give me bread to eat*; *he
-  would not*; *lay on the earth*
+- [[Amnon and Tamar]] (2 Samuel 13:1, 5–16) — *Amnon … loved her*; *give me bread to eat*; *he would not*; see
+  [[Give Me Bread to Eat - Barah in 2 Samuel 3, 12, and 13]]
+- 2 Samuel 13:25, 31 *(not yet ingested; stored WEB)* — *he would not*; *lay on the earth*
 - 2 Samuel 14:2, 14 *(not yet ingested; stored WEB)* — *don't anoint yourself*; *water spilled on the ground*
 - 2 Samuel 18:33–19:4 *(not yet ingested; stored WEB)* — *My son Absalom … would I had died for you*
 - 1 Kings 14:12–13, 17 *(not yet ingested; WEB checked)* — Jeroboam's son: *When your feet enter into the city, the

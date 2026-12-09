@@ -19,7 +19,8 @@ tags: [connection]
   which is a garment-as-proof rule in all but name — [[Laws of Property and Restitution]]. The noun
   the WEB renders *evidence* is *ʿēd*, *witness* (MAM, Hebrew 22:12), and *ṭārōp yiṭṭārēp* uses the
   root of Jacob's *ṭārōp ṭōrap* over the coat (Genesis 37:33)
-- **2 Samuel 13:18–19** — Tamar's *kətōnet passîm*, torn by the woman wearing it
+- [[Amnon and Tamar]] — **2 Samuel 13:18–19** — Tamar's *kətōnet passîm*, torn by the woman wearing it; not used as
+  evidence by anyone. See [[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]]
 - **Genesis 44:1–13** — [[The Silver Cup and Judah's Plea]]; **the planted object without a garment**:
   a silver *gābîaʿ* put into [[Benjamin]]'s sack and produced as proof of a theft that did not happen.
   **The third object in the cycle to be arranged as evidence and believed**, and the first one
@@ -100,7 +101,7 @@ him** (37:31). **An Egyptian woman uses a garment on the son he mourned.** See
 
 ### The third object, in the chapter between them
 
-**Genesis 38 sits between the two garment scenes and does the same thing in reverse.** [[Tamar]] holds
+**Genesis 38 sits between the two garment scenes and does the same thing in reverse.** [[Tamar (daughter-in-law of Judah)]] holds
 [[Judah]]'s **seal, cord and staff** and sends them to him with ***hakker-nāʾ***, *"Discern, please,
 whose are these"* — **the identical phrase the brothers used on Jacob one chapter earlier** — and this
 time the object tells the truth and the man it convicts says so: *"She is more righteous than I"*

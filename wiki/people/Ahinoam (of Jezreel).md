@@ -36,7 +36,7 @@ king (2:4). See [[David Anointed King over Judah]].
 
 *Sons were born to David in Hebron. His firstborn was Amnon, of Ahinoam the Jezreelitess* (3:2). Named first again,
 she is the mother of [[Amnon]], David's *bəḵōr* (WLC), first of the six Hebron sons; 1 Chronicles 3:1 gives the same
-(WEB checked). Her son's story is told in 2 Samuel 13 (not yet ingested). See [[Sons Born to David in Hebron]].
+(WEB checked). Her son's story is told in 2 Samuel 13; she is not named in it. See [[Amnon and Tamar]]. See [[Sons Born to David in Hebron]].
 
 See [[David, Nabal, and Abigail]] and [[David Among the Philistines at Ziklag]]. Source: stored WEB Joshua 15:55–56;
 1 Samuel 14:50; 25:43–44; 27:3; 30:5, 18. 2 Samuel 2:2; 3:2; 1 Chronicles 3:1 checked at bible-api.com
@@ -49,8 +49,10 @@ See [[David, Nabal, and Abigail]] and [[David Among the Philistines at Ziklag]].
 - Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18, [[David Recovers the Captives of Ziklag]].
 - Goes up with David to Hebron — 2 Samuel 2:2, [[David Anointed King over Judah]].
 - Bears David's firstborn, Amnon, at Hebron — 2 Samuel 3:2, [[Sons Born to David in Hebron]].
+- Not named; her son forces his half-sister Tamar — 2 Samuel 13:1–22, [[Amnon and Tamar]].
 
 ## Appears in
+- [[Amnon and Tamar]] — 2 Samuel 13:1–22; not named; mother of Amnon.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2; *Ahinoam the Jezreelitess*, mother of David's firstborn, Amnon.
 - [[David Anointed King over Judah]] — 2 Samuel 2:2; *Ahinoam the Jezreelitess*, goes up with David to Hebron.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5, 18; *Ahinoam the Jezreelitess*, taken captive and rescued.

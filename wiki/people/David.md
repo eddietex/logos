@@ -946,7 +946,28 @@ See [[The Capture of Rabbah]], [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31
 Source: stored WEB 2 Samuel 1:10, 15–16; 8:2; 11:1; 12:26–31. WEB 1 Chronicles 20:1–3 checked at bible-api.com,
 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *He was very angry* — 2 Samuel 13:1–22
+
+The first instalment of Nathan's sentence comes into the house through the king's own hands. When [[Amnon]] feigns
+sickness, *the king came to see him*, and at Amnon's request *David sent home to Tamar, saying, "Go now to your brother
+Amnon's house, and prepare food for him"* (13:6–7). *Wayyišlaḥ dāwiḏ*, *David sent*, is the verb of Bathsheba, *David
+sent messengers, and took her* (11:4); the text does not say whether he suspected anything. Amnon forces
+[[Tamar (daughter of David)]], and *when king David heard of all these things, he was very angry* (13:21). *Wayyiḥar lô
+məʾōḏ*: the anger of Jacob's sons over Dinah (Genesis 34:7), and David's own at Nathan's rich man, *the man who has done
+this deserves to die* (12:5). Against his son he says and does nothing the Hebrew records. The Greek and a Qumran
+manuscript add a reason, *he did not grieve the spirit of Amnon his son, because he loved him, because he was his
+firstborn* (recalled, not checked; not in the WLC or WEB). The law made the father the one to be paid and the one who
+could refuse (Exodus 22:16–17; Deuteronomy 22:28–29); Tamar herself had said *speak to the king; for he will not
+withhold me from you* (13:13). His nephew [[Jonadab (son of Shimeah)]], son of his brother Shimeah, devised the plan.
+See [[Amnon and Tamar]], [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]].
+
+Source: stored WEB Genesis 34:7; Exodus 22:16–17; Deuteronomy 22:28–29; 2 Samuel 11:4; 12:5, 10–11; 13:1–22. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 13:1–22 — visits the feigning Amnon and sends Tamar to his house; hears of the rape and *was very angry*;
+  no act recorded. [[Amnon and Tamar]]
 - 2 Samuel 12:26–31 — summoned by Joab, takes Rabbah; the crown of Ammon's king set on his head; the people put to
   saws, picks, axes, and the brick kiln; returns to Jerusalem. [[The Capture of Rabbah]]
 - 2 Samuel 12:15b–25 — fasts and lies on the ground seven days for the sick child; when he dies, rises, washes,
@@ -1077,6 +1098,7 @@ Source: stored WEB 2 Samuel 1:10, 15–16; 8:2; 11:1; 12:26–31. WEB 1 Chronicl
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Amnon and Tamar]] — 2 Samuel 13:6–7, 21; visits Amnon; *David sent home to Tamar*; *he was very angry*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; takes Rabbah; *it was set on David's head*; returns to Jerusalem.
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
 - [[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]]
@@ -1219,6 +1241,8 @@ Source: stored WEB 2 Samuel 1:10, 15–16; 8:2; 11:1; 12:26–31. WEB 1 Chronicl
 - [[Ahinoam (of Jezreel)]] — taken as wife alongside Abigail (25:43)
 - [[Amnon]], [[Chileab]], [[Absalom]], [[Adonijah]], [[Shephatiah (son of David)]], and [[Ithream]] — his six sons born
   at Hebron (2 Samuel 3:2–5)
+- [[Tamar (daughter of David)]] — his daughter, Absalom's sister, whom he sends to Amnon's house (13:7)
+- [[Jonadab (son of Shimeah)]] — his nephew, son of [[Shammah (son of Jesse)]] (13:3)
 - [[Maacah (daughter of Talmai)]], [[Haggith]], [[Abital]], and [[Eglah]] — the mothers of his third through sixth sons
   (2 Samuel 3:3–5); [[Talmai (king of Geshur)]], his father-in-law (3:3)
 - [[Nabal]] — wealthy Calebite who insults his messengers and is struck by Yahweh (25:2–39)

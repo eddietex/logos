@@ -263,7 +263,7 @@ to her."* See [[Not from the Daughters of the Canaanites]] and [[Shua's Daughter
 
 **Then he buries two sons and withholds the third.** [[Er]] is *"wicked in Yahweh's sight"* and is
 killed; [[Onan]] refuses the levirate duty Judah himself orders and is killed; and Judah sends
-[[Tamar]] home *"until Shelah, my son, is grown up"* — **with a reason the narrator supplies and he does
+[[Tamar (daughter-in-law of Judah)]] home *"until Shelah, my son, is grown up"* — **with a reason the narrator supplies and he does
 not say aloud**: *"lest he also die, like his brothers."* **He has concluded the woman is killing his
 sons**, in a chapter that has just told the reader twice who did.
 
@@ -314,7 +314,7 @@ who did this.** Jacob's answer is *"If it must be so, then do this"* (43:11). Se
 [[I Will Be Surety for Him - Judah's Pledge and the Guarantor in Scripture]].
 
 **The verse has a precedent in his own history, and it is the opposite of this one.** ***ʿĒrābôn*** —
-*pledge* — is what he hands [[Tamar]] at [[Enaim]]: his signet, his cord and his staff, **security he
+*pledge* — is what he hands [[Tamar (daughter-in-law of Judah)]] at [[Enaim]]: his signet, his cord and his staff, **security he
 leaves behind for a goat he never delivers** (38:17–20). **The first time Judah gives a pledge it is
 his identity, and he writes it off rather than be laughed at. The second time it is himself, and he
 keeps it** (44:32–33).
@@ -485,7 +485,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
   him"* — Genesis 37:26–27, [[Joseph Sold into Slavery]]
 - Goes down to [[Adullam]]; marries [[Shua's Daughter]]; fathers [[Er]], [[Onan]], and
   [[Shelah (son of Judah)]] — Genesis 38:1–5, [[Judah and Tamar]]
-- Orders the levirate duty, loses two sons to it, and withholds the third from [[Tamar]] —
+- Orders the levirate duty, loses two sons to it, and withholds the third from [[Tamar (daughter-in-law of Judah)]] —
   Genesis 38:6–11
 - The pledge at [[Enaim]]; the death sentence; *hakker-nāʾ*; *"She is more righteous than I"* —
   Genesis 38:14–26
@@ -586,7 +586,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
   Joseph's condition twice and does not argue it (*"You shall not see my face, unless your brother is
   with you"*), answers his father's grievance, and then offers ***ʿārab*** — **himself, not his sons,
   and *forever*, not until the boy is back.** Jacob, who did not reply to [[Reuben]] at all, replies
-  *"If it must be so, then do this."* **It is the same root as the *ʿērābôn* he left with [[Tamar]] at
+  *"If it must be so, then do this."* **It is the same root as the *ʿērābôn* he left with [[Tamar (daughter-in-law of Judah)]] at
   38:17–20**, and the first time he offers collateral he cannot walk away from
 - [[The Silver Cup and Judah's Plea]] — Genesis 44:14–34; **the chapter where the pledge is performed
   and the arc that began at 37:26 closes.** He leads the brothers back (*"Judah and his brothers"*,
@@ -639,7 +639,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[Joseph]] — whose sale he proposes and whose brother he later offers to replace as a slave
 - [[Simeon]] — the second son, cursed with Levi where Judah is blessed
 - [[Jacob]] — his father, who gives him the sceptre from the deathbed
-- [[Tamar]] — his daughter-in-law twice over, who is owed a son by his house and takes one from him;
+- [[Tamar (daughter-in-law of Judah)]] — his daughter-in-law twice over, who is owed a son by his house and takes one from him;
   **the only person in Scripture he concedes anything to**
 - [[Shua's Daughter]] — his Canaanite wife, and the rule of 24:3 broken in one sentence
 - [[Er]], [[Onan]], [[Shelah (son of Judah)]] — his three sons by her; two killed and one withheld

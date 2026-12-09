@@ -229,7 +229,7 @@ it; the narrator lets the kingdom go on gaining while the house is under judgmen
 - [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]] — the reading
 - [[Ammon Protected and Ammonite Land Allotted]] — Deuteronomy 2:19 and the conquest
 - [[Moab and Ammon - The Two Nations Born in the Cave]] — Ammon's thread
-- 2 Samuel 13:1 *(not yet ingested)* — *It happened after this*
+- [[Amnon and Tamar]] (2 Samuel 13:1) — *After this*
 - 2 Samuel 17:27–29 *(not yet ingested)* — *Shobi the son of Nahash of Rabbah*
 - 1 Chronicles 20:1–3 *(not yet ingested; WEB checked)* — the parallel
 - 1 Kings 11:5, 33; 2 Kings 23:13 *(not yet ingested; WEB checked)* — *Milcom the abomination of the Ammonites*

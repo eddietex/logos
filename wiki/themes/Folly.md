@@ -502,7 +502,17 @@ much more, if perhaps the people had eaten freely today of the plunder … For n
 among the Philistines* (14:29–30). The pursuit ends early (14:46). See [[Saul's Rash Oath]]. Source: stored WEB 1
 Samuel 13:13; 14:24–46.
 
+### *Don't you do this folly* — 2 Samuel 13:12–13
+
+Tamar names the act before it happens: *no such thing ought to be done in Israel. Don't you do this folly* (*ʾal-taʿăśēh
+ʾeṯ-hannəḇālâ hazzōʾṯ*), the words of the old man at Gibeah (Judges 19:23) and of Genesis 34:7; and the man: *you will
+be as one of the fools (hannəḇālîm) in Israel* (13:13), the plural of *Nabal* (1 Samuel 25:25). Of the *nəḇālâ*
+sayings the wiki tracks, this is the only one spoken by the woman herself to the man about to commit it. See
+[[Amnon and Tamar]] and [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]]. Source: stored WEB Genesis 34:7;
+Judges 19:23; 1 Samuel 25:25; 2 Samuel 13:12–13. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:12–13; *Don't you do this folly*; *one of the fools in Israel*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul confesses *Behold, I have played the fool*
   (*hiskaltî*) *and have erred exceedingly*, echoing Samuel's verdict at Gilgal (13:13).
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3–38; *Nabal is his name, and folly is with him*; drunken feast and

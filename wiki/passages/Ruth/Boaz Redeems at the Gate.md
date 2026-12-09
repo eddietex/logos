@@ -173,7 +173,7 @@ speak in the scene and is not said to be present.
   itself, the Bible's other levirate marriage that a man had to be brought to perform. *Of the offspring
   which Yahweh will give you* uses *zeraʿ*, the word of Onan's refusal (*the offspring wouldn't be his*,
   Genesis 38:9). *This young woman*, *hannaʿărâ*; Boaz first asked *Whose young lady is this?* (2:5). See
-  [[Perez]], [[Tamar]], and [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]].
+  [[Perez]], [[Tamar (daughter-in-law of Judah)]], and [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]].
 
 **How it connects.** The scene settles the two questions chapter 3 left open — whether the nearer kinsman
 would act, and how Boaz could keep his oath — and it settles them by law in public. It gathers three
@@ -203,7 +203,7 @@ contain is the outcome: the birth that will make the name live comes in the next
 - [[Mahlon]] — named as Ruth's husband for the first time (10)
 - [[Chilion]] — his share is included in the purchase (9)
 - [[Rachel]] and [[Leah]] — *which both built the house of Israel* (11)
-- [[Perez]], [[Tamar]], [[Judah]] — *the house of Perez, whom Tamar bore to Judah* (12)
+- [[Perez]], [[Tamar (daughter-in-law of Judah)]], [[Judah]] — *the house of Perez, whom Tamar bore to Judah* (12)
 - The ten elders and *all the people … in the gate* — witnesses; no page
 
 ## Places

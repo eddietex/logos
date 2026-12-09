@@ -54,7 +54,7 @@ man in this case rather than a rule.
 
 **The moral tradition built on the verse is real, old, and outside what Genesis reports**, and the
 wiki records its existence without adjudicating it. What the wiki does adopt is the chapter's own
-framing: **Onan is the second of three men who owe [[Tamar]] a son, and the second who does not
+framing: **Onan is the second of three men who owe [[Tamar (daughter-in-law of Judah)]] a son, and the second who does not
 produce one.** The third is [[Shelah (son of Judah)]], withheld by their father — and **Judah's own
 verdict at 38:26 puts himself in the same category as his sons**, not above them. See
 [[Levirate Marriage - Genesis 38, Deuteronomy 25, and Ruth]] and [[Sin]].
@@ -93,7 +93,7 @@ first is his brother. Both are in this paragraph, three verses apart. See [[Retr
 
 - [[Judah]] — his father, who orders the duty and then declines the equivalent one himself
 - [[Er]] — his elder brother, for whom he refuses to raise offspring
-- [[Tamar]] — his brother's widow, defrauded twice before she acts
+- [[Tamar (daughter-in-law of Judah)]] — his brother's widow, defrauded twice before she acts
 - [[Shelah (son of Judah)]] — the third son, withheld for the same reason Onan withheld himself
 - [[Shua's Daughter]] — his mother
 

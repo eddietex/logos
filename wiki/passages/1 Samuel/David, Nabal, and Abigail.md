@@ -390,6 +390,7 @@ Hebron (2 Samuel 3:2–3), and his demand for Michal's return from weeping Palti
 - Judges 9:56–57 — God returning wickedness on a man's own head — [[The Fall of Abimelech]]
 - 2 Samuel 2:2; 3:2–3, 13–16; 1 Chronicles 3:1 — Abigail, Ahinoam, Chileab/Daniel, and Michal taken from Paltiel (WEB
   checked; not yet ingested)
+- [[Amnon and Tamar]] (2 Samuel 13:13) — *you will be as one of the fools (nəḇālîm) in Israel*
 
 ## Notes
 

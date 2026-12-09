@@ -63,7 +63,7 @@ first**, so the qualifier is the text's own.
 ## Related people
 
 - [[Judah]] — whose *rēaʿ* he is, and whose errand he runs
-- [[Tamar]] — whom he is sent to pay and cannot find
+- [[Tamar (daughter-in-law of Judah)]] — whom he is sent to pay and cannot find
 - [[Shua's Daughter]] — from his town's people; the marriage happens where he lives
 - [[Mamre (person)]], [[Eshcol]], [[Aner]] — the Amorite *allies of Abram*, the nearest earlier
   parallel to a named Canaanite associate

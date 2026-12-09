@@ -19,7 +19,7 @@ tags: [connection]
 - **Genesis 46:12** — [[Jacob's Family Settles in Egypt]].
   **The first list in Scripture to carry [[Perez]]'s sons**: *"The sons of Perez were Hezron and
   Hamul."* **Ruth 4:18 begins its genealogy to David from exactly this point**, and
-  [[Hezron (son of Perez)]] is the second name in it. **[[Tamar]] is not mentioned in the register**,
+  [[Hezron (son of Perez)]] is the second name in it. **[[Tamar (daughter-in-law of Judah)]] is not mentioned in the register**,
   and her five stepsons and sons are counted into the seventy with [[Er]] and [[Onan]] struck off
 - **Exodus 6:23** — Amminadab and Nahshon, named as the father and brother of Aaron's wife —
   [[The Heads of the Fathers' Houses]]

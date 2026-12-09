@@ -24,7 +24,7 @@ tags: [connection]
 - **Genesis 34** — Dinah, Shechem, and a proposal of general intermarriage answered with a massacre —
   [[Dinah and the Massacre at Shechem]]
 - **Genesis 38:2** — Judah marries [[Shua's Daughter]], *"a certain Canaanite"* — and the line of
-  David runs out of that household, through [[Tamar]] and [[Perez]] — [[Judah and Tamar]]
+  David runs out of that household, through [[Tamar (daughter-in-law of Judah)]] and [[Perez]] — [[Judah and Tamar]]
 - **Genesis 41:45** — Joseph marries [[Asenath]], daughter of [[Potiphera]] **priest of [[On]]**, the
   sun-cult centre — **given to him by Pharaoh in the same verse as an Egyptian throne-name** —
   [[Pharaoh's Dreams and Joseph's Rise]]
@@ -125,7 +125,7 @@ censure**, in the same book that opened the theme with an oath.
 **And the Judah case is worse than it first looks, which is part of why it is worth stating exactly.**
 He does not merely marry a Canaanite; **he leaves the household to do it**, settling at [[Adullam]]
 with a Canaanite friend (38:1), and **the son he needs comes from a second woman whose nationality
-Genesis pointedly refuses to state at all** — [[Tamar]] is given no father, no town, and no people.
+Genesis pointedly refuses to state at all** — [[Tamar (daughter-in-law of Judah)]] is given no father, no town, and no people.
 **Both facts survive into the genealogies.** 1 Chronicles 2:3 names *"Bath-shua the Canaanitess"*
 rather than dropping her, and Matthew 1:3 names Tamar. See
 [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]] and [[Judah and Tamar]].

@@ -17,7 +17,8 @@ tags: [connection]
   lewdness and folly in Israel"*
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:25; Abigail on her husband: *"Nabal is his name, and folly is with him"*
   (*nāḇāl šəmô ûnəḇālâ ʿimmô*, WLC)
-- 2 Samuel 13:12 — Tamar to Amnon, *"don't do this folly… no such thing ought to be done in Israel"*
+- [[Amnon and Tamar]] — 2 Samuel 13:12–13; Tamar to Amnon, *"don't do this folly… no such thing ought to be done in
+  Israel"*; *"you will be as one of the fools in Israel"*
 - Jeremiah 29:23 — the false prophets in Babylon, *"they have done foolish things in Israel, and have
   committed adultery with their neighbors' wives"*
 
@@ -106,3 +107,15 @@ assembly repeats *nəḇālâ* in its resolution: *according to all the folly th
 (20:10). As with Dinah, the folly is answered by a war far larger than the offence: at Shechem a town, at
 Gibeah a tribe. See [[The War Against Benjamin]]. Source: stored WEB Leviticus 18:17; 19:29; 20:14; Judges
 20:6, 10; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
+
+### 2 Samuel 13:12–13 now ingested (2026-12-09)
+
+The WLC confirms the plea: *ʾal-ʾāḥî ʾal-təʿannēnî kî lōʾ-yēʿāśeh ḵēn bəyiśrāʾēl ʾal-taʿăśēh ʾeṯ-hannəḇālâ hazzōʾṯ*
+(13:12). The last clause is the old man of Gibeah's, *ʾal-taʿăśû ʾeṯ-hannəḇālâ hazzōʾṯ* (Judges 19:23), in the singular;
+and both pleas begin *ʾal*, *No*, with the vocative, *my brother* (*ʾāḥî*) where he said *my brothers* (*ʾaḥay*). The
+middle clause is Genesis 34:7's *wəḵēn lōʾ yēʿāśeh*. Tamar adds the person: *you will be as one of the fools
+(kəʾaḥaḏ hannəḇālîm) in Israel* (13:13), the plural of *nāḇāl*, Nabal's name (1 Samuel 25:25). Of the entries in the
+table, this is the only one in which the woman threatened says the word herself, to the man, before the act; in
+Genesis and Judges the word is said by others, after or on behalf of someone else. As in every other entry, a killing
+follows, two years later (13:23–29, not yet ingested). See [[Amnon and Tamar]]. Source: stored WEB Judges 19:23;
+1 Samuel 25:25; 2 Samuel 13:12–13; Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

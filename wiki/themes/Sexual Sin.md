@@ -399,7 +399,20 @@ sentence answers with *šāḵaḇ*: *he will lie with your wives in the sight o
 in his bosom* (12:3), and Uriah refused *to lie with my wife* (11:11). See [[Nathan's Parable]] and
 [[Lying with the Father's Concubine - A Claim on the Succession]]. Source: stored WEB 2 Samuel 11:11; 12:3, 9–11.
 
+### *Come, lie with me, my sister* — 2 Samuel 13:1–22
+
+Amnon's demand is Potiphar's wife's, *Lie with me* (*šiḵḇî ʿimmî*, 13:11; Genesis 39:7, 12), and the act is told with
+the verbs of Shechem and Dinah, *he forced her, and lay with her* (*wayəʿannehā wayyiškaḇ ʾōṯāh*, 13:14; Genesis 34:2).
+*Took hold of her* with *lay with her* is the pairing of Deuteronomy 22:25, the betrothed woman forced in the field. The
+woman is his half-sister, which Leviticus 18:9, 11 and 20:17 and Deuteronomy 27:22 forbid; she herself proposes
+marriage through the king as the lawful way (13:13). After the act, love becomes *exceedingly great hatred*, and she is
+put out (13:15–17). See [[Amnon and Tamar]], [[Lie with Me - Potiphar's Wife and Amnon]], and
+[[Dinah and Tamar - Two Rapes and Two Avenging Brothers]]. Source: stored WEB Genesis 34:2; 39:7, 12; Leviticus 18:9,
+11; 20:17; Deuteronomy 22:25; 27:22; 2 Samuel 13:11–17. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:1–22; *Come, lie with me, my sister*; *he forced her, and lay with her*; a
+  half-sister.
 - [[Nathan's Parable]] — 2 Samuel 12:9–11; *have taken his wife*; *he will lie with your wives*.
 - [[David and Bathsheba]] — 2 Samuel 11:2–5; David takes Uriah's wife and lies with her.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:22; Eli's sons and the women who served at the door of the Tent of Meeting.
@@ -502,7 +515,7 @@ in his bosom* (12:3), and Uriah refused *to lie with my wife* (11:11). See [[Nat
 - [[Potiphar's Wife]] — the proposition, the seized garment, and the accusation
 - [[Judah]] — *"she is more righteous than I"*, the book's one recorded self-condemnation in this
   territory
-- [[Tamar]] — who uses the same means and is vindicated by them
+- [[Tamar (daughter-in-law of Judah)]] — who uses the same means and is vindicated by them
 - [[Reuben]] — 35:22, and the deathbed sentence it eventually earns at 49:4
 - [[Lot]] — the cave, and two nations
 - [[Abraham]], [[Isaac]] — the three wife-sister episodes, and the foreign kings who come out of them

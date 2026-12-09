@@ -264,6 +264,7 @@ kingship, the text does not say; readers propose each.
 - [[The War Against Benjamin]] — Judges 20:1–13; the assembly and the demand for *the wicked fellows*.
 - 1 Samuel 10:26; 11:4, 7 — Gibeah of Saul; the oxen cut in pieces (WEB checked at bible-api.com).
 - Hosea 9:9; 10:9 — *the days of Gibeah* (WEB checked at bible-api.com).
+- [[Amnon and Tamar]] (2 Samuel 13:12) — *Don't you do this folly*, the old man's words in Tamar's mouth
 
 ## Notes
 

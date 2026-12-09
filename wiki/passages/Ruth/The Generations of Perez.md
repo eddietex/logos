@@ -27,7 +27,7 @@ clause, *X became the father of Y*, nine times. No woman is named, no place, no 
 word of the book is *David*.
 
 **What is going on.** Verse 17 already ended the story at *the father of Jesse, the father of David*. The
-genealogy adds two things. It runs the line backward past Boaz to [[Perez]], the son [[Tamar]] bore to
+genealogy adds two things. It runs the line backward past Boaz to [[Perez]], the son [[Tamar (daughter-in-law of Judah)]] bore to
 [[Judah]] — the same Perez the elders named in their blessing a few verses earlier, *Let your house be like
 the house of Perez, whom Tamar bore to Judah* (4:12). And it gives the line the heading Genesis uses for
 its family histories, so that a short story set *in the days when the judges judged* (1:1) ends inside the
@@ -107,7 +107,7 @@ elders' blessing of 4:12: Boaz's house did become *like the house of Perez*, bec
 - [[Obed]] — eighth
 - [[Jesse]] — ninth
 - [[David]] — tenth, and the book's last word
-- [[Tamar]], [[Judah]] — behind the heading, named at 4:12, not in the list
+- [[Tamar (daughter-in-law of Judah)]], [[Judah]] — behind the heading, named at 4:12, not in the list
 - [[Ruth (person)]], [[Naomi]], [[Mahlon]], [[Elimelech]] — absent from the list
 
 ## Places

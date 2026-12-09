@@ -100,6 +100,7 @@ Complete unit, copied from stored WEB:
 - [[Commands Answered with Curses - Leviticus 18-19 and Deuteronomy 27]]
 - [[Blessing on Gerizim and Curse on Ebal - Deuteronomy 11, 27, and Joshua 8]]
 - [[A Bribe Blinds - Proverbs 17.23, Exodus 23.8, and Deuteronomy 16.19]]
+- [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]] — 27:22 and Tamar's proposal (2 Samuel 13:13)
 
 ## Notes
 

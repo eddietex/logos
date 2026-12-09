@@ -218,7 +218,7 @@ to Joseph across an unspecified stretch of *day by day*.**
 
 **She is the only woman in the Bible who propositions a man in the imperative and in plain terms.** The
 comparisons all fall short of it: [[Lot]]'s daughters act on a sleeping man and say nothing to him
-(19:32–35); [[Tamar]] negotiates a price in a veil and asks for a pledge (38:16–18); [[Ruth (person)]] uncovers
+(19:32–35); [[Tamar (daughter-in-law of Judah)]] negotiates a price in a veil and asks for a pledge (38:16–18); [[Ruth (person)]] uncovers
 feet and asks for a redeemer's cloak. **This woman states the request, unveiled, to a man she owns.**
 **The power runs the same direction as the property**, which is the fact most retellings of the chapter
 invert.
@@ -588,6 +588,7 @@ of the covenant name for eleven chapters**, and it is spent on the administratio
   [[Fire in the Lap and the Garment Left Behind - Proverbs 6.27-29 and Genesis 39]].
 - [[The Young Man Void of Understanding]] — Proverbs 7:13, 19–22; a married woman who seizes a young man while her
   husband is away, and a young man who follows instead of running.
+- [[Lie with Me - Potiphar's Wife and Amnon]] — Amnon's *Come, lie with me, my sister* (2 Samuel 13:11)
 
 ## Notes
 

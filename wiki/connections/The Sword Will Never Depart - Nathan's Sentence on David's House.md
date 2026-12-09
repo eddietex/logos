@@ -14,6 +14,8 @@ tags: [connection]
   Stored WEB.
 - [[The Death of Bathsheba's Child]] — **2 Samuel 12:15, 18** — *Yahweh struck the child that Uriah's wife bore to
   David, and it was very sick* … *On the seventh day, the child died.*
+- [[Amnon and Tamar]] — **2 Samuel 13:1–22** — *Amnon … forced her, and lay with her*; Tamar: *this great wrong
+  (hārāʿâ haggəḏôlâ) in sending me away*; *Absalom hated Amnon*. Stored WEB.
 - **2 Samuel 13:28–29** *(not yet ingested; stored WEB)* — Absalom: *when I tell you, 'Strike Amnon,' then kill him*;
   *The servants of Absalom did to Amnon as Absalom had commanded.*
 - **2 Samuel 16:21–22** *(not yet ingested; stored WEB)* — Ahithophel: *Go in to your father's concubines*; *So they
@@ -79,3 +81,12 @@ at 12:13 removes David's own death, and leaves the sentence on his house. See [[
 Sources: stored WEB 2 Samuel 7:12–16; 11:2; 12:9–25; 13:28–29; 16:21–22; 18:14–15. 1 Kings 2:22–25 checked at
 bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), file `2Sam`, checked
 2026-12-09.
+
+### Evil out of your own house — 2 Samuel 13:1–22 (ingested 2026-12-09)
+
+The first act inside the house after the sentence is a son's rape of a daughter, not yet a death. *I will raise up evil
+(rāʿâ) against you out of your own house* (12:11): Tamar calls being sent away *hārāʿâ haggəḏôlâ hazzōʾṯ*, *this great
+evil* (13:16, WLC). The king is drawn into it by the same verb as his own sin, *David sent* (13:7; 11:4), and *lay with*
+is the verb of 11:4 and of the sentence's *he will lie with your wives* (12:11). The narrator does not cite Nathan here
+either. The pericope ends with the hatred that will carry the sword to Amnon (13:22). See [[Amnon and Tamar]]. Source:
+stored WEB 2 Samuel 11:4; 12:11; 13:7, 14–16, 22; Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -27,7 +27,7 @@ verdict on either.
 **She is the rule being broken.** *"You shall not take a wife for my son of the daughters of the
 Canaanites"* (24:3), repeated by Isaac to Jacob at 28:1 — **and the line that produces David and the
 genealogies of both Gospels begins with the son who ignores it**, through this woman's three sons and
-then through [[Tamar]]. **Genesis reports the marriage in a sentence and never comes back to it**,
+then through [[Tamar (daughter-in-law of Judah)]]. **Genesis reports the marriage in a sentence and never comes back to it**,
 exactly as it reports Esau's Hittite wives and Joseph's Egyptian one. See
 [[Not from the Daughters of the Canaanites]] and [[Marriage]].
 
@@ -60,7 +60,7 @@ that** (37:35), and still refusing twenty-two years later.
 
 - [[Judah]] — her husband
 - [[Er]], [[Onan]], [[Shelah (son of Judah)]] — her sons
-- [[Tamar]] — her daughter-in-law twice over, and the mother of the line that survives
+- [[Tamar (daughter-in-law of Judah)]] — her daughter-in-law twice over, and the mother of the line that survives
 - [[Hirah the Adullamite]] — Judah's friend, in whose town the marriage happens
 - [[Judith]] and [[Basemath (daughter of Elon)]] — the other Canaanite wives Genesis reports without
   comment, at 26:34

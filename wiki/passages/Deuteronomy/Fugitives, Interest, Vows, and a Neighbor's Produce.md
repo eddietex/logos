@@ -144,7 +144,7 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
 ## People
 
 - [[Moses]] — the speaker, addressing Israel in the second person.
-- [[Hirah the Adullamite]] and [[Tamar]] — not named; Genesis 38:21–22 is the other Torah use of
+- [[Hirah the Adullamite]] and [[Tamar (daughter-in-law of Judah)]] — not named; Genesis 38:21–22 is the other Torah use of
   *qǝdēšâ*.
 - The runaway slave, his master, the *qǝdēšâ* and *qādēš*, the borrower, the vower, and the neighbor:
   legal categories, not individuals. No pages.

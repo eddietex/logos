@@ -47,7 +47,7 @@ the word [[Judah]] uses in the one other place Genesis puts this root in his mou
 
 ***ʿĒrābôn*** — *pledge* — **three times in that transaction** (38:17, 18, 20). **The first time
 Judah gives a pledge he hands over his seal, his cord and his staff to a woman at a crossroads, to
-secure a goat he never delivers**; [[Tamar]] produces the tokens at 38:25 and he says *"She is more
+secure a goat he never delivers**; [[Tamar (daughter-in-law of Judah)]] produces the tokens at 38:25 and he says *"She is more
 righteous than I."* See [[Judah and Tamar]].
 
 **The second time he gives a pledge, the collateral is himself.**

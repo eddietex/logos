@@ -22,7 +22,7 @@ See [[The Cities of Judah]]. Source: stored WEB Joshua 15:20–63.
 ***Kəzîb*** is from ***kāzab***, **to lie, to deceive, to prove false, to fail** — the root behind
 *"God is not a man, that he should lie"* (Numbers 23:19) and behind the image of a stream that dries up
 when you need it, *"a deceitful brook"* (Jeremiah 15:18). **Genesis attaches it to the birth of the one
-son Judah will withhold from [[Tamar]] behind an excuse**, and makes no remark. See
+son Judah will withhold from [[Tamar (daughter-in-law of Judah)]] behind an excuse**, and makes no remark. See
 [[Shelah (son of Judah)]] and [[Deception]].
 
 **The wiki records the wordplay as a feature of the Hebrew and does not claim the narrator intended

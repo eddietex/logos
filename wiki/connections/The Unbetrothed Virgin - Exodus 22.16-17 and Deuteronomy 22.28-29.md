@@ -20,6 +20,7 @@ tags: [connection]
   *"He may not put her away all his days."*
 
 All quotations from stored WEB.
+- [[Amnon and Tamar]] — **2 Samuel 13:16** — *this great wrong in sending me away*; the verb of *He may not put her away*
 
 ## Analysis
 
@@ -97,3 +98,15 @@ price paid to her father and a marriage he may never dissolve (22:29); in Judges
 neither a price nor a say, only the elders' request, *Grant them graciously to us* (21:22). See
 [[Wives for Benjamin]]. Source: stored WEB Deuteronomy 22:23, 28–29; Judges 21:12, 21–22; Hebrew WLC
 (OpenScriptures morphhb), 2026-11-17.
+
+### *Sending me away* — 2 Samuel 13:16 (ingested 2026-12-09)
+
+Tamar, forced by her half-brother, says *this great wrong in sending me away is worse than the other that you did to me*
+(13:16). *Ləšalləḥēnî*, *to send me away*, is the verb of Deuteronomy 22:29, *He may not put her away (šalləḥāh) all his
+days* (WLC). Her claim is the law's: the man who has *humbled* her may not dismiss her. The law's other provisions are
+absent from the narrative: no payment to the father, and no refusal by him (Exodus 22:17); David *was very angry*
+(13:21) and the text records no act. The law addresses an unbetrothed virgin, not a half-sister, whom Leviticus 18:9, 11
+forbids; see [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]] and
+[[Amnon and Tamar]]. Source: stored WEB Exodus 22:16–17; Leviticus 18:9, 11; Deuteronomy 22:28–29; 2 Samuel 13:16, 21;
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+

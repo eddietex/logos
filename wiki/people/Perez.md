@@ -55,7 +55,7 @@ nobody arranges.
 - **Numbers 26:20–21.** The Perezites, with his sons Hezron and Hamul, in the census of Judah.
 - **1 Chronicles 2:4–5** and **1 Chronicles 9:4; Nehemiah 11:4–6** — the register, and the children of
   Perez resettling Jerusalem after the exile.
-- **Matthew 1:3; Luke 3:33.** In both genealogies of Jesus. **Matthew names [[Tamar]] with him.**
+- **Matthew 1:3; Luke 3:33.** In both genealogies of Jesus. **Matthew names [[Tamar (daughter-in-law of Judah)]] with him.**
 
 See [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]] and [[Kingship and Empire]].
 
@@ -67,7 +67,7 @@ this and does not celebrate it either.**
 
 ## Timeline / key events
 
-- Born to [[Tamar]] by [[Judah]], second conceived and first delivered; named for the breach —
+- Born to [[Tamar (daughter-in-law of Judah)]] by [[Judah]], second conceived and first delivered; named for the breach —
   Genesis 38:27–29, [[Judah and Tamar]]
 - Goes down to Egypt with his sons Hezron and Hamul — Genesis 46:12,
   [[Jacob's Family Settles in Egypt]]
@@ -92,7 +92,7 @@ this and does not celebrate it either.**
 
 ## Related people
 
-- [[Tamar]] — his mother
+- [[Tamar (daughter-in-law of Judah)]] — his mother
 - [[Judah]] — his father
 - [[Zerah]] — his twin, first by the thread and second by the birth
 - [[Er]], [[Onan]], [[Shelah (son of Judah)]] — his half-brothers, none of whom gave Tamar a child

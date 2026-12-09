@@ -3,7 +3,7 @@ type: person
 also_known_as: [Tāmār]
 tags: [person]
 ---
-# Tamar
+# Tamar (daughter-in-law of Judah)
 
 ## Overview
 
@@ -148,9 +148,11 @@ schema's instruction is to state that rather than resolve it.
 ## Note on the name
 
 **Two other women in Scripture are called Tamar, both in David's house**: his daughter, raped by her
-half-brother Amnon (2 Samuel 13), and Absalom's daughter (2 Samuel 14:27). **The first of them is
-already discussed on** [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]] **and will need a
-page when Samuel is ingested** — at which point this page is renamed
-`Tamar (daughter-in-law of Judah)` and the other becomes `Tamar (daughter of David)`, per `AGENTS.md`,
-with the inbound links fixed in the same pass. **Until a second page exists there is no collision**,
-so this one keeps the bare title for now. There is also a place called Tamar (Ezekiel 47:19; 48:28).
+half-brother Amnon (2 Samuel 13), and Absalom's daughter (2 Samuel 14:27, *a woman with a beautiful
+face*). **The first now has her own page,** [[Tamar (daughter of David)]], created with
+[[Amnon and Tamar]] (2026-12-09); this page, which kept the bare title while it was the only Tamar,
+was renamed `Tamar (daughter-in-law of Judah)` in the same pass, with its inbound links fixed, per
+`AGENTS.md`. David's daughter is set beside Dinah on
+[[Dinah and Tamar - Two Rapes and Two Avenging Brothers]]; **this Tamar's link to that story is the
+name and a sheep-shearing** (Genesis 38:12–13; 2 Samuel 13:23). There is also a
+place called Tamar (Ezekiel 47:19; 48:28).

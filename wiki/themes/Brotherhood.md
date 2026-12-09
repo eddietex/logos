@@ -513,7 +513,17 @@ for you, then I will come and help you* (10:11). The sons of Zeruiah, whose bloo
 
 Source: stored WEB 2 Samuel 10:1–19.
 
+### *He is your brother* — 2 Samuel 13:1–22
+
+The chapter is built on the word *brother* and *sister*: *Absalom … had a beautiful sister* (13:1); *Tamar, my brother
+Absalom's sister* (13:4); *Come, lie with me, my sister!* and *No, my brother* (13:11–12); *Amnon her brother* (13:10);
+and Absalom's *hold your peace, my sister. He is your brother* (13:20). The half-brother forces the sister; the full
+brother takes her in and hates the half-brother (13:22). As at Shechem, the avenger is the full brother (Genesis
+34:25). See [[Amnon and Tamar]] and [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]]. Source: stored WEB Genesis
+34:25; 2 Samuel 13:1–22.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:1–22; *my sister*, *my brother*; *He is your brother*; the full brother's hatred.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:9–11; Joab and Abishai's pact of mutual rescue.
 - [[David King over All Israel]] — 2 Samuel 5:1; *we are your bone and your flesh*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18, 22, 24, 26–27; *the three sons of Zeruiah*, Abner's dread of

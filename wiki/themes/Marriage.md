@@ -689,7 +689,18 @@ name the marriage as the charge: *have taken Uriah the Hittite's wife to be your
 [[David and Bathsheba]], [[Bathsheba]], and [[The Wife-Sister Episodes]]. Source: stored WEB 2 Samuel 11:3, 11, 26–27;
 12:10.
 
+### *He will not withhold me from you* — 2 Samuel 13:13, 16
+
+Tamar offers marriage as the alternative to force: *please speak to the king; for he will not withhold me from you*
+(13:13). The offer runs against the sister laws (Leviticus 18:9, 11; 20:17); Abraham's wife was his father's daughter
+(Genesis 20:12). After the rape, she asks not to be sent away, *this great wrong in sending me away is worse than the
+other* (13:16), the verb of Deuteronomy 22:29, *He may not put her away all his days*. Amnon refuses both. See
+[[Amnon and Tamar]] and [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]].
+Source: stored WEB Genesis 20:12; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 2 Samuel 13:13–16.
+
 ## Key passages
+- [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
+  away*.
 - [[David and Bathsheba]] — 2 Samuel 11:3, 11, 26–27; Uriah's wife taken; *she became his wife*.
 - [[David Takes Jerusalem]] — 2 Samuel 5:13; *more concubines and wives … out of Jerusalem*; the first mention of David's concubines.
 - [[Abner Comes Over to David]] — 2 Samuel 3:7, 13–16; Saul's concubine Rizpah; Michal taken from *her husband* Paltiel and returned to David.
@@ -886,7 +897,7 @@ name the marriage as the charge: *have taken Uriah the Hittite's wife to be your
   (see [[Not from the Daughters of the Canaanites]]). **Then comes Scripture's first levirate
   marriage**: ***yabbēm***, *perform the duty of a husband's brother*, issued as though it needed no
   explanation four books before Deuteronomy 25:5–10 codifies it. **[[Onan]] takes the right and
-  withholds what it was for**; Judah then holds [[Tamar]] in the worst position the culture had —
+  withholds what it was for**; Judah then holds [[Tamar (daughter-in-law of Judah)]] in the worst position the culture had —
   **sent home but not released**, so she can neither remarry nor bear, **with no forum in which to
   compel performance**, the release ceremony of Deuteronomy 25:7–10 being centuries away. See
   [[Levirate Marriage - Genesis 38, Deuteronomy 25, and Ruth]]

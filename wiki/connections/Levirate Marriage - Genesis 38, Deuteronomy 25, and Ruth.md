@@ -89,7 +89,7 @@ refusing brother before the elders herself, and the penalty is public and perman
 be called in Israel, 'The house of him who had his shoe removed.'"* **Ruth 4 shows that machinery
 working**, in daylight, with ten elders and a witnessed transfer.
 
-**Genesis 38 is what the same situation looks like with none of it.** [[Tamar]] is sent back to her
+**Genesis 38 is what the same situation looks like with none of it.** [[Tamar (daughter-in-law of Judah)]] is sent back to her
 father's house but not released; she cannot remarry, she cannot compel performance, and there is no
 forum in which to raise the matter. **The chapter's whole plot is the absence of the remedy
 Deuteronomy would later supply**, and the wiki reads the veil at [[Enaim]] in that light: **not a

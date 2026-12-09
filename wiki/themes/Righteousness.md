@@ -621,7 +621,7 @@ morphhb), 2026-12-01.
   open.** He does not plead the veil, though the veil is what fooled him. **The word that named Abram's
   faith and Jacob's paperwork here names a woman who disguised herself, solicited her father-in-law,
   and conceived by him** — and Genesis records no penance, no rebuke, and no divine comment, only the
-  verdict of the man she deceived. See [[Tamar]]
+  verdict of the man she deceived. See [[Tamar (daughter-in-law of Judah)]]
 
 - [[The Silver Cup and Judah's Plea]] — Genesis 44:16; ***niṣṭaddāq***, *how shall we clear
   ourselves*, **a reflexive of *ṣādēq* that occurs nowhere else in the Hebrew Bible** — **and it is

@@ -340,7 +340,7 @@ lemma search, Genesis–Exodus). See [[The Wells of Abraham and the Wells of Isa
 Scripture**; in the rest of the Torah only Leviticus 23:40 (the branches of the booths), Numbers 33:9, and
 Jericho *"the city of palm trees"* (Deuteronomy 34:3) (WLC lemma search; *not yet ingested*). **The same
 letters are the name of Tamar (Genesis 38)**, which the WLC files under a separate number (reported as the
-usual gloss of her name, not checked in this pass). See [[Tamar]].
+usual gloss of her name, not checked in this pass). See [[Tamar (daughter-in-law of Judah)]].
 
 **Twelve and seventy are the book's numbers for Israel.** *"The twelve tribes of Israel"* (Genesis 49:28);
 *"All the souls who came out of Jacob's body were seventy souls"* (1:5); and ahead, *"seventy of the elders of

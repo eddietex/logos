@@ -8,7 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - Genesis 34:1–31 — Dinah, Shechem son of Hamor, and the massacre by Simeon and Levi
-- 2 Samuel 13:1–39 — Tamar, Amnon, and the killing of Amnon by Absalom
+- [[Amnon and Tamar]] — 2 Samuel 13:1–22 — Tamar, Amnon, and Absalom's silence; 13:23–39 *(not yet ingested)*, the
+  killing of Amnon by Absalom
 - Deuteronomy 22:28–29; Exodus 22:16–17 — the law's remedy, offered in one case and refused in the
   other — [[Marriage Accusations and Sexual Offenses]], [[Laws of Holiness and Compassion]], and
   [[The Unbetrothed Virgin - Exodus 22.16-17 and Deuteronomy 22.28-29]]
@@ -18,12 +19,11 @@ tags: [connection]
 
 ## Analysis
 
-**A note on the name before anything else.** The Tamar of this page is **David's daughter**, 2 Samuel
-13 — **not [[Tamar]], the daughter-in-law of [[Judah]] in Genesis 38**, who has her own page in this
-wiki and no connection to this story beyond the name and a sheep-shearing. **The two are different
-women four hundred years apart**, and the wiki keeps them apart deliberately: when Samuel is ingested,
-the Genesis page is renamed `Tamar (daughter-in-law of Judah)` and David's daughter becomes
-`Tamar (daughter of David)`, with the inbound links fixed in the same pass, per `AGENTS.md`.
+**A note on the name before anything else.** The Tamar of this page is **David's daughter**,
+[[Tamar (daughter of David)]], 2 Samuel 13 — **not [[Tamar (daughter-in-law of Judah)]]**, Genesis 38,
+who has no connection to this story beyond the name and a sheep-shearing. **The two are different
+women**, and the wiki keeps them apart: the Genesis page was renamed and David's daughter given her
+own page when 2 Samuel 13 was ingested (2026-12-09), with the inbound links fixed in the same pass.
 
 **These are the Hebrew Bible's two full-length rape narratives, and they are built from the same
 parts in a different order.**
@@ -81,6 +81,26 @@ answered with the sword; the two laws are compared on
 
 Source: stored WEB Genesis 34:2; Exodus 22:16–17; Deuteronomy 22:28–29. Hebrew from WLC (morphhb), retrieved
 2026-11-09.
+
+### 2 Samuel 13:1–22 now ingested
+
+The WLC confirms the table's first rows. *Wayəʿannehā*, *he forced her* (13:14), and *ʿinnâ* again at 13:22; Genesis
+34:2 had *wayyiqqaḥ ʾōṯāh wayyiškaḇ ʾōṯāh wayəʿannehā*, *took … lay … humbled*, and 2 Samuel 13:14 has *wayəʿannehā
+wayyiškaḇ ʾōṯāh*, the same two verbs in the other order. *Lōʾ-yēʿāśeh ḵēn bəyiśrāʾēl* (13:12) answers *wəḵēn lōʾ
+yēʿāśeh* (Genesis 34:7). Two further points of contact the table did not have:
+
+- **Silence.** Jacob *held his peace* (*wəheḥĕrîš*, Genesis 34:5) until his sons came; Absalom tells Tamar *hold your
+  peace* (*haḥărîšî*, 13:20). The same verb moves from the father to the brother, and from the brother's own conduct to
+  his instruction to the woman.
+- **Anger.** Jacob's sons *were very angry* (*wayyiḥar lāhem məʾōḏ*, 34:7); David *was very angry* (*wayyiḥar lô məʾōḏ*,
+  13:21). In Genesis the anger is the brothers' and leads to the sword; in Samuel it is the father's and leads to
+  nothing; the brother's is *hatred* (13:22).
+
+Tamar's voice, which the table records as *an argued refusal, and a lament after*, includes a proposal Dinah's story
+has no counterpart to: *speak to the king; for he will not withhold me from you* (13:13), against the sister laws of
+Leviticus 18:9, 11 and 20:17. See [[Amnon and Tamar]] and
+[[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]]. Source: stored WEB Genesis
+34:2–7; 2 Samuel 13:12–22; Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Significance
 

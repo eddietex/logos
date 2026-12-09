@@ -36,7 +36,7 @@ the elders** (reported, not decided); the text gives only the numbers. Numbers 3
 *"In Elim, there were twelve springs of water, and seventy palm trees; and they encamped there"* (WEB).
 
 ***Tāmār*, *palm*, occurs here for the first time in Scripture** (WLC lemma search, Genesis–Deuteronomy).
-The same letters are the name of [[Tamar]] (Genesis 38), which the WLC files under a separate number.
+The same letters are the name of [[Tamar (daughter-in-law of Judah)]] (Genesis 38), which the WLC files under a separate number.
 
 **Its date is bounded from the other side.** Israel leaves Elim for the wilderness of Sin *"on the
 fifteenth day of the second month after their departing out of the land of Egypt"* (16:1) — a month after

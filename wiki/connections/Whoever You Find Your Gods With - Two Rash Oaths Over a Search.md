@@ -101,7 +101,7 @@ cannot see.**
 - [[Isaac]] blesses irrevocably and cannot take it back (27:33, 37) — see
   [[Yes, He Will Be Blessed - The Irrevocable Word]]
 - [[Jacob]] swears over the *teraphim* (31:32)
-- [[Judah]] sentences [[Tamar]] to burn on hearsay, in a case where the evidence is his own (38:24)
+- [[Judah]] sentences [[Tamar (daughter-in-law of Judah)]] to burn on hearsay, in a case where the evidence is his own (38:24)
 - **the ten swear over the cup** (44:9)
 
 **In each the speaker is confident, the confidence is misplaced, and the sentence falls — or nearly

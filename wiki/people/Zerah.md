@@ -77,7 +77,7 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
 
 ## Timeline / key events
 
-- Born to [[Tamar]] by [[Judah]]; the hand, the scarlet thread, and the second delivery —
+- Born to [[Tamar (daughter-in-law of Judah)]] by [[Judah]]; the hand, the scarlet thread, and the second delivery —
   Genesis 38:27–30, [[Judah and Tamar]]
 - Goes down to Egypt in the roster — Genesis 46:12,
   [[Jacob's Family Settles in Egypt]]
@@ -103,7 +103,7 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
 ## Related people
 
 - [[Perez]] — his twin, who broke through ahead of him and took the line
-- [[Tamar]] — his mother
+- [[Tamar (daughter-in-law of Judah)]] — his mother
 - [[Judah]] — his father
 - [[Esau]] — the previous elder twin to lose a birthright, though that one was traded and sworn away
 

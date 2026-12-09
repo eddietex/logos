@@ -231,7 +231,7 @@ In 2 Samuel David demands her back (3:13–16), and her last scene is at a windo
 - Genesis 28:11, 18; 1 Samuel 26:7–16 — *at his head*
 - Genesis 29:25 — *behold, it was Leah* — [[Jacob, Leah, and Rachel]]
 - [[The Ark Brought to the City of David]] (2 Samuel 6:16) — Michal at the window again
-- 2 Samuel 13:5–6 — Amnon's feigned sickness (WLC; not yet ingested)
+- [[Amnon and Tamar]] (2 Samuel 13:5–6) — Amnon's feigned sickness (WLC)
 - 1 Samuel 19:18–24 — the flight to Samuel at Ramah — [[Saul Among the Prophets at Naioth]]
 - 1 Samuel 20:33 — the fourth spear, aimed at Jonathan — [[Jonathan's Covenant and the Arrows]]
 - 1 Samuel 22:6; 25:44 — after the escape (not yet ingested)

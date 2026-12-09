@@ -6369,7 +6369,7 @@ named**, and in which God speaks not a word but acts twice.
 **Passage** — [[Judah and Tamar]], quoting all thirty verses of the chapter across five
 verse-sections.
 
-**People (8)** — [[Tamar]], [[Er]], [[Onan]], [[Shelah (son of Judah)]], [[Perez]], [[Zerah]],
+**People (8)** — [[Tamar (daughter-in-law of Judah)]], [[Er]], [[Onan]], [[Shelah (son of Judah)]], [[Perez]], [[Zerah]],
 [[Shua's Daughter]], [[Hirah the Adullamite]].
 
 **Places (4)** — [[Adullam]], [[Chezib]], [[Timnah]], [[Enaim]].
@@ -6419,7 +6419,7 @@ later.
   which was rejected because it makes every link in the wiki read
   `[[Tamar (daughter-in-law of Judah)]]` on the strength of a book that has not been opened. **When
   Samuel arrives both pages take a qualifier and the inbound links are fixed in the same pass**; the
-  plan is written onto [[Tamar]], onto the connection page, and here, so it is not a surprise.
+  plan is written onto [[Tamar (daughter-in-law of Judah)]], onto the connection page, and here, so it is not a surprise.
 - **[[Hirah the Adullamite]] is qualified from the start**, though nothing collides with him yet —
   Genesis identifies him that way itself at 38:12 and 38:20, and *Ḥîrâ* is one consonant from Hiram of
   Tyre.
@@ -6803,7 +6803,7 @@ convention should be normalised is left for a lint pass.
 ### Pre-existing findings noted, not fixed
 
 - **[[Genesis]]'s `## Key people` list is stale.** It ends at [[Levi]] and **has not been extended since
-  the Joseph cycle began** — [[Judah]], [[Tamar]], [[Joseph]], [[Potiphar]], [[Potiphar's Wife]],
+  the Joseph cycle began** — [[Judah]], [[Tamar (daughter-in-law of Judah)]], [[Joseph]], [[Potiphar]], [[Potiphar's Wife]],
   [[Pharaoh (of Joseph's time)]] and now these two are all missing from it, although every one of them
   has a page and an index row. **Not fixed here**, because the gap spans five pericopes and belongs to a
   lint pass rather than to an ingest; recorded as debt.
@@ -6909,7 +6909,7 @@ and **both households Joseph enters in Egypt are named for the sun god.**
 - **The book page's `## Key people` and `## Key places` lists were rebuilt, which is a repair rather than
   an ingest step.** They had been recorded as debt in the last two entries — *"ends at [[Levi]] … belongs
   to a lint pass"* — and by this pericope the gap was **76 people and 19 places**, including [[Joseph]],
-  [[Judah]], [[Rachel]], [[Leah]], [[Laban (person)]], [[Melchizedek]], [[Tamar]] and nine of the twelve sons.
+  [[Judah]], [[Rachel]], [[Leah]], [[Laban (person)]], [[Melchizedek]], [[Tamar (daughter-in-law of Judah)]] and nine of the twelve sons.
   **Adding [[Asenath]] to a list that does not contain [[Joseph]] was not a coherent option**, so both
   lists were rewritten in narrative order under one checkable rule: **every person and place with a page
   that appears in Genesis, and nothing else.** A script verified the result — **no duplicates, every
@@ -7176,7 +7176,7 @@ nothing, and Joseph never mentions the present. Filed as
 his sons (42:37) and Jacob does not reply; Judah offers *"I'll be collateral for him … let me bear the
 blame forever"* (43:9) and Jacob says *"If it must be so, then do this."* **The difference is
 collateral you own against collateral you are** — and Judah's other pledge, the ***ʿērābôn*** he left
-with [[Tamar]] at 38:17–20, is the one he wrote off rather than be laughed at. He keeps this one at
+with [[Tamar (daughter-in-law of Judah)]] at 38:17–20, is the one he wrote off rather than be laughed at. He keeps this one at
 44:32–33. Filed as
 [[I Will Be Surety for Him - Judah's Pledge and the Guarantor in Scripture]].
 
@@ -15884,7 +15884,7 @@ is left marked *not yet ingested*.
 [[Wisdom]], [[Folly]], [[Language and Speech]], [[Light and Darkness]], [[Sacrifice and Offering]],
 [[Oaths and Vows]], [[Deception]], [[Life and Death]], [[Seeing and Being Seen]],
 [[Law and Obedience]], [[Love]], [[Walking with God]]; two places — [[Sheol]], [[Egypt]]; two
-people — [[Tamar]], [[Potiphar's Wife]]; seven connections —
+people — [[Tamar (daughter-in-law of Judah)]], [[Potiphar's Wife]]; seven connections —
 [[When You Walk and When You Lie Down - Deuteronomy 6.6-9 and Proverbs 6.20-23]],
 [[The Tablet of the Heart - Proverbs 3.3, Jeremiah 31.33, and 2 Corinthians 3.3]],
 [[A Lamp and a Light - Proverbs 6.23 and Psalm 119.105]],
@@ -23880,7 +23880,7 @@ marked so: the chapter's common concern with who may be degraded; the verbal lin
 *ʿāyēp* (Genesis 25:29–30) and Amalek's attack on the *ʿāyēp* (25:18).
 
 Judgment calls: no pages for the judges, the beaten man, the brothers, the widow, the elders, the wife
-in the fight, or the merchant; no new place page; [[Onan]] and [[Tamar]] not revised, since they do not
+in the fight, or the merchant; no new place page; [[Onan]] and [[Tamar (daughter-in-law of Judah)]] not revised, since they do not
 appear in the passage and their pages already point to the levirate connection. Given from general
 knowledge and marked so where made: threshing by oxen treading the sheaves; thirty-nine strokes as later
 practice (Mishnah *Makkot* 3:10, not checked); the readings of the wife's penalty, including a monetary
@@ -28025,7 +28025,7 @@ Created: [[Boaz Redeems at the Gate]]; person [[The Nearer Kinsman (Ruth)]]; con
 
 Revised: book [[Ruth]] (box checked, overview paragraph, key people, one key-theme line); people [[Boaz]],
 [[Naomi]], [[Ruth (person)]], [[Elimelech]], [[Mahlon]], [[Chilion]], [[Rachel]], [[Leah]], [[Perez]],
-[[Tamar]], [[Judah]], [[Onan]]; places [[Bethlehem]], [[Moab (place)]]; themes [[Redemption]], [[Marriage]],
+[[Tamar (daughter-in-law of Judah)]], [[Judah]], [[Onan]]; places [[Bethlehem]], [[Moab (place)]]; themes [[Redemption]], [[Marriage]],
 [[Names and Naming]], [[Land and Sojourning]], [[Wealth and Possessions]], [[Blessing]], [[Life and Death]],
 [[The Nations]], [[Providence]]; connections
 [[Levirate Marriage - Genesis 38, Deuteronomy 25, and Ruth]],
@@ -28119,7 +28119,7 @@ connection [[From Perez to David - Ruth 4, 1 Chronicles 2, Matthew 1, and Luke 3
 
 Revised: book [[Ruth]] (box checked, status complete, overview paragraph, key people, two key-theme lines);
 people [[Perez]], [[Hezron (son of Perez)]], [[Nahshon]], [[Boaz]], [[Obed]], [[Jesse]], [[David]],
-[[Rahab]], [[Tamar]], [[Judah]], [[Ruth (person)]], [[Elisheba]]; themes [[Kingship and Empire]],
+[[Rahab]], [[Tamar (daughter-in-law of Judah)]], [[Judah]], [[Ruth (person)]], [[Elisheba]]; themes [[Kingship and Empire]],
 [[The Nations]], [[Names and Naming]], [[Call and Election]], [[Providence]]; connections
 [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]],
 [[The Generations of Aaron and Moses - Toledot Outside Genesis]],
@@ -31773,3 +31773,66 @@ bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptur
 downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the
 weight of a talent; the ketiv *bmlkn* read as the god's name; Jeremiah 48:7, 13 (Chemosh); 1 Chronicles 3:5 and 20:4–8,
 and the absence of the Bathsheba story from the rest of 1 Chronicles.
+
+## [2026-12-09] ingest | 2 Samuel 13.1-22 — Amnon and Tamar
+
+Unattended run (`/ingest auto`). Created [[Amnon and Tamar]] (2 Samuel 13:1–22): Amnon *loved* Tamar, *Absalom's
+sister*; Jonadab, *a very subtle man*, devises the feigned sickness; David sends Tamar to bake *in my sight*; *Have all
+men leave me*; *Come, lie with me, my sister!*; Tamar's refusal, *No, my brother, do not force me … Don't you do this
+folly*, and her proposal, *speak to the king; for he will not withhold me from you*; the rape; the hatred *greater than
+the love*; *this great wrong in sending me away*; the bolted door; the torn *garment of various colors*; *hold your
+peace*; *desolate in her brother Absalom's house*; David *very angry*; Absalom *neither good nor bad*. New people
+[[Tamar (daughter of David)]] and [[Jonadab (son of Shimeah)]]. Renamed `Tamar` to
+[[Tamar (daughter-in-law of Judah)]], as that page and [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]] had
+announced, and qualified its 81 inbound links in 49 files, this log included (link-target repair only; prior entries'
+prose unchanged). New connections [[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]],
+[[Cause Everyone to Go Out - Genesis 45.1 and 2 Samuel 13.9]], [[Lie with Me - Potiphar's Wife and Amnon]],
+[[Neither Good nor Bad - Genesis 31.24, 29 and 2 Samuel 13.22]] (verbal parallels),
+[[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]], and
+[[Give Me Bread to Eat - Barah in 2 Samuel 3, 12, and 13]] (threads). Revised: book page [[2 Samuel]] (box checked,
+overview paragraph, key themes, people, and places); people [[Amnon]], [[Absalom]], [[David]],
+[[Shammah (son of Jesse)]] (alias *Shimeah*), [[Maacah (daughter of Talmai)]], [[Ahinoam (of Jezreel)]], and
+[[Tamar (daughter-in-law of Judah)]] (title and name note); place [[Jerusalem]]; themes [[Sexual Sin]], [[Love]],
+[[Deception]], [[Wisdom]], [[Folly]], [[Law and Obedience]], [[Brotherhood]], [[Seeing and Being Seen]],
+[[Mourning and Lament]], [[The Poor and the Vulnerable]], [[Marriage]], and [[Vengeance]]; connections
+[[Dinah and Tamar - Two Rapes and Two Avenging Brothers]], [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]],
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]],
+[[A Garment Used as Evidence - The Coat and the Cloak]], and
+[[The Unbetrothed Virgin - Exodus 22.16-17 and Deuteronomy 22.28-29]] (new sections or passages); cross-references
+added on [[Joseph Reveals Himself]], [[Joseph in Potiphar's House]], [[Joseph Sold into Slavery]],
+[[Jacob's Flight from Laban]], [[Abraham and Abimelech]], [[Dinah and the Massacre at Shechem]],
+[[Forbidden Unions and the Defiled Land]], [[Penalties and a People Set Apart]],
+[[The People Answer Amen to the Curses]], [[Marriage Accusations and Sexual Offenses]],
+[[The Levite's Concubine at Gibeah]], [[Joab Murders Abner]], and [[David, Nabal, and Abigail]]; *not yet ingested*
+references replaced on [[The Death of Bathsheba's Child]], [[The Capture of Rabbah]], and [[Michal Helps David Escape]].
+Also updated `wiki/books/index.md` (24 / 43), People Index A-E (four revised), F-M (one new, one revised), N-Z (one
+new, two revised), `wiki/places/index.md` (one revised), `wiki/themes/index.md` (twelve revised), Connections Index
+A-C (one new), D-H (three new, three revised), I-N (two new), O-S and T-Z (one revised each), and `wiki/index.md`.
+Frontmatter totals: 557 passages, 469 people, 653 places, 88 themes, 1084 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 13:1–22 and title stand; 13:23 opens a new movement (*after two full years*).
+David's daughter is `Tamar (daughter of David)` and the Genesis page `Tamar (daughter-in-law of Judah)`, the names both
+pages had announced. Jonadab is qualified *(son of Shimeah)* against *Jonadab the son of Rechab* (2 Kings 10:15;
+Jeremiah 35:6, WEB checked). *Shimeah, David's brother* is filed on [[Shammah (son of Jesse)]] (alias added), as
+*Shimea* already was. Tamar's mother is taken to be Maacah by inference from *Absalom's sister*, and marked so on every
+page that says it. [[Jerusalem]] is listed under places though the pericope names no place, as the setting of the
+king's sons' houses. No page for Amnon's servant (13:17). [[God]] is not listed under people; he is not named in the
+pericope.
+
+Contradiction flagged, not resolved: Tamar's *speak to the king; for he will not withhold me from you* (13:13) against
+the sister laws of Leviticus 18:9, 11; 20:17 and Deuteronomy 27:22, with Abraham's half-sister marriage (Genesis 20:12)
+on the narrative side; three readings (law not observed, royal exemption, a plea for time) set out on
+[[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]] without choosing.
+
+Recorded, not resolved: what made it *seem hard* to Amnon (13:2); *ləḇîḇôṯ* as *heart-cakes*; whether David suspected
+(13:7); the construction *ʾal ʾôḏōṯ* (13:16); the robes of the king's daughters as text or gloss (13:18); *Aminon*
+(13:20); Absalom's *hold your peace* as comfort or policy (13:20); David's inaction, which the Hebrew leaves unexplained
+and the Greek and a Qumran text explain (13:21).
+
+Sources: 2 Samuel 13:1–22 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Deuteronomy, Judges, 1 and 2 Samuel, Song of Solomon). 1 Chronicles 2:13; 3:9; 2 Kings
+10:15; Jeremiah 2:37; 35:6 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen`, `Exod`, `Lev`, `Num`, `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `Job`, and `Eccl`,
+downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the
+Greek and Qumran plus at 13:21; the ancient versions at 13:16; the claim that *šāḵaḇ ʾōṯāh* marks force; Isaiah 54:1
+and Lamentations 1 for *šōmēmâ*; Hosea 9:4 and Jeremiah 16:7 for mourners' bread; the sense of *passîm*.

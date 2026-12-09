@@ -69,7 +69,7 @@ Reuben's Hezron has no page; he is named again at Exodus 6:14, in
 
 - [[Perez]] — his father
 - [[Hamul]] — his brother
-- [[Judah]], [[Tamar]] — his grandparents
+- [[Judah]], [[Tamar (daughter-in-law of Judah)]] — his grandparents
 - [[Zerah]] — his uncle, the other twin
 - [[Er]], [[Onan]], [[Shelah (son of Judah)]] — his father's half-brothers
 - [[Nahshon]], [[Elisheba]] — his descendants through Ram and Amminadab, on the line of Ruth 4:19–20

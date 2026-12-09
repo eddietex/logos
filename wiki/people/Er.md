@@ -23,7 +23,7 @@ See [[The Second Census]]. Source: stored WEB Numbers 26.
 stops. **1 Chronicles 2:3 repeats the sentence almost verbatim and adds nothing**: *"Er, the firstborn
 of Judah, was evil in Yahweh's sight; and he killed him."* **The book that gives a reason for the
 flood, for Sodom, and for Babel gives none here**, and the wiki records the silence rather than filling
-it. Later tradition supplies guesses — that he wronged [[Tamar]] as his brother did, or that he
+it. Later tradition supplies guesses — that he wronged [[Tamar (daughter-in-law of Judah)]] as his brother did, or that he
 refused to father children on her — and **none of them is in the text.**
 
 **His is one of two individual killings the narrator attributes to Yahweh in Genesis**, and the other
@@ -45,7 +45,7 @@ way — and the line runs through [[Perez]], the fourth son of his father by a d
 ## Timeline / key events
 
 - Born to [[Judah]] and [[Shua's Daughter]]; *"he named him Er"* — Genesis 38:3, [[Judah and Tamar]]
-- Given [[Tamar]] as a wife — Genesis 38:6
+- Given [[Tamar (daughter-in-law of Judah)]] as a wife — Genesis 38:6
 - *"Wicked in Yahweh's sight. Yahweh killed him"* — Genesis 38:7
 - Listed among those who went down to Egypt, with the note that he *"died in the land of Canaan"* —
   Genesis 46:12, [[Jacob's Family Settles in Egypt]]; Numbers 26:19
@@ -67,7 +67,7 @@ way — and the line runs through [[Perez]], the fourth son of his father by a d
 
 - [[Judah]] — his father
 - [[Shua's Daughter]] — his mother
-- [[Tamar]] — his widow, who gets her son from his father instead
+- [[Tamar (daughter-in-law of Judah)]] — his widow, who gets her son from his father instead
 - [[Onan]] — his brother, killed for refusing to raise offspring for him
 - [[Shelah (son of Judah)]] — his youngest brother, withheld from his widow
 
