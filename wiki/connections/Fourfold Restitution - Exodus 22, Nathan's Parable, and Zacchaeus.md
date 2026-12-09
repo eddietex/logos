@@ -9,7 +9,7 @@ tags: [connection]
 - **Exodus 22:1** — *"If a man steals an ox or a sheep, and kills it, or sells it; he shall pay five
   oxen for an ox, and four sheep for a sheep"* — [[Laws of Property and Restitution]]
 - **Exodus 22:4** — a stolen animal *"found in his hand alive"* is repaid double
-- **2 Samuel 12:5–6** — David, hearing Nathan's parable of the rich man who took a poor man's lamb:
+- [[Nathan's Parable]] — **2 Samuel 12:5–6** — David, hearing Nathan's parable of the rich man who took a poor man's lamb:
   *"As Yahweh lives, the man who has done this deserves to die! He must restore the lamb fourfold,
   because he did this thing, and because he had no pity!"*
 - **Luke 19:8** — Zacchaeus: *"Behold, Lord, half of my goods I give to the poor. If I have
@@ -50,6 +50,17 @@ adulterer of 6:32–35 has taken what no payment returns, and the husband *"won'
 ransom"* (6:35). The figure *šiḇʿāṯāyim* is the number of Genesis 4:15, *"vengeance will be taken on
 him sevenfold"*; the verb, *yəšallēm*, is Exodus 22's (Hebrew read from Sefaria's *Miqra according
 to the Masorah*, 2026-10-25).
+
+### 2 Samuel 12:5–6 now ingested
+
+Ingested as [[Nathan's Parable]]. The Hebrew confirms the link: *yəšallēm ʾarbaʿtāyim*, *he shall restore fourfold*
+(12:6), has the verb of Exodus 22:1, *yəšallēm … wəʾarbaʿ ṣōʾn taḥaṯ haśśeh* (WLC 21:37). *ʾArbaʿtāyim* occurs only here
+in the WLC files checked (Genesis through Deuteronomy, Judges, 1 and 2 Samuel). David's two reasons are joined by *ʿēqeḇ*,
+*because*, and Yahweh's sentence answers with its own *ʿēqeḇ* (12:10). The death sentence David adds is his Hachilah
+formula, *As Yahweh lives, you are worthy to die* (1 Samuel 26:16). A rabbinic reading finds the fourfold paid in four of
+David's sons, the child, Amnon, Absalom, and Adonijah (recalled, not checked); see
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB Exodus 22:1; 1 Samuel 26:16;
+2 Samuel 12:5–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Significance
 

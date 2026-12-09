@@ -46,6 +46,15 @@ what God will do, and in Samuel a man is reassuring his accomplice about what th
 eyes, is the one of Genesis 38:10, where *the thing which he did* is Onan's, and Yahweh *killed him also*. Samuel does
 not say what follows; 12:1 begins *Yahweh sent Nathan*.
 
+### 2 Samuel 12:9 now ingested
+
+What follows is [[Nathan's Parable]]. Nathan's charge continues the phrase: *Why have you despised Yahweh's word, to do
+that which is evil in his sight?* (*lāʿăśôṯ hāraʿ bəʿênāw*, 12:9). The written text has *in his eyes*; the margin reads
+*in my eyes*, with Yahweh speaking (WLC ketiv and qere). The sequence of eyes thus runs from David's *in your eyes* to
+Joab (11:25), through the narrator's *in the eyes of Yahweh* (11:27), to Yahweh's own (12:9), and on to *I will take
+your wives before your eyes … in the sight of this sun* (12:11). Unlike Onan's case, the man is told *You will not die*
+(12:13). Source: stored WEB 2 Samuel 12:9–13. Hebrew WLC, 2026-12-09.
+
 ## Significance
 
 The narrator of 2 Samuel 11 withholds comment for twenty-six verses and then gives the verdict in the king's own words,

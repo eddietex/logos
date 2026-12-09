@@ -61,6 +61,15 @@ but the proud, he knows from afar* (Psalm 138:6, WEB checked; WLC). Hannah's son
 work: *He brings low, he also lifts up* and *to make them inherit the throne of glory* (*kissēʾ ḵāḇôḏ*, 1 Samuel 2:7–8,
 stored WEB; WLC), a few verses before the oracle of 2:30.
 
+### 2 Samuel 12:9–10 now ingested
+
+In [[Nathan's Parable]] the verb turns on David himself: *Why have you despised* (*bāzîṯā*) *Yahweh's word?* and
+*because you have despised me* (*bəzittānî*, 12:9–10, WLC). In 1 and 2 Samuel *bāzâ* is otherwise Yahweh's *those who
+despise me* (1 Samuel 2:30), the worthless men who *despised* Saul (10:27), Goliath who *disdained* David (17:42), and
+Michal who *despised him in her heart* (2 Samuel 6:16). The king who said *I will be yet more vile than this* (6:22) is
+charged with despising Yahweh. Source: stored WEB 1 Samuel 2:30; 10:27; 17:42; 2 Samuel 6:16, 22; 12:9–10. Hebrew WLC,
+2026-12-09.
+
 ## Significance
 
 The three verbs of the oracle against Eli become, in 2 Samuel 6, the vocabulary of a quarrel between a king and his

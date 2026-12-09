@@ -34,11 +34,22 @@ See [[Jotham's Fable]] and
 
 The second plant fable is Jehoash's to Amaziah: *The thistle that was in Lebanon sent to the cedar that
 was in Lebanon* (2 Kings 14:9, WEB checked at bible-api.com; not yet ingested). Nathan's parable of the
-poor man's lamb makes David judge himself (2 Samuel 12); it is already on file in
+poor man's lamb makes David judge himself (2 Samuel 12), now ingested below; its fourfold is on file in
 [[Fourfold Restitution - Exodus 22, Nathan's Parable, and Zacchaeus]]. The prophets use the form, and
 the Gospels make it Jesus' common way of teaching. Those will be written up here as they are ingested.
 
+### The poor man's lamb — 2 Samuel 12:1–7
+
+Nathan's story is told as a case for the king to judge: two men in one city, a rich man who spares his own flocks, and a
+poor man whose one ewe lamb *ate of his own food, drank of his own cup, and lay in his bosom, and was like a daughter to
+him* (12:3), taken to feed a traveler. David gives the verdict with an oath, *the man who has done this deserves to die*
+(12:5), and Nathan applies it in two words, *You are the man* (12:7). Like Jotham, Nathan decodes one figure only, the man,
+and leaves the lamb, the poor man, and the traveler undecoded. The woman of Tekoa will use the same form on the same king (14:4–13, stored
+WEB). See [[Nathan's Parable]] and [[You Are the Man - Parables That Make the Hearer Judge]]. Source: stored WEB 2
+Samuel 12:1–7; 14:4–13.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:1–7; the rich man, the poor man's lamb, and *You are the man*.
 - [[Jotham's Fable]] — Judges 9:7–21; the trees, the bramble, and the fire.
 
 ## Related themes
@@ -49,3 +60,4 @@ the Gospels make it Jesus' common way of teaching. Those will be written up here
 
 ## Related people
 - [[Jotham (son of Gideon)]] — the teller of the first fable.
+- [[Nathan (prophet)]] — the teller of the poor man's lamb (2 Samuel 12:1–7).

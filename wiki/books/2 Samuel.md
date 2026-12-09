@@ -328,6 +328,23 @@ chapter has twelve uses of *send* and one mention of Yahweh. See
 [[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]], and
 [[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]].
 
+[[Nathan's Parable]] (12:1–15a) answers it. *Yahweh sent Nathan to David* (12:1), chapter 11's verb with a new subject,
+and [[Nathan (prophet)]] brings the king a case: a rich man with *very many flocks and herds* who spares his own and takes
+a poor man's one ewe lamb, which *ate of his own food, drank of his own cup, and lay in his bosom, and was like a daughter
+to him*, to feed a traveler (12:1–4). The lamb's three verbs are Uriah's, *to eat and to drink, and to lie with my wife*
+(11:11). David swears by Yahweh's life that the man *deserves to die*, his own formula from Hachilah (1 Samuel 26:16),
+and sets the law's fourfold for a sheep (12:5–6; Exodus 22:1). *You are the man* (12:7). Yahweh, who anointed David,
+delivered him from Saul, and gave him *your master's wives into your bosom*, asks *Why have you despised Yahweh's word?*
+and names the act: *You have struck Uriah the Hittite with the sword … and have slain him with the sword of the children
+of Ammon* (12:7–9). The sentence uses the words of the promise: *the sword will never depart from your house* (12:10;
+7:15–16); evil raised up from his own house; his wives given *to your neighbor*, the word that gave Saul's kingdom to
+David (1 Samuel 15:28), *before all Israel, and before the sun*, because *you did this secretly* (12:11–12). David
+answers *I have sinned against Yahweh*, Saul's word without Saul's excuses, and Nathan answers *Yahweh also has put away
+your sin. You will not die*; but *the child also who is born to you will surely die* (12:13–14). See
+[[You Are the Man - Parables That Make the Hearer Judge]], [[I Have Sinned - Saul to Samuel and David to Nathan]],
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]], and
+[[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -367,7 +384,7 @@ merge, or reorder them freely.
 - [x] [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13
 - [x] [[The War with Ammon and Aram]] — 2 Samuel 10:1–19
 - [x] [[David and Bathsheba]] — 2 Samuel 11:1–27
-- [ ] Nathan's Parable — 2 Samuel 12:1–15a
+- [x] [[Nathan's Parable]] — 2 Samuel 12:1–15a
 - [ ] The Death of Bathsheba's Child — 2 Samuel 12:15b–25
 - [ ] The Capture of Rabbah — 2 Samuel 12:26–31
 - [ ] Amnon and Tamar — 2 Samuel 13:1–22
@@ -462,6 +479,11 @@ merge, or reorder them freely.
 - [[Mourning and Lament]] — *she mourned for her husband* (11:26)
 - [[Marriage]] — *she became his wife, and bore him a son* (11:27)
 - [[Kingship and Empire]] — *at the time when kings go out … But David stayed at Jerusalem* (11:1)
+- [[Parables]] — the rich man and the poor man's lamb; *You are the man* (12:1–7)
+- [[Forgiveness]] — *Yahweh also has put away your sin. You will not die* (12:13)
+- [[Judgment]] — *the sword will never depart from your house* (12:10–12)
+- [[Guilt and Conscience]] — *I have sinned against Yahweh* (12:13)
+- [[Theft and Restitution]] — *He must restore the lamb fourfold* (12:6)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -505,6 +527,7 @@ merge, or reorder them freely.
 - [[Uriah the Hittite]] — refuses to go down to his house; killed at Rabbah on David's written order (11:3–24)
 - [[Eliam (father of Bathsheba)]] — named in her identification (11:3)
 - [[Abimelech (son of Gideon)]] and [[The Woman of Thebez]] — cited in Joab's message (11:21)
+- [[Nathan (prophet)]] — sent with the parable of the lamb; *You are the man*; *Yahweh also has put away your sin* (12:1–15a)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -544,3 +567,4 @@ merge, or reorder them freely.
 - [[Rabbah]] — the unnamed city of 10:8, 14; named and besieged at 11:1; Uriah dies at its wall (11:16–24)
 - [[Jerusalem]] — *But David stayed at Jerusalem* (11:1)
 - [[Thebez]] — where Abimelech died, cited by Joab (11:21)
+- [[Ammon]] — *the sword of the children of Ammon*, by which Uriah was slain (12:9)

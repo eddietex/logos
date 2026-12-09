@@ -787,7 +787,17 @@ The text gives no reason for the mutilation. See [[The Murder of Ishbosheth]] an
 [[God Repaid - Adoni-Bezek, Joseph's Brothers, and Abimelech]]. Source: stored WEB Judges 1:6–7; 2 Samuel 4:10–12.
 Hebrew WLC, 2026-12-01.
 
+### Measure for measure — 2 Samuel 12:9–12
+
+Nathan's oracle pays David in kind. He struck Uriah *with the sword* (12:9); *the sword will never depart from your
+house* (12:10). He took a man's wife; *I will take your wives* (12:11). He did it *secretly*; Yahweh will do it *before
+all Israel, and before the sun* (12:12). David's own verdict on the rich man had two *because*'s, and Yahweh's sentence
+answers with its own *because* (*ʿēqeḇ*, 12:6, 10). See [[Nathan's Parable]] and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 12:6–12. Hebrew WLC,
+2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:9–12; the sword for the sword, wives for a wife, public for secret.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:10–12; the reward for good news; the killers' hands and feet cut off.
 - [[Joab Murders Abner]] — 2 Samuel 3:39; *May Yahweh reward the evildoer according to his wickedness*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:15–16; the bringer of good news is struck down on his own testimony; *the reward I gave

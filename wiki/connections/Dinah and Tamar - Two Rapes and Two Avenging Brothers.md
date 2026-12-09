@@ -13,7 +13,7 @@ tags: [connection]
   other — [[Marriage Accusations and Sexual Offenses]], [[Laws of Holiness and Compassion]], and
   [[The Unbetrothed Virgin - Exodus 22.16-17 and Deuteronomy 22.28-29]]
 - Genesis 49:5–7 — Jacob's verdict on his two sons
-- 2 Samuel 12:10–11 — Nathan's sentence on David's house, which 2 Samuel 13 is the first instalment
+- [[Nathan's Parable]] — 2 Samuel 12:10–11 — Nathan's sentence on David's house, which 2 Samuel 13 is the first instalment
   of
 
 ## Analysis

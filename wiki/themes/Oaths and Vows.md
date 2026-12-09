@@ -755,7 +755,15 @@ Uriah swears by the king's life, to the king, that he will not go home to his wi
 swears not to do is what the king has already done with her. See [[David and Bathsheba]] and
 [[By the Life of Pharaoh - Oaths Sworn by a King]]. Source: stored WEB 2 Samuel 11:11, 27. Hebrew WLC, 2026-12-09.
 
+### *As Yahweh lives* — 2 Samuel 12:5
+
+David swears his verdict on Nathan's rich man: *ḥay-YHWH kî ben-māweṯ hāʾîš*, *As Yahweh lives, the man … deserves to
+die* (12:5, WLC), the formula he used at Hachilah of Abner and his men (1 Samuel 26:16). Uriah had sworn by the king's
+life (11:11); the king swears by Yahweh's, over a story, and condemns himself. See [[Nathan's Parable]]. Source: stored
+WEB 1 Samuel 26:16; 2 Samuel 11:11; 12:5. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:5; *As Yahweh lives, the man who has done this deserves to die*.
 - [[David and Bathsheba]] — 2 Samuel 11:11; Uriah's oath by the king's life.
 - [[Joab Murders Abner]] — 2 Samuel 3:35; *God do so to me, and more also*, David's fast until sunset.
 - [[Abner Comes Over to David]] — 2 Samuel 3:9–10; *God do so to Abner, and more also*; *as Yahweh has sworn to David*.

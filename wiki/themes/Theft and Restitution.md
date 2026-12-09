@@ -247,7 +247,16 @@ participle phrase is *gōnēb nepeš*, *one who steals a life* (WLC). See [[Pled
 
 Samuel offers restitution before anyone has made a claim: *Of whose hand have I taken a ransom …? I will restore it to you*, *wəʾāšîḇ lāḵem* (12:3, WLC). No claim is made (12:4). See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
+### *He must restore the lamb fourfold* — 2 Samuel 12:6
+
+Now ingested: David's verdict on the rich man has the law's verb and figure, *yəšallēm ʾarbaʿtāyim* (12:6, WLC), as in
+*he shall pay … four sheep for a sheep* (Exodus 22:1; WLC 21:37), and adds a death sentence the theft law does not give.
+The case it stands for is not theft. See [[Nathan's Parable]] and
+[[Fourfold Restitution - Exodus 22, Nathan's Parable, and Zacchaeus]]. Source: stored WEB Exodus 22:1; 2 Samuel 12:5–6.
+Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:5–6; *He must restore the lamb fourfold*.
 
 - [[Wives for Benjamin]] — Judges 21:20–23; the dancers *carried off*, *gāzal*.
 - [[The Danite Migration]] — Judges 18:17–26; Micah's image and priest taken by force.

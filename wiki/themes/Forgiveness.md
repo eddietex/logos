@@ -251,7 +251,18 @@ refuses: *I will not return with you* (26). The request is for pardon from the p
 in worship; whether Yahweh forgave is not asked or answered. See [[Saul Rejected over Amalek]]. Source: stored WEB
 Exodus 10:16–17; 34:7; 1 Samuel 15:24–31. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### *Yahweh also has put away your sin* — 2 Samuel 12:13–14
+
+Nathan's answer comes in the same verse as David's confession: *gam-YHWH heʿĕḇîr ḥaṭṭāʾṯəḵā lōʾ ṯāmûṯ*, *Yahweh also has
+made your sin pass over; you will not die* (12:13, WLC). No offering is named, and the law sets death for both adultery
+and murder (Leviticus 20:10; Exodus 21:12). The forgiveness removes David's death and not the consequences: the sword in
+his house, his wives, and *the child also … will surely die* (12:10–14). The two *also*'s (*gam*) stand side by side.
+The tension with Numbers 15:31 is flagged on [[Despised the Word of Yahweh - Numbers 15.31 and 2 Samuel 12.9]]. See
+[[Nathan's Parable]] and [[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]]. Source: stored
+WEB Exodus 21:12; Leviticus 20:10; 2 Samuel 12:10–14. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:13; *Yahweh also has put away your sin. You will not die*, and the child's death.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:25–26; *please pardon my sin*, refused.
 
 - [[The Covenant at Shechem]] — Joshua 24:1–28; *He will not forgive your disobedience nor your sins* (19), against Exodus 34:7.

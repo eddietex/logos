@@ -614,7 +614,15 @@ to farm it, and a permanent place at the king's table. The text does not say his
 is. See [[David's Kindness to Mephibosheth]] and
 [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source: stored WEB 2 Samuel 9:3, 13.
 
+### The poor man's one lamb — 2 Samuel 12:1–4
+
+Now ingested: *the poor man had nothing, except one little ewe lamb, which he had bought and raised* (12:3). *Rāš*,
+*poor*, in the WLC files checked occurs elsewhere only at 1 Samuel 18:23, where David called himself *a poor man, and
+little known*; the man who said it is now the rich man of the story. The rich man's sin is that he *had no pity* (12:6).
+See [[Nathan's Parable]]. Source: stored WEB 1 Samuel 18:23; 2 Samuel 12:1–6. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:1–4; *the poor man had nothing, except one little ewe lamb*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 13; *lame in both his feet*, seated at the king's table.
 - [[David Takes Jerusalem]] — 2 Samuel 5:6, 8; *the blind and the lame*, the Jebusites' boast, David's order, and the saying *can't come into the house*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; Mephibosheth, *lame in his feet* from the age of five.

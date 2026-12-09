@@ -13,7 +13,8 @@ tags: [connection]
   [[Joseph in Potiphar's House]]
 - **Genesis 42:22; 44:16** — Reuben's *"don't sin against the child"*, and Judah's *"God has found out
   the iniquity of your servants"* *(not yet ingested)*
-- **2 Samuel 12:13** — *"I have sinned **against Yahweh**"*, David's four words to Nathan
+- [[Nathan's Parable]] — **2 Samuel 12:13** — *"I have sinned **against Yahweh**"*, David's words to Nathan (two in
+  Hebrew; see the correction below)
 - **Psalm 51:4** — *"**Against you, and you only, have I sinned**, and done that which is evil in your
   sight"*
 - **Exodus 20:14** — the commandment neither Joseph nor Abimelech had
@@ -110,6 +111,18 @@ immorality"* (1 Corinthians 6:18) is the verb of Genesis 39:12; *"your body is a
 Spirit"* (6:19) is the argument of 39:9 relocated. **Neither passage mentions Joseph.** Stephen's summary
 in Acts 7:9–10 skips the episode entirely: *"God was with him, and delivered him out of all his
 afflictions"* — **which is the narrator's sentence from 39:2, not Joseph's from 39:9.**
+
+### 2 Samuel 12:13 now ingested — and a correction
+
+Ingested as [[Nathan's Parable]]. **Correction:** this page called David's confession *four words*. In the WLC it is two,
+*ḥāṭāʾṯî la-YHWH* (morphhb tags *la-YHWH* as one word with its preposition); the English *I have sinned against Yahweh*
+has five. The point stands that it is short and carries no request. The claim that it is *the shortest confession by a
+king in the Hebrew Bible* rests on recall and is not checked; Saul's *ḥāṭāʾṯî* alone at 1 Samuel 26:21 is one word, though
+it is followed at once by a request. The comparison with Saul is now written out at
+[[I Have Sinned - Saul to Samuel and David to Nathan]]. Nathan's charge before the confession has the phrase of Psalm
+51:4: *to do that which is evil in his sight* (12:9), and Psalm 51:4, checked at bible-api.com (WEB, 2026-12-09), reads
+*Against you, and you only, I have sinned, and done that which is evil in your sight*. Source: stored WEB 2 Samuel
+12:9–13. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

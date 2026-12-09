@@ -13,7 +13,7 @@ tags: [connection]
 - [[David and Bathsheba]] — **2 Samuel 11:14–17** — *In the morning, David wrote a letter to Joab, and sent it by the hand
   of Uriah. He wrote in the letter, saying, "Send Uriah to the forefront of the hottest battle, and retreat from him,
   that he may be struck, and die."* … *and Uriah the Hittite died also.* Stored WEB.
-- **2 Samuel 12:9** *(not yet ingested; stored WEB)* — *You have struck Uriah the Hittite with the sword, and have taken
+- [[Nathan's Parable]] — **2 Samuel 12:9** — *You have struck Uriah the Hittite with the sword, and have taken
   his wife to be your wife, and have slain him with the sword of the children of Ammon.*
 
 ## Analysis
@@ -36,6 +36,12 @@ recurs in both: the Philistines' hand on David, and David's letter in Uriah's.
 
 **The cost.** Joab does not follow the letter's method: he sets Uriah *where he knew that valiant men were* (11:16), and
 *some of the people fell, even of David's servants* (11:17). The plan against one man is paid for with several.
+
+### 2 Samuel 12:9 now ingested
+
+In [[Nathan's Parable]] the letter's passive, *that he may be struck* (*wənikkâ*, 11:15), becomes Nathan's active
+second person, *you struck* (*hikkîṯā*, 12:9, WLC). The verse names both hands, David's and Ammon's sword. Source: stored
+WEB 2 Samuel 11:15; 12:9. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

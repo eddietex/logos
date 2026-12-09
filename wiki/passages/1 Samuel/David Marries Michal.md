@@ -255,7 +255,8 @@ is the plan David will carry out against Uriah (2 Samuel 11:14–17, now stored 
   [[I Will Be With You - The Promise of Presence]]
 - 1 Samuel 19:11–17 — Michal saves David — [[Michal Helps David Escape]]
 - 1 Samuel 25:44 ([[David, Nabal, and Abigail]]); 2 Samuel 3:13–16; 6:16–23 (not yet ingested) — Michal after the marriage
-- 2 Samuel 12:1–4 — *the poor man* of Nathan's parable (not yet ingested)
+- [[Nathan's Parable]] (2 Samuel 12:1–4) — *the poor man* of Nathan's parable; the king who once called himself poor is
+  the rich man of the story
 - 2 Samuel 21:8 — Adriel's sons, and the Merab/Michal reading (not yet ingested)
 - [[David's Prayer Before Yahweh]] (2 Samuel 7:18) — *Who am I, Lord Yahweh, and what is my house*
 - [[David and Bathsheba]] (2 Samuel 11:14–17) — the plan *by the hand of* the enemy, made by David against Uriah —

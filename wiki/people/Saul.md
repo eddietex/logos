@@ -749,6 +749,17 @@ noticed David's empty seat (1 Samuel 20:25–29). Saul had made David swear *tha
 me* (24:21); chapter 9 cites Jonathan, not that oath. See [[David's Kindness to Mephibosheth]]. Source: stored WEB
 1 Samuel 20:25–29; 22:7; 24:21; 2 Samuel 9:1–13.
 
+### *Out of the hand of Saul* — 2 Samuel 12:7–8, 13
+
+Nathan's oracle names him among Yahweh's gifts to David: *I delivered you out of the hand of Saul. I gave you your
+master's house, and your master's wives into your bosom* (12:7–8). The text names one wife of Saul, *Ahinoam the daughter
+of Ahimaaz* (1 Samuel 14:50), and one concubine, Rizpah (2 Samuel 3:7), and does not narrate David taking either. Two
+of Saul's words return in the chapter. *Your neighbor*, to whom Yahweh will give David's wives (12:11), is the word of
+Samuel's *has given it to a neighbor of yours who is better than you* (1 Samuel 15:28). And David's *I have sinned
+against Yahweh* (12:13) is Saul's *ḥāṭāʾṯî* (15:24, 30; 26:21), without Saul's reason and without his request to be
+honored. See [[Nathan's Parable]] and [[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 1
+Samuel 14:50; 15:24–30; 26:21; 2 Samuel 3:7; 12:7–13. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -857,6 +868,9 @@ me* (24:21); chapter 9 cites Jonathan, not that oath. See [[David's Kindness to 
   [[David's Kindness to Mephibosheth]].
 
 ## Appears in
+- [[Nathan's Parable]] — 2 Samuel 12:7–8; *I delivered you out of the hand of Saul*; *your master's house, and your
+  master's wives*.
+- [[I Have Sinned - Saul to Samuel and David to Nathan]]
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–3, 7, 9; *any who is left of Saul's house*; *all the land of Saul
   your father*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:15; *as I took it from Saul, whom I put away before you*.

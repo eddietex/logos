@@ -61,6 +61,15 @@ in the WLC of 1 Samuel only at 15:27 and in chapter 24; it is also the *corner* 
 3:9) and the *wings* under which she came to take refuge (Ruth 2:12). See [[David Spares Saul at En Gedi]] and
 [[Under His Wings - Ruth 2.12, 3.9, and the Refuge of the Psalms]]. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Your neighbor* again — 2 Samuel 12:11
+
+Samuel's word for David when the kingdom was torn from Saul, *has given it to a neighbor of yours who is better than you*
+(*lərēʿăḵā*, 1 Samuel 15:28), and at Endor *to your neighbor, to David* (28:17), is used against David in Nathan's oracle:
+*I will take your wives before your eyes, and give them to your neighbor* (*wənāṯattî lərēʿeyḵā*, 2 Samuel 12:11, WLC).
+The same verb, *nāṯan*, and the same noun. The neighbor is unnamed until Absalom on the roof (16:22). Nathan does not
+cite Samuel. See [[Nathan's Parable]]. Source: stored WEB 1 Samuel 15:28; 28:17; 2 Samuel 12:11; 16:22. Hebrew WLC,
+2026-12-09.
+
 ## Significance
 
 - The kingdom passes in 1 Samuel by a garment before it passes by a battle. Saul's last scene with Samuel alive

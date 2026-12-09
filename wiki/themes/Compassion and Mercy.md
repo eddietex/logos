@@ -492,7 +492,15 @@ the sparing is selective: the people were destroyed, and the king and the best a
 sacrifice*. The text does not present it as mercy, and the wiki does not read it as mercy. See
 [[Saul Rejected over Amalek]]. Source: stored WEB Exodus 2:6; 1 Samuel 15:3, 8–9, 15. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### *He spared … he had no pity* — 2 Samuel 12:4, 6
+
+One verb, *ḥāmal*, carries the rich man's two choices: *he spared to take of his own flock* (*wayyaḥmōl*, 12:4) and he
+*had no pity* (*lōʾ-ḥāmāl*, 12:6) on the poor man (WLC). It is the verb of Saul at Amalek, who *spared Agag, and the best
+of the sheep, of the cattle* (1 Samuel 15:9). Pity spent on one's own flock is the parable's picture of its absence. See
+[[Nathan's Parable]]. Source: stored WEB 1 Samuel 15:3, 9; 2 Samuel 12:4–6. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:4, 6; *he spared … he had no pity*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:11–12; the abandoned Egyptian fed before he is questioned.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:10, 19; *but I spared you*, the one unnegated *ḥûs* in the files checked.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:3, 9, 15; *ḥāmal*, commanded not to spare, and sparing the king and the best.

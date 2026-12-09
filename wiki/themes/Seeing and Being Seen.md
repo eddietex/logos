@@ -562,7 +562,17 @@ Yahweh* (11:27). The king who looked from the roof is seen. See [[David and Bath
 [[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]]. Source: stored WEB 2 Samuel 11:2,
 25, 27. Hebrew WLC, 2026-12-09.
 
+### *Before your eyes … in the sight of this sun* — 2 Samuel 12:9–12
+
+Nathan's oracle continues chapter 11's language of eyes. *To do that which is evil in his sight* (12:9; the margin reads
+*in my eyes*); *I will take your wives before your eyes* (*ləʿênêḵā*) … *in the sight of this sun* (*ləʿênê haššemeš
+hazzōʾṯ*, 12:11, WLC). David saw from the roof and acted in secret; what is done to him will be seen *before all Israel,
+and before the sun* (12:12), and on the roof (16:22). See [[Nathan's Parable]] and
+[[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]]. Source: stored WEB 2 Samuel 11:2; 12:9–12; 16:22.
+Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:9–12; *before your eyes … in the sight of this sun*.
 - [[David and Bathsheba]] — 2 Samuel 11:2, 25, 27; seen from the roof; *evil in the eyes of Yahweh*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–22; Michal *looked out through the window, and saw*; *in the eyes of the servants of his
   servants*; *worthless in my own sight*.

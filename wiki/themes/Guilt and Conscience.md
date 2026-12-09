@@ -271,7 +271,17 @@ who breaks such an oath unknowing. The people's verdict is not about guilt at al
 (14:45). See [[Saul's Rash Oath]] and [[Sinning Unwittingly - Integrity, Ignorance, and Guilt]]. Source: stored WEB
 Leviticus 5:4; 1 Samuel 14:24–45.
 
+### The judge who condemns himself — 2 Samuel 12:5–7, 13
+
+David hears Nathan's case and gives judgment before he knows it is his own: *As Yahweh lives, the man who has done this
+deserves to die!* (12:5). His anger at the rich man is the evidence against him. *You are the man* (12:7) needs no
+argument after that, and David offers none: *I have sinned against Yahweh* (12:13). At En Gedi *David's heart struck
+him* for a corner of cloth (1 Samuel 24:5); after Uriah his conscience needed a prophet and a story. See
+[[Nathan's Parable]] and [[You Are the Man - Parables That Make the Hearer Judge]]. Source: stored WEB 1 Samuel 24:5;
+2 Samuel 12:5–13.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:5–7, 13; the verdict given on himself; *I have sinned against Yahweh*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:24, 31; *On me, my lord, on me be the blame!*; *no grief to you, nor
   offense of heart*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:5; *David's heart struck him*, over the cut skirt.

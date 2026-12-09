@@ -8,7 +8,7 @@ tags: [person]
 ## Overview
 
 The prophet at David's court in Jerusalem, who brings Yahweh's promise of a house (2 Samuel 7), the parable of the poor
-man's lamb (12:1–15), and the name Jedidiah for Solomon (12:25), and who arranges Solomon's accession (1 Kings 1). The
+man's lamb (12:1–15a), and the name Jedidiah for Solomon (12:25), and who arranges Solomon's accession (1 Kings 1). The
 page is qualified against [[Nathan (son of David)]], born in Jerusalem (5:14), following [[Gad (prophet)]].
 
 ### *Do all that is in your heart* — 2 Samuel 7:1–17
@@ -29,10 +29,29 @@ seven verses.
 See [[Yahweh's Covenant with David]] and [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]. Source:
 stored WEB 1 Samuel 10:7; 14:7; 2 Samuel 7:1–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *You are the man* — 2 Samuel 12:1–15a
+
+*Yahweh sent Nathan to David* (12:1). In chapter 7 the king spoke to him first; this time Yahweh sends him, after
+[[Bathsheba]] and [[Uriah the Hittite]] and the narrator's *the thing that David had done displeased Yahweh* (11:27). He
+comes with a case, not an oracle: two men in one city, a rich man who spares his own flocks and takes the poor man's
+one ewe lamb for a traveler (12:1–4). He lets David give judgment, *As Yahweh lives, the man who has done this deserves
+to die … He must restore the lamb fourfold* (12:5–6), and then says two Hebrew words, *ʾattâ hāʾîš*, *You are the man*
+(12:7, WLC). He does not decode the parable's lamb, poor man, or traveler; he goes straight to *Thus says Yahweh*.
+
+The oracle he delivers has two parts, each opened with *This is what Yahweh says* (12:7, 11): what Yahweh gave and what
+David took, ending *the sword will never depart from your house*; and the evil from David's own house, his wives given
+*to your neighbor … before all Israel, and before the sun* (12:7–12). When David answers *I have sinned against Yahweh*,
+Nathan answers in the same verse, *Yahweh also has put away your sin. You will not die*, and adds the death of the child
+(12:13–14). Then *Nathan departed to his house* (12:15a). In chapter 7 his own first word was corrected by Yahweh's that
+night; here nothing he says is his own except the story and the two words that apply it.
+
+See [[Nathan's Parable]], [[You Are the Man - Parables That Make the Hearer Judge]], and
+[[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 2 Samuel 7:2; 11:27; 12:1–15a. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
+
 ### What is still ahead
 
-He is sent to David after [[Bathsheba]] and [[Uriah the Hittite]] with the parable of the rich man and the poor man's lamb, and says *You
-are the man* (2 Samuel 12:1–15, stored WEB; not yet ingested). Yahweh sends word *by the hand of Nathan the prophet* to
+Yahweh sends word *by the hand of Nathan the prophet* to
 name Bathsheba's second son *Jedidiah* (12:25). With Bathsheba he secures the throne for Solomon against Adonijah, and
 anoints him with Zadok (1 Kings 1:11–45, recalled, not checked). Chronicles cites *the history of Nathan the prophet*
 among the records of David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), and credits him with Gad for the Levite
@@ -44,7 +63,8 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 
 - Tells the king *Go, do all that is in your heart*; given Yahweh's word that night; delivers the promise of a house —
   2 Samuel 7:1–17, [[Yahweh's Covenant with David]].
-- The parable of the lamb; *You are the man* — 2 Samuel 12:1–15 *(not yet ingested)*
+- Sent to David with the parable of the poor man's lamb; *You are the man*; the sentence of the sword; *Yahweh also has
+  put away your sin* — 2 Samuel 12:1–15a, [[Nathan's Parable]].
 - Names Solomon *Jedidiah* — 2 Samuel 12:25 *(not yet ingested)*
 - Secures Solomon's accession — 1 Kings 1 *(not yet ingested)*
 
@@ -53,6 +73,11 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:2–4, 17; *Nathan the prophet*; *Go, do all that is in your heart; for
   Yahweh is with you*; the night word; *according to all this vision*.
 - [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]
+- [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan to David*; the rich man and the poor man's lamb; *You are
+  the man*; *Yahweh also has put away your sin*.
+- [[You Are the Man - Parables That Make the Hearer Judge]]
+- [[I Have Sinned - Saul to Samuel and David to Nathan]]
+- [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
 
 ## Related people
 
@@ -67,3 +92,6 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Prophecy and Vision]] — a prophet's own answer reversed by Yahweh's word the same night
 - [[Covenant]] — the bearer of the promise later called the covenant with David
 - [[The Dwelling of God]] — *Should you build me a house for me to dwell in?*
+- [[Parables]] — the poor man's lamb, and *You are the man* (12:1–7)
+- [[Judgment]] — the sentence of the sword on David's house (12:10–12)
+- [[Forgiveness]] — *Yahweh also has put away your sin* (12:13)

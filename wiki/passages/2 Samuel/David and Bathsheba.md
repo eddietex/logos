@@ -333,7 +333,8 @@ David's own house.
 - [[No Ransom for the Adulterer - Proverbs 6.29-35, Leviticus 20.10, and Deuteronomy 22.22]] — the law not cited
 - [[Lying with the Father's Concubine - A Claim on the Succession]] — the roof again (16:22)
 - [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]] — *her who had been Uriah's wife*
-- 2 Samuel 12:1–25 *(not yet ingested)* — Nathan's parable; the child
+- [[Nathan's Parable]] (2 Samuel 12:1–15a) — *You are the man*; *Yahweh sent Nathan*
+- 2 Samuel 12:15b–25 *(not yet ingested)* — the child
 - 2 Samuel 12:26–31 *(not yet ingested)* — Rabbah taken
 - 2 Samuel 23:34, 39 *(not yet ingested)* — Eliam the son of Ahithophel; *Uriah the Hittite: thirty-seven in all*
 - Psalm 51 *(not yet ingested)* — titled *when Nathan the prophet came to him, after he had gone in to Bathsheba*

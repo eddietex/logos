@@ -305,7 +305,14 @@ same table for Barzillai's sons (1 Kings 2:7, WEB checked). See [[David's Kindne
 [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Samuel
 20:25–29; 2 Samuel 9:7–13.
 
+### A guest fed with a stolen lamb — 2 Samuel 12:4
+
+Now ingested: the traveler is named three ways, *hēleḵ*, *ʾōrēaḥ*, and *the man who had come to him* (12:4, WLC), and
+the duty to feed him is what sets the rich man's theft in motion. The parable does not decode the guest. See
+[[Nathan's Parable]]. Source: stored WEB 2 Samuel 12:4. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:4; a traveler fed with the poor man's lamb.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:7–13; *You will eat bread at my table continually*; *like one of the king's sons*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:20–21; David makes Abner and his twenty men a feast and sends him away in peace.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:21–25; the medium offers *a morsel of bread*, urges the collapsed king

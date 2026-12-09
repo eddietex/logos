@@ -35,10 +35,19 @@ what the king had done, is one of the king-oaths gathered on
 [[By the Life of Pharaoh - Oaths Sworn by a King]]. The plan that kills him is Saul's plan for David; see
 [[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]. See [[David and Bathsheba]].
 
+### *You have struck Uriah the Hittite* — 2 Samuel 12:9–10
+
+Nathan names him twice, both times with his designation: *You have struck Uriah the Hittite with the sword, and have
+taken his wife to be your wife, and have slain him with the sword of the children of Ammon* (12:9), and *have taken
+Uriah the Hittite's wife to be your wife* (12:10). David's letter had the passive, *that he may be struck* (11:15);
+Nathan has the active, *you struck*. The parable's poor man, whose lamb *ate of his own food, drank of his own cup, and
+lay in his bosom* (12:3), is given the three verbs of Uriah's refusal, *to eat and to drink, and to lie with my wife*
+(11:11). Nathan does not decode the poor man. See [[Nathan's Parable]] and
+[[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]].
+
 ### Ahead (not yet ingested)
 
-Nathan: *You have struck Uriah the Hittite with the sword, and have taken his wife to be your wife, and have slain him
-with the sword of the children of Ammon* (12:9, stored WEB). Among the thirty-seven mighty men (23:39). In Matthew 1:6 his
+Among the thirty-seven mighty men (23:39). In Matthew 1:6 his
 name stands in Jesus' genealogy for Bathsheba's (recalled, not checked).
 
 Sources: stored WEB 2 Samuel 11:1–27; 12:9–10; 23:34, 39; 1 Samuel 26:6; Deuteronomy 23:9–14. Hebrew WLC (OpenScriptures
@@ -53,10 +62,13 @@ morphhb), 2026-12-09.
 - Placed where the valiant men are; dies at the wall of Rabbah — 11:16–17
 - His death reported as the answer to the king's anger — 11:21, 24
 - Mourned by his wife — 11:26
+- Named in Nathan's charge: *You have struck Uriah the Hittite with the sword* — 12:9–10
 
 ## Appears in
 - [[David and Bathsheba]] — 2 Samuel 11:3, 6–17, 21, 24, 26; refuses to go down; carries his own death warrant; killed
   at Rabbah.
+- [[Nathan's Parable]] — 2 Samuel 12:9–10; *You have struck Uriah the Hittite with the sword … with the sword of the
+  children of Ammon*.
 
 ## Related people
 - [[Bathsheba]] — his wife (11:3, 26)

@@ -1088,7 +1088,15 @@ lingers in me* (*kî-ḵol-ʿôḏ napšî bî*, *all my life is still in me*, 1
 [[David Hears of Saul's Death]] and [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored
 WEB 1 Samuel 31:4–5; 2 Samuel 1:9–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Deserves to die … You will not die … will surely die* — 2 Samuel 12:5, 13–14
+
+Three sentences of death in ten verses. David's on the rich man, *ben-māweṯ*, *a son of death* (12:5); Nathan's to David,
+*lōʾ ṯāmûṯ*, *you will not die* (12:13); and Nathan's on the child, *môṯ yāmûṯ*, *will surely die* (12:14, WLC). The man
+who pronounced death is spared it, and the child who did nothing is not. See [[Nathan's Parable]]. Source: stored WEB
+2 Samuel 12:5–14. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:5, 13–14; *deserves to die*; *You will not die*; *the child … will surely die*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:9–10, 16; *my life lingers in me*; the Amalekite's claimed killing judged as one.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 13–15, 19–21; Samuel's death recalled; *ʾĕlōhîm* coming up out of
   the earth; *Why have you disturbed me?*; *tomorrow you and your sons will be with me*; *I have put my life in my

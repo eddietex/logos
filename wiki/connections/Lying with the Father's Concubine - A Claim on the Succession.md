@@ -22,7 +22,7 @@ tags: [connection]
 - **2 Samuel 16:21–22** — Ahithophel's counsel to **Absalom**: *"Go in to your father's concubines …
   then the hands of all who are with you will be strong"*, performed *"on the roof, in the sight of
   all Israel."*
-- **2 Samuel 12:11–12** — Nathan's oracle, which that roof fulfils: *"I will take your wives before
+- [[Nathan's Parable]] — **2 Samuel 12:11–12** — Nathan's oracle, which that roof fulfils: *"I will take your wives before
   your eyes, and give them to your neighbour … before all Israel, and before the sun."*
 - **1 Kings 2:13–25** — **Adonijah** asks for Abishag, and Solomon reads the request as a coup: *"Ask
   for him the kingdom also"*, and has him killed the same day.
@@ -144,6 +144,15 @@ table gives the act: both men speak as if a claim on the house were at stake. Ri
 her watch over her sons' bodies moves David to bury Saul (stored WEB; not yet ingested).
 
 Source: stored WEB 2 Samuel 3:7–11; 16:21–22; 21:8–11. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 2 Samuel 12:8, 11–12 now ingested
+
+Ingested as [[Nathan's Parable]]. Two details bear on this page. Yahweh says he gave David *your master's wives into
+your bosom* (12:8), a claim on Saul's household that the narrative never shows being made; and the sentence on David
+uses *ləʿênê*, *before the eyes of*, which 16:22 repeats, *in the sight of all Israel*. The oracle names no man; *your
+neighbor* (12:11) is the word that gave Saul's kingdom to David (1 Samuel 15:28). See
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 1 Samuel 15:28; 2 Samuel 12:8,
+11–12; 16:22. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

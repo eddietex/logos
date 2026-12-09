@@ -55,6 +55,16 @@ covenant, and Psalm 89:3, 35 and 132:11 call it an oath. Isaiah 55:3 offers *an 
 sure mercies of David*, *ḥasdê dāwiḏ hanneʾĕmānîm* (WLC): the *ḥesed* of 2 Samuel 7:15 and the *neʾĕmān* of 7:16,
 extended to the people Isaiah addresses.
 
+### The sword *forever* — 2 Samuel 12:10
+
+[[Nathan's Parable]] puts the promise's own words to a second use. *Lōʾ-ṯāsûr ḥereḇ mibbêṯəḵā ʿaḏ-ʿôlām*, *the sword
+will not depart from your house forever* (12:10, WLC), takes *will not depart* from *my loving kindness will not depart
+from him* (7:15) and *forever* from the house, kingdom, and throne (7:13, 16). Nathan does not revoke the promise; the
+house has both, kindness and the sword, *forever*. The rod of 7:14, *if he commits iniquity*, was promised for the son;
+the sentence of 12:10 falls on David's house in his own lifetime. See
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 7:13–16; 12:10. Hebrew
+WLC, 2026-12-09.
+
 ## Significance
 
 The promise to David is the most unconditional royal promise in the ingested text, and the texts that remember it most

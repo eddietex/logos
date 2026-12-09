@@ -43,9 +43,18 @@ brothers. Here the question works — Joab blows the trumpet and stops the slaug
 own king. After Joab carries out David's written order to have Uriah killed under the wall of Rabbah, David sends back
 a shrug: *Don't let this thing displease you, for the sword devours one as well as another* (11:25). Where Abner
 invoked the devouring sword to halt needless death among brothers, David invokes it to wave away a contrived murder.
-In the next chapter Nathan answers with the sword that *will never depart from your house* (12:10, stored WEB), and
+In the next chapter Nathan answers with the sword that *will never depart from your house* (12:10, [[Nathan's Parable]]), and
 by 18:8 — in the civil war raised by David's own son Absalom — the battle spreads so wide that *the forest devoured
 more people that day than the sword devoured*.
+
+### 2 Samuel 12:8–10 now ingested
+
+In [[Nathan's Parable]] the sword appears three times in two verses: David *struck Uriah the Hittite with the sword* and
+*slew him with the sword of the children of Ammon* (12:9), and *the sword will never depart from your house* (12:10).
+David's *kāzōh wəḵāzeh*, *like this and like that* the sword devours (11:25), has its counterpart in Yahweh's
+*kāhēnnâ wəḵāhēnnâ*, *like these and like these*, for the gifts he would have added (12:8, WLC). See
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 11:25; 12:8–10.
+Hebrew WLC, 2026-12-09.
 
 ## Significance
 

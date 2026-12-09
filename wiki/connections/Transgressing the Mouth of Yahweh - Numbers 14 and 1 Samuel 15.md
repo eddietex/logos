@@ -37,6 +37,14 @@ wiki's, and the text gives no sign that 1 Samuel is alluding to Numbers.
 phrase in the negative. The foreign seer says what Israel's generation did not. That contrast is
 drawn by the wiki.
 
+### David's *ḥāṭāʾṯî* — 2 Samuel 12:13
+
+Saul's *I have sinned; for I have transgressed* (*ʿāḇartî*) *the mouth of Yahweh* (1 Samuel 15:24) has a later answer in
+the same two roots. David says *ḥāṭāʾṯî la-YHWH* with no reason added, and Nathan replies *Yahweh also has made your sin
+pass over* (*heʿĕḇîr*, 2 Samuel 12:13, WLC). See [[Nathan's Parable]] and
+[[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 1 Samuel 15:24; 2 Samuel 12:13. Hebrew WLC,
+2026-12-09.
+
 ## Significance
 
 - The phrase is rare and its two narrative uses are both about failed confession.

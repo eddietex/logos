@@ -855,7 +855,17 @@ covers the whole chapter. Psalm 51's title places that psalm here (recalled, not
 [[Sin Against God - Joseph at 39.9 and David at Psalm 51]]. Source: stored WEB 2 Samuel 11:25, 27. Hebrew WLC,
 2026-12-09.
 
+### *I have sinned against Yahweh* — 2 Samuel 12:9–13
+
+Nathan's charge names the sin as contempt: *Why have you despised Yahweh's word, to do that which is evil in his sight?*
+(12:9), and then *because you have despised me* (12:10). The confession is two Hebrew words, *ḥāṭāʾṯî la-YHWH* (12:13,
+WLC), Saul's word (1 Samuel 15:24, 30; 26:21) with nothing after it but the name of the one sinned against. See
+[[Nathan's Parable]], [[I Have Sinned - Saul to Samuel and David to Nathan]], and
+[[Despised the Word of Yahweh - Numbers 15.31 and 2 Samuel 12.9]]. Source: stored WEB 1 Samuel 15:24–30; 2 Samuel
+12:9–13. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
 - [[David and Bathsheba]] — 2 Samuel 11:27; *the thing that David had done displeased Yahweh*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul's third *I have sinned*, paired with *I have
   played the fool, and have erred exceedingly* (*wāʾešgeh*).

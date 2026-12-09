@@ -882,7 +882,32 @@ sent Joab and then went himself (10:7, 17); here he sends and stays. See [[David
 
 Source: stored WEB 2 Samuel 11:1–27; 10:17; 1 Samuel 18:17, 25. Hebrew WLC, 2026-12-09.
 
+### *You are the man* — 2 Samuel 12:1–15a
+
+*Yahweh sent Nathan to David* (12:1). Nathan tells him of a rich man who spared his own flocks and took a poor man's one
+ewe lamb, *like a daughter to him*, to feed a guest, and David judges the case as king: *As Yahweh lives, the man who has
+done this deserves to die! He must restore the lamb fourfold, because he did this thing, and because he had no pity!*
+(12:1–6). The oath and the verdict are his formula from Hachilah, *As Yahweh lives, you are worthy to die* (1 Samuel
+26:16), and the fourfold is the law's for a sheep (Exodus 22:1). The man who once called himself *a poor man, and little
+known* (1 Samuel 18:23) has become the rich man of the story. *You are the man* (12:7).
+
+Yahweh's word through Nathan sets what he was given against what he took: anointed, delivered from Saul, given his
+master's house and wives and the house of Israel and Judah, and offered *many more such things*, he *despised Yahweh's
+word* and struck Uriah *with the sword of the children of Ammon* (12:7–9). The sentence is on his house: *the sword will
+never depart*, evil raised up from it, and his wives given to his neighbor *before all Israel, and before the sun*
+(12:10–12). He answers *I have sinned against Yahweh*, two words with no excuse and no request, where Saul had given a
+reason and asked to be honored (1 Samuel 15:24–30). He is told *Yahweh also has put away your sin. You will not die*,
+and that the child will die (12:13–14). See [[Nathan's Parable]],
+[[I Have Sinned - Saul to Samuel and David to Nathan]],
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]], and
+[[You Are the Man - Parables That Make the Hearer Judge]].
+
+Source: stored WEB 2 Samuel 12:1–15a; 1 Samuel 15:24–30; 18:23; 26:16; Exodus 22:1. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 12:1–15a — judges Nathan's case of the poor man's lamb and is told *You are the man*; sentenced to the sword
+  in his house; confesses *I have sinned against Yahweh*; told *You will not die*, and that the child will die.
+  [[Nathan's Parable]]
 - 2 Samuel 11:1–27 — stays at Jerusalem while Joab besieges Rabbah; takes Bathsheba, Uriah's wife; tries to send Uriah
   home; sends the letter ordering his death; marries the widow; *the thing that David had done displeased Yahweh*.
   [[David and Bathsheba]]
@@ -1006,6 +1031,12 @@ Source: stored WEB 2 Samuel 11:1–27; 10:17; 1 Samuel 18:17, 25. Hebrew WLC, 20
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Nathan's Parable]] — 2 Samuel 12:1–15a; *the man who has done this deserves to die*; *You are the man*; *I have sinned
+  against Yahweh*.
+- [[You Are the Man - Parables That Make the Hearer Judge]]
+- [[I Have Sinned - Saul to Samuel and David to Nathan]]
+- [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
+- [[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]]
 - [[David and Bathsheba]] — 2 Samuel 11:1–27; *But David stayed at Jerusalem*; Bathsheba taken; the letter by the hand of
   Uriah; *Don't let this thing displease you*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; *I will show kindness to Hanun the son of Nahash*; *Wait at Jericho until your
@@ -1108,7 +1139,8 @@ Source: stored WEB 2 Samuel 11:1–27; 10:17; 1 Samuel 18:17, 25. Hebrew WLC, 20
   [[Seraiah (scribe of David)]], and [[Benaiah (son of Jehoiada)]] — his recorder, priests, scribe, and the commander of
   his guard (8:16–18)
 - [[The Pelethites]] — with the Cherethites, his guard (8:18)
-- [[Nathan (prophet)]] — who tells him *Do all that is in your heart*, and then brings Yahweh's word of a house (2 Samuel 7)
+- [[Nathan (prophet)]] — who tells him *Do all that is in your heart*, and then brings Yahweh's word of a house (2 Samuel 7); sent
+  with the parable of the lamb, *You are the man* (12:1–15a)
 - [[Uzzah (son of Abinadab)]] and [[Ahio (son of Abinadab)]] — drive the ark's new cart; Uzzah struck at the threshing
   floor, and David names the place for him (2 Samuel 6:3–8)
 - [[Obed-Edom (the Gittite)]] — into whose house he turns the ark aside, and whom Yahweh blesses (2 Samuel 6:10–11)
@@ -1170,4 +1202,6 @@ Source: stored WEB 2 Samuel 11:1–27; 10:17; 1 Samuel 18:17, 25. Hebrew WLC, 20
 - [[Guilt and Conscience]] — *David's heart struck him* (24:5)
 - [[Righteousness]] — *David executed justice and righteousness for all his people* (2 Samuel 8:15)
 - [[Sexual Sin]] — Bathsheba, *Uriah the Hittite's wife* (2 Samuel 11:2–5)
-- [[Sin]] — *the thing that David had done displeased Yahweh* (2 Samuel 11:27)
+- [[Sin]] — *the thing that David had done displeased Yahweh* (2 Samuel 11:27); *I have sinned against Yahweh* (12:13)
+- [[Forgiveness]] — *Yahweh also has put away your sin. You will not die* (2 Samuel 12:13)
+- [[Judgment]] — *the sword will never depart from your house* (2 Samuel 12:10)

@@ -31603,3 +31603,68 @@ Sources: 2 Samuel 11:1–27 from stored WEB (`raw/bible/2 Samuel.md`). Compariso
 morphhb), files `Gen`, `Exod`, `Lev`, `Deut`, `Judg`, `1Sam`, and `2Sam`, downloaded 2026-12-09; occurrence claims cover
 those files only. Recalled, not checked, and marked so on the pages: the meaning of *Uriah*; the later Uriahs; Psalm 51's
 title and 51:4; Matthew 1:6; 1 Kings 2:19.
+
+## [2026-12-09] ingest | 2 Samuel 12.1-15a — Nathan's Parable
+
+Unattended run (`/ingest auto`). Created [[Nathan's Parable]] (2 Samuel 12:1–15a): *Yahweh sent Nathan to David*; the
+rich man who spared his own flocks and took the poor man's one ewe lamb; David's oath and verdict, *deserves to die …
+restore the lamb fourfold*; *You are the man*; the sentence of the sword on David's house and his wives given to his
+neighbor *before the sun*; *I have sinned against Yahweh*; *Yahweh also has put away your sin. You will not die*; the
+child's death announced. New connections [[You Are the Man - Parables That Make the Hearer Judge]] (form),
+[[I Have Sinned - Saul to Samuel and David to Nathan]] (phrase),
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]] (prophecy → fulfillment), and
+[[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]] (law-and-narrative). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes/people/places); people [[Nathan (prophet)]] (new section replacing the *not yet
+ingested* account; timeline, appears-in, themes), [[David]], [[Bathsheba]], [[Uriah the Hittite]], [[Saul]] (new
+sections), [[Ahinoam (wife of Saul)]] (new section; Rizpah's *recalled, not checked* note replaced), [[Absalom]]
+(timeline, appears-in); place [[Ammon]]; themes [[Parables]], [[Sin]], [[Guilt and Conscience]], [[Forgiveness]],
+[[Judgment]], [[Retribution]], [[Prophecy and Vision]], [[Theft and Restitution]], [[The Poor and the Vulnerable]],
+[[Wealth and Possessions]], [[Compassion and Mercy]], [[Hospitality]], [[Oaths and Vows]], [[Seeing and Being Seen]],
+[[Sexual Sin]], [[Life and Death]] (new sections and key passages; Parables' *already on file* sentence and a
+Jotham comparison corrected while writing); connections
+[[Fourfold Restitution - Exodus 22, Nathan's Parable, and Zacchaeus]],
+[[Despised the Word of Yahweh - Numbers 15.31 and 2 Samuel 12.9]],
+[[Sin Against God - Joseph at 39.9 and David at Psalm 51]] (correction, below),
+[[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]],
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]],
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]],
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]],
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[Transgressing the Mouth of Yahweh - Numbers 14 and 1 Samuel 15]],
+[[Lying with the Father's Concubine - A Claim on the Succession]], and
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]] (new sections; *not yet ingested*
+entries replaced), [[Truly We Are Guilty - The Brothers' Confession and the Gap in Genesis 37]] and
+[[Dinah and Tamar - Two Rapes and Two Avenging Brothers]] (links); passages [[David and Bathsheba]] and
+[[David Marries Michal]] (*not yet ingested* cross-references replaced). Also updated `wiki/books/index.md` (21 / 43),
+People Index A-E (four revised) and N-Z (three revised), `wiki/places/index.md` (one revised), `wiki/themes/index.md`
+(sixteen revised), Connections Index A-C, D-H, I-N, O-S, and T-Z (four new rows, fourteen revised), and `wiki/index.md`.
+Frontmatter totals: 554 passages, 466 people, 653 places, 88 themes, 1071 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 12:1–15a and title stand; the half-verse break falls after *Nathan departed to his
+house*, and *Yahweh struck the child* opens the next pericope. No page yet for Bathsheba's first son, named in 12:14 only
+as *the child … born to you*; his page waits for 12:15b–25, where he is struck and dies. No pages for the parable's
+figures (rich man, poor man, traveler) or for Saul's *wives* as a group. Absalom is linked as the *neighbor* of 12:11
+only because 16:22 names him; the oracle itself names no one, and the pages say so. Four new connections rather than
+folding the confession comparison into [[Sin Against God - Joseph at 39.9 and David at Psalm 51]], because that page is
+about *against God*, not about Saul. Theme sections appended at the end of each theme's *Development across Scripture*,
+as in the last two ingests.
+
+Correction: [[Sin Against God - Joseph at 39.9 and David at Psalm 51]] called 2 Samuel 12:13 *four words*. In the WLC it
+is two (*ḥāṭāʾṯî la-YHWH*); the page now says so in a dated section, and marks its *shortest confession by a king*
+claim as recalled, not checked. Also corrected while writing: a draft claim on
+[[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]] that *sēṯer* occurs in 1 and 2 Samuel only at 12:12 was
+wrong (1 Samuel 19:2; 25:20, both of places).
+
+Recorded, not resolved: whether the lamb *like a daughter* (*kəḇaṯ*) sounds *Bathsheba*; what *your master's wives into
+your bosom* (12:8) refers to; *his eyes* (ketiv) or *my eyes* (qere) at 12:9; *the enemies of Yahweh* (12:14) and the
+scribal-softening explanation; why David does not die when his own verdict, Leviticus 20:10, Exodus 21:12, and Numbers
+15:31 would have him die (the Numbers tension already flagged, now restated); whether David's verdict is a legal ruling
+or an outburst; the rabbinic fourfold in four sons; Psalm 51's heading.
+
+Sources: 2 Samuel 12:1–15a from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel). Psalm 51:1–4, 1 Kings 2:22–25,
+1 Kings 20:35–43, Isaiah 5:1–7, and Matthew 21:40–45 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew
+from the WLC (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`, `Num`, `Deut`, `Judg`, `1Sam`, and `2Sam`, downloaded
+2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the scribal
+explanation of 12:14; the rabbinic fourfold; Psalm 51's heading; the term *juridical parable*; Matthew 21:33–39.

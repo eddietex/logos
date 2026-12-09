@@ -9,7 +9,7 @@ tags: [connection]
 
 - **Numbers 15:31** — *"Because he has despised Yahweh's word, and has broken his commandment, that soul
   shall utterly be cut off"* — [[Offerings in the Land and Sins of Ignorance]]
-- **2 Samuel 12:9–10** — *"Why have you despised Yahweh's word, to do that which is evil in his sight?"*
+- [[Nathan's Parable]] — **2 Samuel 12:9–10** — *"Why have you despised Yahweh's word, to do that which is evil in his sight?"*
   and *"because you have despised me"*
 - **2 Samuel 12:13** — *"Yahweh also has put away your sin. You will not die"*
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:30; *those who despise me will be cursed*
@@ -45,3 +45,8 @@ moves the same way, from *despised Yahweh's word* (2 Samuel 12:9) to *you have d
 both the consequence falls on a *house*: Eli's loses its old men and its priesthood, and David's will not
 be free of the sword. The likeness is a reader's; 2 Samuel does not cite 1 Samuel 2. (WLC, OpenScriptures
 morphhb, 2026-11-17.)
+
+**2 Samuel 12 now ingested** as [[Nathan's Parable]]. The flagged tension stands, and the passage adds two more deaths
+the pardon sets aside: David's own verdict on the rich man, *the man who has done this deserves to die* (12:5), and the
+law's for adultery and murder (Leviticus 20:10; Exodus 21:12). The text gives the pardon and the child's death in
+adjacent verses joined by *gam*, *also* (12:13–14), and no reason. (Stored WEB; Hebrew WLC, 2026-12-09.)

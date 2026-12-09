@@ -142,7 +142,7 @@ character — is uncommon in the Hebrew Bible, which is why the examples stand o
 - **Exodus 2:23–25** discloses that the Israelites had been crying out through years the narrative
   covered in a sentence.
 - **1 Samuel 15** has Saul's *"I have sinned"* arrive only after Samuel refuses to leave.
-- **2 Samuel 12:1–13** withholds nothing factually, but **Nathan's parable forces David to pronounce
+- **2 Samuel 12:1–13** ([[Nathan's Parable]]) withholds nothing factually, but **Nathan's parable forces David to pronounce
   his own sentence before he knows whose it is** — the same manoeuvre Joseph is running in Genesis 42,
   and by the same means: **the guilty party supplies the verdict while believing the case is someone
   else's.**

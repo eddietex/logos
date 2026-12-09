@@ -17,7 +17,7 @@ tags: [connection]
 - **Numbers 14:18** — Moses quoting Exodus 34 back to God: *"forgiving iniquity and disobedience"*
 - **Micah 7:18** — *"Who is a God like you, who pardons iniquity, and passes over the disobedience
   of the remnant of his heritage?"* — *nōśēʾ ʿāwōn wəʿōbēr ʿal-pešaʿ*
-- **2 Samuel 12:13** — Nathan to David: *"Yahweh also has put away your sin"* — *heʿĕbîr*
+- [[Nathan's Parable]] — **2 Samuel 12:13** — Nathan to David: *"Yahweh also has put away your sin"* — *heʿĕbîr*
 - **2 Samuel 24:10** — David: *"please put away the iniquity of your servant"* — *haʿăber-nāʾ
   ʾet-ʿăwōn ʿabdəkā*
 - **Zechariah 3:4** — to the high priest Joshua, with the accuser at his right hand: *"Behold, I
@@ -97,6 +97,14 @@ bible-api.com on 2026-10-24. They do not independently reverify the older Hebrew
 elsewhere on this page.
 
 Exodus 34:1–28 checked in `raw/bible/Exodus.md` (WEB), 2026-10-24.
+
+### 2 Samuel 12:13 now ingested
+
+Ingested as [[Nathan's Parable]]. The verb Nathan uses, *heʿĕḇîr*, *made to pass over*, is the hiphil of the *ʿāḇar*
+Saul used for his sin, *I have transgressed* (*ʿāḇartî*) *the commandment of Yahweh* (1 Samuel 15:24, WLC). Saul's
+transgression was answered with rejection; David's sin is made to pass over. See
+[[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 1 Samuel 15:24; 2 Samuel 12:13. Hebrew WLC,
+2026-12-09.
 
 ## Significance
 

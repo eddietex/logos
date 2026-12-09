@@ -1243,7 +1243,18 @@ of Samuel (13:13–14; 15:23, 26; 28:16–19). See [[The Death of Saul and His S
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 13:13–14;
 15:23, 26; 28:16–19; 31:1–13. 1 Chronicles 10:13–14 checked at bible-api.com (`translation=web`), 2026-11-30.
 
+### The sentence on David's house — 2 Samuel 12:10–14
+
+Yahweh's judgment on David is given in the words of his promise: *the sword will never depart from your house*
+(*lōʾ-ṯāsûr … ʿaḏ-ʿôlām*, 12:10), where *my loving kindness will not depart* and *forever* had been promised (7:15–16);
+*I will raise up evil against you out of your own house* (12:11), with the verb of *I will set up your offspring* (7:12).
+The judgment matches the crime: the sword for the sword, wives for a wife, and *before the sun* for *secretly* (12:9–12).
+See [[Nathan's Parable]], [[The Sword Will Never Depart - Nathan's Sentence on David's House]], and
+[[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]]. Source: stored WEB 2 Samuel 7:12–16; 12:9–14. Hebrew
+WLC, 2026-12-09.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:10–14; *the sword will never depart from your house*; *before all Israel, and before the sun*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:16–19; Yahweh has become Saul's *adversary* (*ʿāreḵā*), confirming the
   Amalek sentence and delivering Israel, Saul, and his sons into the Philistines' hand.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:12, 15; *May Yahweh judge between me and you*; *plead my cause*.

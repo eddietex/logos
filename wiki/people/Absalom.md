@@ -31,12 +31,17 @@ Source: stored WEB 2 Samuel 3:3; 13:23–38; 15:1–12. WEB 1 Kings 15:2; 1 Chro
 
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
+- The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
+  12:11, [[Nathan's Parable]]; carried out at 16:22 *(not yet ingested)*.
 - Kills Amnon and flees to Geshur — 2 Samuel 13 *(not yet ingested)*.
 - Revolts at Hebron; dies in the oak — 2 Samuel 15–18 *(not yet ingested)*.
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *the third, Absalom the son of Maacah the daughter of Talmai king of
   Geshur*.
+- [[Nathan's Parable]] — 2 Samuel 12:11; not named; *give them to your neighbor, and he will lie with your wives in the
+  sight of this sun*, fulfilled by Absalom on the roof (16:22).
+- [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
 
 ## Related people
 - [[David]] — his father

@@ -387,7 +387,17 @@ word to the same prophet, and the text does not fault him. *Ḥizzāyôn*, *visi
 here and in Isaiah 22:1, 5; Chronicles has the common *ḥāzôn* (1 Chronicles 17:15), and Psalm 89 opens its retelling
 with it, *Then you spoke in vision to your saints* (89:19). See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17. Hebrew WLC, 2026-12-01.
 
+### The prophet sent to the king — 2 Samuel 12:1–15a
+
+*Yahweh sent Nathan to David* (12:1). In chapter 7 the king spoke first and Nathan answered from his own judgment before
+Yahweh's word corrected it; here Nathan is sent, and nothing he says is his own except the story and the two words that
+apply it, *You are the man* (12:7). The oracle has two parts, each opened *This is what Yahweh says* (12:7, 11), and its
+sentence will be carried out across chapters 12–18 and 1 Kings 2. See [[Nathan's Parable]],
+[[Nathan (prophet)]], and [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2
+Samuel 7:2–17; 12:1–15a.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:3–4, 17; Nathan's own answer reversed by the night word; *according to all this vision*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15–19; dreams, Urim, and prophets silent; dead Samuel repeats the
   torn-kingdom oracle naming David and foretells Gilboa.

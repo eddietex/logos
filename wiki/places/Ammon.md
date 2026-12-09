@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *The sword of the children of Ammon* — 2 Samuel 12:9
+
+Nathan names Ammon as the instrument of Uriah's death: *You have struck Uriah the Hittite with the sword … and have
+slain him with the sword of the children of Ammon* (12:9). The verse names both hands, David's and Ammon's, as Saul had
+planned to let *the hand of the Philistines* do his killing (1 Samuel 18:17). See [[Nathan's Parable]] and
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]].
+
+Source: stored WEB 2 Samuel 12:9; 1 Samuel 18:17.
+
 ### Ravaged, and Rabbah besieged — 2 Samuel 11:1
 
 *They destroyed the children of Ammon, and besieged Rabbah* (11:1). *Wayyašḥiṯû*, *they ravaged*, is the verb of the
@@ -206,6 +215,7 @@ displaced five chapters before either of them is born.** See
 **Joshua 12:1–24 — the list of kings.** Ammon's border at the Jabbok bounds Sihon's realm (12:2); no Ammonite land is counted among what Israel took. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[Nathan's Parable]] — 2 Samuel 12:9; *the sword of the children of Ammon*.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 17, 23–24; ravaged; Rabbah besieged; its men kill Uriah at the wall.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Hanun shames David's envoys; Ammon hires Aram, and is beaten at its gate.
 - [[David's Victories and Officials]] — 2 Samuel 8:12; *of the children of Ammon*, in the dedicated spoil.

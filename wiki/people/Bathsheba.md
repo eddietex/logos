@@ -33,10 +33,18 @@ one verse. *When the mourning was past, David sent and took her home to his hous
 she became his wife, and bore him a son* (11:27). The next clause is the narrator's verdict on David, not on her. See
 [[David and Bathsheba]].
 
+### Named by her husband in Nathan's oracle — 2 Samuel 12:1–15a
+
+Nathan's oracle does not use her name. She is *his wife* and *Uriah the Hittite's wife* (12:9–10), and the next
+half-verse calls her *Uriah's wife* still (12:15). The parable's lamb, *like a daughter to him* (*kəḇaṯ*, 12:3), is
+never decoded; *baṯ* is the first half of her name, and the wiki records the sound without claiming it is meant. The
+lamb *lay in his bosom*, the word Yahweh uses for *your master's wives into your bosom* (12:8). The oracle charges David
+with taking her (12:9–10) and says nothing about her conduct. The child she bore is the one whose death is announced
+(12:14). See [[Nathan's Parable]].
+
 ### Ahead (not yet ingested)
 
-Nathan's word condemns David for having *taken Uriah the Hittite's wife to be your wife* (12:9–10, stored WEB); her first
-son dies (12:15–23); *David comforted Bathsheba his wife*, and she bears Solomon (12:24, stored WEB). In 1 Kings 1–2 she
+Her first son dies (12:15–23); *David comforted Bathsheba his wife*, and she bears Solomon (12:24, stored WEB). In 1 Kings 1–2 she
 secures Solomon's succession with Nathan and sits at Solomon's right hand (1 Kings 2:19, recalled, as quoted on
 [[Solomon]]).
 
@@ -49,16 +57,19 @@ morphhb), 2026-12-09.
 - Sends word: *I am with child* — 11:5
 - Mourns for Uriah her husband — 11:26
 - Gathered into David's house as his wife; bears a son — 11:27
+- Named in Nathan's charge as *Uriah the Hittite's wife*; her child's death announced — 12:9–10, 14
 
 ## Appears in
 - [[David and Bathsheba]] — 2 Samuel 11:2–5, 26–27; seen, taken, *I am with child*; mourns Uriah; becomes David's wife.
+- [[Nathan's Parable]] — 2 Samuel 12:9–10, 14; not named; *his wife*, *Uriah the Hittite's wife*; *the child … born to
+  you*.
 
 ## Related people
 - [[David]] — who takes her, and later marries her (11:4, 27)
 - [[Uriah the Hittite]] — her husband (11:3, 26)
 - [[Eliam (father of Bathsheba)]] — her father (11:3)
 - [[Solomon]] — her son (12:24)
-- [[Nathan (prophet)]] — who will name her *Uriah the Hittite's wife* to David (12:10), and later act with her for Solomon
+- [[Nathan (prophet)]] — who names her *Uriah the Hittite's wife* to David (12:10), and later acts with her for Solomon
 - [[Rebekah]] — the other woman *very beautiful to look at* (Genesis 24:16)
 
 ## Themes associated

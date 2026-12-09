@@ -392,7 +392,15 @@ failed cover-up. The narrator gives no verdict until 11:27, *the thing that Davi
 [[No Ransom for the Adulterer - Proverbs 6.29-35, Leviticus 20.10, and Deuteronomy 22.22]]. Source: stored WEB 2 Samuel
 11:2–5, 27; Genesis 3:6; 6:2; Leviticus 20:10; Deuteronomy 22:22.
 
+### *He will lie with your wives* — 2 Samuel 12:9–11
+
+Nathan names David's sin with Bathsheba as taking, not lying: *have taken his wife to be your wife* (12:9, 10). The
+sentence answers with *šāḵaḇ*: *he will lie with your wives in the sight of this sun* (12:11). The parable's lamb *lay
+in his bosom* (12:3), and Uriah refused *to lie with my wife* (11:11). See [[Nathan's Parable]] and
+[[Lying with the Father's Concubine - A Claim on the Succession]]. Source: stored WEB 2 Samuel 11:11; 12:3, 9–11.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:9–11; *have taken his wife*; *he will lie with your wives*.
 - [[David and Bathsheba]] — 2 Samuel 11:2–5; David takes Uriah's wife and lies with her.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:22; Eli's sons and the women who served at the door of the Tent of Meeting.
 - [[Ruth at the Threshing Floor]] — Ruth 3:4–14; the language of sex used of a night that narrates only sleep.

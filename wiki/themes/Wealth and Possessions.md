@@ -1024,7 +1024,15 @@ kept as the king's: it is dedicated to Yahweh (8:11). Chronicles says the bronze
 17:17). See [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### *Very many flocks and herds* — 2 Samuel 12:2, 7–8
+
+The rich man of Nathan's story *had very many flocks and herds* (12:2), and spares them. Yahweh's list of what he gave
+David is the king's version: *your master's house, and your master's wives … the house of Israel and of Judah; and if
+that would have been too little, I would have added to you many more such things* (12:8). Wealth is not the charge;
+taking the one thing a poor man had is. See [[Nathan's Parable]]. Source: stored WEB 2 Samuel 12:1–9.
+
 ## Key passages
+- [[Nathan's Parable]] — 2 Samuel 12:2, 8; *very many flocks and herds*; *many more such things*.
 - [[David's Victories and Officials]] — 2 Samuel 8:7–12; gold shields, bronze, silver and gold vessels, all dedicated to Yahweh.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16–31; *David's plunder*; equal shares; gifts to Judah.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:6, 9; Ziklag granted and belonging *to the kings of Judah to
