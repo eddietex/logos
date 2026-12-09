@@ -7,6 +7,19 @@ tags: [place]
 
 ## Overview
 
+### David's refuge from Absalom — 2 Samuel 17:24, 27
+
+*Then David came to Mahanaim* (17:24), *wəḏāwiḏ bāʾ maḥănāymâ* (WLC), and the clause is taken up again three verses
+later, *When David had come to Mahanaim* (17:27), around the notice of Absalom's crossing, his new commander, and his
+camp in Gilead. The town that had been Ishbosheth's seat (2:8) receives the king of the other house; Jacob's place of
+*God's army* (Genesis 32:2) shelters a father fleeing his son. Here [[Shobi]] of Rabbah, [[Machir (son of Ammiel)]] of
+Lo Debar, and [[Barzillai (the Gileadite)]] of Rogelim bring beds, vessels, and food, *for they said, "The people are
+hungry, and weary, and thirsty in the wilderness"* (17:27–29). Barzillai will be remembered as the man who *provided the
+king with sustenance while he stayed at Mahanaim* (19:32, stored WEB; not yet ingested). Israel's camp is pitched in the
+same country (*wayyiḥan*, *encamped*, 17:26), so that there are two camps in Gilead; the text makes no play on the
+name, and the wiki claims none. See [[David at Mahanaim]] and the reading recorded under *Two camps* below. Source:
+stored WEB Genesis 32:2; 2 Samuel 2:8; 17:24–29; 19:32. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### Departure for Gibeon and night retreat — 2 Samuel 2:12, 29
 
 From Mahanaim [[Abner]] and *the servants of Ishbosheth the son of Saul* march west to [[Gibeon]] (2:12). After the
@@ -20,8 +33,8 @@ Source: stored WEB 2 Samuel 2:12, 29.
 *brought him over* (WLC), is the causative of *ʿāḇar*, *cross*: the house of Saul is set up east of the Jordan, after
 the Philistines had taken the abandoned cities on the other side (1 Samuel 31:7). The place Jacob named for *God's
 army*, *two camps* (Genesis 32:2), becomes the capital of one of two kings. The text makes no play on the name. Abner
-returns there after Gibeon (2:29; now ingested, above), and David will take refuge there from Absalom (17:24, 27)
-(stored WEB; not yet ingested). See [[Ishbosheth Made King over Israel]] and [[Ishbosheth]]. Source: stored WEB
+returns there after Gibeon (2:29; now ingested, above), and David takes refuge there from Absalom (17:24, 27;
+now ingested, above). See [[Ishbosheth Made King over Israel]] and [[Ishbosheth]]. Source: stored WEB
 Genesis 32:2; 1 Samuel 31:7; 2 Samuel 2:8, 29; 17:24, 27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ### Levitical cities — Joshua 21:1–42
@@ -58,6 +71,7 @@ assertion of deliberate allusion. See [[The Dance of Mahanaim - Genesis 32.1-2 a
 Source: stored WEB Song of Solomon 6:11–7:9.
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:24, 27; David comes here in flight from Absalom and is fed.
 
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12, 29; Abner marches out from here to Gibeon and retreats back
   through the Arabah, across the Jordan, and through Bithron all night.
@@ -71,6 +85,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; comparison, not a scene location.
 
 ## Related places
+- [[Lo Debar]], [[Rogelim]], and [[Rabbah]] — the towns of the three who bring David provisions here (17:27)
 
 - [[Gilead]] — the highland region Mahanaim sits in
 - [[The Jabbok]] — the river a short distance south, crossed later the same chapter
@@ -84,3 +99,5 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - Abner brings Ishbosheth here across the Jordan and makes him king — 2 Samuel 2:8–9, [[Ishbosheth Made King over Israel]]
 - Abner marches out to Gibeon and returns here after an all-night retreat — 2 Samuel 2:12, 29,
   [[The Battle at the Pool of Gibeon]]
+- David comes here fleeing Absalom; Shobi, Machir, and Barzillai bring provisions — 2 Samuel 17:24–29,
+  [[David at Mahanaim]]

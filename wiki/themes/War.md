@@ -1259,6 +1259,7 @@ head, falling on David *as the dew falls on the ground*, leaving *not so much as
 [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 17:1–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Key passages
+- [[David at Mahanaim]] — 2 Samuel 17:24–26; Absalom's army across the Jordan; Amasa over it; the camp in Gilead.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:1–13; Ahithophel's night strike and Hushai's muster.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; the royal city and the city of waters; David summoned to take the rest; the Ammonite war ended.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 14–25; Rabbah besieged; Uriah placed and killed; *the sword devours one as well as another*.

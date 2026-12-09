@@ -9,6 +9,12 @@ tags: [place]
 
 A Rabbah in Judah's hill country (Joshua 15:60) has its own page, [[Rabbah (Judah)]].
 
+### *Shobi the son of Nahash of Rabbah* — 2 Samuel 17:27
+
+The city David took (12:26–31) sends food to him in flight: *Shobi the son of Nahash of Rabbah of the children of Ammon*
+is first of the three who provision the king at Mahanaim (17:27–29). The text does not say what Shobi's standing in the
+city was. See [[Shobi]] and [[David at Mahanaim]]. Source: stored WEB 2 Samuel 12:26–31; 17:27–29.
+
 ### Taken: *the royal city*, *the city of waters* — 2 Samuel 12:26–31
 
 The siege of 11:1 ends. *Joab fought against Rabbah of the children of Ammon, and took the royal city* (*ʿîr
@@ -61,6 +67,7 @@ verification. It does not say Israel conquered Rabbah.
 Source: stored WEB Deuteronomy 3:1–11.
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:27; Shobi's city.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; *the royal city*, *the city of waters*; taken by Joab and David.
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
 - [[David and Bathsheba]] — 2 Samuel 11:1, 16–25; besieged by Joab; Uriah dies at its wall.
@@ -77,3 +84,4 @@ Source: stored WEB Deuteronomy 3:1–11.
 - Besieged by Joab; Uriah the Hittite and some of David's servants die near its wall — 2 Samuel 11:1, 16–24, [[David and Bathsheba]]
 - Taken by Joab and David; the crown of *their king* set on David's head; its people put to saws and the brick kiln —
   2 Samuel 12:26–31, [[The Capture of Rabbah]]
+- Shobi the son of Nahash comes from here with provisions for David — 2 Samuel 17:27, [[David at Mahanaim]]

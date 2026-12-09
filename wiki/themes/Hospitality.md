@@ -6,6 +6,15 @@ tags: [theme]
 
 ## Definition / overview
 
+### Beds and bread at Mahanaim — 2 Samuel 17:27–29
+
+Three men east of the Jordan — [[Shobi]], an Ammonite of Rabbah; [[Machir (son of Ammiel)]], who had housed Jonathan's
+son; and [[Barzillai (the Gileadite)]] — bring David and his people *beds, basins, earthen vessels*, grain, lentils, honey,
+butter, sheep, and cheese, *for they said, "The people are hungry, and weary, and thirsty in the wilderness"* (17:27–29).
+Unlike Abigail's gift (1 Samuel 25:18) and Ziba's (16:1–4), this one comes with no speech to the king and no request; the
+reason given is the guests' need. See [[David at Mahanaim]] and
+[[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]]. Source: stored WEB 1 Samuel 25:18; 2 Samuel 16:1–4; 17:27–29.
+
 ### A feast for Abner — 2 Samuel 3:20–21
 
 *Abner came to David to Hebron, and twenty men with him. David made Abner and the men who were with him a feast* (3:20;
@@ -330,6 +339,7 @@ it ends in an estate (16:4). See [[Ziba and Shimei]] and
 25:18; 2 Samuel 16:1–4.
 
 ## Key passages
+- [[David at Mahanaim]] — 2 Samuel 17:27–29; beds, vessels, and food for the king and his people, unasked.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–2; provisions for the king in flight.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–29; the shearing feast; *lest we be burdensome to you*; the guest killed
   *when his heart is merry with wine*.

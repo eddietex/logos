@@ -9,8 +9,8 @@ tags: [person]
 
 The Ammonite who besieges Jabesh Gilead at the start of Saul's reign. 1 Samuel 11 calls him only *Nahash the
 Ammonite*, *nāḥāš hāʿammônî* (11:1–2, WLC); Samuel's farewell calls him *Nahash the king of the children of Ammon*
-(12:12, stored WEB). The page is qualified because 2 Samuel 17:25 names a different Nahash, the father of Abigail
-(WEB checked at bible-api.com, 2026-11-18). The name is spelled with the same letters as *nāḥāš*, *serpent*
+(12:12, stored WEB). The page is qualified because 2 Samuel 17:25 names a different Nahash, the father of
+[[Abigail (sister of Zeruiah)]] (WEB checked at bible-api.com, 2026-11-18). The name is spelled with the same letters as *nāḥāš*, *serpent*
 (Genesis 3:1, WLC), though the lexical data gives the proper name its own lemma (5176); the text makes nothing of
 it.
 
@@ -46,8 +46,11 @@ stored WEB; not yet ingested). In the narrative order, the elders asked for a ki
 old and his sons were corrupt, and Nahash first appears after Saul is chosen (10:17–27). The text leaves both
 accounts standing, and so does the wiki.
 
-**Ahead** (not yet ingested): at 2 Samuel 17:27 *Shobi the son of Nahash of Rabbah of the children of Ammon* brings supplies to David (WEB checked at
-bible-api.com, 2026-11-18). Whether Shobi is a son of this Nahash, and so Hanun's brother, the text does not say.
+**At Mahanaim (2 Samuel 17:27).** *Shobi the son of Nahash of Rabbah of the children of Ammon* brings supplies to David
+in flight from Absalom. Whether [[Shobi]] is a son of this Nahash, and so Hanun's brother, the text does not say; if he
+is, a son of the man whose *kindness* David remembered (10:2) brings the king what Hanun refused. Two verses earlier,
+17:25 names *Abigail the daughter of Nahash*; the text identifies that Nahash with neither this king nor Shobi's father.
+See [[David at Mahanaim]].
 
 Source: stored WEB 1 Samuel 8:1–5; 11:1–11; 12:12; Genesis 3:1. 2 Samuel 10:1–2; 17:25–27 checked at
 bible-api.com (WEB), 2026-11-18. Hebrew WLC (OpenScriptures morphhb), 2026-11-18.
@@ -59,12 +62,14 @@ bible-api.com (WEB), 2026-11-18. Hebrew WLC (OpenScriptures morphhb), 2026-11-18
 - Dies; his son Hanun reigns; David cites his *kindness* and sends comforters — 2 Samuel 10:1–2.
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:25, 27; not present; *the son of Nahash* named; kinship not stated.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:12; *Nahash the king of the children of Ammon*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–2; dies; *Hanun the son of Nahash*; *his father showed kindness to me*.
 
 ## Related people
 - [[Hanun (son of Nahash)]] — his son and successor (2 Samuel 10:1–2)
+- [[Shobi]] — *the son of Nahash of Rabbah*; possibly his son, not stated (2 Samuel 17:27)
 - [[David]] — to whom he *showed kindness*, by David's account (10:2)
 - [[Saul]] — who musters Israel against him (11:6–11)
 - [[King of Ammon (of Jephthah's time)]] — the earlier Ammonite king who claimed Gilead (Judges 11:12–28)

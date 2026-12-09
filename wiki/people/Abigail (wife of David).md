@@ -111,6 +111,7 @@ morphhb), 2026-11-30.
   sure house, and becomes David's wife after Nabal's death.
 
 ## Related people
+- [[Abigail (sister of Zeruiah)]] — another woman of the name, mother of Amasa (2 Samuel 17:25)
 - [[Nabal]] — her first husband, whose household she saves from David's sword (25:3, 14–38)
 - [[David]] — whom she restrains from bloodguilt and later marries (25:23–42)
 - [[Ahinoam (of Jezreel)]] — David's other wife taken alongside her (25:43)

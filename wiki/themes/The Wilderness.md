@@ -6,6 +6,12 @@ tags: [theme]
 
 ## Definition / overview
 
+### *Hungry, and weary, and thirsty in the wilderness* — 2 Samuel 17:29
+
+At Mahanaim, a town, the suppliers describe the king's people by the road they came: *in the wilderness* (17:29), the
+way of 15:23, the fords of 15:28 and 17:16, and Ziba's *those who are faint in the wilderness* (16:2). See
+[[David at Mahanaim]] and [[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]]. Source: stored WEB 2 Samuel 15:23, 28; 16:2; 17:16, 29.
+
 ### The wilderness of Ziph, Hachilah before the desert, and a partridge in the mountains — 1 Samuel 26:1–20
 
 [[The Ziphites]] bring Saul back *to the wilderness of Ziph* and [[The Hill of Hachilah]], *which is before the desert*
@@ -309,6 +315,7 @@ again he is fed by those who come out to meet him, as by Abigail (1 Samuel 25:18
 Source: stored WEB 1 Samuel 25:18; 2 Samuel 16:2, 14; 17:29. Hebrew WLC, 2026-12-09.
 
 ## Key passages
+- [[David at Mahanaim]] — 2 Samuel 17:29; *The people are hungry, and weary, and thirsty in the wilderness*.
 - [[Ziba and Shimei]] — 2 Samuel 16:2, 14; *those who are faint in the wilderness*; *came weary*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:23, 28; *toward the way of the wilderness*; *the fords of the wilderness*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–20; the wilderness of Ziph and Hachilah *before the

@@ -803,6 +803,7 @@ the last loyal to David. See [[David Flees Jerusalem]] and [[Ittai (the Gittite)
 1 Samuel 5:8–9; 2 Samuel 15:18–22. Hebrew WLC, 2026-12-09.
 
 ## Key passages
+- [[David at Mahanaim]] — 2 Samuel 17:27; *Shobi the son of Nahash of Rabbah of the children of Ammon* feeds the king.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18–22; Ittai, *a foreigner, and also an exile*, and six hundred men of Gath.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Ammon refuses David's kindness and hires Aram; Aram makes peace and withdraws.

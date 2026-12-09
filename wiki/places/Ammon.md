@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### An Ammonite feeds the king — 2 Samuel 17:27–29
+
+*Shobi the son of Nahash of Rabbah of the children of Ammon* brings beds, vessels, and food to David at Mahanaim (17:27–29).
+Ten chapters earlier Ammon shamed David's comforters and hired Aram against him (10:1–6), and five chapters earlier
+Rabbah fell and its people were put *under saws, under iron picks, under axes of iron* (12:26–31). The text gives no reason for the gift and no comment on it.
+See [[Shobi]] and [[David at Mahanaim]]. Source: stored WEB 2 Samuel 10:1–6; 12:26–31; 17:27–29.
+
 ### Rabbah taken, and *all the cities of the children of Ammon* — 2 Samuel 12:26–31
 
 The war that Hanun's insult began (10:4–6) ends at Rabbah. Joab takes *the royal city* and *the city of waters*; David
@@ -232,6 +239,7 @@ displaced five chapters before either of them is born.** See
 **Joshua 12:1–24 — the list of kings.** Ammon's border at the Jabbok bounds Sihon's realm (12:2); no Ammonite land is counted among what Israel took. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:27; *Rabbah of the children of Ammon*, Shobi's city.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.
 - [[Nathan's Parable]] — 2 Samuel 12:9; *the sword of the children of Ammon*.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 17, 23–24; ravaged; Rabbah besieged; its men kill Uriah at the wall.

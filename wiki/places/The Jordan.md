@@ -7,6 +7,12 @@ tags: [place]
 
 ## Overview
 
+### *Absalom passed over the Jordan* — 2 Samuel 17:22, 24
+
+David's people cross in the night, *there lacked not one* (17:22), and Absalom follows, *he and all the men of Israel
+with him* (17:24): the river David put between himself and his son is crossed by both within three verses. See
+[[The Counsel of Ahithophel and Hushai]] and [[David at Mahanaim]]. Source: stored WEB 2 Samuel 17:22–24.
+
 ### David crosses to Helam — 2 Samuel 10:17
 
 *He gathered all Israel together, passed over the Jordan, and came to Helam* (10:17). Abner crossed westward by night in
@@ -421,6 +427,7 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 
 ## Appears in
 
+- [[David at Mahanaim]] — 2 Samuel 17:24; *Absalom passed over the Jordan, he and all the men of Israel with him*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:16, 21–22; *pass quickly over the water*; *there lacked not one of them who had
   not gone over the Jordan*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:17; David *passed over the Jordan* to Helam.

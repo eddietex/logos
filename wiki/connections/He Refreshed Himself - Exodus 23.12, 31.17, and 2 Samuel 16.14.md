@@ -35,7 +35,8 @@ intended one. It records that the only other uses of the verb are the Sabbath's.
 
 **Weary.** The king and the people arrive *ʿăyēp̄îm*, *weary* (16:14), as Ziba had foreseen when he brought wine *that
 those who are faint (hayyāʿēp̄) in the wilderness may drink* (16:2), and as the suppliers at Mahanaim will say: *The people
-are hungry, and weary, and thirsty in the wilderness* (17:29, stored WEB).
+are hungry, and weary, and thirsty in the wilderness* (17:29, stored WEB; [[David at Mahanaim]]). See
+[[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]].
 
 ## Significance
 

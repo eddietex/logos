@@ -1154,6 +1154,7 @@ Hebron (5:3), approve it (17:4). Hushai's treats it as a people, *all Israel …
 2 Samuel 5:3; 16:16; 17:1–11. WEB 1 Kings 1:39 checked, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Key passages
+- [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16; 17:2–4, 11; *Long live the king!*; *I will strike the king only*.
 - [[Ziba and Shimei]] — 2 Samuel 16:3, 8; *the kingdom of my father*; *the kingdom into the hand of Absalom your son*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:13–19; *whatever my lord the king chooses*; the king goes out on foot; *stay with the king*.

@@ -1092,7 +1092,22 @@ the Jordan* (17:21–22), the word of Ziklag, *nothing lacking* (1 Samuel 30:19)
 
 Source: stored WEB 1 Samuel 22:2; 30:19; 2 Samuel 11:2; 12:11–12; 15:16, 31, 34; 16:15–17:22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *For David, and for the people who were with him, to eat* — 2 Samuel 17:24–29
+
+He comes to [[Mahanaim]], where Abner had made Saul's son king (2:8), and Absalom crosses the Jordan after him with all
+Israel (17:24). His son copies his court: Amasa, the son of one of David's sisters by Chronicles, *over the army instead
+of Joab* (17:25; 8:16). At Mahanaim he says nothing and is given everything: [[Shobi]] of Rabbah, the Ammonite city he
+took (12:26–31), [[Machir (son of Ammiel)]], who had kept Jonathan's son (9:4–5), and [[Barzillai (the Gileadite)]] bring
+beds, vessels, and food *for David, and for the people who were with him, to eat*, *for they said, "The people are
+hungry, and weary, and thirsty in the wilderness"* (17:27–29). As at Nabal's (1 Samuel 25:18) and on the Mount of
+Olives (16:1), he is fed by others in flight; this time no one asks him for anything. See [[David at Mahanaim]] and
+[[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]].
+
+Source: stored WEB 1 Samuel 25:18; 2 Samuel 2:8; 8:16; 9:4–5; 12:26–31; 16:1; 17:24–29. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 17:24–29 — comes to Mahanaim; Absalom crosses the Jordan after him; fed by Shobi, Machir, and Barzillai,
+  *The people are hungry, and weary, and thirsty in the wilderness*. [[David at Mahanaim]]
 - 2 Samuel 16:15–17:22 — his concubines taken on his roof; Ahithophel's plan to strike him alone defeated by Hushai's;
   warned by the priests' sons, crosses the Jordan by morning with not one lacking. [[The Counsel of Ahithophel and Hushai]]
 - 2 Samuel 16:1–14 — gives Ziba Mephibosheth's estate on his report; cursed and stoned by Shimei at Bahurim; refuses
@@ -1241,6 +1256,8 @@ Source: stored WEB 1 Samuel 22:2; 30:19; 2 Samuel 11:2; 12:11–12; 15:16, 31, 3
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:24, 27–29; comes to Mahanaim; *for David, and for the people who were with him,
+  to eat*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; 17:1–3, 8–12, 16, 21–22; the concubines; *I will strike the king
   only*; *a man of war*; *there lacked not one*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–14; *all that belongs to Mephibosheth is yours*; *you man of blood*; *Leave him

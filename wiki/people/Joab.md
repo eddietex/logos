@@ -13,6 +13,15 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### *Instead of Joab* — 2 Samuel 17:25
+
+Named, but not present: *Absalom set Amasa over the army instead of Joab* (17:25), *taḥaṯ yôʾāḇ ʿal-haṣṣāḇāʾ* (WLC), the
+title Joab holds in David's list (8:16). The verse goes on to make [[Amasa]] his first cousin, son of
+[[Abigail (sister of Zeruiah)]], *sister to Zeruiah, Joab's mother*. Joab himself has not been named since he brought
+Absalom to the king (14:33); he is with David at 18:2 (stored WEB; not yet ingested). The cousin who replaces him here is
+the man he will kill at Gibeon (20:8–10). See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 8:16; 14:33; 17:25;
+18:2; 20:8–10. Hebrew WLC, 2026-12-09.
+
 ### *Why have your servants set my field on fire?* — 2 Samuel 14:29–33
 
 Absalom sends for him *to send him to the king*, and *he would not come to him*; he sends a second time, and *he would
@@ -205,6 +214,7 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   2 Samuel 14:29–33.
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:25; not present; *Absalom set Amasa over the army instead of Joab*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:29–33; *he would not come*; his barley field burned; *Why have your
   servants set my field on fire?*; carries Absalom's demand to the king.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–3, 19–23; hires the woman and *put the words in her mouth*; *Is the hand
@@ -227,6 +237,7 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   of Joab*.
 
 ## Related people
+- [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)
 - [[Abishai]] — his brother (26:6; 2 Samuel 2:18, 24)
 - [[Asahel]] — his brother, killed by Abner at Gibeon and buried by Joab in Bethlehem (2 Samuel 2:18–23, 32)
 - [[Zeruiah]] — his mother (26:6; 2 Samuel 2:13, 18)

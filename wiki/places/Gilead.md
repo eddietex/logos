@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### Absalom's camp and Barzillai's country — 2 Samuel 17:26–27
+
+*Israel and Absalom encamped in the land of Gilead* (17:26), while David is in Mahanaim, a town of the same country
+(17:24). The land that Abner made Ishbosheth king over first (2:9) holds both armies. One of the three men who feed David
+is *Barzillai the Gileadite of Rogelim* (17:27). See [[David at Mahanaim]] and [[Barzillai (the Gileadite)]]. Source:
+stored WEB 2 Samuel 2:9; 17:24–27.
+
 ### First in Ishbosheth's kingdom — 2 Samuel 2:9
 
 Abner *made him king over Gilead, and over the Ashurites, and over Jezreel, and over Ephraim, and over Benjamin, and over
@@ -226,6 +233,7 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 
 ## Appears in
 
+- [[David at Mahanaim]] — 2 Samuel 17:26–27; Absalom's camp; Barzillai *the Gileadite*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; first of the territories Abner makes Ishbosheth king over.
 - [[Wives for Benjamin]] — Judges 21:8–14; Jabesh Gilead, a town of Gilead, destroyed.
 - [[The War Against Benjamin]] — Judges 20:1; *with the land of Gilead*.
@@ -273,6 +281,7 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; where some Hebrews flee.
 
 ## Related places
+- [[Rogelim]] — Barzillai's town (2 Samuel 17:27)
 
 - [[Galeed]] — the heap raised on it, whose Hebrew name is one vowel from its own
 - [[The Euphrates]] — the river crossed to reach it, four hundred miles away, in a chapter that gives

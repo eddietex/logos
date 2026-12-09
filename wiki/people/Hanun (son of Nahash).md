@@ -45,6 +45,13 @@ no human king is in the verse at all. The page records the possibility and does 
 Source: stored WEB 2 Samuel 10:4–6; 12:30. WEB 1 Kings 11:5, 33 checked at bible-api.com, 2026-12-09. Hebrew WLC,
 2026-12-09.
 
+### Another *son of Nahash* — 2 Samuel 17:27
+
+When David comes to Mahanaim in flight from Absalom, *Shobi the son of Nahash of Rabbah of the children of Ammon* brings
+him provisions (17:27–29). Hanun is not named, and the text does not say that [[Shobi]] is his brother. It records only
+that the patronymic Hanun bore when he shamed David's comforters (10:1–4) comes back, from the same city, with food.
+See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 10:1–4; 17:27–29.
+
 ## Timeline / key events
 - Succeeds his father as king of Ammon — 2 Samuel 10:1
 - Receives David's comforters; on his princes' advice shaves half their beards and cuts their garments — 10:2–4
@@ -57,6 +64,7 @@ Source: stored WEB 2 Samuel 10:4–6; 12:30. WEB 1 Kings 11:5, 33 checked at bib
 - [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]]
 
 ## Related people
+- [[Shobi]] — also *the son of Nahash*, of Rabbah; kinship not stated (17:27)
 - [[Nahash (king of Ammon)]] — his father, whose *kindness* to David is cited (10:2)
 - [[David]] — who offers him kindness and condolence (10:2)
 - [[Hadadezer]] — whose Arameans Ammon hires (10:6, 16)

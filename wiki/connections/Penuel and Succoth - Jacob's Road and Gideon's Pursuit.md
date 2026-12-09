@@ -55,3 +55,6 @@ lexical. Neither text cites the other. See [[Succoth (Transjordan)]], [[Peniel]]
 Sources: stored WEB Genesis 32:30–31; 33:17; Judges 6:22; 8:5–17; 9:45–49. 1 Kings 12:25 checked at bible-api.com
 (WEB), 2026-11-15. Hebrew of Genesis 32 and Judges 6 and 8 from the Westminster Leningrad Codex
 (OpenScriptures morphhb), 2026-11-15. Exodus 33:11 not checked.
+
+See also [[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]], where the *faint* refused bread at Succoth (Judges 8:4–6)
+and the *weary* fed at Mahanaim (2 Samuel 17:29) are set side by side.

@@ -19,7 +19,8 @@ offered for the change. *The Meholathite*, *hammǝḥōlāṯî*, makes him a ma
 whose five sons David hands to the Gibeonites. The WLC there reads *the five sons of Michal the daughter of Saul, whom
 she bore to Adriel* (WLC; paraphrased), while 2 Samuel 6:23 says Michal had no child to the day of her death (WLC;
 paraphrased). Many translations read *Merab* at 21:8 (recalled, not checked). The tension is recorded on [[Michal]] and
-[[Merab]] and not resolved. The wiki does not identify this Barzillai with any other man of the name.
+[[Merab]] and not resolved. The wiki does not identify this Barzillai with any other man of the name, in particular not with
+[[Barzillai (the Gileadite)]] of Rogelim (17:27).
 
 Source: stored WEB 1 Samuel 18:17–19. 2 Samuel 6:23; 21:8 in the WLC only (OpenScriptures morphhb), downloaded
 2026-11-28; no 2 Samuel WEB stored.

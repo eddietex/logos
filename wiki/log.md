@@ -32271,3 +32271,57 @@ Sources: 2 Samuel 16:15–17:23 from stored WEB (`raw/bible/2 Samuel.md`). Compa
 occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the Greek of 17:3; the sense
 *brook* for *mîḵal*; the usual reading of Ahithophel's motive; the reading of Psalms 41 and 55 as of him; the Greek verb
 shared by 2 Samuel 17:23 and Matthew 27:5.
+
+## [2026-12-09] ingest | 2 Samuel 17.24-29 — David at Mahanaim
+
+Unattended run (`/ingest auto`). Ingested [[David at Mahanaim]]: David comes to Mahanaim; Absalom crosses the Jordan *he
+and all the men of Israel with him*; *Absalom set Amasa over the army instead of Joab*, with Amasa's parentage (*Ithra the
+Israelite, who went in to Abigail the daughter of Nahash, sister to Zeruiah, Joab's mother*); Israel and Absalom camp in
+Gilead; Shobi of Rabbah, Machir of Lo Debar, and Barzillai of Rogelim bring beds, vessels, grain, lentils, honey, butter,
+sheep, and cheese, *for they said, "The people are hungry, and weary, and thirsty in the wilderness."* New people
+[[Amasa]], [[Abigail (sister of Zeruiah)]], [[Shobi]], and [[Barzillai (the Gileadite)]]; new place [[Rogelim]]; new
+connection
+[[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]] (verbal parallel). Revised: book
+page [[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[David]], [[Absalom]],
+[[Joab]], [[Zeruiah]], [[Machir (son of Ammiel)]] (*Ahead* section replaced), [[Nahash (king of Ammon)]] (*Ahead*
+paragraph replaced), and [[Hanun (son of Nahash)]] (new sections), [[Adriel]] and [[Abigail (wife of David)]] (links
+only); places [[Mahanaim]] (new section; *not yet ingested* marker replaced), [[Lo Debar]] (marker removed), [[Rabbah]],
+[[Ammon]], [[Gilead]], and [[The Jordan]] (new sections); themes [[Hospitality]], [[The Wilderness]], and
+[[Famine and Plenty]] (new sections), [[The Nations]], [[War]], and [[Kingship and Empire]] (key passages); connections
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]] (*not yet ingested* marker
+replaced, new paragraph),
+[[He Refreshed Himself - Exodus 23.12, 31.17, and 2 Samuel 16.14]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]], and
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]] (sentences added), and
+[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]], and
+[[Bread to the Hungry and Clothing to the Naked - Job 22.6-9, Job 31, and Matthew 25]] (links only). Also updated
+`wiki/books/index.md` (32 / 43), People Index A-E (three new, two revised), F-M (three revised), N-Z (one new, two
+revised), `wiki/places/index.md` (one new, six revised), `wiki/themes/index.md` (six revised), Connections Index A-C (two
+revised), D-H (one new, one revised), T-Z (one revised), and `wiki/index.md`. Frontmatter totals: 565 passages, 483
+people, 659 places, 88 themes, 1111 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 17:24–29 and title stand; 17:23 closes on Ahithophel's grave and 18:1 turns to the
+muster for battle. Amasa takes the bare name although 2 Chronicles 28:12 has an *Amasa the son of Hadlai*; that book is
+not started, and both will be qualified if it is reached. Amasa's mother is qualified *(sister of Zeruiah)*, the
+narrator's own description, rather than *(sister of David)*, which only Chronicles states. Barzillai is qualified
+*(the Gileadite)* because 21:8 names *Barzillai the Meholathite*, Adriel's father. Shobi takes no qualifier (named once).
+*Ithra the Israelite* and the Nahash of 17:25 get no pages, as Ammiel got none at 9:4. The contrast between Succoth's
+refusal of bread to Gideon's *faint* men and the unasked gift at Mahanaim, and between Ahithophel's *weary* (17:2) and
+Amalek's stroke (Deuteronomy 25:18), are recorded on the new connection as readings, not claims of allusion.
+
+No contradiction between existing pages found. Recorded, not resolved: *Ithra the Israelite* (17:25) against *Jether the
+Ishmaelite* (1 Chronicles 2:17); *Abigail the daughter of Nahash, sister to Zeruiah* against Zeruiah and Abigail as the
+sisters of Jesse's sons (1 Chronicles 2:16), flagged on [[Abigail (sister of Zeruiah)]], [[Amasa]], and [[Zeruiah]];
+whether Shobi is a son of Nahash the king and Hanun's brother, and his standing in Rabbah; whether *bāʾ ʾel* implies a
+marriage; who speaks *The people are hungry*; where Joab is between 14:33 and 18:2; the sense of the hapax *šəp̄ôṯ bāqār*.
+
+Sources: 2 Samuel 17:24–29 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Leviticus, Deuteronomy, Judges, Ruth, 1 and 2 Samuel, Job, Proverbs, Ecclesiastes). 1 Chronicles 2:13–17;
+12:40; 1 Kings 2:5–9, 32; 4:14; Psalms 63:1; 107:4–5; Ezra 2:61; Isaiah 21:14; 29:8; Matthew 25:35 checked at
+bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`,
+`Ruth`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, `Hos`, `Amos`, `Nah`, and
+`Zeph`; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the explanations of
+*the daughter of Nahash*; the preference for *Ishmaelite*; Shobi as governor of Rabbah; *barzel* in Barzillai's name;
+*Rogelim* as a plural of *rōḡēl*; the WEB wording of Ezekiel 4:9 and Isaiah 7:15.

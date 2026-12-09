@@ -43,7 +43,7 @@ the altar, and *he was buried in his own house in the wilderness* (2:34) (WEB ch
 the king following the bier (2 Samuel 3:31–32).
 
 **A second captain.** By 1 Kings 2:5 the charge has two names, Abner and Amasa, *the two captains of the armies of
-Israel*; 2:32 calls them *two men more righteous and better than he*. Amasa's death is told at 2 Samuel 20:8–10, with
+Israel*; 2:32 calls them *two men more righteous and better than he*. [[Amasa]]'s death is told at 2 Samuel 20:8–10, with
 the same blow *in the body* (stored WEB; not yet ingested). See
 [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]].
 

@@ -21,12 +21,15 @@ See [[David's Kindness to Mephibosheth]]. Source: stored WEB Joshua 13:26; 2 Sam
 checked at bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:27; *Machir the son of Ammiel of Lodebar*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:4–5; Mephibosheth brought out of Machir's house there.
 
 ## Related places
-- [[Mahanaim]] — where its Machir brings supplies to David (17:27, not yet ingested); Ishbosheth's seat (2:8)
+- [[Mahanaim]] — where its Machir brings supplies to David (17:27); Ishbosheth's seat (2:8)
+- [[Rogelim]] and [[Rabbah]] — the towns named with it at 17:27
 - [[Gilead]] — the region east of the Jordan
 - [[Jerusalem]] — where Mephibosheth is brought to live (9:13)
 
 ## Events here
 - Mephibosheth living in the house of Machir the son of Ammiel; David sends and brings him out — 2 Samuel 9:4–5
+- Home of Machir, who brings provisions to David at Mahanaim — 2 Samuel 17:27, [[David at Mahanaim]]

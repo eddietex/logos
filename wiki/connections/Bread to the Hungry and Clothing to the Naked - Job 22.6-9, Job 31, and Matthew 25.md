@@ -126,3 +126,6 @@ testimony. Sources: stored WEB Exodus 22, Job 31, and Proverbs 3, checked 2026-1
 - It sets Job inside the canon's most stable ethical tradition. Job's righteousness, as the book
   defines it, is not ritual purity or doctrinal correctness; it is this list. See [[Righteousness]],
   [[Compassion and Mercy]], [[Nakedness and Covering]], and [[Hospitality]].
+
+See also [[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]], where the *faint* refused bread at Succoth (Judges 8:4–6)
+and the *weary* fed at Mahanaim (2 Samuel 17:29) are set side by side.

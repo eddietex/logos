@@ -498,6 +498,19 @@ goes home, sets his house in order, and hangs himself (17:23). See
 [[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]], and
 [[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]].
 
+[[David at Mahanaim]] (17:24–29) sets the two sides across the river. David comes to [[Mahanaim]], Ishbosheth's old
+seat; Absalom crosses the Jordan *he and all the men of Israel with him*, as Hushai counseled, and sets [[Amasa]] *over
+the army instead of Joab* (17:24–25). The narrator stops for Amasa's parentage — *Ithra the Israelite*, and
+[[Abigail (sister of Zeruiah)]], *the daughter of Nahash, sister to Zeruiah, Joab's mother* — which makes the two
+commanders cousins and does not match 1 Chronicles 2:16–17 (*Jether the Ishmaelite*; the sisters of Jesse's sons); the
+wiki records both. Israel and Absalom camp in Gilead (17:26). At Mahanaim [[Shobi]] *the son of Nahash of Rabbah*,
+[[Machir (son of Ammiel)]] of Lo Debar, and [[Barzillai (the Gileadite)]] of [[Rogelim]] bring beds, vessels, grain,
+lentils, honey, butter, sheep, and cheese, *for they said, "The people are hungry, and weary, and thirsty in the
+wilderness"* (17:27–29): an Ammonite of the city David took, the man who had kept Saul's grandson, and a Gileadite, none
+of them of Judah, asking nothing. See
+[[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]] and
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -548,7 +561,7 @@ merge, or reorder them freely.
 - [x] [[David Flees Jerusalem]] — 2 Samuel 15:13–37
 - [x] [[Ziba and Shimei]] — 2 Samuel 16:1–14
 - [x] [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–17:23
-- [ ] David at Mahanaim — 2 Samuel 17:24–29
+- [x] [[David at Mahanaim]] — 2 Samuel 17:24–29
 - [ ] The Death of Absalom — 2 Samuel 18:1–18
 - [ ] David Mourns for Absalom — 2 Samuel 18:19–19:8
 - [ ] The King Returns: Shimei and Mephibosheth — 2 Samuel 19:9–30
@@ -711,6 +724,10 @@ merge, or reorder them freely.
 - [[Love]] — *Is this your kindness to your friend?* (16:17)
 - [[War]] — the night strike and the muster *as the sand that is by the sea* (17:1–13)
 - [[Life and Death]] and [[Burial and the Grave]] — *hanged himself … buried in the tomb of his father* (17:23)
+- [[Hospitality]] and [[Famine and Plenty]] — beds, vessels, grain, lentils, honey, sheep, and cheese at Mahanaim (17:27–29)
+- [[The Wilderness]] — *The people are hungry, and weary, and thirsty in the wilderness* (17:29)
+- [[The Nations]] — *Shobi the son of Nahash of Rabbah of the children of Ammon* (17:27)
+- [[Kingship and Empire]] — Amasa *over the army instead of Joab* (17:25)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -789,6 +806,9 @@ merge, or reorder them freely.
 - [[David's Ten Concubines]] — taken *in the sight of all Israel* (16:22)
 - [[Jonathan (son of Abiathar)]] and [[Ahimaaz (son of Zadok)]] — carry the warning; hidden in the well (17:17–21)
 - [[The Woman of Bahurim]] — *They have gone over the brook of water* (17:19–20)
+- [[Amasa]] — set *over the army instead of Joab*; Joab's cousin (17:25)
+- [[Abigail (sister of Zeruiah)]] — Amasa's mother, *the daughter of Nahash* (17:25)
+- [[Shobi]], [[Machir (son of Ammiel)]], and [[Barzillai (the Gileadite)]] — bring provisions to Mahanaim (17:27–29)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -856,3 +876,6 @@ merge, or reorder them freely.
 - [[Bahurim]] — the well in the court (17:18)
 - [[The Jordan]] — crossed by morning light (17:22)
 - [[Giloh]] — Ahithophel's city, where he dies (17:23)
+- [[Mahanaim]] — where David comes and is fed (17:24, 27)
+- [[Gilead]] — *the land of Gilead*, where Israel and Absalom camp (17:26)
+- [[Rabbah]], [[Lo Debar]], and [[Rogelim]] — the towns of Shobi, Machir, and Barzillai (17:27)

@@ -15,7 +15,7 @@ tags: [connection]
 - [[Ziba and Shimei]] — **2 Samuel 16:1–2** — *a couple of donkeys saddled, and on them two hundred loaves of bread, and
   one hundred clusters of raisins, and one hundred summer fruits, and a bottle of wine … that those who are faint in the
   wilderness may drink.* Stored WEB.
-- **2 Samuel 17:27–29** *(not yet ingested; stored WEB)* — at Mahanaim, Shobi, Machir, and Barzillai bring *wheat,
+- [[David at Mahanaim]] — **2 Samuel 17:27–29** — at Mahanaim, Shobi, Machir, and Barzillai bring *wheat,
   barley, meal, parched grain, beans, lentils … honey, butter, sheep, and cheese*, *for they said, "The people are hungry,
   and weary, and thirsty in the wilderness."*
 - **1 Chronicles 12:40** *(WLC 12:41; WEB checked)* — at Hebron, the tribes *brought bread on donkeys, on camels, on
@@ -44,6 +44,11 @@ The narrator says Nabal's folly is true (25:25); whether Ziba's report is true, 
 **The wilderness.** Abigail's gift is brought to men *in the wilderness* (25:4, 14, 21). Ziba's wine is for *those who are
 faint in the wilderness* (16:2), and at Mahanaim the suppliers say *The people are hungry, and weary, and thirsty in the
 wilderness* (17:29). David's two flights, from Saul and from Absalom, are both fed by people who come out to meet him.
+
+**Mahanaim.** The fifth supply has no raisins, so it lies outside the word's four occurrences, but it shares Abigail's
+*parched grain* (*qālî*, 1 Samuel 25:18; 2 Samuel 17:28) and sheep, and it is the one gift of the series that asks for
+nothing: Shobi, Machir, and Barzillai say only what the people lack (17:29). See [[David at Mahanaim]] and
+[[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]].
 
 ## Significance
 

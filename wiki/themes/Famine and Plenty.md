@@ -6,6 +6,13 @@ tags: [theme]
 
 ## Definition / overview
 
+### Wheat, barley, lentils, and cheese — 2 Samuel 17:27–29
+
+The fullest list of foods in the books ingested so far: *wheat, barley, meal, parched grain, beans, lentils, roasted
+grain, honey, butter, sheep, and cheese of the herd* (17:28–29), brought to the hungry king and people at Mahanaim.
+*Pôl*, *beans*, and *šəp̄ôṯ bāqār*, *cheese of the herd*, occur nowhere else in Samuel (WLC). See [[David at Mahanaim]].
+Source: stored WEB 2 Samuel 17:27–29. Hebrew WLC, 2026-12-09.
+
 ### *Don't go empty* — Ruth 3:15–17
 
 Boaz fills Ruth's mantle with six measures of barley (3:15), and Ruth tells Naomi why: *he said, 'Don't go
@@ -275,6 +282,7 @@ See [[The Seventy Elders and the Quail]]. Source: stored WEB Numbers 11.
 
 ## Key passages
 
+- [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
 - [[Ruth at the Threshing Floor]] — Ruth 3:15–17; six measures of barley; *Don't go empty to your mother-in-law*.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:14–18; satisfied, with some left over; an ephah of barley.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:21–22; *empty*, and *the beginning of barley harvest*.

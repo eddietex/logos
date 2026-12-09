@@ -24,24 +24,31 @@ See [[David's Kindness to Mephibosheth]]. Source: stored WEB 2 Samuel 4:4; 9:4�
 Chronicles, of Bathsheba's father (*Bathshua the daughter of Ammiel*, 1 Chronicles 3:5, WEB checked; *Eliam* at
 2 Samuel 11:3; see [[Eliam (father of Bathsheba)]]). The text identifies this Ammiel with neither. The wiki gives him no page.
 
-### Ahead (not yet ingested)
+### At Mahanaim — 2 Samuel 17:27–29
 
-When David reaches Mahanaim in flight from Absalom, *Shobi the son of Nahash of Rabbah of the children of Ammon, and
+When David reaches [[Mahanaim]] in flight from Absalom, *Shobi the son of Nahash of Rabbah of the children of Ammon, and
 Machir the son of Ammiel of Lodebar, and Barzillai the Gileadite of Rogelim* bring beds, basins, vessels, grain, beans,
 lentils, honey, butter, sheep, and cheese, *for they said, "The people are hungry, and weary, and thirsty in the
-wilderness"* (17:27–29). The man who housed Saul's grandson provisions David. Source: stored WEB 2 Samuel 17:27–29.
+wilderness"* (17:27–29). The man who housed Saul's grandson provisions David, in the same days in which Ziba has told the
+king that Mephibosheth expects *the kingdom of my father* (16:3). The narrator says nothing of Machir's motive. Here the
+town is written *lōʾ ḏəḇār*, at 9:4–5 *lô ḏəḇār* (WLC). See [[David at Mahanaim]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]], and
+[[Hungry, and Weary, and Thirsty - 2 Samuel 17.29, Judges 8.4-6, and Deuteronomy 25.18]]. Source: stored WEB 2 Samuel
+16:3; 17:27–29. Hebrew WLC, 2026-12-09.
 
 ## Timeline / key events
 - Houses Mephibosheth at Lo Debar until David sends for him — 2 Samuel 9:4–5, [[David's Kindness to Mephibosheth]]
-- *(Not yet ingested.)* Brings provisions to David at Mahanaim — 2 Samuel 17:27–29
+- Brings provisions to David at Mahanaim — 2 Samuel 17:27–29, [[David at Mahanaim]]
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:27–29; *Machir the son of Ammiel of Lodebar* brings provisions.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:4–5; Mephibosheth found and brought out of his house.
 
 ## Related people
 - [[Mephibosheth (son of Jonathan)]] — who lived in his house
 - [[Ziba]] — who tells David where to find him
 - [[David]] — who sends to his house
+- [[Shobi]] and [[Barzillai (the Gileadite)]] — who come with him to Mahanaim (17:27)
 - [[Machir (son of Manasseh)]] — another man of the name, not identified with him
 
 ## Themes associated

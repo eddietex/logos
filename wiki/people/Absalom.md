@@ -172,6 +172,14 @@ in the battle (17:11), and his description of David *hidden in some pit* (17:9) 
 [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 2 Samuel 12:11; 16:15–17:14;
 18:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Absalom passed over the Jordan* — 2 Samuel 17:24–26
+
+Hushai's counsel carried out: Absalom crosses the Jordan *he and all the men of Israel with him* (17:24; 17:11), and
+camps with Israel *in the land of Gilead* (17:26), the narrator naming *Israel* before him. He sets [[Amasa]] *over the
+army instead of Joab* (17:25), giving his own army the shape of his father's: a son of David's sister at its head
+(8:16; 1 Chronicles 2:16–17). See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 8:16; 17:11, 24–26. WEB
+1 Chronicles 2:16–17 checked, 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -192,9 +200,12 @@ in the battle (17:11), and his description of David *hidden in some pit* (17:9) 
   16:8, 11, [[Ziba and Shimei]].
 - Enters Jerusalem; *Long live the king!*; takes his father's concubines on the roof; prefers Hushai's counsel to
   Ahithophel's — 2 Samuel 16:15–17:14, [[The Counsel of Ahithophel and Hushai]].
-- Crosses the Jordan; dies in the oak — 2 Samuel 17:24–18:33 *(not yet ingested)*.
+- Crosses the Jordan with all Israel; sets Amasa over the army in Joab's place; camps in Gilead — 2 Samuel 17:24–26,
+  [[David at Mahanaim]].
+- Dies in the oak — 2 Samuel 18 *(not yet ingested)*.
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:24–26; crosses the Jordan; *Absalom set Amasa over the army instead of Joab*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–23; 17:1–14, 18, 20; *Absalom went in to his father's concubines in the
   sight of all Israel*; *that Yahweh might bring evil on Absalom*.
 - [[Ziba and Shimei]] — 2 Samuel 16:8, 11; not present; *Yahweh has delivered the kingdom into the hand of Absalom your
@@ -218,6 +229,7 @@ in the battle (17:11), and his description of David *hidden in some pit* (17:9) 
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
 
 ## Related people
+- [[Amasa]] — his commander, in Joab's place (17:25)
 - [[David]] — his father
 - [[Maacah (daughter of Talmai)]] — his mother
 - [[Talmai (king of Geshur)]] — his mother's father, to whom he flees (13:37)

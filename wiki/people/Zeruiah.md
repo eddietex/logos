@@ -47,6 +47,14 @@ to do with you, you sons of Zeruiah?* (16:9–10), the second of his three uses 
 [[Ziba and Shimei]] and [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 3:39;
 16:9–10; 19:22.
 
+### *Sister to Zeruiah, Joab's mother* — 2 Samuel 17:25
+
+Named in the parentage of Absalom's commander: *Amasa was the son of a man whose name was Ithra the Israelite, who went
+in to Abigail the daughter of Nahash, sister to Zeruiah, Joab's mother* (17:25). Her sister [[Abigail (sister of Zeruiah)]]
+is Amasa's mother, so her son Joab and [[Amasa]] are first cousins. 2 Samuel makes Abigail *the daughter of Nahash*;
+1 Chronicles 2:16 makes both women the sisters of Jesse's sons (WEB checked). Recorded, not resolved; see
+[[David at Mahanaim]]. Source: stored WEB 2 Samuel 17:25. WEB 1 Chronicles 2:16–17 checked, 2026-12-09.
+
 ### Ahead in 2 Samuel (not yet ingested)
 
 David repeatedly invokes her name when recoiling from her sons' ruthlessness: after Abner's murder (above), and twice when Abishai demands Shimei's execution, *What have I
@@ -62,8 +70,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named in David's complaint after Abner's murder, *the sons of Zeruiah are too hard for me* — 2 Samuel 3:39.
 - Named as Joab's mother when he perceives the king's heart toward Absalom — 2 Samuel 14:1.
 - Named in Abishai's patronymic and in David's refusal, *you sons of Zeruiah* — 2 Samuel 16:9–10.
+- Named as Joab's mother and sister of Abigail, Amasa's mother — 2 Samuel 17:25.
 
 ## Appears in
+- [[David at Mahanaim]] — 2 Samuel 17:25; not present; *Abigail … sister to Zeruiah, Joab's mother*.
 - [[Ziba and Shimei]] — 2 Samuel 16:9–10; not present; *What have I to do with you, you sons of Zeruiah?*
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1; not present; *Joab the son of Zeruiah*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; not present; *Joab the son of Zeruiah was over the army*.
@@ -74,6 +84,8 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   the son of Zeruiah*.
 
 ## Related people
+- [[Abigail (sister of Zeruiah)]] — her sister, mother of Amasa (2 Samuel 17:25; 1 Chronicles 2:16)
+- [[Amasa]] — her sister's son (2 Samuel 17:25)
 - [[Abishai]] — her son (26:6; 2 Samuel 2:18)
 - [[Joab]] — her son (26:6; 2 Samuel 2:13, 18)
 - [[Asahel]] — her son, killed at Gibeon and buried in his father's tomb at Bethlehem (2 Samuel 2:18–23, 32)

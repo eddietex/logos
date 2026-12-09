@@ -31,7 +31,7 @@ the definite article *haḥōmeš*:
 | **2:23** | [[Abner]] | [[Asahel]] | *with the back end of the spear … ʾel-haḥōmeš*, fleeing from Gibeon | *he fell down there, and died*; every soldier coming to the place *stood still* |
 | **3:27** | [[Joab]] | [[Abner]] | *haḥōmeš*, drawn aside *into the middle of the gate* of Hebron | *so that he died, for the blood of Asahel his brother* |
 | **4:6** | Rechab and Baanah | [[Ishbosheth]] | *ʾel-haḥōmeš*, *into the middle of the house* at noon | killed, beheaded; David executes the killers and buries his head in Abner's grave |
-| **20:10** | [[Joab]] | Amasa | *with [the sword] … ʾel-haḥōmeš*, kissing his beard during Sheba's revolt | *didn't strike him again*; every soldier coming up to him *stood still* (20:12) |
+| **20:10** | [[Joab]] | [[Amasa]] | *with [the sword] … ʾel-haḥōmeš*, kissing his beard during Sheba's revolt | *didn't strike him again*; every soldier coming up to him *stood still* (20:12) |
 
 **Exact measure in the blood feud.** At Gibeon, Abner warns Asahel twice not to make him kill him — *How then could I
 look Joab your brother in the face?* (2:22) — before driving the butt of his spear into Asahel's *ḥōmeš*. One chapter

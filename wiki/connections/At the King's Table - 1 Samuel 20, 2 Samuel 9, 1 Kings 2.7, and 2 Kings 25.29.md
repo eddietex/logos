@@ -47,7 +47,7 @@ kindness … You will eat bread at my table* (9:7); *show kindness to the sons o
 eat at your table* (1 Kings 2:7). Barzillai the Gileadite was one of the three who fed David at Mahanaim; another was
 *Machir the son of Ammiel of Lodebar*, in whose house Mephibosheth had been found (2 Samuel 17:27; 9:4). The tables of
 2 Samuel 9 and 1 Kings 2 are thus linked through the same small company east of the Jordan, though the text does not
-point it out.
+point it out. See [[David at Mahanaim]], [[Machir (son of Ammiel)]], and [[Barzillai (the Gileadite)]].
 
 **A seat that is also a place.** The man at the king's table eats by the king's gift and lives where the king can see
 him. 2 Samuel 9 gives only kindness as the motive, and the wiki does not supply another. 2 Kings 25 gives no motive at all
