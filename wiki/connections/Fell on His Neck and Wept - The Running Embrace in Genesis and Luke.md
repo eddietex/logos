@@ -83,6 +83,15 @@ reverses the usual direction of Genesis's family reunions: here it is the wronge
 standing for God) who runs, rather than the wrongdoer returning under diplomatic cover the way Jacob
 does at 33:1–3.
 
+**2 Samuel 14:33 — the kiss without the run.** Absalom, banished for killing his brother and then kept two years from
+the king's face, *came to the king, and bowed himself on his face to the ground before the king; and the king kissed
+Absalom* (stored WEB). Of the sequence here (run, embrace, fall on the neck, kiss, weep) only the kiss is left, and it
+comes after the wrongdoer's bow, as Jacob bowed seven times before Esau ran (Genesis 33:3). Nobody runs, embraces, or
+weeps, and nobody speaks; Genesis 45:15 adds *After that his brothers talked with him*, and 2 Samuel 14 has no such
+line. The next verse is Absalom's chariot (15:1). Set beside these scenes, it is a reconciliation in outline only. See
+[[Absalom Returns to the King]] and [[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]]. Source: stored WEB
+Genesis 33:3–4; 45:15; 2 Samuel 14:33; 15:1.
+
 ## Significance
 
 - **Genesis reserves this exact sequence of verbs for reconciliations that follow real injury**, and

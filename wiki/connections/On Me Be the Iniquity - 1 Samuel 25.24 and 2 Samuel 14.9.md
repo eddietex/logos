@@ -33,6 +33,12 @@ man who wrote her lines is the man whose bloodguilt David declared himself clear
 David blesses her *discretion* (25:33). The woman of Tekoa is called *wise* (14:2), but *Joab put the words in her mouth*
 (14:3). The same opening serves both, and in both it works: David turns back from Nabal, and he brings Absalom home.
 
+**The iniquity at the chapter's end (2 Samuel 14:32).** Chapter 14 returns to *ʿāwōn* in its last speech. Absalom
+sends the king *if there is iniquity in me, let him kill me*, David's words to Jonathan (1 Samuel 20:8). The woman offered
+to carry the iniquity so that the king's throne would be guiltless; the man she pleaded for does not admit any. See
+[[Absalom Returns to the King]] and [[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]]. Source: stored WEB
+1 Samuel 20:8; 2 Samuel 14:9, 32. Hebrew WLC, 2026-12-09.
+
 ## Significance
 
 The offer to carry guilt is a petitioner's move that lets the king grant the request without seeming to take the risk.

@@ -262,7 +262,7 @@ the king. *You shall not see my face* is what Joseph said to his brothers, *unle
 10:28), and what David said to Abner, *you will not see my face unless you first bring Michal* (3:13). Joseph's and
 David's earlier refusals each had a condition; this one has none. Cain feared that he would be *hidden from your face*
 (Genesis 4:14). The woman argued that God does not leave the banished an outcast; the king brings him back and keeps
-him an outcast in the city. The next pericope counts two years of it (14:28). See
+him an outcast in the city. [[Absalom Returns to the King]] counts two years of it (14:28). See
 [[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]] and
 [[The Light of the King's Face - Proverbs 16.15 and Job 29.23-25]].
 
@@ -410,7 +410,7 @@ his death. See [[The Sword Will Never Depart - Nathan's Sentence on David's Hous
 - [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]] — *water spilled on the ground, which can't be gathered up
   again*
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]] — the sentence behind the pardon
-- 2 Samuel 14:25–33 *(not yet ingested; stored WEB)* — two years without the king's face; the barley field burned; *the
+- [[Absalom Returns to the King]] (2 Samuel 14:25–33) — two years without the king's face; the barley field burned; *the
   king kissed Absalom*
 - 2 Samuel 18:5, 9, 14, 29, 32 *(not yet ingested; stored WEB)* — *the young man Absalom*; the oak; Joab's three darts
 - 2 Samuel 19:27, 35 *(not yet ingested; stored WEB)* — *as an angel of God*; *Can I discern between good and bad?*

@@ -127,6 +127,8 @@ Source: stored WEB, `raw/bible/Numbers.md`. Complete unit:
 - [[Jacob Blesses His Sons]] — Genesis 49:26, *nəzîr* over Joseph
 - Amos 2:11–12 — Nazirites raised up and given wine to drink *(not yet ingested)*
 - [[Vows of Men and Women]] — Numbers 30:3–15; a father's or husband's power to void a woman's vow
+- [[Absalom Returns to the King]] (2 Samuel 14:26) — *the hair of his head*, cut and weighed without a vow; see
+  [[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]]
 
 ## Notes
 

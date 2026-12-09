@@ -261,7 +261,17 @@ The tension with Numbers 15:31 is flagged on [[Despised the Word of Yahweh - Num
 [[Nathan's Parable]] and [[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]]. Source: stored
 WEB Exodus 21:12; Leviticus 20:10; 2 Samuel 12:10–14. Hebrew WLC, 2026-12-09.
 
+### A kiss without a word — 2 Samuel 14:33
+
+*The king kissed Absalom* (14:33). No one asks to be forgiven and no one says it is granted; no word is spoken in the
+verse. Joseph's brothers asked and Joseph answered (Genesis 50:17–21); Esau ran and wept (Genesis 33:4). Here there is a
+bow and a kiss. Whether it is pardon the text does not say, and the next verse begins the revolt (15:1, stored WEB). See
+[[Absalom Returns to the King]] and
+[[Fell on His Neck and Wept - The Running Embrace in Genesis and Luke]]. Source: stored WEB Genesis 33:4; 50:17–21;
+2 Samuel 14:33; 15:1.
+
 ## Key passages
+- [[Absalom Returns to the King]] — 2 Samuel 14:33; *the king kissed Absalom*, without a word.
 - [[Nathan's Parable]] — 2 Samuel 12:13; *Yahweh also has put away your sin. You will not die*, and the child's death.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:25–26; *please pardon my sin*, refused.
 

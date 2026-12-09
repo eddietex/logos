@@ -839,6 +839,8 @@ now go to Egypt to buy from him**, and **the sheaves of 37:7 bow in 42:6.** See
 - Acts 7:9–14 — Stephen's summary: *"God … gave him favor and wisdom before Pharaoh"*
 - John 2:5 — *"Whatever he says to you, do it"*, which in Greek is all but 41:55; **an echo recorded and
   nothing claimed from it**
+- [[Absalom Returns to the King]] (2 Samuel 14:28) — *two full years* without the king's face; see
+  [[Two Full Years - Genesis 41.1, 2 Samuel 13.23 and 14.28, and Jeremiah 28.3]]
 
 ## Notes
 

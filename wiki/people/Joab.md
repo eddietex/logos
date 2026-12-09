@@ -13,6 +13,20 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### *Why have your servants set my field on fire?* — 2 Samuel 14:29–33
+
+Absalom sends for him *to send him to the king*, and *he would not come to him*; he sends a second time, and *he would
+not come* (14:29). The man who wrote the plea for Absalom's return will not carry his next message, and the narrator does
+not say why. Absalom has his servants burn Joab's barley, in the field *near mine*, and Joab comes at once, to Absalom's
+house: *Why have your servants set my field on fire?* (14:30–31). He is given the message, *let me see the king's face,
+and if there is iniquity in me, let him kill me*, and carries it: *So Joab came to the king, and told him* (14:32–33).
+What he said is not reported. The law makes the one who kindled a fire repay (Exodus 22:6); nothing is said of it. His
+field is a *ḥelqâ*, the word of Helkath Hazzurim, *the field of sharp edges*, where he fought his first battle (2:16). He
+will kill Absalom in the oak (18:14, stored WEB). See [[Absalom Returns to the King]] and
+[[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]].
+
+Source: stored WEB Exodus 22:6; 2 Samuel 2:16; 14:29–33; 18:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### *Joab put the words in her mouth* — 2 Samuel 14:1–24
 
 *Now Joab the son of Zeruiah perceived that the king's heart was toward Absalom* (14:1). He sends to [[Tekoa]] for *a
@@ -187,8 +201,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   and it be called by my name* — 2 Samuel 12:26–28.
 - Perceives the king's heart toward Absalom; sends the wise woman of Tekoa with his words; found out by the king; granted
   his request and brings Absalom from Geshur — 2 Samuel 14:1–23.
+- Refuses twice to carry Absalom's message; comes when Absalom burns his barley; takes Absalom's demand to the king —
+  2 Samuel 14:29–33.
 
 ## Appears in
+- [[Absalom Returns to the King]] — 2 Samuel 14:29–33; *he would not come*; his barley field burned; *Why have your
+  servants set my field on fire?*; carries Absalom's demand to the king.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–3, 19–23; hires the woman and *put the words in her mouth*; *Is the hand
   of Joab with you?*; brings Absalom from Geshur.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–28; takes the royal city; *lest … it be called by my name*.
@@ -229,3 +247,5 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Blood]]
 - [[Deception]]
 - [[Names and Naming]]
+- [[Theft and Restitution]]
+- [[Mediation and Advocacy]]

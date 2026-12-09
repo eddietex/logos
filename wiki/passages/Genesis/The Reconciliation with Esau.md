@@ -306,6 +306,8 @@ Genesis 34 will make him a central figure. See [[Hamor]].
 - [[A Strong Tower]] — Proverbs 18:19; the offended brother the proverb calls hard, who *"ran to meet him"* (33:4).
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:5–16; Succoth refuses Gideon bread and is punished. See
   [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]].
+- [[Absalom Returns to the King]] (2 Samuel 14:32–33) — *let me see the king's face*; the bow and the kiss, without
+  the run or the tears; see [[Fell on His Neck and Wept - The Running Embrace in Genesis and Luke]]
 
 ## Notes
 

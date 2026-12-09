@@ -316,6 +316,8 @@ the firstborn dead, the third son in exile at his grandfather's court, and the k
 - 2 Samuel 18:9, 24–27 *(not yet ingested; stored WEB)* — Absalom's mule; the watchman
 - 2 Samuel 19:1 *(not yet ingested; stored WEB)* — *the king weeps and mourns for Absalom*
 - 1 Kings 1:33 *(not yet ingested; WEB checked)* — *cause Solomon my son to ride on my own mule*
+- [[Absalom Returns to the King]] (2 Samuel 14:28) — the second *two full years*; see
+  [[Two Full Years - Genesis 41.1, 2 Samuel 13.23 and 14.28, and Jeremiah 28.3]]
 
 ## Notes
 

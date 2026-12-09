@@ -84,6 +84,12 @@ by a story of two brothers in the field, that the surviving son should not be ki
 Absalom home without judgment and without seeing him (14:11, 21, 24). The pardon does not end the sentence; it puts the
 next son within reach of it. See [[The Wise Woman of Tekoa]]. Source: stored WEB 2 Samuel 12:10; 14:1–24.
 
+**The kiss (2 Samuel 14:25–33).** Two years later the king receives Absalom with a kiss and no word about Amnon (14:33).
+The next verse is *After this, Absalom prepared a chariot and horses for himself* (15:1, stored WEB), the beginning of
+the revolt in which the sentence's second part, *I will take your wives … and give them to your neighbor* (12:11), is
+carried out (16:22, stored WEB). See [[Absalom Returns to the King]]. Source: stored WEB 2 Samuel 12:11; 14:33; 15:1;
+16:22.
+
 ## Significance
 
 Nathan's oracle is the hinge of 2 Samuel. Chapters 1–10 tell how David received a house; chapters 13–20 tell how the

@@ -584,7 +584,16 @@ his inheritance* (Ruth 4:5, 10). Isaiah's *name and remnant* (14:22, WEB checked
 fiction; the fear of a line ending is the argument. See [[The Wise Woman of Tekoa]]. Source: stored WEB Deuteronomy 25:6;
 Ruth 4:5, 10; 2 Samuel 14:7. Hebrew WLC, 2026-12-09.
 
+### Three unnamed sons and a daughter named Tamar — 2 Samuel 14:27
+
+Absalom's sons are counted and not named; his daughter is named, and her name is his sister's (14:27; 13:1). Four
+chapters later he raises a pillar *for he said, "I have no son to keep my name in memory." He called the pillar after
+his own name* (18:18, stored WEB). The two statements are recorded on [[Absalom]] without being reconciled. See
+[[Absalom Returns to the King]] and [[Tamar (daughter of Absalom)]]. Source: stored WEB 2 Samuel 13:1; 14:27;
+18:18.
+
 ## Key passages
+- [[Absalom Returns to the King]] — 2 Samuel 14:27; the unnamed sons and *one daughter, whose name was Tamar*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:7; *neither name nor remainder on the surface of the earth*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:28; *lest I take the city, and it be called by my name*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; the first son unnamed; *Solomon*; *Jedidiah, for Yahweh's sake*.

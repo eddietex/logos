@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *Better for me to be there still* — 2 Samuel 14:32
+
+Two years back in Jerusalem without the king's face, [[Absalom]] says *Why have I come from Geshur? It would be better
+for me to be there still* (14:32). The returned exile prefers his refuge, as Israel in the wilderness said *it would
+have been better for us to serve the Egyptians* (Exodus 14:12). He will later say he vowed a vow *while I stayed at
+Geshur in Syria* (15:8, stored WEB). See [[Absalom Returns to the King]]. Source: stored WEB Exodus 14:12; 2 Samuel
+14:32; 15:8.
+
 ### Joab fetches Absalom — 2 Samuel 14:23
 
 *So Joab arose and went to Geshur, and brought Absalom to Jerusalem* (14:23). After three years there (13:38), [[Absalom]]
@@ -59,6 +67,7 @@ The land of the Geshurites, named as a border of Og's kingdom of Bashan (Joshua 
 Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[Absalom Returns to the King]] — 2 Samuel 14:32; *Why have I come from Geshur? It would be better for me to be there still*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:23; Joab goes there and brings Absalom back.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:37–38; Absalom flees to Talmai and stays three years.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Talmai king of Geshur*, father of Absalom's mother.
@@ -73,6 +82,7 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 - [[The Ashurites]] — *Geshur* is the Syriac and Vulgate reading of 2 Samuel 2:9 (recalled, not checked)
 
 ## Events here
+- Absalom says he would be better off still in Geshur (2 Samuel 14:32; [[Absalom Returns to the King]]).
 - Joab comes and brings Absalom back to Jerusalem (2 Samuel 14:23; [[The Wise Woman of Tekoa]]).
 - Absalom flees here to his grandfather and stays three years (2 Samuel 13:37–38).
 - Named as the edge of Og's realm (Joshua 12:5); never conquered (13:13).

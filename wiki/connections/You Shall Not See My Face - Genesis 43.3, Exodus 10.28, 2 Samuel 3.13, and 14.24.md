@@ -16,6 +16,9 @@ tags: [connection]
   daughter, when you come to see my face.* Stored WEB; *lōʾ-ṯirʾeh ʾeṯ-pānay kî ʾim-lip̄nê hăḇîʾăḵā ʾēṯ mîḵal* (WLC).
 - [[The Wise Woman of Tekoa]] — **2 Samuel 14:24** — *Let him return to his own house, but let him not see my face. So
   Absalom returned to his own house, and didn't see the king's face.* Stored WEB; *ûp̄ānay lōʾ yirʾeh* (WLC).
+- [[Absalom Returns to the King]] — **2 Samuel 14:28, 32–33** — *Absalom lived two full years in Jerusalem, and he
+  didn't see the king's face*; *Now therefore let me see the king's face*; *the king kissed Absalom.* Stored WEB;
+  *wəʿattâ ʾerʾeh pənê hammeleḵ* (WLC).
 
 ## Analysis
 
@@ -37,6 +40,13 @@ Joab trying *to change the face (pənê) of the matter* (14:20).
 
 **Brothers.** Joseph's sentence is about a brother kept back, and its lifting leads to a reconciliation of brothers.
 Absalom's is about a brother killed, and its lifting at 14:33, *the king kissed Absalom*, leads to the revolt.
+
+**The refusal lifted (2 Samuel 14:28–33).** The sentence of 14:24 holds *two full years* (14:28), and the narrator repeats
+it almost word for word. It is not lifted by a condition met, as with Benjamin and Michal, but by force and a dare:
+Absalom burns Joab's field to get a messenger, and sends the king *let me see the king's face, and if there is iniquity
+in me, let him kill me* (14:30–32). *ʾErʾeh pənê*, *let me see the face*, is Jacob's before meeting the brother he had
+wronged, *afterward I will see his face* (Genesis 32:20). The king calls him, and the face is seen in a bow and a kiss
+(14:33). See [[Absalom Returns to the King]]. Source: stored WEB Genesis 32:20; 2 Samuel 14:24–33. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

@@ -149,7 +149,7 @@ schema's instruction is to state that rather than resolve it.
 
 **Two other women in Scripture are called Tamar, both in David's house**: his daughter, raped by her
 half-brother Amnon (2 Samuel 13), and Absalom's daughter (2 Samuel 14:27, *a woman with a beautiful
-face*). **The first now has her own page,** [[Tamar (daughter of David)]], created with
+face*; [[Tamar (daughter of Absalom)]]). **The first now has her own page,** [[Tamar (daughter of David)]], created with
 [[Amnon and Tamar]] (2026-12-09); this page, which kept the bare title while it was the only Tamar,
 was renamed `Tamar (daughter-in-law of Judah)` in the same pass, with its inbound links fixed, per
 `AGENTS.md`. David's daughter is set beside Dinah on

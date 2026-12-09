@@ -422,6 +422,21 @@ face* (14:19–24). See [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 1
 [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]], and
 [[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]].
 
+[[Absalom Returns to the King]] (14:25–33) stops to describe him before the revolt. *In all Israel there was no one to
+be so much praised as Absalom for his beauty*, without defect *from the sole of his foot even to the crown of his head*,
+the formula of the boils of Deuteronomy 28:35 and Job 2:7 used for an unmarked body; his hair, cut once a year *because
+it was heavy on him*, weighs *two hundred shekels, after the king's weight*; he has three unnamed sons and a daughter
+named Tamar, *a woman with a beautiful face*, though at 18:18 he will say *I have no son* (14:25–27; the two are recorded
+side by side). *Two full years*, the span of his silence before Amnon's death, he lives in Jerusalem without the king's
+face (14:28). Joab will not come when sent for, twice, so Absalom has his barley set on fire (14:29–31), and sends the
+king David's own words to Jonathan, *if there is iniquity in me, let him kill me* (14:32; 1 Samuel 20:8). He bows to the
+ground, *and the king kissed Absalom*, with no word spoken (14:33); the next verse is his chariot (15:1). See
+[[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]],
+[[Two Full Years - Genesis 41.1, 2 Samuel 13.23 and 14.28, and Jeremiah 28.3]],
+[[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]],
+[[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]], and
+[[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -467,7 +482,7 @@ merge, or reorder them freely.
 - [x] [[Amnon and Tamar]] — 2 Samuel 13:1–22
 - [x] [[Absalom Kills Amnon]] — 2 Samuel 13:23–39
 - [x] [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–24
-- [ ] Absalom Returns to the King — 2 Samuel 14:25–33
+- [x] [[Absalom Returns to the King]] — 2 Samuel 14:25–33
 - [ ] Absalom's Conspiracy — 2 Samuel 15:1–12
 - [ ] David Flees Jerusalem — 2 Samuel 15:13–37
 - [ ] Ziba and Shimei — 2 Samuel 16:1–14
@@ -595,6 +610,12 @@ merge, or reorder them freely.
 - [[Parables]] — the widow's two sons, a story brought to the king as a case and turned on him (14:4–13)
 - [[Wisdom]] — *a wise woman* from Tekoa; *My lord is wise, according to the wisdom of an angel of God* (14:2, 20)
 - [[Seeing and Being Seen]] — *let him not see my face* (14:24)
+- [[Kingship and Empire]] — *no one to be so much praised as Absalom for his beauty*; *the king's weight* (14:25–26)
+- [[Names and Naming]] — three unnamed sons and *one daughter, whose name was Tamar*; *I have no son* (14:27; 18:18)
+- [[Seeing and Being Seen]] — *he didn't see the king's face*; *let me see the king's face* (14:28, 32)
+- [[Theft and Restitution]] — Joab's barley set on fire (14:30–31)
+- [[Guilt and Conscience]] — *if there is iniquity in me, let him kill me* (14:32)
+- [[Forgiveness]] — *the king kissed Absalom* (14:33)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -651,6 +672,9 @@ merge, or reorder them freely.
 - [[Joab]] — perceives the king's heart, writes the woman's words, and brings Absalom from Geshur (14:1–3, 19–23)
 - [[The Woman of Tekoa]] — *a wise woman*; pleads Joab's case for Absalom as a widow's (14:2–20)
 - [[Absalom]] — *his banished one*; brought home and kept from the king's face (14:13, 21–24)
+- [[Absalom]] — praised for his beauty; burns Joab's field; *let me see the king's face*; kissed by the king (14:25–33)
+- [[Tamar (daughter of Absalom)]] — *a woman with a beautiful face* (14:27)
+- [[Joab]] — *would not come*; carries Absalom's demand to the king (14:29–33)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -700,3 +724,5 @@ merge, or reorder them freely.
 - [[Tekoa]] — whence Joab brings the wise woman (14:2)
 - [[Geshur]] — whence Joab brings Absalom (14:23)
 - [[Jerusalem]] — Absalom in his own house, not seeing the king's face (14:23–24)
+- [[Jerusalem]] — Absalom two years without the king's face (14:28)
+- [[Geshur]] — *It would be better for me to be there still* (14:32)

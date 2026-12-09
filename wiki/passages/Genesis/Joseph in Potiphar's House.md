@@ -589,6 +589,8 @@ of the covenant name for eleven chapters**, and it is spent on the administratio
 - [[The Young Man Void of Understanding]] — Proverbs 7:13, 19–22; a married woman who seizes a young man while her
   husband is away, and a young man who follows instead of running.
 - [[Lie with Me - Potiphar's Wife and Amnon]] — Amnon's *Come, lie with me, my sister* (2 Samuel 13:11)
+- [[Absalom Returns to the King]] (2 Samuel 14:27) — *yəp̄aṯ marʾeh* of Absalom's daughter; see
+  [[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]]
 
 ## Notes
 

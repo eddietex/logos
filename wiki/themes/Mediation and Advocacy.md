@@ -595,8 +595,15 @@ banished not be an outcast from him* (14:14). The one pleaded for, Absalom, says
 [[The Wise Woman of Tekoa]] and [[On Me Be the Iniquity - 1 Samuel 25.24 and 2 Samuel 14.9]]. Source: stored WEB
 2 Samuel 14:2–22.
 
+### The go-between who would not go — 2 Samuel 14:29–33
+
+Joab, who pleaded for Absalom through the woman of Tekoa (14:2–22), now twice refuses to carry Absalom's message (14:29).
+Fire brings him (14:30–31), and he goes: *So Joab came to the king, and told him* (14:33). His words are not given. See
+[[Absalom Returns to the King]]. Source: stored WEB 2 Samuel 14:2–33.
+
 ## Key passages
 
+- [[Absalom Returns to the King]] — 2 Samuel 14:29–33; Joab refuses twice, then carries Absalom's demand.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2–22; Joab's request carried by the woman; *the king has performed the
   request of his servant*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:23–35; Abigail takes the blame on herself and persuades David to turn back

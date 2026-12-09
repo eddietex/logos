@@ -45,8 +45,8 @@ colors that was on her; and she laid her hand on her head, and went her way, cry
 text records. Absalom speaks to Amnon *neither good nor bad*, and hates him (13:22).
 
 **After.** She does not appear again. She is the reason given for Amnon's death two years later, *determined from the
-day that he forced his sister Tamar* (13:32; see [[Absalom Kills Amnon]]), and Absalom names his own daughter Tamar,
-*a woman with a beautiful face* (14:27, stored WEB; not yet ingested).
+day that he forced his sister Tamar* (13:32; see [[Absalom Kills Amnon]]), and Absalom's one daughter bears her name,
+*a woman with a beautiful face* (14:27; see [[Tamar (daughter of Absalom)]] and [[Absalom Returns to the King]]).
 
 See [[Amnon and Tamar]], [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]],
 [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]], and
@@ -61,10 +61,11 @@ Source: stored WEB Genesis 37:3; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 2
   13:1–20, [[Amnon and Tamar]].
 - Named as the cause of Absalom's hatred — 2 Samuel 13:22, [[Amnon and Tamar]]; and of Amnon's death, 13:32,
   [[Absalom Kills Amnon]].
-- Absalom's daughter named after her — 2 Samuel 14:27 *(not yet ingested)*.
+- Her name given to Absalom's daughter — 2 Samuel 14:27, [[Absalom Returns to the King]].
 - Listed as the sister of David's sons — 1 Chronicles 3:9 *(not yet ingested; WEB checked)*.
 
 ## Appears in
+- [[Absalom Returns to the King]] — 2 Samuel 14:27; not present; Absalom's daughter bears her name.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:32; not present; *determined from the day that he forced his sister Tamar*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *No, my brother, do not force me*; *where would I carry my shame?*; *speak to
   the king*; the torn robe; *desolate in her brother Absalom's house*.
@@ -78,6 +79,7 @@ Source: stored WEB Genesis 37:3; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 2
 - [[Dinah]] — the other daughter of Israel whose rape is told at length, and who never speaks
 - [[Tamar (daughter-in-law of Judah)]] — the other Tamar of a whole chapter (Genesis 38)
 - [[Joseph]] — the other wearer of a *kəṯōneṯ passîm*
+- [[Tamar (daughter of Absalom)]] — her niece, who bears her name (14:27)
 
 ## Themes associated
 - [[Sexual Sin]]

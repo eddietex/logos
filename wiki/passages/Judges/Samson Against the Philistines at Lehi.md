@@ -232,6 +232,8 @@ a round number of the dead. See
 - [[Samson and Delilah]] — Judges 16:11–12, 21; the new ropes again, and the fetters.
 - [[The Death of Samson]] — Judges 16:28, 31; *avenged*, the second prayer, and *twenty years* again.
 - 1 Samuel 19:5; 30:12; 2 Samuel 23:10, 12 — WEB at bible-api.com; not stored.
+- [[Absalom Returns to the King]] (2 Samuel 14:30–31) — Absalom burns Joab's barley to summon him; see
+  [[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]]
 
 ## Notes
 

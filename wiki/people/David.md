@@ -1002,7 +1002,23 @@ face* (14:24). Whether his *heart was toward* Absalom or against him (14:1), the
 
 Source: stored WEB 2 Samuel 12:1–7; 14:1–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The king kissed Absalom* — 2 Samuel 14:25–33
+
+He is not named in the pericope, nor anywhere in chapter 14; he is *the king*, nine times in nine verses, and the scale
+for Absalom's hair is *the king's weight* (14:26). For *two full years* he keeps the word of 14:24, and Absalom *didn't
+see the king's face* (14:28). Absalom's message reaches him through Joab: *Why have I come from Geshur? … let me see the
+king's face, and if there is iniquity in me, let him kill me* (14:32). They are David's own words to Jonathan when Saul
+sought his life, *if there is iniquity in me, kill me yourself* (1 Samuel 20:8). He calls Absalom; Absalom bows to the
+ground, *and the king kissed Absalom* (14:33). He says nothing the text records: no judgment, no pardon in words, no
+question about Amnon. When he parted from Jonathan he *bowed himself three times. They kissed one another, and wept, …
+and David wept the most* (1 Samuel 20:41); here no one weeps. See [[Absalom Returns to the King]] and
+[[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]].
+
+Source: stored WEB 1 Samuel 20:8, 41; 2 Samuel 14:24–33. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 14:25–33 — keeps Absalom from his face two full years; receives his demand through Joab; calls him and
+  kisses him.
 - 2 Samuel 14:1–24 — hears the woman of Tekoa's case; swears *not one hair of your son shall fall*; sees Joab's hand;
   has Absalom brought back but refuses to see his face.
 - 2 Samuel 13:23–39 — declines Absalom's invitation and blesses him; lets Amnon go; tears his garments at the report
@@ -1140,6 +1156,8 @@ Source: stored WEB 2 Samuel 12:1–7; 14:1–24. Hebrew WLC (OpenScriptures morp
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Absalom Returns to the King]] — 2 Samuel 14:28–33; *the king*, never named; *he didn't see the king's face*; *the king
+  kissed Absalom*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–24; the widow's case; *As Yahweh lives*; *Is the hand of Joab with you?*;
   *let him not see my face*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:24–39; *Why should he go with you?*; tears his garments; *mourned for his son

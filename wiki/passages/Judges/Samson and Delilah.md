@@ -244,6 +244,8 @@ Israelite family and made into an idol. See
 - [[The Death of Samson]] — Judges 16:23–31; Dagon's feast, the regrown hair's sequel, and the burial.
 - [[Micah's Idol and Levite]] — Judges 17:2–4; Micah's eleven hundred pieces of silver.
 - 1 Samuel 16:14 — *Now Yahweh's Spirit departed from Saul* (WEB at bible-api.com; not stored).
+- [[Absalom Returns to the King]] (2 Samuel 14:26) — *the hair of his head*, cut yearly and weighed; see
+  [[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]]
 
 ## Notes
 

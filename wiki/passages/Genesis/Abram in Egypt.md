@@ -267,6 +267,8 @@ perish. He went down into Egypt, and lived there, few in number."*
   applied: *"Out of Egypt I called my son."*
 - Hebrews 11:8–10 — the faith Abraham is commended for, written up from Genesis 12:1–9 and not from
   what follows it.
+- [[Absalom Returns to the King]] (2 Samuel 14:25, 27) — *to be so much praised*; *a woman with a beautiful face*; see
+  [[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]]
 
 ## Notes
 

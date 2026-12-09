@@ -31953,3 +31953,65 @@ morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`, `Prov
 `Amos`, downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the
 pages: the site of Tekoa and the etymology of its name; other readings of 14:14; Micah 6:10; 1 Kings 1:11–14; 1 Kings
 2:25.
+
+## [2026-12-09] ingest | 2 Samuel 14.25-33 — Absalom Returns to the King
+
+Unattended run (`/ingest auto`). Created [[Absalom Returns to the King]] (2 Samuel 14:25–33): *no one to be so much
+praised as Absalom for his beauty*; *from the sole of his foot even to the crown of his head there was no defect in
+him*; the hair cut yearly *because it was heavy on him*, weighed at *two hundred shekels, after the king's weight*;
+three unnamed sons and *one daughter, whose name was Tamar … a woman with a beautiful face*; *two full years* without
+the king's face; Joab twice *would not come*; the barley field set on fire; *Why have your servants set my field on
+fire?*; *Why have I come from Geshur? It would be better for me to be there still*; *let me see the king's face, and if
+there is iniquity in me, let him kill me*; the bow, and *the king kissed Absalom*. New person
+[[Tamar (daughter of Absalom)]]. New connections
+[[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]] (verbal parallel),
+[[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]],
+[[Two Full Years - Genesis 41.1, 2 Samuel 13.23 and 14.28, and Jeremiah 28.3]], and
+[[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]] (word studies), and
+[[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]] (thematic). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[Absalom]], [[Joab]], [[David]],
+[[Tamar (daughter of David)]], and [[Tamar (daughter-in-law of Judah)]] (link only); places [[Jerusalem]] and
+[[Geshur]]; themes [[Seeing and Being Seen]], [[Kingship and Empire]], [[Names and Naming]], [[Theft and Restitution]],
+[[Guilt and Conscience]], [[Forgiveness]], [[Mediation and Advocacy]], and [[Strife and Peacemaking]]; connections
+[[No Blemish in You - Song of Solomon 4.7, Leviticus 22.21, and 2 Samuel 14.25]] (*not yet fetched* replaced with the
+link, new paragraph), [[The Boil of Deuteronomy 28 on a Blameless Man]],
+[[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]],
+[[Fell on His Neck and Wept - The Running Embrace in Genesis and Luke]],
+[[On Me Be the Iniquity - 1 Samuel 25.24 and 2 Samuel 14.9]],
+[[The Light of the King's Face - Proverbs 16.15 and Job 29.23-25]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]] (new paragraphs);
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]] and
+[[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]] (links); *not yet ingested* references replaced with
+links on [[The Wise Woman of Tekoa]] and [[Amnon and Tamar]]; cross-references added on [[Absalom Kills Amnon]],
+[[Jonathan's Covenant and the Arrows]], [[Pharaoh's Dreams and Joseph's Rise]], [[Abram in Egypt]],
+[[Jacob, Leah, and Rachel]], [[Joseph in Potiphar's House]], [[David Kills Goliath]],
+[[Laws of Property and Restitution]], [[Samson Against the Philistines at Lehi]], [[The Reconciliation with Esau]],
+[[Curses for Disobedience]], [[The Second Test]], [[The Nazirite Vow]], and [[Samson and Delilah]]. Also updated
+`wiki/books/index.md` (27 / 43), People Index A-E (two revised), F-M (one revised), N-Z (one new, one revised),
+`wiki/places/index.md` (two revised), `wiki/themes/index.md` (eight revised), Connections Index A-C (one new, one
+revised), D-H (two new, one revised), I-N (one new, three revised), O-S (two revised), T-Z (one new, two revised), and
+`wiki/index.md`. Frontmatter totals: 560 passages, 471 people, 655 places, 88 themes, 1097 connections; 14 books
+started, 13 complete.
+
+Judgment calls: the planned boundary 14:25–33 and title stand; *returns to the king* because Absalom came back to the
+city at 14:23 and to the king's presence only at 14:33; 15:1 opens with *After this*. Absalom's daughter gets a page,
+[[Tamar (daughter of Absalom)]], qualified like the other two Tamars and filed under T; her three brothers are unnamed
+and get none. Maacah *the daughter of Abishalom*, Rehoboam, Abijah, and Micaiah daughter of Uriel are named on her page
+without pages of their own until Kings or Chronicles is ingested. A wording on [[Amnon and Tamar]] and
+[[Tamar (daughter of David)]] that had Absalom *name* his daughter Tamar was changed to say she *bears* the name: 14:27
+does not say who named her. [[God]] is not listed under people: he is not named in these verses.
+
+Contradiction flagged, not resolved: *Three sons were born to Absalom* (14:27) against *I have no son to keep my name in
+memory* (18:18), both stored WEB of 2 Samuel; written out on [[Absalom]], [[Absalom Returns to the King]], and
+[[Tamar (daughter of Absalom)]]. Recorded, not resolved: the relation of Tamar to Maacah *the daughter of Abishalom*;
+the standard of *the king's weight*; whether Absalom's hair or head caught in the oak (18:9 says *head*); why Joab would
+not come; what Joab told the king; the Ketiv and Qere at 14:30; what the kiss meant.
+
+Sources: 2 Samuel 14:25–33 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel, Job, Proverbs, Song of
+Solomon). Ezekiel 5:1–2; Jeremiah 28:3, 11; 1 Kings 15:2, 10; 2 Chronicles 11:20–21; 13:2 checked at bible-api.com
+(`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`,
+`2Chr`, `Ruth`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, and `Amos`, downloaded 2026-12-09; occurrence claims
+cover those files only. Recalled, not checked, and marked so on the pages: the modern weight of two hundred shekels;
+explanations of 14:27 against 18:18; the Greek addition at 14:27 and the later Tamar–Maacah harmonization; the tradition
+that Absalom's hair caught in the oak; Jeremiah 28:16–17.

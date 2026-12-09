@@ -336,6 +336,8 @@ words*. **Chapter 3 begins eleven verses later.**
 - [[I Repent in Dust and Ashes]] — Job 42:5–6: the ash-heap of 2:8 still under him, and *"to your face"* (2:5) answered by *"now my eye sees you"*.
 - [[The House of Mourning]] — Ecclesiastes 7:14 sets prosperity and adversity side by side as God's making. See
   [[Good and Adversity from God - Job 2.10 and Ecclesiastes 7.14]].
+- [[Absalom Returns to the King]] (2 Samuel 14:25) — the sole-to-crown formula for a body with *no defect*; see
+  [[The Boil of Deuteronomy 28 on a Blameless Man]]
 
 ## Notes
 

@@ -239,6 +239,8 @@ Saul falls on *the sword*, and the Philistines cut off his head and put his armo
 - 1 Samuel 16:7, 12 — the outward appearance — [[Samuel Anoints David]]
 - 1 Samuel 21:9 — Goliath's sword at Nob — [[David at Nob]]
 - Judges 1:21; 19:10–12 — Jerusalem still Jebusite; taken in [[David Takes Jerusalem]] (2 Samuel 5:6–9)
+- [[Absalom Returns to the King]] (2 Samuel 14:27) — *yəp̄aṯ marʾeh* of Absalom's daughter; see
+  [[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]]
 
 ## Notes
 

@@ -34,7 +34,8 @@ lets him kill Adonijah.
 **The hair.** Absalom is the son whose hair the next pericope weighs, *two hundred shekels, after the king's weight*
 (14:26, stored WEB), and who is caught by *his head* in the oak (18:9, stored WEB). The narrator does not say it was his
 hair that caught. The oath that not one hair of him should fall is kept by the king and broken by Joab, who brought him
-back (18:14).
+back (18:14). See [[Absalom Returns to the King]] and
+[[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]].
 
 ## Significance
 

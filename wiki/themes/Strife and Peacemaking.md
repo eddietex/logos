@@ -521,7 +521,14 @@ an imposed peace. See [[The War with Ammon and Aram]].
 Source: stored WEB Deuteronomy 20:11–12; Joshua 10:1, 4; 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb),
 2026-12-02.
 
+### Reconciled, and then the revolt — 2 Samuel 14:33–15:1
+
+The estrangement between the king and his son ends with a bow and a kiss (14:33), and nothing is said about its cause.
+The next words are *After this, Absalom prepared a chariot and horses for himself, and fifty men to run before him*
+(15:1, stored WEB). See [[Absalom Returns to the King]]. Source: stored WEB 2 Samuel 14:33; 15:1.
+
 ## Key passages
+- [[Absalom Returns to the King]] — 2 Samuel 14:33; the reconciliation that opens the revolt.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:19; Hadadezer's vassal kings *made peace with Israel, and served them*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; the war ended by negotiation; *he went in peace*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:26–28; Abner's plea against *bitterness in the latter end* and

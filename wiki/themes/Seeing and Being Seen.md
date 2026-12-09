@@ -588,7 +588,18 @@ day you see my face you shall die* (Exodus 10:28) are the earlier refusals; Davi
 [[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]]. Source: stored WEB Genesis 4:14;
 43:3; Exodus 10:28; 2 Samuel 14:20, 24. Hebrew WLC, 2026-12-09.
 
+### *Let me see the king's face* — 2 Samuel 14:25–33
+
+The narrator looks at Absalom first: no one so praised *for his beauty*, no defect *from the sole of his foot even to
+the crown of his head*, and a daughter who is *a woman with a beautiful face* (14:25, 27). Then he is not seen: *two full
+years … he didn't see the king's face* (14:28). His demand is *let me see the king's face* (*ʾerʾeh pənê hammeleḵ*,
+14:32), Jacob's phrase before meeting Esau, *afterward I will see his face* (*ʾerʾeh p̄ānāyw*, Genesis 32:20). The face is
+granted without a word (14:33). See [[Absalom Returns to the King]] and
+[[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]]. Source: stored WEB Genesis
+32:20; 2 Samuel 14:25–33. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom Returns to the King]] — 2 Samuel 14:25–33; Absalom's beauty; *he didn't see the king's face*; *let me see the king's face*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:24; *let him not see my face*.
 - [[Amnon and Tamar]] — 2 Samuel 13:5–8; *in my sight, that I may see it*; Amnon watches Tamar bake.
 - [[Nathan's Parable]] — 2 Samuel 12:9–12; *before your eyes … in the sight of this sun*.

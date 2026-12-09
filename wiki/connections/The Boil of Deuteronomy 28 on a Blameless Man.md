@@ -101,6 +101,14 @@ one, and God overrules it at 42:7. See [[Clean and Unclean]] and
 the curse. **Job is healed by neither — the epilogue restores his fortunes and never mentions his
 skin.** The one thing the text says about the disease at the end of the book is nothing at all.
 
+**The formula reversed — 2 Samuel 14:25.** In the WLC files checked, *from the sole of the foot to
+the crown of the head* (*mikkap̄ reḡel … wəʿaḏ qoḏqōḏ*) occurs three times: the curse (Deuteronomy
+28:35), Job's sores (Job 2:7), and Absalom, of whom *there was no defect* from foot to head (2 Samuel
+14:25). The phrase that measures a body wholly struck is used once for a body wholly unmarked, and
+the man so described is the next to rebel against his father. See [[Absalom Returns to the King]].
+Source: stored WEB Deuteronomy 28:35; Job 2:7; 2 Samuel 14:25. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Significance
 
 - **It supplies the book's engine without a word of argument.** One clause of description puts the

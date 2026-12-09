@@ -616,6 +616,8 @@ the one Israel comes from.**
 - Job 1:3 — *"the greatest of all the children of the east"*: the wiki's other instance of the
   region named at 29:1.
 - Joshua 9:22; 1 Samuel 19:17; 28:12 — *Why have you deceived me?* after 29:25 — [[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]]
+- [[Absalom Returns to the King]] (2 Samuel 14:27) — *yəp̄aṯ marʾeh* of Absalom's daughter; see
+  [[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]]
 
 ## Notes
 

@@ -304,6 +304,8 @@ David's own table (2 Samuel 9:1–13, recalled, not checked), answering the empt
 - 1 Samuel 19:18–24 — David's flight from Naioth in Ramah — [[Saul Among the Prophets at Naioth]]
 - Genesis 33:3–4 — bowing to the ground, kissing, and weeping — [[The Reconciliation with Esau]]
 - 1 Samuel 22:7–8, 13 — Saul calling David *the son of Jesse* (not yet ingested)
+- [[Absalom Returns to the King]] (2 Samuel 14:32–33) — *if there is iniquity in me, let him kill me*; the bow and the
+  kiss; see [[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]]
 
 ## Notes
 

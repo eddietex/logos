@@ -77,7 +77,8 @@ Amnon's mother Ahinoam and Absalom's mother Maacah; Tamar's mother is not named 
 Absalom's full sister, Maacah's daughter, from the way the text attaches her to Absalom (13:1, 4, 20, 22) and not from a
 statement. 1 Chronicles 3:9 lists her after all David's sons, *and Tamar was their sister* (WEB checked). *Yāp̄â*,
 *beautiful*, is the word of Sarai (Genesis 12:11, 14), Rachel (29:17), Abigail (1 Samuel 25:3), and David himself
-(*yəp̄ēh ʿênayim*, 16:12). Absalom will name his own daughter Tamar, *a woman with a beautiful face* (14:27).
+(*yəp̄ēh ʿênayim*, 16:12). Absalom's one daughter will bear the name Tamar, *a woman with a beautiful face* (14:27;
+[[Absalom Returns to the King]]).
 
 **Loved … sick … it seemed hard (13:1–2).** *Wayyeʾĕhāḇehā*, *and he loved her*. The verb is Jacob's for Rachel (Genesis
 29:18, 30) and Shechem's for Dinah, after the rape (*he loved the young lady*, 34:3); it was last used in 2 Samuel of
@@ -370,7 +371,7 @@ does not judge any of them aloud; the words, *folly*, *force*, *hate*, *desolate
 - [[A Garment Used as Evidence - The Coat and the Cloak]] — the garment motif
 - [[Absalom Kills Amnon]] (2 Samuel 13:23–39) — *after two full years*; Amnon killed; *determined from the day that he
   forced his sister Tamar* (13:32); *don't let my lord the king take the thing to his heart* (13:33)
-- 2 Samuel 14:27 *(not yet ingested; stored WEB)* — Absalom's daughter Tamar, *a woman with a beautiful face*
+- [[Absalom Returns to the King]] (2 Samuel 14:27) — Absalom's daughter Tamar, *a woman with a beautiful face*
 - 1 Chronicles 3:9 *(not yet ingested; WEB checked)* — *and Tamar was their sister*
 - Jeremiah 2:37 *(not yet ingested; WEB checked)* — *your hands on your head*
 

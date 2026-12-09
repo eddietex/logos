@@ -82,6 +82,35 @@ Tamar. See [[The Wise Woman of Tekoa]],
 Source: stored WEB Numbers 35:20–21; 2 Samuel 13:23–29; 14:1–24; 18:5, 29, 32. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
 
+### *Let me see the king's face* — 2 Samuel 14:25–33
+
+The narrator stops to describe him, in the terms once used for Saul (1 Samuel 9:2): *in all Israel there was no one to
+be so much praised as Absalom for his beauty*; *from the sole of his foot even to the crown of his head there was no
+defect (mûm) in him* (14:25). He cuts his hair once a year *because it was heavy on him*, and weighs it, *two hundred
+shekels, after the king's weight* (14:26). He has three sons, unnamed, and a daughter,
+[[Tamar (daughter of Absalom)]], who bears his sister's name (14:27). He lives *two full years in Jerusalem* without
+seeing the king's face, the same span he waited before killing Amnon (14:28; 13:23). He sends for Joab twice and Joab
+will not come; he has his servants set Joab's barley on fire, and Joab comes (14:29–31). His message for the king says
+that Geshur would have been better, and borrows David's words to Jonathan: *let me see the king's face, and if there is
+iniquity in me, let him kill me* (14:32; 1 Samuel 20:8). He comes, bows on his face to the ground, *and the king kissed
+Absalom* (14:33). He confesses nothing and is asked nothing; the next verse is his chariot and fifty runners (15:1,
+stored WEB). See [[Absalom Returns to the King]],
+[[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]],
+[[Two Full Years - Genesis 41.1, 2 Samuel 13.23 and 14.28, and Jeremiah 28.3]],
+[[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]],
+[[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]], and
+[[No Blemish in You - Song of Solomon 4.7, Leviticus 22.21, and 2 Samuel 14.25]].
+
+**Contradiction recorded: three sons, and *I have no son*.** 2 Samuel 14:27 says *Three sons were born to Absalom*;
+2 Samuel 18:18 (stored WEB; not yet ingested) has him raise a pillar *for he said, "I have no son to keep my name in
+memory."* Both statements are in the stored WEB of the same book. The wiki records both and does not reconcile them; the
+proposals that the sons died young, or that 18:18 reports something said earlier, are recalled, not checked. The Greek
+addition at 14:27 making Tamar the mother of Abijah, and the relation of *Maacah the daughter of Abishalom* (1 Kings
+15:2) to this Absalom, are set out on [[Tamar (daughter of Absalom)]].
+
+Source: stored WEB 1 Samuel 9:2; 20:8; 2 Samuel 13:23; 14:25–33; 15:1; 18:18. WEB 1 Kings 15:2 checked at bible-api.com
+(`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -93,8 +122,12 @@ Source: stored WEB Numbers 35:20–21; 2 Samuel 13:23–29; 14:1–24; 18:5, 29,
 - Revolts at Hebron; dies in the oak — 2 Samuel 15–18 *(not yet ingested)*.
 - Brought back from Geshur by Joab after the wise woman of Tekoa's plea; lives in his own house in Jerusalem and does
   not see the king's face — 2 Samuel 14:1–24, [[The Wise Woman of Tekoa]].
+- Praised for his beauty; his hair weighed; three sons and Tamar; two years without the king's face; burns Joab's
+  field; *let me see the king's face*; bows, and the king kisses him — 2 Samuel 14:25–33, [[Absalom Returns to the King]].
 
 ## Appears in
+- [[Absalom Returns to the King]] — 2 Samuel 14:25–33; *no defect in him*; the hair weighed; *two full years*; Joab's
+  field burned; *if there is iniquity in me*; *the king kissed Absalom*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1, 13, 21–24; *his banished one*; *the young man Absalom*; brought home and
   *didn't see the king's face*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; the shearing at Baal Hazor; *Haven't I commanded you?*; Amnon killed;
@@ -118,6 +151,7 @@ Source: stored WEB Numbers 35:20–21; 2 Samuel 13:23–29; 14:1–24; 18:5, 29,
 - [[Chileab]], [[Shephatiah (son of David)]], [[Ithream]] — his half-brothers born at Hebron
 - [[Joab]] — who arranges his return and fetches him from Geshur (14:1–23)
 - [[The Woman of Tekoa]] — who pleads for his return in a story (14:2–20)
+- [[Tamar (daughter of Absalom)]] — his one daughter, who bears his sister's name (14:27)
 
 ## Themes associated
 - [[Kingship and Empire]]
@@ -126,3 +160,5 @@ Source: stored WEB Numbers 35:20–21; 2 Samuel 13:23–29; 14:1–24; 18:5, 29,
 - [[Brotherhood]]
 - [[Deception]]
 - [[Hospitality]]
+- [[Seeing and Being Seen]]
+- [[Names and Naming]]

@@ -255,7 +255,17 @@ The case it stands for is not theft. See [[Nathan's Parable]] and
 [[Fourfold Restitution - Exodus 22, Nathan's Parable, and Zacchaeus]]. Source: stored WEB Exodus 22:1; 2 Samuel 12:5–6.
 Hebrew WLC, 2026-12-09.
 
+### The burned field — 2 Samuel 14:30–31
+
+Absalom has Joab's barley set on fire to make him come (14:30). The law makes the one who lit a fire repay, even for one
+that spread on its own (Exodus 22:6). The text records Joab's question, *Why have your servants set my field on fire?*
+(14:31), and no repayment. In Nathan's parable David had sentenced the rich man to *restore the lamb fourfold* (12:6).
+See [[Absalom Returns to the King]] and
+[[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]]. Source: stored WEB Exodus 22:6;
+2 Samuel 12:6; 14:30–31.
+
 ## Key passages
+- [[Absalom Returns to the King]] — 2 Samuel 14:30–31; Joab's barley burned; no restitution recorded.
 - [[Nathan's Parable]] — 2 Samuel 12:5–6; *He must restore the lamb fourfold*.
 
 - [[Wives for Benjamin]] — Judges 21:20–23; the dancers *carried off*, *gāzal*.

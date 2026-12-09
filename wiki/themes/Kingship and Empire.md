@@ -1106,7 +1106,16 @@ Joab's message, *lest … it be called by my name* (12:28), keeps the conquest i
 
 Source: stored WEB 2 Samuel 1:10; 12:26–31. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Praised as Saul was — 2 Samuel 14:25–26
+
+Absalom is introduced in the terms used for Saul, the most admired man in Israel (14:25; 1 Samuel 9:2), at the moment
+he is about to make his bid for the throne (15:1–12, stored WEB). His hair is weighed *after the king's weight*
+(*bəʾeḇen hammeleḵ*, 14:26), a royal standard named only here. In chapter 14 the narrator never names David; he is *the
+king*. See [[Absalom Returns to the King]]. Source: stored WEB 1 Samuel 9:2; 2 Samuel 14:25–33; 15:1–12. Hebrew WLC,
+2026-12-09.
+
 ## Key passages
+- [[Absalom Returns to the King]] — 2 Samuel 14:25–26, 33; beauty like Saul's; *the king's weight*; *the king* nine times.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; *the royal city*; the crown of Ammon *set on David's head*.
 - [[David and Bathsheba]] — 2 Samuel 11:1–27; *But David stayed at Jerusalem*; the king who sends and takes.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1, 19; Hanun's accession; Hadadezer's vassal kings change masters.

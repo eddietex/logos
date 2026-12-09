@@ -18,7 +18,7 @@ tags: [connection]
 - **Deuteronomy 15:21** — [[Consecrate the Firstborn of the Herd and Flock]] *(stored WEB; ingested)* — *"If it has any defect, is lame
   or blind, or has any defect whatever, you shall not sacrifice it"* (*mûm*, WLC, morphhb); the
   defective firstling is eaten at home instead.
-- **2 Samuel 14:25** *(not yet fetched; WEB checked at bible-api.com)* — Absalom: *"From the sole of
+- **2 Samuel 14:25** — [[Absalom Returns to the King]] *(stored WEB; ingested)* — Absalom: *"From the sole of
   his foot even to the crown of his head there was no defect in him"* (*lōʾ-hāyâ ḇô mûm*)
 - **Daniel 1:4** *(not yet fetched; WEB checked at bible-api.com)* — *"youths in whom was no defect,
   but well-favored"* (*ʾăšer ʾên-bāhem kol-mûm*)
@@ -78,6 +78,14 @@ a running sore), and verse 25 calls an unacceptable animal "the bread of your Go
 incomplete bull or lamb as a freewill offering but not for a vow, so even the ritual sense has a
 stated exception. This addition compares the WEB wording only and makes no new source-language
 claim beyond the Hebrew already cited above. Source: stored WEB Leviticus 21:17; 22:17–25.
+
+**Absalom's verse now ingested.** [[Absalom Returns to the King]] sets 14:25 in its chapter. The
+full phrase, *from the sole of his foot even to the crown of his head*, is in the WLC files checked
+otherwise the formula of a body covered with sores (Deuteronomy 28:35; Job 2:7); see
+[[The Boil of Deuteronomy 28 on a Blameless Man]]. The verse is followed by his hair weighed, his
+children counted, a field burned, and the kiss that precedes his revolt; the earlier note that praise
+of his body is not praise of his character stands. Source: stored WEB 2 Samuel 14:25–33; Deuteronomy
+28:35; Job 2:7. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Significance
 

@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Two years in the city, and then the king — 2 Samuel 14:28–33
+
+*Absalom lived two full years in Jerusalem, and he didn't see the king's face* (14:28): living in the king's city and
+kept out of the king's presence. Joab's field is *near* Absalom's (14:30), and Joab comes *to his house* (14:31); where
+the fields lay, the text does not say. The banishment ends inside the city, before the king: Absalom *bowed himself on
+his face to the ground before the king; and the king kissed Absalom* (14:33). See [[Absalom Returns to the King]].
+Source: stored WEB 2 Samuel 14:28–33.
+
 ### Home, but not at court — 2 Samuel 14:4–24
 
 Not named until 14:23, but the king's court is where the woman of [[Tekoa]] pleads (14:4–20). Joab brings Absalom *to
@@ -232,6 +240,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[Absalom Returns to the King]] — 2 Samuel 14:28–33; two years without the king's face; the kiss.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:23–24; Absalom brought there and kept from the king's face.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:30–36; not named; the king hears the false report; the watchman; the sons
   return.
@@ -308,3 +317,4 @@ identified. Source: stored WEB Song 7:10–8:4.
   13:30–36, [[Absalom Kills Amnon]]
 - Absalom brought back to Jerusalem and kept in his own house, not seeing the king's face — 2 Samuel 14:23–24,
   [[The Wise Woman of Tekoa]]
+- Absalom lives two years without seeing the king's face, then is called and kissed — 2 Samuel 14:28–33, [[Absalom Returns to the King]]

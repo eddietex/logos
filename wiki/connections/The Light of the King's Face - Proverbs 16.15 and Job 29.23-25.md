@@ -88,6 +88,11 @@ next pericope counts it, *two full years* (14:28). See [[The Wise Woman of Tekoa
 [[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]]. Source: stored WEB 2 Samuel 14:24,
 28.
 
+**2 Samuel 14:28–33.** Two years out of the light, Absalom demands it: *let me see the king's face, and if there is
+iniquity in me, let him kill me* (14:32). He puts the choice the proverbs describe, the king's face as life or the king's
+wrath as death (Proverbs 16:14–15), to the king himself. He is received with a kiss (14:33), and within a chapter is
+seeking the king's life. See [[Absalom Returns to the King]]. Source: stored WEB Proverbs 16:14–15; 2 Samuel 14:28–33.
+
 ## Significance
 
 The connection joins [[Kingship and Empire]] to [[Light and Darkness]] and to the rain of

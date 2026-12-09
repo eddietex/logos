@@ -38,7 +38,7 @@ for David's servants, a return to Jerusalem the narrator does not narrate.
 **The beard in the law and the prophets.** Priests *shall not … shave off the corners of their beards* (Leviticus 21:5),
 and no Israelite is to *clip off the edge of your beard* (19:27). Isaiah and Jeremiah describe Moab in mourning: *every
 beard is cut off*; *every beard clipped* (Isaiah 15:2; Jeremiah 48:37, WEB checked). Absalom, whose hair will be his
-undoing, *cut the hair of his head* once a year, *because it was heavy on him* (2 Samuel 14:26, stored WEB; not yet ingested).
+undoing, *cut the hair of his head* once a year, *because it was heavy on him* (2 Samuel 14:26, [[Absalom Returns to the King]]).
 
 ## Significance
 

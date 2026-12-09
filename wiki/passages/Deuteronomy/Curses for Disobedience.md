@@ -182,6 +182,8 @@ Complete unit copied from stored WEB:
 - [[Lend and Not Borrow - Deuteronomy 15 and 28]]
 - [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]]
 - 1 Samuel 21:13–15 — *madness*, *šiggāʿôn* (28:28), and *drive you mad* (28:34) share the root of Achish's *madmen*; David feigns the curse — [[David Feigns Madness at Gath]]
+- [[Absalom Returns to the King]] (2 Samuel 14:25) — *from the sole of his foot even to the crown of his head there was
+  no defect in him*; see [[The Boil of Deuteronomy 28 on a Blameless Man]]
 
 ## Notes
 

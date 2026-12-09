@@ -135,6 +135,8 @@ it, it need not; and a hired thing *"came for its lease"* (22:14–15).
 - [[The Lamp of the Commandment]] — Proverbs 6:30–31; the hungry thief who restores sevenfold,
   *yəšallēm*, set as the lesser case against adultery.
 - [[No Witness Against Her - Numbers 5, Exodus 22, and Deuteronomy 19]] — Exodus 22:10–11; an oath where no one saw, with [[The Suspected Wife]]
+- [[Absalom Returns to the King]] (2 Samuel 14:30–31) — Joab's barley set on fire, no restitution recorded; see
+  [[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]]
 
 ## Notes
 
