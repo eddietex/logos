@@ -76,3 +76,11 @@ two words; the Amalekite's Saul shares his last. The Amalekite then claims the p
 Saul's armor bearer refused: *So I stood beside him and killed him*, *wāʾămōṯəṯēhû* (1:10). See
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored WEB Judges 9:54;
 1 Samuel 31:4; 2 Samuel 1:9–10. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 11:21 — the thing Abimelech feared said aloud
+
+Abimelech asked to be killed *that men not say of me, 'A woman killed him'* (Judges 9:54). Joab, scripting David's
+anger, says it: *Who struck Abimelech the son of Jerubbesheth? Didn't a woman cast an upper millstone on him from the
+wall, so that he died at Thebez?* (2 Samuel 11:21). The armor bearer's sword does not enter the retelling. See
+[[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]] and [[David and Bathsheba]]. Source: stored WEB Judges 9:53–54;
+2 Samuel 11:21.

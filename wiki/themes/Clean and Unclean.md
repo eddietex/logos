@@ -587,8 +587,20 @@ Deuteronomy 23:10–11). Because ordinary bodily uncleanness ended at evening af
 absence on day one but not on day two (20:27). No fault or sin is implied by Saul's assumption. See
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB Leviticus 15:16; Deuteronomy 23:10–11; 1 Samuel 20:24–27.
 
+### *Purified from her uncleanness* — 2 Samuel 11:4
+
+*She was purified from her uncleanness* (*miṯqaddešeṯ miṭṭumʾāṯāh*, *sanctifying herself from her impurity*, WLC). The
+clause explains the bath of 11:2 as the cleansing of Leviticus 15:19–28 (*if she is cleansed of her discharge, then she
+shall count to herself seven days, and after that she shall be clean*), and it establishes that the child conceived
+is David's. The narrative records a woman keeping the purity law at the moment a king breaks the law of adultery. Uriah's
+refusal to go home (11:11) is consistent with the war-camp rule of Deuteronomy 23:9–14 but does not invoke it; see the
+correction on [[Kept from Women - Consecration at Sinai, the Holy Camp, and Nob]]. See [[David and Bathsheba]] and
+[[Bodily Purification - Childbirth and Discharges in Leviticus 12 and 15]]. Source: stored WEB 2 Samuel 11:2, 4, 11;
+Leviticus 15:19–28; Deuteronomy 23:9–14. Hebrew WLC, 2026-12-09.
+
 ## Key passages
 
+- [[David and Bathsheba]] — 2 Samuel 11:4; *she was purified from her uncleanness*.
 - [[David at Nob]] — 1 Samuel 21:4–5; three days' abstinence from women as the condition for eating the holy show bread.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:26; Saul assumes David is ritually unclean on day one of the new-moon feast.
 - [[The Altar of Witness by the Jordan]] — Joshua 22:10–34.

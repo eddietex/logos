@@ -1226,7 +1226,20 @@ and served them* (10:19). Ammon's own war is left open for 11:1 and 12:26–31. 
 
 Source: stored WEB 2 Samuel 10:1–19; 11:1; 12:26–31. WEB 1 Chronicles 19 checked at bible-api.com, 2026-12-02.
 
+### The siege of Rabbah, and a death arranged in it — 2 Samuel 11:1, 14–25
+
+The war of chapter 10 resumes *at the time when kings go out*, with Joab and *all Israel* ravaging Ammon and besieging
+Rabbah (11:1). Inside the siege the narrator places a death ordered by letter: *Send Uriah to the forefront of the
+hottest battle, and retreat from him* (11:15). Joab's version costs more lives, *some of the people … even of David's
+servants* (11:17). The messenger's report gives the siege's tactics, a sally, a pursuit to the gate, archers on the wall
+(11:23–24), and Joab's message measures them against Abimelech's death at Thebez (11:21). David answers with a soldier's
+proverb, *the sword devours one as well as another*, and an order, *Make your battle stronger against the city* (11:25).
+See [[David and Bathsheba]], [[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]], and
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]]. Source: stored WEB 2 Samuel 11:1,
+14–25.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:1, 14–25; Rabbah besieged; Uriah placed and killed; *the sword devours one as well as another*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; Ammon's hired Arameans; the battle *before and behind*; Helam; the vassals' peace.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–14; the wars of every border; hamstrung horses; *Yahweh gave victory to David wherever he went*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; two battles with the Philistines in the valley of Rephaim; *Yahweh

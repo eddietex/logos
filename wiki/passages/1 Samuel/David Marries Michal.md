@@ -199,7 +199,9 @@ Michal's love is what makes her a snare in Saul's plan, and the same love will m
 sends men to kill him in his house (19:11–17, now [[Michal Helps David Escape]], where the narrator calls her
 *David's wife* and does not name her love); then Saul gives her to Palti son of
 Laish (25:44), and David demands her back (2 Samuel 3:13–16). The plan to kill David *by the hand of the Philistines*
-is the plan David will carry out against Uriah (2 Samuel 11:14–17, recalled, not checked; no 2 Samuel WEB stored).
+is the plan David will carry out against Uriah (2 Samuel 11:14–17, now stored WEB and ingested as
+[[David and Bathsheba]]; see
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]).
 
 ## Key verses
 
@@ -256,6 +258,8 @@ is the plan David will carry out against Uriah (2 Samuel 11:14–17, recalled, n
 - 2 Samuel 12:1–4 — *the poor man* of Nathan's parable (not yet ingested)
 - 2 Samuel 21:8 — Adriel's sons, and the Merab/Michal reading (not yet ingested)
 - [[David's Prayer Before Yahweh]] (2 Samuel 7:18) — *Who am I, Lord Yahweh, and what is my house*
+- [[David and Bathsheba]] (2 Samuel 11:14–17) — the plan *by the hand of* the enemy, made by David against Uriah —
+  [[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]
 
 ## Notes
 
@@ -278,5 +282,5 @@ daughters, or something else. Whether David knew the offers were traps. 2 Samuel
 Leningrad Codex (OpenScriptures morphhb) XML, files `Gen` through `2Sam` and `Ruth`, downloaded fresh 2026-11-28;
 occurrence claims cover those files only, and lemma, homonym, and stem claims follow morphhb's tagging. Recalled, not
 checked, and flagged where made: *Meholathite* as Abel Meholah; the *Merab* reading of 2 Samuel 21:8; the Greek
-*hundred* at 18:27; Uriah and the hand of the Ammonites (2 Samuel 11:14–17). No lexicon or Septuagint text was
+*hundred* at 18:27; Uriah and the hand of the Ammonites (2 Samuel 11:14–17; since checked, 2026-12-09). No lexicon or Septuagint text was
 consulted.

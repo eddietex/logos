@@ -22,7 +22,7 @@ See [[David's Kindness to Mephibosheth]]. Source: stored WEB 2 Samuel 4:4; 9:4â€
 
 **Ammiel.** The father's name is also that of the spy of Dan (*Ammiel the son of Gemalli*, Numbers 13:12) and, in
 Chronicles, of Bathsheba's father (*Bathshua the daughter of Ammiel*, 1 Chronicles 3:5, WEB checked; *Eliam* at
-2 Samuel 11:3). The text identifies this Ammiel with neither. The wiki gives him no page.
+2 Samuel 11:3; see [[Eliam (father of Bathsheba)]]). The text identifies this Ammiel with neither. The wiki gives him no page.
 
 ### Ahead (not yet ingested)
 

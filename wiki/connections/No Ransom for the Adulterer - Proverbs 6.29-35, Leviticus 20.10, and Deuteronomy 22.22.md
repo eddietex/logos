@@ -118,3 +118,12 @@ the Masorah*, 2026-10-25. Exodus 34:14 as recorded on [[Envy]].
 
 Numbers 5 and Song 8:6–7 are now stored and ingested; the earlier verification date above is retained
 as provenance, not as their current storage status.
+
+### The king's case — 2 Samuel 11
+
+[[David and Bathsheba]] is the Bible's narrative of adultery by a king with a soldier's wife. Neither Leviticus 20:10 nor
+Deuteronomy 22:22 is cited in 2 Samuel 11–12, and the death penalty they set is not applied to either party; Nathan's
+sentence is *the sword will never depart from your house* and the death of the child (12:10, 14, stored WEB). Proverbs
+6:34–35's jealous husband, who *won't spare in the day of vengeance*, has no counterpart: the husband is dead before
+he could know. See [[Uriah the Hittite]] and [[Bathsheba]]. Source: stored WEB Proverbs 6:34–35; Leviticus 20:10;
+Deuteronomy 22:22; 2 Samuel 11:1–27; 12:10, 14.

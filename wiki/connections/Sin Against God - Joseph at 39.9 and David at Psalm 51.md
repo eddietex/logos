@@ -126,3 +126,13 @@ proposition, on the false charge, or on the imprisonment. **The only moral vocab
 in the mouth of the person refusing**, and Genesis puts no comment of its own beside it.
 
 See [[Sexual Sin]], [[Sin]], [[Righteousness]], [[Joseph]], and [[Potiphar's Wife]].
+
+### The narrative behind the psalm's title — 2 Samuel 11
+
+The act the psalm's heading points to is now ingested as [[David and Bathsheba]]. The narrative supports the psalm's
+*against you* in one respect: its single reference to Yahweh is the closing verdict, *the thing that David had done
+displeased Yahweh*, literally *was evil in the eyes of Yahweh* (11:27), the phrase Psalm 51:4 uses for *done that which
+is evil in your sight* (recalled, not checked). It also shows the wrongs to [[Uriah the Hittite]], *his wife taken* and
+*slain … with the sword of the children of Ammon* (12:9), which Nathan names first. See also
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]]. Source: stored WEB 2 Samuel 11:27;
+12:9. Psalm 51:4 recalled, not checked.

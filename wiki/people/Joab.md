@@ -13,6 +13,23 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### The letter, the wall, and the messenger — 2 Samuel 11:1–25
+
+Sent with *all Israel* against Ammon, Joab ravages the land and besieges Rabbah (11:1). He sends Uriah to David on
+request (11:6), and Uriah calls him *my lord Joab* (11:11). David's letter, carried by Uriah, orders him to set Uriah
+*in the forefront of the hottest battle* and pull back (11:15). Joab does not do it that way: he assigns Uriah *to the
+place where he knew that valiant men were*, and when the city sallies, *some of the people fell, even of David's
+servants; and Uriah the Hittite died also* (11:16–17). He then writes the report's ending in advance. If the king's
+anger rises over going near the wall, and the king cites *Abimelech the son of Jerubbesheth*, killed by a woman's
+millstone at Thebez (Judges 9:53), the messenger is to say *Your servant Uriah the Hittite is also dead* (11:19–21).
+Joab knows Judges 9, knows David will reach for it, and knows the one sentence that will end his anger. David's answer
+is the cover he needs: *Don't let this thing displease you, for the sword devours one as well as another. Make your
+battle stronger against the city* (11:25). The man who killed Abner on his own account (3:27) now kills Uriah on David's,
+and holds the letter. See [[David and Bathsheba]], [[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]], and
+[[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]].
+
+Source: stored WEB 2 Samuel 11:1–25; 3:27; Judges 9:53. Hebrew WLC, 2026-12-09.
+
 ### Two fronts, and *what seems good to him* — 2 Samuel 10:7–14
 
 David sends *Joab, and all the army of the mighty men* against Ammon and its hired Arameans (10:7). Seeing *the battle was
@@ -131,8 +148,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - *Over the army* in David's list of officers; credited in Psalm 60's title with the Valley of Salt — 2 Samuel 8:16.
 - Commands against Ammon and Aram; divides the army with Abishai; *may Yahweh do what seems good to him*; the
   Arameans flee before him — 2 Samuel 10:7–14.
+- Besieges Rabbah; on David's written order, sets Uriah where the valiant men are, and Uriah dies; scripts the
+  messenger's report with Abimelech at Thebez — 2 Samuel 11:1, 14–25.
 
 ## Appears in
+- [[David and Bathsheba]] — 2 Samuel 11:1, 6, 11, 14–25; besieges Rabbah; receives David's letter; Uriah's death; *Who
+  struck Abimelech the son of Jerubbesheth?*
 - [[The War with Ammon and Aram]] — 2 Samuel 10:7–14; commands *all the army of the mighty men*; the battle on two fronts; *Be
   courageous, and let us be strong*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; *Joab the son of Zeruiah was over the army*.
@@ -152,6 +173,7 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[David]] — his uncle (1 Chronicles 2:15–16) and king
 - [[Abner]] — Saul's army captain, whom Joab fights at Gibeon (2 Samuel 2:13–28) and later kills at Hebron (3:27–30)
 - [[Benaiah (son of Jehoiada)]] — commander of the guard in the same list (8:18), and later in Joab's place (1 Kings 2:35)
+- [[Uriah the Hittite]] — his soldier, whom he places at the wall on David's order (2 Samuel 11:11, 16–17)
 
 ## Themes associated
 - [[War]]
@@ -161,3 +183,4 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Oaths and Vows]]
 - [[Curse]]
 - [[Blood]]
+- [[Deception]]

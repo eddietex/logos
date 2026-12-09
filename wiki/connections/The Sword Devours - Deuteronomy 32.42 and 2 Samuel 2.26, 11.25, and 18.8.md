@@ -12,7 +12,7 @@ tags: [connection]
 - [[The Battle at the Pool of Gibeon]] — **2 Samuel 2:26** — *Then Abner called to Joab, and said, "Shall the sword
   devour forever? Don't you know that it will be bitterness in the latter end? How long will it be then, before you ask
   the people to return from following their brothers?"*
-- **2 Samuel 11:25** *(not yet ingested; stored WEB)* — *Then David said to the messenger, "Tell Joab, 'Don't let this
+- [[David and Bathsheba]] — **2 Samuel 11:25** — *Then David said to the messenger, "Tell Joab, 'Don't let this
   thing displease you, for the sword devours one as well as another. Make your battle stronger against the city, and
   overthrow it.' Encourage him."*
 - **2 Samuel 18:8** *(not yet ingested; stored WEB)* — *For the battle was there spread over the surface of all the
@@ -27,7 +27,7 @@ tags: [connection]
 |---|---|---|---|
 | **Deuteronomy 32:42** | *wəḥarbî tōʾḵal bāśār* | Yahweh | *flesh* of Israel's enemies in divine vengeance |
 | **2 Samuel 2:26** | *hălāneṣaḥ tōʾḵal ḥereḇ* | [[Abner]] to [[Joab]] | Israelite *brothers* at Gibeon |
-| **2 Samuel 11:25** | *kî ḵāzōh wəḵāzeh tōʾḵal heḥāreḇ* | [[David]] to [[Joab]] | Uriah the Hittite and David's own soldiers before Rabbah |
+| **2 Samuel 11:25** | *kî ḵāzōh wəḵāzeh tōʾḵal heḥāreḇ* | [[David]] to [[Joab]] | [[Uriah the Hittite]] and David's own soldiers before Rabbah |
 | **2 Samuel 18:8** | *mēʾăšer ʾāḵəlâ haḥereḇ* | Narrator | Israelites fighting Israelites in the forest of Ephraim |
 
 (A fifth verse containing both lemmas in that range, 2 Kings 6:22, sets *sword* against literal eating — *set bread
@@ -57,3 +57,12 @@ landscape itself joining the sword to consume Israel in civil war (18:8). See [[
 Sources: stored WEB Deuteronomy 32:42; 2 Samuel 2:26; 11:25; 12:10; 18:8. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and
 `1Chr`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 2 Samuel 11:25 in its chapter
+
+With 2 Samuel 11 ingested, the sentence before the proverb matters as much as the proverb: *ʾal-yēraʿ bəʿênêḵā
+ʾeṯ-haddāḇār hazzeh*, *let not this thing be evil in your eyes* (WLC), the words God spoke to Abraham over Ishmael
+(Genesis 21:12), which the narrator turns back on David two verses later, *the thing that David had done was evil in the
+eyes of Yahweh* (11:27). The devouring sword is David's reason why Joab should not see the death as evil. See
+[[David and Bathsheba]] and [[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]].
+Source: stored WEB Genesis 21:12; 2 Samuel 11:25, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -748,7 +748,15 @@ earlier in the chapter (3:9); David's earlier use of it was *to the enemies of D
 [[Joab Murders Abner]] and [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB
 1 Samuel 25:22; 2 Samuel 3:9, 35. Hebrew WLC, 2026-12-01.
 
+### *As you live, and as your soul lives* — 2 Samuel 11:11
+
+Uriah swears by the king's life, to the king, that he will not go home to his wife: *ḥayyeḵā wəḥê nap̄šeḵā ʾim-ʾeʿĕśeh
+ʾeṯ-haddāḇār hazzeh* (WLC). The oath has no divine half; Yahweh is not named in the chapter until 11:27. The thing he
+swears not to do is what the king has already done with her. See [[David and Bathsheba]] and
+[[By the Life of Pharaoh - Oaths Sworn by a King]]. Source: stored WEB 2 Samuel 11:11, 27. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:11; Uriah's oath by the king's life.
 - [[Joab Murders Abner]] — 2 Samuel 3:35; *God do so to me, and more also*, David's fast until sunset.
 - [[Abner Comes Over to David]] — 2 Samuel 3:9–10; *God do so to Abner, and more also*; *as Yahweh has sworn to David*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:27; Joab's unique oath *As God lives* (*ḥay hāʾĕlōhîm*).

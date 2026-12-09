@@ -52,7 +52,7 @@ appear only in these lists:
 | Eliphelet | Eliphelet | Eliphelet |
 
 2 Samuel has eleven names; both Chronicles lists have thirteen, adding an Eliphelet/Elpelet and Nogah. 1 Chronicles 3
-gives the first four a mother, *Bathshua the daughter of Ammiel* (3:5), the woman 2 Samuel calls *Bathsheba, the daughter
+gives the first four a mother, *Bathshua the daughter of Ammiel* (3:5), the woman 2 Samuel calls [[Bathsheba]], *Bathsheba, the daughter
 of Eliam* (11:3, stored WEB). 1 Chronicles 14:7 has *Beeliada* where the others have *Eliada*, *bəʿelyāḏāʿ*, *baʿal* where
 they have *ʾēl* (WLC; compare *Ishbosheth* and *Eshbaal*, [[Ishbosheth]]).
 

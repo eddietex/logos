@@ -31,7 +31,7 @@ stored WEB 1 Samuel 10:7; 14:7; 2 Samuel 7:1–17. Hebrew WLC (OpenScriptures mo
 
 ### What is still ahead
 
-He is sent to David after Bathsheba and Uriah with the parable of the rich man and the poor man's lamb, and says *You
+He is sent to David after [[Bathsheba]] and [[Uriah the Hittite]] with the parable of the rich man and the poor man's lamb, and says *You
 are the man* (2 Samuel 12:1–15, stored WEB; not yet ingested). Yahweh sends word *by the hand of Nathan the prophet* to
 name Bathsheba's second son *Jedidiah* (12:25). With Bathsheba he secures the throne for Solomon against Adonijah, and
 anoints him with Zadok (1 Kings 1:11–45, recalled, not checked). Chronicles cites *the history of Nathan the prophet*

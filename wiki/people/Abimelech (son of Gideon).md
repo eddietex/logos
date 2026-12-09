@@ -88,12 +88,22 @@ yet *the curse of Jotham … came on them* (9:57). See [[The Woman of Thebez]],
 [[God Repaid - Adoni-Bezek, Joseph's Brothers, and Abimelech]]. Source: stored WEB Judges 7:17; 8:17;
 9:22–57; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
 
+### Cited at Rabbah — 2 Samuel 11:21
+
+Joab imagines David citing Abimelech's death as the lesson against going near a wall: *Who struck Abimelech the son of
+Jerubbesheth? Didn't a woman cast an upper millstone on him from the wall, so that he died at Thebez?* (2 Samuel 11:21).
+He is named by his father's name with *bōšeṯ*, *shame*, for *Baal* (*Yərubbešeṯ*, WLC), and the retelling says the
+thing he died to prevent, that *a woman killed him* (Judges 9:54). See
+[[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]] and [[David and Bathsheba]]. Source: stored WEB Judges 9:53–54;
+2 Samuel 11:21. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 - Born to Gideon's concubine in Shechem, and named by Gideon — Judges 8:31
 - Asks Shechem to choose *one* ruler; paid from Baal Berith's house; kills his seventy brothers on one stone; made king by the oak of the pillar — Judges 9:1–6
 - Prince over Israel three years; Shechem turns against him; defeats Gaal — Judges 9:22–41
 - Destroys Shechem and sows it with salt; burns the tower of Shechem — Judges 9:42–49
 - Killed at Thebez by a woman's millstone and his armor bearer's sword — Judges 9:50–54
+- Cited by Joab as the warning against going near a wall — 2 Samuel 11:21
 
 ## Appears in
 - [[Gideon's Ephod and Death]] — Judges 8:31.
@@ -101,6 +111,7 @@ yet *the curse of Jotham … came on them* (9:57). See [[The Woman of Thebez]],
 - [[Jotham's Fable]] — Judges 9:7–21; the bramble of the fable, and the target of the curse.
 - [[The Fall of Abimelech]] — Judges 9:22–57; his three years, the destruction of Shechem, and his death at Thebez.
 - [[Tola and Jair]] — Judges 10:1; *after Abimelech*, Tola arises to save Israel.
+- [[David and Bathsheba]] — 2 Samuel 11:21; *Who struck Abimelech the son of Jerubbesheth?*
 
 ## Related people
 - [[Jephthah]] — the next son of a second woman, who also gathers *empty men* (9:4; 11:3). See [[The Son of Another Woman - Ishmael, Abimelech, and Jephthah]].
@@ -112,6 +123,7 @@ yet *the curse of Jotham … came on them* (9:57). See [[The Woman of Thebez]],
 - [[Jotham (son of Gideon)]] — the youngest brother, who hid and survived (9:5).
 - [[Gaal]] and [[Zebul]] — the rival who stirs Shechem against him, and the officer who holds it for him (9:26–41).
 - [[The Woman of Thebez]] — who kills him with a millstone (9:53).
+- [[Joab]] — who retells his death to report Uriah's (2 Samuel 11:21)
 
 ## Themes associated
 - [[Kingship and Empire]] · [[Names and Naming]] · [[Brotherhood]] · [[Retribution]] · [[War]]

@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *But David stayed at Jerusalem* — 2 Samuel 11:1–27
+
+While the army besieges Rabbah, *David stayed at Jerusalem* (*yôšēḇ birûšālāim*, 11:1, WLC). The city of this chapter is
+the king's house and its roof, from which he sees Bathsheba bathing (11:2); her own house, to which she returns
+(11:4); and the door of the king's house, where Uriah sleeps with the servants rather than *go down* to his (11:9, 13).
+Uriah, too, *stayed in Jerusalem that day, and the next day* (11:12), kept there by the king. The ark, which David had
+brought into the city (6:17), is in the field with the army at the time of Uriah's speech (11:11). See
+[[David and Bathsheba]].
+
+Source: stored WEB 2 Samuel 11:1–13; 6:17. Hebrew WLC, 2026-12-09.
+
 ### Joab comes home — 2 Samuel 10:14
 
 *Then Joab returned from the children of Ammon, and came to Jerusalem* (10:14). The Ammonite city is left untaken, and
@@ -184,6 +195,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[David and Bathsheba]] — 2 Samuel 11:1, 12; David stays there; the roof, the king's house, and Uriah's house.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:14; Joab returns there from the Ammonite war.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:13; Mephibosheth lives there, at the king's table.
 - [[David's Victories and Officials]] — 2 Samuel 8:7; the gold shields of Hadadezer's servants brought there.
@@ -247,3 +259,4 @@ identified. Source: stored WEB Song 7:10–8:4.
 - Its king counted (12:10).
 - Adoni-Bezek, maimed by Judah, is brought here and dies (Judges 1:7).
 - Judah takes and burns it; the Jebusites remain with Benjamin — Judges 1:8, 21 — [[Judah's Conquests and Achsah's Springs]]
+- David, staying behind from the war, takes Bathsheba; Uriah sleeps at the king's door — 2 Samuel 11:1–13, [[David and Bathsheba]]

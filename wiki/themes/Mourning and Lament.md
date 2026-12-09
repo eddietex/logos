@@ -467,7 +467,16 @@ of Ammon turn it into its opposite: *Do you think that David honors your father,
 
 Source: stored WEB Genesis 37:35; 2 Samuel 10:2–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
+### *She mourned for her husband* — 2 Samuel 11:26–27
+
+*When Uriah's wife heard that Uriah her husband was dead, she mourned for her husband* (*wattispōḏ ʿal-baʿlāh*, 11:26,
+WLC). *Sāp̄aḏ*, the verb of Abraham for Sarah (Genesis 23:2) and of David's command over Abner (3:31). The length is not
+given, only its end: *When the mourning was past, David sent and took her home to his house* (11:27). See
+[[David and Bathsheba]] and [[Bathsheba]]. Source: stored WEB 2 Samuel 11:26–27; 3:31; Genesis 23:2. Hebrew WLC,
+2026-12-09.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:26–27; Uriah's wife mourns for her husband.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:2–3; *to comfort him concerning his father*; the comforters called spies.
 - [[Joab Murders Abner]] — 2 Samuel 3:31–35; torn clothes and sackcloth commanded; the bier; the lament for Abner; the fast until sunset.
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal *weeping as he went* to Bahurim.

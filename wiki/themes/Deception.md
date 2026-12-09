@@ -574,7 +574,18 @@ deception is itself the misreading. The narrator gives David's own words (10:2) 
 
 Source: stored WEB Genesis 42:9; 2 Samuel 10:2–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
+### Three ways home, and a report written in advance — 2 Samuel 11:6–25
+
+David's cover-up is an invitation repeated three times: *Go down to your house and wash your feet*, with a gift (11:8); a
+second day (11:12); and wine (11:13). None of it is a lie in words. The letter is the open instruction hidden in the
+victim's hand (11:14–15). Joab's report is a code: the messenger is to answer a question the king may ask, about a
+famous death at a wall, with the one name that matters (11:19–21), and the messenger delivers it before the question
+is asked (11:23–24). David's reply to Joab covers the death with a proverb, *the sword devours one as well as another*
+(11:25). See [[David and Bathsheba]] and [[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]]. Source: stored WEB
+2 Samuel 11:6–25.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:6–25; the three invitations home; the letter; Joab's scripted report.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:3; the princes' charge that David's comforters came *to spy it out*.
 - [[Joab Murders Abner]] — 2 Samuel 3:25–27; Joab's charge that Abner came *to deceive*; Joab's own *quietly* in the gate.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6–10; the Amalekite's account, which 1 Samuel 31 does not support; told for a reward.

@@ -135,3 +135,15 @@ is not the line the Bible defends.
 The pattern of a man afraid before a Philistine king and getting through by a ruse comes back once more, without a
 wife, when David feigns madness before Achish of Gath. Psalm 34's heading names that king *Abimelech*. See
 [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]].
+
+### A king who sends and takes — 2 Samuel 11
+
+*Abimelech king of Gerar sent, and took Sarah* (*wayyišlaḥ … wayyiqqaḥ*, Genesis 20:2, WLC). In 2 Samuel 11 an Israelite
+king does the same with the same two verbs, *David sent messengers, and took her* (*wayyišlaḥ … wayyiqqāḥehā*, 11:4),
+and the woman is described as Rebekah was in Gerar, *beautiful to look at* (*ṭôḇaṯ marʾeh*, Genesis 26:7; *ṭôḇaṯ marʾeh
+məʾōḏ*, 2 Samuel 11:2). The differences are the point of the comparison. In Genesis the king does not know she is
+married, and God stops him before he touches her (20:4–6); in Samuel the king is told she is married before he sends
+(*Uriah the Hittite's wife*, 11:3), and nothing stops him. In Genesis the husband lies to save his life; in Samuel the
+husband tells the truth and loses it. The wiki records the parallel of verbs and phrase; the narrator of Samuel does not
+draw it. See [[David and Bathsheba]], [[Bathsheba]], and [[Uriah the Hittite]]. Source: stored WEB Genesis 20:2–6; 26:7;
+2 Samuel 11:2–4. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

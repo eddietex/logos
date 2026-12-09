@@ -1,0 +1,75 @@
+---
+type: person
+also_known_as: [ʾÛriyyâ haḥittî, Uriah]
+tags: [person]
+---
+# Uriah the Hittite
+
+## Overview
+
+*Uriah the Hittite* (2 Samuel 11:3), *ʾûriyyâ haḥittî* (WLC), husband of [[Bathsheba]] and a soldier in David's army
+before Rabbah. The text calls him *the Hittite* almost every time it names him (11:3, 6, 17, 21, 24; 12:9, 10), and
+lists him last among David's mighty men: *and Uriah the Hittite: thirty-seven in all* (23:39, stored WEB). His name
+contains *Yah*, Yahweh's short name (the reading *Yahweh is my light* is recalled, not checked). He is the second Hittite
+in David's service the text names, after [[Ahimelech the Hittite]] (1 Samuel 26:6). Other Uriahs (a priest under Ahaz, a
+prophet in Jeremiah's day) are recalled, not checked, and will get qualified pages if those books are reached.
+
+### The man who would not go down — 2 Samuel 11:1–27
+
+Recalled from the siege of Rabbah, he reports to David on *how Joab did, and how the people fared, and how the war
+prospered* (11:7). Told *Go down to your house and wash your feet*, and sent a gift from the king's table, he sleeps
+*at the door of the king's house with all the servants of his lord* (11:8–9). Asked why, he answers with the whole army
+in one sentence: *The ark, Israel, and Judah, are staying in tents; and my lord Joab and the servants of my lord, are
+encamped in the open field. Shall I then go into my house to eat and to drink, and to lie with my wife? As you live, and
+as your soul lives, I will not do this thing!* (11:11). The reason he gives is solidarity with the men in the field; he
+does not cite the war-camp purity rule (Deuteronomy 23:9–14), though his refusal is consistent with it. Kept a second
+day and made drunk at David's table, he still sleeps with the servants (11:12–13). See [[Integrity]].
+
+He carries David's letter to Joab, *Send Uriah to the forefront of the hottest battle, and retreat from him, that he may
+be struck, and die* (11:14–15), and Joab sets him *where he knew that valiant men were*. *The men of the city went out …
+and Uriah the Hittite died also* (11:16–17). Joab's messenger is told to give his death as the answer to the king's
+anger, *Your servant Uriah the Hittite is also dead* (11:21, 24). His wife *mourned for her husband* (11:26).
+
+Whether he knew or guessed anything the text does not say. His oath by the king's life, to the king, against doing
+what the king had done, is one of the king-oaths gathered on
+[[By the Life of Pharaoh - Oaths Sworn by a King]]. The plan that kills him is Saul's plan for David; see
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]. See [[David and Bathsheba]].
+
+### Ahead (not yet ingested)
+
+Nathan: *You have struck Uriah the Hittite with the sword, and have taken his wife to be your wife, and have slain him
+with the sword of the children of Ammon* (12:9, stored WEB). Among the thirty-seven mighty men (23:39). In Matthew 1:6 his
+name stands in Jesus' genealogy for Bathsheba's (recalled, not checked).
+
+Sources: stored WEB 2 Samuel 11:1–27; 12:9–10; 23:34, 39; 1 Samuel 26:6; Deuteronomy 23:9–14. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
+
+## Timeline / key events
+- Identified as Bathsheba's husband — 2 Samuel 11:3
+- Sent for from Rabbah; reports on the war; told to go down to his house — 11:6–8
+- Sleeps at the door of the king's house; *I will not do this thing!* — 11:9–11
+- Kept a second day, made drunk, and still does not go down — 11:12–13
+- Carries the letter ordering his death — 11:14–15
+- Placed where the valiant men are; dies at the wall of Rabbah — 11:16–17
+- His death reported as the answer to the king's anger — 11:21, 24
+- Mourned by his wife — 11:26
+
+## Appears in
+- [[David and Bathsheba]] — 2 Samuel 11:3, 6–17, 21, 24, 26; refuses to go down; carries his own death warrant; killed
+  at Rabbah.
+
+## Related people
+- [[Bathsheba]] — his wife (11:3, 26)
+- [[David]] — his king, who takes his wife and arranges his death (11:4, 14–15)
+- [[Joab]] — *my lord Joab* (11:11), who places him at the wall (11:16)
+- [[Eliam (father of Bathsheba)]] — his father-in-law (11:3)
+- [[Ahimelech the Hittite]] — the earlier Hittite in David's service (1 Samuel 26:6)
+- [[The Hittites]] — his people
+
+## Themes associated
+- [[Integrity]]
+- [[Oaths and Vows]]
+- [[War]]
+- [[Deception]]
+- [[Marriage]]
+- [[The Nations]]

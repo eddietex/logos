@@ -34,17 +34,28 @@ at bible-api.com; not yet ingested). See [[Into a Woman's Hand - Judges 4.9, 4.2
 See [[The Fall of Abimelech]]. Source: stored WEB Deuteronomy 24:6; Judges 4:9, 21; 9:17, 49–56; 2 Samuel
 11:21 checked at bible-api.com (WEB), 2026-11-15; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
 
+### Remembered at Rabbah — 2 Samuel 11:21
+
+Joab expects David to remember her: *Didn't a woman cast an upper millstone on him from the wall, so that he died at
+Thebez?* (2 Samuel 11:21). The retelling keeps Judges' *pelaḥ reḵeḇ* and its verb *cast*, and moves her from the tower's
+roof (Judges 9:51) to *the wall*. She is still unnamed, and her deed is now a soldiers' proverb about walls. See
+[[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]] and [[David and Bathsheba]]. Source: stored WEB Judges 9:51–53;
+2 Samuel 11:21. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 - Takes refuge with her town in the tower of Thebez — Judges 9:51
 - Casts an upper millstone on Abimelech's head and breaks his skull — Judges 9:53
+- Remembered in Joab's message to David — 2 Samuel 11:21
 
 ## Appears in
 - [[The Fall of Abimelech]] — Judges 9:53.
+- [[David and Bathsheba]] — 2 Samuel 11:21; cited by Joab.
 
 ## Related people
 - [[Abimelech (son of Gideon)]] — the man she kills.
 - [[Jael]] — the other woman in Judges who kills a man with a blow to the head.
 - [[Deborah (prophetess)]] — who foretold a woman's hand against Sisera.
+- [[Joab]] — who cites her deed (2 Samuel 11:21)
 
 ## Themes associated
 - [[Retribution]] · [[War]]

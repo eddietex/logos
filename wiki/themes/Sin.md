@@ -845,7 +845,18 @@ the son of Jesse lives on the earth, you will not be established, nor will your 
 question with a spear (20:33). See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 19:4–5; 20:1,
 8, 31–33.
 
+### *The thing that David had done* — 2 Samuel 11:27
+
+The chapter narrates adultery, a cover-up, and a murder by proxy without a word of judgment until its last clause:
+*But the thing that David had done displeased Yahweh*, literally *was evil in the eyes of Yahweh* (11:27, WLC). The
+phrase is the one David had just used to Joab, *Don't let this thing displease you* (11:25). *The thing* is singular and
+covers the whole chapter. Psalm 51's title places that psalm here (recalled, not checked). See [[David and Bathsheba]],
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]], and
+[[Sin Against God - Joseph at 39.9 and David at Psalm 51]]. Source: stored WEB 2 Samuel 11:25, 27. Hebrew WLC,
+2026-12-09.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:27; *the thing that David had done displeased Yahweh*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul's third *I have sinned*, paired with *I have
   played the fool, and have erred exceedingly* (*wāʾešgeh*).
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:1, 8, 32; *What is my iniquity? What is my sin?*; *Why should he be put to death? What has he done?*

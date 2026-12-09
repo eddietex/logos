@@ -1,6 +1,6 @@
 ---
 type: person
-also_known_as: [Jerub-Baal, Jerubbaal]
+also_known_as: [Jerub-Baal, Jerubbaal, Jerubbesheth]
 tags: [person]
 ---
 # Gideon
@@ -186,6 +186,7 @@ Jephthah, and Samuel* (1 Samuel 12:11, stored WEB). See [[Samuel's Farewell Addr
 - Judges 9:1–6 — as *Jerubbaal*: his seventy sons killed at his house in Ophrah by Abimelech; Jotham survives.
 - Judges 9:16–19 — remembered by Jotham: *my father fought for you, and risked his life*.
 - Named as *Jerubbaal* among the deliverers in Samuel's farewell — 1 Samuel 12:11.
+- Named as *Jerubbesheth*, Abimelech's father, in Joab's message — 2 Samuel 11:21.
 
 ## Appears in
 - [[The Call of Gideon]] — Judges 6:11–24.
@@ -200,6 +201,7 @@ Jephthah, and Samuel* (1 Samuel 12:11, stored WEB). See [[Samuel's Farewell Addr
 - [[Jotham's Fable]] — Judges 9:16–19 (as *Jerubbaal*).
 - [[The Fall of Abimelech]] — Judges 9:24, 28, 56–57 (as *Jerubbaal* and *his father*).
 - [[Samuel's Farewell Address]] — 1 Samuel 12:11 (as *Jerubbaal*).
+- [[David and Bathsheba]] — 2 Samuel 11:21 (as *Jerubbesheth*: *Baal* replaced by *bōšeṯ*, *shame*).
 
 ## Related people
 - [[Zebah]] and [[Zalmunna]] — the kings of Midian he pursues and kills for his brothers (8:5–21).

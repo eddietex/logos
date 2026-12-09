@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### Ravaged, and Rabbah besieged — 2 Samuel 11:1
+
+*They destroyed the children of Ammon, and besieged Rabbah* (11:1). *Wayyašḥiṯû*, *they ravaged*, is the verb of the
+flood (*I will destroy them*, Genesis 6:13) and of Sodom (19:13). Ammon's soldiers are *the men of the city*, who sally
+out and kill Uriah and others (11:17), and its archers on the wall (11:24); the chapter gives no Ammonite a name. See
+[[David and Bathsheba]] and [[Rabbah]].
+
+Source: stored WEB 2 Samuel 11:1, 17, 24; Genesis 6:13; 19:13. Hebrew WLC, 2026-12-09.
+
 ### Hanun, the comforters, and the hired Arameans — 2 Samuel 10:1–19
 
 *The land of the children of Ammon* receives David's comforters when its king dies (10:2). Its princes, *śārê ḇənê
@@ -197,6 +206,7 @@ displaced five chapters before either of them is born.** See
 **Joshua 12:1–24 — the list of kings.** Ammon's border at the Jabbok bounds Sihon's realm (12:2); no Ammonite land is counted among what Israel took. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[David and Bathsheba]] — 2 Samuel 11:1, 17, 23–24; ravaged; Rabbah besieged; its men kill Uriah at the wall.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Hanun shames David's envoys; Ammon hires Aram, and is beaten at its gate.
 - [[David's Victories and Officials]] — 2 Samuel 8:12; *of the children of Ammon*, in the dedicated spoil.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.
@@ -242,7 +252,8 @@ displaced five chapters before either of them is born.** See
 - Jephthah's war over the Gilead border — Judges 11:4–33
 - Nahash besieges Jabesh Gilead; Saul relieves it — 1 Samuel 11:1–11
 - David's envoys shamed by Hanun; Ammon hires Aram and is beaten at its gate — 2 Samuel 10, [[The War with Ammon and Aram]]
-- Rabbah besieged; Uriah dies at its wall; the crown of Milcom taken — 2 Samuel 11:1, 14–17; 12:26–31
+- Rabbah besieged; Uriah dies at its wall; the crown of Milcom taken — 2 Samuel 11:1, 14–17; 12:26–31,
+  [[David and Bathsheba]]
 - Solomon's high place for Milcom on the hill east of Jerusalem, torn down by Josiah —
   1 Kings 11:7; 2 Kings 23:13
 - Sentenced to the fate of Gomorrah — Zephaniah 2:9

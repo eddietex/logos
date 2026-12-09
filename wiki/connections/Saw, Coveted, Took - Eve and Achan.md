@@ -16,6 +16,10 @@ tags: [connection]
 - [[Blessing and the Removal of the Nations]] — Deuteronomy 7:25: *"You shall not covet the silver or
   the gold that is on them, nor take it for yourself, lest you be snared in it"* (stored WEB).
 - Exodus 20:17 — *"You shall not covet your neighbor's house …"* (stored WEB).
+- [[The Sons of God and the Corruption of the Earth]] — Genesis 6:2: *"God's sons saw that men's daughters were
+  beautiful, and they took any that they wanted for themselves as wives."* (stored WEB)
+- [[David and Bathsheba]] — 2 Samuel 11:2, 4: *"From the roof, he saw a woman bathing, and the woman was very beautiful
+  to look at … David sent messengers, and took her"* (stored WEB).
 
 ## Analysis
 
@@ -44,3 +48,13 @@ which is how Deuteronomy 7:25 had framed it. See [[Envy]], [[Sin]], [[Achan]], a
 
 Sources: stored WEB Genesis 3:6; Exodus 20:17; Deuteronomy 7:25; Joshua 7:21. Hebrew of Genesis 3:6
 and Joshua 7:21 from WLC (morphhb), retrieved 2026-11-10.
+
+### Two more without *covet* — Genesis 6:2 and 2 Samuel 11:2–4
+
+Two further texts have *saw* and *took* with *good* between them, but not *ḥāmaḏ*. The sons of God *saw … that they
+were good* (*kî ṭōḇōṯ hēnnâ*) *and they took* (*wayyiqḥû*) wives (Genesis 6:2, WLC). David *saw* (*wayyarʾ*) a woman
+*good of appearance* (*ṭôḇaṯ marʾeh*) and *took her* (*wayyiqqāḥehā*) (2 Samuel 11:2, 4, WLC). The middle term, desire,
+is not named in either; the word for *good* stands where Eve's *desirable* and Achan's *I coveted* stood. The tenth
+commandment's *your neighbor's wife* (Exodus 20:17) is the object in David's case, and Uriah is the neighbor. As in
+Genesis 3 and Joshua 7, what follows is concealment (11:6–15). See [[David]], [[Bathsheba]], and [[Sexual Sin]].
+Source: stored WEB Genesis 6:2; Exodus 20:17; 2 Samuel 11:2–15. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

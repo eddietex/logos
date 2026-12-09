@@ -64,7 +64,7 @@ the divine form rather than replacing it.**
 | **1 Samuel 17:55** | *"as your soul lives, O king"* | Abner to Saul ([[Jonathan Loves David]]) |
 | **1 Samuel 20:3** | *"as Yahweh lives, and as your soul lives"* | David to Jonathan ([[Jonathan's Covenant and the Arrows]]) |
 | **1 Samuel 25:26** | *"as Yahweh lives, and as your soul lives"* | Abigail to David ([[David, Nabal, and Abigail]]) |
-| **2 Samuel 11:11** | *"as you live, and as your soul lives"* | **Uriah to David** |
+| **2 Samuel 11:11** | *"as you live, and as your soul lives"* | **Uriah to David** ([[David and Bathsheba]]) |
 | **2 Samuel 15:21** | *"as Yahweh lives, and as my lord the king lives"* | Ittai to David |
 
 **The doubled form is the telling one.** *"As Yahweh lives, and as your soul lives"* keeps the king
@@ -119,3 +119,12 @@ been unmistakable to a Hebrew ear. He chooses it.
 in 50:20. **The chapter in which he sounds least like himself is the chapter in which his brothers
 finally say what they did** — and he hears it, in Hebrew, through a translator he did not need, having
 just sworn by a foreign king.
+
+### 2 Samuel 11:11 checked
+
+The stored WEB confirms the wording, *As you live, and as your soul lives, I will not do this thing!*, and the WLC reads
+*ḥayyeḵā wəḥê nap̄šeḵā ʾim-ʾeʿĕśeh ʾeṯ-haddāḇār hazzeh*: the king's life twice, and no *Yahweh*. Like Abner's to Saul
+(1 Samuel 17:55) and Joseph's by Pharaoh's life (Genesis 42:15–16), Uriah's oath has no divine half; in the whole of
+2 Samuel 11 Yahweh is named once, in the narrator's last clause (11:27). *This thing*, *haddāḇār hazzeh*, is the phrase David uses
+to Joab after Uriah's death, *Don't let this thing displease you* (11:25). See [[David and Bathsheba]] and
+[[Uriah the Hittite]]. Source: stored WEB 2 Samuel 11:11, 25, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

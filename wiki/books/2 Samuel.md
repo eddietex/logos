@@ -310,6 +310,24 @@ Hadadezer's vassal kings *made peace with Israel, and served them* (10:15–19).
 [[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]], and
 [[Made Odious - Baash from Shechem to Absalom]].
 
+[[David and Bathsheba]] (11:1–27) opens the book's second half inside the Ammonite siege. *At the time when kings go out*
+David sends Joab and all Israel to besiege [[Rabbah]], *But David stayed at Jerusalem* (11:1). From the roof of his
+house he sees a woman bathing, *very beautiful to look at*, Rebekah's phrase (11:2; Genesis 24:16); is told she is
+*Bathsheba, the daughter of Eliam, Uriah the Hittite's wife*; and sends, takes, and lies with her (11:3–4; see
+[[Bathsheba]], [[Eliam (father of Bathsheba)]], and [[Uriah the Hittite]]). She sends three words, *I am with child*
+(11:5). Three times David tries to send Uriah home to her, and three times Uriah sleeps at the king's door: *The ark,
+Israel, and Judah, are staying in tents … As you live, and as your soul lives, I will not do this thing!* (11:6–13). The
+letter Uriah carries to Joab orders him set *in the forefront of the hottest battle* and abandoned (11:14–15), Saul's plan
+against David turned by David on his own soldier. Joab places him where the strong men are, Uriah dies with others at
+the wall, and Joab's messenger is coached to answer any rebuke citing *Abimelech the son of Jerubbesheth* and the woman
+at [[Thebez]] with *Your servant Uriah the Hittite is also dead* (11:16–24). David: *Don't let this thing displease you,
+for the sword devours one as well as another* (11:25). After the mourning he gathers the widow into his house, she bears
+a son, *But the thing that David had done displeased Yahweh* (11:26–27), David's own phrase with Yahweh's eyes. The
+chapter has twelve uses of *send* and one mention of Yahweh. See
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]],
+[[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]], and
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -348,7 +366,7 @@ merge, or reorder them freely.
 - [x] [[David's Victories and Officials]] — 2 Samuel 8:1–18
 - [x] [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13
 - [x] [[The War with Ammon and Aram]] — 2 Samuel 10:1–19
-- [ ] David and Bathsheba — 2 Samuel 11:1–27
+- [x] [[David and Bathsheba]] — 2 Samuel 11:1–27
 - [ ] Nathan's Parable — 2 Samuel 12:1–15a
 - [ ] The Death of Bathsheba's Child — 2 Samuel 12:15b–25
 - [ ] The Capture of Rabbah — 2 Samuel 12:26–31
@@ -433,6 +451,17 @@ merge, or reorder them freely.
 - [[Deception]] — *to spy it out*: the princes' charge against David's comforters (10:3)
 - [[Providence]] — *may Yahweh do what seems good to him* (10:12)
 - [[Strife and Peacemaking]] — *they made peace with Israel, and served them* (10:19)
+- [[Sexual Sin]] — *he lay with her*; *Uriah the Hittite's wife* (11:3–4)
+- [[Seeing and Being Seen]] — *From the roof, he saw a woman bathing*; *evil in the eyes of Yahweh* (11:2, 27)
+- [[Clean and Unclean]] — *she was purified from her uncleanness* (11:4)
+- [[Integrity]] — Uriah, *I will not do this thing!* (11:11–13)
+- [[Oaths and Vows]] — *As you live, and as your soul lives* (11:11)
+- [[Sin]] — *the thing that David had done displeased Yahweh* (11:27)
+- [[Deception]] — three invitations home, a letter, and a scripted report (11:6–25)
+- [[War]] — Rabbah besieged; Uriah killed at the wall; *the sword devours one as well as another* (11:1, 14–25)
+- [[Mourning and Lament]] — *she mourned for her husband* (11:26)
+- [[Marriage]] — *she became his wife, and bore him a son* (11:27)
+- [[Kingship and Empire]] — *at the time when kings go out … But David stayed at Jerusalem* (11:1)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -472,6 +501,10 @@ merge, or reorder them freely.
 - [[Hanun (son of Nahash)]] — king of Ammon, who shames David's comforters (10:1–4); [[Nahash (king of Ammon)]], his
   father, whose *kindness* David cites (10:2)
 - [[Shobach]] — *captain of the army of Hadadezer*, killed at Helam (10:16, 18)
+- [[Bathsheba]] — *the daughter of Eliam, Uriah the Hittite's wife*; taken by David, and later his wife (11:2–5, 26–27)
+- [[Uriah the Hittite]] — refuses to go down to his house; killed at Rabbah on David's written order (11:3–24)
+- [[Eliam (father of Bathsheba)]] — named in her identification (11:3)
+- [[Abimelech (son of Gideon)]] and [[The Woman of Thebez]] — cited in Joab's message (11:21)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -508,4 +541,6 @@ merge, or reorder them freely.
 - [[Jericho]] — where the shamed envoys wait (10:5)
 - [[Rehob]], [[Maacath]], and [[Tob]] — Aramean contingents hired with Zobah (10:6, 8)
 - [[Helam]] — David's victory over Hadadezer's army (10:16–17)
-- [[Rabbah]] — the unnamed city of 10:8, 14; named at 11:1
+- [[Rabbah]] — the unnamed city of 10:8, 14; named and besieged at 11:1; Uriah dies at its wall (11:16–24)
+- [[Jerusalem]] — *But David stayed at Jerusalem* (11:1)
+- [[Thebez]] — where Abimelech died, cited by Joab (11:21)

@@ -1,0 +1,69 @@
+---
+type: person
+also_known_as: [Bat-šeḇaʿ, Uriah's wife, the wife of Uriah, Bathshua]
+tags: [person]
+---
+# Bathsheba
+
+## Overview
+
+*Bathsheba, the daughter of Eliam, Uriah the Hittite's wife* (2 Samuel 11:3), *baṯ-šeḇaʿ baṯ-ʾĕlîʿām ʾēšeṯ ʾûriyyâ
+haḥittî* (WLC). She is the wife of [[Uriah the Hittite]], then of [[David]], and the mother of [[Solomon]] (12:24).
+Chronicles names her *Bathshua the daughter of Ammiel* and gives her four sons, Solomon fourth (1 Chronicles 3:5, checked
+on [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]]). Matthew's genealogy
+names her only through Uriah, *her who had been Uriah's wife* (Matthew 1:6, recalled, not checked; see
+[[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]]). The wiki does not identify her with the mother of
+Lemuel (Proverbs 31:1; see [[Lemuel's Mother]]) or with the unnamed mother of Song of Solomon 3:11.
+
+### Seen, taken, and widowed — 2 Samuel 11:1–27
+
+She first appears as *a woman bathing*, seen from the roof of the king's house, *very beautiful to look at* (11:2), the
+phrase used of Rebekah (Genesis 24:16). David sends to ask who she is and is told her father's name and her husband's
+(11:3); he sends messengers and takes her, and lies with her. The narrator adds one clause about her: *she was purified
+from her uncleanness* (*miṯqaddešeṯ miṭṭumʾāṯāh*, 11:4, WLC), the cleansing after menstruation in Leviticus 15:19–28,
+which explains the bath and settles that the child is David's. *She returned to her house* (11:4).
+
+She speaks once in the chapter, through a messenger: *I am with child* (*hārâ ʾānōḵî*, 11:5). The text gives her
+movements, *she came in to him … she returned … she sent and told*, and none of her thoughts; what she knew or chose is
+not said, and the wiki does not supply it.
+
+After 11:3 the chapter does not use her name. She is *the woman* (11:5) and, when the news comes, *Uriah's wife*: *When
+Uriah's wife heard that Uriah her husband was dead, she mourned for her husband* (11:26), three references to Uriah in
+one verse. *When the mourning was past, David sent and took her home to his house* (*wayyaʾaspāh*, *gathered her*), *and
+she became his wife, and bore him a son* (11:27). The next clause is the narrator's verdict on David, not on her. See
+[[David and Bathsheba]].
+
+### Ahead (not yet ingested)
+
+Nathan's word condemns David for having *taken Uriah the Hittite's wife to be your wife* (12:9–10, stored WEB); her first
+son dies (12:15–23); *David comforted Bathsheba his wife*, and she bears Solomon (12:24, stored WEB). In 1 Kings 1–2 she
+secures Solomon's succession with Nathan and sits at Solomon's right hand (1 Kings 2:19, recalled, as quoted on
+[[Solomon]]).
+
+Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 24; Genesis 24:16; Leviticus 15:19–28. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
+
+## Timeline / key events
+- Seen bathing from the king's roof; identified as Eliam's daughter and Uriah's wife — 2 Samuel 11:2–3
+- Taken by David; *purified from her uncleanness*; returns to her house — 11:4
+- Sends word: *I am with child* — 11:5
+- Mourns for Uriah her husband — 11:26
+- Gathered into David's house as his wife; bears a son — 11:27
+
+## Appears in
+- [[David and Bathsheba]] — 2 Samuel 11:2–5, 26–27; seen, taken, *I am with child*; mourns Uriah; becomes David's wife.
+
+## Related people
+- [[David]] — who takes her, and later marries her (11:4, 27)
+- [[Uriah the Hittite]] — her husband (11:3, 26)
+- [[Eliam (father of Bathsheba)]] — her father (11:3)
+- [[Solomon]] — her son (12:24)
+- [[Nathan (prophet)]] — who will name her *Uriah the Hittite's wife* to David (12:10), and later act with her for Solomon
+- [[Rebekah]] — the other woman *very beautiful to look at* (Genesis 24:16)
+
+## Themes associated
+- [[Sexual Sin]]
+- [[Marriage]]
+- [[Clean and Unclean]]
+- [[Seeing and Being Seen]]
+- [[Mourning and Lament]]

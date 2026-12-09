@@ -19,7 +19,7 @@ will go down with you"* (26:6). Ahimelech speaks no word, does not volunteer, an
 
 His brief mention is notable on two counts. First, he bears the exact name — *Ahimelech*, *my brother is king* — of the
 priest of Nob whom Saul had slaughtered four chapters earlier (22:11–18), now worn by a foreign soldier in David's own
-camp. Second, he is the first named Hittite in David's service, anticipating Uriah the Hittite among David's warriors
+camp. Second, he is the first named Hittite in David's service, anticipating [[Uriah the Hittite]] among David's warriors
 in 2 Samuel 11:3 (WEB checked). Together with [[Abishai]], he is also one of the first two members of [[David's Men]]
 to be named individually in 1 Samuel. See [[David Spares Saul at the Hill of Hachilah]].
 

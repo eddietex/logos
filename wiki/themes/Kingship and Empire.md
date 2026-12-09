@@ -1084,7 +1084,18 @@ enemies*) and the summary of 8:6 (*the Syrians became servants to David*) descri
 
 Source: stored WEB 2 Samuel 7:9; 8:6; 10:1–19.
 
+### *At the time when kings go out* — 2 Samuel 11:1–27
+
+The chapter opens on the season *when kings go out* (11:1; the consonants read *messengers*, the vowels *kings*), and on a
+king who does not: *But David stayed at Jerusalem*. From then on the king's power is the power to send: *šālaḥ* occurs
+twelve times in twenty-seven verses (WLC), and David sends Joab, messengers, a summons, a gift, and a letter. Samuel had
+warned that the king *will take* (*yiqqaḥ*, 1 Samuel 8:11–17); David *took her* (11:4). The king's servant obeys,
+and adapts: Joab carries out the letter his own way, and writes his report so that the king's anger will stop at the
+right name (11:16–21). See [[David and Bathsheba]]. Source: stored WEB 2 Samuel 11:1–27; 1 Samuel 8:11–17. Hebrew WLC,
+2026-12-09.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:1–27; *But David stayed at Jerusalem*; the king who sends and takes.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1, 19; Hanun's accession; Hadadezer's vassal kings change masters.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; the new king and the last of Saul's house; *at my table continually*.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–18; *David reigned over all Israel*; borders, garrisons, tribute, and the first list of officers.

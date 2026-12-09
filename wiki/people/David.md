@@ -863,7 +863,29 @@ them (10:19). Ammon remains, untaken, for 11:1. See [[The War with Ammon and Ara
 
 Source: stored WEB 2 Samuel 10:1–19; 11:1. Hebrew WLC, 2026-12-02.
 
+### *But David stayed at Jerusalem* — 2 Samuel 11:1–27
+
+*At the time when kings go out*, David sends Joab and all Israel to besiege Rabbah, *but David stayed at Jerusalem*
+(11:1). From the roof of his house he sees a woman bathing, is told she is *Bathsheba, the daughter of Eliam, Uriah the
+Hittite's wife*, and sends messengers and takes her (11:2–4). When she sends word *I am with child* (11:5), he sends for
+Uriah and three times tries to send him home to her: *Go down to your house and wash your feet*, with a gift; a second
+day; and wine, *he made him drunk* (11:8–13). Uriah refuses, swearing by David's own life, *As you live, and as your
+soul lives, I will not do this thing!* (11:11). David then writes Joab a letter, carried by Uriah, ordering him set *in
+the forefront of the hottest battle* and abandoned (11:14–15): Saul's plan against David, *let the hand of the
+Philistines be on him* (1 Samuel 18:17, 25), made by David against his own soldier. To the news of Uriah's death he
+answers *Don't let this thing displease you, for the sword devours one as well as another* (11:25); when the mourning is
+past he gathers the widow into his house, and she bears him a son (11:27). The narrator's one judgment closes the
+chapter in David's own words reversed: *the thing that David had done displeased Yahweh* (11:27). In chapter 10 David
+sent Joab and then went himself (10:7, 17); here he sends and stays. See [[David and Bathsheba]], [[Bathsheba]], [[Uriah the Hittite]],
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]], and
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]].
+
+Source: stored WEB 2 Samuel 11:1–27; 10:17; 1 Samuel 18:17, 25. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 11:1–27 — stays at Jerusalem while Joab besieges Rabbah; takes Bathsheba, Uriah's wife; tries to send Uriah
+  home; sends the letter ordering his death; marries the widow; *the thing that David had done displeased Yahweh*.
+  [[David and Bathsheba]]
 - 2 Samuel 10:1–19 — sends comforters to Hanun of Ammon, who shames them; sends Joab against Ammon and its hired
   Arameans; defeats Hadadezer's Arameans at Helam himself. [[The War with Ammon and Aram]]
 - 2 Samuel 9:1–13 — asks after Saul's house *for Jonathan's sake*; restores Saul's land to Mephibosheth and seats him at
@@ -984,6 +1006,8 @@ Source: stored WEB 2 Samuel 10:1–19; 11:1. Hebrew WLC, 2026-12-02.
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David and Bathsheba]] — 2 Samuel 11:1–27; *But David stayed at Jerusalem*; Bathsheba taken; the letter by the hand of
+  Uriah; *Don't let this thing displease you*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; *I will show kindness to Hanun the son of Nahash*; *Wait at Jericho until your
   beards have grown*; the victory at Helam.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; *that I may show him kindness for Jonathan's sake*; *You will
@@ -1072,6 +1096,9 @@ Source: stored WEB 2 Samuel 10:1–19; 11:1. Hebrew WLC, 2026-12-02.
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Bathsheba]] — Uriah's wife, whom he takes and, after Uriah's death, marries (2 Samuel 11:2–5, 27)
+- [[Uriah the Hittite]] — her husband, one of his soldiers, whose death he arranges (11:6–17)
+- [[Eliam (father of Bathsheba)]] — her father (11:3)
 - [[Hanun (son of Nahash)]] and [[Nahash (king of Ammon)]] — the Ammonite king who shames his envoys, and his father,
   whose *kindness* David cites (2 Samuel 10:1–4)
 - [[Shobach]] — Hadadezer's commander, whom he strikes at Helam (10:18)
@@ -1142,3 +1169,5 @@ Source: stored WEB 2 Samuel 10:1–19; 11:1. Hebrew WLC, 2026-12-02.
 - [[Vengeance]] — *may Yahweh avenge me of you; but my hand will not be on you* (24:12)
 - [[Guilt and Conscience]] — *David's heart struck him* (24:5)
 - [[Righteousness]] — *David executed justice and righteousness for all his people* (2 Samuel 8:15)
+- [[Sexual Sin]] — Bathsheba, *Uriah the Hittite's wife* (2 Samuel 11:2–5)
+- [[Sin]] — *the thing that David had done displeased Yahweh* (2 Samuel 11:27)

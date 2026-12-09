@@ -680,7 +680,17 @@ the next time the narrator speaks of the marriage Saul has given her to Palti (2
 Rachel, too, sided with her husband against her father with the teraphim (Genesis 31:14–16, 19, 34–35). See
 [[Michal Helps David Escape]]. Source: stored WEB Genesis 31:14–35; 1 Samuel 18:21; 19:11–17; 25:44.
 
+### *Uriah the Hittite's wife … she became his wife* — 2 Samuel 11:3, 26–27
+
+The chapter names the marriage before it names the act: *Isn't this Bathsheba … Uriah the Hittite's wife?* (11:3). Uriah
+refuses to go home *to lie with my wife* while the army is in the field (11:11). After his death she is *Uriah's wife*
+mourning *her husband* (11:26), and then *she became his wife*, David's, *and bore him a son* (11:27). Nathan will
+name the marriage as the charge: *have taken Uriah the Hittite's wife to be your wife* (12:10, stored WEB). See
+[[David and Bathsheba]], [[Bathsheba]], and [[The Wife-Sister Episodes]]. Source: stored WEB 2 Samuel 11:3, 11, 26–27;
+12:10.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:3, 11, 26–27; Uriah's wife taken; *she became his wife*.
 - [[David Takes Jerusalem]] — 2 Samuel 5:13; *more concubines and wives … out of Jerusalem*; the first mention of David's concubines.
 - [[Abner Comes Over to David]] — 2 Samuel 3:7, 13–16; Saul's concubine Rizpah; Michal taken from *her husband* Paltiel and returned to David.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; six mothers of David's six Hebron sons, four of them new, one a king's daughter.

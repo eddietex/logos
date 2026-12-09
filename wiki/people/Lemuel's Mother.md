@@ -13,7 +13,7 @@ of royal self-indulgence, and requires advocacy for the poor. Her teaching is ex
 preserved; she is not merely an unnamed mother mentioned beside a father’s instruction.
 
 Her personal name, country, and the circumstances of her vows are not supplied. The page uses
-her relationship to Lemuel as its name rather than inventing an identification with Bathsheba,
+her relationship to Lemuel as its name rather than inventing an identification with [[Bathsheba]],
 a royal office, or a birth narrative. The heading’s WEB term revelation does not itself narrate
 a prophetic call. Source: stored WEB Proverbs 31:1–9.
 

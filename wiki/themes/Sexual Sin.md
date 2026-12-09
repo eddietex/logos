@@ -381,7 +381,19 @@ A second marriage after divorce is lawful (24:2). What is *"abomination before Y
 husband's taking her back after it (4). Matthew 5:32 later calls the second marriage itself adultery.
 See [[Divorce, Remarriage, and the Newlywed]] and [[Because of the Hardness of Your Hearts - Deuteronomy 24.1-4 and the Gospels]]. Source: stored WEB Deuteronomy 24:1–5.
 
+### A king and a soldier's wife — 2 Samuel 11:2–5, 27
+
+David sees a woman bathing, is told she is *Uriah the Hittite's wife*, and *sent messengers, and took her; and she came in
+to him, and he lay with her* (11:3–4). The narrative names no law: Leviticus 20:10 and Deuteronomy 22:22 set death for
+both parties in adultery, and neither is cited or applied. The sequence is *saw … good … took* (11:2, 4), as at the tree
+(Genesis 3:6) and with the sons of God (6:2). The cover-up follows from the pregnancy (11:5), and the murder from the
+failed cover-up. The narrator gives no verdict until 11:27, *the thing that David had done displeased Yahweh*. See
+[[David and Bathsheba]], [[Saw, Coveted, Took - Eve and Achan]], and
+[[No Ransom for the Adulterer - Proverbs 6.29-35, Leviticus 20.10, and Deuteronomy 22.22]]. Source: stored WEB 2 Samuel
+11:2–5, 27; Genesis 3:6; 6:2; Leviticus 20:10; Deuteronomy 22:22.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:2–5; David takes Uriah's wife and lies with her.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:22; Eli's sons and the women who served at the door of the Tent of Meeting.
 - [[Ruth at the Threshing Floor]] — Ruth 3:4–14; the language of sex used of a night that narrates only sleep.
 - [[The War Against Benjamin]] — Judges 20:5–6; the night at Gibeah as the Levite tells it.

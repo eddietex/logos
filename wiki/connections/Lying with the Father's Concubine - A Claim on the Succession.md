@@ -59,7 +59,7 @@ proximity to the dead king's household, and everyone in the room understands it 
 
 **Absalom's is the proof that it must be seen.** Ahithophel's advice is not to sleep with the
 concubines but to do it *"in the sight of all Israel"*, on a tent pitched on the palace roof — **the
-same roof David was walking on when he saw Bathsheba** (2 Samuel 11:2). The point is publicity; the
+same roof David was walking on when he saw Bathsheba** (2 Samuel 11:2, [[David and Bathsheba]]). The point is publicity; the
 purpose is to make the breach irreparable so that Absalom's supporters cannot be bought back.
 
 ### Which makes Reuben's verse the odd one out, and the wiki says so

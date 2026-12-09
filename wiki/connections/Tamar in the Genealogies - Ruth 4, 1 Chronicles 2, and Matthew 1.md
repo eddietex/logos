@@ -64,7 +64,7 @@ none.**
 | 1:3 | **Tamar** | a daughter-in-law who conceived by her father-in-law at a roadside |
 | 1:5 | **Rahab** | a Canaanite of Jericho, called a prostitute in Joshua 2 |
 | 1:5 | **Ruth** | a Moabite, of a nation excluded by name to the tenth generation (Deuteronomy 23:3) |
-| 1:6 | **"her of Uriah"** | Bathsheba, named only by the husband David had killed |
+| 1:6 | **"her of Uriah"** | [[Bathsheba]], named only by the husband David had killed ([[Uriah the Hittite]]) |
 
 **Three of the four are outside Israel or on its edge, and all four are attached to an irregularity in
 the line's transmission.** Luke's genealogy, which also runs through Perez (3:33), **names no women at

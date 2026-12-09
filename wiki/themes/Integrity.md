@@ -300,7 +300,18 @@ Gedi, *you have done good to me, whereas I have done evil to you* (24:17), and D
 (26:18). See [[The Philistines Send David Away]] and [[What Have I Done - David's Four Protests in 1 Samuel]].
 Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *I will not do this thing* — 2 Samuel 11:9–13
+
+Uriah the Hittite refuses the king's invitation home: *The ark, Israel, and Judah, are staying in tents; and my lord
+Joab and the servants of my lord, are encamped in the open field. Shall I then go into my house to eat and to drink, and
+to lie with my wife? As you live, and as your soul lives, I will not do this thing!* (11:11). Made drunk the next night,
+he still *didn't go down to his house* (11:13). The man of integrity in the chapter is the foreigner, and the narrator
+gives his reason in his own words, solidarity with the army in the field. His integrity is what kills him: had he gone
+home, the letter would not have been written. See [[Uriah the Hittite]] and [[David and Bathsheba]]. Source: stored WEB
+2 Samuel 11:9–15.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:9–13; Uriah refuses to go down to his house, sober and drunk.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *no fault*, *upright*, *no evil*, said of David by the king
   he has deceived.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:11; *neither evil nor disobedience in my hand*, proved by the skirt.

@@ -553,7 +553,17 @@ who accepts it. It is Samson's of his Philistine bride, *she pleases me well* (J
 (18:28): seeing becomes knowing. See [[David Marries Michal]]. Source: stored WEB Judges 14:3; 1 Samuel 18:20–28.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### From the roof, and in Yahweh's eyes — 2 Samuel 11:2, 25, 27
+
+*From the roof, he saw a woman bathing, and the woman was very beautiful to look at* (*ṭôḇaṯ marʾeh*, *good of
+appearance*, 11:2, WLC). The chapter closes on a second pair of eyes. David tells Joab *let not this thing be evil in
+your eyes* (*ʾal-yēraʿ bəʿênêḵā*, 11:25), and the narrator answers *the thing that David had done was evil in the eyes of
+Yahweh* (11:27). The king who looked from the roof is seen. See [[David and Bathsheba]] and
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]]. Source: stored WEB 2 Samuel 11:2,
+25, 27. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David and Bathsheba]] — 2 Samuel 11:2, 25, 27; seen from the roof; *evil in the eyes of Yahweh*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–22; Michal *looked out through the window, and saw*; *in the eyes of the servants of his
   servants*; *worthless in my own sight*.
 - [[David Marries Michal]] — 1 Samuel 18:20, 26, 28; *right in his eyes*, of Saul and of David; *Saul saw and knew*.

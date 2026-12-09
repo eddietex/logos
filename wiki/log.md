@@ -31547,3 +31547,59 @@ bible-api.com (`translation=web`), 2026-12-02. Hebrew from the WLC (OpenScriptur
 `Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`, `1Chr`, `Isa`, and `Jer`, checked 2026-12-02; occurrence claims cover
 those files only. Recalled, not checked, and marked so on the pages: *Ish-tob* in older English; *their army* as an
 ancient reading at 10:16; Nehemiah's two Hanuns.
+
+## [2026-12-09] ingest | 2 Samuel 11.1-27 — David and Bathsheba
+
+Unattended run (`/ingest auto`). Created [[David and Bathsheba]] (2 Samuel 11:1–27): David stays at Jerusalem during the
+siege of Rabbah, takes Bathsheba, tries three times to send Uriah home, sends the letter by Uriah's hand, and marries
+the widow; *the thing that David had done displeased Yahweh*. New person pages [[Bathsheba]], [[Uriah the Hittite]], and
+[[Eliam (father of Bathsheba)]]; new connections
+[[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]] (citation),
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]] (narrative pattern), and
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]] (phrase). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes/people/places; the Rabbah line merged); people [[David]],
+[[Joab]], [[Abimelech (son of Gideon)]], [[The Woman of Thebez]], [[The Hittites]] (new sections, timeline, appears-in,
+related people), [[Gideon]] (alias *Jerubbesheth*; timeline, appears-in), and links added on [[Solomon]],
+[[Nathan (prophet)]], [[Lemuel's Mother]], [[Machir (son of Ammiel)]], and [[Ahimelech the Hittite]]; places [[Rabbah]],
+[[Jerusalem]], [[Ammon]], [[Thebez]] (Thebez's *not yet ingested* note replaced); themes [[Sexual Sin]],
+[[Seeing and Being Seen]], [[Clean and Unclean]], [[Kingship and Empire]], [[Deception]], [[Integrity]],
+[[Oaths and Vows]], [[War]], [[Mourning and Lament]], [[Marriage]], [[Sin]] (new sections and key passages);
+connections [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]] (*not yet ingested* entry
+replaced; new section), [[By the Life of Pharaoh - Oaths Sworn by a King]] (new section),
+[[Kept from Women - Consecration at Sinai, the Holy Camp, and Nob]] (correction, below),
+[[Saw, Coveted, Took - Eve and Achan]] (Genesis 6:2 and 2 Samuel 11 added), [[The Wife-Sister Episodes]],
+[[Draw Your Sword - The Deaths of Abimelech and Saul]], [[Sin Against God - Joseph at 39.9 and David at Psalm 51]],
+[[No Ransom for the Adulterer - Proverbs 6.29-35, Leviticus 20.10, and Deuteronomy 22.22]] (new sections),
+[[Lying with the Father's Concubine - A Claim on the Succession]],
+[[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]], and
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]] (links); passage
+[[David Marries Michal]] (its *recalled, not checked* note on Uriah replaced, cross-reference added). Also updated
+`wiki/books/index.md` (20 / 43), People Index A-E (two new, two revised), F-M (three revised), N-Z (one new, one
+revised), `wiki/places/index.md` (four revised), `wiki/themes/index.md` (eleven revised), Connections Index A-C (one
+new, one revised), D-H (one new, one revised), I-N (two revised), O-S (three revised), T-Z (one new, one revised), and
+`wiki/index.md`. Frontmatter totals: 553 passages, 466 people, 653 places, 88 themes, 1067 connections; 14 books
+started, 13 complete.
+
+Judgment calls: the planned boundary 11:1–27 and title stand. Uriah's page is named *Uriah the Hittite*, the text's own
+designation, which already distinguishes him from the later Uriahs (recalled, not checked). Bathsheba's father is
+qualified as *Eliam (father of Bathsheba)* because 23:34 has an *Eliam the son of Ahithophel* who may or may not be him;
+not identified, and not identified with Chronicles' *Ammiel* or with [[Machir (son of Ammiel)]]'s father. No pages for
+the unnamed informant (11:3), Joab's messenger, or the *valiant men* of Rabbah; no page for Ahithophel yet (named only
+in 23:34 and 15:12, not ingested). No new theme for adultery; filed under [[Sexual Sin]]. Theme sections were appended at
+the end of each theme's *Development across Scripture*, following the 2 Samuel 10 ingest.
+
+Correction: [[Kept from Women - Consecration at Sinai, the Holy Camp, and Nob]] had described 2 Samuel 11:11 from recall
+as the war-camp custom of abstinence. Checked, Uriah's stated reason is solidarity with the army in the field; he does
+not mention purity, and he is in Jerusalem, not the camp. The page now says the custom is consistent with his refusal
+but not what he says. Also corrected while writing: a draft line on [[By the Life of Pharaoh - Oaths Sworn by a King]]
+calling Uriah's the only king-oath without a divine half was wrong (Abner's at 1 Samuel 17:55 and Joseph's lack it too).
+
+Recorded, not resolved: *kings* (qere) or *messengers* (ketiv) at 11:1; whether Bathsheba's father is the Eliam of
+23:34; *Eliam* or *Ammiel*, *Bathsheba* or *Bathshua*; what Bathsheba knew or chose; what Uriah knew; why the ark is in
+the field (11:11) after 6:17; whether the custom of 1 Samuel 21:5 lies behind Uriah's refusal.
+
+Sources: 2 Samuel 11:1–27 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Deuteronomy, Judges, 1 and 2 Samuel, Proverbs). Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen`, `Exod`, `Lev`, `Deut`, `Judg`, `1Sam`, and `2Sam`, downloaded 2026-12-09; occurrence claims cover
+those files only. Recalled, not checked, and marked so on the pages: the meaning of *Uriah*; the later Uriahs; Psalm 51's
+title and 51:4; Matthew 1:6; 1 Kings 2:19.

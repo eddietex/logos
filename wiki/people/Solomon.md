@@ -21,7 +21,7 @@ Proverbs 30:1 now introduces [[Agur]] under his own heading: see [[The Words of 
 an attribution boundary, not an appearance by Solomon; the words of 30:1–14 are not assigned to him.
 
 
-Son of [[David]] and Bathsheba, third king of Israel, builder of the temple, and the Old Testament's
+Son of [[David]] and [[Bathsheba]], third king of Israel, builder of the temple, and the Old Testament's
 emblem of wisdom. The wiki meets him first not in the narrative of Samuel and Kings, which has not
 yet been ingested, but in the heading of the book that carries his name: *"The proverbs of Solomon,
 the son of David, king of Israel"* (Proverbs 1:1). See [[The Purpose of the Proverbs]].

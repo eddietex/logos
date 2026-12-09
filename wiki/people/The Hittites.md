@@ -34,6 +34,14 @@ Sources: stored WEB Genesis 10:15; 15:20; 23:10; 26:34; Exodus 3:8, 17; Numbers 
 20:17; Joshua 1:4; Judges 1:26; 3:5–6; 1 Samuel 26:6. 2 Samuel 11:3 checked at bible-api.com (`translation=web`),
 2026-11-30.
 
+### Uriah the Hittite — 2 Samuel 11
+
+The second named Hittite in David's service is [[Uriah the Hittite]], Bathsheba's husband, a soldier at the siege of
+Rabbah and one of the thirty-seven mighty men (2 Samuel 23:39). The narrator calls him *the Hittite* at nearly every
+mention (11:3, 6, 17, 21, 24), and the man so called is the one who swears not to go home while *the ark, Israel, and
+Judah* are in the field (11:11). His name carries *Yah*. See [[David and Bathsheba]]. Source: stored WEB 2 Samuel 11;
+23:39.
+
 ## Timeline / key events
 
 - Heth, son of Canaan — [[The Table of Nations]].
@@ -43,9 +51,11 @@ Sources: stored WEB Genesis 10:15; 15:20; 23:10; 26:34; Exodus 3:8, 17; Numbers 
 - *All the land of the Hittites* in Israel's border — [[After the Death of Moses]].
 - Among the peoples Israel lived among and married — [[The Nations Left to Test Israel]].
 - [[Ahimelech the Hittite]] serves in David's fugitive band — [[David Spares Saul at the Hill of Hachilah]].
+- [[Uriah the Hittite]] serves in David's army; killed at Rabbah on David's order — [[David and Bathsheba]].
 
 ## Appears in
 
+- [[David and Bathsheba]] — 2 Samuel 11:3, 6, 17, 21, 24; [[Uriah the Hittite]].
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; [[Ahimelech the Hittite]] among David's companions.
 - [[The Table of Nations]] — Genesis 10:15.
 - [[The Covenant Between the Pieces]] — Genesis 15:20.
@@ -61,8 +71,8 @@ Sources: stored WEB Genesis 10:15; 15:20; 23:10; 26:34; Exodus 3:8, 17; Numbers 
 
 ## Related people
 
-- [[Ephron the Hittite]], [[Beeri the Hittite]], [[Elon the Hittite]], and [[Ahimelech the Hittite]] — named Hittites
-  in Genesis and 1 Samuel.
+- [[Ephron the Hittite]], [[Beeri the Hittite]], [[Elon the Hittite]], [[Ahimelech the Hittite]], and [[Uriah the Hittite]] —
+  named Hittites in Genesis, 1 Samuel, and 2 Samuel.
 - [[Judith]] and [[Basemath (daughter of Elon)]] — Esau's Hittite wives.
 - [[The Canaanites]], [[The Hivites]], [[The Amorites]], [[The Perizzites]], [[The Jebusites]] — the
   other peoples of the lists.
