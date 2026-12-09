@@ -320,7 +320,16 @@ verses later Yahweh *loved* the next son unasked (12:24). See [[The Death of Bat
 [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Mercy and truth be with you* — 2 Samuel 15:20, 25
+
+To Ittai the Gittite, told to go back, David says *Mercy and truth be with you* (15:20), *ḥesed weʾĕmet*, the pair he
+had wished the men of Jabesh from Yahweh (2:6); in the WLC files of Samuel it occurs only these two times. Five verses
+later he puts his own future under the other word: *If I find favor (ḥēn) in Yahweh's eyes, he will bring me again*
+(15:25). The foreigner, *in what place my lord the king is*, gives the king the loyalty David can only wish him. See
+[[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 2:6; 15:20–25. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:20, 25; *Mercy and truth be with you*; *If I find favor in Yahweh's eyes*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22, 24; *whether Yahweh will not be gracious to me*; *Yahweh loved him*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 7–8; *the kindness of God*, shown to one who calls himself *a dead dog*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:15; *my loving kindness will not depart from him, as I took it from Saul*.

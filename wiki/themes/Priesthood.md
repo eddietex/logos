@@ -979,8 +979,18 @@ names. See [[David's Victories and Officials]], [[Zadok (son of Ahitub)]], [[Ahi
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### The priests sent back — 2 Samuel 15:24–29, 35–36
+
+*Zadok also came, and all the Levites with him, bearing the ark of the covenant of God*, and *Abiathar went up* (15:24).
+The Levites carry the ark as the law gives it to them (Deuteronomy 10:8), and David sends it and the priests back. He
+calls Zadok *a seer* (15:27), the old word for a prophet (1 Samuel 9:9), and gives the two priests a new office: to hear
+what Hushai reports from the king's house and send it by their sons, Ahimaaz and Jonathan (15:35–36). The priests stay
+with the ark in the city that has gone over to Absalom, as David's listeners. See [[David Flees Jerusalem]],
+[[Zadok (son of Ahitub)]], and [[Abiathar]]. Source: stored WEB Deuteronomy 10:8; 1 Samuel 9:9; 2 Samuel 15:24–36.
+
 ## Key passages
 
+- [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; Zadok and the Levites with the ark; *Aren't you a seer?*; the priests as listeners.
 - [[David's Victories and Officials]] — 2 Samuel 8:17–18; Zadok's first appearance; *Ahimelech the son of Abiathar*; *David's sons were priests*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:14, 17–18; the king *girded with a linen ephod*, offering, and blessing the people.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7–8; Abiathar brings the ephod; *Pursue … recover all*.

@@ -519,7 +519,20 @@ ground, which can't be gathered up again* (14:14). See [[The Wise Woman of Tekoa
 [[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]]. Source: stored WEB 2 Samuel 12:20;
 13:37; 14:2, 14. Hebrew WLC, 2026-12-09.
 
+### Weeping up the Mount of Olives — 2 Samuel 15:23, 30, 32
+
+*All the country wept with a loud voice* as the king crossed the Kidron (15:23). *David went up by the ascent of the
+Mount of Olives, and wept as he went up; and he had his head covered, and went barefoot: and all the people who were with
+him each covered his head, and they went up, weeping as they went up* (15:30). In the WLC files checked *yāḥēp̄*,
+*barefoot*, is otherwise Isaiah's sign of captivity (Isaiah 20:2–4) and Jeremiah 2:25, and the covered head is the
+drought-stricken nobles' and plowmen's, *disappointed and confounded* (Jeremiah 14:3–4, WEB checked). No one has died;
+the king mourns his city and his son while both live. At the top Hushai meets him *with his coat torn, and earth on his
+head* (15:32), the dress of the runners from Aphek and Gilboa (1 Samuel 4:12; 2 Samuel 1:2). See
+[[David Flees Jerusalem]] and [[How Did the Matter Go - The Runners from Aphek and Gilboa]]. Source: stored WEB 1 Samuel 4:12;
+2 Samuel 1:2; 15:23, 30, 32. WEB Isaiah 20:2–4; Jeremiah 14:3–4 checked, 2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:23, 30, 32; the country weeping; head covered and barefoot; Hushai's torn coat and earth.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2; *act like a mourner*; mourning as a disguise.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:31, 36–39; torn garments; *wept very bitterly*; *mourned for his son every
   day*; *comforted concerning Amnon*.

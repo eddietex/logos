@@ -16,8 +16,8 @@ man. The text gives the blessing only. See [[Uzzah and the Ark]] and
 [[Blessed for His Sake - Laban's House and Potiphar's]].
 
 **The Gittite.** *Haggittî*, *the man of Gath* (WLC). Samuel uses the word of [[Goliath]]'s brother (2 Samuel 21:19) and
-of Ittai and the six hundred *who came after him from Gath*, a *foreigner* and *exile* (15:18–19, stored WEB; not yet
-ingested). If Obed-Edom is a Philistine of [[Gath]], the ark that brought tumors on that city (1 Samuel 5:8–9) now
+of [[Ittai (the Gittite)]] and the six hundred *who came after him from Gath*, a *foreigner* and *exile* (15:18–19,
+[[David Flees Jerusalem]]). If Obed-Edom is a Philistine of [[Gath]], the ark that brought tumors on that city (1 Samuel 5:8–9) now
 blesses a Gittite's house. But Joshua lists a Gath Rimmon among the cities of the Kohathite Levites (Joshua 21:20–26),
 and Chronicles names an Obed-Edom among the Levite doorkeepers and musicians of the ark (1 Chronicles 15:18, 21, 24;
 16:38), with eight sons, *for God blessed him* (26:4–5) (WEB checked). Whether that Levite is this man, and which Gath
@@ -51,6 +51,7 @@ recorded above, not resolved. See [[The Ark Brought to the City of David]] and
 - [[Uzzah and the Ark]] — 2 Samuel 6:10–11.
 
 ## Related people
+- [[Ittai (the Gittite)]] — the other *Gittite* of 2 Samuel, a foreigner from Gath (15:18–19)
 
 - [[David]] — who turned the ark aside to his house.
 - [[Uzzah (son of Abinadab)]] — whose death sent the ark there.

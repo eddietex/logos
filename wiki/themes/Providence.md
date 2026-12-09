@@ -685,7 +685,19 @@ the result is not presumed. See [[The War with Ammon and Aram]] and
 
 Source: stored WEB 1 Samuel 3:18; 2 Samuel 10:12; 15:26. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
+### *Let him do to me as seems good to him* — 2 Samuel 15:25–26
+
+*Carry God's ark back into the city. If I find favor in Yahweh's eyes, he will bring me again, and show me both it, and
+his habitation; but if he says, 'I have no delight in you;' behold, here am I. Let him do to me as seems good to him*
+(15:25–26). David will not take the ark to compel Yahweh's help, as the elders did at Ebenezer (1 Samuel 4:3); his return
+is left to Yahweh's pleasure, in Eli's words (3:18). Then he arranges the priests, their sons, and Hushai as if
+everything depended on him (15:27–36). The narrator will say whose counsel prevailed and why: *Yahweh had ordained to
+defeat the good counsel of Ahithophel* (17:14, stored WEB). See [[David Flees Jerusalem]] and
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]]. Source: stored WEB 1 Samuel 3:18; 4:3; 2 Samuel
+15:25–36; 17:14.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:25–26; *Let him do to me as seems good to him*; the ark sent back.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:12; *may Yahweh do what seems good to him*, Joab's charge before battle.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6; *I happened by chance on Mount Gilboa*, the Amalekite's word, not the narrator's.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–11; David's dilemma lifted by the Philistine princes' suspicion,

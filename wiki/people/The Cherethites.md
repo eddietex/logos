@@ -40,14 +40,17 @@ through `2Sam`, 2026-11-30.
 ## Timeline / key events
 - Their part of the South raided by the Amalekites — 1 Samuel 30:14, [[David Recovers the Captives of Ziklag]]
 - Under Benaiah with the Pelethites, David's guard — 2 Samuel 8:18, [[David's Victories and Officials]]
-- With David in his flight, and after Sheba — 2 Samuel 15:18; 20:7, 23 *(not yet ingested)*
+- Pass on before the king as he leaves Jerusalem — 2 Samuel 15:18, [[David Flees Jerusalem]]
+- After Sheba — 2 Samuel 20:7, 23 *(not yet ingested)*
 - Named with the Philistines in prophetic oracles — Ezekiel 25:16; Zephaniah 2:5 *(not yet ingested)*
 
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Cherethites, and all the Pelethites, and all the Gittites*.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*, under Benaiah.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:14; *the South of the Cherethites*, raided by Amalek.
 
 ## Related people
+- [[Ittai (the Gittite)]] — whose six hundred Gittites march with them (15:18)
 - [[The Philistines]] — the coastal people the prophets pair them with
 - [[Amalek]] — who raided their South
 - [[Caleb (son of Jephunneh)]] — whose South is named beside theirs (30:14)

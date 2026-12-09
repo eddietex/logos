@@ -22,7 +22,7 @@ in the same country.
 
 **Ahead (not yet ingested).** Five verses name it in the WLC files checked (2 Samuel 3:16; 16:5; 17:18; 19:17 [WEB
 19:16]; 1 Kings 2:8). *Shimei, the son of Gera*, *a man of the family of Saul's house*, comes out of Bahurim cursing
-David as he flees (16:5); Jonathan and Ahimaaz hide in a well in a courtyard there (17:18); Shimei hurries down to meet
+David as he flees (16:5); [[Jonathan (son of Abiathar)]] and [[Ahimaaz (son of Zadok)]] hide in a well in a courtyard there (17:18); Shimei hurries down to meet
 the returning king (19:16); and David, dying, charges Solomon with Shimei *of Bahurim* (1 Kings 2:8). Each time it is a
 Benjamite place and a Saulide one. Stored WEB 2 Samuel; 1 Kings 2:8 checked.
 
@@ -33,6 +33,7 @@ Source: stored WEB 2 Samuel 3:16; 16:5; 17:18; 19:16. WEB 1 Kings 2:8 and Isaiah
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal weeping *to Bahurim*, and Abner sends him back.
 
 ## Related places
+- [[The Mount of Olives]] — the ridge David crosses before reaching it (15:30; 16:1, 5)
 - [[Gallim]] — Palti's town, in the same Benjamite country (1 Samuel 25:44; Isaiah 10:30)
 - [[Hebron]] — where Michal is being taken (3:13–16)
 

@@ -25,14 +25,16 @@ WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Timeline / key events
 - Under Benaiah with the Cherethites — 2 Samuel 8:18, [[David's Victories and Officials]]
-- March out with David in his flight from Absalom — 2 Samuel 15:18 *(not yet ingested)*
+- March out with David in his flight from Absalom — 2 Samuel 15:18, [[David Flees Jerusalem]]
 - Pursue Sheba — 2 Samuel 20:7 *(not yet ingested)*
 - Escort Solomon to Gihon — 1 Kings 1:38, 44 *(not yet ingested)*
 
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Pelethites*, passing before the king.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*.
 
 ## Related people
+- [[Ittai (the Gittite)]] — whose Gittites march with them (15:18)
 - [[The Cherethites]] — always named with them
 - [[Benaiah (son of Jehoiada)]] — their commander
 - [[David]] — whose guard they are

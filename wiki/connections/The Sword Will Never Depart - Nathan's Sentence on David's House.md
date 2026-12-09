@@ -116,3 +116,13 @@ evil* (13:16, WLC). The king is drawn into it by the same verb as his own sin, *
 is the verb of 11:4 and of the sentence's *he will lie with your wives* (12:11). The narrator does not cite Nathan here
 either. The pericope ends with the hatred that will carry the sword to Amnon (13:22). See [[Amnon and Tamar]]. Source:
 stored WEB 2 Samuel 11:4; 12:11; 13:7, 14–16, 22; Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### The sword reaches the king — 2 Samuel 15:13–37 (ingested 2026-12-09)
+
+David's reason for leaving Jerusalem uses the sentence's words: *lest he overtake us quickly, and bring down evil
+(hārāʿâ) on us, and strike the city with the edge of the sword (ləp̄î-ḥāreḇ)* (15:14, WLC). *Evil … out of your own house*
+(12:11) is now a son marching on his father, and the king leaves *ten women … to keep the house* (15:16) for the
+*neighbor* of 12:11 to take *in the sight of all Israel* (16:22). David does not cite Nathan, and neither does the
+narrator; David's own interpretation is *Let him do to me as seems good to him* (15:26). See [[David Flees Jerusalem]]
+and [[David's Ten Concubines]]. Source: stored WEB 2 Samuel 12:11; 15:14–16, 26; 16:22. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.

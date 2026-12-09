@@ -16,6 +16,8 @@ tags: [connection]
 - [[David Spares Saul at En Gedi]] — **1 Samuel 24:5** — *Afterward, David's heart struck him, because he had cut off Saul's skirt.*
 - **Genesis 31:28** — Laban to Jacob: *Now have you done foolishly.* Stored WEB. See
   [[Jacob's Flight from Laban]].
+- [[David Flees Jerusalem]] — **2 Samuel 15:31** — *Yahweh, please turn the counsel of Ahithophel into foolishness.*
+  Stored WEB.
 
 ## Analysis
 
@@ -61,3 +63,12 @@ narrator built the pair; the verb's rarity in these books makes the comparison e
 Sources: stored WEB Genesis 31:28–29; 1 Samuel 13:12–14; 26:21. 2 Samuel 24:10 checked at bible-api.com (WEB),
 2026-11-18. Hebrew WLC (OpenScriptures morphhb), 2026-11-18, files `Gen`–`2Sam`; occurrence counts cover those
 files only. The content of 2 Samuel 24 beyond verse 10 is recalled, not checked.
+
+### 2 Samuel 15:31 now ingested
+
+The one causative use in the set, *sakkel-nāʾ*, *please make foolish*, is now on [[David Flees Jerusalem]]. Every other
+use here is a verdict on what a man has already done, spoken by an accuser or by the man himself. In 15:31 the folly is
+asked for in advance, of Yahweh, against another man's wisdom, and the narrator records the answer: *Yahweh had ordained
+to defeat the good counsel of Ahithophel* (17:14, stored WEB). The same David who prays it here will say it of himself
+after the census, *I have done very foolishly* (24:10). Source: stored WEB 2 Samuel 15:31; 17:14; 24:10. Hebrew WLC,
+2026-12-09.

@@ -293,7 +293,7 @@ Judah. Neither chapter is made to comment on the other, and the narrator does no
 - [[David Anointed King over Judah]] (2 Samuel 2:1–4) — David goes up to Hebron and is anointed king of Judah
 - [[David's Victories and Officials]] (2 Samuel 8:18) — the Cherethites as David's guard, with the Pelethites under
   Benaiah; and the plunder of Amalek dedicated to Yahweh (8:12)
-- 2 Samuel 15:18 *(not yet ingested)* — the Cherethites march out with David
+- [[David Flees Jerusalem]] (2 Samuel 15:18) — the Cherethites march out with David
 
 ## Notes
 

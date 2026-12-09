@@ -13,8 +13,8 @@ tags: [connection]
   returned, they sent and called him to the congregation, and made him king over all Israel. There was no one who
   followed David's house, except for the tribe of Judah only.*
 - Compare **1 Kings 16:21** *(not yet ingested; WEB checked)* — *half of the people followed Tibni the son of Ginath, to
-  make him king; and half followed Omri* — and **2 Samuel 15:13** *(not yet ingested; stored WEB)* — *The hearts of the
-  men of Israel are after Absalom.*
+  make him king; and half followed Omri* — and **2 Samuel 15:13** ([[David Flees Jerusalem]]) — *The hearts of the men of
+  Israel are after Absalom.*
 
 ## Analysis
 

@@ -1030,7 +1030,35 @@ anointed twice and reigned seven and a half years (2:4, 11; 5:3, 5), is where hi
 
 Source: stored WEB 1 Samuel 20:42; 29:7; 2 Samuel 2:4, 11; 5:3, 5; 8:15; 15:1–12; 18:5, 33.
 
+### *Let him do to me as seems good to him* — 2 Samuel 15:13–37
+
+Told *The hearts of the men of Israel are after Absalom*, he says *Arise, and let us flee* (15:13–14), *bāraḥ*, his verb
+in the years under Saul (1 Samuel 19:12, 18; 20:1; 21:10; 27:4), now used of flight from his son. He leaves to spare
+the city the sword, takes his household and leaves ten concubines *to keep the house* (15:14–16). At the city's edge he
+watches his servants, the guard, and six hundred Gittites pass (15:17–18), and tells their commander Ittai, *a
+foreigner, and also an exile*, to go back; Ittai answers like Ruth, *whether for death or for life, your servant will be
+there also* (15:19–22). He wishes the foreigner *Mercy and truth* (15:20), the *ḥesed weʾĕmet* he had wished Jabesh
+(2:6).
+
+He will not take the ark. *Carry God's ark back into the city. If I find favor in Yahweh's eyes, he will bring me
+again, and show me both it, and his habitation; but if he says, 'I have no delight in you;' behold, here am I. Let him do
+to me as seems good to him* (15:25–26), Eli's words (1 Samuel 3:18). Then he plans: Zadok and Abiathar back to the city,
+their sons to carry word, himself waiting *at the fords of the wilderness* (15:27–28). He goes up the Mount of Olives
+weeping, his head covered and barefoot (15:30). Told of Ahithophel, he prays *Yahweh, please turn the counsel of
+Ahithophel into foolishness* (15:31); at the top, Hushai is coming toward him, and David sends him back with a speech
+to make to Absalom, *I will be your servant, O king*, to *defeat for me the counsel of Ahithophel* (15:32–36). David is
+named nine times in 15:13–37 (WLC), after being *the king* through all of 14:25–15:11. See [[David Flees Jerusalem]],
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]], and
+[[When He Fled from Absalom His Son - 2 Samuel 15 and the Superscription of Psalm 3]].
+
+Source: stored WEB 1 Samuel 3:18; 19:12, 18; 20:1; 21:10; 27:4; 2 Samuel 2:6; 15:13–37. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 15:13–37 — flees Jerusalem on foot; leaves ten concubines; sends back Ittai, who refuses; sends back the ark,
+  Zadok, and Abiathar; goes up the Mount of Olives weeping, head covered, barefoot; prays against Ahithophel's counsel;
+  sends Hushai back to Absalom. [[David Flees Jerusalem]]
 - 2 Samuel 15:1–12 — *the king*; Absalom says he has no deputy to hear Israel's suits; *Go in peace*; his counselor
   Ahithophel sent for by Absalom.
 - 2 Samuel 14:25–33 — keeps Absalom from his face two full years; receives his demand through Joab; calls him and
@@ -1172,6 +1200,8 @@ Source: stored WEB 1 Samuel 20:42; 29:7; 2 Samuel 2:4, 11; 5:3, 5; 8:15; 15:1–
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:13–37; *Arise, and let us flee*; *Let him do to me as seems good to him*; the
+  ascent of the Mount of Olives; *turn the counsel of Ahithophel into foolishness*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:3, 7–9, 12; *no man deputized by the king to hear you*; *Go in peace*;
   *David's counselor*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:28–33; *the king*, never named; *he didn't see the king's face*; *the king
@@ -1286,6 +1316,10 @@ Source: stored WEB 1 Samuel 20:42; 29:7; 2 Samuel 2:4, 11; 5:3, 5; 8:15; 15:1–
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)
+- [[Ittai (the Gittite)]] — the foreigner who will not go back (15:19–22)
+- [[David's Ten Concubines]] — left *to keep the house* (15:16)
+- [[Ahimaaz (son of Zadok)]] and [[Jonathan (son of Abiathar)]] — the priests' sons, his messengers (15:27, 36)
 - [[Ahithophel]] — *David's counselor* (2 Samuel 15:12; 1 Chronicles 27:33), who goes over to Absalom
 - [[Bathsheba]] — Uriah's wife, whom he takes and, after Uriah's death, marries (2 Samuel 11:2–5, 27)
 - [[Bathsheba's First Son]] — his son by Bathsheba, for whom he fasts; dies on the seventh day (12:15–18)

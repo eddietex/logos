@@ -453,6 +453,22 @@ sacrifices*; and *the conspiracy was strong* (15:10–12). See
 [[Go in Peace - The Parting Word from Jethro to Elisha]], and
 [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]].
 
+[[David Flees Jerusalem]] (15:13–37) opens on a *teller*, *hammaggîḏ*, the Amalekite's title, with the news that *the
+hearts of the men of Israel are after Absalom*. David says *Arise, and let us flee* (15:13–14), the verb of his years
+under Saul, to spare the city the sword; he goes out on foot, leaves *ten women, who were concubines, to keep the house*,
+and reviews the column at [[Beth Merhak]] (15:16–18). He tells [[Ittai (the Gittite)]], *a foreigner, and also an
+exile*, to go back, and Ittai answers as Ruth did, *whether for death or for life, your servant will be there also*
+(15:19–22). The king crosses [[The Brook Kidron]], *all the country* weeping (15:23). He sends the ark back with Zadok
+and Abiathar, *If I find favor in Yahweh's eyes, he will bring me again … Let him do to me as seems good to him*
+(15:25–26), Eli's words, and makes the priests and their sons his listeners in the city (15:27–29). He goes up
+[[The Mount of Olives]] weeping, head covered and barefoot (15:30); told of Ahithophel, he prays *turn the counsel of
+Ahithophel into foolishness*, and at the top [[Hushai]] meets him *with his coat torn, and earth on his head*, the third
+such runner since Aphek, and is sent back to *defeat for me the counsel of Ahithophel* (15:31–36). *So Hushai, David's
+friend, came into the city; and Absalom came into Jerusalem* (15:37). *Šûḇ*, *return*, occurs eight times; only the
+foreigner refuses it. See
+[[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]] and
+[[When He Fled from Absalom His Son - 2 Samuel 15 and the Superscription of Psalm 3]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -500,7 +516,7 @@ merge, or reorder them freely.
 - [x] [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–24
 - [x] [[Absalom Returns to the King]] — 2 Samuel 14:25–33
 - [x] [[Absalom's Conspiracy]] — 2 Samuel 15:1–12
-- [ ] David Flees Jerusalem — 2 Samuel 15:13–37
+- [x] [[David Flees Jerusalem]] — 2 Samuel 15:13–37
 - [ ] Ziba and Shimei — 2 Samuel 16:1–14
 - [ ] The Counsel of Ahithophel and Hushai — 2 Samuel 16:15–17:23
 - [ ] David at Mahanaim — 2 Samuel 17:24–29
@@ -641,6 +657,17 @@ merge, or reorder them freely.
 - [[Integrity]] — *they went in their simplicity* (15:11)
 - [[Wisdom]] — *Ahithophel the Gilonite, David's counselor* (15:12)
 - [[Strife and Peacemaking]] — *Go in peace* (15:9)
+- [[Mourning and Lament]] — *All the country wept with a loud voice*; head covered and barefoot (15:23, 30)
+- [[Providence]] — *Let him do to me as seems good to him* (15:26)
+- [[The Dwelling of God]] — the ark sent back; *show me both it, and his habitation* (15:25)
+- [[Favor and Grace]] — *Mercy and truth be with you*; *If I find favor in Yahweh's eyes* (15:20, 25)
+- [[The Nations]] — Ittai, *a foreigner, and also an exile* (15:19)
+- [[Oaths and Vows]] — *As Yahweh lives, and as my lord the king lives* (15:21)
+- [[Prayer]] and [[Folly]] — *Yahweh, please turn the counsel of Ahithophel into foolishness* (15:31)
+- [[Wisdom]] and [[Deception]] — Hushai sent to *defeat … the counsel of Ahithophel*: *I will be your servant, O king*
+  (15:34)
+- [[Priesthood]] — Zadok, Abiathar, and the Levites with the ark; *Aren't you a seer?* (15:24–27)
+- [[The Wilderness]] — *toward the way of the wilderness* (15:23, 28)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -702,6 +729,13 @@ merge, or reorder them freely.
 - [[Joab]] — *would not come*; carries Absalom's demand to the king (14:29–33)
 - [[Absalom]] — the chariot and runners; at the gate; steals the hearts of Israel; proclaimed king at Hebron (15:1–12)
 - [[Ahithophel]] — *the Gilonite, David's counselor*, sent for by Absalom (15:12)
+- [[David]] — *Arise, and let us flee*; sends back the ark; weeps up the Mount of Olives (15:13–37)
+- [[Ittai (the Gittite)]] — *a foreigner, and also an exile*; *whether for death or for life* (15:19–22)
+- [[Zadok (son of Ahitub)]] and [[Abiathar]] — bring out the ark and are sent back with it (15:24–29)
+- [[Ahimaaz (son of Zadok)]] and [[Jonathan (son of Abiathar)]] — the priests' sons, to carry word (15:27, 36)
+- [[Hushai]] — *the Archite*, *David's friend*, sent back to defeat Ahithophel's counsel (15:32–37)
+- [[David's Ten Concubines]] — left *to keep the house* (15:16)
+- [[The Cherethites]] and [[The Pelethites]] — pass on before the king (15:18)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -757,3 +791,8 @@ merge, or reorder them freely.
 - [[Hebron]] — *Absalom is king in Hebron!* (15:7–10)
 - [[Geshur]] and [[Aram (place)]] — *Geshur in Syria*, where Absalom says he vowed (15:8)
 - [[Giloh]] — Ahithophel's city (15:12)
+- [[Jerusalem]] — left to spare it the sword; the ark returns to it; *Absalom came into Jerusalem* (15:14, 29, 37)
+- [[Beth Merhak]] — *the far house*, where the people halt (15:17)
+- [[Gath]] — whence *six hundred men … came after him* (15:18)
+- [[The Brook Kidron]] — *The king also himself passed over the brook Kidron* (15:23)
+- [[The Mount of Olives]] — *the ascent*, climbed weeping; *the top, where God was worshiped* (15:30–32)

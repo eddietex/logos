@@ -65,3 +65,16 @@ Sources: stored WEB Genesis 2:24; Deuteronomy 10:20; 30:20; Joshua 23:8, 12; Rut
 21, 23 quoted from stored WEB Ruth. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb) `Gen`, `Deut`, `Josh`, `Judg`, `Ruth`, and `1Sam` XML, downloaded 2026-11-17; the occurrence count
 covers those six files. Proverbs 18:24 is cited from the linked page, not rechecked here.
+
+### Ittai the Gittite — 2 Samuel 15:19–22
+
+A third foreigner is told to go back. David to Ittai: *Return, and stay with the king; for you are a foreigner, and also
+an exile. Return to your own place … Return, and take back your brothers* (15:19–20), *šûḇ* three times, Naomi's
+word. Ittai answers with Ruth's shape, an oath by Yahweh that only death will decide: *As Yahweh lives, and as my lord
+the king lives, surely in what place my lord the king is, whether for death or for life, your servant will be there
+also* (15:21); Ruth's was *where you go, I will go … Where you die, I will die … if anything but death parts you and me*
+(Ruth 1:16–17). In Ruth and Samuel *noḵrî*, *foreigner*, occurs only in Ruth's *since I am a foreigner* (Ruth 2:10) and
+in David's word to Ittai (WLC). *Dāḇaq* is not used of him; the verb that carries his choice is *ʿāḇar*, *Go and pass
+over* (15:22). Ruth's clinging made her David's great-grandmother (Ruth 4:17); Ittai's makes him a commander of a third
+of David's army (18:2, stored WEB). See [[David Flees Jerusalem]] and [[Ittai (the Gittite)]]. Source: stored WEB Ruth
+1:16–17; 2:10; 4:17; 2 Samuel 15:19–22; 18:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

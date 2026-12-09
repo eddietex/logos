@@ -783,7 +783,16 @@ See [[Absalom's Conspiracy]] and
 [[When I Return in Peace - Jacob's Vow, Gideon's Threat, and Jephthah's Vow]]. Source: stored WEB Genesis 28:20–21;
 Judges 11:30; 1 Samuel 1:11; 2 Samuel 15:7–9.
 
+### *As Yahweh lives, and as my lord the king lives* — 2 Samuel 15:21
+
+Told to go back, Ittai the Gittite answers with the double oath: *As Yahweh lives, and as my lord the king lives, surely
+in what place my lord the king is, whether for death or for life, your servant will be there also* (15:21). The form is
+Abigail's to David (1 Samuel 25:26) and Uriah's (11:11); here a Philistine swears it by Yahweh, and it binds him to
+follow rather than to refrain. See [[David Flees Jerusalem]] and [[By the Life of Pharaoh - Oaths Sworn by a King]]. Source:
+stored WEB 1 Samuel 25:26; 2 Samuel 11:11; 15:21.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:21; Ittai's oath, *As Yahweh lives, and as my lord the king lives*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:7–8; *pay my vow … in Hebron*; *If Yahweh shall indeed bring me again*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11, 19; *As Yahweh lives, not one hair of your son shall fall*; *As your
   soul lives*.

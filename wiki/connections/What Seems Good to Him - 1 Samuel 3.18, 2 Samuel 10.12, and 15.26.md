@@ -11,8 +11,8 @@ tags: [connection]
   seems good to him.* *(stored WEB)*
 - [[The War with Ammon and Aram]] — **2 Samuel 10:12** — Joab before the battle on two fronts: *Be courageous, and let
   us be strong for our people, and for the cities of our God; and may Yahweh do what seems good to him.* *(stored WEB)*
-- **2 Samuel 15:26** — David leaving Jerusalem, sending the ark back: *but if he says, 'I have no delight in you;'
-  behold, here am I. Let him do to me as seems good to him.* *(stored WEB; not yet ingested)*
+- [[David Flees Jerusalem]] — **2 Samuel 15:26** — David leaving Jerusalem, sending the ark back: *but if he says, 'I
+  have no delight in you;' behold, here am I. Let him do to me as seems good to him.* *(stored WEB)*
 - 1 Chronicles 19:13 *(not yet ingested)* — Joab's words again, in the parallel.
 
 ## Analysis
@@ -48,3 +48,13 @@ See [[Providence]], [[Eli]], [[Joab]], and [[David]].
 
 Source: stored WEB 1 Samuel 3:18; 2 Samuel 3:27; 10:9–12; 15:25–26, 32–37; 18:14; 19:18; 20:10; 24:22. WEB 1 Chronicles
 19:13 checked at bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures morphhb), files as listed above, 2026-12-02.
+
+### 2 Samuel 15:26 now ingested
+
+The third saying is now on [[David Flees Jerusalem]]. Its frame confirms the reading above: David has just refused to
+take the ark as a guarantee, *Carry God's ark back into the city* (15:25), the reverse of the elders' *Let us get the
+ark … that it may come among us, and save us* at Ebenezer, where Eli's sons carried it out to the battle that ended his
+house (1 Samuel 4:3–4, 11). Eli's surrender came after the word against him; David's comes before any word at all, and
+*I have no delight in you* (*lōʾ ḥāp̄aṣtî bāḵ*) is his own guess at what Yahweh might say. His song will answer it, *He
+delivered me, because he delighted in me* (*kî-ḥāp̄ēṣ bî*, 22:20, stored WEB). Source: stored WEB 1 Samuel 4:3–4, 11;
+2 Samuel 15:25–26; 22:20. Hebrew WLC, 2026-12-09.

@@ -922,7 +922,16 @@ man inquired at the inner sanctuary of God* (16:23), and David prays that Yahweh
 foolishness* (15:31, both stored WEB). Wisdom changing sides is the strength of the conspiracy. See [[Ahithophel]] and
 [[Absalom's Conspiracy]]. Source: stored WEB 2 Samuel 15:12, 31; 16:23. WEB 1 Chronicles 27:33 checked, 2026-12-09.
 
+### Counsel against counsel — 2 Samuel 15:31–34
+
+David answers Ahithophel's defection twice: with a prayer, *turn the counsel of Ahithophel into foolishness* (15:31),
+and with a man, Hushai, sent back to Absalom to *defeat for me the counsel of Ahithophel* (15:34). Chronicles lists the
+pair as *the king's counselor* and *the king's friend* (1 Chronicles 27:33, WEB checked). The contest of counsel that
+fills chapters 16–17 is set up here, before Ahithophel has said a word. See [[David Flees Jerusalem]] and [[Hushai]]. Source:
+stored WEB 2 Samuel 15:31–34. WEB 1 Chronicles 27:33 checked, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:31–34; the prayer against Ahithophel's counsel; Hushai sent to defeat it.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *Ahithophel the Gilonite, David's counselor*, sent for by Absalom.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2, 17, 20; *a wise woman*; *My lord is wise, according to the wisdom of an
   angel of God*.

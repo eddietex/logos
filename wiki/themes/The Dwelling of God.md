@@ -766,7 +766,18 @@ David entered; the tent is the only one named. He washes and changes his clothes
 [[The Death of Bathsheba's Child]] and [[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Show me both it, and his habitation* — 2 Samuel 15:24–29
+
+Zadok and the Levites bring *the ark of the covenant of God* out of the city with the king, and David sends it back:
+*Carry God's ark back into the city. If I find favor in Yahweh's eyes, he will bring me again, and show me both it, and
+his habitation* (15:24–25). *Nāwēhû*, *his habitation*, is the word of the Song of the Sea, *You have guided them … to
+your holy habitation* (Exodus 15:13). The ark had been brought into *the tent that David had pitched for it* (6:17), and
+Yahweh had asked *Should you build me a house for me to dwell in?* (7:5). Now the king leaves the place where Yahweh's
+ark dwells rather than take it with him; he will see it again only if Yahweh brings him back. See [[David Flees Jerusalem]].
+Source: stored WEB Exodus 15:13; 2 Samuel 6:17; 7:5; 15:24–29.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:20; *Yahweh's house* before the temple; David worships after the child's death.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:2–7, 13; *God's ark dwells within curtains*; *Should you build me a house?*; *a tent and a tabernacle*; *a house for my name*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:17; the ark set *in the middle of the tent that David had pitched for it*, in David's city.

@@ -32076,3 +32076,70 @@ from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr
 `Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those files only. Recalled, not checked, and marked so on the
 pages: the *four years* reading; the usual reading of 15:12 as Absalom's sacrifice; the meaning of Ahithophel's name;
 the proposal that he joined for Bathsheba's sake; 1 Kings 1:7 and 2 Kings 9:6.
+
+## [2026-12-09] ingest | 2 Samuel 15.13-37 — David Flees Jerusalem
+
+Unattended run (`/ingest auto`). Created [[David Flees Jerusalem]] (2 Samuel 15:13–37): the *teller* with *The hearts of
+the men of Israel are after Absalom*; *Arise, and let us flee*; ten concubines left *to keep the house*; the halt at Beth
+Merhak; the Cherethites, Pelethites, and six hundred Gittites; Ittai, *a foreigner, and also an exile*, and his oath
+*whether for death or for life*; *Mercy and truth be with you*; the Kidron crossed, *all the country* weeping; the ark
+sent back, *Let him do to me as seems good to him*; *Aren't you a seer?*; the fords of the wilderness; the ascent of the
+Mount of Olives, head covered and barefoot; *turn the counsel of Ahithophel into foolishness*; Hushai at the top with
+torn coat and earth on his head, sent back to *defeat … the counsel of Ahithophel*; *Hushai, David's friend, came into
+the city; and Absalom came into Jerusalem*. New people [[Ittai (the Gittite)]], [[Hushai]], [[Ahimaaz (son of Zadok)]],
+[[Jonathan (son of Abiathar)]], and [[David's Ten Concubines]]; new places [[Beth Merhak]], [[The Brook Kidron]], and
+[[The Mount of Olives]]; new connections
+[[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]] (typology) and
+[[When He Fled from Absalom His Son - 2 Samuel 15 and the Superscription of Psalm 3]] (parallel). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[David]], [[Absalom]],
+[[Ahithophel]], [[Zadok (son of Ahitub)]], [[Abiathar]], [[The Cherethites]], [[The Pelethites]],
+[[Obed-Edom (the Gittite)]], and [[Archites]]; places [[Jerusalem]], [[Gath]], and [[Bahurim]] (links only); themes
+[[Mourning and Lament]], [[Providence]], [[The Dwelling of God]], [[Favor and Grace]], [[The Nations]],
+[[Oaths and Vows]], [[Prayer]], [[Folly]], [[Wisdom]], [[Deception]], [[Priesthood]], [[The Wilderness]], and
+[[Kingship and Empire]]; connections
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]],
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]],
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]],
+[[Lying with the Father's Concubine - A Claim on the Succession]],
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]],
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]], and
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]] (new sections);
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]],
+[[If I Am Bereaved, I Am Bereaved - Jacob and Esther]], and
+[[By the Life of Pharaoh - Oaths Sworn by a King]] (link added). *Not yet ingested* references replaced with the link on
+[[Absalom's Conspiracy]] and [[David Recovers the Captives of Ziklag]]; cross-references added on
+[[Ruth Clings to Naomi]], [[Ruth Gleans in the Field of Boaz]], [[The Ark Is Captured]], [[Yahweh Calls Samuel]], and
+[[Jacob's Flight from Laban]]. Also updated `wiki/books/index.md` (29 / 43), People Index A-E (two new, six revised),
+F-M (three new), N-Z (three revised), `wiki/places/index.md` (three new, two revised), `wiki/themes/index.md` (thirteen
+revised), Connections Index A-C (one new, one revised), D-H (three revised), I-N (three revised), O-S (one revised),
+T-Z (one new, three revised), and `wiki/index.md`. Frontmatter totals: 562 passages, 477 people, 658 places, 88 themes,
+1103 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 15:13–37 and title stand; 16:1 opens a new encounter (Ziba, *a little past the
+top*). *Ittai (the Gittite)* is qualified because *Ittai the son of Ribai*, a Benjamite, is among the mighty men (23:29),
+following the [[Obed-Edom (the Gittite)]] pattern. [[Hushai]] is unqualified: no other Hushai appears (a *Baana son of
+Hushai*, 1 Kings 4:16, is noted on the page, unidentified). *Ahimaaz (son of Zadok)* is qualified against the existing
+[[Ahimaaz (father of Ahinoam)]]; *Jonathan (son of Abiathar)* against the two existing Jonathans. The ten concubines get
+a group page because they recur at 16:21–22 and 20:3; the six hundred Gittites and the Levites do not, and are covered on
+Ittai's and Zadok's pages. *Beth Merhak* gets a place page though it may be *the last house* rather than a name; the WEB
+prints it as a name. *The Brook Kidron* and *The Mount of Olives* follow the existing *The Brook …* place names. The
+Kidron typology is filed as its own connection and labelled typology, with the New Testament's own link through Psalm 41
+stated and the Ahithophel–Judas reading marked as the church's (recalled, not checked). Psalm 3's heading gets a parallel
+page on the model of [[Before Abimelech - Gerar, Gath, and the Superscription of Psalm 34]]. Ittai's oath is added to
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]] rather than given a page of its own. [[God]] is listed under people
+on the passage page but his page was not revised; it carries no 2 Samuel entries yet, as in the previous ingests.
+
+Recorded, not resolved: Beth Merhak as a name or *the far house*; why Zadok is called *a seer* (15:27) and the
+emendations (recalled, not checked); the Ketiv and Qere at 15:20 (*ʾnwʿk* / *ʾănîʿăḵā*) and 15:28 (*fords* / *plains*);
+what *Abiathar went up* means; Hushai's age; whether Psalm 3 was written on this flight. No new contradiction between
+pages.
+
+Sources: 2 Samuel 15:13–37 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Numbers, Deuteronomy, Joshua, Ruth, 1 and 2 Samuel, Proverbs). John 18:1; 13:18; Matthew 26:30; 27:5;
+Luke 22:39; Acts 1:12; Psalm 3:1; 41:9; 1 Kings 2:37; 4:5; 15:13; 2 Kings 23:6; Isaiah 20:2–4; Jeremiah 14:3–4; Zechariah
+14:4 checked at bible-api.com (`translation=web`), 2026-12-09; the WEB there omits Psalm headings, so Psalm 3:1's is from
+the WLC. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`,
+`Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those files only. Recalled, not checked, and
+marked so on the pages: the emendations of 15:27; the reading of *Abiathar went up* as offering; the patristic
+Ahithophel–Judas reading and the Greek verbs; Matthew 26:38; John 13:27; Psalm 3:5, 8; 1 Kings 1:42–43.

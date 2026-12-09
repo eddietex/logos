@@ -154,6 +154,13 @@ neighbor* (12:11) is the word that gave Saul's kingdom to David (1 Samuel 15:28)
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 1 Samuel 15:28; 2 Samuel 12:8,
 11–12; 16:22. Hebrew WLC, 2026-12-09.
 
+### 2 Samuel 15:16 now ingested
+
+The women are set in place before the act: *The king left ten women, who were concubines, to keep the house* (15:16,
+[[David Flees Jerusalem]]). Ahithophel's counsel will quote the verse back, *your father's concubines that he has left
+to keep the house* (16:21, stored WEB). They are left as guardians of the palace, and that is what makes them the sign:
+whoever has the house has them. See [[David's Ten Concubines]]. Source: stored WEB 2 Samuel 15:16; 16:21.
+
 ## Significance
 
 - **The Bible's first firstborn to be disinherited loses it for an act the book will not explain**,

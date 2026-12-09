@@ -792,7 +792,18 @@ WEB checked). See [[The Capture of Rabbah]].
 Source: stored WEB 2 Samuel 8:2, 6, 14; 10:1–5; 12:26–31. WEB Amos 1:13–15; Jeremiah 49:1–3 checked at bible-api.com,
 2026-12-09.
 
+### *A foreigner, and also an exile* — 2 Samuel 15:18–22
+
+*All the Gittites, six hundred men who came after him from Gath* march out with David (15:18). He tells their leader,
+*you are a foreigner, and also an exile. Return to your own place* (15:19); *noḵrî* and *gōleh* stand together only
+here in the WLC files checked, and *noḵrî* elsewhere in Ruth and Samuel only in Ruth's *since I am a foreigner* (Ruth
+2:10). Ittai swears by Yahweh, *whether for death or for life, your servant will be there also* (15:21), as Ruth swore to
+Naomi (Ruth 1:16–17). The Philistines of Gath, whose city once received the ark as a plague (1 Samuel 5:8–9), are among
+the last loyal to David. See [[David Flees Jerusalem]] and [[Ittai (the Gittite)]]. Source: stored WEB Ruth 1:16–17; 2:10;
+1 Samuel 5:8–9; 2 Samuel 15:18–22. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:18–22; Ittai, *a foreigner, and also an exile*, and six hundred men of Gath.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Ammon refuses David's kindness and hires Aram; Aram makes peace and withdraws.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–14; Philistines, Moab, Zobah, Damascus, Hamath, Ammon, Amalek, and Edom subdued or at peace.

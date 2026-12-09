@@ -37,17 +37,31 @@ See [[David's Victories and Officials]] and
 1 Samuel 2:35; 14:3; 22:9, 20; 2 Samuel 8:17; 15:24–29; 20:25. WEB 1 Kings 2:35; 4:2, 4; 1 Chronicles 18:16; 24:6
 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Aren't you a seer?* — 2 Samuel 15:24–29, 35–36
+
+*Behold, Zadok also came, and all the Levites with him, bearing the ark of the covenant of God* (15:24). It is the first
+time he acts. David sends him back: *Carry God's ark back into the city. If I find favor in Yahweh's eyes, he will bring
+me again* (15:25), and then, *Aren't you a seer? Return into the city in peace, and your two sons with you, Ahimaaz your
+son, and Jonathan the son of Abiathar* (15:27). *Hărôʾeh ʾattâ*: *seer* is the old word for *prophet* (1 Samuel 9:9),
+and why David calls Zadok one is not explained; emendations are proposed (recalled, not checked). He and Abiathar carry
+the ark back and stay in Jerusalem (15:29), to receive what Hushai hears in the king's house and send it by their sons
+(15:35–36). Zadok is named first and Abiathar second throughout, the order of 8:17. See [[David Flees Jerusalem]] and
+[[Ahimaaz (son of Zadok)]]. Source: stored WEB 1 Samuel 9:9; 2 Samuel 15:24–29, 35–36. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
-- Carries the ark out with the Levites when David flees Absalom, and is sent back with it — 2 Samuel 15:24–29 *(not yet
-  ingested)*
+- Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
+  his son — 2 Samuel 15:24–29, 35–36, [[David Flees Jerusalem]]
 - Priest with Abiathar after the revolt — 2 Samuel 20:25 *(not yet ingested)*
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; the ark carried out and back; *Aren't you a seer?*
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Zadok the son of Ahitub … were priests*; first named.
 
 ## Related people
+- [[Ahimaaz (son of Zadok)]] — his son (15:27, 36)
+- [[Hushai]] — whose word he is to pass on (15:35)
 - [[Ahimelech (son of Abiathar)]] — the priest named with him (8:17)
 - [[Abiathar]] — named with him at 20:25, and replaced by him (1 Kings 2:35)
 - [[Ahitub (son of Phinehas)]] — a priest of the same name as his father; not identified with him

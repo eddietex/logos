@@ -134,6 +134,21 @@ is proclaimed king in the city where he was born and where his father first reig
 Source: stored WEB Genesis 28:20–21; 31:20, 26; Exodus 2:14; 1 Samuel 8:11; 2 Samuel 3:2–3; 15:1–12; 18:5, 33. WEB
 1 Kings 1:5–6 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Absalom came into Jerusalem* — 2 Samuel 15:13–37
+
+He is offstage for the whole of his father's flight, and present in every line of it. *The hearts of the men of Israel
+are after Absalom* (15:13), the theft of 15:6 reported as done. David flees *from before Absalom* (*mippənê ʾaḇšālôm*,
+15:14), using *bāraḥ*, the verb that had been Absalom's when he fled to Geshur (13:34, 37–38), and fears that he will
+*strike the city with the edge of the sword* (15:14). When David tells Ittai to *stay with the king* (15:19), the king is
+Absalom, given the title and not the name. Ahithophel is *among the conspirators with Absalom* (15:31), and Hushai is to
+say to him *I will be your servant, O king* (15:34). The chapter ends *So Hushai, David's friend, came into the city; and
+Absalom came into Jerusalem* (15:37): he enters as his father's friend does, and does not know what that friend has been
+sent to do. In 15:13–37 he is named five times and never called David's son; the heading of Psalm 3 supplies it, *when
+he fled from Absalom his son* (WLC). See [[David Flees Jerusalem]] and
+[[When He Fled from Absalom His Son - 2 Samuel 15 and the Superscription of Psalm 3]].
+
+Source: stored WEB 2 Samuel 13:34, 37–38; 15:6, 13–37. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -142,15 +157,20 @@ Source: stored WEB Genesis 28:20–21; 31:20, 26; Exodus 2:14; 1 Samuel 8:11; 2 
   [[Amnon and Tamar]].
 - Has Amnon killed at his sheep-shearing; flees to Talmai at Geshur for three years — 2 Samuel 13:23–39,
   [[Absalom Kills Amnon]].
-- Revolts; dies in the oak — 2 Samuel 15:13–18:33 *(not yet ingested)*.
 - Brought back from Geshur by Joab after the wise woman of Tekoa's plea; lives in his own house in Jerusalem and does
   not see the king's face — 2 Samuel 14:1–24, [[The Wise Woman of Tekoa]].
 - Praised for his beauty; his hair weighed; three sons and Tamar; two years without the king's face; burns Joab's
   field; *let me see the king's face*; bows, and the king kisses him — 2 Samuel 14:25–33, [[Absalom Returns to the King]].
 - Chariot and runners; at the gate; steals the hearts of Israel; the vow; *Go in peace*; proclaimed king at Hebron;
   sends for Ahithophel — 2 Samuel 15:1–12, [[Absalom's Conspiracy]].
+- The hearts of Israel follow him; David flees the city before him; enters Jerusalem as Hushai does — 2 Samuel 15:13–37,
+  [[David Flees Jerusalem]].
+- Takes his father's concubines; Ahithophel's counsel and Hushai's; dies in the oak — 2 Samuel 16:15–18:33 *(not yet
+  ingested)*.
 
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:13–14, 19, 31, 34, 37; *the hearts of the men of Israel are after Absalom*;
+  *Absalom came into Jerusalem*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1–12; the chariot and fifty runners; *Oh that I were made judge*; *Absalom
   stole the hearts of the men of Israel*; the vow at Hebron; *Absalom is king in Hebron!*
 - [[Absalom Returns to the King]] — 2 Samuel 14:25–33; *no defect in him*; the hair weighed; *two full years*; Joab's
@@ -180,6 +200,9 @@ Source: stored WEB Genesis 28:20–21; 31:20, 26; Exodus 2:14; 1 Samuel 8:11; 2 
 - [[The Woman of Tekoa]] — who pleads for his return in a story (14:2–20)
 - [[Tamar (daughter of Absalom)]] — his one daughter, who bears his sister's name (14:27)
 - [[Ahithophel]] — *David's counselor*, whom he sends for (15:12)
+- [[Hushai]] — *David's friend*, sent to offer him service and defeat Ahithophel's counsel (15:34, 37)
+- [[Ittai (the Gittite)]] — told by David to *stay with the king* (15:19), and refuses
+- [[David's Ten Concubines]] — his father's, left *to keep the house* (15:16; 16:21–22)
 
 ## Themes associated
 - [[Kingship and Empire]]

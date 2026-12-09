@@ -246,7 +246,21 @@ identified. Source: stored WEB Song 7:10–8:4.
 
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
+### *Absalom came into Jerusalem* — 2 Samuel 15:13–37
+
+David leaves the city so that Absalom will not *strike the city with the edge of the sword* (15:14). He goes out on foot
+with his household and leaves *ten women, who were concubines, to keep the house* (15:16); the people halt at
+[[Beth Merhak]], *the far house* (15:17), and cross [[The Brook Kidron]] toward the wilderness, *all the country*
+weeping (15:23). The ark goes out with Zadok and the Levites and is sent back: *Carry God's ark back into the city. If I
+find favor in Yahweh's eyes, he will bring me again, and show me both it, and his habitation* (15:25). *Nāwēhû*, *his
+habitation*, is where the ark rests in the city. The priests stay there as David's listeners (15:27–29, 35–36), and from
+the top of [[The Mount of Olives]] Hushai is sent back. *So Hushai, David's friend, came into the city; and Absalom came
+into Jerusalem* (15:37). The city David took and named for himself (5:7–9) is left to his son without a blow. See
+[[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 5:7–9; 15:13–37.
+
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:14–37; left to spare it the sword; the ark sent back to it; *Absalom came into
+  Jerusalem*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–11; the gate; *bring me again to Jerusalem*; two hundred men go out.
 - [[Absalom Returns to the King]] — 2 Samuel 14:28–33; two years without the king's face; the kiss.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:23–24; Absalom brought there and kept from the king's face.
@@ -327,3 +341,5 @@ identified. Source: stored WEB Song 7:10–8:4.
   [[The Wise Woman of Tekoa]]
 - Absalom lives two years without seeing the king's face, then is called and kissed — 2 Samuel 14:28–33, [[Absalom Returns to the King]]
 - Absalom steals the hearts of Israel at the way of the gate — 2 Samuel 15:2–6, [[Absalom's Conspiracy]]
+- David leaves the city on foot; the ark is sent back; Hushai and Absalom enter it — 2 Samuel 15:13–37,
+  [[David Flees Jerusalem]]

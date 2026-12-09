@@ -65,6 +65,16 @@ father. The wiki records both on [[Ahimelech (son of Abiathar)]] and does not ch
 [[David's Victories and Officials]]. Source: stored WEB 1 Samuel 22:20; 2 Samuel 8:17; 20:25. WEB 1 Kings 4:4;
 1 Chronicles 18:16; 24:6 checked at bible-api.com, 2026-12-01.
 
+### *Abiathar went up* — 2 Samuel 15:24, 27–29, 35–36
+
+When Zadok and the Levites set down the ark, *Abiathar went up, until all the people finished passing out of the city*
+(15:24). *Wayyaʿal ʾeḇyāṯār* (WLC): *went up* is unexplained, whether up the road, up to offer, or up to stand; offering
+is the usual reading (recalled, not checked). It is the first time 2 Samuel names him acting; at 8:17 he was only a
+father. David sends him back with Zadok, and his son [[Jonathan (son of Abiathar)]] is to carry word to the king (15:27,
+29, 35–36). The priest who came to David from Nob with the ephod and stayed with him through all his flight from Saul
+(1 Samuel 22:20–23; 23:6) does not go with him from Absalom; he is sent to the city. See [[David Flees Jerusalem]].
+Source: stored WEB 1 Samuel 22:20–23; 23:6; 2 Samuel 8:17; 15:24–36. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -73,16 +83,20 @@ father. The wiki records both on [[Ahimelech (son of Abiathar)]] and does not ch
 - Brings the ephod to David at burned Ziklag; David is told to pursue and will recover all — 1 Samuel 30:7–8,
   [[David Recovers the Captives of Ziklag]]
 - Named as the father of *Ahimelech*, priest with Zadok — 2 Samuel 8:17, [[David's Victories and Officials]]
+- Goes up while the people pass out of Jerusalem; sent back with Zadok and the ark, his son Jonathan to carry word —
+  2 Samuel 15:24, 27–29, 35–36, [[David Flees Jerusalem]]
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
 
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:24, 27–29, 35–36; *Abiathar went up*; sent back to the city.
 - [[David's Victories and Officials]] — 2 Samuel 8:17; named only as the father of *Ahimelech*, priest with Zadok.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7; *Please bring the ephod here to me*.
 - [[David Saves Keilah]] — 1 Samuel 23:6, 9; *he came down with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:20–23; the one son of Ahimelech who *escaped*; *you will be safe with me*.
 
 ## Related people
+- [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)
 - [[Ahimelech (son of Ahitub)]] — his father, killed at Saul's order (22:16–20)
 - [[Ahitub (son of Phinehas)]] — his grandfather, by the patronymic of 22:20
 - [[Eli]] — his ancestor, whose house the man of God sentenced (2:27–36)

@@ -596,7 +596,18 @@ will not be gracious to me, that the child may live?* (12:22). It is made agains
 [[The Death of Bathsheba's Child]] and [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Turn the counsel of Ahithophel into foolishness* — 2 Samuel 15:31–32
+
+On the ascent of the Mount of Olives David is told that Ahithophel is among the conspirators, and prays in one line:
+*Yahweh, please turn the counsel of Ahithophel into foolishness* (15:31). *Sakkel-nāʾ*. The next verse brings him *to
+the top, where God was worshiped*, and *behold, Hushai the Archite came to meet him* (15:32), the man David will send to
+*defeat for me the counsel of Ahithophel* (15:34). The prayer and the means arrive together. The narrator confirms the
+answer later: *Yahweh had ordained to defeat the good counsel of Ahithophel* (17:14, stored WEB). See [[David Flees Jerusalem]] and
+[[When He Fled from Absalom His Son - 2 Samuel 15 and the Superscription of Psalm 3]]. Source: stored WEB 2 Samuel
+15:31–34; 17:14. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:31–32; *Yahweh, please turn the counsel of Ahithophel into foolishness*; Hushai at the top.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:16, 20, 22; *begged God for the child*; worship after the refusal; *Who knows?*
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *sat before Yahweh*; *your servant has found in his heart to pray this prayer*, the first *təp̄illâ*; petition made of the promise's words.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:19, 23; *Shall I go up against the Philistines?*; *Go up*, then *You shall

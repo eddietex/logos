@@ -238,6 +238,7 @@ burning here will itself become an example of judgment (Jeremiah 7:12, cited by 
 - [[Light and Darkness]] — *God's lamp hadn't yet gone out* (3:3)
 
 ## Cross-references
+- [[David Flees Jerusalem]] (2 Samuel 15:26) — *Let him do to me as seems good to him*
 - Genesis 22:11; 46:2; Exodus 3:4 — the doubled name — [[Jacob, Jacob - The Doubled Name and Hinneni]]
 - Exodus 27:20–21; Leviticus 24:1–4 — the lamp *from evening to morning* —
   [[From Evening to Morning - The Lamp in Exodus 27 and Leviticus 24]]

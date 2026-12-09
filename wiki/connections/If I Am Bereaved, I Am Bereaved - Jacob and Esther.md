@@ -13,7 +13,7 @@ tags: [connection]
 - **Genesis 42:36** — [[The Brothers' First Journey to Egypt]]; *"You have bereaved me of my
   children!"* — the same verb, with somebody to blame
 - **2 Kings 7:3–4** — the four lepers at the gate of Samaria
-- **2 Samuel 15:25–26** — David sending the ark back
+- **2 Samuel 15:25–26** — David sending the ark back; [[David Flees Jerusalem]]
 - **Genesis 32:9–12** — [[Wrestling at the Jabbok]]; Jacob's other prayer, which argues
 
 - [[Joseph Reveals Himself]] — **Genesis 45:25–28**: **the bereavement [[Jacob]] accepted in advance at

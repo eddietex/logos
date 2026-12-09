@@ -13,6 +13,8 @@ tags: [connection]
   my gods?*
 - [[Absalom's Conspiracy]] — **2 Samuel 15:6** — *Absalom did this sort of thing to all Israel who came to the king for
   judgment. So Absalom stole the hearts of the men of Israel.*
+- [[David Flees Jerusalem]] — **2 Samuel 15:13** — *A messenger came to David, saying, "The hearts of the men of Israel are
+  after Absalom."* The theft reported as done.
 - **2 Samuel 19:3, 41** *(not yet ingested; stored WEB)* — *The people sneaked into the city that day, as people who are
   ashamed steal away when they flee in battle*; *Why have our brothers the men of Judah stolen you away?*
 
@@ -48,3 +50,13 @@ See [[Deception]], [[Theft and Restitution]], [[Absalom]], [[Jacob]], and [[Laba
 Sources: stored WEB Genesis 31:19–20, 26–27, 30, 32, 39, 44–49; 2 Samuel 13:23–29, 38; 15:6, 8; 19:3, 41; 21:12. Hebrew
 from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`, `Prov`, `Eccl`,
 `Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those files only.
+
+### 2 Samuel 15:13, 31 now ingested
+
+Seven verses after the theft, the report: *The hearts of the men of Israel are after Absalom* (*hāyâ lēḇ-ʾîš yiśrāʾēl
+ʾaḥărê ʾaḇšālôm*, 15:13, WLC), the *lēḇ ʾîš yiśrāʾēl* of 15:6 now following him. And the Genesis frame returns once more
+in the same chapter: the only *sāḵal* in Genesis is Laban's *Now have you done foolishly* to the man who stole his heart
+(31:28), and David's prayer against the counselor who went over to Absalom is *turn the counsel of Ahithophel into
+foolishness* (*sakkel*, 15:31). See [[David Flees Jerusalem]] and
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB Genesis 31:28; 2 Samuel 15:6,
+13, 31. Hebrew WLC, 2026-12-09.

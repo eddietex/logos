@@ -52,3 +52,13 @@ See [[Idolatry]], [[Dagon Fallen - Samson's Pillars and the Ark in Ashdod]], and
 14:12 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), files `Gen` through
 `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, and `2Chr`, 2026-12-01; occurrence claims cover
 those files only.
+
+### The ark not carried out — 2 Samuel 15:24–29
+
+A third scene completes the set. When David flees Absalom, Zadok and the Levites bring the ark out of the city with
+him, and David sends it back: *Carry God's ark back into the city. If I find favor in Yahweh's eyes, he will bring me
+again, and show me both it, and his habitation* (15:25). Israel at Ebenezer carried the ark out *that it may come among
+us, and save us* (1 Samuel 4:3), and lost it; the Philistines at Baal Perazim carried their images into battle and left
+them (5:21). David refuses to treat the ark as either: it stays in its place, and his return is left to Yahweh. See
+[[David Flees Jerusalem]] and [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]]. Source: stored WEB
+1 Samuel 4:3; 2 Samuel 5:21; 15:24–29.

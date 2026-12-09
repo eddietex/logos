@@ -622,7 +622,15 @@ peace* (15:7–9); the narrator never says the vow was false, only what Absalom 
 [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]. Source: stored WEB Genesis 31:20, 26; 2 Samuel
 15:6–11. Hebrew WLC, 2026-12-09.
 
+### *I will be your servant, O king* — 2 Samuel 15:34
+
+David writes Hushai's lines: *I will be your servant, O king. As I have been your father's servant in time past, so will
+I now be your servant* (15:34). Each clause is true in its words and false in its purpose; *then will you defeat for me
+the counsel of Ahithophel*. Absalom stole the hearts of Israel with a kiss (15:6); David sends a friend to steal back
+his son's counsel with a pledge of service. See [[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 15:6, 34.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:34; Hushai's speech, written by David: *I will be your servant, O king*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:6–11; *stole the hearts*; the vow as leave to go; the two hundred who knew
   nothing.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2–3, 19–20; the mourner's costume and Joab's script, found out and granted.

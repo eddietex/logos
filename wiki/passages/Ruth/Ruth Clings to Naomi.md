@@ -186,6 +186,8 @@ of it is Naomi's arrival in Bethlehem *empty* (1:21), with Ruth beside her and n
 - [[Burial and the Grave]] — *there I will be buried*
 
 ## Cross-references
+- [[David Flees Jerusalem]] (2 Samuel 15:19–21) — David tells Ittai the Gittite, *a foreigner*, to *Return*; he answers
+  like Ruth, *whether for death or for life, your servant will be there also*
 - Genesis 2:24 — *will join with his wife*, *dābaq* — [[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]]
 - Genesis 13:9, 11 — Abram and Lot *separate* (*pāraḏ*)
 - Genesis 21:1; 50:24 — Yahweh *visited* (*pāqaḏ*) Sarah; *God will surely visit you*

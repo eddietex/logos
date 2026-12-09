@@ -511,7 +511,17 @@ sayings the wiki tracks, this is the only one spoken by the woman herself to the
 [[Amnon and Tamar]] and [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]]. Source: stored WEB Genesis 34:7;
 Judges 19:23; 1 Samuel 25:25; 2 Samuel 13:12–13. Hebrew WLC, 2026-12-09.
 
+### *Turn the counsel of Ahithophel into foolishness* — 2 Samuel 15:31
+
+*Sakkel-nāʾ ʾeṯ-ʿăṣaṯ ʾăḥîṯōp̄el YHWH* (15:31, WLC). The Piel of *sāḵal*, *make foolish*. In the WLC files checked the
+root is Laban's charge to Jacob, *Now have you done foolishly* (Genesis 31:28), Samuel's to Saul (1 Samuel 13:13), Saul's
+own *I have played the fool* (26:21), David's after the census (24:10), and Yahweh's work in Isaiah 44:25, *makes their
+knowledge foolish*. Here folly is asked for, against the wisest man in the kingdom. See [[David Flees Jerusalem]] and
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB Genesis 31:28; 1 Samuel 13:13;
+26:21; 2 Samuel 15:31; 24:10. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:31; *sakkel*, the prayer that wisdom be made folly.
 - [[Amnon and Tamar]] — 2 Samuel 13:12–13; *Don't you do this folly*; *one of the fools in Israel*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul confesses *Behold, I have played the fool*
   (*hiskaltî*) *and have erred exceedingly*, echoing Samuel's verdict at Gilgal (13:13).

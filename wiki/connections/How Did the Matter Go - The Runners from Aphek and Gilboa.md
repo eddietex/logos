@@ -71,3 +71,14 @@ Westminster Leningrad Codex (OpenScriptures morphhb), files `1Sam` and `2Sam`, c
 his own eyes* (4:10, WLC). *Məḇaśśēr* is the noun for the runner from Aphek, *He who brought the news* (1 Samuel 4:17).
 In David's retelling the Amalekite is a *məḇaśśēr* only *in his own eyes*. See [[The Murder of Ishbosheth]]. Source:
 stored WEB 1 Samuel 4:17; 2 Samuel 4:10. Hebrew WLC, 2026-12-01.
+
+### A third man with earth on his head — 2 Samuel 15:13, 32
+
+The pattern comes back once more in Absalom's revolt, split in two. First the teller: *A messenger came to David*,
+*hammaggîḏ* (15:13, WLC), the title of the Amalekite (1:5–6, 13), with the news that *the hearts of the men of Israel are
+after Absalom*. Then the dress, on a man with no news: at the top of the Mount of Olives *Hushai the Archite came to meet
+him with his coat torn, and earth on his head* (*qārûaʿ kuttāntô waʾăḏāmâ ʿal-rōʾšô*, 15:32). In the WLC files checked,
+earth on the head occurs only at 1 Samuel 4:12, 2 Samuel 1:2, and here. The first two runners came from a lost battle with
+a dead king; Hushai comes to a living king who has lost a city, and is sent back to it to become a teller himself, *Send
+to me everything that you shall hear* (15:36). See [[David Flees Jerusalem]] and [[Hushai]]. Source: stored WEB 1 Samuel
+4:12; 2 Samuel 1:2, 5–6, 13; 15:13, 32, 36. Hebrew WLC, 2026-12-09.

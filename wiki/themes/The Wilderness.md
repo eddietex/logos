@@ -293,7 +293,15 @@ The wilderness was the road, and now it becomes a destination. *In this wilderne
 again (2, 29, 32, 33, 35), and the children will be *shepherds* there for forty years (33). Yahweh's
 direction is back *by the way to the Red Sea* (25). See [[The People Refuse the Land]].
 
+### *Toward the way of the wilderness* — 2 Samuel 15:23, 28
+
+The people cross the Kidron *toward the way of the wilderness* (*ʿal-pənê-ḏereḵ ʾeṯ-hammiḏbār*, 15:23, WLC), and David
+waits *at the fords of the wilderness* (15:28; the margin reads *the plains*). The wilderness was where he lived as a
+fugitive from Saul (1 Samuel 23:14; 26:2); now he returns to it as king, fleeing his son. See [[David Flees Jerusalem]]. Source:
+stored WEB 1 Samuel 23:14; 26:2; 2 Samuel 15:23, 28. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:23, 28; *toward the way of the wilderness*; *the fords of the wilderness*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–20; the wilderness of Ziph and Hachilah *before the
   desert*; the jar of water; hunted like *a partridge in the mountains*.
 - [[David Spares Saul at En Gedi]] — 1 Samuel 23:29–24:22; the strongholds and wilderness of En Gedi; the cave by the sheep pens.

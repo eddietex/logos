@@ -1125,7 +1125,17 @@ Adonijah will repeat the outfit exactly (1 Kings 1:5). See [[Absalom's Conspirac
 [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Samuel 8:5, 11,
 20; 2 Samuel 15:1–12. WEB 1 Kings 1:5, 11; 2 Kings 9:13 checked, 2026-12-09.
 
+### *Whatever my lord the king chooses* — 2 Samuel 15:13–18
+
+*Behold, your servants are ready to do whatever my lord the king chooses* (15:15). The king's servants answer without
+condition, and the king goes out *on foot* (*bəraḡlāyw*, 15:16–17, WLC), with his household, his guard, and six hundred
+Gittites passing in review before him at the last house (15:17–18). He tells Ittai to *stay with the king* (15:19),
+meaning Absalom. The kingship is divided between the man the servants follow and the man with the title in the city;
+Hushai will be told to say *I will be your servant, O king* (15:34) to the second. See [[David Flees Jerusalem]]. Source: stored
+WEB 2 Samuel 15:13–19, 34. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David Flees Jerusalem]] — 2 Samuel 15:13–19; *whatever my lord the king chooses*; the king goes out on foot; *stay with the king*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1, 4, 10; the chariot and runners; *Oh that I were made judge*; *Absalom is
   king in Hebron!*
 - [[Absalom Returns to the King]] — 2 Samuel 14:25–26, 33; beauty like Saul's; *the king's weight*; *the king* nine times.

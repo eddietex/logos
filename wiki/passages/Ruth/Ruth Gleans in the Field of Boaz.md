@@ -248,6 +248,7 @@ that will keep Ruth from going home *empty* (3:17).
 - [[Land and Sojourning]] — *the land of your birth … a people that you didn't know*
 
 ## Cross-references
+- [[David Flees Jerusalem]] (2 Samuel 15:19) — *noḵrî*, *foreigner*, its only other use in Ruth and Samuel, of Ittai
 - Leviticus 19:9–10; 23:22; Deuteronomy 24:19–22 — the gleaning laws —
   [[The Forgotten Sheaf - Gleaning in Leviticus 19 and 23, Deuteronomy 24, and Ruth 2]]
 - Psalms 36:7; 57:1; 61:4; 91:4 — refuge under God's wings; Ruth 3:9, *spread the corner of your garment* —

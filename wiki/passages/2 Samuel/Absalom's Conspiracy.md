@@ -315,8 +315,8 @@ grew. See [[The Sword Will Never Depart - Nathan's Sentence on David's House]].
 - [[Trumpet and Ram's Horn - Two Instruments, One English Word]] — *the sound of the trumpet*
 - [[Too Heavy for You Alone - Exodus 18, Numbers 11, and Deuteronomy 1]] — the deputies
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]] — the second stroke
-- 2 Samuel 15:13, 31 *(not yet ingested; stored WEB)* — *The hearts of the men of Israel are after Absalom*;
-  *Ahithophel is among the conspirators*
+- [[David Flees Jerusalem]] (2 Samuel 15:13, 31) — *The hearts of the men of Israel are after Absalom*; *Ahithophel is
+  among the conspirators*
 - 2 Samuel 16:23; 17:23 *(not yet ingested; stored WEB)* — Ahithophel's counsel, and his death
 - 2 Samuel 18:5, 33; 19:3, 41 *(not yet ingested; stored WEB)* — *Deal gently … with the young man*; *My son Absalom!*;
   *steal away*; *stolen you away*

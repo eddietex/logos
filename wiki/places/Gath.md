@@ -99,7 +99,17 @@ One of three cities where some of the Anakim remain after Joshua cuts them off f
 
 Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
 
+### *Six hundred men who came after him from Gath* — 2 Samuel 15:18–22
+
+When David leaves Jerusalem, *all the Gittites, six hundred men who came after him from Gath, passed on before the king*
+(15:18), under [[Ittai (the Gittite)]], whom David calls *a foreigner, and also an exile* and tells to *Return to your
+own place* (15:19). Six hundred was the size of David's own band when he *passed over … to Achish the son of Maoch, king
+of Gath* (1 Samuel 27:2); now six hundred men of Gath follow him out of his own city. Ittai swears by Yahweh to go with
+him *whether for death or for life* (15:21). See [[David Flees Jerusalem]]. Source: stored WEB 1 Samuel 27:2; 2 Samuel
+15:18–22.
+
 ## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:18; *six hundred men who came after him from Gath*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:10–11; Obed-Edom *the Gittite*, possibly of this city.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; *Don't tell it in Gath*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–5, 11; *the royal city* of Achish, where David settles with
@@ -131,3 +141,4 @@ Source: stored WEB Joshua 11:16–23. No modern identification is assigned.
   [[David's Lament for Saul and Jonathan]]
 - A Gittite's house receives the ark and is blessed — 2 Samuel 6:10–11, [[Uzzah and the Ark]] (if Obed-Edom's Gath is
   this city)
+- Six hundred Gittites under Ittai march out with David from Jerusalem — 2 Samuel 15:18–22, [[David Flees Jerusalem]]

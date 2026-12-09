@@ -259,6 +259,8 @@ The Philistine war that Samson *began* (Judges 13:5) is now Israel's open defeat
 - [[The Fear of God]] — the Philistines afraid; Eli's heart trembling; *Don't be afraid* (4:7, 13, 20)
 
 ## Cross-references
+- [[David Flees Jerusalem]] (2 Samuel 15:25, 32) — the ark sent back instead of carried out; Hushai *with his coat torn,
+  and earth on his head*
 - 1 Samuel 2:31–34; 3:11–14 — the sign and sentence fulfilled —
   [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]
 - Numbers 14:42–45 — Israel without the ark —

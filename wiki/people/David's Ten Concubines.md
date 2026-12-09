@@ -1,0 +1,44 @@
+---
+type: person
+also_known_as: [the ten women, his concubines]
+tags: [person, group]
+---
+# David's Ten Concubines
+
+## Overview
+
+### *To keep the house* — 2 Samuel 15:16
+
+*The king went out, and all his household after him. The king left ten women, who were concubines, to keep the house*
+(15:16). *ʿEśer nāšîm pîlaḡšîm lišmōr habbāyiṯ* (WLC). They are the only members of the household David leaves in
+Jerusalem, and they are left to guard the palace, not to be hidden. David had taken *more concubines and wives out of
+Jerusalem* after he came from Hebron (5:13); these ten are not named, and no word of theirs is recorded. See
+[[David Flees Jerusalem]].
+
+**Ahead (not yet ingested).** Ahithophel tells Absalom *Go in to your father's concubines that he has left to keep the
+house. Then all Israel will hear that you are abhorred by your father*, and *they spread a tent for Absalom on the top of
+the house, and Absalom went in to his father's concubines in the sight of all Israel* (16:21–22), as Nathan had said,
+*he will lie with your wives in the sight of this sun* (12:11). On his return David *put them in custody, and provided
+them with sustenance, but didn't go in to them. So they were shut up to the day of their death, living in widowhood*
+(20:3; all stored WEB). See [[Lying with the Father's Concubine - A Claim on the Succession]] and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]].
+
+Source: stored WEB 2 Samuel 5:13; 12:11; 15:16; 16:21–22; 20:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+## Timeline / key events
+- Left in Jerusalem *to keep the house* when David flees — 2 Samuel 15:16, [[David Flees Jerusalem]].
+- Taken by Absalom on the roof, *in the sight of all Israel* — 2 Samuel 16:21–22 *(not yet ingested)*.
+- Shut up *to the day of their death, living in widowhood* — 2 Samuel 20:3 *(not yet ingested)*.
+
+## Appears in
+- [[David Flees Jerusalem]] — 2 Samuel 15:16; *ten women, who were concubines, to keep the house*.
+
+## Related people
+- [[David]] — who leaves them (15:16)
+- [[Absalom]] — who will take them (16:22)
+- [[Ahithophel]] — whose counsel it will be (16:21)
+
+## Themes associated
+- [[Sexual Sin]]
+- [[The Poor and the Vulnerable]]
+- [[Marriage]]
