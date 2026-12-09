@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *Between the two gates* — 2 Samuel 18:24–19:8
+
+The gate of Mahanaim is the stage of the whole section. David sits *between the two gates*, *bên šənê haššəʿārîm*,
+the inner and outer gates of the gate structure; the watchman goes up *to the roof of the gate to the wall* and calls down
+to *the gatekeeper* (18:24–26). When the news comes, the king goes up *to the room over the gate*, *ʿăliyyaṯ haššaʿar*,
+and weeps there (18:33; WLC 19:1). The army that won the battle comes back *into the city* by stealth, *as people who
+are ashamed steal away when they flee in battle* (19:3). Joab finds the king *in the house* (19:5), and at his word
+*the king arose, and sat in the gate*, and all the people came before him (19:8). See [[David Mourns for Absalom]].
+Source: stored WEB 2 Samuel 18:24–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### *Ready to help us out of the city* — 2 Samuel 18:1–5
 
 From Mahanaim David counts the people, sets captains over them, and sends them out in three parts (18:1–2). The people
@@ -14,7 +24,7 @@ refuse to let him go with them: *it is better that you are ready to help us out 
 town is the reserve and the king's place. *The king stood beside the gate, and all the people went out by hundreds and by
 thousands* (18:4), and he gives his charge concerning Absalom there in the hearing of all (18:5). The battle is fought in
 [[The Forest of Ephraim]] (18:6). The gate of Mahanaim is where the runners will find him, *sitting between the two
-gates* (18:24, stored WEB; not yet ingested). See [[The Death of Absalom]]. Source: stored WEB 2 Samuel 18:1–6, 24.
+gates* (18:24; see below). See [[The Death of Absalom]]. Source: stored WEB 2 Samuel 18:1–6, 24.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ### David's refuge from Absalom — 2 Samuel 17:24, 27
@@ -81,6 +91,8 @@ assertion of deliberate allusion. See [[The Dance of Mahanaim - Genesis 32.1-2 a
 Source: stored WEB Song of Solomon 6:11–7:9.
 
 ## Appears in
+- [[David Mourns for Absalom]] — 2 Samuel 18:24–19:8; the two gates, the roof, the room over the gate; *the king is
+  sitting in the gate*.
 - [[The Death of Absalom]] — 2 Samuel 18:3–4; *the city*, at whose gate the king stands as the army goes out.
 - [[David at Mahanaim]] — 2 Samuel 17:24, 27; David comes here in flight from Absalom and is fed.
 
@@ -113,5 +125,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
   [[The Battle at the Pool of Gibeon]]
 - David comes here fleeing Absalom; Shobi, Machir, and Barzillai bring provisions — 2 Samuel 17:24–29,
   [[David at Mahanaim]]
+- The runners bring the news of Absalom's death; David weeps in the room over the gate, and then sits in the gate —
+  2 Samuel 18:19–19:8, [[David Mourns for Absalom]]
 - David musters the army in three parts and stands beside the gate as it goes out against Absalom — 2 Samuel 18:1–5,
   [[The Death of Absalom]]

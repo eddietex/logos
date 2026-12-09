@@ -1133,7 +1133,19 @@ text so far are on the battlefield (Judges 9:54; 16:30; 1 Samuel 31:4–5); this
 order*, the order Isaiah gives the dying Hezekiah (2 Kings 20:1, WEB checked). The text gives no verdict. See [[The Counsel of Ahithophel and Hushai]] and
 [[Ahithophel]]. Source: stored WEB Judges 9:54; 16:30; 1 Samuel 31:4–5; 2 Samuel 17:23. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *I wish I had died for you* — 2 Samuel 18:33; 19:6
+
+Two wishes about who should be dead stand in one section. The king's: *I wish I had died for you*, *mî-yittēn mûṯî ʾănî
+taḥteyḵā*, *would that my death were I in your place* (18:33; WLC 19:1). The idiom *mî-yittēn mûṯ…* occurs otherwise in
+the WLC files checked only in Israel's *We wish that we had died by Yahweh's hand in the land of Egypt* (Exodus 16:3);
+*taḥaṯ*, *in place of*, is the word for the ram offered *instead of his son* (Genesis 22:13). And Joab's charge against
+the king: *if Absalom had lived, and all we had died today, then it would have pleased you well* (19:6; the WLC reads
+*lû*, *if only*). The army that *saved your life, and the lives of your sons … daughters … wives … concubines* (19:5)
+hears that the king would trade them for the one who sought that life (16:11). See [[David Mourns for Absalom]]. Source: stored WEB Genesis 22:13; Exodus
+16:3; 2 Samuel 16:11; 18:33–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 18:33; 19:5–6; *I wish I had died for you*; *if Absalom had lived, and all we had died today*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:23; Ahithophel sets his house in order and hangs himself.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:14; *we must die, and are like water spilled on the ground*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:39; *comforted concerning Amnon, since he was dead*.

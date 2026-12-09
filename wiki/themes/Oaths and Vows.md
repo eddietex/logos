@@ -791,7 +791,15 @@ Abigail's to David (1 Samuel 25:26) and Uriah's (11:11); here a Philistine swear
 follow rather than to refrain. See [[David Flees Jerusalem]] and [[By the Life of Pharaoh - Oaths Sworn by a King]]. Source:
 stored WEB 1 Samuel 25:26; 2 Samuel 11:11; 15:21.
 
+### *For I swear by Yahweh* — 2 Samuel 19:7
+
+Joab's oath to the king: *kî ḇayhwâ nišbaʿtî*, *for by Yahweh I have sworn*, *if you don't go out, not a man will stay with
+you this night* (19:7, WLC 19:8). It is not a promise of what Joab will do but a sworn prediction of what the army will
+do, and it is given to compel the king. David makes no answer and rises (19:8). See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 19:5–8. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:21; Ittai's oath, *As Yahweh lives, and as my lord the king lives*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:7–8; *pay my vow … in Hebron*; *If Yahweh shall indeed bring me again*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11, 19; *As Yahweh lives, not one hair of your son shall fall*; *As your

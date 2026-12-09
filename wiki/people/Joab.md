@@ -13,6 +13,22 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### *Arise, go out, and speak to comfort your servants* — 2 Samuel 18:19–19:8
+
+He refuses Ahimaaz the run, *because the king's son is dead*, and warns him, calling him *my son*, *you will have no
+reward for the news* (18:20, 22). *Bəśōrâ*, *news* and *the reward for news*, is the word David used of the death he
+gave the Amalekite who brought word of Saul (4:10). He sends [[Cushite Messenger (at Mahanaim)]] instead, *Go, tell the
+king what you have seen!*, and at the third asking lets Ahimaaz go (18:21–23). Told that *the king weeps and mourns for
+Absalom* (19:1), he goes in and rebukes him: *Today you have shamed the faces of all your servants*; *you love those who
+hate you, and hate those who love you*; *if Absalom had lived, and all we had died today, then it would have pleased you
+well*. He swears *by Yahweh* that if the king does not go out and *speak to comfort your servants*, *not a man will stay
+with you this night* (19:5–7). His speech says nothing of his own part in Absalom's death, and the king answers it by
+obeying, without a word (19:8). He moved the king's heart toward Absalom once through the woman of Tekoa (14:1–3); here he
+moves it away. See [[David Mourns for Absalom]] and
+[[Speak to the Heart - Genesis 34.3, 50.21, Ruth 2.13, 2 Samuel 19.7, and Isaiah 40.2]].
+
+Source: stored WEB 2 Samuel 4:10; 14:1–3; 18:19–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### *Three darts in his hand* — 2 Samuel 18:1–17
 
 Passed over in Absalom's army (17:25), he is with David at Mahanaim, *a third part under the hand of Joab* (18:2), with
@@ -240,8 +256,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   2 Samuel 14:29–33.
 - Commands a third of David's army; offers a reward for Absalom's death; kills him in the oak with three darts; blows the
   trumpet and holds the people back — 2 Samuel 18:1–17, [[The Death of Absalom]].
+- Keeps Ahimaaz back and sends the Cushite; rebukes the king for mourning, and swears that the army will leave him unless
+  he speaks to it — 2 Samuel 18:20–23; 19:1–7, [[David Mourns for Absalom]].
 
 ## Appears in
+- [[David Mourns for Absalom]] — 2 Samuel 18:20–23; 19:1, 5–7; *you will have no reward for the news*; *you love those
+  who hate you*; *speak to comfort your servants*.
 - [[The Death of Absalom]] — 2 Samuel 18:2, 5, 10–17; *ten pieces of silver, and a sash*; *I'm not going to wait like
   this with you*; three darts; *Joab blew the trumpet*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; not present; *Absalom set Amasa over the army instead of Joab*.

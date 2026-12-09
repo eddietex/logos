@@ -15,7 +15,8 @@ tags: [connection]
   (13:37); *he was comforted concerning Amnon, since he was dead* (13:39). Stored WEB.
 - [[Judah and Tamar]] — **Genesis 38:12** — *Judah was comforted, and went up to his sheep shearers to Timnah.* Stored
   WEB.
-- **2 Samuel 19:1** *(not yet ingested; stored WEB)* — *Behold, the king weeps and mourns for Absalom.*
+- [[David Mourns for Absalom]] — **2 Samuel 19:1–2** — *Behold, the king weeps and mourns for Absalom* (19:1); *The king
+  grieves for his son* (19:2). Stored WEB.
 
 ## Analysis
 
@@ -61,3 +62,14 @@ comes back to revolt. See [[A Garment of Various Colors - Genesis 37 and 2 Samue
 
 Sources: stored WEB Genesis 37:2, 33–35; 38:12; 41:46; 45:6; Numbers 14:39; 1 Samuel 15:35; 16:1; 2 Samuel 12:23–24;
 13:30–39; 19:1. Hebrew from the WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover the files named.
+
+### Absalom mourned — 2 Samuel 18:33–19:4
+
+The next time, the son is named. *Wayyiṯʾabbēl ʿal-ʾaḇšālōm*, *he mourns for Absalom* (19:1, WLC 19:2): the same
+reflexive verb, with the name in place of *his son*, so the claim above for *hiṯʾabbēl ʿal-bənô* stands. *His son* comes
+in the next verse, with another verb: *neʿĕṣaḇ hammeleḵ ʿal-bənô*, *The king grieves for his son* (19:2, WLC 19:3). Jacob
+said *I will go down to Sheol to my son mourning* (Genesis 37:35); David says *I wish I had died for you* (18:33). Both
+want to be where the son is. Jacob refused to be comforted, and David is not offered comfort: Joab tells him instead to
+*speak to comfort your servants* (19:7). The mourning ends not because he is comforted but because the army will leave
+him if it does not (19:7–8). See [[David Mourns for Absalom]]. Source: stored WEB Genesis 37:35; 2 Samuel 18:33–19:8.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

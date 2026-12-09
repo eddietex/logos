@@ -14,9 +14,7 @@ Jonathan the son of Abiathar* (15:27). *Your two sons* (*šənê ḇənêḵem*)
 Zadok's, one Abiathar's. David tells Hushai that the two will carry to him *everything that you shall hear* (15:36).
 Nothing else is said of him here. See [[David Flees Jerusalem]].
 
-**Ahead (not yet ingested).** He and Jonathan wait at En Rogel and carry Hushai's warning, hiding in a well at Bahurim
-(17:17–21); he outruns the Cushite to bring David the news of the battle and does not tell him that Absalom is dead
-(18:19–32; all stored WEB). A different *Ahimaaz*, Saul's father-in-law, has his own page,
+A different *Ahimaaz*, Saul's father-in-law, has his own page,
 [[Ahimaaz (father of Ahinoam)]].
 
 Source: stored WEB 2 Samuel 15:27, 36; 17:17–21; 18:19–32. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
@@ -31,12 +29,32 @@ woman covers the well and spreads grain on it, and tells Absalom's servants *The
 against you* (17:21). The text names them together throughout (*Jonathan and Ahimaaz*, 17:17; *Ahimaaz and Jonathan*,
 17:20). See [[The Counsel of Ahithophel and Hushai]], [[En Rogel]], [[Bahurim]], and [[The Woman of Bahurim]]. Source: stored WEB 2 Samuel 17:15–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *All is well* — 2 Samuel 18:19–30
+
+After the battle he asks to run to the king with the news *how Yahweh has avenged him of his enemies* (18:19). Joab
+refuses him for that day, *because the king's son is dead*, sends [[Cushite Messenger (at Mahanaim)]], and when Ahimaaz
+asks again, *come what may*, warns him, *Why do you want to run, my son, since that you will have no reward for the
+news?* (18:20–22). At the third asking he is let go; he runs *by the way of the Plain* and outruns the Cushite (18:23).
+The watchman knows him by his running, and the king says *He is a good man, and comes with good news* (18:27). His first
+word is *šālôm*, *All is well*; he bows to the earth and blesses Yahweh *who has delivered up the men who lifted up their
+hand against my lord the king* (18:28). To *Is it well with the young man Absalom?* he answers *I saw a great tumult, but
+I don't know what it was*, and is told to stand aside (18:29–30). Joab had told him in plain words that the king's son
+was dead (18:20); whether he was sure of it the text does not say. He is not named again in 2 Samuel. When his partner
+[[Jonathan (son of Abiathar)]] runs to Adonijah's feast, Adonijah greets him in the same terms, *you are a worthy man,
+and bring good news*, and the news is bad for the listener (1 Kings 1:42, WEB checked). See
+[[David Mourns for Absalom]] and
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]].
+
+Source: stored WEB 2 Samuel 18:19–30. WEB 1 Kings 1:42 checked at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Sent back to Jerusalem with Zadok, to carry word to David — 2 Samuel 15:27, 36, [[David Flees Jerusalem]].
 - Carries the warning; the well at Bahurim — 2 Samuel 17:17–21, [[The Counsel of Ahithophel and Hushai]].
-- Runs with the news of the battle — 2 Samuel 18:19–32 *(not yet ingested)*.
+- Runs with the news of the battle; *I don't know what it was* — 2 Samuel 18:19–30, [[David Mourns for Absalom]].
 
 ## Appears in
+- [[David Mourns for Absalom]] — 2 Samuel 18:19–30; *Let me now run*; *All is well*; *I don't know what it was*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:17–21; at En Rogel; the well at Bahurim; *Arise and pass quickly over the
   water*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:27, 36; *Ahimaaz your son*.
@@ -46,7 +64,9 @@ against you* (17:21). The text names them together throughout (*Jonathan and Ahi
 - [[Jonathan (son of Abiathar)]] — his fellow messenger (15:27, 36; 17:17–21)
 - [[The Woman of Bahurim]] — who hides them in the well (17:19–20)
 - [[Hushai]] — whose word he is to carry (15:36)
-- [[David]] — to whom he is to carry it (15:36)
+- [[David]] — to whom he is to carry it (15:36), and to whom he runs from the battle (18:28–30)
+- [[Joab]] — who keeps him back, calls him *my son*, and lets him go (18:20–23)
+- [[Cushite Messenger (at Mahanaim)]] — the runner he outruns (18:21–23, 31–32)
 
 ## Themes associated
 - [[Priesthood]]

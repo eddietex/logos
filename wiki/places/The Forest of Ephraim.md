@@ -36,6 +36,8 @@ Source: stored WEB Judges 12:1–6; 2 Samuel 2:26; 11:25; 17:9, 24–26; 18:6–
 2026-12-09.
 
 ## Appears in
+- [[David Mourns for Absalom]] — 2 Samuel 18:19–23, 29; not named; the field the runners come from, and Ahimaaz's
+  *great tumult*.
 - [[The Death of Absalom]] — 2 Samuel 18:6, 8, 17; the battle; *the forest devoured more people that day than the sword
   devoured*; the great pit.
 

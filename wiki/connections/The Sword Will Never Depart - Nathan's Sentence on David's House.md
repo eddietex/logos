@@ -134,3 +134,13 @@ the house* (*haggāḡ*, the roof of 11:2), *in the sight of all Israel* (16:22)
 likens to the word of God (16:23). The narrator still does not cite Nathan. Two chapters on, the sentence's word *rāʿâ*
 (12:11) is turned on the son: *that Yahweh might bring evil on Absalom* (17:14). Source: stored WEB 2 Samuel 11:2;
 12:11–12; 16:20–23; 17:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### The third son mourned — 2 Samuel 18:19–19:8 (ingested 2026-12-09)
+
+Absalom's death, the sword's third in David's house after the child (12:18) and Amnon (13:29), is carried to David in
+[[David Mourns for Absalom]]. The sentence's word *rāʿâ*, *evil*, comes back twice. The Cushite's wish is for *all who
+rise up against you to do you harm* (*ləraʿâ*, 18:32); and Joab's oath, that if the king does not go out *not a man will
+stay with you this night*, ends *That would be worse to you than all the evil that has happened to you from your youth
+until now* (*wəraʿâ … mikkol-hārāʿâ*, 19:7, WLC 19:8). *I will raise up evil against you out of your own house* (12:11)
+is not cited, and the narrator still does not name Nathan. Source: stored WEB 2 Samuel 12:11, 18; 13:29; 18:19–19:8.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

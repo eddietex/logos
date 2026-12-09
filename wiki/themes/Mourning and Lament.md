@@ -531,7 +531,22 @@ head* (15:32), the dress of the runners from Aphek and Gilboa (1 Samuel 4:12; 2 
 [[David Flees Jerusalem]] and [[How Did the Matter Go - The Runners from Aphek and Gilboa]]. Source: stored WEB 1 Samuel 4:12;
 2 Samuel 1:2; 15:23, 30, 32. WEB Isaiah 20:2–4; Jeremiah 14:3–4 checked, 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *My son, my son* — 2 Samuel 18:33–19:4
+
+The king *was much moved* (*wayyirgaz*, *trembled*), went up *to the room over the gate*, and wept, saying as he went *My
+son Absalom! My son, my son Absalom! I wish I had died for you, Absalom, my son, my son!* (18:33; WLC 19:1). It is the
+third of David's laments in the book and the only one that is not a poem: the songs for Saul and Jonathan (1:17–27) and
+for Abner (3:33–34) are composed, and this is *my son* five times, the name three times, and the wish *mî-yittēn mûṯî
+ʾănî taḥteyḵā*. *The victory that day was turned into mourning among all the people* (*ləʾēḇel*, 19:2); *the king
+covered his face* (*lāʾaṭ*, only here in the WLC files checked) and *cried with a loud voice* (19:4). For the child of
+Bathsheba he fasted before the death and rose after it (12:20–23); for Amnon he *mourned … every day*, and *was
+comforted* (13:37–39); for Absalom the mourning is ended by a soldier's oath that the army will leave him (19:5–8). See
+[[David Mourns for Absalom]] and
+[[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]. Source: stored WEB 2 Samuel 1:17–27; 3:33–34; 12:20–23;
+13:37–39; 18:33–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
 - [[David Flees Jerusalem]] — 2 Samuel 15:23, 30, 32; the country weeping; head covered and barefoot; Hushai's torn coat and earth.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2; *act like a mourner*; mourning as a disguise.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:31, 36–39; torn garments; *wept very bitterly*; *mourned for his son every

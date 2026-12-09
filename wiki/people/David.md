@@ -915,7 +915,7 @@ clothes, worships in *Yahweh's house*, and eats (12:20). He answers his servants
 halves: *Who knows whether Yahweh will not be gracious to me, that the child may live? But now he is dead, why should I
 fast? Can I bring him back again? I will go to him, but he will not return to me* (12:22–23). Jacob, mourning Joseph,
 refused comfort and said *I will go down to Sheol to my son mourning* (Genesis 37:35); David says *I will go to him* and
-gets up, and then comforts Bathsheba (12:24). He will not get up so readily for Absalom (18:33–19:7, not yet ingested).
+gets up, and then comforts Bathsheba (12:24). He will not get up so readily for Absalom (18:33–19:8, [[David Mourns for Absalom]]).
 Solomon is born; *Yahweh loved him*, and Nathan is sent to name him *Jedidiah* (12:24–25). The man who sent servants *to comfort* Hanun
 for his father (10:2) and refused bread until sunset for Abner (3:35) here reverses the custom, and the text records his
 reason without judging it. See [[The Death of Bathsheba's Child]],
@@ -1124,7 +1124,32 @@ told. See [[The Death of Absalom]].
 Source: stored WEB 1 Samuel 18:7; 2 Samuel 14:21; 15:2, 26; 18:1–18; 24:2. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
 
+### *My son Absalom! My son, my son Absalom!* — 2 Samuel 18:19–19:8
+
+He waits *between the two gates* of Mahanaim while a watchman on the roof reports the runners (18:24–27), and he reads
+the news from those who bring it: *If he is alone, there is news in his mouth*, and of Ahimaaz, *He is a good man, and
+comes with good news* (18:25, 27). To each runner he puts one question, *Is it well with the young man Absalom?* (18:29,
+32), and none about the battle. Ahimaaz evades; [[Cushite Messenger (at Mahanaim)]] answers with a wish, *May the
+enemies of my lord the king … be as that young man is* (18:32). The king *was much moved* (*wayyirgaz*), went up to the
+room over the gate, and wept: *My son Absalom! My son, my son Absalom! I wish I had died for you, Absalom, my son, my
+son!* (18:33; WLC 19:1). It is not a composed lament like those for Saul and Jonathan (1:17–27) or Abner (3:33–34), but
+the name and *my son*, five times, and one wish, *mî-yittēn mûṯî ʾănî taḥteyḵā*.
+
+For Bathsheba's child he rose from the ground when the child died, *Can I bring him back again?* (12:20–23). For
+Absalom he covers his face and cries aloud, while the army that won for him steals into the city like men ashamed after
+a rout (19:1–4). [[Joab]] tells him he has *shamed the faces of all your servants*, that he loves *those who hate you*
+and hates *those who love you*, that if Absalom had lived and they had all died *it would have pleased you well*, and
+swears that unless he will *arise, go out, and speak to comfort your servants* (*dabbēr ʿal-lēḇ*), *not a man will
+stay with you this night* (19:5–7). David answers nothing. *The king arose, and sat in the gate*, and all the people came before
+him (19:8). See [[David Mourns for Absalom]],
+[[Speak to the Heart - Genesis 34.3, 50.21, Ruth 2.13, 2 Samuel 19.7, and Isaiah 40.2]], and
+[[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]].
+
+Source: stored WEB 2 Samuel 1:17–27; 3:33–34; 12:20–23; 18:19–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 18:19–19:8 — waits between the gates for the runners; *Is it well with the young man Absalom?*; weeps in the
+  room over the gate, *My son, my son*; rebuked by Joab, rises and sits in the gate. [[David Mourns for Absalom]]
 - 2 Samuel 18:1–18 — musters the army in three parts at Mahanaim; kept in the city, *you are worth ten thousand of us*;
   *Deal gently for my sake with the young man*; Absalom killed by Joab. [[The Death of Absalom]]
 - 2 Samuel 17:24–29 — comes to Mahanaim; Absalom crosses the Jordan after him; fed by Shobi, Machir, and Barzillai,
@@ -1277,6 +1302,8 @@ Source: stored WEB 1 Samuel 18:7; 2 Samuel 14:21; 15:2, 26; 18:1–18; 24:2. Heb
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[David Mourns for Absalom]] — 2 Samuel 18:24–33; 19:1–8; between the two gates; *He is a good man, and comes with
+  good news*; *I wish I had died for you*; *the king arose, and sat in the gate*.
 - [[The Death of Absalom]] — 2 Samuel 18:1–5; counts and divides the army; *I will do what seems best to you*; *Deal
   gently for my sake with the young man, even with Absalom*.
 - [[David at Mahanaim]] — 2 Samuel 17:24, 27–29; comes to Mahanaim; *for David, and for the people who were with him,

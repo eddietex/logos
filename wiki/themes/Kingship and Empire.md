@@ -1163,7 +1163,18 @@ Ahithophel had said (17:2). David answers *I will do what seems best to you* and
 about the enemy's king, his son, is given publicly, and its being public is what the soldier who obeys it cites (18:5,
 12). See [[The Death of Absalom]]. Source: stored WEB 1 Samuel 22:7; 2 Samuel 17:2; 18:1–5, 12. Hebrew WLC, 2026-12-09.
 
+### *Behold, the king is sitting in the gate* — 2 Samuel 18:24; 19:8
+
+The section begins and ends with the king sitting at a gate. He waits *between the two gates* for news (18:24), and at
+the end, on Joab's word, *the king arose, and sat in the gate*, and the sitting itself is announced: *They told to all
+the people, saying, "Behold, the king is sitting in the gate." All the people came before the king* (19:8). The gate is
+where Absalom had *stood beside the way of the gate* to win Israel (15:2) and where elders sit to hear (Ruth 4:1–2). In
+between, the king's grief nearly costs him the army that won for him: *not a man will stay with you this night*
+(19:7). Joab tells the king what kingship now requires, and the king does it. See [[David Mourns for Absalom]]. Source: stored WEB Ruth 4:1–2; 2 Samuel
+15:2; 18:24–19:8.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 18:24; 19:5–8; the king between the gates; *speak to comfort your servants*; *the king is sitting in the gate*.
 - [[The Death of Absalom]] — 2 Samuel 18:1–5; *you are worth ten thousand of us*; the king at the gate; *Deal gently for my sake with the young man*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16; 17:2–4, 11; *Long live the king!*; *I will strike the king only*.

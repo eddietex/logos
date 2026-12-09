@@ -647,7 +647,17 @@ water* (17:19–20), as Rahab sent the king's men toward the fords (Joshua 2:4�
 [[The Midwives and Rahab - Deceiving the King to Save Life]]. Source: stored WEB Joshua 2:4–7; 1 Samuel 19:11–17;
 2 Samuel 16:16–19; 17:19–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *I saw a great tumult, but I don't know what it was* — 2 Samuel 18:29
+
+Joab had told [[Ahimaaz (son of Zadok)]] in four words why he should not run, *the king's son is dead* (18:20). Asked by
+the king *Is it well with the young man Absalom?*, Ahimaaz says *I saw a great tumult* (*hehāmôn haggāḏôl*) *when Joab
+sent the king's servant, even me your servant, … but I don't know what it was* (18:29). Whether he was certain of the death
+the text does not say, and it passes no verdict on the answer. His first word had been *šālôm* (18:28). The man who
+earlier kept a secret by hiding in a well at Bahurim (17:18–21) keeps this one by saying less than he was told, and leaves
+the telling to the Cushite. See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 17:18–21; 18:19–32.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 18:20, 28–29; *the king's son is dead*; *All is well*; *I don't know what it was*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16–19; 17:20; Hushai's double-edged greeting and vow; the woman's *They have gone
   over the brook of water*.
 - [[Ziba and Shimei]] — 2 Samuel 16:3; Ziba's report of his master, which Mephibosheth will call slander (19:27).

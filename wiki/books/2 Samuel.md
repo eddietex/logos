@@ -532,6 +532,24 @@ keep my name in memory"*, which does not agree with the three sons of 14:27; the
 [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]], and
 [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]].
 
+[[David Mourns for Absalom]] (18:19–19:8) carries the news to Mahanaim. [[Ahimaaz (son of Zadok)]] asks to run; Joab
+refuses him, *because the king's son is dead*, and warns him *you will have no reward for the news*, the word David used
+of the death he gave the Amalekite for his news (18:20–22; 4:10), and sends
+[[Cushite Messenger (at Mahanaim)]] instead. Ahimaaz runs after him by *the way of the Plain* and arrives first (18:23).
+David sits *between the two gates* as Eli sat by the road at Shiloh (1 Samuel 4:13), a watchman knows Ahimaaz by his
+running as the watchman at Jezreel will know Jehu (2 Kings 9:20), and the king says *He is a good man, and comes with
+good news* (18:24–27). Ahimaaz says *All is well* and blesses Yahweh, but to *Is it well with the young man Absalom?* he
+answers *I don't know what it was*; the Cushite answers *May the enemies of my lord the king … be as that young man is*
+(18:28–32). The king goes up to the room over the gate and weeps, *My son Absalom! My son, my son Absalom! I wish I had
+died for you, Absalom, my son, my son!* (18:33; WLC 19:1). The victory turns to mourning, and the army steals into the
+city like men ashamed after a rout, the verb that Absalom *stole* the hearts of Israel with (19:1–4; 15:6). Joab tells
+the king he loves those who hate him and hates those who love him, and swears that unless he will *arise, go out, and speak to comfort*
+his servants (*dabbēr ʿal-lēḇ*, *speak to the heart*) not a man will stay the night; the king rises and sits in the gate, and *Israel had fled every man
+to his tent* (19:5–8). See
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]], and
+[[Speak to the Heart - Genesis 34.3, 50.21, Ruth 2.13, 2 Samuel 19.7, and Isaiah 40.2]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -584,7 +602,7 @@ merge, or reorder them freely.
 - [x] [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–17:23
 - [x] [[David at Mahanaim]] — 2 Samuel 17:24–29
 - [x] [[The Death of Absalom]] — 2 Samuel 18:1–18
-- [ ] David Mourns for Absalom — 2 Samuel 18:19–19:8
+- [x] [[David Mourns for Absalom]] — 2 Samuel 18:19–19:8
 - [ ] The King Returns: Shimei and Mephibosheth — 2 Samuel 19:9–30
 - [ ] Barzillai and the Quarrel over the King — 2 Samuel 19:31–43
 - [ ] Sheba's Revolt — 2 Samuel 20:1–26
@@ -756,6 +774,15 @@ merge, or reorder them freely.
 - [[Burial and the Grave]] — *the great pit in the forest*, and *a very great heap of stones* (18:17)
 - [[Remembrance]] and [[Names and Naming]] — *I have no son to keep my name in memory*; *Absalom's monument, to this day*
   (18:18)
+- [[Mourning and Lament]] — *My son Absalom! My son, my son Absalom! I wish I had died for you* (18:33); *the victory that
+  day was turned into mourning* (19:2)
+- [[Names and Naming]] — *Is it well* (*hăšālôm*) *with the young man Absalom* (*ʾaḇšālôm*)? (18:29, 32)
+- [[Deception]] — *I saw a great tumult, but I don't know what it was* (18:29)
+- [[Love]] — *you love those who hate you, and hate those who love you* (19:6)
+- [[Life and Death]] — *if Absalom had lived, and all we had died today* (19:6)
+- [[Oaths and Vows]] — *I swear by Yahweh, if you don't go out, not a man will stay with you this night* (19:7)
+- [[Kingship and Empire]] — *Behold, the king is sitting in the gate* (19:8)
+- [[War]] — *as people who are ashamed steal away when they flee in battle* (19:3)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -842,6 +869,10 @@ merge, or reorder them freely.
 - [[The Man Who Saw Absalom]] — *I saw Absalom hanging in an oak*; refuses to strike him (18:10–13)
 - [[Joab]] — thrusts three darts into Absalom's heart and blows the trumpet (18:14–16)
 - [[Absalom]] — caught in the oak, killed, and buried under a heap of stones; his pillar (18:9–18)
+- [[Ahimaaz (son of Zadok)]] — runs with the news; *All is well*; *I don't know what it was* (18:19–30)
+- [[Cushite Messenger (at Mahanaim)]] — sent by Joab; *be as that young man is* (18:21–32)
+- [[David]] — *My son Absalom! … I wish I had died for you*; rises and sits in the gate (18:33–19:8)
+- [[Joab]] — *you love those who hate you*; *speak to comfort your servants* (19:5–7)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -915,3 +946,5 @@ merge, or reorder them freely.
 - [[Mahanaim]] — *the city*, at whose gate the king stands as the army goes out (18:3–4)
 - [[The Forest of Ephraim]] — the battle, the oak, and the great pit (18:6–17)
 - [[The King's Valley]] — Absalom's pillar, *Absalom's monument, to this day* (18:18)
+- [[The Plain of the Jordan]] — *the way of the Plain*, by which Ahimaaz outruns the Cushite (18:23)
+- [[Mahanaim]] — the two gates, the room over the gate, and *the king is sitting in the gate* (18:24–19:8)

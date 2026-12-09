@@ -329,7 +329,7 @@ says only that both things were Yahweh's.
 - [[Absalom Kills Amnon]] (2 Samuel 13:25, 31, 39) — *he would not*; *lay on the earth*; *comforted concerning Amnon,
   since he was dead*
 - [[The Wise Woman of Tekoa]] (2 Samuel 14:2, 14) — *don't anoint yourself*; *water spilled on the ground*
-- 2 Samuel 18:33–19:4 *(not yet ingested; stored WEB)* — *My son Absalom … would I had died for you*
+- [[David Mourns for Absalom]] (2 Samuel 18:33–19:4) — *My son Absalom … I wish I had died for you*
 - 1 Kings 14:12–13, 17 *(not yet ingested; WEB checked)* — Jeroboam's son: *When your feet enter into the city, the
   child will die*
 - 1 Kings 21:27–29 *(not yet ingested; WEB checked)* — Ahab fasts; *I will bring the evil on his house in his son's

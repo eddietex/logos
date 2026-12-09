@@ -15,8 +15,9 @@ tags: [connection]
   judgment. So Absalom stole the hearts of the men of Israel.*
 - [[David Flees Jerusalem]] — **2 Samuel 15:13** — *A messenger came to David, saying, "The hearts of the men of Israel are
   after Absalom."* The theft reported as done.
-- **2 Samuel 19:3, 41** *(not yet ingested; stored WEB)* — *The people sneaked into the city that day, as people who are
-  ashamed steal away when they flee in battle*; *Why have our brothers the men of Judah stolen you away?*
+- [[David Mourns for Absalom]] — **2 Samuel 19:3** — *The people sneaked into the city that day, as people who are
+  ashamed steal away when they flee in battle.* Stored WEB.
+- **2 Samuel 19:41** *(not yet ingested; stored WEB)* — *Why have our brothers the men of Judah stolen you away?*
 
 ## Analysis
 
@@ -60,3 +61,10 @@ in the same chapter: the only *sāḵal* in Genesis is Laban's *Now have you don
 foolishness* (*sakkel*, 15:31). See [[David Flees Jerusalem]] and
 [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB Genesis 31:28; 2 Samuel 15:6,
 13, 31. Hebrew WLC, 2026-12-09.
+
+### 2 Samuel 19:3 now ingested
+
+[[David Mourns for Absalom]]. *Wayyiṯgannēḇ hāʿām bayyôm hahûʾ ləḇôʾ hāʿîr kaʾăšer yiṯgannēḇ hāʿām hanniḵlāmîm bənûsām
+bammilḥāmâ* (WLC 19:4). The hithpael, *steal oneself*, occurs twice in this verse and nowhere else in the files checked.
+The army that won steals into Mahanaim the way a beaten army slinks home, because the king is weeping for the man who stole
+Israel's hearts. Source: stored WEB 2 Samuel 15:6; 19:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

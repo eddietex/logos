@@ -208,6 +208,22 @@ monument, to this day* (18:18). The heap over his body is not said to remain; th
 Source: stored WEB Genesis 35:20; Deuteronomy 21:23; Joshua 7:26; 8:29; 2 Samuel 1:6; 12:10; 13:29; 14:21, 23, 26–27,
 33; 15:6; 17:9; 18:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Is it well with the young man Absalom?* — 2 Samuel 18:19–19:8
+
+Dead, he is the subject of every speech in the section. Joab will not let Ahimaaz run *because the king's son is dead*
+(18:20). The king asks both runners the same question, *hăšālôm lannaʿar ləʾaḇšālôm*: the word *šālôm*, which Ahimaaz
+has just said as his greeting, set beside the name that holds it (18:28–29). Ahimaaz says he does not know; the Cushite
+answers *May the enemies of my lord the king … be as that young man is* (18:32). His father's lament says *my son* five
+times and his name three, and wishes *I had died for you* (18:33; WLC 19:1); later, face covered, *My son Absalom,
+Absalom, my son, my son!* (19:4). Joab's rebuke uses his name once more, *if Absalom had lived, and all we had died
+today* (19:6; the WLC reads *lû*, *if only*). The man who *stole the hearts of the men of Israel* (15:6) is mourned while
+the victorious army steals into the city as if beaten (19:3, *yiṯgannēḇ*, the hithpael of the same *gānaḇ*), and his own army,
+*Israel*, has *fled every man to his tent* (19:8). See [[David Mourns for Absalom]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]], and
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]].
+
+Source: stored WEB 2 Samuel 15:6; 18:19–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -233,8 +249,12 @@ Source: stored WEB Genesis 35:20; Deuteronomy 21:23; Joshua 7:26; 8:29; 2 Samuel
 - Caught by the head in an oak in the forest of Ephraim; killed by Joab's darts and his armor bearers; cast into a pit
   under a great heap of stones; his pillar in the king's valley, *I have no son* — 2 Samuel 18:1–18,
   [[The Death of Absalom]].
+- Asked after by the king, *Is it well with the young man Absalom?*; mourned, *My son, my son*; *if Absalom had lived* —
+  2 Samuel 18:19–19:8, [[David Mourns for Absalom]].
 
 ## Appears in
+- [[David Mourns for Absalom]] — 2 Samuel 18:20, 29–33; 19:1–6; *the king's son is dead*; *Is it well with the young
+  man Absalom?*; *My son Absalom!*; *if Absalom had lived*.
 - [[The Death of Absalom]] — 2 Samuel 18:5, 9–18; *Deal gently for my sake with the young man*; *hanging in an oak*;
   three darts *through the heart of Absalom*; the heap of stones; *Absalom's monument*.
 - [[David at Mahanaim]] — 2 Samuel 17:24–26; crosses the Jordan; *Absalom set Amasa over the army instead of Joab*.

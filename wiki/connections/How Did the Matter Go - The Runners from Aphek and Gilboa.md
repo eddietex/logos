@@ -82,3 +82,24 @@ earth on the head occurs only at 1 Samuel 4:12, 2 Samuel 1:2, and here. The firs
 a dead king; Hushai comes to a living king who has lost a city, and is sent back to it to become a teller himself, *Send
 to me everything that you shall hear* (15:36). See [[David Flees Jerusalem]] and [[Hushai]]. Source: stored WEB 1 Samuel
 4:12; 2 Samuel 1:2, 5–6, 13; 15:13, 32, 36. Hebrew WLC, 2026-12-09.
+
+### Two runners to Mahanaim — 2 Samuel 18:19–32
+
+The pattern returns a fourth time, with the runners doubled. After Absalom's death [[Ahimaaz (son of Zadok)]] asks
+*Let me now run, and carry the king news* (*waʾăḇaśśərâ*, 18:19), and Joab keeps him back with the word for what the
+Amalekite got for his news, *you will have no reward for the news* (*bəśôrâ*, 18:22; 4:10). He sends
+[[Cushite Messenger (at Mahanaim)]] instead, and Ahimaaz runs after him and arrives first. *Bāśar* occurs five times in
+the scene (18:19, 20 twice, 26, 31; WLC).
+
+The father at the gate is the Aphek scene again. Eli was *sitting on his seat by the road watching* (*yōšēḇ … məṣappeh*,
+1 Samuel 4:13); David is *sitting between the two gates* (*yôšēḇ*, 18:24), and the watchman (*ṣōp̄eh*, the same root as
+*məṣappeh*) watches for him. Eli asked *How did the matter go, my son?*; here it is Joab who says *my son*, to the
+runner (18:22), and David's question is about one man, *Is it well with the young man Absalom?* (18:29, 32). Neither
+runner wears torn clothes or earth on his head. Neither says *dead*: Ahimaaz says *šālôm* and *I don't know what it was*;
+the Cushite says *be as that young man is*. The first runner of 1 Samuel 4 said *Your two sons … are dead* outright.
+
+The hearers part ways again. Eli fell and died at the news (4:18); David at Ziklag mourned and executed the messenger
+(1:11–16); at Mahanaim David weeps, *I wish I had died for you*, and does nothing to either runner. See
+[[David Mourns for Absalom]] and
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 1 Samuel 4:13–18; 2 Samuel
+1:11–16; 4:10; 18:19–33. Hebrew WLC, 2026-12-09.

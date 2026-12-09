@@ -99,7 +99,7 @@ thousands*.
 livestock … and … of the children* (Genesis 33:14), Ahab who *went softly* after Elijah's sentence (1 Kings 21:27),
 *the waters of Shiloah that go softly* (Isaiah 8:6), and Job 15:11 (morphhb lemma 328; WEB of the last three not
 checked). *The young man*, *naʿar*, is the word David used when he gave Joab leave to fetch him, *bring the young man
-Absalom back* (14:21), and the word he will use twice when the runners come (18:29, 32, stored WEB). The narrator then
+Absalom back* (14:21), and the word he will use twice when the runners come (18:29, 32; [[David Mourns for Absalom]]). The narrator then
 says what makes the next scene possible: *All the people heard*. Nothing the king commanded is private.
 
 **Into the field against Israel (18:6–7).** *Wayyēṣēʾ hāʿām haśśāḏeh liqraʾṯ yiśrāʾēl*. In this chapter *Israel* is
@@ -215,8 +215,8 @@ remain *to this day*. This one is not said to remain; the next verse gives *to t
 [[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]].
 
 *Then all Israel fled, each to his own tent*: *wəḵol-yiśrāʾēl nāsû ʾîš ləʾōhālāyw*, the phrase of Israel's rout at Aphek
-(1 Samuel 4:10) and of the notice two chapters on, *Now Israel had fled every man to his tent* (19:8, stored WEB; not yet
-ingested). Absalom's kingdom ends the way Eli's house began to.
+(1 Samuel 4:10) and of the notice two chapters on, *Now Israel had fled every man to his tent* (19:8; see
+[[David Mourns for Absalom]]). Absalom's kingdom ends the way Eli's house began to.
 
 **Absalom's monument (18:18).** *Wəʾaḇšālōm lāqaḥ wayyaṣṣeḇ-lô ḇəḥayyāw ʾeṯ-maṣṣeḇeṯ ʾăšer bəʿēmeq-hammeleḵ*. The verb of the
 heap, *wayyaṣṣiḇû* (18:17), is the verb of the pillar, *wayyaṣṣeḇ* (18:18): others set up stones over him dead; he set up
@@ -249,8 +249,8 @@ The verse is placed after the burial, so the chapter's last word on Absalom is h
 day*. See [[Names and Naming]] and [[Remembrance]].
 
 **What the king is told.** The section ends with Absalom dead and David still at the gate of Mahanaim, not yet told. The
-runners, the question *Is it well with the young man Absalom?*, and the lament follow (18:19–33, stored WEB; the next
-pericope, [[2 Samuel]]).
+runners, the question *Is it well with the young man Absalom?*, and the lament follow in the next pericope,
+[[David Mourns for Absalom]] (18:19–19:8).
 
 ### Recorded, not resolved
 
@@ -341,9 +341,9 @@ pericope, [[2 Samuel]]).
 - [[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]] — head, not hair
 - [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]] — *ten thousands*, in another word (*rəḇāḇōṯ*)
 - [[Blot Out - The Flood, Amalek, and God's Book]] — Saul's *yāḏ* and Absalom's
-- 2 Samuel 18:19–33; 19:8; 20:1, 8, 22; 21:17; 24:2 *(not yet ingested; stored WEB)* — the runners and the lament;
-  *every man to his tent*; Sheba *happened* there; Joab's sash at Gibeon; the horn at Abel; *you shall go no more out
-  with us*; the census
+- [[David Mourns for Absalom]] (2 Samuel 18:19–19:8) — the runners and the lament; *every man to his tent*
+- 2 Samuel 20:1, 8, 22; 21:17; 24:2 *(not yet ingested; stored WEB)* — Sheba *happened* there; Joab's sash at Gibeon;
+  the horn at Abel; *you shall go no more out with us*; the census
 - 1 Samuel 8:12; 22:7; Judges 7:16; 12:4; 1 Samuel 11:11 *(stored WEB)*; 1 Kings 1:33; 2:5; 1 Chronicles 21:16; Isaiah
   56:3–5 *(WEB checked, except 1 Chronicles 21:16, WLC only)*
 

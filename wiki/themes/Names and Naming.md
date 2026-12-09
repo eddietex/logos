@@ -602,7 +602,17 @@ to meet*, from a different root; the chapter's account of his end begins and clo
 [[The Death of Absalom]] and [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. Source: stored
 WEB 2 Samuel 12:28; 14:27; 18:9, 18. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Is it well with the young man Absalom?* — 2 Samuel 18:28–32
+
+Ahimaaz's first word to the king is *šālôm* (18:28), and the king's one question to both runners puts the word beside
+the name that holds it: *šālôm lannaʿar ləʾaḇšālôm* (18:29), *hăšālôm lannaʿar ləʾaḇšālôm* (18:32). That *ʾAḇšālôm*
+means *my father is peace* or *father of peace* is the usual explanation (recalled, not checked). The narrator makes no
+comment. In the lament the name is said three times with *my son* five (18:33). See [[David Mourns for Absalom]] and
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 2 Samuel 18:28–33. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
 - [[The Death of Absalom]] — 2 Samuel 18:18; *He called the pillar after his own name. It is called Absalom's monument*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:27; the unnamed sons and *one daughter, whose name was Tamar*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:7; *neither name nor remainder on the surface of the earth*.

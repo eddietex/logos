@@ -1,0 +1,68 @@
+---
+type: connection
+subtype: verbal-parallel
+tags: [connection]
+---
+# Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22
+
+## Passages involved
+
+- [[David Mourns for Absalom]] — **2 Samuel 18:24–32** — *the watchman went up to the roof of the gate to the wall, and
+  lifted up his eyes, and looked, and, behold, a man running alone* (18:24); *I think the running of the first one is like
+  the running of Ahimaaz the son of Zadok* (18:27); *Ahimaaz called, and said to the king, "All is well"* (18:28); *The
+  king said, "Is it well with the young man Absalom?"* (18:29, 32). Stored WEB.
+- **2 Kings 4:26** *(not yet ingested; WEB checked)* — *Please run now to meet her, and ask her, 'Is it well with you? Is
+  it well with your husband? Is it well with your child?'" She answered, "It is well."*
+- **2 Kings 9:17–22** *(not yet ingested; WEB checked)* — *Now the watchman was standing on the tower in Jezreel, and he
+  spied the company of Jehu as he came, and said, "I see a company." Joram said, "Take a horseman, and send to meet them,
+  and let him say, 'Is it peace?'"* … *The driving is like the driving of Jehu the son of Nimshi, for he drives
+  furiously* (9:20) … *When Joram saw Jehu, he said, "Is it peace, Jehu?" He answered, "What peace, so long as the
+  prostitution of your mother Jezebel and her witchcraft abound?"* (9:22).
+
+## Analysis
+
+**The question.** *Hăšālôm*, *is it peace? is it well?*, the word *šālôm* with the interrogative, occurs in the WLC files
+checked in fourteen places: Laban (Genesis 29:6) and Joseph's father (43:27) asked after; the king's question here
+(2 Samuel 18:32; at 18:29 the same question without the interrogative particle); Joab to Amasa, *Is it well with you,
+my brother?*, with a sword in his other hand (20:9, stored WEB; not yet ingested); Bathsheba to Adonijah, *Do you come
+peaceably?* (1 Kings 2:13); Gehazi's errand (2 Kings 5:21); three times at the Shunammite's door (4:26); and five times
+on the day of Jehu (9:11, 17, 18, 22, 31). In 2 Samuel 18, 2 Kings 4, and 2 Kings 9 the question is asked of a messenger
+or of a runner sent to meet someone, and in each the answer is about a death (WLC; WEB checked for Kings).
+
+**The watchman and the running.** Two of the scenes share their machinery (WLC):
+
+| | Mahanaim (2 Samuel 18) | Jezreel (2 Kings 9) |
+|---|---|---|
+| the watchman | *haṣṣōp̄eh*, on *the roof of the gate to the wall* (18:24) | *haṣṣōp̄eh*, *on the tower* (9:17) |
+| what he sees | *ʾîš rāṣ ləḇaddô*, *a man running alone* (18:24) | *šip̄ʿaṯ yēhûʾ*, *the company of Jehu* (9:17) |
+| *I see* | *ʾănî rōʾeh ʾeṯ-mərûṣaṯ hāriʾšôn* (18:27) | *šip̄ʿaṯ ʾănî rōʾeh* (9:17) |
+| known by motion | *kiməruṣaṯ ʾăḥîmaʿaṣ*, *like the running of Ahimaaz* (18:27) | *kəminhaḡ yēhûʾ*, *like the driving of Jehu* (9:20) |
+| the king's question | *hăšālôm lannaʿar ləʾaḇšālôm* (18:32) | *hăšālôm*, three times, and *hăšālôm yēhûʾ* (9:17–22) |
+| the answer | *be as that young man is* (18:32) | *What peace …?* (9:22) |
+
+In each a king waits at a city gate or tower for word from the field, a man is recognized by the way he moves before his
+face can be seen, and the king's question is *šālôm*. At Mahanaim the news is the death of the king's son; at Jezreel the
+man coming is the king's death.
+
+**"It is well."** Ahimaaz's first word to David is the answer before the question: *šālôm*, *All is well* (18:28). The
+Shunammite, whose son lies dead on the prophet's bed, answers Gehazi's three questions with the same single word,
+*šālôm* (2 Kings 4:20–21, 26, WEB checked for 4:26 only; the context is recalled). Both say *šālôm* when the son is
+dead: Ahimaaz to keep the news from the father, the mother to keep her errand for the man of God.
+
+**The name.** At Mahanaim the question is asked of a man whose name contains the word: *hăšālôm … ləʾaḇšālôm*. The
+narrator makes nothing of it; the words stand side by side in the king's mouth.
+
+## Significance
+
+The three scenes are not cited by one another, and the wiki claims no dependence. They share a scene-type: a watcher, a
+runner or rider, and a question of *šālôm* answered by a death. In Samuel the scene belongs to the story of David's house
+and the sword that *will never depart* from it (12:10); in Kings the same machinery brings the end of Ahab's house. See
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]] for the older pattern of the runner from a lost battle,
+[[David]], [[Ahimaaz (son of Zadok)]], [[Cushite Messenger (at Mahanaim)]], [[Absalom]], [[Mourning and Lament]], and
+[[Names and Naming]].
+
+Sources: stored WEB Genesis 29:6; 43:27; 2 Samuel 12:10; 18:24–33; 20:9. WEB 1 Kings 2:13; 2 Kings 4:26; 5:21; 9:11,
+17–22, 31 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`,
+`Ezek`, `Hos`, `Amos`, `Nah`, and `Zeph`; occurrence claims cover those files only. The context of 2 Kings 4:20–21 is
+recalled, not checked.

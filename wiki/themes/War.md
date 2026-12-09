@@ -1271,7 +1271,18 @@ from pursuing after Israel* (18:14–16; 17:2–3); *all Israel fled, each to hi
 [[The Death of Absalom]] and [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]]. Source:
 stored WEB 1 Samuel 4:10, 17; 2 Samuel 17:2–3, 9; 18:1–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### The victory turned into mourning — 2 Samuel 18:19–19:8
+
+The battle's news reaches the king as *Yahweh has avenged you today of all those who rose up against you* (18:31), the
+verb *šāp̄aṭ*, *judge*, of David's own appeal to Yahweh against Saul (1 Samuel 24:15). *Təšûʿâ*, *victory, deliverance*
+(19:2), is the word of Saul's first victory at Jabesh (1 Samuel 11:13) and of Jonathan's *Yahweh worked a great victory*
+(19:5). Here *the victory that day was turned into mourning*, and the winning army comes home *as people who are ashamed
+steal away when they flee in battle* (19:3), the word *niḵlāmîm* of David's shamed envoys (10:5). The beaten side is
+named last: *Now Israel had fled every man to his tent* (19:8). See [[David Mourns for Absalom]]. Source: stored WEB 1 Samuel 11:13; 19:5; 24:15; 2 Samuel
+10:5; 18:19–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 18:31; 19:2–3, 8; *Yahweh has avenged you today*; the victory *turned into mourning*; the army stealing in.
 - [[The Death of Absalom]] — 2 Samuel 18:1–17; the army in three parts; twenty thousand dead; *the forest devoured more people that day than the sword devoured*.
 - [[David at Mahanaim]] — 2 Samuel 17:24–26; Absalom's army across the Jordan; Amasa over it; the camp in Gilead.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:1–13; Ahithophel's night strike and Hushai's muster.

@@ -131,7 +131,7 @@ See [[When I Return in Peace - Jacob's Vow, Gideon's Threat, and Jephthah's Vow]
 1:17), by Jonathan to David (20:42), by Achish to David (29:7), by Elisha to Naaman (2 Kings 5:19, WEB checked), and here.
 Each time a man or woman is let go on an errand the speaker blesses. These are the last words David speaks to Absalom in
 the book; he will speak *about* him, *Deal gently for my sake with the young man* (18:5), and *My son Absalom! … I wish I
-had died for you* (18:33, both stored WEB), but not to him again. See
+had died for you* (18:33), but not to him again. See [[The Death of Absalom]], [[David Mourns for Absalom]], and
 [[Go in Peace - The Parting Word from Jethro to Elisha]].
 
 **To Hebron (15:9).** Absalom was born at [[Hebron]] (3:2–3). David was anointed there over Judah (2:4) and over all
@@ -320,7 +320,8 @@ grew. See [[The Sword Will Never Depart - Nathan's Sentence on David's House]].
 - 2 Samuel 16:23; 17:23 *(not yet ingested; stored WEB)* — Ahithophel's counsel, and his death
 - [[The Death of Absalom]] (2 Samuel 18:4–5, 14) — the king *beside the gate*; *Deal gently … with the young man*; the
   darts in *the heart of Absalom*
-- 2 Samuel 18:33; 19:3, 41 *(not yet ingested; stored WEB)* — *My son Absalom!*; *steal away*; *stolen you away*
+- [[David Mourns for Absalom]] (2 Samuel 18:33; 19:3) — *My son Absalom!*; *steal away*
+- 2 Samuel 19:41 *(not yet ingested; stored WEB)* — *stolen you away*
 - 2 Samuel 23:34 *(not yet ingested; stored WEB)* — *Eliam the son of Ahithophel the Gilonite*
 - 1 Kings 1:5–6, 9, 11, 34, 39, 41, 49 *(not yet ingested; WEB checked)* — Adonijah's chariots, runners, sacrifice, and
   guests; Solomon's horn

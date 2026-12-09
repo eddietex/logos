@@ -55,15 +55,23 @@ this way. Now therefore send quickly, and tell David* (17:15–16). The priests 
 a servant girl to their sons at En Rogel, their sons to David (17:17). Nothing is said of what they did themselves. See
 [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 15:35–36; 17:15–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Ahimaaz the son of Zadok* — 2 Samuel 18:19, 22, 27
+
+Named three times in his son's patronym as Ahimaaz asks to run, asks again, and is recognized by the watchman, *I think
+the running of the first one is like the running of Ahimaaz the son of Zadok* (18:27). Zadok himself does not appear. See
+[[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 18:19–27.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
   his son — 2 Samuel 15:24–29, 35–36, [[David Flees Jerusalem]]
 - Told both counsels by Hushai, sends word by his son — 2 Samuel 17:15–17, [[The Counsel of Ahithophel and Hushai]]
+- Named as the father of Ahimaaz, the runner from the battle — 2 Samuel 18:19, 22, 27, [[David Mourns for Absalom]]
 - Priest with Abiathar after the revolt — 2 Samuel 20:25 *(not yet ingested)*
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[David Mourns for Absalom]] — 2 Samuel 18:19, 22, 27; named only, as Ahimaaz's father.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; the ark carried out and back; *Aren't you a seer?*
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Zadok the son of Ahitub … were priests*; first named.

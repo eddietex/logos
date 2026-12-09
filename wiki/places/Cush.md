@@ -46,6 +46,8 @@ in `AGENTS.md` applies and both pages take a qualifier.
 - [[Where Shall Wisdom Be Found]] — Job 28:19, *"the topaz of Ethiopia"*, as the measure of a
   far-fetched treasure that is still not enough.
 - [[Miriam and Aaron Against Moses]] — Numbers 12:1; only as the origin of *the Cushite woman*.
+- [[David Mourns for Absalom]] — 2 Samuel 18:21–32; only as the origin of *the Cushite* whom Joab sends to David. See
+  [[Cushite Messenger (at Mahanaim)]].
 
 ## Related places
 

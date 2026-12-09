@@ -768,7 +768,17 @@ then gives the hatred to Absalom: *Absalom hated Amnon* (13:22). See [[Amnon and
 a sense Absalom cannot hear. Hushai's kindness to his friend is to stand before the son and lie. See [[The Counsel of Ahithophel and Hushai]] and
 [[A Friend Loves at All Times - Proverbs 17.17 and Job 6.14]]. Source: stored WEB 2 Samuel 15:37; 16:16–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *You love those who hate you* — 2 Samuel 19:6
+
+Joab's charge to the weeping king: *in that you love those who hate you, and hate those who love you* (*ləʾahăḇâ
+ʾeṯ-śōnʾeyḵā wəliśnōʾ ʾeṯ-ʾōhăḇeyḵā*, 19:6, WLC 19:7). The book has had one sentence built on love and hate already, in
+the same house: *the hatred with which he hated her was greater than the love with which he had loved her* (13:15).
+Joab's sentence inverts the loyalties of war: the son who sought his father's life (16:11) is loved, and the servants who
+saved it are, he says, *nothing to you*. The text gives the charge and no verdict on it; David answers by doing what
+Joab says (19:8). See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 13:15; 16:11; 19:5–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David Mourns for Absalom]] — 2 Samuel 19:6; *you love those who hate you, and hate those who love you*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:17; *Is this your kindness to your friend?*
 - [[Amnon and Tamar]] — 2 Samuel 13:1, 4, 15; *Amnon … loved her*; *the hatred … was greater than the love*.
 

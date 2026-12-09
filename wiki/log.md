@@ -32390,3 +32390,63 @@ bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptur
 *ʾattâ* and *lî*; the explanations of the forest's name and of how it devoured; the sense of *šəḇāṭîm*; explanations of
 14:27 against 18:18; Josephus on the pillar's distance from Jerusalem; the date of the Kidron *Absalom's Tomb*; the WEB
 wording of 1 Kings 21:27, Isaiah 8:6, and Job 15:11.
+
+## [2026-12-09] ingest | 2 Samuel 18.19-19.8 — David Mourns for Absalom
+
+Unattended run (`/ingest auto`). Ahimaaz asks to carry the news; Joab refuses him, *because the king's son is dead* and
+*you will have no reward for the news*, and sends the Cushite; Ahimaaz runs *by the way of the Plain* and arrives first.
+David sits *between the two gates* at Mahanaim; the watchman knows Ahimaaz by his running; *He is a good man, and comes
+with good news*. Ahimaaz says *All is well* and, asked *Is it well with the young man Absalom?*, answers *I don't know
+what it was*; the Cushite answers *May the enemies of my lord the king … be as that young man is*. The king goes up to
+the room over the gate: *My son Absalom! My son, my son Absalom! I wish I had died for you*. The victory turns to
+mourning and the army steals into the city; Joab rebukes the king, *you love those who hate you*, and swears the army
+will leave unless he goes out and speaks to it; the king sits in the gate. New person
+[[Cushite Messenger (at Mahanaim)]]; new connections
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]] (verbal-parallel) and
+[[Speak to the Heart - Genesis 34.3, 50.21, Ruth 2.13, 2 Samuel 19.7, and Isaiah 40.2]] (verbal-parallel). Revised: book
+page [[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[David]], [[Absalom]],
+[[Joab]], [[Ahimaaz (son of Zadok)]] (new sections; Ahimaaz's *Ahead* paragraph and forward marker replaced), and
+[[Zadok (son of Ahitub)]] (short section); places [[Mahanaim]] (new section; forward marker replaced),
+[[The Plain of the Jordan]] (new section), [[The Forest of Ephraim]] and [[Cush]] (appearance lines); themes
+[[Mourning and Lament]], [[Life and Death]], [[Love]], [[Kingship and Empire]], [[Deception]], [[Oaths and Vows]],
+[[Names and Naming]], and [[War]] (new sections); connections
+[[How Did the Matter Go - The Runners from Aphek and Gilboa]], [[The Sword Will Never Depart - Nathan's Sentence on David's House]],
+and [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]] (new sections; marker replaced on the last),
+[[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]] (new section with a correction note; markers replaced), and
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]] (new section; marker split, 19:41 left for later);
+passages [[The Death of Absalom]], [[Absalom Kills Amnon]], [[The Wise Woman of Tekoa]], [[Absalom's Conspiracy]],
+[[The Death of Bathsheba's Child]], and [[The War with Ammon and Aram]] (forward markers replaced). Also updated
+`wiki/books/index.md` (34 / 43), People Index A-E (one new, three revised), F-M (one revised), N-Z (one revised),
+`wiki/places/index.md` (four revised), `wiki/themes/index.md` (eight revised), Connections Index D-H (three revised), I-N
+(one new, one revised), O-S (one new, one revised), and `wiki/index.md`. Frontmatter totals: 567 passages, 485 people,
+661 places, 88 themes, 1115 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 18:19–19:8 and title stand. 19:8b, *Now Israel had fled every man to his tent*, is
+kept here because it closes the frame of 18:17; 19:9 opens Israel's debate about bringing the king back. The WEB's
+English numbering is cited throughout; the WLC numbers chapter 19 one higher (WEB 18:33 = WLC 19:1), and the passage page
+says so at the top. The Cushite gets a page because he speaks twice and his answer is the one that tells the king; he is
+named on the pattern of [[Amalekite Messenger (at Ziklag)]], *by people and place of delivery*, and files under C. The
+anarthrous *kûšî* of 18:21b is not taken as a personal name. The watchman (three speeches) and the gatekeeper (none) get
+no page, as Joab's armor bearers did not. *The way of the Plain* (*kikkār*) is filed on [[The Plain of the Jordan]] with
+the same caveat the page already gives Deuteronomy 34:3. Lexical links recorded with no allusion claimed: *taḥaṯ*,
+*instead of*, with Genesis 22:13; *mî-yittēn mûṯ…* with Exodus 16:3; *ʿăliyyâ* with Judges 3:20–25 and 1 Kings 17:19–23;
+Isaiah 52:7–8's *məḇaśśēr*, *šālôm*, *ṭôḇ*, and *ṣōp̄ayiḵ* (passage Notes only); 1 Kings 1:42's *worthy man … good news*
+for Jonathan son of Abiathar; Abigail's *let your enemies … be as Nabal* (1 Samuel 25:26) for the Cushite's wish; Eli's
+*məṣappeh* (1 Samuel 4:13) and the watchman's *ṣōp̄eh*. Stale forward markers for 15:26 and 17:27 on
+[[The War with Ammon and Aram]], both already ingested, were replaced in the same pass.
+
+Contradiction flagged, not overwritten: [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]] said Joab's *speak to
+comfort your servants* (19:7) repeats *the verb comfort* of 12:24 and Genesis 37:35. The WEB has *comfort*; the Hebrew is
+*dabbēr ʿal-lēḇ*, *speak to the heart*, and *niḥam* is not in the verse (WLC 19:8). The earlier sentence is left as
+written, with a correction note beneath it citing the WLC. No contradiction between pages otherwise found. Recorded, not
+resolved: the Masoretic reading of the unpointed *ʿl* at 18:20; *the Cushite* or *Cushi*; whether Ahimaaz knew Absalom
+was dead; the route and advantage of *the way of the Plain*; whether *lāʾaṭ* (19:4) is its own verb or a form of *lûṭ*.
+
+Sources: 2 Samuel 18:19–19:8 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the
+pages (Genesis, Exodus, Judges, Ruth, 1 and 2 Samuel). 1 Kings 1:42; 2:13; 17:19–23; 2 Kings 4:26; 5:21; 9:11, 17–22, 31;
+2 Chronicles 30:22; Isaiah 40:2; 52:7–8; Hosea 2:14 checked at bible-api.com (`translation=web`), 2026-12-09; not stored.
+Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`,
+`Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, `Hos`, `Amos`, `Nah`, and `Zeph`; occurrence claims cover those files only;
+hithpael uniqueness for *bāśar* (18:31) and *gānaḇ* (19:3) checked by morphology code. Recalled, not checked, and marked
+so on the pages: the Masoretic reading at 18:20; *Cushi* as a name in older English versions; the Plain-route
+reconstruction; the meaning of the name *Absalom*; the context of 2 Kings 4:20–21; 2 Chronicles 32:6.

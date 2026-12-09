@@ -61,8 +61,19 @@ Verse 3 has *hakkikkar biqʿat Yerēḥô* (MAM via Sefaria), WEB *the Plain of 
 
 See [[The Death of Moses]]. Source: stored WEB Deuteronomy 34:1–12.
 
+### *The way of the Plain* — 2 Samuel 18:23
+
+*Wayyāroṣ ʾăḥîmaʿaṣ dereḵ hakkikkār*, *Ahimaaz ran by the way of the Plain, and outran the Cushite*. The runner goes
+from the battle in [[The Forest of Ephraim]] to [[Mahanaim]], both east of the Jordan, so the *kikkār* here is the Jordan
+valley on its eastern side, or a part of it; that the valley road was longer but easier than the Cushite's route is a
+reconstruction (recalled, not checked). Within Samuel the word is otherwise *a loaf* or *a talent* (WLC). As with
+Deuteronomy 34:3, the page files the verse here because of *kikkār*, not because the text equates it with the basin Lot
+chose. See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 18:23. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Appears in
 
+- [[David Mourns for Absalom]] — 2 Samuel 18:23; *Ahimaaz ran by the way of the Plain, and outran the Cushite*.
 - [[The Death of Moses]] — Deuteronomy 34:1–12; *The Plain of the valley of Jericho* (3).
 - [[Abram and Lot Separate]] — Genesis 13:10–12, the ground Lot chooses and the boundary it puts him
   outside of

@@ -149,8 +149,8 @@ is given to the woman and to the king: do not take it to heart.
 **The young man who kept the watch (13:34).** *Hannaʿar haṣṣōp̄eh*, *the watching boy*, lifts up his eyes and sees *ʿam-raḇ
 hōləḵîm middereḵ ʾaḥărāyw miṣṣaḏ hāhār*, *many people coming by the road behind him, from the side of the hill*. *Behind
 him* is hard to place; the Greek text adds a road and a second report to the king (recalled, not checked). The watchman
-returns at 18:24–27, on the wall at Mahanaim, watching runners come with the news of Absalom's death (stored WEB; not
-yet ingested).
+returns at 18:24–27, on the wall at Mahanaim, watching runners come with the news of Absalom's death; see
+[[David Mourns for Absalom]].
 
 **It is as your servant said (13:35).** *Kiḏəḇar ʿaḇdəḵā kēn hāyâ*. Jonadab is proved right. The chapter began with his
 counsel and ends with his correct report; the narrator does not comment on what kind of wisdom this is.
@@ -314,8 +314,7 @@ the firstborn dead, the third son in exile at his grandfather's court, and the k
 - [[The Wise Woman of Tekoa]] (2 Samuel 14:1–2, 24) — *the king's heart was toward Absalom*; *act like a mourner*; *let
   him not see my face*
 - [[The Death of Absalom]] (2 Samuel 18:9) — Absalom's mule
-- 2 Samuel 18:24–27 *(not yet ingested; stored WEB)* — the watchman
-- 2 Samuel 19:1 *(not yet ingested; stored WEB)* — *the king weeps and mourns for Absalom*
+- [[David Mourns for Absalom]] (2 Samuel 18:24–27; 19:1) — the watchman; *the king weeps and mourns for Absalom*
 - 1 Kings 1:33 *(not yet ingested; WEB checked)* — *cause Solomon my son to ride on my own mule*
 - [[Absalom Returns to the King]] (2 Samuel 14:28) — the second *two full years*; see
   [[Two Full Years - Genesis 41.1, 2 Samuel 13.23 and 14.28, and Jeremiah 28.3]]
