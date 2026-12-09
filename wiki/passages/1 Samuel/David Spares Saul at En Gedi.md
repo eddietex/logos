@@ -229,7 +229,7 @@ him with the same three thousand (26:1–2).
   future belongs to the other. See [[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]].
 - ***My name out of my father's house.*** *Wəʾim-tašmîḏ ʾeṯ-šəmî mibbêṯ ʾāḇî* (21, WLC). *Šāmaḏ* with *name* is also the
   woman of Tekoa's plea that her kin would *destroy the heir also* and leave her husband *neither name nor remainder*
-  (2 Samuel 14:7, WEB checked). The concern for a name not cut off is the levirate's (Deuteronomy 25:6; Ruth 4:10).
+  (2 Samuel 14:7; see [[The Wise Woman of Tekoa]]). The concern for a name not cut off is the levirate's (Deuteronomy 25:6; Ruth 4:10).
   Saul asks of David what Jonathan had asked (20:14–15). See
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
 - ***David swore to Saul.*** *Wayyiššāḇaʿ dāwiḏ ləšāʾûl* (22, WLC). The oath is recorded without its words. Its keeping

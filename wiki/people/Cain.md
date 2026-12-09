@@ -77,6 +77,8 @@ or a deliberate erasure, or the seam between two sources, is set out on
 - [[The Line of Cain and the Birth of Seth]] — named in its first verse and its last mention of him;
   the rest of the line is his descendants'
 - Pointedly *not* in [[From Adam to Noah]], where the register of Adam's generations begins at Seth
+- [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]] — the woman of Tekoa's story of two brothers in the field
+  is modeled on his.
 
 ## Related people
 

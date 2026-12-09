@@ -762,7 +762,19 @@ die* (12:5, WLC), the formula he used at Hachilah of Abner and his men (1 Samuel
 life (11:11); the king swears by Yahweh's, over a story, and condemns himself. See [[Nathan's Parable]]. Source: stored
 WEB 1 Samuel 26:16; 2 Samuel 11:11; 12:5. Hebrew WLC, 2026-12-09.
 
+### *Remember Yahweh your God* — 2 Samuel 14:11, 19
+
+The woman of Tekoa does not accept the king's promises (14:8, 10) until he swears. *Please let the king remember Yahweh
+your God* asks for an oath, and he gives it: *As Yahweh lives, not one hair of your son shall fall to the earth* (14:11),
+the people's oath for Jonathan against Saul (1 Samuel 14:45). The oath is then applied to a case the king had not been
+told of, and he does not take it back. When he asks her to hide nothing, she answers with her own oath, *As your soul
+lives, my lord the king* (14:19). See [[The Wise Woman of Tekoa]] and
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]]. Source: stored WEB 1 Samuel 14:45;
+2 Samuel 14:8–19.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:11, 19; *As Yahweh lives, not one hair of your son shall fall*; *As your
+  soul lives*.
 - [[Nathan's Parable]] — 2 Samuel 12:5; *As Yahweh lives, the man who has done this deserves to die*.
 - [[David and Bathsheba]] — 2 Samuel 11:11; Uriah's oath by the king's life.
 - [[Joab Murders Abner]] — 2 Samuel 3:35; *God do so to me, and more also*, David's fast until sunset.

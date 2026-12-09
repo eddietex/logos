@@ -1,0 +1,47 @@
+---
+type: connection
+subtype: verbal-parallel
+tags: [connection]
+---
+# Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28
+
+## Passages involved
+
+- [[The Wise Woman of Tekoa]] — **2 Samuel 14:4–5** — *she fell on her face to the ground, showed respect, and said,
+  "Help, O king!" The king said to her, "What ails you?"* Stored WEB; *hôšîʿâ hammeleḵ … mah-lāḵ* (WLC).
+- **1 Kings 1:16** *(not yet ingested)* — *Bathsheba bowed, and showed respect to the king. The king said, "What would you
+  like?"* WEB checked; *mah-lāḵ* (WLC).
+- **2 Kings 6:26–30** *(not yet ingested)* — *a woman cried to him, saying, "Help, my lord, O king!" … The king said to
+  her, "What is your problem?"*; her story of two sons and a bargain; *he tore his clothes*. WEB checked; *hôšîʿâ
+  ʾăḏōnî hammeleḵ … mah-lāḵ* (WLC).
+- **Psalm 20:9** (20:10 WLC) *(not yet ingested)* — *yhwh hôšîʿâ hammeleḵ*, *Yahweh, save the king*; the WEB divides it
+  *Save, Yahweh! Let the King answer us*. WEB checked.
+
+## Analysis
+
+**One cry, one question.** In the WLC files checked (Genesis through Ezekiel, with Amos; the list on
+[[The Wise Woman of Tekoa]]), *hôšîʿâ* addressed to the king occurs only twice, both times in a woman's mouth, and both
+times the king answers *mah-lāḵ*, *What is it to you?*, *What ails you?* The question is ordinary (the angel asks Hagar
+the same, Genesis 21:17; Caleb asks Achsah, Joshua 15:18), but only in these scenes is it a king answering a woman who has
+come to him for judgment. 1 Kings 1:16 has the same question without the cry: Bathsheba, sent by Nathan with words to
+say (1 Kings 1:11–14, recalled, not checked), comes to David about the succession.
+
+**Two women with two sons.** The woman of Tekoa and the woman of Samaria both tell the king a story of two sons and the
+death of one. The first story is invented, written by Joab, and its verdict saves a son. The second is true: in the
+famine, *we boiled my son, and ate him*, and the other mother *has hidden her son* (2 Kings 6:29). The king of Israel has
+no verdict to give: *If Yahweh doesn't help you, where could I get help for you?* (6:27). He tears his clothes, and the
+people see sackcloth underneath (6:30).
+
+**Sent with words.** Two of the three women come with someone else's words. Joab *put the words in her mouth* (2 Samuel
+14:3); Nathan tells Bathsheba what to say (1 Kings 1:13–14, recalled, not checked). The king's *mah-lāḵ* is asked, both
+times, of a woman delivering a plan made by a man of the court, and both times the plan succeeds.
+
+## Significance
+
+The scenes show the king as the court of last appeal for the weakest petitioner, a widow or a mother. David, at Tekoa,
+can answer; the king of Samaria, in the siege, cannot. Psalm 20 turns the cry around: the people ask Yahweh to save the
+king. See [[David]], [[The Woman of Tekoa]], [[Kingship and Empire]], and [[The Poor and the Vulnerable]].
+
+Sources: stored WEB Genesis 21:17; Joshua 15:18; 2 Samuel 14:3–5. WEB 1 Kings 1:16; 2 Kings 6:26–30; Psalm 20:9 checked
+at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover
+the files checked only. 1 Kings 1:11–14 recalled, not checked.

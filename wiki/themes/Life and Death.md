@@ -1115,7 +1115,18 @@ The death closes Amnon's account; the living son is the one the king longs for, 
 [[Absalom Kills Amnon]] and [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]. Source: stored WEB
 Genesis 37:35; 2 Samuel 12:23; 13:39; Hebrew WLC, 2026-12-09.
 
+### *We must die, and are like water spilled on the ground* — 2 Samuel 14:14
+
+*Kî-môṯ nāmûṯ*, *for dying we will die*: the doubled verb of every death sentence so far, from Eden's *you will surely
+die* (Genesis 2:17) to Nathan's *the child … will surely die* (12:14), said by the woman of Tekoa of everyone, in the
+first person plural. *Like water spilled on the ground, which can't be gathered up again*: the dead son is not coming
+back, so the living one should be kept. David had said it himself over the child, *I will go to him, but he will not
+return to me* (12:23). She adds that God *does not take away life, but devises means, that he who is banished not be an
+outcast from him* (14:14). See [[The Wise Woman of Tekoa]]. Source: stored WEB Genesis 2:17; 2 Samuel 12:14, 23; 14:14.
+Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:14; *we must die, and are like water spilled on the ground*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:39; *comforted concerning Amnon, since he was dead*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:18–23; *while the child was yet alive … now he is dead*; *I will go to him, but he will not return to me*.
 - [[Nathan's Parable]] — 2 Samuel 12:5, 13–14; *deserves to die*; *You will not die*; *the child … will surely die*.

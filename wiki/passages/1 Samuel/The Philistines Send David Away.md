@@ -216,7 +216,7 @@ never met David, are right about him for the wrong reasons, and Achish, who know
   three mouths — [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]]
 - 1 Chronicles 12:19–22 *(not yet ingested)* — the Philistine lords send David away; Manassite captains join him on the
   road to Ziklag — [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]]
-- 2 Samuel 14:17, 20; 19:27 *(not yet ingested)* — David *as an angel of God* —
+- [[The Wise Woman of Tekoa]] (2 Samuel 14:17, 20) and 2 Samuel 19:27 *(not yet ingested)* — David *as an angel of God* —
   [[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]]
 - [[David Comes to the Camp]] (17:29), [[Jonathan's Covenant and the Arrows]] (20:1), and
   [[David Spares Saul at the Hill of Hachilah]] (26:18) — *What have I done?* —

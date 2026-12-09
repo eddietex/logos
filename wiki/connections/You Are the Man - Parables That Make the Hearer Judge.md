@@ -10,7 +10,7 @@ tags: [connection]
 - [[Nathan's Parable]] — **2 Samuel 12:1–7** — *There were two men in one city; the one rich, and the other poor* … *David's
   anger burned hot against the man, and he said to Nathan, "As Yahweh lives, the man who has done this deserves to die!"*
   … *Nathan said to David, "You are the man."* (stored WEB)
-- **2 Samuel 14:4–13** *(not yet ingested; stored WEB)* — the woman of Tekoa: *Your servant had two sons, and they both
+- [[The Wise Woman of Tekoa]] — **2 Samuel 14:4–13** — the woman of Tekoa: *Your servant had two sons, and they both
   fought together in the field … the one struck the other, and killed him* (14:6); the king: *As Yahweh lives, not one
   hair of your son shall fall to the earth* (14:11); she: *in speaking this word the king is as one who is guilty, in
   that the king does not bring home again his banished one* (14:13).
@@ -60,6 +60,13 @@ David is the only hearer in this list who answers his conviction with a confessi
 **Jotham's fable is the opposite case.** It has the story and the turn, but its hearers are asked to judge themselves
 by a condition, *If in truth you anoint me king … and if not* (Judges 9:15–16), and the verdict is left to events. See
 [[Parables]].
+
+**Tekoa now ingested.** Joab's case adds three things to the form. The teller refuses the king's first two answers
+(*I will give a command*; *bring him to me*, 14:8–10) and asks for an oath before turning the story (14:11). The story is
+built on an older one, Cain and Abel (Genesis 4:8), and alters the facts so the verdict will transfer: a brawl instead of
+a planned killing. And the hearer sees through it, *Is the hand of Joab with you in all this?* (14:19), and keeps his
+verdict anyway. See [[The Wise Woman of Tekoa]] and [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]].
+Source: stored WEB Genesis 4:8; 2 Samuel 14:4–21.
 
 ## Significance
 

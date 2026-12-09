@@ -601,7 +601,18 @@ king sends. Absalom's earlier *hold your peace* and two years of speaking *neith
 have been the concealment of a decision *determined from the day that he forced his sister* (13:32). See
 [[Absalom Kills Amnon]]. Source: stored WEB 2 Samuel 13:6–7, 20–32.
 
+### *Act like a mourner* — 2 Samuel 14:2–3, 19–20
+
+Joab's deception is staged: a costume (*put on mourning clothing … don't anoint yourself with oil*), a part (*be as a
+woman who has mourned a long time for the dead*), and a script (*Joab put the words in her mouth*, 14:2–3). The lie is
+told to get the king to pass judgment on a fiction, and it is uncovered by the king himself: *Is the hand of Joab with you
+in all this?* (14:19). The deception still succeeds. The woman confesses it was done *to change the face of the matter*
+(14:20), and the king grants it (14:21). Unlike the earlier deceptions of 13:6–7 and 13:24–27, this one is in the service
+of mercy, and it brings home a man who will next deceive the king to start a revolt (15:7–9, stored WEB; not yet
+ingested). See [[The Wise Woman of Tekoa]]. Source: stored WEB 2 Samuel 13:6–7, 24–27; 14:2–21; 15:7–9.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:2–3, 19–20; the mourner's costume and Joab's script, found out and granted.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:24–28; the invitation; *Why should he go with you?* unanswered.
 - [[Amnon and Tamar]] — 2 Samuel 13:5–7; *pretend to be sick*; the king deceived into sending Tamar.
 - [[David and Bathsheba]] — 2 Samuel 11:6–25; the three invitations home; the letter; Joab's scripted report.

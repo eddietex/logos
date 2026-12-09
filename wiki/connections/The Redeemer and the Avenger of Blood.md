@@ -69,6 +69,19 @@ The WEB’s avenger of blood is subject to public adjudication: the congregation
 Source: stored WEB Numbers 35; comparisons use stored Exodus 21, Leviticus 25, and Numbers 18.
 
 
+### The avenger in a story — 2 Samuel 14:7, 11
+
+The title appears once in Samuel, in a story Joab wrote. The woman of Tekoa's clan demands her surviving son *for the life
+of his brother whom he killed* (14:7), and she asks the king to *remember Yahweh your God, that the avenger of blood
+(gōʾēl haddām) destroy not any more* (14:11). The case is shaped to sit near the refuge law's line: her sons *fought*,
+with *no one to part them* (14:6), not the hatred or lying in wait that makes a murderer (Numbers 35:20–21). The king does
+not send the killer to a city of refuge or to trial; he swears an oath that sets the avenger aside, and the oath is then
+applied to Absalom, whose killing was planned. The *gōʾēl* here is the threat and the king the protection, as Yahweh's
+word protected Cain (Genesis 4:15). See [[The Wise Woman of Tekoa]] and
+[[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]].
+
+Source: stored WEB Genesis 4:15; Numbers 35:20–21; 2 Samuel 14:6–11. Hebrew WLC, 2026-12-09.
+
 ### Where the word enters Scripture
 
 **Before any of the law, and with no legal content at all.** ***Gāʾal*** **occurs once in Genesis**, at

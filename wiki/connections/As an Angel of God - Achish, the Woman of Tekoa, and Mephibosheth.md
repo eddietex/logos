@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[The Philistines Send David Away]] — **1 Samuel 29:9** — *Achish answered David, "I know that you are good in my
   sight, as an angel of God."* Stored WEB; *kəmalʾaḵ ʾĕlōhîm* (WLC).
-- **2 Samuel 14:17** *(not yet ingested)* — the woman of Tekoa: *for as an angel of God, so is my lord the king to
+- [[The Wise Woman of Tekoa]] — **2 Samuel 14:17** — the woman of Tekoa: *for as an angel of God, so is my lord the king to
   discern good and bad.* WEB checked; *kəmalʾaḵ hāʾĕlōhîm* (WLC).
-- **2 Samuel 14:20** *(not yet ingested)* — the same woman: *My lord is wise, according to the wisdom of an angel of
+- [[The Wise Woman of Tekoa]] — **2 Samuel 14:20** — the same woman: *My lord is wise, according to the wisdom of an angel of
   God, to know all things that are in the earth.* WEB checked; *kəḥoḵmaṯ malʾaḵ hāʾĕlōhîm* (WLC).
 - **2 Samuel 19:27** (19:28 WLC) *(not yet ingested)* — Mephibosheth: *my lord the king is as an angel of God. Do
   therefore what is good in your eyes.* WEB checked; *kəmalʾaḵ hāʾĕlōhîm* (WLC).
@@ -42,6 +42,14 @@ could see through the woman's story, and Achish could not see through David's.
 **Galatians.** Paul uses the phrase of himself as received by the Galatians, *as an angel of God, even as Christ Jesus*
 (4:14). He is a guest describing his welcome, not a subject flattering a king. The wiki notes the shared phrase; it is
 not a quotation of Samuel.
+
+**2 Samuel 14 now ingested.** In context the woman's two uses frame her confession. The first (14:17) closes her
+argument, still in the widow's role; the second (14:20) follows *Is the hand of Joab with you in all this?* and is her
+answer to being found out. *To discern good and bad* is literally *to hear the good and the bad* (*lišmōaʿ haṭṭôḇ
+wəhārāʿ*, WLC), the knowledge of Eden (Genesis 3:5) and of Solomon's request (1 Kings 3:9, WEB checked). The king's
+discernment is shown to be real, since he does see Joab's hand, and it does not change his decision: he grants the
+request (14:21). See [[The Wise Woman of Tekoa]]. Source: stored WEB Genesis 3:5; 2 Samuel 14:17–21; Hebrew WLC,
+2026-12-09.
 
 ## Significance
 

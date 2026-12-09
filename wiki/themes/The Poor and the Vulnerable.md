@@ -630,7 +630,17 @@ neither good nor bad* (13:22), acts on her behalf in the pericope; the law's pro
 not invoked. Her last words in the text are a protest against being *sent away* (13:16). See [[Amnon and Tamar]] and
 [[Tamar (daughter of David)]]. Source: stored WEB Deuteronomy 22:28–29; 2 Samuel 13:16–22. Hebrew WLC, 2026-12-09.
 
+### *Truly I am a widow* — 2 Samuel 14:5
+
+Joab's speaker comes to the king as a widow with one son left, *Truly I am a widow, and my husband is dead* (14:5), and the
+clan against her. The law places the widow's cause in the judge's care (*You shall not take advantage of any widow*,
+Exodus 22:22; *Cursed is he who withholds justice from the … widow*, Deuteronomy 27:19), and the king answers at once,
+*I will give a command concerning you* (14:8). The vulnerability is invented, and chosen because a king could not refuse
+it. See [[The Wise Woman of Tekoa]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source:
+stored WEB Exodus 22:22; Deuteronomy 27:19; 2 Samuel 14:4–8.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
 - [[Amnon and Tamar]] — 2 Samuel 13:20; *Tamar remained desolate in her brother Absalom's house*.
 - [[Nathan's Parable]] — 2 Samuel 12:1–4; *the poor man had nothing, except one little ewe lamb*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 13; *lame in both his feet*, seated at the king's table.

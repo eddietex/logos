@@ -13,6 +13,23 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### *Joab put the words in her mouth* — 2 Samuel 14:1–24
+
+*Now Joab the son of Zeruiah perceived that the king's heart was toward Absalom* (14:1). He sends to [[Tekoa]] for *a
+wise woman*, dresses her as a mourner, and *put the words in her mouth* (14:2–3), the phrase of Yahweh giving Moses words
+for Aaron (Exodus 4:15). Her story of two brothers in the field and a clan demanding the killer is his, and it works: the
+king swears that *not one hair of your son shall fall*, and is then shown that the son is Absalom (14:4–17). The king
+sees through it, *Is the hand of Joab with you in all this?*, and she names him: *to change the face of the matter has
+your servant Joab done this thing* (14:19–20). David grants the request anyway: *Go therefore, and bring the young man
+Absalom back*. Joab falls on his face, blesses the king, and says *Today your servant knows that I have found favor in
+your sight* (14:21–22), and goes to [[Geshur]] himself (14:23). This is the first time Joab uses words rather than force
+on the king's behalf, and the first time the narrator shows him reading David (*perceived*, *wayyēḏaʿ*). His motive is not
+given. The man who brings Absalom home will kill him in the oak with three darts (18:14, stored WEB). See
+[[The Wise Woman of Tekoa]], [[The Woman of Tekoa]], and
+[[You Are the Man - Parables That Make the Hearer Judge]].
+
+Source: stored WEB Exodus 4:15; 2 Samuel 14:1–23; 18:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### *Lest I take the city, and it be called by my name* — 2 Samuel 12:26–28
 
 The siege he began at 11:1 ends with him: *Joab fought against Rabbah of the children of Ammon, and took the royal city*
@@ -168,8 +185,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   messenger's report with Abimelech at Thebez — 2 Samuel 11:1, 14–25.
 - Takes *the royal city* and *the city of waters* of Rabbah; sends for David to take the rest, *lest I take the city,
   and it be called by my name* — 2 Samuel 12:26–28.
+- Perceives the king's heart toward Absalom; sends the wise woman of Tekoa with his words; found out by the king; granted
+  his request and brings Absalom from Geshur — 2 Samuel 14:1–23.
 
 ## Appears in
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–3, 19–23; hires the woman and *put the words in her mouth*; *Is the hand
+  of Joab with you?*; brings Absalom from Geshur.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–28; takes the royal city; *lest … it be called by my name*.
 - [[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]]
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
@@ -195,6 +216,8 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Abner]] — Saul's army captain, whom Joab fights at Gibeon (2 Samuel 2:13–28) and later kills at Hebron (3:27–30)
 - [[Benaiah (son of Jehoiada)]] — commander of the guard in the same list (8:18), and later in Joab's place (1 Kings 2:35)
 - [[Uriah the Hittite]] — his soldier, whom he places at the wall on David's order (2 Samuel 11:11, 16–17)
+- [[The Woman of Tekoa]] — the wise woman he hires to speak for Absalom (14:2–3, 19)
+- [[Absalom]] — whom he brings back from Geshur (14:23)
 
 ## Themes associated
 - [[War]]

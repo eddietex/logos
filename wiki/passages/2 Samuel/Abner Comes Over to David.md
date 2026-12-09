@@ -227,6 +227,8 @@ Michal come to him.
   gate of Hebron
 - [[David King over All Israel]] (2 Samuel 5:1–3) — the elders of Israel come to Hebron and David makes a covenant with them
 - 2 Samuel 16:21–22 and 21:8–14 *(not yet ingested)* — Absalom and his father's concubines; Rizpah on the rock
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:24; *let him not see my face*, with no condition; see
+  [[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]]
 
 ## Notes
 

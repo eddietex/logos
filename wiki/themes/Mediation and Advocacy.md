@@ -585,8 +585,20 @@ records the parallel and claims no allusion. Eli had asked *if a man sins agains
 [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB Genesis 37:21–22; 42:22; 1 Samuel 2:25; 19:1–7.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### Joab's plea in a woman's mouth — 2 Samuel 14:2–22
+
+Joab does not ask the king himself. He sends a woman with his words (14:3), and only when the king sees his hand does he
+appear: *Today your servant knows that I have found favor in your sight … in that the king has performed the request of
+his servant* (14:22). Her own petition, *it may be that the king will perform the request of his servant* (14:15), turns
+out to have been his. The advocate pleads by story, then by oath, then by theology: God *devises means, that he who is
+banished not be an outcast from him* (14:14). The one pleaded for, Absalom, says nothing and is asked nothing. See
+[[The Wise Woman of Tekoa]] and [[On Me Be the Iniquity - 1 Samuel 25.24 and 2 Samuel 14.9]]. Source: stored WEB
+2 Samuel 14:2–22.
+
 ## Key passages
 
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:2–22; Joab's request carried by the woman; *the king has performed the
+  request of his servant*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:23–35; Abigail takes the blame on herself and persuades David to turn back
   from slaughter.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:2–7; Jonathan speaks for David to Saul, and is listened to.

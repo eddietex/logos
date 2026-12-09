@@ -307,6 +307,8 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
   ingested; WEB checked at bible-api.com)*.
 - Matthew 22:23–28; Mark 12:19; 1 Corinthians 9:9–10; 1 Timothy 5:18; 2 Corinthians 11:24 *(not yet
   ingested; WEB checked at bible-api.com)*.
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:6–7; *fought … no one to part them*; *neither name nor remainder*; see
+  [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]
 
 ## Notes
 

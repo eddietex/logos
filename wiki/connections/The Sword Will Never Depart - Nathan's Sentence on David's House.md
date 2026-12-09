@@ -79,6 +79,11 @@ followed in the order of the narrative: the child (12:18), Amnon (13:29), the co
 chapter does not refer to Nathan, and David does not either; he *mourned for his son every day* (13:37). See
 [[Absalom Kills Amnon]]. Source: stored WEB 2 Samuel 12:15–18; 13:28–37; 16:22; 18:15.
 
+**The pardon (2 Samuel 14:1–24).** The sword is not mentioned when Joab arranges Absalom's return. The king is persuaded,
+by a story of two brothers in the field, that the surviving son should not be killed for the dead one, and he brings
+Absalom home without judgment and without seeing him (14:11, 21, 24). The pardon does not end the sentence; it puts the
+next son within reach of it. See [[The Wise Woman of Tekoa]]. Source: stored WEB 2 Samuel 12:10; 14:1–24.
+
 ## Significance
 
 Nathan's oracle is the hinge of 2 Samuel. Chapters 1–10 tell how David received a house; chapters 13–20 tell how the

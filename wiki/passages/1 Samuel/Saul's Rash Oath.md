@@ -289,7 +289,8 @@ ingested), will turn on *pounce on the plunder* and on *the voice of the people*
 - Judges 15:7; 16:28 — *niqqamtî*, Samson's revenge
 - 1 Samuel 15:19; 25:14 — *ʿîṭ*, pounce
 - Joshua 10:18 — *Roll large stones*
-- 2 Samuel 14:11 — *not one hair … fall to the earth*
+- [[The Wise Woman of Tekoa]] (2 Samuel 14:11) — *not one hair … fall to the earth*; see
+  [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]]
 - Exodus 13:13–15; Deuteronomy 7:8 — *pāḏâ*, redeem
 - 1 Samuel 19:6; 28:10 — Saul's later *As Yahweh lives* — [[As Yahweh Lives - The Three Oaths of Saul]]
 

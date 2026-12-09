@@ -394,6 +394,8 @@ Hebron (2 Samuel 3:2–3), and his demand for Michal's return from weeping Palti
 - [[Absalom Kills Amnon]] (2 Samuel 13:28, 33) — *when Amnon's heart is merry with wine*; *don't let my lord … take the
   thing to his heart*, Abigail's words (25:25, 36); see
   [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:9; *may the iniquity be on me*; see
+  [[On Me Be the Iniquity - 1 Samuel 25.24 and 2 Samuel 14.9]]
 
 ## Notes
 

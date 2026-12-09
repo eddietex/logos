@@ -508,7 +508,19 @@ concerning Amnon, since he was dead* (13:39). See [[Absalom Kills Amnon]] and
 [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]. Source: stored WEB Genesis 37:34–35; Judges 21:2;
 2 Samuel 13:31–39; Hebrew WLC, 2026-12-09.
 
+### Mourning as costume — 2 Samuel 14:2
+
+*Please act like a mourner* (*hiṯʾabbəlî-nāʾ*), *and put on mourning clothing … and don't anoint yourself with oil, but be
+as a woman who has mourned a long time for the dead* (14:2). The rite of mourning is used as a disguise: Joab has a
+woman wear the garments and the unanointed face that tell a king she is grieving. The verb is the one used of David
+himself, *David mourned (wayyiṯʾabbēl) for his son every day* (13:37); not anointing is the reverse of David's own
+return from mourning, when he *washed, and anointed himself* (12:20). Her story is of a dead son, *water spilled on the
+ground, which can't be gathered up again* (14:14). See [[The Wise Woman of Tekoa]] and
+[[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]]. Source: stored WEB 2 Samuel 12:20;
+13:37; 14:2, 14. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:2; *act like a mourner*; mourning as a disguise.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:31, 36–39; torn garments; *wept very bitterly*; *mourned for his son every
   day*; *comforted concerning Amnon*.
 - [[Amnon and Tamar]] — 2 Samuel 13:19; ashes, the torn *kəṯōneṯ passîm*, the hand on the head, the cry.

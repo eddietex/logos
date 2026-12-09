@@ -575,7 +575,17 @@ gives the claim to the king; the city keeps its name (17:27). See [[The Capture 
 Source: stored WEB Numbers 32:41–42; Deuteronomy 28:10; Judges 18:29; 2 Samuel 5:9; 6:2; 12:28; 17:27. WEB Jeremiah
 7:10; Amos 9:12 checked at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *Neither name nor remainder* — 2 Samuel 14:7
+
+If the clan kills her last son, the woman of Tekoa says, they *would quench my coal which is left, and would leave to my
+husband neither name nor remainder (šēm ûšəʾērîṯ) on the surface of the earth* (14:7). It is the concern of the levirate
+law, *that his name not be blotted out of Israel* (Deuteronomy 25:6), and of Boaz, *to raise up the name of the dead on
+his inheritance* (Ruth 4:5, 10). Isaiah's *name and remnant* (14:22, WEB checked) is the closest phrase. The story is
+fiction; the fear of a line ending is the argument. See [[The Wise Woman of Tekoa]]. Source: stored WEB Deuteronomy 25:6;
+Ruth 4:5, 10; 2 Samuel 14:7. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:7; *neither name nor remainder on the surface of the earth*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:28; *lest I take the city, and it be called by my name*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; the first son unnamed; *Solomon*; *Jedidiah, for Yahweh's sake*.
 - [[David's Victories and Officials]] — 2 Samuel 8:13; *David made a name*; the promise of 7:9 with David as subject.

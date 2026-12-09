@@ -533,7 +533,16 @@ that *Absalom has slain all the king's sons* (13:30) imagines Abimelech's crime,
 not yet ingested). See [[Absalom Kills Amnon]]. Source: stored WEB Genesis 4:8; 34:25; Judges 9:5; 2 Samuel 3:2–5;
 13:23–39; 14:6.
 
+### Two sons in the field — 2 Samuel 14:6–7
+
+The woman of Tekoa's invented sons *fought together in the field, and there was no one to part them, but the one struck
+the other, and killed him* (14:6): Cain and Abel told again, as a case for the king (Genesis 4:8). The clan wants the
+killer *for the life of his brother* (*bənep̄eš ʾāḥîw*, 14:7). The story stands for Absalom and Amnon, and nobody in the
+pericope names Amnon. See [[The Wise Woman of Tekoa]] and [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]].
+Source: stored WEB Genesis 4:8; 2 Samuel 14:6–7. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:6–7; *two sons … fought together in the field*; *for the life of his brother*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *Amnon my brother*; the full brother kills the half-brother; *all the
   king's sons* reported dead.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *my sister*, *my brother*; *He is your brother*; the full brother's hatred.

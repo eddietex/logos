@@ -31892,3 +31892,64 @@ morphhb), files `Gen` through `2Kgs`, `1Chr`, `Ruth`, `Job`, `Eccl`, `Jer`, `Eze
 downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the
 readings of *śûmâ*; the Greek plus at 13:34; the Greek and Qumran *spirit* at 13:39; the site of Baal Hazor and the town
 Ephraim; Esther 1:10; the twenty-two years of Jacob's mourning computed from Genesis ages.
+
+## [2026-12-09] ingest | 2 Samuel 14.1-24 — The Wise Woman of Tekoa
+
+Unattended run (`/ingest auto`). Created [[The Wise Woman of Tekoa]] (2 Samuel 14:1–24): Joab *perceived that the
+king's heart was toward Absalom*; the wise woman brought from Tekoa, dressed as a mourner, *Joab put the words in her
+mouth*; *Help, O king! … What ails you?*; the widow's two sons who *fought together in the field*; the clan, *destroy the
+heir also*, *quench my coal which is left*, *neither name nor remainder*; *may the iniquity be on me*; *the avenger of
+blood*; the oath *not one hair of your son shall fall*; *the king does not bring home again his banished one*; *we must
+die, and are like water spilled on the ground*; *as an angel of God … to discern good and bad*; *Is the hand of Joab
+with you in all this?*; *to change the face of the matter*; Absalom brought from Geshur; *let him not see my face*. New
+person [[The Woman of Tekoa]]; new place [[Tekoa]]. New connections
+[[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]] (allusion),
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]],
+[[On Me Be the Iniquity - 1 Samuel 25.24 and 2 Samuel 14.9]],
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]], and
+[[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]] (verbal parallels). Revised: book
+page [[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[Joab]], [[Absalom]],
+[[David]], [[Zeruiah]], and [[Cain]]; places [[Geshur]] and [[Jerusalem]]; themes [[Wisdom]], [[Parables]],
+[[Deception]], [[Mourning and Lament]], [[Vengeance]], [[Brotherhood]], [[Guilt and Conscience]], [[Oaths and Vows]],
+[[Mediation and Advocacy]], [[Life and Death]], [[Names and Naming]], [[Redemption]], [[Seeing and Being Seen]], and
+[[The Poor and the Vulnerable]]; connections
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]],
+[[You Are the Man - Parables That Make the Hearer Judge]], [[The Redeemer and the Avenger of Blood]],
+[[The Light of the King's Face - Proverbs 16.15 and Job 29.23-25]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]] (new sections);
+*not yet ingested* references replaced with links on
+[[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]],
+[[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]], [[Absalom Kills Amnon]],
+[[The Death of Bathsheba's Child]], [[Nathan's Parable]], [[The Philistines Send David Away]], [[Saul's Rash Oath]],
+and [[David Spares Saul at En Gedi]]; cross-references added on [[Cain and Abel]], [[The Second Journey]],
+[[Moses Flees to Midian]], [[Locusts and Darkness]], [[The Levitical Cities and the Cities of Refuge]],
+[[Justice, Family Duty, Honest Weights, and Amalek]], [[The Sin of Achan]], [[Yahweh Calls Samuel]],
+[[David, Nabal, and Abigail]], and [[Abner Comes Over to David]]. Also updated `wiki/books/index.md` (26 / 43), People
+Index A-E (three revised), F-M (one revised), N-Z (one new, one revised), `wiki/places/index.md` (one new, two
+revised), `wiki/themes/index.md` (fourteen revised), Connections Index A-C (one revised), D-H (one new), I-N (one new,
+three revised), O-S (one new, two revised), T-Z (two new, two revised), and `wiki/index.md`. Frontmatter totals: 559
+passages, 470 people, 655 places, 88 themes, 1092 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 14:1–24 and title stand; 14:25 turns to a description of Absalom and begins the two
+years that end in the kiss (14:33). The woman's person page is [[The Woman of Tekoa]], the text's own *the woman of
+Tekoa* (14:4, 9), rather than a title identical to the passage's; the precedent is [[The Woman of Thebez]]; filed under
+W. No pages for the fictional clan, sons, or avenger of her story, nor yet for Ira son of Ikkesh, Ashhur *father of
+Tekoa*, or Amos (person), all named on [[Tekoa]] until their passages are ingested. [[God]] is listed under people: he
+is invoked by name in the oath and the woman's argument (14:11, 14, 17). Cain gets a connection, not a person-page
+section, since he is not named in 2 Samuel 14; the woman's story is read as an allusion to Genesis 4, recorded as such
+(*subtype: allusion*) because the shared vocabulary is the setting and *hārāḡ*, not a quoted phrase.
+
+Recorded, not resolved: *ʿal* in 14:1 (*toward* or *against*), tied to 13:39; Joab's motive; whether the woman knew whose
+case she argued; how the king saw Joab's hand; the reading of *wəlōʾ-yiśśāʾ ʾĕlōhîm nep̄eš* (14:14); whose theology the
+banished-one principle is; *ʾiš* for *yēš* (14:19); Ketiv and Qere at 14:7, 11, 22. No contradiction between pages
+surfaced.
+
+Sources: 2 Samuel 14:1–24 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Ruth, 1 and 2 Samuel, Proverbs). 2 Kings 6:26–30; 1 Kings
+1:16, 52; 3:9; Amos 1:1; 2 Chronicles 11:5–6; 20:20; 1 Chronicles 2:24; Jeremiah 6:1; 38:14; Ezekiel 34:4, 16; Psalm
+20:9; Isaiah 14:22; 56:8 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, and
+`Amos`, downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the
+pages: the site of Tekoa and the etymology of its name; other readings of 14:14; Micah 6:10; 1 Kings 1:11–14; 1 Kings
+2:25.

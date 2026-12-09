@@ -495,7 +495,15 @@ of a different verb (1 Samuel 14:47). See [[David's Victories and Officials]] an
 [[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### *The avenger of blood* — 2 Samuel 14:11
+
+*Gōʾēl haddām*, the kinsman-redeemer in his role as avenger, appears once in Samuel, in the woman of Tekoa's plea:
+*Please let the king remember Yahweh your God, that the avenger of blood destroy not any more* (14:11). Here the *gōʾēl*
+is the danger, and the king's oath is the protection. See [[The Wise Woman of Tekoa]] and
+[[The Redeemer and the Avenger of Blood]]. Source: stored WEB 2 Samuel 14:11. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
 - [[David's Victories and Officials]] — 2 Samuel 8:6, 14; *Yahweh gave victory* (*yōšaʿ*) *to David wherever he went*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom God went to redeem to himself for a people … out of Egypt*.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *Yahweh worked a great victory for all Israel*, *tǝšûʿâ*.

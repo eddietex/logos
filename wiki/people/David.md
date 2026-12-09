@@ -985,7 +985,26 @@ crime or Absalom's. See [[Absalom Kills Amnon]],
 Source: stored WEB Genesis 37:34–35; 38:12; 2 Samuel 12:16; 13:7, 23–39. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
 
+### *Let him not see my face* — 2 Samuel 14:1–24
+
+The king is the judge of a case that is not real. A woman from [[Tekoa]], dressed as a mourner by [[Joab]], tells him that
+one of her two sons killed the other in the field and that her clan wants the survivor's life (14:4–7). He answers three
+times, each time more firmly: *I will give a command concerning you*; *Whoever says anything to you, bring him to me*;
+and, when she asks him to *remember Yahweh your God*, the oath *As Yahweh lives, not one hair of your son shall fall to
+the earth* (14:8–11). It is Nathan's method again, a story turned on the hearer (12:1–7), but this time the verdict is a
+pardon. She tells him he is *as one who is guilty* for not bringing home *his banished one* (14:13). He sees the plan,
+*Is the hand of Joab with you in all this?* (14:19), and is twice called *as an angel of God* in discernment (14:17, 20),
+and he grants the request anyway (14:21). Then he limits it: *Let him return to his own house, but let him not see my
+face* (14:24). Whether his *heart was toward* Absalom or against him (14:1), the pericope shows him doing both. See
+[[The Wise Woman of Tekoa]], [[You Are the Man - Parables That Make the Hearer Judge]],
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]], and
+[[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]].
+
+Source: stored WEB 2 Samuel 12:1–7; 14:1–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 14:1–24 — hears the woman of Tekoa's case; swears *not one hair of your son shall fall*; sees Joab's hand;
+  has Absalom brought back but refuses to see his face.
 - 2 Samuel 13:23–39 — declines Absalom's invitation and blesses him; lets Amnon go; tears his garments at the report
   that all his sons are dead; weeps; *mourned for his son every day*; *comforted concerning Amnon*; *longed to go out to
   Absalom*. [[Absalom Kills Amnon]]
@@ -1121,6 +1140,8 @@ Source: stored WEB Genesis 37:34–35; 38:12; 2 Samuel 12:16; 13:7, 23–39. Heb
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–24; the widow's case; *As Yahweh lives*; *Is the hand of Joab with you?*;
+  *let him not see my face*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:24–39; *Why should he go with you?*; tears his garments; *mourned for his son
   every day*; *comforted concerning Amnon*.
 - [[Amnon and Tamar]] — 2 Samuel 13:6–7, 21; visits Amnon; *David sent home to Tamar*; *he was very angry*.
@@ -1297,6 +1318,7 @@ Source: stored WEB Genesis 37:34–35; 38:12; 2 Samuel 12:16; 13:7, 23–39. Heb
   kingdom to David and comes to him at Hebron (2 Samuel 2:8–9; 3:6–21)
 - [[Mephibosheth (son of Jonathan)]] — Jonathan's son, whom he seats at his table (2 Samuel 9:1–13)
 - [[Ziba]] — Saul's servant, whom he sets over Saul's land for Mephibosheth (2 Samuel 9:2–11)
+- [[The Woman of Tekoa]] — the wise woman who pleads Joab's case for Absalom (14:2–20)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise; borders, tribute, and a court

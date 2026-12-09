@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### Home, but not at court — 2 Samuel 14:4–24
+
+Not named until 14:23, but the king's court is where the woman of [[Tekoa]] pleads (14:4–20). Joab brings Absalom *to
+Jerusalem* (14:23), and the king confines him to *his own house*: *let him not see my face* (14:24). For two years
+Absalom lives in the city without access to the king (14:28, stored WEB). See [[The Wise Woman of Tekoa]]. Source:
+stored WEB 2 Samuel 14:4–28.
+
 ### The king hears, and the king's sons return — 2 Samuel 13:30–36
 
 Not named, but the king is at home when *the news came to David* from Baal Hazor that *Absalom has slain all the king's
@@ -225,6 +232,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:23–24; Absalom brought there and kept from the king's face.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:30–36; not named; the king hears the false report; the watchman; the sons
   return.
 - [[Amnon and Tamar]] — 2 Samuel 13:7–20; not named; Amnon's house and Absalom's house.
@@ -298,3 +306,5 @@ identified. Source: stored WEB Song 7:10–8:4.
 - Amnon forces Tamar in his house; she lives desolate in Absalom's — 2 Samuel 13:1–22, [[Amnon and Tamar]]
 - The report that all the king's sons are dead; the king tears his garments; the sons return weeping — 2 Samuel
   13:30–36, [[Absalom Kills Amnon]]
+- Absalom brought back to Jerusalem and kept in his own house, not seeing the king's face — 2 Samuel 14:23–24,
+  [[The Wise Woman of Tekoa]]

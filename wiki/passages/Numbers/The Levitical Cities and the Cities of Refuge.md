@@ -96,6 +96,7 @@ None of the forty-eight cities is named here.
 - [[Whoever Sheds Man's Blood]]
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:8; *kipper* asked for the people when the shedder of the blood (35:33)
   cannot be found.
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:7, 11; *the avenger of blood* stopped by the king's oath
 
 ## Notes
 

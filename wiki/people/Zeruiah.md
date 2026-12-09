@@ -12,6 +12,12 @@ in Samuel or Chronicles, yet her name becomes one of the most frequent matronymi
 repeatedly identified as *the sons of Zeruiah* rather than by their father's name, which Scripture never records — even
 when Asahel is buried *in the tomb of his father, which was in Bethlehem* (2 Samuel 2:32).
 
+### *Joab the son of Zeruiah perceived* — 2 Samuel 14:1
+
+Named again in her son's patronymic as the pericope of the wise woman of Tekoa opens: *Now Joab the son of Zeruiah
+perceived that the king's heart was toward Absalom* (14:1). See [[The Wise Woman of Tekoa]]. Source: stored WEB 2 Samuel
+14:1.
+
 ### *Too hard for me* — 2 Samuel 3:39
 
 The first time David speaks her name, it is of her sons, after Joab and Abishai have killed Abner: *I am weak today,
@@ -47,8 +53,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named as the mother of Joab and *the three sons of Zeruiah* — Joab, Abishai, and Asahel — at the battle of Gibeon;
   Asahel buried in his unnamed father's tomb at Bethlehem — 2 Samuel 2:13, 18, 32.
 - Named in David's complaint after Abner's murder, *the sons of Zeruiah are too hard for me* — 2 Samuel 3:39.
+- Named as Joab's mother when he perceives the king's heart toward Absalom — 2 Samuel 14:1.
 
 ## Appears in
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:1; not present; *Joab the son of Zeruiah*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; not present; *Joab the son of Zeruiah was over the army*.
 - [[Joab Murders Abner]] — 2 Samuel 3:39; not present; *These men, the sons of Zeruiah are too hard for me*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 18; not present; *Joab the son of Zeruiah* and *the three sons

@@ -7,6 +7,12 @@ tags: [place]
 
 ## Overview
 
+### Joab fetches Absalom — 2 Samuel 14:23
+
+*So Joab arose and went to Geshur, and brought Absalom to Jerusalem* (14:23). After three years there (13:38), [[Absalom]]
+is brought back by [[Joab]] himself, the man whose hired speaker persuaded the king. See [[The Wise Woman of Tekoa]].
+Source: stored WEB 2 Samuel 13:38; 14:23.
+
 ### Absalom's refuge — 2 Samuel 13:37–38
 
 *But Absalom fled, and went to Talmai the son of Ammihur, king of Geshur … So Absalom fled, and went to Geshur, and was
@@ -53,6 +59,7 @@ The land of the Geshurites, named as a border of Og's kingdom of Bashan (Joshua 
 Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:23; Joab goes there and brings Absalom back.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:37–38; Absalom flees to Talmai and stays three years.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Talmai king of Geshur*, father of Absalom's mother.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; southern [[The Geshurites]] raided by David toward Shur and
@@ -66,5 +73,6 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 - [[The Ashurites]] — *Geshur* is the Syriac and Vulgate reading of 2 Samuel 2:9 (recalled, not checked)
 
 ## Events here
+- Joab comes and brings Absalom back to Jerusalem (2 Samuel 14:23; [[The Wise Woman of Tekoa]]).
 - Absalom flees here to his grandfather and stays three years (2 Samuel 13:37–38).
 - Named as the edge of Og's realm (Joshua 12:5); never conquered (13:13).

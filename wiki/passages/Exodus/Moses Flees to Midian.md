@@ -470,6 +470,8 @@ pattern of [[Joseph]] before him, and the New Testament reads it forward. See
 - Acts 7:23–30, 35 — Stephen's retelling
 - Hebrews 11:24–27 — *"not fearing the wrath of the king"*
 - [[Othniel the First Judge]] — Judges 3:9; Israel *cried*, the verb of 2:23.
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:6; *niṣṣâ*, brothers fighting; see
+  [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]
 
 ## Notes
 

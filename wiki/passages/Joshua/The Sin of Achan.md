@@ -90,6 +90,7 @@ Yahweh turns from his anger; the place is called *The valley of Achor* — *trou
 - [[The Lot Is Cast into the Lap - Proverbs 16.33 and the Casting of Lots]]
 - [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]]
 - [[Not a Thread nor a Sandal Strap]]
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:18; *Please don't hide anything from me*
 
 ## Notes
 

@@ -255,6 +255,7 @@ burning here will itself become an example of judgment (Jeremiah 7:12, cited by 
 - Judges 20:1 — *from Dan even to Beersheba*
 - Ruth 1:17 — *May Yahweh do so to me, and more also*
 - Acts 3:24 — *all the prophets from Samuel*
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:18; *Please don't hide anything from me*
 
 ## Notes
 

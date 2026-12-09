@@ -901,7 +901,22 @@ its people, accurate and morally unmarked; the narrator does not say whether he 
 person in the book is the woman of Tekoa, brought by Joab (14:2, stored WEB; not yet ingested). See
 [[Absalom Kills Amnon]] and [[Jonadab (son of Shimeah)]]. Source: stored WEB 2 Samuel 13:3, 32–35; 14:2.
 
+### *A wise woman* — 2 Samuel 14:2, 17, 20
+
+The next wise person in the book after Jonadab is *a wise woman* (*ʾiššâ ḥăḵāmâ*) whom Joab brings from Tekoa (14:2). Her
+wisdom is a performance: Joab *put the words in her mouth* (14:3), and her skill is in delivering them, refusing the
+king's first answers until he swears, turning the verdict on him, and recovering when he catches Joab's hand (14:8–20).
+She returns the word to the king: *My lord is wise, according to the wisdom of an angel of God, to know all things that
+are in the earth* (14:20), after calling him able *to discern good and bad* (14:17), the knowledge of Eden (Genesis 3:5)
+and of Solomon's request (1 Kings 3:9, WEB checked). The phrase *ʾiššâ ḥăḵāmâ* recurs in the WLC files checked only at
+20:16, the woman of Abel who bargains with Joab for her city (stored WEB; not yet ingested). In 2 Samuel wisdom so far is
+a skill the court uses on the king, and the king is praised for wisdom at the moment he is being managed. See
+[[The Wise Woman of Tekoa]] and [[The Woman of Tekoa]]. Source: stored WEB Genesis 3:5; 2 Samuel 14:2–20; 20:16. Hebrew
+WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:2, 17, 20; *a wise woman*; *My lord is wise, according to the wisdom of an
+  angel of God*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:32–35; Jonadab knows: *It is as your servant said*.
 - [[Amnon and Tamar]] — 2 Samuel 13:3; *Jonadab was a very subtle (wise) man*; wisdom as a plan for access.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 23–37; Abigail *good of understanding* (*ṭôḇaṯ śeḵel*); *Blessed is

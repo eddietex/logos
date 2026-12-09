@@ -79,7 +79,7 @@ recalled). Horesh is the last time the two men meet.
 was *lōʾ-ṯaḵrîṯ*, *you shall not cut off* your kindness (20:15); Saul's is *ʾim-takrîṯ ʾeṯ-zarʿî*, *that you will not
 cut off my offspring* (24:21, WLC 24:22), the verb with which David had *cut off* the skirt of Saul's robe in the same
 chapter (24:4–5, 11). Saul also asks that David *not destroy my name out of my father's house*, *tašmîḏ ʾeṯ-šəmî*
-(WLC), the concern for a surviving name that the woman of Tekoa will voice (2 Samuel 14:7, WEB checked). The form of
+(WLC), the concern for a surviving name that the woman of Tekoa will voice (2 Samuel 14:7; [[The Wise Woman of Tekoa]]). The form of
 the request, *And now, swear to me by Yahweh*, is Abimelech's to Abraham and Rahab's to the spies; see
 [[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]]. The oath David swears has no recorded terms beyond
 Saul's (24:22). The tension with 2 Samuel 21 noted above stands: there, the oath named is Jonathan's (21:7, WEB checked

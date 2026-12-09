@@ -578,7 +578,18 @@ sight* (13:6); she *made cakes in his sight* (13:8). *Ləʿênay*, *before my ey
 phrase follows Nathan's sentence, *I will take your wives before your eyes (ləʿênêḵā)* (12:11). See [[Amnon and Tamar]].
 Source: stored WEB 2 Samuel 12:11; 13:5–8. Hebrew WLC, 2026-12-09.
 
+### *Let him not see my face* — 2 Samuel 14:20, 24
+
+Joab's plan is *to change the face (pənê) of the matter* (14:20); it ends with the face of the king withheld. *Let him
+return to his own house, but let him not see my face. So Absalom returned to his own house, and didn't see the king's
+face* (14:24). Joseph's *You shall not see my face, unless your brother is with you* (Genesis 43:3) and Pharaoh's *in the
+day you see my face you shall die* (Exodus 10:28) are the earlier refusals; David's has no condition. Cain feared to be
+*hidden from your face* (Genesis 4:14). See [[The Wise Woman of Tekoa]] and
+[[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]]. Source: stored WEB Genesis 4:14;
+43:3; Exodus 10:28; 2 Samuel 14:20, 24. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:24; *let him not see my face*.
 - [[Amnon and Tamar]] — 2 Samuel 13:5–8; *in my sight, that I may see it*; Amnon watches Tamar bake.
 - [[Nathan's Parable]] — 2 Samuel 12:9–12; *before your eyes … in the sight of this sun*.
 - [[David and Bathsheba]] — 2 Samuel 11:2, 25, 27; seen from the roof; *evil in the eyes of Yahweh*.

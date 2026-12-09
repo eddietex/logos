@@ -20,7 +20,7 @@ tags: [connection]
 - [[The Arrows of the Almighty]] — **Job 7:9–10** — *he who goes down to Sheol shall come up no more. He shall return
   no more to his house*
 - [[There Is No Umpire Between Us]] — **Job 10:21** — *before I go where I shall not return from*
-- **2 Samuel 14:14** *(not yet ingested; stored WEB)* — *For we must die, and are like water spilled on the ground,
+- [[The Wise Woman of Tekoa]] — **2 Samuel 14:14** — *For we must die, and are like water spilled on the ground,
   which can't be gathered up again*
 
 ## Analysis

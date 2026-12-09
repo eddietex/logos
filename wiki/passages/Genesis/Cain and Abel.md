@@ -198,6 +198,8 @@ the garden.
   24:7–8, Hebrews 12:24, and Revelation 6:9–10.
 - [[Miserable Comforters and the Witness in Heaven]] — Job 16:18's use of this passage's most
   durable image.
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:6–7, 14, 24; two brothers in the field, told to David as a case; see
+  [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]
 
 ## Notes
 

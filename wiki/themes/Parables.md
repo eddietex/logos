@@ -48,7 +48,18 @@ and leaves the lamb, the poor man, and the traveler undecoded. The woman of Teko
 WEB). See [[Nathan's Parable]] and [[You Are the Man - Parables That Make the Hearer Judge]]. Source: stored WEB 2
 Samuel 12:1–7; 14:4–13.
 
+### Two sons in the field — 2 Samuel 14:4–13
+
+Joab uses Nathan's form for the opposite purpose. A woman tells the king of her two sons, one of whom killed the other
+(14:6–7); the king gives a verdict on oath, *not one hair of your son shall fall* (14:11); she then applies it: *the
+king is as one who is guilty, in that the king does not bring home again his banished one* (14:13). Unlike Nathan's
+story, this one is presented as a real case brought for judgment, not as a story told to the king, and it is not called
+a *māšāl*. It is built on Cain and Abel and alters the facts of Absalom's crime. See [[The Wise Woman of Tekoa]],
+[[You Are the Man - Parables That Make the Hearer Judge]], and
+[[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]. Source: stored WEB 2 Samuel 12:1–7; 14:1–20.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:4–13; the widow's two sons; the oath; *his banished one*.
 - [[Nathan's Parable]] — 2 Samuel 12:1–7; the rich man, the poor man's lamb, and *You are the man*.
 - [[Jotham's Fable]] — Judges 9:7–21; the trees, the bramble, and the fire.
 

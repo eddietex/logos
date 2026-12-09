@@ -82,6 +82,12 @@ an otherwise unreported method of execution.
 See [[Wine Is a Mocker]]. Sources: stored WEB Proverbs 20 and the local comparisons documented on that
 passage page; no new source-language claim.
 
+**2 Samuel 14:24.** The narrative counterpart: *Let him return to his own house, but let him not see my face. So Absalom
+returned to his own house, and didn't see the king's face* (14:24). Absalom is pardoned and denied the face, and the
+next pericope counts it, *two full years* (14:28). See [[The Wise Woman of Tekoa]] and
+[[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]]. Source: stored WEB 2 Samuel 14:24,
+28.
+
 ## Significance
 
 The connection joins [[Kingship and Empire]] to [[Light and Darkness]] and to the rain of

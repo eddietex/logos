@@ -16,7 +16,7 @@ tags: [connection]
   Pharaoh* (*wayḡallaḥ wayḥallēp̄ śimlōṯāw*)
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — **Genesis 35:2** — *Put away the foreign gods that are among
   you, purify yourselves, and change your garments* (*wəhaḥălîp̄û śimlōṯêḵem*)
-- **2 Samuel 14:2** *(not yet ingested; stored WEB)* — Joab to the woman of Tekoa: *Please act like a mourner, and put
+- [[The Wise Woman of Tekoa]] — **2 Samuel 14:2** — Joab to the woman of Tekoa: *Please act like a mourner, and put
   on mourning clothing, please, and don't anoint yourself with oil* (*wəʾal-tāsûḵî šemen*)
 - **Deuteronomy 28:40** — *you won't anoint yourself with the oil* (*lōʾ ṯāsûḵ*), among the covenant curses
 

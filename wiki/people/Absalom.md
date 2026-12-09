@@ -64,6 +64,24 @@ or ceasing to go out against him; the Hebrew allows both (13:39). See [[Absalom 
 
 Source: stored WEB Joshua 1:9; 2 Samuel 2:7; 13:23–39. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *His banished one* — 2 Samuel 14:1–24
+
+He is absent from the whole pericope until the last two verses, and is argued over by others. Joab *perceived that the
+king's heart was toward (ʿal) Absalom* (14:1), a preposition that can also mean *against*. The woman of Tekoa's story
+casts him as a widow's only son who killed his brother in a fight, and the king, having sworn *not one hair of your son
+shall fall*, is told that he does not *bring home again his banished one* (*niddəḥô*, 14:13). The story is gentler than
+the facts: Absalom planned for two years and killed Amnon at a feast (13:23–29), the kind of killing the law of refuge
+does not cover (Numbers 35:20–21). The king sends Joab: *bring the young man (hannaʿar) Absalom back* (14:21), the name
+David will use for him to the end (18:5, 29, 32, stored WEB). Joab brings him from [[Geshur]] to [[Jerusalem]], and the
+king's terms are *Let him return to his own house, but let him not see my face. So Absalom returned to his own house, and
+didn't see the king's face* (14:24). No one asks anything of him: no confession, no judgment, no word about Amnon or
+Tamar. See [[The Wise Woman of Tekoa]],
+[[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]], and
+[[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]].
+
+Source: stored WEB Numbers 35:20–21; 2 Samuel 13:23–29; 14:1–24; 18:5, 29, 32. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -73,8 +91,12 @@ Source: stored WEB Joshua 1:9; 2 Samuel 2:7; 13:23–39. Hebrew WLC (OpenScriptu
 - Has Amnon killed at his sheep-shearing; flees to Talmai at Geshur for three years — 2 Samuel 13:23–39,
   [[Absalom Kills Amnon]].
 - Revolts at Hebron; dies in the oak — 2 Samuel 15–18 *(not yet ingested)*.
+- Brought back from Geshur by Joab after the wise woman of Tekoa's plea; lives in his own house in Jerusalem and does
+  not see the king's face — 2 Samuel 14:1–24, [[The Wise Woman of Tekoa]].
 
 ## Appears in
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:1, 13, 21–24; *his banished one*; *the young man Absalom*; brought home and
+  *didn't see the king's face*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; the shearing at Baal Hazor; *Haven't I commanded you?*; Amnon killed;
   *Absalom fled* to Geshur.
 - [[Amnon and Tamar]] — 2 Samuel 13:1, 4, 20–22; *a beautiful sister*; *hold your peace, my sister*; *Absalom hated
@@ -94,6 +116,8 @@ Source: stored WEB Joshua 1:9; 2 Samuel 2:7; 13:23–39. Hebrew WLC (OpenScriptu
 - [[Jonadab (son of Shimeah)]] — his cousin, who knows his intent (13:32)
 - [[Adonijah]] — born after him (1 Kings 1:6)
 - [[Chileab]], [[Shephatiah (son of David)]], [[Ithream]] — his half-brothers born at Hebron
+- [[Joab]] — who arranges his return and fetches him from Geshur (14:1–23)
+- [[The Woman of Tekoa]] — who pleads for his return in a story (14:2–20)
 
 ## Themes associated
 - [[Kingship and Empire]]

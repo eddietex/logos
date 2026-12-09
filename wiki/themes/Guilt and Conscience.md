@@ -280,7 +280,18 @@ him* for a corner of cloth (1 Samuel 24:5); after Uriah his conscience needed a 
 [[Nathan's Parable]] and [[You Are the Man - Parables That Make the Hearer Judge]]. Source: stored WEB 1 Samuel 24:5;
 2 Samuel 12:5–13.
 
+### *May the iniquity be on me* and *as one who is guilty* — 2 Samuel 14:9, 13
+
+The woman of Tekoa offers to carry the guilt of sparing a killer: *may the iniquity be on me, and on my father's house;
+and may the king and his throne be guiltless* (*nāqî*, 14:9), the words of Abigail, *On me, my lord, on me be the blame!*
+(1 Samuel 25:24), and of David's *I and my kingdom are guiltless* after Abner's murder (3:28). Then she turns guilt on the
+king: by his own verdict, he is *as one who is guilty* (*kəʾāšēm*) for not bringing home his banished son (14:13). Guilt
+is the lever both times, first offered away and then applied. See [[The Wise Woman of Tekoa]] and
+[[On Me Be the Iniquity - 1 Samuel 25.24 and 2 Samuel 14.9]]. Source: stored WEB 1 Samuel 25:24; 2 Samuel 3:28; 14:9,
+13. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:9, 13; *may the iniquity be on me*; *the king is as one who is guilty*.
 - [[Nathan's Parable]] — 2 Samuel 12:5–7, 13; the verdict given on himself; *I have sinned against Yahweh*.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:24, 31; *On me, my lord, on me be the blame!*; *no grief to you, nor
   offense of heart*.

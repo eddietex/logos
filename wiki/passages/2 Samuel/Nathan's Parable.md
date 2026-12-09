@@ -360,7 +360,7 @@ not remove the sword, the wives, or the child. Chapters 13–18 and 1 Kings 2 wi
 - [[The Death of Bathsheba's Child]] (2 Samuel 12:15b–25) — the child struck and dead; Solomon born
 - [[Absalom Kills Amnon]] (2 Samuel 13:28–29) — Amnon killed at Absalom's command, the sword's first son of David
 - 2 Samuel 16:21–22; 18:14–15 *(not yet ingested; stored WEB)* — the concubines, Absalom
-- 2 Samuel 14:1–20 *(not yet ingested; stored WEB)* — the wise woman of Tekoa's case
+- [[The Wise Woman of Tekoa]] (2 Samuel 14:1–20) — the wise woman of Tekoa's case, the same form for a pardon
 - 2 Samuel 24:10, 17 *(not yet ingested; stored WEB)* — *I have sinned greatly*; *put away … the iniquity*
 - Psalm 51:4 — *Against you, and you only, I have sinned, and done that which is evil in your sight* (WEB checked at
   bible-api.com; not yet ingested)

@@ -406,6 +406,22 @@ concerning Amnon* and *longed to go out to Absalom*, a sentence that can also me
 [[Haven't I Commanded You - Joshua 1.9, 2 Samuel 2.7, and 2 Samuel 13.28]], and
 [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]].
 
+[[The Wise Woman of Tekoa]] (14:1–24) brings Absalom home by Nathan's method. Joab, who *perceived that the king's
+heart was toward Absalom* (or against him; *ʿal* allows both), brings *a wise woman* from [[Tekoa]], dresses her as a
+mourner, and *put the words in her mouth* (14:1–3). She tells the king of two sons who *fought together in the field*
+until one killed the other, Cain and Abel told as a case, and of a clan that would kill the survivor and *quench my coal
+which is left* (14:4–7). She will not accept a promise, offers to carry the iniquity herself as Abigail did, and asks for
+an oath until the king swears *As Yahweh lives, not one hair of your son shall fall to the earth*, the people's oath for
+Jonathan (14:8–11; 1 Samuel 14:45). Then she turns it: *the king does not bring home again his banished one*; *we must
+die, and are like water spilled on the ground*, and God *devises means, that he who is banished not be an outcast from
+him* (14:13–14). The king sees it, *Is the hand of Joab with you in all this?*, and grants it anyway; Joab brings
+Absalom from Geshur, and the king's terms are Joseph's and Pharaoh's words without a condition: *let him not see my
+face* (14:19–24). See [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]],
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]],
+[[On Me Be the Iniquity - 1 Samuel 25.24 and 2 Samuel 14.9]],
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]], and
+[[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -450,7 +466,7 @@ merge, or reorder them freely.
 - [x] [[The Capture of Rabbah]] — 2 Samuel 12:26–31
 - [x] [[Amnon and Tamar]] — 2 Samuel 13:1–22
 - [x] [[Absalom Kills Amnon]] — 2 Samuel 13:23–39
-- [ ] The Wise Woman of Tekoa — 2 Samuel 14:1–24
+- [x] [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–24
 - [ ] Absalom Returns to the King — 2 Samuel 14:25–33
 - [ ] Absalom's Conspiracy — 2 Samuel 15:1–12
 - [ ] David Flees Jerusalem — 2 Samuel 15:13–37
@@ -576,6 +592,9 @@ merge, or reorder them freely.
 - [[Birthright and the Firstborn]] — the firstborn killed by the third son (13:28–29)
 - [[Judgment]] — the sword's first son of David (13:29)
 - [[Life and Death]] — *comforted concerning Amnon, since he was dead* (13:39)
+- [[Parables]] — the widow's two sons, a story brought to the king as a case and turned on him (14:4–13)
+- [[Wisdom]] — *a wise woman* from Tekoa; *My lord is wise, according to the wisdom of an angel of God* (14:2, 20)
+- [[Seeing and Being Seen]] — *let him not see my face* (14:24)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -629,6 +648,9 @@ merge, or reorder them freely.
 - [[Jonadab (son of Shimeah)]] — Amnon's cousin, *a very subtle man* (13:3–5); *Amnon only is dead* (13:32–35)
 - [[Absalom]] — kills Amnon at his shearing and flees to Geshur (13:23–38)
 - [[Talmai (king of Geshur)]] — *the son of Ammihur*, Absalom's refuge for three years (13:37–38)
+- [[Joab]] — perceives the king's heart, writes the woman's words, and brings Absalom from Geshur (14:1–3, 19–23)
+- [[The Woman of Tekoa]] — *a wise woman*; pleads Joab's case for Absalom as a widow's (14:2–20)
+- [[Absalom]] — *his banished one*; brought home and kept from the king's face (14:13, 21–24)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -675,3 +697,6 @@ merge, or reorder them freely.
   (13:7–20)
 - [[Baal Hazor]] — *beside Ephraim*; Absalom's shearing, where Amnon is killed (13:23–29)
 - [[Geshur]] — Absalom's refuge for three years (13:37–38)
+- [[Tekoa]] — whence Joab brings the wise woman (14:2)
+- [[Geshur]] — whence Joab brings Absalom (14:23)
+- [[Jerusalem]] — Absalom in his own house, not seeing the king's face (14:23–24)

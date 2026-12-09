@@ -359,7 +359,20 @@ man. The law gives no blood-avenger for rape, and the king who could have judged
 refuge. See [[Absalom Kills Amnon]] and [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]]. Source: stored WEB
 Genesis 34:25; Numbers 35; 2 Samuel 13:21–39; Hebrew WLC, 2026-12-09.
 
+### *The avenger of blood* — 2 Samuel 14:7, 11
+
+The woman of Tekoa's clan demands her surviving son, *that we may kill him for the life of his brother whom he killed*
+(14:7), and she asks the king to stop *the avenger of blood* (*gōʾēl haddām*, 14:11), the only use of the title in
+Samuel. The refuge law limits the avenger only for one who killed without hostility or lying in wait (Numbers 35:20–25);
+the story's brothers *fought* with *no one to part them* (14:6), which puts the case near that line. Absalom's real
+killing was planned (13:23–29). The king's oath sets the avenger aside, and with it the question the law would have
+asked. Cain's protection is the precedent: *whoever slays Cain, vengeance will be taken on him sevenfold* (Genesis
+4:15). See [[The Wise Woman of Tekoa]], [[The Redeemer and the Avenger of Blood]], and
+[[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]. Source: stored WEB Genesis 4:15; Numbers 35:20–25;
+2 Samuel 13:23–29; 14:6–11. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Wise Woman of Tekoa]] — 2 Samuel 14:7, 11; the clan's demand; *the avenger of blood* stopped by the king's oath.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *determined from the day that he forced his sister Tamar*; the brother
   kills the brother at a feast, and flees.
 - [[Amnon and Tamar]] — 2 Samuel 13:20–22; *hold your peace*; *Absalom hated Amnon*; the silence before the revenge.
