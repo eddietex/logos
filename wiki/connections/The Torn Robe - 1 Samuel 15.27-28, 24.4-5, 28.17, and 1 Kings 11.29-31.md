@@ -99,3 +99,12 @@ verb of the kingdom torn from Saul (15:28; 28:17). The kingdom that Samuel twice
 David reaches David here, in the person of a man who carries Saul's crown, and David's answer is to tear his clothes
 for Saul. The narrator does not draw the line; the verb does. See [[David Hears of Saul's Death]]. Source: stored WEB
 1 Samuel 15:28; 28:17; 2 Samuel 1:2, 10–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 16:8 — Shimei's version
+
+*Wayyittēn YHWH ʾeṯ-hamməlûḵâ bəyaḏ ʾaḇšālôm bəneḵā*, *Yahweh has delivered the kingdom into the hand of Absalom your son*
+(WLC). Shimei, of Saul's house, says of David what Samuel said of Saul, *has given it to a neighbor of yours* (1 Samuel
+15:28), with the same verb *nāṯan*; and Ahijah will say it to Jeroboam, *will give it to you* (1 Kings 11:35, WEB
+checked). Nothing is torn, and no prophet speaks; the man saying it is cursing. The wiki records the echo and that
+Absalom does not keep the kingdom. See [[Ziba and Shimei]] and [[Shimei (son of Gera)]]. Source: stored WEB 1 Samuel
+15:28; 2 Samuel 16:8. Hebrew WLC, 2026-12-09.

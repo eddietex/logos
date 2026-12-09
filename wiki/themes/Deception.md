@@ -629,7 +629,16 @@ I now be your servant* (15:34). Each clause is true in its words and false in it
 the counsel of Ahithophel*. Absalom stole the hearts of Israel with a kiss (15:6); David sends a friend to steal back
 his son's counsel with a pledge of service. See [[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 15:6, 34.
 
+### *He has slandered your servant* — 2 Samuel 16:3 and 19:27
+
+Ziba reports that Mephibosheth stayed in Jerusalem expecting *the kingdom of my father* (16:3); Mephibosheth will say
+*my servant deceived me … He has slandered your servant to my lord the king* (19:26–27, stored WEB, not yet ingested).
+One of them is not telling the truth, and the text does not say which; David, who rewarded the report at once (16:4),
+will later divide the land (19:29). The wiki records both claims. See [[Ziba and Shimei]], [[Ziba]], and
+[[Mephibosheth (son of Jonathan)]]. Source: stored WEB 2 Samuel 16:3–4; 19:24–29.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:3; Ziba's report of his master, which Mephibosheth will call slander (19:27).
 - [[David Flees Jerusalem]] — 2 Samuel 15:34; Hushai's speech, written by David: *I will be your servant, O king*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:6–11; *stole the hearts*; the vow as leave to go; the two hundred who knew
   nothing.

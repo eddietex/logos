@@ -78,3 +78,10 @@ Sources: stored WEB Numbers 35:30; Deuteronomy 17:6; 19:15–19. Matthew 18:15�
 John 8:17–18; 2 Corinthians 13:1; 1 Timothy 5:19; Hebrews 10:28; 1 Kings 21:3, 10, 13 checked at bible-api.com
 (`translation=web`), 2026-11-07. Hebrew of Deuteronomy 19:15 from WLC (morphhb), 2026-11-07. The Greek of the
 New Testament verses and the Septuagint of Deuteronomy were not checked.
+
+### 2 Samuel 16:3–4 — a grant on one word
+
+David gives Ziba his master's estate on Ziba's own report, with no second witness and no hearing (16:3–4). It is a king's
+gift on the road, not a trial, and Deuteronomy 19:15 is not invoked; the wiki notes the single witness because the land
+is divided when the accused is heard (19:26–29). See [[Ziba and Shimei]]. Source: stored WEB Deuteronomy 19:15; 2 Samuel
+16:3–4; 19:26–29.

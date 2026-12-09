@@ -371,7 +371,17 @@ asked. Cain's protection is the precedent: *whoever slays Cain, vengeance will b
 [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]. Source: stored WEB Genesis 4:15; Numbers 35:20–25;
 2 Samuel 13:23–29; 14:6–11. Hebrew WLC, 2026-12-09.
 
+### *Please let me go over and take off his head* — 2 Samuel 16:9–11
+
+Abishai offers to avenge the king's honor, and David refuses, as at Hachilah (1 Samuel 26:8–11): *What have I to do with
+you, you sons of Zeruiah? … Leave him alone, and let him curse* (16:10–11). Abigail had blessed him for being *kept …
+today from blood guiltiness, and from avenging myself with my own hand* (1 Samuel 25:33); here no one has to keep him.
+The restraint is not final: on his deathbed he charges Solomon *don't hold him guiltless* (1 Kings 2:8–9, WEB checked).
+See [[Ziba and Shimei]] and [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source: stored WEB
+1 Samuel 25:33; 26:8–11; 2 Samuel 16:9–11. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:9–11; Abishai's *take off his head*, refused.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:7, 11; the clan's demand; *the avenger of blood* stopped by the king's oath.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *determined from the day that he forced his sister Tamar*; the brother
   kills the brother at a feast, and flees.

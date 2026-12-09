@@ -63,3 +63,12 @@ that he named the weakness himself (3:39). See [[Blood]], [[Retribution]], [[Joa
 Sources: stored WEB Joshua 2:19; 2 Samuel 1:16; 3:21–39; 20:8–10. WEB 1 Kings 2:5–6, 28–34 checked at bible-api.com
 (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), `Josh`,
 `2Sam`, and `1Kgs`, checked 2026-12-01.
+
+### 2 Samuel 16:8 — the charge from Saul's house
+
+Shimei calls David *a man of blood* for *all the blood of Saul's house* (16:7–8). David's oath at Abner's grave, *I and my
+kingdom are guiltless before Yahweh forever of the blood of Abner* (3:28), stands against it, and the wiki records both
+claims. Solomon's verdict on Shimei uses the formula of 1 Kings 2:32–33, *Yahweh will return your wickedness on your own
+head* (2:44, WEB checked). See [[Ziba and Shimei]] and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 3:28;
+16:7–8.

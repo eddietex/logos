@@ -32143,3 +32143,69 @@ the WLC. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs
 `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those files only. Recalled, not checked, and
 marked so on the pages: the emendations of 15:27; the reading of *Abiathar went up* as offering; the patristic
 Ahithophel–Judas reading and the Greek verbs; Matthew 26:38; John 13:27; Psalm 3:5, 8; 1 Kings 1:42–43.
+
+## [2026-12-09] ingest | 2 Samuel 16.1-14 — Ziba and Shimei
+
+Unattended run (`/ingest auto`). Created [[Ziba and Shimei]] (2 Samuel 16:1–14): Ziba *a little past the top* with two
+saddled donkeys, two hundred loaves, raisins, summer fruit, and wine *that those who are faint in the wilderness may
+drink*; *Where is your master's son?*; *Today the house of Israel will restore me the kingdom of my father*; *all that
+belongs to Mephibosheth is yours*; *I bow down. Let me find favor*; Shimei of Bahurim cursing, stoning, and throwing
+dust; *you man of blood, and wicked fellow*; *Yahweh has returned on you all the blood of Saul's house*; *the kingdom into
+the hand of Absalom your son*; Abishai's *this dead dog … take off his head*; *What have I to do with you, you sons of
+Zeruiah?*; *my son, who came out of my bowels, seeks my life*; *Leave him alone, and let him curse*; *It may be that
+Yahweh will … repay me good*; *weary; and he refreshed himself there*. New person [[Shimei (son of Gera)]]; new
+connections [[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]] (motif),
+[[He Refreshed Himself - Exodus 23.12, 31.17, and 2 Samuel 16.14]] (verbal parallel),
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]] (thread), and
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]] (typology). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes, people, and places); people [[David]], [[Absalom]], [[Saul]], [[Benjamin]],
+[[Abishai]], [[Zeruiah]], [[Ziba]], and [[Mephibosheth (son of Jonathan)]]; places [[Bahurim]] (new section),
+[[The Mount of Olives]] and [[Jerusalem]] (links only); themes [[Curse]], [[Blood]], [[Retribution]], [[Vengeance]],
+[[Providence]], [[Deception]], [[Wealth and Possessions]], [[Favor and Grace]], [[Kingship and Empire]],
+[[The Wilderness]], [[Slavery and Servitude]], [[Sabbath]], and [[Hospitality]]; connections
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]],
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]],
+[[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]],
+[[Sons of Belial - Worthless Men from Deuteronomy to Samuel]],
+[[Rewarding Evil for Good - A False Charge That Is Exactly True]],
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]], and
+[[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]] (new sections; *not yet ingested* markers
+for 16:9–11 replaced with the link where they stood in a passage list). Also updated `wiki/books/index.md` (30 / 43),
+People Index A-E (four revised), F-M (one revised), N-Z (one new, three revised), `wiki/places/index.md` (three
+revised), `wiki/themes/index.md` (thirteen revised), Connections Index A-C (one new, one revised), D-H (one new, two
+revised), I-N (one new, one revised), O-S (three revised), T-Z (one new, four revised), and `wiki/index.md`. Frontmatter
+totals: 563 passages, 478 people, 658 places, 88 themes, 1107 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 16:1–14 and title stand; 16:15 turns to Absalom entering Jerusalem. *Shimei (son of
+Gera)* is qualified from the start because the WLC files checked have many Shimeis (Exodus 6:17; Numbers 3:18; 1 Kings
+1:8; 4:18; Chronicles). No page for *Gera*, who may be a clan name (Genesis 46:21; Judges 3:15); covered on Shimei's
+page. [[Benjamin]] is listed for *this Benjamite* and given a short section, as for 3:19 and 4:2. The Gospel
+correspondences (Luke 9:54–55; John 18:10–11; 1 Peter 2:23) are filed as their own connection labelled typology, with
+what does not fit (the deathbed charge of 1 Kings 2:8–9) stated, on the model of the Kidron page. Ziba's provisions get a
+motif page rather than a section on an Abigail page, because *ṣimmûqîm* occurs only four times and all four are food
+brought to David's company. [[God]] is listed under people on the passage page but his page was not revised; it carries
+no 2 Samuel entries yet, as in the previous ingests.
+
+Contradiction flagged, not resolved: Shimei's charge that David is *a man of blood* for *all the blood of Saul's house*
+(16:7–8) against David's oath at Abner's death (3:28), the narrator's account of Ishbosheth's (4:1–12), and Yahweh's word
+that the blood is on *Saul, and … his bloody house* (21:1). Written out on [[Ziba and Shimei]], [[Shimei (son of Gera)]],
+[[Blood]], [[David]], and [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Ziba's report
+of Mephibosheth (16:3) against Mephibosheth's denial (19:26–27) recorded as two claims on [[Ziba]],
+[[Mephibosheth (son of Jonathan)]], and [[Deception]]; the verdict is left to the ingest of chapter 19.
+
+Recorded, not resolved: the Ketiv and Qere of 16:10 (*kî … wəḵî* / *kōh … kî*) and 16:12 (*baʿăwōnî* / *bəʿênî*), and the
+WEB's *the wrong done to me*, which follows neither; where *there* is (16:14); Cush the Benjamite of Psalm 7's heading as
+Shimei; *son of Gera* as father or clan; whether *the Shimei* of 1 Kings 1:8 is this man.
+
+Sources: 2 Samuel 16:1–14 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Judges, 1 and 2 Samuel, Job, Proverbs, Ecclesiastes). 1 Kings 1:8;
+2:8–9, 32–33, 36–37, 44–46; 11:35; 1 Chronicles 12:40; 22:8; 28:3; Psalm 5:6; 109:28; Isaiah 40:29; 50:4; Jeremiah 18:20;
+Matthew 5:44; Luke 9:54–55; John 18:10–11; Romans 12:14; 1 Peter 2:23 checked at bible-api.com (`translation=web`),
+2026-12-09; the WEB there omits Psalm headings, so Psalm 7's is from the WLC. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ps`, `Prov`, `Isa`, and `Jer`; occurrence claims cover
+those files only. Recalled, not checked, and marked so on the pages: the ancient versions' *my affliction* at 16:12; the
+Greek *at the Jordan* at 16:14; the identification of Cush with Shimei; the history of the typological reading.

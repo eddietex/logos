@@ -1134,7 +1134,18 @@ meaning Absalom. The kingship is divided between the man the servants follow and
 Hushai will be told to say *I will be your servant, O king* (15:34) to the second. See [[David Flees Jerusalem]]. Source: stored
 WEB 2 Samuel 15:13–19, 34. Hebrew WLC, 2026-12-09.
 
+### *Yahweh has delivered the kingdom into the hand of Absalom* — 2 Samuel 16:3, 8
+
+Two claims about the kingdom on the road out of Jerusalem, both from Saul's house. Ziba reports Mephibosheth's hope,
+*Today the house of Israel will restore me the kingdom of my father* (*mamləḵûṯ ʾāḇî*, 16:3). Shimei declares the
+transfer done, *Yahweh has delivered the kingdom (hamməlûḵâ) into the hand of Absalom your son* (16:8), the words of
+Samuel's sentence on Saul, *has given it to a neighbor of yours* (1 Samuel 15:28), and of Ahijah's to Jeroboam (1 Kings
+11:35, WEB checked). See [[Ziba and Shimei]] and
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Samuel 15:28; 2 Samuel
+16:3, 8. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:3, 8; *the kingdom of my father*; *the kingdom into the hand of Absalom your son*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:13–19; *whatever my lord the king chooses*; the king goes out on foot; *stay with the king*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1, 4, 10; the chariot and runners; *Oh that I were made judge*; *Absalom is
   king in Hebron!*

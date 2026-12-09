@@ -29,6 +29,7 @@ Source: stored WEB 2 Samuel 15:30–32; 16:1, 5. WEB Zechariah 14:4; Matthew 26:
 bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Appears in
+- [[Ziba and Shimei]] — 2 Samuel 16:1; *a little past the top*, where Ziba meets David.
 - [[David Flees Jerusalem]] — 2 Samuel 15:30–32; *the ascent of the Mount of Olives*; *the top, where God was
   worshiped*.
 

@@ -40,6 +40,13 @@ Zeruiah enters Scripture at [[The Hill of Hachilah]] when David addresses *Abish
 listed as the sisters of [[Jesse]]'s seven sons — making Zeruiah David's sister and her three sons (*Abishai, Joab, and
 Asahel*) David's nephews.
 
+### *You sons of Zeruiah* — 2 Samuel 16:9–10
+
+Named twice in two verses: *Abishai the son of Zeruiah* asks to kill Shimei, and David answers in the plural, *What have I
+to do with you, you sons of Zeruiah?* (16:9–10), the second of his three uses of the phrase (3:39; 19:22). See
+[[Ziba and Shimei]] and [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 3:39;
+16:9–10; 19:22.
+
 ### Ahead in 2 Samuel (not yet ingested)
 
 David repeatedly invokes her name when recoiling from her sons' ruthlessness: after Abner's murder (above), and twice when Abishai demands Shimei's execution, *What have I
@@ -54,8 +61,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   Asahel buried in his unnamed father's tomb at Bethlehem — 2 Samuel 2:13, 18, 32.
 - Named in David's complaint after Abner's murder, *the sons of Zeruiah are too hard for me* — 2 Samuel 3:39.
 - Named as Joab's mother when he perceives the king's heart toward Absalom — 2 Samuel 14:1.
+- Named in Abishai's patronymic and in David's refusal, *you sons of Zeruiah* — 2 Samuel 16:9–10.
 
 ## Appears in
+- [[Ziba and Shimei]] — 2 Samuel 16:9–10; not present; *What have I to do with you, you sons of Zeruiah?*
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1; not present; *Joab the son of Zeruiah*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; not present; *Joab the son of Zeruiah was over the army*.
 - [[Joab Murders Abner]] — 2 Samuel 3:39; not present; *These men, the sons of Zeruiah are too hard for me*.

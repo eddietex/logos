@@ -469,6 +469,21 @@ foreigner refuses it. See
 [[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]] and
 [[When He Fled from Absalom His Son - 2 Samuel 15 and the Superscription of Psalm 3]].
 
+[[Ziba and Shimei]] (16:1–14) puts two men of Saul's house on the road east of the summit. [[Ziba]], *the servant of
+Mephibosheth*, brings donkeys, two hundred loaves, raisins, summer fruit, and wine *that those who are faint in the
+wilderness may drink*, the shape of Abigail's gift, and says his master stayed in Jerusalem expecting *the kingdom of my
+father*; David gives him *all that belongs to Mephibosheth* on his word alone (16:1–4). At [[Bahurim]]
+[[Shimei (son of Gera)]] curses and stones the king, *Be gone, be gone, you man of blood … Yahweh has returned on you all
+the blood of Saul's house … Yahweh has delivered the kingdom into the hand of Absalom your son* (16:5–8), a charge the
+narrative does not support and the wiki flags. David refuses [[Abishai]]'s offer to *take off his head*: *What have I to
+do with you, you sons of Zeruiah? … my son, who came out of my bowels, seeks my life … Leave him alone, and let him
+curse … It may be that Yahweh will … repay me good for the cursing of me today* (16:9–12). The king arrives *weary; and he
+refreshed himself there* (16:14), the Sabbath's verb. See
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]],
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]],
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]], and
+[[He Refreshed Himself - Exodus 23.12, 31.17, and 2 Samuel 16.14]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -517,7 +532,7 @@ merge, or reorder them freely.
 - [x] [[Absalom Returns to the King]] — 2 Samuel 14:25–33
 - [x] [[Absalom's Conspiracy]] — 2 Samuel 15:1–12
 - [x] [[David Flees Jerusalem]] — 2 Samuel 15:13–37
-- [ ] Ziba and Shimei — 2 Samuel 16:1–14
+- [x] [[Ziba and Shimei]] — 2 Samuel 16:1–14
 - [ ] The Counsel of Ahithophel and Hushai — 2 Samuel 16:15–17:23
 - [ ] David at Mahanaim — 2 Samuel 17:24–29
 - [ ] The Death of Absalom — 2 Samuel 18:1–18
@@ -668,6 +683,13 @@ merge, or reorder them freely.
   (15:34)
 - [[Priesthood]] — Zadok, Abiathar, and the Levites with the ark; *Aren't you a seer?* (15:24–27)
 - [[The Wilderness]] — *toward the way of the wilderness* (15:23, 28)
+- [[Curse]] — Shimei *came out and cursed as he came*; *Leave him alone, and let him curse* (16:5–11)
+- [[Blood]] and [[Retribution]] — *you man of blood*; *Yahweh has returned on you all the blood of Saul's house*; *repay
+  me good for the cursing* (16:7–8, 12)
+- [[Vengeance]] — Abishai's *take off his head*, refused (16:9–11)
+- [[Wealth and Possessions]] and [[Deception]] — *all that belongs to Mephibosheth is yours*, on Ziba's report (16:3–4)
+- [[Hospitality]] — bread, raisins, summer fruit, and wine for the king in flight (16:1–2)
+- [[Sabbath]] — *he refreshed himself there*, the verb of Exodus 23:12 and 31:17 (16:14)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -736,6 +758,10 @@ merge, or reorder them freely.
 - [[Hushai]] — *the Archite*, *David's friend*, sent back to defeat Ahithophel's counsel (15:32–37)
 - [[David's Ten Concubines]] — left *to keep the house* (15:16)
 - [[The Cherethites]] and [[The Pelethites]] — pass on before the king (15:18)
+- [[Ziba]] — brings provisions and accuses his master; given Mephibosheth's estate (16:1–4)
+- [[Mephibosheth (son of Jonathan)]] — *staying in Jerusalem*, by Ziba's account (16:3)
+- [[Shimei (son of Gera)]] — *of the family of Saul's house*; curses and stones the king (16:5–13)
+- [[Abishai]] — *Why should this dead dog curse my lord the king?* (16:9)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -796,3 +822,5 @@ merge, or reorder them freely.
 - [[Gath]] — whence *six hundred men … came after him* (15:18)
 - [[The Brook Kidron]] — *The king also himself passed over the brook Kidron* (15:23)
 - [[The Mount of Olives]] — *the ascent*, climbed weeping; *the top, where God was worshiped* (15:30–32)
+- [[The Mount of Olives]] — *a little past the top*, where Ziba meets David (16:1)
+- [[Bahurim]] — where Shimei comes out cursing (16:5)

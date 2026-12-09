@@ -259,6 +259,7 @@ into Jerusalem* (15:37). The city David took and named for himself (5:7–9) is 
 [[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 5:7–9; 15:13–37.
 
 ## Appears in
+- [[Ziba and Shimei]] — 2 Samuel 16:3; where Mephibosheth is *staying*, by Ziba's account.
 - [[David Flees Jerusalem]] — 2 Samuel 15:14–37; left to spare it the sword; the ark sent back to it; *Absalom came into
   Jerusalem*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–11; the gate; *bring me again to Jerusalem*; two hundred men go out.

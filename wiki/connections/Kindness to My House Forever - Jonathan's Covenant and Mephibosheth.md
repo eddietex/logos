@@ -115,6 +115,15 @@ filled seat of 2 Samuel 9:13 are traced on
 the tension with Saul's oath recorded above stands. See [[David's Kindness to Mephibosheth]]. Source: stored WEB
 1 Samuel 20:14–15, 25–29; 23:17; 24:21; 2 Samuel 9:1–13. Hebrew WLC, 2026-12-02.
 
+### 2 Samuel 16:3–4 — the grant revoked on a report
+
+The kindness of chapter 9 is undone in one sentence. Ziba says Jonathan's son is waiting in Jerusalem for *the kingdom of
+my father* (16:3), and David answers *Behold, all that belongs to Mephibosheth is yours* (16:4). Whether the report is
+true the text does not say here; Mephibosheth will deny it (19:26–27), and David will divide the land (19:29). The oath to
+Jonathan was to *not cut off your kindness from my house* (1 Samuel 20:15); the wiki records the revocation as a strain on
+it and leaves the verdict to the ingest of chapter 19. See [[Ziba and Shimei]]. Source: stored WEB 1 Samuel 20:15;
+2 Samuel 16:3–4; 19:26–29.
+
 ## Significance
 
 In the narratives of Samuel, Jonathan's covenant in chapter 20 is the hinge between two dynasties. It turns what would

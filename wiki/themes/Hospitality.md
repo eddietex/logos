@@ -321,7 +321,16 @@ offers it and kills at his. See [[Absalom Kills Amnon]],
 [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]], and
 [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]. Source: stored WEB 1 Samuel 25; 2 Samuel 13:23–29.
 
+### Bread for the king on the road — 2 Samuel 16:1–2
+
+Ziba meets the fleeing king with donkeys to ride, bread and summer fruit for the young men, and wine *that those who are
+faint in the wilderness may drink* (16:1–2), the shape of Abigail's gift (1 Samuel 25:18). The gift is also a petition:
+it ends in an estate (16:4). See [[Ziba and Shimei]] and
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]]. Source: stored WEB 1 Samuel
+25:18; 2 Samuel 16:1–4.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:1–2; provisions for the king in flight.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–29; the shearing feast; *lest we be burdensome to you*; the guest killed
   *when his heart is merry with wine*.
 - [[Nathan's Parable]] — 2 Samuel 12:4; a traveler fed with the poor man's lamb.

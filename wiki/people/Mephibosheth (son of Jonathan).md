@@ -64,16 +64,31 @@ Ziba divide the land*; he answers *let him take all* (19:24–30). Stored WEB 2 
 Source: stored WEB 1 Samuel 29:1, 11; 2 Samuel 4:4; 9:3, 13; 19:26; 21:7–8. WEB 1 Chronicles 8:34; 9:40 checked at
 bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### Accused in his absence — 2 Samuel 16:3–4
+
+He is not on the road. Asked *Where is your master's son?*, Ziba says *he is staying in Jerusalem; for he said, 'Today the
+house of Israel will restore me the kingdom of my father'* (16:3), and David gives Ziba *all that belongs to Mephibosheth*
+(16:4), the estate of 9:7–10. *The kingdom of my father* would be Saul's, through Jonathan; the text gives no word of his
+here to confirm or deny it. **Two claims, recorded:** Ziba's (16:3), and his own when the king returns, *my servant
+deceived me … because your servant is lame. He has slandered your servant* (19:26–27, stored WEB, not yet ingested), with
+his unkept feet, beard, and clothes *from the day the king departed* (19:24). David divides the land (19:29); the wiki
+does not decide between them. See [[Ziba and Shimei]] and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 2 Samuel 9:7–10; 16:3–4;
+19:24–29. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 - Five years old when the news of Saul's and Jonathan's deaths comes from Jezreel; dropped by his nurse in flight and
   lamed — 2 Samuel 4:4.
 - Found in the house of Machir the son of Ammiel at Lo Debar, brought to David, given Saul's land, and seated at the
   king's table *continually* — 2 Samuel 9:1–13, [[David's Kindness to Mephibosheth]].
+- Reported by Ziba to be waiting in Jerusalem for *the kingdom of my father*; his estate given to Ziba — 2 Samuel
+  16:3–4, [[Ziba and Shimei]].
 
 ## Appears in
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; *lame in his feet*; the nurse's flight and fall.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; *such a dead dog as I am*; Saul's land restored; *at my table
   continually*.
+- [[Ziba and Shimei]] — 2 Samuel 16:3–4; not present; *Where is your master's son?*; his estate given to Ziba.
 
 ## Related people
 - [[Jonathan (son of Saul)]] — his father
@@ -92,3 +107,5 @@ bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphh
 - [[Hospitality]]
 - [[Favor and Grace]]
 - [[Land and Sojourning]]
+- [[Deception]]
+- [[Wealth and Possessions]]

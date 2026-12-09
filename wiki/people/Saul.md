@@ -760,6 +760,16 @@ against Yahweh* (12:13) is Saul's *ḥāṭāʾṯî* (15:24, 30; 26:21), withou
 honored. See [[Nathan's Parable]] and [[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 1
 Samuel 14:50; 15:24–30; 26:21; 2 Samuel 3:7; 12:7–13. Hebrew WLC, 2026-12-09.
 
+### *The blood of Saul's house* — 2 Samuel 16:3, 5–8
+
+Two men of his house meet David on the road out of Jerusalem. Ziba, once *Saul's servant* (9:9), says Jonathan's son
+expects *the kingdom of my father* to be restored to him (16:3). Shimei, *of the family of Saul's house*, says *Yahweh has
+returned on you all the blood of Saul's house, in whose place you have reigned* (16:5, 8), and that Yahweh has given the
+kingdom to Absalom, in the words of Samuel's sentence on Saul (1 Samuel 15:28). David calls him *this Benjamite*, of
+Saul's tribe (16:11; 1 Samuel 9:21). What blood is meant is not said; the narrative has David disown the deaths of Saul's
+house it has told, and later Yahweh calls Saul's own house *his bloody house* (21:1). See [[Ziba and Shimei]] and
+[[Shimei (son of Gera)]]. Source: stored WEB 1 Samuel 9:21; 15:28; 2 Samuel 9:9; 16:3–11; 21:1. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -866,8 +876,12 @@ Samuel 14:50; 15:24–30; 26:21; 2 Samuel 3:7; 12:7–13. Hebrew WLC, 2026-12-09
 - Named in Nathan's oracle: *as I took it from Saul, whom I put away before you* — 2 Samuel 7:15, [[Yahweh's Covenant with David]].
 - His house asked after; his land restored to his grandson Mephibosheth, and Ziba set to till it — 2 Samuel 9:1–13,
   [[David's Kindness to Mephibosheth]].
+- His house's claim and its blood invoked: Ziba reports Mephibosheth hoping for *the kingdom of my father*; Shimei curses
+  David for *all the blood of Saul's house* — 2 Samuel 16:3–8, [[Ziba and Shimei]].
 
 ## Appears in
+- [[Ziba and Shimei]] — 2 Samuel 16:3, 5, 8; not present; *the kingdom of my father*; *a man of the family of Saul's
+  house*; *all the blood of Saul's house, in whose place you have reigned*.
 - [[Nathan's Parable]] — 2 Samuel 12:7–8; *I delivered you out of the hand of Saul*; *your master's house, and your
   master's wives*.
 - [[I Have Sinned - Saul to Samuel and David to Nathan]]

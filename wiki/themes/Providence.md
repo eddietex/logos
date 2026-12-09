@@ -696,7 +696,17 @@ defeat the good counsel of Ahithophel* (17:14, stored WEB). See [[David Flees Je
 [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]]. Source: stored WEB 1 Samuel 3:18; 4:3; 2 Samuel
 15:25–36; 17:14.
 
+### *Yahweh has said to him, 'Curse David'* — 2 Samuel 16:10–12
+
+David allows that the curse may be Yahweh's: *because Yahweh has said to him, 'Curse David;' who then shall say, 'Why have
+you done so?'* (16:10), the question Job and the Preacher say no one can put to God or to the king (Job 9:12;
+Ecclesiastes 8:4). He does not claim to know; he says *It may be* (*ʾûlay*) that Yahweh will look and repay good
+(16:12), the posture of *Let him do to me as seems good to him* (15:26). See [[Ziba and Shimei]] and
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]]. Source: stored WEB Job 9:12; Ecclesiastes 8:4;
+2 Samuel 15:26; 16:10–12. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:25–26; *Let him do to me as seems good to him*; the ark sent back.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:12; *may Yahweh do what seems good to him*, Joab's charge before battle.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6; *I happened by chance on Mount Gilboa*, the Amalekite's word, not the narrator's.

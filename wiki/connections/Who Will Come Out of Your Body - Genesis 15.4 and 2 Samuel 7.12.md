@@ -13,7 +13,7 @@ tags: [connection]
   your offspring after you* (*wahăqimōṯî … ûḇên zarʿăḵā ʾaḥărêḵā*) (stored WEB; WLC)
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12** — *I will set up your offspring after you, who will proceed out of
   your body* (*wahăqîmōṯî ʾeṯ-zarʿăḵā ʾaḥărêḵā ʾăšer yēṣēʾ mimmēʿêḵā*) (stored WEB; WLC)
-- **2 Samuel 16:11** *(not yet ingested; stored WEB)* — *my son, who came out of my bowels, seeks my life* (*bənî
+- [[Ziba and Shimei]] — **2 Samuel 16:11** *(stored WEB)* — *my son, who came out of my bowels, seeks my life* (*bənî
   ʾăšer-yāṣāʾ mimmēʿay*, WLC)
 - **Acts 2:30** *(not yet ingested; WEB checked)* — *God had sworn with an oath to him that of the fruit of his body …
   he would raise up the Christ to sit on his throne*
@@ -53,3 +53,11 @@ Sources: stored WEB Genesis 15:4; 17:7; 2 Samuel 3:2–5; 5:14–16; 7:12; 16:11
 2:29–31 checked at bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad
 Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`,
 `2Chr`, `Ps`, `Isa`, and `Prov`, checked 2026-12-01; occurrence claims cover those files only.
+
+### 2 Samuel 16:11 now ingested
+
+*Bənî ʾăšer-yāṣāʾ mimmēʿay məḇaqqēš ʾeṯ-nap̄šî* (WLC): the promise's verb in the perfect, *who came out*, where 7:12 had the
+imperfect, *who will come out*, and joined to *seeks my life*, the words David used of Saul (1 Samuel 20:1; 22:23). He
+says it to refuse Abishai's request to kill Shimei: if the son of the promise's phrase seeks his life, a Benjamite's
+curse is a small thing. See [[Ziba and Shimei]]. Source: stored WEB 1 Samuel 20:1; 22:23; 2 Samuel 7:12; 16:11. Hebrew
+WLC, 2026-12-09.

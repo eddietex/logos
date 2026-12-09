@@ -588,7 +588,15 @@ are instruments of execution. The wiki records both. See [[The Capture of Rabbah
 Source: stored WEB Exodus 1:14; Deuteronomy 20:11; 2 Samuel 12:31. WEB 1 Chronicles 20:3 checked at bible-api.com,
 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *The servant of Mephibosheth* — 2 Samuel 16:1–4
+
+Ziba was *Saul's young man* (9:9, WLC) and is now *Mephibosheth's young man* (*naʿar*, 16:1): a servant named by his
+master. With one report he becomes owner of *all that belongs to Mephibosheth* (16:4), the estate he had tilled with his
+fifteen sons and twenty servants (9:10). He answers in the servant's posture, *I bow down*. See [[Ziba and Shimei]] and
+[[Ziba]]. Source: stored WEB 2 Samuel 9:9–10; 16:1–4. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
 - [[The Capture of Rabbah]] — 2 Samuel 12:31; the people of Ammon put to saws, picks, axes, and the brick kiln: labor or execution.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:19; *the kings who were servants to Hadadezer* serve Israel.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:2, 6, 8, 10–12; *your servant*; Ziba's house *servants to Mephibosheth*.

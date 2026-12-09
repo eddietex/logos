@@ -437,7 +437,21 @@ the camp and the sanctuary; the others are weakness, violent death, and hunger. 
 no punishment follows in David's reign, and the text does not report its fulfilment. See [[Joab Murders Abner]]. Source:
 stored WEB Leviticus 14:2; 15:2; 2 Samuel 3:29. Hebrew WLC, 2026-12-01.
 
+### *Let him curse* — 2 Samuel 16:5–13
+
+Shimei *came out and cursed as he came* (*yōṣēʾ yāṣôʾ ûməqallēl*, WLC), throwing stones at a king (16:5–6), against the
+law's *nor curse a ruler of your people* (Exodus 22:28). David refuses to silence him: *Because he curses, and because
+Yahweh has said to him, 'Curse David;' who then shall say, 'Why have you done so?'* … *Leave him alone, and let him
+curse … It may be that Yahweh will … repay me good for the cursing of me today* (16:10–12). Balak hoped *perhaps* a curse
+would hold (Numbers 22:6; 23:27); David hopes *perhaps* (*ʾûlay*) Yahweh will turn it, as he *turned the curse into a
+blessing* for Israel (Deuteronomy 23:5). The root *qālal* occurs eight times in the nine verses (WLC: the verb at 16:5,
+7, 9, 10 twice, 11, and 13; the noun *qəlālâ* at 16:12). See [[Ziba and Shimei]] and
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source: stored WEB Exodus 22:28; Numbers 22:6;
+23:27; Deuteronomy 23:5; 2 Samuel 16:5–13. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
+  cursing of me*.
 - [[Joab Murders Abner]] — 2 Samuel 3:29; five afflictions never to fail from the house of Joab.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; *cursed before Yahweh* on the men who drive David
   from *Yahweh's inheritance* to *serve other gods*.

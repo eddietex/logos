@@ -140,3 +140,13 @@ their clothes, and each man loaded his donkey, and returned to the city"* (44:13
 17:13's evil departs from the house, in the one place Scripture shows it happening.**
 
 See [[Retribution]], [[Providence]], [[Brotherhood]], and [[Testing]].
+
+### 2 Samuel 16:12 — good for cursing
+
+*Wəhēšîḇ YHWH lî ṭôḇâ taḥaṯ qilləlāṯô hayyôm hazzeh*, *Yahweh will repay me good for the cursing of me today* (WLC).
+The verb is *hēšîḇ*, as in 1 Samuel 25:21 (*wayyāšeḇ-lî rāʿâ taḥaṯ ṭôḇâ*), not Genesis 44's *šillēm*, and the exchange is
+reversed: David asks Yahweh to return good where he has received evil. In the WLC files checked (Genesis through 2 Kings,
+Ruth, Chronicles, Psalms, Proverbs, Isaiah, and Jeremiah), *hēšîḇ* with *good* or *evil* and *taḥaṯ* occurs at 1 Samuel
+25:21; 2 Samuel 16:12; Jeremiah 18:20; and Proverbs 17:13. See [[Ziba and Shimei]] and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 1 Samuel 25:21;
+2 Samuel 16:12; Proverbs 17:13; WEB Jeremiah 18:20 checked. Hebrew WLC, 2026-12-09.

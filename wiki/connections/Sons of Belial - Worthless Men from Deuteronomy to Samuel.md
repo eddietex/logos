@@ -28,6 +28,8 @@ tags: [connection]
   [[David Recovers the Captives of Ziklag]]. The
   band's first description, at 22:2, is by its distress, not its worth; see
   [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]] and [[The Cave of Adullam]].
+- [[Ziba and Shimei]] — **2 Samuel 16:7** — Shimei to David: *Be gone, be gone, you man of blood, and wicked
+  fellow!* (*ʾîš habbəliyyaʿal*). Stored WEB.
 - [[The Surety, the Sluggard, and the Seven Abominations]] — **Proverbs 6:12** — *A worthless person, a man of
   iniquity, is he who walks with a perverse mouth*. Stored WEB.
 - **Proverbs 16:27; 19:28** — *A worthless man devises mischief*; *A corrupt witness mocks justice*. Stored WEB.
@@ -83,3 +85,10 @@ Sources: stored WEB Deuteronomy 13:12–15; 15:9; Judges 19:22; 20:13; 1 Samuel 
 25; 30:22; Proverbs 6:12; 16:27; 19:28. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb),
 files `Gen`–`2Sam` and `Prov`, downloaded 2026-11-17; the count of seventeen covers those files only. The
 etymology and the later use as a name (including 2 Corinthians 6:15) are general knowledge and were not checked.
+
+### 2 Samuel 16:7 now ingested
+
+Shimei calls David *ʾîš habbəliyyaʿal*, the word for the worst of David's own men (1 Samuel 30:22), the word for Nabal
+(25:25), and the word for the men who despised Saul (10:27). A man of Saul's house applies to Saul's successor the word
+that had named Saul's detractors. See [[Ziba and Shimei]] and [[Shimei (son of Gera)]]. Source: stored WEB 1 Samuel
+10:27; 25:25; 30:22; 2 Samuel 16:7. Hebrew WLC, 2026-12-09.

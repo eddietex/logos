@@ -57,3 +57,9 @@ Sources: stored WEB 2 Samuel 15:12, 23, 30–31; 17:23. WEB Psalm 41:9; John 13:
 22:39 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files
 `2Sam` and `Ps`, 2026-12-09. Recalled, not checked: Matthew 26:38; John 13:27; the Greek verbs; the patristic reading of
 Ahithophel as a type of Judas.
+
+### 2 Samuel 16:9–12 — the sword refused
+
+Beyond the summit, the same day, Abishai offers to take off Shimei's head and David refuses him, as Jesus will refuse
+Peter's sword in the garden across the Kidron (John 18:10–11, WEB checked). That correspondence is traced on
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. See [[Ziba and Shimei]].

@@ -486,7 +486,20 @@ David's sentence on Ishbosheth's killers: *ʾăḇaqqēš ʾeṯ-dāmô miyyeḏ
 the same day. See [[The Murder of Ishbosheth]] and [[His Blood Is Required - Darash and the Reckoning for Blood]].
 Source: stored WEB Genesis 9:5; Deuteronomy 19:13; 2 Samuel 3:28–29, 39; 4:11. Hebrew WLC, 2026-12-01.
 
+### *You man of blood* — 2 Samuel 16:7–8
+
+Shimei's charge: *ʾîš haddāmîm*, *man of blood*, and *Yahweh has returned on you all the blood of Saul's house* (16:7–8,
+WLC). In the files checked the singular *ʾîš dāmîm* occurs only here and in Psalm 5:6. **A contradiction, flagged:** the
+narrative has David disown each Saulide death it has told (1:15–16; 3:28; 4:12), and later Yahweh calls Saul's own house
+*bêṯ haddāmîm*, *his bloody house* (21:1); the blood the text does lay on David is Uriah's (12:9), which Shimei does not
+name. Chronicles makes David's bloodshed the reason he may not build the temple (1 Chronicles 22:8; 28:3, WEB checked).
+See [[Ziba and Shimei]], [[Shimei (son of Gera)]], and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 1:15–16;
+3:28; 4:12; 12:9; 16:7–8; 21:1. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:7–8; *you man of blood*; *all the blood of Saul's house*, a charge the narrative
+  does not support.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:11; *should I not now require his blood from your hand, and rid the earth of you?*
 - [[Joab Murders Abner]] — 2 Samuel 3:28–29; *guiltless … of the blood of Abner*; *let it fall on the head of Joab*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:16; *Your blood be on your head; for your mouth has testified against you*.

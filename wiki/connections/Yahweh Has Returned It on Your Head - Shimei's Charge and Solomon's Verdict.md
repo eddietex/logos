@@ -1,0 +1,61 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict
+
+## Passages involved
+
+- [[The Fall of Abimelech]] — **Judges 9:56–57** — *Thus God repaid the wickedness of Abimelech … God also repaid
+  all the wickedness of the men of Shechem on their heads.* Stored WEB.
+- [[David, Nabal, and Abigail]] — **1 Samuel 25:39** — *Yahweh has returned the evildoing of Nabal on his own head.*
+  Stored WEB.
+- [[Ziba and Shimei]] — **2 Samuel 16:8** — *Yahweh has returned on you all the blood of Saul's house … Behold, you are
+  caught by your own mischief, because you are a man of blood!* Stored WEB.
+- [[Ziba and Shimei]] — **2 Samuel 16:12** — *It may be that Yahweh will … repay me good for the cursing of me today.*
+  Stored WEB.
+- **1 Kings 2:32–33** *(not yet ingested; WEB checked)* — of Joab: *Yahweh will return his blood on his own head.*
+- **1 Kings 2:44** *(not yet ingested; WEB checked)* — Solomon to Shimei: *You know in your heart all the wickedness that
+  you did to David my father. Therefore Yahweh will return your wickedness on your own head.*
+
+## Analysis
+
+**The formula.** *Hēšîḇ YHWH* (*Yahweh returned*) with *rāʿâ*, *evil*, or *dām*, *blood*, and *bərōʾš* / *ʿal-rōʾš*, *on
+the head*. In the WLC files checked (Genesis through 2 Kings, Ruth, 1 and 2 Chronicles, Psalms, Proverbs, Isaiah, and
+Jeremiah), *hēšîḇ* with *rāʿâ* and *rōʾš* occurs at Judges 9:57; 1 Samuel 25:39; and 1 Kings 2:44; with *dām* and *rōʾš*
+at 1 Kings 2:32–33. It says that God sends a man's act back on him.
+
+**Shimei uses it on David.** *Hēšîḇ ʿāleyḵā YHWH kōl dəmê ḇêṯ-šāʾûl* (16:8, WLC): *Yahweh has returned on you all the
+blood of Saul's house*. And *wəhinnəḵā bərāʿāṯeḵā*, *behold, you are in your evil*. The two halves of the formula, the
+returning and the *rāʿâ*, are both in his sentence, and he means them as a verdict already carried out: the flight is the
+blood coming home.
+
+**David turns it.** *Wəhēšîḇ YHWH lî ṭôḇâ taḥaṯ qilləlāṯô*, *Yahweh will return to me good in place of his cursing* (16:12).
+The same verb, with *good* in place of *evil*, and *perhaps* (*ʾûlay*) in place of Shimei's certainty. David had used the
+formula once himself, as thanks, at Nabal's death (1 Samuel 25:39).
+
+**Solomon returns it on Shimei.** *Wəhēšîḇ YHWH ʾeṯ-rāʿāṯəḵā bərōʾšeḵā* (1 Kings 2:44). The *rāʿâ* Shimei said David was
+caught in is the *rāʿâ* Solomon names as Shimei's own, *all the wickedness that you did to David my father*, and the head
+it is returned on is Shimei's. Two verses before the formula, David had charged Solomon *bring his gray head down to
+Sheol with blood* (2:9). And Shimei's first condition of parole was *Your blood will be on your own head* (2:37, WEB
+checked), the formula David pronounced over the Amalekite (2 Samuel 1:16).
+
+**A contradiction, flagged.** Shimei's use of the formula against David rests on a claim the narrative does not support:
+the blood of Saul's house (see [[Shimei (son of Gera)]] and [[Blood]]). Solomon's use against Shimei rests on what Shimei
+did and confessed (*your servant knows that I have sinned*, 2 Samuel 19:20). The wiki records both uses and does not
+treat the first as fulfilled by David's flight.
+
+## Significance
+
+The formula of retribution passes through one man's mouth in both directions. Shimei says it of David as a curse, David
+answers it with a hope that Yahweh will return good, and Solomon, at his father's charge, says it of Shimei as a sentence.
+The man who announced that the king was caught in his own evil is the one the words come back on. See [[Retribution]],
+[[Curse]], [[Shimei (son of Gera)]], [[David]], [[Solomon]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]], and
+[[Rewarding Evil for Good - A False Charge That Is Exactly True]].
+
+Sources: stored WEB Judges 9:56–57; 1 Samuel 25:39; 2 Samuel 1:16; 16:8, 12; 19:20. WEB 1 Kings 2:8–9, 32–33, 36–37, 44–46
+checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), files
+`Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ps`, `Prov`, `Isa`, and `Jer`, 2026-12-09; occurrence claims cover those
+files only.

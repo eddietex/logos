@@ -1055,7 +1055,30 @@ named nine times in 15:13–37 (WLC), after being *the king* through all of 14:2
 Source: stored WEB 1 Samuel 3:18; 19:12, 18; 20:1; 21:10; 27:4; 2 Samuel 2:6; 15:13–37. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
+### *Let him curse* — 2 Samuel 16:1–14
+
+A little past the summit, [[Ziba]] meets him with donkeys, bread, raisins, summer fruit, and wine, and tells him
+Mephibosheth has stayed in Jerusalem saying *Today the house of Israel will restore me the kingdom of my father*; David
+answers at once, *Behold, all that belongs to Mephibosheth is yours* (16:1–4), undoing the grant of 9:9 on one man's word.
+At Bahurim [[Shimei (son of Gera)]], of Saul's house, curses him and throws stones: *Be gone, be gone, you man of blood …
+Yahweh has returned on you all the blood of Saul's house* (16:5–8). David has disowned every Saulide death the text has
+told (1:15–16; 3:28; 4:12), and the blood it does lay on him, Uriah's, Shimei does not name; the contradiction is flagged
+on Shimei's page. He refuses Abishai's offer to *take off his head*, as he refused him over Saul at Hachilah (1 Samuel
+26:8–11): *What have I to do with you, you sons of Zeruiah? … my son, who came out of my bowels, seeks my life. How much
+more this Benjamite … Leave him alone, and let him curse … It may be that Yahweh will … repay me good for the cursing of
+me today* (16:10–12). *Who came out of my bowels* is the promise's phrase (7:12), and *seeks my life* is what he said of
+Saul (1 Samuel 20:1). The day ends *weary; and he refreshed himself there* (16:14), with the Sabbath's verb (Exodus 23:12;
+31:17). See [[Ziba and Shimei]],
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]],
+[[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]], and
+[[He Refreshed Himself - Exodus 23.12, 31.17, and 2 Samuel 16.14]].
+
+Source: stored WEB Exodus 23:12; 31:17; 1 Samuel 20:1; 26:8–11; 2 Samuel 1:15–16; 3:28; 4:12; 7:12; 9:9; 16:1–14.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 16:1–14 — gives Ziba Mephibosheth's estate on his report; cursed and stoned by Shimei at Bahurim; refuses
+  Abishai, *let him curse*; arrives weary and is refreshed. [[Ziba and Shimei]]
 - 2 Samuel 15:13–37 — flees Jerusalem on foot; leaves ten concubines; sends back Ittai, who refuses; sends back the ark,
   Zadok, and Abiathar; goes up the Mount of Olives weeping, head covered, barefoot; prays against Ahithophel's counsel;
   sends Hushai back to Absalom. [[David Flees Jerusalem]]
@@ -1200,6 +1223,8 @@ morphhb), 2026-12-09.
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Ziba and Shimei]] — 2 Samuel 16:1–14; *all that belongs to Mephibosheth is yours*; *you man of blood*; *Leave him
+  alone, and let him curse*; *he refreshed himself there*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:13–37; *Arise, and let us flee*; *Let him do to me as seems good to him*; the
   ascent of the Mount of Olives; *turn the counsel of Ahithophel into foolishness*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:3, 7–9, 12; *no man deputized by the king to hear you*; *Go in peace*;

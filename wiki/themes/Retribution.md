@@ -796,7 +796,19 @@ answers with its own *because* (*ʿēqeḇ*, 12:6, 10). See [[Nathan's Parable]]
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 12:6–12. Hebrew WLC,
 2026-12-09.
 
+### *Yahweh has returned on you* — 2 Samuel 16:8, 12
+
+Shimei pronounces the formula as already fulfilled: *Yahweh has returned (hēšîḇ) on you all the blood of Saul's house …
+you are caught by your own mischief (bərāʿāṯeḵā)* (16:8). David answers with the same verb and a *perhaps*: *Yahweh will
+repay (wəhēšîḇ) me good for the cursing of me today* (16:12), the reverse of Nabal, who *returned me evil for good*
+(1 Samuel 25:21). Solomon's sentence on Shimei will use the formula on him: *Yahweh will return your wickedness on your
+own head* (1 Kings 2:44, WEB checked). See [[Ziba and Shimei]],
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]], and
+[[Rewarding Evil for Good - A False Charge That Is Exactly True]]. Source: stored WEB 1 Samuel 25:21, 39; 2 Samuel
+16:8, 12. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:8, 12; *Yahweh has returned on you*; *Yahweh will repay me good for the cursing*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–12; the sword for the sword, wives for a wife, public for secret.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:10–12; the reward for good news; the killers' hands and feet cut off.
 - [[Joab Murders Abner]] — 2 Samuel 3:39; *May Yahweh reward the evildoer according to his wickedness*.

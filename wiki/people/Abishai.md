@@ -70,6 +70,17 @@ See [[David Spares Saul at the Hill of Hachilah]],
 [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]], and
 [[Delivered Up - Saul's Claim at Keilah and the Hand of God]].
 
+### *This dead dog* — 2 Samuel 16:9–11
+
+When Shimei curses David at Bahurim, Abishai asks *Why should this dead dog curse my lord the king? Please let me go over
+and take off his head* (16:9). *A dead dog* had been David's word for himself before Saul (1 Samuel 24:14) and
+Mephibosheth's before David (9:8); Abishai uses it in contempt. *Take off his head* (*wəʾāsîrâ ʾeṯ-rōʾšô*, WLC) is David's
+threat to Goliath (1 Samuel 17:46) and what Ishbosheth's murderers did (4:7). David refuses him as he did at Hachilah:
+*What have I to do with you, you sons of Zeruiah?* … *Leave him alone, and let him curse* (16:10–11). See
+[[Ziba and Shimei]], [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]], and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 1 Samuel 17:46; 24:14; 2 Samuel 4:7; 9:8;
+16:9–11. Hebrew WLC, 2026-12-09.
+
 ### Ahead in 2 Samuel and Chronicles (not yet ingested)
 
 Abishai remains fierce, loyal, and quick to the sword throughout David's reign. After Abner's death (above), twice he asks to execute Shimei for cursing David — *Why should this dead dog curse my lord
@@ -93,8 +104,10 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
 - Named with Joab as Abner's killer, for Asahel's blood — 2 Samuel 3:30, 39.
 - Commands half of Joab's army against Ammon at the gate; the Ammonites flee before him into the city — 2 Samuel
   10:10–14.
+- Asks leave to take off Shimei's head; refused, *you sons of Zeruiah* — 2 Samuel 16:9–11, [[Ziba and Shimei]].
 
 ## Appears in
+- [[Ziba and Shimei]] — 2 Samuel 16:9–11; *Why should this dead dog curse my lord the king?*; refused.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:10, 14; *the rest of the people … into the hand of Abishai his brother*; Ammon
   flees before him.
 - [[David's Victories and Officials]] — 2 Samuel 8:13; not named; the Chronicles parallel credits him with the Valley of

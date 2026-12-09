@@ -58,3 +58,9 @@ house (1 Samuel 4:3–4, 11). Eli's surrender came after the word against him; D
 *I have no delight in you* (*lōʾ ḥāp̄aṣtî bāḵ*) is his own guess at what Yahweh might say. His song will answer it, *He
 delivered me, because he delighted in me* (*kî-ḥāp̄ēṣ bî*, 22:20, stored WEB). Source: stored WEB 1 Samuel 4:3–4, 11;
 2 Samuel 15:25–26; 22:20. Hebrew WLC, 2026-12-09.
+
+### 2 Samuel 16:10–12 — the same posture under a curse
+
+A day's walk after *Let him do to me as seems good to him* (15:26), David says of Shimei *Yahweh has said to him, 'Curse
+David'* and *It may be that Yahweh will look* (16:10–12). The surrender is the same and the subject is new: not the ark
+and the city, but a stranger's curse. See [[Ziba and Shimei]]. Source: stored WEB 2 Samuel 15:26; 16:10–12.

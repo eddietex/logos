@@ -300,7 +300,16 @@ waits *at the fords of the wilderness* (15:28; the margin reads *the plains*). T
 fugitive from Saul (1 Samuel 23:14; 26:2); now he returns to it as king, fleeing his son. See [[David Flees Jerusalem]]. Source:
 stored WEB 1 Samuel 23:14; 26:2; 2 Samuel 15:23, 28. Hebrew WLC, 2026-12-09.
 
+### *Those who are faint in the wilderness* — 2 Samuel 16:2, 14
+
+Ziba's wine is *that those who are faint (hayyāʿēp̄) in the wilderness may drink* (16:2), and the day ends with the king
+and the people *weary* (*ʿăyēp̄îm*, 16:14). The wilderness David fled into from Saul he now enters from Jerusalem, and
+again he is fed by those who come out to meet him, as by Abigail (1 Samuel 25:18) and, ahead, at Mahanaim (17:29). See
+[[Ziba and Shimei]] and [[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]].
+Source: stored WEB 1 Samuel 25:18; 2 Samuel 16:2, 14; 17:29. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:2, 14; *those who are faint in the wilderness*; *came weary*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:23, 28; *toward the way of the wilderness*; *the fords of the wilderness*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1–20; the wilderness of Ziph and Hachilah *before the
   desert*; the jar of water; hunted like *a partridge in the mountains*.

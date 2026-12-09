@@ -17,8 +17,8 @@ tags: [connection]
   2026-11-30; not yet ingested)*.
 - [[David's Kindness to Mephibosheth]] — **2 Samuel 9:8** — Mephibosheth to David: *What is your servant, that you should
   look at such a dead dog as I am?* *(stored WEB)*.
-- **2 Samuel 16:9** — Abishai of Shimei: *Why should this dead dog curse my lord the king? Please let me go over and take
-  off his head.* *(WEB checked; not yet ingested)*.
+- [[Ziba and Shimei]] — **2 Samuel 16:9** — Abishai of Shimei: *Why should this dead dog curse my lord the king? Please let me go over and take
+  off his head.* *(stored WEB)*.
 - **2 Kings 8:13** — Hazael to Elisha: *But what is your servant, who is but a dog, that he could do this great thing?*
   *(WEB checked; not yet ingested)*.
 - [[A Living Dog and the Praise of the Dead]] — **Ecclesiastes 9:4** — *a living dog is better than a dead lion*.
@@ -81,3 +81,11 @@ at his table for Jonathan's sake (2 Samuel 9:7). The idiom of abasement is kept,
 **Sources.** Stored WEB 1 Samuel 17:43; 20:1; 24:2, 11, 14, 20; 26:8, 20; Ecclesiastes 9:4. 2 Samuel 3:8; 9:1–8;
 16:5–11; and 2 Kings 8:13 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures
 morphhb), files `Gen` through `2Sam` and `Ps`; occurrence claims cover those files only.
+
+### 2 Samuel 16:9 now ingested
+
+The chapter puts both men of Saul's house on the same road. Mephibosheth, who called himself *such a dead dog as I am*
+(9:8), is accused by his servant in his absence (16:3); Shimei is called *this dead dog* by Abishai (16:9). The phrase of
+abasement and the phrase of contempt meet in one morning. David's refusal of Abishai is the third time the wiki records
+him declining to strike a man of Saul's house who is in his power. See [[Ziba and Shimei]]. Source: stored WEB 2 Samuel
+9:8; 16:3, 9. Hebrew WLC, 2026-12-09.

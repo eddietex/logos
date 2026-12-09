@@ -1041,7 +1041,17 @@ plunder to be taken *for yourself* (20:14). See [[The Capture of Rabbah]].
 
 Source: stored WEB Exodus 25:39; Deuteronomy 20:14; 2 Samuel 8:11–12; 12:30.
 
+### *All that belongs to Mephibosheth is yours* — 2 Samuel 16:4
+
+The estate David restored to Jonathan's son, *All that belonged to Saul and to all his house* (9:9), passes in one
+sentence to the steward who tilled it, after a donkey-load of provisions and a report (16:1–4). The law asks two or three
+witnesses to establish a charge (Deuteronomy 19:15); this is a king's gift, made on one. At 19:29 the land is divided.
+See [[Ziba and Shimei]] and
+[[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]]. Source: stored WEB Deuteronomy
+19:15; 2 Samuel 9:9; 16:1–4; 19:29.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
 - [[Nathan's Parable]] — 2 Samuel 12:2, 8; *very many flocks and herds*; *many more such things*.
 - [[David's Victories and Officials]] — 2 Samuel 8:7–12; gold shields, bronze, silver and gold vessels, all dedicated to Yahweh.

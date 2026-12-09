@@ -335,6 +335,14 @@ narrator's note that *Beeroth also is considered a part of Benjamin* (4:2): a Gi
 Benjamin's lot (Joshua 18:25). The Benjamite king of Israel is killed by Benjamites of his own. See
 [[The Murder of Ishbosheth]]. Source: stored WEB Joshua 9:17; 18:25; 2 Samuel 4:2–3.
 
+### *This Benjamite* — 2 Samuel 16:11
+
+David's name for Shimei, *ben-hayəmînî* (16:11, WLC), the man *of the family of Saul's house* who curses him at Bahurim
+(16:5). Saul had called himself *a Benjamite, of the smallest of the tribes of Israel* (1 Samuel 9:21). Shimei is *son of
+Gera*, the name of a son of Benjamin (Genesis 46:21) and of Ehud's father (Judges 3:15). See [[Ziba and Shimei]] and
+[[Shimei (son of Gera)]]. Source: stored WEB Genesis 46:21; Judges 3:15; 1 Samuel 9:21; 2 Samuel 16:5, 11. Hebrew WLC,
+2026-12-09.
+
 ## Timeline / key events
 
 - Born on the road to Ephrath; [[Rachel]] dies in the labour — Genesis 35:16–19,
@@ -374,9 +382,11 @@ Benjamin's lot (Joshua 18:25). The Benjamite king of Israel is killed by Benjami
   [[Abner Comes Over to David]]
 - 2 Samuel 4:2–3 — Ishbosheth's killers *of the children of Benjamin*; Beeroth *considered a part of Benjamin*.
   [[The Murder of Ishbosheth]]
+- 2 Samuel 16:5, 11 — Shimei of Bahurim, *this Benjamite*, curses David in flight. [[Ziba and Shimei]]
 
 ## Appears in
 
+- [[Ziba and Shimei]] — 2 Samuel 16:11; *How much more this Benjamite, now?*
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:2; Rechab and Baanah *of the children of Benjamin*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:19; Abner speaks *in the ears of Benjamin*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:15, 25, 31; twelve champions at the pool; *one band* on a hilltop

@@ -290,8 +290,17 @@ own (29:6).
 
 See [[The Offerings of the Appointed Feasts]]. Source: stored WEB Numbers 28:16–29:40.
 
+### *He refreshed himself there* — 2 Samuel 16:14
+
+*Wayyinnāp̄eš*, the Niphal of *nāp̄aš*, occurs in the WLC files checked only at Exodus 23:12 (the slave's son and the
+stranger *refreshed* on the seventh day), Exodus 31:17 (Yahweh *rested, and was refreshed*), and here, of the king at the
+end of the day of his flight. No Sabbath is named in 2 Samuel 16. See [[Ziba and Shimei]] and
+[[He Refreshed Himself - Exodus 23.12, 31.17, and 2 Samuel 16.14]]. Source: stored WEB Exodus 23:12; 31:17; 2 Samuel
+16:14. Hebrew WLC, 2026-12-09.
+
 ## Key passages
 
+- [[Ziba and Shimei]] — 2 Samuel 16:14; *he refreshed himself there*, the Sabbath's verb.
 - [[David at Nob]] — 1 Samuel 21:6; *hot bread in the day when it was taken away*, implying the Sabbath renewal of Leviticus 24:8.
 - [[The Eastern Tribes Sent Home]] — Joshua 22:1–9.
 

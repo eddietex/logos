@@ -328,7 +328,15 @@ later he puts his own future under the other word: *If I find favor (ḥēn) in 
 (15:25). The foreigner, *in what place my lord the king is*, gives the king the loyalty David can only wish him. See
 [[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 2:6; 15:20–25. Hebrew WLC, 2026-12-09.
 
+### *Let me find favor in your sight* — 2 Samuel 16:4
+
+Ziba bows (*hištaḥăwêṯî*) a little past *the top, where God was worshiped* (*yištaḥăweh*, 15:32), and asks the king for
+what the king had asked of Yahweh on the same road: *If I find favor in Yahweh's eyes* (15:25); *Let me find favor in your
+sight, my lord, O king* (16:4). See [[Ziba and Shimei]]. Source: stored WEB 2 Samuel 15:25, 32; 16:4. Hebrew WLC,
+2026-12-09.
+
 ## Key passages
+- [[Ziba and Shimei]] — 2 Samuel 16:4; *Let me find favor in your sight, my lord, O king*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:20, 25; *Mercy and truth be with you*; *If I find favor in Yahweh's eyes*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22, 24; *whether Yahweh will not be gracious to me*; *Yahweh loved him*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 7–8; *the kindness of God*, shown to one who calls himself *a dead dog*.

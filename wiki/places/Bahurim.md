@@ -29,8 +29,18 @@ Benjamite place and a Saulide one. Stored WEB 2 Samuel; 1 Kings 2:8 checked.
 Source: stored WEB 2 Samuel 3:16; 16:5; 17:18; 19:16. WEB 1 Kings 2:8 and Isaiah 10:30 checked at bible-api.com
 (`translation=web`), 2026-12-01 and 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### Shimei comes out — 2 Samuel 16:5–13
+
+*When king David came to Bahurim, behold, a man of the family of Saul's house came out, whose name was Shimei, the son of
+Gera* (16:5). The town that was the limit of Paltiel's following (3:16) is where Saul's house comes out to meet David in
+flight: Shimei curses, throws stones and dust, and follows *on the hillside opposite him* (16:6–13), *bəṣēlaʿ hāhār*, the
+only *side of the mountain* in the files checked (WLC). Bahurim is his town (19:16; 1 Kings 2:8). See
+[[Ziba and Shimei]] and [[Shimei (son of Gera)]]. Source: stored WEB 2 Samuel 3:16; 16:5–13; 19:16. Hebrew WLC,
+2026-12-09.
+
 ## Appears in
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal weeping *to Bahurim*, and Abner sends him back.
+- [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei comes out of it cursing David and throwing stones.
 
 ## Related places
 - [[The Mount of Olives]] — the ridge David crosses before reaching it (15:30; 16:1, 5)
@@ -39,5 +49,5 @@ Source: stored WEB 2 Samuel 3:16; 16:5; 17:18; 19:16. WEB 1 Kings 2:8 and Isaiah
 
 ## Events here
 - Paltiel turns back from following Michal — 2 Samuel 3:16, [[Abner Comes Over to David]]
-- Shimei comes out cursing David — 2 Samuel 16:5 *(not yet ingested)*
+- Shimei comes out cursing David and throwing stones — 2 Samuel 16:5–13, [[Ziba and Shimei]]
 - Jonathan and Ahimaaz hide in a well — 2 Samuel 17:18 *(not yet ingested)*

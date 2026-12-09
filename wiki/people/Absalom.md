@@ -149,6 +149,15 @@ he fled from Absalom his son* (WLC). See [[David Flees Jerusalem]] and
 
 Source: stored WEB 2 Samuel 13:34, 37–38; 15:6, 13–37. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The kingdom into the hand of Absalom your son* — 2 Samuel 16:8, 11
+
+Absent again, and named by others. Shimei says *Yahweh has delivered the kingdom into the hand of Absalom your son*
+(16:8), the words of Samuel's sentence on Saul turned on David (1 Samuel 15:28). David says *my son, who came out of my
+bowels, seeks my life* (16:11): the promise's phrase for the heir (7:12), and the words he once used of Saul (1 Samuel
+20:1). Through 15:13–37 he was never called David's son; here both men call him that. See [[Ziba and Shimei]] and
+[[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]]. Source: stored WEB 1 Samuel 15:28; 20:1; 2 Samuel
+7:12; 16:8, 11. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -165,10 +174,14 @@ Source: stored WEB 2 Samuel 13:34, 37–38; 15:6, 13–37. Hebrew WLC (OpenScrip
   sends for Ahithophel — 2 Samuel 15:1–12, [[Absalom's Conspiracy]].
 - The hearts of Israel follow him; David flees the city before him; enters Jerusalem as Hushai does — 2 Samuel 15:13–37,
   [[David Flees Jerusalem]].
+- Named by Shimei as the one to whom Yahweh has given the kingdom, and by David as *my son … seeks my life* — 2 Samuel
+  16:8, 11, [[Ziba and Shimei]].
 - Takes his father's concubines; Ahithophel's counsel and Hushai's; dies in the oak — 2 Samuel 16:15–18:33 *(not yet
   ingested)*.
 
 ## Appears in
+- [[Ziba and Shimei]] — 2 Samuel 16:8, 11; not present; *Yahweh has delivered the kingdom into the hand of Absalom your
+  son*; *my son, who came out of my bowels, seeks my life*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:13–14, 19, 31, 34, 37; *the hearts of the men of Israel are after Absalom*;
   *Absalom came into Jerusalem*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1–12; the chariot and fifty runners; *Oh that I were made judge*; *Absalom

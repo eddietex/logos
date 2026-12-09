@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Joab Murders Abner]] — **2 Samuel 3:39** — *I am weak today, though anointed king. These men, the sons of Zeruiah
   are too hard for me. May Yahweh reward the evildoer according to his wickedness.*
-- **2 Samuel 16:9–10** *(not yet ingested; stored WEB)* — Abishai: *Why should this dead dog curse my lord the king?
+- [[Ziba and Shimei]] — **2 Samuel 16:9–10** *(stored WEB)* — Abishai: *Why should this dead dog curse my lord the king?
   Please let me go over and take off his head.* The king: *What have I to do with you, you sons of Zeruiah?*
 - **2 Samuel 19:21–22** *(not yet ingested; stored WEB; WLC 19:22–23)* — Abishai: *Shouldn't Shimei be put to death for
   this, because he cursed Yahweh's anointed?* David: *What have I to do with you, you sons of Zeruiah, that you should
@@ -56,3 +56,13 @@ The phrase records a king who cannot rule his own commanders and says so. See [[
 Sources: stored WEB 1 Samuel 25:3; 26:8; 2 Samuel 2:32; 3:25, 30, 39; 16:9–10; 19:21–22. WEB 1 Kings 2:5, 34 checked at
 bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), `Num`, `1Sam`, `2Sam`, and `1Kgs`, checked 2026-12-01.
+
+### 2 Samuel 16:9–10 now ingested
+
+The second refusal gives a reason the first did not: *Because he curses, and because Yahweh has said to him, 'Curse
+David;' who then shall say, 'Why have you done so?'* (16:10). At 3:39 David left the killers to Yahweh after the fact; here
+he leaves the curser to Yahweh before it, and adds *my son, who came out of my bowels, seeks my life. How much more this
+Benjamite* (16:11). Abishai's offer to *take off his head* (16:9) is the act David once threatened Goliath with (1 Samuel
+17:46). The written text of 16:10 has *kî … wəḵî*, *because … and because*, the margin *kōh … kî*, *so let him curse, for*
+(WLC). See [[Ziba and Shimei]] and [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source:
+stored WEB 1 Samuel 17:46; 2 Samuel 16:9–11. Hebrew WLC, 2026-12-09.
