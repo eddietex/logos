@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - Genesis 34:1–31 — Dinah, Shechem son of Hamor, and the massacre by Simeon and Levi
-- [[Amnon and Tamar]] — 2 Samuel 13:1–22 — Tamar, Amnon, and Absalom's silence; 13:23–39 *(not yet ingested)*, the
-  killing of Amnon by Absalom
+- [[Amnon and Tamar]] — 2 Samuel 13:1–22 — Tamar, Amnon, and Absalom's silence
+- [[Absalom Kills Amnon]] — 2 Samuel 13:23–39 — the killing of Amnon by Absalom, and his flight
 - Deuteronomy 22:28–29; Exodus 22:16–17 — the law's remedy, offered in one case and refused in the
   other — [[Marriage Accusations and Sexual Offenses]], [[Laws of Holiness and Compassion]], and
   [[The Unbetrothed Virgin - Exodus 22.16-17 and Deuteronomy 22.28-29]]
@@ -101,6 +101,24 @@ has no counterpart to: *speak to the king; for he will not withhold me from you*
 Leviticus 18:9, 11 and 20:17. See [[Amnon and Tamar]] and
 [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]]. Source: stored WEB Genesis
 34:2–7; 2 Samuel 13:12–22; Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 13:23–39 now ingested
+
+The table's last five rows hold. *After two full years* (*lišnāṯayim yāmîm*, 13:23, WLC) against *on the third day*
+(Genesis 34:25); a shearing feast and a man *merry with wine* (13:28) against a city *sore* from circumcision (34:25);
+one man dead against every male; and the avenger's flight to Geshur (13:37–38) against Jacob's household moving to
+Bethel (35:1–5). Two further points:
+
+- **The reason given.** Jonadab names it in the rape's own verb: *determined from the day that he forced (ʿannōṯô) his
+  sister Tamar* (13:32). Simeon and Levi gave theirs as a question, *Should he deal with our sister as with a prostitute?*
+  (34:31). Both make the sister the reason; neither sister is present.
+- **The father afterward.** Jacob rebukes his sons, *You have troubled me* (34:30), and curses their anger on his deathbed
+  (49:5–7). David says nothing to Absalom; he *mourned for his son every day*, was *comforted concerning Amnon*, and
+  *longed to go out to Absalom*, or ceased to go out against him (13:37–39). Neither father judges the rape; Jacob
+  judges the revenge and David does not.
+
+See [[Absalom Kills Amnon]]. Source: stored WEB Genesis 34:25, 30–31; 35:1–5; 49:5–7; 2 Samuel 13:23–39. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
 
 ## Significance
 

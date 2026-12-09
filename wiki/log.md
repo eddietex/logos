@@ -31836,3 +31836,59 @@ morphhb), files `Gen`, `Exod`, `Lev`, `Num`, `Deut`, `Josh`, `Judg`, `Ruth`, `1S
 downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the
 Greek and Qumran plus at 13:21; the ancient versions at 13:16; the claim that *šāḵaḇ ʾōṯāh* marks force; Isaiah 54:1
 and Lamentations 1 for *šōmēmâ*; Hosea 9:4 and Jeremiah 16:7 for mourners' bread; the sense of *passîm*.
+
+## [2026-12-09] ingest | 2 Samuel 13.23-39 — Absalom Kills Amnon
+
+Unattended run (`/ingest auto`). Created [[Absalom Kills Amnon]] (2 Samuel 13:23–39): *after two full years*, Absalom's
+sheep shearers at Baal Hazor; the king invited, declining, *but blessed him*; *Why should he go with you?*; *when Amnon's
+heart is merry with wine … Haven't I commanded you? Be courageous, and be valiant!*; the king's sons flee on their
+mules; the false report, *not one of them left*; the king's torn garments; Jonadab's *Amnon only is dead … determined
+from the day that he forced his sister Tamar*; the watchman; *wept very bitterly*; Absalom's flight to Talmai *the son
+of Ammihur* for three years; *David mourned for his son every day*; *longed to go out to Absalom; for he was comforted
+concerning Amnon*. New place [[Baal Hazor]]. New connections
+[[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]] and
+[[Haven't I Commanded You - Joshua 1.9, 2 Samuel 2.7, and 2 Samuel 13.28]] (verbal parallels), and
+[[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]] (motif). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes, people, and places); people [[Absalom]], [[Amnon]], [[David]],
+[[Jonadab (son of Shimeah)]], [[Talmai (king of Geshur)]], [[Tamar (daughter of David)]], and
+[[Shammah (son of Jesse)]]; places [[Geshur]] and [[Jerusalem]]; themes [[Vengeance]], [[Brotherhood]],
+[[Mourning and Lament]], [[Hospitality]], [[Deception]], [[Blessing]], [[Birthright and the Firstborn]], [[Judgment]],
+[[Wisdom]], and [[Life and Death]]; connections [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]],
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]],
+[[Dinah and Tamar - Two Rapes and Two Avenging Brothers]],
+[[Neither Good nor Bad - Genesis 31.24, 29 and 2 Samuel 13.22]],
+[[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]],
+[[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]], and
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]] (new sections); cross-references added on
+[[Joseph Sold into Slavery]], [[Judah and Tamar]], [[The Stolen Blessing]], [[Jacob's Flight from Laban]],
+[[David, Nabal, and Abigail]], [[Saul and the Medium at Endor]], [[Abimelech Made King at Shechem]],
+[[The Death of Samson]], [[The Levite's Concubine at Gibeah]], [[Ruth at the Threshing Floor]],
+[[One Event Comes to All]], [[After the Death of Moses]], [[David Anointed King over Judah]], and
+[[Sons Born to David in Hebron]]; *not yet ingested* references replaced on [[Amnon and Tamar]],
+[[The Death of Bathsheba's Child]], and [[Nathan's Parable]]. Also updated `wiki/books/index.md` (25 / 43), People
+Index A-E (three revised), F-M (one revised), N-Z (three revised), `wiki/places/index.md` (one new, two revised),
+`wiki/themes/index.md` (ten revised), Connections Index D-H (two new, two revised), I-N (one new, one revised), O-S
+(three revised), T-Z (one revised), and `wiki/index.md`. Frontmatter totals: 558 passages, 469 people, 654 places,
+88 themes, 1087 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 13:23–39 and title stand; 14:1 opens a new movement with Joab. *Ephraim* in
+*Baal Hazor, which is beside Ephraim* gets no page: the text does not say whether it is a town or the tribe's
+territory, and a town page would collide with the person page [[Ephraim]] and force the `(person)`/`(town)` renames; the
+question is recorded on [[Baal Hazor]] and deferred until a passage names the town unambiguously. *Ammihur* (Ketiv;
+Qere *Ammihud*) is kept as an alias on [[Talmai (king of Geshur)]] with no page, as before. No pages for Absalom's
+servants, the watchman, or the king's sons as a group. [[God]] is not listed under people; he is not named in the
+pericope. *Pāraṣ bə-*, *pressed*, is noted on [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]] rather than
+given a page of its own.
+
+Recorded, not resolved: whether Absalom meant the king to come (13:24); whether *Why should he go with you?* was
+suspicion (13:26); the sense of *śûmâ* (13:32); how Jonadab knew; *behind him* and the Greek plus (13:34); Ammihur or
+Ammihud (13:37); which son David mourned (13:37); *wattəḵal … lāṣēʾṯ ʾel-ʾaḇšālôm* as longing or ceasing hostility, with
+its missing subject (13:39). No contradiction between pages surfaced.
+
+Sources: 2 Samuel 13:23–39 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel, Ecclesiastes). 1 Kings 1:5–6,
+33 and 2 Kings 5:23 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `2Kgs`, `1Chr`, `Ruth`, `Job`, `Eccl`, `Jer`, `Ezek`, `Amos`, `Nah`, and `Zeph`,
+downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the
+readings of *śûmâ*; the Greek plus at 13:34; the Greek and Qumran *spirit* at 13:39; the site of Baal Hazor and the town
+Ephraim; Esther 1:10; the twenty-two years of Jacob's mourning computed from Genesis ages.

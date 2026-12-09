@@ -841,6 +841,7 @@ foreigners**, and Israel's confession of them is a single line about a wandering
   *rêqām*, the word and verb of 31:42.
 - 1 Samuel 19:11–17 — Michal's teraphim in David's bed, the closest parallel to Rachel's — [[Michal Helps David Escape]]
 - [[Neither Good nor Bad - Genesis 31.24, 29 and 2 Samuel 13.22]] — *Absalom spoke to Amnon neither good nor bad*
+- [[Absalom Kills Amnon]] (2 Samuel 13:23–28) — Absalom's shearing; the end of *neither good nor bad* (31:24; 13:22)
 
 ## Notes
 

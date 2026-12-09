@@ -43,9 +43,10 @@ Chronicles' *Shimea* than to 1 Samuel's *Shammah*; *David's brother* settles whi
 - Follows Saul to the battle — 1 Samuel 17:13. [[David Comes to the Camp]]
 - Presumably among *his brothers* who go down to David at the cave of Adullam — 1 Samuel 22:1. [[The Cave of Adullam]]
 
-- Named as father of Jonadab — 2 Samuel 13:3, [[Amnon and Tamar]].
+- Named as father of Jonadab — 2 Samuel 13:3, [[Amnon and Tamar]]; again 13:32, [[Absalom Kills Amnon]].
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:32; *Jonadab, the son of Shimeah, David's brother*.
 - [[Amnon and Tamar]] — 2 Samuel 13:3; *Shimeah, David's brother*, Jonadab's father.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
 - [[David Comes to the Camp]] — 1 Samuel 17:13; *the third Shammah*, one of the three who followed Saul.

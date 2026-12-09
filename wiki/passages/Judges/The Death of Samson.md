@@ -198,6 +198,8 @@ triumph with their god's image down. See [[Dagon Fallen - Samson's Pillars and t
 - Genesis 21:6; 26:8; 39:14; Exodus 32:6 — *ṣāḥaq* (stored WEB).
 - [[The Levite's Concubine at Gibeah]] — Judges 19:6, 9, 22; *let your heart be merry*.
 - Hebrews 11:32 — *Gideon, Barak, Samson, Jephthah* (WEB at bible-api.com; not stored).
+- [[Absalom Kills Amnon]] (2 Samuel 13:28) — *when Amnon's heart is merry with wine*; see
+  [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]
 
 ## Notes
 

@@ -228,6 +228,8 @@ without mentioning it: Abner makes Ishbosheth king *over Gilead* first of all hi
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:8–11) — Abner makes Ishbosheth king over Gilead and all Israel
 - [[David King over All Israel]] (2 Samuel 5:1–5) — the elders of Israel anoint David at Hebron
 - 2 Samuel 21:12–14 *(not yet ingested)* — Saul's bones taken from Jabesh to the tomb of Kish
+- [[Absalom Kills Amnon]] (2 Samuel 13:28) — *be valiant* (*wihyû liḇnê-ḥāyil*), word for word (2:7); see
+  [[Haven't I Commanded You - Joshua 1.9, 2 Samuel 2.7, and 2 Samuel 13.28]]
 
 ## Notes
 

@@ -522,7 +522,20 @@ brother takes her in and hates the half-brother (13:22). As at Shechem, the aven
 34:25). See [[Amnon and Tamar]] and [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]]. Source: stored WEB Genesis
 34:25; 2 Samuel 13:1–22.
 
+### *Amnon my brother* — 2 Samuel 13:23–39
+
+Absalom asks for him as *ʾamnôn ʾāḥî*, *Amnon my brother* (13:26), and kills him. The rape of a sister by a half-brother
+is answered by the full brother's murder of the half-brother: the household of six mothers (3:2–5) divides along its
+mothers' lines, as Jacob's did when Simeon and Levi, *Dinah's brothers*, took their swords (Genesis 34:25). The rumor
+that *Absalom has slain all the king's sons* (13:30) imagines Abimelech's crime, a son killing all his brothers (Judges
+9:5). The king's sons flee on their mules and come home weeping (13:29, 36). Cain killed Abel *in the field* (Genesis
+4:8); the next chapter's woman of Tekoa will tell of two brothers who *fought together in the field* (14:6, stored WEB;
+not yet ingested). See [[Absalom Kills Amnon]]. Source: stored WEB Genesis 4:8; 34:25; Judges 9:5; 2 Samuel 3:2–5;
+13:23–39; 14:6.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *Amnon my brother*; the full brother kills the half-brother; *all the
+  king's sons* reported dead.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *my sister*, *my brother*; *He is your brother*; the full brother's hatred.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:9–11; Joab and Abishai's pact of mutual rescue.
 - [[David King over All Israel]] — 2 Samuel 5:1; *we are your bone and your flesh*.

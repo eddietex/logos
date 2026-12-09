@@ -49,6 +49,15 @@ hidden *in Yahweh's house six years* and then crowned, *they made him king, and 
 11:3, 12, WEB checked at bible-api.com; not yet ingested). The book of Judges gives the last word to
 God, who *repaid the wickedness of Abimelech* (9:56).
 
+### A rumor of the same crime — 2 Samuel 13:30
+
+When Absalom's servants kill Amnon, the first report to David is *Absalom has slain all the king's sons, and there is not
+one of them left!* (*wəlōʾ-nôṯar mēhem ʾeḥāḏ*, 2 Samuel 13:30, WLC). *Nôṯar*, *left*, is the verb of Judges 9:5, *Jotham
+… was left* (*wayyiwwāṯēr*). The rumor describes Abimelech's crime, a son killing all his father's sons, and it is
+false: *Amnon only is dead* (13:32). It is a fourth scene of the pattern that does not happen, and its falseness is the
+point of the scene: the king tears his clothes for a massacre that did not take place. See [[Absalom Kills Amnon]].
+Source: stored WEB Judges 9:5; 2 Samuel 13:30–33. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Significance
 
 - **A house of seventy is a dynasty in miniature.** Gideon's seventy sons echo the seventy of Jacob's

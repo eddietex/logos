@@ -700,7 +700,15 @@ house. Chronicles ends with the blessing already given: *you, Yahweh, have bless
 [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]]. Source: stored WEB 1 Samuel 12:22; 2 Samuel
 6:20; 7:29. WEB 1 Chronicles 17:27 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *He would not go, but blessed him* — 2 Samuel 13:25
+
+David declines Absalom's invitation *but blessed him* (*wayḇārăḵēhû*, 13:25, WLC), the leave-taking blessing a superior
+gives, as David *blessed the people in the name of Yahweh of Armies* after the ark came up (6:18). The blessing is given
+on the way to the murder of his firstborn by the son he blesses. The narrator does not comment. See
+[[Absalom Kills Amnon]]. Source: stored WEB 2 Samuel 6:18; 13:25; Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
 
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:29; *let it please you to bless the house of your servant*; *bless* three times; Chronicles has it already blessed.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12, 18, 20; *because of God's ark*; *blessed the people in the name of Yahweh of Armies*; *returned

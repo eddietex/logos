@@ -16,7 +16,7 @@ tags: [connection]
   David, and it was very sick* … *On the seventh day, the child died.*
 - [[Amnon and Tamar]] — **2 Samuel 13:1–22** — *Amnon … forced her, and lay with her*; Tamar: *this great wrong
   (hārāʿâ haggəḏôlâ) in sending me away*; *Absalom hated Amnon*. Stored WEB.
-- **2 Samuel 13:28–29** *(not yet ingested; stored WEB)* — Absalom: *when I tell you, 'Strike Amnon,' then kill him*;
+- [[Absalom Kills Amnon]] — **2 Samuel 13:28–29** — Absalom: *when I tell you, 'Strike Amnon,' then kill him*;
   *The servants of Absalom did to Amnon as Absalom had commanded.*
 - **2 Samuel 16:21–22** *(not yet ingested; stored WEB)* — Ahithophel: *Go in to your father's concubines*; *So they
   spread a tent for Absalom on the top of the house, and Absalom went in to his father's concubines in the sight of all
@@ -68,6 +68,16 @@ whether Yahweh will not be gracious to me* (12:22) is David's only recorded plea
 pericope then turns, in the verse after the death, to a son Yahweh *loved* (12:24): the house that will have the sword
 forever also has the heir of 7:12. See [[The Death of Bathsheba's Child]], [[Bathsheba's First Son]], and
 [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]]. Source: stored WEB 2 Samuel 12:15–25.
+
+### The sword's first son — 2 Samuel 13:23–39 (ingested 2026-12-09)
+
+The third part of the sentence begins with Amnon. *The servants of Absalom did to Amnon as Absalom had commanded* (13:29);
+the narrator names the agent, as at 12:15 (*Yahweh struck*), and here the agent is a son of David. The rumor goes
+further than the fact, *Absalom has slain all the king's sons, and there is not one of them left* (13:30), as if the
+whole house had fallen at once; Jonadab reduces it to *Amnon only is dead* (13:32). The order of the sentence's parts is
+followed in the order of the narrative: the child (12:18), Amnon (13:29), the concubines (16:22), Absalom (18:15). The
+chapter does not refer to Nathan, and David does not either; he *mourned for his son every day* (13:37). See
+[[Absalom Kills Amnon]]. Source: stored WEB 2 Samuel 12:15–18; 13:28–37; 16:22; 18:15.
 
 ## Significance
 

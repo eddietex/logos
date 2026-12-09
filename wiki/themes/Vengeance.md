@@ -348,7 +348,20 @@ killed. At Shechem the brothers waited three days (Genesis 34:25). See [[Amnon a
 [[Neither Good nor Bad - Genesis 31.24, 29 and 2 Samuel 13.22]]. Source: stored WEB Genesis 31:24, 29; 34:25; 2 Samuel
 13:20–23.
 
+### *From the day that he forced his sister Tamar* — 2 Samuel 13:23–39
+
+The revenge comes *after two full years* (13:23), at a sheep-shearing feast, by servants on a command, *when Amnon's
+heart is merry with wine* (13:28). Jonadab gives the motive in the chapter's own verb: *by the appointment of Absalom
+this has been determined from the day that he forced (ʿannōṯô) his sister Tamar* (13:32). At Shechem Simeon and Levi
+struck on the third day, *when they were sore* (Genesis 34:25), and killed a city; Absalom waits two years and kills one
+man. The law gives no blood-avenger for rape, and the king who could have judged *was very angry* and did nothing
+(13:21). The avenger then flees (13:34–38), as the manslayer of Numbers 35 must, but to a foreign king, not a city of
+refuge. See [[Absalom Kills Amnon]] and [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]]. Source: stored WEB
+Genesis 34:25; Numbers 35; 2 Samuel 13:21–39; Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *determined from the day that he forced his sister Tamar*; the brother
+  kills the brother at a feast, and flees.
 - [[Amnon and Tamar]] — 2 Samuel 13:20–22; *hold your peace*; *Absalom hated Amnon*; the silence before the revenge.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:8; *Yahweh has avenged my lord the king today of Saul, and of his offspring*; the claim rejected.
 - [[Joab Murders Abner]] — 2 Samuel 3:27, 30, 39; Joab kills Abner *for the blood of Asahel his brother*; David leaves the evildoer to Yahweh.

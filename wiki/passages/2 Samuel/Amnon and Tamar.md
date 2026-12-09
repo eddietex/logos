@@ -368,8 +368,8 @@ does not judge any of them aloud; the words, *folly*, *force*, *hate*, *desolate
 - [[Give Me Bread to Eat - Barah in 2 Samuel 3, 12, and 13]] — the word for eating
 - [[The Unbetrothed Virgin - Exodus 22.16-17 and Deuteronomy 22.28-29]] — *he may not put her away*
 - [[A Garment Used as Evidence - The Coat and the Cloak]] — the garment motif
-- 2 Samuel 13:23–39 *(not yet ingested; stored WEB)* — *after two full years*; Amnon killed; *determined from the day
-  that he forced his sister Tamar* (13:32)
+- [[Absalom Kills Amnon]] (2 Samuel 13:23–39) — *after two full years*; Amnon killed; *determined from the day that he
+  forced his sister Tamar* (13:32); *don't let my lord the king take the thing to his heart* (13:33)
 - 2 Samuel 14:27 *(not yet ingested; stored WEB)* — Absalom's daughter Tamar, *a woman with a beautiful face*
 - 1 Chronicles 3:9 *(not yet ingested; WEB checked)* — *and Tamar was their sister*
 - Jeremiah 2:37 *(not yet ingested; WEB checked)* — *your hands on your head*

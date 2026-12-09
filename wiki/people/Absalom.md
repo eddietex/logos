@@ -45,16 +45,38 @@ day that he forced his sister Tamar* (13:32). See [[Amnon and Tamar]],
 
 Source: stored WEB Genesis 31:24, 29; 34:5; 2 Samuel 13:1–23, 32. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Haven't I commanded you?* — 2 Samuel 13:23–39
+
+*After two full years* (13:23) he holds a sheep-shearing at [[Baal Hazor]] and invites *all the king's sons*. He asks
+the king himself to come; David declines and *blessed him*, and Absalom asks for *Amnon my brother* by name. The king's
+*Why should he go with you?* is not answered; Absalom *pressed him* (*wayyip̄roṣ-bô*, the verb of Perez) until he let
+them go (13:24–27). His order to his servants uses the words of a war-charge: *Don't be afraid. Haven't I commanded you?
+Be courageous, and be valiant!*, Yahweh's *Haven't I commanded you? Be strong* to Joshua (Joshua 1:9) and David's *be
+valiant* (*wihyû liḇnê-ḥāyil*) to Jabesh (2:7), with an emphatic *I* (13:28). They kill Amnon *when his heart is merry
+with wine*, *as Absalom had commanded* (13:28–29). The report that reaches David says *Absalom has slain all the king's
+sons* (13:30); Jonadab says it was *by the appointment* (*ʿal-pî*, *by the mouth*) *of Absalom … determined from the day
+that he forced his sister Tamar* (13:32). *Absalom fled*, three times (13:34, 37, 38), to his grandfather
+[[Talmai (king of Geshur)]], and *was there three years*. The pericope ends with David *longing to go out to Absalom*,
+or ceasing to go out against him; the Hebrew allows both (13:39). See [[Absalom Kills Amnon]],
+[[Haven't I Commanded You - Joshua 1.9, 2 Samuel 2.7, and 2 Samuel 13.28]],
+[[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]], and
+[[Dinah and Tamar - Two Rapes and Two Avenging Brothers]].
+
+Source: stored WEB Joshua 1:9; 2 Samuel 2:7; 13:23–39. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
   12:11, [[Nathan's Parable]]; carried out at 16:22 *(not yet ingested)*.
 - Tells Tamar *hold your peace*; takes her into his house; speaks to Amnon *neither good nor bad* — 2 Samuel 13:20–22,
   [[Amnon and Tamar]].
-- Kills Amnon and flees to Geshur — 2 Samuel 13:23–39 *(not yet ingested)*.
+- Has Amnon killed at his sheep-shearing; flees to Talmai at Geshur for three years — 2 Samuel 13:23–39,
+  [[Absalom Kills Amnon]].
 - Revolts at Hebron; dies in the oak — 2 Samuel 15–18 *(not yet ingested)*.
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; the shearing at Baal Hazor; *Haven't I commanded you?*; Amnon killed;
+  *Absalom fled* to Geshur.
 - [[Amnon and Tamar]] — 2 Samuel 13:1, 4, 20–22; *a beautiful sister*; *hold your peace, my sister*; *Absalom hated
   Amnon*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *the third, Absalom the son of Maacah the daughter of Talmai king of
@@ -78,3 +100,5 @@ Source: stored WEB Genesis 31:24, 29; 34:5; 2 Samuel 13:1–23, 32. Hebrew WLC (
 - [[Birthright and the Firstborn]]
 - [[Vengeance]]
 - [[Brotherhood]]
+- [[Deception]]
+- [[Hospitality]]

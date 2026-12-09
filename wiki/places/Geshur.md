@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Absalom's refuge — 2 Samuel 13:37–38
+
+*But Absalom fled, and went to Talmai the son of Ammihur, king of Geshur … So Absalom fled, and went to Geshur, and was
+there three years* (13:37–38; WLC *gəšûr*). The kingdom of [[Talmai (king of Geshur)]], [[Absalom]]'s grandfather,
+lies outside David's rule, and Absalom stays there out of reach after killing Amnon; *Geshur in Syria* (15:8, stored
+WEB; not yet ingested) places it in the north. Joab will go there to bring him back (14:23, stored WEB; not yet
+ingested). See [[Absalom Kills Amnon]].
+
+Source: stored WEB 2 Samuel 13:37–38; 14:23; 15:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### Talmai's kingdom — 2 Samuel 3:3
 
 *Absalom the son of Maacah the daughter of Talmai king of Geshur* (3:3; WLC *meleḵ gəšûr*). Geshur now has a king, and
@@ -43,6 +53,7 @@ The land of the Geshurites, named as a border of Og's kingdom of Bashan (Joshua 
 Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:37–38; Absalom flees to Talmai and stays three years.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Talmai king of Geshur*, father of Absalom's mother.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; southern [[The Geshurites]] raided by David toward Shur and
   Egypt (relation to northern Geshur unresolved).
@@ -55,4 +66,5 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 - [[The Ashurites]] — *Geshur* is the Syriac and Vulgate reading of 2 Samuel 2:9 (recalled, not checked)
 
 ## Events here
+- Absalom flees here to his grandfather and stays three years (2 Samuel 13:37–38).
 - Named as the edge of Og's realm (Joshua 12:5); never conquered (13:13).

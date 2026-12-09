@@ -592,7 +592,17 @@ Tamar to cook *in my sight*. Amnon carries it out word for word, and the king is
 plain *He is sick* to keep Saul's messengers from David's bed (1 Samuel 19:14). See [[Amnon and Tamar]] and
 [[Michal Helps David Escape]]. Source: stored WEB 1 Samuel 19:14; 2 Samuel 13:2–7. Hebrew WLC, 2026-12-09.
 
+### *Please let the king … go* — 2 Samuel 13:24–28
+
+Absalom's invitation hides its purpose: he asks the king and his servants first, then *If not, please let my brother
+Amnon go with us* (13:24–26). The king asks *Why should he go with you?* and gets no answer (13:26). Amnon had used a
+request to the king to get Tamar into his house (13:6–7); Absalom uses one to get Amnon to his feast, and both times the
+king sends. Absalom's earlier *hold your peace* and two years of speaking *neither good nor bad* (13:20–22) turn out to
+have been the concealment of a decision *determined from the day that he forced his sister* (13:32). See
+[[Absalom Kills Amnon]]. Source: stored WEB 2 Samuel 13:6–7, 20–32.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:24–28; the invitation; *Why should he go with you?* unanswered.
 - [[Amnon and Tamar]] — 2 Samuel 13:5–7; *pretend to be sick*; the king deceived into sending Tamar.
 - [[David and Bathsheba]] — 2 Samuel 11:6–25; the three invitations home; the letter; Joab's scripted report.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:3; the princes' charge that David's comforters came *to spy it out*.

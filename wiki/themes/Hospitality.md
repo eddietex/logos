@@ -311,7 +311,19 @@ Now ingested: the traveler is named three ways, *hēleḵ*, *ʾōrēaḥ*, and *
 the duty to feed him is what sets the rich man's theft in motion. The parable does not decode the guest. See
 [[Nathan's Parable]]. Source: stored WEB 2 Samuel 12:4. Hebrew WLC, 2026-12-09.
 
+### The shearing feast as a trap — 2 Samuel 13:23–29
+
+Absalom's sheep-shearing is open hospitality: he invites *all the king's sons*, then the king and his servants (13:23–24).
+The king declines as a considerate guest, *lest we be burdensome to you* (*niḵbaḏ*, *be heavy*, 13:25). The host's
+instruction to his servants is to watch for the moment *when Amnon's heart is merry with wine* (13:28), and the
+guest is killed at the table. Nabal refused hospitality at his shearing and died after his feast (1 Samuel 25); Absalom
+offers it and kills at his. See [[Absalom Kills Amnon]],
+[[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]], and
+[[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]. Source: stored WEB 1 Samuel 25; 2 Samuel 13:23–29.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:23–29; the shearing feast; *lest we be burdensome to you*; the guest killed
+  *when his heart is merry with wine*.
 - [[Nathan's Parable]] — 2 Samuel 12:4; a traveler fed with the poor man's lamb.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:7–13; *You will eat bread at my table continually*; *like one of the king's sons*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:20–21; David makes Abner and his twenty men a feast and sends him away in peace.

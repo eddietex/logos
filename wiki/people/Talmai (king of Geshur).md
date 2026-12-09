@@ -25,11 +25,24 @@ The text makes no connection between the two, though the king's grandson is born
 Source: stored WEB Numbers 13:22; Joshua 15:14; Judges 1:10; 2 Samuel 3:3; 13:37–38; 15:8. WEB 1 Chronicles 3:2
 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Absalom's refuge — 2 Samuel 13:37–38
+
+*But Absalom fled, and went to Talmai the son of Ammihur, king of Geshur* (13:37). The written text (Ketiv) has
+*ʿmyḥwr*, *Ammihur*, and the margin (Qere) *ʿammîhûḏ*, *Ammihud*, a name borne by three men in Numbers (1:10; 34:20,
+28); the WEB follows the written form, and the wiki gives the father no page. *So Absalom fled, and went to Geshur, and
+was there three years* (13:38). The grandson who killed David's heir finds refuge with his mother's father, a foreign
+king; the text says nothing of Talmai's welcome or of any request from David to return him. Absalom will later speak of
+his vow made *while I stayed at Geshur in Syria* (15:8, stored WEB; not yet ingested). See [[Absalom Kills Amnon]].
+
+Source: stored WEB Numbers 1:10; 34:20, 28; 2 Samuel 13:37–38; 15:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Named as Maacah's father, king of Geshur — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
-- Receives his grandson Absalom in flight — 2 Samuel 13:37–38 *(not yet ingested)*.
+- Receives his grandson Absalom in flight, for three years — 2 Samuel 13:37–38, [[Absalom Kills Amnon]].
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:37–38; *Talmai the son of Ammihur, king of Geshur*; Absalom with him three
+  years.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Talmai king of Geshur*, father of Absalom's mother.
 
 ## Related people

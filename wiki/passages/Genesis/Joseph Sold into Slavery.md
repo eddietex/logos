@@ -697,6 +697,8 @@ The descent that will become the Exodus starts as a freight consignment. See
   ambush in the vocabulary of 37:20–26 — *come*, the pit, shedding blood, *beṣaʿ* — set beside the
   brothers' plot.
 - [[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]] — the only other *kəṯōneṯ passîm*, Tamar's
+- [[Absalom Kills Amnon]] (2 Samuel 13:31, 37) — *the king … tore his garments*; *David mourned for his son every day*;
+  see [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]
 
 ## Notes
 

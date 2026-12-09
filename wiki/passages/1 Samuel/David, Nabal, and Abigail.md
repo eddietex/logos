@@ -363,7 +363,7 @@ Hebron (2 Samuel 3:2–3), and his demand for Michal's return from weeping Palti
   [[Rewarding Evil for Good - A False Charge That Is Exactly True]]
 - Genesis 34:7; Deuteronomy 22:21; Judges 19:23; 20:6, 10; 2 Samuel 13:12; Psalm 14:1 — *nāḇāl* and *nəḇālâ* —
   [[Folly in Israel - Nebalah from Genesis 34 to 2 Samuel 13]]
-- Genesis 31:19; 38:12–13; 2 Samuel 13:23–28 — sheep-shearing feasts — [[Jacob's Flight from Laban]],
+- Genesis 31:19; 38:12–13; 2 Samuel 13:23–28 — sheep-shearing feasts — [[Jacob's Flight from Laban]], [[Absalom Kills Amnon]],
   [[Judah and Tamar]], [[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]]
 - 1 Kings 14:10; 16:11; 21:21; 2 Kings 9:8 — *everyone who urinates on a wall* —
   [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
@@ -391,6 +391,9 @@ Hebron (2 Samuel 3:2–3), and his demand for Michal's return from weeping Palti
 - 2 Samuel 2:2; 3:2–3, 13–16; 1 Chronicles 3:1 — Abigail, Ahinoam, Chileab/Daniel, and Michal taken from Paltiel (WEB
   checked; not yet ingested)
 - [[Amnon and Tamar]] (2 Samuel 13:13) — *you will be as one of the fools (nəḇālîm) in Israel*
+- [[Absalom Kills Amnon]] (2 Samuel 13:28, 33) — *when Amnon's heart is merry with wine*; *don't let my lord … take the
+  thing to his heart*, Abigail's words (25:25, 36); see
+  [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]
 
 ## Notes
 

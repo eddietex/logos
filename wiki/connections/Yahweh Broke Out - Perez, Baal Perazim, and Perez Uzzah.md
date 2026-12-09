@@ -52,6 +52,16 @@ didn't seek him according to the ordinance* (1 Chronicles 15:13, WEB checked).
 rise up as on Mount Perazim … that he may do his work, his unusual work* (28:21). The work is *unusual*, *zār*, because
 this time it is against his own people.
 
+### *He pressed him* — 2 Samuel 13:25, 27
+
+The verb has a milder use with *bə-*, *to press on someone*, *urge*: Saul's servants *constrained him* to eat at Endor
+(*wayyip̄rəṣû-ḇô*, 1 Samuel 28:23), and Absalom *pressed* David twice, first to come to the shearing and then to send
+Amnon (*wayyip̄roṣ-bô*, 2 Samuel 13:25, 27, WLC); Naaman *urged* Gehazi to take the silver (2 Kings 5:23, WEB checked).
+In 2 Samuel the word that named David's first victory as king (5:20) and Yahweh's breaking out on Uzzah (6:8) is next
+used of a son breaking through his father's refusal. The wiki notes the recurrence; the narrator does not draw on it.
+See [[Absalom Kills Amnon]]. Source: stored WEB 1 Samuel 28:23; 2 Samuel 5:20; 6:8; 13:25–27. WEB 2 Kings 5:23 checked
+at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Significance
 
 The same God breaks out for David and against Uzzah, and the narrator lets David name both places. In Samuel the two

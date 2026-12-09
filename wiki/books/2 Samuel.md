@@ -390,6 +390,22 @@ Absalom hated Amnon* (13:20–22). See [[Dinah and Tamar - Two Rapes and Two Ave
 [[Neither Good nor Bad - Genesis 31.24, 29 and 2 Samuel 13.22]], and
 [[Give Me Bread to Eat - Barah in 2 Samuel 3, 12, and 13]].
 
+[[Absalom Kills Amnon]] (13:23–39) takes the revenge *after two full years*. Absalom holds a sheep-shearing at
+[[Baal Hazor]], the fourth shearing feast of the narratives after Laban's, Judah's, and Nabal's, and invites the king,
+who declines and *blessed him*; asked for Amnon, David asks *Why should he go with you?* and sends him (13:23–27), as he
+sent Tamar. Absalom charges his servants in the words of Yahweh to Joshua and of David to Jabesh, *Haven't I commanded
+you? Be courageous, and be valiant!*, and they strike Amnon *when his heart is merry with wine*, Nabal's merry heart
+(13:28–29). The first report, *Absalom has slain all the king's sons, and there is not one of them left*, is Abimelech's
+crime and false; the king tears his garments and lies on the earth until Jonadab says *Amnon only is dead … determined
+from the day that he forced his sister Tamar* (13:30–35). Absalom flees to his grandfather [[Talmai (king of Geshur)]]
+for three years; *David mourned for his son every day*, Jacob's words over Joseph, and in the end *was comforted
+concerning Amnon* and *longed to go out to Absalom*, a sentence that can also mean he ceased to go out against him
+(13:37–39). The sword of 12:10 has taken its first son of David. See
+[[Sheep-Shearing Feasts - Laban, Judah, Nabal, and Absalom]],
+[[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]],
+[[Haven't I Commanded You - Joshua 1.9, 2 Samuel 2.7, and 2 Samuel 13.28]], and
+[[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -433,7 +449,7 @@ merge, or reorder them freely.
 - [x] [[The Death of Bathsheba's Child]] — 2 Samuel 12:15b–25
 - [x] [[The Capture of Rabbah]] — 2 Samuel 12:26–31
 - [x] [[Amnon and Tamar]] — 2 Samuel 13:1–22
-- [ ] Absalom Kills Amnon — 2 Samuel 13:23–39
+- [x] [[Absalom Kills Amnon]] — 2 Samuel 13:23–39
 - [ ] The Wise Woman of Tekoa — 2 Samuel 14:1–24
 - [ ] Absalom Returns to the King — 2 Samuel 14:25–33
 - [ ] Absalom's Conspiracy — 2 Samuel 15:1–12
@@ -552,6 +568,14 @@ merge, or reorder them freely.
 - [[The Poor and the Vulnerable]] — *Tamar remained desolate* (13:20)
 - [[Marriage]] — *speak to the king*; *sending me away* (13:13, 16)
 - [[Vengeance]] — *Absalom hated Amnon* (13:22)
+- [[Vengeance]] — *determined from the day that he forced his sister Tamar* (13:32)
+- [[Brotherhood]] — *Amnon my brother*; the full brother kills the half-brother (13:26–29)
+- [[Mourning and Lament]] — torn garments; *David mourned for his son every day* (13:31, 37)
+- [[Hospitality]] — the shearing feast as a trap (13:23–28)
+- [[Blessing]] — *he would not go, but blessed him* (13:25)
+- [[Birthright and the Firstborn]] — the firstborn killed by the third son (13:28–29)
+- [[Judgment]] — the sword's first son of David (13:29)
+- [[Life and Death]] — *comforted concerning Amnon, since he was dead* (13:39)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -602,7 +626,9 @@ merge, or reorder them freely.
 - [[Amnon]] — David's firstborn; feigns sickness and forces his half-sister (13:1–17)
 - [[Tamar (daughter of David)]] — *Absalom's sister*; refuses, is forced, put out, and *desolate* (13:1–20)
 - [[Absalom]] — *hold your peace, my sister*; hates Amnon (13:20–22)
-- [[Jonadab (son of Shimeah)]] — Amnon's cousin, *a very subtle man* (13:3–5)
+- [[Jonadab (son of Shimeah)]] — Amnon's cousin, *a very subtle man* (13:3–5); *Amnon only is dead* (13:32–35)
+- [[Absalom]] — kills Amnon at his shearing and flees to Geshur (13:23–38)
+- [[Talmai (king of Geshur)]] — *the son of Ammihur*, Absalom's refuge for three years (13:37–38)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -647,3 +673,5 @@ merge, or reorder them freely.
 - [[Rabbah]] — *the royal city*, *the city of waters*; taken by Joab and David (12:26–29)
 - [[Jerusalem]] — *Then David and all the people returned to Jerusalem* (12:31); Amnon's house and Absalom's
   (13:7–20)
+- [[Baal Hazor]] — *beside Ephraim*; Absalom's shearing, where Amnon is killed (13:23–29)
+- [[Geshur]] — Absalom's refuge for three years (13:37–38)

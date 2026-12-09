@@ -139,6 +139,8 @@ No named earthly place appears.
   9:11's bread not to the wise and 9:5's forgotten memory.
 - [[Cast Your Bread on the Waters]] — Ecclesiastes 11:1–6; 9:10's whole-handed work and 9:11's time and chance
   become commands to sow morning and evening without knowing which will prosper.
+- [[Absalom Kills Amnon]] (2 Samuel 13:28) — *a merry heart* with wine (9:7), in the narratives the moment before a
+  blow; see [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]
 
 ## Notes
 

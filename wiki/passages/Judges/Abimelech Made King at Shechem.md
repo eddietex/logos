@@ -218,6 +218,8 @@ killing his seventy brothers*. See [[The Fall of Abimelech]].
 - 2 Samuel 5:1–3 ([[David King over All Israel]]); 2 Kings 10:1–7; 11:1–2 — WEB checked at bible-api.com; 2 Kings not yet
   ingested.
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:9) — Abner *made him king*; the causative of *mālaḵ* with one man as subject
+- [[Absalom Kills Amnon]] (2 Samuel 13:30) — *Absalom has slain all the king's sons, and there is not one of them
+  left*, a false report of Abimelech's crime (9:5)
 
 ## Notes
 

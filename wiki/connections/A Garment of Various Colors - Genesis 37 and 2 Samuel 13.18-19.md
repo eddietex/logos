@@ -48,6 +48,16 @@ nearest torn garment in the books of Samuel; Tamar's *məʿîlîm* (13:18) is th
 whether *kəṯōneṯ passîm* was simply the name of a princely garment. The verse explaining the robes (13:18) reads like an
 explanatory note, and its grammar is awkward.
 
+### The father's torn garments — 2 Samuel 13:31
+
+Genesis 37 tears two garments: the coat, by the brothers' hands, and Jacob's own clothes, *Jacob tore his clothes* (37:34),
+when he believes his son is dead. 2 Samuel 13 also tears two: Tamar's robe, by her own hands (13:19), and, two years
+later, the king's: *the king arose, and tore his garments, and lay on the earth* (13:31), when he believes all his sons
+are dead. Both fathers then *mourned for his son* (Genesis 37:34; 2 Samuel 13:37). The torn garment of the daughter
+drew no recorded mourning from the king; the report about his sons did. See [[Absalom Kills Amnon]] and
+[[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]. Source: stored WEB Genesis 37:34; 2 Samuel 13:19,
+31, 37.
+
 ## Significance
 
 **The only two people in the Hebrew Bible who wear this garment are both the victims of a brother.** The repetition

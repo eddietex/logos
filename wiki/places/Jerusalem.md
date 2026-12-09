@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### The king hears, and the king's sons return — 2 Samuel 13:30–36
+
+Not named, but the king is at home when *the news came to David* from Baal Hazor that *Absalom has slain all the king's
+sons* (13:30). He tears his garments and lies on the earth, with his servants standing by (13:31); *the young man who
+kept the watch* sees many people coming *by way of the hillside behind him* (13:34), and the king's sons come in
+weeping (13:36). The watchman will stand again, at Mahanaim, for the news of Absalom's death (18:24–27, stored WEB; not
+yet ingested). See [[Absalom Kills Amnon]].
+
+Source: stored WEB 2 Samuel 13:30–36; 18:24–27.
+
 ### The king's sons' houses — 2 Samuel 13:1–22
 
 The city is not named in the pericope, but its setting is the city the king had just returned to (12:31): *your brother
@@ -215,6 +225,8 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:30–36; not named; the king hears the false report; the watchman; the sons
+  return.
 - [[Amnon and Tamar]] — 2 Samuel 13:7–20; not named; Amnon's house and Absalom's house.
 - [[The Capture of Rabbah]] — 2 Samuel 12:31; David and all the people return there from Rabbah.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 12; David stays there; the roof, the king's house, and Uriah's house.
@@ -284,3 +296,5 @@ identified. Source: stored WEB Song 7:10–8:4.
 - David, staying behind from the war, takes Bathsheba; Uriah sleeps at the king's door — 2 Samuel 11:1–13, [[David and Bathsheba]]
 - David and all the people return here from the capture of Rabbah — 2 Samuel 12:31, [[The Capture of Rabbah]]
 - Amnon forces Tamar in his house; she lives desolate in Absalom's — 2 Samuel 13:1–22, [[Amnon and Tamar]]
+- The report that all the king's sons are dead; the king tears his garments; the sons return weeping — 2 Samuel
+  13:30–36, [[Absalom Kills Amnon]]

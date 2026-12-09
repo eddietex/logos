@@ -199,7 +199,17 @@ The word *ʾaḏmônî*, *ruddy*, used of David here, is used at Genesis 25:25 o
 (WLC). See [[Samuel Anoints David]] and [[Ruddy - Esau and David]]. Source: stored WEB Genesis 25:25; 1 Samuel
 16:6–13; 17:13. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### The firstborn killed — 2 Samuel 13:28–39
+
+*His firstborn was Amnon* (3:2); now Amnon is killed at the order of the third son, Absalom (13:28–29). The second,
+Chileab, is not mentioned again in Samuel after 3:3. With the heir dead and the third son in exile at Geshur for three years
+(13:37–38), the succession is open; Absalom will claim it (15:10) and Adonijah, the fourth, after him (1 Kings 1:5–6)
+(stored WEB; WEB checked; not yet ingested). Nothing in the text says Absalom killed for the crown; Jonadab gives
+Tamar as the reason (13:32). See [[Absalom Kills Amnon]] and [[Sons Born to David in Hebron]]. Source: stored WEB
+2 Samuel 3:2–5; 13:28–39; 15:10; WEB 1 Kings 1:5–6 checked at bible-api.com, 2026-12-09.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
 - [[Samuel Anoints David]] — 1 Samuel 16:6–13; the firstborn rejected, the youngest anointed.
 

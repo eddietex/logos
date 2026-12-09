@@ -47,12 +47,30 @@ and [[Lie with Me - Potiphar's Wife and Amnon]].
 
 Source: stored WEB Genesis 39:7, 12; 45:1; 2 Samuel 3:1; 13:1–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Strike Amnon* — 2 Samuel 13:23–33
+
+Two years after Tamar, his father lets him go to Absalom's sheep-shearing at [[Baal Hazor]] at Absalom's pressing,
+after asking *Why should he go with you?* (13:26–27). He is not quoted in the pericope. Absalom's servants are told to
+wait *when Amnon's heart is merry with wine* (*kəṭôḇ lēḇ-ʾamnôn bayyayin*), Nabal's merry heart at the other shearing
+(1 Samuel 25:36), and to kill him on the word *Strike Amnon*; *the servants of Absalom did to Amnon as Absalom had
+commanded* (13:28–29). The narrator does not describe the blow. Jonadab, who gave him the plan for Tamar, tells the king
+*Amnon only is dead … from the day that he forced his sister Tamar* (13:32–33). David *was comforted concerning Amnon,
+since he was dead* (13:39). He is the first of David's sons killed by another son, and the firstborn; the sentence was
+*the sword will never depart from your house* (12:10). See [[Absalom Kills Amnon]],
+[[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]].
+
+Source: stored WEB 1 Samuel 25:36; 2 Samuel 12:10; 13:23–39. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's firstborn, of Ahinoam — 2 Samuel 3:2, [[Sons Born to David in Hebron]].
 - Feigns sickness, rapes his half-sister Tamar, and has her put out — 2 Samuel 13:1–22, [[Amnon and Tamar]].
-- Killed at Absalom's order at the sheep-shearing — 2 Samuel 13:23–29 *(not yet ingested)*.
+- Killed at Absalom's order at the sheep-shearing, *when his heart is merry with wine* — 2 Samuel 13:23–29,
+  [[Absalom Kills Amnon]].
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:26–39; sent to the feast; killed *when his heart is merry with wine*; *Amnon
+  only is dead*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *loved her*; *pretend to be sick*; *he forced her*; *hated her with
   exceedingly great hatred*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2; *his firstborn was Amnon, of Ahinoam the Jezreelitess*.
@@ -71,3 +89,4 @@ Source: stored WEB Genesis 39:7, 12; 45:1; 2 Samuel 3:1; 13:1–22. Hebrew WLC (
 - [[Sexual Sin]]
 - [[Love]]
 - [[Folly]]
+- [[Vengeance]]

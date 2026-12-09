@@ -497,7 +497,20 @@ was done to her. Messengers of disaster in Samuel come with dirt on their heads 
 she *remained desolate* (13:20). See [[Amnon and Tamar]] and [[Sitting in Dust and Ashes]]. Source: stored WEB 1 Samuel
 4:12; 2 Samuel 1:2; 13:19–20. WEB Jeremiah 2:37 checked at bible-api.com, 2026-12-09.
 
+### *David mourned for his son every day* — 2 Samuel 13:31–39
+
+At the false report the king *tore his garments, and lay on the earth; and all his servants stood by with their clothes
+torn* (13:31). When the sons come in, *they lifted up their voice, and wept. The king also and all his servants wept
+very bitterly* (*bəḵî gāḏôl məʾōḏ*, 13:36), Israel's *great weeping* at Bethel over Benjamin (Judges 21:2). *David mourned
+(wayyiṯʾabbēl) for his son every day* (13:37): Jacob's *mourned for his son many days* over Joseph (Genesis 37:34), the
+only two verses in the WLC files checked with that phrase. Jacob *refused to be comforted*; David *was comforted
+concerning Amnon, since he was dead* (13:39). See [[Absalom Kills Amnon]] and
+[[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]. Source: stored WEB Genesis 37:34–35; Judges 21:2;
+2 Samuel 13:31–39; Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:31, 36–39; torn garments; *wept very bitterly*; *mourned for his son every
+  day*; *comforted concerning Amnon*.
 - [[Amnon and Tamar]] — 2 Samuel 13:19; ashes, the torn *kəṯōneṯ passîm*, the hand on the head, the cry.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:16–23; the fast kept while the child lives and broken when he dies; *why should I fast?*
 - [[David and Bathsheba]] — 2 Samuel 11:26–27; Uriah's wife mourns for her husband.

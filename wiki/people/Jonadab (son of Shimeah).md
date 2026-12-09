@@ -35,11 +35,27 @@ keeps him apart from *Jonadab* (or *Jehonadab*) *the son of Rechab*, Jehu's ally
 Source: stored WEB Genesis 41:33, 39; 1 Samuel 16:9; 2 Samuel 13:3–6, 32–35; 14:2. WEB 1 Chronicles 2:13; 2 Kings 10:15;
 Jeremiah 35:6 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Amnon only is dead* — 2 Samuel 13:32–35
+
+When the report comes that *Absalom has slain all the king's sons*, and the king tears his clothes and lies on the
+earth, Jonadab answers: *Don't let my lord suppose that they have killed all the young men the king's sons; for Amnon
+only is dead; for by the appointment of Absalom this has been determined from the day that he forced his sister Tamar*
+(13:32). *ʿAl-pî ʾaḇšālôm hāyəṯâ śûmâ*, *by the mouth of Absalom it was set* (WLC); *ʿinnâ*, *force*, for the fourth
+time in the chapter, in the mouth of the man who arranged the access. He goes on, *don't let my lord the king take the
+thing to his heart* (*ʾal-yāśēm … ʾel-libbô*, 13:33), Abigail's words to David about Nabal (1 Samuel 25:25). When the
+king's sons appear, *Behold, the king's sons are coming! It is as your servant said* (13:35). How he knew, the text does
+not say. He counseled Amnon into Tamar's room and explains Amnon's death to the king; the narrator passes no judgment
+on him, and he does not appear again. See [[Absalom Kills Amnon]].
+
+Source: stored WEB 1 Samuel 25:25; 2 Samuel 13:30–35. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Counsels Amnon to feign sickness and ask for Tamar — 2 Samuel 13:3–5, [[Amnon and Tamar]].
-- Tells David that *Amnon only is dead* — 2 Samuel 13:32–35 *(not yet ingested)*.
+- Tells David that *Amnon only is dead*; *It is as your servant said* — 2 Samuel 13:32–35, [[Absalom Kills Amnon]].
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:32–35; *Amnon only is dead*; *determined from the day that he forced his sister
+  Tamar*; *It is as your servant said*.
 - [[Amnon and Tamar]] — 2 Samuel 13:3–5; *a very subtle man*; *pretend to be sick … that I may see it, and eat it from
   her hand*.
 

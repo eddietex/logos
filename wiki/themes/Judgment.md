@@ -1264,7 +1264,17 @@ does not turn the sentence. See [[The Death of Bathsheba's Child]] and
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### The sword's first son — 2 Samuel 13:28–29
+
+Nathan's sentence, *the sword will never depart from your house* (12:10), takes its first son of David here: *The
+servants of Absalom did to Amnon as Absalom had commanded* (13:29). The narrator does not mention the sentence, and no
+one in the chapter judges: David gives no verdict on Amnon's rape or on Absalom's killing, and is *comforted concerning
+Amnon, since he was dead* (13:39). The judgment the king does not give is carried out by his sons on each other. See
+[[Absalom Kills Amnon]] and [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB
+2 Samuel 12:10; 13:28–39.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:28–29; the first son of David killed by another; no verdict given.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:15–18; *Yahweh struck the child*; the sentence of 12:14 carried out on the seventh day.
 - [[Nathan's Parable]] — 2 Samuel 12:10–14; *the sword will never depart from your house*; *before all Israel, and before the sun*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:16–19; Yahweh has become Saul's *adversary* (*ʿāreḵā*), confirming the

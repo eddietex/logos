@@ -965,7 +965,30 @@ See [[Amnon and Tamar]], [[Dinah and Tamar - Two Rapes and Two Avenging Brothers
 Source: stored WEB Genesis 34:7; Exodus 22:16–17; Deuteronomy 22:28–29; 2 Samuel 11:4; 12:5, 10–11; 13:1–22. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Why should he go with you?* — 2 Samuel 13:23–39
+
+Absalom invites him to the shearing; he declines, *lest we be burdensome to you*, and when pressed, *he would not go,
+but blessed him* (13:24–25). Asked for Amnon, he asks *Why should he go with you?*, the one question in the chapter that
+looks ahead, and then lets him go (*wayyišlaḥ*, 13:26–27), as he *sent* Tamar to Amnon's house (13:7). The report that
+reaches him is that *Absalom has slain all the king's sons*; he *tore his garments, and lay on the earth* (13:30–31), as
+he lay on the ground for the dying child (12:16), and as Jacob tore his clothes for Joseph (Genesis 37:34). His nephew
+Jonadab corrects him: *Amnon only is dead* (13:32–33). He weeps *very bitterly* with his returning sons (13:36). *David
+mourned for his son every day* (13:37), Jacob's words, *mourned for his son* (Genesis 37:34), and the verse does not say
+which son. Three years later *King David longed to go out to Absalom; for he was comforted concerning Amnon, since he
+was dead* (13:39): *niḥam*, *comforted*, Judah's word after his wife's death (Genesis 38:12), where Jacob *refused to be
+comforted* (37:35). The Hebrew sentence has a feminine verb and no feminine subject, and *lāṣēʾṯ ʾel* can mean *go out
+against*; whether David longed for Absalom or ceased to pursue him, the text leaves open. He gives no judgment on Amnon's
+crime or Absalom's. See [[Absalom Kills Amnon]],
+[[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]].
+
+Source: stored WEB Genesis 37:34–35; 38:12; 2 Samuel 12:16; 13:7, 23–39. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 13:23–39 — declines Absalom's invitation and blesses him; lets Amnon go; tears his garments at the report
+  that all his sons are dead; weeps; *mourned for his son every day*; *comforted concerning Amnon*; *longed to go out to
+  Absalom*. [[Absalom Kills Amnon]]
 - 2 Samuel 13:1–22 — visits the feigning Amnon and sends Tamar to his house; hears of the rape and *was very angry*;
   no act recorded. [[Amnon and Tamar]]
 - 2 Samuel 12:26–31 — summoned by Joab, takes Rabbah; the crown of Ammon's king set on his head; the people put to
@@ -1098,6 +1121,8 @@ WLC (OpenScriptures morphhb), 2026-12-09.
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Absalom Kills Amnon]] — 2 Samuel 13:24–39; *Why should he go with you?*; tears his garments; *mourned for his son
+  every day*; *comforted concerning Amnon*.
 - [[Amnon and Tamar]] — 2 Samuel 13:6–7, 21; visits Amnon; *David sent home to Tamar*; *he was very angry*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; takes Rabbah; *it was set on David's head*; returns to Jerusalem.
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]

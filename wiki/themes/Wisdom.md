@@ -892,7 +892,17 @@ used for. Wisdom in 2 Samuel's court is a skill, and the chapters ahead give it 
 [[Amnon and Tamar]] and [[Jonadab (son of Shimeah)]]. Source: stored WEB Genesis 41:33, 39; 2 Samuel 13:3–5; 14:2.
 Hebrew WLC, 2026-12-09.
 
+### *It is as your servant said* — 2 Samuel 13:32–35
+
+Jonadab, *a very wise (ḥāḵām) man* (13:3), whose plan brought Tamar into Amnon's room, now reads Absalom correctly:
+*Amnon only is dead; for by the appointment of Absalom this has been determined from the day that he forced his sister
+Tamar* (13:32), and when the sons appear, *It is as your servant said* (13:35). His wisdom is knowledge of the court and
+its people, accurate and morally unmarked; the narrator does not say whether he knew before the feast. The next wise
+person in the book is the woman of Tekoa, brought by Joab (14:2, stored WEB; not yet ingested). See
+[[Absalom Kills Amnon]] and [[Jonadab (son of Shimeah)]]. Source: stored WEB 2 Samuel 13:3, 32–35; 14:2.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:32–35; Jonadab knows: *It is as your servant said*.
 - [[Amnon and Tamar]] — 2 Samuel 13:3; *Jonadab was a very subtle (wise) man*; wisdom as a plan for access.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 23–37; Abigail *good of understanding* (*ṭôḇaṯ śeḵel*); *Blessed is
   your discretion* (*ṭaʿmēḵ*).

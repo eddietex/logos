@@ -195,6 +195,8 @@ will never depart from your house* (12:10, stored WEB; not yet ingested) is stil
   [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]]
 - 2 Samuel 13–18 *(not yet ingested)* — Amnon, Tamar, and Absalom; Absalom's flight to Talmai in Geshur
 - 1 Kings 1–2 *(not yet ingested)* — Adonijah's claim, *born after Absalom*
+- [[Absalom Kills Amnon]] (2 Samuel 13:23–39) — the third son kills the firstborn and flees to his mother's father,
+  Talmai of Geshur
 
 ## Notes
 

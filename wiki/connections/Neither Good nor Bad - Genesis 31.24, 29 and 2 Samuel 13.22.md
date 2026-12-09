@@ -12,6 +12,7 @@ tags: [connection]
   in the power of my hand to hurt you, but the God of your father spoke to me last night* (31:29). Stored WEB.
 - [[Amnon and Tamar]] — **2 Samuel 13:22** — *Absalom spoke to Amnon neither good nor bad; for Absalom hated Amnon,
   because he had forced his sister Tamar.* Stored WEB.
+- [[Absalom Kills Amnon]] — **2 Samuel 13:23, 28** — *After two full years …* *Strike Amnon.* Stored WEB.
 
 ## Analysis
 
@@ -28,6 +29,14 @@ Samuel it conceals it.
 
 **The father in both.** Laban's restraint protects his son-in-law Jacob, who has deceived him; David, the father of both
 Absalom and Amnon, speaks no word either, good or bad, that the Hebrew records (13:21).
+
+### The silence ended — 2 Samuel 13:23–39
+
+Laban's restraint held: he spoke to Jacob, but did him no harm, and they parted with a covenant (Genesis 31:44–55).
+Absalom's silence lasted *two full years* (13:23) and ended with a spoken word, the first he is recorded addressing
+toward Amnon since 13:20: *when I tell you, "Strike Amnon," then kill him* (13:28). What God forbade Laban to do,
+Absalom refrained from only until he could do it. See [[Absalom Kills Amnon]]. Source: stored WEB Genesis 31:44–55;
+2 Samuel 13:20–28.
 
 ## Significance
 

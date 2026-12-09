@@ -1106,7 +1106,17 @@ said *I will go down to Sheol to my son* (Genesis 37:35). The verse does not say
 [[The Death of Bathsheba's Child]] and [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Comforted concerning Amnon, since he was dead* — 2 Samuel 13:39
+
+*Kî-niḥam ʿal-ʾamnôn kî-mēṯ* (13:39, WLC). After the child's death David had said *now he is dead, why should I fast?
+Can I bring him back again? I will go to him, but he will not return to me* (12:23); here the narrator gives the same
+reasoning in four words, *since he was dead*. Jacob, believing Joseph dead, *refused to be comforted* (Genesis 37:35).
+The death closes Amnon's account; the living son is the one the king longs for, or turns against (13:39). See
+[[Absalom Kills Amnon]] and [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]. Source: stored WEB
+Genesis 37:35; 2 Samuel 12:23; 13:39; Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom Kills Amnon]] — 2 Samuel 13:39; *comforted concerning Amnon, since he was dead*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:18–23; *while the child was yet alive … now he is dead*; *I will go to him, but he will not return to me*.
 - [[Nathan's Parable]] — 2 Samuel 12:5, 13–14; *deserves to die*; *You will not die*; *the child … will surely die*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:9–10, 16; *my life lingers in me*; the Amalekite's claimed killing judged as one.

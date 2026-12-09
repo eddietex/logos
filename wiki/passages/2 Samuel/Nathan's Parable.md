@@ -358,7 +358,8 @@ not remove the sword, the wives, or the child. Chapters 13–18 and 1 Kings 2 wi
 - [[Truly We Are Guilty - The Brothers' Confession and the Gap in Genesis 37]] — the verdict forced from the guilty
 - [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]] — the first instalment of 12:10–11
 - [[The Death of Bathsheba's Child]] (2 Samuel 12:15b–25) — the child struck and dead; Solomon born
-- 2 Samuel 13:28–29; 16:21–22; 18:14–15 *(not yet ingested; stored WEB)* — Amnon, the concubines, Absalom
+- [[Absalom Kills Amnon]] (2 Samuel 13:28–29) — Amnon killed at Absalom's command, the sword's first son of David
+- 2 Samuel 16:21–22; 18:14–15 *(not yet ingested; stored WEB)* — the concubines, Absalom
 - 2 Samuel 14:1–20 *(not yet ingested; stored WEB)* — the wise woman of Tekoa's case
 - 2 Samuel 24:10, 17 *(not yet ingested; stored WEB)* — *I have sinned greatly*; *put away … the iniquity*
 - Psalm 51:4 — *Against you, and you only, I have sinned, and done that which is evil in your sight* (WEB checked at

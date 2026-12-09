@@ -266,6 +266,9 @@ the gate.
 - Judges 3:11 — *the land had rest* —
   [[The Land Had Rest - Joshua 11.23, 14.15, and the Judges Formula]]
 - Ruth 4:1, 5, 10 — the gate, the nearer kinsman, *the name of the dead* — [[Boaz Redeems at the Gate]]
+- [[Absalom Kills Amnon]] (2 Samuel 13:28) — the same *merry heart* (3:7); at Absalom's feast it comes before a
+  killing; see
+  [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]
 
 ## Notes
 

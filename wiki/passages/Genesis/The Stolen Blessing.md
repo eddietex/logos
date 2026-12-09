@@ -754,6 +754,8 @@ alone, on a road north. See
 - Hebrews 12:16–17 — the tears, and *"he found no place for a change of mind."*
 - [[A Strong Tower]] — Proverbs 18:19; the offended brother, harder than a fortified city (27:41).
 - [[Thirty Excellent Things]] — Proverbs 23:3, 6, the ruler's and the stingy host's *dainties*, the same noun as 27's *savory food*; see [[Deceitful Food - The Savory Food of Genesis 27 and the Ruler's Delicacies]].
+- [[Absalom Kills Amnon]] (2 Samuel 13:23–39) — a brother's hatred carried out after a delay; *comforted* (*nāḥam*) in a
+  killing (27:42; 13:39)
 
 ## Notes
 
