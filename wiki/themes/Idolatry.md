@@ -713,7 +713,21 @@ breaches*, for Yahweh's act. See [[David Defeats the Philistines in the Valley o
 1 Samuel 4:4, 11; 31:9; 2 Samuel 5:20–21. WEB 1 Chronicles 14:12 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### *Malkām* or *Milcom* — 2 Samuel 12:30–31
+
+*The crown of their king*, *ʿăṭereṯ malkām* (12:30), can be read *the crown of Milcom*, the god whom 1 Kings calls
+*the abomination of the Ammonites* and whose high place Solomon builds and Josiah defiles (1 Kings 11:5, 33; 2 Kings
+23:13, WEB checked). The WEB reads *their king*; Jeremiah and Zephaniah use the same consonants for a god the WEB names
+*Malcam* (Jeremiah 49:1, 3; Zephaniah 1:5). The next verse's *made them pass through the brick kiln* (*wəheʿĕḇîr …
+bammalbēn*, 12:31) uses the verb of passing a child *through the fire* to Molech (Leviticus 18:21; Deuteronomy 18:10;
+2 Kings 23:10), and the written text has *bmlkn*. Neither reading is decided. See [[The Capture of Rabbah]] and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
+
+Source: stored WEB Leviticus 18:21; Deuteronomy 18:10; 2 Samuel 12:30–31. WEB 1 Kings 11:5, 33; 2 Kings 23:10, 13;
+Jeremiah 49:1–3; Zephaniah 1:5 checked at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
   1 Chronicles 14:12.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 7–14; Saul consults a medium (*ʾôḇ*) at Endor after purging mediums

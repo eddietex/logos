@@ -358,6 +358,19 @@ the subject of *love*, and Nathan is sent to name him *Jedidiah, for Yahweh's sa
 [[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]], and
 [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
 
+[[The Capture of Rabbah]] (12:26–31) closes the siege that opened chapter 11. Joab *took the royal city* and sends to
+David, *I have taken the city of waters*: *gather the rest of the people … and take it; lest I take the city, and it be
+called by my name* (12:26–28), using the idiom of the ark *called by the Name* (6:2). David, who *stayed at Jerusalem*
+(11:1), comes for the last day and takes it (12:29). *The crown of their king*, a talent of gold with a precious stone,
+*was set on David's head*, the second crown brought to him from another king's head (1:10); the consonants can also be
+read *Milcom*, the god of Ammon (12:30). The people are put *under saws, under iron picks, under axes of iron*, and
+made to *pass through the brick kiln*, a verse read as forced labor or as execution, and Chronicles' parallel has
+*sawed* for Samuel's *put* (12:31; 1 Chronicles 20:3). *Then David and all the people returned to Jerusalem*, and the
+Ammonite war that began with Hanun's insult (10:4) is over. See
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]],
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]], and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -399,7 +412,7 @@ merge, or reorder them freely.
 - [x] [[David and Bathsheba]] — 2 Samuel 11:1–27
 - [x] [[Nathan's Parable]] — 2 Samuel 12:1–15a
 - [x] [[The Death of Bathsheba's Child]] — 2 Samuel 12:15b–25
-- [ ] The Capture of Rabbah — 2 Samuel 12:26–31
+- [x] [[The Capture of Rabbah]] — 2 Samuel 12:26–31
 - [ ] Amnon and Tamar — 2 Samuel 13:1–22
 - [ ] Absalom Kills Amnon — 2 Samuel 13:23–39
 - [ ] The Wise Woman of Tekoa — 2 Samuel 14:1–24
@@ -502,6 +515,12 @@ merge, or reorder them freely.
 - [[Life and Death]] — *I will go to him, but he will not return to me* (12:23)
 - [[Love]] — *Yahweh loved him* (12:24)
 - [[Names and Naming]] — *Solomon*; *Jedidiah, for Yahweh's sake* (12:24–25)
+- [[War]] — Rabbah taken, *the royal city* and *the city of waters* by Joab, the rest by David (12:26–29)
+- [[Kingship and Empire]] — *the crown of their king … was set on David's head* (12:30)
+- [[Names and Naming]] — *lest I take the city, and it be called by my name* (12:28)
+- [[Wealth and Possessions]] — a talent of gold; *a great quantity of plunder* (12:30)
+- [[Slavery and Servitude]] — *under saws, under iron picks, under axes of iron … the brick kiln* (12:31)
+- [[Idolatry]] — *malkām*, *their king*, or *Milcom*, the god of Ammon (12:30)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -548,6 +567,7 @@ merge, or reorder them freely.
 - [[Nathan (prophet)]] — sent with the parable of the lamb; *You are the man*; *Yahweh also has put away your sin* (12:1–15a)
 - [[Bathsheba's First Son]] — struck by Yahweh; dies on the seventh day, unnamed (12:15–18)
 - [[Solomon]] — born to Bathsheba; *Yahweh loved him*; named *Jedidiah* through Nathan (12:24–25)
+- [[Joab]] — takes *the royal city* and sends for David, *lest … it be called by my name* (12:26–28)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -587,4 +607,7 @@ merge, or reorder them freely.
 - [[Rabbah]] — the unnamed city of 10:8, 14; named and besieged at 11:1; Uriah dies at its wall (11:16–24)
 - [[Jerusalem]] — *But David stayed at Jerusalem* (11:1)
 - [[Thebez]] — where Abimelech died, cited by Joab (11:21)
-- [[Ammon]] — *the sword of the children of Ammon*, by which Uriah was slain (12:9)
+- [[Ammon]] — *the sword of the children of Ammon*, by which Uriah was slain (12:9); *all the cities of the children of
+  Ammon* (12:31)
+- [[Rabbah]] — *the royal city*, *the city of waters*; taken by Joab and David (12:26–29)
+- [[Jerusalem]] — *Then David and all the people returned to Jerusalem* (12:31)

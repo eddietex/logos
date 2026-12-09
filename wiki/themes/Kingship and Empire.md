@@ -1094,7 +1094,20 @@ and adapts: Joab carries out the letter his own way, and writes his report so th
 right name (11:16–21). See [[David and Bathsheba]]. Source: stored WEB 2 Samuel 11:1–27; 1 Samuel 8:11–17. Hebrew WLC,
 2026-12-09.
 
+### A crown from Rabbah — 2 Samuel 12:30
+
+*He took the crown of their king from off his head; and its weight was a talent of gold, and in it were precious
+stones; and it was set on David's head* (12:30). Twice in 2 Samuel a crown is taken from another king's head and brought
+to David: Saul's *nēzer* by the Amalekite (1:10), and Ammon's *ʿăṭereṯ* by David's own hand. *ʿĂṭereṯ* occurs in 1 and
+2 Samuel only here (WLC). The consonants *mlkm* may also be read *Milcom*, the god of Ammon, and the crown a statue's.
+Joab's message, *lest … it be called by my name* (12:28), keeps the conquest in the king's name. See
+[[The Capture of Rabbah]] and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
+
+Source: stored WEB 2 Samuel 1:10; 12:26–31. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; *the royal city*; the crown of Ammon *set on David's head*.
 - [[David and Bathsheba]] — 2 Samuel 11:1–27; *But David stayed at Jerusalem*; the king who sends and takes.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1, 19; Hanun's accession; Hadadezer's vassal kings change masters.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; the new king and the last of Saul's house; *at my table continually*.

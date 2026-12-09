@@ -1,6 +1,6 @@
 ---
 type: place
-also_known_as: []
+also_known_as: [Rabbah of the children of Ammon, the royal city, the city of waters]
 tags: [place]
 ---
 # Rabbah
@@ -8,6 +8,24 @@ tags: [place]
 ## Overview
 
 A Rabbah in Judah's hill country (Joshua 15:60) has its own page, [[Rabbah (Judah)]].
+
+### Taken: *the royal city*, *the city of waters* — 2 Samuel 12:26–31
+
+The siege of 11:1 ends. *Joab fought against Rabbah of the children of Ammon, and took the royal city* (*ʿîr
+hamməlûḵâ*, 12:26, WLC), and reports to David *I have taken the city of waters* (*ʿîr hammayim*, 12:27). Whether the two
+names are one quarter or two, and what *city of waters* means, the text does not say; neither phrase recurs in the WLC
+files checked. What remains is still *the city*, and Joab asks David to take it, *lest I take the city, and it be called
+by my name* (12:28). David gathers all the people and takes it (12:29), takes *the crown of their king* (or of Milcom)
+and *a great quantity of plunder* (12:30), and puts its people to saws, picks, axes, and the brick kiln (12:31). The
+city is not renamed; *Rabbah of the children of Ammon* is still its name when Shobi comes from it to Mahanaim (17:27).
+Chronicles tells the siege without Bathsheba: *Joab struck Rabbah, and overthrew it* (1 Chronicles 20:1, WEB checked).
+Amos and Jeremiah later prophesy fire on *the wall of Rabbah* and the exile of *malkām* (Amos 1:14–15; Jeremiah 49:2–3,
+WEB checked). See [[The Capture of Rabbah]],
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]], and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
+
+Source: stored WEB 2 Samuel 11:1; 12:26–31; 17:27. WEB 1 Chronicles 20:1–3; Amos 1:13–15; Jeremiah 49:1–3 checked at
+bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
 
 ### Besieged; Uriah dies at its wall — 2 Samuel 11:1, 16–25
 
@@ -17,7 +35,7 @@ A Rabbah in Judah's hill country (Joshua 15:60) has its own page, [[Rabbah (Juda
 servants* (11:16–17). The messenger's report gives the ground: the Ammonites came out *into the field*, Israel pressed
 them back *even to the entrance of the gate*, and *the shooters shot at your servants from off the wall* (11:23–24).
 David's answer to Joab: *Make your battle stronger against the city, and overthrow it* (11:25). The siege frames the
-whole chapter and ends at 12:26–31. See [[David and Bathsheba]].
+whole chapter and ends at 12:26–31, in [[The Capture of Rabbah]]. See [[David and Bathsheba]].
 
 Source: stored WEB 2 Samuel 11:1, 16–25; 12:26–31. Hebrew WLC, 2026-12-09.
 
@@ -43,6 +61,8 @@ verification. It does not say Israel conquered Rabbah.
 Source: stored WEB Deuteronomy 3:1–11.
 
 ## Appears in
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; *the royal city*, *the city of waters*; taken by Joab and David.
+- [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
 - [[David and Bathsheba]] — 2 Samuel 11:1, 16–25; besieged by Joab; Uriah dies at its wall.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:8, 14; not named; *the city* whose gate Ammon holds.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
@@ -55,3 +75,5 @@ Source: stored WEB Deuteronomy 3:1–11.
 ## Events here
 - The bedstead is located here; no battle here is narrated.
 - Besieged by Joab; Uriah the Hittite and some of David's servants die near its wall — 2 Samuel 11:1, 16–24, [[David and Bathsheba]]
+- Taken by Joab and David; the crown of *their king* set on David's head; its people put to saws and the brick kiln —
+  2 Samuel 12:26–31, [[The Capture of Rabbah]]

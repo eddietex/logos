@@ -7,6 +7,23 @@ tags: [place]
 
 ## Overview
 
+### Rabbah taken, and *all the cities of the children of Ammon* — 2 Samuel 12:26–31
+
+The war that Hanun's insult began (10:4–6) ends at Rabbah. Joab takes *the royal city* and *the city of waters*; David
+comes with *all the people* and takes the rest (12:26–29). *The crown of their king*, or of *Milcom*, Ammon's god (the
+consonants *mlkm* allow both), is set on David's head, and the city's plunder is carried out (12:30). The people are put
+*under saws, under iron picks, under axes of iron*, and made to *pass through the brick kiln*, *and he did so to all the
+cities of the children of Ammon* (12:31): forced labor or execution, as the verse is read; Chronicles has *sawed*
+(1 Chronicles 20:3, WEB checked). Deuteronomy said *I will not give you any of the land of the children of Ammon for a
+possession* (2:19). The passage narrates conquest and spoil, not settlement, and does not discuss the law; the tension
+is recorded on [[Ammon Protected and Ammonite Land Allotted]]. Ammon is next met in Samuel not as an enemy but in
+*Shobi the son of Nahash of Rabbah*, who feeds David in his flight (17:27–29). See [[The Capture of Rabbah]],
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]], and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
+
+Source: stored WEB Deuteronomy 2:19; 2 Samuel 10:4–6; 12:26–31; 17:27–29. WEB 1 Chronicles 20:1–3 checked at
+bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+
 ### *The sword of the children of Ammon* — 2 Samuel 12:9
 
 Nathan names Ammon as the instrument of Uriah's death: *You have struck Uriah the Hittite with the sword … and have
@@ -215,6 +232,7 @@ displaced five chapters before either of them is born.** See
 **Joshua 12:1–24 — the list of kings.** Ammon's border at the Jabbok bounds Sihon's realm (12:2); no Ammonite land is counted among what Israel took. See [[The Kings Struck Down]].
 
 ## Appears in
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.
 - [[Nathan's Parable]] — 2 Samuel 12:9; *the sword of the children of Ammon*.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 17, 23–24; ravaged; Rabbah besieged; its men kill Uriah at the wall.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Hanun shames David's envoys; Ammon hires Aram, and is beaten at its gate.
@@ -262,8 +280,9 @@ displaced five chapters before either of them is born.** See
 - Jephthah's war over the Gilead border — Judges 11:4–33
 - Nahash besieges Jabesh Gilead; Saul relieves it — 1 Samuel 11:1–11
 - David's envoys shamed by Hanun; Ammon hires Aram and is beaten at its gate — 2 Samuel 10, [[The War with Ammon and Aram]]
-- Rabbah besieged; Uriah dies at its wall; the crown of Milcom taken — 2 Samuel 11:1, 14–17; 12:26–31,
-  [[David and Bathsheba]]
+- Rabbah besieged; Uriah dies at its wall — 2 Samuel 11:1, 14–17, [[David and Bathsheba]]
+- Rabbah taken; *the crown of their king* (or of Milcom) set on David's head; the people of all its cities put to saws,
+  picks, axes, and the brick kiln — 2 Samuel 12:26–31, [[The Capture of Rabbah]]
 - Solomon's high place for Milcom on the hill east of Jerusalem, torn down by Josiah —
   1 Kings 11:7; 2 Kings 23:13
 - Sentenced to the fate of Gomorrah — Zephaniah 2:9

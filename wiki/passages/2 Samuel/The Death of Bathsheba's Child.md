@@ -323,7 +323,7 @@ says only that both things were Yahweh's.
 - [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]] — Solomon among the
   Jerusalem sons
 - [[A Royal Wedding Song - Psalm 45 and Song of Solomon 3.6-11]] — *yəḏîḏōṯ* and Jedidiah
-- 2 Samuel 12:26–31 *(not yet ingested)* — Rabbah taken
+- [[The Capture of Rabbah]] (2 Samuel 12:26–31) — Rabbah taken
 - 2 Samuel 13:1, 5–16, 25, 31 *(not yet ingested; stored WEB)* — *Amnon … loved her*; *give me bread to eat*; *he
   would not*; *lay on the earth*
 - 2 Samuel 14:2, 14 *(not yet ingested; stored WEB)* — *don't anoint yourself*; *water spilled on the ground*

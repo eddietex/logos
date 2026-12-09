@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *Then David and all the people returned to Jerusalem* — 2 Samuel 12:31
+
+The Ammonite war ends here. David, who *stayed at Jerusalem* while Joab besieged Rabbah (11:1), goes out only when Joab
+sends for him to take the city (12:27–29), and the pericope's last words bring him and *all the people* back
+(*wayyāšoḇ dāwiḏ wəḵol-hāʿām yərûšālāim*, 12:31, WLC), with Ammon's crown and plunder. The war that sent Joab out of
+Jerusalem at 10:7 and brought him back at 10:14 is closed; the next chapter is set in the king's house (13:1–22, not yet
+ingested). See [[The Capture of Rabbah]].
+
+Source: stored WEB 2 Samuel 10:7, 14; 11:1; 12:27–31; 13:1–22. Hebrew WLC, 2026-12-09.
+
 ### *But David stayed at Jerusalem* — 2 Samuel 11:1–27
 
 While the army besieges Rabbah, *David stayed at Jerusalem* (*yôšēḇ birûšālāim*, 11:1, WLC). The city of this chapter is
@@ -195,6 +205,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[The Capture of Rabbah]] — 2 Samuel 12:31; David and all the people return there from Rabbah.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 12; David stays there; the roof, the king's house, and Uriah's house.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:14; Joab returns there from the Ammonite war.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:13; Mephibosheth lives there, at the king's table.
@@ -260,3 +271,4 @@ identified. Source: stored WEB Song 7:10–8:4.
 - Adoni-Bezek, maimed by Judah, is brought here and dies (Judges 1:7).
 - Judah takes and burns it; the Jebusites remain with Benjamin — Judges 1:8, 21 — [[Judah's Conquests and Achsah's Springs]]
 - David, staying behind from the war, takes Bathsheba; Uriah sleeps at the king's door — 2 Samuel 11:1–13, [[David and Bathsheba]]
+- David and all the people return here from the capture of Rabbah — 2 Samuel 12:31, [[The Capture of Rabbah]]

@@ -1204,7 +1204,18 @@ had warned that a king would *take your fields … and give them to his servants
 grant will be given to the servant at 16:4 and divided at 19:29 (not yet ingested). See
 [[David's Kindness to Mephibosheth]]. Source: stored WEB 1 Samuel 8:14; 22:7; 2 Samuel 9:7–10; 16:4; 19:29.
 
+### Ammon's cities taken, not possessed — 2 Samuel 12:31
+
+*I will not give you any of the land of the children of Ammon for a possession; because I have given it to the
+children of Lot for a possession* (Deuteronomy 2:19). David takes Rabbah and does the same *to all the cities of the
+children of Ammon* (12:31), and returns to Jerusalem. The passage narrates conquest and spoil but no settlement or
+allotment, and it does not refer to Deuteronomy. The tension is recorded, not resolved, on
+[[Ammon Protected and Ammonite Land Allotted]]. See [[The Capture of Rabbah]].
+
+Source: stored WEB Deuteronomy 2:19; 2 Samuel 12:26–31.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:31; Ammon's cities taken and left; Deuteronomy 2:19's gift to Lot's children.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:7–10; *all the land of Saul your father* restored; Ziba to till it.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:10; *a place for my people Israel*, planted and *moved no more*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1–7; flight out of *all the borders of Israel* into Philistia

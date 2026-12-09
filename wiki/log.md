@@ -31723,3 +31723,53 @@ checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (O
 occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the Hebrew of Joel 2:14,
 Jonah 3:9, Nehemiah 13:26, and Psalm 127:2; that *Jedidiah* occurs nowhere else; the proposed meaning of *David*; the
 eighth-day reading; the temple reading of Deuteronomy 33:12.
+
+## [2026-12-09] ingest | 2 Samuel 12.26-31 — The Capture of Rabbah
+
+Unattended run (`/ingest auto`). Created [[The Capture of Rabbah]] (2 Samuel 12:26–31): Joab takes *the royal city* and
+reports *I have taken the city of waters*; *gather the rest of the people … lest I take the city, and it be called by my
+name*; David takes Rabbah; *the crown of their king*, a talent of gold with a precious stone, *was set on David's head*;
+the plunder; the people put *under saws, under iron picks, under axes of iron*, and made to *pass through the brick
+kiln*, *to all the cities of the children of Ammon*; the return to Jerusalem. New connections
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] (parallel),
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]] (phrase), and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]] (reading). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[David]], [[Joab]],
+[[Hanun (son of Nahash)]] (new sections, timelines, appearances); places [[Rabbah]] (new section; aliases *the royal
+city* and *the city of waters*), [[Ammon]] (new section; the old *crown of Milcom taken* event line corrected to the
+WEB's *their king*, with Milcom as the alternative reading), [[Jerusalem]]; themes [[War]], [[Kingship and Empire]],
+[[Names and Naming]], [[Wealth and Possessions]], [[Slavery and Servitude]], [[Idolatry]], [[The Nations]],
+[[Land and Sojourning]] (new sections and key passages); connections
+[[Ammon Protected and Ammonite Land Allotted]] (new section, below) and
+[[Moab and Ammon - The Two Nations Born in the Cave]]; passages [[The War with Ammon and Aram]], [[David and Bathsheba]],
+and [[The Death of Bathsheba's Child]] (*not yet ingested* cross-references replaced). Also updated
+`wiki/books/index.md` (23 / 43), People Index A-E (one revised) and F-M (two revised), `wiki/places/index.md` (three
+revised), `wiki/themes/index.md` (eight revised), Connections Index D-H, I-N, and T-Z (three new rows) and A-C and I-N
+(two revised), and `wiki/index.md`. Frontmatter totals: 556 passages, 467 people, 653 places, 88 themes, 1078
+connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 12:26–31 and title stand; 13:1 opens a new movement. No page for Milcom: the WEB
+reads *their king*, and the god is named in no book yet ingested; the reading is recorded on the passage and the new
+connection, and a page can follow with 1 Kings. [[Hanun (son of Nahash)]] is listed among the passage's people with the
+caveat that the text does not name the king whose crown is taken. *The royal city* and *the city of waters* are filed as
+aliases on [[Rabbah]], not as separate places. [[God]] is not listed under people, as in the previous 2 Samuel ingests.
+
+Contradiction flagged, not resolved: David's conquest of *all the cities of the children of Ammon* (12:31) against
+Deuteronomy 2:19, *I will not give you any of the land of the children of Ammon for a possession*; added to
+[[Ammon Protected and Ammonite Land Allotted]], noting that 2 Samuel narrates no possession or settlement and that Ammon
+began the war, without treating either as the resolution.
+
+Recorded, not resolved: whether *the royal city* and *the city of waters* are one quarter or two; Joab's motive in
+12:28; *malkām* (*their king*) or *Milcom*, and if a king whether Hanun; how a talent-weight crown was worn; labor or
+execution in 12:31 (*wayyāśem* in Samuel against *wayyāśar* in 1 Chronicles 20:3; the ketiv *bmlkn*); whether the plunder
+is 8:11–12's dedicated spoil; Chronicles' David, who stays in Jerusalem (20:1) and takes the crown (20:2) with no
+journey narrated.
+
+Sources: 2 Samuel 12:26–31 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Exodus, Leviticus, Numbers, Deuteronomy, Judges, 1 and 2 Samuel). 1 Chronicles 20:1–3, 1 Kings 7:9, 8:43, 11:5–7, 33,
+2 Kings 23:10, 13, Jeremiah 7:10–11, 43:9, 49:1–3, Amos 1:13–15, 9:11–12, Nahum 3:14, and Zephaniah 1:5 checked at
+bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`,
+`Num`, `Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `Jer`, `Ezek`, `Amos`, `Nah`, and `Zeph`,
+downloaded 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the
+weight of a talent; the ketiv *bmlkn* read as the god's name; Jeremiah 48:7, 13 (Chemosh); 1 Chronicles 3:5 and 20:4–8,
+and the absence of the Bathsheba story from the rest of 1 Chronicles.

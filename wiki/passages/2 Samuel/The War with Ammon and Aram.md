@@ -314,7 +314,7 @@ holds the story of Bathsheba and Uriah between its two halves (11:1; 12:26–31)
 - [[Made Odious - Baash from Shechem to Absalom]] — *odious to David*
 - [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]] — kindness for a dead father's sake
 - [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]] — chapter 8's Aramean war
-- 2 Samuel 11:1; 12:26–31 *(not yet ingested)* — the siege and capture of Rabbah
+- [[David and Bathsheba]] (2 Samuel 11:1) and [[The Capture of Rabbah]] (12:26–31) — the siege and capture of Rabbah
 - 2 Samuel 15:26 *(not yet ingested)* — *Let him do to me as seems good to him*
 - 2 Samuel 17:27 *(not yet ingested)* — *Shobi the son of Nahash of Rabbah*
 - 2 Samuel 19:3 *(not yet ingested)* — *as people who are ashamed steal away*

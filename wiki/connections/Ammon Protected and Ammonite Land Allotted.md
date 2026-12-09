@@ -11,6 +11,7 @@ tags: [connection]
 - [[The Eastern Inheritance and the Charge to Joshua]] — Deuteronomy 3:16.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:25–27.
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:13–22; Ammon's king claims the land.
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah and *all the cities of the children of Ammon* taken.
 
 ## Analysis
 
@@ -38,6 +39,18 @@ Ammon's (11:15), only the Amorites' (11:21–22), which agrees with Deuteronomy 
 mentions Joshua 13:25's *half the land of the children of Ammon*. The king's claim covers more than that
 phrase: it reaches the Arnon, the bound of Sihon's whole kingdom. The tension above is not resolved by
 Judges 11; it is given a voice. Source: stored WEB Judges 11:13–22.
+
+**David's conquest — 2 Samuel 12:26–31.** Joab and David take Rabbah, *the royal city* of Ammon, and
+David does the same *to all the cities of the children of Ammon* (12:31). Jephthah had struck *twenty
+cities* from Aroer to Minnith and Ammon *was subdued* (Judges 11:33), but no earlier text has Israel take
+Ammon's capital, and none sets so plainly against Deuteronomy 2:19's *don't bother them, nor contend
+with them; for I will not give you any of the land of the children of Ammon for a possession*. What 2 Samuel narrates is war, plunder, and the treatment of the people (saws,
+picks, axes, the brick kiln; labor or execution), followed by the return to Jerusalem; it narrates no
+possession, allotment, or settlement, and it does not cite Deuteronomy. Ammon had begun the war by
+shaming David's envoys and hiring Aram (10:1–6), and Deuteronomy's prohibition does not address a
+war Ammon starts. Whether that distinction, or the absence of settlement, is what reconciles the
+texts, the texts do not say. The tension is recorded here and not resolved. See [[The Capture of Rabbah]].
+Source: stored WEB Deuteronomy 2:19; Judges 11:33; 2 Samuel 10:1–6; 12:26–31.
 
 ## Significance
 

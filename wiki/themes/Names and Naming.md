@@ -562,7 +562,21 @@ him* made into a name. The second name is not used again in Samuel or 1 Kings 1�
 [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Lest … it be called by my name* — 2 Samuel 12:28
+
+Joab asks David to come and take Rabbah himself, *lest I take the city, and it be called by my name* (*wəniqrāʾ šəmî
+ʿāleyhā*, WLC), *and my name be called over it*. The idiom is the one used of the ark, *called by the Name, even the name
+of Yahweh of Armies* (6:2), of Israel *called by Yahweh's name* (Deuteronomy 28:10), and in the prophets of the temple
+and of the nations (Jeremiah 7:10; Amos 9:12); in the WLC files checked, only here is the name a man's. Conquerors did
+name their conquests: Havvoth Jair, Nobah, Dan, *David's city* (Numbers 32:41–42; Judges 18:29; 2 Samuel 5:9). Joab
+gives the claim to the king; the city keeps its name (17:27). See [[The Capture of Rabbah]] and
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]].
+
+Source: stored WEB Numbers 32:41–42; Deuteronomy 28:10; Judges 18:29; 2 Samuel 5:9; 6:2; 12:28; 17:27. WEB Jeremiah
+7:10; Amos 9:12 checked at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:28; *lest I take the city, and it be called by my name*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; the first son unnamed; *Solomon*; *Jedidiah, for Yahweh's sake*.
 - [[David's Victories and Officials]] — 2 Samuel 8:13; *David made a name*; the promise of 7:9 with David as subject.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23, 26; *to make himself a name*; *Let your name be magnified forever*, the *great name* of 7:9 turned back to Yahweh.

@@ -24,8 +24,10 @@ tags: [connection]
 - Numbers 22–24; 25:1–3 — Balak of Moab and Balaam; Baal Peor
 - [[Ehud and Eglon]] — Judges 3:12–30; Eglon of Moab, with Ammon and Amalek as allies (13)
 - Judges 11:4–33 — Jephthah against Ammon
-- 1 Samuel 11:1–11; 22:3–4; 2 Samuel 10:1–14; 12:26–31 — Ammon besieging Jabesh Gilead; David
-  lodging his parents with the king of Moab; the Ammonite war
+- 1 Samuel 11:1–11; 22:3–4; 2 Samuel 10:1–14 — Ammon besieging Jabesh Gilead; David lodging his
+  parents with the king of Moab; the Ammonite war
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken and the crown of *malkām* set on David's
+  head
 - 1 Kings 11:5, 7, 33; 14:21, 31; 2 Kings 23:13 — Chemosh and Milcom on the hill east of Jerusalem,
   and Naamah the Ammonitess, mother of Rehoboam
 - Isaiah 15–16; Jeremiah 48; 49:1–6; Ezekiel 25:1–11; Amos 1:13–2:3 — the oracles
@@ -128,7 +130,10 @@ cool upper room* (3:20, 25). Where he was killed is the upper room; the latrine 
 guess.
 Ammon's siege of Jabesh Gilead, with its demand for the right eye of every man in the town, is what
 makes Saul king (1 Samuel 11). Ammon shaves David's envoys' beards and cuts their robes off at the
-buttocks, and the war that follows is the one Uriah dies in (2 Samuel 10; 11:1; 12:26–31). Chemosh
+buttocks, and the war that follows is the one Uriah dies in (2 Samuel 10; 11:1). It ends with
+Rabbah taken and *the crown of their king* on David's head, the consonants of *their king*, *mlkm*,
+being those of Milcom (12:30; see
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]]). Chemosh
 and Milcom get shrines on the hill east of Jerusalem from Solomon and stand there until Josiah
 (1 Kings 11:7; 2 Kings 23:13). The prophets' oracles against the two are among the longest they
 write — Jeremiah 48 runs to forty-seven verses on Moab alone.

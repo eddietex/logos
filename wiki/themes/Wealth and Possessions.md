@@ -1031,7 +1031,18 @@ David is the king's version: *your master's house, and your master's wives … t
 that would have been too little, I would have added to you many more such things* (12:8). Wealth is not the charge;
 taking the one thing a poor man had is. See [[Nathan's Parable]]. Source: stored WEB 2 Samuel 12:1–9.
 
+### A talent of gold, and *a great quantity of plunder* — 2 Samuel 12:30
+
+The crown of Ammon weighs *a talent of gold*, the weight of the tabernacle lampstand and its vessels (Exodus 25:39), and
+carries a precious stone; David wears it, and *brought a great quantity of plunder out of the city* (*harbēh məʾōḏ*,
+12:30). Chapter 8 had already counted silver and gold *of the children of Ammon* among what David *dedicated to Yahweh*
+(8:11–12); whether this plunder is what that list counts, the text does not say. Deuteronomy allowed a besieged city's
+plunder to be taken *for yourself* (20:14). See [[The Capture of Rabbah]].
+
+Source: stored WEB Exodus 25:39; Deuteronomy 20:14; 2 Samuel 8:11–12; 12:30.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
 - [[Nathan's Parable]] — 2 Samuel 12:2, 8; *very many flocks and herds*; *many more such things*.
 - [[David's Victories and Officials]] — 2 Samuel 8:7–12; gold shields, bronze, silver and gold vessels, all dedicated to Yahweh.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:16–31; *David's plunder*; equal shares; gifts to Judah.

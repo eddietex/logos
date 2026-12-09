@@ -926,7 +926,29 @@ reason without judging it. See [[The Death of Bathsheba's Child]],
 Source: stored WEB 2 Samuel 3:35; 10:2; 12:15–25; 18:33–19:7; 1 Samuel 7:6; 31:13; 2 Samuel 1:12; Genesis 37:35.
 Hebrew WLC, 2026-12-09.
 
+### *It was set on David's head* — 2 Samuel 12:26–31
+
+The siege he did not go to is finished for him. Joab takes *the royal city* and sends for him: *gather the rest of the
+people together, and encamp against the city, and take it; lest I take the city, and it be called by my name* (12:28).
+David *gathered all the people together, and went to Rabbah, and fought against it, and took it* (12:29), the verbs of
+Joab's request in order. He takes *the crown of their king from off his head*, a talent of gold with a precious stone,
+and *it was set on David's head* (12:30). It is the second crown brought to him from another king's head: the first was
+Saul's, carried from Gilboa by the Amalekite he put to death (1:10, 15–16). *Malkām*, *their king*, can also be read
+*Milcom*, the god of Ammon. He brings out a great quantity of plunder, and the people, whom he puts *under saws, under
+iron picks, under axes of iron*, and makes *pass through the brick kiln*, *and he did so to all the cities of the
+children of Ammon* (12:30–31). The verse is read as forced labor or as execution; Chronicles has *sawed* (1 Chronicles
+20:3, WEB checked). He had already measured Moab's captives for death with a line (8:2). The war ends with the return to
+Jerusalem (12:31), and the narrator does not comment on the king's victory coming in the same chapter as his sentence.
+See [[The Capture of Rabbah]], [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]],
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]], and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
+
+Source: stored WEB 2 Samuel 1:10, 15–16; 8:2; 11:1; 12:26–31. WEB 1 Chronicles 20:1–3 checked at bible-api.com,
+2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 12:26–31 — summoned by Joab, takes Rabbah; the crown of Ammon's king set on his head; the people put to
+  saws, picks, axes, and the brick kiln; returns to Jerusalem. [[The Capture of Rabbah]]
 - 2 Samuel 12:15b–25 — fasts and lies on the ground seven days for the sick child; when he dies, rises, washes,
   worships, and eats: *I will go to him, but he will not return to me*; comforts Bathsheba; Solomon born and named
   Jedidiah. [[The Death of Bathsheba's Child]]
@@ -1055,6 +1077,10 @@ Hebrew WLC, 2026-12-09.
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; takes Rabbah; *it was set on David's head*; returns to Jerusalem.
+- [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
+- [[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]]
+- [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]]
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:15b–25; *begged God for the child*; *Who knows?*; *I will go to him*;
   *David comforted Bathsheba his wife*.
 - [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]]
@@ -1235,3 +1261,5 @@ Hebrew WLC, 2026-12-09.
 - [[Sin]] — *the thing that David had done displeased Yahweh* (2 Samuel 11:27); *I have sinned against Yahweh* (12:13)
 - [[Forgiveness]] — *Yahweh also has put away your sin. You will not die* (2 Samuel 12:13)
 - [[Judgment]] — *the sword will never depart from your house* (2 Samuel 12:10)
+- [[War]] — *Yahweh gave victory to David wherever he went* (2 Samuel 8:6, 14); Rabbah taken and its crown worn
+  (12:29–30)

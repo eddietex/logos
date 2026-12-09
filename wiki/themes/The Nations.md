@@ -782,7 +782,18 @@ See [[The War with Ammon and Aram]].
 
 Source: stored WEB Judges 11:3–5; 2 Samuel 8:3–12; 10:1–19.
 
+### Ammon's war ended — 2 Samuel 12:26–31
+
+The nation that refused David's kindness (10:1–5) loses its royal city, its crown, its plunder, and the people of *all
+the cities of the children of Ammon* (12:26–31). Unlike Moab, Aram, and Edom (8:2, 6, 14), Ammon is not said to have
+*brought tribute*. The prophets will name Rabbah again, with *malkām* going into exile (Amos 1:13–15; Jeremiah 49:1–3,
+WEB checked). See [[The Capture of Rabbah]].
+
+Source: stored WEB 2 Samuel 8:2, 6, 14; 10:1–5; 12:26–31. WEB Amos 1:13–15; Jeremiah 49:1–3 checked at bible-api.com,
+2026-12-09.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; Ammon refuses David's kindness and hires Aram; Aram makes peace and withdraws.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–14; Philistines, Moab, Zobah, Damascus, Hamath, Ammon, Amalek, and Edom subdued or at peace.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *What one nation in the earth is like your people*; *from the nations and their gods*.

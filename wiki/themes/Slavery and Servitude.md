@@ -575,7 +575,21 @@ chapter's first use of the word is David's envoys, *David's servants* (10:2–4)
 
 Source: stored WEB 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
+### Saws, picks, axes, and the brick kiln — 2 Samuel 12:31
+
+*He brought out the people who were in it, and put them under saws, under iron picks, under axes of iron, and made them
+pass through the brick kiln; and he did so to all the cities of the children of Ammon* (12:31). Read with Samuel's verb,
+*wayyāśem*, *he put* or *set*, the Ammonites are set to forced labor with tools, as Deuteronomy prescribes for a city
+that submits (*forced laborers to you, and shall serve you*, 20:11), and the brick is the brick of Israel's own bondage
+(*in mortar and in brick*, Exodus 1:14). Read with Chronicles' *wayyāśar*, *he sawed* (1 Chronicles 20:3, WLC), the tools
+are instruments of execution. The wiki records both. See [[The Capture of Rabbah]] and
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]].
+
+Source: stored WEB Exodus 1:14; Deuteronomy 20:11; 2 Samuel 12:31. WEB 1 Chronicles 20:3 checked at bible-api.com,
+2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:31; the people of Ammon put to saws, picks, axes, and the brick kiln: labor or execution.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:19; *the kings who were servants to Hadadezer* serve Israel.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:2, 6, 8, 10–12; *your servant*; Ziba's house *servants to Mephibosheth*.
 - [[David's Victories and Officials]] — 2 Samuel 8:2, 6, 14; Moab, Aram, and Edom *became servants to David, and brought tribute*.

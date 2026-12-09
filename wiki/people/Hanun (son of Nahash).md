@@ -32,13 +32,29 @@ text does not say. See [[The War with Ammon and Aram]].
 Source: stored WEB 2 Samuel 10:1–6; 12:30; 17:27. WEB 1 Chronicles 19:1–6 checked at bible-api.com, 2026-12-02. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-02.
 
+### *The crown of their king*, unnamed — 2 Samuel 12:30
+
+When Rabbah falls, David *took the crown of their king from off his head; and its weight was a talent of gold … and it
+was set on David's head* (12:30). Hanun is the last king of Ammon the narrative names, and the war that ends here is the
+one his insult began (10:4–6), but the text does not name the king whose crown is taken, and does not say what became of
+Hanun. The consonants *mlkm* can also be read *Milcom*, the god of Ammon (1 Kings 11:5, 33, WEB checked), in which case
+no human king is in the verse at all. The page records the possibility and does not assign the crown to him. See
+[[The Capture of Rabbah]] and
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
+
+Source: stored WEB 2 Samuel 10:4–6; 12:30. WEB 1 Kings 11:5, 33 checked at bible-api.com, 2026-12-09. Hebrew WLC,
+2026-12-09.
+
 ## Timeline / key events
 - Succeeds his father as king of Ammon — 2 Samuel 10:1
 - Receives David's comforters; on his princes' advice shaves half their beards and cuts their garments — 10:2–4
 - His people hire Arameans against David — 10:6; with silver in 1 Chronicles 19:6
+- Rabbah taken; *the crown of their king* set on David's head, the king unnamed — 12:30
 
 ## Appears in
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–4; *Hanun the son of Nahash*; shames David's servants.
+- [[The Capture of Rabbah]] — 2 Samuel 12:30; not named; whether *their king* is he, the text does not say.
+- [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]]
 
 ## Related people
 - [[Nahash (king of Ammon)]] — his father, whose *kindness* to David is cited (10:2)
@@ -51,3 +67,4 @@ WLC (OpenScriptures morphhb), 2026-12-02.
 - [[Love]]
 - [[War]]
 - [[The Nations]]
+- [[Kingship and Empire]]

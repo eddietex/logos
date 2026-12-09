@@ -1238,7 +1238,20 @@ See [[David and Bathsheba]], [[Who Struck Abimelech - Judges 9.53 and 2 Samuel 1
 [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]]. Source: stored WEB 2 Samuel 11:1,
 14–25.
 
+### Rabbah taken — 2 Samuel 12:26–31
+
+The siege of 11:1 is ended in two stages: Joab takes *the royal city* and *the city of waters* (12:26–27), and calls the
+king to take the rest *lest I take the city, and it be called by my name* (12:28). David gathers *all the people*, goes,
+fights, and takes it (12:29). The spoil is the crown, the plunder, and the people, set *under saws, under iron picks,
+under axes of iron* and made to *pass through the brick kiln*, *and he did so to all the cities of the children of
+Ammon* (12:30–31). The war that began in 10:1–5 over an insult ends without a battle scene. Chronicles tells it without
+the Bathsheba story that Samuel sets inside it. See [[The Capture of Rabbah]] and
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]].
+
+Source: stored WEB 2 Samuel 10:1–5; 11:1; 12:26–31. WEB 1 Chronicles 20:1–3 checked at bible-api.com, 2026-12-09.
+
 ## Key passages
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–31; the royal city and the city of waters; David summoned to take the rest; the Ammonite war ended.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 14–25; Rabbah besieged; Uriah placed and killed; *the sword devours one as well as another*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; Ammon's hired Arameans; the battle *before and behind*; Helam; the vassals' peace.
 - [[David's Victories and Officials]] — 2 Samuel 8:1–14; the wars of every border; hamstrung horses; *Yahweh gave victory to David wherever he went*.

@@ -13,6 +13,22 @@ already expected to recognize: *Abishai the son of Zeruiah, brother of Joab* (1 
 (WEB checked), Zeruiah is David's sister, making Joab David's nephew. (A minor Judahite homonym, Joab father of
 Ge-harashim in 1 Chronicles 4:14, is recalled, not checked, and will be disambiguated if Chronicles reaches it.)
 
+### *Lest I take the city, and it be called by my name* — 2 Samuel 12:26–28
+
+The siege he began at 11:1 ends with him: *Joab fought against Rabbah of the children of Ammon, and took the royal city*
+(12:26). He sends messengers to David, *I have fought against Rabbah. Yes, I have taken the city of waters*, and asks the
+king to come: *gather the rest of the people together, and encamp against the city, and take it; lest I take the city,
+and it be called by my name* (12:27–28). *Wəniqrāʾ šəmî ʿāleyhā*, *and my name be called over it* (WLC), is the idiom of
+the ark *called by the Name … of Yahweh of Armies* (6:2) and of Israel *called by Yahweh's name* (Deuteronomy 28:10); in
+the WLC files checked it is used of a man's name only here. He declines the precedent of Jair and Nobah, who named
+their conquests after themselves (Numbers 32:41–42), and gives the city to the king who *stayed at Jerusalem* (11:1).
+He holds David's letter about Uriah (11:14–15); the narrator does not say whether the message is loyalty, prudence, or
+reproach, and Joab is not named again in the pericope. See [[The Capture of Rabbah]] and
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]].
+
+Source: stored WEB Numbers 32:41–42; Deuteronomy 28:10; 2 Samuel 6:2; 11:1, 14–15; 12:26–29. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
+
 ### The letter, the wall, and the messenger — 2 Samuel 11:1–25
 
 Sent with *all Israel* against Ammon, Joab ravages the land and besieges Rabbah (11:1). He sends Uriah to David on
@@ -150,8 +166,13 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   Arameans flee before him — 2 Samuel 10:7–14.
 - Besieges Rabbah; on David's written order, sets Uriah where the valiant men are, and Uriah dies; scripts the
   messenger's report with Abimelech at Thebez — 2 Samuel 11:1, 14–25.
+- Takes *the royal city* and *the city of waters* of Rabbah; sends for David to take the rest, *lest I take the city,
+  and it be called by my name* — 2 Samuel 12:26–28.
 
 ## Appears in
+- [[The Capture of Rabbah]] — 2 Samuel 12:26–28; takes the royal city; *lest … it be called by my name*.
+- [[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]]
+- [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
 - [[David and Bathsheba]] — 2 Samuel 11:1, 6, 11, 14–25; besieges Rabbah; receives David's letter; Uriah's death; *Who
   struck Abimelech the son of Jerubbesheth?*
 - [[The War with Ammon and Aram]] — 2 Samuel 10:7–14; commands *all the army of the mighty men*; the battle on two fronts; *Be
@@ -184,3 +205,4 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Curse]]
 - [[Blood]]
 - [[Deception]]
+- [[Names and Naming]]
