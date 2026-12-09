@@ -449,7 +449,16 @@ blessing* for Israel (Deuteronomy 23:5). The root *qālal* occurs eight times in
 [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source: stored WEB Exodus 22:28; Numbers 22:6;
 23:27; Deuteronomy 23:5; 2 Samuel 16:5–13. Hebrew WLC, 2026-12-09.
 
+### *Because he cursed Yahweh's anointed* — 2 Samuel 19:21
+
+The curse of 16:5–13 is brought to the king as a capital charge: *Shouldn't Shimei be put to death for this, because he
+cursed* (*qillēl*) *Yahweh's anointed?* (19:21), the act Exodus 22:28 forbids against *a ruler of your people*. David
+refuses and swears Shimei his life (19:22–23). See [[Shimei and Mephibosheth Meet the King]] and
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source: stored WEB Exodus 22:28; 2 Samuel
+19:21–23.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
   cursing of me*.
 - [[Joab Murders Abner]] — 2 Samuel 3:29; five afflictions never to fail from the house of Joab.

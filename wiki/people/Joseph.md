@@ -516,8 +516,11 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
   *"who didn't know Joseph"* — Exodus 1:5–8, [[The Oppression in Egypt]]
 - His bones taken up by Moses on the march out — *"with you"* — Exodus 13:19, [[The Crossing of the Sea]]
 - Numbers 1 — Counted through two tribes. [[The Census in the Wilderness of Sinai]]
+- 2 Samuel 19:20 — Shimei, a Benjamite, comes *as the first of all the house of Joseph* to meet David. [[Shimei and Mephibosheth Meet the King]]
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:20; *the first of all the house of Joseph*, spoken by a Benjamite for the northern
+  tribes.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:22–25, 35; takes Bethel, and prevails over the Amorites.
 - [[The Burials of Joshua, Joseph, and Eleazar]] — Joshua 24:29–33; his bones buried at Shechem in Jacob's parcel (32).
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.

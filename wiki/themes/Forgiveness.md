@@ -270,7 +270,18 @@ bow and a kiss. Whether it is pardon the text does not say, and the next verse b
 [[Fell on His Neck and Wept - The Running Embrace in Genesis and Luke]]. Source: stored WEB Genesis 33:4; 50:17–21;
 2 Samuel 14:33; 15:1.
 
+### *Don't let my lord impute iniquity to me* — 2 Samuel 19:19–23
+
+Shimei asks the king not to *impute iniquity* or *remember*, and confesses, *I have sinned* (19:19–20). David answers
+*You will not die* (19:23). The pair is the one Nathan spoke to David: *I have sinned against Yahweh* … *Yahweh also has
+put away your sin. You will not die* (12:13). The man forgiven now forgives, in the same words, and the forgiveness is
+bounded: it is the king's, *today* (19:22), and he will later ask Solomon not to hold Shimei guiltless (1 Kings 2:9).
+*Ḥāšaḇ ʿāwōn*, *impute iniquity*, is the phrase of Psalm 32:2. See [[Shimei and Mephibosheth Meet the King]] and
+[[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]]. Source: stored WEB 2 Samuel 12:13; 19:19–23. Hebrew
+WLC, 2026-12-09.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–23; *Don't let my lord impute iniquity to me*; *You will not die*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; *the king kissed Absalom*, without a word.
 - [[Nathan's Parable]] — 2 Samuel 12:13; *Yahweh also has put away your sin. You will not die*, and the child's death.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:25–26; *please pardon my sin*, refused.

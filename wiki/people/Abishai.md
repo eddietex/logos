@@ -92,6 +92,17 @@ anything in the battle; his brother kills Absalom (18:14). See [[The Death of Ab
 [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]]. Source: stored WEB 1 Samuel
 26:8–9; 2 Samuel 18:2, 5, 12, 14.
 
+### *Because he cursed Yahweh's anointed* — 2 Samuel 19:21–22
+
+At the Jordan he asks again for Shimei's death, now with a legal reason: *Shouldn't Shimei be put to death for this,
+because he cursed Yahweh's anointed?* (19:21; Exodus 22:28 forbids cursing *a ruler of your people*). David's answer is
+the refusal of 16:10, *What have I to do with you, you sons of Zeruiah*, with *that you should be adversaries*
+(*ləśāṭān*) *to me today?* and *Shall any man be put to death today in Israel?* (19:22). He is refused for the third
+time in the wiki's record (1 Samuel 26:9; 2 Samuel 16:10; 19:22). See [[Shimei and Mephibosheth Meet the King]],
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]], and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB Exodus 22:28; 1 Samuel
+26:9; 2 Samuel 16:10; 19:21–22.
+
 ### Ahead in 2 Samuel and Chronicles (not yet ingested)
 
 Abishai remains fierce, loyal, and quick to the sword throughout David's reign. After Abner's death (above), twice he asks to execute Shimei for cursing David — *Why should this dead dog curse my lord
@@ -118,8 +129,11 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
 - Asks leave to take off Shimei's head; refused, *you sons of Zeruiah* — 2 Samuel 16:9–11, [[Ziba and Shimei]].
 - Commands a third of David's army against Absalom; named in the king's charge — 2 Samuel 18:2, 5, 12,
   [[The Death of Absalom]].
+- Asks again for Shimei's death, *because he cursed Yahweh's anointed*; refused, *that you should be adversaries to me
+  today?* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; *Shouldn't Shimei be put to death for this?*; *you sons of Zeruiah*.
 - [[The Death of Absalom]] — 2 Samuel 18:2, 5, 12; *a third part under the hand of Abishai*; *Deal gently for my sake
   with the young man*.
 - [[Ziba and Shimei]] — 2 Samuel 16:9–11; *Why should this dead dog curse my lord the king?*; refused.

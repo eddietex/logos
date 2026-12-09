@@ -1147,7 +1147,29 @@ him (19:8). See [[David Mourns for Absalom]],
 
 Source: stored WEB 2 Samuel 1:17–27; 3:33–34; 12:20–23; 18:19–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Don't I know that I am king over Israel today?* — 2 Samuel 19:9–30
+
+Israel argues about bringing him back (19:9–10), and he does not wait for them. By [[Zadok (son of Ahitub)]] and
+[[Abiathar]] he asks the elders of Judah *Why are you the last to bring the king back to his house?* and tells them *You
+are my brothers. You are my bone and my flesh*, the words the tribes once said to him (19:11–12; 5:1). To [[Amasa]],
+Absalom's commander, he swears the army *instead of Joab* (19:13). Judah answers *Return* (19:14), and he comes to the
+Jordan (19:15).
+
+Two men of Saul's house meet him there. To [[Shimei (son of Gera)]], who cursed him on the way out and now confesses, he
+gives his life on oath against Abishai's request, *Shall any man be put to death today in Israel? For don't I know that I
+am king over Israel today?* (19:21–23), as Saul once refused to put his opponents to death *today* (1 Samuel 11:13). To
+[[Mephibosheth (son of Jonathan)]], who says his servant deceived and slandered him, he puts one question and gives a
+ruling that is not a verdict: *Why do you speak any more of your matters? I say, you and Ziba divide the land* (19:25,
+29). Both decisions end a case without trying it. See [[Shimei and Mephibosheth Meet the King]],
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]],
+[[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]], and
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]].
+
+Source: stored WEB 1 Samuel 11:13; 2 Samuel 5:1; 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 19:9–30 — asks Judah why it is *last*; offers Amasa the army *instead of Joab*; comes to the Jordan; spares
+  Shimei on oath, *Shall any man be put to death today in Israel?*; divides Mephibosheth's land with Ziba. [[Shimei and Mephibosheth Meet the King]]
 - 2 Samuel 18:19–19:8 — waits between the gates for the runners; *Is it well with the young man Absalom?*; weeps in the
   room over the gate, *My son, my son*; rebuked by Joab, rises and sits in the gate. [[David Mourns for Absalom]]
 - 2 Samuel 18:1–18 — musters the army in three parts at Mahanaim; kept in the city, *you are worth ten thousand of us*;
@@ -1302,6 +1324,8 @@ Source: stored WEB 2 Samuel 1:17–27; 3:33–34; 12:20–23; 18:19–19:8. Hebr
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11–30; *You are my bone and my flesh*; *don't I know that I am king over Israel today?*;
+  *You will not die*; *you and Ziba divide the land*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:24–33; 19:1–8; between the two gates; *He is a good man, and comes with
   good news*; *I wish I had died for you*; *the king arose, and sat in the gate*.
 - [[The Death of Absalom]] — 2 Samuel 18:1–5; counts and divides the army; *I will do what seems best to you*; *Deal

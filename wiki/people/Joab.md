@@ -224,6 +224,14 @@ dominance in David's later reign. Abishai's boast over the sleeping Saul — *I 
 belly *and didn't strike him again* (*wəlōʾ šānâ lô*, WEB and WLC checked). See
 [[David Spares Saul at the Hill of Hachilah]].
 
+### *Instead of Joab* — 2 Samuel 19:13
+
+He is not present. David's first act toward his return is to offer the army to [[Amasa]], Absalom's commander, on oath:
+*captain of the army before me continually instead of Joab* (19:13), the phrase used when Absalom appointed Amasa
+(17:25). The text gives no reason; the last things Joab did were to kill Absalom against the king's order (18:5, 14)
+and to rebuke the king's mourning (19:5–7). His brother Abishai is refused in the same scene (19:21–22). See [[Shimei and Mephibosheth Meet the King]].
+Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### Ahead in 2 Samuel (not yet ingested)
 
 After Abner's murder (above), he commands David's armies through Ammon, Absalom's rebellion, and
@@ -258,8 +266,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
   trumpet and holds the people back — 2 Samuel 18:1–17, [[The Death of Absalom]].
 - Keeps Ahimaaz back and sends the Cushite; rebukes the king for mourning, and swears that the army will leave him unless
   he speaks to it — 2 Samuel 18:20–23; 19:1–7, [[David Mourns for Absalom]].
+- Not present; displaced as commander by Amasa on David's oath — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]].
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 22; not present; *captain of the army … instead of Joab*; *you sons of Zeruiah*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:20–23; 19:1, 5–7; *you will have no reward for the news*; *you love those
   who hate you*; *speak to comfort your servants*.
 - [[The Death of Absalom]] — 2 Samuel 18:2, 5, 10–17; *ten pieces of silver, and a sash*; *I'm not going to wait like

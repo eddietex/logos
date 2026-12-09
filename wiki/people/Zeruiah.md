@@ -61,6 +61,12 @@ Named once more in a son's description, when David divides the army against Absa
 Abishai the son of Zeruiah, Joab's brother* (18:2). Two of the three captains charged to *deal gently* with Absalom are
 her sons, and one of them kills him (18:5, 14). See [[The Death of Absalom]]. Source: stored WEB 2 Samuel 18:2, 5, 14.
 
+### *You sons of Zeruiah* again — 2 Samuel 19:21–22
+
+Abishai, *the son of Zeruiah*, asks for Shimei's death at the Jordan, and David answers with her name a third time:
+*What have I to do with you, you sons of Zeruiah, that you should be adversaries to me today?* (19:21–22). See [[Shimei and Mephibosheth Meet the King]] and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 19:21–22.
+
 ### Ahead in 2 Samuel (not yet ingested)
 
 David repeatedly invokes her name when recoiling from her sons' ruthlessness: after Abner's murder (above), and twice when Abishai demands Shimei's execution, *What have I
@@ -78,8 +84,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named in Abishai's patronymic and in David's refusal, *you sons of Zeruiah* — 2 Samuel 16:9–10.
 - Named as Joab's mother and sister of Abigail, Amasa's mother — 2 Samuel 17:25.
 - Named as Abishai's mother when he takes a third of the army against Absalom — 2 Samuel 18:2.
+- Named in Abishai's patronymic and in David's third refusal, *you sons of Zeruiah* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; not present; *Abishai the son of Zeruiah*; *you sons of Zeruiah*.
 - [[The Death of Absalom]] — 2 Samuel 18:2; not present; *Abishai the son of Zeruiah, Joab's brother*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; not present; *Abigail … sister to Zeruiah, Joab's mother*.
 - [[Ziba and Shimei]] — 2 Samuel 16:9–10; not present; *What have I to do with you, you sons of Zeruiah?*

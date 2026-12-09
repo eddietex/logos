@@ -15,7 +15,7 @@ tags: [connection]
 - [[David's Kindness to Mephibosheth]] — **2 Samuel 9:3, 13** — *"Jonathan still has a son, who is lame in his feet."* …
   *So Mephibosheth lived in Jerusalem; for he ate continually at the king's table. He was lame in both his feet.* Stored
   WEB.
-- **2 Samuel 19:26** *(not yet ingested)* — *"My lord, O king, my servant deceived me. For your servant said, I will
+- [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:26** — *"My lord, O king, my servant deceived me. For your servant said, I will
   saddle me a donkey, that I may ride on it, and go with the king; because your servant is lame."* Stored WEB.
 - Background: **Leviticus 21:18** — a priest who is *a blind man, or a lame* may *not draw near*; **Deuteronomy 15:21** —
   an animal that *is lame or blind* is not to be sacrificed. Stored WEB.
@@ -76,3 +76,11 @@ Sources: stored WEB Leviticus 21:18; Deuteronomy 15:21; 2 Samuel 4:4; 5:6, 8; 9:
 19:29 recalled, not checked. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through
 `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; occurrence claims cover
 those files only.
+
+### 2 Samuel 19:24–27 now ingested
+
+The narrator introduces him by his feet before he speaks: *he had neither groomed his feet* (*lōʾ-ʿāśâ raḡlāyw*, *had not
+done his feet*) … *from the day the king departed* (19:24). His charge against Ziba is *wayrangēl*, *he has slandered*
+(19:27), the piel of *rāgal*, a verb formed from *regel*, *foot*; elsewhere in Samuel it is *to spy* (10:3; 15:10).
+The lame man *footed* against, as WEB's *slandered* cannot show. The ruling (19:29) is now ingested: David divides the
+land between them, and Mephibosheth answers *let him take all* (19:30). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -121,3 +121,9 @@ act as his own at 2:3, and the epilogue calls the whole thing *"all the evil tha
 on him"* (42:11). A wiki reading that lets the accuser absorb the blame would be reading a book the
 author declined to write. See [[Satan]], [[The Divine Council]], and
 [[The Wager in Heaven and the Four Messengers]].
+
+### 2 Samuel 19:22 now ingested
+
+David to Abishai at the Jordan: *What have I to do with you, you sons of Zeruiah, that you should be adversaries* (*kî-ṯihyû-lî
+hayyôm ləśāṭān*, WLC 19:23) *to me today?* The noun is used of a human opponent, as in 1 Samuel 29:4, here of the king's own
+nephew urging an execution. See [[Shimei and Mephibosheth Meet the King]] and [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

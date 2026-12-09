@@ -135,3 +135,13 @@ and you, and between my offspring and your offspring, forever* (20:42). See [[Co
 Sources: stored WEB 1 Samuel 18:3–4; 20:8, 13–17, 23, 25–34, 42; 23:16–18; 24:20–22; 31:2. Hebrew of 23:17–18 from the
 WLC (OpenScriptures morphhb), 2026-11-30. 2 Samuel 9:1–13 from stored WEB and the WLC, 2026-12-02; 2 Samuel 21:1–9 as
 cited in the sections above.
+
+### 2 Samuel 19:24–30 now ingested
+
+The question left open at 16:4 is answered, and not decided. Mephibosheth denies Ziba's report and says Ziba deceived and
+slandered him (19:26–27); the narrator says he had mourned *from the day the king departed* (19:24). David rules *you and
+Ziba divide the land* (19:29), so the kindness of 9:7, *all the land of Saul your father*, stands at half. Mephibosheth
+answers *let him take all*, and keeps the table and his life; the covenant with Jonathan will be named again when he is
+spared from the Gibeonites *because of Yahweh's oath* (21:7, not yet ingested). See [[Shimei and Mephibosheth Meet the King]] and
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB 2 Samuel 9:7;
+16:3–4; 19:24–30; 21:7.

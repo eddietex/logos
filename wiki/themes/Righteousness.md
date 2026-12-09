@@ -488,7 +488,14 @@ who has any suit*, having already told each that his matters are *good and right
 [[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]]. Source: stored WEB Exodus
 23:7; Deuteronomy 25:1; 2 Samuel 15:3–4; Proverbs 17:15. Hebrew WLC, 2026-12-09.
 
+### *What right therefore have I yet?* — 2 Samuel 19:28
+
+Mephibosheth's *right* is *ṣəḏāqâ*: *What right* (*ṣəḏāqâ*) *therefore have I yet that I should cry any more to the
+king?* (19:28, WLC 19:29). Having been one of *dead men* given a place at the king's table, he says he has no claim left
+to press. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:28; *What right* (*ṣəḏāqâ*) *therefore have I yet?*
 - [[Absalom's Conspiracy]] — 2 Samuel 15:4; *wəhiṣdaqtîw*, *I would do him justice*, promised to every plaintiff.
 - [[David's Victories and Officials]] — 2 Samuel 8:15; *David executed justice and righteousness for all his people*; the pair of Genesis 18:19.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:11; *wicked men have slain a righteous person in his own house on his bed*.

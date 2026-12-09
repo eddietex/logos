@@ -61,16 +61,24 @@ Named three times in his son's patronym as Ahimaaz asks to run, asks again, and 
 the running of the first one is like the running of Ahimaaz the son of Zadok* (18:27). Zadok himself does not appear. See
 [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 18:19–27.
 
+### *Speak to the elders of Judah* — 2 Samuel 19:11
+
+With Abiathar he carries David's message from Mahanaim to the elders of Judah, *Why are you the last to bring the king
+back to his house?* (19:11–12), the last service the two priests do together in the revolt. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
+2 Samuel 19:11–12.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
   his son — 2 Samuel 15:24–29, 35–36, [[David Flees Jerusalem]]
 - Told both counsels by Hushai, sends word by his son — 2 Samuel 17:15–17, [[The Counsel of Ahithophel and Hushai]]
 - Named as the father of Ahimaaz, the runner from the battle — 2 Samuel 18:19, 22, 27, [[David Mourns for Absalom]]
+- Sent with Abiathar to the elders of Judah to bring the king back — 2 Samuel 19:11, [[Shimei and Mephibosheth Meet the King]]
 - Priest with Abiathar after the revolt — 2 Samuel 20:25 *(not yet ingested)*
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11; *King David sent to Zadok and to Abiathar the priests*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:19, 22, 27; named only, as Ahimaaz's father.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; the ark carried out and back; *Aren't you a seer?*

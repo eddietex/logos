@@ -475,6 +475,16 @@ Judah's standard sets out first, with Issachar and Zebulun, and Nahshon over its
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### *Why are you the last?* — 2 Samuel 19:11–15
+
+After Absalom's death David sends to *the elders of Judah*: *Why are you the last to bring the king back to his house? …
+You are my brothers. You are my bone and my flesh* (19:11–12). *He bowed the heart of all the men of Judah, even as one
+man*, and they send *Return* (19:14); *Judah came to Gilgal … to bring the king over the Jordan* (19:15). The tribe that
+anointed David first at Hebron (2:4) is the last to bring him back, and then the first, which the other tribes will
+resent (19:41–43, not yet ingested). See [[Shimei and Mephibosheth Meet the King]] and
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]]. Source: stored WEB 2 Samuel 2:4; 19:11–16,
+41–43.
+
 ## Timeline / key events
 
 - Born to [[Leah]], her fourth son; *"this time will I praise Yahweh"* — Genesis 29:35,
@@ -514,9 +524,11 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - 2 Samuel 2:4 — *The men of Judah* anoint David king over *the house of Judah* at Hebron. [[David Anointed King over Judah]]
 - 2 Samuel 2:10–11 — *The house of Judah followed David*, seven years and six months, while Israel has Ishbosheth. [[Ishbosheth Made King over Israel]]
 - 2 Samuel 5:5 — David reigns over Judah in Hebron, then *over all Israel and Judah* in Jerusalem. [[David King over All Israel]]
+- 2 Samuel 19:11–16 — asked why it is *last*; bowed *as one man*; comes to Gilgal to bring the king over the Jordan. [[Shimei and Mephibosheth Meet the King]]
 
 ## Appears in
 
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11–16; *the elders of Judah*; *You are my bone and my flesh*; *Judah came to Gilgal*.
 - [[David King over All Israel]] — 2 Samuel 5:5; *over Judah seven years and six months*; *over all Israel and Judah*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:10–11; *the house of Judah followed David*.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4, 7; *the men of Judah* anoint David; *the house of Judah*.

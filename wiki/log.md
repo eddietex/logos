@@ -32450,3 +32450,71 @@ Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `Ruth`
 hithpael uniqueness for *bāśar* (18:31) and *gānaḇ* (19:3) checked by morphology code. Recalled, not checked, and marked
 so on the pages: the Masoretic reading at 18:20; *Cushi* as a name in older English versions; the Plain-route
 reconstruction; the meaning of the name *Absalom*; the context of 2 Kings 4:20–21; 2 Chronicles 32:6.
+
+## [2026-12-09] ingest | 2 Samuel 19.9-30 — Shimei and Mephibosheth Meet the King
+
+Unattended run (`/ingest auto`). The tribes argue over bringing the king back, *Absalom, whom we anointed over us, is dead
+in battle*. David sends by Zadok and Abiathar to the elders of Judah, *Why are you the last? … You are my bone and my
+flesh*, and swears to Amasa the army *instead of Joab*; Judah answers *Return* and comes to Gilgal. Shimei hurries down
+with a thousand Benjamites and Ziba's household, falls before the king, *Don't let my lord impute iniquity to me … I have
+sinned … the first of all the house of Joseph*; Abishai asks his death; David, *Shall any man be put to death today in
+Israel?*, swears *You will not die*. Mephibosheth comes down with feet, beard, and clothes untended since the king left,
+*my servant deceived me … He has slandered your servant … as an angel of God … What right have I yet?*; David, *you and
+Ziba divide the land*; Mephibosheth, *let him take all*. New passage [[Shimei and Mephibosheth Meet the King]]; new
+connections [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]] (parallel),
+[[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]] (verbal parallel), and
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]] (parallel). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[Shimei (son of Gera)]],
+[[Mephibosheth (son of Jonathan)]], [[Ziba]], [[Amasa]] (new sections; *Ahead* sections and forward timeline markers
+replaced or trimmed), [[Abishai]], [[Zeruiah]], [[Joab]], [[David]], [[Absalom]], [[Zadok (son of Ahitub)]],
+[[Abiathar]], [[Judah]], [[Benjamin]] (new sections), [[Saul]], [[Joseph]], and [[The Philistines]] (timeline and
+appearance lines); places [[Gilgal]] and [[Bahurim]] (new sections), [[The Jordan]] and [[Jerusalem]] (appearance and
+event lines); themes [[Kingship and Empire]], [[Strife and Peacemaking]], [[Brotherhood]], [[Oaths and Vows]],
+[[Forgiveness]], [[Sin]], [[Curse]], [[Compassion and Mercy]], [[Mourning and Lament]], [[Deception]],
+[[Land and Sojourning]], and [[Righteousness]] (new sections); connections
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]],
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]],
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]],
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]],
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]],
+[[I Have Sinned - Saul to Samuel and David to Nathan]],
+[[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]],
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]],
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]],
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]], and
+[[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]] (forward markers replaced with the
+passage link where they had one; a *now ingested* section appended to each). Indexes: [[books/index|Books]] (35 / 43),
+the people subindex rows of the sixteen people above, the two connection subindexes that take the three new rows, the
+rows of the fifteen revised connections, and [[index|Wiki Index]] counts (568 passages, 1118 connections).
+
+Judgment calls: the boundary 19:9–30 stands as planned; 19:31 opens Barzillai and the crossing. The planned title, *The
+King Returns: Shimei and Mephibosheth*, has a colon a filename cannot carry; the page takes *Shimei and Mephibosheth Meet
+the King*, after [[Ziba and Shimei]]; no other book has a passage by that name. No new person or place pages: the elders
+of Judah, the thousand Benjamites, and Ziba's sons and servants are groups; *the house of Joseph* is filed on
+[[Joseph]], whose page already carries the Judges 1 usage. *He bowed the heart* (19:14) is recorded as having no named
+subject (David or Amasa). Lexical links recorded with no allusion claimed: *ḥāšaḇ ʿāwōn lə-* only here and Psalm 32:2;
+Psalm 32:2's *rəmiyyâ* beside *rimmānî* (19:26); *ḥāṭāʾṯî* … *lōʾ ṯāmûṯ* repeating 12:13; *ʾîš/ʾanšê māweṯ* only here
+and 1 Kings 2:26; *rāgal* piel *slander* only here and Psalm 15:3, *spy* elsewhere (10:3; 15:10), and its root *regel*
+beside *had not done his feet*; *ṣālaḥ* (19:17) as the Spirit's *rushing* verb elsewhere in Judges and Samuel; *śāp̄ām*
+with Leviticus 13:45 and Ezekiel 24:17, 22; *taḥaṯ Yôʾāḇ* repeating 17:25; *first* (Shimei) against *last* (Judah). The
+Divide-the-Child connection records that the verbs differ (*ḥālaq*, *gāzar*) and is not used to decide Ziba's case.
+
+Contradiction kept open, not overwritten: Ziba's account (16:3) against Mephibosheth's (19:26–28), with the narrator's
+description of his mourning (19:24) recorded as supporting Mephibosheth and the king's ruling recorded as a division, not
+a verdict; every page that touches it says so. Recorded both ways: David's oath *You will not die* (19:23) and his report
+of it to Solomon, *I will not put you to death with the sword … don't hold him guiltless* (1 Kings 2:8–9). Also recorded,
+not resolved: the setting of 19:25 (*came to Jerusalem* in WEB while the king is at the Jordan; the Hebrew may read *from
+Jerusalem*), and the obscure *ferry boat* of 19:18. No contradiction between pages otherwise found.
+
+Sources: 2 Samuel 19:9–30 from stored WEB (`raw/bible/2 Samuel.md`); WLC numbers these verses 19:10–31. Comparisons from
+stored WEB as cited on the pages (Genesis, Exodus, Leviticus, Joshua, 1 and 2 Samuel). 1 Kings 1:52; 2:8–9, 26; 3:22,
+24–27; 2 Kings 8:3–6; Psalm 15:3; 32:1–2, 5; Ezekiel 24:17; Romans 4:3, 6–8 checked at bible-api.com
+(`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`,
+`1Chr`, `2Chr`, `Job`, `Ps`, `Prov`, `Isa`, `Jer`, and `Ezek`; occurrence claims cover those files only. Recalled, not
+checked, and marked so on the pages: the alternative readings of 19:18 and 19:25; *house of Joseph* as a northern term
+elsewhere; Strong's derivation of *rəmiyyâ*; the Greek of Romans 4:8; the traditional pairing of 2 Samuel 19:29–30 with
+1 Kings 3.

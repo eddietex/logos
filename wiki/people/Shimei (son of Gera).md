@@ -56,27 +56,49 @@ interpreters (recalled, not checked); the text does not make it.
 Source: stored WEB 2 Samuel 1:15–16; 3:28; 4:12; 11:14–17; 12:9–10; 16:5–13; 21:1. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
 
+### *Don't let my lord impute iniquity to me* — 2 Samuel 19:16–23
+
+When the king comes back to the Jordan, Shimei *hurried and came down with the men of Judah to meet king David*, with *a
+thousand men of Benjamin* and with [[Ziba]] and his household (19:16–17). He falls before the king as he crosses and
+asks three things: *Don't let my lord impute iniquity to me* (*ʾal-yaḥăšāḇ-lî … ʿāwōn*), *or remember that which your
+servant did perversely the day that my lord the king went out of Jerusalem, that the king should take it to his heart*
+(19:19). Then he confesses, *your servant knows that I have sinned*, and claims the first place: *I have come today as
+the first of all the house of Joseph to go down to meet my lord the king* (19:20). Judah had been asked why it was
+*last* (19:11–12).
+
+[[Abishai]] asks for the second time that he die, *because he cursed Yahweh's anointed* (19:21). David answers as on the
+road, *What have I to do with you, you sons of Zeruiah*, and adds *Shall any man be put to death today in Israel? For
+don't I know that I am king over Israel today?* (19:22). *The king said to Shimei, "You will not die." The king swore to
+him* (19:23). The man who said David was *caught by your own mischief* (16:8) now asks him not to count his own.
+
+*Ḥāšaḇ ʿāwōn lə-*, *to reckon iniquity to someone*, occurs in the WLC files checked only here and in Psalm 32:2, of
+Yahweh. See [[Shimei and Mephibosheth Meet the King]], [[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]],
+[[I Have Sinned - Saul to Samuel and David to Nathan]],
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]], and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### Ahead (not yet ingested)
 
-When David returns he *hurried and came down with the men of Judah*, with a thousand Benjamites, *fell down before the
-king*, and said *Don't let my lord impute iniquity to me … For your servant knows that I have sinned … I have come today as
-the first of all the house of Joseph* (19:16–20). Abishai asks again for his death, *because he cursed Yahweh's anointed*;
-David refuses again and swears, *You will not die* (19:21–23). On his deathbed David tells Solomon *don't hold him
-guiltless … bring his gray head down to Sheol with blood* (1 Kings 2:8–9). Solomon confines him to Jerusalem on pain of
-death if he crosses [[The Brook Kidron]] (2:36–37); he goes to Gath after two runaway slaves, and Solomon has him killed:
-*Yahweh will return your wickedness on your own head* (2:39–46), the shape of his own curse on David, *Yahweh has
+On his deathbed David tells Solomon *I swore to him by Yahweh, saying, 'I will not put you to death with the sword.' Now
+therefore don't hold him guiltless … bring his gray head down to Sheol with blood* (1 Kings 2:8–9). The oath at the
+Jordan was *You will not die* (19:23); David's report of it adds *with the sword*. Solomon confines him to Jerusalem on
+pain of death if he crosses [[The Brook Kidron]] (2:36–37); he goes to Gath after two runaway slaves, and Solomon has him
+killed: *Yahweh will return your wickedness on your own head* (2:39–46), the shape of his own curse on David, *Yahweh has
 returned on you … you are caught by your own mischief*. See
-[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 19:16–23; WEB
-1 Kings 2:8–9, 36–46 checked at bible-api.com (`translation=web`), 2026-12-09.
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: WEB 1 Kings 2:8–9, 36–46
+checked at bible-api.com (`translation=web`), 2026-12-09.
 
 ## Timeline / key events
 - Comes out of Bahurim cursing David, throws stones and dust; calls him *man of blood*; spared at David's word —
   2 Samuel 16:5–13, [[Ziba and Shimei]].
-- *(Not yet ingested.)* Meets the returning king at the Jordan, confesses, and is sworn safe — 2 Samuel 19:16–23.
+- Comes down to the Jordan with a thousand Benjamites, *the first of all the house of Joseph*; confesses, *I have
+  sinned*; Abishai refused again; sworn safe, *You will not die* — 2 Samuel 19:16–23, [[Shimei and Mephibosheth Meet the King]].
 - *(Not yet ingested.)* Named in David's charge to Solomon; confined to Jerusalem; killed after going to Gath — 1 Kings
   2:8–9, 36–46.
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:16–23; *Don't let my lord impute iniquity to me*; *I have sinned*; *the first of all the
+  house of Joseph*; *You will not die*.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; *Be gone, be gone, you man of blood*; *Yahweh has delivered the kingdom into
   the hand of Absalom*; spared: *let him curse*.
 
@@ -84,6 +106,7 @@ returned on you … you are caught by your own mischief*. See
 - [[David]] — whom he curses, and who spares him (16:5–13)
 - [[Saul]] — *of the family of Saul's house* (16:5)
 - [[Abishai]] — who asks to take off his head (16:9; 19:21)
+- [[Ziba]] — who crosses the Jordan with him (19:17)
 - [[Absalom]] — to whom he says Yahweh has given the kingdom (16:8)
 - [[Benjamin]] — *this Benjamite* (16:11)
 - [[Ehud]] — the other *son of Gera, the Benjamite* (Judges 3:15)
@@ -91,6 +114,8 @@ returned on you … you are caught by your own mischief*. See
 
 ## Themes associated
 - [[Curse]]
+- [[Forgiveness]]
+- [[Sin]]
 - [[Blood]]
 - [[Retribution]]
 - [[Vengeance]]

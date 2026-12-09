@@ -15,8 +15,8 @@ tags: [connection]
   enemy go, so that he is escaped?"* Stored WEB.
 - [[Saul and the Medium at Endor]] — **1 Samuel 28:12** — *When the woman saw Samuel, she cried with a loud voice; and
   the woman spoke to Saul, saying, "Why have you deceived me? For you are Saul!"* Stored WEB.
-- **2 Samuel 19:27** (English 19:26) — Mephibosheth to David: *my lord, O king, my servant deceived me*, Ziba having
-  gone without him. WLC only; paraphrased; no 2 Samuel WEB stored.
+- [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:27** (English 19:26) — Mephibosheth to David: *my lord, O king, my servant deceived me*, Ziba having
+  gone without him. Stored WEB 19:26.
 
 ## Analysis
 
@@ -65,3 +65,10 @@ Sources: stored WEB Genesis 27; 29:23–26; Joshua 9:4–5, 19–26; 1 Samuel 19
 WLC only and paraphrased. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through
 `2Sam` and `Ruth`, as downloaded 2026-11-28; occurrence claims cover those files only, and lemma and stem claims
 follow morphhb's tagging.
+
+### 2 Samuel 19:26 now ingested
+
+In WEB, *My lord, O king, my servant deceived me. For your servant said, I will saddle me a donkey, that I may ride on it,
+and go with the king; because your servant is lame* (19:26). Unlike the others, it is not a question put to the deceiver
+but a charge made to a third party about him, and the one charged, Ziba, gives no answer. The king does not rule on it
+(19:29). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

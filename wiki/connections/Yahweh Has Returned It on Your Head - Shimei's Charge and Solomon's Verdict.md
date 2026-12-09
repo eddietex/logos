@@ -59,3 +59,15 @@ Sources: stored WEB Judges 9:56–57; 1 Samuel 25:39; 2 Samuel 1:16; 16:8, 12; 1
 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), files
 `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ps`, `Prov`, `Isa`, and `Jer`, 2026-12-09; occurrence claims cover those
 files only.
+
+### 2 Samuel 19:16–23 now ingested
+
+Between the charge and the verdict stands the oath. Shimei comes down first, *Don't let my lord impute iniquity to me …
+your servant knows that I have sinned* (19:19–20); Abishai asks again for his death; David says *Shall any man be put to
+death today in Israel?* and *The king swore to him*, *You will not die* (19:22–23). David's report of the oath to Solomon
+is narrower, *I will not put you to death with the sword* (1 Kings 2:8), and he follows it with *don't hold him guiltless*
+(2:9). **Two readings, recorded:** that David kept the letter of his oath and passed the sentence to his son, or that the
+oath of 19:23 was for David's lifetime only, *today*, as his own words put it. The text states the oath and the charge and
+does not reconcile them. See [[Shimei and Mephibosheth Meet the King]], [[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]], and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:16–23. WEB
+1 Kings 2:8–9 checked at bible-api.com, 2026-12-09.

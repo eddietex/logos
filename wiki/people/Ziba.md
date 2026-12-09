@@ -47,12 +47,15 @@ and their sources and does not choose. See [[Ziba and Shimei]],
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 25:18; 2 Samuel
 9:9–10; 16:1–4; 19:24–30. Hebrew WLC, 2026-12-09.
 
-### Ahead (not yet ingested)
+### Across the Jordan, and half the land — 2 Samuel 19:17, 24–30
 
-He crosses the Jordan with his fifteen sons and
-twenty servants to meet the returning king (19:17). Mephibosheth then says *my servant deceived me … He has slandered
-your servant to my lord the king*, and David rules *you and Ziba divide the land* (19:26–29). The text does not say which
-of the two told the truth. Source: stored WEB 2 Samuel 16:1–4; 19:17, 24–30.
+*Ziba the servant of Saul's house*, with *his fifteen sons and his twenty servants* (the household of 9:10), comes with
+Shimei and the thousand Benjamites and goes *through the Jordan in the presence of the king* (19:17). He says nothing in
+the passage. His master, meeting the king, says *my servant deceived me* and *He has slandered your servant to my lord
+the king* (19:26–27), and David rules *you and Ziba divide the land* (19:29); Mephibosheth answers *let him take all*
+(19:30). Ziba keeps at least half of what 16:4 gave him. The text does not say which of the two told the truth, and the
+wiki records both accounts. See [[Shimei and Mephibosheth Meet the King]] and
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - Called before David; names Jonathan's lame son and his host at Lo Debar — 2 Samuel 9:2–4,
@@ -60,9 +63,12 @@ of the two told the truth. Source: stored WEB 2 Samuel 16:1–4; 19:17, 24–30.
 - Made to till Saul's land for Mephibosheth with his sons and servants — 2 Samuel 9:9–12
 - Brings provisions to David in flight and accuses his master; given Mephibosheth's estate — 2 Samuel 16:1–4,
   [[Ziba and Shimei]]
-- *(Not yet ingested.)* Crosses the Jordan to meet the king; the land divided — 2 Samuel 19:17, 24–30
+- Crosses the Jordan with his sons and servants to meet the king; accused by Mephibosheth of deceit and slander; the
+  land divided between them — 2 Samuel 19:17, 24–30, [[Shimei and Mephibosheth Meet the King]]
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 26–29; *the servant of Saul's house*; *He has slandered your servant*; *you and Ziba
+  divide the land*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; provisions on donkeys; *Today the house of Israel will restore me the kingdom of
   my father*; *all that belongs to Mephibosheth is yours*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:2–12; Saul's servant; names the heir; steward of Saul's land.

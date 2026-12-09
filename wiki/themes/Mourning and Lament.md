@@ -545,7 +545,16 @@ comforted* (13:37–39); for Absalom the mourning is ended by a soldier's oath t
 [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]. Source: stored WEB 2 Samuel 1:17–27; 3:33–34; 12:20–23;
 13:37–39; 18:33–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Unwashed since the king departed — 2 Samuel 19:24
+
+Mephibosheth comes to the king having *neither groomed his feet, nor trimmed his beard, nor washed his clothes, from the
+day the king departed until the day he came home in peace* (19:24): the upper lip uncovered by no trimming, as mourners
+covered it (Ezekiel 24:17, WEB checked), and the clothes David changed when his own mourning ended (12:20). The narrator
+gives it as fact; it is the evidence for his account against Ziba's. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 12:20;
+19:24.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
 - [[David Flees Jerusalem]] — 2 Samuel 15:23, 30, 32; the country weeping; head covered and barefoot; Hushai's torn coat and earth.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2; *act like a mourner*; mourning as a disguise.

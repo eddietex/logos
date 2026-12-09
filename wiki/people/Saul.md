@@ -878,8 +878,12 @@ house it has told, and later Yahweh calls Saul's own house *his bloody house* (2
   [[David's Kindness to Mephibosheth]].
 - His house's claim and its blood invoked: Ziba reports Mephibosheth hoping for *the kingdom of my father*; Shimei curses
   David for *all the blood of Saul's house* — 2 Samuel 16:3–8, [[Ziba and Shimei]].
+- His house before the returning king: Shimei sworn safe; *Mephibosheth the son of Saul* unwashed, *all my father's
+  house were but dead men* — 2 Samuel 19:16–30, [[Shimei and Mephibosheth Meet the King]].
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
+  Saul*; *all my father's house were but dead men before my lord the king*.
 - [[Ziba and Shimei]] — 2 Samuel 16:3, 5, 8; not present; *the kingdom of my father*; *a man of the family of Saul's
   house*; *all the blood of Saul's house, in whose place you have reigned*.
 - [[Nathan's Parable]] — 2 Samuel 12:7–8; *I delivered you out of the hand of Saul*; *your master's house, and your

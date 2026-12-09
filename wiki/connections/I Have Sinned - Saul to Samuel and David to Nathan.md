@@ -74,3 +74,11 @@ Sources: stored WEB Genesis 20:9; Exodus 9:27; 10:16–17; Numbers 22:34; Joshua
 files `Gen`, `Exod`, `Lev`, `Num`, `Deut`, `Judg`, `1Sam`, and `2Sam`, checked 2026-12-09; the count of *ḥāṭāʾṯî* (qal
 perfect first singular of *ḥāṭāʾ*, by morphhb's tagging) covers those files only. Joshua 7:20 is from stored WEB; the
 Hebrew of Joshua was not checked.
+
+### 2 Samuel 19:20 now ingested
+
+Shimei's *your servant knows that I have sinned* (19:20) comes with a request not to be charged, *Don't let my lord impute
+iniquity to me, or remember* (19:19), and a claim of merit, *I have come today as the first of all the house of Joseph*.
+It is spoken to the king, not to Yahweh. David answers with an oath, *You will not die* (*lōʾ ṯāmûṯ*, 19:23), the words
+Nathan said to David after his own *I have sinned* (12:13, WLC); and later tells Solomon *don't hold
+him guiltless* (1 Kings 2:9). See [[Shimei and Mephibosheth Meet the King]] and [[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

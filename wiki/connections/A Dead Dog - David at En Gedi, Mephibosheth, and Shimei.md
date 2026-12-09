@@ -89,3 +89,9 @@ The chapter puts both men of Saul's house on the same road. Mephibosheth, who ca
 abasement and the phrase of contempt meet in one morning. David's refusal of Abishai is the third time the wiki records
 him declining to strike a man of Saul's house who is in his power. See [[Ziba and Shimei]]. Source: stored WEB 2 Samuel
 9:8; 16:3, 9. Hebrew WLC, 2026-12-09.
+
+### 2 Samuel 19:16–30 now ingested
+
+The two men of this page meet the king at the same river on the same day. The *dead dog* of 16:9 falls down before him
+and is sworn his life (19:18–23). The *dead dog* of 9:8 says *all my father's house were but dead men* (*ʾanšê-māweṯ*)
+*before my lord the king* (19:28), and is given half his land. Neither uses the word *dog* again. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

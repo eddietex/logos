@@ -541,7 +541,14 @@ killer *for the life of his brother* (*bənep̄eš ʾāḥîw*, 14:7). The story
 pericope names Amnon. See [[The Wise Woman of Tekoa]] and [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]].
 Source: stored WEB Genesis 4:8; 2 Samuel 14:6–7. Hebrew WLC, 2026-12-09.
 
+### *You are my brothers* — 2 Samuel 19:12
+
+David appeals to Judah by kinship: *You are my brothers. You are my bone and my flesh. Why then are you the last to bring
+back the king?* (19:12). The appeal is to one tribe against the others, and the others will answer it (19:41–43, not yet
+ingested). See [[Shimei and Mephibosheth Meet the King]] and [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]]. Source: stored WEB 2 Samuel 19:9–30.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:12–13; *You are my brothers. You are my bone and my flesh*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:6–7; *two sons … fought together in the field*; *for the life of his brother*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *Amnon my brother*; the full brother kills the half-brother; *all the
   king's sons* reported dead.

@@ -864,7 +864,14 @@ WLC), Saul's word (1 Samuel 15:24, 30; 26:21) with nothing after it but the name
 [[Despised the Word of Yahweh - Numbers 15.31 and 2 Samuel 12.9]]. Source: stored WEB 1 Samuel 15:24–30; 2 Samuel
 12:9–13. Hebrew WLC, 2026-12-09.
 
+### *Your servant knows that I have sinned* — 2 Samuel 19:19–20
+
+Shimei names what he did *perversely* (*heʿĕwâ*, the verb of *ʿāwōn*, *iniquity*) and confesses it, *I have sinned*
+(19:19–20), asking that it not be *imputed* or *remembered*. See [[Shimei and Mephibosheth Meet the King]] and
+[[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
 - [[David and Bathsheba]] — 2 Samuel 11:27; *the thing that David had done displeased Yahweh*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul's third *I have sinned*, paired with *I have

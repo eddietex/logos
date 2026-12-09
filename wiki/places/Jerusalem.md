@@ -259,6 +259,8 @@ into Jerusalem* (15:37). The city David took and named for himself (5:7–9) is 
 [[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 5:7–9; 15:13–37.
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19, 25; *the day that my lord the king went out of Jerusalem*; Mephibosheth meets the king
+  *when he had come to Jerusalem* (WEB; the Hebrew may mean *from Jerusalem*).
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15, 22; 17:17, 20; Absalom enters; the tent on the roof; the messengers
   may not be seen to come into the city.
 - [[Ziba and Shimei]] — 2 Samuel 16:3; where Mephibosheth is *staying*, by Ziba's account.

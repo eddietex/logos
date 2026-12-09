@@ -427,6 +427,8 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 
 ## Appears in
 
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:15–18; *the king returned, and came to the Jordan*; Shimei and Ziba go *through the Jordan*;
+  Shimei falls before the king *when he had come over the Jordan*.
 - [[David at Mahanaim]] — 2 Samuel 17:24; *Absalom passed over the Jordan, he and all the men of Israel with him*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:16, 21–22; *pass quickly over the water*; *there lacked not one of them who had
   not gone over the Jordan*.
@@ -548,3 +550,5 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 - Abner and his men cross the Jordan by night retreating from Gibeon to Mahanaim — 2 Samuel 2:29,
   [[The Battle at the Pool of Gibeon]]
 - David and all his people cross by night, not one lacking — 2 Samuel 17:22, [[The Counsel of Ahithophel and Hushai]]
+- David returns to it from Mahanaim; Judah comes to bring him over; Shimei and Ziba cross to meet him, and Shimei is sworn
+  his life — 2 Samuel 19:15–23, [[Shimei and Mephibosheth Meet the King]]

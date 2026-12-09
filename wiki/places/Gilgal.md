@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Judah came to Gilgal* — 2 Samuel 19:15
+
+When David comes back from Mahanaim, *the king returned, and came to the Jordan. Judah came to Gilgal, to go to meet the
+king, to bring the king over the Jordan* (19:15); he reaches it at 19:40 (not yet ingested). The place where Saul's
+kingdom was *renewed* after he refused to put his opponents to death *today* (1 Samuel 11:13–15) is where Judah gathers
+to bring David back, in the passage where David refuses to put Shimei to death *today* (19:22). See [[Shimei and Mephibosheth Meet the King]] and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 1 Samuel 11:13–15;
+2 Samuel 19:15, 22, 40.
+
 ### The seven days and the burnt offering — 1 Samuel 13:4–15
 
 After Jonathan's blow at Geba *the people were gathered together after Saul to Gilgal* (13:4), and Saul stays
@@ -140,6 +149,7 @@ This page holds every Gilgal for now. If later books make a second Gilgal clear,
 both pages qualified.
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:15; *Judah came to Gilgal … to bring the king over the Jordan*.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:12–33; the confrontation, the confessions, the torn robe, and Agag's death.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:14–15; the kingdom renewed, Saul made king *before Yahweh*.
 - [[Samuel Anoints Saul]] — 1 Samuel 10:8; Saul told to wait there seven days for Samuel.
@@ -181,3 +191,4 @@ both pages qualified.
 - Samuel judges Israel there on his yearly circuit — 1 Samuel 7:16, [[Samuel Judges Israel at Mizpah]]
 - Saul told to go down ahead of Samuel and wait seven days — 1 Samuel 10:8, [[Samuel Anoints Saul]]
 - The kingdom renewed; Saul made king before Yahweh with peace offerings (1 Samuel 11:14–15).
+- Judah gathers to meet the returning king and bring him over the Jordan — 2 Samuel 19:15, [[Shimei and Mephibosheth Meet the King]].

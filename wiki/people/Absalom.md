@@ -224,6 +224,12 @@ the victorious army steals into the city as if beaten (19:3, *yiṯgannēḇ*, t
 
 Source: stored WEB 2 Samuel 15:6; 18:19–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Absalom, whom we anointed over us* — 2 Samuel 19:9–10
+
+After his death the tribes say of him *Absalom, whom we anointed over us, is dead in battle* (19:10), the only place the
+text says he was anointed; the conspiracy reported only the trumpet and *Absalom is king in Hebron* (15:10). See [[Shimei and Mephibosheth Meet the King]].
+Source: stored WEB 2 Samuel 15:10; 19:9–10.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -251,8 +257,10 @@ Source: stored WEB 2 Samuel 15:6; 18:19–19:8. Hebrew WLC (OpenScriptures morph
   [[The Death of Absalom]].
 - Asked after by the king, *Is it well with the young man Absalom?*; mourned, *My son, my son*; *if Absalom had lived* —
   2 Samuel 18:19–19:8, [[David Mourns for Absalom]].
+- Remembered by the tribes, *Absalom, whom we anointed over us, is dead in battle* — 2 Samuel 19:10, [[Shimei and Mephibosheth Meet the King]].
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–10; not present; *Absalom, whom we anointed over us, is dead in battle*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:20, 29–33; 19:1–6; *the king's son is dead*; *Is it well with the young
   man Absalom?*; *My son Absalom!*; *if Absalom had lived*.
 - [[The Death of Absalom]] — 2 Samuel 18:5, 9–18; *Deal gently for my sake with the young man*; *hanging in an oak*;

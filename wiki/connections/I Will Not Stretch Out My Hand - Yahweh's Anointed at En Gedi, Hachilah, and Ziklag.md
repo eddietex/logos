@@ -21,8 +21,8 @@ tags: [connection]
   anointed"* *(now ingested; stored WEB)*.
 - [[The Death of Absalom]] — **2 Samuel 18:12** — an unnamed soldier to Joab: *Though I should receive a thousand
   pieces of silver in my hand, I still wouldn't stretch out my hand against the king's son.*
-- **2 Samuel 19:21** — Abishai: *Shouldn't Shimei be put to death for this, because he cursed Yahweh's anointed?*
-  *(WEB checked; not yet ingested)*.
+- [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:21** — Abishai: *Shouldn't Shimei be put to death for this, because he cursed Yahweh's anointed?*
+  *(stored WEB)*.
 - **Psalm 105:15** — *Don't touch my anointed ones! Do my prophets no harm!* *(WEB checked; not yet ingested)*.
 
 ## Analysis
@@ -112,3 +112,11 @@ hammaggîḏ lô*, 18:11) is offered a reward and will not kill. Abishai, who wa
 (1 Samuel 26:8), is one of the three captains named in the command the soldier quotes (18:12). Joab, who has no such
 scruple, does it himself (18:14). See [[The Man Who Saw Absalom]]. Source: stored WEB 1 Samuel 24:6; 26:8–9; 2 Samuel
 1:5–16; 18:10–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 19:21–23 now ingested
+
+Abishai's question turns the phrase around. At Hachilah he wanted to kill *Yahweh's anointed* and was stopped (1 Samuel
+26:8–9); at the Jordan he wants to kill a man for cursing *Yahweh's anointed* and is stopped again (19:21–22). Both times
+David refuses, and both times the reason is in David's hands: at Hachilah *who can stretch out his hand against Yahweh's
+anointed, and be guiltless?*; here, *don't I know that I am king over Israel today?* (19:22). See [[Shimei and Mephibosheth Meet the King]] and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

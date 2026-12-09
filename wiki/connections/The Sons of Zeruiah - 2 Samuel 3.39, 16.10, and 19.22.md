@@ -11,7 +11,7 @@ tags: [connection]
   are too hard for me. May Yahweh reward the evildoer according to his wickedness.*
 - [[Ziba and Shimei]] — **2 Samuel 16:9–10** *(stored WEB)* — Abishai: *Why should this dead dog curse my lord the king?
   Please let me go over and take off his head.* The king: *What have I to do with you, you sons of Zeruiah?*
-- **2 Samuel 19:21–22** *(not yet ingested; stored WEB; WLC 19:22–23)* — Abishai: *Shouldn't Shimei be put to death for
+- [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:21–22** *(stored WEB; WLC 19:22–23)* — Abishai: *Shouldn't Shimei be put to death for
   this, because he cursed Yahweh's anointed?* David: *What have I to do with you, you sons of Zeruiah, that you should
   be adversaries to me today?*
 - **1 Kings 2:5** *(not yet ingested; WEB checked at bible-api.com)* — *you know also what Joab the son of Zeruiah did
@@ -66,3 +66,14 @@ Benjamite* (16:11). Abishai's offer to *take off his head* (16:9) is the act Dav
 17:46). The written text of 16:10 has *kî … wəḵî*, *because … and because*, the margin *kōh … kî*, *so let him curse, for*
 (WLC). See [[Ziba and Shimei]] and [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source:
 stored WEB 1 Samuel 17:46; 2 Samuel 16:9–11. Hebrew WLC, 2026-12-09.
+
+### 2 Samuel 19:21–22 now ingested
+
+The third use comes at the Jordan, with the rebellion over. Abishai's request is now a legal one, *because he cursed
+Yahweh's anointed* (19:21; Exodus 22:28 forbids cursing *a ruler of your people*), and David's refusal adds two things the
+first two lacked: *that you should be adversaries* (*ləśāṭān*) *to me today*, and *Shall any man be put to death today in
+Israel? For don't I know that I am king over Israel today?* (19:22). He then swears to Shimei, *You will not die*
+(19:23). The same chapter offers Joab's command to Amasa (19:13), so the matronymic is spoken by a king who is, in the
+same scene, removing one son of Zeruiah from command. See [[Shimei and Mephibosheth Meet the King]] and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB Exodus 22:28; 2 Samuel
+19:13, 21–23. Hebrew WLC, 2026-12-09.

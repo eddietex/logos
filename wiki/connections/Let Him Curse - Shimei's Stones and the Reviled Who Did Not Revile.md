@@ -61,3 +61,10 @@ Sources: stored WEB Numbers 22:6, 11; 23:3, 27; Deuteronomy 23:5; 2 Samuel 15:23
 9:54–55; John 18:10–11; Romans 12:14; 1 Peter 2:23; Matthew 5:44; 1 Kings 2:8–9 checked at bible-api.com
 (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Num`, `2Sam`, and `Ps`,
 2026-12-09.
+
+### 2 Samuel 19:16–23 now ingested
+
+The man who cursed comes back to the king with a thousand Benjamites, falls down, and confesses (19:16–20). David's
+answer to Abishai, who calls it cursing *Yahweh's anointed*, is *Shall any man be put to death today in Israel?* (19:21–22),
+and he swears Shimei his life (19:23). On the road he had left the curse to Yahweh, *It may be that Yahweh will … repay me
+good for the cursing of me today* (16:12); at the river he forgives it himself, for his own reign. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

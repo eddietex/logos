@@ -1214,7 +1214,15 @@ allotment, and it does not refer to Deuteronomy. The tension is recorded, not re
 
 Source: stored WEB Deuteronomy 2:19; 2 Samuel 12:26–31.
 
+### *You and Ziba divide the land* — 2 Samuel 19:29–30
+
+Saul's land, given to Mephibosheth (9:7) and then to Ziba (16:4), is divided between them (19:29). Mephibosheth gives
+up his half in words: *let him take all, because my lord the king has come in peace to his own house* (19:30). See
+[[Shimei and Mephibosheth Meet the King]] and [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB
+2 Samuel 9:7; 16:4; 19:29–30.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:31; Ammon's cities taken and left; Deuteronomy 2:19's gift to Lot's children.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:7–10; *all the land of Saul your father* restored; Ziba to till it.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:10; *a place for my people Israel*, planted and *moved no more*.

@@ -508,7 +508,14 @@ cost, refusing a reward to strike Absalom (18:10–13); the commander it was giv
 not call the order right or wrong, nor say whether it was wise for a king at war. See [[The Death of Absalom]] and
 [[The Man Who Saw Absalom]]. Source: stored WEB Genesis 33:14; 2 Samuel 18:5, 10–14. Hebrew WLC, 2026-12-09.
 
+### *Shall any man be put to death today in Israel?* — 2 Samuel 19:22
+
+David's refusal of Abishai repeats Saul's after Jabesh (1 Samuel 11:13, above): *Shall any man be put to death today in
+Israel?* The reason is the day, *don't I know that I am king over Israel today?* (19:22), and the mercy is sworn (19:23).
+See [[Shimei and Mephibosheth Meet the King]] and [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:9–30.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
 - [[Nathan's Parable]] — 2 Samuel 12:4, 6; *he spared … he had no pity*.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:11–12; the abandoned Egyptian fed before he is questioned.

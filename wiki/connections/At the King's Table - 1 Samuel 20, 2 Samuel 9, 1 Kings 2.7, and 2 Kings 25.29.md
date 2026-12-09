@@ -13,7 +13,7 @@ tags: [connection]
 - [[David's Kindness to Mephibosheth]] — **2 Samuel 9:7, 10, 11, 13** — *You will eat bread at my table continually*; *So
   Mephibosheth ate at the king's table, like one of the king's sons*; *he ate continually at the king's table. He was lame
   in both his feet.* Stored WEB.
-- **2 Samuel 19:28** *(not yet ingested)* — Mephibosheth: *all my father's house were but dead men before my lord the
+- [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:28** — Mephibosheth: *all my father's house were but dead men before my lord the
   king; yet you set your servant among those who ate at your own table.* Stored WEB.
 - **1 Kings 2:7** *(not yet ingested)* — David to Solomon: *show kindness to the sons of Barzillai the Gileadite, and let
   them be among those who eat at your table; for so they came to me when I fled from Absalom your brother.* WEB checked.
@@ -74,3 +74,13 @@ Sources: stored WEB 1 Samuel 20:25–34; 2 Samuel 7:16; 9:1–13; 17:27; 19:28. 
 (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`,
 `2Chr`, `Neh`, `Ps`, `Prov`, `Isa`, `Jer`, `Ezek`, and `Dan`, checked 2026-12-02; occurrence claims cover those files
 only.
+
+### 2 Samuel 19:28 now ingested
+
+Mephibosheth sets the table against a phrase of his own: *all my father's house were but dead men* (*ʾanšê-māweṯ*,
+*men of death*) *before my lord the king; yet you set your servant among those who ate at your own table* (19:28, WLC
+19:29). *ʾÎš/ʾanšê māweṯ* occurs in the WLC files checked only here and in 1 Kings 2:26, where Solomon says it to
+Abiathar and spares him. The table is his evidence that he owes the king everything, and he uses it to give up his
+claim: *What right therefore have I yet that I should cry any more to the king?* The grant of 9:7, *all the land of
+Saul*, is halved two verses later (19:29). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 9:7; 19:28–29. WEB 1 Kings 2:26 checked
+at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.

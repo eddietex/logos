@@ -423,6 +423,7 @@ Philistines* (8:1). See [[David's Victories and Officials]] and
 
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9; not present; *he saved us out of the hand of the Philistines*.
 - [[David's Victories and Officials]] — 2 Samuel 8:1, 12; struck and *subdued*; *the bridle of the mother city* taken
   out of their hand; their silver and gold dedicated.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17–25; come up to seek David; spread out twice in the valley of Rephaim; their idols left at Baal Perazim; struck from Geba to Gezer.

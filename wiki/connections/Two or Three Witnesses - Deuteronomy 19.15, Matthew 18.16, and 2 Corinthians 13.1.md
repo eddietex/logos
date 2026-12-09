@@ -85,3 +85,11 @@ David gives Ziba his master's estate on Ziba's own report, with no second witnes
 gift on the road, not a trial, and Deuteronomy 19:15 is not invoked; the wiki notes the single witness because the land
 is divided when the accused is heard (19:26–29). See [[Ziba and Shimei]]. Source: stored WEB Deuteronomy 19:15; 2 Samuel
 16:3–4; 19:26–29.
+
+### 2 Samuel 19:24–30 now ingested
+
+The accused is heard. Mephibosheth answers Ziba's single report (16:3) with his own: *my servant deceived me … He has
+slandered your servant* (19:26–27). The narrator adds that he had not washed *from the day the king departed* (19:24).
+No witness is called, and the king does not decide between them; he divides the land (19:29). The case shows the
+situation the rule was made for, one word against another, settled by neither. See [[Shimei and Mephibosheth Meet the King]] and
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

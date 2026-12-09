@@ -550,6 +550,28 @@ to his tent* (19:5–8). See
 [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]], and
 [[Speak to the Heart - Genesis 34.3, 50.21, Ruth 2.13, 2 Samuel 19.7, and Isaiah 40.2]].
 
+[[Shimei and Mephibosheth Meet the King]] (19:9–30) is how the king is brought back. *All the people were at strife throughout all
+the tribes of Israel*: the king saved them *out of the hand of the Philistines*, Abner's word for David (3:18), and has
+fled; *Absalom, whom we anointed over us*, the only report of his anointing, is dead; why is no one speaking of
+*bringing the king back*? (19:9–10). David sends by [[Zadok (son of Ahitub)]] and [[Abiathar]] to the elders of Judah, *Why
+are you the last …? You are my brothers. You are my bone and my flesh*, the words the tribes said to him at Hebron (5:1),
+and swears to [[Amasa]], Absalom's commander, the army *instead of Joab* (19:11–13). Judah answers *Return*, and comes to
+[[Gilgal]] to bring him over [[The Jordan]] (19:14–15). [[Shimei (son of Gera)]] hurries down with a thousand Benjamites
+and [[Ziba]]'s household, falls before the king, and asks *Don't let my lord impute iniquity to me*, *your servant knows
+that I have sinned*, *the first of all the house of Joseph* (19:16–20). [[Abishai]] asks his death *because he cursed
+Yahweh's anointed*; David refuses, *Shall any man be put to death today in Israel? For don't I know that I am king over
+Israel today?*, Saul's refusal after Jabesh (1 Samuel 11:13), and swears *You will not die*, the words Nathan said to
+David after his own *I have sinned* (19:21–23; 12:13). [[Mephibosheth (son of Jonathan)]] comes down with feet, beard,
+and clothes untended *from the day the king departed*, says *my servant deceived me … because your servant is lame. He
+has slandered your servant*, calls the king *an angel of God*, and asks *What right therefore have I yet?* David rules
+*you and Ziba divide the land*; Mephibosheth answers *let him take all, because my lord the king has come in peace to
+his own house* (19:24–30). Ziba's account (16:3) and Mephibosheth's stand against each other, and the wiki records both.
+See
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]],
+[[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]],
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]], and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -603,7 +625,7 @@ merge, or reorder them freely.
 - [x] [[David at Mahanaim]] — 2 Samuel 17:24–29
 - [x] [[The Death of Absalom]] — 2 Samuel 18:1–18
 - [x] [[David Mourns for Absalom]] — 2 Samuel 18:19–19:8
-- [ ] The King Returns: Shimei and Mephibosheth — 2 Samuel 19:9–30
+- [x] [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–30
 - [ ] Barzillai and the Quarrel over the King — 2 Samuel 19:31–43
 - [ ] Sheba's Revolt — 2 Samuel 20:1–26
 - [ ] The Gibeonites Avenged — 2 Samuel 21:1–14
@@ -783,6 +805,17 @@ merge, or reorder them freely.
 - [[Oaths and Vows]] — *I swear by Yahweh, if you don't go out, not a man will stay with you this night* (19:7)
 - [[Kingship and Empire]] — *Behold, the king is sitting in the gate* (19:8)
 - [[War]] — *as people who are ashamed steal away when they flee in battle* (19:3)
+- [[Strife and Peacemaking]] — *All the people were at strife throughout all the tribes of Israel* (19:9)
+- [[Brotherhood]] — *You are my brothers. You are my bone and my flesh* (19:12)
+- [[Oaths and Vows]] — *God do so to me, and more also* (19:13); *The king swore to him* (19:23)
+- [[Forgiveness]] and [[Sin]] — *Don't let my lord impute iniquity to me … your servant knows that I have sinned*; *You
+  will not die* (19:19–23)
+- [[Curse]] — *because he cursed Yahweh's anointed* (19:21)
+- [[Compassion and Mercy]] — *Shall any man be put to death today in Israel?* (19:22)
+- [[Mourning and Lament]] — feet, beard, and clothes untended *from the day the king departed* (19:24)
+- [[Deception]] — *my servant deceived me … He has slandered your servant* (19:26–27)
+- [[Righteousness]] — *What right* (*ṣəḏāqâ*) *therefore have I yet?* (19:28)
+- [[Land and Sojourning]] — *you and Ziba divide the land*; *let him take all* (19:29–30)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -873,6 +906,12 @@ merge, or reorder them freely.
 - [[Cushite Messenger (at Mahanaim)]] — sent by Joab; *be as that young man is* (18:21–32)
 - [[David]] — *My son Absalom! … I wish I had died for you*; rises and sits in the gate (18:33–19:8)
 - [[Joab]] — *you love those who hate you*; *speak to comfort your servants* (19:5–7)
+- [[Zadok (son of Ahitub)]] and [[Abiathar]] — sent to the elders of Judah (19:11)
+- [[Amasa]] — offered the army *instead of Joab* (19:13)
+- [[Shimei (son of Gera)]] — *I have sinned*; sworn his life (19:16–23)
+- [[Ziba]] — crosses with his household; accused of slander (19:17, 26–27)
+- [[Abishai]] — *Shouldn't Shimei be put to death for this?* (19:21)
+- [[Mephibosheth (son of Jonathan)]] — *my servant deceived me*; *let him take all* (19:24–30)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -948,3 +987,5 @@ merge, or reorder them freely.
 - [[The King's Valley]] — Absalom's pillar, *Absalom's monument, to this day* (18:18)
 - [[The Plain of the Jordan]] — *the way of the Plain*, by which Ahimaaz outruns the Cushite (18:23)
 - [[Mahanaim]] — the two gates, the room over the gate, and *the king is sitting in the gate* (18:24–19:8)
+- [[The Jordan]] — the king comes to it and is brought over (19:15–18)
+- [[Gilgal]] — where Judah comes to meet the king (19:15)

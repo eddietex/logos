@@ -343,6 +343,12 @@ Gera*, the name of a son of Benjamin (Genesis 46:21) and of Ehud's father (Judge
 [[Shimei (son of Gera)]]. Source: stored WEB Genesis 46:21; Judges 3:15; 1 Samuel 9:21; 2 Samuel 16:5, 11. Hebrew WLC,
 2026-12-09.
 
+### *A thousand men of Benjamin* — 2 Samuel 19:16–20
+
+Shimei, *the Benjamite*, comes down to the Jordan with *a thousand men of Benjamin* (19:16–17) and calls himself *the
+first of all the house of Joseph* (19:20): Benjamin, Rachel's other son, counted with Joseph's house for the northern
+tribes. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:16–20.
+
 ## Timeline / key events
 
 - Born on the road to Ephrath; [[Rachel]] dies in the labour — Genesis 35:16–19,
@@ -383,9 +389,11 @@ Gera*, the name of a son of Benjamin (Genesis 46:21) and of Ehud's father (Judge
 - 2 Samuel 4:2–3 — Ishbosheth's killers *of the children of Benjamin*; Beeroth *considered a part of Benjamin*.
   [[The Murder of Ishbosheth]]
 - 2 Samuel 16:5, 11 — Shimei of Bahurim, *this Benjamite*, curses David in flight. [[Ziba and Shimei]]
+- 2 Samuel 19:16–20 — Shimei *the Benjamite* comes to the Jordan with a thousand men of Benjamin. [[Shimei and Mephibosheth Meet the King]]
 
 ## Appears in
 
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:16–17; *Shimei the son of Gera, the Benjamite*; *a thousand men of Benjamin*.
 - [[Ziba and Shimei]] — 2 Samuel 16:11; *How much more this Benjamite, now?*
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:2; Rechab and Baanah *of the children of Benjamin*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:19; Abner speaks *in the ears of Benjamin*.

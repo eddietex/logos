@@ -798,7 +798,16 @@ you this night* (19:7, WLC 19:8). It is not a promise of what Joab will do but a
 do, and it is given to compel the king. David makes no answer and rises (19:8). See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 19:5–8. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The king swore to him* — 2 Samuel 19:13, 23
+
+Two oaths in one passage. To Amasa, *God do so to me, and more also, if you aren't captain of the army before me
+continually instead of Joab* (19:13). To Shimei, *You will not die. The king swore to him* (19:23). On his deathbed
+David will recall the second as *I will not put you to death with the sword* and tell Solomon *don't hold him guiltless*
+(1 Kings 2:8–9, WEB checked); the wiki records the oath and the charge side by side. See [[Shimei and Mephibosheth Meet the King]] and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 19:9–30.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:21; Ittai's oath, *As Yahweh lives, and as my lord the king lives*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:7–8; *pay my vow … in Hebron*; *If Yahweh shall indeed bring me again*.

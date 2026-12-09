@@ -13,7 +13,7 @@ tags: [connection]
   discern good and bad.* WEB checked; *kəmalʾaḵ hāʾĕlōhîm* (WLC).
 - [[The Wise Woman of Tekoa]] — **2 Samuel 14:20** — the same woman: *My lord is wise, according to the wisdom of an angel of
   God, to know all things that are in the earth.* WEB checked; *kəḥoḵmaṯ malʾaḵ hāʾĕlōhîm* (WLC).
-- **2 Samuel 19:27** (19:28 WLC) *(not yet ingested)* — Mephibosheth: *my lord the king is as an angel of God. Do
+- [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:27** (19:28 WLC) — Mephibosheth: *my lord the king is as an angel of God. Do
   therefore what is good in your eyes.* WEB checked; *kəmalʾaḵ hāʾĕlōhîm* (WLC).
 - **Galatians 4:14** *(not yet ingested)* — Paul to the Galatians: *you received me as an angel of God, even as Christ
   Jesus.* WEB checked.
@@ -60,3 +60,12 @@ of David. See [[David]], [[Achish (son of Maoch)]], [[Deception]], and [[The Nat
 Sources: stored WEB 1 Samuel 29:9; Genesis 21:17; 31:11; Exodus 14:19; Judges 6:20; 13:6, 9. 2 Samuel 14:17, 20; 19:27;
 Galatians 4:14 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC (OpenScriptures morphhb),
 files `Gen` through `2Sam`, `Ruth`, `Prov`, and `Ps`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 2 Samuel 19:27 now ingested
+
+Mephibosheth says it between an accusation and a surrender: *He has slandered your servant to my lord the king, but my
+lord the king is as an angel of God. Do therefore what is good in your eyes* (19:27), and then *What right therefore have
+I yet that I should cry any more to the king?* (19:28). The woman of Tekoa used the phrase of the king's discernment, *to
+discern good and bad* (14:17); Mephibosheth uses it to leave the case with him. The king's ruling, *you and Ziba divide
+the land* (19:29), does not say which of them he believed. See [[Shimei and Mephibosheth Meet the King]] and
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

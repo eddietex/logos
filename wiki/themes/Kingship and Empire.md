@@ -1173,7 +1173,17 @@ between, the king's grief nearly costs him the army that won for him: *not a man
 (19:7). Joab tells the king what kingship now requires, and the king does it. See [[David Mourns for Absalom]]. Source: stored WEB Ruth 4:1–2; 2 Samuel
 15:2; 18:24–19:8.
 
+### *Why are you the last to bring the king back?* — 2 Samuel 19:9–30
+
+The kingdom is not resumed; it is asked for. The tribes argue that the king saved them and *now he has fled out of the
+land*, and ask why no one speaks of *bringing the king back* (19:9–10). David sends to Judah, *Why are you the last?*, and
+offers the army to Absalom's commander (19:11–13); Judah sends *Return* (19:14). At the river the restored king uses his
+office to pardon, *don't I know that I am king over Israel today?* (19:22), and to settle a dispute without deciding it,
+*you and Ziba divide the land* (19:29). See [[Shimei and Mephibosheth Meet the King]] and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:9–30.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–30; *bringing the king back*; *don't I know that I am king over Israel today?*; *you and Ziba divide the land*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:24; 19:5–8; the king between the gates; *speak to comfort your servants*; *the king is sitting in the gate*.
 - [[The Death of Absalom]] — 2 Samuel 18:1–5; *you are worth ten thousand of us*; the king at the gate; *Deal gently for my sake with the young man*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*.

@@ -535,7 +535,16 @@ proclaim him king (15:10), and the next time the king hears of him it is *The he
 Absalom* (15:13, stored WEB). See [[Absalom's Conspiracy]] and
 [[Go in Peace - The Parting Word from Jethro to Elisha]]. Source: stored WEB 1 Samuel 20:42; 29:7; 2 Samuel 15:9–13.
 
+### *At strife throughout all the tribes* — 2 Samuel 19:9–30
+
+After Absalom's death *all the people were at strife* (*nāḏôn*, *disputing*) *throughout all the tribes of Israel* over
+whether to bring the king back (19:9). David settles two quarrels at the river without a judgment: Shimei is spared on
+oath, and Ziba and Mephibosheth divide the land (19:23, 29). Mephibosheth ends it with *the king has come in peace*
+(*bəšālôm*, 19:30). The strife between Judah and Israel that follows (19:41–43, not yet ingested) is not settled. See
+[[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9, 30; *at strife throughout all the tribes*; *come in peace to his own house*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:9; *Go in peace*, to the son on his way to be proclaimed king.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; the reconciliation that opens the revolt.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:19; Hadadezer's vassal kings *made peace with Israel, and served them*.

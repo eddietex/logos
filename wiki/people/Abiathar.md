@@ -82,6 +82,13 @@ this way. Now therefore send quickly, and tell David* (17:15–16). The priests 
 a servant girl to their sons at En Rogel, their sons to David (17:17). Nothing is said of what they did themselves. See
 [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 15:35–36; 17:15–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Speak to the elders of Judah* — 2 Samuel 19:11
+
+With Zadok he carries David's message to the elders of Judah, *Why are you the last to bring the king back to his
+house?* (19:11–12). Solomon will later say to him *you are worthy of death* (*ʾîš māweṯ*, 1 Kings 2:26), the phrase
+Mephibosheth uses of Saul's house in the same chapter, *dead men* (*ʾanšê-māweṯ*, 19:28). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
+2 Samuel 19:11–12, 28. WEB 1 Kings 2:26 checked, 2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -93,10 +100,12 @@ a servant girl to their sons at En Rogel, their sons to David (17:17). Nothing i
 - Goes up while the people pass out of Jerusalem; sent back with Zadok and the ark, his son Jonathan to carry word —
   2 Samuel 15:24, 27–29, 35–36, [[David Flees Jerusalem]]
 - Told both counsels by Hushai, sends word by his son — 2 Samuel 17:15–17, [[The Counsel of Ahithophel and Hushai]]
+- Sent with Zadok to the elders of Judah to bring the king back — 2 Samuel 19:11, [[Shimei and Mephibosheth Meet the King]]
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11; *King David sent to Zadok and to Abiathar the priests*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24, 27–29, 35–36; *Abiathar went up*; sent back to the city.
 - [[David's Victories and Officials]] — 2 Samuel 8:17; named only as the father of *Ahimelech*, priest with Zadok.

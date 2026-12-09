@@ -51,7 +51,7 @@ dog*. See [[David's Kindness to Mephibosheth]] and
 [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Samuel 23:17;
 24:14; 2 Samuel 4:4; 9:1–13. Hebrew WLC, 2026-12-02.
 
-**Ahead (not yet ingested).** His servant Ziba meets David in flight with provisions and says Mephibosheth stayed in
+**Ahead (written before 2 Samuel 16 and 19 were ingested; see the sections below).** His servant Ziba meets David in flight with provisions and says Mephibosheth stayed in
 Jerusalem, saying *Today the house of Israel will restore me the kingdom of my father*; David gives Ziba *all that
 belongs to Mephibosheth* (16:1–4). Mephibosheth meets the returning king unwashed and says *my servant deceived me …
 because your servant is lame*, *you set your servant among those who ate at your own table*, and David rules *you and
@@ -70,11 +70,38 @@ He is not on the road. Asked *Where is your master's son?*, Ziba says *he is sta
 house of Israel will restore me the kingdom of my father'* (16:3), and David gives Ziba *all that belongs to Mephibosheth*
 (16:4), the estate of 9:7–10. *The kingdom of my father* would be Saul's, through Jonathan; the text gives no word of his
 here to confirm or deny it. **Two claims, recorded:** Ziba's (16:3), and his own when the king returns, *my servant
-deceived me … because your servant is lame. He has slandered your servant* (19:26–27, stored WEB, not yet ingested), with
+deceived me … because your servant is lame. He has slandered your servant* (19:26–27), with
 his unkept feet, beard, and clothes *from the day the king departed* (19:24). David divides the land (19:29); the wiki
 does not decide between them. See [[Ziba and Shimei]] and
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 2 Samuel 9:7–10; 16:3–4;
 19:24–29. Hebrew WLC, 2026-12-09.
+
+### *Let him take all* — 2 Samuel 19:24–30
+
+*Mephibosheth the son of Saul* (his grandson; *son* in the wider sense) *came down to meet the king*. Before he speaks
+the narrator describes him: *he had neither groomed his feet, nor trimmed his beard, nor washed his clothes, from the day
+the king departed until the day he came home in peace* (19:24). The Hebrew is *he had not done his feet, and had not done
+his mustache*; the upper lip is what a leper covers (Leviticus 13:45) and what a mourner covered (Ezekiel 24:17, WEB
+checked). WEB places the meeting *when he had come to Jerusalem* (19:25), though the king is at the Jordan; the Hebrew
+can also be read *from Jerusalem*, and the wiki records both.
+
+To *Why didn't you go with me, Mephibosheth?* he answers: *my servant deceived me* (*rimmānî*); he had said he would
+saddle a donkey and go, *because your servant is lame*; Ziba *has slandered* him (*wayrangēl*, from *regel*, *foot*);
+*my lord the king is as an angel of God. Do therefore what is good in your eyes*; *all my father's house were but dead
+men* (*ʾanšê-māweṯ*) *before my lord the king; yet you set your servant among those who ate at your own table. What
+right therefore have I yet that I should cry any more to the king?* (19:26–28). David cuts him off, *Why do you speak any
+more of your matters? I say, you and Ziba divide the land* (19:29). He answers *Yes, let him take all, because my lord the
+king has come in peace to his own house* (19:30).
+
+**Still two accounts.** Ziba's (16:3) and his own (19:26–28) stand against each other; the narrator's description of his
+mourning *from the day the king departed* (19:24) supports his, but the narrator gives no ruling, and the king's is a
+division, not a verdict. The wiki records all three and does not decide. See [[Shimei and Mephibosheth Meet the King]],
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]],
+[[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]],
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]], and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source: stored WEB Leviticus 13:45; 2 Samuel 16:3;
+19:24–30. WEB Ezekiel 24:17 checked, 2026-12-09. Hebrew WLC, 2026-12-09.
 
 ## Timeline / key events
 - Five years old when the news of Saul's and Jonathan's deaths comes from Jezreel; dropped by his nurse in flight and
@@ -83,8 +110,12 @@ does not decide between them. See [[Ziba and Shimei]] and
   king's table *continually* — 2 Samuel 9:1–13, [[David's Kindness to Mephibosheth]].
 - Reported by Ziba to be waiting in Jerusalem for *the kingdom of my father*; his estate given to Ziba — 2 Samuel
   16:3–4, [[Ziba and Shimei]].
+- Meets the returning king unwashed since the day he left; says Ziba deceived and slandered him; the land divided
+  between them; *let him take all* — 2 Samuel 19:24–30, [[Shimei and Mephibosheth Meet the King]].
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24–30; unwashed *from the day the king departed*; *my servant deceived me*; *you and Ziba
+  divide the land*; *let him take all*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; *lame in his feet*; the nurse's flight and fall.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; *such a dead dog as I am*; Saul's land restored; *at my table
   continually*.
@@ -108,4 +139,5 @@ does not decide between them. See [[Ziba and Shimei]] and
 - [[Favor and Grace]]
 - [[Land and Sojourning]]
 - [[Deception]]
+- [[Mourning and Lament]]
 - [[Wealth and Possessions]]

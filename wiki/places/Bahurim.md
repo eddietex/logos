@@ -46,7 +46,13 @@ covers the well with *the covering* and bruised grain, and sends Absalom's serva
 of water* (17:18–20). Of its five verses in the WLC files checked, this is the one where Bahurim shelters David's side.
 See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 16:5; 17:18–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Shimei … who was of Bahurim* — 2 Samuel 19:16
+
+The man who came out of Bahurim to curse David is named by it again when he comes down to the Jordan to meet him: *Shimei
+the son of Gera, the Benjamite, who was of Bahurim* (19:16). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:16.
+
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:16; *Shimei the son of Gera, the Benjamite, who was of Bahurim*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:18; *the house of a man in Bahurim, who had a well in his court*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal weeping *to Bahurim*, and Abner sends him back.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei comes out of it cursing David and throwing stones.

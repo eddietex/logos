@@ -29,10 +29,18 @@ in 1 Chronicles 2:17 (*yeṯer hayyišməʿēʾlî*), and *Jether* in Solomon's 
 Source: stored WEB 2 Samuel 8:16; 17:25. WEB 1 Chronicles 2:13–17; 1 Kings 2:5, 32 checked at bible-api.com
 (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Instead of Joab* — 2 Samuel 19:13
+
+After Absalom's death David sends word to him by the priests: *Aren't you my bone and my flesh? God do so to me, and more
+also, if you aren't captain of the army before me continually instead of Joab* (19:13). *Instead of Joab* (*taḥaṯ
+Yôʾāḇ*) is the phrase of 17:25, where Absalom made him commander; the rebel's general becomes the king's. The next verse,
+*He bowed the heart of all the men of Judah, even as one man* (19:14), does not name its subject, and may mean Amasa.
+Joab is not told. See [[Shimei and Mephibosheth Meet the King]], [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]], and
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### Ahead (not yet ingested)
 
-After Absalom's death David sends word to him, *Aren't you my bone and my flesh? God do so to me, and more also, if you
-aren't captain of the army before me continually instead of Joab* (19:13). Sent to call out the men of Judah within three
+Sent to call out the men of Judah within three
 days, he is late (20:4–5); Joab meets him at the great stone in Gibeon, takes him by the beard *to kiss him*, and strikes
 him in the body with the sword (20:8–10). Solomon's charge counts him with Abner among *two men more righteous and better
 than he*, *captain of the army of Judah* (1 Kings 2:32, WEB checked). Source: stored WEB 2 Samuel 19:13; 20:4–12.
@@ -43,10 +51,12 @@ See [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]],
 
 ## Timeline / key events
 - Set by Absalom over the army in Joab's place — 2 Samuel 17:25, [[David at Mahanaim]]
-- *(Not yet ingested.)* Offered the army by David — 19:13; late to the muster and killed by Joab at Gibeon — 20:4–10
+- Offered the army by David on oath, *instead of Joab* — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]]
+- *(Not yet ingested.)* Late to the muster and killed by Joab at Gibeon — 20:4–10
 - *(Not yet ingested.)* Named in David's charge to Solomon and in Joab's sentence — 1 Kings 2:5, 32
 
 ## Appears in
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13; *Aren't you my bone and my flesh?*; *captain of the army … instead of Joab*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*; his parentage.
 
 ## Related people

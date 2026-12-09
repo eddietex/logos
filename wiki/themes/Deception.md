@@ -656,7 +656,15 @@ the text does not say, and it passes no verdict on the answer. His first word ha
 earlier kept a secret by hiding in a well at Bahurim (17:18–21) keeps this one by saying less than he was told, and leaves
 the telling to the Cushite. See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 17:18–21; 18:19–32.
 
+### *My servant deceived me* — 2 Samuel 19:26–27
+
+The charge made at 16:3 is answered: Mephibosheth says *my servant deceived me* (*rimmānî*) and *He has slandered your
+servant* (*wayrangēl*, 19:26–27). The king divides the land and does not say who lied (19:29). The wiki records Ziba's
+account (16:3), Mephibosheth's (19:26–28), and the narrator's description of his mourning (19:24), and does not decide.
+See [[Shimei and Mephibosheth Meet the King]] and [[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]]. Source: stored WEB 2 Samuel 19:9–30.
+
 ## Key passages
+- [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:20, 28–29; *the king's son is dead*; *All is well*; *I don't know what it was*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16–19; 17:20; Hushai's double-edged greeting and vow; the woman's *They have gone
   over the brook of water*.
