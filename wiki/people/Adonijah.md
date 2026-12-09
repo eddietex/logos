@@ -20,6 +20,11 @@ king"*; the narrator adds that *his father had not displeased him at any time �
 kingdom is turned around, and has become my brother's; for it was his from Yahweh* (2:15), and Solomon, calling him *my
 elder brother* (2:22), has him killed (WEB checked; not stored).
 
+**Absalom's outfit.** The words of 1 Kings 1:5, *chariots and horsemen, and fifty men to run before him*, repeat what
+Absalom gave himself before his revolt (2 Samuel 15:1); the sacrifice, the invited guests, and the acclamation *mālaḵ*,
+*he reigns*, repeat it too (15:10–12; 1 Kings 1:9, 11, 41). See
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]] and [[Absalom's Conspiracy]].
+
 **Homonym.** A Levite *Adonijah* is sent to teach in Judah under Jehoshaphat (2 Chronicles 17:8, WLC); the wiki keeps the bare name for David's son.
 
 Source: stored WEB 2 Samuel 3:4. WEB 1 Kings 1:5–6; 2:15, 22; 1 Chronicles 3:2 checked at bible-api.com
@@ -32,6 +37,7 @@ Source: stored WEB 2 Samuel 3:4. WEB 1 Kings 1:5–6; 2:15, 22; 1 Chronicles 3:2
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; *the fourth, Adonijah the son of Haggith*.
+- [[Absalom's Conspiracy]] — 2 Samuel 15:1; not present; Absalom's outfit is the one Adonijah repeats (1 Kings 1:5).
 
 ## Related people
 - [[David]] — his father

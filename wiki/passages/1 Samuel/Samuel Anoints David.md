@@ -235,6 +235,8 @@ From here to the end of 2 Samuel, David is the main figure of the narrative.
 - 1 Samuel 10:1 — Saul anointed in private — [[Samuel Anoints Saul]]
 - [[David Anointed King over Judah]] (2 Samuel 2:4) — the second anointing, by the men of Judah at Hebron —
   [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]]
+- [[Absalom's Conspiracy]] (2 Samuel 15:7–12) — a sacrifice at Hebron covering a king-making; see
+  [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]
 
 ## Notes
 

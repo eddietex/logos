@@ -46,7 +46,14 @@ and righteousness for all his people* (2 Samuel 8:15). The third is a foreign qu
 
 Samuel says it of David once, between the wars and the officials, and never again. The next chapters will set it beside
 Uriah (2 Samuel 11), Tamar (13), and Absalom at the gate, *there is no man deputized by the king to hear you … Oh that I
-were made judge in the land* (15:3–4, stored WEB). The narrator does not withdraw the statement; the story tests it.
+were made judge in the land* (15:3–4). The narrator does not withdraw the statement; the story tests it.
+
+**2 Samuel 15:1–12 now ingested.** Absalom's charge is that the king's justice does not reach the people: *your matters
+are good and right; but there is no man deputized by the king to hear you* (15:3). His promise borrows the verdict's
+verb, *wəhiṣdaqtîw*, *and I would justify him* (15:4, WLC), the *ṣāḏaq* of *ṣədāqâ*: the law's *justify the righteous,
+and condemn the wicked* (Deuteronomy 25:1), offered to every plaintiff without a hearing. The narrator neither confirms
+nor denies that David's court had failed; the pericope shows what the pair sounds like in a pretender's mouth. See
+[[Absalom's Conspiracy]]. Source: stored WEB Deuteronomy 25:1; 2 Samuel 8:15; 15:3–4. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

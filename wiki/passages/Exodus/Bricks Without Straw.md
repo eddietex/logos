@@ -481,6 +481,8 @@ answer, at last, to Pharaoh's question, given to Moses first.
 - Proverbs 30:9 — *"Who is Yahweh?"*
 - Exodus 12:27 — *"he … spared (hiṣṣîl) our houses"*: the verb of 5:23's *"you have not rescued"* in
   the children's answer — [[The Passover]]
+- [[Absalom's Conspiracy]] (2 Samuel 15:7–12) — a vow and a sacrifice as leave to go; see
+  [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]
 
 ## Notes
 

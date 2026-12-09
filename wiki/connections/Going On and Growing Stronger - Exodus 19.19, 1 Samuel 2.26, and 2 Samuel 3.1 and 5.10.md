@@ -18,8 +18,8 @@ tags: [connection]
   and weaker.*
 - [[David Takes Jerusalem]] — **2 Samuel 5:10** — *David grew greater and greater; for Yahweh, the God of Armies, was
   with him.* Repeated at 1 Chronicles 11:9 (WEB checked).
-- **2 Samuel 15:12** *(not yet ingested; stored WEB)* — *The conspiracy was strong; for the people increased continually
-  with Absalom.*
+- [[Absalom's Conspiracy]] — **2 Samuel 15:12** — *The conspiracy was strong; for the people increased continually with
+  Absalom.*
 
 ## Analysis
 
@@ -56,6 +56,14 @@ Sinai (Exodus 19:19) and David (2 Samuel 3:1). The narrator does not draw the co
 chapter of the man of God's oracle against it); *hōlēḵ wəḥāzēq* of David while Saul's house goes down (3:1). Both times
 one figure grows while a priestly or royal house falls. And Absalom's conspiracy grows the same way (15:12), at
 Hebron, the city where David's house had grown.
+
+### 2 Samuel 15:12 now ingested
+
+The conspiracy's growth is told in David's idiom, and beside a new word: *wayhî haqqešer ʾammîṣ wəhāʿām hôlēḵ wārāḇ
+ʾeṯ-ʾaḇšālôm*, *the conspiracy was strong, and the people going and growing with Absalom* (WLC). *Wārāḇ*, *and many*, is
+the second word of the Philistine tumult at Michmash (1 Samuel 14:19). Absalom's following grows at [[Hebron]], where
+David *was king … seven years and six months* (2:11) while he grew stronger (3:1). See [[Absalom's Conspiracy]]. Source:
+stored WEB 1 Samuel 14:19; 2 Samuel 2:11; 3:1; 15:12. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

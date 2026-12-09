@@ -563,6 +563,8 @@ warrant they all appeal to**, and nothing in Genesis 28 authorises any of it. Se
   [[Pay What You Vow - Deuteronomy 23.21-23, Proverbs 20.25, and Ecclesiastes 5.4-6]].
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:9; *When I come again in peace*, the words of 28:21 in a
   threat. See [[When I Return in Peace - Jacob's Vow, Gideon's Threat, and Jephthah's Vow]].
+- [[Absalom's Conspiracy]] (2 Samuel 15:8) — *your servant vowed a vow while I stayed at Geshur in Syria … If Yahweh
+  shall indeed bring me again to Jerusalem*, a vow in Aram in Jacob's form
 
 ## Notes
 

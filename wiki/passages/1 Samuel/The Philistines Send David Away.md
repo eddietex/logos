@@ -229,6 +229,7 @@ never met David, are right about him for the wrong reasons, and Achish, who know
   [[As Yahweh Lives - The Three Oaths of Saul]]
 - [[David Spares Saul at En Gedi]] (1 Samuel 24:17) — Saul's verdict of *good* and *evil* on David
 - [[David Recovers the Captives of Ziklag]] (1 Samuel 30:1–31) — what David finds when he reaches Ziklag
+- [[Absalom's Conspiracy]] (2 Samuel 15:9) — *Go in peace*, said by David to Absalom
 
 ## Notes
 

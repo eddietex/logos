@@ -32015,3 +32015,64 @@ Solomon). Ezekiel 5:1–2; Jeremiah 28:3, 11; 1 Kings 15:2, 10; 2 Chronicles 11:
 cover those files only. Recalled, not checked, and marked so on the pages: the modern weight of two hundred shekels;
 explanations of 14:27 against 18:18; the Greek addition at 14:27 and the later Tamar–Maacah harmonization; the tradition
 that Absalom's hair caught in the oak; Jeremiah 28:16–17.
+
+## [2026-12-09] ingest | 2 Samuel 15.1-12 — Absalom's Conspiracy
+
+Unattended run (`/ingest auto`). Created [[Absalom's Conspiracy]] (2 Samuel 15:1–12): *a chariot and horses for himself,
+and fifty men to run before him*; Absalom early *beside the way of the gate*; *What city are you from?*; *your matters
+are good and right; but there is no man deputized by the king to hear you*; *Oh that I were made judge in the land … and
+I would do him justice!*; the kiss given to every man who bows; *Absalom stole the hearts of the men of Israel*; *at the
+end of forty years*; the vow *while I stayed at Geshur in Syria*; *Go in peace*; spies, the horn, and *Absalom is king in
+Hebron!*; two hundred invited men *in their simplicity*; Ahithophel sent for from Giloh *while he was offering the
+sacrifices*; *the conspiracy was strong*. New person [[Ahithophel]]. New connections
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]] (parallel),
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]] and
+[[Go in Peace - The Parting Word from Jethro to Elisha]] (verbal), and
+[[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]] (thread). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes, people, and places); people [[Absalom]], [[David]], [[Adonijah]], and
+[[Eliam (father of Bathsheba)]] (Ahithophel linked); places [[Hebron]], [[Jerusalem]], [[Geshur]], [[Giloh]], and
+[[Aram (place)]]; themes [[Kingship and Empire]], [[Judgment]], [[Righteousness]], [[Deception]], [[Oaths and Vows]],
+[[Sacrifice and Offering]], [[Integrity]], [[Wisdom]], and [[Strife and Peacemaking]]; connections
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]] (*not yet ingested* replaced
+with the link, new section), [[Who Made You a Prince and a Judge - The Rejected Deliverer]],
+[[When I Return in Peace - Jacob's Vow, Gideon's Threat, and Jephthah's Vow]],
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]],
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]],
+[[Sinning Unwittingly - Integrity, Ignorance, and Guilt]],
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]], and
+[[Too Heavy for You Alone - Exodus 18, Numbers 11, and Deuteronomy 1]] (new sections);
+[[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]] (stored-WEB reference replaced with the link);
+[[Made Odious - Baash from Shechem to Absalom]] and
+[[Lying with the Father's Concubine - A Claim on the Succession]] (Ahithophel linked). *Not yet ingested* references
+replaced with the link on [[Absalom Returns to the King]]; cross-references added on [[Jacob's Flight from Laban]],
+[[Jacob's Ladder at Bethel]], [[Abraham and Abimelech]], [[Moses Flees to Midian]], [[Moses Returns to Egypt]],
+[[Bricks Without Straw]], [[Jethro's Counsel]], [[The Danite Migration]], [[Jephthah's Vow]], [[The Cities of Judah]],
+[[Hannah Asks Yahweh for a Son]], [[Israel Asks for a King]], [[Saul Comes to the Seer]], [[Samuel Anoints David]],
+[[Jonathan's Covenant and the Arrows]], [[Saul Kills the Priests of Nob]], [[The Philistines Send David Away]],
+[[Sons Born to David in Hebron]], [[David King over All Israel]], and [[David and Bathsheba]]. Also updated
+`wiki/books/index.md` (28 / 43), People Index A-E (one new, four revised), `wiki/places/index.md` (five revised),
+`wiki/themes/index.md` (nine revised), Connections Index A-C (one new), D-H (two new, one revised), I-N (two revised),
+O-S (one new, two revised), T-Z (four revised), and `wiki/index.md`. Frontmatter totals: 561 passages, 472 people, 655
+places, 88 themes, 1101 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 15:1–12 and title stand; 15:13 opens with the messenger to David and the flight.
+*Conspiracy* is the narrator's own word (*qešer*, 15:12). [[Ahithophel]] gets a page now, though most of his story is in
+16–17, because he is named and acts here; the page is unqualified, as no other Ahithophel appears. [[Giloh]] had only
+the Joshua allotment; its original paragraph was given its own heading under the new 2 Samuel section, and *nothing
+else is narrated* was reworded. No pages for the fifty runners, the spies, or the two hundred invited men. [[Adonijah]]
+is linked from the passage for the 1 Kings 1 parallel though he is not present, and listed under people as absent.
+*Qešer* is covered on the passage page rather than given its own connection page; it can become one when Kings is
+ingested. [[God]] is listed under people: Yahweh is named in the vow (15:7–8).
+
+Recorded, not resolved: *forty years* (WLC, WEB) against the *four years* of some witnesses (recalled, not checked) and
+the unstated starting point; whose sacrifice 15:12 means; whether the vow was made or paid; whether the king had
+deputies to hear suits; whether *Eliam the son of Ahithophel* (23:34) is Bathsheba's father (11:3); why Ahithophel
+joined; the Ketiv and Qere at 15:8. No new contradiction between pages.
+
+Sources: 2 Samuel 15:1–12 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Deuteronomy, Joshua, Judges, 1 and 2 Samuel, Proverbs). 1 Kings 1:5–6, 9, 11, 41, 49; 8:32; 22:34;
+2 Kings 5:19; 9:13; 1 Chronicles 27:33–34; Isaiah 5:23 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew
+from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`, `Prov`, `Eccl`,
+`Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those files only. Recalled, not checked, and marked so on the
+pages: the *four years* reading; the usual reading of 15:12 as Absalom's sacrifice; the meaning of Ahithophel's name;
+the proposal that he joined for Bathsheba's sake; 1 Kings 1:7 and 2 Kings 9:6.

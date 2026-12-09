@@ -19,7 +19,7 @@ tags: [connection]
   defiled his father's couch, his birthright was given to the sons of Joseph."*
 - [[Abner Comes Over to David]] — **2 Samuel 3:7–8** — Abner and [[Rizpah]], Saul's concubine, and Ish-bosheth's
   accusation: *"Why have you gone in to my father's concubine?"*
-- **2 Samuel 16:21–22** — Ahithophel's counsel to **Absalom**: *"Go in to your father's concubines …
+- **2 Samuel 16:21–22** — [[Ahithophel]]'s counsel to **Absalom**: *"Go in to your father's concubines …
   then the hands of all who are with you will be strong"*, performed *"on the roof, in the sight of
   all Israel."*
 - [[Nathan's Parable]] — **2 Samuel 12:11–12** — Nathan's oracle, which that roof fulfils: *"I will take your wives before

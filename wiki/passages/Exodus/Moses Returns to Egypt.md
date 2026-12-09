@@ -407,6 +407,8 @@ not say; it is the reading that best explains why the scene is here, and the wik
   [[Every Son Who Is Born - Pharaoh's Decree and Herod's]]
 - Romans 9:4 — *"whose is the adoption"*
 - Romans 9:17–18 — *"he hardens whom he desires"*
+- [[Absalom's Conspiracy]] (2 Samuel 15:9) — the king's *Go in peace*; see
+  [[Go in Peace - The Parting Word from Jethro to Elisha]]
 
 ## Notes
 

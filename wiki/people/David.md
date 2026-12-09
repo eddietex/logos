@@ -1016,7 +1016,23 @@ and David wept the most* (1 Samuel 20:41); here no one weeps. See [[Absalom Retu
 
 Source: stored WEB 1 Samuel 20:8, 41; 2 Samuel 14:24–33. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Go in peace* — 2 Samuel 15:1–12
+
+He is *the king* five times in 15:1–11 and not named; the only *David* is in *Ahithophel the Gilonite, David's
+counselor* (15:12). Absalom stands at the road to the gate and tells each man with a suit that *there is no man
+deputized by the king to hear you* (15:3), seven chapters after the narrator said *David executed justice and
+righteousness for all his people* (8:15); the text neither confirms nor denies the charge. When Absalom asks leave to pay
+a vow at Hebron, the king says *Go in peace* (15:9), the blessing Jonathan gave David when he fled Saul (1 Samuel 20:42)
+and Achish when he sent him away (29:7). They are the last words he speaks to Absalom in the book. Hebron, where he was
+anointed twice and reigned seven and a half years (2:4, 11; 5:3, 5), is where his son is proclaimed king. See
+[[Absalom's Conspiracy]], [[Go in Peace - The Parting Word from Jethro to Elisha]], and
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]].
+
+Source: stored WEB 1 Samuel 20:42; 29:7; 2 Samuel 2:4, 11; 5:3, 5; 8:15; 15:1–12; 18:5, 33.
+
 ## Timeline / key events
+- 2 Samuel 15:1–12 — *the king*; Absalom says he has no deputy to hear Israel's suits; *Go in peace*; his counselor
+  Ahithophel sent for by Absalom.
 - 2 Samuel 14:25–33 — keeps Absalom from his face two full years; receives his demand through Joab; calls him and
   kisses him.
 - 2 Samuel 14:1–24 — hears the woman of Tekoa's case; swears *not one hair of your son shall fall*; sees Joab's hand;
@@ -1156,6 +1172,8 @@ Source: stored WEB 1 Samuel 20:8, 41; 2 Samuel 14:24–33. Hebrew WLC (OpenScrip
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Absalom's Conspiracy]] — 2 Samuel 15:3, 7–9, 12; *no man deputized by the king to hear you*; *Go in peace*;
+  *David's counselor*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:28–33; *the king*, never named; *he didn't see the king's face*; *the king
   kissed Absalom*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–24; the widow's case; *As Yahweh lives*; *Is the hand of Joab with you?*;
@@ -1268,6 +1286,7 @@ Source: stored WEB 1 Samuel 20:8, 41; 2 Samuel 14:24–33. Hebrew WLC (OpenScrip
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 
 ## Related people
+- [[Ahithophel]] — *David's counselor* (2 Samuel 15:12; 1 Chronicles 27:33), who goes over to Absalom
 - [[Bathsheba]] — Uriah's wife, whom he takes and, after Uriah's death, marries (2 Samuel 11:2–5, 27)
 - [[Bathsheba's First Son]] — his son by Bathsheba, for whom he fasts; dies on the seventh day (12:15–18)
 - [[Uriah the Hittite]] — her husband, one of his soldiers, whose death he arranges (11:6–17)

@@ -87,6 +87,14 @@ parties rather than to the cases, while the hard case still goes up to Moses. De
 against partiality is followed further at
 [[The Judgment Is God's - Exodus 23, Leviticus 19.15, and Deuteronomy 1.17]].
 
+### No one to hear you — 2 Samuel 15:3
+
+Absalom's charge against David's court is the problem Jethro solved: *there is no man deputized by the king to hear
+you* (*wəšōmēaʿ ʾên-ləḵā mēʾēṯ hammeleḵ*, 15:3, WLC). *Šōmēaʿ*, *one who hears*, is the judge's work in Moses' charge,
+*Hear cases between your brothers … you shall hear the small and the great alike* (Deuteronomy 1:16–17). Whether the
+king's load had gone unshared, the narrator does not say; Absalom says it, and offers himself as the one hearer. See
+[[Absalom's Conspiracy]]. Source: stored WEB Deuteronomy 1:16–17; 2 Samuel 15:3. Hebrew WLC, 2026-12-09.
+
 ## Significance
 
 - **Moses' insufficiency is a thread, not an episode.** His *"heavy"* mouth (Exodus 4:10), his *"heavy"* hands

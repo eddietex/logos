@@ -772,7 +772,19 @@ lives, my lord the king* (14:19). See [[The Wise Woman of Tekoa]] and
 [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]]. Source: stored WEB 1 Samuel 14:45;
 2 Samuel 14:8–19.
 
+### *Your servant vowed a vow while I stayed at Geshur* — 2 Samuel 15:7–8
+
+Absalom's request is a vow to be paid: *Please let me go and pay my vow, which I have vowed to Yahweh, in Hebron. For
+your servant vowed a vow … saying, 'If Yahweh shall indeed bring me again to Jerusalem, then I will serve Yahweh'*
+(15:7–8). It has the cognate *vowed a vow* and the *if … then* of Jacob at Bethel (Genesis 28:20–21), Jephthah (Judges
+11:30), and Hannah (1 Samuel 1:11); like Jacob's, it is made in Aram by a man who left after wronging a brother. The king
+cannot refuse a vow to Yahweh, and does not: *Go in peace* (15:9). Whether it was made, or paid, the text does not say.
+See [[Absalom's Conspiracy]] and
+[[When I Return in Peace - Jacob's Vow, Gideon's Threat, and Jephthah's Vow]]. Source: stored WEB Genesis 28:20–21;
+Judges 11:30; 1 Samuel 1:11; 2 Samuel 15:7–9.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:7–8; *pay my vow … in Hebron*; *If Yahweh shall indeed bring me again*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11, 19; *As Yahweh lives, not one hair of your son shall fall*; *As your
   soul lives*.
 - [[Nathan's Parable]] — 2 Samuel 12:5; *As Yahweh lives, the man who has done this deserves to die*.

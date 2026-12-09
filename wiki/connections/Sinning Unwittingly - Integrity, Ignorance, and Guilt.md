@@ -180,6 +180,15 @@ not repeat it. Neither case says that a subjective fear of guilt proves an actua
 
 Source for this addition: stored WEB Leviticus 5:14–19; no new source-language claim.
 
+### In their simplicity — 2 Samuel 15:11
+
+*Two hundred men went with Absalom out of Jerusalem, who were invited, and went in their simplicity; and they didn't
+know anything* (15:11). *Lətummām*, *in their tōm*, is the noun of Abimelech's *tom lēbāb* (Genesis 20:5–6), and *they
+didn't know anything* (*wəlōʾ yāḏəʿû kol-dāḇār*) is the not-knowing that the law's category of unwitting sin turns on.
+Samuel says nothing of their guilt or innocence afterward; the narrator's point is that a conspiracy can be carried by
+men who do not know they are in one. See [[Absalom's Conspiracy]]. Source: stored WEB Genesis 20:5–6; 2 Samuel 15:11.
+Hebrew WLC, 2026-12-09.
+
 ## Significance
 
 The Bible's first sustained treatment of guilt makes it a matter of what was done as well as of what

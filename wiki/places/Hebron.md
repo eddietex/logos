@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Absalom is king in Hebron!* — 2 Samuel 15:7–12
+
+Absalom asks leave to *pay my vow, which I have vowed to Yahweh, in Hebron* (15:7), goes *to Hebron* (*ḥeḇrônâ*, 15:9),
+and sends word through the tribes that at the horn they are to say *Absalom is king in Hebron!* (*mālaḵ ʾaḇšālôm
+bəḥeḇrôn*, 15:10, WLC). He was born there (3:2–3). *Bəḥeḇrôn* is the word of *the time that David was king in Hebron*
+(2:11) and *In Hebron he reigned over Judah* (5:5): the city of David's first throne is where his son claims it. The
+sacrifices of 15:12 are offered there, if they are Absalom's; the text does not name the one sacrificing. See
+[[Absalom's Conspiracy]]. Source: stored WEB 2 Samuel 2:11; 3:2–3; 5:5; 15:7–12. Hebrew WLC, 2026-12-09.
+
 ### *After he had come from Hebron* — 2 Samuel 5:13
 
 Once Jerusalem is taken, Hebron is named only as the place David left: *David took more concubines and wives for himself
@@ -229,6 +238,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 
 ## Appears in
 
+- [[Absalom's Conspiracy]] — 2 Samuel 15:7–12; the vow paid there; *Absalom is king in Hebron!*
 - [[David Takes Jerusalem]] — 2 Samuel 5:13; *after he had come from Hebron*.
 - [[David King over All Israel]] — 2 Samuel 5:1, 3, 5; the tribes and elders come; the covenant *before Yahweh*; David
   anointed king over Israel; seven years and six months.
@@ -331,3 +341,4 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
   grave — 2 Samuel 4:8–12, [[The Murder of Ishbosheth]]
 - All the tribes of Israel come; David makes a covenant with the elders before Yahweh and is anointed king over Israel —
   2 Samuel 5:1–3, [[David King over All Israel]]
+- Absalom proclaimed king there by his spies' signal — 2 Samuel 15:9–12, [[Absalom's Conspiracy]]

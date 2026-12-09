@@ -120,6 +120,15 @@ ingested). See [[The Battle at the Pool of Gibeon]] and
 [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]]. Source: stored WEB 2 Samuel 2:28;
 18:16; 20:22; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### The horn as a signal for a king — 2 Samuel 15:10
+
+*As soon as you hear the sound of the trumpet* (*qôl haššôp̄ār*), *then you shall say, 'Absalom is king in Hebron!'*
+(15:10, WLC). It is the ram's horn again, and for the first time in these pages it proclaims a king, as it will for
+Solomon (1 Kings 1:34, 39) and Jehu (2 Kings 9:13, WEB checked). Joab's horn ended the civil war at Gibeon (2:28); this
+one starts the next. See [[Absalom's Conspiracy]] and
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 2 Samuel 2:28;
+15:10. WEB 1 Kings 1:34, 39; 2 Kings 9:13 checked, 2026-12-09.
+
 ## Significance
 
 The English word joins what the Hebrew keeps apart. Quoting WEB's *trumpet* as evidence about the instrument is

@@ -1114,7 +1114,20 @@ he is about to make his bid for the throne (15:1–12, stored WEB). His hair is 
 king*. See [[Absalom Returns to the King]]. Source: stored WEB 1 Samuel 9:2; 2 Samuel 14:25–33; 15:1–12. Hebrew WLC,
 2026-12-09.
 
+### The way of the king, taken by a son — 2 Samuel 15:1–12
+
+Absalom's first act after the kiss is to give himself *a chariot and horses … and fifty men to run before him* (15:1),
+what Samuel said *the king who shall reign over you* would take: *for his chariots, and to be his horsemen; and they will
+run before his chariots* (1 Samuel 8:11). He offers himself as judge, *Oh that I were made judge in the land* (15:4),
+answering Israel's old demand for *a king to judge us* (1 Samuel 8:5, 20). Then the acclamation at the horn, *Absalom is
+king in Hebron!* (*mālaḵ ʾaḇšālôm*, 15:10), the form used for Adonijah and Jehu (1 Kings 1:11; 2 Kings 9:13, WEB checked).
+Adonijah will repeat the outfit exactly (1 Kings 1:5). See [[Absalom's Conspiracy]] and
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Samuel 8:5, 11,
+20; 2 Samuel 15:1–12. WEB 1 Kings 1:5, 11; 2 Kings 9:13 checked, 2026-12-09.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:1, 4, 10; the chariot and runners; *Oh that I were made judge*; *Absalom is
+  king in Hebron!*
 - [[Absalom Returns to the King]] — 2 Samuel 14:25–26, 33; beauty like Saul's; *the king's weight*; *the king* nine times.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; *the royal city*; the crown of Ammon *set on David's head*.
 - [[David and Bathsheba]] — 2 Samuel 11:1–27; *But David stayed at Jerusalem*; the king who sends and takes.

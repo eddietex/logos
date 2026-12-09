@@ -284,8 +284,8 @@ reconciliation is the beginning of the revolt. See
 - [[The Light of the King's Face - Proverbs 16.15 and Job 29.23-25]] — *let me see the king's face*
 - [[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]] — hair cut and grown
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]] — the kiss before the revolt
-- 2 Samuel 15:1–6 *(not yet ingested; stored WEB)* — the chariot; *kissed him*; *Absalom stole the hearts*
-- 2 Samuel 15:8 *(not yet ingested; stored WEB)* — *your servant vowed a vow while I stayed at Geshur*
+- [[Absalom's Conspiracy]] (2 Samuel 15:1–6, 8) — the chariot; *kissed him*; *Absalom stole the hearts*; *your servant
+  vowed a vow while I stayed at Geshur*
 - 2 Samuel 18:9, 18 *(not yet ingested; stored WEB)* — *his head caught hold of the oak*; *I have no son*
 - 2 Samuel 19:39 *(not yet ingested; stored WEB)* — *the king kissed Barzillai*
 - 1 Kings 15:2; 2 Chronicles 11:20–21; 13:2 *(not yet ingested; WEB checked)* — Maacah *the daughter of Abishalom*

@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### The way of the gate — 2 Samuel 15:1–12
+
+Absalom stands *beside the way of the gate* (15:2), the road by which suits came *to the king for judgment*, and wins
+the men of Israel one at a time before they reach it (15:2–6). His vow, he says, was *If Yahweh shall indeed bring me
+again to Jerusalem* (15:8). *Two hundred men went with Absalom out of Jerusalem, who were invited*, and knew nothing
+(15:11). Which gate it was, the text does not say. See [[Absalom's Conspiracy]]. Source: stored WEB 2 Samuel 15:1–12.
+
 ### Two years in the city, and then the king — 2 Samuel 14:28–33
 
 *Absalom lived two full years in Jerusalem, and he didn't see the king's face* (14:28): living in the king's city and
@@ -240,6 +247,7 @@ identified. Source: stored WEB Song 7:10–8:4.
 **Joshua 12:1–24 — the list of kings.** *The king of Jerusalem, one* (12:10) — Adoni-Zedek, killed at Makkedah. Yet Judah *couldn't drive out* the Jebusites (15:63), and Judges 1:21 (WEB checked) says the same of Benjamin. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
 ## Appears in
+- [[Absalom's Conspiracy]] — 2 Samuel 15:2–11; the gate; *bring me again to Jerusalem*; two hundred men go out.
 - [[Absalom Returns to the King]] — 2 Samuel 14:28–33; two years without the king's face; the kiss.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:23–24; Absalom brought there and kept from the king's face.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:30–36; not named; the king hears the false report; the watchman; the sons
@@ -318,3 +326,4 @@ identified. Source: stored WEB Song 7:10–8:4.
 - Absalom brought back to Jerusalem and kept in his own house, not seeing the king's face — 2 Samuel 14:23–24,
   [[The Wise Woman of Tekoa]]
 - Absalom lives two years without seeing the king's face, then is called and kissed — 2 Samuel 14:28–33, [[Absalom Returns to the King]]
+- Absalom steals the hearts of Israel at the way of the gate — 2 Samuel 15:2–6, [[Absalom's Conspiracy]]

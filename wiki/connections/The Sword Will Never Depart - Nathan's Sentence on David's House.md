@@ -90,6 +90,11 @@ the revolt in which the sentence's second part, *I will take your wives … and 
 carried out (16:22, stored WEB). See [[Absalom Returns to the King]]. Source: stored WEB 2 Samuel 12:11; 14:33; 15:1;
 16:22.
 
+**Evil raised out of his own house (2 Samuel 15:1–12).** *I will raise up evil against you out of your own house*
+(12:11) is carried out first by stealth: Absalom wins Israel at the gate, gets the king's *Go in peace* for a vow, and is
+proclaimed king at Hebron, with David's own counselor sent for (15:1–12). No sword is drawn in the pericope; *the
+conspiracy was strong* (15:12). See [[Absalom's Conspiracy]]. Source: stored WEB 2 Samuel 12:11; 15:1–12.
+
 ## Significance
 
 Nathan's oracle is the hinge of 2 Samuel. Chapters 1–10 tell how David received a house; chapters 13–20 tell how the

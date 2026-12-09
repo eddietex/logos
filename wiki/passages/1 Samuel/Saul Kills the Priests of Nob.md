@@ -254,6 +254,7 @@ that the Philistines are fighting against Keilah.
   [[Jonathan's Covenant and the Arrows]]
 - 1 Samuel 23:6, 9; 30:7 — Abiathar and the ephod with David (not yet ingested)
 - Psalm 52, heading — *when Doeg the Edomite came and told Saul* (recalled, not checked)
+- [[Absalom's Conspiracy]] (2 Samuel 15:12) — *The conspiracy was strong*, the noun of Saul's *you have conspired*
 
 ## Notes
 

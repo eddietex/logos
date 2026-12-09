@@ -33,7 +33,7 @@ David the persecuted, and David as Saul.
 **Two kisses.** David and Jonathan *kissed one another, and wept one with another, and David wept the most* (20:41); it
 is a parting, under a covenant (*Yahweh is between me and you … forever*, 20:42). David and Absalom do not weep, and the
 kiss goes one way: *the king kissed Absalom* (14:33). It is a reunion, and nothing is promised. In the next chapter
-Absalom takes the kiss for his own use, on every man who comes to bow to him (15:5, stored WEB).
+Absalom takes the kiss for his own use, on every man who comes to bow to him (15:5); see [[Absalom's Conspiracy]].
 
 **The iniquity no one carries.** Earlier in the same chapter the woman of Tekoa offered to take the guilt on herself:
 *may the iniquity (heʿāwōn) be on me, and on my father's house; and may the king and his throne be guiltless* (14:9).

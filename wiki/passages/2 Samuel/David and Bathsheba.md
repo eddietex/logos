@@ -340,6 +340,8 @@ David's own house.
 - Psalm 51 *(not yet ingested)* — titled *when Nathan the prophet came to him, after he had gone in to Bathsheba*
   (recalled, not checked)
 - Matthew 1:6 *(not yet ingested)* — *her who had been Uriah's wife* (recalled, not checked)
+- [[Absalom's Conspiracy]] (2 Samuel 15:12) — *Ahithophel the Gilonite*, possibly the grandfather of *the daughter of
+  Eliam*
 
 ## Notes
 

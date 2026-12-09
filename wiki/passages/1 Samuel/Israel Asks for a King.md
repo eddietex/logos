@@ -282,6 +282,8 @@ appears in the next chapter (9:1–2, stored WEB; not yet ingested).
 - Judges 21:25 — *no king in Israel*
 - 1 Kings 4:7; 9:22; 12:4; 21:1–16 — royal levies and Naboth's vineyard (not yet ingested; not quoted)
 - 1 Chronicles 6:28, 33 — Samuel's sons
+- [[Absalom's Conspiracy]] (2 Samuel 15:1, 4) — *a chariot and horses … and fifty men to run before him*; *Oh that I
+  were made judge*
 
 ## Notes
 

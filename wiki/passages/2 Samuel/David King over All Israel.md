@@ -215,6 +215,7 @@ The elders of Israel and the tribes have no page. Abner, who canvassed the elder
 - 2 Samuel 19:12–13 *(not yet ingested)* — *You are my bone and my flesh*
 - 1 Chronicles 11:1–3 *(not yet ingested)* — the parallel, with *according to Yahweh's word by Samuel*
 - 1 Kings 2:11 *(not yet ingested)* — *he reigned seven years in Hebron*
+- [[Absalom's Conspiracy]] (2 Samuel 15:10) — *Absalom is king in Hebron!*
 
 ## Notes
 

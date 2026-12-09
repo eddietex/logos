@@ -1,0 +1,50 @@
+---
+type: connection
+subtype: verbal
+tags: [connection]
+---
+# He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6
+
+## Passages involved
+
+- [[Jacob's Flight from Laban]] — **Genesis 31:19–20, 26–27, 30** — *Laban had gone to shear his sheep: and Rachel stole
+  the teraphim that were her father's. Jacob deceived Laban the Syrian, in that he didn't tell him that he was running
+  away*; *What have you done, that you have deceived me … Why did you flee secretly, and deceive me … why have you stolen
+  my gods?*
+- [[Absalom's Conspiracy]] — **2 Samuel 15:6** — *Absalom did this sort of thing to all Israel who came to the king for
+  judgment. So Absalom stole the hearts of the men of Israel.*
+- **2 Samuel 19:3, 41** *(not yet ingested; stored WEB)* — *The people sneaked into the city that day, as people who are
+  ashamed steal away when they flee in battle*; *Why have our brothers the men of Judah stolen you away?*
+
+## Analysis
+
+**The idiom.** *Gānaḇ lēḇ*, *steal the heart*, occurs in the WLC files checked only in these places: *wayyiḡnōḇ yaʿăqōḇ
+ʾeṯ-lēḇ lāḇān hāʾărammî*, *Jacob stole the heart of Laban the Aramean* (Genesis 31:20); Laban's *wattiḡnōḇ ʾeṯ-ləḇāḇî*,
+*you stole my heart* (31:26); and *wayəḡannēḇ ʾaḇšālôm ʾeṯ-lēḇ ʾanšê yiśrāʾēl* (2 Samuel 15:6). The WEB renders it
+*deceived* in Genesis and *stole the hearts* in Samuel. In Genesis it means keeping someone in the dark, *in that he
+didn't tell him that he was running away*. In Samuel it means winning someone over. Both are deception of a kind; in
+both the victim is the one with the claim, Laban the father-in-law and David the king.
+
+**The setting.** Genesis 31 is a chapter of theft: *gānaḇ* in seven verses (31:19, 20, 26, 27, 30, 32, 39). It begins
+*Laban had gone to shear his sheep* (31:19). Absalom's first crime was at his own sheep-shearing (2 Samuel 13:23–29), he
+has just come back from three years at Geshur, *in Aram* (13:38; 15:8), and he will steal Israel from the king as Jacob
+stole away from the Aramean. The resemblance is in setting and verb; Samuel does not cite Genesis.
+
+**The verb follows the revolt.** In 2 Samuel *gānaḇ* occurs four times in the WLC: Absalom stealing hearts (15:6); after
+his death, the army *steal away* into the city like men ashamed after a defeat (*yiṯgannēḇ*, 19:3, WLC 19:4); the men of
+Israel accusing Judah, *Why have our brothers the men of Judah stolen you away?* (19:41, WLC 19:42); and the men of
+Jabesh who *had stolen* Saul's bones from Beth Shan (21:12). The revolt begins with Israel's heart stolen and ends with
+Israel complaining that Judah has stolen the king.
+
+## Significance
+
+- **A rare idiom read in two directions.** Jacob steals Laban's heart by hiding; Absalom steals Israel's by showing
+  himself at the gate every morning.
+- **Theft without property.** The law of theft and restitution (Exodus 22) has no remedy for a stolen heart. In Genesis
+  the parties make a covenant and a heap (31:44–49); in Samuel it takes a war.
+
+See [[Deception]], [[Theft and Restitution]], [[Absalom]], [[Jacob]], and [[Laban (person)]].
+
+Sources: stored WEB Genesis 31:19–20, 26–27, 30, 32, 39, 44–49; 2 Samuel 13:23–29, 38; 15:6, 8; 19:3, 41; 21:12. Hebrew
+from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`, `Prov`, `Eccl`,
+`Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those files only.

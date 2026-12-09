@@ -274,6 +274,7 @@ not argued.
 - 1 Samuel 9:2 — *Saul*, *šāʾûl* — [[Asked of Yahweh - Samuel's Name and Saul's]]
 - 1 Chronicles 6:33–38 — Samuel's line traced to Korah and Levi (not yet ingested)
 - Luke 2:22 — a firstborn presented *to the Lord* (not yet ingested)
+- [[Absalom's Conspiracy]] (2 Samuel 15:8–9) — *vowed a vow*; *Go in peace*
 
 ## Notes
 

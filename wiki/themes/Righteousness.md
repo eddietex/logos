@@ -479,7 +479,17 @@ wars and the officers. See [[David's Victories and Officials]] and
 [[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### *I would do him justice* — 2 Samuel 15:4
+
+*Wəhiṣdaqtîw*, *and I would justify him* (15:4, WLC): the causative of *ṣāḏaq*, the verb of the verdict, *they shall
+justify the righteous, and condemn the wicked* (Deuteronomy 25:1). Yahweh says *I will not justify the wicked* (Exodus
+23:7), and Proverbs calls *he who justifies the wicked* an abomination (17:15). Absalom promises to justify *every man
+who has any suit*, having already told each that his matters are *good and right*. See [[Absalom's Conspiracy]] and
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]]. Source: stored WEB Exodus
+23:7; Deuteronomy 25:1; 2 Samuel 15:3–4; Proverbs 17:15. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:4; *wəhiṣdaqtîw*, *I would do him justice*, promised to every plaintiff.
 - [[David's Victories and Officials]] — 2 Samuel 8:15; *David executed justice and righteousness for all his people*; the pair of Genesis 18:19.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:11; *wicked men have slain a righteous person in his own house on his bed*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:23; *Yahweh will render to every man his righteousness and

@@ -7,6 +7,11 @@ tags: [place]
 
 ## Overview
 
+### *Geshur in Syria* — 2 Samuel 15:8
+
+Absalom places [[Geshur]] *in Aram* (*baʾărām*, 15:8, WLC), where he says he vowed to serve Yahweh if he was brought
+back. The WEB renders *Syria*. See [[Absalom's Conspiracy]]. Source: stored WEB 2 Samuel 15:8. Hebrew WLC, 2026-12-09.
+
 ### Hired by Ammon, beaten twice, and made to serve — 2 Samuel 10:6–19
 
 *The Syrians*, *ʾărām* (WLC), are hired by Ammon from four places: *the Syrians of Beth Rehob, and the Syrians of Zobah*,
@@ -47,6 +52,7 @@ Hadadezer, is helped by *the Syrians of Damascus* (WEB at bible-api.com). See [[
 [[Saul's Wars and Household]].
 
 ## Appears in
+- [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
   with Israel, and served them*.
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6, 12–13; *the Syrians*, struck, garrisoned, and tributary.
@@ -62,3 +68,4 @@ Hadadezer, is helped by *the Syrians of Damascus* (WEB at bible-api.com). See [[
 - Recalled origin of Balaam — [[Balaam's First Two Oracles]].
 - Hired by Ammon; beaten before Joab and at Helam; Hadadezer's vassals make peace with Israel — 2 Samuel 10:6–19,
   [[The War with Ammon and Aram]].
+- Absalom's vow made in *Geshur in Syria*, by his account — 2 Samuel 15:8, [[Absalom's Conspiracy]].

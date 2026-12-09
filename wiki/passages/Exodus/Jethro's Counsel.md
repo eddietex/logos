@@ -470,6 +470,7 @@ third tradition** is set out on [[Jethro]].
 - Acts 6:2–4 — the apostles delegate the tables to *"seven men of good report"* so as to keep *"the ministry of
   the word"* *(not yet ingested)*
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 17:8–13; the hard case no longer goes to Moses but to the chosen place. See [[The Case Too Hard - Exodus 18, Deuteronomy 1.17, and Deuteronomy 17.8]].
+- [[Absalom's Conspiracy]] (2 Samuel 15:3) — *there is no man deputized by the king to hear you*
 
 ## Notes
 

@@ -611,7 +611,20 @@ in all this?* (14:19). The deception still succeeds. The woman confesses it was 
 of mercy, and it brings home a man who will next deceive the king to start a revolt (15:7–9, stored WEB; not yet
 ingested). See [[The Wise Woman of Tekoa]]. Source: stored WEB 2 Samuel 13:6–7, 24–27; 14:2–21; 15:7–9.
 
+### *Absalom stole the hearts* — 2 Samuel 15:6–9
+
+*Wayəḡannēḇ ʾaḇšālôm ʾeṯ-lēḇ ʾanšê yiśrāʾēl* (15:6, WLC): the idiom of *Jacob deceived Laban the Syrian*, literally
+*stole the heart of Laban the Aramean* (Genesis 31:20, 26), and in the files checked nowhere else. Jacob stole by hiding;
+Absalom by showing himself at the gate. Then a vow, said to have been made in Geshur, gets him the king's leave and *Go in
+peace* (15:7–9); the narrator never says the vow was false, only what Absalom did at Hebron. The two hundred he takes
+*went in their simplicity; and they didn't know anything* (15:11). See [[Absalom's Conspiracy]],
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]], and
+[[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]. Source: stored WEB Genesis 31:20, 26; 2 Samuel
+15:6–11. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:6–11; *stole the hearts*; the vow as leave to go; the two hundred who knew
+  nothing.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2–3, 19–20; the mourner's costume and Joab's script, found out and granted.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:24–28; the invitation; *Why should he go with you?* unanswered.
 - [[Amnon and Tamar]] — 2 Samuel 13:5–7; *pretend to be sick*; the king deceived into sending Tamar.

@@ -405,6 +405,7 @@ design of a book that tells things twice on purpose. See [[The Names of God]].
 - [[The Lamp of the Commandment]] — Proverbs 6:29; *"Whoever touches her"*, the verb of 20:6's *"I
   didn't allow you to touch her"*.
 - [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]] — *the daughter of my father* and Tamar's proposal
+- [[Absalom's Conspiracy]] (2 Samuel 15:11) — *went in their simplicity* (*lətummām*), the *tōm* of 20:5–6
 
 ## Notes
 

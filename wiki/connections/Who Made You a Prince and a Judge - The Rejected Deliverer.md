@@ -21,6 +21,8 @@ tags: [connection]
   was giving them deliverance; but they didn't understand"* (7:25); *"This Moses, whom they refused,
   saying, 'Who made you a ruler and a judge?'—God has sent him as both a ruler and a deliverer"* (7:35)
 - **Luke 12:14** — Jesus: *"Man, who made me a judge or an arbitrator over you?"*
+- **2 Samuel 15:4** — Absalom: *"Oh that I were made judge in the land, that every man who has any suit or cause
+  might come to me, and I would do him justice!"* — [[Absalom's Conspiracy]]
 - **Judges 15:11–13** — the men of Judah to Samson: *"Don't you know that the Philistines are rulers over
   us? What then is this that you have done to us?"*; they bind him and hand him over —
   [[Samson Against the Philistines at Lehi]]
@@ -101,6 +103,17 @@ foreign one, and gives up the man fighting it. Samson, unlike Moses, did not set
 and the chapter does not say Judah's men knew what he was for. The pairing is the wiki's. See
 [[Samson Against the Philistines at Lehi]] and [[Bound to Be Handed Over - The Men of Judah and Delilah]].
 Source: stored WEB Genesis 37:8; Judges 15:9–13; Hebrew WLC, 2026-11-16.
+
+### The question asked of oneself — 2 Samuel 15:4
+
+Absalom turns the taunt into a wish. ***Mî-yəśimēnî šōp̄ēṭ bāʾāreṣ***, *who will set me as judge in the land?* (15:4,
+WLC), is the Hebrew's *mî śāməḵā … šōp̄ēṭ* (Exodus 2:14) with the pronoun changed; in the WLC files checked, *mî* with
+*śîm* and *šōp̄ēṭ* occurs only in these two verses. Moses had acted as judge without being made one and was refused;
+Absalom asks to be made one by whoever will, and the men he asks at the gate are the people. The one who could have made
+him judge, the king, is the one he means to replace. Exodus 18 answered Moses' question with judges appointed under him;
+Absalom says there are none under David, *no man deputized by the king to hear you* (15:3). The pairing is the wiki's;
+Samuel does not cite Exodus. See [[Absalom's Conspiracy]] and [[Absalom]]. Source: stored WEB Exodus 2:14; 18:13–22;
+2 Samuel 15:3–4. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

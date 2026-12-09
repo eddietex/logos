@@ -527,7 +527,16 @@ The estrangement between the king and his son ends with a bow and a kiss (14:33)
 The next words are *After this, Absalom prepared a chariot and horses for himself, and fifty men to run before him*
 (15:1, stored WEB). See [[Absalom Returns to the King]]. Source: stored WEB 2 Samuel 14:33; 15:1.
 
+### *Go in peace*, to the man going to war — 2 Samuel 15:9
+
+The king blesses Absalom's journey to Hebron with *Go in peace* (*lēḵ bəšālôm*, 15:9, WLC), the parting word Jonathan
+and Achish spoke to David (1 Samuel 20:42; 29:7). It is the last thing David says to Absalom; at Hebron the horn will
+proclaim him king (15:10), and the next time the king hears of him it is *The hearts of the men of Israel are after
+Absalom* (15:13, stored WEB). See [[Absalom's Conspiracy]] and
+[[Go in Peace - The Parting Word from Jethro to Elisha]]. Source: stored WEB 1 Samuel 20:42; 29:7; 2 Samuel 15:9–13.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:9; *Go in peace*, to the son on his way to be proclaimed king.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; the reconciliation that opens the revolt.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:19; Hadadezer's vassal kings *made peace with Israel, and served them*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:6–21; the war ended by negotiation; *he went in peace*.

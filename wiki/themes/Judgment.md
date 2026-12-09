@@ -1273,7 +1273,18 @@ Amnon, since he was dead* (13:39). The judgment the king does not give is carrie
 [[Absalom Kills Amnon]] and [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB
 2 Samuel 12:10; 13:28–39.
 
+### *No man deputized by the king to hear you* — 2 Samuel 15:2–6
+
+Absalom stands by the road to the gate and intercepts the suits on their way to the king. He pronounces each case *good
+and right* without hearing the other side, says *there is no man deputized by the king to hear you*, and wishes himself
+judge (15:3–4). The law asked judges in every gate (Deuteronomy 16:18) and charged them to *hear the small and the great
+alike* (1:17); Moses had learned from Jethro that one man cannot hear all Israel (Exodus 18:13–22). Whether David had
+failed to appoint hearers, the narrator does not say. See [[Absalom's Conspiracy]] and
+[[Too Heavy for You Alone - Exodus 18, Numbers 11, and Deuteronomy 1]]. Source: stored WEB Exodus 18:13–22; Deuteronomy
+1:16–17; 16:18; 2 Samuel 15:2–6.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–29; the first son of David killed by another; no verdict given.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:15–18; *Yahweh struck the child*; the sentence of 12:14 carried out on the seventh day.
 - [[Nathan's Parable]] — 2 Samuel 12:10–14; *the sword will never depart from your house*; *before all Israel, and before the sun*.

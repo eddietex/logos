@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### *Geshur in Syria* — 2 Samuel 15:8
+
+Absalom says he made his vow *while I stayed at Geshur in Syria* (*biḡšûr baʾărām*, 15:8, WLC): *If Yahweh shall indeed
+bring me again to Jerusalem, then I will serve Yahweh*. Whether he made it there, the text reports only his words. His
+three years there (13:38) are the exile in which, like Jacob in Aram (Genesis 28:20–21), he says he vowed to return. See
+[[Absalom's Conspiracy]]. Source: stored WEB Genesis 28:20–21; 2 Samuel 13:38; 15:8. Hebrew WLC, 2026-12-09.
+
 ### *Better for me to be there still* — 2 Samuel 14:32
 
 Two years back in Jerusalem without the king's face, [[Absalom]] says *Why have I come from Geshur? It would be better
@@ -67,6 +74,7 @@ The land of the Geshurites, named as a border of Og's kingdom of Bashan (Joshua 
 Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[Absalom's Conspiracy]] — 2 Samuel 15:8; *your servant vowed a vow while I stayed at Geshur in Syria*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:32; *Why have I come from Geshur? It would be better for me to be there still*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:23; Joab goes there and brings Absalom back.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:37–38; Absalom flees to Talmai and stays three years.
@@ -82,6 +90,7 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 - [[The Ashurites]] — *Geshur* is the Syriac and Vulgate reading of 2 Samuel 2:9 (recalled, not checked)
 
 ## Events here
+- Absalom says he vowed a vow here (2 Samuel 15:8; [[Absalom's Conspiracy]]).
 - Absalom says he would be better off still in Geshur (2 Samuel 14:32; [[Absalom Returns to the King]]).
 - Joab comes and brings Absalom back to Jerusalem (2 Samuel 14:23; [[The Wise Woman of Tekoa]]).
 - Absalom flees here to his grandfather and stays three years (2 Samuel 13:37–38).

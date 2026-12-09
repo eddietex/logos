@@ -111,6 +111,29 @@ addition at 14:27 making Tamar the mother of Abijah, and the relation of *Maacah
 Source: stored WEB 1 Samuel 9:2; 20:8; 2 Samuel 13:23; 14:25–33; 15:1; 18:18. WEB 1 Kings 15:2 checked at bible-api.com
 (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Oh that I were made judge in the land* — 2 Samuel 15:1–12
+
+*After this*, the king's kiss, he gives himself *a chariot and horses … and fifty men to run before him* (15:1), the
+outfit Samuel said a king would take (1 Samuel 8:11) and the one his younger brother [[Adonijah]] will copy word for word
+(1 Kings 1:5, WEB checked). He rises early and stands by the road to the gate; to every man with a suit he says *your
+matters are good and right; but there is no man deputized by the king to hear you*, and *Oh that I were made judge in the
+land … and I would do him justice!* (15:2–4), the question once put to Moses, *Who made you a prince and a judge over
+us?* (Exodus 2:14), turned into a request. He raises and kisses every man who bows, *so Absalom stole the hearts of the
+men of Israel* (15:5–6), the idiom of Jacob and Laban the Aramean (Genesis 31:20, 26). *At the end of forty years* (or
+*four*; the variant recalled, not checked) he asks leave to pay at [[Hebron]] a vow made at [[Geshur]]: *If Yahweh shall
+indeed bring me again to Jerusalem, then I will serve Yahweh* (15:7–8), the shape of Jacob's vow at Bethel. The king's
+answer, *Go in peace* (15:9), is the last thing David says to him in the book. He sends spies through the tribes to cry
+at the horn *Absalom is king in Hebron!*, takes two hundred invited men who *didn't know anything*, and sends for
+[[Ahithophel]], *David's counselor*, *while he was offering the sacrifices*; *the conspiracy was strong* (15:10–12). He
+is proclaimed king in the city where he was born and where his father first reigned. See [[Absalom's Conspiracy]],
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]],
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]],
+[[Go in Peace - The Parting Word from Jethro to Elisha]], and
+[[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]].
+
+Source: stored WEB Genesis 28:20–21; 31:20, 26; Exodus 2:14; 1 Samuel 8:11; 2 Samuel 3:2–3; 15:1–12; 18:5, 33. WEB
+1 Kings 1:5–6 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -119,13 +142,17 @@ Source: stored WEB 1 Samuel 9:2; 20:8; 2 Samuel 13:23; 14:25–33; 15:1; 18:18. 
   [[Amnon and Tamar]].
 - Has Amnon killed at his sheep-shearing; flees to Talmai at Geshur for three years — 2 Samuel 13:23–39,
   [[Absalom Kills Amnon]].
-- Revolts at Hebron; dies in the oak — 2 Samuel 15–18 *(not yet ingested)*.
+- Revolts; dies in the oak — 2 Samuel 15:13–18:33 *(not yet ingested)*.
 - Brought back from Geshur by Joab after the wise woman of Tekoa's plea; lives in his own house in Jerusalem and does
   not see the king's face — 2 Samuel 14:1–24, [[The Wise Woman of Tekoa]].
 - Praised for his beauty; his hair weighed; three sons and Tamar; two years without the king's face; burns Joab's
   field; *let me see the king's face*; bows, and the king kisses him — 2 Samuel 14:25–33, [[Absalom Returns to the King]].
+- Chariot and runners; at the gate; steals the hearts of Israel; the vow; *Go in peace*; proclaimed king at Hebron;
+  sends for Ahithophel — 2 Samuel 15:1–12, [[Absalom's Conspiracy]].
 
 ## Appears in
+- [[Absalom's Conspiracy]] — 2 Samuel 15:1–12; the chariot and fifty runners; *Oh that I were made judge*; *Absalom
+  stole the hearts of the men of Israel*; the vow at Hebron; *Absalom is king in Hebron!*
 - [[Absalom Returns to the King]] — 2 Samuel 14:25–33; *no defect in him*; the hair weighed; *two full years*; Joab's
   field burned; *if there is iniquity in me*; *the king kissed Absalom*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:1, 13, 21–24; *his banished one*; *the young man Absalom*; brought home and
@@ -152,6 +179,7 @@ Source: stored WEB 1 Samuel 9:2; 20:8; 2 Samuel 13:23; 14:25–33; 15:1; 18:18. 
 - [[Joab]] — who arranges his return and fetches him from Geshur (14:1–23)
 - [[The Woman of Tekoa]] — who pleads for his return in a story (14:2–20)
 - [[Tamar (daughter of Absalom)]] — his one daughter, who bears his sister's name (14:27)
+- [[Ahithophel]] — *David's counselor*, whom he sends for (15:12)
 
 ## Themes associated
 - [[Kingship and Empire]]
@@ -162,3 +190,5 @@ Source: stored WEB 1 Samuel 9:2; 20:8; 2 Samuel 13:23; 14:25–33; 15:1; 18:18. 
 - [[Hospitality]]
 - [[Seeing and Being Seen]]
 - [[Names and Naming]]
+- [[Judgment]]
+- [[Oaths and Vows]]

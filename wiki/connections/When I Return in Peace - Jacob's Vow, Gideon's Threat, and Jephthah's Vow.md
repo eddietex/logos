@@ -14,6 +14,9 @@ tags: [connection]
   meet me, when I return in peace from the children of Ammon, it shall be Yahweh's, and I will offer it
   up for a burnt offering.*
 
+- [[Absalom's Conspiracy]] — 2 Samuel 15:8–9. *Your servant vowed a vow while I stayed at Geshur in Syria, saying, 'If
+  Yahweh shall indeed bring me again to Jerusalem, then I will serve Yahweh'*; and the king's *Go in peace* (stored WEB).
+
 ## Analysis
 
 **One phrase, three times.** The Hebrew is *bəšûbî bəšālôm* in Judges 8:9 and 11:31, *when I return in
@@ -42,6 +45,16 @@ The verb of the phrase, *šûb*, returns twice more in Jephthah's story. When he
 *wattāšob* (11:39, WLC). He returned in peace, as he asked; he cannot return from his word; and she
 returns to him to have it done. See [[Jephthah's Vow]]. Source: stored WEB Judges 11:31, 35, 39; Hebrew WLC
 (OpenScriptures morphhb), 2026-11-15.
+
+### Absalom's vow — 2 Samuel 15:8
+
+Absalom's vow, as he reports it, has Jacob's shape without the phrase: *nēḏer nāḏar … ʾim-yāšôḇ yəšîḇēnî yhwh
+yərûšālaim wəʿāḇaḏtî ʾeṯ-yhwh*, *vowed a vow … if Yahweh will surely bring me back to Jerusalem, I will serve Yahweh*
+(WLC). Like Jacob's it is made in Aram, by a son who left home after wronging a brother, and it asks to be brought back;
+Jacob asked to come back *in peace*, and Absalom is sent off with *Go in peace* (*lēḵ bəšālôm*, 15:9). Jacob paid his
+vow at Bethel (Genesis 35:1–7); what Absalom does at Hebron is be proclaimed king. The text reports the vow only in his
+own words. See [[Absalom's Conspiracy]] and [[Go in Peace - The Parting Word from Jethro to Elisha]]. Source: stored WEB
+Genesis 28:20–21; 35:1–7; 2 Samuel 15:7–10. Hebrew WLC, 2026-12-09.
 
 ## Significance
 

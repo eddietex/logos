@@ -256,6 +256,7 @@ northern kingdom. That is reported from the reference and not quoted (1 Kings no
 - Genesis 34:21 — *the land is large enough* (stored WEB).
 - Genesis 49:16–17; Deuteronomy 33:22 — Dan's blessings (stored WEB).
 - 1 Kings 12:29–30 — Jeroboam's calf at Dan (not in raw; reported, not quoted).
+- [[Absalom's Conspiracy]] (2 Samuel 15:9) — *Go in peace*, said to Absalom
 
 ## Notes
 

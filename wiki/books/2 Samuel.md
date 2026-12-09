@@ -437,6 +437,22 @@ ground, *and the king kissed Absalom*, with no word spoken (14:33); the next ver
 [[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]], and
 [[The Hair of His Head - Numbers 6, Judges 16, 2 Samuel 14.26, and Ezekiel 5.1-2]].
 
+[[Absalom's Conspiracy]] (15:1–12) begins *After this*. Absalom gives himself *a chariot and horses … and fifty men to
+run before him* (15:1), Samuel's *way of the king* (1 Samuel 8:11) and the outfit [[Adonijah]] will copy word for word
+(1 Kings 1:5). He stands early by the road to the gate and tells every man with a suit that his case is *good and right;
+but there is no man deputized by the king to hear you*, wishing *Oh that I were made judge in the land … and I would do
+him justice!* (15:2–4), the Hebrew's question to Moses, *Who made you a prince and a judge?*, turned into a request. He
+kisses every man who bows, *so Absalom stole the hearts of the men of Israel* (15:5–6), the idiom of Jacob and Laban
+the Aramean. *At the end of forty years* (some witnesses *four*) he asks leave to pay at Hebron a vow made in Geshur,
+*If Yahweh shall indeed bring me again to Jerusalem, then I will serve Yahweh*, and the king says *Go in peace*, his last
+words to Absalom (15:7–9). Spies carry the signal through the tribes, *Absalom is king in Hebron!*; two hundred invited
+men go *in their simplicity*; [[Ahithophel]] the Gilonite, *David's counselor*, is sent for *while he was offering the
+sacrifices*; and *the conspiracy was strong* (15:10–12). See
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]],
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]],
+[[Go in Peace - The Parting Word from Jethro to Elisha]], and
+[[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -483,7 +499,7 @@ merge, or reorder them freely.
 - [x] [[Absalom Kills Amnon]] — 2 Samuel 13:23–39
 - [x] [[The Wise Woman of Tekoa]] — 2 Samuel 14:1–24
 - [x] [[Absalom Returns to the King]] — 2 Samuel 14:25–33
-- [ ] Absalom's Conspiracy — 2 Samuel 15:1–12
+- [x] [[Absalom's Conspiracy]] — 2 Samuel 15:1–12
 - [ ] David Flees Jerusalem — 2 Samuel 15:13–37
 - [ ] Ziba and Shimei — 2 Samuel 16:1–14
 - [ ] The Counsel of Ahithophel and Hushai — 2 Samuel 16:15–17:23
@@ -616,6 +632,15 @@ merge, or reorder them freely.
 - [[Theft and Restitution]] — Joab's barley set on fire (14:30–31)
 - [[Guilt and Conscience]] — *if there is iniquity in me, let him kill me* (14:32)
 - [[Forgiveness]] — *the king kissed Absalom* (14:33)
+- [[Kingship and Empire]] — *a chariot and horses … and fifty men to run before him*; *Absalom is king in Hebron!* (15:1, 10)
+- [[Judgment]] — *no man deputized by the king to hear you*; *Oh that I were made judge* (15:3–4)
+- [[Righteousness]] — *I would do him justice*, *wəhiṣdaqtîw* (15:4)
+- [[Deception]] — *Absalom stole the hearts of the men of Israel* (15:6)
+- [[Oaths and Vows]] — *your servant vowed a vow while I stayed at Geshur* (15:8)
+- [[Sacrifice and Offering]] — *while he was offering the sacrifices* (15:12)
+- [[Integrity]] — *they went in their simplicity* (15:11)
+- [[Wisdom]] — *Ahithophel the Gilonite, David's counselor* (15:12)
+- [[Strife and Peacemaking]] — *Go in peace* (15:9)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -675,6 +700,8 @@ merge, or reorder them freely.
 - [[Absalom]] — praised for his beauty; burns Joab's field; *let me see the king's face*; kissed by the king (14:25–33)
 - [[Tamar (daughter of Absalom)]] — *a woman with a beautiful face* (14:27)
 - [[Joab]] — *would not come*; carries Absalom's demand to the king (14:29–33)
+- [[Absalom]] — the chariot and runners; at the gate; steals the hearts of Israel; proclaimed king at Hebron (15:1–12)
+- [[Ahithophel]] — *the Gilonite, David's counselor*, sent for by Absalom (15:12)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -726,3 +753,7 @@ merge, or reorder them freely.
 - [[Jerusalem]] — Absalom in his own house, not seeing the king's face (14:23–24)
 - [[Jerusalem]] — Absalom two years without the king's face (14:28)
 - [[Geshur]] — *It would be better for me to be there still* (14:32)
+- [[Jerusalem]] — *the way of the gate*; *If Yahweh shall indeed bring me again to Jerusalem* (15:2, 8)
+- [[Hebron]] — *Absalom is king in Hebron!* (15:7–10)
+- [[Geshur]] and [[Aram (place)]] — *Geshur in Syria*, where Absalom says he vowed (15:8)
+- [[Giloh]] — Ahithophel's city (15:12)

@@ -310,7 +310,17 @@ gives his reason in his own words, solidarity with the army in the field. His in
 home, the letter would not have been written. See [[Uriah the Hittite]] and [[David and Bathsheba]]. Source: stored WEB
 2 Samuel 11:9–15.
 
+### *They went in their simplicity* — 2 Samuel 15:11
+
+*Wəhōləḵîm lətummām wəlōʾ yāḏəʿû kol-dāḇār* (15:11, WLC): Absalom's two hundred went *in their tōm*, their wholeness or
+innocence, *and they didn't know anything*. *Tōm* is Abimelech's *integrity of my heart*, granted by God, when he took
+Sarah not knowing she was married (Genesis 20:5–6), and the archer's *at random*, *lətummô*, whose arrow killed Ahab
+(1 Kings 22:34, WEB checked). Integrity here is ignorance, and the conspiracy uses it: men from the king's city seen at
+the new king's sacrifice. See [[Absalom's Conspiracy]] and [[Sinning Unwittingly - Integrity, Ignorance, and Guilt]].
+Source: stored WEB Genesis 20:5–6; 2 Samuel 15:11. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:11; *they went in their simplicity; and they didn't know anything*.
 - [[David and Bathsheba]] — 2 Samuel 11:9–13; Uriah refuses to go down to his house, sober and drunk.
 - [[The Philistines Send David Away]] — 1 Samuel 29:3–9; *no fault*, *upright*, *no evil*, said of David by the king
   he has deceived.

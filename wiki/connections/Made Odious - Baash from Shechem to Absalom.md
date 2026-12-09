@@ -18,7 +18,7 @@ tags: [connection]
   utterly to abhor him. Therefore he will be my servant forever.* *(stored WEB)*
 - [[The War with Ammon and Aram]] — **2 Samuel 10:6** — *When the children of Ammon saw that they had become odious to
   David*, they hired Syrian armies. *(stored WEB)*
-- **2 Samuel 16:21** — Ahithophel to Absalom: *Go in to your father's concubines … Then all Israel will hear that you are
+- **2 Samuel 16:21** — [[Ahithophel]] to Absalom: *Go in to your father's concubines … Then all Israel will hear that you are
   abhorred by your father. Then the hands of all who are with you will be strong.* *(WEB checked at bible-api.com,
   2026-11-30; not yet ingested)*
 

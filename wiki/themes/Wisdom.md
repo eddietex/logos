@@ -914,7 +914,16 @@ a skill the court uses on the king, and the king is praised for wisdom at the mo
 [[The Wise Woman of Tekoa]] and [[The Woman of Tekoa]]. Source: stored WEB Genesis 3:5; 2 Samuel 14:2–20; 20:16. Hebrew
 WLC, 2026-12-09.
 
+### *Ahithophel the Gilonite, David's counselor* — 2 Samuel 15:12
+
+The counselor enters as an office, *yôʿēṣ dāwiḏ* (15:12, WLC), and is sent for by the rebel. Chronicles lists him so,
+*Ahithophel was the king's counselor* (1 Chronicles 27:33, WEB checked). The next chapters weigh his counsel, *as if a
+man inquired at the inner sanctuary of God* (16:23), and David prays that Yahweh *turn the counsel of Ahithophel into
+foolishness* (15:31, both stored WEB). Wisdom changing sides is the strength of the conspiracy. See [[Ahithophel]] and
+[[Absalom's Conspiracy]]. Source: stored WEB 2 Samuel 15:12, 31; 16:23. WEB 1 Chronicles 27:33 checked, 2026-12-09.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:12; *Ahithophel the Gilonite, David's counselor*, sent for by Absalom.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2, 17, 20; *a wise woman*; *My lord is wise, according to the wisdom of an
   angel of God*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:32–35; Jonadab knows: *It is as your servant said*.

@@ -146,6 +146,7 @@ Every town in the list has a page; repeated names within the list are qualified 
 - [[The Borders of Judah]] — the same inheritance as a boundary, Joshua 15:1–12.
 - [[Achsah Asks for Springs]] — Hebron and Debir's local story, Joshua 15:13–19.
 - [[The Southern Cities Taken]] — Libnah, Lachish, Eglon, Makkedah, Hebron, and Debir captured, Joshua 10:28–43.
+- [[Absalom's Conspiracy]] (2 Samuel 15:12) — Giloh, the city of *Ahithophel the Gilonite*
 
 ## Notes
 

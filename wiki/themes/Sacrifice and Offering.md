@@ -1015,7 +1015,18 @@ themselves for it. The chapter after *to obey is better than sacrifice* (15:22) 
 instruction. See [[Samuel Anoints David]]. Source: stored WEB 1 Samuel 15:22; 16:2–5. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-20.
 
+### *While he was offering the sacrifices* — 2 Samuel 15:12
+
+*Bəzoḇḥô ʾeṯ-hazzəḇāḥîm* (15:12, WLC) does not name whose sacrifice it is, Absalom's at Hebron or Ahithophel's at Giloh.
+Either way the sacrifice gathers men and covers the purpose: the vow got Absalom out of Jerusalem, and *two hundred men …
+who were invited* (*qəruʾîm*, the word for the guests at Samuel's sacrificial meal, 1 Samuel 9:13, 22) went with him.
+Samuel had anointed David under a sacrifice Yahweh supplied (1 Samuel 16:2–5), and Adonijah will feast as king at one
+(1 Kings 1:9, WEB checked). See [[Absalom's Conspiracy]] and
+[[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]. Source: stored WEB 1 Samuel 9:13, 22; 16:2–5;
+2 Samuel 15:7–12. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:13, 17–18; an ox and a fatling at six paces; burnt offerings and peace offerings before Yahweh.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; *If it is so that Yahweh has stirred you up against
   me, let him accept an offering* (literally *smell a grain offering*, *yāraḥ minḥâ*).

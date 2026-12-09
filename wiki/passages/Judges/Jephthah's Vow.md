@@ -304,6 +304,7 @@ fords (12:6).
 - [[Shibboleth]] — Judges 12:1–7; Ephraim's threat and the fords.
 - 1 Samuel 18:6 — *the women came out of all the cities of Israel, singing and dancing, to meet king
   Saul, with tambourines* (WEB, verified at bible-api.com, 2026-11-15; not yet ingested).
+- [[Absalom's Conspiracy]] (2 Samuel 15:8) — *your servant vowed a vow … If Yahweh shall indeed bring me again*
 
 ## Notes
 
