@@ -12,7 +12,8 @@ tags: [connection]
   your neighbor, and he will lie with your wives in the sight of this sun. For you did this secretly, but I will do this
   thing before all Israel, and before the sun* (12:10–12); *the child also who is born to you will surely die* (12:14).
   Stored WEB.
-- **2 Samuel 12:18** *(not yet ingested; stored WEB)* — *On the seventh day, the child died.*
+- [[The Death of Bathsheba's Child]] — **2 Samuel 12:15, 18** — *Yahweh struck the child that Uriah's wife bore to
+  David, and it was very sick* … *On the seventh day, the child died.*
 - **2 Samuel 13:28–29** *(not yet ingested; stored WEB)* — Absalom: *when I tell you, 'Strike Amnon,' then kill him*;
   *The servants of Absalom did to Amnon as Absalom had commanded.*
 - **2 Samuel 16:21–22** *(not yet ingested; stored WEB)* — Ahithophel: *Go in to your father's concubines*; *So they
@@ -56,6 +57,16 @@ page, not yet ingested). The connection is the reader's, drawn from the matching
 child, Amnon, Absalom, and Adonijah as the fourfold of David's own sentence (12:6) (recalled, not checked); see
 [[Fourfold Restitution - Exodus 22, Nathan's Parable, and Zacchaeus]].
 
+### The first part carried out — 2 Samuel 12:15b–25 (ingested 2026-12-09)
+
+The child's death follows the sentence without a gap: *Nathan departed to his house. Yahweh struck the child* (12:15).
+Of the three parts it is the only one carried out in the same chapter, and the only one whose agent the narrator names:
+*Yahweh struck* (*wayyiggōp̄ YHWH*, WLC). David's fast for seven days does not turn it (12:16–18); his *Who knows
+whether Yahweh will not be gracious to me* (12:22) is David's only recorded plea against it. The
+pericope then turns, in the verse after the death, to a son Yahweh *loved* (12:24): the house that will have the sword
+forever also has the heir of 7:12. See [[The Death of Bathsheba's Child]], [[Bathsheba's First Son]], and
+[[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]]. Source: stored WEB 2 Samuel 12:15–25.
+
 ## Significance
 
 Nathan's oracle is the hinge of 2 Samuel. Chapters 1–10 tell how David received a house; chapters 13–20 tell how the
@@ -65,6 +76,6 @@ at 12:13 removes David's own death, and leaves the sentence on his house. See [[
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], and
 [[The Sword Devours - Deuteronomy 32.42 and 2 Samuel 2.26, 11.25, and 18.8]].
 
-Sources: stored WEB 2 Samuel 7:12–16; 11:2; 12:9–18; 13:28–29; 16:21–22; 18:14–15. 1 Kings 2:22–25 checked at
+Sources: stored WEB 2 Samuel 7:12–16; 11:2; 12:9–25; 13:28–29; 16:21–22; 18:14–15. 1 Kings 2:22–25 checked at
 bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), file `2Sam`, checked
 2026-12-09.

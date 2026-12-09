@@ -311,7 +311,17 @@ answers *What is your servant, that you should look at such a dead dog as I am?*
 Mephibosheth by his own claim; the reason given is his father (9:1, 7). See [[David's Kindness to Mephibosheth]] and
 [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]]. Source: stored WEB 2 Samuel 7:15; 9:1–8.
 
+### *Whether Yahweh will not be gracious to me* — 2 Samuel 12:22
+
+*Yəḥannanî YHWH*, *Yahweh will be gracious to me* (12:22; WLC ketiv, with the qere adding *and*): *ḥānan*, the verb
+of the priestly blessing, *Yahweh … be gracious to you* (Numbers 6:25), and of the confession *a merciful and gracious
+God* (*ḥannûn*, Exodus 34:6). David asks for grace as the life of the child, and does not receive it in that form. Two
+verses later Yahweh *loved* the next son unasked (12:24). See [[The Death of Bathsheba's Child]] and
+[[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:22, 24; *whether Yahweh will not be gracious to me*; *Yahweh loved him*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:3, 7–8; *the kindness of God*, shown to one who calls himself *a dead dog*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:15; *my loving kindness will not depart from him, as I took it from Saul*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:5–6; *If now I have found favor in your eyes*, securing

@@ -49,10 +49,20 @@ See [[Nathan's Parable]], [[You Are the Man - Parables That Make the Hearer Judg
 [[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 2 Samuel 7:2; 11:27; 12:1–15a. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-09.
 
+### *By the hand of Nathan the prophet* — 2 Samuel 12:24–25
+
+When Bathsheba's second son is born, *Yahweh loved him; and he sent by the hand of Nathan the prophet, and he named him
+Jedidiah, for Yahweh's sake* (12:24–25). The subject of *sent* is not named; the WEB's punctuation makes it Yahweh, and
+it could be David. Either way chapter 12 begins and ends with Nathan sent: *Yahweh sent Nathan to David* (12:1), with a
+sentence that included the first child's death (12:14), and *he sent by the hand of Nathan* (12:25), with a name that
+means *beloved of Yah*. The prophet who announced the death of one son brings the name of the next. Nathan speaks no
+words in the pericope; the name is his message. See [[The Death of Bathsheba's Child]] and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]. Source: stored WEB 2 Samuel 12:1, 14, 24–25.
+Hebrew WLC, 2026-12-09.
+
 ### What is still ahead
 
-Yahweh sends word *by the hand of Nathan the prophet* to
-name Bathsheba's second son *Jedidiah* (12:25). With Bathsheba he secures the throne for Solomon against Adonijah, and
+With Bathsheba he secures the throne for Solomon against Adonijah, and
 anoints him with Zadok (1 Kings 1:11–45, recalled, not checked). Chronicles cites *the history of Nathan the prophet*
 among the records of David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), and credits him with Gad for the Levite
 musicians (2 Chronicles 29:25) (recalled, not checked). The heading of Psalm 51 sets the psalm *when Nathan the prophet
@@ -65,7 +75,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
   2 Samuel 7:1–17, [[Yahweh's Covenant with David]].
 - Sent to David with the parable of the poor man's lamb; *You are the man*; the sentence of the sword; *Yahweh also has
   put away your sin* — 2 Samuel 12:1–15a, [[Nathan's Parable]].
-- Names Solomon *Jedidiah* — 2 Samuel 12:25 *(not yet ingested)*
+- Sent to name Solomon *Jedidiah, for Yahweh's sake* — 2 Samuel 12:25, [[The Death of Bathsheba's Child]].
 - Secures Solomon's accession — 1 Kings 1 *(not yet ingested)*
 
 ## Appears in
@@ -78,12 +88,16 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[You Are the Man - Parables That Make the Hearer Judge]]
 - [[I Have Sinned - Saul to Samuel and David to Nathan]]
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:25; *he sent by the hand of Nathan the prophet, and he named him
+  Jedidiah*.
+- [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]
 
 ## Related people
 
 - [[David]] — the king he advises, rebukes, and outlives in the narrative
 - [[Gad (prophet)]] — the other prophet named at David's court, introduced the same way
 - [[Solomon]] — the unnamed heir of his oracle (7:12–13), later named Jedidiah through him (12:25)
+- [[Bathsheba's First Son]] — whose death he announces (12:14)
 - [[Nathan (son of David)]] — David's son with the same name; not identified with him by the text
 - [[Samuel]] — the prophet who anointed David; Nathan's *God is with you* echoes his to Saul (1 Samuel 10:7)
 

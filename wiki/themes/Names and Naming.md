@@ -551,7 +551,19 @@ said *let's make a name for ourselves* (Genesis 11:4). See [[David's Victories a
 [[A Name for Ourselves and a Great Name]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### An unnamed son, and a son with two names — 2 Samuel 12:15b–25
+
+The first child is never named: *the child* eleven times, *the boy* once (12:15–22, WLC). The second is named twice.
+*He called his name Solomon* (the written text; the margin reads *she called*, WLC ketiv and qere), and the name is not
+explained (12:24); Chronicles explains it as *peace* (1 Chronicles 22:9, WEB checked). Then *he sent by the hand of
+Nathan the prophet, and he named him Jedidiah, for Yahweh's sake* (12:25): *beloved of Yah*, the narrator's *Yahweh loved
+him* made into a name. The second name is not used again in Samuel or 1 Kings 1–11. See
+[[The Death of Bathsheba's Child]], [[Bathsheba's First Son]], and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; the first son unnamed; *Solomon*; *Jedidiah, for Yahweh's sake*.
 - [[David's Victories and Officials]] — 2 Samuel 8:13; *David made a name*; the promise of 7:9 with David as subject.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23, 26; *to make himself a name*; *Let your name be magnified forever*, the *great name* of 7:9 turned back to Yahweh.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:9, 13; *a great name*; *a house for my name*.

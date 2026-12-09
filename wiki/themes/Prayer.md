@@ -586,7 +586,18 @@ does not explain. See [[David's Prayer Before Yahweh]] and
 [[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]]. Source: stored WEB
 2 Samuel 7:18–29. WEB 1 Kings 8:28 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *David begged God for the child* — 2 Samuel 12:16, 22
+
+*Wayḇaqqēš dāwiḏ ʾeṯ-hāʾĕlōhîm bəʿaḏ hannāʿar*, *David sought God on behalf of the boy* (12:16, WLC), with the
+preposition of Samuel's intercession, *I will pray for you* (*bəʿaḏəḵem*, 1 Samuel 7:5; 12:23). The prayer's words are
+not given; its form is a fast and nights on the ground, and its reason is given afterward: *Who knows whether Yahweh
+will not be gracious to me, that the child may live?* (12:22). It is made against a sentence spoken in Yahweh's name
+(12:14), and it is not granted. When it is over, David worships (*wayyištāḥû*, 12:20). See
+[[The Death of Bathsheba's Child]] and [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:16, 20, 22; *begged God for the child*; worship after the refusal; *Who knows?*
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *sat before Yahweh*; *your servant has found in his heart to pray this prayer*, the first *təp̄illâ*; petition made of the promise's words.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:19, 23; *Shall I go up against the Philistines?*; *Go up*, then *You shall
   not go up*.

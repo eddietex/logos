@@ -181,8 +181,18 @@ the dead amid oppression in 4:2; see [[A Living Dog and the Praise of the Dead]]
 See [[One Event Comes to All]]. Source: stored WEB Ecclesiastes 9:1–12; comparison sources
 are identified on the passage and connection pages.
 
+### *Who knows?* — 2 Samuel 12:22
+
+David's hope during the fast is stated afterward as uncertainty: *Who knows whether Yahweh will not be gracious to me,
+that the child may live?* (*mî yôḏēaʿ*, 12:22, WLC). Joel and the king of Nineveh use the same words between a fast and
+a sentence (Joel 2:14; Jonah 3:9, WEB checked); Nineveh is spared and David's child is not. When the hope ends David
+does not complain of it; he ends the fast (12:23). See [[The Death of Bathsheba's Child]] and
+[[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; *Who knows whether Yahweh will not be gracious to me?*
 - [[Ruth Clings to Naomi]] — Ruth 1:12; hope named only to be ruled out.
 - [[Return Restoration and the Circumcised Heart]] — Deuteronomy 30:1–10.
 

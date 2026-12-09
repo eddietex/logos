@@ -260,17 +260,36 @@ Later texts make his throne conditional on obedience (1 Kings 9:4–7; 1 Chronic
 Source: stored WEB 2 Samuel 7:12–15. WEB 1 Kings 5:5; 8:19–20; 9:4–7; 1 Chronicles 22:9; 28:7 checked at bible-api.com
 (`translation=web`), 2026-12-01.
 
+### Born, loved, and named — 2 Samuel 12:24–25
+
+His birth is told in the verse after his brother's death: *David comforted Bathsheba his wife, and went in to her, and
+lay with her. She bore a son, and he called his name Solomon. Yahweh loved him; and he sent by the hand of Nathan the
+prophet, and he named him Jedidiah, for Yahweh's sake* (12:24–25). The written text has *he called*, the margin *she
+called* (WLC ketiv and qere). The name *Solomon* (*šəlōmōh*) is not explained in Samuel; Chronicles explains it in
+Yahweh's words to David, *his name shall be Solomon, and I will give peace and quietness to Israel in his days*
+(1 Chronicles 22:9, WEB checked). *Yahweh loved him* (*waYHWH ʾăhēḇô*) is the only verse in 1 and 2 Samuel where Yahweh
+is the subject of *ʾāhaḇ* (WLC); the second name, *Jedidiah*, *beloved of Yah*, says it again with the root of
+*the beloved of Yahweh* in Moses' blessing of Benjamin (Deuteronomy 33:12). The subject of *sent* is not named (Yahweh
+or David). The love is given at birth, with no reason, and the text does not yet say he will be king. Nehemiah recalls
+it as the measure of his fall: *he was beloved of his God … Nevertheless foreign women caused even him to sin*
+(Nehemiah 13:26, WEB checked). See [[The Death of Bathsheba's Child]] and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
+
+Source: stored WEB 2 Samuel 12:24–25; Deuteronomy 33:12. WEB 1 Chronicles 22:9 and Nehemiah 13:26 checked at
+bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
   [[David Takes Jerusalem]]
 - 2 Samuel 7:12–15 — promised, unnamed, as David's offspring who will build the house and be Yahweh's son. [[Yahweh's Covenant with David]]
+- 2 Samuel 12:24–25 — born to David and Bathsheba after the first son's death; *Yahweh loved him*; named Jedidiah
+  through Nathan. [[The Death of Bathsheba's Child]]
 - Song of Solomon 1:1 — named in the heading; literary attribution, not a dated event. [[Love Better Than Wine]]
 - Song of Solomon 1:5 — *"Solomon's curtains"* as a comparison for the woman's beauty. [[Dark and Lovely]]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
   mother on his wedding day. [[Solomon's Wedding Procession]]
 
-- 2 Samuel 12:24–25 *(not yet ingested)* — born to David and Bathsheba; named Jedidiah through Nathan.
 - 1 Kings 3:5–15 *(not yet ingested)* — asks for an understanding heart, and is given wisdom.
 - 1 Kings 4:29–34 *(not yet ingested)* — wisdom beyond the east and Egypt; three thousand proverbs.
 - 1 Kings 11:1–13 *(not yet ingested)* — his heart turned by his wives in old age.
@@ -283,6 +302,9 @@ Source: stored WEB 2 Samuel 7:12–15. WEB 1 Kings 5:5; 8:19–20; 9:4–7; 1 Ch
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:12–15; not named; *your offspring after you … He will build a house for my name*.
 - [[David Takes Jerusalem]] — 2 Samuel 5:14; fourth of the eleven sons born in Jerusalem.
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; born; *Yahweh loved him*; named Jedidiah, *for Yahweh's
+  sake*.
+- [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]
 - [[Love Better Than Wine]] — Song of Solomon 1:1; named attribution, not an identified speaking part.
 - [[Dark and Lovely]] — Song of Solomon 1:5; named in a comparison, *"like Solomon's curtains"*.
 - [[Solomon's Wedding Procession]] — Song of Solomon 3:6–11; present for the first time: his carriage,
@@ -345,6 +367,8 @@ Source: stored WEB 2 Samuel 7:12–15. WEB 1 Kings 5:5; 8:19–20; 9:4–7; 1 Ch
 - [[The Preacher (Ecclesiastes)]] — traditionally identified with him; the heading leaves the name unstated.
 
 - [[David]] — his father
+- [[Bathsheba]] — his mother (12:24)
+- [[Bathsheba's First Son]] — the brother who died before his birth (12:18)
 - [[Hezekiah]] — king of Judah, whose men copied out the collection of Proverbs 25–29
 - [[God]] — who named him Jedidiah and gave him wisdom
 - [[Job (person)]] — *"the greatest of all the children of the east"* (Job 1:3), the measure Solomon's
@@ -353,6 +377,7 @@ Source: stored WEB 2 Samuel 7:12–15. WEB 1 Kings 5:5; 8:19–20; 9:4–7; 1 Ch
 ## Themes associated
 
 - [[Wisdom]] — asked for, given, and made his reputation
+- [[Love]] — *Yahweh loved him* (2 Samuel 12:24), the only time Yahweh is the subject of the verb in Samuel
 - [[Kingship and Empire]] — wisdom as the king's competence: a heart *"to judge your people"*; the
   royal display of his carriage and crown (Song 3:6–11)
 - [[Marriage]] — *"the day of his weddings"* (Song 3:11)

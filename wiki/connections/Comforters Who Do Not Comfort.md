@@ -41,6 +41,8 @@ tags: [connection]
   *rōpəʾê ʾĕlil*, *healers of nothing*, with the prophets' word for idols, and the week of 2:13 named
   as the only wise thing they did — [[Though He Slay Me]]
 - **Genesis 37:35** — Jacob *"refused to be comforted"* — [[Joseph Sold into Slavery]]
+- **2 Samuel 12:24** — *"David comforted Bathsheba his wife"* — *wayənaḥēm dāwiḏ* — the comfort given, set against
+  Jacob's refusal on [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]] — [[The Death of Bathsheba's Child]]
 - **Psalm 69:20** — *"I looked for some to take pity, but there was none; for comforters, but I found
   none"*
 - **Lamentations 1:2, 9, 16, 17, 21** — *"she has no comforter"*, five times in one chapter

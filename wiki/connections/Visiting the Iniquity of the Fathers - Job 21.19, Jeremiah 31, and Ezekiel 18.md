@@ -15,6 +15,10 @@ tags: [connection]
 - **Deuteronomy 24:16** — *"The fathers shall not be put to death for the children, neither shall the
   children be put to death for the fathers. Every man shall be put to death for his own sin."*: the
   principle refused to human courts — [[Pledges, Wages, Justice, and Gleaning]]
+- [[The Death of Bathsheba's Child]] — **2 Samuel 12:14–18** — *the child also who is born to you will surely die*;
+  *Yahweh struck the child that Uriah's wife bore to David … On the seventh day, the child died*
+- **1 Kings 21:27–29** *(not yet ingested; WEB checked)* — Ahab humbles himself: *I will not bring the evil in his days;
+  but I will bring the evil on his house in his son's day*
 - **2 Kings 14:5–6** — Amaziah executes his father's assassins and spares their sons, *"according to
   that which is written in the book of the law of Moses"*, quoting Deuteronomy 24:16
 - **Job 5:4** — Eliphaz on the foolish man: *"His children are far from safety"* —
@@ -123,6 +127,28 @@ Exodus 34:1–28 checked in `raw/bible/Exodus.md` (WEB), 2026-10-24.
 on the children* at 14:18, and at 14:33 the children *bear your prostitution* for forty years,
 though they enter the land and the fathers do not. See [[The People Refuse the Land]] and
 [[Your Little Ones - Numbers 14.31 and Deuteronomy 1.39]].
+
+### A child dies for his father's deed — 2 Samuel 12:14–18 (added 2026-12-09)
+
+**Narrative, not law.** Nathan's sentence pardons David, *You will not die*, and in the next breath names the child:
+*However, because by this deed you have given great occasion to Yahweh's enemies to blaspheme, the child also who is
+born to you will surely die* (2 Samuel 12:13–14). *Yahweh struck the child*, and he died on the seventh day (12:15, 18).
+The reason given is not the child's guilt and not the father's punishment as such, but what the deed did to Yahweh's
+name among his enemies. **The contradiction is flagged, not resolved:** Deuteronomy 24:16 forbids a court to put
+children to death for their fathers, and Ezekiel 18:20 says *The son shall not bear the iniquity of the father*; the
+Decalogue's *visiting the iniquity of the fathers on the children* (Exodus 20:5) is the text closest to what 2 Samuel 12
+narrates. This page's analysis already noted that Deuteronomy 24:16 is addressed to human judges and the visitation
+formula to Yahweh's own acts; 2 Samuel 12 is a case of the second, told without comment. The usual reconciliation, that
+the iniquity travels to children *of those who hate me* who continue in it, cannot cover this case: the child is an
+infant and has done nothing. The text does not offer that reconciliation or any other.
+
+**Deferred, not transferred.** 1 Kings 21:29 has a related pattern: when Ahab humbles himself, the evil pronounced on
+him is moved to his son's days. In 2 Samuel 12 the father's death is removed and the child's is not; in 1 Kings 21 the
+father's evil is postponed to the son. Job's objection, *Let him recompense it to himself* (21:19), applies to both,
+and in David's case the father plainly does *care for his house after him* (21:21): he fasts seven days. That is the
+one point at which the narrative answers Job's second objection. See [[The Death of Bathsheba's Child]] and
+[[Bathsheba's First Son]]. Sources: stored WEB 2 Samuel 12:13–18; Exodus 20:5; Deuteronomy 24:16. WEB 1 Kings 21:27–29
+checked at bible-api.com, 2026-12-09.
 
 ## Significance
 

@@ -193,7 +193,17 @@ then report regret over a past act, as at Genesis 6:6–7. That reading is the u
 [[Saul Rejected over Amalek]] and [[God Does Not Repent - Balaam and the Golden Calf]]. Source: stored WEB Genesis
 6:6–7; Numbers 23:19; 1 Samuel 15:11, 29, 35. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### A sentence not turned — 2 Samuel 12:22
+
+David's *Who knows whether Yahweh will not be gracious to me?* (12:22) is the plea Joel and Nineveh make in the
+language of relenting, *Who knows? He may turn and relent* (Joel 2:14; Jonah 3:9, WEB checked). At Nineveh *God
+relented … and he didn't do it* (Jonah 3:10); here *On the seventh day, the child died* (12:18). The text gives no
+reason for the difference; Nathan's word had already joined the pardon and the child's death in one sentence (12:13–14).
+See [[The Death of Bathsheba's Child]] and [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; relenting asked for in Joel's and Nineveh's words, and not granted.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11, 29, 35; *it grieves me*, *will not … repent*, and *Yahweh grieved*, in one chapter.
 
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:30; a *forever* promise to Eli's house withdrawn: *But now … Far be it from me*.

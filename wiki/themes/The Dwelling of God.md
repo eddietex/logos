@@ -757,7 +757,17 @@ The basket goes *"to the place which Yahweh your God shall choose, to cause his 
 (15). *Māʿôn*, *habitation*, occurs only here in Genesis–Deuteronomy (WLC). The text sets the two side
 by side and does not reconcile them. See [[First Fruits and the Tithe Declaration]]. Source: stored WEB Deuteronomy 26:2, 15.
 
+### *He came into Yahweh's house, and worshiped* — 2 Samuel 12:20
+
+*Wayyāḇōʾ ḇêṯ-YHWH wayyištāḥû* (12:20, WLC). No temple exists; Yahweh has just said *I have not lived in a house …
+but have moved around in a tent* (7:6), and the ark is in *the tent that David had pitched for it* (6:17). In 1 and 2
+Samuel *bêṯ-YHWH* is otherwise the Shiloh sanctuary (1 Samuel 1:7, 24; 3:15). The text does not say what structure
+David entered; the tent is the only one named. He washes and changes his clothes before going in. See
+[[The Death of Bathsheba's Child]] and [[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:20; *Yahweh's house* before the temple; David worships after the child's death.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:2–7, 13; *God's ark dwells within curtains*; *Should you build me a house?*; *a tent and a tabernacle*; *a house for my name*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:17; the ark set *in the middle of the tent that David had pitched for it*, in David's city.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2–11; the ark brought out of Abinadab's house, kept out of David's city, and lodged with Obed-Edom.

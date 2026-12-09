@@ -53,6 +53,15 @@ three months earlier, and it is under a tent David pitched, not in the tabernacl
 next words will be about that difference (7:2, not yet ingested). See [[The Ark Brought to the City of David]] and
 [[The Dwelling of God]]. Source: stored WEB 2 Samuel 6:12–17; 7:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Yahweh's house* in David's city — 2 Samuel 12:20
+
+After the child's death David *came into Yahweh's house, and worshiped. Then he came to his own house* (12:20). The city
+is not named, but the two houses are in it: the tent of 6:17, the only place of worship named in David's city, and the
+house of cedar of 7:2. *Bêṯ-YHWH*, *Yahweh's house*, is used before any temple, after Yahweh's *I have not lived in a
+house* (7:6); in 1 and 2 Samuel it otherwise names the Shiloh sanctuary (1 Samuel 1:7, 24; 3:15, WLC). The text does
+not identify the structure. See [[The Death of Bathsheba's Child]] and [[The Dwelling of God]]. Source: stored WEB
+2 Samuel 6:17; 7:2, 6; 12:20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ### *Daughters of Zion* — Song of Solomon 3:11
 
 **Its first appearance in the wiki's ingested text was in [[Solomon's Wedding Procession]]**, before Samuel was reached. *"Go
@@ -74,6 +83,7 @@ was not fetched.
 
 ## Appears in
 
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:20; *Yahweh's house* and *his own house*, unnamed as Zion.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12, 16–17; *David's city*, into which the ark is
   brought, and set in the tent David pitched.
 - [[Uzzah and the Ark]] — 2 Samuel 6:10; *David's city*, which David will not let the ark enter.
@@ -96,3 +106,5 @@ was not fetched.
 - David refuses to bring the ark into *David's city* after Uzzah's death — 2 Samuel 6:10, [[Uzzah and the Ark]].
 - The ark brought into *David's city* with joy and set in the tent David pitched — 2 Samuel 6:12–17,
   [[The Ark Brought to the City of David]].
+- David worships in *Yahweh's house* after the death of Bathsheba's first son — 2 Samuel 12:20,
+  [[The Death of Bathsheba's Child]].

@@ -45,12 +45,18 @@ lay in his bosom* (12:3), is given the three verbs of Uriah's refusal, *to eat a
 (11:11). Nathan does not decode the poor man. See [[Nathan's Parable]] and
 [[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]].
 
+### *Uriah's wife* — 2 Samuel 12:15
+
+After Nathan leaves, the narrator names the child struck by Yahweh as *the child that Uriah's wife bore to David*
+(*ʾēšeṯ ʾûriyyâ*, 12:15, WLC). Uriah is dead and Bathsheba is David's wife (11:27), but the narrator still gives her his
+name. Nine verses later she is *Bathsheba his wife* (12:24). See [[The Death of Bathsheba's Child]].
+
 ### Ahead (not yet ingested)
 
 Among the thirty-seven mighty men (23:39). In Matthew 1:6 his
 name stands in Jesus' genealogy for Bathsheba's (recalled, not checked).
 
-Sources: stored WEB 2 Samuel 11:1–27; 12:9–10; 23:34, 39; 1 Samuel 26:6; Deuteronomy 23:9–14. Hebrew WLC (OpenScriptures
+Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 15, 24; 23:34, 39; 1 Samuel 26:6; Deuteronomy 23:9–14. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
 ## Timeline / key events
@@ -63,12 +69,14 @@ morphhb), 2026-12-09.
 - His death reported as the answer to the king's anger — 11:21, 24
 - Mourned by his wife — 11:26
 - Named in Nathan's charge: *You have struck Uriah the Hittite with the sword* — 12:9–10
+- His name still on Bathsheba in the verse of the child's sickness: *Uriah's wife* — 12:15
 
 ## Appears in
 - [[David and Bathsheba]] — 2 Samuel 11:3, 6–17, 21, 24, 26; refuses to go down; carries his own death warrant; killed
   at Rabbah.
 - [[Nathan's Parable]] — 2 Samuel 12:9–10; *You have struck Uriah the Hittite with the sword … with the sword of the
   children of Ammon*.
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:15; *the child that Uriah's wife bore to David*.
 
 ## Related people
 - [[Bathsheba]] — his wife (11:3, 26)

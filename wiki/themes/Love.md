@@ -742,8 +742,19 @@ father's sake, offered this time across a border, and refused: the princes call 
 
 Source: stored WEB 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
+### *Yahweh loved him* — 2 Samuel 12:24
+
+*WaYHWH ʾăhēḇô* (12:24, WLC). The books of Samuel are full of human love for David, from Saul (1 Samuel 16:21),
+Jonathan (18:1; 20:17), all Israel and Judah (18:16), and Michal (18:20, 28). This is the only verse in them where
+Yahweh is the subject of *ʾāhaḇ*, and the object is a newborn who has done nothing. The next use of the verb is the next
+chapter's first verse, *Amnon the son of David loved her* (13:1). Nehemiah 13:26 recalls *he was beloved of his God*
+(WEB checked). See [[The Death of Bathsheba's Child]] and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; *Yahweh loved him*; *Jedidiah*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:2; *I will show kindness to Hanun … as his father showed kindness to me*; refused.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 7; *kindness for Jonathan's sake*; *the kindness of God*.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:23, 26; *lovely and pleasant*; *Your love to me was wonderful, passing the love

@@ -345,6 +345,19 @@ your sin. You will not die*; but *the child also who is born to you will surely 
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]], and
 [[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]].
 
+[[The Death of Bathsheba's Child]] (12:15b–25) carries out the first part at once: *Yahweh struck the child that Uriah's
+wife bore to David* (12:15). David begs God for him, fasts, and lies on the ground; *On the seventh day, the child died*
+(12:16–18). Then he rises, washes, anoints himself, changes his clothes, worships in *Yahweh's house*, and eats, and
+tells his bewildered servants why: *Who knows whether Yahweh will not be gracious to me, that the child may live? But now
+he is dead, why should I fast? Can I bring him back again? I will go to him, but he will not return to me* (12:20–23).
+The only fast in Samuel kept before a death is ended by it. *David comforted Bathsheba his wife*, named and called *his
+wife* three verses after *Uriah's wife*, and she bears Solomon: *Yahweh loved him*, the only time in the books Yahweh is
+the subject of *love*, and Nathan is sent to name him *Jedidiah, for Yahweh's sake* (12:24–25). See
+[[Bathsheba's First Son]], [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]],
+[[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]],
+[[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]], and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -385,7 +398,7 @@ merge, or reorder them freely.
 - [x] [[The War with Ammon and Aram]] — 2 Samuel 10:1–19
 - [x] [[David and Bathsheba]] — 2 Samuel 11:1–27
 - [x] [[Nathan's Parable]] — 2 Samuel 12:1–15a
-- [ ] The Death of Bathsheba's Child — 2 Samuel 12:15b–25
+- [x] [[The Death of Bathsheba's Child]] — 2 Samuel 12:15b–25
 - [ ] The Capture of Rabbah — 2 Samuel 12:26–31
 - [ ] Amnon and Tamar — 2 Samuel 13:1–22
 - [ ] Absalom Kills Amnon — 2 Samuel 13:23–39
@@ -484,6 +497,11 @@ merge, or reorder them freely.
 - [[Judgment]] — *the sword will never depart from your house* (12:10–12)
 - [[Guilt and Conscience]] — *I have sinned against Yahweh* (12:13)
 - [[Theft and Restitution]] — *He must restore the lamb fourfold* (12:6)
+- [[Prayer]] — *David begged God for the child* (12:16)
+- [[Hope]] — *Who knows whether Yahweh will not be gracious to me?* (12:22)
+- [[Life and Death]] — *I will go to him, but he will not return to me* (12:23)
+- [[Love]] — *Yahweh loved him* (12:24)
+- [[Names and Naming]] — *Solomon*; *Jedidiah, for Yahweh's sake* (12:24–25)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -528,6 +546,8 @@ merge, or reorder them freely.
 - [[Eliam (father of Bathsheba)]] — named in her identification (11:3)
 - [[Abimelech (son of Gideon)]] and [[The Woman of Thebez]] — cited in Joab's message (11:21)
 - [[Nathan (prophet)]] — sent with the parable of the lamb; *You are the man*; *Yahweh also has put away your sin* (12:1–15a)
+- [[Bathsheba's First Son]] — struck by Yahweh; dies on the seventh day, unnamed (12:15–18)
+- [[Solomon]] — born to Bathsheba; *Yahweh loved him*; named *Jedidiah* through Nathan (12:24–25)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)

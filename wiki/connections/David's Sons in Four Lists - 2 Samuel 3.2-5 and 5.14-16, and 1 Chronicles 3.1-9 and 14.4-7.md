@@ -63,6 +63,15 @@ Jerusalem*; 1 Chronicles 14:3 has *more wives at Jerusalem* and no concubines (W
 **What the lists leave out.** None of them names a daughter except Tamar (1 Chronicles 3:9), and none names the sons of
 the concubines. Michal has no son (2 Samuel 6:23).
 
+### Solomon's birth narrated — 2 Samuel 12:24–25 (added 2026-12-09)
+
+The Jerusalem list put Solomon fourth, with no mother (5:14). His birth is narrated at 12:24, after the death of an
+unnamed first son of Bathsheba (11:27; 12:15–18), whom none of the four lists names or counts. Chronicles' four sons of
+*Bathshua* (1 Chronicles 3:5) put Solomon last of four; 2 Samuel 12 narrates only two births to her, the first son and
+Solomon, and does not say whether Shammua, Shobab, and Nathan were born before or after. Whether the dead child is
+missing from Chronicles' count, or Chronicles orders the sons other than by birth, is not stated and not resolved. See
+[[The Death of Bathsheba's Child]] and [[Bathsheba's First Son]]. Source: stored WEB 2 Samuel 5:14; 11:27; 12:15–25.
+
 ## Significance
 
 2 Samuel splits David's sons into two lists and sets them at two moments: the Hebron sons while Saul's house is still

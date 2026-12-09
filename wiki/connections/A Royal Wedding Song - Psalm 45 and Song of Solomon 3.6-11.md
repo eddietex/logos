@@ -44,7 +44,8 @@ Song does not. The Song's king is named; the psalm's is not.
 
 **"A song of loves."** The psalm's Hebrew heading calls it *šîr yǝḏîḏōṯ* (Hebrew 45:1; Sefaria),
 usually rendered *a song of loves*. *Yǝḏîḏōṯ* comes from the same root as *Jedidiah*, the name given
-to Solomon in 2 Samuel 12:25 (see [[Solomon]]). Readers sometimes connect the two. The psalm does not
+to Solomon in 2 Samuel 12:25 (see [[Solomon]] and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]). Readers sometimes connect the two. The psalm does not
 name its king, and the wiki does not identify him with Solomon.
 
 ## Significance
@@ -58,4 +59,4 @@ this page records only the shared form. It will be revised when Psalm 45 is inge
 
 Sources: Song of Solomon 3:6–11 from the stored WEB. Psalm 45 at bible-api.com, 2026-10-28. Hebrew of
 Song 3:7–8, 11 and Psalm 45:1, 4, 9, 16 (Hebrew numbering) from Sefaria's *Miqra according to the
-Masorah*. 2 Samuel 12:25 is cited from the [[Solomon]] page and not quoted here.
+Masorah*. 2 Samuel 12:25 is now ingested as [[The Death of Bathsheba's Child]] (2026-12-09).

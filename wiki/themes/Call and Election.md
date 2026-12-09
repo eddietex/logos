@@ -437,7 +437,17 @@ reason for passing over Eliab, *Yahweh looks at the heart* (16:7), and none for 
 [[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]]. Source: stored WEB 1 Samuel
 16:6–13. Hebrew WLC (OpenScriptures morphhb), 2026-11-20.
 
+### Loved at birth — 2 Samuel 12:24–25
+
+Solomon is not chosen in this pericope for any task; he is *loved*, at birth, and named through a prophet (12:24–25).
+The text does not yet say he will be king; 7:12–15 promised an heir without naming him. The love has no stated reason,
+as Deuteronomy's election of Israel has none but love itself: *because Yahweh loves you* (Deuteronomy 7:8). It comes in
+the verse after the death of the first son. See [[The Death of Bathsheba's Child]] and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:8; *I took you from the sheep pen, from following the sheep, to be prince over my people*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:21; *Yahweh, who chose me above your father, and above all his house, to appoint me prince*.

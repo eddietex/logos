@@ -904,7 +904,32 @@ and that the child will die (12:13–14). See [[Nathan's Parable]],
 
 Source: stored WEB 2 Samuel 12:1–15a; 1 Samuel 15:24–30; 18:23; 26:16; Exodus 22:1. Hebrew WLC, 2026-12-09.
 
+### *I will go to him* — 2 Samuel 12:15b–25
+
+*Yahweh struck the child that Uriah's wife bore to David* (12:15). David *begged God for the child*, fasted, and lay on
+the ground night after night; the elders of his house could not raise him, and he would not eat with them (12:16–17).
+It is the only fast in 1 and 2 Samuel kept before a death rather than after one or in confession (1 Samuel 7:6; 31:13;
+2 Samuel 1:12, WLC). *On the seventh day, the child died* (12:18). His servants, afraid to tell him, whisper; he reads
+it and asks, and is told *He is dead* (12:18–19). Then he rises from the ground, washes, anoints himself, changes his
+clothes, worships in *Yahweh's house*, and eats (12:20). He answers his servants' question with the reason for both
+halves: *Who knows whether Yahweh will not be gracious to me, that the child may live? But now he is dead, why should I
+fast? Can I bring him back again? I will go to him, but he will not return to me* (12:22–23). Jacob, mourning Joseph,
+refused comfort and said *I will go down to Sheol to my son mourning* (Genesis 37:35); David says *I will go to him* and
+gets up, and then comforts Bathsheba (12:24). He will not get up so readily for Absalom (18:33–19:7, not yet ingested).
+Solomon is born; *Yahweh loved him*, and Nathan is sent to name him *Jedidiah* (12:24–25). The man who sent servants *to comfort* Hanun
+for his father (10:2) and refused bread until sunset for Abner (3:35) here reverses the custom, and the text records his
+reason without judging it. See [[The Death of Bathsheba's Child]],
+[[Bathsheba's First Son]], [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]],
+[[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]], and
+[[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]].
+
+Source: stored WEB 2 Samuel 3:35; 10:2; 12:15–25; 18:33–19:7; 1 Samuel 7:6; 31:13; 2 Samuel 1:12; Genesis 37:35.
+Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 12:15b–25 — fasts and lies on the ground seven days for the sick child; when he dies, rises, washes,
+  worships, and eats: *I will go to him, but he will not return to me*; comforts Bathsheba; Solomon born and named
+  Jedidiah. [[The Death of Bathsheba's Child]]
 - 2 Samuel 12:1–15a — judges Nathan's case of the poor man's lamb and is told *You are the man*; sentenced to the sword
   in his house; confesses *I have sinned against Yahweh*; told *You will not die*, and that the child will die.
   [[Nathan's Parable]]
@@ -1022,7 +1047,6 @@ Source: stored WEB 2 Samuel 12:1–15a; 1 Samuel 15:24–30; 18:23; 26:16; Exodu
 - 1 Samuel 16:1–13 — the youngest of Jesse's sons, keeping the sheep; anointed by Samuel at Bethlehem, and the
   Spirit comes on him *from that day forward*. [[Samuel Anoints David]]
 
-- 2 Samuel 12:24 *(not yet ingested)* — Solomon born to him and Bathsheba.
 - Proverbs 1:1 — named as Solomon's father. [[The Purpose of the Proverbs]]
 - Song of Solomon 4:4 — *"David's tower built for an armory"*, a landmark in a love poem.
   [[You Are All Beautiful]]
@@ -1031,6 +1055,11 @@ Source: stored WEB 2 Samuel 12:1–15a; 1 Samuel 15:24–30; 18:23; 26:16; Exodu
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:15b–25; *begged God for the child*; *Who knows?*; *I will go to him*;
+  *David comforted Bathsheba his wife*.
+- [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]]
+- [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]]
+- [[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]]
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *the man who has done this deserves to die*; *You are the man*; *I have sinned
   against Yahweh*.
 - [[You Are the Man - Parables That Make the Hearer Judge]]
@@ -1128,6 +1157,7 @@ Source: stored WEB 2 Samuel 12:1–15a; 1 Samuel 15:24–30; 18:23; 26:16; Exodu
 
 ## Related people
 - [[Bathsheba]] — Uriah's wife, whom he takes and, after Uriah's death, marries (2 Samuel 11:2–5, 27)
+- [[Bathsheba's First Son]] — his son by Bathsheba, for whom he fasts; dies on the seventh day (12:15–18)
 - [[Uriah the Hittite]] — her husband, one of his soldiers, whose death he arranges (11:6–17)
 - [[Eliam (father of Bathsheba)]] — her father (11:3)
 - [[Hanun (son of Nahash)]] and [[Nahash (king of Ammon)]] — the Ammonite king who shames his envoys, and his father,

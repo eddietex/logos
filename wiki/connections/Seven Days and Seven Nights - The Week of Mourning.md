@@ -15,6 +15,8 @@ tags: [connection]
 - **Genesis 50:3** — the seventy days of Egyptian embalming and mourning that precede it
 - [[The Death of Saul and His Sons]] — **1 Samuel 31:13** — the men of Jabesh Gilead bury Saul's bones under the tamarisk *"and fasted
   seven days"*
+- [[The Death of Bathsheba's Child]] — **2 Samuel 12:16–20** — David fasts and lies on the ground; *On the seventh day,
+  the child died*; then he rises, washes, and eats
 - **Ezekiel 3:15** — *"I sat there overwhelmed among them seven days"*, the prophet among the exiles
   by the river Chebar
 - **Sirach 22:12** — *"Mourning for the dead lasts seven days"*, stated as a rule
@@ -65,6 +67,18 @@ verse is not the length but the silence: **a visitor does not open the conversat
 speaks first** (b. *Moʿed Qatan* 28b), with Job 3:1 read as the mourner opening. On that reading the
 friends keep the whole law of comforting perfectly, and the book's catastrophe begins one verse after
 it releases them.
+
+### Seven days before the death — 2 Samuel 12:16–20 (added 2026-12-09)
+
+**2 Samuel 12 inverts the week.** David fasts and lies on the ground while the child is sick, and *On the seventh day,
+the child died* (12:18). The seven days are the sickness, not the mourning, and they end at the death rather than
+beginning with it. His servants expect the term to start then, and are afraid of what he will do (12:18); instead he
+washes, anoints himself, changes his clothes, and eats (12:20), and when asked gives his reason, *now he is dead, why
+should I fast?* (12:23). Job's friends keep the week over a man who is alive and will live; David keeps it over a child
+who is alive and will die, and stops when the week would normally begin. The text does not say whether the number is
+meant to recall the mourning term; it says only *the seventh day*. See [[The Death of Bathsheba's Child]] and
+[[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]]. Source: stored WEB 2 Samuel
+12:16–23.
 
 ## Significance
 

@@ -31668,3 +31668,58 @@ Sources: 2 Samuel 12:1–15a from stored WEB (`raw/bible/2 Samuel.md`). Comparis
 from the WLC (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`, `Num`, `Deut`, `Judg`, `1Sam`, and `2Sam`, downloaded
 2026-12-09; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the scribal
 explanation of 12:14; the rabbinic fourfold; Psalm 51's heading; the term *juridical parable*; Matthew 21:33–39.
+
+## [2026-12-09] ingest | 2 Samuel 12.15b-25 — The Death of Bathsheba's Child
+
+Unattended run (`/ingest auto`). Created [[The Death of Bathsheba's Child]] (2 Samuel 12:15b–25): *Yahweh struck the
+child that Uriah's wife bore to David*; David begs God for the child, fasts, and lies on the ground; *On the seventh day,
+the child died*; the servants afraid and whispering; David rises, washes, anoints himself, changes his clothes, worships
+in *Yahweh's house*, and eats; *Who knows whether Yahweh will not be gracious to me … I will go to him, but he will not
+return to me*; *David comforted Bathsheba his wife*; Solomon born, *Yahweh loved him*, named *Jedidiah* through Nathan.
+New person page [[Bathsheba's First Son]]. New connections
+[[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]] (phrase),
+[[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]] (verbal-parallel),
+[[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]] (verbal-parallel), and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]] (verbal-parallel). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes and people); people [[David]], [[Bathsheba]], [[Solomon]],
+[[Nathan (prophet)]], [[Uriah the Hittite]] (new sections; *not yet ingested* entries for 12:24–25 replaced); place
+[[Zion]] (*Yahweh's house* section); themes [[Life and Death]], [[Mourning and Lament]], [[Prayer]], [[Judgment]],
+[[Hope]], [[Favor and Grace]], [[Divine Grief and Relenting]], [[The Dwelling of God]], [[Names and Naming]], [[Love]],
+[[Call and Election]] (new sections and key passages); connections
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]] (12:18 now ingested; new section),
+[[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]] (new section, below),
+[[Seven Days and Seven Nights - The Week of Mourning]] (new section),
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]] (new section),
+[[Comforters Who Do Not Comfort]] and [[A Royal Wedding Song - Psalm 45 and Song of Solomon 3.6-11]] (links); passages
+[[Nathan's Parable]], [[David and Bathsheba]], and [[David Takes Jerusalem]] (*not yet ingested* cross-references
+replaced). Also updated `wiki/books/index.md` (22 / 43), People Index A-E (one new row, two revised) and N-Z (three
+revised), `wiki/places/index.md` (one revised), `wiki/themes/index.md` (eleven revised), Connections Index A-C, I-N,
+and T-Z (four new rows) and A-C, D-H, O-S, and T-Z (six revised), and `wiki/index.md`. Frontmatter totals: 555
+passages, 467 people, 653 places, 88 themes, 1075 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 12:15b–25 and title stand; 12:26 returns to Joab at Rabbah and opens the next
+pericope. The unnamed first son gets a page, [[Bathsheba's First Son]], named by his mother because the text names him
+by no one else (*David's son* would not distinguish him, and *Uriah's wife's child* is the narrator's phrase, not a
+name). No page for *the elders of his house* or *David's servants*. *Jedidiah* stays an alias on [[Solomon]]. [[God]]
+is not listed under the passage's people, as with the previous 2 Samuel ingests; the God page does not track 2 Samuel.
+Only [[Zion]] is listed as a place, since *Yahweh's house* and *his own house* are in David's city and Jerusalem is not
+named. The Jeroboam's-son parallel (1 Kings 14) and Ahab's deferred evil (1 Kings 21:29) are cited, not given pages,
+until 1 Kings is ingested.
+
+Contradiction flagged, not resolved: the child's death for his father's deed (12:14–18) against Deuteronomy 24:16 and
+Ezekiel 18:20; added to [[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]], which notes
+that the *of those who hate me* reconciliation cannot cover an infant.
+
+Recorded, not resolved: whether David's fast was repentance or intercession; what *I will go to him* means; *he called*
+(ketiv) or *she called* (qere) Solomon's name; whether Yahweh or David *sent by the hand of Nathan*; what structure
+*Yahweh's house* names before the temple; the child's age and the eighth-day reading; whether the dead child is missing
+from Chronicles' four sons of Bathshua.
+
+Sources: 2 Samuel 12:15b–25 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Deuteronomy, Ruth, 1 and 2 Samuel, Job, Ecclesiastes). Joel 2:12–14, 18–19, Jonah 3:4–5, 9–10,
+Esther 4:14, Nehemiah 13:26, Psalm 41:7, Psalm 127:1–2, 1 Kings 11:1, 14:12–13, 17–18, 21:27–29, and 1 Chronicles 22:9
+checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`,
+`Exod`, `Lev`, `Num`, `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `Job`, and `Eccl`, downloaded 2026-12-09;
+occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the Hebrew of Joel 2:14,
+Jonah 3:9, Nehemiah 13:26, and Psalm 127:2; that *Jedidiah* occurs nowhere else; the proposed meaning of *David*; the
+eighth-day reading; the temple reading of Deuteronomy 33:12.

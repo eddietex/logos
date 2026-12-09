@@ -1253,7 +1253,19 @@ See [[Nathan's Parable]], [[The Sword Will Never Depart - Nathan's Sentence on D
 [[Struck in Secret - Deuteronomy 27.24 and 2 Samuel 12.9-12]]. Source: stored WEB 2 Samuel 7:12–16; 12:9–14. Hebrew
 WLC, 2026-12-09.
 
+### The child struck — 2 Samuel 12:15–18
+
+The first part of Nathan's sentence is carried out at once and by Yahweh himself: *Yahweh struck the child that
+Uriah's wife bore to David* (12:15), and *On the seventh day, the child died* (12:18). The judgment falls on the child for
+the father's deed, with the reason Nathan gave, the occasion for *Yahweh's enemies to blaspheme* (12:14); the tension
+with Deuteronomy 24:16 is recorded on
+[[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]] and not resolved. David's fast
+does not turn the sentence. See [[The Death of Bathsheba's Child]] and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:15–18; *Yahweh struck the child*; the sentence of 12:14 carried out on the seventh day.
 - [[Nathan's Parable]] — 2 Samuel 12:10–14; *the sword will never depart from your house*; *before all Israel, and before the sun*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:16–19; Yahweh has become Saul's *adversary* (*ʿāreḵā*), confirming the
   Amalek sentence and delivering Israel, Saul, and his sons into the Philistines' hand.

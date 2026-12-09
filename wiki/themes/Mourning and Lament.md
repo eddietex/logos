@@ -475,7 +475,21 @@ given, only its end: *When the mourning was past, David sent and took her home t
 [[David and Bathsheba]] and [[Bathsheba]]. Source: stored WEB 2 Samuel 11:26–27; 3:31; Genesis 23:2. Hebrew WLC,
 2026-12-09.
 
+### The fast before the death — 2 Samuel 12:16–23
+
+David fasts, lies on the ground, and refuses bread while the child is sick, and stops when he dies: he rises,
+washes, anoints himself, changes his clothes, worships, and eats (12:16–20). His servants, who know the custom, are
+afraid to tell him (12:18) and then ask what he has done (12:21). Elsewhere in Samuel the fast follows the death:
+Jabesh *fasted seven days* (1 Samuel 31:13); *They mourned, wept, and fasted until evening* for Saul (2 Samuel 1:12);
+David would not eat till sunset for Abner (3:35). His answer makes the fast a plea, not a rite: *Who knows whether
+Yahweh will not be gracious to me?* (12:22). The anointing he resumes is what the woman of Tekoa is told to leave off to
+look like a mourner (14:2, not yet ingested). See [[The Death of Bathsheba's Child]],
+[[Seven Days and Seven Nights - The Week of Mourning]], and
+[[Wash, Anoint, and Change Clothes - Genesis 41.14, Ruth 3.3, and 2 Samuel 12.20]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:16–23; the fast kept while the child lives and broken when he dies; *why should I fast?*
 - [[David and Bathsheba]] — 2 Samuel 11:26–27; Uriah's wife mourns for her husband.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:2–3; *to comfort him concerning his father*; the comforters called spies.
 - [[Joab Murders Abner]] — 2 Samuel 3:31–35; torn clothes and sackcloth commanded; the bier; the lament for Abner; the fast until sunset.

@@ -1095,7 +1095,19 @@ Three sentences of death in ten verses. David's on the rich man, *ben-māweṯ*,
 who pronounced death is spared it, and the child who did nothing is not. See [[Nathan's Parable]]. Source: stored WEB
 2 Samuel 12:5–14. Hebrew WLC, 2026-12-09.
 
+### *While the child was yet alive … now he is dead* — 2 Samuel 12:15b–23
+
+The pericope turns on one line between two states. *While the child was yet alive, we spoke to him* (12:18); *You
+fasted and wept for the child while he was alive, but when the child was dead, you rose up and ate bread* (12:21);
+*While the child was yet alive, I fasted and wept … But now he is dead, why should I fast?* (12:22–23). *Ḥay*, *alive*,
+four times, and the root *mûṯ*, *die*, eight times in six verses (12:18–23, WLC). David's last word on the line is that
+it runs one way: *Can I bring him back again? I will go to him, but he will not return to me* (12:23), where Jacob had
+said *I will go down to Sheol to my son* (Genesis 37:35). The verse does not say what lies past the line. See
+[[The Death of Bathsheba's Child]] and [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]].
+Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:18–23; *while the child was yet alive … now he is dead*; *I will go to him, but he will not return to me*.
 - [[Nathan's Parable]] — 2 Samuel 12:5, 13–14; *deserves to die*; *You will not die*; *the child … will surely die*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:9–10, 16; *my life lingers in me*; the Amalekite's claimed killing judged as one.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 13–15, 19–21; Samuel's death recalled; *ʾĕlōhîm* coming up out of

@@ -227,7 +227,7 @@ long will this people despise me?* (Numbers 14:11) and *these men have despised 
 answers *gam* in 12:13: *Yahweh also has put away your sin … the child also … will surely die*. *Môṯ yāmûṯ* in 1 and 2
 Samuel is otherwise Saul's sentence on Jonathan (*môṯ yāmûṯ*, 1 Samuel 14:39; *môṯ tāmûṯ*, 14:44) and on Ahimelech and
 his father's house (22:16), and the wise woman's *we must die* (*môṯ nāmûṯ*, 2 Samuel 14:14) (WLC). Saul's sentence on
-his son was not carried out; this one will be (12:18, not yet ingested). See [[Life and Death]].
+his son was not carried out; this one will be (12:18; see [[The Death of Bathsheba's Child]]). See [[Life and Death]].
 
 **Nathan departed to his house (12:15a).** *Wayyēleḵ nāṯān ʾel-bêṯô.* The next clause has Yahweh strike the child
 (*wayyiggōp̄*), the verb of Nabal's death, *Yahweh struck Nabal, so that he died* (1 Samuel 25:38), and of David's own
@@ -357,7 +357,7 @@ not remove the sword, the wives, or the child. Chapters 13–18 and 1 Kings 2 wi
 - [[Transgressing the Mouth of Yahweh - Numbers 14 and 1 Samuel 15]] — Saul's *I have sinned*
 - [[Truly We Are Guilty - The Brothers' Confession and the Gap in Genesis 37]] — the verdict forced from the guilty
 - [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]] — the first instalment of 12:10–11
-- 2 Samuel 12:15b–25 *(not yet ingested)* — the child struck and dead; Solomon born
+- [[The Death of Bathsheba's Child]] (2 Samuel 12:15b–25) — the child struck and dead; Solomon born
 - 2 Samuel 13:28–29; 16:21–22; 18:14–15 *(not yet ingested; stored WEB)* — Amnon, the concubines, Absalom
 - 2 Samuel 14:1–20 *(not yet ingested; stored WEB)* — the wise woman of Tekoa's case
 - 2 Samuel 24:10, 17 *(not yet ingested; stored WEB)* — *I have sinned greatly*; *put away … the iniquity*

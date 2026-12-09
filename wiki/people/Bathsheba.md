@@ -42,13 +42,25 @@ lamb *lay in his bosom*, the word Yahweh uses for *your master's wives into your
 with taking her (12:9–10) and says nothing about her conduct. The child she bore is the one whose death is announced
 (12:14). See [[Nathan's Parable]].
 
+### *Bathsheba his wife* — 2 Samuel 12:15b–25
+
+The verse that names the child's sickness still calls her by her first husband: *the child that Uriah's wife bore to
+David* (12:15). Her grief for the child is not narrated; David's fast is. After the child dies, *David comforted
+Bathsheba his wife, and went in to her, and lay with her* (*wayənaḥēm dāwiḏ ʾēṯ baṯ-šeḇaʿ ʾištô*, 12:24, WLC). Her name
+returns for the first time since 11:3, and the narrator calls her *his wife* for the first time; three verses separate
+*Uriah's wife* from *Bathsheba his wife*. The verbs of 11:4 return with the subject changed: there *she came to him, and
+he lay with her*; here *he went in to her, and lay with her*. She bears Solomon. The written text says *he called his
+name Solomon*; the margin reads *she called* (WLC ketiv *wayyiqrāʾ*, qere *wattiqrāʾ*), as Hannah named Samuel (1 Samuel
+1:20). See [[The Death of Bathsheba's Child]], [[Bathsheba's First Son]], and
+[[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]].
+
 ### Ahead (not yet ingested)
 
-Her first son dies (12:15–23); *David comforted Bathsheba his wife*, and she bears Solomon (12:24, stored WEB). In 1 Kings 1–2 she
+In 1 Kings 1–2 she
 secures Solomon's succession with Nathan and sits at Solomon's right hand (1 Kings 2:19, recalled, as quoted on
 [[Solomon]]).
 
-Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 24; Genesis 24:16; Leviticus 15:19–28. Hebrew WLC (OpenScriptures
+Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 15–25; 1 Samuel 1:20; Genesis 24:16; Leviticus 15:19–28. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
 ## Timeline / key events
@@ -58,17 +70,21 @@ morphhb), 2026-12-09.
 - Mourns for Uriah her husband — 11:26
 - Gathered into David's house as his wife; bears a son — 11:27
 - Named in Nathan's charge as *Uriah the Hittite's wife*; her child's death announced — 12:9–10, 14
+- Her first son struck and dead; comforted by David as *his wife*; bears Solomon — 12:15–24
 
 ## Appears in
 - [[David and Bathsheba]] — 2 Samuel 11:2–5, 26–27; seen, taken, *I am with child*; mourns Uriah; becomes David's wife.
 - [[Nathan's Parable]] — 2 Samuel 12:9–10, 14; not named; *his wife*, *Uriah the Hittite's wife*; *the child … born to
   you*.
+- [[The Death of Bathsheba's Child]] — 2 Samuel 12:15, 24; *Uriah's wife*, then *Bathsheba his wife*; comforted; bears
+  Solomon.
 
 ## Related people
 - [[David]] — who takes her, and later marries her (11:4, 27)
 - [[Uriah the Hittite]] — her husband (11:3, 26)
 - [[Eliam (father of Bathsheba)]] — her father (11:3)
 - [[Solomon]] — her son (12:24)
+- [[Bathsheba's First Son]] — her first son by David, who dies on the seventh day (11:27; 12:15–18)
 - [[Nathan (prophet)]] — who names her *Uriah the Hittite's wife* to David (12:10), and later acts with her for Solomon
 - [[Rebekah]] — the other woman *very beautiful to look at* (Genesis 24:16)
 
