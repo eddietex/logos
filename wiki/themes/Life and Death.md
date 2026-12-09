@@ -1144,7 +1144,19 @@ the king: *if Absalom had lived, and all we had died today, then it would have p
 hears that the king would trade them for the one who sought that life (16:11). See [[David Mourns for Absalom]]. Source: stored WEB Genesis 22:13; Exodus
 16:3; 2 Samuel 16:11; 18:33–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *How many are the days of the years of my life?* — 2 Samuel 19:34–37
+
+Barzillai's refusal is the narrative books' one account of old age from inside: at eighty he cannot *discern between good
+and bad*, taste food or drink, or hear *singing men and singing women* (19:35). He asks to go home *that I may die in my
+own city, by the grave of my father and my mother* (19:37). He uses Jacob's words before Pharaoh, *the days of the years
+of my life* (Genesis 47:9). See [[Barzillai and the Quarrel over the King]],
+[[Between Good and Bad - 2 Samuel 19.35, 1 Kings 3.9, and Deuteronomy 1.39]], and
+[[Singing Men and Singing Women - 2 Samuel 19.35, Ecclesiastes 2.8 and 12.1-5, and 2 Chronicles 35.25]]. Source:
+stored WEB Genesis 47:9; 2 Samuel 19:34–37.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:34–37; *I am eighty years old, today*; *that I may die in
+  my own city*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33; 19:5–6; *I wish I had died for you*; *if Absalom had lived, and all we had died today*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:23; Ahithophel sets his house in order and hangs himself.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:14; *we must die, and are like water spilled on the ground*.

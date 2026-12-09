@@ -50,3 +50,16 @@ situation, not as an allusion the narrator intended.
 Sources: Genesis and Ruth from stored WEB in `raw/bible/`. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb) `Gen`, `Exod`, `Lev`, `Num`, `Deut`, `Josh`, `Judg`, `Ruth`, and `1Sam` XML,
 downloaded 2026-11-17; the occurrence counts (lemmas 3557, 7872) cover those nine files only.
+
+### 2 Samuel 19:32–33 now ingested
+
+[[Barzillai and the Quarrel over the King]]. Outside the nine files the page first searched, *kilkēl* is used in
+2 Samuel of Barzillai, who *had provided the king with sustenance* (*kilkal ʾeṯ-hammeleḵ*) *while he stayed at Mahanaim*,
+and of the king's offer in return, *I will sustain you* (*wəḵilkaltî*) *with me in Jerusalem* (19:32–33, WLC 19:33–34).
+Here the direction of the Joseph and Ruth uses is reversed: the old man, *eighty years old*, sustained the king, and he
+refuses to be sustained in his old age. *Bəšîḇāṯô*, *while he stayed* (*šîḇâ*, lemma 7871), is one letter from *śêḇâ*,
+*old age* (7872), the object of the verb in Ruth 4:15; the wiki records the near-homophone and claims no wordplay. The
+verb's next use is the king's for the ten concubines, *provided them with sustenance, but didn't go in to them* (20:3,
+stored WEB; not yet ingested). Other uses in the files now checked: 1 Kings 4:7; 5:7; 17:4, 9; 18:4, 13; 20:27;
+Nehemiah 9:21; Psalm 55:22; 112:5; Proverbs 18:14 (WLC; Psalm 55:22 is WLC 55:23). Source: stored WEB 2 Samuel
+19:32–33; 20:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

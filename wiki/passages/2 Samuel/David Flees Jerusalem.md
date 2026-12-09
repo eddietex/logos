@@ -337,9 +337,13 @@ king who is weeping on the Mount of Olives has, by the time he reaches the top, 
 - [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]] — *ḥesed weʾĕmet*
 - [[Lying with the Father's Concubine - A Claim on the Succession]] — the ten women left
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]] — the sword reaches the king
-- 2 Samuel 16:5, 16–17, 21–22; 17:14, 23; 18:2; 19:35; 20:3; 22:20 *(not yet ingested; stored WEB)* — Bahurim; *Long
-  live the king!*; the concubines; Ahithophel's counsel defeated and his death; Ittai's third; *a burden*; the
-  concubines shut up; *he delighted in me*
+- [[Ziba and Shimei]] (2 Samuel 16:5) — Bahurim
+- [[The Counsel of Ahithophel and Hushai]] (2 Samuel 16:16–17, 21–22; 17:14, 23) — *Long live the king!*; the
+  concubines; Ahithophel's counsel defeated and his death
+- [[The Death of Absalom]] (2 Samuel 18:2) — Ittai's third
+- 2 Samuel 20:3; 22:20 *(not yet ingested; stored WEB)* — the concubines shut up; *he delighted in me*
+- [[Barzillai and the Quarrel over the King]] (2 Samuel 19:35) — *a burden*; see
+  [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]]
 - 1 Kings 2:37; 4:5; 12:20; 15:13 *(not yet ingested; WEB checked)* — Shimei and the Kidron; *the king's friend*;
   *followed the house of David*; Asa at the Kidron
 - 2 Kings 23:4, 6, 12 — Josiah at the Kidron *(WEB 23:6 checked)*

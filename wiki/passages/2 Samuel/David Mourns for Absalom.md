@@ -202,7 +202,7 @@ hanniḵlāmîm bənûsām bammilḥāmâ*. The hithpael of *gānaḇ*, *steal o
 else in the files checked. The book has used the root of Absalom: *Absalom stole the hearts of the men of Israel*
 (*wayəḡannēḇ*, 15:6). The son stole the people; on the day of his death the people who beat him steal into the city as
 if they had lost. In the next chapter Israel will accuse Judah of the same verb, *Why have our brothers the men of Judah
-stolen you away?* (19:41, stored WEB; not yet ingested). See
+stolen you away?* (19:41, [[Barzillai and the Quarrel over the King]]). See
 [[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]]. *Hanniḵlāmîm*, *who are ashamed*, is the word for David's
 envoys sent home from Ammon with half their beards, *the men were greatly ashamed* (*niḵlāmîm*, 10:5).
 

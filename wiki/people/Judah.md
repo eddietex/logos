@@ -481,9 +481,22 @@ After Absalom's death David sends to *the elders of Judah*: *Why are you the las
 You are my brothers. You are my bone and my flesh* (19:11–12). *He bowed the heart of all the men of Judah, even as one
 man*, and they send *Return* (19:14); *Judah came to Gilgal … to bring the king over the Jordan* (19:15). The tribe that
 anointed David first at Hebron (2:4) is the last to bring him back, and then the first, which the other tribes will
-resent (19:41–43, not yet ingested). See [[Shimei and Mephibosheth Meet the King]] and
+resent (19:41–43, [[Barzillai and the Quarrel over the King]]). See [[Shimei and Mephibosheth Meet the King]] and
 [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]]. Source: stored WEB 2 Samuel 2:4; 19:11–16,
 41–43.
+
+### *The king is a close relative to us* — 2 Samuel 19:40–43
+
+*All the people of Judah brought the king over, and also half the people of Israel* (19:40). At Gilgal *all the men of
+Israel* accuse Judah before the king, *Why have our brothers the men of Judah stolen you away?* Judah answers with
+kinship, *Because the king is a close relative to us* (*qārôḇ*, Naomi's word for Boaz, Ruth 2:20), and denies profit,
+*Have we eaten at all at the king's cost? Or has he given us any gift?* Israel claims *ten parts in the king* and says
+its word was *first*. *The words of the men of Judah were fiercer* (*wayyiqeš*, *harder*), and the narrator does not
+report them (19:41–43). The tribe that was *last* (19:11) has come first, and its hard answer leads straight to Sheba's
+*We have no portion in David* (20:1, not yet ingested). See [[Barzillai and the Quarrel over the King]],
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]], and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB Ruth 2:20; 2 Samuel 19:11,
+40–43; 20:1. Hebrew WLC, 2026-12-09.
 
 ## Timeline / key events
 
@@ -525,9 +538,13 @@ resent (19:41–43, not yet ingested). See [[Shimei and Mephibosheth Meet the Ki
 - 2 Samuel 2:10–11 — *The house of Judah followed David*, seven years and six months, while Israel has Ishbosheth. [[Ishbosheth Made King over Israel]]
 - 2 Samuel 5:5 — David reigns over Judah in Hebron, then *over all Israel and Judah* in Jerusalem. [[David King over All Israel]]
 - 2 Samuel 19:11–16 — asked why it is *last*; bowed *as one man*; comes to Gilgal to bring the king over the Jordan. [[Shimei and Mephibosheth Meet the King]]
+- 2 Samuel 19:40–43 — brings the king over to Gilgal; *the king is a close relative to us*; answers Israel's *ten parts*
+  with *fiercer* words. [[Barzillai and the Quarrel over the King]]
 
 ## Appears in
 
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:40–43; *all the people of Judah brought the king over*;
+  *the king is a close relative to us*; *the words of the men of Judah were fiercer*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11–16; *the elders of Judah*; *You are my bone and my flesh*; *Judah came to Gilgal*.
 - [[David King over All Israel]] — 2 Samuel 5:5; *over Judah seven years and six months*; *over all Israel and Judah*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:10–11; *the house of Judah followed David*.

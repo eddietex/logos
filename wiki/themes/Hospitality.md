@@ -338,7 +338,18 @@ it ends in an estate (16:4). See [[Ziba and Shimei]] and
 [[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]]. Source: stored WEB 1 Samuel
 25:18; 2 Samuel 16:1–4.
 
+### *I will sustain you with me in Jerusalem* — 2 Samuel 19:31–39
+
+The host offers to become the guest. [[Barzillai (the Gileadite)]] *had provided the king with sustenance while he stayed
+at Mahanaim* (19:32), and the king offers to *sustain* him in return (*kilkēl*, both verbs, 19:32–33). He refuses: he
+cannot taste what he eats or hear the singers, calls what he did *a little*, and will not take *such a reward* (19:35–36).
+The return passes to [[Chimham]], and through David's last charge to *the sons of Barzillai* at Solomon's table (1 Kings
+2:7, not yet ingested). See [[Barzillai and the Quarrel over the King]] and
+[[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]]. Source: stored WEB 2 Samuel 17:27–29; 19:31–39.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
+  refused, and passed to Chimham.
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; beds, vessels, and food for the king and his people, unasked.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–2; provisions for the king in flight.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–29; the shearing feast; *lest we be burdensome to you*; the guest killed

@@ -35,7 +35,7 @@ camp in Gilead. The town that had been Ishbosheth's seat (2:8) receives the king
 *God's army* (Genesis 32:2) shelters a father fleeing his son. Here [[Shobi]] of Rabbah, [[Machir (son of Ammiel)]] of
 Lo Debar, and [[Barzillai (the Gileadite)]] of Rogelim bring beds, vessels, and food, *for they said, "The people are
 hungry, and weary, and thirsty in the wilderness"* (17:27–29). Barzillai will be remembered as the man who *provided the
-king with sustenance while he stayed at Mahanaim* (19:32, stored WEB; not yet ingested). Israel's camp is pitched in the
+king with sustenance while he stayed at Mahanaim* (19:32; see [[Barzillai and the Quarrel over the King]]). Israel's camp is pitched in the
 same country (*wayyiḥan*, *encamped*, 17:26), so that there are two camps in Gilead; the text makes no play on the
 name, and the wiki claims none. See [[David at Mahanaim]] and the reading recorded under *Two camps* below. Source:
 stored WEB Genesis 32:2; 2 Samuel 2:8; 17:24–29; 19:32. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
@@ -91,6 +91,8 @@ assertion of deliberate allusion. See [[The Dance of Mahanaim - Genesis 32.1-2 a
 Source: stored WEB Song of Solomon 6:11–7:9.
 
 ## Appears in
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32; *He had provided the king with sustenance while he
+  stayed at Mahanaim*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:24–19:8; the two gates, the roof, the room over the gate; *the king is
   sitting in the gate*.
 - [[The Death of Absalom]] — 2 Samuel 18:3–4; *the city*, at whose gate the king stands as the army goes out.
@@ -129,3 +131,5 @@ Source: stored WEB Song of Solomon 6:11–7:9.
   2 Samuel 18:19–19:8, [[David Mourns for Absalom]]
 - David musters the army in three parts and stands beside the gate as it goes out against Absalom — 2 Samuel 18:1–5,
   [[The Death of Absalom]]
+- Remembered as the place where Barzillai sustained the king — 2 Samuel 19:32,
+  [[Barzillai and the Quarrel over the King]]

@@ -287,7 +287,7 @@ reconciliation is the beginning of the revolt. See
 - [[Absalom's Conspiracy]] (2 Samuel 15:1–6, 8) — the chariot; *kissed him*; *Absalom stole the hearts*; *your servant
   vowed a vow while I stayed at Geshur*
 - [[The Death of Absalom]] (2 Samuel 18:9, 18) — *his head caught hold of the oak*; *I have no son*
-- 2 Samuel 19:39 *(not yet ingested; stored WEB)* — *the king kissed Barzillai*
+- [[Barzillai and the Quarrel over the King]] (2 Samuel 19:39) — *the king kissed Barzillai*
 - 1 Kings 15:2; 2 Chronicles 11:20–21; 13:2 *(not yet ingested; WEB checked)* — Maacah *the daughter of Abishalom*
 - Ezekiel 5:1–2 *(not yet ingested; WEB checked)* — the hair weighed and divided
 - Jeremiah 28:3, 11 *(not yet ingested; WEB checked)* — *Within two full years*

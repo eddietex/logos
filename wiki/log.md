@@ -32518,3 +32518,64 @@ stored WEB as cited on the pages (Genesis, Exodus, Leviticus, Joshua, 1 and 2 Sa
 checked, and marked so on the pages: the alternative readings of 19:18 and 19:25; *house of Joseph* as a northern term
 elsewhere; Strong's derivation of *rəmiyyâ*; the Greek of Romans 4:8; the traditional pairing of 2 Samuel 19:29–30 with
 1 Kings 3.
+
+## [2026-12-09] ingest | 2 Samuel 19.31-43 — Barzillai and the Quarrel over the King
+
+Unattended run (`/ingest auto`). Barzillai the Gileadite, *a very aged man, even eighty years old*, who *had provided the
+king with sustenance while he stayed at Mahanaim*, comes down from Rogelim to see the king over the Jordan. David offers
+*I will sustain you with me in Jerusalem*; Barzillai declines, *Can I discern between good and bad? Can your servant
+taste what I eat or what I drink? Can I hear the voice of singing men and singing women any more? Why then should your
+servant be a burden to my lord the king?*, asks to *die in my own city, by the grave of my father and my mother*, and
+sends *your servant Chimham*; the king kisses and blesses him. At Gilgal the men of Israel accuse Judah, *Why have our
+brothers the men of Judah stolen you away?*; Judah, *the king is a close relative to us*; Israel, *We have ten parts in
+the king … Why then did you despise us?*; *the words of the men of Judah were fiercer*. New passage
+[[Barzillai and the Quarrel over the King]]; new person [[Chimham]]; new connections
+[[Between Good and Bad - 2 Samuel 19.35, 1 Kings 3.9, and Deuteronomy 1.39]] (verbal parallel),
+[[Singing Men and Singing Women - 2 Samuel 19.35, Ecclesiastes 2.8 and 12.1-5, and 2 Chronicles 35.25]] (verbal
+parallel), [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]] (verbal parallel), and
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]] (parallel). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes, people, and places); people [[Barzillai (the Gileadite)]] (new section; *Ahead*
+section trimmed to 1 Kings 2:7), [[David]], [[Judah]] (new sections, timeline, appearances), [[Hushai]] (related
+people); places [[Rogelim]], [[Mahanaim]], [[The Jordan]], [[Gilgal]], [[Jerusalem]] (forward markers replaced,
+appearance and event lines); themes [[Hospitality]], [[Life and Death]], [[Joy and Enjoyment]],
+[[Burial and the Grave]], [[Blessing]], [[Brotherhood]], [[Strife and Peacemaking]], and [[Kingship and Empire]] (new
+sections); connections [[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]],
+[[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]], and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]] (a *now ingested* section appended to each), and
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]] (forward marker replaced). Forward markers to
+19:31–43 also replaced with the passage link in [[Absalom's Conspiracy]], [[Absalom Returns to the King]],
+[[David Mourns for Absalom]], [[David Flees Jerusalem]], and [[Shimei and Mephibosheth Meet the King]]; in
+[[David Flees Jerusalem]] the stale *not yet ingested* line for 16:5–18:2 was split into links to the passages now
+ingested. Indexes: [[books/index|Books]] (36 / 43), the people subindex rows of Barzillai, David, and Judah and the new
+Chimham row, the place rows of the five places above, the theme rows of the eight themes above, the four new connection
+rows and the five revised connection rows, and [[index|Wiki Index]] counts (569 passages, 486 people, 1122 connections).
+
+Judgment calls: the boundary 19:31–43 stands as planned; 20:1 opens Sheba's revolt with a new actor, though the quarrel
+is its cause. Title as planned; no other book has a passage by that name. [[Chimham]] gets a page (named three times, sent
+in Barzillai's place, and recurring as *Geruth Chimham* in Jeremiah 41:17); the text does not call him Barzillai's son, and
+every page that mentions it records the usual reading as an inference from *the sons of Barzillai* (1 Kings 2:7). No page
+for *the men of Israel* as a group, following the previous ingests; they are carried on [[Judah]]'s page and in the
+connection. Sheba the son of Bichri is named in the passage text unlinked; his page is left for 20:1–26. Lexical links
+recorded with no allusion claimed: *bên ṭôḇ ləraʿ* only here and 1 Kings 3:9 in the files checked, with *hayyôm* and
+*yāḏaʿ* shared with Deuteronomy 1:39; *šārîm wəšārôṯ* only here, Ecclesiastes 2:8, and 2 Chronicles 35:25; *maśśāʾ*
+in 2 Samuel only 15:33 and 19:35, both with *ʿāḇar*; *kilkēl* here, 20:3, and in the Joseph and Ruth uses, with *šîḇâ* /
+*śêḇâ* recorded as a near-homophone, not wordplay; *gānaḇ* a third time in the revolt (15:6; 19:3, 41); *qālal* hiphil
+(*despise*, 19:43) as the root of Shimei's curse; *rīʾšôn*, *first*, against Judah's *last* (19:11, 20, 43); *qāšâ*
+(19:43) with Genesis 49:7 and 1 Kings 12:4, 13; *yāḏôṯ* as shares with Genesis 43:34 and 47:24; six kisses in 1 and
+2 Samuel, this the only one followed by a blessing; *ʿāḇar* eleven times in the pericope. Corrected while drafting: the
+WEB of 1 Samuel 24:17 is *you have done good to me*, of 1 Kings 12:4 *made our yoke difficult*, and of 2 Samuel 15:32
+*coat*, and the pages quote those.
+
+No contradiction between pages found. Left open and recorded both ways: whether *ten parts* counts Benjamin with Israel
+(Shimei's thousand crossed with Judah, 19:16–17; Sheba is a Benjamite, 20:1), and how the later division counts the
+tribes (*ten tribes* and *one tribe*, 1 Kings 11:31–32; *Judah and … Benjamin*, 12:21).
+
+Sources: 2 Samuel 19:31–43 from stored WEB (`raw/bible/2 Samuel.md`); WLC numbers these verses 19:32–44. Comparisons
+from stored WEB as cited on the pages (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Ruth, 1 and 2 Samuel,
+Ecclesiastes). 1 Kings 2:7; 3:9; 11:31–32; 12:4, 13, 16; Jeremiah 41:17; 2 Chronicles 35:25; Psalm 90:10 checked at
+bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`
+through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, `Hos`, `Amos`, `Nah`,
+and `Zeph`; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: Isaiah 7:16;
+Numbers 18:20 and Deuteronomy 10:9 for *portion* and *inheritance*; the traditional reading of Ecclesiastes 12:3's
+*grinders*; *barzel* behind Barzillai's name.

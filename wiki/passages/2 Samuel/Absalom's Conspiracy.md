@@ -321,7 +321,7 @@ grew. See [[The Sword Will Never Depart - Nathan's Sentence on David's House]].
 - [[The Death of Absalom]] (2 Samuel 18:4–5, 14) — the king *beside the gate*; *Deal gently … with the young man*; the
   darts in *the heart of Absalom*
 - [[David Mourns for Absalom]] (2 Samuel 18:33; 19:3) — *My son Absalom!*; *steal away*
-- 2 Samuel 19:41 *(not yet ingested; stored WEB)* — *stolen you away*
+- [[Barzillai and the Quarrel over the King]] (2 Samuel 19:41) — *stolen you away*
 - 2 Samuel 23:34 *(not yet ingested; stored WEB)* — *Eliam the son of Ahithophel the Gilonite*
 - 1 Kings 1:5–6, 9, 11, 34, 39, 41, 49 *(not yet ingested; WEB checked)* — Adonijah's chariots, runners, sacrifice, and
   guests; Solomon's horn

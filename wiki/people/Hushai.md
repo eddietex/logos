@@ -76,6 +76,8 @@ Source: stored WEB 1 Samuel 16:10; 2 Samuel 6:21; 15:13, 34; 16:16–19; 17:5–
 - [[Zadok (son of Ahitub)]] and [[Abiathar]] — to whom he is to report (15:35)
 - [[Ahimaaz (son of Zadok)]] and [[Jonathan (son of Abiathar)]] — who will carry his word (15:36)
 - [[Archites]] — his clan (15:32)
+- [[Barzillai (the Gileadite)]] — the other man who does not go with the king, and the other *burden* (2 Samuel
+  19:35); see [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]]
 
 ## Themes associated
 - [[Wisdom]]

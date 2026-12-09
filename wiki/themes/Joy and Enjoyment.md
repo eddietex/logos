@@ -364,7 +364,18 @@ men of Israel rejoiced greatly* (11:15) (WLC). Chapter 17 does not record that j
 (18:6) and Saul's anger at it (18:8). See [[Jonathan Speaks for David]]. Source: stored WEB 1 Samuel 11:15; 17:52;
 18:6–8; 19:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *Can your servant taste what I eat or what I drink?* — 2 Samuel 19:35
+
+What age takes from Barzillai is enjoyment: taste, drink, and *the voice of singing men and singing women*. The pair
+*šārîm wəšārôṯ* is the Preacher's *male and female singers*, among the pleasures he tested and called vanity
+(Ecclesiastes 2:8–11); the Preacher's close describes the same losses, *the daughters of music shall be brought low*
+(12:4). See [[Barzillai and the Quarrel over the King]] and
+[[Singing Men and Singing Women - 2 Samuel 19.35, Ecclesiastes 2.8 and 12.1-5, and 2 Chronicles 35.25]]. Source:
+stored WEB 2 Samuel 19:35; Ecclesiastes 2:8–11; 12:4.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:35; *Can your servant taste what I eat or what I drink? Can
+  I hear the voice of singing men and singing women any more?*
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12; *brought up God's ark … into David's city with joy*.
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *You saw it, and rejoiced*, Saul's joy at Elah made evidence.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:9, 15; Jabesh glad; Saul and all Israel *rejoiced greatly* at Gilgal.

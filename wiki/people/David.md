@@ -1167,7 +1167,24 @@ ruling that is not a verdict: *Why do you speak any more of your matters? I say,
 
 Source: stored WEB 1 Samuel 11:13; 2 Samuel 5:1; 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *I will sustain you with me in Jerusalem* — 2 Samuel 19:31–43
+
+At the river he offers [[Barzillai (the Gileadite)]], who fed him at Mahanaim, the same sustenance in return, *Come over
+with me, and I will sustain you* (19:33), and is refused by an old man who cannot taste or hear and will not be *a
+burden to my lord the king* (19:35). He takes [[Chimham]] in Barzillai's place on Barzillai's terms, *that which shall
+seem good to you. Whatever you request of me, that I will do for you* (19:38), and kisses and blesses the old man
+(19:39). At [[Gilgal]] the men of Israel and the men of Judah quarrel over him in his presence, *Why have our brothers
+the men of Judah stolen you away?* … *We have ten parts in the king* (19:41–43); he says nothing, and the narrator gives
+Judah the harder words. His own appeal to Judah as *my bone and my flesh* (19:12) has brought him back and set the two
+halves of the kingdom against each other. See [[Barzillai and the Quarrel over the King]],
+[[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]], and
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]].
+
+Source: stored WEB 2 Samuel 19:12, 31–43. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
+  Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
 - 2 Samuel 19:9–30 — asks Judah why it is *last*; offers Amasa the army *instead of Joab*; comes to the Jordan; spares
   Shimei on oath, *Shall any man be put to death today in Israel?*; divides Mephibosheth's land with Ziba. [[Shimei and Mephibosheth Meet the King]]
 - 2 Samuel 18:19–19:8 — waits between the gates for the runners; *Is it well with the young man Absalom?*; weeps in the
@@ -1324,6 +1341,8 @@ Source: stored WEB 1 Samuel 11:13; 2 Samuel 5:1; 19:9–30. Hebrew WLC (OpenScri
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:33–43; *I will sustain you with me in Jerusalem*; *Whatever
+  you request of me, that I will do for you*; *ten parts in the king*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11–30; *You are my bone and my flesh*; *don't I know that I am king over Israel today?*;
   *You will not die*; *you and Ziba divide the land*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:24–33; 19:1–8; between the two gates; *He is a good man, and comes with
@@ -1526,6 +1545,9 @@ Source: stored WEB 1 Samuel 11:13; 2 Samuel 5:1; 19:9–30. Hebrew WLC (OpenScri
 - [[Mephibosheth (son of Jonathan)]] — Jonathan's son, whom he seats at his table (2 Samuel 9:1–13)
 - [[Ziba]] — Saul's servant, whom he sets over Saul's land for Mephibosheth (2 Samuel 9:2–11)
 - [[The Woman of Tekoa]] — the wise woman who pleads Joab's case for Absalom (14:2–20)
+- [[Barzillai (the Gileadite)]] — who sustained him at Mahanaim and would not be sustained in return (2 Samuel 17:27–29;
+  19:31–39)
+- [[Chimham]] — taken over the Jordan in Barzillai's place (19:37–40)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise; borders, tribute, and a court

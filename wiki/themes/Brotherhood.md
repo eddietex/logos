@@ -547,7 +547,17 @@ David appeals to Judah by kinship: *You are my brothers. You are my bone and my 
 back the king?* (19:12). The appeal is to one tribe against the others, and the others will answer it (19:41–43, not yet
 ingested). See [[Shimei and Mephibosheth Meet the King]] and [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]]. Source: stored WEB 2 Samuel 19:9–30.
 
+### *Our brothers the men of Judah* — 2 Samuel 19:41–43
+
+The kinship David claimed with Judah (19:12) is answered by the other tribes. *Why have our brothers* (*ʾaḥênû*) *the men
+of Judah stolen you away?* Judah replies that *the king is a close relative to us*, and Israel that it has *ten parts in
+the king*. Brothers dispute a share, and *the words of the men of Judah were fiercer* (19:41–43). See
+[[Barzillai and the Quarrel over the King]] and [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]].
+Source: stored WEB 2 Samuel 19:12, 41–43.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
+  relative to us*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:12–13; *You are my brothers. You are my bone and my flesh*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:6–7; *two sons … fought together in the field*; *for the life of his brother*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *Amnon my brother*; the full brother kills the half-brother; *all the

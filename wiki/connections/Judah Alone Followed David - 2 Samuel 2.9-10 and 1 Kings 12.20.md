@@ -53,3 +53,11 @@ Sources: stored WEB Exodus 23:2; 1 Samuel 12:14; 2 Samuel 2:8–10; 5:1–3; 15:
 bible-api.com (`translation=web`), 2026-11-30; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked
 2026-11-30; occurrence claims cover those files only.
+
+### 2 Samuel 19:40–20:2 now ingested in part
+
+[[Barzillai and the Quarrel over the King]]. Between the two divisions comes a third near one. *All the people of Judah
+brought the king over, and also half the people of Israel* (19:40); the men of Israel complain, Judah answers *harder*
+(19:41–43), and in the next verse *all the men of Israel went up from following David* (*mēʾaḥărê dāwiḏ*), *but the men
+of Judah joined with their king* (20:2, stored WEB; not yet ingested). The *after David* of 2:10 returns, turned around.
+See [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB 2 Samuel 19:40–43; 20:1–2.

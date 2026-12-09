@@ -427,6 +427,8 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 
 ## Appears in
 
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–41; the king's crossing, *ʿāḇar* eleven times;
+  Barzillai sees him over and turns back; Israel says Judah *brought the king … over the Jordan*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:15–18; *the king returned, and came to the Jordan*; Shimei and Ziba go *through the Jordan*;
   Shimei falls before the king *when he had come over the Jordan*.
 - [[David at Mahanaim]] — 2 Samuel 17:24; *Absalom passed over the Jordan, he and all the men of Israel with him*.
@@ -552,3 +554,5 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 - David and all his people cross by night, not one lacking — 2 Samuel 17:22, [[The Counsel of Ahithophel and Hushai]]
 - David returns to it from Mahanaim; Judah comes to bring him over; Shimei and Ziba cross to meet him, and Shimei is sworn
   his life — 2 Samuel 19:15–23, [[Shimei and Mephibosheth Meet the King]]
+- The king crosses back with all the people; Barzillai, eighty, goes over with him and turns back; Chimham goes on with
+  the king — 2 Samuel 19:31–41, [[Barzillai and the Quarrel over the King]]

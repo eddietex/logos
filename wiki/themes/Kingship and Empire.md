@@ -1182,7 +1182,18 @@ office to pardon, *don't I know that I am king over Israel today?* (19:22), and 
 *you and Ziba divide the land* (19:29). See [[Shimei and Mephibosheth Meet the King]] and
 [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:9–30.
 
+### *We have ten parts in the king* — 2 Samuel 19:41–43
+
+The tribes speak of the king as a holding. Israel claims *ten parts* (*ʿeśer yāḏôṯ*, *ten hands*, the word for shares at
+Joseph's table, Genesis 43:34) *in the king*, *and also in David I am more than you*; Judah claims him as *a close
+relative*. The count is the one Ahijah gives Jeroboam, *ten tribes* (1 Kings 11:31), and the quarrel runs in the order of
+the later division: grievance, a hard answer, and *no portion in David* (20:1; 1 Kings 12:13–16). See
+[[Barzillai and the Quarrel over the King]] and [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]].
+Source: stored WEB Genesis 43:34; 2 Samuel 19:41–43; 20:1. WEB 1 Kings 11:31; 12:13–16 checked, 2026-12-09.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *We have ten parts in the king*; *bringing back our
+  king*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–30; *bringing the king back*; *don't I know that I am king over Israel today?*; *you and Ziba divide the land*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:24; 19:5–8; the king between the gates; *speak to comfort your servants*; *the king is sitting in the gate*.
 - [[The Death of Absalom]] — 2 Samuel 18:1–5; *you are worth ten thousand of us*; the king at the gate; *Deal gently for my sake with the young man*.

@@ -707,7 +707,17 @@ gives, as David *blessed the people in the name of Yahweh of Armies* after the a
 on the way to the murder of his firstborn by the son he blesses. The narrator does not comment. See
 [[Absalom Kills Amnon]]. Source: stored WEB 2 Samuel 6:18; 13:25; Hebrew WLC, 2026-12-09.
 
+### *The king kissed Barzillai, and blessed him* — 2 Samuel 19:39
+
+The king's parting blessing on the old man who will not come to Jerusalem. Of the six kisses in 1 and 2 Samuel (1 Samuel
+10:1; 20:41; 2 Samuel 14:33; 15:5; 19:39; 20:9), it is the only one followed by a blessing. Earlier in the book the king himself declined an invitation the same way:
+pressed by Absalom to come to the sheep-shearing, he said *let us not all go, lest we be burdensome to you*, and *he would
+not go, but blessed him* (13:25). Now the king invites, the guest declines so as not to be *a burden*, and the king
+blesses him again. See [[Barzillai and the Quarrel over the King]]. Source: stored WEB 1 Samuel 10:1; 20:41; 2 Samuel 13:25;
+14:33; 15:5; 19:39; 20:9.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
 
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:29; *let it please you to bless the house of your servant*; *bless* three times; Chronicles has it already blessed.

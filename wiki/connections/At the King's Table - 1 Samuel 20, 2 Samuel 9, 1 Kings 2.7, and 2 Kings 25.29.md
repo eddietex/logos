@@ -84,3 +84,12 @@ Abiathar and spares him. The table is his evidence that he owes the king everyth
 claim: *What right therefore have I yet that I should cry any more to the king?* The grant of 9:7, *all the land of
 Saul*, is halved two verses later (19:29). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 9:7; 19:28–29. WEB 1 Kings 2:26 checked
 at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+
+### 2 Samuel 19:33–38 now ingested
+
+[[Barzillai and the Quarrel over the King]]. The king offers Barzillai the table before 1 Kings 2:7 commends his sons to
+it: *Come over with me, and I will sustain you with me in Jerusalem* (19:33). Barzillai refuses it for himself, since he
+can no longer *taste what I eat or what I drink* (19:35), and sends [[Chimham]] instead, to whom the king promises
+*that which shall seem good to you* (19:38). The *sons of Barzillai* at Solomon's table (1 Kings 2:7) are the fulfilment
+of an offer made here and declined. Source: stored WEB 2 Samuel 19:33–38. WEB 1 Kings 2:7 checked at bible-api.com,
+2026-12-09.

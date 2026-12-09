@@ -540,10 +540,20 @@ Absalom* (15:13, stored WEB). See [[Absalom's Conspiracy]] and
 After Absalom's death *all the people were at strife* (*nāḏôn*, *disputing*) *throughout all the tribes of Israel* over
 whether to bring the king back (19:9). David settles two quarrels at the river without a judgment: Shimei is spared on
 oath, and Ziba and Mephibosheth divide the land (19:23, 29). Mephibosheth ends it with *the king has come in peace*
-(*bəšālôm*, 19:30). The strife between Judah and Israel that follows (19:41–43, not yet ingested) is not settled. See
+(*bəšālôm*, 19:30). The strife between Judah and Israel that follows (19:41–43, [[Barzillai and the Quarrel over the King]]) is not settled. See
 [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30.
 
+### *The words of the men of Judah were fiercer* — 2 Samuel 19:41–43
+
+The strife over bringing the king back (19:9) ends in a quarrel at Gilgal over who brought him. Israel accuses Judah of
+theft, *stolen you away*, and of contempt, *Why then did you despise us?*; Judah answers with kinship and denies profit.
+The narrator closes on *harder* words (*wayyiqeš*) that he does not quote, and the next verse is Sheba's trumpet (20:1,
+not yet ingested). Nobody makes peace. See [[Barzillai and the Quarrel over the King]] and
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB 2 Samuel 19:9, 41–43; 20:1.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
+  of Judah were fiercer*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9, 30; *at strife throughout all the tribes*; *come in peace to his own house*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:9; *Go in peace*, to the son on his way to be proclaimed king.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; the reconciliation that opens the revolt.

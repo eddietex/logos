@@ -17,7 +17,7 @@ tags: [connection]
   after Absalom."* The theft reported as done.
 - [[David Mourns for Absalom]] — **2 Samuel 19:3** — *The people sneaked into the city that day, as people who are
   ashamed steal away when they flee in battle.* Stored WEB.
-- **2 Samuel 19:41** *(not yet ingested; stored WEB)* — *Why have our brothers the men of Judah stolen you away?*
+- [[Barzillai and the Quarrel over the King]] — **2 Samuel 19:41** — *Why have our brothers the men of Judah stolen you away?*
 
 ## Analysis
 
@@ -68,3 +68,12 @@ foolishness* (*sakkel*, 15:31). See [[David Flees Jerusalem]] and
 bammilḥāmâ* (WLC 19:4). The hithpael, *steal oneself*, occurs twice in this verse and nowhere else in the files checked.
 The army that won steals into Mahanaim the way a beaten army slinks home, because the king is weeping for the man who stole
 Israel's hearts. Source: stored WEB 2 Samuel 15:6; 19:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 19:41 now ingested
+
+[[Barzillai and the Quarrel over the King]]. *Maddûaʿ gənāḇûḵā ʾaḥênû ʾîš yəhûḏâ*, *Why have our brothers the men of
+Judah stolen you away?* (WLC 19:42). The third use of *gānaḇ* in the revolt and its end: Absalom stole Israel's hearts
+(15:6), the victorious army stole into Mahanaim (19:3), and now Judah is said to have stolen the king. Laban's complaint
+was that Jacob *carried away my daughters like captives of the sword* and stole away (Genesis 31:26); Israel's is that
+Judah has carried the king off. Judah's answer, *Have we eaten at all at the king's cost?*, denies the profit a thief
+would take. Source: stored WEB Genesis 31:26; 2 Samuel 15:6; 19:3, 41–42. Hebrew WLC, 2026-12-09.

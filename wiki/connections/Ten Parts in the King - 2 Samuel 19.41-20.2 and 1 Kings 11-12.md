@@ -1,0 +1,62 @@
+---
+type: connection
+subtype: parallel
+tags: [connection]
+---
+# Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12
+
+## Passages involved
+
+- [[Barzillai and the Quarrel over the King]] — **2 Samuel 19:41–43** — *We have ten parts in the king, and we have also
+  more claim to David than you.* … *The words of the men of Judah were fiercer than the words of the men of Israel.*
+- **2 Samuel 20:1–2** *(not yet ingested; stored WEB)* — *We have no portion in David, neither have we inheritance in the
+  son of Jesse. Every man to his tents, Israel!*
+- **1 Kings 11:31** *(not yet ingested; WEB checked at bible-api.com)* — *Take ten pieces; for … I will give ten tribes to
+  you.*
+- **1 Kings 12:4, 13, 16** *(not yet ingested; WEB checked)* — *Your father made our yoke difficult*; *The king answered the
+  people roughly*; *What portion have we in David? We don't have an inheritance in the son of Jesse. To your tents,
+  Israel!*
+
+## Analysis
+
+**Two quarrels, one sequence.** The kingdom nearly divides at the Jordan when David comes home, and divides at Shechem
+when Rehoboam goes to be made king. The steps are the same (WLC):
+
+| | 2 Samuel 19:41–20:2 | 1 Kings 11:31; 12:4–16 |
+|---|---|---|
+| the count | *ʿeśer yāḏôṯ lî bammeleḵ*, *ten parts in the king* | *ʿăśārâ qərāʿîm*, *ten pieces*; *ʿăśārâ haššəḇāṭîm*, *ten tribes* |
+| the grievance | *Why did you despise us* (*hĕqillōṯanî*)? | *Your father made our yoke difficult* (*hiqšâ*); *make … lighter* (*hāqēl*) |
+| the hard answer | *the words of the men of Judah were harder* (*wayyiqeš*) | *the king answered the people roughly* (*qāšâ*) |
+| the cry | *ʾên-lānû ḥēleq bəḏāwiḏ wəlōʾ naḥălâ-lānû bəḇen-yišay ʾîš ləʾōhālāyw yiśrāʾēl* | *mah-lānû ḥēleq bəḏāwiḏ wəlōʾ-naḥălâ bəḇen-yišay ləʾōhāleyḵā yiśrāʾēl* |
+| who stays | *the men of Judah joined with their king* | *no one … except for the tribe of Judah only* (12:20) |
+
+**Light and heavy.** Two roots carry both quarrels. *Qālal*, *to be light*: Israel says Judah *made light of* it (2 Samuel
+19:43), and asks Rehoboam to *make lighter* the yoke (*hāqēl*, 1 Kings 12:4, 9, 10, WLC).
+*Qāšâ*, *to be hard*: Judah's words *were harder*, and Rehoboam answers *hard*. In the files checked, *qāšâ* is also
+Jacob's word for the anger of Simeon and Levi, *Cursed be their anger … for it was cruel* (Genesis 49:7).
+
+**Share and inheritance.** Israel claims *ten hands* in the king; Sheba, a verse later, says *no portion* (*ḥēleq*) and no
+*inheritance* (*naḥălâ*). The words are those of the land's allotment (Numbers 18:20; Deuteronomy 10:9, recalled, not
+checked): David is spoken of as a holding that Israel either owns in shares or disowns. *Yāḏôṯ* as *shares* is Genesis's
+word for Benjamin's *five times* portion (43:34) and the *four parts* the Egyptians kept (47:24).
+
+**Ten and the rest.** Neither text makes the count clean. *Ten parts* implies that Judah's party had two or one; Benjamin
+crossed with Judah (19:16–17) but Sheba is a Benjamite (20:1). Ahijah's ten tribes leave *one tribe* (1 Kings 11:32,
+WEB checked), but Rehoboam musters *the house of Judah, and the tribe of Benjamin* (12:21, WLC).
+
+## Significance
+
+- The division of Solomon's kingdom repeats, in its words and its order, a quarrel that David survived. The cry *every
+  man to his tents* is used twice, once by a rebel who is defeated (2 Samuel 20) and once by the tribes when they leave for
+  good (1 Kings 12).
+- See [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]] for the first division, before David reigned
+  over Israel, and [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]] for Ahijah's ten pieces.
+- Whether Kings echoes Samuel on purpose cannot be decided from the texts; the shared sequence is recorded.
+
+See [[Judah]], [[Strife and Peacemaking]], [[Kingship and Empire]], and [[Brotherhood]].
+
+Sources: stored WEB Genesis 43:34; 47:24; 49:7; 2 Samuel 19:16–17, 41–43; 20:1–2. WEB 1 Kings 11:31–32; 12:4, 13, 16 checked
+at bible-api.com (`translation=web`), 2026-12-09; 1 Kings 12:20 checked 2026-11-30; not stored. Hebrew from the WLC
+(OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`,
+`Jer`, `Ezek`, `Hos`, `Amos`, `Nah`, and `Zeph`, 2026-12-09; occurrence claims cover those files only. Recalled, not
+checked: Numbers 18:20; Deuteronomy 10:9.

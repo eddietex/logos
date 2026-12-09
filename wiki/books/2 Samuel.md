@@ -572,6 +572,22 @@ See
 [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]], and
 [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]].
 
+[[Barzillai and the Quarrel over the King]] (19:31–43) is the crossing itself, in two scenes. [[Barzillai (the Gileadite)]]
+comes down from [[Rogelim]] to see the king over: *a very aged man, even eighty years old*, who *had provided the king
+with sustenance while he stayed at Mahanaim* (19:31–32). David offers the same in return, *I will sustain you with me in
+Jerusalem*; Barzillai answers with the losses of age, *Can I discern between good and bad? Can your servant taste what I
+eat or what I drink? Can I hear the voice of singing men and singing women any more? Why then should your servant be a
+burden to my lord the king?*, and asks to *die in my own city, by the grave of my father and my mother* (19:33–37). He
+sends [[Chimham]] in his place; *the king kissed Barzillai, and blessed him* (19:38–39). At [[Gilgal]], with Judah and
+*half the people of Israel*, the men of Israel accuse Judah, *Why have our brothers the men of Judah stolen you away?*;
+Judah answers *the king is a close relative to us*; Israel claims *ten parts in the king* and asks *Why then did you
+despise us, that our advice should not be first had?*; and *the words of the men of Judah were fiercer* (19:40–43). The
+quarrel runs straight into Sheba's *We have no portion in David* (20:1). See
+[[Between Good and Bad - 2 Samuel 19.35, 1 Kings 3.9, and Deuteronomy 1.39]],
+[[Singing Men and Singing Women - 2 Samuel 19.35, Ecclesiastes 2.8 and 12.1-5, and 2 Chronicles 35.25]],
+[[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]], and
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -626,7 +642,7 @@ merge, or reorder them freely.
 - [x] [[The Death of Absalom]] — 2 Samuel 18:1–18
 - [x] [[David Mourns for Absalom]] — 2 Samuel 18:19–19:8
 - [x] [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–30
-- [ ] Barzillai and the Quarrel over the King — 2 Samuel 19:31–43
+- [x] [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–43
 - [ ] Sheba's Revolt — 2 Samuel 20:1–26
 - [ ] The Gibeonites Avenged — 2 Samuel 21:1–14
 - [ ] The Philistine Giants Fall — 2 Samuel 21:15–22
@@ -816,6 +832,12 @@ merge, or reorder them freely.
 - [[Deception]] — *my servant deceived me … He has slandered your servant* (19:26–27)
 - [[Righteousness]] — *What right* (*ṣəḏāqâ*) *therefore have I yet?* (19:28)
 - [[Land and Sojourning]] — *you and Ziba divide the land*; *let him take all* (19:29–30)
+- [[Hospitality]] — Barzillai's sustenance, and the king's offer to return it (19:32–33)
+- [[Life and Death]] and [[Joy and Enjoyment]] — *I am eighty years old, today*; taste, drink, and singers lost to age
+  (19:34–35)
+- [[Burial and the Grave]] — *by the grave of my father and my mother* (19:37)
+- [[Blessing]] — *the king kissed Barzillai, and blessed him* (19:39)
+- [[Brotherhood]] — *our brothers the men of Judah*; *the king is a close relative to us* (19:41–42)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -912,6 +934,9 @@ merge, or reorder them freely.
 - [[Ziba]] — crosses with his household; accused of slander (19:17, 26–27)
 - [[Abishai]] — *Shouldn't Shimei be put to death for this?* (19:21)
 - [[Mephibosheth (son of Jonathan)]] — *my servant deceived me*; *let him take all* (19:24–30)
+- [[Barzillai (the Gileadite)]] — eighty; declines Jerusalem; sends Chimham; kissed and blessed (19:31–39)
+- [[Chimham]] — goes over with the king in Barzillai's place (19:37–40)
+- [[Judah]] — brings the king over; *the king is a close relative to us*; *fiercer* words (19:40–43)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -987,5 +1012,5 @@ merge, or reorder them freely.
 - [[The King's Valley]] — Absalom's pillar, *Absalom's monument, to this day* (18:18)
 - [[The Plain of the Jordan]] — *the way of the Plain*, by which Ahimaaz outruns the Cushite (18:23)
 - [[Mahanaim]] — the two gates, the room over the gate, and *the king is sitting in the gate* (18:24–19:8)
-- [[The Jordan]] — the king comes to it and is brought over (19:15–18)
-- [[Gilgal]] — where Judah comes to meet the king (19:15)
+- [[The Jordan]] — the king comes to it and is brought over (19:15–18); Barzillai sees him across (19:31–39)
+- [[Gilgal]] — where Judah comes to meet the king (19:15), and where Israel and Judah quarrel over him (19:40–43)

@@ -356,7 +356,17 @@ which stands apart from where he lies, unlike Rachel's pillar *on her grave* (Ge
 [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. Source: stored WEB Genesis 35:20; Joshua
 7:26; 8:29; 2 Samuel 18:17–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *By the grave of my father and my mother* — 2 Samuel 19:37
+
+Barzillai chooses his grave as Jacob chose his (*bury me with my fathers*, Genesis 47:30; 49:29): *let your servant turn
+back again, that I may die in my own city, by the grave of my father and my mother*. In 2 Samuel the family tomb has
+received Asahel (*the tomb of his father, which was in Bethlehem*, 2:32) and Ahithophel (17:23); Barzillai is the first
+to ask for it while alive. See [[Barzillai and the Quarrel over the King]]. Source: stored WEB Genesis 47:30; 49:29;
+2 Samuel 2:32; 17:23; 19:37.
+
 ## Key passages
+- [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
+  father and my mother*.
 - [[The Death of Absalom]] — 2 Samuel 18:17; *the great pit in the forest* and *a very great heap of stones*.
 
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:23; Ahithophel *buried in the tomb of his father*.
