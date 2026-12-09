@@ -51,15 +51,47 @@ Source: stored WEB Genesis 31:28; Joshua 15:51; 1 Samuel 13:13; 2 Samuel 11:3; 1
 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09. Recalled,
 not checked: the meaning of the name; the proposal that he joined Absalom for Bathsheba's sake.
 
+### *The good counsel of Ahithophel* — 2 Samuel 16:15–17:23
+
+He comes into Jerusalem *with* Absalom (16:15), and Absalom asks him first: *Give your counsel what we shall do* (16:20).
+His first counsel is *Go in to your father's concubines that he has left to keep the house. Then all Israel will hear
+that you are abhorred by your father. Then the hands of all who are with you will be strong* (16:21): a breach made
+public so that no one who has joined Absalom can go back. It is done on the roof *in the sight of all Israel* (16:22), as
+Nathan had said (12:11–12). The narrator then gives the reputation that makes the next chapter matter: *The counsel of
+Ahithophel, which he gave in those days, was as if a man inquired at the inner sanctuary of God. So was all the counsel
+of Ahithophel both with David and with Absalom* (16:23). The Hebrew compares him to inquiring *of the word of God*
+(*biḏḇar hāʾĕlōhîm*); the WEB reads the consonants as *dəḇîr*, *inner sanctuary*.
+
+His second counsel is speed: twelve thousand men, that night, against a king *weary and weak-handed*; *I will strike the
+king only, and I will bring back all the people to you … All the people shall be in peace* (17:1–3). It pleases Absalom
+and the elders (17:4). Absalom calls Hushai, and Hushai's counsel is preferred, *For Yahweh had ordained to defeat the
+good counsel of Ahithophel, to the intent that Yahweh might bring evil on Absalom* (17:14). The narrator calls his counsel
+*good* (*haṭṭôḇâ*); David had prayed that it be made *foolishness* (15:31), and it is not made foolish, only set aside.
+See [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]].
+
+**His death.** *When Ahithophel saw that his counsel was not followed, he saddled his donkey, arose, and went home, to his
+city, and set his house in order, and hanged himself; and he died, and was buried in the tomb of his father* (17:23).
+*Wayəṣaw ʾel-bêṯô* is the order Isaiah gives Hezekiah, *Set your house in order; for you will die* (2 Kings 20:1, WEB
+checked); *wayyēḥānaq* is a verb found elsewhere in the WLC files checked only in Nahum 2:12 (WLC 2:13). The text gives
+no motive beyond what he *saw*, and no verdict: he is buried with his father, at [[Giloh]]. That he foresaw the revolt's
+failure, or his own end as a traitor, is the usual reading (recalled, not checked). Matthew's *He went away and hanged
+himself* of Judas (27:5, WEB checked) is traced on
+[[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]]. See [[The Counsel of Ahithophel and Hushai]].
+
+Source: stored WEB 2 Samuel 12:11–12; 15:31; 16:15–17:23. WEB 2 Kings 20:1; Nahum 2:12; Matthew 27:5 checked at
+bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Sent for by Absalom from Giloh as the conspiracy grows at Hebron — 2 Samuel 15:12, [[Absalom's Conspiracy]].
 - Named among the conspirators; David prays against his counsel and sends Hushai — 2 Samuel 15:31–34,
   [[David Flees Jerusalem]].
-- His counsel *as if a man inquired at the inner sanctuary of God*; the concubines — 2 Samuel 16:20–23 *(not yet
-  ingested)*.
-- His counsel defeated; goes home to Giloh and hangs himself — 2 Samuel 17:1–23 *(not yet ingested)*.
+- His counsel *as if a man inquired at the inner sanctuary of God*; the concubines — 2 Samuel 16:20–23,
+  [[The Counsel of Ahithophel and Hushai]].
+- His counsel defeated; goes home to Giloh and hangs himself — 2 Samuel 17:1–23, [[The Counsel of Ahithophel and Hushai]].
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–17:23; *Go in to your father's concubines*; *as if a man inquired at the
+  inner sanctuary of God*; *I will strike the king only*; *the good counsel of Ahithophel* defeated; *hanged himself*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31, 34; *Ahithophel is among the conspirators*; *turn the counsel of
   Ahithophel into foolishness*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *Ahithophel the Gilonite, David's counselor, from his city, even from
@@ -76,3 +108,6 @@ not checked: the meaning of the name; the proposal that he joined Absalom for Ba
 - [[Wisdom]]
 - [[Folly]]
 - [[Deception]]
+- [[Providence]]
+- [[Life and Death]]
+- [[Burial and the Grave]]

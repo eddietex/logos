@@ -18,7 +18,7 @@ tags: [connection]
   (hārāʿâ haggəḏôlâ) in sending me away*; *Absalom hated Amnon*. Stored WEB.
 - [[Absalom Kills Amnon]] — **2 Samuel 13:28–29** — Absalom: *when I tell you, 'Strike Amnon,' then kill him*;
   *The servants of Absalom did to Amnon as Absalom had commanded.*
-- **2 Samuel 16:21–22** *(not yet ingested; stored WEB)* — Ahithophel: *Go in to your father's concubines*; *So they
+- [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 16:21–22** — Ahithophel: *Go in to your father's concubines*; *So they
   spread a tent for Absalom on the top of the house, and Absalom went in to his father's concubines in the sight of all
   Israel.*
 - **2 Samuel 18:14–15** *(not yet ingested; stored WEB)* — Joab *thrust them through the heart of Absalom*; ten armor
@@ -126,3 +126,11 @@ David's reason for leaving Jerusalem uses the sentence's words: *lest he overtak
 narrator; David's own interpretation is *Let him do to me as seems good to him* (15:26). See [[David Flees Jerusalem]]
 and [[David's Ten Concubines]]. Source: stored WEB 2 Samuel 12:11; 15:14–16, 26; 16:22. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
+
+### The roof — 2 Samuel 16:20–23 (ingested 2026-12-09)
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. The second part of the sentence is carried out as the analysis above describes: the tent on *the top of
+the house* (*haggāḡ*, the roof of 11:2), *in the sight of all Israel* (16:22), on the counsel of the man the narrator
+likens to the word of God (16:23). The narrator still does not cite Nathan. Two chapters on, the sentence's word *rāʿâ*
+(12:11) is turned on the son: *that Yahweh might bring evil on Absalom* (17:14). Source: stored WEB 2 Samuel 11:2;
+12:11–12; 16:20–23; 17:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

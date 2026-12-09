@@ -606,7 +606,16 @@ answer later: *Yahweh had ordained to defeat the good counsel of Ahithophel* (17
 [[When He Fled from Absalom His Son - 2 Samuel 15 and the Superscription of Psalm 3]]. Source: stored WEB 2 Samuel
 15:31–34; 17:14. Hebrew WLC, 2026-12-09.
 
+### The prayer of 15:31 and the narrator of 17:14 — 2 Samuel 17:14
+
+David prayed on the ascent, *Yahweh, please turn the counsel of Ahithophel into foolishness* (15:31). Two chapters later
+*Yahweh had ordained to defeat the good counsel of Ahithophel* (17:14). The narrator does not say the prayer was heard,
+and what happens is not what was asked: the counsel is not made foolish, it is good and defeated. The wiki records the
+prayer and the outcome side by side and does not supply the link the text withholds. See [[The Counsel of Ahithophel and Hushai]] and
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 2 Samuel 15:31; 17:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31–32; *Yahweh, please turn the counsel of Ahithophel into foolishness*; Hushai at the top.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:16, 20, 22; *begged God for the child*; worship after the refusal; *Who knows?*
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *sat before Yahweh*; *your servant has found in his heart to pray this prayer*, the first *təp̄illâ*; petition made of the promise's words.

@@ -35,12 +35,37 @@ Source: stored WEB Joshua 16:2; 1 Samuel 4:12; 2 Samuel 1:2; 15:31–37; 16:16�
 1 Chronicles 27:33; 1 Kings 4:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
+### *Long live the king! Long live the king!* — 2 Samuel 16:16–19; 17:5–16
+
+He greets Absalom with the acclamation twice and names no king (16:16); see
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]]. Absalom's taunt, *Is this your kindness to your
+friend? Why didn't you go with your friend?* (16:17), names what he is doing. His answer, *whomever Yahweh, and this
+people, and all the men of Israel have chosen, his will I be* (16:18), names no chooser either: the text has said Yahweh
+chose David (1 Samuel 16:10; 2 Samuel 6:21), and the men of Israel have chosen Absalom (15:13). The written text even
+reads *I will not be* (*lōʾ*), the margin *his* (*lô*) (WLC). *As I have served in your father's presence, so will I be in
+your presence* (16:19) is the script David gave him (15:34).
+
+Called to answer Ahithophel's plan, he says *The counsel that Ahithophel has given this time is not good* (17:7), and
+argues for delay with images: David's men *fierce in their minds, like a bear robbed of her cubs*; David hidden *in some
+pit*; the lion-hearted melting; all Israel *from Dan even to Beersheba, as the sand that is by the sea*, with Absalom at
+their head; falling on David *as the dew falls on the ground*; a city dragged into the river (17:8–13). Absalom and the
+men of Israel prefer it, *For Yahweh had ordained to defeat the good counsel of Ahithophel* (17:14). He then tells the
+priests both counsels, and sends David word not to lodge at the fords but to cross, *lest the king be swallowed up*
+(17:15–16); he does not trust his own counsel to hold. See [[The Counsel of Ahithophel and Hushai]],
+[[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]], and
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]].
+
+Source: stored WEB 1 Samuel 16:10; 2 Samuel 6:21; 15:13, 34; 16:16–19; 17:5–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Meets David at the top of the Mount of Olives with torn coat and earth on his head; sent back to Jerusalem to defeat
   Ahithophel's counsel; enters the city as Absalom does — 2 Samuel 15:32–37, [[David Flees Jerusalem]].
-- Greets Absalom; his counsel preferred to Ahithophel's; warns David — 2 Samuel 16:16–17:16 *(not yet ingested)*.
+- Greets Absalom; his counsel preferred to Ahithophel's; warns David — 2 Samuel 16:16–17:16,
+  [[The Counsel of Ahithophel and Hushai]].
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16–19; 17:5–16; *Long live the king!*; *Is this your kindness to your friend?*;
+  *like a bear robbed of her cubs*; his counsel preferred; word sent to David.
 - [[David Flees Jerusalem]] — 2 Samuel 15:32–37; *coat torn, and earth on his head*; *defeat for me the counsel of
   Ahithophel*; *David's friend*.
 
@@ -57,3 +82,5 @@ morphhb), 2026-12-09.
 - [[Deception]]
 - [[Mourning and Lament]]
 - [[Love]]
+- [[Providence]]
+- [[War]]

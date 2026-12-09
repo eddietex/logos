@@ -111,6 +111,7 @@ is the standing formula for the whole land, north to south, and Beersheba is the
 every one of them.
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:11; *from Dan even to Beersheba*, Hushai's muster against David.
 - [[Abner Comes Over to David]] — 2 Samuel 3:10; *from Dan even to Beersheba*, David's throne sworn by Abner.
 - [[Israel Asks for a King]] — 1 Samuel 8:2; Samuel's sons judge there.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:20; *from Dan even to Beersheba*.

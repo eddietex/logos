@@ -1,0 +1,55 @@
+---
+type: connection
+subtype: verbal-parallel
+tags: [connection]
+---
+# Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash
+
+## Passages involved
+
+- [[Saul Chosen by Lot at Mizpah]] — **1 Samuel 10:24** — *All the people shouted, and said, "Long live the king!"*
+  (stored WEB)
+- [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 16:16** — *Hushai said to Absalom, "Long live the king! Long live
+  the king!"* (stored WEB)
+- **1 Kings 1:25** — Nathan reports Adonijah's feast: *they are eating and drinking before him, and saying, 'Long live
+  king Adonijah!'* (WEB checked)
+- **1 Kings 1:34, 39** — *Blow the trumpet, and say, 'Long live king Solomon!'*; *all the people said, "Long live king
+  Solomon!"* (WEB checked)
+- **2 Kings 11:12; 2 Chronicles 23:11** — Joash crowned in the temple: *they clapped their hands, and said, "Long live
+  the king!"* (WEB checked)
+
+## Analysis
+
+*Yəḥî hammeleḵ*, *Long live the king*, occurs in the WLC files checked in these seven verses and nowhere else. Each is a
+king's making, and each is a public cry.
+
+| verse | who says it | the king | named? |
+|---|---|---|---|
+| 1 Samuel 10:24 | *all the people* | Saul, taken by lot | no; Samuel has just presented him |
+| 2 Samuel 16:16 | Hushai alone, twice | Absalom, by Absalom's hearing | no |
+| 1 Kings 1:25 | Adonijah's guests | Adonijah | yes, *king Adonijah* |
+| 1 Kings 1:34, 39 | ordered by David; *all the people* | Solomon | yes, *king Solomon* |
+| 2 Kings 11:12 | the people in the temple | Joash, the hidden heir | no; he has just been brought out |
+
+**Hushai's is the odd one.** It is the only acclamation said by one man, the only one doubled, and the only one said by a
+man loyal to another king. Where the crowd at Mizpah or the temple has the king in front of it, and the crowds of 1 Kings
+1 name theirs, Hushai names no one, and his answer to Absalom's challenge names no chooser either: *whomever Yahweh, and
+this people, and all the men of Israel have chosen, his will I be* (16:18). Absalom hears himself in both. See
+[[Hushai]] and [[Deception]].
+
+**Two rival cries in one chapter.** 1 Kings 1 sets Adonijah's *Long live king Adonijah!* at En Rogel (1:9, 25) against
+Solomon's at Gihon (1:34, 39), and the second ends the first. En Rogel is also where Jonathan and Ahimaaz waited to carry
+Hushai's word to David (2 Samuel 17:17). In both chapters the acclamation of a son of David who will not reign is
+overtaken by word carried from a priest's household.
+
+## Significance
+
+The formula marks the moment a king is made by the people's voice, and the two times it goes to a son who does not
+become king, Absalom and Adonijah, are both in David's lifetime and both overturned. Hushai's use is the clearest case in
+the Bible of the formula said to the wrong man on purpose. See [[Kingship and Empire]], [[Absalom]], and
+[[Adonijah]].
+
+Sources: stored WEB 1 Samuel 10:24; 2 Samuel 16:16–18; 17:17. WEB 1 Kings 1:9, 25, 34, 39; 2 Kings 11:12 checked at
+bible-api.com (`translation=web`), 2026-12-09; 2 Chronicles 23:11 from the WLC. Hebrew from the WLC (OpenScriptures
+morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, and the poetic and prophetic files listed on
+[[The Counsel of Ahithophel and Hushai]]; the occurrence count covers those files only.

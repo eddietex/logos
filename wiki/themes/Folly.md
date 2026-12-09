@@ -520,7 +520,17 @@ knowledge foolish*. Here folly is asked for, against the wisest man in the kingd
 [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB Genesis 31:28; 1 Samuel 13:13;
 26:21; 2 Samuel 15:31; 24:10. Hebrew WLC, 2026-12-09.
 
+### *Turn the counsel … into foolishness*, and what happened — 2 Samuel 17:14
+
+David prayed *turn the counsel of Ahithophel into foolishness* (*sakkēl*, 15:31). The outcome is told differently: the
+counsel stays *good* (*haṭṭôḇâ*), and Yahweh *defeats* it (17:14). What is foolish is the choice, Absalom's and the men of
+Israel's, of Hushai's counsel, which begins with a bear robbed of her cubs; Proverbs prefers that bear to *a fool in his
+folly* (17:12). See [[The Counsel of Ahithophel and Hushai]] and
+[[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]]. Source: stored WEB 2 Samuel 15:31; 17:7–14;
+Proverbs 17:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the counsel David asked to be made folly, called *good* and defeated.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31; *sakkel*, the prayer that wisdom be made folly.
 - [[Amnon and Tamar]] — 2 Samuel 13:12–13; *Don't you do this folly*; *one of the fools in Israel*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:21; Saul confesses *Behold, I have played the fool*

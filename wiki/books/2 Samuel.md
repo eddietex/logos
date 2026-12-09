@@ -484,6 +484,20 @@ refreshed himself there* (16:14), the Sabbath's verb. See
 [[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]], and
 [[He Refreshed Himself - Exodus 23.12, 31.17, and 2 Samuel 16.14]].
 
+[[The Counsel of Ahithophel and Hushai]] (16:15–17:23) moves to the city. [[Hushai]] greets [[Absalom]] *Long live the king! Long live the king!* and, asked
+*Is this your kindness to your friend?*, vows himself to *whomever Yahweh, and this people, and all the men of Israel
+have chosen* (16:16–19), naming no one. On [[Ahithophel]]'s counsel Absalom goes in to
+[[David's Ten Concubines]] in a tent on the palace roof *in the sight of all Israel* (16:21–22), Nathan's sentence carried
+out on the roof of 11:2; and Ahithophel's counsel *was as if a man inquired at the inner sanctuary of God* (16:23). His
+plan to strike *the king only* that night is set aside for Hushai's muster of all Israel *as the sand that is by the sea*,
+*For Yahweh had ordained to defeat the good counsel of Ahithophel, to the intent that Yahweh might bring evil on Absalom*
+(17:1–14). Word goes by the priests, a servant girl at [[En Rogel]], and their sons, hidden in a well at [[Bahurim]] by
+[[The Woman of Bahurim]]; by morning David's people are over the Jordan, *there lacked not one* (17:15–22). Ahithophel
+goes home, sets his house in order, and hangs himself (17:23). See
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]],
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]], and
+[[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -533,7 +547,7 @@ merge, or reorder them freely.
 - [x] [[Absalom's Conspiracy]] — 2 Samuel 15:1–12
 - [x] [[David Flees Jerusalem]] — 2 Samuel 15:13–37
 - [x] [[Ziba and Shimei]] — 2 Samuel 16:1–14
-- [ ] The Counsel of Ahithophel and Hushai — 2 Samuel 16:15–17:23
+- [x] [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–17:23
 - [ ] David at Mahanaim — 2 Samuel 17:24–29
 - [ ] The Death of Absalom — 2 Samuel 18:1–18
 - [ ] David Mourns for Absalom — 2 Samuel 18:19–19:8
@@ -690,6 +704,13 @@ merge, or reorder them freely.
 - [[Wealth and Possessions]] and [[Deception]] — *all that belongs to Mephibosheth is yours*, on Ziba's report (16:3–4)
 - [[Hospitality]] — bread, raisins, summer fruit, and wine for the king in flight (16:1–2)
 - [[Sabbath]] — *he refreshed himself there*, the verb of Exodus 23:12 and 31:17 (16:14)
+- [[Sexual Sin]] and [[Judgment]] — *Absalom went in to his father's concubines in the sight of all Israel* (16:22)
+- [[Wisdom]] — *as if a man inquired at the inner sanctuary of God* (16:23)
+- [[Providence]] and [[Folly]] — *Yahweh had ordained to defeat the good counsel of Ahithophel* (17:14)
+- [[Deception]] — *Long live the king!*; *They have gone over the brook of water* (16:16; 17:20)
+- [[Love]] — *Is this your kindness to your friend?* (16:17)
+- [[War]] — the night strike and the muster *as the sand that is by the sea* (17:1–13)
+- [[Life and Death]] and [[Burial and the Grave]] — *hanged himself … buried in the tomb of his father* (17:23)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -762,6 +783,12 @@ merge, or reorder them freely.
 - [[Mephibosheth (son of Jonathan)]] — *staying in Jerusalem*, by Ziba's account (16:3)
 - [[Shimei (son of Gera)]] — *of the family of Saul's house*; curses and stones the king (16:5–13)
 - [[Abishai]] — *Why should this dead dog curse my lord the king?* (16:9)
+- [[Hushai]] — *Long live the king!*; his counsel preferred (16:16–19; 17:5–16)
+- [[Ahithophel]] — counsel *as if a man inquired at the inner sanctuary of God*; hangs himself (16:20–17:23)
+- [[Absalom]] — goes in to his father's concubines on the roof (16:21–22)
+- [[David's Ten Concubines]] — taken *in the sight of all Israel* (16:22)
+- [[Jonathan (son of Abiathar)]] and [[Ahimaaz (son of Zadok)]] — carry the warning; hidden in the well (17:17–21)
+- [[The Woman of Bahurim]] — *They have gone over the brook of water* (17:19–20)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -824,3 +851,8 @@ merge, or reorder them freely.
 - [[The Mount of Olives]] — *the ascent*, climbed weeping; *the top, where God was worshiped* (15:30–32)
 - [[The Mount of Olives]] — *a little past the top*, where Ziba meets David (16:1)
 - [[Bahurim]] — where Shimei comes out cursing (16:5)
+- [[Jerusalem]] — the tent *on the top of the house* (16:22)
+- [[En Rogel]] — where the priests' sons wait (17:17)
+- [[Bahurim]] — the well in the court (17:18)
+- [[The Jordan]] — crossed by morning light (17:22)
+- [[Giloh]] — Ahithophel's city, where he dies (17:23)

@@ -13,7 +13,7 @@ tags: [connection]
   to be a prophet of Yahweh* (stored WEB)
 - [[Abner Comes Over to David]] — **2 Samuel 3:10** — *to set up David's throne over Israel and over Judah, from Dan even
   to Beersheba* (stored WEB)
-- **2 Samuel 17:11** *(not yet ingested)* — Hushai to Absalom: *all Israel be gathered together to you, from Dan even to
+- [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 17:11** — Hushai to Absalom: *all Israel be gathered together to you, from Dan even to
   Beersheba, as the sand that is by the sea for multitude* (stored WEB)
 - **2 Samuel 24:2, 15** *(not yet ingested)* — the census, *from Dan even to Beersheba*, and the pestilence: *seventy
   thousand men died of the people from Dan even to Beersheba* (stored WEB)
@@ -67,3 +67,10 @@ Sources: stored WEB Genesis 14:14; Deuteronomy 34:1; Joshua 15:28; 19:2; Judges 
 (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files
 `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01; the
 occurrence count covers those files only.
+
+### 2 Samuel 17:11 now ingested
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. Hushai joins the span to the promise's number, *from Dan even to Beersheba, as the sand that is by the
+sea for multitude*, and the whole is mustered against the king whose throne Abner swore to set up over the same span
+(3:10). The formula that measured David's kingdom (3:10) now measures the army raised against him; its next use measures
+his census (24:2). Source: stored WEB 2 Samuel 3:10; 17:11; 24:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

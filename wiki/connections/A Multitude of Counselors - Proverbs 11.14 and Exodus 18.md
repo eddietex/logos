@@ -69,3 +69,12 @@ See [[Through Wisdom a House Is Built]]. Source: stored WEB Proverbs 11:14; 20:1
 Wisdom has a public and cooperative dimension. Keeping confidences and listening to counsel belong
 together as disciplines of trustworthy speech. See [[Wisdom]], [[Language and Speech]], and
 [[City and Civilization]].
+
+### Two counselors — 2 Samuel 16:20–17:14
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. Absalom has the *multitude of counselors* the proverbs commend (*Where there is no counsel, plans fail;
+but in a multitude of counselors they are established*, Proverbs 15:22): he convenes them (*hāḇû lāḵem ʿēṣâ*, plural,
+16:20), hears Ahithophel, then calls Hushai, *let us hear likewise what he says* (17:5). The second counselor is the
+enemy's, and the narrator says *Yahweh had ordained* the choice (17:14). The proverb's rule is not refuted; it is shown to
+depend on who the counselors are. See [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB
+2 Samuel 16:20–17:14; Proverbs 11:14; 15:22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -146,3 +146,11 @@ page does not assume it. See
 knows he had the priests of Nob killed (22:18) and [[Abiathar]] carried the ephod to David (22:20; 23:6). See also
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB 1 Samuel 22:18–20; 23:6;
 28:6, 15; Numbers 27:21. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### *As if a man inquired of the word of God* — 2 Samuel 16:23
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. The narrator measures Ahithophel's counsel by the oracle: *kaʾăšer yišʾal-ʾîš biḏḇar hāʾĕlōhîm*, *as
+if a man inquired of the word of God* (the WEB, reading *dəḇîr*, has *at the inner sanctuary of God*). *Šāʾal bə-* is the
+verb of David's inquiries by the ephod (1 Samuel 23:2, 4; 30:8; 2 Samuel 2:1; 5:19, 23). The comparison raises a human
+counselor to the oracle's standing, and the next chapter shows the oracle's Lord overruling him (17:14). Source: stored
+WEB 1 Samuel 23:2–4; 30:8; 2 Samuel 2:1; 5:19, 23; 16:23; 17:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

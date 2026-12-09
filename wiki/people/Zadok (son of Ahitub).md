@@ -48,14 +48,23 @@ the ark back and stay in Jerusalem (15:29), to receive what Hushai hears in the 
 (15:35–36). Zadok is named first and Abiathar second throughout, the order of 8:17. See [[David Flees Jerusalem]] and
 [[Ahimaaz (son of Zadok)]]. Source: stored WEB 1 Samuel 9:9; 2 Samuel 15:24–29, 35–36. Hebrew WLC, 2026-12-09.
 
+### *Hushai said to Zadok and to Abiathar the priests* — 2 Samuel 17:15–16
+
+The arrangement of 15:35–36 is used: *Ahithophel counseled Absalom and the elders of Israel that way; and I have counseled
+this way. Now therefore send quickly, and tell David* (17:15–16). The priests are the middle of the chain, Hushai to them,
+a servant girl to their sons at En Rogel, their sons to David (17:17). Nothing is said of what they did themselves. See
+[[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 15:35–36; 17:15–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
   his son — 2 Samuel 15:24–29, 35–36, [[David Flees Jerusalem]]
+- Told both counsels by Hushai, sends word by his son — 2 Samuel 17:15–17, [[The Counsel of Ahithophel and Hushai]]
 - Priest with Abiathar after the revolt — 2 Samuel 20:25 *(not yet ingested)*
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; the ark carried out and back; *Aren't you a seer?*
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Zadok the son of Ahitub … were priests*; first named.
 

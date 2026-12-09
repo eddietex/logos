@@ -23,6 +23,9 @@ tags: [connection]
   messengers, and sent them out another way?"*
 - **Acts 5:29** — *"We must obey God rather than men"*
 
+- [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 17:18–20** — the woman of Bahurim hides Jonathan and Ahimaaz in the well and tells
+  Absalom's servants *They have gone over the brook of water*. *(stored WEB)*
+
 ## Analysis
 
 ### Joshua 6 now ingested
@@ -88,3 +91,12 @@ confession) and no reward; her next appearance is her father giving her to anoth
 ingested). The window and the sentence are Rahab's (Joshua 2:15; 1 Samuel 19:12, WLC). See
 [[Michal Helps David Escape]] and [[Let Down Through the Window - Rahab and Michal]]. Source: stored WEB Exodus
 1:15–21; Joshua 2:4–6, 15; 1 Samuel 19:11–17; 25:44. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
+### The woman of Bahurim — 2 Samuel 17:18–20
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. A third case in the pattern, and the closest to Rahab's: men carrying word for one side hide in a house,
+a woman covers them (*the covering* and bruised grain over the well, as Rahab's *stalks of flax*, Joshua 2:6), and the
+king's searchers are sent off with a false direction and *returned to Jerusalem* (17:20), as Rahab's pursuers went *the way
+to the fords of the Jordan* (2:7). Like Rahab's and Michal's, her lie is not judged by the narrator. Unlike them she is
+not named, and nothing follows for her. See [[The Woman of Bahurim]]. Source: stored WEB Joshua 2:4–7; 2 Samuel
+17:18–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

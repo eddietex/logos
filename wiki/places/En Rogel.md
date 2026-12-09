@@ -17,12 +17,26 @@ The boundary reaches En Rogel after En Shemesh, before ascending by the valley o
 
 Source: stored WEB Joshua 15:1–12. No precise modern location or unstated biography is asserted.
 
+### Where the messengers waited — 2 Samuel 17:17
+
+*Now Jonathan and Ahimaaz were staying by En Rogel; and a female servant used to go and tell them; and they went and told
+king David. For they might not be seen to come into the city* (17:17). The spring on the Judah–Benjamin line (Joshua
+15:7; 18:16) is close enough to the city to be reached by a servant girl and outside it, so that the priests' sons need
+not be seen at the gate. It is the first event the wiki records here. Adonijah will later make his feast *by the stone of
+Zoheleth, which is beside En Rogel*, where his guests cry *Long live king Adonijah!* (1 Kings 1:9, 25, WEB checked); see
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]]. See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB Joshua
+15:7; 18:16; 2 Samuel 17:17. WEB 1 Kings 1:9, 25 checked at bible-api.com (`translation=web`), 2026-12-09.
+
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:17; *Jonathan and Ahimaaz were staying by En Rogel*.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[The Borders of Judah]] — Joshua 15:1–12.
 
 ## Related places
+- [[Jerusalem]] — the city the messengers may not be seen to enter (17:17)
+- [[Bahurim]] — where they hide next (17:18)
 - [[The Salt Sea]] and [[The Great Sea]] — eastern and western limits of the allotment.
 
 ## Events here
 - Named in Judah’s boundary; no new battle or settlement event is narrated here.
+- Jonathan and Ahimaaz wait here for word from the city — 2 Samuel 17:17, [[The Counsel of Ahithophel and Hushai]]

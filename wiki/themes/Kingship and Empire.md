@@ -1144,7 +1144,17 @@ Samuel's sentence on Saul, *has given it to a neighbor of yours* (1 Samuel 15:28
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Samuel 15:28; 2 Samuel
 16:3, 8. Hebrew WLC, 2026-12-09.
 
+### *Long live the king!*; *I will strike the king only* — 2 Samuel 16:16; 17:2
+
+The new king is acclaimed with the formula of Saul's and Solomon's making, *Long live the king!* (16:16; 1 Samuel 10:24;
+1 Kings 1:39), by a man who serves the old one. Ahithophel's plan treats the kingdom as one man, *I will strike the king
+only, and I will bring back all the people to you* (17:2–3), and *the elders of Israel*, who made covenant with David at
+Hebron (5:3), approve it (17:4). Hushai's treats it as a people, *all Israel … from Dan even to Beersheba* (17:11). See
+[[The Counsel of Ahithophel and Hushai]] and [[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]]. Source: stored WEB 1 Samuel 10:24;
+2 Samuel 5:3; 16:16; 17:1–11. WEB 1 Kings 1:39 checked, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16; 17:2–4, 11; *Long live the king!*; *I will strike the king only*.
 - [[Ziba and Shimei]] — 2 Samuel 16:3, 8; *the kingdom of my father*; *the kingdom into the hand of Absalom your son*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:13–19; *whatever my lord the king chooses*; the king goes out on foot; *stay with the king*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1, 4, 10; the chariot and runners; *Oh that I were made judge*; *Absalom is

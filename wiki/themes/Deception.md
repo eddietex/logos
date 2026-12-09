@@ -637,7 +637,19 @@ One of them is not telling the truth, and the text does not say which; David, wh
 will later divide the land (19:29). The wiki records both claims. See [[Ziba and Shimei]], [[Ziba]], and
 [[Mephibosheth (son of Jonathan)]]. Source: stored WEB 2 Samuel 16:3–4; 19:24–29.
 
+### *Long live the king!*, and *They have gone over the brook of water* — 2 Samuel 16:16–19; 17:20
+
+Two deceptions serve David, and the text blames neither. Hushai's acclamation names no king and his vow names no chooser,
+*whomever Yahweh, and this people, and all the men of Israel have chosen, his will I be* (16:16–18); the written text even
+reads *I will not be*. The woman of Bahurim covers the well and tells Absalom's servants *They have gone over the brook of
+water* (17:19–20), as Rahab sent the king's men toward the fords (Joshua 2:4–7) and Michal deceived Saul's (1 Samuel
+19:11–17). See [[The Counsel of Ahithophel and Hushai]], [[The Woman of Bahurim]], and
+[[The Midwives and Rahab - Deceiving the King to Save Life]]. Source: stored WEB Joshua 2:4–7; 1 Samuel 19:11–17;
+2 Samuel 16:16–19; 17:19–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16–19; 17:20; Hushai's double-edged greeting and vow; the woman's *They have gone
+  over the brook of water*.
 - [[Ziba and Shimei]] — 2 Samuel 16:3; Ziba's report of his master, which Mephibosheth will call slander (19:27).
 - [[David Flees Jerusalem]] — 2 Samuel 15:34; Hushai's speech, written by David: *I will be your servant, O king*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:6–11; *stole the hearts*; the vow as leave to go; the two hundred who knew

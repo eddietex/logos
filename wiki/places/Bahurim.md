@@ -38,7 +38,16 @@ only *side of the mountain* in the files checked (WLC). Bahurim is his town (19:
 [[Ziba and Shimei]] and [[Shimei (son of Gera)]]. Source: stored WEB 2 Samuel 3:16; 16:5–13; 19:16. Hebrew WLC,
 2026-12-09.
 
+### The well in the court — 2 Samuel 17:18–20
+
+The same day Shimei came out of Bahurim to curse David, a house in the town hides his messengers. Seen by a boy, Jonathan
+and Ahimaaz run *to the house of a man in Bahurim, who had a well in his court*, and go down into it; [[The Woman of Bahurim]]
+covers the well with *the covering* and bruised grain, and sends Absalom's servants on with *They have gone over the brook
+of water* (17:18–20). Of its five verses in the WLC files checked, this is the one where Bahurim shelters David's side.
+See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 16:5; 17:18–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:18; *the house of a man in Bahurim, who had a well in his court*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal weeping *to Bahurim*, and Abner sends him back.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei comes out of it cursing David and throwing stones.
 
@@ -50,4 +59,4 @@ only *side of the mountain* in the files checked (WLC). Bahurim is his town (19:
 ## Events here
 - Paltiel turns back from following Michal — 2 Samuel 3:16, [[Abner Comes Over to David]]
 - Shimei comes out cursing David and throwing stones — 2 Samuel 16:5–13, [[Ziba and Shimei]]
-- Jonathan and Ahimaaz hide in a well — 2 Samuel 17:18 *(not yet ingested)*
+- Jonathan and Ahimaaz hide in a well — 2 Samuel 17:18–20, [[The Counsel of Ahithophel and Hushai]]

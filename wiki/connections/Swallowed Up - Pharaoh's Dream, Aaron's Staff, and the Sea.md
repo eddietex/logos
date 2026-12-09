@@ -67,3 +67,10 @@ not swallowed. This is a narrative comparison, not an extension of the swallowin
 above. Numbers does not explicitly identify the two rods as the same physical object.
 
 Source for this addition: stored WEB Exodus 7:8–13 and Numbers 17:1–13.
+
+### *Lest the king be swallowed up* — 2 Samuel 17:16
+
+Hushai's warning to David: *Don't lodge tonight at the fords of the wilderness, but by all means pass over; lest the king
+be swallowed up, and all the people who are with him* (*pen yəḇullaʿ lammeleḵ*). The verb is used here of an army, as in the
+Song of the Sea, *The earth swallowed them* (Exodus 15:12), and the escape is again a crossing of water by night. See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB
+Exodus 15:12; 2 Samuel 17:16, 22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -32209,3 +32209,65 @@ Matthew 5:44; Luke 9:54–55; John 18:10–11; Romans 12:14; 1 Peter 2:23 checke
 morphhb), files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ps`, `Prov`, `Isa`, and `Jer`; occurrence claims cover
 those files only. Recalled, not checked, and marked so on the pages: the ancient versions' *my affliction* at 16:12; the
 Greek *at the Jordan* at 16:14; the identification of Cush with Shimei; the history of the typological reading.
+
+## [2026-12-09] ingest | 2 Samuel 16.15-17.23 — The Counsel of Ahithophel and Hushai
+
+Unattended run (`/ingest auto`). Ingested [[The Counsel of Ahithophel and Hushai]]: Absalom enters Jerusalem with
+Ahithophel; Hushai's *Long live the king! Long live the king!*; *Is this your kindness to your friend?*; *whomever Yahweh,
+and this people, and all the men of Israel have chosen, his will I be*; Ahithophel's *Go in to your father's concubines*
+and the tent on the roof *in the sight of all Israel*; his counsel *as if a man inquired at the inner sanctuary of God*;
+*I will strike the king only*; Hushai's bear robbed of her cubs, pit, sand, dew, and ropes; *Yahweh had ordained to
+defeat the good counsel of Ahithophel, to the intent that Yahweh might bring evil on Absalom*; the word carried by the
+priests, a servant girl at En Rogel, Jonathan and Ahimaaz, and the well at Bahurim; *They have gone over the brook of
+water*; the Jordan crossed, *there lacked not one*; Ahithophel sets his house in order and hangs himself. New person
+[[The Woman of Bahurim]]; new connections
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]] (verbal parallel),
+[[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]] (verbal parallel), and
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]] (thread). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes, people, and places); people [[Ahithophel]], [[Hushai]], [[Absalom]], [[David]],
+[[David's Ten Concubines]], [[Ahimaaz (son of Zadok)]], [[Jonathan (son of Abiathar)]], [[Zadok (son of Ahitub)]], and
+[[Abiathar]]; places [[Bahurim]], [[En Rogel]], and [[Giloh]] (new sections), [[The Jordan]], [[Jerusalem]],
+[[Dan (city)]], and [[Beersheba]] (links only); themes [[Wisdom]], [[Folly]], [[Providence]], [[Deception]],
+[[Sexual Sin]], [[Seeing and Being Seen]], [[Judgment]], [[Kingship and Empire]], [[Prayer]], [[Love]], [[War]],
+[[Life and Death]], and [[Burial and the Grave]]; connections
+[[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]],
+[[Made Odious - Baash from Shechem to Absalom]],
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]],
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]], and
+[[Lying with the Father's Concubine - A Claim on the Succession]] (*not yet ingested* markers replaced with the link,
+new sections), and [[The Midwives and Rahab - Deceiving the King to Save Life]],
+[[Dust, Stars, and Sand - The Offspring Promises]],
+[[A Friend Loves at All Times - Proverbs 17.17 and Job 6.14]],
+[[Let Down Through the Window - Rahab and Michal]],
+[[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]],
+[[Swallowed Up - Pharaoh's Dream, Aaron's Staff, and the Sea]], and
+[[A Multitude of Counselors - Proverbs 11.14 and Exodus 18]] (new sections). Also updated `wiki/books/index.md`
+(31 / 43), People Index A-E (six revised), F-M (two revised), N-Z (one new, one revised), `wiki/places/index.md` (seven
+revised), `wiki/themes/index.md` (thirteen revised), Connections Index A-C (one new, one revised), D-H (three revised),
+I-N (two new, five revised), O-S (two revised), T-Z (one revised), and `wiki/index.md`. Frontmatter totals: 564
+passages, 479 people, 658 places, 88 themes, 1110 connections; 14 books started, 13 complete.
+
+Judgment calls: the planned boundary 16:15–17:23 and title stand; 16:15 turns from the road to the city, and 17:24 turns
+to Mahanaim. [[The Woman of Bahurim]] gets a page because she acts and speaks, named for her town on the model of
+[[The Woman of Tekoa]]; her husband (*a man in Bahurim*), the servant girl, the boy, and *the elders of Israel* get none.
+No place page for *the fords of the wilderness* (15:28; 17:16), as at the 15:28 ingest. The Judas correspondence is
+added to the existing typology page rather than given its own, with what does not fit stated. [[God]] is listed under
+people on the passage page but his page was not revised, as in the previous ingests. Corrected on
+[[Lying with the Father's Concubine - A Claim on the Succession]]: its quotation *on the roof* is not the WEB's wording,
+which is *on the top of the house*; the Hebrew *haggāḡ* keeps the identification with 11:2.
+
+No contradiction between pages found. Recorded, not resolved: the Ketiv and Qere of 16:18 (*lōʾ* / *lô*, *not* / *his*),
+16:23 (*ʾîš* lacking / supplied), and 17:12 (*bʾḥt* / *bəʾaḥaḏ*); *the inner sanctuary* (WEB, reading *dəḇîr*) against
+the pointed *dəḇar*, *the word*, at 16:23; the difficult Hebrew of 17:3 and the Greek's longer text; *fords* or *plains*
+(15:28; 17:16); the hapax *mîḵal*, *brook*, spelled as *Michal*, with no wordplay claimed; Ahithophel's motive; the
+reading of Psalms 41 and 55 as of him; and, carried over, whether he was Bathsheba's grandfather.
+
+Sources: 2 Samuel 16:15–17:23 from stored WEB (`raw/bible/2 Samuel.md`). Comparisons from stored WEB as cited on the pages
+(Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel, Job, Proverbs). 1 Kings 1:9, 25, 34,
+39; 4:20; 6:16; 13:13; 2 Kings 11:12; 20:1; 1 Chronicles 27:33; Ezra 4:5; Nehemiah 4:15; Psalms 33:10; 41:9; 55:12–14;
+105:39; Isaiah 8:10; 40:26; Hosea 13:8; Amos 9:9; Nahum 2:12; Matthew 27:5 checked at bible-api.com
+(`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `Ruth`,
+`1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, `Hos`, `Amos`, `Nah`, and `Zeph`;
+occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: the Greek of 17:3; the sense
+*brook* for *mîḵal*; the usual reading of Ahithophel's motive; the reading of Psalms 41 and 55 as of him; the Greek verb
+shared by 2 Samuel 17:23 and Matthew 27:5.

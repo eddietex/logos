@@ -176,3 +176,11 @@ sons and this pericope delivers the herds.
 **Two pericopes of household arithmetic and animal husbandry, and the promise of 28:13–15 is kept in
 both without being quoted in either.** It is the same construction the wiki notes at 16:10 and 21:1:
 **Genesis prefers to let a promise arrive unannounced and let the reader do the matching.**
+
+### As the sand that is by the sea, mustered — 2 Samuel 17:11 and 1 Kings 4:20
+
+Hushai's counsel: *that all Israel be gathered together to you, from Dan even to Beersheba, as the sand that is by the sea
+for multitude* (17:11, [[The Counsel of Ahithophel and Hushai]]). *Kaḥôl ʾăšer-ʿal-hayyām lārōḇ* in this form occurs in the WLC files checked only here and in
+*Judah and Israel were numerous as the sand which is by the sea in multitude, eating and drinking and making merry*
+(1 Kings 4:20, WEB checked). The promise's number is counted twice under David's sons: once as an army raised against
+him, once as Solomon's contented people. Source: stored WEB Genesis 22:17; 2 Samuel 17:11. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -1076,7 +1076,25 @@ Saul (1 Samuel 20:1). The day ends *weary; and he refreshed himself there* (16:1
 Source: stored WEB Exodus 23:12; 31:17; 1 Samuel 20:1; 26:8–11; 2 Samuel 1:15–16; 3:28; 4:12; 7:12; 9:9; 16:1–14.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *There lacked not one* — 2 Samuel 16:15–17:22
+
+Absent from the city chapter, he is its subject. His concubines, left *to keep the house* (15:16), are taken on his own
+roof, where he once saw Bathsheba (11:2), *in the sight of all Israel* (16:22), as Nathan said (12:11–12). Ahithophel,
+his counselor, plans to strike him alone that night while he is *weary and weak-handed* (17:1–2). Hushai, his friend,
+describes him to his son as *a man of war* who *will not lodge with the people*, his men *like a bear robbed of her cubs*
+(17:8); *mar-nep̄eš*, *bitter of soul*, is what they were when they came to him at Adullam (1 Samuel 22:2). His prayer
+at the ascent, *turn the counsel of Ahithophel into foolishness* (15:31), and his charge to Hushai, *defeat for me the
+counsel of Ahithophel* (15:34), are followed by *Yahweh had ordained to defeat the good counsel of Ahithophel* (17:14); the
+narrator does not link the prayer to the outcome. Warned by Jonathan and Ahimaaz, *Arise and pass quickly over the
+water*, he crosses the Jordan in the night, and *by the morning light there lacked not one of them who had not gone over
+the Jordan* (17:21–22), the word of Ziklag, *nothing lacking* (1 Samuel 30:19). See [[The Counsel of Ahithophel and Hushai]] and
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]].
+
+Source: stored WEB 1 Samuel 22:2; 30:19; 2 Samuel 11:2; 12:11–12; 15:16, 31, 34; 16:15–17:22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
+- 2 Samuel 16:15–17:22 — his concubines taken on his roof; Ahithophel's plan to strike him alone defeated by Hushai's;
+  warned by the priests' sons, crosses the Jordan by morning with not one lacking. [[The Counsel of Ahithophel and Hushai]]
 - 2 Samuel 16:1–14 — gives Ziba Mephibosheth's estate on his report; cursed and stoned by Shimei at Bahurim; refuses
   Abishai, *let him curse*; arrives weary and is refreshed. [[Ziba and Shimei]]
 - 2 Samuel 15:13–37 — flees Jerusalem on foot; leaves ten concubines; sends back Ittai, who refuses; sends back the ark,
@@ -1223,6 +1241,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
   [[Ishbosheth Made King over Israel]].
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; 17:1–3, 8–12, 16, 21–22; the concubines; *I will strike the king
+  only*; *a man of war*; *there lacked not one*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–14; *all that belongs to Mephibosheth is yours*; *you man of blood*; *Leave him
   alone, and let him curse*; *he refreshed himself there*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:13–37; *Arise, and let us flee*; *Let him do to me as seems good to him*; the

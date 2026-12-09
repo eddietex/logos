@@ -930,7 +930,21 @@ pair as *the king's counselor* and *the king's friend* (1 Chronicles 27:33, WEB 
 fills chapters 16–17 is set up here, before Ahithophel has said a word. See [[David Flees Jerusalem]] and [[Hushai]]. Source:
 stored WEB 2 Samuel 15:31–34. WEB 1 Chronicles 27:33 checked, 2026-12-09.
 
+### *As if a man inquired at the inner sanctuary of God* — 2 Samuel 16:20–17:14
+
+Ahithophel's counsel is given the highest praise the narrative has for a man's advice: *as if a man inquired at the inner
+sanctuary of God*, with David and with Absalom alike (16:23). Two counsels are then set side by side, Ahithophel's speed
+and Hushai's mass, and the narrator calls the first *the good counsel* (17:14). Hushai wins with images, not argument: a
+bear robbed of her cubs, a pit, the sand, the dew, a city dragged by ropes (17:8–13). Wisdom in this chapter is not the
+same as loyalty, and not the same as success: the wise counsel is the disloyal one, and it fails *for Yahweh had
+ordained* it (17:14), as Proverbs says, *There is no wisdom nor understanding nor counsel against Yahweh* (21:30). See
+[[The Counsel of Ahithophel and Hushai]], [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]], and
+[[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]]. Source: stored WEB 2 Samuel 16:20–17:14;
+Proverbs 21:30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
+  Ahithophel* defeated.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31–34; the prayer against Ahithophel's counsel; Hushai sent to defeat it.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *Ahithophel the Gilonite, David's counselor*, sent for by Absalom.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2, 17, 20; *a wise woman*; *My lord is wise, according to the wisdom of an

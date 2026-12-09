@@ -705,7 +705,17 @@ Ecclesiastes 8:4). He does not claim to know; he says *It may be* (*ʾûlay*) th
 [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]]. Source: stored WEB Job 9:12; Ecclesiastes 8:4;
 2 Samuel 15:26; 16:10–12. Hebrew WLC, 2026-12-09.
 
+### *Yahweh had ordained to defeat the good counsel* — 2 Samuel 17:14
+
+*For Yahweh had ordained to defeat the good counsel of Ahithophel, to the intent that Yahweh might bring evil on Absalom*
+(17:14). The narrator, who has let events run through human choices since chapter 13, says outright who made this one.
+The means are all human: a friend's speech, a king's second opinion, the priests, a servant girl, two runners, a woman
+with a well; the narrator assigns the cause anyway. *Hēp̄ēr ʿēṣâ*, *break counsel*, is the verb of David's charge to
+Hushai (15:34) and of the narrator's sentence (17:14). See [[The Counsel of Ahithophel and Hushai]] and
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 2 Samuel 15:34; 17:14–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:25–26; *Let him do to me as seems good to him*; the ark sent back.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:12; *may Yahweh do what seems good to him*, Joab's charge before battle.

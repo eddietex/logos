@@ -10,7 +10,7 @@ tags: [connection]
 - [[David Flees Jerusalem]] — **2 Samuel 15:23, 30–31** — *The king also himself passed over the brook Kidron* (23);
   *David went up by the ascent of the Mount of Olives, and wept as he went up* (30); *Ahithophel is among the
   conspirators with Absalom* (31). Stored WEB.
-- **2 Samuel 17:23** *(not yet ingested)* — *When Ahithophel saw that his counsel was not followed, he saddled his
+- [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 17:23** — *When Ahithophel saw that his counsel was not followed, he saddled his
   donkey, arose, and went home, to his city, and set his house in order, and hanged himself.* Stored WEB.
 - **Psalm 41:9** — *Yes, my own familiar friend, in whom I trusted, who ate bread with me, has lifted up his heel against
   me.* WEB checked; heading *Of David* (WLC 41:1).
@@ -63,3 +63,16 @@ Ahithophel as a type of Judas.
 Beyond the summit, the same day, Abishai offers to take off Shimei's head and David refuses him, as Jesus will refuse
 Peter's sword in the garden across the Kidron (John 18:10–11, WEB checked). That correspondence is traced on
 [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. See [[Ziba and Shimei]].
+
+### 2 Samuel 17:23 now ingested
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. Ahithophel's end is told without comment: he *saddled his donkey, arose, and went home, to his city,
+and set his house in order, and hanged himself; and he died, and was buried in the tomb of his father*. *Wayyēḥānaq*
+occurs elsewhere in the WLC files checked only at Nahum 2:12 (WLC 2:13). Matthew's *He went away and hanged himself*
+(27:5) is the only other account of a man hanging himself in the Bible (recalled, not checked). **What does not fit** is kept beside what
+does: Ahithophel was David's *counselor* (15:12), not the one who *ate bread with me* (Psalm 41:9), and Chronicles keeps the
+title *the king's friend* for Hushai (1 Chronicles 27:33); his death comes when his counsel is refused, not in remorse; and
+he is buried with his father. Psalm 55:12–14, *it was you, a man like me, my companion, and my familiar friend … We walked
+in God's house with company* (WEB checked), is often read of him (recalled, not checked); it names no one. Source: stored
+WEB 2 Samuel 15:12; 17:23. WEB Psalms 41:9; 55:12–14; Matthew 27:5; 1 Chronicles 27:33 checked at bible-api.com, 2026-12-09.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

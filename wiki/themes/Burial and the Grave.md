@@ -338,8 +338,16 @@ Deuteronomy 21:23 requires. See [[The Murder of Ishbosheth]]. Source: stored WEB
 1 Kings 1:21 it becomes the formula for the death of kings, David first (1 Kings 2:10). Chronicles has *go to be with
 your fathers* (1 Chronicles 17:11). See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 47:30; Deuteronomy 31:16. Hebrew WLC, 2026-12-01.
 
+### *Buried in the tomb of his father* — 2 Samuel 17:23
+
+Ahithophel, a traitor dead by his own hand, *was buried in the tomb of his father* (17:23), as Asahel was (2:32) and as
+Gideon and Samson were (Judges 8:32; 16:31). No rite is denied him and no comment made. Absalom, whom he served, will be
+thrown *into the great pit in the forest* under a heap of stones (18:17, stored WEB). See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB
+Judges 8:32; 16:31; 2 Samuel 2:32; 17:23; 18:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:23; Ahithophel *buried in the tomb of his father*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:12; *when your days are fulfilled, and you sleep with your fathers*.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:12; Ishbosheth's head buried *in Abner's grave in Hebron*.
 - [[Joab Murders Abner]] — 2 Samuel 3:31–32; the king follows the bier; Abner buried in Hebron, and the king weeps at his grave.

@@ -410,7 +410,17 @@ put out (13:15–17). See [[Amnon and Tamar]], [[Lie with Me - Potiphar's Wife a
 [[Dinah and Tamar - Two Rapes and Two Avenging Brothers]]. Source: stored WEB Genesis 34:2; 39:7, 12; Leviticus 18:9,
 11; 20:17; Deuteronomy 22:25; 27:22; 2 Samuel 13:11–17. Hebrew WLC, 2026-12-09.
 
+### *Absalom went in to his father's concubines* — 2 Samuel 16:21–22
+
+The act the law forbids as *your father's nakedness* (Leviticus 18:8; 20:11) is here a political counsel: *Then all
+Israel will hear that you are abhorred by your father. Then the hands of all who are with you will be strong* (16:21).
+It is done in a tent on the roof *in the sight of all Israel* (16:22), the place and the publicity of Nathan's sentence
+(12:11–12). The women are not consulted or heard. See [[The Counsel of Ahithophel and Hushai]],
+[[Lying with the Father's Concubine - A Claim on the Succession]], and [[David's Ten Concubines]]. Source: stored WEB
+Leviticus 18:8; 20:11; 2 Samuel 12:11–12; 16:21–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; Absalom and his father's concubines, *in the sight of all Israel*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *Come, lie with me, my sister*; *he forced her, and lay with her*; a
   half-sister.
 - [[Nathan's Parable]] — 2 Samuel 12:9–11; *have taken his wife*; *he will lie with your wives*.

@@ -73,3 +73,10 @@ Sources: stored WEB Joshua 2:1–24; 6:22–25; 1 Samuel 19:10–17; 25:44; 2 Sa
 stored WEB since 2026-12-01). Acts 9:23–25 and 2 Corinthians 11:32–33 checked at bible-api.com (`translation=web`), 2026-11-28. Hebrew
 from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `2Sam` and `Ruth`; occurrence
 claims cover those files only. The Greek of Acts and 2 Corinthians was not checked.
+
+### A third woman — 2 Samuel 17:18–20
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. The woman of Bahurim hides David's messengers in a well and sends Absalom's servants off with *They have
+gone over the brook of water*. The word for *brook*, *mîḵal*, is found in the WLC files checked only there, and it is
+spelled and pointed as *Michal*. The wiki records the identity of spelling and claims no wordplay. See
+[[The Woman of Bahurim]]. Source: stored WEB 1 Samuel 19:11–17; 2 Samuel 17:18–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

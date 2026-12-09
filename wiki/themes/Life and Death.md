@@ -1125,7 +1125,16 @@ return to me* (12:23). She adds that God *does not take away life, but devises m
 outcast from him* (14:14). See [[The Wise Woman of Tekoa]]. Source: stored WEB Genesis 2:17; 2 Samuel 12:14, 23; 14:14.
 Hebrew WLC, 2026-12-09.
 
+### *He set his house in order, and hanged himself* — 2 Samuel 17:23
+
+*When Ahithophel saw that his counsel was not followed, he saddled his donkey, arose, and went home, to his city, and set
+his house in order, and hanged himself; and he died* (17:23). The other deaths by a man's own hand or at his asking in the
+text so far are on the battlefield (Judges 9:54; 16:30; 1 Samuel 31:4–5); this one is at home, after *set his house in
+order*, the order Isaiah gives the dying Hezekiah (2 Kings 20:1, WEB checked). The text gives no verdict. See [[The Counsel of Ahithophel and Hushai]] and
+[[Ahithophel]]. Source: stored WEB Judges 9:54; 16:30; 1 Samuel 31:4–5; 2 Samuel 17:23. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:23; Ahithophel sets his house in order and hangs himself.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:14; *we must die, and are like water spilled on the ground*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:39; *comforted concerning Amnon, since he was dead*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:18–23; *while the child was yet alive … now he is dead*; *I will go to him, but he will not return to me*.

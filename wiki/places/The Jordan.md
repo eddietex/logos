@@ -421,6 +421,8 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 
 ## Appears in
 
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:16, 21–22; *pass quickly over the water*; *there lacked not one of them who had
+  not gone over the Jordan*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:17; David *passed over the Jordan* to Helam.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:29; Abner and his men pass over the Jordan by night retreating to
   Mahanaim.
@@ -538,3 +540,4 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
   [[The Death of Saul and His Sons]]
 - Abner and his men cross the Jordan by night retreating from Gibeon to Mahanaim — 2 Samuel 2:29,
   [[The Battle at the Pool of Gibeon]]
+- David and all his people cross by night, not one lacking — 2 Samuel 17:22, [[The Counsel of Ahithophel and Hushai]]

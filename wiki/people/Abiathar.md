@@ -75,6 +75,13 @@ father. David sends him back with Zadok, and his son [[Jonathan (son of Abiathar
 (1 Samuel 22:20–23; 23:6) does not go with him from Absalom; he is sent to the city. See [[David Flees Jerusalem]].
 Source: stored WEB 1 Samuel 22:20–23; 23:6; 2 Samuel 8:17; 15:24–36. Hebrew WLC, 2026-12-09.
 
+### *Hushai said to Zadok and to Abiathar the priests* — 2 Samuel 17:15–16
+
+The arrangement of 15:35–36 is used: *Ahithophel counseled Absalom and the elders of Israel that way; and I have counseled
+this way. Now therefore send quickly, and tell David* (17:15–16). The priests are the middle of the chain, Hushai to them,
+a servant girl to their sons at En Rogel, their sons to David (17:17). Nothing is said of what they did themselves. See
+[[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 15:35–36; 17:15–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -85,10 +92,12 @@ Source: stored WEB 1 Samuel 22:20–23; 23:6; 2 Samuel 8:17; 15:24–36. Hebrew 
 - Named as the father of *Ahimelech*, priest with Zadok — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Goes up while the people pass out of Jerusalem; sent back with Zadok and the ark, his son Jonathan to carry word —
   2 Samuel 15:24, 27–29, 35–36, [[David Flees Jerusalem]]
+- Told both counsels by Hushai, sends word by his son — 2 Samuel 17:15–17, [[The Counsel of Ahithophel and Hushai]]
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24, 27–29, 35–36; *Abiathar went up*; sent back to the city.
 - [[David's Victories and Officials]] — 2 Samuel 8:17; named only as the father of *Ahimelech*, priest with Zadok.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7; *Please bring the ephod here to me*.

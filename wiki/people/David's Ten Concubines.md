@@ -25,12 +25,25 @@ them with sustenance, but didn't go in to them. So they were shut up to the day 
 
 Source: stored WEB 2 Samuel 5:13; 12:11; 15:16; 16:21–22; 20:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *In the sight of all Israel* — 2 Samuel 16:21–22
+
+Ahithophel names them in the narrator's words, *your father's concubines that he has left to keep the house* (16:21), and
+the reason is publicity: *all Israel will hear that you are abhorred by your father*. *So they spread a tent for Absalom
+on the top of the house, and Absalom went in to his father's concubines in the sight of all Israel* (16:22). The roof is
+the one from which David saw Bathsheba (11:2), and *in the sight of all Israel* carries out Nathan's *before all Israel,
+and before the sun* (12:12). Nothing is said of the women's will or words; they are the sign of the house, taken with it.
+See [[The Counsel of Ahithophel and Hushai]], [[Lying with the Father's Concubine - A Claim on the Succession]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 11:2; 12:11–12;
+15:16; 16:21–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Left in Jerusalem *to keep the house* when David flees — 2 Samuel 15:16, [[David Flees Jerusalem]].
-- Taken by Absalom on the roof, *in the sight of all Israel* — 2 Samuel 16:21–22 *(not yet ingested)*.
+- Taken by Absalom on the roof, *in the sight of all Israel* — 2 Samuel 16:21–22,
+  [[The Counsel of Ahithophel and Hushai]].
 - Shut up *to the day of their death, living in widowhood* — 2 Samuel 20:3 *(not yet ingested)*.
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; *Go in to your father's concubines*; *in the sight of all Israel*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:16; *ten women, who were concubines, to keep the house*.
 
 ## Related people
@@ -42,3 +55,5 @@ Source: stored WEB 2 Samuel 5:13; 12:11; 15:16; 16:21–22; 20:3. Hebrew WLC (Op
 - [[Sexual Sin]]
 - [[The Poor and the Vulnerable]]
 - [[Marriage]]
+- [[Seeing and Being Seen]]
+- [[Judgment]]

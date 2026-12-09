@@ -598,7 +598,17 @@ granted without a word (14:33). See [[Absalom Returns to the King]] and
 [[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]]. Source: stored WEB Genesis
 32:20; 2 Samuel 14:25–33. Hebrew WLC, 2026-12-09.
 
+### *In the sight of all Israel*; *a boy saw them* — 2 Samuel 16:22; 17:17–23
+
+The chapter turns on who sees. Absalom's act is staged *ləʿênê kol-yiśrāʾēl*, *in the sight of all Israel* (16:22),
+as David's was done *in secret* (12:12). The priests' sons *might not be seen to come into the city* (*ləhērāʾôṯ*), and
+*a boy saw them* (17:17–18); the woman's covering means *nothing was known* (17:19). And Ahithophel's end begins with
+sight: *When Ahithophel saw that his counsel was not followed* (17:23). See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 12:12;
+16:22; 17:17–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
+  them*; *Ahithophel saw*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:25–33; Absalom's beauty; *he didn't see the king's face*; *let me see the king's face*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:24; *let him not see my face*.
 - [[Amnon and Tamar]] — 2 Samuel 13:5–8; *in my sight, that I may see it*; Amnon watches Tamar bake.

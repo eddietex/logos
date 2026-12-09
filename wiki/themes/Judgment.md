@@ -1283,7 +1283,17 @@ failed to appoint hearers, the narrator does not say. See [[Absalom's Conspiracy
 [[Too Heavy for You Alone - Exodus 18, Numbers 11, and Deuteronomy 1]]. Source: stored WEB Exodus 18:13–22; Deuteronomy
 1:16–17; 16:18; 2 Samuel 15:2–6.
 
+### *Before all Israel, and before the sun* — 2 Samuel 16:22; 17:14
+
+Nathan's sentence on David, *I will take your wives before your eyes, and give them to your neighbor … I will do this
+thing before all Israel, and before the sun* (12:11–12), is carried out on the palace roof (16:22). The narrator does not
+cite it. Two chapters later the same word of judgment, *rāʿâ*, *evil*, turns toward the son: *that Yahweh might bring evil
+on Absalom* (17:14). See [[The Counsel of Ahithophel and Hushai]] and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 12:11–12; 16:22;
+17:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–29; the first son of David killed by another; no verdict given.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:15–18; *Yahweh struck the child*; the sentence of 12:14 carried out on the seventh day.

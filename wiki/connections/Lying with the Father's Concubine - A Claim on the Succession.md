@@ -19,7 +19,7 @@ tags: [connection]
   defiled his father's couch, his birthright was given to the sons of Joseph."*
 - [[Abner Comes Over to David]] — **2 Samuel 3:7–8** — Abner and [[Rizpah]], Saul's concubine, and Ish-bosheth's
   accusation: *"Why have you gone in to my father's concubine?"*
-- **2 Samuel 16:21–22** — [[Ahithophel]]'s counsel to **Absalom**: *"Go in to your father's concubines …
+- [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 16:21–22** — [[Ahithophel]]'s counsel to **Absalom**: *"Go in to your father's concubines …
   then the hands of all who are with you will be strong"*, performed *"on the roof, in the sight of
   all Israel."*
 - [[Nathan's Parable]] — **2 Samuel 12:11–12** — Nathan's oracle, which that roof fulfils: *"I will take your wives before
@@ -180,3 +180,12 @@ whoever has the house has them. See [[David's Ten Concubines]]. Source: stored W
 passed.** *"Because you went up to your father's bed, then defiled it. He went up to my couch"*,
 fourteen chapters late. **And the last clause is in the third person**: [[Jacob]] stops addressing
 [[Reuben]] mid-verse and finishes the sentence to the room.
+
+### 2 Samuel 16:20–23 now ingested
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. **A correction to the quotation above.** The WEB does not have *on the roof*; it has *they spread a tent
+for Absalom on the top of the house* (16:22); the Hebrew is *ʿal-haggāḡ*, the roof of 11:2, so the identification
+stands. Ahithophel's words confirm the table's reading of Absalom's case: the reason given is not desire but what *all
+Israel will hear*, and what it will do to *the hands of all who are with you* (16:21). The counsel is asked in the plural,
+*hāḇû lāḵem ʿēṣâ* (16:20), the words of the Levite's demand after Gibeah, *give here your advice and counsel* (Judges
+20:7). Source: stored WEB Judges 20:7; 2 Samuel 11:2; 16:20–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

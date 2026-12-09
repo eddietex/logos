@@ -161,3 +161,10 @@ Sources: Proverbs 16:28; 17:9, 17; 18:19, 24; 19:7; 27:6, 10; Job 2:11; 6:14–1
 bible-api.com (`translation=web`) on 2026-10-25; 1 Samuel has since been stored, and 18:1, 3 and
 Deuteronomy 13:6 were re-read from `raw/bible/` on 2026-11-21. Hebrew of 1 Samuel 18:1, 3 and Deuteronomy
 13:7 from the WLC (OpenScriptures morphhb).
+
+### *Is this your kindness to your friend?* — 2 Samuel 16:16–19
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. Absalom to Hushai, *rēʿeh dāwiḏ*, *David's friend*: *Is this your kindness (ḥesed) to your friend? Why
+didn't you go with your friend?* (16:17). The question assumes the proverb, that a friend's *ḥesed* is shown in adversity,
+and the answer is that it is being shown, in a way the questioner cannot see. Hushai stays at the side of his friend's enemy
+for his friend's sake. Source: stored WEB 2 Samuel 15:37; 16:16–19; Proverbs 17:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

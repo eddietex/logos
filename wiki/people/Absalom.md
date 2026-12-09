@@ -158,10 +158,24 @@ bowels, seeks my life* (16:11): the promise's phrase for the heir (7:12), and th
 [[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]]. Source: stored WEB 1 Samuel 15:28; 20:1; 2 Samuel
 7:12; 16:8, 11. Hebrew WLC, 2026-12-09.
 
+### *Absalom went in to his father's concubines* — 2 Samuel 16:15–17:14
+
+He enters Jerusalem with *all the people, the men of Israel*, and Ahithophel (16:15). Hushai's *Long live the king!* he
+takes as his own, and he mocks Hushai's loyalty, *Is this your kindness to your friend?* (16:16–17), and is answered by a
+vow that names no king. On Ahithophel's counsel he goes in to his father's ten concubines in a tent on the palace roof,
+*in the sight of all Israel* (16:21–22): Nathan's *he will lie with your wives in the sight of this sun* (12:11), carried
+out by the son whom the sentence never named. He approves Ahithophel's plan to strike David that night, then asks Hushai
+too (17:4–6), for no reason the text gives, and with *all the men of Israel* prefers Hushai's (17:14). The narrator
+names the cause: *to the intent that Yahweh might bring evil on Absalom*. Hushai's plan puts *your own person*, *your face*,
+in the battle (17:11), and his description of David *hidden in some pit* (17:9) anticipates Absalom's own body thrown
+*into the great pit in the forest* (18:17, stored WEB). See [[The Counsel of Ahithophel and Hushai]] and
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 2 Samuel 12:11; 16:15–17:14;
+18:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
-  12:11, [[Nathan's Parable]]; carried out at 16:22 *(not yet ingested)*.
+  12:11, [[Nathan's Parable]]; carried out at 16:22, [[The Counsel of Ahithophel and Hushai]].
 - Tells Tamar *hold your peace*; takes her into his house; speaks to Amnon *neither good nor bad* — 2 Samuel 13:20–22,
   [[Amnon and Tamar]].
 - Has Amnon killed at his sheep-shearing; flees to Talmai at Geshur for three years — 2 Samuel 13:23–39,
@@ -176,10 +190,13 @@ bowels, seeks my life* (16:11): the promise's phrase for the heir (7:12), and th
   [[David Flees Jerusalem]].
 - Named by Shimei as the one to whom Yahweh has given the kingdom, and by David as *my son … seeks my life* — 2 Samuel
   16:8, 11, [[Ziba and Shimei]].
-- Takes his father's concubines; Ahithophel's counsel and Hushai's; dies in the oak — 2 Samuel 16:15–18:33 *(not yet
-  ingested)*.
+- Enters Jerusalem; *Long live the king!*; takes his father's concubines on the roof; prefers Hushai's counsel to
+  Ahithophel's — 2 Samuel 16:15–17:14, [[The Counsel of Ahithophel and Hushai]].
+- Crosses the Jordan; dies in the oak — 2 Samuel 17:24–18:33 *(not yet ingested)*.
 
 ## Appears in
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–23; 17:1–14, 18, 20; *Absalom went in to his father's concubines in the
+  sight of all Israel*; *that Yahweh might bring evil on Absalom*.
 - [[Ziba and Shimei]] — 2 Samuel 16:8, 11; not present; *Yahweh has delivered the kingdom into the hand of Absalom your
   son*; *my son, who came out of my bowels, seeks my life*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:13–14, 19, 31, 34, 37; *the hearts of the men of Israel are after Absalom*;
@@ -216,6 +233,7 @@ bowels, seeks my life* (16:11): the promise's phrase for the heir (7:12), and th
 - [[Hushai]] — *David's friend*, sent to offer him service and defeat Ahithophel's counsel (15:34, 37)
 - [[Ittai (the Gittite)]] — told by David to *stay with the king* (15:19), and refuses
 - [[David's Ten Concubines]] — his father's, left *to keep the house* (15:16; 16:21–22)
+- [[The Woman of Bahurim]] — who turns his servants aside (17:20)
 
 ## Themes associated
 - [[Kingship and Empire]]
@@ -228,3 +246,5 @@ bowels, seeks my life* (16:11): the promise's phrase for the heir (7:12), and th
 - [[Names and Naming]]
 - [[Judgment]]
 - [[Oaths and Vows]]
+- [[Sexual Sin]]
+- [[Providence]]

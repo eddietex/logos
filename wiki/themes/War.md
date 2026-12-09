@@ -1250,7 +1250,16 @@ the Bathsheba story that Samuel sets inside it. See [[The Capture of Rabbah]] an
 
 Source: stored WEB 2 Samuel 10:1–5; 11:1; 12:26–31. WEB 1 Chronicles 20:1–3 checked at bible-api.com, 2026-12-09.
 
+### Two plans of battle — 2 Samuel 17:1–13
+
+Ahithophel's plan is speed and one death: twelve thousand men, that night, against a king *weary and weak-handed*, *I will
+strike the king only* (17:1–3). Hushai's is delay and mass: all Israel *as the sand that is by the sea*, Absalom at their
+head, falling on David *as the dew falls on the ground*, leaving *not so much as one*, and a city dragged into the river
+(17:11–13). The second is chosen, and by morning David's people are across the Jordan with *not one* lacking (17:22). See
+[[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 17:1–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:1–13; Ahithophel's night strike and Hushai's muster.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; the royal city and the city of waters; David summoned to take the rest; the Ammonite war ended.
 - [[David and Bathsheba]] — 2 Samuel 11:1, 14–25; Rabbah besieged; Uriah placed and killed; *the sword devours one as well as another*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; Ammon's hired Arameans; the battle *before and behind*; Helam; the vassals' peace.

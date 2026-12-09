@@ -18,9 +18,8 @@ tags: [connection]
   utterly to abhor him. Therefore he will be my servant forever.* *(stored WEB)*
 - [[The War with Ammon and Aram]] — **2 Samuel 10:6** — *When the children of Ammon saw that they had become odious to
   David*, they hired Syrian armies. *(stored WEB)*
-- **2 Samuel 16:21** — [[Ahithophel]] to Absalom: *Go in to your father's concubines … Then all Israel will hear that you are
-  abhorred by your father. Then the hands of all who are with you will be strong.* *(WEB checked at bible-api.com,
-  2026-11-30; not yet ingested)*
+- [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 16:21** — [[Ahithophel]] to Absalom: *Go in to your father's concubines … Then all Israel will hear that you are
+  abhorred by your father. Then the hands of all who are with you will be strong.* *(stored WEB)*
 
 ## Analysis
 
@@ -72,3 +71,11 @@ intact. See [[Deception]], [[War]], [[Strife and Peacemaking]], [[David]], and [
 **Sources.** Stored WEB Genesis 34:30; Exodus 5:21; 7:18, 21; 8:14; 16:20, 24; 1 Samuel 13:4; 27:8–12; Proverbs 13:5;
 Ecclesiastes 10:1. 2 Samuel 10:6 and 16:21 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
 (OpenScriptures morphhb), files `Gen`, `Exod`, `1Sam`, `2Sam`, `Prov`, and `Eccl`, checked 2026-11-30.
+
+### 2 Samuel 16:21 now ingested
+
+Ingested as [[The Counsel of Ahithophel and Hushai]]. *Kî-niḇʾaštā ʾeṯ-ʾāḇîḵā*, *that you have made yourself stink with your father*, is the only use in the
+table where the stench is sought on purpose and advised by a counselor, and the purpose is stated: *Then the hands of all
+who are with you will be strong*. Ahithophel's second counsel looks for the opposite in David, *weary and weak-handed*
+(*rəp̄ê yāḏayim*, 17:2). The breach is made on the roof *in the sight of all Israel* (16:22). Source: stored WEB 2 Samuel
+16:21–22; 17:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

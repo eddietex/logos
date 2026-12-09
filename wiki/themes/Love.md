@@ -762,7 +762,14 @@ Leah (*Leah was hated*, Genesis 29:31) and the husband of Deuteronomy 22:13 who 
 then gives the hatred to Absalom: *Absalom hated Amnon* (13:22). See [[Amnon and Tamar]]. Source: stored WEB Genesis
 29:18, 31; 34:3; Deuteronomy 22:13; 2 Samuel 12:24; 13:1–22. Hebrew WLC, 2026-12-09.
 
+### *Is this your kindness to your friend?* — 2 Samuel 16:17
+
+*Zeh ḥasdəḵā ʾeṯ-rēʿeḵā*: Absalom mocks Hushai's *ḥesed* to *David's friend* (16:16–17), and the taunt is exactly true in
+a sense Absalom cannot hear. Hushai's kindness to his friend is to stand before the son and lie. See [[The Counsel of Ahithophel and Hushai]] and
+[[A Friend Loves at All Times - Proverbs 17.17 and Job 6.14]]. Source: stored WEB 2 Samuel 15:37; 16:16–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:17; *Is this your kindness to your friend?*
 - [[Amnon and Tamar]] — 2 Samuel 13:1, 4, 15; *Amnon … loved her*; *the hatred … was greater than the love*.
 
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; *Yahweh loved him*; *Jedidiah*.
