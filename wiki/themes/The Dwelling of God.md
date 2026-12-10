@@ -786,6 +786,15 @@ the temple, *he would dwell in the thick darkness* (1 Kings 8:12). See [[David's
 [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB 2 Samuel 22:7–12; Exodus 20:21; 1 Samuel 1:9; 3:3;
 2 Samuel 7:5–7. 1 Kings 8:12 at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *Yahweh's Tent* — 1 Kings 2:28–30
+
+*Joab fled to Yahweh's Tent, and held onto the horns of the altar.* *ʾŌhel YHWH* is in the WLC only in 2:28–30. Which tent
+is not said: the tent David pitched for the ark in Jerusalem (2 Samuel 6:17), from which Zadok took the oil (1 Kings 1:39),
+or the tabernacle that Chronicles places at Gibeon (1 Chronicles 16:39; 2 Chronicles 1:3, WEB checked). The tent is a
+place of refuge that does not protect a man with blood on him. See [[Abiathar Banished and Joab Killed]] and
+[[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB 2 Samuel 6:17;
+1 Kings 1:39; 2:28–30.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -948,6 +957,7 @@ the temple, *he would dwell in the thick darkness* (1 Kings 8:12). See [[David's
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:14; *"Yahweh your God walks in the middle of your
   camp"*.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:2, 15; the name at the chosen place and the *"holy habitation"* in heaven.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–30; *Yahweh's Tent*.
 
 ## Related themes
 

@@ -14,7 +14,7 @@ tags: [connection]
   son of Zeruiah did to me, even what he did to the two captains of the armies of Israel, to Abner the son of Ner, and
   to Amasa the son of Jether, whom he killed, and shed the blood of war in peace … don't let his gray head go down to
   Sheol in peace.*
-- **1 Kings 2:31–34** *(not yet ingested; WEB checked at bible-api.com)* — Solomon to Benaiah: *take away the blood,
+- [[Abiathar Banished and Joab Killed]] — **1 Kings 2:31–34** (stored WEB) — Solomon to Benaiah: *take away the blood,
   which Joab shed without cause, from me and from my father's house. Yahweh will return his blood on his own head …
   and my father David didn't know it … So their blood will return on the head of Joab, and on the head of his offspring
   forever. But for David … there will be peace forever from Yahweh.*
@@ -91,6 +91,21 @@ own wrong first and the two dead men after it; at Hebron he had said the opposit
 *guiltless* of Abner's blood (2 Samuel 3:28). *Dəmê milḥāmâ*, *the blood of war*, is in the WLC only in 1 Kings 2:5,
 twice. The verse's *in peace* (*bəšālōm*) is answered in the next: *don't let his gray head go down to Sheol in peace*
 (2:6), the same two words, and Shimei's sentence ends *with blood* (*bəḏām*, 2:9). *Do therefore according to your
-wisdom* (2:6) leaves the manner to Solomon; the narrative carries it out at 2:28–34 (stored WEB; not yet ingested). See
+wisdom* (2:6) leaves the manner to Solomon; the narrative carries it out at 2:28–34 ([[Abiathar Banished and Joab Killed]]). See
 [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 2 Samuel 3:28; 1 Kings
 2:5–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 2:28–34 now ingested
+
+[[Abiathar Banished and Joab Killed]]. The table above is now read from the stored text. Solomon's sentence adds three
+things to David's. It names the blood as *dəmê ḥinnām*, *blood … without cause* (2:31), the phrase of Jonathan's plea and
+Abigail's warning (1 Samuel 19:5; 25:31); see [[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]].
+It ranks the dead above the killer, *two men more righteous and better than he* (2:32); see
+[[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]]. And it divides the two
+captains by kingdom, *captain of the army of Israel* and *captain of the army of Judah* (2:32), where David's charge had
+both as *captains of the armies of Israel* (2:5). *Wəʾāḇî ḏāwiḏ lōʾ yāḏāʿ* (2:32) is now said of both deaths; at 2 Samuel
+3:26 it was said of Abner's recall only, and 20:8–10 does not say what David knew of Amasa's. *Šālôm ʿaḏ-ʿôlām*, *peace
+forever* (2:33), is in the WLC only here. The burial is the last contrast: Abner buried at Hebron with the king weeping
+at the grave (2 Samuel 3:32), Joab buried *in his own house in the wilderness* (1 Kings 2:34) on the king's order and with
+no mourning narrated. Source: stored WEB 1 Samuel 19:5; 25:31; 2 Samuel 3:26–32; 20:8–10; 1 Kings 2:5, 28–34. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.

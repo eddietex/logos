@@ -48,7 +48,7 @@ sixth and final occurrence in the book is the Hiphil *wayyaʾămēn* at 27:12, w
 raid report ([[David Among the Philistines at Ziklag]]). See [[Saul Kills the Priests of Nob]].
 
 **Whose house?** 1 Samuel 2:35 does not name the faithful priest. Readers identify him with Samuel (3:20),
-with Zadok, whom Solomon puts *in the place of Abiathar* (1 Kings 2:35, WEB checked), or, in Christian
+with Zadok, whom Solomon puts *in the place of Abiathar* (1 Kings 2:35, [[Abiathar Banished and Joab Killed]]), or, in Christian
 reading, with a priest fulfilled in the Messiah. The *sure house* fits Zadok's line, which serves in the
 temple after the house of Eli is removed; it fits Samuel's less well, since his sons *didn't walk in his
 ways* (8:3, stored WEB). The wiki reports the readings and settles none. See
@@ -66,3 +66,12 @@ readers of Samuel and Kings, not settled here.
   replaces a failed house with a faithful one, first at the altar and then on the throne.
 - See also [[Faithful in All My House - Numbers 12.7 and Hebrews 3]],
   [[His King and His Anointed - Hannah's Song and David's]], [[Priesthood]], and [[Kingship and Empire]].
+
+### 1 Kings 2:26–35 now ingested
+
+[[Abiathar Banished and Joab Killed]]. Kings cites the word on Eli's house when Abiathar is removed (2:27) and, eight verses
+later, records that *the king put Zadok the priest in the place of Abiathar* (2:35). It does not cite 1 Samuel 2:35, the
+*faithful priest*, or use *neʾĕmān* of Zadok; the identification remains a reader's, and both readings above stand.
+Chronicles has the assembly anoint *Zadok to be priest* at Solomon's second making king (1 Chronicles 29:22, WEB checked),
+and 1 Kings 4:4 still lists *Zadok and Abiathar* as priests (stored WEB; not yet ingested). Source: stored WEB 1 Samuel
+2:35; 1 Kings 2:27, 35; 4:4. WEB 1 Chronicles 29:22 checked at bible-api.com (`translation=web`), 2026-12-10.

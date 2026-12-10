@@ -16,8 +16,8 @@ tags: [connection]
   it around on the horns of the altar.* (stored WEB; likewise Exodus 29:12 and Leviticus 4:7, 18, 25, 30, 34; 8:15; 9:9)
 - [[Adonijah Takes Hold of the Altar]] — **1 Kings 1:50–53** — *Adonijah was afraid because of Solomon; and he arose,
   and went, and hung onto the horns of the altar.* (stored WEB)
-- **1 Kings 2:28–34** *(not yet ingested)* — *Joab fled to Yahweh's Tent, and held onto the horns of the altar*; *No;
-  but I will die here*; Benaiah *fell on him, and killed him*. (stored WEB)
+- [[Abiathar Banished and Joab Killed]] — **1 Kings 2:28–34** — *Joab fled to Yahweh's Tent, and held onto the horns of
+  the altar*; *No; but I will die here*; Benaiah *fell on him, and killed him*. (stored WEB)
 - **Amos 3:14** *(not yet ingested)* — *I will also visit the altars of Bethel; and the horns of the altar will be cut
   off, and fall to the ground.* (WEB checked)
 - **Psalm 118:27** and **Jeremiah 17:1** *(not yet ingested)* — *Bind the sacrifice with cords, even to the horns of the
@@ -70,3 +70,15 @@ Sources: stored WEB Exodus 21:13–14; 27:2; 29:12; Leviticus 4:7, 18, 25, 30, 3
 (OpenScriptures morphhb), all 39 files: *qarnôṯ (ha)mizbēaḥ* in fifteen verses (Exodus 29:12; Leviticus 4:7, 18, 25, 30,
 34; 8:15; 9:9; 16:18; 1 Kings 1:50, 51; 2:28; Jeremiah 17:1; Amos 3:14; Psalm 118:27); *wayyaḥăzēq bəqarnôṯ* only 1
 Kings 1:50; 2:28.
+
+### 1 Kings 2:28–34 now ingested
+
+[[Abiathar Banished and Joab Killed]]. The second row of the table, read in context. Three details belong to Joab's scene
+alone. The place is named, *ʾōhel YHWH*, *Yahweh's Tent*, three times (2:28, 29, 30), and in the WLC only there; which
+tent is not said (David's in Jerusalem, 2 Samuel 6:17 and 1 Kings 1:39, or the Gibeon tabernacle of 1 Chronicles 16:39
+and 2 Chronicles 1:3, WEB checked). The messenger hesitates: Benaiah's first word is *Come out!*, and when Joab answers
+*No; but I will die here* he returns to the king rather than kill at the altar on the first order (2:29–30). And the king
+gives a reason Exodus 21:14 would recognize — *the blood, which Joab shed without cause* — without citing it, and orders
+the killing where Joab stands, *Do as he has said*. Adonijah, who had shed no blood, came down; Joab, who had, did not, and
+was not taken down either. Source: stored WEB Exodus 21:13–14; 2 Samuel 6:17; 1 Kings 1:39, 50–53; 2:28–34. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-10.

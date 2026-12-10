@@ -528,6 +528,14 @@ Offered three punishments, David chooses by the character of the one who punishe
 for his mercies are great* (*kî-rabbîm raḥămāw*). *Let me not fall into man's hand* (24:14). The mercy he appealed to is
 narrated two verses later, before any further plea: *Yahweh relented of the disaster* (24:16). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I will not at this time put you to death* — 1 Kings 2:26
+
+Solomon's reprieve of Abiathar is grounded in the priest's past with David: *because you bore the Lord Yahweh's ark before
+David my father, and because you were afflicted in all in which my father was afflicted*. Mercy here is remembered
+loyalty, and it is partial — he loses his office. The same chapter gives Joab none. See
+[[Abiathar Banished and Joab Killed]] and [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored
+WEB 1 Kings 2:26–34.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -685,6 +693,7 @@ narrated two verses later, before any further plea: *Yahweh relented of the disa
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:3, 12; the beating limited, and *"Your eye shall have no pity"*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:7; *the king spared Mephibosheth*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:14, 16; *for his mercies are great*; *Yahweh relented*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *I will not at this time put you to death*.
 
 ## Related themes
 

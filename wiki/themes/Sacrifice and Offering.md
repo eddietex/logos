@@ -1051,6 +1051,15 @@ named. *Fatlings* (*mərîʾ*) in Samuel–Kings are otherwise only David's *ox 
 sacrifices* (2 Samuel 15:12); see [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]] and
 [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9, 19, 25; 2 Samuel 6:13; 15:12. Hebrew WLC, 2026-12-10.
 
+### Killed at the altar — 1 Kings 2:28–34
+
+Joab holds *the horns of the altar*, the part of it the Law reserves for blood (Exodus 29:12; Leviticus 4:7), and refuses
+to come out. Solomon's order, *Do as he has said, and fall on him*, puts a man's blood at the altar in place of the
+offering's. Exodus 21:14 had said the murderer is to be taken *from my altar, that he may die*; Kings does not cite it,
+and Joab is not taken. See [[Abiathar Banished and Joab Killed]] and
+[[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB Exodus 21:14;
+29:12; Leviticus 4:7; 1 Kings 2:28–34.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1341,6 +1350,7 @@ sacrifices* (2 Samuel 15:12); see [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6,
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:9–12; the king's burnt offering, *to entreat the favor of Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:22–25; *burnt offerings … which cost me nothing*; the altar on the threshing floor.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:9; *sheep, cattle, and fatlings by the stone of Zoheleth*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–34; Joab at the horns of the altar.
 
 ## Related themes
 

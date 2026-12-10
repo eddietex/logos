@@ -17,8 +17,10 @@ tags: [connection]
 - [[The Call of Gideon]] — **Judges 6:22**; *Alas, Lord Yahweh! Because I have seen Yahweh's angel face to face!*
 - [[The Death of Samson]] — **Judges 16:28**; *Lord Yahweh, remember me, please, and strengthen me*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:18–29**; seven times
-- **1 Kings 2:26; 8:53** *(not yet ingested; WEB checked)* — *the Lord Yahweh's ark*; the last words of Solomon's
-  prayer, *when you brought our fathers out of Egypt, Lord Yahweh*
+- [[Abiathar Banished and Joab Killed]] — **1 Kings 2:26** — *because you bore the Lord Yahweh's ark before David my
+  father*. Stored WEB.
+- **1 Kings 8:53** *(not yet ingested; WEB checked)* — the last words of Solomon's prayer, *when you brought our fathers
+  out of Egypt, Lord Yahweh*
 
 ## Analysis
 
@@ -77,3 +79,12 @@ Sources: stored WEB Genesis 15:2–8; Deuteronomy 3:24–26; 9:19, 26; 10:10; Jo
 stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`,
 `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, and `2Chr`, checked 2026-12-01; occurrence claims cover those
 files only, and follow morphhb's lemma 3069.
+
+### 1 Kings 2:26 now ingested
+
+[[Abiathar Banished and Joab Killed]]. Solomon's first use of the title is not an address to Yahweh but a description of
+the ark, in a sentence to a priest: *ʾărôn ʾăḏōnāy YHWH*, *the Lord Yahweh's ark*. In the WLC files that combination is in
+this verse only; the ark is elsewhere *the ark of Yahweh*, *of God*, *of the covenant*, or *of Yahweh, the Lord of all the
+earth* (Joshua 3:13, a different noun, *ʾăḏôn*). It is the one use in the table above that is not in the second person. See
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored WEB Joshua 3:13; 1 Kings 2:26. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-10.

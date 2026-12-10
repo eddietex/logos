@@ -40,6 +40,7 @@ stored WEB 2 Samuel 3:23–37.
 ## Timeline / key events
 - Named as Abner's father and Abiel's son — 1 Samuel 14:50–51.
 - Named in his son's patronymic in David's charge — 1 Kings 2:5, [[David's Charge to Solomon]].
+- Named in his son's patronymic in Joab's sentence — 1 Kings 2:32, [[Abiathar Banished and Joab Killed]].
 
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Abner the son of Ner*.
@@ -49,6 +50,7 @@ stored WEB 2 Samuel 3:23–37.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:5, 14; not present; named in his son's patronymic, *Abner
   the son of Ner*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:50–51; *Ner the father of Abner was the son of Abiel*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; not present; *Abner the son of Ner*.
 
 ## Related people
 - [[Abner]] — his son

@@ -1315,6 +1315,15 @@ judgment, *Let us fall now into Yahweh's hand; for his mercies are great* (24:14
 Beersheba*, and the judgment is stopped short at Jerusalem, *It is enough* (24:15–16). See [[David's Census and the Threshing Floor]] and
 [[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### The house of Eli, and Joab — 1 Kings 2:26–35
+
+Two judgments a generation and more in the making. Eli's house, sentenced at Shiloh (1 Samuel 2:27–36), ends its service in
+Abiathar, judged *worthy of death* and sent away alive (1 Kings 2:26–27). Joab, cursed by David at Hebron (2 Samuel
+3:29) and named in his charge (1 Kings 2:5–6), is killed at the altar with the verdict *Yahweh will return his blood on
+his own head* (2:32). The king's judgment and the word of Yahweh are given side by side; the text does not set them
+against each other. See [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Samuel 2:27–36; 2 Samuel 3:29;
+1 Kings 2:5–6, 26–35.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1773,6 +1782,8 @@ Beersheba*, and the judgment is stopped short at Jerusalem, *It is enough* (24:1
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1; famine *for Saul, and for his bloody house*.
 - [[David's Last Words]] — 2 Samuel 23:6–7; the ungodly *as thorns to be thrust away*, *utterly burned with fire*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:12–16; famine, flight, or pestilence; seventy thousand dead; *It is enough*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35; *worthy of death*; the word on Eli's house; *Yahweh will
+  return his blood on his own head*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

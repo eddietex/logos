@@ -568,6 +568,15 @@ succession. Twelve verses later Adonijah is dead. See [[The Death of Adonijah]] 
 [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]]. Source: stored WEB 1 Kings 2:13–25; 1 Samuel 16:4. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Peace forever from Yahweh* — 1 Kings 2:33
+
+Peace for David's house is made by a death: *So their blood will return on the head of Joab … But for David, for his
+offspring, for his house, and for his throne, there will be peace forever from Yahweh*. *Šālôm ʿaḏ-ʿôlām* is in the WLC only
+here. Joab had *shed the blood of war in peace* (2:5), and David's charge withheld peace from his grave (2:6); the peace
+is given to the house instead. See [[Abiathar Banished and Joab Killed]] and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Kings 2:5–6, 33.
+Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -783,6 +792,7 @@ WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Yahweh Bless You and Keep You]] — Numbers 6:26; *šālôm* given and not negotiated.
 - [[Laws for Going to War]] — Deuteronomy 20:10–12; *"proclaim peace to it"*, and the city that answers with peace.
 - [[The Death of Adonijah]] — 1 Kings 2:13; *Do you come peaceably?* *Peaceably*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:33; *there will be peace forever from Yahweh*.
 
 ## Related themes
 

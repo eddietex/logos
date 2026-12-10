@@ -16,8 +16,10 @@ tags: [connection]
   him down!" He struck him so that he died.* Stored WEB.
 - [[The Death of Adonijah]] — **1 Kings 2:25** — *King Solomon sent Benaiah the son of Jehoiada; and he fell on him, so
   that he died.* Stored WEB.
-- **1 Kings 2:29–34, 46** *(stored WEB; not yet ingested)* — Benaiah against Joab at the altar and against Shimei: *he
-  fell on him, and killed him*; *he went out, and fell on him, so that he died*.
+- [[Abiathar Banished and Joab Killed]] — **1 Kings 2:29–34** — *Go, fall on him*; *Do as he has said, and fall on him,
+  and bury him*; *Benaiah the son of Jehoiada went up and fell on him, and killed him.* Stored WEB.
+- **1 Kings 2:46** *(stored WEB; not yet ingested)* — Benaiah against Shimei: *he went out, and fell on him, so that he
+  died*.
 
 ## Analysis
 
@@ -36,15 +38,19 @@ pointed to.
 | 1 Kings 2:29–34 | Solomon | Benaiah on Joab | *fall on him*; *fell on him, and killed him* |
 | 1 Kings 2:46 | Solomon | Benaiah on Shimei | *fell on him, so that he died* |
 
-**Benaiah's formula.** *Wayyip̄gaʿ-bô wayyāmōṯ*, *and he fell on him, and he died*, occurs in the WLC only in 1 Kings
-2:25, 34, and 46 — the three executions that settle Solomon's kingdom — and each is preceded by Solomon's command.
-Gideon at first told his firstborn to kill the kings, and the boy *didn't draw his sword* (Judges 8:20); Saul's runners
-would not *put out their hand*; Benaiah is never shown hesitating.
+**Benaiah's formula.** *Wayyip̄gaʿ-bô*, *and he fell on him*, closes all three executions that settle Solomon's kingdom
+(1 Kings 2:25, 34, 46), and each is preceded by Solomon's command. *Wayyip̄gaʿ-bô wayyāmōṯ*, *and he fell on him, and he
+died*, occurs in the WLC only at 2:25 and 2:46; at Joab's death the clause is *wayyip̄gaʿ-bô wayəmiṯēhû*, *fell on him,
+and killed him* (2:34). (This page and the pages of the 2:13–25 ingest first gave *wayyāmōṯ* at 2:34 as well; corrected
+2026-12-10 against the WLC.) Gideon at first told his firstborn to kill the kings, and the boy *didn't draw his sword*
+(Judges 8:20); Saul's runners would not *put out their hand*. Benaiah does not refuse, but at the altar he does not act
+at once either: he tells Joab to come out, hears *No; but I will die here*, and goes back to the king for word (2:30).
 
 **Ziklag and Jerusalem.** David's *Go near, and cut him down* (*gaš pəḡaʿ-bô*) was the sentence on a man who said he had
 killed the king; Solomon's three sentences fall on the man who would be king, the general who backed him, and the man
 who cursed the king. The Amalekite's sentence ended *Your blood be on your head* (2 Samuel 1:16); Solomon will say the
-same of Joab and Shimei (1 Kings 2:32–33, 37, 44, stored WEB; not yet ingested). See
+same of Joab (1 Kings 2:32–33, [[Abiathar Banished and Joab Killed]]) and Shimei (2:37, 44, stored WEB; not yet
+ingested). See
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]].
 
 ## Significance
@@ -56,3 +62,16 @@ texts allude to another. See [[Benaiah (son of Jehoiada)]], [[Doeg]], [[Solomon]
 
 Sources: stored WEB Judges 8:20–21; 1 Samuel 22:17–18; 2 Samuel 1:15–16; 1 Kings 2:25–46. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, checked 2026-12-10; occurrence claims cover those files only.
+
+### 1 Kings 2:29–34 now ingested
+
+[[Abiathar Banished and Joab Killed]]. Solomon gives the order twice. The first, *Go, fall on him* (*lēḵ pəḡaʿ-bô*, 2:29),
+is given when he hears Joab is at the altar, before anyone has spoken to him; Benaiah answers it with *Thus says the king,
+"Come out!"* and returns with Joab's refusal. The second, *Do as he has said, and fall on him, and bury him* (*ûp̄əḡaʿ-bô
+ûqəḇartô*, 2:31), comes with the reason, *that you may take away the blood, which Joab shed without cause, from me and from
+my father's house*. Only then *Benaiah … went up and fell on him, and killed him* (2:34). Of the ten verses with *pāḡaʿ bə-*
+of a killing, six are in this chapter (2:25, 29, 31, 32, 34, 46); 2:32 uses it of Joab's own
+killings, *he fell on two men more righteous and better than he*. The verb that executes Joab is the verb that names his
+crime. See [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]] and
+[[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]]. Source: stored WEB 1 Kings 2:25–34, 46.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.

@@ -1387,6 +1387,16 @@ thirty-three years in Jerusalem* (2:11; 2 Samuel 5:5 has *seven years and six mo
 [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 1 Kings 2:1–12; 2 Samuel
 5:5; 7:12–16; 19:23. 1 Chronicles 29:26–28 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *My father David didn't know it* — 1 Kings 2:26–33
+
+Dead, and named five times in Solomon's sentences. He is the reason Abiathar lives, *because you bore the Lord Yahweh's ark
+before David my father, and because you were afflicted in all in which my father was afflicted* (2:26), and the house
+Joab's death clears, *from me and from my father's house* (2:31). Solomon repeats David's own words at Abner's death, *but
+David didn't know it* (2 Samuel 3:26), as *my father David didn't know it*, of both of Joab's killings (2:32), and turns
+David's *I and my kingdom are guiltless before Yahweh forever* (3:28) into *for David, for his offspring, for his house,
+and for his throne, there will be peace forever from Yahweh* (2:33). See [[Abiathar Banished and Joab Killed]] and
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored WEB 2 Samuel 3:26, 28; 1 Kings 2:26–33.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1726,6 +1736,8 @@ thirty-three years in Jerusalem* (2:11; 2 Samuel 5:5 has *seven years and six mo
 - [[David's Charge to Solomon]] — 1 Kings 2:1–11; *I am going the way of all the earth*; *don't let his gray head go down to Sheol in
   peace*; *show kindness to the sons of Barzillai*; *David slept with his fathers*.
 - [[The Death of Adonijah]] — 1 Kings 2:24; dead; *my father David's throne*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26, 31–33; dead; *afflicted in all in which my father was
+  afflicted*; *my father David didn't know it*; *peace forever*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

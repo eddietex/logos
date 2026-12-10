@@ -221,7 +221,8 @@ anoint (1:34), did anything at the spring but go down with the others (1:38).
 - [[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]]
 - [[Adonijah Takes Hold of the Altar]] (1 Kings 1:41, 44–47, 52) — the sound heard at the feast; Jonathan's report; *make his throne
   greater than your throne*; Solomon's first words
-- 1 Kings 2:28; 8:57 *(not yet ingested; stored WEB)* — *Yahweh's Tent*; *as he was with our fathers*
+- [[Abiathar Banished and Joab Killed]] (1 Kings 2:28–30) — *Yahweh's Tent*
+- 1 Kings 8:57 *(not yet ingested; stored WEB)* — *as he was with our fathers*
 - 2 Kings 9:1–3, 13; Esther 6:8–11; Jeremiah 28:6; 1 Chronicles 16:39; 29:22; 2 Chronicles 1:3; 32:30; 33:14 *(not yet
   ingested; WEB checked)*
 

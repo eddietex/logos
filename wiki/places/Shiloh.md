@@ -48,8 +48,8 @@ habitation* and forecasts *the affliction of my habitation* (2:29, 32). *Māʿô
 the WLC files of Genesis through 1 Kings elsewhere only of Yahweh's *holy habitation, from heaven*
 (Deuteronomy 26:15); here it most likely means the sanctuary at Shiloh. 2:32 is textually difficult, and
 many read it as a forecast of the ark's capture and Shiloh's eclipse (chapter 4). 1 Kings 2:27 later
-recalls *Yahweh's word, which he spoke concerning the house of Eli in Shiloh* (WEB checked at
-bible-api.com). See [[A Man of God Against the House of Eli]].
+recalls *Yahweh's word, which he spoke concerning the house of Eli in Shiloh*
+([[Abiathar Banished and Joab Killed]]). See [[A Man of God Against the House of Eli]].
 
 Source: stored WEB 1 Samuel 2:29, 32; Deuteronomy 26:15. 1 Kings 2:27 WEB checked at bible-api.com,
 2026-11-17. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
@@ -159,6 +159,7 @@ Source: stored WEB Joshua 18:1–10.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 - [[The Land Surveyed at Shiloh]] — Joshua 18:1–10.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; named only; *the house of Eli in Shiloh*.
 
 ## Related places
 - [[Ramah]] — Elkanah's home, from which the family goes up yearly (1 Samuel 1:3, 19).

@@ -234,7 +234,7 @@ through Abigail's and Nathan's words to David and Ahijah's to Jeroboam.
 - Genesis 25:34; Numbers 15:31; 2 Samuel 12:9–10 — *despise* —
   [[Despised the Word of Yahweh - Numbers 15.31 and 2 Samuel 12.9]]
 - 1 Samuel 3:11–14; 4:11, 18, 21; 22:18–20 — the word confirmed and fulfilled
-- 1 Kings 2:26–27, 35 — Abiathar thrust out, Zadok installed —
+- [[Abiathar Banished and Joab Killed]] (1 Kings 2:26–27, 35) — Abiathar thrust out, Zadok installed —
   [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]
 - Numbers 12:7; 1 Samuel 3:20; 25:28; 2 Samuel 7:16; 1 Kings 11:38 — *faithful*, *a sure house* —
   [[A Sure House - The Faithful Priest and the House of David]]

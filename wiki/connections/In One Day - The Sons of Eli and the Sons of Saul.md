@@ -44,7 +44,7 @@ book's most faithful character, *he has worked with God today* (14:45), and dies
 his own. Eli dies hearing the news about the ark, and the narrator says it was *when he made mention of the ark of God*
 (4:18); Saul dies with no word of Yahweh in the chapter at all. The sentence on Eli was carried into a further
 generation: Abiathar, the last of the house, is removed in 1 Kings 2:27, *that he might fulfill Yahweh's word, which he
-spoke concerning the house of Eli in Shiloh* (WEB checked; not yet ingested). Saul's house is not ended at Gilboa
+spoke concerning the house of Eli in Shiloh* (see [[Abiathar Banished and Joab Killed]]). Saul's house is not ended at Gilboa
 either: [[Ishbosheth]] reigns two years (2 Samuel 2:8–10; see [[Ishbosheth Made King over Israel]]).
 
 ## Significance

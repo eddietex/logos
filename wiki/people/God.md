@@ -3797,6 +3797,17 @@ the passive of Nathan's *I will establish his kingdom* (2 Samuel 7:12). See [[Da
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:1–12;
 2 Samuel 7:12–16; Leviticus 8:35; Numbers 9:19, 23. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *That he might fulfill Yahweh's word* — 1 Kings 2:26–35
+
+Yahweh does not speak in the pericope. He is named in *the Lord Yahweh's ark* (2:26), in the priesthood Abiathar loses,
+*priest to Yahweh*, and in the narrator's comment that the dismissal was *that he might fulfill Yahweh's word, which he
+spoke concerning the house of Eli in Shiloh* (2:27) — the first fulfilment notice in Kings, reaching back to 1 Samuel
+2:27–36. He is named in *Yahweh's Tent* where Joab holds the altar (2:28–30), and twice in Solomon's verdict: *Yahweh will
+return his blood on his own head* and *peace forever from Yahweh* (2:32–33). The king acts for his own stated reasons;
+the narrator reads one of the acts as Yahweh's word kept. See [[Abiathar Banished and Joab Killed]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Samuel 2:27–36; 1 Kings
+2:26–35.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5100,6 +5111,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   concerning me*.
 - [[The Death of Adonijah]] — 1 Kings 2:15, 23–24; *it was his from Yahweh*; *Solomon swore by Yahweh*; *as Yahweh
   lives, who has established me … and who has made me a house as he promised*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–33; *the Lord Yahweh's ark*; *that he might fulfill Yahweh's
+  word*; *Yahweh's Tent*; *Yahweh will return his blood on his own head*; *peace forever from Yahweh*.
 
 ## Related people
 

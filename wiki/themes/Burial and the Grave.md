@@ -383,6 +383,15 @@ fathers* (*wayyiškaḇ … ʿim-ʾăḇōṯāyw*), *and was buried in David's 
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:10; Genesis
 47:30; Deuteronomy 31:16; 2 Samuel 7:12. Acts 2:29 at bible-api.com, 2026-12-10. Hebrew WLC, 2026-12-10.
 
+### *Buried in his own house in the wilderness* — 1 Kings 2:31, 34
+
+Solomon orders the burial of the man he orders killed, *fall on him, and bury him* (2:31), and *he was buried in his own
+house in the wilderness* (2:34). *Qbr bəḇêṯô* is otherwise only Samuel's burial *at his house at Ramah* (1 Samuel 25:1);
+Joab's brother Asahel lies *in the tomb of his father, which was in Bethlehem* (2 Samuel 2:32). No mourning is narrated,
+where Abner, whom Joab killed, was buried with the king weeping at the grave (3:32). See
+[[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Samuel 25:1; 2 Samuel 2:32; 3:32; 1 Kings 2:31, 34. Hebrew
+WLC, 2026-12-10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -524,6 +533,7 @@ fathers* (*wayyiškaḇ … ʿim-ʾăḇōṯāyw*), *and was buried in David's 
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–6; the men of Jabesh blessed for burying Saul, *this kindness to your lord*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:10–14; Rizpah's vigil, and Saul and Jonathan buried in the tomb of Kish.
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *David slept with his fathers, and was buried in David's city*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31, 34; *bury him*; *buried in his own house in the wilderness*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

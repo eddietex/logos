@@ -514,6 +514,15 @@ Branch for David is *righteous* and *of righteousness*, and *will execute justic
 [[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source: stored WEB 2 Samuel 22:21, 25;
 23:3. Jeremiah 23:5; 33:15 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Two men more righteous and better than he* — 1 Kings 2:32
+
+Solomon ranks Joab's victims above him: *ṣaddiqîm wəṭōḇîm mimmennû*. The comparative *more righteous than* occurs in the
+WLC in five verses; in Genesis 38:26 and 1 Samuel 24:17 the guilty party confesses it of the other, and here the king
+pronounces it over the killer. Abner, whom David once called *worthy to die* (1 Samuel 26:16), is here the righteous one.
+See [[Abiathar Banished and Joab Killed]] and
+[[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]]. Source: stored WEB Genesis
+38:26; 1 Samuel 24:17; 26:16; 1 Kings 2:32. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *One who rules over men righteously*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–27; *according to my righteousness*; the claim against 11–12 recorded, not reconciled.
@@ -766,6 +775,7 @@ Branch for David is *righteous* and *of righteousness*, and *will execute justic
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:13; the returned pledge, *"righteousness to you before Yahweh"*.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:1, 15; the hiphil of *ṣādaq*, and *ṣedeq* for the honest weight.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:7–11; *the righteous acts of Yahweh*, recited as the history of deliverance.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; *two men more righteous and better than he*.
 
 ## Related themes
 

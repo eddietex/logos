@@ -90,33 +90,47 @@ morphhb), 2026-12-10.
 Jonathan names him in the king's escort, *Benaiah the son of Jehoiada, and the Cherethites and the Pelethites* (1:44).
 The servants' wish at the king's bed, *make his throne greater than your throne* (1:47), repeats his own *make his
 throne greater than the throne of my lord king David* (1:37); in the WLC files checked *yəḡaddēl … kisʾô* occurs only in
-those two verses. In the next chapter he is the one Solomon sends against Adonijah (2:25, [[The Death of Adonijah]]) and Joab (2:29–34, stored WEB;
-not yet ingested). See [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:37, 44, 47; 2:25, 29–34.
+those two verses. In the next chapter he is the one Solomon sends against Adonijah (2:25, [[The Death of Adonijah]]) and Joab (2:29–34,
+[[Abiathar Banished and Joab Killed]]). See [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:37, 44, 47; 2:25, 29–34.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ### *He fell on him, so that he died* — 1 Kings 2:25
 
 *King Solomon sent Benaiah the son of Jehoiada; and he fell on him, so that he died* (2:25) — *wayyišlaḥ … bəyaḏ
 bənāyāhû … wayyip̄gaʿ-bô wayyāmōṯ*, literally *sent by the hand of Benaiah*. The three words *wayyip̄gaʿ-bô wayyāmōṯ*
-recur for Joab (2:34) and Shimei (2:46) and nowhere else in the WLC; each time he acts on Solomon's word and says
-nothing. *Pāḡaʿ bə-* is the verb Saul's guard refused at Nob and Doeg carried out (1 Samuel 22:17–18), and of David's
+recur for Shimei (2:46) and nowhere else in the WLC; for Joab the clause is *wayyip̄gaʿ-bô wayəmiṯēhû*, *fell on him,
+and killed him* (2:34). (Corrected 2026-12-10; this page first gave *wayyāmōṯ* at 2:34 too.) Each time he acts on
+Solomon's word. *Pāḡaʿ bə-* is the verb Saul's guard refused at Nob and Doeg carried out (1 Samuel 22:17–18), and of David's
 *Go near, and cut him down* (2 Samuel 1:15). The man who answered *Amen* to David's appointment of Solomon (1:36) is the
 hand of the first death of the reign. See [[The Death of Adonijah]] and
 [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings 2:13–25;
 2:34, 46; 1 Samuel 22:17–18; 2 Samuel 1:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *Thus says the king, "Come out!"* — 1 Kings 2:29–35
+
+Sent with *Go, fall on him* (2:29), Benaiah does not strike at once. He speaks in the messenger's formula, *Thus says the
+king, "Come out!"*, and when Joab answers *No; but I will die here* he goes back: *Thus said Joab, and thus he answered me*
+(2:30). It is the only time in the three executions that he speaks, and the only time he returns for word. The text gives
+no reason. With the second order, *Do as he has said, and fall on him, and bury him* (2:31), *Benaiah the son of Jehoiada
+went up and fell on him, and killed him* (2:34). *The king put Benaiah the son of Jehoiada in his place over the army*
+(2:35): the captain of the guard under David (2 Samuel 8:18; 20:23; 23:23) now holds Joab's office, as 1 Kings 4:4 lists
+him. See [[Abiathar Banished and Joab Killed]] and
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 2 Samuel 8:18;
+20:23; 23:23; 1 Kings 2:29–35; 4:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
 - His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23, [[David's Mighty Men]]
 - *Not with Adonijah*, and not called to his feast — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
-- Commander of Solomon's army in Joab's place — 1 Kings 2:35 *(not yet ingested)*
 - Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
 - Answers the king's orders with *Amen*; escorts Solomon to Gihon with the Cherethites and the Pelethites — 1 Kings
   1:32–40, [[Solomon Anointed at Gihon]].
 - Named in Jonathan's report; his wish for Solomon's throne repeated by the king's servants — 1 Kings 1:44, 47,
   [[Adonijah Takes Hold of the Altar]].
 - Sent by Solomon against Adonijah; *he fell on him, so that he died* — 1 Kings 2:25, [[The Death of Adonijah]]
+- Sent against Joab at the altar; *Thus says the king, "Come out!"*; returns for word, then kills him; set over the
+  army in his place — 1 Kings 2:29–35, [[Abiathar Banished and Joab Killed]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
@@ -130,6 +144,8 @@ hand of the first death of the reign. See [[The Death of Adonijah]] and
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44; in Jonathan's report; *Benaiah the son of Jehoiada*.
 - [[The Death of Adonijah]] — 1 Kings 2:25; *King Solomon sent Benaiah the son of Jehoiada; and he fell on him, so that
   he died*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:29–35; *Go, fall on him*; *Thus says the king, "Come out!"*;
+  *fell on him, and killed him*; *in his place over the army*.
 
 ## Related people
 - [[The Cherethites]] and [[The Pelethites]] — the guard he commands

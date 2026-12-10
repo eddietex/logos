@@ -106,7 +106,8 @@ the WLC only here; it is the one time Solomon names the order of birth that the 
 [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]] and
 [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]. The sentence ends without a verb, *wəlô ûləʾeḇyāṯār hakkōhēn
 ûləyôʾāḇ ben-ṣərûyâ*, *and for him, and for Abiathar the priest, and for Joab the son of Zeruiah*: the two men who
-*followed Adonijah and helped him* (1:7), whose own sentences come next (2:26–35, stored WEB; not yet ingested).
+*followed Adonijah and helped him* (1:7), whose own sentences come next (2:26–35,
+[[Abiathar Banished and Joab Killed]]).
 
 **The oath (2:23–24).** *Then king Solomon swore by Yahweh.* Adonijah had asked that Solomon *swear to me first that he
 will not kill his servant with the sword* (1:51) and was given a condition instead (1:52). The oath Solomon now swears
@@ -137,8 +138,9 @@ request was a second bid for the throne or was read as one is left to the reader
 [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]].
 
 **Benaiah (2:25).** *King Solomon sent Benaiah the son of Jehoiada; and he fell on him, so that he died* — *wayyišlaḥ …
-bəyaḏ bənāyāhû … wayyip̄gaʿ-bô wayyāmōṯ*. The three words *wayyip̄gaʿ-bô wayyāmōṯ* recur for Joab (2:34) and Shimei
-(2:46), and in the WLC nowhere else; Benaiah is the hand each time. *Pāḡaʿ bə-*, *to fall on*, is the verb of killing at
+bəyaḏ bənāyāhû … wayyip̄gaʿ-bô wayyāmōṯ*. The three words *wayyip̄gaʿ-bô wayyāmōṯ* recur for Shimei (2:46), and in
+the WLC nowhere else; for Joab the clause is *wayyip̄gaʿ-bô wayəmiṯēhû*, *fell on him, and killed him* (2:34). Benaiah is
+the hand each time. (Corrected 2026-12-10; this page first gave *wayyāmōṯ* at 2:34 as well.) *Pāḡaʿ bə-*, *to fall on*, is the verb of killing at
 a ruler's word: Zebah and Zalmunna's *Rise and fall on us* (Judges 8:21), Saul's guard who *wouldn't put out their hand
 to fall on the priests of Yahweh* and Doeg who did (1 Samuel 22:17–18), and David's *Go near, and cut him down* over the
 Amalekite (2 Samuel 1:15). See [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]].
@@ -232,15 +234,16 @@ Adonijah only in the list of David's sons (1 Chronicles 3:2, WLC) and does not n
 - [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]
 - [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
-- 1 Kings 2:26–46; 11:42; 12:15; 14:21; 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — Abiathar, Joab, and
-  Shimei; *wayyip̄gaʿ-bô wayyāmōṯ* again; *a thing brought about from Yahweh*; the king's mother as *queen*
+- [[Abiathar Banished and Joab Killed]] (1 Kings 2:26–35) — Abiathar and Joab; *wayyip̄gaʿ-bô* again
+- 1 Kings 2:36–46; 11:42; 12:15; 14:21; 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — Shimei, and *wayyip̄gaʿ-bô
+  wayyāmōṯ* again; *a thing brought about from Yahweh*; the king's mother as *queen*
 - 1 Chronicles 3:2; 10:14; 12:23; 2 Chronicles 6:42; 2 Kings 6:31; 18:24; 24:15; Psalm 45:9; 110:1; 132:10; Esther 5:3;
   Mark 6:23 *(not yet ingested; WEB checked)*
 
 ## Notes
 
 - **Boundary.** 2:13–25 as planned: from Adonijah's coming to Bathsheba to his death. 2:26 turns to Abiathar, which
-  begins *Abiathar Banished and Joab Killed* (2:26–35). 2:22 names Abiathar and Joab, and is kept here as the hinge.
+  begins [[Abiathar Banished and Joab Killed]] (2:26–35). 2:22 names Abiathar and Joab, and is kept here as the hinge.
 - **Title.** *The Death of Adonijah*, as planned. No other passage in the wiki has the title, and no other book narrates
   Adonijah's death.
 - **Bathsheba's intention.** Not stated. Two readings recorded in the summary, neither adopted.
@@ -258,7 +261,7 @@ Adonijah only in the list of David's sons (1 Chronicles 3:2, WLC) and does not n
   *Kōh yaʿăśeh … wəḵōh yôsîp̄*: twelve verses (Ruth 1:17; 1 Samuel 3:17; 14:44; 20:13; 25:22; 2 Samuel 3:9, 35; 19:14; 1
   Kings 2:23; 19:2; 20:10; 2 Kings 6:31). *Bənap̄šô dibber*: only 2:23. *Ḥay-YHWH ʾăšer*: eight verses, Solomon's the
   only one with *hĕḵînanî*. Yahweh making a king a house (*ʿśh bayiṯ*): 2 Samuel 7:11; 1 Kings 2:24. *Hayyôm yûmaṯ*: 2
-  Samuel 19:23 (WEB 19:22); 1 Kings 2:24. *Wayyip̄gaʿ-bô wayyāmōṯ*: 1 Kings 2:25, 34, 46. *Pāḡaʿ bə-* of killing: Judges
+  Samuel 19:23 (WEB 19:22); 1 Kings 2:24. *Wayyip̄gaʿ-bô wayyāmōṯ*: 1 Kings 2:25, 46 (2:34 has *wayəmiṯēhû*; corrected 2026-12-10). *Pāḡaʿ bə-* of killing: Judges
   8:21; 1 Samuel 22:17, 18; 2 Samuel 1:15; 1 Kings 2:25, 29, 31, 32, 34, 46. Adonijah son of David in Chronicles: 1
   Chronicles 3:2 only. All WLC, in the files listed under Sources.
 - **Sources.** 1 Kings 2:13–25 quoted verbatim from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC

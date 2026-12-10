@@ -281,7 +281,8 @@ Shimei in those verses; see [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2
 - [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]
 - [[Established King over Israel - Saul, David, and Solomon]]
 - [[Day and Night - Joshua 1.8, Deuteronomy 17.18-20, and Psalm 1.2]]
-- 1 Kings 2:26–46; 3:6, 12; 8:25; 9:4–5; 11:42–43; 18:19 *(not yet ingested; stored WEB)* — the charge carried out; *a
+- [[The Death of Adonijah]] and [[Abiathar Banished and Joab Killed]] (1 Kings 2:13–35) — the charge carried out on Joab
+- 1 Kings 2:36–46; 3:6, 12; 8:25; 9:4–5; 11:42–43; 18:19 *(not yet ingested; stored WEB)* — the charge carried out; *a
   wise and understanding heart*; *there shall not fail you a man*; Solomon's death in the same words
 - 1 Chronicles 22:9; 29:26–28; Psalm 132:11–12; 2 Kings 20:3; Acts 2:29; 13:36 *(not yet ingested; WEB checked)*
 - [[The Death of Adonijah]] (1 Kings 2:13–25) — the next pericope; the first of the three settlements, and the one David

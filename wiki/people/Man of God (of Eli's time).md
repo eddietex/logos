@@ -18,7 +18,7 @@ and announces the sentence: no old man in the house, one survivor at the altar t
 Phinehas dead *in one day* as the sign, and *a faithful priest* with *a sure house* to replace them
 (31–36). His word is confirmed to the boy Samuel (3:11–14) and its sign fulfilled at Aphek (4:11; stored
 WEB; not yet ingested); 1 Kings 2:27 records Abiathar's removal as fulfilling *Yahweh's word, which he
-spoke concerning the house of Eli in Shiloh* (WEB checked at bible-api.com).
+spoke concerning the house of Eli in Shiloh* (see [[Abiathar Banished and Joab Killed]]).
 
 **The title.** *ʾÎš ʾĕlōhîm* (2:27, WLC). In the WLC files of Genesis through 1 Kings it is used before
 this only of Moses (Deuteronomy 33:1; Joshua 14:6) and of the messenger who came to Manoah's wife (Judges
@@ -56,6 +56,8 @@ Source: stored WEB 1 Samuel 2:31, 34; 4:11, 18.
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:27–36.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:12 (his word referred to; not present).
 - [[The Ark Is Captured]] — 1 Samuel 4:11, 17–18 (not present; his sign fulfilled).
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; not present; *Yahweh's word, which he spoke concerning the
+  house of Eli*.
 
 ## Related people
 

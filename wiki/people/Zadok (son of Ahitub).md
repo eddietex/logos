@@ -102,6 +102,20 @@ with a plural verb. The narrator had Zadok alone take the oil and anoint (1:39).
 the other priest's party by the other priest's son. See [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings
 1:39, 42–45.
 
+### *Zadok the priest in the place of Abiathar* — 1 Kings 2:35
+
+*The king put Zadok the priest in the place of Abiathar* (2:35) — *taḥaṯ ʾeḇyāṯār*, in the WLC only here. The two priests
+named together through David's later reign (2 Samuel 15:29; 17:15; 19:11; 20:25) divided at Adonijah's feast (1:7–8), and
+the one who anointed Solomon now holds the office alone. The narrator has just called Abiathar's removal the fulfilment of
+the word against Eli's house (2:27); whether Zadok is the *faithful priest* of 1 Samuel 2:35 is not said, and the wiki
+leaves it open. Chronicles has the assembly anoint *Zadok to be priest* when Solomon is made king the second time
+(1 Chronicles 29:22, WEB checked), and sets him *of the sons of Eleazar* beside Ahimelech *of the sons of Ithamar*
+(24:3). 1 Kings 4:4 still lists *Zadok and Abiathar* (stored WEB; not yet ingested). See
+[[Abiathar Banished and Joab Killed]], [[A Sure House - The Faithful Priest and the House of David]], and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Samuel 2:35; 1 Kings
+1:7–8; 2:27, 35; 4:4. WEB 1 Chronicles 24:3; 29:22 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC,
+2026-12-10.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
@@ -110,11 +124,11 @@ the other priest's party by the other priest's son. See [[Adonijah Takes Hold of
 - Named as the father of Ahimaaz, the runner from the battle — 2 Samuel 18:19, 22, 27, [[David Mourns for Absalom]]
 - Sent with Abiathar to the elders of Judah to bring the king back — 2 Samuel 19:11, [[Shimei and Mephibosheth Meet the King]]
 - Priest with Abiathar after the revolt — 2 Samuel 20:25, [[Sheba's Revolt]]
-- Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 - *Not with Adonijah*, while Abiathar follows him — 1 Kings 1:8, [[Adonijah Exalts Himself]]
 - Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
 - Takes the horn of oil from the Tent and anoints Solomon at Gihon — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
 - Reported by Jonathan as anointing Solomon with Nathan — 1 Kings 1:44–45, [[Adonijah Takes Hold of the Altar]].
+- Put by Solomon *in the place of Abiathar* — 1 Kings 2:35, [[Abiathar Banished and Joab Killed]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8; *Zadok the priest … were not with Adonijah*.
@@ -127,6 +141,7 @@ the other priest's party by the other priest's son. See [[Adonijah Takes Hold of
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:26; *Zadok the priest*, not called.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 34, 38–39; *Zadok the priest took the horn of oil from the Tent, and anointed Solomon*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44–45; in Jonathan's report; *have anointed him king in Gihon*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:35; *the king put Zadok the priest in the place of Abiathar*.
 
 ## Related people
 - [[Ahimaaz (son of Zadok)]] — his son (15:27, 36)

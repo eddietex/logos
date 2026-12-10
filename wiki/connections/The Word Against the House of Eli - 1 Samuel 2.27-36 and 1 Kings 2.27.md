@@ -17,9 +17,9 @@ tags: [connection]
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:16–20 — Saul's sentence on *Ahimelech … and all your father's house*;
   [[Doeg]] kills *eighty-five people who wore a linen ephod*; *One of the sons of Ahimelech, the son of Ahitub, named
   Abiathar, escaped* *(stored WEB)*
-- 1 Kings 2:26–27, 35 — *So Solomon thrust Abiathar out from being priest to Yahweh, that he might fulfill
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–27, 35 — *So Solomon thrust Abiathar out from being priest to Yahweh, that he might fulfill
   Yahweh's word, which he spoke concerning the house of Eli in Shiloh*; *the king put Zadok the priest in
-  the place of Abiathar* *(WEB checked at bible-api.com, 2026-11-17; not yet ingested)*
+  the place of Abiathar* *(stored WEB)*
 
 ## Analysis
 
@@ -90,3 +90,21 @@ Source: stored WEB 1 Samuel 2:31–35; 4:11; 15:3; 22:14–20. Hebrew WLC (OpenS
   fulfill Yahweh's word*.
 - See also [[A Sure House - The Faithful Priest and the House of David]], [[Eli]], [[Ithamar]],
   [[Prophecy and Vision]], and [[Judgment]].
+
+### 1 Kings 2:26–35 now ingested
+
+[[Abiathar Banished and Joab Killed]]. The narrator, not Solomon, names the fulfilment: *So Solomon thrust Abiathar out
+from being priest to Yahweh, that he might fulfill Yahweh's word, which he spoke concerning the house of Eli in Shiloh*
+(2:27). It is the first fulfilment notice in Kings. *Ləmallēʾ ʾeṯ-dəḇar YHWH* is in the WLC only here, and *bêṯ ʿēlî*,
+*the house of Eli*, only here and in Yahweh's oath to Samuel (1 Samuel 3:14). Solomon's own reasons are different: he
+finds Abiathar *worthy of death* and spares him for the ark and for David's hardships (2:26). The king acts on his own
+grounds and the narrator reads the act as Yahweh's word fulfilled; the text gives both and does not set them against each
+other.
+
+Read against the table above, Abiathar is the *man of yours, whom I don't cut off from my altar* (2:33) made concrete: he
+is spared death and removed from the altar alive. *Wayəḡāreš*, *thrust out*, is the verb of Genesis 3:24. The *faithful
+priest* of 2:35 is not cited; Kings records only that *the king put Zadok the priest in the place of Abiathar* (1 Kings
+2:35), and the identification is left as the table gives it. Anathoth, where Abiathar is sent, is the town of *the
+priests* from whom Jeremiah came (Jeremiah 1:1, WEB checked); that Jeremiah was of Abiathar's line is an inference neither
+book states. Source: stored WEB Genesis 3:24; 1 Samuel 2:27–36; 3:14; 1 Kings 2:26–27, 35. WEB Jeremiah 1:1 checked at
+bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.

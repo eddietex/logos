@@ -14,7 +14,8 @@ tags: [connection]
   bring the king over the Jordan. Abishai: *Shouldn't Shimei be put to death for this, because he cursed Yahweh's
   anointed?* David: *Shall any man be put to death today in Israel? For don't I know that I am king over Israel today?*
   *The king said to Shimei, "You will not die." The king swore to him.*
-- [[David's Charge to Solomon]] — **1 Kings 2:8–9** (stored WEB), with **1 Kings 2:26** *(not yet ingested; stored WEB)* — David to Solomon of
+- [[David's Charge to Solomon]] — **1 Kings 2:8–9** (stored WEB), with [[Abiathar Banished and Joab Killed]],
+  **1 Kings 2:26** (stored WEB) — David to Solomon of
   Shimei: *I swore to him by Yahweh, saying,
   'I will not put you to death with the sword.' Now therefore don't hold him guiltless*. Solomon to Abiathar: *you are
   worthy of death. But I will not at this time put you to death.*
@@ -68,3 +69,12 @@ rescue or the king's own standing, is recorded here; the wiki does not argue fro
 Sources: stored WEB 1 Samuel 10:27; 11:12–15; 2 Samuel 16:5–13; 19:15, 21–23, 40. WEB 1 Kings 1:52; 2:8–9, 26 checked at
 bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), `1Sam`, `2Sam`,
 and `1Kgs`, 2026-12-09.
+
+### 1 Kings 2:26 now ingested
+
+[[Abiathar Banished and Joab Killed]]. Solomon's two sentences two verses apart use the same *day*: *hayyôm yûmaṯ*,
+*shall be put to death today*, of Adonijah (2:24), and *ûḇayyôm hazzeh lōʾ ʾămîṯeḵā*, *but I will not at this time put you
+to death*, of Abiathar (2:26). The reprieve is for *this day* only, and it carries a verdict with it, *you are worthy of
+death*; see [[A Man of Death - 1 Samuel 20.31, 26.16, 2 Samuel 12.5, 19.28, and 1 Kings 2.26]]. Abiathar is not put to
+death later in the text; Kings does not mention him after 4:4. Source: stored WEB 1 Kings 2:24–27; 4:4. Hebrew WLC,
+2026-12-10.

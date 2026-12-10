@@ -33588,3 +33588,91 @@ Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Judges, 1 an
 110:1; 132:10; 1 Chronicles 3:2; 10:14; 12:23; 2 Chronicles 6:42; 2 Kings 6:31; 18:24; 24:15; Jeremiah 13:18; Esther
 5:3; Mark 6:23; 12:36; Acts 2:34–35 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from
 the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *Abiathar Banished and Joab Killed* (2:26–35).
+
+## [2026-12-10] ingest | 1 Kings 2.26-35 — Abiathar Banished and Joab Killed
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *Abiathar
+Banished and Joab Killed* (2:26–35). The pericope: *Go to Anathoth, to your own fields; for you are worthy of death. But
+I will not at this time put you to death, because you bore the Lord Yahweh's ark before David my father, and because you
+were afflicted in all in which my father was afflicted*; *So Solomon thrust Abiathar out from being priest to Yahweh,
+that he might fulfill Yahweh's word, which he spoke concerning the house of Eli in Shiloh*; *Joab fled to Yahweh's Tent,
+and held onto the horns of the altar*; *Go, fall on him*; *Thus says the king, "Come out!"* *No; but I will die here*;
+*Do as he has said, and fall on him, and bury him; that you may take away the blood, which Joab shed without cause*;
+*Yahweh will return his blood on his own head, because he fell on two men more righteous and better than he … and my
+father David didn't know it*; *for his throne, there will be peace forever from Yahweh*; Joab killed and *buried in his
+own house in the wilderness*; Benaiah over the army, *Zadok the priest in the place of Abiathar*. New passage
+[[Abiathar Banished and Joab Killed]]; new connections
+[[A Man of Death - 1 Samuel 20.31, 26.16, 2 Samuel 12.5, 19.28, and 1 Kings 2.26]],
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]],
+[[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]], and
+[[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]] (all verbal parallels).
+Revised: book [[1 Kings]] (box checked; overview paragraph; key themes, people, and places); people [[Abiathar]] (new
+section; *not yet ingested* references and timeline entry replaced), [[Joab]], [[Benaiah (son of Jehoiada)]], and
+[[Zadok (son of Ahitub)]] (new sections; *not yet ingested* references replaced), [[Solomon]], [[David]], [[God]],
+[[Eli]], [[Abner]], and [[Amasa]] (new sections), [[Adonijah]], [[Absalom]], [[Ner]], and
+[[Man of God (of Eli's time)]] (appears-in and references); places [[Anathoth]] (new section) and [[Shiloh]]; themes
+[[Priesthood]], [[Prophecy and Vision]], [[Judgment]], [[Compassion and Mercy]], [[Suffering]], [[Kingship and Empire]],
+[[The Dwelling of God]], [[Sacrifice and Offering]], [[Blood]], [[Retribution]], [[Righteousness]],
+[[Strife and Peacemaking]], [[Life and Death]], and [[Burial and the Grave]] (new sections); connections
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]],
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]],
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]],
+[[Lord Yahweh - The Address of Abram, Moses, and David]],
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]],
+[[A Sure House - The Faithful Priest and the House of David]], and
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]] (new sections, *not yet ingested* references replaced),
+[[In One Day - The Sons of Eli and the Sons of Saul]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]] (references replaced);
+passages [[The Death of Adonijah]] (forward references; correction below), [[David's Charge to Solomon]],
+[[Adonijah Takes Hold of the Altar]], [[Solomon Anointed at Gihon]], [[Joab Murders Abner]],
+[[David's Victories and Officials]], [[A Man of God Against the House of Eli]], and [[Saul Kills the Priests of Nob]]
+(cross-references). Indexes: [[books/index|Books]] (1 Kings 7 / 50), fourteen people rows, two place rows (Anathoth's
+summary extended), fourteen theme rows, four new connection rows (two A–C, two I–N) and eleven revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 583 passages, 507 people, 668 places, 88 themes, 1172
+connections).
+
+Judgment calls: boundary 2:26–35 as planned — 2:35 fills both vacated offices and closes the two sentences, and 2:36
+turns to Shimei. Title as planned, checked against every passage title in the wiki, with no collision; Chronicles narrates
+neither event. No new person, place, or theme pages: *Jehoiada* and *Jether* appear only as patronymics (as at 2:5, where
+no page was made either); *Yahweh's Tent* and *the wilderness* of Joab's burial get no place page, as with the Tent at
+1:39. Four connections made, each on a phrase the WLC confines to a handful of verses: *ben/bənê/ʾanšê/ʾîš māweṯ* (five
+verses); *ʿānâ* with David (four verses, three on David's line, two bound to the ark); *dām* with *ḥinnām* (four verses);
+comparative *ṣdq … min-* (five verses). Folded into existing connections rather than made new: *ʾărôn ʾăḏōnāy YHWH*
+(Lord Yahweh), *bayyôm hazzeh lōʾ ʾămîṯeḵā* (No Man Shall Be Put to Death Today), *bêṯ ʿēlî* and *ləmallēʾ ʾeṯ-dəḇar
+YHWH* (The Word Against the House of Eli), *ʾōhel YHWH* (Hold of the Horns), *wəʾāḇî ḏāwiḏ lōʾ yāḏāʿ* and *šālôm
+ʿaḏ-ʿôlām* (Guiltless of the Blood of Abner). Recorded on the passage page only: *ʿal-śāḏeḵā*, *wayəḡāreš* with Genesis
+3:24, *nāṭâ ʾaḥărê*, *pōh ʾāmûṯ*, *qbr bəḇêṯô*, *taḥaṯ ʾeḇyāṯār*. Jeremiah's descent from Abiathar recorded on the
+passage, [[Abiathar]], and [[Anathoth]] as an inference neither book states; no connection page made for it.
+
+Contradictions between pages: one, corrected. [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]
+said *Benaiah is never shown hesitating*; 2:30 has him return to the king for word before killing Joab at the altar. The
+sentence is revised on that page, with the text's silence on his reason recorded. Tensions in the text, recorded and left
+open: Abiathar's crime (*worthy of death* without a named charge); the *faithful priest* of 1 Samuel 2:35 (Zadok or
+Samuel; Kings cites only *the house of Eli*); which tent Joab fled to (David's in Jerusalem or the Gibeon tabernacle of
+Chronicles); Benaiah's reason for returning; *Zadok and Abiathar were priests* at 4:4 after 2:35 (left for the 4:1–28
+ingest).
+
+Correction to earlier pages: the 2:13–25 ingest (log entry above, and [[The Death of Adonijah]],
+[[Benaiah (son of Jehoiada)]], [[Joab]], and [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]])
+gave *wayyip̄gaʿ-bô wayyāmōṯ* at 1 Kings 2:25, 34, and 46. Its consonantal search matched the prefix of *wymthw*; the WLC
+has *wayyip̄gaʿ-bô wayyāmōṯ* at 2:25 and 46 only, and *wayyip̄gaʿ-bô wayəmiṯēhû*, *fell on him, and killed him*, at 2:34,
+as the WEB has it. All four pages corrected in this pass, each with a dated note; the earlier log entry is left as written.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *lēḵ ʿal-śāḏeḵā* only 2:26; *ʾîš māweṯ* only 2:26; *ben/bənê/ʾanšê
+māweṯ* 1 Samuel 20:31; 26:16; 2 Samuel 12:5; 19:29; *ʾărôn ʾăḏōnāy YHWH* only 2:26; *ʿānâ* hithpael Genesis 16:9; 1 Kings
+2:26; Psalm 107:17; Ezra 8:21; Daniel 10:12; *ʿānâ* with David 2 Samuel 13:32; 1 Kings 2:26; 11:39; Psalm 132:1; *wygrš*
+eleven verses including Genesis 3:24; *ləmallēʾ ʾeṯ-dəḇar YHWH* only 2:27; *bêṯ ʿēlî* 1 Samuel 3:14; 1 Kings 2:27; *nāṭâ
+ʾaḥărê* Exodus 23:2; 1 Samuel 8:3; 1 Kings 2:28; *ʾōhel YHWH* only 2:28–30; *pōh ʾāmûṯ* only 2:30; *dām* with *ḥinnām*
+1 Samuel 19:5; 25:31; 1 Kings 2:31; Proverbs 1:11; comparative *ṣdq … min-* Genesis 38:26; 1 Samuel 24:18; 1 Kings 2:32;
+Ezekiel 16:52; Habakkuk 1:13; *(wə)ḏāwiḏ lōʾ yāḏāʿ* 2 Samuel 3:26; 1 Kings 2:32; *šālôm ʿaḏ-ʿôlām* only 2:33; *pāḡaʿ bô*
+2 Samuel 1:15; 1 Kings 2:25, 29, 31, 34, 46 (and Job 21:15, not a killing); *qbr bəḇêṯô* 1 Samuel 25:1; 1 Kings 2:34;
+*taḥaṯ ʾeḇyāṯār* only 2:35; *Abiathar* in Kings only 1 Kings 1–2 and 4:4.
+
+Sources: 1 Kings 2:26–35 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches.
+Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel,
+1 Kings, Proverbs). Jeremiah 1:1; 32:7–9; Psalm 107:17; 132:1–8; Habakkuk 1:13; Ezekiel 16:52; 1 Chronicles 6:60;
+15:11–12; 16:39; 24:3; 29:22; 2 Chronicles 1:3; 33:20; 36:21; 2 Kings 21:18; Ezra 8:21; Daniel 10:12; Isaiah 10:30 checked
+at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
+Next: [[1 Kings]], *The Death of Shimei* (2:36–46).

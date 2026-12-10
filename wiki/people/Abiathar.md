@@ -27,8 +27,7 @@ priest, and David has one.
 The man of God had told Eli that *the man of yours, whom I don't cut off from my altar, will consume your eyes and
 grieve your heart* (2:33). Abiathar is commonly read as that man: the one of Eli's line left at the altar after Nob.
 1 Kings 2:26–27 ends his service: *Solomon thrust Abiathar out from being priest to Yahweh, that he might fulfill
-Yahweh's word, which he spoke concerning the house of Eli in Shiloh* (WEB checked at bible-api.com, 2026-11-17, as
-recorded on the connection page; not yet ingested).
+Yahweh's word, which he spoke concerning the house of Eli in Shiloh* (see [[Abiathar Banished and Joab Killed]]).
 
 **At Ziklag.** David asks him again, *Please bring the ephod here to me*, and *Abiathar brought the ephod to David*
 (30:7). The answer is the fullest the ephod gives in 1 Samuel: *Pursue; for you will surely overtake them, and will
@@ -118,7 +117,7 @@ two sides of the question. See [[Nathan and Bathsheba Before David]]. Source: st
 
 Named only as the father of the runner who brings the news to Adonijah's feast, *Jonathan the son of Abiathar the
 priest* (1:42). Abiathar himself is not said to be present, to hear, or to flee; the next chapter has Solomon send him
-away to Anathoth (2:26–27, stored WEB; not yet ingested). The sons of the two priests carried word together in Absalom's
+away to Anathoth (2:26–27, [[Abiathar Banished and Joab Killed]]). The sons of the two priests carried word together in Absalom's
 revolt (2 Samuel 15:27, 36; 17:17); here Zadok anoints Solomon (1:39), and Abiathar's son brings the news of it to the
 other side. See [[Adonijah Takes Hold of the Altar]] and [[Jonathan (son of Abiathar)]]. Source: stored WEB 1 Kings
 1:39, 42; 2:26–27; 2 Samuel 15:27, 36; 17:17.
@@ -128,9 +127,35 @@ other side. See [[Adonijah Takes Hold of the Altar]] and [[Jonathan (son of Abia
 Solomon names him in his answer to Bathsheba: *Ask for him the kingdom also; for he is my elder brother; even for him,
 and for Abiathar the priest, and for Joab the son of Zeruiah* (2:22). The Hebrew clause has no verb — *and for him, and
 for Abiathar the priest, and for Joab* — and joins the priest to Adonijah's claim as he had joined Adonijah's party
-(*followed Adonijah and helped him*, 1:7). His own sentence follows in the next verses (2:26–27, stored WEB; not yet
-ingested). See [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 1:7; 2:26–27. Hebrew WLC (OpenScriptures
+(*followed Adonijah and helped him*, 1:7). His own sentence follows in the next verses (2:26–27,
+[[Abiathar Banished and Joab Killed]]). See [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 1:7; 2:26–27. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-10.
+
+### *Go to Anathoth, to your own fields* — 1 Kings 2:26–27, 35
+
+Solomon's sentence is spoken to him directly, the only one of the three settlements in which the king addresses the man:
+*Go to Anathoth, to your own fields; for you are worthy of death. But I will not at this time put you to death, because
+you bore the Lord Yahweh's ark before David my father, and because you were afflicted in all in which my father was
+afflicted* (2:26). *ʾÎš māweṯ*, *a man of death*, is in the WLC only here; Samuel's *son of death* verdicts are its nearest
+kin, and none of them is carried out either. No charge is named beyond his part with Adonijah (1:7; 2:22). The two
+reasons for sparing him are his whole history with David: the ark, which he carried back into Jerusalem with Zadok when
+David fled (2 Samuel 15:24, 29), and the flight from Saul, when David told him *he who seeks my life seeks your life*
+(1 Samuel 22:23). *Hiṯʿannîṯā*, *you were afflicted*, shares its root with *Yahweh, remember David and all his affliction*
+(Psalm 132:1). [[Anathoth]] is a priests' town of Benjamin (Joshua 21:18), and the fields are his own.
+
+*So Solomon thrust Abiathar out from being priest to Yahweh, that he might fulfill Yahweh's word, which he spoke concerning
+the house of Eli in Shiloh* (2:27). The narrator ties the dismissal to the man of God's word to [[Eli]] (1 Samuel 2:27–36),
+whose *man of yours, whom I don't cut off from my altar* (2:33) Abiathar has been read as since Nob; he is cut off from
+the altar now, alive. *The king put Zadok the priest in the place of Abiathar* (2:35). He says nothing in reply, and Kings
+does not narrate him again; 1 Kings 4:4 still lists *Zadok and Abiathar* as priests (stored WEB; not yet ingested), which
+is recorded, not resolved. Jeremiah was *one of the priests who were in Anathoth* (Jeremiah 1:1, WEB checked); descent
+from Abiathar is an inference neither book states.
+
+See [[Abiathar Banished and Joab Killed]], [[A Man of Death - 1 Samuel 20.31, 26.16, 2 Samuel 12.5, 19.28, and 1 Kings 2.26]],
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]], and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB Joshua 21:18; 1 Samuel
+2:27–36; 22:23; 2 Samuel 15:24, 29; 1 Kings 1:7; 2:22, 26–27, 35; 4:4. Psalm 132:1; Jeremiah 1:1 checked at bible-api.com
+(`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
@@ -144,13 +169,14 @@ morphhb), 2026-12-10.
   2 Samuel 15:24, 27–29, 35–36, [[David Flees Jerusalem]]
 - Told both counsels by Hushai, sends word by his son — 2 Samuel 17:15–17, [[The Counsel of Ahithophel and Hushai]]
 - Sent with Zadok to the elders of Judah to bring the king back — 2 Samuel 19:11, [[Shimei and Mephibosheth Meet the King]]
-- Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
-  1 Kings 2:26–27 *(not yet ingested)*
 - Priest with Zadok in the second list of David's officers — 2 Samuel 20:25, [[Sheba's Revolt]]
 - Follows Adonijah and helps him, apart from Zadok — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 - Named as Adonijah's guest in Bathsheba's and Nathan's reports — 1 Kings 1:19, 25, [[Nathan and Bathsheba Before David]].
 - Named as the father of Jonathan, who brings Adonijah the news — 1 Kings 1:42, [[Adonijah Takes Hold of the Altar]].
 - Named by Solomon with Adonijah and Joab, *and for Abiathar the priest* — 1 Kings 2:22, [[The Death of Adonijah]]
+- Judged *worthy of death*, spared for the ark and for David's hardships, sent to Anathoth, and thrust out of the
+  priesthood *that he might fulfill Yahweh's word … concerning the house of Eli*; Zadok put in his place — 1 Kings
+  2:26–27, 35, [[Abiathar Banished and Joab Killed]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Abiathar the priest*; *they followed Adonijah and helped him*.
@@ -165,6 +191,8 @@ morphhb), 2026-12-10.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:19, 25; *Abiathar the priest*, called to the feast.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:42; named only, as Jonathan's father.
 - [[The Death of Adonijah]] — 1 Kings 2:22; named only; *and for Abiathar the priest*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–27, 35; *Go to Anathoth, to your own fields; for you are worthy
+  of death*; *thrust … out from being priest to Yahweh*.
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)
@@ -179,8 +207,11 @@ morphhb), 2026-12-10.
 - [[Ahimelech (son of Abiathar)]] — his son by 2 Samuel 8:17, or his father under an inverted reading
 - [[Zadok (son of Ahitub)]] — the priest beside him (20:25), who replaces him (1 Kings 2:35)
 - [[Adonijah]] — whom he follows (1 Kings 1:7)
+- [[Solomon]] — who spares him and removes him (1 Kings 2:26–27)
 
 ## Themes associated
 - [[Priesthood]] — the surviving priest of Eli's line, and the ephod with David
 - [[Judgment]] — the one man left of Eli's house
-- [[Life and Death]] — *he who seeks my life seeks your life*
+- [[Life and Death]] — *he who seeks my life seeks your life*; *you are worthy of death* (1 Kings 2:26)
+- [[Compassion and Mercy]] — *I will not at this time put you to death* (1 Kings 2:26)
+- [[Suffering]] — *you were afflicted in all in which my father was afflicted* (1 Kings 2:26)

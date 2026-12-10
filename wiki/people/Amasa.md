@@ -74,12 +74,22 @@ Joab's at Gibeon (2 Samuel 20:8), and *in peace* is Joab's greeting, *Is it well
 father's name is *Jether* here and in Joab's sentence (2:32), against *Ithra the Israelite* at 2 Samuel 17:25; recorded
 above, not resolved. See [[David's Charge to Solomon]]. Source: stored WEB 1 Kings 2:5, 32; 2 Samuel 17:25; 20:8–10.
 
+### *Captain of the army of Judah* — 1 Kings 2:32
+
+In Joab's sentence Solomon names him second: *Amasa the son of Jether, captain of the army of Judah* (2:32), where David's
+charge had *the two captains of the armies of Israel* (2:5). The title fits his appointment by David over the men of Judah
+(2 Samuel 19:13; 20:4). With Abner he is *more righteous and better* than Joab, and *my father David didn't know it* —
+2 Samuel 20 does not say what David knew of his death. See [[Abiathar Banished and Joab Killed]] and
+[[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]]. Source: stored WEB 2 Samuel
+19:13; 20:4–10; 1 Kings 2:5, 32.
+
 ## Timeline / key events
 - Set by Absalom over the army in Joab's place — 2 Samuel 17:25, [[David at Mahanaim]]
 - Offered the army by David on oath, *instead of Joab* — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]]
 - Late to the muster; killed by Joab at the great stone in Gibeon — 2 Samuel 20:4–12, [[Sheba's Revolt]]
 - Named in David's charge to Solomon — 1 Kings 2:5, [[David's Charge to Solomon]].
 - *(Not yet ingested.)* Named in Joab's sentence — 1 Kings 2:32
+- Named by Solomon in Joab's sentence, *captain of the army of Judah* — 1 Kings 2:32, [[Abiathar Banished and Joab Killed]].
 
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Amasa the son of Jether*.
@@ -87,6 +97,8 @@ above, not resolved. See [[David's Charge to Solomon]]. Source: stored WEB 1 Kin
   wallowing in his blood in the middle of the highway*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13; *Aren't you my bone and my flesh?*; *captain of the army … instead of Joab*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*; his parentage.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; not present; *Amasa the son of Jether, captain of the army of
+  Judah*.
 
 ## Related people
 - [[Absalom]] — who appoints him (17:25)

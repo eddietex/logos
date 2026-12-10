@@ -135,6 +135,15 @@ carries the ephod a generation later, at the side of a king whose own house has 
 
 Source: stored WEB 1 Samuel 2:32, 35; 13:13–14; 14:3, 18–19.
 
+### *The house of Eli in Shiloh* — 1 Kings 2:27
+
+His name returns once in Kings: *So Solomon thrust Abiathar out from being priest to Yahweh, that he might fulfill
+Yahweh's word, which he spoke concerning the house of Eli in Shiloh* (2:27). *Bêṯ ʿēlî* is in the WLC only here and in
+Yahweh's oath to Samuel (1 Samuel 3:14). The word spoken to him by the man of God (2:27–36) is called fulfilled in his
+descendant, three generations on by the chain of 14:3 and 22:20. See [[Abiathar Banished and Joab Killed]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Samuel 2:27–36; 3:14;
+14:3; 22:20; 1 Kings 2:27. Hebrew WLC, 2026-12-10.
+
 ## Timeline / key events
 
 - Priest at Shiloh, with his sons Hophni and Phinehas — 1 Samuel 1:3, 9.
@@ -147,6 +156,7 @@ Source: stored WEB 1 Samuel 2:32, 35; 13:13–14; 14:3, 18–19.
 - Waits on his seat for news of the ark; at the word that it is taken, falls backward and dies, at ninety-eight; *He had judged Israel forty years* — 4:12–18.
 - Named at the head of his great-grandson Ahijah's genealogy, *the priest of Yahweh in Shiloh* — 14:3.
 - His descendants the priests of Nob killed at Saul's order; Abiathar alone escapes — 22:11–20 (house only; not named).
+- His house's sentence named fulfilled at Abiathar's removal — 1 Kings 2:27, [[Abiathar Banished and Joab Killed]]
 
 ## Appears in
 
@@ -158,6 +168,7 @@ Source: stored WEB 1 Samuel 2:32, 35; 13:13–14; 14:3, 18–19.
 - [[The Ark Is Captured]] — 1 Samuel 4:13–18.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3; at the head of Ahijah's genealogy.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:11–20; not named; his house, the priests of Nob, killed, and Abiathar left.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; named only; *the house of Eli in Shiloh*.
 
 ## Related people
 

@@ -353,6 +353,14 @@ Saul's affliction is named in a strong verb, *bāʿaṯ*, *terrify* (16:14–15,
 Yahweh*. The text does not describe what Saul felt. The remedy is music, and it works for a time (16:23). See [[David Plays the Harp for Saul]] and
 [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]. Source: stored WEB 1 Samuel 16:14–23; Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+### *Afflicted in all in which my father was afflicted* — 1 Kings 2:26
+
+Suffering shared with another is counted as a claim on him. Solomon spares Abiathar *because you were afflicted in all in
+which my father was afflicted* — *hiṯʿannîṯā*, the reflexive of *ʿānâ*, here alone in the WLC meaning to share another's
+hardship. Psalm 132 opens with the same root, *Yahweh, remember David and all his affliction* (132:1, WEB checked). See
+[[Abiathar Banished and Joab Killed]] and [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored
+WEB 1 Samuel 22:23; 1 Kings 2:26. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14–15; Saul *troubled* by an evil spirit from Yahweh.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:20–21; *I went out full, and Yahweh has brought me home again empty*.
@@ -604,6 +612,7 @@ Yahweh*. The text does not describe what Saul felt. The remedy is music, and it 
 - [[The Seventy Elders and the Quail]] — Numbers 11:10–15; a leader's request for death.
 - [[Passover, Weeks, and Booths]] — Deuteronomy 16:1–17; *"the bread of affliction"* (3).
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:6–7; *"our affliction, our toil, and our oppression"* seen by Yahweh.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *you were afflicted in all in which my father was afflicted*.
 
 ## Related themes
 

@@ -33,7 +33,8 @@ WEB from stored 2 Samuel and bible-api.com; Hebrew WLC (OpenScriptures morphhb).
 
 Jehoshaphat the recorder is in every list, the one office held by the same man throughout. Joab commands David's army
 in both of David's lists; Solomon's list has Benaiah, who killed him (1 Kings 2:34–35). Abiathar is in Solomon's list
-though 1 Kings 2:26–27 has just removed him, a tension the wiki records for when 1 Kings is ingested. Forced labor first
+though 1 Kings 2:26–27, 35 has just removed him and put Zadok *in the place of Abiathar* ([[Abiathar Banished and Joab Killed]]);
+the tension is recorded there and left open for the ingest of 1 Kings 4. Forced labor first
 appears in the second list, after the revolts. The scribe's name is spelled four ways.
 
 ### Priests who are not Levites

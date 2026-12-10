@@ -1006,6 +1006,15 @@ Adonijah's feast (1:7), Zadok at Gihon. *The Tent* is not identified; Chronicles
 [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings 1:7,
 34, 39; 1 Samuel 10:1; 16:13.
 
+### *Thrust out from being priest to Yahweh* — 1 Kings 2:26–27, 35
+
+The first change of priest by a king. Solomon removes [[Abiathar]], *worthy of death* but spared because he *bore the Lord
+Yahweh's ark before David* (2:26), and puts *Zadok the priest in the place of Abiathar* (2:35). The narrator reads it as
+the end of Eli's house, *that he might fulfill Yahweh's word, which he spoke concerning the house of Eli in Shiloh*
+(2:27). The priest's office is held at the king's word, and the line that served the ark from Shiloh to David's tent
+leaves it. Whether Zadok is the *faithful priest* of 1 Samuel 2:35 is not said. See [[Abiathar Banished and Joab Killed]]
+and [[A Sure House - The Faithful Priest and the House of David]]. Source: stored WEB 1 Samuel 2:27–36; 1 Kings 2:26–27, 35.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1255,6 +1264,8 @@ Adonijah's feast (1:7), Zadok at Gihon. *The Tent* is not identified; Chronicles
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:8; *"all that the priests the Levites teach you"*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:9–13; Saul offers; whether the fault is the office or the waiting.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:39; Zadok anoints Solomon with the horn of oil *from the Tent*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–27, 35; Abiathar thrust out; *Zadok the priest in the place of
+  Abiathar*.
 
 ## Related themes
 

@@ -1212,6 +1212,14 @@ in Israel?* (2 Samuel 19:22), said to refuse a death — and *he fell on him, so
 See [[The Death of Adonijah]] and [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]].
 Source: stored WEB 1 Kings 2:13–25; 2 Samuel 19:22. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *No; but I will die here* — 1 Kings 2:26–34
+
+Two men under the same charge, two outcomes. Abiathar is *worthy of death* and is not put to death (2:26); Joab, told to
+come out, says *No; but I will die here* (2:30), and the king answers *Do as he has said* (2:31). He chooses the place
+and not the outcome. See [[Abiathar Banished and Joab Killed]] and
+[[A Man of Death - 1 Samuel 20.31, 26.16, 2 Samuel 12.5, 19.28, and 1 Kings 2.26]]. Source: stored WEB 1 Kings
+2:26–34.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1735,6 +1743,8 @@ Source: stored WEB 1 Kings 2:13–25; 2 Samuel 19:22. Hebrew WLC (OpenScriptures
   shall die*.
 - [[David's Charge to Solomon]] — 1 Kings 2:1–10; *I am going the way of all the earth*; *David slept with his fathers*.
 - [[The Death of Adonijah]] — 1 Kings 2:23–25; *against his own life*; *put to death today*; *so that he died*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26, 30, 34; *worthy of death*; *No; but I will die here*; *fell on
+  him, and killed him*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

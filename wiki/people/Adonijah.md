@@ -75,7 +75,7 @@ who said *I will be king* (1:5) calls his brother *king Solomon* and himself *hi
 the birthright; here the elder asks the oath and does not get it. Solomon answers with a condition, *If he shows himself
 a worthy man, not a hair of his shall fall to the earth; but if wickedness is found in him, he shall die* (1:52);
 Adonijah is brought down, bows to Solomon, and is told *Go to your house* (1:53). He says nothing to Solomon himself.
-Joab will take hold of the horns in the same words (2:28, stored WEB; not yet ingested). See
+Joab will take hold of the horns in the same words (2:28, [[Abiathar Banished and Joab Killed]]). See
 [[Adonijah Takes Hold of the Altar]],
 [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]],
 [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]], [[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]],
@@ -121,6 +121,7 @@ He is the third son of David to die by violence, after Amnon and Absalom (2 Samu
   the altar*; *Let king Solomon swear to me first*; *Go to your house*.
 - [[The Death of Adonijah]] — 1 Kings 2:13–25; *Do you come peaceably?*; *the kingdom was mine … for it was his from
   Yahweh*; *that he give me Abishag the Shunammite as wife*; *he fell on him, so that he died*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28; dead; *Joab had followed Adonijah*.
 
 ## Related people
 - [[David]] — his father

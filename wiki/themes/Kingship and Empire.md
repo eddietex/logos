@@ -1309,6 +1309,15 @@ established me, and set me on my father David's throne, and who has made me a ho
 [[The Death of Adonijah]], [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]], and
 [[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]]. Source: stored WEB 1 Kings 2:13–25.
 
+### The king fills the offices — 1 Kings 2:26–35
+
+Solomon removes the priest and the general who backed Adonijah and appoints their replacements himself: *The king put
+Benaiah the son of Jehoiada in his place over the army; and the king put Zadok the priest in the place of Abiathar* (2:35).
+Under David both men had held office through every revolt; the new king's first acts of government are to change the
+army and the altar. His verdict on Joab ends with the dynasty: *for David, for his offspring, for his house, and for his
+throne, there will be peace forever from Yahweh* (2:33). See [[Abiathar Banished and Joab Killed]]. Source: stored WEB
+1 Kings 2:26–35.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1626,6 +1635,8 @@ established me, and set me on my father David's throne, and who has made me a ho
 - [[David's Charge to Solomon]] — 1 Kings 2:1–12; David's charge; *Solomon sat on David his father's throne; and his kingdom was firmly established*.
 - [[The Death of Adonijah]] — 1 Kings 2:13–25; *the kingdom was mine*; the king's mother at his right hand; *Ask for him
   the kingdom also*; *who has established me*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35; the priest and the general replaced; *for his throne, there
+  will be peace forever from Yahweh*.
 
 ## Related themes
 

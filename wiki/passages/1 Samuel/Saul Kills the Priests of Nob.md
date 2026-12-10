@@ -241,7 +241,7 @@ that the Philistines are fighting against Keilah.
   [[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]],
   [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
 - 1 Samuel 2:27–36; 3:11–14; 1 Kings 2:26–27 — the word against Eli's house —
-  [[A Man of God Against the House of Eli]],
+  [[A Man of God Against the House of Eli]], [[Abiathar Banished and Joab Killed]],
   [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]
 - 1 Samuel 2:35; 3:20; 25:28 — *neʾĕmān*, *faithful* —
   [[A Sure House - The Faithful Priest and the House of David]]

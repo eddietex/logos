@@ -852,6 +852,16 @@ as one. See [[The Death of Adonijah]], [[Not One Hair Shall Fall - 1 Samuel 14.4
 and [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings
 2:13–25; 1:52.
 
+### *Yahweh will return his blood on his own head* — 1 Kings 2:31–34
+
+The formula of Judges 9:57 and 1 Samuel 25:39, spoken this time before the death it names and as its reason: *Yahweh will
+return his blood on his own head, because he fell on two men more righteous and better than he* (2:32). The verb Solomon
+uses for Joab's crime, *pāḡaʿ bə-*, *fell on*, is the verb of his execution (2:34). David had left the reckoning to Yahweh,
+*May Yahweh reward the evildoer according to his wickedness* (2 Samuel 3:39); his son carries it out. See
+[[Abiathar Banished and Joab Killed]] and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB Judges 9:57;
+1 Samuel 25:39; 2 Samuel 3:39; 1 Kings 2:31–34.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1213,6 +1223,7 @@ and [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2
 - [[The Gibeonites Avenged]] — 2 Samuel 21:5–9; seven sons for *the man who consumed us*.
 - [[David's Charge to Solomon]] — 1 Kings 2:5–9; Joab and Shimei handed to Solomon; *don't hold him guiltless*.
 - [[The Death of Adonijah]] — 1 Kings 2:23–25; *against his own life*; *he fell on him, so that he died*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31–34; *Yahweh will return his blood on his own head*.
 
 ## Related themes
 

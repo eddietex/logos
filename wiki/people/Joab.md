@@ -300,7 +300,7 @@ stored WEB 1 Kings 1:19, 25.
 At the end of Adonijah's feast, *When Joab heard the sound of the trumpet, he said, "Why is this noise of the city being
 in an uproar?"* (1:41). Of all the guests the soldier is the one who hears the horn in the noise. He says nothing more
 in the scene; the guests scatter (1:49), and Joab is not named among them. In the next chapter he will do what Adonijah
-does here, *held onto the horns of the altar* (2:28, stored WEB; not yet ingested); in the WLC files checked that clause
+does here, *held onto the horns of the altar* (2:28, [[Abiathar Banished and Joab Killed]]); in the WLC files checked that clause
 occurs only in 1:50 and 2:28. See [[Adonijah Takes Hold of the Altar]] and
 [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB 1 Kings 1:41,
 49–50; 2:28. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
@@ -323,10 +323,38 @@ are paid here, by the son. See [[David's Charge to Solomon]],
 
 Named last in Solomon's answer to Bathsheba, *Ask for him the kingdom also; for he is my elder brother; even for him,
 and for Abiathar the priest, and for Joab the son of Zeruiah* (2:22). David's charge had named him first (2:5–6);
-Solomon names him with Adonijah's claim, and the verb by which Benaiah kills Adonijah, *wayyip̄gaʿ-bô wayyāmōṯ* (2:25),
-will be used of him at the altar (2:29–34, stored WEB; not yet ingested). See [[The Death of Adonijah]] and
+Solomon names him with Adonijah's claim, and the verb by which Benaiah kills Adonijah, *wayyip̄gaʿ-bô* (2:25), will be
+used of him at the altar (2:29–34, [[Abiathar Banished and Joab Killed]]). See [[The Death of Adonijah]] and
 [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings 2:13–25;
 2:5–6, 29–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *No; but I will die here* — 1 Kings 2:28–35
+
+*This news came to Joab; for Joab had followed Adonijah, although he didn't follow Absalom* (2:28). The narrator gives
+the reason he runs: his loyalty in Absalom's revolt — which ended with his own darts in Absalom's heart (2 Samuel
+18:14) — and his defection in Adonijah's. *Joab fled to Yahweh's Tent, and held onto the horns of the altar*: the clause
+of Adonijah's flight (1:50), in the WLC used of these two only. Solomon's first order, *Go, fall on him*, is given before
+anyone has spoken to him (2:29). Benaiah says *Thus says the king, "Come out!"*, and Joab gives his only words in Kings,
+*No; but I will die here* (*lōʾ kî pōh ʾāmûṯ*, 2:30). Benaiah takes the answer back to the king. Solomon takes Joab at
+his word, *Do as he has said, and fall on him, and bury him*, and gives the reason: *that you may take away the blood,
+which Joab shed without cause, from me and from my father's house. Yahweh will return his blood on his own head, because
+he fell on two men more righteous and better than he … and my father David didn't know it: Abner the son of Ner, captain
+of the army of Israel, and Amasa the son of Jether, captain of the army of Judah* (2:31–32). *Their blood will return on
+the head of Joab, and on the head of his offspring forever* (2:33) carries out David's curse at Hebron, *Let it fall on
+the head of Joab, and on all his father's house* (2 Samuel 3:29).
+
+*Benaiah the son of Jehoiada went up and fell on him, and killed him; and he was buried in his own house in the
+wilderness* (2:34) — *wayyip̄gaʿ-bô wayəmiṯēhû*. The law of Exodus 21:14, *you shall take him from my altar, that he may
+die*, is not cited, and he is not taken from it. His brother Asahel lies in their father's tomb at Bethlehem (2 Samuel
+2:32); Joab is buried in his own house, the wilderness unnamed, and no mourning is narrated. *The king put Benaiah the son
+of Jehoiada in his place over the army* (2:35): the commander of the guard who had stood *not with Adonijah* (1:8) holds
+the office Joab held under David from 2 Samuel 8:16 on.
+
+See [[Abiathar Banished and Joab Killed]], [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]], and
+[[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]]. Source: stored WEB Exodus
+21:14; 2 Samuel 2:32; 3:29; 8:16; 18:14; 1 Kings 1:8, 50; 2:28–35. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
@@ -366,6 +394,9 @@ will be used of him at the altar (2:29–34, stored WEB; not yet ingested). See 
 - Named first in David's deathbed charge, for Abner and Amasa: *don't let his gray head go down to Sheol in peace* —
   1 Kings 2:5–6, [[David's Charge to Solomon]].
 - Named by Solomon with Adonijah's request, *and for Joab the son of Zeruiah* — 1 Kings 2:22, [[The Death of Adonijah]].
+- Hears the news, flees to Yahweh's Tent and holds the horns of the altar; *No; but I will die here*; killed there by
+  Benaiah on Solomon's order for the blood of Abner and Amasa, and buried in his house in the wilderness; Benaiah set
+  over the army in his place — 1 Kings 2:28–35, [[Abiathar Banished and Joab Killed]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Joab the son of Zeruiah*; *they followed Adonijah and helped him*.
@@ -406,6 +437,8 @@ will be used of him at the altar (2:29–34, stored WEB; not yet ingested). See 
   the city being in an uproar?*
 - [[David's Charge to Solomon]] — 1 Kings 2:5–6; not present; *what Joab the son of Zeruiah did to me*; *the blood of war in peace*.
 - [[The Death of Adonijah]] — 1 Kings 2:22; named only; *and for Joab the son of Zeruiah*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–35; *held onto the horns of the altar*; *No; but I will die
+  here*; *fell on him, and killed him*; *buried in his own house in the wilderness*.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)
@@ -423,6 +456,8 @@ will be used of him at the altar (2:29–34, stored WEB; not yet ingested). See 
 - [[The Wise Woman of Abel]] — who parleys with him from the wall (20:16–22)
 - [[Sheba (son of Bichri)]] — whom he pursues (20:10–22)
 - [[Adonijah]] — whom he follows and helps (1 Kings 1:7)
+- [[Solomon]] — who has him killed at the altar (1 Kings 2:29–34)
+- [[Abiathar]] — who followed Adonijah with him, and is spared (1 Kings 1:7; 2:26)
 
 ## Themes associated
 - [[War]]
@@ -432,6 +467,7 @@ will be used of him at the altar (2:29–34, stored WEB; not yet ingested). See 
 - [[Oaths and Vows]]
 - [[Curse]]
 - [[Blood]]
+- [[Retribution]]
 - [[Deception]]
 - [[Names and Naming]]
 - [[Theft and Restitution]]

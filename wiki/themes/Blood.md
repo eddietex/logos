@@ -533,6 +533,16 @@ man of blood* (2 Samuel 16:7–8): *bring his gray head down to Sheol with blood
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Kings 2:5, 9;
 2 Samuel 16:7–8. Hebrew WLC, 2026-12-10.
 
+### *Take away the blood … from me and from my father's house* — 1 Kings 2:31–33
+
+Solomon's verdict on Joab is a statement about blood that stays: *that you may take away the blood, which Joab shed
+without cause, from me and from my father's house*; *Yahweh will return his blood on his own head*; *their blood will
+return on the head of Joab, and on the head of his offspring forever*. The logic is Numbers 35:33 — *no atonement can be
+made for the land for the blood that is shed in it, but by the blood of him who shed it* — applied to a dynasty. *Dəmê
+ḥinnām*, *blood without cause*, joins Jonathan's plea and Abigail's warning (1 Samuel 19:5; 25:31). See
+[[Abiathar Banished and Joab Killed]] and [[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]].
+Source: stored WEB Numbers 35:33; 1 Samuel 19:5; 25:31; 1 Kings 2:31–33.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -653,6 +663,8 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:8; the railing, *"so that you don't bring blood on your house"*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1; *his bloody house*.
 - [[David's Charge to Solomon]] — 1 Kings 2:5, 9; *shed the blood of war in peace*; *down to Sheol with blood*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31–33; *the blood, which Joab shed without cause*; *their blood
+  will return on the head of Joab*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

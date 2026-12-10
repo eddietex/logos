@@ -182,6 +182,17 @@ of Ner, and to Amasa the son of Jether, whom he killed, and shed the blood of wa
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Kings 2:5; 2 Samuel
 3:21–23.
 
+### *More righteous and better than he* — 1 Kings 2:32
+
+Solomon names him first among Joab's victims: *he fell on two men more righteous and better than he, and killed them with
+the sword, and my father David didn't know it: Abner the son of Ner, captain of the army of Israel* (2:32). The man David
+called *worthy to die* at the hill of Hachilah (1 Samuel 26:16) is here ranked above his killer, and his blood is
+returned *on the head of Joab, and on the head of his offspring forever* (2:33), as David had asked at Hebron (2 Samuel
+3:29). See [[Abiathar Banished and Joab Killed]],
+[[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]], and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Samuel 26:16;
+2 Samuel 3:29; 1 Kings 2:32–33.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
@@ -200,6 +211,8 @@ of Ner, and to Amasa the son of Jether, whom he killed, and shed the blood of wa
   buried in Hebron, followed by David and lamented — 2 Samuel 3:22–39.
 - His death unnerves Ishbosheth; Ishbosheth's head is buried in his grave — 2 Samuel 4:1, 12.
 - Named in David's charge to Solomon among *the two captains* Joab killed — 1 Kings 2:5, [[David's Charge to Solomon]].
+- Named by Solomon as *more righteous and better* than Joab, *captain of the army of Israel* — 1 Kings 2:32,
+  [[Abiathar Banished and Joab Killed]].
 
 ## Appears in
 - [[David King over All Israel]] — 2 Samuel 5:1–3; not named; the elders he canvassed come to Hebron, and the
@@ -220,6 +233,8 @@ of Ner, and to Amasa the son of Jether, whom he killed, and shed the blood of wa
 - [[Jonathan Loves David]] — 1 Samuel 17:55–57; *As your soul lives, O king, I can't tell*; brings David to Saul.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:25; *Abner sat by Saul's side* at the new-moon table.
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Abner the son of Ner*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; not present; *Abner the son of Ner, captain of the army of
+  Israel*.
 
 ## Related people
 - [[Saul]] — his king, and his cousin by 14:51 with 9:1

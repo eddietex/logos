@@ -119,6 +119,24 @@ promised* — *surely Adonijah shall be put to death today*, the oath Adonijah h
 way (2:23–24). [[Benaiah (son of Jehoiada)]] *fell on him, so that he died* (2:25); see
 [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. The condition of 1:52 is not cited.
 
+[[Abiathar Banished and Joab Killed]] (2:26–35) settles the two men who *followed Adonijah and helped him* (1:7). To
+[[Abiathar]] Solomon says *Go to Anathoth, to your own fields; for you are worthy of death* — *ʾîš māweṯ*, in the WLC
+only here — *But I will not at this time put you to death*, because he *bore the Lord Yahweh's ark before David* and *was
+afflicted in all in which my father was afflicted* (2:26); see
+[[A Man of Death - 1 Samuel 20.31, 26.16, 2 Samuel 12.5, 19.28, and 1 Kings 2.26]] and
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. The narrator adds the book's first fulfilment notice:
+Solomon *thrust Abiathar out from being priest to Yahweh, that he might fulfill Yahweh's word, which he spoke concerning
+the house of Eli in Shiloh* (2:27); see [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
+[[Joab]] hears, flees to *Yahweh's Tent*, holds the horns of the altar, and answers the king's *Come out!* with *No; but I
+will die here* (2:28–30). [[Benaiah (son of Jehoiada)]] goes back for word, and Solomon gives it with his reason: *take
+away the blood, which Joab shed without cause, from me and from my father's house … he fell on two men more righteous and
+better than he … and my father David didn't know it*, and *for his throne, there will be peace forever from Yahweh*
+(2:31–33); see [[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]],
+[[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]], and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Joab is killed at the altar and
+*buried in his own house in the wilderness*; Benaiah is set over the army and [[Zadok (son of Ahitub)]] *in the place of
+Abiathar* (2:34–35).
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -143,7 +161,7 @@ merge, or reorder them freely.
 - [x] [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41–53
 - [x] [[David's Charge to Solomon]] — 1 Kings 2:1–12
 - [x] [[The Death of Adonijah]] — 1 Kings 2:13–25
-- [ ] Abiathar Banished and Joab Killed — 1 Kings 2:26–35
+- [x] [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35
 - [ ] The Death of Shimei — 1 Kings 2:36–46
 - [ ] Solomon Asks for Wisdom — 1 Kings 3:1–15
 - [ ] Solomon Judges Between Two Mothers — 1 Kings 3:16–28
@@ -220,6 +238,15 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Strife and Peacemaking]] — *Do you come peaceably?* (2:13)
 - [[Oaths and Vows]] — *God do so to me*; *as Yahweh lives, who has established me* (2:23–24)
 - [[Birthright and the Firstborn]] — *he is my elder brother* (2:22)
+- [[Priesthood]] and [[Prophecy and Vision]] — *thrust Abiathar out from being priest to Yahweh, that he might fulfill
+  Yahweh's word*; *Zadok the priest in the place of Abiathar* (2:27, 35)
+- [[Compassion and Mercy]] and [[Suffering]] — *I will not at this time put you to death … because you were afflicted in
+  all in which my father was afflicted* (2:26)
+- [[Blood]], [[Retribution]], and [[Righteousness]] — *the blood, which Joab shed without cause*; *Yahweh will return
+  his blood on his own head*; *two men more righteous and better than he* (2:31–32)
+- [[Strife and Peacemaking]] — *peace forever from Yahweh* (2:33)
+- [[The Dwelling of God]] and [[Sacrifice and Offering]] — *Yahweh's Tent*; *the horns of the altar* (2:28)
+- [[Burial and the Grave]] — *buried in his own house in the wilderness* (2:34)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -251,6 +278,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Bathsheba]] — *the king's mother*, seated at his right hand; her request refused (2:13–22)
 - [[Solomon]] — *Ask for him the kingdom also*; swears; sends Benaiah (2:19–25)
 - [[Benaiah (son of Jehoiada)]] — *he fell on him, so that he died* (2:25)
+- [[Abiathar]] — *worthy of death*; spared and sent to Anathoth; thrust out of the priesthood (2:26–27)
+- [[Eli]] — *the house of Eli in Shiloh* (2:27)
+- [[Joab]] — *No; but I will die here*; killed at the altar (2:28–34)
+- [[Benaiah (son of Jehoiada)]] — *Thus says the king, "Come out!"*; kills Joab; *over the army* (2:29–35)
+- [[Abner]] and [[Amasa]] — *two men more righteous and better than he* (2:32)
+- [[Zadok (son of Ahitub)]] — *in the place of Abiathar* (2:35)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -262,3 +295,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Zion]] — *David's city*, where David is buried (2:10)
 - [[Hebron]] and [[Jerusalem]] — seven years and thirty-three (2:11)
 - [[Shunem]] — *Abishag the Shunammite*, asked for (2:17–22)
+- [[Anathoth]] — *Go to Anathoth, to your own fields* (2:26)
+- [[Shiloh]] — *the house of Eli in Shiloh* (2:27)

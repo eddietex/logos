@@ -413,6 +413,16 @@ Gad returns, *the prophet Gad, David's seer* (*ḥōzēh dāwiḏ*, 24:11), and 
 punishments (24:12–13) and a command, *Go up, build an altar* (24:18), which David obeys *as Yahweh commanded* (24:19).
 See [[David's Census and the Threshing Floor]] and [[Gad (prophet)]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *That he might fulfill Yahweh's word* — 1 Kings 2:27
+
+Kings' first fulfilment notice: *So Solomon thrust Abiathar out from being priest to Yahweh, that he might fulfill Yahweh's
+word, which he spoke concerning the house of Eli in Shiloh* (2:27). The word is the unnamed man of God's (1 Samuel
+2:27–36), confirmed to Samuel (3:11–14); its fulfilment is named by the narrator, not by the king, whose stated reasons are
+his own. *Ləmallēʾ ʾeṯ-dəḇar YHWH* is in the WLC only here. The pattern — a prophetic word, then the narrator's note that
+it was fulfilled — will recur through Kings. See [[Abiathar Banished and Joab Killed]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Samuel 2:27–36; 3:11–14;
+1 Kings 2:26–27. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -677,6 +687,8 @@ See [[David's Census and the Threshing Floor]] and [[Gad (prophet)]]. Source: st
 - [[Jael and Sisera]] — Judges 4:21–22; Deborah's *woman's hand* fulfilled by Jael.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; *tomorrow you and your sons will be with me* fulfilled.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:11–19; *the prophet Gad, David's seer*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; *that he might fulfill Yahweh's word … concerning the house of
+  Eli*.
 
 ## Related themes
 

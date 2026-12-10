@@ -17,7 +17,8 @@ tags: [connection]
   Stored WEB.
 - [[David's Charge to Solomon]] — **1 Kings 2:8–9** — *I swore to him by Yahweh … Now therefore don't hold him guiltless … you shall
   bring his gray head down to Sheol with blood.* Stored WEB.
-- **1 Kings 2:32–33** *(not yet ingested; WEB checked)* — of Joab: *Yahweh will return his blood on his own head.*
+- [[Abiathar Banished and Joab Killed]] — **1 Kings 2:32–33** — of Joab: *Yahweh will return his blood on his own head
+  … So their blood will return on the head of Joab, and on the head of his offspring forever.* Stored WEB.
 - **1 Kings 2:44** *(not yet ingested; WEB checked)* — Solomon to Shimei: *You know in your heart all the wickedness that
   you did to David my father. Therefore Yahweh will return your wickedness on your own head.*
 
@@ -83,3 +84,14 @@ his gray head down to Sheol with blood*. The *blood* Shimei laid on David's head
 charge ends on. The two readings of the oath recorded above stand. See
 [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 2 Samuel 16:8; 19:23; 1
 Kings 2:8–9; Exodus 20:7; Job 6:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 2:32–33 now ingested
+
+[[Abiathar Banished and Joab Killed]]. *Wəhēšîḇ YHWH ʾeṯ-dāmô ʿal-rōʾšô*, *Yahweh will return his blood on his own head*
+(2:32), and then *wəšāḇû ḏəmêhem bərōʾš yôʾāḇ*, *their blood will return on the head of Joab* (2:33): the causative, with
+Yahweh as subject, followed by the simple verb, with the blood as subject. In Judges 9:57 and 1 Samuel 25:39 the formula
+named a death that had already happened; here, as with Shimei at 2:44, it is spoken before the death it names, as the
+reason for it. The blood is not Joab's own but Abner's and Amasa's, *two men more righteous and better than he*. See
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]] and
+[[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]]. Source: stored WEB Judges 9:57;
+1 Samuel 25:39; 1 Kings 2:31–33, 44. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

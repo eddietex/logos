@@ -373,6 +373,19 @@ you a house* (2 Samuel 7:11), *surely Adonijah shall be put to death today*. Ado
 Psalm 132:10 and 2 Chronicles 6:42 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-10.
 
+### Two sentences and two appointments — 1 Kings 2:26–35
+
+The second and third of Solomon's settlements, on the two men who *followed Adonijah and helped him* (1:7). To
+[[Abiathar]] he speaks directly: *you are worthy of death. But I will not at this time put you to death*, for the ark and
+for his share in David's hardship, and sends him to Anathoth (2:26); the narrator, not Solomon, calls it the fulfilment of
+*Yahweh's word … concerning the house of Eli* (2:27). [[Joab]] he never speaks to. He orders *Go, fall on him* on hearing
+that Joab is at the altar (2:29), then, when Joab will not come out, *Do as he has said, and fall on him, and bury him*,
+with the reason in his own words: *take away the blood, which Joab shed without cause, from me and from my father's
+house*; *Yahweh will return his blood on his own head*; *for his throne, there will be peace forever from Yahweh*
+(2:31–33). It is his longest speech so far, and its subject is his father's house. Then he fills both offices with the men
+who *were not with Adonijah* (1:8; 2:35). Solomon gives a reason for each sentence; Yahweh does not speak in the pericope.
+See [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Kings 1:7–8; 2:26–35.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -403,6 +416,8 @@ morphhb), 2026-12-10.
   2:1–12, [[David's Charge to Solomon]].
 - Seats his mother at his right hand and refuses her request for Adonijah; swears *surely Adonijah shall be put to death
   today*, and sends Benaiah — 1 Kings 2:13–25, [[The Death of Adonijah]].
+- Spares Abiathar and sends him to Anathoth; has Joab killed at the altar for the blood of Abner and Amasa; sets
+  Benaiah over the army and Zadok in Abiathar's place — 1 Kings 2:26–35, [[Abiathar Banished and Joab Killed]].
 
 ## Appears in
 
@@ -475,6 +490,8 @@ morphhb), 2026-12-10.
 - [[David's Charge to Solomon]] — 1 Kings 2:1–9, 12; charged; *you are a wise man*; *sat on David his father's throne*.
 - [[The Death of Adonijah]] — 1 Kings 2:17–25; *Ask on, my mother*; *Ask for him the kingdom also; for he is my elder
   brother*; *God do so to me*; *as Yahweh lives, who has established me … and who has made me a house*.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35; *you are worthy of death. But I will not at this time put you
+  to death*; *Do as he has said*; *peace forever from Yahweh*.
 
 ## Related people
 

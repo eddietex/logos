@@ -77,3 +77,12 @@ Israel? For don't I know that I am king over Israel today?* (19:22). He then swe
 same scene, removing one son of Zeruiah from command. See [[Shimei and Mephibosheth Meet the King]] and
 [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB Exodus 22:28; 2 Samuel
 19:13, 21–23. Hebrew WLC, 2026-12-09.
+
+### 1 Kings 2:28–34 now ingested
+
+[[Abiathar Banished and Joab Killed]]. Solomon had used the matronymic at 2:22, *Joab the son of Zeruiah*. In the
+sentence itself it is dropped: Joab is named bare seven times in 2:28–33, twice by Solomon, while his victims are given
+their fathers, *Abner the son of Ner … and Amasa the son of Jether* (2:32). The man David said
+was *too hard for me* (2 Samuel 3:39) is killed by David's son at the altar, and David's *May Yahweh reward the evildoer
+according to his wickedness* becomes Solomon's *Yahweh will return his blood on his own head* (1 Kings 2:32). Abishai,
+the other son of Zeruiah, is not mentioned in Kings. Source: stored WEB 2 Samuel 3:39; 1 Kings 2:28–34.

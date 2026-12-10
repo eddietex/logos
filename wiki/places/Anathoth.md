@@ -11,6 +11,20 @@ Allocated with its suburbs from Benjamin to Aaron’s descendants (21:18).
 
 Source: stored WEB Joshua 21:1–42. No precise modern site is assigned.
 
+### *Go to Anathoth, to your own fields* — 1 Kings 2:26
+
+Solomon sends [[Abiathar]] here when he spares his life: *Go to Anathoth, to your own fields; for you are worthy of
+death* (1 Kings 2:26). The priest is sent to a priests' town and to land of his own; *ʿal-śāḏeḵā*, *to your fields*, is in
+the WLC only in this verse. Chronicles lists it among the Aaronite cities of Benjamin as well (1 Chronicles 6:60, WEB
+checked). The book of Jeremiah opens with *Jeremiah the son of Hilkiah, one of the priests who were in Anathoth in the
+land of Benjamin* (Jeremiah 1:1), and in the siege Jeremiah buys his cousin's *field that is in Anathoth* (32:7–9; WEB
+checked). That Jeremiah's priestly house descends from Abiathar is a common inference from the town and the office;
+neither Kings nor Jeremiah says so, and the wiki records it as an inference. Isaiah names it on the Assyrian's line of
+march, *You poor Anathoth!* (Isaiah 10:30, WEB checked). See [[Abiathar Banished and Joab Killed]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB Joshua 21:18; 1 Kings
+2:26. WEB 1 Chronicles 6:60; Isaiah 10:30; Jeremiah 1:1; 32:7–9 checked at bible-api.com (`translation=web`),
+2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 *Abiezer the Anathothite* is among the Thirty (2 Samuel 23:27), and captain of the ninth month, *of the Benjamites*, in
 Chronicles (1 Chronicles 27:12, WEB checked). Anathoth is a Levite city of Benjamin (Joshua 21:18). See
 [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB Joshua 21:18; 2 Samuel 23:27.
@@ -18,9 +32,12 @@ Chronicles (1 Chronicles 27:12, WEB checked). Anathoth is a Levite city of Benja
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:27; *Abiezer the Anathothite*.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *Go to Anathoth, to your own fields*.
 
 ## Related places
-- [[Shiloh]] — where the request is made.
+- [[Shiloh]] — where the request is made; and where the word against Eli's house was spoken, fulfilled when Abiathar
+  is sent to Anathoth (1 Kings 2:27).
 
 ## Events here
 - Allocation to Levitical households; no separate conquest is narrated.
+- Abiathar sent home to his fields, spared and removed from the priesthood — 1 Kings 2:26.

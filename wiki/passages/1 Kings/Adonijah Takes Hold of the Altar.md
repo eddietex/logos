@@ -240,7 +240,8 @@ news from the city. The text does not say what *go to your house* allows or forb
 - [[Trumpet and Ram's Horn - Two Instruments, One English Word]]
 - [[On the Bed's Head or on His Staff - Genesis 47.31 in Hebrews 11.21]]
 - [[The Death of Adonijah]] (1 Kings 2:13–25) — *my elder brother*; the oath Adonijah asked for, sworn the other way; Adonijah's death
-- 1 Kings 2:28–35; 8:15; 14:12 *(not yet ingested; stored WEB)* — Joab at the horns of the altar; *Blessed be Yahweh, the God of Israel*; *go to your house*
+- [[Abiathar Banished and Joab Killed]] (1 Kings 2:28–35) — Joab at the horns of the altar
+- 1 Kings 8:15; 14:12 *(not yet ingested; stored WEB)* — *Blessed be Yahweh, the God of Israel*; *go to your house*
 - Amos 3:14; Psalm 118:27; Jeremiah 17:1; Isaiah 53:6; Zephaniah 1:7; 2 Kings 4:14 *(not yet ingested; WEB checked)*
 - [[David's Charge to Solomon]] (1 Kings 2:1–12) — the next pericope; David's death and Solomon established
 
@@ -258,8 +259,8 @@ news from the city. The text does not say what *go to your house* allows or forb
 - **Which altar.** Not said. Joab's flight *to Yahweh's Tent* (2:28) and Zadok's *horn of oil from the Tent* (1:39) are
   recorded; no place page is made for the altar or the Tent.
 - **Exodus 21:14.** The law does not appear in Kings and is cited as background only. Whether Adonijah's or Joab's case
-  fell under it is not said in this chapter; Solomon's reason for Joab's death is given at 2:31–33 (stored WEB; not yet
-  ingested).
+  fell under it is not said in this chapter; Solomon's reason for Joab's death is given at 2:31–33
+  ([[Abiathar Banished and Joab Killed]]).
 - **Occurrence counts.** Passive participle *qərūʾîm* (plural, of guests): 1 Samuel 9:13, 22; 2 Samuel 15:11; 1 Kings
   1:41, 49; Proverbs 9:18; Zephaniah 1:7 (also Numbers 1:16; 26:9; Ezekiel 23:23, *called* in other senses; Esther 5:12,
   singular). *Qiryâ*: twenty-nine verses; in Genesis–2 Kings only Numbers 21:28; Deuteronomy 2:36; 3:4; 1 Kings 1:41,
