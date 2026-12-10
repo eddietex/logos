@@ -83,6 +83,7 @@ service as wood cutters and water drawers for the congregation and Yahweh’s al
 - [[Rahab and Gibeon - Two Oaths Preserving Life]]
 - [[Urim and Thummim - The Breastplate of Judgment and Later Inquiry]]
 - 1 Samuel 19:17; 28:12 — *Why have you deceived me?*, the same *piel* of *rāmâ* as 9:22 — [[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]]
+- [[The Gibeonites Avenged]] (2 Samuel 21:1–14) — Saul breaks the oath; famine, and seven of his sons handed over — [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]
 
 ## Notes
 

@@ -101,6 +101,15 @@ Gibeah's war is told in [[The War Against Benjamin]] (Judges 20) and set beside 
 the stored text it is Hosea's byword, *as in the days of
 Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 
+### *Gibeah of Saul, the chosen of Yahweh* — 2 Samuel 21:6–9
+
+The Gibeonites ask that seven of Saul's sons be given them *and we will hang them up to Yahweh in Gibeah of Saul, the
+chosen of Yahweh* (21:6), and *they hanged them on the mountain before Yahweh* (21:9). Saul's town is where his house
+is exposed, at the beginning of barley harvest, and where Rizpah keeps watch *on the rock* until the rain (21:9–10). A
+proposed emendation reads *on the mountain of Yahweh* for *the chosen of Yahweh* (recalled, not checked); the WLC and WEB
+read *the chosen*. See [[The Gibeonites Avenged]]. Source: stored WEB 2 Samuel 21:6–10. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
+
 ## Appears in
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1; the Ziphites come to Saul here a second time.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:19; the Ziphites come up to Saul here.
@@ -113,6 +122,7 @@ Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 - [[The War Against Benjamin]] — Judges 20:4–48.
 - [[The Levite's Concubine at Gibeah]] — Judges 19:12–28.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2, 15; Jonathan's post, and Samuel's destination.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:6–10; *Gibeah of Saul*; the seven hanged *on the mountain before Yahweh*.
 
 ## Related places
 - [[Nob]] — the priests' town, whose priests are summoned to Gibeah and condemned (22:11–19)
@@ -137,3 +147,4 @@ Gibeah* (9:9; 10:9) (WEB checked at bible-api.com; not in raw).
 - Besieged by all Israel; two Israelite defeats, then the ambush, the smoke, and the burning (20:19–48).
 - No one takes the travelers in; an Ephraimite sojourner does (19:15–21).
 - The men of the city surround the house; the concubine is abused all night (19:22–27).
+- Seven of Saul's descendants hanged before Yahweh; Rizpah's watch on the rock (2 Samuel 21:6–10).

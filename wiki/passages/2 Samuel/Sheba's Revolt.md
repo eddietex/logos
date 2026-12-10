@@ -324,7 +324,7 @@ the one after David's wars (8:16–18) with four changes. See
 - [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]] — the third trumpet
 - [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]] — the second list
 - [[Forced Labor at Gezer and the Command for the Inherited Cities]] — *mas*
-- 2 Samuel 21:3 *(not yet ingested; stored WEB)* — *Yahweh's inheritance*
+- [[The Gibeonites Avenged]] (2 Samuel 21:3) — *Yahweh's inheritance*
 - 1 Kings 2:5, 32; 4:6; 11:26–27; 12:16, 18; 15:20; 2 Kings 15:29; Matthew 26:48–50; Luke 22:47–48 *(WEB checked)*
 
 ## Notes

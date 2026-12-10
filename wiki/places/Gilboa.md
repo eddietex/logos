@@ -42,6 +42,7 @@ Source: stored WEB Genesis 27:28; Deuteronomy 32:2; 1 Samuel 28:4; 31:1–8; Jud
   found there.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6; *Mount Gilboa*, where the Amalekite says he came on Saul by chance.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:21; *You mountains of Gilboa*, cursed with no dew or rain.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:12; *in the day that the Philistines killed Saul in Gilboa*.
 
 ## Related places
 

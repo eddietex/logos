@@ -44,3 +44,10 @@ at Jabesh. See [[Saul]], [[Jabesh Gilead]], [[Gibeah (Benjamin)]], [[Burial and 
 Sources: stored WEB Genesis 21:33; 1 Samuel 22:6–18; 31:12–13. 1 Chronicles 10:12 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen`
 through `2Sam`, `Ruth`, `Prov`, and `Ps`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 2 Samuel 21:12–14 — the bones taken from under the tamarisk
+
+The bones buried *under the tamarisk tree in Jabesh* (1 Samuel 31:13) do not stay there. David takes them *from the men
+of Jabesh Gilead* and buries them *in the country of Benjamin in Zela, in the tomb of Kish his father* (21:12–14). Saul,
+who held court *under the tamarisk tree in Ramah* at Gibeah (1 Samuel 22:6), ends in his father's tomb in Benjamin. See
+[[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 22:6; 31:13; 2 Samuel 21:12–14.

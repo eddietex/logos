@@ -62,7 +62,7 @@ Saul, having said *I know that you will surely be king*, asks David for an oath:
 after me, and that you will not destroy my name out of my father's house*. *David swore to Saul* (24:21–22). The form,
 *wəʿattâ hiššāḇəʿâ llî ḇayhwh* (WLC), is Abimelech's to Abraham (Genesis 21:23) and Rahab's to the spies (Joshua 2:12),
 each asked of the one whose future the asker has just acknowledged. The oath's terms are Saul's alone; its keeping is a
-question for 2 Samuel 21 (recalled, not checked). See [[David Spares Saul at En Gedi]] and
+question for 2 Samuel 21, where it is not named; see [[The Gibeonites Avenged]], [[David Spares Saul at En Gedi]], and
 [[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]]. Source: stored WEB 1 Samuel 23:29–24:22; Genesis 21:23; Joshua 2:12.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
@@ -806,6 +806,17 @@ David will recall the second as *I will not put you to death with the sword* and
 (1 Kings 2:8–9, WEB checked); the wiki records the oath and the charge side by side. See [[Shimei and Mephibosheth Meet the King]] and
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 19:9–30.
 
+### Two oaths in one chapter — 2 Samuel 21:2, 7
+
+The famine is for the breach of an oath sworn before Saul was born: *the children of Israel had sworn to them* (21:2;
+Joshua 9:15, 19–20). The one exception among Saul's descendants is made for another: *the king spared Mephibosheth …
+because of Yahweh's oath that was between them, between David and Jonathan* (21:7; 1 Samuel 20:42). A third, David's oath
+to Saul *that you will not cut off my offspring after me* (1 Samuel 24:21–22), is not mentioned, and seven of Saul's
+offspring are handed over. See [[The Gibeonites Avenged]],
+[[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]], and
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB Joshua 9:15–20; 1 Samuel
+20:42; 24:21–22; 2 Samuel 21:2–8.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1070,6 +1081,8 @@ David will recall the second as *I will not put you to death with the sword* and
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42; Yahweh's oath recalled, and a promise held like a vow (10–11, 24).
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:18, 21–23; the vow optional, its payment not.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:12–13; *Swear to me that you will not attack me yourselves*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:2, 7; *the children of Israel had sworn to them*; *Yahweh's oath … between David and
+  Jonathan*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

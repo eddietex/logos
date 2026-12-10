@@ -98,6 +98,8 @@ Copied verbatim from stored WEB, `raw/bible/Numbers.md`.
 - [[The War Against Midian]] — Numbers 31, the war against Midian commanded at 25:17, and Moses' attribution of
   Peor to *the counsel of Balaam* (31:16).
 - [[The Counsel of Balaam - Numbers 31.16 and Its Later Readings]]
+- [[The Gibeonites Avenged]] — 2 Samuel 21:2–6; the only other *hôqîaʿ … layhwh*, with Saul's *zeal*, *kipper*, and
+  *killâ*; see [[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]].
 
 ## Notes
 

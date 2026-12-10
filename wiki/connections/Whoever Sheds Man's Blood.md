@@ -149,3 +149,12 @@ Testament not by a correction of Genesis 9 but by a blood *"that speaks better t
 (Hebrews 12:24).
 
 See also [[Blood]], [[Judgment]], and [[Life and Death]].
+
+### 2 Samuel 21 — no ransom, and the blood of the sons
+
+Numbers 35:31, 33 forbade *ransom* (*kōp̄er*) for a murderer and said *no atonement can be made for the land for the blood
+that is shed in it, but by the blood of him who shed it*. In 2 Samuel 21 the land suffers famine for Saul's killing of the
+Gibeonites; David asks *with what should I make atonement?* (21:3), and the Gibeonites refuse *silver or gold* (21:4). Saul
+is dead, and they ask for *seven men of his sons* (21:6). Deuteronomy 24:16, *the fathers shall not be put to death for
+the children, neither shall the children be put to death for the fathers* (stored WEB), is not cited, and the text does
+not reconcile the two. See [[The Gibeonites Avenged]]. Source: stored WEB Numbers 35:31–33; Deuteronomy 24:16; 2 Samuel 21:1–9.

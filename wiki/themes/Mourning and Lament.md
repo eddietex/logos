@@ -553,6 +553,14 @@ covered it (Ezekiel 24:17, WEB checked), and the clothes David changed when his 
 gives it as fact; it is the evidence for his account against Ziba's. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 12:20;
 19:24.
 
+### Sackcloth on the rock — 2 Samuel 21:10
+
+*Rizpah the daughter of Aiah took sackcloth, and spread it for herself on the rock, from the beginning of harvest until
+water poured on them from the sky* (21:10). No word of lament is recorded; the mourning is a vigil, keeping *the birds of
+the sky* off by day and *the animals of the field* by night. The sackcloth is Jacob's for Joseph (Genesis 37:34) and the
+army's at Abner's bier (3:31). See [[The Gibeonites Avenged]] and [[Rizpah]]. Source: stored WEB Genesis 37:34; 2 Samuel 3:31;
+21:10–11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -688,6 +696,7 @@ gives it as fact; it is the evidence for his account against Ziba's. See [[Shime
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:14; the tithe kept from mourning and from *"the dead"*.
 - [[The Song of Deborah]] — Judges 5:28–30; Sisera's mother waiting.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:13; the men of Jabesh Gilead fast seven days.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:10; Rizpah's sackcloth on the rock.
 
 ## Related themes
 

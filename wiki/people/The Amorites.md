@@ -81,6 +81,16 @@ country; in Judges 1:34 the Amorites hold the valley and keep Dan in the hills.
 See [[The Tribes That Did Not Drive Out]]. Source: stored WEB Genesis 10:16; 15:16; Numbers 13:29;
 21:21; Joshua 10:5, 12; 24:15; Judges 1:34–36. Hebrew of Judges 1:34–36 read in the WLC.
 
+### *The remnant of the Amorites* — 2 Samuel 21:2
+
+The narrator explains the Gibeonites to the reader: *the Gibeonites were not of the children of Israel, but of the remnant
+of the Amorites* (*mîyyeṯer hāʾĕmōrî*, WLC), *and the children of Israel had sworn to them* (21:2). Joshua 9:7 and 11:19
+call Gibeon's people *Hivites*, and in Joshua 10:5–6 the kings who attack Gibeon are *the five kings of the Amorites*. The
+name is used broadly in several places, as in *the iniquity of the Amorite* (Genesis 15:16) and *the gods of the Amorites,
+in whose land you dwell* (Joshua 24:15). Both labels for Gibeon are recorded and not harmonized. See
+[[The Gibeonites Avenged]] and [[The Gibeonites]]. Source: stored WEB Genesis 15:16; Joshua 9:7; 10:5–6; 11:19; 24:15;
+2 Samuel 21:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Descended from Canaan in the Table of Nations — [[The Table of Nations]]
@@ -91,6 +101,7 @@ See [[The Tribes That Did Not Drive Out]]. Source: stored WEB Genesis 10:16; 15:
 - Their gods set before Israel as a choice — [[The Covenant at Shechem]]
 - Press Dan into the hill country, then put to forced labor — [[The Tribes That Did Not Drive Out]]
 - Among the peoples Israel lives among and marries — [[The Nations Left to Test Israel]]
+- The Gibeonites called *the remnant of the Amorites* — 2 Samuel 21:2. [[The Gibeonites Avenged]]
 
 ## Appears in
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:14; *peace between Israel and the Amorites*.
@@ -107,12 +118,14 @@ See [[The Tribes That Did Not Drive Out]]. Source: stored WEB Genesis 10:16; 15:
 - [[The Twelve Spies]] — Numbers 13:29.
 - [[The Covenant Between the Pieces]] — Genesis 15:16.
 - [[The Table of Nations]] — Genesis 10:16.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:2; *the remnant of the Amorites*.
 
 ## Related people
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.
 - [[The Canaanites]] — named beside them on the lists.
 - [[Dan (person)]] — the tribe they press out of the valley.
 - [[Joseph]] — *the house of Joseph*, whose hand prevails over them.
+- [[The Gibeonites]] — *the remnant of the Amorites* (2 Samuel 21:2)
 
 ## Themes associated
 - [[The Nations]]

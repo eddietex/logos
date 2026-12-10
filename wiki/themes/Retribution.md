@@ -818,6 +818,13 @@ itself gives. See [[The Death of Absalom]] and
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 12:10; 14:23; 15:6,
 13; 18:5, 14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The man who consumed us* — 2 Samuel 21:5–6
+
+The Gibeonites name the measure themselves: *The man who consumed us, and who devised against us, that we should be
+destroyed from remaining in any of the borders of Israel, let seven men of his sons be delivered to us* (21:5–6). They
+refuse money and refuse to kill any Israelite on their own authority (21:4); the sons are given by the king. The text does
+not say that the seven had any part in their father's act. See [[The Gibeonites Avenged]]. Source: stored WEB 2 Samuel 21:4–9.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
 - [[Ziba and Shimei]] — 2 Samuel 16:8, 12; *Yahweh has returned on you*; *Yahweh will repay me good for the cursing*.
@@ -1175,6 +1182,7 @@ itself gives. See [[The Death of Absalom]] and
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:2–3; the penalty counted and capped.
 - [[Judah Goes Up First]] — Judges 1:7; *As I have done, so God has done to me*, a king's verdict on his own punishment.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:10–11; *As they did to me, so I have done to them*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:5–9; seven sons for *the man who consumed us*.
 
 ## Related themes
 

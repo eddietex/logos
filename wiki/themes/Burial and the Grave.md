@@ -301,7 +301,7 @@ Goliath had promised David's flesh *to the birds of the sky* (17:44). Saul's bod
 *took their bones and buried them under the tamarisk tree in Jabesh* (31:12–13). Burning a body is otherwise a
 punishment in the books stored so far (Joshua 7:15, 25; Leviticus 20:14; 21:9); the text gives no reason here, and
 1 Chronicles 10:12 omits it. The bones do not stay: David later brings *the bones of Saul and the bones of Jonathan*
-to *the tomb of Kish his father* in Zela (2 Samuel 21:12–14, WEB checked; not yet ingested). See
+to *the tomb of Kish his father* in Zela (2 Samuel 21:12–14). See [[The Gibeonites Avenged]],
 [[The Death of Saul and His Sons]] and [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]]. Source: stored WEB
 Leviticus 20:14; 21:9; Joshua 7:15, 25; 1 Samuel 17:44; 31:10–13. 2 Samuel 21:12–14 and 1 Chronicles 10:12 checked at
 bible-api.com (`translation=web`), 2026-11-30.
@@ -363,6 +363,16 @@ back again, that I may die in my own city, by the grave of my father and my moth
 received Asahel (*the tomb of his father, which was in Bethlehem*, 2:32) and Ahithophel (17:23); Barzillai is the first
 to ask for it while alive. See [[Barzillai and the Quarrel over the King]]. Source: stored WEB Genesis 47:30; 49:29;
 2 Samuel 2:32; 17:23; 19:37.
+
+### The tomb of Kish — 2 Samuel 21:10–14
+
+Seven bodies left exposed from barley harvest until rain, with Rizpah keeping off the birds and beasts that Deuteronomy
+28:26 makes the curse of the unburied (21:10). Then David takes the bones of Saul and Jonathan from the men of Jabesh,
+*gathered the bones of those who were hanged*, and buries Saul and Jonathan *in the country of Benjamin in Zela, in the
+tomb of Kish his father* (21:12–14). Saul ends in his father's tomb, as Asahel (2:32) and Ahithophel (17:23) did. Whether
+the seven were laid there is not said. *After that*, the burial and not the hanging, *God answered prayer for the land*
+(21:14). See [[The Gibeonites Avenged]] and [[Hanged on a Tree - Genesis 40, Deuteronomy 21, and Galatians 3]]. Source: stored WEB
+Deuteronomy 21:22–23; 28:26; 2 Samuel 2:32; 17:23; 21:10–14.
 
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
@@ -503,6 +513,7 @@ to ask for it while alive. See [[Barzillai and the Quarrel over the King]]. Sour
 - [[The Seventy Elders and the Quail]] — Numbers 11:33–34; the graves of craving.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10–13; the bodies taken from the wall of Beth Shan, burned, and the bones buried under the tamarisk.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–6; the men of Jabesh blessed for burying Saul, *this kindness to your lord*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:10–14; Rizpah's vigil, and Saul and Jonathan buried in the tomb of Kish.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

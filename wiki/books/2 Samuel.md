@@ -606,6 +606,26 @@ Israel*, with [[Adoram (over the forced labor)]] and [[Ira (the Jairite)]] new t
 [[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]], and
 [[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]].
 
+[[The Gibeonites Avenged]] (21:1–14) opens the appendix with no link of time: *There was a famine in the days of David
+for three years, year after year*. *David sought the face of Yahweh*, and the answer names the previous king: *It is for
+Saul, and for his bloody house, because he put the Gibeonites to death* (21:1). The narrator explains that
+[[The Gibeonites]] were *the remnant of the Amorites*, *and the children of Israel had sworn to them* (21:2; Joshua 9:15,
+19–20); Saul's campaign against them, *in his zeal*, is told nowhere else. David asks *with what should I make
+atonement?*; they refuse *silver or gold* and any right to kill in Israel, and ask for *seven men of his sons* to *hang
+them up to Yahweh in Gibeah of Saul, the chosen of Yahweh* (21:3–6). *The king spared Mephibosheth, the son of Jonathan
+… because of Yahweh's oath*, and handed over [[Rizpah]]'s two sons by Saul, [[Armoni]] and
+[[Mephibosheth (son of Saul)]], with *the five sons of Michal* (WEB and WLC; *Merab* in many translations) whom she bore
+to [[Adriel]]; *they hanged them on the mountain before Yahweh … at the beginning of barley harvest* (21:7–9). Rizpah
+spreads sackcloth on the rock and keeps off the birds by day and the beasts by night *until water poured on them from the
+sky* (21:10). Told of it, David brings the bones of Saul and Jonathan from Jabesh Gilead and buries them *in the country
+of Benjamin in Zela, in the tomb of Kish his father*; *After that, God answered prayer for the land* (21:11–14), a
+sentence repeated at the end of the book (24:25). David's oath to Saul at En Gedi (1 Samuel 24:21–22) is not mentioned.
+See
+[[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]],
+[[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]],
+[[Famine and the Barley Harvest - Ruth 1 and 2 Samuel 21]], and
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -662,7 +682,7 @@ merge, or reorder them freely.
 - [x] [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–30
 - [x] [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–43
 - [x] [[Sheba's Revolt]] — 2 Samuel 20:1–26
-- [ ] The Gibeonites Avenged — 2 Samuel 21:1–14
+- [x] [[The Gibeonites Avenged]] — 2 Samuel 21:1–14
 - [ ] The Philistine Giants Fall — 2 Samuel 21:15–22
 - [ ] David's Song of Deliverance — 2 Samuel 22:1–51
 - [ ] David's Last Words — 2 Samuel 23:1–7
@@ -866,6 +886,15 @@ merge, or reorder them freely.
 - [[Slavery and Servitude]] — *Adoram was over the men subject to forced labor* (20:24)
 - [[Priesthood]] — *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*) (20:25–26)
 - [[Kingship and Empire]] — *lifted up his hand against the king*; the second list of officers (20:21, 23–26)
+- [[Famine and Plenty]] and [[Judgment]] — *a famine in the days of David for three years*; *It is for Saul* (21:1)
+- [[Oaths and Vows]] — *the children of Israel had sworn to them*; *Yahweh's oath … between David and Jonathan* (21:2, 7)
+- [[Atonement]] — *with what should I make atonement?* (21:3)
+- [[Blood]] and [[Retribution]] — *his bloody house*; seven sons for *the man who consumed us* (21:1, 5–6)
+- [[Call and Election]] — *Saul, the chosen of Yahweh* (21:6)
+- [[The Nations]] — *the remnant of the Amorites* (21:2)
+- [[Compassion and Mercy]] — *the king spared Mephibosheth* (21:7)
+- [[Mourning and Lament]] and [[Burial and the Grave]] — Rizpah's sackcloth on the rock; the tomb of Kish (21:10–14)
+- [[Prayer]] and [[Land and Sojourning]] — *sought the face of Yahweh*; *God answered prayer for the land* (21:1, 14)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -974,6 +1003,12 @@ merge, or reorder them freely.
 - [[Benaiah (son of Jehoiada)]], [[Adoram (over the forced labor)]], [[Jehoshaphat (son of Ahilud)]],
   [[Seraiah (scribe of David)]] (*Sheva*), [[Zadok (son of Ahitub)]], [[Abiathar]], and [[Ira (the Jairite)]] — the
   officers (20:23–26)
+- [[The Gibeonites]] — *the remnant of the Amorites*; ask for seven of Saul's sons and hang them before Yahweh (21:2–9)
+- [[Mephibosheth (son of Jonathan)]] — spared *because of Yahweh's oath* (21:7)
+- [[Rizpah]] — keeps watch over the dead on the rock (21:8–11)
+- [[Armoni]] and [[Mephibosheth (son of Saul)]] — Rizpah's sons by Saul, hanged at Gibeah (21:8–9)
+- [[Michal]], [[Merab]], and [[Adriel]] — *the five sons of Michal … whom she bore to Adriel* (21:8)
+- [[Kish (father of Saul)]] — in whose tomb Saul and Jonathan are buried (21:14)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -1055,3 +1090,8 @@ merge, or reorder them freely.
 - [[Gibeon]] — *the great stone which is in Gibeon*, where Amasa dies (20:8)
 - [[Abel Beth Maacah]] — the besieged city; *They shall surely ask counsel at Abel* (20:14–22)
 - [[The Hill Country of Ephraim]] — Sheba's home by Joab's account (20:21)
+- [[Gibeah (Benjamin)]] — *Gibeah of Saul*, where the seven are hanged *on the mountain before Yahweh* (21:6, 9)
+- [[Gibeon]] — the Gibeonites' city, through its people (21:1–9)
+- [[Jabesh Gilead]], [[Beth Shean]], and [[Gilboa]] — the bones taken from Jabesh, *stolen … from the street of Beth Shan*
+  after Gilboa (21:12)
+- [[Zelah]] — *Zela, in the tomb of Kish* (21:14)

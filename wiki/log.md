@@ -32662,3 +32662,78 @@ WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`
 `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover those files only.
 Recalled, not checked, and marked so on the pages: the falling sword as a ruse; *Bichrites* for *Berites*; *Hadoram* in
 2 Chronicles 10:18; the Hebrew *bənôṯêhā* for a city's towns.
+
+## [2026-12-09] ingest | 2 Samuel 21.1-14 — The Gibeonites Avenged
+
+Unattended run (`/ingest auto`). *There was a famine in the days of David for three years, year after year*; David seeks
+Yahweh's face and is told *It is for Saul, and for his bloody house, because he put the Gibeonites to death*. The narrator
+recalls that the Gibeonites were *the remnant of the Amorites* and that Israel *had sworn to them* (Joshua 9). David asks
+*with what should I make atonement?*; they refuse silver and gold and ask for *seven men of his sons* to hang *to Yahweh
+in Gibeah of Saul, the chosen of Yahweh*. The king spares Jonathan's son *because of Yahweh's oath* and hands over
+Rizpah's two sons by Saul, Armoni and Mephibosheth, and *the five sons of Michal* borne to Adriel; they are hanged *on
+the mountain before Yahweh … at the beginning of barley harvest*. Rizpah spreads sackcloth on the rock and keeps off the
+birds and beasts *until water poured on them from the sky*; told of it, David brings the bones of Saul and Jonathan from
+Jabesh Gilead to the tomb of Kish at Zela, *and after that, God answered prayer for the land*. New passage
+[[The Gibeonites Avenged]]; new people [[The Gibeonites]], [[Armoni]], and [[Mephibosheth (son of Saul)]]; new
+connections [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]] (thread),
+[[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]] (verbal parallel),
+[[Famine and the Barley Harvest - Ruth 1 and 2 Samuel 21]] (verbal parallel), and
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]] (literary parallel; to be revised at chapter 24).
+Revised: book page [[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[Rizpah]] and
+[[Adriel]] (*Ahead* paragraphs replaced with new sections), [[David]], [[Saul]], [[Jonathan (son of Saul)]],
+[[Mephibosheth (son of Jonathan)]], [[Michal]], [[Kish (father of Saul)]], [[The Amorites]], and [[The Philistines]] (new
+sections), and [[Merab]] (2 Samuel 21:8 paragraph and appearances); places [[Gibeon]], [[Gibeah (Benjamin)]], and
+[[Zelah]] (new sections; *Zela* added as an alias), [[Beth Shean]] (forward marker replaced), and [[Jabesh Gilead]] and
+[[Gilboa]] (appearances, events); themes [[Famine and Plenty]], [[Blood]], [[Oaths and Vows]], [[Atonement]],
+[[Judgment]], [[Retribution]], [[Call and Election]], [[The Nations]], [[Land and Sojourning]],
+[[Compassion and Mercy]], [[Mourning and Lament]], [[Burial and the Grave]], and [[Prayer]] (new sections); connections
+[[Hanged on a Tree - Genesis 40, Deuteronomy 21, and Galatians 3]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]] (*recalled* row and list entry replaced),
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]],
+[[No Covenant Yet a Binding Oath - Deuteronomy and Gibeon]], [[Yes, He Will Be Blessed - The Irrevocable Word]],
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]],
+[[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]],
+[[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]], [[Whoever Sheds Man's Blood]], and
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]] (new sections), and
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]] (forward marker replaced). Forward markers to 2 Samuel
+21:1–14 replaced with the passage link in [[The Death of Saul and His Sons]], [[Sheba's Revolt]],
+[[The Ark Brought to the City of David]], [[Shimei and Mephibosheth Meet the King]], [[The Murder of Ishbosheth]],
+[[David's Kindness to Mephibosheth]], [[David Anointed King over Judah]] (two places), [[David Marries Michal]], and
+[[David Spares Saul at En Gedi]] (two notes); cross-references added to [[The Gibeonite Deception]],
+[[Baal Peor and the Zeal of Phinehas]], and [[Naomi Returns to Bethlehem]]. Indexes: [[books/index|Books]] (38 / 43),
+three new people rows and eleven revised, six place rows, thirteen theme rows, four new connection rows and eleven
+revised, and [[index|Wiki Index]] counts (571 passages, 493 people, 662 places, 1130 connections).
+
+Judgment calls: the boundary 21:1–14 stands as planned; 21:1 opens with the famine and 21:14 closes on *God answered
+prayer for the land*, and 21:15 turns to the Philistine wars. Title as planned; no other book has a passage by that name.
+[[The Gibeonites]] gets a page now, as a collective actor in Joshua 9–10 and here; until now they were covered by
+[[Gibeon]] and [[The Hivites]]. The second Mephibosheth is qualified by his father, matching
+[[Mephibosheth (son of Jonathan)]], whose page took its qualifier in anticipation of this verse. [[Armoni]] gets a page
+as a named victim, though he appears once. No pages for Aiah (Rizpah's father, a patronymic, as on [[Rizpah]]), for
+*Barzillai the Meholathite* (named only as Adriel's father; kept distinct from [[Barzillai (the Gileadite)]]), or for the
+five unnamed sons of Adriel. *Zela* (21:14) is [[Zelah]] of Joshua 18:28 (same Hebrew, *ṣēlāʿ*), not a new place. *The
+country of Benjamin* is not linked; there is no territory page. Lexical links recorded, with no allusion claimed: the
+hiphil of *yāqaʿ* only at Numbers 25:4 and 2 Samuel 21:6, 9 (hophal 21:13), with the piel of *qānāʾ*, *kipper*, and
+*killâ* shared with Numbers 25:11, 13; *biṯḥillaṯ qəṣîr śəʿōrîm* only here and Ruth 1:22, with *wayhî rāʿāḇ* (Ruth 1:1);
+the niphal of *ʿāṯar* with *lāʾāreṣ* only 21:14 and 24:25; *biqqēš ʾeṯ-pənê* with Yahweh only 21:1; *bəḥîr YHWH* only
+21:6; *kipper* in Samuel only 1 Samuel 3:14 and 21:3; *ḥāmal* (21:7) with Saul and Agag (1 Samuel 15:3, 9, 15) and the
+rich man (12:4, 6); *bêṯ haddāmîm* against Shimei's *ʾîš haddāmîm* (16:7–8); *tālâ* (21:12) against *tāqʿû* (1 Samuel
+31:10); the birds and beasts of Deuteronomy 28:26 and 1 Samuel 17:44, 46. Numbers 35:31, 33 (no ransom; atonement for the
+land by the blood of the one who shed it) and Deuteronomy 24:16 (sons not put to death for fathers) recorded beside the
+chapter, not reconciled with it. Corrected while drafting: two cross-reference titles (1 Samuel 10 and 12 passages) fixed
+to their real page names; Ruth 1:8 quoted from the WEB rather than paraphrased; the connection subtypes set to existing
+values.
+
+No contradiction between pages found. Contradictions in the text recorded and left open: *Michal* (21:8, WEB and WLC)
+against 6:23 and 1 Samuel 18:19, with the *Merab* reading recalled; Hivites (Joshua 9:7; 11:19) against *the remnant of
+the Amorites* (21:2); *the wall* and *fastened* (1 Samuel 31:10, 12) against *the street* and *hanged* (21:12); David's
+oath to Saul (1 Samuel 24:21–22) unnamed while Jonathan's is kept; whether the seven were buried at Zela; where the
+chapter falls in David's reign.
+
+Sources: 2 Samuel 21:1–14 from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches. Comparisons from stored
+WEB as cited on the pages (Genesis, Exodus, Numbers, Deuteronomy, Joshua, Ruth, 1 and 2 Samuel). Hebrew from the WLC
+(OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`,
+`Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover those files only. 1 Kings 10:24;
+19:10, 14 and 2 Chronicles 9:23 cited from the WLC only; no WEB checked online this run. Recalled, not checked, and marked
+so on the pages: the *Merab* reading; the *bəhar* emendation at 21:6; the meaning of *hôqîaʿ*; *ʾarmôn* behind *Armoni*;
+readings that place the chapter before 2 Samuel 9 and 16 or tie it to Nob.

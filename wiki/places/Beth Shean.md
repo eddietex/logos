@@ -14,11 +14,11 @@ After Gilboa the Philistines *fastened his body to the wall of Beth Shan* (31:10
 *Beth Shan* here, following the Hebrew *bêṯ šān* (31:10, 12; 2 Samuel 21:12, WLC); Joshua and Judges have *bêṯ
 šəʾān* (Joshua 17:11, 16; Judges 1:27, WLC). Both are lemma 1052. A city Manasseh *couldn't drive out* (Judges 1:27)
 is now where the Philistines display Israel's king. 2 Samuel 21:12 recalls the place as *the street of Beth Shan,
-where the Philistines had hanged them* (WEB checked; not yet ingested), the open square rather than the wall;
-recorded, not resolved. See [[The Death of Saul and His Sons]].
+where the Philistines had hanged them* (*mērəḥōḇ bêṯ šan … təlāʾûm*, WLC), the open square rather than the wall,
+and *tālâ* rather than *tāqaʿ*; recorded, not resolved. See [[The Death of Saul and His Sons]] and
+[[The Gibeonites Avenged]].
 
-Source: stored WEB Joshua 17:11, 16; Judges 1:27; 1 Samuel 31:10–12. 2 Samuel 21:12 checked at bible-api.com
-(`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+Source: stored WEB Joshua 17:11, 16; Judges 1:27; 1 Samuel 31:10–12; 2 Samuel 21:12. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ### Not driven out — Judges 1:27
 
@@ -43,6 +43,7 @@ Source: stored WEB Joshua 17:1–13.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:12; *the street of Beth Shan, where the Philistines had hanged them*.
 
 ## Related places
 - [[Dor]] · [[Taanach]] · [[Megiddo]]

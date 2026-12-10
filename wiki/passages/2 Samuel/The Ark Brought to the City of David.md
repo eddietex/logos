@@ -297,7 +297,7 @@ David's house.
 - [[Abner Comes Over to David]] (2 Samuel 3:13–16) — *my wife Michal*, taken back from Paltiel
 - [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]] — the Chronicles parallel, point by point
 - [[Yahweh's Covenant with David]] (2 Samuel 7:1–2) — *God's ark dwells within curtains*
-- 2 Samuel 21:8 *(not yet ingested)* — *the five sons of Michal*
+- [[The Gibeonites Avenged]] (2 Samuel 21:8) — *the five sons of Michal*
 - 1 Chronicles 15:1–16:3, 37–43 *(not yet ingested)* — the parallel; the tabernacle *in the high place that was at
   Gibeon*
 - Psalm 47:5 *(not yet ingested)* — *God has gone up with a shout, Yahweh with the sound of a trumpet*

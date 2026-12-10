@@ -514,6 +514,14 @@ David's refusal of Abishai repeats Saul's after Jabesh (1 Samuel 11:13, above): 
 Israel?* The reason is the day, *don't I know that I am king over Israel today?* (19:22), and the mercy is sworn (19:23).
 See [[Shimei and Mephibosheth Meet the King]] and [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:9–30.
 
+### *The king spared Mephibosheth* — 2 Samuel 21:7
+
+*Wayyaḥmōl hammeleḵ*, *the king spared* (21:7, WLC). *Ḥāmal* is the verb of Pharaoh's daughter who *had compassion* on the
+crying child (Exodus 2:6), of Saul who *spared Agag* (1 Samuel 15:9), and of the rich man who *spared* his own flock
+(2 Samuel 12:4). Here the reason given is an oath, not a feeling: *because of Yahweh's oath that was between them*. The
+next verse hands over another Mephibosheth. See [[The Gibeonites Avenged]]. Source: stored WEB Exodus 2:6; 1 Samuel 15:9; 2 Samuel
+12:4; 21:7–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -669,6 +677,7 @@ See [[Shimei and Mephibosheth Meet the King]] and [[No Man Shall Be Put to Death
 - [[Landmarks, Witnesses, and False Testimony]] — Deuteronomy 19:21; *"Your eyes shall not pity"*, said of the false witness.
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:4–7; help with a fallen animal, and the mother bird let go.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:3, 12; the beating limited, and *"Your eye shall have no pity"*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:7; *the king spared Mephibosheth*.
 
 ## Related themes
 

@@ -19,7 +19,7 @@ tags: [connection]
 - Joshua 10:26–27 — the five kings, hanged on five trees and taken down at sunset
 - 2 Samuel 4:12 — the hands and feet of Rechab and Baanah, hung up by the pool at Hebron
 - [[The Death of Absalom]] — 2 Samuel 18:10 — *I saw Absalom hanging in an oak*
-- 2 Samuel 21:9–13 — Saul's seven descendants left exposed, and Rizpah keeping the birds off them
+- [[The Gibeonites Avenged]] — 2 Samuel 21:9–13 — Saul's seven descendants left exposed, and Rizpah keeping the birds off them
 - Esther 2:23; 5:14; 7:9–10; 9:13–14 — the gallows, and a courtier hanged on the one he built
 - Numbers 25:4 — the chiefs ordered exposed before Yahweh and the sun (WEB paraphrase)
 - Galatians 3:13 — *"Christ redeemed us from the curse of the law, having become a curse for us. For it
@@ -167,3 +167,18 @@ is then thrown into a pit under a great heap of stones the same day (18:17), as 
 narrator does not cite the law or call him accursed. See [[The Death of Absalom]] and
 [[A Great Heap of Stones - Joshua 7.26, 8.29, and 2 Samuel 18.17]]. Source: stored WEB Deuteronomy 21:22–23; Joshua 8:29;
 10:26; 2 Samuel 18:9–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 21 now ingested — *hôqîaʿ*, and *tālâ* at Beth Shan
+
+The seven are not *hanged* with *tālâ*. The Gibeonites say *wəhôqaʿănûm layhwh*, *we will hang them up to Yahweh*
+(21:6), and *wayyōqîʿum bāhār lip̄nê YHWH*, *they hanged them on the mountain before Yahweh* (21:9); the dead are
+*hammûqāʿîm* (21:13) (WLC). That verb's hiphil occurs in the files checked only here and at Numbers 25:4; see
+[[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]]. *Tālâ* appears in the same chapter for the Philistines at Beth Shan,
+*where the Philistines had hanged them* (21:12, ketiv *tlwm*, qere *təlāʾûm*), where 1 Samuel 31:10 had *tāqʿû*,
+*fastened*. The seven die *at the beginning of barley harvest* and remain *until water poured on them from the sky*
+(21:9–10), not one night; Deuteronomy 21:23 is not cited. Rizpah *allowed neither the birds of the sky to rest on them by
+day, nor the animals of the field by night* (21:10), against the curse's *there will be no one to frighten them away*
+(Deuteronomy 28:26). The order — death, display, burial — is the law's; the length is not, and the text does not comment.
+The claim above that her vigil is the most direct commentary on Genesis 40:19 is the wiki's reading, not the text's;
+2 Samuel 21 does not refer to Genesis 40. See [[The Gibeonites Avenged]]. Source: stored WEB Genesis 40:19; Deuteronomy 21:22–23; 28:26;
+1 Samuel 31:10; 2 Samuel 21:6–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

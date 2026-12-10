@@ -264,7 +264,7 @@ Mephibosheth's nurse is unnamed and has no page; see the log entry.
 - [[The Three Visitors and Abraham's Intercession]] (Genesis 18:1) — *in the heat of the day*, at Mamre
 - [[David King over All Israel]] (2 Samuel 5:1–5) — all the tribes come to David at Hebron
 - 2 Samuel 9:1–13 *(not yet ingested)* — *Jonathan still has a son, who is lame in his feet*
-- 2 Samuel 21:1–14 *(not yet ingested)* — Saul and the Gibeonites; Mephibosheth spared
+- [[The Gibeonites Avenged]] (2 Samuel 21:1–14) — Saul and the Gibeonites; Mephibosheth spared
 - 1 Kings 1:29 *(not yet ingested)* — *As Yahweh lives, who has redeemed my soul out of all adversity*
 
 ## Notes

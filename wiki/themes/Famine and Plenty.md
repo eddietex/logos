@@ -280,6 +280,16 @@ The reversal of Exodus 16. There, hunger is met with a measured portion, and *he
 
 See [[The Seventy Elders and the Quail]]. Source: stored WEB Numbers 11.
 
+### *A famine in the days of David* — 2 Samuel 21:1, 14
+
+*There was a famine in the days of David for three years, year after year* (21:1). *Wayhî rāʿāḇ* opens it, as it opened
+the famines of Abram, Isaac, and Elimelech (Genesis 12:10; 26:1; Ruth 1:1). Unlike those, this one is given a cause when
+David asks: *It is for Saul, and for his bloody house, because he put the Gibeonites to death*. It ends not with grain but
+with a burial, *After that, God answered prayer for the land* (21:14). The seven are hanged *at the beginning of barley
+harvest* (21:9), the phrase of Naomi's return (Ruth 1:22). See [[The Gibeonites Avenged]] and
+[[Famine and the Barley Harvest - Ruth 1 and 2 Samuel 21]]. Source: stored WEB Genesis 12:10; 26:1; Ruth 1:1, 22;
+2 Samuel 21:1–14.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -375,6 +385,7 @@ See [[The Seventy Elders and the Quail]]. Source: stored WEB Numbers 11.
   worms"*. See [[He Who Gathered Much - Exodus 16.18 and 2 Corinthians 8.15]]
 - [[The Seventy Elders and the Quail]] — Numbers 11:4–35; ten homers, and a plague.
 - [[The Birth of Obed]] — Ruth 4:15; *sustain you in your old age* (*kilkēl*, Joseph's verb in the famine).
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1, 9, 14; *a famine … for three years*; *the beginning of barley harvest*.
 
 ## Related themes
 

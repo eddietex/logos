@@ -384,6 +384,14 @@ Philistines* (8:1). See [[David's Victories and Officials]] and
 1 Samuel 7:13; 2 Samuel 3:18; 8:1, 12. WEB 1 Chronicles 18:1 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### *Where the Philistines had hanged them* — 2 Samuel 21:12
+
+The men of Jabesh Gilead *had stolen* Saul's and Jonathan's bones *from the street of Beth Shan, where the Philistines had
+hanged them, in the day that the Philistines killed Saul in Gilboa* (21:12). 1 Samuel 31:10 had them *fasten his body to
+the wall of Beth Shan* (*tāqʿû*); here the verb is *tālâ* and the place *the street* (*rəḥōḇ*) (WLC). Recorded, not
+resolved. See [[The Gibeonites Avenged]] and [[The Death of Saul and His Sons]]. Source: stored WEB 1 Samuel 31:10–12;
+2 Samuel 21:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -474,6 +482,7 @@ Philistines* (8:1). See [[David's Victories and Officials]] and
 - [[No Smith in Israel]] — 1 Samuel 13:16–23; the raiders, the ban on smiths, the sharpening fee, and the garrison at the pass.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:1–23; the mocking garrison, the trembling, the confusion, and the rout.
 - [[Saul's Rash Oath]] — 1 Samuel 14:30–31, 36, 46; struck to Aijalon, spared the night raid, and gone *to their own place*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:12; *where the Philistines had hanged them*.
 
 ## Related people
 

@@ -770,6 +770,25 @@ Saul's tribe (16:11; 1 Samuel 9:21). What blood is meant is not said; the narrat
 house it has told, and later Yahweh calls Saul's own house *his bloody house* (21:1). See [[Ziba and Shimei]] and
 [[Shimei (son of Gera)]]. Source: stored WEB 1 Samuel 9:21; 15:28; 2 Samuel 9:9; 16:3–11; 21:1. Hebrew WLC, 2026-12-09.
 
+### *His bloody house* — 2 Samuel 21:1–14
+
+A three-year famine in David's reign is answered from Yahweh: *It is for Saul, and for his bloody house* (*bêṯ
+haddāmîm*), *because he put the Gibeonites to death* (21:1). The narrator adds that Israel *had sworn to them* (Joshua
+9:15, 19–20), *and Saul sought to kill them in his zeal for the children of Israel and Judah* (21:2); the Gibeonites call
+him *the man who consumed us, and who devised against us* (21:5). None of this is narrated in 1 Samuel. *Haddāmîm* is
+Shimei's word for David, *you man of blood* (16:7–8); here Yahweh gives it to Saul's house. The Gibeonites ask for *seven
+men of his sons* to hang *in Gibeah of Saul, the chosen of Yahweh* (*bəḥîr YHWH*, 21:6), the one place in the files checked
+where the adjective stands with Yahweh's name; Samuel had said *Do you see him whom Yahweh has chosen* (1 Samuel 10:24).
+Two of his sons by Rizpah, [[Armoni]] and [[Mephibosheth (son of Saul)]], and five grandsons are handed over and hanged
+(21:8–9). *Wayyaḥmōl*, *spared*, is used of Jonathan's son (21:7), as it was of Saul sparing Agag (1 Samuel 15:9): he
+spared whom he was told to destroy, and destroyed whom Israel had sworn to spare. His *zeal*, *qannōʾṯô*, is the word of
+Phinehas, whose zeal *made atonement* (Numbers 25:11, 13); his left a debt. At the end his bones and Jonathan's are taken
+from Jabesh and buried *in the country of Benjamin in Zela, in the tomb of Kish his father* (21:14), the man whose lost
+donkeys began his story (1 Samuel 9:3). See [[The Gibeonites Avenged]],
+[[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]], and
+[[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]]. Source: stored WEB Numbers 25:11, 13; Joshua 9:15–20; 1 Samuel
+9:3; 10:24; 15:9; 2 Samuel 16:7–8; 21:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -880,6 +899,8 @@ house it has told, and later Yahweh calls Saul's own house *his bloody house* (2
   David for *all the blood of Saul's house* — 2 Samuel 16:3–8, [[Ziba and Shimei]].
 - His house before the returning king: Shimei sworn safe; *Mephibosheth the son of Saul* unwashed, *all my father's
   house were but dead men* — 2 Samuel 19:16–30, [[Shimei and Mephibosheth Meet the King]].
+- Named by Yahweh as the cause of a three-year famine, *because he put the Gibeonites to death*; seven of his
+  descendants hanged; his bones buried in the tomb of Kish — 2 Samuel 21:1–14, [[The Gibeonites Avenged]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -946,6 +967,8 @@ house it has told, and later Yahweh calls Saul's own house *his bloody house* (2
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:2, 16–20; sits at Gibeah, counts, calls for the ark, and stops the priest.
 - [[Saul's Rash Oath]] — 1 Samuel 14:24–46; the curse on eating, the first altar, the unanswered inquiry, and the lot on Jonathan.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47–52; his wars on every side, his household, and his commander.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1–14; *his bloody house*; *the chosen of Yahweh*; buried in the tomb of Kish
+  in Zela.
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)
@@ -991,7 +1014,8 @@ house it has told, and later Yahweh calls Saul's own house *his bloody house* (2
 - [[Saul's Armor Bearer (at Gilboa)]] — who refuses to kill him and dies with him (31:4–5)
 - [[Ishbosheth]] — his son, made king over Israel by Abner (2 Samuel 2:8–10)
 - [[Rizpah]] — his concubine, *the daughter of Aiah* (2 Samuel 3:7)
-
+- [[Armoni]] and [[Mephibosheth (son of Saul)]] — his sons by Rizpah, handed to the Gibeonites (2 Samuel 21:8)
+- [[The Gibeonites]] — whom he *sought to kill … in his zeal* (2 Samuel 21:2)
 
 ## Themes associated
 - [[Kingship and Empire]]

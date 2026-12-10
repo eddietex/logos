@@ -506,6 +506,14 @@ blood of war on his sash* (1 Kings 2:5, WEB checked). See [[Sheba's Revolt]] and
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 2 Samuel
 20:10–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *His bloody house* — 2 Samuel 21:1
+
+*It is for Saul, and for his bloody house* (*bêṯ haddāmîm*), *because he put the Gibeonites to death* (21:1). Shimei had
+called David *you man of blood* (*ʾîš haddāmîm*) for *all the blood of Saul's house* (16:7–8); Yahweh's word assigns the
+blood the other way. The law said *No atonement can be made for the land for the blood that is shed in it, but by the
+blood of him who shed it* (Numbers 35:33); Saul is dead, and the Gibeonites ask for his sons (21:4–6). See [[The Gibeonites Avenged]] and
+[[Whoever Sheds Man's Blood]]. Source: stored WEB Numbers 35:31–33; 2 Samuel 16:7–8; 21:1–6.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
 - [[Ziba and Shimei]] — 2 Samuel 16:7–8; *you man of blood*; *all the blood of Saul's house*, a charge the narrative
@@ -623,6 +631,7 @@ blood of war on his sash* (1 Kings 2:5, WEB checked). See [[Sheba's Revolt]] and
 See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohibition in both settings.
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:1–9; *"Our hands have not shed this blood"* (7), and the innocent blood put away (9).
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:8; the railing, *"so that you don't bring blood on your house"*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1; *his bloody house*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

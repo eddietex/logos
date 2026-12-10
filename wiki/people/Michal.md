@@ -116,6 +116,16 @@ Source: stored WEB Genesis 25:34; 26:8; Judges 5:28; 9:4; 11:3; 1 Samuel 1:5–6
 2 Samuel 3:14; 6:16–23; 21:8. WEB 1 Chronicles 15:29; 2 Kings 9:30 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### *The five sons of Michal* — 2 Samuel 21:8
+
+*The five sons of Michal the daughter of Saul, whom she bore to Adriel the son of Barzillai the Meholathite* (21:8; WLC
+*mîḵal*) are five of the seven men David hands to the Gibeonites, *hanged … on the mountain before Yahweh* (21:9). Three
+statements stand against each other in the stored text: Michal *had no child to the day of her death* (6:23); Adriel was
+given Merab (1 Samuel 18:19); and here Michal bore Adriel five sons. Many translations read *Merab* at 21:8 (recalled,
+not checked). The wiki records all three and chooses none. She does not appear in the scene. See
+[[The Gibeonites Avenged]], [[Merab]], and [[Adriel]]. Source: stored WEB 1 Samuel 18:19; 2 Samuel 6:23; 21:8–9. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Named as Saul's younger daughter — 1 Samuel 14:49.
 - Loves David; made *a snare*; given to David for two hundred Philistine foreskins — 18:20–28. [[David Marries Michal]]
@@ -127,6 +137,8 @@ Source: stored WEB Genesis 25:34; 26:8; Judges 5:28; 9:4; 11:3; 1 Samuel 1:5–6
 - Looks out through the window as the ark comes into David's city and despises him; mocks his *uncovering*; answered
   *who chose me above your father*; has no child to the day of her death — 2 Samuel 6:16–23.
   [[The Ark Brought to the City of David]]
+- Named as mother of Adriel's five sons, handed to the Gibeonites (reading disputed) — 2 Samuel 21:8.
+  [[The Gibeonites Avenged]]
 
 ## Appears in
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–23; *the daughter of Saul* at the window; *she despised
@@ -138,6 +150,7 @@ Source: stored WEB Genesis 25:34; 26:8; Judges 5:28; 9:4; 11:3; 1 Samuel 1:5–6
 - [[Michal Helps David Escape]] — 1 Samuel 19:11–17; *David's wife*; the window, the teraphim in the bed, *He is sick*, and *Why have you deceived me thus?*
 - [[David Marries Michal]] — 1 Samuel 18:20–28; *Michal, Saul's daughter, loved David*; *a snare*; given to David as wife.
 - [[Saul's Wars and Household]] — 1 Samuel 14:49; *the younger*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:8; *the five sons of Michal the daughter of Saul, whom she bore to Adriel*.
 
 ## Related people
 - [[Saul]] — her father

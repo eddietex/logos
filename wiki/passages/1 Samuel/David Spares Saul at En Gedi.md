@@ -233,7 +233,8 @@ him with the same three thousand (26:1–2).
   Saul asks of David what Jonathan had asked (20:14–15). See
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
 - ***David swore to Saul.*** *Wayyiššāḇaʿ dāwiḏ ləšāʾûl* (22, WLC). The oath is recorded without its words. Its keeping
-  is a question for 2 Samuel 21, where seven of Saul's descendants are handed to the Gibeonites (recalled, not checked).
+  is a question for 2 Samuel 21, where seven of Saul's descendants are handed to the Gibeonites; see
+  [[The Gibeonites Avenged]].
 - ***Saul went home … David … went up to the stronghold.*** The two separate. Saul does not invite David back, and
   David does not go.
 
@@ -353,8 +354,9 @@ connection rather than given its own.
   57:1 asks refuge *in the shadow of your wings*, *kənāp̄eyḵā* (WLC 57:2). None of this is claimed as the psalm's
   occasion.
 - **The oath and 2 Samuel 21.** David swears not to cut off Saul's offspring (24:21–22). In 2 Samuel 21 he hands seven of
-  Saul's descendants to the Gibeonites and spares Mephibosheth for Jonathan's sake (recalled, not checked). The tension
-  is recorded on [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]] and left for 2 Samuel.
+  Saul's descendants to the Gibeonites and spares Mephibosheth *because of Yahweh's oath that was between them, between
+  David and Jonathan* (2 Samuel 21:7). Saul's oath is not mentioned there. The tension is recorded on
+  [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]] and [[The Gibeonites Avenged]].
 - **One event or two.** Many read 24:1–22 and 26:1–25 as two tellings of one tradition (recalled, not checked). The
   narrative presents two events; see [[Doesn't David Hide Himself with Us - The Ziphites at 23.19 and 26.1]].
 

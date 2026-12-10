@@ -94,3 +94,11 @@ Gilboa* (1:21), the shield and the sword (1:21–22), and the fall, *How the mig
 nothing about a spear, an armor bearer, or an Amalekite. *Saul's sword didn't return empty* (1:22) is praise of the
 sword in battle, not an account of the sword Saul fell on (1 Samuel 31:4). The three readings above are not touched by
 it. See [[David's Lament for Saul and Jonathan]]. Source: stored WEB 1 Samuel 31:4; 2 Samuel 1:17–27.
+
+### 2 Samuel 21:12 — a fourth glance at the bodies
+
+The famine chapter recalls the aftermath once more: the men of Jabesh *had stolen them from the street of Beth Shan, where
+the Philistines had hanged them, in the day that the Philistines killed Saul in Gilboa* (21:12). 1 Samuel 31:10–12 has the
+body *fastened* (*tāqʿû*) *to the wall*; here it is *hanged* (*tālâ*) in *the street* (*rəḥōḇ*) (WLC). The bones then go
+from Jabesh to the tomb of Kish (21:13–14). Recorded beside the three accounts, not harmonized. See [[The Gibeonites Avenged]]. Source:
+stored WEB 1 Samuel 31:10–13; 2 Samuel 21:12–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

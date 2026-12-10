@@ -1192,6 +1192,23 @@ until the list of officers; Joab kills Amasa, ends the revolt at Abel, and *retu
 and what the king said is not told. The account is settled on his deathbed (1 Kings 2:5, WEB checked). See
 [[Sheba's Revolt]] and [[David's Ten Concubines]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *What should I do for you?* — 2 Samuel 21:1–14
+
+The appendix opens on *a famine in the days of David for three years, year after year*, and *David sought the face of
+Yahweh* (21:1), the one place in the files checked where *biqqēš ʾeṯ-pənê* has Yahweh as its object. Told the famine is
+*for Saul, and for his bloody house*, he calls the Gibeonites and asks *What should I do for you? And with what should I
+make atonement, that you may bless Yahweh's inheritance?* (21:3). He offers no terms of his own: *Whatever you say, that I
+will do for you*; *I will give them* (21:4, 6). He spares Jonathan's son *because of Yahweh's oath that was between them*
+(21:7), and hands over two of Saul's sons and five of his grandsons to be hanged (21:8–9). His oath to Saul at En Gedi, *that
+you will not cut off my offspring after me* (1 Samuel 24:21–22), is not mentioned. *David was told what Rizpah … had
+done* (21:11), and he goes himself to Jabesh for the bones of Saul and Jonathan and buries them in the tomb of Kish; *they
+performed all that the king commanded. After that, God answered prayer for the land* (21:12–14). Shimei had called him
+*you man of blood* for *all the blood of Saul's house* (16:7–8); here Yahweh calls Saul's house *bloody*, and the deaths
+are handed over by David at the Gibeonites' request. The text does not say what David thought of it. See
+[[The Gibeonites Avenged]], [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]], and
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB 1 Samuel 24:21–22; 2 Samuel 16:7–8;
+21:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1351,6 +1368,9 @@ and what the king said is not told. The account is settled on his deathbed (1 Ki
   [[Ishbosheth Made King over Israel]].
 - Shuts up the ten concubines; sends Amasa and Abishai after Sheba; the officers of the restored court —
   2 Samuel 20:1–26, [[Sheba's Revolt]].
+- Seeks Yahweh in a three-year famine; asks the Gibeonites what will atone; spares Jonathan's son; hands over seven of
+  Saul's descendants; buries Saul's and Jonathan's bones in the tomb of Kish — 2 Samuel 21:1–14,
+  [[The Gibeonites Avenged]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1483,6 +1503,8 @@ and what the king said is not told. The account is settled on his deathbed (1 Ki
 - [[The Generations of Perez]] — Ruth 4:22; tenth of ten, and the last word of the book.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:14; not named; *a man after his own heart … prince over his people*.
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1–14; *David sought the face of Yahweh*; *With what should I make
+  atonement?*; *I will give them*; the bones brought to Zela.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

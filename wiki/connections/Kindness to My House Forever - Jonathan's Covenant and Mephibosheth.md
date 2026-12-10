@@ -23,9 +23,9 @@ tags: [connection]
 - [[David's Kindness to Mephibosheth]] — **2 Samuel 9:1–13** — *Is there yet any who is left of Saul's house, that I
   may show him kindness for Jonathan's sake?*; *I will surely show you kindness for Jonathan your father's sake, and will
   restore to you all the land of Saul your father. You will eat bread at my table continually* (stored WEB).
-- **2 Samuel 21:7** — When seven of Saul's sons are handed over to the Gibeonites during the famine, *the king spared
-  Mephibosheth, the son of Jonathan the son of Saul*, because of Yahweh's oath between David and Jonathan (recalled,
-  not checked; no 2 Samuel WEB stored).
+- [[The Gibeonites Avenged]] — **2 Samuel 21:7** — When seven of Saul's descendants are handed over to the Gibeonites during the
+  famine, *the king spared Mephibosheth, the son of Jonathan the son of Saul, because of Yahweh's oath that was between
+  them, between David and Jonathan the son of Saul* (stored WEB).
 
 ## Analysis
 
@@ -47,7 +47,7 @@ surface of the earth* (20:14–15). *So Jonathan made a covenant with David's ho
 | **Third covenant** | 1 Samuel 23:16–18 | Jonathan and David *before Yahweh* | Jonathan confesses *you will be king over Israel, and I will be next to you* |
 | **Saul's parallel oath** | 1 Samuel 24:20–22 | Saul and David *by Yahweh* | David swears not to *cut off my offspring after me* or destroy Saul's name |
 | **Kept at the table** | 2 Samuel 9:1–13 | David and Mephibosheth (son of Jonathan) | David shows *the kindness of God* for Jonathan's sake; Saul's land restored; Mephibosheth eats at David's table *continually* |
-| **Kept in judgment** | 2 Samuel 21:7 *(recalled)* | David spares Mephibosheth | Spared explicitly because of Yahweh's oath between David and Jonathan |
+| **Kept in judgment** | 2 Samuel 21:7 | David spares Mephibosheth | Spared explicitly because of Yahweh's oath between David and Jonathan |
 
 **Both father and son ask the same verb.** Jonathan asks David *not cut off your kindness from my house forever*
 (20:15); four chapters later, after David spares him in the cave at En Gedi, [[Saul]] himself confesses *I know that
@@ -145,3 +145,15 @@ answers *let him take all*, and keeps the table and his life; the covenant with 
 spared from the Gibeonites *because of Yahweh's oath* (21:7, not yet ingested). See [[Shimei and Mephibosheth Meet the King]] and
 [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB 2 Samuel 9:7;
 16:3–4; 19:24–30; 21:7.
+
+### 2 Samuel 21 now ingested — kept in judgment
+
+*Wayyaḥmōl hammeleḵ ʿal-məp̄îḇōšeṯ … ʿal-šəḇuʿaṯ YHWH ʾăšer bênōṯām*, *the king spared Mephibosheth … because of Yahweh's
+oath that was between them* (21:7, WLC). *Šəḇuʿaṯ YHWH* is the oath of 1 Samuel 20:42, *we have both sworn in Yahweh's
+name … between my offspring and your offspring, forever*. The *Kept in judgment* row stands on the stored text. The
+tension recorded above stands as well, and the chapter sharpens it: David's oath to Saul, *that you will not cut off my
+offspring after me* (1 Samuel 24:21–22), is not named, and two of Saul's sons and five of his grandsons are handed over
+in the next verse, among them a second [[Mephibosheth (son of Saul)]] (21:8). The narrator gives the reason for the one
+spared and none for the others beyond the Gibeonites' demand. Where the chapter falls in time is not stated; the wiki does
+not place it before chapter 9. See [[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 20:15, 42; 24:21–22; 2 Samuel 21:6–9. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-09.

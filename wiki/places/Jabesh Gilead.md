@@ -28,8 +28,8 @@ burned them there. They took their bones and buried them under the tamarisk tree
 (31:11–13). Saul had heard the news from Jabesh and come by night to save it (11:4–11); Jabesh hears the news of Saul
 and comes by night to recover him. The burning is not explained, and 1 Chronicles 10:12 omits it and has *under the
 oak* (WEB checked; not yet ingested). David later blesses them for *this kindness to your lord* (2 Samuel 2:5) and
-takes the bones of Saul and Jonathan from them to the tomb of Kish (2 Samuel 21:12–14) (WEB checked; not yet
-ingested). See [[The Death of Saul and His Sons]],
+takes the bones of Saul and Jonathan from them to the tomb of Kish (2 Samuel 21:12–14). See
+[[The Gibeonites Avenged]], [[The Death of Saul and His Sons]],
 [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]], and
 [[Seven Days and Seven Nights - The Week of Mourning]]. Source: stored WEB 1 Samuel 11:4–11; 31:11–13. 2 Samuel 2:4–7;
 21:12–14; 1 Chronicles 10:12 checked at bible-api.com (`translation=web`), 2026-11-30.
@@ -80,6 +80,8 @@ See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1�
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:11–13; its valiant men recover, burn, and bury Saul and his sons.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11; besieged by Nahash, rescued by Saul.
 - [[Wives for Benjamin]] — Judges 21:8–14; absent from Mizpah, destroyed, four hundred taken.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:12; *the men of Jabesh Gilead, who had stolen them from the street of Beth
+  Shan*.
 
 ## Related places
 - [[Gilead]] — the region it belongs to.
@@ -101,3 +103,5 @@ See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1�
   under the tamarisk, and fast seven days (1 Samuel 31:11–13).
 - David sends messengers to bless its men for burying Saul, wish them Yahweh's *loving kindness and truth*, and tell
   them Judah has anointed him (2 Samuel 2:4–7).
+- David takes the bones of Saul and Jonathan from its men to the tomb of Kish — 2 Samuel 21:12–14,
+  [[The Gibeonites Avenged]]

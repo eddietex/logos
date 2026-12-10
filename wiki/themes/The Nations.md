@@ -802,6 +802,13 @@ Naomi (Ruth 1:16–17). The Philistines of Gath, whose city once received the ar
 the last loyal to David. See [[David Flees Jerusalem]] and [[Ittai (the Gittite)]]. Source: stored WEB Ruth 1:16–17; 2:10;
 1 Samuel 5:8–9; 2 Samuel 15:18–22. Hebrew WLC, 2026-12-09.
 
+### *The remnant of the Amorites* — 2 Samuel 21:2
+
+*The Gibeonites were not of the children of Israel, but of the remnant of the Amorites; and the children of Israel had sworn
+to them* (21:2). A people of the land, spared by oath in Joshua 9, is wronged by Israel's king, and Yahweh sends famine on
+Israel for it. David asks them, not Israel, what will atone, and asks it so *that you may bless Yahweh's inheritance*
+(21:3). See [[The Gibeonites Avenged]] and [[The Gibeonites]]. Source: stored WEB Joshua 9:15–27; 2 Samuel 21:1–6.
+
 ## Key passages
 - [[David at Mahanaim]] — 2 Samuel 17:27; *Shobi the son of Nahash of Rabbah of the children of Ammon* feeds the king.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18–22; Ittai, *a foreigner, and also an exile*, and six hundred men of Gath.
@@ -1166,6 +1173,7 @@ the last loyal to David. See [[David Flees Jerusalem]] and [[Ittai (the Gittite)
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:16, 21; the Kenites settle with Judah, and the Jebusites stay in Jerusalem.
 - [[Samson's Riddle]] — Judges 14:3–4; *the uncircumcised Philistines*; *the Philistines ruled over Israel*.
 - [[The Generations of Perez]] — Ruth 4:18–22; the line to David passes through a Moabite mother whom it does not name.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:2–3; *not of the children of Israel*; *that you may bless Yahweh's inheritance*.
 
 ## Related themes
 

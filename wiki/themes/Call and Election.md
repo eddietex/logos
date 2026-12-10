@@ -446,6 +446,15 @@ the verse after the death of the first son. See [[The Death of Bathsheba's Child
 [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Saul, the chosen of Yahweh* — 2 Samuel 21:6
+
+The Gibeonites ask to hang Saul's sons *in Gibeah of Saul, the chosen of Yahweh* (*bəḥîr YHWH*, 21:6, WLC). The adjective
+with Yahweh's name stands only here in the files checked; elsewhere it is *his chosen ones* or *my chosen* (Psalm 89:3;
+105:6; 106:23; Isaiah 42:1, WLC). Samuel had said *Do you see him whom Yahweh has chosen?* (1 Samuel 10:24). The title is
+given to Saul in the mouths of the people he wronged, in the verse that asks for his sons. A proposed emendation reads *the
+mountain of Yahweh* (recalled, not checked). See [[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 10:24; 2 Samuel 21:6. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -630,6 +639,7 @@ Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 202
 - [[The Generations of Perez]] — Ruth 4:18–22; the line from Perez, the younger-born twin, to David.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:13, 22; the king the people chose; the people Yahweh made his own.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:14; *a man after his own heart*, sought and appointed.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:6; *Gibeah of Saul, the chosen of Yahweh*.
 
 ## Related themes
 

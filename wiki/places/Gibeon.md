@@ -73,6 +73,15 @@ Joab's war with Abner began at the pool (2:12–17) and where Asahel fell, and t
 repeat those who stopped at Asahel's (2:23). See [[Sheba's Revolt]]. Source: stored WEB Joshua 24:26; 1 Samuel 6:14–15;
 2 Samuel 2:12–23; 20:8–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### The Gibeonites avenged — 2 Samuel 21:1–9
+
+The city is not named in 2 Samuel 21, only its people. A three-year famine is *for Saul, and for his bloody house, because
+he put the Gibeonites to death* (21:1), and the narrator recalls the oath of Joshua 9: *the children of Israel had sworn to
+them* (21:2). The Gibeonites take seven of Saul's descendants and hang them not at Gibeon but *in Gibeah of Saul* (21:6,
+9). See [[The Gibeonites Avenged]], [[The Gibeonites]], and
+[[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]. Source: stored WEB Joshua 9:15–20;
+2 Samuel 21:1–9.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:8; *the great stone which is in Gibeon*, where Joab kills Amasa.
@@ -87,6 +96,7 @@ repeat those who stopped at Asahel's (2:23). See [[Sheba's Revolt]]. Source: sto
 
 - [[The Sun Stands Still at Gibeon]] — Joshua 10:1–15.
 - [[The Gibeonite Deception]] — Joshua 9:1–27
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1–9; through its people, *the Gibeonites*.
 
 ## Related places
 - [[Chephirah]]
@@ -101,3 +111,4 @@ repeat those who stopped at Asahel's (2:23). See [[Sheba's Revolt]]. Source: sto
   servants rout Israel — 2 Samuel 2:12–24, [[The Battle at the Pool of Gibeon]]
 - Recalled as the place of Asahel's death when Abner is killed for it — 2 Samuel 3:30, [[Joab Murders Abner]]
 - Joab kills Amasa at the great stone — 2 Samuel 20:8–10, [[Sheba's Revolt]]
+- The Gibeonites, wronged by Saul, ask for seven of his sons — 2 Samuel 21:1–6, [[The Gibeonites Avenged]]

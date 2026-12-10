@@ -614,6 +614,14 @@ and what happens is not what was asked: the counsel is not made foolish, it is g
 prayer and the outcome side by side and does not supply the link the text withholds. See [[The Counsel of Ahithophel and Hushai]] and
 [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 2 Samuel 15:31; 17:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Sought the face of Yahweh* — 2 Samuel 21:1, 14
+
+*David sought the face of Yahweh* (*wayḇaqqēš … ʾeṯ-pənê YHWH*, 21:1); in the files checked the phrase with Yahweh as
+object occurs only here. The chapter ends *God answered prayer for the land* (*wayyēʿāṯēr ʾĕlōhîm*, 21:14), the niphal of
+Isaac's prayer for Rebekah, *Yahweh was entreated by him* (Genesis 25:21). No prayer is narrated between the two. See
+[[The Gibeonites Avenged]] and [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB Genesis 25:21;
+2 Samuel 21:1, 14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31–32; *Yahweh, please turn the counsel of Ahithophel into foolishness*; Hushai at the top.
@@ -858,6 +866,7 @@ prayer and the outcome side by side and does not supply the link the text withho
 - [[Samson Against the Philistines at Lehi]] — Judges 15:18–19; Samson calls on Yahweh, and the spring is opened.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:18–23; Samuel calls, and will not cease to pray.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1; *Shall I go up?* … *Where?* … *To Hebron*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1, 14; *sought the face of Yahweh*; *God answered prayer for the land*.
 
 ## Related themes
 

@@ -81,7 +81,7 @@ The four texts make kindness to the dead a test of *ḥesed* precisely because t
 Joseph swear; Naomi and David leave the return to Yahweh. In Ruth the kindness to the dead is fulfilled by a marriage
 that raises up *the name of the dead on his inheritance* (Ruth 4:5, 10). In 2 Samuel it is answered by a new king's
 promise, *I also will reward you*, which the narrative does not show being kept; David will himself carry Saul's bones
-from Jabesh to the tomb of Kish (2 Samuel 21:12–14, stored WEB; not yet ingested). See
+from Jabesh to the tomb of Kish (2 Samuel 21:12–14; see [[The Gibeonites Avenged]]). See
 [[Burial and the Grave]], [[Favor and Grace]], [[Put Your Hand Under My Thigh]],
 [[Carry Up My Bones - Joseph's Oath and Its Keeping]], and
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
@@ -89,3 +89,12 @@ from Jabesh to the tomb of Kish (2 Samuel 21:12–14, stored WEB; not yet ingest
 Sources: stored WEB Genesis 24:27, 49; 47:29; Exodus 34:6; Ruth 1:8; 2:20; 3:10; 4:5, 10; 1 Samuel 23:21; 2 Samuel
 2:5–6; 21:12–14. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`,
 `Josh`, `Judg`, `Ruth`, `1Sam`, and `2Sam`, checked 2026-11-30; occurrence claims cover those files only.
+
+### The bones moved — 2 Samuel 21:12–14
+
+*So David went and took the bones of Saul and the bones of Jonathan his son from the men of Jabesh Gilead* and buried them
+*in the tomb of Kish his father* (21:12, 14). It follows the report of Rizpah's vigil over the seven hanged (21:10–11),
+not any act of reward to Jabesh; the narrator calls what Jabesh did *stolen* (*gānəḇû*, 21:12). The word *ḥeseḏ* does not
+occur in the chapter (WLC). David's *I also will reward you* (2:6) remains without a narrated keeping. See [[The Gibeonites Avenged]] and
+[[Famine and the Barley Harvest - Ruth 1 and 2 Samuel 21]]. Source: stored WEB 2 Samuel 2:5–6; 21:10–14. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.

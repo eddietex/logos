@@ -27,7 +27,7 @@ gone, the one male of Saul's line through Jonathan that the narrative names is a
 
 **A second Mephibosheth.** 2 Samuel 21:8 names another, Saul's son by Rizpah, handed over to the Gibeonites; this page
 takes its qualifier from the start for that reason. In the same chapter *the king spared Mephibosheth, the son of
-Jonathan the son of Saul, because of Yahweh's oath* (21:7, stored WEB; not yet ingested).
+Jonathan the son of Saul, because of Yahweh's oath* (21:7); see [[Mephibosheth (son of Saul)]].
 
 ### At the king's table — 2 Samuel 9:1–13
 
@@ -103,6 +103,19 @@ division, not a verdict. The wiki records all three and does not decide. See [[S
 [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]]. Source: stored WEB Leviticus 13:45; 2 Samuel 16:3;
 19:24–30. WEB Ezekiel 24:17 checked, 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### Spared — 2 Samuel 21:7
+
+When the Gibeonites ask for *seven men of his sons* and the king says *I will give them*, *the king spared Mephibosheth,
+the son of Jonathan the son of Saul, because of Yahweh's oath that was between them, between David and Jonathan the son of
+Saul* (21:6–7). *Wayyaḥmōl*, *spared*, is the verb of Saul sparing Agag (1 Samuel 15:9) and of the rich man sparing his
+own flock (12:4) (WLC). The oath is Jonathan's of 1 Samuel 20:15, 42, *between my offspring and your offspring, forever*;
+David's oath to Saul at En Gedi not to *cut off my offspring* (1 Samuel 24:21–22) is not named, and his uncle of the same
+name, [[Mephibosheth (son of Saul)]], is handed over in the next verse (21:8). He does not speak or appear in the scene,
+and the chapter does not say where it falls in his story; its last mention of him before this was *let him take all*
+(19:30). See [[The Gibeonites Avenged]] and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
+Source: stored WEB 1 Samuel 15:9; 20:15, 42; 24:21–22; 2 Samuel 12:4; 19:30; 21:6–8. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Five years old when the news of Saul's and Jonathan's deaths comes from Jezreel; dropped by his nurse in flight and
   lamed — 2 Samuel 4:4.
@@ -112,6 +125,8 @@ division, not a verdict. The wiki records all three and does not decide. See [[S
   16:3–4, [[Ziba and Shimei]].
 - Meets the returning king unwashed since the day he left; says Ziba deceived and slandered him; the land divided
   between them; *let him take all* — 2 Samuel 19:24–30, [[Shimei and Mephibosheth Meet the King]].
+- Spared when seven of Saul's descendants are handed to the Gibeonites, *because of Yahweh's oath* — 2 Samuel 21:7.
+  [[The Gibeonites Avenged]]
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24–30; unwashed *from the day the king departed*; *my servant deceived me*; *you and Ziba
@@ -120,6 +135,7 @@ division, not a verdict. The wiki records all three and does not decide. See [[S
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1–13; *such a dead dog as I am*; Saul's land restored; *at my table
   continually*.
 - [[Ziba and Shimei]] — 2 Samuel 16:3–4; not present; *Where is your master's son?*; his estate given to Ziba.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:7; *the king spared Mephibosheth … because of Yahweh's oath*.
 
 ## Related people
 - [[Jonathan (son of Saul)]] — his father
@@ -130,6 +146,7 @@ division, not a verdict. The wiki records all three and does not decide. See [[S
 - [[Ziba]] — Saul's servant, who names him to David and tills his land (9:2–12)
 - [[Machir (son of Ammiel)]] — in whose house at Lo Debar he was living (9:4–5)
 - [[Mica (son of Mephibosheth)]] — his young son (9:12)
+- [[Mephibosheth (son of Saul)]] — his uncle of the same name, handed to the Gibeonites (2 Samuel 21:8)
 
 ## Themes associated
 - [[The Poor and the Vulnerable]]

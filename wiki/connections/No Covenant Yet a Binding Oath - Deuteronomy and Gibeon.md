@@ -10,6 +10,7 @@ tags: [connection]
 - [[Laws for Going to War]]
 - [[The Gibeonite Deception]]
 - [[The Whole Land Taken]] — Joshua 11:19.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1–14.
 - Source comparisons: stored WEB Joshua 2, 6, 9; Deuteronomy 7:1–2; 20:10–18.
 
 ## Analysis
@@ -40,3 +41,13 @@ Source: stored WEB Joshua 11:19.
 
 The law supplies the stakes of the deception. The narrative shows a costly response to an improperly
 made treaty rather than a repeal of the conquest command.
+
+### 2 Samuel 21 now ingested — the oath outlives its makers
+
+The treaty's standing is settled in narrative, not in law. When Saul breaks it, Yahweh names the breach as the cause of a
+famine: *because he put the Gibeonites to death* (21:1), *and the children of Israel had sworn to them* (21:2). Whatever
+Deuteronomy 7:2 forbade, the oath sworn *by Yahweh* in Joshua 9:19 is treated as binding on a king generations later.
+The conflict between the prohibition and the oath recorded above is not resolved there either; 2 Samuel 21 shows only
+which one Yahweh enforces in this case. See [[The Gibeonites Avenged]] and
+[[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]. Source: stored WEB Deuteronomy 7:2; Joshua
+9:19–20; 2 Samuel 21:1–2.

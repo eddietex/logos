@@ -25,8 +25,10 @@ loves David (18:20) and is given to him (18:27). As with Leah and Rachel, the el
 though here the elder goes to another man. See [[David Marries Michal]], [[Adriel]], and
 [[The Younger Before the Firstborn - Jacob and Laban]].
 
-**2 Samuel 21:8.** The WLC names *Michal* as the mother of Adriel's five sons; many translations read *Merab* (recalled,
-not checked). It is recorded on [[Michal]] and here, and not resolved.
+**2 Samuel 21:8.** The WLC and the stored WEB name *Michal* as the mother of Adriel's five sons, whom David hands to the
+Gibeonites; many translations read *Merab* (recalled, not checked). Adriel was Merab's husband (18:19), and Michal *had
+no child to the day of her death* (2 Samuel 6:23). It is recorded on [[Michal]] and here, and not resolved. See
+[[The Gibeonites Avenged]].
 
 **The king's daughter promised.** At the battle line Israel's soldiers say the king *will give him his daughter* to
 the man who kills Goliath (17:25); the daughter is not named. Merab is the first Saul offers David (18:17), but 18:17
@@ -38,11 +40,15 @@ Source: stored WEB 1 Samuel 14:49; 17:25; 18:17–27; Genesis 29:16, 26. Hebrew 
 - Named as Saul's firstborn daughter — 1 Samuel 14:49.
 - Not named; the king's daughter promised to Goliath's killer — 17:25. [[David Comes to the Camp]]
 - Promised to David and given to Adriel the Meholathite — 18:17–19. [[David Marries Michal]]
+- Possibly the mother of Adriel's five sons, handed to the Gibeonites; the text reads *Michal* — 2 Samuel 21:8.
+  [[The Gibeonites Avenged]]
 
 ## Appears in
 - [[David Marries Michal]] — 1 Samuel 18:17–19; *my elder daughter*; promised to David, given to Adriel.
 - [[David Comes to the Camp]] — 1 Samuel 17:25; not named; *will give him his daughter*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:49; *the firstborn*.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:8; not named in the WLC or WEB; the *Merab* reading of *the five sons of
+  Michal*.
 
 ## Related people
 - [[Saul]] — her father

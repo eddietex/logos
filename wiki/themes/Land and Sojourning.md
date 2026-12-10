@@ -1230,6 +1230,15 @@ YHWH*, 20:19). The rebel denies Israel a share in the king; the woman claims for
 [[Sheba's Revolt]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Deuteronomy
 10:9; 2 Samuel 20:1, 19. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *For the land* — 2 Samuel 21:3, 5, 14
+
+David asks the Gibeonites to *bless Yahweh's inheritance* (*naḥălaṯ YHWH*, 21:3); they say Saul meant them to be
+*destroyed from remaining in any of the borders of Israel* (21:5); and the story ends *God answered prayer for the land*
+(*lāʾāreṣ*, 21:14), a phrase repeated only at 24:25 in the files checked. Blood *pollutes the land*, and the land's
+atonement is *by the blood of him who shed it* (Numbers 35:33). See [[The Gibeonites Avenged]] and
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB Numbers 35:33; 2 Samuel 21:3–14;
+24:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1723,6 +1732,7 @@ YHWH*, 20:19). The rebel denies Israel a share in the king; the woman claims for
 - [[Judah Goes Up First]] — Judges 1:1–3; the land already *delivered*, and each tribe's lot still to be taken.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:12–21; Achsah's springs, Caleb's Hebron, the valley and Jerusalem not possessed.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:7; Israel abandons its cities, and the Philistines live in them.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:3, 5, 14; *Yahweh's inheritance*; *God answered prayer for the land*.
 
 ## Related themes
 

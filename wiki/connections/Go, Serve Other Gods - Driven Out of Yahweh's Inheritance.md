@@ -82,6 +82,6 @@ seek to destroy a city and a mother in Israel. Why will you swallow up Yahweh's 
 said Saul's men had driven him from it; at Abel the inheritance is an Israelite city under David's own army, and the
 woman uses the phrase against David's commander. It answers Sheba's cry that Israel has *no … inheritance in the son of
 Jesse* (20:1). In the files checked *naḥălaṯ YHWH* with the construct occurs at 1 Samuel 26:19, here, at 2 Samuel 21:3
-(*that you may bless Yahweh's inheritance*, stored WEB; not yet ingested), and at Psalm 127:3. See
+(*that you may bless Yahweh's inheritance*; see [[The Gibeonites Avenged]]), and at Psalm 127:3. See
 [[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]]. Source: stored WEB 1 Samuel 26:19; 2 Samuel 20:1, 19; 21:3.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

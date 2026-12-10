@@ -140,3 +140,11 @@ and [[Call and Election]].
   gets eight verses; Jacob loses twenty years, his mother, and eventually a hip. **The word stands
   and the cost is charged**, and Genesis holds both without reconciling them. See [[Deception]] and
   [[Retribution]].
+
+### 2 Samuel 21 now ingested
+
+The claim above, that *2 Samuel 21 has famine sent because Saul broke it*, now stands on the stored text: *It is for Saul,
+and for his bloody house, because he put the Gibeonites to death* (21:1), with the narrator's *the children of Israel
+had sworn to them* (21:2). The Gibeonites' gain was not clawed back in Joshua 9, and when a king tried to claw it back,
+the land paid. See [[The Gibeonites Avenged]] and [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]. Source:
+stored WEB 2 Samuel 21:1–2.

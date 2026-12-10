@@ -1292,6 +1292,14 @@ on Absalom* (17:14). See [[The Counsel of Ahithophel and Hushai]] and
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 12:11–12; 16:22;
 17:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Famine for a broken oath — 2 Samuel 21:1
+
+A three-year famine is named, on inquiry, as judgment for an act of the previous king: *It is for Saul, and for his bloody
+house, because he put the Gibeonites to death* (21:1). The land suffers under David for Saul's deed, and the deed was the
+breach of an oath sworn generations earlier (Joshua 9:19–20, *lest wrath be on us*). See [[The Gibeonites Avenged]] and
+[[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]. Source: stored WEB Joshua 9:19–20; 2 Samuel
+21:1–2.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1747,6 +1755,7 @@ on Absalom* (17:14). See [[The Counsel of Ahithophel and Hushai]] and
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:1–3; the righteous justified, the wicked condemned, and the beating capped at forty.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:7, 17; the lawsuit and the sign.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the sentence carried out, with no verdict spoken in the chapter.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:1; famine *for Saul, and for his bloody house*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

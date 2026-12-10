@@ -356,6 +356,18 @@ not stated. See [[The Half Shekel - Census, Ransom, and the Temple Tax]].
 
 See [[The War Against Midian]]. Source: stored WEB Numbers 31.
 
+### *With what should I make atonement?* — 2 Samuel 21:3
+
+*Kipper* returns in Samuel for the second and last time in David's question to the Gibeonites: *What should I do for you?
+And with what should I make atonement* (*ʾăḵappēr*), *that you may bless Yahweh's inheritance?* (21:3). The first was Eli's
+house, whose iniquity *will not be atoned with sacrifice or offering forever* (1 Samuel 3:14). No sacrifice is offered
+here. The Gibeonites refuse *silver or gold* (21:4), as the law refused *ransom* (*kōp̄er*) for a murderer and said the
+land's atonement for blood is *by the blood of him who shed it* (Numbers 35:31, 33), and ask for seven of Saul's sons. At
+Peor, Phinehas's zeal *made atonement for the children of Israel* (Numbers 25:13); Saul's zeal (21:2) made the debt. The
+text does not call the hanging an atonement, and the land is answered only *After that*, after the burial (21:14). See
+[[The Gibeonites Avenged]] and [[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]]. Source: stored WEB Numbers 25:13; 35:31–33;
+1 Samuel 3:14; 2 Samuel 21:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:14; *yiṯkappēr*, iniquity not removed *with sacrifice or offering forever*.
@@ -432,6 +444,7 @@ See [[The War Against Midian]]. Source: stored WEB Numbers 31.
 - [[The Offerings of the Appointed Feasts]] — Numbers 28:22, 30; 29:5, 11; *to make atonement for you*, and the sin offering of atonement presupposed
 - [[The War Against Midian]] — Numbers 31:1–54; the officers' gold *to make atonement for our souls*.
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:8; *kipper* asked of Yahweh for the people when the killer is unknown.
+- [[The Gibeonites Avenged]] — 2 Samuel 21:3; *with what should I make atonement?*
 
 ## Related themes
 

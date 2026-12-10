@@ -157,6 +157,8 @@ verb of his own soul (Job 27:2).
 - Exodus 9:31 — *the barley was in the ear*
 - Job 22:9 — *You have sent widows away empty*
 - Ruth 2:6, 23; 3:17; 4:3, 14–17 — *came back*; *end of barley harvest*; *Don't go empty*; *a restorer of life*
+- [[The Gibeonites Avenged]] (2 Samuel 21:9) — *at the beginning of barley harvest*, the only other occurrence; see
+  [[Famine and the Barley Harvest - Ruth 1 and 2 Samuel 21]]
 
 ## Notes
 

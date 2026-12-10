@@ -84,3 +84,11 @@ Abner makes Ishbosheth king *over Gilead* first (2:9; see [[Ishbosheth Made King
 house holds past Saul's death. See [[David Anointed King over Judah]] and
 [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]].
 Sources: stored WEB 1 Samuel 31:11–13; 2 Samuel 2:4–9. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 21:12–14 now ingested — the bones returned to Benjamin
+
+The last exchange between Jabesh and Benjamin runs the other way. Jabesh had taken Saul's body from Beth Shan and kept his
+bones; David takes them back *from the men of Jabesh Gilead* and buries them *in the country of Benjamin in Zela, in the
+tomb of Kish* (21:12–14). The narrator's verb for what Jabesh had done is *stolen* (*gānəḇû*), not the night march of
+1 Samuel 31:12. See [[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 31:11–13; 2 Samuel 21:12–14. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.

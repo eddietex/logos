@@ -242,6 +242,17 @@ left *in fierce anger* when David's seat stood empty (1 Samuel 20:29, 34; 2 Samu
 [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Samuel 20:14–15,
 29, 34; 23:17; 2 Samuel 9:1–13.
 
+### The oath and the bones — 2 Samuel 21:7, 12–14
+
+He is named twice in the famine chapter, both times after his death. First his oath: *the king spared Mephibosheth, the
+son of Jonathan the son of Saul, because of Yahweh's oath that was between them, between David and Jonathan the son of
+Saul* (21:7), the oath of 1 Samuel 20:42, *between my offspring and your offspring, forever*. Then his bones: after
+Rizpah's watch, David takes *the bones of Saul and the bones of Jonathan his son from the men of Jabesh Gilead*, who had
+taken them from Beth Shan, and buries them *in the country of Benjamin in Zela, in the tomb of Kish his father* (21:12–14).
+*In their death, they were not divided* (1:23): the lament's line holds for the grave as well. See
+[[The Gibeonites Avenged]] and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored
+WEB 1 Samuel 20:42; 31:10–13; 2 Samuel 1:23; 21:7, 12–14.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -261,6 +272,8 @@ left *in fierce anger* when David's seat stood empty (1 Samuel 20:29, 34; 2 Samu
 
 - His five-year-old son Mephibosheth lamed in the flight at the news of his death — 2 Samuel 4:4.
 - His son shown kindness *for Jonathan's sake*, given Saul's land, and seated at David's table — 2 Samuel 9:1–13.
+- His oath spares his son; his bones moved from Jabesh to the tomb of Kish in Zela — 2 Samuel 21:7, 12–14.
+  [[The Gibeonites Avenged]]
 
 ## Appears in
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 6–7; the kindness shown *for Jonathan's sake*.
@@ -278,7 +291,8 @@ left *in fierce anger* when David's seat stood empty (1 Samuel 20:29, 34; 2 Samu
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:8; not present; *my son makes a treaty with the son of Jesse*.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–18; *strengthened his hand in God*; *you will be king over Israel, and I will be next to you*; the covenant *before Yahweh*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:2, 6, 8, 12–13; killed on Gilboa with his father and brothers; buried at Jabesh.
-
+- [[The Gibeonites Avenged]] — 2 Samuel 21:7, 12–14; *Yahweh's oath … between David and Jonathan*; his bones buried in
+  the tomb of Kish.
 
 ## Related people
 - [[Mephibosheth (son of Jonathan)]] — his son, lame from the age of five (2 Samuel 4:4), seated at David's table (9:13)

@@ -19,8 +19,7 @@ tags: [connection]
   father's house.* *David swore to Saul.*
 - **1 Samuel 30:15** — the Egyptian servant to David: *Swear to me by God that you will not kill me and not deliver me
   up into the hands of my master* — [[David Recovers the Captives of Ziklag]].
-- **2 Samuel 21:7** — *the king spared Mephibosheth … because of Yahweh's oath that was between them* *(WEB checked at
-  bible-api.com, 2026-11-30; not yet ingested)*.
+- [[The Gibeonites Avenged]] — **2 Samuel 21:7** — *the king spared Mephibosheth … because of Yahweh's oath that was between them*.
 
 ## Analysis
 
@@ -70,3 +69,12 @@ God was with someone else. See [[Oaths and Vows]], [[Covenant]], [[Abimelech (of
 **Sources.** Stored WEB Genesis 21:22–31; 25:33; 47:31; Joshua 2:9–14; 6:22–25; Judges 15:12; 1 Samuel 20:15;
 24:4–22; 30:15. 2 Samuel 21:7–8 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew from the WLC
 (OpenScriptures morphhb), files `Gen` through `2Sam`; occurrence claims cover those files only.
+
+### 2 Samuel 21 now ingested
+
+The chapter names one oath and not the other. Jonathan's is the reason Mephibosheth is spared (21:7); Saul's, *David
+swore to Saul* (1 Samuel 24:22), is not mentioned when *seven men of his sons* are given to the Gibeonites (21:6, 8–9).
+Rahab's oath and Abimelech's were kept by name (Joshua 6:22; Genesis 21:31); the third request in the formula is the one
+whose keeping the text leaves unstated. A fourth oath stands behind the whole chapter, Israel's to Gibeon (21:2; Joshua
+9:15). See [[The Gibeonites Avenged]] and [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]. Source: stored WEB
+Genesis 21:31; Joshua 6:22; 9:15; 1 Samuel 24:21–22; 2 Samuel 21:2–9.

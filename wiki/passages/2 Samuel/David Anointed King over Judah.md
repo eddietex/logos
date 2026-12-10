@@ -161,7 +161,8 @@ without mentioning it: Abner makes Ishbosheth king *over Gilead* first of all hi
   breath tells them Judah has a king (2:5–7). The text records no reply, and the next verses put Gilead under Ishbosheth
   (2:9).
 - **The reward.** *I also will reward you* (2:6). Nothing is narrated. Whether 2 Samuel 21:12–14, where David takes
-  Saul's bones from Jabesh to the tomb of Kish, belongs here is not said (stored WEB; not yet ingested).
+  Saul's bones from Jabesh to the tomb of Kish, belongs here is not said; see
+  [[The Gibeonites Avenged]], where the move follows Rizpah's watch and no reward is mentioned.
 - **The order of events.** 2:4 puts the report about Jabesh after the anointing. Whether David learned it only then,
   or the narrator has placed it there, is not said.
 
@@ -227,7 +228,7 @@ without mentioning it: Abner makes Ishbosheth king *over Gilead* first of all hi
   the dead
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:8–11) — Abner makes Ishbosheth king over Gilead and all Israel
 - [[David King over All Israel]] (2 Samuel 5:1–5) — the elders of Israel anoint David at Hebron
-- 2 Samuel 21:12–14 *(not yet ingested)* — Saul's bones taken from Jabesh to the tomb of Kish
+- [[The Gibeonites Avenged]] (2 Samuel 21:12–14) — Saul's bones taken from Jabesh to the tomb of Kish
 - [[Absalom Kills Amnon]] (2 Samuel 13:28) — *be valiant* (*wihyû liḇnê-ḥāyil*), word for word (2:7); see
   [[Haven't I Commanded You - Joshua 1.9, 2 Samuel 2.7, and 2 Samuel 13.28]]
 
