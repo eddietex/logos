@@ -289,6 +289,12 @@ in the lists of David's officers the two stand next to each other (8:16–18; 20
 Joab's choice. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7–8; 2 Samuel 8:16–18; 18:2, 14; 20:10,
 23; 24:4.
 
+### *Joab the captain of the army* — 1 Kings 1:19, 25
+
+Bathsheba names him among Adonijah's guests by his office, *Joab the captain of the army* (1:19). Nathan's report has
+*the captains of the army*, plural, and does not name him (1:25). See [[Nathan and Bathsheba Before David]]. Source:
+stored WEB 1 Kings 1:19, 25.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -322,6 +328,7 @@ Joab's choice. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7�
 - Objects to the census, is overruled, and counts Israel and Judah from Dan to Beersheba in nine months and twenty days
   — 2 Samuel 24:2–9, [[David's Census and the Threshing Floor]]
 - Confers with Adonijah and follows him — 1 Kings 1:7, [[Adonijah Exalts Himself]].
+- Named as Adonijah's guest, *Joab the captain of the army* — 1 Kings 1:19, [[Nathan and Bathsheba Before David]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Joab the son of Zeruiah*; *they followed Adonijah and helped him*.
@@ -357,6 +364,7 @@ Joab's choice. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7�
   of Joab*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2–9; *the captain of the army*; *why does my lord the king delight in this thing?*; gives the
   sum to the king.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:19, 25; *Joab the captain of the army*; *the captains of the army*.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

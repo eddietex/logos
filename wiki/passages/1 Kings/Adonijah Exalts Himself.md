@@ -216,6 +216,7 @@ reported only by Nathan (1:25).
 ## Cross-references
 
 - [[David's Census and the Threshing Floor]] (2 Samuel 24:25) — the last scene of 2 Samuel
+- [[Nathan and Bathsheba Before David]] (1 Kings 1:11–31) — the next scene, and the answer to the guest list
 - [[Old and Advanced in Years - Abraham, Joshua, and David]] — *zāqēn bāʾ bayyāmîm*
 - [[A Wife for Isaac]] (Genesis 24:1) — *Abraham was old, and well stricken in age*
 - [[The Three Visitors and Abraham's Intercession]] (Genesis 18:11) — *old, well advanced in age*

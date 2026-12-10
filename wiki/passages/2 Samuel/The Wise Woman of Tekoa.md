@@ -107,7 +107,8 @@ only on the wall of Samaria during the famine: *a woman cried to him, saying, "H
 asks *What is your problem?* (*mah-lāḵ*), and she tells him of two sons and a bargain over them (2 Kings 6:26–29, WEB
 checked). Psalm 20:9 (20:10 WLC) has the same two words addressed to Yahweh, *Yahweh, save the king* (*hôšîʿâ
 hammeleḵ*; the WEB divides it *Save, Yahweh! Let the King answer us*). *Mah-lāḵ* is also what David asks Bathsheba when
-she comes to him about Solomon (*What would you like?*, 1 Kings 1:16, WEB checked), and what the angel of God asks Hagar
+she comes to him about Solomon (*What would you like?*, 1 Kings 1:16; [[Nathan and Bathsheba Before David]]), and what the
+angel of God asks Hagar
 (Genesis 21:17). See [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
 
 **Truly I am a widow (14:5).** *ʾĂḇāl ʾiššâ-ʾalmānâ ʾānî wayyāmāṯ ʾîšî*. *ʾĂḇāl*, *truly*, *alas*, introduces her case.

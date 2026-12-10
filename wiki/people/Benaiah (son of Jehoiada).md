@@ -65,12 +65,19 @@ Adonijah *didn't call* (1:10). The commander of David's guard stands on the othe
 8:16–18; 20:23). He is not said to be one of *the mighty men* in 1:8, but 2 Samuel lists him among them (23:20–23). See
 [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7–10; 2 Samuel 8:16–18; 20:23; 23:20–23.
 
+### Not called — 1 Kings 1:26
+
+Nathan names him third among those Adonijah *hasn't called*, after himself and Zadok (1:26); the king will call the same
+three, *Zadok the priest, Nathan the prophet, and Benaiah the son of Jehoiada*, once he has sworn (1:32). See
+[[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:26, 32.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
 - His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23, [[David's Mighty Men]]
 - *Not with Adonijah*, and not called to his feast — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
 - Commander of Solomon's army in Joab's place — 1 Kings 2:35 *(not yet ingested)*
+- Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
@@ -78,6 +85,7 @@ Adonijah *didn't call* (1:10). The commander of David's guard stands on the othe
   spear; *David set him over his guard*.
 - [[Sheba's Revolt]] — 2 Samuel 20:23; *over the Cherethites and over the Pelethites* (written *hakkārî*, read *hakkərēṯî*).
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *and the Cherethites and the Pelethites*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:26; *Benaiah the son of Jehoiada*, not called.
 
 ## Related people
 - [[The Cherethites]] and [[The Pelethites]] — the guard he commands

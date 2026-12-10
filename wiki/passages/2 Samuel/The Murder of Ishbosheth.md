@@ -265,7 +265,8 @@ Mephibosheth's nurse is unnamed and has no page; see the log entry.
 - [[David King over All Israel]] (2 Samuel 5:1–5) — all the tribes come to David at Hebron
 - 2 Samuel 9:1–13 *(not yet ingested)* — *Jonathan still has a son, who is lame in his feet*
 - [[The Gibeonites Avenged]] (2 Samuel 21:1–14) — Saul and the Gibeonites; Mephibosheth spared
-- 1 Kings 1:29 *(not yet ingested)* — *As Yahweh lives, who has redeemed my soul out of all adversity*
+- [[Nathan and Bathsheba Before David]] (1 Kings 1:29) — *As Yahweh lives, who has redeemed my soul out of all adversity*
+- [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]] — the oath formula
 
 ## Notes
 

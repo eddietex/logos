@@ -11,8 +11,8 @@ tags: [connection]
   (stored WEB)
 - [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 16:16** — *Hushai said to Absalom, "Long live the king! Long live
   the king!"* (stored WEB)
-- **1 Kings 1:25** — Nathan reports Adonijah's feast: *they are eating and drinking before him, and saying, 'Long live
-  king Adonijah!'* (WEB checked)
+- [[Nathan and Bathsheba Before David]] — **1 Kings 1:25** — Nathan reports Adonijah's feast: *they are eating and
+  drinking before him, and saying, 'Long live king Adonijah!'* (stored WEB)
 - **1 Kings 1:34, 39** — *Blow the trumpet, and say, 'Long live king Solomon!'*; *all the people said, "Long live king
   Solomon!"* (WEB checked)
 - **2 Kings 11:12; 2 Chronicles 23:11** — Joash crowned in the temple: *they clapped their hands, and said, "Long live
@@ -41,6 +41,13 @@ this people, and all the men of Israel have chosen, his will I be* (16:18). Absa
 Solomon's at Gihon (1:34, 39), and the second ends the first. En Rogel is also where Jonathan and Ahimaaz waited to carry
 Hushai's word to David (2 Samuel 17:17). In both chapters the acclamation of a son of David who will not reign is
 overtaken by word carried from a priest's household.
+
+**Reported, not narrated.** The narrator never says that Adonijah's guests cried *Long live king Adonijah!*; the cry is in
+Nathan's report to the king (1:25), with *they are eating and drinking before him*, and it is the detail that makes the
+feast a coronation in the king's hearing. The same scene ends on another wish for a king's life, Bathsheba's *Let my lord
+king David live forever!* (*yəḥî … ləʿōlām*, 1:31), which in the WLC files checked occurs only there; Nehemiah's *Let the
+king live forever!* has another form (*hammeleḵ ləʿôlām yiḥyeh*, Nehemiah 2:3), and the Chaldeans' *O king, live
+forever!* is Aramaic (Daniel 2:4) (both WEB checked, 2026-12-10). See [[Nathan and Bathsheba Before David]].
 
 ## Significance
 

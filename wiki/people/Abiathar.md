@@ -107,6 +107,13 @@ news of Solomon's anointing (1:42). The text gives no reason for his choice. See
 [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Kings 1:7–8, 42;
 1 Samuel 22:20–23; 2 Samuel 15:24, 29, 35; 17:15, 17; 19:11; 20:25.
 
+### *Abiathar the priest*, called — 1 Kings 1:19, 25
+
+Both reports of Adonijah's feast name him among the guests: Bathsheba's, *all the sons of the king, Abiathar the priest,
+and Joab the captain of the army* (1:19), and Nathan's, *all the king's sons, the captains of the army, and Abiathar the
+priest* (1:25). Nathan sets *Zadok the priest* among those not called (1:26), so the king hears the two priests on the
+two sides of the question. See [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:19, 25–26.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -123,6 +130,7 @@ news of Solomon's anointing (1:42). The text gives no reason for his choice. See
   1 Kings 2:26–27 *(not yet ingested)*
 - Priest with Zadok in the second list of David's officers — 2 Samuel 20:25, [[Sheba's Revolt]]
 - Follows Adonijah and helps him, apart from Zadok — 1 Kings 1:7, [[Adonijah Exalts Himself]].
+- Named as Adonijah's guest in Bathsheba's and Nathan's reports — 1 Kings 1:19, 25, [[Nathan and Bathsheba Before David]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Abiathar the priest*; *they followed Adonijah and helped him*.
@@ -134,6 +142,7 @@ news of Solomon's anointing (1:42). The text gives no reason for his choice. See
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:7; *Please bring the ephod here to me*.
 - [[David Saves Keilah]] — 1 Samuel 23:6, 9; *he came down with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:20–23; the one son of Ahimelech who *escaped*; *you will be safe with me*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:19, 25; *Abiathar the priest*, called to the feast.
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)

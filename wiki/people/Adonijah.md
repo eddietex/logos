@@ -14,7 +14,7 @@ tags: [person]
 (2 Samuel 3:4; 1 Kings 1:5, 11; 2:13; 1 Chronicles 3:2, WLC). The name is usually read *Yahweh is my lord* (recalled, not
 checked). See [[Sons Born to David in Hebron]].
 
-**Ahead (not yet ingested).** Solomon is made king instead (1 Kings 1:11–53); Adonijah later says *the kingdom was mine
+**Ahead (not yet ingested).** Solomon is made king instead (1 Kings 1:32–53); Adonijah later says *the kingdom was mine
 … However the kingdom is turned around, and has become my brother's; for it was his from Yahweh* (2:15), and Solomon,
 calling him *my elder brother* (2:22), has him killed (stored WEB).
 
@@ -51,17 +51,31 @@ guest list names the other party before anyone has formed it. See [[Adonijah Exa
 [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Kings 1:1–10;
 2:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Adonijah reigns* — 1 Kings 1:11–31
+
+He does not appear in the scene; he is reported. Nathan: *Haven't you heard that Adonijah the son of Haggith reigns?*
+(*mālaḵ*, 1:11), the form of *Absalom is king in Hebron!* (2 Samuel 15:10). Bathsheba: *Now, behold, Adonijah reigns*,
+the feast *in abundance*, and *all the sons of the king, Abiathar the priest, and Joab the captain of the army* (1:18–19).
+Nathan: *have you said, 'Adonijah shall reign after me'?*, and *they are eating and drinking before him, and saying, 'Long
+live king Adonijah!'* (1:24–25) — the acclamation reported only by Nathan. The two reports make his feast a claim the
+king must answer, and the king answers it with an oath for Solomon (1:30). See [[Nathan and Bathsheba Before David]] and
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]]. Source: stored WEB 1 Kings 1:11–31; 2 Samuel
+15:10.
+
 ## Timeline / key events
 - Born at Hebron, David's fourth son, of Haggith — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
 - *Exalted himself, saying, "I will be king"*; the outfit, the faction, the sacrifice, and the guest list — 1 Kings
   1:5–10, [[Adonijah Exalts Himself]].
-- Set aside for Solomon; takes hold of the horns of the altar — 1 Kings 1:11–53 *(not yet ingested)*.
+- Reported to the king by Bathsheba and Nathan: *Adonijah reigns*; *Long live king Adonijah!* — 1 Kings 1:11–31,
+  [[Nathan and Bathsheba Before David]].
+- Set aside for Solomon; takes hold of the horns of the altar — 1 Kings 1:32–53 *(not yet ingested)*.
 - Killed at Solomon's order — 1 Kings 2:13–25 *(not yet ingested)*.
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; *the fourth, Adonijah the son of Haggith*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1; not present; Absalom's outfit is the one Adonijah repeats (1 Kings 1:5).
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5–10; *exalted himself, saying, "I will be king"*; *born after Absalom*; the feast by the stone of Zoheleth.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:11, 18–19, 24–25; *Adonijah the son of Haggith reigns*; *Long live king Adonijah!*
 
 ## Related people
 - [[David]] — his father
@@ -71,6 +85,7 @@ guest list names the other party before anyone has formed it. See [[Adonijah Exa
 - [[Joab]] and [[Abiathar]] — who *followed Adonijah and helped him* (1 Kings 1:7)
 - [[Solomon]] — *his brother*, the one brother not called (1:10)
 - [[Abishag]] — whom he will ask for as wife (2:17)
+- [[Bathsheba]] and [[Nathan (prophet)]] — who report his feast to the king (1 Kings 1:11–27)
 
 ## Themes associated
 - [[Kingship and Empire]]

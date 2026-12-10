@@ -1325,6 +1325,19 @@ See [[Adonijah Exalts Himself]] and [[Not in His Ways - The Sons of Eli and the 
 1 Kings 1:1–11; Genesis 24:1; Joshua 13:1; 23:1–2; 2 Samuel 11:4; 19:2. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
 
+### *As Yahweh lives, who has redeemed my soul* — 1 Kings 1:11–31
+
+*The king was very old; and Abishag the Shunammite was serving the king* (1:15). Bathsheba comes in, then Nathan, each
+telling him what he *doesn't know* (1:11, 18) — that Adonijah *reigns* — and each asking him about the throne: *Didn't
+you … swear …?* (1:13, 17); *have you said, 'Adonijah shall reign after me'?* (1:24). His only words until the oath are
+*What would you like?* (1:16), the question he asked the woman of Tekoa (2 Samuel 14:5), and *Call Bathsheba in to me*
+(1:28). Then he swears with the oath he swore over the head of Ishbosheth: *As Yahweh lives, who has redeemed my soul out
+of all adversity* (1:29; 2 Samuel 4:9). He accepts the oath he is reminded of as his own, *as I swore to you by Yahweh,
+the God of Israel*, and adds *in my place* and *today* (1:30). The narrator has not reported the earlier oath, and does
+not say whether he had sworn it. See [[Nathan and Bathsheba Before David]] and
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Kings 1:11–31;
+2 Samuel 4:9; 14:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1500,6 +1513,8 @@ See [[Adonijah Exalts Himself]] and [[Not in His Ways - The Sons of Eli and the 
   threshing floor for fifty shekels and builds an altar; the plague is stopped — 2 Samuel 24:1–25, [[David's Census and the Threshing Floor]].
 - *Old and advanced in years*, cannot keep warm; Abishag brought to him; his son Adonijah, never rebuked, exalts
   himself — 1 Kings 1:1–10, [[Adonijah Exalts Himself]].
+- Told by Bathsheba and Nathan that Adonijah reigns; swears *As Yahweh lives, who has redeemed my soul* that Solomon
+  will reign *in my place … today* — 1 Kings 1:11–31, [[Nathan and Bathsheba Before David]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1646,6 +1661,8 @@ See [[Adonijah Exalts Himself]] and [[Not in His Ways - The Sons of Eli and the 
   hand*; *these sheep, what have they done?*; *which cost me nothing*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–10; *old and advanced in years*; *the king didn't know her*; *His father had
   not displeased him at any time*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31; *What would you like?*; *As Yahweh lives, who has redeemed my soul out
+  of all adversity*; *I will most certainly do this today*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

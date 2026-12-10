@@ -13,7 +13,8 @@ tags: [connection]
 - [[Absalom's Conspiracy]] — **2 Samuel 15:1, 7–12** — *Absalom prepared a chariot and horses for himself, and fifty men
   to run before him*; the vow at Hebron; *Absalom is king in Hebron!*; *two hundred men … who were invited*; *while he
   was offering the sacrifices*.
-- [[Adonijah Exalts Himself]] — **1 Kings 1:5–10**; and **1 Kings 1:11, 41, 49** *(stored WEB; not yet ingested)* — *Adonijah the son of Haggith exalted himself, saying, "I
+- [[Adonijah Exalts Himself]] — **1 Kings 1:5–10**; [[Nathan and Bathsheba Before David]] — **1 Kings 1:11**; and
+  **1 Kings 1:41, 49** *(stored WEB; not yet ingested)* — *Adonijah the son of Haggith exalted himself, saying, "I
   will be king." Then he prepared him chariots and horsemen, and fifty men to run before him. … he was also a very
   handsome man; and he was born after Absalom*; the sacrifice by the stone of Zoheleth; *Haven't you heard that Adonijah
   the son of Haggith reigns?*; *all the guests of Adonijah were afraid, and rose up, and each man went his way.*

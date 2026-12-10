@@ -21,7 +21,11 @@ an attendant or steward as much as a nurse. *Served* is *šāraṯ*, the verb of
 The text calls her neither a wife nor a concubine, and the clause *the king didn't know her* is placed where the next
 chapter will need it. Her father, her family, and her age are not given.
 
-**Ahead.** She is still *serving the king* when Bathsheba comes in to him (1:15). After David's death, Adonijah asks
+**Serving the king (1:15).** When Bathsheba goes in to the king *in his room*, the narrator notes *The king was very
+old; and Abishag the Shunammite was serving the king* (*məšāraṯ*, the verb of 1:4). She is in the room through the plea
+for Solomon's succession, and says nothing. See [[Nathan and Bathsheba Before David]].
+
+**Ahead.** After David's death, Adonijah asks
 Bathsheba to ask Solomon *that he give me Abishag the Shunammite as wife* (2:17), and Solomon answers *Why do you ask
 Abishag the Shunammite for Adonijah? Ask for him the kingdom also* (2:22), and has him killed (2:23–25). See
 [[Lying with the Father's Concubine - A Claim on the Succession]].
@@ -37,12 +41,13 @@ Isaiah 22:15 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WL
 ## Timeline / key events
 - Sought through all Israel and brought to the aged David; cherishes and serves him, and he does not know her — 1 Kings
   1:1–4, [[Adonijah Exalts Himself]].
-- Serving the king when Bathsheba comes in — 1 Kings 1:15 *(not yet ingested)*.
+- Serving the king when Bathsheba comes in — 1 Kings 1:15, [[Nathan and Bathsheba Before David]].
 - Asked for by Adonijah as wife; Solomon reads the request as a claim to the kingdom — 1 Kings 2:13–25 *(not yet
   ingested)*.
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–4; *found Abishag the Shunammite, and brought her to the king*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:15; *Abishag the Shunammite was serving the king*.
 
 ## Related people
 - [[David]] — the king she cherishes and serves

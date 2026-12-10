@@ -3755,6 +3755,16 @@ field, and the victory is Yahweh's. The water from Bethlehem is *poured … out 
 to him: *Be it far from me, Yahweh* (23:16–17). See [[David's Mighty Men]]. Source: stored WEB 2 Samuel 23:10–17;
 Judges 15:18; 1 Samuel 19:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *As Yahweh lives* — 1 Kings 1:17, 29–30
+
+Yahweh is not named in the first sixteen verses of 1 Kings. He is named first in Bathsheba's mouth, *you swore by Yahweh
+your God to your servant* (1:17), and then in David's oath: *As Yahweh lives, who has redeemed my soul out of all
+adversity, most certainly as I swore to you by Yahweh, the God of Israel* (1:29–30). In the scene he is invoked, not
+reported; no word of his is given, and the narrator does not say that he chose Solomon. The relative clause, *who has
+redeemed my soul*, is David's account of his own life, sworn once before over Ishbosheth's head (2 Samuel 4:9). See
+[[Nathan and Bathsheba Before David]] and [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]].
+Source: stored WEB 1 Kings 1:1–31; 2 Samuel 4:9.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -4181,6 +4191,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - His Spirit speaks by David; *the God of Israel … the Rock of Israel* gives the oracle of the just ruler; makes with
   David *an everlasting covenant, ordered in all things, and sure* — [[David's Last Words]]
 - Works *a great victory* by Eleazar and Shammah; receives the water of Bethlehem poured out — [[David's Mighty Men]]
+- Named first in 1 Kings in oaths: *by Yahweh your God*; *As Yahweh lives, who has redeemed my soul* —
+  [[Nathan and Bathsheba Before David]]
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
@@ -5044,6 +5056,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - [[The Song of Deborah]] — Judges 5:1–31; marches from Seir; the stars fight for him.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:1, 11–16, 25; *Yahweh's anger burned against Israel, and he moved David*; *I offer you three
   things*; *Yahweh relented of the disaster … It is enough*; *Yahweh was entreated for the land*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:17, 29–30; *you swore by Yahweh your God*; *As Yahweh lives, who has redeemed my
+  soul out of all adversity*; *by Yahweh, the God of Israel*.
 
 ## Related people
 

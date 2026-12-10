@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[The Wise Woman of Tekoa]] — **2 Samuel 14:4–5** — *she fell on her face to the ground, showed respect, and said,
   "Help, O king!" The king said to her, "What ails you?"* Stored WEB; *hôšîʿâ hammeleḵ … mah-lāḵ* (WLC).
-- **1 Kings 1:16** *(not yet ingested)* — *Bathsheba bowed, and showed respect to the king. The king said, "What would you
-  like?"* WEB checked; *mah-lāḵ* (WLC).
+- [[Nathan and Bathsheba Before David]] — **1 Kings 1:16** — *Bathsheba bowed, and showed respect to the king. The king said, "What would you
+  like?"* Stored WEB; *mah-lāḵ* (WLC).
 - **2 Kings 6:26–30** *(not yet ingested)* — *a woman cried to him, saying, "Help, my lord, O king!" … The king said to
   her, "What is your problem?"*; her story of two sons and a bargain; *he tore his clothes*. WEB checked; *hôšîʿâ
   ʾăḏōnî hammeleḵ … mah-lāḵ* (WLC).
@@ -24,7 +24,7 @@ tags: [connection]
 times the king answers *mah-lāḵ*, *What is it to you?*, *What ails you?* The question is ordinary (the angel asks Hagar
 the same, Genesis 21:17; Caleb asks Achsah, Joshua 15:18), but only in these scenes is it a king answering a woman who has
 come to him for judgment. 1 Kings 1:16 has the same question without the cry: Bathsheba, sent by Nathan with words to
-say (1 Kings 1:11–14, recalled, not checked), comes to David about the succession.
+say (1 Kings 1:11–14), comes to David about the succession.
 
 **Two women with two sons.** The woman of Tekoa and the woman of Samaria both tell the king a story of two sons and the
 death of one. The first story is invented, written by Joab, and its verdict saves a son. The second is true: in the
@@ -33,8 +33,11 @@ no verdict to give: *If Yahweh doesn't help you, where could I get help for you?
 people see sackcloth underneath (6:30).
 
 **Sent with words.** Two of the three women come with someone else's words. Joab *put the words in her mouth* (2 Samuel
-14:3); Nathan tells Bathsheba what to say (1 Kings 1:13–14, recalled, not checked). The king's *mah-lāḵ* is asked, both
-times, of a woman delivering a plan made by a man of the court, and both times the plan succeeds.
+14:3); Nathan tells Bathsheba what to say (1 Kings 1:13–14). The king's *mah-lāḵ* is asked, both
+times, of a woman delivering a plan made by a man of the court, and both times the plan succeeds. Neither repeats the
+script exactly as given. The woman of Tekoa, asked *Is the hand of Joab with you in all this?*, admits it (2 Samuel
+14:19); Bathsheba turns Nathan's question into a statement and adds the name, *you swore by Yahweh your God* (1 Kings
+1:17), and David swears in her form, *by Yahweh* (1:30). See [[Nathan and Bathsheba Before David]].
 
 ## Significance
 
@@ -44,4 +47,4 @@ king. See [[David]], [[The Woman of Tekoa]], [[Kingship and Empire]], and [[The 
 
 Sources: stored WEB Genesis 21:17; Joshua 15:18; 2 Samuel 14:3–5. WEB 1 Kings 1:16; 2 Kings 6:26–30; Psalm 20:9 checked
 at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover
-the files checked only. 1 Kings 1:11–14 recalled, not checked.
+the files checked only. 1 Kings 1:11–30 from stored WEB (`raw/bible/1 Kings.md`), 2026-12-10.

@@ -40,6 +40,20 @@ Yahweh is not named in the ten verses. See
 [[Exalted as Head - Mitnasse in 1 Kings 1.5 and 1 Chronicles 29.11]], and
 [[Not in His Ways - The Sons of Eli and the Sons of Samuel]].
 
+[[Nathan and Bathsheba Before David]] (1:11–31) is the answer, and it is made of four speeches. [[Nathan (prophet)]], not
+sent by Yahweh this time and speaking no oracle, offers [[Bathsheba]] *counsel, that you may save your own life, and your
+son Solomon's life*, and writes her words: *Didn't you, my lord, king, swear to your servant, saying, "Assuredly Solomon
+your son shall reign after me"?* (1:12–13). No such oath has been narrated. She goes in to the *very old* king, with
+[[Abishag]] *serving* in the room, says it as a fact and adds the name — *you swore by Yahweh your God* (1:17), the first
+time Yahweh is named in the book — and puts the stakes plainly: *the eyes of all Israel are on you*, and *when my lord the
+king sleeps with his fathers … I and my son Solomon will be considered criminals* (1:20–21). Nathan follows *while she was
+still talking* and asks the reverse, *have you said, 'Adonijah shall reign after me'?*, reporting *Long live king
+Adonijah!* (1:24–25). David swears with the oath he swore over Ishbosheth's head, *As Yahweh lives, who has redeemed my
+soul out of all adversity*, that Solomon *shall sit on my throne in my place; I will most certainly do this today*
+(1:29–30). See [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]],
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]], and
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -59,7 +73,7 @@ unchecked box is what `/ingest` picks up next. Unchecked boxes are provisional �
 merge, or reorder them freely.
 
 - [x] [[Adonijah Exalts Himself]] — 1 Kings 1:1–10
-- [ ] Nathan and Bathsheba Before David — 1 Kings 1:11–31
+- [x] [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31
 - [ ] Solomon Anointed at Gihon — 1 Kings 1:32–40
 - [ ] Adonijah Takes Hold of the Altar — 1 Kings 1:41–53
 - [ ] David's Charge to Solomon — 1 Kings 2:1–12
@@ -121,15 +135,22 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Brotherhood]] — *all his brothers, the king's sons* called, and *Solomon his brother* not (1:9–10)
 - [[Hospitality]] — who is called to the feast and who is not (1:9–10)
 - [[Life and Death]] — *old and advanced in years … he couldn't keep warm* (1:1)
+- [[Oaths and Vows]] — *Didn't you … swear?*; *As Yahweh lives, who has redeemed my soul* (1:13, 17, 29–30)
+- [[Mediation and Advocacy]] — Nathan and Bathsheba plead for Solomon before the king (1:11–27)
+- [[Redemption]] — *who has redeemed my soul out of all adversity* (1:29)
 
 ## Key people
-- [[David]] — old, cold, and unaware (1:1–4)
+- [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
+  reign (1:29–30)
 - [[Abishag]] — *the Shunammite*, who cherishes and serves the king (1:3–4)
 - [[Adonijah]] — *exalted himself, saying, "I will be king"* (1:5–10)
 - [[Joab]] and [[Abiathar]] — follow Adonijah (1:7)
 - [[Zadok (son of Ahitub)]], [[Benaiah (son of Jehoiada)]], [[Nathan (prophet)]], [[Shimei (with Rei)]], [[Rei]], and
   [[The Thirty]] — *not with Adonijah* (1:8)
-- [[Solomon]] — *his brother*, not called (1:10)
+- [[Solomon]] — *his brother*, not called (1:10); the subject of the oath, *Solomon your son shall reign after me*
+  (1:13, 30)
+- [[Bathsheba]] — *the mother of Solomon*; *you swore by Yahweh your God* (1:11–31)
+- [[Nathan (prophet)]] — counsels Bathsheba, and follows her in to the king (1:11–27)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)

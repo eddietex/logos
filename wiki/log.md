@@ -33210,3 +33210,73 @@ Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `Ruth`
 `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover those
 files only. Recalled, not checked: *the serpent's stone*; the identifications of Shimei with Shimei the son of Ela and of
 Rei with Hushai; the Abishag–Shulammite association. Next: [[1 Kings]], *Nathan and Bathsheba Before David* (1:11–31).
+
+## [2026-12-10] ingest | 1 Kings 1.11-31 — Nathan and Bathsheba Before David
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *Nathan and
+Bathsheba Before David* (1:11–31). The pericope: Nathan's *Haven't you heard that Adonijah the son of Haggith reigns, and
+David our lord doesn't know it?*; his *counsel, that you may save your own life, and your son Solomon's life*, and the
+words he gives Bathsheba, *Didn't you, my lord, king, swear to your servant …?*; Bathsheba before the *very old* king, with
+Abishag serving, *you swore by Yahweh your God*, *the eyes of all Israel are on you*, *I and my son Solomon will be
+considered criminals*; Nathan's reverse question, *have you said, 'Adonijah shall reign after me'?*, and his report of
+*Long live king Adonijah!*; and David's oath, *As Yahweh lives, who has redeemed my soul out of all adversity … I will most
+certainly do this today*, answered by *Let my lord king David live forever!* New passage
+[[Nathan and Bathsheba Before David]]; new connections
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]] (verbal parallel) and
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]] (parallel). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key people and themes); people [[Bathsheba]] (new section; *Ahead* rewritten
+from stored 1 Kings 2:13–21, replacing a *recalled* 2:19), [[Nathan (prophet)]] (new section; *What is still ahead* and
+timeline now 1:32–45), [[David]], [[Solomon]], [[Adonijah]] (new section; *Ahead* and timeline now 1:32–53), [[Abishag]]
+(the *not yet ingested* 1:15 note replaced), [[Abiathar]], [[Joab]], [[Zadok (son of Ahitub)]],
+[[Benaiah (son of Jehoiada)]], [[Haggith]], and [[God]] (Yahweh's first naming in 1 Kings); themes [[Oaths and Vows]],
+[[Kingship and Empire]], [[Mediation and Advocacy]], [[Birthright and the Firstborn]], [[Redemption]], and
+[[Life and Death]]; connections [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]] (1 Kings 1:11–14
+no longer *recalled*; a paragraph on scripts not repeated exactly),
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]] (new paragraph: the cry reported only by Nathan, and
+*yəḥî … ləʿōlām*), [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]] (1:11 now
+ingested), and [[Two Blind Fathers - Genesis 27 and Genesis 48]] (pointer to the new parallel); passages
+[[The Murder of Ishbosheth]] (1 Kings 1:29 cross-reference now linked), [[The Wise Woman of Tekoa]] (1:16 linked), and
+[[Adonijah Exalts Himself]] (forward link). Indexes: [[books/index|Books]] (1 Kings 2 / 50), twelve people rows revised
+(Bathsheba, Nathan, and Abishag summaries extended), six theme rows, two new connection rows (T–Z) and four revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 578 passages, 507 people, 667 places, 88 themes, 1154
+connections).
+
+Judgment calls: boundary 1:11–31 as planned — from Nathan's counsel to Bathsheba's *live forever*, the oath being the
+scene's end; the king's orders for Gihon (1:32) begin *Solomon Anointed at Gihon*. Title as planned, checked against every
+passage title in the wiki, with no collision. No place page: the scene is in *the king's room* and names no place;
+[[En Rogel]] is not revised, since the feast is only reported. No new person pages; *the king's sons* and *the captains of
+the army* get none, as in 1:1–10. Joab is linked as Bathsheba's *Joab the captain of the army*; Nathan's plural *captains*
+is recorded, not identified. The new *Who Has Redeemed My Soul* connection is filed as a verbal parallel; Solomon's oath
+(1 Kings 2:24) is listed with it from stored WEB and left for its own ingest. *The Younger Son Before an Aged Father* is
+filed as a parallel and marked a reader's connection (neither text cites the other); it states that 1 Kings 1 is not
+called a deception. Bathsheba's name and *šāḇaʿ* are recorded as sound only, as *baṯ* was in 2 Samuel 12. Not made into
+connections, recorded on the passage page only: *ʾîʿāṣ-* (Exodus 18:19; Jeremiah 38:15), *mallēṭ nep̄eš* (1 Samuel
+19:11), Piel *mālēʾ* with *dāḇār* (1 Kings 2:27), *ʿênê kol-yiśrāʾēl*, *ḥaṭṭāʾîm*, and the *sleep with his fathers*
+formula (already on [[Yahweh's Covenant with David]]; a connection is better made at David's death, 2:10).
+
+Contradictions between pages: none found. Tensions in the text, recorded and left open: the oath of 1:13 is not narrated
+before, Kings does not say whether it was sworn, and David accepts it (1:30); Chronicles' account that Yahweh named
+Solomon to David (1 Chronicles 22:9; 28:5) is recorded beside it, not harmonized. Nathan promises to *confirm* Bathsheba's
+words (1:14) and never mentions the oath; the exits of Bathsheba and Nathan are implied by their being called back (1:28,
+32), not narrated. Two forward markers corrected: [[Bathsheba]] had 1 Kings 2:19 *recalled*, now stored;
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]] had 1 Kings 1:11–14 *recalled, not checked*, now
+stored.
+
+Lexical claims checked in the WLC (all 39 morphhb files, Genesis through Malachi): *ʾîʿāṣ-* with a second-person suffix
+only Exodus 18:19, Numbers 24:14, 1 Kings 1:12, Jeremiah 38:15 (Psalm 32:8 without suffix); Piel *mālēʾ* with *dāḇār*
+1 Kings 1:14, 2:27, 2 Chronicles 36:21, Daniel 9:2 (1 Kings 13:33 a false match); *ʿênê kol-yiśrāʾēl* eight verses;
+*šāḵaḇ* with *fathers* from Genesis 47:30 and Deuteronomy 31:16 through 2 Samuel 7:12 to the regnal formula from 1 Kings
+1:21; *ḥaṭṭāʾîm* (lemma 2400) Genesis 13:13, Numbers 17:3, 32:14, 1 Samuel 15:18, 1 Kings 1:21, and the poetic books;
+*ḥay-YHWH ʾăšer* eight verses, with *pāḏâ* only 2 Samuel 4:9 and 1 Kings 1:29; *pāḏâ* with *ṣārâ* only those two and
+Psalm 25:22; *yəḥî … ləʿōlām* only 1 Kings 1:31; *yāšaḇ* with *kissēʾ* in nine verses of 1 Kings 1. Textual notes: 1:18
+WLC *wəʿattâ* twice where the WEB's *and you* reflects *wəʾattâ*; 1:27 ketiv *your servants*, qere *your servant*.
+Corrected while drafting: *ʾîʿāṣ-* first claimed with a suffix in Psalm 32:8 (it has none); 1 Samuel 14:33 dropped from
+the *ḥaṭṭāʾîm* list (it is the participle *ḥōṭʾîm*); Benaiah's call *in the next verse* corrected to *once he has sworn*
+(1:32 follows 1:31, not 1:26).
+
+Sources: 1 Kings 1:11–31 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches for
+chapter 1. Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Numbers, Deuteronomy, Joshua, 1 and
+2 Samuel, 1 Kings). 1 Chronicles 22:9–10; 28:5; Nehemiah 2:3; Daniel 2:4; Jeremiah 38:15; Psalm 25:22; 34:22 checked at
+bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
+Recalled, not checked: that other manuscripts and versions read *wəʾattâ* at 1:18. Next: [[1 Kings]], *Solomon Anointed
+at Gihon* (1:32–40).

@@ -825,6 +825,18 @@ Israel"* (21:17). It binds the king's conduct, and the text records no answer fr
 same request without an oath, and he agreed, *I will do what seems best to you* (18:3–4). See
 [[The Philistine Giants Fall]]. Source: stored WEB 2 Samuel 18:3–4; 21:17.
 
+### *Didn't you … swear to your servant?* — 1 Kings 1:11–31
+
+An oath no one has heard sworn decides the succession. Nathan gives it to Bathsheba as a question, *Didn't you, my lord,
+king, swear to your servant, saying, "Assuredly Solomon your son shall reign after me"?* (1:13); she says it as a fact and
+adds the name, *you swore by Yahweh your God* (1:17); Nathan asks the reverse, *have you said, 'Adonijah shall reign after
+me'?* (1:24); and David swears it again, *As Yahweh lives … as I swore to you by Yahweh, the God of Israel … I will most
+certainly do this today* (1:29–30). 2 Samuel narrates no such oath, and Kings does not say whether it had been sworn;
+David accepts it as his. The formula, *As Yahweh lives, who has redeemed my soul out of all adversity*, is the one he
+swore over Ishbosheth's head (2 Samuel 4:9). See [[Nathan and Bathsheba Before David]] and
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Kings 1:11–31;
+2 Samuel 4:9.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1092,6 +1104,8 @@ same request without an oath, and he agreed, *I will do what seems best to you* 
 - [[The Gibeonites Avenged]] — 2 Samuel 21:2, 7; *the children of Israel had sworn to them*; *Yahweh's oath … between David and
   Jonathan*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *the men of David swore to him*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:13, 17, 29–30; *Didn't you … swear to your servant?*; *As Yahweh lives, who has redeemed
+  my soul*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

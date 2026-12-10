@@ -217,6 +217,16 @@ will say *the kingdom was mine* (1 Kings 2:15), and Solomon *he is my elder brot
 cited, and the next scene will turn on an oath, not an order of birth (1:13, 17, 30). See [[Adonijah Exalts Himself]].
 Source: stored WEB 1 Kings 1:5–6, 13, 17, 30; 2:15, 22; 2 Samuel 3:2–5; 13:28–29; 18:14–15.
 
+### *Solomon your son shall reign after me* — 1 Kings 1:11–31
+
+The scene does not argue from birth. Neither Nathan nor Bathsheba says that Adonijah is not the eldest, and neither
+cites a right of the firstborn; they cite an oath (1:13, 17), and the king settles the succession by it, *Assuredly
+Solomon your son shall reign after me* (1:30). The younger son is preferred by the father's word, as Isaac's blessing
+went to the younger at Rebekah's arrangement, and Jacob's right hand to the younger by his own choice (Genesis 27; 48:14,
+19). See [[Nathan and Bathsheba Before David]] and
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:11–31;
+Genesis 27:1–33; 48:14, 19.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -385,6 +395,7 @@ Source: stored WEB 1 Kings 1:5–6, 13, 17, 30; 2:15, 22; 2 Samuel 3:2–5; 13:2
 - [[Consecrate the Firstborn of the Herd and Flock]] — Deuteronomy 15:19–23; the firstling unworked and unshorn, eaten by the household; the defective one eaten at home.
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:15–17; the double portion, *"the beginning of his strength"*, and *"the right of the firstborn"*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5–6; *he was born after Absalom*; the eldest living son claims the throne.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:13, 30; the younger son named by oath.
 
 ## Related themes
 

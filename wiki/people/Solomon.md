@@ -287,6 +287,19 @@ does not yet say why he is left out; the reader of 2 Samuel knows that *Yahweh l
 *Jedidiah* (2 Samuel 12:24–25), and the oath that he *shall reign after me* first appears in Nathan's counsel (1:13).
 See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9–13; 2 Samuel 12:24–25.
 
+### *Solomon your son shall reign after me* — 1 Kings 1:11–31
+
+Every speech in the scene is about him, and he is in none of them. Nathan counsels Bathsheba to *save your own life, and
+your son Solomon's life* (1:12), and gives her the sentence that runs through the scene: *Assuredly Solomon your son shall
+reign after me, and he shall sit on my throne* (1:13). Bathsheba calls him *Solomon your servant*, and says that after the
+king's death *I and my son Solomon will be considered criminals* (1:19, 21); Nathan names him last among those not
+called, *your servant Solomon* (1:26). David swears it: *Assuredly Solomon your son shall reign after me, and he shall sit
+on my throne in my place; I will most certainly do this today* (1:30). The oath had not been narrated before 1:13;
+Chronicles later has David say that Yahweh named him and *has chosen Solomon my son to sit on the throne* (1 Chronicles
+22:9; 28:5, WEB checked). See [[Nathan and Bathsheba Before David]] and
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:11–31.
+1 Chronicles 22:9; 28:5 checked at bible-api.com (`translation=web`), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -295,6 +308,8 @@ See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9–13; 2 Samuel 1
 - 2 Samuel 12:24–25 — born to David and Bathsheba after the first son's death; *Yahweh loved him*; named Jedidiah
   through Nathan. [[The Death of Bathsheba's Child]]
 - 1 Kings 1:10 — *Solomon his brother*, the one brother Adonijah does not call. [[Adonijah Exalts Himself]]
+- 1 Kings 1:11–31 — the subject of David's oath: *Solomon your son shall reign after me … in my place*.
+  [[Nathan and Bathsheba Before David]]
 - Song of Solomon 1:1 — named in the heading; literary attribution, not a dated event. [[Love Better Than Wine]]
 - Song of Solomon 1:5 — *"Solomon's curtains"* as a comparison for the woman's beauty. [[Dark and Lovely]]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
@@ -369,6 +384,8 @@ See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9–13; 2 Samuel 1
 
 - [[Our Sister and My Own Vineyard]] — Song of Solomon 8:8–12.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:10; *Solomon his brother*, not called.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31; not present; *your son Solomon*, *your servant Solomon*; *Assuredly Solomon
+  your son shall reign after me*.
 
 ## Related people
 

@@ -608,6 +608,15 @@ have they done? Please let your hand be against me, and against my father's hous
 your book* (Exodus 32:32), the offer is not taken up; the plague has already been stopped (24:16), and the remedy is an
 altar on a bought threshing floor (24:18–25). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I will also come in after you* — 1 Kings 1:11–31
+
+Two advocates plead for an heir who never speaks. Nathan plans the approach and supplies the words (1:12–14); Bathsheba
+goes in first and pleads for *my son Solomon* and herself (1:17–21); Nathan follows *while she was still talking* and
+pleads by asking the opposite question (1:22–27). The king's question to her, *What would you like?* (1:16), is the one
+he asked the woman of Tekoa, who also came with words given her by a man of the court (2 Samuel 14:3, 5). See
+[[Nathan and Bathsheba Before David]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
+Source: stored WEB 1 Kings 1:11–31; 2 Samuel 14:3, 5.
+
 ## Key passages
 
 - [[Absalom Returns to the King]] — 2 Samuel 14:29–33; Joab refuses twice, then carries Absalom's demand.
@@ -911,6 +920,7 @@ altar on a bought threshing floor (24:18–25). See [[David's Census and the Thr
 - [[A Prophet Like Moses]] — Deuteronomy 18:15–18; the prophet as the lasting answer to the request for a go-between.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:19–23; *Pray for your servants*; the pledge to keep praying.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:17; *these sheep, what have they done? Please let your hand be against me*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–27; a prophet and a mother plead before the king for Solomon.
 
 ## Related themes
 

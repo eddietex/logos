@@ -32,6 +32,7 @@ Absalom*): the verb is feminine and the subject is not named, presumably Haggith
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; mother of Adonijah.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5; not present; *Adonijah the son of Haggith*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:11; *Adonijah the son of Haggith reigns*.
 
 ## Related people
 - [[David]] — her husband

@@ -1177,6 +1177,14 @@ Joshua 13:1; 23:1–2); see [[Old and Advanced in Years - Abraham, Joshua, and D
 servants cannot warm is the first sign in Kings that a reign is ending. See [[Adonijah Exalts Himself]]. Source: stored
 WEB 1 Kings 1:1–4; Genesis 24:1; Joshua 13:1; 23:1–2. Hebrew WLC, 2026-12-10.
 
+### *When my lord the king sleeps with his fathers* — 1 Kings 1:12, 21, 31
+
+The scene is about what will happen when the king dies, and says so. Nathan's counsel is *that you may save your own
+life, and your son Solomon's life* (1:12), Michal's words to David (1 Samuel 19:11). Bathsheba names the day: *when my
+lord the king sleeps with his fathers* (1:21), the phrase of the promise to David (2 Samuel 7:12), and from here on the
+formula of Kings for a king's death. When the oath is sworn she answers, *Let my lord king David live forever!* (1:31).
+See [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:12, 21, 31; 1 Samuel 19:11; 2 Samuel 7:12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1695,6 +1703,7 @@ WEB 1 Kings 1:1–4; Genesis 24:1; Joshua 13:1; 23:1–2. Hebrew WLC, 2026-12-10
 - [[The Birth of Obed]] — Ruth 4:15; *a restorer of life* (*mēšîḇ nep̄eš*) for the woman Yahweh *brought home again empty*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; Saul, his sons, his armor bearer, and his men die *that same day together*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–4; *old and advanced in years … he couldn't keep warm*.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:12, 21, 31; *save your own life*; *sleeps with his fathers*; *live forever*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -67,10 +67,28 @@ Adonijah *didn't call* (1:10), with Benaiah, the mighty men, *and Solomon his br
 *Jedidiah* (2 Samuel 12:25) is left off the guest list with him. He acts in the next verse. See
 [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:8–11; 2 Samuel 12:24–25.
 
+### *Please let me give you counsel* — 1 Kings 1:11–31
+
+He acts in the verse after the guest list. *Haven't you heard that Adonijah the son of Haggith reigns, and David our lord
+doesn't know it?* (1:11). He goes to [[Bathsheba]], not to the king, and offers *counsel* (*ʾîʿāṣēḵ nāʾ ʿēṣâ*) *that you
+may save your own life, and your son Solomon's life* (1:12), and he writes her words: *Didn't you, my lord, king, swear
+to your servant …? Why then does Adonijah reign?* (1:13). He promises to *come in after you and confirm your words*
+(*ûmillēʾṯî*, *fill up*, 1:14). In 2 Samuel he came because *Yahweh sent Nathan to David* (12:1) and spoke *Thus says
+Yahweh*; here no one sends him, and he speaks no oracle. The prophet of chapters 7 and 12 is a counselor at court.
+
+He comes in *while she was still talking*, as he said he would, is announced as *Nathan the prophet*, and bows with his
+face to the ground (1:22–23). He does not mention the oath. He asks the opposite question: *have you said, 'Adonijah
+shall reign after me, and he shall sit on my throne?'* (1:24). He reports the feast with a detail the narrator did not
+give, *they are eating and drinking before him, and saying, 'Long live king Adonijah!'* (1:25); names those not called
+with himself first, *me, even me your servant* (1:26); and ends on the king's knowledge, *you haven't shown to your
+servants who should sit on the throne* (1:27). The king's answer is the oath to Bathsheba (1:29–30). See
+[[Nathan and Bathsheba Before David]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
+Source: stored WEB 1 Kings 1:11–31; 2 Samuel 12:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### What is still ahead
 
-With Bathsheba he secures the throne for Solomon against Adonijah, and
-anoints him with Zadok (1 Kings 1:11–45, stored WEB; not yet ingested). Chronicles cites *the history of Nathan the prophet*
+Called back by the king, he anoints Solomon with Zadok at Gihon (1 Kings
+1:32–45, stored WEB; not yet ingested). Chronicles cites *the history of Nathan the prophet*
 among the records of David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), and credits him with Gad for the Levite
 musicians (2 Chronicles 29:25) (recalled, not checked). The heading of Psalm 51 sets the psalm *when Nathan the prophet
 came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether the Nathan whose sons serve Solomon
@@ -84,7 +102,9 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
   put away your sin* — 2 Samuel 12:1–15a, [[Nathan's Parable]].
 - Sent to name Solomon *Jedidiah, for Yahweh's sake* — 2 Samuel 12:25, [[The Death of Bathsheba's Child]].
 - *Not with Adonijah*, and not called — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]].
-- Secures Solomon's accession — 1 Kings 1:11–45 *(not yet ingested)*
+- Counsels Bathsheba and gives her words; follows her in to the king; *have you said, 'Adonijah shall reign after
+  me'?* — 1 Kings 1:11–27, [[Nathan and Bathsheba Before David]].
+- Anoints Solomon with Zadok at Gihon — 1 Kings 1:32–45 *(not yet ingested)*
 
 ## Appears in
 
@@ -100,6 +120,8 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
   Jedidiah*.
 - [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Nathan the prophet*; not with Adonijah, and not called.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–14, 22–27; *please let me give you counsel*; *I will also come in
+  after you and confirm your words*; *Long live king Adonijah!*
 
 ## Related people
 
@@ -109,6 +131,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Bathsheba's First Son]] — whose death he announces (12:14)
 - [[Nathan (son of David)]] — David's son with the same name; not identified with him by the text
 - [[Samuel]] — the prophet who anointed David; Nathan's *God is with you* echoes his to Saul (1 Samuel 10:7)
+- [[Bathsheba]] — whom he counsels, and gives words for the king (1 Kings 1:11–14)
 
 ## Themes associated
 
@@ -118,3 +141,4 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Parables]] — the poor man's lamb, and *You are the man* (12:1–7)
 - [[Judgment]] — the sentence of the sword on David's house (12:10–12)
 - [[Forgiveness]] — *Yahweh also has put away your sin* (12:13)
+- [[Mediation and Advocacy]] — counsel to Bathsheba, and the plea before the king (1 Kings 1:11–27)

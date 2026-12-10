@@ -75,6 +75,12 @@ through David's reign, *followed Adonijah and helped him* (1:7). Adonijah's gues
 mighty men, and Solomon (1:10); Zadok is not named among those not called, though Nathan will say *he hasn't called me,
 … Zadok the priest* (1:26). See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7–10, 26.
 
+### *Zadok the priest*, not called — 1 Kings 1:26
+
+Nathan names him among those Adonijah *hasn't called*: *me, even me your servant, Zadok the priest, Benaiah the son of
+Jehoiada, and your servant Solomon* (1:26). Abiathar, the other priest, is a guest in both reports (1:19, 25). See
+[[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:19, 25–26.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
@@ -85,6 +91,7 @@ mighty men, and Solomon (1:10); Zadok is not named among those not called, thoug
 - Priest with Abiathar after the revolt — 2 Samuel 20:25, [[Sheba's Revolt]]
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 - *Not with Adonijah*, while Abiathar follows him — 1 Kings 1:8, [[Adonijah Exalts Himself]]
+- Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8; *Zadok the priest … were not with Adonijah*.
@@ -94,6 +101,7 @@ mighty men, and Solomon (1:10); Zadok is not named among those not called, thoug
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; the ark carried out and back; *Aren't you a seer?*
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Zadok the son of Ahitub … were priests*; first named.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:26; *Zadok the priest*, not called.
 
 ## Related people
 - [[Ahimaaz (son of Zadok)]] — his son (15:27, 36)

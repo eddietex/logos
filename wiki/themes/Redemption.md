@@ -510,6 +510,16 @@ of David and Goliath (1 Samuel 19:5), and Chronicles' parallel (1 Chronicles 11:
 work the deliverance. See [[David's Mighty Men]] and [[The Spirit Rushed on Him - Samson, Saul, and David]]. Source:
 stored WEB Judges 15:18; 1 Samuel 19:5; 2 Samuel 23:10, 12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Who has redeemed my soul out of all adversity* — 1 Kings 1:29
+
+David's oath for Solomon opens with what Yahweh has done for him: *As Yahweh lives, who has redeemed my soul out of all
+adversity* (*pāḏâ … mikkol-ṣārâ*, 1:29), the clause he used once before, over the head of Ishbosheth (2 Samuel 4:9). In
+the WLC files checked *pāḏâ* with *ṣārâ* is otherwise only Psalm 25:22, *Redeem Israel, God, out of all his troubles*
+(WEB checked). Redemption here is the old king's summary of his life, and the ground on which he swears. See
+[[Nathan and Bathsheba Before David]] and [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]].
+Source: stored WEB 1 Kings 1:29; 2 Samuel 4:9. Psalm 25:22 checked at bible-api.com (`translation=web`), 2026-12-10.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -599,6 +609,7 @@ stored WEB Judges 15:18; 1 Samuel 19:5; 2 Samuel 23:10, 12. Hebrew WLC (OpenScri
 - [[Samson Against the Philistines at Lehi]] — Judges 15:18; *this great deliverance by the hand of your servant*.
 - [[The Birth of Obed]] — Ruth 4:14; *who has not left you today without a near kinsman* — the *gōʾēl* is the newborn.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10–11, 21; Yahweh delivers; *tōhû* cannot.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:29; *As Yahweh lives, who has redeemed my soul out of all adversity*.
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

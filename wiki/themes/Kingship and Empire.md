@@ -1256,6 +1256,15 @@ king would take from Israel's sons (1 Samuel 8:11). The court divides office by 
 verses names Yahweh, or says the throne is anyone's to give. See [[Adonijah Exalts Himself]] and
 [[Exalted as Head - Mitnasse in 1 Kings 1.5 and 1 Chronicles 29.11]]. Source: stored WEB 1 Kings 1:1–10; 1 Samuel 8:11.
 
+### *Who will sit on the throne* — 1 Kings 1:11–31
+
+*The eyes of all Israel are on you, that you should tell them who will sit on the throne of my lord the king after him*
+(1:20). The answer to Adonijah's *I will be king* is not an army or a party but a word from the old king, and the scene
+is built to get it: *sit on the throne* is in nine verses of the chapter (1:13, 17, 20, 24, 27, 30, 35, 46, 48).
+Bathsheba and Nathan both say the king does not know (1:11, 18), or has not *made known* (1:27), who will reign; David
+answers with an oath that makes Solomon king *in my place … today* (1:30). See [[Nathan and Bathsheba Before David]].
+Source: stored WEB 1 Kings 1:11–48. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1566,6 +1575,7 @@ verses names Yahweh, or says the throne is anyone's to give. See [[Adonijah Exal
 - [[David Anointed King over Judah]] — 2 Samuel 2:1–7; the men of Judah anoint David king over *the house of Judah* at Hebron.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2–9, 17; the count of the kingdom; *these sheep*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–10; *I will be king*; chariots, horsemen, and fifty runners; the court divided.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:20, 30; *who will sit on the throne of my lord the king after him*; *in my place*.
 
 ## Related themes
 

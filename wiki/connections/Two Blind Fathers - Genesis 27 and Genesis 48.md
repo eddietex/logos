@@ -17,6 +17,8 @@ tags: [connection]
 - Compare [[The Death of Samson]] — **Judges 16:26** — blinded, not dim with age: *Allow me to feel the
   pillars*, *hămîšēnî*, the verb (*mûš*) of Isaac's *that I may feel you* (Genesis 27:21, WLC)
 - **Hebrews 11:20–21** — the two blessings named in consecutive verses, **both as acts of faith**
+- Compare [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]] — **1 Kings 1:11–31** — a
+  third aged father and a younger son, with no blindness and no disguise: [[Nathan and Bathsheba Before David]]
 
 ## Analysis
 

@@ -54,11 +54,34 @@ name Solomon*; the margin reads *she called* (WLC ketiv *wayyiqrāʾ*, qere *wat
 1:20). See [[The Death of Bathsheba's Child]], [[Bathsheba's First Son]], and
 [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]].
 
+### *You swore by Yahweh your God to your servant* — 1 Kings 1:11–31
+
+She returns to the story as *Bathsheba the mother of Solomon* (1:11). Nathan comes to her, not to the king: *Haven't you
+heard that Adonijah the son of Haggith reigns, and David our lord doesn't know it?* He offers counsel *that you may save
+your own life, and your son Solomon's life*, and gives her the words: *Didn't you, my lord, king, swear to your servant,
+saying, "Assuredly Solomon your son shall reign after me"?* (1:12–13). No such oath has been narrated before.
+
+She goes in to the king *in his room*, where *Abishag the Shunammite was serving the king* (1:15), and she does not say
+what she was told. The question becomes a statement, and she adds the name: *My lord, you swore by Yahweh your God to
+your servant* (1:17) — the first time Yahweh is named in 1 Kings. She reports the feast exactly, naming Abiathar and Joab
+as the narrator did (1:7, 19), and calls her son *Solomon your servant*. Then she says what the king's silence means:
+*the eyes of all Israel are on you* (1:20), and *when my lord the king sleeps with his fathers … I and my son Solomon will
+be considered criminals* (*ḥaṭṭāʾîm*, *sinners*, 1:21). In 2 Samuel she spoke once, through a messenger (11:5); here she
+makes the longest speech of the scene.
+
+Called back, she *stood before the king* (1:28), and David swears to her: *As Yahweh lives, who has redeemed my soul out
+of all adversity, most certainly as I swore to you by Yahweh, the God of Israel* (1:29–30) — her form of the oath, *by
+Yahweh*, not Nathan's. She *bowed with her face to the earth* and said *Let my lord king David live forever!* (1:31). The
+second half of her name, *Bat-šeḇaʿ*, is spelled as the root of *swear* (*šāḇaʿ*), used four times in the scene (1:13,
+17, 29, 30); the wiki records the sound without claiming it is meant. See [[Nathan and Bathsheba Before David]],
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]], and
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:7,
+11–31; 2 Samuel 11:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### Ahead (not yet ingested)
 
-In 1 Kings 1–2 she
-secures Solomon's succession with Nathan and sits at Solomon's right hand (1 Kings 2:19, recalled, as quoted on
-[[Solomon]]).
+Adonijah comes to her to ask for Abishag, and she carries the request to Solomon, who rises to meet her, bows to her,
+and has a throne set for *the king's mother* at his right hand (1 Kings 2:13–21, stored WEB).
 
 Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 15–25; 1 Samuel 1:20; Genesis 24:16; Leviticus 15:19–28. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
@@ -71,6 +94,8 @@ morphhb), 2026-12-09.
 - Gathered into David's house as his wife; bears a son — 11:27
 - Named in Nathan's charge as *Uriah the Hittite's wife*; her child's death announced — 12:9–10, 14
 - Her first son struck and dead; comforted by David as *his wife*; bears Solomon — 12:15–24
+- Counseled by Nathan; goes in to the king, *you swore by Yahweh your God to your servant*; receives David's oath that
+  Solomon will reign *in my place* — 1 Kings 1:11–31
 
 ## Appears in
 - [[David and Bathsheba]] — 2 Samuel 11:2–5, 26–27; seen, taken, *I am with child*; mourns Uriah; becomes David's wife.
@@ -78,6 +103,8 @@ morphhb), 2026-12-09.
   you*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:15, 24; *Uriah's wife*, then *Bathsheba his wife*; comforted; bears
   Solomon.
+- [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31; *the mother of Solomon*; *you swore by Yahweh your God to your servant*; *I and my son
+  Solomon will be considered criminals*; *Let my lord king David live forever!*
 
 ## Related people
 - [[David]] — who takes her, and later marries her (11:4, 27)
@@ -85,7 +112,10 @@ morphhb), 2026-12-09.
 - [[Eliam (father of Bathsheba)]] — her father (11:3)
 - [[Solomon]] — her son (12:24)
 - [[Bathsheba's First Son]] — her first son by David, who dies on the seventh day (11:27; 12:15–18)
-- [[Nathan (prophet)]] — who names her *Uriah the Hittite's wife* to David (12:10), and later acts with her for Solomon
+- [[Nathan (prophet)]] — who names her *Uriah the Hittite's wife* to David (12:10), and later gives her counsel and her
+  words for the king (1 Kings 1:11–14)
+- [[Adonijah]] — whose feast she reports to the king (1 Kings 1:18–19)
+- [[Abishag]] — serving the king when she comes in (1 Kings 1:15)
 - [[Rebekah]] — the other woman *very beautiful to look at* (Genesis 24:16)
 
 ## Themes associated
@@ -94,3 +124,5 @@ morphhb), 2026-12-09.
 - [[Clean and Unclean]]
 - [[Seeing and Being Seen]]
 - [[Mourning and Lament]]
+- [[Oaths and Vows]]
+- [[Mediation and Advocacy]]
