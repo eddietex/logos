@@ -19,7 +19,7 @@ tags: [connection]
   Gath, and Ashdod
 - Joshua 14:12–15; 15:13–14 *(not yet ingested)* — Caleb and the Anakim at Hebron
 - [[Goliath Defies Israel]] — 1 Samuel 17:4–7; Goliath of Gath, six cubits and a span
-- 2 Samuel 21:15–22 *(not yet ingested)* — the last four *"born to the giant in Gath"*
+- [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; the last four *"born to the giant in Gath"*
 
 ## Analysis
 
@@ -36,6 +36,20 @@ in the verbs Moses had forbidden. 2 Samuel 21:19, in the Hebrew, credits a Golia
 
 See [[Goliath Defies Israel]] and [[Goliath]]. Source: stored WEB Deuteronomy 1:21, 28; Joshua 11:22; 1 Samuel
 17:4–11; 2 Samuel 21:19 checked at bible-api.com. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
+
+### The last four — 2 Samuel 21:15–22
+
+The tradition's last appearance is now ingested. Four Philistines are *of the sons of the giant* or *born to the giant*,
+and *These four were born to the giant in Gath* (21:16, 18, 20, 22). The word is *hārāp̄â*, singular with the article,
+which morphhb files under the lemma of *Rephaim*; Chronicles writes *hārəp̄āʾîm*, *the Rephaim*, once in its parallel
+(1 Chronicles 20:4, WLC). The formula *yəlîḏê hārāp̄â* is the formula of the Anakim, *yəlîḏê hāʿănāq* (Numbers 13:22,
+28; Joshua 15:14). Not one of these words is *Nephilim*. Measurements come in again: a spear of three hundred shekels of
+bronze (21:16), and a man *of great stature* with six fingers on each hand and six toes on each foot (21:20); Chronicles
+calls him *ʾîš middâ*, the spies' word, *men of great stature* (Numbers 13:32). They are killed by four of David's men,
+and the summary credits *the hand of David, and … the hand of his servants*. See [[The Philistine Giants Fall]],
+[[The Rephaim]], and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Numbers
+13:22, 28, 32; Joshua 15:14; 2 Samuel 21:15–22; 1 Chronicles 20:4–8 checked at bible-api.com. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
 
 ### Possession without merit — Deuteronomy 9:1–6
 

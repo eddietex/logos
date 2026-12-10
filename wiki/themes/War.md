@@ -1289,7 +1289,17 @@ Abel of Beth Maacah, where Joab's force *cast up a mound against the city* and *
 wall, and Joab's trumpet, *every man to his tent* (20:16–22). See [[Sheba's Revolt]] and
 [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]]. Source: stored WEB 2 Samuel 20:6–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *There was again war* — 2 Samuel 21:15–22
+
+Four entries, each opening *wattəhî-ʿôḏ milḥāmâ*, *there was again war* (21:15, 18, 19, 20), each ending in one
+champion's death. The first is the only one with a story: the king goes down to fight, *grew faint*, and is nearly
+killed; Abishai saves him, and the men swear he will not go out again (21:15–17). The rest are single combats by named
+men at Gob and Gath, and the summary credits the four deaths to *the hand of David, and … the hand of his servants*
+(21:22). See [[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]].
+Source: stored WEB 2 Samuel 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *there was again war*, four times; the king kept from battle; four sons of the giant killed.
 - [[Sheba's Revolt]] — 2 Samuel 20:6–22; the pursuit; *they cast up a mound against the city*; the trumpet at Abel.
 - [[David Mourns for Absalom]] — 2 Samuel 18:31; 19:2–3, 8; *Yahweh has avenged you today*; the victory *turned into mourning*; the army stealing in.
 - [[The Death of Absalom]] — 2 Samuel 18:1–17; the army in three parts; twenty thousand dead; *the forest devoured more people that day than the sword devoured*.

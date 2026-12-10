@@ -392,6 +392,15 @@ the wall of Beth Shan* (*tāqʿû*); here the verb is *tālâ* and the place *th
 resolved. See [[The Gibeonites Avenged]] and [[The Death of Saul and His Sons]]. Source: stored WEB 1 Samuel 31:10–12;
 2 Samuel 21:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The Philistines had war again with Israel* — 2 Samuel 21:15–22
+
+Four more wars, each opened by *again* (21:15, 18, 19, 20): an unplaced battle where David grows faint, two at [[Gob]],
+and one at [[Gath]]. Their champions are four men *born to the giant in Gath*, and all four are killed by David's
+servants (21:16–22). The book's earlier notice had them *subdued* (8:1); here they are fighting again, with no date
+given. The Philistine who *defied Israel* (21:21) uses Goliath's verb (1 Samuel 17:10, 25). See
+[[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored
+WEB 1 Samuel 17:10, 25; 2 Samuel 8:1; 21:15–22.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -428,7 +437,7 @@ resolved. See [[The Gibeonites Avenged]] and [[The Death of Saul and His Sons]].
 - Named in David's lament: the news to be kept from Gath and Ashkelon, *lest the daughters of the Philistines rejoice* — 2 Samuel 1:20.
 - Named in Abner's word of Yahweh: David will save Israel *out of the hand of the Philistines* — 2 Samuel 3:18.
 - Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
-
+- War *again*: four champions *born to the giant* killed by David's servants at Gob and Gath — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9; not present; *he saved us out of the hand of the Philistines*.
@@ -483,6 +492,7 @@ resolved. See [[The Gibeonites Avenged]] and [[The Death of Saul and His Sons]].
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:1–23; the mocking garrison, the trembling, the confusion, and the rout.
 - [[Saul's Rash Oath]] — 1 Samuel 14:30–31, 36, 46; struck to Aijalon, spared the night raid, and gone *to their own place*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:12; *where the Philistines had hanged them*.
+- [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *The Philistines had war again with Israel*; four sons of the giant.
 
 ## Related people
 

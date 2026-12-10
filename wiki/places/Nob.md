@@ -54,7 +54,16 @@ See [[David at Nob]], [[The Bread of the Presence - David's Hunger and Matthew 1
 [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB Exodus 25:30; Leviticus
 24:5–9; 1 Samuel 1:3, 9; 4:3–11; 7:1–2; 21:1–9; 22:11, 18–19.
 
+### *Ishbi-benob* — 2 Samuel 21:16
+
+The Philistine who nearly kills David is *Ishbibenob* in the WEB: kethiv *wyšbw*, qere *wəyišbî*, then *bənōḇ* (WLC),
+tagged by morphhb as one name. The letters allow *Ishbi at Nob*. Nob is where Goliath's sword had been kept (1 Samuel
+21:9). The text in front of the wiki does not decide whether the town is in the name, and no page claims it. See
+[[The Philistine Giants Fall]] and [[Ishbibenob]]. Source: stored WEB 1 Samuel 21:9; 2 Samuel 21:16. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
+
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:16; possibly in the name *Ishbi-benob*; not decided.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9–19; *the priests who were in Nob* summoned and killed; *the city of the priests*
   struck with the edge of the sword.
 - [[David at Nob]] — 1 Samuel 21:1–9; David comes to Ahimelech for bread and a weapon; Doeg is *detained before Yahweh*;

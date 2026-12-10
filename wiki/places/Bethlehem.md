@@ -170,7 +170,17 @@ sacrifice in the city. My brother has commanded me to be there … please let me
 David never goes to Bethlehem — he hides in the field by [[The Stone Ezel]] — and the excuse provokes Saul's fury
 against Jonathan. See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB 1 Samuel 20:6, 19, 28–30.
 
+### *Elhanan … the Bethlehemite* — 2 Samuel 21:19
+
+*Elhanan the son of Jaare-Oregim the Bethlehemite* (*bêṯ hallaḥmî*, WLC) kills *Goliath the Gittite* at Gob (21:19, in the
+Hebrew; the WEB adds *brother*). David was *a son of Jesse the Bethlehemite* (1 Samuel 16:18), so in both accounts the
+man who kills Goliath is from this town. The list of the Thirty adds *Elhanan the son of Dodo of Bethlehem* (2 Samuel
+23:24, stored WEB; not yet ingested). See [[The Philistine Giants Fall]], [[Elhanan (son of Jaare-Oregim)]], and
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]]. Source: stored WEB 1 Samuel 16:18; 2 Samuel 21:19; 23:24.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:19; *Elhanan … the Bethlehemite*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; Asahel buried *in the tomb of his father, which was in
   Bethlehem*.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:6, 28–29; *Bethlehem his city*, named as the pretext of a yearly family sacrifice.
@@ -213,6 +223,7 @@ against Jonathan. See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB
 - [[Canaan]] — the land the road runs through
 
 ## Events here
+- Home of Elhanan, who kills Goliath the Gittite at Gob — 2 Samuel 21:19, [[The Philistine Giants Fall]]
 - Asahel buried *in the tomb of his father, which was in Bethlehem* — 2 Samuel 2:32,
   [[The Battle at the Pool of Gibeon]]
 - David anointed by Samuel — 1 Samuel 16:1–13, [[Samuel Anoints David]]

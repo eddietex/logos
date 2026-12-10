@@ -85,8 +85,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named as Joab's mother and sister of Abigail, Amasa's mother — 2 Samuel 17:25.
 - Named as Abishai's mother when he takes a third of the army against Absalom — 2 Samuel 18:2.
 - Named in Abishai's patronymic and in David's third refusal, *you sons of Zeruiah* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
+- Named in Abishai's patronymic when he rescues David from Ishbibenob — 2 Samuel 21:17, [[The Philistine Giants Fall]].
 
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:17; not present; *Abishai the son of Zeruiah helped him*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; not present; *Abishai the son of Zeruiah*; *you sons of Zeruiah*.
 - [[The Death of Absalom]] — 2 Samuel 18:2; not present; *Abishai the son of Zeruiah, Joab's brother*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; not present; *Abigail … sister to Zeruiah, Joab's mother*.

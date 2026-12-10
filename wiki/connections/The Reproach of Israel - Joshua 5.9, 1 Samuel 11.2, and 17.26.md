@@ -49,6 +49,13 @@ to *the armies of the living God*. In 2 Kings 19:4, 16 the same English, *to def
 Sennacherib's envoys (WEB checked at bible-api.com; the Hebrew of 2 Kings not checked). See [[David Comes to the Camp]] and
 [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]].
 
+### 2 Samuel 21:21 ingested
+
+*When he defied Israel* (*wayḥārēp̄ ʾeṯ-yiśrāʾēl*, 21:21): the six-fingered man of Gath uses Goliath's verb with Goliath's
+object, *He has surely come up to defy Israel* (*ləḥārēp̄ ʾeṯ-yiśrāʾēl*, 1 Samuel 17:25), and is killed by David's nephew
+Jonathan. See [[The Philistine Giants Fall]] and [[The Six-Fingered Man of Gath]]. Source: stored WEB 1 Samuel 17:25;
+2 Samuel 21:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Significance
 
 The threat Israel's first king turns back is named with the same word as the disgrace removed at Israel's first

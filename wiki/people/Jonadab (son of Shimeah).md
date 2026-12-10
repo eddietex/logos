@@ -65,6 +65,7 @@ Source: stored WEB 1 Samuel 25:25; 2 Samuel 13:30–35. Hebrew WLC (OpenScriptur
 - [[Amnon]] — his cousin and friend
 - [[Tamar (daughter of David)]] — his cousin
 - [[Absalom]] — his cousin, whose intent he knows (13:32)
+- [[Jonathan (son of Shimeah)]] — by the shared father, his brother; kills the six-fingered man of Gath (2 Samuel 21:21)
 
 ## Themes associated
 - [[Wisdom]]

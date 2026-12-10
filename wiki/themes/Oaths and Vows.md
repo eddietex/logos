@@ -817,6 +817,14 @@ offspring are handed over. See [[The Gibeonites Avenged]],
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB Joshua 9:15–20; 1 Samuel
 20:42; 24:21–22; 2 Samuel 21:2–8.
 
+### *The men of David swore to him* — 2 Samuel 21:17
+
+Directly after the two oaths of the famine story, a third, sworn to the king rather than by him: *Then the men of David
+swore to him* (*nišbəʿû*), *saying, "Don't go out with us to battle any more, so that you don't quench the lamp of
+Israel"* (21:17). It binds the king's conduct, and the text records no answer from him. At Mahanaim the people had made the
+same request without an oath, and he agreed, *I will do what seems best to you* (18:3–4). See
+[[The Philistine Giants Fall]]. Source: stored WEB 2 Samuel 18:3–4; 21:17.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1083,6 +1091,7 @@ offspring are handed over. See [[The Gibeonites Avenged]],
 - [[Samson Against the Philistines at Lehi]] — Judges 15:12–13; *Swear to me that you will not attack me yourselves*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:2, 7; *the children of Israel had sworn to them*; *Yahweh's oath … between David and
   Jonathan*.
+- [[The Philistine Giants Fall]] — 2 Samuel 21:17; *the men of David swore to him*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

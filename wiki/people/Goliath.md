@@ -25,7 +25,7 @@ times (17:10, 25, 26, 36, 45, WLC). Saul and all Israel are *dismayed, and great
 
 He comes from [[Gath]], one of the three cities where the Anakim remnant stayed after Joshua (Joshua 11:22). 1 Samuel
 17 does not call him one of the Anakim or of the Rephaim. 2 Samuel 21:15–22 later lists four men *born to the giant in
-Gath* (21:22, WEB checked at bible-api.com; not stored). See
+Gath* (21:22; now ingested, below). See
 [[The Nephilim and the Giants of Canaan]].
 
 **Contradiction flagged.** 1 Samuel 17 has David kill him (17:50–51, stored WEB; not yet ingested). 2 Samuel 21:19
@@ -60,6 +60,20 @@ head goes to Jerusalem, his armor to David's tent (17:54), and his sword turns u
 
 Source: stored WEB 1 Samuel 5:4; 17:4–6, 23, 41–54; 21:9. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+### *Goliath the Gittite* at Gob — 2 Samuel 21:19
+
+*There was again war with the Philistines at Gob; and Elhanan the son of Jaare-Oregim the Bethlehemite killed Goliath the
+Gittite's brother, the staff of whose spear was like a weaver's beam* (21:19, WEB). The WLC has no *brother*: *wayyaḵ
+ʾelḥānān … ʾēṯ golyaṯ haggittî*, *Elhanan … struck Goliath the Gittite*. The WEB supplies the word from 1 Chronicles
+20:5, *Lahmi the brother of Goliath the Gittite* (WEB checked). The spear *like a weaver's beam* (*kimnôr ʾōrəḡîm*) is
+the phrase of 1 Samuel 17:7. The summary counts him among *these four … born to the giant in Gath* (21:22), the first
+time Scripture places Goliath among the giant's offspring; 1 Samuel 17 does not. The contradiction with 1 Samuel 17:50–51
+stands as recorded above. See [[The Philistine Giants Fall]], [[Elhanan (son of Jaare-Oregim)]],
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 1 Samuel 17:7, 50–51; 2 Samuel
+21:19, 22; 1 Chronicles 20:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Comes out from the Philistine camp between Socoh and Azekah; his height and armor; challenges Israel to single
@@ -70,8 +84,10 @@ Source: stored WEB 1 Samuel 5:4; 17:4–6, 23, 41–54; 21:9. Hebrew WLC (OpenSc
   Jerusalem and his armor to David's tent — 1 Samuel 17:41–54, [[David Kills Goliath]]
 - His head carried by David before Saul, after Abner brings him — 1 Samuel 17:57, [[Jonathan Loves David]]
 - His sword kept at Nob behind the ephod and given to David — 1 Samuel 21:9, [[David at Nob]] (also recalled by Doeg at 22:10, [[Saul Kills the Priests of Nob]])
+- Killed by Elhanan the Bethlehemite at Gob, by the Hebrew of 2 Samuel 21:19 (the WEB and Chronicles: his brother) — [[The Philistine Giants Fall]]
 
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:19, 22; *Goliath the Gittite* (WLC), killed by Elhanan at Gob; among *these four … born to the giant in Gath*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:10; not present; *the sword of Goliath the Philistine* in Doeg's report.
 - [[David at Nob]] — 1 Samuel 21:9; *the sword of Goliath the Philistine, whom you killed in the valley of Elah*, kept wrapped in a cloth behind the ephod and given to David (*There is none like that. Give it to me*).
 - [[Jonathan Speaks for David]] — 1 Samuel 19:5; *struck the Philistine*, recalled by Jonathan without his name.
@@ -88,6 +104,8 @@ Source: stored WEB 1 Samuel 5:4; 17:4–6, 23, 41–54; 21:9. Hebrew WLC (OpenSc
 - [[Saul]] — the king whose *servants* he calls Israel (17:8)
 - [[The Anakim]] — the remnant left in Gath (Joshua 11:22); not named in 1 Samuel 17
 - [[David]] — who hears him, names him *uncircumcised*, goes out to him, and kills him (17:23–54)
+- [[Elhanan (son of Jaare-Oregim)]] — who kills *Goliath the Gittite* by the Hebrew of 2 Samuel 21:19
+- [[Ishbibenob]], [[Saph]], and [[The Six-Fingered Man of Gath]] — the other three *born to the giant* (21:22)
 
 ## Themes associated
 - [[War]]

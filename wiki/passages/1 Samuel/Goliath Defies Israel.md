@@ -119,7 +119,7 @@ out* (4), calls for *a man*, and Saul hears and is afraid with everyone else (11
 - **I defy.** *Ḥēraptî* (10, WLC), from *ḥārap̄*, *taunt, reproach* (lemma 2778). In the Hebrew files checked it occurs
   nine times, five of them in this chapter (17:10, 25, 26, 36, 45); the others are Zebulun who *jeopardized their
   lives* (Judges 5:18), the men of Succoth who *taunted* Gideon (Judges 8:15), and two later Philistine defiances
-  (2 Samuel 21:21; 23:9, WEB checked at bible-api.com; not stored). David's *takes away the reproach from Israel*
+  (2 Samuel 21:21, now ingested as [[The Philistine Giants Fall]]; 23:9, stored WEB, not yet ingested). David's *takes away the reproach from Israel*
   (17:26) uses the related noun *ḥerpâ*. See [[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]].
 - **Today.** *Hayyôm hazzeh* (10, WLC). 17:16 has him come out *morning and evening … forty days* (stored WEB; not yet
   ingested).
@@ -182,6 +182,7 @@ the connection page.
   [[Afraid and Dismayed - Deuteronomy 1.21, Joshua 1.9, and 1 Samuel 17.11]]
 - 2 Samuel 21:19; 1 Chronicles 20:5 — Elhanan and Goliath; the weaver's beam —
   [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]]
+- [[The Philistine Giants Fall]] (2 Samuel 21:15–22) — four *born to the giant in Gath*; *he defied Israel*
 - Numbers 13:33; Deuteronomy 3:11; Joshua 11:22; 2 Samuel 21:15–22 — the giants and Gath —
   [[The Nephilim and the Giants of Canaan]]
 - 1 Samuel 17:25–26, 36, 45; 2 Samuel 21:21; 23:9 — *ḥārap̄*, *defy* —

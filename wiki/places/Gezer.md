@@ -41,6 +41,14 @@ Source: stored WEB Joshua 10:28–43. No modern identification or dynasty is ass
 
 **Joshua 12:1–24 — the list of kings.** Its king is counted (12:12) after Horam's defeat (10:33), but the Canaanites of Gezer are not driven out (16:10; Judges 1:29, WEB checked). See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
+### *War arose at Gezer* — 1 Chronicles 20:4 against 2 Samuel 21:18
+
+Where Samuel places Sibbecai's fight with Saph *at Gob* (2 Samuel 21:18), the Chronicles parallel has *After this, war
+arose at Gezer with the Philistines* (1 Chronicles 20:4, WEB checked; not yet ingested). Both readings are recorded on
+[[Gob]]; neither is preferred. See [[The Philistine Giants Fall]] and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 2 Samuel 21:18; 1 Chronicles
+20:4 checked at bible-api.com (`translation=web`), 2026-12-09.
+
 ## Appears in
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:29; Ephraim does not drive out its Canaanites.
@@ -49,10 +57,12 @@ Source: stored WEB Joshua 10:28–43. No modern identification or dynasty is ass
 - [[The Southern Cities Taken]] — Joshua 10:28–43.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; the end of the pursuit.
+- [[The Philistine Giants Fall]] — 2 Samuel 21:18; not named; Chronicles' *Gezer* where Samuel has *Gob*.
 
 ## Related places
 - [[Lachish]]
 - [[Geba]] — the other end of David's pursuit (2 Samuel 5:25)
+- [[Gob]] — Samuel's place for the fight Chronicles puts at Gezer (2 Samuel 21:18; 1 Chronicles 20:4)
 
 ## Events here
 - [[The Southern Cities Taken]] — Horam’s royal city (33). Its king and relief force are defeated while helping Lachish; this is not an explicit report of Gezer’s capture. Joshua 16:10 later records Canaanites continuing to live there.

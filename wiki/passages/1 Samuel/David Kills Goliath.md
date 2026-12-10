@@ -241,6 +241,7 @@ Saul falls on *the sword*, and the Philistines cut off his head and put his armo
 - Judges 1:21; 19:10–12 — Jerusalem still Jebusite; taken in [[David Takes Jerusalem]] (2 Samuel 5:6–9)
 - [[Absalom Returns to the King]] (2 Samuel 14:27) — *yəp̄aṯ marʾeh* of Absalom's daughter; see
   [[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]]
+- [[The Philistine Giants Fall]] (2 Samuel 21:17) — *struck the Philistine, and killed him*, the same three words, of Abishai
 
 ## Notes
 

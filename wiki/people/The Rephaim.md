@@ -43,12 +43,27 @@ Source: stored WEB Deuteronomy 2:1–23.
 
 **Joshua 12:1–24 — the list of kings.** Og is again *of the remnant of the Rephaim* (12:4), as in Deuteronomy 3:11. See [[The Kings Struck Down]].
 
+### *Born to the giant* — 2 Samuel 21:15–22
+
+Four Philistines are *of the sons of the giant* (*bîlîḏê hārāp̄â*, 21:16, 18) or *born to the giant* (*yullaḏ
+lə-hārāp̄â*, 21:20, 22), and *these four were born to the giant in Gath* (21:22). *Hārāp̄â* is singular with the
+article. Morphhb files it under the same lemma as *Rephaim* (7497), the name of the peoples on this page and of the
+valley at Jerusalem (2 Samuel 5:18, 22), and the Chronicles parallel writes *hārəp̄āʾîm*, *the Rephaim*, at 1 Chronicles
+20:4 and *hārāp̄āʾ* at 20:6, 8 (WLC). Whether *the giant* is one man, an eponymous ancestor, or the class itself, the
+text does not say; some translations print *Rapha* as a name (recalled, not checked). The formula follows the Anakim's,
+*the children of Anak* (*yəlîḏê hāʿănāq*, Numbers 13:22, 28; Joshua 15:14), and the city is Gath, where Joshua left
+*some* of the Anakim (Joshua 11:22). The wiki records the shared lemma; it does not assert that the four are of the
+same descent as Og or the Emim. See [[The Philistine Giants Fall]] and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Numbers 13:22, 28; Joshua 11:22;
+15:14; 2 Samuel 5:18, 22; 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Recalled among earlier inhabitants and successors — [[Around Seir and Past Moab and Ammon]].
 - Joshua 12:4 — Og as their remnant.
 
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:16, 18, 20, 22; *hārāp̄â*, *the giant*, the same lemma.
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Eastern Inheritance and the Charge to Joshua]] — Deuteronomy 3:12–22.
@@ -58,6 +73,8 @@ Source: stored WEB Deuteronomy 2:1–23.
 
 ## Related people
 - [[The Anakim]] — comparison for the tall peoples; no common genealogy asserted.
+- [[Ishbibenob]], [[Saph]], [[Goliath]], and [[The Six-Fingered Man of Gath]] — *born to the giant in Gath*
+  (2 Samuel 21:22)
 
 ## Themes associated
 - [[The Nations]]

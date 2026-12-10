@@ -154,7 +154,8 @@ details are recorded as unexplained. Goliath's sword turns up later at [[Nob]] (
 [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]].
 
 **Contradiction flagged, still.** 2 Samuel 21:19 in the Hebrew has Elhanan kill *Goliath the Gittite*; recorded on
-[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], not reconciled.
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], not reconciled. The verse is now ingested; see
+[[The Philistine Giants Fall]].
 
 Source: stored WEB 1 Samuel 16:12; 17:41–54; 21:9; Judges 1:21. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
@@ -1209,6 +1210,25 @@ are handed over by David at the Gibeonites' request. The text does not say what 
 [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB 1 Samuel 24:21–22; 2 Samuel 16:7–8;
 21:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *David grew faint* — 2 Samuel 21:15–22
+
+*The Philistines had war again with Israel; and David went down, and his servants with him, and fought against the
+Philistines. David grew faint* (21:15). *Wayyāʿap̄* is the word for Sisera before he died and for Saul's army on the day
+of the oath (Judges 4:21; 1 Samuel 14:28, 31); the narrator gives no age. Ishbibenob, *of the sons of the giant*,
+*thought he would kill David*, and Abishai *struck the Philistine, and killed him* (21:16–17), the three Hebrew words of
+David's own kill at Elah (1 Samuel 17:50). *Then the men of David swore to him, saying, "Don't go out with us to battle
+any more, so that you don't quench the lamp of Israel"* (21:17). At Mahanaim the same request was made and he agreed
+(18:3–4); here it is an oath, and no reply is recorded. The people had asked for a king to *go out before us, and fight
+our battles* (1 Samuel 8:20). In the three fights that follow, David's men kill Saph, Goliath the Gittite, and the man
+of Gath, one of them his nephew, and the summary credits all four deaths to *the hand of David, and … the hand of his
+servants* (21:22). David kills none of them in the text.
+
+**Contradiction flagged, still.** 21:19 in the Hebrew has Elhanan of Bethlehem kill *Goliath the Gittite*; the WEB adds
+*brother* from 1 Chronicles 20:5. Recorded on [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], not reconciled.
+See [[The Philistine Giants Fall]], [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]], and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Judges 4:21; 1 Samuel 8:20;
+14:28, 31; 17:50; 2 Samuel 18:3–4; 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1371,6 +1391,9 @@ are handed over by David at the Gibeonites' request. The text does not say what 
 - Seeks Yahweh in a three-year famine; asks the Gibeonites what will atone; spares Jonathan's son; hands over seven of
   Saul's descendants; buries Saul's and Jonathan's bones in the tomb of Kish — 2 Samuel 21:1–14,
   [[The Gibeonites Avenged]].
+- Grows faint in a Philistine war; nearly killed by Ishbibenob and rescued by Abishai; his men swear he will not go out
+  to battle again, *that you don't quench the lamp of Israel*; four sons of the giant fall *by the hand of David, and by
+  the hand of his servants* — 2 Samuel 21:15–22, [[The Philistine Giants Fall]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1505,6 +1528,8 @@ are handed over by David at the Gibeonites' request. The text does not say what 
 - [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1–14; *David sought the face of Yahweh*; *With what should I make
   atonement?*; *I will give them*; the bones brought to Zela.
+- [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *David grew faint*; *that you don't quench the lamp of Israel*;
+  *by the hand of David, and by the hand of his servants*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

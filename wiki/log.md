@@ -32737,3 +32737,70 @@ WEB as cited on the pages (Genesis, Exodus, Numbers, Deuteronomy, Joshua, Ruth, 
 19:10, 14 and 2 Chronicles 9:23 cited from the WLC only; no WEB checked online this run. Recalled, not checked, and marked
 so on the pages: the *Merab* reading; the *bəhar* emendation at 21:6; the meaning of *hôqîaʿ*; *ʾarmôn* behind *Armoni*;
 readings that place the chapter before 2 Samuel 9 and 16 or tie it to Nob.
+
+## [2026-12-09] ingest | 2 Samuel 21.15-22 — The Philistine Giants Fall
+
+Unattended run (`/ingest auto`). *The Philistines had war again with Israel*; David goes down with his servants and
+*grew faint*, and Ishbibenob, *of the sons of the giant*, with a spear of three hundred shekels of bronze, *thought he
+would kill David*; Abishai *struck the Philistine, and killed him*, and *the men of David swore to him, saying, "Don't go
+out with us to battle any more, so that you don't quench the lamp of Israel"*. At Gob Sibbecai the Hushathite kills
+Saph, and Elhanan the son of Jaare-Oregim the Bethlehemite kills *Goliath the Gittite* (WLC; the WEB adds *brother*). At
+Gath a man of great stature with six fingers on each hand and six toes on each foot *defied Israel* and is killed by
+Jonathan the son of Shimeah, David's brother. *These four were born to the giant in Gath; and they fell by the hand of
+David, and by the hand of his servants.* New passage [[The Philistine Giants Fall]]; new people [[Ishbibenob]],
+[[Sibbecai]], [[Saph]], [[Elhanan (son of Jaare-Oregim)]], [[Jonathan (son of Shimeah)]], and
+[[The Six-Fingered Man of Gath]]; new place [[Gob]]; new connections
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]] (parallel) and
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]] (verbal parallel). Revised: book page [[2 Samuel]] (box
+checked, overview paragraph, key themes, people, and places); people [[David]], [[Abishai]] (the *Ahead* reference marked
+ingested), [[Goliath]], [[The Rephaim]], [[The Philistines]], [[Shammah (son of Jesse)]] (alias *Shimei* added), and
+[[David's Men]] (new sections), [[Zeruiah]] and [[The Anakim]] (appearances, timeline), [[Jonadab (son of Shimeah)]]
+(related people), and [[The Nephilim]] (forward reference marked ingested); places [[Gath]], [[Bethlehem]], [[Gezer]],
+and [[Nob]] (new sections); themes [[War]], [[Kingship and Empire]], [[Light and Darkness]], [[Oaths and Vows]], and
+[[The Nations]] (new sections); connections [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]],
+[[The Nephilim and the Giants of Canaan]], [[The Lamp of the Wicked Put Out]], and
+[[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]] (forward markers replaced where present; new
+sections), and [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] (*now ingested* note).
+Forward markers to 2 Samuel 21:15–22 replaced with the passage link in [[The Death of Absalom]] (two places),
+[[Uzzah and the Ark]] (split from the 15:18 marker, now linked to [[David Flees Jerusalem]]), and
+[[Goliath Defies Israel]] (note and cross-references); cross-references added to [[The Wise Woman of Tekoa]],
+[[Yahweh Calls Samuel]], [[David Defeats the Philistines in the Valley of Rephaim]], and [[David Kills Goliath]].
+Indexes: [[books/index|Books]] (39 / 43), six new people rows and nine revised, the new Gob row and four revised place
+rows, five theme rows, two new connection rows and five revised, and [[index|Wiki Index]] counts (572 passages, 499
+people, 663 places, 1132 connections).
+
+Judgment calls: the boundary 21:15–22 stands as planned; 21:15 opens a new war and 21:22 closes the list before David's
+song. Title as planned; no other book has a passage by that name, but 1 Chronicles 20:4–8 will need its own title or a
+`(2 Samuel)` qualifier on this page when Chronicles is ingested. All four Philistines get pages, the unnamed one as
+[[The Six-Fingered Man of Gath]], named by city and feature as [[The Wise Woman of Abel]] is by hers, because the passage
+counts him among *these four* and describes only him. Elhanan is qualified by his patronymic to keep him apart from
+*Elhanan the son of Dodo of Bethlehem* (23:24); whether they are one man is left open. Jonathan is qualified by his
+father in the qere form, matching [[Jonadab (son of Shimeah)]]; the kethiv *Shimei* is recorded. Sibbecai and Saph need
+no qualifier (only one of each); Sibbecai's possible identity with *Mebunnai the Hushathite* (23:27) is recorded and left
+for 23:27. No page for *the giant* (*hārāp̄â*) — it is treated on [[The Rephaim]], with the shared morphhb lemma recorded
+and common descent not asserted — nor for Lahmi (Chronicles only) or Hushah (1 Chronicles 4:4, not ingested). *Ishbi at
+Nob* is recorded as a possible reading of the name on [[Nob]] and [[Ishbibenob]], not adopted. Lexical links recorded,
+with no allusion claimed: *wayyāʿap̄*, *grew faint*, only at Judges 4:21, 1 Samuel 14:28, 31, and here (homograph
+*he flew* at 22:11); *wayyaḵ ʾeṯ-happəlištî waymîṯēhû* identical to 1 Samuel 17:50; *ʿāzar* with 18:3's *laʿzôr*;
+*lōʾ ṯēṣēʾ* with 18:3; the piel/qal of *kāḇâ* in Samuel only at 1 Samuel 3:3, 2 Samuel 14:7, and 21:17, and *nēr
+yiśrāʾēl* only here, with *nîr* (not *nēr*) in 1 Kings 11:36; 15:4; 2 Kings 8:19; *qênô* (lemma 7013) and *māḏôn* in
+the sense of stature (4067) only here; *yəlîḏê hārāp̄â* beside *yəlîḏê hāʿănāq* (Numbers 13:22, 28; Joshua 15:14);
+*ʾîš middâ* (1 Chronicles 20:6) beside *ʾanšê middôṯ* (Numbers 13:32) and 1 Chronicles 11:23; *ḥārap̄ ʾeṯ-yiśrāʾēl* with
+1 Samuel 17:25; *wayhî ʾaḥărê-ḵēn* at 2:1, 8:1, 10:1, 13:1, and 21:18. Corrected while drafting: three cross-reference
+titles fixed to real page names ([[Saul's Rash Oath]], [[Israel Asks for a King]], [[Yahweh Calls Samuel]]), and one
+wikilink split by the wrap in [[Jonathan (son of Shimeah)]] rejoined before the link check.
+
+No contradiction between pages found. Contradictions in the text recorded and left open: *Goliath the Gittite* killed by
+Elhanan (21:19, WLC) against David (1 Samuel 17:50–51), with the WEB's unmarked *brother*; Gob (21:18–19) against Gezer
+(1 Chronicles 20:4); Saph/Sippai, Jaare-Oregim/Jair, Shimei/Shimeah/Shimea; four named in Samuel and three in
+Chronicles; the summary placing all four in Gath though two fall at Gob; the men's oath that David not go out again
+against 11:1 and 18:3–4, with the date of the episode not given.
+
+Sources: 2 Samuel 21:15–22 from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches. Comparisons from stored
+WEB as cited on the pages (Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel). 1 Chronicles 4:4; 11:26, 29;
+20:1–8; 27:11 and 1 Kings 11:36 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC
+(OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`,
+`Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover those files only. 1 Chronicles
+11:23, 1 Kings 15:4, and 2 Kings 8:19 cited from the WLC only. Recalled, not checked, and marked so on the pages: *Rapha*
+as a proper name in some translations; the concentric arrangement of chapters 21–24; Sibbecai and Mebunnai as variants;
+the Zerahites as a clan of Judah; the explanations of 21:19.

@@ -28,8 +28,8 @@ tags: [connection]
   [[Why Do the Wicked Live]]
 - **Job 29:3** — Job on his own past: *"when his lamp shone on my head, and by his light I walked
   through darkness."* — [[The Months of Old]]
-- **2 Samuel 21:17** — David's men swear he will not go out to battle again, *"that you don't quench
-  the lamp of Israel."*
+- [[The Philistine Giants Fall]] — **2 Samuel 21:17** — David's men swear he will not go out to battle again,
+  *"that you don't quench the lamp of Israel."*
 - **1 Kings 11:36; 15:4; 2 Kings 8:19** — *"that David my servant may have a lamp always before me
   in Jerusalem"*, the dynastic promise stated three times as a lamp not extinguished.
 - **Psalm 132:17** — *"I have ordained a lamp for my anointed."*
@@ -107,6 +107,14 @@ righteous man falls seven times"* (24:16): the lamp proverb is set beside an adm
 righteous are not spared falls.
 
 See [[Through Wisdom a House Is Built]]. Source: stored WEB Proverbs 24:16, 19–20.
+
+### 2 Samuel 21 in context
+
+2 Samuel 21:17 is now ingested. The lamp is the king's life, and the oath is sworn by his men after he *grew faint* and
+was nearly killed. The verb is *kāḇâ*, not Job's and Proverbs' *dāʿaḵ*; in 1 and 2 Samuel it occurs only here, at
+Shiloh's lamp (1 Samuel 3:3), and at the Tekoa woman's *coal which is left* (14:7). The lamp is a righteous king's, and it
+is not put out. See [[The Philistine Giants Fall]] and [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]].
+Source: stored WEB 1 Samuel 3:3; 2 Samuel 14:7; 21:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Significance
 

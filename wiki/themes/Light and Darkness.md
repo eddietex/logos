@@ -382,8 +382,19 @@ night* (*ballaylâ hahûʾ*, 28:25). Where Samuel's career opened in 1 Samuel 3:
 Saul's final encounter with Samuel takes place wholly under cover of night. Source: stored WEB 1 Samuel 3:3; 28:8, 20,
 25. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *That you don't quench the lamp of Israel* — 2 Samuel 21:17
+
+David's men swear he will not go out to battle again, *so that you don't quench the lamp of Israel* (*wəlōʾ ṯəḵabbeh
+ʾeṯ-nēr yiśrāʾēl*, 21:17). The lamp is the king's life, and its going out would be the people's loss. In 1 and 2 Samuel
+the verb *kāḇâ* occurs only here, at Shiloh's lamp that *hadn't yet gone out* (1 Samuel 3:3), and at the Tekoa woman's
+*coal which is left* (14:7). In the next chapter David names Yahweh as his own lamp: *you are my lamp, Yahweh. Yahweh will
+light up my darkness* (22:29, stored WEB; not yet ingested). See [[The Philistine Giants Fall]],
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]], and [[The Lamp of the Wicked Put Out]]. Source: stored WEB
+1 Samuel 3:3; 2 Samuel 14:7; 21:17; 22:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[The Philistine Giants Fall]] — 2 Samuel 21:17; *that you don't quench the lamp of Israel*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 20, 25; Saul comes *by night*, fasts *all day long or all night
   long*, and walks back out *that night* toward Gilboa.
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:2–3; Eli's dim eyes and *God's lamp* not yet out.

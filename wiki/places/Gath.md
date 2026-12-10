@@ -108,7 +108,18 @@ of Gath* (1 Samuel 27:2); now six hundred men of Gath follow him out of his own 
 him *whether for death or for life* (15:21). See [[David Flees Jerusalem]]. Source: stored WEB 1 Samuel 27:2; 2 Samuel
 15:18–22.
 
+### *These four were born to the giant in Gath* — 2 Samuel 21:20–22
+
+*There was again war at Gath, where there was a man of great stature, who had six fingers on every hand, and six toes on
+every foot* (21:20); he *defied Israel*, and Jonathan the son of Shimeah killed him (21:21). The summary then places all
+four sons of the giant here: *These four were born to the giant in Gath* (21:22), though Saph and Goliath were killed at
+Gob and Ishbibenob's fight is not located. Goliath is *the Gittite* (21:19), as at 1 Samuel 17:4 he was *of Gath*. This is
+the city where Joshua left *some* of the Anakim (Joshua 11:22). See [[The Philistine Giants Fall]] and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Joshua 11:22; 1 Samuel 17:4;
+2 Samuel 21:19–22.
+
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:19–22; *Goliath the Gittite*; war *again* at Gath; *born to the giant in Gath*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *six hundred men who came after him from Gath*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:10–11; Obed-Edom *the Gittite*, possibly of this city.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:20; *Don't tell it in Gath*.
@@ -126,6 +137,7 @@ him *whether for death or for life* (15:21). See [[David Flees Jerusalem]]. Sour
 ## Related places
 - [[Ekron]] — where the ark is sent next (5:10).
 - [[Gaza]] and [[Ashdod]] — the other two cities of the Anakim remnant.
+- [[Gob]] — where two of the four sons of the giant fell (2 Samuel 21:18–19)
 
 ## Events here
 - The ark brought there; *a very great confusion* and tumors on small and great — 1 Samuel 5:8–9, [[The Ark Among the Philistines]]
@@ -142,3 +154,5 @@ him *whether for death or for life* (15:21). See [[David Flees Jerusalem]]. Sour
 - A Gittite's house receives the ark and is blessed — 2 Samuel 6:10–11, [[Uzzah and the Ark]] (if Obed-Edom's Gath is
   this city)
 - Six hundred Gittites under Ittai march out with David from Jerusalem — 2 Samuel 15:18–22, [[David Flees Jerusalem]]
+- War at Gath; the six-fingered man killed by Jonathan son of Shimeah; four *born to the giant in Gath* — 2 Samuel 21:20–22, [[The Philistine Giants Fall]]
+

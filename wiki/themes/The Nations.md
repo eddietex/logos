@@ -809,7 +809,17 @@ to them* (21:2). A people of the land, spared by oath in Joshua 9, is wronged by
 Israel for it. David asks them, not Israel, what will atone, and asks it so *that you may bless Yahweh's inheritance*
 (21:3). See [[The Gibeonites Avenged]] and [[The Gibeonites]]. Source: stored WEB Joshua 9:15–27; 2 Samuel 21:1–6.
 
+### *Born to the giant in Gath* — 2 Samuel 21:15–22
+
+The Philistines fight *again*, and four of their champions are *born to the giant* (*hārāp̄â*), in the formula once used
+of the Anakim at Hebron (*yəlîḏê hāʿănāq*, Numbers 13:22, 28; Joshua 15:14), and placed in Gath, where Joshua left some of
+the Anakim (Joshua 11:22). One of them *defied Israel* (21:21), Goliath's verb. The wiki records the shared vocabulary
+with the Anakim and the Rephaim and does not assert common descent. See [[The Philistine Giants Fall]],
+[[The Rephaim]], and [[The Nephilim and the Giants of Canaan]]. Source: stored WEB Numbers 13:22, 28; Joshua 11:22;
+15:14; 2 Samuel 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Philistine Giants Fall]] — 2 Samuel 21:16–22; four *born to the giant in Gath*; *he defied Israel*.
 - [[David at Mahanaim]] — 2 Samuel 17:27; *Shobi the son of Nahash of Rabbah of the children of Ammon* feeds the king.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18–22; Ittai, *a foreigner, and also an exile*, and six hundred men of Gath.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.

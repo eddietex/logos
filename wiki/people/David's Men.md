@@ -147,6 +147,16 @@ Benjamin and Abner's force (2:30–31). They bury Asahel in Bethlehem and march 
 (2:32). See [[The Battle at the Pool of Gibeon]]. Source: stored WEB 2 Samuel 2:13–32. Hebrew WLC (OpenScriptures
 morphhb), 2026-11-30.
 
+### *The men of David swore to him* — 2 Samuel 21:15–22
+
+When the king *grew faint* and was nearly killed, *the men of David swore to him, saying, "Don't go out with us to battle
+any more, so that you don't quench the lamp of Israel"* (21:17). The oath binds the king's movements, not their own. Four
+of them are then named for single kills: [[Abishai]], [[Sibbecai]], [[Elhanan (son of Jaare-Oregim)]], and
+[[Jonathan (son of Shimeah)]] (21:17–21), and the summary gives the deaths to *the hand of David, and … the hand of his
+servants* (21:22). Sibbecai and an Elhanan *of Bethlehem* are also in the lists of the mighty men (2 Samuel 23:24, stored
+WEB; 1 Chronicles 11:26, 29, WEB checked). See [[The Philistine Giants Fall]]. Source: stored WEB 2 Samuel 21:15–22;
+23:24.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -173,8 +183,10 @@ morphhb), 2026-11-30.
 - Brought up to Hebron with their households and settled in its towns — 2 Samuel 2:3, [[David Anointed King over Judah]]
 - Fight as *David's servants* under Joab at the pool of Gibeon; twelve enter the contest; defeat Abner and Israel,
   killing 360 while losing nineteen men and Asahel — 2 Samuel 2:13–32, [[The Battle at the Pool of Gibeon]]
+- Swear the king will not go out to battle again, *that you don't quench the lamp of Israel*; four of them kill the sons of the giant — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
 
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:17–22; *the men of David swore to him*; *by the hand of his servants*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 15, 17, 23, 28, 30–32; *David's servants*; twelve at the pool;
   rout Israel, lose nineteen men and Asahel, kill 360, bury Asahel, and march all night to Hebron.
 - [[David Anointed King over Judah]] — 2 Samuel 2:3; brought up with their households and settled in the cities of Hebron.
@@ -201,6 +213,7 @@ morphhb), 2026-11-30.
 - [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]], and [[Shammah (son of Jesse)]] — David's brothers, who come
   to him first (22:1)
 - [[Band of Prophets (of Samuel's time)]] — another group the wiki tracks as one page
+- [[Sibbecai]], [[Elhanan (son of Jaare-Oregim)]], and [[Jonathan (son of Shimeah)]] — named for their kills (2 Samuel 21:18–21)
 
 ## Themes associated
 - [[The Poor and the Vulnerable]] — the distressed and the indebted

@@ -85,7 +85,7 @@ enemy wants one man. The second part differs between the Hebrew and the WEB:
   is in the town, as a reserve.
 
 Much later, after Ishbi-benob nearly kills him, the men of David will swear *Don't go out with us to battle any more, so
-that you don't quench the lamp of Israel* (21:17, stored WEB; not yet ingested). Here the request comes before any
+that you don't quench the lamp of Israel* (21:17; [[The Philistine Giants Fall]]). Here the request comes before any
 danger, and David yields to it at once.
 
 **"I will do what seems best to you" (18:4).** *ʾĂšer-yîṭaḇ bəʿênêḵem ʾeʿĕśeh*. The king who said *let him do to me as
@@ -343,7 +343,8 @@ runners, the question *Is it well with the young man Absalom?*, and the lament f
 - [[Blot Out - The Flood, Amalek, and God's Book]] — Saul's *yāḏ* and Absalom's
 - [[David Mourns for Absalom]] (2 Samuel 18:19–19:8) — the runners and the lament; *every man to his tent*
 - [[Sheba's Revolt]] (2 Samuel 20:1, 8, 22) — Sheba *happened* there; Joab's sash at Gibeon; the horn at Abel
-- 2 Samuel 21:17; 24:2 *(not yet ingested; stored WEB)* — *you shall go no more out with us*; the census
+- [[The Philistine Giants Fall]] (2 Samuel 21:17) — *Don't go out with us to battle any more*
+- 2 Samuel 24:2 *(not yet ingested; stored WEB)* — the census
 - 1 Samuel 8:12; 22:7; Judges 7:16; 12:4; 1 Samuel 11:11 *(stored WEB)*; 1 Kings 1:33; 2:5; 1 Chronicles 21:16; Isaiah
   56:3–5 *(WEB checked, except 1 Chronicles 21:16, WLC only)*
 

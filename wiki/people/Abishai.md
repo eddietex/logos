@@ -110,7 +110,7 @@ the king? Please let me go over and take off his head* (2 Samuel 16:9) and *Shou
 because he cursed Yahweh's anointed?* (2 Samuel 19:21, stored WEB) — and twice David stops him with the same words,
 *What have I to do with you, you sons of Zeruiah?* (16:10; 19:22). Notably, the man who wanted to kill *Yahweh's
 anointed* at Hachilah later invokes *Yahweh's anointed* to demand Shimei's death. He also rescues David from the
-Philistine giant Ishbibenob (2 Samuel 21:16–17) and stands as chief of the Thirty, having lifted his spear against three
+Philistine giant Ishbibenob (2 Samuel 21:16–17; now ingested, below) and stands as chief of the Thirty, having lifted his spear against three
 hundred (2 Samuel 23:18–19, stored WEB). See [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]].
 
 Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:18, 24; 3:27–30, 39; 16:9–11; 19:21–22;
@@ -125,6 +125,17 @@ next verse sends out *Joab's men*, and after Amasa's death *Joab and Abishai his
 brother's blow on Amasa, *and didn't strike him again* (*wəlōʾ šānâ lô*, 20:10). He is not named again in the chapter.
 See [[Sheba's Revolt]]. Source: stored WEB 1 Samuel 26:8; 2 Samuel 20:6–10. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
+
+### *Abishai the son of Zeruiah helped him* — 2 Samuel 21:16–17
+
+When David *grew faint* and [[Ishbibenob]] *thought he would kill David*, *Abishai the son of Zeruiah helped him, and
+struck the Philistine, and killed him* (21:17). *Wayyaḵ ʾeṯ-happəlištî waymîṯēhû* is word for word David's kill at Elah
+(1 Samuel 17:50, WLC). Abishai had asked to strike the king's enemies three times before — Saul at Hachilah (1 Samuel
+26:8) and Shimei twice (16:9; 19:21) — and each time David refused him. This time no one refuses, and the enemy is a
+Philistine. His rescue is the occasion of the men's oath, *Don't go out with us to battle any more, so that you don't
+quench the lamp of Israel* (21:17). Chronicles does not have the episode (1 Chronicles 20:4–8, WEB checked). See
+[[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored
+WEB 1 Samuel 17:50; 26:8; 2 Samuel 16:9; 19:21; 21:15–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - Volunteers to go down with David into Saul's camp at Hachilah by night — 1 Samuel 26:6–7.
@@ -141,8 +152,10 @@ See [[Sheba's Revolt]]. Source: stored WEB 1 Samuel 26:8; 2 Samuel 20:6–10. He
 - Asks again for Shimei's death, *because he cursed Yahweh's anointed*; refused, *that you should be adversaries to me
   today?* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
 - Sent by David after Sheba; pursues with Joab — 2 Samuel 20:6–10, [[Sheba's Revolt]].
+- Kills Ishbibenob, who had nearly killed the faint king — 2 Samuel 21:16–17, [[The Philistine Giants Fall]].
 
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:17; *helped him, and struck the Philistine, and killed him*.
 - [[Sheba's Revolt]] — 2 Samuel 20:6, 10; *Take your lord's servants, and pursue after him*; *Joab and Abishai his brother*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; *Shouldn't Shimei be put to death for this?*; *you sons of Zeruiah*.
 - [[The Death of Absalom]] — 2 Samuel 18:2, 5, 12; *a third part under the hand of Abishai*; *Deal gently for my sake
@@ -170,6 +183,7 @@ See [[Sheba's Revolt]]. Source: stored WEB 1 Samuel 26:8; 2 Samuel 20:6–10. He
 - [[Ittai (the Gittite)]] — the third captain beside him and Joab (18:2)
 - [[Absalom]] — whom he is charged to deal gently with (18:5)
 - [[David's Men]] — the fugitive band of which he and Ahimelech the Hittite are the first named members
+- [[Ishbibenob]] — the son of the giant he kills (21:16–17)
 
 ## Themes associated
 - [[War]]

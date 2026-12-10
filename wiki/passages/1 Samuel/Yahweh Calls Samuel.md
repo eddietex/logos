@@ -257,6 +257,7 @@ burning here will itself become an example of judgment (Jeremiah 7:12, cited by 
 - Ruth 1:17 — *May Yahweh do so to me, and more also*
 - Acts 3:24 — *all the prophets from Samuel*
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:18; *Please don't hide anything from me*
+- [[The Philistine Giants Fall]] (2 Samuel 21:17) — *God's lamp hadn't yet gone out*; *the lamp of Israel* — [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]
 
 ## Notes
 

@@ -271,6 +271,7 @@ here, *lord of breaches*, is answered by the name he gives there, *Perez Uzzah*.
 - 2 Samuel 23:13–17 *(not yet ingested)* — the Philistines in the valley of Rephaim; David in the stronghold
 - 1 Chronicles 14:8–17 *(not yet ingested)* — the parallel; idols burned; *from Gibeon even to Gezer*
 - Isaiah 28:21 *(not yet ingested)* — *as on Mount Perazim … as in the valley of Gibeon*
+- [[The Philistine Giants Fall]] (2 Samuel 21:15–22) — the Philistines *again*; *David went down*; *hārāp̄â*, *the giant*, the Rephaim's lemma
 
 ## Notes
 

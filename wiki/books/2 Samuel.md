@@ -626,6 +626,21 @@ See
 [[Famine and the Barley Harvest - Ruth 1 and 2 Samuel 21]], and
 [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]].
 
+[[The Philistine Giants Fall]] (21:15–22) is a list of four wars, each opened by *there was again war*. In the first,
+*David went down … and fought against the Philistines. David grew faint*, and [[Ishbibenob]], *of the sons of the giant*,
+with a spear of three hundred shekels of bronze, *thought he would kill David*; [[Abishai]] *struck the Philistine, and
+killed him*, and *the men of David swore to him, saying, "Don't go out with us to battle any more, so that you don't
+quench the lamp of Israel"* (21:15–17). At [[Gob]], [[Sibbecai]] the Hushathite kills [[Saph]], and
+[[Elhanan (son of Jaare-Oregim)]] the Bethlehemite kills *Goliath the Gittite* — so the Hebrew; the WEB adds *brother*
+from 1 Chronicles 20:5, and the contradiction with 1 Samuel 17 stays recorded, not reconciled (21:18–19). At [[Gath]], a
+man of great stature with six fingers on each hand and six toes on each foot *defied Israel* and is killed by
+[[Jonathan (son of Shimeah)]], David's nephew (21:20–21). *These four were born to the giant in Gath; and they fell by
+the hand of David, and by the hand of his servants* (21:22). *The giant*, *hārāp̄â*, shares its lemma with the Rephaim.
+Chronicles has the list straight after Rabbah, without the first episode. See
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]],
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]], and
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -683,7 +698,7 @@ merge, or reorder them freely.
 - [x] [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–43
 - [x] [[Sheba's Revolt]] — 2 Samuel 20:1–26
 - [x] [[The Gibeonites Avenged]] — 2 Samuel 21:1–14
-- [ ] The Philistine Giants Fall — 2 Samuel 21:15–22
+- [x] [[The Philistine Giants Fall]] — 2 Samuel 21:15–22
 - [ ] David's Song of Deliverance — 2 Samuel 22:1–51
 - [ ] David's Last Words — 2 Samuel 23:1–7
 - [ ] David's Mighty Men — 2 Samuel 23:8–39
@@ -895,6 +910,10 @@ merge, or reorder them freely.
 - [[Compassion and Mercy]] — *the king spared Mephibosheth* (21:7)
 - [[Mourning and Lament]] and [[Burial and the Grave]] — Rizpah's sackcloth on the rock; the tomb of Kish (21:10–14)
 - [[Prayer]] and [[Land and Sojourning]] — *sought the face of Yahweh*; *God answered prayer for the land* (21:1, 14)
+- [[War]] — *there was again war*, four times; four sons of the giant fall (21:15–22)
+- [[Kingship and Empire]], [[Oaths and Vows]], and [[Light and Darkness]] — *the men of David swore to him*; *that you
+  don't quench the lamp of Israel* (21:17)
+- [[The Nations]] — *These four were born to the giant in Gath* (21:22)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -1009,6 +1028,13 @@ merge, or reorder them freely.
 - [[Armoni]] and [[Mephibosheth (son of Saul)]] — Rizpah's sons by Saul, hanged at Gibeah (21:8–9)
 - [[Michal]], [[Merab]], and [[Adriel]] — *the five sons of Michal … whom she bore to Adriel* (21:8)
 - [[Kish (father of Saul)]] — in whose tomb Saul and Jonathan are buried (21:14)
+- [[Ishbibenob]] — *of the sons of the giant*; *thought he would kill David*; killed by [[Abishai]] (21:16–17)
+- [[David's Men]] — *the men of David swore to him* (21:17)
+- [[Sibbecai]] and [[Saph]] — the Hushathite and the son of the giant, at Gob (21:18)
+- [[Elhanan (son of Jaare-Oregim)]] and [[Goliath]] — *Elhanan … killed Goliath the Gittite* (Hebrew; WEB *brother*) (21:19)
+- [[The Six-Fingered Man of Gath]] and [[Jonathan (son of Shimeah)]] — *When he defied Israel, Jonathan … killed him*
+  (21:20–21)
+- [[The Rephaim]] — *hārāp̄â*, *the giant* (21:16–22)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -1095,3 +1121,7 @@ merge, or reorder them freely.
 - [[Jabesh Gilead]], [[Beth Shean]], and [[Gilboa]] — the bones taken from Jabesh, *stolen … from the street of Beth Shan*
   after Gilboa (21:12)
 - [[Zelah]] — *Zela, in the tomb of Kish* (21:14)
+- [[Gob]] — *again war with the Philistines at Gob*, twice (21:18–19)
+- [[Gath]] — *These four were born to the giant in Gath* (21:20, 22)
+- [[Bethlehem]] — Elhanan *the Bethlehemite* (21:19)
+

@@ -421,6 +421,7 @@ his death. See [[The Sword Will Never Depart - Nathan's Sentence on David's Hous
 - 2 Samuel 23:26 *(not yet ingested; stored WEB)* — *Ira the son of Ikkesh the Tekoite*
 - 2 Kings 6:26–29 *(not yet ingested; WEB checked)* — *Help, my lord, O king!*
 - Amos 1:1 *(not yet ingested; WEB checked)* — *the herdsmen of Tekoa*
+- [[The Philistine Giants Fall]] (2 Samuel 21:17) — *quench my coal*; *quench the lamp of Israel* — [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]
 
 ## Notes
 

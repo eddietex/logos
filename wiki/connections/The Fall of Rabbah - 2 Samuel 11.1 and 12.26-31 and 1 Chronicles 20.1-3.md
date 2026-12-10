@@ -57,6 +57,10 @@ is earlier, or whether one is a copying slip for the other, the texts do not say
 2 Samuel 21:18–22 (WEB checked, 20:4–8 recalled in outline). Samuel's chapters 13–20, Amnon, Absalom, and Sheba, are not
 between them. See [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]].
 
+**Now ingested.** 2 Samuel 21:15–22 is [[The Philistine Giants Fall]]. 1 Chronicles 20:4–8 has since been checked in the
+WEB (2026-12-09): it opens *After this* and runs from Rabbah straight to the giants, without Samuel's first episode (David
+faint, Ishbibenob, the oath). See [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]].
+
 ## Significance
 
 - [[War]] — one siege, told with and without the story it frames

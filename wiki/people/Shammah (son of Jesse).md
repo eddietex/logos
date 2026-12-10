@@ -1,6 +1,6 @@
 ---
 type: person
-also_known_as: [Šammâ, Shimea, Shimeah, Šimʿâ]
+also_known_as: [Šammâ, Shimea, Shimeah, Šimʿâ, Shimei (kethiv of 2 Samuel 21:21)]
 tags: [person]
 ---
 # Shammah (son of Jesse)
@@ -37,6 +37,14 @@ Chronicles' *Shimea* than to 1 Samuel's *Shammah*; *David's brother* settles whi
 [[Jonadab (son of Shimeah)]], Amnon's friend and *a very subtle man*, who devises the feigned sickness. See
 [[Amnon and Tamar]]. Source: stored WEB 2 Samuel 13:3, 32; Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Jonathan the son of Shimei, David's brother* — 2 Samuel 21:21
+
+*Jonathan the son of Shimei, David's brother, killed him* (21:21, WEB). The kethiv is *šimʿî*, the qere *šimʿâ* (WLC),
+the form of 13:3; 1 Chronicles 20:7 has *Shimea* (WEB checked). The wiki takes the qere and *David's brother* as naming
+this man. His son [[Jonathan (son of Shimeah)]] kills the six-fingered Philistine who *defied Israel*, as David killed
+the one who came *to defy Israel* (1 Samuel 17:25). See [[The Philistine Giants Fall]]. Source: stored WEB 1 Samuel
+17:25; 2 Samuel 13:3; 21:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Passes before Samuel, and is not chosen — 1 Samuel 16:9.
@@ -44,8 +52,10 @@ Chronicles' *Shimea* than to 1 Samuel's *Shammah*; *David's brother* settles whi
 - Presumably among *his brothers* who go down to David at the cave of Adullam — 1 Samuel 22:1. [[The Cave of Adullam]]
 
 - Named as father of Jonadab — 2 Samuel 13:3, [[Amnon and Tamar]]; again 13:32, [[Absalom Kills Amnon]].
+- Named as father of Jonathan, who kills the six-fingered man of Gath — 2 Samuel 21:21, [[The Philistine Giants Fall]].
 
 ## Appears in
+- [[The Philistine Giants Fall]] — 2 Samuel 21:21; *Shimei* (kethiv), *Shimeah* (qere), *David's brother*, Jonathan's father.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:32; *Jonadab, the son of Shimeah, David's brother*.
 - [[Amnon and Tamar]] — 2 Samuel 13:3; *Shimeah, David's brother*, Jonadab's father.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
@@ -57,6 +67,7 @@ Chronicles' *Shimea* than to 1 Samuel's *Shammah*; *David's brother* settles whi
 - [[Eliab (son of Jesse)]] and [[Abinadab (son of Jesse)]] — his elder brothers
 - [[David]] — his youngest brother
 - [[Jonadab (son of Shimeah)]] — his son
+- [[Jonathan (son of Shimeah)]] — his son (2 Samuel 21:21)
 
 ## Themes associated
 - [[Call and Election]] — not chosen

@@ -1202,7 +1202,19 @@ son. See [[Sheba's Revolt]] and
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
 2 Samuel 8:16–18; 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The lamp of Israel* — 2 Samuel 21:17
+
+The people asked for a king who would *go out before us, and fight our battles* (1 Samuel 8:20). After David *grew
+faint* and nearly died, *the men of David swore to him, saying, "Don't go out with us to battle any more, so that you
+don't quench the lamp of Israel"* (21:17). At Mahanaim the same request was made and granted (18:3–4); here it is sworn.
+The king's life is called *the lamp of Israel*, a phrase found in the files checked only here, and the battles are
+fought by his servants, though the deaths are credited to *the hand of David* (21:22). Kings will call the dynasty a
+*lamp* (1 Kings 11:36, WEB checked). See [[The Philistine Giants Fall]] and
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]. Source: stored WEB 1 Samuel 8:20; 2 Samuel 18:3–4;
+21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[The Philistine Giants Fall]] — 2 Samuel 21:17, 22; *Don't go out with us to battle any more*; *the lamp of Israel*; *by the hand of David*.
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; *lifted up his hand against the king*; the second list of
   officers.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *We have ten parts in the king*; *bringing back our

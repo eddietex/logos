@@ -53,7 +53,7 @@ of Anak"*, and the Anakim recur through Deuteronomy 2 and 9 and Joshua 11 and 14
 formidable pre-Israelite inhabitants of the hill country, alongside the Rephaim, the Emim, and the
 Zamzummim. Og of Bashan, the last of the Rephaim, is remembered chiefly for the dimensions of his
 bed (Deuteronomy 3:11), and Goliath and his kin at 2 Samuel 21:15–22 are the tradition's last
-appearance. Whether any of this is genealogically continuous with Genesis 6:4 or whether Numbers
+appearance (now ingested: [[The Philistine Giants Fall]]; the passage says *the giant*, *hārāp̄â*, not *Nephilim*). Whether any of this is genealogically continuous with Genesis 6:4 or whether Numbers
 13:33 is the spies' own hyperbole — which is, after all, part of the *"evil report"* the chapter
 condemns them for — is the live question. See [[The Nephilim and the Giants of Canaan]].
 

@@ -9,9 +9,9 @@ tags: [connection]
 - [[Goliath Defies Israel]] — **1 Samuel 17:4, 7** — *A champion out of the camp of the Philistines named Goliath, of
   Gath …* ; *The staff of his spear was like a weaver's beam*. Stored WEB.
 - [[David Kills Goliath]] — **1 Samuel 17:50–51** — David kills *the Philistine* and cuts off his head. Stored WEB.
-- **2 Samuel 21:19** — *There was again war with the Philistines at Gob; and Elhanan the son of Jaare-Oregim the
-  Bethlehemite killed Goliath the Gittite's brother, the staff of whose spear was like a weaver's beam.* WEB checked
-  at bible-api.com, 2026-11-21; not stored.
+- [[The Philistine Giants Fall]] — **2 Samuel 21:19** — *There was again war with the Philistines at Gob; and Elhanan
+  the son of Jaare-Oregim the Bethlehemite killed Goliath the Gittite's brother, the staff of whose spear was like a
+  weaver's beam.* Stored WEB.
 - **1 Chronicles 20:5** — *Again there was war with the Philistines; and Elhanan the son of Jair killed Lahmi the
   brother of Goliath the Gittite, the staff of whose spear was like a weaver's beam.* WEB checked at bible-api.com,
   2026-11-21; not stored.
@@ -58,3 +58,18 @@ recorded; whether it bears on the Elhanan problem is a matter of reading the wik
 is unchanged: 1 Samuel 17 has David kill the champion of 17:4; 2 Samuel 21:19 in the Hebrew has Elhanan kill *Goliath
 the Gittite*. See [[David Kills Goliath]]. Source: stored WEB 1 Samuel 17:4, 23, 41–54; Hebrew WLC (OpenScriptures
 morphhb), 2026-11-21.
+
+### 2 Samuel 21:15–22 ingested
+
+The verse now stands in its unit, [[The Philistine Giants Fall]]. Three things the context adds. First, the summary
+counts this Goliath among *these four … born to the giant in Gath* (21:22), something 1 Samuel 17 never says of the
+champion of Elah. Second, the WEB's supplied *brother* is not the only supplied word in the unit: at 21:16 it also adds
+*sword*, where the Hebrew has only *girded with a new* (feminine) *—*. Third, Samuel's *bêṯ hallaḥmî ʾēṯ golyaṯ* and
+Chronicles' *ʾeṯ-laḥmî ʾăḥî golyaṯ* share most of their letters (WLC), the observation on which the damaged-text
+explanation rests; the explanation itself remains recalled, not checked. The list of the Thirty has another Bethlehemite
+*Elhanan the son of Dodo* (23:24, stored WEB); whether he is the same man is not said. The contradiction is unchanged
+and is not reconciled: 1 Samuel 17:50–51 has David kill the champion of Gath; 2 Samuel 21:19 in the Hebrew has Elhanan
+kill *Goliath the Gittite*. See [[Elhanan (son of Jaare-Oregim)]] and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 1 Samuel 17:50–51; 2 Samuel
+21:16, 19, 22; 23:24; 1 Chronicles 20:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
+(OpenScriptures morphhb), `2Sam` and `1Chr`, 2026-12-09.

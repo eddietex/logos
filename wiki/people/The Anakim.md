@@ -104,9 +104,11 @@ See [[Caleb and Hebron - Numbers 13, Joshua 14-15, and Judges 1]].
 - Cut off by Joshua from Hebron, Debir, and Anab; a remnant left in Gaza, Gath, and Ashdod — Joshua 11:21–22, [[The Whole Land Taken]]
 - Removed from Hebron — Joshua 15:14; Judges 1:10, 20
 - Judges 1:10, 20 — Sheshai, Ahiman, and Talmai struck by Judah and driven out by Caleb — [[Judah's Conquests and Achsah's Springs]]
+- Their formula, *yəlîḏê hāʿănāq*, matched by *yəlîḏê hārāp̄â*, *the sons of the giant* in Gath — 2 Samuel 21:16, 18, 22, [[The Philistine Giants Fall]]
 
 ## Appears in
 
+- [[The Philistine Giants Fall]] — 2 Samuel 21:16–22; not named; four *born to the giant in Gath*, in the formula of *the children of Anak*.
 - [[Goliath Defies Israel]] — 1 Samuel 17:4; Goliath of Gath, not named as one of them.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:10, 20; the three at Hebron, struck by Judah and driven out by Caleb.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -129,6 +131,7 @@ See [[Caleb and Hebron - Numbers 13, Joshua 14-15, and Judges 1]].
 - [[Caleb (son of Jephunneh)]] — who will ask for their country
 - [[The Ten Spies]] — who reported them
 - [[Goliath]] — of Gath, where their remnant stayed; not called Anakim (1 Samuel 17:4)
+- [[The Rephaim]] — *the giant* of 2 Samuel 21, filed under their lemma
 
 ## Themes associated
 
