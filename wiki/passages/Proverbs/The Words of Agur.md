@@ -110,6 +110,8 @@ looks down on others, and consumes poor people with teeth likened to weapons (11
 - [[The Burden of Wisdom]] — Ecclesiastes 1:16, the Preacher's claim of great wisdom, against Agur's *"I have not
   learned wisdom"* (30:3). See [[Much Wisdom, Much Grief - Proverbs 3.13-18, Job 28, and Ecclesiastes 1.18]].
 - [[Righteousness and Wisdom Under Question]] — Ecclesiastes 7:21–22, a servant's curse not to be listened for, beside 30:10's curse provoked by slander.
+- [[David's Last Words]] (2 Samuel 23:1) — *the man … says*, *nəʾum haggeḇer*; see
+  [[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]]
 
 ## Notes
 

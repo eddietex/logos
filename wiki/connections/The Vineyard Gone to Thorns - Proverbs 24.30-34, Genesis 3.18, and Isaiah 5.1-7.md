@@ -96,3 +96,12 @@ Sources: Proverbs 15:19; 24:30–31, Genesis 3:17–18, Job 31:40, and Song of S
 fetched. Hebrew of Genesis 3:18, Proverbs 15:19, 24:31, and Isaiah 5:5–6 read from Sefaria's *Miqra
 according to the Masorah*, 2026-10-26. The botanical identity of the plant words is uncertain and
 not attempted. The Greek of Hebrews 6:7–8 was not checked.
+
+### 2 Samuel 23:5–7 — thorns beside *make it grow*
+
+Genesis 3:18, *It will yield thorns and thistles to you* (*wəqôṣ wəḏarḏar taṣmîaḥ lāḵ*), is the one verse in the WLC files
+checked with both *qôṣ* and the Hiphil of *ṣāmaḥ*. David's last words have them a verse apart: *although he doesn't make
+it grow* (*yaṣmîaḥ*, 23:5) and *all the ungodly will be as thorns to be thrust away* (*kəqôṣ*, 23:6), thorns that *can't
+be taken with the hand* and end *burned with fire*. Recorded as a lexical link; no allusion is claimed. See
+[[David's Last Words]] and [[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source:
+stored WEB Genesis 3:18; 2 Samuel 23:5–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

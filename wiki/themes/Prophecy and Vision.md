@@ -396,7 +396,19 @@ sentence will be carried out across chapters 12–18 and 1 Kings 2. See [[Nathan
 [[Nathan (prophet)]], and [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2
 Samuel 7:2–17; 12:1–15a.
 
+### *David the son of Jesse says* — 2 Samuel 23:1–7
+
+David's last words open with *nəʾum*, the noun of the prophets' *says Yahweh*, in the double pattern otherwise found only
+in Balaam's last two oracles: *David the son of Jesse says, the man who was raised on high says* (23:1; Numbers 24:3,
+15). He claims the word as given, *Yahweh's Spirit spoke by me. His word was on my tongue. The God of Israel said, the
+Rock of Israel spoke to me* (23:2–3), and what follows is an oracle about a just ruler. The narrator of Samuel never calls
+David a prophet; Acts does (*being a prophet*, Acts 2:30, WEB checked). See [[David's Last Words]],
+[[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]], and
+[[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]]. Source: stored WEB Numbers 24:3, 15;
+2 Samuel 23:1–3. Acts 2:30 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:3–4, 17; Nathan's own answer reversed by the night word; *according to all this vision*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:6, 15–19; dreams, Urim, and prophets silent; dead Samuel repeats the

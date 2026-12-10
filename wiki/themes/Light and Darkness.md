@@ -400,8 +400,17 @@ Yahweh. Yahweh will light up my darkness* (22:29), a chapter after the king's me
 (21:17). See [[David's Song of Deliverance]], [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]], and
 [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB 2 Samuel 22:10–13, 29; 21:17.
 
+### *As the light of the morning* — 2 Samuel 23:4
+
+The just ruler *shall be as the light of the morning, when the sun rises, a morning without clouds, when the tender grass
+springs out of the earth, through clear shining after rain* (23:4). Deborah's song ends on the same image, *let those who
+love him be as the sun when it rises in its strength* (Judges 5:31); Moses' song opens with the rain on the tender grass
+(Deuteronomy 32:2). The song before had *you are my lamp, Yahweh* (22:29). See [[David's Last Words]]. Source: stored WEB
+Deuteronomy 32:2; Judges 5:31; 2 Samuel 22:29; 23:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[David's Last Words]] — 2 Samuel 23:4; *as the light of the morning, when the sun rises, a morning without clouds*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:10–13, 29; *Thick darkness was under his feet*; *you are my lamp, Yahweh*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *that you don't quench the lamp of Israel*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 20, 25; Saul comes *by night*, fasts *all day long or all night

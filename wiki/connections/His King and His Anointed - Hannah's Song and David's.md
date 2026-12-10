@@ -112,3 +112,11 @@ Gedi and Hachilah and twice at Ziklag (1:14, 16), and *šemen*, *oil*, is the wo
 same song has *the mighty* and a bow together (*Jonathan's bow*, 1:22), as Hannah's had (*The bows of the mighty men are
 broken*, 2:4). See [[David's Lament for Saul and Jonathan]]. Source: stored WEB 1 Samuel 2:4; 10:1; 2 Samuel 1:14–22. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 23:1 — *the anointed of the God of Jacob*
+
+The song ends on *his anointed, to David and to his offspring* (22:51), and the next unit begins with David naming himself
+*the anointed of the God of Jacob* (*məšîaḥ ʾĕlōhê yaʿăqōḇ*, 23:1, WLC). Every other construct *məšîaḥ* with a divine
+name in Samuel is *Yahweh's anointed*; this one occurs only here. The oracle that follows describes *One who rules over
+men righteously* (23:3), the king of Hannah's last line seen from his own side. See [[David's Last Words]]. Source:
+stored WEB 2 Samuel 22:51; 23:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

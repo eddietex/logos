@@ -659,6 +659,23 @@ anointed, to David and to his offspring, forever more* (22:51), Hannah's last wo
 [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]], and
 [[Among the Nations - 2 Samuel 22.50, Psalm 18.49, and Romans 15.9]].
 
+[[David's Last Words]] (23:1–7) follows the song with an oracle: *Now these are the last words of David. David the son of
+Jesse says, the man who was raised on high says, the anointed of the God of Jacob, the sweet psalmist of Israel* (23:1). The
+double formula, *nəʾum … ûnəʾum haggeḇer*, is otherwise Balaam's (Numbers 24:3, 15), and *the son of Jesse*, until now
+the name his enemies used for him, is in his own mouth for the only time. *Yahweh's Spirit spoke by me. His word was on my
+tongue* (23:2), the Spirit of 1 Samuel 16:13. The oracle: *One who rules over men righteously, who rules in the fear of
+God, shall be as the light of the morning, when the sun rises … through clear shining after rain* (23:3–4). David answers
+with his house, *Isn't my house so with God?* — readable also as *For my house is not so* — *Yet he has made with me an
+everlasting covenant, ordered in all things, and sure … although he doesn't make it grow* (23:5), the first time the book
+calls Nathan's promise a covenant; and the ungodly are *thorns to be thrust away*, handled only with *iron and the staff
+of a spear*, Goliath's weapon in 1 Samuel 17:7 and 2 Samuel 21:19 (23:6–7). 1 Kings 2:1–9 gives David a later charge, and
+1 Chronicles 23:27 uses *the last words of David* of the Levite count; recorded side by side. See
+[[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]],
+[[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]],
+[[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]],
+[[The Fear of God in the Ruler - Genesis 20.11, 2 Samuel 23.3, and Nehemiah 5.15]], and
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -718,7 +735,7 @@ merge, or reorder them freely.
 - [x] [[The Gibeonites Avenged]] — 2 Samuel 21:1–14
 - [x] [[The Philistine Giants Fall]] — 2 Samuel 21:15–22
 - [x] [[David's Song of Deliverance]] — 2 Samuel 22:1–51
-- [ ] David's Last Words — 2 Samuel 23:1–7
+- [x] [[David's Last Words]] — 2 Samuel 23:1–7
 - [ ] David's Mighty Men — 2 Samuel 23:8–39
 - [ ] David's Census and the Threshing Floor — 2 Samuel 24:1–25
 
@@ -938,6 +955,13 @@ merge, or reorder them freely.
   (22:21–25), recorded against 11:27 and 12:9, 13, not reconciled
 - [[The Dwelling of God]] — *He heard my voice out of his temple*; *Thick darkness was under his feet* (22:7, 10)
 - [[Covenant]] — *to David and to his offspring, forever more* (22:51)
+- [[Prophecy and Vision]] and [[The Spirit of God]] — *David the son of Jesse says*; *Yahweh's Spirit spoke by me* (23:1–2)
+- [[Kingship and Empire]], [[Righteousness]], and [[The Fear of God]] — *One who rules over men righteously, who rules in
+  the fear of God* (23:3)
+- [[Light and Darkness]] — *as the light of the morning, when the sun rises* (23:4)
+- [[Covenant]] and [[Hope]] — *an everlasting covenant, ordered in all things, and sure … although he doesn't make it
+  grow* (23:5)
+- [[Judgment]] — the ungodly *as thorns*, *utterly burned with fire in their place* (23:6–7)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -1061,6 +1085,9 @@ merge, or reorder them freely.
 - [[The Rephaim]] — *hārāp̄â*, *the giant* (21:16–22)
 - [[God]] — comes down from heaven *on a cherub* to draw David *out of many waters*; *the Most High* (22:10–17)
 - [[Cherubim]] — *He rode on a cherub, and flew* (22:11)
+- [[David]] and [[Jesse]] — *David the son of Jesse says*; *the anointed of the God of Jacob, the sweet psalmist of
+  Israel* (23:1)
+- [[God]] — *the God of Israel … the Rock of Israel*; *an everlasting covenant* (23:3, 5)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)

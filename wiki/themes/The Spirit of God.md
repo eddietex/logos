@@ -227,7 +227,18 @@ protects a man by stopping those sent against him: no one fights, and David does
 
 Source: stored WEB Numbers 24:2; 1 Samuel 10:10; 16:14; 19:9–24. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
 
+### *Yahweh's Spirit spoke by me* — 2 Samuel 23:2
+
+*Rûaḥ YHWH* is used of David twice in Samuel: when it *came mightily on David from that day forward* at his anointing
+(1 Samuel 16:13), and in his last words, *Yahweh's Spirit spoke by me. His word was on my tongue* (23:2). The first is the
+narrator's, the second David's own. Balaam's last oracles also begin with the Spirit, *the Spirit of God came on him*
+(Numbers 24:2), and with the same formula. See [[David's Last Words]],
+[[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]], and
+[[The Spirit Rushed on Him - Samson, Saul, and David]]. Source: stored WEB Numbers 24:2; 1 Samuel 16:13; 2 Samuel 23:2.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Last Words]] — 2 Samuel 23:2; *Yahweh's Spirit spoke by me. His word was on my tongue.*
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20, 23; *God's Spirit came on Saul's messengers*; *came on him also*.
 - [[Michal Helps David Escape]] — 1 Samuel 19:9; *an evil spirit from Yahweh was on Saul*; the harp, and the third spear.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:10, 12; *an evil spirit from God came mightily on Saul*; *Yahweh … had departed from Saul*.

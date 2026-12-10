@@ -4169,8 +4169,12 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - Sets every man's sword in Midian's camp against his fellow — [[The Sword of Yahweh and of Gideon]]
 - Comes down from heaven on a cherub, in smoke, fire, thick darkness, and thunder, to draw David *out of many waters*;
   named rock, fortress, shield, horn, high tower, lamp — [[David's Song of Deliverance]]
+- His Spirit speaks by David; *the God of Israel … the Rock of Israel* gives the oracle of the just ruler; makes with
+  David *an everlasting covenant, ordered in all things, and sure* — [[David's Last Words]]
 
 ## Appears in
+- [[David's Last Words]] — 2 Samuel 23:1–5; *Yahweh's Spirit spoke by me*; *the God of Jacob*; *the God of Israel*;
+  *the Rock of Israel*; *he has made with me an everlasting covenant*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:1–51; *Yahweh is my rock, my fortress, and my deliverer*; *He heard my
   voice out of his temple*; *He bowed the heavens also, and came down*; *He rode on a cherub*; *the Most High*
   (*ʿelyôn*, 22:14); *With the merciful you will show yourself merciful … With the crooked you will show yourself

@@ -654,7 +654,16 @@ fear Yahweh, and the fear follows a death: Uzzah struck at the ark (6:7). It com
 David's city (6:10). See [[Uzzah and the Ark]]. Source: stored WEB 1 Samuel 6:20; 2 Samuel 6:7–10. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### *Who rules in the fear of God* — 2 Samuel 23:3
+
+*Yirʾaṯ ʾĕlōhîm* occurs in the files checked only three times, each about power over others: Abraham's *Surely the fear of
+God is not in this place* (Genesis 20:11), the just ruler *who rules in the fear of God* (2 Samuel 23:3), and Nehemiah, who
+did not burden the people as earlier governors had, *because of the fear of God* (Nehemiah 5:15, WEB checked). See
+[[David's Last Words]] and [[The Fear of God in the Ruler - Genesis 20.11, 2 Samuel 23.3, and Nehemiah 5.15]]. Source:
+stored WEB Genesis 20:11; 2 Samuel 23:3. Nehemiah 5:15 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
 - [[David Marries Michal]] — 1 Samuel 18:28–29; *Saul saw and knew that Yahweh was with David*; *Saul was even more afraid of David*.
 - [[Saul's Jealousy of David]] — 1 Samuel 18:12, 15; *Saul was afraid of David, because Yahweh was with him*; *he stood in awe of him*.

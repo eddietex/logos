@@ -14,7 +14,7 @@ tags: [connection]
   your help … Your enemies will submit themselves to you. You will tread on their high places.* Stored WEB.
 - [[David's Song of Deliverance]] — **2 Samuel 22:1, 3, 11, 27, 31–32, 34, 45, 50** — *David spoke to Yahweh the words of
   this song*. Stored WEB.
-- **2 Samuel 23:1** *(not yet ingested; stored WEB)* — *Now these are the last words of David.*
+- [[David's Last Words]] — **2 Samuel 23:1** — *Now these are the last words of David.* Stored WEB.
 
 ## Analysis
 
@@ -59,3 +59,13 @@ Sources: stored WEB Deuteronomy 31:19–21, 30; 32:4–5, 13, 15, 18, 30–31, 3
 Proverbs 8:8. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`,
 `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover
 those files only.
+
+### 2 Samuel 23:1–7 now ingested — the last words, and the rain on the tender grass
+
+[[David's Last Words]] stand where Moses' blessing stands after his song, *before his death* (Deuteronomy 33:1). One
+image joins them to the opening of Moses' song as well: *My doctrine will drop as the rain … as the misty rain on the
+tender grass* (Deuteronomy 32:2) and the just ruler *as the light of the morning … when the tender grass springs out of the
+earth, through clear shining after rain* (2 Samuel 23:4). *Māṭār* and *deše*, *rain* and *tender grass*, stand in one
+verse in the files checked only in these two places (WLC). In Moses the teaching is the rain; in David the ruler is the
+light after it. See also [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]]. Source:
+stored WEB Deuteronomy 32:2; 33:1; 2 Samuel 23:1–4. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

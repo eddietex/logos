@@ -388,8 +388,16 @@ places of safety, and *məṣûḏâ* is the word for David's own *stronghold* (
 salvation* (22:47). See [[David's Song of Deliverance]] and [[No Rock Like Our God - The Song of Moses and the Song of Hannah]]. Source: stored WEB 2 Samuel 22:2–3,
 14, 47; 1 Samuel 22:4; 2 Samuel 5:7. Hebrew WLC, 2026-12-09.
 
+### *The Rock of Israel* — 2 Samuel 23:1–3
+
+David's last words name God *the God of Jacob* (23:1), *the God of Israel*, and *the Rock of Israel* (*ṣûr yiśrāʾēl*,
+23:3), and use *ʾēl* in *Isn't my house so with God?* (23:5). *The Rock of Israel* occurs elsewhere in the files checked
+only at Isaiah 30:29; the rock is the name of 22:3, 32, 47 and of Hannah's song (1 Samuel 2:2). See
+[[David's Last Words]]. Source: stored WEB 1 Samuel 2:2; 2 Samuel 22:3, 32, 47; 23:1–5. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:2–3, 14, 47; rock, fortress, deliverer, shield, horn, high tower, refuge, savior; *the Most High*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *Lord Yahweh* seven times; *Yahweh God*; *Let your name be magnified forever, saying, 'Yahweh of Armies is God over Israel'*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2; *called by the Name, even the name of Yahweh of Armies who sits above the cherubim*.

@@ -237,6 +237,8 @@ From here to the end of 2 Samuel, David is the main figure of the narrative.
   [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]]
 - [[Absalom's Conspiracy]] (2 Samuel 15:7–12) — a sacrifice at Hebron covering a king-making; see
   [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]
+- [[David's Last Words]] (2 Samuel 23:2) — *Yahweh's Spirit spoke by me*, the only other *rûaḥ YHWH* with David; see
+  [[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]]
 
 ## Notes
 

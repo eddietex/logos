@@ -760,8 +760,16 @@ or Moses' song as its object (4:13 to 31:24, WLC lemma search). The bill of divo
 in the book written by one person for another. See
 [[Divorce, Remarriage, and the Newlywed]]. Source: stored WEB Deuteronomy 24:1–5.
 
+### *His word was on my tongue* — 2 Samuel 23:1–3
+
+Two verses carry four verbs of speech — *says*, *spoke*, *said*, *spoke* — and three speakers: David, Yahweh's Spirit, and
+*the God of Israel … the Rock of Israel* (23:1–3). *His word was on my tongue* uses *millâ*, a word otherwise almost
+confined to Job in the files checked; this is its only use in the narrative books. See [[David's Last Words]]. Source:
+stored WEB 2 Samuel 23:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 10–11; 28:2; *said in his heart*, cover story, silenced
   witnesses (*Lest they should tell about us*), and two-edged war pledge.
 - [[Shibboleth]] — Judges 12:4–6; an insult starts a war, and a word decides who dies.

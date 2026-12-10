@@ -164,3 +164,12 @@ Saul knows: *God has departed from me* (*sār mēʿālay*, 28:15), and dead Samu
 *Yahweh has departed from you and has become your adversary* (*sār mēʿāleḵā*, 28:16) — inverting 28:3, where Saul had
 *sent away* (*hēsîr*, *hiphil* of *sûr*) the mediums from the land. Source: stored WEB Judges 16:20; 1 Samuel 16:14;
 18:12; 28:3, 15–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 2 Samuel 23:2 now ingested — the Spirit that speaks
+
+The Spirit that *came mightily on David from that day forward* (1 Samuel 16:13) is named with David once more, in his last
+words, and the verb has changed: *Yahweh's Spirit spoke by me. His word was on my tongue* (2 Samuel 23:2). *Rûaḥ YHWH* is
+used of David in Samuel only at these two places (WLC). The rush is not repeated; the narrative has not mentioned the Spirit
+on David between them. See [[David's Last Words]] and
+[[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]]. Source: stored WEB 1 Samuel 16:13; 2 Samuel
+23:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

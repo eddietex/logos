@@ -20,8 +20,8 @@ tags: [connection]
 - **2 Samuel 6:5** — *David and all the house of Israel played before Yahweh with all kinds of instruments made of
   cypress wood, with harps, with stringed instruments, with tambourines, with castanets, and with cymbals.* WEB
   checked at bible-api.com, 2026-11-21; not stored.
-- **2 Samuel 23:1** — *David the son of Jesse says, the man who was raised on high says, the anointed of the God of
-  Jacob, the sweet psalmist of Israel*. WEB checked at bible-api.com, 2026-11-21; not stored.
+- [[David's Last Words]] — **2 Samuel 23:1** — *David the son of Jesse says, the man who was raised on high says, the
+  anointed of the God of Jacob, the sweet psalmist of Israel*. Stored WEB.
 
 ## Analysis
 
@@ -66,3 +66,11 @@ At 16:23 David's playing made the evil spirit depart; at 18:10 he plays *as he d
 and Saul throws the spear. The text does not say the music failed; it says only what Saul did while it played. See
 [[Saul's Jealousy of David]]. Source: stored WEB 1 Samuel 16:23; 18:10–11. Hebrew WLC (OpenScriptures morphhb),
 2026-11-21.
+
+### 2 Samuel 23:1 now ingested — *the sweet psalmist*
+
+In [[David's Last Words]] the title is *nəʿîm zəmirôṯ yiśrāʾēl* (WLC). *Nāʿîm*, *pleasant*, occurs in 1 and 2 Samuel only
+here and in the lament, *Saul and Jonathan were lovely and pleasant* (1:23), so the book's first poem and its last share
+it. The WEB's *psalmist* reads *zəmirôṯ* as *songs*; another rendering takes it as *strength* (compare *Yah is my strength
+and song*, Exodus 15:2) and reads *the favorite of the Strong One of Israel* (recalled, not checked). The harp is not named
+in 2 Samuel 23. Source: stored WEB Exodus 15:2; 2 Samuel 1:23; 23:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -18,8 +18,8 @@ tags: [connection]
   fail you … a man on the throne of Israel*; *But if you turn away from following me … I will cut off Israel*
 - **1 Chronicles 28:7** *(not yet ingested; WEB checked)* — *I will establish his kingdom forever if he continues to do my
   commandments*
-- **2 Samuel 23:5** *(not yet ingested; stored WEB)* — *he has made with me an everlasting covenant, ordered in all
-  things, and sure*
+- [[David's Last Words]] — **2 Samuel 23:5** — *he has made with me an everlasting covenant, ordered in all things, and
+  sure* (stored WEB)
 - **Isaiah 55:3** *(not yet ingested; WEB checked)* — *an everlasting covenant with you, even the sure mercies of David*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:24–29** — *forever* five times; *confirm it forever, and do as you have spoken*
 
@@ -88,3 +88,15 @@ with *if only your children take heed to their way* (1 Kings 8:25, WEB checked).
 is absent from both the oracle's *forever* and the prayer's. See [[David's Prayer Before Yahweh]] and
 [[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]]. Source: stored WEB
 2 Samuel 7:24–29. WEB 1 Kings 8:25–26; 1 Chronicles 17:23 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 2 Samuel 23:5 now ingested — the covenant named, with no *if*
+
+[[David's Last Words]] are the first place the book calls the promise a covenant: *Yet he has made with me an everlasting
+covenant* (*bərîṯ ʿôlām*), *ordered in all things, and sure* (*ʿărûḵâ ḇakkōl ûšəmurâ*, 23:5, WLC). There is no condition in
+it. The surrounding clauses are less settled: *Isn't my house so with God?* can be read *For my house is not so with God*,
+and *although he doesn't make it grow* can be read *Will he not make it grow?* (both without a question marker in the
+Hebrew). The covenant is sure either way; what is open is whether the house matches the oracle's just ruler (23:3–4).
+1 Kings 2:4 puts David's later charge to Solomon under an *if*; see
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]] and
+[[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source: stored WEB 2 Samuel 23:3–5.
+1 Kings 2:4 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

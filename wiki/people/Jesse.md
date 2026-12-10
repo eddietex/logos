@@ -109,6 +109,16 @@ Jesse is not present in chapter 25, but [[Nabal]] echoes Saul's dismissive patro
 *Who is David? Who is the son of Jesse? There are many servants who break away from their masters these days* (25:10).
 See [[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:10.
 
+### *David the son of Jesse says* — 2 Samuel 23:1
+
+In 1 and 2 Samuel *the son of Jesse* has been other men's name for David, and a hostile one: Saul's (1 Samuel 20:27, 30,
+31; 22:7, 8, 13), Doeg's (22:9), Nabal's (25:10), and Sheba's, *neither have we inheritance in the son of Jesse* (2 Samuel
+20:1). In his last words David uses it of himself, *David the son of Jesse says* (23:1), the only time he does in these
+books (WLC). The Psalter ends its second book the same way: *This ends the prayers by David, the son of Jesse* (Psalm 72:20,
+WEB checked). See [[David's Last Words]] and
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]]. Source: stored WEB 1 Samuel
+20:27–31; 22:7–13; 25:10; 2 Samuel 20:1; 23:1. Psalm 72:20 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Named as Obed's son and David's father — Ruth 4:17, 22
@@ -120,8 +130,10 @@ See [[David, Nabal, and Abigail]]. Source: stored WEB 1 Samuel 25:10.
 - Goes down to David at Adullam with his house, and is lodged with the king of Moab — 1 Samuel 22:1–4
 - His name, *the son of Jesse*, used by Saul and Doeg for David at Gibeah — 1 Samuel 22:7–13, [[Saul Kills the Priests of Nob]]
 - *Who is the son of Jesse?* — used dismissively by Nabal — 1 Samuel 25:10, [[David, Nabal, and Abigail]]
+- *David the son of Jesse says* — David names himself by his father in his last words — 2 Samuel 23:1, [[David's Last Words]]
 
 ## Appears in
+- [[David's Last Words]] — 2 Samuel 23:1; not present; *David the son of Jesse says*, the patronymic in David's own mouth.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:10; not present; Nabal echoes Saul's *son of Jesse*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7, 8, 9, 13; not present; *the son of Jesse* is Saul's name for David, and Doeg's.
 - [[The Cave of Adullam]] — 1 Samuel 22:1–4; *all his father's house* goes down to David; lodged in Moab with David's mother.

@@ -277,7 +277,8 @@ David's answer to that reversal is to call himself *your servant* ten times.
 - 1 Chronicles 29:10–14 *(not yet ingested)* — *Yours, Yahweh, is the greatness*; *But who am I, and what is my people*
 - 2 Chronicles 2:6 *(not yet ingested)* — Solomon: *Who am I then, that I should build him a house?*
 - Psalm 44:1 *(not yet ingested)* — *We have heard with our ears, God*
-- 2 Samuel 23:5; Psalm 89:3–4 *(not yet ingested)* — the promise called a covenant
+- [[David's Last Words]] (2 Samuel 23:5) — the promise called a covenant
+- Psalm 89:3–4 *(not yet ingested)* — the promise called a covenant
 
 ## Notes
 

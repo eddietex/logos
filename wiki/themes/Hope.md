@@ -190,8 +190,18 @@ does not complain of it; he ends the fast (12:23). See [[The Death of Bathsheba'
 [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Although he doesn't make it grow* — 2 Samuel 23:5
+
+David's last words call the covenant *all my salvation, and all my desire, although he doesn't make it grow* (23:5). The
+last clause, *kî-lōʾ yaṣmîaḥ*, can also be read as a question, *Will he not make it grow?* — a hope not yet seen, or one
+sure to be. The later promises to David's line use the same verb: *There I will make the horn of David to bud* (Psalm
+132:17); *I will cause a Branch of righteousness to grow up to David* (Jeremiah 33:15, both WEB checked). See
+[[David's Last Words]] and [[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source:
+stored WEB 2 Samuel 23:5. Psalm 132:17; Jeremiah 33:15 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[David's Last Words]] — 2 Samuel 23:5; *all my salvation, and all my desire, although he doesn't make it grow*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; *Who knows whether Yahweh will not be gracious to me?*
 - [[Ruth Clings to Naomi]] — Ruth 1:12; hope named only to be ruled out.
 - [[Return Restoration and the Circumcised Heart]] — Deuteronomy 30:1–10.

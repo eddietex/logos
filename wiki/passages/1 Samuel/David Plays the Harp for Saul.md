@@ -138,7 +138,7 @@ loves him. The reader knows what Saul does not.
 (21) turns to fear: *Saul was afraid of David, because Yahweh was with him, and had departed from Saul* (18:12, stored
 WEB; [[Saul's Jealousy of David]]). The music that calms him in 16:23 is the setting of the spear thrown at David in 18:10–11 and
 19:9–10. The servant's *Yahweh is with him* (18) becomes the narrator's (18:14). David is later remembered as *the
-sweet psalmist of Israel* (2 Samuel 23:1, WEB checked at bible-api.com; not stored), and his playing here is the first
+sweet psalmist of Israel* (2 Samuel 23:1, stored WEB; [[David's Last Words]]), and his playing here is the first
 time the narrative shows him making music.
 
 **Contradiction flagged.** In this pericope Saul knows David by name, sends to Jesse for him, loves him, makes him his

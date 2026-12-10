@@ -1252,6 +1252,29 @@ the matter of Uriah the Hittite* (WEB checked). The book does not reconcile them
 22:4; 26:23; 2 Samuel 5:7; 7:12–16; 11:27; 12:9, 13; 22:1–51; 23:1. 1 Kings 15:5 at bible-api.com, 2026-12-09. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *David the son of Jesse says* — 2 Samuel 23:1–7
+
+*Now these are the last words of David* (23:1). He names himself with the patronymic his enemies used against him —
+Saul, Doeg, Nabal, Sheba (1 Samuel 20:27–31; 22:7–13; 25:10; 2 Samuel 20:1) — the only time he does so in Samuel, and
+then *the man who was raised on high*, *the anointed of the God of Jacob*, *the sweet psalmist of Israel*. The formula,
+*nəʾum … ûnəʾum haggeḇer*, is otherwise Balaam's (Numbers 24:3, 15). He claims the words as given: *Yahweh's Spirit spoke
+by me. His word was on my tongue* (23:2), the second and last time *rûaḥ YHWH* is used of him after 1 Samuel 16:13. The
+oracle describes *One who rules over men righteously, who rules in the fear of God* as *the light of the morning* (23:3–4),
+and David answers it with his house: *Isn't my house so with God?* — or, read without the question, *For my house is not
+so with God* — *Yet he has made with me an everlasting covenant, ordered in all things, and sure … although he doesn't
+make it grow* (23:5). Both readings are recorded; the book's last chapters give the second one a setting. The words end on
+*the ungodly … as thorns* (23:6–7).
+
+**Last, and not last.** 1 Kings 2:1–9 gives David a later charge to Solomon, with the covenant quoted under an *if* (2:4),
+and 1 Chronicles 23:27 uses *the last words of David* of the Levite count (both WEB checked). Recorded side by side, not as
+a contradiction. See [[David's Last Words]],
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]],
+[[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]],
+[[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]], and
+[[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source: stored WEB Numbers 24:3, 15;
+1 Samuel 16:13; 20:27–31; 22:7–13; 25:10; 2 Samuel 20:1; 23:1–7. 1 Kings 2:1–4; 1 Chronicles 23:27 at bible-api.com,
+2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1419,6 +1442,8 @@ WLC (OpenScriptures morphhb), 2026-12-09.
   the hand of his servants* — 2 Samuel 21:15–22, [[The Philistine Giants Fall]].
 - Speaks to Yahweh *the words of this song*, of deliverance *out of the hand of all his enemies, and out of the hand of
   Saul*; Psalm 18 in the Psalter — 2 Samuel 22:1–51, [[David's Song of Deliverance]].
+- Speaks *the last words of David* as an oracle, *David the son of Jesse says … Yahweh's Spirit spoke by me*; the just
+  ruler as morning light; *an everlasting covenant*; the ungodly as thorns — 2 Samuel 23:1–7, [[David's Last Words]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1557,6 +1582,8 @@ WLC (OpenScriptures morphhb), 2026-12-09.
   *by the hand of David, and by the hand of his servants*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:1–51; *Yahweh is my rock*; *He drew me out of many waters*; *according to
   my righteousness*; *to David and to his offspring, forever more*.
+- [[David's Last Words]] — 2 Samuel 23:1–7; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*;
+  *an everlasting covenant, ordered in all things, and sure*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

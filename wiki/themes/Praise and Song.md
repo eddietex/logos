@@ -288,8 +288,18 @@ in its Psalm form (Romans 15:9). See [[David's Song of Deliverance]], [[The Song
 [[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]]. Source: stored WEB 2 Samuel 22; Deuteronomy 31:30; 32:44; 1 Samuel 2:10.
 Romans 15:9 at bible-api.com, 2026-12-09.
 
+### *The sweet psalmist of Israel* — 2 Samuel 23:1
+
+David's last words call him *the sweet psalmist of Israel* (*nəʿîm zəmirôṯ yiśrāʾēl*, 23:1). *Nāʿîm* occurs in Samuel
+otherwise only in the lament, *Saul and Jonathan were lovely and pleasant* (1:23), so the book's first poem and its last
+share the word. Other renderings read *zmrt* as *strength* (Exodus 15:2) and the title as *the favorite of the Strong One
+of Israel* (recalled, not checked). See [[David's Last Words]] and
+[[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]]. Source: stored WEB Exodus 15:2; 2 Samuel 1:23;
+23:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:1–51; *the words of this song*; *I will give thanks to you … and will sing praises to your name*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:14–16, 21; *danced before Yahweh with all his might*; *with shouting, and with the sound of the
   trumpet*; *I will celebrate before Yahweh*.

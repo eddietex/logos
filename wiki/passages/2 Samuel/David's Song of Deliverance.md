@@ -224,7 +224,7 @@ kindness*, *ḥeseḏ*, is the word of that promise as well, *my loving kindness
 names David in the third person in its last line, as a heading would.
 
 **Where the unit stands.** The appendix (21–24) now has its song. Its last line, *to David and to his offspring*, leads to
-*the last words of David* (23:1–7), which call him *the anointed of the God of Jacob, the sweet psalmist of Israel*
+[[David's Last Words]] (23:1–7), which call him *the anointed of the God of Jacob, the sweet psalmist of Israel*
 (23:1) and speak of *an everlasting covenant* (23:5). That the appendix is arranged concentrically — narrative,
 warriors, song, song, warriors, narrative — is a reading recalled, not checked; the order itself is in the text.
 
@@ -330,7 +330,7 @@ warriors, song, song, warriors, narrative — is a reading recalled, not checked
 - [[Little by Little - The Hornet, the Snare, and the Land Not Taken]] — *môqēš*
 - [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]] — sitting and riding
 - [[The Song of Moses in Romans and Hebrews]] — Romans 15:10 beside 15:9
-- 2 Samuel 23:1–7 *(not yet ingested; stored WEB)* — *the last words of David*; *the Rock of Israel*
+- [[David's Last Words]] (2 Samuel 23:1–7) — *the last words of David*; *the Rock of Israel*
 - Psalm 18 *(not yet ingested; WEB checked)* — the same song
 - 1 Kings 8:12; 15:5; Romans 15:9–10 *(not yet ingested; WEB checked)* — *the thick darkness*; *except only in the matter
   of Uriah the Hittite*; *among the Gentiles*

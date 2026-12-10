@@ -217,7 +217,7 @@ of 7:4 is called a vision at the end, and Nathan delivers *all* of it, including
 
 **A covenant not named.** The word *bərîṯ*, *covenant*, does not occur in 7:1–17, nor in David's prayer that follows. The
 later texts call it that: *he has made with me an everlasting covenant, ordered in all things, and sure* (2 Samuel 23:5,
-stored WEB; not yet ingested); *I have made a covenant with my chosen one, I have sworn to David, my servant* (Psalm 89:3,
+stored WEB; [[David's Last Words]]); *I have made a covenant with my chosen one, I have sworn to David, my servant* (Psalm 89:3,
 WEB checked; WLC 89:4); *Yahweh has sworn to David in truth* (Psalm 132:11). The page keeps the planned title, which
 follows that later naming. See [[Covenant]] and
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
@@ -339,7 +339,7 @@ the kindness stays.
 - [[David's Prayer Before Yahweh]] (2 Samuel 7:18–29) — David's answer: *Who am I, Lord Yahweh, and what is my house?*
 - [[David's Victories and Officials]] (2 Samuel 8:1–18) — *After this, David struck the Philistines*; *Yahweh gave
   victory to David wherever he went* (8:6, 14), the *wherever you went* of 7:9
-- 2 Samuel 23:5 *(not yet ingested)* — *an everlasting covenant*
+- [[David's Last Words]] (2 Samuel 23:5) — *an everlasting covenant*
 - Psalm 89 and Psalm 132 *(not yet ingested)* — the oracle retold as a covenant and an oath
 - 1 Kings 5:3–5; 8:15–20 *(not yet ingested)* — Solomon's account of the promise
 - 1 Chronicles 17:1–15; 22:7–10; 28:2–7 *(not yet ingested)* — the parallel and David's two retellings

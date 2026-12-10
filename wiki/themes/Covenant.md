@@ -785,8 +785,20 @@ anointed, to David and to his offspring, forever more* (22:51; *my loving kindne
 offspring after you … forever*, 7:12–16). David's last words, which follow, name it: *he has made with me an everlasting
 covenant* (23:5). See [[David's Song of Deliverance]] and [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 22:51; 7:12–16; 23:5.
 
+### *An everlasting covenant, ordered in all things, and sure* — 2 Samuel 23:5
+
+Here the book first calls the promise to David a covenant: *Yet he has made with me an everlasting covenant* (*bərîṯ
+ʿôlām*), *ordered in all things, and sure* (23:5). Nathan's oracle never used *bərîṯ* (7:1–17). *Bərîṯ ʿôlām* is the term of
+Noah's and Abraham's covenants (Genesis 9:16; 17:7) and of the Sabbath and the bread of the Presence (Exodus 31:16;
+Leviticus 24:8), and Isaiah offers *an everlasting covenant with you, even the sure mercies of David* (Isaiah 55:3, WEB
+checked). Samuel has no *if* here; 1 Kings 2:4 does. See [[David's Last Words]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], and
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]]. Source: stored WEB Genesis 9:16;
+17:7; Exodus 31:16; Leviticus 24:8; 2 Samuel 7:1–17; 23:5. Isaiah 55:3; 1 Kings 2:4 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
 - [[David's Song of Deliverance]] — 2 Samuel 22:51; *loving kindness to his anointed, to David and to his offspring, forever more*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 7; *kindness for Jonathan's sake*, the oath of 1 Samuel 20 kept to his son; no *bərîṯ* named.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24–29; *to be your people forever; and you, Yahweh, became their God*; the promise to David asked to stand *forever*; still no *bərîṯ*.

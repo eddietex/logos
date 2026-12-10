@@ -1220,7 +1220,18 @@ The song ends where Hannah's did, on *his king* and *his anointed* (22:51; 1 Sam
 delivered *from the strivings of my people*, Samuel's reading where the Psalm has *the people* (22:44). See
 [[David's Song of Deliverance]] and [[His King and His Anointed - Hannah's Song and David's]]. Source: stored WEB 2 Samuel 22:44–51; 7:12–16; 1 Samuel 2:10.
 
+### *One who rules over men righteously* — 2 Samuel 23:3–5
+
+David's last words define a good king: *One who rules over men righteously, who rules in the fear of God, shall be as the
+light of the morning, when the sun rises* (23:3–4). They do not say the ruler is David; 23:5 applies the picture to his
+house, *Isn't my house so with God?*, a clause that can also be read *For my house is not so with God*. The ruler's
+*righteous* (*ṣaddîq*) returns in Jeremiah's *righteous Branch* for David (Jeremiah 23:5, WEB checked). See
+[[David's Last Words]], [[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]], and
+[[The Fear of God in the Ruler - Genesis 20.11, 2 Samuel 23.3, and Nehemiah 5.15]]. Source: stored WEB 2 Samuel 23:3–5.
+Jeremiah 23:5 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–51; *the head of the nations*; *his king … his anointed … to David and to his offspring*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17, 22; *Don't go out with us to battle any more*; *the lamp of Israel*; *by the hand of David*.
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; *lifted up his hand against the king*; the second list of

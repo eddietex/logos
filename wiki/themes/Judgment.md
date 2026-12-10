@@ -1300,6 +1300,13 @@ breach of an oath sworn generations earlier (Joshua 9:19–20, *lest wrath be on
 [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]. Source: stored WEB Joshua 9:19–20; 2 Samuel
 21:1–2.
 
+### *As thorns to be thrust away* — 2 Samuel 23:6–7
+
+David's last words end on the ungodly, *bəliyyaʿal*: *as thorns to be thrust away, because they can't be taken with the
+hand*; the one who handles them *must be armed with iron and the staff of a spear*, and *They will be utterly burned with
+fire in their place* (23:6–7). *The staff of a spear* was last Goliath's (1 Samuel 17:7; 2 Samuel 21:19). See
+[[David's Last Words]]. Source: stored WEB 1 Samuel 17:7; 2 Samuel 21:19; 23:6–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1756,6 +1763,7 @@ breach of an oath sworn generations earlier (Joshua 9:19–20, *lest wrath be on
 - [[Samuel's Farewell Address]] — 1 Samuel 12:7, 17; the lawsuit and the sign.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the sentence carried out, with no verdict spoken in the chapter.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1; famine *for Saul, and for his bloody house*.
+- [[David's Last Words]] — 2 Samuel 23:6–7; the ungodly *as thorns to be thrust away*, *utterly burned with fire*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

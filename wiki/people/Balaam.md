@@ -72,6 +72,16 @@ consults Yahweh twice and asserts that even a house full of wealth cannot author
 the divine word (8–20). The narrator reports the rewards brought by the first delegation but does
 not yet say that Balaam accepted payment.
 
+### *The man whose eyes are open says* — a formula used again by David
+
+The double formula of Balaam's last two oracles, *Balaam the son of Beor says, the man whose eyes are open says* (*nəʾum
+bilʿām bənô ḇəʿōr ûnəʾum haggeḇer*, Numbers 24:3, 15), is used once more in the files checked, by David: *David the son of
+Jesse says, the man who was raised on high says* (2 Samuel 23:1, WLC). Both openings are tied to the Spirit (Numbers 24:2;
+2 Samuel 23:2), and both oracles look to a ruler — *a scepter will rise out of Israel* (Numbers 24:17), *One who rules over
+men righteously* (2 Samuel 23:3). See [[David's Last Words]] and
+[[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]]. Source: stored WEB Numbers 24:2–3,
+15–17; 2 Samuel 23:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Numbers 31:8, 16 — killed with the sword among Midian; named by Moses as the source of the counsel at Peor. [[The War Against Midian]]
@@ -96,6 +106,7 @@ not yet say that Balaam accepted payment.
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:4–5; hired against Israel, the curse turned to
   blessing.
 - [[Let Me Die - Balaam's Wish and Samson's]] — *Let me die the death of the righteous* (Numbers 23:10) beside Samson's *Let me die with the Philistines* (Judges 16:30).
+- [[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]] — *the man … says* (Numbers 24:3, 15), used again by David (2 Samuel 23:1).
 
 ## Related people
 

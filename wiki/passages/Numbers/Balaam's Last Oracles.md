@@ -102,6 +102,8 @@ destruction. Balaam and Balak part company (24:15–25).
 - [[Falling Down Under the Spirit - Balaam and Saul at Naioth]] — 24:2, 4, 10, 16; the same Spirit clause on Saul's messengers and Saul (1 Samuel 19:20, 23), three times, and *falling down*.
 - [[David's Victories and Officials]] (2 Samuel 8:2, 14) — Moab struck and Edom garrisoned in one chapter; see
   [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]]
+- [[David's Last Words]] (2 Samuel 23:1–3) — *David the son of Jesse says, the man who was raised on high says*, the
+  formula of 24:3, 15; see [[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]]
 
 ## Notes
 

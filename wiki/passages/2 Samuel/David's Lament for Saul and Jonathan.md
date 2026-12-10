@@ -153,7 +153,7 @@ fears the singing of the Philistine women, and calls the women of Israel to weep
   [[You Shall Not Go Empty-Handed - The Plunder of Egypt]].
 - ***Lovely and pleasant.*** *Hanneʾĕhāḇîm wəhannəʿîmim* (1:23, WLC). *ʾĀhaḇ* is the verb of Saul's love for David
   (1 Samuel 16:21) and Jonathan's (18:1, 3; 20:17). *Nāʿîm*, *pleasant*, occurs otherwise in the files checked only in
-  David's last words, *the sweet psalmist of Israel* (2 Samuel 23:1, stored WEB; not yet ingested).
+  David's last words, *the sweet psalmist of Israel* (2 Samuel 23:1, stored WEB; [[David's Last Words]]).
 - ***Not divided.*** *Lōʾ nip̄rāḏû* (1:23, WLC), *pāraḏ*, the verb of Abram and Lot, who *separated themselves the one
   from the other* (Genesis 13:11), and of Ruth's oath, *if anything but death parts you and me* (Ruth 1:17, *yap̄rîḏ*).
   Jonathan had taken David's side against his father's (1 Samuel 19:1–7; 20:30–34) and died at his father's side.

@@ -192,6 +192,7 @@ the connection page.
 - Joshua 8:18, 26; 1 Samuel 17:45 — the javelin, *kîḏôn*
 - Leviticus 11:9–12; Deuteronomy 14:9–10 — *qaśqeśeṯ*, *scales*
 - 1 Samuel 21:9 — Goliath's sword at Nob, *in the valley of Elah* — [[David at Nob]]
+- [[David's Last Words]] (2 Samuel 23:7) — *armed with iron and the staff of a spear*, *ʿēṣ ḥănîṯ*, the phrase of 17:7
 
 ## Notes
 

@@ -505,7 +505,17 @@ merciful … With the crooked you will show yourself shrewd* (22:26–27). See [
 [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 2 Samuel 22:1, 21–27; 1 Samuel 26:23;
 2 Samuel 11:27; 12:9, 13. 1 Kings 15:5 at bible-api.com, 2026-12-09.
 
+### *Rules over men righteously* — 2 Samuel 23:3
+
+After the song's *according to my righteousness* (22:21, 25), the last words put righteousness in the ruler rather than
+the speaker: *One who rules over men righteously* (*mōšēl bāʾāḏām ṣaddîq*, 23:3), with *the fear of God*. Jeremiah's
+Branch for David is *righteous* and *of righteousness*, and *will execute justice and righteousness in the land*
+(Jeremiah 23:5; 33:15, WEB checked). See [[David's Last Words]] and
+[[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source: stored WEB 2 Samuel 22:21, 25;
+23:3. Jeremiah 23:5; 33:15 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Last Words]] — 2 Samuel 23:3; *One who rules over men righteously*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–27; *according to my righteousness*; the claim against 11–12 recorded, not reconciled.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:28; *What right* (*ṣəḏāqâ*) *therefore have I yet?*
 - [[Absalom's Conspiracy]] — 2 Samuel 15:4; *wəhiṣdaqtîw*, *I would do him justice*, promised to every plaintiff.

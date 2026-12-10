@@ -32891,3 +32891,72 @@ the WLC (OpenScriptures morphhb), `2Sam` 22 and `Ps` 18 compared verse by verse,
 `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and
 `Zeph` for occurrence claims, which cover those files only. Recalled, not checked, and marked so on the pages: the
 concentric arrangement of chapters 21–24; Romans 15:9 following the Greek; Hebrews 2:13 and 22:3; 1 Kings 8:13.
+
+## [2026-12-09] ingest | 2 Samuel 23.1-7 — David's Last Words
+
+Unattended run (`/ingest auto`). *Now these are the last words of David. David the son of Jesse says, the man who was
+raised on high says, the anointed of the God of Jacob, the sweet psalmist of Israel*: *Yahweh's Spirit spoke by me. His
+word was on my tongue*; *the God of Israel said, the Rock of Israel spoke to me*, *One who rules over men righteously, who
+rules in the fear of God, shall be as the light of the morning, when the sun rises … through clear shining after rain*.
+*Isn't my house so with God? Yet he has made with me an everlasting covenant, ordered in all things, and sure … although
+he doesn't make it grow*; the ungodly are *thorns to be thrust away*, handled with *iron and the staff of a spear*, and
+*utterly burned with fire in their place*. New passage [[David's Last Words]]; new connections
+[[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]] (verbal parallel),
+[[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]] (verbal parallel),
+[[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]] (thread),
+[[The Fear of God in the Ruler - Genesis 20.11, 2 Samuel 23.3, and Nehemiah 5.15]] (verbal parallel), and
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]] (thread). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes, key people); people [[David]] and [[Jesse]] (new sections,
+timeline, appearances), [[God]] (timeline and appearances), [[Jacob]] (appearances), [[Balaam]] and [[Agur]] (new short
+sections on the shared formula, appearances); themes [[Prophecy and Vision]], [[The Spirit of God]],
+[[Language and Speech]], [[The Names of God]], [[Kingship and Empire]], [[Righteousness]], [[The Fear of God]],
+[[Light and Darkness]], [[Covenant]], [[Hope]], [[Judgment]], and [[Praise and Song]] (new sections and key passages);
+connections [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]], and
+[[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]] (forward markers replaced; *now ingested* sections),
+[[The Spirit Rushed on Him - Samson, Saul, and David]], [[His King and His Anointed - Hannah's Song and David's]], and
+[[The Vineyard Gone to Thorns - Proverbs 24.30-34, Genesis 3.18, and Isaiah 5.1-7]] (short new sections). Forward
+markers to 23:1–7 replaced with the passage link in [[David's Song of Deliverance]] (two),
+[[Yahweh's Covenant with David]] (two), [[David's Prayer Before Yahweh]],
+[[David's Lament for Saul and Jonathan]], and [[David Plays the Harp for Saul]]; cross-references added to
+[[Balaam's Last Oracles]], [[The Words of Agur]], [[Abraham and Abimelech]], [[Samuel Anoints David]],
+[[Goliath Defies Israel]], and [[The Song of Moses]]. Indexes: [[books/index|Books]] (41 / 43), four people rows,
+twelve theme rows, five new connection rows and six revised, and [[index|Wiki Index]] counts (574 passages, 1142
+connections).
+
+Judgment calls: the boundary 23:1–7 stands as planned; *Now these are the last words of David* opens the unit and 23:8
+opens the list of mighty men. Title as planned; no other book has a passage by that name, and 1 Kings 2:1–9 should take a
+different title when ingested. No new person or place pages: *Israel* (23:1, 3) is treated as the people, and the
+unnamed *ruler* of 23:3 is not given a page, since the text does not identify him. Balaam and Agur get short sections and
+appearance lines for the shared formula, though neither appears in the passage; their index rows are unchanged. The
+*nəʾum* formula is filed as a verbal parallel, not an allusion: the full pattern occurs only at Numbers 24:3, 15 and
+2 Samuel 23:1 (WLC), and the shared subject (a ruler; the Spirit) is recorded without asserting dependence. The New
+Testament texts on David speaking by the Spirit (Matthew 22:43; Mark 12:36; Acts 1:16; 2:30; 4:25) are filed as a thread,
+not as quotations, because none cites 23:2. The *ṣāmaḥ* connection links Psalm 132:17 and Jeremiah 23:5; 33:15 by the
+Hiphil and *ṣemaḥ* only; no reading of 23:5 as messianic is asserted. The *last words* connection records 2 Samuel 23:1,
+1 Kings 2:1–10, and 1 Chronicles 23:27 side by side and does not decide what *last* means. Lexical links recorded with no
+allusion claimed: *ben-yišay* in David's own mouth only at 23:1; *nāʿîm* in Samuel only 1:23 and 23:1; *rûaḥ YHWH* with
+David only 1 Samuel 16:13 and 23:2; *millâ* outside Job, Psalms, Proverbs only here; *ṣûr yiśrāʾēl* only here and Isaiah
+30:29; *yirʾaṯ ʾĕlōhîm* only Genesis 20:11, here, and Nehemiah 5:15; *māṭār* with *deše* only here and Deuteronomy 32:2;
+Judges 5:31's sunrise; *bərîṯ ʿôlām* across Genesis 9 and 17, Exodus 31:16, Leviticus 24:8, Isaiah 55:3; *ʿāraḵ* with
+Numbers 23:4, Leviticus 24:8, and Psalm 132:17; *qôṣ* with the Hiphil of *ṣāmaḥ* only at Genesis 3:18 (a verse apart here);
+*ʿēṣ ḥănîṯ* only of Goliath's spear (1 Samuel 17:7 qere; 2 Samuel 21:19; 1 Chronicles 20:5) and here; *bašāḇeṯ* (23:7)
+beside *yōšēḇ baššeḇeṯ* (23:8). Corrected while drafting: the Numbers 22:38 and Genesis 20:5 quotations fixed to the
+stored WEB; a claim that *məšîaḥ* with a divine name is always *Yahweh's anointed* narrowed to the construct form, since
+*his anointed* also occurs (1 Samuel 2:10; 12:3, 5; 16:6); the *millâ* count stated by verses.
+
+Contradiction between pages: none found. Ambiguities in the text recorded and left open: 23:5's two clauses without a
+question marker (*Isn't my house so with God?* / *For my house is not so*; *although he doesn't make it grow* / *Will he
+not make it grow?*); and *the last words of David* (23:1) beside 1 Kings 2:1–9 and 1 Chronicles 23:27, recorded side by
+side, not as a contradiction. The covenant without condition here, and under *if* at 1 Kings 2:4, is added to the tension
+already recorded on [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+
+Sources: 2 Samuel 23:1–7 from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches. Comparisons from stored
+WEB as cited on the pages (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Judges, 1 and 2 Samuel, Proverbs). Matthew
+22:41–45; Mark 12:35–37; Acts 1:16; 2:29–31; 4:24–25; 13:34; 2 Peter 1:20–21; Psalm 72:20; 132:11–18; Jeremiah 23:5–6;
+33:14–17; Isaiah 55:3; 1 Kings 2:1–4, 10; 1 Chronicles 23:27; 29:29; Nehemiah 5:15; and Micah 5:2 checked at
+bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`
+through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`,
+`Mic`, `Nah`, and `Zeph` for occurrence claims, which cover those files only. Recalled, not checked, and marked so on the
+pages: the rendering *the favorite of the Strong One of Israel*; the concentric arrangement of chapters 21–24; 1 Kings
+2:5–9.
