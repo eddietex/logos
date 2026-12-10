@@ -12,6 +12,7 @@ tags: [connection]
   Israel*.
 - [[David's Victories and Officials]] — 2 Samuel 8:15; *David executed justice and righteousness for all his people*.
 - 1 Kings 10:9; 2 Chronicles 9:8 *(not yet ingested)* — the queen of Sheba to Solomon (WEB checked).
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:28; *the wisdom of God was in him, to do justice* (*laʿăśôṯ mišpāṭ*, without *ṣədāqâ*).
 - Jeremiah 22:3, 15; 23:5; 33:15 *(not yet ingested)* — the charge to Judah's kings and the righteous Branch (WEB checked
   for 22:3 and 23:5).
 - 1 Chronicles 18:14 *(not yet ingested)* — the parallel to 2 Samuel 8:15.
@@ -62,3 +63,11 @@ nor denies that David's court had failed; the pericope shows what the pair sound
 - **It ties David to Abraham.** The way of Yahweh taught to Abraham's household is what David is said to do for his
   people.
 - **It looks forward to the Branch.** Jeremiah's promise uses David's verse for David's descendant.
+
+### *To do justice* — 1 Kings 3:28
+
+Half the pair, at the close of Solomon's first judgment: *they saw that the wisdom of God was in him, to do justice* —
+*laʿăśôṯ mišpāṭ*. The infinitive phrase is in the WLC in five verses: 1 Kings 3:28; 8:59; 10:9; 2 Chronicles 9:8; and
+Proverbs 21:7. At 10:9 the queen of Sheba will complete it, *to do justice and righteousness*; at 3:28 the people say
+only *justice*, and say it of a single case. See [[Solomon Judges Between Two Mothers]]. Source: stored WEB 1 Kings 3:28; 8:59; 10:9. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-10.

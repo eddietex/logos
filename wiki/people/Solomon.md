@@ -422,6 +422,22 @@ to the ark in Jerusalem, sacrifices, and feasts his servants (3:15). Until now h
 [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB 1 Kings 2:6, 9; 3:1–15.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *She is his mother* — 1 Kings 3:16–28
+
+The first case. *Two women who were prostitutes* bring him one living son and one dead, and *no stranger* was in the
+house to witness which was whose (3:16–18). His first words in the case are a summary — both claims repeated back exactly,
+in their crossed order (3:23) — and then two orders without explanation, *Get me a sword* and *Divide the living child in
+two* (3:24–25). The sword was the instrument of the settlement just finished: Adonijah had begged him to swear *that he
+will not kill his servant with the sword* (1:51), and three men had died at his word (2:25, 34, 46). This sword is not
+used. The true mother gives up her claim to keep the child alive, and his verdict repeats her own words, turning her
+*ʾal* of entreaty into the *lōʾ* of command, and adds *She is his mother* (3:26–27). *All Israel … feared the king; for
+they saw that the wisdom of God was in him, to do justice* (3:28): the gift of 3:12 named in use, and the second time
+the book has said someone *feared* Solomon (*yārēʾ mippənê*; Adonijah, 1:50). Whether he meant the order as a test from
+the start, the text does not say; the verdict follows the answers. See [[Solomon Judges Between Two Mothers]],
+[[Two Mothers (of Solomon's time)]], [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]], and
+[[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]. Source: stored WEB 1 Kings 1:50–51; 2:25, 34, 46; 3:16–28.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -458,6 +474,9 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - Allies with Pharaoh by marriage; sacrifices at Gibeon; asked in a dream what he wants, asks for *an understanding
   heart to judge your people*, and is given wisdom, riches, and honor, with long life on a condition — 1 Kings 3:1–15,
   [[Solomon Asks for Wisdom]].
+- Hears the case of two prostitutes and one living child; orders the child divided, and gives him to the woman who would
+  rather lose him than see him killed; *all Israel … saw that the wisdom of God was in him* — 1 Kings 3:16–28,
+  [[Solomon Judges Between Two Mothers]].
 
 ## Appears in
 
@@ -543,6 +562,9 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]]
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
 - [[Awoke, and Behold, a Dream - Pharaoh in Genesis 40-41 and Solomon in 1 Kings 3]]
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; *Get me a sword*; *Divide the living child in two*; *She is
+  his mother*; *the wisdom of God was in him, to do justice*.
+- [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]
 
 ## Related people
 
@@ -566,6 +588,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Shimei (son of Gera)]] — whom he confines to Jerusalem and has killed (1 Kings 2:36–46)
 - [[Pharaoh (of Solomon's time)]] — *Pharaoh king of Egypt*, his father-in-law by alliance (1 Kings 3:1)
 - [[Pharaoh's Daughter (of Solomon's time)]] — his Egyptian wife (1 Kings 3:1)
+- [[Two Mothers (of Solomon's time)]] — the two women whose case he judged (1 Kings 3:16–27)
 
 ## Themes associated
 
@@ -577,4 +600,5 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Folly]] — the warning case of his old age (1 Kings 11:4)
 - [[Idolatry]] — his heart turned *"after other gods"*
 - [[Prayer]] — the answer to *Ask*, at Gibeon (1 Kings 3:6–9)
-- [[Judgment]] — *an understanding heart to judge your people* (1 Kings 3:9)
+- [[Judgment]] — *an understanding heart to judge your people* (1 Kings 3:9); *the judgment which the king had judged*
+  (3:28)

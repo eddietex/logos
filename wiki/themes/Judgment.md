@@ -1333,6 +1333,20 @@ of yours?* (3:9), and God names the request *understanding to discern justice*, 
 [[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
 Deuteronomy 1:16; 1 Kings 3:9–11.
 
+### *The judgment which the king had judged* — 1 Kings 3:16–28
+
+The first royal judgment of Solomon's reign is a case the law could not settle. *There was no stranger with us in the
+house* (3:18): no witness, where Deuteronomy would not establish a matter on fewer than two (19:15), and two claimants
+saying the same sentence crossed (3:22). The king restates both claims before he rules (3:23) — the *hearing heart* of
+3:9 in practice — and then orders the living child divided, as the law divided the live bull and the dead between two
+owners (Exodus 21:35). The verdict comes from the answers, not from evidence: *Give her the living child … She is his
+mother* (3:27). *All Israel heard of the judgment which the king had judged* — *hammišpāṭ ʾăšer šāp̄aṭ* — *for they saw
+that the wisdom of God was in him, to do justice* (*laʿăśôṯ mišpāṭ*, 3:28), the phrase the Queen of Sheba will use for
+what Yahweh made him king for (10:9). See [[Solomon Judges Between Two Mothers]],
+[[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]], and
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB Exodus 21:35;
+Deuteronomy 19:15; 1 Kings 3:9, 16–28; 10:9. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1794,6 +1808,7 @@ Deuteronomy 1:16; 1 Kings 3:9–11.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35; *worthy of death*; the word on Eli's house; *Yahweh will
   return his blood on his own head*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:9–11; *an understanding heart to judge your people*.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; a case without a witness; *the judgment which the king had judged*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

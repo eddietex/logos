@@ -5140,6 +5140,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   wickedness on your own head*; *before Yahweh forever*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:5–14; *Yahweh appeared to Solomon in a dream by night*; *Ask for what I should
   give you*; *I have given you a wise and understanding heart*; *If you will walk in my ways*.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:28; not an actor in the scene; *they saw that the wisdom of God was
+  in him, to do justice*.
 
 ## Related people
 

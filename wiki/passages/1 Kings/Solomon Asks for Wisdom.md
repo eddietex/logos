@@ -193,7 +193,7 @@ there was not yet a house*) and Gibeon was legitimate while the Tent stood there
 *only* of 3:3 is the first crack the book will widen in chapter 11. Nor does the text say that Solomon's sacrifice moved
 God to appear; the *dream by night* simply follows the offerings. The gift is not yet shown in use. The next pericope,
 the two mothers, is the first test of *a hearing heart to judge*, and *all Israel … saw that the wisdom of God was in
-him, to do justice* (3:28, stored WEB; not yet ingested).
+him, to do justice* (3:28); see [[Solomon Judges Between Two Mothers]].
 
 ## Key verses
 
@@ -294,8 +294,9 @@ him, to do justice* (3:28, stored WEB; not yet ingested).
 - [[Dust, Stars, and Sand - The Offspring Promises]]
 - [[Asked of Yahweh - Samuel's Name and Saul's]]
 - [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
-- 1 Kings 3:16–28; 6:1; 7:1–12; 9:2–9, 15, 24; 11:1, 9, 42 *(not yet ingested; stored WEB)* — the two mothers; the
-  temple, the palace, and the wall; the second appearance; Pharaoh's daughter's house; the foreign wives
+- [[Solomon Judges Between Two Mothers]] (1 Kings 3:16–28) — the next pericope; the gift in use
+- 1 Kings 6:1; 7:1–12; 9:2–9, 15, 24; 11:1, 9, 42 *(not yet ingested; stored WEB)* — the temple, the palace, and the
+  wall; the second appearance; Pharaoh's daughter's house; the foreign wives
 - 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; 23:25; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
 
 ## Notes

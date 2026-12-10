@@ -54,7 +54,8 @@ participle names Shebna's office, *this treasurer* (*hassōḵēn*), in Isaiah 2
 attendant or steward as much as a nurse; the WEB's *cherish* is one reading of it. *Lie in your bosom* (*šāḵəḇâ
 ḇəḥêqeḵā*) is the phrase of Nathan's parable, where the poor man's lamb *lay in his bosom, and was like a daughter to
 him* (2 Samuel 12:3), and Yahweh had given David *your master's wives into your bosom* (12:8). In the files checked,
-*ḥêq* with *šāḵaḇ* is otherwise used of the dead child laid in a mother's bosom (1 Kings 3:20), of Elijah taking the
+*ḥêq* with *šāḵaḇ* is otherwise used of the dead child laid in a mother's bosom (1 Kings 3:20; see
+[[Solomon Judges Between Two Mothers]]), of Elijah taking the
 widow's son *out of her bosom* and laying him on his own bed (17:19), and of *the woman lying in your embrace* (Micah
 7:5, WEB checked).
 

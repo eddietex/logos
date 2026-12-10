@@ -93,3 +93,12 @@ slandered your servant* (19:26–27). The narrator adds that he had not washed *
 No witness is called, and the king does not decide between them; he divides the land (19:29). The case shows the
 situation the rule was made for, one word against another, settled by neither. See [[Shimei and Mephibosheth Meet the King]] and
 [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 3:16–28 — no witness at all
+
+The first case Solomon judges has fewer than the one witness Deuteronomy 19:15 refuses to rely on: *There was no stranger
+with us in the house, just us two in the house* (1 Kings 3:18). Each woman is the only witness to her own claim and the
+accuser of the other, and they say the same sentence crossed (3:22). The king does not supply a witness; he orders the
+child divided, and the claimants' answers stand in for testimony (3:24–27). Where David divided Ziba's and
+Mephibosheth's land and left it there (2 Samuel 19:29), Solomon's division is never carried out. See [[Solomon Judges Between Two Mothers]]. Source:
+stored WEB Deuteronomy 19:15; 2 Samuel 19:29; 1 Kings 3:16–28.

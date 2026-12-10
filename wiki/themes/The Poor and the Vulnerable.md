@@ -646,6 +646,14 @@ with sustenance*, and *shut up to the day of their death, living in widowhood* (
 narrative and said nothing; their lives are decided by what two men did. See [[Sheba's Revolt]] and
 [[David's Ten Concubines]]. Source: stored WEB 2 Samuel 15:16; 16:22; 20:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Two women who were prostitutes* — 1 Kings 3:16–18
+
+The first case of Solomon's reign is brought by two women with no protector: prostitutes, living together, with *no
+stranger with us in the house* (3:18) — no husband, no kinsman, and no witness named — and one of them with a dead child.
+The text does not comment on their trade and does not explain it; it lets them stand *before the king* (3:16) and has
+the king hear them through. The judgment that follows is the one *all Israel heard* (3:28). See [[Solomon Judges Between Two Mothers]] and
+[[Two Mothers (of Solomon's time)]]. Source: stored WEB 1 Kings 3:16–28.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -770,6 +778,7 @@ narrative and said nothing; their lives are decided by what two men did. See [[S
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:15–20; the fugitive protected, the brother lent to freely.
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:6–22; the mill, the pledge, the wage, the widow's garment, and the gleanings.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:12–13; the third-year tithe given so the four *"eat within your gates, and be filled"*, and declared before Yahweh.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–18; two prostitutes, no witness, heard by the king.
 
 ## Related themes
 

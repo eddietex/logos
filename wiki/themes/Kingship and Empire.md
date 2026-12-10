@@ -1339,6 +1339,16 @@ that *there will not be any among the kings like you for all your days* (3:13). 
 [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB 1 Samuel 8:5; 1 Kings
 3:1–14.
 
+### *They feared the king* — 1 Kings 3:16–28
+
+The king as judge of last resort for the least protected: two prostitutes with no witness come *to the king, and stood
+before him* (3:16), and his ruling becomes the nation's news — *All Israel heard of the judgment which the king had
+judged; and they feared the king* (3:28). *Yārēʾ mippənê* with Solomon as object is used twice in the book: Adonijah at
+the altar, afraid of the sword (1:50), and all Israel here, after a sword brought and not used. The king's authority is
+the same; its ground has changed from the settlement of chapter 2 to *the wisdom of God … to do justice*. See
+[[Solomon Judges Between Two Mothers]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source: stored WEB 1 Kings 1:50;
+3:16–28. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1662,6 +1672,7 @@ that *there will not be any among the kings like you for all your days* (3:13). 
   was established in the hand of Solomon*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1–14; the alliance with Pharaoh; *you have made your servant king*; *not … any
   among the kings like you*.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; the king hears the case of two prostitutes; *they feared the king*.
 
 ## Related themes
 

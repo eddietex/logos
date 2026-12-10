@@ -69,3 +69,12 @@ I yet that I should cry any more to the king?* (19:28). The woman of Tekoa used 
 discern good and bad* (14:17); Mephibosheth uses it to leave the case with him. The king's ruling, *you and Ziba divide
 the land* (19:29), does not say which of them he believed. See [[Shimei and Mephibosheth Meet the King]] and
 [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### *The wisdom of God* — 1 Kings 3:28
+
+The woman of Tekoa called David *wise, according to the wisdom of an angel of God* (*kəḥoḵmaṯ malʾaḵ hāʾĕlōhîm*,
+2 Samuel 14:20) — a petitioner's compliment, after a case she had invented. After Solomon's first real case, the narrator
+reports what all Israel saw: *the wisdom of God was in him, to do justice* (*ḥoḵmaṯ ʾĕlōhîm*, 1 Kings 3:28), without
+*angel* and without *as*. The phrase is only there in Hebrew. The wiki records the step from the courtier's simile to the
+narrator's statement and does not claim the second answers the first. See [[Solomon Judges Between Two Mothers]]. Source: stored WEB 2 Samuel 14:20;
+1 Kings 3:28. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

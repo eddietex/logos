@@ -14,6 +14,8 @@ tags: [connection]
 - **2 Kings 6:26–30** *(not yet ingested)* — *a woman cried to him, saying, "Help, my lord, O king!" … The king said to
   her, "What is your problem?"*; her story of two sons and a bargain; *he tore his clothes*. WEB checked; *hôšîʿâ
   ʾăḏōnî hammeleḵ … mah-lāḵ* (WLC).
+- [[Solomon Judges Between Two Mothers]] — **1 Kings 3:16–17, 26** — *two women who were prostitutes came to the king, and stood before him. The one
+  woman said, "Oh, my lord …"* Stored WEB; *bî ʾăḏōnî* (WLC), not *hôšîʿâ*.
 - **Psalm 20:9** (20:10 WLC) *(not yet ingested)* — *yhwh hôšîʿâ hammeleḵ*, *Yahweh, save the king*; the WEB divides it
   *Save, Yahweh! Let the King answer us*. WEB checked.
 
@@ -48,3 +50,22 @@ king. See [[David]], [[The Woman of Tekoa]], [[Kingship and Empire]], and [[The 
 Sources: stored WEB Genesis 21:17; Joshua 15:18; 2 Samuel 14:3–5. WEB 1 Kings 1:16; 2 Kings 6:26–30; Psalm 20:9 checked
 at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover
 the files checked only. 1 Kings 1:11–30 from stored WEB (`raw/bible/1 Kings.md`), 2026-12-10.
+
+### 1 Kings 3:16–28 — the two mothers before Solomon
+
+A fourth woman's case before a king, and the closest in shape to 2 Kings 6: two mothers, two sons, one son dead, and
+the living one in dispute. The women of 1 Kings 3 do not cry *hôšîʿâ*, and Solomon does not ask *mah-lāḵ*; they open
+with *bî ʾăḏōnî*, *Oh, my lord* (3:17, 26), the petitioner's *please* that Hannah used to Eli (1 Samuel 1:26). The two
+royal cases are mirror images:
+
+| | 1 Kings 3:16–28 | 2 Kings 6:26–30 |
+|---|---|---|
+| The dead son | died in the night, *because she lay on it* (3:19) | boiled and eaten by agreement (6:29) |
+| The living son | claimed by both mothers | *hidden* by his mother (6:29) |
+| What is asked | the living child | the other's son, to eat |
+| The king | orders a sword, and rules | *If Yahweh doesn't help you, where could I get help for you?*; tears his clothes |
+
+In 1 Kings 3, the mother who would give up her son to keep him alive is the mother; in 2 Kings 6, a mother who hid her
+son to keep him alive is accused for it. Kings does not draw the comparison. See [[Solomon Judges Between Two Mothers]] and
+[[Two Mothers (of Solomon's time)]]. Source: stored WEB 1 Samuel 1:26; 1 Kings 3:16–28. WEB 2 Kings 6:26–30 checked at
+bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

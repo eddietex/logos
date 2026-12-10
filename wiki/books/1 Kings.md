@@ -175,6 +175,19 @@ Pharaoh's words at Genesis 41:7 — and he goes to the ark in Jerusalem and *mad
 words at Genesis 40:20 (3:15); see
 [[Awoke, and Behold, a Dream - Pharaoh in Genesis 40-41 and Solomon in 1 Kings 3]].
 
+[[Solomon Judges Between Two Mothers]] (3:16–28) is the gift in use, and the first case the new king is shown to hear.
+*Two women who were prostitutes came to the king* — [[Two Mothers (of Solomon's time)]], unnamed — with one living son and
+one dead between them, and *no stranger with us in the house, just us two* (3:16–18): no witness, and each the other's
+accuser, in the same sentence crossed, *the living one is my son, and the dead one is your son* (3:22). The king repeats
+both claims back exactly (3:23), then: *Get me a sword … Divide the living child in two* (3:24–25). The true mother, *for
+her heart yearned over her son* — *niḵmərû raḥămeyhā*, Joseph's words over Benjamin (Genesis 43:30) and in the WLC no
+one else's — gives up her claim, *give her the living child, and in no way kill him!*; the other says *Divide him*
+(3:26). The verdict repeats the mother's own words and adds three of the king's, *She is his mother* (3:27). *All Israel
+… feared the king; for they saw that the wisdom of God was in him, to do justice* (3:28) — the fear the book has used once
+before of Solomon, Adonijah's at the altar (1:50). See [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]],
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]], and
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -202,7 +215,7 @@ merge, or reorder them freely.
 - [x] [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35
 - [x] [[The Death of Shimei]] — 1 Kings 2:36–46
 - [x] [[Solomon Asks for Wisdom]] — 1 Kings 3:1–15
-- [ ] Solomon Judges Between Two Mothers — 1 Kings 3:16–28
+- [x] [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28
 - [ ] Solomon's Officials and Provisions — 1 Kings 4:1–28
 - [ ] Solomon's Wisdom — 1 Kings 4:29–34
 - [ ] Solomon's Treaty with Hiram — 1 Kings 5:1–18
@@ -302,6 +315,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Sacrifice and Offering]] and [[The Dwelling of God]] — the high places; *not yet a house built for Yahweh's name*;
   before the ark (3:2–4, 15)
 - [[Marriage]] — *Solomon made an alliance with Pharaoh … and took Pharaoh's daughter* (3:1)
+- [[Wisdom]] and [[Judgment]] — *the judgment which the king had judged*; *the wisdom of God was in him, to do justice*
+  (3:28)
+- [[Compassion and Mercy]] and [[Life and Death]] — *her heart yearned over her son … in no way kill him!* (3:26)
+- [[Deception]] and [[The Poor and the Vulnerable]] — two prostitutes, a child exchanged at midnight, and no witness
+  (3:16–22)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -348,6 +366,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Solomon]] — *Solomon loved Yahweh*; asks for *an understanding heart*; given wisdom, riches, and honor (3:1–15)
 - [[God]] — *Ask for what I should give you*; *If you will walk in my ways* (3:5–14)
 - [[David]] — *he walked before you in truth*; *as your father David walked* (3:6, 14)
+- [[Two Mothers (of Solomon's time)]] — *two women who were prostitutes*; one gives up the living child to save him
+  (3:16–27)
+- [[Solomon]] — *Get me a sword*; *She is his mother*; *the wisdom of God was in him* (3:16–28)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)

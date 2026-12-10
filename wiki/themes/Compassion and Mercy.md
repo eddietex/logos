@@ -536,6 +536,21 @@ loyalty, and it is partial — he loses his office. The same chapter gives Joab 
 [[Abiathar Banished and Joab Killed]] and [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored
 WEB 1 Kings 2:26–34.
 
+### *Her heart yearned over her son* — 1 Kings 3:26
+
+The idiom of Genesis 43:30 again, now ingested in its second place. *Kî-niḵmərû raḥămeyhā ʿal-bənāh* — *for her
+compassions grew warm over her son*: the narrator's reason for the true mother's plea, *Oh, my lord, give her the living
+child, and in no way kill him!* Compassion here costs the one who feels it her claim; she would rather the child be
+another woman's than dead. The other woman's answer, *He shall be neither mine nor yours. Divide him*, is the absence of
+it, and the king rules on the difference (3:26–27).
+
+**Contradiction flagged.** *The idiom elsewhere*, above, says the two verses are *the same situation* — *a person who
+must conceal what they feel in order to save the one they feel it for*, with *the concealment … what proves the claim*.
+That holds for Joseph (43:30–31), not for the mother: 1 Kings 3:26 gives her yearning as the reason she *spoke to the
+king*, and what proves her claim is that she gives it up, aloud. The earlier sentence is left standing with this flag;
+the text of 3:26 is the evidence. See [[Solomon Judges Between Two Mothers]] and [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]. Source:
+stored WEB Genesis 43:30–31; 1 Kings 3:26–27. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -694,6 +709,7 @@ WEB 1 Kings 2:26–34.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:7; *the king spared Mephibosheth*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:14, 16; *for his mercies are great*; *Yahweh relented*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *I will not at this time put you to death*.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:26; *her heart yearned over her son*; she gives up the child to keep him alive.
 
 ## Related themes
 

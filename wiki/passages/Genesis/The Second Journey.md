@@ -389,7 +389,9 @@ mother** — and the reason the next verse happens.
 ***"His heart yearned"*** — ***nikmərû raḥămāyw***, **literally *his compassions grew hot*.** The
 idiom is rare and physical; **its only other use of a human being in Scripture is 1 Kings 3:26, of
 the true mother before Solomon, when she would rather lose the child than see it cut.** **Both are
-about a person who must hide what they feel in order to save the one they feel it for.**
+about a person who must hide what they feel in order to save the one they feel it for.** *(Flagged 2026-12-10: true of
+Joseph, not of the mother, who speaks her plea aloud and proves her claim by giving it up; see
+[[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]].)*
 
 **And it is Jacob's word.** *Raḥămîm* at 43:14, *raḥămāyw* at 43:30 — **the petition and the thing
 itself, sixteen verses apart, with a border between them.** [[Providence]] in this book is usually

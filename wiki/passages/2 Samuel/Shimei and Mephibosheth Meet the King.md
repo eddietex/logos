@@ -145,7 +145,8 @@ David neither confirms nor withdraws the grant to Ziba; he splits it. Mephiboshe
 passage: *Yes, let him take all, because my lord the king has come in peace to his own house* (19:30). He also says
 *bəšālôm*, *in peace*, which the narrator said in 19:24. When Solomon orders a disputed child divided between two
 claimants, the one who answers *give her the living child* is the one the king believes (1 Kings 3:25–27). See
-[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]].
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]] and
+[[Solomon Judges Between Two Mothers]].
 
 **Two accounts, still both on the record.** Ziba said Mephibosheth stayed in Jerusalem to wait for *the kingdom of my
 father* (16:3). Mephibosheth says Ziba deceived and slandered him (19:26–27). The narrator adds a detail that supports

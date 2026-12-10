@@ -1237,6 +1237,15 @@ condition: *If you will walk in my ways … then I will lengthen your days* (3:1
 [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB Deuteronomy 17:20;
 1 Kings 3:11, 14.
 
+### *Give her the living child, and definitely do not kill him* — 1 Kings 3:16–28
+
+A case about one dead child and one living. The dead one *died in the night, because she lay on it* (3:19); the living
+one is claimed by both mothers, and the king orders him cut in two (3:25). The words *haḥay*, *the living*, and *hammēṯ*,
+*the dead*, run through the whole scene, crossed in both women's mouths and the king's (3:22–23). The true mother's plea and the king's verdict are the same sentence,
+*give her the living child, and … do not kill him* (*wəhāmēṯ ʾal-/lōʾ təmîṯuhû*), and the child's life is what decides
+the case: the one who would keep him alive at the cost of losing him is his mother (3:26–27). See [[Solomon Judges Between Two Mothers]]. Source:
+stored WEB 1 Kings 3:16–28. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1764,6 +1773,7 @@ condition: *If you will walk in my ways … then I will lengthen your days* (3:1
   him, and killed him*.
 - [[The Death of Shimei]] — 1 Kings 2:37, 42, 46; *you will surely die*; *fell on him, so that he died*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:11, 14; long life not asked, and promised on a condition.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:19–27; the dead child and the living; *in no way kill him*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

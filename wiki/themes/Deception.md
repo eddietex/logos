@@ -672,6 +672,15 @@ kisses of an enemy are profuse* (Proverbs 27:6). See [[Sheba's Revolt]] and
 [[The Kisses of an Enemy - 2 Samuel 20.9, Proverbs 27.6, and Matthew 26.49]]. Source: stored WEB Proverbs 27:6;
 2 Samuel 3:27; 20:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *She arose at midnight, and took my son from beside me* — 1 Kings 3:20
+
+The substituted child. The first woman's account is that the other mother, her own child dead, *took my son from beside
+me, while your servant slept, and laid it in her bosom, and laid her dead child in my bosom* (3:20) — a deception that
+needs no word, only an exchange in the dark, like Jacob in Esau's clothing and Leah given in Rachel's place. The text never
+confirms the account in the narrator's voice; the king's verdict decides which woman is the mother (3:27), and so,
+by implication, which one lied. Her answer to the sword, *He shall be neither mine nor yours* (3:26), is the last thing
+the text gives her to say. See [[Solomon Judges Between Two Mothers]]. Source: stored WEB 1 Kings 3:17–27.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -939,6 +948,7 @@ kisses of an enemy are profuse* (Proverbs 27:6). See [[Sheba's Revolt]] and
 - [[Landmarks, Witnesses, and False Testimony]] — Deuteronomy 19:16–19; the *"unrighteous witness"* who *"testified falsely against his brother"*.
 - [[Jael and Sisera]] — Judges 4:18–20; the host's welcome, and Sisera's scripted *No*.
 - [[Samson's Riddle]] — Judges 14:6, 9, 15–17; the parents not told, and *Entice your husband*.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:20–26; the children exchanged at midnight; *neither mine nor yours*.
 
 ## Related themes
 

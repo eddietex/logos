@@ -20,6 +20,8 @@ tags: [connection]
 - [[Solomon Asks for Wisdom]] — **1 Kings 3:7–12** — *a great people, that can't be numbered … Give your servant therefore
   an understanding heart to judge your people … for who is able to judge this great people of yours? … I have given you
   a wise and understanding heart.* Stored WEB.
+- [[Solomon Judges Between Two Mothers]] — **1 Kings 3:16–28** — the first case heard; *they saw that the wisdom of God was in him, to do justice.*
+  Stored WEB.
 
 ## Analysis
 
@@ -63,3 +65,12 @@ verse counts given above. See [[Judgment]], [[Wisdom]], [[Kingship and Empire]],
 Sources: stored WEB Genesis 41:33, 39; Exodus 18:13–26; Numbers 11:14; Deuteronomy 1:9–17; 4:6; 1 Samuel 8:5, 20;
 Proverbs 8:15; 11:14; 1 Kings 3:7–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10; occurrence claims
 cover those files.
+
+### The first case — 1 Kings 3:16–28
+
+The thread's Deuteronomy verse told the judges to *hear cases between your brothers* (1:16), and Jethro sent *every small
+matter* to them and *every great matter* to Moses — *the hard causes* (Exodus 18:22, 26). Solomon's first recorded case is a hard one by any
+measure: no witness, two claimants, one sentence spoken by both in crossed order (1 Kings 3:18, 22). He hears it out —
+his first words repeat both claims exactly (3:23) — before he rules, which is the *hearing heart* (*lēḇ šōmēaʿ*) of 3:9
+performed. The request *to judge your people* is answered within the chapter: *All Israel heard of the judgment which
+the king had judged* (3:28). See [[Solomon Judges Between Two Mothers]]. Source: stored WEB Exodus 18:22, 26; Deuteronomy 1:16; 1 Kings 3:9, 16–28.

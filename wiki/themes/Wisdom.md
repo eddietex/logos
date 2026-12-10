@@ -972,6 +972,18 @@ with *riches and honor* he did not ask for (3:13) — the pair Proverbs puts in 
 [[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
 Genesis 41:33, 39; Deuteronomy 1:13; 4:6; Proverbs 3:16; 8:18; 1 Kings 3:9–13. Hebrew WLC, 2026-12-10.
 
+### *The wisdom of God was in him* — 1 Kings 3:16–28
+
+The wisdom given at Gibeon, shown once and named by the people who saw it. Solomon hears a case with no witness — two
+women, one living child, each the other's accuser (3:16–22) — repeats both claims exactly (3:23), and orders the child
+cut in two (3:24–25). The order brings out what no evidence could: the woman who would give up the child to keep him
+alive (3:26). *All Israel … saw that the wisdom of God was in him, to do justice* (3:28) — *ḥoḵmaṯ ʾĕlōhîm*, only here
+in Hebrew. The wisdom is what 3:9 asked for, wisdom *to judge*; it works here not by knowing the answer but by making the
+answer show itself. The woman of Tekoa had flattered David as *wise, according to the wisdom of an angel of God*
+(2 Samuel 14:20); the narrator gives Solomon *the wisdom of God* as what all Israel saw. See [[Solomon Judges Between Two Mothers]] and
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. Source: stored WEB 2 Samuel 14:20; 1 Kings 3:9,
+16–28. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1258,6 +1270,7 @@ Genesis 41:33, 39; Deuteronomy 1:13; 4:6; Proverbs 3:16; 8:18; 1 Kings 3:9–13.
 - [[David's Charge to Solomon]] — 1 Kings 2:6, 9; *Do therefore according to your wisdom*; *you are a wise man*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:9–13; *an understanding heart*; *a wise and understanding heart*; riches and
   honor unasked.
+- [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; the case without a witness; *the wisdom of God was in him, to do justice*.
 
 ## Related themes
 

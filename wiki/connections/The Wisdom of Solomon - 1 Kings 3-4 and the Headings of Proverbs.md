@@ -199,10 +199,20 @@ The narrative the headings of Proverbs assume is now in the wiki. Solomon asks f
 judge your people, that I may discern between good and evil* (3:9); God gives *a wise and understanding heart* (3:12)
 and adds *riches and honor* (3:13), the pair Wisdom says are *with me* (Proverbs 8:18) and holds in her left hand (3:16).
 The wisdom of 1 Kings 3 is judicial — it is asked for *to judge* and first shown in the case of the two mothers (3:16–28,
-not yet ingested) — while the wisdom of Proverbs is broader, the skill of living; 1 Kings 4:29–34 will join the two. See
+[[Solomon Judges Between Two Mothers]]) — while the wisdom of Proverbs is broader, the skill of living; 1 Kings 4:29–34 will join the two. See
 [[Solomon Asks for Wisdom]] and
 [[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
 Proverbs 3:16; 8:18; 1 Kings 3:9–13; 4:29–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### The first judgment now ingested — 1 Kings 3:16–28
+
+The narrative's first demonstration of the gift is a lawcourt, not a proverb. Two prostitutes with no witness, a sword,
+an order to divide a living child, and a verdict, *She is his mother*; *all Israel … saw that the wisdom of God was in
+him, to do justice* (3:28). Proverbs has sayings that fit the scene without naming it — *It is the glory of God to
+conceal a thing, but the glory of kings is to search out a matter* (25:2), at the head of the collection *the men of
+Hezekiah king of Judah copied out* (25:1) — and the wiki notes the fit without claiming the proverb was drawn from the
+story. See [[Solomon Judges Between Two Mothers]] and [[The Glory of Kings]]. Source: stored WEB Proverbs 25:1–2;
+1 Kings 3:16–28.
 
 ## Significance
 

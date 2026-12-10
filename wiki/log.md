@@ -33842,3 +33842,70 @@ Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Numbers, Deu
 Zechariah 3:7; Mark 6:22–23; Matthew 6:33; 7:7; James 1:5 checked at bible-api.com (`translation=web`), 2026-12-10; not
 stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
 Next: [[1 Kings]], *Solomon Judges Between Two Mothers* (3:16–28).
+
+## [2026-12-10] ingest | 1 Kings 3.16-28 — Solomon Judges Between Two Mothers
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *Solomon Judges
+Between Two Mothers* (3:16–28). The pericope: *two women who were prostitutes came to the king, and stood before him*;
+*no stranger with us in the house, just us two*; a child *died in the night, because she lay on it*, and the first woman
+says it was exchanged *at midnight … while your servant slept*; both say the same sentence crossed, *the living one is my
+son, and the dead one is your son*; the king repeats both claims, then *Get me a sword … Divide the living child in two*;
+*her heart yearned over her son*, *give her the living child, and in no way kill him!*, against *He shall be neither mine
+nor yours. Divide him*; *Give her the living child … She is his mother*; *all Israel … feared the king; for they saw that
+the wisdom of God was in him, to do justice*. New passage [[Solomon Judges Between Two Mothers]]; new person
+[[Two Mothers (of Solomon's time)]]; new connection [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]
+(verbal-parallel). Revised: book [[1 Kings]] (box checked; overview paragraph; key themes and people); people
+[[Solomon]] (new section, timeline, appears-in, related people, Judgment line) and [[God]] (appears-in); themes
+[[Wisdom]], [[Judgment]], [[Compassion and Mercy]], [[Life and Death]], [[Kingship and Empire]], [[Deception]], and
+[[The Poor and the Vulnerable]] (new sections and key passages); connections
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]] (*not yet ingested* entry linked; Exodus
+21:35 added; new section), [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]] (new entry and
+section, with a comparison table against 2 Kings 6),
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]],
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]],
+[[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]],
+[[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]], and
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]] (new sections; the last also had a *not yet
+ingested* reference linked); passages [[Solomon Asks for Wisdom]], [[Adonijah Exalts Himself]], and
+[[Shimei and Mephibosheth Meet the King]] (forward references linked) and [[The Second Journey]] (contradiction flag).
+Indexes: [[books/index|Books]] (1 Kings 10 / 50), one new people row (N–Z) and two revised (Solomon, God), seven theme
+rows, one new connection row (D–H) and seven revised (one A–C, two D–H, one I–N, three T–Z), and [[index|Wiki Index]]
+counts (15 / 66 started, 14 complete; 586 passages, 510 people, 668 places, 88 themes, 1184 connections).
+
+Judgment calls: boundary 3:16–28 as planned — 3:28 closes on the wisdom of 3:12 named in use, and 4:1 begins the list
+of officials. Title as planned; no collision, and the Chronicler does not retell the case. The two women got one page,
+[[Two Mothers (of Solomon's time)]], following the precedent of unnamed speaking figures (*The Woman of Bahurim*,
+*Ministering Women (of Eli's time)*) and the schema's narrative-keyed qualifier; one page rather than two because the text
+never separates them by name, and the qualifier leaves room for the two mothers of Samaria (2 Kings 6:26–29), who will
+need their own. No place page revised: the text names no place, and Jerusalem is the setting only by sequence (3:15,
+*then*). The infants and *all Israel* have no pages. Folded into existing pages rather than made new: the law of the
+goring ox (Exodus 21:35) on the *Divide the Field* page; 2 Kings 6 on *Help, O King*; the missing witness on *Two or
+Three Witnesses*; *ḥoḵmaṯ ʾĕlōhîm* against Tekoa's *wisdom of an angel of God* on *As an Angel of God*. The consonantal
+match of *hayyālûḏ* (3:26–27) with *hayyillôḏ* in 2 Samuel 12:14 and Exodus 1:22 is recorded on the passage page as an
+echo across a vocalic difference, with no design claimed.
+
+Contradiction between pages, flagged and not overwritten: [[Compassion and Mercy]] (*The idiom elsewhere*) and
+[[The Second Journey]] say Genesis 43:30 and 1 Kings 3:26 are *the same situation* — *a person who must conceal what
+they feel in order to save the one they feel it for*, with *the concealment … what proves the claim*. The text of 3:26
+gives the mother's yearning as the reason she *spoke to the king*, and her claim is proved by giving it up aloud; the
+concealment fits Joseph only. Both earlier pages keep their sentences with a flag beside them, and the full case is on
+[[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]. Tensions in the text, recorded and left open: whether Solomon
+meant the sword as a test from the start (the text does not say); whether the speaker of 3:17–21 is the true mother (the
+natural reading, not stated). False claims caught before commit: a draft said Benaiah's *sword* killed Adonijah, Joab,
+and Shimei — 2:25, 34, 46 say only *fell on him*, and the pages now say so; a draft cited Jeremiah 5:7 among *ʾiššâ
+zônâ* verses — it has *bêṯ zônâ*, removed; a draft quoted a Proverbs line that is not in Proverbs on *The Wisdom of
+Solomon*, removed before commit.
+
+Lexical claims checked in the WLC (all 39 morphhb files, consonantal or lemma searches): *nāšîm zōnôṯ* only 3:16;
+*bî ʾăḏōnî* eleven verses (Genesis 43:20; 44:18; Exodus 4:10, 13; Numbers 12:11; Joshua 7:8; Judges 6:13, 15; 1 Samuel
+1:26; 1 Kings 3:17, 26); *bayyôm haššəlîšî lələḏtî*, *ʾên-zār ʾittānû*, *qəḥû lî ḥereḇ*, *ʾal təmîṯuhû*, *hîʾ ʾimmô*,
+*wayyirʾû mippənê hammeleḵ*, *ḥoḵmaṯ ʾĕlōhîm* only 1 Kings 3; *gāzar* (1504) thirteen verses; *niḵmərû raḥămê-* Genesis
+43:30; 1 Kings 3:26 (*niḵmərû* also Hosea 11:8; Lamentations 5:10); *haḥay* and *hammēṯ* divided, Exodus 21:35;
+1 Kings 3:25–27; *hayyālûḏ* 1 Kings 3:26–27, consonantal *hayyillôḏ* Exodus 1:22; 2 Samuel 12:14; *yārēʾ mippənê* with
+Solomon 1 Kings 1:50; 3:28; *laʿăśôṯ mišpāṭ* 1 Kings 3:28; 8:59; 10:9; 2 Chronicles 9:8; Proverbs 21:7.
+
+Sources: 1 Kings 3:16–28 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches.
+Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Deuteronomy, Joshua, Judges, 1 and 2 Samuel,
+1 Kings, Proverbs). 2 Kings 6:24–31; 8:1–6; Hosea 11:8–9 checked at bible-api.com (`translation=web`), 2026-12-10; not
+stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
+Next: [[1 Kings]], *Solomon's Officials and Provisions* (4:1–28).
