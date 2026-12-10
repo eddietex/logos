@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[David's Last Words]] — **2 Samuel 23:1** — *Now these are the last words of David.* (stored WEB)
-- **1 Kings 2:1–2, 10** *(not yet ingested; WEB checked)* — *Now the days of David came near that he should die; and he
+- [[David's Charge to Solomon]] — **1 Kings 2:1–2, 10** (stored WEB) — *Now the days of David came near that he should die; and he
   commanded Solomon his son, saying, "I am going the way of all the earth …"*; *David slept with his fathers, and was buried
   in David's city.*
 - **1 Chronicles 23:27** *(not yet ingested; WEB checked)* — *For by the last words of David the sons of Levi were counted,
@@ -29,7 +29,7 @@ upward*, after David's earlier count from thirty (1 Chronicles 23:3; see
 [[Thirty, Twenty-Five, and Twenty - The Age of Levite Service]]). Kings, meanwhile, gives David a deathbed charge to
 Solomon after the events of 2 Samuel 24 and 1 Kings 1: *Be strong … keep the instruction of Yahweh* (1 Kings 2:2–3), with
 the covenant made conditional, *If your children are careful of their way* (2:4), and then instructions about Joab,
-Barzillai's sons, and Shimei (2:5–9, recalled, not checked beyond 2:4).
+Barzillai's sons, and Shimei (2:5–9).
 
 **Not resolved.** These are three different things called, or placed as, David's last words. The wiki does not decide
 whether *last* in 2 Samuel 23:1 means last in time, last of his poems, or last in the collection the appendix draws on.
@@ -58,4 +58,16 @@ Sources: stored WEB Genesis 49:1; Deuteronomy 33:1; 2 Samuel 23:1–7. 1 Kings 2
 Psalm 72:20 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. 1 Chronicles 23:3 as cited on the Levite
 page. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`,
 `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`, checked 2026-12-09; occurrence claims
-cover those files only. 1 Kings 2:5–9 recalled, not checked.
+cover those files only. 1 Kings 2:5–9 checked against stored WEB, 2026-12-10.
+
+### 1 Kings 2:1–12 now ingested
+
+[[David's Charge to Solomon]] is the last speech David makes in Kings. It opens with *the days of David came near that he should die* (2:1), a
+phrase the WLC has only for Israel, Moses, and David, each followed by a charge to a successor, and with *I am going the
+way of all the earth* (2:2), found elsewhere only in Joshua's farewell (Joshua 23:14). So the Kings ending is shaped as a
+farewell in the line of Moses and Joshua, where the Samuel ending is shaped as an oracle. The narrator closes it with
+*David slept with his fathers* (2:10), the first narrated use of the formula. Chronicles' own close of the reign (1
+Chronicles 29:26–28) gives the same forty years and *a good old age*, and in those verses no charge. See
+[[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:1–12; Joshua
+23:14. 1 Chronicles 29:26–28 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

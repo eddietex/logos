@@ -105,7 +105,17 @@ realm: the poem does not give a tour of the dead or narrate their release.
 
 Source: stored WEB Song 8:5–7; comparisons use the stored Song and Proverbs 6:30–35.
 
+### *To Sheol in peace … to Sheol with blood* — 1 Kings 2:6, 9
+
+David's charge uses Jacob's phrase twice: of Joab, *don't let his gray head go down to Sheol in peace* (2:6), and of
+Shimei, *you shall bring his gray head down to Sheol with blood* (2:9). Jacob had feared his own *gray hairs* would go down
+*with sorrow to Sheol* (Genesis 42:38; 44:29, 31); in the WLC the phrase is in those five verses only. Sheol is again the
+place all go down to; what the charge decides is the manner, *in peace* or *with blood*. See [[David's Charge to Solomon]]
+and [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB Genesis 42:38; 44:29,
+31; 1 Kings 2:6, 9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:6, 9; *don't let his gray head go down to Sheol in peace*; *down to Sheol with blood*.
 
 - [[The Song of Moses]] — Deuteronomy 31:30–32:47.
 

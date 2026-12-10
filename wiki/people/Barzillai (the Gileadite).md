@@ -46,23 +46,28 @@ go home to die.
 
 Source: stored WEB 2 Samuel 15:33; 19:31–40. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
-### Ahead (not yet ingested)
+### *Show kindness to the sons of Barzillai* — 1 Kings 2:7
 
-David's last charge to Solomon is *show kindness to the sons of Barzillai the Gileadite, and let them be among those who
-eat at your table; for so they came to me when I fled from Absalom your brother* (1 Kings 2:7, WEB checked). The text of
-2 Samuel never says that [[Chimham]] is his son; this verse is the reason he is usually taken to be one. See
-[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]].
+David's deathbed charge sets one instruction for kindness between two for blood: *But show kindness to the sons of
+Barzillai the Gileadite, and let them be among those who eat at your table; for so they came to me when I fled from
+Absalom your brother* (2:7). The table he declined for himself, *that I may die in my own city* (2 Samuel 19:37), is
+given to his sons. *They came near to me* (*qārəḇû*) is the verb of *the days of David came near* (2:1). The sons are
+not named; the text of 2 Samuel never says that [[Chimham]] is his son, and this verse is the reason he is usually taken
+to be one. See [[David's Charge to Solomon]] and
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Kings 2:1, 7;
+2 Samuel 19:33–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Brings provisions from Rogelim to David at Mahanaim — 2 Samuel 17:27–29, [[David at Mahanaim]]
 - Escorts the king to the Jordan; declines Jerusalem, *that I may die in my own city*; sends Chimham; kissed and blessed
   — 2 Samuel 19:31–39, [[Barzillai and the Quarrel over the King]]
-- *(Not yet ingested.)* His sons commended to Solomon's table — 1 Kings 2:7
+- His sons commended to Solomon's table — 1 Kings 2:7, [[David's Charge to Solomon]]
 
 ## Appears in
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–39; *eighty years old*; *Can I discern between good and
   bad?*; *your servant Chimham*; kissed and blessed.
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; *Barzillai the Gileadite of Rogelim*.
+- [[David's Charge to Solomon]] — 1 Kings 2:7; not present; *show kindness to the sons of Barzillai the Gileadite*.
 
 ## Related people
 - [[David]] — whom he provisions, and who offers to sustain him in turn (17:27–29; 19:32–33)

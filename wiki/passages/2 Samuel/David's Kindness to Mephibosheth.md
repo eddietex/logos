@@ -252,7 +252,7 @@ Yahweh's oath that was between them*.
 - 2 Samuel 19:17, 24–30 *(not yet ingested)* — Ziba's fifteen sons and twenty servants; *my servant deceived me*; *you and
   Ziba divide the land*
 - [[The Gibeonites Avenged]] (2 Samuel 21:7) — *the king spared Mephibosheth … because of Yahweh's oath*
-- 1 Kings 2:7 *(not yet ingested)* — Barzillai's sons *among those who eat at your table*
+- [[David's Charge to Solomon]] (1 Kings 2:7) — Barzillai's sons *among those who eat at your table*
 - 2 Kings 25:27–30 *(not yet ingested)* — Jehoiachin eats *before him continually all the days of his life*
 - 1 Chronicles 8:34–35; 9:40–41 *(not yet ingested)* — *Merib Baal became the father of Micah*
 

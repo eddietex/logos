@@ -57,3 +57,10 @@ in Deuteronomy and Joshua and an ordinary piety in the Psalter. See [[Law and Ob
 Sources: stored WEB Joshua 1 and Deuteronomy 17 and 31. Psalm 1:1–3 checked at bible-api.com
 (`translation=web`) on 2026-11-10. Hebrew checked against MAM at Sefaria for Joshua 1:8 and
 Psalm 1:2–3 only.
+
+### 1 Kings 2:3 — the king charged with the law
+
+David's charge to Solomon repeats Joshua 1:7's *be strong* and *that you may prosper* (*ləmaʿan taśkîl*) and sends him
+to *that which is written in the law of Moses*, but names no book and nothing about reading it day and night. See
+[[David's Charge to Solomon]] and [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]. Source: stored WEB Joshua 1:7–8;
+1 Kings 2:2–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

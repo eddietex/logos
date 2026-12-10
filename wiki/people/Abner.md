@@ -174,6 +174,14 @@ come and receive a covenant. The covenant is made by the king *with them* rather
 his grave in the same city. See [[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]]. Source:
 stored WEB 2 Samuel 3:17–21; 4:12; 5:1–3. Hebrew WLC, 2026-12-01.
 
+### *The two captains* — 1 Kings 2:5
+
+David's charge names him as the first of Joab's two victims: *the two captains of the armies of Israel, to Abner the son
+of Ner, and to Amasa the son of Jether, whom he killed, and shed the blood of war in peace* (2:5). He had gone from David
+*in peace* (2 Samuel 3:21–23). See [[David's Charge to Solomon]] and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Kings 2:5; 2 Samuel
+3:21–23.
+
 ## Timeline / key events
 - Named as captain of Saul's army, son of Ner — 1 Samuel 14:50–51.
 - Asked *whose son is this youth?*; swears he does not know; brings David with Goliath's head to Saul — 17:55–57.
@@ -191,6 +199,7 @@ stored WEB 2 Samuel 3:17–21; 4:12; 5:1–3. Hebrew WLC, 2026-12-01.
 - Called a spy by Joab; brought back from the well of Sirah and killed in the gate of Hebron *for the blood of Asahel*;
   buried in Hebron, followed by David and lamented — 2 Samuel 3:22–39.
 - His death unnerves Ishbosheth; Ishbosheth's head is buried in his grave — 2 Samuel 4:1, 12.
+- Named in David's charge to Solomon among *the two captains* Joab killed — 1 Kings 2:5, [[David's Charge to Solomon]].
 
 ## Appears in
 - [[David King over All Israel]] — 2 Samuel 5:1–3; not named; the elders he canvassed come to Hebron, and the
@@ -210,6 +219,7 @@ stored WEB 2 Samuel 3:17–21; 4:12; 5:1–3. Hebrew WLC, 2026-12-01.
 - [[Saul's Wars and Household]] — 1 Samuel 14:50–51; *captain of his army*.
 - [[Jonathan Loves David]] — 1 Samuel 17:55–57; *As your soul lives, O king, I can't tell*; brings David to Saul.
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:25; *Abner sat by Saul's side* at the new-moon table.
+- [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Abner the son of Ner*.
 
 ## Related people
 - [[Saul]] — his king, and his cousin by 14:51 with 9:1

@@ -81,7 +81,17 @@ Sources: Song of Solomon 3:10–11 from the stored WEB; Hebrew from Sefaria's *M
 Masorah*, 2026-10-28. 2 Samuel 5:7 checked at bible-api.com (`translation=web`), 2026-10-28; Samuel
 was not fetched.
 
+### David buried in David's city — 1 Kings 2:10
+
+*David slept with his fathers, and was buried in David's city* (2:10) — *bəʿîr dāwiḏ*, the stronghold he took and named
+(2 Samuel 5:7, 9). Solomon is buried *in his father David's city* in the same words (1 Kings 11:43, stored WEB; not yet
+ingested), and in the WLC *wayyiqqāḇēr bəʿîr dāwiḏ* is in those two verses. Peter says of David at Pentecost *his tomb is
+with us to this day* (Acts 2:29). See [[David's Charge to Solomon]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Samuel 5:7, 9; 1 Kings
+2:10; 11:43. Acts 2:29 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:20; *Yahweh's house* and *his own house*, unnamed as Zion.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12, 16–17; *David's city*, into which the ark is
@@ -108,3 +118,4 @@ was not fetched.
   [[The Ark Brought to the City of David]].
 - David worships in *Yahweh's house* after the death of Bathsheba's first son — 2 Samuel 12:20,
   [[The Death of Bathsheba's Child]].
+- David buried in *David's city* — 1 Kings 2:10, [[David's Charge to Solomon]].

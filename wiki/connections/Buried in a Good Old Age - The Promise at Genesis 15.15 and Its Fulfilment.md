@@ -115,3 +115,12 @@ say which. See [[Faith]] and [[Hope]].
   (25:8). A non-Israelite from Uz, after the Bible's longest account of undeserved suffering, is given the
   patriarchs' death and the sight of *"his sons, and his sons' sons, to four generations"* (42:16), one more than
   Joseph's *"third generation"* (Genesis 50:23). See [[The Restoration of Job]].
+
+### David — 1 Kings 2:6–10 and 1 Chronicles 29:28
+
+[[David's Charge to Solomon]] uses Abraham's words against two men: Joab's gray head (*śêḇâ*) is not to go down to Sheol *in peace* (1 Kings
+2:6), the *in peace* of Genesis 15:15; Shimei's is to go down *with blood* (2:9). Kings says of David only that he *slept
+with his fathers* (2:10). Chronicles gives him the promise's phrase: *He died at a good old age* (*bəśêḇâ ṭôḇâ*, 1
+Chronicles 29:28), which in the WLC is said only of Abraham (Genesis 15:15; 25:8), Gideon (Judges 8:32), and David. See
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB Genesis 15:15; 25:8;
+Judges 8:32; 1 Kings 2:6–10. 1 Chronicles 29:28 at bible-api.com, 2026-12-10. Hebrew WLC, 2026-12-10.

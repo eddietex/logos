@@ -54,7 +54,13 @@ the son of Gera, the Benjamite, who was of Bahurim* (19:16). See [[Shimei and Me
 *Azmaveth the Barhumite* is among David's Thirty (2 Samuel 23:31). That the gentilic names this place is possible and not stated; the wiki
 records it and does not decide. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:31.
 
+### *Shimei … of Bahurim* — 1 Kings 2:8
+
+David's charge names the town once more: *Shimei the son of Gera, the Benjamite, of Bahurim, who cursed me with a grievous
+curse in the day when I went to Mahanaim* (2:8). See [[David's Charge to Solomon]]. Source: stored WEB 1 Kings 2:8.
+
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:8; *Shimei the son of Gera, the Benjamite, of Bahurim*.
 - [[David's Mighty Men]] — 2 Samuel 23:31; possibly, through *Azmaveth the Barhumite*; not decided.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:16; *Shimei the son of Gera, the Benjamite, who was of Bahurim*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:18; *the house of a man in Bahurim, who had a well in his court*.

@@ -455,6 +455,9 @@ records the vocabulary and declines the identification. See
   that ever gave him a deed
 - [[David Anointed King over Judah]] (2 Samuel 2:5–6) — *ḥesed* and burial —
   [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]]
+- [[David's Charge to Solomon]] (1 Kings 2:1) — *the days of David came near that he should die*
+- [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]
+- [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 
 ## Notes
 

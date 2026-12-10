@@ -525,6 +525,14 @@ men?* (1 Chronicles 11:19, WEB checked). See [[David's Mighty Men]] and
 [[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]. Source: stored WEB Leviticus 17:11; Deuteronomy
 12:16, 23–24; 2 Samuel 23:16–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The blood of war in peace* — 1 Kings 2:5–9
+
+David's charge names Joab's guilt as blood out of place: *shed the blood of war in peace, and put the blood of war on his
+sash … and in his shoes* (2:5; *dəmê milḥāmâ* only in this verse in the WLC). It ends on Shimei, who had called David *a
+man of blood* (2 Samuel 16:7–8): *bring his gray head down to Sheol with blood* (*bəḏām*, 2:9). See [[David's Charge to Solomon]] and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Kings 2:5, 9;
+2 Samuel 16:7–8. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -644,6 +652,7 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:1–9; *"Our hands have not shed this blood"* (7), and the innocent blood put away (9).
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:8; the railing, *"so that you don't bring blood on your house"*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1; *his bloody house*.
+- [[David's Charge to Solomon]] — 1 Kings 2:5, 9; *shed the blood of war in peace*; *down to Sheol with blood*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

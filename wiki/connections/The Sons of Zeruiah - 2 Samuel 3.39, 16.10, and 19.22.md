@@ -14,7 +14,7 @@ tags: [connection]
 - [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:21–22** *(stored WEB; WLC 19:22–23)* — Abishai: *Shouldn't Shimei be put to death for
   this, because he cursed Yahweh's anointed?* David: *What have I to do with you, you sons of Zeruiah, that you should
   be adversaries to me today?*
-- **1 Kings 2:5** *(not yet ingested; WEB checked at bible-api.com)* — *you know also what Joab the son of Zeruiah did
+- [[David's Charge to Solomon]] — **1 Kings 2:5** (stored WEB) — *you know also what Joab the son of Zeruiah did
   to me*
 
 ## Analysis

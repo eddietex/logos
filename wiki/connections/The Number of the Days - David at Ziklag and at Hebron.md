@@ -59,3 +59,11 @@ waiting, not seizing. See [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4,
 Sources: stored WEB Exodus 23:26; Numbers 14:34; 1 Samuel 27:7; 2 Samuel 2:1, 10–11; 5:1, 5. Hebrew from the
 Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`,
 `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 1 Kings 2:11 now ingested
+
+[[David's Charge to Solomon]] counts the reign once more: *The days that David reigned over Israel were forty years; he reigned seven years in
+Hebron, and he reigned thirty-three years in Jerusalem* (*wəhayyāmîm ʾăšer mālaḵ dāwiḏ*). The count is of *days*, as at
+Ziklag and Hebron, and the *days* are the ones that *came near* at 2:1. The six months of 2 Samuel 2:11 and 5:5 are not
+in it; 1 Chronicles 29:27 has the same rounded figure. Source: stored WEB 2 Samuel 2:11; 5:5; 1 Kings 2:1, 11. Hebrew
+WLC, 2026-12-10.

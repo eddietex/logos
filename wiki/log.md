@@ -33422,3 +33422,92 @@ chapter 1. Comparisons from stored WEB as cited on the pages (Genesis, Exodus, L
 Proverbs, 1 Kings). Amos 3:14; Psalm 118:27; Jeremiah 17:1; Isaiah 53:6; 2 Kings 4:14; Zephaniah 1:7; Psalm 55:2 checked
 at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39
 files. Next: [[1 Kings]], *David's Charge to Solomon* (2:1–12).
+
+## [2026-12-10] ingest | 1 Kings 2.1-12 — David's Charge to Solomon
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *David's Charge
+to Solomon* (2:1–12). The pericope: *Now the days of David came near that he should die; and he commanded Solomon his
+son*; *I am going the way of all the earth. You be strong therefore, and show yourself a man*; *keep the instruction of
+Yahweh your God … according to that which is written in the law of Moses, that you may prosper*; the promise quoted with
+an *if*, *If your children are careful of their way … there shall not fail you … a man on the throne of Israel*; Joab,
+for *the blood of war in peace*, *don't let his gray head go down to Sheol in peace*; *show kindness to the sons of
+Barzillai the Gileadite … among those who eat at your table*; Shimei, *I swore to him by Yahweh … I will not put you to
+death with the sword. Now therefore don't hold him guiltless … bring his gray head down to Sheol with blood*; *David
+slept with his fathers, and was buried in David's city*; forty years, seven in Hebron and thirty-three in Jerusalem; and
+*Solomon sat on David his father's throne; and his kingdom was firmly established*. New passage
+[[David's Charge to Solomon]]; new connections
+[[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]] (verbal parallel),
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]] (verbal parallel),
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]] (verbal parallel), and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]] (prophecy-fulfillment). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, and places); people [[David]] (new section, timeline,
+appears-in; the *not yet ingested* 2:5–6 note replaced), [[Solomon]], [[Joab]], [[Abner]], [[Ner]], [[Amasa]] (timeline
+split: 2:5 ingested, 2:32 not), [[Barzillai (the Gileadite)]] (*Ahead (not yet ingested)* section replaced),
+[[Chimham]], [[Absalom]], [[Shimei (son of Gera)]] (new 2:8–9 section; *Ahead* narrowed to 2:36–46), [[Moses]],
+[[Zeruiah]], [[God]], and [[Jether (son of Gideon)]] (marker only); places [[Sheol]], [[Bahurim]], [[Zion]] (new
+sections; Zion's *Events here*), [[Gilead]], [[Mahanaim]], [[The Jordan]], [[Hebron]], and [[Jerusalem]]; themes
+[[Life and Death]], [[Burial and the Grave]], [[Law and Obedience]], [[Walking with God]], [[Covenant]],
+[[Kingship and Empire]], [[Wisdom]], [[Blood]], [[Retribution]], [[Hospitality]], and [[Oaths and Vows]]; connections
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]] (the *recalled, not checked* note on
+2:5–9 replaced; new section), [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]],
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]],
+[[Established King over Israel - Saul, David, and Solomon]],
+[[The Number of the Days - David at Ziklag and at Hebron]],
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]],
+[[Witnesses Against Yourselves - Joshua's Farewell and Samuel's]],
+[[Old and Advanced in Years - Abraham, Joshua, and David]],
+[[Buried in a Good Old Age - The Promise at Genesis 15.15 and Its Fulfilment]], and
+[[Day and Night - Joshua 1.8, Deuteronomy 17.18-20, and Psalm 1.2]] (new sections);
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]],
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]], and
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]] (links); passages
+[[David's Kindness to Mephibosheth]], [[David King over All Israel]], [[Joab Murders Abner]], and [[Ziba and Shimei]]
+(*not yet ingested* cross-references replaced), [[Joseph and the Famine]], [[A Song to Witness Against Israel]],
+[[Joshua's Farewell to the Leaders]], [[The Brothers' First Journey to Egypt]], [[The Silver Cup and Judah's Plea]],
+[[After the Death of Moses]], [[The Covenant in Moab and the Hidden Things]], [[Yahweh's Covenant with David]],
+[[The Covenant Between the Pieces]], [[The Ark Is Captured]], [[Be Strong as Joshua Takes the Lead]], and
+[[Adonijah Takes Hold of the Altar]] (cross-references). Indexes: [[books/index|Books]] (1 Kings 5 / 50), thirteen people
+rows, eight place rows, eleven theme rows, four new connection rows (two D–H, one O–S, one T–Z) and fifteen revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 581 passages, 507 people, 668 places, 88 themes, 1163
+connections).
+
+Judgment calls: boundary 2:1–12 as planned — 2:12 kept here as the close of the reign formula (death, burial, years,
+successor) rather than as the head of *The Death of Adonijah* (2:13–25). Title as planned, checked against every passage
+title in the wiki, with no collision; 1 Chronicles 22 and 28 will need the `(Book)` qualifier on both pages when
+Chronicles reaches a David-charges-Solomon pericope. No new person, place, or theme pages: Amasa's father *Jether* gets no
+page (the Ithra/Jether difference stays on [[Amasa]]); *the sons of Barzillai* are not identified with [[Chimham]], who is
+linked as the one man the text sends over in Barzillai's place; *David's city* is filed under [[Zion]], as in 2 Samuel 5.
+Four connections made, each on a phrase the WLC confines to a few verses: *qrb yəmê X lāmûṯ* (three verses, with *the way
+of all the earth* from Joshua 23:14 folded in rather than made its own page, since
+[[Witnesses Against Yourselves - Joshua's Farewell and Samuel's]] already holds Joshua 23:14); *ləmaʿan taśkîl* (three verses, with *be strong*);
+*śêḇâ … šəʾôl* (five verses); and *slept with his fathers* as the narrated half of 2 Samuel 7:12. Recorded on the passage
+page only, not made into connections: *hyh lə-ʾîš* (1 Samuel 4:9), *mišmereṯ YHWH*, *kakkāṯûḇ bəṯôraṯ mōšeh*, *nimrāṣ*
+(Job 6:25; Micah 2:10), *ʾal-tənaqqēhû* (Exodus 20:7), and the *šālôm* of Solomon's name (1 Chronicles 22:9).
+
+Contradictions between pages: none. Tensions in the text, recorded and left open: the promise with an *if* (1 Kings 2:4)
+against Nathan's oracle without one on the throne (2 Samuel 7:14–16; 23:5), already flagged on the Forever connection and
+now restated there with 2:4 ingested; the oath to Shimei, *You will not die* (2 Samuel 19:23) against *I will not put you
+to death with the sword* and *don't hold him guiltless* (1 Kings 2:8–9), with the two readings carried over; the Hebron
+years, *seven years and six months* (2 Samuel 2:11; 5:5) against *seven years* (1 Kings 2:11; 1 Chronicles 29:27);
+Amasa's father, *Jether* here against *Ithra the Israelite* (2 Samuel 17:25). Corrected while drafting: Yahweh's name
+counted three times, not five; *the law of Moses* said to be absent from Samuel, last named in Joshua 23:6 (not *first
+in Samuel–Kings*, which was true but less useful); *wayyiškaḇ (X) ʿim-ʾăḇōṯāyw* thirty-three verses, not thirty-two
+(three without a name were missed by the first pattern); the hiphil of *yrd* in all five *gray hairs* verses, not four;
+Jeremiah 33:17 quoted from the WEB (*David will never lack a man*), not paraphrased; 1 Samuel 18:14 cited from stored WEB
+rather than recalled; a wikilink split across a line on the *That You May Prosper* page rejoined before the link check.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *qrb yəmê X lāmûṯ* Genesis 47:29; Deuteronomy 31:14; 1 Kings
+2:1; *bəḏereḵ kol-hāʾāreṣ* Joshua 23:14; 1 Kings 2:2; *hyh lə-ʾîš/ʾănāšîm* 1 Samuel 4:9; 1 Kings 2:2; *mišmereṯ YHWH*
+six verses; *lāleḵeṯ biḏrāḵāyw* five; *kakkāṯûḇ bəṯôraṯ mōšeh* three, *tôraṯ mōšeh* fourteen, none in Samuel; *ləmaʿan
+taśkîl(û)* three; *bəḵol-ləḇāḇ … ûḇəḵol-nep̄eš* sixteen; *lōʾ-yikkārēṯ ləḵā ʾîš* five (Jeremiah 33:17 *ləḏāwiḏ*); *lip̄nê
+… beʾĕmeṯ* four; *dəmê milḥāmâ* and *kəḥoḵmāṯəḵā* only 1 Kings 2:5, 6; *śêḇâ … šəʾôl* five; *bəśêḇâ ṭôḇâ* four;
+*ʾōḵəlê šulḥān* three; *nimrāṣ* three; narrated *slept with his fathers* thirty-three verses, all Kings and Chronicles, 1
+Kings 2:10 first; *wayyiqqāḇēr bəʿîr dāwiḏ* 1 Kings 2:10; 11:43.
+
+Sources: 1 Kings 2:1–12 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches.
+Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Deuteronomy, Joshua, Judges, Job, 1 and 2 Samuel, 1
+Kings). Jeremiah 33:17; 1 Chronicles 22:9; 29:26–28; Psalm 132:11–12; 2 Kings 20:3; Acts 2:27, 29; 13:36–37; Psalm 16:10
+checked at bible-api.com (`translation=web`), 2026-12-10; not stored. The Greek of Acts 13:36 recalled, not checked.
+Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *The Death of Adonijah* (2:13–25).

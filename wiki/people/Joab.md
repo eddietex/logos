@@ -305,6 +305,20 @@ occurs only in 1:50 and 2:28. See [[Adonijah Takes Hold of the Altar]] and
 [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB 1 Kings 1:41,
 49–50; 2:28. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Don't let his gray head go down to Sheol in peace* — 1 Kings 2:5–6
+
+David's charge names him first: *you know also what Joab the son of Zeruiah did to me, even what he did to the two
+captains of the armies of Israel, to Abner the son of Ner, and to Amasa the son of Jether, whom he killed, and shed the
+blood of war in peace, and put the blood of war on his sash that was around his waist, and in his shoes that were on his
+feet* (2:5). The sash and the waist are the words of his sword-belt at Gibeon (2 Samuel 20:8); *in peace* is Abner's
+leaving *in peace* (3:21–23) and Joab's *Is it well* (*hăšālôm*) to Amasa (20:9). *Do therefore according to your
+wisdom, and don't let his gray head go down to Sheol in peace* (2:6) — Jacob's phrase for his own death, turned into a
+sentence. David's *I and my kingdom are guiltless* (2 Samuel 3:28) and *the sons of Zeruiah are too hard for me* (3:39)
+are paid here, by the son. See [[David's Charge to Solomon]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]], and
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 1 Kings 2:5–6; 2 Samuel
+3:21–39; 20:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -340,6 +354,8 @@ occurs only in 1:50 and 2:28. See [[Adonijah Takes Hold of the Altar]] and
 - Confers with Adonijah and follows him — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 - Named as Adonijah's guest, *Joab the captain of the army* — 1 Kings 1:19, [[Nathan and Bathsheba Before David]].
 - Hears the horn from Gihon at Adonijah's feast — 1 Kings 1:41, [[Adonijah Takes Hold of the Altar]].
+- Named first in David's deathbed charge, for Abner and Amasa: *don't let his gray head go down to Sheol in peace* —
+  1 Kings 2:5–6, [[David's Charge to Solomon]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Joab the son of Zeruiah*; *they followed Adonijah and helped him*.
@@ -378,6 +394,7 @@ occurs only in 1:50 and 2:28. See [[Adonijah Takes Hold of the Altar]] and
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:19, 25; *Joab the captain of the army*; *the captains of the army*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41; *When Joab heard the sound of the trumpet*; *Why is this noise of
   the city being in an uproar?*
+- [[David's Charge to Solomon]] — 1 Kings 2:5–6; not present; *what Joab the son of Zeruiah did to me*; *the blood of war in peace*.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

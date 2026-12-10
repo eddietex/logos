@@ -39,8 +39,10 @@ stored WEB 2 Samuel 3:23–37.
 
 ## Timeline / key events
 - Named as Abner's father and Abiel's son — 1 Samuel 14:50–51.
+- Named in his son's patronymic in David's charge — 1 Kings 2:5, [[David's Charge to Solomon]].
 
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Abner the son of Ner*.
 - [[Joab Murders Abner]] — 2 Samuel 3:23, 25, 28, 37; not present; *Abner the son of Ner*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12; not present; *Abner the son of Ner*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; *Abner the son of Ner*.

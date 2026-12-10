@@ -374,6 +374,15 @@ the seven were laid there is not said. *After that*, the burial and not the hang
 (21:14). See [[The Gibeonites Avenged]] and [[Hanged on a Tree - Genesis 40, Deuteronomy 21, and Galatians 3]]. Source: stored WEB
 Deuteronomy 21:22–23; 28:26; 2 Samuel 2:32; 17:23; 21:10–14.
 
+### *Slept with his fathers, and was buried in David's city* — 1 Kings 2:10
+
+The first narrated use of the formula that will close almost every reign in Kings and Chronicles: *David slept with his
+fathers* (*wayyiškaḇ … ʿim-ʾăḇōṯāyw*), *and was buried in David's city* (2:10). It had been spoken before, by Israel
+(Genesis 47:30), to Moses (Deuteronomy 31:16), and to David himself (2 Samuel 7:12). No mourning is narrated. Peter:
+*his tomb is with us to this day* (Acts 2:29). See [[David's Charge to Solomon]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:10; Genesis
+47:30; Deuteronomy 31:16; 2 Samuel 7:12. Acts 2:29 at bible-api.com, 2026-12-10. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -514,6 +523,7 @@ Deuteronomy 21:22–23; 28:26; 2 Samuel 2:32; 17:23; 21:10–14.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10–13; the bodies taken from the wall of Beth Shan, burned, and the bones buried under the tamarisk.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–6; the men of Jabesh blessed for burying Saul, *this kindness to your lord*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:10–14; Rizpah's vigil, and Saul and Jonathan buried in the tomb of Kish.
+- [[David's Charge to Solomon]] — 1 Kings 2:10; *David slept with his fathers, and was buried in David's city*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

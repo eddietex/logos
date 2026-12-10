@@ -301,6 +301,14 @@ other verse with Yahweh as its subject, apart from the Chronicles parallel. The 
 is that he has been walking with Israel. See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 3:8; Leviticus 26:12; Deuteronomy 23:14. Hebrew WLC,
 2026-12-01.
 
+### *To walk before me in truth* — 1 Kings 2:3–4
+
+David's charge has the verb twice: *to walk in his ways* (*lāleḵeṯ biḏrāḵāyw*, 2:3; in the WLC otherwise only
+Deuteronomy 8:6; 19:9; 26:17; 30:16), and, in the promise as he quotes it, *If your children are careful of their way, to
+walk before me in truth with all their heart and with all their soul* (2:4). *Walk before me in truth* is said of David
+by Solomon (3:6) and by Hezekiah of himself (2 Kings 20:3). See [[David's Charge to Solomon]]. Source: stored WEB 1 Kings 2:3–4; 3:6. 2 Kings 20:3
+at bible-api.com, 2026-12-10. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -368,6 +376,7 @@ is that he has been walking with Israel. See [[Yahweh's Covenant with David]]. S
 - [[The Law for the King]] — Deuteronomy 17:14–20; not turning right or left from the commandment (20).
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:14; Yahweh *mithallēk*, walking in the camp.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:2; king and judge *walk before* the people.
+- [[David's Charge to Solomon]] — 1 Kings 2:3–4; *to walk in his ways*; *to walk before me in truth*.
 
 ## Related themes
 

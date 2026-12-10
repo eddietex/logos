@@ -356,6 +356,14 @@ invitation here is an act of politics: to be called is to be counted in a party,
 the other one. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9–10, 41, 49; 2 Samuel 15:11. Hebrew WLC,
 2026-12-10.
 
+### *Among those who eat at your table* — 1 Kings 2:7
+
+Between two sentences of blood, one of kindness: *show kindness to the sons of Barzillai the Gileadite, and let them be
+among those who eat at your table; for so they came to me when I fled from Absalom your brother* (2:7). The table Barzillai
+declined (2 Samuel 19:33–37) passes to his sons, as Saul's to Jonathan's son (9:7–13). See [[David's Charge to Solomon]] and
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Kings 2:7;
+2 Samuel 9:7–13; 19:33–37.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -451,6 +459,7 @@ the other one. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9�
 - [[Jael and Sisera]] — Judges 4:17–22; welcome, milk, and covering, and the guest killed in his sleep.
 - [[The Song of Deborah]] — Judges 5:24–26; milk and butter, then the blow; Jael blessed.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:9–10; *he called all his brothers … but he didn't call … Solomon his brother*.
+- [[David's Charge to Solomon]] — 1 Kings 2:7; *let them be among those who eat at your table*.
 
 ## Related themes
 

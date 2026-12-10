@@ -86,6 +86,24 @@ told *Go to your house* (1:52–53). Yahweh is named only inside Jonathan's repo
 [[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]], and
 [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]].
 
+[[David's Charge to Solomon]] (2:1–12) is David's last speech and his death. *Now the days of David came near that he
+should die; and he commanded Solomon his son* (2:1) — words the WLC has only for Israel and Moses besides, each followed
+by a charge; see [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]. The first half is
+Moses' and Joshua's: *I am going the way of all the earth* (Joshua 23:14), *be strong*, *keep the instruction of Yahweh
+… as written in the law of Moses, that you may prosper* (Deuteronomy 29:9; Joshua 1:7), and the promise quoted with an
+*if*, *If your children are careful of their way … there shall not fail you … a man on the throne of Israel* (2:4) — a
+condition 2 Samuel 7 does not put on the throne; see
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]] and
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]. The second half is three men: [[Joab]], for
+Abner and Amasa, *don't let his gray head go down to Sheol in peace*; *the sons of* [[Barzillai (the Gileadite)]], *among
+those who eat at your table*; and [[Shimei (son of Gera)]], sworn safe at the Jordan, *don't hold him guiltless … bring
+his gray head down to Sheol with blood* (2:5–9); see
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Solomon is called wise twice and says
+nothing. *David slept with his fathers, and was buried in David's city* (2:10) — the first narrated use of the formula
+that will close almost every reign, and the half of Nathan's *when you sleep with your fathers … I will establish his
+kingdom* (2 Samuel 7:12) that 2:12 completes: *Solomon sat on David his father's throne; and his kingdom was firmly
+established*. See [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -108,7 +126,7 @@ merge, or reorder them freely.
 - [x] [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31
 - [x] [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40
 - [x] [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41–53
-- [ ] David's Charge to Solomon — 1 Kings 2:1–12
+- [x] [[David's Charge to Solomon]] — 1 Kings 2:1–12
 - [ ] The Death of Adonijah — 1 Kings 2:13–25
 - [ ] Abiathar Banished and Joab Killed — 1 Kings 2:26–35
 - [ ] The Death of Shimei — 1 Kings 2:36–46
@@ -176,6 +194,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Priesthood]] — *Zadok the priest took the horn of oil from the Tent, and anointed Solomon* (1:39)
 - [[Joy and Enjoyment]] — *rejoiced with great joy, so that the earth shook with their sound* (1:40)
 - [[Blessing]] — the servants bless the king; *Blessed be Yahweh, the God of Israel* (1:47–48)
+- [[Law and Obedience]] — *keep the instruction of Yahweh … as written in the law of Moses, that you may prosper* (2:3)
+- [[Covenant]] — the promise quoted with an *if* (2:4)
+- [[Wisdom]] — *according to your wisdom*; *you are a wise man* (2:6, 9)
+- [[Blood]] and [[Retribution]] — *the blood of war in peace*; *to Sheol with blood* (2:5–9)
+- [[Hospitality]] — *among those who eat at your table* (2:7)
+- [[Burial and the Grave]] — *David slept with his fathers, and was buried in David's city* (2:10)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -197,9 +221,19 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jonathan (son of Abiathar)]] — brings the news to Adonijah's feast (1:42–48)
 - [[Joab]] — *Why is this noise of the city being in an uproar?* (1:41)
 - [[Solomon]] — his first words, *If he shows himself a worthy man …*; *Go to your house* (1:52–53)
+- [[David]] — *the days of David came near*; the charge; *slept with his fathers* after forty years (2:1–11)
+- [[Solomon]] — charged; *you are a wise man*; *sat on David his father's throne* (2:1–12)
+- [[Joab]], [[Abner]], and [[Amasa]] — *the two captains*; *don't let his gray head go down to Sheol in peace* (2:5–6)
+- [[Barzillai (the Gileadite)]] — *show kindness to the sons of Barzillai* (2:7)
+- [[Shimei (son of Gera)]] — *don't hold him guiltless* (2:8–9)
+- [[Moses]] — *written in the law of Moses* (2:3)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
 - [[The Stone of Zoheleth]] and [[En Rogel]] — Adonijah's sacrifice and feast (1:9)
 - [[Gihon (spring)]] — Solomon anointed (1:33, 38, 45)
 - [[En Rogel]] — the feast hears the horn, and scatters (1:41–49)
+- [[Sheol]] — *to Sheol in peace*; *to Sheol with blood* (2:6, 9)
+- [[Bahurim]], [[Mahanaim]], and [[The Jordan]] — Shimei's town, his curse, and the oath (2:8)
+- [[Zion]] — *David's city*, where David is buried (2:10)
+- [[Hebron]] and [[Jerusalem]] — seven years and thirty-three (2:11)

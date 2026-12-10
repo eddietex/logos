@@ -833,6 +833,16 @@ The song states retribution as David's experience: *Yahweh rewarded me* (*yiḡm
 executes vengeance for me* (22:48). See [[David's Song of Deliverance]] and
 [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 2 Samuel 22:21–28, 48.
 
+### Handed to the son — 1 Kings 2:5–9
+
+What David did not do in his lifetime he gives his son to do: Joab, whose deeds at Abner's death he had left to Yahweh,
+*May Yahweh reward the evildoer according to his wickedness* (2 Samuel 3:39), and Shimei, whom he had sworn not to kill
+(19:23). *Don't let his gray head go down to Sheol in peace*; *don't hold him guiltless* (1 Kings 2:6, 9). The charge
+leaves the manner to Solomon's *wisdom*. See [[David's Charge to Solomon]],
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]], and
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 2 Samuel 3:39; 19:23;
+1 Kings 2:5–9.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1192,6 +1202,7 @@ executes vengeance for me* (22:48). See [[David's Song of Deliverance]] and
 - [[Judah Goes Up First]] — Judges 1:7; *As I have done, so God has done to me*, a king's verdict on his own punishment.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:10–11; *As they did to me, so I have done to them*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:5–9; seven sons for *the man who consumed us*.
+- [[David's Charge to Solomon]] — 1 Kings 2:5–9; Joab and Shimei handed to Solomon; *don't hold him guiltless*.
 
 ## Related themes
 

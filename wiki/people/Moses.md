@@ -1740,6 +1740,15 @@ See [[The Defeat at Hormah]].
 
 **Joshua 12:1–24 — the list of kings.** Verse 6 twice calls him *the servant of Yahweh*: he and Israel struck Sihon and Og, and he gave their land to Reuben, Gad, and half of Manasseh. The list then sets Joshua's conquest and gift beside his in the same formula (7). See [[The Kings Struck Down]].
 
+### *Written in the law of Moses* — 1 Kings 2:3
+
+David charges Solomon to keep *that which is written in the law of Moses* (*kakkāṯûḇ bəṯôraṯ mōšeh*, 2:3). *The law of
+Moses* is not named in 1 or 2 Samuel; it was last named in Joshua's farewell (Joshua 23:6). The charge borrows Moses'
+words to Israel and to Joshua: *that you may prosper in all that you do* (Deuteronomy 29:9), *be strong* (31:7, 23), and
+*the days … came near that he should die* (31:14 of Moses; 1 Kings 2:1 of David). See [[David's Charge to Solomon]] and
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]. Source: stored WEB Deuteronomy 29:9; 31:7, 14,
+23; Joshua 23:6; 1 Kings 2:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - [[The Death of Moses]] — Deuteronomy 34:1–12; shown the land from Nebo, dies at 120 by Yahweh's word, buried in an unknown grave, mourned thirty days.
@@ -2435,6 +2444,7 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:1–15; the speaker, giving the words of the first-fruits confession and the third-year tithe declaration.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the east bank as his conquest and gift.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:6, 8; *Yahweh who appointed Moses and Aaron*, sent to bring the fathers out of Egypt.
+- [[David's Charge to Solomon]] — 1 Kings 2:3; not present; *that which is written in the law of Moses*.
 
 ## Related people
 

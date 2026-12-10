@@ -78,26 +78,41 @@ Yahweh. See [[Shimei and Mephibosheth Meet the King]], [[Impute Iniquity - 2 Sam
 [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]], and
 [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Don't hold him guiltless* — 1 Kings 2:8–9
+
+David's deathbed charge ends with him: *Behold, there is with you Shimei the son of Gera, the Benjamite, of Bahurim, who
+cursed me with a grievous curse in the day when I went to Mahanaim; but he came down to meet me at the Jordan, and I swore
+to him by Yahweh, saying, "I will not put you to death with the sword." Now therefore don't hold him guiltless, for you
+are a wise man; and you will know what you ought to do to him, and you shall bring his gray head down to Sheol with
+blood* (2:8–9). *With you*: he is in Jerusalem, near the new king. *A grievous curse* is *qəlālâ nimreṣeṯ*, a word the
+WLC has elsewhere only in Job 6:25 and Micah 2:10. The oath at the Jordan was *You will not die* (2 Samuel 19:23); David's
+report of it adds *with the sword*. *Don't hold him guiltless* (*ʾal-tənaqqēhû*) is the verb of *Yahweh will not hold
+him guiltless* (Exodus 20:7). **Two readings, recorded:** that David kept the letter of an oath sworn for his own lifetime
+and passed Shimei to his son, or that the charge undoes the oath. The text gives both and does not reconcile them. *With
+blood* answers the *man of blood* Shimei called David (16:7–8). See [[David's Charge to Solomon]],
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]], and
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 1 Kings 2:8–9; 2 Samuel
+16:7–8; 19:23; Exodus 20:7; Job 6:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### Ahead (not yet ingested)
 
-On his deathbed David tells Solomon *I swore to him by Yahweh, saying, 'I will not put you to death with the sword.' Now
-therefore don't hold him guiltless … bring his gray head down to Sheol with blood* (1 Kings 2:8–9). The oath at the
-Jordan was *You will not die* (19:23); David's report of it adds *with the sword*. Solomon confines him to Jerusalem on
-pain of death if he crosses [[The Brook Kidron]] (2:36–37); he goes to Gath after two runaway slaves, and Solomon has him
-killed: *Yahweh will return your wickedness on your own head* (2:39–46), the shape of his own curse on David, *Yahweh has
-returned on you … you are caught by your own mischief*. See
-[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: WEB 1 Kings 2:8–9, 36–46
-checked at bible-api.com (`translation=web`), 2026-12-09.
+Solomon confines him to Jerusalem on pain of death if he crosses [[The Brook Kidron]] (2:36–37); he goes to Gath after
+two runaway slaves, and Solomon has him killed: *Yahweh will return your wickedness on your own head* (2:39–46), the
+shape of his own curse on David, *Yahweh has returned on you … you are caught by your own mischief*. See
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: WEB 1 Kings 2:36–46 checked at
+bible-api.com (`translation=web`), 2026-12-09.
 
 ## Timeline / key events
 - Comes out of Bahurim cursing David, throws stones and dust; calls him *man of blood*; spared at David's word —
   2 Samuel 16:5–13, [[Ziba and Shimei]].
 - Comes down to the Jordan with a thousand Benjamites, *the first of all the house of Joseph*; confesses, *I have
   sinned*; Abishai refused again; sworn safe, *You will not die* — 2 Samuel 19:16–23, [[Shimei and Mephibosheth Meet the King]].
-- *(Not yet ingested.)* Named in David's charge to Solomon; confined to Jerusalem; killed after going to Gath — 1 Kings
-  2:8–9, 36–46.
+- Named in David's charge to Solomon: *don't hold him guiltless* — 1 Kings 2:8–9, [[David's Charge to Solomon]].
+- *(Not yet ingested.)* Confined to Jerusalem; killed after going to Gath — 1 Kings 2:36–46.
 
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:8–9; not present; *Shimei the son of Gera, the Benjamite, of Bahurim*;
+  *don't hold him guiltless*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:16–23; *Don't let my lord impute iniquity to me*; *I have sinned*; *the first of all the
   house of Joseph*; *You will not die*.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; *Be gone, be gone, you man of blood*; *Yahweh has delivered the kingdom into

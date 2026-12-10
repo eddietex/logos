@@ -639,7 +639,7 @@ himself. The people *took notice of it, and it pleased them; as whatever the kin
 *understood that day that it was not of the king to kill Abner* (3:36–37). To his servants he says *a prince and a great
 man has fallen today in Israel*, and of himself, *I am weak today, though anointed king. These men, the sons of Zeruiah
 are too hard for me. May Yahweh reward the evildoer according to his wickedness* (3:38–39). He leaves Joab unpunished;
-he names him to Solomon at the end (1 Kings 2:5–6, WEB checked; not yet ingested). See [[Joab Murders Abner]],
+he names him to Solomon at the end (1 Kings 2:5–6; see [[David's Charge to Solomon]]). See [[Joab Murders Abner]],
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
 [[Fallen in Israel - David's Laments for Saul, Jonathan, and Abner]], and
 [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]].
@@ -1365,6 +1365,28 @@ formula in the WLC files checked. The old man on his bed who blesses God for a s
 48:11). The narrator does not show the scene; it is Jonathan's. See [[Adonijah Takes Hold of the Altar]]. Source: stored
 WEB 1 Kings 1:43–48; 1 Samuel 25:32; Genesis 47:31; 48:11. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I am going the way of all the earth* — 1 Kings 2:1–12
+
+*Now the days of David came near that he should die; and he commanded Solomon his son* (2:1): the words of Israel's and
+Moses' last days (Genesis 47:29; Deuteronomy 31:14), each followed by a charge. His charge has two halves. The first is
+Moses' and Joshua's: *I am going the way of all the earth* (Joshua 23:14), *be strong*, *keep the instruction of Yahweh
+… as written in the law of Moses, that you may prosper* (Deuteronomy 29:9; Joshua 1:7), and the promise to his house
+quoted with an *if*: *If your children are careful of their way … there shall not fail you … a man on the throne of
+Israel* (2:4). Nathan's oracle had no such condition on the throne (2 Samuel 7:14–16); the wiki records both. The second
+half is about three men. Joab, for *what he did to me* and to *Abner the son of Ner* and *Amasa the son of Jether*:
+*don't let his gray head go down to Sheol in peace* (2:5–6). *The sons of Barzillai*: *show kindness … among those who
+eat at your table* (2:7). Shimei, to whom *I swore … I will not put you to death with the sword*: *don't hold him
+guiltless … bring his gray head down to Sheol with blood* (2:8–9). The oath at the Jordan had been *You will not die* (2
+Samuel 19:23); the charge and the oath are recorded side by side, not reconciled. He calls Solomon wise twice (2:6, 9).
+*David slept with his fathers, and was buried in David's city* (2:10), the first narrated use of the formula that Nathan
+had spoken to him, *when you sleep with your fathers* (2 Samuel 7:12). *Forty years … seven years in Hebron, and …
+thirty-three years in Jerusalem* (2:11; 2 Samuel 5:5 has *seven years and six months*). Chronicles gives him Abraham's
+*good old age* (1 Chronicles 29:28); Kings does not. See [[David's Charge to Solomon]],
+[[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]], and
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 1 Kings 2:1–12; 2 Samuel
+5:5; 7:12–16; 19:23. 1 Chronicles 29:26–28 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1546,6 +1568,9 @@ WEB 1 Kings 1:43–48; 1 Samuel 25:32; Genesis 47:31; 48:11. Hebrew WLC (OpenScr
   prince over Israel and over Judah* — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
 - Reported to have bowed on his bed and blessed Yahweh *who has given one to sit on my throne today, my eyes even seeing
   it* — 1 Kings 1:47–48, [[Adonijah Takes Hold of the Altar]].
+- Charges Solomon on his deathbed: *I am going the way of all the earth*; *be strong*; keep the law of Moses; the promise
+  with an *if*; Joab, the sons of Barzillai, Shimei; *slept with his fathers, and was buried in David's city* after forty
+  years — 1 Kings 2:1–12, [[David's Charge to Solomon]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1698,6 +1723,8 @@ WEB 1 Kings 1:43–48; 1 Samuel 25:32; Genesis 47:31; 48:11. Hebrew WLC (OpenScr
   place*; *I have appointed him to be prince*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43, 47–48; in Jonathan's report; *the king bowed himself on the bed*; *Blessed be
   Yahweh, the God of Israel*.
+- [[David's Charge to Solomon]] — 1 Kings 2:1–11; *I am going the way of all the earth*; *don't let his gray head go down to Sheol in
+  peace*; *show kindness to the sons of Barzillai*; *David slept with his fathers*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

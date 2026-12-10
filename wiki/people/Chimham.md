@@ -36,12 +36,13 @@ Source: stored WEB 2 Samuel 19:37–40. WEB 1 Kings 2:7; Jeremiah 41:17 checked 
 ## Timeline / key events
 - Offered by Barzillai and taken over the Jordan with the king to Gilgal — 2 Samuel 19:37–40,
   [[Barzillai and the Quarrel over the King]]
-- *(Not yet ingested.)* *The sons of Barzillai* at Solomon's table — 1 Kings 2:7
+- *The sons of Barzillai* commended to Solomon's table; he is not named — 1 Kings 2:7, [[David's Charge to Solomon]]
 - *(Not yet ingested.)* *Geruth Chimham, which is by Bethlehem* — Jeremiah 41:17
 
 ## Appears in
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37–40; *your servant Chimham*; *I will do to him that which
   shall seem good to you*.
+- [[David's Charge to Solomon]] — 1 Kings 2:7; not named; *the sons of Barzillai the Gileadite*, the reason he is usually read as a son.
 
 ## Related people
 - [[Barzillai (the Gileadite)]] — who sends him in his place

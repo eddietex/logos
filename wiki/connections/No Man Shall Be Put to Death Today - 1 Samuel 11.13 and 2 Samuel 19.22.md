@@ -14,7 +14,8 @@ tags: [connection]
   bring the king over the Jordan. Abishai: *Shouldn't Shimei be put to death for this, because he cursed Yahweh's
   anointed?* David: *Shall any man be put to death today in Israel? For don't I know that I am king over Israel today?*
   *The king said to Shimei, "You will not die." The king swore to him.*
-- **1 Kings 2:8–9, 26** *(not yet ingested; WEB checked)* — David to Solomon of Shimei: *I swore to him by Yahweh, saying,
+- [[David's Charge to Solomon]] — **1 Kings 2:8–9** (stored WEB), with **1 Kings 2:26** *(not yet ingested; stored WEB)* — David to Solomon of
+  Shimei: *I swore to him by Yahweh, saying,
   'I will not put you to death with the sword.' Now therefore don't hold him guiltless*. Solomon to Abiathar: *you are
   worthy of death. But I will not at this time put you to death.*
 

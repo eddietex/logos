@@ -337,6 +337,20 @@ Solomon* from 1:51 on. See [[Adonijah Takes Hold of the Altar]],
 [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]. Source: stored WEB 1 Kings 1:41–53; 1 Samuel 14:45; 2 Samuel
 14:11.
 
+### *You are a wise man* — 1 Kings 2:1–12
+
+His father's charge is spoken to him and he answers nothing. *Be strong … and show yourself a man; and keep the
+instruction of Yahweh your God … that you may prosper* (2:2–3); the promise with its *if*, *If your children are careful
+of their way* (2:4); and three men left to him — Joab, *do therefore according to your wisdom* (2:6); the sons of
+Barzillai, to *eat at your table* (2:7); Shimei, *you are a wise man; and you will know what you ought to do to him*
+(2:9). David calls him wise twice before Yahweh gives him *a wise and understanding heart* (3:12, stored WEB; not yet
+ingested). Then *Solomon sat on David his father's throne; and his kingdom was firmly established* (2:12), the verb of
+Nathan's *I will establish his kingdom* (2 Samuel 7:12). *Šālôm*, in his name, is the word David's charge turns on: Joab
+not to go down *in peace* (2:6). See [[David's Charge to Solomon]],
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]], and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:1–12; 3:12;
+2 Samuel 7:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -363,6 +377,8 @@ Solomon* from 1:51 on. See [[Adonijah Takes Hold of the Altar]],
 - Proverbs 25:1 — named in the heading of the collection copied by Hezekiah's men. [[The Glory of Kings]]
 
 - Song of Solomon 8:8–12 — family and vineyard exchange. [[Our Sister and My Own Vineyard]]
+- Charged by David on his deathbed; *sat on David his father's throne; and his kingdom was firmly established* — 1 Kings
+  2:1–12, [[David's Charge to Solomon]].
 
 ## Appears in
 
@@ -432,6 +448,7 @@ Solomon* from 1:51 on. See [[Adonijah Takes Hold of the Altar]],
 - [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43–53; *Solomon sits on the throne of the kingdom*; *If he shows
   himself a worthy man*; *Go to your house*.
+- [[David's Charge to Solomon]] — 1 Kings 2:1–9, 12; charged; *you are a wise man*; *sat on David his father's throne*.
 
 ## Related people
 

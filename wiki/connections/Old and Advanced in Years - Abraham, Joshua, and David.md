@@ -61,3 +61,12 @@ Sources: stored WEB Genesis 18:10–14; 24:1–9; Joshua 13:1–7; 23:1–2; 1 S
 from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`,
 `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`, 2026-12-10; occurrence claims
 cover those files only.
+
+### 1 Kings 2:1 — the days came near
+
+The old age of 1 Kings 1:1 ends at 2:1: *Now the days of David came near that he should die; and he commanded Solomon his
+son*. Abraham's *old, and well stricken in age* came before he sent for a wife for Isaac (Genesis 24:1); Joshua's before
+the land was divided and before his farewell, *I am going the way of all the earth* (Joshua 23:14); David's before his
+charge, which uses the same words (1 Kings 2:2). See [[David's Charge to Solomon]] and
+[[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]. Source: stored WEB Genesis 24:1;
+Joshua 13:1; 23:1–14; 1 Kings 1:1; 2:1–2.

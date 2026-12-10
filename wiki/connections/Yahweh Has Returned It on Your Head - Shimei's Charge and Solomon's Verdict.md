@@ -15,6 +15,8 @@ tags: [connection]
   caught by your own mischief, because you are a man of blood!* Stored WEB.
 - [[Ziba and Shimei]] — **2 Samuel 16:12** — *It may be that Yahweh will … repay me good for the cursing of me today.*
   Stored WEB.
+- [[David's Charge to Solomon]] — **1 Kings 2:8–9** — *I swore to him by Yahweh … Now therefore don't hold him guiltless … you shall
+  bring his gray head down to Sheol with blood.* Stored WEB.
 - **1 Kings 2:32–33** *(not yet ingested; WEB checked)* — of Joab: *Yahweh will return his blood on his own head.*
 - **1 Kings 2:44** *(not yet ingested; WEB checked)* — Solomon to Shimei: *You know in your heart all the wickedness that
   you did to David my father. Therefore Yahweh will return your wickedness on your own head.*
@@ -71,3 +73,13 @@ oath of 19:23 was for David's lifetime only, *today*, as his own words put it. T
 does not reconcile them. See [[Shimei and Mephibosheth Meet the King]], [[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]], and
 [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:16–23. WEB
 1 Kings 2:8–9 checked at bible-api.com, 2026-12-09.
+
+### 1 Kings 2:8–9 now ingested
+
+[[David's Charge to Solomon]] gives the charge in full. *Shimei … who cursed me with a grievous curse* (*qəlālâ nimreṣeṯ*; *nimrāṣ* is in the WLC
+only here, Job 6:25, and Micah 2:10); *but he came down to meet me at the Jordan, and I swore to him by Yahweh*; *don't
+hold him guiltless* (*ʾal-tənaqqēhû*, the verb of Exodus 20:7, *Yahweh will not hold him guiltless*); *you shall bring
+his gray head down to Sheol with blood*. The *blood* Shimei laid on David's head (2 Samuel 16:8) is the word David's
+charge ends on. The two readings of the oath recorded above stand. See
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 2 Samuel 16:8; 19:23; 1
+Kings 2:8–9; Exodus 20:7; Job 6:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

@@ -1,0 +1,64 @@
+---
+type: connection
+subtype: prophecy-fulfillment
+tags: [connection]
+---
+# Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36
+
+## Passages involved
+
+- [[Yahweh's Covenant with David]] — **2 Samuel 7:12** — *When your days are fulfilled, and you sleep with your fathers,
+  I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom.* Stored
+  WEB.
+- [[David's Charge to Solomon]] — **1 Kings 2:10–12** — *David slept with his fathers, and was buried in David's city …
+  Solomon sat on David his father's throne; and his kingdom was firmly established.* Stored WEB.
+- [[Joseph and the Famine]] — **Genesis 47:30** — *but when I sleep with my fathers, you shall carry me out of Egypt.*
+  Stored WEB.
+- [[A Song to Witness Against Israel]] — **Deuteronomy 31:16** — *Behold, you shall sleep with your fathers.* Stored WEB.
+- **1 Kings 11:43** *(not yet ingested; stored WEB)* — *Solomon slept with his fathers, and was buried in his father
+  David's city; and Rehoboam his son reigned in his place.*
+- **Acts 2:29** *(not yet ingested; WEB checked)* — *the patriarch David … both died and was buried, and his tomb is with
+  us to this day.*
+- **Acts 13:36** *(not yet ingested; WEB checked)* — *For David, after he had in his own generation served the counsel of
+  God, fell asleep, and was laid with his fathers, and saw decay.*
+
+## Analysis
+
+**Said, then done.** Nathan's oracle sets the promise in David's death: *When your days are fulfilled* (*kî yimləʾû
+yāmeyḵā*), *and you sleep with your fathers* (*wəšāḵaḇtā ʾeṯ-ʾăḇōṯeyḵā*), *I will set up your offspring after you … and I
+will establish his kingdom* (*wahăḵînōṯî ʾeṯ-mamlaḵtô*, 2 Samuel 7:12, WLC). 1 Kings 2:10–12 tells the three in order:
+*David slept with his fathers* (*wayyiškaḇ dāwiḏ ʿim-ʾăḇōṯāyw*), *Solomon sat on David his father's throne*, *and his
+kingdom was firmly established* (*wattikkōn malḵuṯô məʾōḏ*). The verb of *establish* (*kûn*) is the same; the noun
+differs (*mamlāḵâ* there, *malḵûṯ* here). The narrator does not say *as Yahweh had spoken*; the words do the work. The
+*days* also match: *when your days are fulfilled* (7:12), *the days of David came near* and *the days that David reigned*
+(1 Kings 2:1, 11).
+
+**The formula begins here.** *Sleep with the fathers* is spoken three times before it is narrated: by Israel of himself
+(Genesis 47:30), by Yahweh to Moses (Deuteronomy 31:16), and by Yahweh through Nathan to David (2 Samuel 7:12). In the
+WLC every narrated *wayyiškaḇ (X) ʿim-ʾăḇōṯāyw* is in Kings and Chronicles, thirty-three verses, and 1 Kings 2:10 is the
+first. From here on it closes almost every reign. The next is Solomon's, in the same words and the same city (11:43).
+
+**The rest of the oracle.** 2 Samuel 7:13 goes on: *He will build a house for my name, and I will establish the throne of
+his kingdom forever.* 1 Kings 2:12 fulfils 7:12; the house for the name is still ahead (1 Kings 5–8, not yet ingested).
+And David's own quotation of the promise two verses earlier adds an *if* that 7:12–16 does not have (1 Kings 2:4); see
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+
+**In Acts.** Two sermons in Acts turn on David's death and burial. Peter: David *both died and was buried, and his
+tomb is with us to this day* (Acts 2:29), so *neither will you allow your Holy One to see decay* (Acts 2:27, quoting
+Psalm 16:10; the WEB Psalm reads *corruption*) cannot be about David. Paul: David *fell asleep, and was laid with his
+fathers, and saw decay* (Acts 13:36), and *he whom God raised up saw no decay* (13:37). *Fell asleep … laid with his
+fathers* is the Kings formula in Greek dress (*ekoimēthē*, recalled, not checked against the Greek text). See
+[[The Hope of Resurrection in the Old Testament]].
+
+## Significance
+
+The promise to David was tied to his death, and 1 Kings 2:10–12 is the first half of its keeping: the father sleeps, the
+son sits, the kingdom is established. The New Testament reads the same verse the other way: David's grave is proof that
+the promise was about someone after him. See [[Covenant]], [[Kingship and Empire]], [[Burial and the Grave]], [[David]],
+[[Solomon]], [[Established King over Israel - Saul, David, and Solomon]], and
+[[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]].
+
+Sources: stored WEB Genesis 47:30; Deuteronomy 31:16; 2 Samuel 7:12–13; 1 Kings 2:1–12; 11:43. Acts 2:27, 29; 13:36–37;
+Psalm 16:10 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures
+morphhb), all 39 files, checked 2026-12-10; occurrence claims cover those files. The Greek of Acts 13:36 is recalled, not
+checked.

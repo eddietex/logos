@@ -78,6 +78,9 @@ without concealing the coming covenant crisis.
 - [[The Song That Will Not Be Forgotten - Deuteronomy 8 and 31]]
 - [[I Will Not Forsake You - Deuteronomy 31, Joshua 1, and Hebrews 13]]
 - [[Over the Tent and Before the People - Where the Cloud Stood]]
+- [[David's Charge to Solomon]] (1 Kings 2:1–2, 10) — *the days of David came near*; *be strong*; *slept with his fathers*
+- [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]
+- [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 
 ## Notes
 

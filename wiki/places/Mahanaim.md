@@ -91,6 +91,7 @@ assertion of deliberate allusion. See [[The Dance of Mahanaim - Genesis 32.1-2 a
 Source: stored WEB Song of Solomon 6:11–7:9.
 
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:8; *in the day when I went to Mahanaim*; Barzillai's sons *came to me when I fled* (2:7).
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32; *He had provided the king with sustenance while he
   stayed at Mahanaim*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:24–19:8; the two gates, the roof, the room over the gate; *the king is

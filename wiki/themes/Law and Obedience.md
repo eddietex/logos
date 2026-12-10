@@ -1692,6 +1692,15 @@ court, or whether the proposal was a plea for time. Recorded, not resolved. See 
 [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]]. Source: stored WEB Genesis
 20:12; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 27:22; 2 Samuel 13:12–16. Hebrew WLC, 2026-12-09.
 
+### *Written in the law of Moses* — 1 Kings 2:2–4
+
+David's charge gives the king Deuteronomy's terms: *keep the instruction of Yahweh your God, to walk in his ways, to keep
+his statutes, his commandments, his ordinances, and his testimonies, according to that which is written in the law of
+Moses, that you may prosper* (2:3). *The law of Moses* is not named in 1 or 2 Samuel. *That you may prosper* (*ləmaʿan
+taśkîl*) is in the WLC only at Deuteronomy 29:9 (WLC 29:8), Joshua 1:7, and here; and the throne itself is made to depend
+on the sons' obedience (2:4). See [[David's Charge to Solomon]] and [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]].
+Source: stored WEB Deuteronomy 29:9; Joshua 1:7; 1 Kings 2:2–4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2074,6 +2083,7 @@ court, or whether the proposal was a plea for time. Recorded, not resolved. See 
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:1–12; duties of chance encounters, distinctions of kinds, and the fringes.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:14–15, 23–24; the covenant's *if*, and Samuel as teacher.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13–14; *You have not kept the commandment of Yahweh*.
+- [[David's Charge to Solomon]] — 1 Kings 2:3–4; *keep the instruction of Yahweh … as written in the law of Moses, that you may prosper*.
 
 ## Related themes
 

@@ -345,6 +345,8 @@ the kindness stays.
 - 1 Chronicles 17:1–15; 22:7–10; 28:2–7 *(not yet ingested)* — the parallel and David's two retellings
 - Luke 1:32–33; Acts 2:30; Hebrews 1:5 *(not yet ingested)* — the throne of David and the Son
 - [[David's Song of Deliverance]] (2 Samuel 22:1, 51) — *from all his enemies*; *to David and to his offspring, forever more*
+- [[David's Charge to Solomon]] (1 Kings 2:4, 10–12) — the promise quoted with an *if*; *David slept with his fathers*; *his kingdom was firmly established*
+- [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 
 ## Notes
 

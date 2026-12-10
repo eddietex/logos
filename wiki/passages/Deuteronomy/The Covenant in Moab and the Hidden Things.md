@@ -140,6 +140,8 @@ WEB text, copied from the stored source; the full unit is retained for context.
 - [[Fire and Sulfur from the Sky]]
 - [[Blot Out - The Flood, Amalek, and God's Book]]
 - [[Moab and Ammon - The Two Nations Born in the Cave]]
+- [[David's Charge to Solomon]] (1 Kings 2:3) — *that you may prosper in all that you do*
+- [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]
 
 ## Notes
 

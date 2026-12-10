@@ -111,6 +111,8 @@ as surely bring *all the evil things* if Israel breaks the covenant and serves o
   the evil set before Israel, here spoken as two certainties.
 - [[The Angel at Bochim]] — Judges 2:3; *I will not drive them out*, as 23:13 warned.
 - [[The Nations Left to Test Israel]] — Judges 3:5–6; the marriages 23:12 warned of.
+- [[David's Charge to Solomon]] (1 Kings 2:2–4) — *I am going the way of all the earth*; *with all their heart and with all their soul*
+- [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]
 
 ## Notes
 

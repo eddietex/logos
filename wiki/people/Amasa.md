@@ -66,13 +66,23 @@ See [[Sheba's Revolt]], [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20
 2 Samuel 2:23; 20:4–12. WEB 1 Kings 2:5, 32 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-09.
 
+### *Amasa the son of Jether* — 1 Kings 2:5
+
+The second of *the two captains of the armies of Israel* in David's charge: *Abner the son of Ner, and … Amasa the son of
+Jether, whom he killed, and shed the blood of war in peace, and put the blood of war on his sash* (2:5). The sash is
+Joab's at Gibeon (2 Samuel 20:8), and *in peace* is Joab's greeting, *Is it well with you, my brother?* (20:9). The
+father's name is *Jether* here and in Joab's sentence (2:32), against *Ithra the Israelite* at 2 Samuel 17:25; recorded
+above, not resolved. See [[David's Charge to Solomon]]. Source: stored WEB 1 Kings 2:5, 32; 2 Samuel 17:25; 20:8–10.
+
 ## Timeline / key events
 - Set by Absalom over the army in Joab's place — 2 Samuel 17:25, [[David at Mahanaim]]
 - Offered the army by David on oath, *instead of Joab* — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]]
 - Late to the muster; killed by Joab at the great stone in Gibeon — 2 Samuel 20:4–12, [[Sheba's Revolt]]
-- *(Not yet ingested.)* Named in David's charge to Solomon and in Joab's sentence — 1 Kings 2:5, 32
+- Named in David's charge to Solomon — 1 Kings 2:5, [[David's Charge to Solomon]].
+- *(Not yet ingested.)* Named in Joab's sentence — 1 Kings 2:32
 
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Amasa the son of Jether*.
 - [[Sheba's Revolt]] — 2 Samuel 20:4–12; *he stayed longer than the set time*; *Is it well with you, my brother?*; *Amasa lay
   wallowing in his blood in the middle of the highway*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13; *Aren't you my bone and my flesh?*; *captain of the army … instead of Joab*.

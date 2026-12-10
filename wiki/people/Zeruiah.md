@@ -100,6 +100,7 @@ with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Hims
 - Named in Abishai's patronymic when he rescues David from Ishbibenob — 2 Samuel 21:17, [[The Philistine Giants Fall]].
 - Named as the mother of Abishai and Joab in the list of the mighty men — 2 Samuel 23:18, 37, [[David's Mighty Men]]
 - Named in Joab's patronymic as he follows Adonijah — 1 Kings 1:7, [[Adonijah Exalts Himself]].
+- Named in Joab's patronymic in David's charge — 1 Kings 2:5, [[David's Charge to Solomon]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; not present; *Joab the son of Zeruiah*.
@@ -116,6 +117,7 @@ with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Hims
   of Zeruiah*.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; not present; named in Abishai's matronymic, *Abishai
   the son of Zeruiah*.
+- [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Joab the son of Zeruiah*.
 
 ## Related people
 - [[Abigail (sister of Zeruiah)]] — her sister, mother of Amasa (2 Samuel 17:25; 1 Chronicles 2:16)

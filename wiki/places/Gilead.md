@@ -245,6 +245,7 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 See [[David's Census and the Threshing Floor]] and [[Tahtim Hodshi]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:7; *the sons of Barzillai the Gileadite*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; a station on the census route.
 
 - [[The Death of Absalom]] — 2 Samuel 18:6; the battle in the forest of Ephraim, east of the Jordan.

@@ -3785,6 +3785,18 @@ earlier narrator's note is *Yahweh loved him*, 2 Samuel 12:24). The formula is D
 word to Abigail, *who sent you today to meet me* (1 Samuel 25:32). Solomon's answer to Adonijah names no God (1:52). See
 [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:47–48, 52; 1 Samuel 25:32.
 
+### *Then Yahweh may establish his word* — 1 Kings 2:1–12
+
+Yahweh does not speak or act, and is named three times, all in David's mouth: *keep the instruction of Yahweh your God*
+(2:3); *then Yahweh may establish his word which he spoke concerning me* (2:4); *I swore to him by Yahweh* (2:8). The word
+David quotes, *If your children are careful of their way … there shall not fail you … a man on the throne of Israel*
+(2:4), has a condition that Nathan's oracle as told does not (2 Samuel 7:14–16); the wiki records both. *The instruction
+of Yahweh* is *mišmereṯ YHWH*, *the charge of Yahweh*, otherwise a priestly phrase (Leviticus 8:35; Numbers 9:19, 23). The
+narrator does not say that Yahweh established Solomon's kingdom; he says *his kingdom was firmly established* (2:12),
+the passive of Nathan's *I will establish his kingdom* (2 Samuel 7:12). See [[David's Charge to Solomon]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:1–12;
+2 Samuel 7:12–16; Leviticus 8:35; Numbers 9:19, 23. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -4213,6 +4225,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - Works *a great victory* by Eleazar and Shammah; receives the water of Bethlehem poured out — [[David's Mighty Men]]
 - Named first in 1 Kings in oaths: *by Yahweh your God*; *As Yahweh lives, who has redeemed my soul* —
   [[Nathan and Bathsheba Before David]]
+- Named only in David's charge: *the instruction of Yahweh*; *Yahweh may establish his word*; *I swore to him by Yahweh* —
+  1 Kings 2:3–4, 8, [[David's Charge to Solomon]].
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
@@ -5082,6 +5096,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   so*; *even so may he be with Solomon*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:47–48; named only in Jonathan's report; *Blessed be Yahweh, the God of Israel, who has
   given one to sit on my throne today*.
+- [[David's Charge to Solomon]] — 1 Kings 2:3–4, 8; named only in David's charge; *Then Yahweh may establish his word which he spoke
+  concerning me*.
 
 ## Related people
 

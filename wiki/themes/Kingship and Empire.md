@@ -1289,6 +1289,16 @@ The new king's first exercise of power is a conditional sparing: *If he shows hi
 is found in him, he shall die* (1:52). See [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:5, 11, 18,
 41–53.
 
+### *His kingdom was firmly established* — 1 Kings 2:1–12
+
+The first charge of a dying king to his son in the narrative: law first (2:2–4), then the settling of men (2:5–9). The reign closes with the
+summary Kings will give for every king, death, burial, years, successor (2:10–12): *forty years … seven years in Hebron
+… thirty-three years in Jerusalem*, and *Solomon sat on David his father's throne; and his kingdom was firmly
+established* (*wattikkōn malḵuṯô məʾōḏ*), the verb of Nathan's *I will establish his kingdom* (2 Samuel 7:12). See [[David's Charge to Solomon]],
+[[Established King over Israel - Saul, David, and Solomon]], and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:1–12; 2 Samuel
+7:12. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1603,6 +1613,7 @@ is found in him, he shall die* (1:52). See [[Adonijah Takes Hold of the Altar]].
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:33–40; the king's mule, the horn of oil, *Long live king Solomon!*; *I have appointed him to be prince*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43–53; *has made Solomon king*; *sits on the throne of the kingdom*;
   Adonijah bows to *king Solomon*.
+- [[David's Charge to Solomon]] — 1 Kings 2:1–12; David's charge; *Solomon sat on David his father's throne; and his kingdom was firmly established*.
 
 ## Related themes
 

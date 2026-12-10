@@ -10,7 +10,7 @@ tags: [connection]
 - [[Joab Murders Abner]] — **2 Samuel 3:26, 28–29** — *but David didn't know it* … *I and my kingdom are guiltless
   before Yahweh forever of the blood of Abner the son of Ner. Let it fall on the head of Joab, and on all his father's
   house.*
-- **1 Kings 2:5–6** *(not yet ingested; WEB checked at bible-api.com)* — David to Solomon: *you know also what Joab the
+- [[David's Charge to Solomon]] — **1 Kings 2:5–6** (stored WEB) — David to Solomon: *you know also what Joab the
   son of Zeruiah did to me, even what he did to the two captains of the armies of Israel, to Abner the son of Ner, and
   to Amasa the son of Jether, whom he killed, and shed the blood of war in peace … don't let his gray head go down to
   Sheol in peace.*
@@ -83,3 +83,14 @@ greets Amasa with *hăšālôm*, *Is it well?* (20:9), and he wears *a sash with
 David with his robe (1 Samuel 18:4); in 2 Samuel it occurs only at 18:11 and 20:8. See [[Amasa]] and
 [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 1 Samuel 18:4; 2 Samuel 18:11; 20:8–10. WEB
 1 Kings 2:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 2:5–6 now ingested
+
+[[David's Charge to Solomon]]: *you know also what Joab the son of Zeruiah did to me, even what he did to the two captains*. David names his
+own wrong first and the two dead men after it; at Hebron he had said the opposite, that he and his kingdom were
+*guiltless* of Abner's blood (2 Samuel 3:28). *Dəmê milḥāmâ*, *the blood of war*, is in the WLC only in 1 Kings 2:5,
+twice. The verse's *in peace* (*bəšālōm*) is answered in the next: *don't let his gray head go down to Sheol in peace*
+(2:6), the same two words, and Shimei's sentence ends *with blood* (*bəḏām*, 2:9). *Do therefore according to your
+wisdom* (2:6) leaves the manner to Solomon; the narrative carries it out at 2:28–34 (stored WEB; not yet ingested). See
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 2 Samuel 3:28; 1 Kings
+2:5–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

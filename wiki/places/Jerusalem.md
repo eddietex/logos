@@ -117,7 +117,7 @@ bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphh
 
 The summary of David's reign puts the larger part of it here: *in Jerusalem he reigned thirty-three years over all Israel
 and Judah* (*ûḇîrûšālaim*, 5:5, WLC). The city is still the Jebusites' when the verse is spoken, and the next verses tell
-how David took it (5:6–9). 1 Kings 2:11 and 1 Chronicles 29:27 repeat the thirty-three years (WEB checked). See
+how David took it (5:6–9). 1 Kings 2:11 and 1 Chronicles 29:27 repeat the thirty-three years (see [[David's Charge to Solomon]]). See
 [[David King over All Israel]]. Source: stored WEB 2 Samuel 5:5–9. WEB 1 Kings 2:11; 1 Chronicles 29:27 checked at
 bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
@@ -267,6 +267,7 @@ Chronicles names that floor as the site of the temple (1 Chronicles 22:1; 2 Chro
 [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:11; *he reigned thirty-three years in Jerusalem*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:8, 16; where the count ends; the angel's hand stretched out toward it and stopped.
 - [[Sheba's Revolt]] — 2 Samuel 20:2–3, 7, 22; *from the Jordan even to Jerusalem*; *David came to his house at Jerusalem*;
   the concubines shut up; Joab returns.

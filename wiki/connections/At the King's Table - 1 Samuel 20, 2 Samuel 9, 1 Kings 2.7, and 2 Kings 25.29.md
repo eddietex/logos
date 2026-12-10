@@ -15,8 +15,8 @@ tags: [connection]
   in both his feet.* Stored WEB.
 - [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:28** — Mephibosheth: *all my father's house were but dead men before my lord the
   king; yet you set your servant among those who ate at your own table.* Stored WEB.
-- **1 Kings 2:7** *(not yet ingested)* — David to Solomon: *show kindness to the sons of Barzillai the Gileadite, and let
-  them be among those who eat at your table; for so they came to me when I fled from Absalom your brother.* WEB checked.
+- [[David's Charge to Solomon]] — **1 Kings 2:7** — David to Solomon: *show kindness to the sons of Barzillai the Gileadite, and let
+  them be among those who eat at your table; for so they came to me when I fled from Absalom your brother.* Stored WEB.
 - **1 Kings 4:27** *(not yet ingested)* — *all who came to king Solomon's table*. WEB checked.
 - **2 Kings 25:27–30** *(not yet ingested)* — Evil-merodach *lifted up the head of Jehoiachin king of Judah out of
   prison … Jehoiachin ate bread before him continually all the days of his life; and for his allowance, there was a
@@ -93,3 +93,13 @@ can no longer *taste what I eat or what I drink* (19:35), and sends [[Chimham]] 
 *that which shall seem good to you* (19:38). The *sons of Barzillai* at Solomon's table (1 Kings 2:7) are the fulfilment
 of an offer made here and declined. Source: stored WEB 2 Samuel 19:33–38. WEB 1 Kings 2:7 checked at bible-api.com,
 2026-12-09.
+
+### 1 Kings 2:7 now ingested
+
+[[David's Charge to Solomon]] sets the table between two sentences of blood: Joab's gray head is not to go down *in peace* (2:6), Shimei's is to
+go down *with blood* (2:9), and between them *show kindness* (*ḥeseḏ*) *to the sons of Barzillai* (2:7). The reason David
+gives is *for so they came near to me* (*kî-ḵēn qārəḇû ʾēlay*) — *qārəḇû*, the verb of *the days of David came near* in
+2:1. *The sons* are not named; [[Chimham]] is the only one known to have gone over with the king (2 Samuel 19:37–40), and
+the text does not call him Barzillai's son. Barzillai declined the table for himself, *that I may die in my own city*
+(19:37); the charge gives it to the next generation, as 2 Samuel 9 gave Saul's table to Jonathan's son. Source: stored
+WEB 2 Samuel 19:33–40; 1 Kings 2:1–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

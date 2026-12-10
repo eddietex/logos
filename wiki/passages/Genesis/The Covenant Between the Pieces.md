@@ -492,6 +492,7 @@ it in every direction.
   that complete the faith.
 - [[A Dry Morsel with Quietness]] — Proverbs 17:2; the wise servant who shares the inheritance, beside Abram's *"one born in my house is my heir"* (15:3).
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; David answers the promise of an heir *who will proceed out of your body* with Abram's *Lord Yahweh*, seven times. See [[Lord Yahweh - The Address of Abram, Moses, and David]].
+- [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]] — *in peace … at a good old age* (15:15) against Joab's gray head, not *in peace* (1 Kings 2:6)
 
 ## Notes
 

@@ -953,6 +953,14 @@ here it saves a city, at the price of one man. Ecclesiastes' *poor wise man* who
 [[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]], and [[The Forgotten Wise Man]]. Source: stored WEB
 2 Samuel 13:3; 14:2–20; 16:23; 20:16–22; Ecclesiastes 9:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *You are a wise man* — 1 Kings 2:6, 9
+
+Before Yahweh gives Solomon *a wise and understanding heart* (3:12, stored WEB; not yet ingested), his father calls him
+wise twice, both times about a death: *Do therefore according to your wisdom* (*kəḥoḵmāṯəḵā*, only here in the WLC), of
+Joab (2:6); *for you are a wise man; and you will know what you ought to do to him*, of Shimei (2:9). *That you may
+prosper* (*taśkîl*, 2:3) is from the verb of insight. Wisdom's first task in Solomon's reign is judgment on men. See [[David's Charge to Solomon]].
+Source: stored WEB 1 Kings 2:3, 6, 9; 3:12. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1236,6 +1244,7 @@ here it saves a city, at the price of one man. Ecclesiastes' *poor wise man* who
 - [[The Glory of Kings]] — Proverbs 25:2, 12, 16–17, 28; The king's searching, the reprover and the hearing ear, the spirit without restraint.
 - [[Answer a Fool]] — Proverbs 26:4–5, 7, 9, 16; Two true sayings that require judgment; the proverb that needs a wise mouth.
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:18–17:13; the bribe that blinds the eyes of the wise.
+- [[David's Charge to Solomon]] — 1 Kings 2:6, 9; *Do therefore according to your wisdom*; *you are a wise man*.
 
 ## Related themes
 

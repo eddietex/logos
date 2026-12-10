@@ -45,7 +45,7 @@ judges righteously* (2:23).
 **What the wiki records and does not.** The New Testament passages do not cite 2 Samuel 16, and the verbal links are
 through the Greek (not checked) rather than the Hebrew. The wiki records the correspondence as typology, under that name,
 as it did for the Kidron crossing. It also records what does not fit: David's restraint is not permanent. He swears Shimei
-safe (19:23), and then on his deathbed tells Solomon *don't hold him guiltless* (1 Kings 2:8–9, WEB checked). See
+safe (19:23), and then on his deathbed tells Solomon *don't hold him guiltless* (1 Kings 2:8–9; see [[David's Charge to Solomon]]). See
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]].
 
 ## Significance

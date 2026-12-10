@@ -670,6 +670,8 @@ himself."***
   *"found in his hand"* of 44:16–17 is the theft law's phrase; the law asks double repayment, and
   sale only for a thief who cannot pay. See [[Laws of Property and Restitution]]
 - [[A Dry Morsel with Quietness]] — Proverbs 17:13; *"Whoever rewards evil for good"*, the steward's phrase at 44:4.
+- [[David's Charge to Solomon]] (1 Kings 2:6, 9) — Joab's and Shimei's gray heads to Sheol
+- [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]
 
 ## Notes
 

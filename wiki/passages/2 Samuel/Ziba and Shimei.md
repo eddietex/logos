@@ -331,7 +331,8 @@ the king weary, and refreshed, in a place the narrator does not name.
 - [[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]] — one witness
 - 2 Samuel 17:22, 27–29; 19:16–30; 21:1–14 *(not yet ingested; stored WEB)* — the Jordan; Mahanaim's supplies;
   Shimei's plea and Mephibosheth's; *his bloody house*
-- 1 Kings 2:8–9, 36–46; 11:35 *(not yet ingested; WEB checked)* — David's charge, Solomon's sentence; the kingdom given
+- [[David's Charge to Solomon]] (1 Kings 2:8–9) — David's charge
+- 1 Kings 2:36–46; 11:35 *(not yet ingested; WEB checked)* — Solomon's sentence; the kingdom given
 - 1 Chronicles 12:40; 22:8; 28:3 *(WEB checked)* — raisins at Hebron; *a man of war, and have shed blood*
 - Psalm 5:6; 7 (heading, WLC); 109:28 *(WEB checked)* — *the bloodthirsty … man*; Cush the Benjamite; *They may curse,
   but you bless*

@@ -243,7 +243,8 @@ mourn, buries Abner with honor, and leaves the reckoning to Yahweh.
   Hebron*
 - 2 Samuel 16:10; 19:22 *(not yet ingested)* — *What have I to do with you, you sons of Zeruiah?*
 - [[Sheba's Revolt]] (2 Samuel 20:8–10) — Joab kills Amasa *in the body*
-- 1 Kings 2:5–6, 28–34 *(not yet ingested)* — David's charge to Solomon, and Joab killed at the altar
+- [[David's Charge to Solomon]] (1 Kings 2:5–6) — David's charge to Solomon
+- 1 Kings 2:28–34 *(not yet ingested)* — Joab killed at the altar
 - [[Give Me Bread to Eat - Barah in 2 Samuel 3, 12, and 13]] — *to urge David to eat bread* (3:35), and the word's two later uses
 
 ## Notes

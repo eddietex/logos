@@ -859,6 +859,15 @@ WEB; not yet ingested). See [[Adonijah Takes Hold of the Altar]],
 [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]]. Source: stored WEB 1 Kings 1:13, 17,
 29–30, 51–52; 2:23–24; Genesis 25:33; 1 Samuel 14:45; 2 Samuel 14:11.
 
+### *I swore to him by Yahweh* — 1 Kings 2:8–9
+
+David reports his oath to Shimei as *I will not put you to death with the sword* (2:8); the oath at the Jordan, as told,
+was *You will not die* (2 Samuel 19:23). He follows it with *don't hold him guiltless … bring his gray head down to Sheol
+with blood* (2:9). Two readings are recorded: an oath kept to the letter for David's lifetime, or an oath undone by the
+charge. The text does not reconcile them. See [[David's Charge to Solomon]] and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:23; 1 Kings
+2:8–9.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1131,6 +1140,7 @@ WEB; not yet ingested). See [[Adonijah Takes Hold of the Altar]],
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:35–36; the oath of 1:30 carried out; *Amen. May Yahweh … say so*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:51–52; *Let king Solomon swear to me first*; a condition instead of
   an oath.
+- [[David's Charge to Solomon]] — 1 Kings 2:8–9; *I swore to him by Yahweh, saying, "I will not put you to death with the sword"*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

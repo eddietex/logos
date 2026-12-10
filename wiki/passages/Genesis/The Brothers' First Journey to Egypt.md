@@ -605,6 +605,8 @@ and the next pericope opens with the grain running out.
   *"his blood is required"* as the ambushers' own blood returning, by conscience rather than by trap.
 - [[The Young Man Void of Understanding]] — Proverbs 7:20; *ṣərôr-hakkesep̄*, the husband's *"bag of money"*, the phrase of
   the brothers' *"bundle of money"* (42:35).
+- [[David's Charge to Solomon]] (1 Kings 2:6, 9) — Joab's and Shimei's gray heads to Sheol
+- [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]
 
 ## Notes
 

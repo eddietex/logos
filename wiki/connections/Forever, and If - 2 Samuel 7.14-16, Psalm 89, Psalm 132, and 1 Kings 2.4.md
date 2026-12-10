@@ -14,7 +14,7 @@ tags: [connection]
   from him*
 - **Psalm 132:11–12** *(not yet ingested; WEB checked)* — *Yahweh has sworn to David in truth … If your children will
   keep my covenant … their children also will sit on your throne forever more*
-- **1 Kings 2:4; 9:4–7** *(not yet ingested; WEB checked)* — *If your children are careful of their way … there shall not
+- [[David's Charge to Solomon]] — **1 Kings 2:4** (stored WEB); **9:4–7** *(not yet ingested; stored WEB)* — *If your children are careful of their way … there shall not
   fail you … a man on the throne of Israel*; *But if you turn away from following me … I will cut off Israel*
 - **1 Chronicles 28:7** *(not yet ingested; WEB checked)* — *I will establish his kingdom forever if he continues to do my
   commandments*
@@ -100,3 +100,16 @@ Hebrew). The covenant is sure either way; what is open is whether the house matc
 [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]] and
 [[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source: stored WEB 2 Samuel 23:3–5.
 1 Kings 2:4 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 2:4 now ingested
+
+In [[David's Charge to Solomon]] the *if* is David's, and it is put in Yahweh's mouth: *Yahweh may establish his word which he spoke
+concerning me, saying, "If your children are careful of their way, to walk before me in truth with all their heart and
+with all their soul, there shall not fail you," he said, "a man on the throne of Israel."* The condition is in
+Deuteronomy's words: *with all their heart and with all their soul* (*bəḵol-ləḇāḇām ûḇəḵol-nap̄šām*) is in sixteen
+verses of the WLC, eleven of them in Deuteronomy and Joshua, and the verse before it sends Solomon to *the law of Moses*
+(2:3). *Lōʾ-yikkārēṯ ləḵā ʾîš*, *there shall not fail you a man*, is in the WLC at 1 Kings 2:4; 8:25; 9:5; 2 Chronicles
+6:16; 7:18, every time with or beside a condition; Jeremiah 33:17, *David will never lack a man to sit on the throne of
+the house of Israel* (*lōʾ-yikkārēṯ ləḏāwiḏ ʾîš*), has none (WEB checked at bible-api.com, 2026-12-10). The flag above stands: David
+quotes as Yahweh's a condition that Nathan's oracle as told in 2 Samuel 7 does not contain. Source: stored WEB 1 Kings
+2:3–4; 8:25; 9:4–5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.

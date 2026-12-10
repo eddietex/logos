@@ -70,3 +70,9 @@ chapter. The two years the Hebrew gives his father and him alike are the length 
 Sources: stored WEB 1 Samuel 13:1, 14; 2 Samuel 2:8–11; 4:2, 5–7; 5:1–5. WEB Acts 13:21 checked at bible-api.com
 (`translation=web`), 2026-11-18; WEB 1 Kings 15:25, 33 and 2 Kings 21:23 checked there 2026-11-30. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`,
 `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 1 Kings 2:11 now ingested
+
+The rounded figure is now on [[David's Charge to Solomon]]: *forty years … seven years in Hebron … thirty-three years in Jerusalem*. It is the
+first closing summary of a reign in Kings; the next is Solomon's, *The time that Solomon reigned in Jerusalem over all
+Israel was forty years* (1 Kings 11:42, stored WEB; not yet ingested). Source: stored WEB 1 Kings 2:11; 11:42.

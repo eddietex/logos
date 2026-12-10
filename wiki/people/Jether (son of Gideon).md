@@ -21,7 +21,7 @@ Yahweh's *if you are afraid* to Gideon (7:10). He is called *naʿar*, *youth*, t
 thousand *who drew sword* (8:10). The father who had been afraid now commands, and the son is afraid.
 
 The page is qualified because the name recurs for other men; *Amasa the son of Jether* is named at
-1 Kings 2:5 (WEB checked at bible-api.com; not yet ingested). In the WLC lemma data the same name, *Yeter* (3500), is how Moses' Midianite father-in-law is
+1 Kings 2:5 (stored WEB; see [[David's Charge to Solomon]]). In the WLC lemma data the same name, *Yeter* (3500), is how Moses' Midianite father-in-law is
 written at Exodus 4:18, where WEB reads *Jethro*. The wiki notes the coincidence and draws nothing from
 it; see [[Jethro]].
 

@@ -796,6 +796,14 @@ checked). Samuel has no *if* here; 1 Kings 2:4 does. See [[David's Last Words]],
 [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]]. Source: stored WEB Genesis 9:16;
 17:7; Exodus 31:16; Leviticus 24:8; 2 Samuel 7:1–17; 23:5. Isaiah 55:3; 1 Kings 2:4 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### The promise with an *if* — 1 Kings 2:4
+
+David quotes Yahweh's word to him with a condition on the throne: *If your children are careful of their way, to walk
+before me in truth … there shall not fail you … a man on the throne of Israel* (2:4). 2 Samuel 7:14–16 puts the *if* on
+the son's punishment and makes the throne *forever*; 2 Samuel 23:5 calls it *an everlasting covenant … sure*. Both claims
+are recorded on [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], not harmonized. See [[David's Charge to Solomon]].
+Source: stored WEB 2 Samuel 7:14–16; 23:5; 1 Kings 2:4.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1117,6 +1125,7 @@ checked). Samuel has no *if* here; 1 Kings 2:4 does. See [[David's Last Words]],
 - [[The Tabernacle Raised and the Glory]] — Exodus 40:1–38; The testimony is placed in the ark and promised presence becomes visible after renewal.
 - [[If You Seek Her as Silver]] — Proverbs 2:17, 22; marriage as covenant; *cut off* and *rooted out*, the covenant penalties applied to the wicked
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:18–17:13; serving other gods as *transgressing his covenant* (17:2).
+- [[David's Charge to Solomon]] — 1 Kings 2:4; *If your children are careful of their way … there shall not fail you … a man on the throne of Israel*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

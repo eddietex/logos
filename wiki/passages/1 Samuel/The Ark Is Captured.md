@@ -282,6 +282,7 @@ The Philistine war that Samson *began* (Judges 13:5) is now Israel's open defeat
 - Judges 13:1; 13:5 — the Philistine oppression
 - Ezekiel 10:18 — *Yahweh's glory went out*
 - 1 Samuel 7:12 — Ebenezer named — [[Samuel Judges Israel at Mizpah]]; 14:3 — Ichabod's nephew
+- [[David's Charge to Solomon]] (1 Kings 2:2) — *be strong, and show yourself a man*; the only other *hyh lə-ʾîš* in the WLC
 
 ## Notes
 

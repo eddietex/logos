@@ -1196,6 +1196,15 @@ if wickedness is found in him, he shall die* (1:52). Life is given as a conditio
 [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB 1 Kings
 1:50–53; 2:23–25; Exodus 21:14.
 
+### *I am going the way of all the earth* — 1 Kings 2:1–10
+
+*Now the days of David came near that he should die* (2:1) — the phrase the WLC has only for Israel, Moses, and David,
+each followed by a charge. David names his death as the common road, *the way of all the earth* (2:2; Joshua 23:14), and
+then decides two other men's: Joab's gray head is not to go down to Sheol *in peace*, Shimei's is to go down *with blood*
+(2:6, 9). His own is told in one verse, *David slept with his fathers, and was buried in David's city* (2:10). See
+[[David's Charge to Solomon]] and [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]. Source: stored WEB 1 Kings
+2:1–10; Genesis 47:29; Deuteronomy 31:14; Joshua 23:14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1717,6 +1726,7 @@ if wickedness is found in him, he shall die* (1:52). Life is given as a conditio
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:12, 21, 31; *save your own life*; *sleeps with his fathers*; *live forever*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:50–53; the horns of the altar; *not a hair of his shall fall … he
   shall die*.
+- [[David's Charge to Solomon]] — 1 Kings 2:1–10; *I am going the way of all the earth*; *David slept with his fathers*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

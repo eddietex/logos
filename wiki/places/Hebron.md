@@ -237,6 +237,7 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 **Joshua 12:1–24 — the list of kings.** *The king of Hebron, one* (12:10). The count does not settle whether it means Hoham, killed at Makkedah (10:23–26), or the king killed when the city fell (10:37). See [[The Kings Struck Down]].
 
 ## Appears in
+- [[David's Charge to Solomon]] — 1 Kings 2:11; *he reigned seven years in Hebron*.
 
 - [[Absalom's Conspiracy]] — 2 Samuel 15:7–12; the vow paid there; *Absalom is king in Hebron!*
 - [[David Takes Jerusalem]] — 2 Samuel 5:13; *after he had come from Hebron*.

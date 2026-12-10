@@ -71,3 +71,12 @@ does not adopt it. The parallels above are what the texts share.
 
 Sources: stored WEB Joshua 23:2, 14; 24:4–5, 14–27; 1 Samuel 12:1–25; 13:13. Hebrew from the Westminster Leningrad
 Codex (OpenScriptures morphhb) XML, downloaded 2026-11-18, files `Josh` and `1Sam`.
+
+### David's farewell — 1 Kings 2:2–4
+
+Joshua's *today I am going the way of all the earth* (Joshua 23:14) is said once more, by David to Solomon: *I am going
+the way of all the earth* (1 Kings 2:2). The WLC has the phrase only in those two verses. David's charge also takes
+Joshua's *with all your heart and with all your soul* (23:14; 1 Kings 2:4) and *the law of Moses* (23:6; 1 Kings 2:3).
+Unlike Joshua's and Samuel's, it is spoken to one man, not an assembly, and it calls no witnesses. See
+[[David's Charge to Solomon]] and [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]. Source: stored WEB Joshua
+23:6, 14; 1 Kings 2:2–4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

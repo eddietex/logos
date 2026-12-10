@@ -270,6 +270,7 @@ his son* (2 Samuel 19:2). See [[Adonijah Exalts Himself]] and
 - Remembered by the tribes, *Absalom, whom we anointed over us, is dead in battle* — 2 Samuel 19:10, [[Shimei and Mephibosheth Meet the King]].
 - Remembered by David, *more harm than Absalom did* — 2 Samuel 20:6, [[Sheba's Revolt]].
 - Named as the brother Adonijah was *born after*, and whose outfit he repeats — 1 Kings 1:5–6, [[Adonijah Exalts Himself]].
+- Named for the last time in David's mouth, *when I fled from Absalom your brother* — 1 Kings 2:7, [[David's Charge to Solomon]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5–6; not present; *he was born after Absalom*.
@@ -301,6 +302,7 @@ his son* (2 Samuel 19:2). See [[Adonijah Exalts Himself]] and
 - [[Nathan's Parable]] — 2 Samuel 12:11; not named; *give them to your neighbor, and he will lie with your wives in the
   sight of this sun*, fulfilled by Absalom on the roof (16:22).
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
+- [[David's Charge to Solomon]] — 1 Kings 2:7; not present; *Absalom your brother*.
 
 ## Related people
 - [[Amasa]] — his commander, in Joab's place (17:25)

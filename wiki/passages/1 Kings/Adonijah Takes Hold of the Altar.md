@@ -242,6 +242,7 @@ news from the city. The text does not say what *go to your house* allows or forb
 - 1 Kings 2:22–35; 8:15; 14:12 *(not yet ingested; stored WEB)* — *my elder brother*; Adonijah's death; Joab at the
   horns of the altar; *Blessed be Yahweh, the God of Israel*; *go to your house*
 - Amos 3:14; Psalm 118:27; Jeremiah 17:1; Isaiah 53:6; Zephaniah 1:7; 2 Kings 4:14 *(not yet ingested; WEB checked)*
+- [[David's Charge to Solomon]] (1 Kings 2:1–12) — the next pericope; David's death and Solomon established
 
 ## Notes
 

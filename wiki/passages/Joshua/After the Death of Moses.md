@@ -92,6 +92,8 @@ Copied verbatim from stored WEB, raw/bible/Joshua.md.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:1, *After the death of Saul* — [[After the Death of - Genesis 25.11, Joshua 1.1, Judges 1.1, and 2 Samuel 1.1]]
 - [[Absalom Kills Amnon]] (2 Samuel 13:28) — *Haven't I commanded you? Be courageous*, Absalom to his servants; see
   [[Haven't I Commanded You - Joshua 1.9, 2 Samuel 2.7, and 2 Samuel 13.28]]
+- [[David's Charge to Solomon]] (1 Kings 2:2–3) — *be strong*; *that you may prosper*
+- [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]
 
 ## Notes
 
