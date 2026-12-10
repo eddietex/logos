@@ -25,6 +25,12 @@ brought her to the king* (1 Kings 1:3; *haššûnammîṯ*, WLC). The search run
 town, across the valley from Gilboa, where Saul fell (1 Samuel 28:4; 31:1). See [[Abishag]] and [[Adonijah Exalts Himself]].
 Source: stored WEB 1 Kings 1:3; 1 Samuel 28:4; 31:1.
 
+### *Abishag the Shunammite* asked for — 1 Kings 2:17–22
+
+The town's name is in the scene three times, each time as *Abishag the Shunammite* (2:17, 21, 22): in Adonijah's
+request, in Bathsheba's, and in Solomon's refusal. See [[The Death of Adonijah]] and [[Abishag]]. Source: stored WEB 1
+Kings 2:13–25.
+
 ### Issachar's allotment — Joshua 19:18
 
 Named in Issachar's border and city register (Joshua 19:18–23), totaling sixteen cities with their villages and ending
@@ -38,6 +44,7 @@ assigned.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:3; *Abishag the Shunammite*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:4; Philistine encampment facing Saul's army at Gilboa.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
+- [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; *Abishag the Shunammite*.
 
 ## Related places
 - [[Gilboa]] — the Israelite encampment opposite Shunem (1 Samuel 28:4)
@@ -51,3 +58,5 @@ assigned.
 - Named in Issachar's allotment; no separate conquest event is narrated — Joshua 19:18,
   [[The Lots of Simeon, Zebulun, and Issachar]].
 - [[Abishag]], *the Shunammite*, is found and brought to the aged David — 1 Kings 1:3, [[Adonijah Exalts Himself]].
+- [[Abishag]], *the Shunammite*, is asked for by Adonijah as wife, and Solomon refuses — 1 Kings 2:17–22,
+  [[The Death of Adonijah]].

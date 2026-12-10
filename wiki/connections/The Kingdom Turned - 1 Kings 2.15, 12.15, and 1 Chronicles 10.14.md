@@ -1,0 +1,55 @@
+---
+type: connection
+subtype: verbal-parallel
+tags: [connection]
+---
+# The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14
+
+## Passages involved
+
+- [[The Death of Adonijah]] — **1 Kings 2:15** — *You know that the kingdom was mine, and that all Israel set their
+  faces on me, that I should reign. However the kingdom is turned around, and has become my brother's; for it was his
+  from Yahweh.* Stored WEB.
+- **1 Kings 12:15** *(stored WEB; not yet ingested)* — *So the king didn't listen to the people; for it was a thing
+  brought about from Yahweh, that he might establish his word, which Yahweh spoke by Ahijah the Shilonite to Jeroboam
+  the son of Nebat.*
+- **1 Chronicles 10:14** *(not yet ingested; WEB checked)* — of Saul: *and didn't inquire of Yahweh. Therefore he killed
+  him, and turned the kingdom over to David the son of Jesse.*
+- **1 Chronicles 12:23** *(not yet ingested; WEB checked; WLC 12:24)* — *These are the numbers of the heads of those who
+  were armed for war, who came to David to Hebron, to turn the kingdom of Saul to him, according to Yahweh's word.*
+
+## Analysis
+
+**The verb.** *Sbb*, *to turn, go around*, with *məlûḵâ* or *malḵûṯ*, *kingdom*. In the WLC files checked it describes a
+kingdom passing from one man to another in three verses: Adonijah's *wattissōḇ hamməlûḵâ*, *the kingdom turned* (1 Kings
+2:15); Chronicles' *wayyassēḇ ʾeṯ-hamməlûḵâ ləḏāwîḏ*, *he turned the kingdom over to David* (1 Chronicles 10:14); and
+*ləhāseḇ malḵûṯ šāʾûl ʾēlāw*, *to turn the kingdom of Saul to him* (12:24, WEB 12:23). The noun *sibbâ*, *a turn of
+events*, names the division of Solomon's kingdom, *sibbâ mēʿim YHWH* (1 Kings 12:15; 2 Chronicles 10:15).
+
+| verse | who says it | from | to | Yahweh's part |
+|---|---|---|---|---|
+| 1 Kings 2:15 | Adonijah | Adonijah (*the kingdom was mine*) | Solomon (*my brother's*) | *for it was his from Yahweh* |
+| 1 Chronicles 10:14 | the narrator | Saul | David | Yahweh *killed him, and turned the kingdom* |
+| 1 Chronicles 12:23 | the narrator | Saul's house | David | *according to Yahweh's word* |
+| 1 Kings 12:15 | the narrator | Rehoboam (ten tribes) | Jeroboam | *a thing brought about from Yahweh* |
+
+**Every time, Yahweh is named as the cause.** In Chronicles and in 1 Kings 12 the narrator says so. In 1 Kings 2 it is
+said by the man who lost the kingdom, and it is the only place in the scene where he names Yahweh. The narrator of Kings
+has not said, in chapters 1–2, that Yahweh chose Solomon; David said it (*who has given one to sit on my throne today*,
+1:48), Adonijah says it here, and Solomon says it in his oath (*who has established me*, 2:24).
+
+**Adonijah's claim and his concession.** *The kingdom was mine* (*lî hāyəṯâ hamməlûḵâ*, only here in the WLC) and *it
+was his from Yahweh* (*mēYHWH hāyəṯâ lô*) are built on the same verb and preposition, *hāyəṯâ lî … hāyəṯâ lô*. What
+turned it is given as Yahweh's act. The same verse claims *all Israel set their faces on me*, which no earlier verse
+narrates.
+
+## Significance
+
+A verbal thread on the language of a kingdom changing hands, in which the change is put down to Yahweh by the narrator
+in Chronicles and in 1 Kings 12, and by the loser in 1 Kings 2. The wiki records the shared verb and does not claim one
+text depends on another. See [[Providence]], [[Kingship and Empire]], [[Adonijah]], [[Solomon]], [[Saul]], [[David]],
+and [[Established King over Israel - Saul, David, and Solomon]].
+
+Sources: stored WEB 1 Kings 1:48; 2:15, 24; 12:15. 1 Chronicles 10:14; 12:23 checked at bible-api.com
+(`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files, checked 2026-12-10; occurrence
+claims cover those files only.

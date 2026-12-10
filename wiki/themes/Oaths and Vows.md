@@ -868,6 +868,18 @@ charge. The text does not reconcile them. See [[David's Charge to Solomon]] and
 [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:23; 1 Kings
 2:8–9.
 
+### *God do so to me … as Yahweh lives* — 1 Kings 2:23–24
+
+Adonijah had asked *Let king Solomon swear to me first that he will not kill his servant* (1:51), and Solomon gave a
+condition (1:52). Now *king Solomon swore by Yahweh*, twice, and the oath is the reverse: *God do so to me, and more
+also, if Adonijah has not spoken this word against his own life* (2:23), the self-curse of Ruth, Eli, Jonathan, David,
+and Abner; and *as Yahweh lives, who has established me … surely Adonijah shall be put to death today* (2:24), his
+father's oath of 1:29 with a new clause. Before both, he had made a promise and broken it, *Ask on, my mother; for I
+will not deny you* (2:20). See [[The Death of Adonijah]],
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]], and
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Kings 2:13–25; 1:29,
+51–52.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1141,6 +1153,8 @@ charge. The text does not reconcile them. See [[David's Charge to Solomon]] and
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:51–52; *Let king Solomon swear to me first*; a condition instead of
   an oath.
 - [[David's Charge to Solomon]] — 1 Kings 2:8–9; *I swore to him by Yahweh, saying, "I will not put you to death with the sword"*.
+- [[The Death of Adonijah]] — 1 Kings 2:20, 23–24; *I will not deny you*; *God do so to me, and more also*; *as Yahweh
+  lives, who has established me*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

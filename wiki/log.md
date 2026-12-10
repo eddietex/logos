@@ -33511,3 +33511,80 @@ Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Deuteronomy,
 Kings). Jeremiah 33:17; 1 Chronicles 22:9; 29:26–28; Psalm 132:11–12; 2 Kings 20:3; Acts 2:27, 29; 13:36–37; Psalm 16:10
 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. The Greek of Acts 13:36 recalled, not checked.
 Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *The Death of Adonijah* (2:13–25).
+
+## [2026-12-10] ingest | 1 Kings 2.13-25 — The Death of Adonijah
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *The Death of
+Adonijah* (2:13–25). The pericope: Adonijah comes to Bathsheba, *Do you come peaceably?* *Peaceably*; *You know that the
+kingdom was mine … However the kingdom is turned around, and has become my brother's; for it was his from Yahweh*; *one
+petition … Don't deny me*: *that he give me Abishag the Shunammite as wife*; *Alright. I will speak for you to the
+king*; the king rises, bows to her, and sets *a throne … for the king's mother; and she sat on his right hand*; *one
+small petition*; *Ask on, my mother; for I will not deny you*; *Ask for him the kingdom also; for he is my elder
+brother; even for him, and for Abiathar the priest, and for Joab the son of Zeruiah*; *God do so to me, and more also,
+if Adonijah has not spoken this word against his own life*; *as Yahweh lives, who has established me … and who has made
+me a house as he promised, surely Adonijah shall be put to death today*; Benaiah *fell on him, so that he died*. New
+passage [[The Death of Adonijah]]; new connections [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]],
+[[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]],
+[[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]], and
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]] (all verbal parallels). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, and places); people [[Adonijah]] (new section; the
+*not yet ingested* timeline entry replaced; Benaiah added to related people), [[Bathsheba]] (*Ahead (not yet ingested)*
+section replaced), [[Solomon]] (new section; Adonijah and Abishag added to related people), [[Abishag]] (*Ahead*
+paragraph and timeline entry replaced), [[Haggith]], [[Benaiah (son of Jehoiada)]] (forward reference narrowed to
+2:29–34), [[Abiathar]], [[Joab]], [[Zeruiah]] (new sections), [[David]], [[God]], and [[Doeg]] (appears-in only); place
+[[Shunem]]; themes [[Kingship and Empire]], [[Providence]], [[Birthright and the Firstborn]], [[Brotherhood]],
+[[Marriage]], [[Mediation and Advocacy]], [[Strife and Peacemaking]], [[Oaths and Vows]], [[Retribution]], and
+[[Life and Death]] (the last also its *not yet ingested* note on 2:23–25); connections
+[[Lying with the Father's Concubine - A Claim on the Succession]],
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]],
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]],
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]],
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]], and
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] (new sections),
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]],
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]],
+[[Established King over Israel - Saul, David, and Solomon]], and
+[[The Sword Will Never Depart - Nathan's Sentence on David's House]] (*not yet ingested* references replaced); passages
+[[Adonijah Takes Hold of the Altar]] and [[David's Charge to Solomon]] (forward references narrowed),
+[[Samuel Anoints David]], [[Saul Kills the Priests of Nob]], [[David Hears of Saul's Death]], and
+[[Ephraim, Succoth, and Penuel]] (cross-references). Indexes: [[books/index|Books]] (1 Kings 6 / 50), twelve people
+rows, one place row, ten theme rows, five new connection rows (three D–H, one I–N, one O–S) and ten revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 582 passages, 507 people, 668 places, 88 themes, 1168
+connections).
+
+Judgment calls: boundary 2:13–25 as planned; 2:22's *and for Abiathar the priest, and for Joab* kept here as the hinge
+to *Abiathar Banished and Joab Killed* (2:26–35). Title as planned, checked against every passage title in the wiki,
+with no collision; no other book narrates the scene (Chronicles names Adonijah only at 1 Chronicles 3:2). No new person,
+place, or theme pages. [[Amnon]] and [[Absalom]] are linked from the passage commentary (the third son of David to die
+by violence) but not given an appears-in entry, since neither is in the text. Five connections made, each on a phrase
+the WLC confines to a few verses: *(hă)šālôm bōʾeḵā* (two verses); *sbb* with *məlûḵâ* of a kingdom's transfer (three
+verses, plus *sibbâ mēʿim YHWH* in two); *hēšîḇ pənê*, to refuse (seven verses); *yšb lîmîn* (two verses, with Psalm
+45:9's standing queen); *pāḡaʿ bə-* of killing (ten verses, *wayyip̄gaʿ-bô wayyāmōṯ* in three). Folded into existing
+connections rather than made new: *hayyôm yûmaṯ* (on No Man Shall Be Put to Death Today), *ʿśh bayiṯ* with Yahweh as
+subject (on A House for My Name), Solomon's *ḥay-YHWH ʾăšer* clause (on Who Has Redeemed My Soul). Recorded on the
+passage page only: *bat-šeḇaʿ ʾēm šəlōmōh* (1:11; 2:13), *šəʾēlâ ʾaḥaṯ*, *ʾēm hammeleḵ*, *liqrāʾṯ … wayyištaḥû*,
+*haggāḏôl mimmennî*, *bənap̄šô dibber*, and the Esther 5:3 / Mark 6:23 promises.
+
+Contradictions between pages: none. Tensions in the text, recorded and left open: Bathsheba's intention in carrying the
+request (two readings, neither adopted, on the passage page and on [[Bathsheba]]); the condition of 1:52 not cited in
+the sentence, and no finding of *wickedness* narrated; *all Israel set their faces on me* (2:15), which chapter 1 does
+not narrate; Rehoboam's age (14:21 with 11:42) as possibly bearing on *made me a house*, noted as arithmetic only.
+Corrected while drafting: *God do so to me* in Kings attributed to *the king of Israel* at 2 Kings 6:31 rather than to a
+named Jehoram, and the false clause that Solomon's was the last use by a king who kept it removed; *going to meet*
+rather than *rising to meet* for Exodus 18:7; Psalm 16:11 and Mark 12:36 checked at bible-api.com rather than recalled.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *(hă)šālôm bōʾeḵā* 1 Samuel 16:4; 1 Kings 2:13; *bat-šeḇaʿ ʾēm
+šəlōmōh* 1 Kings 1:11; 2:13; *lî hāyəṯâ hamməlûḵâ* only 2:15; *sbb* with *məlûḵâ*/*malḵûṯ* of a transfer 1 Kings 2:15; 1
+Chronicles 10:14; 12:24; *sibbâ mēʿim YHWH* 1 Kings 12:15; 2 Chronicles 10:15; *šəʾēlâ ʾaḥaṯ* 2:16, 20; *hēšîḇ
+(ʾeṯ-)pənê* (refuse) seven verses; *wayyištaḥû lāh* only 2:19; *liqrāʾṯ … wayyištaḥû* five verses; *ʾēm hammeleḵ* 1
+Kings 2:19; 2 Kings 24:15; *yšb lîmîn* 1 Kings 2:19; Psalm 110:1; *lîmînəḵā* standing, Psalm 45:10 (WEB 45:9); *haggāḏôl
+mimmennî* only 2:22; *kōh yaʿăśeh … wəḵōh yôsîp̄* twelve verses; *bənap̄šô dibber* only 2:23; *ʿśh bayiṯ* with Yahweh 2
+Samuel 7:11; 1 Kings 2:24; *hayyôm yûmaṯ* 2 Samuel 19:23; 1 Kings 2:24; *wayyip̄gaʿ-bô wayyāmōṯ* 1 Kings 2:25, 34, 46;
+*pāḡaʿ bə-* of killing ten verses; Adonijah son of David in Chronicles only 1 Chronicles 3:2.
+
+Sources: 1 Kings 2:13–25 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches.
+Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Judges, 1 and 2 Samuel, 1 Kings). Psalm 16:11; 45:9;
+110:1; 132:10; 1 Chronicles 3:2; 10:14; 12:23; 2 Chronicles 6:42; 2 Kings 6:31; 18:24; 24:15; Jeremiah 13:18; Esther
+5:3; Mark 6:23; 12:36; Acts 2:34–35 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from
+the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *Abiathar Banished and Joab Killed* (2:26–35).

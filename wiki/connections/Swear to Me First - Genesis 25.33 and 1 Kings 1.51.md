@@ -40,10 +40,15 @@ table only as part of the scene's shape.
 brother, having already said *I will be king* (1:5) and lost it, asks the younger to swear, and the younger will not.
 Jacob's *kayyôm* fixes a bargain before the meal is given; Adonijah's asks a guarantee before he lets go of the horns.
 
-**The birthright in Kings.** Kings does not use the word *bəḵōrâ*. Adonijah will claim *the kingdom was mine … for it
-was his from Yahweh* (2:15), and Solomon will call him *my elder brother* (2:22, both stored WEB; not yet ingested). In
+**The birthright in Kings.** Kings does not use the word *bəḵōrâ*. Adonijah claims *the kingdom was mine … for it was his from Yahweh* (2:15), and Solomon calls him *my elder brother*
+(2:22; both in [[The Death of Adonijah]]). In
 Genesis the oracle had said *the elder will serve the younger* (25:23); in Kings the elder bows down to the younger
 (1:53), and no oracle is cited. See [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]].
+
+**The oath that was sworn.** Solomon does swear in the next chapter, twice — *God do so to me, and more also* and *as
+Yahweh lives* — and the oath is the reverse of the one Adonijah asked for: *surely Adonijah shall be put to death today*
+(1 Kings 2:23–24). Jacob's oath took the birthright from the elder; Solomon's takes the elder's life. See
+[[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:23–25.
 
 ## Significance
 

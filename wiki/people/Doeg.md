@@ -70,6 +70,9 @@ Source: stored WEB 1 Samuel 15:3; 21:2, 7–8; 22:9–22. Hebrew WLC (OpenScript
   city.
 - [[David at Nob]] — 1 Samuel 21:7; *Doeg the Edomite*, *the best of the herdsmen who belonged to Saul*, *detained before
   Yahweh* at Nob.
+- [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]] — 1 Samuel 22:17–18; the verb
+  *pāḡaʿ*, *fall on*, which the guard refused and Doeg carried out, used again of Benaiah (1 Kings 2:25,
+  [[The Death of Adonijah]]).
 
 ## Related people
 - [[Saul]] — his master, whose herdsmen he leads (21:7), and whose order against Nob he carries out (22:18)

@@ -63,6 +63,15 @@ has *make*. *Subdue* (17:10) for *cause you to rest* (7:11) fits Chronicles' omi
 later statement that rest belongs to Solomon, *a man of peace. I will give him rest from all his enemies all around*
 (1 Chronicles 22:9, WEB checked).
 
+### 1 Kings 2:24 — *who has made me a house*
+
+Solomon's oath over Adonijah quotes the promise of 2 Samuel 7:11 as kept: *as Yahweh lives, who has established me, and
+set me on my father David's throne, and who has made me a house as he promised* (*waʾăšer ʿāśâ-lî bayiṯ kaʾăšer dibbēr*,
+1 Kings 2:24). *Yahweh will make you a house* (*bayiṯ yaʿăśeh-lləḵā YHWH*) was said to David; the son says it has been
+done for him. In the WLC these are the only two verses in which Yahweh makes a house for a king. Chronicles' parallel
+has *build* (*ûḇayiṯ yiḇneh-lləḵā YHWH*, 1 Chronicles 17:10). See [[The Death of Adonijah]]. Source: stored WEB 2 Samuel
+7:11; 1 Kings 2:24. Hebrew WLC, 2026-12-10.
+
 ## Significance
 
 Samuel's version is addressed to David and his line, keeps Saul in view, and allows for a son who sins. Chronicles'

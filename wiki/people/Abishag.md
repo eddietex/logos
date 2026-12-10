@@ -25,9 +25,13 @@ chapter will need it. Her father, her family, and her age are not given.
 old; and Abishag the Shunammite was serving the king* (*məšāraṯ*, the verb of 1:4). She is in the room through the plea
 for Solomon's succession, and says nothing. See [[Nathan and Bathsheba Before David]].
 
-**Ahead.** After David's death, Adonijah asks
-Bathsheba to ask Solomon *that he give me Abishag the Shunammite as wife* (2:17), and Solomon answers *Why do you ask
-Abishag the Shunammite for Adonijah? Ask for him the kingdom also* (2:22), and has him killed (2:23–25). See
+**Asked for (2:13–25).** After David's death, Adonijah asks Bathsheba to ask Solomon *that he give me Abishag the
+Shunammite as wife* (2:17); Bathsheba asks, *Let Abishag the Shunammite be given to Adonijah your brother as wife*
+(2:21); and Solomon answers *Why do you ask Abishag the Shunammite for Adonijah? Ask for him the kingdom also* (2:22),
+and has him killed (2:23–25). She is named three times in the scene, always in full, *Abishag the Shunammite*, and is
+not present; no one asks her. Solomon treats the request as a claim on the old king's household, as Abner's with Rizpah
+and Absalom's with the concubines had been read (2 Samuel 3:7; 16:21–22), although *the king didn't know her* (1:4). She
+is not mentioned again. See [[The Death of Adonijah]] and
 [[Lying with the Father's Concubine - A Claim on the Succession]].
 
 **Not the Shulammite.** The woman of the Song is called *Shulammite* (Song of Solomon 6:13); some readers have connected
@@ -42,16 +46,17 @@ Isaiah 22:15 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WL
 - Sought through all Israel and brought to the aged David; cherishes and serves him, and he does not know her — 1 Kings
   1:1–4, [[Adonijah Exalts Himself]].
 - Serving the king when Bathsheba comes in — 1 Kings 1:15, [[Nathan and Bathsheba Before David]].
-- Asked for by Adonijah as wife; Solomon reads the request as a claim to the kingdom — 1 Kings 2:13–25 *(not yet
-  ingested)*.
+- Asked for by Adonijah as wife; Solomon reads the request as a claim to the kingdom — 1 Kings 2:13–25, [[The Death of Adonijah]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–4; *found Abishag the Shunammite, and brought her to the king*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:15; *Abishag the Shunammite was serving the king*.
+- [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; not present; *that he give me Abishag the Shunammite as wife*; *Ask
+  for him the kingdom also*.
 
 ## Related people
 - [[David]] — the king she cherishes and serves
-- [[Adonijah]] — who will ask for her as wife (2:17)
+- [[Adonijah]] — who asks for her as wife (2:17)
 - [[Solomon]] — who refuses the request (2:22)
 - [[Bathsheba]] — who carries the request (2:13–21)
 

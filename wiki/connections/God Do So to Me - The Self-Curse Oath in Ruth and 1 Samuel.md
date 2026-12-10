@@ -76,6 +76,16 @@ promise of slaughter followed. At Abner's funeral he swears it of himself, *kōh
 chapter, after Abner's own (3:9). Abner swore to bring David the kingdom; David swears to mourn the man who would have
 brought it. See [[Joab Murders Abner]]. Source: stored WEB 1 Samuel 25:22; 2 Samuel 3:9, 35. Hebrew WLC, 2026-12-01.
 
+### 1 Kings 2:23 — Solomon
+
+*Then king Solomon swore by Yahweh, saying, "God do so to me, and more also, if Adonijah has not spoken this word
+against his own life"* (2:23; *kōh yaʿăśeh-llî ʾĕlōhîm wəḵōh yôsîp̄*, WLC). It is Solomon's only use of the formula, and
+it is joined at once to a second oath, *as Yahweh lives* (2:24). Like Saul's at 14:44, its object is a death — *surely
+Adonijah shall be put to death today* — and unlike Saul's it is carried out the same day (2:25). The man it condemns had
+asked for an oath that he would *not* be killed (1:51). See [[The Death of Adonijah]] and
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Samuel 14:44–45; 1
+Kings 1:51; 2:23–25. Hebrew WLC, 2026-12-10.
+
 ## Significance
 
 The self-curse oath in these books is a speech of commitment under pressure. Ruth's is the first, the only

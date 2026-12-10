@@ -5098,6 +5098,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   given one to sit on my throne today*.
 - [[David's Charge to Solomon]] — 1 Kings 2:3–4, 8; named only in David's charge; *Then Yahweh may establish his word which he spoke
   concerning me*.
+- [[The Death of Adonijah]] — 1 Kings 2:15, 23–24; *it was his from Yahweh*; *Solomon swore by Yahweh*; *as Yahweh
+  lives, who has established me … and who has made me a house as he promised*.
 
 ## Related people
 

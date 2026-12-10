@@ -47,7 +47,7 @@ their plan a deception, and it does not say whether the oath they recalled had b
 
 **The elder brother after.** *Let your mother's sons bow down to you* (Genesis 27:29); Adonijah *came and bowed down to
 king Solomon* (1 Kings 1:53, stored WEB). Esau plans to kill his brother after their father's death (27:41); in Kings it
-is the younger who kills the elder (1 Kings 2:22–25, stored WEB, not yet ingested).
+is the younger who kills the elder (1 Kings 2:22–25, [[The Death of Adonijah]]).
 
 **Two more echoes, in the scene after.** Jonathan's first word to Adonijah, *ʾăḇāl*, *Most certainly* (1 Kings 1:43), is
 the word of God's answer to Abraham when he asked for Ishmael, *No, but Sarah, your wife, will bear you a son* (Genesis

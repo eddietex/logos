@@ -1725,6 +1725,7 @@ thirty-three years in Jerusalem* (2:11; 2 Samuel 5:5 has *seven years and six mo
   Yahweh, the God of Israel*.
 - [[David's Charge to Solomon]] — 1 Kings 2:1–11; *I am going the way of all the earth*; *don't let his gray head go down to Sheol in
   peace*; *show kindness to the sons of Barzillai*; *David slept with his fathers*.
+- [[The Death of Adonijah]] — 1 Kings 2:24; dead; *my father David's throne*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

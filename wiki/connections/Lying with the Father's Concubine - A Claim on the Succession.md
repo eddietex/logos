@@ -26,7 +26,7 @@ tags: [connection]
   your eyes, and give them to your neighbour … before all Israel, and before the sun."*
 - [[Adonijah Exalts Himself]] — **1 Kings 1:1–4** — [[Abishag]] brought to the aged David: *she cherished the king, and
   served him; but the king didn't know her intimately.*
-- **1 Kings 2:13–25** *(stored WEB; not yet ingested)* — **Adonijah** asks for Abishag, and Solomon reads the request as a coup: *"Ask
+- [[The Death of Adonijah]] — **1 Kings 2:13–25** — **Adonijah** asks for Abishag, and Solomon reads the request as a coup: *"Ask
   for him the kingdom also"*, and has him killed the same day.
 - **Leviticus 18:8; 20:11; Deuteronomy 22:30; 27:20** — the law's treatment of the same act, in a
   different register entirely.
@@ -162,6 +162,18 @@ The women are set in place before the act: *The king left ten women, who were co
 [[David Flees Jerusalem]]). Ahithophel's counsel will quote the verse back, *your father's concubines that he has left
 to keep the house* (16:21, stored WEB). They are left as guardians of the palace, and that is what makes them the sign:
 whoever has the house has them. See [[David's Ten Concubines]]. Source: stored WEB 2 Samuel 15:16; 16:21.
+
+### 1 Kings 2:13–25 now ingested
+
+Ingested as [[The Death of Adonijah]]. The table's fourth row stands, with three details from the text. **The request
+goes through the king's mother.** Adonijah asks Bathsheba, *for he will not tell you 'no'* (2:17), and the king seats
+her at his right hand before refusing her (2:19–22). **No one says what the act means except Solomon.** Adonijah calls
+it a marriage, *as wife* (*ləʾiššâ*, 2:17), and Bathsheba repeats it (2:21); it is Solomon who says *Ask for him the
+kingdom also; for he is my elder brother* (2:22), as Ish-bosheth and Ahithophel had said it in the earlier cases. **The
+claim is read, not made.** Abishag is never called a concubine, *the king didn't know her* (1:4), and the narrator does
+not say Adonijah meant a claim; of the four cases it is the only one in which the act does not happen and the motive is
+not given. Solomon's oath (2:23–24) and Benaiah (2:25) follow the same day. Source: stored WEB 1 Kings 1:4; 2:13–25.
+Hebrew WLC, 2026-12-10.
 
 ## Significance
 

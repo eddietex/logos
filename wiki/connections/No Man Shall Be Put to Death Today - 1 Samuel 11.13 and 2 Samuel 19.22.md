@@ -47,6 +47,16 @@ found in him, he shall die* (1 Kings 1:52; see
 [[Adonijah Takes Hold of the Altar]]). Shimei's sparing under David lasts only for David's *today*. See
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]].
 
+### 1 Kings 2:24 — *put to death today*, sworn
+
+*Hayyôm yûmaṯ*, *put to death today*, occurs in the WLC only in David's question over Shimei, *Shall any man be put to
+death today in Israel?* (2 Samuel 19:22, WLC 19:23), and in Solomon's oath over Adonijah, *surely Adonijah shall be put
+to death today* (*kî hayyôm yûmaṯ ʾăḏōnîyāhû*, 1 Kings 2:24). The father used it to refuse a death on the day his
+kingdom was restored; the son uses it to order one in the first days of his. The day of 1 Samuel 11:13 and 2 Samuel
+19:22 was a day of deliverance that no one should die on; Solomon's *today* is the day of the sentence. Shimei, spared
+by David's question, is the next to fall to Solomon's (1 Kings 2:36–46, stored WEB; not yet ingested). See
+[[The Death of Adonijah]]. Source: stored WEB 2 Samuel 19:22; 1 Kings 2:24, 36–46. Hebrew WLC, 2026-12-10.
+
 ## Significance
 
 At both restorations of Israel's king, at Jabesh and at the Jordan, the king declines to begin with a killing. That is

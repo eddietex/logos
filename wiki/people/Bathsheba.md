@@ -78,10 +78,26 @@ second half of her name, *Bat-šeḇaʿ*, is spelled as the root of *swear* (*š
 [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:7,
 11–31; 2 Samuel 11:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
-### Ahead (not yet ingested)
+### *The king's mother* — 1 Kings 2:13–25
 
-Adonijah comes to her to ask for Abishag, and she carries the request to Solomon, who rises to meet her, bows to her,
-and has a throne set for *the king's mother* at his right hand (1 Kings 2:13–21, stored WEB).
+*Then Adonijah the son of Haggith came to Bathsheba the mother of Solomon* (2:13) — named as she was named when Nathan
+came to her against Adonijah (1:11; in the WLC the phrase is in those two verses only). She speaks first: *Do you come
+peaceably?* (*hăšālôm bōʾeḵā*), the elders' question to Samuel at Bethlehem (1 Samuel 16:4). She lets him speak, *Say
+on*, twice (2:14, 16), and agrees, *Alright. I will speak for you to the king* (2:18). Then she goes in: *The king rose
+up to meet her, and bowed himself to her, and sat down on his throne, and caused a throne to be set for the king's
+mother; and she sat on his right hand* (2:19). The woman who bowed before David (1:16, 31) is bowed to by her son; *ʾēm
+hammeleḵ*, *the king's mother*, is in the WLC only here and in 2 Kings 24:15, and *to sit at the right hand* only here
+and in Psalm 110:1. She repeats Adonijah's words with one added, *one small petition … don't deny me*; the king says
+*Ask on, my mother; for I will not deny you*; and she asks, *Let Abishag the Shunammite be given to Adonijah your
+brother as wife* (2:20–21). Solomon refuses her and has Adonijah killed (2:22–25). She says nothing more, and is not
+named again in Kings. **Two readings, recorded:** that she carried the request without seeing what Solomon would see in
+it, or that she saw it. The text gives only *Alright*. See [[The Death of Adonijah]],
+[[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]],
+[[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]],
+[[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]], and
+[[Lying with the Father's Concubine - A Claim on the Succession]]. Source: stored WEB 1 Kings 2:13–25; 1:11, 16, 31; 1
+Samuel 16:4. Psalm 110:1 and 2 Kings 24:15 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
 
 Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 15–25; 1 Samuel 1:20; Genesis 24:16; Leviticus 15:19–28. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
@@ -96,6 +112,8 @@ morphhb), 2026-12-09.
 - Her first son struck and dead; comforted by David as *his wife*; bears Solomon — 12:15–24
 - Counseled by Nathan; goes in to the king, *you swore by Yahweh your God to your servant*; receives David's oath that
   Solomon will reign *in my place* — 1 Kings 1:11–31
+- Asked by Adonijah to speak for him; carries his request for Abishag to Solomon, who bows to her and seats her at his
+  right hand, then refuses her — 1 Kings 2:13–25
 
 ## Appears in
 - [[David and Bathsheba]] — 2 Samuel 11:2–5, 26–27; seen, taken, *I am with child*; mourns Uriah; becomes David's wife.
@@ -105,6 +123,8 @@ morphhb), 2026-12-09.
   Solomon.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31; *the mother of Solomon*; *you swore by Yahweh your God to your servant*; *I and my son
   Solomon will be considered criminals*; *Let my lord king David live forever!*
+- [[The Death of Adonijah]] — 1 Kings 2:13–22; *Do you come peaceably?*; *Alright. I will speak for you to the king*; a
+  throne *for the king's mother*, *on his right hand*; *one small petition*.
 
 ## Related people
 - [[David]] — who takes her, and later marries her (11:4, 27)
@@ -114,8 +134,9 @@ morphhb), 2026-12-09.
 - [[Bathsheba's First Son]] — her first son by David, who dies on the seventh day (11:27; 12:15–18)
 - [[Nathan (prophet)]] — who names her *Uriah the Hittite's wife* to David (12:10), and later gives her counsel and her
   words for the king (1 Kings 1:11–14)
-- [[Adonijah]] — whose feast she reports to the king (1 Kings 1:18–19)
-- [[Abishag]] — serving the king when she comes in (1 Kings 1:15)
+- [[Adonijah]] — whose feast she reports to the king (1 Kings 1:18–19), and whose request for Abishag she later carries
+  to Solomon (2:13–21)
+- [[Abishag]] — serving the king when she comes in (1 Kings 1:15); the woman Adonijah asks her to ask for (2:17, 21)
 - [[Rebekah]] — the other woman *very beautiful to look at* (Genesis 24:16)
 
 ## Themes associated
@@ -126,3 +147,4 @@ morphhb), 2026-12-09.
 - [[Mourning and Lament]]
 - [[Oaths and Vows]]
 - [[Mediation and Advocacy]]
+- [[Kingship and Empire]]

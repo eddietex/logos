@@ -15,7 +15,7 @@ tags: [connection]
   and that he had exalted his kingdom for his people Israel's sake.* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12–16** (stored WEB) — *I will establish his kingdom … I will establish the throne of
   his kingdom forever … Your throne will be established forever.*
-- [[David's Charge to Solomon]] — **1 Kings 2:12** (stored WEB); **2:24, 45–46** *(not yet ingested; stored WEB)* — *his kingdom was firmly established* … *Yahweh lives,
+- [[David's Charge to Solomon]] — **1 Kings 2:12** (stored WEB); **2:24** ([[The Death of Adonijah]]); **2:45–46** *(not yet ingested; stored WEB)* — *his kingdom was firmly established* … *Yahweh lives,
   who has established me* … *the throne of David shall be established before Yahweh forever* … *The kingdom was
   established in the hand of Solomon.*
 

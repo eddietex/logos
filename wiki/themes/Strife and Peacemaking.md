@@ -560,6 +560,14 @@ The peace of the city is bought with Sheba's head. See [[Sheba's Revolt]],
 [[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]], and [[The Wise Woman of Abel]]. Source: stored WEB 2 Samuel
 20:1, 9–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Do you come peaceably?* — 1 Kings 2:13
+
+*Hăšālôm bōʾeḵā?* — *Šālôm* (2:13). The question Bathsheba asks Adonijah is the one the elders of Bethlehem asked Samuel
+(1 Samuel 16:4), and the WLC has it nowhere else. Both visitors answer *peace*, and both come on the business of the
+succession. Twelve verses later Adonijah is dead. See [[The Death of Adonijah]] and
+[[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]]. Source: stored WEB 1 Kings 2:13–25; 1 Samuel 16:4. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -774,6 +782,7 @@ The peace of the city is bought with Sheba's head. See [[Sheba's Revolt]],
 - [[Do Not Boast About Tomorrow]] — Proverbs 27:3–4, 15–16; The fool's provocation, jealousy, and the contentious wife.
 - [[Yahweh Bless You and Keep You]] — Numbers 6:26; *šālôm* given and not negotiated.
 - [[Laws for Going to War]] — Deuteronomy 20:10–12; *"proclaim peace to it"*, and the city that answers with peace.
+- [[The Death of Adonijah]] — 1 Kings 2:13; *Do you come peaceably?* *Peaceably*.
 
 ## Related themes
 

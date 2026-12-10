@@ -714,6 +714,16 @@ with a well; the narrator assigns the cause anyway. *Hēp̄ēr ʿēṣâ*, *brea
 Hushai (15:34) and of the narrator's sentence (17:14). See [[The Counsel of Ahithophel and Hushai]] and
 [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 2 Samuel 15:34; 17:14–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *It was his from Yahweh* — 1 Kings 2:15
+
+The man who lost the throne names Yahweh as the cause: *the kingdom is turned around, and has become my brother's; for
+it was his from Yahweh* (2:15). *Sbb*, *to turn*, with the kingdom recurs where Chronicles says Yahweh *turned the
+kingdom over to David* (1 Chronicles 10:14), and its noun names the division after Solomon, *a thing brought about from
+Yahweh* (1 Kings 12:15). In 1 Kings 1–2 the narrator does not say Yahweh chose Solomon; David (1:48), Adonijah (2:15),
+and Solomon (2:24) say it. See [[The Death of Adonijah]] and
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1 Kings 2:13–25; 1:48; 12:15. 1
+Chronicles 10:14 checked at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -939,6 +949,7 @@ Hushai (15:34) and of the narrator's sentence (17:14). See [[The Counsel of Ahit
 - [[Samson's Riddle]] — Judges 14:4; *it was of Yahweh; for he sought an occasion against the Philistines*.
 - [[The Birth of Obed]] — Ruth 4:13; *Yahweh enabled her to conceive*, the narrator's second act of Yahweh after the bread of 1:6.
 - [[The Generations of Perez]] — Ruth 4:18–22; the story of one family closed inside the line to David.
+- [[The Death of Adonijah]] — 1 Kings 2:15; *the kingdom is turned around … for it was his from Yahweh*.
 
 ## Related themes
 

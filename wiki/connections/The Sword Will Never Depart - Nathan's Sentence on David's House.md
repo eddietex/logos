@@ -23,8 +23,8 @@ tags: [connection]
   Israel.*
 - [[The Death of Absalom]] — **2 Samuel 18:14–15** — Joab *thrust them through the heart of Absalom*; ten armor
   bearers *struck Absalom, and killed him*.
-- **1 Kings 2:24–25** *(not yet ingested)* — Solomon: *surely Adonijah shall be put to death today*; Benaiah *fell on
-  him, so that he died*. (WEB checked at bible-api.com, 2026-12-09.)
+- [[The Death of Adonijah]] — **1 Kings 2:24–25** — Solomon: *surely Adonijah shall be put to death today*; Benaiah *fell on him, so
+  that he died*. Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12–16** — *I will set up your offspring after you … my loving kindness
   will not depart from him … Your house and your kingdom will be made sure forever.* Stored WEB.
 

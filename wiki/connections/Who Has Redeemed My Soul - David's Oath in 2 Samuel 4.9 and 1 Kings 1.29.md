@@ -13,7 +13,7 @@ tags: [connection]
 - [[Nathan and Bathsheba Before David]] — **1 Kings 1:29–30** — *The king swore, and said, "As Yahweh lives, who has
   redeemed my soul out of all adversity, most certainly as I swore to you by Yahweh, the God of Israel, saying,
   'Assuredly Solomon your son shall reign after me' … I will most certainly do this today."* Stored WEB.
-- **1 Kings 2:24** *(stored WEB; not yet ingested)* — Solomon: *Now therefore as Yahweh lives, who has established me,
+- [[The Death of Adonijah]] — **1 Kings 2:24** — Solomon: *Now therefore as Yahweh lives, who has established me,
   and set me on my father David's throne, and who has made me a house as he promised, surely Adonijah shall be put to
   death today.*
 - **Psalm 25:22** *(not yet ingested; WEB checked)* — *Redeem Israel, God, out of all his troubles* (*pəḏēh … mikkōl
@@ -46,6 +46,13 @@ moments when the succession is in someone else's hands.
 has established me, and set me on my father David's throne* (1 Kings 2:24). David's oath gave the throne and promised
 *today* (1:30); Solomon's says what Yahweh has done for him, and also ends *today* — *surely Adonijah shall be put to death
 today*. Like David's first use of the oath, it precedes an execution.
+
+**1 Kings 2:24 now ingested.** In [[The Death of Adonijah]] the son's oath comes second, after the self-curse *God do so
+to me, and more also* (2:23), and its clause has three parts: *who has established me* (*hĕḵînanî*, the verb of 2:12 and
+of 2 Samuel 7:12), *and set me on my father David's throne*, *and who has made me a house as he promised* (*ʿāśâ-lî
+bayiṯ*, answering *Yahweh will make you a house*, 2 Samuel 7:11). David's oath at Hebron punished the men who brought
+him a rival's death; Solomon's orders one. See [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source:
+stored WEB 1 Kings 2:12, 23–25; 2 Samuel 7:11–12. Hebrew WLC, 2026-12-10.
 
 ## Significance
 

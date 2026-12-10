@@ -238,6 +238,16 @@ oracle. See [[Adonijah Takes Hold of the Altar]], [[Swear to Me First - Genesis 
 [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:43, 51,
 53; Genesis 17:19; 25:23, 33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *He is my elder brother* — 1 Kings 2:22
+
+*The kingdom was mine*, Adonijah says (2:15), and Solomon names the reason: *Ask for him the kingdom also; for he is my
+elder brother* (2:22) — *haggāḏôl mimmennî*, in the WLC only here. It is the one time in the succession story that the
+order of birth is said aloud, and it is said by the younger, as the reason the elder's request is a threat. At the altar
+the elder had asked the younger to swear (1:51), as Jacob had asked Esau (Genesis 25:33); the oath the younger now
+swears is that the elder will die (2:24). See [[The Death of Adonijah]] and
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]. Source: stored WEB 1 Kings 2:13–25; 1:51; Genesis 25:33. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -408,6 +418,7 @@ oracle. See [[Adonijah Takes Hold of the Altar]], [[Swear to Me First - Genesis 
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5–6; *he was born after Absalom*; the eldest living son claims the throne.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:13, 30; the younger son named by oath.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43, 51, 53; *swear to me first*; the elder bows to the younger.
+- [[The Death of Adonijah]] — 1 Kings 2:15, 22; *the kingdom was mine*; *he is my elder brother*.
 
 ## Related themes
 

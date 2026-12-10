@@ -87,6 +87,11 @@ Her name is in her son's in the first verse of Kings that names him: *He conferr
 with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings
 1:7.
 
+### *Joab the son of Zeruiah* — 1 Kings 2:22
+
+Solomon names Joab by her, *and for Joab the son of Zeruiah* (2:22), as David had in his charge (2:5). See
+[[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 2:5.
+
 ## Timeline / key events
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
 - Named as the mother of Joab and *the three sons of Zeruiah* — Joab, Abishai, and Asahel — at the battle of Gibeon;
@@ -101,6 +106,7 @@ with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Hims
 - Named as the mother of Abishai and Joab in the list of the mighty men — 2 Samuel 23:18, 37, [[David's Mighty Men]]
 - Named in Joab's patronymic as he follows Adonijah — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 - Named in Joab's patronymic in David's charge — 1 Kings 2:5, [[David's Charge to Solomon]].
+- Named as Joab's mother in Solomon's answer to Bathsheba — 1 Kings 2:22, [[The Death of Adonijah]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; not present; *Joab the son of Zeruiah*.
@@ -118,6 +124,7 @@ with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Hims
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; not present; named in Abishai's matronymic, *Abishai
   the son of Zeruiah*.
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Joab the son of Zeruiah*.
+- [[The Death of Adonijah]] — 1 Kings 2:22; not present; *Joab the son of Zeruiah*.
 
 ## Related people
 - [[Abigail (sister of Zeruiah)]] — her sister, mother of Amasa (2 Samuel 17:25; 1 Chronicles 2:16)

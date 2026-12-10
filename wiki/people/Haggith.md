@@ -25,20 +25,30 @@ next verse says of the son *and him she bore after Absalom* (*wəʾōṯô yāl�
 Absalom*): the verb is feminine and the subject is not named, presumably Haggith. She does not appear in person. See
 [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:5–6. Hebrew WLC, 2026-12-10.
 
+### *Adonijah the son of Haggith came to Bathsheba* — 1 Kings 2:13
+
+Her name opens her son's last scene, as it opened his first (1:5): *Then Adonijah the son of Haggith came to Bathsheba
+the mother of Solomon* (2:13). The two mothers stand in the verse, one in the patronymic and one in person, and it is
+Solomon's mother who carries the request and is seated at the king's right hand (2:19). Haggith is not said to be
+living. See [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 1:5.
+
 ## Timeline / key events
 - Bears Adonijah to David at Hebron — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
 - Named as her son exalts himself — 1 Kings 1:5–6, [[Adonijah Exalts Himself]].
+- Named as her son comes to Bathsheba; he is put to death — 1 Kings 2:13–25, [[The Death of Adonijah]].
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; mother of Adonijah.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5; not present; *Adonijah the son of Haggith*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11; *Adonijah the son of Haggith reigns*.
+- [[The Death of Adonijah]] — 1 Kings 2:13; not present; *Adonijah the son of Haggith*.
 
 ## Related people
 - [[David]] — her husband
 - [[Adonijah]] — her son
 - [[Ahinoam (of Jezreel)]], [[Abigail (wife of David)]], [[Maacah (daughter of Talmai)]], [[Abital]], [[Eglah]] —
   David's other wives at Hebron
+- [[Bathsheba]] — Solomon's mother, to whom her son goes (1 Kings 2:13)
 
 ## Themes associated
 - [[Marriage]]

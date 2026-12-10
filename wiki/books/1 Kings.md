@@ -104,6 +104,21 @@ that will close almost every reign, and the half of Nathan's *when you sleep wit
 kingdom* (2 Samuel 7:12) that 2:12 completes: *Solomon sat on David his father's throne; and his kingdom was firmly
 established*. See [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
 
+[[The Death of Adonijah]] (2:13–25) is the first of the settlements, and the one David did not ask for. [[Adonijah]]
+comes to [[Bathsheba]] — *Do you come peaceably?* *Peaceably*, the question Bethlehem's elders put to Samuel (1 Samuel
+16:4) — concedes *the kingdom is turned around, and has become my brother's; for it was his from Yahweh*, and asks *one
+petition*: [[Abishag]] *as wife* (2:13–17); see [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]] and
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. [[Solomon]] rises and bows to his mother, sets *a
+throne … for the king's mother* at his right hand, and promises *I will not deny you* before he hears her (2:19–20); see
+[[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]] and
+[[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]]. Then he refuses: *Ask for him the
+kingdom also; for he is my elder brother; even for him, and for Abiathar the priest, and for Joab* (2:22); see
+[[Lying with the Father's Concubine - A Claim on the Succession]]. He swears twice — *God do so to me, and more also*,
+and his father's *As Yahweh lives* with a new clause, *who has established me … and who has made me a house as he
+promised* — *surely Adonijah shall be put to death today*, the oath Adonijah had asked for at the altar sworn the other
+way (2:23–24). [[Benaiah (son of Jehoiada)]] *fell on him, so that he died* (2:25); see
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. The condition of 1:52 is not cited.
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -127,7 +142,7 @@ merge, or reorder them freely.
 - [x] [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40
 - [x] [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41–53
 - [x] [[David's Charge to Solomon]] — 1 Kings 2:1–12
-- [ ] The Death of Adonijah — 1 Kings 2:13–25
+- [x] [[The Death of Adonijah]] — 1 Kings 2:13–25
 - [ ] Abiathar Banished and Joab Killed — 1 Kings 2:26–35
 - [ ] The Death of Shimei — 1 Kings 2:36–46
 - [ ] Solomon Asks for Wisdom — 1 Kings 3:1–15
@@ -200,6 +215,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Blood]] and [[Retribution]] — *the blood of war in peace*; *to Sheol with blood* (2:5–9)
 - [[Hospitality]] — *among those who eat at your table* (2:7)
 - [[Burial and the Grave]] — *David slept with his fathers, and was buried in David's city* (2:10)
+- [[Providence]] — *the kingdom is turned around … for it was his from Yahweh* (2:15)
+- [[Marriage]] — *that he give me Abishag the Shunammite as wife* (2:17)
+- [[Strife and Peacemaking]] — *Do you come peaceably?* (2:13)
+- [[Oaths and Vows]] — *God do so to me*; *as Yahweh lives, who has established me* (2:23–24)
+- [[Birthright and the Firstborn]] — *he is my elder brother* (2:22)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -227,6 +247,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Barzillai (the Gileadite)]] — *show kindness to the sons of Barzillai* (2:7)
 - [[Shimei (son of Gera)]] — *don't hold him guiltless* (2:8–9)
 - [[Moses]] — *written in the law of Moses* (2:3)
+- [[Adonijah]] — *the kingdom was mine*; asks for Abishag; put to death (2:13–25)
+- [[Bathsheba]] — *the king's mother*, seated at his right hand; her request refused (2:13–22)
+- [[Solomon]] — *Ask for him the kingdom also*; swears; sends Benaiah (2:19–25)
+- [[Benaiah (son of Jehoiada)]] — *he fell on him, so that he died* (2:25)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -237,3 +261,4 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Bahurim]], [[Mahanaim]], and [[The Jordan]] — Shimei's town, his curse, and the oath (2:8)
 - [[Zion]] — *David's city*, where David is buried (2:10)
 - [[Hebron]] and [[Jerusalem]] — seven years and thirty-three (2:11)
+- [[Shunem]] — *Abishag the Shunammite*, asked for (2:17–22)

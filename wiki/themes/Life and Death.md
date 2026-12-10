@@ -1191,8 +1191,7 @@ Adonijah, *afraid because of Solomon*, runs to the altar (1:50) and asks an oath
 the sword* (1:51). The law named the altar as no refuge for a murderer, *you shall take him from my altar, that he may
 die* (Exodus 21:14); Adonijah has killed no one, and the text does not say whether the altar protects him. Solomon's
 sentence holds both outcomes at once: *If he shows himself a worthy man, not a hair of his shall fall to the earth; but
-if wickedness is found in him, he shall die* (1:52). Life is given as a condition, and the next chapter takes it back
-(2:23–25, stored WEB; not yet ingested). See [[Adonijah Takes Hold of the Altar]] and
+if wickedness is found in him, he shall die* (1:52). Life is given as a condition, and the next chapter takes it back (2:23–25, [[The Death of Adonijah]]). See [[Adonijah Takes Hold of the Altar]] and
 [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB 1 Kings
 1:50–53; 2:23–25; Exodus 21:14.
 
@@ -1204,6 +1203,14 @@ then decides two other men's: Joab's gray head is not to go down to Sheol *in pe
 (2:6, 9). His own is told in one verse, *David slept with his fathers, and was buried in David's city* (2:10). See
 [[David's Charge to Solomon]] and [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]. Source: stored WEB 1 Kings
 2:1–10; Genesis 47:29; Deuteronomy 31:14; Joshua 23:14.
+
+### *Surely Adonijah shall be put to death today* — 1 Kings 2:23–25
+
+The life given at the altar on a condition (1:52) is taken in a sentence: *against his own life* (*bənap̄šô*, 2:23),
+*put to death today* (*hayyôm yûmaṯ*, 2:24) — in the WLC otherwise only in David's *Shall any man be put to death today
+in Israel?* (2 Samuel 19:22), said to refuse a death — and *he fell on him, so that he died* (2:25). No burial is told.
+See [[The Death of Adonijah]] and [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]].
+Source: stored WEB 1 Kings 2:13–25; 2 Samuel 19:22. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
@@ -1727,6 +1734,7 @@ then decides two other men's: Joab's gray head is not to go down to Sheol *in pe
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:50–53; the horns of the altar; *not a hair of his shall fall … he
   shall die*.
 - [[David's Charge to Solomon]] — 1 Kings 2:1–10; *I am going the way of all the earth*; *David slept with his fathers*.
+- [[The Death of Adonijah]] — 1 Kings 2:23–25; *against his own life*; *put to death today*; *so that he died*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

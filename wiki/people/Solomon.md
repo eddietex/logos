@@ -351,6 +351,28 @@ not to go down *in peace* (2:6). See [[David's Charge to Solomon]],
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:1–12; 3:12;
 2 Samuel 7:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Ask for him the kingdom also* — 1 Kings 2:13–25
+
+His first act as sole king is a judgment on his brother. When Bathsheba comes to speak for Adonijah, *The king rose up
+to meet her, and bowed himself to her, and sat down on his throne, and caused a throne to be set for the king's mother;
+and she sat on his right hand* (2:19). He promises before he hears: *Ask on, my mother; for I will not deny you* (2:20)
+— *lōʾ ʾāšîḇ ʾeṯ-pānāyiḵ*, *I will not turn back your face*, the idiom that Psalm 132:10 and his own prayer in 2
+Chronicles 6:42 turn into a petition to Yahweh. Then he refuses: *Why do you ask Abishag the Shunammite for Adonijah?
+Ask for him the kingdom also; for he is my elder brother; even for him, and for Abiathar the priest, and for Joab the
+son of Zeruiah* (2:22) — the one time he names the order of birth. He swears twice. *God do so to me, and more also*
+(2:23), his only use of the self-curse; and his father's *As Yahweh lives* with his own clause, *who has established me,
+and set me on my father David's throne, and who has made me a house as he promised* (2:24) — Nathan's *Yahweh will make
+you a house* (2 Samuel 7:11), *surely Adonijah shall be put to death today*. Adonijah had asked him to swear not to kill
+(1:51), and he had given a condition instead (1:52); he does not cite the condition now. He sends
+[[Benaiah (son of Jehoiada)]] (2:25). See [[The Death of Adonijah]],
+[[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]],
+[[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]],
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]],
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]], and
+[[Established King over Israel - Saul, David, and Solomon]]. Source: stored WEB 1 Kings 2:13–25; 1:51–52; 2 Samuel 7:11.
+Psalm 132:10 and 2 Chronicles 6:42 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -379,6 +401,8 @@ not to go down *in peace* (2:6). See [[David's Charge to Solomon]],
 - Song of Solomon 8:8–12 — family and vineyard exchange. [[Our Sister and My Own Vineyard]]
 - Charged by David on his deathbed; *sat on David his father's throne; and his kingdom was firmly established* — 1 Kings
   2:1–12, [[David's Charge to Solomon]].
+- Seats his mother at his right hand and refuses her request for Adonijah; swears *surely Adonijah shall be put to death
+  today*, and sends Benaiah — 1 Kings 2:13–25, [[The Death of Adonijah]].
 
 ## Appears in
 
@@ -449,6 +473,8 @@ not to go down *in peace* (2:6). See [[David's Charge to Solomon]],
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43–53; *Solomon sits on the throne of the kingdom*; *If he shows
   himself a worthy man*; *Go to your house*.
 - [[David's Charge to Solomon]] — 1 Kings 2:1–9, 12; charged; *you are a wise man*; *sat on David his father's throne*.
+- [[The Death of Adonijah]] — 1 Kings 2:17–25; *Ask on, my mother*; *Ask for him the kingdom also; for he is my elder
+  brother*; *God do so to me*; *as Yahweh lives, who has established me … and who has made me a house*.
 
 ## Related people
 
@@ -467,6 +493,8 @@ not to go down *in peace* (2:6). See [[David's Charge to Solomon]],
 - [[God]] — who named him Jedidiah and gave him wisdom
 - [[Job (person)]] — *"the greatest of all the children of the east"* (Job 1:3), the measure Solomon's
   wisdom is said to exceed (1 Kings 4:30)
+- [[Adonijah]] — *my elder brother* (1 Kings 2:22), whom he spares on a condition (1:52) and has killed (2:25)
+- [[Abishag]] — whom Adonijah asks for, and whom he refuses (1 Kings 2:17–22)
 
 ## Themes associated
 

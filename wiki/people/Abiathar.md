@@ -123,6 +123,15 @@ revolt (2 Samuel 15:27, 36; 17:17); here Zadok anoints Solomon (1:39), and Abiat
 other side. See [[Adonijah Takes Hold of the Altar]] and [[Jonathan (son of Abiathar)]]. Source: stored WEB 1 Kings
 1:39, 42; 2:26–27; 2 Samuel 15:27, 36; 17:17.
 
+### *And for Abiathar the priest* — 1 Kings 2:22
+
+Solomon names him in his answer to Bathsheba: *Ask for him the kingdom also; for he is my elder brother; even for him,
+and for Abiathar the priest, and for Joab the son of Zeruiah* (2:22). The Hebrew clause has no verb — *and for him, and
+for Abiathar the priest, and for Joab* — and joins the priest to Adonijah's claim as he had joined Adonijah's party
+(*followed Adonijah and helped him*, 1:7). His own sentence follows in the next verses (2:26–27, stored WEB; not yet
+ingested). See [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 1:7; 2:26–27. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -141,6 +150,7 @@ other side. See [[Adonijah Takes Hold of the Altar]] and [[Jonathan (son of Abia
 - Follows Adonijah and helps him, apart from Zadok — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 - Named as Adonijah's guest in Bathsheba's and Nathan's reports — 1 Kings 1:19, 25, [[Nathan and Bathsheba Before David]].
 - Named as the father of Jonathan, who brings Adonijah the news — 1 Kings 1:42, [[Adonijah Takes Hold of the Altar]].
+- Named by Solomon with Adonijah and Joab, *and for Abiathar the priest* — 1 Kings 2:22, [[The Death of Adonijah]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Abiathar the priest*; *they followed Adonijah and helped him*.
@@ -154,6 +164,7 @@ other side. See [[Adonijah Takes Hold of the Altar]] and [[Jonathan (son of Abia
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:20–23; the one son of Ahimelech who *escaped*; *you will be safe with me*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:19, 25; *Abiathar the priest*, called to the feast.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:42; named only, as Jonathan's father.
+- [[The Death of Adonijah]] — 1 Kings 2:22; named only; *and for Abiathar the priest*.
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)

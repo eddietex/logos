@@ -294,6 +294,8 @@ brothers. The next pericope opens with the offer of a crown (8:22).
 - [[Jephthah's Vow]] — Judges 11:31; Jephthah's vow. [[Shibboleth]] — Judges 12:1–6, Ephraim at the fords.
 - 1 Kings 12:25 — *Then Jeroboam built Shechem … and he went out from there, and built Penuel* (WEB
   checked at bible-api.com; not yet ingested).
+- [[The Death of Adonijah]] (1 Kings 2:25) — Benaiah *fell on him, so that he died*; see
+  [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]
 
 ## Notes
 

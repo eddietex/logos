@@ -319,6 +319,15 @@ are paid here, by the son. See [[David's Charge to Solomon]],
 [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 1 Kings 2:5–6; 2 Samuel
 3:21–39; 20:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *And for Joab the son of Zeruiah* — 1 Kings 2:22
+
+Named last in Solomon's answer to Bathsheba, *Ask for him the kingdom also; for he is my elder brother; even for him,
+and for Abiathar the priest, and for Joab the son of Zeruiah* (2:22). David's charge had named him first (2:5–6);
+Solomon names him with Adonijah's claim, and the verb by which Benaiah kills Adonijah, *wayyip̄gaʿ-bô wayyāmōṯ* (2:25),
+will be used of him at the altar (2:29–34, stored WEB; not yet ingested). See [[The Death of Adonijah]] and
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings 2:13–25;
+2:5–6, 29–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -356,6 +365,7 @@ are paid here, by the son. See [[David's Charge to Solomon]],
 - Hears the horn from Gihon at Adonijah's feast — 1 Kings 1:41, [[Adonijah Takes Hold of the Altar]].
 - Named first in David's deathbed charge, for Abner and Amasa: *don't let his gray head go down to Sheol in peace* —
   1 Kings 2:5–6, [[David's Charge to Solomon]].
+- Named by Solomon with Adonijah's request, *and for Joab the son of Zeruiah* — 1 Kings 2:22, [[The Death of Adonijah]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Joab the son of Zeruiah*; *they followed Adonijah and helped him*.
@@ -395,6 +405,7 @@ are paid here, by the son. See [[David's Charge to Solomon]],
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41; *When Joab heard the sound of the trumpet*; *Why is this noise of
   the city being in an uproar?*
 - [[David's Charge to Solomon]] — 1 Kings 2:5–6; not present; *what Joab the son of Zeruiah did to me*; *the blood of war in peace*.
+- [[The Death of Adonijah]] — 1 Kings 2:22; named only; *and for Joab the son of Zeruiah*.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

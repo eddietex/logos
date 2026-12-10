@@ -617,6 +617,15 @@ he asked the woman of Tekoa, who also came with words given her by a man of the 
 [[Nathan and Bathsheba Before David]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
 Source: stored WEB 1 Kings 1:11–31; 2 Samuel 14:3, 5.
 
+### *I will speak for you to the king* — 1 Kings 2:13–22
+
+Adonijah does not go to the king; he asks the king's mother, *for he will not tell you 'no'* (2:17). Bathsheba agrees,
+*I will speak for you to the king* (2:18), and goes *to speak to him for Adonijah* (2:19). The king rises, bows, and
+seats her at his right hand, promises *I will not deny you*, and refuses the request (2:19–22). It is the second time
+she has gone in to a king with words given her by someone else (1:11–14). See [[The Death of Adonijah]],
+[[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]], and
+[[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]]. Source: stored WEB 1 Kings 2:13–25; 1:11–14.
+
 ## Key passages
 
 - [[Absalom Returns to the King]] — 2 Samuel 14:29–33; Joab refuses twice, then carries Absalom's demand.
@@ -921,6 +930,8 @@ Source: stored WEB 1 Kings 1:11–31; 2 Samuel 14:3, 5.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:19–23; *Pray for your servants*; the pledge to keep praying.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:17; *these sheep, what have they done? Please let your hand be against me*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–27; a prophet and a mother plead before the king for Solomon.
+- [[The Death of Adonijah]] — 1 Kings 2:16–22; Bathsheba speaks to the king *for Adonijah*; *I will not deny you*;
+  refused.
 
 ## Related themes
 

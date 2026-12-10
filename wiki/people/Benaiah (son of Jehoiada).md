@@ -90,9 +90,20 @@ morphhb), 2026-12-10.
 Jonathan names him in the king's escort, *Benaiah the son of Jehoiada, and the Cherethites and the Pelethites* (1:44).
 The servants' wish at the king's bed, *make his throne greater than your throne* (1:47), repeats his own *make his
 throne greater than the throne of my lord king David* (1:37); in the WLC files checked *yəḡaddēl … kisʾô* occurs only in
-those two verses. In the next chapter he is the one Solomon sends against Adonijah and Joab (2:25, 29–34, stored WEB;
+those two verses. In the next chapter he is the one Solomon sends against Adonijah (2:25, [[The Death of Adonijah]]) and Joab (2:29–34, stored WEB;
 not yet ingested). See [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:37, 44, 47; 2:25, 29–34.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *He fell on him, so that he died* — 1 Kings 2:25
+
+*King Solomon sent Benaiah the son of Jehoiada; and he fell on him, so that he died* (2:25) — *wayyišlaḥ … bəyaḏ
+bənāyāhû … wayyip̄gaʿ-bô wayyāmōṯ*, literally *sent by the hand of Benaiah*. The three words *wayyip̄gaʿ-bô wayyāmōṯ*
+recur for Joab (2:34) and Shimei (2:46) and nowhere else in the WLC; each time he acts on Solomon's word and says
+nothing. *Pāḡaʿ bə-* is the verb Saul's guard refused at Nob and Doeg carried out (1 Samuel 22:17–18), and of David's
+*Go near, and cut him down* (2 Samuel 1:15). The man who answered *Amen* to David's appointment of Solomon (1:36) is the
+hand of the first death of the reign. See [[The Death of Adonijah]] and
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings 2:13–25;
+2:34, 46; 1 Samuel 22:17–18; 2 Samuel 1:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
@@ -105,6 +116,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
   1:32–40, [[Solomon Anointed at Gihon]].
 - Named in Jonathan's report; his wish for Solomon's throne repeated by the king's servants — 1 Kings 1:44, 47,
   [[Adonijah Takes Hold of the Altar]].
+- Sent by Solomon against Adonijah; *he fell on him, so that he died* — 1 Kings 2:25, [[The Death of Adonijah]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
@@ -116,6 +128,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 36–38; *Amen. May Yahweh, the God of my lord the king, say so*; *even so may he be with
   Solomon*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44; in Jonathan's report; *Benaiah the son of Jehoiada*.
+- [[The Death of Adonijah]] — 1 Kings 2:25; *King Solomon sent Benaiah the son of Jehoiada; and he fell on him, so that
+  he died*.
 
 ## Related people
 - [[The Cherethites]] and [[The Pelethites]] — the guard he commands

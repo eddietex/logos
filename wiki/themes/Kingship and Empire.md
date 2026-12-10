@@ -1299,6 +1299,16 @@ established* (*wattikkōn malḵuṯô məʾōḏ*), the verb of Nathan's *I wil
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:1–12; 2 Samuel
 7:12. Hebrew WLC, 2026-12-10.
 
+### *Ask for him the kingdom also* — 1 Kings 2:13–25
+
+Adonijah's *the kingdom was mine … However the kingdom is turned around, and has become my brother's; for it was his
+from Yahweh* (2:15) concedes the throne in the language Chronicles uses of Saul's kingdom passing to David (1 Chronicles
+10:14). Solomon seats the king's mother at his right hand (2:19) and reads a request for the old king's attendant as a
+claim on the kingdom, *Ask for him the kingdom also* (2:22). His oath names the throne as Yahweh's gift, *who has
+established me, and set me on my father David's throne, and who has made me a house* (2:24). See
+[[The Death of Adonijah]], [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]], and
+[[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]]. Source: stored WEB 1 Kings 2:13–25.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1614,6 +1624,8 @@ established* (*wattikkōn malḵuṯô məʾōḏ*), the verb of Nathan's *I wil
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43–53; *has made Solomon king*; *sits on the throne of the kingdom*;
   Adonijah bows to *king Solomon*.
 - [[David's Charge to Solomon]] — 1 Kings 2:1–12; David's charge; *Solomon sat on David his father's throne; and his kingdom was firmly established*.
+- [[The Death of Adonijah]] — 1 Kings 2:13–25; *the kingdom was mine*; the king's mother at his right hand; *Ask for him
+  the kingdom also*; *who has established me*.
 
 ## Related themes
 

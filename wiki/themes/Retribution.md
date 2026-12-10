@@ -843,6 +843,15 @@ leaves the manner to Solomon's *wisdom*. See [[David's Charge to Solomon]],
 [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 2 Samuel 3:39; 19:23;
 1 Kings 2:5–9.
 
+### *If Adonijah has not spoken this word against his own life* — 1 Kings 2:23–25
+
+Adonijah was spared on a condition, *if wickedness is found in him, he shall die* (1:52). Solomon's sentence does not
+cite it: the oath says only that he *has spoken this word against his own life* (*bənap̄šô*, 2:23), and Benaiah *fell on
+him, so that he died* (2:25). The narrator does not say whether the request was a second bid for the throne or was read
+as one. See [[The Death of Adonijah]], [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]],
+and [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings
+2:13–25; 1:52.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1203,6 +1212,7 @@ leaves the manner to Solomon's *wisdom*. See [[David's Charge to Solomon]],
 - [[Samson Against the Philistines at Lehi]] — Judges 15:10–11; *As they did to me, so I have done to them*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:5–9; seven sons for *the man who consumed us*.
 - [[David's Charge to Solomon]] — 1 Kings 2:5–9; Joab and Shimei handed to Solomon; *don't hold him guiltless*.
+- [[The Death of Adonijah]] — 1 Kings 2:23–25; *against his own life*; *he fell on him, so that he died*.
 
 ## Related themes
 

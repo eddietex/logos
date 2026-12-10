@@ -264,6 +264,8 @@ only in 2:4. The text does not say what David did with them. See [[Kingship and 
 - [[The Murder of Ishbosheth]] (2 Samuel 4:9–11) — David recalls the Amalekite to Ishbosheth's murderers
 - 1 Chronicles 10:1–14 *(not yet ingested)* — the Chronicler's account of the death, which does not include the
   Amalekite
+- [[The Death of Adonijah]] (1 Kings 2:25) — Benaiah *fell on him, so that he died*; see
+  [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]
 
 ## Notes
 

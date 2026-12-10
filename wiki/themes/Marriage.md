@@ -698,6 +698,15 @@ other* (13:16), the verb of Deuteronomy 22:29, *He may not put her away all his 
 [[Amnon and Tamar]] and [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]].
 Source: stored WEB Genesis 20:12; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 2 Samuel 13:13–16.
 
+### *Abishag the Shunammite … as wife* — 1 Kings 2:17–22
+
+Adonijah asks for [[Abishag]] *as wife* (*ləʾiššâ*, 2:17, 21), the woman who *cherished the king, and served him; but
+the king didn't know her* (1:4). Solomon hears in the request a claim on the old king's household — *Ask for him the
+kingdom also* (2:22) — as Abner's with Rizpah and Absalom's with the concubines had been read (2 Samuel 3:7; 16:21–22).
+The marriage is asked of the king through his mother; the woman is not asked. See [[The Death of Adonijah]] and
+[[Lying with the Father's Concubine - A Claim on the Succession]]. Source: stored WEB 1 Kings 2:13–25; 1:4; 2 Samuel
+3:7; 16:21–22.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -957,6 +966,7 @@ Source: stored WEB Genesis 20:12; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:12–15; Achsah given for Kiriath Sepher, then speaking for herself.
 - [[Samson's Riddle]] — Judges 14:1–20; a wife chosen by sight, a wedding week, and the bride given to the companion.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:1–6; the wife given to the companion, the sister offered, and both father and wife burned.
+- [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; Adonijah asks for Abishag *as wife*; *Ask for him the kingdom also*.
 
 ## Related themes
 

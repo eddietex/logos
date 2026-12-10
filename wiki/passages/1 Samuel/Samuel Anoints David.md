@@ -241,6 +241,8 @@ From here to the end of 2 Samuel, David is the main figure of the narrative.
   [[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]]
 - [[Solomon Anointed at Gihon]] (1 Kings 1:39) — *Zadok the priest took the horn of oil from the Tent*; see
   [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]
+- [[The Death of Adonijah]] (1 Kings 2:13) — Bathsheba's *Do you come peaceably?* to Adonijah; see
+  [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]]
 
 ## Notes
 

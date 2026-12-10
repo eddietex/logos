@@ -82,6 +82,25 @@ Joab will take hold of the horns in the same words (2:28, stored WEB; not yet in
 and [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]]. Source: stored WEB 1 Kings 1:5, 11,
 18, 41–53; 2:28; Genesis 25:33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The kingdom was mine* — 1 Kings 2:13–25
+
+After David's death he goes to [[Bathsheba]], not to the king. *Do you come peaceably?* — *Peaceably* (2:13); the
+question at the door is the elders' to Samuel at Bethlehem (1 Samuel 16:4), and nowhere else in the WLC. His speech has
+a claim and a concession: *You know that the kingdom was mine, and that all Israel set their faces on me, that I should
+reign. However the kingdom is turned around, and has become my brother's; for it was his from Yahweh* (2:15) — the only
+time he names Yahweh. Then the request, *one petition … Don't deny me*: *that he give me Abishag the Shunammite as wife*
+(2:16–17). He does not go to Solomon himself, and is not heard again. Solomon hears the request as a claim, *Ask for him
+the kingdom also; for he is my elder brother* (2:22), swears by God and by Yahweh *surely Adonijah shall be put to death
+today* (2:23–24), and sends [[Benaiah (son of Jehoiada)]], who *fell on him, so that he died* (2:25). The condition of
+1:52 — *if wickedness is found in him* — is not cited, and the narrator does not say what Adonijah intended. He had
+asked Solomon to *swear to me first that he will not kill his servant* (1:51); the oath Solomon swears is the reverse.
+He is the third son of David to die by violence, after Amnon and Absalom (2 Samuel 13:28–29; 18:14–15). See
+[[The Death of Adonijah]], [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]],
+[[Lying with the Father's Concubine - A Claim on the Succession]], and
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings 2:13–25;
+1:51–52; 1 Samuel 16:4; 2 Samuel 13:28–29; 18:14–15. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Born at Hebron, David's fourth son, of Haggith — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
 - *Exalted himself, saying, "I will be king"*; the outfit, the faction, the sacrifice, and the guest list — 1 Kings
@@ -90,7 +109,8 @@ and [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52
   [[Nathan and Bathsheba Before David]].
 - Hears at his feast that Solomon has been made king; his guests scatter; holds the horns of the altar, asks for an
   oath, is spared on a condition, and sent home — 1 Kings 1:41–53, [[Adonijah Takes Hold of the Altar]].
-- Killed at Solomon's order — 1 Kings 2:13–25 *(not yet ingested)*.
+- Asks Bathsheba to ask Solomon for Abishag as wife; Solomon swears he will die *today*, and Benaiah kills him — 1
+  Kings 2:13–25, [[The Death of Adonijah]].
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; *the fourth, Adonijah the son of Haggith*.
@@ -99,6 +119,8 @@ and [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11, 18–19, 24–25; *Adonijah the son of Haggith reigns*; *Long live king Adonijah!*
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41–53; *Come in; for you are a worthy man*; *hung onto the horns of
   the altar*; *Let king Solomon swear to me first*; *Go to your house*.
+- [[The Death of Adonijah]] — 1 Kings 2:13–25; *Do you come peaceably?*; *the kingdom was mine … for it was his from
+  Yahweh*; *that he give me Abishag the Shunammite as wife*; *he fell on him, so that he died*.
 
 ## Related people
 - [[David]] — his father
@@ -107,9 +129,10 @@ and [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52
 - [[Amnon]], [[Chileab]], [[Shephatiah (son of David)]], [[Ithream]] — his half-brothers born at Hebron
 - [[Joab]] and [[Abiathar]] — who *followed Adonijah and helped him* (1 Kings 1:7)
 - [[Solomon]] — *his brother*, the one brother not called (1:10)
-- [[Abishag]] — whom he will ask for as wife (2:17)
+- [[Abishag]] — whom he asks for as wife (2:17)
 - [[Bathsheba]] and [[Nathan (prophet)]] — who report his feast to the king (1 Kings 1:11–27)
 - [[Jonathan (son of Abiathar)]] — who brings him the news (1 Kings 1:42–48)
+- [[Benaiah (son of Jehoiada)]] — who kills him at Solomon's order (1 Kings 2:25)
 
 ## Themes associated
 - [[Kingship and Empire]]
@@ -117,3 +140,5 @@ and [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52
 - [[Pride and Self-Exaltation]]
 - [[Sacrifice and Offering]]
 - [[Brotherhood]]
+- [[Marriage]]
+- [[Life and Death]]
