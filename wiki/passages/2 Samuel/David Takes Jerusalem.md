@@ -279,7 +279,8 @@ the lists of David's sons (5:14–16; 1 Chronicles 3:5–8; 14:4–7); see
 - [[Yahweh's Covenant with David]] (2 Samuel 7:2, 7, 12–16) — *a house of cedar*; *I will establish his kingdom*
 - 2 Samuel 9:13 *(not yet ingested)* — Mephibosheth at the king's table
 - [[The Death of Bathsheba's Child]] (2 Samuel 12:24) — Solomon born
-- 2 Samuel 15:16; 16:21–22; 20:3 *(not yet ingested)* — the ten concubines
+- [[David Flees Jerusalem]] (2 Samuel 15:16), [[The Counsel of Ahithophel and Hushai]] (16:21–22), and
+  [[Sheba's Revolt]] (20:3) — the ten concubines
 - 1 Chronicles 11:4–9; 14:1–7 *(not yet ingested)* — the parallels: Jebus, Joab first, Hiram, thirteen sons
 - 1 Kings 5:1–12; 9:10–15 *(not yet ingested)* — Hiram and Solomon; Millo
 

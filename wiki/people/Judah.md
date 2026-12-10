@@ -493,10 +493,18 @@ kinship, *Because the king is a close relative to us* (*qārôḇ*, Naomi's word
 *Have we eaten at all at the king's cost? Or has he given us any gift?* Israel claims *ten parts in the king* and says
 its word was *first*. *The words of the men of Judah were fiercer* (*wayyiqeš*, *harder*), and the narrator does not
 report them (19:41–43). The tribe that was *last* (19:11) has come first, and its hard answer leads straight to Sheba's
-*We have no portion in David* (20:1, not yet ingested). See [[Barzillai and the Quarrel over the King]],
+*We have no portion in David* (20:1, [[Sheba's Revolt]]). See [[Barzillai and the Quarrel over the King]],
 [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]], and
 [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB Ruth 2:20; 2 Samuel 19:11,
 40–43; 20:1. Hebrew WLC, 2026-12-09.
+
+### *The men of Judah joined with their king* — 2 Samuel 20:2–5
+
+When Sheba blows the trumpet, *all the men of Israel went up from following David … but the men of Judah joined with
+their king* (*dāḇəqû*, *clung*), *from the Jordan even to Jerusalem* (20:2). The king's first order is to Judah: *Call me
+the men of Judah together within three days* (20:4); Amasa, sent to call them, is late (20:5), and the text does not say
+whether Judah was slow to come. See [[Sheba's Revolt]] and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 
@@ -540,9 +548,11 @@ report them (19:41–43). The tribe that was *last* (19:11) has come first, and 
 - 2 Samuel 19:11–16 — asked why it is *last*; bowed *as one man*; comes to Gilgal to bring the king over the Jordan. [[Shimei and Mephibosheth Meet the King]]
 - 2 Samuel 19:40–43 — brings the king over to Gilgal; *the king is a close relative to us*; answers Israel's *ten parts*
   with *fiercer* words. [[Barzillai and the Quarrel over the King]]
+- *Joined with their king* when Israel follows Sheba; summoned by Amasa — 2 Samuel 20:2–5. [[Sheba's Revolt]]
 
 ## Appears in
 
+- [[Sheba's Revolt]] — 2 Samuel 20:2, 4–5; *the men of Judah joined with their king*; *Call me the men of Judah together*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:40–43; *all the people of Judah brought the king over*;
   *the king is a close relative to us*; *the words of the men of Judah were fiercer*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11–16; *the elders of Judah*; *You are my bone and my flesh*; *Judah came to Gilgal*.

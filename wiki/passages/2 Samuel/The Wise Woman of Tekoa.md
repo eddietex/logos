@@ -81,7 +81,7 @@ servant* (14:7), and the king has *devised such a thing against (ʿal) the peopl
 [[Tekoa]] is a town of Judah south of Bethlehem (location recalled, not checked), named here for the first time in the
 books stored; it will be the home of Ira son of Ikkesh, one of David's thirty (23:26), and of the prophet Amos (Amos
 1:1, WEB checked). *ʾIššâ ḥăḵāmâ*, *a wise woman*, is used again only of the woman of Abel who bargains with Joab for
-her city (20:16, stored WEB; not yet ingested), in the WLC files checked. Joab hires the first and is outmatched by the
+her city (20:16, [[Sheba's Revolt]]), in the WLC files checked. Joab hires the first and is outmatched by the
 second. Her wisdom is not defined. Jonadab, *a very wise (ḥāḵām) man* (13:3), was the last person called wise in the
 book, and his wisdom was a plan for getting access to the king; hers is the skill to perform a script and to improvise
 when it breaks. See [[Wisdom]] and [[The Woman of Tekoa]].
@@ -416,7 +416,8 @@ his death. See [[The Sword Will Never Depart - Nathan's Sentence on David's Hous
   king*; Joab's three darts
 - [[David Mourns for Absalom]] (2 Samuel 18:29, 32) — *Is it well with the young man Absalom?*
 - 2 Samuel 19:27, 35 *(not yet ingested; stored WEB)* — *as an angel of God*; *Can I discern between good and bad?*
-- 2 Samuel 20:16–22 *(not yet ingested; stored WEB)* — the wise woman of Abel and Joab
+- [[Sheba's Revolt]] (2 Samuel 20:16–22) — the wise woman of Abel and Joab
+- [[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]] — the two wise women
 - 2 Samuel 23:26 *(not yet ingested; stored WEB)* — *Ira the son of Ikkesh the Tekoite*
 - 2 Kings 6:26–29 *(not yet ingested; WEB checked)* — *Help, my lord, O king!*
 - Amos 1:1 *(not yet ingested; WEB checked)* — *the herdsmen of Tekoa*

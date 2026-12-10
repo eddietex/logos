@@ -1191,7 +1191,20 @@ the later division: grievance, a hard answer, and *no portion in David* (20:1; 1
 [[Barzillai and the Quarrel over the King]] and [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]].
 Source: stored WEB Genesis 43:34; 2 Samuel 19:41–43; 20:1. WEB 1 Kings 11:31; 12:13–16 checked, 2026-12-09.
 
+### *Lifted up his hand against the king* — 2 Samuel 20
+
+The restored king faces a second revolt the day he crosses the Jordan (20:1–2). His first act at home is about his house,
+the ten women shut up *living in widowhood* (20:3); his orders go to Amasa and Abishai (20:4–6), and the revolt is ended by
+Joab, who disposes of Amasa and returns *over all the army of Israel* without being appointed (20:10, 23). Joab's charge
+against Sheba is the crime against the crown, *has lifted up his hand against the king, even against David* (20:21). The
+chapter ends on a second list of officers (20:23–26), with a new office of forced labor and a *kōhēn* who is not David's
+son. See [[Sheba's Revolt]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 8:16–18; 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; *lifted up his hand against the king*; the second list of
+  officers.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *We have ten parts in the king*; *bringing back our
   king*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–30; *bringing the king back*; *don't I know that I am king over Israel today?*; *you and Ziba divide the land*.

@@ -342,8 +342,8 @@ runners, the question *Is it well with the young man Absalom?*, and the lament f
 - [[Saul Has Slain His Thousands - 1 Samuel 18.7, 21.11, and 29.5]] — *ten thousands*, in another word (*rəḇāḇōṯ*)
 - [[Blot Out - The Flood, Amalek, and God's Book]] — Saul's *yāḏ* and Absalom's
 - [[David Mourns for Absalom]] (2 Samuel 18:19–19:8) — the runners and the lament; *every man to his tent*
-- 2 Samuel 20:1, 8, 22; 21:17; 24:2 *(not yet ingested; stored WEB)* — Sheba *happened* there; Joab's sash at Gibeon;
-  the horn at Abel; *you shall go no more out with us*; the census
+- [[Sheba's Revolt]] (2 Samuel 20:1, 8, 22) — Sheba *happened* there; Joab's sash at Gibeon; the horn at Abel
+- 2 Samuel 21:17; 24:2 *(not yet ingested; stored WEB)* — *you shall go no more out with us*; the census
 - 1 Samuel 8:12; 22:7; Judges 7:16; 12:4; 1 Samuel 11:11 *(stored WEB)*; 1 Kings 1:33; 2:5; 1 Chronicles 21:16; Isaiah
   56:3–5 *(WEB checked, except 1 Chronicles 21:16, WLC only)*
 

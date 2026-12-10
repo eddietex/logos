@@ -639,7 +639,15 @@ Exodus 22:22; *Cursed is he who withholds justice from the … widow*, Deuterono
 it. See [[The Wise Woman of Tekoa]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source:
 stored WEB Exodus 22:22; Deuteronomy 27:19; 2 Samuel 14:4–8.
 
+### *Living in widowhood* — 2 Samuel 20:3
+
+The ten concubines left *to keep the house* and taken by Absalom are put *in custody* by the returning king, *provided …
+with sustenance*, and *shut up to the day of their death, living in widowhood* (20:3). They have done nothing in the
+narrative and said nothing; their lives are decided by what two men did. See [[Sheba's Revolt]] and
+[[David's Ten Concubines]]. Source: stored WEB 2 Samuel 15:16; 16:22; 20:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
 - [[Amnon and Tamar]] — 2 Samuel 13:20; *Tamar remained desolate in her brother Absalom's house*.
 - [[Nathan's Parable]] — 2 Samuel 12:1–4; *the poor man had nothing, except one little ewe lamb*.

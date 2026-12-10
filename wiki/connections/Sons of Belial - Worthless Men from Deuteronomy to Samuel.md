@@ -92,3 +92,12 @@ Shimei calls David *ʾîš habbəliyyaʿal*, the word for the worst of David's o
 (25:25), and the word for the men who despised Saul (10:27). A man of Saul's house applies to Saul's successor the word
 that had named Saul's detractors. See [[Ziba and Shimei]] and [[Shimei (son of Gera)]]. Source: stored WEB 1 Samuel
 10:27; 25:25; 30:22; 2 Samuel 16:7. Hebrew WLC, 2026-12-09.
+
+### 2 Samuel 20:1 now ingested
+
+In [[Sheba's Revolt]] the narrator gives the word to Sheba, *a wicked fellow* (*ʾîš bəliyyaʿal*), *a Benjamite* (20:1).
+Three chapters earlier a Benjamite of Saul's house cursed David as *you worthless fellow* (*ʾîš habbəliyyaʿal*, 16:7);
+now the narrator applies the same phrase to a Benjamite who leads Israel away from David. The thread that began with *the
+sons of Belial* of Gibeah in Benjamin (Judges 19:22; 20:13) ends its run through Samuel's narrative on another man of
+Benjamin; the last two uses in 2 Samuel are poetic (22:5; 23:6, not yet ingested). See
+[[Sheba (son of Bichri)]]. Source: stored WEB Judges 19:22; 20:13; 2 Samuel 16:7; 20:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

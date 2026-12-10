@@ -117,6 +117,15 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
 20:10; 21:16–17; 23:18–19. 1 Chronicles 2:15–16 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
 (OpenScriptures morphhb), `1Sam` and `2Sam`, 2026-11-30.
 
+### Sent after Sheba — 2 Samuel 20:6–10
+
+When Amasa is late, David gives the pursuit to Abishai: *Take your lord's servants, and pursue after him* (20:6). But the
+next verse sends out *Joab's men*, and after Amasa's death *Joab and Abishai his brother pursued Sheba the son of Bichri*
+(20:10) with a singular verb. Abishai's *I will not strike him the second time* (1 Samuel 26:8) is the phrase of his
+brother's blow on Amasa, *and didn't strike him again* (*wəlōʾ šānâ lô*, 20:10). He is not named again in the chapter.
+See [[Sheba's Revolt]]. Source: stored WEB 1 Samuel 26:8; 2 Samuel 20:6–10. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Timeline / key events
 - Volunteers to go down with David into Saul's camp at Hachilah by night — 1 Samuel 26:6–7.
 - Urges David to let him pin Saul to the ground *at one stroke*, and is restrained because Saul is *Yahweh's anointed* —
@@ -131,8 +140,10 @@ Sources: stored WEB 1 Samuel 18:11; 19:10; 23:7, 11–12; 26:6–15; 2 Samuel 2:
   [[The Death of Absalom]].
 - Asks again for Shimei's death, *because he cursed Yahweh's anointed*; refused, *that you should be adversaries to me
   today?* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
+- Sent by David after Sheba; pursues with Joab — 2 Samuel 20:6–10, [[Sheba's Revolt]].
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:6, 10; *Take your lord's servants, and pursue after him*; *Joab and Abishai his brother*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; *Shouldn't Shimei be put to death for this?*; *you sons of Zeruiah*.
 - [[The Death of Absalom]] — 2 Samuel 18:2, 5, 12; *a third part under the hand of Abishai*; *Deal gently for my sake
   with the young man*.

@@ -988,8 +988,17 @@ what Hushai reports from the king's house and send it by their sons, Ahimaaz and
 with the ark in the city that has gone over to Absalom, as David's listeners. See [[David Flees Jerusalem]],
 [[Zadok (son of Ahitub)]], and [[Abiathar]]. Source: stored WEB Deuteronomy 10:8; 1 Samuel 9:9; 2 Samuel 15:24–36.
 
+### *Zadok and Abiathar were priests* and *Ira … kōhēn to David* — 2 Samuel 20:25–26
+
+The second list of officers has two priests of Aaron's line and then *Ira the Jairite*, *kōhēn lədāwiḏ*, which the WEB
+renders *chief minister to David*, as it rendered *David's sons were kōhănîm* (8:18). The word is the same as for Zadok
+and Abiathar in the verse before. See [[Sheba's Revolt]], [[Ira (the Jairite)]], and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 8:17–18; 20:25–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
 
+- [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; Zadok and the Levites with the ark; *Aren't you a seer?*; the priests as listeners.
 - [[David's Victories and Officials]] — 2 Samuel 8:17–18; Zadok's first appearance; *Ahimelech the son of Abiathar*; *David's sons were priests*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:14, 17–18; the king *girded with a linen ephod*, offering, and blessing the people.

@@ -547,11 +547,21 @@ oath, and Ziba and Mephibosheth divide the land (19:23, 29). Mephibosheth ends i
 
 The strife over bringing the king back (19:9) ends in a quarrel at Gilgal over who brought him. Israel accuses Judah of
 theft, *stolen you away*, and of contempt, *Why then did you despise us?*; Judah answers with kinship and denies profit.
-The narrator closes on *harder* words (*wayyiqeš*) that he does not quote, and the next verse is Sheba's trumpet (20:1,
-not yet ingested). Nobody makes peace. See [[Barzillai and the Quarrel over the King]] and
+The narrator closes on *harder* words (*wayyiqeš*) that he does not quote, and the next verse is Sheba's trumpet (20:1, [[Sheba's Revolt]]). Nobody makes peace. See [[Barzillai and the Quarrel over the King]] and
 [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB 2 Samuel 19:9, 41–43; 20:1.
 
+### *Peaceable and faithful in Israel* — 2 Samuel 20
+
+The quarrel at Gilgal becomes a revolt: *We have no portion in David … Every man to his tents, Israel!* (20:1). It is
+ended not by a battle but by a parley at a city wall. *I am among those who are peaceable* (*šəlumê*) *and faithful in
+Israel*, says the wise woman of Abel; *Why will you swallow up Yahweh's inheritance?* Joab, who had greeted Amasa with
+*Is it well* (*hăšālôm*) and killed him (20:9–10), answers *Far be it, far be it from me*, and asks for one man (20:19–21).
+The peace of the city is bought with Sheba's head. See [[Sheba's Revolt]],
+[[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]], and [[The Wise Woman of Abel]]. Source: stored WEB 2 Samuel
+20:1, 9–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
   of Judah were fiercer*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9, 30; *at strife throughout all the tribes*; *come in peace to his own house*.

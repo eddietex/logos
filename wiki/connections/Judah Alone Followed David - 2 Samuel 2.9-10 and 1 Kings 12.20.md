@@ -59,5 +59,13 @@ morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1
 [[Barzillai and the Quarrel over the King]]. Between the two divisions comes a third near one. *All the people of Judah
 brought the king over, and also half the people of Israel* (19:40); the men of Israel complain, Judah answers *harder*
 (19:41–43), and in the next verse *all the men of Israel went up from following David* (*mēʾaḥărê dāwiḏ*), *but the men
-of Judah joined with their king* (20:2, stored WEB; not yet ingested). The *after David* of 2:10 returns, turned around.
+of Judah joined with their king* (20:2, [[Sheba's Revolt]]). The *after David* of 2:10 returns, turned around.
 See [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB 2 Samuel 19:40–43; 20:1–2.
+
+### 2 Samuel 20:2 now ingested
+
+[[Sheba's Revolt]] completes the 2 Samuel side. *All the men of Israel went up from following David* (*mēʾaḥărê dāwiḏ*),
+*and followed Sheba* (*ʾaḥărê šeḇaʿ*); *but the men of Judah joined* (*dāḇəqû*) *with their king* (20:2). At 2:10 *the
+house of Judah followed David*; at 20:2 Judah *clings* to him, the verb of Ruth to Naomi (Ruth 1:14). The revolt
+ends in the far north, and nothing in 2 Samuel says how Israel came back after it. Source: stored WEB Ruth 1:14;
+2 Samuel 2:10; 20:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

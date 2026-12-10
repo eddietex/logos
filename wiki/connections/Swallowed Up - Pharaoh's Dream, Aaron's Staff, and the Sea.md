@@ -74,3 +74,10 @@ Hushai's warning to David: *Don't lodge tonight at the fords of the wilderness, 
 be swallowed up, and all the people who are with him* (*pen yəḇullaʿ lammeleḵ*). The verb is used here of an army, as in the
 Song of the Sea, *The earth swallowed them* (Exodus 15:12), and the escape is again a crossing of water by night. See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB
 Exodus 15:12; 2 Samuel 17:16, 22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### *Why will you swallow up Yahweh's inheritance?* — 2 Samuel 20:19–20
+
+In 2 Samuel *bālaʿ* occurs three times: Hushai's warning (17:16) and the exchange at Abel in [[Sheba's Revolt]]. The
+wise woman asks Joab *Why will you swallow up* (*təḇallaʿ*) *Yahweh's inheritance?*, and he answers *Far be it, far be
+it from me, that I should swallow up* (*ʾăḇallaʿ*) *or destroy* (20:19–20). The verb that in Exodus and Numbers is the
+earth's and the sea's is here a commander's, and he disowns it. Source: stored WEB 2 Samuel 17:16; 20:19–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

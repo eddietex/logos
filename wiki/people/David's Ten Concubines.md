@@ -36,13 +36,27 @@ See [[The Counsel of Ahithophel and Hushai]], [[Lying with the Father's Concubin
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 11:2; 12:11–12;
 15:16; 16:21–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Living in widowhood* — 2 Samuel 20:3
+
+*David came to his house at Jerusalem; and the king took the ten women his concubines, whom he had left to keep the house,
+and put them in custody* (*bêṯ-mišmereṯ*, *a house of keeping*), *and provided them with sustenance* (*wayḵalkəlēm*),
+*but didn't go in to them. So they were shut up* (*ṣərurôṯ*) *to the day of their death, living in widowhood*
+(*ʾalmənûṯ ḥayyûṯ*). It is the king's first act on returning. They were left *to keep* (*lišmōr*) the house and are kept
+in a *house of keeping*; the verb of their sustenance is Barzillai's for the king (19:32–33). *ʾAlmənûṯ* occurs in the
+files checked only here, in Tamar's *garments of her widowhood* (Genesis 38:14, 19), and in Isaiah 54:4. As at every
+earlier mention, no word of theirs is recorded, and the text gives no reason for the king's decision beyond the facts
+already told. See [[Sheba's Revolt]] and [[Lying with the Father's Concubine - A Claim on the Succession]]. Source:
+stored WEB Genesis 38:14, 19; 2 Samuel 15:16; 16:21–22; 19:32–33; 20:3. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Timeline / key events
 - Left in Jerusalem *to keep the house* when David flees — 2 Samuel 15:16, [[David Flees Jerusalem]].
 - Taken by Absalom on the roof, *in the sight of all Israel* — 2 Samuel 16:21–22,
   [[The Counsel of Ahithophel and Hushai]].
-- Shut up *to the day of their death, living in widowhood* — 2 Samuel 20:3 *(not yet ingested)*.
+- Shut up *to the day of their death, living in widowhood* — 2 Samuel 20:3, [[Sheba's Revolt]].
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:3; *put them in custody, and provided them with sustenance, but didn't go in to them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; *Go in to your father's concubines*; *in the sight of all Israel*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:16; *ten women, who were concubines, to keep the house*.
 

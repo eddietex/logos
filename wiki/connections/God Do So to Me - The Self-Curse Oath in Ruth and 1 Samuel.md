@@ -92,5 +92,5 @@ Leningrad Codex (OpenScriptures morphhb) `Gen`, `Deut`, `Josh`, `Judg`, `Ruth`, 
 
 David's oath to Amasa, *God do so to me, and more also, if you aren't captain of the army before me continually instead
 of Joab* (19:13), is the form used to bind the speaker to a promise rather than to a threat. It is kept for a few
-days: Amasa is killed by Joab at Gibeon in the next chapter (20:8–10, not yet ingested). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
+days: Amasa is killed by Joab at Gibeon in the next chapter (20:8–10, [[Sheba's Revolt]]). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
 2 Samuel 19:13; 20:8–10.

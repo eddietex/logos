@@ -341,7 +341,8 @@ king who is weeping on the Mount of Olives has, by the time he reaches the top, 
 - [[The Counsel of Ahithophel and Hushai]] (2 Samuel 16:16–17, 21–22; 17:14, 23) — *Long live the king!*; the
   concubines; Ahithophel's counsel defeated and his death
 - [[The Death of Absalom]] (2 Samuel 18:2) — Ittai's third
-- 2 Samuel 20:3; 22:20 *(not yet ingested; stored WEB)* — the concubines shut up; *he delighted in me*
+- [[Sheba's Revolt]] (2 Samuel 20:3) — the concubines shut up
+- 2 Samuel 22:20 *(not yet ingested; stored WEB)* — *he delighted in me*
 - [[Barzillai and the Quarrel over the King]] (2 Samuel 19:35) — *a burden*; see
   [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]]
 - 1 Kings 2:37; 4:5; 12:20; 15:13 *(not yet ingested; WEB checked)* — Shimei and the Kidron; *the king's friend*;

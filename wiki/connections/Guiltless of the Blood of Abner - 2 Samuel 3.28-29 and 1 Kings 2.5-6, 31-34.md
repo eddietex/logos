@@ -44,7 +44,7 @@ the king following the bier (2 Samuel 3:31–32).
 
 **A second captain.** By 1 Kings 2:5 the charge has two names, Abner and Amasa, *the two captains of the armies of
 Israel*; 2:32 calls them *two men more righteous and better than he*. [[Amasa]]'s death is told at 2 Samuel 20:8–10, with
-the same blow *in the body* (stored WEB; not yet ingested). See
+the same blow *in the body* ([[Sheba's Revolt]]). See
 [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]].
 
 **The formula.** *On the head* is the formula that puts the guilt for a death where it belongs so that others are
@@ -72,3 +72,14 @@ claims. Solomon's verdict on Shimei uses the formula of 1 Kings 2:32–33, *Yahw
 head* (2:44, WEB checked). See [[Ziba and Shimei]] and
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 3:28;
 16:7–8.
+
+### 2 Samuel 20:8–10 now ingested
+
+[[Sheba's Revolt]] tells the second death. David's charge says Joab *shed the blood of war in peace* (*bəšālōm*), *and
+put the blood of war on his sash* (*baḥăḡōrāṯô*) *that was around his waist* (1 Kings 2:5, WEB checked). At Gibeon Joab
+greets Amasa with *hăšālôm*, *Is it well?* (20:9), and he wears *a sash with a sword fastened on his waist in its sheath*
+(*ḥăḡôr ḥereḇ … ʿal-mātənāyw*, 20:8). Both nouns and *mātənayim*, *waist*, are in 1 Kings 2:5. The same noun (*ḥăḡōr*,
+*ḥăḡōrâ*) is the *sash* Joab said he would have given the man who saw Absalom hanging (18:11) and the sash Jonathan gave
+David with his robe (1 Samuel 18:4); in 2 Samuel it occurs only at 18:11 and 20:8. See [[Amasa]] and
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 1 Samuel 18:4; 2 Samuel 18:11; 20:8–10. WEB
+1 Kings 2:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

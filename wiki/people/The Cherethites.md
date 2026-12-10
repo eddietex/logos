@@ -26,7 +26,7 @@ The Egyptian slave names three parts of [[The Negev]] that the Amalekites raided
 the books stored so far. The Cherethite South stands beside Judah's and Caleb's, and Ziklag, which Achish had held to
 give, lay in that border country (27:6).
 
-**Ahead (WEB checked; not yet ingested).** After 2 Samuel 8:18 (above), the guard returns under Benaiah at 20:7, 23, and *all the Cherethites, and all the Pelethites*
+**Ahead (WEB checked).** After 2 Samuel 8:18 (above), the guard returns under Benaiah at 20:7, 23 ([[Sheba's Revolt]]), and *all the Cherethites, and all the Pelethites*
 march out with David when he flees Absalom (2 Samuel 15:18). The prophets set them beside the Philistines on the coast:
 *I will cut off the Cherethites, and destroy the remnant of the sea coast* (Ezekiel 25:16); *Woe to the inhabitants of
 the sea coast, the nation of the Cherethites! … Canaan, the land of the Philistines* (Zephaniah 2:5). In the WLC files
@@ -41,10 +41,11 @@ through `2Sam`, 2026-11-30.
 - Their part of the South raided by the Amalekites — 1 Samuel 30:14, [[David Recovers the Captives of Ziklag]]
 - Under Benaiah with the Pelethites, David's guard — 2 Samuel 8:18, [[David's Victories and Officials]]
 - Pass on before the king as he leaves Jerusalem — 2 Samuel 15:18, [[David Flees Jerusalem]]
-- After Sheba — 2 Samuel 20:7, 23 *(not yet ingested)*
+- After Sheba — 2 Samuel 20:7, 23, [[Sheba's Revolt]]
 - Named with the Philistines in prophetic oracles — Ezekiel 25:16; Zephaniah 2:5 *(not yet ingested)*
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:7, 23; go out after Sheba with Joab's men; *Benaiah … over the Cherethites*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Cherethites, and all the Pelethites, and all the Gittites*.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*, under Benaiah.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:14; *the South of the Cherethites*, raided by Amalek.

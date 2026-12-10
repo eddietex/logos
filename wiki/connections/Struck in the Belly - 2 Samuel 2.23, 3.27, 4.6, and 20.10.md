@@ -15,7 +15,7 @@ tags: [connection]
   Asahel his brother.*
 - [[The Murder of Ishbosheth]] — **2 Samuel 4:6** — *They came there into the middle of the house, as though they
   would have fetched wheat; and they struck him in the body: and Rechab and Baanah his brother escaped.*
-- **2 Samuel 20:10, 12** *(not yet ingested; stored WEB)* — *So he struck him with it in the body, and shed out his
+- [[Sheba's Revolt]] — **2 Samuel 20:10, 12** — *So he struck him with it in the body, and shed out his
   bowels to the ground, and didn't strike him again; and he died … when he saw that everyone who came by him stood
   still.*
 
@@ -75,3 +75,14 @@ control over David's kingdom. See [[Vengeance]], [[Blood]], and [[War]].
 Sources: stored WEB 2 Samuel 2:22–23; 3:27; 4:6; 20:10–13. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked
 2026-11-30; occurrence claims cover those files only.
+
+### 2 Samuel 20:10 now ingested
+
+In [[Sheba's Revolt]] the fourth blow follows a greeting, *Is it well with you, my brother?*, and a hand on the beard *to
+kiss him* (20:9). Three details are added to the table. *And didn't strike him again* (*wəlōʾ šānâ lô*) is Abishai's
+phrase over the sleeping Saul, *I will not strike him the second time* (*wəlōʾ ʾešneh lô*, 1 Samuel 26:8); *šānâ* occurs
+in 1 and 2 Samuel only there, at 1 Samuel 21:13 (*changed his behavior*), and here. *He shed out* (*wayyišpōḵ*) *his
+bowels to the ground* uses the verb of the siege mound five verses later (*wayyišpəḵû sōləlâ*, 20:15), the only two uses
+in 2 Samuel. And the body that stops the army is not left: a young man *carried Amasa out of the highway into the field,
+and cast a garment over him* (20:12), so the pursuit goes on. Asahel's body was carried to Bethlehem and buried (2:32);
+nothing is said of Amasa's burial. Source: stored WEB 1 Samuel 21:13; 26:8; 2 Samuel 2:32; 20:8–13. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

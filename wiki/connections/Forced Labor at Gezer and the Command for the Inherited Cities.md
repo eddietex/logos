@@ -43,3 +43,12 @@ Source: stored WEB Deuteronomy 20:10–18; Joshua 16:10; 17:13; Judges 1:28–35
 
 The allotment records an unresolved difference between commanded removal and actual settlement.
 It also shows why continued residence must not be mistaken for release from domination.
+
+### *Over the men subject to forced labor* — 2 Samuel 20:24
+
+*Mas* becomes an office of the crown in [[Sheba's Revolt]]: *Adoram was over the men subject to forced labor*
+(*ʿal-hammas*, 20:24), an officer absent from David's first list (8:16–18). Whom the *mas* fell on under David the text
+does not say. In 1 Kings it is the office of *Adoniram the son of Abda* (4:6) and, at the division, of *Adoram*, whom
+Israel stones (12:18, WEB checked). See [[Adoram (over the forced labor)]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 8:16–18; 20:24. WEB 1 Kings 4:6; 12:18 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

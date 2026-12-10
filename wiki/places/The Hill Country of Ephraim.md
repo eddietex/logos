@@ -111,8 +111,17 @@ does not draw a precise boundary or equate every surrounding forest with the who
 
 Source: stored WEB Joshua 17:14–18.
 
+### *A man of the hill country of Ephraim* — 2 Samuel 20:21
+
+Joab describes Sheba to the wise woman of Abel as *a man of the hill country of Ephraim, Sheba the son of Bichri by name*
+(20:21), though the narrator has called him *a Benjamite* (20:1). The region's name is used broadly elsewhere — the Levite of
+Judges 19:1 lives *on the farther side of the hill country of Ephraim*, and Elkanah of Ramathaim is *of the hill country of
+Ephraim* (1 Samuel 1:1) — and the text does not reconcile the two descriptions. See [[Sheba's Revolt]]. Source: stored
+WEB Judges 19:1; 1 Samuel 1:1; 2 Samuel 20:1, 21. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Appears in
 
+- [[Sheba's Revolt]] — 2 Samuel 20:21; Sheba *a man of the hill country of Ephraim*, by Joab's account.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:22; the men hidden there join the pursuit.
 - [[Saul Comes to the Seer]] — 1 Samuel 9:4; the first district Saul searches.
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:1; Elkanah's region.
@@ -147,4 +156,4 @@ Source: stored WEB Joshua 17:14–18.
 - Micah keeps a house of gods with a carved and molten image and hires a Levite (Judges 17:1–13).
 - The geography of the request in [[The Children of Joseph Ask for More]]; no battle is narrated.
 - Tola of Issachar lives and is buried at Shamir (Judges 10:1–2).
-
+- Named as Sheba's home by Joab — 2 Samuel 20:21, [[Sheba's Revolt]].

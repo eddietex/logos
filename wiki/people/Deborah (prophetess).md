@@ -80,6 +80,8 @@ Source: stored WEB Judges 4:1–16; Hebrew WLC (OpenScriptures morphhb), 2026-11
 - [[Jael]] — the woman into whose hand Sisera was sold.
 - [[Sisera's Mother]] — the other *mother* of the Song (5:7, 28).
 - [[Samuel]] — the other prophet who *judged Israel*, at Ramah and Bethel; see [[Between Ramah and Bethel - Deborah and Samuel as Judges]]
+- [[The Wise Woman of Abel]] — who calls her city *a mother in Israel* (2 Samuel 20:19); see
+  [[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]]
 
 ## Themes associated
 - [[Prophecy and Vision]]

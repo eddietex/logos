@@ -427,6 +427,7 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 
 ## Appears in
 
+- [[Sheba's Revolt]] — 2 Samuel 20:2; *the men of Judah joined with their king, from the Jordan even to Jerusalem*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–41; the king's crossing, *ʿāḇar* eleven times;
   Barzillai sees him over and turns back; Israel says Judah *brought the king … over the Jordan*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:15–18; *the king returned, and came to the Jordan*; Shimei and Ziba go *through the Jordan*;
@@ -556,3 +557,4 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
   his life — 2 Samuel 19:15–23, [[Shimei and Mephibosheth Meet the King]]
 - The king crosses back with all the people; Barzillai, eighty, goes over with him and turns back; Chimham goes on with
   the king — 2 Samuel 19:31–41, [[Barzillai and the Quarrel over the King]]
+- Judah escorts the king *from the Jordan even to Jerusalem* as Israel follows Sheba — 2 Samuel 20:2, [[Sheba's Revolt]]

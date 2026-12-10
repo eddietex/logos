@@ -588,6 +588,24 @@ quarrel runs straight into Sheba's *We have no portion in David* (20:1). See
 [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]], and
 [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]].
 
+[[Sheba's Revolt]] (20:1–26) is the second revolt, begun at Gilgal before the first is cleared away. *There happened to
+be there a wicked fellow*, [[Sheba (son of Bichri)]], *a Benjamite*, who *blew the trumpet* and cried *We have no portion
+in David, neither have we inheritance in the son of Jesse. Every man to his tents, Israel!*; *all the men of Israel*
+follow him, *but the men of Judah joined with their king* (20:1–2). The king's first act in Jerusalem is to shut up
+[[David's Ten Concubines]], *provided … with sustenance* but *living in widowhood* to their death (20:3). He gives the
+muster to [[Amasa]], who is late, and the pursuit to [[Abishai]] (20:4–6); *Joab's men* go out, and at *the great stone
+which is in Gibeon* [[Joab]] greets Amasa, *Is it well with you, my brother?*, takes his beard *to kiss him*, and strikes
+him *in the body* (20:7–10). Amasa lies *wallowing in his blood in the middle of the highway* until he is dragged off and
+covered (20:11–13). Sheba is besieged in [[Abel Beth Maacah]]; [[The Wise Woman of Abel]] calls Joab to the wall, *They
+shall surely ask counsel at Abel*, *a city and a mother in Israel*, *Why will you swallow up Yahweh's inheritance?*; Joab
+asks for one man, and *his head will be thrown to you over the wall*. Joab blows the trumpet, *every man to his tent*,
+and returns to the king (20:14–22). A second list of officers follows, opening *Now Joab was over all the army of
+Israel*, with [[Adoram (over the forced labor)]] and [[Ira (the Jairite)]] new to it (20:23–26). See
+[[The Kisses of an Enemy - 2 Samuel 20.9, Proverbs 27.6, and Matthew 26.49]],
+[[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]],
+[[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]], and
+[[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -643,7 +661,7 @@ merge, or reorder them freely.
 - [x] [[David Mourns for Absalom]] — 2 Samuel 18:19–19:8
 - [x] [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–30
 - [x] [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–43
-- [ ] Sheba's Revolt — 2 Samuel 20:1–26
+- [x] [[Sheba's Revolt]] — 2 Samuel 20:1–26
 - [ ] The Gibeonites Avenged — 2 Samuel 21:1–14
 - [ ] The Philistine Giants Fall — 2 Samuel 21:15–22
 - [ ] David's Song of Deliverance — 2 Samuel 22:1–51
@@ -838,6 +856,16 @@ merge, or reorder them freely.
 - [[Burial and the Grave]] — *by the grave of my father and my mother* (19:37)
 - [[Blessing]] — *the king kissed Barzillai, and blessed him* (19:39)
 - [[Brotherhood]] — *our brothers the men of Judah*; *the king is a close relative to us* (19:41–42)
+- [[Strife and Peacemaking]] — *We have no portion in David*; *those who are peaceable and faithful in Israel* (20:1, 19)
+- [[Land and Sojourning]] — *no … inheritance in the son of Jesse*; *Yahweh's inheritance* (20:1, 19)
+- [[Wisdom]] — *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom* (20:16–22)
+- [[Deception]] and [[Brotherhood]] — *Is it well with you, my brother?*; the kiss and the sword (20:9–10)
+- [[Blood]] — *Amasa lay wallowing in his blood in the middle of the highway* (20:12)
+- [[War]] — the pursuit, the mound, and the battered wall at Abel (20:6–15)
+- [[The Poor and the Vulnerable]] — the ten women *living in widowhood* (20:3)
+- [[Slavery and Servitude]] — *Adoram was over the men subject to forced labor* (20:24)
+- [[Priesthood]] — *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*) (20:25–26)
+- [[Kingship and Empire]] — *lifted up his hand against the king*; the second list of officers (20:21, 23–26)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -937,6 +965,15 @@ merge, or reorder them freely.
 - [[Barzillai (the Gileadite)]] — eighty; declines Jerusalem; sends Chimham; kissed and blessed (19:31–39)
 - [[Chimham]] — goes over with the king in Barzillai's place (19:37–40)
 - [[Judah]] — brings the king over; *the king is a close relative to us*; *fiercer* words (19:40–43)
+- [[Sheba (son of Bichri)]] — *a wicked fellow … a Benjamite*; *We have no portion in David*; beheaded at Abel (20:1–22)
+- [[David's Ten Concubines]] — *shut up to the day of their death, living in widowhood* (20:3)
+- [[Amasa]] — late to the muster; killed by Joab at the great stone in Gibeon (20:4–12)
+- [[Abishai]] — sent after Sheba; pursues with Joab (20:6, 10)
+- [[Joab]] — *Is it well with you, my brother?*; *Just deliver him*; *over all the army of Israel* (20:7–23)
+- [[The Wise Woman of Abel]] — *Hear, hear!*; *a city and a mother in Israel*; *in her wisdom* (20:16–22)
+- [[Benaiah (son of Jehoiada)]], [[Adoram (over the forced labor)]], [[Jehoshaphat (son of Ahilud)]],
+  [[Seraiah (scribe of David)]] (*Sheva*), [[Zadok (son of Ahitub)]], [[Abiathar]], and [[Ira (the Jairite)]] — the
+  officers (20:23–26)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -1014,3 +1051,7 @@ merge, or reorder them freely.
 - [[Mahanaim]] — the two gates, the room over the gate, and *the king is sitting in the gate* (18:24–19:8)
 - [[The Jordan]] — the king comes to it and is brought over (19:15–18); Barzillai sees him across (19:31–39)
 - [[Gilgal]] — where Judah comes to meet the king (19:15), and where Israel and Judah quarrel over him (19:40–43)
+- [[The Jordan]] and [[Jerusalem]] — *from the Jordan even to Jerusalem*; the king's house (20:2–3)
+- [[Gibeon]] — *the great stone which is in Gibeon*, where Amasa dies (20:8)
+- [[Abel Beth Maacah]] — the besieged city; *They shall surely ask counsel at Abel* (20:14–22)
+- [[The Hill Country of Ephraim]] — Sheba's home by Joab's account (20:21)

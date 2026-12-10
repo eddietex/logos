@@ -89,6 +89,13 @@ house?* (19:11–12). Solomon will later say to him *you are worthy of death* (*
 Mephibosheth uses of Saul's house in the same chapter, *dead men* (*ʾanšê-māweṯ*, 19:28). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
 2 Samuel 19:11–12, 28. WEB 1 Kings 2:26 checked, 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *Zadok and Abiathar were priests* — 2 Samuel 20:25
+
+The second list of David's officers names *Zadok and Abiathar* as priests, where the first had *Zadok the son of Ahitub and
+Ahimelech the son of Abiathar* (8:17). After 20:25 comes *Ira the Jairite was chief minister* (*kōhēn*) *to David*, the
+same word. See [[Sheba's Revolt]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -103,8 +110,10 @@ Mephibosheth uses of Saul's house in the same chapter, *dead men* (*ʾanšê-mā
 - Sent with Zadok to the elders of Judah to bring the king back — 2 Samuel 19:11, [[Shimei and Mephibosheth Meet the King]]
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
+- Priest with Zadok in the second list of David's officers — 2 Samuel 20:25, [[Sheba's Revolt]]
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:25; *Zadok and Abiathar were priests*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11; *King David sent to Zadok and to Abiathar the priests*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24, 27–29, 35–36; *Abiathar went up*; sent back to the city.

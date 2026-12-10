@@ -237,8 +237,9 @@ is promised; the only speech is about the people. See
 - [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]] — *Amasa the son of Jether*
 - [[The Dance of Mahanaim - Genesis 32.1-2 and Song of Solomon 6.13]] — the name
 - [[The Death of Absalom]] (2 Samuel 18:2) — Joab with David
-- 2 Samuel 19:13, 31–40; 20:4–10; 23:11 *(not yet ingested; stored WEB)* — Amasa offered the army; Barzillai at the
-  Jordan; Amasa killed; the field of lentils
+- [[Shimei and Mephibosheth Meet the King]] (2 Samuel 19:13), [[Barzillai and the Quarrel over the King]] (19:31–40),
+  and [[Sheba's Revolt]] (20:4–10) — Amasa offered the army; Barzillai at the Jordan; Amasa killed
+- 2 Samuel 23:11 *(not yet ingested; stored WEB)* — the field of lentils
 - 1 Chronicles 2:13–17; 1 Kings 2:5, 7, 32; 4:14; Ezra 2:61; Isaiah 21:14; 29:8; Psalm 107:4–5; Matthew 25:35
   *(WEB checked)*
 

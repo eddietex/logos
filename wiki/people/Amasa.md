@@ -38,24 +38,43 @@ Yôʾāḇ*) is the phrase of 17:25, where Absalom made him commander; the rebel
 Joab is not told. See [[Shimei and Mephibosheth Meet the King]], [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]], and
 [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
-### Ahead (not yet ingested)
+### The muster and the great stone — 2 Samuel 20:4–12
 
-Sent to call out the men of Judah within three
-days, he is late (20:4–5); Joab meets him at the great stone in Gibeon, takes him by the beard *to kiss him*, and strikes
-him in the body with the sword (20:8–10). Solomon's charge counts him with Abner among *two men more righteous and better
-than he*, *captain of the army of Judah* (1 Kings 2:32, WEB checked). Source: stored WEB 2 Samuel 19:13; 20:4–12.
+David keeps his oath and gives him the muster: *Call me the men of Judah together within three days, and be here present*
+(20:4). *But he stayed longer than the set time which he had appointed him* (20:5). The text gives no reason. The verb
+carries a written–read variant (kethiv *wyyḥr*, qere *wayyôḥer*), as Saul's *He stayed seven days, according to the time
+set by Samuel* (1 Samuel 13:8) does (*wyyḥl* / *wayyôḥel*); Saul waited to the set time, Amasa goes past it. David
+turns to Abishai (20:6).
 
-See [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]],
-[[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]], and
-[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]].
+*When they were at the great stone which is in Gibeon, Amasa came to meet them* (20:8). Joab greets him, *Is it well with
+you, my brother?*, takes his beard *with his right hand to kiss him*, and *Amasa took no heed to the sword that was in
+Joab's hand. So he struck him with it in the body, and shed out his bowels to the ground, and didn't strike him again;
+and he died* (20:9–10). He lies *wallowing in his blood in the middle of the highway*, and because everyone who comes by
+stops, one of Joab's young men drags him *into the field, and cast a garment over him* (20:12). No burial is recorded.
+He is the fourth man in 2 Samuel struck *in the body* (*ḥōmeš*), after Asahel, Abner, and Ishbosheth, and his body stops
+the passing army as Asahel's did (2:23).
+
+Solomon's charge counts him with Abner, *two men more righteous and better than he*, and names him *captain of the army of
+Judah* (1 Kings 2:32), and David's charge says Joab *shed the blood of war in peace, and put the blood of war on his sash
+that was around his waist* (2:5; WEB checked) — *in peace* (*bəšālōm*) after *Is it well* (*hăšālôm*), and the sash
+(*ḥăḡōrâ*; *ḥăḡôr* at 20:8) of the sword that fell out at Gibeon.
+
+See [[Sheba's Revolt]], [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]],
+[[The Kisses of an Enemy - 2 Samuel 20.9, Proverbs 27.6, and Matthew 26.49]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]], and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Samuel 13:8;
+2 Samuel 2:23; 20:4–12. WEB 1 Kings 2:5, 32 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - Set by Absalom over the army in Joab's place — 2 Samuel 17:25, [[David at Mahanaim]]
 - Offered the army by David on oath, *instead of Joab* — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]]
-- *(Not yet ingested.)* Late to the muster and killed by Joab at Gibeon — 20:4–10
+- Late to the muster; killed by Joab at the great stone in Gibeon — 2 Samuel 20:4–12, [[Sheba's Revolt]]
 - *(Not yet ingested.)* Named in David's charge to Solomon and in Joab's sentence — 1 Kings 2:5, 32
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:4–12; *he stayed longer than the set time*; *Is it well with you, my brother?*; *Amasa lay
+  wallowing in his blood in the middle of the highway*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13; *Aren't you my bone and my flesh?*; *captain of the army … instead of Joab*.
 - [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*; his parentage.
 

@@ -497,7 +497,17 @@ See [[Ziba and Shimei]], [[Shimei (son of Gera)]], and
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 1:15–16;
 3:28; 4:12; 12:9; 16:7–8; 21:1. Hebrew WLC, 2026-12-09.
 
+### *Wallowing in his blood in the middle of the highway* — 2 Samuel 20:10–12
+
+Amasa is struck *in the body* and his bowels poured out *to the ground*; he lies *wallowing in his blood* (*mitgōlēl
+baddām*) *in the middle of the highway*, and everyone who comes by stops, until he is dragged into the field and covered
+with a garment (20:10–12). David's charge to Solomon names the blood: Joab *shed the blood of war in peace, and put the
+blood of war on his sash* (1 Kings 2:5, WEB checked). See [[Sheba's Revolt]] and
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 2 Samuel
+20:10–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
 - [[Ziba and Shimei]] — 2 Samuel 16:7–8; *you man of blood*; *all the blood of Saul's house*, a charge the narrative
   does not support.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:11; *should I not now require his blood from your hand, and rid the earth of you?*

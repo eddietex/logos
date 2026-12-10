@@ -909,7 +909,7 @@ king's first answers until he swears, turning the verdict on him, and recovering
 She returns the word to the king: *My lord is wise, according to the wisdom of an angel of God, to know all things that
 are in the earth* (14:20), after calling him able *to discern good and bad* (14:17), the knowledge of Eden (Genesis 3:5)
 and of Solomon's request (1 Kings 3:9, WEB checked). The phrase *ʾiššâ ḥăḵāmâ* recurs in the WLC files checked only at
-20:16, the woman of Abel who bargains with Joab for her city (stored WEB; not yet ingested). In 2 Samuel wisdom so far is
+20:16, the woman of Abel who bargains with Joab for her city ([[Sheba's Revolt]]). In 2 Samuel wisdom so far is
 a skill the court uses on the king, and the king is praised for wisdom at the moment he is being managed. See
 [[The Wise Woman of Tekoa]] and [[The Woman of Tekoa]]. Source: stored WEB Genesis 3:5; 2 Samuel 14:2–20; 20:16. Hebrew
 WLC, 2026-12-09.
@@ -942,7 +942,19 @@ ordained* it (17:14), as Proverbs says, *There is no wisdom nor understanding no
 [[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]]. Source: stored WEB 2 Samuel 16:20–17:14;
 Proverbs 21:30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *In her wisdom* — 2 Samuel 20:16–22
+
+The second *ʾiššâ ḥăḵāmâ* of 2 Samuel is not hired. She calls Joab to the wall, appeals to the city's proverb, *They
+shall surely ask counsel at Abel; and so they settled a matter*, names herself among *the peaceable and faithful*, and
+answers his terms at once; *then the woman went to all the people in her wisdom* (*bəḥoḵmāṯāh*), and the city did what
+she had promised (20:16–22). Wisdom in 2 Samuel had been a court's skill for managing the king (13:3; 14:2–20; 16:23);
+here it saves a city, at the price of one man. Ecclesiastes' *poor wise man* who *by his wisdom delivered the city*
+(Ecclesiastes 9:15) is the same shape. See [[Sheba's Revolt]], [[The Wise Woman of Abel]],
+[[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]], and [[The Forgotten Wise Man]]. Source: stored WEB
+2 Samuel 13:3; 14:2–20; 16:23; 20:16–22; Ecclesiastes 9:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
   Ahithophel* defeated.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31–34; the prayer against Ahithophel's counsel; Hushai sent to defeat it.

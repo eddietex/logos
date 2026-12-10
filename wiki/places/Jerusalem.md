@@ -259,6 +259,8 @@ into Jerusalem* (15:37). The city David took and named for himself (5:7–9) is 
 [[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 5:7–9; 15:13–37.
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:2–3, 7, 22; *from the Jordan even to Jerusalem*; *David came to his house at Jerusalem*;
+  the concubines shut up; Joab returns.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:33–34; *I will sustain you with me in Jerusalem*; *that I
   should go up with the king to Jerusalem?*
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19, 25; *the day that my lord the king went out of Jerusalem*; Mephibosheth meets the king
@@ -350,3 +352,5 @@ into Jerusalem* (15:37). The city David took and named for himself (5:7–9) is 
 - Absalom steals the hearts of Israel at the way of the gate — 2 Samuel 15:2–6, [[Absalom's Conspiracy]]
 - David leaves the city on foot; the ark is sent back; Hushai and Absalom enter it — 2 Samuel 15:13–37,
   [[David Flees Jerusalem]]
+- David returns to his house and shuts up the ten concubines; the pursuit of Sheba goes out; Joab returns —
+  2 Samuel 20:3, 7, 22, [[Sheba's Revolt]]

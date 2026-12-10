@@ -74,3 +74,14 @@ to force him into the very Philistine refuge he enters in chapter 27. See [[Land
 **Sources.** Stored WEB Genesis 3:24; 4:10, 14; Deuteronomy 4:28, 39; 13:6; 28:36, 64; Joshua 22:19, 25; 1 Samuel
 21:10–15; 26:19–20; 27:1–3. 2 Kings 5:17 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC
 (OpenScriptures morphhb), files `1Sam` and `Deut`, checked 2026-11-30.
+
+### *Why will you swallow up Yahweh's inheritance?* — 2 Samuel 20:19
+
+*Naḥălaṯ YHWH*, *Yahweh's inheritance*, returns in [[Sheba's Revolt]] in the mouth of [[The Wise Woman of Abel]]: *You
+seek to destroy a city and a mother in Israel. Why will you swallow up Yahweh's inheritance?* (20:19). At Hachilah David
+said Saul's men had driven him from it; at Abel the inheritance is an Israelite city under David's own army, and the
+woman uses the phrase against David's commander. It answers Sheba's cry that Israel has *no … inheritance in the son of
+Jesse* (20:1). In the files checked *naḥălaṯ YHWH* with the construct occurs at 1 Samuel 26:19, here, at 2 Samuel 21:3
+(*that you may bless Yahweh's inheritance*, stored WEB; not yet ingested), and at Psalm 127:3. See
+[[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]]. Source: stored WEB 1 Samuel 26:19; 2 Samuel 20:1, 19; 21:3.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

@@ -64,8 +64,18 @@ Its envoys are identified as Hivites (7); it is one of four cities protected by 
 
 Source: stored WEB Joshua 9:1–27.
 
+### *The great stone which is in Gibeon* — 2 Samuel 20:8–12
+
+Joab's force, going out after Sheba, meets Amasa *at the great stone which is in Gibeon* (*hāʾeḇen haggəḏôlâ ʾăšer
+bəḡiḇʿôn*, 20:8), and Joab kills him there. The stone is not otherwise explained; the phrase is that of the stone at Beth
+Shemesh where the ark was set down (1 Samuel 6:14–15) and of Joshua's stone at Shechem (Joshua 24:26). Gibeon is where
+Joab's war with Abner began at the pool (2:12–17) and where Asahel fell, and the bystanders who stop at Amasa's body (20:12)
+repeat those who stopped at Asahel's (2:23). See [[Sheba's Revolt]]. Source: stored WEB Joshua 24:26; 1 Samuel 6:14–15;
+2 Samuel 2:12–23; 20:8–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Appears in
 
+- [[Sheba's Revolt]] — 2 Samuel 20:8; *the great stone which is in Gibeon*, where Joab kills Amasa.
 - [[Joab Murders Abner]] — 2 Samuel 3:30; recalled as where Abner killed Asahel *in the battle*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:12–13, 16, 24; *the pool of Gibeon*, [[Helkath Hazzurim]], and *the
   wilderness of Gibeon*, scene of the first battle between Saul's house and David's.
@@ -90,3 +100,4 @@ Source: stored WEB Joshua 9:1–27.
 - Abner and Joab meet at *the pool of Gibeon*; twelve from each side fall at [[Helkath Hazzurim]], and David's
   servants rout Israel — 2 Samuel 2:12–24, [[The Battle at the Pool of Gibeon]]
 - Recalled as the place of Asahel's death when Abner is killed for it — 2 Samuel 3:30, [[Joab Murders Abner]]
+- Joab kills Amasa at the great stone — 2 Samuel 20:8–10, [[Sheba's Revolt]]

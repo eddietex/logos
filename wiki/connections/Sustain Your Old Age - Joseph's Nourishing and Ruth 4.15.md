@@ -59,7 +59,14 @@ and of the king's offer in return, *I will sustain you* (*wəḵilkaltî*) *with
 Here the direction of the Joseph and Ruth uses is reversed: the old man, *eighty years old*, sustained the king, and he
 refuses to be sustained in his old age. *Bəšîḇāṯô*, *while he stayed* (*šîḇâ*, lemma 7871), is one letter from *śêḇâ*,
 *old age* (7872), the object of the verb in Ruth 4:15; the wiki records the near-homophone and claims no wordplay. The
-verb's next use is the king's for the ten concubines, *provided them with sustenance, but didn't go in to them* (20:3,
-stored WEB; not yet ingested). Other uses in the files now checked: 1 Kings 4:7; 5:7; 17:4, 9; 18:4, 13; 20:27;
+verb's next use is the king's for the ten concubines, *provided them with sustenance, but didn't go in to them* (20:3, [[Sheba's Revolt]]). Other uses in the files now checked: 1 Kings 4:7; 5:7; 17:4, 9; 18:4, 13; 20:27;
 Nehemiah 9:21; Psalm 55:22; 112:5; Proverbs 18:14 (WLC; Psalm 55:22 is WLC 55:23). Source: stored WEB 2 Samuel
 19:32–33; 20:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 20:3 now ingested
+
+In [[Sheba's Revolt]] the king *provided them with sustenance* (*wayḵalkəlēm*), the ten concubines, *but didn't go in to
+them. So they were shut up to the day of their death, living in widowhood* (20:3). In 2 Samuel the verb occurs only in
+Barzillai's scene (19:32–33) and here. In Ruth the sustainer is a grandson for a widow; here it is the king, for women
+he makes widows in all but name. See [[David's Ten Concubines]]. Source: stored WEB Ruth 4:15; 2 Samuel 19:32–33; 20:3.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

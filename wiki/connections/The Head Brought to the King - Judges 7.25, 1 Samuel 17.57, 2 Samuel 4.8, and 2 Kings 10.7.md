@@ -15,7 +15,7 @@ tags: [connection]
   to the king, "Behold, the head of Ishbosheth, the son of Saul, your enemy, who sought your life! Yahweh has avenged my
   lord the king today of Saul, and of his offspring."* … *But they took the head of Ishbosheth, and buried it in Abner's
   grave in Hebron.* Stored WEB.
-- **2 Samuel 20:21–22** *(not yet ingested)* — *"Behold, his head will be thrown to you over the wall." … They cut off
+- [[Sheba's Revolt]] — **2 Samuel 20:21–22** — *"Behold, his head will be thrown to you over the wall." … They cut off
   the head of Sheba the son of Bichri, and threw it out to Joab.* Stored WEB.
 - **2 Kings 10:7–8** *(not yet ingested)* — *they took the king's sons and killed them, even seventy people, and put
   their heads in baskets, and sent them to him to Jezreel. A messenger came and told him, "They have brought the heads
@@ -68,3 +68,13 @@ and [[Vengeance]].
 Sources: stored WEB Judges 7:25; 8:1–3; 1 Samuel 17:54, 57–58; 31:9; 2 Samuel 4:1–12; 20:21–22. WEB 2 Kings 10:7–8
 checked at bible-api.com (`translation=web`), 2026-12-01; 2 Kings 10:6, 9 recalled, not checked. Hebrew from the
 Westminster Leningrad Codex (OpenScriptures morphhb), files `Judg`, `1Sam`, `2Sam`, and `2Kgs`, checked 2026-12-01.
+
+### 2 Samuel 20:21–22 now ingested
+
+In [[Sheba's Revolt]] the head is not carried but *thrown* (*mušlāḵ*, 20:21; *wayyašlîḵû*, 20:22), *over the wall*, and
+it goes to Joab, not to the king. *Then Joab returned to Jerusalem to the king* (20:22), and the text does not say the
+head went with him or that David said anything. Of the heads in the table, it is the only one cut off by the victim's own
+side, by the city that sheltered him, at a woman's counsel. Joab had himself recalled a woman on a wall who cast a stone
+*on Abimelech's head* (11:21; Judges 9:53); see
+[[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]]. Source: stored WEB Judges 9:53; 2 Samuel 11:21;
+20:21–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

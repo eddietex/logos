@@ -1182,6 +1182,16 @@ halves of the kingdom against each other. See [[Barzillai and the Quarrel over t
 
 Source: stored WEB 2 Samuel 19:12, 31–43. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### The concubines, and a revolt he does not end — 2 Samuel 20
+
+Back in Jerusalem, his first act is to shut up the ten women Absalom took: he *provided them with sustenance, but didn't
+go in to them. So they were shut up to the day of their death, living in widowhood* (20:3). Against Sheba, whose cry is
+*We have no portion in David, neither have we inheritance in the son of Jesse* (20:1), he gives the muster to Amasa and
+the pursuit to Abishai, *Sheba the son of Bichri will do us more harm than Absalom did* (20:4–6). He is not named again
+until the list of officers; Joab kills Amasa, ends the revolt at Abel, and *returned to Jerusalem to the king* (20:22),
+and what the king said is not told. The account is settled on his deathbed (1 Kings 2:5, WEB checked). See
+[[Sheba's Revolt]] and [[David's Ten Concubines]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1339,8 +1349,12 @@ Source: stored WEB 2 Samuel 19:12, 31–43. Hebrew WLC (OpenScriptures morphhb),
 - Ruth 4:17 — named as Jesse's son and Obed's grandson. [[The Birth of Obed]]
 - King over Judah in Hebron seven years and six months, while Ishbosheth reigns over Israel — 2 Samuel 2:10–11,
   [[Ishbosheth Made King over Israel]].
+- Shuts up the ten concubines; sends Amasa and Abishai after Sheba; the officers of the restored court —
+  2 Samuel 20:1–26, [[Sheba's Revolt]].
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
+  Absalom did*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:33–43; *I will sustain you with me in Jerusalem*; *Whatever
   you request of me, that I will do for you*; *ten parts in the king*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11–30; *You are my bone and my flesh*; *don't I know that I am king over Israel today?*;

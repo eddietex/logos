@@ -11,10 +11,10 @@ tags: [connection]
   and pursued Israel no more, and they fought no more.*
 - [[The Death of Absalom]] — **2 Samuel 18:16** — *Joab blew the trumpet, and the people returned from pursuing
   after Israel; for Joab held the people back.*
-- **2 Samuel 20:22** *(not yet ingested; stored WEB)* — *Then the woman went to all the people in her wisdom. They cut
+- [[Sheba's Revolt]] — **2 Samuel 20:22** — *Then the woman went to all the people in her wisdom. They cut
   off the head of Sheba the son of Bichri, and threw it out to Joab. He blew the trumpet, and they were dispersed from
   the city, every man to his tent. Then Joab returned to Jerusalem to the king.*
-- Compare **2 Samuel 15:10; 20:1** *(not yet ingested; stored WEB)* — the *šôp̄ār* blown to *launch* Absalom's and
+- Compare [[Absalom's Conspiracy]] and [[Sheba's Revolt]] — **2 Samuel 15:10; 20:1** — the *šôp̄ār* blown to *launch* Absalom's and
   Sheba's revolts.
 
 ## Analysis
@@ -64,3 +64,12 @@ with the horn and closed by Joab's horn once blood has been paid. See [[War]], [
 
 Sources: stored WEB Judges 3:27; 6:34; 2 Samuel 2:25–28; 3:27; 6:15; 15:10; 18:14–16; 20:1, 10, 21–22. Hebrew from the
 Westminster Leningrad Codex (OpenScriptures morphhb), `2Sam`, checked 2026-11-30.
+
+### 2 Samuel 20:1, 22 now ingested
+
+In [[Sheba's Revolt]] both trumpets of the comparison are in one chapter. Sheba *blew the trumpet* and cried *Every man to
+his tents, Israel!* (*ʾîš ləʾōhālāyw*, 20:1); Joab *blew the trumpet, and they were dispersed from the city, every man to
+his tent* (*ʾîš ləʾōhālāyw*, 20:22). The rebel's trumpet sends Israel home in revolt; Joab's sends the army home after
+the revolt. *ʾÎš ləʾōhālāyw* also closes the battle in the forest (18:17) and Israel's flight after it (19:8; WLC 19:9).
+This third trumpet ends not a battle but a siege, and comes after a parley rather than a pursuit: the head is thrown
+first, and the trumpet follows. Source: stored WEB 2 Samuel 18:16–17; 19:8; 20:1, 22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

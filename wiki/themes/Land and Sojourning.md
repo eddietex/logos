@@ -1221,7 +1221,17 @@ up his half in words: *let him take all, because my lord the king has come in pe
 [[Shimei and Mephibosheth Meet the King]] and [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB
 2 Samuel 9:7; 16:4; 19:29–30.
 
+### *Portion*, *inheritance*, and *Yahweh's inheritance* — 2 Samuel 20
+
+Sheba's cry uses the land's vocabulary of a king: *We have no portion* (*ḥēleq*) *in David, neither have we inheritance*
+(*naḥălâ*) *in the son of Jesse* (20:1), the pair the law uses for Levi, whose inheritance is Yahweh (Deuteronomy 10:9).
+The wise woman of Abel answers with the same noun on a larger scale: her city is *Yahweh's inheritance* (*naḥălaṯ
+YHWH*, 20:19). The rebel denies Israel a share in the king; the woman claims for an Israelite city a share in God. See
+[[Sheba's Revolt]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Deuteronomy
+10:9; 2 Samuel 20:1, 19. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:31; Ammon's cities taken and left; Deuteronomy 2:19's gift to Lot's children.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:7–10; *all the land of Saul your father* restored; Ziba to till it.

@@ -32579,3 +32579,86 @@ through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa
 and `Zeph`; occurrence claims cover those files only. Recalled, not checked, and marked so on the pages: Isaiah 7:16;
 Numbers 18:20 and Deuteronomy 10:9 for *portion* and *inheritance*; the traditional reading of Ecclesiastes 12:3's
 *grinders*; *barzel* behind Barzillai's name.
+
+## [2026-12-09] ingest | 2 Samuel 20.1-26 — Sheba's Revolt
+
+Unattended run (`/ingest auto`). At Gilgal *a wicked fellow … Sheba, the son of Bichri, a Benjamite* blows the trumpet,
+*We have no portion in David, neither have we inheritance in the son of Jesse. Every man to his tents, Israel!*; Israel
+follows him, *but the men of Judah joined with their king*. In Jerusalem the king shuts up the ten concubines, *provided
+… with sustenance, but didn't go in to them … living in widowhood*. Amasa, sent to muster Judah, is late; David sends
+Abishai; *Joab's men* go out, and at *the great stone which is in Gibeon* Joab says *Is it well with you, my brother?*,
+takes Amasa's beard *to kiss him*, and strikes him *in the body*; Amasa lies *wallowing in his blood in the middle of the
+highway* until he is moved and covered. Sheba is besieged in Abel of Beth Maacah; a wise woman calls Joab to the wall,
+*They shall surely ask counsel at Abel*, *a city and a mother in Israel*, *Why will you swallow up Yahweh's
+inheritance?*; Joab asks *Just deliver him*; the head is thrown over the wall; Joab blows the trumpet and returns. The
+chapter closes on the second list of officers. New passage [[Sheba's Revolt]]; new people [[Sheba (son of Bichri)]],
+[[The Wise Woman of Abel]], [[Adoram (over the forced labor)]], and [[Ira (the Jairite)]]; new place
+[[Abel Beth Maacah]]; new connections [[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]] (verbal parallel),
+[[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]] (parallel),
+[[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]] (motif), and
+[[The Kisses of an Enemy - 2 Samuel 20.9, Proverbs 27.6, and Matthew 26.49]] (motif). Revised: book page [[2 Samuel]]
+(box checked, overview paragraph, key themes, people, and places); people [[Amasa]] (*Ahead* section replaced with the
+ingested account), [[Joab]], [[Abishai]], [[David]], [[Judah]], [[David's Ten Concubines]], [[Benaiah (son of Jehoiada)]],
+[[Seraiah (scribe of David)]], and [[Abiathar]] (new sections), [[Jehoshaphat (son of Ahilud)]],
+[[Zadok (son of Ahitub)]], [[The Cherethites]], [[The Pelethites]], and [[Absalom]] (appearances and timelines), and
+[[The Woman of Tekoa]], [[Deborah (prophetess)]], and [[The Woman of Thebez]] (related people); places [[Gibeon]] and
+[[The Hill Country of Ephraim]] (new sections), [[Jerusalem]] and [[The Jordan]] (appearances, events), and [[Maacath]]
+(related place); themes [[Strife and Peacemaking]], [[Kingship and Empire]], [[Land and Sojourning]], [[Wisdom]],
+[[Deception]], [[Brotherhood]], [[Blood]], [[War]], [[The Poor and the Vulnerable]], [[Slavery and Servitude]], and
+[[Priesthood]] (new sections); connections [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]],
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]],
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]],
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]],
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+[[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]],
+[[Sons of Belial - Worthless Men from Deuteronomy to Samuel]],
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]],
+[[Forced Labor at Gezer and the Command for the Inherited Cities]],
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]],
+[[Swallowed Up - Pharaoh's Dream, Aaron's Staff, and the Sea]], and
+[[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]] (forward markers replaced where present; a *now ingested*
+section appended to each), and [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]] (forward marker replaced).
+Forward markers to 2 Samuel 20 also replaced with the passage link in [[Barzillai and the Quarrel over the King]],
+[[David Flees Jerusalem]], [[Joab Murders Abner]], [[David at Mahanaim]], [[David's Victories and Officials]],
+[[David Takes Jerusalem]], [[The Battle at the Pool of Gibeon]], [[The Wise Woman of Tekoa]],
+[[Shimei and Mephibosheth Meet the King]], and [[The Death of Absalom]]; where a marker also covered later chapters it was
+split, leaving 21–24 marked *not yet ingested*. In [[David at Mahanaim]] the stale marker for 19:13 and 19:31–40 was
+replaced with links to the passages already ingested. Indexes: [[books/index|Books]] (37 / 43), the four new people rows
+and the rows of the fourteen revised people, the new Abel Beth Maacah row and four revised place rows, eleven theme rows,
+the four new connection rows and thirteen revised connection rows, and [[index|Wiki Index]] counts (570 passages, 490
+people, 662 places, 1126 connections).
+
+Judgment calls: the boundary 20:1–26 stands as planned; the officers' list (20:23–26) stays with the revolt it closes,
+as 8:16–18 closed the wars, and 21:1 opens the appendix. Title as planned; no other book has a passage by that name.
+Sheba is qualified by his patronymic, because *Sheba* is also a land and several Genesis men; *Ira* by his gentilic,
+because two more Iras are among the mighty men (23:26, 38); Adoram by his office, because the text leaves open whether he
+is Solomon's *Adoniram the son of Abda* and Rehoboam's *Adoram*. The wise woman's page follows [[The Woman of Tekoa]] in
+naming her by her city. No pages for Bichri (named only as Sheba's father) or the Berites (20:14, a hapax whose identity
+the text does not give); both are recorded on the passage page. *Abel* and *Beth Maacah* (20:14) and *Abel of Beth
+Maacah* (20:15) are one page, with *Abel Maim* (2 Chronicles 16:4) as an alias. Lexical links recorded with no allusion
+claimed: *ʾēm bəyiśrāʾēl* only here and Judges 5:7; *ʾiššâ ḥăḵāmâ* only 14:2 and 20:16; *diḇrê ʾămāṯeḵā* only here and
+1 Samuel 25:24; *tənû/tənî* (*deliver him*) at 14:7 and 20:21; *hišlîḵ* with a woman, a wall, and a head at Judges 9:53,
+2 Samuel 11:21, and 20:21–22; *hăšālôm ʾattâ* only here, with *bəšālōm* in 1 Kings 2:5; *ḥōmeš* the fourth time; *lōʾ
+šānâ* with Abishai's 1 Samuel 26:8; *šāp̄aḵ* in 2 Samuel only 20:10 and 20:15; *kilkēl* for the concubines after
+Barzillai; *ʾalmənûṯ* with Genesis 38:14, 19 and Isaiah 54:4, *ḥayyûṯ* and *bêṯ-mišmereṯ* only here; the kethiv/qere and
+*môʿēḏ* of 20:5 beside 1 Samuel 13:8; *naḥălaṯ YHWH* with 1 Samuel 26:19 and 21:3; *bālaʿ* in 2 Samuel only 17:16 and
+20:19–20; *šlm* in Joab's greeting and the woman's *šəlumê*, recorded as a root only; the *sash* (*ḥăḡōr*) of 20:8 and
+1 Kings 2:5, also 18:11 and 1 Samuel 18:4; the six kisses of 1–2 Samuel. John 11:50 (*one man should die for the
+people*) recorded on the passage page as a resemblance, with no connection page. Corrected while drafting: *sōləlâ* is not
+confined to 2 Kings 19:32 and Isaiah 37:33 (Jeremiah and Ezekiel also have it); the WEB of 1 Samuel 18:22 and 19:1 is
+*the king has delight in you* and *greatly delighted in David*; 2 Samuel 15:5 WEB is *stretched out his hand*;
+Numbers 21:25 WEB has *its villages*; *ḥăḡōr* also occurs at 1 Samuel 18:4 and 2 Kings 3:21.
+
+No contradiction between pages found. Left open and recorded both ways: Sheba as *a Benjamite* (20:1) and *a man of the
+hill country of Ephraim* (20:21); whether the falling sword (20:8) was a ruse (recalled reading; the text says only that
+it fell); whether Adoram, Adoniram, and Hadoram are one man; what Ira's *kōhēn* office was.
+
+Sources: 2 Samuel 20:1–26 from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches. Comparisons from stored
+WEB as cited on the pages (Genesis, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel, Proverbs,
+Ecclesiastes). 1 Kings 2:5, 32; 4:6; 12:16–18; 15:20; 2 Kings 15:29; 19:32; 2 Chronicles 16:4; Isaiah 37:33; Matthew
+26:48–50; Luke 22:47–48; John 11:50 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the
+WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`,
+`Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover those files only.
+Recalled, not checked, and marked so on the pages: the falling sword as a ruse; *Bichrites* for *Berites*; *Hadoram* in
+2 Chronicles 10:18; the Hebrew *bənôṯêhā* for a city's towns.

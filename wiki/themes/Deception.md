@@ -663,7 +663,17 @@ servant* (*wayrangēl*, 19:26–27). The king divides the land and does not say 
 account (16:3), Mephibosheth's (19:26–28), and the narrator's description of his mourning (19:24), and does not decide.
 See [[Shimei and Mephibosheth Meet the King]] and [[Why Have You Deceived Me - Laban, the Gibeonites, Michal, and the Medium]]. Source: stored WEB 2 Samuel 19:9–30.
 
+### *Is it well with you, my brother?* — 2 Samuel 20:8–10
+
+Joab's killing of Amasa is a deception in three parts: a sword that falls from its sheath as he walks, a greeting of
+peace and kinship, and a hand on the beard *to kiss him*. *Amasa took no heed to the sword that was in Joab's hand*
+(20:8–10). It repeats his killing of Abner, drawn aside *to speak with him quietly* (3:27). The proverb has it: *the
+kisses of an enemy are profuse* (Proverbs 27:6). See [[Sheba's Revolt]] and
+[[The Kisses of an Enemy - 2 Samuel 20.9, Proverbs 27.6, and Matthew 26.49]]. Source: stored WEB Proverbs 27:6;
+2 Samuel 3:27; 20:8–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:20, 28–29; *the king's son is dead*; *All is well*; *I don't know what it was*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:16–19; 17:20; Hushai's double-edged greeting and vow; the woman's *They have gone

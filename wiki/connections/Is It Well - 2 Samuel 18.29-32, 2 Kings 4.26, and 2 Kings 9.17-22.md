@@ -24,7 +24,7 @@ tags: [connection]
 **The question.** *Hăšālôm*, *is it peace? is it well?*, the word *šālôm* with the interrogative, occurs in the WLC files
 checked in fourteen places: Laban (Genesis 29:6) and Joseph's father (43:27) asked after; the king's question here
 (2 Samuel 18:32; at 18:29 the same question without the interrogative particle); Joab to Amasa, *Is it well with you,
-my brother?*, with a sword in his other hand (20:9, stored WEB; not yet ingested); Bathsheba to Adonijah, *Do you come
+my brother?*, with a sword in his other hand (20:9, [[Sheba's Revolt]]); Bathsheba to Adonijah, *Do you come
 peaceably?* (1 Kings 2:13); Gehazi's errand (2 Kings 5:21); three times at the Shunammite's door (4:26); and five times
 on the day of Jehu (9:11, 17, 18, 22, 31). In 2 Samuel 18, 2 Kings 4, and 2 Kings 9 the question is asked of a messenger
 or of a runner sent to meet someone, and in each the answer is about a death (WLC; WEB checked for Kings).
@@ -66,3 +66,12 @@ Sources: stored WEB Genesis 29:6; 43:27; 2 Samuel 12:10; 18:24–33; 20:9. WEB 1
 morphhb), files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`,
 `Ezek`, `Hos`, `Amos`, `Nah`, and `Zeph`; occurrence claims cover those files only. The context of 2 Kings 4:20–21 is
 recalled, not checked.
+
+### 2 Samuel 20:9 now ingested
+
+In [[Sheba's Revolt]] Joab's *hăšālôm ʾattâ ʾāḥî* (*Is it well with you, my brother?*) is asked not of a messenger about
+someone else but of the man himself, and the answer is a sword. *Hăšālôm ʾattâ* occurs in the files checked only here.
+David's charge to Solomon names the same act in the same word: Joab *shed the blood of war in peace* (*bəšālōm*,
+1 Kings 2:5, WEB checked). Of the fourteen uses, this and the day of Jehu (2 Kings 9) are the two where the question is a
+prelude to a killing. See [[The Kisses of an Enemy - 2 Samuel 20.9, Proverbs 27.6, and Matthew 26.49]]. Source: stored
+WEB 2 Samuel 20:9–10. WEB 1 Kings 2:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

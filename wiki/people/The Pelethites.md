@@ -26,10 +26,11 @@ WLC (OpenScriptures morphhb), 2026-12-01.
 ## Timeline / key events
 - Under Benaiah with the Cherethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - March out with David in his flight from Absalom — 2 Samuel 15:18, [[David Flees Jerusalem]]
-- Pursue Sheba — 2 Samuel 20:7 *(not yet ingested)*
+- Pursue Sheba — 2 Samuel 20:7, 23, [[Sheba's Revolt]]
 - Escort Solomon to Gihon — 1 Kings 1:38, 44 *(not yet ingested)*
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:7, 23; go out after Sheba with Joab's men; under Benaiah.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Pelethites*, passing before the king.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*.
 

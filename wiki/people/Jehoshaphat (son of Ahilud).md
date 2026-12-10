@@ -26,10 +26,11 @@ See [[David's Victories and Officials]] and
 
 ## Timeline / key events
 - Recorder in David's court — 2 Samuel 8:16, [[David's Victories and Officials]]
-- Recorder still, after Absalom's revolt — 2 Samuel 20:24 *(not yet ingested)*
+- Recorder still, after Absalom's revolt — 2 Samuel 20:24, [[Sheba's Revolt]]
 - Recorder under Solomon — 1 Kings 4:3 *(not yet ingested)*
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:24; *Jehoshaphat the son of Ahilud was the recorder*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; *was recorder*.
 
 ## Related people

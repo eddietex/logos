@@ -74,10 +74,11 @@ back to his house?* (19:11–12), the last service the two priests do together i
 - Told both counsels by Hushai, sends word by his son — 2 Samuel 17:15–17, [[The Counsel of Ahithophel and Hushai]]
 - Named as the father of Ahimaaz, the runner from the battle — 2 Samuel 18:19, 22, 27, [[David Mourns for Absalom]]
 - Sent with Abiathar to the elders of Judah to bring the king back — 2 Samuel 19:11, [[Shimei and Mephibosheth Meet the King]]
-- Priest with Abiathar after the revolt — 2 Samuel 20:25 *(not yet ingested)*
+- Priest with Abiathar after the revolt — 2 Samuel 20:25, [[Sheba's Revolt]]
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:25; *Zadok and Abiathar were priests*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11; *King David sent to Zadok and to Abiathar the priests*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:19, 22, 27; named only, as Ahimaaz's father.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.

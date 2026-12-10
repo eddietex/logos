@@ -32,11 +32,18 @@ See [[David's Victories and Officials]] and
 2 Samuel 8:17; 20:25. WEB 1 Kings 4:3; 1 Chronicles 18:16 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### *Sheva was scribe* — 2 Samuel 20:25
+
+In the second list the scribe is *šəwāʾ* (written *šyʾ*). The list sits after Absalom's and Sheba's revolts; the text does
+not say whether the scribe is a new man or the same one under another spelling, and the wiki leaves it open as above.
+See [[Sheba's Revolt]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Scribe in David's court — 2 Samuel 8:17, [[David's Victories and Officials]]
-- *Sheva* scribe after Absalom's revolt — 2 Samuel 20:25 *(not yet ingested)*
+- *Sheva* scribe after Absalom's revolt — 2 Samuel 20:25, [[Sheba's Revolt]]
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:25; *Sheva was scribe* (written *šyʾ*, read *šəwāʾ*).
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Seraiah was scribe*.
 
 ## Related people

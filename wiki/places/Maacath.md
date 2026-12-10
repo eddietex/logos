@@ -35,6 +35,7 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 
 ## Related places
 - [[Geshur]] — always paired with it. · [[Bashan]] · [[Argob]]
+- [[Abel Beth Maacah]] — the city that carries the name (2 Samuel 20:14–15); not connected in the text
 
 ## Events here
 - Named as the edge of Og's realm (Joshua 12:5); never conquered (13:13).

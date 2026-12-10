@@ -56,6 +56,8 @@ roof (Judges 9:51) to *the wall*. She is still unnamed, and her deed is now a so
 - [[Jael]] — the other woman in Judges who kills a man with a blow to the head.
 - [[Deborah (prophetess)]] — who foretold a woman's hand against Sisera.
 - [[Joab]] — who cites her deed (2 Samuel 11:21)
+- [[The Wise Woman of Abel]] — the woman on another wall (2 Samuel 20:21–22); see
+  [[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]]
 
 ## Themes associated
 - [[Retribution]] · [[War]]

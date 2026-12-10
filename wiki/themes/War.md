@@ -1281,7 +1281,16 @@ steal away when they flee in battle* (19:3), the word *niḵlāmîm* of David's 
 named last: *Now Israel had fled every man to his tent* (19:8). See [[David Mourns for Absalom]]. Source: stored WEB 1 Samuel 11:13; 19:5; 24:15; 2 Samuel
 10:5; 18:19–19:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### The pursuit and the siege — 2 Samuel 20:6–22
+
+David fears that Sheba will *get himself fortified cities* (20:6). The pursuit goes *through all the tribes of Israel* to
+Abel of Beth Maacah, where Joab's force *cast up a mound against the city* and *battered the wall, to throw it down*
+(20:14–15): David's own army besieging an Israelite city. It ends without an assault: a parley, a head over the
+wall, and Joab's trumpet, *every man to his tent* (20:16–22). See [[Sheba's Revolt]] and
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]]. Source: stored WEB 2 Samuel 20:6–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:6–22; the pursuit; *they cast up a mound against the city*; the trumpet at Abel.
 - [[David Mourns for Absalom]] — 2 Samuel 18:31; 19:2–3, 8; *Yahweh has avenged you today*; the victory *turned into mourning*; the army stealing in.
 - [[The Death of Absalom]] — 2 Samuel 18:1–17; the army in three parts; twenty thousand dead; *the forest devoured more people that day than the sword devoured*.
 - [[David at Mahanaim]] — 2 Samuel 17:24–26; Absalom's army across the Jordan; Amasa over it; the camp in Gilead.

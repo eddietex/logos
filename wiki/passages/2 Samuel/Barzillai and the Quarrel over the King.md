@@ -126,13 +126,12 @@ was cruel* (*qāšāṯâ*, Genesis 49:7), and of Israel's complaint to Rehoboam
 1 Kings 12:4, WEB checked), to which *the king answered the people roughly* (*qāšâ*, 12:13). Rehoboam's harsh answer is followed
 by *What portion have we in David? … To your tents, Israel!* (12:16). Judah's harsh words here are followed, in the next
 verse, by Sheba's *We have no portion in David, neither have we inheritance in the son of Jesse. Every man to his tents,
-Israel!* (20:1, stored WEB; not yet ingested). See
+Israel!* (20:1, [[Sheba's Revolt]]). See
 [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]] and
 [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
 
 **What follows.** Sheba the son of Bichri, *a Benjamite*, blows the trumpet, *all the men of Israel went up from
-following David*, *but the men of Judah joined with their king, from the Jordan even to Jerusalem* (20:1–2, not yet
-ingested). The quarrel at Gilgal is the cause. The king comes home to Jerusalem and *provided … with sustenance*
+following David*, *but the men of Judah joined with their king, from the Jordan even to Jerusalem* (20:1–2, [[Sheba's Revolt]]). The quarrel at Gilgal is the cause. The king comes home to Jerusalem and *provided … with sustenance*
 (*wayḵalkəlēm*) the ten concubines he had left there, *but didn't go in to them* (20:3): the verb of Barzillai's
 sustenance a third time, now for the women Absalom took.
 
@@ -208,7 +207,7 @@ sustenance a third time, now for the women Absalom took.
 - [[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]] — *gānaḇ* a fourth time
 - [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]] — the quarrel, and the split it foreshadows
 - [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]] — Judah apart
-- 2 Samuel 20:1–3, 9 *(not yet ingested; stored WEB)* — Sheba; the concubines sustained; Joab's kiss
+- [[Sheba's Revolt]] (2 Samuel 20:1–3, 9) — Sheba; the concubines sustained; Joab's kiss
 - 1 Kings 2:7; 3:9; 11:31–32; 12:4, 13, 16; Jeremiah 41:17; 2 Chronicles 35:25; Psalm 90:10 *(WEB checked)*
 
 ## Notes

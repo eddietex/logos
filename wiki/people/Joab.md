@@ -241,6 +241,22 @@ campaigns recalled, not checked). See [[Struck in the Belly - 2 Samuel 2.23, 3.2
 Sources: stored WEB 1 Samuel 26:6, 8; 2 Samuel 2:13–32; 3:27–30, 39; 18:16; 20:10, 22. 1 Chronicles 2:15–16 checked at
 bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), `1Sam` and `2Sam`, 2026-11-30.
 
+### Amasa, Abel, and the army again — 2 Samuel 20:7–23
+
+David passes over him twice, giving the muster to Amasa and the pursuit to Abishai (20:4–6), and *Joab's men went out*
+anyway (20:7). At the great stone in Gibeon he greets his cousin Amasa, *Is it well with you, my brother?*, takes his
+beard *to kiss him*, and strikes him *in the body* with the sword that had fallen from its sheath, *and didn't strike him
+again* (20:8–10) — the fourth *ḥōmeš* of 2 Samuel and his second (3:27). From that verse he leads: *Joab and Abishai his
+brother pursued*; *He who favors Joab, and he who is for David, let him follow Joab!* (20:10–11). At Abel of Beth Maacah
+he batters the wall, comes when a wise woman calls, answers *I'm listening*, disowns destruction, *Far be it, far be it
+from me*, and asks for one man: *Just deliver him, and I will depart from the city* (20:15–21). The head is thrown over
+the wall; *he blew the trumpet*, the third time in 2 Samuel he ends a fight so (2:28; 18:16; 20:22), and returns to the
+king (20:22). The list that follows begins *Now Joab was over all the army of Israel* (20:23), with no word of
+appointment. At Rabbah he had warned against going *near the wall* where a woman cast a millstone on Abimelech (11:21);
+at Abel a woman on the wall throws him a head. See [[Sheba's Revolt]], [[Amasa]],
+[[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]], and
+[[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -267,8 +283,12 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Keeps Ahimaaz back and sends the Cushite; rebukes the king for mourning, and swears that the army will leave him unless
   he speaks to it — 2 Samuel 18:20–23; 19:1–7, [[David Mourns for Absalom]].
 - Not present; displaced as commander by Amasa on David's oath — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]].
+- Kills Amasa at Gibeon; besieges Abel; receives Sheba's head; *over all the army of Israel* — 2 Samuel 20:7–23,
+  [[Sheba's Revolt]].
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:7–23; *Is it well with you, my brother?*; *I'm listening*; *Just deliver him*; *over all the
+  army of Israel*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 22; not present; *captain of the army … instead of Joab*; *you sons of Zeruiah*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:20–23; 19:1, 5–7; *you will have no reward for the news*; *you love those
   who hate you*; *speak to comfort your servants*.
@@ -309,6 +329,8 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - [[Absalom]] — whom he brings back from Geshur (14:23) and kills in the oak (18:14)
 - [[The Man Who Saw Absalom]] — who refuses his reward (18:10–13)
 - [[Ittai (the Gittite)]] — the third captain beside him and Abishai (18:2)
+- [[The Wise Woman of Abel]] — who parleys with him from the wall (20:16–22)
+- [[Sheba (son of Bichri)]] — whom he pursues (20:10–22)
 
 ## Themes associated
 - [[War]]

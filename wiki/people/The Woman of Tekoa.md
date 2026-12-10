@@ -65,6 +65,8 @@ Source: stored WEB Exodus 4:15; 1 Samuel 25:24; 2 Samuel 13:3; 14:1–21; 20:16.
   25:24)
 - [[Nathan (prophet)]] — who brought the king the earlier story-case (12:1–7)
 - [[The Woman of Thebez]] — the woman Joab cited before (11:21)
+- [[The Wise Woman of Abel]] — the other *wise woman* who deals with Joab (20:16–22); see
+  [[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]]
 
 ## Themes associated
 - [[Wisdom]]

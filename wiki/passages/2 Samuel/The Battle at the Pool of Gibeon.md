@@ -275,9 +275,9 @@ invokes God at all.
 - [[Gideon's Ephod and Death]] (Judges 8:32) and [[The Death of Samson]] (Judges 16:31) — buried *in the tomb of his father*
 - [[Trumpet and Ram's Horn - Two Instruments, One English Word]] and [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]] — Joab's *šôp̄ār* halting civil war
 - 2 Samuel 3:27–30 *(not yet ingested)* — Joab kills Abner *in the body* (*haḥōmeš*) *for the blood of Asahel his brother* — [[Struck in the Belly - 2 Samuel 2.23, 3.27, 4.6, and 20.10]]
-- [[The Murder of Ishbosheth]] (2 Samuel 4:6); 2 Samuel 20:10–13 *(not yet ingested)* — Ishbosheth and Amasa struck *in the body* (*haḥōmeš*); Amasa's body stops the passing army as Asahel's did
+- [[The Murder of Ishbosheth]] (2 Samuel 4:6); [[Sheba's Revolt]] (2 Samuel 20:10–13) — Ishbosheth and Amasa struck *in the body* (*haḥōmeš*); Amasa's body stops the passing army as Asahel's did
 - 2 Samuel 11:25; 18:8 *(not yet ingested)* — the sword *devouring*
-- 2 Samuel 18:16; 20:22 *(not yet ingested)* — Joab blowing the trumpet to halt Israel
+- [[The Death of Absalom]] (2 Samuel 18:16) and [[Sheba's Revolt]] (20:22) — Joab blowing the trumpet to halt Israel
 - 2 Samuel 23:24; 1 Chronicles 11:26; 27:7 *(not yet ingested)* — Asahel among the Thirty and fourth-month division captain
 - Jeremiah 41:12 *(not yet ingested)* — *the great waters that are in Gibeon*
 

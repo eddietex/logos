@@ -555,7 +555,15 @@ the king*. Brothers dispute a share, and *the words of the men of Judah were fie
 [[Barzillai and the Quarrel over the King]] and [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]].
 Source: stored WEB 2 Samuel 19:12, 41–43.
 
+### *My brother* — 2 Samuel 20:9–10
+
+Joab calls Amasa *my brother* (*ʾāḥî*) as he takes his beard to kiss him (20:9); they are first cousins, the sons of two
+sisters (17:25), and David had brought Amasa over with *Aren't you my bone and my flesh?* (19:13). In the next verse
+*Joab and Abishai his brother pursued Sheba* (20:10). Kinship is named twice in two verses, once as a cover for a killing.
+See [[Sheba's Revolt]] and [[Amasa]]. Source: stored WEB 2 Samuel 17:25; 19:13; 20:9–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
   relative to us*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:12–13; *You are my brothers. You are my bone and my flesh*.

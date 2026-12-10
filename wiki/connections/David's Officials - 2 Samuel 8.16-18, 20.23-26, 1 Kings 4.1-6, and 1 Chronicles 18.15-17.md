@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[David's Victories and Officials]] — 2 Samuel 8:16–18; the first list.
-- 2 Samuel 20:23–26 *(not yet ingested)* — the list after Absalom's and Sheba's revolts (stored WEB).
+- [[Sheba's Revolt]] — 2 Samuel 20:23–26; the list after Absalom's and Sheba's revolts.
 - 1 Kings 4:1–6 *(not yet ingested)* — Solomon's *princes* (WEB checked at bible-api.com, 2026-12-01).
 - 1 Chronicles 18:15–17 *(not yet ingested)* — the parallel to 2 Samuel 8 (WEB checked).
 - [[Saul's Wars and Household]] — 1 Samuel 14:50; Saul's one named officer, *Abner the son of Ner*.
@@ -49,3 +49,14 @@ not decide whether the word here means *priest* in the sense of 8:17 or a royal 
 - **The lists date the court.** Read in order, they show Adoram's forced labor arriving after the revolts, and Joab and
   Abiathar gone under Solomon.
 - **The word *kōhēn* is stretched.** Three lists use it of men outside Levi; Chronicles does not.
+
+### 2 Samuel 20:23–26 now ingested
+
+In [[Sheba's Revolt]] the second list follows directly on *Then Joab returned to Jerusalem to the king* (20:22), and opens
+*Now Joab was over all the army of Israel* (*ʾel-kol-haṣṣāḇāʾ yiśrāʾēl*, 20:23). Amasa had been given that post by Absalom
+(17:25) and promised it by David (19:13); Joab killed him (20:10), and the list states the result without an
+appointment. Two officers are new and now have pages, [[Adoram (over the forced labor)]] and [[Ira (the Jairite)]]. The
+written text of 20:23 has *hakkārî*, the *Carites* of 2 Kings 11:4, 19 (WLC), read as *the Cherethites*. *David's
+sons*, *kōhănîm* at 8:18, are not in the second list; between the two lists Amnon and Absalom have died (13:28–29;
+18:14–15). The wiki records the absence and draws no inference from it. Source: stored WEB 2 Samuel 8:16–18; 13:28–29;
+17:25; 18:14–15; 19:13; 20:10, 22–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

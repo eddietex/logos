@@ -31,13 +31,21 @@ See [[David's Victories and Officials]], [[The Cherethites]], and [[The Pelethit
 20:23; 23:20–23, 30. WEB 1 Kings 2:35; 4:4; 1 Chronicles 18:17 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### The second list — 2 Samuel 20:23
+
+*Benaiah the son of Jehoiada was over the Cherethites and over the Pelethites* (20:23). At 8:18 he and the two groups were
+joined by *and*; here and in 1 Chronicles 18:17 he is *over* them. The written text has *hakkārî*, the *Carites* of
+2 Kings 11:4, 19 (WLC), read *hakkərēṯî*. See [[Sheba's Revolt]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
-- The same, after Absalom's revolt — 2 Samuel 20:23 *(not yet ingested)*
+- The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
 - His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23 *(not yet ingested)*
 - Commander of Solomon's army in Joab's place — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:23; *over the Cherethites and over the Pelethites* (written *hakkārî*, read *hakkərēṯî*).
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *and the Cherethites and the Pelethites*.
 
 ## Related people

@@ -595,7 +595,16 @@ master. With one report he becomes owner of *all that belongs to Mephibosheth* (
 fifteen sons and twenty servants (9:10). He answers in the servant's posture, *I bow down*. See [[Ziba and Shimei]] and
 [[Ziba]]. Source: stored WEB 2 Samuel 9:9–10; 16:1–4. Hebrew WLC, 2026-12-09.
 
+### *Over the men subject to forced labor* — 2 Samuel 20:24
+
+The second list of David's officers adds *Adoram … over the men subject to forced labor* (*ʿal-hammas*, 20:24), the
+*mas* Israel had laid on Canaanites it did not drive out (Joshua 16:10; Judges 1:28–35), now an office of the crown.
+Under Rehoboam the officer of the *mas* is the man Israel stones (1 Kings 12:18, WEB checked). See [[Sheba's Revolt]],
+[[Adoram (over the forced labor)]], and [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source:
+stored WEB Joshua 16:10; Judges 1:28–35; 2 Samuel 20:24. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
 - [[The Capture of Rabbah]] — 2 Samuel 12:31; the people of Ammon put to saws, picks, axes, and the brick kiln: labor or execution.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:19; *the kings who were servants to Hadadezer* serve Israel.

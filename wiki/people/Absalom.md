@@ -258,8 +258,10 @@ Source: stored WEB 2 Samuel 15:10; 19:9–10.
 - Asked after by the king, *Is it well with the young man Absalom?*; mourned, *My son, my son*; *if Absalom had lived* —
   2 Samuel 18:19–19:8, [[David Mourns for Absalom]].
 - Remembered by the tribes, *Absalom, whom we anointed over us, is dead in battle* — 2 Samuel 19:10, [[Shimei and Mephibosheth Meet the King]].
+- Remembered by David, *more harm than Absalom did* — 2 Samuel 20:6, [[Sheba's Revolt]].
 
 ## Appears in
+- [[Sheba's Revolt]] — 2 Samuel 20:6; not present; *Sheba the son of Bichri will do us more harm than Absalom did*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–10; not present; *Absalom, whom we anointed over us, is dead in battle*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:20, 29–33; 19:1–6; *the king's son is dead*; *Is it well with the young
   man Absalom?*; *My son Absalom!*; *if Absalom had lived*.

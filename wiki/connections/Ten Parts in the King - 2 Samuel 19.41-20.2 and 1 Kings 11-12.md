@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Barzillai and the Quarrel over the King]] — **2 Samuel 19:41–43** — *We have ten parts in the king, and we have also
   more claim to David than you.* … *The words of the men of Judah were fiercer than the words of the men of Israel.*
-- **2 Samuel 20:1–2** *(not yet ingested; stored WEB)* — *We have no portion in David, neither have we inheritance in the
+- [[Sheba's Revolt]] — **2 Samuel 20:1–2** — *We have no portion in David, neither have we inheritance in the
   son of Jesse. Every man to his tents, Israel!*
 - **1 Kings 11:31** *(not yet ingested; WEB checked at bible-api.com)* — *Take ten pieces; for … I will give ten tribes to
   you.*
@@ -60,3 +60,15 @@ at bible-api.com (`translation=web`), 2026-12-09; 1 Kings 12:20 checked 2026-11-
 (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`,
 `Jer`, `Ezek`, `Hos`, `Amos`, `Nah`, and `Zeph`, 2026-12-09; occurrence claims cover those files only. Recalled, not
 checked: Numbers 18:20; Deuteronomy 10:9.
+
+### 2 Samuel 20:1–2 now ingested
+
+[[Sheba's Revolt]] supplies the half of the parallel that was waiting. The cry at Gilgal has *portion* (*ḥēleq*) and
+*inheritance* (*naḥălâ*), the law's pair for the Levites' lot (Deuteronomy 10:9; Numbers 18:20, now checked in stored WEB),
+and *the son of Jesse*, Saul's and Nabal's name for David. *The men of Judah joined* (*dāḇəqû*) *with their king* (20:2).
+The second half of the comparison has a further link in the same chapter: the list of officers at 20:24 names *Adoram …
+over the men subject to forced labor*, and in 1 Kings 12:18, after *What portion have we in David?*, *king Rehoboam sent
+Adoram, who was over the men subject to forced labor; and all Israel stoned him to death with stones* (WEB checked). The
+first revolt ends with a head thrown over a wall; the second with the officer of forced labor stoned. See
+[[Adoram (over the forced labor)]]. Source: stored WEB Numbers 18:20; Deuteronomy 10:9; 2 Samuel 20:1–2, 24. WEB
+1 Kings 12:16–18 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
