@@ -54,6 +54,20 @@ soul out of all adversity*, that Solomon *shall sit on my throne in my place; I 
 [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]], and
 [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
 
+[[Solomon Anointed at Gihon]] (1:32–40) is the oath carried out the same day, and its two halves match almost word for
+word: the king's orders, and the orders done. David calls the three Nathan named as not called, [[Zadok (son of Ahitub)]],
+[[Nathan (prophet)]], and [[Benaiah (son of Jehoiada)]], and tells them to *cause Solomon my son to ride on my own mule,
+and bring him down to Gihon*, anoint him, *blow the trumpet, and say, "Long live king Solomon!"*, and bring him up to *sit
+on my throne; for he shall be king in my place. I have appointed him to be prince over Israel and over Judah* (1:33–35) —
+*nāḡîḏ*, Yahweh's title for Saul and David, now given by the king. Benaiah answers *Amen*, and wishes that Yahweh be with
+Solomon as with David and *make his throne greater* (1:36–37). Then it is done: [[The Cherethites]] and
+[[The Pelethites]] escort him on *king David's mule* to [[Gihon (spring)]]; *Zadok the priest took the horn of oil from
+the Tent, and anointed Solomon* — the horn of David's own anointing; *all the people said, "Long live king Solomon!"*, and
+came up after him piping, *and rejoiced with great joy, so that the earth shook with their sound* (1:38–40). Solomon says
+nothing, and Yahweh is named only in Benaiah's wish. See
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]] and
+[[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -74,7 +88,7 @@ merge, or reorder them freely.
 
 - [x] [[Adonijah Exalts Himself]] — 1 Kings 1:1–10
 - [x] [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31
-- [ ] Solomon Anointed at Gihon — 1 Kings 1:32–40
+- [x] [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40
 - [ ] Adonijah Takes Hold of the Altar — 1 Kings 1:41–53
 - [ ] David's Charge to Solomon — 1 Kings 2:1–12
 - [ ] The Death of Adonijah — 1 Kings 2:13–25
@@ -138,6 +152,8 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Oaths and Vows]] — *Didn't you … swear?*; *As Yahweh lives, who has redeemed my soul* (1:13, 17, 29–30)
 - [[Mediation and Advocacy]] — Nathan and Bathsheba plead for Solomon before the king (1:11–27)
 - [[Redemption]] — *who has redeemed my soul out of all adversity* (1:29)
+- [[Priesthood]] — *Zadok the priest took the horn of oil from the Tent, and anointed Solomon* (1:39)
+- [[Joy and Enjoyment]] — *rejoiced with great joy, so that the earth shook with their sound* (1:40)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -150,8 +166,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Solomon]] — *his brother*, not called (1:10); the subject of the oath, *Solomon your son shall reign after me*
   (1:13, 30)
 - [[Bathsheba]] — *the mother of Solomon*; *you swore by Yahweh your God* (1:11–31)
-- [[Nathan (prophet)]] — counsels Bathsheba, and follows her in to the king (1:11–27)
+- [[Nathan (prophet)]] — counsels Bathsheba, and follows her in to the king (1:11–27); named with Zadok to anoint
+  Solomon (1:34)
+- [[Zadok (son of Ahitub)]] — takes the horn of oil from the Tent and anoints Solomon (1:39)
+- [[Benaiah (son of Jehoiada)]] — *Amen. May Yahweh … say so*; *even so may he be with Solomon* (1:36–37)
+- [[The Cherethites]] and [[The Pelethites]] — the escort to Gihon (1:38)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
 - [[The Stone of Zoheleth]] and [[En Rogel]] — Adonijah's sacrifice and feast (1:9)
+- [[Gihon (spring)]] — Solomon anointed (1:33, 38)

@@ -23,13 +23,21 @@ See [[David's Victories and Officials]] and [[Benaiah (son of Jehoiada)]]. Sourc
 20:7, 23. WEB 1 Chronicles 18:17 checked at bible-api.com, 2026-12-01. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-01.
 
+### Escort to Gihon — 1 Kings 1:38
+
+With the Cherethites, they are *the servants of your lord* of the king's order (1:33) and the escort of the narrative:
+*the Cherethites and the Pelethites went down and had Solomon ride on king David's mule, and brought him to Gihon* (1:38).
+Now ingested; the WLC count above (seven verses, all in the pair) is confirmed across all 39 files. See
+[[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:33, 38, 44. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Under Benaiah with the Cherethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - March out with David in his flight from Absalom — 2 Samuel 15:18, [[David Flees Jerusalem]]
 - Pursue Sheba — 2 Samuel 20:7, 23, [[Sheba's Revolt]]
-- Escort Solomon to Gihon — 1 Kings 1:38, 44 *(not yet ingested)*
+- Escort Solomon to Gihon — 1 Kings 1:38, [[Solomon Anointed at Gihon]]; reported at 1:44 *(not yet ingested)*
 
 ## Appears in
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:38; *the Cherethites and the Pelethites went down*.
 - [[Sheba's Revolt]] — 2 Samuel 20:7, 23; go out after Sheba with Joab's men; under Benaiah.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Pelethites*, passing before the king.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*.
@@ -39,6 +47,7 @@ WLC (OpenScriptures morphhb), 2026-12-01.
 - [[The Cherethites]] — always named with them
 - [[Benaiah (son of Jehoiada)]] — their commander
 - [[David]] — whose guard they are
+- [[Solomon]] — whom they escort to Gihon (1 Kings 1:38)
 
 ## Themes associated
 - [[War]]

@@ -373,6 +373,17 @@ What age takes from Barzillai is enjoyment: taste, drink, and *the voice of sing
 [[Singing Men and Singing Women - 2 Samuel 19.35, Ecclesiastes 2.8 and 12.1-5, and 2 Chronicles 35.25]]. Source:
 stored WEB 2 Samuel 19:35; Ecclesiastes 2:8–11; 12:4.
 
+### *Rejoiced with great joy, so that the earth shook* — 1 Kings 1:40
+
+No one ordered it. The king's orders ran to the horn and the cry (1:34); *all the people came up after him, and the people
+piped with pipes, and rejoiced with great joy, so that the earth shook with their sound* (1:40). *Śimḥâ ḡəḏôlâ*, *great
+joy*, is first here in the WLC files checked; Chronicles uses it at Solomon's second making (1 Chronicles 29:9, 22) and
+at Hezekiah's Passover (2 Chronicles 30:21, 26), and Nehemiah at the reading of the law and the dedication of the wall
+(8:12, 17; 12:43). The pipe (*ḥālîl*) was last heard with the prophets Saul met after his anointing (1 Samuel 10:5). The
+joy is the sound Adonijah's feast hears (1:41). See [[Solomon Anointed at Gihon]] and
+[[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]]. Source: stored WEB 1 Kings 1:34, 40–41;
+1 Samuel 10:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:35; *Can your servant taste what I eat or what I drink? Can
   I hear the voice of singing men and singing women any more?*
@@ -443,6 +454,7 @@ stored WEB 2 Samuel 19:35; Ecclesiastes 2:8–11; 12:4.
 - [[Passover, Weeks, and Booths]] — Deuteronomy 16:1–17; joy commanded at weeks and tents (11, 14), and *"altogether joyful"* (15).
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:5; *"shall cheer his wife"*, the Torah's one piel of *śāmaḥ*.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:11; rejoicing over the first fruits with the Levite and the foreigner.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:40; *rejoiced with great joy, so that the earth shook with their sound*.
 
 ## Related themes
 

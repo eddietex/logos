@@ -93,6 +93,8 @@ Copied from stored WEB, `raw/bible/Numbers.md`.
 - [[A Holy People and a Chosen Priest - Numbers 15 and 16]]
 - [[Incense and Consuming Fire - Leviticus 10 and Numbers 16]]
 - [[One Man and the Congregation - Intercession in Numbers 14 and 16]]
+- [[Solomon Anointed at Gihon]] (1 Kings 1:40) — *the earth shook with their sound*, the same *wattibbāqaʿ*; see
+  [[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]]
 
 ## Notes
 

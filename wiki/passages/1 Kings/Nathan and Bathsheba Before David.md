@@ -245,7 +245,7 @@ deception. The verdict is left to the king's oath.
 
 - **Boundary.** 1:11–31 as planned: from *Then Nathan spoke to Bathsheba* to Bathsheba's *Let my lord king David live
   forever!* The oath is the scene's end; the king's orders for Gihon (1:32) begin the next pericope, *Solomon Anointed
-  at Gihon* (1:32–40), which calls Nathan back.
+  at Gihon* (1:32–40), which calls Nathan back; now [[Solomon Anointed at Gihon]].
 - **Title.** *Nathan and Bathsheba Before David*, as planned. No other passage in the wiki has the title.
 - **The oath.** Not narrated before 1:13. Kings does not say whether it was sworn; David accepts it (1:30). Chronicles'
   account that Yahweh named Solomon to David (1 Chronicles 22:9; 28:5) is recorded, not harmonized; see the passage text.

@@ -25,6 +25,7 @@ tags: [connection]
 - Exodus 17:7 — the promise doubted: *"Is Yahweh among us, or not?"* — [[Water from the Rock]]
 - Exodus 23:20–23 — an angel sent ahead, with God's name *"in him"* — [[The Angel Sent Ahead]]
 - [[After the Death of Moses]] — Joshua 1:5, 9; *"I will not fail you nor forsake you"* (stored WEB)
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:37; *As Yahweh has been with my lord the king, even so may he be with Solomon*
 - [[The Eastern Tribes Pledge to Cross]] — Joshua 1:17; the promise returned as the people's wish, *"Only may Yahweh your God be with you, as he was with Moses"* (stored WEB)
 - [[The Call of Gideon]] — Judges 6:12, 16; to Gideon in a winepress
 - Isaiah 41:10; 43:2 — to the exiles
@@ -235,3 +236,14 @@ God be with you, as he was with Moses* (Joshua 1:17, [[The Eastern Tribes Pledge
 reported in 18:12 (*Yahweh was with him, and had departed from Saul*) is here spoken aloud by Saul's own heir, who
 immediately asks David to show *the loving kindness of Yahweh* to his house forever (20:14–15). See
 [[Jonathan's Covenant and the Arrows]]. Source: stored WEB Joshua 1:17; 1 Samuel 18:12; 20:13–15.
+
+### *Even so may he be with Solomon* — 1 Kings 1:37
+
+The succession wish passes a second time from a father to a son of David's house: *As Yahweh has been with my lord the
+king, even so may he be with Solomon* (1 Kings 1:37), said by Benaiah to David about his heir. In the WLC files checked
+*kaʾăšer hāyâ … ʿim*, *as he was with*, occurs in six verses — Yahweh to Joshua (Joshua 1:5; 3:7), the tribes to Joshua
+(1:17), Jonathan to David (1 Samuel 20:13), Benaiah of Solomon, and Solomon at the temple's dedication, *May Yahweh our God
+be with us, as he was with our fathers* (1 Kings 8:57, stored WEB; not yet ingested). Each marks a handover. Jonathan's
+was spoken by the heir who would not reign; Benaiah's by a soldier, in the old king's hearing, to the king who would. See
+[[Solomon Anointed at Gihon]]. Source: stored WEB Joshua 1:5, 17; 3:7; 1 Samuel 20:13; 1 Kings 1:37; 8:57. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

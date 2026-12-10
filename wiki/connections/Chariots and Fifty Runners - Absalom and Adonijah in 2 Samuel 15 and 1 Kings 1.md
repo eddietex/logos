@@ -62,6 +62,14 @@ in saying, "Why have you done so?"* (1:6) — where of Absalom the text says onl
 peace* (2 Samuel 14:33; 15:9); and Adonijah's guest list names the men left out (1:10), where Absalom's two hundred are
 described only as men who *didn't know anything* (15:11). See [[Adonijah Exalts Himself]].
 
+**Now ingested — 1 Kings 1:32–40.** Solomon's anointing answers the outfit with its opposite. Adonijah *prepared him
+chariots and horsemen, and fifty men to run before him* (1:5); Solomon is given nothing of his own, and is made to ride
+on *my own mule*, *king David's mule* (*pirdâ*, 1:33, 38), escorted by the king's guard. Absalom's horn was a signal to
+spies, and Adonijah's cry was reported, not narrated (1:25); Solomon's horn and cry are ordered by the king (1:34) and
+then done (1:39). The mule is the mount of the king's sons in 2 Samuel — *every man got up on his mule* after Absalom's
+feast (13:29), and Absalom's mule left him hanging in the oak (18:9) — but this one is the king's. See
+[[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:5, 25, 32–40; 2 Samuel 13:29; 18:9.
+
 ## Significance
 
 - **Kings reads its first succession through Samuel's last revolt.** The narrator of 1 Kings 1 gives Adonijah

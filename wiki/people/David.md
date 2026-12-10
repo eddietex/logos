@@ -1338,6 +1338,21 @@ not say whether he had sworn it. See [[Nathan and Bathsheba Before David]] and
 [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Kings 1:11–31;
 2 Samuel 4:9; 14:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I have appointed him to be prince* — 1 Kings 1:32–40
+
+The man who swore from his room gives orders from it, and does not leave it. *Call to me Zadok the priest, Nathan the
+prophet, and Benaiah the son of Jehoiada* (1:32): the three Nathan named as not called to Adonijah's feast (1:26). He
+speaks of himself as *your lord*, gives his son *my own mule*, names the place, the anointers, the horn, and the cry, and
+ends in the first person: *he shall come and sit on my throne; for he shall be king in my place. I have appointed him to be
+prince over Israel and over Judah* (1:33–35). *Nāḡîḏ* is the title Yahweh gave him (1 Samuel 13:14; 2 Samuel 5:2; 7:8),
+and *ṣiwwâ* with *nāḡîḏ* occurs in the WLC files checked only at 1 Samuel 13:14, *Yahweh has appointed him to be prince
+over his people*, and here: the king now does for his son what Yahweh did for him. Benaiah's wish takes up the refrain of
+his life, *As Yahweh has been with my lord the king* (1:37; 1 Samuel 18:14; 2 Samuel 5:10), and asks that Solomon's throne
+be *greater than the throne of my lord king David*. The horn of oil is the vessel of his own anointing (1 Samuel 16:13).
+The orders are carried out word for word (1:38–40). See [[Solomon Anointed at Gihon]] and
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings
+1:26, 32–40; 1 Samuel 13:14; 16:13; 18:14; 2 Samuel 5:2, 10; 7:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1515,6 +1530,8 @@ not say whether he had sworn it. See [[Nathan and Bathsheba Before David]] and
   himself — 1 Kings 1:1–10, [[Adonijah Exalts Himself]].
 - Told by Bathsheba and Nathan that Adonijah reigns; swears *As Yahweh lives, who has redeemed my soul* that Solomon
   will reign *in my place … today* — 1 Kings 1:11–31, [[Nathan and Bathsheba Before David]].
+- Orders Solomon put on *my own mule*, anointed at Gihon, and brought up to *sit on my throne*; *I have appointed him to be
+  prince over Israel and over Judah* — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1663,6 +1680,8 @@ not say whether he had sworn it. See [[Nathan and Bathsheba Before David]] and
   not displeased him at any time*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31; *What would you like?*; *As Yahweh lives, who has redeemed my soul out
   of all adversity*; *I will most certainly do this today*.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40; *cause Solomon my son to ride on my own mule*; *he shall be king in my
+  place*; *I have appointed him to be prince*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -300,6 +300,27 @@ Chronicles later has David say that Yahweh named him and *has chosen Solomon my 
 [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:11–31.
 1 Chronicles 22:9; 28:5 checked at bible-api.com (`translation=web`), 2026-12-10.
 
+### *Cause Solomon my son to ride on my own mule* — 1 Kings 1:32–40
+
+The oath is carried out the same day, and Solomon is its object from first to last. The king orders that he be made to
+ride *on my own mule* (*happirdâ ʾăšer-lî*), brought *down to Gihon*, anointed *king over Israel* by Zadok and Nathan,
+acclaimed with the horn and *Long live king Solomon!*, and brought *up* to *sit on my throne; for he shall be king in my
+place. I have appointed him to be prince over Israel and over Judah* (1:33–35). *Nāḡîḏ*, *prince*, was Yahweh's title for
+Saul and David (1 Samuel 9:16; 13:14; 2 Samuel 5:2; 7:8); here the king says *I have appointed him*. Benaiah answers
+*Amen*, and wishes that Yahweh be *with Solomon* as with David and *make his throne greater than the throne of my lord king
+David* (1:36–37). Then all of it happens: the guard puts him on *king David's mule*; *Zadok the priest took the horn of oil
+from the Tent, and anointed Solomon* — the *horn of oil* of David's own anointing (1 Samuel 16:13); *all the people said,
+"Long live king Solomon!"*; and they come up after him piping and rejoicing, *so that the earth shook with their sound*
+(1:38–40).
+
+Solomon himself does nothing and says nothing. Adonijah gave himself chariots (1:5); Solomon is given his father's mule.
+His first words in the book come later, to Adonijah (1:52). Nothing is said of the Spirit or of Yahweh's choice, as it was
+said of David (1 Samuel 16:13); Chronicles tells of a second anointing *before Yahweh to be prince* (1 Chronicles 29:22,
+WEB checked). See [[Solomon Anointed at Gihon]],
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]], and
+[[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]]. Source: stored WEB 1 Kings 1:5, 32–40, 52;
+1 Samuel 9:16; 13:14; 16:13; 2 Samuel 5:2; 7:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -310,6 +331,8 @@ Chronicles later has David say that Yahweh named him and *has chosen Solomon my 
 - 1 Kings 1:10 — *Solomon his brother*, the one brother Adonijah does not call. [[Adonijah Exalts Himself]]
 - 1 Kings 1:11–31 — the subject of David's oath: *Solomon your son shall reign after me … in my place*.
   [[Nathan and Bathsheba Before David]]
+- 1 Kings 1:32–40 — made to ride on David's mule, anointed at Gihon by Zadok with the horn of oil; *Long live king
+  Solomon!* [[Solomon Anointed at Gihon]]
 - Song of Solomon 1:1 — named in the heading; literary attribution, not a dated event. [[Love Better Than Wine]]
 - Song of Solomon 1:5 — *"Solomon's curtains"* as a comparison for the woman's beauty. [[Dark and Lovely]]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
@@ -386,6 +409,9 @@ Chronicles later has David say that Yahweh named him and *has chosen Solomon my 
 - [[Adonijah Exalts Himself]] — 1 Kings 1:10; *Solomon his brother*, not called.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31; not present; *your son Solomon*, *your servant Solomon*; *Assuredly Solomon
   your son shall reign after me*.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40; *cause Solomon my son to ride on my own mule*; anointed with the horn of
+  oil; *Long live king Solomon!*; silent.
+- [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]
 
 ## Related people
 
@@ -397,6 +423,9 @@ Chronicles later has David say that Yahweh named him and *has chosen Solomon my 
 - [[David]] — his father
 - [[Bathsheba]] — his mother (12:24)
 - [[Bathsheba's First Son]] — the brother who died before his birth (12:18)
+- [[Zadok (son of Ahitub)]] — who anoints him at Gihon (1 Kings 1:39)
+- [[Benaiah (son of Jehoiada)]] — *as Yahweh has been with my lord the king, even so may he be with Solomon* (1 Kings
+  1:37)
 - [[Hezekiah]] — king of Judah, whose men copied out the collection of Proverbs 25–29
 - [[God]] — who named him Jedidiah and gave him wisdom
 - [[Job (person)]] — *"the greatest of all the children of the east"* (Job 1:3), the measure Solomon's

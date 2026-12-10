@@ -129,6 +129,14 @@ one starts the next. See [[Absalom's Conspiracy]] and
 [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 2 Samuel 2:28;
 15:10. WEB 1 Kings 1:34, 39; 2 Kings 9:13 checked, 2026-12-09.
 
+### The horn for Solomon — 1 Kings 1:34, 39
+
+Now ingested. *Blow the trumpet* (*ûṯəqaʿtem baššôp̄ār*) is the king's order, and *they blew the trumpet* (*wayyiṯqəʿû
+baššôp̄ār*) the narrator's report (1:34, 39, WLC): the ram's horn again, and for the first time blown on a reigning king's
+order to proclaim his successor. Absalom's was a signal to spies (2 Samuel 15:10); this one is answered by *all the
+people*, and heard at Adonijah's feast (1:41). See [[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:34,
+39–41; 2 Samuel 15:10.
+
 ## Significance
 
 The English word joins what the Hebrew keeps apart. Quoting WEB's *trumpet* as evidence about the instrument is

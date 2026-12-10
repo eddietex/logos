@@ -837,6 +837,15 @@ swore over Ishbosheth's head (2 Samuel 4:9). See [[Nathan and Bathsheba Before D
 [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Kings 1:11–31;
 2 Samuel 4:9.
 
+### *I will most certainly do this today* — 1 Kings 1:32–40
+
+The oath is kept in the next verse. David swore that Solomon *shall sit on my throne in my place; I will most certainly do
+this today* (1:30), and his orders repeat it — *he shall come and sit on my throne; for he shall be king in my place*
+(1:35) — and are carried out before the day ends (1:38–40). Benaiah's *Amen* (1:36), the word with which the people
+answered the curses at Ebal (Deuteronomy 27:15–26), seals the king's word with a wish that Yahweh *say so*. See
+[[Solomon Anointed at Gihon]] and [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:30–40; Deuteronomy
+27:15–26.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1106,6 +1115,7 @@ swore over Ishbosheth's head (2 Samuel 4:9). See [[Nathan and Bathsheba Before D
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *the men of David swore to him*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:13, 17, 29–30; *Didn't you … swear to your servant?*; *As Yahweh lives, who has redeemed
   my soul*.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:35–36; the oath of 1:30 carried out; *Amen. May Yahweh … say so*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

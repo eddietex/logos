@@ -15,6 +15,9 @@ tags: [connection]
   David made a covenant with them in Hebron before Yahweh; and they anointed David king over Israel.*
 - Compare [[Samuel Anoints Saul]] — **1 Samuel 10:1** — *Samuel took the vial of oil, and poured it on his head* — and
   Saul's later public making at Mizpah and Gilgal (10:24; 11:15).
+- Compare [[Solomon Anointed at Gihon]] — **1 Kings 1:39** — *Zadok the priest took the horn of oil from the Tent, and
+  anointed Solomon* — once, in public, on the reigning king's order; see
+  [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]].
 
 ## Analysis
 

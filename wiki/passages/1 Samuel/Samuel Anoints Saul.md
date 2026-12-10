@@ -258,6 +258,8 @@ secret.
 - 2 Kings 9:1, 3 — the flask of oil at Jehu's anointing (by reference only)
 - 1 Samuel 16:16, 23 — the harp again, played for Saul after the Spirit leaves him —
   [[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]]
+- [[Solomon Anointed at Gihon]] (1 Kings 1:39, 40) — *Zadok the priest took the horn of oil from the Tent*; see
+  [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]
 
 ## Notes
 

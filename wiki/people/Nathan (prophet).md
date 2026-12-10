@@ -85,10 +85,20 @@ servants who should sit on the throne* (1:27). The king's answer is the oath to 
 [[Nathan and Bathsheba Before David]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
 Source: stored WEB 1 Kings 1:11–31; 2 Samuel 12:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Let Zadok the priest and Nathan the prophet anoint him* — 1 Kings 1:32–40
+
+Called back to the king with Zadok and Benaiah (1:32), he is named in the order to anoint, *Let Zadok the priest and
+Nathan the prophet anoint him there king over Israel* (1:34), and goes down to Gihon with the others (1:38). There *Zadok
+the priest took the horn of oil from the Tent, and anointed Solomon* (1:39); Nathan is not said to act. Jonathan's report
+will have *Zadok the priest and Nathan the prophet have anointed him king in Gihon* (1:45). He speaks no word in the scene,
+and no word of Yahweh is given. The prophet who promised David an heir (2 Samuel 7:12) and named him Jedidiah (12:25) is
+present when he is made king. See [[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:32–45; 2 Samuel 7:12;
+12:25.
+
 ### What is still ahead
 
-Called back by the king, he anoints Solomon with Zadok at Gihon (1 Kings
-1:32–45, stored WEB; not yet ingested). Chronicles cites *the history of Nathan the prophet*
+Jonathan's report that he and Zadok *have anointed him king in Gihon* (1 Kings 1:45) is stored but not yet ingested.
+Chronicles cites *the history of Nathan the prophet*
 among the records of David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), and credits him with Gad for the Levite
 musicians (2 Chronicles 29:25) (recalled, not checked). The heading of Psalm 51 sets the psalm *when Nathan the prophet
 came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether the Nathan whose sons serve Solomon
@@ -104,7 +114,8 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - *Not with Adonijah*, and not called — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]].
 - Counsels Bathsheba and gives her words; follows her in to the king; *have you said, 'Adonijah shall reign after
   me'?* — 1 Kings 1:11–27, [[Nathan and Bathsheba Before David]].
-- Anoints Solomon with Zadok at Gihon — 1 Kings 1:32–45 *(not yet ingested)*
+- Called back; named with Zadok to anoint Solomon; goes down to Gihon — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
+- Reported as anointing Solomon with Zadok — 1 Kings 1:45 *(not yet ingested)*
 
 ## Appears in
 
@@ -122,6 +133,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Nathan the prophet*; not with Adonijah, and not called.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–14, 22–27; *please let me give you counsel*; *I will also come in
   after you and confirm your words*; *Long live king Adonijah!*
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 34, 38; *Let Zadok the priest and Nathan the prophet anoint him there king over Israel*.
 
 ## Related people
 
@@ -132,6 +144,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Nathan (son of David)]] — David's son with the same name; not identified with him by the text
 - [[Samuel]] — the prophet who anointed David; Nathan's *God is with you* echoes his to Saul (1 Samuel 10:7)
 - [[Bathsheba]] — whom he counsels, and gives words for the king (1 Kings 1:11–14)
+- [[Zadok (son of Ahitub)]] — named with him to anoint Solomon, and the one who does (1 Kings 1:34, 39)
 
 ## Themes associated
 

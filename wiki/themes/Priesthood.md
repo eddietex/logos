@@ -996,6 +996,16 @@ and Abiathar in the verse before. See [[Sheba's Revolt]], [[Ira (the Jairite)]],
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
 2 Samuel 8:17–18; 20:25–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Zadok the priest took the horn of oil from the Tent* — 1 Kings 1:39
+
+The first anointing of a king in the narrative done by a priest. Samuel, a prophet, anointed Saul and David (1 Samuel
+10:1; 16:13); the king orders *Let Zadok the priest and Nathan the prophet anoint him* (1:34), and the narrator has Zadok
+alone take *the horn of oil from the Tent* (1:39). The two priests of David's reign are now on two sides: Abiathar at
+Adonijah's feast (1:7), Zadok at Gihon. *The Tent* is not identified; Chronicles places Zadok at the tabernacle at Gibeon
+(1 Chronicles 16:39, WEB checked). See [[Solomon Anointed at Gihon]] and
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings 1:7,
+34, 39; 1 Samuel 10:1; 16:13.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1244,6 +1254,7 @@ and Abiathar in the verse before. See [[Sheba's Revolt]], [[Ira (the Jairite)]],
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:5; the priests come near, chosen to minister, bless, and decide controversies, but perform no act in the rite.
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:8; *"all that the priests the Levites teach you"*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:9–13; Saul offers; whether the fault is the office or the waiting.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:39; Zadok anoints Solomon with the horn of oil *from the Tent*.
 
 ## Related themes
 

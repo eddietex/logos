@@ -239,6 +239,8 @@ From here to the end of 2 Samuel, David is the main figure of the narrative.
   [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]
 - [[David's Last Words]] (2 Samuel 23:2) — *Yahweh's Spirit spoke by me*, the only other *rûaḥ YHWH* with David; see
   [[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]]
+- [[Solomon Anointed at Gihon]] (1 Kings 1:39) — *Zadok the priest took the horn of oil from the Tent*; see
+  [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]
 
 ## Notes
 

@@ -71,6 +71,20 @@ Nathan names him third among those Adonijah *hasn't called*, after himself and Z
 three, *Zadok the priest, Nathan the prophet, and Benaiah the son of Jehoiada*, once he has sworn (1:32). See
 [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:26, 32.
 
+### *Amen. May Yahweh … say so* — 1 Kings 1:32–40
+
+Called with Zadok and Nathan (1:32), he is the one who answers the king: *Amen. May Yahweh, the God of my lord the king,
+say so. As Yahweh has been with my lord the king, even so may he be with Solomon, and make his throne greater than the
+throne of my lord king David* (1:36–37). In the WLC files checked *ʾāmēn* is otherwise the word of the people or of
+prophets and psalmists (Numbers 5:22; Deuteronomy 27:15–26; Jeremiah 28:6); his is the first said by one person in a
+narrated scene. *As Yahweh has been with* is the form of the people's wish to Joshua, *as he was with Moses* (Joshua 1:17),
+and of Jonathan's to David, *as he has been with my father* (1 Samuel 20:13). Then he goes down with *the Cherethites and
+the Pelethites* (1:38) — the guard he commands (2 Samuel 8:18; 20:23) — and escorts Solomon on the king's mule to Gihon.
+The army's commander, Joab, is at Adonijah's feast (1:7, 19). See [[Solomon Anointed at Gihon]] and
+[[I Will Be With You - The Promise of Presence]]. Source: stored WEB 1 Kings 1:7, 19, 32–38; Joshua 1:17; 1 Samuel 20:13;
+2 Samuel 8:18; 20:23. Jeremiah 28:6 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
@@ -78,6 +92,8 @@ three, *Zadok the priest, Nathan the prophet, and Benaiah the son of Jehoiada*, 
 - *Not with Adonijah*, and not called to his feast — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
 - Commander of Solomon's army in Joab's place — 1 Kings 2:35 *(not yet ingested)*
 - Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
+- Answers the king's orders with *Amen*; escorts Solomon to Gihon with the Cherethites and the Pelethites — 1 Kings
+  1:32–40, [[Solomon Anointed at Gihon]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
@@ -86,6 +102,8 @@ three, *Zadok the priest, Nathan the prophet, and Benaiah the son of Jehoiada*, 
 - [[Sheba's Revolt]] — 2 Samuel 20:23; *over the Cherethites and over the Pelethites* (written *hakkārî*, read *hakkərēṯî*).
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *and the Cherethites and the Pelethites*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:26; *Benaiah the son of Jehoiada*, not called.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 36–38; *Amen. May Yahweh, the God of my lord the king, say so*; *even so may he be with
+  Solomon*.
 
 ## Related people
 - [[The Cherethites]] and [[The Pelethites]] — the guard he commands
@@ -93,6 +111,7 @@ three, *Zadok the priest, Nathan the prophet, and Benaiah the son of Jehoiada*, 
 - [[David]] — his king
 - [[Solomon]] — whom he serves
 - [[Adonijah]] — who does not call him (1 Kings 1:10)
+- [[Zadok (son of Ahitub)]] and [[Nathan (prophet)]] — called with him (1 Kings 1:32)
 
 ## Themes associated
 - [[War]]

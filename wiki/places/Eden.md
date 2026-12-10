@@ -56,6 +56,8 @@ Revelation closes the canon with the tree of life growing again beside a river, 
   Cush are named there too (10:7, 29); Cush's page arrived with Job 28:19's *"topaz of Ethiopia"*.
 - The tabernacle and the temple, which reuse the garden's guarded-eastward-entrance layout and its
   materials.
+- [[Gihon (spring)]] — the place below Jerusalem where Solomon is anointed (1 Kings 1:33); it shares the name of Eden's
+  second river and is not identified with it.
 - [[Nod]] — the land east of Eden where Cain settles; the only place in Genesis 4 given a name, and
   located solely by its bearing from here.
 - The garden of the Song of Solomon, never called Eden, but often compared with it — see

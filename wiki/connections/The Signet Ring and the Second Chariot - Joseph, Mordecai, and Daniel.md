@@ -93,6 +93,17 @@ Jonathan had already given David *the robe that was on him* (18:4). See
 [[Jonathan (son of Saul)]]. Source: stored WEB 1 Samuel 8:2; 14:49; 17:13; 18:4; 23:17; 31:2. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
+### The king's own mount — 1 Kings 1:33, 38, 44
+
+One prop of the table appears inside Israel, for a king's son. Pharaoh *made him to ride* (*wayyarkēḇ*) *in the second
+chariot which he had* (Genesis 41:43), and Haman proposed *the horse that the king rides on* for the man the king
+delights to honor (Esther 6:8–9, WEB checked). David orders *cause Solomon my son to ride* (*wəhirkaḇtem*) *on my own mule*
+(1 Kings 1:33), and it is done (1:38, 44). The Hiphil of *rāḵaḇ* joins all three, and in each the mount is the ruler's
+own. The difference is the rank: Joseph and Mordecai are made second to a king, and Solomon is made king; and the herald's
+cry before them, *Bow the knee!* or *Thus shall it be done to the man whom the king delights to honor*, is for Solomon
+*Long live king Solomon!* (1:39). See [[Solomon Anointed at Gihon]]. Source: stored WEB Genesis 41:43; 1 Kings 1:33,
+38–39, 44. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Significance
 
 **The Bible has a standard picture of a Jew at the top of a gentile government, and Genesis 41 drew it.**

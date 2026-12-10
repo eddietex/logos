@@ -1265,6 +1265,19 @@ Bathsheba and Nathan both say the king does not know (1:11, 18), or has not *mad
 answers with an oath that makes Solomon king *in my place … today* (1:30). See [[Nathan and Bathsheba Before David]].
 Source: stored WEB 1 Kings 1:11–48. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I have appointed him to be prince* — 1 Kings 1:32–40
+
+The king makes a king. David orders every step — the mule, Gihon, the anointers, the horn, the cry, the procession, the
+throne — and gives the title himself: *he shall be king in my place. I have appointed him to be prince over Israel and
+over Judah* (1:35). *Nāḡîḏ* had been Yahweh's word for the man he chose (1 Samuel 9:16; 10:1; 13:14; 2 Samuel 5:2; 7:8),
+and *ṣiwwâ* with *nāḡîḏ* occurs in the WLC files checked only at 1 Samuel 13:14 and here. Saul was presented to the people and
+acclaimed by them (1 Samuel 10:24); David was anointed by the men of Judah and the elders of Israel (2 Samuel 2:4; 5:3);
+Absalom and Adonijah gave themselves the outfit. Solomon is made by the reigning king's order, with priest, prophet, and
+guard, and *all the people* add the cry and the joy (1:39–40). See [[Solomon Anointed at Gihon]],
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]], and
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings
+1:32–40; 1 Samuel 9:16; 10:1; 13:14; 2 Samuel 5:2; 7:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1576,6 +1589,7 @@ Source: stored WEB 1 Kings 1:11–48. Hebrew WLC (OpenScriptures morphhb), 2026-
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2–9, 17; the count of the kingdom; *these sheep*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–10; *I will be king*; chariots, horsemen, and fifty runners; the court divided.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:20, 30; *who will sit on the throne of my lord the king after him*; *in my place*.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:33–40; the king's mule, the horn of oil, *Long live king Solomon!*; *I have appointed him to be prince*.
 
 ## Related themes
 

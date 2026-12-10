@@ -33280,3 +33280,72 @@ chapter 1. Comparisons from stored WEB as cited on the pages (Genesis, Exodus, N
 bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
 Recalled, not checked: that other manuscripts and versions read *wəʾattâ* at 1:18. Next: [[1 Kings]], *Solomon Anointed
 at Gihon* (1:32–40).
+
+## [2026-12-10] ingest | 1 Kings 1.32-40 — Solomon Anointed at Gihon
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *Solomon Anointed
+at Gihon* (1:32–40). The pericope: David calls *Zadok the priest, Nathan the prophet, and Benaiah the son of Jehoiada*
+and orders them to *cause Solomon my son to ride on my own mule, and bring him down to Gihon*, anoint him, blow the horn,
+say *Long live king Solomon!*, and bring him up to *sit on my throne … I have appointed him to be prince over Israel and
+over Judah*; Benaiah's *Amen. May Yahweh … say so* and *as Yahweh has been with my lord the king, even so may he be with
+Solomon*; and the orders carried out — the Cherethites and the Pelethites, *king David's mule*, *the horn of oil from the
+Tent*, the cry, the pipes, and *great joy, so that the earth shook with their sound*. New passage
+[[Solomon Anointed at Gihon]]; new place [[Gihon (spring)]]; new connections
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]] (word study) and
+[[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]] (verbal parallel). Revised: book [[1 Kings]] (box
+checked; overview paragraph; key people, themes, and places); people [[Solomon]], [[David]], [[Zadok (son of Ahitub)]],
+[[Nathan (prophet)]] (new section; *What is still ahead* and timeline no longer list 1:32–40 as not ingested),
+[[Benaiah (son of Jehoiada)]], [[The Cherethites]], [[The Pelethites]] (the *not yet ingested* 1:38 entry replaced), and
+[[God]]; themes [[Kingship and Empire]], [[Joy and Enjoyment]], [[Priesthood]], and [[Oaths and Vows]]; connections
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]] (1:34, 39 now stored and linked; *ordered, then
+said*), [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]] (the mule against the
+chariots), [[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]] (Hiphil *rāḵaḇ*, the ruler's own
+mount), [[I Will Be With You - The Promise of Presence]] (*as he was with*, six verses),
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]] (the horn for Solomon),
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]] (pointer), and
+[[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]] (table cell linked); places [[En Rogel]] and
+[[Eden]] (related places); passages [[Nathan and Bathsheba Before David]] (forward link), [[Samuel Anoints David]],
+[[Samuel Anoints Saul]], and [[The Rebellion of Korah]] (cross-references). Indexes: [[books/index|Books]] (1 Kings
+3 / 50), eight people rows, one new place row, four theme rows, two new connection rows (D–H) and seven revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 579 passages, 507 people, 668 places, 88 themes, 1156
+connections).
+
+Judgment calls: boundary 1:32–40 as planned — from the king's call to *the earth shook with their sound*; 1:41 moves to
+Adonijah's feast and begins *Adonijah Takes Hold of the Altar*. Title as planned, checked against every passage title in
+the wiki, with no collision. The place page is qualified from the start, *Gihon (spring)*, because Eden's river has the
+same name (Genesis 2:13); the river has no page and is not given one. *Spring* comes from Chronicles (2 Chronicles 32:30);
+Kings does not say what Gihon is, and the page says so; the common identification with the Kidron spring and Hezekiah's
+tunnel is marked *recalled, not checked*. No page for *the Tent*: Kings does not identify it, and David's tent for the ark
+(2 Samuel 6:17) and Chronicles' tabernacle at Gibeon (1 Chronicles 16:39; 2 Chronicles 1:3) are recorded side by side.
+No person pages for *the servants of your lord* or *all the people*. Benaiah's wish was filed into the existing
+[[I Will Be With You - The Promise of Presence]] rather than a new connection, since that page already carries Joshua
+1:17 and 1 Samuel 20:13; the mule into the existing Signet Ring connection for the same reason. Blessing was not touched:
+the verb *bless* comes at 1:47, not in this pericope. Not made into connections, recorded on the passage page only:
+*ṣiwwâ* with *nāḡîḏ* (1 Samuel 13:14), *ʾāmēn kēn* (Jeremiah 28:6), *yəḡaddēl … kisʾô* (1:47, ahead), *ḥālîl*
+(1 Samuel 10:5), *śimḥâ ḡəḏôlâ* (1 Chronicles 29:22).
+
+Contradictions between pages: none. Tensions in the text, recorded and left open: who anointed — the order names Zadok
+and Nathan with a singular verb (1:34), the narrator has Zadok alone (1:39), and Jonathan's report has both (1:45);
+Chronicles' second anointing of Solomon (1 Chronicles 29:22) is recorded beside Kings' one, not harmonized. One count
+clarified rather than corrected: [[The Cherethites]] said *kərēṯî* occurs *only at 1 Samuel 30:14 and in those four
+2 Samuel verses*, a claim made over the files `Gen` through `2Sam`; the new section gives the count over all 39 files (ten
+verses) and says the earlier one holds for the files it covered.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *pirdâ* only 1 Kings 1:33, 38, 44; *gîḥôn* six verses; Hiphil
+*rāḵaḇ* nineteen verses, including Genesis 41:43 and Esther 6:9, 11; *ṣiwwâ* with *nāḡîḏ* only 1 Samuel 13:14 and 1 Kings
+1:35; *ʾāmēn* twenty-four verses; *kaʾăšer hāyâ … ʿim* six verses; *yəḡaddēl … kisʾô* only 1:37, 47; *qeren haššemen*
+only 1 Samuel 16:1, 13 and 1 Kings 1:39, *paḵ haššemen* only 1 Samuel 10:1 and 2 Kings 9:1, 3; *yəḥî hammeleḵ* seven
+verses; *ḥālîl* five verses; *śimḥâ ḡəḏôlâ* nine verses, first at 1 Kings 1:40; Niphal *bāqaʿ* with *ʾereṣ*/*ʾăḏāmâ* only
+Numbers 16:31 and 1 Kings 1:40. Textual note: 1:37 ketiv *yəhî*, qere *yihyeh*; the WEB follows the ketiv. Corrected while
+drafting: a cross-reference first pointed at a nonexistent *Saul Rebuked at Gilgal* (now [[Saul's Sacrifice at Gilgal]]);
+2 Samuel 5:10 moved from [[David King over All Israel]] to [[David Takes Jerusalem]]; *the first Amen spoken by one man*
+narrowed to *the first said by one person in a narrated scene* (Numbers 5:22 prescribes one woman's); *the elders afraid
+at the gate* (1 Samuel 16:4) corrected to the WEB's *trembling*; *śimḥâ ḡəḏôlâ*'s next use corrected from 1 Chronicles
+29:22 to 29:9, 22.
+
+Sources: 1 Kings 1:32–40 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches for
+chapter 1. Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Numbers, Deuteronomy, Joshua, 1 and
+2 Samuel, 1 Kings). 2 Kings 9:1–3, 6, 13; Esther 6:8; Jeremiah 28:6; 1 Chronicles 16:39; 29:22–23; 2 Chronicles 1:3;
+32:30; 33:14 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures
+morphhb), all 39 files. Recalled, not checked: 2 Kings 9:10; the identification of Gihon with the Kidron spring. Next:
+[[1 Kings]], *Adonijah Takes Hold of the Altar* (1:41–53).

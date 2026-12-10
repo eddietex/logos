@@ -81,6 +81,19 @@ Nathan names him among those Adonijah *hasn't called*: *me, even me your servant
 Jehoiada, and your servant Solomon* (1:26). Abiathar, the other priest, is a guest in both reports (1:19, 25). See
 [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:19, 25–26.
 
+### *Zadok the priest took the horn of oil* — 1 Kings 1:32–40
+
+Called first of the three, *Zadok the priest, Nathan the prophet, and Benaiah the son of Jehoiada* (1:32), and named first
+of the two who are to anoint: *Let Zadok the priest and Nathan the prophet anoint him there king over Israel* (1:34),
+with a singular verb, *ûmāšaḥ*. When it is done, he alone acts: *Zadok the priest took the horn of oil from the Tent, and
+anointed Solomon* (1:39). It is the first anointing in the narrative done by a priest; Samuel, a prophet, anointed Saul and
+David (1 Samuel 10:1; 16:13), and the *horn of oil* is the vessel Samuel used for David. *The Tent* is not identified;
+Chronicles places Zadok before *Yahweh's tabernacle in the high place that was at Gibeon* (1 Chronicles 16:39, WEB
+checked), and tells of a second anointing of Solomon, *and Zadok to be priest* (29:22). The priest who stayed with David
+when Abiathar went to Adonijah (1:7–8) anoints David's choice. See [[Solomon Anointed at Gihon]] and
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings 1:7–8,
+32–39, 45; 1 Samuel 10:1; 16:13. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
@@ -92,6 +105,7 @@ Jehoiada, and your servant Solomon* (1:26). Abiathar, the other priest, is a gue
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
 - *Not with Adonijah*, while Abiathar follows him — 1 Kings 1:8, [[Adonijah Exalts Himself]]
 - Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
+- Takes the horn of oil from the Tent and anoints Solomon at Gihon — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8; *Zadok the priest … were not with Adonijah*.
@@ -102,6 +116,7 @@ Jehoiada, and your servant Solomon* (1:26). Abiathar, the other priest, is a gue
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29, 35–36; the ark carried out and back; *Aren't you a seer?*
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Zadok the son of Ahitub … were priests*; first named.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:26; *Zadok the priest*, not called.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 34, 38–39; *Zadok the priest took the horn of oil from the Tent, and anointed Solomon*.
 
 ## Related people
 - [[Ahimaaz (son of Zadok)]] — his son (15:27, 36)
@@ -112,6 +127,8 @@ Jehoiada, and your servant Solomon* (1:26). Abiathar, the other priest, is a gue
 - [[David]] — his king
 - [[Solomon]] — who sets him in Abiathar's place
 - [[Adonijah]] — whom he does not follow (1 Kings 1:8)
+- [[Nathan (prophet)]] — named with him to anoint Solomon (1 Kings 1:34)
+- [[Benaiah (son of Jehoiada)]] — called with him (1 Kings 1:32)
 
 ## Themes associated
 - [[Priesthood]]

@@ -37,14 +37,27 @@ See [[David Recovers the Captives of Ziklag]]. Source: stored WEB 1 Samuel 27:6;
 bible-api.com (`translation=web`), 2026-11-30; 2 Samuel 20:7, 23 from WLC only. Hebrew WLC (OpenScriptures morphhb), files `Gen`
 through `2Sam`, 2026-11-30.
 
+### Escort to Gihon — 1 Kings 1:38
+
+*So Zadok the priest, Nathan the prophet, Benaiah the son of Jehoiada, and the Cherethites and the Pelethites went down
+and had Solomon ride on king David's mule, and brought him to Gihon* (1:38). The king's order said only *the servants of
+your lord* (1:33); the narrator names them. The guard that passed on before David as he fled Absalom (2 Samuel 15:18)
+escorts his son to be anointed, under the commander who said *Amen* to the order (1:36). Across all 39 WLC files
+*kərēṯî* occurs in ten verses: 1 Samuel 30:14; 2 Samuel 8:18; 15:18; 20:7, 23; 1 Kings 1:38, 44; 1 Chronicles 18:17;
+Ezekiel 25:16; Zephaniah 2:5 — the count above, *only at 1 Samuel 30:14 and in those four 2 Samuel verses*, was made over
+the files `Gen` through `2Sam` and holds for them. See [[Solomon Anointed at Gihon]] and [[The Pelethites]]. Source:
+stored WEB 1 Kings 1:33, 36, 38, 44; 2 Samuel 15:18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Their part of the South raided by the Amalekites — 1 Samuel 30:14, [[David Recovers the Captives of Ziklag]]
 - Under Benaiah with the Pelethites, David's guard — 2 Samuel 8:18, [[David's Victories and Officials]]
 - Pass on before the king as he leaves Jerusalem — 2 Samuel 15:18, [[David Flees Jerusalem]]
 - After Sheba — 2 Samuel 20:7, 23, [[Sheba's Revolt]]
+- Escort Solomon on David's mule to Gihon — 1 Kings 1:38, [[Solomon Anointed at Gihon]]
 - Named with the Philistines in prophetic oracles — Ezekiel 25:16; Zephaniah 2:5 *(not yet ingested)*
 
 ## Appears in
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:38; *and the Cherethites and the Pelethites went down and had Solomon ride on king David's mule*.
 - [[Sheba's Revolt]] — 2 Samuel 20:7, 23; go out after Sheba with Joab's men; *Benaiah … over the Cherethites*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Cherethites, and all the Pelethites, and all the Gittites*.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*, under Benaiah.
@@ -58,6 +71,7 @@ through `2Sam`, 2026-11-30.
 - [[David]] — whose guard later bears their name
 - [[The Pelethites]] — always named with them in David's guard
 - [[Benaiah (son of Jehoiada)]] — their commander (2 Samuel 8:18)
+- [[Solomon]] — whom they escort to Gihon (1 Kings 1:38)
 
 ## Themes associated
 - [[The Nations]]

@@ -13,8 +13,8 @@ tags: [connection]
   the king!"* (stored WEB)
 - [[Nathan and Bathsheba Before David]] — **1 Kings 1:25** — Nathan reports Adonijah's feast: *they are eating and
   drinking before him, and saying, 'Long live king Adonijah!'* (stored WEB)
-- **1 Kings 1:34, 39** — *Blow the trumpet, and say, 'Long live king Solomon!'*; *all the people said, "Long live king
-  Solomon!"* (WEB checked)
+- [[Solomon Anointed at Gihon]] — **1 Kings 1:34, 39** — *Blow the trumpet, and say, 'Long live king Solomon!'*; *all the
+  people said, "Long live king Solomon!"* (stored WEB)
 - **2 Kings 11:12; 2 Chronicles 23:11** — Joash crowned in the temple: *they clapped their hands, and said, "Long live
   the king!"* (WEB checked)
 
@@ -48,6 +48,12 @@ feast a coronation in the king's hearing. The same scene ends on another wish fo
 king David live forever!* (*yəḥî … ləʿōlām*, 1:31), which in the WLC files checked occurs only there; Nehemiah's *Let the
 king live forever!* has another form (*hammeleḵ ləʿôlām yiḥyeh*, Nehemiah 2:3), and the Chaldeans' *O king, live
 forever!* is Aramaic (Daniel 2:4) (both WEB checked, 2026-12-10). See [[Nathan and Bathsheba Before David]].
+
+**Ordered, then said.** Solomon's is the only acclamation of the seven that is commanded before it is heard. The king
+orders *Blow the trumpet, and say, "Long live king Solomon!"* (1:34), addressed to Zadok, Nathan, and Benaiah; when it
+is done, *They blew the trumpet; and all the people said, "Long live king Solomon!"* (1:39). The words are the king's to
+the letter, and the speakers are the people, as at Mizpah (1 Samuel 10:24). Adonijah's acclamation was heard only in a
+report (1:25); Solomon's is narrated twice, as order and as event. See [[Solomon Anointed at Gihon]].
 
 ## Significance
 

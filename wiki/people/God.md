@@ -3765,6 +3765,16 @@ redeemed my soul*, is David's account of his own life, sworn once before over Is
 [[Nathan and Bathsheba Before David]] and [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]].
 Source: stored WEB 1 Kings 1:1–31; 2 Samuel 4:9.
 
+### *May Yahweh, the God of my lord the king, say so* — 1 Kings 1:36–37
+
+Solomon is anointed without a word from Yahweh. The king gives the orders and says *I have appointed him* (1:35); the
+priest anoints; the people cry. Yahweh is named only in Benaiah's answer: *Amen. May Yahweh, the God of my lord the king,
+say so. As Yahweh has been with my lord the king, even so may he be with Solomon* (1:36–37). The soldier asks Yahweh to
+*say* what the king has said, and to be with the son as with the father — the presence the narrator reported of David
+(1 Samuel 18:14; 2 Samuel 5:10). Nothing is said of Yahweh's Spirit, as it was at David's anointing (1 Samuel 16:13). See
+[[Solomon Anointed at Gihon]] and [[I Will Be With You - The Promise of Presence]]. Source: stored WEB 1 Kings 1:32–40;
+1 Samuel 16:13; 18:14; 2 Samuel 5:10.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5058,6 +5068,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   things*; *Yahweh relented of the disaster … It is enough*; *Yahweh was entreated for the land*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:17, 29–30; *you swore by Yahweh your God*; *As Yahweh lives, who has redeemed my
   soul out of all adversity*; *by Yahweh, the God of Israel*.
+- [[Solomon Anointed at Gihon]] — 1 Kings 1:36–37; named only in Benaiah's wish, *May Yahweh, the God of my lord the king, say
+  so*; *even so may he be with Solomon*.
 
 ## Related people
 

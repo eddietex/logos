@@ -35,7 +35,7 @@ the clause is David's.
 | sworn to | Rechab and Baanah, with Ishbosheth's head | Bathsheba, with Nathan's report |
 | the question | who will be rewarded for removing Saul's heir | who will sit on David's throne |
 | what David remembers | the messenger at Ziklag, *thinking that he brought good news* (4:10) | his own earlier oath, *as I swore to you* (1:30) |
-| what follows | the killers executed, the head buried in Abner's grave (4:12) | Solomon anointed at Gihon (1:32–40) |
+| what follows | the killers executed, the head buried in Abner's grave (4:12) | [[Solomon Anointed at Gihon]] (1:32–40) |
 
 At Hebron the oath stood between David and a throne offered to him by murder; he refused it. At the end of his life it
 stands between Solomon and Adonijah, and he gives the throne by it. The clause looks back over the whole life: Yahweh had

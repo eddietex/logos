@@ -47,6 +47,7 @@ WEB 1 Kings 1:7–9, 33, 38; 2 Samuel 17:17.
 - [[Bahurim]] — where they hide next (17:18)
 - [[The Salt Sea]] and [[The Great Sea]] — eastern and western limits of the allotment.
 - [[The Stone of Zoheleth]] — *beside En Rogel* (1 Kings 1:9)
+- [[Gihon (spring)]] — where Solomon is anointed while Adonijah feasts here; the sound carries (1 Kings 1:38–41)
 
 ## Events here
 - Named in Judah’s boundary; no new battle or settlement event is narrated here.
