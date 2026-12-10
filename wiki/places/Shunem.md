@@ -15,9 +15,15 @@ trembles greatly, receives no answer from Yahweh, and slips away at night to [[E
 chapter (29:1, 11; [[The Philistines Send David Away]]) the Philistines muster at Aphek and march up to Jezreel, showing that chapter 28's Saul thread and
 chapter 29's David thread interleave rather than running in strict linear sequence. See [[Saul and the Medium at Endor]].
 
-Later in the historical books *(not yet ingested)*, Shunem is the hometown of *Abishag the Shunammite*, brought to warm
-the aged David (1 Kings 1:3), and of the *prominent woman* who feeds Elisha whenever he passes by and builds him an
-upper room (2 Kings 4:8; both checked at bible-api.com, `translation=web`, 2026-11-30).
+Later in the historical books, Shunem is the hometown of the *prominent woman* who feeds Elisha whenever he passes by
+and builds him an upper room (2 Kings 4:8, checked at bible-api.com, `translation=web`, 2026-11-30; not yet ingested).
+
+### *Abishag the Shunammite* — 1 Kings 1:3
+
+*So they sought for a beautiful young lady throughout all the borders of Israel, and found Abishag the Shunammite, and
+brought her to the king* (1 Kings 1:3; *haššûnammîṯ*, WLC). The search runs through all Israel and ends in Issachar's
+town, across the valley from Gilboa, where Saul fell (1 Samuel 28:4; 31:1). See [[Abishag]] and [[Adonijah Exalts Himself]].
+Source: stored WEB 1 Kings 1:3; 1 Samuel 28:4; 31:1.
 
 ### Issachar's allotment — Joshua 19:18
 
@@ -29,6 +35,7 @@ Source: stored WEB Joshua 19:1–23; 1 Samuel 28:4; 29:1, 11. 1 Kings 1:3 and 2 
 assigned.
 
 ## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:3; *Abishag the Shunammite*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:4; Philistine encampment facing Saul's army at Gilboa.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 
@@ -43,3 +50,4 @@ assigned.
   [[Saul and the Medium at Endor]].
 - Named in Issachar's allotment; no separate conquest event is narrated — Joshua 19:18,
   [[The Lots of Simeon, Zebulun, and Issachar]].
+- [[Abishag]], *the Shunammite*, is found and brought to the aged David — 1 Kings 1:3, [[Adonijah Exalts Himself]].

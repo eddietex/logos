@@ -67,6 +67,14 @@ With Abiathar he carries David's message from Mahanaim to the elders of Judah, *
 back to his house?* (19:11–12), the last service the two priests do together in the revolt. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
 2 Samuel 19:11–12.
 
+### *Zadok the priest … not with Adonijah* — 1 Kings 1:8
+
+*But Zadok the priest, Benaiah the son of Jehoiada, Nathan the prophet, Shimei, Rei, and the mighty men who belonged to
+David, were not with Adonijah* (1:8). Named first of those who stood apart, while [[Abiathar]], the priest named with him
+through David's reign, *followed Adonijah and helped him* (1:7). Adonijah's guest list leaves out Nathan, Benaiah, the
+mighty men, and Solomon (1:10); Zadok is not named among those not called, though Nathan will say *he hasn't called me,
+… Zadok the priest* (1:26). See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7–10, 26.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
@@ -76,8 +84,10 @@ back to his house?* (19:11–12), the last service the two priests do together i
 - Sent with Abiathar to the elders of Judah to bring the king back — 2 Samuel 19:11, [[Shimei and Mephibosheth Meet the King]]
 - Priest with Abiathar after the revolt — 2 Samuel 20:25, [[Sheba's Revolt]]
 - Put in Abiathar's place by Solomon — 1 Kings 2:35 *(not yet ingested)*
+- *Not with Adonijah*, while Abiathar follows him — 1 Kings 1:8, [[Adonijah Exalts Himself]]
 
 ## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:8; *Zadok the priest … were not with Adonijah*.
 - [[Sheba's Revolt]] — 2 Samuel 20:25; *Zadok and Abiathar were priests*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11; *King David sent to Zadok and to Abiathar the priests*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:19, 22, 27; named only, as Ahimaaz's father.
@@ -93,6 +103,7 @@ back to his house?* (19:11–12), the last service the two priests do together i
 - [[Ahitub (son of Phinehas)]] — a priest of the same name as his father; not identified with him
 - [[David]] — his king
 - [[Solomon]] — who sets him in Abiathar's place
+- [[Adonijah]] — whom he does not follow (1 Kings 1:8)
 
 ## Themes associated
 - [[Priesthood]]

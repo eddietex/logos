@@ -1,0 +1,56 @@
+---
+type: person
+also_known_as: [ʾĂḇîšaḡ, Abishag the Shunammite]
+tags: [person]
+---
+# Abishag
+
+## Overview
+
+### *Abishag the Shunammite* — 1 Kings 1:1–4
+
+*So they sought for a beautiful young lady throughout all the borders of Israel, and found Abishag the Shunammite, and
+brought her to the king* (1 Kings 1:3; WLC *ʾăḇîšaḡ haššûnammîṯ*). When [[David]] is *old and advanced in years* and
+cannot keep warm, his servants propose *a young virgin* (*naʿărâ ḇəṯûlâ*) to *stand before the king, and cherish him;
+and let her lie in your bosom* (1:2). She is from [[Shunem]], in Issachar (Joshua 19:18). *The young lady was very
+beautiful; and she cherished the king, and served him; but the king didn't know her intimately* (1:4).
+
+*Cherish* translates *sōḵeneṯ*, a feminine participle found in the WLC files checked only in 1:2 and 1:4; the masculine
+*sōḵēn* is the title of Shebna, *this treasurer … who is over the house* (Isaiah 22:15, WEB checked). The word may name
+an attendant or steward as much as a nurse. *Served* is *šāraṯ*, the verb of attendance at court and in the sanctuary.
+The text calls her neither a wife nor a concubine, and the clause *the king didn't know her* is placed where the next
+chapter will need it. Her father, her family, and her age are not given.
+
+**Ahead.** She is still *serving the king* when Bathsheba comes in to him (1:15). After David's death, Adonijah asks
+Bathsheba to ask Solomon *that he give me Abishag the Shunammite as wife* (2:17), and Solomon answers *Why do you ask
+Abishag the Shunammite for Adonijah? Ask for him the kingdom also* (2:22), and has him killed (2:23–25). See
+[[Lying with the Father's Concubine - A Claim on the Succession]].
+
+**Not the Shulammite.** The woman of the Song is called *Shulammite* (Song of Solomon 6:13); some readers have connected
+the two names and the two women (recalled, not checked). The texts do not, and the wiki keeps them apart; see
+[[The Woman (Song of Solomon)]]. The *Shunammite* of 2 Kings 4:8–37, who houses Elisha, is another woman of the same
+town.
+
+See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:1–4, 15; 2:17–25; Joshua 19:18; Song of Solomon 6:13.
+Isaiah 22:15 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+## Timeline / key events
+- Sought through all Israel and brought to the aged David; cherishes and serves him, and he does not know her — 1 Kings
+  1:1–4, [[Adonijah Exalts Himself]].
+- Serving the king when Bathsheba comes in — 1 Kings 1:15 *(not yet ingested)*.
+- Asked for by Adonijah as wife; Solomon reads the request as a claim to the kingdom — 1 Kings 2:13–25 *(not yet
+  ingested)*.
+
+## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:1–4; *found Abishag the Shunammite, and brought her to the king*.
+
+## Related people
+- [[David]] — the king she cherishes and serves
+- [[Adonijah]] — who will ask for her as wife (2:17)
+- [[Solomon]] — who refuses the request (2:22)
+- [[Bathsheba]] — who carries the request (2:13–21)
+
+## Themes associated
+- [[Kingship and Empire]]
+- [[Life and Death]]
+- [[Marriage]]

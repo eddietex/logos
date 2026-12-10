@@ -81,6 +81,12 @@ Twice in the list of the mighty men: *Abishai, the brother of Joab, the son of Z
 Joab the son of Zeruiah* (23:37). Two of her three sons are among the mighty men, and the third is named as their
 brother and master. See [[David's Mighty Men]]. Source: stored WEB 2 Samuel 23:18, 24, 37.
 
+### *Joab the son of Zeruiah* — 1 Kings 1:7
+
+Her name is in her son's in the first verse of Kings that names him: *He conferred with Joab the son of Zeruiah, and
+with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings
+1:7.
+
 ## Timeline / key events
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
 - Named as the mother of Joab and *the three sons of Zeruiah* — Joab, Abishai, and Asahel — at the battle of Gibeon;
@@ -93,8 +99,10 @@ brother and master. See [[David's Mighty Men]]. Source: stored WEB 2 Samuel 23:1
 - Named in Abishai's patronymic and in David's third refusal, *you sons of Zeruiah* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
 - Named in Abishai's patronymic when he rescues David from Ishbibenob — 2 Samuel 21:17, [[The Philistine Giants Fall]].
 - Named as the mother of Abishai and Joab in the list of the mighty men — 2 Samuel 23:18, 37, [[David's Mighty Men]]
+- Named in Joab's patronymic as he follows Adonijah — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 
 ## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:7; not present; *Joab the son of Zeruiah*.
 - [[David's Mighty Men]] — 2 Samuel 23:18, 37; not present; *the son of Zeruiah*, twice.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; not present; *Abishai the son of Zeruiah helped him*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; not present; *Abishai the son of Zeruiah*; *you sons of Zeruiah*.

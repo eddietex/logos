@@ -11,7 +11,8 @@ tags: [person]
 16:5), who curses David on the day he flees Jerusalem. The name is common: the WLC files checked have Shimeis among the
 Levites (Exodus 6:17; Numbers 3:18), in David's court (1 Kings 1:8), among Solomon's officers (1 Kings 4:18), and many in
 Chronicles. This page takes its qualifier from the start for that reason. Whether *the Shimei* of 1 Kings 1:8, who did not
-side with Adonijah, is this man, the text does not say.
+side with Adonijah, is this man, the text does not say; the wiki files him separately as [[Shimei (with Rei)]] (see
+[[Adonijah Exalts Himself]]).
 
 **Son of Gera.** *Gera* is a son of Benjamin (Genesis 46:21) and the father of Ehud, *the son of Gera, the Benjamite*
 (Judges 3:15); in the WLC files checked the name is otherwise only in 1 Chronicles 8:3–7 and in Shimei's own patronymic
@@ -111,6 +112,7 @@ checked at bible-api.com (`translation=web`), 2026-12-09.
 - [[Benjamin]] — *this Benjamite* (16:11)
 - [[Ehud]] — the other *son of Gera, the Benjamite* (Judges 3:15)
 - [[Solomon]] — who will have him killed (1 Kings 2:46)
+- [[Shimei (with Rei)]] — the Shimei *not with Adonijah* (1 Kings 1:8); not identified with this man by the text
 
 ## Themes associated
 - [[Curse]]

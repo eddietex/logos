@@ -279,6 +279,16 @@ no part in the rest of the chapter. Chronicles makes his objection stronger, *Wh
 Israel?*, and has him leave Levi and Benjamin uncounted *for the king's word was abominable to Joab* (1 Chronicles
 21:3, 6, WEB checked). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *He conferred with Joab* — 1 Kings 1:7
+
+The commander who killed Absalom and Amasa against the king's word (2 Samuel 18:14; 20:10) and was overruled at the
+census (24:4) takes a side in the succession: *He conferred with Joab the son of Zeruiah, and with Abiathar the priest;
+and they followed Adonijah and helped him* (1 Kings 1:7; *wayyaʿzərû ʾaḥărê ʾăḏōnîyâ*). In Absalom's revolt he had
+stood with David (2 Samuel 18:2). The commander of the guard, [[Benaiah (son of Jehoiada)]], is on the other side (1:8);
+in the lists of David's officers the two stand next to each other (8:16–18; 20:23). The narrator gives no reason for
+Joab's choice. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7–8; 2 Samuel 8:16–18; 18:2, 14; 20:10,
+23; 24:4.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -311,8 +321,10 @@ Israel?*, and has him leave Levi and Benjamin uncounted *for the king's word was
   23:18, 24, 37, [[David's Mighty Men]]
 - Objects to the census, is overruled, and counts Israel and Judah from Dan to Beersheba in nine months and twenty days
   — 2 Samuel 24:2–9, [[David's Census and the Threshing Floor]]
+- Confers with Adonijah and follows him — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 
 ## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Joab the son of Zeruiah*; *they followed Adonijah and helped him*.
 - [[David's Mighty Men]] — 2 Samuel 23:18, 24, 37; not present; *the brother of Joab*; *armor bearers to Joab the son
   of Zeruiah*.
 - [[Sheba's Revolt]] — 2 Samuel 20:7–23; *Is it well with you, my brother?*; *I'm listening*; *Just deliver him*; *over all the
@@ -361,6 +373,7 @@ Israel?*, and has him leave Levi and Benjamin uncounted *for the king's word was
 - [[Ittai (the Gittite)]] — the third captain beside him and Abishai (18:2)
 - [[The Wise Woman of Abel]] — who parleys with him from the wall (20:16–22)
 - [[Sheba (son of Bichri)]] — whom he pursues (20:10–22)
+- [[Adonijah]] — whom he follows and helps (1 Kings 1:7)
 
 ## Themes associated
 - [[War]]

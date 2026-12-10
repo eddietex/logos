@@ -60,10 +60,17 @@ words in the pericope; the name is his message. See [[The Death of Bathsheba's C
 [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]. Source: stored WEB 2 Samuel 12:1, 14, 24–25.
 Hebrew WLC, 2026-12-09.
 
+### *Nathan the prophet … not with Adonijah* — 1 Kings 1:8, 10
+
+Nathan's first appearance in Kings is in two lists: among those who *were not with Adonijah* (1:8), and first among those
+Adonijah *didn't call* (1:10), with Benaiah, the mighty men, *and Solomon his brother*. The prophet who named Solomon
+*Jedidiah* (2 Samuel 12:25) is left off the guest list with him. He acts in the next verse. See
+[[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:8–11; 2 Samuel 12:24–25.
+
 ### What is still ahead
 
 With Bathsheba he secures the throne for Solomon against Adonijah, and
-anoints him with Zadok (1 Kings 1:11–45, recalled, not checked). Chronicles cites *the history of Nathan the prophet*
+anoints him with Zadok (1 Kings 1:11–45, stored WEB; not yet ingested). Chronicles cites *the history of Nathan the prophet*
 among the records of David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), and credits him with Gad for the Levite
 musicians (2 Chronicles 29:25) (recalled, not checked). The heading of Psalm 51 sets the psalm *when Nathan the prophet
 came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether the Nathan whose sons serve Solomon
@@ -76,7 +83,8 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - Sent to David with the parable of the poor man's lamb; *You are the man*; the sentence of the sword; *Yahweh also has
   put away your sin* — 2 Samuel 12:1–15a, [[Nathan's Parable]].
 - Sent to name Solomon *Jedidiah, for Yahweh's sake* — 2 Samuel 12:25, [[The Death of Bathsheba's Child]].
-- Secures Solomon's accession — 1 Kings 1 *(not yet ingested)*
+- *Not with Adonijah*, and not called — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]].
+- Secures Solomon's accession — 1 Kings 1:11–45 *(not yet ingested)*
 
 ## Appears in
 
@@ -91,6 +99,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:25; *he sent by the hand of Nathan the prophet, and he named him
   Jedidiah*.
 - [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]
+- [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Nathan the prophet*; not with Adonijah, and not called.
 
 ## Related people
 

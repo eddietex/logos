@@ -19,10 +19,10 @@ Carmelitess* (1 Chronicles 3:1, WEB checked; WLC *dāniyyēʾl*). The Septuagint
 does not say; the wiki files him under the name 2 Samuel uses and records *Daniel* as an alias.
 
 **Never heard of again.** He has no part in the succession struggles of 2 Samuel 13–1 Kings 2: Adonijah, *born after
-Absalom*, claims the throne as though no elder brother were living (1 Kings 1:5–6, WEB checked). The text does not say
-whether Chileab had died.
+Absalom*, claims the throne as though no elder brother were living (1 Kings 1:5–6; see [[Adonijah Exalts Himself]]), and
+Solomon will call Adonijah *my elder brother* (2:22). The text does not say whether Chileab had died.
 
-Source: stored WEB 2 Samuel 3:3. WEB 1 Chronicles 3:1; 1 Kings 1:5–6 checked at bible-api.com (`translation=web`),
+Source: stored WEB 2 Samuel 3:3. Stored WEB 1 Kings 1:5–6; 2:22 (2026-12-10). WEB 1 Chronicles 3:1 checked at bible-api.com (`translation=web`),
 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Timeline / key events

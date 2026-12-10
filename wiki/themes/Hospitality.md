@@ -347,6 +347,15 @@ The return passes to [[Chimham]], and through David's last charge to *the sons o
 2:7, not yet ingested). See [[Barzillai and the Quarrel over the King]] and
 [[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]]. Source: stored WEB 2 Samuel 17:27–29; 19:31–39.
 
+### The called and the not called — 1 Kings 1:9–10
+
+Adonijah's feast is defined by its guest list. *He called all his brothers, the king's sons, and all the men of Judah,
+the king's servants; but he didn't call Nathan the prophet, and Benaiah, and the mighty men, and Solomon his brother*
+(1:9–10). The guests will be *haqqəruʾîm*, *the invited* (1:41, 49), as Absalom's two hundred were (2 Samuel 15:11). An
+invitation here is an act of politics: to be called is to be counted in a party, and to be left out is to be named as
+the other one. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9–10, 41, 49; 2 Samuel 15:11. Hebrew WLC,
+2026-12-10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -441,6 +450,7 @@ The return passes to [[Chimham]], and through David's last charge to *the sons o
   with bread and water.
 - [[Jael and Sisera]] — Judges 4:17–22; welcome, milk, and covering, and the guest killed in his sleep.
 - [[The Song of Deborah]] — Judges 5:24–26; milk and butter, then the blow; Jael blessed.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:9–10; *he called all his brothers … but he didn't call … Solomon his brother*.
 
 ## Related themes
 

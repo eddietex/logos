@@ -379,6 +379,18 @@ Hannah's *He brings low* (*mašpîl*, 1 Samuel 2:7) is the same verb. The Psalm 
 [[His King and His Anointed - Hannah's Song and David's]]. Source: stored WEB 2 Samuel 22:28; 1 Samuel 2:7. Psalm 18:27 at bible-api.com,
 2026-12-09.
 
+### *Adonijah … exalted himself* — 1 Kings 1:5
+
+*Then Adonijah the son of Haggith exalted himself, saying, "I will be king"* (1 Kings 1:5). *Mitnaśśēʾ*, the Hithpael
+participle of *nāśāʾ*, *to lift*: *lifting himself up*. In the WLC files checked the same participle (morphhb lemma 4984)
+is used once more, of Yahweh: *you are exalted as head above all* (1 Chronicles 29:11). Other Hithpael forms of the verb
+carry Korah's charge, *Why do you lift yourselves up above Yahweh's assembly?* (Numbers 16:3), and Agur's warning, *If you
+have done foolishly in lifting up yourself … put your hand over your mouth* (Proverbs 30:32). The narrator adds no
+verdict in 1:5; the claimant gives one himself later, *it was his from Yahweh* (2:15). See
+[[Adonijah Exalts Himself]] and [[Exalted as Head - Mitnasse in 1 Kings 1.5 and 1 Chronicles 29.11]]. Source: stored WEB
+1 Kings 1:5; 2:15; Numbers 16:3; Proverbs 30:32. WEB 1 Chronicles 29:11 checked at bible-api.com, 2026-12-10. Hebrew WLC,
+2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:28; *your eyes are on the haughty, that you may bring them down*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
@@ -485,6 +497,7 @@ Hannah's *He brings low* (*mašpîl*, 1 Samuel 2:7) is the same verb. The Psalm 
 - [[Offerings in the Land and Sins of Ignorance]] — Numbers 15:30; *with a high hand*
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:18–17:13; *zādôn*, presumption, as refusal of the verdict.
 - [[The Law for the King]] — Deuteronomy 17:14–20; *"that his heart not be lifted up above his brothers"* (20).
+- [[Adonijah Exalts Himself]] — 1 Kings 1:5; *exalted himself, saying, "I will be king"* (*mitnaśśēʾ*).
 
 ## Related themes
 

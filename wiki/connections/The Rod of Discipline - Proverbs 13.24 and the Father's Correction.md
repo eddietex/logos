@@ -155,3 +155,13 @@ Proverbs 3:12 grounds the father's reproof in love; 2 Samuel 7:14–15 sets it i
 withdrawn. Chronicles leaves the discipline clause out of its parallel (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
 [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:14–15;
 Proverbs 3:12; 13:24. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and `Prov`, 2026-12-01.
+
+### The father who never asked — 1 Kings 1:6
+
+Kings gives the narrative case of a father who did not correct. *His father had not displeased him at any time in saying,
+"Why have you done so?"* (1 Kings 1:6). *Displeased* is *ʿāṣaḇ*, *to pain*: David never pained Adonijah with a question.
+The sentence stands between the son's self-exaltation (1:5) and his handsome looks and birth order (1:6), and the
+narrator draws no lesson from it. The proverbs supply one — *a child left to himself causes shame to his mother*
+(Proverbs 29:15) — but the link is a reader's; Kings does not cite them. See [[Adonijah Exalts Himself]] and
+[[Not in His Ways - The Sons of Eli and the Sons of Samuel]]. Source: stored WEB 1 Kings 1:5–6; Proverbs 29:15. Hebrew
+WLC, file `1Kgs`, 2026-12-10.

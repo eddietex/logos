@@ -1,0 +1,136 @@
+---
+type: book
+testament: Old
+genre: Historical narrative — from David's old age and Solomon's accession, through the divided kingdom, to Ahaziah of Israel
+author: Anonymous; the book names no author. In the Hebrew Bible 1 and 2 Kings are one book. It cites its own sources by name — *the book of the acts of Solomon* (11:41), *the book of the chronicles of the kings of Israel* (14:19), and *of the kings of Judah* (14:29)
+canonical_order: 11
+tags: [book]
+status: in-progress
+---
+# 1 Kings
+
+## Overview
+
+1 Kings carries the story on from [[2 Samuel]] without a break in the narrative: 2 Samuel ended on David's altar at the
+threshing floor of Araunah (2 Samuel 24:25), and 1 Kings opens on the same king, *old and advanced in years* (1:1). In
+the Hebrew Bible 1 and 2 Kings are one book; the division is reported here, not argued. The book's own plan, as the
+pericope list below draws it, runs in four movements: the succession from David to Solomon (1–2); Solomon's reign, its
+wisdom, its temple, its wealth, and its turning (3–11); the kingdom torn in two under Rehoboam and Jeroboam, and the
+kings of both houses in turn (12–16); and the prophet Elijah against the house of Ahab (17–22). It names its sources as
+it goes — *the book of the acts of Solomon* (11:41), and *the book of the chronicles of the kings* of Israel and of
+Judah (14:19, 29) — and closes each reign with a formula of death and burial.
+
+[[Adonijah Exalts Himself]] (1:1–10) opens on a king who cannot get warm. *Now king David was old and advanced in years;
+and they covered him with clothes, but he couldn't keep warm* (1:1) — *zāqēn bāʾ bayyāmîm*, the words used of Abraham
+before he sends for a wife for Isaac (Genesis 24:1) and of Joshua before the land is divided and before his farewell
+(Joshua 13:1; 23:1–2); see [[Old and Advanced in Years - Abraham, Joshua, and David]]. His servants seek *a young virgin*
+*throughout all the borders of Israel* to *stand before the king, and cherish him*, and find [[Abishag]] *the
+Shunammite*, of [[Shunem]]; she is *very beautiful*, she *cherished the king, and served him; but the king didn't know
+her intimately* (1:2–4). Then [[Adonijah]] *the son of Haggith exalted himself, saying, "I will be king"* (1:5): he
+gives himself chariots, horsemen, and *fifty men to run before him*, Absalom's outfit word for word (2 Samuel 15:1), and
+the narrator adds three things about him — his father never *displeased him at any time in saying, "Why have you done
+so?"*; he was *a very handsome man*; and *he was born after Absalom* (1:6). [[Joab]] and [[Abiathar]] *followed Adonijah
+and helped him*; [[Zadok (son of Ahitub)]], [[Benaiah (son of Jehoiada)]], [[Nathan (prophet)]], [[Shimei (with Rei)]],
+[[Rei]], and *the mighty men who belonged to David* *were not with Adonijah* (1:7–8). He sacrifices *sheep, cattle, and
+fatlings by* [[The Stone of Zoheleth]], *which is beside* [[En Rogel]], and calls *all his brothers, the king's sons, and
+all the men of Judah, the king's servants*, but not Nathan, Benaiah, the mighty men, *and Solomon his brother* (1:9–10).
+Yahweh is not named in the ten verses. See
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]],
+[[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]],
+[[Exalted as Head - Mitnasse in 1 Kings 1.5 and 1 Chronicles 29.11]], and
+[[Not in His Ways - The Sons of Eli and the Sons of Samuel]].
+
+## Structure
+
+1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
+   settling of accounts with Adonijah, Abiathar, Joab, and Shimei.
+2. **Solomon's reign** (3–11) — the dream at Gibeon and the two mothers; the officials and the provisions; Hiram, the
+   temple, the palace, and the bronze work; the dedication; the second appearance; the queen of Sheba and the gold; the
+   wives, the adversaries, Ahijah's torn garment, and Solomon's death.
+3. **The kingdom divided** (12–16) — Rehoboam at Shechem; Jeroboam's calves; the man of God from Judah; the kings of
+   Judah and Israel from Rehoboam and Jeroboam to Ahab.
+4. **Elijah and the house of Ahab** (17–22) — the drought, the ravens, and the widow; Carmel; Horeb and Elisha's call;
+   the wars with Ben Hadad; Naboth's vineyard; Micaiah and Ahab's death; Jehoshaphat and Ahaziah.
+
+## Pericopes
+
+Ingestion queue. `- [x]` = ingested (links to its passage page), `- [ ]` = not yet. The first
+unchecked box is what `/ingest` picks up next. Unchecked boxes are provisional — edit, split,
+merge, or reorder them freely.
+
+- [x] [[Adonijah Exalts Himself]] — 1 Kings 1:1–10
+- [ ] Nathan and Bathsheba Before David — 1 Kings 1:11–31
+- [ ] Solomon Anointed at Gihon — 1 Kings 1:32–40
+- [ ] Adonijah Takes Hold of the Altar — 1 Kings 1:41–53
+- [ ] David's Charge to Solomon — 1 Kings 2:1–12
+- [ ] The Death of Adonijah — 1 Kings 2:13–25
+- [ ] Abiathar Banished and Joab Killed — 1 Kings 2:26–35
+- [ ] The Death of Shimei — 1 Kings 2:36–46
+- [ ] Solomon Asks for Wisdom — 1 Kings 3:1–15
+- [ ] Solomon Judges Between Two Mothers — 1 Kings 3:16–28
+- [ ] Solomon's Officials and Provisions — 1 Kings 4:1–28
+- [ ] Solomon's Wisdom — 1 Kings 4:29–34
+- [ ] Solomon's Treaty with Hiram — 1 Kings 5:1–18
+- [ ] The Building of the Temple — 1 Kings 6:1–38
+- [ ] Solomon's Palace — 1 Kings 7:1–12
+- [ ] Hiram's Bronze Work — 1 Kings 7:13–51
+- [ ] The Ark Brought into the Temple — 1 Kings 8:1–21
+- [ ] Solomon's Prayer of Dedication — 1 Kings 8:22–53
+- [ ] Solomon Blesses the Assembly — 1 Kings 8:54–66
+- [ ] Yahweh Appears to Solomon Again — 1 Kings 9:1–9
+- [ ] Solomon's Cities, Forced Labor, and Fleet — 1 Kings 9:10–28
+- [ ] The Queen of Sheba — 1 Kings 10:1–13
+- [ ] Solomon's Gold and Horses — 1 Kings 10:14–29
+- [ ] Solomon's Wives Turn His Heart — 1 Kings 11:1–13
+- [ ] Solomon's Adversaries — 1 Kings 11:14–25
+- [ ] Ahijah's Torn Garment — 1 Kings 11:26–40
+- [ ] The Death of Solomon — 1 Kings 11:41–43
+- [ ] The Kingdom Divided — 1 Kings 12:1–24
+- [ ] Jeroboam's Golden Calves — 1 Kings 12:25–33
+- [ ] The Man of God from Judah — 1 Kings 13:1–34
+- [ ] Ahijah's Word Against Jeroboam — 1 Kings 14:1–20
+- [ ] Rehoboam's Reign in Judah — 1 Kings 14:21–31
+- [ ] Abijam and Asa of Judah — 1 Kings 15:1–24
+- [ ] Nadab and Baasha of Israel — 1 Kings 15:25–16:7
+- [ ] Elah, Zimri, and Omri — 1 Kings 16:8–28
+- [ ] Ahab King over Israel — 1 Kings 16:29–34
+- [ ] Elijah Fed by Ravens — 1 Kings 17:1–7
+- [ ] The Widow of Zarephath — 1 Kings 17:8–24
+- [ ] Elijah and Obadiah — 1 Kings 18:1–19
+- [ ] Elijah on Mount Carmel — 1 Kings 18:20–40
+- [ ] The Drought Ends — 1 Kings 18:41–46
+- [ ] Elijah at Horeb — 1 Kings 19:1–18
+- [ ] The Call of Elisha — 1 Kings 19:19–21
+- [ ] Ahab's Wars with Ben Hadad — 1 Kings 20:1–34
+- [ ] A Prophet Condemns Ahab — 1 Kings 20:35–43
+- [ ] Naboth's Vineyard — 1 Kings 21:1–29
+- [ ] Micaiah Prophesies Against Ahab — 1 Kings 22:1–28
+- [ ] The Death of Ahab — 1 Kings 22:29–40
+- [ ] Jehoshaphat King of Judah — 1 Kings 22:41–50
+- [ ] Ahaziah King of Israel — 1 Kings 22:51–53
+
+Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbers 4:21–34 as 5:1–14 and 5:1–18 as
+5:15–32, and divides 22:43 in two, so that 22:44–54 in the Hebrew are 22:43b–53 in the WEB.
+
+## Key themes
+- [[Kingship and Empire]] — *I will be king* (1:5); a king who cannot keep warm, and a son who gives himself the king's
+  outfit (1:1, 5)
+- [[Birthright and the Firstborn]] — *he was born after Absalom* (1:6): the eldest living son claims the throne
+- [[Pride and Self-Exaltation]] — *Adonijah the son of Haggith exalted himself* (1:5)
+- [[Sacrifice and Offering]] — *Adonijah killed sheep, cattle, and fatlings by the stone of Zoheleth* (1:9)
+- [[Brotherhood]] — *all his brothers, the king's sons* called, and *Solomon his brother* not (1:9–10)
+- [[Hospitality]] — who is called to the feast and who is not (1:9–10)
+- [[Life and Death]] — *old and advanced in years … he couldn't keep warm* (1:1)
+
+## Key people
+- [[David]] — old, cold, and unaware (1:1–4)
+- [[Abishag]] — *the Shunammite*, who cherishes and serves the king (1:3–4)
+- [[Adonijah]] — *exalted himself, saying, "I will be king"* (1:5–10)
+- [[Joab]] and [[Abiathar]] — follow Adonijah (1:7)
+- [[Zadok (son of Ahitub)]], [[Benaiah (son of Jehoiada)]], [[Nathan (prophet)]], [[Shimei (with Rei)]], [[Rei]], and
+  [[The Thirty]] — *not with Adonijah* (1:8)
+- [[Solomon]] — *his brother*, not called (1:10)
+
+## Key places
+- [[Shunem]] — Abishag's town (1:3)
+- [[The Stone of Zoheleth]] and [[En Rogel]] — Adonijah's sacrifice and feast (1:9)

@@ -1168,6 +1168,15 @@ will not drink what cost others their risk. The roll of the Thirty begins with A
 and ends with Uriah (23:39), dead at Rabbah on David's order (11:17); the dead are listed with the living. See
 [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 2:23; 11:17; 23:17, 24, 39.
 
+### *He couldn't keep warm* — 1 Kings 1:1–4
+
+*Now king David was old and advanced in years; and they covered him with clothes, but he couldn't keep warm* (1 Kings
+1:1). The phrase *zāqēn bāʾ bayyāmîm* is used of Abraham and of Joshua at the start of their last business (Genesis 24:1;
+Joshua 13:1; 23:1–2); see [[Old and Advanced in Years - Abraham, Joshua, and David]]. The remedy is a young woman to
+*lie in your bosom, that my lord the king may keep warm* (1:2); the king *didn't know her* (1:4). The body that the
+servants cannot warm is the first sign in Kings that a reign is ending. See [[Adonijah Exalts Himself]]. Source: stored
+WEB 1 Kings 1:1–4; Genesis 24:1; Joshua 13:1; 23:1–2. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1685,6 +1694,7 @@ and ends with Uriah (23:39), dead at Rabbah on David's order (11:17); the dead a
 - [[Samson Against the Philistines at Lehi]] — Judges 15:18–19; *shall I die of thirst*; *his spirit came again, and he revived*.
 - [[The Birth of Obed]] — Ruth 4:15; *a restorer of life* (*mēšîḇ nep̄eš*) for the woman Yahweh *brought home again empty*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; Saul, his sons, his armor bearer, and his men die *that same day together*.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:1–4; *old and advanced in years … he couldn't keep warm*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

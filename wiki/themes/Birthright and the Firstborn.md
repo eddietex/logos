@@ -208,6 +208,15 @@ Chileab, is not mentioned again in Samuel after 3:3. With the heir dead and the 
 Tamar as the reason (13:32). See [[Absalom Kills Amnon]] and [[Sons Born to David in Hebron]]. Source: stored WEB
 2 Samuel 3:2–5; 13:28–39; 15:10; WEB 1 Kings 1:5–6 checked at bible-api.com, 2026-12-09.
 
+### *Born after Absalom* — 1 Kings 1:5–6
+
+Adonijah's claim rests on his birth, and the narrator states it without calling it a right: *he was born after
+Absalom* (1:6). Of the six sons born at Hebron (2 Samuel 3:2–5), the first and third are dead (13:28–29; 18:14–15) and
+the second, Chileab, is not mentioned after 3:3; Adonijah, the fourth, is the eldest the narrative still knows, and he
+will say *the kingdom was mine* (1 Kings 2:15), and Solomon *he is my elder brother* (2:22). No law of succession is
+cited, and the next scene will turn on an oath, not an order of birth (1:13, 17, 30). See [[Adonijah Exalts Himself]].
+Source: stored WEB 1 Kings 1:5–6, 13, 17, 30; 2:15, 22; 2 Samuel 3:2–5; 13:28–29; 18:14–15.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -375,6 +384,7 @@ Tamar as the reason (13:32). See [[Absalom Kills Amnon]] and [[Sons Born to Davi
 - [[Tithes for Feasting and Provision]] — Deuteronomy 14:22–29; the firstborn eaten by the household, against Numbers 18:18's assignment to Aaron.
 - [[Consecrate the Firstborn of the Herd and Flock]] — Deuteronomy 15:19–23; the firstling unworked and unshorn, eaten by the household; the defective one eaten at home.
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:15–17; the double portion, *"the beginning of his strength"*, and *"the right of the firstborn"*.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:5–6; *he was born after Absalom*; the eldest living son claims the throne.
 
 ## Related themes
 

@@ -1309,6 +1309,22 @@ threshing floor rather than take it as a gift, *I will not offer burnt offerings
 [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]], and
 [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Old and advanced in years* — 1 Kings 1:1–10
+
+1 Kings opens on David *old and advanced in years*, *zāqēn bāʾ bayyāmîm*, the words used of Abraham before he sends for
+Isaac's wife (Genesis 24:1) and of Joshua before the land is divided and before his farewell (Joshua 13:1; 23:1–2); see
+[[Old and Advanced in Years - Abraham, Joshua, and David]]. *They covered him with clothes, but he couldn't keep warm*
+(1:1). His servants seek a young virgin through all Israel and bring him [[Abishag]] the Shunammite, who *cherished the
+king, and served him; but the king didn't know her intimately* (1:2–4) — the king who once *sent messengers, and took*
+the woman he saw from his roof (2 Samuel 11:4). Meanwhile his son [[Adonijah]] exalts himself and says *I will be king*
+(1:5). The narrator's comment is about David as much as the son: *His father had not displeased him at any time in
+saying, "Why have you done so?"* (1:6) — *ʿāṣaḇ*, the verb of *The king grieves for his son* over Absalom (2 Samuel
+19:2). His court divides, Joab and Abiathar to Adonijah, Zadok, Benaiah, Nathan, and *the mighty men who belonged to
+David* not (1:7–8), and David is not said to know it; Nathan will tell Bathsheba *David our lord doesn't know it* (1:11).
+See [[Adonijah Exalts Himself]] and [[Not in His Ways - The Sons of Eli and the Sons of Samuel]]. Source: stored WEB
+1 Kings 1:1–11; Genesis 24:1; Joshua 13:1; 23:1–2; 2 Samuel 11:4; 19:2. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1482,6 +1498,8 @@ threshing floor rather than take it as a gift, *I will not offer burnt offerings
   Hittite* — 2 Samuel 23:8–39, [[David's Mighty Men]].
 - Orders the census; his heart strikes him; confesses; chooses Yahweh's hand; pleads for *these sheep*; buys Araunah's
   threshing floor for fifty shekels and builds an altar; the plague is stopped — 2 Samuel 24:1–25, [[David's Census and the Threshing Floor]].
+- *Old and advanced in years*, cannot keep warm; Abishag brought to him; his son Adonijah, never rebuked, exalts
+  himself — 1 Kings 1:1–10, [[Adonijah Exalts Himself]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1626,6 +1644,8 @@ threshing floor rather than take it as a gift, *I will not offer burnt offerings
   drink*; *poured it out to Yahweh*; sets Benaiah over his guard.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:1–25; *Go, count Israel and Judah*; *David's heart struck him*; *Let us fall now into Yahweh's
   hand*; *these sheep, what have they done?*; *which cost me nothing*.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:1–10; *old and advanced in years*; *the king didn't know her*; *His father had
+  not displeased him at any time*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)
@@ -1705,6 +1725,8 @@ threshing floor rather than take it as a gift, *I will not offer burnt offerings
 - [[Barzillai (the Gileadite)]] — who sustained him at Mahanaim and would not be sustained in return (2 Samuel 17:27–29;
   19:31–39)
 - [[Chimham]] — taken over the Jordan in Barzillai's place (19:37–40)
+- [[Abishag]] — *the Shunammite*, who cherishes and serves him in his old age (1 Kings 1:3–4)
+- [[Shimei (with Rei)]] and [[Rei]] — named among those *not with Adonijah* (1 Kings 1:8)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise; borders, tribute, and a court

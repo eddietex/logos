@@ -115,7 +115,7 @@ Source: stored WEB 1 Samuel 9:2; 20:8; 2 Samuel 13:23; 14:25–33; 15:1; 18:18. 
 
 *After this*, the king's kiss, he gives himself *a chariot and horses … and fifty men to run before him* (15:1), the
 outfit Samuel said a king would take (1 Samuel 8:11) and the one his younger brother [[Adonijah]] will copy word for word
-(1 Kings 1:5, WEB checked). He rises early and stands by the road to the gate; to every man with a suit he says *your
+(1 Kings 1:5; see [[Adonijah Exalts Himself]]). He rises early and stands by the road to the gate; to every man with a suit he says *your
 matters are good and right; but there is no man deputized by the king to hear you*, and *Oh that I were made judge in the
 land … and I would do him justice!* (15:2–4), the question once put to Moses, *Who made you a prince and a judge over
 us?* (Exodus 2:14), turned into a request. He raises and kisses every man who bows, *so Absalom stole the hearts of the
@@ -230,6 +230,16 @@ After his death the tribes say of him *Absalom, whom we anointed over us, is dea
 text says he was anointed; the conspiracy reported only the trumpet and *Absalom is king in Hebron* (15:10). See [[Shimei and Mephibosheth Meet the King]].
 Source: stored WEB 2 Samuel 15:10; 19:9–10.
 
+### *Born after Absalom* — 1 Kings 1:5–6
+
+Dead before 1 Kings opens, Absalom is named in its sixth verse. His brother [[Adonijah]] gives himself *chariots and
+horsemen, and fifty men to run before him* (1:5), Absalom's outfit in Absalom's words (2 Samuel 15:1), and the narrator
+introduces Adonijah through him: *he was also a very handsome man; and he was born after Absalom* (1:6). The verb of
+David's never having *displeased* Adonijah, *ʿāṣaḇ*, is the one used of David's grief for Absalom, *The king grieves for
+his son* (2 Samuel 19:2). See [[Adonijah Exalts Himself]] and
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Kings 1:5–6;
+2 Samuel 15:1; 19:2. Hebrew WLC, 2026-12-10.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -259,8 +269,10 @@ Source: stored WEB 2 Samuel 15:10; 19:9–10.
   2 Samuel 18:19–19:8, [[David Mourns for Absalom]].
 - Remembered by the tribes, *Absalom, whom we anointed over us, is dead in battle* — 2 Samuel 19:10, [[Shimei and Mephibosheth Meet the King]].
 - Remembered by David, *more harm than Absalom did* — 2 Samuel 20:6, [[Sheba's Revolt]].
+- Named as the brother Adonijah was *born after*, and whose outfit he repeats — 1 Kings 1:5–6, [[Adonijah Exalts Himself]].
 
 ## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:5–6; not present; *he was born after Absalom*.
 - [[Sheba's Revolt]] — 2 Samuel 20:6; not present; *Sheba the son of Bichri will do us more harm than Absalom did*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9–10; not present; *Absalom, whom we anointed over us, is dead in battle*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:20, 29–33; 19:1–6; *the king's son is dead*; *Is it well with the young

@@ -78,19 +78,24 @@ list: Jashobeam, Dodai the Ahohite, Benaiah son of Jehoiada, Asahel, Shamhuth th
 Pelonite, Sibbecai, Abiezer the Anathothite, Maharai the Netophathite, Benaiah the Pirathonite, and Heldai the
 Netophathite. Whether *Shamhuth* is a Shammah of 23:25 or 33, and *Heldai* the *Heleb* of 23:29, is not stated.
 
-**Later.** *The mighty men who belonged to David* are not with Adonijah (1 Kings 1:8, 10, WEB checked).
+**Not with Adonijah — 1 Kings 1:8, 10.** *The mighty men who belonged to David* (*haggibbôrîm ʾăšer lədāwiḏ*) *were not
+with Adonijah* (1:8), and Adonijah *didn't call* them to his feast (1:10). The phrase recalls the heading of the list,
+*the names of the mighty men whom David had* (2 Samuel 23:8). [[Benaiah (son of Jehoiada)]], named beside them in both
+verses, is one of them (23:20–23); [[Joab]], who followed Adonijah (1:7), is named in the list three times and never
+listed. See [[Adonijah Exalts Himself]].
 
 See [[David's Mighty Men]], [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]], and [[David's Men]].
-Source: stored WEB 2 Samuel 2:23; 11:17; 20:26; 21:18–19; 23:8–39. 1 Chronicles 11:10–47; 27:1–15; 1 Kings 1:8, 10
+Source: stored WEB 2 Samuel 2:23; 11:17; 20:26; 21:18–19; 23:8–39. Stored WEB 1 Kings 1:7–10 (2026-12-10). 1 Chronicles 11:10–47; 27:1–15
 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - The roll of the Thirty, from Asahel to Uriah — 2 Samuel 23:24–39, [[David's Mighty Men]]
 - The same list, extended, at the start of David's reign — 1 Chronicles 11:26–47 *(not yet ingested)*
-- *The mighty men who belonged to David* stand apart from Adonijah — 1 Kings 1:8, 10 *(not yet ingested)*
+- *The mighty men who belonged to David* stand apart from Adonijah — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:24–39; *Asahel the brother of Joab was one of the thirty*; *thirty-seven in all*.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *the mighty men who belonged to David*; not with Adonijah, and not called.
 
 ## Related people
 - [[David]] — *the mighty men whom David had* (23:8)

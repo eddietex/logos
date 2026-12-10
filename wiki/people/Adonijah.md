@@ -14,11 +14,9 @@ tags: [person]
 (2 Samuel 3:4; 1 Kings 1:5, 11; 2:13; 1 Chronicles 3:2, WLC). The name is usually read *Yahweh is my lord* (recalled, not
 checked). See [[Sons Born to David in Hebron]].
 
-**Ahead (not yet ingested).** In David's old age *Adonijah the son of Haggith exalted himself, saying, "I will be
-king"*; the narrator adds that *his father had not displeased him at any time … and he was born after Absalom* (1 Kings
-1:5–6, WEB checked; not stored). Solomon is made king instead; Adonijah later says *the kingdom was mine … However the
-kingdom is turned around, and has become my brother's; for it was his from Yahweh* (2:15), and Solomon, calling him *my
-elder brother* (2:22), has him killed (WEB checked; not stored).
+**Ahead (not yet ingested).** Solomon is made king instead (1 Kings 1:11–53); Adonijah later says *the kingdom was mine
+… However the kingdom is turned around, and has become my brother's; for it was his from Yahweh* (2:15), and Solomon,
+calling him *my elder brother* (2:22), has him killed (stored WEB).
 
 **Absalom's outfit.** The words of 1 Kings 1:5, *chariots and horsemen, and fifty men to run before him*, repeat what
 Absalom gave himself before his revolt (2 Samuel 15:1); the sacrifice, the invited guests, and the acclamation *mālaḵ*,
@@ -30,21 +28,53 @@ Absalom gave himself before his revolt (2 Samuel 15:1); the sacrifice, the invit
 Source: stored WEB 2 Samuel 3:4. WEB 1 Kings 1:5–6; 2:15, 22; 1 Chronicles 3:2 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *I will be king* — 1 Kings 1:5–10
+
+When [[David]] is *old and advanced in years*, *Adonijah the son of Haggith exalted himself, saying, "I will be king"*
+(1:5). *Exalted himself* is the participle *mitnaśśēʾ*, an action under way; the morphhb lemma for this form occurs in
+the WLC files checked only here and in David's blessing of Yahweh, *you are exalted as head above all* (1 Chronicles
+29:11); see [[Exalted as Head - Mitnasse in 1 Kings 1.5 and 1 Chronicles 29.11]]. He gives himself *chariots and
+horsemen, and fifty men to run before him*, Absalom's outfit (2 Samuel 15:1).
+
+The narrator then says three things about him (1:6). *His father had not displeased him at any time in saying, "Why have
+you done so?"* — *ʿăṣāḇô*, *pained him*, the verb of *The king grieves for his son* after Absalom's death (2 Samuel
+19:2); see [[Not in His Ways - The Sons of Eli and the Sons of Samuel]]. *He was also a very handsome man* (*ṭôḇ-tōʾar
+məʾōḏ*), *also* as Absalom was (14:25). And *he was born after Absalom*: with Amnon and Absalom dead and Chileab not
+mentioned since 2 Samuel 3:3, he is the eldest son the narrative still knows, and he will say *the kingdom was mine*
+(2:15).
+
+[[Joab]] and [[Abiathar]] *followed Adonijah and helped him*; [[Zadok (son of Ahitub)]], [[Benaiah (son of Jehoiada)]],
+[[Nathan (prophet)]], [[Shimei (with Rei)]], [[Rei]], and the mighty men *were not with Adonijah* (1:7–8). He sacrifices
+*sheep, cattle, and fatlings by the stone of Zoheleth, which is beside En Rogel*, and calls *all his brothers, the
+king's sons, and all the men of Judah*, but not Nathan, Benaiah, the mighty men, *and Solomon his brother* (1:9–10). The
+guest list names the other party before anyone has formed it. See [[Adonijah Exalts Himself]] and
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Kings 1:1–10;
+2:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Born at Hebron, David's fourth son, of Haggith — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
-- Claims the throne; set aside for Solomon — 1 Kings 1 *(not yet ingested)*.
+- *Exalted himself, saying, "I will be king"*; the outfit, the faction, the sacrifice, and the guest list — 1 Kings
+  1:5–10, [[Adonijah Exalts Himself]].
+- Set aside for Solomon; takes hold of the horns of the altar — 1 Kings 1:11–53 *(not yet ingested)*.
 - Killed at Solomon's order — 1 Kings 2:13–25 *(not yet ingested)*.
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; *the fourth, Adonijah the son of Haggith*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1; not present; Absalom's outfit is the one Adonijah repeats (1 Kings 1:5).
+- [[Adonijah Exalts Himself]] — 1 Kings 1:5–10; *exalted himself, saying, "I will be king"*; *born after Absalom*; the feast by the stone of Zoheleth.
 
 ## Related people
 - [[David]] — his father
 - [[Haggith]] — his mother
 - [[Absalom]] — the brother he was *born after* (1 Kings 1:6)
 - [[Amnon]], [[Chileab]], [[Shephatiah (son of David)]], [[Ithream]] — his half-brothers born at Hebron
+- [[Joab]] and [[Abiathar]] — who *followed Adonijah and helped him* (1 Kings 1:7)
+- [[Solomon]] — *his brother*, the one brother not called (1:10)
+- [[Abishag]] — whom he will ask for as wife (2:17)
 
 ## Themes associated
 - [[Kingship and Empire]]
 - [[Birthright and the Firstborn]]
+- [[Pride and Self-Exaltation]]
+- [[Sacrifice and Offering]]
+- [[Brotherhood]]

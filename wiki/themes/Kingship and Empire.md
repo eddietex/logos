@@ -1247,6 +1247,15 @@ The last act of David's reign in 2 Samuel is a count of his kingdom's fighting m
 five hundred thousand in Judah (24:9). The king's heart strikes him for it (24:10), and the shepherd of 5:2 ends the
 book asking that the punishment fall on him rather than on *these sheep* (24:17). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I will be king* — 1 Kings 1:1–10
+
+1 Kings opens on the question 2 Samuel never answered: who will sit on David's throne. The king is *old and advanced in
+years* and cannot keep warm (1:1), and his son [[Adonijah]] *exalted himself, saying, "I will be king"* (*ʾănî ʾemlōḵ*,
+1:5), and gives himself the king's outfit, *chariots and horsemen, and fifty men to run before him* — what Samuel said a
+king would take from Israel's sons (1 Samuel 8:11). The court divides office by office (1:7–8). Nothing in the ten
+verses names Yahweh, or says the throne is anyone's to give. See [[Adonijah Exalts Himself]] and
+[[Exalted as Head - Mitnasse in 1 Kings 1.5 and 1 Chronicles 29.11]]. Source: stored WEB 1 Kings 1:1–10; 1 Samuel 8:11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1556,6 +1565,7 @@ book asking that the punishment fall on him rather than on *these sheep* (24:17)
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the first king dies in battle, his head and armor taken as trophies.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1–7; the men of Judah anoint David king over *the house of Judah* at Hebron.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2–9, 17; the count of the kingdom; *these sheep*.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:1–10; *I will be king*; chariots, horsemen, and fifty runners; the court divided.
 
 ## Related themes
 

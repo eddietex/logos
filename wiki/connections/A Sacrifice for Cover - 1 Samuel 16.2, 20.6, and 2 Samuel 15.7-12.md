@@ -16,7 +16,7 @@ tags: [connection]
   to Bethlehem his city; for it is the yearly sacrifice there for all the family.*
 - [[Absalom's Conspiracy]] — **2 Samuel 15:7–12** — *Please let me go and pay my vow, which I have vowed to Yahweh, in
   Hebron*; *while he was offering the sacrifices. The conspiracy was strong.*
-- **1 Kings 1:9** *(not yet ingested; WEB checked)* — *Adonijah killed sheep, cattle, and fatlings by the stone of
+- [[Adonijah Exalts Himself]] — **1 Kings 1:9** — *Adonijah killed sheep, cattle, and fatlings by the stone of
   Zoheleth, which is beside En Rogel; and he called all his brothers, the king's sons, and all the men of Judah.*
 
 ## Analysis
@@ -45,6 +45,13 @@ does not say. Absalom's vow is his own, reported only in his own words (15:8).
 would have killed him for it. Absalom's sacrifice at Hebron makes Absalom king in secret, under David. The form is the
 same; the difference is who sent the man to sacrifice.
 
+**The one with no stated reason — 1 Kings 1:9.** Adonijah's is the only sacrifice in the table with no reason given to
+anyone. He asks no leave, as Absalom did (*Go in peace*, 2 Samuel 15:9), and the narrator does not say that David was
+told; Nathan will say *David our lord doesn't know it* (1:11). The sacrifice is not a cover for leaving the king's
+presence, because the king is not watching. The narrator also does not say it was offered to Yahweh: *wayyizbaḥ* is the
+verb of sacrifice and of the slaughter that makes a feast, and Yahweh is not named in 1:1–10. What the feast hides is
+less the act than the guest list (1:9–10). See [[Adonijah Exalts Himself]].
+
 ## Significance
 
 - **The narratives do not condemn the form.** The same cover serves Yahweh's purpose at Bethlehem and a son's revolt at
@@ -55,5 +62,5 @@ same; the difference is who sent the man to sacrifice.
 See [[Sacrifice and Offering]], [[Deception]], [[Kingship and Empire]], and
 [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]].
 
-Sources: stored WEB Exodus 3:18; 5:3, 17; 1 Samuel 9:13, 22; 16:2, 5; 20:6, 29; 2 Samuel 15:7–12. WEB 1 Kings 1:9 checked
-at bible-api.com (`translation=web`), 2026-12-09.
+Sources: stored WEB Exodus 3:18; 5:3, 17; 1 Samuel 9:13, 22; 16:2, 5; 20:6, 29; 2 Samuel 15:7–12; 1 Kings 1:1–11
+(stored 2026-12-10).

@@ -13,7 +13,7 @@ tags: [connection]
 - [[Absalom's Conspiracy]] — **2 Samuel 15:1, 7–12** — *Absalom prepared a chariot and horses for himself, and fifty men
   to run before him*; the vow at Hebron; *Absalom is king in Hebron!*; *two hundred men … who were invited*; *while he
   was offering the sacrifices*.
-- **1 Kings 1:5–11, 41, 49** *(not yet ingested; WEB checked)* — *Adonijah the son of Haggith exalted himself, saying, "I
+- [[Adonijah Exalts Himself]] — **1 Kings 1:5–10**; and **1 Kings 1:11, 41, 49** *(stored WEB; not yet ingested)* — *Adonijah the son of Haggith exalted himself, saying, "I
   will be king." Then he prepared him chariots and horsemen, and fifty men to run before him. … he was also a very
   handsome man; and he was born after Absalom*; the sacrifice by the stone of Zoheleth; *Haven't you heard that Adonijah
   the son of Haggith reigns?*; *all the guests of Adonijah were afraid, and rose up, and each man went his way.*
@@ -53,6 +53,14 @@ Absalom's revolt is a war; Adonijah's is over by the end of a meal.
 yēhûʾ*, 2 Kings 9:13, WEB checked). Three times a man not appointed by the reigning king is hailed with *mālaḵ* and
 the horn; only Jehu's holds, and he had been anointed by a prophet (9:6).
 
+**Now ingested — 1 Kings 1:5–10.** The first half of the table is now on a passage page, and the stored text confirms
+what was checked before: the outfit word for word (1:5), the beauty with *also* (1:6), the sacrifice (1:9), and the
+guests *called* (*wayyiqrāʾ*, 1:9), with the participle *haqqəruʾîm* still ahead (1:41, 49). Two details the earlier
+table did not carry: the narrator sets David's silence beside the outfit — *His father had not displeased him at any time
+in saying, "Why have you done so?"* (1:6) — where of Absalom the text says only that David kissed him and sent him *in
+peace* (2 Samuel 14:33; 15:9); and Adonijah's guest list names the men left out (1:10), where Absalom's two hundred are
+described only as men who *didn't know anything* (15:11). See [[Adonijah Exalts Himself]].
+
 ## Significance
 
 - **Kings reads its first succession through Samuel's last revolt.** The narrator of 1 Kings 1 gives Adonijah
@@ -64,7 +72,7 @@ the horn; only Jehu's holds, and he had been anointed by a prophet (9:6).
 See [[Absalom]], [[Adonijah]], [[Kingship and Empire]], and
 [[Trumpet and Ram's Horn - Two Instruments, One English Word]].
 
-Sources: stored WEB 1 Samuel 8:11; 2 Samuel 3:3–4; 14:25, 33; 15:1, 7–12. WEB 1 Kings 1:5–6, 9, 11, 34, 39, 41, 49;
-2 Kings 9:13 checked at bible-api.com (`translation=web`), 2026-12-09; 1 Kings 1:7 and 2 Kings 9:6 recalled, not checked.
+Sources: stored WEB 1 Samuel 8:11; 2 Samuel 3:3–4; 14:25, 33; 15:1, 7–12. Stored WEB 1 Kings 1:5–11, 34, 39, 41, 49 (stored
+2026-12-10). WEB 2 Kings 9:13 checked at bible-api.com (`translation=web`), 2026-12-09; 2 Kings 9:6 recalled, not checked.
 Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`, `Prov`,
 `Eccl`, `Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those files only.

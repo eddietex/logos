@@ -39,6 +39,12 @@ Amnon desired.
 9:2), and David as *ruddy, with a handsome face (yəp̄ēh ʿênayim)* (16:12), in the scene where Yahweh tells Samuel *man
 looks at the outward appearance, but Yahweh looks at the heart* (16:7).
 
+**Two more at the start of Kings — 1 Kings 1:4, 6.** Neither uses *yəp̄ēh marʾeh*, but both continue the family's habit
+of describing how people look. [[Abishag]] is *very beautiful* (*yāp̄â ʿaḏ-məʾōḏ*, 1:4), sought *throughout all the borders
+of Israel* for the king (1:3), and the king *didn't know her*; the looking comes later, when Adonijah asks for her (2:17).
+[[Adonijah]] is *also a very handsome man* (*ṭôḇ-tōʾar məʾōḏ*, 1:6) — *also* pointing back to Absalom (2 Samuel 14:25) —
+and in the WLC files checked *ṭôḇ* and *tōʾar* stand together as one phrase only there. See [[Adonijah Exalts Himself]].
+
 ## Significance
 
 The phrase does not carry blame; Joseph and David are its subjects. It marks a person as someone others will look at,
@@ -46,5 +52,5 @@ and the stories that use it follow what the looking does. See [[Seeing and Being
 [[Tamar (daughter of Absalom)]], [[Tamar (daughter of David)]], [[Sarah]], [[Rachel]], [[Joseph]], and [[David]].
 
 Sources: stored WEB Genesis 12:11–15; 29:17–25; 39:6–7; 41:2, 4; 1 Samuel 9:2; 16:7, 12; 17:42; 2 Samuel 13:1;
-14:25, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover the files listed on
+14:25, 27; 1 Kings 1:3–6; 2:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover the files listed on
 [[Absalom Returns to the King]].

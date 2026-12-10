@@ -33131,3 +33131,82 @@ bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (
 through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`,
 `Mic`, `Nah`, and `Zeph`; occurrence claims cover those files only. Next: with no book `in-progress` and every book in
 the `## Priority` list complete, the next run opens [[1 Kings]] in canonical order.
+
+## [2026-12-10] ingest | 1 Kings 1.1-10 — Adonijah Exalts Himself
+
+Unattended run (`/ingest auto`). With 2 Samuel complete, every book in the `## Priority` list complete, and no book
+`in-progress`, this run opens [[1 Kings]] in canonical order: `raw/bible/1 Kings.md` fetched (22 chapters), the book page
+created with a 50-pericope plan, and the book marked `in-progress` (1 / 50). The first pericope: *Now king David was old
+and advanced in years; and they covered him with clothes, but he couldn't keep warm*; Abishag the Shunammite sought
+*throughout all the borders of Israel*, *she cherished the king, and served him; but the king didn't know her
+intimately*; *Adonijah the son of Haggith exalted himself, saying, "I will be king"*, with chariots, horsemen, and fifty
+runners; *His father had not displeased him at any time in saying, "Why have you done so?"*; *a very handsome man … born
+after Absalom*; Joab and Abiathar follow him, while Zadok, Benaiah, Nathan, Shimei, Rei, and the mighty men do not; the
+sacrifice *by the stone of Zoheleth, which is beside En Rogel*, and the guest list that leaves out *Solomon his
+brother*. New passage [[Adonijah Exalts Himself]]; new book page [[1 Kings]]; new people [[Abishag]], [[Rei]], and
+[[Shimei (with Rei)]]; new place [[The Stone of Zoheleth]]; new connections
+[[Old and Advanced in Years - Abraham, Joshua, and David]] (verbal parallel) and
+[[Exalted as Head - Mitnasse in 1 Kings 1.5 and 1 Chronicles 29.11]] (word study). Revised: people [[Adonijah]] (new
+section; *Ahead* trimmed; timeline split), [[David]], [[Haggith]], [[Absalom]], [[Joab]], [[Zeruiah]], [[Abiathar]],
+[[Zadok (son of Ahitub)]], [[Benaiah (son of Jehoiada)]], [[Nathan (prophet)]] (new section; *What is still ahead*
+source corrected from *recalled* to stored), [[Solomon]], [[Judah]], [[The Thirty]] (the *Later* note replaced by a
+section), [[Shimei (son of Gera)]] (pointer to the new page), and [[Chileab]] (sources now stored); places [[Shunem]]
+(the *not yet ingested* Abishag note replaced by a section) and [[En Rogel]] (new section); themes
+[[Kingship and Empire]], [[Pride and Self-Exaltation]], [[Birthright and the Firstborn]], [[Life and Death]],
+[[Sacrifice and Offering]], [[Hospitality]], and [[Brotherhood]]; connections
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]] (*now ingested* section),
+[[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]] (new paragraph on the one sacrifice with no stated
+reason), [[Not in His Ways - The Sons of Eli and the Sons of Samuel]] (a third old father, with a three-column table),
+[[The Rod of Discipline - Proverbs 13.24 and the Father's Correction]] (new section),
+[[Beautiful to Look At - Genesis 12.11, 29.17, 39.6, 1 Samuel 17.42, and 2 Samuel 14.27]] (new paragraph), and
+[[Lying with the Father's Concubine - A Claim on the Succession]] (passage link for 1 Kings 1:1–4). Indexes:
+[[books/index|Books]] (1 Kings `in-progress`, 1 / 50), three new people rows and fifteen revised, one new place row
+and two revised, seven theme rows, two new connection rows and six revised, and [[index|Wiki Index]] counts (15 / 66
+started, 14 complete; 577 passages, 507 people, 667 places, 88 themes, 1152 connections).
+
+Judgment calls: the pericope plan for 1 Kings is new and entirely provisional — 50 units, with chapter 1 drawn as four
+(1:1–10, 11–31, 32–40, 41–53), chapter 2 as four, the temple dedication of chapter 8 as three, and Elijah's cycle split
+at the natural scene changes (17:1–7, 8–24; 18:1–19, 20–40, 41–46; 19:1–18, 19–21). The plan uses WEB numbering; the WLC
+numbers 4:21–34 as 5:1–14 and 5:1–18 as 5:15–32, and splits 22:43, which the book page records. Boundary 1:1–10: the
+cold king and the self-made one, ending on the guest list, with Nathan's *Then Nathan spoke to Bathsheba* (1:11)
+beginning the answer. Title from the verb of 1:5; checked against every passage title in the wiki and against every
+planned 1 Kings title, with no collision. The Shimei of 1:8 gets his own page, [[Shimei (with Rei)]], qualified by the
+man he appears with, because the text does not identify him with [[Shimei (son of Gera)]] or with Shimei the son of Ela
+(4:18); [[Rei]] gets a page under the bare name, since the name occurs only here. [[Abishag]] is filed without a
+qualifier (no collision), and is kept apart from the Shulammite of the Song, an association recorded as recalled and not
+adopted. *The mighty men who belonged to David* are kept on [[The Thirty]] rather than given a new group page;
+*the king's sons* get no group page; *the men of Judah* are on [[Judah]]. [[The Stone of Zoheleth]] is filed under S,
+ignoring *The*, like [[The Stone Ezel]]. Yahweh is not named in 1:1–10, so [[God]] is not revised. The new connection
+*Exalted as Head* is filed as a word study and marked a reader's connection: Kings and Chronicles share a rare form, and
+neither text points to the other. *Old and Advanced in Years* is filed as a verbal parallel. No new connection for
+*sōḵeneṯ* (Isaiah 22:15), *ḥêq* with *šāḵaḇ* (2 Samuel 12:3), *mərîʾ* (2 Samuel 6:13), or Esther 2:2–4; all are recorded
+on the passage page only.
+
+Contradictions between pages: none found. Tensions in the text, recorded and left open: the oath that Solomon *shall
+reign after me* (1:13) has not been narrated before; the text does not say whether David knew of Adonijah's outfit or
+feast; whether Chileab was alive is not said; Abishag's status (attendant, concubine, or wife) is not stated, and 2:17,
+22 read the request for her as a claim to the throne. One forward marker corrected: [[Nathan (prophet)]] had marked
+1 Kings 1:11–45 *recalled, not checked*; the text is now stored.
+
+Lexical claims checked in the WLC: *zāqēn bāʾ bayyāmîm* in the singular only Genesis 24:1, Joshua 13:1, 23:1, 2 (first
+person), and 1 Kings 1:1 (plural Genesis 18:11; Jesse with *ʾănāšîm*, 1 Samuel 17:12); *sōḵeneṯ* only 1 Kings 1:2, 4;
+*ḥêq* with *šāḵaḇ* only 2 Samuel 12:3, 1 Kings 1:2, 3:20, 17:19, Micah 7:5; morphhb lemma 4984 (*mitnaśśēʾ*) only 1 Kings
+1:5 and 1 Chronicles 29:11; *waḥămiššîm ʾîš rāṣîm ləp̄ānāyw* only 2 Samuel 15:1 and 1 Kings 1:5; *ʿāṣaḇ* of David only
+2 Samuel 19:2 (WLC 19:3) and 1 Kings 1:6; *maddûaʿ kāḵâ ʿāśîṯā* only 1 Kings 1:6; *ṭôḇ* and *tōʾar* in one verse only
+1 Samuel 25:3 (two phrases) and 1 Kings 1:6; *mərîʾ* in Samuel–Kings only 2 Samuel 6:13 and 1 Kings 1:9, 19, 25;
+*zōḥeleṯ* only 1 Kings 1:9; *rēʿî* as a name only 1 Kings 1:8. Corrected while drafting: Benaiah, Nathan, the mighty men,
+and Solomon as *the four who make Solomon king* — the mighty men are not in 1:32–38, which has Zadok and the Cherethites
+and Pelethites; *the poison of crawling things of the dust* replaced with the WEB's *the venom of vipers that glide in
+the dust* (Deuteronomy 32:24), Elihu's *I was afraid* with the WEB's *Therefore I held back* (Job 32:6), and *her who
+lies in your bosom* with *the woman lying in your embrace* (Micah 7:5); Abiathar *went up the Mount of Olives road* with
+David corrected to *went up* as the people left the city (2 Samuel 15:24); 2 Samuel 8:17 removed from the verses naming
+Zadok and Abiathar together (it names *Ahimelech the son of Abiathar*); 1 Chronicles 29:22 checked rather than recalled.
+
+Sources: 1 Kings 1:1–10 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches for
+chapter 1. Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Numbers, Deuteronomy, Joshua, 1 and
+2 Samuel, Job, Proverbs, Song of Solomon, 1 Kings). Esther 2:2–4; 1 Chronicles 3:1–5; 29:10–13, 22; 2 Chronicles 32:23;
+Isaiah 22:15; Ezekiel 17:14; and Micah 7:5, 17 checked at bible-api.com (`translation=web`), 2026-12-10; not stored.
+Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`,
+`Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover those
+files only. Recalled, not checked: *the serpent's stone*; the identifications of Shimei with Shimei the son of Ela and of
+Rei with Hushai; the Abishag–Shulammite association. Next: [[1 Kings]], *Nathan and Bathsheba Before David* (1:11–31).

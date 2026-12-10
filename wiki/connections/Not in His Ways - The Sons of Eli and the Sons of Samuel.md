@@ -15,6 +15,8 @@ tags: [connection]
 - [[Israel Asks for a King]] — 1 Samuel 8:1–5 — *When Samuel was old, he made his sons judges over Israel …
   His sons didn't walk in his ways, but turned away after dishonest gain, took bribes, and perverted
   justice* (8:1, 3).
+- [[Adonijah Exalts Himself]] — 1 Kings 1:1, 6 — *Now king David was old and advanced in years*; *His father had not
+  displeased him at any time in saying, "Why have you done so?"*
 - [[Samuel's Farewell Address]] — 1 Samuel 12:2–5 *(stored WEB; now ingested)* — *I am old and gray-headed. Behold, my sons are with you.*
 
 ## Analysis
@@ -54,6 +56,24 @@ is *kōp̄er*, not *šōḥaḏ* (WLC).
 **The succession that fails.** Both times, the hereditary succession of a sanctuary or a judgeship breaks,
 and something new comes from outside it. After Eli, Yahweh calls a boy from Ramah who is not of his house;
 after Samuel, the people ask for a king. The pattern is reported, not offered as the book's thesis.
+
+**A third old father — 1 Kings 1:1–6.** Kings opens on the same frame a third time: the father old, *zāqēn bāʾ
+bayyāmîm* (1:1, WLC), and a son acting while he lies there. Of Adonijah the narrator says *His father had not displeased
+him at any time in saying, "Why have you done so?"* (1:6). *ʿĀṣaḇ*, *pain, grieve*, is the verb of David's grief over
+Absalom, *The king grieves for his son* (2 Samuel 19:2); the full question, *maddûaʿ kāḵâ ʿāśîṯā*, occurs only here in the
+WLC files checked. Eli rebuked his sons and was judged because *he didn't restrain them* (1 Samuel 2:23–25; 3:13); David
+is not said to have rebuked Adonijah at all. When David heard what Amnon had done, *he was very angry* (2 Samuel 13:21),
+and the text records nothing more. The narrator of Kings does not judge David here, and does not say why he was silent.
+What follows is the same as before: the son of an old ruler takes for himself what was not given (1:5), and the office
+passes outside the line the son assumed. See [[Adonijah Exalts Himself]] and
+[[The Rod of Discipline - Proverbs 13.24 and the Father's Correction]]. Source: stored WEB 1 Kings 1:1–6; 1 Samuel
+2:23–25; 3:13; 2 Samuel 13:21; 19:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+| | **Eli** | **Samuel** | **David** |
+|---|---|---|---|
+| The father | *very old* (2:22) | *old* (8:1) | *old and advanced in years* (1 Kings 1:1) |
+| The sons | Hophni and Phinehas | Joel and Abijah | Adonijah (and before him Amnon and Absalom) |
+| The father's word | rebukes, does not restrain (2:23–25; 3:13) | none recorded | *had not displeased him … "Why have you done so?"* (1:6) |
 
 ## Significance
 

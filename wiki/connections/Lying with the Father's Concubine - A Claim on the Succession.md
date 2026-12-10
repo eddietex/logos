@@ -24,7 +24,9 @@ tags: [connection]
   all Israel."*
 - [[Nathan's Parable]] — **2 Samuel 12:11–12** — Nathan's oracle, which that roof fulfils: *"I will take your wives before
   your eyes, and give them to your neighbour … before all Israel, and before the sun."*
-- **1 Kings 2:13–25** — **Adonijah** asks for Abishag, and Solomon reads the request as a coup: *"Ask
+- [[Adonijah Exalts Himself]] — **1 Kings 1:1–4** — [[Abishag]] brought to the aged David: *she cherished the king, and
+  served him; but the king didn't know her intimately.*
+- **1 Kings 2:13–25** *(stored WEB; not yet ingested)* — **Adonijah** asks for Abishag, and Solomon reads the request as a coup: *"Ask
   for him the kingdom also"*, and has him killed the same day.
 - **Leviticus 18:8; 20:11; Deuteronomy 22:30; 27:20** — the law's treatment of the same act, in a
   different register entirely.

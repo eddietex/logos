@@ -562,6 +562,14 @@ sisters (17:25), and David had brought Amasa over with *Aren't you my bone and m
 *Joab and Abishai his brother pursued Sheba* (20:10). Kinship is named twice in two verses, once as a cover for a killing.
 See [[Sheba's Revolt]] and [[Amasa]]. Source: stored WEB 2 Samuel 17:25; 19:13; 20:9–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *All his brothers … and Solomon his brother* — 1 Kings 1:9–10
+
+Adonijah *called all his brothers, the king's sons*, *but he didn't call … Solomon his brother* (1:9–10). *Brother* is
+used twice in two verses, once for all the sons and once for the one left out. Of David's sons, Amnon was killed by
+Absalom's servants (2 Samuel 13:28–29), and now the eldest living son leaves out a younger one; the next chapter ends
+the line, *he is my elder brother* (1 Kings 2:22), with Adonijah's death (2:25). See [[Adonijah Exalts Himself]]. Source:
+stored WEB 1 Kings 1:9–10; 2:22, 25; 2 Samuel 13:28–29.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -717,6 +725,7 @@ See [[Sheba's Revolt]] and [[Amasa]]. Source: stored WEB 2 Samuel 17:25; 19:13; 
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:19–20; no interest from a brother.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:3–10; *"your brother"* not degraded, and the brother who will not build his brother's house.
 - [[Judah Goes Up First]] — Judges 1:3; Judah calls Simeon *his brother* into an alliance of lots.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:9–10; *all his brothers, the king's sons*, and *Solomon his brother*, not called.
 
 ## Related themes
 

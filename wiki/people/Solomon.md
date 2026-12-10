@@ -278,6 +278,15 @@ it as the measure of his fall: *he was beloved of his God … Nevertheless forei
 Source: stored WEB 2 Samuel 12:24–25; Deuteronomy 33:12. WEB 1 Chronicles 22:9 and Nehemiah 13:26 checked at
 bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Solomon his brother*, not called — 1 Kings 1:10
+
+Solomon's first appearance in 1 Kings is as the last name on a list of people left out. Adonijah calls *all his
+brothers, the king's sons, and all the men of Judah*, *but he didn't call Nathan the prophet, and Benaiah, and the
+mighty men, and Solomon his brother* (1:9–10). He is the one brother not called, and the only one named. The narrator
+does not yet say why he is left out; the reader of 2 Samuel knows that *Yahweh loved him* and that Nathan named him
+*Jedidiah* (2 Samuel 12:24–25), and the oath that he *shall reign after me* first appears in Nathan's counsel (1:13).
+See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9–13; 2 Samuel 12:24–25.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -285,6 +294,7 @@ bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphh
 - 2 Samuel 7:12–15 — promised, unnamed, as David's offspring who will build the house and be Yahweh's son. [[Yahweh's Covenant with David]]
 - 2 Samuel 12:24–25 — born to David and Bathsheba after the first son's death; *Yahweh loved him*; named Jedidiah
   through Nathan. [[The Death of Bathsheba's Child]]
+- 1 Kings 1:10 — *Solomon his brother*, the one brother Adonijah does not call. [[Adonijah Exalts Himself]]
 - Song of Solomon 1:1 — named in the heading; literary attribution, not a dated event. [[Love Better Than Wine]]
 - Song of Solomon 1:5 — *"Solomon's curtains"* as a comparison for the woman's beauty. [[Dark and Lovely]]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
@@ -358,6 +368,7 @@ bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphh
 - [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]
 
 - [[Our Sister and My Own Vineyard]] — Song of Solomon 8:8–12.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:10; *Solomon his brother*, not called.
 
 ## Related people
 

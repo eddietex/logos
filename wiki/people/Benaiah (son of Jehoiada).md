@@ -57,13 +57,23 @@ WEB checked). *Benaiah the Pirathonite* (23:30) is another man. See [[David's Mi
 1 Samuel 17:34–51; 22:14; 2 Samuel 8:18; 20:23; 23:20–23, 30. 1 Chronicles 11:22–25; 27:5–6 checked at bible-api.com,
 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Not with Adonijah*, and not called — 1 Kings 1:8, 10
+
+*Benaiah the son of Jehoiada* is second in the list of those *not with Adonijah* (1:8) and second in the list of those
+Adonijah *didn't call* (1:10). The commander of David's guard stands on the other side from the commander of his army,
+[[Joab]], who *followed Adonijah* (1:7); the two have been named side by side in both lists of David's officers (2 Samuel
+8:16–18; 20:23). He is not said to be one of *the mighty men* in 1:8, but 2 Samuel lists him among them (23:20–23). See
+[[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:7–10; 2 Samuel 8:16–18; 20:23; 23:20–23.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
 - His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23, [[David's Mighty Men]]
+- *Not with Adonijah*, and not called to his feast — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
 - Commander of Solomon's army in Joab's place — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
 - [[David's Mighty Men]] — 2 Samuel 23:20–23; the two of Moab, the lion in the pit, the Egyptian killed with his own
   spear; *David set him over his guard*.
 - [[Sheba's Revolt]] — 2 Samuel 20:23; *over the Cherethites and over the Pelethites* (written *hakkārî*, read *hakkərēṯî*).
@@ -74,6 +84,7 @@ WEB checked). *Benaiah the Pirathonite* (23:30) is another man. See [[David's Mi
 - [[Joab]] — the commander of the army in the same list, whom he will replace and kill (1 Kings 2:34–35)
 - [[David]] — his king
 - [[Solomon]] — whom he serves
+- [[Adonijah]] — who does not call him (1 Kings 1:10)
 
 ## Themes associated
 - [[War]]

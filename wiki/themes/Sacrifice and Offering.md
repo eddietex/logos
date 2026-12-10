@@ -1042,6 +1042,15 @@ and the yokes of the oxen for the wood* (24:22). David refuses: *I will not offe
 cost me nothing* (*ḥinnām*, 24:24). He buys floor and oxen, builds the only altar he is said to build, and offers *burnt
 offerings and peace offerings* (24:25). See [[David's Census and the Threshing Floor]] and [[For the Full Price - Machpelah and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Adonijah killed sheep, cattle, and fatlings* — 1 Kings 1:9
+
+*Adonijah killed sheep, cattle, and fatlings by the stone of Zoheleth* (1:9). *Wayyizbaḥ* is the verb of sacrifice and of
+the slaughter that makes a feast; the narrator does not say whether this was an offering to Yahweh, and Yahweh is not
+named. *Fatlings* (*mərîʾ*) in Samuel–Kings are otherwise only David's *ox and a fattened calf* at the ark's procession
+(2 Samuel 6:13) and the two reports of this feast (1:19, 25). Absalom's conspiracy grew strong *while he was offering the
+sacrifices* (2 Samuel 15:12); see [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]] and
+[[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9, 19, 25; 2 Samuel 6:13; 15:12. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1331,6 +1340,7 @@ offerings and peace offerings* (24:25). See [[David's Census and the Threshing F
 - [[The Announcement of Samson's Birth]] — Judges 13:15–23; the meal refused, the burnt offering given to Yahweh, the angel ascending in its flame.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:9–12; the king's burnt offering, *to entreat the favor of Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:22–25; *burnt offerings … which cost me nothing*; the altar on the threshing floor.
+- [[Adonijah Exalts Himself]] — 1 Kings 1:9; *sheep, cattle, and fatlings by the stone of Zoheleth*.
 
 ## Related themes
 

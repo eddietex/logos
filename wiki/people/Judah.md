@@ -7,6 +7,13 @@ tags: [person]
 
 ## Overview
 
+### *All the men of Judah, the king's servants* — 1 Kings 1:9
+
+Adonijah *called all his brothers, the king's sons, and all the men of Judah, the king's servants* (1:9) to his
+sacrifice by the stone of Zoheleth. The men of Judah anointed David first, at Hebron (2 Samuel 2:4), where Adonijah was
+born (3:4) and where Absalom's revolt began (15:10); the guests are David's own tribe, and *the king's servants*. The text
+does not say how many came. See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:9; 2 Samuel 2:4; 3:4; 15:10.
+
 ### *Over all Israel and Judah* — 2 Samuel 5:5
 
 The summary of David's reign names Judah twice: *In Hebron he reigned over Judah seven years and six months; and in
@@ -552,6 +559,7 @@ whether Judah was slow to come. See [[Sheba's Revolt]] and
 
 ## Appears in
 
+- [[Adonijah Exalts Himself]] — 1 Kings 1:9; *all the men of Judah, the king's servants*, called to Adonijah's feast.
 - [[Sheba's Revolt]] — 2 Samuel 20:2, 4–5; *the men of Judah joined with their king*; *Call me the men of Judah together*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:40–43; *all the people of Judah brought the king over*;
   *the king is a close relative to us*; *the words of the men of Judah were fiercer*.

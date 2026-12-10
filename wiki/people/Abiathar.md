@@ -96,6 +96,17 @@ Ahimelech the son of Abiathar* (8:17). After 20:25 comes *Ira the Jairite was ch
 same word. See [[Sheba's Revolt]] and
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Abiathar the priest* follows Adonijah — 1 Kings 1:7
+
+*He conferred with Joab the son of Zeruiah, and with Abiathar the priest; and they followed Adonijah and helped him*
+(1:7). The priest who escaped from Nob to David (1 Samuel 22:20–23) and who *went up* as the people left the city in
+Absalom's revolt, and carried the ark back with Zadok (2 Samuel 15:24, 29) now stands with David's son against Zadok, who *was not with Adonijah* (1:8). The
+two priests named together through David's later reign (2 Samuel 15:29, 35; 17:15; 19:11; 20:25) divide here for the first
+time. His son Jonathan, who waited with Zadok's son at En Rogel to carry word to David (17:17), will bring Adonijah the
+news of Solomon's anointing (1:42). The text gives no reason for his choice. See [[Adonijah Exalts Himself]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Kings 1:7–8, 42;
+1 Samuel 22:20–23; 2 Samuel 15:24, 29, 35; 17:15, 17; 19:11; 20:25.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -111,8 +122,10 @@ same word. See [[Sheba's Revolt]] and
 - Removed from the priesthood by Solomon, *that he might fulfill Yahweh's word … concerning the house of Eli* —
   1 Kings 2:26–27 *(not yet ingested)*
 - Priest with Zadok in the second list of David's officers — 2 Samuel 20:25, [[Sheba's Revolt]]
+- Follows Adonijah and helps him, apart from Zadok — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 
 ## Appears in
+- [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Abiathar the priest*; *they followed Adonijah and helped him*.
 - [[Sheba's Revolt]] — 2 Samuel 20:25; *Zadok and Abiathar were priests*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:11; *King David sent to Zadok and to Abiathar the priests*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:15–17; *Hushai said to Zadok and to Abiathar the priests*.
@@ -134,6 +147,7 @@ same word. See [[Sheba's Revolt]] and
   name (left open)
 - [[Ahimelech (son of Abiathar)]] — his son by 2 Samuel 8:17, or his father under an inverted reading
 - [[Zadok (son of Ahitub)]] — the priest beside him (20:25), who replaces him (1 Kings 2:35)
+- [[Adonijah]] — whom he follows (1 Kings 1:7)
 
 ## Themes associated
 - [[Priesthood]] — the surviving priest of Eli's line, and the ephod with David
