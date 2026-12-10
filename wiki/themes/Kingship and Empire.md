@@ -1349,6 +1349,18 @@ the same; its ground has changed from the settlement of chapter 2 to *the wisdom
 [[Solomon Judges Between Two Mothers]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source: stored WEB 1 Kings 1:50;
 3:16–28. Hebrew WLC, 2026-12-10.
 
+### *Solomon ruled over all the kingdoms* — 1 Kings 4:1–28
+
+The kingdom as an administration: ministers (4:2–6), twelve officers over twelve districts provisioning the court a
+month each (4:7–19), tribute from *all the kingdoms from the River to the land of the Philistines, and to the border of
+Egypt* (4:21), and *dominion* (*rāḏâ*, the verb of Genesis 1:26, 28) *over all the kings on this side the River* (4:24).
+Rule is not annexation: the kingdoms keep their kings and pay. Samuel's *way of the king* — sons for his chariots,
+tithes for his officers (1 Samuel 8:11–17) — is not cited, and the list fulfils much of it; the wiki records the
+correspondence and does not say the narrator draws it. *Forty thousand stalls of horses* (4:26) stand beside
+Deuteronomy's *he shall not multiply horses to himself* (17:16), without comment. See [[Solomon's Twelve Officers]]. See
+[[Solomon's Officials and Provisions]]. Source: stored WEB Genesis 1:26, 28; Deuteronomy 17:16; 1 Samuel 8:11–17;
+1 Kings 4:1–28. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1673,6 +1685,8 @@ the same; its ground has changed from the settlement of chapter 2 to *the wisdom
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1–14; the alliance with Pharaoh; *you have made your servant king*; *not … any
   among the kings like you*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; the king hears the case of two prostitutes; *they feared the king*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28; ministers, districts, tribute, *dominion … from Tiphsah even
+  to Gaza*.
 
 ## Related themes
 

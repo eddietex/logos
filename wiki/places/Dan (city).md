@@ -90,6 +90,15 @@ See [[The Death of Moses]]. Source: stored WEB Deuteronomy 34:1–12.
 itself the northern station is *Dan Jaan* (24:6), which may be Dan or a place near it; the wiki keeps it on its own page.
 See [[David's Census and the Threshing Floor]], [[Dan Jaan]], and [[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *From Dan even to Beersheba* — 1 Kings 4:25
+
+*Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan even to Beersheba, all the
+days of Solomon* (4:25; WLC 5:5). The formula that measured Israel assembled for war, Samuel's fame, Abner's oath,
+Hushai's counsel, and David's census here measures peace, for the only time. See
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]] and
+[[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. Source: stored
+WEB 1 Kings 4:25.
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 15; *from Dan even to Beersheba*, the count and the dead.
 
@@ -101,6 +110,7 @@ See [[David's Census and the Threshing Floor]], [[Dan Jaan]], and [[From Dan Eve
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48; Leshem captured and renamed (47).
 - [[The Death of Moses]] — Deuteronomy 34:1–12; The northern limit of the view (1).
 - [[The Rescue of Lot and Melchizedek]] — Genesis 14:14; the limit of the pursuit
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
 
 ## Related places
 
@@ -115,3 +125,4 @@ See [[David's Census and the Threshing Floor]], [[Dan Jaan]], and [[From Dan Eve
   [[The Rescue of Lot and Melchizedek]]
 - Captured and renamed by the tribe of Dan — Judges 18:27–29
 - Jeroboam sets a golden calf there — 1 Kings 12:29–30
+- The length of the land at peace under Solomon — 1 Kings 4:25

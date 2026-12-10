@@ -1015,6 +1015,16 @@ the end of Eli's house, *that he might fulfill Yahweh's word, which he spoke con
 leaves it. Whether Zadok is the *faithful priest* of 1 Samuel 2:35 is not said. See [[Abiathar Banished and Joab Killed]]
 and [[A Sure House - The Faithful Priest and the House of David]]. Source: stored WEB 1 Samuel 2:27–36; 1 Kings 2:26–27, 35.
 
+### *Azariah the son of Zadok, the priest*; *Zadok and Abiathar* — 1 Kings 4:2, 4–5
+
+Solomon's list of princes opens with a priest's son, *Azariah the son of Zadok, the priest* (4:2), and lists *Zadok and
+Abiathar* as *priests* (4:4) after 2:26–27 and 35 removed Abiathar — recorded, not resolved. *Zabud the son of Nathan*
+is *kōhēn*, *the king's friend* (4:5), the third list in which the word is used of a man outside Levi (2 Samuel 8:18;
+20:26). See [[Azariah (son of Zadok)]], [[Abiathar]], [[Zabud]], and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. See
+[[Solomon's Officials and Provisions]]. Source: stored WEB 2 Samuel 8:18; 20:26; 1 Kings 2:26–27, 35; 4:2–5. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1266,6 +1276,8 @@ and [[A Sure House - The Faithful Priest and the House of David]]. Source: store
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:39; Zadok anoints Solomon with the horn of oil *from the Tent*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–27, 35; Abiathar thrust out; *Zadok the priest in the place of
   Abiathar*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:2, 4–5; Azariah *the priest*; *Zadok and Abiathar*; Zabud the
+  *kōhēn*.
 
 ## Related themes
 

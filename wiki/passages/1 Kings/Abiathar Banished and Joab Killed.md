@@ -153,7 +153,7 @@ priest in the place of Abiathar* — *taḥtāyw* and *taḥaṯ ʾeḇyāṯār
 four men of 1:7–8 have changed places: the two who followed Adonijah are gone, and the two who *were not with Adonijah*
 hold their offices. Chronicles says the assembly *anointed … Zadok to be priest* when Solomon was made king (1 Chronicles
 29:22, WEB checked). **Recorded, not resolved:** Solomon's list of officials a chapter later still reads *Zadok and
-Abiathar were priests* (1 Kings 4:4, stored WEB; not yet ingested). Whether the list is older than 2:35, keeps an honorary
+Abiathar were priests* (1 Kings 4:4, [[Solomon's Officials and Provisions]]). Whether the list is older than 2:35, keeps an honorary
 title, or reflects another source is not said; see
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]].
 
@@ -264,8 +264,8 @@ part with Adonijah; he gives Joab five words. Shimei, the third name in David's 
 - [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]
 - [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]
 - [[The Death of Shimei]] (1 Kings 2:36–46) — the pericope after; Shimei, and *wayyip̄gaʿ-bô wayyāmōṯ* again
-- 1 Kings 4:4; 11:39 *(not yet ingested; stored WEB)* — *Zadok and Abiathar were priests*; *I will
-  afflict the offspring of David*
+- [[Solomon's Officials and Provisions]] (1 Kings 4:4) — *Zadok and Abiathar were priests*
+- 1 Kings 11:39 *(not yet ingested; stored WEB)* — *I will afflict the offspring of David*
 - Jeremiah 1:1; 32:7–9; Psalm 132:1, 8; 1 Chronicles 6:60; 15:11–12; 16:39; 29:22; 2 Chronicles 1:3; 33:20; 36:21;
   2 Kings 21:18; Ezekiel 16:52; Habakkuk 1:13; Ezra 8:21; Daniel 10:12 *(not yet ingested; WEB checked)*
 
@@ -284,7 +284,8 @@ part with Adonijah; he gives Joab five words. Shimei, the third name in David's 
   [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]], whose earlier sentence *Benaiah is
   never shown hesitating* is revised.
 - **Jeremiah and Abiathar.** The descent is an inference from Anathoth and the priesthood; neither book states it.
-- **1 Kings 4:4.** *Zadok and Abiathar were priests* after 2:35; left open for the ingest of 4:1–28.
+- **1 Kings 4:4.** *Zadok and Abiathar were priests* after 2:35; left open for the ingest of 4:1–28, and left open
+  there too — three readings recorded on [[Solomon's Officials and Provisions]].
 - **Correction carried into earlier pages.** The clause *wayyip̄gaʿ-bô wayyāmōṯ*, *he fell on him, so that he died*, is in
   the WLC at 2:25 and 2:46 only; 2:34 reads *wayyip̄gaʿ-bô wayəmiṯēhû*, *fell on him, and killed him*, as the WEB has it.
   Earlier pages that gave the clause at 2:25, 34, and 46 are corrected in this pass.

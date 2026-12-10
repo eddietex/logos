@@ -23,11 +23,19 @@ the identifications as possibilities: the identification with Shimei the son of 
 See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:8, 10; 2:8–9; 4:18. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-10.
 
+### *Shimei the son of Ela, in Benjamin* — 1 Kings 4:18
+
+The eleventh of [[Solomon's Twelve Officers]] is *Shimei the son of Ela*, over Benjamin. Whether he is the Shimei who
+stood with Solomon against Adonijah (1:8), the text does not say; the father's name at least separates him from
+[[Shimei (son of Gera)]], who died at 2:46. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 1:8;
+2:46; 4:18.
+
 ## Timeline / key events
 - *Not with Adonijah* — 1 Kings 1:8, [[Adonijah Exalts Himself]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8; *Shimei, Rei, and the mighty men*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:18; *Shimei the son of Ela*; not identified with him.
 
 ## Related people
 - [[Rei]] — named beside him (1:8)

@@ -50,11 +50,19 @@ name renewed by a later Jair of the same clan. The wiki records them side by sid
 
 Source: stored WEB Numbers 32.
 
+### *The towns of Jair* — 1 Kings 4:13
+
+Ben Geber's district includes *the towns of Jair the son of Manasseh, which are in Gilead* (*ḥawwōṯ yāʾîr*, 4:13),
+beside *the region of Argob*; see [[Solomon's Twelve Officers]]. The wiki records that Kings, like Joshua 13:30, sets
+the towns of Jair and the sixty cities of Argob side by side, and does not decide whether they are one group or two.
+Source: stored WEB Joshua 13:30; 1 Kings 4:13.
+
 ## Appears in
 - [[Tola and Jair]] — Judges 10:4; thirty cities of Jair the Gileadite's sons.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Eastern Inheritance and the Charge to Joshua]] — Deuteronomy 3:12–22.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *the towns of Jair*, in Ben Geber's district.
 
 ## Related places
 - [[Gilead]] — where Numbers 32 and Judges 10 place it.
@@ -65,4 +73,5 @@ Source: stored WEB Numbers 32.
 ## Events here
 - Taken and named by Jair (41). See [[Reuben, Gad, and the Land Beyond the Jordan]].
 - Held by the thirty sons of Jair the Gileadite, *to this day* (Judges 10:4). See [[Tola and Jair]].
+- In Solomon's sixth provisioning district — 1 Kings 4:13
 

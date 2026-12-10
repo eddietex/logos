@@ -21,9 +21,17 @@ gentilic is commonly taken to point here (recalled, not checked), and the wiki l
 Source: stored WEB Judges 7:12, 22; 1 Samuel 18:19; 1 Kings 19:16 checked at bible-api.com (WEB); Hebrew WLC
 (OpenScriptures morphhb), 2026-11-15.
 
+### Baana's district — 1 Kings 4:12
+
+Baana the son of Ahilud's district, the fifth of the twelve: *Taanach and Megiddo, and all Beth Shean which is beside
+Zarethan, beneath Jezreel, from Beth Shean to Abel Meholah, as far as beyond Jokmeam* (4:12); see
+[[Solomon's Twelve Officers]]. *From Beth Shean to Abel Meholah*: the district runs down the Jordan valley to Abel
+Meholah, the limit of Gideon's pursuit (Judges 7:22). Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 1 Kings 4:12.
+
 ## Appears in
 - [[The Sword of Yahweh and of Gideon]] — Judges 7:22.
 - [[David Marries Michal]] — 1 Samuel 18:19; *Adriel the Meholathite* (gentilic only; recalled link).
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
 
 ## Related places
 - [[Tabbath]] — *by Tabbath*.
@@ -33,3 +41,4 @@ Source: stored WEB Judges 7:12, 22; 1 Samuel 18:19; 1 Kings 19:16 checked at bib
 ## Events here
 - The border of Abel Meholah, a limit of Midian's flight — Judges 7:22, [[The Sword of Yahweh and of Gideon]]
 - Home, as commonly understood, of Adriel the Meholathite, Merab's husband — 1 Samuel 18:19, [[David Marries Michal]]
+- In Solomon's fifth provisioning district — 1 Kings 4:12

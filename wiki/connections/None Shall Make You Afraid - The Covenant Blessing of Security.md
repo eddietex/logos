@@ -86,3 +86,14 @@ Source: stored WEB Leviticus 26; MAM (Sefaria) Leviticus 26:6, Job 11:18–19, E
   Luke 12:32).
 - Within Job, it frames a reversal: the man promised that *"many shall court your favor"* (11:19) in
   the same verse is the man whose prayer the friends will need at 42:8.
+
+### *Lived safely … under his vine* — 1 Kings 4:25
+
+Micah 4:4's *every man under his vine and under his fig tree; and no one will make them afraid* has a historical
+precedent the page did not list: *Judah and Israel lived safely, every man under his vine and under his fig tree, from
+Dan even to Beersheba, all the days of Solomon* (1 Kings 4:25; WLC 5:5). Kings has Leviticus 26:5's *lāḇeṭaḥ*, *safely*,
+and not 26:6's *wəʾên maḥărîḏ*; Micah has both. The vine-and-fig formula is word for word only in these two verses. See
+[[Solomon's Officials and Provisions]] and
+[[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. Source: stored
+WEB Leviticus 26:5–6; 1 Kings 4:25. WEB Micah 4:4 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

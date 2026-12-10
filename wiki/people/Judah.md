@@ -513,6 +513,15 @@ the men of Judah together within three days* (20:4); Amasa, sent to call them, i
 whether Judah was slow to come. See [[Sheba's Revolt]] and
 [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Judah and Israel* — 1 Kings 4:20, 25
+
+Judah is not among the districts of [[Solomon's Twelve Officers]]. The list names Ephraim, Naphtali, Asher, Issachar,
+Benjamin, and Gilead, and no district lies in Judah's allotment; 4:19 ends *and one officer who was in the land*, which
+may mean an officer over Judah apart from the twelve, or may mean Geber was alone over Gilead — **not decided**. The
+next verse sets the two names side by side, *Judah and Israel were numerous as the sand which is by the sea* (4:20), and
+again *Judah and Israel lived safely, every man under his vine and under his fig tree* (4:25). The kingdom is one, and
+its two names are already two. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 4:7–20, 25.
+
 ## Timeline / key events
 
 - Born to [[Leah]], her fourth son; *"this time will I praise Yahweh"* — Genesis 29:35,
@@ -676,6 +685,7 @@ whether Judah was slow to come. See [[Sheba's Revolt]] and
 - [[Boaz Redeems at the Gate]] — Ruth 4:12; *whom Tamar bore to Judah*, in the blessing at Bethlehem's gate.
 - [[The Generations of Perez]] — Ruth 4:18–22; the line of his son Perez to David.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:8; *the men of Judah thirty thousand*, counted apart from *the children of Israel*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:20, 25; *Judah and Israel*; no district of the twelve in Judah.
 
 ## Related people
 

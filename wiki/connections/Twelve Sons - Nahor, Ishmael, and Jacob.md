@@ -48,7 +48,7 @@ Genesis never says. What can be observed is what the number does:
   explicitly *"twelve princes, according to their nations"*, by *"their villages, and by their
   encampments"* (25:16). Jacob's become tribes with territories.
 - **Twelve divides a year and a circuit.** Later Israel organises itself in twelves for exactly this
-  reason — Solomon's twelve district officers, one per month (1 Kings 4:7) — and the amphictyonic
+  reason — Solomon's twelve district officers, one per month (1 Kings 4:7; [[Solomon's Twelve Officers]]) — and the amphictyonic
   parallel (a league of tribes taking monthly turns at a shared sanctuary) has been proposed for the
   patriarchal twelves too. **It is a proposal about how such lists work and not a statement about
   what Genesis intends.**

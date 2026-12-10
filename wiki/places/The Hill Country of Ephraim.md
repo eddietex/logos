@@ -119,6 +119,12 @@ Judges 19:1 lives *on the farther side of the hill country of Ephraim*, and Elka
 Ephraim* (1 Samuel 1:1) — and the text does not reconcile the two descriptions. See [[Sheba's Revolt]]. Source: stored
 WEB Judges 19:1; 1 Samuel 1:1; 2 Samuel 20:1, 21. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Ben Hur, in the hill country of Ephraim* — 1 Kings 4:8
+
+The first of [[Solomon's Twelve Officers]]' districts (4:8), and the first named. *Ephraim* is not a tribal name here
+but a region, *har ʾep̄rāyim*; the district list uses tribes where a tribe serves and regions where it does not. Source:
+stored WEB 1 Kings 4:8.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:21; Sheba *a man of the hill country of Ephraim*, by Joab's account.
@@ -139,6 +145,7 @@ WEB Judges 19:1; 1 Samuel 1:1; 2 Samuel 20:1, 21. Hebrew WLC (OpenScriptures mor
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:8; Ben Hur's district.
 
 ## Related places
 
@@ -157,3 +164,4 @@ WEB Judges 19:1; 1 Samuel 1:1; 2 Samuel 20:1, 21. Hebrew WLC (OpenScriptures mor
 - The geography of the request in [[The Children of Joseph Ask for More]]; no battle is narrated.
 - Tola of Issachar lives and is buried at Shamir (Judges 10:1–2).
 - Named as Sheba's home by Joab — 2 Samuel 20:21, [[Sheba's Revolt]].
+- Solomon's first provisioning district — 1 Kings 4:8

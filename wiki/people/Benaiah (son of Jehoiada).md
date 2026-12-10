@@ -127,6 +127,14 @@ Shimei is not at an altar. Of the three men Solomon has killed, Benaiah killed a
 [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings 2:25, 34,
 37, 42, 46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Over the army* — 1 Kings 4:4
+
+*Ûḇənāyāhû ḇen-yəhôyāḏāʿ ʿal-haṣṣāḇāʾ* — in Solomon's list of princes he holds the post Joab held in both of David's
+lists (2 Samuel 8:16; 20:23), given him at 2:35. The captain of the guard is now the commander of the army; the
+Cherethites and Pelethites are not named. See [[Solomon's Officials and Provisions]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 8:16–18; 20:23; 1 Kings 2:35; 4:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
@@ -141,6 +149,7 @@ Shimei is not at an altar. Of the three men Solomon has killed, Benaiah killed a
 - Sent against Joab at the altar; *Thus says the king, "Come out!"*; returns for word, then kills him; set over the
   army in his place — 1 Kings 2:29–35, [[Abiathar Banished and Joab Killed]]
 - Commanded against Shimei; *he went out, and fell on him, so that he died* — 1 Kings 2:46, [[The Death of Shimei]]
+- Listed over the army among Solomon's princes — 1 Kings 4:4, [[Solomon's Officials and Provisions]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
@@ -157,6 +166,7 @@ Shimei is not at an altar. Of the three men Solomon has killed, Benaiah killed a
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:29–35; *Go, fall on him*; *Thus says the king, "Come out!"*;
   *fell on him, and killed him*; *in his place over the army*.
 - [[The Death of Shimei]] — 1 Kings 2:46; *he went out, and fell on him, so that he died*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:4; *Benaiah the son of Jehoiada was over the army*.
 
 ## Related people
 - [[The Cherethites]] and [[The Pelethites]] — the guard he commands

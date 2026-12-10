@@ -34,6 +34,7 @@ tags: [connection]
   can't be counted because there are so many."* — [[Wrestling at the Jabbok]]
 - **Numbers 23:10** — *"Who can count the dust of Jacob, or count the fourth part of Israel?"*
 - **Deuteronomy 1:10; 10:22; 1 Kings 4:20; Hebrews 11:12** — the promise reported as fulfilled.
+  1 Kings 4:20 — [[Solomon's Officials and Provisions]]
   Deuteronomy 1:10 — [[Judges Appointed for the People]]
 
 ## Analysis
@@ -197,3 +198,15 @@ king needs help to judge. See [[Solomon Asks for Wisdom]] and
 [[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
 Genesis 13:16; 16:10; 28:14; 32:12; 1 Kings 3:8. 2 Chronicles 1:9 checked at bible-api.com (`translation=web`),
 2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+### 1 Kings 4:20 now ingested
+
+In [[Solomon's Officials and Provisions]] the sand verse is the hinge of the list: *Judah and Israel were numerous as
+the sand which is by the sea in multitude, eating and drinking and making merry*. It follows the twelve officers who
+feed the king and precedes the River-to-Egypt bounds of 4:21, so the promise's number and the promise's land (Genesis
+15:18) are reported in consecutive verses. The exact form *kaḥôl ʾăšer-ʿal-hayyām lārōḇ* is confirmed in all 39 WLC
+files as only 2 Samuel 17:11 and 1 Kings 4:20; with *śəp̄aṯ*, *the shore of*, it is Genesis 22:17; Joshua 11:4; Judges
+7:12; 1 Samuel 13:5. Nine verses on, the image is used for Solomon's own *very great understanding, even as the sand that is on the
+seashore* (4:29; WLC 5:9; not yet ingested). See [[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]]. Source: stored WEB
+1 Kings 4:20–21,
+29. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

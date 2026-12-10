@@ -1066,6 +1066,15 @@ silver and gold* (Deuteronomy 17:17); here the wealth is God's gift, unsought. S
 [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB Deuteronomy 17:17; 1 Kings
 3:11–13.
 
+### *Solomon's provision for one day* — 1 Kings 4:22–23, 26
+
+*Thirty cors of fine flour, sixty measures of meal, ten head of fat cattle, twenty head of cattle out of the pastures,
+and one hundred sheep, besides deer, and gazelles, and roebucks, and fattened fowl* — *for one day* (4:22–23); *forty
+thousand stalls of horses … and twelve thousand horsemen* (4:26; Chronicles has *four thousand*, 2 Chronicles 9:25, WEB
+checked). The *riches* promised unasked at Gibeon (3:13) are given as a ration list. The text totals nothing and judges
+nothing. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 3:13; 4:22–26. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1419,6 +1428,7 @@ silver and gold* (Deuteronomy 17:17); here the wealth is God's gift, unsought. S
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:13–16; the merchant's bag and house, and the promise of long days for honest weights.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:24; *fifty shekels of silver*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:11–13; riches not asked for, and given.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:22–23, 26; a day's bread for the palace; forty thousand stalls.
 
 ## Related themes
 

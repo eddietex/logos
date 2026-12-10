@@ -58,3 +58,14 @@ though the closeness of the wording invites the comparison.
 
 Sources: stored WEB Exodus 18:21; 1 Samuel 8:11–20; 14:52; 22:2, 7, 17. Hebrew WLC (OpenScriptures morphhb), file
 `1Sam`, downloaded 2026-11-30.
+
+### *Twelve officers … who provided food for the king* — 1 Kings 4:7–28
+
+Samuel's warning, *he will take one tenth of your seed, and of your vineyards, and give it to his officers* (1 Samuel
+8:15), and *he will take your sons … for his chariots, and to be his horsemen* (8:11), has its nearest fulfilment in
+[[Solomon's Officials and Provisions]]: twelve officers draw a month's provision each from twelve districts for *the
+king and his household* and *all who came to king Solomon's table* (4:7, 27), and *forty thousand stalls of horses for
+his chariots, and twelve thousand horsemen* (4:26). Kings does not cite 1 Samuel 8, and its own word on the system is
+*they let nothing be lacking* (4:27). The people's word comes at 12:4, *Your father made our yoke difficult* (stored
+WEB; not yet ingested). The wiki records the correspondence and does not say the narrator draws it. Source: stored WEB
+1 Samuel 8:11–17; 1 Kings 4:7, 26–27; 12:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

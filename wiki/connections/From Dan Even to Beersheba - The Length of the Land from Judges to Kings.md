@@ -17,7 +17,7 @@ tags: [connection]
   Beersheba, as the sand that is by the sea for multitude* (stored WEB)
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:2, 15** — the census, *from Dan even to Beersheba*, and the pestilence: *seventy
   thousand men died of the people from Dan even to Beersheba* (stored WEB)
-- **1 Kings 4:25** (WLC 5:5) — *Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan
+- [[Solomon's Officials and Provisions]] — **1 Kings 4:25** (WLC 5:5) — *Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan
   even to Beersheba, all the days of Solomon* (WEB checked)
 - **1 Chronicles 21:2; 2 Chronicles 30:5** — reversed: *from Beersheba even to Dan* (WEB checked)
 
@@ -82,3 +82,12 @@ and *around to Sidon*, and comes out *to the south of Judah, at Beersheba* (24:7
 ends of the circuit, though the listed stations reach Sidon and Tyre beyond it. Chronicles reverses the order of the
 phrase, *from Beersheba even to Dan* (1 Chronicles 21:2, WEB checked). See [[David's Census and the Threshing Floor]],
 [[Dan Jaan]], and [[Beersheba]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 4:25 now ingested
+
+In [[Solomon's Officials and Provisions]] the formula's seventh use, and its only peaceful one, carries two others with
+it: *lāḇeṭaḥ*, *safely*, the covenant blessing (Leviticus 25:18–19; 26:5), and *every man under his vine and under his
+fig tree*, which recurs word for word only in Micah 4:4. The same verse that measures the land by its two ends measures
+the time by a reign, *all the days of Solomon*. See
+[[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. Source: stored
+WEB Leviticus 25:18–19; 26:5; 1 Kings 4:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

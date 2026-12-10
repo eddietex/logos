@@ -28,7 +28,7 @@ tags: [connection]
   Not a word failed."*
 - **Judges 1:19–36; 3:1–6** — the same land, itemized by what Israel did not take.
 - **1 Kings 4:21, 24; 2 Chronicles 9:26** — Solomon ruling *"from the River to the land of the
-  Philistines, and to the border of Egypt."*
+  Philistines, and to the border of Egypt."* — [[Solomon's Officials and Provisions]]
 - **Nehemiah 9:8** — the covenant recited after the exile, with the land's peoples listed and God
   called righteous for keeping his word.
 - **Ezekiel 47:13–20** — a new survey of the land for a restored Israel, drawn along Numbers 34's
@@ -130,3 +130,14 @@ list; the ten of Genesis 15:19–21 are not repeated. See [[The Angel Sent Ahead
   peoples names four hundred years of slavery before the first stone of it is held, and Leviticus
   18:28 tells Israel the land will do to them what it does to its current occupants. The grant is
   maximal and the tenure is conditional, and Genesis 15 contains both. See [[Land and Sojourning]].
+
+### 1 Kings 4:21, 24 now ingested
+
+[[Solomon's Officials and Provisions]] confirms the table's reading. The verbs are of rule: Solomon *ruled over*
+(*mōšēl*) *all the kingdoms*, which *brought tribute* (*minḥâ*) *and served Solomon*, and *had dominion over* (*rōḏeh*)
+*all on this side the River, from Tiphsah even to Gaza, over all the kings on this side the River* (4:21, 24; WLC 5:1,
+4). The kingdoms keep their kings. The corners are named for the first time — [[Tiphsah]], by its name a river
+*crossing*, and [[Gaza]] — and the bounds of Genesis 15:18 are met as the reach of an empire, *all the days of his
+life*, not as Israel's settled land. Psalm 72, headed *for Solomon*, prays *He shall have dominion also from sea to sea,
+from the River to the ends of the earth* (72:8, WEB checked). Source: stored WEB Genesis 15:18; 1 Kings 4:21, 24. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-10.

@@ -98,6 +98,14 @@ Deuteronomy 11:24 repeats the maximal formula: *"from the river, the river Euphr
 
 See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
 
+### *From the River* — 1 Kings 4:21, 24 now ingested
+
+The verses cited above are now ingested in [[Solomon's Officials and Provisions]]. *The River* is named three times in
+two verses (4:21, 24); Solomon *ruled over* (*mōšēl*) *all the kingdoms from the River* and *had dominion over*
+(*rōḏeh*) *all on this side the River, from Tiphsah even to Gaza*. The eastern corner is [[Tiphsah]], by its name a
+*crossing*. The verbs are of rule and tribute, not settlement; see [[From the River of Egypt to the Euphrates]]. Source:
+stored WEB 1 Kings 4:21, 24.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:16; *the Syrians who were beyond the River*.
@@ -118,6 +126,8 @@ See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
   hundred miles apart, with a three-day head start and a seven-day pursuit. The wiki states the
   difficulty and does not resolve it
 - [[The Angel Sent Ahead]] — Exodus 23:31; *"the River"*, the far limit of the promised border
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:21, 24; *from the River to the land of the Philistines*; *on this
+  side the River*.
 
 ## Related places
 
@@ -129,6 +139,7 @@ See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
 - [[Canaan]] — the land whose promised northern limit it is, and which never reaches it
 - [[Assyria]] — the empire on the Tigris that crosses it westward and takes the northern kingdom
 - [[Damascus]] — the great city between it and Canaan, and Abram's furthest point of pursuit
+- [[Tiphsah]] — *from Tiphsah even to Gaza* (1 Kings 4:24)
 
 ## Events here
 
@@ -145,3 +156,4 @@ See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
 - Jeremiah's ruined loincloth — Jeremiah 13:1–7
 - Nebuchadnezzar takes everything from the brook of Egypt to it — 2 Kings 24:7
 - Dried up for the kings from the sunrise — Revelation 16:12
+- The limit of Solomon's dominion and tribute — 1 Kings 4:21, 24

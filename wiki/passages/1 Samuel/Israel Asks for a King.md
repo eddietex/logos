@@ -220,8 +220,9 @@ shall rule over you*, and Jotham's fable had given kingship to the bramble
 ([[Yahweh Shall Rule Over You - Judges 8.23 and 1 Samuel 8.7]]). Samuel's list of what a king takes reads like
 an abridgement of Joseph's measures in Egypt
 ([[A Fifth to Pharaoh - Joseph's Tax and the Rights of the King]]), and Solomon's levies and Ahab's seizure of
-Naboth's vineyard are often read as its fulfilment (1 Kings 4:7; 9:22; 12:4; 21:1–16; not yet ingested, not
-quoted). The chapter also closes the house of Samuel as it closed the house of Eli: two old judges, each with
+Naboth's vineyard are often read as its fulfilment (1 Kings 4:7, now ingested as
+[[Solomon's Officials and Provisions]]; 9:22; 12:4; 21:1–16, not yet ingested, not quoted).
+The chapter also closes the house of Samuel as it closed the house of Eli: two old judges, each with
 sons who abuse the office, and each succession broken
 ([[Not in His Ways - The Sons of Eli and the Sons of Samuel]]). Within 1 Samuel the request reaches back to
 Hannah's song, which sang *his king* before there was one (2:10), and forward to Saul, the *asked* king, who
@@ -280,7 +281,8 @@ appears in the next chapter (9:1–2, stored WEB; not yet ingested).
 - 1 Samuel 10:25 — *the regulations of the kingdom*
 - 1 Samuel 12:1–5, 12–19 — Samuel's farewell: the same request, recalled
 - Judges 21:25 — *no king in Israel*
-- 1 Kings 4:7; 9:22; 12:4; 21:1–16 — royal levies and Naboth's vineyard (not yet ingested; not quoted)
+- [[Solomon's Officials and Provisions]] (1 Kings 4:7) — twelve officers who provide for the king's household
+- 1 Kings 9:22; 12:4; 21:1–16 — royal levies and Naboth's vineyard (not yet ingested; not quoted)
 - 1 Chronicles 6:28, 33 — Samuel's sons
 - [[Absalom's Conspiracy]] (2 Samuel 15:1, 4) — *a chariot and horses … and fifty men to run before him*; *Oh that I
   were made judge*

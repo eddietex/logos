@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[David's Victories and Officials]] — 2 Samuel 8:16–18; the first list.
 - [[Sheba's Revolt]] — 2 Samuel 20:23–26; the list after Absalom's and Sheba's revolts.
-- 1 Kings 4:1–6 *(not yet ingested)* — Solomon's *princes* (WEB checked at bible-api.com, 2026-12-01).
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:1–6; Solomon's *princes*.
 - 1 Chronicles 18:15–17 *(not yet ingested)* — the parallel to 2 Samuel 8 (WEB checked).
 - [[Saul's Wars and Household]] — 1 Samuel 14:50; Saul's one named officer, *Abner the son of Ner*.
 
@@ -61,3 +61,18 @@ written text of 20:23 has *hakkārî*, the *Carites* of 2 Kings 11:4, 19 (WLC), 
 sons*, *kōhănîm* at 8:18, are not in the second list; between the two lists Amnon and Absalom have died (13:28–29;
 18:14–15). The wiki records the absence and draws no inference from it. Source: stored WEB 2 Samuel 8:16–18; 13:28–29;
 17:25; 18:14–15; 19:13; 20:10, 22–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 4:1–6 now ingested
+
+In [[Solomon's Officials and Provisions]] the third list opens *King Solomon was king over all Israel* (4:1), as David's
+first opened *David reigned over all Israel* (2 Samuel 8:15), and names *the princes whom he had* (*haśśārîm*, 4:2). New
+against David's lists: a priest's son first, [[Azariah (son of Zadok)]]; two scribes, [[Elihoreph]] and
+[[Ahijah (son of Shisha)]], *the sons of Shisha*; [[Azariah (son of Nathan)]] *over the officers*, the twelve of 4:7–19
+([[Solomon's Twelve Officers]]); [[Zabud]], *kōhēn, the king's friend* (*rēʿēh hammeleḵ*, only here in the WLC; Hushai
+was *rēʿēh dāwiḏ*, 2 Samuel 15:37; 16:16); and [[Ahishar]] *over the household*, the first holder of an office that
+recurs through Kings and Isaiah. The Cherethites and Pelethites are not named. **Abiathar.** The tension left open above
+stays open: 4:4 repeats 2 Samuel 20:25 word for word two chapters after 1 Kings 2:26–27, 35. Three readings — a roll
+covering the reign's whole course, an older roll uncorrected, a title kept without the office — are recorded on the
+passage page and on [[Abiathar]], and none is decided. **Adoniram.** *Adoniram the son of Abda* (4:6) is taken as the
+*Adoram* of 2 Samuel 20:24 and 1 Kings 12:18; see [[Adoram (over the forced labor)]]. Source: stored WEB 2 Samuel
+8:15–18; 15:37; 16:16; 20:23–26; 1 Kings 2:26–27, 35; 4:1–7; 12:18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

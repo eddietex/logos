@@ -23,6 +23,11 @@ The list names a second Socoh in the hill country (48), [[Socoh (hill country)]]
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### A third Socoh — 1 Kings 4:10
+
+*Ben Hesed, in Arubboth (Socoh and all the land of Hepher belonged to him)* (4:10) names a Socoh in a district with
+Arubboth and Hepher, outside Judah; it is filed as [[Socoh (Arubboth)]]. Source: stored WEB 1 Kings 4:10.
+
 ## Appears in
 - [[Goliath Defies Israel]] — 1 Samuel 17:1; where the Philistines gather.
 - [[The Cities of Judah]] — Joshua 15:20–63.
@@ -30,6 +35,7 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 ## Related places
 - [[Azekah]], [[Ephes Dammim]], and [[Valley of Elah]] — the battlefield of 1 Samuel 17:1–3
 - [[Tappuah (lowland)]] · [[Shaaraim]] — listed beside it (15:35).
+- [[Socoh (Arubboth)]] — the third town of the name (1 Kings 4:10)
 
 ## Events here
 - Allotted to Judah (15:35).

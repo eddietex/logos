@@ -244,6 +244,13 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 *Then they came to Gilead* (24:6): Joab's count passes north through Gilead between Jazer and *the land of Tahtim Hodshi*.
 See [[David's Census and the Threshing Floor]] and [[Tahtim Hodshi]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *In the land of Gilead* — 1 Kings 4:13, 19
+
+Gilead is divided among [[Solomon's Twelve Officers]]: *Ben Geber, in Ramoth Gilead* with *the towns of Jair … which are
+in Gilead* (4:13), and *Geber the son of Uri, in the land of Gilead, the country of Sihon king of the Amorites and of Og
+king of Bashan; and he was the only officer who was in the land* (4:19). Whether *the land* of 4:19 is Gilead or Judah
+is not decided. Source: stored WEB 1 Kings 4:13, 19.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *the sons of Barzillai the Gileadite*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; a station on the census route.
@@ -295,6 +302,7 @@ See [[David's Census and the Threshing Floor]] and [[Tahtim Hodshi]]. Source: st
 - [[The Kings Struck Down]] — Joshua 12:1–24; divided between Sihon and Og.
 - [[The Song of Deborah]] — Judges 5:17; *Gilead lived beyond the Jordan*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; where some Hebrews flee.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:13, 19; Ramoth Gilead; *the land of Gilead*.
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)
@@ -324,4 +332,5 @@ See [[David's Census and the Threshing Floor]] and [[Tahtim Hodshi]]. Source: st
 - Requested by Reuben and Gad; promised on condition; taken by Machir (1, 26, 29, 39–40). See [[Reuben, Gad, and the Land Beyond the Jordan]].
 - Jair the Gileadite judges Israel twenty-two years; his sons hold thirty cities here — Judges 10:3–4
 - Ishbosheth made king over it by Abner — 2 Samuel 2:9, [[Ishbosheth Made King over Israel]]
+- Divided between Solomon's sixth and twelfth provisioning districts — 1 Kings 4:13, 19
 

@@ -57,3 +57,13 @@ and 3:14 than the verses say. See [[Kingship and Empire]], [[Law and Obedience]]
 
 Sources: stored WEB Deuteronomy 6:2, 5; 17:14–20; 1 Kings 3:1–14; 10:14–29; 11:1–4. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-10; occurrence claims cover those files.
+
+### *Forty thousand stalls of horses* — 1 Kings 4:26
+
+The law of the king forbids one thing first: *he shall not multiply horses to himself, nor cause the people to return to
+Egypt, to the end that he may multiply horses* (Deuteronomy 17:16; *lōʾ-yarbeh-lô sûsîm*, only there in the WLC). In
+[[Solomon's Officials and Provisions]], a chapter after Gibeon, *Solomon had forty thousand stalls of horses for his
+chariots, and twelve thousand horsemen* (4:26; WLC 5:6). The text counts and does not judge; the horses' source in Egypt
+is named at 10:28–29 (not yet ingested). Chronicles has *four thousand stalls* (2 Chronicles 9:25, WEB checked); the
+discrepancy is recorded on the passage page. Source: stored WEB Deuteronomy 17:16; 1 Kings 4:26. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

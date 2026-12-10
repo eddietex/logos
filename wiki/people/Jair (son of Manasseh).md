@@ -46,6 +46,14 @@ ingested as [[Tola and Jair]]). Whether the two accounts of the name are one tra
 
 See [[Reuben, Gad, and the Land Beyond the Jordan]]. Source: stored WEB Numbers 32.
 
+### *The towns of Jair the son of Manasseh* — 1 Kings 4:13
+
+Ben Geber's district, sixth of [[Solomon's Twelve Officers]], includes *the towns of Jair the son of Manasseh, which are
+in Gilead* (*ḥawwōṯ yāʾîr*), and *the region of Argob, which is in Bashan, sixty great cities with walls and bronze
+bars*. The towns Jair took (Numbers 32:41; Deuteronomy 3:14) are a unit of Solomon's provisioning under his name. See
+[[Solomon's Officials and Provisions]], [[Havvoth Jair]], and [[Argob]]. Source: stored WEB Numbers 32:41; Deuteronomy
+3:14; 1 Kings 4:13.
+
 ## Timeline / key events
 
 - Takes villages in Gilead and names them Havvoth Jair — Numbers 32:41,
@@ -57,6 +65,7 @@ See [[Reuben, Gad, and the Land Beyond the Jordan]]. Source: stored WEB Numbers 
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Eastern Inheritance and the Charge to Joshua]] — Deuteronomy 3:12–22.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *the towns of Jair the son of Manasseh*.
 
 ## Related people
 - [[Manasseh]] — his tribe and named ancestor

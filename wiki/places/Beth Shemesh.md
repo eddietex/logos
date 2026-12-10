@@ -39,15 +39,25 @@ The boundary descends here after Mount Jearim and passes by Timnah (10). No iden
 
 Source: stored WEB Joshua 15:1–12. No precise modern location or unstated biography is asserted.
 
+### Ben Deker's district — 1 Kings 4:9
+
+Named with [[Makaz]], [[Shaalabbin]] (*Shaalbim*), and [[Elon Beth Hanan]] in the second of the twelve provisioning
+districts, under Ben Deker (4:9); see [[Solomon's Twelve Officers]]. The company — Dan's old towns west of Benjamin —
+fits the Beth Shemesh of the ark's return, and the wiki files it here rather than with [[Beth Shemesh (Issachar)]] or
+[[Beth Shemesh (Naphtali)]]. Source: stored WEB 1 Kings 4:9.
+
 ## Appears in
 
 - [[The Ark Returns to Israel]] — 1 Samuel 6:9–21; the ark received with joy, the men struck for looking.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Borders of Judah]] — Joshua 15:1–12.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:9; in Ben Deker's district.
 
 ## Related places
 - [[The Salt Sea]] and [[The Great Sea]] — eastern and western limits of the allotment.
+- [[Makaz]], [[Shaalabbin]], [[Elon Beth Hanan]] — the district's other towns (1 Kings 4:9)
 
 ## Events here
 - Named in Judah’s boundary; no new battle or settlement event is narrated here.
 - The ark arrives on the Philistine cart; burnt offering on the great stone; the men struck — 1 Samuel 6:12–20, [[The Ark Returns to Israel]]
+- In Solomon's second provisioning district — 1 Kings 4:9

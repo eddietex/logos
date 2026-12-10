@@ -73,5 +73,5 @@ readers of Samuel and Kings, not settled here.
 later, records that *the king put Zadok the priest in the place of Abiathar* (2:35). It does not cite 1 Samuel 2:35, the
 *faithful priest*, or use *neʾĕmān* of Zadok; the identification remains a reader's, and both readings above stand.
 Chronicles has the assembly anoint *Zadok to be priest* at Solomon's second making king (1 Chronicles 29:22, WEB checked),
-and 1 Kings 4:4 still lists *Zadok and Abiathar* as priests (stored WEB; not yet ingested). Source: stored WEB 1 Samuel
+and 1 Kings 4:4 still lists *Zadok and Abiathar* as priests ([[Solomon's Officials and Provisions]]). Source: stored WEB 1 Samuel
 2:35; 1 Kings 2:27, 35; 4:4. WEB 1 Chronicles 29:22 checked at bible-api.com (`translation=web`), 2026-12-10.

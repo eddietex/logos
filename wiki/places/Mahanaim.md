@@ -90,6 +90,13 @@ angelic dance. The shared name with Genesis 32:2 warrants a cross-reference, not
 assertion of deliberate allusion. See [[The Dance of Mahanaim - Genesis 32.1-2 and Song of Solomon 6.13]].
 Source: stored WEB Song of Solomon 6:11–7:9.
 
+### *Ahinadab the son of Iddo, in Mahanaim* — 1 Kings 4:14
+
+*ʾĂḥînāḏāḇ ben-ʿiddōʾ maḥănāyəmâ* (4:14) — the seventh of [[Solomon's Twelve Officers]]; the WLC's *maḥănāyəmâ* has the
+directional ending, *to Mahanaim*. Ishbosheth's capital and David's refuge from Absalom, where Barzillai *provided the
+king with sustenance* (2 Samuel 19:32, *kilkēl*), is now a seat from which the king is provisioned with the same verb
+(4:7). Source: stored WEB 2 Samuel 19:32; 1 Kings 4:7, 14.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:8; *in the day when I went to Mahanaim*; Barzillai's sons *came to me when I fled* (2:7).
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32; *He had provided the king with sustenance while he
@@ -109,6 +116,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
   it names has happened
 
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; comparison, not a scene location.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:14; Ahinadab's district.
 
 ## Related places
 - [[The Forest of Ephraim]] — where the army that goes out from here fights Absalom's (18:6)
@@ -134,3 +142,4 @@ Source: stored WEB Song of Solomon 6:11–7:9.
   [[The Death of Absalom]]
 - Remembered as the place where Barzillai sustained the king — 2 Samuel 19:32,
   [[Barzillai and the Quarrel over the King]]
+- Seat of Solomon's seventh provisioning district — 1 Kings 4:14

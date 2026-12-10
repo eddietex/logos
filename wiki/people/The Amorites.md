@@ -91,6 +91,12 @@ in whose land you dwell* (Joshua 24:15). Both labels for Gibeon are recorded and
 [[The Gibeonites Avenged]] and [[The Gibeonites]]. Source: stored WEB Genesis 15:16; Joshua 9:7; 10:5–6; 11:19; 24:15;
 2 Samuel 21:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Sihon king of the Amorites* — 1 Kings 4:19
+
+Geber son of Uri's district is *the country of Sihon king of the Amorites and of Og king of Bashan* (4:19): in Solomon's
+roll the Amorite kingdom east of the Jordan survives only as a name for a district. See
+[[Solomon's Officials and Provisions]] and [[Solomon's Twelve Officers]]. Source: stored WEB 1 Kings 4:19.
+
 ## Timeline / key events
 
 - Descended from Canaan in the Table of Nations — [[The Table of Nations]]
@@ -119,6 +125,7 @@ in whose land you dwell* (Joshua 24:15). Both labels for Gibeon are recorded and
 - [[The Covenant Between the Pieces]] — Genesis 15:16.
 - [[The Table of Nations]] — Genesis 10:16.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:2; *the remnant of the Amorites*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:19; *the country of Sihon king of the Amorites*.
 
 ## Related people
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.

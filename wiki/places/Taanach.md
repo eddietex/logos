@@ -41,6 +41,14 @@ Royal city whose king is counted in Joshua 12:21, paired with Megiddo. No battle
 
 Source: stored WEB Joshua 12–21 at the verses cited; Judges 1:27 checked at bible-api.com (`translation=web`). No modern site is assigned.
 
+### Baana's district — 1 Kings 4:12
+
+Baana the son of Ahilud's district, the fifth of the twelve: *Taanach and Megiddo, and all Beth Shean which is beside
+Zarethan, beneath Jezreel, from Beth Shean to Abel Meholah, as far as beyond Jokmeam* (4:12); see
+[[Solomon's Twelve Officers]]. Taanach, Megiddo, and Beth Shean are three of the five cities Manasseh *did not drive
+out* (Judges 1:27); under Solomon they are one provisioning district. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22;
+1 Kings 4:12.
+
 ## Appears in
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
@@ -48,6 +56,7 @@ Source: stored WEB Joshua 12–21 at the verses cited; Judges 1:27 checked at bi
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 - [[The Kings Struck Down]] — Joshua 12:1–24
 - [[The Song of Deborah]] — Judges 5:19; *the kings of Canaan fought at Taanach*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
 
 ## Related places
 - [[Megiddo]] — paired with it in the list (12:21) and in 17:11.
@@ -55,3 +64,4 @@ Source: stored WEB Joshua 12–21 at the verses cited; Judges 1:27 checked at bi
 ## Events here
 - Its king is struck (12:21); no account of the battle is given.
 - The kings of Canaan fight, and take no plunder (Judges 5:19).
+- In Solomon's fifth provisioning district — 1 Kings 4:12

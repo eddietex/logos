@@ -1,6 +1,6 @@
 ---
 type: person
-also_known_as: [ʾĂḏōrām, Adoniram the son of Abda, Hadoram]
+also_known_as: [ʾĂḏōrām, Adoniram the son of Abda, Hadoram, Adoniram]
 tags: [person]
 ---
 # Adoram (over the forced labor)
@@ -29,13 +29,29 @@ when they leave. Source: WEB 1 Kings 4:6; 12:16–18 checked at bible-api.com (`
 Source: stored WEB Joshua 16:10; 17:13; Judges 1:28–35; 1 Samuel 8:11–17; 2 Samuel 8:16–18; 20:23–26. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-09.
 
+### *Adoniram the son of Abda* — 1 Kings 4:6
+
+*Waʾăḏōnîrām ben-ʿaḇdāʾ ʿal-hammas* — *Adoniram the son of Abda was over the men subject to forced labor*. The wiki
+takes him as the *Adoram* of David's second list (2 Samuel 20:24) and of Rehoboam's (12:18, WEB checked): the same
+office, and *Adoram* is a short form of *Adoniram* (*my lord is exalted*). The page keeps the name it was given at
+2 Samuel 20:24; *Adoniram* is added as an alias. He is last in Solomon's list of princes, and the levy of 5:13–14 will
+be put under him (WEB checked; not yet ingested). If one man held the office from David's revolt to Rehoboam's
+accession, he held it for more than forty years (11:42); the text does not say it was one man. See
+[[Solomon's Officials and Provisions]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 20:24; 1 Kings 4:6; 11:42; 12:18. WEB 1 Kings 5:13–14 checked at bible-api.com (`translation=web`), 2026-12-10.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Over the forced labor in David's court — 2 Samuel 20:24, [[Sheba's Revolt]]
-- *(Not yet ingested.)* *Adoniram the son of Abda* over the forced labor under Solomon — 1 Kings 4:6; 5:14
+- *Adoniram the son of Abda* over the forced labor under Solomon — 1 Kings 4:6, [[Solomon's Officials and Provisions]];
+  5:14 *(not yet ingested)*
 - *(Not yet ingested.)* Stoned by Israel when sent by Rehoboam — 1 Kings 12:18
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:6; *Adoniram the son of Abda was over the men subject to forced
+  labor*.
 
 ## Related people
 - [[David]] — whose officer he is (20:24)

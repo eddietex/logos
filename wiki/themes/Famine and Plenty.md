@@ -297,6 +297,15 @@ The first of Gad's three choices is *seven years of famine … in your land* (24
 offered and declined. See [[David's Census and the Threshing Floor]] and
 [[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *They let nothing be lacking* — 1 Kings 4:7, 27
+
+*Lōʾ yəʿaddərû dāḇār* (4:27; WLC 5:7). Twelve officers, each *a month in the year*, *provided food* (*kilkēl*) for the
+king's house and *all who came to king Solomon's table*. *Kilkēl* is Joseph's verb, *There I will nourish you*, in the
+famine (Genesis 45:11; 47:12; 50:21), and Barzillai's for David at Mahanaim (2 Samuel 19:32); under Solomon a nation
+sustains its king in plenty. See [[Solomon's Twelve Officers]] and
+[[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]]. See [[Solomon's Officials and Provisions]]. Source: stored
+WEB Genesis 45:11; 47:12; 50:21; 2 Samuel 19:32; 1 Kings 4:7, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -394,6 +403,8 @@ offered and declined. See [[David's Census and the Threshing Floor]] and
 - [[The Birth of Obed]] — Ruth 4:15; *sustain you in your old age* (*kilkēl*, Joseph's verb in the famine).
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1, 9, 14; *a famine … for three years*; *the beginning of barley harvest*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:13; *seven years of famine* offered.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:7, 27; twelve officers *provided food*; *they let nothing be
+  lacking*.
 
 ## Related themes
 

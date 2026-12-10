@@ -577,6 +577,16 @@ is given to the house instead. See [[Abiathar Banished and Joab Killed]] and
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]]. Source: stored WEB 1 Kings 2:5–6, 33.
 Hebrew WLC, 2026-12-10.
 
+### *He had peace on all sides around him* — 1 Kings 4:24–25
+
+*Wəšālôm hāyâ lô mikkol-ʿăḇārāyw missāḇîḇ* (4:24) — the *rest from all his enemies all around* given to David (2 Samuel
+7:1) and promised by Moses (Deuteronomy 12:10), now a condition of the reign: *Judah and Israel lived safely, every man
+under his vine and under his fig tree, from Dan even to Beersheba, all the days of Solomon* (4:25). Chronicles makes
+*šəlōmōh* and *šālôm* a pun, *a man of peace … his name shall be Solomon* (1 Chronicles 22:9, WEB checked); Kings does
+not. See [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. See
+[[Solomon's Officials and Provisions]]. Source: stored WEB Deuteronomy 12:10; 2 Samuel 7:1; 1 Kings 4:24–25. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -793,6 +803,7 @@ Hebrew WLC, 2026-12-10.
 - [[Laws for Going to War]] — Deuteronomy 20:10–12; *"proclaim peace to it"*, and the city that answers with peace.
 - [[The Death of Adonijah]] — 1 Kings 2:13; *Do you come peaceably?* *Peaceably*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:33; *there will be peace forever from Yahweh*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:24–25; *peace on all sides around him*; *every man under his vine*.
 
 ## Related themes
 

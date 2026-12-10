@@ -472,7 +472,7 @@ it in every direction.
 - Deuteronomy 9:4–5 — *"not for your righteousness"*: the conquest's other stated ground.
 - Joshua 24:2–3 — *"I took your father Abraham from beyond the River"*, agreeing with 15:7 rather
   than with 11:31.
-- 1 Kings 4:21 — Solomon ruling *"from the River to the land of the Philistines"*: the only approach
+- [[Solomon's Officials and Provisions]] (1 Kings 4:21) — Solomon ruling *"from the River to the land of the Philistines"*: the only approach
   to 15:18's border.
 - Psalm 106:31 — Phinehas: *"That was credited to him for righteousness"*, the same formula for a
   deed.

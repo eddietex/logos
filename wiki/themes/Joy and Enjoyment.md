@@ -384,6 +384,16 @@ joy is the sound Adonijah's feast hears (1:41). See [[Solomon Anointed at Gihon]
 [[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]]. Source: stored WEB 1 Kings 1:34, 40–41;
 1 Samuel 10:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Eating and drinking and making merry* — 1 Kings 4:20
+
+*Judah and Israel were numerous as the sand which is by the sea in multitude, eating and drinking and making merry*
+(*ʾōḵlîm wəšōṯîm ûśəmēḥîm*, 4:20). The pair *ʾōḵlîm wəšōṯîm* is in the WLC in five verses; the other four tell three
+meals broken off by disaster — the Amalekites at Ziklag (1 Samuel 30:16), Adonijah's guests (1 Kings 1:25), Job's
+children (Job 1:13, 18). Here the whole people eats, and nothing breaks in. See
+[[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]]. See
+[[Solomon's Officials and Provisions]]. Source: stored WEB 1 Samuel 30:16; 1 Kings 1:25; 4:20; Job 1:13, 18. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:35; *Can your servant taste what I eat or what I drink? Can
   I hear the voice of singing men and singing women any more?*
@@ -455,6 +465,7 @@ joy is the sound Adonijah's feast hears (1:41). See [[Solomon Anointed at Gihon]
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:5; *"shall cheer his wife"*, the Torah's one piel of *śāmaḥ*.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:11; rejoicing over the first fruits with the Levite and the foreigner.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:40; *rejoiced with great joy, so that the earth shook with their sound*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:20; *eating and drinking and making merry*.
 
 ## Related themes
 

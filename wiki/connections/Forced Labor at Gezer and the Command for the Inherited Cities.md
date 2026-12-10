@@ -52,3 +52,13 @@ does not say. In 1 Kings it is the office of *Adoniram the son of Abda* (4:6) an
 Israel stones (12:18, WEB checked). See [[Adoram (over the forced labor)]] and
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
 2 Samuel 8:16–18; 20:24. WEB 1 Kings 4:6; 12:18 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### *Adoniram … over the men subject to forced labor* — 1 Kings 4:6
+
+The *mas* has a minister in Solomon's list of princes: *Adoniram the son of Abda was over the men subject to forced
+labor* (*ʿal-hammas*, 4:6), the *Adoram* of 2 Samuel 20:24. The list does not say who served. 5:13–14 will levy *thirty
+thousand men* *out of all Israel* under him, 9:20–22 will say the levy of bondservants was laid on the Canaanites left
+in the land and *of the children of Israel Solomon made no bondservants*, and 9:15–16 names Gezer among the levy's works
+(all WEB checked; not yet ingested). See [[Solomon's Officials and Provisions]] and [[Adoram (over the forced labor)]].
+Source: stored WEB 2 Samuel 20:24; 1 Kings 4:6. WEB 1 Kings 5:13–14; 9:15–16, 20–22 checked at bible-api.com
+(`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

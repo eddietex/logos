@@ -82,6 +82,12 @@ Named as the extent of the Avvim’s villages in the account of their displaceme
 
 Source: stored WEB Deuteronomy 2:1–23.
 
+### *From Tiphsah even to Gaza* — 1 Kings 4:24
+
+Solomon *had dominion over all on this side the River, from Tiphsah even to Gaza* (4:24; WLC 5:4). The city where Samson
+pulled down the house (Judges 16:21–30) is the southwestern corner of Solomon's dominion. See [[Tiphsah]] and
+[[From the River of Egypt to the Euphrates]]. Source: stored WEB Judges 16:21–30; 1 Kings 4:24.
+
 ## Appears in
 - [[The Ark Returns to Israel]] — 1 Samuel 6:17; one golden tumor for Gaza.
 - [[The Death of Samson]] — Judges 16:23–30; Dagon's feast and the fallen house, the city by context.
@@ -95,9 +101,11 @@ Source: stored WEB Deuteronomy 2:1–23.
 - [[The Whole Land Taken]] — Joshua 11:16–23.
 - [[The Southern Cities Taken]] — Joshua 10:28–43.
 - [[Around Seir and Past Moab and Ammon]] — Deuteronomy 2:1–23
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:24; *from Tiphsah even to Gaza*.
 
 ## Related places
 - [[Caphtor]]
+- [[Tiphsah]] — the other end (1 Kings 4:24)
 
 ## Events here
 - Named in [[Around Seir and Past Moab and Ammon]]; see the distinction between the journey and the historical aside above.
@@ -106,3 +114,4 @@ Source: stored WEB Deuteronomy 2:1–23.
 - Samson imprisoned blind, grinding at the mill — Judges 16:21 — [[Samson and Delilah]]
 - Dagon's house pulled down on the lords and the people (city by context) — Judges 16:23–30 — [[The Death of Samson]]
 - Counted in the Philistine trespass offering — 1 Samuel 6:17, [[The Ark Returns to Israel]]
+- The southwestern limit of Solomon's dominion — 1 Kings 4:24

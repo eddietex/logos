@@ -110,11 +110,22 @@ the one who anointed Solomon now holds the office alone. The narrator has just c
 the word against Eli's house (2:27); whether Zadok is the *faithful priest* of 1 Samuel 2:35 is not said, and the wiki
 leaves it open. Chronicles has the assembly anoint *Zadok to be priest* when Solomon is made king the second time
 (1 Chronicles 29:22, WEB checked), and sets him *of the sons of Eleazar* beside Ahimelech *of the sons of Ithamar*
-(24:3). 1 Kings 4:4 still lists *Zadok and Abiathar* (stored WEB; not yet ingested). See
+(24:3). 1 Kings 4:4 still lists *Zadok and Abiathar* (now ingested; see below). See
 [[Abiathar Banished and Joab Killed]], [[A Sure House - The Faithful Priest and the House of David]], and
 [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Samuel 2:35; 1 Kings
 1:7–8; 2:27, 35; 4:4. WEB 1 Chronicles 24:3; 29:22 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC,
 2026-12-10.
+
+### *Zadok and Abiathar were priests* — 1 Kings 4:2, 4
+
+In Solomon's list of princes Zadok appears twice: as father of the first name, *Azariah the son of Zadok, the priest*
+(4:2), and beside Abiathar, *Zadok and Abiathar were priests* (4:4) — the words of David's second list (2 Samuel 20:25),
+two chapters after *the king put Zadok the priest in the place of Abiathar* (2:35). **Recorded, not resolved:** the list
+may cover the reign's whole course, may be an older roll uncorrected, or may keep Abiathar's title without the office.
+Chronicles' high-priestly line, *Zadok … Ahimaaz … Azariah* (1 Chronicles 6:8–9, WEB checked), would make the Azariah of
+4:2 his grandson. See [[Solomon's Officials and Provisions]], [[Azariah (son of Zadok)]], and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 20:25; 1 Kings 2:35; 4:2, 4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
@@ -129,6 +140,8 @@ leaves it open. Chronicles has the assembly anoint *Zadok to be priest* when Sol
 - Takes the horn of oil from the Tent and anoints Solomon at Gihon — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
 - Reported by Jonathan as anointing Solomon with Nathan — 1 Kings 1:44–45, [[Adonijah Takes Hold of the Altar]].
 - Put by Solomon *in the place of Abiathar* — 1 Kings 2:35, [[Abiathar Banished and Joab Killed]]
+- Listed among Solomon's priests with Abiathar; father of Azariah, first of the princes — 1 Kings 4:2, 4,
+  [[Solomon's Officials and Provisions]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8; *Zadok the priest … were not with Adonijah*.
@@ -142,6 +155,8 @@ leaves it open. Chronicles has the assembly anoint *Zadok to be priest* when Sol
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 34, 38–39; *Zadok the priest took the horn of oil from the Tent, and anointed Solomon*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44–45; in Jonathan's report; *have anointed him king in Gihon*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:35; *the king put Zadok the priest in the place of Abiathar*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:2, 4; *Azariah the son of Zadok, the priest*; *Zadok and Abiathar
+  were priests*.
 
 ## Related people
 - [[Ahimaaz (son of Zadok)]] — his son (15:27, 36)
@@ -154,6 +169,7 @@ leaves it open. Chronicles has the assembly anoint *Zadok to be priest* when Sol
 - [[Adonijah]] — whom he does not follow (1 Kings 1:8)
 - [[Nathan (prophet)]] — named with him to anoint Solomon (1 Kings 1:34)
 - [[Benaiah (son of Jehoiada)]] — called with him (1 Kings 1:32)
+- [[Azariah (son of Zadok)]] — his son, or grandson (1 Kings 4:2; 1 Chronicles 6:8–9)
 
 ## Themes associated
 - [[Priesthood]]

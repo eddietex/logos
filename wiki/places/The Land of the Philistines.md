@@ -109,6 +109,12 @@ one whose road God refused at 13:17.** See [[The Song of the Sea]].
 **At Exodus 23:31 the coast is a boundary.** *"The sea of the Philistines"*, *yam pəlištîm* (MAM),
 is the Mediterranean as the western limit of the promised border. See [[The Angel Sent Ahead]].
 
+### *From the River to the land of the Philistines* — 1 Kings 4:21
+
+*Solomon ruled over all the kingdoms from the River to the land of the Philistines, and to the border of Egypt* (4:21;
+WLC 5:1). The land that pressed on Saul and David is now one edge of Solomon's rule; [[Gaza]] is its corner (4:24). See
+[[From the River of Egypt to the Euphrates]]. Source: stored WEB 1 Kings 4:21, 24.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:1; *the bridle of the mother city* taken *out of the hand of the
@@ -138,6 +144,7 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 - [[The Ark Is Captured]] — 1 Samuel 4:1–11; the Philistine army at Aphek.
 - [[The Ark Among the Philistines]] — 1 Samuel 5:1–12; the ark in Ashdod, Gath, and Ekron.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:1–18; the seven months end; the trespass offering for the five lordships.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:21; the western limit of Solomon's rule.
 
 ## Related places
 
@@ -175,3 +182,4 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
   [[The Philistines Send David Away]]
 - The news of Saul's death sent round it, *to the house of their idols, and to the people* —
   1 Samuel 31:9, [[The Death of Saul and His Sons]]
+- A limit of Solomon's dominion — 1 Kings 4:21

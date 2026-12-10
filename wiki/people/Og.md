@@ -87,6 +87,13 @@ Source: stored WEB Numbers 21:21–35.
 
 **Joshua 12:1–24 — the list of kings.** Recalled as *of the remnant of the Rephaim*, living at Ashtaroth and Edrei and ruling Mount Hermon, Salecah, and all Bashan to the border of the Geshurites and Maacathites (12:4–5). See [[The Kings Struck Down]].
 
+### *The country of Sihon … and of Og* — 1 Kings 4:19
+
+The twelfth of [[Solomon's Twelve Officers]], *Geber the son of Uri*, is *in the land of Gilead, the country of Sihon
+king of the Amorites and of Og king of Bashan* (4:19). Centuries after Israel took the two kingdoms (Numbers 21:21–35;
+Deuteronomy 2:26–3:11), their names still define a region, now a district of Solomon's. See
+[[Solomon's Officials and Provisions]]. Source: stored WEB Numbers 21:21–35; Deuteronomy 2:26–3:11; 1 Kings 4:19.
+
 ## Timeline / key events
 
 - King of Bashan who brings his people to fight Israel at Edrei (33). Yahweh assures Moses of
@@ -112,6 +119,8 @@ land (34–35). This unit gives no physical description of Og.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42; his kingdom given to the eastern tribes (33).
 - [[Sihon and Og]] — Numbers 21:21–35
 - [[The Kings Struck Down]] — Joshua 12:1–24; recalled in the list.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:19; *the country of Sihon king of the Amorites and of Og king of
+  Bashan*.
 
 ## Related people
 - [[Moses]] — Israel’s leader in this account.

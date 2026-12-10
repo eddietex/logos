@@ -152,6 +152,13 @@ In Dan's camp, under Pagiel son of Ochran.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### A district of Solomon's — 1 Kings 4:16
+
+*Baana the son of Hushai, in Asher and Bealoth* (4:16). The tribe is one of four that give their names to
+[[Solomon's Twelve Officers]]' districts; the others are regions and city-lists drawn across tribal lines. Each district
+fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
+1 Kings 4:7, 16.
+
 ## Timeline / key events
 
 - Born to [[Zilpah]] and named by [[Leah]]; *"the daughters will call me happy"* — Genesis 30:12–13,
@@ -239,6 +246,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:72–77; gives eleventh, through Pagiel.
 - [[The March from Sinai]] — Numbers 10:26; in the rear camp, under Pagiel.
 - [[The Song of Deborah]] — Judges 5:17; sits still *at the haven of the sea*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:16; a provisioning district under one of the twelve officers.
 
 ## Related people
 

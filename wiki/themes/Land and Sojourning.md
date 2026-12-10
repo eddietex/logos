@@ -1239,6 +1239,17 @@ atonement is *by the blood of him who shed it* (Numbers 35:33). See [[The Gibeon
 [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB Numbers 35:33; 2 Samuel 21:3–14;
 24:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *From the River … to the border of Egypt*; *from Dan even to Beersheba* — 1 Kings 4:21–25
+
+Two measures of the land in five verses. *From the River to the land of the Philistines, and to the border of Egypt*
+(4:21) are the bounds of the promise to Abram, *from the river of Egypt to the great river* (Genesis 15:18) — but given
+as the reach of rule and tribute over other kingdoms, not as Israel's land. *From Dan even to Beersheba* (4:25) is the
+land Israel lived in, and here, *every man under his vine and under his fig tree*, it is lived in *safely* (*lāḇeṭaḥ*),
+the covenant blessing of Leviticus 25:18–19 and 26:5. See [[From the River of Egypt to the Euphrates]] and
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]]. See
+[[Solomon's Officials and Provisions]]. Source: stored WEB Genesis 15:18; Leviticus 25:18–19; 26:5; 1 Kings 4:21–25.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1733,6 +1744,7 @@ atonement is *by the blood of him who shed it* (Numbers 35:33). See [[The Gibeon
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:12–21; Achsah's springs, Caleb's Hebron, the valley and Jerusalem not possessed.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:7; Israel abandons its cities, and the Philistines live in them.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:3, 5, 14; *Yahweh's inheritance*; *God answered prayer for the land*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:21–25; the bounds of rule, and the land at peace.
 
 ## Related themes
 

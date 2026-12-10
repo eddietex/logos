@@ -614,6 +614,17 @@ does not say how they were given up. The errand that recovers the slaves costs t
 [[The Death of Shimei]] and [[Where It Pleases Him Best - The Runaway Slave and the Place Yahweh Chooses]]. Source:
 stored WEB Deuteronomy 23:15–16; 1 Samuel 21:10; 25:10; 27:2; 1 Kings 2:38–40.
 
+### *Over the men subject to forced labor* — 1 Kings 4:6, 21
+
+*Adoniram the son of Abda was over the men subject to forced labor* (*ʿal-hammas*, 4:6): the office of David's second
+list, now in Solomon's. Who the *mas* were in Solomon's day the list does not say; 5:13–14 will levy *thirty thousand
+men* *out of all Israel* under the same Adoniram, and 9:22 will say *of the children of Israel Solomon made no
+bondservants* (both WEB checked; not yet ingested) — a tension for those ingests. Outward, the kingdoms *brought tribute
+and served Solomon all the days of his life* (*wəʿōḇəḏîm*, 4:21). See [[Adoram (over the forced labor)]] and
+[[Forced Labor at Gezer and the Command for the Inherited Cities]]. See [[Solomon's Officials and Provisions]]. Source:
+stored WEB 1 Kings 4:6, 21; WEB 1 Kings 5:13–14; 9:22 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -935,6 +946,8 @@ stored WEB Deuteronomy 23:15–16; 1 Samuel 21:10; 25:10; 27:2; 1 Kings 2:38–4
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:15–16; the runaway not handed back, choosing his own town.
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:7, 18, 22; the kidnapper of a brother, and the slave refrain.
 - [[The Death of Shimei]] — 1 Kings 2:38–40; *your servant*; *two of Shimei's slaves ran away*; *to seek his slaves*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:6, 21; Adoniram over the forced labor; the kingdoms *served
+  Solomon*.
 
 ## Related themes
 

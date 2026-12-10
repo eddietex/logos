@@ -349,6 +349,13 @@ Shimei, *the Benjamite*, comes down to the Jordan with *a thousand men of Benjam
 first of all the house of Joseph* (19:20): Benjamin, Rachel's other son, counted with Joseph's house for the northern
 tribes. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:16–20.
 
+### A district of Solomon's — 1 Kings 4:18
+
+*Shimei the son of Ela, in Benjamin* (4:18). The tribe is one of four that give their names to
+[[Solomon's Twelve Officers]]' districts; the others are regions and city-lists drawn across tribal lines. Each district
+fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
+1 Kings 4:7, 18.
+
 ## Timeline / key events
 
 - Born on the road to Ephrath; [[Rachel]] dies in the labour — Genesis 35:16–19,
@@ -492,6 +499,7 @@ tribes. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samu
 - [[The Offerings of the Twelve Princes]] — Numbers 7:60–65; gives ninth, through Abidan.
 - [[The March from Sinai]] — Numbers 10:24; in the third camp, under Abidan.
 - [[The Song of Deborah]] — Judges 5:14; among the tribes that came.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:18; a provisioning district under one of the twelve officers.
 
 ## Related people
 

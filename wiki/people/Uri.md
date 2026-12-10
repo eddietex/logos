@@ -31,6 +31,9 @@ or speech is assigned to Uri; the maker is his son.
 
 See [[The Altar, the Basin, the Court, and the Inventory]].
 
+**Not to be confused with** the Uri whose son *Geber the son of Uri* is the last of Solomon's twelve officers (1 Kings
+4:19); the text does not connect them. See [[Solomon's Twelve Officers]].
+
 ## Timeline / key events
 
 - Named as Bezalel's father — Exodus 31:2. See [[Bezalel, Oholiab, and the Sabbath Sign]].

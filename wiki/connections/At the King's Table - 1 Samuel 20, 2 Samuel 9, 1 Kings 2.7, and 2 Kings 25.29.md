@@ -17,7 +17,7 @@ tags: [connection]
   king; yet you set your servant among those who ate at your own table.* Stored WEB.
 - [[David's Charge to Solomon]] — **1 Kings 2:7** — David to Solomon: *show kindness to the sons of Barzillai the Gileadite, and let
   them be among those who eat at your table; for so they came to me when I fled from Absalom your brother.* Stored WEB.
-- **1 Kings 4:27** *(not yet ingested)* — *all who came to king Solomon's table*. WEB checked.
+- [[Solomon's Officials and Provisions]] — **1 Kings 4:27** — *all who came to king Solomon's table*.
 - **2 Kings 25:27–30** *(not yet ingested)* — Evil-merodach *lifted up the head of Jehoiachin king of Judah out of
   prison … Jehoiachin ate bread before him continually all the days of his life; and for his allowance, there was a
   continual allowance given him from the king*. WEB checked.
@@ -103,3 +103,11 @@ gives is *for so they came near to me* (*kî-ḵēn qārəḇû ʾēlay*) — *q
 the text does not call him Barzillai's son. Barzillai declined the table for himself, *that I may die in my own city*
 (19:37); the charge gives it to the next generation, as 2 Samuel 9 gave Saul's table to Jonathan's son. Source: stored
 WEB 2 Samuel 19:33–40; 1 Kings 2:1–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 4:27 now ingested
+
+In [[Solomon's Officials and Provisions]] the table is fed by the kingdom: *those officers provided food for king
+Solomon, and for all who came to king Solomon's table* (*kol-haqqārēḇ ʾel-šulḥan hammeleḵ*), *every man in his month.
+They let nothing be lacking* (4:27; WLC 5:7). The table that had places for Mephibosheth (2 Samuel 9:11) and the sons of
+Barzillai (1 Kings 2:7) is now an institution with a supply roster of twelve districts, and the text does not count who
+sits at it. Source: stored WEB 2 Samuel 9:11; 1 Kings 2:7; 4:27. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

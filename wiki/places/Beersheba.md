@@ -115,6 +115,15 @@ every one of them.
 Joab's circuit ends *to the south of Judah, at Beersheba* (24:7) before he returns to Jerusalem; *from Dan even to
 Beersheba* bounds both the count (24:2) and the dead of the pestilence (24:15). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *From Dan even to Beersheba* — 1 Kings 4:25
+
+*Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan even to Beersheba, all the
+days of Solomon* (4:25; WLC 5:5). The formula that measured Israel assembled for war, Samuel's fame, Abner's oath,
+Hushai's counsel, and David's census here measures peace, for the only time. See
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]] and
+[[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. Source: stored
+WEB 1 Kings 4:25.
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 7, 15; the southern end of the census and of the plague.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:11; *from Dan even to Beersheba*, Hushai's muster against David.
@@ -156,6 +165,7 @@ Beersheba* bounds both the count (24:2) and the dead of the pestilence (24:15). 
   way, in the same place, and says the opposite**: *"Don't be afraid to go down into Egypt"* (46:3).
   **He leaves the land from here for the second time in his life** — 28:10 was the first — and Genesis
   does not name the town again
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
 
 ## Related places
 
@@ -196,3 +206,4 @@ Beersheba* bounds both the count (24:2) and the dead of the pestilence (24:15). 
   [[Jacob's Family Settles in Egypt]]
 - Elijah leaves his servant here and goes on into the wilderness — 1 Kings 19:3–4
 - Condemned as a pilgrimage shrine — Amos 5:5; 8:14
+- The length of the land at peace under Solomon — 1 Kings 4:25

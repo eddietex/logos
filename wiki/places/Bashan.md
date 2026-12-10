@@ -118,6 +118,11 @@ Source: stored WEB Numbers 21:21–35.
 
 **Joshua 12:1–24 — the list of kings.** Og's kingdom is recalled *to the border of the Geshurites and the Maacathites* (12:5); see [[Geshur]] and [[Maacath]] and [[The Kings Struck Down]].
 
+### Ben Geber's and Geber's districts — 1 Kings 4:13, 19
+
+*The region of Argob, which is in Bashan* (4:13), and *the country of … Og king of Bashan* (4:19): Bashan is in two of
+[[Solomon's Twelve Officers]]' districts, the sixth and the twelfth. Source: stored WEB 1 Kings 4:13, 19.
+
 ## Appears in
 
 - [[The Eastern Tribes Sent Home]] — Joshua 22:1–9.
@@ -142,6 +147,7 @@ Source: stored WEB Numbers 21:21–35.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
 - [[Sihon and Og]] — Numbers 21:21–35
 - [[The Kings Struck Down]] — Joshua 12:1–24; Og's kingdom.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:13, 19; Argob in Bashan; *Og king of Bashan*.
 
 ## Related places
 - [[Heshbon]] — Sihon’s center.
@@ -150,3 +156,4 @@ Source: stored WEB Numbers 21:21–35.
 ## Events here
 - Og’s kingdom, approached after the Jazer campaign (33). Following battle at Edrei, Israel kills Og, his sons, and his people and possesses his land (35). See [[Sihon and Og]].
 - Og's kingdom given to the eastern tribes (33). See [[Reuben, Gad, and the Land Beyond the Jordan]].
+- Divided between Solomon's sixth and twelfth provisioning districts — 1 Kings 4:13, 19

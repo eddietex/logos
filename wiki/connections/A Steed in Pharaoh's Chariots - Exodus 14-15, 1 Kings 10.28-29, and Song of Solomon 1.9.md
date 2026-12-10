@@ -73,3 +73,12 @@ to the Masorah*, 2026-10-28.
 stored WEB. The verse gives the reason as well as the rule: *"because Yahweh has said to you, 'You
 shall not go back that way again'"*. Buying Egypt's horses is pictured as a road back to Egypt.
 Source: stored WEB Deuteronomy 17:16.
+
+### *Forty thousand stalls* — 1 Kings 4:26
+
+Solomon's horses are first counted in [[Solomon's Officials and Provisions]]: *forty thousand stalls of horses for his
+chariots, and twelve thousand horsemen* (4:26; WLC 5:6), with *barley and straw for the horses and swift steeds* brought
+by the district officers (4:28). Chronicles has *four thousand stalls for horses and chariots* (2 Chronicles 9:25, WEB
+checked), and 1 Kings 10:26 has *one thousand four hundred chariots* (WEB checked); the twelve thousand horsemen agree
+throughout. Recorded, not harmonized. Source: stored WEB 1 Kings 4:26, 28. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.

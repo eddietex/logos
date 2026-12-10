@@ -103,7 +103,14 @@ Chronicles cites *the history of Nathan the prophet*
 among the records of David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), and credits him with Gad for the Levite
 musicians (2 Chronicles 29:25) (recalled, not checked). The heading of Psalm 51 sets the psalm *when Nathan the prophet
 came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether the Nathan whose sons serve Solomon
-(1 Kings 4:5) is the prophet or David's son, the text does not say.
+(1 Kings 4:5) is the prophet or David's son, the text does not say; see the section below.
+
+### *Azariah the son of Nathan … Zabud the son of Nathan* — 1 Kings 4:5
+
+Two sons of a Nathan hold office under Solomon: [[Azariah (son of Nathan)]] *over the officers*, and [[Zabud]], *chief
+minister, the king's friend*. **Not decided** whether their father is the prophet who brought Solomon to the throne
+(1:11–40) or [[Nathan (son of David)]]. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 1:11–40;
+4:5.
 
 ## Timeline / key events
 
@@ -137,6 +144,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 34, 38; *Let Zadok the priest and Nathan the prophet anoint him there king over Israel*.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44–45; in Jonathan's report; *Zadok the priest and Nathan the prophet
   have anointed him*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:5; *the son of Nathan*, twice; this Nathan or David's son.
 
 ## Related people
 
@@ -148,6 +156,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Samuel]] — the prophet who anointed David; Nathan's *God is with you* echoes his to Saul (1 Samuel 10:7)
 - [[Bathsheba]] — whom he counsels, and gives words for the king (1 Kings 1:11–14)
 - [[Zadok (son of Ahitub)]] — named with him to anoint Solomon, and the one who does (1 Kings 1:34, 39)
+- [[Azariah (son of Nathan)]] and [[Zabud]] — *the son of Nathan*; whether his sons, not decided
 
 ## Themes associated
 

@@ -70,3 +70,12 @@ them. So they were shut up to the day of their death, living in widowhood* (20:3
 Barzillai's scene (19:32–33) and here. In Ruth the sustainer is a grandson for a widow; here it is the king, for women
 he makes widows in all but name. See [[David's Ten Concubines]]. Source: stored WEB Ruth 4:15; 2 Samuel 19:32–33; 20:3.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### *Who provided food for the king and his household* — 1 Kings 4:7, 27
+
+The first of the *other uses* listed above is now ingested. *Wəḵilkəlû ʾeṯ-hammeleḵ wəʾeṯ-bêṯô* — *twelve officers … who
+provided food for the king and his household* (4:7), and again *those officers provided food for king Solomon* (4:27;
+WLC 5:7). In Joseph, Ruth, and Barzillai one person sustains another in famine, flight, or old age; here a nation, by a
+monthly roster, sustains a king in plenty. Two chapters on, the verb returns to need: ravens and a widow *sustain*
+Elijah (17:4, 9; not yet ingested). See [[Solomon's Officials and Provisions]] and [[Solomon's Twelve Officers]].
+Source: stored WEB 1 Kings 4:7, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

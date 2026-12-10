@@ -57,6 +57,14 @@ priests both counsels, and sends David word not to lodge at the fords but to cro
 
 Source: stored WEB 1 Samuel 16:10; 2 Samuel 6:21; 15:13, 34; 16:16–19; 17:5–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Baana the son of Hushai*; *the king's friend* — 1 Kings 4:5, 16
+
+Solomon's list has a *Zabud … the king's friend* (*rēʿēh hammeleḵ*, 4:5), the title Hushai bore as *David's friend*
+(*rēʿēh dāwiḏ*, 2 Samuel 15:37; 16:16), now an office in a roll; and among [[Solomon's Twelve Officers]] *Baana the son
+of Hushai, in Asher and Bealoth* (4:16). Whether Baana is this Hushai's son, the text does not say. See
+[[Solomon's Officials and Provisions]] and [[Zabud]]. Source: stored WEB 2 Samuel 15:37; 16:16; 1 Kings 4:5, 16. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Meets David at the top of the Mount of Olives with torn coat and earth on his head; sent back to Jerusalem to defeat
   Ahithophel's counsel; enters the city as Absalom does — 2 Samuel 15:32–37, [[David Flees Jerusalem]].
@@ -68,6 +76,8 @@ Source: stored WEB 1 Samuel 16:10; 2 Samuel 6:21; 15:13, 34; 16:16–19; 17:5–
   *like a bear robbed of her cubs*; his counsel preferred; word sent to David.
 - [[David Flees Jerusalem]] — 2 Samuel 15:32–37; *coat torn, and earth on his head*; *defeat for me the counsel of
   Ahithophel*; *David's friend*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:5, 16; *the king's friend*; *Baana the son of Hushai*, not
+  identified.
 
 ## Related people
 - [[David]] — whose *friend* he is (15:37; 1 Chronicles 27:33)
@@ -78,6 +88,8 @@ Source: stored WEB 1 Samuel 16:10; 2 Samuel 6:21; 15:13, 34; 16:16–19; 17:5–
 - [[Archites]] — his clan (15:32)
 - [[Barzillai (the Gileadite)]] — the other man who does not go with the king, and the other *burden* (2 Samuel
   19:35); see [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]]
+- [[Zabud]] — *the king's friend* under Solomon
+- [[Solomon's Twelve Officers]] — *Baana the son of Hushai*, perhaps his son
 
 ## Themes associated
 - [[Wisdom]]

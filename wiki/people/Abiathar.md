@@ -147,7 +147,7 @@ David fled (2 Samuel 15:24, 29), and the flight from Saul, when David told him *
 the house of Eli in Shiloh* (2:27). The narrator ties the dismissal to the man of God's word to [[Eli]] (1 Samuel 2:27–36),
 whose *man of yours, whom I don't cut off from my altar* (2:33) Abiathar has been read as since Nob; he is cut off from
 the altar now, alive. *The king put Zadok the priest in the place of Abiathar* (2:35). He says nothing in reply, and Kings
-does not narrate him again; 1 Kings 4:4 still lists *Zadok and Abiathar* as priests (stored WEB; not yet ingested), which
+does not narrate him again; 1 Kings 4:4 still lists *Zadok and Abiathar* as priests (see the section below), which
 is recorded, not resolved. Jeremiah was *one of the priests who were in Anathoth* (Jeremiah 1:1, WEB checked); descent
 from Abiathar is an inference neither book states.
 
@@ -156,6 +156,17 @@ See [[Abiathar Banished and Joab Killed]], [[A Man of Death - 1 Samuel 20.31, 26
 [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB Joshua 21:18; 1 Samuel
 2:27–36; 22:23; 2 Samuel 15:24, 29; 1 Kings 1:7; 2:22, 26–27, 35; 4:4. Psalm 132:1; Jeremiah 1:1 checked at bible-api.com
 (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *Zadok and Abiathar were priests* — 1 Kings 4:4
+
+*Wəṣāḏôq wəʾeḇyāṯār kōhănîm* — word for word David's second list (2 Samuel 20:25) — in the list of Solomon's princes,
+two chapters after he was *thrust … out from being priest to Yahweh* (2:27) and *the king put Zadok the priest in the
+place of Abiathar* (2:35). **Three readings recorded, none decided:** the list is a register of the whole reign and
+includes him for its first days; it was copied from an earlier roll and not corrected; or he kept the title without the
+office. The text gives the list no date and no comment, and this is the last time Kings names him. See
+[[Solomon's Officials and Provisions]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 20:25; 1 Kings 2:26–27, 35; 4:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
@@ -177,6 +188,7 @@ See [[Abiathar Banished and Joab Killed]], [[A Man of Death - 1 Samuel 20.31, 26
 - Judged *worthy of death*, spared for the ark and for David's hardships, sent to Anathoth, and thrust out of the
   priesthood *that he might fulfill Yahweh's word … concerning the house of Eli*; Zadok put in his place — 1 Kings
   2:26–27, 35, [[Abiathar Banished and Joab Killed]]
+- Still listed as priest with Zadok in Solomon's roll of princes — 1 Kings 4:4, [[Solomon's Officials and Provisions]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Abiathar the priest*; *they followed Adonijah and helped him*.
@@ -193,6 +205,8 @@ See [[Abiathar Banished and Joab Killed]], [[A Man of Death - 1 Samuel 20.31, 26
 - [[The Death of Adonijah]] — 1 Kings 2:22; named only; *and for Abiathar the priest*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–27, 35; *Go to Anathoth, to your own fields; for you are worthy
   of death*; *thrust … out from being priest to Yahweh*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:4; *Zadok and Abiathar were priests*; the tension with 2:26–35
+  recorded.
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)

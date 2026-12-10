@@ -438,6 +438,26 @@ the start, the text does not say; the verdict follows the answers. See [[Solomon
 [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]. Source: stored WEB 1 Kings 1:50–51; 2:25, 34, 46; 3:16–28.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Twelve officers over all Israel* — 1 Kings 4:1–28
+
+The reign set out as an administration. *King Solomon was king over all Israel* (4:1), and the list that follows gives
+his *princes* — a priest's son first, two scribes, the recorder, Benaiah over the army, *Zadok and Abiathar*, an officer
+over the officers, *the king's friend*, a steward *over the household*, and Adoniram *over the men subject to forced
+labor* (4:2–6) — then twelve officers over twelve districts, each to feed *the king and his household* for *a month in
+the year* (4:7–19). Two of them are his sons-in-law, married to [[Taphath]] and [[Basemath (daughter of Solomon)]], the
+only daughters of Solomon the Bible names (4:11, 15). He *ruled over all the kingdoms from the River to the land of the
+Philistines, and to the border of Egypt* and received their tribute (4:21); his bread for one day was thirty cors of
+fine flour and sixty of meal, with cattle, sheep, and game (4:22–23); *he had peace on all sides around him*, and *Judah
+and Israel lived safely, every man under his vine and under his fig tree, from Dan even to Beersheba, all the days of
+Solomon* (4:24–25). *Forty thousand stalls of horses* (4:26) are counted without comment, against Deuteronomy's *he
+shall not multiply horses to himself* (17:16); Chronicles has *four thousand* (2 Chronicles 9:25, WEB checked). Nothing
+in the unit is narrated once; everything recurs, *every man in his month*, *all the days of his life*. See
+[[Solomon's Officials and Provisions]], [[Solomon's Twelve Officers]],
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+[[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]], and
+[[From the River of Egypt to the Euphrates]]. Source: stored WEB Deuteronomy 17:16; 1 Kings 4:1–28. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -477,6 +497,9 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - Hears the case of two prostitutes and one living child; orders the child divided, and gives him to the woman who would
   rather lose him than see him killed; *all Israel … saw that the wisdom of God was in him* — 1 Kings 3:16–28,
   [[Solomon Judges Between Two Mothers]].
+- Sets ministers over the court and twelve officers over twelve districts to provision his house month by month; rules
+  from the River to the border of Egypt; peace, and *every man under his vine* — 1 Kings 4:1–28,
+  [[Solomon's Officials and Provisions]]
 
 ## Appears in
 
@@ -565,6 +588,11 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; *Get me a sword*; *Divide the living child in two*; *She is
   his mother*; *the wisdom of God was in him, to do justice*.
 - [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28; *King Solomon was king over all Israel*; *twelve officers*;
+  *every man under his vine and under his fig tree … all the days of Solomon*.
+- [[Solomon's Twelve Officers]]
+- [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]
+- [[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]]
 
 ## Related people
 
@@ -589,6 +617,10 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Pharaoh (of Solomon's time)]] — *Pharaoh king of Egypt*, his father-in-law by alliance (1 Kings 3:1)
 - [[Pharaoh's Daughter (of Solomon's time)]] — his Egyptian wife (1 Kings 3:1)
 - [[Two Mothers (of Solomon's time)]] — the two women whose case he judged (1 Kings 3:16–27)
+- [[Taphath]] and [[Basemath (daughter of Solomon)]] — his daughters, married to two of his officers (1 Kings 4:11, 15)
+- [[Solomon's Twelve Officers]] — who provision his house (1 Kings 4:7–19, 27–28)
+- [[Azariah (son of Zadok)]], [[Elihoreph]], [[Ahijah (son of Shisha)]], [[Azariah (son of Nathan)]], [[Zabud]], and
+  [[Ahishar]] — his ministers (1 Kings 4:2–6)
 
 ## Themes associated
 
@@ -602,3 +634,5 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Prayer]] — the answer to *Ask*, at Gibeon (1 Kings 3:6–9)
 - [[Judgment]] — *an understanding heart to judge your people* (1 Kings 3:9); *the judgment which the king had judged*
   (3:28)
+- [[Wealth and Possessions]] — a day's provision; forty thousand stalls (1 Kings 4:22–26)
+- [[Strife and Peacemaking]] — *peace on all sides around him* (1 Kings 4:24)

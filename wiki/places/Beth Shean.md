@@ -38,12 +38,21 @@ attempted.
 
 Source: stored WEB Joshua 17:1–13.
 
+### Baana's district — 1 Kings 4:12
+
+Baana the son of Ahilud's district, the fifth of the twelve: *Taanach and Megiddo, and all Beth Shean which is beside
+Zarethan, beneath Jezreel, from Beth Shean to Abel Meholah, as far as beyond Jokmeam* (4:12); see
+[[Solomon's Twelve Officers]]. Beth Shean, Taanach, and Megiddo are three of the five cities Manasseh *did not drive
+out* (Judges 1:27); the district is measured *from Beth Shean to Abel Meholah*, so the city is its axis. Source: stored
+WEB Joshua 3:16; Judges 1:27; 7:22; 1 Kings 4:12.
+
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10, 12; Saul's body fastened to its wall and taken down by Jabesh Gilead.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:12; *the street of Beth Shan, where the Philistines had hanged them*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
 
 ## Related places
 - [[Dor]] · [[Taanach]] · [[Megiddo]]
@@ -54,3 +63,4 @@ Source: stored WEB Joshua 17:1–13.
 - Allotment described in [[The Inheritance of Manasseh]].
 - The bodies of Saul and his sons fastened to the wall by the Philistines and taken down by night by the men of Jabesh
   Gilead — 1 Samuel 31:10–12, [[The Death of Saul and His Sons]].
+- In Solomon's fifth provisioning district — 1 Kings 4:12

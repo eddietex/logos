@@ -38,6 +38,13 @@ In the second list the scribe is *šəwāʾ* (written *šyʾ*). The list sits af
 not say whether the scribe is a new man or the same one under another spelling, and the wiki leaves it open as above.
 See [[Sheba's Revolt]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The sons of Shisha, scribes* — 1 Kings 4:3
+
+Solomon's list has two scribes, [[Elihoreph]] and [[Ahijah (son of Shisha)]], *the sons of Shisha* — the fourth spelling
+in the table above. If *Shisha* is this man, the scribe's office passed from father to two sons. The text does not say
+it, and the wiki does not decide it. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 4:3. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Scribe in David's court — 2 Samuel 8:17, [[David's Victories and Officials]]
 - *Sheva* scribe after Absalom's revolt — 2 Samuel 20:25, [[Sheba's Revolt]]
@@ -45,10 +52,12 @@ See [[Sheba's Revolt]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenS
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:25; *Sheva was scribe* (written *šyʾ*, read *šəwāʾ*).
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Seraiah was scribe*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:3; *Shisha*, father of Solomon's two scribes, if the same man.
 
 ## Related people
 - [[David]] — his king
 - [[Jehoshaphat (son of Ahilud)]] — the recorder listed with him (8:16)
+- [[Elihoreph]] and [[Ahijah (son of Shisha)]] — *the sons of Shisha*, perhaps his sons
 
 ## Themes associated
 - [[Kingship and Empire]]

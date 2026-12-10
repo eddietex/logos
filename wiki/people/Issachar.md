@@ -157,6 +157,13 @@ In Judah's camp, under Nethanel son of Zuar, second to move.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### A district of Solomon's — 1 Kings 4:17
+
+*Jehoshaphat the son of Paruah, in Issachar* (4:17). The tribe is one of four that give their names to
+[[Solomon's Twelve Officers]]' districts; the others are regions and city-lists drawn across tribal lines. Each district
+fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
+1 Kings 4:7, 17.
+
 ## Timeline / key events
 
 - Born to [[Leah]] after *"God listened to Leah"*; *"God has given me my hire"* — Genesis 30:17–18,
@@ -239,6 +246,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The March from Sinai]] — Numbers 10:15; in the first camp, under Nethanel.
 - [[The Song of Deborah]] — Judges 5:15; *the princes of Issachar were with Deborah*.
 - [[Tola and Jair]] — Judges 10:1; Tola, *a man of Issachar*, judges Israel.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:17; a provisioning district under one of the twelve officers.
 
 ## Related people
 

@@ -128,3 +128,12 @@ texts place the rest with David (Samuel) and with Solomon (Kings, Chronicles), a
 [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 2 Samuel 7:1,
 11; 8:1; WEB 1 Kings 5:3–4; 1 Chronicles 22:9 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
+
+### *He had peace on all sides around him* — 1 Kings 4:24
+
+*Wəšālôm hāyâ lô mikkol-ʿăḇārāyw missāḇîḇ* (4:24; WLC 5:4) — not *rest* (*nûaḥ*) but *peace*, with Deuteronomy's *all
+around* (*missāḇîḇ*, 12:10; 2 Samuel 7:1). The next verse gives Deuteronomy 12:10's other half, *so that you dwell in
+safety*: *Judah and Israel lived safely* (*lāḇeṭaḥ*, 4:25). Chronicles has the promise to David that his son will be *a
+man of peace* and be given *rest from all his enemies all around* (1 Chronicles 22:9, WEB checked); Kings reports the
+result without the promise. See [[Solomon's Officials and Provisions]]. Source: stored WEB Deuteronomy 12:10; 2 Samuel
+7:1; 1 Kings 4:24–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

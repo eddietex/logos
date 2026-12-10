@@ -568,6 +568,14 @@ to Egypt* (Deuteronomy 17:16); the verse makes no comment. See [[Solomon Asks fo
 [[Pharaoh (of Solomon's time)]], and [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source:
 stored WEB Deuteronomy 17:16; 1 Kings 3:1.
 
+### *The border of Egypt* — 1 Kings 4:21
+
+Solomon's rule reaches *to the border of Egypt* (*ʿaḏ-gəḇûl miṣrāyim*, 4:21) — the bound of the covenant with Abram,
+*from the river of Egypt* (Genesis 15:18), here given as the edge of a tribute empire. His *forty thousand stalls of
+horses* (4:26) stand under Deuteronomy's *nor cause the people to return to Egypt, to the end that he may multiply
+horses* (17:16). See [[Solomon's Officials and Provisions]]. Source: stored WEB Genesis 15:18; Deuteronomy 17:16;
+1 Kings 4:21, 26.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -912,6 +920,7 @@ stored WEB Deuteronomy 17:16; 1 Kings 3:1.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:5–8; *"He went down into Egypt"*, *"The Egyptians mistreated us"*, *"Yahweh brought us out of Egypt"*: the confession over the first fruits.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:6, 8; *When Jacob had come into Egypt*; the fathers brought out by Moses and Aaron.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *Pharaoh king of Egypt*, and his daughter.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:21, 26; *the border of Egypt*; the horses.
 
 ## Related places
 
@@ -1012,3 +1021,4 @@ stored WEB Deuteronomy 17:16; 1 Kings 3:1.
   [[The People Refuse the Land]]
 - Named in the oath Moses recalls (11). See [[Reuben, Gad, and the Land Beyond the Jordan]].
 - Solomon makes a marriage alliance with Pharaoh — 1 Kings 3:1, [[Solomon Asks for Wisdom]]
+- The southern limit of Solomon's dominion — 1 Kings 4:21

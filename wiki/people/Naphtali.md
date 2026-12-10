@@ -180,6 +180,13 @@ In Dan's camp, under Ahira son of Enan, last named of the twelve.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### A district of Solomon's — 1 Kings 4:15
+
+*Ahimaaz, in Naphtali (he also took Basemath the daughter of Solomon as wife)* (4:15). The tribe is one of four that
+give their names to [[Solomon's Twelve Officers]]' districts; the others are regions and city-lists drawn across tribal
+lines. Each district fed the king's household for *a month in the year* (4:7). See
+[[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 4:7, 15.
+
 ## Timeline / key events
 
 - Born to [[Bilhah]] and named by [[Rachel]]; *"I have wrestled with my sister… and have prevailed"* —
@@ -268,6 +275,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:78–83; gives twelfth, through Ahira.
 - [[The March from Sinai]] — Numbers 10:27; in the rear camp, under Ahira.
 - [[The Song of Deborah]] — Judges 5:18; *on the high places of the field*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:15; a provisioning district under one of the twelve officers.
 
 ## Related people
 

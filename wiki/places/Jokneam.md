@@ -23,6 +23,12 @@ Royal city whose king is counted in Joshua 12:22, *Jokneam in Carmel*. No battle
 
 Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigned.
 
+### Not the Jokmeam of 1 Kings 4:12
+
+Baana's district runs *as far as beyond Jokmeam* (4:12). The WLC spells that name *yoqmŏʿām*, this one *yoqnəʿām*; the
+wiki keeps them apart and files 4:12 at [[Jokmeam]]. Source: stored WEB Joshua 21:34; 1 Kings 4:12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -31,6 +37,7 @@ Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigne
 
 ## Related places
 - [[Carmel (mountain)]] — *Jokneam in Carmel* (12:22). · [[Kedesh]] — named beside it (12:22).
+- [[Jokmeam]] — a different town (1 Kings 4:12)
 
 ## Events here
 - Its king is struck (12:22); no account of the battle is given.

@@ -33909,3 +33909,102 @@ Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Deuteronomy,
 1 Kings, Proverbs). 2 Kings 6:24–31; 8:1–6; Hosea 11:8–9 checked at bible-api.com (`translation=web`), 2026-12-10; not
 stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
 Next: [[1 Kings]], *Solomon's Officials and Provisions* (4:1–28).
+
+## [2026-12-10] ingest | 1 Kings 4.1-28 — Solomon's Officials and Provisions
+
+Unattended run (`/ingest auto`). The reign as an administration: *King Solomon was king over all Israel*; eleven
+*princes* — Azariah son of Zadok *the priest*, Elihoreph and Ahijah *the sons of Shisha, scribes*, Jehoshaphat the
+recorder, Benaiah *over the army*, *Zadok and Abiathar were priests*, Azariah son of Nathan *over the officers*, Zabud
+*chief minister, the king's friend*, Ahishar *over the household*, Adoniram *over the men subject to forced labor*;
+twelve officers over twelve districts, each to provide for the king's household *a month in the year*; *Judah and
+Israel were numerous as the sand … eating and drinking and making merry*; rule *from the River to the land of the
+Philistines, and to the border of Egypt*, *from Tiphsah even to Gaza*; a day's bread for the palace; *peace on all
+sides*; *every man under his vine and under his fig tree, from Dan even to Beersheba, all the days of Solomon*; forty
+thousand stalls of horses; *they let nothing be lacking*. New passage [[Solomon's Officials and Provisions]]; new people
+[[Azariah (son of Zadok)]], [[Elihoreph]], [[Ahijah (son of Shisha)]], [[Azariah (son of Nathan)]], [[Zabud]],
+[[Ahishar]], [[Taphath]], [[Basemath (daughter of Solomon)]], and the group page [[Solomon's Twelve Officers]]; new places
+[[Makaz]], [[Elon Beth Hanan]], [[Arubboth]], [[Socoh (Arubboth)]], [[Jokmeam]], [[Bealoth (Asher)]], [[Tiphsah]]; new
+connections [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]
+(thread) and [[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]] (verbal-parallel).
+Revised: book [[1 Kings]] (box checked; overview paragraph; key themes, people, places); people [[Solomon]],
+[[Zadok (son of Ahitub)]], [[Abiathar]], [[Benaiah (son of Jehoiada)]], [[Jehoshaphat (son of Ahilud)]],
+[[Adoram (over the forced labor)]] (alias *Adoniram* added), [[Seraiah (scribe of David)]], [[Nathan (prophet)]],
+[[Nathan (son of David)]], [[Ahimaaz (son of Zadok)]], [[Hushai]], [[Shimei (with Rei)]], [[Jair (son of Manasseh)]],
+[[Sihon]], [[Og]], [[The Amorites]], [[Naphtali]], [[Asher]], [[Issachar]], [[Benjamin]], [[Judah]], and [[Uri]]
+(not-to-be-confused note); places [[Shaalabbin]], [[Beth Shemesh]], [[Hepher (city)]], [[Dor]], [[Taanach]],
+[[Megiddo]], [[Beth Shean]], [[Zarethan]], [[Jezreel]], [[Abel Meholah]], [[Ramoth]], [[Havvoth Jair]], [[Argob]],
+[[Bashan]], [[Mahanaim]], [[Gilead]], [[The Euphrates]], [[The Land of the Philistines]], [[Egypt]], [[Gaza]],
+[[Dan (city)]], [[Beersheba]], [[The Hill Country of Ephraim]], and cross-notes on [[Bealoth]], [[Jokneam]],
+[[Socoh (lowland)]], and [[Socoh (hill country)]]; themes [[Kingship and Empire]], [[Wealth and Possessions]],
+[[Famine and Plenty]], [[Joy and Enjoyment]], [[Strife and Peacemaking]], [[Land and Sojourning]],
+[[Slavery and Servitude]], and [[Priesthood]]; connections
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+[[Dust, Stars, and Sand - The Offspring Promises]], [[From the River of Egypt to the Euphrates]],
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]],
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]],
+[[Forced Labor at Gezer and the Command for the Inherited Cities]],
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]],
+[[None Shall Make You Afraid - The Covenant Blessing of Security]],
+[[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]],
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]], and
+[[A Steed in Pharaoh's Chariots - Exodus 14-15, 1 Kings 10.28-29, and Song of Solomon 1.9]] (new sections),
+[[Twelve Sons - Nahor, Ishmael, and Jacob]] and [[A Sure House - The Faithful Priest and the House of David]] (links);
+passages [[Abiathar Banished and Joab Killed]], [[Israel Asks for a King]], [[David Flees Jerusalem]],
+[[David's Victories and Officials]], and [[The Covenant Between the Pieces]] (forward references linked). Indexes:
+[[books/index|Books]] (1 Kings 11 / 50), nine new people rows (six A–E, three N–Z) and twenty-one revised, seven new
+place rows and twenty-three revised, eight theme rows, two new connection rows (D–H, T–Z) and twelve revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 587 passages, 519 people, 675 places, 88 themes, 1186
+connections).
+
+Judgment calls: boundary 4:1–28 as planned — 4:29 turns to wisdom. The WLC ends chapter 4 at 4:20 and numbers WEB
+4:21–34 as 5:1–14; the pages use the WEB's numbers and give the WLC's where they differ. Title as planned; no collision
+(Chronicles has no parallel to the list; 2 Chronicles 9:25–26 parallels only 4:21, 26). The twelve officers got one
+group page, following [[The Thirty]], because eleven are named nowhere else and five have only a patronymic; the six
+ministers of 4:2–6 who had no page got individual pages (precedent [[Ira (the Jairite)]], [[Seraiah (scribe of David)]]),
+and Solomon's two daughters got pages as the only named daughters of Solomon. Disambiguation: the two Azariahs qualified
+by father; *Ahijah (son of Shisha)* by father against [[Ahijah (son of Ahitub)]] and the coming Ahijah the Shilonite
+(11:29), who will need his own page; *Basemath (daughter of Solomon)* against [[Basemath (daughter of Elon)]]. *Adoniram
+the son of Abda* filed on the existing [[Adoram (over the forced labor)]] (same office; short form of the name) rather
+than renamed. *Ramoth Gilead* filed on [[Ramoth]] (Gad's *Ramoth in Gilead*); *Shaalbim* on [[Shaalabbin]] by WLC lemma;
+*the land of Hepher* on [[Hepher (city)]] with the identification left open; *Beth Shemesh* on the bare
+[[Beth Shemesh]] by its company. *Socoh* of 4:10 is a third town, made [[Socoh (Arubboth)]]; *Bealoth* of 4:16 is not
+Judah's, made [[Bealoth (Asher)]], the existing [[Bealoth]] keeping its bare name as [[Beth Shemesh]] did; *Jokmeam*
+(*yoqmŏʿām*) kept apart from [[Jokneam]] (*yoqnəʿām*). [[Tiphsah]] created bare; 2 Kings 15:16's Tiphsah, attacked *from
+Tirzah*, may be another town — to decide at that ingest. The tribes are person pages and each got a line; Judah's
+records its absence from the districts. The officer *Ahimaaz*, *Baana son of Hushai*, *Baana son of Ahilud*, *Shimei son
+of Ela*, and *Ben Abinadab* are not identified with Zadok's son, Hushai's family, Jehoshaphat's brother, the Shimei of
+1:8, or Jesse's son; the possibilities are recorded on both sides. Folded into existing pages rather than made new:
+the horses and Deuteronomy 17:16 on *Prolong His Days*; *kilkēl* on *Sustain Your Old Age*; 1 Samuel 8 on *Fields and
+Vineyards*; *lāḇeṭaḥ* on *None Shall Make You Afraid*; 4:24's *peace* on *Rest from All Your Enemies*.
+
+Tensions in the text, recorded and left open: *Zadok and Abiathar were priests* (4:4) two chapters after Abiathar's
+removal (2:26–27, 35) — three readings recorded (a roll of the whole reign, an older roll uncorrected, a title without
+the office), as [[Abiathar Banished and Joab Killed]] said this ingest would address; none decided. *The only officer
+who was in the land* (4:19) — Gilead or Judah, not decided. Forty thousand stalls (4:26) against Chronicles' four
+thousand (2 Chronicles 9:25) and 1 Kings 10:26's fourteen hundred chariots — not harmonized. Which Nathan fathered
+Azariah and Zabud (4:5) — not decided. Whether the list's silences (forced labor, the daily ration) are meant as cost —
+both readings recorded, with 12:4 ahead. Corrections caught before commit: a draft called Shaalbim and Beth Shemesh
+*Dan's allotment* — Joshua 19:41–42 lists *Irshemesh* and *Shaalabbin*, now said so; a draft said the gazelle, deer,
+and roebuck are *allowed to be eaten anywhere* (Deuteronomy 14:5 lists them as clean; 12:15 names the gazelle and deer
+for eating *within all your gates*), now said so; a draft quoted 12:4 as *grievous* — the WEB has *difficult*; a draft
+attributed 1 Kings 1:25 to [[Adonijah Takes Hold of the Altar]] — it is Nathan's report in
+[[Nathan and Bathsheba Before David]], now linked; a draft said *forty* and *four thousand* differ by *one word-ending*
+— rephrased to *ʾarbāʿîm* and *ʾarbaʿaṯ*.
+
+Lexical claims checked in the WLC (all 39 morphhb files, consonantal or lemma searches): *mlḵ ʿl kl yśrʾl* 1 Kings 4:1;
+1 Chronicles 14:8; 29:26; Nehemiah 13:26; *rēʿēh hammeleḵ* only 1 Kings 4:5 (*rēʿēh dāwiḏ* 2 Samuel 15:37; 16:16;
+*rēaʿ hammeleḵ* 1 Chronicles 27:33); *ʾăšer ʿal-habbayiṯ* 1 Kings 4:6; 16:9; 18:3; 2 Kings 10:5; 15:5; 18:18, 37; 19:2;
+Isaiah 22:15; 36:3, 22; 37:2; *kilkēl* (3557) as listed on the passage page; *nəṣîḇ* (5333) eleven verses incl. 1 Samuel
+10:5; 13:3–4; 2 Samuel 8:6, 14; 1 Kings 4:19; *baṯ-šəlōmōh* only 1 Kings 4:11, 15; *kaḥôl ʾăšer ʿal-hayyām lārōḇ* only
+2 Samuel 17:11; 1 Kings 4:20; *ʾōḵlîm wəšōṯîm* 1 Samuel 30:16; 1 Kings 1:25; 4:20; Job 1:13, 18; *ʾîš taḥaṯ gap̄nô
+wəṯaḥaṯ təʾēnāṯô* only 1 Kings 4:25; Micah 4:4; *yāšaḇ … lāḇeṭaḥ* eleven verses; *lōʾ-yarbeh-lô sûsîm* only Deuteronomy
+17:16; *ʾurwōṯ sûsîm* 1 Kings 4:26; 2 Chronicles 9:25; *tip̄saḥ* 1 Kings 4:24; 2 Kings 15:16; *barburîm* only 1 Kings
+4:23; *reḵeš* 1 Kings 4:28; Esther 8:10, 14; Micah 1:13.
+
+Sources: 1 Kings 4:1–28 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as
+cited on the pages (Genesis, Leviticus, Deuteronomy, Joshua, Judges, 1 and 2 Samuel, 1 Kings, Job). Checked at
+bible-api.com (`translation=web`), 2026-12-10, not stored: 1 Kings 5:13–16; 9:15–16, 22–23; 10:26; 2 Kings 15:16;
+18:31–32; 1 Chronicles 3:5; 6:8–10, 68; 22:9; 27:1, 33; 2 Chronicles 1:14; 9:25–26; Psalm 72:8; Micah 4:1–4; Zechariah
+3:8–10; John 1:48. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
+Next: [[1 Kings]], *Solomon's Wisdom* (4:29–34).

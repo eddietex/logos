@@ -24,19 +24,30 @@ See [[David's Victories and Officials]] and
 2 Samuel 8:16; 20:24. WEB 1 Kings 4:3; 1 Chronicles 18:15 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### *The recorder* — 1 Kings 4:3
+
+In Solomon's list as in both of David's: *Jehoshaphat the son of Ahilud, the recorder* (*hammazkîr*). Every other office
+in the lists changes hands or names; his does not. Nine verses later *Baana the son of Ahilud* is over Taanach, Megiddo,
+and Beth Shean (4:12), one of [[Solomon's Twelve Officers]]; whether he is Jehoshaphat's brother, the text does not say.
+See [[Solomon's Officials and Provisions]] and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
+2 Samuel 8:16; 20:24; 1 Kings 4:3, 12. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Recorder in David's court — 2 Samuel 8:16, [[David's Victories and Officials]]
 - Recorder still, after Absalom's revolt — 2 Samuel 20:24, [[Sheba's Revolt]]
-- Recorder under Solomon — 1 Kings 4:3 *(not yet ingested)*
+- Recorder under Solomon — 1 Kings 4:3, [[Solomon's Officials and Provisions]]
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Jehoshaphat the son of Ahilud was the recorder*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; *was recorder*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:3; *Jehoshaphat the son of Ahilud, the recorder*.
 
 ## Related people
 - [[David]] — his king
 - [[Joab]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]], [[Seraiah (scribe of David)]], and
   [[Benaiah (son of Jehoiada)]] — the officers listed with him (8:16–18)
+- [[Solomon's Twelve Officers]] — *Baana the son of Ahilud* (1 Kings 4:12), perhaps his brother
 
 ## Themes associated
 - [[Kingship and Empire]]

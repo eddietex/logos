@@ -49,6 +49,15 @@ See [[David Mourns for Absalom]],
 Source: stored WEB 2 Samuel 18:19–30. WEB 1 Kings 1:42 checked at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
+### *Ahimaaz, in Naphtali* — 1 Kings 4:15
+
+The eighth of [[Solomon's Twelve Officers]] is *Ahimaaz, in Naphtali (he also took Basemath the daughter of Solomon as
+wife)*. The text gives him no father, and does not say he is Zadok's son; the name is the same, and the runner who
+carried news to David would be of an age to hold office under Solomon. **Not identified.** If he is, Chronicles' line
+*Zadok … Ahimaaz … Azariah* (1 Chronicles 6:8–9, WEB checked) would make [[Azariah (son of Zadok)]] of 4:2 his son. See
+[[Solomon's Officials and Provisions]] and [[Basemath (daughter of Solomon)]]. Source: stored WEB 1 Kings 4:2, 15.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Sent back to Jerusalem with Zadok, to carry word to David — 2 Samuel 15:27, 36, [[David Flees Jerusalem]].
 - Carries the warning; the well at Bahurim — 2 Samuel 17:17–21, [[The Counsel of Ahithophel and Hushai]].
@@ -59,6 +68,7 @@ morphhb), 2026-12-09.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:17–21; at En Rogel; the well at Bahurim; *Arise and pass quickly over the
   water*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:27, 36; *Ahimaaz your son*.
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:15; *Ahimaaz, in Naphtali*; not identified with him.
 
 ## Related people
 - [[Zadok (son of Ahitub)]] — his father (15:27)
@@ -68,6 +78,8 @@ morphhb), 2026-12-09.
 - [[David]] — to whom he is to carry it (15:36), and to whom he runs from the battle (18:28–30)
 - [[Joab]] — who keeps him back, calls him *my son*, and lets him go (18:20–23)
 - [[Cushite Messenger (at Mahanaim)]] — the runner he outruns (18:21–23, 31–32)
+- [[Solomon's Twelve Officers]] — *Ahimaaz* over Naphtali, perhaps he
+- [[Azariah (son of Zadok)]] — his son in Chronicles' line, if the same Azariah
 
 ## Themes associated
 - [[Priesthood]]

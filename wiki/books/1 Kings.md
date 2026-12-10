@@ -188,6 +188,24 @@ before of Solomon, Adonijah's at the altar (1:50). See [[Her Heart Yearned - Gen
 [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]], and
 [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
 
+[[Solomon's Officials and Provisions]] (4:1–28) turns from narrative to list: the gift of 3:12–13 as a standing order.
+*King Solomon was king over all Israel* (4:1), as David's list began *David reigned over all Israel* (2 Samuel 8:15).
+Eleven *princes* follow — a priest's son first, two scribes *the sons of Shisha*, Benaiah over the army, *Zadok and
+Abiathar* still named as priests two chapters after Abiathar's removal (recorded, not resolved), *the king's friend*, a
+steward *over the household*, and Adoniram *over the men subject to forced labor* (4:2–6); see
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Then
+[[Solomon's Twelve Officers]], each to provide for *the king and his household … a month in the year* (4:7–19), over
+districts that are sometimes tribes and sometimes regions — and none in Judah. Two are the king's sons-in-law, married
+to [[Taphath]] and [[Basemath (daughter of Solomon)]]. *Judah and Israel were numerous as the sand which is by the sea …
+eating and drinking and making merry* (4:20); Solomon *ruled over all the kingdoms from the River to the land of the
+Philistines, and to the border of Egypt*, the bounds of Genesis 15:18 as the reach of tribute, *from Tiphsah even to
+Gaza* (4:21, 24); a day's bread for the palace (4:22–23); *peace on all sides*, and *Judah and Israel lived safely,
+every man under his vine and under his fig tree, from Dan even to Beersheba, all the days of Solomon* (4:24–25) — a
+picture Micah will promise again (Micah 4:4). *Forty thousand stalls of horses* (4:26) are counted against Deuteronomy's
+*he shall not multiply horses* (17:16) without comment, and Chronicles has *four thousand*. See
+[[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]] and
+[[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -216,7 +234,7 @@ merge, or reorder them freely.
 - [x] [[The Death of Shimei]] — 1 Kings 2:36–46
 - [x] [[Solomon Asks for Wisdom]] — 1 Kings 3:1–15
 - [x] [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28
-- [ ] Solomon's Officials and Provisions — 1 Kings 4:1–28
+- [x] [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28
 - [ ] Solomon's Wisdom — 1 Kings 4:29–34
 - [ ] Solomon's Treaty with Hiram — 1 Kings 5:1–18
 - [ ] The Building of the Temple — 1 Kings 6:1–38
@@ -320,6 +338,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Compassion and Mercy]] and [[Life and Death]] — *her heart yearned over her son … in no way kill him!* (3:26)
 - [[Deception]] and [[The Poor and the Vulnerable]] — two prostitutes, a child exchanged at midnight, and no witness
   (3:16–22)
+- [[Kingship and Empire]] — *twelve officers over all Israel*; *dominion … from Tiphsah even to Gaza* (4:7, 24)
+- [[Wealth and Possessions]] and [[Famine and Plenty]] — *Solomon's provision for one day*; *they let nothing be
+  lacking* (4:22–27)
+- [[Strife and Peacemaking]] and [[Land and Sojourning]] — *peace on all sides*; *every man under his vine … from Dan
+  even to Beersheba* (4:24–25)
+- [[Joy and Enjoyment]] — *eating and drinking and making merry* (4:20)
+- [[Slavery and Servitude]] — *over the men subject to forced labor*; the kingdoms *served Solomon* (4:6, 21)
+- [[Priesthood]] — *Azariah the son of Zadok, the priest*; *Zadok and Abiathar were priests* (4:2, 4)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -369,6 +395,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Two Mothers (of Solomon's time)]] — *two women who were prostitutes*; one gives up the living child to save him
   (3:16–27)
 - [[Solomon]] — *Get me a sword*; *She is his mother*; *the wisdom of God was in him* (3:16–28)
+- [[Solomon]] — *king over all Israel*; his princes, his officers, his table, his peace (4:1–28)
+- [[Azariah (son of Zadok)]], [[Elihoreph]], [[Ahijah (son of Shisha)]], [[Azariah (son of Nathan)]], [[Zabud]],
+  [[Ahishar]], and [[Adoram (over the forced labor)]] — the princes (4:2–6)
+- [[Abiathar]] — *Zadok and Abiathar were priests*, after his banishment (4:4)
+- [[Solomon's Twelve Officers]] — twelve districts, a month each (4:7–19, 27–28)
+- [[Taphath]] and [[Basemath (daughter of Solomon)]] — Solomon's daughters, married to two of the officers (4:11, 15)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -389,3 +421,8 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Zion]] — *David's city*, where Pharaoh's daughter is brought (3:1)
 - [[Gibeon]] — *the great high place*; the dream (3:4–5)
 - [[Jerusalem]] — *the wall around Jerusalem*; the ark (3:1, 15)
+- [[The Hill Country of Ephraim]], [[Dor]], [[Megiddo]], [[Beth Shean]], [[Ramoth]], [[Mahanaim]], and [[Gilead]] —
+  among the twelve districts (4:8–19)
+- [[The Euphrates]], [[Tiphsah]], [[Gaza]], [[The Land of the Philistines]], and [[Egypt]] — the bounds of the dominion
+  (4:21, 24)
+- [[Dan (city)]] and [[Beersheba]] — *from Dan even to Beersheba*, at peace (4:25)

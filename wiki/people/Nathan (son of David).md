@@ -22,7 +22,8 @@ connection). All three lists keep him third (2 Samuel 5:14; 1 Chronicles 3:5; 14
 Nathan, the son of David* (Luke 3:31, WEB checked; not ingested). Zechariah 12:12 names *the family of the house of
 Nathan* beside *the family of David's house* among the mourning families of Jerusalem (WEB checked; not ingested); the
 verse does not say whether this is David's son or the prophet. The Nathan whose sons serve Solomon, *Azariah the son of
-Nathan* and *Zabud the son of Nathan* (1 Kings 4:5, recalled, not checked), is also not identified by the text.
+Nathan* and *Zabud the son of Nathan* (1 Kings 4:5, stored WEB), is also not identified by the text;
+see the section below.
 
 See [[David Takes Jerusalem]] and
 [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
@@ -30,17 +31,26 @@ See [[David Takes Jerusalem]] and
 Source: stored WEB 2 Samuel 5:14; 7:2. WEB 1 Chronicles 14:4; Zechariah 12:12; Luke 3:31 checked at bible-api.com
 (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *The son of Nathan* — 1 Kings 4:5
+
+[[Azariah (son of Nathan)]], *over the officers*, and [[Zabud]], *chief minister, the king's friend*, are *sons of
+Nathan*. If this Nathan, Solomon's full brother (2 Samuel 5:14; 1 Chronicles 3:5), they are the king's nephews; if
+[[Nathan (prophet)]], the sons of the man who made him king. **Not decided.** See
+[[Solomon's Officials and Provisions]]. Source: stored WEB 2 Samuel 5:14; 1 Kings 4:5.
+
 ## Timeline / key events
 - Born to David in Jerusalem, third of eleven — 2 Samuel 5:14, [[David Takes Jerusalem]].
 
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:14; third of the sons born in Jerusalem.
 - [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]]
+- [[Solomon's Officials and Provisions]] — 1 Kings 4:5; *the son of Nathan*, twice; this Nathan or the prophet.
 
 ## Related people
 - [[Nathan (prophet)]] — the prophet with the same name, who enters at 7:2; the text does not connect them
 - [[David]] — his father
 - [[Solomon]] — his brother, the next in the list (5:14); by 1 Chronicles 3:5, of the same mother
+- [[Azariah (son of Nathan)]] and [[Zabud]] — *the son of Nathan*; whether his sons, not decided
 
 ## Themes associated
 - [[Birthright and the Firstborn]] — the order of the king's sons
