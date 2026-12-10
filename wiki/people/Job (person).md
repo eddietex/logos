@@ -523,6 +523,8 @@ speeches; each becomes a linked passage page as it is ingested.
   [[Spoken of Me the Thing That Is Right - The Verdict of Job 42.7]],
   [[Yahweh Turned the Captivity of Job - Restoration and the Double]], and
   [[An Inheritance Among Their Brothers - Job 42.15 and the Daughters of Zelophehad]].
+- [[Solomon's Wisdom]] — 1 Kings 4:30; not named; Solomon's wisdom *excelled the wisdom of all the children of the
+  east*, among whom Job was *the greatest* (Job 1:3).
 
 ## Related people
 

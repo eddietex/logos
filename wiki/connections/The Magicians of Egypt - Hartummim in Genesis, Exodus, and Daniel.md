@@ -115,6 +115,13 @@ acquired**, and **no professional body has a procedure for obtaining it.** **Isa
 about the counsellors of Egypt** — *"the princes of Zoan are fools … how do you say to Pharaoh, 'I am the
 son of the wise'?"* (19:11) — **and about Babylon's astrologers at 47:13.**
 
+### *All the wisdom of Egypt* — 1 Kings 4:30
+
+Genesis 41:8 sets Egypt's *magicians and wise men* (*ḥăḵāmeyhā*) beside its *ḥarṭummîm* and leaves both without an
+answer. 1 Kings 4:30 names the reputation they stood for — *all the wisdom of Egypt* — and sets Solomon's above it.
+Kings does not mention the magicians; the comparison is with Egypt's wisdom as a whole. See [[Solomon's Wisdom]].
+Source: stored WEB Genesis 41:8; 1 Kings 4:30.
+
 ## Significance
 
 **Three empires, three professional establishments, one word, and the same outcome each time.** The

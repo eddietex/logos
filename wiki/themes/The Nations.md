@@ -834,6 +834,17 @@ of the Maacathite* (23:34–39): men of the three powers David fought in chapter
 adds *Ithmah the Moabite* (1 Chronicles 11:46, WEB checked). Benaiah's victims include *the two … of Moab* and *a huge
 Egyptian* (23:20–21). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 10:6; 23:20–21, 34–39.
 
+### *All the nations all around* — 1 Kings 4:30–34
+
+Wisdom as what draws the nations. Solomon's wisdom *excelled the wisdom of all the children of the east and all the
+wisdom of Egypt* (4:30) — the verse concedes that the nations had wisdom of their own — *and his fame was in all the
+nations all around* (4:31). Then the movement reverses the tribute of 4:21: *people of all nations came to hear the
+wisdom of Solomon, sent by all kings of the earth, who had heard of his wisdom* (4:34). The nations bring tribute to the
+king's power in 4:21 and send listeners to his wisdom in 4:34. The queen of Sheba will be the instance (10:1–13), and
+Jesus will cite her against *this generation* (Matthew 12:42). See [[Solomon's Wisdom]] and
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]. Source: stored WEB 1 Kings 4:21, 30–34. Matthew
+12:42 checked at bible-api.com (`translation=web`), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1202,6 +1213,8 @@ Egyptian* (23:20–21). See [[David's Mighty Men]] and [[The Thirty]]. Source: s
 - [[Samson's Riddle]] — Judges 14:3–4; *the uncircumcised Philistines*; *the Philistines ruled over Israel*.
 - [[The Generations of Perez]] — Ruth 4:18–22; the line to David passes through a Moabite mother whom it does not name.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:2–3; *not of the children of Israel*; *that you may bless Yahweh's inheritance*.
+- [[Solomon's Wisdom]] — 1 Kings 4:30–34; the wisdom of the east and Egypt surpassed; *people of all nations came to
+  hear*.
 
 ## Related themes
 

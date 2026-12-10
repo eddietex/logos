@@ -7,6 +7,17 @@ tags: [person]
 
 ## Overview
 
+### Four names among Solomon's rivals — 1 Kings 4:31
+
+*He was wiser than all men; than Ethan the Ezrahite, Heman, Calcol, and Darda, the sons of Mahol* (1 Kings 4:31). Four
+of the five *sons of Zerah* of 1 Chronicles 2:6 — *Zimri, Ethan, Heman, Calcol, and Dara* (WEB checked) — in the same
+order, with *Darda* for *Dara*. Kings calls them *the sons of Mahol* and Chronicles *the sons of Zerah*; *the Ezrahite*
+(*hāʾezrāḥî*) is close to *the Zerahite* (*hazzarḥî*, Numbers 26:20; Joshua 7:17, WLC), but neither text equates them.
+**Recorded, not resolved.** If the two lists mean the same men, Zerah's line produced both Achan and the sages Solomon
+is measured against. See [[Solomon's Wisdom]], [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]],
+[[Darda]], and [[Mahol]]. Source: stored WEB 1 Kings 4:31; Numbers 26:20. 1 Chronicles 2:6 checked at bible-api.com
+(`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### Achan remembered — Joshua 22:20
 
 *Achan the son of Zerah* (20) shortens the lineage given in 7:1, 18 (son of Carmi, son of Zabdi,
@@ -84,6 +95,7 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
 - Numbers 26:20 — the Zerahites counted
 - Joshua 7:1, 18 — Achan, four generations down
 - 1 Chronicles 2:6 — five sons, including Ethan and Heman
+- 1 Kings 4:31 — four of the same names as the sages Solomon surpasses, *the sons of Mahol*
 - Matthew 1:3 — named in the genealogy of Jesus
 
 ## Appears in
@@ -99,6 +111,8 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:12; **listed among the seventy, with no sons given.** **His twin
   [[Perez]] is given two in the same verse** — **the register's last word on a birth order that was
   settled twice**
+- [[Solomon's Wisdom]] — 1 Kings 4:31; not named; four of his sons' names in 1 Chronicles 2:6 are the sages Solomon
+  surpasses.
 
 ## Related people
 
@@ -106,6 +120,9 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
 - [[Tamar (daughter-in-law of Judah)]] — his mother
 - [[Judah]] — his father
 - [[Esau]] — the previous elder twin to lose a birthright, though that one was traded and sworn away
+- [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], and [[Darda]] — his sons in 1 Chronicles 2:6; *the
+  sons of
+  Mahol* in 1 Kings 4:31
 
 ## Themes associated
 

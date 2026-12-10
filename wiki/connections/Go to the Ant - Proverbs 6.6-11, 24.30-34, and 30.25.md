@@ -147,6 +147,15 @@ household members and servants alike.
 Source: stored WEB Proverbs 31:10–31 and the local comparisons cited above, checked
 2026-10-27. No new source-language claim is made in this addition.
 
+### *He also spoke of animals* — 1 Kings 4:33
+
+1 Kings 4:33 credits Solomon with speech *of animals, of birds, of creeping things, and of fish*. The ant sayings are
+the nearest thing to that range in Proverbs, and the clearest of them, *the ants are not a strong people* (30:25), is
+Agur's, not Solomon's; *Go to the ant* (6:6) stands in the opening lectures under the book's heading. Kings reports the
+range and quotes none of it. See [[Solomon's Wisdom]] and
+[[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]]. Source: stored WEB
+Proverbs 6:6; 30:25; 1 Kings 4:33.
+
 ## Significance
 
 The sluggard is one of Proverbs' recurring types (10:26; 24:30–34; 26:13–16), and this is the

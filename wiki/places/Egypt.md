@@ -576,6 +576,16 @@ horses* (4:26) stand under Deuteronomy's *nor cause the people to return to Egyp
 horses* (17:16). See [[Solomon's Officials and Provisions]]. Source: stored WEB Genesis 15:18; Deuteronomy 17:16;
 1 Kings 4:21, 26.
 
+### *All the wisdom of Egypt* — 1 Kings 4:30
+
+*Solomon's wisdom excelled the wisdom of all the children of the east and all the wisdom of Egypt* (4:30). The verse
+grants Egypt its reputation for wisdom — Pharaoh had *magicians and wise men* who could not read his dreams (Genesis
+41:8), and Moses *was instructed in all the wisdom of the Egyptians* (Acts 7:22, WEB checked) — and ranks it below what
+God gave Solomon. Nine verses earlier Egypt was the south-western limit of his rule (4:21); here it is the south-western
+limit of the comparison. See [[Solomon's Wisdom]] and
+[[The Magicians of Egypt - Hartummim in Genesis, Exodus, and Daniel]]. Source: stored WEB Genesis 41:8; 1 Kings 4:21,
+30. Acts 7:22 checked at bible-api.com (`translation=web`), 2026-12-10.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -921,6 +931,7 @@ horses* (17:16). See [[Solomon's Officials and Provisions]]. Source: stored WEB 
 - [[Samuel's Farewell Address]] — 1 Samuel 12:6, 8; *When Jacob had come into Egypt*; the fathers brought out by Moses and Aaron.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *Pharaoh king of Egypt*, and his daughter.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:21, 26; *the border of Egypt*; the horses.
+- [[Solomon's Wisdom]] — 1 Kings 4:30; *all the wisdom of Egypt*, excelled by Solomon's.
 
 ## Related places
 

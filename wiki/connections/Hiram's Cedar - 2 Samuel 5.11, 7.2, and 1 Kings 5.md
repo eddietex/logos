@@ -15,6 +15,9 @@ tags: [connection]
   cedar trees be cut for me out of Lebanon* … *the two of them made a treaty together.*
 - **2 Chronicles 2:3** *(not yet ingested; WEB checked)* — *As you dealt with David my father, and sent him cedars to
   build him a house in which to dwell, so deal with me.*
+- [[Solomon's Wisdom]] — **1 Kings 4:33** — *He spoke of trees, from the cedar that is in Lebanon even to the hyssop
+  that grows
+  out of the wall.* Stored WEB.
 
 ## Analysis
 
@@ -45,6 +48,13 @@ me* (2:3).
 Later Hiram calls Solomon *my brother* over the cities of Cabul (9:13, WEB checked). The texts give the alliance the
 words of kinship and affection. Whether *love* here is treaty language (recalled, not checked) or personal, the text
 does not say.
+
+### The cedar as a subject before it is a material — 1 Kings 4:33
+
+The unit before Hiram's embassy names the cedar of Lebanon as the top of the range of Solomon's knowledge, *from the
+cedar that is in Lebanon even to the hyssop* (4:33). Seven verses later he asks Hiram to *command that cedar trees be
+cut for me out of Lebanon* (5:6). The king who spoke of the cedar is about to build with it. See [[Solomon's Wisdom]]
+and [[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]]. Source: stored WEB 1 Kings 4:33; 5:6.
 
 ## Significance
 

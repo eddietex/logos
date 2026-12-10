@@ -37,8 +37,7 @@ the revelation which his mother taught him"*. 22:17 is ingested in [[Thirty Exce
   [[Solomon Asks for Wisdom]].
 - **1 Kings 4:29–34** — *"Solomon's wisdom excelled the wisdom of all the children of the east and all
   the wisdom of Egypt … He spoke three thousand proverbs; and his songs numbered one thousand five. He
-  spoke of trees … he also spoke of animals, of birds, of creeping things, and of fish."* Not yet
-  ingested.
+  spoke of trees … he also spoke of animals, of birds, of creeping things, and of fish."* [[Solomon's Wisdom]].
 - **Job 1:3** — Job *"the greatest of all the children of the east"* — [[Job of Uz]].
 - **Ecclesiastes 1:1** — [[Vanity of Vanities]]; the heading identifies the Preacher as David's son,
   king in Jerusalem, without naming Solomon.
@@ -48,7 +47,8 @@ the revelation which his mother taught him"*. 22:17 is ingested in [[Thirty Exce
   but this closing unit is not yet ingested.
 - **Song of Solomon 1:1** — [[Love Better Than Wine]]; the heading explicitly associates the song with Solomon.
 - **Matthew 12:42** — *"she came from the ends of the earth to hear the wisdom of Solomon; and behold,
-  someone greater than Solomon is here."* Not yet ingested.
+  someone greater than Solomon is here."* Not yet ingested; see
+  [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]].
 
 All quotations from books other than Job and Proverbs are WEB, checked against bible-api.com
 (2026-10-25).
@@ -213,6 +213,26 @@ conceal a thing, but the glory of kings is to search out a matter* (25:2), at th
 Hezekiah king of Judah copied out* (25:1) — and the wiki notes the fit without claiming the proverb was drawn from the
 story. See [[Solomon Judges Between Two Mothers]] and [[The Glory of Kings]]. Source: stored WEB Proverbs 25:1–2;
 1 Kings 3:16–28.
+
+### The reputation now ingested — 1 Kings 4:29–34
+
+The verses the headings of Proverbs lean on are now in the wiki. *God gave Solomon abundant wisdom* (4:29) restates 3:12
+as done; the wisdom *excelled the wisdom of all the children of the east and all the wisdom of Egypt*, and four named
+sages (4:30–31); *He spoke three thousand proverbs; and his songs numbered one thousand five* (4:32). The numbers bear
+on the headings in two ways. Proverbs has 915 verses in the stored WEB and gives some of them to others (22:17; 24:23;
+30:1; 31:1), so the book does not claim to be the three thousand, and 4:32 does not claim the book holds them all; the
+relation is a selection, not an edition. And the subject range of 4:33 — trees *from the cedar … to the hyssop*,
+*animals, birds, creeping things, and fish* — is wider than the book's, as the Analysis above already noted: the four
+classes are the ones Genesis 1:26 lists for dominion, and in Proverbs the clearest nature sayings are Agur's, not
+Solomon's (30:24–28). The *songs* answer to the Song's heading (Song of Solomon 1:1) and to Psalms 72 and 127
+(*lišlōmōh*, WLC). Two of the four sages are credited with psalms, Heman with 88 and Ethan with 89. *The wisdom of
+Solomon* draws *all kings of the earth* (4:34), the general case of the queen of Sheba, which Matthew 12:42 cites. One
+phrase cuts across the book's own teaching: *rōḥaḇ lēḇ*, Solomon's *breadth of heart* (4:29), is the *proud heart* of
+Proverbs 21:4, in the collection headed at 10:1. See [[Solomon's Wisdom]], [[Ethan (the Ezrahite)]],
+[[Heman (the Ezrahite)]], [[Breadth of Heart - 1 Kings 4.29, Proverbs 21.4, Psalm 101.5, and Isaiah 60.5]],
+[[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]], and
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]. Source: stored WEB 1 Kings 4:29–34; Proverbs 21:4;
+30:24–28; Song of Solomon 1:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Significance
 

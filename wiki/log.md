@@ -34008,3 +34008,83 @@ bible-api.com (`translation=web`), 2026-12-10, not stored: 1 Kings 5:13–16; 9:
 18:31–32; 1 Chronicles 3:5; 6:8–10, 68; 22:9; 27:1, 33; 2 Chronicles 1:14; 9:25–26; Psalm 72:8; Micah 4:1–4; Zechariah
 3:8–10; John 1:48. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
 Next: [[1 Kings]], *Solomon's Wisdom* (4:29–34).
+
+## [2026-12-10] ingest | 1 Kings 4.29-34 — Solomon's Wisdom
+
+Unattended run (`/ingest auto`). The gift of Gibeon measured: *God gave Solomon abundant wisdom and understanding, and
+very great understanding, even as the sand that is on the seashore*; wisdom that *excelled the wisdom of all the
+children
+of the east and all the wisdom of Egypt*; *wiser than all men; than Ethan the Ezrahite, Heman, Calcol, and Darda, the
+sons of Mahol*; *his fame was in all the nations all around*; *three thousand proverbs* and *one thousand five* songs;
+of
+trees *from the cedar that is in Lebanon even to the hyssop that grows out of the wall*, and of *animals, birds,
+creeping
+things, and fish*; *people of all nations came to hear the wisdom of Solomon*. New passage [[Solomon's Wisdom]]; new
+people [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], [[Darda]], and [[Mahol]]; new connections
+[[Breadth of Heart - 1 Kings 4.29, Proverbs 21.4, Psalm 101.5, and Isaiah 60.5]] (verbal-parallel),
+[[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]] (verbal-parallel),
+[[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]] (verbal-parallel),
+and [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]] (typology). Revised: book [[1 Kings]] (box
+checked; overview paragraph; structure line; key themes, people, places); people [[Solomon]] (section, timeline entry
+replacing the *not yet ingested* line, appears-in, related people, themes), [[Zerah]] (1 Chronicles 2:6 and 1 Kings
+4:31 set side by side), [[The Children of the East]], and [[Job (person)]] (appears-in); places [[Egypt]] and
+[[Lebanon]]; themes [[Wisdom]], [[The Nations]], [[Creation]], [[Praise and Song]], [[Language and Speech]],
+[[Names and Naming]], and [[Kingship and Empire]]; connections
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]] (the *not yet ingested* label replaced, new
+section), [[Dust, Stars, and Sand - The Offspring Promises]] (label replaced, new section),
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]] (Ethan and Psalm 89),
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], [[Cleansing Beyond the Camp - Leviticus 14 and Numbers 19]],
+[[Go to the Ant - Proverbs 6.6-11, 24.30-34, and 30.25]], and
+[[The Magicians of Egypt - Hartummim in Genesis, Exodus, and Daniel]] (new sections); passage [[Job of Uz]] (forward
+reference linked). Indexes: [[books/index|Books]] (1 Kings 12 / 50), five new people rows (three A–E, two F–M) and four
+revised, two place rows, seven theme rows, four new connection rows (two A–C, two D–H) and seven revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 588 passages, 524 people, 675 places, 88 themes, 1190
+connections).
+
+Judgment calls: boundary 4:29–34 as planned — 5:1 turns to Hiram. *Heard* runs across the seam (4:34; 5:1), and the unit
+could be read as the preface to Hiram's embassy, but Hiram comes for David's sake and for the temple, not to hear
+wisdom, so the division stands. The WLC numbers this unit 5:9–14. Title as planned; no collision (Chronicles has no
+parallel to 4:29–34; 2 Chronicles 9:22–23 parallels 1 Kings 10:23–24). All four sages got individual pages, and *Mahol*
+one as well because the WEB prints it as a name; Ethan and Heman take *(the Ezrahite)* — Kings gives the gentilic to
+Ethan only, Psalm 88's heading to Heman — because Chronicles has further Ethans (6:42, 44) and a Levite Heman who may or
+may not be these men. *Darda* keeps the spelling of 4:31, with *Dara* (1 Chronicles 2:6) as an alias.
+[[Hiram (king of Tyre)]] was left off the passage's people list — he is not in these verses; the cedar link is carried by
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]]. The sand-on-the-seashore parallel was folded into the existing
+[[Dust, Stars, and Sand - The Offspring Promises]] rather than given a new page, because that page already lists the
+*śəp̄aṯ hayyām* verses.
+
+Tensions in the text, recorded and left open: *the sons of Mahol* (1 Kings 4:31) against *the sons of Zerah*
+(1 Chronicles
+2:6) for four of the same names; whether the sages are Zerah's line, Chronicles' Levite singers Heman son of Joel and
+Ethan son of Kishi, or both; whether *Mahol* is a father or *māḥôl*, *the dance*, and whether it covers all four names
+or only the last three — none decided. *Rōḥaḇ lēḇ*, Solomon's God-given *breadth of heart*, is the proud heart in its
+other two uses (Proverbs 21:4; Psalm 101:5) — both readings recorded (a neutral phrase colored by setting; a double
+sense
+made available by 11:4), neither decided. Whether the cedar-and-hyssop pairing recalls the cleansing rites, and whether
+the four animal classes recall Genesis 1:26, the text does not say; the pairings are recorded without claiming allusion.
+Three thousand proverbs against Proverbs' 915 verses (stored WEB count): recorded as a selection, not reconciled.
+Corrections caught before commit: a draft quoted 2 Samuel 8:13 as *David made himself a name* — the WEB has *David
+earned
+a reputation*, now given with the Hebrew *wayyaʿaś dāwiḏ šēm*; a draft called Agur's conies *the badger*, now *the
+conies* as the WEB has it; a draft gave Jesus' Greek *akousai tēn sophian Solomōnos* from memory — removed, as no Greek
+file was checked; a draft said Hiram's request came *five verses* after 4:33 — it is seven; a draft paraphrased Psalm
+89:38–45 — now quoted from 89:44, WEB checked.
+
+Lexical claims checked in the WLC (all 39 morphhb files, consonantal or lemma searches): *rōḥaḇ lēḇ/lēḇāḇ* (noun)
+only 1 Kings 5:9; Proverbs 21:4; Psalm 101:5 (verb with *lēḇāḇ* Isaiah 60:5); *kaḥôl ʾăšer ʿal-śəp̄aṯ hayyām* Genesis
+22:17; Joshua 11:4; 1 Samuel 13:5; 1 Kings 5:9 (Judges 7:12 with *šeʿal*); *bənê qeḏem* ten verses incl. Genesis 29:1;
+Judges 6:3, 33; 7:12; 8:10; Job 1:3; 1 Kings 5:10; *hāʾezrāḥî* (250) only 1 Kings 5:11; Psalm 88:1; 89:1; *Kalkōl*
+(3633) only 1 Kings 5:11; 1 Chronicles 2:6; *Dardaʿ* (1862) and *Māḥôl* (4235) only 1 Kings 5:11; *māḥôl* (4234) Psalm
+30:12; 149:3; 150:4; Jeremiah 31:4, 13; Lamentations 5:15; *ʾerez* with *ʾēzôḇ* only Leviticus 14:4, 6, 49, 51, 52;
+Numbers 19:6; 1 Kings 5:13; *ʾēzôḇ* ten verses; *bəhēmâ*, *ʿôp̄*, *remeś*, and *dāḡ/dāḡâ* in one verse only Genesis
+1:26;
+1 Kings 5:13; *ḥoḵmaṯ šəlōmōh* only 1 Kings 5:10, 14; 10:4; 2 Chronicles 9:3; *lišmōaʿ ʾeṯ-ḥoḵmāṯô* 1 Kings 10:24;
+2 Chronicles 9:23; *mišlê šəlōmōh* Proverbs 1:1; 10:1; 25:1; *lišlōmōh* Psalm 72:1; 127:1; Song of Solomon 1:1.
+
+Sources: 1 Kings 4:29–34 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as
+cited on the pages (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel, 1 Kings, Job,
+Proverbs, Ecclesiastes, Song of Solomon). Checked at bible-api.com (`translation=web`), 2026-12-10, not stored: 1
+Chronicles 2:6; 6:33, 42, 44; 15:17–19; 25:5; 2 Chronicles 9:22–23; Psalm 30:11; 51:7; 72:1; 88:1; 89:1, 44; 101:5;
+127:1; 149:3; Isaiah 19:11; 60:5; Jeremiah 49:7; Ezekiel 28:3; 2 Kings 14:9; Matthew 6:28–29; 12:42; Luke 11:31; Acts
+7:22. Psalm headings from the WLC (the WEB omits them). Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
+Next: [[1 Kings]], *Solomon's Treaty with Hiram* (5:1–18).

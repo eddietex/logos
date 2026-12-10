@@ -767,6 +767,14 @@ Two verses carry four verbs of speech — *says*, *spoke*, *said*, *spoke* — a
 confined to Job in the files checked; this is its only use in the narrative books. See [[David's Last Words]]. Source:
 stored WEB 2 Samuel 23:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *He spoke* — 1 Kings 4:32–33
+
+*Wayḏabbēr* three times in two verses: *he spoke three thousand proverbs*; *he spoke of trees*; *he also spoke of
+animals* (1 Kings 4:32–33). Solomon's wisdom is reported as speech, not writing — proverbs spoken, the range of subject
+given, and no word of it quoted. *Dibbēr ʿal*, *spoke of*, does not say whether the speech was observation, proverb, or
+fable; the only plant speeches in the wiki so far are fables (Judges 9:8–15). See [[Solomon's Wisdom]] and
+[[Jotham's Fable]]. Source: stored WEB Judges 9:8–15; 1 Kings 4:32–33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
@@ -1115,6 +1123,7 @@ stored WEB 2 Samuel 23:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:23; *"that which has gone out of your lips"*.
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:1–3; the bill of divorce written and put in her hand.
 - [[Samson's Riddle]] — Judges 14:12–18; the riddle, the counter-riddle, and *plowed with my heifer*.
+- [[Solomon's Wisdom]] — 1 Kings 4:32–33; *he spoke*, three times; three thousand proverbs, none quoted.
 
 ## Related themes
 

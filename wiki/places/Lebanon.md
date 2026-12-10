@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *The cedar that is in Lebanon* — 1 Kings 4:33
+
+*He spoke of trees, from the cedar that is in Lebanon even to the hyssop that grows out of the wall* (1 Kings 4:33). The
+cedar of Lebanon is the upper end of a merism — the greatest tree to the least plant — for the range of Solomon's
+knowledge. In the next unit it becomes material: *command that cedar trees be cut for me out of Lebanon* (5:6). In the
+WLC *cedar* and *hyssop* are otherwise named together only in the rites of cleansing (Leviticus 14; Numbers 19:6). See
+[[Solomon's Wisdom]], [[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]], and
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]]. Source: stored WEB Leviticus 14:4; Numbers 19:6; 1 Kings 4:33;
+5:6. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### The cedars of Lebanon — Judges 9:15
 
 In Jotham's fable the bramble threatens the greatest trees: *if not, let fire come out of the bramble,
@@ -132,6 +142,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; comparison, not a scene location.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the valley of Lebanon.
+- [[Solomon's Wisdom]] — 1 Kings 4:33; *from the cedar that is in Lebanon even to the hyssop*.
 
 ## Related places
 

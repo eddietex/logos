@@ -184,7 +184,8 @@ territory.
 - [[The Restoration of Job]] — Job 42:10–17 — the inventory of verse 3 doubled, and the ten children replaced rather than
   doubled.
 - Genesis 6:9; 17:1 — *tāmîm* of Noah and of Abraham.
-- 1 Kings 4:30 — Solomon's wisdom measured against *"the wisdom of all the children of the east"*.
+- [[Solomon's Wisdom]] — 1 Kings 4:30 — Solomon's wisdom measured against *"the wisdom of all the children of the
+  east"*.
 - Ezekiel 14:14, 20 — Noah, Daniel, and Job.
 - James 5:11 — *"you have heard of the perseverance of Job"*, the New Testament's only named
   reference to him.

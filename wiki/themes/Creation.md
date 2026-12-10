@@ -267,6 +267,16 @@ source-language terms or a direct quotation. See
 See [[Remember Your Creator]]. Source: stored WEB Ecclesiastes 11:7–12:8; comparison sources
 identified on the passage page.
 
+### From the cedar to the hyssop — 1 Kings 4:33
+
+*He spoke of trees, from the cedar that is in Lebanon even to the hyssop that grows out of the wall; he also spoke of
+animals, of birds, of creeping things, and of fish* (1 Kings 4:33). The king's knowledge is measured by the created
+order: every plant from greatest to least, and the four classes of animal life that stand together in one verse in the
+WLC only here and in Genesis 1:26, where the human is given *dominion* over them. The man named the animals (Genesis
+2:19–20); the king speaks of them. The text draws no comparison. See [[Solomon's Wisdom]] and
+[[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]]. Source: stored WEB
+Genesis 1:26; 2:19–20; 1 Kings 4:33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[The Song of Hannah]] — 1 Samuel 2:8; *the pillars of the earth are Yahweh's*.
@@ -431,6 +441,7 @@ identified on the passage page.
 - [[Wisdom at the Creation]] — Proverbs 8:22–31; depths, springs, mountains, heavens, the circle on the deep, and the sea's boundary, made with Wisdom present and delighting
 - [[A Good Name]] — Proverbs 22:2; Yahweh the maker of rich and poor.
 - [[Through Wisdom a House Is Built]] — Proverbs 24:3–4; The house built with creation's three gifts.
+- [[Solomon's Wisdom]] — 1 Kings 4:33; trees from cedar to hyssop; beasts, birds, creeping things, and fish.
 
 ## Related themes
 

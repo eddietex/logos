@@ -22,6 +22,8 @@ tags: [connection]
   sure* (stored WEB)
 - **Isaiah 55:3** *(not yet ingested; WEB checked)* — *an everlasting covenant with you, even the sure mercies of David*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:24–29** — *forever* five times; *confirm it forever, and do as you have spoken*
+- [[Solomon's Wisdom]] — **1 Kings 4:31** — *he was wiser than all men; than Ethan the Ezrahite* — the man to whom Psalm
+  89's heading credits the psalm (*maśkîl ləʾêṯān hāʾezrāḥî*, WLC 89:1).
 
 ## Analysis
 
@@ -64,6 +66,16 @@ house has both, kindness and the sword, *forever*. The rod of 7:14, *if he commi
 the sentence of 12:10 falls on David's house in his own lifetime. See
 [[The Sword Will Never Depart - Nathan's Sentence on David's House]]. Source: stored WEB 2 Samuel 7:13–16; 12:10. Hebrew
 WLC, 2026-12-09.
+
+### The psalmist named in Kings — 1 Kings 4:31
+
+Psalm 89, which states the promise both as *forever* and as *if*, is headed *a contemplation by Ethan the Ezrahite* (WLC
+89:1; the WEB omits the heading). 1 Kings 4:31 names *Ethan the Ezrahite* first among the sages Solomon is *wiser than*.
+If the heading and Kings mean the same man, the psalm that holds the two forms of the promise together, and laments *you
+have … thrown his throne down to the ground* (89:44, WEB checked), is credited to a sage of Solomon's time, or before
+it; the heading gives no date. Whether he is also the Levite singer *Ethan the son of Kishi* of 1 Chronicles 6:44 is not
+settled. See [[Ethan (the Ezrahite)]] and [[Solomon's Wisdom]]. Source: stored WEB 1 Kings 4:31. 1 Chronicles 6:44
+checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Significance
 

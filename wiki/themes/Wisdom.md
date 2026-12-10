@@ -984,6 +984,24 @@ answer show itself. The woman of Tekoa had flattered David as *wise, according t
 [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. Source: stored WEB 2 Samuel 14:20; 1 Kings 3:9,
 16–28. Hebrew WLC, 2026-12-10.
 
+### *Wiser than all men* — 1 Kings 4:29–34
+
+The gift of Gibeon measured five ways. By the sand: *abundant wisdom and understanding, and very great understanding*
+(*rōḥaḇ lēḇ*, *breadth of heart*), *even as the sand that is on the seashore* (4:29) — the figure of Abraham's
+offspring, used for the only time of something in one man. By the nations: it *excelled the wisdom of all the children
+of the east and all the wisdom of Egypt* (4:30), granting that wisdom exists outside Israel. By named men: *wiser than …
+Ethan the Ezrahite, Heman, Calcol, and Darda* (4:31), sages the reader is expected to know. By output: *three thousand
+proverbs*, *one thousand five* songs, on trees *from the cedar … to the hyssop* and on *animals, birds, creeping things,
+and fish* (4:32–33). And by its hearers: *people of all nations came to hear the wisdom of Solomon* (4:34). The wisdom
+of 3:16–28 was judicial; this is wisdom as knowledge of the world, the range Proverbs and the nature sayings of Agur
+(Proverbs 30:24–28) partly fill. The phrase *rōḥaḇ lēḇ* names the proud heart in its two other uses (Proverbs 21:4;
+Psalm 101:5). See [[Solomon's Wisdom]],
+[[Breadth of Heart - 1 Kings 4.29, Proverbs 21.4, Psalm 101.5, and Isaiah 60.5]],
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]], and
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. Source: stored WEB 1 Kings 4:29–34; Proverbs 21:4;
+30:24–28. Psalm 101:5 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1271,6 +1289,8 @@ answer show itself. The woman of Tekoa had flattered David as *wise, according t
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:9–13; *an understanding heart*; *a wise and understanding heart*; riches and
   honor unasked.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; the case without a witness; *the wisdom of God was in him, to do justice*.
+- [[Solomon's Wisdom]] — 1 Kings 4:29–34; wisdom *as the sand*; above the east, Egypt, and four named sages; three
+  thousand proverbs; the nations come to hear.
 
 ## Related themes
 

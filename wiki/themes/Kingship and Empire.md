@@ -1361,6 +1361,14 @@ Deuteronomy's *he shall not multiply horses to himself* (17:16), without comment
 [[Solomon's Officials and Provisions]]. Source: stored WEB Genesis 1:26, 28; Deuteronomy 17:16; 1 Samuel 8:11–17;
 1 Kings 4:1–28. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Sent by all kings of the earth* — 1 Kings 4:34
+
+The list of 4:1–28 measured the king by what came in — provisions, tribute, horses. 4:29–34 measures him by what goes
+out, and what that draws back: *people of all nations came to hear the wisdom of Solomon, sent by all kings of the
+earth, who had heard of his wisdom* (4:34). Kings who paid tribute to his rule (4:21) send to hear his wisdom. The
+wisdom asked for *to judge your people* (3:9) has become the kingdom's reputation abroad. See [[Solomon's Wisdom]] and
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]. Source: stored WEB 1 Kings 3:9; 4:21, 34.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1687,6 +1695,7 @@ Deuteronomy's *he shall not multiply horses to himself* (17:16), without comment
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; the king hears the case of two prostitutes; *they feared the king*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28; ministers, districts, tribute, *dominion … from Tiphsah even
   to Gaza*.
+- [[Solomon's Wisdom]] — 1 Kings 4:34; *all kings of the earth* send to hear the king's wisdom.
 
 ## Related themes
 

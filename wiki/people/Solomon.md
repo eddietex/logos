@@ -458,6 +458,27 @@ in the unit is narrated once; everything recurs, *every man in his month*, *all 
 [[From the River of Egypt to the Euphrates]]. Source: stored WEB Deuteronomy 17:16; 1 Kings 4:1–28. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *Wiser than all men* — 1 Kings 4:29–34
+
+The gift of 3:12 measured. *God gave Solomon abundant wisdom and understanding, and very great understanding* — *rōḥaḇ
+lēḇ*, *breadth of heart*, a phrase that elsewhere names the proud heart (Proverbs 21:4; Psalm 101:5) — *even as the sand
+that is on the seashore* (4:29), the figure that had counted Abraham's offspring and enemy armies. His wisdom *excelled
+the wisdom of all the children of the east and all the wisdom of Egypt*; he was *wiser than all men; than Ethan the
+Ezrahite, Heman, Calcol, and Darda, the sons of Mahol* — four named sages, two of them credited with Psalms 88 and 89,
+and four of the five *sons of Zerah* of 1 Chronicles 2:6 — *and his fame* (*šəmô*, *his name*) *was in all the nations
+all around* (4:30–31). *He spoke three thousand proverbs; and his songs numbered one thousand five* (4:32), on trees
+*from the cedar that is in Lebanon even to the hyssop that grows out of the wall*, and on *animals, birds, creeping
+things, and fish* (4:33) — the four classes of Genesis 1:26. *People of all nations came to hear the wisdom of Solomon*
+(4:34): the man who asked for *a hearing heart* (3:9) is heard by the kings of the earth, the general statement of which
+the queen of Sheba (10:1–13) will be the instance and to which Matthew 12:42 appeals. No proverb is quoted. See
+[[Solomon's Wisdom]], [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]],
+[[Breadth of Heart - 1 Kings 4.29, Proverbs 21.4, Psalm 101.5, and Isaiah 60.5]],
+[[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]],
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]], and
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. Source: stored WEB 1 Kings 3:9, 12; 4:29–34;
+Proverbs 21:4. Psalm 101:5; 1 Chronicles 2:6; Matthew 12:42 checked at bible-api.com (`translation=web`), 2026-12-10.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -477,7 +498,8 @@ in the unit is narrated once; everything recurs, *every man in his month*, *all 
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
   mother on his wedding day. [[Solomon's Wedding Procession]]
 
-- 1 Kings 4:29–34 *(not yet ingested)* — wisdom beyond the east and Egypt; three thousand proverbs.
+- 1 Kings 4:29–34 — wisdom *as the sand that is on the seashore*, beyond the east and Egypt and four named sages; three
+  thousand proverbs and a thousand and five songs; the nations come to hear. [[Solomon's Wisdom]]
 - 1 Kings 11:1–13 *(not yet ingested)* — his heart turned by his wives in old age.
 - Proverbs 1:1 — named in the book's heading. [[The Purpose of the Proverbs]]
 - Proverbs 25:1 — named in the heading of the collection copied by Hezekiah's men. [[The Glory of Kings]]
@@ -593,6 +615,12 @@ in the unit is narrated once; everything recurs, *every man in his month*, *all 
 - [[Solomon's Twelve Officers]]
 - [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]
 - [[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]]
+- [[Solomon's Wisdom]] — 1 Kings 4:29–34; *God gave Solomon abundant wisdom*; *wiser than all men*; *three thousand
+  proverbs*; *people of all nations came to hear the wisdom of Solomon*.
+- [[Breadth of Heart - 1 Kings 4.29, Proverbs 21.4, Psalm 101.5, and Isaiah 60.5]]
+- [[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]]
+- [[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]]
+- [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]
 
 ## Related people
 
@@ -621,6 +649,8 @@ in the unit is narrated once; everything recurs, *every man in his month*, *all 
 - [[Solomon's Twelve Officers]] — who provision his house (1 Kings 4:7–19, 27–28)
 - [[Azariah (son of Zadok)]], [[Elihoreph]], [[Ahijah (son of Shisha)]], [[Azariah (son of Nathan)]], [[Zabud]], and
   [[Ahishar]] — his ministers (1 Kings 4:2–6)
+- [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], and [[Darda]] — *the sons of Mahol*, the four sages he
+  is *wiser than* (1 Kings 4:31)
 
 ## Themes associated
 
@@ -636,3 +666,5 @@ in the unit is narrated once; everything recurs, *every man in his month*, *all 
   (3:28)
 - [[Wealth and Possessions]] — a day's provision; forty thousand stalls (1 Kings 4:22–26)
 - [[Strife and Peacemaking]] — *peace on all sides around him* (1 Kings 4:24)
+- [[The Nations]] — *all the nations all around*; *all kings of the earth* sent to hear him (1 Kings 4:31, 34)
+- [[Creation]] — he spoke of trees, animals, birds, creeping things, and fish (1 Kings 4:33)

@@ -206,11 +206,30 @@ picture Micah will promise again (Micah 4:4). *Forty thousand stalls of horses* 
 [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]] and
 [[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]].
 
+[[Solomon's Wisdom]] (4:29–34) measures the gift of 3:12 the way 4:1–28 measured the riches. *God gave Solomon abundant
+wisdom and understanding, and very great understanding* — *rōḥaḇ lēḇ*, *breadth of heart*, elsewhere the proud heart
+(Proverbs 21:4; Psalm 101:5) — *even as the sand that is on the seashore* (4:29), the figure of Abraham's offspring and
+of enemy armies, here for the only time the measure of one man. It *excelled the wisdom of all the children of the east
+and all the wisdom of Egypt*; he was *wiser than all men; than Ethan the Ezrahite, Heman, Calcol, and Darda, the sons of
+Mahol* — two of them named in the headings of Psalms 88 and 89, four of them *the sons of Zerah* in 1 Chronicles 2:6, a
+difference recorded, not resolved (4:30–31). *He spoke three thousand proverbs; and his songs numbered one thousand
+five*, of trees *from the cedar that is in Lebanon even to the hyssop that grows out of the wall* — the two plants
+otherwise named together only in the rites of cleansing — and of *animals, birds, creeping things, and fish*, the four
+classes of Genesis 1:26 (4:32–33). *People of all nations came to hear the wisdom of Solomon* (4:34): the king who asked
+for *a hearing heart* (3:9) is heard by the kings of the earth, the general case of which the queen of Sheba (10:1–13)
+will be the instance. No proverb is quoted. See
+[[Breadth of Heart - 1 Kings 4.29, Proverbs 21.4, Psalm 101.5, and Isaiah 60.5]],
+[[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]],
+[[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]],
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]], and
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
    settling of accounts with Adonijah, Abiathar, Joab, and Shimei.
-2. **Solomon's reign** (3–11) — the dream at Gibeon and the two mothers; the officials and the provisions; Hiram, the
+2. **Solomon's reign** (3–11) — the dream at Gibeon and the two mothers; the officials and the provisions; the wisdom
+   beyond the east and Egypt; Hiram, the
    temple, the palace, and the bronze work; the dedication; the second appearance; the queen of Sheba and the gold; the
    wives, the adversaries, Ahijah's torn garment, and Solomon's death.
 3. **The kingdom divided** (12–16) — Rehoboam at Shechem; Jeroboam's calves; the man of God from Judah; the kings of
@@ -235,7 +254,7 @@ merge, or reorder them freely.
 - [x] [[Solomon Asks for Wisdom]] — 1 Kings 3:1–15
 - [x] [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28
 - [x] [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28
-- [ ] Solomon's Wisdom — 1 Kings 4:29–34
+- [x] [[Solomon's Wisdom]] — 1 Kings 4:29–34
 - [ ] Solomon's Treaty with Hiram — 1 Kings 5:1–18
 - [ ] The Building of the Temple — 1 Kings 6:1–38
 - [ ] Solomon's Palace — 1 Kings 7:1–12
@@ -346,6 +365,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Joy and Enjoyment]] — *eating and drinking and making merry* (4:20)
 - [[Slavery and Servitude]] — *over the men subject to forced labor*; the kingdoms *served Solomon* (4:6, 21)
 - [[Priesthood]] — *Azariah the son of Zadok, the priest*; *Zadok and Abiathar were priests* (4:2, 4)
+- [[Wisdom]] — *abundant wisdom … even as the sand*; *wiser than all men*; *three thousand proverbs* (4:29–32)
+- [[The Nations]] — *the children of the east*, Egypt; *people of all nations came to hear* (4:30, 34)
+- [[Creation]] — *from the cedar … to the hyssop*; *animals, birds, creeping things, and fish* (4:33)
+- [[Praise and Song]] — *his songs numbered one thousand five* (4:32)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -401,6 +424,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Abiathar]] — *Zadok and Abiathar were priests*, after his banishment (4:4)
 - [[Solomon's Twelve Officers]] — twelve districts, a month each (4:7–19, 27–28)
 - [[Taphath]] and [[Basemath (daughter of Solomon)]] — Solomon's daughters, married to two of the officers (4:11, 15)
+- [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], and [[Darda]] — *the sons of [[Mahol]]*, the sages
+  Solomon is *wiser than* (4:31)
+- [[The Children of the East]] — the wisdom Solomon's *excelled* (4:30)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -426,3 +452,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[The Euphrates]], [[Tiphsah]], [[Gaza]], [[The Land of the Philistines]], and [[Egypt]] — the bounds of the dominion
   (4:21, 24)
 - [[Dan (city)]] and [[Beersheba]] — *from Dan even to Beersheba*, at peace (4:25)
+- [[Egypt]] — *all the wisdom of Egypt* (4:30)
+- [[Lebanon]] — *the cedar that is in Lebanon* (4:33)

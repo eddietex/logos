@@ -297,6 +297,16 @@ of Israel* (recalled, not checked). See [[David's Last Words]] and
 [[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]]. Source: stored WEB Exodus 15:2; 2 Samuel 1:23;
 23:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *His songs numbered one thousand five* — 1 Kings 4:32
+
+*He spoke three thousand proverbs; and his songs* (*šîrô*) *numbered one thousand five* (1 Kings 4:32). The Song of
+Songs is headed *which is Solomon's* (Song of Solomon 1:1), and two psalms carry *lišlōmōh* (Psalm 72:1; 127:1, WLC);
+none of the thousand and five is quoted in Kings. Two of the four sages he surpasses, Ethan and Heman, are credited with
+psalms (88; 89) and in Chronicles are David's singers (1 Chronicles 15:17, 19); and *the sons of Mahol* may mean *the
+sons of the dance*. See [[Solomon's Wisdom]], [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Mahol]], and
+[[Love Better Than Wine]]. Source: stored WEB 1 Kings 4:31–32; Song of Solomon 1:1. 1 Chronicles 15:17–19 checked at
+bible-api.com (`translation=web`), 2026-12-10. Psalm headings WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
@@ -342,6 +352,7 @@ of Israel* (recalled, not checked). See [[David's Last Words]] and
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; the upward description.
 - [[The Two Silver Trumpets]] — Numbers 10:10; the trumpets that later join the temple song.
 - [[The Song of Deborah]] — Judges 5:1–31; a victory song after the prose account.
+- [[Solomon's Wisdom]] — 1 Kings 4:32; *his songs numbered one thousand five*; Ethan and Heman, the psalmists.
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

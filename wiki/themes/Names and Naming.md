@@ -621,6 +621,14 @@ the names differ in Chronicles (*Josheb Basshebeth* and *Jashobeam*; *Mebunnai* 
 Source: stored WEB Genesis 46:8; Exodus 1:1; Numbers 13:16; 2 Samuel 23:8, 18, 22. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
 
+### *His name was in all the nations* — 1 Kings 4:31
+
+*Wayhî-šəmô ḇəḵol-haggôyim sāḇîḇ* — *his fame was in all the nations all around* (1 Kings 4:31): *šēm*, *name*, rendered
+*fame*. David *made a name* by victory (*wayyaʿaś dāwiḏ šēm*, 2 Samuel 8:13; the WEB's *earned a reputation*); Solomon's
+name is not said to be made, and it is carried by wisdom beyond Israel's borders. The queen of Sheba will come having
+*heard of the fame of Solomon concerning Yahweh's name* (10:1). See [[Solomon's Wisdom]]. Source: stored WEB 2 Samuel
+8:13; 1 Kings 4:31; 10:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -849,6 +857,7 @@ Source: stored WEB Genesis 46:8; Exodus 1:1; Numbers 13:16; 2 Samuel 23:8, 18, 2
 - [[Samson Against the Philistines at Lehi]] — Judges 15:17–19; Ramath Lehi and En Hakkore.
 - [[The Birth of Obed]] — Ruth 4:14, 17; *let his name be famous in Israel*; the neighbor women name Obed, *A son is born to Naomi*.
 - [[The Generations of Perez]] — Ruth 4:18–22; a genealogy of ten names; *Salmah* and *Salmon*.
+- [[Solomon's Wisdom]] — 1 Kings 4:31; *his name was in all the nations all around*.
 
 ## Related themes
 

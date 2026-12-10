@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### The wisdom Solomon's excelled — 1 Kings 4:30
+
+*Solomon's wisdom excelled the wisdom of all the children of the east and all the wisdom of Egypt* (1 Kings 4:30). For
+the first time the phrase names not raiders or a homeland but a reputation: the east was known for its wise, as Egypt
+was, and Solomon is set above both. Job, *the greatest of all the children of the east* (Job 1:3), belongs to the same
+world. The verse before measures Solomon's understanding *as the sand that is on the seashore* (4:29); Judges 7:12 is
+the one verse in the WLC with both *the children of the east* and that *sand*, where it counted their camels. See
+[[Solomon's Wisdom]] and [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. Source: stored WEB Judges
+7:12; Job 1:3; 1 Kings 4:29–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### Fifteen thousand left — Judges 8:10
 
 *About fifteen thousand men, all who were left of all the army of the children of the east; for there fell
@@ -55,6 +65,7 @@ Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-15.
 - Raid Israel's harvests with Midian and Amalek — Judges 6:3
 - Encamp with them in the valley of Jezreel — Judges 6:33
 - Lie along the valley *like locusts for multitude* — Judges 7:12
+- Their wisdom excelled by Solomon's — 1 Kings 4:30
 
 ## Appears in
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:10; fifteen thousand left of their army, struck at Karkor.
@@ -64,13 +75,16 @@ Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-15.
 - [[The Death of Abraham and the Line of Ishmael]] — Genesis 25:6; *eastward, to the east country*.
 - [[Jacob, Leah, and Rachel]] — Genesis 29:1; Jacob comes to their land.
 - [[Job of Uz]] — Job 1:3; Job is the greatest of them.
+- [[Solomon's Wisdom]] — 1 Kings 4:30; *all the wisdom of the children of the east*, excelled by Solomon's.
 
 ## Related people
 - [[Amalek]] — always named beside them in Judges.
 - [[Keturah]] — whose sons were sent to the east country.
 - [[Jacob]] — who came to their land.
 - [[Job (person)]] — the greatest of them.
+- [[Solomon]] — whose wisdom excelled theirs.
 
 ## Themes associated
 - [[The Nations]]
 - [[War]]
+- [[Wisdom]]

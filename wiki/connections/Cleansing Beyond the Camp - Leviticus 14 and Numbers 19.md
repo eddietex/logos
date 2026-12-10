@@ -32,6 +32,14 @@ priest, burner, and ash-gatherer temporarily unclean (7–10). That is prescribe
 not rebellion. The text provides no explanation of the mechanism behind this reversal.
 Sources: stored WEB Leviticus 14:1–20; Numbers 5:1–4; 9:1–14; 19:1–22.
 
+### Cedar and hyssop outside the rites — 1 Kings 4:33
+
+Both rites use *cedar wood, scarlet, and hyssop* (Leviticus 14:4, 6; Numbers 19:6). In the WLC the cedar and the hyssop
+are named in one verse otherwise only at 1 Kings 4:33, where they are the ends of the range of Solomon's knowledge,
+*from the cedar that is in Lebanon even to the hyssop that grows out of the wall*. See
+[[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]] and [[Solomon's Wisdom]]. Source: stored
+WEB Leviticus 14:4, 6; Numbers 19:6; 1 Kings 4:33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Significance
 
 Exclusion, accommodation, and restoration belong together in [[Clean and Unclean]].
