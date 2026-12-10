@@ -870,6 +870,14 @@ Shimei names what he did *perversely* (*heʿĕwâ*, the verb of *ʿāwōn*, *ini
 (19:19–20), asking that it not be *imputed* or *remembered*. See [[Shimei and Mephibosheth Meet the King]] and
 [[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC, 2026-12-09.
 
+### *I have sinned greatly* — 2 Samuel 24:10, 17
+
+The census is the last sin the book narrates, and the only one David names before anyone accuses him: *David's heart
+struck him after he had counted the people … I have sinned greatly in that which I have done* (24:10). The text does not
+say what the sin was. When he sees the angel he adds a third verb, *I have sinned, and I have done perversely* (24:17).
+The same chapter says the anger was *against Israel* before the order was given (24:1); the two statements stand
+together, unresolved. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1187,6 +1195,7 @@ Shimei names what he did *perversely* (*heʿĕwâ*, the verb of *ʿāwōn*, *ini
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:4; *"You shall not cause the land to sin"*.
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:15–16; the withheld wage as *"sin to you"*, and each man's own sin.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10, 19–23; the confession, the request named as evil, and prayerlessness named as sin.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:10, 17; *I have sinned greatly*; *I have done perversely*.
 
 ## Related themes
 

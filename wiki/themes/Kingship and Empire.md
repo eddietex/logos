@@ -1240,6 +1240,13 @@ Chronicles frames the same roll as the men who *showed themselves strong with hi
 [[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. Source: stored WEB 1 Samuel 22:14; 2 Samuel
 23:8, 15–17, 23.
 
+### *That I may know the sum of the people* — 2 Samuel 24:2–9
+
+The last act of David's reign in 2 Samuel is a count of his kingdom's fighting men, ordered *that I may know the sum*
+(24:2) and carried out over Joab's objection, *the king's word prevailed* (24:4): eight hundred thousand in Israel and
+five hundred thousand in Judah (24:9). The king's heart strikes him for it (24:10), and the shepherd of 5:2 ends the
+book asking that the punishment fall on him rather than on *these sheep* (24:17). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1548,6 +1555,7 @@ Chronicles frames the same roll as the men who *showed themselves strong with hi
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13–14; the kingdom that would have been established forever.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the first king dies in battle, his head and armor taken as trophies.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1–7; the men of Judah anoint David king over *the house of Judah* at Hebron.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:2–9, 17; the count of the kingdom; *these sheep*.
 
 ## Related themes
 

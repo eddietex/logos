@@ -23,7 +23,14 @@ Asher’s border turns *to Ramah, to the fortified city of Tyre* (29). The verse
 
 Source: stored WEB Joshua 19:24–48. No precise modern site is assigned.
 
+### *The stronghold of Tyre* — 2 Samuel 24:7
+
+The census reaches *the stronghold of Tyre* (*miḇṣar-ṣōr*, 24:7) before turning south through *all the cities of the
+Hivites, and of the Canaanites*. Tyre's king Hiram was David's builder (5:11); the text does not say whether Tyre was
+counted. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *the stronghold of Tyre*, on the census route.
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; Hiram king of Tyre sends cedar and craftsmen.
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.
 

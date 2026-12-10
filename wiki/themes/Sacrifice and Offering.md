@@ -1035,6 +1035,13 @@ the other verb, *šāp̄aḵ* (1 Samuel 7:6). See [[David's Mighty Men]] and
 [[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]. Source: stored WEB Genesis 35:14; Numbers 28:7;
 1 Samuel 7:6; 2 Samuel 23:16–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Which cost me nothing* — 2 Samuel 24:22–25
+
+Araunah offers the king everything an offering needs: *the cattle for the burnt offering, and the threshing instruments
+and the yokes of the oxen for the wood* (24:22). David refuses: *I will not offer burnt offerings to Yahweh my God which
+cost me nothing* (*ḥinnām*, 24:24). He buys floor and oxen, builds the only altar he is said to build, and offers *burnt
+offerings and peace offerings* (24:25). See [[David's Census and the Threshing Floor]] and [[For the Full Price - Machpelah and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1323,6 +1330,7 @@ the other verb, *šāp̄aḵ* (1 Samuel 7:6). See [[David's Mighty Men]] and
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:1–8; the offerings by fire as Levi's food; shoulder, cheeks, and inner parts (3).
 - [[The Announcement of Samson's Birth]] — Judges 13:15–23; the meal refused, the burnt offering given to Yahweh, the angel ascending in its flame.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:9–12; the king's burnt offering, *to entreat the favor of Yahweh*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:22–25; *burnt offerings … which cost me nothing*; the altar on the threshing floor.
 
 ## Related themes
 

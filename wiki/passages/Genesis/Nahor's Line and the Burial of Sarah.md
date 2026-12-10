@@ -459,7 +459,8 @@ promise fulfilled. It is the promise given something to stand on.
   Shechem from the sons of Hamor that Genesis assigns to Jacob.
 - Hebrews 11:9–16 — the patriarchs as *"strangers and pilgrims"* seeking *"a better country"*; the
   New Testament's reading of why Abraham lived in tents and bought a grave.
-- 2 Samuel 24:24; 1 Kings 16:24; Jeremiah 32:9 — the Bible's other recorded land prices.
+- 2 Samuel 24:24 ([[David's Census and the Threshing Floor]]); 1 Kings 16:24; Jeremiah 32:9 — the Bible's other recorded land prices. See
+  [[For the Full Price - Machpelah and the Threshing Floor]].
 - Job 1:1; 32:2; Lamentations 4:21; Jeremiah 25:23 — Uz and Buz elsewhere.
 - Ruth 4:1–12 — a field bought before the elders at Bethlehem's gate — [[Bought Before All Who Went In at the Gate - Machpelah and the Field of Elimelech]]
 

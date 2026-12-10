@@ -1,0 +1,72 @@
+---
+type: person
+also_known_as: [Araunah the Jebusite, ʾĂrawnâ, Ornan (1 Chronicles 21)]
+tags: [person]
+---
+# Araunah
+
+## Overview
+
+### *Araunah the Jebusite* — 2 Samuel 24:16–24
+
+He is named first as a place-marker: *Yahweh's angel was by the threshing floor of Araunah the Jebusite* (24:16). The
+plague stops at his floor before he or David knows it, and the prophet then sends David there: *Go up, build an altar to
+Yahweh on the threshing floor of Araunah the Jebusite* (24:18). He is the last Jebusite named in 2 Samuel, still holding
+ground in the city David took *against the Jebusites, the inhabitants of the land* (5:6). The text gives no father, no
+age, and no account of how he came to keep a floor in David's city.
+
+*Araunah looked out, and saw the king and his servants coming on toward him. Then Araunah went out, and bowed himself
+before the king with his face to the ground* (24:20). He asks why the king has come, and on hearing that David wants to
+buy the floor for an altar, offers it all: *Let my lord the king take and offer up what seems good to him. Behold, the
+cattle for the burnt offering, and the threshing instruments and the yokes of the oxen for the wood. All this, O king,
+does Araunah give to the king.* He adds a blessing: *May Yahweh your God accept you* (24:22–23). A Jebusite speaks of
+*Yahweh your God* and of acceptance (*rāṣâ*), the word of an offering received; the text does not say whether he worships
+Yahweh himself. David refuses the gift and pays *fifty shekels of silver* for the floor and the oxen (24:24), as Abraham
+refused Ephron's gift of the field (Genesis 23:11–16). See [[For the Full Price - Machpelah and the Threshing Floor]] and
+[[Ephron the Hittite]].
+
+**The name.** The spelling is unsettled in the Hebrew itself. The kethiv at 24:16 is *hāʾôrnâ* (with the article), at
+24:18 *ʾrnyh*, and elsewhere *ʾărawnâ*; Chronicles calls him *Ornan* (*ʾornān*, 1 Chronicles 21:15–28; 2 Chronicles 3:1,
+WLC). The WEB reads *Araunah* throughout 2 Samuel. The proposal that the name is a Hurrian word for *lord* is recalled,
+not checked, and not adopted here.
+
+**Araunah *the king*?** 24:23 reads *hakkōl nāṯan ʾărawnâ hammeleḵ lammeleḵ*. The WEB takes *hammeleḵ* as a vocative,
+*All this, O king, does Araunah give to the king*; read in sequence it is *Araunah the king gave to the king*. Nothing
+else in 2 Samuel calls him a king or names a Jebusite king of Jerusalem after 5:6–8. Both readings are recorded; the wiki
+does not choose.
+
+**In Chronicles.** *Ornan turned back, and saw the angel; and his four sons who were with him hid themselves. Now Ornan
+was threshing wheat* (1 Chronicles 21:20). He offers *the wheat for the meal offering* as well (21:23), and the price
+there is *six hundred shekels of gold by weight for the place* (21:25). 2 Chronicles 3:1 sets Solomon's temple *on the
+threshing floor of Ornan the Jebusite* (all WEB checked at bible-api.com, 2026-12-10; not yet ingested). See
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]].
+
+See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel
+5:6–8; 24:16–24; Genesis 23:11–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+## Timeline / key events
+
+- His threshing floor is where Yahweh's angel stands when the plague is stopped — 2 Samuel 24:16
+- Bows to David, offers the floor, oxen, and wood, and blesses him; sells them for fifty shekels of silver — 2 Samuel
+  24:20–24, [[David's Census and the Threshing Floor]]
+- As *Ornan*, threshing wheat with four sons, sees the angel; sells *the place* for six hundred shekels of gold —
+  1 Chronicles 21:15–28 *(not yet ingested)*
+- His floor named as the site of Solomon's temple — 2 Chronicles 3:1 *(not yet ingested)*
+
+## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–24; *Araunah the Jebusite*; *All this … does Araunah give
+  to the king*; *May Yahweh your God accept you*.
+
+## Related people
+- [[David]] — the king who buys his floor and builds the altar on it
+- [[The Jebusites]] — his people, the earlier inhabitants of Jerusalem
+- [[Gad (prophet)]] — who sends David to his floor
+- [[The Angel of Yahweh]] — who stands by his floor when the plague is stopped
+- [[Ephron the Hittite]] — the other owner in Scripture who offers his land as a gift and is paid in silver
+- [[Solomon]] — whose temple Chronicles puts on Ornan's floor
+
+## Themes associated
+- [[Sacrifice and Offering]] — the oxen and the wood offered; *May Yahweh your God accept you*
+- [[Wealth and Possessions]] — *fifty shekels of silver*
+- [[Land and Sojourning]] — a Jebusite's ground in David's city, bought rather than taken
+- [[The Nations]] — a foreigner who blesses the king in Yahweh's name

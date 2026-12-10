@@ -425,7 +425,13 @@ washes in it seven times** (2 Kings 5:14); **John baptises in it** (Matthew 3:5�
 baptised in it** (Mark 1:9). **The river of arrival in every later book is, in Genesis, the river
 the family looks at and does not cross.** See [[Land and Sojourning]].
 
+### The census crosses — 2 Samuel 24:5
+
+*They passed over the Jordan, and encamped in Aroer* (24:5): Joab's count begins on the east side and works north. See
+[[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; crossed at the start of the census.
 
 - [[Sheba's Revolt]] — 2 Samuel 20:2; *the men of Judah joined with their king, from the Jordan even to Jerusalem*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:31–41; the king's crossing, *ʿāḇar* eleven times;

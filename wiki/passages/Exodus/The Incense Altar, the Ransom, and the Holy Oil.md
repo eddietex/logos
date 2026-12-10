@@ -323,7 +323,7 @@ The census paragraph uses three words already in the wiki. *"When you take a cen
 calls the payment ransom, offering, and atonement in turn (30:12, 13, 15–16).
 
 The text says the payment prevents *"plague"* (*negep*, MAM) *"when you count them"*. It does not
-say why counting is dangerous. 2 Samuel 24 (verified WEB) narrates a census of David followed by
+say why counting is dangerous. 2 Samuel 24 ([[David's Census and the Threshing Floor]]) narrates a census of David followed by
 *"a pestilence on Israel"* (24:15), and many readers connect the two passages. 2 Samuel 24 does not
 mention the half shekel or Exodus 30, so the connection is an inference. See
 [[The Half Shekel - Census, Ransom, and the Temple Tax]].

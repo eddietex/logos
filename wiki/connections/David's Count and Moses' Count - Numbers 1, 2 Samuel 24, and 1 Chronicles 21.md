@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[The Census in the Wilderness of Sinai]] — Numbers 1:1–54; God commands a count
-- 2 Samuel 24:1, 10 — *Go, count Israel and Judah*; *I have sinned greatly* *(not yet ingested; WEB,
-  bible-api.com)*
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:1, 10 — *Go, count Israel and Judah*; *I have sinned
+  greatly*
 - 1 Chronicles 21:1 — *Satan stood up against Israel, and moved David to take a census of Israel*
   *(not yet ingested; WEB, bible-api.com)*
 - 1 Chronicles 27:23–24 — *wrath came on Israel for this* *(not yet ingested; WEB, bible-api.com)*
@@ -45,3 +45,12 @@ accounts in 2 Samuel and Chronicles.
 - See [[Kingship and Empire]] and [[War]].
 
 WEB of 2 Samuel and 1 Chronicles from bible-api.com, 2026-10-30. Hebrew from the WLC (morphhb).
+
+### 2 Samuel 24 now ingested
+
+The chapter confirms what the analysis above inferred and adds two words. The verb of the order is *pāqaḏ*, *count*
+(*ûp̄iqḏû ʾeṯ-hāʿām*, 24:2), the verb of Numbers 1:3, now commanded by the king to Joab rather than by Yahweh to Moses;
+Saul had used it of his own muster at Bezek (1 Samuel 11:8). And the one person in the chapter who questions the order
+before it is carried out is Joab: *why does my lord the king delight in this thing?* (24:3). The chapter still does not
+say what made the count a sin, and it does not mention a ransom. The full comparison of Samuel and Chronicles is now on
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

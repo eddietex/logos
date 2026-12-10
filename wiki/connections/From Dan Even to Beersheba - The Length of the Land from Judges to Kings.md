@@ -15,7 +15,7 @@ tags: [connection]
   to Beersheba* (stored WEB)
 - [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 17:11** — Hushai to Absalom: *all Israel be gathered together to you, from Dan even to
   Beersheba, as the sand that is by the sea for multitude* (stored WEB)
-- **2 Samuel 24:2, 15** *(not yet ingested)* — the census, *from Dan even to Beersheba*, and the pestilence: *seventy
+- [[David's Census and the Threshing Floor]] — **2 Samuel 24:2, 15** — the census, *from Dan even to Beersheba*, and the pestilence: *seventy
   thousand men died of the people from Dan even to Beersheba* (stored WEB)
 - **1 Kings 4:25** (WLC 5:5) — *Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan
   even to Beersheba, all the days of Solomon* (WEB checked)
@@ -74,3 +74,11 @@ Ingested as [[The Counsel of Ahithophel and Hushai]]. Hushai joins the span to t
 sea for multitude*, and the whole is mustered against the king whose throne Abner swore to set up over the same span
 (3:10). The formula that measured David's kingdom (3:10) now measures the army raised against him; its next use measures
 his census (24:2). Source: stored WEB 2 Samuel 3:10; 17:11; 24:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 24 now ingested
+
+The census route (24:5–7) walks the formula. Joab starts across the Jordan at Aroer, goes north through Gilead to Dan Jaan
+and *around to Sidon*, and comes out *to the south of Judah, at Beersheba* (24:7): the two ends of the phrase are the two
+ends of the circuit, though the listed stations reach Sidon and Tyre beyond it. Chronicles reverses the order of the
+phrase, *from Beersheba even to Dan* (1 Chronicles 21:2, WEB checked). See [[David's Census and the Threshing Floor]],
+[[Dan Jaan]], and [[Beersheba]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

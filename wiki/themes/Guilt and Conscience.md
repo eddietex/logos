@@ -299,6 +299,12 @@ not ask. See [[Absalom Returns to the King]] and
 [[If There Is Iniquity in Me - 1 Samuel 20.8 and 2 Samuel 14.32]]. Source: stored WEB 1 Samuel 20:8; 2 Samuel 13:28–29;
 14:9, 32. Hebrew WLC, 2026-12-09.
 
+### *David's heart struck him* — 2 Samuel 24:10
+
+The second and last use of the idiom (after 1 Samuel 24:5): *David's heart struck him after he had counted the people*
+(24:10). No prophet has spoken and no disaster has come; the conscience moves first, and the confession follows on its
+own. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Absalom Returns to the King]] — 2 Samuel 14:32; *if there is iniquity in me, let him kill me*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:9, 13; *may the iniquity be on me*; *the king is as one who is guilty*.
@@ -397,6 +403,7 @@ not ask. See [[Absalom Returns to the King]] and
 - [[Offerings in the Land and Sins of Ignorance]] — Numbers 15:24, 31; hidden from the congregation, and iniquity left on the person
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42; *guiltless towards Yahweh, and towards Israel* (22).
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:1–9; the nearest town clears itself by oath of blood it did not shed.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *David's heart struck him after he had counted the people*.
 
 ## Related themes
 

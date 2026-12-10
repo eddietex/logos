@@ -48,6 +48,7 @@ Sources: stored WEB Genesis 10:17; 34:2, 9; 36:2; Exodus 3:8, 17; Joshua 9:7; 11
 - [[The Northern Kings at the Waters of Merom]] — Joshua 11:3.
 - [[The Whole Land Taken]] — Joshua 11:19.
 - [[The Nations Left to Test Israel]] — Judges 3:3, 5.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *all the cities of the Hivites*, on the census route.
 
 ## Related people
 

@@ -601,6 +601,13 @@ Joab, who pleaded for Absalom through the woman of Tekoa (14:2–22), now twice 
 Fire brings him (14:30–31), and he goes: *So Joab came to the king, and told him* (14:33). His words are not given. See
 [[Absalom Returns to the King]]. Source: stored WEB 2 Samuel 14:2–33.
 
+### *Let your hand be against me* — 2 Samuel 24:17
+
+The king who caused the plague asks to bear it: *Behold, I have sinned, and I have done perversely; but these sheep, what
+have they done? Please let your hand be against me, and against my father's house* (24:17). Like Moses' *blot me out of
+your book* (Exodus 32:32), the offer is not taken up; the plague has already been stopped (24:16), and the remedy is an
+altar on a bought threshing floor (24:18–25). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[Absalom Returns to the King]] — 2 Samuel 14:29–33; Joab refuses twice, then carries Absalom's demand.
@@ -903,6 +910,7 @@ Fire brings him (14:30–31), and he goes: *So Joab came to the king, and told h
 - [[The People Refuse the Land]] — Numbers 14:5–19; the second offer of a new nation, and the plea
 - [[A Prophet Like Moses]] — Deuteronomy 18:15–18; the prophet as the lasting answer to the request for a go-between.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:19–23; *Pray for your servants*; the pledge to keep praying.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:17; *these sheep, what have they done? Please let your hand be against me*.
 
 ## Related themes
 

@@ -60,3 +60,10 @@ Sources: stored WEB Genesis 4:2; 37:2; 48:15; Exodus 3:1; Numbers 27:17; 1 Samue
 7:8 and Psalm 78:70–72 checked at bible-api.com (`translation=web`), 2026-11-20, not stored. Hebrew from the
 Westminster Leningrad Codex (OpenScriptures morphhb) XML, files `Gen` through `2Sam` and `Ruth`. The Hebrew of Psalm
 78 was not checked.
+
+### 2 Samuel 24 now ingested
+
+The shepherd's word for his people comes back once more, in David's own mouth, at the end of the book. Seeing the angel
+strike, he says *I have sinned, and I have done perversely; but these sheep, what have they done? Please let your hand be
+against me, and against my father's house* (24:17). *Haṣṣōʾn*, *the flock*, is the word of 1 Samuel 16:11 and 2 Samuel
+7:8; the shepherd asks to take the blow meant for it. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

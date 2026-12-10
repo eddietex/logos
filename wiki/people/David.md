@@ -1293,6 +1293,22 @@ of Ahithophel* (23:34), who may or may not be Bathsheba's father. See [[David's 
 [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB 2 Samuel 23:8–39; Numbers 11:4;
 1 Samuel 22:14; 24:6; 26:11. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Let us fall now into Yahweh's hand* — 2 Samuel 24
+
+The book ends on David's last recorded sin, told without a woman, an enemy, or an accuser. *Again Yahweh's anger burned
+against Israel, and he moved David against them* (24:1); David orders the count over Joab's objection (24:2–4), and after
+it, unprompted, *David's heart struck him* — the idiom of En Gedi (1 Samuel 24:5) — and he prays *I have sinned greatly …
+put away, I beg you, the iniquity of your servant; for I have done very foolishly* (24:10), Samuel's word to Saul at
+Gilgal (1 Samuel 13:13). Offered famine, flight, or pestilence by Gad, he answers with Saul's words at Endor, *I am in
+distress* (1 Samuel 28:15), and then not with Saul's choice: *Let us fall now into Yahweh's hand; for his mercies are
+great. Let me not fall into man's hand* (24:14). When he sees the angel he offers himself for the people: *these sheep,
+what have they done? Please let your hand be against me, and against my father's house* (24:17). He buys Araunah's
+threshing floor rather than take it as a gift, *I will not offer burnt offerings to Yahweh my God which cost me nothing*
+(24:24), and builds there the only altar he is said to build (24:25). The king who was not allowed to build Yahweh a house
+(7:5) builds an altar on the ground Chronicles names as the house's site (1 Chronicles 22:1; 2 Chronicles 3:1). See [[David's Census and the Threshing Floor]],
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]], and
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1464,6 +1480,8 @@ of Ahithophel* (23:34), who may or may not be Bathsheba's father. See [[David's 
   ruler as morning light; *an everlasting covenant*; the ungodly as thorns — 2 Samuel 23:1–7, [[David's Last Words]].
 - Longs for the water of Bethlehem and pours it out to Yahweh; his mighty men listed, from the Three to *Uriah the
   Hittite* — 2 Samuel 23:8–39, [[David's Mighty Men]].
+- Orders the census; his heart strikes him; confesses; chooses Yahweh's hand; pleads for *these sheep*; buys Araunah's
+  threshing floor for fifty shekels and builds an altar; the plague is stopped — 2 Samuel 24:1–25, [[David's Census and the Threshing Floor]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1606,6 +1624,8 @@ of Ahithophel* (23:34), who may or may not be Bathsheba's father. See [[David's 
   *an everlasting covenant, ordered in all things, and sure*.
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *the mighty men whom David had*; *Oh that someone would give me water to
   drink*; *poured it out to Yahweh*; sets Benaiah over his guard.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:1–25; *Go, count Israel and Judah*; *David's heart struck him*; *Let us fall now into Yahweh's
+  hand*; *these sheep, what have they done?*; *which cost me nothing*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

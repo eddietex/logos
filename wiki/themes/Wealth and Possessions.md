@@ -1050,6 +1050,13 @@ See [[Ziba and Shimei]] and
 [[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]]. Source: stored WEB Deuteronomy
 19:15; 2 Samuel 9:9; 16:1–4; 19:29.
 
+### *For a price* — 2 Samuel 24:24
+
+*I will most certainly buy it from you for a price* (*bimḥîr*); *So David bought the threshing floor and the oxen for
+fifty shekels of silver* (24:24). Chronicles has *six hundred shekels of gold by weight for the place* (1 Chronicles
+21:25). The king could have taken the gift; he pays so that the offering is his. See [[David's Census and the Threshing Floor]] and
+[[For the Full Price - Machpelah and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1401,6 +1408,7 @@ See [[Ziba and Shimei]] and
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:18–25; tainted money, interest, vows, and the neighbor's crop.
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:6, 10–13, 17; what a creditor may not take.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:13–16; the merchant's bag and house, and the promise of long days for honest weights.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:24; *fifty shekels of silver*.
 
 ## Related themes
 

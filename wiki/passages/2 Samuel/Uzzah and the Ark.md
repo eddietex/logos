@@ -113,7 +113,7 @@ name, or a description is not settled (recalled, not checked). The wiki enters t
 the name David gives the place. Threshing floors in the narrative so far are places of grief and of decision: the
 mourning for Jacob at the threshing floor of Atad (Genesis 50:10–11), Gideon's fleece (Judges 6:37), Ruth at Boaz's
 feet (Ruth 3). 2 Samuel ends at another, Araunah's, where the plague is stopped and David builds an altar
-(24:16–25, stored WEB; not yet ingested). The book has two threshing floors where Yahweh strikes, one near its start
+(24:16–25; see [[David's Census and the Threshing Floor]]). The book has two threshing floors where Yahweh strikes, one near its start
 and one at its end.
 
 **For the cattle stumbled (6:6).** *Wayyišlaḥ ʿuzzāʾ ʾel-ʾărôn hāʾĕlōhîm wayyōʾḥez bô kî šāmṭû habbāqār* (WLC),
@@ -272,7 +272,7 @@ moves David to try again (6:12).
   will celebrate before Yahweh*
 - [[David Flees Jerusalem]] (2 Samuel 15:18–19) — Ittai *the Gittite*
 - [[The Philistine Giants Fall]] (2 Samuel 21:19) — Goliath *the Gittite*
-- 2 Samuel 24:16–25 *(not yet ingested)* — Araunah's threshing floor
+- [[David's Census and the Threshing Floor]] (2 Samuel 24:16–25) — Araunah's threshing floor
 - 1 Chronicles 13:1–14; 15:2, 13–15; 16:38; 26:4–8 *(not yet ingested)* — the parallel; *according to the ordinance*;
   Obed-Edom the doorkeeper
 - 2 Kings 19:15; Psalm 80:1; 99:1; Isaiah 37:16 *(not yet ingested)* — *who sits above the cherubim*

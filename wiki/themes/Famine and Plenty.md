@@ -290,6 +290,13 @@ harvest* (21:9), the phrase of Naomi's return (Ruth 1:22). See [[The Gibeonites 
 [[Famine and the Barley Harvest - Ruth 1 and 2 Samuel 21]]. Source: stored WEB Genesis 12:10; 26:1; Ruth 1:1, 22;
 2 Samuel 21:1–14.
 
+### *Seven years of famine* — 2 Samuel 24:13
+
+The first of Gad's three choices is *seven years of famine … in your land* (24:13); Chronicles has *three years*
+(1 Chronicles 21:12). David does not choose it. The appendix that began with a three-year famine (21:1) ends with famine
+offered and declined. See [[David's Census and the Threshing Floor]] and
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -386,6 +393,7 @@ harvest* (21:9), the phrase of Naomi's return (Ruth 1:22). See [[The Gibeonites 
 - [[The Seventy Elders and the Quail]] — Numbers 11:4–35; ten homers, and a plague.
 - [[The Birth of Obed]] — Ruth 4:15; *sustain you in your old age* (*kilkēl*, Joseph's verb in the famine).
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1, 9, 14; *a famine … for three years*; *the beginning of barley harvest*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:13; *seven years of famine* offered.
 
 ## Related themes
 

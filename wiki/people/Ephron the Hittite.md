@@ -46,7 +46,8 @@ The chapter never says, and the two readings are both fully compatible with ever
   the buyer's job is to insist on paying. Nothing improper occurs, and the elaborate manners are the
   point.
 - **The sharp reading.** Four hundred shekels is a great deal of money. Jeremiah buys a field for
-  seventeen (Jeremiah 32:9); David pays fifty for a threshing floor and oxen (2 Samuel 24:24); Omri
+  seventeen (Jeremiah 32:9); David pays fifty for a threshing floor and oxen (2 Samuel 24:24; see
+  [[For the Full Price - Machpelah and the Threshing Floor]]); Omri
   buys an entire city site for six thousand (1 Kings 16:24). Ephron names a large number in the most
   gracious sentence available, to a man in mourning who has already declared he will pay full price
   and cannot afford to walk away. On this reading *"between me and you"* is the smoothest line in
@@ -91,6 +92,7 @@ Hittites.
   sold it. **The deed of 23:17–20 is quoted almost word for word** — *"which Abraham bought with the
   field, as a possession for a burial site, from Ephron the Hittite, near [[Mamre (place)]]"* —
   **the last legal sentence in Genesis**
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:20–24; not present; Araunah's offer and David's purchase follow the shape of Ephron's.
 
 ## Related people
 

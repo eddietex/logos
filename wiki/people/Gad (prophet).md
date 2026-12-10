@@ -24,22 +24,34 @@ the wilderness* (WEB checked at bible-api.com, 2026-11-30; not yet ingested). Th
 
 See [[The Cave of Adullam]]. Source: stored WEB 1 Samuel 22:1–6; Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *The prophet Gad, David's seer* — 2 Samuel 24:11–19
+
+He returns at the end of the book, unannounced as before: *When David rose up in the morning, Yahweh's word came to the
+prophet Gad, David's seer* (24:11). *Seer* is *ḥōzeh*, used in 1 and 2 Samuel only here (WLC); Chronicles uses it of him
+again (1 Chronicles 21:9; 29:29). David has already confessed (24:10); Gad brings no pardon but a choice: *I offer you
+three things. Choose one of them, that I may do it to you* — *seven years of famine*, three months' flight before foes,
+or *three days' pestilence* — and asks *consider what answer I shall return to him who sent me* (24:12–13). When the
+plague is stopped he comes *that day* with a second word, *Go up, build an altar to Yahweh on the threshing floor of
+Araunah the Jebusite*, and *David went up according to the saying of Gad, as Yahweh commanded* (24:18–19). As in 1 Samuel
+22:5, he speaks a short command and David obeys it at once; between the forest of Hereth and the census he is not
+mentioned. See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### What is still ahead
 
-He returns at the end of David's reign as *the prophet Gad, David's seer*, sent with Yahweh's word after the census
-(2 Samuel 24:11). 1 Chronicles 29:29 names *the history of Gad the seer* among the records of David's acts (both WEB
+1 Chronicles 29:29 names *the history of Gad the seer* among the records of David's acts (WEB
 checked at bible-api.com, 2026-11-30; not yet ingested). 2 Chronicles 29:25 credits him, with Nathan, with the
-arrangement of the Levite musicians (recalled, not checked). Between the forest of Hereth and the census he is not
-mentioned.
+arrangement of the Levite musicians (recalled, not checked).
 
 ## Timeline / key events
 
 - Tells David to leave the stronghold and go into the land of Judah — 1 Samuel 22:5
-- *David's seer*, sent with three choices after the census — 2 Samuel 24:11–19 *(not yet ingested)*
+- *David's seer*, sent with three choices after the census, and with the command to build an altar on Araunah's
+  threshing floor — 2 Samuel 24:11–19, [[David's Census and the Threshing Floor]]
 - Cited as a written source for David's reign — 1 Chronicles 29:29 *(not yet ingested)*
 
 ## Appears in
 - [[The Cave of Adullam]] — 1 Samuel 22:5; *the prophet Gad*; sends David from the stronghold into Judah.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:11–19; *the prophet Gad, David's seer*; *I offer you three things*; *Go up, build an altar*.
 
 ## Related people
 - [[David]] — the king he advises, from the fugitive years to the census
@@ -50,4 +62,5 @@ mentioned.
 ## Themes associated
 - [[Prophecy and Vision]] — the prophet who guides the anointed in flight
 - [[Land and Sojourning]] — *go into the land of Judah*
+- [[Judgment]] — the three choices he carries after the census (2 Samuel 24:12–13)
 - [[Providence]] — direction given to a man waiting to *know what God will do for me* (22:3)

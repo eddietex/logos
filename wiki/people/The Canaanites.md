@@ -135,6 +135,7 @@ See [[The Angel at Bochim]]. Source: stored WEB Judges 2:1–5.
 - [[The Call of Abram]] — Genesis 12:6.
 - [[The Table of Nations]] — Genesis 10:15–18.
 - [[The Song of Deborah]] — Judges 5:19; *the kings of Canaan* at Taanach.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *all the cities … of the Canaanites*, on the census route.
 
 ## Related people
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.

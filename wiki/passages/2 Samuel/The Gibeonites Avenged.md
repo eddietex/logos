@@ -235,7 +235,7 @@ the days of David*.
 - [[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]] — the bones returned to Benjamin
 - [[Whoever Sheds Man's Blood]] — Numbers 35:33, blood and the land
 - [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]] — *naḥălaṯ YHWH*
-- 2 Samuel 24:25 *(not yet ingested; stored WEB)* — *Yahweh was entreated for the land*
+- [[David's Census and the Threshing Floor]] (2 Samuel 24:25) — *Yahweh was entreated for the land*
 - 1 Kings 10:24; 19:10, 14 *(WLC; WEB not checked)* — *the face of Solomon*; Elijah's zeal
 
 ## Notes

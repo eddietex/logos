@@ -110,7 +110,13 @@ See [[The Treaty at Beersheba]], [[The Everlasting God - El Olam in Genesis and 
 is the standing formula for the whole land, north to south, and Beersheba is the southern term in
 every one of them.
 
+### The end of the count — 2 Samuel 24:2, 7, 15
+
+Joab's circuit ends *to the south of Judah, at Beersheba* (24:7) before he returns to Jerusalem; *from Dan even to
+Beersheba* bounds both the count (24:2) and the dead of the pestilence (24:15). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 7, 15; the southern end of the census and of the plague.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:11; *from Dan even to Beersheba*, Hushai's muster against David.
 - [[Abner Comes Over to David]] — 2 Samuel 3:10; *from Dan even to Beersheba*, David's throne sworn by Abner.
 - [[Israel Asks for a King]] — 1 Samuel 8:2; Samuel's sons judge there.

@@ -31,3 +31,14 @@ The verbal link is in the text; the contrast is a reader's. Source: stored WEB 1
 
 The comparison preserves the distinct claims of each passage while tracing judgment, intervention,
 and the survival of the congregation.
+
+### A king stops the third — 2 Samuel 24
+
+The sentence that ends both priestly stories ends the book of 2 Samuel: *the plague was removed from Israel*
+(*wattēʿāṣar hammaggēpâ mēʿal yiśrāʾēl*, 24:25), almost word for word *the plague was stayed from the children of Israel*
+(Numbers 25:8). In this form the clause occurs only at Numbers 16:48 (WLC 17:13), 25:8, Psalm 106:30, and 2 Samuel
+24:21, 25 with 1 Chronicles 21:22 (WLC). The census plague also opens as Baal Peor did, *Yahweh's anger burned against
+Israel* (Numbers 25:3; 2 Samuel 24:1). But the one who stops it is neither priest nor zealot: it is the king who caused
+it, who asks that the hand fall on *me, and … my father's house* (24:17), buys a threshing floor, and offers *burnt
+offerings and peace offerings* (24:25). The text does not say the offering made atonement, and the wiki does not supply
+the word. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

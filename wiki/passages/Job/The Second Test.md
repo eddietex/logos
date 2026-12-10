@@ -323,7 +323,7 @@ words*. **Chapter 3 begins eleven verses later.**
   again, and the answer to 2:9 given twenty-five chapters later under oath.
 - [[The Restoration of Job]] — **Job 42:11** — *"all the evil that Yahweh had brought on him"*, the epilogue's attribution, with
   the accuser unmentioned and 2:3's *you incited me* unrepeated.
-- **1 Chronicles 21:1 · 2 Samuel 24:1** — *hēsît* in both, with different subjects.
+- **1 Chronicles 21:1 · 2 Samuel 24:1** — *hēsît* in both, with different subjects. See [[David's Census and the Threshing Floor]].
 - **Deuteronomy 13:6 · 2 Kings 18:32 · Jeremiah 38:22** — the ordinary company *hēsît* keeps.
 - **Genesis 2:23 · Genesis 29:14 · 2 Samuel 5:1** — *bone and flesh* as the language of kin, against
   2:5's use of it for a man's own body.

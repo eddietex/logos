@@ -105,3 +105,10 @@ and nothing in 1 Samuel 13 recalls the Passover; the overlap is recorded as voca
 
 Sources: Genesis and Exodus quoted from `raw/bible/`; Hebrew from the Westminster Leningrad Codex
 (Open Scriptures `morphhb`).
+
+### 2 Samuel 24 now ingested
+
+*The angel who destroyed the people* (*hammalʾāḵ hammašḥîṯ bāʿām*, 24:16) is the Passover's *destroyer* with *angel*
+added: in Exodus 12:23 Yahweh *will not allow the destroyer* into the marked houses; in 2 Samuel 24:16 Yahweh says to the
+destroying angel *It is enough. Now withdraw your hand*. In both, the one who strikes and the one who restrains are
+Yahweh and his agent. See [[David's Census and the Threshing Floor]] and [[The Angel of Yahweh]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

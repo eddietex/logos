@@ -21,7 +21,7 @@ This is where the Jebusites stop being said to hold Jerusalem. Judah captured an
 was still theirs *to this day* (Joshua 15:63; Judges 1:21), and the Levite would not lodge in it (Judges 19:12). The text
 does not say what became of them after the capture: whether they were killed, driven out, or stayed in the city. David's
 *concubines and wives … out of Jerusalem* (5:13) are not said to be Jebusite. *Araunah the Jebusite* still owns a threshing
-floor there at the end of the book (24:16, 18; stored WEB, not yet ingested).
+floor there at the end of the book (24:16, 18; see [[David's Census and the Threshing Floor]] and [[Araunah]]).
 
 See [[David Takes Jerusalem]], [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]], and
 [[The City of a Foreigner - Jebus Passed By for Gibeah]]. Source: stored WEB Genesis 50:11; Joshua 15:63; 24:18;
@@ -90,10 +90,12 @@ See [[Judah's Conquests and Achsah's Springs]]. Source: stored WEB Genesis 10:15
 - [[The Twelve Spies]] — Numbers 13:29; in the hill country.
 - [[The Covenant Between the Pieces]] — Genesis 15:21.
 - [[The Table of Nations]] — Genesis 10:16.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–24; *Araunah the Jebusite* sells David his threshing floor.
 
 ## Related people
 
 - [[David]] — who takes the stronghold of Zion from them (2 Samuel 5:6–8)
+- [[Araunah]] — the last Jebusite named in 2 Samuel, whose threshing floor David buys (24:16–24)
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.
 - [[Adoni-Zedek]] — king of Jerusalem in Joshua 10; the text does not call him a Jebusite.
 - [[Benjamin]] and [[Judah]] — the two tribes said not to have driven them out.

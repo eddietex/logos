@@ -18,7 +18,7 @@ tags: [connection]
 - **Micah 7:18** — *"Who is a God like you, who pardons iniquity, and passes over the disobedience
   of the remnant of his heritage?"* — *nōśēʾ ʿāwōn wəʿōbēr ʿal-pešaʿ*
 - [[Nathan's Parable]] — **2 Samuel 12:13** — Nathan to David: *"Yahweh also has put away your sin"* — *heʿĕbîr*
-- **2 Samuel 24:10** — David: *"please put away the iniquity of your servant"* — *haʿăber-nāʾ
+- [[David's Census and the Threshing Floor]] — **2 Samuel 24:10** — David: *"please put away the iniquity of your servant"* — *haʿăber-nāʾ
   ʾet-ʿăwōn ʿabdəkā*
 - **Zechariah 3:4** — to the high priest Joshua, with the accuser at his right hand: *"Behold, I
   have caused your iniquity to pass from you"* — *heʿĕbartî mēʿāleykā ʿăwōnekā*

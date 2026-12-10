@@ -176,7 +176,7 @@ fears the singing of the Philistine women, and calls the women of Israel to weep
   Israel.
 - ***I am distressed.*** *Ṣar-lî* (1:26, WLC). Saul at Endor: *ṣar-lî məʾōḏ*, *I am very distressed* (1 Samuel 28:15);
   David at Ziklag: *wattēṣer lədāwiḏ məʾōḏ*, *David was greatly distressed* (30:6). David will say *ṣar-lî məʾōḏ* again
-  when he chooses to *fall into Yahweh's hand* (2 Samuel 24:14, stored WEB; not yet ingested).
+  when he chooses to *fall into Yahweh's hand* (2 Samuel 24:14; see [[David's Census and the Threshing Floor]]).
 - ***My brother.*** *ʾĀḥî* (1:26, WLC). Jonathan and David are not brothers by birth. Their bond was a covenant (1 Samuel
   18:3; 20:8, 16; 23:18). See [[Brotherhood]] and
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].

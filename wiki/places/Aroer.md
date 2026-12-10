@@ -62,7 +62,15 @@ Source: stored WEB Numbers 32.
 
 **Joshua 12:1–24 — the list of kings.** The southern edge of Sihon's rule, *on the edge of the valley of the Arnon* (12:2); Joshua 13:9 repeats the description. See [[The Kings Struck Down]].
 
+### The census camp — 2 Samuel 24:5
+
+Joab's census starts here: *They passed over the Jordan, and encamped in Aroer, on the right side of the city that is in
+the middle of the valley of Gad, and to Jazer* (24:5). *The city that is in the middle of the valley* is Joshua's phrase
+for the Arnon-valley Aroer (Joshua 13:9, 16; compare Deuteronomy 2:36), and *the valley of Gad* places it in Gad's
+allotment; this is the Transjordan Aroer, not [[Aroer (Negev)]]. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; the first camp of the census, *in the middle of the valley of Gad*.
 - [[Jephthah's Vow]] — Judges 11:33; the start of the twenty cities.
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:26; *Aroer and its towns*, held by Israel.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.

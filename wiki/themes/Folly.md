@@ -529,6 +529,12 @@ folly* (17:12). See [[The Counsel of Ahithophel and Hushai]] and
 [[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]]. Source: stored WEB 2 Samuel 15:31; 17:7–14;
 Proverbs 17:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *I have done very foolishly* — 2 Samuel 24:10
+
+Samuel's verdict on Saul, *You have done foolishly* (1 Samuel 13:13), becomes David's verdict on himself after the
+census: *for I have done very foolishly* (*niskaltî məʾōḏ*, 24:10). See [[David's Census and the Threshing Floor]] and
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the counsel David asked to be made folly, called *good* and defeated.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31; *sakkel*, the prayer that wisdom be made folly.
@@ -626,6 +632,7 @@ Proverbs 17:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 - [[Do Not Boast About Tomorrow]] — Proverbs 27:3, 12, 22; The fool's heavy provocation, the simple who pass on, the fool ground in a mortar.
 - [[Marriage Accusations and Sexual Offenses]] — Deuteronomy 22:21; *nǝbālâ*, the bride's *"folly in Israel"*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13; *You have done foolishly*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *I have done very foolishly*.
 
 ## Related themes
 - [[Wisdom]] — its opposite, and the other path of the book of Proverbs

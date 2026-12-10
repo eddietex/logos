@@ -181,7 +181,7 @@ fought with exactly the weapons this one counts.
 - 1 Samuel 17:5–7 — Goliath's bronze armor and iron spearhead — [[Goliath Defies Israel]]
 - 1 Samuel 17:47; 21:8; Judges 5:8 — sword and spear, and their absence —
   [[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]]
-- Exodus 12:23; 1 Samuel 14:15; 2 Samuel 24:16 — *hammašḥîṯ*, the destroyer —
+- Exodus 12:23; 1 Samuel 14:15; 2 Samuel 24:16 — *hammašḥîṯ*, the destroyer — [[David's Census and the Threshing Floor]],
   [[The Door and the Destroyer - Lot's House and the Passover Night]]
 - Genesis 4:22 — *lāṭaš*, Tubal Cain the forger — [[Tubal Cain]]
 - Judges 7:16; 9:43; 1 Samuel 11:11 — three companies

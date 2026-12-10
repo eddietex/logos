@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Gibeonites Avenged]] — **2 Samuel 21:14** — *They buried the bones of Saul and Jonathan his son … and they
   performed all that the king commanded. After that, God answered prayer for the land.*
-- **2 Samuel 24:25** *(not yet ingested; stored WEB)* — *David built an altar to Yahweh there, and offered burnt offerings
+- [[David's Census and the Threshing Floor]] — **2 Samuel 24:25** — *David built an altar to Yahweh there, and offered burnt offerings
   and peace offerings. So Yahweh was entreated for the land, and the plague was removed from Israel.*
 
 ## Analysis
@@ -33,9 +33,18 @@ seven is not what the verse attaches the answer to.
 ## Significance
 
 The repeated sentence binds the appendix's two judgment stories together, and both are resolved for *the land* rather
-than for the king. This page will be revised when 2 Samuel 24 is ingested. See [[Prayer]], [[Famine and Plenty]], and
+than for the king. See [[Prayer]], [[Famine and Plenty]], and
 [[Land and Sojourning]].
 
 Sources: stored WEB 2 Samuel 21:1–14; 24:25; Genesis 25:21. Hebrew WLC (OpenScriptures morphhb), files `Gen` through
 `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`,
 `Nah`, and `Zeph`, 2026-12-09; occurrence claims cover those files only.
+
+### 2 Samuel 24 now ingested
+
+The second story bears out the frame. Both begin with a disaster on the land whose cause is given from above — a famine
+*for Saul* (21:1), Yahweh's anger *against Israel* (24:1) — and both end with the same sentence after an act of David's.
+The second adds a clause the first lacks: *and the plague was removed from Israel* (*wattēʿāṣar hammaggēpâ mēʿal
+yiśrāʾēl*, 24:25), the sentence of Phinehas at Baal Peor (Numbers 25:8; see
+[[Two Priests Stop the Plague - Aaron and Phinehas]]). In chapter 21 the answer follows a burial and no prayer is
+narrated; in chapter 24 it follows an altar, and prayer is narrated twice before it (24:10, 17). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

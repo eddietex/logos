@@ -100,7 +100,7 @@ that had been king David's, which were in Yahweh's house* (2 Kings 11:10, WEB ch
 that *the blind and the lame* will keep David out; *Nevertheless David took the stronghold of Zion. This is David's
 city* (5:7). The verb is *wayyilkōḏ*, the *wayyilkədû* of Judah's capture and burning (Judges 1:8, WLC), but this time
 the text does not go on to say the Jebusites still hold it (though *Araunah the Jebusite* owns a threshing floor there
-at 24:16). The city had been allotted to Benjamin (Joshua 18:28) and
+at 24:16; see [[Araunah]]). The city had been allotted to Benjamin (Joshua 18:28) and
 bounded Judah (15:8), and neither tribe held it; David takes it with his own men, not with *all Israel* (contrast
 1 Chronicles 11:4, WEB checked), and so it becomes *David's city* in name (5:9). How the capture was made is not
 narrated, only David's order to *go up to the watercourse* (*ṣinnôr*, 5:8, a word otherwise found in the files checked
@@ -258,7 +258,16 @@ the top of [[The Mount of Olives]] Hushai is sent back. *So Hushai, David's frie
 into Jerusalem* (15:37). The city David took and named for himself (5:7–9) is left to his son without a blow. See
 [[David Flees Jerusalem]]. Source: stored WEB 2 Samuel 5:7–9; 15:13–37.
 
+### The angel stopped — 2 Samuel 24:8, 16–25
+
+The census ends in Jerusalem, *at the end of nine months and twenty days* (24:8), and the pestilence that follows reaches
+it last: *When the angel stretched out his hand toward Jerusalem to destroy it, Yahweh relented of the disaster* (24:16).
+The city is spared at a Jebusite's threshing floor, where David builds an altar and the plague is stopped (24:18–25).
+Chronicles names that floor as the site of the temple (1 Chronicles 22:1; 2 Chronicles 3:1). See [[David's Census and the Threshing Floor]] and
+[[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:8, 16; where the count ends; the angel's hand stretched out toward it and stopped.
 - [[Sheba's Revolt]] — 2 Samuel 20:2–3, 7, 22; *from the Jordan even to Jerusalem*; *David came to his house at Jerusalem*;
   the concubines shut up; Joab returns.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:33–34; *I will sustain you with me in Jerusalem*; *that I

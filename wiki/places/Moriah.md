@@ -62,7 +62,14 @@ the place where a father did not withhold a son, and located Calvary in the same
 rock. **Samaritan tradition put the whole episode on Gerizim.** All three are reading one verse of
 Genesis through one verse of Chronicles, and the wiki says so.
 
+### Not named in 2 Samuel 24
+
+2 Samuel's account of the census and the threshing floor never uses the name *Moriah* or says what the floor will become.
+The identification of *the threshing floor of Ornan the Jebusite* with *Mount Moriah* is made only by 2 Chronicles 3:1.
+See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–25; not named; the threshing floor Chronicles places on Mount Moriah.
 
 - [[The Binding of Isaac]] — Genesis 22:1–19; the land Abraham is sent to on three days' notice, and
   the unnamed mountain in it that he names *Yahweh Will Provide*

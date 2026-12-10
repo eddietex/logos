@@ -84,7 +84,14 @@ inscription that contains the earliest extrabiblical reference to the *bytdwd*, 
 
 See [[The Death of Moses]]. Source: stored WEB Deuteronomy 34:1–12.
 
+### The census — 2 Samuel 24:2, 6, 15
+
+*From Dan even to Beersheba* sets the bounds of David's count (24:2) and of the seventy thousand dead (24:15). On the route
+itself the northern station is *Dan Jaan* (24:6), which may be Dan or a place near it; the wiki keeps it on its own page.
+See [[David's Census and the Threshing Floor]], [[Dan Jaan]], and [[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 15; *from Dan even to Beersheba*, the count and the dead.
 
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:11; *from Dan even to Beersheba*, Hushai's muster against David.
 - [[Abner Comes Over to David]] — 2 Samuel 3:10; *from Dan even to Beersheba*, David's throne sworn by Abner.

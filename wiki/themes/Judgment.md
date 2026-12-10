@@ -1307,6 +1307,14 @@ hand*; the one who handles them *must be armed with iron and the staff of a spea
 fire in their place* (23:6–7). *The staff of a spear* was last Goliath's (1 Samuel 17:7; 2 Samuel 21:19). See
 [[David's Last Words]]. Source: stored WEB 1 Samuel 17:7; 2 Samuel 21:19; 23:6–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Three choices — 2 Samuel 24:12–16
+
+Judgment is offered as a choice: *I offer you three things. Choose one of them, that I may do it to you* — seven years of
+famine, three months' flight, or three days' pestilence (24:12–13). David chooses by naming the judge rather than the
+judgment, *Let us fall now into Yahweh's hand; for his mercies are great* (24:14). Seventy thousand die *from Dan even to
+Beersheba*, and the judgment is stopped short at Jerusalem, *It is enough* (24:15–16). See [[David's Census and the Threshing Floor]] and
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1764,6 +1772,7 @@ fire in their place* (23:6–7). *The staff of a spear* was last Goliath's (1 Sa
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–13; the sentence carried out, with no verdict spoken in the chapter.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1; famine *for Saul, and for his bloody house*.
 - [[David's Last Words]] — 2 Samuel 23:6–7; the ungodly *as thorns to be thrust away*, *utterly burned with fire*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:12–16; famine, flight, or pestilence; seventy thousand dead; *It is enough*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

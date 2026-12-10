@@ -16,7 +16,7 @@ tags: [connection]
   into the sockets of the sanctuary and the veil, and the hooks and fillets of the pillars ([[The Altar, the Basin, the Court, and the Inventory]])
 - **Numbers 1:2–3** — *"Take a census of all the congregation … from twenty years old and upward,
   all who are able to go out to war in Israel"* ([[The Census in the Wilderness of Sinai]])
-- **2 Samuel 24:1–2, 10, 15** — David orders Joab to *"count the people, that I may know the sum of
+- [[David's Census and the Threshing Floor]] — **2 Samuel 24:1–2, 10, 15** — David orders Joab to *"count the people, that I may know the sum of
   the people"*; afterwards *"David's heart struck him"*, and *"Yahweh sent a pestilence on
   Israel"*
 - **Matthew 17:24–27** — *"Doesn't your teacher pay the didrachma?"*; *"Therefore the children are
@@ -101,3 +101,11 @@ atonement is for. The match of count, atonement, and memorial is the wiki's obse
 Numbers, 2 Samuel, and Matthew were fetched from bible-api.com, `translation=web`, on 2026-10-23;
 none is ingested. Exodus is quoted from `raw/bible/Exodus.md`, and the Hebrew of Exodus 30:12–16 and
 38:25–26 was read in MAM through Sefaria.
+
+### 2 Samuel 24 now ingested
+
+Read in full, the chapter still never mentions a ransom, a half shekel, or Exodus 30. It does share Exodus 30:12's noun
+for what follows a count: the *plague* stopped at the end is *maggēpâ* (24:21, 25), and the *pestilence* sent is *deḇer*
+(24:13, 15); Exodus 30:12 has *negep*, from the same root as *maggēpâ* (WLC). The silver that does change hands in the
+chapter is the fifty shekels David pays for the threshing floor and oxen (24:24), so that his offering will not *cost me
+nothing*. The ransom reading remains an inference. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

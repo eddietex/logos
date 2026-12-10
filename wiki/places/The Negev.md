@@ -107,7 +107,13 @@ water is promised to: *"Turn again our captivity, Yahweh, like the streams in th
 
 **Joshua 12:1–24 — the list of kings.** *The South* is one of the six western regions Joshua gives the tribes (12:8). See [[The Kings Struck Down]].
 
+### *The south of Judah* — 2 Samuel 24:7
+
+The census comes out *to the south of Judah, at Beersheba* (*negeḇ yəhûḏâ*, 24:7), the last station before the return
+to Jerusalem. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *the south of Judah, at Beersheba*.
 
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1, 14, 27; *the South*, raided by Amalek; *the South of the Cherethites … of
   Caleb*; Ramoth of the South.

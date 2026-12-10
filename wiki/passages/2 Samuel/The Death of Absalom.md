@@ -53,7 +53,7 @@ no son to keep my name in memory,"* and that it *is called Absalom's monument, t
 
 **David counted the people (18:1).** *Wayyip̄qōḏ dāwiḏ ʾeṯ-hāʿām ʾăšer ʾittô* (WLC). *Pāqaḏ* is the verb of Saul counting
 the army before Amalek (1 Samuel 15:4) and of the census David will order at the end of the book, *count the people,
-that I may know the sum of the people* (24:2, stored WEB; not yet ingested). *Captains of thousands and captains of
+that I may know the sum of the people* (24:2; see [[David's Census and the Threshing Floor]]). *Captains of thousands and captains of
 hundreds*, *śārê ʾălāp̄îm wəśārê mēʾôṯ*, are what Saul taunted his Benjamites that *the son of Jesse* would never make
 them (1 Samuel 22:7); Samuel had said a king would appoint *captains of thousands, and captains of fifties* (1 Samuel
 8:12). David, who fled with *his household* and *all his servants* (15:14–16), musters an army in Gilead.
@@ -344,7 +344,7 @@ runners, the question *Is it well with the young man Absalom?*, and the lament f
 - [[David Mourns for Absalom]] (2 Samuel 18:19–19:8) — the runners and the lament; *every man to his tent*
 - [[Sheba's Revolt]] (2 Samuel 20:1, 8, 22) — Sheba *happened* there; Joab's sash at Gibeon; the horn at Abel
 - [[The Philistine Giants Fall]] (2 Samuel 21:17) — *Don't go out with us to battle any more*
-- 2 Samuel 24:2 *(not yet ingested; stored WEB)* — the census
+- [[David's Census and the Threshing Floor]] (2 Samuel 24:2) — the census
 - 1 Samuel 8:12; 22:7; Judges 7:16; 12:4; 1 Samuel 11:11 *(stored WEB)*; 1 Kings 1:33; 2:5; 1 Chronicles 21:16; Isaiah
   56:3–5 *(WEB checked, except 1 Chronicles 21:16, WLC only)*
 

@@ -361,7 +361,7 @@ not remove the sword, the wives, or the child. Chapters 13–18 and 1 Kings 2 wi
 - [[Absalom Kills Amnon]] (2 Samuel 13:28–29) — Amnon killed at Absalom's command, the sword's first son of David
 - 2 Samuel 16:21–22; 18:14–15 *(not yet ingested; stored WEB)* — the concubines, Absalom
 - [[The Wise Woman of Tekoa]] (2 Samuel 14:1–20) — the wise woman of Tekoa's case, the same form for a pardon
-- 2 Samuel 24:10, 17 *(not yet ingested; stored WEB)* — *I have sinned greatly*; *put away … the iniquity*
+- [[David's Census and the Threshing Floor]] (2 Samuel 24:10, 17) — *I have sinned greatly*; *put away … the iniquity*
 - Psalm 51:4 — *Against you, and you only, I have sinned, and done that which is evil in your sight* (WEB checked at
   bible-api.com; not yet ingested)
 - [[David's Song of Deliverance]] (2 Samuel 22:24–25) — *I was also perfect toward him*; *my cleanness in his eyesight*, against *evil in

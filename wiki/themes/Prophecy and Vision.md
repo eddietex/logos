@@ -19,8 +19,8 @@ happen if David stayed. 1 Samuel records the oracle and its non-fulfilment side 
 
 *The prophet Gad said to David, "Don't stay in the stronghold. Depart, and go into the land of Judah."* (22:5). Apart
 from Samuel, he is the first prophet named in 1 Samuel. He gives the anointed fugitive directions, not an oracle about
-the kingdom, and David obeys. He returns as *David's seer* in 2 Samuel 24:11 (WEB checked at bible-api.com, 2026-11-30;
-not yet ingested). See [[Gad (prophet)]] and [[The Cave of Adullam]]. Source: stored WEB 1 Samuel 22:5.
+the kingdom, and David obeys. He returns as *David's seer* in 2 Samuel 24:11 (see
+[[David's Census and the Threshing Floor]]). See [[Gad (prophet)]] and [[The Cave of Adullam]]. Source: stored WEB 1 Samuel 22:5.
 
 ### A band of prophets, and Saul among them — 1 Samuel 10:5–13
 
@@ -407,6 +407,12 @@ David a prophet; Acts does (*being a prophet*, Acts 2:30, WEB checked). See [[Da
 [[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]]. Source: stored WEB Numbers 24:3, 15;
 2 Samuel 23:1–3. Acts 2:30 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *David's seer* — 2 Samuel 24:11–19
+
+Gad returns, *the prophet Gad, David's seer* (*ḥōzēh dāwiḏ*, 24:11), and carries two words: a choice of three
+punishments (24:12–13) and a command, *Go up, build an altar* (24:18), which David obeys *as Yahweh commanded* (24:19).
+See [[David's Census and the Threshing Floor]] and [[Gad (prophet)]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -670,6 +676,7 @@ David a prophet; Acts does (*being a prophet*, Acts 2:30, WEB checked). See [[Da
 - [[Deborah and Barak]] — Judges 4:4–14; *a prophetess* who judges, sends Barak, and foretells *a woman's hand*.
 - [[Jael and Sisera]] — Judges 4:21–22; Deborah's *woman's hand* fulfilled by Jael.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; *tomorrow you and your sons will be with me* fulfilled.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:11–19; *the prophet Gad, David's seer*.
 
 ## Related themes
 

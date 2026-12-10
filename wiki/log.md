@@ -33044,3 +33044,90 @@ WEB as cited on the pages (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Jos
 Eznite* as a corruption of *he lifted up his spear*; a *-baal* name behind *Josheb Basshebeth*; the *thirty* reading at
 23:18–19; *Jonathan son of Shammah* at 23:32–33; the concentric arrangement of chapters 21–24; Psalm 106:14 in English.
 Next: David's Census and the Threshing Floor, 2 Samuel 24:1–25, the last pericope of the book.
+
+## [2026-12-10] ingest | 2 Samuel 24.1-25 — David's Census and the Threshing Floor
+
+Unattended run (`/ingest auto`). The last pericope of 2 Samuel; the book is now `complete` (43 / 43). *Again Yahweh's
+anger burned against Israel, and he moved David against them, saying, "Go, count Israel and Judah"*; Joab's *why does my
+lord the king delight in this thing?* overruled; the circuit from Aroer to Beersheba in *nine months and twenty days*;
+800,000 and 500,000; *David's heart struck him*, *I have done very foolishly*; Gad, *David's seer*, with famine, flight,
+or pestilence; *Let us fall now into Yahweh's hand; for his mercies are great*; seventy thousand dead; *Yahweh relented of
+the disaster … It is enough*; *these sheep, what have they done?*; Araunah's gift refused, *which cost me nothing*,
+fifty shekels of silver; the altar, *So Yahweh was entreated for the land, and the plague was removed from Israel*.
+New passage [[David's Census and the Threshing Floor]]; new person [[Araunah]]; new places
+[[The Threshing Floor of Araunah]], [[Tahtim Hodshi]], and [[Dan Jaan]]; new connections
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]] (parallel),
+[[For the Full Price - Machpelah and the Threshing Floor]] (verbal parallel), and
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]] (thread). Revised: book page
+[[2 Samuel]] (box checked, status `complete`, closing overview paragraph, key themes, key people, key places); people
+[[David]], [[God]], [[Joab]], [[Gad (prophet)]] (new section; its *What is still ahead* trimmed), [[The Angel of Yahweh]]
+(new section; timeline line corrected, below), [[The Jebusites]], [[Satan]], [[Ephron the Hittite]], [[The Hivites]],
+and [[The Canaanites]]; places [[Jerusalem]], [[Moriah]], [[Perez Uzzah]], [[Dan (city)]], [[Beersheba]], [[Aroer]],
+[[Jazer]], [[Gilead]], [[Sidon (city)]], [[Tyre]], [[The Negev]], and [[The Jordan]]; themes [[Sin]],
+[[Guilt and Conscience]], [[Folly]], [[Judgment]], [[Compassion and Mercy]], [[Divine Grief and Relenting]],
+[[Mediation and Advocacy]], [[Prophecy and Vision]], [[Famine and Plenty]], [[Sacrifice and Offering]],
+[[Wealth and Possessions]], [[Prayer]], [[Kingship and Empire]], and [[Forgiveness]]; connections
+[[David's Count and Moses' Count - Numbers 1, 2 Samuel 24, and 1 Chronicles 21]],
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]] (its *will be revised* note removed),
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]], [[The Half Shekel - Census, Ransom, and the Temple Tax]],
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]],
+[[I Have Sinned - Saul to Samuel and David to Nathan]],
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]],
+[[Yahweh Will Provide - Moriah and the Temple Mount]],
+[[The Door and the Destroyer - Lot's House and the Passover Night]],
+[[Two Priests Stop the Plague - Aaron and Phinehas]] (new section, *A king stops the third*), and
+[[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]] (each a short *now ingested*
+section), with link-only revisions to [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]] and
+[[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]]. Forward markers to 2 Samuel 24 replaced
+with the passage link in [[David Spares Saul at En Gedi]], [[Saul's Sacrifice at Gilgal]],
+[[David Spares Saul at the Hill of Hachilah]], [[No Smith in Israel]], [[The Cave of Adullam]], [[Nathan's Parable]],
+[[The Gibeonites Avenged]], [[Uzzah and the Ark]] (two), [[The Death of Absalom]] (two),
+[[David's Lament for Saul and Jonathan]], [[Nahor's Line and the Burial of Sarah]], [[The Second Test]],
+[[The Wager in Heaven and the Four Messengers]], [[The Incense Altar, the Ransom, and the Holy Oil]], and
+[[The Passover]]. Indexes: [[books/index|Books]] (2 Samuel `complete`, 43 / 43), one new people row and ten revised,
+three new place rows and eleven revised, fourteen theme rows, three new connection rows and thirteen revised, and
+[[index|Wiki Index]] counts (14 complete; 576 passages, 504 people, 666 places, 1150 connections).
+
+Judgment calls: the boundary 24:1–25 as planned (a new story after the list of 23:8–39, and the end of the book). Title
+as planned; no other book has a passage by that name, and 1 Chronicles 21:1–22:1 will need a different title or the
+`(Book)` qualifier on both. Araunah gets a page under the WEB's name, with *Ornan* as an alias rather than a second page;
+the place page is named for the floor as 2 Samuel names it, not for the temple or Moriah, because the identification is
+Chronicles' alone. [[Tahtim Hodshi]] and [[Dan Jaan]] get their own small pages as stations of the route; *Dan Jaan* is
+not merged into [[Dan (city)]] because the text does not say it is Dan, and *Tahtim Hodshi* is recorded as a suspected
+damaged reading without adopting a restoration. Aroer identified as the Arnon-valley town (Joshua 13:9, 16 share *the
+city that is in the middle of the valley*) and kept on the existing [[Aroer]] page. *The valley of Gad*, *the captains
+of the army*, and Ornan's four sons get no pages. The Hurrian-title proposal for *Araunah* and the Greek *three years*
+are recalled, not checked, and not adopted. *For the Full Price* is filed as a verbal parallel through Chronicles only
+(2 Samuel itself says *bimḥîr*); *Famine, Foes, and Pestilence* is filed as a thread, with the line from the census to
+Solomon's prayer marked as a reader's connection. No new connection for *ṣar-lî məʾōḏ* (Saul at Endor / David here) or
+for *šāqap* (Michal / Araunah); both are recorded on the passage page only.
+
+Contradictions between pages: one corrected. [[The Angel of Yahweh]]'s timeline said the angel *stands between earth
+and sky with a drawn sword over Jerusalem* at 2 Samuel 24:16; that is 1 Chronicles 21:16. 2 Samuel gives the angel a
+*hand*. The line now gives each account its own detail, and [[Yahweh Will Provide - Moriah and the Temple Mount]]'s *three
+narratives of a sword stopped* has a new section noting that the census's sword is Chronicles'. Tensions in the text,
+recorded and left open: Yahweh's anger moves David (24:1) and David calls the act his own sin (24:10, 17) and asks what
+*these sheep* have done (24:17); Yahweh (2 Samuel 24:1) against *Satan* (1 Chronicles 21:1); 800,000 + 500,000 against
+1,100,000 + 470,000; seven years against three; fifty shekels of silver against six hundred of gold; *Araunah* against
+*Ornan*, and *Araunah the king* against the WEB's vocative *O king* (24:23). None is harmonized.
+
+Lexical claims checked in the WLC: *šûṭ* in the Qal of going through a land only Job 1:7; 2:2; 2 Samuel 24:2, 8;
+*wayyaḵ lēḇ-dāwiḏ ʾōṯô* only 1 Samuel 24:5 (WLC 24:6) and 2 Samuel 24:10; *ḥōzeh* in 1–2 Samuel only 24:11; *nāṭal* only
+24:12, Isaiah 40:15, 63:9, Lamentations 3:28; *ṣar-lî məʾōḏ* only 1 Samuel 28:15, 2 Samuel 24:14, 1 Chronicles 21:13;
+*wayyinnāḥem YHWH ʾel-hārāʿâ* only 2 Samuel 24:16 and Jeremiah 26:13, 19 (with *ʿal* Exodus 32:14, 1 Chronicles 21:15);
+*wayyiḇen … mizbēaḥ* with David only 2 Samuel 24:25 and 1 Chronicles 21:26; *wattēʿāṣar hammaggēpâ* only Numbers 16:48
+(WLC 17:13), 25:8, Psalm 106:30, 2 Samuel 24:21, 25, 1 Chronicles 21:22; *bəḵesep mālēʾ* only Genesis 23:9 and
+1 Chronicles 21:22, 24; *wayyiḥar ʾap-YHWH bəyiśrāʾēl* at Numbers 25:3; 32:13; Judges 2:14, 20; 3:8; 10:7; 2 Kings 13:3;
+famine, sword, and pestilence in one verse twenty-four times (Jeremiah fifteen, Ezekiel seven, 1 Chronicles 21:12,
+2 Chronicles 20:9). Corrected while drafting: *always followed by a disaster* of the anger formula, narrowed to the
+verses checked; a claim that the census was the first time a prophet told David to build, dropped (Nathan's *Go, do all
+that is in your heart*, 7:3); *made sure to Abraham* replaced with the WEB's *deeded to Abraham* (Genesis 23:17–20); a
+broken passage title (*Saul Gathers Israel at Bezek*) replaced with [[Saul Rescues Jabesh Gilead]] before the link check.
+
+Sources: 2 Samuel 24:1–25 from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches. Comparisons from stored
+WEB as cited on the pages (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel).
+1 Chronicles 21:1–30; 22:1; 27:23–24; 2 Chronicles 3:1; 20:9; 1 Kings 8:37–39; and Jeremiah 14:12 checked at
+bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen`
+through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`,
+`Mic`, `Nah`, and `Zeph`; occurrence claims cover those files only. Next: with no book `in-progress` and every book in
+the `## Priority` list complete, the next run opens [[1 Kings]] in canonical order.

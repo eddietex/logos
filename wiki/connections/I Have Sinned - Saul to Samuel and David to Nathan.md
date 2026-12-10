@@ -16,7 +16,7 @@ tags: [connection]
   David; for I will no more do you harm."* Stored WEB.
 - [[Nathan's Parable]] — **2 Samuel 12:13** — *David said to Nathan, "I have sinned against Yahweh." Nathan said to
   David, "Yahweh also has put away your sin. You will not die."* Stored WEB.
-- **2 Samuel 24:10, 17** *(not yet ingested; stored WEB)* — *I have sinned greatly in that which I have done. But now,
+- [[David's Census and the Threshing Floor]] — **2 Samuel 24:10, 17** — *I have sinned greatly in that which I have done. But now,
   Yahweh, put away, I beg you, the iniquity of your servant*; *Behold, I have sinned, and I have done perversely; but
   these sheep, what have they done?*
 - **Elsewhere** — Pharaoh, *I have sinned this time* (Exodus 9:27) and *I have sinned against Yahweh your God, and
@@ -82,3 +82,10 @@ iniquity to me, or remember* (19:19), and a claim of merit, *I have come today a
 It is spoken to the king, not to Yahweh. David answers with an oath, *You will not die* (*lōʾ ṯāmûṯ*, 19:23), the words
 Nathan said to David after his own *I have sinned* (12:13, WLC); and later tells Solomon *don't hold
 him guiltless* (1 Kings 2:9). See [[Shimei and Mephibosheth Meet the King]] and [[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 24 now ingested
+
+In context, the census confession differs from the Bathsheba one in who starts it. At 12:13 Nathan's *You are the man*
+comes first; at 24:10 no one has accused David, and *David's heart struck him* before any prophet arrives. No word of
+pardon answers 24:10 as Nathan's did 12:13; Gad comes with three punishments instead (24:11–13). The second *I have
+sinned* (24:17) is spoken on seeing the angel, after Yahweh has already said *It is enough* (24:16). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

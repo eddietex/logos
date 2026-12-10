@@ -280,6 +280,13 @@ bounded: it is the king's, *today* (19:22), and he will later ask Solomon not to
 [[Impute Iniquity - 2 Samuel 19.19, Psalm 32.2, and Romans 4.6-8]]. Source: stored WEB 2 Samuel 12:13; 19:19–23. Hebrew
 WLC, 2026-12-09.
 
+### *Put away, I beg you* — 2 Samuel 24:10
+
+*But now, Yahweh, put away, I beg you, the iniquity of your servant* (*haʿăḇer-nāʾ*, 24:10): David asks for the
+*putting away* Nathan announced unasked at 12:13. No word of pardon is recorded in answer; Gad comes with three
+punishments, and the chapter ends with the plague stopped and *Yahweh was entreated for the land* (24:25). See [[David's Census and the Threshing Floor]].
+Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–23; *Don't let my lord impute iniquity to me*; *You will not die*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; *the king kissed Absalom*, without a word.
@@ -360,6 +367,7 @@ WLC, 2026-12-09.
 - [[Offerings in the Land and Sins of Ignorance]] — Numbers 15:25–28; the verb of 14:19–20, attached to a procedure
 - [[Vows of Men and Women]] — Numbers 30:5, 8, 12; *Yahweh will forgive her*, with no offering
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:8; *"Forgive, Yahweh, your people Israel"* — *kipper*, not *sālaḥ*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *put away, I beg you, the iniquity of your servant*.
 
 ## Related themes
 

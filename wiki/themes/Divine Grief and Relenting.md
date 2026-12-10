@@ -133,7 +133,7 @@ See [[Balaam's First Two Oracles]]. Source: stored WEB Numbers 22:36–23:26.
   blessing that cannot be revoked.
 - **1 Samuel 15:11, 29, 35** — the chapter that contains both sides of the question, unreconciled.
 - **2 Samuel 24:16; 1 Chronicles 21:15** — the destroying angel stopped: *"Yahweh relented of the
-  disaster"*.
+  disaster"*. See [[David's Census and the Threshing Floor]].
 - **Jeremiah 18:7–10; 26:3, 13, 19** — relenting stated as a general principle of how God deals with
   nations, and used as an argument for repentance.
 - **Jonah 3:9–10; 4:2** — Nineveh spared, and a prophet furious about it, quoting Exodus 34:6 back
@@ -202,6 +202,13 @@ reason for the difference; Nathan's word had already joined the pardon and the c
 See [[The Death of Bathsheba's Child]] and [[Who Knows - 2 Samuel 12.22, Joel 2.14, and Jonah 3.9]].
 Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *It is enough* — 2 Samuel 24:16
+
+*When the angel stretched out his hand toward Jerusalem to destroy it, Yahweh relented of the disaster* (*wayyinnāḥem
+YHWH ʾel-hārāʿâ*, 24:16), the phrase of Exodus 32:14 and Jeremiah 26:13, 19. At Sinai Moses pleaded first; here no one
+has pleaded yet — David's intercession comes in the next verse (24:17). The relenting is narrated as Yahweh's own. See
+[[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; relenting asked for in Joel's and Nineveh's words, and not granted.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11, 29, 35; *it grieves me*, *will not … repent*, and *Yahweh grieved*, in one chapter.
@@ -242,6 +249,7 @@ Source: stored WEB 2 Samuel 12:15–25. Hebrew WLC (OpenScriptures morphhb), 202
   heart God foresees in Israel and plans the route around (WLC). Its next use, at 32:12–14, is Moses asking
   God to relent
 - [[The People Refuse the Land]] — Numbers 14:11–20; a stated purpose changed, without *nāḥam*
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:16; *Yahweh relented of the disaster*, before David's plea.
 
 ## Related themes
 

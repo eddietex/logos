@@ -321,7 +321,7 @@ killed *Yahweh's anointed* (2 Samuel 1:14–16), and brings Jonathan's son to hi
   [[Under His Wings - Ruth 2.12, 3.9, and the Refuge of the Psalms]]
 - Exodus 23:4–5; Proverbs 25:21–22 — help for an enemy —
   [[Help for an Enemy - Exodus 23, Proverbs 25, and Matthew 5]]
-- 2 Samuel 24:10 — *David's heart struck him* (WEB checked; not yet ingested) —
+- 2 Samuel 24:10 — *David's heart struck him* — [[David's Census and the Threshing Floor]],
   [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 - Psalm 57 and Psalm 142 — *in the cave*, by their superscriptions (WLC checked; not yet ingested) —
   [[The Cave of Adullam]]

@@ -256,7 +256,7 @@ Amalek, end Saul's dynasty and then his reign.
 
 ## Cross-references
 - 1 Samuel 10:8 — *Wait seven days, until I come to you* — [[Samuel Anoints Saul]]
-- 2 Samuel 24:10; 1 Samuel 26:21; Genesis 31:28 — *sāḵal*, *done foolishly* —
+- 2 Samuel 24:10; 1 Samuel 26:21; Genesis 31:28 — *sāḵal*, *done foolishly* — [[David's Census and the Threshing Floor]],
   [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 - 1 Samuel 16:7; Acts 13:22 — the heart, and *a man after my heart* —
   [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]]

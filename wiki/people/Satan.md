@@ -124,6 +124,7 @@ figure with a will of his own, a kingdom, and an end.
   brought on him"* (42:11) — and God reissues the title *my servant Job* (1:8; 2:3) four times, before the men who
   doubted it. The accuser's prediction that Job's *blessing* would become a curse (1:11) ends with *"Yahweh blessed
   the latter end of Job"* (42:12).
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:1; not named — the parallel to 1 Chronicles 21:1, where Yahweh's anger moves David.
 
 ## Related people
 

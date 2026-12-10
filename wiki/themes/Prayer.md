@@ -630,6 +630,13 @@ the theophany that follows (22:8–17). Against it the enemies' prayer goes unan
 he didn't answer them* (22:42), the words said of Saul before Endor (1 Samuel 28:6). See [[David's Song of Deliverance]] and
 [[Their Cry Went Up - Exodus 2.23 and 1 Samuel 5.12]]. Source: stored WEB 2 Samuel 22:4, 7, 42; 1 Samuel 28:6.
 
+### *Yahweh was entreated for the land* — 2 Samuel 24:10–25
+
+David prays twice in the chapter, once in confession (*put away, I beg you, the iniquity of your servant*, 24:10) and once
+in intercession (*Please let your hand be against me*, 24:17), and the chapter ends *So Yahweh was entreated for the
+land* (24:25), the sentence that ended the famine (21:14). See [[David's Census and the Threshing Floor]] and
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -876,6 +883,7 @@ he didn't answer them* (22:42), the words said of Saul before Endor (1 Samuel 28
 - [[Samuel's Farewell Address]] — 1 Samuel 12:18–23; Samuel calls, and will not cease to pray.
 - [[David Anointed King over Judah]] — 2 Samuel 2:1; *Shall I go up?* … *Where?* … *To Hebron*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1, 14; *sought the face of Yahweh*; *God answered prayer for the land*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:10, 17, 25; confession, intercession, and *Yahweh was entreated for the land*.
 
 ## Related themes
 

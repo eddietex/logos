@@ -88,3 +88,12 @@ geography behind it, and adopts neither site.** See [[Moriah]].
   day"* means the audience already had the proverb; Genesis is telling them where it came from. The
   chapter is not only a story about Abraham — it is an answer to a question its first hearers had
   about a saying they used.
+
+### 2 Samuel 24 now ingested
+
+2 Samuel's own account names neither Moriah nor the temple. Its angel has a *hand* stretched out *toward Jerusalem*
+(24:16), not a sword; the *drawn sword … stretched out over Jerusalem* is Chronicles' (1 Chronicles 21:16), so of the
+*three narratives of a sword stopped* above, the census one has its sword only in the later account. What 2 Samuel does
+share with Genesis 22 is the shape: an angel stops a destruction at the last moment, and the place becomes an altar of
+burnt offering where something else is offered instead. See [[David's Census and the Threshing Floor]], [[The Threshing Floor of Araunah]], and
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

@@ -5042,6 +5042,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:10–23; delivers the enemy into Israel's hand, and the hanged man *"accursed of God"*.
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:1–12; abomination (5); the promise of long days (7).
 - [[The Song of Deborah]] — Judges 5:1–31; marches from Seir; the stars fight for him.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:1, 11–16, 25; *Yahweh's anger burned against Israel, and he moved David*; *I offer you three
+  things*; *Yahweh relented of the disaster … It is enough*; *Yahweh was entreated for the land*.
 
 ## Related people
 

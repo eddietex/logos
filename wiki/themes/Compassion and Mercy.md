@@ -522,6 +522,12 @@ crying child (Exodus 2:6), of Saul who *spared Agag* (1 Samuel 15:9), and of the
 next verse hands over another Mephibosheth. See [[The Gibeonites Avenged]]. Source: stored WEB Exodus 2:6; 1 Samuel 15:9; 2 Samuel
 12:4; 21:7–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *For his mercies are great* — 2 Samuel 24:14
+
+Offered three punishments, David chooses by the character of the one who punishes: *Let us fall now into Yahweh's hand;
+for his mercies are great* (*kî-rabbîm raḥămāw*). *Let me not fall into man's hand* (24:14). The mercy he appealed to is
+narrated two verses later, before any further plea: *Yahweh relented of the disaster* (24:16). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -678,6 +684,7 @@ next verse hands over another Mephibosheth. See [[The Gibeonites Avenged]]. Sour
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:4–7; help with a fallen animal, and the mother bird let go.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:3, 12; the beating limited, and *"Your eye shall have no pity"*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:7; *the king spared Mephibosheth*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:14, 16; *for his mercies are great*; *Yahweh relented*.
 
 ## Related themes
 

@@ -5,7 +5,7 @@ genre: Historical narrative — David's reign, from the news of Saul's death to 
 author: Anonymous; the book names no author. In the Hebrew Bible 1 and 2 Samuel are one book, and the tradition that credits Samuel with part of it (recalled, not checked) cannot cover a book that opens after his death (1 Samuel 25:1)
 canonical_order: 10
 tags: [book]
-status: in-progress
+status: complete
 ---
 # 2 Samuel
 
@@ -697,6 +697,30 @@ the reign, *to make him king* (1 Chronicles 11:10). See
 [[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]], and
 [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]].
 
+[[David's Census and the Threshing Floor]] (24:1–25) ends the book. *Again Yahweh's anger burned against Israel, and he moved David against them, saying,
+"Go, count Israel and Judah"* (24:1); Chronicles gives the incitement to *Satan* (1 Chronicles 21:1), and the two
+statements are recorded side by side. Joab objects, *why does my lord the king delight in this thing?*, and is overruled
+(24:3–4); his captains walk the land from Aroer across the Jordan to Dan Jaan, Sidon, and Tyre, and out at Beersheba, in
+*nine months and twenty days*, and return *eight hundred thousand* for Israel and *five hundred thousand* for Judah
+(24:5–9). *David's heart struck him*, the idiom of En Gedi, and he confesses unaccused, *I have done very foolishly*,
+Samuel's word to Saul (24:10). Gad, *David's seer*, offers famine, flight, or pestilence; David answers *Let us fall now
+into Yahweh's hand; for his mercies are great* (24:11–14). Seventy thousand die *from Dan even to Beersheba*; as the angel
+stretches out his hand toward Jerusalem, *Yahweh relented of the disaster … It is enough*, and the angel stands *by the
+threshing floor of Araunah the Jebusite* (24:15–16). David, seeing him, asks that the hand fall on himself: *these sheep,
+what have they done?* (24:17). Sent by Gad to build an altar there, he refuses Araunah's gift of floor, oxen, and wood —
+*I will not offer burnt offerings to Yahweh my God which cost me nothing* — and pays fifty shekels of silver, as Abraham
+paid for Machpelah (24:18–24). He builds the only altar he is said to build, and the book ends as the appendix began:
+*So Yahweh was entreated for the land, and the plague was removed from Israel* (24:25; 21:14), the sentence of Phinehas
+at Baal Peor (Numbers 25:8). 2 Samuel does not say what the floor will become; Chronicles calls it *the house of Yahweh
+God* and puts Solomon's temple on it, on *Mount Moriah* (1 Chronicles 22:1; 2 Chronicles 3:1). The book that opened on a
+death at Ziklag closes on an altar in Jerusalem, with David still alive; his death is told in 1 Kings 2:10. See
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]],
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]],
+[[For the Full Price - Machpelah and the Threshing Floor]],
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]],
+[[Two Priests Stop the Plague - Aaron and Phinehas]], and
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -758,7 +782,7 @@ merge, or reorder them freely.
 - [x] [[David's Song of Deliverance]] — 2 Samuel 22:1–51
 - [x] [[David's Last Words]] — 2 Samuel 23:1–7
 - [x] [[David's Mighty Men]] — 2 Samuel 23:8–39
-- [ ] David's Census and the Threshing Floor — 2 Samuel 24:1–25
+- [x] [[David's Census and the Threshing Floor]] — 2 Samuel 24:1–25
 
 ## Key themes
 - [[Kingship and Empire]] — the book's subject; the crown brought to David by an Amalekite (1:10); a capital, a palace,
@@ -989,6 +1013,15 @@ merge, or reorder them freely.
 - [[Names and Naming]] — *These are the names of the mighty men*; *had a name among the three* (23:8, 18, 22)
 - [[Kingship and Empire]] — *David set him over his guard* (23:23)
 - [[The Nations]] — a man of Zobah, an Ammonite, and a Hittite among the Thirty (23:36–39)
+- [[Sin]] — *I have sinned greatly*; *I have done perversely* (24:10, 17)
+- [[Guilt and Conscience]] — *David's heart struck him after he had counted the people* (24:10)
+- [[Folly]] — *I have done very foolishly* (24:10)
+- [[Judgment]] — famine, flight, or pestilence; seventy thousand dead (24:12–15)
+- [[Compassion and Mercy]] — *Let us fall now into Yahweh's hand; for his mercies are great* (24:14)
+- [[Divine Grief and Relenting]] — *Yahweh relented of the disaster … It is enough* (24:16)
+- [[Mediation and Advocacy]] — *these sheep, what have they done? Please let your hand be against me* (24:17)
+- [[Sacrifice and Offering]] — *burnt offerings … which cost me nothing*; the altar on the threshing floor (24:24–25)
+- [[Prayer]] — *So Yahweh was entreated for the land* (24:25)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -1119,6 +1152,9 @@ merge, or reorder them freely.
 - [[Abishai]] and [[Benaiah (son of Jehoiada)]] — honored above the Thirty, not of the Three (23:18–23)
 - [[The Thirty]] — from [[Asahel]] to [[Uriah the Hittite]], *thirty-seven in all* (23:24–39); with
   [[Eliam (father of Bathsheba)]], if the same man, *the son of* [[Ahithophel]] (23:34)
+- [[Gad (prophet)]] — *the prophet Gad, David's seer*; three choices and an altar (24:11–19)
+- [[Araunah]] — *the Jebusite*, whose threshing floor David buys (24:16–24)
+- [[The Angel of Yahweh]] — *the angel who destroyed the people*, stopped by the threshing floor (24:16–17)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -1212,3 +1248,7 @@ merge, or reorder them freely.
 - [[Adullam]] and [[The Valley of Rephaim]] — the cave and the stronghold; the Philistine troop (23:13–14)
 - [[Bethlehem]] — *the well of Bethlehem, which is by the gate* (23:15–16)
 - [[Kabzeel]] — Benaiah's father's town (23:20)
+- [[Aroer]], [[Jazer]], [[Gilead]], [[Tahtim Hodshi]], [[Dan Jaan]], [[Sidon (city)]], [[Tyre]], and [[The Negev]] — the
+  census route (24:5–7)
+- [[Dan (city)]] and [[Beersheba]] — *from Dan even to Beersheba*, the count and the dead (24:2, 15)
+- [[The Threshing Floor of Araunah]] — where the angel stops and David builds the altar (24:16–25)

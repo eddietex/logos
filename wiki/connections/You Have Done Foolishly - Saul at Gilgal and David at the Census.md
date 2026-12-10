@@ -10,7 +10,7 @@ tags: [connection]
   not kept the commandment of Yahweh your God, which he commanded you."* Stored WEB.
 - [[David Spares Saul at the Hill of Hachilah]] — **1 Samuel 26:21** — *Then Saul said, "I have sinned … Behold, I have
   played the fool, and have erred exceedingly."* Stored WEB.
-- **2 Samuel 24:10** (not yet stored) — *David's heart struck him after he had counted the people. David said to
+- [[David's Census and the Threshing Floor]] — **2 Samuel 24:10** — *David's heart struck him after he had counted the people. David said to
   Yahweh, "I have sinned greatly in that which I have done. But now, Yahweh, put away, I beg you, the iniquity of
   your servant; for I have done very foolishly."* WEB checked at bible-api.com, 2026-11-18.
 - [[David Spares Saul at En Gedi]] — **1 Samuel 24:5** — *Afterward, David's heart struck him, because he had cut off Saul's skirt.*
@@ -72,3 +72,11 @@ asked for in advance, of Yahweh, against another man's wisdom, and the narrator 
 to defeat the good counsel of Ahithophel* (17:14, stored WEB). The same David who prays it here will say it of himself
 after the census, *I have done very foolishly* (24:10). Source: stored WEB 2 Samuel 15:31; 17:14; 24:10. Hebrew WLC,
 2026-12-09.
+
+### 2 Samuel 24 now ingested
+
+The earlier note that the rest of the chapter was *recalled, not checked* is now superseded: the anger falls *against
+Israel* before the count (24:1), and the punishment falls on the people, *seventy thousand men* (24:15). David adds a
+third verb to *sinned* and *done foolishly* when he sees the angel: *I have done perversely* (*heʿĕwêṯî*, 24:17), and asks
+that the hand be on himself and his father's house. Saul's *I have played the fool* at Hachilah (1 Samuel 26:21) was
+followed by no request; David's is followed by a prophet, a choice, and an altar. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

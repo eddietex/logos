@@ -22,7 +22,7 @@ tags: [connection]
 checked (`Gen`, `Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`, `1Chr`), *ṭôḇ* followed by *bəʿênāyw*,
 *in his eyes*, with Yahweh as the one whose eyes are meant, occurs only in these three verses and the Chronicles
 parallel. The same construction with the king as subject is the ferry sent over *to bring over the king's household, and to
-do what he thought good* (19:18, WEB; WLC 19:19) and Araunah's *let my lord the king take and offer up what seems good to him* (24:22).
+do what he thought good* (19:18, WEB; WLC 19:19) and Araunah's *let my lord the king take and offer up what seems good to him* (24:22; see [[David's Census and the Threshing Floor]]).
 
 | Speaker | Occasion | What precedes the clause |
 |---|---|---|

@@ -239,7 +239,13 @@ the lovers' exchange. Source: stored WEB Song of Solomon 4:1; 6:4–10.
 
 **Joshua 12:1–24 — the list of kings.** Divided between the two kings: Sihon ruled *half Gilead* to the Jabbok (12:2), and Og ruled *half Gilead* to Sihon's border (5). See [[The Kings Struck Down]].
 
+### On the census route — 2 Samuel 24:6
+
+*Then they came to Gilead* (24:6): Joab's count passes north through Gilead between Jazer and *the land of Tahtim Hodshi*.
+See [[David's Census and the Threshing Floor]] and [[Tahtim Hodshi]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; a station on the census route.
 
 - [[The Death of Absalom]] — 2 Samuel 18:6; the battle in the forest of Ephraim, east of the Jordan.
 - [[David at Mahanaim]] — 2 Samuel 17:26–27; Absalom's camp; Barzillai *the Gileadite*.

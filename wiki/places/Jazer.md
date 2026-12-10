@@ -31,7 +31,13 @@ This success follows the settlement in Sihon’s cities.
 
 Source: stored WEB Numbers 21:21–35.
 
+### On the census route — 2 Samuel 24:5
+
+*… and encamped in Aroer … and to Jazer* (24:5): the second station of Joab's count, in the Transjordan land the Gadites
+had asked for (Numbers 32:1). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; a station on the census route.
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.

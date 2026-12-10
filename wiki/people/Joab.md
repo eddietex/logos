@@ -266,6 +266,19 @@ Beeroth, the town of Ishbosheth's murderers (4:2–3). The text does not say why
 is not among the mighty men. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 2:23; 4:2–3;
 8:16; 20:23; 23:18, 24, 37. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Why does my lord the king delight in this thing?* — 2 Samuel 24:2–9
+
+The book's last order to Joab is the census: *go back and forth through all the tribes of Israel, from Dan even to
+Beersheba, and count the people* (24:2). He objects, in a blessing that is also a question: *Now may Yahweh your God add
+to the people, however many they may be, one hundred times; and may the eyes of my lord the king see it. But why does my
+lord the king delight in this thing?* (24:3). He is overruled — *the king's word prevailed against Joab, and against the
+captains of the army* (24:4) — and obeys, taking nine months and twenty days to walk the land from Aroer to Beersheba,
+and gives the king *the sum* (24:5–9). He killed Abner, Absalom, and Amasa against the king's wishes (3:27; 18:14;
+20:10); the one order he argues against before carrying it out is the one the king himself will call sin (24:10). He has
+no part in the rest of the chapter. Chronicles makes his objection stronger, *Why will he be a cause of guilt to
+Israel?*, and has him leave Levi and Benjamin uncounted *for the king's word was abominable to Joab* (1 Chronicles
+21:3, 6, WEB checked). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -296,6 +309,8 @@ is not among the mighty men. See [[David's Mighty Men]] and [[The Thirty]]. Sour
   [[Sheba's Revolt]].
 - Named as brother of Abishai and Asahel and master of Naharai, but not listed among the mighty men — 2 Samuel
   23:18, 24, 37, [[David's Mighty Men]]
+- Objects to the census, is overruled, and counts Israel and Judah from Dan to Beersheba in nine months and twenty days
+  — 2 Samuel 24:2–9, [[David's Census and the Threshing Floor]]
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:18, 24, 37; not present; *the brother of Joab*; *armor bearers to Joab the son
@@ -328,6 +343,8 @@ is not among the mighty men. See [[David's Mighty Men]] and [[The Thirty]]. Sour
   David's servants, halts the pursuit with the trumpet, and buries Asahel in Bethlehem.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; not present; named in Abishai's introduction, *brother
   of Joab*.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:2–9; *the captain of the army*; *why does my lord the king delight in this thing?*; gives the
+  sum to the king.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

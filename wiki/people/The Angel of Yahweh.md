@@ -374,6 +374,19 @@ name-bearing messenger of 23:20–23. The notice is collected here as part of th
 without deciding identity. Moses insists on Yahweh’s presence and receives assent (33:15–17). See
 [[Show Me Your Glory]].
 
+### The destroying angel — 2 Samuel 24:16–17
+
+*When the angel stretched out his hand toward Jerusalem to destroy it, Yahweh relented of the disaster, and said to the
+angel who destroyed the people, "It is enough. Now withdraw your hand." Yahweh's angel was by the threshing floor of
+Araunah the Jebusite* (24:16). The verse calls him first *the angel*, then *the angel who destroyed* (*hammalʾāḵ
+hammašḥîṯ*, the participle of the Passover *destroyer*, Exodus 12:23), then *Yahweh's angel*. Unlike most appearances
+collected on this page, he does not speak and is not spoken of as God; he is addressed by Yahweh and obeys. David *saw
+the angel who struck the people* (24:17), and that sight is what prompts his plea. 2 Samuel gives him a *hand*;
+Chronicles gives him *a drawn sword in his hand stretched out over Jerusalem*, has David and the elders fall on their
+faces in sackcloth, and ends with *he put his sword back into its sheath* (1 Chronicles 21:16, 27, WEB checked). As with
+the other notices here, inclusion is a grouping by the phrase *Yahweh's angel*, not a settled identification. See [[David's Census and the Threshing Floor]]
+and [[The Door and the Destroyer - Lot's House and the Passover Night]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - Exodus 33 — the promised angel grouped here without identifying him (33:2). [[Show Me Your Glory]]
@@ -408,8 +421,8 @@ without deciding identity. Moses insists on Yahweh’s presence and receives ass
   [[The Angel at Bochim]]
 - Sits under the oak at Ophrah and commissions Gideon — Judges 6:11–24
 - Announces Samson's birth to a woman who is barren, and refuses to give his name — Judges 13:3–22
-- Stands between earth and sky with a drawn sword over Jerusalem — 2 Samuel 24:16; 1 Chronicles
-  21:15–16
+- Stretches out his hand toward Jerusalem to destroy it, and is stopped by the threshing floor of Araunah — 2 Samuel
+  24:16–17, [[David's Census and the Threshing Floor]]; in Chronicles, *between earth and the sky, having a drawn sword* — 1 Chronicles 21:15–16
 - Feeds Elijah under the broom tree — 1 Kings 19:5–7
 - Stands in the heavenly court beside Joshua the high priest and rebukes the accuser — Zechariah
   3:1–5
@@ -485,6 +498,8 @@ without deciding identity. Moses insists on Yahweh’s presence and receives ass
   him"*
 - [[The Song of Deborah]] — Judges 5:23; curses Meroz.
 - [[The Announcement of Samson's Birth]] — Judges 13:3–21; announces Samson to his barren mother, refuses food and name, and ascends in the altar flame.
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–17; *the angel who destroyed the people*; *It is enough. Now withdraw your hand*; *Yahweh's angel was
+  by the threshing floor of Araunah*.
 
 ## Related people
 
@@ -496,6 +511,7 @@ without deciding identity. Moses insists on Yahweh’s presence and receives ass
   deathbed asks him to bless two children (48:16)
 - [[Ephraim]] and [[Manasseh]] — the only people in Scripture a blessing is asked of him for
 - [[Moses]] — to whom he appears in the bush
+- [[David]] — who sees him strike the people and asks that the hand fall on himself (2 Samuel 24:17)
 
 ## Themes associated
 

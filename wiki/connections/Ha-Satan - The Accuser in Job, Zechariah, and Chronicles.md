@@ -19,7 +19,7 @@ tags: [connection]
   at Job 7:21; see
   [[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]]
 - **1 Chronicles 21:1** — *"Satan stood up against Israel, and moved David to number Israel."*
-- **2 Samuel 24:1** — the same census: *"Again Yahweh's anger burned against Israel, and he moved
+- [[David's Census and the Threshing Floor]] — **2 Samuel 24:1** — the same census: *"Again Yahweh's anger burned against Israel, and he moved
   David against them, saying, 'Go, count Israel and Judah.'"*
 - **Numbers 22:22, 32** — *"God's angel placed himself in the way for an adversary against him"*
   (*ləśāṭān*) — [[The Angel of Yahweh]]
@@ -127,3 +127,14 @@ author declined to write. See [[Satan]], [[The Divine Council]], and
 David to Abishai at the Jordan: *What have I to do with you, you sons of Zeruiah, that you should be adversaries* (*kî-ṯihyû-lî
 hayyôm ləśāṭān*, WLC 19:23) *to me today?* The noun is used of a human opponent, as in 1 Samuel 29:4, here of the king's own
 nephew urging an execution. See [[Shimei and Mephibosheth Meet the King]] and [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 24 now ingested
+
+One more word joins the two accounts to Job. Joab is told to *go back and forth through all the tribes of Israel* (*šûṭ*,
+24:2), and *when they had gone back and forth through all the land* (*wayyāšuṭû*, 24:8) the count is done. The accuser
+answers Yahweh twice in Job with the same verb, *From going back and forth in the earth* (*miššûṭ bāʾāreṣ*, Job 1:7;
+2:2). In the Qal, of going through a land, it occurs in the files checked only in those four verses (WLC). Samuel gives
+the verb to the king's census-takers and the incitement to Yahweh; Chronicles gives the incitement to *śāṭān*. The text
+draws no line between them; the shared verb is recorded here. Also: David refuses to offer what *cost me nothing*
+(*ḥinnām*, 24:24), the accuser's word in *Does Job fear God for nothing?* (Job 1:9). See [[David's Census and the Threshing Floor]] and
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

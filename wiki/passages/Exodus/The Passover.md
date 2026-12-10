@@ -333,8 +333,8 @@ destroyed (Genesis 19:6, 10). See
 YHWH lingōp … wəlōʾ yittēn hammašḥît lābōʾ***. **In 12:12–13 God says *I* will strike; here Yahweh
 passes through to strike, and there is also *the destroyer*, whom Yahweh will not allow in.** The text
 does not say who the destroyer is. Readers have taken it as a description of Yahweh himself acting as
-destroyer, as an angel sent by him (as in the destroying angel of 2 Samuel 24:16, paraphrased; not
-quoted), or as a power that God restrains. **The definite article — *the* destroyer — is used as though
+destroyer, as an angel sent by him (as in *the angel who destroyed the people* of 2 Samuel 24:16,
+[[David's Census and the Threshing Floor]]), or as a power that God restrains. **The definite article — *the* destroyer — is used as though
 the reader already knows.** *Mašḥît* is the participle of *šāḥat*, the verb of the flood (*"Behold, I will
 destroy them and the earth"*, Genesis 6:13) and of the angels at Sodom, *"we will destroy (mašḥitîm)
 this place"* (Genesis 19:13) (WLC). Hebrews 11:28 takes up the figure: *"By faith, he kept the

@@ -85,7 +85,14 @@ against it**; **and Jesus goes into its region and is met by a Syrophoenician wo
 **and names it in a judgement on Galilean towns** — *"if the mighty works had been done in Tyre and
 Sidon which were done in you, they would have repented long ago"* (Matthew 11:21–22).
 
+### *Around to Sidon* — 2 Samuel 24:6
+
+The census circuit goes *around to Sidon* (24:6) after Dan Jaan, the northernmost point named. Sidon was in Asher's line
+(*even to great Sidon*, Joshua 19:28) but is not said to have been taken; the text does not say whether its people were
+counted or the route only skirted it. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; *around to Sidon*, on the census route.
 - [[The Danite Migration]] — Judges 18:7, 28; Laish lives *in the way of the Sidonians*, and is too far from Sidon to be saved.
 - [[Israel's Repentance Under Ammon]] — Judges 10:6, 12; its gods served; its people listed as former oppressors.
 - [[The Nations Left to Test Israel]] — Judges 3:3; the Sidonians left to test Israel.

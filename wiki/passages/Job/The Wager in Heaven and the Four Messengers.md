@@ -301,7 +301,8 @@ quietly making room for chapter 3.
 - **Zechariah 3:1–5** — Joshua the high priest, *haśśāṭān* at his right hand to accuse him, and the
   rebuke.
 - **1 Chronicles 21:1** beside **2 Samuel 24:1** — the same census, incited by *śāṭān* in one account
-  and by Yahweh's anger in the other.
+  and by Yahweh's anger in the other; Joab *goes back and forth* (*šûṭ*, 24:2, 8) as the accuser does (1:7). See
+  [[David's Census and the Threshing Floor]].
 - **Numbers 22:22, 32** — the Angel of Yahweh standing in Balaam's road *ləśāṭān*, as an adversary;
   see [[The Angel of Yahweh]].
 - **Psalm 109:6** — *"let an adversary stand at his right hand"*, the courtroom posture of Zechariah
