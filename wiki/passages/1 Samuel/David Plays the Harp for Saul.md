@@ -193,7 +193,7 @@ scenes are set side by side on [[Whose Son Is This Youth - 1 Samuel 16.18-22 and
 - 1 Samuel 9:1, 7; 10:3–4 — *a mighty man of valor*; the present for the seer; goats, bread, and wine
 - Judges 9:54; 1 Samuel 14:1; 31:4 — the armor bearer — [[Jonathan's Armor Bearer]]
 - 1 Samuel 17:15, 33, 55–58 — David back and forth; *a man of war*; *whose son is this youth?*
-- 2 Samuel 22:5 — *bāʿaṯ*, *made me afraid*
+- [[David's Song of Deliverance]] (2 Samuel 22:5) — *bāʿaṯ*, *made me afraid*
 
 ## Notes
 

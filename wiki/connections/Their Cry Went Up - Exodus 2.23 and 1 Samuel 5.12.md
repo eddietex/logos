@@ -10,6 +10,8 @@ tags: [connection]
   they cried, and their cry came up to God because of the bondage.* (stored WEB)
 - [[The Ark Among the Philistines]] — **1 Samuel 5:12** — *The men who didn't die were struck with the
   tumors; and the cry of the city went up to heaven.* (stored WEB)
+- [[David's Song of Deliverance]] — **2 Samuel 22:7** — *He heard my voice out of his temple. My cry came into his ears* (*wəšawʿāṯî
+  bəʾoznāyw*). (stored WEB; now ingested)
 
 ## Analysis
 
@@ -29,6 +31,10 @@ Yahweh's hand. Their cry *went up to heaven*, but they address it to no god; the
 the next chapter has them consulting their own priests and diviners (6:2, stored WEB; not yet ingested).
 The Philistines themselves had remembered Egypt (4:8), and their priests will (6:6); the verbal echo of
 Exodus 2:23 is the narrator's, unremarked.
+
+**Now ingested.** In [[David's Song of Deliverance]] the cry reaches its hearer: *My cry came into his ears* (2 Samuel
+22:7), and he comes down. Where Egypt's and Ekron's cries *went up*, the king's *came into his ears*; the Psalm adds
+*before him* (18:6 WEB).
 
 ## Significance
 

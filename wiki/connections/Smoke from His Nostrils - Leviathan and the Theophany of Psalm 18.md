@@ -13,7 +13,8 @@ tags: [connection]
   [[Behemoth and Leviathan]]
 - **Psalm 18:7–8** — of Yahweh coming to rescue the psalmist: *"Then the earth shook and trembled. The
   foundations also of the mountains quaked and were shaken, because he was angry. Smoke went out of his
-  nostrils. Consuming fire came out of his mouth. Coals were kindled by it."*
+  nostrils. Consuming fire came out of his mouth. Coals were kindled by it."* The same lines stand in
+  [[David's Song of Deliverance]], 2 Samuel 22:8–9 (stored WEB; now ingested).
 - **Job 41:10** — *"None is so fierce that he dare stir him up. Who then is he who can stand before me?"*
 - **Job 3:9** — *"neither let it see the eyelids of the morning"* — [[Let the Day Perish]]
 - **Job 37:2–5; 40:9** — the thunder as God's voice, and *"Can you thunder with a voice like him?"* —
@@ -45,6 +46,11 @@ portrait in both speeches.
 **And the eyelids of the morning (41:18)**, in the verse before, are Job's own words (3:9): the dawn he wished
 his birth-night never to see. God gives that dawn to the monster's eyes. See
 [[The Whirlwind Answers Chapter 3]].
+
+**Now ingested in Samuel.** The theophany is also [[David's Song of Deliverance]], 2 Samuel 22:8–9. Samuel's verse 9
+is word for word the Psalm's verse 9 (WLC); verse 8 differs in one phrase, *the foundations of heaven* for *of the
+mountains*. Samuel's surrounding lines add the Sinai word *ʿărāp̄el*, *thick darkness* (22:10); see
+[[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]].
 
 ## Significance
 

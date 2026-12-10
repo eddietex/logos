@@ -14,8 +14,8 @@ tags: [connection]
   the Philistines, and confused them.*
 - [[Samuel's Farewell Address]] — 1 Samuel 12:17–18; *Yahweh sent thunder and rain that day*, now as a sign
   against Israel. See [[Thunders in Harvest - Exodus 9 and 1 Samuel 12]].
-- 2 Samuel 22:14 — David's song: *Yahweh thundered from heaven. The Most High uttered his voice.* (WEB at
-  bible-api.com; not stored)
+- [[David's Song of Deliverance]] — 2 Samuel 22:14–15 — *Yahweh thundered from heaven. The Most High uttered his voice. He sent out
+  arrows, and scattered them; lightning, and confused them.* (stored WEB; now ingested)
 - Psalm 18:13 — the same line in the Psalter: *Yahweh also thundered in the sky.* (same)
 
 ## Analysis
@@ -53,6 +53,14 @@ repeated as Psalm 18:13. See [[His King and His Anointed - Hannah's Song and Dav
 **Thunder and confusion.** At 7:10 the thunder comes with *hāmam*, *confused them*, the verb of Yahweh's
 victories at the Sea, Gibeon, and the Kishon. See
 [[Yahweh Confused Them - Hamam in the Wars of Yahweh]].
+
+**Now ingested: thunder and confusion.** [[David's Song of Deliverance]] has the same two verbs as Mizpah in the same
+order. 1 Samuel 7:10: *wayyarʿēm YHWH … wayhummēm*, *Yahweh thundered … and confused them*. 2 Samuel 22:14–15:
+*yarʿēm … YHWH*, then *lightning, and confused them* (*wayyāhōm*, qere; the kethiv *wyhmm* is Mizpah's form, and the
+Psalm's, 18:15 WLC). *Hāmam* is the verb of the sea (Exodus 14:24) and of the promise *I will … confuse all the people to
+whom you come* (Exodus 23:27). Hannah's line is thus answered twice: in narrative at Mizpah and in the king's song.
+Source: stored WEB Exodus 14:24; 23:27; 1 Samuel 7:10; 2 Samuel 22:14–15. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
 
 ## Significance
 

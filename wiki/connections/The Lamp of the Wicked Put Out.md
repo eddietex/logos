@@ -30,6 +30,7 @@ tags: [connection]
   through darkness."* — [[The Months of Old]]
 - [[The Philistine Giants Fall]] — **2 Samuel 21:17** — David's men swear he will not go out to battle again,
   *"that you don't quench the lamp of Israel."*
+- [[David's Song of Deliverance]] — **2 Samuel 22:29** — *"For you are my lamp, Yahweh. Yahweh will light up my darkness."*
 - **1 Kings 11:36; 15:4; 2 Kings 8:19** — *"that David my servant may have a lamp always before me
   in Jerusalem"*, the dynastic promise stated three times as a lamp not extinguished.
 - **Psalm 132:17** — *"I have ordained a lamp for my anointed."*
@@ -115,6 +116,11 @@ was nearly killed. The verb is *kāḇâ*, not Job's and Proverbs' *dāʿaḵ*; 
 Shiloh's lamp (1 Samuel 3:3), and at the Tekoa woman's *coal which is left* (14:7). The lamp is a righteous king's, and it
 is not put out. See [[The Philistine Giants Fall]] and [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]].
 Source: stored WEB 1 Samuel 3:3; 2 Samuel 14:7; 21:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+**David's song.** In [[David's Song of Deliverance]] the lamp is not the king's but Yahweh: *you are my lamp, Yahweh.
+Yahweh will light up my darkness* (2 Samuel 22:29). Where the proverbs put out the lamp of the wicked, the song names
+the one who keeps the righteous man's lit, in the chapter after the king's men called him *the lamp of Israel*
+(21:17). Source: stored WEB 2 Samuel 21:17; 22:29.
 
 ## Significance
 

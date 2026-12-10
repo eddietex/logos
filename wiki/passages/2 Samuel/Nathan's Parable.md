@@ -364,6 +364,8 @@ not remove the sword, the wives, or the child. Chapters 13–18 and 1 Kings 2 wi
 - 2 Samuel 24:10, 17 *(not yet ingested; stored WEB)* — *I have sinned greatly*; *put away … the iniquity*
 - Psalm 51:4 — *Against you, and you only, I have sinned, and done that which is evil in your sight* (WEB checked at
   bible-api.com; not yet ingested)
+- [[David's Song of Deliverance]] (2 Samuel 22:24–25) — *I was also perfect toward him*; *my cleanness in his eyesight*, against *evil in
+  his sight* (12:9); recorded, not reconciled
 
 ## Notes
 

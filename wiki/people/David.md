@@ -1229,6 +1229,29 @@ See [[The Philistine Giants Fall]], [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 1
 [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Judges 4:21; 1 Samuel 8:20;
 14:28, 31; 17:50; 2 Samuel 18:3–4; 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The words of this song* — 2 Samuel 22:1–51
+
+*David spoke to Yahweh the words of this song in the day that Yahweh delivered him out of the hand of all his enemies,
+and out of the hand of Saul* (22:1). The heading uses the phrase of Moses' song (Deuteronomy 31:30; 32:44), and the song
+is followed by *the last words of David* (23:1), as Moses' was by his blessing. It names God by the places David hid
+in — *my rock, my fortress* (*məṣûḏâ*, the word of *the stronghold*, 1 Samuel 22:4; 2 Samuel 5:7) — tells of Yahweh
+coming down from heaven to *draw me out of many waters*, and ends with the king set *on my high places*, *the head of the
+nations*, giving thanks *among the nations* (22:2–50). The last line names him in the third person: *He gives great
+deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more* (22:51),
+the words of Hannah's song (1 Samuel 2:10) and of Nathan's promise (7:12–16).
+
+**Tension recorded, not reconciled.** *Yahweh rewarded me according to my righteousness … I was also perfect toward him.
+I kept myself from my iniquity … according to my cleanness in his eyesight* (22:21–25). The words are his own hope at
+Hachilah, *Yahweh will render to every man his righteousness* (1 Samuel 26:23), and the heading ties the song to Saul.
+But the song stands in the book after 11:27 (*the thing that David had done displeased Yahweh*), 12:9 (*evil in his
+sight*), and 12:13 (*I have sinned against Yahweh*). 1 Kings 15:5 states the exception the song does not: *except only in
+the matter of Uriah the Hittite* (WEB checked). The book does not reconcile them. See [[David's Song of Deliverance]],
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]],
+[[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]], and
+[[The Song in Two Books - 2 Samuel 22 and Psalm 18]]. Source: stored WEB Deuteronomy 31:30; 32:44; 1 Samuel 2:10;
+22:4; 26:23; 2 Samuel 5:7; 7:12–16; 11:27; 12:9, 13; 22:1–51; 23:1. 1 Kings 15:5 at bible-api.com, 2026-12-09. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1394,6 +1417,8 @@ See [[The Philistine Giants Fall]], [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 1
 - Grows faint in a Philistine war; nearly killed by Ishbibenob and rescued by Abishai; his men swear he will not go out
   to battle again, *that you don't quench the lamp of Israel*; four sons of the giant fall *by the hand of David, and by
   the hand of his servants* — 2 Samuel 21:15–22, [[The Philistine Giants Fall]].
+- Speaks to Yahweh *the words of this song*, of deliverance *out of the hand of all his enemies, and out of the hand of
+  Saul*; Psalm 18 in the Psalter — 2 Samuel 22:1–51, [[David's Song of Deliverance]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1530,6 +1555,8 @@ See [[The Philistine Giants Fall]], [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 1
   atonement?*; *I will give them*; the bones brought to Zela.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *David grew faint*; *that you don't quench the lamp of Israel*;
   *by the hand of David, and by the hand of his servants*.
+- [[David's Song of Deliverance]] — 2 Samuel 22:1–51; *Yahweh is my rock*; *He drew me out of many waters*; *according to
+  my righteousness*; *to David and to his offspring, forever more*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -371,7 +371,16 @@ prophet who speaks *presumptuously* (18:22). The accuser is Eliab, whose *height
 to look at (16:7); the accused is the boy whose *heart* Yahweh had looked at. See [[David Comes to the Camp]]. Source: stored WEB 1 Samuel 17:12–40; 16:7;
 Deuteronomy 17:12; 18:22; Hebrew WLC (OpenScriptures morphhb).
 
+### *Your eyes are on the haughty* — 2 Samuel 22:28
+
+*You will save the afflicted people, But your eyes are on the haughty, that you may bring them down* (*tašpîl*, 22:28).
+Hannah's *He brings low* (*mašpîl*, 1 Samuel 2:7) is the same verb. The Psalm has *the haughty eyes you will bring down*
+(18:27 WEB), making the eyes the proud man's, not God's. See [[David's Song of Deliverance]] and
+[[His King and His Anointed - Hannah's Song and David's]]. Source: stored WEB 2 Samuel 22:28; 1 Samuel 2:7. Psalm 18:27 at bible-api.com,
+2026-12-09.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:28; *your eyes are on the haughty, that you may bring them down*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
 - [[David Comes to the Camp]] — 1 Samuel 17:28; Eliab's *I know your pride*, *zāḏôn*.
 

@@ -494,7 +494,19 @@ Mephibosheth's *right* is *ṣəḏāqâ*: *What right* (*ṣəḏāqâ*) *there
 king?* (19:28, WLC 19:29). Having been one of *dead men* given a place at the king's table, he says he has no claim left
 to press. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC, 2026-12-09.
 
+### *According to my righteousness* — 2 Samuel 22:21–28
+
+*Yahweh rewarded me according to my righteousness. He rewarded me according to the cleanness of my hands* (22:21; again
+22:25). The words are David's at Hachilah, *Yahweh will render to every man his righteousness* (1 Samuel 26:23), now said
+as fulfilled. **Tension recorded, not reconciled:** the song stands after 11:27 and 12:9, 13 (*evil in his sight*; *I
+have sinned against Yahweh*); its heading ties it to *the hand of Saul* (22:1); and 1 Kings 15:5 makes the exception *in
+the matter of Uriah the Hittite*. The song also makes God's dealings reciprocal: *With the merciful you will show yourself
+merciful … With the crooked you will show yourself shrewd* (22:26–27). See [[David's Song of Deliverance]] and
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 2 Samuel 22:1, 21–27; 1 Samuel 26:23;
+2 Samuel 11:27; 12:9, 13. 1 Kings 15:5 at bible-api.com, 2026-12-09.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:21–27; *according to my righteousness*; the claim against 11–12 recorded, not reconciled.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:28; *What right* (*ṣəḏāqâ*) *therefore have I yet?*
 - [[Absalom's Conspiracy]] — 2 Samuel 15:4; *wəhiṣdaqtîw*, *I would do him justice*, promised to every plaintiff.
 - [[David's Victories and Officials]] — 2 Samuel 8:15; *David executed justice and righteousness for all his people*; the pair of Genesis 18:19.

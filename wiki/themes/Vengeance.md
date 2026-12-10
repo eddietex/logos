@@ -380,7 +380,15 @@ The restraint is not final: on his deathbed he charges Solomon *don't hold him g
 See [[Ziba and Shimei]] and [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source: stored WEB
 1 Samuel 25:33; 26:8–11; 2 Samuel 16:9–11. Hebrew WLC, 2026-12-09.
 
+### *The God who executes vengeance for me* — 2 Samuel 22:48
+
+*Exalted be God, the rock of my salvation, even the God who executes vengeance for me* (*hannōṯēn nəqāmôṯ lî*,
+22:47–48). *Nəqāmôṯ* is the word Rechab and Baanah used when they brought Ishbosheth's head, *Yahweh has avenged my lord
+the king today of Saul* (4:8), and David had them killed for it (4:9–12). The song gives vengeance to God; the
+murderers had claimed it for themselves. See [[David's Song of Deliverance]] and [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 22:47–48; 4:8–12.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:48; *the God who executes vengeance for me*.
 - [[Ziba and Shimei]] — 2 Samuel 16:9–11; Abishai's *take off his head*, refused.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:7, 11; the clan's demand; *the avenger of blood* stopped by the king's oath.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:23–39; *determined from the day that he forced his sister Tamar*; the brother

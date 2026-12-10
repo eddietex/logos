@@ -332,7 +332,7 @@ no vision, no instruction to Moses' parents. See [[Faith]].
 - Leviticus 18:12 — the aunt marriage forbidden
 - Numbers 26:59 — Jochebed *"the daughter of Levi"*, and Miriam *"their sister"*
 - 1 Samuel 15:9; 2 Samuel 12:6 — *ḥāmal*, to spare
-- 2 Samuel 22:17; Psalm 18:16 — *"He drew me out of many waters"* —
+- [[David's Song of Deliverance]] (2 Samuel 22:17); Psalm 18:16 — *"He drew me out of many waters"* —
   [[Drawn Out of the Water - The Name of Moses]] *(new)*
 - Isaiah 63:11 — *"Moses and his people"*
 - Matthew 2:13–15 — the child hidden in Egypt —

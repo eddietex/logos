@@ -335,7 +335,15 @@ what the king had asked of Yahweh on the same road: *If I find favor in Yahweh's
 sight, my lord, O king* (16:4). See [[Ziba and Shimei]]. Source: stored WEB 2 Samuel 15:25, 32; 16:4. Hebrew WLC,
 2026-12-09.
 
+### *Because he delighted in me* — 2 Samuel 22:20, 26, 36, 51
+
+*He delivered me, because he delighted in me* (22:20) answers David's *if he says, "I have no delight in you"* (15:26).
+*With the merciful* (*ḥāsîḏ*) *you will show yourself merciful* (22:26); *Your gentleness has made me great* (22:36); and
+the last line, *shows loving kindness* (*ḥeseḏ*) *to his anointed* (22:51). See [[David's Song of Deliverance]] and [[David Flees Jerusalem]].
+Source: stored WEB 2 Samuel 22:20, 26, 36, 51; 15:26.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:20, 26, 51; *because he delighted in me*; *loving kindness to his anointed*.
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *Let me find favor in your sight, my lord, O king*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:20, 25; *Mercy and truth be with you*; *If I find favor in Yahweh's eyes*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22, 24; *whether Yahweh will not be gracious to me*; *Yahweh loved him*.

@@ -1298,7 +1298,16 @@ men at Gob and Gath, and the summary credits the four deaths to *the hand of Dav
 (21:22). See [[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]].
 Source: stored WEB 2 Samuel 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *He teaches my hands to war* — 2 Samuel 22:30–43
+
+The king's wars told as God's gift: *By you, I run against a troop* (22:30); *He teaches my hands to war, so that my arms
+bend a bow of brass* (22:35); *you have armed me with strength for the battle* (22:40). The pursuit is total — *I didn't
+turn again until they were consumed … they have fallen under my feet* (22:38–39) — and the enemies *turn their backs*
+as Exodus 23:27 promised. In the chapter before, his men had sworn he would not go out to battle again (21:17). See
+[[David's Song of Deliverance]]. Source: stored WEB 2 Samuel 22:30–43; 21:17; Exodus 23:27.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:30–43; *He teaches my hands to war*; *they have fallen under my feet*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *there was again war*, four times; the king kept from battle; four sons of the giant killed.
 - [[Sheba's Revolt]] — 2 Samuel 20:6–22; the pursuit; *they cast up a mound against the city*; the trumpet at Abel.
 - [[David Mourns for Absalom]] — 2 Samuel 18:31; 19:2–3, 8; *Yahweh has avenged you today*; the victory *turned into mourning*; the army stealing in.

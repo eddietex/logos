@@ -825,7 +825,16 @@ destroyed from remaining in any of the borders of Israel, let seven men of his s
 refuse money and refuse to kill any Israelite on their own authority (21:4); the sons are given by the king. The text does
 not say that the seven had any part in their father's act. See [[The Gibeonites Avenged]]. Source: stored WEB 2 Samuel 21:4–9.
 
+### *He rewarded me according to the cleanness of my hands* — 2 Samuel 22:21–28
+
+The song states retribution as David's experience: *Yahweh rewarded me* (*yiḡməlēnî*) … *He rewarded me* (*yāšîḇ lî*,
+22:21), *Therefore Yahweh has rewarded me* (22:25). God answers each in kind — merciful, perfect, pure, and to the crooked
+*shrewd* (22:26–27) — and *your eyes are on the haughty, that you may bring them down* (22:28). It is also the God *who
+executes vengeance for me* (22:48). See [[David's Song of Deliverance]] and
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 2 Samuel 22:21–28, 48.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
 - [[Ziba and Shimei]] — 2 Samuel 16:8, 12; *Yahweh has returned on you*; *Yahweh will repay me good for the cursing*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–12; the sword for the sword, wives for a wife, public for secret.

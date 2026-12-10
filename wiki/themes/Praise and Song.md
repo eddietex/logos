@@ -278,8 +278,19 @@ with songs* and adds *trumpets* (1 Chronicles 13:8). The music stops at the thre
 Source: stored WEB 1 Samuel 10:5; 16:23; 18:7; 2 Samuel 2:14; 6:5. WEB 1 Chronicles 13:8 checked at bible-api.com,
 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *The words of this song* — 2 Samuel 22:1–51
+
+*David spoke to Yahweh the words of this song* (22:1), the frame of Moses' song (*the words of this song*, Deuteronomy
+31:30; 32:44). The song begins in names, *Yahweh is my rock* (22:2), and ends in a vow of praise, *Therefore I will give
+thanks to you, Yahweh, among the nations, and will sing praises to your name* (*ʾăzammēr*, 22:50), then a last line about
+*his king* and *his anointed* that answers Hannah's (1 Samuel 2:10). The same song stands as Psalm 18; Paul quotes 22:50
+in its Psalm form (Romans 15:9). See [[David's Song of Deliverance]], [[The Song in Two Books - 2 Samuel 22 and Psalm 18]], and
+[[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]]. Source: stored WEB 2 Samuel 22; Deuteronomy 31:30; 32:44; 1 Samuel 2:10.
+Romans 15:9 at bible-api.com, 2026-12-09.
+
 ## Key passages
 
+- [[David's Song of Deliverance]] — 2 Samuel 22:1–51; *the words of this song*; *I will give thanks to you … and will sing praises to your name*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:14–16, 21; *danced before Yahweh with all his might*; *with shouting, and with the sound of the
   trumpet*; *I will celebrate before Yahweh*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:5; David and all Israel *played before Yahweh* with harps, lyres, tambourines, castanets, and cymbals.

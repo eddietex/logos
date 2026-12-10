@@ -789,6 +789,17 @@ donkeys began his story (1 Samuel 9:3). See [[The Gibeonites Avenged]],
 [[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]]. Source: stored WEB Numbers 25:11, 13; Joshua 9:15–20; 1 Samuel
 9:3; 10:24; 15:9; 2 Samuel 16:7–8; 21:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Out of the hand of Saul* — 2 Samuel 22:1
+
+David's song is spoken *in the day that Yahweh delivered him out of the hand of all his enemies, and out of the hand of
+Saul* (22:1). Saul is the one enemy named, and named last, long after his death. The song's claims of righteousness
+(*according to the cleanness of my hands*, 22:21) repeat David's words over the sleeping Saul at Hachilah, *Yahweh will
+render to every man his righteousness* (1 Samuel 26:23); its *they looked … even to Yahweh, but he didn't answer them*
+(22:42) uses the words said of Saul before Endor, *Yahweh didn't answer him* (1 Samuel 28:6), though the song does not
+name him there. See [[David's Song of Deliverance]] and
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 1 Samuel 26:23; 28:6;
+2 Samuel 22:1, 21, 42.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -901,6 +912,7 @@ donkeys began his story (1 Samuel 9:3). See [[The Gibeonites Avenged]],
   house were but dead men* — 2 Samuel 19:16–30, [[Shimei and Mephibosheth Meet the King]].
 - Named by Yahweh as the cause of a three-year famine, *because he put the Gibeonites to death*; seven of his
   descendants hanged; his bones buried in the tomb of Kish — 2 Samuel 21:1–14, [[The Gibeonites Avenged]].
+- Named in the heading of David's song, *out of the hand of Saul* — 2 Samuel 22:1, [[David's Song of Deliverance]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -969,6 +981,7 @@ donkeys began his story (1 Samuel 9:3). See [[The Gibeonites Avenged]],
 - [[Saul's Wars and Household]] — 1 Samuel 14:47–52; his wars on every side, his household, and his commander.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1–14; *his bloody house*; *the chosen of Yahweh*; buried in the tomb of Kish
   in Zela.
+- [[David's Song of Deliverance]] — 2 Samuel 22:1; *out of the hand of Saul*.
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)

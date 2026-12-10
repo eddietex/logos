@@ -9,7 +9,8 @@ tags: [connection]
 
 - [[The Words of Agur]] — Proverbs 30:5–6.
 - [[The Covenant Between the Pieces]] — Genesis 15:1, God as Abram’s shield.
-- Psalm 18:30 and 2 Samuel 22:31 — God’s tested word and refuge; verified WEB, not yet ingested.
+- [[David's Song of Deliverance]] — 2 Samuel 22:31 — *Yahweh's word is tested. He is a shield to all those who take refuge in him* (stored WEB;
+  now ingested). Psalm 18:30, the same line, not yet ingested.
 - [[Hear the Statutes and Remember Horeb]] — Deuteronomy 4:2, do not add to or take away from the command.
 - [[Do Not Follow Other Gods]] — Deuteronomy 12:32 (WLC 13:1), the same prohibition before the
   cases of enticement to other gods.
@@ -58,6 +59,10 @@ in so many words.
 
 Source for this addition: stored WEB Deuteronomy 4:2, 12:32–13:5; WLC (morphhb), retrieved
 2026-11-06.
+
+**Now ingested.** In [[David's Song of Deliverance]] the line follows *As for God, his way is perfect*
+(*hāʾēl tāmîm darkô*), which repeats Moses' *The Rock, his work is perfect* (Deuteronomy 32:4), and is followed by *For
+who is God, besides Yahweh?* (22:32). Samuel and the Psalm agree word for word in this verse (WLC).
 
 ## Significance
 

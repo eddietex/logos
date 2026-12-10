@@ -325,6 +325,7 @@ killed *Yahweh's anointed* (2 Samuel 1:14–16), and brings Jonathan's son to hi
   [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]
 - Psalm 57 and Psalm 142 — *in the cave*, by their superscriptions (WLC checked; not yet ingested) —
   [[The Cave of Adullam]]
+- [[David's Song of Deliverance]] (2 Samuel 22:21) — *gāmal*, *Yahweh rewarded me according to my righteousness*
 
 ## Notes
 

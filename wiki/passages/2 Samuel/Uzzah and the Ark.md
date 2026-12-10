@@ -276,6 +276,7 @@ moves David to try again (6:12).
 - 1 Chronicles 13:1–14; 15:2, 13–15; 16:38; 26:4–8 *(not yet ingested)* — the parallel; *according to the ordinance*;
   Obed-Edom the doorkeeper
 - 2 Kings 19:15; Psalm 80:1; 99:1; Isaiah 37:16 *(not yet ingested)* — *who sits above the cherubim*
+- [[David's Song of Deliverance]] (2 Samuel 22:11) — *He rode on a cherub, and flew*
 
 ## Notes
 

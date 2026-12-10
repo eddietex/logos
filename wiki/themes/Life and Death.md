@@ -1154,7 +1154,15 @@ of my life* (Genesis 47:9). See [[Barzillai and the Quarrel over the King]],
 [[Singing Men and Singing Women - 2 Samuel 19.35, Ecclesiastes 2.8 and 12.1-5, and 2 Chronicles 35.25]]. Source:
 stored WEB Genesis 47:9; 2 Samuel 19:34–37.
 
+### *The waves of death surrounded me* — 2 Samuel 22:5–6, 17
+
+Death is water and a trap: *the waves of death* (*mišbərê-māweṯ*), *the floods of ungodliness*, *the cords of Sheol*,
+*the snares of death* (22:5–6). Rescue is being pulled out: *He drew me out of many waters* (22:17), the verb of Moses'
+name (Exodus 2:10). Hannah had sung *Yahweh kills, and makes alive. He brings down to Sheol, and brings up* (1 Samuel 2:6).
+See [[David's Song of Deliverance]] and [[Drawn Out of the Water - The Name of Moses]]. Source: stored WEB 2 Samuel 22:5–6, 17; Exodus 2:10; 1 Samuel 2:6.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:5–6, 17; *the waves of death*; *the cords of Sheol*; *He drew me out of many waters*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:34–37; *I am eighty years old, today*; *that I may die in
   my own city*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33; 19:5–6; *I wish I had died for you*; *if Absalom had lived, and all we had died today*.

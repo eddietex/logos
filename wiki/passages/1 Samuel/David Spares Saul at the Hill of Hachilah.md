@@ -340,6 +340,8 @@ against Amasa repeats Abishai's *not a second time* (2 Samuel 20:10).
 - 1 Samuel 13:22; 17:47; 18:10–11; 19:9–10; 20:33; 22:6 — Saul's spear — [[Saul's Jealousy of David]],
   [[Michal Helps David Escape]], [[Jonathan's Covenant and the Arrows]], [[Saul Kills the Priests of Nob]],
   [[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]]
+- [[David's Song of Deliverance]] (2 Samuel 22:21, 25) — *Yahweh rewarded me according to my righteousness*; see
+  [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]
 - 1 Samuel 2:10; 10:1; 16:13; 2 Samuel 22:51 — *his king* and *his anointed* —
   [[His King and His Anointed - Hannah's Song and David's]]
 - 1 Samuel 20:31; 2 Samuel 12:5 — *son(s) of death* (*ben-māweṯ*) — [[Jonathan's Covenant and the Arrows]] (2 Samuel

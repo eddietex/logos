@@ -14,7 +14,7 @@ tags: [connection]
   Stored WEB.
 - [[The Philistine Giants Fall]] — **2 Samuel 21:17** — *Don't go out with us to battle any more, so that you don't
   quench the lamp of Israel* (*wəlōʾ ṯəḵabbeh ʾeṯ-nēr yiśrāʾēl*). Stored WEB.
-- **2 Samuel 22:29** *(not yet ingested; stored WEB)* — *For you are my lamp* (*nêrî*), *Yahweh. Yahweh will light up
+- [[David's Song of Deliverance]] — **2 Samuel 22:29** *(now ingested; stored WEB)* — *For you are my lamp* (*nêrî*), *Yahweh. Yahweh will light up
   my darkness.*
 - **1 Kings 11:36** *(not yet ingested; WEB checked)* — *that David my servant may have a lamp always before me in
   Jerusalem*; also 15:4 and 2 Kings 8:19 (WLC).
@@ -38,6 +38,11 @@ makes his life a matter for the whole people.
 **After it.** In the next chapter David says *you are my lamp, Yahweh* (22:29, *nêrî*), and Kings speaks of a *lamp*
 for David in Jerusalem (1 Kings 11:36; 15:4; 2 Kings 8:19). There the WLC writes *nîr*, not *nēr*; morphhb files both
 under lemma 5216. The verb *kāḇâ* does not appear in those verses.
+
+**Now ingested.** In [[David's Song of Deliverance]] *you are my lamp, Yahweh* (22:29) comes one chapter after the
+men's oath. The Psalm has *you will light my lamp* (*tāʾîr nērî*, Psalm 18:28 WEB, 18:29 WLC); Samuel's reading makes
+Yahweh the lamp of the man his men had just called *the lamp of Israel*. See
+[[The Song in Two Books - 2 Samuel 22 and Psalm 18]].
 
 ## Significance
 

@@ -34,6 +34,7 @@ tags: [connection]
   shall be in your sides, and their gods will be a snare to you"* (stored WEB; now ingested)
 - [[Gideon's Ephod and Death]] — Judges 8:27; Gideon's ephod *became a snare to Gideon, and to his house*.
 - [[David Marries Michal]] — 1 Samuel 18:21; Saul gives Michal to David *that she may be a snare to him*.
+- [[David's Song of Deliverance]] — 2 Samuel 22:6; *the snares of death caught me* (*môqšê māweṯ*). Now ingested.
 
 ## Analysis
 

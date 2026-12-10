@@ -92,6 +92,8 @@ these words, teach children obedience, and recognize the instruction as its life
 - [[The Rock That Followed Them - Exodus 17, Numbers 20, and 1 Corinthians 10]]
 - [[The Song of Moses and the Lamb - Exodus 15 in Revelation 15]]
 - [[The Song of Moses in Romans and Hebrews]]
+- [[David's Song of Deliverance]] (2 Samuel 22:1, 31, 27) — *the words of this song*; *his way is perfect*; *ʿiqqēš*; see
+  [[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]]
 
 ## Notes
 

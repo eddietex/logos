@@ -328,7 +328,18 @@ obedience to a known command, and he adds a frank estimate of his own risk: *you
 me*. The narrator neither commends him nor blames Joab here. See [[The Man Who Saw Absalom]] and
 [[The Death of Absalom]]. Source: stored WEB 2 Samuel 18:10–14.
 
+### *I was also perfect toward him* — 2 Samuel 22:24, 26, 31, 33
+
+*Tāmîm* four times: *I was also perfect toward him* (22:24); *With the perfect man you will show yourself perfect*
+(22:26); *As for God, his way is perfect* (22:31; Moses' *The Rock, his work is perfect*, Deuteronomy 32:4); *He makes my
+way perfect* (22:33). The king's integrity and God's are spoken of in one word. **Tension recorded, not reconciled:**
+the claim of 22:24 stands after 2 Samuel 11–12, and 1 Kings 15:5 qualifies David's record *except only in the matter of
+Uriah the Hittite*; the song's heading points to the Saul years. See [[David's Song of Deliverance]] and
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 2 Samuel 22:24–33; Deuteronomy 32:4. 1 Kings
+15:5 at bible-api.com, 2026-12-09.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:11; *they went in their simplicity; and they didn't know anything*.
 - [[David and Bathsheba]] — 2 Samuel 11:9–13; Uriah refuses to go down to his house, sober and drunk.

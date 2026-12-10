@@ -1213,7 +1213,15 @@ fought by his servants, though the deaths are credited to *the hand of David* (2
 [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]. Source: stored WEB 1 Samuel 8:20; 2 Samuel 18:3–4;
 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *He gives great deliverance to his king* — 2 Samuel 22:44–51
+
+The song ends where Hannah's did, on *his king* and *his anointed* (22:51; 1 Samuel 2:10), and on Nathan's promise,
+*to David and to his offspring, forever more* (7:12–16). Between, the king is *the head of the nations* (22:44) is
+delivered *from the strivings of my people*, Samuel's reading where the Psalm has *the people* (22:44). See
+[[David's Song of Deliverance]] and [[His King and His Anointed - Hannah's Song and David's]]. Source: stored WEB 2 Samuel 22:44–51; 7:12–16; 1 Samuel 2:10.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:44–51; *the head of the nations*; *his king … his anointed … to David and to his offspring*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17, 22; *Don't go out with us to battle any more*; *the lamp of Israel*; *by the hand of David*.
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; *lifted up his hand against the king*; the second list of
   officers.

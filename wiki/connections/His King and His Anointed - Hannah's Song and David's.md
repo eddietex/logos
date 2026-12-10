@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[The Song of Hannah]] — 1 Samuel 2:1–2, 10 *(stored WEB)*
-- 2 Samuel 22:2–3, 51 — David's song *(WEB checked at bible-api.com; not yet ingested)*
+- [[David's Song of Deliverance]] — 2 Samuel 22:2–3, 51 — David's song *(stored WEB; now ingested)*
 - Psalm 18:2, 50 — the same song in the Psalter *(WEB checked at bible-api.com; Hebrew 18:51 WLC; not
   yet ingested)*
 - [[A Man of God Against the House of Eli]] — 1 Samuel 2:35; *he will walk before my anointed forever*
@@ -53,6 +53,12 @@ connection between the anointing horn and the song's horn is a reader's observat
 
 **Psalm 18.** David's song appears again, with small differences, as Psalm 18. Its last verse (18:50 WEB,
 18:51 WLC) has the same *his king … his anointed, to David and to his offspring* (WLC *malkô … limšîḥô*).
+
+**Now ingested.** With [[David's Song of Deliverance]] in the wiki the frame can be read from both ends in stored WEB:
+*the horn of my salvation* (22:3) beside Hannah's *My horn is exalted* (1 Samuel 2:1), *Who is a rock, besides our God?*
+(22:32) beside *nor is there any rock like our God* (2:2), *your eyes are on the haughty, that you may bring them down*
+(*tašpîl*, 22:28) beside *He brings low* (*mašpîl*, 2:7), and the last line, *his king … his anointed* (22:51). The
+Psalm's text and its differences are tabled on [[The Song in Two Books - 2 Samuel 22 and Psalm 18]].
 
 ## Significance
 

@@ -306,6 +306,7 @@ had declared metaphorically at Gilgal: *rebellion is as the sin of witchcraft* (
 - Isaiah 8:19; 29:4 *(not yet ingested)* — later prophetic polemic against consulting mediums and wizards whose voices
   come out of the ground
 - [[Absalom Kills Amnon]] (2 Samuel 13:25, 27) — *he pressed him* (*pāraṣ bə-*), the verb of *constrained him* (28:23)
+- [[David's Song of Deliverance]] (2 Samuel 22:42) — *even to Yahweh, but he didn't answer them*
 
 ## Notes
 

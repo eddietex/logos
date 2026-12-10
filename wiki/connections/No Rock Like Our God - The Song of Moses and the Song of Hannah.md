@@ -9,6 +9,8 @@ tags: [connection]
 
 - [[The Song of Moses]] — Deuteronomy 32:4, 15, 22, 31, 39 *(stored WEB)*
 - [[The Song of Hannah]] — 1 Samuel 2:1–10 *(stored WEB)*
+- [[David's Song of Deliverance]] — 2 Samuel 22:2–3, 32, 47 — *Yahweh is my rock*; *Who is a rock, besides our God?* *(stored WEB; now
+  ingested)*
 - Exodus 15:2, 11 — the Song of the Sea: *my salvation*; *who is like you … glorious in holiness* *(stored
   WEB)*
 
@@ -52,6 +54,12 @@ songs.
 **What the comparison does not show.** Neither text cites the other, and the shared words are not rare
 outside these books. The borrowing is inferred from the cluster: rock, salvation, kill and make alive,
 and Sheol, all in a ten-verse song. The wiki claims the echo, not a date or a direction of dependence.
+
+**Now ingested: the third song.** [[David's Song of Deliverance]] calls God rock five times (*selaʿ*, 22:2; *ṣûr*, 22:3,
+32, 47 twice) and asks Hannah's question as a question: *Who is a rock, besides our God?* (22:32; Hannah, *nor is there
+any rock like our God*, 1 Samuel 2:2). It also opens with the frame of Moses' song, *spoke … the words of this song*
+(Deuteronomy 31:30; 2 Samuel 22:1), and repeats *his way is perfect* from *The Rock, his work is perfect* (Deuteronomy
+32:4; 2 Samuel 22:31). See [[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]].
 
 ## Significance
 

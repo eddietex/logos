@@ -8,6 +8,7 @@ tags: [connection]
 ## Passages involved
 - [[The Song of Moses]] — Deuteronomy 32:17, 21, 35–36, 43.
 - Romans 10:19; 12:19; 15:10.
+- [[David's Song of Deliverance]] — 2 Samuel 22:50, quoted at Romans 15:9 beside Deuteronomy 32:43.
 - Hebrews 10:30.
 - 1 Corinthians 10:20 — related sacrificial warning.
 
@@ -33,6 +34,10 @@ needed here.
 Sources: Deuteronomy from stored WEB. Each listed New Testament verse was retrieved individually
 from bible-api.com with translation=web on 2026-11-10. The accounts above paraphrase those
 verified verses; no unverified quotation or source-language claim is introduced.
+
+**Romans 15:9–10.** The quotation of Deuteronomy 32:43 at Romans 15:10 is the second in a chain; the first, at 15:9,
+is the last thanksgiving of David's song, *Therefore I will give thanks to you … among the nations* (2 Samuel 22:50;
+Psalm 18:49). See [[Among the Nations - 2 Samuel 22.50, Psalm 18.49, and Romans 15.9]].
 
 ## Significance
 

@@ -778,8 +778,16 @@ that was between them* (not yet ingested). See [[David's Kindness to Mephiboshet
 [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB 1 Samuel 20:14–17, 42;
 2 Samuel 9:1–7; 21:7. Hebrew WLC, 2026-12-02.
 
+### *To David and to his offspring, forever more* — 2 Samuel 22:51
+
+The song's last words restate Nathan's oracle without the word *covenant*: *shows loving kindness* (*ḥeseḏ*) *to his
+anointed, to David and to his offspring, forever more* (22:51; *my loving kindness will not depart from him*, 7:15; *your
+offspring after you … forever*, 7:12–16). David's last words, which follow, name it: *he has made with me an everlasting
+covenant* (23:5). See [[David's Song of Deliverance]] and [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 22:51; 7:12–16; 23:5.
+
 ## Key passages
 
+- [[David's Song of Deliverance]] — 2 Samuel 22:51; *loving kindness to his anointed, to David and to his offspring, forever more*.
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 7; *kindness for Jonathan's sake*, the oath of 1 Samuel 20 kept to his son; no *bərîṯ* named.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24–29; *to be your people forever; and you, Yahweh, became their God*; the promise to David asked to stand *forever*; still no *bərîṯ*.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1–17; the promise of a house, an heir, and a throne *forever*; called a covenant in 2 Samuel 23:5 and Psalm 89:3, though not here.

@@ -18,6 +18,7 @@ tags: [connection]
   called by the Name*.
 - **2 Kings 19:15** and **Isaiah 37:16** *(not yet ingested; WEB checked)* — Hezekiah's prayer: *Yahweh, the God of
   Israel, who sit above the cherubim, you are the God, even you alone, of all the kingdoms of the earth*.
+- [[David's Song of Deliverance]] — **2 Samuel 22:11** — *He rode on a cherub, and flew* (*wayyirkaḇ ʿal-kərûḇ*). Stored WEB.
 - **Psalm 80:1** and **99:1** *(not yet ingested; WEB checked)* — *you who sit above the cherubim, shine out*; *Yahweh
   reigns! … He sits enthroned among the cherubim*.
 
@@ -39,6 +40,12 @@ wrong. The narrator does not comment; the name is full, and the danger follows i
 heaven and earth* (2 Kings 19:15; Isaiah 37:16). The psalms use it as a cry (*shine out*, 80:1) and as a confession
 (*Yahweh reigns*, 99:1). The title that in Samuel announces a dangerous journey becomes, in the later texts, the ground of
 an appeal.
+
+**Riding, not sitting.** The one other cherub in Samuel is in [[David's Song of Deliverance]]: *He rode on a cherub,
+and flew. Yes, he was seen on the wings of the wind* (2 Samuel 22:11). The title fixes Yahweh above the ark's cherubim;
+the song puts him on one, in motion, coming down to the man who called. Moses' blessing has the same verb, *who rides on
+the heavens for your help* (*rōḵēḇ šāmayim*, Deuteronomy 33:26). Source: stored WEB Deuteronomy 33:26; 2 Samuel 22:11.
+Hebrew WLC, 2026-12-09.
 
 ## Significance
 

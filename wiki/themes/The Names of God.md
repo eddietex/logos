@@ -379,8 +379,18 @@ WLC files checked from Genesis through 2 Chronicles, *ʾăḏōnāy yhwh* occurs
 [[David's Prayer Before Yahweh]] and [[Lord Yahweh - The Address of Abram, Moses, and David]]. Source: stored WEB
 Genesis 15:2, 8; 2 Samuel 7:18–29. WEB 1 Chronicles 17:16–27 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *My rock, my fortress, and my deliverer* — 2 Samuel 22:2–3, 14, 47
+
+A string of names in two verses: *my rock* (*selaʿ*), *my fortress* (*məṣûḏâ*), *my deliverer*, *God of my rock* (*ṣûr*),
+*my shield*, *the horn of my salvation*, *my high tower* (*miśgāb*), *my refuge* (*mānôs*), *my savior* (22:2–3). Most are
+places of safety, and *məṣûḏâ* is the word for David's own *stronghold* (1 Samuel 22:4; 2 Samuel 5:7). *The Most High*
+(*ʿelyôn*) speaks in the thunder (22:14), and the song closes *Blessed be my rock! Exalted be God, the rock of my
+salvation* (22:47). See [[David's Song of Deliverance]] and [[No Rock Like Our God - The Song of Moses and the Song of Hannah]]. Source: stored WEB 2 Samuel 22:2–3,
+14, 47; 1 Samuel 22:4; 2 Samuel 5:7. Hebrew WLC, 2026-12-09.
+
 ## Key passages
 
+- [[David's Song of Deliverance]] — 2 Samuel 22:2–3, 14, 47; rock, fortress, deliverer, shield, horn, high tower, refuge, savior; *the Most High*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:18–29; *Lord Yahweh* seven times; *Yahweh God*; *Let your name be magnified forever, saying, 'Yahweh of Armies is God over Israel'*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2; *called by the Name, even the name of Yahweh of Armies who sits above the cherubim*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:20; *Baal Perazim*, a *baʿal* name for Yahweh's breach; *God* for

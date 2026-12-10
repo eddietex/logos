@@ -261,6 +261,7 @@ is the plan David will carry out against Uriah (2 Samuel 11:14–17, now stored 
 - [[David's Prayer Before Yahweh]] (2 Samuel 7:18) — *Who am I, Lord Yahweh, and what is my house*
 - [[David and Bathsheba]] (2 Samuel 11:14–17) — the plan *by the hand of* the enemy, made by David against Uriah —
   [[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]
+- [[David's Song of Deliverance]] (2 Samuel 22:6) — *the snares of death*, *môqšê māweṯ*
 
 ## Notes
 

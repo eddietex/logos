@@ -4167,8 +4167,14 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - Reduces Gideon's army to three hundred, *lest Israel brag* — [[Gideon's Three Hundred]]
 - Offers the fearful Gideon a sign unasked, heard in an enemy's dream; *I have delivered it into your hand* — [[The Dream of the Barley Loaf]]
 - Sets every man's sword in Midian's camp against his fellow — [[The Sword of Yahweh and of Gideon]]
+- Comes down from heaven on a cherub, in smoke, fire, thick darkness, and thunder, to draw David *out of many waters*;
+  named rock, fortress, shield, horn, high tower, lamp — [[David's Song of Deliverance]]
 
 ## Appears in
+- [[David's Song of Deliverance]] — 2 Samuel 22:1–51; *Yahweh is my rock, my fortress, and my deliverer*; *He heard my
+  voice out of his temple*; *He bowed the heavens also, and came down*; *He rode on a cherub*; *the Most High*
+  (*ʿelyôn*, 22:14); *With the merciful you will show yourself merciful … With the crooked you will show yourself
+  shrewd*; *you are my lamp, Yahweh*; *Who is a rock, besides our God?*; *shows loving kindness to his anointed*.
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14, 18; *Yahweh's Spirit departed from Saul*; *an evil spirit from Yahweh*; *Yahweh is with him*.
 - [[Samuel Anoints David]] — 1 Samuel 16:1–12; *I have provided a king for myself*; *I don't see as man sees … Yahweh looks at the heart*; *Arise! Anoint him, for this is he*.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:2–3, 10–11, 22–29, 35; *I remember what Amalek did*; *It grieves me*; *the Strength of Israel will not lie nor repent*.

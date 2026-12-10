@@ -641,6 +641,24 @@ Chronicles has the list straight after Rabbah, without the first episode. See
 [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]], and
 [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]].
 
+[[David's Song of Deliverance]] (22:1–51) is the same poem as Psalm 18, introduced in prose: *David spoke to Yahweh the
+words of this song in the day that Yahweh delivered him out of the hand of all his enemies, and out of the hand of Saul*
+(22:1), the frame of Moses' song (Deuteronomy 31:30). It names God *my rock, my fortress, and my deliverer … the horn of
+my salvation, my high tower* (22:2–3); tells of *the waves of death* and *the cords of Sheol*, a cry heard *out of his
+temple*, and Yahweh coming down — the earth shaking, smoke and fire, *thick darkness … under his feet*, riding *on a
+cherub*, thundering and confusing the enemy — to *draw me out of many waters* (22:5–20). *Yahweh rewarded me according to
+my righteousness … I was also perfect toward him* (22:21–25): the words of David's hope at Hachilah (1 Samuel 26:23),
+standing in the book after chapters 11–12; the tension is recorded, not reconciled. *For you are my lamp, Yahweh* (22:29)
+follows *the lamp of Israel* (21:17). The king is trained for war, set *on my high places*, made *the head of the
+nations* (22:30–46), and the song ends *He gives great deliverance to his king, and shows loving kindness to his
+anointed, to David and to his offspring, forever more* (22:51), Hannah's last words (1 Samuel 2:10) and Nathan's promise
+(7:12–16). Paul quotes 22:50 in its Psalm form (Romans 15:9). See
+[[The Song in Two Books - 2 Samuel 22 and Psalm 18]],
+[[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]],
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]],
+[[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]], and
+[[Among the Nations - 2 Samuel 22.50, Psalm 18.49, and Romans 15.9]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -699,7 +717,7 @@ merge, or reorder them freely.
 - [x] [[Sheba's Revolt]] — 2 Samuel 20:1–26
 - [x] [[The Gibeonites Avenged]] — 2 Samuel 21:1–14
 - [x] [[The Philistine Giants Fall]] — 2 Samuel 21:15–22
-- [ ] David's Song of Deliverance — 2 Samuel 22:1–51
+- [x] [[David's Song of Deliverance]] — 2 Samuel 22:1–51
 - [ ] David's Last Words — 2 Samuel 23:1–7
 - [ ] David's Mighty Men — 2 Samuel 23:8–39
 - [ ] David's Census and the Threshing Floor — 2 Samuel 24:1–25
@@ -914,6 +932,12 @@ merge, or reorder them freely.
 - [[Kingship and Empire]], [[Oaths and Vows]], and [[Light and Darkness]] — *the men of David swore to him*; *that you
   don't quench the lamp of Israel* (21:17)
 - [[The Nations]] — *These four were born to the giant in Gath* (21:22)
+- [[Praise and Song]] and [[The Names of God]] — *the words of this song*; *Yahweh is my rock, my fortress, and my
+  deliverer* (22:1–3); *I will give thanks to you … among the nations* (22:50)
+- [[Righteousness]] and [[Integrity]] — *Yahweh rewarded me according to my righteousness … I was also perfect toward him*
+  (22:21–25), recorded against 11:27 and 12:9, 13, not reconciled
+- [[The Dwelling of God]] — *He heard my voice out of his temple*; *Thick darkness was under his feet* (22:7, 10)
+- [[Covenant]] — *to David and to his offspring, forever more* (22:51)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -1035,6 +1059,8 @@ merge, or reorder them freely.
 - [[The Six-Fingered Man of Gath]] and [[Jonathan (son of Shimeah)]] — *When he defied Israel, Jonathan … killed him*
   (21:20–21)
 - [[The Rephaim]] — *hārāp̄â*, *the giant* (21:16–22)
+- [[God]] — comes down from heaven *on a cherub* to draw David *out of many waters*; *the Most High* (22:10–17)
+- [[Cherubim]] — *He rode on a cherub, and flew* (22:11)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -1124,4 +1150,4 @@ merge, or reorder them freely.
 - [[Gob]] — *again war with the Philistines at Gob*, twice (21:18–19)
 - [[Gath]] — *These four were born to the giant in Gath* (21:20, 22)
 - [[Bethlehem]] — Elhanan *the Bethlehemite* (21:19)
-
+- [[Sheol]] — *The cords of Sheol were around me* (22:6)

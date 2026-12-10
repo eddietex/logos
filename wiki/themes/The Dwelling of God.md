@@ -776,7 +776,18 @@ Yahweh had asked *Should you build me a house for me to dwell in?* (7:5). Now th
 ark dwells rather than take it with him; he will see it again only if Yahweh brings him back. See [[David Flees Jerusalem]].
 Source: stored WEB Exodus 15:13; 2 Samuel 6:17; 7:5; 15:24–29.
 
+### *He heard my voice out of his temple* — 2 Samuel 22:7–12
+
+*He heard my voice out of his temple* (*mēhêḵālô*, 22:7). No temple stands; Nathan's oracle refused David one (7:5–7),
+and the only earlier *hêḵāl* in Genesis–2 Samuel is Shiloh's (1 Samuel 1:9; 3:3). The next lines place it in heaven: *He
+bowed the heavens also, and came down. Thick darkness was under his feet. He rode on a cherub … He made darkness a
+shelter around himself* (*sukkôṯ*, 22:10–12). *ʿĂrāp̄el*, *thick darkness*, is Sinai's (Exodus 20:21) and Solomon's at
+the temple, *he would dwell in the thick darkness* (1 Kings 8:12). See [[David's Song of Deliverance]] and
+[[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB 2 Samuel 22:7–12; Exodus 20:21; 1 Samuel 1:9; 3:3;
+2 Samuel 7:5–7. 1 Kings 8:12 at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:20; *Yahweh's house* before the temple; David worships after the child's death.
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:2–7, 13; *God's ark dwells within curtains*; *Should you build me a house?*; *a tent and a tabernacle*; *a house for my name*.

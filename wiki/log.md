@@ -32804,3 +32804,90 @@ WEB as cited on the pages (Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel)
 11:23, 1 Kings 15:4, and 2 Kings 8:19 cited from the WLC only. Recalled, not checked, and marked so on the pages: *Rapha*
 as a proper name in some translations; the concentric arrangement of chapters 21–24; Sibbecai and Mebunnai as variants;
 the Zerahites as a clan of Judah; the explanations of 21:19.
+
+## [2026-12-09] ingest | 2 Samuel 22.1-51 — David's Song of Deliverance
+
+Unattended run (`/ingest auto`). *David spoke to Yahweh the words of this song in the day that Yahweh delivered him out
+of the hand of all his enemies, and out of the hand of Saul*: the song that is also Psalm 18. God is named *my rock, my
+fortress, and my deliverer … the horn of my salvation, my high tower*; *the waves of death* and *the cords of Sheol*
+surround the speaker, his cry is heard *out of his temple*, and Yahweh comes down in earthquake, smoke, fire, *thick
+darkness*, riding *on a cherub*, thundering and confusing the enemy, and *drew me out of many waters … because he
+delighted in me*. *Yahweh rewarded me according to my righteousness … I was also perfect toward him*; *With the merciful
+you will show yourself merciful … With the crooked you will show yourself shrewd*; *For you are my lamp, Yahweh*. The
+king is trained for war, set *on my high places*, made *the head of the nations*, and the song ends *He gives great
+deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more*. New
+passage [[David's Song of Deliverance]]; new connections [[The Song in Two Books - 2 Samuel 22 and Psalm 18]]
+(parallel, with a table of the differences), [[The Words of This Song - Deuteronomy 31.30-33.29 and 2 Samuel 22]]
+(verbal parallel), [[Among the Nations - 2 Samuel 22.50, Psalm 18.49, and Romans 15.9]] (quotation),
+[[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]] (verbal parallel), and
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]] (verbal parallel). Revised: book page
+[[2 Samuel]] (box checked, overview paragraph, key themes, people, and places); people [[David]], [[Saul]], and
+[[Cherubim]] (new sections, timeline, appearances), [[God]] (timeline and appearances); place [[Sheol]] (appearances);
+themes [[Praise and Song]], [[The Names of God]], [[Prayer]], [[Life and Death]], [[The Dwelling of God]],
+[[Righteousness]], [[Retribution]], [[Integrity]], [[Pride and Self-Exaltation]], [[Light and Darkness]], [[War]],
+[[The Nations]], [[Vengeance]], [[Kingship and Empire]], [[Covenant]], and [[Favor and Grace]] (new sections and key
+passages); connections [[His King and His Anointed - Hannah's Song and David's]],
+[[Every Word of God Is Flawless - Proverbs 30.5-6, Psalm 18.30, and Deuteronomy 4.2]], and
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]] (forward markers replaced; *now ingested* sections),
+[[He Will Thunder Against Them - Hannah's Song and Mizpah]] (new section: *thundered … confused them* at 22:14–15 as at
+1 Samuel 7:10), [[Drawn Out of the Water - The Name of Moses]],
+[[No Rock Like Our God - The Song of Moses and the Song of Hannah]],
+[[Smoke from His Nostrils - Leviathan and the Theophany of Psalm 18]],
+[[Their Cry Went Up - Exodus 2.23 and 1 Samuel 5.12]],
+[[The Name of Yahweh Is a Strong Tower - Proverbs 18.10-11, Psalm 61.3, and Genesis 11.4]],
+[[The Lamp of the Wicked Put Out]],
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]], and
+[[The Song of Moses in Romans and Hebrews]] (passage link and short new sections), and
+[[Little by Little - The Hornet, the Snare, and the Land Not Taken]] (passage link). Forward markers to 2 Samuel 22
+replaced with the passage link in [[David Flees Jerusalem]], [[The Philistine Giants Fall]] (split from the 23:9–27
+marker, which stays), [[The Song of Hannah]], [[David Plays the Harp for Saul]],
+[[David Spares Saul at the Hill of Hachilah]], and [[The Birth of Moses]]; cross-references added to
+[[Uzzah and the Ark]], [[David Spares Saul at En Gedi]], [[The Ark Brought to the City of David]],
+[[David Marries Michal]], [[David's Lament for Saul and Jonathan]], [[Saul and the Medium at Endor]],
+[[The Song of Moses]], [[Moses Blesses the Tribes]], [[Samuel Judges Israel at Mizpah]],
+[[Yahweh's Covenant with David]], and [[Nathan's Parable]]. Indexes: [[books/index|Books]] (40 / 43), four people rows,
+the Sheol row, sixteen theme rows, five new connection rows and thirteen revised, and [[index|Wiki Index]] counts (573
+passages, 1137 connections).
+
+Judgment calls: the boundary 22:1–51 stands as planned; the prose heading opens the unit and 23:1 opens *the last words
+of David*. Title as planned; no other book has a passage by that name, and Psalm 18 will need its own title or both
+pages a book qualifier when the Psalms are ingested. No new person or place pages: *the Most High* (*ʿelyôn*, 22:14) is
+treated on [[God]] and [[The Names of God]], not given a page; the *temple* of 22:7 is treated on
+[[The Dwelling of God]], not given a place page, because the text gives it no location; heaven and the sea are not
+places in the wiki's sense. [[Sheol]] is the one place touched. The Psalm 18 parallel gets its own connection page with a
+verse table rather than being folded into [[His King and His Anointed - Hannah's Song and David's]], because the
+differences run through the whole poem; no reading is ranked as earlier. The Moses connection is filed as a verbal
+parallel, not an allusion: the frame *the words of this song* occurs only at Deuteronomy 31:30; 32:44; 2 Samuel 22:1;
+and Psalm 18:1 (WLC), and the shared vocabulary is tabled, but the narrator's intent is not asserted. Romans 15:9 is
+filed as a quotation; whether Paul follows Samuel or the Psalm is undecided (the line agrees in both apart from word
+order), and his use of the Greek is recorded as recalled, not checked. Hebrews 2:13 (*I will put my trust in him*) was
+checked but is not cited as a quotation of 22:3, since the identification is recalled, not checked. Lexical links
+recorded, with no allusion claimed: *məṣûḏâ* as David's *stronghold* (1 Samuel 22:4–5; 24:22; 2 Samuel 5:7, 9);
+*ṣûr* of God in Samuel only at 1 Samuel 2:2, 2 Samuel 22:3, 32, 47, and 23:3; *mišbār* only here and Psalms 42, 88,
+93; *bəlîyaʿal* across Samuel; *môqēš* with the conquest snares; *hêḵāl* in Genesis–2 Samuel only at Shiloh and here;
+*rāʿaš* with Judges 5:4; *ʿărāp̄el* (fourteen times in the files checked) with Sinai and 1 Kings 8:12; *rāḵaḇ* with
+Deuteronomy 33:26; *hāmam* with Exodus 14:24; 23:27 and 1 Samuel 7:10; *rûaḥ ʾap* with Exodus 15:8; *māšâ* with Exodus
+2:10; *ḥāp̄ēṣ bî* answering 15:26; *gāmal*/*yāšîḇ*/*ṣəḏāqâ* with 1 Samuel 24:17; 26:23 (and Job 33:26); *ʿiqqēš* with
+*pāṯal* only at Deuteronomy 32:5, Proverbs 8:8, and this song with its Psalm; *tašpîl*/*mašpîl* with 1 Samuel 2:7;
+*nêrî* after *nēr yiśrāʾēl* (21:17); *tāmîm darkô* beside *tāmîm pāʿŏlô* (Deuteronomy 32:4); *bāmôṯ* with 1:19, 25 and
+Deuteronomy 32:13; 33:29; *ʿōrep̄* with Exodus 23:27; *wəlōʾ ʿānām* with 1 Samuel 28:6; *kāḥaš* only at Deuteronomy
+33:29, here, and Psalms 18, 66, 81 in this sense; *nəqāmôṯ* with 4:8; the homograph *wyʿp* (22:11 *he flew*, 21:15 *grew
+faint*). Corrected while drafting: three WEB quotations fixed to the stored text (1 Samuel 24:17 *you have done good to
+me*, not *rewarded*; 16:7 and 20:1 *wicked fellow*, not *worthless*), Job 41 verse numbers aligned to the existing
+connection page (41:18–21), a claim that *yāšîḇ* with *ṣəḏāqâ* was unique to Samuel corrected to include Job 33:26, and
+the count of kethiv readings agreeing with the Psalm raised from two to three (22:8, 15, 51).
+
+Contradiction between pages: none found. Tension in the text recorded and left open: the song's *I was also perfect
+toward him … according to my cleanness in his eyesight* (22:24–25) against 11:27 and 12:9, 13, with the heading's *out of
+the hand of Saul* and 1 Kings 15:5's *except only in the matter of Uriah the Hittite* recorded beside it — on the
+passage page, [[David]], [[Integrity]], [[Righteousness]], [[Nathan's Parable]], and the new
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. The differences between Samuel and Psalm 18
+are recorded as variants, not contradictions.
+
+Sources: 2 Samuel 22:1–51 from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches. Comparisons from stored
+WEB as cited on the pages (Exodus, Deuteronomy, Judges, Job, Proverbs, 1 and 2 Samuel). Psalm 18; 1 Kings 8:12; 15:5;
+Romans 15:8–12; and Hebrews 2:12–13 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from
+the WLC (OpenScriptures morphhb), `2Sam` 22 and `Ps` 18 compared verse by verse, and files `Gen` through `2Kgs`, `1Chr`,
+`2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and
+`Zeph` for occurrence claims, which cover those files only. Recalled, not checked, and marked so on the pages: the
+concentric arrangement of chapters 21–24; Romans 15:9 following the Greek; Hebrews 2:13 and 22:3; 1 Kings 8:13.

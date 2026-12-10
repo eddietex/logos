@@ -392,8 +392,17 @@ light up my darkness* (22:29, stored WEB; not yet ingested). See [[The Philistin
 [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]], and [[The Lamp of the Wicked Put Out]]. Source: stored WEB
 1 Samuel 3:3; 2 Samuel 14:7; 21:17; 22:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *You are my lamp, Yahweh* — 2 Samuel 22:10–13, 29
+
+In the theophany God wraps himself in darkness, *Thick darkness was under his feet … He made darkness a shelter around
+himself*, and yet *At the brightness before him, coals of fire were kindled* (22:10, 12–13). Then: *For you are my lamp,
+Yahweh. Yahweh will light up my darkness* (22:29), a chapter after the king's men called him *the lamp of Israel*
+(21:17). See [[David's Song of Deliverance]], [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]], and
+[[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB 2 Samuel 22:10–13, 29; 21:17.
+
 ## Key passages
 
+- [[David's Song of Deliverance]] — 2 Samuel 22:10–13, 29; *Thick darkness was under his feet*; *you are my lamp, Yahweh*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *that you don't quench the lamp of Israel*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:8, 20, 25; Saul comes *by night*, fasts *all day long or all night
   long*, and walks back out *that night* toward Gilboa.

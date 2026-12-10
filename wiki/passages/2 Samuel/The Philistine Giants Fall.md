@@ -200,8 +200,8 @@ after the fall of Rabbah (1 Chronicles 20:1–3, 4–8), without Samuel's chapte
 - [[The Lamp of the Wicked Put Out]] — the lamp of the line
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] — Chronicles' order
 - [[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]] — *ḥārap̄*
-- 2 Samuel 22:11, 29; 23:9, 24, 27 *(not yet ingested; stored WEB)* — *he flew*; *you are my lamp, Yahweh*; *when they
-  defied the Philistines*; Elhanan son of Dodo; Mebunnai the Hushathite
+- [[David's Song of Deliverance]] (2 Samuel 22:11, 29) — *he flew*; *you are my lamp, Yahweh*
+- 2 Samuel 23:9, 24, 27 *(not yet ingested; stored WEB)* — *when they defied the Philistines*; Elhanan son of Dodo; Mebunnai the Hushathite
 - 1 Chronicles 4:4; 11:23, 26, 29; 20:4–8; 27:11; 1 Kings 11:36 *(not yet ingested; WEB checked)* — Hushah; Benaiah's
   Egyptian; the mighty men; the parallel; Sibbecai's division; *a lamp always*
 

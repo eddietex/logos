@@ -818,7 +818,17 @@ with the Anakim and the Rephaim and does not assert common descent. See [[The Ph
 [[The Rephaim]], and [[The Nephilim and the Giants of Canaan]]. Source: stored WEB Numbers 13:22, 28; Joshua 11:22;
 15:14; 2 Samuel 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The head of the nations* — 2 Samuel 22:44–50
+
+*You have kept me to be the head of the nations. A people whom I have not known will serve me. The foreigners will
+submit themselves to me* (22:44–45), the verb of Moses' last blessing, *Your enemies will submit themselves to you*
+(Deuteronomy 33:29). *Therefore I will give thanks to you, Yahweh, among the nations* (22:50), which Paul quotes for the
+Gentiles' praise of God (Romans 15:9). See [[David's Song of Deliverance]] and
+[[Among the Nations - 2 Samuel 22.50, Psalm 18.49, and Romans 15.9]]. Source: stored WEB 2 Samuel 22:44–50; Deuteronomy 33:29. Romans
+15:9 at bible-api.com, 2026-12-09.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:16–22; four *born to the giant in Gath*; *he defied Israel*.
 - [[David at Mahanaim]] — 2 Samuel 17:27; *Shobi the son of Nahash of Rabbah of the children of Ammon* feeds the king.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18–22; Ittai, *a foreigner, and also an exile*, and six hundred men of Gath.

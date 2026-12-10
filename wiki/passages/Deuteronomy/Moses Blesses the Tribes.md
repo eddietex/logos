@@ -89,6 +89,7 @@ Copied verbatim from raw/bible/Deuteronomy.md (WEB).
 - [[The Golden Calf]]
 - [[The Song of Moses]]
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *who is like your people*, after *Who is like you, a people saved by Yahweh?* (33:29). See [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
+- [[David's Song of Deliverance]] (2 Samuel 22:11, 34, 45) — riding; *my high places*; *The foreigners will submit themselves to me*
 
 ## Notes
 

@@ -301,6 +301,7 @@ David's house.
 - 1 Chronicles 15:1–16:3, 37–43 *(not yet ingested)* — the parallel; the tabernacle *in the high place that was at
   Gibeon*
 - Psalm 47:5 *(not yet ingested)* — *God has gone up with a shout, Yahweh with the sound of a trumpet*
+- [[David's Song of Deliverance]] (2 Samuel 22:37) — *You have enlarged my steps under me*
 
 ## Notes
 

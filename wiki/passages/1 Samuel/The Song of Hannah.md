@@ -202,7 +202,8 @@ Eli's sons, *wicked men* who *despised the offering of Yahweh* (2:12, 17): the p
 - Ruth 4:15 — *seven sons* — [[Better Than Seven Sons - Ruth 4.15 and 1 Samuel 1.8]]
 - Psalm 113:7–9 — the poor from the dust; the barren made a mother —
   [[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]]
-- 2 Samuel 22:2–3, 51 — rock, horn of salvation, his king and his anointed —
+- [[David's Song of Deliverance]] (2 Samuel 22:2–3, 7, 14, 28, 32, 51) — rock, horn of salvation, *his temple*, thunder, *bring them down*, his king
+  and his anointed —
   [[His King and His Anointed - Hannah's Song and David's]]
 - Luke 1:46–55 — Mary's song —
   [[The Song of Hannah and the Song of Mary - 1 Samuel 2.1-10 and Luke 1.46-55]]

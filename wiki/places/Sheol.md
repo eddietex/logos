@@ -286,6 +286,11 @@ Source: stored WEB Song 8:5–7; comparisons use the stored Song and Proverbs 6:
   barren womb, so that the grave's taking and the womb's longing are counted together. Compare 27:20.
   See [[Never Satisfied - Proverbs 27.20, 30.15-16, Ecclesiastes 1.8, and Habakkuk 2.5]]. Hebrew read
   from Sefaria's *Miqra according to the Masorah*, 2026-10-27.
+- [[David's Song of Deliverance]] — 2 Samuel 22:6; **cords that hold the living.** *The cords of Sheol were around me. The
+  snares of death caught me* (*ḥeḇlê šəʾôl*, *môqšê māweṯ*), beside *the waves of death* and *the floods of ungodliness*
+  (22:5). Sheol here is not where the speaker lies but what has hold of him, and Yahweh *drew me out of many waters*
+  (22:17). Hannah had sung *He brings down to Sheol, and brings up* (1 Samuel 2:6). Source: stored WEB 1 Samuel 2:6;
+  2 Samuel 22:5–6, 17.
 
 ## Related places
 

@@ -11,7 +11,7 @@ tags: [connection]
   [[The Birth of Moses]]
 - **Exodus 1:11** — *"Pithom and Raamses"*, the store-cities — [[The Oppression in Egypt]]
 - **Exodus 14–15** — Israel brought through the sea *(not yet ingested)*
-- **2 Samuel 22:17; Psalm 18:16** — *"He drew me out of many waters"*
+- **2 Samuel 22:17; Psalm 18:16** — *"He drew me out of many waters"* — [[David's Song of Deliverance]]
 - **Isaiah 63:11** — *"Then he remembered the days of old, Moses and his people, saying, 'Where is
   he who brought them up out of the sea with the shepherds of his flock?'"*
 
@@ -39,6 +39,13 @@ borne him* — the royal name behind *Raamses*, the city the Hebrews were buildi
 derivation the princess gave her son the second half of a royal name**, the god's name left off,
 and the narrator heard in it a Hebrew word. Both explanations can be true at once; the Egyptian one
 is the standard scholarly proposal and not settled. See [[Rameses]].
+
+**Now ingested.** In [[David's Song of Deliverance]] the verb comes at the end of a storm that lays bare *the channels
+of the sea* *by Yahweh's rebuke, at the blast of the breath of his nostrils* (2 Samuel 22:16), the image of the Song of
+the Sea, *With the blast of your nostrils, the waters were piled up* (Exodus 15:8). *He sent from on high and he took me.
+He drew me out of many waters* (22:17). The king is drawn out as Moses was named for being drawn out, and the sea of
+the exodus stands behind both. The wiki records the shared verb and imagery; it does not claim the song alludes to
+Moses' name. Source: stored WEB Exodus 2:10; 15:8; 2 Samuel 22:16–17.
 
 ## Significance
 

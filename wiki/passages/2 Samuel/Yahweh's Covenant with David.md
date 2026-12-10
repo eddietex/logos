@@ -344,6 +344,7 @@ the kindness stays.
 - 1 Kings 5:3–5; 8:15–20 *(not yet ingested)* — Solomon's account of the promise
 - 1 Chronicles 17:1–15; 22:7–10; 28:2–7 *(not yet ingested)* — the parallel and David's two retellings
 - Luke 1:32–33; Acts 2:30; Hebrews 1:5 *(not yet ingested)* — the throne of David and the Son
+- [[David's Song of Deliverance]] (2 Samuel 22:1, 51) — *from all his enemies*; *to David and to his offspring, forever more*
 
 ## Notes
 

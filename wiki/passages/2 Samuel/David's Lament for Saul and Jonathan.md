@@ -274,6 +274,7 @@ fears the singing of the Philistine women, and calls the women of Israel to weep
 - [[David Anointed King over Judah]] (2 Samuel 2:4–7) — Judah anoints David; his message to Jabesh Gilead
 - 2 Samuel 9:1–13 *(not yet ingested)* — kindness to Jonathan's son —
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]
+- [[David's Song of Deliverance]] (2 Samuel 22:34) — *sets me on my high places*, after *slain on your high places* (1:19, 25)
 
 ## Notes
 

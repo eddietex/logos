@@ -26,7 +26,8 @@ tags: [connection]
 - **Psalm 61:3** *(not yet ingested; WEB checked at bible-api.com)* — *"For you have been a refuge for
   me, a strong tower from the enemy."*
 - **Psalm 18:2** *(not yet ingested; WEB checked at bible-api.com)* — *"Yahweh is my rock, my
-  fortress, and my deliverer … my shield, and the horn of my salvation, my high tower."*
+  fortress, and my deliverer … my shield, and the horn of my salvation, my high tower."* The same list
+  in [[David's Song of Deliverance]], 2 Samuel 22:2–3 (stored WEB; now ingested).
 - **Psalm 20:1** *(not yet ingested; WEB checked at bible-api.com)* — *"May Yahweh answer you in the
   day of trouble. May the name of the God of Jacob set you up on high"*
 - **Job 31:24** — *"If I have made gold my hope, and have said to the fine gold, 'You are my
@@ -82,6 +83,10 @@ and brings down the strength of its confidence."* A city's confidence falls to w
 places even the wise besieger's victory with Yahweh.
 
 See [[The King's Heart]]. Source: stored WEB Proverbs 21; no new source-language claim.
+
+**Now ingested in Samuel.** [[David's Song of Deliverance]] has *miśgabbî*, *my high tower*, in the same list (2 Samuel
+22:3), followed by two words the Psalm lacks, *and my refuge* (*ûmənûsî*) and *my savior, you save me from violence*.
+Source: stored WEB 2 Samuel 22:3; Hebrew WLC, 2026-12-09.
 
 ## Significance
 

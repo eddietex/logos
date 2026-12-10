@@ -259,6 +259,7 @@ and the elders at Ramah asking for a king (8:1–5, stored WEB; not yet ingested
   [[Between Ramah and Bethel - Deborah and Samuel as Judges]]
 - 1 Samuel 9:16; 10:5; 13:3–5 — Philistine garrisons and wars after 7:13
 - 1 Samuel 12:11 — *Yahweh sent Jerubbaal, Bedan, Jephthah, and Samuel*
+- [[David's Song of Deliverance]] (2 Samuel 22:14–15) — *Yahweh thundered from heaven … lightning, and confused them*
 
 ## Notes
 

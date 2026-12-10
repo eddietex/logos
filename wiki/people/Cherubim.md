@@ -86,6 +86,12 @@ end in death (1 Samuel 4:10–11; 2 Samuel 6:7). See
 
 Source: stored WEB 1 Samuel 4:4, 10–11; 2 Samuel 6:2, 7. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+**Ridden.** In David's song Yahweh does not sit above a cherub but rides one: *He rode on a cherub, and flew. Yes, he
+was seen on the wings of the wind* (2 Samuel 22:11; *wayyirkaḇ ʿal-kərûḇ*, WLC). It is the only singular cherub in
+Samuel, and the only one in motion; Moses' blessing has Yahweh *ride on the heavens* (Deuteronomy 33:26). See
+[[David's Song of Deliverance]] and [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]].
+Source: stored WEB Deuteronomy 33:26; 2 Samuel 22:11. Hebrew WLC, 2026-12-09.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Figures made on the curtains and inner veil (36:8, 35).
@@ -102,6 +108,7 @@ Source: stored WEB 1 Samuel 4:4, 10–11; 2 Samuel 6:2, 7. Hebrew WLC (OpenScrip
 - God *"who sits above the cherubim"* — 1 Samuel 4:4, [[The Ark Is Captured]]; Psalm 80:1, *not yet ingested*
 - The title given again as the ark leaves Kiriath Jearim — 2 Samuel 6:2, [[Uzzah and the Ark]]
 - *"Cherubim of glory overshadowing the mercy seat"* — Hebrews 9:5, *not yet ingested*
+- Yahweh *rode on a cherub, and flew* — 2 Samuel 22:11, [[David's Song of Deliverance]]
 
 ## Appears in
 
@@ -119,6 +126,7 @@ Source: stored WEB 1 Samuel 4:4, 10–11; 2 Samuel 6:2, 7. Hebrew WLC (OpenScrip
 - [[The Offerings of the Twelve Princes]] — Numbers 7:89; the voice comes from between them.
 - [[The Ark Is Captured]] — 1 Samuel 4:4; *Yahweh of Armies, who sits above the cherubim*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2; *the name of Yahweh of Armies who sits above the cherubim*.
+- [[David's Song of Deliverance]] — 2 Samuel 22:11; *He rode on a cherub, and flew*.
 
 ## Related people
 

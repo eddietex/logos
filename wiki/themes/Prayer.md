@@ -622,7 +622,16 @@ Isaac's prayer for Rebekah, *Yahweh was entreated by him* (Genesis 25:21). No pr
 [[The Gibeonites Avenged]] and [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB Genesis 25:21;
 2 Samuel 21:1, 14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *In my distress, I called on Yahweh* — 2 Samuel 22:4, 7
+
+*I call on Yahweh, who is worthy to be praised; So shall I be saved from my enemies* (22:4). *In my distress, I called on
+Yahweh. Yes, I called to my God. He heard my voice out of his temple. My cry came into his ears* (22:7). The answer is
+the theophany that follows (22:8–17). Against it the enemies' prayer goes unanswered: *They looked … even to Yahweh, but
+he didn't answer them* (22:42), the words said of Saul before Endor (1 Samuel 28:6). See [[David's Song of Deliverance]] and
+[[Their Cry Went Up - Exodus 2.23 and 1 Samuel 5.12]]. Source: stored WEB 2 Samuel 22:4, 7, 42; 1 Samuel 28:6.
+
 ## Key passages
+- [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31–32; *Yahweh, please turn the counsel of Ahithophel into foolishness*; Hushai at the top.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:16, 20, 22; *begged God for the child*; worship after the refusal; *Who knows?*
