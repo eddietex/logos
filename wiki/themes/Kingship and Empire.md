@@ -1329,6 +1329,16 @@ to him, "What are you doing?"* (8:4). See [[The Death of Shimei]],
 [[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB 1 Kings 2:12, 36–46;
 Ecclesiastes 8:4.
 
+### *You have made your servant king* — 1 Kings 3:1–14
+
+The new king's first acts are an alliance with Egypt by marriage (3:1) and a royal sacrifice (3:4); his first prayer
+says *you have made your servant king* and *I don't know how to go out or come in* (3:7), the leader's idiom. What he
+asks for is the king's work, *to judge your people* (3:9; compare *a king to judge us*, 1 Samuel 8:5). God promises
+that *there will not be any among the kings like you for all your days* (3:13). See [[Solomon Asks for Wisdom]],
+[[To Go Out and Come In - Numbers 27.17, Deuteronomy 31.2, and 1 Kings 3.7]], and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB 1 Samuel 8:5; 1 Kings
+3:1–14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1650,6 +1660,8 @@ Ecclesiastes 8:4.
   will be peace forever from Yahweh*.
 - [[The Death of Shimei]] — 1 Kings 2:36–46; *David's throne will be established before Yahweh forever*; *The kingdom
   was established in the hand of Solomon*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:1–14; the alliance with Pharaoh; *you have made your servant king*; *not … any
+  among the kings like you*.
 
 ## Related themes
 

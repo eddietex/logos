@@ -637,6 +637,14 @@ in intercession (*Please let your hand be against me*, 24:17), and the chapter e
 land* (24:25), the sentence that ended the famine (21:14). See [[David's Census and the Threshing Floor]] and
 [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Ask for what I should give you* — 1 Kings 3:5–9
+
+God's open offer in a dream, and the answer: Solomon begins with God's *great loving kindness* to David, confesses
+*I am just a little child*, names the people as God's chosen and countless, and only then asks — *Give your servant
+therefore an understanding heart to judge your people* (3:6–9). *This request pleased the Lord* (3:10), and God names
+what he did not ask for (3:11). See [[Solomon Asks for Wisdom]] and
+[[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]. Source: stored WEB 1 Kings 3:5–11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -884,6 +892,7 @@ land* (24:25), the sentence that ended the famine (21:14). See [[David's Census 
 - [[David Anointed King over Judah]] — 2 Samuel 2:1; *Shall I go up?* … *Where?* … *To Hebron*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1, 14; *sought the face of Yahweh*; *God answered prayer for the land*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10, 17, 25; confession, intercession, and *Yahweh was entreated for the land*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:5–11; *Ask*; the prayer that *pleased the Lord*.
 
 ## Related themes
 

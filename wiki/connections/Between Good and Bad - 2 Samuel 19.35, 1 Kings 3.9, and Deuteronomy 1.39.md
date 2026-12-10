@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Barzillai and the Quarrel over the King]] — **2 Samuel 19:35** — *I am eighty years old, today. Can I discern between
   good and bad?*
-- **1 Kings 3:9** *(not yet ingested; WEB checked at bible-api.com)* — *Give your servant therefore an understanding heart
+- [[Solomon Asks for Wisdom]] — **1 Kings 3:9** — *Give your servant therefore an understanding heart
   to judge your people, that I may discern between good and evil.*
 - [[The Sentence and the Presumptuous Ascent]] — **Deuteronomy 1:39** — *your children, who today have no knowledge of
   good or evil, shall go in there.*
@@ -61,3 +61,10 @@ Sources: stored WEB Genesis 2:9, 17; Leviticus 27:12, 14, 33; Deuteronomy 1:39; 
 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb),
 files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, `Hos`,
 `Amos`, `Nah`, and `Zeph`, 2026-12-09; occurrence claims cover those files only.
+
+### 1 Kings 3:9 now ingested
+
+Read in its pericope, the request stands between the multitude Solomon cannot judge alone (3:8–9) and God's reply, which
+calls it *understanding to discern justice*, *ləhāḇîn lišmōaʿ mišpāṭ* (3:11). The old man of 2 Samuel 19:35 has lost the
+discernment; the young king asks for it as a gift for judging, not as a sense for pleasure. See
+[[Solomon Asks for Wisdom]]. Source: stored WEB 1 Kings 3:8–11 (`raw/bible/1 Kings.md`, fetched 2026-12-10).

@@ -3819,6 +3819,18 @@ and gives his reasons in Yahweh's name, and the narrator adds no word of Yahweh'
 [[The Oath of Yahweh - Exodus 22.11, 2 Samuel 21.7, and 1 Kings 2.43]]. Source: stored WEB Genesis 2:17; Exodus 22:11;
 2 Samuel 21:7; 1 Kings 2:36–46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Ask for what I should give you* — 1 Kings 3:5–14
+
+Yahweh speaks for the first time in 1 Kings, after two chapters in which he is named only in men's oaths and blessings.
+*In Gibeon, Yahweh appeared to Solomon in a dream by night; and God said, "Ask for what I should give you"* (3:5) — an
+open offer, *šəʾal mâ ʾetten-lāḵ*, in the WLC only here and in the Chronicler's parallel. *This request pleased the Lord*
+(3:10). His answer lists what was not asked before what was, grants the request (*I have done according to your word*),
+adds *riches and honor* unasked, and attaches one condition, to the long life: *If you will walk in my ways … as your
+father David walked* (3:11–14). He will appear to Solomon *the second time, as he had appeared to him at Gibeon* (9:2),
+and the charge against Solomon will be that he turned from the God *who had appeared to him twice* (11:9). See
+[[Solomon Asks for Wisdom]] and [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]. Source:
+stored WEB 1 Kings 3:5–14; 9:2; 11:9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5126,6 +5138,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   word*; *Yahweh's Tent*; *Yahweh will return his blood on his own head*; *peace forever from Yahweh*.
 - [[The Death of Shimei]] — 1 Kings 2:42–45; *I adjure you by Yahweh*; *the oath of Yahweh*; *Yahweh will return your
   wickedness on your own head*; *before Yahweh forever*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:5–14; *Yahweh appeared to Solomon in a dream by night*; *Ask for what I should
+  give you*; *I have given you a wise and understanding heart*; *If you will walk in my ways*.
 
 ## Related people
 

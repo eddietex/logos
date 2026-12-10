@@ -82,6 +82,18 @@ them* (21:2). The Gibeonites take seven of Saul's descendants and hang them not 
 [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]]. Source: stored WEB Joshua 9:15–20;
 2 Samuel 21:1–9.
 
+### *The great high place* — 1 Kings 3:4–5
+
+*The king went to Gibeon to sacrifice there; for that was the great high place* (*habbāmâ haggəḏôlâ*, only here in the
+WLC). *Solomon offered a thousand burnt offerings on that altar. In Gibeon, Yahweh appeared to Solomon in a dream by
+night* (3:4–5). Kings gives no reason why Gibeon was great; the Chronicler's parallel does — *God's Tent of Meeting was
+there, which Yahweh's servant Moses had made in the wilderness*, with Bezalel's bronze altar (2 Chronicles 1:3–6, WEB
+checked). The city of the Gibeonite deception, whose people were made *drawers of water for the congregation, and for
+Yahweh's altar* (Joshua 9:27), and the place where Joab's war with Saul's house began (2 Samuel 2:12–17), is where
+Yahweh first speaks to Solomon. See [[Solomon Asks for Wisdom]] and
+[[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]]. Source: stored WEB Joshua 9:27; 2 Samuel 2:12–17;
+1 Kings 3:4–5; 9:2. 2 Chronicles 1:3–6 checked at bible-api.com (`translation=web`), 2026-12-10; not stored.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:8; *the great stone which is in Gibeon*, where Joab kills Amasa.
@@ -97,6 +109,7 @@ them* (21:2). The Gibeonites take seven of Saul's descendants and hang them not 
 - [[The Sun Stands Still at Gibeon]] — Joshua 10:1–15.
 - [[The Gibeonite Deception]] — Joshua 9:1–27
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1–9; through its people, *the Gibeonites*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:4–5; *the great high place*; the thousand burnt offerings and the dream.
 
 ## Related places
 - [[Chephirah]]
@@ -112,3 +125,5 @@ them* (21:2). The Gibeonites take seven of Saul's descendants and hang them not 
 - Recalled as the place of Asahel's death when Abner is killed for it — 2 Samuel 3:30, [[Joab Murders Abner]]
 - Joab kills Amasa at the great stone — 2 Samuel 20:8–10, [[Sheba's Revolt]]
 - The Gibeonites, wronged by Saul, ask for seven of his sons — 2 Samuel 21:1–6, [[The Gibeonites Avenged]]
+- Solomon offers a thousand burnt offerings; Yahweh appears to him in a dream — 1 Kings 3:4–15,
+  [[Solomon Asks for Wisdom]]

@@ -423,6 +423,14 @@ it was fulfilled — will recur through Kings. See [[Abiathar Banished and Joab 
 [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Samuel 2:27–36; 3:11–14;
 1 Kings 2:26–27. Hebrew WLC, 2026-12-10.
 
+### *In a dream by night* — 1 Kings 3:5, 15
+
+*In Gibeon, Yahweh appeared to Solomon in a dream by night* (3:5) — *baḥălôm hallāylâ*, in the WLC otherwise only of
+God's coming to Abimelech (Genesis 20:3). The dream needs no interpreter. *Solomon awoke; and behold, it was a dream*
+(3:15), the words of Pharaoh's waking (Genesis 41:7). See [[Solomon Asks for Wisdom]] and
+[[Awoke, and Behold, a Dream - Pharaoh in Genesis 40-41 and Solomon in 1 Kings 3]]. Source: stored WEB Genesis 20:3;
+41:7; 1 Kings 3:5, 15. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -689,6 +697,7 @@ it was fulfilled — will recur through Kings. See [[Abiathar Banished and Joab 
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:11–19; *the prophet Gad, David's seer*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; *that he might fulfill Yahweh's word … concerning the house of
   Eli*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:5, 15; *Yahweh appeared to Solomon in a dream by night*.
 
 ## Related themes
 

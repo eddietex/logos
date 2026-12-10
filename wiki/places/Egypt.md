@@ -560,6 +560,14 @@ Chronicles makes him *five cubits high* with *a spear like a weaver's beam* (1 C
 [[David's Mighty Men]] and [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB
 2 Samuel 23:21.
 
+### *Pharaoh king of Egypt* — 1 Kings 3:1
+
+*Solomon made an alliance with Pharaoh king of Egypt, and took Pharaoh's daughter* (3:1). Egypt re-enters the narrative
+not as the house of bondage or a refuge but as an in-law. The law of the king had said *nor cause the people to return
+to Egypt* (Deuteronomy 17:16); the verse makes no comment. See [[Solomon Asks for Wisdom]],
+[[Pharaoh (of Solomon's time)]], and [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source:
+stored WEB Deuteronomy 17:16; 1 Kings 3:1.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -903,6 +911,7 @@ Chronicles makes him *five cubits high* with *a spear like a weaver's beam* (1 C
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:17; *"as you came out of Egypt"*, the phrase of 23:4 and 24:9.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:5–8; *"He went down into Egypt"*, *"The Egyptians mistreated us"*, *"Yahweh brought us out of Egypt"*: the confession over the first fruits.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:6, 8; *When Jacob had come into Egypt*; the fathers brought out by Moses and Aaron.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *Pharaoh king of Egypt*, and his daughter.
 
 ## Related places
 
@@ -1002,3 +1011,4 @@ Chronicles makes him *five cubits high* with *a spear like a weaver's beam* (1 C
 - The congregation proposes to appoint a head and return here — Numbers 14:4,
   [[The People Refuse the Land]]
 - Named in the oath Moses recalls (11). See [[Reuben, Gad, and the Land Beyond the Jordan]].
+- Solomon makes a marriage alliance with Pharaoh — 1 Kings 3:1, [[Solomon Asks for Wisdom]]

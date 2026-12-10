@@ -1057,6 +1057,15 @@ fifty shekels of silver* (24:24). Chronicles has *six hundred shekels of gold by
 21:25). The king could have taken the gift; he pays so that the offering is his. See [[David's Census and the Threshing Floor]] and
 [[For the Full Price - Machpelah and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Both riches and honor* — 1 Kings 3:11–13
+
+God commends Solomon for not asking *riches for yourself* (3:11) and then gives *that which you have not asked, both
+riches and honor* (*gam-ʿōšer gam-kāḇôḏ*, 3:13). The law of the king had forbidden him to *greatly multiply to himself
+silver and gold* (Deuteronomy 17:17); here the wealth is God's gift, unsought. See [[Solomon Asks for Wisdom]],
+[[Better Than Gold - The Price of Wisdom]], and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB Deuteronomy 17:17; 1 Kings
+3:11–13.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1409,6 +1418,7 @@ fifty shekels of silver* (24:24). Chronicles has *six hundred shekels of gold by
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:6, 10–13, 17; what a creditor may not take.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:13–16; the merchant's bag and house, and the promise of long days for honest weights.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:24; *fifty shekels of silver*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:11–13; riches not asked for, and given.
 
 ## Related themes
 

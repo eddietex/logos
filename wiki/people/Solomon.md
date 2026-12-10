@@ -402,6 +402,26 @@ set to be kept or to be broken the text does not say. See [[The Death of Shimei]
 [[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB 1 Kings 2:12, 36–46. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *Ask for what I should give you* — 1 Kings 3:1–15
+
+The reign proper opens with three notices and a dream. Solomon *made an alliance with Pharaoh king of Egypt, and took
+Pharaoh's daughter* (3:1); *Solomon loved Yahweh, walking in the statutes of David his father; except that he sacrificed
+and burned incense in the high places* (3:3) — the only time in the WLC a man is the subject of *love* with Yahweh as
+object outside Deuteronomy's command (6:5; 11:1). At Gibeon, after *a thousand burnt offerings*, *Yahweh appeared to
+Solomon in a dream by night; and God said, "Ask for what I should give you"* (3:4–5). His answer is the longest speech he
+has yet made and the first he addresses to God: David's *great loving kindness*; *I am just a little child. I don't know
+how to go out or come in*; *a great people, that can't be numbered*; and the request, *an understanding heart* — *lēḇ
+šōmēaʿ*, *a hearing heart* — *to judge your people, that I may discern between good and evil* (3:6–9). God gives *a wise
+and understanding heart* such that *no one like you* came before or will come after, adds *riches and honor* unasked, and
+puts long life under a condition, *If you will walk in my ways … then I will lengthen your days* (3:12–14). He wakes, goes
+to the ark in Jerusalem, sacrifices, and feasts his servants (3:15). Until now he has been called wise only by his father
+(2:6, 9) and has used the gift, if it was one yet, on men's deaths; here it is asked for and given, for judging. See
+[[Solomon Asks for Wisdom]], [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]],
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]],
+[[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]], and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB 1 Kings 2:6, 9; 3:1–15.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -421,7 +441,6 @@ set to be kept or to be broken the text does not say. See [[The Death of Shimei]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
   mother on his wedding day. [[Solomon's Wedding Procession]]
 
-- 1 Kings 3:5–15 *(not yet ingested)* — asks for an understanding heart, and is given wisdom.
 - 1 Kings 4:29–34 *(not yet ingested)* — wisdom beyond the east and Egypt; three thousand proverbs.
 - 1 Kings 11:1–13 *(not yet ingested)* — his heart turned by his wives in old age.
 - Proverbs 1:1 — named in the book's heading. [[The Purpose of the Proverbs]]
@@ -436,6 +455,9 @@ set to be kept or to be broken the text does not say. See [[The Death of Shimei]
   Benaiah over the army and Zadok in Abiathar's place — 1 Kings 2:26–35, [[Abiathar Banished and Joab Killed]].
 - Confines Shimei to Jerusalem; when he goes to Gath and returns, charges him with the oath of Yahweh and has him
   killed; *The kingdom was established in the hand of Solomon* — 1 Kings 2:36–46, [[The Death of Shimei]].
+- Allies with Pharaoh by marriage; sacrifices at Gibeon; asked in a dream what he wants, asks for *an understanding
+  heart to judge your people*, and is given wisdom, riches, and honor, with long life on a condition — 1 Kings 3:1–15,
+  [[Solomon Asks for Wisdom]].
 
 ## Appears in
 
@@ -512,6 +534,15 @@ set to be kept or to be broken the text does not say. See [[The Death of Shimei]
   to death*; *Do as he has said*; *peace forever from Yahweh*.
 - [[The Death of Shimei]] — 1 Kings 2:36–46; *Build yourself a house in Jerusalem*; *Why then have you not kept the oath
   of Yahweh*; *But king Solomon will be blessed*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:1–15; *Solomon loved Yahweh*; *I am just a little child*; *Give your servant
+  therefore an understanding heart*; *Solomon awoke; and behold, it was a dream*.
+- [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]]
+- [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]
+- [[To Go Out and Come In - Numbers 27.17, Deuteronomy 31.2, and 1 Kings 3.7]]
+- [[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]
+- [[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]]
+- [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
+- [[Awoke, and Behold, a Dream - Pharaoh in Genesis 40-41 and Solomon in 1 Kings 3]]
 
 ## Related people
 
@@ -533,6 +564,8 @@ set to be kept or to be broken the text does not say. See [[The Death of Shimei]
 - [[Adonijah]] — *my elder brother* (1 Kings 2:22), whom he spares on a condition (1:52) and has killed (2:25)
 - [[Abishag]] — whom Adonijah asks for, and whom he refuses (1 Kings 2:17–22)
 - [[Shimei (son of Gera)]] — whom he confines to Jerusalem and has killed (1 Kings 2:36–46)
+- [[Pharaoh (of Solomon's time)]] — *Pharaoh king of Egypt*, his father-in-law by alliance (1 Kings 3:1)
+- [[Pharaoh's Daughter (of Solomon's time)]] — his Egyptian wife (1 Kings 3:1)
 
 ## Themes associated
 
@@ -543,3 +576,5 @@ set to be kept or to be broken the text does not say. See [[The Death of Shimei]
 - [[Marriage]] — *"the day of his weddings"* (Song 3:11)
 - [[Folly]] — the warning case of his old age (1 Kings 11:4)
 - [[Idolatry]] — his heart turned *"after other gods"*
+- [[Prayer]] — the answer to *Ask*, at Gibeon (1 Kings 3:6–9)
+- [[Judgment]] — *an understanding heart to judge your people* (1 Kings 3:9)

@@ -282,7 +282,7 @@ wisdom personified, without deciding more. 8:22–31 will say where she came fro
   understanding"*.
 - [[The Months of Old]] — Job 29:7; Job's seat at the city gate.
 - [[I Know That My Redeemer Lives]] — Job 19:9; *"He has stripped me of my glory."*
-- 1 Kings 3:9–13 — Solomon's request and the riches and honour given besides (not yet ingested).
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:9–13; Solomon's request and the riches and honour given besides.
 - Isaiah 11:2 — the spirit of counsel and might on the shoot of Jesse (not yet ingested).
 - Deuteronomy 32:5 — *"a perverse and crooked generation"* (not yet ingested).
 - Jeremiah 29:13 — *"You shall seek me, and find me"* (not yet ingested).

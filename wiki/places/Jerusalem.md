@@ -275,6 +275,14 @@ had gone from Jerusalem to Gath, and had come again* (2:41). The Kidron marks th
 and the text does not say which side of the city Shimei left by. See [[The Death of Shimei]] and [[The Brook Kidron]].
 Source: stored WEB 1 Kings 2:36–41.
 
+### *The wall around Jerusalem* and the ark — 1 Kings 3:1, 15
+
+The city is unfinished: Pharaoh's daughter stays in David's city *until he had finished building his own house, Yahweh's
+house, and the wall around Jerusalem* (3:1), and the people sacrifice elsewhere *because there was not yet a house
+built for Yahweh's name* (3:2). After the dream at Gibeon Solomon *came to Jerusalem, and stood before the ark of
+Yahweh's covenant*, sacrificed, and *made a feast for all his servants* (3:15). See [[Solomon Asks for Wisdom]]. Source:
+stored WEB 1 Kings 3:1–2, 15.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -334,6 +342,7 @@ Source: stored WEB 1 Kings 2:36–41.
 
 - [[Come into the Fields, My Beloved]] — Song of Solomon 8:4; the audience’s name.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:1, 15; the wall not yet built; Solomon before the ark.
 
 ## Related places
 
@@ -377,3 +386,5 @@ Source: stored WEB 1 Kings 2:36–41.
   2 Samuel 20:3, 7, 22, [[Sheba's Revolt]]
 - Shimei confined to the city on pain of death; he leaves for Gath and returns, and is killed — 1 Kings 2:36–46,
   [[The Death of Shimei]]
+- Solomon returns from Gibeon, stands before the ark, and feasts his servants — 1 Kings 3:15,
+  [[Solomon Asks for Wisdom]]

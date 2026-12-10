@@ -90,7 +90,8 @@ of the hands of the word that was to *show you what you are to do*. On the other
 priest, offered the sacrifice. The second reading meets a difficulty in the stored text: Samuel, an Ephraimite by
 1:1, offered the suckling lamb at Mizpah and built an altar at Ramah (7:9, 17), and the narrative does not fault
 him for it; David and Solomon are later said to offer sacrifices (2 Samuel 6:17–18, stored WEB, see
-[[The Ark Brought to the City of David]]; 1 Kings 3:4, not yet stored, recalled, not checked). The first reading is closer to what Samuel actually says. The
+[[The Ark Brought to the City of David]]; 1 Kings 3:4, now stored and ingested, *Solomon offered a thousand burnt offerings*, see
+[[Solomon Asks for Wisdom]]). The first reading is closer to what Samuel actually says. The
 wiki records both and the text's own words, which name the commandment and not the altar. See
 [[Priesthood]].
 

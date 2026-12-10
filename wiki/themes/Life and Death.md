@@ -1229,6 +1229,14 @@ command: *he went out, and fell on him, so that he died* (2:46). No burial is to
 [[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]]. Source: stored WEB Genesis 2:17; 1 Kings
 2:36–46.
 
+### *I will lengthen your days* — 1 Kings 3:11, 14
+
+*Long life* (*yāmîm rabbîm*) is first among the things Solomon did not ask (3:11), and the one gift God puts under a
+condition: *If you will walk in my ways … then I will lengthen your days* (3:14), the promise of the law of the king,
+*that he may prolong his days in his kingdom* (Deuteronomy 17:20). See [[Solomon Asks for Wisdom]] and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB Deuteronomy 17:20;
+1 Kings 3:11, 14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1755,6 +1763,7 @@ command: *he went out, and fell on him, so that he died* (2:46). No burial is to
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26, 30, 34; *worthy of death*; *No; but I will die here*; *fell on
   him, and killed him*.
 - [[The Death of Shimei]] — 1 Kings 2:37, 42, 46; *you will surely die*; *fell on him, so that he died*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:11, 14; long life not asked, and promised on a condition.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

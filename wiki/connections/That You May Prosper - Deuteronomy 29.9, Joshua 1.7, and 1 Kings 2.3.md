@@ -40,7 +40,7 @@ crossing and conquest; Joshua 1:7 turns it at once to the law, and David's charg
 **Prosper, or understand.** *Hiśkîl* is both *to succeed* and *to act wisely, have insight*. The WEB reads *prosper* in
 Deuteronomy 29:9 and 1 Kings 2:3 and *have good success* in Joshua 1:7–8. The same verb is used of David himself, *David
 behaved himself wisely in all his ways* (*dāwiḏ … maśkîl*, 1 Samuel 18:14; see [[Saul's Jealousy of David]]), and the next chapter of Kings has
-Yahweh give Solomon *a wise and understanding heart* (1 Kings 3:12, stored WEB; not yet ingested). David's charge twice
+Yahweh give Solomon *a wise and understanding heart* (1 Kings 3:12; see [[Solomon Asks for Wisdom]]). David's charge twice
 calls Solomon wise before that (2:6, 9).
 
 **The book.** Joshua 1:8 adds the book: *This book of the law shall not depart from your mouth, but you shall meditate on

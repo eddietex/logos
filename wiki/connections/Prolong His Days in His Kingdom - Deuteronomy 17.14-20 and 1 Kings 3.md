@@ -1,0 +1,59 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3
+
+## Passages involved
+
+- [[The Law for the King]] — **Deuteronomy 17:16–20** — *he shall not multiply horses to himself, nor cause the people to
+  return to Egypt … He shall not multiply wives to himself, that his heart not turn away. He shall not greatly multiply
+  to himself silver and gold … to the end that he may prolong his days in his kingdom, he and his children.* Stored WEB.
+- [[Hear Israel and Love Yahweh]] — **Deuteronomy 6:2, 5** — *to keep all his statutes and his commandments … and that
+  your days may be prolonged … You shall love Yahweh your God.* Stored WEB.
+- [[Solomon Asks for Wisdom]] — **1 Kings 3:1–14** — *Solomon made an alliance with Pharaoh king of Egypt … Solomon loved
+  Yahweh … you have not asked for yourself long life, nor … riches … I have also given you … both riches and honor … If
+  you will walk in my ways, to keep my statutes and my commandments … then I will lengthen your days.* Stored WEB.
+- **1 Kings 10:14–11:4** *(not yet ingested; stored WEB)* — the gold, the horses *brought out of Egypt*, and *seven
+  hundred wives, princesses, and three hundred concubines; and his wives turned away his heart*.
+
+## Analysis
+
+**The law's three limits and its one promise.** Deuteronomy's king may not multiply horses or send the people back to
+Egypt for them, may not multiply wives *that his heart not turn away*, and may not multiply silver and gold; he is to
+read the law *all the days of his life*, so that he *may prolong his days in his kingdom* (*yaʾărîḵ yāmîm ʿal-mamlaḵtô*,
+17:20). *ʾĀraḵ* with *yāmîm*, the long life of obedience, is in the WLC in twenty-five verses, most of them in
+Deuteronomy; 17:20 is the one about a king.
+
+**1 Kings 3 touches every term.**
+
+| Deuteronomy 17 | 1 Kings 3 |
+|---|---|
+| *nor cause the people to return to Egypt* (16) | *an alliance with Pharaoh king of Egypt* (3:1) |
+| *He shall not multiply wives* (17) | *and took Pharaoh's daughter* (3:1) |
+| *nor … silver and gold* (17) | *you have not asked … riches*; given *riches and honor* unasked (3:11, 13) |
+| *to keep all the words of this law and these statutes* (19) | *to keep my statutes and my commandments* (3:14) |
+| *that he may prolong his days in his kingdom* (20) | *then I will lengthen your days* (3:14) |
+
+**What the chapter does and does not say.** 1 Kings 3 neither cites the law nor faults Solomon: a single marriage is not
+a multiplication, and riches given by God are not riches the king multiplied *to himself*. The marriage is reported as
+alliance, the wealth as gift. But the promise of long life is set under the same condition as the law's, and the three
+limits the law named are, by 1 Kings 10–11, all exceeded: *silver as common as stones in Jerusalem* (10:27), horses *brought
+out of Egypt* (10:28), and the wives who *turned away his heart* (11:3–4), with *the daughter of Pharaoh* named first
+among them (11:1). **Recorded, not resolved:** whether 1 Kings 3 is meant to be read with Deuteronomy 17 already in view,
+or whether the correspondence appears only in retrospect from chapter 11. The text of 3:1–14 states no judgment.
+
+**The love.** *Solomon loved Yahweh* (3:3) is the Shema's verb, *You shall love Yahweh your God* (Deuteronomy 6:5), the
+command whose sequel is *that your days may be prolonged* (6:2). 11:1 uses it again: *king Solomon loved many foreign
+women*.
+
+## Significance
+
+A thread from the law of the king to Solomon's first pericope. It explains why a reader of Deuteronomy hears more in 3:1
+and 3:14 than the verses say. See [[Kingship and Empire]], [[Law and Obedience]], [[Wealth and Possessions]],
+[[Marriage]], [[Egypt]], [[Solomon]], [[Pharaoh (of Solomon's time)]], and
+[[Pharaoh's Daughter (of Solomon's time)]].
+
+Sources: stored WEB Deuteronomy 6:2, 5; 17:14–20; 1 Kings 3:1–14; 10:14–29; 11:1–4. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-10; occurrence claims cover those files.

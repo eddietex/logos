@@ -90,6 +90,12 @@ with us to this day* (Acts 2:29). See [[David's Charge to Solomon]] and
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Samuel 5:7, 9; 1 Kings
 2:10; 11:43. Acts 2:29 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Pharaoh's daughter in David's city — 1 Kings 3:1
+
+Solomon *took Pharaoh's daughter, and brought her into David's city* (3:1), for the time being; she will move to a house
+of her own (9:24, stored WEB; not yet ingested). See [[Solomon Asks for Wisdom]] and
+[[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB 1 Kings 3:1; 9:24.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -102,6 +108,7 @@ with us to this day* (Acts 2:29). See [[David's Charge to Solomon]] and
 - [[David Takes Jerusalem]] — 2 Samuel 5:7, 9; *the stronghold of Zion*, taken, and named *David's city*.
 - [[Solomon's Wedding Procession]] — Song of Solomon 3:11; *"daughters of Zion"*, summoned to see
   king Solomon.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *brought her into David's city*.
 
 ## Related places
 
@@ -119,3 +126,4 @@ with us to this day* (Acts 2:29). See [[David's Charge to Solomon]] and
 - David worships in *Yahweh's house* after the death of Bathsheba's first son — 2 Samuel 12:20,
   [[The Death of Bathsheba's Child]].
 - David buried in *David's city* — 1 Kings 2:10, [[David's Charge to Solomon]].
+- Pharaoh's daughter brought into David's city — 1 Kings 3:1, [[Solomon Asks for Wisdom]]

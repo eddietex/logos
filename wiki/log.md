@@ -33754,3 +33754,91 @@ Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Deuteronomy,
 Ecclesiastes). 2 Kings 5:25; Ezekiel 33:2–6; Psalm 109:28; Genesis 43:3 checked at bible-api.com (`translation=web`),
 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
 Next: [[1 Kings]], *Solomon Asks for Wisdom* (3:1–15).
+
+## [2026-12-10] ingest | 1 Kings 3.1-15 — Solomon Asks for Wisdom
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *Solomon Asks
+for Wisdom* (3:1–15). The pericope: *Solomon made an alliance with Pharaoh king of Egypt, and took Pharaoh's daughter*;
+*the people sacrificed in the high places, because there was not yet a house built for Yahweh's name*; *Solomon loved
+Yahweh … except that he sacrificed and burned incense in the high places*; *a thousand burnt offerings* at Gibeon, *the
+great high place*; *Yahweh appeared to Solomon in a dream by night; and God said, "Ask for what I should give you"*; *I am
+just a little child. I don't know how to go out or come in*; *Give your servant therefore an understanding heart to judge
+your people, that I may discern between good and evil*; *a wise and understanding heart … no one like you before you*;
+*both riches and honor*; *If you will walk in my ways … then I will lengthen your days*; *Solomon awoke; and behold, it
+was a dream*; before the ark in Jerusalem, and a feast. New passage [[Solomon Asks for Wisdom]]; new people
+[[Pharaoh (of Solomon's time)]] and [[Pharaoh's Daughter (of Solomon's time)]]; new connections
+[[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]] (parallel),
+[[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]],
+[[To Go Out and Come In - Numbers 27.17, Deuteronomy 31.2, and 1 Kings 3.7]], and
+[[Awoke, and Behold, a Dream - Pharaoh in Genesis 40-41 and Solomon in 1 Kings 3]] (verbal parallels),
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]],
+[[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]], and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]] (threads). Revised: book [[1 Kings]] (box
+checked; overview paragraph; key themes, people, and places); people [[Solomon]] (new section; the *not yet ingested*
+timeline line for 3:5–15 replaced; appears-in, related people, themes), [[God]] and [[David]] (new sections), and
+[[Pharaoh's Daughter (of Moses' time)]] (collision note now links the new page); places [[Gibeon]], [[Egypt]],
+[[Jerusalem]], and [[Zion]] (new sections); themes [[Wisdom]] (also its *not yet ingested* reference to 3:12),
+[[Prayer]], [[Love]], [[Walking with God]], [[Kingship and Empire]], [[Wealth and Possessions]],
+[[Sacrifice and Offering]], [[The Dwelling of God]], [[Prophecy and Vision]], [[Marriage]], [[Judgment]], and
+[[Life and Death]] (new sections); connections
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]] and
+[[Between Good and Bad - 2 Samuel 19.35, 1 Kings 3.9, and Deuteronomy 1.39]] (*not yet ingested* entries linked; new
+sections), [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]] (two *Not yet ingested* entries linked;
+new section), [[Dust, Stars, and Sand - The Offspring Promises]], [[Asked of Yahweh - Samuel's Name and Saul's]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]] (new sections),
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]] and
+[[Better Than Gold - The Price of Wisdom]] (references linked); passages [[The Death of Shimei]],
+[[David's Charge to Solomon]], [[Wisdom Calls at the Gates]], and [[Saul's Sacrifice at Gilgal]] (forward references
+replaced; the last had cited 1 Kings 3:4 as *recalled, not checked*). Indexes: [[books/index|Books]] (1 Kings 9 / 50),
+two new people rows and three revised (Solomon, David, God), four place rows, twelve theme rows, seven new connection
+rows (two A–C, one I–N, two O–S, two T–Z) and eight revised, and [[index|Wiki Index]] counts (15 / 66 started, 14
+complete; 585 passages, 509 people, 668 places, 88 themes, 1183 connections).
+
+Judgment calls: boundary 3:1–15 as planned — 3:1–3 could stand alone as a notice, but 3:4 depends on its high places and
+3:15's ark answers 3:2's *not yet a house*; 3:16 begins the two mothers. Title as planned; no collision. The Chronicler's
+parallel (2 Chronicles 1:1–13) may want a similar title later; if so, both pages take the `(Book)` qualifier then.
+Pharaoh and his daughter are unnamed: pages made under the narrative-keyed qualifier as
+[[Pharaoh (of Solomon's time)]] and [[Pharaoh's Daughter (of Solomon's time)]], from the start, per the schema; whether
+the later-named Shishak (11:40; 14:25) is the same Pharaoh is left for that pericope. No page for *the high places* —
+the Kings refrain (*the high places were not taken away*) will make one worth considering when the reforming kings are
+reached; [[High Places of Baal]] is a Moabite site and was not reused. *A little child* is not taken as an age; the
+book's own figures (Rehoboam 41 at accession after a 40-year reign, 14:21; 11:42) are recorded on the passage page. The
+parallel with Chronicles is filed as a connection, as the Samuel–Chronicles parallels have been. Folded into existing
+pages rather than made new: *not counted for multitude* and Chronicles' *dust of the earth* (Dust, Stars, and Sand); the
+root *šāʾal* eight times (Asked of Yahweh); the conditional long life (Forever, and If); *Solomon loved Yahweh* (Beloved of
+Yahweh). The two verbal parallels with Genesis' Pharaoh (*awoke, and behold, a dream*; *a feast for all his servants*)
+are each confined to two verses in the WLC; the page records the coincidence and claims no design. Mark 6:22–23 and
+Psalm 2:8 are English comparisons on the *Ask* page, not claimed allusions.
+
+Contradictions between pages: none found. A false claim caught before commit: a draft said *ḥuqqôṯ dāwiḏ* was the only
+*statutes* in the WLC named for a man; Micah 6:16 has *the statutes of Omri* (and 2 Kings 17:8 *the statutes of the
+nations*), and both the passage page and [[David]] say so. Tensions in the text, recorded and left open: whether the
+high places of 3:2–3 are excused or faulted (Chronicles' Tent at Gibeon is one ancient answer); whether 3:1's marriage
+is neutral news or the first of 11:1's foreign women; whether 1 Kings 3 is to be read against Deuteronomy 17:16–20 from
+the start or only in retrospect; God's commendation for not asking *the life of your enemies* after the deaths of
+chapter 2, not commented on by the text. The WLC has *ʾăḏōnāy* at 3:10 and 3:15; the WEB has *Yahweh's covenant* at
+3:15, reason not checked.
+
+Lexical claims checked in the WLC (all 39 morphhb files, consonantal or lemma searches): hithpael *ḥāṯan* Genesis 34:9;
+Deuteronomy 7:3; Joshua 23:12; 1 Samuel 18:21–23, 26–27; 1 Kings 3:1; 2 Chronicles 18:1; Ezra 9:14; *bat-parʿōh* Exodus
+2:5, 7–10; 1 Kings 3:1; 7:8; 9:24; 11:1; 1 Chronicles 4:18; 2 Chronicles 8:11; *babbāmôṯ* twelve verses, nine in Kings;
+*bayiṯ ləšēm* nineteen verses; *love* with *ʾeṯ-YHWH* in this form Deuteronomy 6:5; 11:1; 1 Kings 3:3; *ḥuqqôṯ* with a
+following name 1 Kings 3:3; 2 Kings 17:8; Micah 6:16; *habbāmâ haggəḏôlâ*, *ʾelep̄ ʿōlôṯ* only 3:4; *baḥălôm hallāylâ*
+Genesis 20:3; 1 Kings 3:5; *rāʾâ* (niphal) with YHWH and Solomon 1 Kings 3:5; 9:2; 11:9; 2 Chronicles 3:1; 7:12; *šəʾal mâ
+ʾetten* 1 Kings 3:5; 2 Chronicles 1:7, *šəʾal mâ* adds 2 Kings 2:9; *ḥeseḏ gāḏôl* 1 Kings 3:6; 2 Chronicles 1:8;
+*yišraṯ/yōšer lēḇāḇ* Deuteronomy 9:5; 1 Kings 3:6; 1 Chronicles 29:17; Psalm 119:7; *naʿar qāṭōn* 1 Samuel 20:35; 1 Kings
+3:7; 11:17; 2 Kings 5:14; Isaiah 11:6; *yāṣāʾ* and *bôʾ* paired fifteen verses (list on the connection page); *lōʾ
+yimmāneh … mērōḇ* Genesis 16:10; 32:13; 1 Kings 3:8; *kaʿăp̄ar hāʾāreṣ* Genesis 13:16; 28:14; 2 Chronicles 1:9; *lēḇ
+šōmēaʿ*, *ʿamməḵā hakkāḇēḏ*, *mî yûḵal lišpōṭ* only 3:9; *kāḇēḏ mimm-* Exodus 18:18; Numbers 11:14; *nep̄eš ʾōyəḇeyḵā*
+1 Samuel 25:29; 1 Kings 3:11; 2 Chronicles 1:11; *ḥāḵām* with *nāḇôn* Genesis 41:33, 39; Deuteronomy 1:13; 4:6; 1 Kings
+3:12; *kāmōhû … ʾaḥărāyw lōʾ* Exodus 10:14; 1 Kings 3:12; 2 Kings 18:5; 23:25; Joel 2:2; 2 Chronicles 1:12; *ʿōšer* with
+*kāḇôḏ* eight verses; *ʾāraḵ* with *yāmîm* twenty-five verses; *wəhaʾăraḵtî ʾeṯ-yāmeyḵā* only 3:14; *ʾim bəḏərāḵay tēlēḵ*
+Zechariah 3:7; *wayyîqaṣ … wəhinnê ḥălôm* Genesis 41:7; 1 Kings 3:15; *mišteh ləḵol-ʿăḇāḏāyw* Genesis 40:20; 1 Kings
+3:15; *ʾărôn bərîṯ-ʾăḏōnāy* only 3:15.
+
+Sources: 1 Kings 3:1–15 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches.
+Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Numbers, Deuteronomy, Joshua, 1 and 2 Samuel,
+1 Kings, Proverbs). 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; 23:25; Isaiah 11:6; Psalm 2:8; 78:58; 121:8; Joel 2:2;
+Zechariah 3:7; Mark 6:22–23; Matthew 6:33; 7:7; James 1:5 checked at bible-api.com (`translation=web`), 2026-12-10; not
+stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
+Next: [[1 Kings]], *Solomon Judges Between Two Mothers* (3:16–28).

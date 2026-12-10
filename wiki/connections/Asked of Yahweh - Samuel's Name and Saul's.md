@@ -105,3 +105,13 @@ further*, *wayyišʾălû-ʿôḏ baYHWH* (10:22, WLC). *Šāʾal* with *bə-* i
 asked Samuel for a king (8:10). Now they ask Yahweh where the king is. As at 10:4, the wiki notes the root and does
 not claim the narrator plays on Saul's name. Sources: stored WEB 1 Samuel 8:10; 10:22; Hebrew WLC (`1Sam.xml`),
 2026-11-17.
+
+### 1 Kings 3:5–13 — ask what I shall give you
+
+The root returns at Gibeon, eight times in nine verses: God's *šəʾal*, *Ask* (3:5), the narrator's *that Solomon had
+asked this thing* (3:10), God's fivefold *you have asked … not asked* (3:11), and *that which you have not asked* (3:13).
+The people *asked* a king (1 Samuel 8:10), and got one named *asked*; the king of the promised line is invited to ask,
+and asks for the competence to judge — the thing the people had wanted a king for (8:5, 20). The text does not draw the
+contrast, and the wiki notes the root only. See [[Solomon Asks for Wisdom]] and
+[[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]. Source: stored WEB 1 Samuel 8:5, 10, 20;
+1 Kings 3:5–13. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

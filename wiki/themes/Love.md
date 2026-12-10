@@ -777,6 +777,16 @@ Joab's sentence inverts the loyalties of war: the son who sought his father's li
 saved it are, he says, *nothing to you*. The text gives the charge and no verdict on it; David answers by doing what
 Joab says (19:8). See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 13:15; 16:11; 19:5–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Solomon loved Yahweh* — 1 Kings 3:3, 6
+
+*Wayyeʾĕhaḇ šəlōmōh ʾeṯ-YHWH* (3:3): the child of whom it was said *Yahweh loved him* (2 Samuel 12:24) loves him back, in
+the verb of the Shema (Deuteronomy 6:5; 11:1, the only other verses in the WLC with *love* and Yahweh as its object in
+this form). The verse adds at once *except that he sacrificed and burned incense in the high places*, and 11:1 will use
+the verb again, *king Solomon loved many foreign women*. In his prayer the love is God's, *ḥeseḏ gāḏôl*, *great loving
+kindness*, shown to David (3:6). See [[Solomon Asks for Wisdom]] and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]. Source: stored WEB Deuteronomy 6:5; 2 Samuel
+12:24; 1 Kings 3:3, 6; 11:1. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[David Mourns for Absalom]] — 2 Samuel 19:6; *you love those who hate you, and hate those who love you*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:17; *Is this your kindness to your friend?*
@@ -961,6 +971,7 @@ Joab says (19:8). See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:5; *"because Yahweh your God loved you"*.
 - [[Samson's Riddle]] — Judges 14:16; *You just hate me, and don't love me*.
 - [[The Birth of Obed]] — Ruth 4:15; *your daughter-in-law, who loves you* — the only *ʾāhaḇ* in Ruth.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6; *Solomon loved Yahweh*; *great loving kindness*.
 
 ## Related themes
 

@@ -116,7 +116,8 @@ In [[Wisdom Calls at the Gates]] Wisdom repeats the father's valuation in her ow
 and not silver* — and then 8:18–21 promises riches, honour, and full treasuries to those who love
 her. **Proverbs therefore ranks wisdom above gold and also says wisdom brings gold**, in one speech;
 Job 28 says neither. The wiki's reading, an order of desires, is the one 1 Kings 3:11–13 narrates
-of Solomon, who asked for understanding and was given riches and honour besides. Source: stored WEB
+of Solomon, who asked for understanding and was given riches and honour besides (see
+[[Solomon Asks for Wisdom]]). Source: stored WEB
 Proverbs 3:14–16; 8:10–21; 1 Kings 3:11–13 WEB at bible-api.com; Hebrew read from Sefaria's *Miqra
 according to the Masorah*, 2026-10-25.
 

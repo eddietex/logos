@@ -707,6 +707,14 @@ The marriage is asked of the king through his mother; the woman is not asked. Se
 [[Lying with the Father's Concubine - A Claim on the Succession]]. Source: stored WEB 1 Kings 2:13–25; 1:4; 2 Samuel
 3:7; 16:21–22.
 
+### *And took Pharaoh's daughter* — 1 Kings 3:1
+
+*Wayyiṯḥattēn*, *became son-in-law*: the marriage is an alliance between kings, *with Pharaoh king of Egypt* (3:1).
+The hithpael of *ḥāṯan* is the word of Hamor's *Make marriages with us* (Genesis 34:9), of the prohibition with the
+nations of Canaan (Deuteronomy 7:3), and of Saul's offer of Michal (1 Samuel 18:21–27). See
+[[Solomon Asks for Wisdom]] and [[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB Genesis 34:9;
+Deuteronomy 7:3; 1 Samuel 18:21–27; 1 Kings 3:1. Hebrew WLC, 2026-12-10.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -967,6 +975,7 @@ The marriage is asked of the king through his mother; the woman is not asked. Se
 - [[Samson's Riddle]] — Judges 14:1–20; a wife chosen by sight, a wedding week, and the bride given to the companion.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:1–6; the wife given to the companion, the sister offered, and both father and wife burned.
 - [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; Adonijah asks for Abishag *as wife*; *Ask for him the kingdom also*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:1; the marriage alliance with Pharaoh.
 
 ## Related themes
 

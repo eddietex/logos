@@ -955,11 +955,22 @@ here it saves a city, at the price of one man. Ecclesiastes' *poor wise man* who
 
 ### *You are a wise man* — 1 Kings 2:6, 9
 
-Before Yahweh gives Solomon *a wise and understanding heart* (3:12, stored WEB; not yet ingested), his father calls him
+Before Yahweh gives Solomon *a wise and understanding heart* (3:12; see [[Solomon Asks for Wisdom]]), his father calls him
 wise twice, both times about a death: *Do therefore according to your wisdom* (*kəḥoḵmāṯəḵā*, only here in the WLC), of
 Joab (2:6); *for you are a wise man; and you will know what you ought to do to him*, of Shimei (2:9). *That you may
 prosper* (*taśkîl*, 2:3) is from the verb of insight. Wisdom's first task in Solomon's reign is judgment on men. See [[David's Charge to Solomon]].
 Source: stored WEB 1 Kings 2:3, 6, 9; 3:12. Hebrew WLC, 2026-12-10.
+
+### *A wise and understanding heart* — 1 Kings 3:9–12
+
+Wisdom asked for and given. Solomon asks for *an understanding heart* — *lēḇ šōmēaʿ*, *a hearing heart*, only here in
+the WLC — *to judge your people, that I may discern between good and evil* (3:9), and God gives *a wise and
+understanding heart* (*ḥāḵām wənāḇôn*, 3:12), the pair used of Joseph (Genesis 41:33, 39), of Moses' judges
+(Deuteronomy 1:13), and of Israel keeping the statutes (4:6). The wisdom is defined by its use, *to judge*, and given
+with *riches and honor* he did not ask for (3:13) — the pair Proverbs puts in Wisdom's hand (3:16; 8:18). See
+[[Solomon Asks for Wisdom]] and
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
+Genesis 41:33, 39; Deuteronomy 1:13; 4:6; Proverbs 3:16; 8:18; 1 Kings 3:9–13. Hebrew WLC, 2026-12-10.
 
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
@@ -1245,6 +1256,8 @@ Source: stored WEB 1 Kings 2:3, 6, 9; 3:12. Hebrew WLC, 2026-12-10.
 - [[Answer a Fool]] — Proverbs 26:4–5, 7, 9, 16; Two true sayings that require judgment; the proverb that needs a wise mouth.
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:18–17:13; the bribe that blinds the eyes of the wise.
 - [[David's Charge to Solomon]] — 1 Kings 2:6, 9; *Do therefore according to your wisdom*; *you are a wise man*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:9–13; *an understanding heart*; *a wise and understanding heart*; riches and
+  honor unasked.
 
 ## Related themes
 

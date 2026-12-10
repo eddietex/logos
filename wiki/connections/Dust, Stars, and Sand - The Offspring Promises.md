@@ -184,3 +184,16 @@ for multitude* (17:11, [[The Counsel of Ahithophel and Hushai]]). *Kaḥôl ʾă
 *Judah and Israel were numerous as the sand which is by the sea in multitude, eating and drinking and making merry*
 (1 Kings 4:20, WEB checked). The promise's number is counted twice under David's sons: once as an army raised against
 him, once as Solomon's contented people. Source: stored WEB Genesis 22:17; 2 Samuel 17:11. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### Not counted for multitude — 1 Kings 3:8 and 2 Chronicles 1:9
+
+Solomon's prayer at Gibeon names the people *a great people, that can't be numbered or counted for multitude* (*ʾăšer
+lōʾ-yimmāneh wəlōʾ yissāp̄ēr mērōḇ*, 1 Kings 3:8). The clause is in the WLC in three verses: the angel's promise to Hagar,
+*they will not be counted for multitude* (Genesis 16:10), Jacob's quotation of the promise, *as the sand of the sea,
+which can't be counted* (32:12, WLC 32:13), and Solomon's. The Chronicler's Solomon uses the other image, *a people like
+the dust of the earth in multitude* (2 Chronicles 1:9, WEB checked), and *kaʿăp̄ar hāʾāreṣ* is otherwise only in the
+promises themselves (Genesis 13:16; 28:14). Both versions state the promise as kept, and both give it as the reason the
+king needs help to judge. See [[Solomon Asks for Wisdom]] and
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
+Genesis 13:16; 16:10; 28:14; 32:12; 1 Kings 3:8. 2 Chronicles 1:9 checked at bible-api.com (`translation=web`),
+2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.

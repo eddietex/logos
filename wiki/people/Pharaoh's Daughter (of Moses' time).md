@@ -10,7 +10,8 @@ tags: [person]
 **The daughter of the king who ordered every Hebrew son drowned, who draws one out of the river,
 spares him knowing exactly what he is, and makes him her son.** She is never named in Exodus. The
 page takes the schema's narrative-keyed qualifier because Scripture has at least two other
-daughters of a Pharaoh — Solomon's Egyptian wife (1 Kings 3:1) and *"Bithiah the daughter of
+daughters of a Pharaoh — Solomon's Egyptian wife (1 Kings 3:1; see
+[[Pharaoh's Daughter (of Solomon's time)]]) and *"Bithiah the daughter of
 Pharaoh, whom Mered took"* (1 Chronicles 4:18) — and a bare title would collide.
 
 **She is the decree's nearest neighbour and its undoing.** Her father is
@@ -59,6 +60,7 @@ into Judah. **Neither name is in Exodus, and the wiki does not adopt either.**
 - [[Jochebed]] — the nurse she hires, the child's mother
 - [[Shiphrah and Puah]] — the other women who saved Hebrew sons against the king's order
 - [[Asenath]] — the other Egyptian woman whose household took in a Hebrew, in the reverse direction
+- [[Pharaoh's Daughter (of Solomon's time)]] — the other *bat-parʿōh* of the narrative books (1 Kings 3:1)
 
 ## Themes associated
 

@@ -1324,6 +1324,15 @@ his own head* (2:32). The king's judgment and the word of Yahweh are given side 
 against each other. See [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Samuel 2:27–36; 2 Samuel 3:29;
 1 Kings 2:5–6, 26–35.
 
+### *An understanding heart to judge your people* — 1 Kings 3:9–11
+
+Judging is what Solomon asks to be made able to do: *to judge your people … for who is able to judge this great people
+of yours?* (3:9), and God names the request *understanding to discern justice*, *to hear judgment* (*lišmōaʿ mišpāṭ*,
+3:11). It is Moses' burden and Moses' charge to the judges, *Hear … and judge righteously* (Deuteronomy 1:16). See
+[[Solomon Asks for Wisdom]] and
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
+Deuteronomy 1:16; 1 Kings 3:9–11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1784,6 +1793,7 @@ against each other. See [[Abiathar Banished and Joab Killed]]. Source: stored WE
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:12–16; famine, flight, or pestilence; seventy thousand dead; *It is enough*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35; *worthy of death*; the word on Eli's house; *Yahweh will
   return his blood on his own head*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:9–11; *an understanding heart to judge your people*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

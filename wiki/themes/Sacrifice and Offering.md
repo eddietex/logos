@@ -1060,6 +1060,16 @@ and Joab is not taken. See [[Abiathar Banished and Joab Killed]] and
 [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB Exodus 21:14;
 29:12; Leviticus 4:7; 1 Kings 2:28–34.
 
+### The high places and the thousand burnt offerings — 1 Kings 3:2–4, 15
+
+*The people sacrificed in the high places, because there was not yet a house built for Yahweh's name* (3:2), and
+Solomon too, *except that he sacrificed and burned incense in the high places* (3:3). At Gibeon, *the great high place*,
+he offers *a thousand burnt offerings on that altar* (3:4); after the dream, *burnt offerings* and *peace offerings*
+before the ark in Jerusalem (3:15), as David did when the ark came up (2 Samuel 6:17). Deuteronomy 12 had tied sacrifice
+to *the place which Yahweh your God shall choose*. See [[Solomon Asks for Wisdom]] and
+[[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]]. Source: stored WEB Deuteronomy 12:5, 11, 13–14;
+2 Samuel 6:17; 1 Kings 3:2–4, 15.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1351,6 +1361,8 @@ and Joab is not taken. See [[Abiathar Banished and Joab Killed]] and
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:22–25; *burnt offerings … which cost me nothing*; the altar on the threshing floor.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:9; *sheep, cattle, and fatlings by the stone of Zoheleth*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–34; Joab at the horns of the altar.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:2–4, 15; the high places; *a thousand burnt offerings*; burnt and peace
+  offerings before the ark.
 
 ## Related themes
 

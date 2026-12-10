@@ -154,6 +154,27 @@ David's throne will be established before Yahweh forever* (2:45). [[Benaiah (son
 him, so that he died*, and the narrator closes the succession: *The kingdom was established in the hand of Solomon*
 (2:46), the verb of 2:12 on the far side of the three deaths.
 
+[[Solomon Asks for Wisdom]] (3:1–15) opens the reign proper, and Yahweh speaks for the first time in the book. Three
+notices come first: *Solomon made an alliance with Pharaoh king of Egypt, and took Pharaoh's daughter* (3:1), with
+[[Pharaoh (of Solomon's time)]] and [[Pharaoh's Daughter (of Solomon's time)]] unnamed; *the people sacrificed in the
+high places, because there was not yet a house built for Yahweh's name* (3:2); and *Solomon loved Yahweh … except that
+he sacrificed and burned incense in the high places* (3:3). At [[Gibeon]], *the great high place*, after *a thousand
+burnt offerings*, *Yahweh appeared to Solomon in a dream by night; and God said, "Ask for what I should give you"*
+(3:4–5); see [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]] and
+[[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]]. Solomon answers with David's *great loving kindness*,
+*I am just a little child. I don't know how to go out or come in*, the people *that can't be numbered … for multitude*,
+and the request: *an understanding heart* — *lēḇ šōmēaʿ*, *a hearing heart* — *to judge your people, that I may discern
+between good and evil; for who is able to judge this great people of yours?* (3:6–9); see
+[[To Go Out and Come In - Numbers 27.17, Deuteronomy 31.2, and 1 Kings 3.7]] and
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. God gives *a wise and
+understanding heart*, *no one like you before you, and after you none will arise like you*, then *both riches and honor*
+unasked, and long life on a condition: *If you will walk in my ways … then I will lengthen your days* (3:12–14); see
+[[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]] and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. *Solomon awoke; and behold, it was a dream* —
+Pharaoh's words at Genesis 41:7 — and he goes to the ark in Jerusalem and *made a feast for all his servants*, Pharaoh's
+words at Genesis 40:20 (3:15); see
+[[Awoke, and Behold, a Dream - Pharaoh in Genesis 40-41 and Solomon in 1 Kings 3]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -180,7 +201,7 @@ merge, or reorder them freely.
 - [x] [[The Death of Adonijah]] — 1 Kings 2:13–25
 - [x] [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35
 - [x] [[The Death of Shimei]] — 1 Kings 2:36–46
-- [ ] Solomon Asks for Wisdom — 1 Kings 3:1–15
+- [x] [[Solomon Asks for Wisdom]] — 1 Kings 3:1–15
 - [ ] Solomon Judges Between Two Mothers — 1 Kings 3:16–28
 - [ ] Solomon's Officials and Provisions — 1 Kings 4:1–28
 - [ ] Solomon's Wisdom — 1 Kings 4:29–34
@@ -272,6 +293,15 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   will be blessed* (2:44–45)
 - [[Slavery and Servitude]] — *two of Shimei's slaves ran away to Achish* (2:39)
 - [[Kingship and Empire]] — *The kingdom was established in the hand of Solomon* (2:46)
+- [[Wisdom]] and [[Judgment]] — *an understanding heart to judge your people*; *a wise and understanding heart* (3:9, 12)
+- [[Prayer]] — *Ask for what I should give you*, and the answer (3:5–9)
+- [[Prophecy and Vision]] — *Yahweh appeared to Solomon in a dream by night* (3:5, 15)
+- [[Love]] and [[Walking with God]] — *Solomon loved Yahweh, walking in the statutes of David*; *If you will walk in my
+  ways* (3:3, 14)
+- [[Wealth and Possessions]] and [[Life and Death]] — *both riches and honor*; *I will lengthen your days* (3:13–14)
+- [[Sacrifice and Offering]] and [[The Dwelling of God]] — the high places; *not yet a house built for Yahweh's name*;
+  before the ark (3:2–4, 15)
+- [[Marriage]] — *Solomon made an alliance with Pharaoh … and took Pharaoh's daughter* (3:1)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -314,6 +344,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Solomon]] — *Didn't I adjure you by Yahweh*; *king Solomon will be blessed*; *the kingdom was established in the
   hand of Solomon* (2:36–46)
 - [[Benaiah (son of Jehoiada)]] — *he went out, and fell on him, so that he died* (2:46)
+- [[Pharaoh (of Solomon's time)]] and [[Pharaoh's Daughter (of Solomon's time)]] — the alliance by marriage (3:1)
+- [[Solomon]] — *Solomon loved Yahweh*; asks for *an understanding heart*; given wisdom, riches, and honor (3:1–15)
+- [[God]] — *Ask for what I should give you*; *If you will walk in my ways* (3:5–14)
+- [[David]] — *he walked before you in truth*; *as your father David walked* (3:6, 14)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -330,3 +364,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jerusalem]] — *Build yourself a house in Jerusalem* (2:36)
 - [[The Brook Kidron]] — *on the day you go out and pass over the brook Kidron* (2:37)
 - [[Gath]] — Achish's city, where the slaves fled (2:39–41)
+- [[Egypt]] — *Pharaoh king of Egypt* (3:1)
+- [[Zion]] — *David's city*, where Pharaoh's daughter is brought (3:1)
+- [[Gibeon]] — *the great high place*; the dream (3:4–5)
+- [[Jerusalem]] — *the wall around Jerusalem*; the ark (3:1, 15)

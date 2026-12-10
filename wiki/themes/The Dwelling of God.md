@@ -795,6 +795,13 @@ place of refuge that does not protect a man with blood on him. See [[Abiathar Ba
 [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB 2 Samuel 6:17;
 1 Kings 1:39; 2:28–30.
 
+### *Not yet a house built for Yahweh's name* — 1 Kings 3:1–2, 15
+
+The temple is announced as a project, *until he had finished building … Yahweh's house* (3:1), and its absence explains
+the high places: *there was not yet a house built for Yahweh's name* (3:2) — the phrase of Nathan's promise, *He will
+build a house for my name* (2 Samuel 7:13). Solomon ends the pericope *before the ark of Yahweh's covenant* in Jerusalem
+(3:15). See [[Solomon Asks for Wisdom]]. Source: stored WEB 2 Samuel 7:13; 1 Kings 3:1–2, 15.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -958,6 +965,7 @@ place of refuge that does not protect a man with blood on him. See [[Abiathar Ba
   camp"*.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:2, 15; the name at the chosen place and the *"holy habitation"* in heaven.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–30; *Yahweh's Tent*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:1–2, 15; *not yet a house built for Yahweh's name*; the ark of the covenant.
 
 ## Related themes
 

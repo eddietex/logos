@@ -248,14 +248,15 @@ say which weighed. Shimei accepted the terms, kept them three years, and went ou
 - [[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]]
 - [[Where It Pleases Him Best - The Runaway Slave and the Place Yahweh Chooses]]
 - [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]
-- 1 Kings 3:1; 18:24 *(not yet ingested; stored WEB)* — the alliance with Pharaoh; *What you say is good*
+- [[Solomon Asks for Wisdom]] (1 Kings 3:1) — the next pericope; the alliance with Pharaoh
+- 1 Kings 18:24 *(not yet ingested; stored WEB)* — *What you say is good*
 - 2 Kings 5:25; Ezekiel 33:2–6; Psalm 109:28 *(not yet ingested; WEB checked)* — *Your servant went nowhere*; the
   watchman; *They may curse, but you bless*
 
 ## Notes
 
 - **Boundary.** 2:36–46 as planned: from Solomon's terms to *The kingdom was established in the hand of Solomon*, which
-  closes chapter 2 and the succession story. 3:1 turns to Pharaoh's daughter and begins *Solomon Asks for Wisdom*
+  closes chapter 2 and the succession story. 3:1 turns to Pharaoh's daughter and begins [[Solomon Asks for Wisdom]]
   (3:1–15).
 - **Title.** *The Death of Shimei*, as planned. No other passage in the wiki has the title, and no other book narrates
   the event; Chronicles has neither Shimei's curse nor his death.

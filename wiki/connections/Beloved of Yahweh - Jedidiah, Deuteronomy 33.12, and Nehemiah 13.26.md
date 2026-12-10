@@ -17,7 +17,7 @@ tags: [connection]
   Nevertheless foreign women caused even him to sin.*
 - **Psalm 127:1–2** *(not yet ingested; WEB checked)* — *Unless Yahweh builds the house, they labor in vain who build
   it … for he gives sleep to his loved ones* (*lîḏîḏô*, recalled, not checked in Hebrew)
-- **1 Kings 3:3** *(not yet ingested; WLC)* — *Solomon loved Yahweh* (*wayyeʾĕhaḇ šəlōmōh ʾeṯ-YHWH*)
+- [[Solomon Asks for Wisdom]] — **1 Kings 3:3** — *Solomon loved Yahweh* (*wayyeʾĕhaḇ šəlōmōh ʾeṯ-YHWH*)
 - [[A Royal Wedding Song - Psalm 45 and Song of Solomon 3.6-11]] — Psalm 45's heading, *yəḏîḏōṯ*, from the same root
 
 ## Analysis
@@ -56,3 +56,10 @@ nowhere else in Scripture is recalled, not checked against every book.
 Sources: stored WEB 2 Samuel 12:24–25; Deuteronomy 7:8; 33:12. Nehemiah 13:26, Psalm 127:1–2, and 1 Kings 11:1 checked at
 bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `Ruth`, `1Sam`,
 `2Sam`, `1Kgs`, `Job`, `Eccl`, 2026-12-09. Recalled, not checked: the Hebrew of Nehemiah 13:26 and Psalm 127:2; the temple reading of Deuteronomy 33:12; the uniqueness of *Jedidiah*.
+
+### 1 Kings 3:3 now ingested
+
+*Wayyeʾĕhaḇ šəlōmōh ʾeṯ-YHWH* — in the WLC, *love* with Yahweh as its object in this form is otherwise only Deuteronomy's
+command, *You shall love Yahweh your God* (6:5; 11:1). The child Yahweh loved (2 Samuel 12:24) keeps the Shema; the same
+verse limits it, *except that he sacrificed and burned incense in the high places*. See [[Solomon Asks for Wisdom]].
+Source: stored WEB Deuteronomy 6:5; 1 Kings 3:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.

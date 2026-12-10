@@ -27,14 +27,14 @@ the revelation which his mother taught him"*. 22:17 is ingested in [[Thirty Exce
   30:1 in [[The Words of Agur]], and 31:1 in [[The Words of King Lemuel]].
 - **1 Kings 3:9, 12** — Solomon asks for *"an understanding heart to judge your people, that I may
   discern between good and evil"*, and is told *"I have given you a wise and understanding heart; so
-  that there has been no one like you before you, and after you none will arise like you."* Not yet
-  ingested.
+  that there has been no one like you before you, and after you none will arise like you."*
+  [[Solomon Asks for Wisdom]].
 - **Proverbs 2:6** — *"For Yahweh gives wisdom. Out of his mouth comes knowledge and understanding."*
   The book's general statement of what 1 Kings 3 narrates of Solomon. [[If You Seek Her as Silver]].
 - **Proverbs 8:15–18** — *"By me kings reign, and princes decree justice … With me are riches, honor,
   enduring wealth, and prosperity."* Wisdom's claim, stated generally — [[Wisdom Calls at the Gates]].
 - **1 Kings 3:13** — *"I have also given you that which you have not asked, both riches and honor."*
-  Not yet ingested.
+  [[Solomon Asks for Wisdom]].
 - **1 Kings 4:29–34** — *"Solomon's wisdom excelled the wisdom of all the children of the east and all
   the wisdom of Egypt … He spoke three thousand proverbs; and his songs numbered one thousand five. He
   spoke of trees … he also spoke of animals, of birds, of creeping things, and of fish."* Not yet
@@ -192,6 +192,17 @@ rooms makes every speaker Solomon or identifies the woman as a named historical 
 The attribution does not by itself establish a composition date or a detailed account
 of authorship. Source: stored WEB Song of Solomon 1:1–4; Proverbs 1:1–7;
 Ecclesiastes 1:1. These comparisons add no new quotation from an unstored book.
+
+### The request at Gibeon now ingested — 1 Kings 3:5–15
+
+The narrative the headings of Proverbs assume is now in the wiki. Solomon asks for *lēḇ šōmēaʿ*, *a hearing heart*, *to
+judge your people, that I may discern between good and evil* (3:9); God gives *a wise and understanding heart* (3:12)
+and adds *riches and honor* (3:13), the pair Wisdom says are *with me* (Proverbs 8:18) and holds in her left hand (3:16).
+The wisdom of 1 Kings 3 is judicial — it is asked for *to judge* and first shown in the case of the two mothers (3:16–28,
+not yet ingested) — while the wisdom of Proverbs is broader, the skill of living; 1 Kings 4:29–34 will join the two. See
+[[Solomon Asks for Wisdom]] and
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]]. Source: stored WEB
+Proverbs 3:16; 8:18; 1 Kings 3:9–13; 4:29–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Significance
 

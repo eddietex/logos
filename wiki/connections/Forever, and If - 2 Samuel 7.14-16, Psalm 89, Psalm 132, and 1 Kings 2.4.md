@@ -113,3 +113,11 @@ verses of the WLC, eleven of them in Deuteronomy and Joshua, and the verse befor
 the house of Israel* (*lōʾ-yikkārēṯ ləḏāwiḏ ʾîš*), has none (WEB checked at bible-api.com, 2026-12-10). The flag above stands: David
 quotes as Yahweh's a condition that Nathan's oracle as told in 2 Samuel 7 does not contain. Source: stored WEB 1 Kings
 2:3–4; 8:25; 9:4–5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+### 1 Kings 3:14 — the *if* on Solomon's days
+
+God's first word to Solomon puts a condition of the same shape on Solomon's own life: *If you will walk in my ways, to
+keep my statutes and my commandments, as your father David walked, then I will lengthen your days* (3:14). The wisdom,
+riches, and honor of 3:12–13 are given without condition; the long life is not. Here it is God, not David, who speaks
+the *if*, and its subject is the king's days, not the dynasty's throne. See [[Solomon Asks for Wisdom]] and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB 1 Kings 3:12–14.

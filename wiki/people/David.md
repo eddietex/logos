@@ -1408,6 +1408,17 @@ promise (2 Samuel 7:16) said back. David's oath at the Jordan, *You will not die
 [[The Death of Shimei]] and [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored
 WEB 2 Samuel 7:16; 16:8, 12; 19:23; 1 Kings 2:44–45.
 
+### *He walked before you in truth* — 1 Kings 3:3–14
+
+Dead, David is the measure of his son three times in the dream at Gibeon. Solomon walks *in the statutes of David his
+father* (3:3) — *ḥuqqôṯ dāwiḏ*, in the WLC only here; the only other *ḥuqqôṯ* named for a man
+is *the statutes of Omri* (Micah 6:16, recalled from the WLC search). Solomon's prayer begins with him: *You have
+shown to your servant David my father great loving kindness, because he walked before you in truth, in righteousness,
+and in uprightness of heart with you* (3:6), and reads the son on the throne as the kindness kept. God ends with him:
+*If you will walk in my ways … as your father David walked* (3:14). The David of 2 Samuel 11 is not mentioned; the son
+and God both speak of the father's walk as the standard. See [[Solomon Asks for Wisdom]]. Source: stored WEB 1 Kings
+3:3–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1751,6 +1762,8 @@ WEB 2 Samuel 7:16; 16:8, 12; 19:23; 1 Kings 2:44–45.
   afflicted*; *my father David didn't know it*; *peace forever*.
 - [[The Death of Shimei]] — 1 Kings 2:44–45; dead; *all the wickedness that you did to David my father*; *David's throne
   will be established before Yahweh forever*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6–7, 14; *the statutes of David his father*; *he walked before you in
+  truth*; *as your father David walked*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

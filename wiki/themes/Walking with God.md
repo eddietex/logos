@@ -309,6 +309,13 @@ walk before me in truth with all their heart and with all their soul* (2:4). *Wa
 by Solomon (3:6) and by Hezekiah of himself (2 Kings 20:3). See [[David's Charge to Solomon]]. Source: stored WEB 1 Kings 2:3–4; 3:6. 2 Kings 20:3
 at bible-api.com, 2026-12-10. Hebrew WLC, 2026-12-10.
 
+### *If you will walk in my ways* — 1 Kings 3:3, 6, 14
+
+The verb runs through the pericope: Solomon *walking in the statutes of David his father* (3:3); David, who *walked
+before you in truth, in righteousness, and in uprightness of heart* (3:6); and God's condition, *If you will walk in my
+ways … as your father David walked, then I will lengthen your days* (3:14). The only other *if you will walk in my ways*
+in the WLC is Zechariah 3:7 (WEB checked). See [[Solomon Asks for Wisdom]]. Source: stored WEB 1 Kings 3:3, 6, 14.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -377,6 +384,7 @@ at bible-api.com, 2026-12-10. Hebrew WLC, 2026-12-10.
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:14; Yahweh *mithallēk*, walking in the camp.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:2; king and judge *walk before* the people.
 - [[David's Charge to Solomon]] — 1 Kings 2:3–4; *to walk in his ways*; *to walk before me in truth*.
+- [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6, 14; *walking in the statutes of David*; *If you will walk in my ways*.
 
 ## Related themes
 
