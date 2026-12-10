@@ -135,7 +135,7 @@ before his face is seen, and in both the king's question is *Is it peace?* See
 **"He is a good man, and comes with good news" (18:27).** *ʾÎš-ṭôḇ zeh wəʾel-bəśôrâ ṭôḇâ yāḇôʾ*. The king judges the
 news by the messenger. When the other priest's son, *Jonathan the son of Abiathar*, Ahimaaz's partner at En Rogel,
 comes running to Adonijah's feast, Adonijah says *Come in; for you are a worthy man, and bring good news* (*kî ʾîš
-ḥayil ʾattâ wəṭôḇ təḇaśśēr*, 1 Kings 1:42, WEB checked), and the news is that Solomon is king. Both priests' sons are
+ḥayil ʾattâ wəṭôḇ təḇaśśēr*, 1 Kings 1:42; see [[Adonijah Takes Hold of the Altar]]), and the news is that Solomon is king. Both priests' sons are
 greeted as good men with good news by a son of David waiting for word, and in both cases the word is not what the
 listener hopes. The parallel is recorded; the text of Kings does not cite this one.
 

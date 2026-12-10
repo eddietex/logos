@@ -20,9 +20,18 @@ king Solomon!"* (1:38–39). Then *all the people came up after him … so that 
 
 Kings does not say what Gihon is. It gives only the direction — *down* to it from the king's house, *up* from it to the
 throne (1:33, 35, 40) — and the distance by sound: Adonijah's guests at [[En Rogel]], feasting at the same hour, *heard
-it*, and Joab asked *Why is this noise of the city being in an uproar?* (1:41, stored WEB; not yet ingested). The two
+it*, and Joab asked *Why is this noise of the city being in an uproar?* (1:41; see [[Adonijah Takes Hold of the Altar]]). The two
 rival coronations of 1 Kings 1 are held at two waters below the city, and the second is heard at the first. See
 [[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:32–41, 45.
+
+### *Anointed him king in Gihon … the city rang again* — 1 Kings 1:45
+
+Jonathan's report to Adonijah's feast names the place a third time: *Zadok the priest and Nathan the prophet have
+anointed him king in Gihon. They have come up from there rejoicing, so that the city rang again* (1:45). Again one comes
+*up* from it. The narrator's *the earth shook with their sound* (1:40) becomes *the city rang* (*wattēhōm haqqiryâ*),
+and *This is the noise that you have heard* answers Joab's question at [[En Rogel]] (1:41). See
+[[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:40–45. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.
 
 ### *The upper spring of the waters of Gihon* — Chronicles
 
@@ -37,6 +46,8 @@ wiki records it and does not rely on it.
 ## Appears in
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:33, 38; *bring him down to Gihon*; the anointing, the horn, and *Long live
   king Solomon!*
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:45; *have anointed him king in Gihon*; *come up from there
+  rejoicing*.
 
 ## Related places
 - [[En Rogel]] — where Adonijah's feast hears the sound from Gihon (1 Kings 1:9, 41)
@@ -48,6 +59,6 @@ wiki records it and does not rely on it.
 - Solomon anointed by Zadok with the horn of oil, the horn blown, and *Long live king Solomon!* — 1 Kings 1:38–40,
   [[Solomon Anointed at Gihon]]
 - Jonathan son of Abiathar reports, *Zadok the priest and Nathan the prophet have anointed him king in Gihon* — 1 Kings
-  1:45 *(not yet ingested)*
+  1:45, [[Adonijah Takes Hold of the Altar]]
 - Hezekiah stops its upper spring and brings the water down west of David's city — 2 Chronicles 32:30 *(not yet
   ingested)*

@@ -33349,3 +33349,76 @@ chapter 1. Comparisons from stored WEB as cited on the pages (Genesis, Exodus, N
 32:30; 33:14 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures
 morphhb), all 39 files. Recalled, not checked: 2 Kings 9:10; the identification of Gihon with the Kidron spring. Next:
 [[1 Kings]], *Adonijah Takes Hold of the Altar* (1:41–53).
+
+## [2026-12-10] ingest | 1 Kings 1.41-53 — Adonijah Takes Hold of the Altar
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *Adonijah Takes
+Hold of the Altar* (1:41–53). The pericope: the sound from Gihon reaches Adonijah's feast *as they had finished eating*;
+Joab hears the horn, *Why is this noise of the city being in an uproar?*; Jonathan the son of Abiathar arrives to *Come
+in; for you are a worthy man, and bring good news*, and answers *Most certainly our lord king David has made Solomon
+king*; his report of the anointing, of *Solomon sits on the throne of the kingdom*, of the servants' blessing and the
+king's bow on his bed, and of David's *Blessed be Yahweh, the God of Israel … my eyes even seeing it*; the guests
+scatter; Adonijah *hung onto the horns of the altar* and asked *Let king Solomon swear to me first*; Solomon's first
+words, *If he shows himself a worthy man, not a hair of his shall fall to the earth; but if wickedness is found in him,
+he shall die*; and *Go to your house*. New passage [[Adonijah Takes Hold of the Altar]]; new connections
+[[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]] (motif),
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]] (verbal parallel), and
+[[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]] (verbal parallel). Revised: book [[1 Kings]] (box
+checked; overview paragraph; key themes, people, and places); people [[Adonijah]] (new section; timeline entry no longer
+*not yet ingested*), [[Jonathan (son of Abiathar)]] (the *recalled, not checked* sentence about 1:42–43 replaced; new
+section), [[Joab]], [[Abiathar]], [[Solomon]], [[David]], [[Zadok (son of Ahitub)]], [[Nathan (prophet)]] (*What is
+still ahead* and timeline no longer list 1:45 as not ingested), [[Benaiah (son of Jehoiada)]], [[The Cherethites]],
+[[The Pelethites]] (*reported at 1:44, not yet ingested* replaced), [[God]], and [[Ahimaaz (son of Zadok)]] (pointer);
+places [[En Rogel]] and [[Gihon (spring)]] (the *not yet ingested* 1:41 and 1:45 entries replaced; new sections); themes
+[[Kingship and Empire]], [[Blessing]], [[Oaths and Vows]], [[Birthright and the Firstborn]], and [[Life and Death]];
+connections [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]] (1:52 now stored and linked;
+2:25 now stored WEB rather than *recalled*; new section),
+[[Swear to Me - Abimelech, Rahab, and Saul Ask for Their Houses]],
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]] (*ʾăḇāl* and *kayyôm*),
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]] and
+[[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]] (the horn Joab heard),
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]],
+[[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]], and
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]] (links); passages
+[[Solomon Anointed at Gihon]] (forward links), [[David Mourns for Absalom]], [[Jacob and Esau and the Sold Birthright]],
+[[Laws of Violence and Injury]], and [[The Altar and the Court]] (cross-references). Indexes: [[books/index|Books]] (1
+Kings 4 / 50), twelve people rows and one more (Ahimaaz, connection only), two place rows, five theme rows, three new
+connection rows (two D–H, one O–S) and eight revised, and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 580
+passages, 507 people, 668 places, 88 themes, 1159 connections).
+
+Judgment calls: boundary 1:41–53 as planned — from the sound reaching the feast to *Go to your house*; 2:1 opens David's
+charge. Title as planned, checked against every passage title in the wiki, with no collision. No new person, place, or
+theme pages: Jonathan son of Abiathar already had a page; *the guests*, *the king's servants*, and *the city* get none;
+no page for *the altar*, which the text does not place (Joab's *Yahweh's Tent*, 2:28, and Zadok's *Tent*, 1:39, recorded
+side by side). The guests (*qəruʾîm*) were not made a new connection, because
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]] already sets Absalom's and Adonijah's
+guests side by side; Samuel's (1 Samuel 9:13, 22), Folly's (Proverbs 9:18), and Yahweh's (Zephaniah 1:7) are recorded on
+the passage page only. Exodus 21:13–14 is cited as background law on the altar connection and the passage page, and
+explicitly not as the narrator's claim. Also recorded on the passage page only, not made into connections: *ʾăḇāl*
+(Genesis 17:19 — filed instead as a section on the Younger Son connection), *hûm* (Ruth 1:19; 1 Samuel 4:5), *bārûḵ YHWH
+ʾĕlōhê yiśrāʾēl* (1 Samuel 25:32), the king bowing on his bed (Genesis 47:31), *ʿênay rōʾôṯ* (Genesis 45:12; 48:11),
+*ʾîš lədarkô* (Isaiah 53:6), and *lēḵ ləḇêṯeḵā* (2 Samuel 14:8; 1 Kings 14:12).
+
+Contradictions between pages: none. Tensions in the text, recorded and left open: who anointed — Jonathan's report has
+Zadok and Nathan with a plural verb (1:45), the narrator Zadok alone (1:39), the order both names with a singular verb
+(1:34); the bedside scene (1:47–48) exists only in Jonathan's report, and the wiki attributes it to him rather than
+restating it as narrated. One wording corrected on [[God]] while drafting: *the narrator has not said that Yahweh chose
+Solomon* narrowed to *the narrator of this chapter*, with 2 Samuel 12:24 (*Yahweh loved him*) noted.
+
+Lexical claims checked in the WLC (all 39 morphhb files): passive participle *qərūʾîm* of a meal's guests at 1 Samuel
+9:13, 22; 2 Samuel 15:11; 1 Kings 1:41, 49; Proverbs 9:18; Zephaniah 1:7; *qiryâ* in Genesis–2 Kings only Numbers 21:28;
+Deuteronomy 2:36; 3:4; 1 Kings 1:41, 45; *hāmâ* thirty-two verses, 1 Kings 1:41 the only narrative one; verb *bśr*
+twenty-one verses, *ṭôḇ təḇaśśēr* only 1 Kings 1:42, *bəśôrâ* six; *ʾăḇāl* eleven verses; *hûm* five; *yəḡaddēl … kisʾô*
+only 1:37, 47; *bārûḵ YHWH ʾĕlōhê yiśrāʾēl* eight verses, 1 Samuel 25:32 the only earlier one; *ʾîš lədarkô* only 1
+Kings 1:49 and Isaiah 53:6; *qarnôṯ (ha)mizbēaḥ* fifteen verses; *wayyaḥăzēq bəqarnôṯ* only 1 Kings 1:50; 2:28, and no
+other verse where anyone takes hold of an altar's horns; *swear to me kayyôm* only Genesis 25:33 and 1 Kings 1:51;
+*wayyāqom wayyēleḵ* fifteen verses; *miśśaʿăraṯ … ʾarṣâ* three; *lēḵ ləḇêṯeḵ(ā)* three. Corrected while drafting: *Psalm
+55:3* to Psalm 55:2 (WLC 55:3); 1 Samuel 14:52 described as *the phrase* rather than *the plural*; Saul's oath request
+(1 Samuel 24:21) described as for his offspring, not his life; Genesis 47:29–31 as an oath to bury Israel *with his
+fathers*; *David's first words of Yahweh* narrowed to *outside his oath (1:29–30)*, since 1:17 is Bathsheba's.
+
+Sources: 1 Kings 1:41–53 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches for
+chapter 1. Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Leviticus, Ruth, 1 and 2 Samuel,
+Proverbs, 1 Kings). Amos 3:14; Psalm 118:27; Jeremiah 17:1; Isaiah 53:6; 2 Kings 4:14; Zephaniah 1:7; Psalm 55:2 checked
+at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39
+files. Next: [[1 Kings]], *David's Charge to Solomon* (2:1–12).

@@ -515,6 +515,8 @@ handed the job.**
 - Hebrews 11:20 — *"By faith, Isaac blessed Jacob and Esau, even concerning things to come."*
 - Hebrews 12:16–17 — *"a profane person, who sold his own birthright for one meal"*, and *"he found no
   place for a change of mind"*.
+- [[Adonijah Takes Hold of the Altar]] (1 Kings 1:51) — *Let king Solomon swear to me first*; see
+  [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]
 
 ## Notes
 

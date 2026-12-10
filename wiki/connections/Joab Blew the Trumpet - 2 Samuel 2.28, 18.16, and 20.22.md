@@ -56,6 +56,11 @@ reason as an act of restraint. Ahithophel's *I will strike the king only, and I 
 is what Joab's darts and horn carry out, against Absalom. Source: stored WEB Judges 3:21, 27; 4:21; 2 Samuel 2:26–28;
 17:2–3; 18:14–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+**The horn he heard.** In Kings Joab blows no horn. At Adonijah's feast *Joab heard the sound of the trumpet* — the horn
+blown at Gihon for Solomon (1 Kings 1:39) — and asked *Why is this noise of the city being in an uproar?* (1:41). The
+horn that ended his three battles now ends the party he joined. See [[Adonijah Takes Hold of the Altar]]. Source: stored
+WEB 1 Kings 1:39, 41.
+
 ## Significance
 
 The repeated *šôp̄ār* blast frames the three internal wars of David's reign as one recurring tragedy: rebellions opened

@@ -36,8 +36,19 @@ Abiathar follows Adonijah, and Zadok is *not with Adonijah* (1:7–8). It lies o
 scene's anointing is at Gihon (1:33, 38). See [[The Stone of Zoheleth]] and [[Adonijah Exalts Himself]]. Source: stored
 WEB 1 Kings 1:7–9, 33, 38; 2 Samuel 17:17.
 
+### *As they had finished eating* — 1 Kings 1:41–49
+
+Not named in these verses; the scene is the feast of 1:9. The sound from Gihon reaches it as the meal ends, *Adonijah
+and all the guests who were with him heard it as they had finished eating*, and Joab asks *Why is this noise of the city
+being in an uproar?* (1:41). Then *Jonathan the son of Abiathar the priest came* (1:42) — the runner who had once waited
+here with Ahimaaz (2 Samuel 17:17) runs here again with news, and the guests *rose up, and each man went his way*
+(1:49). Adonijah leaves for *the horns of the altar* (1:50), which the text does not place. See
+[[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:9, 41–50; 2 Samuel 17:17.
+
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:9; *the stone of Zoheleth, which is beside En Rogel*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41–49; not named; the feast hears the horn, Jonathan brings the news, and the guests
+  scatter.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:17; *Jonathan and Ahimaaz were staying by En Rogel*.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[The Borders of Judah]] — Joshua 15:1–12.
@@ -53,3 +64,5 @@ WEB 1 Kings 1:7–9, 33, 38; 2 Samuel 17:17.
 - Named in Judah’s boundary; no new battle or settlement event is narrated here.
 - Jonathan and Ahimaaz wait here for word from the city — 2 Samuel 17:17, [[The Counsel of Ahithophel and Hushai]]
 - Adonijah sacrifices by the stone of Zoheleth and calls his guests — 1 Kings 1:9, [[Adonijah Exalts Himself]]
+- The feast hears the sound from Gihon; Jonathan son of Abiathar brings the news; the guests scatter — 1 Kings
+  1:41–49, [[Adonijah Takes Hold of the Altar]]

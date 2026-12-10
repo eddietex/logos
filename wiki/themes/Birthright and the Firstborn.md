@@ -227,6 +227,17 @@ went to the younger at Rebekah's arrangement, and Jacob's right hand to the youn
 [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:11–31;
 Genesis 27:1–33; 48:14, 19.
 
+### *Swear to me first* — 1 Kings 1:41–53
+
+The elder brother ends the chapter at the younger's mercy. Jonathan's first word, *ʾăḇāl*, *Most certainly … David has
+made Solomon king* (1:43), is God's word to Abraham setting Ishmael aside for Isaac, *No, but Sarah, your wife, will
+bear you a son* (Genesis 17:19). Adonijah at the altar asks *Let king Solomon swear to me first* (1:51), the only other
+*swear to me kayyôm* in the WLC files checked being Jacob's to Esau over the birthright (Genesis 25:33). Then *he came
+and bowed down to king Solomon* (1:53) — *the elder will serve the younger* (Genesis 25:23), though Kings cites no
+oracle. See [[Adonijah Takes Hold of the Altar]], [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]], and
+[[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]. Source: stored WEB 1 Kings 1:43, 51,
+53; Genesis 17:19; 25:23, 33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -396,6 +407,7 @@ Genesis 27:1–33; 48:14, 19.
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:15–17; the double portion, *"the beginning of his strength"*, and *"the right of the firstborn"*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5–6; *he was born after Absalom*; the eldest living son claims the throne.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:13, 30; the younger son named by oath.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43, 51, 53; *swear to me first*; the elder bows to the younger.
 
 ## Related themes
 

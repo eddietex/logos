@@ -37,7 +37,8 @@ other.
 **The rival party.** Both scenes have a party that has set itself up against those appointed: Korah, Dathan, and Abiram
 against Moses and Aaron, *You take too much on yourself* (Numbers 16:3); Adonijah, who *exalted himself* (1 Kings 1:5).
 In Numbers the split ground ends the rival party; in Kings the sound of the split earth reaches the rival feast, and *all
-the guests of Adonijah were afraid, and rose up, and each man went his way* (1 Kings 1:49, stored WEB; not yet ingested).
+the guests of Adonijah were afraid, and rose up, and each man went his way* (1 Kings 1:49; see
+[[Adonijah Takes Hold of the Altar]]).
 See [[Adonijah]] and [[Korah (son of Izhar)]].
 
 ## Significance

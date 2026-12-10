@@ -114,6 +114,15 @@ and Joab the captain of the army* (1:19), and Nathan's, *all the king's sons, th
 priest* (1:25). Nathan sets *Zadok the priest* among those not called (1:26), so the king hears the two priests on the
 two sides of the question. See [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:19, 25–26.
 
+### *Jonathan the son of Abiathar the priest* — 1 Kings 1:42
+
+Named only as the father of the runner who brings the news to Adonijah's feast, *Jonathan the son of Abiathar the
+priest* (1:42). Abiathar himself is not said to be present, to hear, or to flee; the next chapter has Solomon send him
+away to Anathoth (2:26–27, stored WEB; not yet ingested). The sons of the two priests carried word together in Absalom's
+revolt (2 Samuel 15:27, 36; 17:17); here Zadok anoints Solomon (1:39), and Abiathar's son brings the news of it to the
+other side. See [[Adonijah Takes Hold of the Altar]] and [[Jonathan (son of Abiathar)]]. Source: stored WEB 1 Kings
+1:39, 42; 2:26–27; 2 Samuel 15:27, 36; 17:17.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -131,6 +140,7 @@ two sides of the question. See [[Nathan and Bathsheba Before David]]. Source: st
 - Priest with Zadok in the second list of David's officers — 2 Samuel 20:25, [[Sheba's Revolt]]
 - Follows Adonijah and helps him, apart from Zadok — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 - Named as Adonijah's guest in Bathsheba's and Nathan's reports — 1 Kings 1:19, 25, [[Nathan and Bathsheba Before David]].
+- Named as the father of Jonathan, who brings Adonijah the news — 1 Kings 1:42, [[Adonijah Takes Hold of the Altar]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Abiathar the priest*; *they followed Adonijah and helped him*.
@@ -143,6 +153,7 @@ two sides of the question. See [[Nathan and Bathsheba Before David]]. Source: st
 - [[David Saves Keilah]] — 1 Samuel 23:6, 9; *he came down with an ephod in his hand*; *Bring the ephod here*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:20–23; the one son of Ahimelech who *escaped*; *you will be safe with me*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:19, 25; *Abiathar the priest*, called to the feast.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:42; named only, as Jonathan's father.
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)

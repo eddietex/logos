@@ -58,6 +58,14 @@ house forever* (20:15). Saul's *that you will not cut off my offspring after me*
 (WLC), which in chapter 24 is also the verb of the skirt David *cut off* (24:4–5, 11). See
 [[David Spares Saul at En Gedi]].
 
+**Adonijah at the altar.** One more demand of this kind comes in Kings, and it is for the asker's own life: *Let king
+Solomon swear to me first that he will not kill his servant with the sword* (1 Kings 1:51). Like Saul's, it is made by
+the one whose claim has failed to the one who now holds the throne. Unlike the three above, it is not granted: Solomon
+answers with a condition and no oath (1:52). Its *kayyôm*, *first*, is found elsewhere only in Jacob's *Swear to me
+first* to Esau (Genesis 25:33). See [[Adonijah Takes Hold of the Altar]] and
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]. Source: stored WEB 1 Kings 1:51–52; Genesis 25:33. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Significance
 
 Three times a person who is about to lose to the people of the promise asks them, by God's name, for the survival of

@@ -1185,6 +1185,17 @@ lord the king sleeps with his fathers* (1:21), the phrase of the promise to Davi
 formula of Kings for a king's death. When the oath is sworn she answers, *Let my lord king David live forever!* (1:31).
 See [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:12, 21, 31; 1 Samuel 19:11; 2 Samuel 7:12.
 
+### *Not a hair of his shall fall … he shall die* — 1 Kings 1:50–53
+
+Adonijah, *afraid because of Solomon*, runs to the altar (1:50) and asks an oath *that he will not kill his servant with
+the sword* (1:51). The law named the altar as no refuge for a murderer, *you shall take him from my altar, that he may
+die* (Exodus 21:14); Adonijah has killed no one, and the text does not say whether the altar protects him. Solomon's
+sentence holds both outcomes at once: *If he shows himself a worthy man, not a hair of his shall fall to the earth; but
+if wickedness is found in him, he shall die* (1:52). Life is given as a condition, and the next chapter takes it back
+(2:23–25, stored WEB; not yet ingested). See [[Adonijah Takes Hold of the Altar]] and
+[[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]. Source: stored WEB 1 Kings
+1:50–53; 2:23–25; Exodus 21:14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1704,6 +1715,8 @@ See [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:12, 21, 
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; Saul, his sons, his armor bearer, and his men die *that same day together*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–4; *old and advanced in years … he couldn't keep warm*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:12, 21, 31; *save your own life*; *sleeps with his fathers*; *live forever*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:50–53; the horns of the altar; *not a hair of his shall fall … he
+  shall die*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

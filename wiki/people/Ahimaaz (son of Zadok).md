@@ -41,8 +41,9 @@ hand against my lord the king* (18:28). To *Is it well with the young man Absalo
 I don't know what it was*, and is told to stand aside (18:29–30). Joab had told him in plain words that the king's son
 was dead (18:20); whether he was sure of it the text does not say. He is not named again in 2 Samuel. When his partner
 [[Jonathan (son of Abiathar)]] runs to Adonijah's feast, Adonijah greets him in the same terms, *you are a worthy man,
-and bring good news*, and the news is bad for the listener (1 Kings 1:42, WEB checked). See
-[[David Mourns for Absalom]] and
+and bring good news*, and the news is bad for the listener (1 Kings 1:42; see [[Adonijah Takes Hold of the Altar]]).
+See [[David Mourns for Absalom]],
+[[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]], and
 [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]].
 
 Source: stored WEB 2 Samuel 18:19–30. WEB 1 Kings 1:42 checked at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures

@@ -137,6 +137,14 @@ order to proclaim his successor. Absalom's was a signal to spies (2 Samuel 15:10
 people*, and heard at Adonijah's feast (1:41). See [[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:34,
 39–41; 2 Samuel 15:10.
 
+### The horn Joab heard — 1 Kings 1:41
+
+*When Joab heard the sound of the trumpet* (*qôl haššôp̄ār*), *he said, "Why is this noise of the city being in an
+uproar?"* (1:41). The man who blew the horn to end three battles (2 Samuel 2:28; 18:16; 20:22) hears this one from the
+other side, at Adonijah's feast; it is the same phrase, *the sound of the trumpet*, as Absalom's signal (2 Samuel
+15:10). See [[Adonijah Takes Hold of the Altar]] and [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]].
+Source: stored WEB 1 Kings 1:41; 2 Samuel 2:28; 15:10; 18:16; 20:22.
+
 ## Significance
 
 The English word joins what the Hebrew keeps apart. Quoting WEB's *trumpet* as evidence about the instrument is

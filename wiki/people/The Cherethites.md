@@ -48,12 +48,20 @@ Ezekiel 25:16; Zephaniah 2:5 — the count above, *only at 1 Samuel 30:14 and in
 the files `Gen` through `2Sam` and holds for them. See [[Solomon Anointed at Gihon]] and [[The Pelethites]]. Source:
 stored WEB 1 Kings 1:33, 36, 38, 44; 2 Samuel 15:18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### In Jonathan's report — 1 Kings 1:44
+
+*The king has sent with him Zadok the priest, Nathan the prophet, Benaiah the son of Jehoiada, and the Cherethites and
+the Pelethites; and they have caused him to ride on the king's mule* (1:44) — the escort of 1:38, reported at Adonijah's
+feast. See [[Adonijah Takes Hold of the Altar]].
+Source: stored WEB 1 Kings 1:38, 44.
+
 ## Timeline / key events
 - Their part of the South raided by the Amalekites — 1 Samuel 30:14, [[David Recovers the Captives of Ziklag]]
 - Under Benaiah with the Pelethites, David's guard — 2 Samuel 8:18, [[David's Victories and Officials]]
 - Pass on before the king as he leaves Jerusalem — 2 Samuel 15:18, [[David Flees Jerusalem]]
 - After Sheba — 2 Samuel 20:7, 23, [[Sheba's Revolt]]
 - Escort Solomon on David's mule to Gihon — 1 Kings 1:38, [[Solomon Anointed at Gihon]]
+- Named in Jonathan's report to Adonijah's feast — 1 Kings 1:44, [[Adonijah Takes Hold of the Altar]]
 - Named with the Philistines in prophetic oracles — Ezekiel 25:16; Zephaniah 2:5 *(not yet ingested)*
 
 ## Appears in
@@ -62,6 +70,7 @@ stored WEB 1 Kings 1:33, 36, 38, 44; 2 Samuel 15:18. Hebrew WLC (OpenScriptures 
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Cherethites, and all the Pelethites, and all the Gittites*.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*, under Benaiah.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:14; *the South of the Cherethites*, raided by Amalek.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44; in Jonathan's report; *and the Cherethites and the Pelethites*.
 
 ## Related people
 - [[Ittai (the Gittite)]] — whose six hundred Gittites march with them (15:18)

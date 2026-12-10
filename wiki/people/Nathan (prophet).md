@@ -97,7 +97,8 @@ present when he is made king. See [[Solomon Anointed at Gihon]]. Source: stored 
 
 ### What is still ahead
 
-Jonathan's report that he and Zadok *have anointed him king in Gihon* (1 Kings 1:45) is stored but not yet ingested.
+Jonathan's report has him and Zadok *anointed him king in Gihon* (1 Kings 1:45), with a plural verb, where the narrator
+has Zadok alone (1:39); see [[Adonijah Takes Hold of the Altar]]. The report is his last mention in chapter 1.
 Chronicles cites *the history of Nathan the prophet*
 among the records of David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), and credits him with Gad for the Levite
 musicians (2 Chronicles 29:25) (recalled, not checked). The heading of Psalm 51 sets the psalm *when Nathan the prophet
@@ -115,7 +116,7 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - Counsels Bathsheba and gives her words; follows her in to the king; *have you said, 'Adonijah shall reign after
   me'?* — 1 Kings 1:11–27, [[Nathan and Bathsheba Before David]].
 - Called back; named with Zadok to anoint Solomon; goes down to Gihon — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
-- Reported as anointing Solomon with Zadok — 1 Kings 1:45 *(not yet ingested)*
+- Reported as anointing Solomon with Zadok — 1 Kings 1:44–45, [[Adonijah Takes Hold of the Altar]].
 
 ## Appears in
 
@@ -134,6 +135,8 @@ came to him, after he had gone in to Bathsheba* (recalled, not checked). Whether
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–14, 22–27; *please let me give you counsel*; *I will also come in
   after you and confirm your words*; *Long live king Adonijah!*
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 34, 38; *Let Zadok the priest and Nathan the prophet anoint him there king over Israel*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44–45; in Jonathan's report; *Zadok the priest and Nathan the prophet
+  have anointed him*.
 
 ## Related people
 

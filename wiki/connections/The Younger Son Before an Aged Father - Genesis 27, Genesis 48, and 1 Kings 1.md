@@ -17,8 +17,8 @@ tags: [connection]
   reigns?* (1:11); *please let me give you counsel* (1:12); *The king was very old* (1:15); *Assuredly Solomon your son
   shall reign after me* (1:30).
 - Compare [[Jacob and Esau and the Sold Birthright]] — **Genesis 25:23** — *The elder will serve the younger*; and
-  **1 Kings 1:53; 2:22** *(stored WEB; not yet ingested)* — Adonijah *bowed down to king Solomon*; *he is my elder
-  brother*.
+  [[Adonijah Takes Hold of the Altar]] — **1 Kings 1:53** — Adonijah *bowed down to king Solomon*; and **1 Kings 2:22** *(stored WEB;
+  not yet ingested)* — *he is my elder brother*.
 
 ## Analysis
 
@@ -48,6 +48,14 @@ their plan a deception, and it does not say whether the oath they recalled had b
 **The elder brother after.** *Let your mother's sons bow down to you* (Genesis 27:29); Adonijah *came and bowed down to
 king Solomon* (1 Kings 1:53, stored WEB). Esau plans to kill his brother after their father's death (27:41); in Kings it
 is the younger who kills the elder (1 Kings 2:22–25, stored WEB, not yet ingested).
+
+**Two more echoes, in the scene after.** Jonathan's first word to Adonijah, *ʾăḇāl*, *Most certainly* (1 Kings 1:43), is
+the word of God's answer to Abraham when he asked for Ishmael, *No, but Sarah, your wife, will bear you a son* (Genesis
+17:19) — eleven verses in the WLC files checked, and these two the only ones that set an elder son's claim aside. And
+Adonijah's *Let king Solomon swear to me first* (*yiššāḇaʿ-lî ḵayyôm*, 1:51) is, in the same files, the phrase of
+Jacob's *Swear to me first* to Esau (Genesis 25:33) and nowhere else. See [[Adonijah Takes Hold of the Altar]] and
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]. Source: stored WEB Genesis 17:19; 25:33; 1 Kings 1:43, 51.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Significance
 

@@ -716,6 +716,18 @@ not go, but blessed him* (13:25). Now the king invites, the guest declines so as
 blesses him again. See [[Barzillai and the Quarrel over the King]]. Source: stored WEB 1 Samuel 10:1; 20:41; 2 Samuel 13:25;
 14:33; 15:5; 19:39; 20:9.
 
+### *Blessed be Yahweh, the God of Israel* — 1 Kings 1:47–48
+
+Two blessings in Jonathan's report, one inside the other. *The king's servants came to bless our lord king David*
+(*ləḇārēḵ*), and the blessing is a wish for his son: *May your God make the name of Solomon better than your name, and
+make his throne greater than your throne* (1:47). The father receives it by bowing on his bed, and blesses in turn:
+*Blessed be Yahweh, the God of Israel, who has given one to sit on my throne today, my eyes even seeing it* (1:48). The
+formula is David's own from his meeting with Abigail, *who sent you today to meet me* (1 Samuel 25:32); Solomon will use
+it at the temple (1 Kings 8:15). A blessing on the father that asks for the son to surpass him is the shape of the
+patriarchs' blessings turned toward succession; compare
+[[God Make You as Ephraim and as Manasseh - The Blessing Formula]]. See [[Adonijah Takes Hold of the Altar]]. Source:
+stored WEB 1 Kings 1:47–48; 8:15; 1 Samuel 25:32. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1057,6 +1069,8 @@ blesses him again. See [[Barzillai and the Quarrel over the King]]. Source: stor
 - [[The Announcement of Samson's Birth]] — Judges 13:24; *the child grew, and Yahweh blessed him*.
 - [[The Birth of Obed]] — Ruth 4:14; the women's *Blessed be Yahweh* over Naomi.
 - [[David Anointed King over Judah]] — 2 Samuel 2:5; *Blessed are you by Yahweh*, to the men of Jabesh Gilead for burying Saul.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:47–48; the servants bless the king; *Blessed be Yahweh, the God of
+  Israel*.
 
 ## Related themes
 

@@ -1353,6 +1353,18 @@ The orders are carried out word for word (1:38–40). See [[Solomon Anointed at 
 [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings
 1:26, 32–40; 1 Samuel 13:14; 16:13; 18:14; 2 Samuel 5:2, 10; 7:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *My eyes even seeing it* — 1 Kings 1:43–48
+
+David appears only in Jonathan's report to Adonijah's guests. *Our lord king David has made Solomon king* (1:43) —
+*himlîḵ*, the king's own act. The servants come *to bless our lord king David*, wishing that God make Solomon's name
+*better than your name* and his throne *greater than your throne*, *and the king bowed himself on the bed* (1:47). Then
+his words: *Blessed be Yahweh, the God of Israel, who has given one to sit on my throne today, my eyes even seeing it*
+(1:48). *Blessed be Yahweh, the God of Israel* was his word to Abigail (1 Samuel 25:32), the only earlier verse with the
+formula in the WLC files checked. The old man on his bed who blesses God for a son on the throne recalls Israel, who
+*bowed himself on the bed's head* after Joseph's oath and said *God has let me see your offspring also* (Genesis 47:31;
+48:11). The narrator does not show the scene; it is Jonathan's. See [[Adonijah Takes Hold of the Altar]]. Source: stored
+WEB 1 Kings 1:43–48; 1 Samuel 25:32; Genesis 47:31; 48:11. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1532,6 +1544,8 @@ The orders are carried out word for word (1:38–40). See [[Solomon Anointed at 
   will reign *in my place … today* — 1 Kings 1:11–31, [[Nathan and Bathsheba Before David]].
 - Orders Solomon put on *my own mule*, anointed at Gihon, and brought up to *sit on my throne*; *I have appointed him to be
   prince over Israel and over Judah* — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
+- Reported to have bowed on his bed and blessed Yahweh *who has given one to sit on my throne today, my eyes even seeing
+  it* — 1 Kings 1:47–48, [[Adonijah Takes Hold of the Altar]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1682,6 +1696,8 @@ The orders are carried out word for word (1:38–40). See [[Solomon Anointed at 
   of all adversity*; *I will most certainly do this today*.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40; *cause Solomon my son to ride on my own mule*; *he shall be king in my
   place*; *I have appointed him to be prince*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43, 47–48; in Jonathan's report; *the king bowed himself on the bed*; *Blessed be
+  Yahweh, the God of Israel*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

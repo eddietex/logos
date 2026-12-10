@@ -846,6 +846,19 @@ answered the curses at Ebal (Deuteronomy 27:15–26), seals the king's word with
 [[Solomon Anointed at Gihon]] and [[Nathan and Bathsheba Before David]]. Source: stored WEB 1 Kings 1:30–40; Deuteronomy
 27:15–26.
 
+### *Let king Solomon swear to me first* — 1 Kings 1:51–52
+
+The chapter that turned on an oath — Bathsheba's *Didn't you … swear?* and David's *As Yahweh lives* (1:13, 17, 29–30) —
+ends on an oath asked for and not given. Adonijah at the altar: *Let king Solomon swear to me first that he will not
+kill his servant with the sword* (1:51); *kayyôm*, *first*, occurs with *swear to me* only here and in Jacob's demand of
+Esau (Genesis 25:33). Solomon answers in the words of two earlier oaths, *not a hair of his shall fall to the earth* (1
+Samuel 14:45; 2 Samuel 14:11), but without their *As Yahweh lives*, and with a condition: *if wickedness is found in
+him, he shall die* (1:52). In the next chapter he swears — that Adonijah *shall be put to death today* (2:23–24, stored
+WEB; not yet ingested). See [[Adonijah Takes Hold of the Altar]],
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]], and
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]]. Source: stored WEB 1 Kings 1:13, 17,
+29–30, 51–52; 2:23–24; Genesis 25:33; 1 Samuel 14:45; 2 Samuel 14:11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1116,6 +1129,8 @@ answered the curses at Ebal (Deuteronomy 27:15–26), seals the king's word with
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:13, 17, 29–30; *Didn't you … swear to your servant?*; *As Yahweh lives, who has redeemed
   my soul*.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:35–36; the oath of 1:30 carried out; *Amen. May Yahweh … say so*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:51–52; *Let king Solomon swear to me first*; a condition instead of
+  an oath.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

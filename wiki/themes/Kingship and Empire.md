@@ -1278,6 +1278,17 @@ guard, and *all the people* add the cry and the joy (1:39–40). See [[Solomon A
 [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings
 1:32–40; 1 Samuel 9:16; 10:1; 13:14; 2 Samuel 5:2; 7:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Solomon sits on the throne of the kingdom* — 1 Kings 1:41–53
+
+The rival claim collapses in a verse. Adonijah *reigns* (*mālaḵ*) in the reports of 1:11 and 18; Jonathan's news is that
+*our lord king David has made Solomon king* (*himlîḵ*, 1:43) and *Solomon sits on the throne of the kingdom* (1:46). The
+court blesses the old king with a wish for the new one, *make his throne greater than your throne*, and the old king
+blesses Yahweh *who has given one to sit on my throne today* (1:47–48). Adonijah's guests scatter (1:49). The man who
+said *I will be king* (1:5) now says *king Solomon* and *his servant* (1:51), and *bowed down to king Solomon* (1:53).
+The new king's first exercise of power is a conditional sparing: *If he shows himself a worthy man … but if wickedness
+is found in him, he shall die* (1:52). See [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:5, 11, 18,
+41–53.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1590,6 +1601,8 @@ guard, and *all the people* add the cry and the joy (1:39–40). See [[Solomon A
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1–10; *I will be king*; chariots, horsemen, and fifty runners; the court divided.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:20, 30; *who will sit on the throne of my lord the king after him*; *in my place*.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:33–40; the king's mule, the horn of oil, *Long live king Solomon!*; *I have appointed him to be prince*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43–53; *has made Solomon king*; *sits on the throne of the kingdom*;
+  Adonijah bows to *king Solomon*.
 
 ## Related themes
 

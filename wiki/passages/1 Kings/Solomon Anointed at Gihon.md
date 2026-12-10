@@ -102,7 +102,7 @@ written text.
 *And make his throne greater than the throne of my lord king David* (*wîḡaddēl ʾeṯ-kisʾô mikkissēʾ ʾăḏōnî hammeleḵ
 dāwiḏ*). A wish that the son exceed the father, said in the father's hearing. David's own servants will say it to him at
 his bed, *May your God make the name of Solomon better than your name, and make his throne greater than your throne*, and
-he will bow (1:47, stored WEB; not yet ingested). In the WLC files checked *yəḡaddēl … kisʾô* occurs in those two verses
+he will bow (1:47; see [[Adonijah Takes Hold of the Altar]]). In the WLC files checked *yəḡaddēl … kisʾô* occurs in those two verses
 only.
 
 **At Gihon (1:38–40).** *So Zadok the priest, Nathan the prophet, Benaiah the son of Jehoiada, and the Cherethites and the
@@ -219,8 +219,9 @@ anoint (1:34), did anything at the spring but go down with the others (1:38).
 - [[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]]
 - [[I Will Be With You - The Promise of Presence]]
 - [[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]]
-- 1 Kings 1:41, 44–47, 52; 2:28; 8:57 *(not yet ingested; stored WEB)* — the sound heard at the feast; Jonathan's report;
-  *make his throne greater than your throne*; Solomon's first words; *Yahweh's Tent*; *as he was with our fathers*
+- [[Adonijah Takes Hold of the Altar]] (1 Kings 1:41, 44–47, 52) — the sound heard at the feast; Jonathan's report; *make his throne
+  greater than your throne*; Solomon's first words
+- 1 Kings 2:28; 8:57 *(not yet ingested; stored WEB)* — *Yahweh's Tent*; *as he was with our fathers*
 - 2 Kings 9:1–3, 13; Esther 6:8–11; Jeremiah 28:6; 1 Chronicles 16:39; 29:22; 2 Chronicles 1:3; 32:30; 33:14 *(not yet
   ingested; WEB checked)*
 

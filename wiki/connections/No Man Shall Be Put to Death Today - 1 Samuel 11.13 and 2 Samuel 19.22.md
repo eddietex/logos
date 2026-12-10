@@ -42,7 +42,8 @@ deathbed he reminds Solomon of the oath and tells him *don't hold him guiltless*
 kind of refusal for Abiathar, *you are worthy of death* (*ʾîš māweṯ*), *But I will not at this time* (*bayyôm hazzeh*,
 *on this day*) *put you to death* (1 Kings 2:26, WLC); *at this time* and *today* are the same Hebrew. And to Adonijah he
 makes it conditional: *If he shows himself a worthy man, not a hair of his shall fall to the earth; but if wickedness is
-found in him, he shall die* (1 Kings 1:52). Shimei's sparing under David lasts only for David's *today*. See
+found in him, he shall die* (1 Kings 1:52; see
+[[Adonijah Takes Hold of the Altar]]). Shimei's sparing under David lasts only for David's *today*. See
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]].
 
 ## Significance

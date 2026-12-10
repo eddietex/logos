@@ -162,6 +162,8 @@ from a danger the owner knew about (21:33–36).
 - [[The Lamp of the Commandment]] — Proverbs 6:35; *kōp̄er*, the ransom of 21:30, offered for
   adultery and refused:
   [[No Ransom for the Adulterer - Proverbs 6.29-35, Leviticus 20.10, and Deuteronomy 22.22]].
+- [[Adonijah Takes Hold of the Altar]] (1 Kings 1:50–53) — Adonijah holds the horns of the altar; see
+  [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]
 
 ## Notes
 

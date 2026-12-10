@@ -321,6 +321,22 @@ WEB checked). See [[Solomon Anointed at Gihon]],
 [[The Signet Ring and the Second Chariot - Joseph, Mordecai, and Daniel]]. Source: stored WEB 1 Kings 1:5, 32–40, 52;
 1 Samuel 9:16; 13:14; 16:13; 2 Samuel 5:2; 7:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *If he shows himself a worthy man* — 1 Kings 1:41–53
+
+The news reaches Adonijah's feast in Jonathan's words: David *has made Solomon king*, and *Solomon sits on the throne of
+the kingdom* (1:43, 46). The king's servants wish that God *make the name of Solomon better than your name, and make his
+throne greater than your throne* (1:47), and David blesses Yahweh *who has given one to sit on my throne today* (1:48) —
+all of it in Jonathan's report. Then Solomon is told that Adonijah fears *king Solomon* and is hanging onto the horns of
+the altar, asking *Let king Solomon swear to me first* (1:51), and he speaks for the first time in the book: *If he
+shows himself a worthy man, not a hair of his shall fall to the earth; but if wickedness is found in him, he shall die*
+(1:52). He swears no oath and names no God; the words that were sworn *As Yahweh lives* for Jonathan and for the widow's
+son (1 Samuel 14:45; 2 Samuel 14:11) are here a condition. *King Solomon sent* — his first act — and Adonijah is brought
+down from the altar, *bowed down to king Solomon*, and is told *Go to your house* (1:53). The narrator calls him *king
+Solomon* from 1:51 on. See [[Adonijah Takes Hold of the Altar]],
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]], and
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]. Source: stored WEB 1 Kings 1:41–53; 1 Samuel 14:45; 2 Samuel
+14:11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -333,6 +349,8 @@ WEB checked). See [[Solomon Anointed at Gihon]],
   [[Nathan and Bathsheba Before David]]
 - 1 Kings 1:32–40 — made to ride on David's mule, anointed at Gihon by Zadok with the horn of oil; *Long live king
   Solomon!* [[Solomon Anointed at Gihon]]
+- 1 Kings 1:41–53 — *sits on the throne of the kingdom*; his first words, *If he shows himself a worthy man …*; Adonijah
+  brought down from the altar and sent home. [[Adonijah Takes Hold of the Altar]]
 - Song of Solomon 1:1 — named in the heading; literary attribution, not a dated event. [[Love Better Than Wine]]
 - Song of Solomon 1:5 — *"Solomon's curtains"* as a comparison for the woman's beauty. [[Dark and Lovely]]
 - Song of Solomon 3:6–11 — his carriage of Lebanon wood comes up with sixty mighty men; crowned by his
@@ -412,6 +430,8 @@ WEB checked). See [[Solomon Anointed at Gihon]],
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40; *cause Solomon my son to ride on my own mule*; anointed with the horn of
   oil; *Long live king Solomon!*; silent.
 - [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43–53; *Solomon sits on the throne of the kingdom*; *If he shows
+  himself a worthy man*; *Go to your house*.
 
 ## Related people
 

@@ -62,13 +62,34 @@ king must answer, and the king answers it with an oath for Solomon (1:30). See [
 [[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]]. Source: stored WEB 1 Kings 1:11–31; 2 Samuel
 15:10.
 
+### *He hung onto the horns of the altar* — 1 Kings 1:41–53
+
+The feast is over when the sound comes: *Adonijah and all the guests who were with him heard it as they had finished
+eating* (1:41). He greets the runner, *Come in; for you are a worthy man, and bring good news* (1:42), and is answered
+*Most certainly our lord king David has made Solomon king* (1:43) — *himlîḵ*, the king's act, against the *Adonijah
+reigns* (*mālaḵ*) of the reports (1:11, 18). His guests *were afraid, and rose up, and each man went his way* (1:49).
+*Adonijah was afraid because of Solomon; and he arose, and went, and hung onto the horns of the altar* (1:50), and asks
+through others, *Let king Solomon swear to me first that he will not kill his servant with the sword* (1:51): the man
+who said *I will be king* (1:5) calls his brother *king Solomon* and himself *his servant*. In the WLC files checked
+*swear to me kayyôm* occurs only here and in Jacob's demand of Esau (Genesis 25:33) — the elder brother then swore away
+the birthright; here the elder asks the oath and does not get it. Solomon answers with a condition, *If he shows himself
+a worthy man, not a hair of his shall fall to the earth; but if wickedness is found in him, he shall die* (1:52);
+Adonijah is brought down, bows to Solomon, and is told *Go to your house* (1:53). He says nothing to Solomon himself.
+Joab will take hold of the horns in the same words (2:28, stored WEB; not yet ingested). See
+[[Adonijah Takes Hold of the Altar]],
+[[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]],
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]], [[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]],
+and [[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]]. Source: stored WEB 1 Kings 1:5, 11,
+18, 41–53; 2:28; Genesis 25:33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Born at Hebron, David's fourth son, of Haggith — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
 - *Exalted himself, saying, "I will be king"*; the outfit, the faction, the sacrifice, and the guest list — 1 Kings
   1:5–10, [[Adonijah Exalts Himself]].
 - Reported to the king by Bathsheba and Nathan: *Adonijah reigns*; *Long live king Adonijah!* — 1 Kings 1:11–31,
   [[Nathan and Bathsheba Before David]].
-- Set aside for Solomon; takes hold of the horns of the altar — 1 Kings 1:32–53 *(not yet ingested)*.
+- Hears at his feast that Solomon has been made king; his guests scatter; holds the horns of the altar, asks for an
+  oath, is spared on a condition, and sent home — 1 Kings 1:41–53, [[Adonijah Takes Hold of the Altar]].
 - Killed at Solomon's order — 1 Kings 2:13–25 *(not yet ingested)*.
 
 ## Appears in
@@ -76,6 +97,8 @@ king must answer, and the king answers it with an oath for Solomon (1:30). See [
 - [[Absalom's Conspiracy]] — 2 Samuel 15:1; not present; Absalom's outfit is the one Adonijah repeats (1 Kings 1:5).
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5–10; *exalted himself, saying, "I will be king"*; *born after Absalom*; the feast by the stone of Zoheleth.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11, 18–19, 24–25; *Adonijah the son of Haggith reigns*; *Long live king Adonijah!*
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41–53; *Come in; for you are a worthy man*; *hung onto the horns of
+  the altar*; *Let king Solomon swear to me first*; *Go to your house*.
 
 ## Related people
 - [[David]] — his father
@@ -86,6 +109,7 @@ king must answer, and the king answers it with an oath for Solomon (1:30). See [
 - [[Solomon]] — *his brother*, the one brother not called (1:10)
 - [[Abishag]] — whom he will ask for as wife (2:17)
 - [[Bathsheba]] and [[Nathan (prophet)]] — who report his feast to the king (1 Kings 1:11–27)
+- [[Jonathan (son of Abiathar)]] — who brings him the news (1 Kings 1:42–48)
 
 ## Themes associated
 - [[Kingship and Empire]]

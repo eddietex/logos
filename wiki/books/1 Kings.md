@@ -68,6 +68,24 @@ nothing, and Yahweh is named only in Benaiah's wish. See
 [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]] and
 [[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]].
 
+[[Adonijah Takes Hold of the Altar]] (1:41–53) carries the sound back to [[En Rogel]] as the feast ends. [[Joab]] hears
+the horn, *Why is this noise of the city being in an uproar?*, and [[Jonathan (son of Abiathar)]] — the runner who once
+waited at En Rogel for David (2 Samuel 17:17) — arrives to Adonijah's *Come in; for you are a worthy man, and bring good
+news*, the shape of David's words over Ahimaaz (2 Samuel 18:27). His answer begins *ʾăḇāl*, *Most certainly*: *our lord
+king David has made Solomon king* (1:42–43). He tells the anointing over, with Zadok and Nathan both anointing, and adds
+what the narrator never shows: *Solomon sits on the throne of the kingdom*; the servants' blessing at the king's bed,
+*make his throne greater than your throne*, and the king's bow; and David's *Blessed be Yahweh, the God of Israel, who
+has given one to sit on my throne today, my eyes even seeing it* (1:44–48). The guests *rose up, and each man went his
+way* (1:49). [[Adonijah]], *afraid because of Solomon*, *hung onto the horns of the altar* and asked *Let king Solomon
+swear to me first that he will not kill his servant with the sword* (1:50–51) — *swear to me kayyôm*, otherwise only
+Jacob's to Esau (Genesis 25:33). [[Solomon]]'s first words are a condition, not an oath: *If he shows himself a worthy
+man, not a hair of his shall fall to the earth; but if wickedness is found in him, he shall die*; Adonijah bows, and is
+told *Go to your house* (1:52–53). Yahweh is named only inside Jonathan's report. See
+[[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]],
+[[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]],
+[[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]], and
+[[Not One Hair Shall Fall - 1 Samuel 14.45, 2 Samuel 14.11, and 1 Kings 1.52]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -89,7 +107,7 @@ merge, or reorder them freely.
 - [x] [[Adonijah Exalts Himself]] — 1 Kings 1:1–10
 - [x] [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–31
 - [x] [[Solomon Anointed at Gihon]] — 1 Kings 1:32–40
-- [ ] Adonijah Takes Hold of the Altar — 1 Kings 1:41–53
+- [x] [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:41–53
 - [ ] David's Charge to Solomon — 1 Kings 2:1–12
 - [ ] The Death of Adonijah — 1 Kings 2:13–25
 - [ ] Abiathar Banished and Joab Killed — 1 Kings 2:26–35
@@ -143,17 +161,21 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 ## Key themes
 - [[Kingship and Empire]] — *I will be king* (1:5); a king who cannot keep warm, and a son who gives himself the king's
   outfit (1:1, 5)
-- [[Birthright and the Firstborn]] — *he was born after Absalom* (1:6): the eldest living son claims the throne
+- [[Birthright and the Firstborn]] — *he was born after Absalom* (1:6): the eldest living son claims the throne; *swear to
+  me first* (1:51), and the elder bows to the younger (1:53)
 - [[Pride and Self-Exaltation]] — *Adonijah the son of Haggith exalted himself* (1:5)
 - [[Sacrifice and Offering]] — *Adonijah killed sheep, cattle, and fatlings by the stone of Zoheleth* (1:9)
 - [[Brotherhood]] — *all his brothers, the king's sons* called, and *Solomon his brother* not (1:9–10)
 - [[Hospitality]] — who is called to the feast and who is not (1:9–10)
-- [[Life and Death]] — *old and advanced in years … he couldn't keep warm* (1:1)
-- [[Oaths and Vows]] — *Didn't you … swear?*; *As Yahweh lives, who has redeemed my soul* (1:13, 17, 29–30)
+- [[Life and Death]] — *old and advanced in years … he couldn't keep warm* (1:1); *not a hair of his shall fall … he
+  shall die* (1:52)
+- [[Oaths and Vows]] — *Didn't you … swear?*; *As Yahweh lives, who has redeemed my soul* (1:13, 17, 29–30); *Let king
+  Solomon swear to me first*, answered with a condition (1:51–52)
 - [[Mediation and Advocacy]] — Nathan and Bathsheba plead for Solomon before the king (1:11–27)
 - [[Redemption]] — *who has redeemed my soul out of all adversity* (1:29)
 - [[Priesthood]] — *Zadok the priest took the horn of oil from the Tent, and anointed Solomon* (1:39)
 - [[Joy and Enjoyment]] — *rejoiced with great joy, so that the earth shook with their sound* (1:40)
+- [[Blessing]] — the servants bless the king; *Blessed be Yahweh, the God of Israel* (1:47–48)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -171,8 +193,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Zadok (son of Ahitub)]] — takes the horn of oil from the Tent and anoints Solomon (1:39)
 - [[Benaiah (son of Jehoiada)]] — *Amen. May Yahweh … say so*; *even so may he be with Solomon* (1:36–37)
 - [[The Cherethites]] and [[The Pelethites]] — the escort to Gihon (1:38)
+- [[Adonijah]] — *hung onto the horns of the altar*; *Let king Solomon swear to me first*; sent home (1:50–53)
+- [[Jonathan (son of Abiathar)]] — brings the news to Adonijah's feast (1:42–48)
+- [[Joab]] — *Why is this noise of the city being in an uproar?* (1:41)
+- [[Solomon]] — his first words, *If he shows himself a worthy man …*; *Go to your house* (1:52–53)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
 - [[The Stone of Zoheleth]] and [[En Rogel]] — Adonijah's sacrifice and feast (1:9)
-- [[Gihon (spring)]] — Solomon anointed (1:33, 38)
+- [[Gihon (spring)]] — Solomon anointed (1:33, 38, 45)
+- [[En Rogel]] — the feast hears the horn, and scatters (1:41–49)

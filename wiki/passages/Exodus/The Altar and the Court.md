@@ -146,6 +146,8 @@ sacrificial ritual nor the priests' ordination is carried out here.
   [[That I May Dwell Among Them - Tabernacle, Temple, Flesh, and New Creation]].
 - Exodus 28:1–43 — [[The Priestly Garments]]: Aaron and his sons, assigned the lamp here, named
   and clothed for the priest's office.
+- [[Adonijah Takes Hold of the Altar]] (1 Kings 1:50) — *hung onto the horns of the altar*; see
+  [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]]
 
 ## Notes
 

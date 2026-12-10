@@ -3775,6 +3775,16 @@ say so. As Yahweh has been with my lord the king, even so may he be with Solomon
 [[Solomon Anointed at Gihon]] and [[I Will Be With You - The Promise of Presence]]. Source: stored WEB 1 Kings 1:32–40;
 1 Samuel 16:13; 18:14; 2 Samuel 5:10.
 
+### *Blessed be Yahweh, the God of Israel* — 1 Kings 1:47–48
+
+Yahweh neither speaks nor acts in the scene, and is named only inside Jonathan's report: the servants' wish, *May your
+God make the name of Solomon better than your name* (1:47), and the king's blessing, *Blessed be Yahweh, the God of
+Israel, who has given one to sit on my throne today, my eyes even seeing it* (1:48). David credits Yahweh with the gift
+of the successor; the narrator of this chapter has not said that Yahweh chose Solomon, and does not say so here (the
+earlier narrator's note is *Yahweh loved him*, 2 Samuel 12:24). The formula is David's
+word to Abigail, *who sent you today to meet me* (1 Samuel 25:32). Solomon's answer to Adonijah names no God (1:52). See
+[[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings 1:47–48, 52; 1 Samuel 25:32.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5070,6 +5080,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   soul out of all adversity*; *by Yahweh, the God of Israel*.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:36–37; named only in Benaiah's wish, *May Yahweh, the God of my lord the king, say
   so*; *even so may he be with Solomon*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:47–48; named only in Jonathan's report; *Blessed be Yahweh, the God of Israel, who has
+  given one to sit on my throne today*.
 
 ## Related people
 

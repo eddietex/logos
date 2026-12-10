@@ -94,6 +94,14 @@ when Abiathar went to Adonijah (1:7–8) anoints David's choice. See [[Solomon A
 [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]. Source: stored WEB 1 Kings 1:7–8,
 32–39, 45; 1 Samuel 10:1; 16:13. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Zadok the priest and Nathan the prophet have anointed him* — 1 Kings 1:44–45
+
+In Jonathan's report to Adonijah's feast Zadok is named first, as in the king's order: *The king has sent with him Zadok
+the priest, Nathan the prophet …*; *Zadok the priest and Nathan the prophet have anointed him king in Gihon* (1:44–45),
+with a plural verb. The narrator had Zadok alone take the oil and anoint (1:39). The report of the priest's act comes to
+the other priest's party by the other priest's son. See [[Adonijah Takes Hold of the Altar]]. Source: stored WEB 1 Kings
+1:39, 42–45.
+
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
@@ -106,6 +114,7 @@ when Abiathar went to Adonijah (1:7–8) anoints David's choice. See [[Solomon A
 - *Not with Adonijah*, while Abiathar follows him — 1 Kings 1:8, [[Adonijah Exalts Himself]]
 - Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
 - Takes the horn of oil from the Tent and anoints Solomon at Gihon — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
+- Reported by Jonathan as anointing Solomon with Nathan — 1 Kings 1:44–45, [[Adonijah Takes Hold of the Altar]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8; *Zadok the priest … were not with Adonijah*.
@@ -117,6 +126,7 @@ when Abiathar went to Adonijah (1:7–8) anoints David's choice. See [[Solomon A
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Zadok the son of Ahitub … were priests*; first named.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:26; *Zadok the priest*, not called.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 34, 38–39; *Zadok the priest took the horn of oil from the Tent, and anointed Solomon*.
+- [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44–45; in Jonathan's report; *have anointed him king in Gihon*.
 
 ## Related people
 - [[Ahimaaz (son of Zadok)]] — his son (15:27, 36)
