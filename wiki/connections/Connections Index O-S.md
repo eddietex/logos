@@ -11,6 +11,7 @@ Connection pages filed under O–S, ignoring a leading *A*, *An*, or *The*. Part
 
 | Title | Type | Passages involved |
 |---|---|---|
+| [[The Oath of Yahweh - Exodus 22.11, 2 Samuel 21.7, and 1 Kings 2.43]] | verbal-parallel | [[Laws of Property and Restitution]] (Exodus 22:10–11) · [[The Gibeonites Avenged]] (2 Samuel 21:7) · [[The Death of Shimei]] (1 Kings 2:42–43) · [[The King and the Limits of Power]] (Ecclesiastes 8:2) |
 | [[Offerings According to Means - Leviticus 5 and 12]] | comparison | [[Confession and Offerings According to Means]] · [[Purification After Childbirth]]  · [[The Cleansing of the Leper]] (Leviticus 14:21–32) |
 | [[Og’s Defeat - Numbers 21 and Deuteronomy 3]] | parallel | [[Sihon and Og]] — Numbers 21:33–35 · [[The Defeat of Og Recounted]] — Deuteronomy 3:1–11 · [[The Kings Struck Down]] (Joshua 12:4–5) |
 | [[Old and Advanced in Years - Abraham, Joshua, and David]] | verbal-parallel | [[The Three Visitors and Abraham's Intercession]] (Genesis 18:11) · [[A Wife for Isaac]] (Genesis 24:1) · [[The Land That Remains]] (Joshua 13:1) · [[Joshua's Farewell to the Leaders]] (Joshua 23:1–2) · [[Adonijah Exalts Himself]] (1 Kings 1:1) · [[David's Charge to Solomon]] (1 Kings 2:1–2) |

@@ -728,6 +728,16 @@ patriarchs' blessings turned toward succession; compare
 [[God Make You as Ephraim and as Manasseh - The Blessing Formula]]. See [[Adonijah Takes Hold of the Altar]]. Source:
 stored WEB 1 Kings 1:47–48; 8:15; 1 Samuel 25:32. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *But king Solomon will be blessed* — 1 Kings 2:45
+
+Solomon's last words to Shimei are a blessing on himself and his father's throne: *But king Solomon will be blessed, and
+David's throne will be established before Yahweh forever* (2:45). *Bārûḵ* is set against Shimei's *grievous curse* (2:8),
+as *curse* and *bless* stand together in Yahweh's word to Abram, *I will bless those who bless you, and I will curse him
+who treates you with contempt* (Genesis 12:3, stored WEB spelling). The second half is Nathan's promise, *Your throne will
+be established forever* (2 Samuel 7:16), spoken back. See [[The Death of Shimei]] and
+[[Established King over Israel - Saul, David, and Solomon]]. Source: stored WEB Genesis 12:3; 2 Samuel 7:16; 1 Kings 2:8,
+45.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1071,6 +1081,7 @@ stored WEB 1 Kings 1:47–48; 8:15; 1 Samuel 25:32. Hebrew WLC (OpenScriptures m
 - [[David Anointed King over Judah]] — 2 Samuel 2:5; *Blessed are you by Yahweh*, to the men of Jabesh Gilead for burying Saul.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:47–48; the servants bless the king; *Blessed be Yahweh, the God of
   Israel*.
+- [[The Death of Shimei]] — 1 Kings 2:45; *But king Solomon will be blessed*.
 
 ## Related themes
 

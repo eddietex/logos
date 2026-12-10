@@ -880,6 +880,18 @@ will not deny you* (2:20). See [[The Death of Adonijah]],
 [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Kings 2:13–25; 1:29,
 51–52.
 
+### *Why then have you not kept the oath of Yahweh?* — 1 Kings 2:42–43
+
+Solomon's terms to Shimei are told without an oath (2:36–38); his verdict says there was one: *Didn't I adjure you by
+Yahweh, and warn you … Why then have you not kept the oath of Yahweh, and the commandment that I have instructed you
+with?* (2:42–43). *Hišbaʿtîḵā*, *I made you swear*, is the causative: the king imposes the oath. *Šəḇuʿaṯ YHWH* is in the
+WLC only here, in the deposit law, *the oath of Yahweh shall be between them both* (Exodus 22:11), and in David's sparing
+of Mephibosheth *because of Yahweh's oath that was between them* (2 Samuel 21:7). David's own oath to Shimei, *You will
+not die* (19:23), is not mentioned. Ecclesiastes gives the rule as counsel: *Keep the king's command! because of the oath
+to God* (8:2). See [[The Death of Shimei]], [[The Oath of Yahweh - Exodus 22.11, 2 Samuel 21.7, and 1 Kings 2.43]], and
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB Exodus 22:11; 2 Samuel 19:23;
+21:7; 1 Kings 2:36–43; Ecclesiastes 8:2.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1155,6 +1167,8 @@ will not deny you* (2:20). See [[The Death of Adonijah]],
 - [[David's Charge to Solomon]] — 1 Kings 2:8–9; *I swore to him by Yahweh, saying, "I will not put you to death with the sword"*.
 - [[The Death of Adonijah]] — 1 Kings 2:20, 23–24; *I will not deny you*; *God do so to me, and more also*; *as Yahweh
   lives, who has established me*.
+- [[The Death of Shimei]] — 1 Kings 2:42–43; *Didn't I adjure you by Yahweh*; *Why then have you not kept the oath of
+  Yahweh*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

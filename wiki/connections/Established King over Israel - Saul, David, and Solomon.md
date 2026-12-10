@@ -15,7 +15,7 @@ tags: [connection]
   and that he had exalted his kingdom for his people Israel's sake.* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12–16** (stored WEB) — *I will establish his kingdom … I will establish the throne of
   his kingdom forever … Your throne will be established forever.*
-- [[David's Charge to Solomon]] — **1 Kings 2:12** (stored WEB); **2:24** ([[The Death of Adonijah]]); **2:45–46** *(not yet ingested; stored WEB)* — *his kingdom was firmly established* … *Yahweh lives,
+- [[David's Charge to Solomon]] — **1 Kings 2:12** (stored WEB); **2:24** ([[The Death of Adonijah]]); **2:45–46** ([[The Death of Shimei]]) — *his kingdom was firmly established* … *Yahweh lives,
   who has established me* … *the throne of David shall be established before Yahweh forever* … *The kingdom was
   established in the hand of Solomon.*
 
@@ -78,3 +78,14 @@ your days are fulfilled, and you sleep with your fathers … I will establish hi
 above it is the only verse with *məʾōḏ*, *very*, and the only one where the narrator states the establishing with no
 speaker. See [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Samuel
 7:12; 1 Kings 2:10–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 2:45–46 now ingested
+
+[[The Death of Shimei]] ends with both remaining verses of the series. Solomon's last words to Shimei are a blessing,
+*David's throne will be established before Yahweh forever* (*wəḵissēʾ dāwiḏ yihyeh nāḵôn lip̄nê YHWH ʿaḏ-ʿôlām*, 2:45),
+Nathan's *Your throne will be established forever* (*kisʾăḵā yihyeh nāḵôn ʿaḏ-ʿôlām*, 2 Samuel 7:16) with *before
+Yahweh* added. The narrator then closes the chapter, *The kingdom was established in the hand of Solomon* (*wəhammamlāḵâ
+nāḵônâ bəyaḏ-šəlōmōh*, 2:46). With 2:12, *his kingdom was firmly established*, the verb frames the three deaths of
+2:13–46: established before them, established after. Only 2:46 says *in the hand of* (*bəyaḏ*). See
+[[Kingship and Empire]]. Source: stored WEB 2 Samuel 7:16; 1 Kings 2:12, 45–46. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.

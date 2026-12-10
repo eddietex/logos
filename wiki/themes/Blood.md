@@ -543,6 +543,16 @@ made for the land for the blood that is shed in it, but by the blood of him who 
 [[Abiathar Banished and Joab Killed]] and [[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]].
 Source: stored WEB Numbers 35:33; 1 Samuel 19:5; 25:31; 1 Kings 2:31–33.
 
+### *Your blood will be on your own head* — 1 Kings 2:37
+
+Solomon's terms to Shimei end *Your blood will be on your own head* (*dāməḵā yihyeh ḇərōʾšeḵā*, 2:37), the phrase the
+WLC has in four verses: Joshua 2:19 (*whoever goes out of the doors of your house … his blood will be on his head*);
+2 Samuel 1:16; here; and Ezekiel 33:4. Said before the act, it clears the king in advance: the death, if it comes, is
+Shimei's own doing. David's charge had asked that Shimei go down to Sheol *with blood* (2:9); the death itself (2:46)
+names no blood. See [[The Death of Shimei]] and
+[[His Blood on His Head - Joshua 2.19, 2 Samuel 1.16, 1 Kings 2.37, and Ezekiel 33.4]]. Source: stored WEB Joshua 2:19;
+2 Samuel 1:16; 1 Kings 2:9, 37, 46.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -665,6 +675,7 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
 - [[David's Charge to Solomon]] — 1 Kings 2:5, 9; *shed the blood of war in peace*; *down to Sheol with blood*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31–33; *the blood, which Joab shed without cause*; *their blood
   will return on the head of Joab*.
+- [[The Death of Shimei]] — 1 Kings 2:37; *Your blood will be on your own head*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

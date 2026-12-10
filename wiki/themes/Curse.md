@@ -457,6 +457,16 @@ refuses and swears Shimei his life (19:22–23). See [[Shimei and Mephibosheth M
 [[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]]. Source: stored WEB Exodus 22:28; 2 Samuel
 19:21–23.
 
+### *All the wickedness that you did to David my father* — 1 Kings 2:44–45
+
+Shimei's curse at Bahurim (2 Samuel 16:5–13) is answered at last. Solomon names it *all the wickedness that you did to
+David my father* (2:44), and sets a blessing against it: *But king Solomon will be blessed* (*wəhammeleḵ šəlōmōh bārûḵ*,
+2:45, in the WLC only here). David had hoped Yahweh would *repay me good for the cursing of me today* (16:12). The
+Preacher's *Don't curse the king, no, not in your thoughts* (Ecclesiastes 10:20) and *your own heart knows that you
+yourself have likewise cursed others* (7:22) touch the same case. See [[The Death of Shimei]] and
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB 2 Samuel 16:5–13; 1 Kings
+2:44–45; Ecclesiastes 7:21–22; 10:20.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
@@ -572,6 +582,8 @@ refuses and swears Shimei his life (19:22–23). See [[Shimei and Mephibosheth M
 - [[The Suspected Wife]] — Numbers 5:11–31; the curse written, washed, and drunk.
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:4–5; the hired curse turned into a blessing.
 - [[The Song of Deborah]] — Judges 5:23; Meroz cursed for not coming.
+- [[The Death of Shimei]] — 1 Kings 2:44–45; the curse named as *wickedness*, and answered with *king Solomon will be
+  blessed*.
 
 ## Related themes
 

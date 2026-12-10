@@ -52,9 +52,16 @@ good old age of Abraham: *wayyāmāṯ bəśêḇâ ṭôḇâ*, *He died at a g
 
 The phrase began as a father's grief and is used last as a king's sentence. Jacob's gray hairs did not go down in sorrow:
 Benjamin came back, and Joseph was alive. Joab's and Shimei's do go down, by Solomon's order, in 1 Kings 2:34 and 2:46
-(stored WEB; not yet ingested). See [[Sheol]], [[Life and Death]], [[Retribution]], [[Jacob]], [[Joab]], and
+([[Abiathar Banished and Joab Killed]] and [[The Death of Shimei]]). See [[Sheol]], [[Life and Death]], [[Retribution]], [[Jacob]], [[Joab]], and
 [[Shimei (son of Gera)]].
 
 Sources: stored WEB Genesis 15:15; 25:8; 42:38; 44:29, 31; Judges 8:32; 1 Kings 2:5–10, 34, 46. 1 Chronicles 29:26–28
 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39
 files, checked 2026-12-10; occurrence claims cover those files.
+
+### 1 Kings 2:34 and 2:46 now ingested
+
+Neither death uses the phrase. Joab is *killed* at the altar and *buried in his own house in the wilderness* (2:34,
+[[Abiathar Banished and Joab Killed]]); Shimei *died* at Benaiah's hand, with no burial told (2:46,
+[[The Death of Shimei]]). Neither verse mentions gray hair, age, or Sheol, so the charge of 2:6 and 2:9 is carried out
+in act and not in its words. The text gives no age for either man. Source: stored WEB 1 Kings 2:6, 9, 34, 46.

@@ -862,6 +862,16 @@ uses for Joab's crime, *pāḡaʿ bə-*, *fell on*, is the verb of his execution
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB Judges 9:57;
 1 Samuel 25:39; 2 Samuel 3:39; 1 Kings 2:31–34.
 
+### *Yahweh will return your wickedness on your own head* — 1 Kings 2:44
+
+Shimei had said it of David: *Yahweh has returned on you all the blood of Saul's house … you are caught by your own
+mischief* (2 Samuel 16:8). Solomon says it of Shimei: *You know in your heart all the wickedness that you did to David my
+father. Therefore Yahweh will return your wickedness on your own head* (2:44). The *rāʿâ* Shimei said David was caught in
+is named as his own and returned on him. The verdict comes after a second offence — the broken oath (2:42–43) — and the
+text gives both grounds without weighing them. See [[The Death of Shimei]] and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 16:8;
+1 Kings 2:42–44.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1224,6 +1234,7 @@ uses for Joab's crime, *pāḡaʿ bə-*, *fell on*, is the verb of his execution
 - [[David's Charge to Solomon]] — 1 Kings 2:5–9; Joab and Shimei handed to Solomon; *don't hold him guiltless*.
 - [[The Death of Adonijah]] — 1 Kings 2:23–25; *against his own life*; *he fell on him, so that he died*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31–34; *Yahweh will return his blood on his own head*.
+- [[The Death of Shimei]] — 1 Kings 2:44; *Yahweh will return your wickedness on your own head*.
 
 ## Related themes
 

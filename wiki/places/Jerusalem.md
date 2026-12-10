@@ -266,7 +266,18 @@ The city is spared at a Jebusite's threshing floor, where David builds an altar 
 Chronicles names that floor as the site of the temple (1 Chronicles 22:1; 2 Chronicles 3:1). See [[David's Census and the Threshing Floor]] and
 [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Build yourself a house in Jerusalem* — 1 Kings 2:36–41
+
+The city becomes a boundary. Solomon confines Shimei of Bahurim to it: *Build yourself a house in Jerusalem, and live
+there, and don't go anywhere else. For on the day you go out and pass over the brook Kidron, know for certain that you
+will surely die* (2:36–37). *Shimei lived in Jerusalem many days* (2:38), three years, until *Solomon was told that Shimei
+had gone from Jerusalem to Gath, and had come again* (2:41). The Kidron marks the city on the east; Gath is to the west,
+and the text does not say which side of the city Shimei left by. See [[The Death of Shimei]] and [[The Brook Kidron]].
+Source: stored WEB 1 Kings 2:36–41.
+
 ## Appears in
+- [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
+  days*; *gone from Jerusalem to Gath*.
 - [[David's Charge to Solomon]] — 1 Kings 2:11; *he reigned thirty-three years in Jerusalem*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:8, 16; where the count ends; the angel's hand stretched out toward it and stopped.
 - [[Sheba's Revolt]] — 2 Samuel 20:2–3, 7, 22; *from the Jordan even to Jerusalem*; *David came to his house at Jerusalem*;
@@ -364,3 +375,5 @@ Chronicles names that floor as the site of the temple (1 Chronicles 22:1; 2 Chro
   [[David Flees Jerusalem]]
 - David returns to his house and shuts up the ten concubines; the pursuit of Sheba goes out; Joab returns —
   2 Samuel 20:3, 7, 22, [[Sheba's Revolt]]
+- Shimei confined to the city on pain of death; he leaves for Gath and returns, and is killed — 1 Kings 2:36–46,
+  [[The Death of Shimei]]

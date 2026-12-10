@@ -118,7 +118,17 @@ the city where Joshua left *some* of the Anakim (Joshua 11:22). See [[The Philis
 [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Joshua 11:22; 1 Samuel 17:4;
 2 Samuel 21:19–22.
 
+### *Your slaves are in Gath* — 1 Kings 2:39–41
+
+Gath is still a king's city in Solomon's reign: *two of Shimei's slaves ran away to Achish, son of Maacah, king of Gath*
+(2:39). The city is named five times in three verses: the slaves are *in Gath*; Shimei *went to Gath to Achish*, *brought
+his slaves from Gath*; and *Solomon was told that Shimei had gone from Jerusalem to Gath* (2:39–41). As in 1 Samuel, it
+is the place a runaway from Israel goes. Whether its king is the Achish of David's day is not settled (see
+[[Achish (son of Maoch)]]). See [[The Death of Shimei]]. Source: stored WEB 1 Kings 2:39–41.
+
 ## Appears in
+- [[The Death of Shimei]] — 1 Kings 2:39–41; *Achish, son of Maacah, king of Gath*; Shimei's slaves run there, and he
+  goes and brings them back.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:19–22; *Goliath the Gittite*; war *again* at Gath; *born to the giant in Gath*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *six hundred men who came after him from Gath*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:10–11; Obed-Edom *the Gittite*, possibly of this city.
@@ -138,6 +148,7 @@ the city where Joshua left *some* of the Anakim (Joshua 11:22). See [[The Philis
 - [[Ekron]] — where the ark is sent next (5:10).
 - [[Gaza]] and [[Ashdod]] — the other two cities of the Anakim remnant.
 - [[Gob]] — where two of the four sons of the giant fell (2 Samuel 21:18–19)
+- [[Jerusalem]] — from which Shimei went to Gath, and to which he came back (1 Kings 2:41)
 
 ## Events here
 - The ark brought there; *a very great confusion* and tumors on small and great — 1 Samuel 5:8–9, [[The Ark Among the Philistines]]
@@ -155,4 +166,4 @@ the city where Joshua left *some* of the Anakim (Joshua 11:22). See [[The Philis
   this city)
 - Six hundred Gittites under Ittai march out with David from Jerusalem — 2 Samuel 15:18–22, [[David Flees Jerusalem]]
 - War at Gath; the six-fingered man killed by Jonathan son of Shimeah; four *born to the giant in Gath* — 2 Samuel 21:20–22, [[The Philistine Giants Fall]]
-
+- Two of Shimei's slaves run to Achish there; Shimei goes and brings them back — 1 Kings 2:39–41, [[The Death of Shimei]]

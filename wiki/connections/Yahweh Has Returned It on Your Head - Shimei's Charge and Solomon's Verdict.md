@@ -19,8 +19,8 @@ tags: [connection]
   bring his gray head down to Sheol with blood.* Stored WEB.
 - [[Abiathar Banished and Joab Killed]] — **1 Kings 2:32–33** — of Joab: *Yahweh will return his blood on his own head
   … So their blood will return on the head of Joab, and on the head of his offspring forever.* Stored WEB.
-- **1 Kings 2:44** *(not yet ingested; WEB checked)* — Solomon to Shimei: *You know in your heart all the wickedness that
-  you did to David my father. Therefore Yahweh will return your wickedness on your own head.*
+- [[The Death of Shimei]] — **1 Kings 2:44** — Solomon to Shimei: *You know in your heart all the wickedness that
+  you did to David my father. Therefore Yahweh will return your wickedness on your own head.* Stored WEB.
 
 ## Analysis
 
@@ -95,3 +95,18 @@ reason for it. The blood is not Joab's own but Abner's and Amasa's, *two men mor
 [[Guiltless of the Blood of Abner - 2 Samuel 3.28-29 and 1 Kings 2.5-6, 31-34]] and
 [[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]]. Source: stored WEB Judges 9:57;
 1 Samuel 25:39; 1 Kings 2:31–33, 44. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 2:36–46 now ingested
+
+[[The Death of Shimei]]. The formula comes at the end of the second of Solomon's two charges. The first is the broken
+oath, *Why then have you not kept the oath of Yahweh, and the commandment* (2:43); the second is the old offence, *You
+know in your heart all the wickedness that you did to David my father* (*kol-hārāʿâ ʾăšer yāḏaʿ ləḇāḇəḵā*, literally
+*all the evil that your heart knows*), and only then *Yahweh will return your wickedness on your own head* (2:44). The
+*rāʿâ* of Shimei's *you are caught by your own mischief* (*bərāʿāṯeḵā*, 2 Samuel 16:8) is the *rāʿâ* returned. Solomon
+follows it with the blessing David had hoped for in place of the curse, *But king Solomon will be blessed* (2:45; *Yahweh
+will repay me good for the cursing of me today*, 2 Samuel 16:12). As with Joab, the formula is spoken before the death
+it names; unlike Joab, Shimei had first been warned in the same terms, *Your blood will be on your own head* (2:37). The
+two readings of David's oath recorded above stand; Solomon does not mention it. See
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]] and
+[[His Blood on His Head - Joshua 2.19, 2 Samuel 1.16, 1 Kings 2.37, and Ezekiel 33.4]]. Source: stored WEB 2 Samuel
+16:8, 12; 1 Kings 2:36–46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

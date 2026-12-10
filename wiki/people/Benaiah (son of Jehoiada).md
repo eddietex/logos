@@ -118,6 +118,15 @@ him. See [[Abiathar Banished and Joab Killed]] and
 [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 2 Samuel 8:18;
 20:23; 23:23; 1 Kings 2:29–35; 4:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *He went out, and fell on him* — 1 Kings 2:46
+
+The third execution. *So the king commanded Benaiah the son of Jehoiada; and he went out, and fell on him, so that he
+died* (2:46) — *wayyēṣēʾ wayyip̄gaʿ-bô wayyāmōṯ*, the clause of Adonijah's death (2:25) with *he went out* before it,
+the verb of the terms Shimei broke, *on the day you go out* (2:37, 42). This time he does not speak or return for word;
+Shimei is not at an altar. Of the three men Solomon has killed, Benaiah killed all three. See [[The Death of Shimei]] and
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]. Source: stored WEB 1 Kings 2:25, 34,
+37, 42, 46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
@@ -131,6 +140,7 @@ him. See [[Abiathar Banished and Joab Killed]] and
 - Sent by Solomon against Adonijah; *he fell on him, so that he died* — 1 Kings 2:25, [[The Death of Adonijah]]
 - Sent against Joab at the altar; *Thus says the king, "Come out!"*; returns for word, then kills him; set over the
   army in his place — 1 Kings 2:29–35, [[Abiathar Banished and Joab Killed]]
+- Commanded against Shimei; *he went out, and fell on him, so that he died* — 1 Kings 2:46, [[The Death of Shimei]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
@@ -146,6 +156,7 @@ him. See [[Abiathar Banished and Joab Killed]] and
   he died*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:29–35; *Go, fall on him*; *Thus says the king, "Come out!"*;
   *fell on him, and killed him*; *in his place over the army*.
+- [[The Death of Shimei]] — 1 Kings 2:46; *he went out, and fell on him, so that he died*.
 
 ## Related people
 - [[The Cherethites]] and [[The Pelethites]] — the guard he commands
@@ -153,6 +164,7 @@ him. See [[Abiathar Banished and Joab Killed]] and
 - [[David]] — his king
 - [[Solomon]] — whom he serves
 - [[Adonijah]] — who does not call him (1 Kings 1:10)
+- [[Shimei (son of Gera)]] — the third man he kills at Solomon's command (1 Kings 2:46)
 - [[Zadok (son of Ahitub)]] and [[Nathan (prophet)]] — called with him (1 Kings 1:32)
 
 ## Themes associated

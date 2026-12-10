@@ -345,7 +345,8 @@ king who is weeping on the Mount of Olives has, by the time he reaches the top, 
 - [[David's Song of Deliverance]] (2 Samuel 22:20) — *He delivered me, because he delighted in me*
 - [[Barzillai and the Quarrel over the King]] (2 Samuel 19:35) — *a burden*; see
   [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]]
-- 1 Kings 2:37; 4:5; 12:20; 15:13 *(not yet ingested; WEB checked)* — Shimei and the Kidron; *the king's friend*;
+- [[The Death of Shimei]] (1 Kings 2:37) — Shimei and the Kidron
+- 1 Kings 4:5; 12:20; 15:13 *(not yet ingested; WEB checked)* — *the king's friend*;
   *followed the house of David*; Asa at the Kidron
 - 2 Kings 23:4, 6, 12 — Josiah at the Kidron *(WEB 23:6 checked)*
 - 1 Chronicles 27:33 *(WEB checked)* — *Hushai the Archite was the king's friend*

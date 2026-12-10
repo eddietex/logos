@@ -3808,6 +3808,17 @@ the narrator reads one of the acts as Yahweh's word kept. See [[Abiathar Banishe
 [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1 Samuel 2:27–36; 1 Kings
 2:26–35.
 
+### *The oath of Yahweh* — 1 Kings 2:36–46
+
+Yahweh does not speak. He is named four times in Solomon's words to Shimei: the oath Shimei was made to swear, *Didn't
+I adjure you by Yahweh* (2:42); *the oath of Yahweh* he did not keep (2:43, a phrase the WLC has otherwise only in Exodus
+22:10 and 2 Samuel 21:7); *Yahweh will return your wickedness on your own head* (2:44); and *David's throne will be
+established before Yahweh forever* (2:45). The warning *on the day you go out … you will surely die* (2:37) is in a form
+the WLC otherwise gives only to Yahweh God in the garden (Genesis 2:17). As in the two pericopes before, the king acts
+and gives his reasons in Yahweh's name, and the narrator adds no word of Yahweh's own. See [[The Death of Shimei]] and
+[[The Oath of Yahweh - Exodus 22.11, 2 Samuel 21.7, and 1 Kings 2.43]]. Source: stored WEB Genesis 2:17; Exodus 22:11;
+2 Samuel 21:7; 1 Kings 2:36–46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5113,6 +5124,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   lives, who has established me … and who has made me a house as he promised*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–33; *the Lord Yahweh's ark*; *that he might fulfill Yahweh's
   word*; *Yahweh's Tent*; *Yahweh will return his blood on his own head*; *peace forever from Yahweh*.
+- [[The Death of Shimei]] — 1 Kings 2:42–45; *I adjure you by Yahweh*; *the oath of Yahweh*; *Yahweh will return your
+  wickedness on your own head*; *before Yahweh forever*.
 
 ## Related people
 

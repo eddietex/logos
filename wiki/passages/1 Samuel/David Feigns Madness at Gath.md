@@ -211,6 +211,8 @@ because the stored books give only one other narrative use.
 - **Was the madness faith or fear?** The narrator gives only fear (21:12). The psalm headings give praise. The wiki
   records both and does not decide.
 - **One Achish or two?** Compare 27:2 (*son of Maoch*) with 1 Kings 2:39 (*son of Maacah*, recalled, not checked).
+  Since checked (WEB and WLC) and ingested as [[The Death of Shimei]]; the three readings are recorded there and on
+  [[Achish (son of Maoch)]].
 - **What *scribbled* was.** The Hebrew *wayṯāw* (*made marks*) against the Septuagint's reported *drummed* (recalled,
   not checked).
 

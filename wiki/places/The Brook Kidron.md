@@ -15,9 +15,7 @@ Kidron, and all the people passed over, toward the way of the wilderness* (15:23
 Mount of Olives (15:30) and the road to the wilderness. It is the first time the Kidron is named. Crossing it is the
 moment the king is out of his city. See [[David Flees Jerusalem]].
 
-**Later (not yet ingested).** In the WLC files checked the Kidron is next a boundary set on a man of Saul's house:
-Solomon tells Shimei, *on the day you go out and pass over the brook Kidron, know for certain that you will surely die*
-(1 Kings 2:37, WEB checked). It is a place for destroying idols: Asa burns his mother's Asherah image *at the brook
+**Later (not yet ingested).** It is a place for destroying idols: Asa burns his mother's Asherah image *at the brook
 Kidron* (1 Kings 15:13; 2 Chronicles 15:16), Hezekiah's priests carry the uncleanness of the temple out to it (2
 Chronicles 29:16; 30:14), and Josiah burns the Asherah *at the brook Kidron* and casts its dust on the common graves (2
 Kings 23:4, 6, 12; 23:6 WEB checked). Jeremiah includes *the fields to the brook Kidron* in the city that will be *holy
@@ -30,7 +28,18 @@ Source: stored WEB 2 Samuel 15:23, 30. WEB 1 Kings 2:37; 15:13; 2 Kings 23:6; Jo
 Samuel 15:23; 1 Kings 2:37; 15:13; 2 Kings 23:4, 6, 12; 2 Chronicles 15:16; 29:16; 30:14; Jeremiah 31:40 in the files
 checked.
 
+### *On the day you go out and pass over the brook Kidron* — 1 Kings 2:37
+
+The Kidron is next a boundary set on a man of Saul's house. Solomon tells Shimei, *For on the day you go out and pass over
+the brook Kidron, know for certain that you will surely die. Your blood will be on your own head* (1 Kings 2:37). *ʿĀḇar*,
+*pass over*, with the Kidron is in the WLC only here and at 2 Samuel 15:23: the line David crossed in flight, on the
+road where Shimei met him and cursed him (16:5), is the line Shimei may not cross. It lies between the city and Bahurim,
+his home. When Shimei goes and returns, it is to Gath, on the other side of the city; the text does not say he crossed
+the Kidron, and when Solomon repeats the terms he does not name it (2:42). See [[The Death of Shimei]]. Source: stored
+WEB 2 Samuel 15:23; 16:5; 1 Kings 2:36–42. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
+- [[The Death of Shimei]] — 1 Kings 2:37; *on the day you go out and pass over the brook Kidron … you will surely die*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:23; *the king also himself passed over the brook Kidron*.
 
 ## Related places
@@ -40,3 +49,4 @@ checked.
 
 ## Events here
 - David and the people cross it, weeping, toward the wilderness (15:23).
+- Set by Solomon as the line Shimei may not cross on pain of death (1 Kings 2:37).

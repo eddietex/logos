@@ -1701,6 +1701,16 @@ taśkîl*) is in the WLC only at Deuteronomy 29:9 (WLC 29:8), Joshua 1:7, and he
 on the sons' obedience (2:4). See [[David's Charge to Solomon]] and [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]].
 Source: stored WEB Deuteronomy 29:9; Joshua 1:7; 1 Kings 2:2–4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The commandment that I have instructed you with* — 1 Kings 2:43
+
+The king's command takes the Law's word. Solomon asks Shimei *Why then have you not kept the oath of Yahweh, and the
+commandment* (*hammiṣwâ*) *that I have instructed you with?* (2:43) — *šāmar*, *keep*, and *miṣwâ*, the words of David's
+charge to Solomon himself, *keep … his commandments* (2:3). The commandment is a single prohibition with its penalty set
+out in advance, *on the day you go out … you will surely die* (2:37), the form of the first prohibition in the garden
+(Genesis 2:17). See [[The Death of Shimei]] and
+[[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]]. Source: stored WEB Genesis 2:17; 1 Kings
+2:3, 36–46.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2084,6 +2094,8 @@ Source: stored WEB Deuteronomy 29:9; Joshua 1:7; 1 Kings 2:2–4. Hebrew WLC (Op
 - [[Samuel's Farewell Address]] — 1 Samuel 12:14–15, 23–24; the covenant's *if*, and Samuel as teacher.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13–14; *You have not kept the commandment of Yahweh*.
 - [[David's Charge to Solomon]] — 1 Kings 2:3–4; *keep the instruction of Yahweh … as written in the law of Moses, that you may prosper*.
+- [[The Death of Shimei]] — 1 Kings 2:37, 43; *on the day you go out … you will surely die*; *the commandment that I have
+  instructed you with*.
 
 ## Related themes
 

@@ -18,8 +18,8 @@ tags: [connection]
   that he died.* Stored WEB.
 - [[Abiathar Banished and Joab Killed]] — **1 Kings 2:29–34** — *Go, fall on him*; *Do as he has said, and fall on him,
   and bury him*; *Benaiah the son of Jehoiada went up and fell on him, and killed him.* Stored WEB.
-- **1 Kings 2:46** *(stored WEB; not yet ingested)* — Benaiah against Shimei: *he went out, and fell on him, so that he
-  died*.
+- [[The Death of Shimei]] — **1 Kings 2:46** — Benaiah against Shimei: *he went out, and fell on him, so that he died.*
+  Stored WEB.
 
 ## Analysis
 
@@ -49,8 +49,7 @@ at once either: he tells Joab to come out, hears *No; but I will die here*, and 
 **Ziklag and Jerusalem.** David's *Go near, and cut him down* (*gaš pəḡaʿ-bô*) was the sentence on a man who said he had
 killed the king; Solomon's three sentences fall on the man who would be king, the general who backed him, and the man
 who cursed the king. The Amalekite's sentence ended *Your blood be on your head* (2 Samuel 1:16); Solomon will say the
-same of Joab (1 Kings 2:32–33, [[Abiathar Banished and Joab Killed]]) and Shimei (2:37, 44, stored WEB; not yet
-ingested). See
+same of Joab (1 Kings 2:32–33, [[Abiathar Banished and Joab Killed]]) and Shimei (2:37, 44, [[The Death of Shimei]]). See
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]].
 
 ## Significance
@@ -75,3 +74,12 @@ killings, *he fell on two men more righteous and better than he*. The verb that 
 crime. See [[Hold of the Horns of the Altar - Exodus 21.14, 1 Kings 1.50, 2.28, and Amos 3.14]] and
 [[Blood Without Cause - 1 Samuel 19.5, 25.31, 1 Kings 2.31, and Proverbs 1.11]]. Source: stored WEB 1 Kings 2:25–34, 46.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+### 1 Kings 2:46 now ingested
+
+[[The Death of Shimei]]. *So the king commanded Benaiah the son of Jehoiada; and he went out, and fell on him, so that he
+died* (*wayyēṣēʾ wayyip̄gaʿ-bô wayyāmōṯ*). The command is not quoted, as it was for Joab (*Go, fall on him*, 2:29); the
+narrator gives *commanded* (*wayəṣaw*) alone. *He went out* is the verb of the terms Shimei broke, *on the day you go
+out* (2:37, 42). Benaiah does not speak or return for word, and there is no altar. With 2:25 this is the second
+*wayyip̄gaʿ-bô wayyāmōṯ*; the three executions of the chapter are complete, all by one man at one king's word. Source:
+stored WEB 1 Kings 2:25, 29, 37, 42, 46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

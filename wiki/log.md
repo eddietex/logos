@@ -33676,3 +33676,81 @@ Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Numbers, Deu
 15:11–12; 16:39; 24:3; 29:22; 2 Chronicles 1:3; 33:20; 36:21; 2 Kings 21:18; Ezra 8:21; Daniel 10:12; Isaiah 10:30 checked
 at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
 Next: [[1 Kings]], *The Death of Shimei* (2:36–46).
+
+## [2026-12-10] ingest | 1 Kings 2.36-46 — The Death of Shimei
+
+Unattended run (`/ingest auto`). [[1 Kings]] is the only `in-progress` book; its first unchecked box was *The Death of
+Shimei* (2:36–46). The pericope: *Build yourself a house in Jerusalem, and live there, and don't go anywhere else. For on
+the day you go out and pass over the brook Kidron, know for certain that you will surely die. Your blood will be on your
+own head*; *What you say is good*; three years later two slaves run *to Achish, son of Maacah, king of Gath*, and Shimei
+*saddled his donkey* and brought them back; *Didn't I adjure you by Yahweh … Why then have you not kept the oath of
+Yahweh, and the commandment*; *You know in your heart all the wickedness that you did to David my father. Therefore
+Yahweh will return your wickedness on your own head. But king Solomon will be blessed*; Benaiah *went out, and fell on
+him, so that he died*; *The kingdom was established in the hand of Solomon*. New passage [[The Death of Shimei]]; new
+connections [[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]],
+[[His Blood on His Head - Joshua 2.19, 2 Samuel 1.16, 1 Kings 2.37, and Ezekiel 33.4]],
+[[The Oath of Yahweh - Exodus 22.11, 2 Samuel 21.7, and 1 Kings 2.43]], and
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]] (all verbal parallels). Revised: book [[1 Kings]]
+(box checked; overview paragraph; key themes, people, and places); people [[Shimei (son of Gera)]] (the *Ahead* section
+replaced by a full section; timeline, appears-in, related people, themes), [[Achish (son of Maoch)]] (new section on
+1 Kings 2:39–40 and the identity question), [[Solomon]], [[David]], [[Benaiah (son of Jehoiada)]], and [[God]] (new
+sections); places [[Jerusalem]], [[The Brook Kidron]] (its *not yet ingested* sentence on 2:37 moved into a new section),
+and [[Gath]] (new sections); themes [[Oaths and Vows]], [[Law and Obedience]], [[Life and Death]], [[Blood]],
+[[Retribution]], [[Curse]], [[Blessing]], [[Slavery and Servitude]], and [[Kingship and Empire]] (new sections);
+connections [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]],
+[[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]],
+[[Established King over Israel - Saul, David, and Solomon]],
+[[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]], and
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]] (*not yet ingested* references replaced; new
+sections), [[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]],
+[[Where It Pleases Him Best - The Runaway Slave and the Place Yahweh Chooses]], and
+[[Let Him Curse - Shimei's Stones and the Reviled Who Did Not Revile]] (new sections); passages
+[[Abiathar Banished and Joab Killed]], [[David's Charge to Solomon]], [[The Death of Adonijah]], [[Ziba and Shimei]],
+[[David Flees Jerusalem]], [[David Among the Philistines at Ziklag]], and [[David Feigns Madness at Gath]]
+(forward references replaced). Indexes: [[books/index|Books]] (1 Kings 8 / 50), six people rows, three place rows (the
+Kidron's summary revised), nine theme rows, four new connection rows (one D–H, two I–N, one O–S) and eight revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 584 passages, 507 people, 668 places, 88 themes, 1176
+connections).
+
+Judgment calls: boundary 2:36–46 as planned — 2:46 closes chapter 2 and the succession with *The kingdom was established
+in the hand of Solomon*, and 3:1 turns to Pharaoh's daughter. Title as planned, checked against every passage title in the
+wiki, with no collision; Chronicles does not narrate Shimei. No new person, place, or theme pages: Shimei's two slaves are
+unnamed and *Maacah* appears only as Achish's patronymic (as with *Jehoiada* and *Jether* earlier). *Achish, son of
+Maacah* is kept on the existing [[Achish (son of Maoch)]] page, whose qualifier was chosen for this verse when the page
+was made; the three readings (same king, grandson, namesake) are written out there rather than resolved by a second page.
+Four connections made, each on a phrase the WLC confines to a handful of verses: *bəyôm … môṯ tāmûṯ* (three verses, with
+*daʿ kî-môṯ tāmûṯ* at Genesis 20:7); *dām* with *rōʾš* as *blood on the head* (four verses); *šəḇuʿaṯ YHWH* (three verses);
+and the shared vocabulary of 1 Kings 2:42–44 and Ecclesiastes 8:2–5 (oath with a divine name, *šāmar*, *miṣwâ*, *rāʿ*, and
+the heart as subject of *yāḏaʿ*, the last only in 1 Kings 2:44 and Ecclesiastes 7:22; 8:5). Folded into existing pages
+rather than made new: *ʿāḇar* with the Kidron (The Brook Kidron; Across the Brook Kidron), the runaway slaves (Where It
+Pleases Him Best), *wəhammeleḵ šəlōmōh bārûḵ* against the curse (Let Him Curse; Blessing; Curse). Recorded on the passage
+page only: *bənēh-ləḵā ḇayiṯ*, *ʾānâ wāʾānâ* with 2 Kings 5:25, *ṭôḇ haddāḇār* (seven verses, including the same WEB words
+at 1 Kings 18:24), *miqqēṣ šālōš šānîm*, *wayyaḥăḇōš ʾeṯ-ḥămōrô* with Genesis 22:3, *hišbaʿtîḵā … wāʾāʿiḏ bāḵ*, and
+*qll* with *brk* (Genesis 12:3; Psalm 109:28). The *Succession Narrative* label is given as a modern scholarly reading,
+recalled, not checked.
+
+Contradictions between pages: none found. Tensions in the text, recorded and left open: whether Shimei crossed the Kidron
+(Gath lies west; Solomon's restatement at 2:42 cites the general clause of 2:36 and drops the Kidron); the oath, not
+narrated at 2:36–38 and asserted at 2:42–43; whether the terms were a fair parole or a means to carry out David's *you
+will know what you ought to do to him* (2:9); how Shimei recovered the slaves from Achish; the identity of the two
+Achishes; David's oath at the Jordan (*You will not die*, 2 Samuel 19:23), which neither Solomon nor the narrator
+mentions. 2:46 has no burial, no *gray head*, and no *Sheol*, recorded against 2:9 on
+[[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]], whose Significance still called 2:34
+*not yet ingested* after the last run; corrected in this pass.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *bənēh-ləḵā ḇayiṯ* only 2:36; *ʾānâ wāʾānâ* 1 Kings 2:36, 42;
+2 Kings 5:25; *ʿāḇar* with *Qiḏrôn* 2 Samuel 15:23; 1 Kings 2:37; *môṯ tāmûṯ* 59 verses; *bəyôm … môṯ tāmûṯ* Genesis 2:17;
+1 Kings 2:37, 42; *daʿ / yāḏōaʿ tēḏaʿ kî môṯ tāmûṯ* Genesis 20:7; 1 Kings 2:37, 42; *lōʾ-môṯ təmuṯûn* only Genesis 3:4;
+*dām* with *rōʾš* Joshua 2:19; 2 Samuel 1:16; 1 Kings 2:37; Ezekiel 33:4; *ṭôḇ haddāḇār* Exodus 18:17; Deuteronomy 1:14;
+1 Samuel 26:16; 1 Kings 2:38, 42; 18:24; Nehemiah 5:9; *miqqēṣ šālōš šānîm* only 2:39; Achish only 1 Samuel 21; 27–29 and
+1 Kings 2:39–40; Maacah with Gath only 2:39; *wayyaḥăḇōš ʾeṯ-(ha)ḥămôr* Genesis 22:3; 2 Samuel 17:23; 1 Kings 2:40;
+*hišbîaʿ* with *hēʿîḏ* only 2:42; *šəḇuʿaṯ YHWH* Exodus 22:10; 2 Samuel 21:7; 1 Kings 2:43; *šəḇûʿâ* with *ʾĕlōhîm* Nehemiah
+10:30; Ecclesiastes 8:2; Daniel 9:11; heart as subject of *yāḏaʿ* 1 Kings 2:44; Ecclesiastes 7:22; 8:5; *qll* with *brk*
+Genesis 12:3; Psalms 37:22; 62:5; 109:28; Proverbs 30:11; *wəhammeleḵ šəlōmōh bārûḵ* only 2:45; *wayyip̄gaʿ-bô wayyāmōṯ*
+1 Kings 2:25, 46.
+
+Sources: 1 Kings 2:36–46 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10); WLC versification matches.
+Comparisons from stored WEB as cited on the pages (Genesis, Exodus, Deuteronomy, Joshua, 1 and 2 Samuel, 1 Kings,
+Ecclesiastes). 2 Kings 5:25; Ezekiel 33:2–6; Psalm 109:28; Genesis 43:3 checked at bible-api.com (`translation=web`),
+2026-12-10; not stored. Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
+Next: [[1 Kings]], *Solomon Asks for Wisdom* (3:1–15).

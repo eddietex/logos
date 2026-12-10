@@ -235,8 +235,8 @@ Adonijah only in the list of David's sons (1 Chronicles 3:2, WLC) and does not n
 - [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]]
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]]
 - [[Abiathar Banished and Joab Killed]] (1 Kings 2:26–35) — Abiathar and Joab; *wayyip̄gaʿ-bô* again
-- 1 Kings 2:36–46; 11:42; 12:15; 14:21; 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — Shimei, and *wayyip̄gaʿ-bô
-  wayyāmōṯ* again; *a thing brought about from Yahweh*; the king's mother as *queen*
+- [[The Death of Shimei]] (1 Kings 2:36–46) — Shimei, and *wayyip̄gaʿ-bô wayyāmōṯ* again
+- 1 Kings 11:42; 12:15; 14:21; 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — *a thing brought about from Yahweh*; the king's mother as *queen*
 - 1 Chronicles 3:2; 10:14; 12:23; 2 Chronicles 6:42; 2 Kings 6:31; 18:24; 24:15; Psalm 45:9; 110:1; 132:10; Esther 5:3;
   Mark 6:23 *(not yet ingested; WEB checked)*
 

@@ -1397,6 +1397,17 @@ David's *I and my kingdom are guiltless before Yahweh forever* (3:28) into *for 
 and for his throne, there will be peace forever from Yahweh* (2:33). See [[Abiathar Banished and Joab Killed]] and
 [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored WEB 2 Samuel 3:26, 28; 1 Kings 2:26–33.
 
+### *All the wickedness that you did to David my father* — 1 Kings 2:44–45
+
+Dead, and named in the last settlement twice. Solomon's second charge against Shimei is the curse at Bahurim, *all the
+wickedness that you did to David my father* (2:44), and the formula Shimei had turned on David, *Yahweh has returned on
+you* (2 Samuel 16:8), is turned back: *Yahweh will return your wickedness on your own head*. David had said on the road,
+*It may be that Yahweh will … repay me good for the cursing of me today* (16:12); his son answers the curse with a
+blessing, *king Solomon will be blessed, and David's throne will be established before Yahweh forever* (2:45), Nathan's
+promise (2 Samuel 7:16) said back. David's oath at the Jordan, *You will not die* (19:23), is not mentioned. See
+[[The Death of Shimei]] and [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored
+WEB 2 Samuel 7:16; 16:8, 12; 19:23; 1 Kings 2:44–45.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1738,6 +1749,8 @@ and for his throne, there will be peace forever from Yahweh* (2:33). See [[Abiat
 - [[The Death of Adonijah]] — 1 Kings 2:24; dead; *my father David's throne*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26, 31–33; dead; *afflicted in all in which my father was
   afflicted*; *my father David didn't know it*; *peace forever*.
+- [[The Death of Shimei]] — 1 Kings 2:44–45; dead; *all the wickedness that you did to David my father*; *David's throne
+  will be established before Yahweh forever*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -55,7 +55,7 @@ death today in Israel?* (2 Samuel 19:22, WLC 19:23), and in Solomon's oath over 
 to death today* (*kî hayyôm yûmaṯ ʾăḏōnîyāhû*, 1 Kings 2:24). The father used it to refuse a death on the day his
 kingdom was restored; the son uses it to order one in the first days of his. The day of 1 Samuel 11:13 and 2 Samuel
 19:22 was a day of deliverance that no one should die on; Solomon's *today* is the day of the sentence. Shimei, spared
-by David's question, is the next to fall to Solomon's (1 Kings 2:36–46, stored WEB; not yet ingested). See
+by David's question, is the next to fall to Solomon's ([[The Death of Shimei]], 1 Kings 2:36–46). See
 [[The Death of Adonijah]]. Source: stored WEB 2 Samuel 19:22; 1 Kings 2:24, 36–46. Hebrew WLC, 2026-12-10.
 
 ## Significance
@@ -78,3 +78,12 @@ to death*, of Abiathar (2:26). The reprieve is for *this day* only, and it carri
 death*; see [[A Man of Death - 1 Samuel 20.31, 26.16, 2 Samuel 12.5, 19.28, and 1 Kings 2.26]]. Abiathar is not put to
 death later in the text; Kings does not mention him after 4:4. Source: stored WEB 1 Kings 2:24–27; 4:4. Hebrew WLC,
 2026-12-10.
+
+### 1 Kings 2:36–46 now ingested
+
+[[The Death of Shimei]]. The man David's question spared on the day of his return dies under David's son, but not
+*today*: Solomon sets terms and waits three years. The sentence is not *hayyôm yûmaṯ* but *on the day you go out …
+you will surely die* (*bəyôm ṣēʾṯəḵā … môṯ tāmûṯ*, 2:37, 42). David's oath at the Jordan, *You will not die* (2 Samuel
+19:23), is not mentioned by Solomon or the narrator. See
+[[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]]. Source: stored WEB 2 Samuel 19:22–23;
+1 Kings 2:36–46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

@@ -76,3 +76,13 @@ he is buried with his father. Psalm 55:12–14, *it was you, a man like me, my c
 in God's house with company* (WEB checked), is often read of him (recalled, not checked); it names no one. Source: stored
 WEB 2 Samuel 15:12; 17:23. WEB Psalms 41:9; 55:12–14; Matthew 27:5; 1 Chronicles 27:33 checked at bible-api.com, 2026-12-09.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 2:37 — the line Shimei may not cross
+
+Between Samuel and John the Kidron is named next as a boundary: Solomon tells Shimei, *on the day you go out and pass over
+the brook Kidron, know for certain that you will surely die* (1 Kings 2:37). *ʿĀḇar* with the Kidron is in the WLC only
+there and at 2 Samuel 15:23. The crossing David made in flight, on the road where Shimei met him with curses (16:5–13),
+becomes the crossing forbidden to Shimei. The Significance above says the Kidron is named once in Samuel and once in
+the Gospels; that stands for the flight-and-betrayal pattern, which 1 Kings 2:37 does not share. See
+[[The Death of Shimei]] and [[The Brook Kidron]]. Source: stored WEB 2 Samuel 15:23; 16:5–13; 1 Kings 2:37. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

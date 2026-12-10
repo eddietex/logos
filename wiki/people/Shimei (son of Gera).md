@@ -94,13 +94,38 @@ blood* answers the *man of blood* Shimei called David (16:7–8). See [[David's 
 [[Gray Hairs Down to Sheol - Genesis 42.38, 44.29-31, and 1 Kings 2.6, 9]]. Source: stored WEB 1 Kings 2:8–9; 2 Samuel
 16:7–8; 19:23; Exodus 20:7; Job 6:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
-### Ahead (not yet ingested)
+### *Why then have you not kept the oath of Yahweh?* — 1 Kings 2:36–46
 
-Solomon confines him to Jerusalem on pain of death if he crosses [[The Brook Kidron]] (2:36–37); he goes to Gath after
-two runaway slaves, and Solomon has him killed: *Yahweh will return your wickedness on your own head* (2:39–46), the
-shape of his own curse on David, *Yahweh has returned on you … you are caught by your own mischief*. See
-[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: WEB 1 Kings 2:36–46 checked at
-bible-api.com (`translation=web`), 2026-12-09.
+Solomon sends for him and sets the terms: *Build yourself a house in Jerusalem, and live there, and don't go anywhere
+else. For on the day you go out and pass over the brook Kidron, know for certain that you will surely die. Your blood will
+be on your own head* (2:36–37). The Kidron is the wadi David crossed on the day Shimei met him beyond it and cursed him
+(2 Samuel 15:23; 16:5); *ʿāḇar* with the Kidron is in the WLC only in those two verses. Shimei answers as a servant, *What
+you say is good. As my lord the king has said, so will your servant do*, and *lived in Jerusalem many days* (2:38).
+
+*At the end of three years* two of his slaves run away *to Achish, son of Maacah, king of Gath*; *Shimei arose, saddled his
+donkey, and went to Gath to Achish, to seek his slaves*, and *brought his slaves from Gath* (2:39–40). He comes back. Gath is
+west of the city and the Kidron east, and the text does not say he crossed it; Solomon, restating the terms, cites the
+wider clause, *on the day you go out, and walk anywhere else* (2:42). **Two readings, recorded** on
+[[The Death of Shimei]]: that any going out broke the terms, or that Solomon cites the wider clause because the narrower
+was not crossed.
+
+Solomon charges him twice. First with the oath, which 2:36–38 did not narrate: *Didn't I adjure you by Yahweh, and warn
+you … Why then have you not kept the oath of Yahweh, and the commandment that I have instructed you with?* (2:42–43).
+Then with the curse: *You know in your heart all the wickedness that you did to David my father. Therefore Yahweh will
+return your wickedness on your own head* (2:44), the formula he had used of David, *Yahweh has returned on you … you are
+caught by your own mischief* (2 Samuel 16:8). *But king Solomon will be blessed* (2:45) answers the *grievous curse*
+(2:8). Shimei is given no reply. *Benaiah … went out, and fell on him, so that he died* (2:46). No burial is told, and the
+*gray head* and *Sheol* of David's charge (2:9) are not mentioned.
+
+Of the three men Solomon has killed, he is the one given terms first and the one killed for a broken oath. Whether the
+terms were a fair parole or a means to carry out *you will know what you ought to do to him* (2:9) is not said; both
+readings are recorded on the passage page. See
+[[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]],
+[[His Blood on His Head - Joshua 2.19, 2 Samuel 1.16, 1 Kings 2.37, and Ezekiel 33.4]],
+[[The Oath of Yahweh - Exodus 22.11, 2 Samuel 21.7, and 1 Kings 2.43]],
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]], and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 1 Kings 2:8–9,
+36–46; 2 Samuel 15:23; 16:5–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 - Comes out of Bahurim cursing David, throws stones and dust; calls him *man of blood*; spared at David's word —
@@ -108,9 +133,12 @@ bible-api.com (`translation=web`), 2026-12-09.
 - Comes down to the Jordan with a thousand Benjamites, *the first of all the house of Joseph*; confesses, *I have
   sinned*; Abishai refused again; sworn safe, *You will not die* — 2 Samuel 19:16–23, [[Shimei and Mephibosheth Meet the King]].
 - Named in David's charge to Solomon: *don't hold him guiltless* — 1 Kings 2:8–9, [[David's Charge to Solomon]].
-- *(Not yet ingested.)* Confined to Jerusalem; killed after going to Gath — 1 Kings 2:36–46.
+- Confined to Jerusalem on pain of death; three years later goes to Gath after two runaway slaves and brings them back;
+  charged with the broken oath and the old curse, and killed by Benaiah — 1 Kings 2:36–46, [[The Death of Shimei]].
 
 ## Appears in
+- [[The Death of Shimei]] — 1 Kings 2:36–46; *What you say is good*; goes to Gath for his slaves; *Why then have you not
+  kept the oath of Yahweh*; *Yahweh will return your wickedness on your own head*; killed.
 - [[David's Charge to Solomon]] — 1 Kings 2:8–9; not present; *Shimei the son of Gera, the Benjamite, of Bahurim*;
   *don't hold him guiltless*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:16–23; *Don't let my lord impute iniquity to me*; *I have sinned*; *the first of all the
@@ -126,7 +154,9 @@ bible-api.com (`translation=web`), 2026-12-09.
 - [[Absalom]] — to whom he says Yahweh has given the kingdom (16:8)
 - [[Benjamin]] — *this Benjamite* (16:11)
 - [[Ehud]] — the other *son of Gera, the Benjamite* (Judges 3:15)
-- [[Solomon]] — who will have him killed (1 Kings 2:46)
+- [[Solomon]] — who confines him to Jerusalem and has him killed (1 Kings 2:36–46)
+- [[Benaiah (son of Jehoiada)]] — who kills him (1 Kings 2:46)
+- [[Achish (son of Maoch)]] — *Achish, son of Maacah, king of Gath*, to whom his slaves run (1 Kings 2:39–40)
 - [[Shimei (with Rei)]] — the Shimei *not with Adonijah* (1 Kings 1:8); not identified with this man by the text
 
 ## Themes associated
@@ -137,3 +167,5 @@ bible-api.com (`translation=web`), 2026-12-09.
 - [[Retribution]]
 - [[Vengeance]]
 - [[Kingship and Empire]]
+- [[Oaths and Vows]]
+- [[Slavery and Servitude]]

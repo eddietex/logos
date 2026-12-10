@@ -283,7 +283,7 @@ Manassite warriors defected to David at Ziklag during this exile, a detail 1 Sam
   [[Jonathan Strengthens David at Horesh]]
 - 1 Samuel 29:1–11 — the Philistine princes reject Achish's trust and send David back from Aphek —
   [[The Philistines Send David Away]]
-- 1 Kings 2:39–40 — *Achish, son of Maacah, king of Gath* in Solomon's reign (WEB and WLC checked; not yet ingested)
+- [[The Death of Shimei]] (1 Kings 2:39–40) — *Achish, son of Maacah, king of Gath* in Solomon's reign
 - 1 Chronicles 2:9, 25–42 — genealogy of Jerahmeel son of Hezron (WEB checked; not yet ingested)
 - 1 Chronicles 12:1–2, 19–20 — Benjamite and Manassite warriors joining David at Ziklag (WEB checked; not yet ingested)
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:11) — *the number of the days* David was king in Hebron —

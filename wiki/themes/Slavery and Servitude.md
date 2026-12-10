@@ -603,6 +603,17 @@ Under Rehoboam the officer of the *mas* is the man Israel stones (1 Kings 12:18,
 [[Adoram (over the forced labor)]], and [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source:
 stored WEB Joshua 16:10; Judges 1:28–35; 2 Samuel 20:24. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Two of Shimei's slaves ran away* — 1 Kings 2:38–40
+
+Shimei calls himself the king's *servant* (*ʿaḇdəḵā*, 2:38) and has slaves of his own (*ʿăḇāḏîm*, 2:39). Two of them run
+away to *Achish, son of Maacah, king of Gath*, and he goes after them *to seek his slaves* and brings them back (2:39–40).
+The runaways take David's road to a Philistine king (1 Samuel 21:10; 27:2), and Nabal's sneer, *many servants who break
+away from their masters* (25:10), had been said of David. Deuteronomy forbade Israel to hand back *a servant who has
+escaped from his master to you* (23:15); here an Israelite master fetches his slaves from a foreign city, and the text
+does not say how they were given up. The errand that recovers the slaves costs the master his life. See
+[[The Death of Shimei]] and [[Where It Pleases Him Best - The Runaway Slave and the Place Yahweh Chooses]]. Source:
+stored WEB Deuteronomy 23:15–16; 1 Samuel 21:10; 25:10; 27:2; 1 Kings 2:38–40.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -923,6 +934,7 @@ stored WEB Joshua 16:10; Judges 1:28–35; 2 Samuel 20:24. Hebrew WLC (OpenScrip
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:14; the dismissed captive wife may not be sold or treated as a slave.
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:15–16; the runaway not handed back, choosing his own town.
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:7, 18, 22; the kidnapper of a brother, and the slave refrain.
+- [[The Death of Shimei]] — 1 Kings 2:38–40; *your servant*; *two of Shimei's slaves ran away*; *to seek his slaves*.
 
 ## Related themes
 

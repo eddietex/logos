@@ -386,6 +386,22 @@ house*; *Yahweh will return his blood on his own head*; *for his throne, there w
 who *were not with Adonijah* (1:8; 2:35). Solomon gives a reason for each sentence; Yahweh does not speak in the pericope.
 See [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Kings 1:7–8; 2:26–35.
 
+### *But king Solomon will be blessed* — 1 Kings 2:36–46
+
+The last settlement, and the only one with terms given in advance. Solomon sends for Shimei and confines him: *Build
+yourself a house in Jerusalem … on the day you go out and pass over the brook Kidron, know for certain that you will
+surely die* (2:36–37), in a form — *on the day … you will surely die* — that the WLC otherwise has only in Genesis 2:17.
+When Shimei goes to Gath after two runaway slaves and comes back, Solomon sends for him again with two charges, the oath
+and the old curse: *Why then have you not kept the oath of Yahweh, and the commandment that I have instructed you with?*
+(2:43), and *You know in your heart all the wickedness that you did to David my father. Therefore Yahweh will return
+your wickedness on your own head* (2:44). He ends by blessing himself and his father's house: *But king Solomon will be
+blessed, and David's throne will be established before Yahweh forever* (2:45). Then he commands Benaiah (2:46). The
+narrator closes: *The kingdom was established in the hand of Solomon* (2:46), the verb of 2:12. Whether the terms were
+set to be kept or to be broken the text does not say. See [[The Death of Shimei]],
+[[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]], and
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB 1 Kings 2:12, 36–46. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -418,6 +434,8 @@ See [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Kings 1:7–8; 2
   today*, and sends Benaiah — 1 Kings 2:13–25, [[The Death of Adonijah]].
 - Spares Abiathar and sends him to Anathoth; has Joab killed at the altar for the blood of Abner and Amasa; sets
   Benaiah over the army and Zadok in Abiathar's place — 1 Kings 2:26–35, [[Abiathar Banished and Joab Killed]].
+- Confines Shimei to Jerusalem; when he goes to Gath and returns, charges him with the oath of Yahweh and has him
+  killed; *The kingdom was established in the hand of Solomon* — 1 Kings 2:36–46, [[The Death of Shimei]].
 
 ## Appears in
 
@@ -492,6 +510,8 @@ See [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Kings 1:7–8; 2
   brother*; *God do so to me*; *as Yahweh lives, who has established me … and who has made me a house*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35; *you are worthy of death. But I will not at this time put you
   to death*; *Do as he has said*; *peace forever from Yahweh*.
+- [[The Death of Shimei]] — 1 Kings 2:36–46; *Build yourself a house in Jerusalem*; *Why then have you not kept the oath
+  of Yahweh*; *But king Solomon will be blessed*.
 
 ## Related people
 
@@ -512,6 +532,7 @@ See [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Kings 1:7–8; 2
   wisdom is said to exceed (1 Kings 4:30)
 - [[Adonijah]] — *my elder brother* (1 Kings 2:22), whom he spares on a condition (1:52) and has killed (2:25)
 - [[Abishag]] — whom Adonijah asks for, and whom he refuses (1 Kings 2:17–22)
+- [[Shimei (son of Gera)]] — whom he confines to Jerusalem and has killed (1 Kings 2:36–46)
 
 ## Themes associated
 

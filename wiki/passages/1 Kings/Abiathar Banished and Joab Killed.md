@@ -159,7 +159,7 @@ title, or reflects another source is not said; see
 
 **What is not said.** Yahweh does not speak. He is named in the ark Abiathar bore, in the priesthood he loses, in the word
 fulfilled, in the Tent, and in Solomon's verdict (2:26–33). The narrator gives Abiathar no reply and no crime beyond his
-part with Adonijah; he gives Joab five words. Shimei, the third name in David's charge, is the next pericope (2:36–46).
+part with Adonijah; he gives Joab five words. Shimei, the third name in David's charge, is the next pericope, [[The Death of Shimei]] (2:36–46).
 
 ## Key verses
 
@@ -263,7 +263,8 @@ part with Adonijah; he gives Joab five words. Shimei, the third name in David's 
 - [[Fall on Him - Judges 8.21, 1 Samuel 22.17-18, 2 Samuel 1.15, and 1 Kings 2.25]]
 - [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]
 - [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]
-- 1 Kings 2:36–46; 4:4; 11:39 *(not yet ingested; stored WEB)* — Shimei; *Zadok and Abiathar were priests*; *I will
+- [[The Death of Shimei]] (1 Kings 2:36–46) — the pericope after; Shimei, and *wayyip̄gaʿ-bô wayyāmōṯ* again
+- 1 Kings 4:4; 11:39 *(not yet ingested; stored WEB)* — *Zadok and Abiathar were priests*; *I will
   afflict the offspring of David*
 - Jeremiah 1:1; 32:7–9; Psalm 132:1, 8; 1 Chronicles 6:60; 15:11–12; 16:39; 29:22; 2 Chronicles 1:3; 33:20; 36:21;
   2 Kings 21:18; Ezekiel 16:52; Habakkuk 1:13; Ezra 8:21; Daniel 10:12 *(not yet ingested; WEB checked)*
@@ -271,7 +272,7 @@ part with Adonijah; he gives Joab five words. Shimei, the third name in David's 
 ## Notes
 
 - **Boundary.** 2:26–35 as planned: from Abiathar's sentence to the two appointments. 2:35 closes both sentences by
-  filling both offices, and 2:36 turns to Shimei, which begins *The Death of Shimei* (2:36–46).
+  filling both offices, and 2:36 turns to Shimei, which begins [[The Death of Shimei]] (2:36–46).
 - **Title.** *Abiathar Banished and Joab Killed*, as planned. No other passage in the wiki has the title, and no other
   book narrates either event; Chronicles has neither.
 - **Abiathar's crime.** Not named. *Worthy of death* is left without a charge beyond 1:7 and 2:22. Recorded.

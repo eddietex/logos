@@ -70,3 +70,14 @@ unsettled; see [[Slavery and Servitude]] and [[The Two Flights of Hagar]]. See a
 Exodus 22:21; Leviticus 19:33. Hebrew from WLC (morphhb, openscriptures, GitHub), retrieved
 2026-11-09: lemma search for *bāḥar* (977) across Deuteronomy; Deuteronomy 23:15–17 (WLC); lemma
 searches for *nāṣal* (5337) and *yānâ* (3238) across Genesis–Deuteronomy.
+
+### 1 Kings 2:39–40 — runaways the other way
+
+The first narrative of runaway slaves after the law: *two of Shimei's slaves ran away to Achish, son of Maacah, king of
+Gath*, and Shimei *went to Gath to Achish, to seek his slaves … and brought his slaves from Gath* (1 Kings 2:39–40). The
+case is the reverse of Deuteronomy 23:15–16, which speaks of a slave who escapes *to you*, to Israel; these flee from an
+Israelite to a Philistine king, and the law says nothing of that. The text does not say whether Achish handed them over
+or how they were taken. Nabal's *There are many servants who break away from their masters these days* (1 Samuel 25:10),
+said of David, and David's own two flights to Achish (21:10; 27:2) make Gath a runaway's city in the narrative. The
+master's errand to recover them is what costs him his life. See [[The Death of Shimei]] and [[Slavery and Servitude]].
+Source: stored WEB Deuteronomy 23:15–16; 1 Samuel 21:10; 25:10; 27:2; 1 Kings 2:39–40.

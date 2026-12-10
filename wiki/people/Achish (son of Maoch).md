@@ -70,6 +70,23 @@ is his last appearance in 1 Samuel. See [[The Philistines Send David Away]],
 [[As an Angel of God - Achish, the Woman of Tekoa, and Mephibosheth]], and
 [[What Have I Done - David's Four Protests in 1 Samuel]]. Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Achish, son of Maacah, king of Gath* — 1 Kings 2:39–40
+
+In Solomon's reign, more than forty years after David's stay at Gath, Kings names *Achish, son of Maacah, king of Gath* (*ʾāḵîš ben-maʿăḵâ*,
+2:39, WLC). Two of Shimei's slaves *ran away to* him, *Shimei arose, saddled his donkey, and went to Gath to Achish, to
+seek his slaves*, and *brought his slaves from Gath* (2:39–40). Achish does nothing in the text; it does not say whether
+he gave the slaves up, or how. The road of runaways to Gath is David's own, twice (1 Samuel 21:10; 27:2), and Nabal had
+said of David, *There are many servants who break away from their masters these days* (25:10).
+
+**One Achish or two — recorded, not resolved.** *Maoch* (*māʿôḵ*, lemma 4582) and *Maacah* (*maʿăḵâ*, lemma 4601) are
+different words in the WLC. Three readings: the same king, long-reigning, the patronymic spelled two ways; a grandson
+named for him, as in royal houses that repeat names; or another king of Gath of the same name. 1 Samuel's Achish received
+David near the end of Saul's reign, and David then reigned forty years (1 Kings 2:11), so the same man would have reigned
+more than forty years. The text does not say which. Achish is named in the WLC only in 1 Samuel 21; 27–29 and 1 Kings
+2:39–40. The wiki keeps both on this page, whose qualifier was chosen for this reason. See [[The Death of Shimei]] and
+[[Where It Pleases Him Best - The Runaway Slave and the Place Yahweh Chooses]]. Source: stored WEB 1 Samuel 21:10; 25:10;
+27:2; 1 Kings 2:11, 39–40. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Receives the fugitive David at Gath, hears his servants call him *the king of the land*, and refuses the feigned
   madman his house — 1 Samuel 21:10–15, [[David Feigns Madness at Gath]]
@@ -78,8 +95,12 @@ is his last appearance in 1 Samuel. See [[The Philistines Send David Away]],
   [[David Among the Philistines at Ziklag]]
 - Defends David to the Philistine princes at Aphek, swears *As Yahweh lives* to his uprightness, calls him *as an angel
   of God*, and sends him away — 1 Samuel 29:1–11, [[The Philistines Send David Away]]
+- *Achish, son of Maacah, king of Gath*, to whom Shimei's slaves run in Solomon's reign, if the same king — 1 Kings
+  2:39–40, [[The Death of Shimei]]
 
 ## Appears in
+- [[The Death of Shimei]] — 1 Kings 2:39–40; *Achish, son of Maacah, king of Gath*; Shimei's runaway slaves go to him;
+  identity with the Achish of 1 Samuel not settled.
 - [[The Philistines Send David Away]] — 1 Samuel 29:2–10; *I have found no fault in him*; *As Yahweh lives*; *as an
   angel of God*; sends David home.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:2–12; 28:1–2; *Achish the son of Maoch, king of Gath*; grants
@@ -96,6 +117,7 @@ is his last appearance in 1 Samuel. See [[The Philistines Send David Away]],
 - [[Goliath]] — the champion of his city, Gath (17:4)
 - [[Abimelech (of Abraham's time)]] and [[Abimelech (of Isaac's time)]] — the kings of Gerar whose name Psalm 34's
   heading gives him
+- [[Shimei (son of Gera)]] — whose slaves run to *Achish, son of Maacah* (1 Kings 2:39–40), if the same king
 
 ## Themes associated
 - [[The Nations]] — a Philistine king sheltering, then refusing, then sheltering Israel's anointed

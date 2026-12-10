@@ -137,6 +137,23 @@ better than he … and my father David didn't know it*, and *for his throne, the
 *buried in his own house in the wilderness*; Benaiah is set over the army and [[Zadok (son of Ahitub)]] *in the place of
 Abiathar* (2:34–35).
 
+[[The Death of Shimei]] (2:36–46) settles the last name in David's charge. Solomon tells [[Shimei (son of Gera)]] *Build
+yourself a house in Jerusalem, and live there, and don't go anywhere else. For on the day you go out and pass over the
+brook Kidron, know for certain that you will surely die. Your blood will be on your own head* (2:36–37) — *on the day …
+you will surely die*, in the WLC otherwise only at Genesis 2:17; see
+[[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]] and
+[[His Blood on His Head - Joshua 2.19, 2 Samuel 1.16, 1 Kings 2.37, and Ezekiel 33.4]]. Three years later two of his
+slaves run to *Achish, son of Maacah, king of Gath*, and Shimei *saddled his donkey* and brought them back (2:39–40); the
+text does not say he crossed the Kidron, and whether this is the [[Achish (son of Maoch)]] of David's flight is left open.
+Solomon charges him twice: *Why then have you not kept the oath of Yahweh, and the commandment?* and *You know in your
+heart all the wickedness that you did to David my father. Therefore Yahweh will return your wickedness on your own head*
+(2:43–44); see [[The Oath of Yahweh - Exodus 22.11, 2 Samuel 21.7, and 1 Kings 2.43]],
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]], and
+[[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. *But king Solomon will be blessed, and
+David's throne will be established before Yahweh forever* (2:45). [[Benaiah (son of Jehoiada)]] *went out, and fell on
+him, so that he died*, and the narrator closes the succession: *The kingdom was established in the hand of Solomon*
+(2:46), the verb of 2:12 on the far side of the three deaths.
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -162,7 +179,7 @@ merge, or reorder them freely.
 - [x] [[David's Charge to Solomon]] — 1 Kings 2:1–12
 - [x] [[The Death of Adonijah]] — 1 Kings 2:13–25
 - [x] [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35
-- [ ] The Death of Shimei — 1 Kings 2:36–46
+- [x] [[The Death of Shimei]] — 1 Kings 2:36–46
 - [ ] Solomon Asks for Wisdom — 1 Kings 3:1–15
 - [ ] Solomon Judges Between Two Mothers — 1 Kings 3:16–28
 - [ ] Solomon's Officials and Provisions — 1 Kings 4:1–28
@@ -247,6 +264,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Strife and Peacemaking]] — *peace forever from Yahweh* (2:33)
 - [[The Dwelling of God]] and [[Sacrifice and Offering]] — *Yahweh's Tent*; *the horns of the altar* (2:28)
 - [[Burial and the Grave]] — *buried in his own house in the wilderness* (2:34)
+- [[Oaths and Vows]] and [[Law and Obedience]] — *Why then have you not kept the oath of Yahweh, and the commandment*
+  (2:43)
+- [[Life and Death]] and [[Blood]] — *on the day you go out … you will surely die. Your blood will be on your own head*
+  (2:37)
+- [[Retribution]], [[Curse]], and [[Blessing]] — *Yahweh will return your wickedness on your own head. But king Solomon
+  will be blessed* (2:44–45)
+- [[Slavery and Servitude]] — *two of Shimei's slaves ran away to Achish* (2:39)
+- [[Kingship and Empire]] — *The kingdom was established in the hand of Solomon* (2:46)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -284,6 +309,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Benaiah (son of Jehoiada)]] — *Thus says the king, "Come out!"*; kills Joab; *over the army* (2:29–35)
 - [[Abner]] and [[Amasa]] — *two men more righteous and better than he* (2:32)
 - [[Zadok (son of Ahitub)]] — *in the place of Abiathar* (2:35)
+- [[Shimei (son of Gera)]] — confined to Jerusalem; goes to Gath for his slaves; killed (2:36–46)
+- [[Achish (son of Maoch)]] — *Achish, son of Maacah, king of Gath* (2:39–40)
+- [[Solomon]] — *Didn't I adjure you by Yahweh*; *king Solomon will be blessed*; *the kingdom was established in the
+  hand of Solomon* (2:36–46)
+- [[Benaiah (son of Jehoiada)]] — *he went out, and fell on him, so that he died* (2:46)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -297,3 +327,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Shunem]] — *Abishag the Shunammite*, asked for (2:17–22)
 - [[Anathoth]] — *Go to Anathoth, to your own fields* (2:26)
 - [[Shiloh]] — *the house of Eli in Shiloh* (2:27)
+- [[Jerusalem]] — *Build yourself a house in Jerusalem* (2:36)
+- [[The Brook Kidron]] — *on the day you go out and pass over the brook Kidron* (2:37)
+- [[Gath]] — Achish's city, where the slaves fled (2:39–41)

@@ -1318,6 +1318,17 @@ army and the altar. His verdict on Joab ends with the dynasty: *for David, for h
 throne, there will be peace forever from Yahweh* (2:33). See [[Abiathar Banished and Joab Killed]]. Source: stored WEB
 1 Kings 2:26–35.
 
+### *The kingdom was established in the hand of Solomon* — 1 Kings 2:45–46
+
+The settlements end with the narrator's sentence: *The kingdom was established in the hand of Solomon* (2:46), the verb
+of *his kingdom was firmly established* (2:12) on the far side of three deaths. Before it, Solomon's blessing, *David's
+throne will be established before Yahweh forever* (2:45). The king's word is law in the pericope: terms set, an oath
+imposed, a sentence passed, and an officer sent, the rule Ecclesiastes states as *the king's word is supreme. Who can say
+to him, "What are you doing?"* (8:4). See [[The Death of Shimei]],
+[[Established King over Israel - Saul, David, and Solomon]], and
+[[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB 1 Kings 2:12, 36–46;
+Ecclesiastes 8:4.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1637,6 +1648,8 @@ throne, there will be peace forever from Yahweh* (2:33). See [[Abiathar Banished
   the kingdom also*; *who has established me*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26–35; the priest and the general replaced; *for his throne, there
   will be peace forever from Yahweh*.
+- [[The Death of Shimei]] — 1 Kings 2:36–46; *David's throne will be established before Yahweh forever*; *The kingdom
+  was established in the hand of Solomon*.
 
 ## Related themes
 

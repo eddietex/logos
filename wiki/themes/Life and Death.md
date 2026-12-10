@@ -1220,6 +1220,15 @@ and not the outcome. See [[Abiathar Banished and Joab Killed]] and
 [[A Man of Death - 1 Samuel 20.31, 26.16, 2 Samuel 12.5, 19.28, and 1 Kings 2.26]]. Source: stored WEB 1 Kings
 2:26–34.
 
+### *On the day you go out … you will surely die* — 1 Kings 2:36–46
+
+The third death in the settlements is the one announced in advance. *On the day you go out and pass over the brook
+Kidron, know for certain that you will surely die* (2:37): *bəyôm … môṯ tāmûṯ*, in the WLC only here, at 2:42, and at
+Genesis 2:17. Shimei lives three years inside the line, goes out for two slaves, comes back, and dies at the king's
+command: *he went out, and fell on him, so that he died* (2:46). No burial is told. See [[The Death of Shimei]] and
+[[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]]. Source: stored WEB Genesis 2:17; 1 Kings
+2:36–46.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1745,6 +1754,7 @@ and not the outcome. See [[Abiathar Banished and Joab Killed]] and
 - [[The Death of Adonijah]] — 1 Kings 2:23–25; *against his own life*; *put to death today*; *so that he died*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26, 30, 34; *worthy of death*; *No; but I will die here*; *fell on
   him, and killed him*.
+- [[The Death of Shimei]] — 1 Kings 2:37, 42, 46; *you will surely die*; *fell on him, so that he died*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

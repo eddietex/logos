@@ -68,3 +68,14 @@ The man who cursed comes back to the king with a thousand Benjamites, falls down
 answer to Abishai, who calls it cursing *Yahweh's anointed*, is *Shall any man be put to death today in Israel?* (19:21–22),
 and he swears Shimei his life (19:23). On the road he had left the curse to Yahweh, *It may be that Yahweh will … repay me
 good for the cursing of me today* (16:12); at the river he forgives it himself, for his own reign. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 2:44–45 — the curse answered
+
+The curse David left to Yahweh on the road (*let him curse*, 2 Samuel 16:11) and forgave at the river for his own reign
+(19:23) is named by his son, after David's death, as *all the wickedness that you did to David my father* (1 Kings 2:44),
+and Shimei is killed for a broken oath with that wickedness as the second ground. Solomon answers the curse with a
+blessing, *But king Solomon will be blessed* (2:45), the shape of David's hope, *Yahweh will … repay me good for the
+cursing of me today* (16:12), and of the psalm's *They may curse, but you bless* (Psalm 109:28). The pattern this page
+traces, the reviled who does not revile, is David's and not Solomon's; the text records both and does not set them
+against each other. See [[The Death of Shimei]]. Source: stored WEB 2 Samuel 16:11–12; 19:23; 1 Kings 2:44–45. WEB Psalm
+109:28 checked at bible-api.com, 2026-12-10.
