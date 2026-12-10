@@ -502,7 +502,16 @@ morphhb), 2026-12-01.
 is the danger, and the king's oath is the protection. See [[The Wise Woman of Tekoa]] and
 [[The Redeemer and the Avenger of Blood]]. Source: stored WEB 2 Samuel 14:11. Hebrew WLC, 2026-12-09.
 
+### *Yahweh worked a great victory* — 2 Samuel 23:10, 12
+
+*Təšûʿâ ḡəḏôlâ*, *a great victory* or *deliverance*, twice in three verses, once for Eleazar and once for Shammah
+(23:10, 12). In the files checked the phrase is otherwise Samson's (*this great deliverance*, Judges 15:18), Jonathan's
+of David and Goliath (1 Samuel 19:5), and Chronicles' parallel (1 Chronicles 11:14). One man fights; Yahweh is said to
+work the deliverance. See [[David's Mighty Men]] and [[The Spirit Rushed on Him - Samson, Saul, and David]]. Source:
+stored WEB Judges 15:18; 1 Samuel 19:5; 2 Samuel 23:10, 12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
 - [[David's Victories and Officials]] — 2 Samuel 8:6, 14; *Yahweh gave victory* (*yōšaʿ*) *to David wherever he went*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom God went to redeem to himself for a people … out of Egypt*.

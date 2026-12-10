@@ -16,7 +16,7 @@ becomes their captain (22:2). The verb is *went down*, *wayyērəḏû*, the sam
 brothers* to Adullam in Genesis 38:1. There Judah left his brothers. Here David's brothers come to him. The wiki notes
 the echo, which rests only on place and verb. Whether *the stronghold* of 22:4–5 is the cave itself is not said.
 2 Samuel 23:13–14 and 1 Chronicles 11:15 put the cave and *the stronghold* together (WEB checked at bible-api.com,
-2026-11-30; not yet ingested). See [[The Cave of Adullam]] and [[David's Men]].
+2026-11-30; 2 Samuel 23 now ingested as [[David's Mighty Men]]). See [[The Cave of Adullam]] and [[David's Men]].
 
 Source: stored WEB Genesis 38:1; 1 Samuel 22:1–5. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
@@ -68,7 +68,17 @@ David *in the stronghold* by *the cave of Adullam* while the Philistines are *in
 5:18, and *went down* suits a move from the hills to the lowland. The wiki records Adullam as one of two candidates. See
 [[David Defeats the Philistines in the Valley of Rephaim]]. Source: stored WEB 2 Samuel 5:7–9, 17–18; 23:13–14.
 
+### *The cave of Adullam* and *the stronghold* — 2 Samuel 23:13–14
+
+*Three of the thirty chief men went down, and came to David in the harvest time to the cave of Adullam; and the troop of
+the Philistines was encamped in the valley of Rephaim. David was then in the stronghold* (23:13–14). The cave and *the
+stronghold* stand in consecutive verses, as in 1 Samuel 22:1–5, but the Philistines in the valley of Rephaim match
+2 Samuel 5:17–18 (*went down to the stronghold*). Which period the episode belongs to is not said. Chronicles has the
+men go down *to the rock* (1 Chronicles 11:15, WEB checked). See [[David's Mighty Men]]. Source: stored WEB 1 Samuel
+22:1–5; 2 Samuel 5:17–18; 23:13–14.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:13–14; *the cave of Adullam*; *David was then in the stronghold*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17; possibly *the stronghold* David goes down
   to (compare 23:13–14).
 

@@ -328,8 +328,9 @@ answers him with no word at all. Joab's name is not spoken by David in this sect
 - [[He Stole the Heart - Genesis 31.20, 26 and 2 Samuel 15.6]] — *yiṯgannēḇ*
 - [[I Will Go to Him - Genesis 37.35 and 2 Samuel 12.23]] — a father's mourning for a son
 - [[The Sword Will Never Depart - Nathan's Sentence on David's House]] — the third son's death, mourned
-- 2 Samuel 19:9–10, 41; 23:10, 12 *(not yet ingested; stored WEB)* — Israel's strife; *stolen you away*; *a great
-  victory*
+- [[Shimei and Mephibosheth Meet the King]] (2 Samuel 19:9–10) and [[Barzillai and the Quarrel over the King]] (19:41) —
+  Israel's strife; *stolen you away*
+- [[David's Mighty Men]] (2 Samuel 23:10, 12) — *a great victory*
 - 1 Kings 1:42; 17:19–23; 2 Kings 4:26; 9:17–22; 2 Chronicles 30:22; Isaiah 40:2; 52:7–8; Hosea 2:14 *(WEB checked)*
 
 ## Notes

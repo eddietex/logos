@@ -1,0 +1,47 @@
+---
+type: person
+also_known_as: [Yōšēḇ baššeḇeṯ, Josheb Basshebeth a Tahchemonite, Adino the Eznite, Jashobeam (1 Chronicles 11:11)]
+tags: [person]
+---
+# Josheb Basshebeth
+
+## Overview
+
+### *Chief of the captains* — 2 Samuel 23:8
+
+The first name in the list of David's mighty men: *Josheb Basshebeth a Tahchemonite, chief of the captains; the same was
+Adino the Eznite, against eight hundred slain at one time* (2 Samuel 23:8). *Yōšēḇ baššeḇeṯ taḥkəmōnî rōʾš haššālišî*
+(WLC); *hāʿeṣnî*, *the Eznite*, is the qere, and the written text has *hāʿeṣnô*. He heads the Three, before
+[[Eleazar (son of Dodai)]] and [[Shammah (son of Agee)]], and his whole entry is one feat stated as a number.
+
+*Yōšēḇ baššeḇeṯ* reads as *one who sits in the seat*. It stands in the verse after the last line of David's oracle, *They
+will be utterly burned with fire in their place* (*bašāḇeṯ*, 23:7), a sequence recorded on [[David's Last Words]].
+
+**In Chronicles.** *Jashobeam, the son of a Hachmonite, the chief of the thirty; he lifted up his spear against three
+hundred and killed them at one time* (1 Chronicles 11:11, WEB checked). The name, the number, and the title all differ:
+*Jashobeam* for *Josheb Basshebeth*; *three hundred* for *eight hundred*; *chief of the thirty* (the kethiv; the qere is
+*of the officers*, *haššālîšîm*, WLC) for *chief of the captains*. Chronicles' clause *he lifted up his spear*
+(*hûʾ ʿôrēr ʾeṯ-ḥănîṯô*) is the clause Samuel uses of [[Abishai]] (23:18). That *Adino the Eznite* is a damaged form of
+that clause, and that *Josheb Basshebeth* replaces a name formed with *-baal*, are recalled as views, not checked. The
+wiki records both texts. A *Jashobeam the son of Zabdiel*, *of the children of Perez*, commands the first month's
+division in 1 Chronicles 27:2–3 (WEB checked); whether he is this man is not stated.
+
+See [[David's Mighty Men]] and [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB
+2 Samuel 23:7–8. 1 Chronicles 11:11; 27:2–3 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
+
+## Timeline / key events
+- First of the Three; eight hundred slain at one time — 2 Samuel 23:8, [[David's Mighty Men]]
+
+## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:8; *a Tahchemonite, chief of the captains*; *Adino the Eznite*; eight hundred.
+
+## Related people
+- [[David]] — *the mighty men whom David had* (23:8)
+- [[Eleazar (son of Dodai)]] and [[Shammah (son of Agee)]] — the other two of the Three (23:9–12)
+- [[Abishai]] — whose spear-lifting Chronicles gives to Jashobeam too (23:18; 1 Chronicles 11:11, 20)
+- [[The Thirty]] — the larger company (23:24–39)
+
+## Themes associated
+- [[War]]
+- [[Names and Naming]]

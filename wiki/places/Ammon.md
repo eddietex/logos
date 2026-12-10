@@ -238,7 +238,12 @@ displaced five chapters before either of them is born.** See
 
 **Joshua 12:1–24 — the list of kings.** Ammon's border at the Jabbok bounds Sihon's realm (12:2); no Ammonite land is counted among what Israel took. See [[The Kings Struck Down]].
 
+*Zelek the Ammonite* is among David's Thirty (2 Samuel 23:37; 1 Chronicles 11:39, WEB checked), an Ammonite in the
+roll of the king who took Rabbah (12:26–31). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel
+12:26–31; 23:37.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:37; *Zelek the Ammonite*, one of the Thirty.
 - [[David at Mahanaim]] — 2 Samuel 17:27; *Rabbah of the children of Ammon*, Shobi's city.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.
 - [[Nathan's Parable]] — 2 Samuel 12:9; *the sword of the children of Ammon*.

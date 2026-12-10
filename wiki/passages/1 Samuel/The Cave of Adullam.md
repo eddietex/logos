@@ -110,7 +110,7 @@ Bethlehem and Moab in Ruth; to the elders gathering at Ramah (8:4); to Jephthah'
 at Gibeah hearing *that David was discovered, with the men who were with him* (22:6), and to the massacre at Nob. The
 four hundred become six hundred (23:13) and stay with David to Ziklag (27:2) and Hebron (2 Samuel 2:3, recalled, not
 checked). The three mighty men come to *the cave of Adullam* at harvest time to fetch water from Bethlehem (2 Samuel
-23:13–17; 23:13–14 WEB checked at bible-api.com, the rest recalled; not yet ingested).
+23:13–17, now ingested as [[David's Mighty Men]]).
 
 ## Key verses
 
@@ -168,7 +168,8 @@ checked). The three mighty men come to *the cave of Adullam* at harvest time to 
 - 1 Samuel 22:6–23 — Saul hears that David is discovered, and the priests of Nob die — [[Saul Kills the Priests of Nob]]
 - [[David Recovers the Captives of Ziklag]] (1 Samuel 30:22) — *wicked men and worthless fellows* among David's men —
   [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]
-- 2 Samuel 23:13–17; 1 Chronicles 11:15–19; 12:8 — the cave, the stronghold, and the Gadites (not yet ingested)
+- [[David's Mighty Men]] (2 Samuel 23:13–17) — the cave and the stronghold
+- 1 Chronicles 11:15–19; 12:8 — the parallel, and the Gadites (not yet ingested)
 - 2 Samuel 24:11; 1 Chronicles 29:29 — *Gad the prophet, David's seer* (not yet ingested)
 - Psalms 57 and 142, headings — David *in the cave* (not yet stored)
 

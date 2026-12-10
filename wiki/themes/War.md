@@ -1306,7 +1306,18 @@ turn again until they were consumed … they have fallen under my feet* (22:38�
 as Exodus 23:27 promised. In the chapter before, his men had sworn he would not go out to battle again (21:17). See
 [[David's Song of Deliverance]]. Source: stored WEB 2 Samuel 22:30–43; 21:17; Exodus 23:27.
 
+### *These are the names of the mighty men* — 2 Samuel 23:8–39
+
+The Philistine wars told man by man. Eleazar fights after *the men of Israel had gone away* until *his hand froze to the
+sword*, and the people come back *only to take plunder* (23:9–10); Shammah stands alone in a lentil field *and the people
+fled* (23:11–12); three men break through the Philistine camp for a drink of water (23:16). Abishai's spear and
+Benaiah's staff each get a sentence (23:18–21). Then the Thirty are only names, towns, and fathers (23:24–39). Twice the
+narrator gives the victory to Yahweh (23:10, 12). The king fights in none of it. See [[David's Mighty Men]] and
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB 2 Samuel 23:8–39.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
+  *thirty-seven in all*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:30–43; *He teaches my hands to war*; *they have fallen under my feet*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *there was again war*, four times; the king kept from battle; four sons of the giant killed.
 - [[Sheba's Revolt]] — 2 Samuel 20:6–22; the pursuit; *they cast up a mound against the city*; the trumpet at Abel.

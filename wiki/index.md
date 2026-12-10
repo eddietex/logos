@@ -4,8 +4,8 @@ tags: [index]
 ---
 # Wiki Index
 
-Progress: 14 / 66 books started (13 complete) · 574 passages · 499 people · 663 places · 88 themes ·
-1142 connections
+Progress: 14 / 66 books started (13 complete) · 575 passages · 503 people · 663 places · 88 themes ·
+1147 connections
 
 ## Categories
 

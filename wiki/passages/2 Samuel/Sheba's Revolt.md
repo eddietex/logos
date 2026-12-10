@@ -353,7 +353,7 @@ the one after David's wars (8:16–18) with four changes. See
   set down (1 Samuel 6:14–15, 18) and of Joshua's stone at Shechem (Joshua 24:26). Gibeon's stone is not explained.
 - **Ira and Adoram.** *Ira the Jairite* is the only *Jairite* (*hayyāʾirî*) in the files checked; the gentilic matches the
   name of [[Jair (son of Manasseh)]] and [[Jair (the Gileadite)]], but the text does not connect him to either. Two other
-  Iras are among David's mighty men (23:26, 38; not yet ingested), which is why this page qualifies him.
+  Iras are among David's mighty men (23:26, 38; [[David's Mighty Men]]), which is why this page qualifies him.
 - **Sources.** 2 Samuel 20:1–26 quoted verbatim from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches.
   Comparisons from stored WEB Genesis 2:24; 31:14; 38:14, 19; Numbers 18:20; Deuteronomy 10:9; Joshua 24:26; Judges
   5:7; 9:53; 19:1; Ruth 1:14; 1 Samuel 1:1; 6:14–18; 10:1; 13:8; 18:22; 19:1; 20:27, 31, 41; 22:7–9; 25:10, 24;

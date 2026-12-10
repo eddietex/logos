@@ -51,7 +51,11 @@ See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 16:5; 
 The man who came out of Bahurim to curse David is named by it again when he comes down to the Jordan to meet him: *Shimei
 the son of Gera, the Benjamite, who was of Bahurim* (19:16). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:16.
 
+*Azmaveth the Barhumite* is among David's Thirty (2 Samuel 23:31). That the gentilic names this place is possible and not stated; the wiki
+records it and does not decide. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:31.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:31; possibly, through *Azmaveth the Barhumite*; not decided.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:16; *Shimei the son of Gera, the Benjamite, who was of Bahurim*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:18; *the house of a man in Bahurim, who had a well in his court*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:16; Paltiel follows Michal weeping *to Bahurim*, and Abner sends him back.

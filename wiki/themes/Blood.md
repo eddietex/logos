@@ -514,7 +514,19 @@ blood the other way. The law said *No atonement can be made for the land for the
 blood of him who shed it* (Numbers 35:33); Saul is dead, and the Gibeonites ask for his sons (21:4–6). See [[The Gibeonites Avenged]] and
 [[Whoever Sheds Man's Blood]]. Source: stored WEB Numbers 35:31–33; 2 Samuel 16:7–8; 21:1–6.
 
+### *Isn't this the blood of the men?* — 2 Samuel 23:17
+
+David will not drink the water three men brought from Bethlehem through the Philistine camp: *Be it far from me, Yahweh,
+that I should do this! Isn't this the blood of the men who risked their lives to go?* (*hădam hāʾănāšîm hahōləḵîm
+bənap̄šôṯām*, 23:17). The water is called blood because lives (*nap̄šôṯ*) were risked for it, the law's equation, *for
+the blood is the life* (Deuteronomy 12:23; Leviticus 17:11). The law says to pour blood *on the earth like water*
+(Deuteronomy 12:16, 24); David pours out the water *to Yahweh* (23:16). Chronicles has *Shall I drink the blood of these
+men?* (1 Chronicles 11:19, WEB checked). See [[David's Mighty Men]] and
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]. Source: stored WEB Leviticus 17:11; Deuteronomy
+12:16, 23–24; 2 Samuel 23:16–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
 - [[Ziba and Shimei]] — 2 Samuel 16:7–8; *you man of blood*; *all the blood of Saul's house*, a charge the narrative
   does not support.

@@ -110,6 +110,12 @@ proposed emendation reads *on the mountain of Yahweh* for *the chosen of Yahweh*
 read *the chosen*. See [[The Gibeonites Avenged]]. Source: stored WEB 2 Samuel 21:6–10. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
+### *Ittai the son of Ribai of Gibeah* — 2 Samuel 23:29
+
+*Ittai the son of Ribai of Gibeah of the children of Benjamin* (23:29) is among David's Thirty: a man of Saul's town in
+the roll of David's warriors, two chapters after Saul's sons were hanged there (21:6, 9). See [[David's Mighty Men]] and
+[[The Thirty]]. Source: stored WEB 2 Samuel 21:6, 9; 23:29.
+
 ## Appears in
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:1; the Ziphites come to Saul here a second time.
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:19; the Ziphites come up to Saul here.
@@ -123,6 +129,7 @@ morphhb), 2026-12-09.
 - [[The Levite's Concubine at Gibeah]] — Judges 19:12–28.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2, 15; Jonathan's post, and Samuel's destination.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:6–10; *Gibeah of Saul*; the seven hanged *on the mountain before Yahweh*.
+- [[David's Mighty Men]] — 2 Samuel 23:29; *Ittai the son of Ribai of Gibeah of the children of Benjamin*.
 
 ## Related places
 - [[Nob]] — the priests' town, whose priests are summoned to Gibeah and condemned (22:11–19)

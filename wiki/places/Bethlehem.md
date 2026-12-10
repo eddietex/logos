@@ -175,11 +175,23 @@ against Jonathan. See [[Jonathan's Covenant and the Arrows]]. Source: stored WEB
 *Elhanan the son of Jaare-Oregim the Bethlehemite* (*bêṯ hallaḥmî*, WLC) kills *Goliath the Gittite* at Gob (21:19, in the
 Hebrew; the WEB adds *brother*). David was *a son of Jesse the Bethlehemite* (1 Samuel 16:18), so in both accounts the
 man who kills Goliath is from this town. The list of the Thirty adds *Elhanan the son of Dodo of Bethlehem* (2 Samuel
-23:24, stored WEB; not yet ingested). See [[The Philistine Giants Fall]], [[Elhanan (son of Jaare-Oregim)]], and
+23:24, stored WEB; now [[David's Mighty Men]]). See [[The Philistine Giants Fall]], [[Elhanan (son of Jaare-Oregim)]], and
 [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]]. Source: stored WEB 1 Samuel 16:18; 2 Samuel 21:19; 23:24.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The well of Bethlehem, which is by the gate* — 2 Samuel 23:14–17, 24
+
+*The garrison of the Philistines was then in Bethlehem. David longed, and said, "Oh that someone would give me water to
+drink from the well of Bethlehem, which is by the gate!"* (23:14–15). Three of his men break through the Philistine
+camp, draw the water, and bring it, and he pours it out to Yahweh as *the blood of the men who risked their lives to go*
+(23:16–17). The town is David's own (1 Samuel 16:18; 17:12), held by a Philistine *garrison* (*maṣṣaḇ*). The roll of
+the Thirty also has *Elhanan the son of Dodo of Bethlehem* (23:24). See [[David's Mighty Men]] and
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]. Source: stored WEB 1 Samuel 16:18; 17:12; 2 Samuel
+23:14–17, 24.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:14–16, 24; the Philistine garrison; *the well of Bethlehem, which is by the
+  gate*; Elhanan *of Bethlehem*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:19; *Elhanan … the Bethlehemite*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:32; Asahel buried *in the tomb of his father, which was in
   Bethlehem*.

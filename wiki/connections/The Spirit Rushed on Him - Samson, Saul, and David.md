@@ -173,3 +173,12 @@ used of David in Samuel only at these two places (WLC). The rush is not repeated
 on David between them. See [[David's Last Words]] and
 [[Yahweh's Spirit Spoke by Me - 2 Samuel 23.2, Mark 12.36, and Acts 2.30]]. Source: stored WEB 1 Samuel 16:13; 2 Samuel
 23:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Samuel 23:10, 12, 20 — the great victory, and a lion with no Spirit
+
+Now ingested as [[David's Mighty Men]]. *Yahweh worked a great victory* closes the feats of Eleazar and Shammah (23:10,
+12); no Spirit is named for either man. Benaiah *went down and killed a lion in the middle of a pit in a time of snow*
+(23:20), the third lion killed by a named Israelite after Samson's (Judges 14:6, with the Spirit) and David's (1 Samuel
+17:34–36, with Yahweh named as deliverer); Benaiah's names neither. See
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB Judges 14:6; 1 Samuel 17:34–37;
+2 Samuel 23:10, 12, 20.

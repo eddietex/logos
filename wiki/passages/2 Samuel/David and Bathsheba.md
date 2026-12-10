@@ -336,7 +336,7 @@ David's own house.
 - [[Nathan's Parable]] (2 Samuel 12:1–15a) — *You are the man*; *Yahweh sent Nathan*
 - [[The Death of Bathsheba's Child]] (2 Samuel 12:15b–25) — the child; *Bathsheba his wife*
 - [[The Capture of Rabbah]] (2 Samuel 12:26–31) — Rabbah taken
-- 2 Samuel 23:34, 39 *(not yet ingested)* — Eliam the son of Ahithophel; *Uriah the Hittite: thirty-seven in all*
+- [[David's Mighty Men]] (2 Samuel 23:34, 39) — Eliam the son of Ahithophel; *Uriah the Hittite: thirty-seven in all*
 - Psalm 51 *(not yet ingested)* — titled *when Nathan the prophet came to him, after he had gone in to Bathsheba*
   (recalled, not checked)
 - Matthew 1:6 *(not yet ingested)* — *her who had been Uriah's wife* (recalled, not checked)

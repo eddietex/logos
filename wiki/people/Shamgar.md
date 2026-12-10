@@ -42,6 +42,15 @@ with a donkey's jawbone (15:15). See
 See [[Shamgar and the Ox Goad]]. Source: stored WEB Judges 2:16; 3:9, 31; 4:1; 5:6; 13:5; 15:15;
 Hebrew WLC (OpenScriptures morphhb), 2026-11-13.
 
+### Shammah's verse — 2 Samuel 23:11–12
+
+One of David's Three is introduced in Shamgar's words: *After him was Shammah the son of Agee* (*wəʾaḥărāyw šammāʾ
+ben-ʾāḡēʾ*, 2 Samuel 23:11) beside *After him was Shamgar the son of Anath* (*wəʾaḥărāyw hāyâ šamgar ben-ʿănāṯ*,
+Judges 3:31, WLC); and Shammah *killed the Philistines* in the same three Hebrew words (*wayyaḵ ʾeṯ-pəlištîm*, 23:12).
+Both stand alone against the Philistines, and both verses speak of saving. See [[Shammah (son of Agee)]],
+[[David's Mighty Men]], and [[One Man Against the Philistines - Shamgar's Ox Goad and Samson's Jawbone]]. Source: stored
+WEB Judges 3:31; 2 Samuel 23:11–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - **Judges 3:31** — After Ehud, strikes six hundred Philistines with an ox goad; *he also saved

@@ -827,7 +827,15 @@ Gentiles' praise of God (Romans 15:9). See [[David's Song of Deliverance]] and
 [[Among the Nations - 2 Samuel 22.50, Psalm 18.49, and Romans 15.9]]. Source: stored WEB 2 Samuel 22:44–50; Deuteronomy 33:29. Romans
 15:9 at bible-api.com, 2026-12-09.
 
+### *Zelek the Ammonite … Uriah the Hittite* — 2 Samuel 23:34–39
+
+Among the Thirty are *Igal the son of Nathan of Zobah*, *Zelek the Ammonite*, *Uriah the Hittite*, and perhaps *the son
+of the Maacathite* (23:34–39): men of the three powers David fought in chapter 10, and a Hittite. Chronicles' longer list
+adds *Ithmah the Moabite* (1 Chronicles 11:46, WEB checked). Benaiah's victims include *the two … of Moab* and *a huge
+Egyptian* (23:20–21). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 10:6; 23:20–21, 34–39.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:16–22; four *born to the giant in Gath*; *he defied Israel*.
 - [[David at Mahanaim]] — 2 Samuel 17:27; *Shobi the son of Nahash of Rabbah of the children of Ammon* feeds the king.

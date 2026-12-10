@@ -24,7 +24,11 @@ here.
 See [[Gideon's Three Hundred]]. Source: stored WEB Judges 7:1–8; Hebrew WLC (OpenScriptures morphhb),
 2026-11-15.
 
+*Shammah the Harodite, Elika the Harodite* is among David's Thirty (2 Samuel 23:25). That the gentilic names this place is possible and not stated; the wiki
+records it and does not decide. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:25.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:25; possibly, through *Shammah the Harodite, Elika the Harodite*; not decided.
 - [[Gideon's Three Hundred]] — Judges 7:1–8; Gideon's camp, and the water of the test.
 
 ## Related places

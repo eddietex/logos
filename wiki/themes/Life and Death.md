@@ -1161,7 +1161,16 @@ Death is water and a trap: *the waves of death* (*mišbərê-māweṯ*), *the fl
 name (Exodus 2:10). Hannah had sung *Yahweh kills, and makes alive. He brings down to Sheol, and brings up* (1 Samuel 2:6).
 See [[David's Song of Deliverance]] and [[Drawn Out of the Water - The Name of Moses]]. Source: stored WEB 2 Samuel 22:5–6, 17; Exodus 2:10; 1 Samuel 2:6.
 
+### *The men who risked their lives* — 2 Samuel 23:17, 24, 39
+
+*The blood of the men who risked their lives to go* (*hahōləḵîm bənap̄šôṯām*, *who went with their lives*, 23:17): David
+will not drink what cost others their risk. The roll of the Thirty begins with Asahel (23:24), dead at Gibeon (2:23),
+and ends with Uriah (23:39), dead at Rabbah on David's order (11:17); the dead are listed with the living. See
+[[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 2:23; 11:17; 23:17, 24, 39.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
+  roll.
 - [[David's Song of Deliverance]] — 2 Samuel 22:5–6, 17; *the waves of death*; *the cords of Sheol*; *He drew me out of many waters*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:34–37; *I am eighty years old, today*; *that I may die in
   my own city*.

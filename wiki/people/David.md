@@ -1275,6 +1275,24 @@ a contradiction. See [[David's Last Words]],
 1 Samuel 16:13; 20:27–31; 22:7–13; 25:10; 2 Samuel 20:1; 23:1–7. 1 Kings 2:1–4; 1 Chronicles 23:27 at bible-api.com,
 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Oh that someone would give me water to drink* — 2 Samuel 23:8–39
+
+*These are the names of the mighty men whom David had* (23:8). In the list David acts once. *In the harvest time*, *in the
+stronghold*, with a Philistine garrison in his own town, *David longed, and said, "Oh that someone would give me water
+to drink from the well of Bethlehem, which is by the gate!"* Three of his men break through the Philistine camp and bring
+it, *but he would not drink of it, but poured it out to Yahweh. He said, "Be it far from me, Yahweh, that I should do
+this! Isn't this the blood of the men who risked their lives to go?"* (23:15–17). The wish is phrased as the wilderness
+craving was, *Who will give us meat to eat?* (Numbers 11:4: the hithpael of *ʾāwâ*, then *mî* and a causative verb), and
+the pouring uses the verb of the drink offering (*nāsaḵ*). Earlier he had said *Yahweh forbid* of Saul (1 Samuel 24:6;
+26:11); here he addresses Yahweh. He sets Benaiah *over his guard* (23:23), *mišmaʿaṯ*, the noun Ahimelech used of
+David's own place in Saul's house (1 Samuel 22:14). Benaiah's feats, a lion and a giant foreigner met with a staff and
+killed with his own weapon, are David's feats at Elah. The roll ends on *Uriah the Hittite*, and includes *Eliam the son
+of Ahithophel* (23:34), who may or may not be Bathsheba's father. See [[David's Mighty Men]],
+[[Who Will Give Me to Drink - Numbers 11.4 and 2 Samuel 23.15]], [[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]],
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]], and
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB 2 Samuel 23:8–39; Numbers 11:4;
+1 Samuel 22:14; 24:6; 26:11. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1444,6 +1462,8 @@ a contradiction. See [[David's Last Words]],
   Saul*; Psalm 18 in the Psalter — 2 Samuel 22:1–51, [[David's Song of Deliverance]].
 - Speaks *the last words of David* as an oracle, *David the son of Jesse says … Yahweh's Spirit spoke by me*; the just
   ruler as morning light; *an everlasting covenant*; the ungodly as thorns — 2 Samuel 23:1–7, [[David's Last Words]].
+- Longs for the water of Bethlehem and pours it out to Yahweh; his mighty men listed, from the Three to *Uriah the
+  Hittite* — 2 Samuel 23:8–39, [[David's Mighty Men]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1584,6 +1604,8 @@ a contradiction. See [[David's Last Words]],
   my righteousness*; *to David and to his offspring, forever more*.
 - [[David's Last Words]] — 2 Samuel 23:1–7; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*;
   *an everlasting covenant, ordered in all things, and sure*.
+- [[David's Mighty Men]] — 2 Samuel 23:8–39; *the mighty men whom David had*; *Oh that someone would give me water to
+  drink*; *poured it out to Yahweh*; sets Benaiah over his guard.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

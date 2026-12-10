@@ -32960,3 +32960,87 @@ through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa
 `Mic`, `Nah`, and `Zeph` for occurrence claims, which cover those files only. Recalled, not checked, and marked so on the
 pages: the rendering *the favorite of the Strong One of Israel*; the concentric arrangement of chapters 21–24; 1 Kings
 2:5–9.
+
+## [2026-12-09] ingest | 2 Samuel 23.8-39 — David's Mighty Men
+
+Unattended run (`/ingest auto`). *These are the names of the mighty men whom David had*: the Three — *Josheb Basshebeth
+a Tahchemonite*, *eight hundred slain at one time*; *Eleazar the son of Dodai*, whose *hand froze to the sword*;
+*Shammah the son of Agee*, who *stood in the middle of the plot* of lentils — with *Yahweh worked a great victory*
+twice; the water from *the well of Bethlehem, which is by the gate*, poured out *to Yahweh* as *the blood of the men who
+risked their lives to go*; *Abishai … chief of the three* and yet *he wasn't included as one of the three*; *Benaiah the
+son of Jehoiada* with the two of Moab, the lion in the pit, and the Egyptian killed with his own spear, *set … over his
+guard*; and the Thirty, from *Asahel the brother of Joab* to *Uriah the Hittite: thirty-seven in all*. New passage
+[[David's Mighty Men]]; new people [[Josheb Basshebeth]], [[Eleazar (son of Dodai)]], [[Shammah (son of Agee)]], and
+[[The Thirty]] (group page with the Samuel/Chronicles roster); new connections
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]] (parallel),
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]] (verbal parallel),
+[[Who Will Give Me to Drink - Numbers 11.4 and 2 Samuel 23.15]] (verbal parallel),
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]] (verbal parallel), and
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]] (literary parallel). Revised: book page [[2 Samuel]]
+(box checked, overview paragraph, key themes, key people, key places); people [[David]], [[God]], [[David's Men]],
+[[Abishai]], [[Joab]], [[Zeruiah]], [[Benaiah (son of Jehoiada)]], [[Asahel]], [[Sibbecai]],
+[[Elhanan (son of Jaare-Oregim)]], [[Eliam (father of Bathsheba)]], [[Ahithophel]], [[Uriah the Hittite]],
+[[The Hittites]], [[The Philistines]], and [[Shamgar]] (new sections, timelines, appearances), with disambiguation notes
+on [[Ittai (the Gittite)]] and [[Ira (the Jairite)]]; places [[Adullam]], [[The Valley of Rephaim]], [[Bethlehem]],
+[[Kabzeel]], [[Moab (place)]], [[Egypt]], [[Tekoa]], [[Anathoth]], [[Gibeah (Benjamin)]], [[Pirathon]], [[Mount Gaash]],
+[[Giloh]], [[Carmel (Judah)]], [[Zobah]], [[Ammon]], [[Beeroth]], [[Lehi]], [[Ephes Dammim]], [[The Spring of Harod]],
+[[Beth Arabah]], [[Bahurim]], [[Maacath]], and [[Arab]]; themes [[War]], [[Blood]], [[Sacrifice and Offering]],
+[[Names and Naming]], [[Life and Death]], [[Kingship and Empire]], [[Redemption]], and [[The Nations]]; connections
+[[One Man Against the Philistines - Shamgar's Ox Goad and Samson's Jawbone]] (forward marker replaced; the Hebrew
+openings now checked and found to match), [[The Spirit Rushed on Him - Samson, Saul, and David]],
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], and
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]] (short new sections). Forward
+markers to 23:8–39 replaced with the passage link in [[The Cave of Adullam]] (two), [[Goliath Defies Israel]],
+[[Absalom's Conspiracy]], [[David Defeats the Philistines in the Valley of Rephaim]],
+[[The Battle at the Pool of Gibeon]], [[David Mourns for Absalom]], [[The Wise Woman of Tekoa]],
+[[David's Last Words]], [[Sheba's Revolt]], [[The Counsel of Ahithophel and Hushai]], [[David at Mahanaim]],
+[[The Philistine Giants Fall]], [[David and Bathsheba]], and on [[Adullam]], [[The Valley of Rephaim]], [[Bethlehem]],
+[[Pirathon]], and [[Benaiah (son of Jehoiada)]]. Two stale cross-references corrected while there: 19:9–10, 26, 41 in
+[[David Mourns for Absalom]] and [[The Counsel of Ahithophel and Hushai]] were still marked *not yet ingested* and now
+link their passages. Indexes: [[books/index|Books]] (42 / 43), four new people rows and sixteen revised, twenty-three
+place rows, eight theme rows, five new connection rows and four revised, and [[index|Wiki Index]] counts (575 passages,
+503 people, 1147 connections).
+
+Judgment calls: the boundary 23:8–39 as planned (its own heading at 23:8, the total at 23:39, the census at 24:1). Title
+as planned; no other book has a passage by that name, and 1 Chronicles 11:10–47 will need a different title or this page
+the `(2 Samuel)` qualifier. Pages for the Three (each has a feat), none for the Thirty's minor names: they are kept on a
+group page, [[The Thirty]], as [[The Ten Spies]] are; a member who appears elsewhere in the narrative is linked there.
+The Three are qualified by father where a name collides (*Eleazar*, *Shammah*); *Josheb Basshebeth* is unique.
+*Eleazar (son of Dodai)* follows the WEB's kethiv rather than the qere *Dodo*. *Eliam the son of Ahithophel* is recorded
+on [[Eliam (father of Bathsheba)]] as *if the same man*, not given a second page, matching the *Mebunnai* precedent on
+[[Sibbecai]]; the page's earlier note that he would need his own entry is superseded by its new section. No pages for
+the unnamed three of the water episode, *Jehoiada*, *Ariel of Moab*, or the *huge Egyptian*. Gentilics linked to place
+pages only where the derivation is plain (Tekoite, Anathothite, Pirathonite, Gilonite, Carmelite, Beerothite, *of
+Zobah*, *of Gibeah*, *of the brooks of Gaash*, *the Ammonite*); five more (Harodite, Arbathite, Barhumite, Maacathite,
+Arbite) recorded as *possibly* on their place pages, not decided; *Shaalbonite* and *Netophathite* left unlinked
+(no page). [[Lehi]] and [[Ephes Dammim]] get appearance lines for a proposed reading and for Chronicles' *Pasdammim*,
+both marked as not adopted or not stated. *A Lion and a Giant* is filed as a literary parallel, not typology: the
+sequence is shared, the nouns (*maqqēl*/*šēḇeṭ*, sword/spear) are not, and the *weaver's beam* comes only through
+Chronicles. *Who Will Give Me to Drink* rests on the hithpael of *ʾāwâ* plus *mî* and a causative verb; no allusion is
+claimed. The *mišmaʿaṯ* page records that the WEB renders the one noun *council* (1 Samuel 22:14) and *guard* (2 Samuel
+23:23) and does not choose. Lexical claims checked in the WLC: *təšûʿâ ḡəḏôlâ* only Judges 15:18, 1 Samuel 19:5,
+2 Samuel 23:10, 12, 1 Chronicles 11:14; *mišmaʿaṯ* only 1 Samuel 22:14, 2 Samuel 23:23, 1 Chronicles 11:25, Isaiah 11:14;
+*nāsaḵ* with *to Yahweh* only 2 Samuel 23:16, 1 Chronicles 11:18, Numbers 28:7, Hosea 9:4; *ḥălîlâ llî* with Yahweh
+vocative only 23:17 (against *mēYHWH* at 1 Samuel 24:7; 26:11; 1 Kings 21:3); *ʾărîʾēl* lemma 739 only 23:20 and
+1 Chronicles 11:22; *ʾĔlîʿām* only 11:3 and 23:34; the hithpael of *ʾāwâ* in narrative only Numbers 11:4, 34, 2 Samuel
+23:15, 1 Chronicles 11:17. Corrected while drafting: a claim that the hithpael occurs in narrative only in two verses
+widened to four after a prefixed form was found; *from his city, from Giloh* and *in the front of the hottest battle*
+fixed to the stored WEB (*even from Giloh*; *to the forefront*); an elided *not … one of the three* replaced with the WEB's
+*he wasn't included as one of the three*; a wikilink split across a wrap on [[The Thirty]] fixed.
+
+Contradiction between pages: none found. Tensions in the text recorded and left open: Abishai *chief of the three* and
+*a name among the three* but *he wasn't included as one of the three* (23:18–19), with the *thirty* reading recalled, not
+checked; the field fight given to Shammah (23:11–12) and to Eleazar (1 Chronicles 11:12–14), lentils and barley; *eight
+hundred* (23:8) against *three hundred* (1 Chronicles 11:11); *thirty-seven* reached only by counting *the sons of
+Jashen* as one; the dead Asahel and Uriah in the roll; the water episode's period (1 Samuel 22 or 2 Samuel 5). The name
+variants between Samuel and Chronicles are recorded on the parallel page as variants, not narrative contradictions.
+
+Sources: 2 Samuel 23:8–39 from stored WEB (`raw/bible/2 Samuel.md`); WLC versification matches. Comparisons from stored
+WEB as cited on the pages (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel).
+1 Chronicles 11:10–47; 12:8; 27:1–15; 1 Kings 1:8–10, 38; 2:25, 34–35, 46; and Isaiah 29:1–2 checked at bible-api.com
+(`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`,
+`1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and
+`Zeph` for occurrence claims, which cover those files only. Recalled, not checked, and marked so on the pages: *Adino the
+Eznite* as a corruption of *he lifted up his spear*; a *-baal* name behind *Josheb Basshebeth*; the *thirty* reading at
+23:18–19; *Jonathan son of Shammah* at 23:32–33; the concentric arrangement of chapters 21–24; Psalm 106:14 in English.
+Next: David's Census and the Threshing Floor, 2 Samuel 24:1–25, the last pericope of the book.

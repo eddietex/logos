@@ -137,6 +137,18 @@ quench the lamp of Israel* (21:17). Chronicles does not have the episode (1 Chro
 [[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored
 WEB 1 Samuel 17:50; 26:8; 2 Samuel 16:9; 19:21; 21:15–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Chief of the three* — 2 Samuel 23:18–19
+
+*Abishai, the brother of Joab, the son of Zeruiah, was chief of the three. He lifted up his spear against three hundred
+and killed them, and had a name among the three. Wasn't he most honorable of the three? therefore he was made their
+captain. However he wasn't included as one of the three* (23:18–19). The spear is the weapon he asked to use on Saul at
+Hachilah (1 Samuel 26:8). The two statements, *chief of the three* and *he wasn't included as one of the three*, are recorded as
+written; the kethiv at 23:18 is *haššālišî*, the word of 23:8, and the qere *haššəlōšâ*, *the three* (WLC), and the
+reading *thirty* in some ancient versions is recalled, not checked. Chronicles has the same, *more honorable than the
+two* (1 Chronicles 11:21, WEB checked), and gives Jashobeam the same spear-lifting clause (11:11). See
+[[David's Mighty Men]]. Source: stored WEB 1 Samuel 26:8; 2 Samuel 23:18–19. 1 Chronicles 11:11, 20–21 checked at
+bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Volunteers to go down with David into Saul's camp at Hachilah by night — 1 Samuel 26:6–7.
 - Urges David to let him pin Saul to the ground *at one stroke*, and is restrained because Saul is *Yahweh's anointed* —
@@ -153,8 +165,11 @@ WEB 1 Samuel 17:50; 26:8; 2 Samuel 16:9; 19:21; 21:15–17. Hebrew WLC (OpenScri
   today?* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
 - Sent by David after Sheba; pursues with Joab — 2 Samuel 20:6–10, [[Sheba's Revolt]].
 - Kills Ishbibenob, who had nearly killed the faint king — 2 Samuel 21:16–17, [[The Philistine Giants Fall]].
+- Chief of the three, three hundred slain with the spear; *he wasn't included as one of the three* — 2 Samuel 23:18–19, [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:18–19; *chief of the three*; *lifted up his spear against three hundred*; *he
+  wasn't included as one of the three*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *helped him, and struck the Philistine, and killed him*.
 - [[Sheba's Revolt]] — 2 Samuel 20:6, 10; *Take your lord's servants, and pursue after him*; *Joab and Abishai his brother*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; *Shouldn't Shimei be put to death for this?*; *you sons of Zeruiah*.

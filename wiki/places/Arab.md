@@ -11,7 +11,11 @@ A town of Judah's inheritance, listed among the second group of the hill country
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+*Paarai the Arbite* is among David's Thirty (2 Samuel 23:35). That the gentilic names this place is possible and not stated; the wiki
+records it and does not decide. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:35.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:35; possibly, through *Paarai the Arbite*; not decided.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 
 ## Related places

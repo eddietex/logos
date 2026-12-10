@@ -222,7 +222,7 @@ text.
 - [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]] — Balaam's fourth oracle
 - [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]] — *Yahweh's anointed*
 - [[The Vineyard Gone to Thorns - Proverbs 24.30-34, Genesis 3.18, and Isaiah 5.1-7]] — *qôṣ*
-- 2 Samuel 23:8–39 *(not yet ingested; stored WEB)* — *Josheb Basshebeth*
+- [[David's Mighty Men]] (2 Samuel 23:8) — *Josheb Basshebeth*
 - 1 Kings 2:1–10; 1 Chronicles 23:27; 29:29; Psalm 72:20; 132:17; Jeremiah 23:5; 33:15; Isaiah 55:3; Micah 5:2;
   Nehemiah 5:15; Matthew 22:43; Mark 12:36; Acts 1:16; 2:30; 4:25; 13:34 *(not yet ingested; WEB checked)*
 

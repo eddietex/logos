@@ -20,7 +20,14 @@ Hebrew of Chronicles was not checked. No modern site is assigned.
 Source: stored WEB 1 Samuel 17:1; Joshua 15:35. 1 Chronicles 11:13 checked at bible-api.com (`translation=web`),
 2026-11-21. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+Chronicles sets the field fight of David's mighty men *at Pasdammim* (*bappas dammîm*, 1 Chronicles 11:13, WEB checked;
+WLC), *where there was a plot of ground full of barley*; Samuel's account of the same fight names no place (2 Samuel
+23:11–12). *Pas Dammim* and *Ephes Dammim* share the element *dammîm*; whether they are one place is not stated. See
+[[David's Mighty Men]] and [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB
+1 Samuel 17:1; 2 Samuel 23:11–12.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:11–12, through 1 Chronicles 11:13 *Pasdammim*; not named in Samuel.
 - [[Goliath Defies Israel]] — 1 Samuel 17:1; where the Philistines camp.
 
 ## Related places

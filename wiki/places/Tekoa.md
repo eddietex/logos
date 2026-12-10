@@ -29,7 +29,11 @@ in*, is the root of the name as it sounds (the etymology recalled, not checked).
 Source: stored WEB 2 Samuel 14:2, 4, 9; 23:26. WEB 2 Chronicles 11:5–6; 20:20; 1 Chronicles 2:24; Amos 1:1; Jeremiah
 6:1 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+*Ira the son of Ikkesh the Tekoite* is among the Thirty (2 Samuel 23:26), and captain of the sixth month in Chronicles
+(1 Chronicles 27:9, WEB checked). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:26.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:26; *Ira the son of Ikkesh the Tekoite*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2, 4, 9; Joab brings the wise woman from there.
 
 ## Related places

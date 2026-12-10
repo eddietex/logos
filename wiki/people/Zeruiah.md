@@ -75,6 +75,12 @@ to do with you, you sons of Zeruiah?* (2 Samuel 16:10; 19:22, stored WEB). See [
 Sources: stored WEB 1 Samuel 26:6; 2 Samuel 2:13, 18, 32; 3:39; 16:10; 19:22. 1 Chronicles 2:15–16 checked at
 bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), `1Sam` and `2Sam`, 2026-11-30.
 
+### *Joab the son of Zeruiah* — 2 Samuel 23:18, 37
+
+Twice in the list of the mighty men: *Abishai, the brother of Joab, the son of Zeruiah* (23:18) and *armor bearers to
+Joab the son of Zeruiah* (23:37). Two of her three sons are among the mighty men, and the third is named as their
+brother and master. See [[David's Mighty Men]]. Source: stored WEB 2 Samuel 23:18, 24, 37.
+
 ## Timeline / key events
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
 - Named as the mother of Joab and *the three sons of Zeruiah* — Joab, Abishai, and Asahel — at the battle of Gibeon;
@@ -86,8 +92,10 @@ bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphh
 - Named as Abishai's mother when he takes a third of the army against Absalom — 2 Samuel 18:2.
 - Named in Abishai's patronymic and in David's third refusal, *you sons of Zeruiah* — 2 Samuel 19:21–22, [[Shimei and Mephibosheth Meet the King]].
 - Named in Abishai's patronymic when he rescues David from Ishbibenob — 2 Samuel 21:17, [[The Philistine Giants Fall]].
+- Named as the mother of Abishai and Joab in the list of the mighty men — 2 Samuel 23:18, 37, [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:18, 37; not present; *the son of Zeruiah*, twice.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; not present; *Abishai the son of Zeruiah helped him*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–22; not present; *Abishai the son of Zeruiah*; *you sons of Zeruiah*.
 - [[The Death of Absalom]] — 2 Samuel 18:2; not present; *Abishai the son of Zeruiah, Joab's brother*.

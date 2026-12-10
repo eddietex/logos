@@ -1230,7 +1230,18 @@ house, *Isn't my house so with God?*, a clause that can also be read *For my hou
 [[The Fear of God in the Ruler - Genesis 20.11, 2 Samuel 23.3, and Nehemiah 5.15]]. Source: stored WEB 2 Samuel 23:3–5.
 Jeremiah 23:5 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The mighty men whom David had* — 2 Samuel 23:8–39
+
+The king's strength is listed as names: *the mighty men whom David had* (23:8). A wish of the king's, *Oh that someone
+would give me water to drink*, sends three of them through an enemy camp, and he refuses to profit from it (23:15–17).
+He sets Benaiah *over his guard* (23:23), the post Ahimelech once named as David's in Saul's house (1 Samuel 22:14).
+Chronicles frames the same roll as the men who *showed themselves strong with him in his kingdom … to make him king*
+(1 Chronicles 11:10, WEB checked). See [[David's Mighty Men]] and
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. Source: stored WEB 1 Samuel 22:14; 2 Samuel
+23:8, 15–17, 23.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–51; *the head of the nations*; *his king … his anointed … to David and to his offspring*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17, 22; *Don't go out with us to battle any more*; *the lamp of Israel*; *by the hand of David*.

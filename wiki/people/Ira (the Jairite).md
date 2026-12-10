@@ -29,6 +29,9 @@ See [[Sheba's Revolt]] and
 Source: stored WEB Numbers 32:41; Judges 10:3–5; 2 Samuel 8:18; 20:25–26; 23:26, 38. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
+**Not to be confused with** the two Iras of the Thirty, *Ira the son of Ikkesh the Tekoite* and *Ira the
+Ithrite* (2 Samuel 23:26, 38); see [[The Thirty]] and [[David's Mighty Men]].
+
 ## Timeline / key events
 - *Chief minister* (*kōhēn*) to David — 2 Samuel 20:26, [[Sheba's Revolt]]
 

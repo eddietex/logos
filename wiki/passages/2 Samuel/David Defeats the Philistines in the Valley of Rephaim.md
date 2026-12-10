@@ -268,7 +268,7 @@ here, *lord of breaches*, is answered by the name he gives there, *Perez Uzzah*.
 - [[Samson Against the Philistines at Lehi]] (Judges 15:9) — the Philistines *spread themselves in Lehi*
 - [[The Inheritance of Ephraim]] (Joshua 16:10) — Gezer's Canaanites not driven out
 - 2 Samuel 6:1–11 *(not yet ingested)* — *Yahweh had broken out against Uzzah*; Perez Uzzah
-- 2 Samuel 23:13–17 *(not yet ingested)* — the Philistines in the valley of Rephaim; David in the stronghold
+- [[David's Mighty Men]] (2 Samuel 23:13–17) — the Philistines in the valley of Rephaim; David in the stronghold
 - 1 Chronicles 14:8–17 *(not yet ingested)* — the parallel; idols burned; *from Gibeon even to Gezer*
 - Isaiah 28:21 *(not yet ingested)* — *as on Mount Perazim … as in the valley of Gibeon*
 - [[The Philistine Giants Fall]] (2 Samuel 21:15–22) — the Philistines *again*; *David went down*; *hārāp̄â*, *the giant*, the Rephaim's lemma

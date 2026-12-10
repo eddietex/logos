@@ -28,7 +28,13 @@ A town of Judah's inheritance, listed among the first group of the hill country 
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+*Eliam the son of Ahithophel the Gilonite* is among David's Thirty (2 Samuel 23:34). Ahithophel, *the Gilonite, David's
+counselor*, was sent for *from his city, even from Giloh* (15:12), and went home there to die (17:23). See
+[[David's Mighty Men]], [[Ahithophel]], and [[Eliam (father of Bathsheba)]]. Source: stored WEB 2 Samuel 15:12; 17:23;
+23:34.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:34; *Eliam the son of Ahithophel the Gilonite*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:23; *went home, to his city … and was buried in the tomb of his father*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *from his city, even from Giloh*.
 - [[The Cities of Judah]] — Joshua 15:20–63.

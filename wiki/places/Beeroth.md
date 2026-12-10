@@ -27,7 +27,12 @@ identified here with Beeroth Bene Jaakan in the wilderness itinerary.
 
 Source: stored WEB Joshua 9:1–27.
 
+*Naharai the Beerothite, armor bearers to Joab the son of Zeruiah* (2 Samuel 23:37; the qere is singular, *armor
+bearer*, WLC). Beeroth was the town of Rimmon, whose sons murdered Ishbosheth (4:2–3); one of its men carried Joab's
+armor. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 4:2–3; 23:37.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:37; *Naharai the Beerothite*, Joab's armor bearer.
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:2–3, 5, 9; the town of Rimmon and his sons; the Beerothites' flight to
   Gittaim.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.

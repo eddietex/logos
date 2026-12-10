@@ -119,7 +119,7 @@ out* (4), calls for *a man*, and Saul hears and is afraid with everyone else (11
 - **I defy.** *Ḥēraptî* (10, WLC), from *ḥārap̄*, *taunt, reproach* (lemma 2778). In the Hebrew files checked it occurs
   nine times, five of them in this chapter (17:10, 25, 26, 36, 45); the others are Zebulun who *jeopardized their
   lives* (Judges 5:18), the men of Succoth who *taunted* Gideon (Judges 8:15), and two later Philistine defiances
-  (2 Samuel 21:21, now ingested as [[The Philistine Giants Fall]]; 23:9, stored WEB, not yet ingested). David's *takes away the reproach from Israel*
+  (2 Samuel 21:21, now ingested as [[The Philistine Giants Fall]]; 23:9, now ingested as [[David's Mighty Men]]). David's *takes away the reproach from Israel*
   (17:26) uses the related noun *ḥerpâ*. See [[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]].
 - **Today.** *Hayyôm hazzeh* (10, WLC). 17:16 has him come out *morning and evening … forty days* (stored WEB; not yet
   ingested).

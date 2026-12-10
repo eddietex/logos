@@ -611,7 +611,18 @@ comment. In the lament the name is said three times with *my son* five (18:33). 
 [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 2 Samuel 18:28–33. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-09.
 
+### *These are the names of the mighty men* — 2 Samuel 23:8, 18, 22
+
+The list opens with the formula of the genealogies and rosters, *ʾēlleh šəmôṯ*, *These are the names* (23:8; Genesis
+46:8; Exodus 1:1; Numbers 13:16), and twice gives *a name* as a reward: Abishai *had a name among the three* (23:18), and
+Benaiah *had a name among the three mighty men* (23:22), *wəlô šēm*. The Thirty get nothing but their names. Several of
+the names differ in Chronicles (*Josheb Basshebeth* and *Jashobeam*; *Mebunnai* and *Sibbecai*), recorded on
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. See [[David's Mighty Men]] and [[The Thirty]].
+Source: stored WEB Genesis 46:8; Exodus 1:1; Numbers 13:16; 2 Samuel 23:8, 18, 22. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
 - [[The Death of Absalom]] — 2 Samuel 18:18; *He called the pillar after his own name. It is called Absalom's monument*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:27; the unnamed sons and *one daughter, whose name was Tamar*.

@@ -42,6 +42,12 @@ mention (11:3, 6, 17, 21, 24), and the man so called is the one who swears not t
 Judah* are in the field (11:11). His name carries *Yah*. See [[David and Bathsheba]]. Source: stored WEB 2 Samuel 11;
 23:39.
 
+### *Uriah the Hittite: thirty-seven in all* — 2 Samuel 23:39
+
+The roll of David's mighty men ends on a Hittite, one of four men in it named as foreigners or from foreign lands
+(Zobah, Ammon, perhaps Maacah). See [[David's Mighty Men]] and [[Uriah the Hittite]]. Source: stored WEB 2 Samuel
+23:34–39.
+
 ## Timeline / key events
 
 - Heth, son of Canaan — [[The Table of Nations]].
@@ -55,6 +61,7 @@ Judah* are in the field (11:11). His name carries *Yah*. See [[David and Bathshe
 
 ## Appears in
 
+- [[David's Mighty Men]] — 2 Samuel 23:39; [[Uriah the Hittite]], the last of the Thirty.
 - [[David and Bathsheba]] — 2 Samuel 11:3, 6, 17, 21, 24; [[Uriah the Hittite]].
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; [[Ahimelech the Hittite]] among David's companions.
 - [[The Table of Nations]] — Genesis 10:15.

@@ -401,6 +401,16 @@ given. The Philistine who *defied Israel* (21:21) uses Goliath's verb (1 Samuel 
 [[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored
 WEB 1 Samuel 17:10, 25; 2 Samuel 8:1; 21:15–22.
 
+### *When they defied the Philistines* — 2 Samuel 23:9–17
+
+The enemy of every feat of the Three. Israel *defied the Philistines* (*bəḥārəp̄ām*, Goliath's verb turned back on them)
+and then *had gone away* while Eleazar struck them *until his hand was weary* (23:9–10); they *gathered together into a
+troop* at a field of lentils and Shammah held it (23:11–12); their *troop* camped *in the valley of Rephaim* and their
+*garrison* held Bethlehem when three of David's men broke through *the army of the Philistines* for water (23:13–16).
+After Eleazar's fight, *the people returned after him only to take plunder* (*ləp̄aššēṭ*), the verb of the Philistines
+at Gilboa, *when the Philistines came to strip the slain* (1 Samuel 31:8). See [[David's Mighty Men]]. Source: stored WEB
+1 Samuel 31:8; 2 Samuel 23:9–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -438,6 +448,7 @@ WEB 1 Samuel 17:10, 25; 2 Samuel 8:1; 21:15–22.
 - Named in Abner's word of Yahweh: David will save Israel *out of the hand of the Philistines* — 2 Samuel 3:18.
 - Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
 - War *again*: four champions *born to the giant* killed by David's servants at Gob and Gath — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
+- Struck by Eleazar and Shammah; garrison in Bethlehem broken through for water — 2 Samuel 23:9–17, [[David's Mighty Men]]
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9; not present; *he saved us out of the hand of the Philistines*.
@@ -493,6 +504,8 @@ WEB 1 Samuel 17:10, 25; 2 Samuel 8:1; 21:15–22.
 - [[Saul's Rash Oath]] — 1 Samuel 14:30–31, 36, 46; struck to Aijalon, spared the night raid, and gone *to their own place*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:12; *where the Philistines had hanged them*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *The Philistines had war again with Israel*; four sons of the giant.
+- [[David's Mighty Men]] — 2 Samuel 23:9–17; *defied*; *gathered together into a troop*; *the garrison of the
+  Philistines was then in Bethlehem*.
 
 ## Related people
 

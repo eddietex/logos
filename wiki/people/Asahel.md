@@ -57,6 +57,14 @@ Sources: stored WEB Deuteronomy 5:32; 17:11, 20; 28:14; 2 Samuel 2:18–23, 30, 
 2:15–16; 11:26; 27:7 checked at bible-api.com (`translation=web`), 2026-11-30; not stored. Hebrew WLC (OpenScriptures
 morphhb), `2Sam` and `1Chr`, 2026-11-30.
 
+### *One of the thirty* — 2 Samuel 23:24
+
+*Asahel the brother of Joab was one of the thirty* (23:24) is the first line of the roll of the Thirty, which ends on
+*Uriah the Hittite* (23:39). Both men are dead by the time the list stands in the book: Asahel at Gibeon (2:23), Uriah at
+Rabbah (11:17). The roll is therefore not a muster of the living at one moment. Chronicles opens its list of *the mighty
+men of the armies* with him too (1 Chronicles 11:26, WEB checked), and gives him the fourth month's division (27:7,
+recorded above). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 2:23; 11:17; 23:24, 39.
+
 ## Timeline / key events
 - Present with Joab and Abishai at the battle by the pool of Gibeon; described as *light of foot as a wild gazelle* —
   2 Samuel 2:18.
@@ -65,8 +73,10 @@ morphhb), `2Sam` and `1Chr`, 2026-11-30.
 - Counted apart from the nineteen other dead of David's men; buried in his father's tomb in Bethlehem — 2 Samuel 2:30,
   32.
 - His blood avenged on Abner by Joab and Abishai in the gate of Hebron — 2 Samuel 3:27, 30.
+- Heads the roll of the Thirty — 2 Samuel 23:24, [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:24; dead; *Asahel the brother of Joab was one of the thirty*.
 - [[Joab Murders Abner]] — 2 Samuel 3:27, 30; dead; *for the blood of Asahel his brother*, the stated motive for
   Abner's murder.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18–23, 30, 32; pursues Abner, ignores two warnings, killed with the

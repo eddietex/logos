@@ -14,8 +14,7 @@ tags: [connection]
 - [[Samson Against the Philistines at Lehi]] — **Judges 15:15–16** — *He found a fresh jawbone of a donkey, put out
   his hand, took it, and struck a thousand men with it. Samson said, "With the jawbone of a donkey, heaps
   on heaps; with the jawbone of a donkey I have struck a thousand men."* (stored WEB)
-- **2 Samuel 23:11–12** — Shammah son of Agee in the lentil field (WEB, checked at bible-api.com)
-  *(not yet ingested)*
+- [[David's Mighty Men]] — **2 Samuel 23:11–12** — Shammah son of Agee in the lentil field (stored WEB)
 
 ## Analysis
 
@@ -77,3 +76,15 @@ refrain, *Yahweh worked a great victory* (WLC; WEB at bible-api.com), which the 
 above in English only. The WLC of 2 Samuel 23:11 has *laḥayyâ*, *into a troop*, tagged as *company*
 (lemma 2416); a proposal to read it as *at Lehi* is reported, not checked. See [[Samson Against the Philistines at Lehi]].
 Sources: stored WEB Judges 15:11–18; Hebrew WLC (`Judg.xml`, `2Sam.xml`), 2026-11-16.
+
+### 2 Samuel 23:11–12 ingested — the Hebrew openings match
+
+Checked now in the WLC: *wəʾaḥărāyw šammāʾ ben-ʾāḡēʾ hārārî* (2 Samuel 23:11) and *wəʾaḥărāyw hāyâ šamgar ben-ʿănāṯ*
+(Judges 3:31). Both open *and after him*, then a name and a patronymic; Judges has *hāyâ*, *was*, which Samuel lacks.
+Shammah *killed the Philistines* in the same three words Shamgar *struck … the Philistines*, *wayyaḵ ʾeṯ-pəlištîm*
+(23:12; Judges 3:31). The saving word differs: Shamgar *also saved Israel* (*wayyōšaʿ*); of Shammah, *Yahweh worked a
+great victory* (*təšûʿâ*), the noun of Samson's prayer (Judges 15:18). In Samuel the act is the man's and the saving is
+Yahweh's; in Judges 3:31 both are Shamgar's. Chronicles tells the field fight of Eleazar, not Shammah, and puts it at
+Pasdammim in a field of barley (1 Chronicles 11:13–14, WEB checked). The earlier sentence above, that the 2 Samuel WLC
+file was not read, is kept for its date. See [[David's Mighty Men]] and [[Shammah (son of Agee)]]. Sources: stored WEB
+Judges 3:31; 15:18; 2 Samuel 23:11–12. Hebrew WLC (`Judg.xml`, `2Sam.xml`), 2026-12-09.

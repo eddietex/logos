@@ -17,7 +17,7 @@ the mulberry trees* when he hears *the sound of marching in the tops* (5:23–24
 Gezer* (5:25). The border lists locate the valley at the end of the mountain west of the valley of Hinnom, that is,
 next to [[Jerusalem]] (Joshua 15:8; 18:16). An army there stands between the new capital and Bethlehem. 2 Samuel 23:13
 puts *the troop of the Philistines* in this valley again while David is *in the stronghold* and their garrison holds
-Bethlehem (stored WEB; not yet ingested). Isaiah 17:5 uses it as a gleaner's field (WEB checked; not yet ingested). The
+Bethlehem (stored WEB; now [[David's Mighty Men]]). Isaiah 17:5 uses it as a gleaner's field (WEB checked; not yet ingested). The
 name, *valley of the Rephaim*, recalls the old giant race (Deuteronomy 2:11, 20; 3:11, 13), but 2 Samuel 5 draws nothing
 from it.
 
@@ -36,7 +36,12 @@ The mountain reached west of the valley of Hinnom lies at the northern extremity
 
 Source: stored WEB Joshua 15:1–12. No precise modern location or unstated biography is asserted.
 
+*The troop of the Philistines was encamped in the valley of Rephaim* (2 Samuel 23:13), while David was *in the
+stronghold* and three of his men broke through for water from Bethlehem. See [[David's Mighty Men]]. Source: stored WEB
+2 Samuel 23:13–16.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:13; *the troop of the Philistines was encamped in the valley of Rephaim*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:18, 22; the Philistines spread out
   here twice.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.

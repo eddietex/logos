@@ -368,7 +368,8 @@ goes home to die.
 - [[A Multitude of Counselors - Proverbs 11.14 and Exodus 18]] — counsel and its outcome
 - [[The Death of Absalom]] (2 Samuel 18:7, 9–17) — the *slaughter*; Absalom in battle and in the pit; the people turned
   back after one man is struck
-- 2 Samuel 19:26; 23:34 *(not yet ingested; stored WEB)* — Mephibosheth's donkey; *Eliam the son of Ahithophel*
+- [[Shimei and Mephibosheth Meet the King]] (2 Samuel 19:26) — Mephibosheth's donkey
+- [[David's Mighty Men]] (2 Samuel 23:34) — *Eliam the son of Ahithophel*
 - 1 Kings 1:9, 25, 34, 39; 2:40; 4:20; 6:16; 13:13; 2 Kings 11:12; 20:1 *(WEB checked)*
 - Psalm 33:10; 105:39; Isaiah 8:10; 40:26; Ezra 4:5; Nehemiah 4:15; Hosea 13:8; Amos 9:9; Nahum 2:12 *(WEB checked)*
 - Matthew 27:5 *(WEB checked)* — *He went away and hanged himself*

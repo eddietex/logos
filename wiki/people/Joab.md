@@ -257,6 +257,15 @@ at Abel a woman on the wall throws him a head. See [[Sheba's Revolt]], [[Amasa]]
 [[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]], and
 [[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Named three times, never listed — 2 Samuel 23:18, 24, 37
+
+The list of David's mighty men names Joab three times and does not include him: *Abishai, the brother of Joab* (23:18),
+*Asahel the brother of Joab* (23:24), and *Naharai the Beerothite, armor bearers to Joab the son of Zeruiah* (23:37; the
+qere is singular, *armor bearer*). Both of his brothers are in it; Asahel is dead (2:23). His armor bearer comes from
+Beeroth, the town of Ishbosheth's murderers (4:2–3). The text does not say why the commander of the army (8:16; 20:23)
+is not among the mighty men. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 2:23; 4:2–3;
+8:16; 20:23; 23:18, 24, 37. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -285,8 +294,12 @@ at Abel a woman on the wall throws him a head. See [[Sheba's Revolt]], [[Amasa]]
 - Not present; displaced as commander by Amasa on David's oath — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]].
 - Kills Amasa at Gibeon; besieges Abel; receives Sheba's head; *over all the army of Israel* — 2 Samuel 20:7–23,
   [[Sheba's Revolt]].
+- Named as brother of Abishai and Asahel and master of Naharai, but not listed among the mighty men — 2 Samuel
+  23:18, 24, 37, [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:18, 24, 37; not present; *the brother of Joab*; *armor bearers to Joab the son
+  of Zeruiah*.
 - [[Sheba's Revolt]] — 2 Samuel 20:7–23; *Is it well with you, my brother?*; *I'm listening*; *Just deliver him*; *over all the
   army of Israel*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 22; not present; *captain of the army … instead of Joab*; *you sons of Zeruiah*.

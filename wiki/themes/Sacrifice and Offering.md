@@ -1025,7 +1025,18 @@ Samuel had anointed David under a sacrifice Yahweh supplied (1 Samuel 16:2–5),
 [[A Sacrifice for Cover - 1 Samuel 16.2, 20.6, and 2 Samuel 15.7-12]]. Source: stored WEB 1 Samuel 9:13, 22; 16:2–5;
 2 Samuel 15:7–12. Hebrew WLC, 2026-12-09.
 
+### *Poured it out to Yahweh* — 2 Samuel 23:16
+
+*He would not drink of it, but poured it out to Yahweh* (*wayyassēḵ ʾōṯām layhwh*, 23:16). *Nāsaḵ* is the verb of the
+drink offering: Jacob at Bethel *poured out a drink offering* on the pillar (Genesis 35:14), and the daily offering's
+*pour out a drink offering of strong drink to Yahweh* (Numbers 28:7). What David pours is water, at no altar and with no
+priest, and the reason he gives is the cost to the men, not a law. Mizpah's water was *poured … out before Yahweh* with
+the other verb, *šāp̄aḵ* (1 Samuel 7:6). See [[David's Mighty Men]] and
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]. Source: stored WEB Genesis 35:14; Numbers 28:7;
+1 Samuel 7:6; 2 Samuel 23:16–17. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Key passages
+- [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:13, 17–18; an ox and a fatling at six paces; burnt offerings and peace offerings before Yahweh.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:19; *If it is so that Yahweh has stirred you up against

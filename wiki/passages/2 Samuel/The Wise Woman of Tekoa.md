@@ -418,7 +418,7 @@ his death. See [[The Sword Will Never Depart - Nathan's Sentence on David's Hous
 - 2 Samuel 19:27, 35 *(not yet ingested; stored WEB)* — *as an angel of God*; *Can I discern between good and bad?*
 - [[Sheba's Revolt]] (2 Samuel 20:16–22) — the wise woman of Abel and Joab
 - [[The Wise Women of Tekoa and Abel - 2 Samuel 14 and 20]] — the two wise women
-- 2 Samuel 23:26 *(not yet ingested; stored WEB)* — *Ira the son of Ikkesh the Tekoite*
+- [[David's Mighty Men]] (2 Samuel 23:26) — *Ira the son of Ikkesh the Tekoite*
 - 2 Kings 6:26–29 *(not yet ingested; WEB checked)* — *Help, my lord, O king!*
 - Amos 1:1 *(not yet ingested; WEB checked)* — *the herdsmen of Tekoa*
 - [[The Philistine Giants Fall]] (2 Samuel 21:17) — *quench my coal*; *quench the lamp of Israel* — [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]

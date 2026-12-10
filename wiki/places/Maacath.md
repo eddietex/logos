@@ -28,7 +28,11 @@ The land of the Maacathites, named with Geshur as a border of Og's kingdom of Ba
 
 Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No modern site is assigned.
 
+*Eliphelet the son of Ahasbai, the son of the Maacathite* is among David's Thirty (2 Samuel 23:34). That the gentilic names this place is possible and not stated; the wiki
+records it and does not decide. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:34.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:34; possibly, through *Eliphelet the son of Ahasbai, the son of the Maacathite*; not decided.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6, 8; *the king of Maacah with one thousand men*, hired by Ammon.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Kings Struck Down]] — Joshua 12:1–24

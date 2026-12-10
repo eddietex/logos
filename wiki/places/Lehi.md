@@ -35,6 +35,8 @@ See [[Samson Against the Philistines at Lehi]]. Source: stored WEB Judges 15:9�
 (OpenScriptures morphhb, `Judg.xml`, `2Sam.xml`), 2026-11-16.
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:11; *into a troop* (*laḥayyâ*), which some propose to read *at Lehi*;
+  not adopted.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:9–19; the Philistine camp, the jawbone, and the
   spring.
 

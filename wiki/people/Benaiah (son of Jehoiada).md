@@ -21,7 +21,7 @@ Pelethites* (WLC). The second list (20:23) and the Chronicles parallel (18:17) h
 it here. *Benaiah son of Jehoiada* is one of the most frequent patronymic pairs in the WLC files checked: 2 Samuel
 8:18; 20:23; 23:20, 22; twelve verses of 1 Kings 1–4; and 1 Chronicles 11, 18, and 27.
 
-**Ahead (stored WEB; not yet ingested).** *Benaiah the son of Jehoiada, the son of a valiant man of Kabzeel*, struck the
+**Ahead (stored WEB; 23:20–23 now ingested as [[David's Mighty Men]], below).** *Benaiah the son of Jehoiada, the son of a valiant man of Kabzeel*, struck the
 two sons of Ariel of Moab, killed a lion in a pit on a snowy day, and took an Egyptian's spear from his hand and killed
 him with it (23:20–21); *David set him over his guard* (23:23). In 1 Kings he takes Solomon's side against Adonijah
 (1:8, 38), executes Adonijah, Joab, and Shimei at Solomon's word (2:25, 34, 46), and is *put … in his place over the
@@ -38,13 +38,34 @@ joined by *and*; here and in 1 Chronicles 18:17 he is *over* them. The written t
 2 Kings 11:4, 19 (WLC), read *hakkərēṯî*. See [[Sheba's Revolt]] and
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB 2 Samuel 20:1–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *The son of a valiant man of Kabzeel* — 2 Samuel 23:20–23
+
+*Benaiah the son of Jehoiada, the son of a valiant man of Kabzeel, who had done mighty deeds, killed the two sons of
+Ariel of Moab. He also went down and killed a lion in the middle of a pit in a time of snow. He killed a huge Egyptian,
+and the Egyptian had a spear in his hand; but he went down to him with a staff, and plucked the spear out of the
+Egyptian's hand, and killed him with his own spear* (23:20–21). The Hebrew has *the two ʾărîʾēl of Moab*, with no
+*sons* (WLC); the lion's *pit* (*habbōʾr*) is spelled as *the well* of Bethlehem five verses before. The lion, the giant,
+the staff, and the enemy killed with his own weapon are David's at Elah (1 Samuel 17:34–51); see
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]].
+
+*He was more honorable than the thirty, but he didn't attain to the three. David set him over his guard* (23:23).
+*Mišmaʿaṯ*, *guard*, is the noun of 1 Samuel 22:14, where Ahimelech said David was attached to Saul's *mišmaʿaṯ* and
+*honorable* (*niḵbāḏ*) in his house; see [[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. The
+Cherethites and Pelethites of 8:18 and 20:23 are presumably the same guard; the text does not say so. Chronicles makes
+him captain of the third month's division, *the mighty man of the thirty, and over the thirty* (1 Chronicles 27:5–6,
+WEB checked). *Benaiah the Pirathonite* (23:30) is another man. See [[David's Mighty Men]]. Source: stored WEB
+1 Samuel 17:34–51; 22:14; 2 Samuel 8:18; 20:23; 23:20–23, 30. 1 Chronicles 11:22–25; 27:5–6 checked at bible-api.com,
+2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
-- His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23 *(not yet ingested)*
+- His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23, [[David's Mighty Men]]
 - Commander of Solomon's army in Joab's place — 1 Kings 2:35 *(not yet ingested)*
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:20–23; the two of Moab, the lion in the pit, the Egyptian killed with his own
+  spear; *David set him over his guard*.
 - [[Sheba's Revolt]] — 2 Samuel 20:23; *over the Cherethites and over the Pelethites* (written *hakkārî*, read *hakkərēṯî*).
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *and the Cherethites and the Pelethites*.
 

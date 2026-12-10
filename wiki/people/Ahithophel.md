@@ -81,6 +81,14 @@ himself* of Judas (27:5, WEB checked) is traced on
 Source: stored WEB 2 Samuel 12:11–12; 15:31; 16:15–17:23. WEB 2 Kings 20:1; Nahum 2:12; Matthew 27:5 checked at
 bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Eliam the son of Ahithophel the Gilonite* — 2 Samuel 23:34
+
+The roll of the Thirty names his son: *Eliam the son of Ahithophel the Gilonite* (23:34). Bathsheba was *the daughter of
+Eliam* (11:3). The text does not say the two Eliams are one man; if they are, the counselor who went over to Absalom
+(15:12) and advised him to go in to his father's concubines (16:21) was Bathsheba's grandfather, and his son served with
+Uriah in the same roll. The wiki records this and does not decide it; see [[Eliam (father of Bathsheba)]]. See
+[[David's Mighty Men]]. Source: stored WEB 2 Samuel 11:3; 15:12; 16:21; 23:34, 39.
+
 ## Timeline / key events
 - Sent for by Absalom from Giloh as the conspiracy grows at Hebron — 2 Samuel 15:12, [[Absalom's Conspiracy]].
 - Named among the conspirators; David prays against his counsel and sends Hushai — 2 Samuel 15:31–34,
@@ -88,8 +96,10 @@ bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphh
 - His counsel *as if a man inquired at the inner sanctuary of God*; the concubines — 2 Samuel 16:20–23,
   [[The Counsel of Ahithophel and Hushai]].
 - His counsel defeated; goes home to Giloh and hangs himself — 2 Samuel 17:1–23, [[The Counsel of Ahithophel and Hushai]].
+- Named as father of Eliam, one of the Thirty — 2 Samuel 23:34, [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:34; not present; *Eliam the son of Ahithophel the Gilonite*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–17:23; *Go in to your father's concubines*; *as if a man inquired at the
   inner sanctuary of God*; *I will strike the king only*; *the good counsel of Ahithophel* defeated; *hanged himself*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31, 34; *Ahithophel is among the conspirators*; *turn the counsel of

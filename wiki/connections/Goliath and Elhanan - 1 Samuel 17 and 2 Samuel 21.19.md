@@ -73,3 +73,12 @@ kill *Goliath the Gittite*. See [[Elhanan (son of Jaare-Oregim)]] and
 [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 1 Samuel 17:50–51; 2 Samuel
 21:16, 19, 22; 23:24; 1 Chronicles 20:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
 (OpenScriptures morphhb), `2Sam` and `1Chr`, 2026-12-09.
+
+### 2 Samuel 23:24 ingested
+
+*Elhanan the son of Dodo of Bethlehem* stands second in the roll of the Thirty (23:24; 1 Chronicles 11:26, WEB checked).
+He shares the name and the town with the Elhanan of 21:19, not the father. The wiki keeps him on [[The Thirty]] and does
+not identify him with [[Elhanan (son of Jaare-Oregim)]]; the contradiction recorded above is unchanged. The same list
+gives Benaiah a fight with a giant foreigner whose spear, in Chronicles, was *like a weaver's beam* (1 Chronicles 11:23);
+see [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]] and [[David's Mighty Men]]. Source: stored WEB
+2 Samuel 21:19; 23:21, 24.

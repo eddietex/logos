@@ -41,6 +41,10 @@ was, *whether for death or for life* (15:21); in the battle the king stays in th
 Source: stored WEB Ruth 1:8–17; 2 Samuel 15:18–22; 18:2, 5, 12; 23:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-09;
 *ʾIttay* (lemma 863) occurs at 2 Samuel 15:19, 21–22; 18:2, 5, 12; 23:29; 1 Chronicles 11:31 in the files checked.
 
+**Not to be confused with** *Ittai the son of Ribai of Gibeah of the children of Benjamin*, one of the
+Thirty (2 Samuel 23:29; *Ithai*, 1 Chronicles 11:31), a Benjamite from Saul's town; see [[The Thirty]] and
+[[David's Mighty Men]].
+
 ## Timeline / key events
 - Passes before the king with six hundred Gittites; told to return; swears to go with David *whether for death or for
   life*; crosses with his men and their little ones — 2 Samuel 15:18–22, [[David Flees Jerusalem]].

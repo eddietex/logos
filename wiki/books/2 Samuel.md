@@ -676,6 +676,27 @@ of a spear*, Goliath's weapon in 1 Samuel 17:7 and 2 Samuel 21:19 (23:6–7). 1 
 [[The Fear of God in the Ruler - Genesis 20.11, 2 Samuel 23.3, and Nehemiah 5.15]], and
 [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]].
 
+[[David's Mighty Men]] (23:8–39) names the servants of 21:22. *These are the names of the mighty men whom David had*
+(23:8): first the Three, each with one feat against the Philistines — [[Josheb Basshebeth]], *eight hundred slain at one
+time*; [[Eleazar (son of Dodai)]], who fought on after *the men of Israel had gone away* until *his hand froze to the
+sword*; and [[Shammah (son of Agee)]], who *stood in the middle* of a field of lentils, introduced in Shamgar's words
+(Judges 3:31) — and twice *Yahweh worked a great victory* (23:10, 12). Then the water: with David *in the stronghold* by
+the cave of Adullam and a Philistine garrison in Bethlehem, *David longed, and said, "Oh that someone would give me water
+to drink from the well of Bethlehem"* (23:15), in the grammar of the wilderness craving for meat (Numbers 11:4); three men
+break through the Philistine camp to bring it, *but he would not drink of it, but poured it out to Yahweh*, saying *Isn't
+this the blood of the men who risked their lives to go?* (23:16–17). [[Abishai]] is *chief of the three* and yet *he
+wasn't included as one of the three* (23:18–19), a tension recorded as written; [[Benaiah (son of Jehoiada)]] kills *the two … of Moab*, a
+lion in a pit, and a huge Egyptian with his own spear, David's feats at Elah in another man's hands, and is set *over
+his guard* (*mišmaʿaṯ*), the word Ahimelech used of David at Saul's court (23:20–23; 1 Samuel 22:14). Last come
+[[The Thirty]], names and towns only, from the dead Asahel to *Uriah the Hittite: thirty-seven in all* (23:24–39), with
+a man of Zobah, an Ammonite, and *Eliam the son of Ahithophel* among them. Chronicles puts the same roll at the start of
+the reign, *to make him king* (1 Chronicles 11:10). See
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]],
+[[Who Will Give Me to Drink - Numbers 11.4 and 2 Samuel 23.15]],
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]],
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]], and
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]].
+
 ## Structure
 
 1. **The news and the lament** (1) — the Amalekite at Ziklag; David's lament for Saul and Jonathan.
@@ -736,7 +757,7 @@ merge, or reorder them freely.
 - [x] [[The Philistine Giants Fall]] — 2 Samuel 21:15–22
 - [x] [[David's Song of Deliverance]] — 2 Samuel 22:1–51
 - [x] [[David's Last Words]] — 2 Samuel 23:1–7
-- [ ] David's Mighty Men — 2 Samuel 23:8–39
+- [x] [[David's Mighty Men]] — 2 Samuel 23:8–39
 - [ ] David's Census and the Threshing Floor — 2 Samuel 24:1–25
 
 ## Key themes
@@ -962,6 +983,12 @@ merge, or reorder them freely.
 - [[Covenant]] and [[Hope]] — *an everlasting covenant, ordered in all things, and sure … although he doesn't make it
   grow* (23:5)
 - [[Judgment]] — the ungodly *as thorns*, *utterly burned with fire in their place* (23:6–7)
+- [[War]] and [[Redemption]] — *his hand froze to the sword; and Yahweh worked a great victory that day* (23:10, 12)
+- [[Blood]], [[Sacrifice and Offering]], and [[Life and Death]] — *poured it out to Yahweh*; *Isn't this the blood of the
+  men who risked their lives to go?* (23:16–17)
+- [[Names and Naming]] — *These are the names of the mighty men*; *had a name among the three* (23:8, 18, 22)
+- [[Kingship and Empire]] — *David set him over his guard* (23:23)
+- [[The Nations]] — a man of Zobah, an Ammonite, and a Hittite among the Thirty (23:36–39)
 
 ## Key people
 - [[David]] — king at Hebron, then over all Israel; *Who am I, Lord Yahweh?* (7:18)
@@ -1088,6 +1115,10 @@ merge, or reorder them freely.
 - [[David]] and [[Jesse]] — *David the son of Jesse says*; *the anointed of the God of Jacob, the sweet psalmist of
   Israel* (23:1)
 - [[God]] — *the God of Israel … the Rock of Israel*; *an everlasting covenant* (23:3, 5)
+- [[Josheb Basshebeth]], [[Eleazar (son of Dodai)]], and [[Shammah (son of Agee)]] — the Three (23:8–12)
+- [[Abishai]] and [[Benaiah (son of Jehoiada)]] — honored above the Thirty, not of the Three (23:18–23)
+- [[The Thirty]] — from [[Asahel]] to [[Uriah the Hittite]], *thirty-seven in all* (23:24–39); with
+  [[Eliam (father of Bathsheba)]], if the same man, *the son of* [[Ahithophel]] (23:34)
 
 ## Key places
 - [[Ziklag]] — where David hears the news (1:1)
@@ -1178,3 +1209,6 @@ merge, or reorder them freely.
 - [[Gath]] — *These four were born to the giant in Gath* (21:20, 22)
 - [[Bethlehem]] — Elhanan *the Bethlehemite* (21:19)
 - [[Sheol]] — *The cords of Sheol were around me* (22:6)
+- [[Adullam]] and [[The Valley of Rephaim]] — the cave and the stronghold; the Philistine troop (23:13–14)
+- [[Bethlehem]] — *the well of Bethlehem, which is by the gate* (23:15–16)
+- [[Kabzeel]] — Benaiah's father's town (23:20)

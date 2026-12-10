@@ -3746,6 +3746,15 @@ The departure is *according to the commandment of Yahweh by Moses* (13), and the
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### *Yahweh worked a great victory* — 2 Samuel 23:10, 12, 16–17
+
+Twice in the list of David's mighty men the narrator gives the victory to Yahweh: *and Yahweh worked a great victory
+that day* (23:10), *and Yahweh worked a great victory* (23:12), *təšûʿâ ḡəḏôlâ*, the phrase of Samson's prayer (Judges
+15:18) and of Jonathan's defence of David (1 Samuel 19:5). Eleazar's hand clings to the sword and Shammah stands in the
+field, and the victory is Yahweh's. The water from Bethlehem is *poured … out to Yahweh*, and David's refusal is spoken
+to him: *Be it far from me, Yahweh* (23:16–17). See [[David's Mighty Men]]. Source: stored WEB 2 Samuel 23:10–17;
+Judges 15:18; 1 Samuel 19:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -4171,8 +4180,11 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   named rock, fortress, shield, horn, high tower, lamp — [[David's Song of Deliverance]]
 - His Spirit speaks by David; *the God of Israel … the Rock of Israel* gives the oracle of the just ruler; makes with
   David *an everlasting covenant, ordered in all things, and sure* — [[David's Last Words]]
+- Works *a great victory* by Eleazar and Shammah; receives the water of Bethlehem poured out — [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
+  it far from me, Yahweh*.
 - [[David's Last Words]] — 2 Samuel 23:1–5; *Yahweh's Spirit spoke by me*; *the God of Jacob*; *the God of Israel*;
   *the Rock of Israel*; *he has made with me an everlasting covenant*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:1–51; *Yahweh is my rock, my fortress, and my deliverer*; *He heard my

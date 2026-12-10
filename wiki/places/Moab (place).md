@@ -351,7 +351,15 @@ The prophets then write at length against it: Isaiah 15–16, Jeremiah 48 at for
 (15:15) — *ʾêlê môʾāb*, literally *the rams of Moab* (WLC), the WEB taking it as *leaders*. **It is the
 first time Moab appears in Exodus.** See [[The Song of the Sea]].
 
+### *The two … of Moab* — 2 Samuel 23:20
+
+Benaiah *killed the two sons of Ariel of Moab* (23:20). The Hebrew is *šənê ʾărîʾēl môʾāḇ*, *the two ʾărîʾēl of
+Moab*, with no *sons* (WLC); the WEB supplies it here and at 1 Chronicles 11:22. Whether *Ariel* is a man, a title, or a
+word for a kind of warrior is not decided. The feat is undated; David's war with Moab is told at 8:2. See
+[[David's Mighty Men]]. Source: stored WEB 2 Samuel 8:2; 23:20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:20; *the two sons of Ariel of Moab* (WEB; no *sons* in the Hebrew).
 - [[David's Victories and Officials]] — 2 Samuel 8:2, 12; struck, measured with the line, servants bringing tribute.
 - [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his father and mother with the king of Moab.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; among the enemies Saul fought *on every side*.

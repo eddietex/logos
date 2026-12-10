@@ -40,7 +40,11 @@ Carmelitess* (WEB checked). See [[Abigail (wife of David)]] and [[Sons Born to D
 
 Source: stored WEB 2 Samuel 3:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30. WEB 1 Chronicles 3:1 checked at bible-api.com (`translation=web`), 2026-11-30.
 
+*Hezro the Carmelite* (written *Hezro*, read *Hezrai*, WLC) is among David's Thirty (2 Samuel 23:35), from the town of
+Nabal and Abigail. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:35.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:35; *Hezro the Carmelite*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Abigail the wife of Nabal the Carmelite*, mother of Chileab.
 - [[David Anointed King over Judah]] — 2 Samuel 2:2; *Abigail the wife of Nabal the Carmelite* goes up with David to Hebron.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:2, 5, 7, 40; Nabal's shearing and possessions; where David's servants

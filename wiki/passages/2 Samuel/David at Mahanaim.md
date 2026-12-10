@@ -239,7 +239,7 @@ is promised; the only speech is about the people. See
 - [[The Death of Absalom]] (2 Samuel 18:2) — Joab with David
 - [[Shimei and Mephibosheth Meet the King]] (2 Samuel 19:13), [[Barzillai and the Quarrel over the King]] (19:31–40),
   and [[Sheba's Revolt]] (20:4–10) — Amasa offered the army; Barzillai at the Jordan; Amasa killed
-- 2 Samuel 23:11 *(not yet ingested; stored WEB)* — the field of lentils
+- [[David's Mighty Men]] (2 Samuel 23:11) — the field of lentils
 - 1 Chronicles 2:13–17; 1 Kings 2:5, 7, 32; 4:14; Ezra 2:61; Isaiah 21:14; 29:8; Psalm 107:4–5; Matthew 25:35
   *(WEB checked)*
 

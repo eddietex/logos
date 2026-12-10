@@ -11,7 +11,12 @@ A town of Judah's inheritance, listed among the farthest cities of Judah toward 
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+Benaiah son of Jehoiada is *the son of a valiant man of Kabzeel, who had done mighty deeds* (2 Samuel 23:20;
+1 Chronicles 11:22, WEB checked). It is the first time the town is tied to a person. See [[David's Mighty Men]] and
+[[Benaiah (son of Jehoiada)]]. Source: stored WEB Joshua 15:21; 2 Samuel 23:20.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:20; Benaiah, *the son of a valiant man of Kabzeel*.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 
 ## Related places

@@ -35,12 +35,21 @@ See [[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 
 WEB 1 Samuel 16:18; 17:4, 7, 50–51; 2 Samuel 21:19; 23:24. 1 Chronicles 11:26; 20:5 checked at bible-api.com
 (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Elhanan the son of Dodo of Bethlehem* — 2 Samuel 23:24
+
+The roll of the Thirty has a second Bethlehemite Elhanan: *Asahel the brother of Joab was one of the thirty: Elhanan the
+son of Dodo of Bethlehem* (23:24; 1 Chronicles 11:26). The father's name differs from *Jaare-Oregim* (21:19) and from
+Chronicles' *Jair* (1 Chronicles 20:5). The wiki does not identify the two Elhanans, and keeps the son of Dodo on
+[[The Thirty]]. *Dodo* is also the qere for the father of Eleazar, one of the Three (23:9). See [[David's Mighty Men]].
+Source: stored WEB 2 Samuel 21:19; 23:9, 24. 1 Chronicles 11:26; 20:5 checked at bible-api.com, 2026-12-09.
+
 ## Timeline / key events
 
 - Kills Goliath the Gittite (Hebrew) or his brother (WEB; Chronicles *Lahmi*) at Gob — 2 Samuel 21:19,
   [[The Philistine Giants Fall]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:24; *Elhanan the son of Dodo of Bethlehem*, a namesake, not identified with him.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:19; *the Bethlehemite*; kills *Goliath the Gittite*.
 
 ## Related people

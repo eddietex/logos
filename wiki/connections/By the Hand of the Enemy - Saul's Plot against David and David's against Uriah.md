@@ -52,3 +52,11 @@ with 2 Samuel 11 stored and ingested, it is confirmed in the text. Neither narra
 
 Sources: stored WEB 1 Samuel 18:17–27; 2 Samuel 11:14–17; 12:9. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb), files `1Sam` and `2Sam`, checked 2026-12-09.
+
+### 2 Samuel 23:39 ingested — Uriah in the roll
+
+The roll of David's mighty men ends *and Uriah the Hittite: thirty-seven in all* (23:39). The man David had sent *to the
+forefront of the hottest battle* (11:15) was one of *the thirty* (23:24), David's own warriors. Saul's plan put David in the
+Philistines' way and failed; David's put one of his own Thirty in the Ammonites' way and succeeded. The list may also
+include Uriah's father-in-law, *Eliam the son of Ahithophel* (23:34), if the Eliams are one man; not decided. See
+[[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 11:15–17; 23:24, 34, 39.

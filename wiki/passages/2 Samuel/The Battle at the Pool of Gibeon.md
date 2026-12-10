@@ -278,7 +278,8 @@ invokes God at all.
 - [[The Murder of Ishbosheth]] (2 Samuel 4:6); [[Sheba's Revolt]] (2 Samuel 20:10–13) — Ishbosheth and Amasa struck *in the body* (*haḥōmeš*); Amasa's body stops the passing army as Asahel's did
 - 2 Samuel 11:25; 18:8 *(not yet ingested)* — the sword *devouring*
 - [[The Death of Absalom]] (2 Samuel 18:16) and [[Sheba's Revolt]] (20:22) — Joab blowing the trumpet to halt Israel
-- 2 Samuel 23:24; 1 Chronicles 11:26; 27:7 *(not yet ingested)* — Asahel among the Thirty and fourth-month division captain
+- [[David's Mighty Men]] (2 Samuel 23:24) — Asahel among the Thirty
+- 1 Chronicles 11:26; 27:7 *(not yet ingested)* — the same, and fourth-month division captain
 - Jeremiah 41:12 *(not yet ingested)* — *the great waters that are in Gibeon*
 
 ## Notes

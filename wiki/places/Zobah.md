@@ -43,7 +43,13 @@ Aramean kingdom with reach toward the Euphrates, and Hadadezer is one king where
 Source: stored WEB 1 Samuel 14:47. 2 Samuel 8:1–18 checked at bible-api.com (`translation=web`), 2026-11-19, not
 stored. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Sam`.
 
+*Igal the son of Nathan of Zobah* is among David's Thirty (2 Samuel 23:36): a man of Hadadezer's kingdom, which David
+struck (8:3–8) and which hired itself to Ammon (10:6), in the roll of his warriors. Chronicles reads *Joel the brother of
+Nathan* (1 Chronicles 11:38, WEB checked). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel
+8:3–8; 10:6; 23:36.
+
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:36; *Igal the son of Nathan of Zobah*, one of the Thirty.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6, 8; *the Syrians of Zobah*, hired by Ammon.
 - [[David's Victories and Officials]] — 2 Samuel 8:3, 5, 12; Hadadezer's kingdom.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, among Saul's enemies.

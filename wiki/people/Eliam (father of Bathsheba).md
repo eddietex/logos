@@ -24,10 +24,24 @@ his own entry if the identification is not made when that chapter is ingested.
 
 Sources: stored WEB 2 Samuel 11:3; 15:12; 23:34, 39. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Eliam the son of Ahithophel the Gilonite* — 2 Samuel 23:34
+
+Now ingested: *Eliphelet the son of Ahasbai, the son of the Maacathite, Eliam the son of Ahithophel the Gilonite* (23:34).
+The text still does not say that this Eliam is Bathsheba's father, and Chronicles' list has *Hepher the Mecherathite,
+Ahijah the Pelonite* in the same place (1 Chronicles 11:36, WEB checked), with no Eliam. The wiki records the mighty man
+on this page rather than on a page of his own, as it records *Mebunnai* on [[Sibbecai]]: the name is rare (2 Samuel
+11:3 and 23:34 are its only occurrences in the files checked, WLC), and a second page would assert a distinction the
+text does not make either. If the two are one man, Bathsheba's father and husband served in the same roll (23:34, 39),
+and her grandfather was [[Ahithophel]]. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel
+11:3; 23:34, 39. 1 Chronicles 11:36 checked at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb),
+2026-12-09.
+
 ## Timeline / key events
 - Named as Bathsheba's father — 2 Samuel 11:3
+- *Eliam the son of Ahithophel the Gilonite* among the Thirty, if the same man — 2 Samuel 23:34, [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:34; *Eliam the son of Ahithophel the Gilonite*, if the same man.
 - [[David and Bathsheba]] — 2 Samuel 11:3; *Bathsheba, the daughter of Eliam*.
 
 ## Related people

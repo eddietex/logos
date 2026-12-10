@@ -157,6 +157,16 @@ servants* (21:22). Sibbecai and an Elhanan *of Bethlehem* are also in the lists 
 WEB; 1 Chronicles 11:26, 29, WEB checked). See [[The Philistine Giants Fall]]. Source: stored WEB 2 Samuel 21:15–22;
 23:24.
 
+### *The mighty men whom David had* — 2 Samuel 23:8–39
+
+The band that gathered at Adullam (1 Samuel 22:1–2) is given names. *These are the names of the mighty men whom David
+had* (23:8): the Three, Abishai and Benaiah, and *the thirty* from Asahel to Uriah the Hittite, *thirty-seven in all*
+(23:39). The water episode is set at *the cave of Adullam* and *the stronghold* (23:13–14), where the four hundred first
+came to him. Three of them break through the Philistine camp for a wish David spoke aloud, and he will not drink what
+they bring, calling it *the blood of the men who risked their lives to go* (23:17). See [[David's Mighty Men]],
+[[The Thirty]], and [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB 1 Samuel
+22:1–2; 2 Samuel 23:8–39.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -184,8 +194,12 @@ WEB; 1 Chronicles 11:26, 29, WEB checked). See [[The Philistine Giants Fall]]. S
 - Fight as *David's servants* under Joab at the pool of Gibeon; twelve enter the contest; defeat Abner and Israel,
   killing 360 while losing nineteen men and Asahel — 2 Samuel 2:13–32, [[The Battle at the Pool of Gibeon]]
 - Swear the king will not go out to battle again, *that you don't quench the lamp of Israel*; four of them kill the sons of the giant — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
+- Named: the Three, Abishai, Benaiah, and the Thirty; three break through to bring water from Bethlehem —
+  2 Samuel 23:8–39, [[David's Mighty Men]]
 
 ## Appears in
+- [[David's Mighty Men]] — 2 Samuel 23:8–39; *the mighty men whom David had*; *the three mighty men did these things*;
+  *thirty-seven in all*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17–22; *the men of David swore to him*; *by the hand of his servants*.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:13, 15, 17, 23, 28, 30–32; *David's servants*; twelve at the pool;
   rout Israel, lose nineteen men and Asahel, kill 360, bury Asahel, and march all night to Hebron.
