@@ -535,6 +535,14 @@ Samuel's verdict on Saul, *You have done foolishly* (1 Samuel 13:13), becomes Da
 census: *for I have done very foolishly* (*niskaltî məʾōḏ*, 24:10). See [[David's Census and the Threshing Floor]] and
 [[You Have Done Foolishly - Saul at Gilgal and David at the Census]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *My little finger is thicker than my father's waist* — 1 Kings 12:8–14
+
+*The young men who had grown up with him* (*hayyəlāḏîm*, *the children*) advise the boast and the threat: *My little
+finger is thicker than my father's waist … I will chastise you with scorpions* (12:10–11). *ʿĀḇâ*, *thick*, is used
+otherwise only of Jeshurun, who *grew thick* and *abandoned God* (Deuteronomy 32:15). The king *answered the people
+roughly* (12:13), and lost ten tribes on the answer. See [[The Kingdom Divided]]. Source: stored WEB 1 Kings 12:1–24.
+Stored WEB Deuteronomy 32:15.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the counsel David asked to be made folly, called *good* and defeated.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31; *sakkel*, the prayer that wisdom be made folly.
@@ -633,6 +641,7 @@ census: *for I have done very foolishly* (*niskaltî məʾōḏ*, 24:10). See [[
 - [[Marriage Accusations and Sexual Offenses]] — Deuteronomy 22:21; *nǝbālâ*, the bride's *"folly in Israel"*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13; *You have done foolishly*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *I have done very foolishly*.
+- [[The Kingdom Divided]] — 1 Kings 12:8–14; the young men's counsel; *I will add to your yoke*.
 
 ## Related themes
 - [[Wisdom]] — its opposite, and the other path of the book of Proverbs

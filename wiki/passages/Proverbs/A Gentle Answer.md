@@ -264,6 +264,7 @@ of Job, also the reason a sufferer's case cannot be decided from the outside. Se
   [[The Forgotten Wise Man]], Ecclesiastes 10:4, gentleness laying great offenses to rest.
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:1–3; Gideon's soft answer to Ephraim, and *their anger was
   abated*. See [[A Gentle Answer - Gideon's Reply to Ephraim and Proverbs 15.1]].
+- [[The Kingdom Divided]] (1 Kings 12:7, 13) — *good words*; *the king answered the people roughly*
 
 ## Notes
 

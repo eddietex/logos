@@ -298,7 +298,8 @@ a title; why 11:23 has *God* where 11:14 has *Yahweh*; whether Hezion (15:18) is
 - [[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]]
 - [[Served, Released, Pursued - The Laban Years as Proto-Exodus]]
 - [[Ahijah's Torn Garment]] (1 Kings 11:40) — Jeroboam *fled into Egypt, to Shishak king of Egypt*
-- 1 Kings 12:2; 15:13, 18 *(not yet ingested; stored WEB)*
+- [[The Kingdom Divided]] (1 Kings 12:2) — Jeroboam in Egypt
+- 1 Kings 15:13, 18 *(not yet ingested; stored WEB)*
 - 2 Kings 10:13; 2 Chronicles 9:29–31; Psalm 60 (title); Jeremiah 13:18; 26:21; 29:2 *(not yet ingested; WLC only, WEB
   not checked)*
 

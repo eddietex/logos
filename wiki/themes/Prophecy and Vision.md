@@ -438,6 +438,15 @@ messenger formula, *for Yahweh, the God of Israel, says* (11:29, 31). He brings 
 (11:11–13) to the man it names, with a sign and a condition. The word will be cited as fulfilled at Shechem and at the
 end of Jeroboam's house (12:15; 15:29, not yet ingested). See [[Ahijah the Shilonite]] and [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:11–13, 29–39; 12:15; 15:29.
 
+### A word established, and a war forbidden — 1 Kings 12:15, 22–24
+
+Two prophets frame the division. Ahijah's word is *established* (*hāqîm*) by Rehoboam's refusal (12:15), without
+Ahijah appearing. Then *the word of God came to Shemaiah the man of God*, who forbids Judah to fight: *You shall not
+go up or fight against your brothers* (12:22–24), in the words of Yahweh's prohibition at Kadesh (Deuteronomy 1:42).
+At Kadesh Israel went up anyway; here *they listened to Yahweh's word*. See [[The Kingdom Divided]],
+[[Shemaiah the man of God]], and [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]]. Source: stored WEB 1
+Kings 12:1–24. Stored WEB Deuteronomy 1:42–44.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -707,6 +716,7 @@ end of Jeroboam's house (12:15; 15:29, not yet ingested). See [[Ahijah the Shilo
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:5, 15; *Yahweh appeared to Solomon in a dream by night*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:29–39; *the prophet Ahijah the Shilonite found him on the way*; *Yahweh, the God of Israel,
   says*.
+- [[The Kingdom Divided]] — 1 Kings 12:15, 22–24; Ahijah's word established; Shemaiah's oracle.
 
 ## Related themes
 

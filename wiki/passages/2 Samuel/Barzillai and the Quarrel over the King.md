@@ -209,6 +209,7 @@ sustenance a third time, now for the women Absalom took.
 - [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]] — Judah apart
 - [[Sheba's Revolt]] (2 Samuel 20:1–3, 9) — Sheba; the concubines sustained; Joab's kiss
 - 1 Kings 2:7; 3:9; 11:31–32; 12:4, 13, 16; Jeremiah 41:17; 2 Chronicles 35:25; Psalm 90:10 *(WEB checked)*
+- [[The Kingdom Divided]] (1 Kings 12:4, 13–16) — the yoke made *difficult*; *the king answered the people roughly*
 
 ## Notes
 

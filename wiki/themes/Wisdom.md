@@ -1057,6 +1057,17 @@ the end of the reign and does not name the wives (11:1–8); he also says that m
 now lost. Chronicles' formula does not name it (2 Chronicles 9:29). See [[The Death of Solomon]]. Source: stored WEB 1
 Kings 11:1–8, 41. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### The counsel of the old men — 1 Kings 12:6–15
+
+Rehoboam asks *the old men, who had stood before Solomon his father* — the servants the queen of Sheba called happy,
+*who stand continually before you, who hear your wisdom* (10:8) — and *abandoned* their counsel (12:6–8, 13). The son
+of the wisest king does not take the counsel of his father's court. Proverbs has the rule he broke, *A gentle answer
+turns away wrath* (15:1), and *in a multitude of counselors they are established* (15:22). The narrator adds that the
+outcome was *a thing brought about from Yahweh* (12:15), as Ahithophel's good counsel was defeated *for Yahweh had
+ordained* it (2 Samuel 17:14). See [[The Kingdom Divided]] and
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 1 Kings 12:1–24. Stored WEB 1
+Kings 10:8; Proverbs 15:1, 22; 2 Samuel 17:14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1354,6 +1365,7 @@ Kings 11:1–8, 41. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   wisdom, which God had put in his heart*.
 - [[The Death of Solomon]] — 1 Kings 11:41; *the rest of the acts of Solomon, and all that he did, and his wisdom*;
   the last *ḥoḵmâ* in Kings.
+- [[The Kingdom Divided]] — 1 Kings 12:6–15; the old men's counsel abandoned.
 
 ## Related themes
 

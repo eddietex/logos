@@ -237,7 +237,8 @@ Adonijah only in the list of David's sons (1 Chronicles 3:2, WLC) and does not n
 - [[Abiathar Banished and Joab Killed]] (1 Kings 2:26–35) — Abiathar and Joab; *wayyip̄gaʿ-bô* again
 - [[The Death of Shimei]] (1 Kings 2:36–46) — Shimei, and *wayyip̄gaʿ-bô wayyāmōṯ* again
 - [[The Death of Solomon]] (1 Kings 11:42) — *forty years*
-- 1 Kings 12:15; 14:21; 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — *a thing brought about from Yahweh*; the king's mother as *queen*
+- [[The Kingdom Divided]] (1 Kings 12:15) — *a thing brought about from Yahweh*
+- 1 Kings 14:21; 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — the king's mother as *queen*
 - 1 Chronicles 3:2; 10:14; 12:23; 2 Chronicles 6:42; 2 Kings 6:31; 18:24; 24:15; Psalm 45:9; 110:1; 132:10; Esther 5:3;
   Mark 6:23 *(not yet ingested; WEB checked)*
 
@@ -253,8 +254,7 @@ Adonijah only in the list of David's sons (1 Chronicles 3:2, WLC) and does not n
 - **Rehoboam's age.** 14:21 with 11:42 places Rehoboam's birth before Solomon's accession; the wiki notes the arithmetic
   and does not claim it is what *made me a house* refers to.
 - **Occurrence counts.** *Bat-šeḇaʿ ʾēm šəlōmōh*: 1 Kings 1:11; 2:13. *(Hă)šālôm bōʾeḵā*: 1 Samuel 16:4; 1 Kings 2:13.
-  *Sbb* with *məlûḵâ* of a transfer of the kingdom: 1 Kings 2:15; 1 Chronicles 10:14; 12:24 (WEB 12:23); *sibbâ mēʿim
-  YHWH*: 1 Kings 12:15; 2 Chronicles 10:15. *Lî hāyəṯâ hamməlûḵâ*: only 2:15. *Šəʾēlâ ʾaḥaṯ*: 2:16, 20. *Hēšîḇ
+  *Sbb* with *məlûḵâ* of a transfer of the kingdom: 1 Kings 2:15; 1 Chronicles 10:14; 12:24 (WEB 12:23); *sibbâ mēʿim YHWH*: 1 Kings 12:15 only; 2 Chronicles 10:15 has *nəsibbâ mēʿim hāʾĕlōhîm* (lemma 5252; corrected 2026-12-11, see [[The Kingdom Divided]]). *Lî hāyəṯâ hamməlûḵâ*: only 2:15. *Šəʾēlâ ʾaḥaṯ*: 2:16, 20. *Hēšîḇ
   (ʾeṯ-)pənê*, to refuse: 1 Kings 2:16, 17, 20; 2 Kings 18:24; Isaiah 36:9; Psalm 132:10; 2 Chronicles 6:42 (Ezekiel
   14:6 and Daniel 11:19 use the words of turning one's own face). *Wayyištaḥû lāh*: 1 Kings 2:19 (Deuteronomy 17:3 and 2
   Kings 21:21 have *lāhem*). *Liqrāʾṯ* with *wayyištaḥû*: Genesis 18:2; 19:1; Exodus 18:7; 1 Kings 2:19; 2 Kings 2:15.

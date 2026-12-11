@@ -125,3 +125,12 @@ universal thanks.**
 1 Samuel 8 quotations corrected against stored WEB, 2026-11-17 (*one tenth*, *you will be*); the
 shared noun *ʿăḇāḏîm* in Genesis 47:19, 25 and 1 Samuel 8:17 checked in the WLC (OpenScriptures
 morphhb), 2026-11-17.
+
+### 1 Kings 12 now ingested
+
+[[The Kingdom Divided]] gives the tribes' own description of the king's levy: *the hard service of your father, and
+his heavy yoke* (12:4), the phrase of Egypt's bondage (Exodus 1:14); see
+[[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]. The old men's counsel reverses Samuel's warning,
+*you will be his servants* (1 Samuel 8:17): *If you will be a servant to this people today … they will be your
+servants forever* (12:7). Rehoboam takes the young men's counsel instead, and the tribes leave. Source: stored WEB
+Exodus 1:14; 1 Samuel 8:17; 1 Kings 12:4–16.

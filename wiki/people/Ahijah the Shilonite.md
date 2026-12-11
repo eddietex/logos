@@ -34,10 +34,22 @@ for Solomon's acts (2 Chronicles 9:29). None of those is ingested yet. See [[Ahi
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Kings 2:27; 11:11–39;
 12:15; 14:2; 15:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-11; 2 Chronicles 9:29 from the WLC only.
 
+### *That he might establish his word* — 1 Kings 12:15
+
+He does not appear at Shechem, but the narrator names him as the reason for what happens there: *the king didn't
+listen to the people; for it was a thing brought about from Yahweh, that he might establish his word, which Yahweh
+spoke by Ahijah the Shilonite to Jeroboam the son of Nebat* (12:15). *Hāqîm ʾeṯ-dəḇārô*, *to establish his word*, is
+said of the word Ahijah spoke in the field (11:31–39). His torn garment is not mentioned again. A second man of God,
+[[Shemaiah the man of God]], then speaks to forbid the war that would undo it (12:22–24). See [[The Kingdom Divided]].
+Source: stored WEB 1 Kings 12:1–24. WEB 2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`),
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Meets Jeroboam alone on the way out of Jerusalem; tears a new garment into twelve pieces and gives him ten; speaks
   Yahweh's word of the divided kingdom — 1 Kings 11:29–39, [[Ahijah's Torn Garment]]
+- Named as the prophet whose word is established when Rehoboam refuses the people — 1 Kings 12:15,
+  [[The Kingdom Divided]]
 
 ## Appears in
 
@@ -46,6 +58,8 @@ for Solomon's acts (2 Chronicles 9:29). None of those is ingested yet. See [[Ahi
 - [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]
 - [[A Sure House - The Faithful Priest and the House of David]]
 - [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
+- [[The Kingdom Divided]] — 1 Kings 12:15; *that he might establish his word*.
+- [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
 
 ## Related people
 
@@ -56,6 +70,8 @@ for Solomon's acts (2 Chronicles 9:29). None of those is ingested yet. See [[Ahi
   (2 Samuel 7)
 - [[Eli]] — *the house of Eli in Shiloh* (2:27)
 - [[Ahijah (son of Ahitub)]] and [[Ahijah (son of Shisha)]] — the same name, not connected by the text
+- [[Rehoboam]] — whose refusal fulfils the word (12:15)
+- [[Shemaiah the man of God]] — the man of God who stops the war against the ten tribes (12:22–24)
 
 ## Themes associated
 

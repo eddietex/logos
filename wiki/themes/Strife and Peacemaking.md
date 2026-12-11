@@ -603,6 +603,16 @@ and by *the mischief of Hadad* (11:14, 25) — the same nouns, *śāṭān* and 
 [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB 1 Kings 5:4; 11:14, 25. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### *Everyone return to his house* — 1 Kings 12:16–24
+
+The quarrel at the Jordan after Absalom (2 Samuel 19:41–20:2) is repeated and this time not mended: the tribes leave
+with Sheba's cry and stone the king's officer (12:16–18). Rehoboam musters a hundred and eighty thousand to bring the
+kingdom back by force (12:21), and the war is stopped by an oracle: *You shall not go up or fight against your
+brothers … Everyone return to his house* (12:24). *They listened*. The peace is not lasting: *There was war between
+Rehoboam and Jeroboam continually* (14:30, not yet ingested). See [[The Kingdom Divided]] and
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB 1 Kings 12:1–24. Stored WEB 1
+Kings 14:30.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -822,6 +832,7 @@ morphhb), 2026-12-11.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:24–25; *peace on all sides around him*; *every man under his vine*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:4, 12; *rest on every side*; *peace between Hiram and Solomon*; a treaty.
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 25; the *śāṭān* of 5:4 returns.
+- [[The Kingdom Divided]] — 1 Kings 12:16–24; *You shall not go up or fight against your brothers*.
 
 ## Related themes
 

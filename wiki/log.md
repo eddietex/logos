@@ -35359,3 +35359,96 @@ infinitive); *rəḥaḇʿām* (7346) first at 1 Chronicles 3:10 and 1 Kings 11:
 9:29–31; 10:2; 1 Chronicles 29:26–30; Acts 13:21 checked at bible-api.com (`translation=web`), 2026-12-11; 2 Kings,
 the rest of Chronicles cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51 not-yet-started
 book pages).
+
+## [2026-12-11] ingest | 1 Kings 12.1-24 — The Kingdom Divided
+
+Unattended run (`/ingest auto`). Created [[The Kingdom Divided]] (1 Kings 12:1–24), with the passage's discussion
+written into the page: Rehoboam goes to Shechem *for all Israel had come to Shechem to make him king* (12:1); Jeroboam
+called back from Egypt (12:2–3); the request, *make the hard service of your father, and his heavy yoke … lighter, and
+we will serve you* (12:4), in the phrase of Egypt's bondage; three days and two counsels — the old men's *If you will
+be a servant to this people today … they will be your servants forever* (12:7) abandoned for the young men's *My
+little finger is thicker than my father's waist … I will chastise you with scorpions* (12:8–14); *the king answered
+the people roughly*, *for it was a thing brought about from Yahweh* (12:13–15); Sheba's cry with a new last line, *Now
+see to your own house, David* (12:16); Adoram stoned, Rehoboam's flight, *Israel rebelled against David's house to
+this day* (12:18–19); Jeroboam made king, *the tribe of Judah only* (12:20); the muster of Judah and Benjamin and
+Shemaiah's *You shall not go up or fight against your brothers … for this thing is from me*, in the words of
+Deuteronomy 1:42, obeyed (12:21–24).
+
+New pages: person [[Shemaiah the man of God]]; connections
+[[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]] (parallel),
+[[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]] (verbal-parallel), and
+[[A Lighter Yoke - 1 Kings 12.4-14, Matthew 11.28-30, and Mark 10.42-45]] (thematic-parallel). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, places); people [[Rehoboam]],
+[[Jeroboam (son of Nebat)]], [[Ahijah the Shilonite]], and [[Adoram (over the forced labor)]] (section, timeline,
+Appears in, related; *not yet ingested* markers replaced), [[Solomon]], [[David]], [[Jesse]], [[Judah]], [[Benjamin]],
+and [[God]] (section, Appears in), [[Sheba (son of Bichri)]] (Appears in); places [[Shechem (city)]] and [[Jerusalem]]
+(section, Appears in, events), [[Egypt]] (section, Appears in, events); themes [[Kingship and Empire]],
+[[Slavery and Servitude]], [[Wisdom]], [[Folly]], [[Language and Speech]], [[Providence]], [[Prophecy and Vision]],
+[[Strife and Peacemaking]], [[Brotherhood]], and [[War]] (each a section and a key passage); connections
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]],
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]], and
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]] (*not yet ingested* markers replaced; a
+*now ingested* section each), [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]],
+[[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]], and
+[[Gathered to Go Up Against Their Brothers - Joshua 22 and Judges 20]] (passage added; new section),
+[[A Fifth to Pharaoh - Joseph's Tax and the Rights of the King]],
+[[The Altar at Shechem and the Covenant at Shechem]], and
+[[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]] (new section); cross-references in passages
+[[Solomon's Treaty with Hiram]], [[Solomon Blesses the Assembly]], [[Ahijah's Torn Garment]],
+[[The Ark Brought into the Temple]], [[Solomon's Cities, Forced Labor, and Fleet]], [[The Death of Solomon]],
+[[The Death of Adonijah]], [[Solomon's Wives Turn His Heart]], [[Solomon's Adversaries]], [[Israel Asks for a King]],
+[[Solomon's Officials and Provisions]], [[Ishbosheth Made King over Israel]], and [[David Flees Jerusalem]] (*not yet
+ingested* references replaced with links), and [[Sheba's Revolt]], [[Barzillai and the Quarrel over the King]],
+[[The Counsel of Ahithophel and Hushai]], [[The Sentence and the Presumptuous Ascent]], [[The Oppression in Egypt]],
+[[A Gentle Answer]], and [[Abimelech Made King at Shechem]] (cross-reference added). Indexes: [[books/index|Books]] (1
+Kings 28 / 50); people rows (Shemaiah new in N–Z; Rehoboam's summary revised; Adoram, Ahijah the Shilonite, Benjamin,
+David in A–E, Jeroboam, Judah, Jesse, God in F–M, Solomon and Sheba in N–Z revised); places (Shechem, Jerusalem, Egypt
+revised); ten theme rows; connections (Hard Service new in D–H, Kingdom Divided and A Lighter Yoke new in I–N; nine
+rows revised, plain *1 Kings 12* references linked); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete;
+604 passages, 539 people, 681 places, 88 themes, 1244 connections).
+
+Judgment calls: boundary 12:1–24 as planned — 12:1 opens Shechem after the closing formula of 11:41–43, and 12:25
+turns to Jeroboam's building and calves; the aborted war (12:21–24) stays with the secession because Shemaiah's *this
+thing is from me* answers the narrator's 12:15, and Chronicles keeps the same span (2 Chronicles 10:1–11:4). Title as
+planned; no other book has a passage by that title (when 2 Chronicles 10 is ingested under the same title, both take
+the `(Book)` qualifier). The man of God is [[Shemaiah the man of God]], the text's own epithet (12:22; 2 Chronicles
+11:2), following [[Ahijah the Shilonite]]: *Shemaiah* (lemma 8098) names more than twenty men in the WLC. No pages for
+the unnamed old men and young men. Three new connections rather than more paragraphs: the Kings–Chronicles parallel,
+per the wiki's practice; *ʿăḇōḏâ qāšâ*, Egypt's phrase in the tribes' mouth; and the yoke-and-servant theme read with
+Matthew 11 and Mark 10, kept as a thematic parallel with no claim of dependence. The echo of Deuteronomy 1:42 in 12:24
+went into the existing [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]] rather than a new page, and the two
+counsels into [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]].
+
+Corrections recorded, not overwritten silently: [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
+and [[The Death of Adonijah]] gave *sibbâ mēʿim YHWH* for both 1 Kings 12:15 and 2 Chronicles 10:15; the WLC has
+*sibbâ* (5438) only at 1 Kings 12:15, and Chronicles *nəsibbâ mēʿim hāʾĕlōhîm* (5252).
+[[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]] said Jeroboam *returned* from Egypt at 1 Kings
+12:2; Kings has *lived* (*wayyēšeḇ*), Chronicles *returned* (*wayyāšāḇ*). Both carry dated notes. Flagged, recorded,
+and left open: *lived* or *returned* (12:2); Jeroboam at the assembly (12:3, 12) against his being sent for after it
+(12:20); *the tribe of Judah only* (12:20) against *Judah and the tribe of Benjamin* (12:21) and Ahijah's *one tribe*;
+*the young men* of a king of forty-one (12:8; 14:21). Reported, not checked or not adopted: the longer Greek account
+of Jeroboam's rise; *scorpions* as a barbed lash; *to this day* as a source's voice from before 722 BC; Christian
+readings of the old men's counsel with Mark 10 and Matthew 11.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *mālaḵ* + *šəḵem* at Judges 9:6, 18; 1 Kings
+12:1; 2 Chronicles 10:1; *ʿăḇōḏâ* (5656) + *qāšeh* (7186) at Exodus 1:14; 6:9; Deuteronomy 26:6; Isaiah 14:3; 1 Kings
+12:4; 2 Chronicles 10:4; *ʿōl* + *kāḇēḏ* only 1 Kings 12:4, 11 and Chronicles' copies; *ʿōl* + *qālal* only 12:4, 9,
+10 and copies; *ʿeḇeḏ* + *ʿāḇaḏ* + *ʿam* at Exodus 14:5; 1 Kings 12:7; Jeremiah 34:10; *ʿēṣâ* + *zāqēn* + *ʿāzaḇ* only
+12:8, 13 and copies; *zāqēn* + *yāʿaṣ* at 1 Kings 12:6, 8, 13, copies, and 2 Samuel 17:15; *yeleḏ* + *gāḏal* at
+Genesis 21:8; Exodus 2:10; 1 Kings 12:8, 10; 2 Kings 4:18; and copies; *qōṭen* (6995) only 12:10 and copy; *ʿāḇâ*
+(5666) only 12:10, copy, and Deuteronomy 32:15; *ʿāmas* (6006) at Genesis 44:13; 1 Kings 12:11; Isaiah 46:1, 3;
+Nehemiah 4:11; 13:15; Psalm 68:20 (WLC); Zechariah 12:3; and copy; *šôṭ* (7752) at 1 Kings 12:11, 14; Isaiah 10:26;
+28:15, 18; Job 5:21; 9:23; Nahum 3:2; Proverbs 26:3; and copies; *ʿaqrāḇ* (6137) only 12:11, 14, copies, Deuteronomy
+8:15, and Ezekiel 2:6; *sibbâ* (5438) only 12:15, *nəsibbâ* (5252) only 2 Chronicles 10:15; *ḥēleq* + *David* only 2
+Samuel 20:1; 1 Kings 12:16; 2 Chronicles 10:16; 
+*rāḡam* + *ʾeḇen* at Leviticus 20:2, 27; 24:23; Numbers 14:10; 15:35–36; Deuteronomy 21:21; Joshua 7:25; Ezekiel
+16:40; 23:47; 2 Chronicles 24:21; 1 Kings 12:18; and copy; *ʾāmaṣ* hithpael only 1 Kings 12:18; 2 Chronicles 10:18;
+13:7; Ruth 1:18; *pāšaʿ* in Kings at 1 Kings 8:50; 12:19; 2 Kings 1:1; 3:5, 7; 8:20, 22, with *to this day* at 1 Kings
+12:19; 2 Kings 8:22; 2 Chronicles 10:19; 21:10; Ezekiel 2:3; *meleḵ* + *yəhûḏâ* + *rəḥaḇʿām* at 1 Kings 12:23, 27;
+14:29; 2 Chronicles 11:3; *ʾîš hāʾĕlōhîm* + *Shemaiah* at 1 Kings 12:22; 2 Chronicles 11:2; Nehemiah 12:36 (David);
+*ʿālâ* + *lāḥam* + *lōʾ* at Deuteronomy 1:42; 1 Samuel 28:15; 2 Samuel 11:20; 1 Kings 12:24; 2 Kings 16:5; Isaiah 7:1;
+2 Chronicles 11:4; *miskənôṯ* (4543) outside Chronicles only Exodus 1:11 and 1 Kings 9:19. WEB from the stored books;
+2 Chronicles 10:1–11:4; 12:5–7, 15; Matthew 11:28–30; Mark 10:42–45 checked at bible-api.com (`translation=web`),
+2026-12-11; 2 Kings, Isaiah, Ezekiel cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51
+not-yet-started book pages).

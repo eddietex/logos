@@ -322,6 +322,14 @@ Jerusalem he reigned thirty-three years over all Israel and Judah* (2 Samuel 5:5
 Jerusalem reigns in Judah (14:21, stored WEB, not yet ingested). See [[The Death of Solomon]]. Source: stored WEB 2
 Samuel 5:5; 1 Kings 11:42; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Rehoboam's refuge — 1 Kings 12:18–24
+
+After the stoning of Adoram, *King Rehoboam hurried to get himself up to his chariot, to flee to Jerusalem* (12:18).
+The city that Solomon ruled *over all Israel* (11:42) is now the capital of *Judah only* (12:20). From it Rehoboam
+musters Judah and Benjamin to win the kingdom back, and from it they are sent home by Shemaiah's word (12:21–24).
+Ahijah's *lamp always before me in Jerusalem* (11:36) is what remains of David's kingdom. See [[The Kingdom Divided]].
+Source: stored WEB 1 Kings 12:1–24.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -393,6 +401,7 @@ Samuel 5:5; 1 Kings 11:42; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-1
   sake which I have chosen*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:29, 32, 36; *the city which I have chosen for myself to put my name there*.
 - [[The Death of Solomon]] — 1 Kings 11:42; *reigned in Jerusalem over all Israel … forty years*.
+- [[The Kingdom Divided]] — 1 Kings 12:18, 21; Rehoboam flees to Jerusalem and musters Judah and Benjamin there.
 
 ## Related places
 
@@ -450,3 +459,5 @@ Samuel 5:5; 1 Kings 11:42; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-1
 - Jeroboam goes out of Jerusalem and is met by Ahijah; the city named as chosen, and David's lamp kept in it — 1
   Kings 11:29–36, [[Ahijah's Torn Garment]]
 - Solomon's forty-year reign *in Jerusalem over all Israel* closes — 1 Kings 11:42, [[The Death of Solomon]]
+- Rehoboam flees to Jerusalem from Shechem and assembles Judah and Benjamin to fight Israel; the war forbidden by
+  Shemaiah — 1 Kings 12:18–24, [[The Kingdom Divided]]

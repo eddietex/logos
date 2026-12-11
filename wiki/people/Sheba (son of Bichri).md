@@ -43,6 +43,7 @@ Source: stored WEB 2 Samuel 16:7; 19:43; 20:1–22. WEB 1 Kings 12:16 checked at
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–22; *a wicked fellow … a Benjamite*; *Every man to his tents, Israel!*
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
+- [[The Kingdom Divided]] — 1 Kings 12:16; his cry, *What portion have we in David?*, repeated at Shechem.
 
 ## Related people
 - [[David]] — *the son of Jesse*, in whom he says Israel has no portion (20:1)

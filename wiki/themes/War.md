@@ -1356,6 +1356,14 @@ adversaries are left in place. See [[Solomon's Adversaries]] and
 [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 1 Kings
 10:26; 11:15–16, 24.
 
+### A war called off — 1 Kings 12:21–24
+
+Rehoboam assembles *a hundred and eighty thousand chosen men, who were warriors, to fight against the house of Israel*
+(12:21), and they go home on a prophet's word: *You shall not go up or fight … for this thing is from me* (12:24). The
+prohibition has the form of Deuteronomy 1:42; the obedience is the reverse of Kadesh. See [[The Kingdom Divided]] and
+[[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]]. Source: stored WEB 1 Kings 12:1–24. Stored WEB Deuteronomy
+1:42.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1626,6 +1634,7 @@ adversaries are left in place. See [[Solomon's Adversaries]] and
 - [[Solomon's Gold and Horses]] — 1 Kings 10:16–17, 26–29; shields of beaten gold; fourteen hundred chariots and twelve
   thousand horsemen.
 - [[Solomon's Adversaries]] — 1 Kings 11:15–16, 24; Joab's six months in Edom; Rezon's raiding band.
+- [[The Kingdom Divided]] — 1 Kings 12:21–24; a hundred and eighty thousand sent home.
 
 ## Related themes
 

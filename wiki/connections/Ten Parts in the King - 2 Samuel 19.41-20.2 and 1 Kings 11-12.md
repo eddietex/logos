@@ -13,7 +13,7 @@ tags: [connection]
   son of Jesse. Every man to his tents, Israel!*
 - [[Ahijah's Torn Garment]] — **1 Kings 11:31** — *Take ten pieces; for … I will give ten tribes to
   you.*
-- **1 Kings 12:4, 13, 16** *(not yet ingested; WEB checked)* — *Your father made our yoke difficult*; *The king answered the
+- [[The Kingdom Divided]] — **1 Kings 12:4, 13, 16** — *Your father made our yoke difficult*; *The king answered the
   people roughly*; *What portion have we in David? We don't have an inheritance in the son of Jesse. To your tents,
   Israel!*
 - [[Solomon Blesses the Assembly]] — **1 Kings 8:66** — *they blessed the king, and went to their tents joyful and
@@ -92,3 +92,14 @@ claimed *ten parts in the king* (2 Samuel 19:43); Ahijah gives Jeroboam ten trib
 revolt is also told in the words of Sheba's, *lifted up his hand against the king* (1 Kings 11:26–27; 2 Samuel 20:21);
 see [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]. Source: stored WEB 2 Samuel
 19:43; 20:21; 1 Kings 11:26–36.
+
+### 1 Kings 12 now ingested
+
+[[The Kingdom Divided]] completes the second column of the table. The sequence holds: the grievance (*Your father made
+our yoke difficult*, 12:4), the hard answer (*the king answered the people roughly*, 12:13), the cry (12:16), and *the
+tribe of Judah only* (12:20). Two additions. The cry gains a last line Sheba did not have, *Now see to your own house,
+David* (*rəʾēh ḇêṯəḵā dāwiḏ*), turning the word of the dynastic promise (2 Samuel 7:16) against it. And the first
+revolt was put down by Joab and a wise woman at Abel; the second is stopped from being put down, by Yahweh's word
+through Shemaiah, *You shall not go up or fight against your brothers* (12:24). In the WLC *ḥēleq* with *David* stands
+only at 2 Samuel 20:1, 1 Kings 12:16, and 2 Chronicles 10:16. Source: stored WEB 2 Samuel 7:16; 20:1; 1 Kings 12:4–24.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

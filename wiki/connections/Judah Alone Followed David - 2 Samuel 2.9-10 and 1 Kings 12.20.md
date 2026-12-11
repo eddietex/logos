@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Ishbosheth Made King over Israel]] — **2 Samuel 2:9–10** — *and he made him king … over all Israel. … But the house
   of Judah followed David.*
-- **1 Kings 12:20** *(not yet ingested; WEB checked at bible-api.com)* — *When all Israel heard that Jeroboam had
+- [[The Kingdom Divided]] — **1 Kings 12:20** *(stored WEB)* — *When all Israel heard that Jeroboam had
   returned, they sent and called him to the congregation, and made him king over all Israel. There was no one who
   followed David's house, except for the tribe of Judah only.*
 - Compare **1 Kings 16:21** *(not yet ingested; WEB checked)* — *half of the people followed Tibni the son of Ginath, to
@@ -69,3 +69,13 @@ See [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: s
 house of Judah followed David*; at 20:2 Judah *clings* to him, the verb of Ruth to Naomi (Ruth 1:14). The revolt
 ends in the far north, and nothing in 2 Samuel says how Israel came back after it. Source: stored WEB Ruth 1:14;
 2 Samuel 2:10; 20:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 12:20 now ingested
+
+In [[The Kingdom Divided]] the verse closes the secession: Israel calls Jeroboam *to the congregation* and makes him
+*king over all Israel*, and *there was no one who followed David's house, except for the tribe of Judah only*. The
+next verse musters *all the house of Judah and the tribe of Benjamin* (12:21), so the *only* stands against its own
+context, as Ahijah's *one tribe* did (11:32); flagged on the passage page. After Saul, the two houses fought (2 Samuel
+2:12–3:1); after Solomon, the war is forbidden by Shemaiah (12:24). Chronicles has no copy of 12:20 (see
+[[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]). Source: stored WEB 2 Samuel 2:12–3:1; 1 Kings
+11:32; 12:20–24.

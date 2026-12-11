@@ -10,7 +10,8 @@ tags: [connection]
 - [[The Death of Adonijah]] — **1 Kings 2:15** — *You know that the kingdom was mine, and that all Israel set their
   faces on me, that I should reign. However the kingdom is turned around, and has become my brother's; for it was his
   from Yahweh.* Stored WEB.
-- **1 Kings 12:15** *(stored WEB; not yet ingested)* — *So the king didn't listen to the people; for it was a thing
+- [[The Kingdom Divided]] — **1 Kings 12:15** *(stored WEB)* — *So the king didn't listen to the people; for it was a
+  thing
   brought about from Yahweh, that he might establish his word, which Yahweh spoke by Ahijah the Shilonite to Jeroboam
   the son of Nebat.*
 - **1 Chronicles 10:14** *(not yet ingested; WEB checked)* — of Saul: *and didn't inquire of Yahweh. Therefore he killed
@@ -60,3 +61,17 @@ The reason for the turn of 12:15 is given in advance in [[Solomon's Wives Turn H
 kingdom from you, and will give it to your servant* (11:11). 2:15 had Adonijah say *the kingdom is turned around … for
 it was his from Yahweh*; 11:11–13 has Yahweh say whose it will be next, and why, before any of the actors of chapter
 12 appear. Source: stored WEB 1 Kings 2:15; 11:11–13; 12:15.
+
+### 1 Kings 12:15 now ingested
+
+In [[The Kingdom Divided]] the verse stands between Rehoboam's rough answer and Sheba's cry: the king *didn't listen
+to the people; for it was a thing brought about from Yahweh* (12:15). The unit then has Yahweh say it in the first
+person, *this thing is from me* (*mēʾittî nihyâ haddāḇār hazzeh*, 12:24). Narrator and oracle agree; Rehoboam's choice
+of counsel is told as his own and as Yahweh's, and the text does not weigh them.
+
+**Correction (2026-12-11).** The analysis above gives *sibbâ mēʿim YHWH* for both 1 Kings 12:15 and 2 Chronicles
+10:15. A lemma search of the WLC finds *sibbâ* (lemma 5438) only at 1 Kings 12:15; Chronicles has *nəsibbâ mēʿim
+hāʾĕlōhîm* (lemma 5252, likewise only there), *from God* rather than *from Yahweh*. The noun and the divine name both
+differ. The earlier sentence is left as written, with this note. See
+[[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]. Source: stored WEB 1 Kings 12:15, 24. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.

@@ -1508,6 +1508,19 @@ all Israel in Jerusalem. The reign that began with *king David … old and advan
 name. See [[The Death of Solomon]]. Source: stored WEB 2 Samuel 5:5, 7, 9; 1 Kings 1:1; 2:10–11; 11:42–43. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *What portion have we in David?* — 1 Kings 12:16–20
+
+At Shechem the tribes renounce his house in Sheba's words: *What portion have we in David? We don't have an
+inheritance in the son of Jesse. To your tents, Israel! Now see to your own house, David* (12:16; 2 Samuel 20:1).
+*House* is the word of the promise, *your house and your kingdom will be made sure forever* (2 Samuel 7:16). *So
+Israel rebelled against David's house to this day* (12:19), and *there was no one who followed David's house, except
+for the tribe of Judah only* (12:20) — the words of the seven and a half years at Hebron (2 Samuel 2:10). The lamp
+Ahijah promised in Jerusalem (11:36) is what is left. See [[The Kingdom Divided]],
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]], and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB 1 Kings 12:1–24. WEB 2
+Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1896,6 +1909,8 @@ name. See [[The Death of Solomon]]. Source: stored WEB 2 Samuel 5:5, 7, 9; 1 Kin
 - [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 - [[The Death of Solomon]] — 1 Kings 11:43; dead; *his father David's city*.
+- [[The Kingdom Divided]] — 1 Kings 12:16–20; *What portion have we in David?*; *Israel rebelled against David's house
+  to this day*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

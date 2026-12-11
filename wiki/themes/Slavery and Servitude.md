@@ -647,6 +647,17 @@ tension is recorded, not resolved. Overseers again *ruled over the people* (*rā
 [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB Genesis 49:15; Joshua
 16:10; 1 Kings 5:13; 9:20–23; 12:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *The hard service of your father* — 1 Kings 12:4–18
+
+The tribes call Solomon's levy *hard service* and *a heavy yoke* (12:4); *ʿăḇōḏâ qāšâ* is otherwise the phrase of
+Egypt (Exodus 1:14; 6:9; Deuteronomy 26:6). The root *ʿāḇaḏ* runs through the negotiation: *we will serve you* (12:4);
+*be a servant to this people … serve them … they will be your servants* (12:7). Rehoboam's answer is to add to the
+yoke and to the whips (12:11, 14), and when the tribes refuse he sends *Adoram, who was over the men subject to forced
+labor*, whom they stone (12:18). See [[The Kingdom Divided]],
+[[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]], and
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 12:1–24.
+Stored WEB Exodus 1:14; 6:9; Deuteronomy 26:6.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -972,6 +983,7 @@ tension is recorded, not resolved. Overseers again *ruled over the people* (*rā
   Solomon*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:13–16; a levy *out of all Israel*; the *mas* laid on Israel.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–23; *a levy of bondservants*; *of the children of Israel Solomon made no bondservants*.
+- [[The Kingdom Divided]] — 1 Kings 12:4, 7, 18; *the hard service of your father*; Adoram stoned.
 
 ## Related themes
 

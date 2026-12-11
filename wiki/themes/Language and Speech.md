@@ -775,6 +775,13 @@ given, and no word of it quoted. *Dibbēr ʿal*, *spoke of*, does not say whethe
 fable; the only plant speeches in the wiki so far are fables (Judges 9:8–15). See [[Solomon's Wisdom]] and
 [[Jotham's Fable]]. Source: stored WEB Judges 9:8–15; 1 Kings 4:32–33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Good words* and a rough answer — 1 Kings 12:7, 13
+
+The old men's counsel turns on speech: *answer them with good words* (*dəḇārîm ṭôḇîm*, 12:7). *The king answered the
+people roughly* (*qāšâ*, 12:13), the same adjective as the *hard* service (12:4). Proverbs: *A gentle answer turns
+away wrath, but a harsh word stirs up anger* (15:1). The people answer the king *a word* (*dāḇār*) of their own,
+Sheba's cry (12:16). See [[The Kingdom Divided]]. Source: stored WEB 1 Kings 12:1–24. Stored WEB Proverbs 15:1.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
@@ -1124,6 +1131,7 @@ fable; the only plant speeches in the wiki so far are fables (Judges 9:8–15). 
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:1–3; the bill of divorce written and put in her hand.
 - [[Samson's Riddle]] — Judges 14:12–18; the riddle, the counter-riddle, and *plowed with my heifer*.
 - [[Solomon's Wisdom]] — 1 Kings 4:32–33; *he spoke*, three times; three thousand proverbs, none quoted.
+- [[The Kingdom Divided]] — 1 Kings 12:7, 13–16; *good words*; *the king answered the people roughly*.
 
 ## Related themes
 

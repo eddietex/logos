@@ -293,7 +293,7 @@ forever!* (2 Chronicles 5:11–13, WEB checked). Kings has the priests come out,
   your dwelling place*
 - [[Solomon Blesses the Assembly]] (1 Kings 8:54–66) — the feast kept *seven days and seven more days*; the second
   blessing of the assembly
-- 1 Kings 12:15 *(not yet ingested; stored WEB)*
+- [[The Kingdom Divided]] (1 Kings 12:15) — *that he might establish his word*
 - 2 Chronicles 1:3–4; 5:2–6:11; 7:1–3; 35:3; Jeremiah 3:16; Ezekiel 10:3–4; 43:4–7; 44:4; Haggai 2:7; Isaiah 63:15;
   Psalm 132:8, 13–14; Acts 7:46–50; Hebrews 9:4; Revelation 15:8 *(not yet ingested; WEB checked)*
 

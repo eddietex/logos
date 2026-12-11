@@ -106,6 +106,7 @@ Source: stored WEB, Deuteronomy 1:34–46. Full unit copied below.
 - [[The Waters of Meribah]]
 - [[Joshua Commissioned]]
 - [[The Spies and the Refusal to Go Up]]
+- [[The Kingdom Divided]] (1 Kings 12:24) — *You shall not go up or fight against your brothers*; *they listened*
 
 ## Notes
 

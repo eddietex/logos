@@ -192,7 +192,8 @@ supports him.
   made Saul king*
 - [[Samuel's Farewell Address]] (1 Samuel 12:14) — *followers of Yahweh your God*
 - [[Wrestling at the Jabbok]] (Genesis 32:1–2) — Mahanaim named
-- 1 Kings 12:20 *(not yet ingested)* — Israel makes Jeroboam king; *no one … followed David's house, except for the tribe
+- [[The Kingdom Divided]] (1 Kings 12:20) — Israel makes Jeroboam king; *no one … followed David's house, except for
+  the tribe
   of Judah only* — [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]
 - [[The Battle at the Pool of Gibeon]] (2 Samuel 2:12–32) — Abner and Joab at the pool of Gibeon; Abner back to Mahanaim
 - 2 Samuel 3:6–21 *(not yet ingested)* — Ishbosheth accuses Abner; Abner turns to David

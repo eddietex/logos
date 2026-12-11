@@ -328,6 +328,7 @@ the one after David's wars (8:16–18) with four changes. See
 - 1 Kings 2:5, 32; 4:6; 11:26–27; 12:16, 18; 15:20; 2 Kings 15:29; Matthew 26:48–50; Luke 22:47–48 *(WEB checked)*
 - [[Ahijah's Torn Garment]] (1 Kings 11:26–27) — Jeroboam *lifted up his hand against the king*
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
+- [[The Kingdom Divided]] (1 Kings 12:16–18) — *What portion have we in David?* at Shechem; Adoram stoned
 
 ## Notes
 

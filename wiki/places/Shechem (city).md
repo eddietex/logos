@@ -161,10 +161,22 @@ Shechem on their heads; and the curse of Jotham the son of Jerubbaal came on the
 It is the second destruction of Shechem in Scripture. The first was by Simeon and Levi (Genesis
 34:25–29). Both times the men of the town are killed after making terms with a brother. In Genesis the
 terms were circumcision, and in Judges they were *He is our brother* (9:3). The salting (9:45) is
-meant to leave the ground barren, but Shechem is still a town in 1 Kings 12:1 (not yet ingested). The
+meant to leave the ground barren, but Shechem is still a town in 1 Kings 12:1 ([[The Kingdom Divided]]). The
 text of Judges does not say when or by whom it was rebuilt. See [[The Fall of Abimelech]] and
 [[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]]. Source: stored WEB Genesis 34:25–29;
 49:5; Judges 9:3, 22–57; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
+
+### The kingdom divided — 1 Kings 12:1–20
+
+*Rehoboam went to Shechem, for all Israel had come to Shechem to make him king* (12:1). The tribes gather at the town
+where Joshua bound them to Yahweh (Joshua 24) and where *all the men of Shechem … made Abimelech king, by the oak of
+the pillar* (Judges 9:6); in the WLC the verb *make king* (*mālaḵ*, hiphil) shares a verse with *Shechem* only at
+Judges 9:6, 18 and here, with Chronicles' copy. At Shechem they ask for the yoke to be lightened, hear *I will add to
+your yoke*, cry *To your tents, Israel!*, and stone the king's officer (12:4–18); the ten tribes leave David's house
+from Shechem. The next verse of the chapter has Jeroboam *built Shechem in the hill country of Ephraim, and lived in
+it* (12:25, not yet ingested). See [[The Kingdom Divided]] and [[The Altar at Shechem and the Covenant at Shechem]].
+Source: stored WEB 1 Kings 12:1–24. Stored WEB Judges 9:6; 1 Kings 12:25. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
 
 ## Appears in
 
@@ -216,6 +228,8 @@ text of Judges does not say when or by whom it was rebuilt. See [[The Fall of Ab
   Hivite** (34:2). **Three accounts of how he came to hold this ground, and the book withdraws none of
   them** — see
   [[Bought, Sacked, or Taken by the Sword - How Jacob Got Shechem]]
+- [[The Kingdom Divided]] — 1 Kings 12:1; *all Israel had come to Shechem to make him king*.
+- [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
 
 ## Related places
 
@@ -256,4 +270,5 @@ text of Judges does not say when or by whom it was rebuilt. See [[The Fall of Ab
 - Shechem turns against Abimelech; Gaal's revolt and expulsion — Judges 9:22–41, [[The Fall of Abimelech]]
 - The city taken, beaten down, and sown with salt; the tower of Shechem burned — Judges 9:42–49,
   [[The Fall of Abimelech]]
-- The kingdom divides under Rehoboam — 1 Kings 12:1–19
+- All Israel gathers to make Rehoboam king; he refuses to lighten the yoke, and the ten tribes leave David's house — 1
+  Kings 12:1–20, [[The Kingdom Divided]]

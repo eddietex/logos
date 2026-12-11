@@ -1464,6 +1464,18 @@ for the son now named. See [[The Death of Solomon]], [[Rehoboam]], and
 [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]. Source: stored WEB 1 Kings 2:10–12; 11:34, 41–43; 14:19;
 15:23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Be a servant to this people today* — 1 Kings 12:1–20
+
+The first king after Solomon must go north to be made king by the tribes (12:1), and they make their service
+conditional: *make … his heavy yoke … lighter, and we will serve you* (12:4). The old men's counsel defines kingship
+as service: *If you will be a servant to this people today … they will be your servants forever* (12:7). Rehoboam
+refuses, and the tribes leave in Sheba's words, *What portion have we in David?* (12:16), stone the officer of forced
+labor, and make Jeroboam *king over all Israel* (12:18–20). From here there are two kings: *Rehoboam … king of Judah*
+(12:23) and Jeroboam over *Israel*. Chronicles keeps the scene but replaces *a servant* with *kind* (2 Chronicles
+10:7). See [[The Kingdom Divided]], [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]], and
+[[A Lighter Yoke - 1 Kings 12.4-14, Matthew 11.28-30, and Mark 10.42-45]]. Source: stored WEB 1 Kings 12:1–24. WEB 2
+Chronicles 10:7 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1804,6 +1816,8 @@ for the son now named. See [[The Death of Solomon]], [[Rehoboam]], and
   *you shall reign according to all that your soul desires*.
 - [[The Death of Solomon]] — 1 Kings 11:41–43; the first full closing formula; *in Jerusalem over all Israel … forty
   years*; *Rehoboam his son reigned in his place*.
+- [[The Kingdom Divided]] — 1 Kings 12:1–24; *If you will be a servant to this people today … they will be your
+  servants forever*; two kingdoms.
 
 ## Related themes
 

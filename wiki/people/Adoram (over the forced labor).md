@@ -22,7 +22,8 @@ Canaanites it did not drive out (Joshua 16:10; 17:13; Judges 1:28–35); Samuel'
 own sons to plow and reap for him (1 Samuel 8:11–17) describes the same kind of service without the word. See [[Forced Labor at Gezer and the Command for the Inherited Cities]] and
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]].
 
-**Ahead (not yet ingested).** At Shechem, after Israel's *What portion have we in David?*, Rehoboam sends the officer
+**Ahead (now ingested; see the 1 Kings 12:18 section below).** At Shechem, after Israel's *What portion have we in
+David?*, Rehoboam sends the officer
 of forced labor to the tribes, and they stone him (1 Kings 12:16–18). The man over the *mas* is the one the tribes kill
 when they leave. Source: WEB 1 Kings 4:6; 12:16–18 checked at bible-api.com (`translation=web`), 2026-12-09.
 
@@ -55,11 +56,25 @@ tribes ask for their *yoke* to be lightened (12:4, 18). See [[Solomon's Treaty w
 [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source: stored WEB 1 Kings 5:13–14; 9:20–22; 12:4,
 18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *All Israel stoned him to death with stones* — 1 Kings 12:18
+
+*Then king Rehoboam sent Adoram, who was over the men subject to forced labor; and all Israel stoned him to death with
+stones* (12:18). The tribes have just asked for the *hard service* and *heavy yoke* to be lightened (12:4) and
+renounced David's house (12:16); the king sends the officer of that service. The text does not say what he was sent to
+do. *Rāḡam … ʾeḇen*, *stoned with stones*, is otherwise in the Law and Joshua the congregation's sentence of death
+(Leviticus 24:23; Numbers 15:35–36; Joshua 7:25); here *all Israel* carries it out on the king's officer. Chronicles
+names him *Hadoram* (*hăḏōrām*, lemma 1913) and has *the children of Israel* stone him (2 Chronicles 10:18). Whether
+the man of 2 Samuel 20:24, of 1 Kings 4:6 and 5:14, and of 12:18 is one man is still not said. See
+[[The Kingdom Divided]], [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]], and
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB 1 Kings 12:1–24. WEB 2
+Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Timeline / key events
 - Over the forced labor in David's court — 2 Samuel 20:24, [[Sheba's Revolt]]
 - *Adoniram the son of Abda* over the forced labor under Solomon — 1 Kings 4:6, [[Solomon's Officials and Provisions]]
 - Over the levy of thirty thousand sent to Lebanon in shifts — 1 Kings 5:14, [[Solomon's Treaty with Hiram]]
-- *(Not yet ingested.)* Stoned by Israel when sent by Rehoboam — 1 Kings 12:18
+- Sent by Rehoboam after the secession, stoned to death by all Israel — 1 Kings 12:18, [[The Kingdom Divided]]
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
@@ -67,12 +82,15 @@ tribes ask for their *yoke* to be lightened (12:4, 18). See [[Solomon's Treaty w
   labor*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:14; *Adoniram was over the men subject to forced labor*, for the levy
   to Lebanon.
+- [[The Kingdom Divided]] — 1 Kings 12:18; *all Israel stoned him to death with stones*.
+- [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
 
 ## Related people
 - [[David]] — whose officer he is (20:24)
 - [[Joab]], [[Benaiah (son of Jehoiada)]], [[Jehoshaphat (son of Ahilud)]], [[Seraiah (scribe of David)]],
   [[Zadok (son of Ahitub)]], [[Abiathar]], and [[Ira (the Jairite)]] — the other officers of the list (20:23–26)
 - [[Solomon]] — who raises the levy he oversees (1 Kings 5:13–14)
+- [[Rehoboam]] — who sends him to Israel after the secession (12:18)
 
 ## Themes associated
 - [[Slavery and Servitude]]

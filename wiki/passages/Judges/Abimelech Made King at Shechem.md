@@ -220,6 +220,7 @@ killing his seventy brothers*. See [[The Fall of Abimelech]].
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:9) — Abner *made him king*; the causative of *mālaḵ* with one man as subject
 - [[Absalom Kills Amnon]] (2 Samuel 13:30) — *Absalom has slain all the king's sons, and there is not one of them
   left*, a false report of Abimelech's crime (9:5)
+- [[The Kingdom Divided]] (1 Kings 12:1) — *all Israel had come to Shechem to make him king*
 
 ## Notes
 

@@ -152,3 +152,13 @@ Related: [[Shechem (city)]] · [[The Call of Abram]] · [[Canaan]] · [[Call and
   with the people* (Joshua 24:25) now worships a *lord of the covenant* (the sense of the title is the
   usual explanation, not checked). See [[Baal Berith]] and [[Gideon's Ephod and Death]]. Source: stored WEB Joshua 24:25; Judges
   8:33; 9:4.
+
+### 1 Kings 12:1–20 now ingested
+
+[[The Kingdom Divided]] confirms the third entry of *And it is also where Israel comes apart*. One verbal link is
+added: in the WLC the verb *make king* (*mālaḵ*, hiphil) shares a verse with *Shechem* only at Judges 9:6, 18
+(Abimelech) and 1 Kings 12:1 with its copy at 2 Chronicles 10:1. Both kings made at Shechem are made by the assembled
+men of the place rather than by a prophet; Abimelech's reign ended in Shechem's destruction, and Rehoboam's claim on
+the north ends at Shechem in a day. The analysis above says Rehoboam *refuses the elders*; the text says he *abandoned
+the counsel of the old men* (12:8, 13). Source: stored WEB Judges 9:6, 18; 1 Kings 12:1–20. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.

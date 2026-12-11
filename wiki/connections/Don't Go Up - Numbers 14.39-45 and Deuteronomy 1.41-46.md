@@ -9,6 +9,7 @@ tags: [connection]
 
 - [[The Defeat at Hormah]] — Numbers 14:39–45
 - [[The Sentence and the Presumptuous Ascent]] — Deuteronomy 1:34–46.
+- [[The Kingdom Divided]] — 1 Kings 12:24; *You shall not go up or fight against your brothers*
 
 ## Analysis
 
@@ -60,3 +61,15 @@ Deuteronomy 1:43, close to one another.
   to hear afterward.
 - The wiki keeps the differences as they stand. See [[Who Sent the Spies - Numbers 13 and Deuteronomy 1]]
   for the same retelling a few verses earlier.
+
+### *You shall not go up or fight* — 1 Kings 12:24
+
+Yahweh's prohibition at Kadesh returns, in nearly the same Hebrew, when Rehoboam musters Judah against the northern
+tribes: *lōʾ-ṯaʿălû wəlōʾ-ṯillāḥămûn*, *You shall not go up or fight against your brothers, the children of Israel* (1
+Kings 12:24), against *lōʾ ṯaʿălû wəlōʾ ṯillāḥămû*, *Don't go up and don't fight* (Deuteronomy 1:42). In the WLC *go
+up*, *fight*, and the negative share a verse in seven places; only these two (with Chronicles' copy at 2 Chronicles
+11:4) are this prohibition. The reasons differ: *for I am not among you* at Kadesh, *for this thing is from me* at
+Jerusalem. So do the outcomes: Israel *rebelled against the commandment of Yahweh* and was chased *as bees do*
+(Deuteronomy 1:43–44); Judah *listened to Yahweh's word, and returned*. See [[The Kingdom Divided]] and
+[[Shemaiah the man of God]]. Source: stored WEB Deuteronomy 1:42–44; 1 Kings 12:21–24. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-11.

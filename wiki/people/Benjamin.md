@@ -356,6 +356,17 @@ tribes. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samu
 fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
 1 Kings 4:7, 18.
 
+### *The tribe of Benjamin* — 1 Kings 12:21–24
+
+The tribe is not named in the secession, but when Rehoboam reaches Jerusalem he *assembled all the house of Judah and
+the tribe of Benjamin* to fight the house of Israel (12:21), and Shemaiah speaks to *all the house of Judah and
+Benjamin* (12:23). The verse before says no one followed David's house *except for the tribe of Judah only* (12:20);
+Benjamin's place is flagged there and not resolved. The tribe of Saul and of Sheba son of Bichri (2 Samuel 20:1)
+stands with David's grandson. Shemaiah's *you shall not go up or fight against your brothers* (12:24) recalls Israel's
+war against Benjamin *my brother* (Judges 20:23). See [[The Kingdom Divided]]. Source: stored WEB 1 Kings 12:1–24. WEB
+2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11. Stored WEB Judges 20:23; 2 Samuel 20:1.
+
 ## Timeline / key events
 
 - Born on the road to Ephrath; [[Rachel]] dies in the labour — Genesis 35:16–19,
@@ -500,6 +511,7 @@ fed the king's household for *a month in the year* (4:7). See [[Solomon's Offici
 - [[The March from Sinai]] — Numbers 10:24; in the third camp, under Abidan.
 - [[The Song of Deborah]] — Judges 5:14; among the tribes that came.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:18; a provisioning district under one of the twelve officers.
+- [[The Kingdom Divided]] — 1 Kings 12:21, 23; *all the house of Judah and the tribe of Benjamin*.
 
 ## Related people
 

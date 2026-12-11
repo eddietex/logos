@@ -373,6 +373,7 @@ goes home to die.
 - 1 Kings 1:9, 25, 34, 39; 2:40; 4:20; 6:16; 13:13; 2 Kings 11:12; 20:1 *(WEB checked)*
 - Psalm 33:10; 105:39; Isaiah 8:10; 40:26; Ezra 4:5; Nehemiah 4:15; Hosea 13:8; Amos 9:9; Nahum 2:12 *(WEB checked)*
 - Matthew 27:5 *(WEB checked)* — *He went away and hanged himself*
+- [[The Kingdom Divided]] (1 Kings 12:6–15) — counsel of the old men abandoned; *a thing brought about from Yahweh*
 
 ## Notes
 

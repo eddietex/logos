@@ -585,6 +585,15 @@ word is spoken with a grievance, and the alliance goes on (9:27). See [[Solomon'
 [[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]]. Source: stored WEB 1 Kings 5:12; 9:13, 27; 20:32.
 WEB Amos 1:9 checked at bible-api.com, 2026-12-11.
 
+### *Your brothers, the children of Israel* — 1 Kings 12:24
+
+At the moment the tribes become a separate kingdom, Yahweh calls them Judah's *brothers*: *You shall not go up or
+fight against your brothers, the children of Israel* (12:24). Abner had asked Joab *How long … before you ask the
+people to return from following their brothers?* (2 Samuel 2:26), and the tribes had asked *Shall I again draw near to
+battle against the children of Benjamin my brother?* (Judges 20:23). Here the war between brothers is forbidden before
+it starts. See [[The Kingdom Divided]] and [[Gathered to Go Up Against Their Brothers - Joshua 22 and Judges 20]].
+Source: stored WEB 1 Kings 12:1–24. Stored WEB Judges 20:23; 2 Samuel 2:26.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -744,6 +753,7 @@ WEB Amos 1:9 checked at bible-api.com, 2026-12-11.
 - [[The Death of Adonijah]] — 1 Kings 2:15, 21–22, 25; *my brother's*; *Adonijah your brother*; *my elder brother*;
   killed.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:13; Hiram's *my brother*.
+- [[The Kingdom Divided]] — 1 Kings 12:24; *your brothers, the children of Israel*.
 
 ## Related themes
 

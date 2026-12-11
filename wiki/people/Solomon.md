@@ -771,6 +771,19 @@ Flagged, as before: Rehoboam's *forty-one years* (14:21) against the forty-year 
 [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]]. Source: stored WEB 1 Kings 2:10–11; 11:34,
 40–43; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Your father made our yoke difficult* — 1 Kings 12:4–14
+
+His reign is judged by his subjects in the first scene after his death. The tribes at Shechem call his levy *the hard
+service of your father, and his heavy yoke* (12:4); *ʿăḇōḏâ qāšâ*, *hard service*, is otherwise the phrase of the
+bondage in Egypt (Exodus 1:14; 6:9; Deuteronomy 26:6). *The old men, who had stood before Solomon his father while he
+yet lived*, counsel his son to serve the people (12:6–7), and the young men set the son against him: *My little finger
+is thicker than my father's waist* (12:10). The narrator had said that *of the children of Israel Solomon made no
+bondservants* (9:22) and that he *raised a levy out of all Israel* (5:13); the complaint at Shechem is set beside
+both, not reconciled with them. See [[The Kingdom Divided]] and
+[[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]. Source: stored WEB 1 Kings 12:1–24. WEB 2
+Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -1013,6 +1026,9 @@ Flagged, as before: Rehoboam's *forty-one years* (14:21) against the forty-year 
   *slept with his fathers*.
 - [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]]
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
+- [[The Kingdom Divided]] — 1 Kings 12:4–14; *the hard service of your father, and his heavy yoke*; the old men *who
+  had stood before Solomon his father*.
+- [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]
 
 ## Related people
 

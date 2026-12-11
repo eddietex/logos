@@ -48,6 +48,21 @@ Ahead, not yet ingested: his return from Egypt and the assembly at Shechem (12:2
 Ahijah's second word, against his house (14:1–20). Source: stored WEB 1 Samuel 1:1; 2:35; 17:12; 2 Samuel 3:21; 20:21; 1
 Kings 7:14; 11:11, 14–40; 12:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *They sent and called him* — 1 Kings 12:1–20
+
+*When Jeroboam the son of Nebat heard of it (for he was yet in Egypt … and Jeroboam lived in Egypt, and they sent and
+called him), Jeroboam and all the assembly of Israel came, and spoke to Rehoboam* (12:2–3). He is with the people at
+the request and on the third day (12:3, 12), but says nothing that is his own; the request is the assembly's. The
+narrator ties the outcome to him by name: *that he might establish his word, which Yahweh spoke by Ahijah the
+Shilonite to Jeroboam the son of Nebat* (12:15). After the secession, *when all Israel heard that Jeroboam had
+returned, they sent and called him to the congregation, and made him king over all Israel* (12:20). Ahijah's promise
+is kept without Jeroboam lifting a hand: the tribes, not he, break with David's house. Flagged: Kings has *lived in
+Egypt* (*wayyēšeḇ*) and Chronicles *returned out of Egypt* (*wayyāšāḇ*, 2 Chronicles 10:2); and 12:3, 12 place him at
+the assembly while 12:20 has Israel learn of his return and send for him. Chronicles does not narrate his being made
+king. See [[The Kingdom Divided]] and [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]. Source:
+stored WEB 1 Kings 12:1–24. WEB 2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -56,6 +71,8 @@ Kings 7:14; 11:11, 14–40; 12:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-1
 - Met by Ahijah on the way out of Jerusalem; given ten of twelve pieces of a torn garment, and the promise of ten tribes
   and, conditionally, *a sure house* — 1 Kings 11:29–39
 - Flees from Solomon to Shishak king of Egypt, and stays until Solomon's death — 1 Kings 11:40
+- Called back from Egypt; with the assembly at Shechem; called to the congregation after the secession and made king
+  over all Israel — 1 Kings 12:2–3, 12, 20, [[The Kingdom Divided]]
 
 ## Appears in
 
@@ -68,6 +85,10 @@ Kings 7:14; 11:11, 14–40; 12:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-1
 - [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
 - [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]
 - [[Bethel from Jacob's Pillar to Jeroboam's Calf]]
+- [[The Kingdom Divided]] — 1 Kings 12:2–3, 12, 15, 20; *made him king over all Israel*.
+- [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
+- [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]
+- [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
 
 ## Related people
 
@@ -78,6 +99,7 @@ Kings 7:14; 11:11, 14–40; 12:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-1
 - [[Hadad the Edomite]] and [[Rezon]] — the adversaries before him (11:14–25)
 - [[Sheba (son of Bichri)]] — the earlier Ephraimite who *lifted up his hand against the king* (2 Samuel 20:21)
 - [[Ephraim]] and [[Joseph]] — his tribe; *the house of Joseph* (11:26, 28)
+- [[Rehoboam]] — the son of Solomon from whom the ten tribes turn to him (12:1–20)
 
 ## Themes associated
 

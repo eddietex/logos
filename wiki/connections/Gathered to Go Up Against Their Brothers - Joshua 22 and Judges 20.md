@@ -12,6 +12,8 @@ tags: [connection]
   Phinehas stands before the ark while it fights.
 - [[Baal Peor and the Zeal of Phinehas]] — Numbers 25:7–13; Phinehas's first act and the *covenant of
   peace*.
+- [[The Kingdom Divided]] — 1 Kings 12:21–24; Judah and Benjamin mustered against *the house of Israel*, and told *You
+  shall not go up or fight against your brothers*
 
 ## Analysis
 
@@ -58,3 +60,12 @@ dates the scene by him: *in those days* (20:27–28). See [[Phinehas (son of Ele
 Sources: stored WEB Numbers 25:7–13; Joshua 22:10–34; Judges 20:1–13, 27–28, 47. Hebrew of Joshua 22:12,
 16 and Judges 20:1, 9, 12 from the Westminster Leningrad Codex (OpenScriptures morphhb), downloaded
 2026-11-17.
+
+### A muster sent home — 1 Kings 12:21–24
+
+After the secession, Rehoboam *assembled* (*wayyaqhēl*) a hundred and eighty thousand of Judah and Benjamin *to fight
+against the house of Israel* (12:21). At the Jordan the congregation gathered and was turned back by an embassy
+(Joshua 22); at Mizpah it gathered and fought Benjamin, *my brother* (Judges 20:23). Here the war is stopped before it
+begins by an oracle: *You shall not go up or fight against your brothers, the children of Israel* (12:24). Benjamin,
+the brother the tribes went up against in Judges 20, is now in the army that is told not to go up. See
+[[The Kingdom Divided]] and [[Shemaiah the man of God]]. Source: stored WEB Judges 20:23; 1 Kings 12:21–24.

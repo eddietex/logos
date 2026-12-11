@@ -343,7 +343,9 @@ whether *Zeruah* plays on *ṣāraʿaṯ*; Shishak's relation to the Pharaoh of 
 - [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]
 - [[Prince over My People - Nagid from Saul to Hezekiah]]
 - [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
-- 1 Kings 12:2, 4, 15, 20–21; 14:2, 8, 21, 25–26; 15:29; 17:9–10 *(not yet ingested; stored WEB)*
+- [[The Kingdom Divided]] (1 Kings 12:2, 4, 15, 20–21) — the next pericope; Jeroboam called back; *that he might
+  establish his word, which Yahweh spoke by Ahijah*
+- 1 Kings 14:2, 8, 21, 25–26; 15:29; 17:9–10 *(not yet ingested; stored WEB)*
 - 2 Kings 2:12; 10:29; 17:20–21; 2 Chronicles 4:17; 9:29; 10:2, 15; Nehemiah 4:17; Psalm 81:6; 132:17; Jeremiah 26:21
   *(not yet ingested; WLC, WEB not checked)*
 

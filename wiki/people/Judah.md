@@ -29,8 +29,8 @@ checked). See [[David King over All Israel]] and
 Abner makes Ishbosheth king over *Gilead … the Ashurites … Jezreel … Ephraim … Benjamin, and … all Israel* (2:9), and
 Judah is not on the list: *But the house of Judah followed David* (2:10). For seven years and six months the tribe is a
 kingdom of its own, with its king in Hebron (2:11). After Solomon the same words describe the same tribe standing alone:
-*There was no one who followed David's house, except for the tribe of Judah only* (1 Kings 12:20, WEB checked; not yet
-ingested). See [[Ishbosheth Made King over Israel]] and
+*There was no one who followed David's house, except for the tribe of Judah only* (1 Kings 12:20, WEB checked; now
+ingested in [[The Kingdom Divided]]). See [[Ishbosheth Made King over Israel]] and
 [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
 
 Source: stored WEB 2 Samuel 2:9–11. WEB 1 Kings 12:20 checked at bible-api.com (`translation=web`), 2026-11-30.
@@ -522,6 +522,18 @@ next verse sets the two names side by side, *Judah and Israel were numerous as t
 again *Judah and Israel lived safely, every man under his vine and under his fig tree* (4:25). The kingdom is one, and
 its two names are already two. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 4:7–20, 25.
 
+### *Except for the tribe of Judah only* — 1 Kings 12:17–24
+
+After the secession at Shechem, *as for the children of Israel who lived in the cities of Judah, Rehoboam reigned over
+them* (12:17), and *there was no one who followed David's house, except for the tribe of Judah only* (12:20). The next
+verse musters *all the house of Judah and the tribe of Benjamin*, a hundred and eighty thousand (12:21), and
+Shemaiah's word goes to *Rehoboam … king of Judah, and to all the house of Judah and Benjamin* (12:23). *The tribe of
+Judah only* against Judah and Benjamin, and against Ahijah's *one tribe* (11:32, 36), is flagged and not resolved.
+From here *Judah* is the name of a kingdom as well as a tribe. See [[The Kingdom Divided]] and
+[[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]. Source: stored WEB 1 Kings 12:1–24. WEB 2
+Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Timeline / key events
 
 - Born to [[Leah]], her fourth son; *"this time will I praise Yahweh"* — Genesis 29:35,
@@ -565,6 +577,8 @@ its two names are already two. See [[Solomon's Officials and Provisions]]. Sourc
 - 2 Samuel 19:40–43 — brings the king over to Gilgal; *the king is a close relative to us*; answers Israel's *ten parts*
   with *fiercer* words. [[Barzillai and the Quarrel over the King]]
 - *Joined with their king* when Israel follows Sheba; summoned by Amasa — 2 Samuel 20:2–5. [[Sheba's Revolt]]
+- Alone follows David's house when the ten tribes secede; mustered with Benjamin against Israel and sent home by
+  Shemaiah — 1 Kings 12:17–24, [[The Kingdom Divided]]
 
 ## Appears in
 
@@ -686,6 +700,7 @@ its two names are already two. See [[Solomon's Officials and Provisions]]. Sourc
 - [[The Generations of Perez]] — Ruth 4:18–22; the line of his son Perez to David.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:8; *the men of Judah thirty thousand*, counted apart from *the children of Israel*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:20, 25; *Judah and Israel*; no district of the twelve in Judah.
+- [[The Kingdom Divided]] — 1 Kings 12:17, 20–23; *except for the tribe of Judah only*; *Rehoboam … king of Judah*.
 
 ## Related people
 

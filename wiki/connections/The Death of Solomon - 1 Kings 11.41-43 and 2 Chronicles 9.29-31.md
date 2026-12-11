@@ -64,3 +64,11 @@ Sources: stored WEB 1 Kings 1:11–40; 11:1–43; 12:1–2. WEB 2 Chronicles 9:2
 bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC (OpenScriptures morphhb), 1 Kings 11:41–43 and 2
 Chronicles 9:29–31 compared word by word, 2026-12-11. 2 Chronicles 1:10–12 and 10:1 cited from the WLC, WEB not
 checked.
+
+### 1 Kings 12 now ingested
+
+The next unit in both books is [[The Kingdom Divided]]; see
+[[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]. One correction to the sentence above: Kings does
+not say Jeroboam *returned* from Egypt at 12:2 but that he *lived in Egypt* (*wayyēšeḇ*); *returned* (*wayyāšāḇ*) is
+Chronicles' reading (2 Chronicles 10:2), and Kings has *Jeroboam had returned* only at 12:20. Recorded 2026-12-11.
+Source: stored WEB 1 Kings 12:2, 20. WEB 2 Chronicles 10:2 checked at bible-api.com, 2026-12-11.

@@ -440,6 +440,8 @@ the boys of a town (Matthew 2:16), and a child who escapes — by going *into* E
 - Acts 5:29 — *"We must obey God rather than men"*
 - Acts 7:14–19 — Stephen's retelling
 - Hebrews 11:23 — Moses' parents *"not afraid of the king's commandment"* — [[The Birth of Moses]]
+- [[The Kingdom Divided]] (1 Kings 12:4) — *the hard service of your father* —
+  [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]
 
 ## Notes
 

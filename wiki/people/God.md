@@ -4378,6 +4378,18 @@ chose* and *Jerusalem, the city which I have chosen for myself to put my name th
 carries an *if* (11:38); the affliction of David's line carries a limit, *but not forever* (11:39). See
 [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:11–13, 31–39.
 
+### *A thing brought about from Yahweh* — 1 Kings 12:15, 24
+
+The narrator gives the division two causes in one verse: the king *didn't listen to the people; for it was a thing
+brought about from Yahweh, that he might establish his word, which Yahweh spoke by Ahijah* (12:15). *Sibbâ*, *a turn
+of events*, stands only here in the WLC; Chronicles has *nəsibbâ … from God* (2 Chronicles 10:15). Then Yahweh says it
+himself through Shemaiah, *You shall not go up or fight against your brothers … for this thing is from me* (12:24), in
+the words of his prohibition at Kadesh (Deuteronomy 1:42). Rehoboam's choice and Yahweh's purpose are not weighed
+against each other, as Absalom's choice of Hushai's counsel was told (2 Samuel 17:14). See [[The Kingdom Divided]] and
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1 Kings 12:1–24. WEB 2
+Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5273,6 +5285,7 @@ carries an *if* (11:38); the affliction of David's line carries a limit, *but no
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23; *Yahweh raised up an adversary*; *God raised up an adversary*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:31–39; *Yahweh, the God of Israel, says*; *I will tear*; *I will build you a
   sure house*; *but not forever*.
+- [[The Kingdom Divided]] — 1 Kings 12:15, 22–24; *a thing brought about from Yahweh*; *this thing is from me*.
 
 ## Related people
 

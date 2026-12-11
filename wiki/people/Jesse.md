@@ -119,6 +119,13 @@ WEB checked). See [[David's Last Words]] and
 [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]]. Source: stored WEB 1 Samuel
 20:27–31; 22:7–13; 25:10; 2 Samuel 20:1; 23:1. Psalm 72:20 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *No inheritance in the son of Jesse* — 1 Kings 12:16
+
+Jesse is named a second time in a cry of secession: *We don't have an inheritance in the son of Jesse* (12:16),
+Sheba's words at Gilgal (2 Samuel 20:1) said at Shechem against David's grandson. *The son of Jesse* was Saul's name
+for David, and Nabal's (1 Samuel 20:31; 25:10); in the mouth of the tribes it denies the house its claim on them. See
+[[The Kingdom Divided]]. Source: stored WEB 1 Samuel 20:31; 25:10; 2 Samuel 20:1; 1 Kings 12:16.
+
 ## Timeline / key events
 
 - Named as Obed's son and David's father — Ruth 4:17, 22
@@ -144,6 +151,7 @@ WEB checked). See [[David's Last Words]] and
 - [[Samuel Anoints David]] — 1 Samuel 16:1–13; *the Bethlehemite*; his sons pass before Samuel, and the youngest is sent for.
 - [[The Birth of Obed]] — Ruth 4:17; *the father of Jesse, the father of David*.
 - [[The Generations of Perez]] — Ruth 4:22; ninth of ten; *Jesse became the father of David*.
+- [[The Kingdom Divided]] — 1 Kings 12:16; *We don't have an inheritance in the son of Jesse*.
 
 ## Related people
 - [[King of Moab (of David's time)]] — who keeps him and his wife while David is in the stronghold (22:3–4)

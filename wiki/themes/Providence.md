@@ -732,6 +732,15 @@ and Joab to die (11:15–21) are told as ordinary events, and the opening verb p
 YHWH* is Judges' verb for the deliverers (Judges 2:16; 3:9). See [[Solomon's Adversaries]]. Source: stored WEB Judges
 2:16; 3:9; 1 Kings 11:14–23.
 
+### *A thing brought about from Yahweh* — 1 Kings 12:15, 24
+
+*So the king didn't listen to the people; for it was a thing brought about from Yahweh, that he might establish his
+word, which Yahweh spoke by Ahijah* (12:15). The narrator gives Rehoboam's refusal as his own choice of counsel and as
+Yahweh's turn, in one verse, without weighing them. Shemaiah's oracle says the same from Yahweh's side: *this thing is
+from me* (12:24). *Sibbâ* stands in the WLC only at 12:15; Chronicles has *nəsibbâ … from God* (2 Chronicles 10:15).
+See [[The Kingdom Divided]] and [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored
+WEB 1 Kings 12:1–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -959,6 +968,7 @@ YHWH* is Judges' verb for the deliverers (Judges 2:16; 3:9). See [[Solomon's Adv
 - [[The Generations of Perez]] — Ruth 4:18–22; the story of one family closed inside the line to David.
 - [[The Death of Adonijah]] — 1 Kings 2:15; *the kingdom is turned around … for it was his from Yahweh*.
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23; *Yahweh raised up*; *God raised up*.
+- [[The Kingdom Divided]] — 1 Kings 12:15, 24; *a thing brought about from Yahweh*; *this thing is from me*.
 
 ## Related themes
 

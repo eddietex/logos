@@ -486,6 +486,29 @@ wealth and cites Nathan, Ahijah, and Iddo instead of a book of Solomon (2 Chroni
 [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]] and
 [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]].
 
+[[The Kingdom Divided]] (12:1–24) carries out Ahijah's word in three scenes, with no mention of the torn garment.
+*Rehoboam went to Shechem, for all Israel had come to Shechem to make him king* (12:1) — the town of Joshua's covenant
+and of Abimelech's crowning, and in the WLC the only other place a king is *made* at Shechem (Judges 9:6, 18).
+[[Jeroboam (son of Nebat)]], called back from Egypt (Kings *lived in Egypt*, Chronicles *returned*, flagged), comes
+with the assembly, and they ask: *make the hard service of your father, and his heavy yoke … lighter, and we will
+serve you* (12:4) — *ʿăḇōḏâ qāšâ*, otherwise the phrase of the bondage in Egypt (Exodus 1:14; Deuteronomy 26:6).
+[[Rehoboam]] takes three days. *The old men, who had stood before Solomon his father*, counsel *If you will be a
+servant to this people today … they will be your servants forever* (12:7); Chronicles has *kind* for *servant* (2
+Chronicles 10:7). He *abandoned the counsel of the old men* for *the young men who had grown up with him*: *My little
+finger is thicker than my father's waist … My father chastised you with whips, but I will chastise you with scorpions*
+(12:8–14). *The king answered the people roughly*, *for it was a thing brought about from Yahweh, that he might
+establish his word* (12:13–15) — *sibbâ*, only here; Chronicles *nəsibbâ … from God*. Israel answers in Sheba's words,
+adding *Now see to your own house, David* (12:16; 2 Samuel 20:1), stones [[Adoram (over the forced labor)]], and makes
+Jeroboam *king over all Israel*; *the tribe of Judah only* follows David's house (12:18–20; flagged against *Judah and
+the tribe of Benjamin*, 12:21). Rehoboam musters a hundred and eighty thousand, and [[Shemaiah the man of God]]
+forbids the war in the words of Kadesh, *You shall not go up or fight against your brothers … for this thing is from
+me*; *they listened* (12:21–24; Deuteronomy 1:42). See
+[[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]],
+[[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]],
+[[A Lighter Yoke - 1 Kings 12.4-14, Matthew 11.28-30, and Mark 10.42-45]],
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]], and
+[[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -532,7 +555,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Adversaries]] — 1 Kings 11:14–25
 - [x] [[Ahijah's Torn Garment]] — 1 Kings 11:26–40
 - [x] [[The Death of Solomon]] — 1 Kings 11:41–43
-- [ ] The Kingdom Divided — 1 Kings 12:1–24
+- [x] [[The Kingdom Divided]] — 1 Kings 12:1–24
 - [ ] Jeroboam's Golden Calves — 1 Kings 12:25–33
 - [ ] The Man of God from Judah — 1 Kings 13:1–34
 - [ ] Ahijah's Word Against Jeroboam — 1 Kings 14:1–20
@@ -735,6 +758,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   built for David* (11:38)
 - [[Work]] — *industrious*; *all the labor of the house of Joseph* (11:28)
 - [[Suffering]] — *I will afflict the offspring of David for this, but not forever* (11:39)
+- [[Slavery and Servitude]] and [[Kingship and Empire]] — *the hard service of your father*; *If you will be a servant
+  to this people today* (12:4, 7)
+- [[Wisdom]], [[Folly]], and [[Language and Speech]] — the old men's counsel abandoned; *the king answered the people
+  roughly* (12:8, 13)
+- [[Providence]] and [[Prophecy and Vision]] — *a thing brought about from Yahweh*; *this thing is from me* (12:15,
+  24)
+- [[Strife and Peacemaking]], [[Brotherhood]], and [[War]] — *You shall not go up or fight against your brothers*
+  (12:24)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -858,6 +889,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Solomon]] — *prince all the days of his life*; *sought to kill Jeroboam* (11:34, 40)
 - [[Shishak]] — *king of Egypt*, Jeroboam's refuge (11:40)
 - [[Ashtoreth (deity)]], [[Chemosh]], and [[Milcom]] — *they have worshiped* (11:33)
+- [[Rehoboam]] — goes to Shechem; abandons the old men's counsel; *I will chastise you with scorpions*; flees to
+  Jerusalem (12:1–21)
+- [[Jeroboam (son of Nebat)]] — called back from Egypt; made *king over all Israel* (12:2–3, 20)
+- [[Adoram (over the forced labor)]] — stoned by all Israel (12:18)
+- [[Shemaiah the man of God]] — *You shall not go up or fight against your brothers* (12:22–24)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -926,3 +962,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Shiloh]] — *Ahijah the Shilonite* (11:29)
 - [[Jerusalem]] — *the city which I have chosen for myself to put my name there* (11:32, 36)
 - [[Egypt]] — *to Shishak king of Egypt* (11:40)
+- [[Shechem (city)]] — *all Israel had come to Shechem to make him king* (12:1)
+- [[Egypt]] — where Jeroboam *lived* when he heard (12:2)
+- [[Jerusalem]] — Rehoboam's flight and muster (12:18, 21)

@@ -20,6 +20,8 @@ tags: [connection]
   God is with us.* (WEB checked)
 - **Ezra 4:5; Nehemiah 4:15** — *They hired counselors against them, to frustrate their purpose*; *God had brought their
   counsel to nothing* (WEB checked)
+- [[The Kingdom Divided]] — **1 Kings 12:6–15** — the old men's counsel abandoned; *for it was a thing brought about
+  from Yahweh*
 
 ## Analysis
 
@@ -54,3 +56,14 @@ Sources: stored WEB Genesis 17:14; Leviticus 26:15; Numbers 30:8–15; 2 Samuel 
 17:14; Proverbs 19:21; 21:30. WEB Ezra 4:5; Nehemiah 4:15; Psalm 33:10; Isaiah 8:10 checked at bible-api.com
 (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files as listed on
 [[The Counsel of Ahithophel and Hushai]]; the occurrence count covers those files only.
+
+### The old men's counsel — 1 Kings 12:6–15
+
+The pattern of 2 Samuel 17:14 recurs at Shechem. Rehoboam has two counsels: *the old men, who had stood before Solomon
+his father* (12:6), and *the young men who had grown up with him* (12:8). He *abandoned the counsel of the old men*
+(12:8, 13), and the narrator adds *for it was a thing brought about from Yahweh, that he might establish his word*
+(12:15), as 2 Samuel added *Yahweh had ordained to defeat the good counsel of Ahithophel, to the intent that Yahweh
+might bring evil on Absalom*. In both, the good counsel is the one refused, the choice is the king's, and the narrator
+names Yahweh behind it. *Zāqēn* with *yāʿaṣ* shares a verse in the WLC at 1 Kings 12:6, 8, 13 (and Chronicles' copies)
+and at 2 Samuel 17:15, where *Ahithophel counseled Absalom and the elders of Israel*. See [[The Kingdom Divided]].
+Source: stored WEB 2 Samuel 17:14–15; 1 Kings 12:6–15. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

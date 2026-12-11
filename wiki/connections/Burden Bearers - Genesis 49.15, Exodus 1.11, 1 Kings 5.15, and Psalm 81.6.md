@@ -17,7 +17,7 @@ tags: [connection]
   Israel Solomon made no bondservants*. Stored WEB.
 - [[Ahijah's Torn Garment]] — **1 Kings 11:28** — Jeroboam *in charge of all the labor* (*sēḇel*) *of the house of Joseph*. Stored
   WEB.
-- **1 Kings 12:4, 18** *(not yet ingested; stored WEB)* — *Your father made our yoke difficult*; Adoram stoned.
+- [[The Kingdom Divided]] — **1 Kings 12:4, 18** — *Your father made our yoke difficult*; Adoram stoned. Stored WEB.
 - **Psalm 81:6** *(not yet ingested; WEB checked)* — *I removed his shoulder from the burden* (*sēḇel*). WLC 81:7.
 
 ## Analysis
@@ -92,3 +92,12 @@ young Ephraimite *in charge of all the labor of the house of Joseph*. In the WLC
 complains of the yoke (12:4, 20; not yet ingested). Whether *sēḇel* here is the levy of 5:13 or other work, the text does
 not say; the flag on 9:22 above stands. Source: stored WEB 1 Kings 5:13; 9:22; 11:28; 12:4, 20. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 12:4, 18 now ingested
+
+In [[The Kingdom Divided]] the tribes name the burden: *the hard service of your father, and his heavy yoke* (12:4).
+*ʿĂḇōḏâ qāšâ* is the phrase of Exodus 1:14 and Deuteronomy 26:6 for Pharaoh's labor; see
+[[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]. Rehoboam answers *I will add to your yoke* (12:11,
+14) and sends the officer of the levy, whom *all Israel stoned* (12:18). The thread's line from the burden of Egypt to
+Solomon's levy is spoken aloud by the tribes themselves. Source: stored WEB Exodus 1:14; Deuteronomy 26:6; 1 Kings
+12:4–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

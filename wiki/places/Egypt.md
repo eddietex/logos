@@ -632,6 +632,14 @@ Jeroboam (1 Kings 11:17, 40; 12:2; 2 Chronicles 10:2) and the prophet Uriah (Jer
 [[Ahijah's Torn Garment]]. Source: stored WEB Exodus 14:5; 1 Kings 11:17–22, 40; 12:2. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### *Hard service* again — 1 Kings 12:2–4
+
+Jeroboam comes back from Egypt to the assembly at Shechem (12:2–3; Kings *lived in Egypt*, Chronicles *returned out of
+Egypt*, flagged), and the tribes describe Solomon's levy in the words for Egypt's bondage: *the hard service of your
+father* (12:4), *ʿăḇōḏâ qāšâ*, the phrase of Exodus 1:14 and Deuteronomy 26:6. See [[The Kingdom Divided]] and
+[[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]. Source: stored WEB Exodus 1:14; Deuteronomy 26:6;
+1 Kings 12:2–4. WEB 2 Chronicles 10:2 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -990,6 +998,8 @@ morphhb), 2026-12-11.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; *the daughter of Pharaoh*, first named with the foreign women.
 - [[Solomon's Adversaries]] — 1 Kings 11:17–22; Hadad's refuge; *Pharaoh's house*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:40; Jeroboam *fled into Egypt, to Shishak king of Egypt*.
+- [[The Kingdom Divided]] — 1 Kings 12:2; *he was yet in Egypt … and Jeroboam lived in Egypt*.
+- [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]
 
 ## Related places
 
@@ -1109,3 +1119,4 @@ morphhb), 2026-12-11.
 - Pharaoh shelters the child Hadad of Edom, gives him house, food, land, and a wife; Hadad asks to be let go — 1 Kings
   11:17–22, [[Solomon's Adversaries]]
 - Jeroboam flees to Shishak king of Egypt and stays until Solomon's death — 1 Kings 11:40, [[Ahijah's Torn Garment]]
+- Jeroboam, in Egypt, hears of Solomon's death and is called back to Shechem — 1 Kings 12:2–3, [[The Kingdom Divided]]

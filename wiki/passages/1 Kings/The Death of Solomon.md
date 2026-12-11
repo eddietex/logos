@@ -183,7 +183,8 @@ repeated here. The notice names his wisdom and not his wives.
 - [[The Four Hundred and Eightieth Year - 1 Kings 6.1, Judges 11.26, and Acts 13.19-20]]
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
 - [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
-- 1 Kings 12:2, 16–20; 14:19–22, 29–31; 15:3, 23 *(not yet ingested; stored WEB)*
+- [[The Kingdom Divided]] (1 Kings 12:1–24) — the next pericope; Rehoboam at Shechem; Jeroboam back from Egypt
+- 1 Kings 14:19–22, 29–31; 15:3, 23 *(not yet ingested; stored WEB)*
 - 2 Kings 12:1; 20:20 *(not yet ingested; WLC, WEB not checked)*
 - 1 Chronicles 3:10; 29:28; 2 Chronicles 9:29–31; 12:16; Acts 13:21 *(not yet ingested; WEB checked except 1
   Chronicles 3:10 and 2 Chronicles 12:16, WLC)*
