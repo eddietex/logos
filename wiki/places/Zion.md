@@ -96,6 +96,17 @@ Solomon *took Pharaoh's daughter, and brought her into David's city* (3:1), for 
 of her own (9:24, stored WEB; not yet ingested). See [[Solomon Asks for Wisdom]] and
 [[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB 1 Kings 3:1; 9:24.
 
+### The ark brought up out of Zion — 1 Kings 8:1
+
+*To bring up the ark of Yahweh's covenant out of David's city, which is Zion* (8:1). Zion is here the place the ark
+leaves: it goes *up* (*ləhaʿălôṯ*) from David's city to the house Solomon built, which Kings does not call Zion. The
+narrative books keep the name for the old stronghold. The poetry moves it: *Yahweh has chosen Zion. He has desired it
+for his habitation. "This is my resting place forever"* (Psalm 132:13–14, WEB checked), a psalm whose *Arise, Yahweh,
+into your resting place; you, and the ark of your strength* (132:8) Chronicles has Solomon pray at the end of the
+dedication (*arise, Yahweh God, into your resting place*, 2 Chronicles 6:41, WEB checked). Kings' Zion is the city the ark comes out of; the Psalms' Zion is
+the place it rests. Both are recorded. See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]. Source: stored WEB 1 Kings 8:1. Psalm 132:8, 13–14 and 2
+Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -109,6 +120,7 @@ of her own (9:24, stored WEB; not yet ingested). See [[Solomon Asks for Wisdom]]
 - [[Solomon's Wedding Procession]] — Song of Solomon 3:11; *"daughters of Zion"*, summoned to see
   king Solomon.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *brought her into David's city*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:1; *David's city, which is Zion*, from which the ark is brought up.
 
 ## Related places
 
@@ -127,3 +139,5 @@ of her own (9:24, stored WEB; not yet ingested). See [[Solomon Asks for Wisdom]]
   [[The Death of Bathsheba's Child]].
 - David buried in *David's city* — 1 Kings 2:10, [[David's Charge to Solomon]].
 - Pharaoh's daughter brought into David's city — 1 Kings 3:1, [[Solomon Asks for Wisdom]]
+- The ark brought up out of *David's city, which is Zion* to Solomon's house — 1 Kings 8:1,
+  [[The Ark Brought into the Temple]].

@@ -28,9 +28,9 @@ tags: [connection]
   among you, and will be your God, and you will be my people."* — [[Blessings for Obedience (Leviticus)]]
 - **1 Kings 6:13** — *"I will dwell among the children of Israel, and will not forsake my people Israel."* —
   [[The Building of the Temple]]
-- **1 Kings 8:10–11, 27** — *"the cloud filled Yahweh's house"*; *"will God in very deed dwell on the
-  earth? Behold, heaven and the heaven of heavens can't contain you; how much less this house that I
-  have built!"* *(not yet ingested)*
+- [[The Ark Brought into the Temple]] — **1 Kings 8:10–11, 27** — *"the cloud filled Yahweh's house"*;
+  *"will God in very deed dwell on the earth? Behold, heaven and the heaven of heavens can't contain you; how much less this house that I
+  have built!"* *(8:27 not yet ingested; stored WEB)*
 - **John 1:14** — *"The Word became flesh, and lived among us. We saw his glory"* *(not yet ingested)*
 - **Revelation 21:3, 22** — *"Behold, God's dwelling is with people, and he will dwell with them, and they
   will be his people, and God himself will be with them as their God."*; *"I saw no temple in it"* *(not yet ingested)*

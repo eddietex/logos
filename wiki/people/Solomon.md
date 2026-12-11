@@ -558,6 +558,21 @@ and 7:1–12, he says nothing. See [[Hiram's Bronze Work]], [[Hiram (bronze work
 [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB 1
 Kings 7:13–51; Exodus 31:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I have surely built you a house of habitation* — 1 Kings 8:1–21
+
+With the house finished, Solomon *assembled the elders of Israel … to king Solomon in Jerusalem, to bring up the ark of
+Yahweh's covenant out of David's city* (8:1), *at the feast, in the month Ethanim, which is the seventh month* (8:2).
+He and the congregation sacrifice before the ark *sheep and cattle, that could not be counted* (8:5). He does not carry
+the ark — the priests do — and he is not in the house when the cloud fills it. His first words to Yahweh since
+Gibeon (3:6–9) are two lines: *Yahweh has said that he would dwell in the thick
+darkness. I have surely built you a house of habitation, a place for you to dwell in forever* (8:12–13). Then he turns
+to the standing assembly and blesses Yahweh, *who spoke with his mouth … and has with his hand fulfilled it* (8:15),
+and tells the story of the house as the story of a promise to David: *I have risen up in the place of David my father,
+and I sit on the throne of Israel, as Yahweh promised, and have built the house* (8:20). *Wāʾāqum*, *I have risen up*,
+is the verb of *Yahweh has established* (*wayyāqem*) his word in the same verse. The *if* attached to that word (2:4;
+6:12) is not repeated here; it returns in the prayer (8:25). See [[The Ark Brought into the Temple]], [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]], and [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]]. Source: stored WEB 1 Kings
+8:1–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -610,6 +625,9 @@ Kings 7:13–51; Exodus 31:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - Fetches Hiram the bronze worker from Tyre; the pillars, the sea, the bases, and the basins cast in the Jordan valley
   and left unweighed; makes the gold vessels; *all the work … was finished*; brings in David's dedicated things — 1
   Kings 7:13–51, [[Hiram's Bronze Work]].
+- Assembles Israel at the feast of the seventh month and brings the ark from David's city into the inner sanctuary;
+  sacrifices past counting; the cloud fills the house; *I have surely built you a house of habitation*; blesses Yahweh
+  for the promise kept — 1 Kings 8:1–21, [[The Ark Brought into the Temple]].
 
 ## Appears in
 
@@ -726,6 +744,10 @@ Kings 7:13–51; Exodus 31:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
   all the vessels*; *all the work … was finished*.
 - [[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]]
 - [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]
+- [[The Ark Brought into the Temple]] — 1 Kings 8:1–21; assembles Israel; brings up the ark; *I have surely built you a house of
+  habitation*; *I have risen up in the place of David my father*.
+- [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]
+- [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]]
 
 ## Related people
 

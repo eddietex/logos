@@ -455,6 +455,16 @@ given to Saul in the mouths of the people he wronged, in the verse that asks for
 mountain of Yahweh* (recalled, not checked). See [[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 10:24; 2 Samuel 21:6. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *I chose no city … but I chose David* — 1 Kings 8:16
+
+Solomon quotes Yahweh: *Since the day that I brought my people Israel out of Egypt, I chose no city out of all the
+tribes of Israel to build a house, that my name might be there; but I chose David to be over my people Israel* (8:16).
+Deuteronomy had spoken of *the place which Yahweh your God shall choose out of all your tribes, to put his name there*
+(Deuteronomy 12:5) and had not named it. In Kings the sentence moves from the city not chosen to the man chosen; the
+choice of the city is implied and stated later in the prayer, *the city which you have chosen* (8:44, 48). Chronicles
+says it here: *but now I have chosen Jerusalem* (2 Chronicles 6:6, WEB checked). See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]. Source: stored WEB
+Deuteronomy 12:5; 1 Kings 8:16, 44, 48.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -640,6 +650,7 @@ WLC (OpenScriptures morphhb), 2026-12-09.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:13, 22; the king the people chose; the people Yahweh made his own.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:14; *a man after his own heart*, sought and appointed.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:6; *Gibeah of Saul, the chosen of Yahweh*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:16; *I chose no city … but I chose David to be over my people Israel*.
 
 ## Related themes
 

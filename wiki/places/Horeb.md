@@ -922,6 +922,7 @@ action at the tent and altar and outside the camp, without naming the mountain. 
 - [[Daily, Sabbath, and New Moon Offerings]] — Numbers 28:6; the continual burnt offering *ordained in Mount Sinai*.
 - [[A Prophet Like Moses]] — Deuteronomy 18:16; the request at Horeb that grounds the promise of a prophet.
 - [[The Song of Deborah]] — Judges 5:5; *even Sinai at the presence of Yahweh*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:9; *the two stone tablets which Moses put there at Horeb*.
 
 ## Related places
 
@@ -973,3 +974,5 @@ action at the tent and altar and outside the camp, without naming the mountain. 
 
 - The tabernacle raised and filled with glory; future travel governed by the cloud — [[The Tabernacle Raised and the Glory]].
 - Israel sets out, on the twentieth of the second month of the second year — Numbers 10:11–13, [[The March from Sinai]]
+- Remembered at the temple: the tablets Moses put in the ark *at Horeb, when Yahweh made a covenant with the children
+  of Israel* — 1 Kings 8:9, [[The Ark Brought into the Temple]]

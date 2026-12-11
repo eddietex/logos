@@ -395,6 +395,16 @@ David's last words name God *the God of Jacob* (23:1), *the God of Israel*, and 
 only at Isaiah 30:29; the rock is the name of 22:3, 32, 47 and of Hannah's song (1 Samuel 2:2). See
 [[David's Last Words]]. Source: stored WEB 1 Samuel 2:2; 2 Samuel 22:3, 32, 47; 23:1–5. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *A house for the name of Yahweh, the God of Israel* — 1 Kings 8:16–20
+
+Five times in five verses the house is *for my name* or *for the name of Yahweh, the God of Israel* (8:16, 17, 18, 19,
+20): *that my name might be there*. The phrase is Deuteronomy's — *the place which Yahweh your God shall choose … to put
+his name there*, *to cause his name to dwell there* (Deuteronomy 12:5, 11) — and Nathan's, *He will build a house for my
+name* (2 Samuel 7:13). It sits beside Solomon's two lines in which the house is for Yahweh himself to dwell in (8:13).
+The name dwells in the house; the prayer will put Yahweh's own dwelling in heaven (8:27, 39). See [[The Ark Brought into the Temple]] and
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]. Source: stored WEB Deuteronomy 12:5, 11; 2 Samuel
+7:13; 1 Kings 8:13, 16–20, 27, 39.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -645,6 +655,7 @@ only at Isaiah 30:29; the rock is the name of 22:3, 32, 47 and of Hannah's song 
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:1–8; ministering *"in Yahweh's name"* (5, 7).
 - [[A Prophet Like Moses]] — Deuteronomy 18:19–22; the prophet speaks *"in my name"*; the false one *"in the name of other gods"* (20).
 - [[Samuel's Farewell Address]] — 1 Samuel 12:22; *for his great name's sake*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:16–20; *a house for the name of Yahweh, the God of Israel*, five times.
 
 ## Related themes
 

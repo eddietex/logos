@@ -9,6 +9,8 @@ tags: [connection]
 - [[New Tablets and the Journey Onward]] — Deuteronomy 10:1–11.
 - [[Read the Law to All Israel]] — Deuteronomy 31:9–13.
 - [[The Book Beside the Ark]] — Deuteronomy 31:24–29.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:9, *nothing in the ark except the two stone tablets* (stored WEB)
+- Hebrews 9:4 — the pot of manna, Aaron's rod, and the tablets *in* the ark *(not yet ingested; WEB checked)*
 
 ## Analysis
 
@@ -23,6 +25,12 @@ an accusing witness (31:26). Neither its sacred location nor its circulation gua
 obedience. The text does not delimit the completed book’s contents in this paragraph.
 
 Source: stored WEB Deuteronomy 10:1–11 and 31:9–29; paraphrase throughout.
+**At the temple — 1 Kings 8:9** (2026-12-10). When the ark is brought into the inner sanctuary, Kings says *There was
+nothing in the ark except the two stone tablets which Moses put there at Horeb* (8:9) — Deuteronomy's *there they are*
+(10:5) restated at the temple. The book of the law, which Deuteronomy put *by the side of the
+ark* (31:26), is not mentioned. **Hebrews 9:4 differs**: the ark *in which was a golden pot holding the manna, Aaron's
+rod that budded, and the tablets of the covenant* (WEB checked). Exodus 16:34 and Numbers 17:10 put the pot and the rod
+*before the testimony*. The three claims are recorded side by side and not reconciled; see [[The Ark Brought into the Temple]] and [[Manna and Quail]].
 
 ## Significance
 

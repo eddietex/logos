@@ -11,7 +11,7 @@ tags: [connection]
   build a house for my name* (stored WEB)
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:3–5** (stored WEB) — Solomon to Hiram: *David my father could not build a house for
   the name of Yahweh his God because of the wars which were around him on every side*
-- **1 Kings 8:17–19** *(not yet ingested; WEB checked)* — Solomon at the dedication: *you did well that it was in your
+- [[The Ark Brought into the Temple]] — **1 Kings 8:17–19** (stored WEB) — Solomon at the dedication: *you did well that it was in your
   heart. Nevertheless, you shall not build the house*
 - **1 Chronicles 22:7–10** *(not yet ingested; WEB checked)* — David to Solomon: *You have shed blood abundantly, and have
   made great wars. You shall not build a house to my name*
@@ -58,6 +58,11 @@ in Chronicles, a word the Chronicles text reports as said to him but which 2 Sam
 Jacob* and *Solomon built him a house*, and then quotes Isaiah 66:1–2, *What kind of house will you build me?* (WEB
 checked). The question is close in form to Nathan's *Should you build me a house?*; the wiki notes the likeness and does
 not claim Acts has 2 Samuel 7 in view.
+**1 Kings 8:17–19, ingested** (2026-12-10). The verses are as quoted above, and their setting adds one thing: Solomon
+says them standing before the assembly with the house finished and the glory in it, as the proof of a promise kept —
+*Yahweh has established his word that he spoke* (8:20). The approving *you did well that it was in your heart* (8:18)
+has no counterpart in 2 Samuel 7; it is Solomon's report of Yahweh's word, and the wiki records it as that. See [[The Ark Brought into the Temple]]
+and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]].
 
 ## Significance
 

@@ -1025,6 +1025,17 @@ is *kōhēn*, *the king's friend* (4:5), the third list in which the word is use
 [[Solomon's Officials and Provisions]]. Source: stored WEB 2 Samuel 8:18; 20:26; 1 Kings 2:26–27, 35; 4:2–5. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *The priests could not stand to minister* — 1 Kings 8:3–11
+
+*The priests picked up the ark* (8:3) and brought it into the inner sanctuary (8:6), and *the priests and the Levites*
+brought up the tent and its vessels (8:4). Chronicles has *The Levites took up the ark* (2 Chronicles 5:4) and *the
+priests the Levites* (5:5); the law gives the carrying to the Kohathites (Numbers 4:15) and, in Deuteronomy, to *the
+priests the sons of Levi, who bore the ark* (Deuteronomy 31:9). The difference is recorded on [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]. When the priests
+come out, the cloud fills the house *so that the priests could not stand to minister* (*laʿămōḏ ləšārēṯ*, 8:11) — the
+servants of the house kept out of it by the presence it was built for, as Moses was kept out of the tent (Exodus
+40:35). See [[The Ark Brought into the Temple]] and [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]]. Source: stored WEB Exodus 40:35; Numbers 4:15; Deuteronomy 31:9; 1 Kings 8:3–11. 2
+Chronicles 5:4–5 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1278,6 +1289,7 @@ is *kōhēn*, *the king's friend* (4:5), the third list in which the word is use
   Abiathar*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:2, 4–5; Azariah *the priest*; *Zadok and Abiathar*; Zabud the
   *kōhēn*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:3–11; the priests carry the ark in; they cannot stand to minister for the cloud.
 
 ## Related themes
 

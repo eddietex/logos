@@ -283,6 +283,15 @@ built for Yahweh's name* (3:2). After the dream at Gibeon Solomon *came to Jerus
 Yahweh's covenant*, sacrificed, and *made a feast for all his servants* (3:15). See [[Solomon Asks for Wisdom]]. Source:
 stored WEB 1 Kings 3:1–2, 15.
 
+### The assembly at Jerusalem — 1 Kings 8:1–2
+
+*Solomon assembled the elders of Israel … to king Solomon in Jerusalem* (8:1), and *all the men of Israel* come *at the
+feast, in the month Ethanim* (8:2). Deuteronomy had said the feast of tents would be kept *in the place which Yahweh
+chooses* (Deuteronomy 16:15); Kings does not name the feast, and in 8:16 Yahweh says he *chose no city* since the
+exodus, but *chose David*. Chronicles' parallel names the city: *but now I have chosen Jerusalem, that my name might be
+there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you have chosen* later in the prayer (8:44,
+48). See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]. Source: stored WEB Deuteronomy 16:15; 1 Kings 8:1–2, 16, 44, 48.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -343,6 +352,7 @@ stored WEB 1 Kings 3:1–2, 15.
 - [[Come into the Fields, My Beloved]] — Song of Solomon 8:4; the audience’s name.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1, 15; the wall not yet built; Solomon before the ark.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:1; the assembly gathered to the king in Jerusalem.
 
 ## Related places
 
@@ -388,3 +398,5 @@ stored WEB 1 Kings 3:1–2, 15.
   [[The Death of Shimei]]
 - Solomon returns from Gibeon, stands before the ark, and feasts his servants — 1 Kings 3:15,
   [[Solomon Asks for Wisdom]]
+- All Israel assembled to Solomon at the feast of the seventh month; the ark brought into the temple — 1 Kings 8:1–21,
+  [[The Ark Brought into the Temple]]

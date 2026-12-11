@@ -746,6 +746,16 @@ great people"* (5:7). An outsider blesses Israel's God for Israel's king, as Mel
 blessing is for a succession — *a wise son* — and it opens a treaty. See [[Solomon's Treaty with Hiram]] and
 [[Blessed Be God Who Delivered - Melchizedek and Jethro]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *He blessed all the assembly … Blessed is Yahweh* — 1 Kings 8:14–15
+
+*The king turned his face around, and blessed all the assembly of Israel; and all the assembly of Israel stood* (8:14).
+The words that follow bless Yahweh, not the people: *Blessed is Yahweh, the God of Israel, who spoke with his mouth to
+David … and has with his hand fulfilled it* (8:15). David blessed the people *in the name of Yahweh* when the ark came
+to Zion, and no words are given (2 Samuel 6:18); Solomon's blessing at the ark's last move has words, and they are
+praise. He will bless the assembly again after the prayer (8:55–56). See [[The Ark Brought into the Temple]] and
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]]. Source: stored WEB 2 Samuel 6:18; 1 Kings 8:14–15,
+55–56.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1091,6 +1101,7 @@ blessing is for a succession — *a wise son* — and it opens a treaty. See [[S
   Israel*.
 - [[The Death of Shimei]] — 1 Kings 2:45; *But king Solomon will be blessed*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:7; Hiram's *Blessed is Yahweh today*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:14–15; the king blesses the standing assembly; *Blessed is Yahweh, the God of Israel*.
 
 ## Related themes
 

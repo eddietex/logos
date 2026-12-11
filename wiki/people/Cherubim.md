@@ -117,6 +117,14 @@ WLC *ʾôp̄an* and *kərûḇ* share a verse only in Ezekiel 10–11. The liken
 drew on Kings. See [[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 7:27–37. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
 
+### *Under the cherubim's wings* — 1 Kings 8:6–7
+
+The ark is brought *into the inner sanctuary … even under the cherubim's wings. For the cherubim spread their wings out
+over the place of the ark, and the cherubim covered the ark and its poles above* (8:6–7). These are Solomon's olive-wood
+cherubim (6:23–28), whose wings reached from wall to wall; under them the ark keeps its own two cherubim of gold on the
+mercy seat (Exodus 25:18–20). Two pairs, one over the other. See [[The Ark Brought into the Temple]]. Source: stored WEB Exodus 25:18–20; 1 Kings
+6:23–28; 8:6–7.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Figures made on the curtains and inner veil (36:8, 35).
@@ -138,6 +146,8 @@ drew on Kings. See [[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 7:27–37
   and door — 1 Kings 6:23–35, [[The Building of the Temple]]
 - Cast on the panels of the ten bronze bases, with lions, oxen, and palm trees — 1 Kings 7:29, 36,
   [[Hiram's Bronze Work]]
+- Spread their wings over the place of the ark when it is brought into the inner sanctuary — 1 Kings 8:6–7,
+  [[The Ark Brought into the Temple]]
 
 ## Appears in
 
@@ -159,6 +169,7 @@ drew on Kings. See [[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 7:27–37
 - [[The Building of the Temple]] — 1 Kings 6:23–35; two of olive wood, wings touching wall to wall; carved with palm
   trees and open flowers.
 - [[Hiram's Bronze Work]] — 1 Kings 7:29, 36; on the bronze bases, with lions, oxen, and palm trees.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:6–7; Solomon's cherubim cover the ark and its poles.
 
 ## Related people
 

@@ -198,7 +198,8 @@ place to speak from.**
 - Acts 7:44; Hebrews 8:5 — the pattern *"shown to you on the mountain"* *(not yet ingested)*:
   [[After Their Pattern - Exodus 25.40 in Acts 7 and Hebrews 8]].
 - 1 Samuel 4:4; Psalm 80:1 — *"who sits above the cherubim"*; 2 Samuel 6:6–7 — Uzzah takes hold of the
-  ark; 1 Kings 8:8–9 — the poles *"there to this day"*, and nothing in the ark but the tablets;
+  ark; 1 Kings 8:8–9 — the poles *"there to this day"*, and nothing in the ark but the tablets (now
+  ingested: [[The Ark Brought into the Temple]]);
   Revelation 11:19 — *"the ark of the Lord's covenant was seen in his temple"* *(all not yet ingested)*.
 - Numbers 17:8 — Aaron's rod *"bore ripe almonds"* *(not yet ingested)*.
 - Exodus 25:8; 29:42–43 — the dwelling and the meeting:

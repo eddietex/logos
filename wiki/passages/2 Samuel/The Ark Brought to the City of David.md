@@ -302,6 +302,8 @@ David's house.
   Gibeon*
 - Psalm 47:5 *(not yet ingested)* — *God has gone up with a shout, Yahweh with the sound of a trumpet*
 - [[David's Song of Deliverance]] (2 Samuel 22:37) — *You have enlarged my steps under me*
+- [[The Ark Brought into the Temple]] (1 Kings 8:1–6, 14) — the ark's next move, out of David's city to *its place* in the temple; the king blesses
+  the assembly
 
 ## Notes
 

@@ -2445,6 +2445,7 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[The Kings Struck Down]] — Joshua 12:1–24; the east bank as his conquest and gift.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:6, 8; *Yahweh who appointed Moses and Aaron*, sent to bring the fathers out of Egypt.
 - [[David's Charge to Solomon]] — 1 Kings 2:3; not present; *that which is written in the law of Moses*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:9; not present; *the two stone tablets which Moses put there at Horeb*.
 
 ## Related people
 

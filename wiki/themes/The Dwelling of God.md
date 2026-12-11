@@ -850,6 +850,18 @@ the work finished and David's gifts in the treasuries, with the house still empt
 [[Hiram's Bronze Work]], [[Jachin and Boaz]], and [[The Basin Made and Used - Exodus 30, 38, and 40]]. Source: stored
 WEB Exodus 25:31–37; 30:18; 1 Kings 7:13–51; 8:1. WEB 2 Chronicles 4:6 checked at bible-api.com, 2026-12-10.
 
+### *A place for you to dwell in forever* — 1 Kings 8:1–21
+
+The ark goes *to its place* in the inner sanctuary, *under the cherubim's wings*, with its poles still in their rings
+(8:6–8; Exodus 25:15), and the tent comes up with it (8:4) and is not heard of again in Kings. When the priests come
+out, the cloud and the glory fill the house as they filled the tabernacle (8:10–11; Exodus 40:34–35). Solomon's two
+lines name the house in the words of the Song of the Sea — *bêṯ zəḇul … māḵôn ləšiḇtəḵā ʿôlāmîm*, *a house of
+habitation, a place for you to dwell in forever* (8:13; Exodus 15:17) — and set it beside Sinai's *thick darkness*
+(8:12). The same chapter will ask *will God in very deed dwell on the earth?* (8:27) and three times call heaven *your
+dwelling place* (8:39, 43, 49). The house is *for the name of Yahweh* (8:17–20), Deuteronomy's language for the chosen
+place. See [[The Ark Brought into the Temple]], [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]], [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]], and [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB Exodus 15:17; 25:15; 40:34–35; 1 Kings 8:1–21, 27, 39, 43,
+49. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1021,6 +1033,8 @@ WEB Exodus 25:31–37; 30:18; 1 Kings 7:13–51; 8:1. WEB 2 Chronicles 4:6 check
   Yahweh's house*.
 - [[Hiram's Bronze Work]] — 1 Kings 7:13–51; the pillars, the sea, and the bases in the court; the golden altar, the
   table, and ten lampstands in the house.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:1–21; the ark *to its place*; the cloud and glory fill the house; *a house of habitation, a place
+  for you to dwell in forever*.
 
 ## Related themes
 

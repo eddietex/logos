@@ -296,6 +296,21 @@ account differs on the pillars' height, the sea's capacity, the bronze altar, an
 [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]], and
 [[A Worker in Brass - Genesis 4.22 and 1 Kings 7.14]].
 
+[[The Ark Brought into the Temple]] (8:1–21) fills the finished house. Solomon gathers *all the men of Israel … at the feast, in the
+month Ethanim, which is the seventh month* (8:2) — the feast of tents, by the law's calendar, though Kings does not
+name it — and the year is not given, the house having been finished in the eighth month (6:38). *The priests picked
+up the ark* (8:3; *the Levites* in 2 Chronicles 5:4, recorded) and brought it out of *David's city, which is Zion*, *to
+its place … under the cherubim's wings*, its poles still in their rings, *there to this day* (8:6–8). *There was nothing
+in the ark except the two stone tablets which Moses put there at Horeb* (8:9) — Hebrews 9:4 puts the manna and Aaron's
+rod in it too, recorded and not reconciled. When the priests come out, *the cloud filled Yahweh's house, so that the
+priests could not stand to minister … for Yahweh's glory filled Yahweh's house* (8:10–11), the words of the
+tabernacle's completion (Exodus 40:34–35). Solomon answers in two lines — *Yahweh has said that he would dwell in the
+thick darkness. I have surely built you a house of habitation, a place for you to dwell in forever* (8:12–13), the
+Song of the Sea's *māḵôn ləšiḇtəḵā* (Exodus 15:17) — then turns to the standing assembly and blesses Yahweh, *who spoke
+with his mouth … and has with his hand fulfilled it* (8:15): *Yahweh has established his word* (8:20), the word David's
+charge asked for (2:4). Yahweh does not speak. See [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]], [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]], and
+[[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -331,7 +346,7 @@ merge, or reorder them freely.
 - [x] [[The Building of the Temple]] — 1 Kings 6:1–38
 - [x] [[Solomon's Palace]] — 1 Kings 7:1–12
 - [x] [[Hiram's Bronze Work]] — 1 Kings 7:13–51
-- [ ] The Ark Brought into the Temple — 1 Kings 8:1–21
+- [x] [[The Ark Brought into the Temple]] — 1 Kings 8:1–21
 - [ ] Solomon's Prayer of Dedication — 1 Kings 8:22–53
 - [ ] Solomon Blesses the Assembly — 1 Kings 8:54–66
 - [ ] Yahweh Appears to Solomon Again — 1 Kings 9:1–9
@@ -466,6 +481,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[The Dwelling of God]] and [[Wealth and Possessions]] — bronze in the court, past weighing; gold in the house;
   David's dedicated things in the treasuries (7:13–51)
 - [[Names and Naming]] — *called its name Jachin … called its name Boaz* (7:21)
+- [[The Glory of God]] and [[The Dwelling of God]] — *Yahweh's glory filled Yahweh's house*; *a place for you to dwell
+  in forever* (8:11, 13)
+- [[Light and Darkness]] — *he would dwell in the thick darkness* (8:12)
+- [[Covenant]] — *nothing in the ark except the two stone tablets*; *the ark, in which is Yahweh's covenant* (8:9, 21)
+- [[Festivals and First Fruits]] — *at the feast, in the month Ethanim, which is the seventh month* (8:2)
+- [[Call and Election]] and [[The Names of God]] — *I chose no city … but I chose David*; *a house for my name* (8:16–20)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -541,6 +562,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   was finished* (7:46–51)
 - [[David]] — *the things which David his father had dedicated* (7:51)
 - [[Cherubim]] — on the panels of the bronze bases, with lions, oxen, and palm trees (7:29, 36)
+- [[Solomon]] — assembles Israel and brings up the ark; *I have surely built you a house of habitation*; blesses Yahweh
+  (8:1–21)
+- [[God]] — his glory fills the house in the cloud; he does not speak (8:10–11)
+- [[David]] — *it was in the heart of David my father to build a house* (8:17)
+- [[Moses]] — *the two stone tablets which Moses put there at Horeb* (8:9)
+- [[Cherubim]] — their wings over the place of the ark (8:6–7)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -578,3 +605,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jachin and Boaz]] — the two bronze pillars at the porch of the temple (7:21)
 - [[The Plain of the Jordan]], [[Succoth (Transjordan)]], and [[Zarethan]] — the foundry, *in the clay ground between
   Succoth and Zarethan* (7:46)
+- [[Zion]] — *David's city, which is Zion*, from which the ark is brought up (8:1)
+- [[Jerusalem]] — the assembly gathered to the king (8:1)
+- [[Horeb]] — where Moses put the tablets in the ark (8:9)
+- [[Egypt]] — the covenant made *when they came out of the land of Egypt* (8:9, 21)

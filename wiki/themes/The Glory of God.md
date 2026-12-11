@@ -242,6 +242,17 @@ makes having seen it the ground of the charge (22). See
 [[Filled with His Glory - Numbers 14.21, Psalm 72, Isaiah 6, and Habakkuk 2]] and
 [[The People Refuse the Land]].
 
+### *Yahweh's glory filled Yahweh's house* — 1 Kings 8:10–11
+
+*When the priests had come out of the holy place, … the cloud filled Yahweh's house, so that the priests could not
+stand to minister by reason of the cloud; for Yahweh's glory filled Yahweh's house* (8:10–11). The sentence is Exodus
+40:34–35 with the temple for the tent and the priests for Moses; in the WLC cloud and *fill* share a verse only in those
+two places, Chronicles' parallel, and Ezekiel 10:3–4, where the glory leaves the house. Ezekiel sees it return and fill
+the house again (Ezekiel 43:5; 44:4), and Haggai promises it to the second temple (Haggai 2:7). Chronicles has a second
+filling after the prayer, with fire from heaven (2 Chronicles 7:1–2); Kings has only this one. See [[The Ark Brought into the Temple]] and [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]].
+Source: stored WEB Exodus 40:34–35; 1 Kings 8:10–11. 2 Chronicles 7:1–2; Ezekiel 10:3–4; 43:5; 44:4; Haggai 2:7 at
+bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[The Ark Returns to Israel]] — 1 Samuel 6:5; *give glory to the God of Israel*.
@@ -287,6 +298,7 @@ makes having seen it the ground of the charge (22). See
 - [[The People Refuse the Land]] — Numbers 14:10, 21–22; the glory at the Tent, and sworn over the
   earth
 - [[The Song of Deborah]] — Judges 5:4–5; earth, sky, and Sinai shaking as Yahweh comes.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:10–11; the cloud fills the temple, and the priests cannot stand to minister.
 
 ## Related themes
 

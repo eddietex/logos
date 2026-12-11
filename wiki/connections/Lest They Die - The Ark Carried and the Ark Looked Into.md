@@ -17,7 +17,7 @@ tags: [connection]
 - [[The Ark Returns to Israel]] — 1 Samuel 6:13–19; the Levites take the ark down, and the men of Beth Shemesh look into it
 - [[Uzzah and the Ark]] — 2 Samuel 6:3–7; the new cart, and Uzzah struck for touching the ark
 - 1 Chronicles 15:2, 13–15 — David's correction *(not yet ingested; WEB verified)*
-- 1 Kings 8:3–4 — the ark brought into the temple *(not yet ingested; WEB verified)*
+- [[The Ark Brought into the Temple]] — 1 Kings 8:3–4, the ark brought into the temple (stored WEB)
 
 ## Analysis
 
@@ -57,6 +57,8 @@ accepted for the Tent, and only the sanctuary's own load was barred from them.
 | Joshua 3:3 | *the priests the Levites* |
 | 1 Chronicles 15:2, 15 | *the Levites*, on their shoulders |
 | 1 Kings 8:3 | *the priests picked up the ark* |
+| 1 Kings 8:4 | *the priests and the Levites* bring up the tent and its vessels |
+| 2 Chronicles 5:4–5 | *The Levites took up the ark*; *the priests the Levites* brought up the rest |
 
 Deuteronomy's language for priests and Levites differs from that of Numbers more broadly, so this may
 be part of a larger question, which this page does not settle. A narrower answer would treat the march
@@ -89,6 +91,10 @@ reading of the death as a breach of the carrying rule remains the Chronicler's (
 [[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]]. Source: stored WEB 1 Samuel 6:7;
 7:1; 2 Samuel 6:3–7. WEB 1 Chronicles 13:10; 15:2, 13–15 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
+**1 Kings 8 and 2 Chronicles 5** (2026-12-10). The last move of the ark in the narrative is carried by priests in
+Kings (*wayyiśʾû hakkōhănîm*, 8:3) and by Levites in Chronicles (*wayyiśʾû halwiyyim*, 2 Chronicles 5:4, WEB checked),
+and nobody dies. Kings adds that the poles stay in the rings, *seen from the holy place … but … not … outside* (8:8;
+Exodus 25:15). Both readings are recorded in the table above and on [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]; see [[The Ark Brought into the Temple]].
 
 ## Significance
 

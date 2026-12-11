@@ -171,6 +171,8 @@ guiding a people who have not yet reached the promised land.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:1, 89; the same day, and Moses inside the Tent
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:3; Aaron lights what Moses lit at 40:25
 - [[The Cloud over the Tabernacle]] — Numbers 9:15–23; 40:36–38 set out in full
+- [[The Ark Brought into the Temple]] (1 Kings 8:10–11) — *the cloud filled Yahweh's house, so that the priests could not stand to minister*
+- [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]]
 
 ## Notes
 

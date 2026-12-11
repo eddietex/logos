@@ -83,3 +83,6 @@ See [[The Tent Outside the Camp and the Promised Dwelling]] and
 The Song's procession *"from the wilderness like pillars of smoke"* (Song of Solomon 3:6) is
 sometimes read as an echo of the wilderness pillar. The Hebrew word for *pillars* there is not the
 Exodus word; see [[Pillars of Smoke - Song of Solomon 3.6, Joel 2.30, and the Wilderness Pillar]].
+The filling of the tabernacle recurs at the temple: *the cloud filled Yahweh's house, so that the priests could not
+stand to minister* (1 Kings 8:10–11). The thread from tent to temple and on to Ezekiel's visions is followed on [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]];
+see [[The Ark Brought into the Temple]].

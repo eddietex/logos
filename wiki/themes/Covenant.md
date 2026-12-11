@@ -822,6 +822,18 @@ walk in my statutes … then I will establish my word with you, which I spoke to
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:4; 3:14; 6:12–13,
 19; 9:4–9.
 
+### *The ark, in which is Yahweh's covenant* — 1 Kings 8:1, 6, 9, 21
+
+The unit begins and ends on *the ark of Yahweh's covenant* (8:1, 6), *in which is Yahweh's covenant, which he made with
+our fathers, when he brought them out of the land of Egypt* (8:21). 8:9 says what that means: *There was nothing in
+the ark except the two stone tablets which Moses put there at Horeb, when Yahweh made a covenant* (*kāraṯ*) *with the
+children of Israel*. The covenant is the tablets, and the house is built around the box that holds them. The covenant
+with David appears in the same speech as a word *fulfilled* (8:15, 20) — and the *if* that 2:4 and 6:12 attached to it
+is left for the prayer (8:25). The contents of the ark are disputed between texts: Hebrews 9:4 puts the pot of manna
+and Aaron's rod in it, where Exodus 16:34 and Numbers 17:10 put them *before the testimony*; recorded on [[The Ark Brought into the Temple]] and
+[[Manna and Quail]]. Source: stored WEB Exodus 16:34; Numbers 17:10; 1 Kings 2:4; 6:12; 8:1–21. Hebrews 9:4 at
+bible-api.com, 2026-12-10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1147,6 +1159,7 @@ walk in my statutes … then I will establish my word with you, which I spoke to
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:12; *bərîṯ* between Hiram and Solomon.
 - [[The Building of the Temple]] — 1 Kings 6:12–13, 19; *the ark of Yahweh's covenant*; *I will establish my word with
   you* — if.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:1, 6, 9, 21; the ark of the covenant; *nothing in the ark except the two stone tablets*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

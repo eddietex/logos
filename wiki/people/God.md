@@ -3831,6 +3831,17 @@ and the charge against Solomon will be that he turned from the God *who had appe
 [[Solomon Asks for Wisdom]] and [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]. Source:
 stored WEB 1 Kings 3:5–14; 9:2; 11:9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Yahweh's glory filled Yahweh's house* — 1 Kings 8:10–11
+
+Yahweh does not speak in 1 Kings 8:1–21, and he is not said to act until the priests come out of the holy place. Then
+*the cloud filled Yahweh's house, so that the priests could not stand to minister by reason of the cloud; for Yahweh's
+glory filled Yahweh's house* (8:10–11) — the words of the tabernacle's completion, when Moses could not enter the tent
+(Exodus 40:34–35). Promised in a word at 6:13, the presence comes without one. His speech in the unit is all quoted by
+Solomon: that he would dwell in thick darkness (8:12), that he chose no city and chose David, and that David's son
+would build (8:16–19). Solomon blesses him as the God *who spoke with his mouth … and has with his hand fulfilled it*
+(8:15). See [[The Ark Brought into the Temple]], [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]], and [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB
+Exodus 40:34–35; 1 Kings 6:13; 8:1–21.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5142,6 +5153,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   give you*; *I have given you a wise and understanding heart*; *If you will walk in my ways*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:28; not an actor in the scene; *they saw that the wisdom of God was
   in him, to do justice*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:10–21; his glory fills the house in the cloud; does not speak; his words to David quoted by
+  Solomon; *Blessed is Yahweh, the God of Israel*.
 
 ## Related people
 

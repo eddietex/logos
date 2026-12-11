@@ -1453,6 +1453,17 @@ checked; *a great quantity of brass*, 2 Samuel 8:8). The man who did not build s
 ark. See [[Hiram's Bronze Work]] and [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:8, 11; 1 Kings
 7:51. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *It was in the heart of David my father* — 1 Kings 8:1, 15–21
+
+The ark is brought up *out of David's city, which is Zion* (8:1), from the tent David pitched for it (2 Samuel 6:17).
+Solomon's blessing then tells David's part in the house in Yahweh's words: *I chose David to be over my people Israel*
+(8:16), and *Whereas it was in your heart to build a house for my name, you did well that it was in your heart.
+Nevertheless, you shall not build the house; but your son … shall build the house for my name* (8:18–19). Nathan's
+oracle as 2 Samuel 7 gives it does not have *you did well*; Solomon's quotation gives Yahweh's approval of the
+intention, and no reason for the refusal. In 5:3 Solomon had given David's wars as the reason. See [[The Ark Brought into the Temple]] and
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 2 Samuel 6:17;
+7:1–17; 1 Kings 5:3; 8:1, 15–21.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1643,6 +1654,8 @@ ark. See [[Hiram's Bronze Work]] and [[David's Victories and Officials]]. Source
   David your father* — 1 Kings 6:12, [[The Building of the Temple]].
 - Dead; his dedicated silver, gold, and vessels brought into the treasuries of Yahweh's house when the work is
   finished — 1 Kings 7:51, [[Hiram's Bronze Work]].
+- Dead; the ark brought up out of his city; Solomon quotes Yahweh's choosing of David and *you did well that it was in
+  your heart* — 1 Kings 8:1, 15–21, [[The Ark Brought into the Temple]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1808,6 +1821,7 @@ ark. See [[Hiram's Bronze Work]] and [[David's Victories and Officials]]. Source
   wars*; *a wise son* given to him.
 - [[The Building of the Temple]] — 1 Kings 6:12; dead; *my word … which I spoke to David your father*.
 - [[Hiram's Bronze Work]] — 1 Kings 7:51; dead; *the things which David his father had dedicated*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:1, 15–20; dead; *I chose David*; *it was in the heart of David my father to build a house*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

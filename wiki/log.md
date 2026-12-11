@@ -34423,3 +34423,84 @@ Checked at bible-api.com (`translation=web`), 2026-12-10, not stored: 1 Chronicl
 19–22; 52:17–23; Ezekiel 10:9–10; 41:18–19; 47:1; Hosea 14:5; Zechariah 12:6; Revelation 4:6. Recalled, not checked,
 and so marked on the pages: the KJV of Genesis 4:22. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next:
 [[1 Kings]], *The Ark Brought into the Temple* (8:1–21).
+
+## [2026-12-10] ingest | 1 Kings 8.1-21 — The Ark Brought into the Temple
+
+Unattended run (`/ingest auto`). Solomon assembles the elders, the heads of the tribes, and *all the men of Israel* to
+Jerusalem *at the feast, in the month Ethanim, which is the seventh month* (8:1–2); *the priests picked up the ark*,
+and the priests and the Levites bring up the Tent of Meeting and the holy vessels (8:3–4); sacrifice *that could not
+be counted* (8:5); the ark *to its place … under the cherubim's wings*, its poles visible from the holy place, *there
+to this day* (8:6–8); *nothing in the ark except the two stone tablets which Moses put there at Horeb* (8:9); *the
+cloud filled Yahweh's house, so that the priests could not stand to minister* (8:10–11); *Yahweh has said that he
+would dwell in the thick darkness. I have surely built you a house of habitation* (8:12–13); the king turns, the
+assembly stands, and he blesses Yahweh for the promise to David fulfilled (8:14–21). New passage
+[[The Ark Brought into the Temple]]; new connections
+[[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]] (parallel),
+[[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]] (thread), and
+[[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]] (phrase). Revised: book [[1 Kings]] (box checked;
+overview paragraph; key themes, people, places); people [[Solomon]], [[God]] (new 1 Kings 8 section and Appears in),
+[[David]], [[Moses]], and [[Cherubim]]; places [[Zion]], [[Jerusalem]], [[Horeb]], and [[Egypt]]; themes
+[[The Dwelling of God]], [[The Glory of God]], [[Covenant]], [[Priesthood]], [[Sacrifice and Offering]],
+[[Festivals and First Fruits]], [[Blessing]], [[Light and Darkness]], [[Call and Election]], and [[The Names of God]];
+connections [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]] (8:12 linked; 8:13 now checked, no
+longer recalled), [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[Lest They Die - The Ark Carried and the Ark Looked Into]] (table extended with 8:4 and 2 Chronicles 5:4–5),
+[[That I May Dwell Among Them - Tabernacle, Temple, Flesh, and New Creation]],
+[[Inside and Beside the Ark - Tablets and Book in Deuteronomy]] (1 Kings 8:9 and Hebrews 9:4 added),
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]], and
+[[Cloud and Fire - From the Sea to the Filled Tabernacle]]; cross-references in passages [[Hiram's Bronze Work]],
+[[The Building of the Temple]], [[The Ark Brought to the City of David]], [[The Tabernacle Raised and the Glory]],
+[[The Song of the Sea]], [[Manna and Quail]], and [[The Ark, the Table, and the Lampstand]]. Indexes:
+[[books/index|Books]] (1 Kings 17 / 50), five people rows revised (A–E, F–M, N–Z), four place rows, ten theme rows,
+three new connection rows (A–C, D–H, O–S) and seven revised, and [[index|Wiki Index]] counts (15 / 66 started, 14
+complete; 593 passages, 526 people, 677 places, 88 themes, 1208 connections).
+
+Judgment calls: boundary 8:1–21 as planned. It could break at 8:11, narrative from speech, but 8:12–21 is Solomon's
+answer to the cloud and closes on *the ark* as 8:1 opened; 8:22 changes his posture and begins the prayer. Title as
+planned; Chronicles' parallel (2 Chronicles 5:2–6:11) is not ingested, and if a page there takes the same title both
+take the `(Book)` form. No pages for the ark, the Tent of Meeting, the temple, the priests, the Levites, or the month
+Ethanim, consistent with earlier ingests. *The feast* of 8:2 is identified on the pages as Booths by the law's
+calendar (Leviticus 23:34), with the note that Kings never names it. [[God]] was given a section, as the earlier 1
+Kings ingests through 3:28 did; chapters 4–7 had added none, and the glory filling the house is his first act since
+Gibeon. Psalm 132 was recorded on [[Zion]] rather than made a new connection; the existing
+[[Rise Up, Yahweh - The Ark's Cry in Numbers 10, Psalm 68, and Psalm 132]] was left unrevised, since 2 Chronicles 6:41,
+where Solomon quotes it, is not in Kings.
+
+Tensions in the text, recorded and left open: the priests (8:3) or the Levites (2 Chronicles 5:4) carry the ark, and
+the Kohathites in Numbers 4:15; *the priests and the Levites* (8:4) or *the priests the Levites* (2 Chronicles 5:5);
+*nothing in the ark except the two stone tablets* (8:9; Deuteronomy 10:5) against Hebrews 9:4's pot of manna and
+Aaron's rod inside the ark, with Exodus 16:34 and Numbers 17:10 placing them *before the testimony*; the dedication in
+the seventh month and the house finished in the eighth (6:38), with no year given; whether the Tent of 8:4 is Moses'
+tent from Gibeon (2 Chronicles 1:3) or David's tent from Zion; Kings' *I chose no city … but I chose David* (8:16)
+against Chronicles' added *but now I have chosen Jerusalem* (2 Chronicles 6:5–6), with the dropped-line and the
+expansion readings both recorded; Solomon's *you did well that it was in your heart* (8:18), which 2 Samuel 7 does
+not contain; the house as Yahweh's *place … to dwell in forever* (8:13) beside heaven as *your dwelling place* in the
+prayer (8:39, 43, 49) and *will God in very deed dwell on the earth?* (8:27); *to this day* (8:8) in a book that
+narrates the temple's burning. Readings recorded as readings: the cloud as Sinai's darkness; *millēʾ* (8:15) beside
+*mālēʾ* (8:10–11); the priests who cannot *stand* (8:11) beside the assembly that *stood* (8:14). The WEB's *David
+your father* at 8:15 renders Hebrew *ʾāḇî*, *my father*; the quotation block keeps the WEB and the summary records the
+Hebrew. Corrections caught before commit: a draft said 8:65–66 keeps the feast *seven days and an eighth* — the WEB
+has *seven days and seven more days, even fourteen days*, and both pages now say so; a draft quoted Isaiah 63:15 from
+memory as *your holy and glorious habitation* — the WEB is *the habitation of your holiness and of your glory*; a draft
+quoted 1 Kings 3:8 as *nor counted* — the WEB has *or counted*; a draft listed 3:12 among the verses where Yahweh's word
+is the object of *qûm* — 3:12 uses the verb of a man arising, and was dropped; a draft said the tablets were restated
+*four centuries later* — the figure was removed; 2 Chronicles 6:41, first cited as recalled, was checked and quoted.
+The Greek placement of 8:12–13 after 8:53, *in the book of the song*, is recalled, not checked, and so marked.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *ʾēṯānîm* (388) only 1 Kings 8:2; *zəḇul*
+(2073) only 1 Kings 8:13; 2 Chronicles 6:2; Habakkuk 3:11; Isaiah 63:15; Psalm 49:15 (WEB 49:14); *māḵôn* + *yāšaḇ*
+(4349, 3427) only Exodus 15:17; 1 Kings 8:13, 39, 43, 49; 2 Chronicles 6:2, 30, 33, 39; Psalm 33:14; *ʿānān* + *mālēʾ*
+(6051, 4390) only Exodus 40:34–35; 1 Kings 8:10–11; 2 Chronicles 5:13–14; Ezekiel 10:3–4; *kāḇôḏ* + *mālēʾ* + *bayit*
+(3519, 4390, 1004) only 1 Kings 8:11; 2 Chronicles 5:14; 7:1, 2; Ezekiel 10:4; 43:5; 44:4; Haggai 2:7; *ʿărāp̄el*
+(6205) with *šāḵan* (7931) only 1 Kings 8:12; 2 Chronicles 6:1, and *ʿărāp̄el* alone at Exodus 20:21; Deuteronomy
+4:11; 5:22; 2 Samuel 22:10; 1 Kings 8:12; Job 22:13; 38:9; Psalm 18:10; 97:2; Isaiah 60:2; Jeremiah 13:16; Ezekiel
+34:12; Joel 2:2; Zephaniah 1:15; 2 Chronicles 6:1; *bad* + *ʾārak* (905, 748) only 1 Kings 8:8; 2 Chronicles 5:9;
+*qûm* with Yahweh's *dāḇār* as object in 1 Kings at 2:4; 6:12; 8:20; 12:15; *məqômô* of the ark at 2 Samuel 6:17 and 1
+Kings 8:6; the carriers *hakkōhănîm* (1 Kings 8:3) and *halwiyyim* (2 Chronicles 5:4); *dāwiḏ ʾāḇî* at 1 Kings 8:15.
+
+Sources: 1 Kings 8:1–21 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as
+cited on the pages (Exodus, Leviticus, Numbers, Deuteronomy, Joshua, 2 Samuel, 1 Kings). Checked at bible-api.com
+(`translation=web`), 2026-12-10, not stored: 2 Chronicles 1:3–4; 5:2–14; 6:1–11, 41; 7:1–3, 8–10; 35:3; Ezra 3:1–4;
+Nehemiah 8:14–17; Psalm 24:7–10; 33:14; 49:14; 97:2; 132:7–14; Isaiah 6:4–5; 63:15; Jeremiah 3:16; Ezekiel 10:3–4,
+18–19; 11:23; 43:4–7; 44:4; Habakkuk 3:11; Haggai 2:7; Acts 7:44–50; Hebrews 9:3–5; Revelation 15:8. Hebrew from the
+WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *Solomon's Prayer of Dedication* (8:22–53).

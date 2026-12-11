@@ -240,6 +240,17 @@ sacrificial meals. See [[Jonathan's Covenant and the Arrows]] and
 [[Sabbath and New Moon - Numbers 28, Ezekiel 46, Isaiah 66, and Colossians 2]]. Source: stored WEB Numbers 10:10;
 28:11–15; 1 Samuel 20:5–6, 18, 24–29, 34.
 
+### *At the feast, in the month Ethanim* — 1 Kings 8:2
+
+*All the men of Israel assembled themselves to king Solomon at the feast, in the month Ethanim, which is the seventh
+month* (8:2). Kings does not name *the feast*, but the law's one feast of the seventh month is *the feast of tents for
+seven days* from the fifteenth (Leviticus 23:34), to be kept *in the place which Yahweh chooses* (Deuteronomy 16:15),
+and at which the law was to be read every seventh year (Deuteronomy 31:10–11). The dedication is set at it, and 8:65–66
+will keep it *seven days and seven more days, even fourteen days*. Chronicles keeps the seventh month and drops the name *Ethanim* (2 Chronicles
+5:3). The returned exiles will rebuild the altar and keep the feast of tents in the same month (Ezra 3:1–4; Nehemiah
+8:14–17, WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB Leviticus 23:34; Deuteronomy 16:13–15; 31:10–11; 1 Kings 8:2,
+65–66. 2 Chronicles 5:3; Ezra 3:1–4; Nehemiah 8:14–17 at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 18, 24–29, 34; the two-day new-moon royal meal and the pretext of a yearly family sacrifice at Bethlehem.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:23; the whole grain season, barley to wheat; no feast named.
@@ -287,6 +298,7 @@ sacrificial meals. See [[Jonathan's Covenant and the Arrows]] and
 - [[Passover, Weeks, and Booths]] — Deuteronomy 16:1–17; the three feasts at the chosen place, without dates; joy, dependants, and gifts by blessing.
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:1–8; first fruits of grain, wine, oil, and fleece to the priest (4).
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:1–11; the first fruits brought in a basket, the history recited over them, worship and rejoicing.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:2; the dedication *at the feast, in the month Ethanim, which is the seventh month*.
 
 ## Related themes
 

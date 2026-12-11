@@ -622,6 +622,8 @@ whole song or the refrain of a longer one, the text does not say.** **Psalm 106:
 - Micah 6:4 — *"I sent before you Moses, Aaron, and Miriam"* *(not yet ingested)*
 - Revelation 15:2–4 — *"They sang the song of Moses, the servant of God, and the song of the Lamb"* —
   [[The Song of Moses and the Lamb - Exodus 15 in Revelation 15]] *(not yet ingested)*
+- [[The Ark Brought into the Temple]] (1 Kings 8:13) — *a place for you to dwell in forever*
+- [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]]
 
 ## Notes
 

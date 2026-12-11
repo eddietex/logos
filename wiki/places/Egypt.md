@@ -586,6 +586,15 @@ limit of the comparison. See [[Solomon's Wisdom]] and
 [[The Magicians of Egypt - Hartummim in Genesis, Exodus, and Daniel]]. Source: stored WEB Genesis 41:8; 1 Kings 4:21,
 30. Acts 7:22 checked at bible-api.com (`translation=web`), 2026-12-10.
 
+### *When they came out of the land of Egypt* — 1 Kings 8:9, 16, 21
+
+At the dedication Egypt dates three things. The covenant at Horeb was made *when they came out of the land of Egypt*
+(8:9); Yahweh *chose no city* *since the day that I brought my people Israel out of Egypt* (8:16), in the words of
+Nathan's oracle (2 Samuel 7:6); and the ark holds the covenant *he made with our fathers, when he brought them out of the
+land of Egypt* (8:21). 6:1 dated the house's foundation from the exodus; 8:1–21 dates the covenant inside it from the
+same event. Chronicles' parallel drops the exodus from its last verse (*with the children of Israel*, 2 Chronicles 6:11,
+WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samuel 7:6; 1 Kings 6:1; 8:9, 16, 21.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -934,6 +943,7 @@ limit of the comparison. See [[Solomon's Wisdom]] and
 - [[Solomon's Wisdom]] — 1 Kings 4:30; *all the wisdom of Egypt*, excelled by Solomon's.
 - [[The Building of the Temple]] — 1 Kings 6:1; *the four hundred and eightieth year after the children of Israel had
   come out of the land of Egypt*: the temple dated from the exodus.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:9, 16, 21; the exodus as the date of the Horeb covenant and of Yahweh's choosing.
 
 ## Related places
 
@@ -1038,3 +1048,5 @@ limit of the comparison. See [[Solomon's Wisdom]] and
 - The going out of Egypt used as the epoch for dating the temple's foundation, *the four hundred and eightieth year* —
   1 Kings 6:1, [[The Building of the Temple]]; see
   [[The Four Hundred and Eightieth Year - 1 Kings 6.1, Judges 11.26, and Acts 13.19-20]]
+- The exodus named three times at the temple's dedication, as the date of the covenant in the ark — 1 Kings 8:9, 16,
+  21, [[The Ark Brought into the Temple]]

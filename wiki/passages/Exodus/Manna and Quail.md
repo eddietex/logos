@@ -705,7 +705,7 @@ flour** becomes the standard grain offering (Numbers 28:5 and elsewhere; by refe
 - Deuteronomy 2:7 — *"You have lacked nothing"* *(not yet ingested)*
 - Deuteronomy 8:2–3, 16 — *"man does not live by bread only"* *(not yet ingested)*
 - Joshua 5:12 — manna ceases after eating produce; see [[Passover at Gilgal and the End of the Manna]].
-- 1 Kings 8:9 — *"nothing in the ark except the two stone tablets"* *(not yet ingested)*
+- [[The Ark Brought into the Temple]] — 1 Kings 8:9, *"nothing in the ark except the two stone tablets"*
 - Nehemiah 9:15, 20 — *"bread from the sky for their hunger"*; *"didn't withhold your manna"* *(not yet
   ingested)*
 - Psalm 23:1 — *"I shall lack nothing"* —

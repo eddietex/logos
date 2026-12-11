@@ -408,6 +408,15 @@ love him be as the sun when it rises in its strength* (Judges 5:31); Moses' song
 (Deuteronomy 32:2). The song before had *you are my lamp, Yahweh* (22:29). See [[David's Last Words]]. Source: stored WEB
 Deuteronomy 32:2; Judges 5:31; 2 Samuel 22:29; 23:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *He would dwell in the thick darkness* — 1 Kings 8:12
+
+The cloud fills the new house, and Solomon names it: *Yahweh has said that he would dwell in the thick darkness*
+(8:12, *liškōn bāʿărāp̄el*). *ʿĂrāp̄el* is the darkness of Sinai, where *Moses came near to the thick darkness where God
+was* (Exodus 20:21), and the darkness under Yahweh's feet in David's song (2 Samuel 22:10). With *šāḵan*, *dwell*, it
+stands in the WLC only here and in Chronicles' parallel (2 Chronicles 6:1). The darkness is not the absence of God here
+but the place of his presence. See [[The Ark Brought into the Temple]] and [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB Exodus 20:21; 2 Samuel 22:10; 1 Kings 8:12. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:4; *as the light of the morning, when the sun rises, a morning without clouds*.
@@ -576,6 +585,7 @@ Deuteronomy 32:2; Judges 5:31; 2 Samuel 22:29; 23:4. Hebrew WLC (OpenScriptures 
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:1–4; Aaron lights the seven lamps.
 - [[The Cloud over the Tabernacle]] — Numbers 9:15–16; the appearance of fire over the tabernacle by night.
 - [[Samson at Gaza]] — Judges 16:2–3; *until morning light*, and Samson gone *at midnight*.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:12; *Yahweh has said that he would dwell in the thick darkness*.
 
 ## Related themes
 

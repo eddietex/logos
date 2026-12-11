@@ -77,3 +77,7 @@ Sources: stored WEB 2 Samuel 6:12–23. WEB 1 Chronicles 15:1–29; 16:1–8, 37
 `2Sam` and `1Chr`, checked 2026-12-01. 1 Chronicles 15:4–11, 17–24 are summarized from the WEB of 15:1–29, which the
 previous ingest checked in full, and 16:9–36 is not quoted; the identification of 16:8–36 with parts of Psalms 105, 96, and 106 is recalled, not checked, and is
 not asserted above.
+**The next move.** The ark stays in David's tent until Solomon brings it *up … out of David's city, which is Zion*
+into the temple (1 Kings 8:1–6; 2 Chronicles 5:2–7). Both moves end with the ark set *in its place* (*bimqômô*, 2
+Samuel 6:17; *ʾel-məqômô*, 1 Kings 8:6, WLC), both with sacrifice — every six paces under David, past counting under
+Solomon (8:5) — and both with the king blessing the people (2 Samuel 6:18; 1 Kings 8:14). See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]].

@@ -1070,6 +1070,14 @@ to *the place which Yahweh your God shall choose*. See [[Solomon Asks for Wisdom
 [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]]. Source: stored WEB Deuteronomy 12:5, 11, 13–14;
 2 Samuel 6:17; 1 Kings 3:2–4, 15.
 
+### *That could not be counted* — 1 Kings 8:5
+
+*King Solomon and all the congregation of Israel … were with him before the ark, sacrificing sheep and cattle, that
+could not be counted or numbered for multitude* (8:5). David had sacrificed every six paces as the ark came up to Zion
+(2 Samuel 6:13); Solomon's sacrifice is past counting, as the people were in his prayer at Gibeon (*can't be numbered
+or counted for multitude*, 3:8) and the bronze was past weighing (7:47). The number is given later, at the end of the
+feast (8:63). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samuel 6:13; 1 Kings 3:8; 7:47; 8:5, 63.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1363,6 +1371,7 @@ to *the place which Yahweh your God shall choose*. See [[Solomon Asks for Wisdom
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–34; Joab at the horns of the altar.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:2–4, 15; the high places; *a thousand burnt offerings*; burnt and peace
   offerings before the ark.
+- [[The Ark Brought into the Temple]] — 1 Kings 8:5; *sheep and cattle, that could not be counted or numbered for multitude*.
 
 ## Related themes
 
