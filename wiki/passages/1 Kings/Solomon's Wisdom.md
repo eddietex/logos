@@ -107,7 +107,8 @@ stored WEB, and gives some of them to *the wise*, to Agur, and to Lemuel's mothe
 book does not claim to hold three thousand proverbs, and 4:32 does not claim the book holds all of them. The *songs* are
 matched by *The Song of songs, which is Solomon's* (Song of Solomon 1:1) and two psalms headed *lišlōmōh*, *of* or *for
 Solomon* (Psalm 72:1; 127:1, WLC). The Preacher *set in order many proverbs* (Ecclesiastes 12:9). The numbers are the
-narrator's and are not explained; 11:41 cites *the book of the acts of Solomon* for *his wisdom*, and that book is lost.
+narrator's and are not explained; 11:41 cites *the book of the acts of Solomon* for *his wisdom*, and that book is lost (see
+[[The Death of Solomon]]).
 See [[The Purpose of the Proverbs]], [[Love Better Than Wine]], [[The End of the Matter]], and
 [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]].
 

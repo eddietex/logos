@@ -1215,6 +1215,8 @@ and [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. So
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:9, 18–22; Miriam remembered, Egypt remembered, the sheaf forgotten.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:17–19; *"Remember … You shall not forget"*.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:5–13; the history recited over the basket in the first person plural, and *"neither have I forgotten them"*.
+- [[The Death of Solomon]] — 1 Kings 11:41; *aren't they written in the book of the acts of Solomon?* — the first of
+  Kings' citations of a written record of a reign; see [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]].
 
 ## Related themes
 

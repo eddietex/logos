@@ -475,6 +475,17 @@ and the twelfth piece. See [[Lifted Up His Hand Against the King - 2 Samuel 18.2
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]], and
 [[A Sure House - The Faithful Priest and the House of David]].
 
+[[The Death of Solomon]] (11:41–43) closes the reign in three verses, the first full closing formula in Kings: the
+source, *the rest of the acts of Solomon, and all that he did, and his wisdom, aren't they written in the book of the
+acts of Solomon?* (11:41) — the first *yeṯer diḇrê* of the forty-four in Kings and Chronicles, the only book Kings
+names for one king, and the last *ḥoḵmâ* in Kings; the length, *in Jerusalem over all Israel … forty years* (11:42),
+the last king said to reign over all Israel; and the death and the successor, *Solomon slept with his fathers, and was
+buried in his father David's city; and Rehoboam his son reigned in his place* (11:43), in David's words of 2:10. No
+deathbed, no age, no verdict; the finite verb *died* is never used of him. Chronicles has the same notice after the
+wealth and cites Nathan, Ahijah, and Iddo instead of a book of Solomon (2 Chronicles 9:29–31). See
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]] and
+[[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -520,7 +531,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–13
 - [x] [[Solomon's Adversaries]] — 1 Kings 11:14–25
 - [x] [[Ahijah's Torn Garment]] — 1 Kings 11:26–40
-- [ ] The Death of Solomon — 1 Kings 11:41–43
+- [x] [[The Death of Solomon]] — 1 Kings 11:41–43
 - [ ] The Kingdom Divided — 1 Kings 12:1–24
 - [ ] Jeroboam's Golden Calves — 1 Kings 12:25–33
 - [ ] The Man of God from Judah — 1 Kings 13:1–34

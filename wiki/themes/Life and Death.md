@@ -1774,6 +1774,8 @@ stored WEB 1 Kings 3:16–28. Hebrew WLC, 2026-12-10.
 - [[The Death of Shimei]] — 1 Kings 2:37, 42, 46; *you will surely die*; *fell on him, so that he died*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:11, 14; long life not asked, and promised on a condition.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:19–27; the dead child and the living; *in no way kill him*.
+- [[The Death of Solomon]] — 1 Kings 11:43; a death told without the verb *died*, without an age, and without a
+  deathbed; the length of days promised with an *if* at Gibeon (3:14) is not said to have been given or withheld.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

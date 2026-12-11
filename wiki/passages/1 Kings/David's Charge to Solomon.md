@@ -286,7 +286,8 @@ Shimei in those verses; see [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2
   hand of Solomon*
 - [[Solomon Asks for Wisdom]] (1 Kings 3:6, 12, 14) — *he walked before you in truth*; *a wise and understanding
   heart*; *as your father David walked*
-- 1 Kings 8:25; 9:4–5; 11:42–43; 18:19 *(not yet ingested; stored WEB)* — *there shall not fail you a man*; Solomon's death in the same words
+- [[The Death of Solomon]] (1 Kings 11:42–43) — Solomon's death in the same words
+- 1 Kings 8:25; 9:4–5; 18:19 *(not yet ingested; stored WEB)* — *there shall not fail you a man*
 - 1 Chronicles 22:9; 29:26–28; Psalm 132:11–12; 2 Kings 20:3; Acts 2:29; 13:36 *(not yet ingested; WEB checked)*
 - [[The Death of Adonijah]] (1 Kings 2:13–25) — the next pericope; the first of the three settlements, and the one David
   did not ask for
@@ -329,3 +330,6 @@ Shimei in those verses; see [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2
   8:25; 9:4–5; 11:42–43; 18:19. Checked at bible-api.com (`translation=web`), 2026-12-10, not stored: Jeremiah 33:17; 1 Chronicles
   22:9; 29:26–28; Psalm 132:11–12; 2 Kings 20:3; Acts 2:29; 13:36. Hebrew from the WLC (OpenScriptures morphhb), all 39 files
   `Gen` through `Mal`; occurrence claims cover those files.
+- **Correction (2026-12-11).** The lexical note above gives *wayyiqqāḇēr bəʿîr dāwiḏ* as 1 Kings 2:10 and 11:43 only.
+  A search of all 39 WLC files also finds it at 2 Chronicles 12:16, of Rehoboam (*wayyiqqāḇēr bəʿîr dāwîḏ*). The note
+  is left as written and corrected here; see [[The Death of Solomon]].

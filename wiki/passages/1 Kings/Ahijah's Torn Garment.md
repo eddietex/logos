@@ -329,6 +329,7 @@ whether *Zeruah* plays on *ṣāraʿaṯ*; Shishak's relation to the Pharaoh of 
 - [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:15, 22, 24) — Millo; *no bondservants*
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:5–13) — the gods; *I will surely tear the kingdom … one tribe*
 - [[Solomon's Adversaries]] (1 Kings 11:14–25) — Hadad and Rezon, the adversaries before Jeroboam
+- [[The Death of Solomon]] (1 Kings 11:41–43) — the next pericope; *until the death of Solomon* comes
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 - [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]
 - [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]

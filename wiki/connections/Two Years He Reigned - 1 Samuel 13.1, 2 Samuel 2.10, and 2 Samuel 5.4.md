@@ -76,3 +76,11 @@ Sources: stored WEB 1 Samuel 13:1, 14; 2 Samuel 2:8–11; 4:2, 5–7; 5:1–5. W
 The rounded figure is now on [[David's Charge to Solomon]]: *forty years … seven years in Hebron … thirty-three years in Jerusalem*. It is the
 first closing summary of a reign in Kings; the next is Solomon's, *The time that Solomon reigned in Jerusalem over all
 Israel was forty years* (1 Kings 11:42, stored WEB; not yet ingested). Source: stored WEB 1 Kings 2:11; 11:42.
+
+### 1 Kings 11:42 now ingested
+
+Solomon's figure is now on [[The Death of Solomon]]: *The time that Solomon reigned in Jerusalem over all Israel was
+forty years* (11:42), *wəhayyāmîm ʾăšer mālaḵ*, David's words of 2:11. With Paul's forty years for Saul (Acts 13:21),
+each king of the undivided kingdom has forty years in the Bible's count; Samuel's own figure for Saul remains the *two
+years* discussed above. No age is given for Solomon at his accession or death. Source: stored WEB 1 Kings 2:11; 11:42.
+WEB Acts 13:21 checked at bible-api.com, 2026-12-11. Hebrew WLC, 2026-12-11.

@@ -392,6 +392,14 @@ where Abner, whom Joab killed, was buried with the king weeping at the grave (3:
 [[Abiathar Banished and Joab Killed]]. Source: stored WEB 1 Samuel 25:1; 2 Samuel 2:32; 3:32; 1 Kings 2:31, 34. Hebrew
 WLC, 2026-12-10.
 
+### *Buried in his father David's city* — 1 Kings 11:43
+
+The second narrated use of the formula: *Solomon slept with his fathers, and was buried in his father David's city*
+(11:43), David's words of 2:10 with *his father* added. The verb is passive, as for David (*wayyiqqāḇēr*); Chronicles
+has *they buried him* (2 Chronicles 9:31, WEB checked). No mourning, no tomb, no age. See [[The Death of Solomon]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:10; 11:43.
+Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -534,6 +542,8 @@ WLC, 2026-12-10.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:10–14; Rizpah's vigil, and Saul and Jonathan buried in the tomb of Kish.
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *David slept with his fathers, and was buried in David's city*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31, 34; *bury him*; *buried in his own house in the wilderness*.
+- [[The Death of Solomon]] — 1 Kings 11:43; *Solomon slept with his fathers, and was buried in his father David's
+  city*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

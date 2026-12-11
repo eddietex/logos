@@ -84,11 +84,17 @@ was not fetched.
 ### David buried in David's city — 1 Kings 2:10
 
 *David slept with his fathers, and was buried in David's city* (2:10) — *bəʿîr dāwiḏ*, the stronghold he took and named
-(2 Samuel 5:7, 9). Solomon is buried *in his father David's city* in the same words (1 Kings 11:43, stored WEB; not yet
-ingested), and in the WLC *wayyiqqāḇēr bəʿîr dāwiḏ* is in those two verses. Peter says of David at Pentecost *his tomb is
+(2 Samuel 5:7, 9). Solomon is buried *in his father David's city* in the same words (1 Kings 11:43, now
+[[The Death of Solomon]]), and in the WLC *wayyiqqāḇēr bəʿîr dāwiḏ* is in those two verses (but see the correction
+below). Peter says of David at Pentecost *his tomb is
 with us to this day* (Acts 2:29). See [[David's Charge to Solomon]] and
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Samuel 5:7, 9; 1 Kings
 2:10; 11:43. Acts 2:29 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+**Correction (2026-12-11).** The sentence above said that *wayyiqqāḇēr bəʿîr dāwiḏ* stands in the WLC only at 1 Kings
+2:10 and 11:43. A search of all 39 files finds it also at 2 Chronicles 12:16, of Rehoboam (*wayyiqqāḇēr bəʿîr dāwîḏ*).
+The claim is left as written above and corrected here. Source: Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-11.
 
 ### Pharaoh's daughter in David's city — 1 Kings 3:1
 
@@ -107,6 +113,12 @@ dedication (*arise, Yahweh God, into your resting place*, 2 Chronicles 6:41, WEB
 the place it rests. Both are recorded. See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]. Source: stored WEB 1 Kings 8:1. Psalm 132:8, 13–14 and 2
 Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Buried in his father David's city* — 1 Kings 11:43
+
+*Solomon slept with his fathers, and was buried in his father David's city* (11:43) — the second king buried there, in
+David's words of 2:10 with *his father* added. Chronicles has *they buried him* (2 Chronicles 9:31, WEB checked). See
+[[The Death of Solomon]]. Source: stored WEB 1 Kings 2:10; 11:43. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -123,6 +135,7 @@ Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1; *David's city, which is Zion*, from which the ark is brought up.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:24; *David's city*, from which Pharaoh's daughter comes up.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:27; *repaired the breach of his father David's city*.
+- [[The Death of Solomon]] — 1 Kings 11:43; *buried in his father David's city*.
 
 ## Related places
 
@@ -144,3 +157,4 @@ Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb
 - The ark brought up out of *David's city, which is Zion* to Solomon's house — 1 Kings 8:1,
   [[The Ark Brought into the Temple]].
 - Pharaoh's daughter comes up out of David's city to her own house — 1 Kings 9:24, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Solomon buried in *his father David's city* — 1 Kings 11:43, [[The Death of Solomon]].

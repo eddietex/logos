@@ -314,6 +314,14 @@ and the choice of the city is not. See [[Ahijah's Torn Garment]] and
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB Deuteronomy 12:5; 1 Kings 11:29,
 32, 36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Reigned in Jerusalem over all Israel* — 1 Kings 11:42
+
+*The time that Solomon reigned in Jerusalem over all Israel was forty years* (11:42). In the WLC a king is said to
+reign in Jerusalem *over all Israel* only here, in Chronicles' parallel (2 Chronicles 9:30), and for David, *in
+Jerusalem he reigned thirty-three years over all Israel and Judah* (2 Samuel 5:5). From the next reign on, a king in
+Jerusalem reigns in Judah (14:21, stored WEB, not yet ingested). See [[The Death of Solomon]]. Source: stored WEB 2
+Samuel 5:5; 1 Kings 11:42; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -384,6 +392,7 @@ and the choice of the city is not. See [[Ahijah's Torn Garment]] and
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7, 13; *the mountain that is before Jerusalem*; *for Jerusalem's
   sake which I have chosen*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:29, 32, 36; *the city which I have chosen for myself to put my name there*.
+- [[The Death of Solomon]] — 1 Kings 11:42; *reigned in Jerusalem over all Israel … forty years*.
 
 ## Related places
 
@@ -440,3 +449,4 @@ and the choice of the city is not. See [[Ahijah's Torn Garment]] and
   the one tribe — 1 Kings 11:7, 13, [[Solomon's Wives Turn His Heart]]
 - Jeroboam goes out of Jerusalem and is met by Ahijah; the city named as chosen, and David's lamp kept in it — 1
   Kings 11:29–36, [[Ahijah's Torn Garment]]
+- Solomon's forty-year reign *in Jerusalem over all Israel* closes — 1 Kings 11:42, [[The Death of Solomon]]

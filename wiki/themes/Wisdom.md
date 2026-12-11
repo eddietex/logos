@@ -1048,6 +1048,15 @@ great … My wisdom also remained with me* (Ecclesiastes 1:16; 2:9), and finds b
 [[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]]. Source: stored WEB 1 Kings 3:12–13;
 10:23–25; Ecclesiastes 1:16–17; 2:9–11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *And his wisdom* — 1 Kings 11:41
+
+*Now the rest of the acts of Solomon, and all that he did, and his wisdom, aren't they written in the book of the acts
+of Solomon?* (11:41). Later closing formulas in Kings add *all his might*; Solomon's alone adds *his wisdom*. It is
+the last of fourteen verses with *ḥoḵmâ* in 1 Kings, and 2 Kings never uses the word. The narrator names the wisdom at
+the end of the reign and does not name the wives (11:1–8); he also says that more of it was written in a book that is
+now lost. Chronicles' formula does not name it (2 Chronicles 9:29). See [[The Death of Solomon]]. Source: stored WEB 1
+Kings 11:1–8, 41. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1343,6 +1352,8 @@ great … My wisdom also remained with me* (Ecclesiastes 1:16; 2:9), and finds b
 - [[The Queen of Sheba]] — 1 Kings 10:1–13; *she came to test him with hard questions*; *not even half was told me*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:23–24; *exceeded all the kings of the earth in riches and in wisdom*; *his
   wisdom, which God had put in his heart*.
+- [[The Death of Solomon]] — 1 Kings 11:41; *the rest of the acts of Solomon, and all that he did, and his wisdom*;
+  the last *ḥoḵmâ* in Kings.
 
 ## Related themes
 

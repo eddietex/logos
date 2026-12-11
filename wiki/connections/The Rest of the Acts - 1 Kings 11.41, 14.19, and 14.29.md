@@ -1,0 +1,66 @@
+---
+type: connection
+subtype: verbal-parallel
+tags: [connection]
+---
+# The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29
+
+## Passages involved
+
+- [[The Death of Solomon]] — **1 Kings 11:41** — *Now the rest of the acts of Solomon, and all that he did, and his
+  wisdom, aren't they written in the book of the acts of Solomon?* Stored WEB.
+- **1 Kings 14:19** *(not yet ingested; stored WEB)* — *The rest of the acts of Jeroboam, how he fought, and how he
+  reigned, behold, they are written in the book of the chronicles of the kings of Israel.*
+- **1 Kings 14:29** *(not yet ingested; stored WEB)* — *Now the rest of the acts of Rehoboam, and all that he did,
+  aren't they written in the book of the chronicles of the kings of Judah?*
+- [[The Sun Stands Still at Gibeon]] — **Joshua 10:13** — *Isn't this written in the book of Jashar?* Stored WEB.
+- **2 Chronicles 9:29** *(not yet ingested; WEB checked)* — *aren't they written in the history of Nathan the prophet,
+  and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer*
+
+## Analysis
+
+**The formula begins with Solomon.** *Wəyeṯer diḇrê X*, *the rest of the acts of X*, stands in the WLC in thirty-four
+verses of Kings, each followed by *aren't they written* or *behold, they are written* in a named book, and in ten of
+Chronicles, which name their own sources in varying words; 1 Kings 11:41 is the first. It is never used of Saul or of
+David. The first three citations name three different books:
+
+| | 1 Kings 11:41 | 1 Kings 14:19 | 1 Kings 14:29 |
+|---|---|---|---|
+| The king | Solomon | Jeroboam, of Israel | Rehoboam, of Judah |
+| What is added | *and all that he did, and his wisdom* | *how he fought, and how he reigned* | *and all that he did* |
+| The form | *hălōʾ-hēm kəṯûḇîm*, *aren't they written* | *hinnām kəṯûḇîm*, *behold, they are written* | *hălōʾ-hēmmâ kəṯûḇîm* |
+| The book | *sēp̄er diḇrê šəlōmōh*, *the book of the acts of Solomon* | *sēp̄er diḇrê hayyāmîm ləmalḵê yiśrāʾēl* | *sēp̄er diḇrê hayyāmîm ləmalḵê yəhûḏâ* |
+
+Of the thirty-four in Kings, one cites Solomon's book, eighteen *the book of the chronicles of the kings of Israel*,
+and fifteen *of the kings of Judah*. Twenty-nine are questions and five say *behold* (1 Kings 14:19; 2 Kings 15:11,
+15, 26, 31). *Diḇrê hayyāmîm*, *the matters of the days*, is the phrase from which the Hebrew name of Chronicles is
+taken; the books Kings cites are not the canonical Chronicles, which were written later and cite their own sources
+(recalled, not checked).
+
+**The question form is older.** *Isn't this written in the book of Jashar?* (*hălōʾ-hîʾ ḵəṯûḇâ ʿal-sēp̄er hayyāšār*,
+Joshua 10:13) has the same parts: the interrogative *hălōʾ*, the passive participle *kəṯûḇ-*, the preposition *ʿal*,
+and *sēp̄er*. In Joshua it confirms a marvel just told; in Kings it points the reader to what has not been told. See
+[[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]].
+
+**What the additions say.** The words after *all that he did* vary by king: *his wisdom* for Solomon alone; *how he
+fought, and how he reigned* for Jeroboam; *all his might* (*gəḇûrāṯô*) in ten verses from Asa (15:23) to Hezekiah (2
+Kings 20:20), with Hezekiah's *how he made the pool and the conduit* beside it (WLC, WEB not checked). In each case
+the narrator mentions a part of the reign he has not told in full and says where it can be found.
+
+**Only Solomon has a book of his own.** *The book of the acts of Solomon* stands in the WLC only at 11:41. After the
+division every king is cited from the annals of one kingdom or the other. Chronicles cites prophets for Solomon
+instead, *Nathan … Ahijah … Iddo* (2 Chronicles 9:29), and for David, *Samuel the seer … Nathan the prophet … Gad the
+seer* (1 Chronicles 29:29, WEB checked); see [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]].
+
+## Significance
+
+From Solomon on, Kings tells each reign selectively and says so. The formula tells the reader that there was more —
+wars, building, *might*, and in Solomon's case *wisdom* — and that it is written elsewhere. None of the cited books
+has survived (reported). For the wiki, the formula marks the end of almost every reign from here to the exile, and the
+additions after *all that he did* record what Kings chose to name about each king. See [[Kingship and Empire]],
+[[Remembrance]], [[Solomon]], [[Rehoboam]], and [[Jeroboam (son of Nebat)]].
+
+Sources: stored WEB Joshua 10:13; 1 Kings 11:41; 14:19, 29; 15:23. WEB 2 Chronicles 9:29; 1 Chronicles 29:29 checked
+at bible-api.com (`translation=web`), 2026-12-11; not stored. 2 Kings 15:11, 15, 26, 31; 20:20 from the WLC, WEB not
+checked. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma searches for *yeṯer* (3499) with *dāḇār* (1697) and
+*sēp̄er* (5612), and for *gəḇûrâ* (1369), 2026-12-11; occurrence claims cover those files.

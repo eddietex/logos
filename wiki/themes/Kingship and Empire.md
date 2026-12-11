@@ -1452,6 +1452,18 @@ David, *you shall reign according to all that your soul desires* (11:37; 2 Samue
 house, as I built for David*, if he listens (11:38). The king answers by seeking Jeroboam's life (11:40). See
 [[Ahijah's Torn Garment]] and [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]. Source: stored WEB 2 Samuel 3:21; 1 Kings 11:11, 26–40.
 
+### *Rehoboam his son reigned in his place* — 1 Kings 11:41–43
+
+The first full closing formula of a reign in Kings: a source (*the book of the acts of Solomon*), a length (*forty
+years*), a death and burial, and *X his son reigned in his place* (11:41–43). David's end had been told without the
+source and without the formula of succession (2:10–12). From here the formula closes almost every reign, and the
+additions after *all that he did* — *his wisdom* for Solomon, *how he fought, and how he reigned* for Jeroboam, *all
+his might* from Asa on — record what Kings chose to name about each king. Solomon is the last king said to reign *in
+Jerusalem over all Israel* (11:42). Ahijah's *prince all the days of his life* (11:34) is kept, and the tearing waits
+for the son now named. See [[The Death of Solomon]], [[Rehoboam]], and
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]. Source: stored WEB 1 Kings 2:10–12; 11:34, 41–43; 14:19;
+15:23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1790,6 +1802,8 @@ house, as I built for David*, if he listens (11:38). The king answers by seeking
 - [[Solomon's Adversaries]] — 1 Kings 11:14–25; Edom and Damascus come loose; Rezon reigns in Damascus.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:26–40; *I will tear the kingdom out of the hand of Solomon, and will give ten tribes to you*;
   *you shall reign according to all that your soul desires*.
+- [[The Death of Solomon]] — 1 Kings 11:41–43; the first full closing formula; *in Jerusalem over all Israel … forty
+  years*; *Rehoboam his son reigned in his place*.
 
 ## Related themes
 

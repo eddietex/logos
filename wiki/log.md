@@ -35299,3 +35299,63 @@ Chronicles 29:1; Nehemiah 4:10, 16; 5:16 (WLC); *sēḇel* (5447) only 1 Kings 1
 (7895) only 1 Kings 11:40; 14:25; 2 Chronicles 12:2, 5, 7, 9. WEB from the stored books only; 2 Kings, Chronicles,
 Nehemiah, Psalms, Jeremiah, and Esther cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51
 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 11.41-43 — The Death of Solomon
+
+Unattended run (`/ingest auto`). Created [[The Death of Solomon]] (1 Kings 11:41–43), with the passage's discussion
+written into the page: the first full closing formula of a reign in Kings (source, length, death and burial, *X his
+son reigned in his place*); *the rest of the acts* (*wəyeṯer diḇrê*), the first of forty-four in Kings and Chronicles;
+*the book of the acts of Solomon*, the only book Kings names for one king, cited in Joshua's question form (*hălōʾ …
+kəṯûḇîm ʿal-sēp̄er*, Joshua 10:13); *his wisdom* where later formulas say *his might*, and the last *ḥoḵmâ* in Kings;
+*in Jerusalem over all Israel*, said only of David and Solomon; forty years; *slept with his fathers* in David's words
+of 2:10, with no *died*, no age, no deathbed, no verdict; and Rehoboam's first appearance, in the king-list formula
+used in Samuel only of Hanun of Ammon.
+
+New pages: [[Rehoboam]]; connections [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]] (parallel)
+and [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]] (verbal-parallel). Revised: [[1 Kings]] (box checked;
+overview paragraph); [[Solomon]] (new section, timeline, appears-in, related people, themes), [[David]] (section,
+timeline, appears-in); [[Jerusalem]] and [[Zion]] (sections, appears-in, events); themes [[Kingship and Empire]],
+[[Wisdom]], [[Burial and the Grave]] (sections and key passages), [[Life and Death]] and [[Remembrance]] (key
+passages); connections [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]] (11:43 item linked;
+*now ingested* section), [[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]] and
+[[The Book of Jashar - Joshua 10.13 and 2 Samuel 1.18]] (new sections); passages [[David's Charge to Solomon]],
+[[Solomon Asks for Wisdom]], [[Solomon's Wives Turn His Heart]], [[The Death of Adonijah]], [[Solomon's Wisdom]], and
+[[Ahijah's Torn Garment]] (*not yet ingested* references replaced with links, or a cross-reference added). Indexes:
+[[books/index|Books]] (1 Kings 27 / 50); people rows (Rehoboam new in N–Z; Solomon in N–Z and David in A–E revised);
+places (Jerusalem, Zion revised); five theme rows; connections (Death of Solomon new in D–H, Rest of the Acts new in
+O–S; Slept with His Fathers, Two Years He Reigned, Book of Jashar revised); and [[index|Wiki Index]] counts (15 / 66
+started, 14 complete; 603 passages, 538 people, 681 places, 88 themes, 1241 connections).
+
+Judgment calls: boundary 11:41–43 as planned — 11:40 closes Jeroboam's flight, 12:1 opens Shechem; three verses kept
+as their own unit because they close the reign and the book's second movement. Title as planned; no other book has a
+passage by that title, and when 2 Chronicles 9:29–31 is ingested both pages take the `(Book)` qualifier. [[Rehoboam]]
+takes a bare name: unique in the WLC (lemma 7346), not a book, no place page. No page for *Naamah the Ammonitess*
+(14:21), not named in this unit; when she is, the existing place page [[Naamah]] (Joshua 15:41) means both take
+qualifiers under the person/place rule. Two new connections rather than more paragraphs on existing pages: the
+Chronicles parallel, following the wiki's practice of one page per Kings–Chronicles parallel, and the source-citation
+formula, which starts here and recurs thirty-four times in Kings.
+
+Correction recorded, not overwritten silently: [[David's Charge to Solomon]] and [[Zion]] said *wayyiqqāḇēr bəʿîr
+dāwiḏ* stands in the WLC only at 1 Kings 2:10 and 11:43; a search of all 39 files also finds it at 2 Chronicles 12:16
+(Rehoboam). Both pages now carry a dated correction note; the passage page and the Slept with His Fathers connection
+repeat it. Flagged, recorded, and left open: Rehoboam's *forty-one years* (14:21) against the forty-year reign
+(carried forward from [[The Death of Adonijah]]); whether the length of days promised with an *if* at Gibeon (3:14)
+was given; why Chronicles cites *the prophecy of Ahijah* for a reign whose Ahijah scene it omits. Reported, not
+adopted or not checked: forty as a round number for a generation; the gloss of *Rəḥaḇʿām*; the nature of *the book of
+the acts of Solomon* and of Chronicles' prophetic sources; the later date of canonical Chronicles.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *yeṯer* (3499) + *dāḇār* (1697) in
+forty-four verses (Jeremiah 29:1, a chance co-occurrence, excluded): thirty-four of Kings, each with *sēp̄er* (5612)
+(one Solomon, eighteen Israel, fifteen Judah; twenty-nine with *hălōʾ*/*hălôʾ*, five with *hinnēh*: 1 Kings 14:19; 2
+Kings 15:11, 15, 26, 31) and ten of Chronicles, not all with *sēp̄er* (2 Chronicles 13:22; 20:34; 25:26; 26:22; 27:7;
+28:26; 32:32; 33:18; 35:26; 36:8), 1 Kings 11:41 the first; *sēp̄er* + *šəlōmōh* only 11:41; *yeṯer diḇrê* + *gəḇûrâ*
+(1369) at 1 Kings 15:23; 16:5, 27; 22:46; 2 Kings 10:34; 13:8, 12; 14:15, 28; 20:20; *ḥoḵmâ* (2451) in fourteen verses
+of 1 Kings (11:41 the last), none in 2 Kings; *mālaḵ* + *Jerusalem* + *kol-yiśrāʾēl* at 2 Samuel 5:5; 1 Kings 11:42; 2
+Chronicles 9:30 (and 1 Kings 14:21; 2 Chronicles 12:13 in a different sense); *mālaḵ* + *ʾarbāʿîm* for exactly
+forty-year reigns in Kings: David, Solomon, Jehoash (2 Kings 12:2 WLC); *wayyiqqāḇēr* directly before *bəʿîr* *David*
+at 1 Kings 2:10; 11:43; 2 Chronicles 12:16; *mālaḵ* + *bēn* + *taḥaṯ* in Genesis–Samuel only Genesis 36 (not *his
+son*) and 2 Samuel 10:1 (and the oath of 1 Kings 1:30); *mûṯ* never finite with Solomon as subject in Kings (11:40
+infinitive); *rəḥaḇʿām* (7346) first at 1 Chronicles 3:10 and 1 Kings 11:43. WEB from the stored books; 2 Chronicles
+9:29–31; 10:2; 1 Chronicles 29:26–30; Acts 13:21 checked at bible-api.com (`translation=web`), 2026-12-11; 2 Kings,
+the rest of Chronicles cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51 not-yet-started
+book pages).

@@ -15,8 +15,8 @@ tags: [connection]
 - [[Joseph and the Famine]] — **Genesis 47:30** — *but when I sleep with my fathers, you shall carry me out of Egypt.*
   Stored WEB.
 - [[A Song to Witness Against Israel]] — **Deuteronomy 31:16** — *Behold, you shall sleep with your fathers.* Stored WEB.
-- **1 Kings 11:43** *(not yet ingested; stored WEB)* — *Solomon slept with his fathers, and was buried in his father
-  David's city; and Rehoboam his son reigned in his place.*
+- [[The Death of Solomon]] — **1 Kings 11:43** — *Solomon slept with his fathers, and was buried in his father David's
+  city; and Rehoboam his son reigned in his place.* Stored WEB.
 - **Acts 2:29** *(not yet ingested; WEB checked)* — *the patriarch David … both died and was buried, and his tomb is with
   us to this day.*
 - **Acts 13:36** *(not yet ingested; WEB checked)* — *For David, after he had in his own generation served the counsel of
@@ -62,3 +62,13 @@ Sources: stored WEB Genesis 47:30; Deuteronomy 31:16; 2 Samuel 7:12–13; 1 King
 Psalm 16:10 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew from the WLC (OpenScriptures
 morphhb), all 39 files, checked 2026-12-10; occurrence claims cover those files. The Greek of Acts 13:36 is recalled, not
 checked.
+
+### 1 Kings 11:43 now ingested
+
+Solomon's death is now on [[The Death of Solomon]]: *Solomon slept with his fathers, and was buried in his father
+David's city; and Rehoboam his son reigned in his place* (11:43), the second narrated *wayyiškaḇ … ʿim-ʾăḇōṯāyw*. The
+promise of 2 Samuel 7:12 passed from David to Solomon in these words, and the same words now pass the kingdom to
+Rehoboam, with the sentence of 11:11–13 and 11:31–35 hanging over it: the son who *reigned in his place* is the son
+*out of* whose *hand* the ten tribes are to be taken. Correction: [[David's Charge to Solomon]] and [[Zion]] gave
+*wayyiqqāḇēr bəʿîr dāwiḏ* as only 1 Kings 2:10 and 11:43; it also stands at 2 Chronicles 12:16 (Rehoboam). Source:
+stored WEB 1 Kings 11:11–13, 31–35, 43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

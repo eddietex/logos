@@ -58,3 +58,12 @@ Sources: stored WEB Joshua 10:12–14; 2 Samuel 1:17–27. Hebrew from the Westm
 morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, and `2Sam`, checked 2026-11-30; occurrence
 claims cover those files only. The meaning of the title, the proposals for the book's contents, and the Septuagint of
 1 Kings 8:53 are recalled, not checked.
+
+### The same question in Kings — 1 Kings 11:41
+
+Kings uses Joshua's form for its first named source: *aren't they written in the book of the acts of Solomon?*
+(*hălōʾ-hēm kəṯûḇîm ʿal-sēp̄er diḇrê šəlōmōh*, 1 Kings 11:41), the interrogative, the passive participle, *ʿal*, and
+*sēp̄er*, as in *hălōʾ-hîʾ ḵəṯûḇâ ʿal-sēp̄er hayyāšār* (Joshua 10:13). From there it becomes the closing formula of
+the kings, twenty-nine times as a question and five with *behold*, as 2 Samuel 1:18 has it. See
+[[The Death of Solomon]] and [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]. Source: stored WEB Joshua
+10:13; 2 Samuel 1:18; 1 Kings 11:41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

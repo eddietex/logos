@@ -755,6 +755,22 @@ how Solomon knew of a meeting held *alone in the field*. See [[Ahijah's Torn Gar
 [[Jeroboam (son of Nebat)]]. Source: stored WEB 1 Kings 1:35; 11:11, 26–40. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *Solomon slept with his fathers* — 1 Kings 11:41–43
+
+His reign closes in the first full regnal formula of Kings. *The rest of the acts of Solomon, and all that he did, and
+his wisdom* are referred to *the book of the acts of Solomon* (11:41), the only book in Kings named for one king;
+later formulas add *all his might*, and only his adds *his wisdom*, the last *ḥoḵmâ* in Kings. *The time that Solomon
+reigned in Jerusalem over all Israel was forty years* (11:42), as David's was (2:11), and he is the last king said to
+reign over all Israel. *Solomon slept with his fathers, and was buried in his father David's city; and Rehoboam his
+son reigned in his place* (11:43), in the words used for David (2:10). The text gives no age, no last words, and no
+verdict at his death; the verb *died* is never used of him, only *until the death of Solomon* (11:40). Ahijah's
+*prince all the days of his life* (11:34) is kept: he dies king of all Israel. Chronicles cites prophets for him —
+Nathan, Ahijah, Iddo — and has the notice after the wealth, not after the wives (2 Chronicles 9:29–31, WEB checked).
+Flagged, as before: Rehoboam's *forty-one years* (14:21) against the forty-year reign. See [[The Death of Solomon]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]], and
+[[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]]. Source: stored WEB 1 Kings 2:10–11; 11:34,
+40–43; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -835,6 +851,8 @@ how Solomon knew of a meeting held *alone in the field*. See [[Ahijah's Torn Gar
 - Jeroboam, his officer over the labor of the house of Joseph, lifts up his hand against him; Ahijah tears the
   kingdom from him in ten pieces of twelve; he seeks to kill Jeroboam, who flees to Shishak — 1 Kings 11:26–40,
   [[Ahijah's Torn Garment]].
+- Dies after forty years' reign *in Jerusalem over all Israel*; *slept with his fathers*, buried in David's city;
+  Rehoboam his son reigns in his place — 1 Kings 11:41–43, [[The Death of Solomon]].
 
 ## Appears in
 
@@ -991,6 +1009,10 @@ how Solomon knew of a meeting held *alone in the field*. See [[Ahijah's Torn Gar
 - [[Ahijah's Torn Garment]] — 1 Kings 11:26–40; *I will tear the kingdom out of the hand of Solomon*; *prince all the
   days of his life*; *Solomon sought to kill Jeroboam*.
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
+- [[The Death of Solomon]] — 1 Kings 11:41–43; *the rest of the acts of Solomon … and his wisdom*; *forty years*;
+  *slept with his fathers*.
+- [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]]
+- [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 
 ## Related people
 
@@ -1035,6 +1057,7 @@ how Solomon knew of a meeting held *alone in the field*. See [[Ahijah's Torn Gar
 - [[Jeroboam (son of Nebat)]] — his servant, promoted and then hunted (11:26–28, 40)
 - [[Ahijah the Shilonite]] — the prophet who tears the kingdom from him (11:29–39)
 - [[Shishak]] — the king of Egypt who shelters Jeroboam (11:40)
+- [[Rehoboam]] — his son, who *reigned in his place* (11:43)
 
 ## Themes associated
 
@@ -1068,3 +1091,4 @@ how Solomon knew of a meeting held *alone in the field*. See [[Ahijah's Torn Gar
 - [[Marriage]], [[Love]], and [[Idolatry]] — *loved many foreign women*; *his wives turned away his heart after other
   gods* (1 Kings 11:1–4)
 - [[Judgment]] — *I will surely tear the kingdom from you* (1 Kings 11:11)
+- [[Burial and the Grave]] — *slept with his fathers, and was buried in his father David's city* (1 Kings 11:43)

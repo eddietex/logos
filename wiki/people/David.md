@@ -1499,6 +1499,15 @@ given with *ʾep̄rāṯî*, the word for David's father *that Ephrathite* (1 Sa
 [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]. Source: stored WEB 1 Samuel 17:12; 2
 Samuel 3:21; 1 Kings 11:26, 32–39. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *His father David's city* — 1 Kings 11:43
+
+Solomon's death is told in the words of David's: *Solomon slept with his fathers, and was buried in his father David's
+city* (11:43; 2:10), the city David took and named (2 Samuel 5:7, 9). The forty years of Solomon's reign *in Jerusalem
+over all Israel* (11:42) match David's (2:11); in the WLC only David (2 Samuel 5:5) and Solomon are said to reign over
+all Israel in Jerusalem. The reign that began with *king David … old and advanced in years* (1:1) ends on David's
+name. See [[The Death of Solomon]]. Source: stored WEB 2 Samuel 5:5, 7, 9; 1 Kings 1:1; 2:10–11; 11:42–43. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1702,6 +1711,8 @@ Samuel 3:21; 1 Kings 11:26, 32–39. Hebrew WLC (OpenScriptures morphhb), 2026-1
   late and not whole, *for David my servant's sake* — 1 Kings 11:4–13, [[Solomon's Wives Turn His Heart]].
 - Recalled: his war in Edom, Joab's six months, and the killing of Zobah's men, out of which Solomon's two adversaries
   come — 1 Kings 11:15–24, [[Solomon's Adversaries]]
+- Dead; Solomon buried in *his father David's city* after forty years, as his own were — 1 Kings 11:42–43,
+  [[The Death of Solomon]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1884,6 +1895,7 @@ Samuel 3:21; 1 Kings 11:26, 32–39. Hebrew WLC (OpenScriptures morphhb), 2026-1
   offspring of David … not forever*.
 - [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
+- [[The Death of Solomon]] — 1 Kings 11:43; dead; *his father David's city*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)
