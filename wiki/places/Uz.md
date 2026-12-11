@@ -71,7 +71,7 @@ onomastic pool is exactly what one expects of two texts about the same region.
   supplies: **Uz is reachable, and news gets out of it.** Three men in three other countries hear
   what happened, send word to each other, fix a meeting, and arrive. The place is still not named, not
   described, and not given a road — but it is now somewhere with neighbours. See [[Teman]],
-  [[Shuah]] and [[Naamah]].
+  [[Shuah]] and [[Naamah (Zophar's homeland)]].
 - [[The Table of Nations]] — Genesis 10:23, where Uz is Aram's firstborn: the first of the three
   genealogical Uzzes, and the one that points north-east rather than to Edom.
 - [[The Descendants of Esau]] — Genesis 36:28, where Uz is a son of Dishan in the Horite line of

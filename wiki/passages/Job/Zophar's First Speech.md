@@ -224,7 +224,7 @@ of 11:13–19 is gone.
   as the measure of what God exceeds. The first time in the book Sheol is used not as a destination
   for Job but as a dimension. Contrast the last verses Zophar heard, 10:21–22, where it was the land
   dark as midnight to which Job was going.
-- [[Naamah]] — 11:1, *"Zophar, the Naamathite"*; the gentilic's second occurrence.
+- [[Naamah (Zophar's homeland)]] — 11:1, *"Zophar, the Naamathite"*; the gentilic's second occurrence.
 
 ## Themes
 

@@ -50,7 +50,7 @@ beside the many rather than among them, and the text does not say whether she is
 heart. The five peoples are given as five feminine plurals: Moabite, Ammonite, Edomite, Sidonian, Hittite women. The
 Hittites were the last people named in 10:29; Ammon and Moab are the two nations barred from Yahweh's assembly *even
 to the tenth generation* (Deuteronomy 23:3); Edom is the brother admitted in the third (23:7–8). Of these women only
-one child is named in Kings: Rehoboam's mother was *Naamah the Ammonitess* (14:21, 31, not yet ingested), so the king
+one child is named in Kings: Rehoboam's mother was *Naamah the Ammonitess* (14:21, 31; [[Naamah (mother of Rehoboam)]]), so the king
 who loses the ten tribes is the son of one of them.
 
 *Of the nations concerning which Yahweh said to the children of Israel, "You shall not go among them, neither shall

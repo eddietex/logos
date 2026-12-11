@@ -294,7 +294,7 @@ Lord is full of compassion and mercy."*
 - [[Uz]] — not named in the epilogue, and the setting throughout: Job's house, with a table again.
 - [[Teman]] — Eliphaz *the Temanite*, named at 42:7 and 42:9.
 - [[Shuah]] — Bildad *the Shuhite* (42:9).
-- [[Naamah]] — Zophar *the Naamathite* (42:9).
+- [[Naamah (Zophar's homeland)]] — Zophar *the Naamathite* (42:9).
 
 ## Themes
 

@@ -151,7 +151,7 @@ what a polemic would do with them:
   Ammon their territory by name, and identifies them as *the children of Lot*.** The cave's
   offspring hold their land on the same footing Israel holds its own: by divine assignment.
 - **Ruth** — a Moabite woman is the great-grandmother of David (Ruth 4:17–22), and Matthew 1:5 puts
-  her in the genealogy of Jesus. Naamah the Ammonitess is the mother of Rehoboam (1 Kings 14:21).
+  her in the genealogy of Jesus. Naamah the Ammonitess is the mother of Rehoboam (1 Kings 14:21; [[Rehoboam's Reign in Judah]]).
   **Both nations born in this cave enter the line of Judah's kings.**
 
 See [[Moab and Ammon - The Two Nations Born in the Cave]].

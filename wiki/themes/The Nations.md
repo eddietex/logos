@@ -933,6 +933,17 @@ shelters and marries him into the royal house, and an Aramean band that takes Da
 *qûṣ*, the verb of Egypt's and Moab's dread of Israel, Exodus 1:12; Numbers 22:3). See [[Solomon's Adversaries]].
 Source: stored WEB Exodus 1:12; Numbers 22:3; 1 Kings 11:14–25.
 
+### *The abominations of the nations* — 1 Kings 14:21–26
+
+The nations stand in Judah's first reign three ways. In its blood: *His mother's name was Naamah the Ammonitess*
+(14:21, 31), so every king of Judah after Solomon descends from Ammon. In its worship: *They did according to all the
+abominations of the nations which Yahweh drove out before the children of Israel* (14:24), the law's warning
+(Deuteronomy 18:9, 12) turned into a verdict, and the words used later of Ahaz and Manasseh (2 Kings 16:3; 21:2). And
+at its gate: *Shishak king of Egypt came up against Jerusalem* and took its treasures (14:25–26). See
+[[Rehoboam's Reign in Judah]], [[Naamah (mother of Rehoboam)]], and [[Shishak]]. Source: stored WEB Deuteronomy 18:9,
+12; 1 Kings 14:21–26, 31. WEB 2 Kings 16:3; 21:2 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1316,6 +1327,8 @@ Source: stored WEB Exodus 1:12; Numbers 22:3; 1 Kings 11:14–25.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–2, 8; the five peoples; *nāḵrî*, the prayer's *foreigner*, now the
   foreign wives.
 - [[Solomon's Adversaries]] — 1 Kings 11:14–25; Edom, Egypt, and Aram; *he abhorred Israel*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–26; Naamah the Ammonitess; *the abominations of the nations*;
+  Shishak.
 
 ## Related themes
 

@@ -319,7 +319,7 @@ and the choice of the city is not. See [[Ahijah's Torn Garment]] and
 *The time that Solomon reigned in Jerusalem over all Israel was forty years* (11:42). In the WLC a king is said to
 reign in Jerusalem *over all Israel* only here, in Chronicles' parallel (2 Chronicles 9:30), and for David, *in
 Jerusalem he reigned thirty-three years over all Israel and Judah* (2 Samuel 5:5). From the next reign on, a king in
-Jerusalem reigns in Judah (14:21, stored WEB, not yet ingested). See [[The Death of Solomon]]. Source: stored WEB 2
+Jerusalem reigns in Judah (14:21, now ingested in [[Rehoboam's Reign in Judah]]). See [[The Death of Solomon]]. Source: stored WEB 2
 Samuel 5:5; 1 Kings 11:42; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ### Rehoboam's refuge — 1 Kings 12:18–24
@@ -329,6 +329,18 @@ The city that Solomon ruled *over all Israel* (11:42) is now the capital of *Jud
 musters Judah and Benjamin to win the kingdom back, and from it they are sent home by Shemaiah's word (12:21–24).
 Ahijah's *lamp always before me in Jerusalem* (11:36) is what remains of David's kingdom. See [[The Kingdom Divided]].
 Source: stored WEB 1 Kings 12:1–24.
+
+### Shishak comes up against it — 1 Kings 14:21–31
+
+*He reigned seventeen years in Jerusalem, the city which Yahweh had chosen out of all the tribes of Israel, to put his
+name there* (14:21): Ahijah's words of 11:36 become the narrator's, and the title opens the first reign of Judah. Four
+verses later *Shishak king of Egypt came up against Jerusalem* and took *the treasures of Yahweh's house, and the
+treasures of the king's house … all the gold shields which Solomon had made* (14:25–26), the first foreign king in Kings
+to come against the city. Kings does not say whether it was taken; Chronicles says it was spared from wrath but made
+to serve (2 Chronicles 12:7–8, WEB checked). The same title is said for the last time in Kings over Manasseh's image of
+Asherah in the temple (2 Kings 21:7, WEB checked). See [[Rehoboam's Reign in Judah]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 11:36; 14:21–31.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
@@ -404,6 +416,7 @@ Source: stored WEB 1 Kings 12:1–24.
 - [[The Kingdom Divided]] — 1 Kings 12:18, 21; Rehoboam flees to Jerusalem and musters Judah and Benjamin there.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:27–28; *Yahweh's house at Jerusalem*; *It is too much for you to go up to
   Jerusalem*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 25; *the city which Yahweh had chosen*; Shishak comes up against it.
 
 ## Related places
 
@@ -465,3 +478,5 @@ Source: stored WEB 1 Kings 12:1–24.
   Shemaiah — 1 Kings 12:18–24, [[The Kingdom Divided]]
 - Jeroboam, fearing the pilgrimage *to offer sacrifices in Yahweh's house at Jerusalem*, makes his own shrines — 1
   Kings 12:26–28, [[Jeroboam's Golden Calves]]
+- Rehoboam reigns seventeen years; Shishak takes the treasures of the temple and palace and the gold shields; bronze
+  shields carried when the king goes into Yahweh's house — 1 Kings 14:21–28, [[Rehoboam's Reign in Judah]]

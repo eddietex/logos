@@ -17,6 +17,9 @@ tags: [connection]
 - [[A Song to Witness Against Israel]] — **Deuteronomy 31:16** — *Behold, you shall sleep with your fathers.* Stored WEB.
 - [[The Death of Solomon]] — **1 Kings 11:43** — *Solomon slept with his fathers, and was buried in his father David's
   city; and Rehoboam his son reigned in his place.* Stored WEB.
+- [[Rehoboam's Reign in Judah]] — **1 Kings 14:31** — *Rehoboam slept with his fathers, and was buried with his fathers
+  in David's city.* The first king of Judah after the division; the formula becomes the close of Judah's reigns. Stored
+  WEB.
 - **Acts 2:29** *(not yet ingested; WEB checked)* — *the patriarch David … both died and was buried, and his tomb is with
   us to this day.*
 - **Acts 13:36** *(not yet ingested; WEB checked)* — *For David, after he had in his own generation served the counsel of

@@ -896,6 +896,16 @@ Jerusalem house *my eyes and my heart shall be there perpetually* (1 Kings 9:3).
 [[One Place or Every Place - Exodus 20.24, Leviticus 17, and Deuteronomy 12]]. Source: stored WEB Genesis 28:17–19;
 Deuteronomy 12:5; 1 Kings 9:3; 12:27–31.
 
+### *The city which Yahweh had chosen* — 1 Kings 14:21, 26–28
+
+Judah's first reign opens with Jerusalem's title, *the city which Yahweh had chosen out of all the tribes of Israel, to
+put his name there* (14:21), Deuteronomy's place-formula (Deuteronomy 12:5, 21) become the narrator's own words. Then
+*the treasures of Yahweh's house* that Solomon had filled (7:51) are taken by Shishak (14:26), and the bronze shields
+made in place of the gold are carried before the king only *as often as the king went into Yahweh's house* (14:28).
+The title is said for the last time in Kings over Manasseh's Asherah in the temple (2 Kings 21:7, WEB checked). See
+[[Rehoboam's Reign in Judah]] and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored
+WEB Deuteronomy 12:5, 21; 1 Kings 7:51; 14:21–28. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1073,6 +1083,8 @@ Deuteronomy 12:5; 1 Kings 9:3; 12:27–31.
   you*; *heaven, your dwelling place*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3, 7; the name, the eyes, and the heart *there perpetually*; the same house threatened.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:27, 31; *Yahweh's house at Jerusalem* against *houses of high places*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 26–28; *the city which Yahweh had chosen … to put his name there*;
+  *the treasures of Yahweh's house* taken.
 
 ## Related themes
 

@@ -8,7 +8,7 @@ tags: [place]
 ## Overview
 
 The clan or district of Elihu, *"the Buzite"* (Job 32:2, 6). Like the friends' homelands — [[Teman]],
-[[Shuah]], [[Naamah]] — it is named in Job only through a gentilic attached to one man, and the book
+[[Shuah]], [[Naamah (Zophar's homeland)]] — it is named in Job only through a gentilic attached to one man, and the book
 never describes it.
 
 Two other verses supply its context. **Genesis 22:21** makes Buz a son of Nahor, Abraham's brother:
@@ -36,7 +36,7 @@ ever made, `AGENTS.md`'s person/place rule applies and both pages take qualifier
 
 - [[Uz]] — Buz's brother in Genesis 22:21, and Job's land
 - [[Tema]] — listed with Buz at Jeremiah 25:23
-- [[Teman]], [[Shuah]], [[Naamah]] — the homelands of the other three speakers
+- [[Teman]], [[Shuah]], [[Naamah (Zophar's homeland)]] — the homelands of the other three speakers
 
 ## Events here
 

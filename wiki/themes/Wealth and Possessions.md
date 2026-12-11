@@ -1145,6 +1145,18 @@ Preacher reports the same gathering, *I also gathered silver and gold for myself
 [[Six Hundred Sixty-Six - 1 Kings 10.14, Ezra 2.13, and Revelation 13.18]]. Source: stored WEB Deuteronomy 17:17; 1
 Kings 3:13; 10:14–27; Ecclesiastes 2:8–11.
 
+### *Shields of brass in their place* — 1 Kings 14:25–28
+
+Five years after Solomon's death, *Shishak king of Egypt … took away the treasures of Yahweh's house, and the
+treasures of the king's house. He even took away all of it, including all the gold shields which Solomon had made*
+(14:25–26). The three hundred *shields of beaten gold* (10:17) are the one piece of Solomon's wealth Kings names as
+lost. *King Rehoboam made shields of brass in their place* (14:27) — *māḡinnê nəḥōšeṯ*, in the WLC only here and in
+the parallel — and they are kept in the guard room and brought out only for the king's procession to the temple
+(14:28). It is the first of the occasions on which the treasures of both houses leave Jerusalem, to the last under
+Nebuchadnezzar (2 Kings 24:13). See [[Rehoboam's Reign in Judah]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 10:16–17; 14:25–28.
+WEB 2 Kings 24:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1508,6 +1520,7 @@ Kings 3:13; 10:14–27; Ecclesiastes 2:8–11.
   as Hiram's.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; six hundred sixty-six talents a year; gold shields, an ivory throne,
   gold cups; *silver as common as stones*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:25–28; *He even took away all of it*; *shields of brass in their place*.
 
 ## Related themes
 

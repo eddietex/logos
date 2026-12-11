@@ -640,6 +640,14 @@ father* (12:4), *ʿăḇōḏâ qāšâ*, the phrase of Exodus 1:14 and Deuteron
 [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]. Source: stored WEB Exodus 1:14; Deuteronomy 26:6;
 1 Kings 12:2–4. WEB 2 Chronicles 10:2 checked at bible-api.com, 2026-12-11.
 
+### *Shishak king of Egypt came up against Jerusalem* — 1 Kings 14:25–26
+
+The king of Egypt who sheltered Jeroboam from Solomon (11:40) comes up against Solomon's son in his fifth year and
+takes the treasures of Yahweh's house and the king's house, *including all the gold shields which Solomon had made*
+(14:25–26). Solomon had married a Pharaoh's daughter and brought horses *out of Egypt* (3:1; 10:28); five years after
+his death his gold goes there. See [[Shishak]] and [[Rehoboam's Reign in Judah]]. Source: stored WEB 1 Kings 3:1;
+10:28; 11:40; 14:25–26.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -1003,6 +1011,7 @@ father* (12:4), *ʿăḇōḏâ qāšâ*, the phrase of Exodus 1:14 and Deuteron
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:28; the calves proclaimed as the gods *which brought you up out of the land
   of Egypt*.
 - [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]]
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:25; *Shishak king of Egypt came up against Jerusalem*.
 
 ## Related places
 
@@ -1123,3 +1132,5 @@ father* (12:4), *ʿăḇōḏâ qāšâ*, the phrase of Exodus 1:14 and Deuteron
   11:17–22, [[Solomon's Adversaries]]
 - Jeroboam flees to Shishak king of Egypt and stays until Solomon's death — 1 Kings 11:40, [[Ahijah's Torn Garment]]
 - Jeroboam, in Egypt, hears of Solomon's death and is called back to Shechem — 1 Kings 12:2–3, [[The Kingdom Divided]]
+- Shishak goes up from Egypt against Jerusalem and carries off its treasures — 1 Kings 14:25–26,
+  [[Rehoboam's Reign in Judah]]

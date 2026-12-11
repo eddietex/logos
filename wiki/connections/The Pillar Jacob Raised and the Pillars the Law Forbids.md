@@ -26,8 +26,9 @@ tags: [connection]
 - [[The Covenant at Shechem]] — Joshua 24:26–27; a great stone under an oak, *"it shall be a
   witness against us"*
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:12; Ebenezer, *Yahweh helped us until now*
-- 1 Kings 14:23; 2 Kings 17:10; 18:4; 23:14 — the pillars Israel keeps putting up and the kings who
-  break them
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:23; *high places, sacred pillars, and Asherah poles on every high hill*,
+  built by Judah in its first reign
+- 2 Kings 17:10; 18:4; 23:14 — the pillars Israel keeps putting up and the kings who break them
 - Hosea 3:4; 10:1–2 — pillars as both loss and indictment
 - Isaiah 19:19 — *"a pillar at its border to Yahweh"*, in Egypt
 

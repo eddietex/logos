@@ -7,7 +7,7 @@ tags: [person]
 
 Qualified by his father, since [[Abijah (son of Samuel)]] already has a page, and Chronicles calls the king of Judah
 whom
-Kings names *Abijam* (1 Kings 14:31; 15:1) by the name *Abijah* (2 Chronicles 13:1, WLC). In Kings this son of
+Kings names [[Abijam]] (1 Kings 14:31; 15:1) by the name *Abijah* (2 Chronicles 13:1, WLC). In Kings this son of
 Jeroboam is
 the only Abijah. The name means *my father is Yah*.
 
@@ -55,6 +55,7 @@ child by Bathsheba, a king's son who dies for his father's sin (2 Samuel 12:14�
 - [[Ahijah the Shilonite]] — the prophet who foretells his death and burial (14:12–13)
 - [[Bathsheba's First Son]] — another king's child who dies for his father's sin (2 Samuel 12)
 - [[Abijah (son of Samuel)]] — the same name, not connected by the text
+- [[Abijam]] — Rehoboam's heir, whom Chronicles calls *Abijah* (1 Kings 14:31; 2 Chronicles 12:16)
 
 ## Themes associated
 

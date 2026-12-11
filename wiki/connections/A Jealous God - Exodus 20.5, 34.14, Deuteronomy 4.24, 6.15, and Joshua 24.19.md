@@ -18,6 +18,8 @@ tags: [connection]
   jealous God; lest the anger of Yahweh your God be kindled against you"*.
 - [[The Covenant at Shechem]] — Joshua 24:19: *"You can't serve Yahweh, for he is a holy God. He
   is a jealous God. He will not forgive your disobedience nor your sins."*
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:22: *"Judah did that which was evil in Yahweh's sight, and they provoked
+  him to jealousy"*.
 
 ## Analysis
 
@@ -41,6 +43,18 @@ thousands of those who love me*, and Exodus 34:6–7 proclaims Yahweh *merciful 
 forgiving iniquity and disobedience and sin*. Joshua 24:19 says *He will not forgive*. The wiki
 records this as a tension and does not resolve it; see [[Forgiveness]] and the note on
 [[The Covenant at Shechem]]. Exodus 34:7 itself continues *will by no means clear the guilty*.
+
+### Provoked to jealousy — 1 Kings 14:22
+
+In the Torah the jealousy is announced; in Kings it is provoked. *Judah did that which was evil in Yahweh's sight, and
+they provoked him to jealousy with their sins which they committed* (1 Kings 14:22). *Wayqanʾû ʾōṯô*: in the WLC the
+verb *qānāʾ* has Yahweh as its object, made jealous by his people, only here, at Deuteronomy 32:16, 21 (*They moved him
+to jealousy with strange gods … They have moved me to jealousy with that which is not God*), and at Psalm 78:58
+(*moved him to jealousy with their engraved images*, WEB checked). The song pairs jealousy with *provoke to anger*
+(*kāʿas*); Kings, five verses earlier, used the second verb of Jeroboam (14:9). What Judah built is listed next — high
+places, pillars, and Asherim (14:23), the objects of the commandment's *you shall not bow yourself down to them*. See
+[[Rehoboam's Reign in Judah]]. Source: stored WEB Exodus 20:5; Deuteronomy 32:16, 21; 1 Kings 14:9, 22–23. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
 
 ## Significance
 

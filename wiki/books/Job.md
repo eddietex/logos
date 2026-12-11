@@ -320,7 +320,7 @@ itself** where one stands out, since his replies are where the book's memorable 
 - [[Teman]] — Eliphaz's, and the only one of the three friends' homelands that can be located
 - [[Shuah]] — Bildad's; usually the Shuah of Genesis 25:2, sometimes Assyrian Sūḫu, certainly neither
 - [[Buz]] — Elihu's clan; Uz's brother among Nahor's sons (Genesis 22:21)
-- [[Naamah]] — Zophar's, unattested anywhere else and unlocated
+- [[Naamah (Zophar's homeland)]] — Zophar's, unattested anywhere else and unlocated
 - [[Sheol]]
 - [[Ophir]] — the byword for fine gold, thrown in the wadi at 22:24 and outpriced by wisdom at 28:16
 - [[Cush]] — the WEB's *Ethiopia*; its topaz is the last precious thing named against wisdom (28:19)

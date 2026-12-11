@@ -1339,7 +1339,7 @@ Solomon's reign has peace on all sides (4:24), and its weapons are wealth. Two h
 body-shield carried before Goliath, 1 Samuel 17:7) and three hundred shields (*māḡēn*) of beaten gold are put in the
 House of the Forest of Lebanon (10:16–17): the text sets them in a hall, not on a field. Their end is
 told later: Shishak of Egypt takes *all the gold shields which Solomon had made*, and Rehoboam makes bronze ones in
-their place (14:26–27, not yet ingested). The chariot force — *one thousand four hundred chariots, and twelve thousand
+their place (14:26–27, [[Rehoboam's Reign in Judah]]). The chariot force — *one thousand four hundred chariots, and twelve thousand
 horsemen* (10:26) — fights no battle in Solomon's story; its horses come from Egypt, and its surplus is sold to the
 Hittites and Syria (10:28–29). *Some trust in chariots, and some in horses* (Psalm 20:7). See
 [[Solomon's Gold and Horses]] and [[Victory Is with Yahweh - Proverbs 21.31, Exodus 15, and Psalm 20.7]]. Source:
@@ -1363,6 +1363,15 @@ Rehoboam assembles *a hundred and eighty thousand chosen men, who were warriors,
 prohibition has the form of Deuteronomy 1:42; the obedience is the reverse of Kadesh. See [[The Kingdom Divided]] and
 [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]]. Source: stored WEB 1 Kings 12:1–24. Stored WEB Deuteronomy
 1:42.
+
+### Shishak, and war *continually* — 1 Kings 14:25, 30
+
+*In the fifth year of king Rehoboam, Shishak king of Egypt came up against Jerusalem* (14:25): no battle, no siege,
+and no cause in Kings, only what was taken. Chronicles gives the army, *twelve hundred chariots, and sixty thousand
+horsemen*, and the fortified cities taken (2 Chronicles 12:3–4, WEB checked). The gold shields go and bronze ones are
+made, for a guard that carries them in procession (14:26–28). And the war Shemaiah forbade (12:24) is there after all:
+*There was war between Rehoboam and Jeroboam continually* (14:30). See [[Rehoboam's Reign in Judah]]. Source: stored
+WEB 1 Kings 12:24; 14:25–30.
 
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
@@ -1635,6 +1644,8 @@ prohibition has the form of Deuteronomy 1:42; the obedience is the reverse of Ka
   thousand horsemen.
 - [[Solomon's Adversaries]] — 1 Kings 11:15–16, 24; Joab's six months in Edom; Rezon's raiding band.
 - [[The Kingdom Divided]] — 1 Kings 12:21–24; a hundred and eighty thousand sent home.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:25–30; Shishak *came up against Jerusalem*; *war between Rehoboam and
+  Jeroboam continually*.
 
 ## Related themes
 

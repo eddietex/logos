@@ -917,6 +917,16 @@ twenty-one verses to 2 Kings 23:15. A king's sin is now the people's, and the pe
 [[Ahijah's Word Against Jeroboam]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1
 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Judah did that which was evil in Yahweh's sight* — 1 Kings 14:22
+
+The verdict on Judah's first reign falls on the people, not the king: *Judah did that which was evil in Yahweh's
+sight, and they provoked him to jealousy with their sins which they committed, above all that their fathers had done*
+(14:22). Chronicles gives it to the king, *He did that which was evil, because he didn't set his heart to seek
+Yahweh* (2 Chronicles 12:14, WEB checked). Each kingdom's first verdict says it outdid what went before: Jeroboam
+*above all who were before you* (14:9), Judah *above all that their fathers had done* (14:22). See
+[[Rehoboam's Reign in Judah]] and [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]. Source: stored
+WEB 1 Kings 14:9, 22. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1241,6 +1251,8 @@ Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 -  [[The Man of God from Judah]] — 1 Kings 13:33–34; *didn't return from his evil way*; *This thing became sin to the
   house of Jeroboam*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:16; *the sins of Jeroboam … with which he has made Israel to sin*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:22; *Judah did that which was evil in Yahweh's sight … above all that
+  their fathers had done*.
 
 ## Related themes
 

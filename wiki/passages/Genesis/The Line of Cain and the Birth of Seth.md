@@ -268,7 +268,7 @@ bearing — the story has finally travelled far enough east that it has stopped 
   is not unanimous; other rabbinic voices read her as a singer, hearing *nʿm* as a root for sweet
   sound
   and pairing her with her brother Jubal. She is not the Naamah of 1 Kings 14:21, an Ammonite and
-  the mother of Rehoboam, though the identical name has caused confusion. The honest summary is
+  the mother of Rehoboam ([[Naamah (mother of Rehoboam)]]), though the identical name has caused confusion. The honest summary is
   that the text names her and stops.
 - **"Adam knew his wife again" (4:25) restarts the chapter.** The verb *yādaʿ* and the whole
   construction repeat 4:1 exactly, which puts the reader back at the family's beginning and marks

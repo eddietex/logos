@@ -1206,7 +1206,7 @@ Kings 10:8; Proverbs 15:1, 22; 2 Samuel 17:14.
 - [[Miserable Comforters and the Witness in Heaven]] — *"I shall not find a wise man among you"*
 - [[Seven Days of Silence]] — Job 2:11–13; **three men from the wisdom lands, and the wisest thing
   any of them ever does contains no words.** The gentilics are the point: [[Teman]] is proverbial for
-  counsel (Jeremiah 49:7, Obadiah 8), [[Shuah]] and [[Naamah]] point the same direction into the
+  counsel (Jeremiah 49:7, Obadiah 8), [[Shuah]] and [[Naamah (Zophar's homeland)]] point the same direction into the
   eastern and Arabian tradition the book belongs to, and all three men keep a seven-day silence that
   God never faults. **Job 28 will ask where wisdom is found; chapter 2 has already shown one place it
   was, and the men sitting in it did not notice.** Set against Proverbs 17:28, and against 13:5,

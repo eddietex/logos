@@ -21,7 +21,7 @@ the only friend to say so. He then demands repentance in the plainest terms of a
 man's triumph — the sweetness of evil turning to the venom of asps in his belly, riches swallowed
 and vomited up.
 
-He is a **Naamathite**, from a [[Naamah]] otherwise unlocated; the Naamah of Joshua 15:41 is in the
+He is a **Naamathite**, from a [[Naamah (Zophar's homeland)]] otherwise unlocated; the Naamah of Joshua 15:41 is in the
 Judean lowlands and does not suit the book's eastern setting, so the place is usually taken to be a
 site in northern Arabia or Edom that has left no other trace. **The Septuagint makes him king of the
 Minaeans**, a real south-Arabian people — worth recording as evidence that the Greek tradition read
@@ -96,7 +96,7 @@ than his iniquity deserves. The reader knows which of the two is right.
 
 ## Timeline / key events
 
-- **Job 2:11–13** — [[Seven Days of Silence]]. Comes from [[Naamah]] by arrangement with the other
+- **Job 2:11–13** — [[Seven Days of Silence]]. Comes from [[Naamah (Zophar's homeland)]] by arrangement with the other
   two, fails to recognise Job, weeps, tears his robe, throws dust over his head, and sits on the
   ground seven days and seven nights without speaking.
 - **Job 11:1–20** — [[Zophar's First Speech]]: the multitude of words rebuked, the wish that God

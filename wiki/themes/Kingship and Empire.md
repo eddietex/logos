@@ -1485,6 +1485,16 @@ month *he had devised of his own heart* (12:33), and the king himself at the alt
 sure house* on condition that he listen (11:38); the unit does not mention the condition. See
 [[Jeroboam's Golden Calves]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 12:25–33.
 
+### *Rehoboam the son of Solomon reigned in Judah* — 1 Kings 14:21–31
+
+The first full regnal frame of a king of Judah: accession age, years, city, and mother (14:21); verdict (14:22–24);
+events (14:25–28); source, death, burial, and heir (14:29–31). From here nearly every king of Judah's formula names his
+mother, and no king of Israel's does. The king himself does almost nothing in it. He makes bronze shields in place of
+his father's gold and has them carried before him into the temple (14:27–28); *There was war between Rehoboam and
+Jeroboam continually* (14:30). See [[Rehoboam's Reign in Judah]], [[Rehoboam]], and
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]. Source: stored WEB 1 Kings 14:21–31. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1829,6 +1839,8 @@ sure house* on condition that he listen (11:38); the unit does not mention the c
   servants forever*; two kingdoms.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33; *Now the kingdom will return to David's house*; the king's own
   shrines, priests, and feast.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31; the first regnal formula of Judah; *His mother's name was Naamah
+  the Ammonitess*.
 
 ## Related themes
 

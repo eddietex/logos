@@ -9,13 +9,16 @@ tags: [connection]
 
 - [[The Death of Solomon]] — **1 Kings 11:41** — *Now the rest of the acts of Solomon, and all that he did, and his
   wisdom, aren't they written in the book of the acts of Solomon?* Stored WEB.
-- **1 Kings 14:19** *(not yet ingested; stored WEB)* — *The rest of the acts of Jeroboam, how he fought, and how he
-  reigned, behold, they are written in the book of the chronicles of the kings of Israel.*
-- **1 Kings 14:29** *(not yet ingested; stored WEB)* — *Now the rest of the acts of Rehoboam, and all that he did,
-  aren't they written in the book of the chronicles of the kings of Judah?*
+- [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:19** — *The rest of the acts of Jeroboam, how he fought, and how he
+  reigned, behold, they are written in the book of the chronicles of the kings of Israel.* Stored WEB.
+- [[Rehoboam's Reign in Judah]] — **1 Kings 14:29** — *Now the rest of the acts of Rehoboam, and all that he did,
+  aren't they written in the book of the chronicles of the kings of Judah?* Stored WEB.
 - [[The Sun Stands Still at Gibeon]] — **Joshua 10:13** — *Isn't this written in the book of Jashar?* Stored WEB.
 - **2 Chronicles 9:29** *(not yet ingested; WEB checked)* — *aren't they written in the history of Nathan the prophet,
   and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer*
+- **2 Chronicles 12:15** *(not yet ingested; WEB checked)* — Rehoboam's acts *written in the histories of Shemaiah the
+  prophet and of Iddo the seer, in the genealogies*; see
+  [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]
 
 ## Analysis
 
@@ -51,6 +54,8 @@ the narrator mentions a part of the reign he has not told in full and says where
 division every king is cited from the annals of one kingdom or the other. Chronicles cites prophets for Solomon
 instead, *Nathan … Ahijah … Iddo* (2 Chronicles 9:29), and for David, *Samuel the seer … Nathan the prophet … Gad the
 seer* (1 Chronicles 29:29, WEB checked); see [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]].
+For Rehoboam it cites *the histories of Shemaiah the prophet and of Iddo the seer* (2 Chronicles 12:15, WEB checked),
+where Kings has the annals of Judah (14:29).
 
 ## Significance
 
@@ -60,7 +65,7 @@ has survived (reported). For the wiki, the formula marks the end of almost every
 additions after *all that he did* record what Kings chose to name about each king. See [[Kingship and Empire]],
 [[Remembrance]], [[Solomon]], [[Rehoboam]], and [[Jeroboam (son of Nebat)]].
 
-Sources: stored WEB Joshua 10:13; 1 Kings 11:41; 14:19, 29; 15:23. WEB 2 Chronicles 9:29; 1 Chronicles 29:29 checked
+Sources: stored WEB Joshua 10:13; 1 Kings 11:41; 14:19, 29; 15:23. WEB 2 Chronicles 9:29; 12:15; 1 Chronicles 29:29 checked
 at bible-api.com (`translation=web`), 2026-12-11; not stored. 2 Kings 15:11, 15, 26, 31; 20:20 from the WLC, WEB not
 checked. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma searches for *yeṯer* (3499) with *dāḇār* (1697) and
 *sēp̄er* (5612), and for *gəḇûrâ* (1369), 2026-12-11; occurrence claims cover those files.

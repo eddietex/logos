@@ -27,7 +27,7 @@ difficulty is that it is a very long way north-east of everywhere else in the bo
 Job suggests Bildad travelled further than the other two.
 
 **Neither can be confirmed, and the wiki adopts neither.** What both have in common is the only thing
-the book needs: **a direction.** Together with [[Teman]] and [[Naamah]], Shuah points the three
+the book needs: **a direction.** Together with [[Teman]] and [[Naamah (Zophar's homeland)]], Shuah points the three
 friends' origins away from Israel and into the eastern and Arabian wisdom lands, which is where
 Job's own [[Uz]] also sits.
 
@@ -52,7 +52,7 @@ only Eliphaz's home is identifiable, and only Eliphaz's is famous for the thing 
 
 - [[Teman]] — Eliphaz's home, the only one of the three that can be located, and the one with a
   reputation.
-- [[Naamah]] — Zophar's, equally unlocated, and with a weaker claim to any identification at all.
+- [[Naamah (Zophar's homeland)]] — Zophar's, equally unlocated, and with a weaker claim to any identification at all.
 - [[Uz]] — Job's own land, in the same vague eastern country, and the place all three travelled to.
 - [[Midian]] — Shuah's brother in Genesis 25:2, and the wiki's evidence that the sons of Keturah are
   treated elsewhere as the ancestors of locatable peoples.

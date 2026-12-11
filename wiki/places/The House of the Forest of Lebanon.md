@@ -39,8 +39,8 @@ bible-api.com, 2026-12-10.)
 So the hall held Solomon's gold shields and gold vessels, and by Isaiah's day the city looked to *the armor* there in
 a siege. Isaiah's *house of the forest* drops *Lebanon*; that it is the same building is the usual reading, and the wiki
 follows it as a reading. Shishak took *the treasures of the king's house … including all the gold shields which Solomon
-had made* in the fifth year of Rehoboam, and Rehoboam *made shields of brass in their place* (1 Kings 14:26–27, stored
-WEB, not yet ingested); the text does not say whether the gold shields were taken from this hall.
+had made* in the fifth year of Rehoboam, and Rehoboam *made shields of brass in their place* (1 Kings 14:26–27, now
+ingested in [[Rehoboam's Reign in Judah]]); the text does not say whether the gold shields were taken from this hall.
 
 See [[Solomon's Palace]]. Source: stored WEB 1 Kings 5:6–10; 6:2, 5, 8; 7:1–5; 9:19; 10:17, 21; 14:25–27. WEB 2
 Chronicles 9:16, 20; Isaiah 22:8 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures
@@ -50,6 +50,7 @@ morphhb), 2026-12-10.
 - [[Solomon's Palace]] — 1 Kings 7:2–5; built, one hundred cubits by fifty by thirty, on four rows of cedar pillars.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:17, 21; the three hundred gold shields put there; *all the vessels of the
   House of the Forest of Lebanon were of pure gold*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:26; the gold shields Solomon had put there, taken by Shishak.
 
 ## Related places
 - [[Lebanon]] — whose cedar it is built of, and whose name it carries
@@ -60,3 +61,6 @@ morphhb), 2026-12-10.
 - Built by Solomon as part of his own house — 1 Kings 7:1–5, [[Solomon's Palace]].
 - Solomon's three hundred shields of gold, and gold vessels, kept here — 1 Kings 10:17, 21, [[Solomon's Gold and Horses]].
 - The armor *in the house of the forest* looked to in a siege — Isaiah 22:8 *(not yet ingested)*.
+- The gold shields Solomon had put there (10:17) are carried off by Shishak, the text not saying from where; bronze
+  ones made in their place — 1 Kings 14:25–28,
+  [[Rehoboam's Reign in Judah]]

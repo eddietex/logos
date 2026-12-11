@@ -36,8 +36,8 @@ name may be doing double duty as an ethnic one.
 **Naamah.** She is named in the same verse and given nothing else — no husband, no child, no act.
 Genealogies of this shape name women only when something depends on them, which is why the bare
 mention has always attracted speculation; Genesis Rabbah makes her Noah's wife, another rabbinic
-strand makes her a singer alongside Jubal, and neither is in the text. She is not the Naamah of
-1 Kings 14:21. See the notes on [[The Line of Cain and the Birth of Seth]].
+strand makes her a singer alongside Jubal, and neither is in the text. She is not
+[[Naamah (mother of Rehoboam)]] (1 Kings 14:21). See the notes on [[The Line of Cain and the Birth of Seth]].
 
 ### The other sharpener — 1 Samuel 13:20
 

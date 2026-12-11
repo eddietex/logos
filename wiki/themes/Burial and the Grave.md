@@ -420,6 +420,14 @@ said of Samuel (1 Samuel 25:1; 28:3). See [[Ahijah's Word Against Jeroboam]] and
 [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *Buried with his fathers in David's city* — 1 Kings 14:31
+
+*Rehoboam slept with his fathers, and was buried with his fathers in David's city* (14:31), as David (2:10) and
+Solomon (11:43) were; from here the burial in David's city is part of the closing formula of the kings of Judah. The
+north's first king, in the same chapter, *slept with his fathers* with no burial told (14:20). See
+[[Rehoboam's Reign in Judah]] and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
+Source: stored WEB 1 Kings 2:10; 11:43; 14:20, 31.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -567,6 +575,7 @@ said of Samuel (1 Samuel 25:1; 28:3). See [[Ahijah's Word Against Jeroboam]] and
 -  [[The Man of God from Judah]] — 1 Kings 13:22, 30–31; *not … the tomb of your fathers*; *Lay my bones beside his
   bones*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:11–18; *he only of Jeroboam will come to the grave*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:31; *buried with his fathers in David's city*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

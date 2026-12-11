@@ -35,7 +35,7 @@ The narrator adopts Job's own term for what happened, and nobody in the book eve
 milder.
 
 **They are named by where they are from, and by nothing else.** No fathers, no ages, no trades —
-just [[Teman]], [[Shuah]] and [[Naamah]], three gentilics pointing east and south-east into Edomite
+just [[Teman]], [[Shuah]] and [[Naamah (Zophar's homeland)]], three gentilics pointing east and south-east into Edomite
 and Arabian country. **The book will not give its three theologians a genealogy, which is exactly
 what it did to Job**, who arrives at 1:1 with a land and no father either. **Nobody in this book has
 a lineage**, and in a Bible where lineage is how a person is placed, that absence is the book
@@ -160,7 +160,7 @@ curse**, and forty chapters of argument follow from it.
 - [[Shuah]] — Bildad's, unlocated; usually connected with the Shuah whom [[Keturah]] bore to
   [[Abraham]] and who was sent *"eastward, to the east country"* (Genesis 25:2, 6), and sometimes
   with Assyrian **Sūḫu** on the middle Euphrates.
-- [[Naamah]] — Zophar's, unlocated and attested nowhere else as his people's home; the Judean
+- [[Naamah (Zophar's homeland)]] — Zophar's, unlocated and attested nowhere else as his people's home; the Judean
   Naamah of Joshua 15:41 is in the wrong country for this book.
 
 ## Themes

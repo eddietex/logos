@@ -68,7 +68,7 @@ each shield at *three hundred shekels*, Kings at *three minas* (2 Chronicles 9:1
 shekels made a mina is not stated in either text. These are shields of display, put in the hall of cedar pillars
 ([[The House of the Forest of Lebanon]]); their end is already written, though not where they were taken from. In Rehoboam's fifth year *Shishak king of Egypt
 … took away all of it, including all the gold shields which Solomon had made*, and Rehoboam *made shields of brass in
-their place* (14:25–27, not yet ingested).
+their place* (14:25–27, [[Rehoboam's Reign in Judah]]).
 
 **The throne of ivory (10:18–20).** *Moreover the king made a great throne of ivory, and overlaid it with the finest
 gold* — *kissēʾ-šēn gāḏôl … zāhāḇ mûp̄āz*. *Kissēʾ šēn* stands in the WLC only here and at 2 Chronicles 9:17; *mûp̄āz*
@@ -256,7 +256,8 @@ clothing: *even Solomon in all his glory was not dressed like one of these* (Mat
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 - [[Victory Is with Yahweh - Proverbs 21.31, Exodus 15, and Psalm 20.7]]
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:1–3) — the third limit of the law of the king
-- 1 Kings 14:25–27; 22:39, 48 *(not yet ingested; stored WEB)*
+- [[Rehoboam's Reign in Judah]] (1 Kings 14:25–27) — Shishak takes the gold shields; bronze in their place
+- 1 Kings 22:39, 48 *(not yet ingested; stored WEB)*
 - 2 Chronicles 1:14–17; 9:13–28; 20:36; 1 Chronicles 27:28; Ezra 2:13; Nehemiah 5:14; 7:18; Psalm 27:8; 45:8; 72:10;
   Isaiah 9:10; 31:1, 3; Jeremiah 25:24; Ezekiel 17:15; Amos 3:15; 4:10; 6:4; 7:14; Matthew 6:29; Luke 12:27; Revelation
   13:18 *(not yet ingested; WEB checked)*

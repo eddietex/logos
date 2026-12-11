@@ -249,7 +249,8 @@ Ammonite women are among Solomon's foreign wives (11:1), and Ammon's god is name
 children of Ammon*, for whom he built a high place *on the mountain that is before Jerusalem* (11:7). **Flagged:**
 Kings has *Milcom* for Ammon's god everywhere else (11:33; 2 Kings 23:13); whether 11:7's *Molech* is the same god,
 the text does not say. The *what happens there* list above gives the high place to Milcom, following 2 Kings 23:13.
-The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother (14:21, 31, not yet ingested). See
+The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother (14:21, 31; now ingested, see
+[[Naamah (mother of Rehoboam)]]). See
 [[Solomon's Wives Turn His Heart]], [[Milcom]], [[Molech]], and
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:1, 5, 7, 33;
 14:21, 31. WEB 2 Kings 23:13 checked at bible-api.com, 2026-12-11.
@@ -290,6 +291,7 @@ The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother 
 - [[The Kings Struck Down]] — Joshua 12:1–24; its border with Sihon.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:12; Nahash named as the occasion of the request for a king.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Milcom the god of the children of Ammon*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 31; *His mother's name was Naamah the Ammonitess*.
 
 ## Related places
 

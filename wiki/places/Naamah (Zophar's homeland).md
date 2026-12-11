@@ -1,9 +1,9 @@
 ---
 type: place
-also_known_as: [the land of the Naamathites]
+also_known_as: [Naamah, the land of the Naamathites]
 tags: [place]
 ---
-# Naamah
+# Naamah (Zophar's homeland)
 
 ## Overview
 
@@ -66,10 +66,10 @@ None. Naamah is never a setting, never described, and never mentioned outside Zo
 - **The name.** *Naʿămâ*, from *nāʿēm*, *to be pleasant, lovely*. It is a common enough Semitic
   element that its appearance as a place name in Judah, as a personal name in Genesis 4:22, and as a
   gentilic here need not be related at all.
-- **Two namesakes, no collision — yet.** Scripture has two women called Naamah: **Tubal Cain's
-  sister** at Genesis 4:22, named once and dropped (see
-  [[The Line of Cain and the Birth of Seth]]), and **Naamah the Ammonitess**, mother of Rehoboam
-  (1 Kings 14:21). Neither has a page, so the bare filename is currently unambiguous. **If either
-  ever gets one**, `AGENTS.md`'s person/place rule applies and both pages take qualifiers —
-  `Naamah (place)` and `Naamah (sister of Tubal Cain)` or the like — because the link checker
-  resolves by basename and would pass two files called `Naamah.md` in silence.
+- **Renamed from `Naamah`.** Scripture has two women called Naamah: **Tubal Cain's sister** at
+  Genesis 4:22, named once and dropped (see [[The Line of Cain and the Birth of Seth]]), and
+  **Naamah the Ammonitess**, mother of Rehoboam (1 Kings 14:21, 31). When the second got a page,
+  [[Naamah (mother of Rehoboam)]], at the ingest of [[Rehoboam's Reign in Judah]], `AGENTS.md`'s
+  person/place rule applied and this page, until then the bare `Naamah`, took a qualifier too, so
+  that no link to the name can land on the wrong page. *Zophar's homeland* rather than `(place)`,
+  because [[Naamah (Judah)]] is also a place.

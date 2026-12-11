@@ -50,9 +50,20 @@ The first Asherah in Kings is in Ahijah's sentence on the northern kingdom: Yahw
 good land … and will scatter them beyond the River, because they have made their Asherah poles, provoking Yahweh to
 anger* (14:15). The Hebrew is *ʾăšērêhem*, *their Asherim*. The narrator had told of calves and high places
 (12:28–31), not of Asherim; the prophet names them as the cause. Judah makes them in the next pericope, *on every high
-hill and under every green tree* (14:23, stored WEB; not yet ingested). In the WLC *Asherah* and *provoke to anger*
+hill and under every green tree* (14:23; see below). In the WLC *Asherah* and *provoke to anger*
 share a verse only here and at 16:33, of Ahab. See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1 Kings
 12:28–31; 14:15, 23; 16:33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### *Asherah poles on every high hill* — 1 Kings 14:23
+
+Ten verses after the sentence on Israel, Judah does the same: *For they also built for themselves high places, sacred
+pillars, and Asherah poles on every high hill and under every green tree* (14:23). *Gam hēmmâ*, *they too*. The three
+— *bāmôṯ, maṣṣēḇôṯ, ʾăšērîm* — stand together in the WLC only here and where reforming kings take them down (2 Kings
+18:4; 2 Chronicles 14:3; 31:1, WEB checked). The last time *the city which Yahweh had chosen … to put his name there*
+(14:21) is invoked in Kings, it is over *the engraved image of Asherah* Manasseh set in the temple (2 Kings 21:7, WEB
+checked). See [[Rehoboam's Reign in Judah]] and
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]. Source: stored WEB 1 Kings
+14:21–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ## Timeline / key events
 
@@ -61,6 +72,7 @@ share a verse only here and at 16:33, of Ahab. See [[Ahijah's Word Against Jerob
 - **Judges 3:7** — Israel serves *the Baals and the Asheroth*.
 - **Judges 6:25–30** — the Asherah by Joash's Baal altar cut down, and burned on Yahweh's altar.
 - **1 Kings 14:15** — Israel to be scattered *because they have made their Asherah poles*.
+- **1 Kings 14:23** — Judah builds *Asherah poles on every high hill and under every green tree*.
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -70,6 +82,7 @@ share a verse only here and at 16:33, of Ahab. See [[Ahijah's Word Against Jerob
 - [[The Place Yahweh Will Choose]] — Deuteronomy 12:3
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:21
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:23; *Asherah poles on every high hill and under every green tree*.
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.

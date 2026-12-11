@@ -169,7 +169,7 @@ following their brothers?* (2 Samuel 2:26), and in Judges 20 the tribes asked *S
 against the children of Benjamin my brother?* (20:23). See
 [[Gathered to Go Up Against Their Brothers - Joshua 22 and Judges 20]]. *This thing is from me* (*mēʾittî nihyâ
 haddāḇār hazzeh*) is the oracle's own form of the narrator's *a thing brought about from Yahweh* (12:15). The war is
-only postponed: *There was war between Rehoboam and Jeroboam continually* (14:30, stored WEB; not yet ingested).
+only postponed: *There was war between Rehoboam and Jeroboam continually* (14:30, [[Rehoboam's Reign in Judah]]).
 
 **Servant and yoke, read forward.** The old men's counsel, *be a servant to this people today … they will be your
 servants forever*, and the request to make the yoke *lighter* are read in Christian tradition alongside Jesus'
@@ -275,7 +275,8 @@ Gospels cite Kings; see [[A Lighter Yoke - 1 Kings 12.4-14, Matthew 11.28-30, an
 - [[The Altar at Shechem and the Covenant at Shechem]]
 - [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]]
 - [[Jeroboam's Golden Calves]] (1 Kings 12:25–33) — Jeroboam's fear that the people will *return*
-- 1 Kings 14:21, 30 *(not yet ingested; stored WEB)*
+- [[Rehoboam's Reign in Judah]] (1 Kings 14:21, 30) — *forty-one years old when he began to reign*; *war between
+  Rehoboam and Jeroboam continually*
 - 2 Kings 1:1; 3:5, 7; 4:18; 8:20, 22; Isaiah 14:3; Ezekiel 2:6 *(not yet ingested; WLC, WEB not checked)*
 - 2 Chronicles 10:1–11:4; Matthew 11:28–30; Mark 10:42–45 *(not yet ingested; WEB checked at bible-api.com)*
 

@@ -136,6 +136,7 @@ David's words of 2:10 with *his father* added. Chronicles has *they buried him* 
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:24; *David's city*, from which Pharaoh's daughter comes up.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:27; *repaired the breach of his father David's city*.
 - [[The Death of Solomon]] — 1 Kings 11:43; *buried in his father David's city*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:31; *buried with his fathers in David's city*.
 
 ## Related places
 
@@ -158,3 +159,4 @@ David's words of 2:10 with *his father* added. Chronicles has *they buried him* 
   [[The Ark Brought into the Temple]].
 - Pharaoh's daughter comes up out of David's city to her own house — 1 Kings 9:24, [[Solomon's Cities, Forced Labor, and Fleet]].
 - Solomon buried in *his father David's city* — 1 Kings 11:43, [[The Death of Solomon]].
+- Rehoboam buried *with his fathers in David's city* — 1 Kings 14:31, [[Rehoboam's Reign in Judah]].

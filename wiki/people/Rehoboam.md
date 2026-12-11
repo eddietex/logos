@@ -21,7 +21,7 @@ Samuel it had been said only of Hanun of Ammon (2 Samuel 10:1). His father's suc
 anointing, and an oath (1 Kings 1–2); his is reported in four Hebrew words.
 
 The name is commonly glossed *the people is enlarged* or *he enlarges the people* (reported, not checked). Ahead
-(12:1–20 now ingested, in [[The Kingdom Divided]]): he goes to Shechem *for all Israel had come to Shechem to make him
+(12:1–20 now ingested, in [[The Kingdom Divided]]; 14:21–31 in [[Rehoboam's Reign in Judah]]): he goes to Shechem *for all Israel had come to Shechem to make him
 king* (12:1), and the
 ten tribes depart from him (12:16–20). His reign is told at 14:21–31: *Rehoboam was forty-one years old when he began
 to reign, and he reigned seventeen years in Jerusalem … His mother's name was Naamah the Ammonitess* (14:21), so he is
@@ -55,11 +55,40 @@ stands. See [[The Kingdom Divided]], [[The Kingdom Divided - 1 Kings 12.1-24 and
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *Shields of brass in their place* — 1 Kings 14:21–31
+
+His reign is told in eleven verses, almost all formula. *Rehoboam was forty-one years old when he began to reign, and
+he reigned seventeen years in Jerusalem, the city which Yahweh had chosen out of all the tribes of Israel, to put his
+name there. His mother's name was Naamah the Ammonitess* (14:21): he is the first king given the opening formula Kings
+uses for nearly every king of Judah after him, with the mother's name, and the only one whose formula gives it twice
+(14:21, 31). The verdict is not on him: *Judah did that which was evil in Yahweh's sight, and they provoked him to
+jealousy*, building *high places, sacred pillars, and Asherah poles on every high hill and under every green tree*,
+with *sodomites in the land*, *according to all the abominations of the nations* (14:22–24). Chronicles puts it on
+him, *He did that which was evil, because he didn't set his heart to seek Yahweh* (2 Chronicles 12:14, WEB checked).
+
+The one event is a loss. *In the fifth year of king Rehoboam, Shishak king of Egypt came up against Jerusalem*, and
+took *the treasures of Yahweh's house, and the treasures of the king's house … all the gold shields which Solomon had
+made* (14:25–26). *King Rehoboam made shields of brass in their place*, kept by *the captains of the guard* and carried
+only when *the king went into Yahweh's house* (14:27–28). The son who was told to say *My little finger is thicker than
+my father's waist* (12:10) replaces his father's gold with bronze. *There was war between Rehoboam and Jeroboam
+continually* (14:30), though Shemaiah had forbidden it and *they listened* (12:24); Kings does not reconcile them. He
+*slept with his fathers, and was buried with his fathers in David's city*, and *Abijam his son reigned in his place*
+(14:31). Chronicles adds what Kings leaves out: fifteen fortified cities, the Levites coming over from the north, three
+good years, eighteen wives and sixty concubines, Maacah the favourite, Shemaiah's word at Shishak's coming and the
+king's humbling (2 Chronicles 11:5–12:12). See [[Rehoboam's Reign in Judah]],
+[[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]], and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 12:10, 24; 14:21–31.
+WEB 2 Chronicles 11:5–12:16 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Succeeds Solomon, *his son reigned in his place* — 1 Kings 11:43, [[The Death of Solomon]].
 - Goes to Shechem to be made king; refuses to lighten the yoke on the young men's counsel; Israel secedes; flees to
   Jerusalem; forbidden by Shemaiah to make war on Israel — 1 Kings 12:1–24, [[The Kingdom Divided]]
+- Reigns seventeen years in Jerusalem; Judah builds high places, pillars, and Asherim; Shishak takes the treasures and
+  the gold shields, and he makes bronze ones; war with Jeroboam all his days; buried in David's city — 1 Kings
+  14:21–31, [[Rehoboam's Reign in Judah]]
 
 ## Appears in
 
@@ -75,14 +104,19 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]
 - [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]]
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:27; named in Jeroboam's heart, *their lord, even … Rehoboam king of Judah*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31; *King Rehoboam made shields of brass in their place*.
+- [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]
+- [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
+- [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]
 
 ## Related people
 
 - [[Solomon]] — his father, whom he succeeds (11:43)
 - [[David]] — his grandfather, in whose city his father is buried (11:43)
 - [[Jeroboam (son of Nebat)]] — the man promised the ten tribes *out of his son's hand* (11:35)
-- [[Shishak]] — the king of Egypt who will come against Jerusalem in his fifth year (14:25, not yet ingested)
-- *Naamah the Ammonitess*, his mother (14:21, 31) — not named in an ingested unit yet, no page
+- [[Shishak]] — the king of Egypt who comes against Jerusalem in his fifth year and takes the gold shields (14:25–26)
+- [[Naamah (mother of Rehoboam)]] — *his mother's name was Naamah the Ammonitess* (14:21, 31)
+- [[Abijam]] — his son and heir (14:31)
 - [[Adoram (over the forced labor)]] — the officer of forced labor he sends to Israel, who is stoned (12:18)
 - [[Shemaiah the man of God]] — who forbids his war against Israel (12:22–24)
 
@@ -91,3 +125,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[Kingship and Empire]] — *his son reigned in his place* (11:43)
 - [[Slavery and Servitude]], [[Wisdom]], [[Folly]], [[Language and Speech]], [[Providence]] — the heavy yoke, the two
   counsels, the rough answer, and *a thing brought about from Yahweh* (12:4–15)
+- [[Idolatry]], [[Sin]], [[The Nations]] — Judah's high places, pillars, and Asherim; *the abominations of the
+  nations* (14:22–24)
+- [[Wealth and Possessions]], [[War]], [[Strife and Peacemaking]] — the treasures taken; bronze for gold; *war … continually*
+  (14:25–30)

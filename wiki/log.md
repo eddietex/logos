@@ -8870,7 +8870,7 @@ of sight go opposite ways in consecutive verses, which is now the hinge of [[See
   gathered ([[Joseph Sold into Slavery]] 37:34–35, [[The Deaths of Jacob and Joseph]] 50:3, 10), Job
   uses it three times in two chapters, and **Job 3 — the next pericope — is lament and nothing else.**
   New page of an existing type, so no `AGENTS.md` change was required.
-- **[[Shuah]] and [[Naamah]] were created as place pages.** [[Teman]] already had one, and 2:11 is
+- **[[Shuah]] and [[Naamah (Zophar's homeland)]] were created as place pages.** [[Teman]] already had one, and 2:11 is
   the verse that introduces all three gentilics together; leaving two of the three as bold text on
   other people's pages made the *"three men from three countries"* point unciteable. Both pages are
   honest that the places cannot be located — Shuah has two candidates (Keturah's son sent east at
@@ -8900,14 +8900,14 @@ of sight go opposite ways in consecutive verses, which is now the hinge of [[See
 
 Passage: [[Seven Days of Silence]].
 Theme: [[Mourning and Lament]].
-Places: [[Shuah]], [[Naamah]].
+Places: [[Shuah]], [[Naamah (Zophar's homeland)]].
 Connections: [[Seven Days and Seven Nights - The Week of Mourning]],
 [[They Didn't Recognize Him - Marred Beyond Knowing]], [[Comforters Who Do Not Comfort]].
 
 ### Pages revised
 
 Book: [[Job]] (box checked and linked; [[Mourning and Lament]] added to Key themes, [[Shuah]] and
-[[Naamah]] to Key places).
+[[Naamah (Zophar's homeland)]] to Key places).
 People: [[Eliphaz the Temanite]], [[Bildad the Shuhite]], [[Zophar the Naamathite]],
 [[Job (person)]], [[Job's Wife]], [[Job's Children]], [[Satan]]. The three friends' Overview
 sections were also revised to link their new homeland pages.
@@ -9520,7 +9520,7 @@ by allusion only (*pereʾ ʾādām*).
 People (6): [[Zophar the Naamathite]] (the first speech written into *In the ingested passages*,
 timeline linked, appears-in, notes), [[Job (person)]] (timeline and appears-in), [[God]] (new bullet
 in the Job section, appears-in), [[Eliphaz the Temanite]] and [[Bildad the Shuhite]] (appears-in),
-[[Ishmael]] (appears-in, by allusion). Places (2): [[Sheol]], [[Naamah]]. Themes (15):
+[[Ishmael]] (appears-in, by allusion). Places (2): [[Sheol]], [[Naamah (Zophar's homeland)]]. Themes (15):
 [[Retribution]], [[Wisdom]], [[Sin]], [[Forgiveness]], [[Prayer]], [[Hope]], [[Light and Darkness]],
 [[Clean and Unclean]], [[Language and Speech]], [[Seeing and Being Seen]], [[Remembrance]],
 [[The Fear of God]], [[Righteousness]], [[Judgment]], [[Life and Death]]. Connections revised (8):
@@ -10376,7 +10376,7 @@ and 16:20's *məlîṣay*; *"one among a thousand"* answering 9:3; *kōper*; and
 
 **Judgment calls.** Title kept. Elihu given a person page as `Elihu the Buzite`, on the model of the three
 friends (and because Elihu is a recurring name — 1 Samuel 1:1 has another). [[Buz]] given a place page,
-following [[Uz]], [[Shuah]] and [[Naamah]]; Buz son of Nahor still has no person page, and the
+following [[Uz]], [[Shuah]] and [[Naamah (Zophar's homeland)]]; Buz son of Nahor still has no person page, and the
 person/place rule applies if one is made. Barachel, Ram, and the hypothetical angel get no pages. Recorded
 and not adopted: the Septuagint's *"in their eyes"* at 32:1; the *tiqqune sopherim* tradition at 32:3
 (*condemned God*); *yəḥittēm* (*terrifies*) for *yaḥtōm* at 33:16; *šelaḥ* as the channel of death at
@@ -10896,7 +10896,7 @@ Job and Genesis texts checked against `raw/bible/`.
 
 Created (4): the passage page and three connection pages. People (12): [[Job (person)]], [[God]], [[Satan]],
 [[Eliphaz the Temanite]], [[Bildad the Shuhite]], [[Zophar the Naamathite]], [[Elihu the Buzite]], [[Job's Children]],
-[[Job's Wife]], [[Abraham]], [[Isaac]], [[Jacob]]. Places (4): [[Uz]], [[Teman]], [[Shuah]], [[Naamah]]. Themes (19):
+[[Job's Wife]], [[Abraham]], [[Isaac]], [[Jacob]]. Places (4): [[Uz]], [[Teman]], [[Shuah]], [[Naamah (Zophar's homeland)]]. Themes (19):
 [[Righteousness]], [[Retribution]], [[Mediation and Advocacy]], [[Prayer]], [[Sacrifice and Offering]], [[Judgment]],
 [[Language and Speech]], [[Integrity]], [[Blessing]], [[Wealth and Possessions]], [[Mourning and Lament]], [[Hope]],
 [[Suffering]], [[Life and Death]], [[Testing]], [[Seeing and Being Seen]], [[Birthright and the Firstborn]],
@@ -35330,7 +35330,7 @@ Judgment calls: boundary 11:41–43 as planned — 11:40 closes Jeroboam's fligh
 as their own unit because they close the reign and the book's second movement. Title as planned; no other book has a
 passage by that title, and when 2 Chronicles 9:29–31 is ingested both pages take the `(Book)` qualifier. [[Rehoboam]]
 takes a bare name: unique in the WLC (lemma 7346), not a book, no place page. No page for *Naamah the Ammonitess*
-(14:21), not named in this unit; when she is, the existing place page [[Naamah]] (Joshua 15:41) means both take
+(14:21), not named in this unit; when she is, the existing place page [[Naamah (Zophar's homeland)]] (Joshua 15:41) means both take
 qualifiers under the person/place rule. Two new connections rather than more paragraphs on existing pages: the
 Chronicles parallel, following the wiki's practice of one page per Kings–Chronicles parallel, and the source-citation
 formula, which starts here and recurs thirty-four times in Kings.
@@ -35660,3 +35660,89 @@ at 14:14 among others; *nāṯaš* + *ʾăḏāmâ* at 14:15; Deuteronomy 29:27 
 Israel at 14:19. WEB from the stored books; 2 Kings 1:2–4, 17; 6:32; 8:7–10, 13–15; 9:10, 34–36; 17:6, 21–23; 2
 Chronicles 7:20; 19:3; Jeremiah 15:3; 16:4; Ezekiel 23:35; Nehemiah 9:26; Amos 9:15; Matthew 11:7 checked at
 bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 14.21-31 — Rehoboam's Reign in Judah
+
+Unattended run (`/ingest auto`). Created [[Rehoboam's Reign in Judah]] (1 Kings 14:21–31): Judah's first reign in the
+frame Kings uses for every king of Judah — *forty-one years old … seventeen years in Jerusalem, the city which Yahweh
+had chosen out of all the tribes of Israel, to put his name there. His mother's name was Naamah the Ammonitess*; the
+verdict on the people, not the king, *Judah did that which was evil … and they provoked him to jealousy*, with *high
+places, sacred pillars, and Asherah poles on every high hill and under every green tree*, *sodomites* (*qāḏēš*), and
+*all the abominations of the nations*; Shishak king of Egypt in the fifth year, the treasures of both houses and *all
+the gold shields which Solomon had made* taken, and *shields of brass in their place* carried by the guard to the
+temple and back to the guard room; Judah's book cited for the first time; *war between Rehoboam and Jeroboam
+continually*; burial in David's city, the mother named again, and *Abijam his son reigned in his place*. New people:
+[[Naamah (mother of Rehoboam)]], [[Abijam]]. New connections:
+[[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]],
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]], and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]].
+
+Renamed: `Naamah` (the place page for Zophar's homeland in Job) → [[Naamah (Zophar's homeland)]], by the person/place
+rule, because Rehoboam's mother now has a page. Inbound links fixed in the same pass across 15 files (the Job book page
+and five Job passages; Zophar; places Teman, Uz, Buz, Shuah, and [[Naamah (Judah)]]; the places index; the Wisdom
+theme; [[The Death of Solomon]]; and earlier entries of this log). `(Zophar's homeland)` rather than `(place)` because
+[[Naamah (Judah)]] is also a place; the renamed page's note says why, and its places-index row now files after
+`Naamah (Judah)`.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people [[Rehoboam]] (new
+section, timeline, appears in, related people — the *no page* line for Naamah replaced — themes), [[Shishak]] (new
+section; *Ahead, not yet ingested* marked ingested), [[Solomon]], [[Jeroboam (son of Nebat)]], [[Asherah]] (new
+sections), [[Abijah (son of Jeroboam)]] (Abijam linked), [[Tubal Cain]] (Naamah linked); places [[Jerusalem]],
+[[Egypt]] (new sections, appears in, events), [[Ammon]], [[Zion]], [[The House of the Forest of Lebanon]] (appears
+in, events; *not yet ingested* replaced); themes [[Idolatry]], [[Sin]], [[Sexual Sin]], [[The Nations]],
+[[The Dwelling of God]], [[Wealth and Possessions]], [[Kingship and Empire]], [[War]], [[Strife and Peacemaking]],
+[[Burial and the Grave]] (new section and key passage each; War and Strife's *not yet ingested* replaced);
+connections [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]] (14:19 and 14:29 linked, 2 Chronicles 12:15
+added), [[A Jealous God - Exodus 20.5, 34.14, Deuteronomy 4.24, 6.15, and Joshua 24.19]] and
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]] (new sections),
+[[The Pillar Jacob Raised and the Pillars the Law Forbids]], [[Moab and Ammon - The Two Nations Born in the Cave]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]] (linked), and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]] (14:23 added; 2 Kings 18:4 now WEB checked);
+passages [[Ahijah's Word Against Jeroboam]], [[The Kingdom Divided]], [[Solomon's Gold and Horses]],
+[[Solomon's Wives Turn His Heart]], [[Ahijah's Torn Garment]], [[The Building of the Temple]],
+[[The Death of Solomon]], and [[The Death of Adonijah]] (*not yet ingested* references replaced with links),
+[[Lot and His Daughters]] and [[The Line of Cain and the Birth of Seth]] (linked). Indexes: [[books/index|Books]]
+(1 Kings 32 / 50); people (Abijam new in A–E, Naamah new in N–Z; Rehoboam, Shishak, Solomon, Jeroboam, Asherah
+revised); places (Naamah renamed and reordered; Jerusalem, Egypt, Ammon, Zion, House of the Forest revised); ten theme
+rows; connections (On Every High Hill and Rehoboam's Reign new in O–S, The Treasures of Yahweh's House new in T–Z;
+seven rows revised); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 608 passages, 547 people, 682
+places, 88 themes, 1258 connections).
+
+Judgment calls: boundary 14:21–31 as planned; 14:21 opens with *Rehoboam the son of Solomon reigned in Judah* and
+14:31 closes with the heir, and 15:1 opens Abijam's reign with the first synchronism. Title as planned; no other book
+has it yet, but 2 Chronicles 11:5–12:16 tells the same reign and will need its own title or the `(Book)` qualifier on
+both. Page names: `Naamah (mother of Rehoboam)` and the rename above; `Abijam` bare, Kings' spelling, unique in the WLC,
+created now from 14:31 and to be filled at 15:1–8. No page for *the book of the chronicles of the kings of Judah*
+(14:29), as for Israel's at 14:19. No page for Judah as a kingdom; the people page [[Judah]] is the patriarch. The
+*qāḏēš* went into [[Sexual Sin]] rather than a connection of its own; the queen-mother formula went into the passage
+and person pages rather than a connection, to be revisited at 15:13 where *gəḇîrâ* first appears.
+
+Flagged, recorded, and left open: Kings' *Judah did that which was evil* (14:22) against Chronicles' *He did that
+which was evil* (2 Chronicles 12:14); *war … continually* (14:30) after the war forbidden and obeyed at 12:24; Kings'
+*Abijam* against Chronicles' and Matthew's *Abijah*; the war sentence repeated with Rehoboam's name inside Abijam's
+reign (15:6), for that pericope; Abijam's mother *Maacah the daughter of Abishalom* (15:2) against *Micaiah the
+daughter of Uriel of Gibeah* (2 Chronicles 13:2), noted on [[Abijam]] for 15:1–8; Rehoboam's age (14:21), as before.
+Reported, not adopted: the sense of *qāḏēš*; the Greek reading *Rehoboam* at 14:22 (recalled, not verified); Shishak
+as Sheshonq I and the Karnak list; *Abijam* as a scribal form or a suppressed *Yah*.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *qāḏēš* (6945) at Deuteronomy 23:18 (WEB 23:17); 1 Kings
+14:24; 15:12; 22:47 (WEB 22:46); 2 Kings 23:7; Job 36:14; *qəḏēšâ* (6948) at Genesis 38:21, 22; Deuteronomy 23:18;
+Hosea 4:14; *Naʿămâ* (5279) at Genesis 4:22; Joshua 15:41; 1 Kings 14:21, 31; 2 Chronicles 12:13; *hāʿammōnîṯ* (5985)
+at 1 Kings 14:21, 31; 2 Chronicles 12:13; 24:26; *ʾĂḇiyyām* (38) only 1 Kings 14:31; 15:1, 7, 8; *šēm* + *ʾēm* in
+Kings at 11:26 and then only in Judah's formulas; *qānāʾ* (7065) with Yahweh as object at Deuteronomy 32:16, 21; 1
+Kings 14:22; Psalm 78:58, and elsewhere in Kings only 19:10, 14; *bāḥar* + *śîm* + *šēm* at Deuteronomy 12:5, 21; 14:24;
+26:2; 1 Kings 11:36; 14:21; 2 Kings 21:7; 2 Chronicles 12:13; 33:7 (and Nehemiah 9:7, 1 Kings 18:25 in other senses);
+*Judah* + *did evil in Yahweh's sight* at 1 Kings 14:22; 2 Kings 21:16; Jeremiah 7:30; 32:30; *bāmôṯ* + *maṣṣēḇôṯ* +
+*ʾăšērîm* only 1 Kings 14:23; 2 Kings 18:4; 2 Chronicles 14:2 (WEB 14:3); 31:1; *gibʿâ gəḇōhâ* + *ʿēṣ raʿănān* only 1
+Kings 14:23; 2 Kings 17:10; Jeremiah 2:20; 17:2, and *ʿēṣ raʿănān* also Deuteronomy 12:2; 2 Kings 16:4; 2 Chronicles
+28:4; Isaiah 57:5; Jeremiah 3:6, 13; Ezekiel 6:13; *tôʿăḇôṯ* + *gôyim* + *hôrîš* only 1 Kings 14:24; 2 Kings 16:3;
+21:2; 2 Chronicles 28:3; 33:2; *Šîšaq* (7895) at 1 Kings 11:40; 14:25; 2 Chronicles 12:2, 5, 7, 9, with ketiv *Šûšaq*
+at 14:25; *ʾôṣərôṯ* + Yahweh's house + the king's house at 1 Kings 14:26; 15:18; 2 Kings 12:19 (WEB 12:18); 14:14;
+16:8; 18:15; 24:13; 2 Chronicles 12:9; 16:2; 36:18, with 1 Kings 7:51 for the temple alone; *māḡēn* + *nəḥōšeṯ* only 1
+Kings 14:27; 2 Chronicles 12:10; *tāʾ* only 1 Kings 14:28; 2 Chronicles 12:11; Ezekiel 40; *śārê* + *rāṣîm* at 1 Kings
+14:27; 2 Kings 11:4, 19; 2 Chronicles 12:10; 30:6; *milḥāmâ* + *bên* + Jeroboam only 1 Kings 14:30; 15:6, 7; 2
+Chronicles 13:2; *dəḇārîm ṭôḇîm* at 2 Chronicles 12:12 without *māṣāʾ*. WEB from the stored books; 2 Kings 11:4, 19;
+12:18; 14:14; 16:3–4, 8; 17:10; 18:4, 15–16; 21:2, 7; 23:7; 24:13; 25:13–15; 2 Chronicles 11:5–12:16; 13:1–2; 14:3;
+28:3–4; 31:1; 33:2; Psalm 78:58; Isaiah 57:5; Jeremiah 2:20; 3:6, 13; 17:2; Ezekiel 6:13; Hosea 4:14; Matthew 1:7
+checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started
+book pages).

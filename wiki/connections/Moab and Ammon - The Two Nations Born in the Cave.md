@@ -28,8 +28,9 @@ tags: [connection]
   parents with the king of Moab; the Ammonite war
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken and the crown of *malkām* set on David's
   head
-- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 5, 7); 1 Kings 11:33; 14:21, 31; 2 Kings 23:13 — Chemosh and Milcom on the hill east of Jerusalem,
-  and Naamah the Ammonitess, mother of Rehoboam
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 5, 7); 1 Kings 11:33; 2 Kings 23:13 — Chemosh and Milcom on the hill east of Jerusalem
+- [[Rehoboam's Reign in Judah]] (1 Kings 14:21, 31) — [[Naamah (mother of Rehoboam)]], *the Ammonitess*, mother of
+  Rehoboam
 - Isaiah 15–16; Jeremiah 48; 49:1–6; Ezekiel 25:1–11; Amos 1:13–2:3 — the oracles
 - Zephaniah 2:8–11 — *"Moab will be as Sodom, and the children of Ammon as Gomorrah"*
 - Ruth 1:1–4; 4:13–22 — Ruth the Moabitess, and the line to David

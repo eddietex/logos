@@ -108,7 +108,7 @@ the sons of the king before (36:33–39). This is the first time it is used of a
 two chapters and an oath (1:30); Solomon's takes four words. *Rəḥaḇʿām* is commonly glossed *the people is enlarged*
 or *he enlarges the people* (reported, not checked); under him the people will be divided (12:16–20, not yet
 ingested). His mother is not named here. Kings names her when his own reign is told: *Naamah the Ammonitess* (14:21,
-31, stored WEB, not yet ingested), so he is the son of one of the *foreign women* of 11:1, *Moabites, Ammonites,
+31; [[Rehoboam's Reign in Judah]]), so he is the son of one of the *foreign women* of 11:1, *Moabites, Ammonites,
 Edomites*. The text never brings the two verses together.
 
 **The place of the notice.** Kings puts the death after the turned heart, the sentence, the adversaries, and the torn
@@ -119,8 +119,8 @@ notice and differ on what comes just before it. Neither rewrites the other's wor
 puts before the formula.
 
 **What the notice does not say.** It gives no evaluation. From Rehoboam on, Kings will judge most kings by a sentence
-(*Judah did that which was evil in Yahweh's sight*, 14:22; *He walked in all the sins of his father*, 15:3; stored
-WEB, not yet ingested). Solomon's verdict was given before his death, in the narrator's voice (*his heart was not
+(*Judah did that which was evil in Yahweh's sight*, 14:22, [[Rehoboam's Reign in Judah]]; *He walked in all the sins
+of his father*, 15:3, stored WEB, not yet ingested). Solomon's verdict was given before his death, in the narrator's voice (*his heart was not
 perfect with Yahweh his God, as the heart of David his father was*, 11:4, 6) and in Yahweh's (11:9–13), and it is not
 repeated here. The notice names his wisdom and not his wives.
 
@@ -184,7 +184,9 @@ repeated here. The notice names his wisdom and not his wives.
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
 - [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
 - [[The Kingdom Divided]] (1 Kings 12:1–24) — the next pericope; Rehoboam at Shechem; Jeroboam back from Egypt
-- 1 Kings 14:19–22, 29–31; 15:3, 23 *(not yet ingested; stored WEB)*
+- [[Ahijah's Word Against Jeroboam]] (1 Kings 14:19–20) and [[Rehoboam's Reign in Judah]] (1 Kings 14:21–22, 29–31) —
+  the next two closing formulas
+- 1 Kings 15:3, 23 *(not yet ingested; stored WEB)*
 - 2 Kings 12:1; 20:20 *(not yet ingested; WLC, WEB not checked)*
 - 1 Chronicles 3:10; 29:28; 2 Chronicles 9:29–31; 12:16; Acts 13:21 *(not yet ingested; WEB checked except 1
   Chronicles 3:10 and 2 Chronicles 12:16, WLC)*
@@ -207,7 +209,9 @@ repeated here. The notice names his wisdom and not his wives.
   nature of *the book of the acts of Solomon* and of Chronicles' prophetic sources.
 - **Pages made.** [[Rehoboam]] takes a bare name: it is unique in the WLC (lemma 7346), names no book, and has no
   place page. His mother *Naamah the Ammonitess* (14:21) is not named in this unit and gets no page yet; when she
-  does, the existing place page [[Naamah]] (Joshua 15:41) means both will be qualified per the person/place rule.
+  does, the existing place page `Naamah` means both will be qualified per the person/place rule. (Done at
+  [[Rehoboam's Reign in Judah]]: [[Naamah (mother of Rehoboam)]] and
+  [[Naamah (Zophar's homeland)]]; the Joshua 15:41 town is [[Naamah (Judah)]].)
 
 Sources: stored WEB Joshua 10:13; 2 Samuel 1:18; 5:4–9; 7:12; 10:1; 1 Kings 1:1, 21, 30; 2:6, 10–12; 3:1, 12–14; 4:32;
 8:1; 10:23–24; 11:1–43; 12:1–2, 16–20; 14:19–22, 29–31; 15:3, 23. WEB 2 Chronicles 9:29–31; 10:2; 1 Chronicles

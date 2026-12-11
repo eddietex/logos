@@ -567,6 +567,25 @@ Shechem to Tirzah untold. See [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, a
 [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]], and
 [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
 
+[[Rehoboam's Reign in Judah]] (14:21–31) turns back to the south and gives Judah's first reign the frame Kings will
+use for every king of Judah: *Rehoboam was forty-one years old when he began to reign, and he reigned seventeen years
+in Jerusalem, the city which Yahweh had chosen out of all the tribes of Israel, to put his name there. His mother's
+name was Naamah the Ammonitess* (14:21). From here nearly every king of Judah's formula names his mother, and none of
+Israel's does. The verdict falls on the people: *Judah did that which was evil in Yahweh's sight, and they provoked him
+to jealousy* — *qānāʾ*, the verb Moses' song pairs with Jeroboam's *provoke to anger* (Deuteronomy 32:16, 21) — and
+built *high places, sacred pillars, and Asherah poles on every high hill and under every green tree*, Deuteronomy's
+phrase for the nations' places of worship (Deuteronomy 12:2), with *sodomites* (*qāḏēš*) in the land, *according to all
+the abominations of the nations which Yahweh drove out* (14:22–24). In the fifth year *Shishak king of Egypt came up
+against Jerusalem* and *took away the treasures of Yahweh's house, and the treasures of the king's house … including
+all the gold shields which Solomon had made*; Rehoboam *made shields of brass in their place*, carried by the guard
+when the king went into the temple (14:25–28). Judah's book is cited for the first time; *There was war between
+Rehoboam and Jeroboam continually*; he is buried in David's city, his mother named a second time, and *Abijam his son
+reigned in his place* (14:29–31). Flagged: Kings makes Judah the subject of the verdict where Chronicles makes it the
+king (2 Chronicles 12:14); *war … continually* after the war forbidden at 12:24; *Abijam* against Chronicles' *Abijah*.
+See [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]],
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]], and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -617,7 +636,7 @@ merge, or reorder them freely.
 - [x] [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33
 - [x] [[The Man of God from Judah]] — 1 Kings 13:1–34
 - [x] [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:1–20
-- [ ] Rehoboam's Reign in Judah — 1 Kings 14:21–31
+- [x] [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31
 - [ ] Abijam and Asa of Judah — 1 Kings 15:1–24
 - [ ] Nadab and Baasha of Israel — 1 Kings 15:25–16:7
 - [ ] Elah, Zimri, and Omri — 1 Kings 16:8–28
@@ -843,6 +862,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Judgment]], [[Life and Death]], and [[Burial and the Grave]] — *as a man sweeps away dung*; the dogs and the
   birds; *he only of Jeroboam will come to the grave* (14:10–13)
 - [[Land and Sojourning]] — *root up Israel out of this good land … scatter them beyond the River* (14:15)
+- [[Kingship and Empire]] — the first regnal formula of Judah; *His mother's name was Naamah the Ammonitess* (14:21, 31)
+- [[Idolatry]], [[Sin]], and [[Sexual Sin]] — *provoked him to jealousy*; *high places, sacred pillars, and Asherah
+  poles on every high hill*; *sodomites in the land* (14:22–24)
+- [[The Nations]] — *the abominations of the nations which Yahweh drove out* (14:24)
+- [[Wealth and Possessions]] and [[The Dwelling of God]] — *the treasures of Yahweh's house*; *shields of brass in
+  their place* (14:26–28)
+- [[War]] and [[Strife and Peacemaking]] — Shishak *came up against Jerusalem*; *war … continually* (14:25, 30)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -990,6 +1016,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Nadab (son of Jeroboam)]] — *reigned in his place* (14:20)
 - [[David]] — *my servant David, who kept my commandments* (14:8)
 - [[Asherah]] — *their Asherah poles* (14:15)
+- [[Rehoboam]] — seventeen years in Jerusalem; bronze shields for gold; buried in David's city (14:21–31)
+- [[Naamah (mother of Rehoboam)]] — *the Ammonitess*, named twice (14:21, 31)
+- [[Shishak]] — *came up against Jerusalem* and took the treasures (14:25–26)
+- [[Jeroboam (son of Nebat)]] — *war between Rehoboam and Jeroboam continually* (14:30)
+- [[Abijam]] — *his son reigned in his place* (14:31)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1069,3 +1100,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Shiloh]] — Ahijah's house, where Jeroboam's wife comes in disguise (14:2, 4)
 - [[Tirzah (city)]] — the king's house; the child dies at its threshold (14:17)
 - [[The Euphrates]] — *beyond the River* (14:15)
+- [[Jerusalem]] — *the city which Yahweh had chosen … to put his name there*; Shishak comes up against it (14:21, 25)
+- [[Egypt]] — *Shishak king of Egypt* (14:25)
+- [[Ammon]] — *Naamah the Ammonitess* (14:21, 31)
+- [[Zion]] — *buried with his fathers in David's city* (14:31)

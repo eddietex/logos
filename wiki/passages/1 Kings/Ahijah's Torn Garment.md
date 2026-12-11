@@ -220,8 +220,8 @@ Uriah flees to Egypt (WLC; WEB not checked); with *hāraḡ* it is Pharaoh, who 
 *Shishak* (*šîšaq*) is the first king of Egypt the Bible names. Every Pharaoh before him in the wiki is unnamed, and
 has a page qualified by whom he appears with ([[Pharaoh (of Solomon's time)]], [[Pharaoh (of Hadad's time)]]); Shishak
 is never called *Pharaoh* in the WLC, only *king of Egypt*, and he has a bare-name page, [[Shishak]]. He will come up
-against Jerusalem in Rehoboam's fifth year and take *all the gold shields which Solomon had made* (14:25–26, not yet
-ingested). His identification with the Egyptian king Sheshonq I is usual (reported, not checked). Whether he is
+against Jerusalem in Rehoboam's fifth year and take *all the gold shields which Solomon had made* (14:25–26,
+[[Rehoboam's Reign in Judah]]). His identification with the Egyptian king Sheshonq I is usual (reported, not checked). Whether he is
 related to the Pharaoh whose daughter Solomon married (3:1) the text does not say. Solomon's father-in-law received
 Solomon's enemy Hadad (11:18–20), if he is the same Pharaoh; the next king of Egypt receives Solomon's enemy Jeroboam.
 
@@ -347,7 +347,9 @@ whether *Zeruah* plays on *ṣāraʿaṯ*; Shishak's relation to the Pharaoh of 
   establish his word, which Yahweh spoke by Ahijah*
 - [[Ahijah's Word Against Jeroboam]] (1 Kings 14:2, 8) — *Ahijah the prophet … who said that I would be king*; *you
   have not been as my servant David*
-- 1 Kings 14:21, 25–26; 15:29; 17:9–10 *(not yet ingested; stored WEB)*
+- [[Rehoboam's Reign in Judah]] (1 Kings 14:21, 25–26) — *the city which Yahweh had chosen … to put his name there*;
+  Shishak against Jerusalem
+- 1 Kings 15:29; 17:9–10 *(not yet ingested; stored WEB)*
 - 2 Kings 2:12; 10:29; 17:20–21; 2 Chronicles 4:17; 9:29; 10:2, 15; Nehemiah 4:17; Psalm 81:6; 132:17; Jeremiah 26:21
   *(not yet ingested; WLC, WEB not checked)*
 

@@ -419,6 +419,17 @@ It is done in a tent on the roof *in the sight of all Israel* (16:22), the place
 [[Lying with the Father's Concubine - A Claim on the Succession]], and [[David's Ten Concubines]]. Source: stored WEB
 Leviticus 18:8; 20:11; 2 Samuel 12:11–12; 16:21–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *There were also sodomites in the land* — 1 Kings 14:24
+
+The *qāḏēš* the law forbade (Deuteronomy 23:17) is in Judah under its first king (14:24). The WEB's *sodomites*
+translates a word from the root *qdš*, *holy*; whether the office was a male cult prostitute, as usually taken, or a
+cult functionary without that sense is debated (reported, not adopted). In the WLC the masculine stands at
+Deuteronomy 23:17 (WLC 23:18), here, at 15:12 and 22:46, where Asa and Jehoshaphat put them away, at 2 Kings 23:7,
+where Josiah *broke down the houses of the male shrine prostitutes that were in Yahweh's house*, and at Job 36:14. The
+feminine *qəḏēšâ* stands of Tamar (Genesis 38:21–22), in the law, and at Hosea 4:14. See
+[[Rehoboam's Reign in Judah]]. Source: stored WEB Genesis 38:21–22; Deuteronomy 23:17; 1 Kings 14:24; 15:12; 22:46.
+WEB 2 Kings 23:7; Hosea 4:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; Absalom and his father's concubines, *in the sight of all Israel*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *Come, lie with me, my sister*; *he forced her, and lay with her*; a
@@ -502,6 +513,7 @@ Leviticus 18:8; 20:11; 2 Samuel 12:11–12; 16:21–22. Hebrew WLC (OpenScriptur
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:17–18; no *qǝdēšâ* or *qādēš*, and no prostitute's hire for a vow.
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:4; the return to the first husband as *"abomination before Yahweh"*.
 - [[Samson at Gaza]] — Judges 16:1; *saw there a prostitute, and went in to her*; no verdict from the narrator.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:24; *There were also sodomites* (*qāḏēš*) *in the land*.
 
 ## Related themes
 

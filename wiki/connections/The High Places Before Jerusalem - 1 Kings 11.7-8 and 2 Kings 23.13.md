@@ -28,8 +28,10 @@ tags: [connection]
 **Built by name, destroyed by name.** Kings records that Solomon built high places for the gods of his wives *on the
 mountain that is before Jerusalem* (11:7), and many reigns later — the text gives no interval — it records their
 defilement, naming the builder again: *which Solomon the king of Israel had built* (2 Kings 23:13). Kings names these
-high places again only at Josiah's reform; whether Hezekiah's removal of *the high places* (2 Kings 18:4, recalled,
-not checked) reached them, the text does not say. In the WLC *bāmâ* and *Jerusalem* share a verse fourteen times, and
+high places again only at Josiah's reform; whether Hezekiah's removal of *the high places* (2 Kings 18:4, WEB checked
+2026-12-11) reached them, the text does not say. Between the two, Judah builds its own in the first reign after the
+division, *high places, sacred pillars, and Asherah poles on every high hill* ([[Rehoboam's Reign in Judah]], 1 Kings
+14:23), with no location given. In the WLC *bāmâ* and *Jerusalem* share a verse fourteen times, and
 the two that
 locate high places *ʿal-pənê yərûšālāim*, *before Jerusalem*, are these two.
 

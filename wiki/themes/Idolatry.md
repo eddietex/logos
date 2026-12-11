@@ -777,6 +777,20 @@ me behind your back* (14:9). The sentence on Israel names a second cause, *their
 Kings. See [[Ahijah's Word Against Jeroboam]] and [[Asherah]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *On every high hill and under every green tree* — 1 Kings 14:23–24
+
+Judah, in its first reign, does what Israel had just been sentenced for: *they also built for themselves high places,
+sacred pillars, and Asherah poles on every high hill and under every green tree* (14:23). *On the high mountains, and
+on the hills, and under every green tree* was the law's description of the nations' places of worship, to be destroyed
+(Deuteronomy 12:2); here it describes Israel's own for the first time, and from here it is the prophets' phrase (2 Kings
+17:10; Jeremiah 2:20; 3:6; 17:2; Ezekiel 6:13). The three objects stand together in the WLC only here and where
+Hezekiah and Asa take them down (2 Kings 18:4; 2 Chronicles 14:3; 31:1). *They did according to all the abominations
+of the nations which Yahweh drove out* (14:24), the words used later of Ahaz and Manasseh (2 Kings 16:3; 21:2). See
+[[Rehoboam's Reign in Judah]] and [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]].
+Source: stored WEB Deuteronomy 12:2; 1 Kings 14:21–24. WEB 2 Kings 16:3; 17:10; 18:4; 21:2; 2 Chronicles 14:3; 31:1;
+Jeremiah 2:20; 3:6; 17:2; Ezekiel 6:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -943,6 +957,8 @@ Kings. See [[Ahijah's Word Against Jeroboam]] and [[Asherah]]. Source: stored WE
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *have worshiped Ashtoreth … Chemosh … and Milcom*.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:28–30; two calves of gold; *behold your gods, Israel*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:9, 15; *other gods, molten images*; *their Asherah poles*.
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:23–24; *high places, sacred pillars, and Asherah poles on every high
+  hill and under every green tree*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

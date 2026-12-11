@@ -126,6 +126,17 @@ he reigned twenty-two years, *slept with his fathers, and Nadab his son reigned 
 [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *War between Rehoboam and Jeroboam continually* — 1 Kings 14:30
+
+Told from the south, his reign is one sentence: *There was war between Rehoboam and Jeroboam continually* (14:30),
+*kol-hayyāmîm*, *all the days*. It is the war Shemaiah forbade at 12:24, *they listened to Yahweh's word*, and Kings
+does not reconcile the two. It points back to *how he fought* in his own formula (14:19). Kings repeats the sentence in
+Abijam's reign (15:6) and adds *There was war between Abijam and Jeroboam* (15:7, stored WEB; not yet ingested). The
+verdict on Judah in the same pericope is shaped by the one on him: he *provoked* Yahweh *to anger* (14:9), Judah
+*provoked him to jealousy* (14:22), the pair of verbs of Deuteronomy 32:16, 21; he did evil *above all who were before
+you* (14:9), Judah *above all that their fathers had done* (14:22). See [[Rehoboam's Reign in Judah]]. Source: stored
+WEB Deuteronomy 32:16, 21; 1 Kings 12:24; 14:9, 19, 22, 30; 15:6–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -143,6 +154,7 @@ he reigned twenty-two years, *slept with his fathers, and Nadab his son reigned 
   33–34, [[The Man of God from Judah]]
 - Sends his wife in disguise to Ahijah about his sick son; receives through her the sentence on his house; reigns
   twenty-two years and dies; Nadab succeeds — 1 Kings 14:1–20, [[Ahijah's Word Against Jeroboam]]
+- At war with Rehoboam all his days — 1 Kings 14:30, [[Rehoboam's Reign in Judah]]
 
 ## Appears in
 
@@ -174,6 +186,7 @@ he reigned twenty-two years, *slept with his fathers, and Nadab his son reigned 
   made Israel to sin*.
 - [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
 - [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:30; *war between Rehoboam and Jeroboam continually*.
 
 ## Related people
 
@@ -185,7 +198,8 @@ he reigned twenty-two years, *slept with his fathers, and Nadab his son reigned 
 - [[Sheba (son of Bichri)]] — the earlier Ephraimite who *lifted up his hand against the king* (2 Samuel 20:21)
 - [[Ephraim]] and [[Joseph]] — his tribe; *the house of Joseph* (11:26, 28)
 - [[Rehoboam]] — the son of Solomon from whom the ten tribes turn to him (12:1–20); *their lord … king of Judah*, to whom
-  he fears they will return (12:27)
+  he fears they will return (12:27); at war with him *continually* (14:30)
+- [[Abijam]] — Rehoboam's heir, with whom the war goes on (14:31; 15:7)
 - [[Aaron]] — whose calf's words he repeats (Exodus 32:4; 1 Kings 12:28)
 - [[Man of God (of Jeroboam's time)]] — cries against his altar and heals his hand (13:1–10)
 - [[Josiah (son of Amon)]] — the son of David's house named against his altar (13:2)

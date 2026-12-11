@@ -784,6 +784,17 @@ both, not reconciled with them. See [[The Kingdom Divided]] and
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *All the gold shields which Solomon had made* — 1 Kings 14:21–31
+
+Five years after his death his gold leaves Jerusalem. *Shishak king of Egypt … took away the treasures of Yahweh's
+house, and the treasures of the king's house … including all the gold shields which Solomon had made* (14:25–26): the
+three hundred *shields of beaten gold* he had hung in the House of the Forest of Lebanon (10:17), and the treasuries he
+had filled with David's dedicated things (7:51). His son makes *shields of brass in their place* (14:27). His name
+stands at the head of the reign, *Rehoboam the son of Solomon reigned in Judah*, and the son's mother is one of his
+foreign women, *Naamah the Ammonitess* (14:21; 11:1). See [[Rehoboam's Reign in Judah]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 7:51; 10:16–17; 11:1;
+14:21–27.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -866,6 +877,8 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
   [[Ahijah's Torn Garment]].
 - Dies after forty years' reign *in Jerusalem over all Israel*; *slept with his fathers*, buried in David's city;
   Rehoboam his son reigns in his place — 1 Kings 11:41–43, [[The Death of Solomon]].
+- His gold shields and the treasuries he filled are taken by Shishak in his son's fifth year — 1 Kings 14:25–27,
+  [[Rehoboam's Reign in Judah]]
 
 ## Appears in
 
@@ -1029,6 +1042,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[The Kingdom Divided]] — 1 Kings 12:4–14; *the hard service of your father, and his heavy yoke*; the old men *who
   had stood before Solomon his father*.
 - [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]
+- [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 26; *the gold shields which Solomon had made*.
 
 ## Related people
 
@@ -1074,6 +1088,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[Ahijah the Shilonite]] — the prophet who tears the kingdom from him (11:29–39)
 - [[Shishak]] — the king of Egypt who shelters Jeroboam (11:40)
 - [[Rehoboam]] — his son, who *reigned in his place* (11:43)
+- [[Naamah (mother of Rehoboam)]] — *the Ammonitess*, Rehoboam's mother (14:21, 31)
 
 ## Themes associated
 

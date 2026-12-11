@@ -238,7 +238,8 @@ Adonijah only in the list of David's sons (1 Chronicles 3:2, WLC) and does not n
 - [[The Death of Shimei]] (1 Kings 2:36–46) — Shimei, and *wayyip̄gaʿ-bô wayyāmōṯ* again
 - [[The Death of Solomon]] (1 Kings 11:42) — *forty years*
 - [[The Kingdom Divided]] (1 Kings 12:15) — *a thing brought about from Yahweh*
-- 1 Kings 14:21; 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — the king's mother as *queen*
+- [[Rehoboam's Reign in Judah]] (1 Kings 14:21) — the first king's mother named in Judah's formula
+- 1 Kings 15:13; 19:2; 20:10 *(not yet ingested; stored WEB)* — the king's mother as *queen*
 - 1 Chronicles 3:2; 10:14; 12:23; 2 Chronicles 6:42; 2 Kings 6:31; 18:24; 24:15; Psalm 45:9; 110:1; 132:10; Esther 5:3;
   Mark 6:23 *(not yet ingested; WEB checked)*
 

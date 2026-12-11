@@ -381,7 +381,7 @@ opposite.
   Timothy 2:5–6. See [[The Witness in Heaven]] and
   [[I Have Found a Ransom - Job 33.24, Psalm 49, and Mark 10.45]].
 - **Persons and places not paged.** Barachel and Ram are named only here; neither gets a page. [[Buz]] is
-  given a place page, following [[Uz]], [[Shuah]] and [[Naamah]] — the homelands of the other speakers.
+  given a place page, following [[Uz]], [[Shuah]] and [[Naamah (Zophar's homeland)]] — the homelands of the other speakers.
   Buz the son of Nahor (Genesis 22:21) still has no person page; if one is ever made, `AGENTS.md`'s
   person/place rule applies and both pages take qualifiers.
 - **A misquotation corrected.** [[There Is No Umpire Between Us]] quoted 33:6 as *"I also am formed out

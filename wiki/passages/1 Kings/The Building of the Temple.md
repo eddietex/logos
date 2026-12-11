@@ -198,7 +198,9 @@ for cedar (6:15, twice; 6:20) and nine for gold (6:20, 21, 22, 28, 30, 32, 35) �
 altar, the cherubim, the floor *inside and outside*, the doors, and the carved work. Exodus had overlaid the ark, the table, the frames, and the incense altar *with pure
 gold* (Exodus 25:11, 24; 26:29; 30:3). Kings gives no weight for this gold; Chronicles does, *six hundred talents* for
 the most holy place alone (2 Chronicles 3:8, WEB checked). Shishak will carry off *the treasures of Yahweh's house* in the
-fifth year of Rehoboam (14:25–26). See [[Gold for the Calf and Gold for the Sanctuary]].
+fifth year of Rehoboam (14:25–26, [[Rehoboam's Reign in Judah]]). See
+[[Gold for the Calf and Gold for the Sanctuary]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]].
 
 **Doors (6:31–35).** The inner doors are olive wood with a lintel and posts *a fifth part of the wall* — the WEB's
 reading of an obscure phrase, probably a five-sided frame — and the outer doors cypress with posts *a fourth part*, two
@@ -305,7 +307,8 @@ Stephen will answer with Isaiah, *the Most High doesn't dwell in temples made wi
 - [[Solomon's Palace]] (1 Kings 7:1, 12) — *his own house thirteen years*; the great court *like the inner court of
   Yahweh's house*
 - [[The Ark Brought into the Temple]] (1 Kings 8:2, 6–7) — the month Ethanim; the ark under the cherubim's wings
-- 1 Kings 8:27; 9:2–9; 14:25–26 *(not yet ingested; stored WEB)*
+- [[Rehoboam's Reign in Judah]] (1 Kings 14:25–26) — Shishak takes *the treasures of Yahweh's house*
+- 1 Kings 8:27; 9:2–9 *(not yet ingested; stored WEB)*
 - 2 Chronicles 3:1–14; 1 Chronicles 28:11–12, 19; Ezra 6:4; Psalm 92:12–13; 94:14; Isaiah 40:6–8; Ezekiel 41:15–26;
   43:7; Acts 7:46–49; 13:17–22; Hebrews 9:3–5; Revelation 21:16, 22 *(not yet ingested; WEB checked)*
 

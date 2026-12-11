@@ -1,0 +1,62 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13
+
+## Passages involved
+
+- [[Hiram's Bronze Work]] — **1 Kings 7:51** — *Solomon brought in the things which David his father had dedicated, the
+  silver, the gold, and the vessels, and put them in the treasuries of Yahweh's house.* Stored WEB.
+- [[Rehoboam's Reign in Judah]] — **1 Kings 14:25–26** — Shishak *took away the treasures of Yahweh's house, and the
+  treasures of the king's house. He even took away all of it, including all the gold shields which Solomon had made.*
+  Stored WEB.
+- **1 Kings 15:18** *(not yet ingested; stored WEB)* — Asa *took all the silver and the gold that was left in the
+  treasures of Yahweh's house, and the treasures of the king's house*, and sent it to Ben Hadad.
+- **2 Kings 12:18** *(not yet ingested; WEB checked)* — Jehoash of Judah sent the holy things and *all the gold that
+  was found in the treasures of Yahweh's house, and of the king's house* to Hazael.
+- **2 Kings 14:14** *(not yet ingested; WEB checked)* — Jehoash of Israel *took all the gold and silver, and all the
+  vessels that were found in Yahweh's house and in the treasures of the king's house*.
+- **2 Kings 16:8** *(not yet ingested; WEB checked)* — Ahaz sent *the silver and gold that was found in Yahweh's house,
+  and in the treasures of the king's house* to the king of Assyria.
+- **2 Kings 18:15–16** *(not yet ingested; WEB checked)* — Hezekiah gave *all the silver that was found in Yahweh's
+  house, and in the treasures of the king's house*, and *cut off the gold from the doors of Yahweh's temple*.
+- **2 Kings 24:13** *(not yet ingested; WEB checked)* — Nebuchadnezzar *carried out from there all the treasures of
+  Yahweh's house, and the treasures of the king's house, and cut in pieces all the vessels of gold, which Solomon king
+  of Israel had made in Yahweh's temple, as Yahweh had said.*
+
+## Analysis
+
+In the WLC *ʾôṣərôṯ*, *treasures*, with *the house of Yahweh* and *the house of the king* share a verse at 1 Kings
+14:26; 15:18; 2 Kings 12:18 (WLC 12:19); 14:14; 16:8; 18:15; 24:13; and in Chronicles (2 Chronicles 12:9; 16:2;
+36:18). Before them stands 1 Kings 7:51, *the treasuries of Yahweh's house* alone. In Kings the treasuries are filled
+once, at the dedication, with what David had dedicated (7:51), and after that they are only emptied.
+
+**Taken and given.** The first and the last removals are by force: a king of Egypt five years after Solomon (14:26),
+and a king of Babylon at the end (24:13). Between them, kings of Judah empty the treasuries themselves to buy an
+ally or a withdrawal — Asa to Damascus against Baasha (15:18), Jehoash to Hazael (2 Kings 12:18), Ahaz to Assyria
+(16:8), Hezekiah to Sennacherib (18:15–16) — and once a king of Israel takes them in war (14:14). The removals between
+the first and the last speak of what remained: *the silver and the gold that was left* (15:18), *that was found* (2
+Kings 12:18; 14:14; 16:8; 18:15).
+
+**Solomon's gold, twice.** The first removal names *the gold shields which Solomon had made* (1 Kings 14:26); the last,
+*the vessels of gold, which Solomon king of Israel had made in Yahweh's temple* (2 Kings 24:13). Rehoboam replaces his
+shields with bronze (14:27); after Nebuchadnezzar nothing is replaced, and the bronze too is broken up and carried off,
+*the pillars of brass … and the bronze sea* (2 Kings 25:13, WEB checked).
+
+**As Yahweh had said.** Only the last removal is called a fulfilment, *as Yahweh had said* (24:13). Kings gives
+Shishak no cause at all; Chronicles gives one (2 Chronicles 12:2–8; see
+[[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]).
+
+## Significance
+
+The thread measures the house of David by its treasury. What Solomon gathered — the dedicated things of 7:51, the gold
+of 10:14–22 — goes out in the first reign after him and keeps going out, by plunder and by payment, until the temple
+itself is stripped. See [[Wealth and Possessions]], [[The Dwelling of God]], [[Solomon]], [[Rehoboam]], [[Shishak]],
+and [[Solomon's Gold and Horses]].
+
+Sources: stored WEB 1 Kings 7:51; 10:14–22; 14:25–27; 15:18. WEB 2 Kings 12:18; 14:14; 16:8; 18:15–16; 24:13; 25:13–15
+checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma
+search for *ʾôṣār* (214) with *bayiṯ* (1004), *YHWH* (3068), and *meleḵ* (4428), 2026-12-11; occurrence claims cover
+those files.

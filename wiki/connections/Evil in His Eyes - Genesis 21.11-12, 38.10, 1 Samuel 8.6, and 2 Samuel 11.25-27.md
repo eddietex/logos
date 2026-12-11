@@ -55,6 +55,13 @@ Joab (11:25), through the narrator's *in the eyes of Yahweh* (11:27), to Yahweh'
 your wives before your eyes … in the sight of this sun* (12:11). Unlike Onan's case, the man is told *You will not die*
 (12:13). Source: stored WEB 2 Samuel 12:9–13. Hebrew WLC, 2026-12-09.
 
+### 1 Kings 14:22 now ingested
+
+In [[Rehoboam's Reign in Judah]] the formula is turned on the people: *Judah did that which was evil in Yahweh's sight*
+(14:22). In the WLC *Judah* is the subject of it only here, at 2 Kings 21:16, and in Jeremiah 7:30; 32:30. Chronicles
+gives the same verdict to the king, *He did that which was evil* (2 Chronicles 12:14, WEB checked). Source: stored WEB 1
+Kings 14:22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Significance
 
 The narrator of 2 Samuel 11 withholds comment for twenty-six verses and then gives the verdict in the king's own words,

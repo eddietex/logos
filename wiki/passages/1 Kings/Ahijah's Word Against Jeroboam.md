@@ -176,7 +176,7 @@ Abraham was taken from there (Joshua 24:2–3, 14–15): Israel is to be sent ba
 In the WLC *zārâ*, *scatter*, and *nāhār* share only this verse. See [[The Euphrates]].
 
 The cause named is not the calves but *their Asherah poles* (*ʾăšērêhem*), the first Asherah in Kings; Judah will make
-them too, in the next pericope (14:23, stored WEB). The law had said *you shall cut down their Asherah poles* (Exodus
+them too, in the next pericope (14:23, [[Rehoboam's Reign in Judah]]). The law had said *you shall cut down their Asherah poles* (Exodus
 34:13; Deuteronomy 7:5) and *You shall not plant for yourselves an Asherah of any kind of tree beside Yahweh your
 God's altar* (Deuteronomy 16:21). *He will give Israel up because of the sins of Jeroboam, which he has sinned, and
 with which he has made Israel to sin* (14:16). This is the first of the refrain *who made Israel to sin* (*heḥĕṭîʾ*),
@@ -283,7 +283,9 @@ Egyptian; recalled, not verified, and not used here.
 - [[A Sure House - The Faithful Priest and the House of David]]
 - [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]
 - [[Two Blind Fathers - Genesis 27 and Genesis 48]]
-- 1 Kings 14:23, 29–31; 15:5, 21, 25–30; 16:2–4, 7, 11, 23–25, 30; 21:21–24 *(not yet ingested; stored WEB)*
+- [[Rehoboam's Reign in Judah]] (1 Kings 14:23, 29–31) — Judah's Asherim; the book of the kings of Judah; *war between
+  Rehoboam and Jeroboam continually*
+- 1 Kings 15:5, 21, 25–30; 16:2–4, 7, 11, 23–25, 30; 21:21–24 *(not yet ingested; stored WEB)*
 - 2 Kings 1:2; 8:7–10; 9:10, 36; 17:6, 21–23; 2 Chronicles 7:20; 19:3; Jeremiah 15:3; 16:4; Ezekiel 23:35; Nehemiah
   9:26; Matthew 11:7 *(not yet ingested; WEB checked at bible-api.com)*
 
