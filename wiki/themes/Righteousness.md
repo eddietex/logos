@@ -473,7 +473,7 @@ See [[The Murder of Ishbosheth]]. Source: stored WEB Genesis 6:9; Deuteronomy 25
 
 *David executed justice and righteousness for all his people*, *ʿōśeh mišpāṭ ûṣəḏāqâ* (8:15, WLC). In the files
 checked the pair with *do* first stands in Yahweh's charge to Abraham's household, *to do righteousness and justice*
-(Genesis 18:19), and next comes here; then in the queen of Sheba's words to Solomon (1 Kings 10:9) and in Jeremiah's
+(Genesis 18:19), and next comes here; then in the queen of Sheba's words to Solomon (1 Kings 10:9, [[The Queen of Sheba]]) and in Jeremiah's
 charge to the kings and promise of a righteous Branch (Jeremiah 22:3; 23:5). Samuel says it of David once, between the
 wars and the officers. See [[David's Victories and Officials]] and
 [[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
@@ -522,6 +522,16 @@ pronounces it over the killer. Abner, whom David once called *worthy to die* (1 
 See [[Abiathar Banished and Joab Killed]] and
 [[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]]. Source: stored WEB Genesis
 38:26; 1 Samuel 24:17; 26:16; 1 Kings 2:32. Hebrew WLC, 2026-12-10.
+
+### *To do justice and righteousness* — 1 Kings 10:9
+
+The queen of Sheba completes the thread from Abraham's household (Genesis 18:19) and David's reign (2 Samuel 8:15):
+Yahweh *made you king, to do justice and righteousness* (*laʿăśôṯ mišpāṭ ūṣəḏāqâ*). It is spoken as the purpose of the
+kingship, not as a report of it, and by a foreigner. Psalm 72, headed *for Solomon*, prays the same pair for the king
+(72:1–2). See [[The Queen of Sheba]],
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]], and
+[[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source: stored WEB Genesis 18:19; 2 Samuel
+8:15; 1 Kings 10:9. WEB Psalm 72:1–2 checked at bible-api.com, 2026-12-11.
 
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *One who rules over men righteously*.
@@ -776,6 +786,7 @@ See [[Abiathar Banished and Joab Killed]] and
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:1, 15; the hiphil of *ṣādaq*, and *ṣedeq* for the honest weight.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:7–11; *the righteous acts of Yahweh*, recited as the history of deliverance.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; *two men more righteous and better than he*.
+- [[The Queen of Sheba]] — 1 Kings 10:9; *he made you king, to do justice and righteousness*.
 
 ## Related themes
 

@@ -464,7 +464,8 @@ in the book is somewhere.
 - Deuteronomy 7:1; Joshua 3:10 — the seven nations of Canaan, all of them in 10:15–18.
 - Deuteronomy 32:8 — the bounds of the peoples set *"according to the number of the children of
   Israel"*, and the Septuagint's *"sons of God"*.
-- [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:28); 1 Kings 10:11; Job 28:16 — Ophir, Joktan's son and the Bible's gold country; and Job 28:19,
+- [[The Queen of Sheba]] (1 Kings 10:1–13) — the queen of Sheba; see [[Sheba (land)]]
+- [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:28); [[The Queen of Sheba]] (1 Kings 10:11); Job 28:16 — Ophir, Joktan's son and the Bible's gold country; and Job 28:19,
   the *"topaz of Ethiopia"* — [[Cush]], Ham's son — in the same catalogue
   ([[Where Shall Wisdom Be Found]]).
 - 1 Chronicles 1:5–23 — the Table repeated almost verbatim, with the Nimrod narrative kept (1:10) and

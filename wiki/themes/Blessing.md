@@ -767,6 +767,15 @@ three blessings run king to people (8:14), king to people (8:55), and people to 
 [[Solomon Blesses the Assembly]] and [[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]].
 Source: stored WEB 2 Samuel 14:22; 1 Kings 8:14–15, 54–66. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Happy are your men … Blessed is Yahweh your God* — 1 Kings 10:8–9
+
+Two words in two verses. *ʾAšrê*, *Happy*, the beatitude of the Psalter's first verse, is said of Solomon's men and
+servants *who stand continually before you, who hear your wisdom* (10:8). *Bārûḵ*, *Blessed*, is said of God: *Blessed is
+Yahweh your God, who delighted in you* (10:9). As with Melchizedek, Jethro, and Hiram (Genesis 14:20; Exodus 18:10; 1
+Kings 5:7), the outsider blesses Israel's God for what he has done for Israel's leader. See [[The Queen of Sheba]] and
+[[Blessed Be God Who Delivered - Melchizedek and Jethro]]. Source: stored WEB Genesis 14:20; Exodus 18:10; 1 Kings 5:7;
+10:8–9. WEB Psalm 1:1 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1115,6 +1124,7 @@ Source: stored WEB 2 Samuel 14:22; 1 Kings 8:14–15, 54–66. Hebrew WLC (OpenS
 - [[The Ark Brought into the Temple]] — 1 Kings 8:14–15; the king blesses the standing assembly; *Blessed is Yahweh, the God of Israel*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:55–66; the king blesses the assembly with a loud voice, and the people
   bless the king.
+- [[The Queen of Sheba]] — 1 Kings 10:8–9; *Happy are your men*; *Blessed is Yahweh your God*.
 
 ## Related themes
 

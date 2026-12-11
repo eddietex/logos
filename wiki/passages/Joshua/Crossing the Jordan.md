@@ -82,6 +82,7 @@ under [[The Nations]]; the Hittites also have the existing collective page above
 - [[The Eastern Tribes Pledge to Cross]] — Joshua 1:10–18, preparations and the three-day notice.
 - [[The Crossing of the Sea]] — Exodus 14:1–31, the earlier passage on dry ground.
 - [[The March from Sinai]] — Numbers 10:11–36, the ark going ahead.
+- [[No More Spirit in Them - Joshua 2.11, 5.1, and 1 Kings 10.5]] — *there was no more spirit in them*, said again of the queen of Sheba (1 Kings 10:5).
 
 
 ## Notes

@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Solomon's Cities, Forced Labor, and Fleet]] — **1 Kings 9:26–28** — *King Solomon made a fleet of ships in Ezion
   Geber … They came to Ophir, and fetched from there gold, four hundred and twenty talents* (stored WEB)
-- **1 Kings 10:11, 22** *(not yet ingested; stored WEB)* — *The fleet of Hiram that brought gold from Ophir*; *a fleet of
+- [[The Queen of Sheba]] — **1 Kings 10:11**; **10:22** *(not yet ingested; stored WEB)* — *The fleet of Hiram that brought gold from Ophir*; *a fleet of
   Tarshish … Once every three years*
 - **1 Kings 22:48–49** *(not yet ingested; stored WEB)* — *Jehoshaphat made ships of Tarshish to go to Ophir for gold,
   but they didn't go; for the ships wrecked at Ezion Geber. Then Ahaziah the son of Ahab said to Jehoshaphat, "Let my

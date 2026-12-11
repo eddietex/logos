@@ -1022,6 +1022,20 @@ the Spirit of God*. See [[Hiram's Bronze Work]], [[Hiram (bronze worker)]], and
 [[Wisdom, Understanding, and Knowledge - The Builder's Gifts in Proverbs, Exodus, and Kings]]. Source: stored WEB
 Exodus 31:3; 35:31; Proverbs 2:6; 1 Kings 3:9–12; 7:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Not even half was told me* — 1 Kings 10:1–13
+
+The general case of 4:34 — *people of all nations came to hear the wisdom of Solomon* — is told once. The queen of Sheba
+comes *to test him with hard questions*, *ḥîḏôṯ*, the riddles that Proverbs 1:6 sets among *the words of the wise*
+(10:1); *Solomon answered all her questions. There was not anything hidden from the king which he didn't tell her*
+(10:3). Kings quotes none of them. What she *saw* is *all the wisdom of Solomon* together with *the house that he had
+built, the food of his table, the sitting of his servants* (10:4–5): wisdom shown in an ordered court as well as in
+answers. Her verdict, *Your wisdom and prosperity exceed the fame which I heard* (10:7), and her blessing of those *who
+stand continually before you, who hear your wisdom* (10:8), make hearing the wise king the thing to be envied — Proverbs'
+Wisdom says the same of herself, *Blessed is the man who hears me* (8:34). Jesus' *someone greater than Solomon is here*
+(Matthew 12:42) builds on this visit. See [[The Queen of Sheba]] and
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]. Source: stored WEB 1 Kings 4:34; 10:1–13; Proverbs
+1:6; 8:34. WEB Matthew 12:42 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1314,6 +1328,7 @@ Exodus 31:3; 35:31; Proverbs 2:6; 1 Kings 3:9–12; 7:14. Hebrew WLC (OpenScript
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:7, 12; *a wise son*; *Yahweh gave Solomon wisdom, as he promised him*.
 - [[Hiram's Bronze Work]] — 1 Kings 7:14; *filled with wisdom and understanding and skill, to work all works in
   brass*.
+- [[The Queen of Sheba]] — 1 Kings 10:1–13; *she came to test him with hard questions*; *not even half was told me*.
 
 ## Related themes
 

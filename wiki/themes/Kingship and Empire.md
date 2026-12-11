@@ -1399,6 +1399,16 @@ with the law's *he shall not multiply horses to himself* (Deuteronomy 17:16). A 
 9:16) and another rejects a gift of cities (Hiram, 9:12–13). The narrator records, and does not judge. See
 [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus 1:11; Deuteronomy 17:16; 1 Kings 9:10–28.
 
+### *He made you king* — 1 Kings 10:9
+
+A foreign ruler states what Israel's king is for: *Blessed is Yahweh your God, who delighted in you, to set you on the
+throne of Israel. Because Yahweh loved Israel forever, therefore he made you king, to do justice and righteousness.* The
+king is set by Yahweh, for Israel's sake, for justice. Chronicles' version makes the throne Yahweh's own, *to set you on
+his throne, to be king for Yahweh your God* (2 Chronicles 9:8). The visit stands at the height of the reign, between the
+gold of Ophir (9:28) and the gold, horses, and wives (10:14–11:8). See [[The Queen of Sheba]] and
+[[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]. Source: stored WEB 1 Kings 9:28; 10:9,
+14–29; 11:1–8. WEB 2 Chronicles 9:8 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1729,6 +1739,7 @@ with the law's *he shall not multiply horses to himself* (Deuteronomy 17:16). A 
 - [[Solomon's Palace]] — 1 Kings 7:1–12; the king's own house, thirteen years; the throne hall *where he was to judge*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–7; the throne *forever*, with its *if*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–19; the levy's works; storage, chariot, and horse cities; *all the land of his dominion*.
+- [[The Queen of Sheba]] — 1 Kings 10:9; *to set you on the throne of Israel … he made you king*.
 
 ## Related themes
 

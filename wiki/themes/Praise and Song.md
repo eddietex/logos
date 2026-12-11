@@ -307,6 +307,15 @@ sons of the dance*. See [[Solomon's Wisdom]], [[Ethan (the Ezrahite)]], [[Heman 
 [[Love Better Than Wine]]. Source: stored WEB 1 Kings 4:31–32; Song of Solomon 1:1. 1 Chronicles 15:17–19 checked at
 bible-api.com (`translation=web`), 2026-12-10. Psalm headings WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Harps also and stringed instruments for the singers* — 1 Kings 10:12
+
+Of the almug wood from Ophir *the king made … pillars for Yahweh's house, and for the king's house, harps also and
+stringed instruments for the singers* (*kinnōrôṯ ūnəḇālîm laššārîm*). The pair is the prophets' at Gibeah (1 Samuel
+10:5) and the procession's before the ark (2 Samuel 6:5), and Chronicles' for the Levites' music (1 Chronicles 15:16).
+Kings names *the singers* without saying who they were. See [[The Queen of Sheba]] and
+[[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]]. Source: stored WEB 1 Samuel 10:5; 2 Samuel 6:5;
+1 Kings 10:12. WEB 1 Chronicles 15:16 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
@@ -353,6 +362,7 @@ bible-api.com (`translation=web`), 2026-12-10. Psalm headings WLC (OpenScripture
 - [[The Two Silver Trumpets]] — Numbers 10:10; the trumpets that later join the temple song.
 - [[The Song of Deborah]] — Judges 5:1–31; a victory song after the prose account.
 - [[Solomon's Wisdom]] — 1 Kings 4:32; *his songs numbered one thousand five*; Ethan and Heman, the psalmists.
+- [[The Queen of Sheba]] — 1 Kings 10:12; *harps also and stringed instruments for the singers*.
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

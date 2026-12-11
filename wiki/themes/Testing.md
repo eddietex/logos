@@ -241,6 +241,18 @@ Israel (Genesis 22:1; Exodus 16:4; Deuteronomy 8:2) and of Israel testing God (E
 (WLC). Here it means only *try out*, and it is the reason a young man goes to the fight without armor. See
 [[David Comes to the Camp]]. Source: stored WEB 1 Samuel 17:12–40; Hebrew WLC (OpenScriptures morphhb).
 
+### *She came to test him with hard questions* — 1 Kings 10:1
+
+*Lənassōṯô bəḥîḏôṯ*, *to test him with riddles*. The verb is the one used when God tests Abraham (Genesis 22:1) and Israel
+(Exodus 16:4; Deuteronomy 8:2), and when Israel tests Yahweh (Exodus 17:2, 7); here a foreign queen tests a king, and the
+test is of skill, not of faithfulness. He passes: *There was not anything hidden from the king which he didn't tell her*
+(10:3). The Preacher uses the same verb of his own trial, *All this I have proved in wisdom* (*nissîṯî*, Ecclesiastes
+7:23). Chronicles uses it again of Hezekiah and the Babylonian envoys, *God left him, to try him, that he might know all
+that was in his heart* (2 Chronicles 32:31) — the same *all that was in* the heart that the queen spoke out (10:2). See
+[[The Queen of Sheba]]. Source: stored WEB Genesis 22:1; Exodus 16:4; 17:2, 7; Deuteronomy 8:2; 1 Kings 10:1–3;
+Ecclesiastes 7:23. WEB 2 Chronicles 32:31 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+lemma *nāsâ* (5254), 2026-12-11.
+
 ## Key passages
 - [[David Comes to the Camp]] — 1 Samuel 17:39; *I have not tested them*.
 - [[Gideon's Three Hundred]] — Judges 7:4; *I will test them*, with *ṣārap*, the refiner's verb.
@@ -358,6 +370,7 @@ Israel (Genesis 22:1; Exodus 16:4; Deuteronomy 8:2) and of Israel testing God (E
 - [[The People Refuse the Land]] — Numbers 14:22; *they have tempted me these ten times*
 - [[Do Not Follow Other Gods]] — Deuteronomy 12:29–13:18; 13:3; Yahweh tests Israel's love through a fulfilled sign.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:8; seven days of waiting with a scattering army.
+- [[The Queen of Sheba]] — 1 Kings 10:1; *to test him with hard questions*.
 
 ## Related themes
 

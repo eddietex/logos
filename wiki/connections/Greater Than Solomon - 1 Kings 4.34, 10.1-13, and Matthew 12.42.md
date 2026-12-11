@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Solomon's Wisdom]] — **1 Kings 4:34** — *People of all nations came to hear the wisdom of Solomon, sent by all kings
   of the earth, who had heard of his wisdom.* Stored WEB; *lišmōaʿ ʾēṯ ḥoḵmaṯ šəlōmōh* (WLC 5:14).
-- **1 Kings 10:1–13** *(not yet ingested; stored WEB)* — *When the queen of Sheba heard of the fame of Solomon
+- [[The Queen of Sheba]] — **1 Kings 10:1–13** — *When the queen of Sheba heard of the fame of Solomon
   concerning Yahweh's name, she came to test him with hard questions* (10:1); *the queen of Sheba had seen all the
   wisdom of Solomon* (10:4).
 - **1 Kings 10:24** *(not yet ingested; stored WEB)* — *All the earth sought the presence of Solomon, to hear his
@@ -37,6 +37,13 @@ own; the wiki records it as stated and does not extend it.
 the earth* did. Matthew's *the ends of the earth* and Kings' *all kings of the earth* measure the same reach. And the
 root of the verb runs back to Gibeon: Solomon asked for *lēḇ šōmēaʿ*, *a hearing heart* (1 Kings 3:9), and the gift ends
 with the nations coming *to hear*.
+
+**What the visit itself adds.** Read whole, 10:1–13 is about hearing. She *heard* the report (10:1, 6), *didn't believe
+the words until I came and my eyes had seen it* (10:7), and calls Solomon's servants happy because they *hear your
+wisdom* (10:8). Jesus' saying turns on the same verb: she came *to hear the wisdom of Solomon*, and *this generation*,
+which has the greater one in front of it, does not listen. Kings never quotes what she heard; Matthew's *the ends of the
+earth* measures only how far she came for it. See [[Queen of Sheba (of Solomon's time)]] and [[Sheba (land)]]. Source:
+stored WEB 1 Kings 10:1–13.
 
 ## Significance
 

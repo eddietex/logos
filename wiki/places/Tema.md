@@ -46,6 +46,7 @@ spent about ten years of his reign in the sixth century BC, leaving Belshazzar a
 - [[Teman]] — the Edomite town, a different place with a confusingly similar name.
 - [[Uz]] — Job's homeland, east of Israel and in the same general region of desert-edge peoples.
 - [[Edom]] — on the incense road north of Tema.
+- [[Sheba (land)]] — the other end of the caravan road in Job 6:19, *The companies of Sheba waited for them*
 
 ## Events here
 

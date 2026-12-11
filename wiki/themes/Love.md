@@ -795,6 +795,15 @@ is the one foreigner. The love is given as the reason for the embassy to David's
 Whether *love* is here the language of alliance or of friendship the text does not say. See [[Solomon's Treaty with Hiram]] and
 [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Because Yahweh loved Israel forever* — 1 Kings 10:9
+
+The queen of Sheba gives Solomon's kingship Deuteronomy's reason: *Because Yahweh loved Israel forever* (*bəʾahăḇaṯ YHWH
+ʾeṯ-yiśrāʾēl ləʿōlām*), as Moses had said *because Yahweh loves you* (*mēʾahăḇaṯ YHWH*, Deuteronomy 7:8). Yahweh
+*delighted* in Solomon, and loved Israel; the king is given for the people's sake. The next *ʾahăḇâ* in Kings is
+Solomon's own: *Solomon joined to these in love* (11:2), the foreign women. In the WLC the noun and Yahweh's name share a
+verse in Kings only at 10:9 and 11:2. See [[The Queen of Sheba]]. Source: stored WEB Deuteronomy 7:8; 1 Kings 10:9;
+11:2. Hebrew WLC (OpenScriptures morphhb), lemma *ʾahăḇâ* (160), 2026-12-11.
+
 ## Key passages
 - [[David Mourns for Absalom]] — 2 Samuel 19:6; *you love those who hate you, and hate those who love you*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:17; *Is this your kindness to your friend?*
@@ -981,6 +990,7 @@ Whether *love* is here the language of alliance or of friendship the text does n
 - [[The Birth of Obed]] — Ruth 4:15; *your daughter-in-law, who loves you* — the only *ʾāhaḇ* in Ruth.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6; *Solomon loved Yahweh*; *great loving kindness*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1; *Hiram had always loved David*.
+- [[The Queen of Sheba]] — 1 Kings 10:9; *Because Yahweh loved Israel forever, therefore he made you king*.
 
 ## Related themes
 

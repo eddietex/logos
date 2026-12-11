@@ -19,7 +19,7 @@ tags: [connection]
 
 **A possible reversal.** If Paul has the verse in mind, then what Numbers says Moses alone had, Paul says all believers will have, and until then even Paul sees *in a riddle*. That would make the Christian present more like the prophets of verse 6 than like Moses. The wiki notes this as a reading. Paul does not cite Numbers, and *αἴνιγμα* is not rare enough to prove a link.
 
-**Riddles are not an insult.** Hebrew *ḥîdâ* is what Samson poses at Judges 14, what the queen of Sheba brings at 1 Kings 10:1, and what the wise study at Proverbs 1:6 (WLC). Numbers 12 does not say riddles are bad, only that Moses did not need them.
+**Riddles are not an insult.** Hebrew *ḥîdâ* is what Samson poses at Judges 14, what the queen of Sheba brings at 1 Kings 10:1 ([[The Queen of Sheba]]), and what the wise study at Proverbs 1:6 (WLC). Numbers 12 does not say riddles are bad, only that Moses did not need them.
 
 ## Significance
 

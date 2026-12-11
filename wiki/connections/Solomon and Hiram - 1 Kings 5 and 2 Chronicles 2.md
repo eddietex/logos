@@ -46,7 +46,7 @@ between equals; Chronicles makes Solomon the initiator, gives the temple's purpo
 show bread … burnt offerings morning and evening, on the Sabbaths, on the new moons*, 2:4), and adds a theology of the
 house that Kings saves for the dedication (1 Kings 8:27). Chronicles' Huram also confesses more: Yahweh *made heaven and
 earth* (2:12), and *Because Yahweh loves his people, he has made you king over them* (2:11) — close to the queen of
-Sheba's *Because Yahweh loved Israel forever, therefore he made you king* (1 Kings 10:9).
+Sheba's *Because Yahweh loved Israel forever, therefore he made you king* (1 Kings 10:9, [[The Queen of Sheba]]).
 
 **David's preparation.** 1 Chronicles 22:2–4 has David already gather foreign stonecutters and *cedar trees without
 number, for the Sidonians and the people of Tyre brought cedar trees in abundance to David*. Kings has no such

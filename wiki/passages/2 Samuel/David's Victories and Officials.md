@@ -182,8 +182,8 @@ garrisons Edom in consecutive paragraphs. The narrator cites none of these words
 **Justice and righteousness (8:15).** *Wayəhî dāwiḏ ʿōśeh mišpāṭ ûṣəḏāqâ ləḵol-ʿammô* (WLC). In the files checked the pair
 *mišpāṭ* and *ṣəḏāqâ* in one verse comes first in Yahweh's reason for choosing Abraham, *to do righteousness and
 justice* (Genesis 18:19), then in Moses' blessing of Gad (Deuteronomy 33:21), here and in the Chronicles parallel, and
-in the queen of Sheba's words to Solomon, *he made you king, to do justice and righteousness* (1 Kings 10:9; 2 Chronicles
-9:8). Jeremiah sets it as the duty of the kings of Judah (22:3, 15) and the work of *a righteous Branch* raised to David
+in the queen of Sheba's words to Solomon, *he made you king, to do justice and righteousness* ([[The Queen of Sheba]], 1 Kings
+10:9; 2 Chronicles 9:8). Jeremiah sets it as the duty of the kings of Judah (22:3, 15) and the work of *a righteous Branch* raised to David
 (23:5; 33:15). This is the only verse in Samuel that says David did it, and it comes between the wars and the list of
 officials. *For all his people*: the next chapters will test it. See
 [[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]] and [[Righteousness]].

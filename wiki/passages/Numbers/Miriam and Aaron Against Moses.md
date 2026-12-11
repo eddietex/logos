@@ -200,7 +200,7 @@ all my house*, could mean the household he manages or the tabernacle (the same w
 is *face to face* (Exodus 33:11; Deuteronomy 34:10). *Ûmarʾeh* follows, which WEB gives as *even plainly*. The noun is *appearance*, a different lemma from verse 6's *marʾâ* by the tags, though close in sound, and it is
 Leviticus 13's word for how a sore looks. Miriam's skin will shortly be something to look at. Rahlfs has *ἐν εἴδει*.
 
-**Riddles.** *Ḥîdôt* (8, WLC) is Samson's word in Judges 14, the queen of Sheba's in 1 Kings 10:1, and the word of Psalm 78:2 and Proverbs 1:6. See [[The Purpose of the Proverbs]] and
+**Riddles.** *Ḥîdôt* (8, WLC) is Samson's word in Judges 14, the queen of Sheba's in 1 Kings 10:1 ([[The Queen of Sheba]]), and the word of Psalm 78:2 and Proverbs 1:6. See [[The Purpose of the Proverbs]] and
 [[Not in Riddles - Numbers 12.8 and 1 Corinthians 13.12]].
 
 **Yahweh's form.** *Ûtəmunat yhwh yabbîṭ* (8, WLC) is the boldest clause. *Təmûnâ* is the word of Exodus 20:4 and Deuteronomy 4:12, 15, *you saw no form*. *Yabbîṭ* is the verb of Exodus 3:6, where Moses was afraid to look at God, and

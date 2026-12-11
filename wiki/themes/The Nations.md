@@ -892,6 +892,18 @@ and supplies sailors (9:12–14, 27); Egypt an in-law who conquers a city and gi
 Perizzites, Hivites, and Jebusites *a levy of bondservants* (9:20–21); Edom the land where the shipyard stands (9:26);
 Ophir a source of gold (9:28). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:10–28.
 
+### The queen of Sheba — 1 Kings 10:1–13
+
+Solomon had prayed for *the foreigner … who comes out of a far country for your name's sake* (8:41–42); two chapters
+later one comes, having *heard of the fame of Solomon concerning Yahweh's name* (10:1). She comes from Sheba, a people
+filed among Cush's and Joktan's and Abraham's descendants (Genesis 10:7, 28; 25:3), with the goods of the incense road.
+She does not pray toward the house; she tests the king, sees, and blesses *Yahweh your God* (10:9), and goes home
+(10:13). The clause used of her wonder, *there was no more spirit in her* (10:5), is the one used of the kings of Canaan
+in terror at the Jordan (Joshua 5:1). Psalm 72 and Isaiah 60 make Sheba's gifts a picture of the nations coming. See
+[[The Queen of Sheba]], [[No More Spirit in Them - Joshua 2.11, 5.1, and 1 Kings 10.5]], and
+[[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source: stored WEB Genesis 10:7, 28; 25:3;
+Joshua 5:1; 1 Kings 8:41–42; 10:1–13. WEB Psalm 72:10, 15; Isaiah 60:6 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1269,6 +1281,7 @@ Ophir a source of gold (9:28). See [[Solomon's Cities, Forced Labor, and Fleet]]
   God. There is no one else*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; a byword *among all peoples*; the passers-by who ask why.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28; Tyre, Egypt, the remaining peoples, Edom, Ophir.
+- [[The Queen of Sheba]] — 1 Kings 10:1–13; a foreign queen hears, comes, and blesses Yahweh.
 
 ## Related themes
 

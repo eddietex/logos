@@ -3888,6 +3888,14 @@ version does (2 Chronicles 7:13–15). See [[Yahweh Appears to Solomon Again]],
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Deuteronomy
 29:24–28; 1 Kings 6:11–13; 8:27–29; 9:1–9. 2 Chronicles 7:13–15 checked at bible-api.com, 2026-12-11.
 
+**Blessed by a foreign queen (1 Kings 10:1–13).** He does not act or speak in the queen of Sheba's visit. He is named in
+what she heard — *the fame of Solomon concerning Yahweh's name* (10:1) — in the house she saw (10:5, 12), and in her
+blessing: *Blessed is Yahweh your God, who delighted in you, to set you on the throne of Israel. Because Yahweh loved
+Israel forever, therefore he made you king, to do justice and righteousness* (10:9). She calls him *your God*.
+*Delighted* (*ḥāp̄ēṣ*) and *loved* (*ʾahăḇâ*) are hers, and so is the reading of Solomon's kingship as an act of
+Yahweh's love for Israel, in the terms of Deuteronomy 7:8. See [[The Queen of Sheba]] and
+[[Blessed Be God Who Delivered - Melchizedek and Jethro]]. Source: stored WEB Deuteronomy 7:8; 1 Kings 10:1–13.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -4321,6 +4329,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - Appears to Solomon the second time and answers the prayer: *I have heard*; *my eyes and my heart shall be there
   perpetually*; the throne promised with its *if*; the land and the house threatened — 1 Kings 9:1–9,
   [[Yahweh Appears to Solomon Again]].
+- Blessed by the queen of Sheba: *who delighted in you … Because Yahweh loved Israel forever, therefore he made you
+  king* — 1 Kings 10:9, [[The Queen of Sheba]].
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
@@ -5210,6 +5220,7 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   incline Israel's hearts; *Yahweh himself is God. There is no one else*; does not speak.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9; appears *the second time*; *I have heard your prayer*; *my eyes
   and my heart shall be there perpetually*; *I will cast this house … out of my sight*.
+- [[The Queen of Sheba]] — 1 Kings 10:1–13; named in the report, the house, and the queen's blessing; does not act.
 
 ## Related people
 

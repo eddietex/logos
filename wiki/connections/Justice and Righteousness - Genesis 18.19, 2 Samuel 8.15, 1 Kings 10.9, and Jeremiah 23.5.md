@@ -11,7 +11,7 @@ tags: [connection]
 - [[Moses Blesses the Tribes]] — Deuteronomy 33:21; Gad *executed the righteousness of Yahweh, his ordinances with
   Israel*.
 - [[David's Victories and Officials]] — 2 Samuel 8:15; *David executed justice and righteousness for all his people*.
-- 1 Kings 10:9; 2 Chronicles 9:8 *(not yet ingested)* — the queen of Sheba to Solomon (WEB checked).
+- [[The Queen of Sheba]] — 1 Kings 10:9; 2 Chronicles 9:8 *(Chronicles not yet ingested)* — the queen of Sheba to Solomon (WEB checked).
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:28; *the wisdom of God was in him, to do justice* (*laʿăśôṯ mišpāṭ*, without *ṣədāqâ*).
 - Jeremiah 22:3, 15; 23:5; 33:15 *(not yet ingested)* — the charge to Judah's kings and the righteous Branch (WEB checked
   for 22:3 and 23:5).

@@ -34866,3 +34866,78 @@ Chronicles 8:17; 26:2; *mas* with *ʿāḇaḏ* (4522, 5647) only Genesis 49:15;
 (`translation=web`), 2026-12-11, not stored: 2 Kings 14:22; 15:29; 16:6; 1 Chronicles 29:4; 2 Chronicles 2:17–18;
 8:1–18; 9:10, 21; 20:35–37; 26:2; Psalm 45:9; Isaiah 9:1; 33:21; Ezekiel 47:19; Amos 1:9; Micah 1:14.
 `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 10.1-13 — The Queen of Sheba
+
+Unattended run (`/ingest auto`). *When the queen of Sheba heard of the fame of Solomon concerning Yahweh's name, she came
+to test him with hard questions* (10:1), with *a very great caravan, with camels that bore spices, very much gold, and
+precious stones*; *Solomon answered all her questions* (10:2–3). She sees *all the wisdom of Solomon*, his house, table,
+servants, cup bearers, and *his ascent … to Yahweh's house*, and *there was no more spirit in her* (10:4–5). *Not even
+half was told me!* (10:7); *Happy are your men … Blessed is Yahweh your God, who delighted in you … Because Yahweh loved
+Israel forever, therefore he made you king, to do justice and righteousness* (10:8–9). She gives a hundred and twenty
+talents of gold and spices never matched (10:10); Hiram's fleet brings almug wood from Ophir for pillars, harps, and
+stringed instruments (10:11–12); Solomon gives her *all her desire*, and she goes home (10:13). New passage
+[[The Queen of Sheba]]; new person [[Queen of Sheba (of Solomon's time)]]; new place [[Sheba (land)]]; new connections
+[[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]] (parallel),
+[[No More Spirit in Them - Joshua 2.11, 5.1, and 1 Kings 10.5]] (verbal-parallel), and
+[[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]] (allusion). Revised: book [[1 Kings]] (box
+checked; overview paragraph; the existing *queen of Sheba (10:1–13)* mention linked; key themes, people, places);
+people [[Solomon]] (new section, timeline, Appears in, Related people, Love line), [[Hiram (king of Tyre)]] (new
+paragraph, timeline, Appears in, Related people), [[God]] (paragraph, timeline, Appears in), [[Rahab]] (Appears in), and
+[[Sheba (son of Bichri)]] (land linked); places [[Ophir]] (new section, Appears in, Related places, Events here),
+[[Jerusalem]] (Appears in, Events here), [[Tema]] and [[Havilah]] (Related places); themes [[Wisdom]], [[Testing]],
+[[The Nations]], [[Seeing and Being Seen]], [[Blessing]], [[Love]], [[Righteousness]], [[Kingship and Empire]],
+[[Wealth and Possessions]], and [[Praise and Song]] (each a section and a key-passage line); connections
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]] (passage linked; new paragraph),
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]] (passage linked; *concerning
+Yahweh's name* noted), [[Blessed Be God Who Delivered - Melchizedek and Jethro]] (new section, the fourth instance),
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]],
+[[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]],
+[[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]], [[Not in Riddles - Numbers 12.8 and 1 Corinthians 13.12]], and
+[[Abraham's Other Sons in Isaiah 60]] (*not yet ingested* markers replaced with links, or a passage line added);
+cross-references in passages [[Solomon's Treaty with Hiram]], [[Solomon's Prayer of Dedication]],
+[[Solomon's Cities, Forced Labor, and Fleet]], [[The Table of Nations]], [[Miriam and Aaron Against Moses]],
+[[David's Victories and Officials]], [[Rahab and the Spies]], and [[Crossing the Jordan]] (*not yet ingested*
+references to 10:1–13 replaced with links, or the new connection added). Indexes: [[books/index|Books]] (1 Kings
+22 / 50), people rows (N–Z new; Solomon, Rahab in N–Z; Hiram and God in F–M), places (one new, Ophir and Jerusalem
+revised), ten theme rows, connections (three new — I–N twice, O–S — and eight revised across A–C, D–H, I–N, O–S), and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 598 passages, 527 people, 679 places, 88 themes, 1229
+connections).
+
+Judgment calls: boundary 10:1–13 as planned — 10:1 opens with the queen hearing, 10:13 closes with her return, 10:14
+turns to the yearly gold; the almug notice (10:11–12) is kept inside the frame, as Chronicles keeps it. Title as planned;
+no other book has a passage by that title (2 Chronicles 9 would take the `(Book)` qualifier if it is given the same
+one). The person page is [[Queen of Sheba (of Solomon's time)]], following the unnamed-titled-figure rule used for
+[[Pharaoh (of Solomon's time)]] and the kings of Joshua's time; *the queen of the south* recorded as an alias. The place
+is [[Sheba (land)]], qualified because [[Sheba (son of Bichri)]] already has a page and Genesis files three
+genealogical Shebas (no pages made for them); the Simeonite *Sheba* of Joshua 19:2, which the WEB treats as an
+alternate name of Beersheba, is distinguished in text and not given a page. No pages for the queen's servants,
+Solomon's cup bearers, or the singers. Three connections created rather than folding the material into existing pages:
+the Chronicles parallel (as for 9:10–28), the Joshua clause (a verbal link, recorded without claiming intent), and Psalm
+72 (two word pairs and a heading; the Isaiah 60 and Matthew 2 material stays on [[Abraham's Other Sons in Isaiah 60]]).
+
+Flagged, recorded, and left open: against Chronicles — *concerning Yahweh's name* (Kings only); *ʿōlāṯô*, also *his
+burnt offering*, against *ʿălîyāṯô*, *his upper room* (10:5; 9:4), both *his ascent* in the WEB; *the throne of Israel*
+against *his throne, to be king for Yahweh your God* (10:9; 9:8); *never again* against the WEB's *never before*, where
+Chronicles' Hebrew has no time word (10:10; 9:9); almug against algum, *pillars* (*mišʿāḏ*) against *terraces*, *to
+this day* against *before in the land of Judah* (10:11–12; 9:10–11); *of his royal bounty* against *that which she had
+brought to the king* (10:13; 9:12); and the almug's source, Ophir (10:11; 2 Chronicles 9:10) against *algum trees out of
+Lebanon* (2 Chronicles 2:8). Left open: where Sheba was; what almug wood was; what *mišʿāḏ* means; whether the matching
+hundred and twenty talents (9:14; 10:10) are meant to match. Reported, not checked: the Greek's *your wives* for *your
+men* (10:8); Saba in southwest Arabia and the Ethiopian tradition; red sandalwood for almug; *mišʿāḏ* as support or
+railing; almug/algum as a transposition.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *šəḇāʾ* (7614) in twenty-three verses (Genesis
+10:7, 28; 25:3; 1 Chronicles 1:9, 22, 32; 1 Kings 10:1, 4, 10, 13; 2 Chronicles 9:1, 3, 9, 12; Job 1:15; 6:19; Psalm
+72:10, 15; Isaiah 60:6; Jeremiah 6:20; Ezekiel 27:22, 23; 38:13), with *zāhāḇ* (2091) in seven of them; *malkâ* (4436)
+outside Esther only 1 Kings 10, 2 Chronicles 9, and Song of Solomon 6:8–9; *ḥîḏâ* (2420) in seventeen verses; *nāsâ*
+(5254) in thirty-four; *hāyâ* + *ʿôḏ* + *rûaḥ* (1961, 5750, 7307) only 1 Kings 10:5; 2 Chronicles 9:4; Joshua 5:1;
+Zechariah 13:2; *ʾahăḇâ* with Yahweh's name in Kings only 10:9 and 11:2; *bāraḵ* with *ḥāp̄ēṣ* only 1 Kings 10:9; 2
+Chronicles 9:8; Isaiah 66:3; *ʾašrê* with *ʿeḇeḏ* only 1 Kings 10:8; 2 Chronicles 9:7; *ḥēp̄eṣ* (2656) in 1 Kings only
+5:22–24 (WLC), 9:11, and 10:13; *ʾalmuggîm* (484) only 1 Kings 10:11–12; *ʾalgûmmîm* (418) only 2 Chronicles 2:7 (WLC);
+9:10–11; *mišʿāḏ* (4552) only 1 Kings 10:12; *ʿōlâ* (5930) at 1 Kings 10:5 against *ʿălîyâ* (5944) at 2 Chronicles 9:4;
+*kəyaḏ hammeleḵ* at Esther 1:7; 2:18; *ləšēm YHWH* absent from 2 Chronicles 9:1; 1 Kings 10:1–13 and 2 Chronicles
+9:1–12 compared word by word. WEB checked at bible-api.com (`translation=web`), 2026-12-11, not stored: Psalm 1:1;
+72:1–4, 10–20; 1 Chronicles 15:16; 29:23; 2 Chronicles 2:8; 6:32; 9:1–12; 32:31; 2 Kings 20:13; Esther 1:7; 2:18;
+Isaiah 60:3–6; Jeremiah 6:20; Ezekiel 27:22–23; 38:13; Zechariah 13:2; Matthew 2:1–2, 11; 12:42; Luke 11:31.
+`scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

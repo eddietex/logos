@@ -1116,6 +1116,17 @@ talents of gold* in one year (10:10, 14). Deuteronomy's king *shall not greatly 
 (17:17); Kings counts without applying the law. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Deuteronomy 17:17; 1 Kings 9:14, 28;
 10:10, 14. WEB 2 Chronicles 8:18 checked at bible-api.com, 2026-12-11.
 
+### *One hundred twenty talents of gold* — 1 Kings 10:2, 10–13
+
+The queen of Sheba comes *with camels that bore spices, very much gold, and precious stones* (10:2), and gives *one
+hundred twenty talents of gold, and a very great quantity of spices, and precious stones. Never again was there such an
+abundance of spices* (10:10) — the same hundred and twenty talents Hiram sent (9:14). Hiram's fleet brings almug wood and
+more precious stones from Ophir (10:11–12). Solomon gives her *all her desire*, and more *of his royal bounty*, *kəyaḏ
+hammeleḵ*, the idiom of Ahasuerus' feasts (Esther 1:7; 2:18). Psalm 72 asks that *the gold of Sheba* be given to the king
+(72:15). The count resumes at 10:14, *six hundred sixty-six talents of gold* in a year. See [[The Queen of Sheba]] and
+[[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source: stored WEB 1 Kings 9:14; 10:2, 10–14.
+WEB Esther 1:7; 2:18; Psalm 72:15 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1475,6 +1486,8 @@ talents of gold* in one year (10:10, 14). Deuteronomy's king *shall not greatly 
 - [[Hiram's Bronze Work]] — 1 Kings 7:47–51; the bronze unweighed; the vessels of pure gold; David's dedicated silver
   and gold in the treasuries.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:14, 28; a hundred and twenty talents from Hiram; four hundred and twenty from Ophir.
+- [[The Queen of Sheba]] — 1 Kings 10:2, 10–13; gold, spices, and precious stones; the same hundred and twenty talents
+  as Hiram's.
 
 ## Related themes
 

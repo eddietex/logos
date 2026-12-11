@@ -37,6 +37,16 @@ arriving in Ophir; 9:28 has them arrive, without describing the place. See
 [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:28. WEB 2 Chronicles 8:18 checked at
 bible-api.com, 2026-12-11.
 
+### *Almug trees and precious stones* — 1 Kings 10:11–12
+
+*The fleet of Hiram that brought gold from Ophir, also brought in from Ophir great quantities of almug trees and precious
+stones* (10:11). Ophir is now a source of wood as well as gold. *ʾAlmuggîm* stands in the WLC only here; Chronicles has
+*algum*, also from Ophir (2 Chronicles 9:10), but elsewhere has Solomon ask for *algum trees out of Lebanon* (2
+Chronicles 2:8), flagged on [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]. The notice sits
+inside the queen of Sheba's visit, so that Sheba's gold and Ophir's arrive in the same unit; Genesis had named the two
+together in Joktan's line (10:28–29). See [[The Queen of Sheba]] and [[Sheba (land)]]. Source: stored WEB Genesis
+10:28–29; 1 Kings 10:10–12. WEB 2 Chronicles 2:8; 9:10 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:29, Ophir son of Joktan, followed by Havilah and Jobab.
@@ -53,6 +63,7 @@ bible-api.com, 2026-12-11.
   Ophir at 28:16 — denies under oath what 22:24 assumed, that Job's wealth was his god.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:28; the fleet comes to Ophir and fetches four hundred and twenty talents.
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
+- [[The Queen of Sheba]] — 1 Kings 10:11; almug trees and precious stones from Ophir.
 
 ## Related places
 
@@ -60,7 +71,10 @@ bible-api.com, 2026-12-11.
 - [[Cush]] — whose *"topaz"* is named three verses after Ophir's gold in Job 28:19, the far south
   beside the far east.
 - [[Uz]] — Job's land, whose name is also a genealogical entry in Genesis 10 and 36.
+- [[Sheba (land)]] — named beside Ophir in Joktan's line (Genesis 10:28–29); its queen's gold and Ophir's arrive in the
+  same unit (1 Kings 10:10–11).
 
 ## Events here
 
 - Solomon's and Hiram's servants come to it and fetch gold — 1 Kings 9:28, [[Solomon's Cities, Forced Labor, and Fleet]]; the place itself is not described.
+- Hiram's fleet brings almug trees and precious stones from it — 1 Kings 10:11, [[The Queen of Sheba]].

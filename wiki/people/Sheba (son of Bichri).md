@@ -11,7 +11,7 @@ tags: [person]
 7652) is named in eight verses, all in 2 Samuel 20, and always with his father's name, *Sheba the son of Bichri*
 (20:1, 2, 6, 7, 10, 13, 21, 22); *Bichri* (*biḵrî*, lemma 1075) is named nowhere else in the files checked. The page
 is qualified by the patronymic because the name *Sheba* belongs also to a land and to several men of the Genesis tables
-(Genesis 10:7, 28; 25:3), the land of the queen of Sheba (1 Kings 10), and a Gadite (1 Chronicles 5:13), none of them
+(Genesis 10:7, 28; 25:3), the land of the queen of Sheba (1 Kings 10; [[Sheba (land)]]), and a Gadite (1 Chronicles 5:13), none of them
 yet given a page.
 
 ### *We have no portion in David* — 2 Samuel 20:1–22

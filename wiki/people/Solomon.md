@@ -646,6 +646,25 @@ and twenty talents from Ophir (9:26–28). Chronicles tells it with the cities g
 [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]. Source: stored WEB 1 Kings 5:13; 9:10–28. WEB
 2 Chronicles 8:1–18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Not even half was told me* — 1 Kings 10:1–13
+
+The queen of Sheba *heard of the fame of Solomon concerning Yahweh's name* and *came to test him with hard questions*
+(10:1). *Solomon answered all her questions. There was not anything hidden from the king which he didn't tell her*
+(10:3); none of the questions or answers is given. She sees his wisdom with his house, his table, his servants, his cup
+bearers, and *his ascent* (or *his burnt offerings*) at Yahweh's house, and *there was no more spirit in her* (10:4–5).
+Her verdict is the outside measure of the gift of Gibeon: *not even half was told me! Your wisdom and prosperity exceed
+the fame which I heard* (10:7) — *wisdom* and *good*, the wisdom asked for and the riches not asked for (3:12–13). She
+blesses *Yahweh your God, who delighted in you, to set you on the throne of Israel*, and gives his kingship a reason and
+a purpose: *Because Yahweh loved Israel forever, therefore he made you king, to do justice and righteousness* (10:9).
+*Yahweh loved him* was said at his birth (2 Samuel 12:24); here the love is for Israel, and the king is its instrument.
+She gives a hundred and twenty talents of gold; he gives her *all her desire, whatever she asked*, besides his royal
+bounty (10:10, 13). The next *ʾahăḇâ* in Kings is his own, for foreign women (11:2). Jesus will cite her: *someone
+greater than Solomon is here* (Matthew 12:42). See [[The Queen of Sheba]],
+[[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]], and
+[[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source: stored WEB 2 Samuel 12:24; 1 Kings
+3:12–13; 10:1–13; 11:2. WEB 2 Chronicles 9:1–12; Psalm 72; Matthew 12:42 checked at bible-api.com, 2026-12-11. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -714,6 +733,9 @@ and twenty talents from Ophir (9:26–28). Chronicles tells it with the cities g
   Hazor, Megiddo, and Gezer; makes the remaining peoples *a levy of bondservants*; moves Pharaoh's daughter; offers three
   times a year; builds a fleet at Ezion Geber that brings gold from Ophir — 1 Kings 9:10–28,
   [[Solomon's Cities, Forced Labor, and Fleet]].
+- Tested by the queen of Sheba with riddles, answers all her questions; she blesses Yahweh who made him king *to do
+  justice and righteousness*, and gives gold and spices; he gives her all her desire — 1 Kings 10:1–13,
+  [[The Queen of Sheba]].
 
 ## Appears in
 
@@ -852,6 +874,9 @@ and twenty talents from Ophir (9:26–28). Chronicles tells it with the cities g
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28; the cities, the levy, the building, the offerings, and the fleet.
 - [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
+- [[The Queen of Sheba]] — 1 Kings 10:1–13; tested with riddles; *not even half was told me*; *he made you king, to do justice and righteousness*.
+- [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]
+- [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]
 
 ## Related people
 
@@ -886,11 +911,13 @@ and twenty talents from Ophir (9:26–28). Chronicles tells it with the cities g
 - [[Adoram (over the forced labor)]] — *Adoniram*, over the levy (1 Kings 4:6; 5:14)
 - [[The Sidonians]] and [[The Gebalites]] — the foreign woodcutters and stonecutters of the temple (1 Kings 5:6, 18)
 - [[Hiram (bronze worker)]] — the craftsman from Tyre who casts the temple's bronze for him (1 Kings 7:13–45)
+- [[Queen of Sheba (of Solomon's time)]] — who tests him with riddles and blesses Yahweh for him (1 Kings 10:1–13)
 
 ## Themes associated
 
 - [[Wisdom]] — asked for, given, and made his reputation
-- [[Love]] — *Yahweh loved him* (2 Samuel 12:24), the only time Yahweh is the subject of the verb in Samuel
+- [[Love]] — *Yahweh loved him* (2 Samuel 12:24), the only time Yahweh is the subject of the verb in Samuel; *Because
+  Yahweh loved Israel forever, therefore he made you king* (1 Kings 10:9)
 - [[Kingship and Empire]] — wisdom as the king's competence: a heart *"to judge your people"*; the
   royal display of his carriage and crown (Song 3:6–11)
 - [[Marriage]] — *"the day of his weddings"* (Song 3:11)

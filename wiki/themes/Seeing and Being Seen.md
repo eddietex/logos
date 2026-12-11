@@ -606,6 +606,14 @@ as David's was done *in secret* (12:12). The priests' sons *might not be seen to
 sight: *When Ahithophel saw that his counsel was not followed* (17:23). See [[The Counsel of Ahithophel and Hushai]]. Source: stored WEB 2 Samuel 12:12;
 16:22; 17:17–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Until I came and my eyes had seen it* — 1 Kings 10:4–7
+
+The queen *heard* first and *saw* second: *When the queen of Sheba had seen all the wisdom of Solomon* (10:4). Her
+speech sets the two against each other: *It was a true report that I heard … However I didn't believe the words until I
+came and my eyes had seen it. Behold, not even half was told me!* (10:6–7). The report was true, and seeing still
+surpassed it. Job's last words have the same order, *I had heard of you by the hearing of the ear, but now my eye sees
+you* (Job 42:5). See [[The Queen of Sheba]]. Source: stored WEB 1 Kings 10:4–7; Job 42:5.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
   them*; *Ahithophel saw*.
@@ -979,6 +987,7 @@ sight: *When Ahithophel saw that his counsel was not followed* (17:23). See [[Th
 - [[The Song of Deborah]] — Judges 5:28; Sisera's mother at the window.
 - [[The Announcement of Samson's Birth]] — Judges 13:20–23; *we have seen God*, and *he wouldn't have shown us*.
 - [[Samson's Riddle]] — Judges 14:1–3, 7; *saw a woman*; *she is right in my eyes*.
+- [[The Queen of Sheba]] — 1 Kings 10:4–7; *until I came and my eyes had seen it*.
 
 ## Related themes
 

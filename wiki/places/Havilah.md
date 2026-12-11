@@ -84,6 +84,7 @@ but the trade route is the same one.** See [[Abraham's Other Sons in Isaiah 60]]
 - [[Eden]] — the region whose second river runs through Havilah at 2:11
 - [[Cush]] — Havilah's "father" at 10:7; the land the next river of Eden runs through (2:13)
 - [[The Negev]] — the dry country the corridor runs below
+- [[Sheba (land)]] — named beside Havilah twice in Genesis 10 (10:7, 28–29)
 
 ## Events here
 

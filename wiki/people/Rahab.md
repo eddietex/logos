@@ -47,6 +47,7 @@ women who let anyone out through a window, and both turn the king's men away wit
 - [[The Prostitute and the City Gate - Rahab at Jericho and Samson at Gaza]] — Joshua 2:1–7 beside Judges 16:1–3.
 - [[The Generations of Perez]] — Ruth 4:20–21; not named there, but Matthew 1:5 makes her the wife of Salmon in this line.
 - [[Let Down Through the Window - Rahab and Michal]] — Joshua 2:15 beside 1 Samuel 19:12; the same sentence of letting down through the window.
+- [[No More Spirit in Them - Joshua 2.11, 5.1, and 1 Kings 10.5]] — Joshua 2:11 beside Joshua 5:1 and 1 Kings 10:5; *there wasn't any more spirit in any man*.
 
 ## Related people
 - [[Joshua (son of Nun)]]

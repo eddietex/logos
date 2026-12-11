@@ -216,8 +216,8 @@ difference recorded, not resolved (4:30–31). *He spoke three thousand proverbs
 five*, of trees *from the cedar that is in Lebanon even to the hyssop that grows out of the wall* — the two plants
 otherwise named together only in the rites of cleansing — and of *animals, birds, creeping things, and fish*, the four
 classes of Genesis 1:26 (4:32–33). *People of all nations came to hear the wisdom of Solomon* (4:34): the king who asked
-for *a hearing heart* (3:9) is heard by the kings of the earth, the general case of which the queen of Sheba (10:1–13)
-will be the instance. No proverb is quoted. See
+for *a hearing heart* (3:9) is heard by the kings of the earth, the general case of which the queen of Sheba
+([[The Queen of Sheba]], 10:1–13) will be the instance. No proverb is quoted. See
 [[Breadth of Heart - 1 Kings 4.29, Proverbs 21.4, Psalm 101.5, and Isaiah 60.5]],
 [[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]],
 [[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]],
@@ -382,6 +382,25 @@ flagged. Pharaoh's daughter moves to her house; the king offers *three times per
 [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]] and
 [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]].
 
+[[The Queen of Sheba]] (10:1–13) is the general case of 4:34 told once. [[Queen of Sheba (of Solomon's time)]], unnamed,
+*heard of the fame of Solomon concerning Yahweh's name* — a phrase Chronicles omits, and an answer to the prayer for *the
+foreigner … who comes out of a far country for your name's sake* (8:41–42) — and *came to test him with hard questions*,
+*ḥîḏôṯ*, riddles (10:1). She comes with camels, spices, gold, and stones; *Solomon answered all her questions*, and no
+question is quoted (10:2–3). She sees *all the wisdom of Solomon*, the house, the table, the servants, and *his ascent*
+— or *his burnt offerings* — *by which he went up to Yahweh's house*, and *there was no more spirit in her* (10:4–5), the
+clause of the kings of Canaan at the Jordan (Joshua 5:1), here of wonder rather than terror. *Not even half was told
+me!* (10:7). *Happy are your men … Blessed is Yahweh your God, who delighted in you … Because Yahweh loved Israel
+forever, therefore he made you king, to do justice and righteousness* (10:8–9): a foreigner gives the reason and the
+purpose of Solomon's kingship. She gives a hundred and twenty talents of gold, the sum Hiram sent (9:14; 10:10). A notice
+of Hiram's fleet bringing almug wood from Ophir for pillars, harps, and stringed instruments interrupts (10:11–12), and Solomon gives
+her *all her desire* — *ḥēp̄eṣ*, the treaty word of 5:8–10 — and she goes home (10:13). Chronicles keeps the visit with
+small differences, the throne becoming *his throne* — Yahweh's — and almug becoming algum (flagged). Psalm 72, headed
+*for Solomon*, asks for the king *justice* and *righteousness* and *the gold of Sheba*. See
+[[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]],
+[[No More Spirit in Them - Joshua 2.11, 5.1, and 1 Kings 10.5]],
+[[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]], and
+[[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -422,7 +441,7 @@ merge, or reorder them freely.
 - [x] [[Solomon Blesses the Assembly]] — 1 Kings 8:54–66
 - [x] [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9
 - [x] [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28
-- [ ] The Queen of Sheba — 1 Kings 10:1–13
+- [x] [[The Queen of Sheba]] — 1 Kings 10:1–13
 - [ ] Solomon's Gold and Horses — 1 Kings 10:14–29
 - [ ] Solomon's Wives Turn His Heart — 1 Kings 11:1–13
 - [ ] Solomon's Adversaries — 1 Kings 11:14–25
@@ -594,6 +613,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Kingship and Empire]] and [[Wealth and Possessions]] — storage, chariot, and horse cities; Ophir gold (9:15–19, 28)
 - [[Brotherhood]] — Hiram's *my brother* (9:13)
 - [[Sacrifice and Offering]] and [[Festivals and First Fruits]] — *three times per year* (9:25)
+- [[Wisdom]] and [[Testing]] — *she came to test him with hard questions*; *all the wisdom of Solomon* (10:1, 4)
+- [[The Nations]] and [[Blessing]] — a foreign queen: *Blessed is Yahweh your God* (10:9)
+- [[Love]], [[Righteousness]], and [[Kingship and Empire]] — *Because Yahweh loved Israel forever, therefore he made you
+  king, to do justice and righteousness* (10:9)
+- [[Seeing and Being Seen]] — *until I came and my eyes had seen it* (10:7)
+- [[Wealth and Possessions]] — gold, spices, precious stones; almug wood (10:2, 10–12)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -690,6 +715,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[The Amorites]], [[The Hittites]], [[The Perizzites]], [[The Hivites]], and [[The Jebusites]] — *a levy of
   bondservants* (9:20–21)
 - [[Solomon]] — builds with the levy, offers three times a year, builds the fleet (9:10–28)
+- [[Queen of Sheba (of Solomon's time)]] — tests Solomon with riddles, blesses Yahweh, gives gold and spices, and returns
+  home (10:1–13)
+- [[Solomon]] — answers all her questions; gives her *all her desire* (10:3, 13)
+- [[Hiram (king of Tyre)]] — *the fleet of Hiram* brings almug wood from Ophir (10:11)
+- [[God]] — blessed by the queen: *who delighted in you … Yahweh loved Israel forever* (10:9)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -741,3 +771,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Beth Horon]], [[Baalath]], and [[Tamar (city)]] — built by Solomon (9:17–18)
 - [[Ezion Geber]], [[Elath]], [[The Red Sea]], and [[Edom]] — the shipyard (9:26)
 - [[Ophir]] — four hundred and twenty talents (9:28)
+- [[Sheba (land)]] — the queen's *own land* (10:1, 6, 13)
+- [[Jerusalem]] — *She came to Jerusalem* (10:2)
+- [[Ophir]] — the almug trees and precious stones (10:11)

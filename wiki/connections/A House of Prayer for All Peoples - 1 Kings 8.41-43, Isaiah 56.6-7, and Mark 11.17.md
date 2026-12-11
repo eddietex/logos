@@ -10,7 +10,7 @@ tags: [connection]
 - [[Solomon's Prayer of Dedication]] — **1 Kings 8:41–43**: *Moreover concerning the foreigner, who is not of your
   people Israel … hear in heaven … and do according to all that the foreigner calls to you for; that all the peoples
   of the earth may know your name, to fear you, as do your people Israel* (stored WEB)
-- **1 Kings 10:1–9** *(not yet ingested; stored WEB)* — *When the queen of Sheba heard of the fame of Solomon
+- [[The Queen of Sheba]] — **1 Kings 10:1–9** — *When the queen of Sheba heard of the fame of Solomon
   concerning Yahweh's name, she came*
 - **1 Kings 11:1, 8** *(not yet ingested; stored WEB)* — *king Solomon loved many foreign women*; *all his foreign
   wives, who burned incense and sacrificed to their gods*
@@ -36,7 +36,9 @@ is no one else* (8:60).
 **Who comes.** Kings' next story of a foreigner who hears and comes from far off is the queen of Sheba, who *heard of
 the fame of Solomon concerning Yahweh's name* (10:1) and blesses Yahweh (10:9). Naaman the Aramean comes for healing
 and leaves confessing, *there is no God in all the earth, but in Israel*, and asks for earth to take home to worship
-on (2 Kings 5:15–17). Neither prays toward the house.
+on (2 Kings 5:15–17). Neither prays toward the house. The queen's *concerning Yahweh's name*
+(*ləšēm YHWH*) is Kings' own phrase and is not in Chronicles' account (2 Chronicles 9:1); it is the nearest Kings comes
+to saying she came *for your name's sake*. See [[The Queen of Sheba]].
 
 **The same noun, the other way.** *Noḵrî* returns in Kings three chapters later: *king Solomon loved many foreign
 women* (*nāšîm noḵriyyôṯ*, 11:1), and *so he did for all his foreign wives, who burned incense and sacrificed to their

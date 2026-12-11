@@ -89,6 +89,15 @@ knowledge of the sea, with the servants of Solomon*, and they bring gold from Op
 [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]. Source: stored WEB 1 Kings 5:1–12; 9:10–14,
 26–28. WEB 2 Chronicles 8:2, 18; Amos 1:9 checked at bible-api.com (`translation=web`), 2026-12-11.
 
+**The fleet of Hiram (1 Kings 10:11–12).** In the middle of the queen of Sheba's visit the narrator turns to *the fleet
+of Hiram* (*ʾŏnî ḥîrām*) *that brought gold from Ophir*, and that *also brought in from Ophir great quantities of almug
+trees and precious stones*, made into pillars, harps, and stringed instruments. The ships of 9:26–27 were Solomon's, crewed by Hiram's
+sailors; here they are Hiram's. Chronicles has *the servants of Huram and the servants of Solomon* (2 Chronicles 9:10).
+The queen gives the same hundred and twenty talents of gold that Hiram sent (9:14; 10:10), and like him she blesses
+Yahweh for Solomon (5:7; 10:9). See [[The Queen of Sheba]] and
+[[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]. Source: stored WEB 1 Kings 5:7; 9:14,
+26–27; 10:9–12. WEB 2 Chronicles 9:10 checked at bible-api.com (`translation=web`), 2026-12-11.
+
 ## Timeline / key events
 - Sends messengers, cedar, and craftsmen to David; they build David a house — 2 Samuel 5:11, [[David Takes Jerusalem]].
 - Sends to Solomon at his accession; blesses Yahweh for *a wise son*; cedar and cypress for wheat and oil; a treaty —
@@ -96,12 +105,14 @@ knowledge of the sea, with the servants of Solomon*, and they bring gold from Op
 - Rejects the twenty cities in Galilee, *the land of Cabul*; sends a hundred and twenty talents of gold — 1 Kings
   9:10–14, [[Solomon's Cities, Forced Labor, and Fleet]].
 - Sends his sailors with Solomon's fleet from Ezion Geber to Ophir — 1 Kings 9:26–28, [[Solomon's Cities, Forced Labor, and Fleet]].
+- His fleet brings almug wood and precious stones from Ophir — 1 Kings 10:11–12, [[The Queen of Sheba]].
 
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; cedar, carpenters, and masons; David's house built.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; the embassy, the blessing, the timber for food, the treaty.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:11–14, 27; the cities of Cabul, *my brother*; the gold; the sailors.
 - [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]
+- [[The Queen of Sheba]] — 1 Kings 10:11; *the fleet of Hiram*, with almug wood and precious stones from Ophir.
 
 ## Related people
 - [[David]] — whom he *had always loved* (1 Kings 5:1); his men build David's house
@@ -110,6 +121,8 @@ knowledge of the sea, with the servants of Solomon*, and they bring gold from Op
 - [[The Gebalites]] — the third crew beside his builders (5:18)
 - [[Hiram (bronze worker)]] — the craftsman of Tyre who shares his name (1 Kings 7:13–14); in Chronicles, sent by him
   (2 Chronicles 2:13)
+- [[Queen of Sheba (of Solomon's time)]] — the other foreign ruler who blesses Yahweh for Solomon, and gives the same
+  hundred and twenty talents (1 Kings 10:9–10)
 
 ## Themes associated
 - [[Kingship and Empire]] — a foreign king's recognition of David's kingdom

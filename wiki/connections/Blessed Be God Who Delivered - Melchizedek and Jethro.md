@@ -75,3 +75,14 @@ not a deliverance but a succession — the gift is *a wise son*. The queen of Sh
 Yahweh your God, who delighted in you*, 10:9, stored WEB). See [[Solomon's Treaty with Hiram]] and
 [[Hiram (king of Tyre)]]. Source: stored WEB Exodus 18:9–10; 1 Kings 5:7; 10:9. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
+
+### A queen of Sheba blesses Yahweh — 1 Kings 10:9
+
+The fourth instance is a queen. *Blessed is Yahweh your God, who delighted in you, to set you on the throne of Israel.
+Because Yahweh loved Israel forever, therefore he made you king, to do justice and righteousness* (1 Kings 10:9). The
+shape is Hiram's (5:7): an outsider blesses Israel's God for what he has done for Israel's king. Two things are new. She
+names the God as *your God*, as Rahab had (*Yahweh your God, he is God in heaven above*, Joshua 2:11), and she gives the
+reason as Yahweh's love for Israel and the purpose as justice. Like Hiram she gives gold after blessing — the same
+hundred and twenty talents (9:14; 10:10) — where Melchizedek received a tenth and Jethro brought a sacrifice. See
+[[The Queen of Sheba]] and [[Queen of Sheba (of Solomon's time)]]. Source: stored WEB Joshua 2:11; 1 Kings 5:7; 9:14;
+10:9–10.
