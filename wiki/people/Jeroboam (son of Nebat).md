@@ -92,6 +92,19 @@ Abihu. Source: stored WEB Exodus 6:23; 32:4; Numbers 16:3; Judges 8:17; 9:45; 1 
 14:1, 16, 20. WEB 2 Kings 23:15 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### *Didn't return from his evil way* — 1 Kings 13:1–10, 33–34
+
+While *Jeroboam was standing by the altar to burn incense*, a man of God from Judah cried against it: *a son will be
+born to David's house, Josiah by name* (13:1–2) — the house Jeroboam had feared the kingdom would *return* to (12:26).
+The king *put out his hand from the altar, saying, "Seize him!"* and it *dried up, so that he could not draw it back*,
+while the altar split as the sign (13:4–5). He asked the prophet, *intercede for the favor of Yahweh your God* — *your
+God* — and his hand was restored (13:6). He offered his house, refreshment, and a reward, and was refused (13:7–9). None
+of it turned him: *After this thing Jeroboam didn't return from his evil way, but again made priests of the high places
+from among all the people. Whoever wanted to, he consecrated him* (13:33). *This thing became sin to the house of
+Jeroboam, even to cut it off, and to destroy it from off the surface of the earth* (13:34). See
+[[The Man of God from Judah]] and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB 1 Kings
+12:26; 13:1–34.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -105,6 +118,8 @@ morphhb), 2026-12-11.
 - Builds Shechem and Penuel — 1 Kings 12:25
 - Makes two calves of gold and sets them at Bethel and Dan; makes high places and non-Levite priests; ordains a feast in
   the eighth month and goes up to the altar at Bethel to burn incense — 1 Kings 12:26–33, [[Jeroboam's Golden Calves]]
+-  At the altar in Bethel his hand withers and is restored; he does not turn, and makes more priests — 1 Kings 13:1–10,
+  33–34, [[The Man of God from Judah]]
 
 ## Appears in
 
@@ -128,6 +143,10 @@ morphhb), 2026-12-11.
 - [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]
 - [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]]
 - [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]]
+-  [[The Man of God from Judah]] — 1 Kings 13:1–10, 33–34; *Seize him!*; *intercede for the favor of Yahweh your God*;
+  *didn't return from his evil way*.
+- [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]
+- [[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]]
 
 ## Related people
 
@@ -141,6 +160,8 @@ morphhb), 2026-12-11.
 - [[Rehoboam]] — the son of Solomon from whom the ten tribes turn to him (12:1–20); *their lord … king of Judah*, to whom
   he fears they will return (12:27)
 - [[Aaron]] — whose calf's words he repeats (Exodus 32:4; 1 Kings 12:28)
+- [[Man of God (of Jeroboam's time)]] — cries against his altar and heals his hand (13:1–10)
+- [[Josiah (son of Amon)]] — the son of David's house named against his altar (13:2)
 
 ## Themes associated
 

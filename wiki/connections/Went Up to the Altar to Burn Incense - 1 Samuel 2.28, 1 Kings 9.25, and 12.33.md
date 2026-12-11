@@ -14,7 +14,8 @@ tags: [connection]
   was before Yahweh*
 - [[Jeroboam's Golden Calves]] — **1 Kings 12:32–33** — *he went up to the altar … and went up to the altar, to burn
   incense*
-- **1 Kings 13:1** *(not yet ingested; stored WEB)* — *Jeroboam was standing by the altar to burn incense*
+- [[The Man of God from Judah]] — **1 Kings 13:1–5** — *Jeroboam was standing by the altar to burn incense*; the
+  altar split and the king's hand withered
 - **2 Kings 16:12–13** *(not yet ingested; WEB checked)* — Ahaz at his new altar from Damascus
 
 ## Analysis
@@ -34,7 +35,8 @@ this himself or through the priests the text does not say.
 up to the altar, to burn incense* (12:33). The form *wayyaʿal* is the same for *went up* and *offered up*; the WEB has
 the first, the morphology of the WLC the second. Either way the king does the priest's acts at an altar he made, with
 priests he made. 13:1 opens with him *standing by the altar to burn incense*, and the man of God out of Judah cries
-against the altar.
+against the altar; the hand the king stretches out from it withers, and the altar splits (13:4–5; see
+[[The Man of God from Judah]]).
 
 **Later kings.** Ahaz *came near to the altar, and offered on it* at the altar copied from Damascus (2 Kings 16:12–13),
 and Chronicles tells of Uzziah struck with leprosy when he entered the temple *to burn incense on the altar of incense*

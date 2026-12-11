@@ -1765,6 +1765,17 @@ Ahijah sets David, *who kept my commandments and my statutes* (11:34), against S
 statutes and my ordinances, as David his father did* (11:33), and puts the same terms to Jeroboam: *to keep my statutes
 and my commandments, as David my servant did* (11:38). See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:33–38.
 
+### *Disobedient to Yahweh's mouth* — 1 Kings 13:9, 21–22
+
+The man of God's commission carries its own law: *You shall eat no bread, drink no water, and don't return by the way
+that you came* (13:9). He keeps it before the king and before the old prophet, and breaks it on the strength of a
+claimed angel's word (13:18–19). The sentence uses the charge laid against Moses and Aaron at Meribah, *mārâ pî YHWH*,
+*rebel against Yahweh's mouth*: *Because you have been disobedient to Yahweh's mouth, and have not kept the commandment
+which Yahweh your God commanded you … your body will not come to the tomb of your fathers* (13:21–22; Numbers 20:24).
+Being deceived does not lift it. See [[The Man of God from Judah]] and
+[[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]]. Source: stored WEB 1 Kings
+13:1–34.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2160,6 +2171,8 @@ and my commandments, as David my servant did* (11:38). See [[Ahijah's Torn Garme
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:2, 10–11; the law against the marriages quoted; *he didn't keep that
   which Yahweh commanded*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33–38; *who kept my commandments and my statutes*; *if you will listen to all that I command you*.
+-  [[The Man of God from Judah]] — 1 Kings 13:9, 21–22; *Because you have been disobedient to Yahweh's mouth, and have
+  not kept the commandment*.
 
 ## Related themes
 

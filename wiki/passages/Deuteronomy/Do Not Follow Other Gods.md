@@ -126,6 +126,8 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
   from bible-api.com); loyalty above family, without Deuteronomy's death sentence.
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 17:2–7; the same inquiry, *"if it is true, and the thing certain"*, now with two or three witnesses.
 - [[A Prophet Like Moses]] — Deuteronomy 18:9–22; the nations' arts forbidden, the prophet promised, and the second test of a prophet (20–22).
+- [[The Man of God from Judah]] — 1 Kings 13:18–22; a prophet who lies in an angel's name, and the hearer tested. See
+  [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]].
 
 ## Notes
 

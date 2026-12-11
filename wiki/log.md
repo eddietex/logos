@@ -35527,3 +35527,73 @@ in 12:28–33. WEB from the stored books; 2 Kings 10:28–29; 16:12–13; 17:16,
 13:8–9; 1 Kings 15:30, 34; 16:2, 19, 26; 21:22; 22:52; 2 Kings 3:3; 10:31; 13:2, 6, 11; 14:24; 15:9, 18 checked at
 bible-api.com (`translation=web`), 2026-12-11 (2 Kings 15:24, 28 rate-limited, WLC only). `scripts/link-check.sh`
 clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 13.1-34 — The Man of God from Judah
+
+Unattended run (`/ingest auto`). Created [[The Man of God from Judah]] (1 Kings 13:1–34): a man of God out of Judah
+cries *Altar! Altar!* against Jeroboam's altar at Bethel and names *Josiah* as the son of David's house who will defile
+it; the altar splits as the sign; the king's hand withers and is restored at the prophet's intercession; the prophet
+refuses the king's table; an old prophet of Bethel brings him back with a lie in an angel's name; at the table the true
+word comes through the liar; a lion kills him and stands by the body; the old prophet buries him in his own grave and
+asks to lie beside him; and *Jeroboam didn't return from his evil way*. New people: [[Man of God (of Jeroboam's time)]],
+[[Old Prophet (of Bethel)]], [[Josiah (son of Amon)]]. New place: [[Samaria]]. New connections:
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]],
+[[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]],
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]], and
+[[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]]. Revised: [[1 Kings]] (box checked, overview paragraph, key
+themes, people, places); people [[Jeroboam (son of Nebat)]] (new section, timeline, appears in, related people),
+[[Man of God (of Eli's time)]] (forward reference linked, related people), [[David]], [[Judah]]; place [[Bethel]] (new
+section; *not yet ingested* reference replaced with a link; appears in, related places, events); themes
+[[Prophecy and Vision]], [[Law and Obedience]], [[Deception]], [[Signs and Wonders]], [[Hospitality]], [[Prayer]],
+[[Judgment]], [[Burial and the Grave]], [[Mourning and Lament]], [[Priesthood]], [[Sin]] (new section and key passage
+each); connections [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]] (13:34 linked, new paragraph),
+[[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]],
+[[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]],
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]],
+[[Filling the Hand - Aaron's Sons, the Levites at the Calf, and Micah's Priests]] (new sections),
+[[Bethel from Jacob's Pillar to Jeroboam's Calf]] (reference linked); passages [[Jeroboam's Golden Calves]] and
+[[A Man of God Against the House of Eli]] (*not yet ingested* references replaced with links), and [[The Golden Calf]],
+[[The Death of Aaron]], [[Micah's Idol and Levite]], [[Do Not Follow Other Gods]] (cross-reference added). Indexes:
+[[books/index|Books]] (1 Kings 30 / 50); people (Man of God and Josiah new in F–M, Old Prophet new in N–Z; Jeroboam, Man
+of God of Eli's time, David, Judah revised); places (Samaria new, Bethel revised); eleven theme rows; connections
+(Josiah by Name, A Lion by the Way, A Man of Judah at Bethel new in I–N, Rebelled Against Yahweh's Mouth new in O–S; six
+rows revised); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 606 passages, 542 people, 682 places, 88
+themes, 1252 connections).
+
+Judgment calls: boundary 13:1–34 as planned; 13:33–34 kept here rather than with chapter 14, because *after this thing*
+points back to the story and *didn't return* is its key word, and 14:1 opens a new scene. Title as planned, the text's
+own phrase; 2 Chronicles does not tell the story, so no collision. Page names: `Man of God (of Jeroboam's time)` follows
+`Man of God (of Eli's time)` under the unnamed-titled-figure rule; `Old Prophet (of Bethel)` is qualified by the place
+the text ties him to (13:11; *the prophet who came out of Samaria*, 2 Kings 23:18), since *old prophet* is a description
+rather than a recurring title; `Josiah (son of Amon)` because Zechariah 6:10 names a *Josiah the son of Zephaniah*
+(patronymic from 2 Kings 21:24, as `Jeroboam (son of Nebat)` was qualified ahead of Jeroboam II); `Samaria` bare. Judah
+linked through the existing [[Judah]] page, as [[The Kingdom Divided]] did; no separate kingdom page. The old prophet's
+sons are not given a page. Four new connections rather than longer paragraphs; the *Alas, my brother* / Jeremiah 22:18
+pair, the bread-and-water fast of Deuteronomy 9:9, and the *return from his evil way* phrase went into the passage and
+theme pages instead. [[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]] is marked thematic: Amos does not cite 1
+Kings 13.
+
+Flagged, recorded, and left open: *the cities of Samaria* (13:32) named before Omri founds and names Samaria (16:24);
+Josiah named generations before his birth in the text as it stands. Reported, not adopted: Josiah's name as a later
+specification; the reasons for the ban on bread, water, and the road; the old prophet's motive; the man of God as Jadon
+(Josephus) or Iddo (rabbinic, after 2 Chronicles 9:29); Galatians 1:8 as a reading of the story. In
+[[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]] the lemma search returned
+twelve verses; Joshua 1:18 (Joshua's mouth) and Isaiah 1:20 (separate clauses) are recorded there as not the idiom
+proper.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *biḏḇar YHWH* in thirteen verses, seven in 1 Kings 13 (1, 2,
+5, 9, 17, 18, 32), and in Kings otherwise only 20:35; *Yōʾšiyyāhû* (2977) first at 1 Kings 13:2; *ʿeṣem* + *śārap̄* +
+*mizbēaḥ* only 1 Kings 13:2; 2 Kings 23:16, 20; 2 Chronicles 34:5; *môp̄ēṯ* + *mizbēaḥ* only 13:3, 5; *dešen* +
+*mizbēaḥ* only Leviticus 1:16; 6:3 (WLC); 1 Kings 13:3, 5; *ḥālâ* + *pānîm* in eighteen verses including Exodus 32:11
+and 1 Kings 13:6; *yāḇēš* + *yāḏ* only 13:4 and Jeremiah 46:24 (another sense; not cited); *kāḥaš* at 13:18, Genesis
+18:15, Joshua 7:11, Leviticus 19:11 among twenty-two verses; *mārâ* + *peh* in twelve verses; *lechem* + *ʾāḵal* +
+*mayim* + *šāṯâ* outside 1 Kings 13 at Exodus 34:28; Deuteronomy 9:9, 18; 1 Samuel 30:12; 2 Kings 6:22; Ezra 10:6;
+Ezekiel 4:16; 12:18–19; *ʾaryēh* + *mûṯ* hiphil only 1 Kings 13:24, 26; 2 Kings 17:26; Ecclesiastes 9:4; *ʾaryēh* +
+*nāḵâ* at 1 Kings 20:36; *hôy ʾāḥî* only 13:30 and Jeremiah 22:18; *Šōmərôn* first at 13:32; *šûḇ* + *raʿ* + *dereḵ*
+first at 13:33, then 2 Kings 17:13, Jeremiah, Ezekiel, Jonah 3:8, 10, Zechariah 1:4, 2 Chronicles 7:14; *mālēʾ* + *yād*
++ *kōhēn* at Leviticus 16:32; 21:10; Numbers 3:3; Judges 17:5, 12; 1 Kings 13:33; 2 Chronicles 13:9; *šûḇ* sixteen times
+in 1 Kings 13. WEB from the stored books; 2 Kings 6:22; 13:21; 14:23–24; 17:13, 24–26; 21:24; 23:15–20; Jeremiah 1:2;
+22:18; 23:16; 46:24; Lamentations 1:18; Amos 1:1; 3:14; 7:10–17; 9:1; Jonah 3:10; Zechariah 6:10; 11:17; Isaiah 1:20;
+44:28; Joshua 1:18; Numbers 20:24; Exodus 32:11; Deuteronomy 9:9; 1 Chronicles 22:9; 2 Chronicles 9:29; 13:9; 26:16–21;
+Luke 1:13, 31; Galatians 1:8 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean
+(baseline 51 not-yet-started book pages).

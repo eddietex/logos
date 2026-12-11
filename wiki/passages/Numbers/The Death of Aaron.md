@@ -72,6 +72,8 @@ WEB, copied from stored Numbers 20:22–29.
 - [[The Ordination of the Priests]] — Exodus 29:29–30; garments for Aaron’s successor.
 - [[Aaron's Garments Pass to Eleazar]] — the earlier provision enacted on the mountain.
 - [[The Holiness of the Priests]] — Leviticus 21:10–12; mourning and corpse restrictions.
+- [[The Man of God from Judah]] — 1 Kings 13:21–22; *disobedient to Yahweh's mouth*, the charge of 20:24, and a burial
+  denied. See [[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]].
 
 ## Notes
 

@@ -528,6 +528,25 @@ God from Judah arrives at that altar in 13:1. Flagged: only Dan named in 12:30; 
 [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]], and
 [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]].
 
+[[The Man of God from Judah]] (13:1–34) is the word the calves had not yet received. *A man of God came out of Judah by
+Yahweh's word* while *Jeroboam was standing by the altar to burn incense*, and cried to the altar itself: *a son will be
+born to David's house, Josiah by name. On you he will sacrifice the priests of the high places* (13:1–2) — Jeroboam's
+fear for *David's house* (12:26) answered in its own words, and fulfilled at 2 Kings 23:15–18. The altar splits as the
+sign; the king's hand, stretched out to seize the prophet, withers, and is restored when the prophet *interceded*
+(*ḥillâ pənê*, Moses' word at the first calf, Exodus 32:11) (13:3–6). He refuses the king's table, *for so was it
+commanded me … You shall eat no bread, drink no water* (13:8–9). An old prophet of Bethel overtakes him: *I also am a
+prophet as you are; and an angel spoke to me by Yahweh's word … He lied to him* (13:18). At that table the true word
+comes through the liar, *Because you have been disobedient to Yahweh's mouth* — the charge of Meribah (Numbers 20:24) —
+*your body will not come to the tomb of your fathers* (13:21–22). A lion kills him and stands by the body without eating
+it (13:24, 28); the old prophet buries him in his own grave, mourns *Alas, my brother!*, and asks to lie beside him,
+*for the saying … will surely happen* (13:30–32). *Šûḇ*, *return*, stands sixteen times in the chapter, and its last use
+is the king's: *Jeroboam didn't return from his evil way*; *This thing became sin to the house of Jeroboam* (13:33–34).
+Flagged: *the cities of Samaria* (13:32) before Omri founds Samaria (16:24). See
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]],
+[[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]],
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]], and
+[[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -576,7 +595,7 @@ merge, or reorder them freely.
 - [x] [[The Death of Solomon]] — 1 Kings 11:41–43
 - [x] [[The Kingdom Divided]] — 1 Kings 12:1–24
 - [x] [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33
-- [ ] The Man of God from Judah — 1 Kings 13:1–34
+- [x] [[The Man of God from Judah]] — 1 Kings 13:1–34
 - [ ] Ahijah's Word Against Jeroboam — 1 Kings 14:1–20
 - [ ] Rehoboam's Reign in Judah — 1 Kings 14:21–31
 - [ ] Abijam and Asa of Judah — 1 Kings 15:1–24
@@ -789,6 +808,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Priesthood]], [[Festivals and First Fruits]], and [[Sacrifice and Offering]] — *priests … not of the sons of Levi*;
   a feast *in the eighth month*; *went up to the altar, to burn incense* (12:31–33)
 - [[The Dwelling of God]] — *Yahweh's house at Jerusalem* against *houses of high places* (12:27, 31)
+-  [[Prophecy and Vision]] and [[Signs and Wonders]] — *Altar! Altar!*; Josiah named; the altar split and the hand
+  withered (13:2–6)
+-  [[Deception]] and [[Law and Obedience]] — *an angel spoke to me … He lied to him*; *disobedient to Yahweh's mouth*
+  (13:18, 21)
+-  [[Hospitality]], [[Burial and the Grave]], and [[Mourning and Lament]] — the forbidden table; *Lay my bones beside
+  his bones*; *Alas, my brother!* (13:8–9, 30–31)
+-  [[Judgment]] and [[Priesthood]] — *whoever wanted to, he consecrated him*; *to cut it off, and to destroy it*
+  (13:33–34)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -920,6 +947,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jeroboam (son of Nebat)]] — builds Shechem and Penuel; *said in his heart*; makes the calves, the high places, the
   priests, and the feast (12:25–33)
 - [[Levi]] — the new priests *were not of the sons of Levi* (12:31)
+-  [[Man of God (of Jeroboam's time)]] — *came out of Judah by Yahweh's word*; deceived, killed by a lion, buried at
+  Bethel (13:1–32)
+-  [[Old Prophet (of Bethel)]] — *I also am a prophet as you are … He lied to him*; *Lay my bones beside his bones*
+  (13:11–32)
+- [[Josiah (son of Amon)]] — *a son … born to David's house, Josiah by name* (13:2)
+- [[Jeroboam (son of Nebat)]] — his hand withered and restored; *didn't return from his evil way* (13:4–6, 33)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -994,3 +1027,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Shechem (city)]] and [[Peniel]] — *Jeroboam built Shechem … and built Penuel* (12:25)
 - [[Jerusalem]] — *too much for you to go up to Jerusalem* (12:27–28)
 - [[Bethel]] and [[Dan (city)]] — the two calves; the altar and the feast at Bethel (12:29–33)
+- [[Bethel]] — the altar split; the old prophet's house and grave (13:1–32)
+- [[Samaria]] — *the cities of Samaria*, named before the city (13:32)

@@ -72,7 +72,8 @@ See [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
   Kings, the phrase is used before this only of Moses (Deuteronomy 33:1; Joshua 14:6) and of the
   messenger who came to Manoah's wife (Judges 13:6, 8). After it, 1 Samuel uses it of Samuel, whom Saul's
   servant calls *a man of God … a man who is held in honor* (9:6, stored WEB; not yet ingested), and 1
-  Kings of the unnamed man of God from Judah who cries against Jeroboam's altar (1 Kings 13). This one
+  Kings of the unnamed man of God from Judah who cries against Jeroboam's altar (1 Kings 13,
+  [[The Man of God from Judah]]). This one
   speaks once, to a priest, against a priestly house. The term will be used often in Kings; here it
   introduces the book's first prophetic oracle.
 - **The house of your father.** The oracle does not name *him*, the ancestor chosen *out of all the tribes
@@ -243,6 +244,7 @@ through Abigail's and Nathan's words to David and Ahijah's to Jeroboam.
 - [[Ahijah's Torn Garment]] (1 Kings 11:38) — *will build you a sure house, as I built for David*, the clause of 2:35 offered to Jeroboam
 - [[Jeroboam's Golden Calves]] (1 Kings 12:33) — Jeroboam *went up to the altar, to burn incense*; see
   [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]
+- [[The Man of God from Judah]] (1 Kings 13:1–32) — the next unnamed man of God, and a sign the same day for a far word
 
 ## Notes
 

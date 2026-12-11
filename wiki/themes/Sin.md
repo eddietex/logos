@@ -899,6 +899,16 @@ measured not only by what one king did but by what he caused a people to do. See
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 12:30; 13:34; 14:16. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *Didn't return from his evil way* — 1 Kings 13:33–34
+
+*After this thing Jeroboam didn't return from his evil way* (13:33). The phrase *šûḇ middarkô hārāʿâ* stands first here
+in the WLC and becomes the prophets' call (2 Kings 17:13; Jeremiah 18:11; Ezekiel 33:11), answered once at Nineveh
+(Jonah 3:10). The verdict of 12:30 then returns with the house named: *This thing became sin to the house of Jeroboam,
+even to cut it off, and to destroy it from off the surface of the earth* (13:34). A sign, a healing, and a prophet's
+death did not turn him. See [[The Man of God from Judah]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
+Source: stored WEB 1 Kings 13:1–34. WEB 2 Kings 17:13; Jonah 3:10 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1220,6 +1230,8 @@ measured not only by what one king did but by what he caused a people to do. See
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:46–47; *there is no man who doesn't sin*; *We have sinned, and have
   done perversely*.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:30; *This thing became a sin*.
+-  [[The Man of God from Judah]] — 1 Kings 13:33–34; *didn't return from his evil way*; *This thing became sin to the
+  house of Jeroboam*.
 
 ## Related themes
 

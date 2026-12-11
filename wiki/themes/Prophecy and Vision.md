@@ -447,6 +447,17 @@ At Kadesh Israel went up anyway; here *they listened to Yahweh's word*. See [[Th
 [[Shemaiah the man of God]], and [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]]. Source: stored WEB 1
 Kings 12:1–24. Stored WEB Deuteronomy 1:42–44.
 
+### Two prophets and one word — 1 Kings 13:1–32
+
+A man of God from Judah cries against Jeroboam's altar *by Yahweh's word* and names the king who will defile it, *Josiah
+by name* (13:2); a sign the same day vouches for the far word (13:3, 5). An old prophet of Bethel then lies to him in an
+angel's name, *I also am a prophet as you are; and an angel spoke to me by Yahweh's word … He lied to him* (13:18) — and
+at the table Yahweh's word comes truly through the liar and sentences his guest (13:20–22). The chapter separates the
+word from the messenger: it holds when the man of God fails, it comes through a man who has just lied, and the old
+prophet stakes his bones on it, *will surely happen* (13:32). Fulfilled in 2 Kings 23:15–18 (WEB checked; not yet
+ingested). See [[The Man of God from Judah]], [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB 1 Kings 13:1–34.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -717,6 +728,8 @@ Kings 12:1–24. Stored WEB Deuteronomy 1:42–44.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:29–39; *the prophet Ahijah the Shilonite found him on the way*; *Yahweh, the God of Israel,
   says*.
 - [[The Kingdom Divided]] — 1 Kings 12:15, 22–24; Ahijah's word established; Shemaiah's oracle.
+-  [[The Man of God from Judah]] — 1 Kings 13:1–32; *Altar! Altar!*; Josiah named before his birth; *I also am a prophet
+  as you are … He lied to him*.
 
 ## Related themes
 

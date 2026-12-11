@@ -23,6 +23,7 @@ tags: [connection]
 - [[Jeroboam's Golden Calves]] — **1 Kings 12:33** — Jeroboam *went up to the altar, to burn incense*, at the altar
   he made, with priests *not of the sons of Levi*; see
   [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]
+- [[The Man of God from Judah]] — **1 Kings 13:1–6** — at that altar *to burn incense*, the king's hand withers
 - **2 Chronicles 26:16–19** — King Uzziah *"went into Yahweh's temple to burn incense on the altar of
   incense"*; the priests: *"It isn't for you, Uzziah, to burn incense to Yahweh, but for the priests
   the sons of Aaron"*; leprosy breaks out on his forehead *"beside the altar of incense"*
@@ -85,6 +86,15 @@ incense, brought within the veil so the cloud covers the mercy seat *"so that he
 (12–13). The contrast with *"strange fire … which he had not commanded"* (10:1) is drawn by
 juxtaposition; the text does not say the sons' fire came from elsewhere. See
 [[The Day of Atonement]] and [[Nadab, Abihu, and the Guarded Entry - Leviticus 10 and 16]].
+
+### A king's hand at the altar — 1 Kings 13:1–6
+
+Jeroboam is *standing by the altar to burn incense* when the man of God cries against it, names the priests *who burn
+incense on you*, and gives the sign (13:1–3). The king's hand, stretched out *from the altar*, dries up, and is restored
+only at the prophet's intercession (13:4–6). Uzziah, a king of Judah at Yahweh's own altar of incense, is struck with
+leprosy *while he was angry with the priests* and is never healed (2 Chronicles 26:19–21). Neither text cites the other;
+both have a king at the altar and the stroke falling on his body. See [[The Man of God from Judah]]. Source: stored WEB
+1 Kings 13:1–6. WEB 2 Chronicles 26:16–21 checked at bible-api.com (`translation=web`), 2026-12-11.
 
 ## Significance
 

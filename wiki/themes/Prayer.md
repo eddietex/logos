@@ -670,6 +670,14 @@ people … pray, seek my face … then I will hear from heaven* (2 Chronicles 7:
 [[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 8:28–50;
 9:3. 2 Chronicles 7:13–15 checked at bible-api.com, 2026-12-11.
 
+### *Intercede for the favor of Yahweh your God* — 1 Kings 13:6
+
+Jeroboam, his hand withered, asks the man of God: *Now intercede for the favor of Yahweh your God, and pray for me* —
+*ḥal-nāʾ ʾeṯ-pənê YHWH*, the idiom of Moses at the first calf (Exodus 32:11). *The man of God interceded with Yahweh,
+and the king's hand was restored to him again* (13:6). The prayer is answered at once and for an enemy; the king's *your
+God* shows whose God he takes Yahweh to be, and he does not turn (13:33). See [[The Man of God from Judah]]. Source:
+stored WEB 1 Kings 13:1–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -921,6 +929,7 @@ people … pray, seek my face … then I will hear from heaven* (2 Chronicles 7:
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53; the house as the place prayer is made toward; *hear in heaven*
   eight times.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3; *I have heard your prayer*; the answer to the dedication prayer.
+- [[The Man of God from Judah]] — 1 Kings 13:6; *intercede for the favor of Yahweh your God*; the king's hand restored.
 
 ## Related themes
 

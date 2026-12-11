@@ -23,10 +23,10 @@ spoke concerning the house of Eli in Shiloh* (see [[Abiathar Banished and Joab K
 **The title.** *ʾÎš ʾĕlōhîm* (2:27, WLC). In the WLC files of Genesis through 1 Kings it is used before
 this only of Moses (Deuteronomy 33:1; Joshua 14:6) and of the messenger who came to Manoah's wife (Judges
 13:6, 8). After it, Saul's servant uses it of Samuel (9:6–10), and 1 Kings of the unnamed man of God from
-Judah (1 Kings 13) and of Elijah (17:18, 24). The page is qualified by period, like other unnamed figures
-known only by a title, because those later men of God will need their own pages; nothing in the text
-links this one to any of them. Some rabbinic tradition is reported to identify him with Elkanah;
-recalled, not verified, and not supported by anything in 1 Samuel.
+Judah ([[Man of God (of Jeroboam's time)]], 1 Kings 13) and of Elijah (17:18, 24). The page is qualified by
+period, like other unnamed figures known only by a title, because those later men of God will need
+their own pages; nothing in the text links this one to any of them. Some rabbinic tradition is reported
+to identify him with Elkanah; recalled, not verified, and not supported by anything in 1 Samuel.
 
 Source: stored WEB 1 Samuel 2:27–36; 3:11–14; 4:11; 9:6; Deuteronomy 33:1. 1 Kings 2:27 WEB checked at
 bible-api.com, 2026-11-17. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
@@ -66,6 +66,7 @@ Source: stored WEB 1 Samuel 2:31, 34; 4:11, 18.
 - [[Moses]] — *the man of God* (Deuteronomy 33:1)
 - [[The Angel of Yahweh]] — called *a man of God* by Manoah's wife (Judges 13:6)
 - [[Samuel]] — to whom the word is confirmed (3:11–14), later himself called *a man of God* (9:6)
+- [[Man of God (of Jeroboam's time)]] — the next unnamed *man of God*, who cries against Jeroboam's altar (1 Kings 13)
 
 ## Themes associated
 

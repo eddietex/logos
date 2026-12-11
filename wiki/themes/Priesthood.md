@@ -1048,6 +1048,16 @@ their possession, and came to Judah and Jerusalem; for Jeroboam and his sons cas
 2:28; 1 Kings 12:31–33. WEB 2 Chronicles 11:13–15 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### *Whoever wanted to, he consecrated him* — 1 Kings 13:33
+
+After the altar is split and his hand withered and restored, *Jeroboam didn't return from his evil way, but again made
+priests of the high places from among all the people. Whoever wanted to, he consecrated him* (13:33). *Consecrated* is
+*yəmallēʾ ʾeṯ-yāḏô*, *filled his hand*, the ordination idiom of Aaron's sons (Exodus 28:41; 29:9) and of Micah's Levite
+(Judges 17:5, 12); Abijah of Judah throws it back at the north in Chronicles (2 Chronicles 13:9). The priesthood is open
+to anyone who wants it. The man of God had foretold these *priests of the high places* sacrificed on their own altar
+(13:2). See [[The Man of God from Judah]] and
+[[Filling the Hand - Aaron's Sons, the Levites at the Calf, and Micah's Priests]]. Source: stored WEB 1 Kings 13:1–34.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1304,6 +1314,8 @@ morphhb), 2026-12-11.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:3–11; the priests carry the ark in; they cannot stand to minister for the cloud.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:31–33; priests *not of the sons of Levi*; the king at the altar to burn
   incense.
+-  [[The Man of God from Judah]] — 1 Kings 13:2, 33; *the priests of the high places*; *whoever wanted to, he
+  consecrated him*.
 
 ## Related themes
 

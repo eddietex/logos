@@ -17,6 +17,8 @@ tags: [connection]
   bible-api.com).
 - 1 John 4:1 — *"test the spirits, whether they are of God, because many false prophets have gone
   out into the world"* (WEB, verified from bible-api.com).
+- [[The Man of God from Judah]] — 1 Kings 13:3–5, 18–22; a sign that happens the same day, and a prophet who lies in
+  an angel's name and then speaks Yahweh's true word.
 
 ## Analysis
 
@@ -75,3 +77,18 @@ Yahweh *let none of his words fall to the ground* (3:19), and the servant that *
 (9:6). Deuteronomy 13:1–3 also warns that a sign or wonder that *comes to pass* does not prove a prophet true if he
 says *Let us go after other gods*. Samuel's signs point Saul toward Yahweh, *God is with you* (10:7), so both tests
 are met. See [[Samuel Anoints Saul]]. Sources: stored WEB Deuteronomy 13:1–3; 18:22; 1 Samuel 3:19; 9:6; 10:2–9.
+
+### 1 Kings 13 — a true prophet's lie, and a true word through a liar
+
+The man of God from Judah passes Deuteronomy 18's test at once: *He gave a sign the same day … the altar will be split
+apart*, and *the altar was also split apart … according to the sign* (13:3, 5). The hard case is the old prophet of
+Bethel. He speaks in Yahweh's name and is lying — *an angel spoke to me by Yahweh's word … He lied to him* (13:18) — and
+the next moment *Yahweh's word came to the prophet who brought him back*, and what he says comes true (13:20–24).
+Neither test in Deuteronomy sorts him: he does not say *Let us go after other gods*, and his false word is not a
+prediction that fails but a command that is obeyed. The burden falls on the hearer, who had Yahweh's word to himself and
+let a reported word overrule it; Deuteronomy's *Yahweh your God is testing you* (13:3) fits him rather than the prophet.
+Galatians 1:8, *even though we, or an angel from heaven, should preach to you any "good news" other than that which we
+preached to you*, is often read with this story (reported). See [[The Man of God from Judah]],
+[[Old Prophet (of Bethel)]], and
+[[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]]. Sources: stored WEB
+Deuteronomy 13:1–5; 18:20–22; 1 Kings 13:1–32. WEB Galatians 1:8 checked at bible-api.com, 2026-12-11.

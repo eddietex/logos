@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[Jeroboam's Golden Calves]] — **1 Kings 12:30** — *This thing became a sin*
-- **1 Kings 13:34** *(not yet ingested; stored WEB)* — *This thing became sin to the house of Jeroboam, even to cut it
-  off*
+- [[The Man of God from Judah]] — **1 Kings 13:33–34** — *Jeroboam didn't return from his evil way*; *This thing became
+  sin to the house of Jeroboam, even to cut it off*
 - **1 Kings 14:16** *(not yet ingested; stored WEB)* — *the sins of Jeroboam, which he has sinned, and with which he
   has made Israel to sin*
 - **1 Kings 15:30, 34; 16:2, 19, 26; 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that
@@ -42,7 +42,14 @@ therefore distinguished from Baal worship: a king can remove the one and keep th
 **The last use.** The twenty-first verse is not about a king of Israel at all. Josiah of Judah breaks down *the altar
 that was at Bethel, and the high place which Jeroboam the son of Nebat, who made Israel to sin, had made* (2 Kings
 23:15). The man of God out of Judah had cried against that altar by name: *a son will be born to David's house, Josiah
-by name* (1 Kings 13:2, stored WEB; not yet ingested).
+by name* (1 Kings 13:2; see [[The Man of God from Judah]] and
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]).
+
+**Between the clause and the formula.** 13:33–34 stands between the narrator's first verdict and the refrain. The king
+has seen his altar split and his hand withered and healed, and *after this thing Jeroboam didn't return from his evil
+way* (*lōʾ-šāḇ … middarkô hārāʿâ*), the first time that phrase stands in the WLC; he *again made priests of the high
+places*. Only then does the verdict take its second form, *baddāḇār hazzeh*, with the house named and its end announced:
+*to cut it off, and to destroy it from off the surface of the earth* (13:34). See [[The Man of God from Judah]].
 
 ## Significance
 

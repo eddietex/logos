@@ -1404,6 +1404,16 @@ Milcom, and *have not walked in my ways* (11:33) — a plural that the passage p
 The judgment has two limits, both for David: one tribe kept (11:32, 36), and the affliction of David's line *not
 forever* (11:39). See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:1–13, 31–39.
 
+### Three sentences at Bethel — 1 Kings 13:2, 22, 34
+
+The chapter passes three sentences. On the altar: Josiah will sacrifice its priests on it and burn men's bones on it
+(13:2), fulfilled in 2 Kings 23:15–20 (WEB checked; not yet ingested). On the man of God: *your body will not come to
+the tomb of your fathers* (13:22), carried out by a lion and kept to the letter by burial in a stranger's grave (13:24,
+30). And on the king's house: *This thing became sin to the house of Jeroboam, even to cut it off, and to destroy it
+from off the surface of the earth* (13:34). The faithful messenger's one disobedience is punished first and fastest. See
+[[The Man of God from Judah]], [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]]. Source: stored WEB 1 Kings 13:1–34.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1875,6 +1885,7 @@ forever* (11:39). See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:1
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23, 25; adversaries raised after the sentence.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:31–39; *because that they have forsaken me*; *I will afflict the offspring of David for this, but
   not forever*.
+- [[The Man of God from Judah]] — 1 Kings 13:2, 22, 34; the altar, the man of God, and the house of Jeroboam sentenced.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

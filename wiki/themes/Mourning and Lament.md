@@ -561,6 +561,13 @@ the sky* off by day and *the animals of the field* by night. The sackcloth is Ja
 army's at Abner's bier (3:31). See [[The Gibeonites Avenged]] and [[Rizpah]]. Source: stored WEB Genesis 37:34; 2 Samuel 3:31;
 21:10–11.
 
+### *Alas, my brother!* — 1 Kings 13:30
+
+The old prophet lays the man of God in his own grave, *and they mourned over him, saying, "Alas, my brother!"* — *hôy
+ʾāḥî*, words that stand in the WLC only here and at Jeremiah 22:18, where Yahweh says of Jehoiakim the son of Josiah,
+*They won't lament for him, saying, "Ah my brother!"* (WEB checked). The lament comes from the man who caused the death.
+See [[The Man of God from Judah]]. Source: stored WEB 1 Kings 13:1–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -697,6 +704,7 @@ army's at Abner's bier (3:31). See [[The Gibeonites Avenged]] and [[Rizpah]]. So
 - [[The Song of Deborah]] — Judges 5:28–30; Sisera's mother waiting.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:13; the men of Jabesh Gilead fast seven days.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:10; Rizpah's sackcloth on the rock.
+- [[The Man of God from Judah]] — 1 Kings 13:29–30; *Alas, my brother!*, over the man he deceived.
 
 ## Related themes
 

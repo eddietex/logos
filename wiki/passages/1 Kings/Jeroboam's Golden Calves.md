@@ -31,7 +31,7 @@ cult of his own: two golden calves, at Bethel and Dan; *houses of high places*; 
 feast in a month of his own choosing, at which he himself goes up to the altar (12:28–33). Yahweh does not speak in it
 and no prophet appears; the only verdict is the narrator's, one clause long: *This thing became a sin* (12:30). The
 answer comes in the next chapter, from a man of God out of Judah who arrives while Jeroboam is *standing by the altar to
-burn incense* (13:1, stored WEB; not yet ingested), so that 12:33 is both the end of this unit and the setting of the
+burn incense* (13:1, [[The Man of God from Judah]]), so that 12:33 is both the end of this unit and the setting of the
 next.
 
 **Two cities (12:25).** *Then Jeroboam built Shechem in the hill country of Ephraim, and lived in it; and he went out
@@ -106,7 +106,7 @@ that were in Dan*.
 before the one there* (12:30). The Hebrew is shorter than the WEB: *the people went before the one as far as Dan*
 (*wayyēləḵû hāʿām lip̄nê hāʾeḥāḏ ʿaḏ-dān*). Only Dan is named, and why the narrator names the distant shrine and not the
 near one is not said; the Greek is reported to add Bethel (reported, not checked). The verdict recurs with the article
-moved at 13:34, *This thing became sin to the house of Jeroboam* (stored WEB; not yet ingested), and from 14:16 on it
+moved at 13:34, *This thing became sin to the house of Jeroboam* ([[The Man of God from Judah]]), and from 14:16 on it
 becomes the refrain of the northern kingdom: in the WLC *Jeroboam* and the hiphil of *ḥāṭāʾ*, *made to sin*, share
 twenty-one verses, from *the sins of Jeroboam, which he has sinned, and with which he has made Israel to sin* (14:16) to
 Josiah's destruction of *the altar that was at Bethel … which Jeroboam the son of Nebat, who made Israel to sin, had
@@ -241,7 +241,8 @@ gods* (2 Chronicles 13:8).
 - [[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]]
 - [[Gold for the Calf and Gold for the Sanctuary]]
 - [[The Golden Calf Retold - Deuteronomy 9, Psalm 106, and Acts 7]]
-- 1 Kings 13:1, 32–34; 14:1, 7–16, 20 *(not yet ingested; stored WEB)*
+- [[The Man of God from Judah]] (1 Kings 13:1, 32–34) — the man of God at the altar; *didn't return from his evil way*
+- 1 Kings 14:1, 7–16, 20 *(not yet ingested; stored WEB)*
 - 2 Kings 10:29; 17:16, 21–22, 32; 23:15; Hosea 8:5–6; 10:5; Amos 4:4; 8:14; Nehemiah 9:18; 2 Chronicles 11:13–15;
   13:8–9 *(not yet ingested; WEB checked at bible-api.com)*
 

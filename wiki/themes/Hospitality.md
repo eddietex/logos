@@ -373,6 +373,15 @@ The guest is Israel's enemy; the text does not judge the host. See [[Solomon's A
 [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 30:25–27; 47:11–12; 1
 Kings 11:18–22.
 
+### Two invitations — 1 Kings 13:7–19
+
+Jeroboam offers the man of God his house, refreshment, and a reward; he refuses, *Even if you gave me half of your house
+… neither would I eat bread nor drink water in this place*, because Yahweh forbade it (13:7–9). The old prophet's
+invitation, *Come home with me, and eat bread*, is the same, and the man refuses it in the same words — until the lie
+about an angel (13:15–19). At that table the host pronounces his guest's death (13:20–22), and afterwards gives him his
+own grave (13:30). Here hospitality is the snare, and refusing it the obedience. See [[The Man of God from Judah]].
+Source: stored WEB 1 Kings 13:1–34.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -470,6 +479,8 @@ Kings 11:18–22.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:9–10; *he called all his brothers … but he didn't call … Solomon his brother*.
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *let them be among those who eat at your table*.
 - [[Solomon's Adversaries]] — 1 Kings 11:18–22; Pharaoh's house, bread, and land for Hadad.
+-  [[The Man of God from Judah]] — 1 Kings 13:7–9, 15–22; *Come home with me, and eat bread*; the forbidden table,
+  refused and then accepted.
 
 ## Related themes
 

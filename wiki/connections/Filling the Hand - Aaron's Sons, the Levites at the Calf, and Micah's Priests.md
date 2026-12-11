@@ -19,6 +19,8 @@ tags: [connection]
 - [[Micah's Idol and Levite]] — **Judges 17:5, 12** — Micah *consecrated one of his sons, who became his
   priest* (5) and *consecrated the Levite, and the young man became his priest* (12); both *filled the
   hand* (stored WEB; WLC *wayəmallēʾ ʾet-yad*).
+- [[The Man of God from Judah]] — **1 Kings 13:33** — *Whoever wanted to, he consecrated him* (*yəmallēʾ ʾeṯ-yāḏô*),
+  Jeroboam's priests of the high places
 
 ## Analysis
 
@@ -52,3 +54,16 @@ Judges 17:3–5, 12. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 `Judg.xml`) with its lemma data, downloaded 2026-11-16; the occurrence list covers those books only and
 was found by *mālēʾ* (4390) within two words of *yād* (3027), plus Judges 17:12 read directly. The
 question of what filled the hand is reported, not checked against a named source.
+
+### Jeroboam's priests — 1 Kings 13:33
+
+After the altar at Bethel is split, *Jeroboam … again made priests of the high places from among all the people. Whoever
+wanted to, he consecrated him* (13:33) — *heḥāp̄ēṣ yəmallēʾ ʾeṯ-yāḏô*, *whoever desired, he filled his hand*. The idiom
+is the one of Exodus 28:41 and Judges 17:5, 12, now with the king as the one who fills and the candidate's own wish as
+the only qualification. It is the third time the ordination idiom stands beside a calf (Exodus 32:29; Judges 17 with its
+molten image; 1 Kings 12:28–13:33). Chronicles gives Abijah of Judah the retort: *whoever comes to consecrate himself*
+(*ləmallēʾ yāḏô*) *with a young bull and seven rams may be a priest of those who are no gods* (2 Chronicles 13:9, WEB
+checked). In the WLC *mālēʾ*, *yād*, and *kōhēn* share a verse at Leviticus 16:32; 21:10; Numbers 3:3; Judges 17:5, 12;
+1 Kings 13:33; and 2 Chronicles 13:9. See [[The Man of God from Judah]] and [[Priesthood]]. Sources: stored WEB 1 Kings
+13:33. WEB 2 Chronicles 13:9 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb, all 39 files),
+2026-12-11.

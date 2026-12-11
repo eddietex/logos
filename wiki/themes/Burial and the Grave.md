@@ -400,6 +400,17 @@ has *they buried him* (2 Chronicles 9:31, WEB checked). No mourning, no tomb, no
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:10; 11:43.
 Hebrew WLC, 2026-12-11.
 
+### *Lay my bones beside his bones* — 1 Kings 13:22, 29–32
+
+The sentence on the man of God from Judah is a sentence about burial: *your body will not come to the tomb of your
+fathers* (13:22). The old prophet who deceived him brings the body back, lays it *in his own grave*, and tells his sons,
+*When I am dead, bury me in the tomb in which the man of God is buried. Lay my bones beside his bones*, because the word
+against Bethel's altar *will surely happen* (13:30–32). When Josiah burns the bones from Bethel's tombs on the altar,
+this tomb is spared: *Let no one move his bones. So they let his bones alone, with the bones of the prophet who came out
+of Samaria* (2 Kings 23:18, WEB checked; not yet ingested). See [[The Man of God from Judah]],
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and [[Carry Up My Bones - Joseph's Oath and Its Keeping]].
+Source: stored WEB 1 Kings 13:1–34.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -544,6 +555,8 @@ Hebrew WLC, 2026-12-11.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31, 34; *bury him*; *buried in his own house in the wilderness*.
 - [[The Death of Solomon]] — 1 Kings 11:43; *Solomon slept with his fathers, and was buried in his father David's
   city*.
+-  [[The Man of God from Judah]] — 1 Kings 13:22, 30–31; *not … the tomb of your fathers*; *Lay my bones beside his
+  bones*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

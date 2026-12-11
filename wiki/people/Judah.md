@@ -701,6 +701,8 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:8; *the men of Judah thirty thousand*, counted apart from *the children of Israel*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:20, 25; *Judah and Israel*; no district of the twelve in Judah.
 - [[The Kingdom Divided]] — 1 Kings 12:17, 20–23; *except for the tribe of Judah only*; *Rehoboam … king of Judah*.
+-  [[The Man of God from Judah]] — 1 Kings 13:1, 12, 14, 21; *a man of God came out of Judah by Yahweh's word to Beth
+  El*.
 
 ## Related people
 

@@ -272,6 +272,15 @@ the first act in Kings in which a prophet does something and gives it as Yahweh'
 an accident read as a sign (1 Samuel 15:27–28); this tearing is done on purpose and the pieces are counted. See
 [[Ahijah's Torn Garment]] and [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Samuel 15:27–28; 1 Kings 11:30–31.
 
+### The altar split and the hand withered — 1 Kings 13:3–6, 24–28
+
+*He gave a sign* (*môp̄ēṯ*) *the same day … the altar will be split apart, and the ashes that are on it will be poured
+out* (13:3), and it happens (13:5): a near sign for a far word about Josiah. Jeroboam's hand, stretched out from the
+altar against the prophet, *dried up, so that he could not draw it back*, and is restored at the prophet's prayer (13:4,
+6). Later the lion that kills the man of God stands by the body and *had not eaten the body, nor mauled the donkey*
+(13:28) — a sign by restraint, which the old prophet reads at once (13:26). See [[The Man of God from Judah]] and
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]]. Source: stored WEB 1 Kings 13:1–34.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -386,6 +395,8 @@ an accident read as a sign (1 Samuel 15:27–28); this tearing is done on purpos
 - [[The Announcement of Samson's Birth]] — Judges 13:18–20; *incomprehensible* and *an amazing thing*, the angel ascending in the flame.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:16–18; thunder and rain at wheat harvest.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:30–31; *tore it in twelve pieces … Take ten pieces*.
+-  [[The Man of God from Judah]] — 1 Kings 13:3–6, 28; the altar split and its ashes poured out; the king's hand
+  withered and restored; the lion that did not eat.
 
 ## Related themes
 

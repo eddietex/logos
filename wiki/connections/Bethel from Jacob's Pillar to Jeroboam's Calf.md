@@ -21,7 +21,7 @@ tags: [connection]
 - [[The War Against Benjamin]] — Judges 20:18, 26–28; the ark at Bethel, and Israel enquiring of God there
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; Bethel on Samuel's circuit
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33; Jeroboam's two calves, and the one at Bethel
-- 1 Kings 13:1–34 — the man of God out of Judah, and the altar torn
+- [[The Man of God from Judah]] — 1 Kings 13:1–34; the man of God out of Judah, and the altar torn
 - 2 Kings 10:29; 17:7–23 — the calves as the sin the northern kingdom never leaves
 - Amos 3:14; 4:4; 5:5–6; 7:10–17 — the altars of Bethel cut off, and Amaziah's expulsion of the
   prophet

@@ -131,6 +131,8 @@ scene.
 - [[Do Not Follow Other Gods]] — Deuteronomy 13:6–11; the law against a brother, child, wife, or
   friend who entices to other gods, set beside the Levites' action against brother and companion
   (32:27–29).
+- [[The Man of God from Judah]] — 1 Kings 13:6; Jeroboam asks the prophet to *intercede for the favor of Yahweh* (*ḥillâ
+  pənê*), Moses' word in 32:11, at Bethel's calf altar.
 
 ## Notes
 

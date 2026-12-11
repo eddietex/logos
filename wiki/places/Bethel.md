@@ -135,10 +135,22 @@ the road to Jerusalem, receives more than Dan: the altar *which he had made in B
 that he had made*, placed *in Bethel*, and the feast *in the eighth month, on the fifteenth day*, at which the king
 *went up to the altar, to burn incense* (12:32–33). Kings recalls nothing of Jacob's night here, and in 12:30 names only
 Dan as the place the people went *to worship before the one there*. In the WLC Bethel and Dan share a verse only at 12:29
-and 2 Kings 10:29. The man of God out of Judah comes to this altar in 13:1 (stored WEB; not yet ingested). See
+and 2 Kings 10:29. The man of God out of Judah comes to this altar in 13:1, in [[The Man of God from Judah]]. See
 [[Jeroboam's Golden Calves]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
 [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]. Source: stored WEB 1 Kings 12:29–33;
 13:1. WEB 2 Kings 10:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### *Altar! Altar!* — 1 Kings 13:1–32
+
+*A man of God came out of Judah by Yahweh's word to Beth El* and cried against Jeroboam's altar: Josiah, a son of
+David's house, will sacrifice its priests on it and burn men's bones on it (13:1–2). The altar *was split apart, and the
+ashes poured out* as the sign (13:5). Bethel also had *an old prophet* (13:11), who brought the man of God back to eat
+in his house with a lie and then buried him *in his own grave*, asking to be laid beside him (13:18–31). So Bethel holds
+both the altar condemned and the tomb of the man who condemned it; Josiah will break the one and spare the other (2
+Kings 23:15–18, WEB checked; not yet ingested). A second southerner sent to prophesy against Bethel's altar is Amos
+(Amos 3:14; 7:10–17). See [[The Man of God from Judah]], [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
+[[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]]. Source: stored WEB 1 Kings 13:1–32. WEB 2 Kings 23:15–18;
+Amos 3:14; 7:10–17 checked at bible-api.com, 2026-12-11.
 
 ### The house of God, and the house of nothing
 
@@ -221,6 +233,8 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2; *the Mount of Bethel*, Saul's station with Michmash.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:29, 32–33; a golden calf, the altar, the priests of the high places, and the
   feast of the eighth month.
+-  [[The Man of God from Judah]] — 1 Kings 13:1–32; the altar cried against and split; the old prophet's house and the
+  man of God's grave.
 
 ## Related places
 
@@ -235,6 +249,8 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
 - [[Bochim]] — the place of weeping in Judges 2, perhaps near Bethel.
 - [[The Oak of Tabor]] — where pilgrims going up to Bethel meet Saul (1 Samuel 10:3).
 - [[Bethel (Negev)]] — the southern Bethel of David's gift list (1 Samuel 30:27); not this city.
+-  [[Samaria]] — *the houses of the high places which are in the cities of Samaria*, named with Bethel's altar (1 Kings
+  13:32)
 
 ## Events here
 
@@ -258,3 +274,5 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
 - Its king counted (12:16); no capture narrated in Joshua.
 - Samuel judges Israel there on his yearly circuit — 1 Samuel 7:16, [[Samuel Judges Israel at Mizpah]]
 - Three pilgrims going up to God at Bethel give Saul two loaves on the way — 1 Samuel 10:3–4, [[Samuel Anoints Saul]]
+-  A man of God from Judah cries against the altar; the altar splits; he is deceived, killed, and buried here — 1 Kings
+  13:1–32, [[The Man of God from Judah]]

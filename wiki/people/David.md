@@ -1912,6 +1912,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[The Kingdom Divided]] — 1 Kings 12:16–20; *What portion have we in David?*; *Israel rebelled against David's house
   to this day*.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:26; *Now the kingdom will return to David's house*.
+- [[The Man of God from Judah]] — 1 Kings 13:2; *a son will be born to David's house, Josiah by name*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

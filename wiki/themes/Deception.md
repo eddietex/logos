@@ -681,6 +681,16 @@ confirms the account in the narrator's voice; the king's verdict decides which w
 by implication, which one lied. Her answer to the sword, *He shall be neither mine nor yours* (3:26), is the last thing
 the text gives her to say. See [[Solomon Judges Between Two Mothers]]. Source: stored WEB 1 Kings 3:17–27.
 
+### *He lied to him* — 1 Kings 13:18
+
+An old prophet of Bethel overtakes the man of God from Judah and claims a revelation: *I also am a prophet as you are;
+and an angel spoke to me by Yahweh's word, saying, "Bring him back with you into your house."* The narrator adds two
+words, *kiḥēš lô*, *He lied to him* (13:18) — the verb of Sarah's *I didn't laugh* (Genesis 18:15). His motive is never
+given. The deceived man dies for believing him; the deceiver receives the true word, buries his victim in his own grave,
+and asks to lie beside him (13:20–32). Deception in a prophet's mouth, with an angel's name on it, is the hardest case
+Deuteronomy's tests leave open. See [[The Man of God from Judah]], [[Old Prophet (of Bethel)]], and
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB 1 Kings 13:1–34.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -949,6 +959,7 @@ the text gives her to say. See [[Solomon Judges Between Two Mothers]]. Source: s
 - [[Jael and Sisera]] — Judges 4:18–20; the host's welcome, and Sisera's scripted *No*.
 - [[Samson's Riddle]] — Judges 14:6, 9, 15–17; the parents not told, and *Entice your husband*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:20–26; the children exchanged at midnight; *neither mine nor yours*.
+- [[The Man of God from Judah]] — 1 Kings 13:18; *an angel spoke to me by Yahweh's word … He lied to him*.
 
 ## Related themes
 

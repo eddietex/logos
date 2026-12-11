@@ -210,6 +210,8 @@ Judah* (19:1): the same two places, in the opposite direction. See [[The Levite'
 - [[The Danite Migration]] — Judges 18:1–31; the Danites take the shrine and the Levite.
 - [[The Levite's Concubine at Gibeah]] — Judges 19:1; a Levite of Ephraim and a concubine of Bethlehem Judah.
 - [[Two Levites from Bethlehem Judah - Judges 17 and 19]]
+- [[The Man of God from Judah]] — 1 Kings 13:33; Jeroboam *consecrated* (*filled the hand of*) whoever wanted to be a
+  priest.
 
 ## Notes
 
