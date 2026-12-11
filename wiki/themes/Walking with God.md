@@ -316,6 +316,14 @@ before you in truth, in righteousness, and in uprightness of heart* (3:6); and G
 ways … as your father David walked, then I will lengthen your days* (3:14). The only other *if you will walk in my ways*
 in the WLC is Zechariah 3:7 (WEB checked). See [[Solomon Asks for Wisdom]]. Source: stored WEB 1 Kings 3:3, 6, 14.
 
+### *If you will walk in my statutes … to walk in them* — 1 Kings 6:12
+
+*Hālaḵ* twice in one condition: *if you will walk in my statutes, and execute my ordinances, and keep all my commandments
+to walk in them* (6:12). The reward is not long life, as at Gibeon (3:14), but presence: *I will dwell among the children
+of Israel* (6:13) — the walking of Leviticus 26:12, *I will walk among you, and will be your God*, from the other side.
+See [[The Building of the Temple]] and [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source:
+stored WEB Leviticus 26:12; 1 Kings 3:14; 6:12–13.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -385,6 +393,7 @@ in the WLC is Zechariah 3:7 (WEB checked). See [[Solomon Asks for Wisdom]]. Sour
 - [[Samuel's Farewell Address]] — 1 Samuel 12:2; king and judge *walk before* the people.
 - [[David's Charge to Solomon]] — 1 Kings 2:3–4; *to walk in his ways*; *to walk before me in truth*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6, 14; *walking in the statutes of David*; *If you will walk in my ways*.
+- [[The Building of the Temple]] — 1 Kings 6:12; *if you will walk in my statutes … to walk in them*.
 
 ## Related themes
 

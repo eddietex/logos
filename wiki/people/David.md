@@ -1432,6 +1432,16 @@ son* (5:7). See [[Solomon's Treaty with Hiram]] and
 [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 1 Samuel
 16:21; 18:1, 16, 20; 2 Samuel 7:1, 13; 1 Kings 5:1–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *My word … which I spoke to David your father* — 1 Kings 6:12
+
+In the middle of the building account Yahweh's word to Solomon names David once, as the one to whom the promise was
+first made: *then I will establish my word with you, which I spoke to David your father* (6:12). In 2:4 David had hoped
+*that Yahweh may establish his word which he spoke concerning me*; in 6:12 Yahweh says he will — with an *if*. The
+cedar David once lived in while the ark was *within curtains* (2 Samuel 7:2) now lines the house built for the ark (6:9,
+15–18). See [[The Building of the Temple]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:2; 1 Kings 2:4;
+6:9–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1618,6 +1628,8 @@ son* (5:7). See [[Solomon's Treaty with Hiram]] and
   years — 1 Kings 2:1–12, [[David's Charge to Solomon]].
 - Remembered by Hiram, who *had always loved David*; his wars given as the reason he did not build; *a wise son* given
   to him — 1 Kings 5:1–7, [[Solomon's Treaty with Hiram]].
+- Named in Yahweh's word to Solomon at the building of the house: *I will establish my word with you, which I spoke to
+  David your father* — 1 Kings 6:12, [[The Building of the Temple]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1781,6 +1793,7 @@ son* (5:7). See [[Solomon's Treaty with Hiram]] and
   truth*; *as your father David walked*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–7; *Hiram had always loved David*; *could not build … because of the
   wars*; *a wise son* given to him.
+- [[The Building of the Temple]] — 1 Kings 6:12; dead; *my word … which I spoke to David your father*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

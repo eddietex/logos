@@ -97,3 +97,11 @@ geography behind it, and adopts neither site.** See [[Moriah]].
 share with Genesis 22 is the shape: an angel stops a destruction at the last moment, and the place becomes an altar of
 burnt offering where something else is offered instead. See [[David's Census and the Threshing Floor]], [[The Threshing Floor of Araunah]], and
 [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 6 now ingested — and it names no site
+
+The building account in Kings does not name the place where the house was built — not Jerusalem, not Moriah, not
+Araunah's threshing floor; it gives dimensions and dates (1 Kings 6:1–38). The identification of the temple's site with
+*Mount Moriah … on the threshing floor of Ornan the Jebusite* is Chronicles' alone (2 Chronicles 3:1, WEB checked), and
+the link to Genesis 22's *land of Moriah* rests on that verse. See [[The Building of the Temple]] and
+[[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]]. Source: stored WEB 1 Kings 6:1–38.

@@ -116,3 +116,15 @@ not cite it; 6:7 adds that the stone was *prepared at the quarry; and no hammer 
 the house while it was under construction*. The wiki records the word's two settings and does not claim 6:7 answers
 Exodus 20:25. See [[Solomon's Treaty with Hiram]]. Source: stored WEB Exodus 20:25; 1 Kings 5:17; 6:7. Hebrew WLC
 (OpenScriptures morphhb), lemma 1496, 2026-12-10.
+
+### Whole stone, and no iron heard — 1 Kings 6:7
+
+1 Kings 6:7 is now ingested in [[The Building of the Temple]]: *The house, when it was under construction, was built of
+stone prepared at the quarry; and no hammer or ax or any tool of iron was heard in the house while it was under
+construction*. The Hebrew uses the altar law's own words: *ʾeḇen šəlēmâ*, *whole stone* (the *ʾăḇānîm šəlēmôṯ*, *uncut
+stones*, of Deuteronomy 27:6 and Joshua 8:31), and *kəlî barzel*, *tool of iron* (*barzel*, Deuteronomy 27:5; Joshua
+8:31). But the house's stone is the dressed *gāzîṯ* of 5:17, *whole* because finished at the quarry, not uncut. The law
+kept iron off the altar; Kings keeps the sound of iron off the building site, and does not cite the law. *Maqqāḇâ*,
+*hammer*, is in the WLC only here and in the idol-making satires of Isaiah 44:12 and Jeremiah 10:4 (WEB checked). See
+[[The Building of the Temple]]. Source: stored WEB Deuteronomy 27:5–6; Joshua 8:31; 1 Kings 5:17; 6:7. Hebrew WLC
+(OpenScriptures morphhb), lemmas 68, 8003, 1270, 3627, 4717, 2026-12-10.

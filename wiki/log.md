@@ -34177,3 +34177,86 @@ Ecclesiastes). Checked at bible-api.com (`translation=web`), 2026-12-10, not sto
 2 Chronicles 2:1–18; 8:7–10; 9:8; 10:18; Psalm 55:20; 72:7; 81:6; 83:7; 110:1; Nehemiah 4:10; Ezekiel 27:9, 17; Amos
 1:9–10; Ezra 3:7; Acts 12:20. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. 2 Kings 23:13 from the WLC
 only. Next: [[1 Kings]], *The Building of the Temple* (6:1–38).
+
+## [2026-12-10] ingest | 1 Kings 6.1-38 — The Building of the Temple
+
+Unattended run (`/ingest auto`). The house dated *in the four hundred and eightieth year after the children of Israel had
+come out of the land of Egypt, in the fourth year of Solomon's reign … in the month Ziv*; sixty cubits by twenty by
+thirty, a porch, three storeys of side rooms (*ṣəlāʿôṯ*), stone *prepared at the quarry; and no hammer or ax or any tool
+of iron was heard*; Yahweh's word in the middle, *if you will walk in my statutes … I will establish my word with you,
+which I spoke to David your father. I will dwell among the children of Israel, and will not forsake my people Israel*;
+cedar within, *No stone was visible*; the inner sanctuary a gold-lined cube of twenty cubits *to set the ark of Yahweh's
+covenant there*; two olive-wood cherubim ten cubits high, wings wall to wall; *cherubim, palm trees, and open flowers*
+carved on every wall and door; the inner court; finished in Bul of the eleventh year, *So he spent seven years building
+it*. New passage [[The Building of the Temple]]; new connections
+[[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]] (parallel),
+[[The Four Hundred and Eightieth Year - 1 Kings 6.1, Judges 11.26, and Acts 13.19-20]] (tension),
+[[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]] (typology), and
+[[Length, Width, and Height Equal - 1 Kings 6.20 and Revelation 21.16]] (typology). Revised: book [[1 Kings]] (box
+checked; overview paragraph; key themes, people, places); people [[Solomon]] (section, timeline, appears-in, themes),
+[[David]] (section, timeline, appears-in), and [[Cherubim]] (section, timeline, appears-in, see-also); place [[Egypt]]
+(appears-in, events); themes [[The Dwelling of God]], [[Holiness]], [[Covenant]], [[Walking with God]],
+[[Law and Obedience]], [[Creation]], [[Work]], and [[Wealth and Possessions]]; connections
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]] (passages involved; new section with the
+four conditional words to Solomon), [[That I May Dwell Among Them - Tabernacle, Temple, Flesh, and New Creation]],
+[[An Altar of Uncut Stones - Exodus 20, Deuteronomy 27, and Joshua 8]], [[Finished Work, Seeing, and Blessing - Creation and the Tabernacle]],
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]],
+[[The Veil - Separation in Exodus and Access in Hebrews]],
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]],
+[[Yahweh Will Provide - Moriah and the Temple Mount]], [[Four Hundred Years - The Sojourn and the Exodus]] (the
+*not yet ingested* 1 Kings 6:1 anchor now linked), [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+[[Gold for the Calf and Gold for the Sanctuary]], [[The Tree of Life - Eden and the New Jerusalem]], and
+[[May Yahweh Establish His Word - Numbers 30 and 1 Samuel 1]] (new sections). Indexes: [[books/index|Books]] (1 Kings
+14 / 50), three people rows, one place row, eight theme rows, four new connection rows (one each in A–C, D–H, I–N, O–S)
+and thirteen revised, and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 590 passages, 525 people, 675
+places, 88 themes, 1199 connections).
+
+Judgment calls: boundary 6:1–38 as planned — the chapter's own frame of two dates; 7:1 turns to the palace. The word of
+6:11–13 stays inside the unit, framed by *So he built the house, and finished it* (6:9, 14). Title as planned; no
+collision now — 2 Chronicles 3 is the parallel and will need its own title or the `(Book)` form when ingested. A draft
+created a new connection *If You Will Walk in My Statutes - The Conditional Word to Solomon*; before commit it was found
+to duplicate the existing [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], so it was
+deleted, its table and analysis moved there as a section, and every link repointed. No page for the ark of the covenant
+(none exists in the wiki; the ark is an object, and the wiki has kept objects on theme and connection pages), for the
+porch, side rooms, doors, or inner court, or for the months Ziv and Bul. [[Jerusalem]] and [[Moriah]] were not revised:
+1 Kings 6 names no site; the Moriah identification is Chronicles', recorded on
+[[Yahweh Will Provide - Moriah and the Temple Mount]]. [[Lebanon]] not revised: chapter 6 has cedar but does not name the
+place. The Eden reading of the carvings and the cube typology with Revelation 21 are recorded as readings, with the text's
+silence stated on each page.
+
+Tensions in the text, recorded and left open: 480 years (6:1) against Jephthah's three hundred (Judges 11:26), the summed
+periods of Judges–Kings (over 510 without Joshua, Samuel, or Saul), and Acts 13:19–20's *about four hundred fifty* (whose
+attachment differs between the WEB and the KJV — the latter recalled, not checked); the Greek's *440* at 6:1 noted as
+commonly reported, not checked; Kings' chains and doors before the inner sanctuary against Chronicles' veil (2 Chronicles
+3:14); the cherubim's facing unstated in Kings, *toward the house* in Chronicles, *toward one another* in Exodus 25:20;
+the twenty-cubit inner cube inside a thirty-cubit house; a pattern given (Exodus 25:9; 1 Chronicles 28:11–19) against
+none in Kings; *seven years* for seven years and six months. Corrections caught before commit: the overlay verb *ṣāp̄â*
+was first counted as nine in the chapter — it is twelve, three with cedar and nine with gold; 9:8 was first quoted as
+*will become a heap of ruins* — the WEB has *Though this house is so high*, so the page now quotes 9:7, *I will cast this
+house … out of my sight*; Leviticus 16:16 was first listed as having *šāḵan bəṯôḵ bənê yiśrāʾēl* — it has the three words
+in one verse but not the phrase, now stated so; Isaiah 44:12 and Jeremiah 10:4 were first paraphrased and are now in the
+WEB's words.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma or consonantal searches): *zîw* (2099) only 1 Kings 6:1,
+37; *bûl* (945) only 1 Kings 6:38; *yeraḥ* (3391) in Kings only 1 Kings 6:37, 38; 8:2; 2 Kings 15:13; the formula
+*ləṣēʾṯ … mēʾereṣ miṣrayim* with a date only Exodus 16:1; 19:1; Numbers 1:1; 9:1; 33:38; 1 Kings 6:1; *ṣēlāʿ* (6763)
+incl. Genesis 2:21–22; Exodus 25:12; 26:20, 26–27, 35; 1 Kings 6:5, 8, 15–16, 34; Ezekiel 41:5–11, 26; *ʾeḇen* with
+*šālēm* Deuteronomy 25:15; 27:6; Joshua 8:31; 1 Kings 6:7; Proverbs 11:1; *barzel* with *nûp̄* only Deuteronomy 27:5;
+Joshua 8:31; *kəlî barzel* Numbers 35:16; Joshua 6:19, 24; 1 Kings 6:7; *maqqāḇâ* (4717) only 1 Kings 6:7; Isaiah 44:12;
+Jeremiah 10:4; *garzen* (1631) only Deuteronomy 19:5; 20:19; 1 Kings 6:7; Isaiah 10:15; *šāḵan* + *tôḵ* + *Israel* only
+Exodus 29:45; Leviticus 16:16; Numbers 35:34; 1 Kings 6:13; Ezekiel 43:7; *ʿāzaḇ* with *ʿam* incl. 1 Kings 6:13; Psalm
+94:14; *dəḇîr* (1687) only 1 Kings 6–8; 2 Chronicles 3:16; 4:20; 5:7, 9; Psalm 28:2; *hêḵāl* (1964) incl. 1 Samuel 1:9;
+3:3; 2 Samuel 22:7; *pəqāʿîm* (6497) only 1 Kings 6:18; 7:24; *ṣîṣ* (6731) incl. Exodus 28:36; Numbers 17:23; 1 Kings
+6:18, 29, 32, 35; Isaiah 40:6–8; cherubim with palm trees (3742 + 8561) only 1 Kings 6:29, 32, 35; 7:36; Ezekiel 41:18,
+20, 25; *ʿăṣê šemen* with cherubim only 1 Kings 6:23, 32; *kālâ* with *məlāʾḵâ* Genesis 2:2; Exodus 40:33; 1 Kings 7:40;
+and Chronicles; *ṣāp̄â* (6823) in 1 Kings 6 at 6:15 (×2), 20 (×2), 21 (×2), 22 (×2), 28, 30, 32, 35; *gāzîṯ* (1496) at
+6:36 among its eleven verses.
+
+Sources: 1 Kings 6:1–38 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as cited
+on the pages (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, 1 and 2 Samuel, 1 Kings). Checked at
+bible-api.com (`translation=web`), 2026-12-10, not stored: Acts 7:46–49; 13:17–22; Ezekiel 41:15–26; 43:1–4, 7;
+Revelation 21:16, 22; 2 Chronicles 3:1–14; Psalm 28:2; 92:12–13; 94:14; Ezra 6:3–4; 1 Chronicles 28:11–12, 19; Isaiah
+10:15; 40:6–8; 44:12; Jeremiah 10:4; Hebrews 9:3–5. Recalled, not checked, and so marked on the pages: Ezekiel 28:13–14;
+47:1–12; Revelation 21:18; 22:2; Hebrews 9:12; the KJV
+of Acts 13:20; the Greek of 1 Kings 6:1. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]],
+*Solomon's Palace* (7:1–12).

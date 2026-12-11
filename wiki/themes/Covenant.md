@@ -813,6 +813,15 @@ Sidonians were among those Joshua was told would be driven out (Joshua 13:6); Ki
 the same verse as *Yahweh gave Solomon wisdom*. Amos later charges Tyre with forgetting *the brotherly covenant* (Amos 1:9,
 WEB checked). See [[Solomon's Treaty with Hiram]] and [[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The ark of Yahweh's covenant*, and the promise with an *if* — 1 Kings 6:12–13, 19
+
+The innermost room exists *to set the ark of Yahweh's covenant there* (6:19): the house is built around the covenant's
+box. And the word to Solomon in the middle of the building repeats the promise to David on a condition — *if you will
+walk in my statutes … then I will establish my word with you, which I spoke to David your father* (6:12) — the third such
+*if* in 1 Kings (2:4; 3:14), with a fourth to come (9:4–9). See [[The Building of the Temple]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:4; 3:14; 6:12–13,
+19; 9:4–9.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1136,6 +1145,8 @@ WEB checked). See [[Solomon's Treaty with Hiram]] and [[Peace and a Covenant - J
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:18–17:13; serving other gods as *transgressing his covenant* (17:2).
 - [[David's Charge to Solomon]] — 1 Kings 2:4; *If your children are careful of their way … there shall not fail you … a man on the throne of Israel*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:12; *bərîṯ* between Hiram and Solomon.
+- [[The Building of the Temple]] — 1 Kings 6:12–13, 19; *the ark of Yahweh's covenant*; *I will establish my word with
+  you* — if.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

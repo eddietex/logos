@@ -819,6 +819,14 @@ seventy thousand *who bore burdens*, eighty thousand *stone cutters in the mount
 labor are Egypt's — *mas*, *burdens* — and the text leaves the comparison to the reader. See [[Solomon's Treaty with Hiram]] and
 [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Seven years, and no tool heard — 1 Kings 6:7, 37–38
+
+The building is described as work done in silence: the stone *prepared at the quarry; and no hammer or ax or any tool of
+iron was heard in the house while it was under construction* (6:7). The labor of chapter 5 — quarrymen, burden-bearers,
+the levy — is moved off the site. It takes *seven years* (6:38), and the palace beside it *thirteen* (7:1). See
+[[The Building of the Temple]] and [[An Altar of Uncut Stones - Exodus 20, Deuteronomy 27, and Joshua 8]]. Source:
+stored WEB 1 Kings 5:13–18; 6:7, 37–38; 7:1.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1105,6 +1113,7 @@ labor are Egypt's — *mas*, *burdens* — and the text leaves the comparison to
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:14–15; the hired man paid before sunset.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:4; the threshing ox not muzzled.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6, 13–18; the levy, the burden-bearers, the quarrymen, and the overseers.
+- [[The Building of the Temple]] — 1 Kings 6:7, 37–38; stone dressed at the quarry; seven years building.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -813,6 +813,21 @@ place. Its first materials are foreign — cedar cut by Sidonians, stone shaped 
 dwell on earth at all. See [[Solomon's Treaty with Hiram]] and
 [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I will dwell among the children of Israel* — 1 Kings 6:1–38
+
+The house is built — sixty cubits by twenty by thirty, a porch, three storeys of side rooms, a main hall (*hêḵāl*) of
+forty cubits and an inner sanctuary (*dəḇîr*) of twenty, a gold-lined cube *to set the ark of Yahweh's covenant there*
+(6:2–3, 16–20). In the middle of the account comes the word: *I will dwell among the children of Israel, and will not
+forsake my people Israel* (6:13), word for word the tabernacle's promise, *wəšāḵantî bəṯôḵ bənê yiśrāʾēl* (Exodus
+29:45). The promise is made *concerning this house* and on a condition laid on the king (6:12); its object is the people,
+not the building. The house doubles the tabernacle's thirty-cubit length and triples its ten-cubit height (Exodus
+26:16–18), keeps its division into a holy place and *the most holy place* (6:16; Exodus 26:33), and multiplies its
+cherubim. No glory fills it yet; that waits for 8:10–11. See [[The Building of the Temple]],
+[[That I May Dwell Among Them - Tabernacle, Temple, Flesh, and New Creation]],
+[[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]], and
+[[Length, Width, and Height Equal - 1 Kings 6.20 and Revelation 21.16]]. Source: stored WEB Exodus 26:16–18, 33; 29:45;
+1 Kings 6:1–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -978,6 +993,8 @@ dwell on earth at all. See [[Solomon's Treaty with Hiram]] and
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–30; *Yahweh's Tent*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1–2, 15; *not yet a house built for Yahweh's name*; the ark of the covenant.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; *a house for the name of Yahweh*; cedar and costly stones gathered.
+- [[The Building of the Temple]] — 1 Kings 6:1–38; the house built in seven years; *I will dwell among the children of
+  Israel*.
 
 ## Related themes
 

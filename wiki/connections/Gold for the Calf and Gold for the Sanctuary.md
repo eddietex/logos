@@ -82,3 +82,13 @@ Hebrew shares *nizmê hazzāhāb* and the verb *šālak* with Exodus 32 (WLC). S
 [[Wealth and Possessions]], [[Work]], [[Idolatry]], and [[Law and Obedience]] meet in the uses
 of a shared material. Renewed giving expresses a changed communal response without allowing
 an object-by-object history of the gifts or a claim of purchased pardon.
+
+### Gold for the temple — 1 Kings 6:20–35
+
+Solomon's house is overlaid with gold throughout — the inner sanctuary, the house, the altar, the cherubim, the floor,
+the doors, and the carvings (1 Kings 6:20–35; *ṣāp̄â* with gold nine times, WLC). Kings gives no source and no weight for
+the gold; Chronicles gives *six hundred talents* for the most holy place (2 Chronicles 3:8, WEB checked). The sanctuary's
+gold in Exodus came as the people's willing offering (Exodus 35:22); the temple's, in Kings, is the king's, and 10:14
+will give his annual income in gold. Jeroboam's golden calves follow within a generation (12:28). See
+[[The Building of the Temple]]. Source: stored WEB Exodus 35:22; 1 Kings 6:20–35; 10:14; 12:28. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

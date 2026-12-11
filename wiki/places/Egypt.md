@@ -932,6 +932,8 @@ limit of the comparison. See [[Solomon's Wisdom]] and
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *Pharaoh king of Egypt*, and his daughter.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:21, 26; *the border of Egypt*; the horses.
 - [[Solomon's Wisdom]] — 1 Kings 4:30; *all the wisdom of Egypt*, excelled by Solomon's.
+- [[The Building of the Temple]] — 1 Kings 6:1; *the four hundred and eightieth year after the children of Israel had
+  come out of the land of Egypt*: the temple dated from the exodus.
 
 ## Related places
 
@@ -1033,3 +1035,6 @@ limit of the comparison. See [[Solomon's Wisdom]] and
 - Named in the oath Moses recalls (11). See [[Reuben, Gad, and the Land Beyond the Jordan]].
 - Solomon makes a marriage alliance with Pharaoh — 1 Kings 3:1, [[Solomon Asks for Wisdom]]
 - The southern limit of Solomon's dominion — 1 Kings 4:21
+- The going out of Egypt used as the epoch for dating the temple's foundation, *the four hundred and eightieth year* —
+  1 Kings 6:1, [[The Building of the Temple]]; see
+  [[The Four Hundred and Eightieth Year - 1 Kings 6.1, Judges 11.26, and Acts 13.19-20]]

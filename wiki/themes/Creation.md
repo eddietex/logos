@@ -277,6 +277,18 @@ WLC only here and in Genesis 1:26, where the human is given *dominion* over them
 [[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]]. Source: stored WEB
 Genesis 1:26; 2:19–20; 1 Kings 4:33. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Finished, and carved with a garden — 1 Kings 6:5, 9, 14, 18, 29, 38
+
+*So he built the house, and finished it* (6:9, 14); *the house was finished … So he spent seven years building it*
+(6:38). *Kālâ*, *finish*, is the verb of *God finished his work which he had done* (Genesis 2:2) and *So Moses finished
+the work* (Exodus 40:33); the seven is the narrator's rounding of seven years and six months. Inside, the walls are cedar
+*carved with buds and open flowers* and *cherubim, palm trees, and open flowers* (6:18, 29), and the side rooms are
+*ṣəlāʿôṯ*, the noun of the man's *rib* (Genesis 2:21–22). The chapter does not mention creation or Eden; the vocabulary
+is recorded on [[Finished Work, Seeing, and Blessing - Creation and the Tabernacle]] and
+[[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]]. See [[The Building of the Temple]].
+Source: stored WEB Genesis 2:2, 21–22; Exodus 40:33; 1 Kings 6:5–38. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.
+
 ## Key passages
 
 - [[The Song of Hannah]] — 1 Samuel 2:8; *the pillars of the earth are Yahweh's*.
@@ -442,6 +454,7 @@ Genesis 1:26; 2:19–20; 1 Kings 4:33. Hebrew WLC (OpenScriptures morphhb), 2026
 - [[A Good Name]] — Proverbs 22:2; Yahweh the maker of rich and poor.
 - [[Through Wisdom a House Is Built]] — Proverbs 24:3–4; The house built with creation's three gifts.
 - [[Solomon's Wisdom]] — 1 Kings 4:33; trees from cedar to hyssop; beasts, birds, creeping things, and fish.
+- [[The Building of the Temple]] — 1 Kings 6:9, 14, 18, 29, 38; *finished*; seven years; carved trees and flowers.
 
 ## Related themes
 

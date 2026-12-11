@@ -870,6 +870,16 @@ Micah's mother's silver (Judges 17:3). Jericho's metal was *holy to Yahweh* (Jos
 into the house Solomon builds (1 Kings 7:51, WEB checked). See [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
+### *For the most holy place* — 1 Kings 6:16–22
+
+Solomon's house carries the tabernacle's graded holiness into stone and cedar: the main hall, and behind it *an inner
+sanctuary, even … the most holy place* (*qōḏeš haqqŏḏāšîm*, 6:16; Exodus 26:33–34), a twenty-cubit cube lined with gold,
+*to set the ark of Yahweh's covenant there* (6:19–20). The boundary is marked by *chains of gold across before the inner
+sanctuary* and by olive-wood doors (6:21, 31–32); Kings has no veil, Chronicles does (2 Chronicles 3:14, WEB checked).
+The building itself is kept quiet: *no hammer or ax or any tool of iron was heard in the house* (6:7). See
+[[The Building of the Temple]] and [[The Veil - Separation in Exodus and Access in Hebrews]]. Source: stored WEB Exodus
+26:31–34; 1 Kings 6:7, 16–32.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1077,6 +1087,7 @@ morphhb), 2026-12-01.
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:9–14; *"your camp shall be holy"*.
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:17; the *qǝdēšâ* and *qādēš* forbidden.
 - [[The Announcement of Samson's Birth]] — Judges 13:5, 7; a Nazirite from the womb to the day of his death.
+- [[The Building of the Temple]] — 1 Kings 6:16, 19–22; *the most holy place*; the gold-lined cube for the ark.
 
 ## Related themes
 

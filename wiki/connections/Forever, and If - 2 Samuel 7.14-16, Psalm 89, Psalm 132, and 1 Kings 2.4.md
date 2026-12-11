@@ -24,6 +24,11 @@ tags: [connection]
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:24–29** — *forever* five times; *confirm it forever, and do as you have spoken*
 - [[Solomon's Wisdom]] — **1 Kings 4:31** — *he was wiser than all men; than Ethan the Ezrahite* — the man to whom Psalm
   89's heading credits the psalm (*maśkîl ləʾêṯān hāʾezrāḥî*, WLC 89:1).
+- [[Solomon Asks for Wisdom]] — **1 Kings 3:14** — *If you will walk in my ways, to keep my statutes and my commandments,
+  as your father David walked, then I will lengthen your days* (stored WEB)
+- [[The Building of the Temple]] — **1 Kings 6:12–13** — *if you will walk in my statutes, and execute my ordinances,
+  and keep all my commandments to walk in them; then I will establish my word with you, which I spoke to David your
+  father. I will dwell among the children of Israel, and will not forsake my people Israel* (stored WEB)
 
 ## Analysis
 
@@ -76,6 +81,27 @@ have … thrown his throne down to the ground* (89:44, WEB checked), is credited
 it; the heading gives no date. Whether he is also the Levite singer *Ethan the son of Kishi* of 1 Chronicles 6:44 is not
 settled. See [[Ethan (the Ezrahite)]] and [[Solomon's Wisdom]]. Source: stored WEB 1 Kings 4:31. 1 Chronicles 6:44
 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### Four *if*s to Solomon — 1 Kings 2:4, 3:14, 6:12–13, 9:4–9
+
+1 Kings repeats the condition to or about Solomon at each high point of his reign:
+
+| | speaker | condition | promise |
+|---|---|---|---|
+| 2:4 | David, quoting Yahweh | *If your children are careful of their way, to walk before me in truth* | *there shall not fail you … a man on the throne of Israel* |
+| 3:14 | Yahweh, at Gibeon | *If you will walk in my ways, to keep my statutes and my commandments* | *I will lengthen your days* |
+| 6:12–13 | Yahweh's word, at the building | *if you will walk in my statutes, and execute my ordinances, and keep all my commandments* | *I will establish my word with you … I will dwell among the children of Israel* |
+| 9:4–9 | Yahweh, the second appearance | *if you will walk before me, as David your father walked* | *I will establish the throne of your kingdom … forever*; the negative spelled out |
+
+*Hālaḵ*, *walk*, is in each; *statutes*, *ordinances*, and *commandments* are Deuteronomy's triple (Deuteronomy 5:31;
+6:1; 7:11) and David's charge (2:3). 6:12 answers 2:4 in the first person: David hoped *that Yahweh may establish his
+word* (*yāqîm … ʾeṯ-dəḇārô*), and Yahweh says *I will establish my word with you* (*wahăqimōṯî ʾeṯ-dəḇārî*) — if. At
+6:13 the promise is not first the throne but the presence, *I will dwell among the children of Israel*, the words of
+Exodus 29:45, spoken *concerning this house*. The narrative's answer is 11:4, *his heart was not perfect with Yahweh his
+God*, and 11:11–13, the kingdom torn but *one tribe* kept *for David my servant's sake*: Kings keeps both the condition
+and the promise. See [[The Building of the Temple]] and
+[[May Yahweh Establish His Word - Numbers 30 and 1 Samuel 1]]. Source: stored WEB Exodus 29:45; Deuteronomy 5:31; 6:1;
+7:11; 1 Kings 2:3–4; 3:14; 6:12–13; 9:4–9; 11:4, 11–13. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Significance
 

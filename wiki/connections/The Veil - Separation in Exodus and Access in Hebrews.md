@@ -22,6 +22,8 @@ tags: [connection]
 The Hebrews and Gospel passages are verified WEB comparisons, not yet ingested; Leviticus 16 is now ingested.
 
 - [[The Tabernacle Raised and the Glory]] — Exodus 40:3, 20–24, 35; veil installed and Moses barred by filling glory.
+- [[The Building of the Temple]] — 1 Kings 6:21, 31–32: *chains of gold across before the inner sanctuary*; doors of
+  olive wood; no veil named. 2 Chronicles 3:14 has the veil *(not yet ingested; WEB checked)*
 
 ## Analysis
 
@@ -113,3 +115,13 @@ but its later meaning must not erase its original architectural function.
 
 See [[The Mercy Seat - Kapporet and Hilasterion from Leviticus 16 to Romans 3]] and
 [[That I May Dwell Among Them - Tabernacle, Temple, Flesh, and New Creation]].
+
+### Chains and doors, not a veil — 1 Kings 6:21, 31–32
+
+In Solomon's house the boundary of the most holy place is described as *chains of gold across before the inner
+sanctuary* (6:21) and *two doors of olive wood* carved with cherubim, palm trees, and open flowers (6:31–32). Kings names
+no veil. Chronicles' account of the same building does: *He made the veil of blue, purple, crimson, and fine linen, and
+ornamented it with cherubim* (2 Chronicles 3:14, WEB checked) — the materials and figures of Exodus 26:31. The two
+accounts are recorded side by side; whether the temple had both doors and a veil, neither says. The Gospels' *veil of the
+temple* (Matthew 27:51, not yet ingested) is the second temple's. See [[The Building of the Temple]] and
+[[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]]. Source: stored WEB Exodus 26:31; 1 Kings 6:21, 31–32.

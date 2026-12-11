@@ -92,6 +92,21 @@ Samuel, and the only one in motion; Moses' blessing has Yahweh *ride on the heav
 [[David's Song of Deliverance]] and [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]].
 Source: stored WEB Deuteronomy 33:26; 2 Samuel 22:11. Hebrew WLC, 2026-12-09.
 
+### Two of olive wood, and carved on every wall — 1 Kings 6:23–35
+
+In Solomon's inner sanctuary there are two new cherubim, unlike the tabernacle's pair of *hammered gold … of one piece
+with the mercy seat* (Exodus 25:18–19): *two cherubim of olive wood, each ten cubits high*, each wing five cubits, *of one
+measure and one form*, set side by side so that *the wing of the one touched the one wall, and the wing of the other
+cherub touched the other wall; and their wings touched one another in the middle of the house*, overlaid with gold
+(1 Kings 6:23–28). The ark with its own two will be set *under the cherubim's wings* (8:6). Kings does not say which way
+they faced; Chronicles says *toward the house* (2 Chronicles 3:13, WEB checked), where Exodus's faced *toward one
+another* (25:20). Every wall and both sets of doors are carved with *cherubim, palm trees, and open flowers* (6:29, 32,
+35) — in the WLC, cherubim and palm trees together occur only here, on the bronze stands (7:36), and in Ezekiel's temple
+(41:18–25). The first cherubim stood *to guard the way to the tree of life* (Genesis 3:24); the Eden reading of the
+temple's carvings is recorded on [[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]]. See
+[[The Building of the Temple]]. Source: stored WEB Genesis 3:24; Exodus 25:18–20; 1 Kings 6:23–35; 7:36; 8:6. Hebrew
+WLC (OpenScriptures morphhb), lemmas 3742, 8561, 2026-12-10.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Figures made on the curtains and inner veil (36:8, 35).
@@ -109,6 +124,8 @@ Source: stored WEB Deuteronomy 33:26; 2 Samuel 22:11. Hebrew WLC, 2026-12-09.
 - The title given again as the ark leaves Kiriath Jearim — 2 Samuel 6:2, [[Uzzah and the Ark]]
 - *"Cherubim of glory overshadowing the mercy seat"* — Hebrews 9:5, *not yet ingested*
 - Yahweh *rode on a cherub, and flew* — 2 Samuel 22:11, [[David's Song of Deliverance]]
+- Two of olive wood, ten cubits high, made for the inner sanctuary; carved with palm trees and open flowers on every wall
+  and door — 1 Kings 6:23–35, [[The Building of the Temple]]
 
 ## Appears in
 
@@ -127,6 +144,8 @@ Source: stored WEB Deuteronomy 33:26; 2 Samuel 22:11. Hebrew WLC, 2026-12-09.
 - [[The Ark Is Captured]] — 1 Samuel 4:4; *Yahweh of Armies, who sits above the cherubim*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:2; *the name of Yahweh of Armies who sits above the cherubim*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:11; *He rode on a cherub, and flew*.
+- [[The Building of the Temple]] — 1 Kings 6:23–35; two of olive wood, wings touching wall to wall; carved with palm
+  trees and open flowers.
 
 ## Related people
 
@@ -141,5 +160,6 @@ Source: stored WEB Deuteronomy 33:26; 2 Samuel 22:11. Hebrew WLC, 2026-12-09.
 - [[Idolatry]] — commanded images beside the ban on images
 - [[Mediation and Advocacy]] — the meeting place *"from between the two cherubim"*
 
-See also [[Eden]], [[The Tree of Life - Eden and the New Jerusalem]], and
+See also [[Eden]], [[The Tree of Life - Eden and the New Jerusalem]],
+[[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]], and
 [[The Mercy Seat - Kapporet and Hilasterion from Leviticus 16 to Romans 3]].

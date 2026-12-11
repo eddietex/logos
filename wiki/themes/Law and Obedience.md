@@ -1711,6 +1711,15 @@ out in advance, *on the day you go out … you will surely die* (2:37), the form
 [[In the Day You Will Surely Die - Genesis 2.17, 20.7, and 1 Kings 2.37, 42]]. Source: stored WEB Genesis 2:17; 1 Kings
 2:3, 36–46.
 
+### *My statutes … my ordinances … all my commandments* — 1 Kings 6:12, 38
+
+The word to Solomon names the triple of Deuteronomy — *ḥuqqōṯay*, *mišpāṭay*, *miṣwōṯay* — as the condition of the
+promise (6:12). The chapter closes on the same noun used of the building: *the house was finished … according to all its
+specifications* (*ləḵol-mišpāṭāw*, 6:38). The house is built *according to* its *mišpāṭîm*; the king is asked to walk in
+Yahweh's. See [[The Building of the Temple]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 6:12, 38. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2096,6 +2105,8 @@ out in advance, *on the day you go out … you will surely die* (2:37), the form
 - [[David's Charge to Solomon]] — 1 Kings 2:3–4; *keep the instruction of Yahweh … as written in the law of Moses, that you may prosper*.
 - [[The Death of Shimei]] — 1 Kings 2:37, 43; *on the day you go out … you will surely die*; *the commandment that I have
   instructed you with*.
+- [[The Building of the Temple]] — 1 Kings 6:12, 38; *my statutes … my ordinances … all my commandments*; *according to
+  all its specifications*.
 
 ## Related themes
 

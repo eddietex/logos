@@ -26,6 +26,8 @@ tags: [connection]
   tabernacle"* — [[The Tabernacle Raised and the Glory]]
 - **Leviticus 26:11–12** — *"I will set my tent among you, and my soul won't abhor you. I will walk
   among you, and will be your God, and you will be my people."* — [[Blessings for Obedience (Leviticus)]]
+- **1 Kings 6:13** — *"I will dwell among the children of Israel, and will not forsake my people Israel."* —
+  [[The Building of the Temple]]
 - **1 Kings 8:10–11, 27** — *"the cloud filled Yahweh's house"*; *"will God in very deed dwell on the
   earth? Behold, heaven and the heaven of heavens can't contain you; how much less this house that I
   have built!"* *(not yet ingested)*
@@ -185,3 +187,16 @@ Source: stored WEB Leviticus 26, 2026-10-30.
 
 See [[The Dwelling of God]], [[The Glory of God]], [[Holiness]], and
 [[They Saw God - Exodus 24, Exodus 33, and John 1.18]].
+
+### The promise repeated at the building — 1 Kings 6:11–13
+
+In the middle of the temple's construction Yahweh's word to Solomon repeats Exodus 29:45 word for word:
+*wəšāḵantî bəṯôḵ bənê yiśrāʾēl*, *I will dwell among the children of Israel* (1 Kings 6:13), and adds *and will not
+forsake my people Israel*. The promise is spoken *concerning this house* but made conditional on the king — *if you will
+walk in my statutes* (6:12) — and its object is the people, not the building. In the WLC *šāḵan*, *bəṯôḵ*, and *the
+children of Israel* stand in one verse only at Exodus 29:45; Leviticus 16:16; Numbers 35:34; 1 Kings 6:13; and Ezekiel
+43:7 (*where I will dwell among the children of Israel forever*, WEB checked). The inner sanctuary is a twenty-cubit cube
+(6:20); Revelation's city, which has *no temple in it*, is a cube too (21:16, 22). See [[The Building of the Temple]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], and
+[[Length, Width, and Height Equal - 1 Kings 6.20 and Revelation 21.16]]. Source: stored WEB Exodus 29:45; 1 Kings
+6:11–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

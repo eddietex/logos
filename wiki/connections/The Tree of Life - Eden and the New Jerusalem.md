@@ -140,3 +140,11 @@ for the tree of life — so that the way back to the tree runs through one.
 Revisit for Revelation 2 and 22, and for the *xylon* passages in Acts, Galatians, and 1 Peter.
 See also [[Curse]] — Revelation 22:3, *"there will be no curse any more"*, stands in the same
 breath as the tree's restoration, undoing Genesis 3:14–19 in the same verses that undo 3:24.
+
+### Carved palm trees and cherubim — 1 Kings 6:29
+
+Solomon's house is carved on every wall with *cherubim, palm trees, and open flowers* (1 Kings 6:29, 32, 35), and two
+great cherubim stand in its innermost room (6:23–28). In Genesis cherubim were posted *to guard the way to the tree of
+life* (3:24). Kings does not name the tree of life or Eden; the reading of the temple as Eden restored is recorded on
+[[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]]. See [[The Building of the Temple]].
+Source: stored WEB Genesis 3:24; 1 Kings 6:23–35.

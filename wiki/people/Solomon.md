@@ -507,6 +507,25 @@ stones, costly stones*, by his builders, Hiram's, and the Gebalites (5:17–18).
 Source: stored WEB 2 Samuel 7:13; 1 Kings 5:1–18; 9:19, 22; 11:14, 23, 25; Exodus 1:11; Proverbs 10:1. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *So he built the house, and finished it* — 1 Kings 6:1–38
+
+The house is begun *in the four hundred and eightieth year after the children of Israel had come out of the land of
+Egypt, in the fourth year of Solomon's reign* (6:1) — his reign dated, for once, on the exodus calendar — and finished
+*in the eleventh year … So he spent seven years building it* (6:38). Between the two dates he speaks no word in the
+chapter; he builds, panels, overlays, carves, and sets the cherubim, and the narrator twice says *So he built the house,
+and finished it* (6:9, 14). The one speech is Yahweh's, set between those two sentences: *if you will walk in my statutes
+… then I will establish my word with you, which I spoke to David your father. I will dwell among the children of Israel,
+and will not forsake my people Israel* (6:12–13). It is the third conditional word to him (2:4; 3:14), and 9:4–9 will be
+the fourth; the narrative's answer is 11:4, *his heart was not perfect with Yahweh his God*. See
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+
+The house is sixty cubits by twenty by thirty, with a gold-lined inner cube of twenty for the ark (6:2, 20), two olive-wood
+cherubim ten cubits high whose wings span it (6:23–27), and walls carved with *cherubim, palm trees, and open flowers*
+(6:29). Seven years for Yahweh's house; the next verse gives *thirteen years* for his own (7:1). See
+[[The Building of the Temple]], [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]], and
+[[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]]. Source: stored WEB 1 Kings 2:4; 3:14;
+6:1–38; 7:1; 9:4–9; 11:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -530,6 +549,8 @@ Source: stored WEB 2 Samuel 7:13; 1 Kings 5:1–18; 9:19, 22; 11:14, 23, 25; Exo
   thousand proverbs and a thousand and five songs; the nations come to hear. [[Solomon's Wisdom]]
 - 1 Kings 5:1–18 — answers Hiram's embassy: *I intend to build a house for the name of Yahweh*; cedar for wheat and oil;
   *Yahweh gave Solomon wisdom*; a treaty; a levy *out of all Israel*. [[Solomon's Treaty with Hiram]]
+- 1 Kings 6:1–38 — builds the house from the fourth year to the eleventh, seven years; receives Yahweh's word, *if you
+  will walk in my statutes … I will dwell among the children of Israel*. [[The Building of the Temple]]
 - 1 Kings 11:1–13 *(not yet ingested)* — his heart turned by his wives in old age.
 - Proverbs 1:1 — named in the book's heading. [[The Purpose of the Proverbs]]
 - Proverbs 25:1 — named in the heading of the collection copied by Hezekiah's men. [[The Glory of Kings]]
@@ -656,6 +677,10 @@ Source: stored WEB 2 Samuel 7:13; 1 Kings 5:1–18; 9:19, 22; 11:14, 23, 25; Exo
 - [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]]
 - [[No Adversary - 1 Kings 5.4 and 11.14-25]]
 - [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]
+- [[The Building of the Temple]] — 1 Kings 6:1–38; *he began to build Yahweh's house*; *if you will walk in my statutes*;
+  *So he spent seven years building it*.
+- [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]]
+- [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
 
 ## Related people
 
@@ -710,3 +735,6 @@ Source: stored WEB 2 Samuel 7:13; 1 Kings 5:1–18; 9:19, 22; 11:14, 23, 25; Exo
 - [[Covenant]] — *the two of them made a treaty* (1 Kings 5:12)
 - [[Slavery and Servitude]] and [[Work]] — *a levy out of all Israel*; *seventy thousand who bore burdens* (1 Kings
   5:13–16)
+- [[Walking with God]] and [[Law and Obedience]] — *if you will walk in my statutes, and execute my ordinances* (1 Kings
+  6:12)
+- [[Work]] — *So he spent seven years building it* (1 Kings 6:38)

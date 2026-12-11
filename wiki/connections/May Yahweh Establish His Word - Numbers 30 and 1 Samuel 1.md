@@ -61,3 +61,12 @@ and [[Nazirite by Vow, Nazirite from the Womb - Numbers 6, Judges 13, and 1 Samu
 **Sources.** Numbers 30 quoted from stored WEB. 1 Samuel 1:11, 21–23 verified in the WEB at bible-api.com on
 2026-11-05, not stored. Hebrew of Numbers 30 and 1 Samuel 1:11, 23 from Miqra according to the Masorah via the
 Sefaria API, the same day. 1 Samuel 1:9, 17 are cited by reference only.
+
+### Yahweh establishes his word — 1 Kings 2:4 and 6:12
+
+The phrase passes from a vow to a promise. David hopes *that Yahweh may establish his word which he spoke concerning me*
+(1 Kings 2:4; *yāqîm YHWH ʾeṯ-dəḇārô*), and at the building of the temple Yahweh answers in the first person, *then I
+will establish my word with you, which I spoke to David your father* (6:12; *wahăqimōṯî ʾeṯ-dəḇārî*) — on the condition
+*if you will walk in my statutes*. See [[The Building of the Temple]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:4; 6:12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

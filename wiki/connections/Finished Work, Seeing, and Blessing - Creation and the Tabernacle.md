@@ -13,6 +13,8 @@ tags: [connection]
 - Exodus 40:17–35 — erection, completion, and filling; checked in stored WEB; now ingested in [[The Tabernacle Raised and the Glory]].
 
 - [[The Tabernacle Raised and the Glory]] — Exodus 40:17–35; completed erection followed by filling with glory.
+- [[The Building of the Temple]] — 1 Kings 6:9, 14, 38; *So he built the house, and finished it*; *So he spent seven
+  years building it*
 
 ## Analysis
 
@@ -69,3 +71,15 @@ meet here without requiring an allegory for every object.
 
 **Sources:** Genesis 1:31–2:3 and Exodus 35:1–3; 39:32–43; 40:17–35 read in
 `raw/bible/Genesis.md` and `raw/bible/Exodus.md` (WEB), 2026-10-25.
+
+### The temple finished — 1 Kings 6:9, 14, 37–38
+
+Solomon's house is *finished* with the same verb, *kālâ*: *So he built the house, and finished it* (*waykallēhû*, 6:9,
+14), and *in the eleventh year … the house was finished* (*kālâ*, 6:38). The chapter dates the work *in the fourth year,
+in the month Ziv* to *the eleventh year, in the month Bul* and sums it, *So he spent seven years building it* — seven
+years and six months by its own months, rounded to seven. The WLC pairs *kālâ* with *məlāʾḵâ*, *work*, at Genesis 2:2
+and Exodus 40:33, and for Solomon's house at 1 Kings 7:40 (Hiram's work) and in Chronicles; 6:9 and 14 do not use the
+noun. There is no *seeing* and no *blessing* in 1 Kings 6 — Solomon will bless the assembly at 8:14 and 8:55. Whether the
+seven years answer the seven days, the text does not say; it records the number. See [[The Building of the Temple]].
+Source: stored WEB Genesis 2:2; Exodus 40:33; 1 Kings 6:1–38; 7:40. Hebrew WLC (OpenScriptures morphhb), lemmas 3615,
+4399, 2026-12-10.

@@ -80,3 +80,12 @@ the payment is *food for my household*, wheat and beaten oil, *year by year* (5:
 Chronicles' version, in which Solomon writes first and cites the cedar sent to David, is compared in
 [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]]. Source: stored WEB 2 Samuel 5:11; 7:2; 1 Kings 5:1–12. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 6 now ingested — *All was cedar*
+
+The cedar arrives. *He covered the house with beams and planks of cedar* (6:9); the floors *rested on the house with
+timber of cedar* (6:10); *He built the walls of the house within with boards of cedar … There was cedar on the house
+within, carved with buds and open flowers. All was cedar. No stone was visible* (6:15, 18); the inner sanctuary is
+panelled *with boards of cedar from the floor to the ceiling* (6:16); and the inner court has *a course of cedar beams*
+(6:36). David's complaint, *I dwell in a house of cedar, but God's ark dwells within curtains* (2 Samuel 7:2), is
+answered in the material it named. See [[The Building of the Temple]]. Source: stored WEB 2 Samuel 7:2; 1 Kings 6:9–36.

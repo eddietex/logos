@@ -21,6 +21,8 @@ tags: [connection]
 - [[David's Song of Deliverance]] — **2 Samuel 22:11** — *He rode on a cherub, and flew* (*wayyirkaḇ ʿal-kərûḇ*). Stored WEB.
 - **Psalm 80:1** and **99:1** *(not yet ingested; WEB checked)* — *you who sit above the cherubim, shine out*; *Yahweh
   reigns! … He sits enthroned among the cherubim*.
+- [[The Building of the Temple]] — 1 Kings 6:23–28: two cherubim of olive wood, ten cubits high, wings spanning the
+  inner sanctuary *(stored WEB)*
 
 ## Analysis
 
@@ -58,3 +60,11 @@ Nacon as freight on a cart. See [[Cherubim]], [[The Names of God]], [[The Dwelli
 Psalm 80:1; 99:1; Isaiah 37:16 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and
 `Isa`, 2026-12-01; occurrence claims cover those files only.
+
+### The room made to the title's scale — 1 Kings 6:23–28
+
+The title had been carried on the ark's journeys; 1 Kings 6 builds a room for it. Two new cherubim, of olive wood and
+overlaid with gold, *each ten cubits high*, stand side by side in the twenty-cubit inner sanctuary with their outer wings
+touching the walls and their inner wings touching *in the middle of the house* (6:23–28). The ark, with its own two
+cherubim, will be brought *under the cherubim's wings* (8:6). The phrase *who sits above the cherubim* is not used in
+1 Kings 6. See [[The Building of the Temple]] and [[Cherubim]]. Source: stored WEB 1 Kings 6:23–28; 8:6.

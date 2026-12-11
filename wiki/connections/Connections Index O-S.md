@@ -181,6 +181,7 @@ Connection pages filed under O–S, ignoring a leading *A*, *An*, or *The*. Part
 | [[Sold for a Servant - Joseph's Sale in Psalm 105 and Acts 7]] | quotation | Genesis 37:18–36 · Genesis 40:23–41:1 · Genesis 45:4–8 · Genesis 50:20 · Psalm 105:16–22 · Acts 7:9–10, 16 · Genesis 45:5, 7, 8 |
 | [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]] | parallel | [[Solomon's Treaty with Hiram]] (1 Kings 5:1–18) · 2 Chronicles 2:1–18 · 1 Chronicles 22:2–4 |
 | [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]] | parallel | [[Solomon Asks for Wisdom]] (1 Kings 3:4–15) · 2 Chronicles 1:1–13 |
+| [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]] | parallel | [[The Building of the Temple]] (1 Kings 6:1–38) · 2 Chronicles 3:1–14 · 1 Chronicles 28:11–19 |
 | [[The Son of Another Woman - Ishmael, Abimelech, and Jephthah]] | thread | [[The Birth of Isaac and the Sending of Hagar]] (Genesis 21:10) · [[The Death of Abraham and the Line of Ishmael]] (Genesis 25:6) · [[Gideon's Ephod and Death]] (Judges 8:31) · [[Abimelech Made King at Shechem]] (Judges 9:4) · [[Jephthah Called from Tob]] (Judges 11:2–3) · [[The Cave of Adullam]] (1 Samuel 22:2) |
 | [[The Song in Two Books - 2 Samuel 22 and Psalm 18]] | parallel | [[David's Song of Deliverance]] (2 Samuel 22:1–51) · Psalm 18 |
 | [[The Song of Hannah and the Song of Mary - 1 Samuel 2.1-10 and Luke 1.46-55]] | parallel | [[The Song of Hannah]] (1 Samuel 2:1–10) · [[Hannah Asks Yahweh for a Son]] (1 Samuel 1:11) · Luke 1:46–55 |

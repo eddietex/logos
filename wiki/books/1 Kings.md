@@ -244,6 +244,23 @@ builders, Hiram's, and [[The Gebalites]] (5:17–18). See
 [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], and
 [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]].
 
+[[The Building of the Temple]] (6:1–38) dates the house from the exodus — *the four hundred and eightieth year after the
+children of Israel had come out of the land of Egypt* (6:1), the only such date after the wilderness, and a figure that
+sits uneasily with Judges 11:26 and Acts 13:19–20 — and builds it in silence: stone *prepared at the quarry; and no hammer
+or ax or any tool of iron was heard in the house* (6:7). The house is sixty cubits by twenty by thirty, with side rooms
+(*ṣəlāʿôṯ*, the noun of Eve's *rib*), a main hall of forty cubits, and a gold-lined inner cube of twenty, *the most holy
+place*, *to set the ark of Yahweh's covenant there* (6:2–20). In the middle comes the one speech, Yahweh's: *if you will
+walk in my statutes … I will establish my word with you, which I spoke to David your father. I will dwell among the
+children of Israel* (6:12–13) — Exodus 29:45 word for word, and the third conditional word to Solomon. Cedar hides the
+stone, *All was cedar. No stone was visible* (6:18); gold covers the cedar; two olive-wood [[Cherubim]] ten cubits high
+span the inner room wall to wall (6:23–28); and every wall and door is carved with *cherubim, palm trees, and open
+flowers* (6:29–35), the vocabulary of Eden. Begun in Ziv of the fourth year, finished in Bul of the eleventh: *So he
+spent seven years building it* (6:37–38). See [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]],
+[[The Four Hundred and Eightieth Year - 1 Kings 6.1, Judges 11.26, and Acts 13.19-20]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]], and
+[[Length, Width, and Height Equal - 1 Kings 6.20 and Revelation 21.16]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -276,7 +293,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28
 - [x] [[Solomon's Wisdom]] — 1 Kings 4:29–34
 - [x] [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18
-- [ ] The Building of the Temple — 1 Kings 6:1–38
+- [x] [[The Building of the Temple]] — 1 Kings 6:1–38
 - [ ] Solomon's Palace — 1 Kings 7:1–12
 - [ ] Hiram's Bronze Work — 1 Kings 7:13–51
 - [ ] The Ark Brought into the Temple — 1 Kings 8:1–21
@@ -397,6 +414,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Love]] — *Hiram had always loved David* (5:1)
 - [[Slavery and Servitude]] and [[Work]] — *a levy out of all Israel*; *seventy thousand who bore burdens* (5:13–16)
 - [[The Nations]] — Tyre, the Sidonians, and the Gebalites build with Israel (5:1–18)
+- [[The Dwelling of God]] and [[Holiness]] — the house built; *the most holy place*; *I will dwell among the children of
+  Israel* (6:13, 16)
+- [[Covenant]], [[Walking with God]], and [[Law and Obedience]] — *the ark of Yahweh's covenant*; *if you will walk in my
+  statutes* (6:12, 19)
+- [[Creation]] and [[Work]] — *finished*; carved trees and flowers; seven years; no tool of iron heard (6:7, 29, 38)
+- [[Wealth and Possessions]] — *He overlaid the whole house with gold* (6:22)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -461,6 +484,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Adoram (over the forced labor)]] — *Adoniram was over the men subject to forced labor* (5:14)
 - [[The Sidonians]] — *like the Sidonians* (5:6)
 - [[The Gebalites]] — cut stone with Solomon's and Hiram's builders (5:18)
+- [[Solomon]] — *he began to build Yahweh's house*; the word with an *if*; *seven years building it* (6:1–38)
+- [[David]] — *my word … which I spoke to David your father* (6:12)
+- [[Cherubim]] — two of olive wood in the inner sanctuary; carved on every wall and door (6:23–35)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -491,3 +517,4 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Tyre]] — *Hiram king of Tyre* (5:1)
 - [[Lebanon]] — the cedar cut; the levy sent there in shifts (5:6–14)
 - [[The Land of the Gebalites]] — home of the Gebalite crew (5:18)
+- [[Egypt]] — the house dated from the going out of *the land of Egypt* (6:1)

@@ -1075,6 +1075,15 @@ checked). The *riches* promised unasked at Gibeon (3:13) are given as a ration l
 nothing. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 3:13; 4:22–26. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *He overlaid the whole house with gold* — 1 Kings 6:20–35
+
+Gold is laid on the inner sanctuary, the house, the altar, the cherubim, the floor *inside and outside*, the doors, and
+the carvings — *ṣāp̄â*, *overlay*, nine times with gold in the chapter (6:20–35) — and Kings gives no weight. Chronicles
+does: *six hundred talents* for the most holy place (2 Chronicles 3:8, WEB checked). It does not last: *Shishak king of
+Egypt … took away the treasures of Yahweh's house* in Rehoboam's fifth year (14:25–26). See
+[[The Building of the Temple]] and [[Gold for the Calf and Gold for the Sanctuary]]. Source: stored WEB 1 Kings 6:20–35;
+14:25–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1429,6 +1438,7 @@ nothing. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:24; *fifty shekels of silver*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:11–13; riches not asked for, and given.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:22–23, 26; a day's bread for the palace; forty thousand stalls.
+- [[The Building of the Temple]] — 1 Kings 6:20–35; the whole house overlaid with gold.
 
 ## Related themes
 

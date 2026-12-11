@@ -83,3 +83,12 @@ and [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
 Sources: stored WEB 2 Samuel 7:1–17. WEB 1 Chronicles 17:1–15; 22:9; 28:5 checked at bible-api.com (`translation=web`),
 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `2Sam` and `1Chr`,
 checked 2026-12-01.
+
+### 1 Kings 6:12 — *I will establish my word with you, which I spoke to David your father*
+
+The house Nathan's oracle promised (*He will build a house for my name*, 2 Samuel 7:13) is built in 1 Kings 6, and in the
+middle of the building Yahweh refers back to the oracle: *then I will establish my word with you, which I spoke to David
+your father* (6:12). The oracle had an *if* only for chastening (2 Samuel 7:14); 6:12 puts the *if* before the promise:
+*if you will walk in my statutes*. See [[The Building of the Temple]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:13–14; 1 Kings
+6:12.
