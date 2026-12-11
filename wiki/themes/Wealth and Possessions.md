@@ -1084,6 +1084,16 @@ Egypt … took away the treasures of Yahweh's house* in Rehoboam's fifth year (1
 [[The Building of the Temple]] and [[Gold for the Calf and Gold for the Sanctuary]]. Source: stored WEB 1 Kings 6:20–35;
 14:25–26. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Costly stones, even great stones* — 1 Kings 7:9–11
+
+The palace has no gold in its description; its wealth is stone and cedar. *All these were of costly stones, even of cut
+stone, according to measure, sawed with saws*; the foundation *of costly stones, even great stones, stones of ten cubits,
+and stones of eight cubits*; above, *costly stones … and cedar wood* (7:9–11). The most expensive stones are the ones
+buried in the foundation. *Yāsaḏ* with *yāqār* — founding with costly stone — is in the WLC only at 5:17, 7:10, and Isaiah
+28:16, where Yahweh lays *a precious cornerstone of a sure foundation* in Zion. See [[Solomon's Palace]] and
+[[Costly Stones for a Foundation - 1 Kings 5.17, 7.10, and Isaiah 28.16]]. Source: stored WEB 1 Kings 5:17; 7:9–11.
+WEB Isaiah 28:16 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1439,6 +1449,7 @@ Egypt … took away the treasures of Yahweh's house* in Rehoboam's fifth year (1
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:11–13; riches not asked for, and given.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:22–23, 26; a day's bread for the palace; forty thousand stalls.
 - [[The Building of the Temple]] — 1 Kings 6:20–35; the whole house overlaid with gold.
+- [[Solomon's Palace]] — 1 Kings 7:9–11; costly stones, great stones, cut to measure, and cedar.
 
 ## Related themes
 

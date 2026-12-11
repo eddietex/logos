@@ -19,27 +19,46 @@ Ammonite, Rehoboam's mother, is named only at 14:21. *Bat-parʿōh* is the phras
 and in the WLC it is otherwise used only of this woman (1 Kings 3:1; 7:8; 9:24; 11:1; 2 Chronicles 8:11) and of Bithiah
 (1 Chronicles 4:18). She does not speak or act in 3:1; she is brought.
 
-The verse places her in *David's city* for the time being, and the book follows her through the building: Solomon makes
-*a house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch* (7:8); *Pharaoh's daughter came up
-out of David's city to her house which Solomon had built for her* (9:24); and at the turning of his heart, *king Solomon
-loved many foreign women, together with the daughter of Pharaoh* (11:1) — all stored WEB, not yet ingested. The
-Chronicler gives a reason for the move: *My wife shall not dwell in the house of David king of Israel, because the places
-where Yahweh's ark has come are holy* (2 Chronicles 8:11, recalled; not checked). **Recorded, not resolved:** whether
-the notice of 3:1, placed before *Solomon loved Yahweh*, is neutral royal news or the first of the *foreign women* of
-11:1. See [[Solomon Asks for Wisdom]]. Source: stored WEB Exodus 2:5–10; 1 Kings 3:1; 7:8; 9:24; 11:1; 14:21. Hebrew WLC
-(OpenScriptures morphhb), 2026-12-10.
+The verse places her in *David's city* for the time being, and the book follows her through the building: Solomon
+makes *a house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch* (7:8); *Pharaoh's daughter
+came up out of David's city to her house which Solomon had built for her* (9:24); and at the turning of his heart,
+*king Solomon loved many foreign women, together with the daughter of Pharaoh* (11:1) — all stored WEB, not yet
+ingested. The Chronicler gives a reason for the move: *My wife shall not dwell in the house of David king of Israel,
+because the places where Yahweh's ark has come are holy* (2 Chronicles 8:11; recalled when first written, since
+checked — see the next section). **Recorded, not resolved:** whether the notice of 3:1, placed before *Solomon loved
+Yahweh*, is neutral royal news or the first of the *foreign women* of 11:1. See [[Solomon Asks for Wisdom]]. Source:
+stored WEB Exodus 2:5–10; 1 Kings 3:1; 7:8; 9:24; 11:1; 14:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *A house for Pharaoh's daughter … like this porch* — 1 Kings 7:8
+
+*He made also a house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch* (7:8). The house of 3:1's
+*until* is built: she had been brought *into David's city, until he had finished building his own house*, and her house is
+part of that building, listed fifth after the House of the Forest of Lebanon, the porch of pillars, the hall of judgment,
+and the king's own residence. *Bayiṯ yaʿăśeh ləḇaṯ-parʿōh*, *a house he made for Pharaoh's daughter*; *ʾăšer lāqaḥ
+šəlōmōh*, *whom Solomon had taken*, the verb of 3:1. It is the only building in the list made for someone other than the
+king, and, like the king's own residence (*of the like work*), it is measured against the hall just named — *like this
+porch*, the porch of judgment. The verse does not
+say where it stood or when she moved; 9:24 says she *came up out of David's city to her house which Solomon had built for
+her*. The Chronicler's reason for the move, *My wife shall not dwell in the house of David king of Israel, because the
+places where Yahweh's ark has come are holy* (2 Chronicles 8:11), is now checked at bible-api.com (2026-12-10) and
+matches the wording recorded above. Kings gives no reason. Whether the separate house honors an Egyptian
+princess, keeps a foreign wife at a distance from the ark, or both, is not said in Kings; Chronicles says the second.
+See [[Solomon's Palace]]. Source: stored WEB 1 Kings 3:1; 7:8; 9:24. WEB 2 Chronicles 8:11 checked at bible-api.com
+(`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Timeline / key events
 
 - 1 Kings 3:1 — taken by Solomon in a marriage alliance with her father; brought into David's city.
   [[Solomon Asks for Wisdom]]
-- 1 Kings 7:8; 9:24 *(not yet ingested)* — a house built for her; she moves into it.
+- 1 Kings 7:8 — a house built for her, *like this porch*. [[Solomon's Palace]]
+- 1 Kings 9:24 *(not yet ingested)* — she moves into it.
 - 1 Kings 11:1 *(not yet ingested)* — named with the foreign women Solomon loved.
 
 ## Appears in
 
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *and took Pharaoh's daughter, and brought her into David's city*.
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
+- [[Solomon's Palace]] — 1 Kings 7:8; *a house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch*.
 
 ## Related people
 

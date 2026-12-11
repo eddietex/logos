@@ -526,6 +526,22 @@ cherubim ten cubits high whose wings span it (6:23–27), and walls carved with 
 [[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]]. Source: stored WEB 1 Kings 2:4; 3:14;
 6:1–38; 7:1; 9:4–9; 11:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *His own house thirteen years* — 1 Kings 7:1–12
+
+*Wəʾeṯ-bêṯô bānâ šəlōmōh šəlōš ʿeśrê šānâ* — *and his own house Solomon built thirteen years* (7:1), the object first,
+straight after the temple's *seven years* (6:38); 9:10 adds the two, *twenty years … the two houses*. The narrator does
+not say what the numbers mean; whether they rebuke him or only record a bigger project is a reading either way (see
+[[Solomon's Palace]]). He builds [[The House of the Forest of Lebanon]], a hall of cedar pillars one hundred cubits by
+fifty; a porch of pillars; *the porch of the throne where he was to judge, even the porch of judgment* (7:7) — a room for
+the *understanding heart to judge your people* he asked for at Gibeon (3:9); *his house where he was to dwell*; and *a
+house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch* (7:8), the house 3:1 had made her wait
+for. All are of *costly stones … sawed with saws* on foundations of great stones (7:9–10). As in chapter 6, he says
+nothing, and here Yahweh says nothing either. See
+[[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]],
+[[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]], and
+[[Costly Stones for a Foundation - 1 Kings 5.17, 7.10, and Isaiah 28.16]]. Source: stored WEB 1 Kings 3:1, 9; 6:38;
+7:1–12; 9:10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -551,6 +567,8 @@ cherubim ten cubits high whose wings span it (6:23–27), and walls carved with 
   *Yahweh gave Solomon wisdom*; a treaty; a levy *out of all Israel*. [[Solomon's Treaty with Hiram]]
 - 1 Kings 6:1–38 — builds the house from the fourth year to the eleventh, seven years; receives Yahweh's word, *if you
   will walk in my statutes … I will dwell among the children of Israel*. [[The Building of the Temple]]
+- 1 Kings 7:1–12 — builds his own house in thirteen years: the House of the Forest of Lebanon, the porches, the hall of
+  judgment, his residence, and a house for Pharaoh's daughter. [[Solomon's Palace]]
 - 1 Kings 11:1–13 *(not yet ingested)* — his heart turned by his wives in old age.
 - Proverbs 1:1 — named in the book's heading. [[The Purpose of the Proverbs]]
 - Proverbs 25:1 — named in the heading of the collection copied by Hezekiah's men. [[The Glory of Kings]]
@@ -681,6 +699,10 @@ cherubim ten cubits high whose wings span it (6:23–27), and walls carved with 
   *So he spent seven years building it*.
 - [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]]
 - [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
+- [[Solomon's Palace]] — 1 Kings 7:1–12; *building his own house thirteen years*; *the porch of the throne where he was to
+  judge*; *a house for Pharaoh's daughter*.
+- [[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]
+- [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]]
 
 ## Related people
 
@@ -737,4 +759,4 @@ cherubim ten cubits high whose wings span it (6:23–27), and walls carved with 
   5:13–16)
 - [[Walking with God]] and [[Law and Obedience]] — *if you will walk in my statutes, and execute my ordinances* (1 Kings
   6:12)
-- [[Work]] — *So he spent seven years building it* (1 Kings 6:38)
+- [[Work]] — *So he spent seven years building it* (1 Kings 6:38); *building his own house thirteen years* (7:1)

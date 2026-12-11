@@ -261,6 +261,22 @@ spent seven years building it* (6:37–38). See [[Solomon Builds the House - 1 K
 [[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]], and
 [[Length, Width, and Height Equal - 1 Kings 6.20 and Revelation 21.16]].
 
+[[Solomon's Palace]] (7:1–12) follows at once: *Solomon was building his own house thirteen years, and he finished all
+his house* (7:1) — the object put first in the Hebrew, the same verb *finish*, and thirteen years set beside the
+temple's seven without a comment; 9:10 adds them to *twenty years … the two houses*. Five buildings:
+[[The House of the Forest of Lebanon]], one hundred cubits by fifty by thirty on rows of cedar pillars, larger in plan
+than the temple and of the same height (7:2–5); a porch of pillars (7:6); *the porch of the throne where he was to
+judge, even the porch of judgment* (7:7), the room built for the wisdom asked for at Gibeon; his own house; and *a
+house for Pharaoh's daughter … like this porch* (7:8), the house 3:1 said she was waiting for. All of them are of
+*costly stones, even of cut stone, according to measure, sawed with saws* — the dressed stone the altar law refuses
+(Exodus 20:25), with the tool that 6:7 kept silent named — on foundations of stones ten and eight cubits long
+(7:9–11), and the great court repeats the temple's inner court (7:12). Nobody speaks and Yahweh says nothing. The
+later prophets turn its words into charges: *sāp̄an* with cedar is found only here, in the temple, and in Jeremiah's
+woe on the king *with a cedar ceiling* (Jeremiah 22:14). See
+[[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]],
+[[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]], and
+[[Costly Stones for a Foundation - 1 Kings 5.17, 7.10, and Isaiah 28.16]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -294,7 +310,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Wisdom]] — 1 Kings 4:29–34
 - [x] [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18
 - [x] [[The Building of the Temple]] — 1 Kings 6:1–38
-- [ ] Solomon's Palace — 1 Kings 7:1–12
+- [x] [[Solomon's Palace]] — 1 Kings 7:1–12
 - [ ] Hiram's Bronze Work — 1 Kings 7:13–51
 - [ ] The Ark Brought into the Temple — 1 Kings 8:1–21
 - [ ] Solomon's Prayer of Dedication — 1 Kings 8:22–53
@@ -420,6 +436,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   statutes* (6:12, 19)
 - [[Creation]] and [[Work]] — *finished*; carved trees and flowers; seven years; no tool of iron heard (6:7, 29, 38)
 - [[Wealth and Possessions]] — *He overlaid the whole house with gold* (6:22)
+- [[Kingship and Empire]] and [[Work]] — *Solomon was building his own house thirteen years*; five royal buildings
+  (7:1–8)
+- [[Judgment]] — *the porch of the throne where he was to judge, even the porch of judgment* (7:7)
+- [[Marriage]] — *a house for Pharaoh's daughter (whom Solomon had taken as wife)* (7:8)
+- [[Wealth and Possessions]] — *costly stones, even of cut stone … great stones* (7:9–11)
+- [[The Dwelling of God]] — the king's house beside Yahweh's; *like the inner court of Yahweh's house* (7:1, 12)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -487,6 +509,8 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Solomon]] — *he began to build Yahweh's house*; the word with an *if*; *seven years building it* (6:1–38)
 - [[David]] — *my word … which I spoke to David your father* (6:12)
 - [[Cherubim]] — two of olive wood in the inner sanctuary; carved on every wall and door (6:23–35)
+- [[Solomon]] — *building his own house thirteen years*; the hall of judgment *where he was to judge* (7:1–12)
+- [[Pharaoh's Daughter (of Solomon's time)]] — *a house for Pharaoh's daughter … like this porch* (7:8)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -518,3 +542,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Lebanon]] — the cedar cut; the levy sent there in shifts (5:6–14)
 - [[The Land of the Gebalites]] — home of the Gebalite crew (5:18)
 - [[Egypt]] — the house dated from the going out of *the land of Egypt* (6:1)
+- [[The House of the Forest of Lebanon]] — the cedar-pillared hall, one hundred cubits by fifty by thirty (7:2–5)
+- [[Lebanon]] — in the hall's name, and in the cedar of every building (7:2–12)

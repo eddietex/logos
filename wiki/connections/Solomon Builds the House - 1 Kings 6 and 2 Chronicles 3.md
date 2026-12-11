@@ -58,3 +58,13 @@ should be revised and the two passage pages linked; if the titles collide, both 
 
 Source: stored WEB 1 Kings 6:1–38; Genesis 22:2; Exodus 25:9, 40; 26:31. Checked at bible-api.com (`translation=web`),
 2026-12-10: 2 Chronicles 3:1–14; 1 Chronicles 28:11–12, 19.
+
+### What Chronicles leaves out — 1 Kings 7:1–12
+
+Kings follows the temple with twelve verses on Solomon's own house ([[Solomon's Palace]]). Chronicles has no parallel to
+them. It names the palace only in summary — *Solomon decided to build a house for Yahweh's name, and a house for his
+kingdom* (2 Chronicles 2:1); *Thus Solomon finished Yahweh's house and the king's house* (7:11); *At the end of twenty
+years, in which Solomon had built Yahweh's house and his own house* (8:1) — and keeps from 1 Kings 7:8 only the move of
+Pharaoh's daughter, with a reason Kings does not give (8:11). The thirteen years of 1 Kings 7:1 do not appear in
+Chronicles. Source: stored WEB 1 Kings 7:1–12. WEB 2 Chronicles 2:1; 7:11; 8:1, 11 checked at bible-api.com
+(`translation=web`), 2026-12-10.

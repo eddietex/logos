@@ -67,3 +67,11 @@ chariots, and twelve thousand horsemen* (4:26; WLC 5:6). The text counts and doe
 is named at 10:28–29 (not yet ingested). Chronicles has *four thousand stalls* (2 Chronicles 9:25, WEB checked); the
 discrepancy is recorded on the passage page. Source: stored WEB Deuteronomy 17:16; 1 Kings 4:26. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
+
+### *A house for Pharaoh's daughter* — 1 Kings 7:8
+
+The alliance of 3:1 is housed. *He made also a house for Pharaoh's daughter (whom Solomon had taken as wife), like this
+porch* (7:8), at the end of a list of royal buildings of *costly stones* and cedar that took *thirteen years* (7:1, 9).
+Deuteronomy's limits are on horses, wives, and *silver and gold* (17:16–17); 1 Kings 7 mentions none of the three except
+the one wife, and no gold at all. The text counts buildings and does not judge; the wives and the gold arrive in 10:14–11:4
+(not yet ingested). See [[Solomon's Palace]]. Source: stored WEB Deuteronomy 17:16–17; 1 Kings 3:1; 7:1–12.

@@ -715,6 +715,15 @@ nations of Canaan (Deuteronomy 7:3), and of Saul's offer of Michal (1 Samuel 18:
 [[Solomon Asks for Wisdom]] and [[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB Genesis 34:9;
 Deuteronomy 7:3; 1 Samuel 18:21–27; 1 Kings 3:1. Hebrew WLC, 2026-12-10.
 
+### *A house for Pharaoh's daughter* — 1 Kings 7:8
+
+*He made also a house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch* (7:8). The queen brought
+*into David's city, until he had finished building his own house* (3:1) is given a house of her own in the king's
+complex — the only building of the five made for someone other than the king. Kings gives no reason for the separate
+house; Chronicles does, *My wife shall not dwell in the house of David king of Israel, because the places where Yahweh's
+ark has come are holy* (2 Chronicles 8:11, WEB checked). See [[Solomon's Palace]] and
+[[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB 1 Kings 3:1; 7:8.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -976,6 +985,7 @@ Deuteronomy 7:3; 1 Samuel 18:21–27; 1 Kings 3:1. Hebrew WLC, 2026-12-10.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:1–6; the wife given to the companion, the sister offered, and both father and wife burned.
 - [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; Adonijah asks for Abishag *as wife*; *Ask for him the kingdom also*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; the marriage alliance with Pharaoh.
+- [[Solomon's Palace]] — 1 Kings 7:8; a house for Pharaoh's daughter, *like this porch*.
 
 ## Related themes
 

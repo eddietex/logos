@@ -828,6 +828,16 @@ cherubim. No glory fills it yet; that waits for 8:10–11. See [[The Building of
 [[Length, Width, and Height Equal - 1 Kings 6.20 and Revelation 21.16]]. Source: stored WEB Exodus 26:16–18, 33; 29:45;
 1 Kings 6:1–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### The king's house beside Yahweh's — 1 Kings 7:1, 12
+
+The next verse after *So he spent seven years building it* (6:38) is *Solomon was building his own house thirteen years*
+(7:1). Both are *bayiṯ*, *house*; 9:10 calls them *the two houses, Yahweh's house and the king's house*. The palace's
+great court is built *like the inner court of Yahweh's house* (7:12), and the unit ends on Yahweh's house. Kings does not
+comment on the two houses side by side. Haggai, after the exile, turns the pair into a charge: *Is it a time for you
+yourselves to dwell in your paneled houses, while this house lies waste?* (Haggai 1:4). See [[Solomon's Palace]] and
+[[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]]. Source: stored WEB 1 Kings 6:38; 7:1, 12;
+9:10. WEB Haggai 1:4 checked at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -995,6 +1005,8 @@ cherubim. No glory fills it yet; that waits for 8:10–11. See [[The Building of
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; *a house for the name of Yahweh*; cedar and costly stones gathered.
 - [[The Building of the Temple]] — 1 Kings 6:1–38; the house built in seven years; *I will dwell among the children of
   Israel*.
+- [[Solomon's Palace]] — 1 Kings 7:1, 12; the king's house, thirteen years, beside Yahweh's; *like the inner court of
+  Yahweh's house*.
 
 ## Related themes
 

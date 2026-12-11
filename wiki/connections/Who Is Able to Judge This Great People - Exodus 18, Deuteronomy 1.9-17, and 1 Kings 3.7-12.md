@@ -22,6 +22,8 @@ tags: [connection]
   a wise and understanding heart.* Stored WEB.
 - [[Solomon Judges Between Two Mothers]] — **1 Kings 3:16–28** — the first case heard; *they saw that the wisdom of God was in him, to do justice.*
   Stored WEB.
+- [[Solomon's Palace]] — **1 Kings 7:7** — *the porch of the throne where he was to judge, even the porch of judgment.*
+  Stored WEB.
 
 ## Analysis
 
@@ -74,3 +76,14 @@ measure: no witness, two claimants, one sentence spoken by both in crossed order
 his first words repeat both claims exactly (3:23) — before he rules, which is the *hearing heart* (*lēḇ šōmēaʿ*) of 3:9
 performed. The request *to judge your people* is answered within the chapter: *All Israel heard of the judgment which
 the king had judged* (3:28). See [[Solomon Judges Between Two Mothers]]. Source: stored WEB Exodus 18:22, 26; Deuteronomy 1:16; 1 Kings 3:9, 16–28.
+
+### A hall for judging — 1 Kings 7:7
+
+Moses judged *from the morning to the evening* with the people standing around him (Exodus 18:13–14), in no described
+place. Solomon is given a building: *He made the porch of the throne where he was to judge, even the porch of judgment;
+and it was covered with cedar from floor to floor* (1 Kings 7:7). The verb is *šāp̄aṭ*, the verb of his request (*to
+judge your people*, 3:9) and of the chapter's verdict (*the judgment which the king had judged*, 3:28). Jethro's answer
+to the weight of judging was to share it (Exodus 18:21–22); Solomon's, as far as 1 Kings 7 says, is a throne room. Other
+judges are not mentioned in the unit. See [[Solomon's Palace]] and
+[[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]. Source: stored WEB Exodus 18:13–14, 21–22;
+1 Kings 3:9, 28; 7:7.

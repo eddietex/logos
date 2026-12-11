@@ -128,3 +128,14 @@ kept iron off the altar; Kings keeps the sound of iron off the building site, an
 *hammer*, is in the WLC only here and in the idol-making satires of Isaiah 44:12 and Jeremiah 10:4 (WEB checked). See
 [[The Building of the Temple]]. Source: stored WEB Deuteronomy 27:5–6; Joshua 8:31; 1 Kings 5:17; 6:7. Hebrew WLC
 (OpenScriptures morphhb), lemmas 68, 8003, 1270, 3627, 4717, 2026-12-10.
+
+### Cut stone, sawn — 1 Kings 7:9–12
+
+The palace uses the law's forbidden word openly. *All these were of costly stones, even of cut stone* (*gāzîṯ*), *according
+to measure, sawed with saws, inside and outside* (1 Kings 7:9), and the great court has *three courses of cut stone* (7:12).
+Exodus 20:25 kept *gāzîṯ* off the altar — *you shall not build it of cut stones; for if you lift up your tool on it, you
+have polluted it* — and 1 Kings 6:7 kept the sound of iron off the temple site. The king's house names its tool, *the
+saw* (*məḡērâ*, in the WLC only here and in 2 Samuel 12:31 and 1 Chronicles 20:3). The law governs altars, not palaces,
+and Kings draws no contrast; the three texts are set side by side here because they share the word. See
+[[Solomon's Palace]]. Source: stored WEB Exodus 20:25; 2 Samuel 12:31; 1 Kings 6:7; 7:9–12. Hebrew WLC (OpenScriptures
+morphhb), lemmas 1496, 4050, 2026-12-10.

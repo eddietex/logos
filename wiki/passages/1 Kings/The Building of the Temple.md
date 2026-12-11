@@ -302,7 +302,9 @@ Stephen will answer with Isaiah, *the Most High doesn't dwell in temples made wi
 - [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]]
 - [[Gold for the Calf and Gold for the Sanctuary]]
 - [[The Tree of Life - Eden and the New Jerusalem]]
-- 1 Kings 7:1, 12, 24, 36, 48; 8:2, 6–7, 27; 9:2–9; 14:25–26 *(not yet ingested; stored WEB)*
+- [[Solomon's Palace]] (1 Kings 7:1, 12) — *his own house thirteen years*; the great court *like the inner court of
+  Yahweh's house*
+- 1 Kings 7:24, 36, 48; 8:2, 6–7, 27; 9:2–9; 14:25–26 *(not yet ingested; stored WEB)*
 - 2 Chronicles 3:1–14; 1 Chronicles 28:11–12, 19; Ezra 6:4; Psalm 92:12–13; 94:14; Isaiah 40:6–8; Ezekiel 41:15–26;
   43:7; Acts 7:46–49; 13:17–22; Hebrews 9:3–5; Revelation 21:16, 22 *(not yet ingested; WEB checked)*
 

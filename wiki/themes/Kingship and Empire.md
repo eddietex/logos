@@ -1369,6 +1369,16 @@ earth, who had heard of his wisdom* (4:34). Kings who paid tribute to his rule (
 wisdom asked for *to judge your people* (3:9) has become the kingdom's reputation abroad. See [[Solomon's Wisdom]] and
 [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]. Source: stored WEB 1 Kings 3:9; 4:21, 34.
 
+### *His own house thirteen years* — 1 Kings 7:1–12
+
+The king's buildings: [[The House of the Forest of Lebanon]], one hundred cubits by fifty on rows of cedar pillars; a
+porch of pillars; *the porch of the throne where he was to judge*; *his house where he was to dwell*; and a house for his
+Egyptian queen, all of *costly stones … sawed with saws*, inside a great court built like the temple's (7:1–12). It takes
+thirteen years to the temple's seven (6:38; 7:1). The text does not evaluate the comparison; later prophets use the same
+words — cedar panelling, cut stone, *a house of measures* — against kings who build for themselves (Jeremiah 22:13–15).
+See [[Solomon's Palace]] and [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]]. Source: stored
+WEB 1 Kings 6:38; 7:1–12. WEB Jeremiah 22:13–15 checked at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1696,6 +1706,7 @@ wisdom asked for *to judge your people* (3:9) has become the kingdom's reputatio
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28; ministers, districts, tribute, *dominion … from Tiphsah even
   to Gaza*.
 - [[Solomon's Wisdom]] — 1 Kings 4:34; *all kings of the earth* send to hear the king's wisdom.
+- [[Solomon's Palace]] — 1 Kings 7:1–12; the king's own house, thirteen years; the throne hall *where he was to judge*.
 
 ## Related themes
 

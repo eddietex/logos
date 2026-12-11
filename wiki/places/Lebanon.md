@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *The House of the Forest of Lebanon* — 1 Kings 7:2
+
+The cedar is now the king's own. *For he built the House of the Forest of Lebanon … on four rows of cedar pillars, with
+cedar beams on the pillars* (7:2) — a hall in Solomon's house named for the forest its columns came from, not a building
+in Lebanon (see [[The House of the Forest of Lebanon]]). The same cedar covers the hall's roof (7:3), panels the hall of
+judgment *from floor to floor* (7:7), and lies above the stone of every building (7:11) and in the great court's *course of
+cedar beams* (7:12). 1 Kings 7:2, which this page earlier noted as checked but not yet ingested, is now ingested in
+[[Solomon's Palace]]. 9:19 will speak of what Solomon *desired to build … in Jerusalem, and in Lebanon* (stored WEB, not
+yet ingested), the one verse of Kings that has him building in Lebanon itself. Source: stored WEB 1 Kings 7:2–12; 9:19.
+
 ### Cedar and cypress for the temple — 1 Kings 5:1–18
 
 *Command that cedar trees be cut for me out of Lebanon* (5:6): the cedar Solomon spoke of at 4:33 becomes the material of
@@ -156,6 +166,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[Solomon's Wisdom]] — 1 Kings 4:33; *from the cedar that is in Lebanon even to the hyssop*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6–14; cedar and cypress cut and floated to Solomon; the levy sent *to
   Lebanon* in monthly shifts.
+- [[Solomon's Palace]] — 1 Kings 7:2–12; *the House of the Forest of Lebanon*; cedar in every building.
 
 ## Related places
 
@@ -165,6 +176,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[The Land of the Gebalites]] — named with *all Lebanon* in Joshua 13:5.
 - [[Damascus]] — the tower of Lebanon *"looks toward Damascus"* (Song 7:4; now ingested in [[Return, Return, Shulammite]]).
 - [[Jerusalem]] — where Lebanon's timber went, for the temple and palaces of 1 Kings.
+- [[The House of the Forest of Lebanon]] — Solomon's cedar hall, named for it (1 Kings 7:2).
 
 ## Events here
 
@@ -173,3 +185,4 @@ listed within the land Israel is told to possess ([[Leave Horeb and Possess the 
 
 - Hiram's servants cut cedar and cypress and bring it down to the sea; Israel's levy works there a month in three —
   1 Kings 5:6–14, [[Solomon's Treaty with Hiram]].
+- Its cedar becomes Solomon's hall of pillars, *the House of the Forest of Lebanon* — 1 Kings 7:2, [[Solomon's Palace]].

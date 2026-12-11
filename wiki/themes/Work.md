@@ -827,6 +827,15 @@ the levy — is moved off the site. It takes *seven years* (6:38), and the palac
 [[The Building of the Temple]] and [[An Altar of Uncut Stones - Exodus 20, Deuteronomy 27, and Joshua 8]]. Source:
 stored WEB 1 Kings 5:13–18; 6:7, 37–38; 7:1.
 
+### Thirteen years, and stone *sawed with saws* — 1 Kings 7:1, 9
+
+*Solomon was building his own house thirteen years, and he finished all his house* (7:1), with *kālâ*, *finish*, the
+verb that closed the temple (6:38). Where the temple's stone was prepared away from the site so that *no hammer or ax or
+any tool of iron was heard* (6:7), the palace's is described with its tool: *cut stone, according to measure, sawed with
+saws, inside and outside* (7:9). *Məḡērâ*, *saw*, is in the WLC only here and at Rabbah (2 Samuel 12:31; 1 Chronicles
+20:3). The builders are not named; *he built*, *he made*. See [[Solomon's Palace]]. Source: stored WEB 2 Samuel 12:31;
+1 Kings 6:7, 38; 7:1, 9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1114,6 +1123,7 @@ stored WEB 1 Kings 5:13–18; 6:7, 37–38; 7:1.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:4; the threshing ox not muzzled.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6, 13–18; the levy, the burden-bearers, the quarrymen, and the overseers.
 - [[The Building of the Temple]] — 1 Kings 6:7, 37–38; stone dressed at the quarry; seven years building.
+- [[Solomon's Palace]] — 1 Kings 7:1, 9; thirteen years; stone *sawed with saws*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

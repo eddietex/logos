@@ -34260,3 +34260,75 @@ Revelation 21:16, 22; 2 Chronicles 3:1–14; Psalm 28:2; 92:12–13; 94:14; Ezra
 47:1–12; Revelation 21:18; 22:2; Hebrews 9:12; the KJV
 of Acts 13:20; the Greek of 1 Kings 6:1. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]],
 *Solomon's Palace* (7:1–12).
+
+## [2026-12-10] ingest | 1 Kings 7.1-12 — Solomon's Palace
+
+Unattended run (`/ingest auto`). *Solomon was building his own house thirteen years, and he finished all his house* (7:1),
+straight after the temple's *seven years* (6:38); five buildings — the House of the Forest of Lebanon, one hundred cubits
+by fifty by thirty *on four rows of cedar pillars* (7:2–5), the porch of pillars (7:6), *the porch of the throne where he
+was to judge, even the porch of judgment* (7:7), *his house where he was to dwell*, and *a house for Pharaoh's daughter
+(whom Solomon had taken as wife), like this porch* (7:8); all of *costly stones, even of cut stone, according to measure,
+sawed with saws*, on foundations of stones ten and eight cubits long (7:9–11); and the great court built *like the inner
+court of Yahweh's house* (7:12). New passage [[Solomon's Palace]]; new place [[The House of the Forest of Lebanon]]; new
+connections [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]] (thread),
+[[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]] (thread), and
+[[Costly Stones for a Foundation - 1 Kings 5.17, 7.10, and Isaiah 28.16]] (typology). Revised: book [[1 Kings]] (box
+checked; overview paragraph; key themes, people, places); people [[Solomon]] (section, timeline, appears-in, themes) and
+[[Pharaoh's Daughter (of Solomon's time)]] (section, timeline, appears-in; the 2 Chronicles 8:11 quotation, earlier
+marked *recalled; not checked*, now checked and found to match); place [[Lebanon]] (section, appears-in, related places,
+events); themes [[Kingship and Empire]], [[Judgment]], [[Wealth and Possessions]], [[Work]], [[Marriage]], and
+[[The Dwelling of God]]; connections [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+[[Who Is Able to Judge This Great People - Exodus 18, Deuteronomy 1.9-17, and 1 Kings 3.7-12]],
+[[An Altar of Uncut Stones - Exodus 20, Deuteronomy 27, and Joshua 8]],
+[[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]] (Chronicles has no parallel to 7:1–12), and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]] (new sections); passage
+[[The Building of the Temple]] (its *not yet ingested* 1 Kings 7:1, 12 cross-reference now linked). Indexes:
+[[books/index|Books]] (1 Kings 15 / 50), two people rows, one place row revised and one added, six theme rows, three new
+connection rows (A–C, O–S, T–Z) and five revised, and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 591
+passages, 525 people, 676 places, 88 themes, 1202 connections).
+
+Judgment calls: boundary 7:1–12 as planned — from the thirteen years to the great court, which ends on *the inner court of
+Yahweh's house*; 7:13 turns to Hiram the bronze worker. Title as planned, *Solomon's Palace*, though the text says only
+*his own house*; Chronicles has no parallel unit, so no collision is expected. The House of the Forest of Lebanon was
+given a place page, as a named building the rest of Scripture names again (1 Kings 10:17, 21; 2 Chronicles 9:16, 20;
+Isaiah 22:8), on the precedent of [[Millo (Jerusalem)]]; the porch of pillars, the throne hall, the residence, the other
+court, and the great court were not, and stay on the passage page. [[Jerusalem]] was not revised: 7:1–12 names no site,
+and the place page says the House of the Forest is *taken to* have stood there. No person page for the unnamed builders.
+The three new connections are lexical: *sāp̄an* with cedar (only 1 Kings 6:9; 7:3, 7; Jeremiah 22:14), *kissēʾ* with
+*mišpāṭ*/*šāp̄aṭ*, and *yāsaḏ* with *yāqār* (only 1 Kings 5:17; 7:10; Isaiah 28:16); each page says the later texts do
+not cite 1 Kings 7, and the Christological reading of Isaiah 28:16 (Romans 9:33; 1 Peter 2:6) is recorded as the New
+Testament's reading, not as the meaning of Kings.
+
+Tensions in the text, recorded and left open: *four rows of cedar pillars* (7:2) against *forty-five … fifteen in a row*
+(7:3), with the Hebrew allowing *forty-five* to count the *ṣəlāʿōṯ* rather than the pillars, and the Greek's *three rows*
+noted as commonly reported, not checked; what the seven and thirteen years mean (rebuke, or a larger project with no
+David-prepared materials), both recorded as readings; the layout of 7:8 (*the other court within the porch*), recorded as
+the usual reconstruction; Kings' silence on why Pharaoh's daughter had her own house against Chronicles' reason (2
+Chronicles 8:11). Corrections caught before commit: a draft said *ḥāṣēr hāʾaḥereṯ*, *the other court*, recurs in Ezekiel
+42:14 and 44:19 — the lemmas co-occur there but those verses speak of *other garments*, so the claim was removed; a draft
+said Pharaoh's daughter's house is the only building in the list compared with another — 7:8 also says the king's house
+was *of the like work*, so the pages now say both are; a draft quoted 1 Kings 14:26 from memory as *took away all the
+shields of gold* — the WEB has *including all the gold shields which Solomon had made*; a draft gave the hall as *a third
+longer* than the temple — 100 against 60 is two-thirds longer, so the page now gives the numbers; Isaiah 28:14–15 and
+Psalm 122:1–2 were first paraphrased and are now in the WEB's words; Romans 9:33 was first described as blending Isaiah
+8:14 from memory — the WEB fetched for Isaiah 8:14 did not confirm the wording, so the page now quotes Romans only.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *sāp̄an* (5603) only 1 Kings 6:9; 7:3, 7;
+Deuteronomy 33:21; Jeremiah 22:14; Haggai 1:4, and with *ʾerez* (730) only 1 Kings 6:9; 7:3, 7; Jeremiah 22:14;
+*meḥĕzâ* (4237) only 1 Kings 7:4, 5; *šəqup̄îm* (8261) only 6:4; 7:4; *šeqep̄* (8260) only 7:5; *ṭēp̄aḥ* (2947) only
+1 Kings 7:9, 26; 2 Chronicles 4:5; Psalm 39:6; *məḡērâ* (4050) only 2 Samuel 12:31; 1 Kings 7:9; 1 Chronicles 20:3;
+*bêṯ yaʿar hallǝḇānôn* (1004 + 3293 + 3844) only 1 Kings 7:2; 10:17, 21; 2 Chronicles 9:16, 20, with 1004 + 3293 adding
+Isaiah 22:8 (and Isaiah 7:2; Jeremiah 26:18; Micah 3:12, in other senses); *kissēʾ* (3678) with *mišpāṭ* (4941) at 1 Kings
+7:7; 10:9; 2 Chronicles 9:8; Isaiah 9:6; 16:5; Psalm 9:5, 8; 89:15; 97:2; 122:5 (WLC numbering), with *šāp̄aṭ* (8199) at
+1 Kings 7:7; 1 Samuel 4:18; Isaiah 16:5; Proverbs 29:14; Psalm 9:5, and with *dîn* (1779) at Proverbs 20:8; Psalm 9:5;
+*ʾûlām* (197) with *kissēʾ* only 1 Kings 7:7; *ṣēlāʿ* (6763) with *ʿammûḏ* (5982) only 7:3; *yāsaḏ* (3245) with *yāqār*
+(3368) only 1 Kings 5:31; 7:10; Isaiah 28:16, and with *ʾeḇen* (68) adding Isaiah 54:11; *gāzîṯ* (1496) with *ʾerez* only
+1 Kings 6:36; 7:11, 12; Isaiah 9:9; *middâ* (4060) at 7:9, 11 and Jeremiah 22:14 (*bêṯ middôṯ*).
+
+Sources: 1 Kings 7:1–12 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as cited
+on the pages (Genesis, Exodus, Deuteronomy, 1 and 2 Samuel, 1 Kings, Proverbs, Ecclesiastes). Checked at bible-api.com
+(`translation=web`), 2026-12-10, not stored: 1 Chronicles 22:5; 2 Chronicles 2:1, 9, 12; 7:11; 8:1, 11; 9:15–20; Psalm
+9:4, 7; 39:5; 89:14; 97:2; 122:1–2, 5; Isaiah 8:14; 9:7, 10; 16:5; 22:8; 28:14–16; 54:11–12; Jeremiah 22:2–3, 13–15, 18;
+Amos 5:11; Haggai 1:4, 9; Romans 9:33; 1 Corinthians 3:10–12; 1 Peter 2:6; Revelation 21:19. Recalled, not checked, and
+so marked on the pages: the Greek of 1 Kings 7:2. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next:
+[[1 Kings]], *Hiram's Bronze Work* (7:13–51).

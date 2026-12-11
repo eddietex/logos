@@ -15,6 +15,8 @@ tags: [connection]
   *command that cedar trees be cut for me out of Lebanon* … *the two of them made a treaty together.*
 - **2 Chronicles 2:3** *(not yet ingested; WEB checked)* — *As you dealt with David my father, and sent him cedars to
   build him a house in which to dwell, so deal with me.*
+- [[Solomon's Palace]] — **1 Kings 7:2–12** — *the House of the Forest of Lebanon … on four rows of cedar pillars* …
+  *covered with cedar from floor to floor.* Stored WEB.
 - [[Solomon's Wisdom]] — **1 Kings 4:33** — *He spoke of trees, from the cedar that is in Lebanon even to the hyssop
   that grows
   out of the wall.* Stored WEB.
@@ -89,3 +91,15 @@ within, carved with buds and open flowers. All was cedar. No stone was visible* 
 panelled *with boards of cedar from the floor to the ceiling* (6:16); and the inner court has *a course of cedar beams*
 (6:36). David's complaint, *I dwell in a house of cedar, but God's ark dwells within curtains* (2 Samuel 7:2), is
 answered in the material it named. See [[The Building of the Temple]]. Source: stored WEB 2 Samuel 7:2; 1 Kings 6:9–36.
+
+### 1 Kings 7:1–12 now ingested — the king's house of cedar
+
+The thread began with a king's *house of cedar* (2 Samuel 5:11; 7:2) and now returns to one. Solomon's own house, built
+*thirteen years* after the temple's seven (1 Kings 6:38; 7:1), is cedar throughout: [[The House of the Forest of Lebanon]]
+stands *on four rows of cedar pillars, with cedar beams on the pillars* and is *covered with cedar above* (7:2–3); the
+hall of judgment is *covered with cedar from floor to floor* (7:7); cedar lies above the dressed stone (7:11) and in the
+great court's courses (7:12). David's *I dwell in a house of cedar, but God's ark dwells within curtains* had set the two
+houses against each other; Solomon builds both, Yahweh's first. The cedar verb *sāp̄an* reappears in Jeremiah's woe on a
+king *with a cedar ceiling* (Jeremiah 22:14); see
+[[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]] and [[Solomon's Palace]]. Source: stored WEB
+2 Samuel 7:2; 1 Kings 6:38; 7:1–12. WEB Jeremiah 22:14 checked at bible-api.com, 2026-12-10.

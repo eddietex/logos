@@ -1347,6 +1347,16 @@ what Yahweh made him king for (10:9). See [[Solomon Judges Between Two Mothers]]
 [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]]. Source: stored WEB Exodus 21:35;
 Deuteronomy 19:15; 1 Kings 3:9, 16–28; 10:9. Hebrew WLC, 2026-12-10.
 
+### *The porch of judgment* — 1 Kings 7:7
+
+*He made the porch of the throne where he was to judge, even the porch of judgment* (7:7) — *ʾûlām hakkissēʾ ʾăšer
+yišpāṭ-šām ʾulām hammišpāṭ*. The king who asked for *an understanding heart to judge your people* (3:9), and judged his
+first case in no named place (3:16–28), now has a hall built for it, panelled in cedar. In the WLC *ʾûlām* and *kissēʾ*
+stand together only here; *kissēʾ* with *mišpāṭ* recurs in the psalms for Yahweh's throne (*He has prepared his throne for
+judgment*, Psalm 9:7) and for *the thrones of David's house* (122:5). See [[Solomon's Palace]] and
+[[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]. Source: stored WEB 1 Kings 3:9, 16–28; 7:7. WEB
+Psalm 9:7; 122:5 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1809,6 +1819,7 @@ Deuteronomy 19:15; 1 Kings 3:9, 16–28; 10:9. Hebrew WLC, 2026-12-10.
   return his blood on his own head*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:9–11; *an understanding heart to judge your people*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; a case without a witness; *the judgment which the king had judged*.
+- [[Solomon's Palace]] — 1 Kings 7:7; *the porch of the throne where he was to judge, even the porch of judgment*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15
