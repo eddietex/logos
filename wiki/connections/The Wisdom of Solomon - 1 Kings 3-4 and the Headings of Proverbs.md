@@ -242,3 +242,16 @@ sets the standard by which Matthew 12:42 measures Jesus — *"someone greater th
 New Testament's claim that Christ is *"made to us wisdom from God"* (1 Corinthians 1:30) is made against
 the figure the book of Proverbs opens with. See [[Solomon]], [[Wisdom]], and
 [[The Purpose of the Proverbs]].
+
+### *A wise son* — 1 Kings 5:7, 12
+
+Two more statements of the gift, one from outside. Hiram blesses Yahweh *who has given to David a wise son* — *bēn
+ḥāḵām* (5:7; WLC 5:21). In the WLC the phrase is otherwise only in Proverbs, *A wise son makes a glad father* (10:1),
+*A wise son listens to his father's instruction* (13:1), *A wise son makes a father glad* (15:20), and in Chronicles'
+version of Hiram's letter (2 Chronicles 2:12). Proverbs 10:1 is the verse that carries the second heading, *The proverbs
+of Solomon*. So the foreign king's description of Solomon uses the first line of Solomon's own collection. Then the
+narrator: *Yahweh gave Solomon wisdom, as he promised him* (5:12) — the third time (3:12; 4:29), and the first with *as
+he promised*, placed beside the treaty, so that the bargain with Tyre is shown as the gift in use. See
+[[Solomon's Treaty with Hiram]] and [[A Wise Son Makes a Glad Father]]. Source: stored WEB Proverbs 10:1; 13:1; 15:20;
+1 Kings 3:12; 4:29; 5:7, 12. WEB 2 Chronicles 2:12 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

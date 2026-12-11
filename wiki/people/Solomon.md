@@ -479,6 +479,34 @@ the queen of Sheba (10:1–13) will be the instance and to which Matthew 12:42 a
 Proverbs 21:4. Psalm 101:5; 1 Chronicles 2:6; Matthew 12:42 checked at bible-api.com (`translation=web`), 2026-12-10.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *I intend to build a house for the name of Yahweh* — 1 Kings 5:1–18
+
+Hiram of Tyre sends first, at the accession, *for Hiram had always loved David* (5:1). Solomon's answer is his first
+statement of the temple, and he grounds it in his father: David *could not build a house for the name of Yahweh his God
+because of the wars*, *But now Yahweh my God has given me rest on every side. There is no enemy* — *no satan* — *and no
+evil occurrence* (5:3–4); and Nathan's oracle, quoted as said to David, *Your son … shall build the house for my name*
+(5:5; 2 Samuel 7:13). The reason is his own and differs from Samuel's and Chronicles'; see
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. *There is no satan* will be
+answered in chapter 11, where *Yahweh raised up an adversary* — a *satan* — *to Solomon* (11:14, 23, 25); see
+[[No Adversary - 1 Kings 5.4 and 11.14-25]].
+
+He asks a foreign king for the timber, admitting *there is nobody among us who knows how to cut timber like the
+Sidonians* (5:6), and Hiram blesses Yahweh for giving David *a wise son* (5:7) — *bēn ḥāḵām*, the phrase of Proverbs
+10:1, whose heading is Solomon's. He pays *year by year* in wheat and beaten oil (5:11). Then the narrator's sentence:
+*Yahweh gave Solomon wisdom, as he promised him. There was peace* (*šālôm*) *between Hiram and Solomon, and the two of them
+made a treaty* (5:12) — the gift named a third time, and *šālôm* beside *Šəlōmōh*. See
+[[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]].
+
+The second half is the levy: *King Solomon raised a levy out of all Israel*, thirty thousand men in monthly shifts to
+Lebanon under Adoniram, seventy thousand burden-bearers, eighty thousand quarrymen, and thirty-three hundred overseers
+*who ruled over the people* (5:13–16). The words are Egypt's — *mas*, *burdens*, and later *storage cities* (Exodus 1:11;
+1 Kings 9:19). 9:22 will say *of the children of Israel Solomon made no bondservants*; the tension is recorded, not
+resolved. See [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]] and
+[[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]]. *The king commanded*, and the foundation stones were cut, *great
+stones, costly stones*, by his builders, Hiram's, and the Gebalites (5:17–18). See [[Solomon's Treaty with Hiram]].
+Source: stored WEB 2 Samuel 7:13; 1 Kings 5:1–18; 9:19, 22; 11:14, 23, 25; Exodus 1:11; Proverbs 10:1. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -500,6 +528,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 - 1 Kings 4:29–34 — wisdom *as the sand that is on the seashore*, beyond the east and Egypt and four named sages; three
   thousand proverbs and a thousand and five songs; the nations come to hear. [[Solomon's Wisdom]]
+- 1 Kings 5:1–18 — answers Hiram's embassy: *I intend to build a house for the name of Yahweh*; cedar for wheat and oil;
+  *Yahweh gave Solomon wisdom*; a treaty; a levy *out of all Israel*. [[Solomon's Treaty with Hiram]]
 - 1 Kings 11:1–13 *(not yet ingested)* — his heart turned by his wives in old age.
 - Proverbs 1:1 — named in the book's heading. [[The Purpose of the Proverbs]]
 - Proverbs 25:1 — named in the heading of the collection copied by Hezekiah's men. [[The Glory of Kings]]
@@ -621,12 +651,18 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Beasts, Birds, Creeping Things, and Fish - Genesis 1.26, Deuteronomy 4.17-18, and 1 Kings 4.33]]
 - [[From the Cedar to the Hyssop - Leviticus 14, Numbers 19, and 1 Kings 4.33]]
 - [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; *I intend to build a house for the name of Yahweh my God*; *a wise
+  son*; *Yahweh gave Solomon wisdom, as he promised him*; the treaty and the levy.
+- [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]]
+- [[No Adversary - 1 Kings 5.4 and 11.14-25]]
+- [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]
 
 ## Related people
 
 - [[Nathan (prophet)]] — whose oracle promises the heir (2 Samuel 7:12–15), and who later names him Jedidiah (12:25)
 - [[Nathan (son of David)]] — his brother, named just before him (2 Samuel 5:14)
-- [[Hiram (king of Tyre)]] — king of Tyre, who supplies cedar for the temple (1 Kings 5)
+- [[Hiram (king of Tyre)]] — king of Tyre, who supplies cedar for the temple, blesses Yahweh for *a wise son*, and makes a
+  treaty with him (1 Kings 5:1–12)
 - [[The Preacher (Ecclesiastes)]] — traditionally identified with him; the heading leaves the name unstated.
 
 - [[David]] — his father
@@ -651,6 +687,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
   [[Ahishar]] — his ministers (1 Kings 4:2–6)
 - [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], and [[Darda]] — *the sons of Mahol*, the four sages he
   is *wiser than* (1 Kings 4:31)
+- [[Adoram (over the forced labor)]] — *Adoniram*, over the levy (1 Kings 4:6; 5:14)
+- [[The Sidonians]] and [[The Gebalites]] — the foreign woodcutters and stonecutters of the temple (1 Kings 5:6, 18)
 
 ## Themes associated
 
@@ -668,3 +706,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Strife and Peacemaking]] — *peace on all sides around him* (1 Kings 4:24)
 - [[The Nations]] — *all the nations all around*; *all kings of the earth* sent to hear him (1 Kings 4:31, 34)
 - [[Creation]] — he spoke of trees, animals, birds, creeping things, and fish (1 Kings 4:33)
+- [[The Dwelling of God]] — *a house for the name of Yahweh my God* (1 Kings 5:5)
+- [[Covenant]] — *the two of them made a treaty* (1 Kings 5:12)
+- [[Slavery and Servitude]] and [[Work]] — *a levy out of all Israel*; *seventy thousand who bore burdens* (1 Kings
+  5:13–16)

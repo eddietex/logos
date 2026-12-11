@@ -625,6 +625,17 @@ and served Solomon all the days of his life* (*wəʿōḇəḏîm*, 4:21). See [
 stored WEB 1 Kings 4:6, 21; WEB 1 Kings 5:13–14; 9:22 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-10.
 
+### *A levy out of all Israel* — 1 Kings 5:13–16
+
+*King Solomon raised a levy* (*mas*) *out of all Israel; and the levy was thirty thousand men* (5:13), under Adoniram,
+*over the men subject to forced labor* (5:14). *Mas* had been what Israel laid on Canaanites (Joshua 16:10; Judges
+1:28–35); here Israel bears it, with *sabbāl*, *burden-bearers*, from the root of Egypt's *burdens* (Exodus 1:11), and
+overseers who *ruled* (*rāḏâ*) *over the people* — the verb Leviticus 25:43 limits for Israelite servants. 9:22 says
+*of the children of Israel Solomon made no bondservants*; the two statements are recorded together, not reconciled. The
+burden returns at Shechem, *Your father made our yoke difficult* (12:4). See [[Solomon's Treaty with Hiram]],
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]], and
+[[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -948,6 +959,7 @@ morphhb), 2026-12-10.
 - [[The Death of Shimei]] — 1 Kings 2:38–40; *your servant*; *two of Shimei's slaves ran away*; *to seek his slaves*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:6, 21; Adoniram over the forced labor; the kingdoms *served
   Solomon*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:13–16; a levy *out of all Israel*; the *mas* laid on Israel.
 
 ## Related themes
 

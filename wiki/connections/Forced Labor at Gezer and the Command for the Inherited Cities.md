@@ -62,3 +62,17 @@ in the land and *of the children of Israel Solomon made no bondservants*, and 9:
 (all WEB checked; not yet ingested). See [[Solomon's Officials and Provisions]] and [[Adoram (over the forced labor)]].
 Source: stored WEB 2 Samuel 20:24; 1 Kings 4:6. WEB 1 Kings 5:13–14; 9:15–16, 20–22 checked at bible-api.com
 (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *A levy out of all Israel* — 1 Kings 5:13–14
+
+The *mas* comes home. *King Solomon raised a levy* (*mas*) *out of all Israel; and the levy was thirty thousand men*,
+sent to Lebanon in monthly shifts *and Adoniram was over the men subject to forced labor* (5:13–14). In Joshua and Judges
+*mas* was what Israel laid on Canaanites it had not driven out; here it is laid on Israel. 9:20–22 says the opposite of
+the levy's object — the Canaanites left in the land became *a levy of bondservants* (*mas ʿōḇēḏ*), and *of the children
+of Israel Solomon made no bondservants* — and Chronicles counts only *the foreigners who were in the land of Israel* for
+the work (2 Chronicles 2:17–18, WEB checked). **The tension is recorded, not resolved.** A reading that separates a
+rotating Israelite *mas* (5:13–14) from the permanent *mas ʿōḇēḏ* of Canaanites (9:21) fits the wording but is not
+stated in either verse; the tribes' complaint at Shechem (*Your father made our yoke difficult*, 12:4) and their stoning
+of the officer over the *mas* (12:18) treat the burden as theirs. See [[Solomon's Treaty with Hiram]] and
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 5:13–14;
+9:20–22; 12:4, 18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

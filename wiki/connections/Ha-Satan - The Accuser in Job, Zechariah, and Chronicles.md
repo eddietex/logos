@@ -138,3 +138,12 @@ the verb to the king's census-takers and the incitement to Yahweh; Chronicles gi
 draws no line between them; the shared verb is recorded here. Also: David refuses to offer what *cost me nothing*
 (*ḥinnām*, 24:24), the accuser's word in *Does Job fear God for nothing?* (Job 1:9). See [[David's Census and the Threshing Floor]] and
 [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *There is no satan* — 1 Kings 5:4 and 11:14–25
+
+Kings has the noun four times, all as a human adversary. Solomon writes *ʾên śāṭān*, *there is no adversary* (5:4, the
+WEB's *no enemy*), and the narrator answers in chapter 11: *Yahweh raised up an adversary* (*śāṭān*) *to Solomon: Hadad
+the Edomite* (11:14), and Rezon, *an adversary to Israel all the days of Solomon* (11:23, 25). As in 2 Samuel 24 and
+Numbers 22, Yahweh is the one who sets the adversary up. See [[No Adversary - 1 Kings 5.4 and 11.14-25]] and
+[[Solomon's Treaty with Hiram]]. Source: stored WEB 1 Kings 5:4; 11:14, 23, 25. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.

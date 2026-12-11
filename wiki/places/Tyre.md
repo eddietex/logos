@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### Hiram's treaty with Solomon — 1 Kings 5:1–18
+
+*Hiram king of Tyre sent his servants to Solomon* (5:1). From Tyre comes the timber for the temple, cut by woodcutters
+Solomon calls *Sidonians* (5:6), and to Tyre goes Israel's wheat and beaten oil, *year by year*, as *food for my
+household* (5:9, 11). The two kings *made a treaty* (*bərîṯ*, 5:12). Joshua's Tyre was a *fortified city* on Asher's
+border (Joshua 19:29); Kings' Tyre is a partner by covenant. Amos's later charge that Tyre *didn't remember the brotherly
+covenant* (Amos 1:9, WEB checked), and Ezekiel's picture of Israel trading *wheat … honey, oil, and balm* to Tyre (27:17,
+WEB checked), fit the same exchange; whether they refer to it the texts do not say. See [[Solomon's Treaty with Hiram]],
+[[Hiram (king of Tyre)]], and [[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]]. Source: stored WEB
+Joshua 19:29; 1 Kings 5:1–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### Hiram's cedar — 2 Samuel 5:11
 
 *Hiram king of Tyre sent messengers to David, with cedar trees, carpenters, and masons; and they built David a house*
@@ -30,13 +41,17 @@ Hivites, and of the Canaanites*. Tyre's king Hiram was David's builder (5:11); t
 counted. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Appears in
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–12; Hiram king of Tyre sends to Solomon, supplies the temple's timber,
+  and makes a treaty.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *the stronghold of Tyre*, on the census route.
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; Hiram king of Tyre sends cedar and craftsmen.
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.
 
 ## Related places
 - [[Sidon (city)]] — named in the same register or as a related landmark.
+- [[Lebanon]] — the source of the timber its king supplies (1 Kings 5:6–9)
 
 ## Events here
 - Hiram, its king, sends messengers, cedar, and craftsmen to build David's house — 2 Samuel 5:11.
 - Named in the allotment; no separate event is narrated.
+- Hiram, its king, makes a treaty with Solomon and supplies cedar and cypress for wheat and oil — 1 Kings 5:1–12.

@@ -587,6 +587,15 @@ not. See [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, 
 [[Solomon's Officials and Provisions]]. Source: stored WEB Deuteronomy 12:10; 2 Samuel 7:1; 1 Kings 4:24–25. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *Rest on every side … peace between Hiram and Solomon* — 1 Kings 5:4, 12
+
+*Yahweh my God has given me rest on every side. There is no enemy* — *no satan* — *and no evil occurrence* (5:4). Peace
+abroad is the condition of the temple, as war at home had been David's hindrance (5:3). And peace is made by treaty:
+*There was peace between Hiram and Solomon, and the two of them made a treaty together* (5:12) — *šālôm* with *bərîṯ*, as
+in Joshua's peace with Gibeon (Joshua 9:15). The claim of *no satan* is answered in chapter 11, when *Yahweh raised up an
+adversary to Solomon* (11:14). See [[Solomon's Treaty with Hiram]], [[No Adversary - 1 Kings 5.4 and 11.14-25]], and
+[[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -804,6 +813,7 @@ not. See [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, 
 - [[The Death of Adonijah]] — 1 Kings 2:13; *Do you come peaceably?* *Peaceably*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:33; *there will be peace forever from Yahweh*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:24–25; *peace on all sides around him*; *every man under his vine*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:4, 12; *rest on every side*; *peace between Hiram and Solomon*; a treaty.
 
 ## Related themes
 

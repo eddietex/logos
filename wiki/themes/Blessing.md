@@ -738,6 +738,14 @@ be established forever* (2 Samuel 7:16), spoken back. See [[The Death of Shimei]
 [[Established King over Israel - Saul, David, and Solomon]]. Source: stored WEB Genesis 12:3; 2 Samuel 7:16; 1 Kings 2:8,
 45.
 
+### *Blessed is Yahweh today* — 1 Kings 5:7
+
+Hiram of Tyre *rejoiced greatly, and said, "Blessed is Yahweh today, who has given to David a wise son to rule over this
+great people"* (5:7). An outsider blesses Israel's God for Israel's king, as Melchizedek blessed *God Most High* for Abram
+(Genesis 14:20) and Jethro blessed Yahweh for Moses (Exodus 18:10); the queen of Sheba will do the same (10:9). The
+blessing is for a succession — *a wise son* — and it opens a treaty. See [[Solomon's Treaty with Hiram]] and
+[[Blessed Be God Who Delivered - Melchizedek and Jethro]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1082,6 +1090,7 @@ be established forever* (2 Samuel 7:16), spoken back. See [[The Death of Shimei]
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:47–48; the servants bless the king; *Blessed be Yahweh, the God of
   Israel*.
 - [[The Death of Shimei]] — 1 Kings 2:45; *But king Solomon will be blessed*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:7; Hiram's *Blessed is Yahweh today*.
 
 ## Related themes
 

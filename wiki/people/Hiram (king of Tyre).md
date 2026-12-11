@@ -29,7 +29,7 @@ late, 5:11–16 has been gathered out of sequence, as the birth of Solomon in th
 not say which.
 
 **Ahead in Kings.** *Hiram had always loved David* (1 Kings 5:1). He supplies cedar and cypress from Lebanon by sea for
-the temple in return for wheat and oil, and makes a treaty with Solomon (5:6–12). He receives twenty cities in Galilee,
+the temple in return for wheat and oil, and makes a treaty with Solomon (5:6–12; now ingested, below). He receives twenty cities in Galilee,
 which *didn't please him*, and calls Solomon *my brother* (9:11–13). Not yet ingested; WEB checked.
 
 See [[David Takes Jerusalem]] and [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]].
@@ -37,18 +37,52 @@ See [[David Takes Jerusalem]] and [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Ki
 Source: stored WEB 2 Samuel 5:11–12; 7:2. WEB 1 Kings 5:1–12; 7:13–14; 9:10–14; 2 Chronicles 2:3 checked at bible-api.com
 (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Chr`, 2026-12-01.
 
+### The treaty with Solomon — 1 Kings 5:1–18
+
+*Hiram king of Tyre sent his servants to Solomon; for he had heard that they had anointed him king in the place of his
+father, and Hiram had always loved David* (5:1) — *kî ʾōhēḇ hāyâ ḥîrām lədāwiḏ kol-hayyāmîm*. He sends first, at the
+accession. Solomon answers with the request for cedar and the offer of wages; Hiram *rejoiced greatly*, and said *Blessed
+is Yahweh today, who has given to David a wise son to rule over this great people* (5:7) — a foreign king blessing
+Israel's God by name, as Melchizedek and Jethro had (Genesis 14:20; Exodus 18:10). He changes the terms: his own servants
+will bring the timber *down from Lebanon to the sea*, raft it to *the place that you specify*, and break up the rafts
+there, and his price is *food for my household* (5:8–9). He receives twenty thousand cors of wheat and twenty cors of
+beaten oil *year by year* (5:11). *There was peace between Hiram and Solomon, and the two of them made a treaty
+together* (5:12) — a *bərîṯ*, the narrator's word, between two kings, on terms each called the other's *desire*. His
+builders cut stone with Solomon's and with the Gebalites (5:18). The name is *Ḥîrām* eight times in the unit and
+*Ḥîrôm* twice (WLC 5:24, 32).
+
+Chronicles tells it differently: Solomon writes first, to *Huram*; the blessing adds *who made heaven and earth*; the
+payment goes to the cutters, in wheat, barley, wine, and oil; and the craftsman is sent with the reply (2 Chronicles
+2:3–16, WEB checked). See [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]].
+
+**Love and covenant.** Kings frames the alliance in two words: Hiram *loved* David, and he and Solomon *made a covenant*.
+Amos later charges Tyre that it *didn't remember the brotherly covenant* (Amos 1:9, WEB checked), and Hiram calls Solomon
+*my brother* at 9:13. Whether Amos has this covenant in view the text does not say. See
+[[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]], [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+and [[Blessed Be God Who Delivered - Melchizedek and Jethro]].
+
+See [[Solomon's Treaty with Hiram]]. Source: stored WEB 1 Kings 5:1–18; 9:13. WEB 2 Chronicles 2:1–18; Amos 1:9 checked
+at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Sends messengers, cedar, and craftsmen to David; they build David a house — 2 Samuel 5:11, [[David Takes Jerusalem]].
-- Sends to Solomon at his accession; cedar and cypress for the temple; a treaty — 1 Kings 5 *(not yet ingested)*.
+- Sends to Solomon at his accession; blesses Yahweh for *a wise son*; cedar and cypress for wheat and oil; a treaty —
+  1 Kings 5:1–12, [[Solomon's Treaty with Hiram]]. His builders cut stone for the foundations — 5:18.
 - Twenty cities in Galilee, *the land of Cabul* — 1 Kings 9:10–14 *(not yet ingested)*.
 
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; cedar, carpenters, and masons; David's house built.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; the embassy, the blessing, the timber for food, the treaty.
 
 ## Related people
 - [[David]] — whom he *had always loved* (1 Kings 5:1); his men build David's house
 - [[Solomon]] — his treaty partner and *brother* (1 Kings 5:12; 9:13)
+- [[The Sidonians]] — his woodcutters, *like the Sidonians* (5:6)
+- [[The Gebalites]] — the third crew beside his builders (5:18)
 
 ## Themes associated
 - [[Kingship and Empire]] — a foreign king's recognition of David's kingdom
 - [[The Nations]] — the first foreign ally of David's Jerusalem
+- [[Covenant]] — *the two of them made a treaty* (5:12)
+- [[Blessing]] — *Blessed is Yahweh today* (5:7)
+- [[Love]] — *Hiram had always loved David* (5:1)

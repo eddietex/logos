@@ -105,3 +105,14 @@ breeches *"to cover the flesh of their nakedness"* when they come near the altar
 don't bear iniquity, and die"*. Exodus does not relate the two rules or say how the larger
 sanctuary altar of 27:1–8 was approached; reading them as guarding the same exposure is an
 inference, not a statement of either text. See [[The Priestly Garments]].
+
+### Hewn stone for the house — 1 Kings 5:17
+
+*Gāzîṯ*, the *cut stones* forbidden for the altar (*you shall not build it of cut stones*, Exodus 20:25), is the stone
+of the temple's foundations: *large stones, costly stones, to lay the foundation of the house with worked stone*
+(*ʾaḇnê ḡāzîṯ*, 1 Kings 5:17). In the WLC the noun is otherwise at 1 Kings 6:36; 7:9, 11, 12; 1 Chronicles 22:2; Isaiah
+9:10 (WLC 9:9); Lamentations 3:9; Ezekiel 40:42; and Amos 5:11. The law is about the altar, not the house, and Kings does
+not cite it; 6:7 adds that the stone was *prepared at the quarry; and no hammer or ax or any tool of iron was heard in
+the house while it was under construction*. The wiki records the word's two settings and does not claim 6:7 answers
+Exodus 20:25. See [[Solomon's Treaty with Hiram]]. Source: stored WEB Exodus 20:25; 1 Kings 5:17; 6:7. Hebrew WLC
+(OpenScriptures morphhb), lemma 1496, 2026-12-10.

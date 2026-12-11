@@ -810,6 +810,15 @@ plowshare, mattock, ax, and sickle must be taken to the Philistines to be sharpe
 The verb *lāṭaš*, *sharpen*, is Tubal Cain's (Genesis 4:22, WLC). See [[No Smith in Israel]]. Source: stored WEB
 Genesis 4:22; Exodus 35:35; 1 Samuel 13:19–21. Hebrew WLC (OpenScriptures morphhb), 2026-11-19.
 
+### Woodcutters, carriers, and quarrymen — 1 Kings 5:6, 13–18
+
+The first labor on the temple is counted, not described: thirty thousand men levied in monthly shifts to Lebanon,
+seventy thousand *who bore burdens*, eighty thousand *stone cutters in the mountains*, and thirty-three hundred overseers
+*who ruled over the people who labored in the work* (*hāʿōśîm bammlāʾḵâ*, 5:13–16). Skill is named too: no Israelite
+*knows how to cut timber like the Sidonians* (5:6), and three crews cut and dress the stone (5:18). The words for the
+labor are Egypt's — *mas*, *burdens* — and the text leaves the comparison to the reader. See [[Solomon's Treaty with Hiram]] and
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1095,6 +1104,7 @@ Genesis 4:22; Exodus 35:35; 1 Samuel 13:19–21. Hebrew WLC (OpenScriptures morp
 - [[Passover, Weeks, and Booths]] — Deuteronomy 16:1–17; no work on the seventh day (8); the feasts dated by the harvest (9, 13, 15).
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:14–15; the hired man paid before sunset.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:4; the threshing ox not muzzled.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:6, 13–18; the levy, the burden-bearers, the quarrymen, and the overseers.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

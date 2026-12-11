@@ -629,6 +629,14 @@ name is not said to be made, and it is carried by wisdom beyond Israel's borders
 *heard of the fame of Solomon concerning Yahweh's name* (10:1). See [[Solomon's Wisdom]]. Source: stored WEB 2 Samuel
 8:13; 1 Kings 4:31; 10:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *For the name of Yahweh his God* — 1 Kings 5:3–5
+
+Three times in three verses the house is *for the name*: David *could not build a house for the name of Yahweh his God*
+(5:3), *I intend to build a house for the name of Yahweh my God* (5:5), and Nathan's oracle, *shall build the house for my
+name* (5:5; 2 Samuel 7:13). The name, not God himself, is what the house will hold — the distinction 8:27–29 will make
+explicit. And the narrator sets *šālôm* beside *Šəlōmōh* in 5:12, *There was peace between Hiram and Solomon*, without
+remarking on the name, which Chronicles explains by the word (1 Chronicles 22:9, WEB checked). See [[Solomon's Treaty with Hiram]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -858,6 +866,7 @@ name is not said to be made, and it is carried by wisdom beyond Israel's borders
 - [[The Birth of Obed]] — Ruth 4:14, 17; *let his name be famous in Israel*; the neighbor women name Obed, *A son is born to Naomi*.
 - [[The Generations of Perez]] — Ruth 4:18–22; a genealogy of ten names; *Salmah* and *Salmon*.
 - [[Solomon's Wisdom]] — 1 Kings 4:31; *his name was in all the nations all around*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:3–5, 12; a house *for the name*; *šālôm* beside *Šəlōmōh*.
 
 ## Related themes
 

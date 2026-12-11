@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:1–13** — *Should you build me a house for me to dwell in? … He will
   build a house for my name* (stored WEB)
-- **1 Kings 5:3–5** *(not yet ingested; WEB checked)* — Solomon to Hiram: *David my father could not build a house for
+- [[Solomon's Treaty with Hiram]] — **1 Kings 5:3–5** (stored WEB) — Solomon to Hiram: *David my father could not build a house for
   the name of Yahweh his God because of the wars which were around him on every side*
 - **1 Kings 8:17–19** *(not yet ingested; WEB checked)* — Solomon at the dedication: *you did well that it was in your
   heart. Nevertheless, you shall not build the house*
@@ -71,3 +71,14 @@ Sources: stored WEB 2 Samuel 7:1–17. WEB 1 Kings 5:3–5; 8:15–20; 1 Chronic
 bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), files `2Sam`, `1Kgs`, and `1Chr`, checked 2026-12-01 for the rest formula (*hēnîaḥ* with *ʾōyēḇ*) and 1 Chronicles 22:9. The text of Isaiah 66:1–2 is
 recalled, not checked.
+
+### 1 Kings 5:3–5 now ingested
+
+In [[Solomon's Treaty with Hiram]] the reason is read from the stored text, and two details sharpen it. *Until Yahweh
+put his enemies under the soles of his feet* (5:3) is a *kəṯîḇ*/*qərê*: the written text has *his foot* (*raḡlô*), David's,
+and the reading tradition *my feet* (*raḡlāy*), Solomon's (WLC 5:17). With the *qərê*, the enemies were put under
+Solomon's feet, and the rest is his. And the rest Solomon claims, *There is no enemy* (5:4), is *ʾên śāṭān*, *no
+adversary*, the noun chapter 11 will use when *Yahweh raised up an adversary to Solomon* (11:14). The quotation in 5:5 is
+Nathan's *He will build a house for my name* (2 Samuel 7:13) with the article added — *the house* — and introduced by
+*as Yahweh spoke to David my father*. See [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB 2 Samuel
+7:1, 13; 1 Kings 5:3–5; 11:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

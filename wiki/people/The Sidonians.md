@@ -25,12 +25,24 @@ inhabitants of Sidon.
 
 Sources: stored WEB Genesis 10:15; Deuteronomy 3:9; Joshua 13:4, 6; Judges 1:31; 3:3.
 
+### *Like the Sidonians* — 1 Kings 5:6
+
+Solomon to Hiram: *you know that there is nobody among us who knows how to cut timber like the Sidonians*
+(*kaṣṣiḏōnîm*, WLC 5:20). Hiram is *king of Tyre*, and his woodcutters are called by the larger name. The people
+Joshua's list ended with, *I will drive them out* (Joshua 13:6), and Judges left *to test Israel* (3:3), are here
+hired for their skill, and the temple's cedar is their work. In the rest of 1 Kings the name comes back for Solomon's
+wives (11:1), for *Ashtoreth the goddess of the Sidonians* (11:5, 33), and for *Jezebel the daughter of Ethbaal king of
+the Sidonians* (16:31). See [[Solomon's Treaty with Hiram]] and
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source: stored WEB 1 Kings 5:6; 11:1, 5, 33;
+16:31. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - Name Hermon *Sirion* — [[The Defeat of Og Recounted]].
 - Their land is part of the land still remaining — [[The Land That Remains]].
 - Left to test Israel — [[The Nations Left to Test Israel]].
 - Listed by Yahweh as a people he saved Israel from — [[Israel's Repentance Under Ammon]].
+- Cut the cedar for the temple, *like the Sidonians* — [[Solomon's Treaty with Hiram]].
 
 ## Appears in
 
@@ -38,14 +50,18 @@ Sources: stored WEB Genesis 10:15; Deuteronomy 3:9; Joshua 13:4, 6; Judges 1:31;
 - [[The Land That Remains]] — Joshua 13:4, 6.
 - [[The Nations Left to Test Israel]] — Judges 3:3.
 - [[Israel's Repentance Under Ammon]] — Judges 10:6, 12; their gods served; listed as former oppressors.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:6; *nobody among us who knows how to cut timber like the Sidonians*.
 
 ## Related people
 
 - [[The Canaanites]] — Sidon is Canaan's firstborn (Genesis 10:15).
 - [[The Amorites]] — who call Hermon *Senir* (Deuteronomy 3:9).
 - [[Asher]] — did not drive out the inhabitants of Sidon (Judges 1:31).
+- [[Hiram (king of Tyre)]] — whose woodcutters they are (1 Kings 5:6)
+- [[The Gebalites]] — the other coastal people at work on the temple (1 Kings 5:18)
 
 ## Themes associated
 
 - [[The Nations]]
 - [[Testing]]
+- [[Work]]

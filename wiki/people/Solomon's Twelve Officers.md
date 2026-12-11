@@ -68,6 +68,15 @@ Source: stored WEB Judges 1:27; 1 Samuel 13:3–4; 2 Samuel 8:6, 14; 15:27, 36; 
 1 Chronicles 27:1 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
 
+### *Solomon's chief officers who were over the work* — 1 Kings 5:16
+
+*Śārê hanniṣṣāḇîm lišlōmōh ʾăšer ʿal-hammlāʾḵâ*, *Solomon's chief officers who were over the work, three thousand and
+three hundred* (5:16; WLC 5:30). The noun is the one used for the twelve (*niṣṣāḇîm*, 4:5, 7), but these are a different
+body: overseers of the temple workforce *who ruled over the people who labored in the work*, not provisioners of the
+king's table. 9:23 repeats the verse with *five hundred fifty*. The text does not say whether the twelve had any part in
+it. See [[Solomon's Treaty with Hiram]] and [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]]. Source: stored WEB
+1 Kings 4:5, 7; 5:16; 9:23. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Appointed over twelve districts, a month a year each, to provision the king's household and table — 1 Kings 4:7–19,
   27–28, [[Solomon's Officials and Provisions]]
@@ -75,6 +84,7 @@ Source: stored WEB Judges 1:27; 1 Samuel 13:3–4; 2 Samuel 8:6, 14; 15:27, 36; 
 ## Appears in
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:7–19, 27–28; *twelve officers over all Israel*; *they let nothing
   be lacking*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:16; *niṣṣāḇîm* again, for the overseers of the work (not the twelve).
 
 ## Related people
 - [[Solomon]] — the king they provision

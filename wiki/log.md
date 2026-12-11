@@ -34088,3 +34088,92 @@ Chronicles 2:6; 6:33, 42, 44; 15:17–19; 25:5; 2 Chronicles 9:22–23; Psalm 30
 127:1; 149:3; Isaiah 19:11; 60:5; Jeremiah 49:7; Ezekiel 28:3; 2 Kings 14:9; Matthew 6:28–29; 12:42; Luke 11:31; Acts
 7:22. Psalm headings from the WLC (the WEB omits them). Hebrew from the WLC (OpenScriptures morphhb), all 39 files.
 Next: [[1 Kings]], *Solomon's Treaty with Hiram* (5:1–18).
+
+## [2026-12-10] ingest | 1 Kings 5.1-18 — Solomon's Treaty with Hiram
+
+Unattended run (`/ingest auto`). The temple begins as a letter: *Hiram king of Tyre sent his servants to Solomon … for
+Hiram had always loved David*; Solomon's reply, *David my father could not build a house for the name of Yahweh his God
+because of the wars*, *now Yahweh my God has given me rest on every side. There is no enemy* (*ʾên śāṭān*), *I intend to
+build a house for the name of Yahweh my God*; the request for cedar, *nobody among us … knows how to cut timber like the
+Sidonians*; Hiram's *Blessed is Yahweh today, who has given to David a wise son*; cedar and cypress rafted from Lebanon
+for wheat and beaten oil *year by year*; *Yahweh gave Solomon wisdom, as he promised him. There was peace between Hiram
+and Solomon, and the two of them made a treaty*; then the levy *out of all Israel*, thirty thousand in monthly shifts
+under Adoniram, seventy thousand burden-bearers, eighty thousand quarrymen, thirty-three hundred overseers, and the
+foundation stones cut by Solomon's builders, Hiram's, and the Gebalites. New passage [[Solomon's Treaty with Hiram]]; new
+person (group) [[The Gebalites]]; new connections [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]] (parallel),
+[[No Adversary - 1 Kings 5.4 and 11.14-25]] (verbal-parallel),
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]] (verbal-parallel),
+[[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]] (thematic-parallel), and
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]] (thread). Revised: book [[1 Kings]] (box checked;
+overview paragraph; structure line; key themes, people, places); people [[Hiram (king of Tyre)]] (new section, timeline
+entry replacing the *not yet ingested* line, appears-in, related people, themes), [[Solomon]] (section, timeline,
+appears-in, related people, themes), [[David]] (section, timeline, appears-in), [[Adoram (over the forced labor)]]
+(section; timeline line replacing *not yet ingested*; *Hadoram* of 2 Chronicles 10:18 now WEB checked rather than
+recalled), [[The Sidonians]], and [[Solomon's Twelve Officers]] (the *niṣṣāḇîm* of 5:16 distinguished from the twelve);
+places [[Tyre]], [[Lebanon]] (its *Events here* no longer *None narrated yet*), and [[The Land of the Gebalites]]; themes
+[[The Dwelling of God]], [[Names and Naming]], [[Strife and Peacemaking]], [[Covenant]], [[Wisdom]], [[Blessing]],
+[[Love]], [[The Nations]], [[Work]], and [[Slavery and Servitude]]; connections
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]] and
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]] (the *not yet ingested* labels
+replaced, new sections), [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]],
+[[Forced Labor at Gezer and the Command for the Inherited Cities]],
+[[Blessed Be God Who Delivered - Melchizedek and Jethro]],
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]],
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]], and
+[[An Altar of Uncut Stones - Exodus 20, Deuteronomy 27, and Joshua 8]] (new sections). Indexes:
+[[books/index|Books]] (1 Kings 13 / 50), one new people row (F–M) and seven revised, three place rows, ten theme rows,
+five new connection rows (one A–C, two I–N, two O–S) and eight revised, and [[index|Wiki Index]] counts (15 / 66
+started, 14 complete; 589 passages, 525 people, 675 places, 88 themes, 1195 connections).
+
+Judgment calls: boundary 5:1–18 as planned. The unit has two halves, treaty (5:1–12) and levy (5:13–18), and could be
+split at 5:13, but the levy is sent *to Lebanon* for Hiram's timber and the last verse names Hiram's builders, so the
+halves stay together; 6:1 opens with the date and the building. The WLC numbers this unit 5:15–32. Title as planned; no
+collision now — 2 Chronicles 2 is the parallel and will need its own title or the `(Book)` form when ingested. *The
+Gebalites* got a group page of their own, by the pattern of [[The Sidonians]] beside [[Sidon (city)]], rather than being
+folded into [[The Land of the Gebalites]]; no `(person)`/place qualifier is needed because the two titles already differ.
+The 3,300 *chief officers* got no page (anonymous, and distinct from [[Solomon's Twelve Officers]], whose page now notes
+the shared noun). [[Sidon (city)]] was not revised: 5:6 names the people, not the city. The *wise son* thread was folded
+into the existing [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]] and the foreign blessing into
+[[Blessed Be God Who Delivered - Melchizedek and Jethro]] rather than given new pages; beaten oil (*šemen kāṯîṯ*) was
+recorded on the passage page only.
+
+Tensions in the text, recorded and left open: the levy *out of all Israel* (5:13) against *of the children of Israel
+Solomon made no bondservants* (9:22) and Chronicles' workforce of *foreigners* only (2 Chronicles 2:17–18) — the
+rotating-*mas* / permanent-*mas ʿōḇēḏ* distinction noted as a reading the text does not state; overseers 3,300 (5:16)
+against 550 (9:23), 3,600 (2 Chronicles 2:2, 18), and 250 (2 Chronicles 8:10); twenty cors of oil to Hiram's household
+(5:11) against twenty thousand baths each of barley, wine, and oil to the cutters (2 Chronicles 2:10); who wrote first;
+the bronze worker's mother *of the tribe of Naphtali* (7:14) against *of the daughters of Dan* (2 Chronicles 2:14);
+Solomon's reason for David's not building (wars, 5:3) against 2 Samuel 7:1 (*rest from all his enemies*) and Chronicles
+(*shed blood*); *no satan* (5:4) against Rezon *an adversary … all the days of Solomon* (11:25); the *kəṯîḇ* *raḡlô*
+(*his foot*) and *qərê* *raḡlāy* (*my feet*) at 5:3 (WLC 5:17), the WEB following the *kəṯîḇ*; whether Hiram's *love* is
+treaty language; whether Amos 1:9's *brotherly covenant* refers to this treaty; whether Tyre counted among the peoples
+with whom covenants were forbidden. Corrections caught before commit: the passage page first linked Exodus 1 and
+Ecclesiastes 9 to invented titles — now [[The Oppression in Egypt]] and [[One Event Comes to All]]; it first counted
+*Ḥîrām* six times in the unit — it is eight, with *Ḥîrôm* twice; the Sidonians thread first said *four* uses in
+1 Kings — it is five; a draft quoted Deuteronomy 7:2 as *with whom you shall make no covenant* and Joshua 9:14 as
+*without asking counsel* — both now in the WEB's words; *bəp̄āreḵ* was first called *Egypt's word* — it is also
+Leviticus 25's, so now *first used of Egypt*; one wrapped link on the passage page fixed before the link check passed.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma or consonantal searches): *śāṭān* (7854) in Kings only
+1 Kings 5:18; 11:14, 23, 25; *pegaʿ* (6294) only 1 Kings 5:18; Ecclesiastes 9:11; *dōḇərôṯ* (1702) only 1 Kings 5:23;
+*maḵḵōleṯ* (4361) only 1 Kings 5:25; *sabbāl* (5449) 1 Kings 5:29; 2 Chronicles 2:1, 17; 34:13; Nehemiah 4:4; *siḇlâ*
+(5450) only Exodus 1:11; 2:11; 5:4, 5; 6:6, 7; *sēḇel* (5447) 1 Kings 11:28; Nehemiah 4:11; Psalm 81:7; *sāḇal* with
+*šeḵem* only Genesis 49:15; *mas* (4522) 22 verses incl. Exodus 1:11; Genesis 49:15; 1 Kings 4:6; 5:27, 28; 9:15, 21;
+12:18; *ḥălîp̄ôṯ* (2487) incl. Genesis 45:22; Judges 14:12–13, 19; *šemen kāṯîṯ* (3795) only Exodus 27:20; 29:40;
+Leviticus 24:2; Numbers 28:5; 1 Kings 5:25; *giḇlî* (1382) only Joshua 13:5; 1 Kings 5:32; *gāzîṯ* (1496) eleven verses
+incl. Exodus 20:25; *pāsal* (6458) only Exodus 34:1, 4; Deuteronomy 10:1, 3; 1 Kings 5:32; Habakkuk 2:18; *rāḏâ* with
+*ʿām* 1 Kings 5:30; 9:23; 2 Chronicles 8:10 and four others; *bəp̄ereḵ* (6531) Exodus 1:13, 14; Leviticus 25:43, 46, 53;
+Ezekiel 34:4; *miskənôṯ* (4543) Exodus 1:11; 1 Kings 9:19 and Chronicles; *bēn ḥāḵām* only 1 Kings 5:21; 2 Chronicles
+2:11; Proverbs 10:1; 13:1; 15:20; *bārûḵ YHWH hayyôm* only 1 Kings 5:21; *ʾōhēḇ* with *David* 1 Samuel 16:21; 18:1, 16,
+20, 22, 28; 20:17; 1 Kings 5:15; hiphil *nûaḥ* with *missāḇîḇ* Deuteronomy 12:10; 25:19; Joshua 21:44; 23:1; 2 Samuel
+7:1; 1 Kings 5:18; and Chronicles; *šālôm* with *bərîṯ* in one verse ten verses, the Israel-and-a-neighbor treaties only
+Joshua 9:15; 1 Kings 5:26; *bərîṯ ʾaḥîm* only Amos 1:9; *ṣîḏōnî* (6722) in Kings 1 Kings 5:20; 11:1, 5, 33; 16:31;
+2 Kings 23:13; *liḵrāṯ ʿēṣîm* only Deuteronomy 19:5; 1 Kings 5:20; *Ḥîrôm* only 1 Kings 5:24, 32; 7:40. 1 Kings 5:17's
+*kəṯîḇ*/*qərê* read from the morphhb markup.
+
+Sources: 1 Kings 5:1–18 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as
+cited on the pages (Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Judges, 1 and 2 Samuel, 1 Kings, Proverbs,
+Ecclesiastes). Checked at bible-api.com (`translation=web`), 2026-12-10, not stored: 1 Chronicles 22:2–4, 9;
+2 Chronicles 2:1–18; 8:7–10; 9:8; 10:18; Psalm 55:20; 72:7; 81:6; 83:7; 110:1; Nehemiah 4:10; Ezekiel 27:9, 17; Amos
+1:9–10; Ezra 3:7; Acts 12:20. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. 2 Kings 23:13 from the WLC
+only. Next: [[1 Kings]], *The Building of the Temple* (6:1–38).

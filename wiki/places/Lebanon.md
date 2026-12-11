@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### Cedar and cypress for the temple — 1 Kings 5:1–18
+
+*Command that cedar trees be cut for me out of Lebanon* (5:6): the cedar Solomon spoke of at 4:33 becomes the material of
+the house. Hiram's servants *will bring them down from Lebanon to the sea*, cedar and cypress (*bərôšîm*), and raft them
+to the place Solomon names (5:8–9). Israel's levy is sent *to Lebanon* (*ləḇānônâ*), ten thousand a month, *for a month
+they were in Lebanon, and two months at home* (5:14). In Joshua *all Lebanon, toward the sunrise* was part of the land
+that remained (Joshua 13:5); here Israelites work in it under a treaty with its coastal king. The temple's cedar is cut
+by *Sidonians* (5:6), and the stone by Gebalites among others (5:18). See [[Solomon's Treaty with Hiram]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], and [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]].
+Source: stored WEB Joshua 13:5; 1 Kings 4:33; 5:6–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ### *The cedar that is in Lebanon* — 1 Kings 4:33
 
 *He spoke of trees, from the cedar that is in Lebanon even to the hyssop that grows out of the wall* (1 Kings 4:33). The
@@ -143,15 +154,22 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; comparison, not a scene location.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the valley of Lebanon.
 - [[Solomon's Wisdom]] — 1 Kings 4:33; *from the cedar that is in Lebanon even to the hyssop*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:6–14; cedar and cypress cut and floated to Solomon; the levy sent *to
+  Lebanon* in monthly shifts.
 
 ## Related places
 
 - [[Hermon]] and [[Amana]] — named with Lebanon at Song 4:8.
 - [[Sidon (city)]] — 1 Kings 5:6 says no one could cut timber *"like the Sidonians"*.
+- [[Tyre]] — whose king supplies its timber to Solomon (1 Kings 5:1–10).
+- [[The Land of the Gebalites]] — named with *all Lebanon* in Joshua 13:5.
 - [[Damascus]] — the tower of Lebanon *"looks toward Damascus"* (Song 7:4; now ingested in [[Return, Return, Shulammite]]).
 - [[Jerusalem]] — where Lebanon's timber went, for the temple and palaces of 1 Kings.
 
 ## Events here
 
-None narrated yet. Lebanon is a source of timber and an image, and in Deuteronomy 1:7 a region
+Lebanon is a source of timber and an image, and in Deuteronomy 1:7 a region
 listed within the land Israel is told to possess ([[Leave Horeb and Possess the Land]]).
+
+- Hiram's servants cut cedar and cypress and bring it down to the sea; Israel's levy works there a month in three —
+  1 Kings 5:6–14, [[Solomon's Treaty with Hiram]].

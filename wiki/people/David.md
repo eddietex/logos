@@ -1419,6 +1419,19 @@ and in uprightness of heart with you* (3:6), and reads the son on the throne as 
 and God both speak of the father's walk as the standard. See [[Solomon Asks for Wisdom]]. Source: stored WEB 1 Kings
 3:3–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Hiram had always loved David* — 1 Kings 5:1–7
+
+Dead, David is the reason for both kings' letters. Hiram sends to Solomon *for … Hiram had always loved David* (5:1) —
+*ʾōhēḇ … lədāwiḏ*, the construction used of Saul (1 Samuel 16:21), Jonathan, Michal, and *all Israel and Judah* (18:16);
+Hiram is the one foreigner on the list. Solomon explains to him why the father did not build: *David my father could not
+build a house for the name of Yahweh his God because of the wars which were around him on every side, until Yahweh put
+his enemies under the soles of his feet* (5:3) — a third reason beside Nathan's oracle and Chronicles' *you have shed
+blood*, and one that sits against 2 Samuel 7:1, where Yahweh *had given him rest from all his enemies all around*. The
+promise to David is quoted as the warrant for the house (5:5), and Hiram blesses Yahweh *who has given to David a wise
+son* (5:7). See [[Solomon's Treaty with Hiram]] and
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 1 Samuel
+16:21; 18:1, 16, 20; 2 Samuel 7:1, 13; 1 Kings 5:1–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1603,6 +1616,8 @@ and God both speak of the father's walk as the standard. See [[Solomon Asks for 
 - Charges Solomon on his deathbed: *I am going the way of all the earth*; *be strong*; keep the law of Moses; the promise
   with an *if*; Joab, the sons of Barzillai, Shimei; *slept with his fathers, and was buried in David's city* after forty
   years — 1 Kings 2:1–12, [[David's Charge to Solomon]].
+- Remembered by Hiram, who *had always loved David*; his wars given as the reason he did not build; *a wise son* given
+  to him — 1 Kings 5:1–7, [[Solomon's Treaty with Hiram]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1764,6 +1779,8 @@ and God both speak of the father's walk as the standard. See [[Solomon Asks for 
   will be established before Yahweh forever*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6–7, 14; *the statutes of David his father*; *he walked before you in
   truth*; *as your father David walked*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–7; *Hiram had always loved David*; *could not build … because of the
+  wars*; *a wise son* given to him.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

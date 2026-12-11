@@ -802,6 +802,17 @@ the high places: *there was not yet a house built for Yahweh's name* (3:2) — t
 build a house for my name* (2 Samuel 7:13). Solomon ends the pericope *before the ark of Yahweh's covenant* in Jerusalem
 (3:15). See [[Solomon Asks for Wisdom]]. Source: stored WEB 2 Samuel 7:13; 1 Kings 3:1–2, 15.
 
+### *A house for the name of Yahweh* — 1 Kings 5:3–5, 17–18
+
+The temple is first announced in a letter to a foreign king. *I intend to build a house for the name of Yahweh my God, as
+Yahweh spoke to David my father* (5:5): the house is *for the name* (*ləšēm*), Deuteronomy's language for the place
+Yahweh chooses *to cause his name to dwell there*, and its warrant is Nathan's *He will build a house for my name*
+(2 Samuel 7:13). It waits on *rest on every side* (5:4), as Deuteronomy 12:10–11 had made rest the condition of the
+place. Its first materials are foreign — cedar cut by Sidonians, stone shaped with Gebalites — and its foundations are
+*great stones, costly stones* (5:17). Solomon does not yet say what the house will hold; 8:27 will ask whether God can
+dwell on earth at all. See [[Solomon's Treaty with Hiram]] and
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -966,6 +977,7 @@ build a house for my name* (2 Samuel 7:13). Solomon ends the pericope *before th
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:2, 15; the name at the chosen place and the *"holy habitation"* in heaven.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–30; *Yahweh's Tent*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1–2, 15; *not yet a house built for Yahweh's name*; the ark of the covenant.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; *a house for the name of Yahweh*; cedar and costly stones gathered.
 
 ## Related themes
 

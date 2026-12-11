@@ -787,6 +787,14 @@ kindness*, shown to David (3:6). See [[Solomon Asks for Wisdom]] and
 [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]. Source: stored WEB Deuteronomy 6:5; 2 Samuel
 12:24; 1 Kings 3:3, 6; 11:1. Hebrew WLC, 2026-12-10.
 
+### *Hiram had always loved David* — 1 Kings 5:1
+
+*Kî ʾōhēḇ hāyâ ḥîrām lədāwiḏ kol-hayyāmîm* — *for Hiram had always loved David* (5:1). In the WLC the others who are
+said to love David are Saul (1 Samuel 16:21), Jonathan, Michal, and *all Israel and Judah* (18:1, 16, 20; 20:17); Hiram
+is the one foreigner. The love is given as the reason for the embassy to David's son, and it ends in a *bərîṯ* (5:12).
+Whether *love* is here the language of alliance or of friendship the text does not say. See [[Solomon's Treaty with Hiram]] and
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David Mourns for Absalom]] — 2 Samuel 19:6; *you love those who hate you, and hate those who love you*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:17; *Is this your kindness to your friend?*
@@ -972,6 +980,7 @@ kindness*, shown to David (3:6). See [[Solomon Asks for Wisdom]] and
 - [[Samson's Riddle]] — Judges 14:16; *You just hate me, and don't love me*.
 - [[The Birth of Obed]] — Ruth 4:15; *your daughter-in-law, who loves you* — the only *ʾāhaḇ* in Ruth.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6; *Solomon loved Yahweh*; *great loving kindness*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:1; *Hiram had always loved David*.
 
 ## Related themes
 

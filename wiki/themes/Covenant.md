@@ -804,6 +804,15 @@ the son's punishment and makes the throne *forever*; 2 Samuel 23:5 calls it *an 
 are recorded on [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]], not harmonized. See [[David's Charge to Solomon]].
 Source: stored WEB 2 Samuel 7:14–16; 23:5; 1 Kings 2:4.
 
+### *The two of them made a treaty* — 1 Kings 5:12
+
+The WEB's *treaty* is *bərîṯ*: *wayyiḵrəṯû ḇərîṯ šənêhem*, *the two of them cut a covenant* (5:12; WLC 5:26). It is a
+covenant between two kings, on terms each calls the other's *desire* (5:8–10), joined to *peace* as Joshua's with Gibeon
+was (Joshua 9:15). The law had forbidden covenants with the peoples of the land (Exodus 23:32; Deuteronomy 7:2), and the
+Sidonians were among those Joshua was told would be driven out (Joshua 13:6); Kings records this one without comment, in
+the same verse as *Yahweh gave Solomon wisdom*. Amos later charges Tyre with forgetting *the brotherly covenant* (Amos 1:9,
+WEB checked). See [[Solomon's Treaty with Hiram]] and [[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1126,6 +1135,7 @@ Source: stored WEB 2 Samuel 7:14–16; 23:5; 1 Kings 2:4.
 - [[If You Seek Her as Silver]] — Proverbs 2:17, 22; marriage as covenant; *cut off* and *rooted out*, the covenant penalties applied to the wicked
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:18–17:13; serving other gods as *transgressing his covenant* (17:2).
 - [[David's Charge to Solomon]] — 1 Kings 2:4; *If your children are careful of their way … there shall not fail you … a man on the throne of Israel*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:12; *bərîṯ* between Hiram and Solomon.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

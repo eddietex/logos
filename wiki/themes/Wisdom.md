@@ -1002,6 +1002,16 @@ Psalm 101:5). See [[Solomon's Wisdom]],
 30:24–28. Psalm 101:5 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
 
+### *A wise son … Yahweh gave Solomon wisdom* — 1 Kings 5:7, 12
+
+A foreign king names the gift first: *Blessed is Yahweh today, who has given to David a wise son* (5:7) — *bēn ḥāḵām*,
+in the WLC otherwise the *wise son* of Proverbs 10:1; 13:1; 15:20. Then the narrator, for the third time: *Yahweh gave
+Solomon wisdom, as he promised him* (5:12; cf. 3:12; 4:29). The sentence stands between the payment and the treaty, so
+the wisdom on display is a negotiation with Tyre — a bargain both sides call *desire* fulfilled, ending in *peace*.
+Solomon's admission, *there is nobody among us who knows how to cut timber like the Sidonians* (5:6), is wisdom of
+another kind: knowing whose skill to ask for. See [[Solomon's Treaty with Hiram]] and
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1291,6 +1301,7 @@ Psalm 101:5). See [[Solomon's Wisdom]],
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; the case without a witness; *the wisdom of God was in him, to do justice*.
 - [[Solomon's Wisdom]] — 1 Kings 4:29–34; wisdom *as the sand*; above the east, Egypt, and four named sages; three
   thousand proverbs; the nations come to hear.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:7, 12; *a wise son*; *Yahweh gave Solomon wisdom, as he promised him*.
 
 ## Related themes
 

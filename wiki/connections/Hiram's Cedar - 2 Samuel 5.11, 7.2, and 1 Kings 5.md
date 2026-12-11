@@ -11,8 +11,8 @@ tags: [connection]
   carpenters, and masons; and they built David a house.* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:2, 7** (stored WEB) — *See now, I dwell in a house of cedar, but God's ark dwells
   within curtains.* … *Why have you not built me a house of cedar?*
-- **1 Kings 5:1–12** *(not yet ingested; WEB checked; WLC 5:15–26)* — *Hiram had always loved David* … *command that
-  cedar trees be cut for me out of Lebanon* … *the two of them made a treaty together.*
+- [[Solomon's Treaty with Hiram]] — **1 Kings 5:1–12** (stored WEB; WLC 5:15–26) — *Hiram had always loved David* …
+  *command that cedar trees be cut for me out of Lebanon* … *the two of them made a treaty together.*
 - **2 Chronicles 2:3** *(not yet ingested; WEB checked)* — *As you dealt with David my father, and sent him cedars to
   build him a house in which to dwell, so deal with me.*
 - [[Solomon's Wisdom]] — **1 Kings 4:33** — *He spoke of trees, from the cedar that is in Lebanon even to the hyssop
@@ -67,3 +67,16 @@ not comment on the order. See [[Hiram (king of Tyre)]], [[Tyre]], [[Lebanon]], [
 Sources: stored WEB 2 Samuel 5:11; 7:2, 7. WEB 1 Kings 5:1–12; 9:10–14; 2 Chronicles 2:3 checked at bible-api.com
 (`translation=web`), 2026-12-01; not stored. 1 Chronicles 22:15 Hebrew only. Hebrew from the Westminster Leningrad
 Codex (OpenScriptures morphhb), files `Gen` through `2Chr`, checked 2026-12-01; occurrence claims cover those files only.
+
+### 1 Kings 5 now ingested
+
+[[Solomon's Treaty with Hiram]] completes the thread. *ʾErez*, *cedar*, is in 1 Kings 5 at 5:6, 8, and 10 (WLC 5:20, 22,
+24), always with *cypress* (*bərôšîm*) after the first: Solomon asks for cedar, Hiram offers *timber of cedar, and …
+cypress timber*, and gives both *according to all his desire*. The same king who built David's *house of cedar* (2 Samuel
+5:11; 7:2) now supplies the house for the name; the difference is that Solomon asks, pays, and makes a treaty, where
+2 Samuel 5:11 reports only that Hiram sent. Two things the earlier notes left open are now settled by the stored text:
+Hiram's motive is given (*for he had heard that they had anointed him king … and Hiram had always loved David*, 5:1), and
+the payment is *food for my household*, wheat and beaten oil, *year by year* (5:9, 11). The *love* is still not explained.
+Chronicles' version, in which Solomon writes first and cites the cedar sent to David, is compared in
+[[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]]. Source: stored WEB 2 Samuel 5:11; 7:2; 1 Kings 5:1–12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.

@@ -224,12 +224,32 @@ will be the instance. No proverb is quoted. See
 [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]], and
 [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]].
 
+[[Solomon's Treaty with Hiram]] (5:1–18) begins the temple with a letter. [[Hiram (king of Tyre)]] sends first, *for
+Hiram had always loved David* (5:1). Solomon answers with the reason his father did not build — *because of the wars
+which were around him on every side*, a third explanation beside Nathan's and Chronicles' — and his own: *now Yahweh my
+God has given me rest on every side. There is no enemy* — *ʾên śāṭān*, *no adversary*, the noun chapter 11 will turn
+back on him (11:14, 23, 25) — *I intend to build a house for the name of Yahweh my God*, quoting Nathan (5:3–5). He asks
+for cedar, *for … there is nobody among us who knows how to cut timber like* [[The Sidonians]] (5:6). Hiram blesses
+Yahweh *who has given to David a wise son* — *bēn ḥāḵām*, the phrase of Proverbs 10:1 — rafts cedar and cypress from
+[[Lebanon]] to the sea, and asks *food for my household*, paid in wheat and beaten oil *year by year* (5:7–11). *Yahweh
+gave Solomon wisdom, as he promised him. There was peace between Hiram and Solomon, and the two of them made a treaty*
+— a *bərîṯ*, the pair *peace* and *covenant* last used of Joshua's treaty with Gibeon (5:12). Then the levy *out of all
+Israel*, thirty thousand in monthly shifts under [[Adoram (over the forced labor)]], seventy thousand *who bore burdens*,
+eighty thousand quarrymen, and thirty-three hundred overseers (5:13–16) — *mas* and *sabbāl*, the vocabulary of Egypt,
+and a levy 9:22 will say fell on no Israelite (recorded, not resolved). The foundation stones are cut by Solomon's
+builders, Hiram's, and [[The Gebalites]] (5:17–18). See
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[No Adversary - 1 Kings 5.4 and 11.14-25]], [[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]],
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]],
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], and
+[[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
    settling of accounts with Adonijah, Abiathar, Joab, and Shimei.
 2. **Solomon's reign** (3–11) — the dream at Gibeon and the two mothers; the officials and the provisions; the wisdom
-   beyond the east and Egypt; Hiram, the
+   beyond the east and Egypt; Hiram's treaty and the levy; the
    temple, the palace, and the bronze work; the dedication; the second appearance; the queen of Sheba and the gold; the
    wives, the adversaries, Ahijah's torn garment, and Solomon's death.
 3. **The kingdom divided** (12–16) — Rehoboam at Shechem; Jeroboam's calves; the man of God from Judah; the kings of
@@ -255,7 +275,7 @@ merge, or reorder them freely.
 - [x] [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28
 - [x] [[Solomon's Officials and Provisions]] — 1 Kings 4:1–28
 - [x] [[Solomon's Wisdom]] — 1 Kings 4:29–34
-- [ ] Solomon's Treaty with Hiram — 1 Kings 5:1–18
+- [x] [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18
 - [ ] The Building of the Temple — 1 Kings 6:1–38
 - [ ] Solomon's Palace — 1 Kings 7:1–12
 - [ ] Hiram's Bronze Work — 1 Kings 7:13–51
@@ -369,6 +389,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[The Nations]] — *the children of the east*, Egypt; *people of all nations came to hear* (4:30, 34)
 - [[Creation]] — *from the cedar … to the hyssop*; *animals, birds, creeping things, and fish* (4:33)
 - [[Praise and Song]] — *his songs numbered one thousand five* (4:32)
+- [[The Dwelling of God]] and [[Names and Naming]] — *a house for the name of Yahweh my God* (5:3–5)
+- [[Strife and Peacemaking]] and [[Covenant]] — *rest on every side*; *peace between Hiram and Solomon … a treaty* (5:4,
+  12)
+- [[Blessing]] and [[Wisdom]] — *Blessed is Yahweh today, who has given to David a wise son*; *Yahweh gave Solomon
+  wisdom* (5:7, 12)
+- [[Love]] — *Hiram had always loved David* (5:1)
+- [[Slavery and Servitude]] and [[Work]] — *a levy out of all Israel*; *seventy thousand who bore burdens* (5:13–16)
+- [[The Nations]] — Tyre, the Sidonians, and the Gebalites build with Israel (5:1–18)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -427,6 +455,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], and [[Darda]] — *the sons of [[Mahol]]*, the sages
   Solomon is *wiser than* (4:31)
 - [[The Children of the East]] — the wisdom Solomon's *excelled* (4:30)
+- [[Hiram (king of Tyre)]] — *had always loved David*; blesses Yahweh; trades timber for food; makes a treaty (5:1–12)
+- [[Solomon]] — *I intend to build a house for the name of Yahweh*; raises the levy (5:2–18)
+- [[David]] — *could not build … because of the wars* (5:3)
+- [[Adoram (over the forced labor)]] — *Adoniram was over the men subject to forced labor* (5:14)
+- [[The Sidonians]] — *like the Sidonians* (5:6)
+- [[The Gebalites]] — cut stone with Solomon's and Hiram's builders (5:18)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -454,3 +488,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Dan (city)]] and [[Beersheba]] — *from Dan even to Beersheba*, at peace (4:25)
 - [[Egypt]] — *all the wisdom of Egypt* (4:30)
 - [[Lebanon]] — *the cedar that is in Lebanon* (4:33)
+- [[Tyre]] — *Hiram king of Tyre* (5:1)
+- [[Lebanon]] — the cedar cut; the levy sent there in shifts (5:6–14)
+- [[The Land of the Gebalites]] — home of the Gebalite crew (5:18)

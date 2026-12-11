@@ -63,3 +63,15 @@ than either text says.
   by Pharaoh but by a Midianite's *"Now I know"*, and Israel's own covenant confession at Sinai comes after it.
 
 Related: [[Melchizedek]] · [[Jethro]] · [[Abraham]] · [[Moses]] · [[The Names of God]]
+
+### A king of Tyre blesses Yahweh — 1 Kings 5:7
+
+The pattern has a third instance, a king rather than a priest. *When Hiram heard the words of Solomon, he rejoiced
+greatly, and said, "Blessed is Yahweh today, who has given to David a wise son to rule over this great people"* (1 Kings
+5:7; *bārûḵ YHWH hayyôm*, WLC 5:21 — the only verse in the WLC with those three words in sequence). As with Jethro (*Jethro
+rejoiced*, Exodus 18:9), joy comes first and the blessing follows; as with both, the outsider blesses Israel's God *for*
+what he has done for Israel's leader. What differs: Hiram is no priest, there is no meal or offering, and the occasion is
+not a deliverance but a succession — the gift is *a wise son*. The queen of Sheba will say nearly the same (*Blessed is
+Yahweh your God, who delighted in you*, 10:9, stored WEB). See [[Solomon's Treaty with Hiram]] and
+[[Hiram (king of Tyre)]]. Source: stored WEB Exodus 18:9–10; 1 Kings 5:7; 10:9. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.

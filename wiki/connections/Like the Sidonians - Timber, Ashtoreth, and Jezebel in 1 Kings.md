@@ -1,0 +1,46 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings
+
+## Passages involved
+
+- [[Solomon's Treaty with Hiram]] — **1 Kings 5:6** — *there is nobody among us who knows how to cut timber like the
+  Sidonians.* Stored WEB; *kaṣṣiḏōnîm* (WLC 5:20).
+- **1 Kings 11:1, 5, 33** *(not yet ingested; stored WEB)* — *Solomon loved many foreign women … Sidonians*; *Solomon
+  went after Ashtoreth the goddess of the Sidonians*; *they have … worshiped Ashtoreth the goddess of the Sidonians*.
+- **1 Kings 16:31** *(not yet ingested; stored WEB)* — Ahab *took as wife Jezebel the daughter of Ethbaal king of the
+  Sidonians, and went and served Baal*.
+- **2 Kings 23:13** *(not yet ingested; Hebrew only)* — the high places Solomon built *for Ashtoreth the abomination of
+  the Sidonians*, defiled by Josiah.
+- [[Israel's Repentance Under Ammon]] — **Judges 10:6, 12** — *the gods of Sidon*; *The Sidonians also … oppressed you*.
+
+## Analysis
+
+**Five times in 1 Kings, and the first is the only good one.** *Ṣîḏōnîm*, *Sidonians*, is in 1 Kings at 5:6 (WLC 5:20),
+11:1, 11:5, 11:33, and 16:31. The first is a compliment: Israel has no one who can cut timber *like the Sidonians*, and
+the temple's cedar is their work. The second is Solomon's wives: *women of the Moabites, Ammonites, Edomites, Sidonians,
+and Hittites* (11:1). The third and fourth are their goddess, *Ashtoreth the goddess of the Sidonians*, whom Solomon
+*went after* (11:5) and for whom Yahweh tears the kingdom (11:33). The last is Jezebel, *the daughter of Ethbaal king of
+the Sidonians*, through whom Baal comes to Samaria (16:31). The same people supply the wood for Yahweh's house and,
+within the same reign, the goddess beside it.
+
+**Before Kings.** The Sidonians are in Joshua the last of the land still remaining, *I will drive them out* (Joshua
+13:6), and in Judges left *to test Israel* (3:3) and listed with *the gods of Sidon* that Israel served (10:6). Kings
+starts with them as hired craftsmen, and the earlier pattern returns within six chapters.
+
+**What the text does not say.** 5:6 is Solomon's own sentence and carries no warning. The narrator does not connect the
+woodcutters of chapter 5 with the wives of chapter 11; the shared name does. Hiram is *king of Tyre*, Ethbaal *king of
+the Sidonians*: whether the two titles name one realm the text does not say.
+
+## Significance
+
+The thread shows how Kings lets a neighbor's skill and a neighbor's gods arrive by the same road — alliance. The covenant
+of 5:12 brings cedar; the marriages of 11:1 bring Ashtoreth; the marriage of 16:31 brings Baal and, with him, Elijah.
+See [[The Sidonians]], [[Sidon (city)]], [[Idolatry]], [[The Nations]], and
+[[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]].
+
+Sources: stored WEB Joshua 13:6; Judges 3:3; 10:6, 12; 1 Kings 5:6; 11:1, 5, 33; 16:31. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, lemma 6722 (*ṣîḏōnî*), 2026-12-10; 2 Kings 23:13 from the WLC only (the WEB not checked).

@@ -137,3 +137,13 @@ safety*: *Judah and Israel lived safely* (*lāḇeṭaḥ*, 4:25). Chronicles ha
 man of peace* and be given *rest from all his enemies all around* (1 Chronicles 22:9, WEB checked); Kings reports the
 result without the promise. See [[Solomon's Officials and Provisions]]. Source: stored WEB Deuteronomy 12:10; 2 Samuel
 7:1; 1 Kings 4:24–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *Yahweh my God has given me rest on every side* — 1 Kings 5:4
+
+*Hēnîaḥ YHWH ʾĕlōhay lî missāḇîḇ* (5:4; WLC 5:18) — the verb of Deuteronomy 12:10 and 2 Samuel 7:1 at last, after
+*peace* at 4:24. The hiphil of *nûaḥ* with *missāḇîḇ* is in the WLC at Deuteronomy 12:10; 25:19; Joshua 21:44; 23:1;
+2 Samuel 7:1; 1 Kings 5:4; and in Chronicles (1 Chronicles 22:9, 18; 2 Chronicles 14:6; 15:15; 20:30). Solomon claims it
+in the first person, and draws Deuteronomy's conclusion: the rest is the moment to build *a house for the name* (5:5;
+Deuteronomy 12:10–11). He adds *There is no enemy* — *ʾên śāṭān* — which chapter 11 will reverse. See
+[[Solomon's Treaty with Hiram]] and [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB Deuteronomy
+12:10–11; 2 Samuel 7:1; 1 Kings 4:24; 5:4–5; 11:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

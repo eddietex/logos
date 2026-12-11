@@ -845,6 +845,15 @@ Jesus will cite her against *this generation* (Matthew 12:42). See [[Solomon's W
 [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]. Source: stored WEB 1 Kings 4:21, 30–34. Matthew
 12:42 checked at bible-api.com (`translation=web`), 2026-12-10.
 
+### Tyre, Sidonians, and Gebalites at the temple — 1 Kings 5:1–18
+
+The house of Yahweh's name is built with foreign help, asked for openly. Hiram of Tyre sends first and blesses Yahweh
+(5:1, 7); Solomon concedes *there is nobody among us who knows how to cut timber like the Sidonians* (5:6); *the Gebalites*
+cut stone beside Solomon's and Hiram's builders (5:18). Two of the three were, in Joshua, part of the land still
+remaining (Joshua 13:5–6). Here they are partners by treaty. The same Sidonians will return in chapter 11 as Solomon's
+wives and their goddess Ashtoreth (11:1, 5). See [[Solomon's Treaty with Hiram]],
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], and [[The Gebalites]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1215,6 +1224,7 @@ Jesus will cite her against *this generation* (Matthew 12:42). See [[Solomon's W
 - [[The Gibeonites Avenged]] — 2 Samuel 21:2–3; *not of the children of Israel*; *that you may bless Yahweh's inheritance*.
 - [[Solomon's Wisdom]] — 1 Kings 4:30–34; the wisdom of the east and Egypt surpassed; *people of all nations came to
   hear*.
+- [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; Hiram, the Sidonians, and the Gebalites build with Israel.
 
 ## Related themes
 
