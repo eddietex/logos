@@ -1495,6 +1495,15 @@ Jeroboam continually* (14:30). See [[Rehoboam's Reign in Judah]], [[Rehoboam]], 
 [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]. Source: stored WEB 1 Kings 14:21–31. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *Abijam began to reign over Judah* — 1 Kings 15:1–24
+
+Kings begins its double chronology here: *in the eighteenth year of king Jeroboam … Abijam began to reign over Judah*
+(15:1), *in the twentieth year of Jeroboam … Asa began to reign* (15:9), each king now dated by the other kingdom's
+king. The regnal frame of 14:21–31 is used twice in a row, and both kings get the same mother, *Maacah the daughter of
+Abishalom* (15:2, 10). The king's mother is shown to hold an office, *queen* (*gəḇîrâ*), from which a king can remove
+her (15:13); see [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]. Asa conscripts all Judah —
+*No one was exempted* (15:22) — the levy his grandfather lost the north over. See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1841,6 +1850,7 @@ Jeroboam continually* (14:30). See [[Rehoboam's Reign in Judah]], [[Rehoboam]], 
   shrines, priests, and feast.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31; the first regnal formula of Judah; *His mother's name was Naamah
   the Ammonitess*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:1–24; the first synchronisms; the queen mother removed *from being queen*; *No one was exempted*.
 
 ## Related themes
 

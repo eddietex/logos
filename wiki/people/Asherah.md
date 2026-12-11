@@ -65,6 +65,18 @@ checked). See [[Rehoboam's Reign in Judah]] and
 [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]. Source: stored WEB 1 Kings
 14:21–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *An abominable image for an Asherah* — 1 Kings 15:13
+
+Asa *removed Maacah his mother from being queen, because she had made an abominable image* (*mipleṣet*) *for an
+Asherah. Asa cut down her image and burned it at the brook Kidron* (15:13). *For an Asherah*, *lāʾăšērâ*: the image is
+made for the goddess or for her pole, and the text does not say which; *mipleṣet* stands in the WLC only here and in
+the parallel (2 Chronicles 15:16, where Asa also *ground it into dust*, WEB checked). The two verbs are the law's and
+Gideon's: *cut down* (*kāraṯ*, Exodus 34:13; Judges 6:25–30) and *burn* (*śārap̄*, Deuteronomy 12:3), and the place is
+the Kidron, where Josiah will burn *the Asherah from Yahweh's house* (2 Kings 23:6, WEB checked). The first Asherah
+removed by a king of Judah belonged to the king's mother. See [[Abijam and Asa of Judah]] and
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]. Source: stored WEB Exodus 34:13; Deuteronomy
+12:3; Judges 6:25–30; 1 Kings 15:13. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -73,6 +85,7 @@ checked). See [[Rehoboam's Reign in Judah]] and
 - **Judges 6:25–30** — the Asherah by Joash's Baal altar cut down, and burned on Yahweh's altar.
 - **1 Kings 14:15** — Israel to be scattered *because they have made their Asherah poles*.
 - **1 Kings 14:23** — Judah builds *Asherah poles on every high hill and under every green tree*.
+- **1 Kings 15:13** — Asa cuts down and burns the queen mother's *abominable image for an Asherah* at the Kidron.
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -83,11 +96,15 @@ checked). See [[Rehoboam's Reign in Judah]] and
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:21
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:23; *Asherah poles on every high hill and under every green tree*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:13
+- [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.
 - [[Ashtoreth (deity)]] — named with Baal in Judges 2:13; the plural ending is shared.
 - [[God]] — beside whose altar no Asherah may stand.
+- [[Maacah (daughter of Abishalom)]] — who made *an abominable image for an Asherah* (1 Kings 15:13)
+- [[Asa]] — who cut it down and burned it (15:13)
 
 ## Themes associated
 - [[Idolatry]]

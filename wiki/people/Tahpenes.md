@@ -14,7 +14,8 @@ under a different lemma.
 
 Pharaoh's wife, named only as the sister of the woman Pharaoh gave to Hadad the Edomite: *he gave him as wife the
 sister of his own wife, the sister of Tahpenes the queen* (11:19). *The queen* is *haggəḇîrâ*, the word Kings next
-uses for Maacah, whom Asa *removed … from being queen* (15:13, not yet ingested); there it is the king's mother, here
+uses for Maacah, whom Asa *removed … from being queen* (15:13; see [[Abijam and Asa of Judah]] and
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]); there it is the king's mother, here
 the king's wife. *The sister of Tahpenes bore him Genubath his son, whom Tahpenes weaned in Pharaoh's house* (11:20):
 the queen, not the mother, weans the boy, and he grows up *among the sons of Pharaoh*. *Weaned* (*gāmal*) is the verb
 of Isaac and Samuel (Genesis 21:8; 1 Samuel 1:22–24); a reading *raised* behind the Greek is reported, not checked.
@@ -32,6 +33,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 ## Appears in
 
 - [[Solomon's Adversaries]] — 1 Kings 11:19–20; *Tahpenes the queen*; weans Genubath.
+- [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
 
 ## Related people
 

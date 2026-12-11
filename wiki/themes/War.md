@@ -1373,6 +1373,14 @@ made, for a guard that carries them in procession (14:26–28). And the war Shem
 *There was war between Rehoboam and Jeroboam continually* (14:30). See [[Rehoboam's Reign in Judah]]. Source: stored
 WEB 1 Kings 12:24; 14:25–30.
 
+### Ramah — 1 Kings 15:6–7, 16–22
+
+War between the kingdoms is continuous and summary: *between Rehoboam and Jeroboam* (15:6), *between Abijam and
+Jeroboam* (15:7), *between Asa and Baasha … all their days* (15:16). The one campaign told is fought with stones and
+money: Baasha fortifies Ramah, Asa buys Ben Hadad, Baasha withdraws, and Judah's levy carries Ramah off to build Geba
+and Mizpah (15:17–22). Chronicles tells a pitched battle for Abijah and another for Asa (2 Chronicles 13:3–20;
+14:9–15, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1646,6 +1654,7 @@ WEB 1 Kings 12:24; 14:25–30.
 - [[The Kingdom Divided]] — 1 Kings 12:21–24; a hundred and eighty thousand sent home.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:25–30; Shishak *came up against Jerusalem*; *war between Rehoboam and
   Jeroboam continually*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:6–7, 16–22; *war … all their days*; Ramah fortified and dismantled.
 
 ## Related themes
 

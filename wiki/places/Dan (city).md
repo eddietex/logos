@@ -112,6 +112,13 @@ lives* (Amos 8:14). See [[Jeroboam's Golden Calves]] and [[The Sins of Jeroboam 
 Source: stored WEB Judges 18:30; 1 Kings 4:25; 12:29–30. WEB 2 Kings 10:29; Amos 8:14 checked at bible-api.com,
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Struck by Ben Hadad — 1 Kings 15:20
+
+Second in the list of northern towns Ben Hadad's captains strike at Asa's request, *Ijon, and Dan, and Abel Beth Maacah,
+and all Chinneroth* (15:20). Dan had one of Jeroboam's two calves (12:29); Kings does not say whether the calf or its
+house was touched. The same northern towns, without Dan, are taken by Tiglath Pileser (2 Kings 15:29, WEB checked). See
+[[Abijam and Asa of Judah]] and [[Ijon]]. Source: stored WEB 1 Kings 12:29; 15:20.
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 15; *from Dan even to Beersheba*, the count and the dead.
 
@@ -125,6 +132,7 @@ Source: stored WEB Judges 18:30; 1 Kings 4:25; 12:29–30. WEB 2 Kings 10:29; Am
 - [[The Rescue of Lot and Melchizedek]] — Genesis 14:14; the limit of the pursuit
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:29–30; the second calf; *the people went even as far as Dan*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:20; struck by Ben Hadad's captains.
 
 ## Related places
 
@@ -132,6 +140,7 @@ Source: stored WEB Judges 18:30; 1 Kings 4:25; 12:29–30. WEB 2 Kings 10:29; Am
 - [[Canaan]] — the land whose northern edge it marks
 - [[Bethel]] — the other calf shrine of 1 Kings 12, and the other place Genesis names before its
   name exists
+- [[Ijon]] — struck with it (1 Kings 15:20)
 
 ## Events here
 
@@ -140,3 +149,4 @@ Source: stored WEB Judges 18:30; 1 Kings 4:25; 12:29–30. WEB 2 Kings 10:29; Am
 - Captured and renamed by the tribe of Dan — Judges 18:27–29
 - Jeroboam sets a golden calf there — 1 Kings 12:29–30, [[Jeroboam's Golden Calves]]
 - The length of the land at peace under Solomon — 1 Kings 4:25
+- Struck by Ben Hadad's captains, at Asa's request — 1 Kings 15:20

@@ -35746,3 +35746,88 @@ Chronicles 13:2; *dəḇārîm ṭôḇîm* at 2 Chronicles 12:12 without *mā�
 28:3–4; 31:1; 33:2; Psalm 78:58; Isaiah 57:5; Jeremiah 2:20; 3:6, 13; 17:2; Ezekiel 6:13; Hosea 4:14; Matthew 1:7
 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started
 book pages).
+
+## [2026-12-11] ingest | 1 Kings 15.1-24 — Abijam and Asa of Judah
+
+Unattended run (`/ingest auto`). Created [[Abijam and Asa of Judah]] (1 Kings 15:1–24): the first synchronisms in Kings
+(*in the eighteenth year of king Jeroboam*; *in the twentieth year*); Abijam's three years, *walked in all the sins of
+his father*, his heart *not perfect* (Solomon's verdict, name changed), kept *for David's sake* with *a lamp in
+Jerusalem*, David's obedience qualified *except only in the matter of Uriah the Hittite*; the war sentence of 14:30
+repeated with Rehoboam's name, and *war between Abijam and Jeroboam*; Asa's forty-one years, *right in Yahweh's eyes,
+as David his father did*, the first king after David so judged; the *qāḏēš* and the *gillûlîm* put away; Maacah
+removed *from being queen* (*gəḇîrâ*) for her *abominable image* (*mipleṣet*) *for an Asherah*, cut down and burned at
+the Kidron; *the high places were not taken away*, *nevertheless* the heart *perfect … all his days*; the dedicated
+things brought in, then the treasuries sent to Ben Hadad of Damascus as *a present* (*šōḥaḏ*) to *break your treaty
+with Baasha*; Ijon, Dan, Abel Beth Maacah, Chinneroth, and Naphtali struck; Ramah dismantled for Geba and Mizpah; the
+diseased feet; Jehoshaphat. New people: [[Asa]], [[Maacah (daughter of Abishalom)]], [[Baasha]],
+[[Ben Hadad (son of Tabrimmon)]], [[Jehoshaphat (son of Asa)]]. New place: [[Ijon]]. New connections:
+[[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]],
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]], and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]].
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people [[Abijam]] (the
+*ahead, not yet ingested* paragraph replaced by a section; timeline, appears in, related, themes), [[Rehoboam]],
+[[Jeroboam (son of Nebat)]], [[David]], [[Uriah the Hittite]], [[Absalom]], [[Maacah (daughter of Talmai)]],
+[[Asherah]] (new sections), [[Naphtali]], [[Rezon]], [[Tahpenes]], [[Naamah (mother of Rehoboam)]], [[Bathsheba]],
+[[Jehoshaphat (son of Ahilud)]] (links; *not yet ingested* replaced); places [[Jerusalem]], [[Zion]],
+[[The Brook Kidron]], [[Ramah]], [[Damascus]], [[Aram (place)]], [[Dan (city)]], [[Abel Beth Maacah]], [[Chinneroth]],
+[[Tirzah (city)]], [[Geba]], [[Mizpeh]] (new section, appears in, events each); themes [[Kingship and Empire]],
+[[Compassion and Mercy]], [[Integrity]], [[Idolatry]], [[Sexual Sin]], [[The Dwelling of God]],
+[[Wealth and Possessions]], [[Covenant]], [[The Nations]], [[War]], [[Strife and Peacemaking]], [[Healing]],
+[[Burial and the Grave]] (new section and key passage each); connections
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]],
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]],
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]],
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]] (linked; *now ingested* sections), and
+[[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]] (linked onward); passages
+[[Rehoboam's Reign in Judah]], [[The Death of Adonijah]], [[Solomon's Wives Turn His Heart]],
+[[Ahijah's Word Against Jeroboam]], [[Solomon Blesses the Assembly]], [[Solomon's Adversaries]],
+[[The Death of Solomon]], [[Absalom Returns to the King]], and [[David Flees Jerusalem]] (*not yet ingested* references
+to 15:1–24 replaced with links). Indexes: [[books/index|Books]] (1 Kings 33 / 50); people (Asa, Baasha, Ben Hadad new
+in A–E; Jehoshaphat, Maacah new in F–M; Abijam rewritten; David, Absalom, Asherah, Jeroboam, Maacah (daughter of
+Talmai), Rehoboam, Uriah, Rezon, Naphtali, Tahpenes, Naamah revised); places (Ijon new; twelve rows revised); thirteen
+theme rows; connections (Abijam and Asa new in A–C, The High Places Were Not Taken Away new in D–H, The Queen Mother new
+in O–S; six rows revised); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 609 passages, 552 people,
+683 places, 88 themes, 1261 connections).
+
+Judgment calls: boundary 15:1–24 as planned — Abijam's eight verses kept with Asa's because the doubled mother (15:2,
+10) reads better in one unit, and Asa's reign kept whole though it runs beside six kings of Israel, since Kings
+returns to Judah only at 22:41. Title as planned; 2 Chronicles 13–16 will take its own titles. Page names: `Asa` bare
+(the Levite of 1 Chronicles 9:16 has no page); `Maacah (daughter of Abishalom)`, Kings' spelling, beside `Maacah
+(daughter of Talmai)`; `Baasha` bare; `Ben Hadad (son of Tabrimmon)`, qualified from the start because later Ben
+Hadads (1 Kings 20; 2 Kings 6:24; 8:7; 13:3, 24–25) are not identified with him; `Jehoshaphat (son of Asa)` beside
+`Jehoshaphat (son of Ahilud)`; `Ijon` bare. No pages for Tabrimmon, Hezion, Uriel of Gibeah, or the Chronicles-only
+figures (Azariah son of Oded, Hanani the seer, Zerah the Ethiopian), to be revisited when 2 Chronicles is ingested.
+`Ramah` and `Mizpeh` (Benjamin) chosen among the qualified Ramah and Mizpah pages. [[Across the Brook Kidron - David's Flight and the Night of Jesus' Betrayal]]
+was not extended: it is a David–Jesus typology, and Asa's burning went to [[The Brook Kidron]] instead. The *šōḥaḏ*
+went into the treasures connection and the passage rather than a connection of its own.
+
+Flagged, recorded, and left open: Maacah *daughter of Abishalom* as mother of both Abijam and Asa (15:2, 10) against
+15:8, and against Chronicles' *Micaiah the daughter of Uriel of Gibeah* (2 Chronicles 13:2); Abijam's *sins of his
+father* against Chronicles' faithful Abijah at Zemaraim (2 Chronicles 13:4–20); *the high places were not taken away*
+(15:14; 2 Chronicles 15:17) against Asa *took away … the high places* (2 Chronicles 14:3, 5); *war … all their days*
+(15:16) against *quiet ten years* and *no more war to the thirty-fifth year* (2 Chronicles 14:1; 15:19); Baasha's
+campaign in Asa's thirty-sixth year (2 Chronicles 16:1) against Baasha's death in Asa's twenty-sixth (1 Kings 16:8);
+Asa's heart *perfect … all his days* against Chronicles' late reign (2 Chronicles 16:7–12). Reported, not adopted:
+Maacah as Absalom's granddaughter through Tamar; *Abijam* at 15:6 in some witnesses; the Greek lacking *except … Uriah*
+(15:5, recalled, not verified); *gillûlîm* from *gēl*; *mipleṣet* from *pālaṣ*; *feet* as a euphemism; *Hezion* as
+Rezon; inclusive reckoning for the synchronisms; *Israel* in 2 Chronicles 15:17 as the north.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *gəḇîrâ* (1377) only 1 Kings 11:19; 15:13; 2 Kings 10:13; 2
+Chronicles 15:16; Jeremiah 13:18; 29:2 (*gəḇereṯ*, 1404, separate); *ʾĂḇîšālôm* spelled so only 1 Kings 15:2, 10, with
+Absalom's lemma (53); *Maacah* + 53 at 2 Samuel 3:3; 1 Kings 15:2, 10; 1 Chronicles 3:2; 2 Chronicles 11:20, 21;
+*mipleṣet* (4656) only 1 Kings 15:13; 2 Chronicles 15:16; *Ṭaḇrimmôn* (2886) and *Ḥezyôn* (2383) only 1 Kings 15:18;
+*Ben-Hădaḏ* (1130) in 24 verses; *Baʿšāʾ* (1201) in 26; *ʿIyyôn* (5859) only 1 Kings 15:20; 2 Kings 15:29; 2 Chronicles
+16:4; *gillûlîm* (1544) at Leviticus 26:30; Deuteronomy 29:17; six verses of Kings; Jeremiah 50:2; thirty-six verses of
+Ezekiel; *šōḥaḏ* (7810) in Kings only 1 Kings 15:19; 2 Kings 16:8; *pārar* + *bərîṯ* in 21 verses; *kāraṯ* + *ʾăšērâ* at
+Exodus 34:13; Judges 6:25, 26, 28, 30; 1 Kings 15:13; 2 Kings 18:4; 23:14; 2 Chronicles 15:16; *śārap̄* + *ʾăšērâ* at
+Deuteronomy 7:5; 12:3; 1 Kings 15:13; 2 Kings 23:4, 6, 15; 2 Chronicles 15:16; *qiḏrôn* (6939) in ten verses; *nîr/nēr*
+(5216) with David at 2 Samuel 21:17; 1 Kings 11:36; 15:4; 2 Kings 8:19; 2 Chronicles 21:7; Psalm 132:17; *bāmôṯ* +
+*sûr* + *lōʾ* at 1 Kings 15:14; 22:44; 2 Kings 12:4; 14:4; 15:4, 35; 2 Chronicles 15:17; 20:33 (and the positive at 2
+Kings 18:22; 2 Chronicles 32:12; Isaiah 36:7); *šālēm* + *lēḇāḇ* as on the heart connection; Uriah (223) with David
+only 2 Samuel 11–12 and 1 Kings 15:5; *ḥālâ* + *regel* only 1 Kings 15:23; Geba + Mizpah only 1 Kings 15:22; 2
+Chronicles 16:6; *šāʿan* in 2 Chronicles 13:18; 14:10 (WEB 14:11); 16:7, 8. WEB from the stored books; 2 Kings 5:3, 18;
+8:19; 9:2; 10:13; 12:3; 14:4; 15:4, 29, 35; 18:22; 23:4–6, 8, 12; 24:8, 12, 15; 2 Chronicles 11:20–22; 13:1–16:14;
+21:7; 29:16; 30:14; Psalm 132:17; Jeremiah 13:18; 29:2; 41:9; Matthew 1:7–8 checked at bible-api.com
+(`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

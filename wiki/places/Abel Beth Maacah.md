@@ -31,14 +31,23 @@ the city to that kingdom. No modern site is assigned here.
 Source: stored WEB 1 Samuel 6:18; 2 Samuel 10:6, 8; 20:14–22. WEB 1 Kings 15:20; 2 Kings 15:29; 2 Chronicles 16:4
 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Struck by Ben Hadad — 1 Kings 15:20
+
+Third in the list of towns Ben Hadad's captains strike when Asa pays him to break his treaty with Baasha (15:20). The
+city that gave up Sheba's head to save itself from Joab (2 Samuel 20:22) is taken by a foreign army that Judah hired.
+Chronicles reads *Abel Maim* (2 Chronicles 16:4, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:20.
+
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:14–22; *Abel of Beth Maacah*; *They shall surely ask counsel at Abel*; *a city and a
   mother in Israel*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:20; struck by Ben Hadad's captains.
 
 ## Related places
 - [[Maacath]] — the land whose name it carries; not connected in the text
-- [[Dan (city)]] — named with it in 1 Kings 15:20 *(not yet ingested)*
+- [[Dan (city)]] — named with it in 1 Kings 15:20
+- [[Ijon]] — named with it in 1 Kings 15:20 and 2 Kings 15:29
 
 ## Events here
 - Sheba besieged; the wise woman parleys with Joab; Sheba's head thrown over the wall — 2 Samuel 20:14–22
-- *(Not yet ingested.)* Struck by Ben Hadad — 1 Kings 15:20; taken by Tiglath Pileser — 2 Kings 15:29
+- Struck by Ben Hadad's captains, at Asa's request — 1 Kings 15:20
+- *(Not yet ingested.)* Taken by Tiglath Pileser — 2 Kings 15:29

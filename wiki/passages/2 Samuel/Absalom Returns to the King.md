@@ -288,7 +288,8 @@ reconciliation is the beginning of the revolt. See
   vowed a vow while I stayed at Geshur*
 - [[The Death of Absalom]] (2 Samuel 18:9, 18) — *his head caught hold of the oak*; *I have no son*
 - [[Barzillai and the Quarrel over the King]] (2 Samuel 19:39) — *the king kissed Barzillai*
-- 1 Kings 15:2; 2 Chronicles 11:20–21; 13:2 *(not yet ingested; WEB checked)* — Maacah *the daughter of Abishalom*
+- [[Abijam and Asa of Judah]] (1 Kings 15:2, 10) — Maacah *the daughter of Abishalom*; see [[Maacah (daughter of Abishalom)]]
+- 2 Chronicles 11:20–21; 13:2 *(not yet ingested; WEB checked)* — Maacah *the daughter of Absalom*; *Micaiah the daughter of Uriel*
 - Ezekiel 5:1–2 *(not yet ingested; WEB checked)* — the hair weighed and divided
 - Jeremiah 28:3, 11 *(not yet ingested; WEB checked)* — *Within two full years*
 - Proverbs 31:30 — *beauty is vain; but a woman who fears Yahweh, she shall be praised*

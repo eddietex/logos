@@ -1157,6 +1157,12 @@ Nebuchadnezzar (2 Kings 24:13). See [[Rehoboam's Reign in Judah]] and
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 10:16–17; 14:25–28.
 WEB 2 Kings 24:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *A present of silver and gold* — 1 Kings 15:15–19
+
+What Asa dedicates (15:15) he spends (15:18). *Behold, I have sent to you a present* (*šōḥaḏ*) *of silver and gold*
+(15:19): the law's word for a bribe, *a bribe blinds those who have sight* (Exodus 23:8; Deuteronomy 16:19). The
+treasury buys a foreign army, and it works; Kings records it without a verdict. See [[Abijam and Asa of Judah]]. Source: stored WEB Exodus 23:8; Deuteronomy 16:19; 1 Kings 15:15–19.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1521,6 +1527,7 @@ WEB 2 Kings 24:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptur
 - [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; six hundred sixty-six talents a year; gold shields, an ivory throne,
   gold cups; *silver as common as stones*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:25–28; *He even took away all of it*; *shields of brass in their place*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:18–19; *all the silver and the gold that was left*; *a present* (*šōḥaḏ*).
 
 ## Related themes
 

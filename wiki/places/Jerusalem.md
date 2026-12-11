@@ -342,6 +342,14 @@ Asherah in the temple (2 Kings 21:7, WEB checked). See [[Rehoboam's Reign in Jud
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 11:36; 14:21–31.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *A lamp in Jerusalem, to establish Jerusalem* — 1 Kings 15:2–4, 10
+
+Abijam reigns three years in Jerusalem and Asa forty-one (15:2, 10). The reason Abijam's line keeps the city is given in
+its terms: *for David's sake, Yahweh his God gave him a lamp in Jerusalem, to set up his son after him, and to
+establish Jerusalem* (15:4), the lamp promised *always before me in Jerusalem* (11:36). Baasha's fort at Ramah is built
+to close the road into it (15:17). See [[Abijam and Asa of Judah]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 1 Kings 11:36; 15:2–4, 10, 17.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -417,6 +425,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:27–28; *Yahweh's house at Jerusalem*; *It is too much for you to go up to
   Jerusalem*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 25; *the city which Yahweh had chosen*; Shishak comes up against it.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:2–4, 10; *a lamp in Jerusalem … to establish Jerusalem*.
 
 ## Related places
 
@@ -480,3 +489,4 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   Kings 12:26–28, [[Jeroboam's Golden Calves]]
 - Rehoboam reigns seventeen years; Shishak takes the treasures of the temple and palace and the gold shields; bronze
   shields carried when the king goes into Yahweh's house — 1 Kings 14:21–28, [[Rehoboam's Reign in Judah]]
+- Abijam and Asa reign; *a lamp in Jerusalem* for David's sake — 1 Kings 15:1–24

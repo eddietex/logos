@@ -24,7 +24,8 @@ only of her and of Shimeath, the mother of one of Joash's killers (2 Chronicles 
 
 She is the first queen mother of Judah's formula, which from here names the mother of nearly every king of Judah, to
 Zedekiah's (2 Kings 24:18), and of no king of Israel. The office she held, if any, is not described; Kings will call
-a king's mother *queen* (*gəḇîrâ*) only at 15:13, where Asa removes Maacah from it (stored WEB; not yet ingested).
+a king's mother *queen* (*gəḇîrâ*) only at 15:13, where Asa removes Maacah from it; see [[Abijam and Asa of Judah]] and
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]].
 
 She is one of Solomon's *foreign women … of the Moabites, Ammonites, Edomites, Sidonians, and Hittites* (11:1), of the
 nations of whom Yahweh had said *they will turn away your heart after their gods* (11:2), and among whose gods Solomon
@@ -47,6 +48,7 @@ Joshua 15:41; Ruth 4:13–17; 1 Kings 11:1–2, 7, 42; 14:21, 31; 15:13. WEB 2 C
 
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 31; *His mother's name was Naamah the Ammonitess*.
 - [[Moab and Ammon - The Two Nations Born in the Cave]]
+- [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
 
 ## Related people
 

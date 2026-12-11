@@ -59,9 +59,17 @@ Rezon, who had fled from Hadadezer, *gathered men to himself, and became captain
 and lived there, and reigned in Damascus* (11:24). The verbs are plural: the band took the city. *He was an adversary
 to Israel all the days of Solomon … and reigned over Syria* (11:25). The city David had garrisoned (2 Samuel 8:6) is
 lost in Solomon's reign, and Kings does not say when. From here Damascus is the seat of the kings of Syria who will
-fight Israel through the rest of Kings, beginning with Ben Hadad, *son of Hezion* (15:18, not yet ingested). See
+fight Israel through the rest of Kings, beginning with Ben Hadad, *son of Hezion* (15:18; see [[Ben Hadad (son of Tabrimmon)]]). See
 [[Solomon's Adversaries]] and [[Rezon]]. Source: stored WEB 2 Samuel 8:5–6; 1 Kings 11:23–25; 15:18. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
+
+### *Ben Hadad … who lived at Damascus* — 1 Kings 15:18–20
+
+Asa sends the temple's and the palace's remaining silver and gold *to Ben Hadad, the son of Tabrimmon, the son of
+Hezion, king of Syria, who lived at Damascus*, with *a present* and a request to *break your treaty with Baasha king of
+Israel* (15:18–19). The king in Damascus has treaties with both Hebrew kingdoms, and the one who pays more gets the
+army: Ben Hadad strikes the north from Ijon to Naphtali (15:20). It is the first time Kings sends Damascus against
+Israel. See [[Abijam and Asa of Judah]] and [[Ben Hadad (son of Tabrimmon)]]. Source: stored WEB 1 Kings 15:18–20.
 
 ## Appears in
 
@@ -73,6 +81,7 @@ fight Israel through the rest of Kings, beginning with Ben Hadad, *son of Hezion
 
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; comparison, not a scene location.
 - [[Solomon's Adversaries]] — 1 Kings 11:24; Rezon's band *reigned in Damascus*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria, who lived at Damascus*.
 
 ## Related places
 
@@ -91,3 +100,4 @@ fight Israel through the rest of Kings, beginning with Ben Hadad, *son of Hezion
   [[The Covenant Between the Pieces]]
 - Rezon's band takes the city and reigns there, an adversary to Israel all Solomon's days — 1 Kings 11:24–25,
   [[Solomon's Adversaries]]
+- Ben Hadad, paid by Asa, sends his captains against Israel — 1 Kings 15:18–20

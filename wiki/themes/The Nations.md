@@ -944,6 +944,12 @@ at its gate: *Shishak king of Egypt came up against Jerusalem* and took its trea
 12; 1 Kings 14:21–26, 31. WEB 2 Kings 16:3; 21:2 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### The king of Syria hired — 1 Kings 15:18–20
+
+The first foreign intervention between the two kingdoms is bought by Judah: *Ben Hadad … king of Syria, who lived at
+Damascus* takes Asa's present and strikes Israel's north (15:18–20). The towns he takes are those Assyria will take at
+the beginning of the north's end (2 Kings 15:29, WEB checked). See [[Abijam and Asa of Judah]] and [[Ben Hadad (son of Tabrimmon)]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1329,6 +1335,7 @@ morphhb), 2026-12-11.
 - [[Solomon's Adversaries]] — 1 Kings 11:14–25; Edom, Egypt, and Aram; *he abhorred Israel*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–26; Naamah the Ammonitess; *the abominations of the nations*;
   Shishak.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; Ben Hadad of Damascus paid to invade Israel.
 
 ## Related themes
 

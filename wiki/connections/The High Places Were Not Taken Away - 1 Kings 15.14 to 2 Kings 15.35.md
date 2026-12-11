@@ -1,0 +1,57 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35
+
+## Passages involved
+
+- [[Abijam and Asa of Judah]] — **1 Kings 15:14** — *But the high places were not taken away. Nevertheless the heart
+  of Asa was perfect with Yahweh all his days*
+- **1 Kings 22:43** *(not yet ingested; stored WEB)* — Jehoshaphat: *However the high places were not taken away. The
+  people still sacrificed and burned incense on the high places*
+- **2 Kings 12:3; 14:4; 15:4, 35** *(not yet ingested; WEB checked)* — Joash, Amaziah, Azariah, Jotham: *However the
+  high places were not taken away. The people still sacrificed and burned incense in the high places*
+- **2 Kings 18:4, 22** *(not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
+  Assyrian taunts him for it
+- **2 Chronicles 15:17; 20:33** *(not yet ingested; WEB checked for 15:17)* — the Chronicles parallels for Asa and
+  Jehoshaphat
+
+## Analysis
+
+**The refrain.** In the WLC *the high places* (*habbāmôṯ*) with *were not taken away* (*lōʾ sārû*) stand together at 1
+Kings 15:14; 22:44 (WEB 22:43); 2 Kings 12:4 (WEB 12:3); 14:4; 15:4, 35; 2 Chronicles 15:17; and 20:33. Every one is
+said of a king of Judah whose verdict is *right in Yahweh's eyes*, and every one follows that verdict as a limit on it.
+No bad king's reign uses it; for them the high places are part of the charge, not a reservation. From Jehoshaphat on
+the sentence carries a second clause, *The people still sacrificed and burned incense on the high places*, so that the
+limit is placed on the people's worship as well as on the king's reform.
+
+**Asa's form.** At 15:14 alone it is answered: *Nevertheless* (*raq*) *the heart of Asa was perfect with Yahweh all his
+days*. Asa removed the *qāḏēš*, the idols, and the queen mother's image, but not the high places; Kings records the
+omission and keeps the verdict. See [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]].
+
+**Where it ends.** Hezekiah *removed the high places, and broke the pillars, and cut down the Asherah* (2 Kings 18:4),
+the first king of whom the reservation is lifted; the Rabshakeh then asks whether Yahweh can be trusted when Hezekiah
+*has taken away* his high places (18:22, with *hēsîr*). Josiah defiles the high places from Geba to Beersheba and those
+Solomon built before Jerusalem (2 Kings 23:8, 13); see
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]] and
+[[The Priests of the High Places - Deuteronomy 18.6-8 and 2 Kings 23.9]].
+
+**Chronicles.** For Asa, Chronicles has both *he took away … the high places* (2 Chronicles 14:3, 5) and *the high places
+were not taken away out of Israel* (15:17); the second adds *out of Israel*. Whether *Israel* there means the north,
+which would reconcile the two verses, is a harmonization (reported, not adopted). The tension is flagged on [[Asa]] and
+on [[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]].
+
+## Significance
+
+- [[Idolatry]] — the high places as the limit of every good king's reform until Hezekiah
+- [[Integrity]] — a heart *perfect* beside an unfinished reform
+- [[The Dwelling of God]] — the law's one chosen place (Deuteronomy 12:5, 13–14) against worship at many
+- [[Asa]], [[Jehoshaphat (son of Asa)]]
+
+Sources: stored WEB Deuteronomy 12:5, 13–14; 1 Kings 15:11–14; 22:43. WEB 2 Kings 12:3; 14:4; 15:4, 35; 2 Chronicles
+14:3, 5; 15:17 checked at bible-api.com (`translation=web`), 2026-12-11; not stored. 2 Kings 18:4, 22; 23:8 WEB checked
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-11: *bāmôṯ* (1116) with *sûr* (5493) and *lōʾ* (3808) at the eight verses listed, and at 2 Kings 18:22; 2
+Chronicles 32:12; Isaiah 36:7 in the positive sense (*hēsîr*, *he took away*).

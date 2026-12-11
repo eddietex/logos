@@ -68,6 +68,14 @@ Named among Benjamin’s first twelve cities with their villages (24). No indivi
 
 Source: stored WEB Joshua 18:11–28.
 
+### *Geba of Benjamin* — 1 Kings 15:22
+
+Asa *made a proclamation to all Judah. No one was exempted. They carried away the stones of Ramah, and its timber …
+and king Asa used it to build Geba of Benjamin, and Mizpah* (15:22). In the WLC Geba and Mizpah are named together only
+here and in the parallel (2 Chronicles 16:6, WEB checked). Josiah's reform will run *from Geba to Beersheba* (2 Kings
+23:8, WEB checked), Judah's northern edge to its southern. See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:22. Hebrew WLC,
+2026-12-11.
+
 ## Appears in
 
 - [[The War Against Benjamin]] — Judges 20:10 (Hebrew), 33; *Maareh Geba*.
@@ -77,13 +85,16 @@ Source: stored WEB Joshua 18:11–28.
 - [[No Smith in Israel]] — 1 Samuel 13:16; Saul and Jonathan's position.
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:5; the crag on the south faces it.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; *from Geba to Gezer*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:22; built by Asa from Ramah's stones.
 
 ## Related places
 - [[Seneh]] — the crag *in front of Geba* (1 Samuel 14:5)
 - [[Gezer]] — the other end of David's pursuit (2 Samuel 5:25)
 - [[Gibeon]] — *from Gibeon* in the Chronicles parallel (1 Chronicles 14:16)
 - [[The Jordan]] — Benjamin’s eastern boundary.
+- [[Ramah]] · [[Mizpeh]] — 1 Kings 15:22
 
 ## Events here
 - Named in Benjamin’s allotment; no separate conquest is narrated.
 - One end of David's pursuit of the Philistines — 2 Samuel 5:25
+- Built by Asa with the stones and timber of Ramah — 1 Kings 15:22

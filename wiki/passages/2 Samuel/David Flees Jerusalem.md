@@ -348,7 +348,7 @@ king who is weeping on the Mount of Olives has, by the time he reaches the top, 
 - [[The Death of Shimei]] (1 Kings 2:37) — Shimei and the Kidron
 - [[Solomon's Officials and Provisions]] (1 Kings 4:5) — Zabud, *the king's friend*
 - [[The Kingdom Divided]] (1 Kings 12:20) — *followed the house of David*
-- 1 Kings 15:13 *(not yet ingested; WEB checked)* — Asa at the Kidron
+- [[Abijam and Asa of Judah]] (1 Kings 15:13) — Asa at the Kidron
 - 2 Kings 23:4, 6, 12 — Josiah at the Kidron *(WEB 23:6 checked)*
 - 1 Chronicles 27:33 *(WEB checked)* — *Hushai the Archite was the king's friend*
 - Isaiah 20:2–4; Jeremiah 14:3–4; Zechariah 14:4 *(WEB checked)* — barefoot; covered heads; the Mount of Olives

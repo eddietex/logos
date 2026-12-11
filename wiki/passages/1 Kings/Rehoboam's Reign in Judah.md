@@ -51,7 +51,7 @@ introduced with the same words about the city, and both reigns are charged with 
 names his mother, to Zedekiah's (2 Kings 24:18), Jehoram's and Ahaz's being the exceptions; no king of Israel's does. In Kings the phrase *his mother's name* (*šēm ʾimmô*)
 stands first at 11:26, in Jeroboam's introduction, and then only in Judah's formulas (14:21, 31; 15:2, 10; 22:42, and
 on into 2 Kings). The king's mother had a place at court before this — Bathsheba with a throne *on his right hand*
-(2:19) — and Kings will call her *queen* (*gəḇîrâ*, 15:13, stored WEB; not yet ingested). *Naʿămâ* is a woman's name
+(2:19) — and Kings will call her *queen* (*gəḇîrâ*, 15:13; see [[Abijam and Asa of Judah]]). *Naʿămâ* is a woman's name
 in Genesis too, the sister of Tubal Cain (Genesis 4:22), and a town in Judah's lowland (Joshua 15:41); in the WLC the
 name stands nowhere else but here, 14:31, and 2 Chronicles 12:13. *Hāʿammōnîṯ*, *the Ammonitess*, stands only of her
 and of Shimeath, mother of one of Joash's killers (2 Chronicles 24:26, WLC). She is one of *the foreign women* of
@@ -109,7 +109,7 @@ Jeremiah 3:6, 13; Ezekiel 6:13; and 2 Chronicles 28:4. See
 cult functionary without that sense in others (reported, not adopted). The law forbade it in the same breath as its
 feminine, *There shall be no prostitute* (*qəḏēšâ*) *of the daughters of Israel, neither shall there be a sodomite*
 (*qāḏēš*) *of the sons of Israel* (Deuteronomy 23:17). In the WLC the masculine *qāḏēš* stands at that verse, here, at
-15:12 and 22:46 (Asa and Jehoshaphat put them away, stored WEB; not yet ingested), at 2 Kings 23:7 (Josiah *broke down
+15:12 and 22:46 (Asa and Jehoshaphat put them away; see [[Abijam and Asa of Judah]]), at 2 Kings 23:7 (Josiah *broke down
 the houses of the male shrine prostitutes that were in Yahweh's house, where the women wove hangings for the Asherah*,
 WEB checked), and at Job 36:14. The feminine stands of Tamar at the roadside (Genesis 38:21–22), in the law, and at
 Hosea 4:14. See [[Sexual Sin]] and [[Fugitives, Interest, Vows, and a Neighbor's Produce]].
@@ -173,7 +173,7 @@ instead *the histories of Shemaiah the prophet and of Iddo the seer* (2 Chronicl
 had forbidden the war, *You shall not go up, nor fight against your brothers*, and *they listened to Yahweh's word*;
 here there is war all his days. Kings does not reconcile the two or say who began it. The sentence is repeated, word
 for word with the same two names, inside Abijam's reign (15:6), followed by *There was war between Abijam and
-Jeroboam* (15:7, stored WEB; not yet ingested). In the WLC *war between* (*milḥāmâ … bên*) Jeroboam and a king of
+Jeroboam* (15:7; see [[Abijam and Asa of Judah]]). In the WLC *war between* (*milḥāmâ … bên*) Jeroboam and a king of
 Judah stands only in those three verses and 2 Chronicles 13:2; Chronicles' version of this one has *the wars of
 Rehoboam and Jeroboam* (12:15). See [[The Kingdom Divided]] and [[Strife and Peacemaking]].
 
@@ -282,7 +282,8 @@ Yahweh had chosen … to put his name there* — in the same verse that begins t
 - [[Moab and Ammon - The Two Nations Born in the Cave]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]]
-- 1 Kings 15:1–14, 18; 19:10, 14; 22:42–46 *(not yet ingested; stored WEB)*
+- [[Abijam and Asa of Judah]] (1 Kings 15:1–14, 18) — the frame used twice; the *qāḏēš* put away; the treasures paid out
+- 1 Kings 19:10, 14; 22:42–46 *(not yet ingested; stored WEB)*
 - 2 Kings 11:4, 19; 12:18; 14:14; 16:3–4, 8; 17:10; 18:4, 15–16; 21:2, 7; 23:7; 24:13; 2 Chronicles 11:5–12:16;
   13:1–2; 14:3; 24:26; 28:3–4; 31:1; 33:2; Psalm 78:58; Isaiah 57:5; Jeremiah 2:20; 3:6, 13; 17:2; Ezekiel 6:13; 40:7;
   Hosea 4:14; Matthew 1:7 *(not yet ingested; WEB checked at bible-api.com, except 2 Chronicles 24:26 and Ezekiel 40,

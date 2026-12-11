@@ -111,6 +111,16 @@ come *to Samuel to Ramah* to ask for a king (8:4, stored WEB; not yet ingested).
 [[Samuel Judges Israel at Mizpah]] and [[Between Ramah and Bethel - Deborah and Samuel as Judges]].
 Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+### Baasha's fort — 1 Kings 15:17, 21–22
+
+*Baasha king of Israel went up against Judah, and built Ramah, that he might not allow anyone to go out or come in to
+Asa king of Judah* (15:17). This is Benjamin's Ramah (Joshua 18:25), on the road north from Jerusalem; *built* is
+*fortified*, and the purpose is a blockade. When Ben Hadad strikes the north, Baasha *stopped building Ramah* (15:21),
+and Asa's levy of all Judah *carried away the stones of Ramah, and its timber, with which Baasha had built* to build Geba
+and Mizpah (15:22). Chronicles dates the move to Asa's thirty-sixth year (2 Chronicles 16:1, WEB checked), which
+conflicts with Kings' date for Baasha's death (16:8); flagged on [[Baasha]]. See [[Abijam and Asa of Judah]]. Source: stored WEB Joshua
+18:25; 1 Kings 15:17, 21–22; 16:8.
+
 ## Appears in
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3; Samuel's burial *in Ramah, even in his own city* recalled at the
   opening of the pericope.
@@ -129,6 +139,7 @@ Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptur
 - [[The Levite's Concubine at Gibeah]] — Judges 19:13; named with Gibeah as a place to lodge.
 - [[Deborah and Barak]] — Judges 4:5; Deborah's palm stands between Ramah and Bethel.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:17, 21–22; fortified by Baasha, dismantled by Asa.
 
 ## Related places
 - [[The Land of Zuph]] — the district where the seer's city lies (9:5)
@@ -141,6 +152,7 @@ Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptur
 - [[Mizpeh]] · [[Gilgal]] · [[Bethel]] — the towns of Samuel's circuit, with Ramah his return (1 Samuel 7:16–17).
 - [[Naioth]] — *Naioth in Ramah*, where David and Samuel stay (1 Samuel 19:18–23)
 - [[Secu]] — the great well on Saul's way to Ramah (1 Samuel 19:22)
+- [[Geba]] · [[Mizpeh]] — built with its stones (1 Kings 15:22)
 
 ## Events here
 - Samuel's burial *in Ramah, even in his own city* recalled before Saul's night visit to Endor — 1 Samuel 28:3,
@@ -159,3 +171,4 @@ Source: stored WEB 1 Samuel 7:16–17; 8:4; Judges 4:5. Hebrew WLC (OpenScriptur
 - Elkanah returns home, leaving Samuel at Shiloh — 1 Samuel 2:11, [[The Song of Hannah]]
 - Named as an alternative lodging to Gibeah — Judges 19:13, [[The Levite's Concubine at Gibeah]]
 - Named in Benjamin’s allotment; no separate conquest is narrated.
+- Fortified by Baasha to blockade Judah; abandoned; its stones and timber carried off by Asa — 1 Kings 15:17–22

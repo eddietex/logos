@@ -17,7 +17,7 @@ tags: [connection]
   him*; *Therefore Yahweh has rewarded me according to my righteousness*. Stored WEB.
 - [[Nathan's Parable]] — **2 Samuel 12:9, 13** — *to do that which is evil in his sight*; *I have sinned against
   Yahweh*. Stored WEB.
-- **1 Kings 15:5** *(not yet ingested; WEB checked)* — *David did that which was right in Yahweh's eyes … except only in
+- [[Abijam and Asa of Judah]] — **1 Kings 15:5** — *David did that which was right in Yahweh's eyes … except only in
   the matter of Uriah the Hittite.*
 
 ## Analysis
@@ -50,3 +50,11 @@ Sources: stored WEB 1 Samuel 24:17; 26:23; 2 Samuel 11:27; 12:9, 13; 22:1, 21–
 bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`,
 `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`, `Hos`, `Amos`, `Mic`, `Nah`, and
 `Zeph`; occurrence claims cover those files only.
+
+### 1 Kings 15:5 now ingested
+
+[[Abijam and Asa of Judah]] gives the narrator's verdict on David at the point where it is the reason for mercy to his
+great-grandson: *David did that which was right in Yahweh's eyes, and didn't turn away from anything that he commanded
+him all the days of his life, except only in the matter of Uriah the Hittite* (15:5). The song claimed *I was also
+perfect toward him* (2 Samuel 22:24); Kings grants the claim and names its one exception. Source: stored WEB 2 Samuel
+22:24; 1 Kings 15:5.

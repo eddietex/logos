@@ -240,6 +240,17 @@ his son* (2 Samuel 19:2). See [[Adonijah Exalts Himself]] and
 [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Kings 1:5–6;
 2 Samuel 15:1; 19:2. Hebrew WLC, 2026-12-10.
 
+### *Abishalom* — 1 Kings 15:2, 10
+
+Kings names the mother of Abijam and of Asa *Maacah the daughter of Abishalom* (15:2, 10). *ʾĂḇîšālôm* is spelled so
+only in these two verses and carries Absalom's lemma in the WLC; Chronicles writes *Maacah the daughter of Absalom*
+(2 Chronicles 11:20–21, WEB checked). If the father is this Absalom, his daughter bears the name of his own mother,
+[[Maacah (daughter of Talmai)]], and since Samuel names his only daughter *Tamar* (2 Samuel 14:27), Maacah may be a
+granddaughter (reported, not adopted); Chronicles also calls her *Micaiah the daughter of Uriel of Gibeah* (13:2). Through
+her, if so, Absalom's blood runs in the kings of Judah. See [[Maacah (daughter of Abishalom)]] and [[Abijam and Asa of Judah]]. Source:
+stored WEB 2 Samuel 3:3; 14:27; 1 Kings 15:2, 10. WEB 2 Chronicles 11:20–21; 13:2 checked at bible-api.com, 2026-12-11.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 - Born at Hebron, David's third son, of Maacah — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 - The unnamed *neighbor* of Nathan's sentence, who will lie with David's wives *in the sight of this sun* — 2 Samuel
@@ -306,6 +317,7 @@ his son* (2 Samuel 19:2). See [[Adonijah Exalts Himself]] and
 - [[David's Charge to Solomon]] — 1 Kings 2:7; not present; *Absalom your brother*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28; not present; *Joab had followed Adonijah, although he didn't
   follow Absalom*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:2, 10; *Maacah the daughter of Abishalom*.
 
 ## Related people
 - [[Amasa]] — his commander, in Joab's place (17:25)
@@ -327,6 +339,8 @@ his son* (2 Samuel 19:2). See [[Adonijah Exalts Himself]] and
 - [[The Woman of Bahurim]] — who turns his servants aside (17:20)
 - [[The Man Who Saw Absalom]] — who sees him in the oak and will not touch him (18:10–13)
 - [[Abishai]] — one of the three captains charged to deal gently with him (18:2, 5)
+- [[Maacah (daughter of Abishalom)]] — *the daughter of Abishalom*, wife of Rehoboam (1 Kings 15:2; 2 Chronicles
+  11:20)
 
 ## Themes associated
 - [[Kingship and Empire]]

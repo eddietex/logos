@@ -906,6 +906,14 @@ The title is said for the last time in Kings over Manasseh's Asherah in the temp
 [[Rehoboam's Reign in Judah]] and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored
 WEB Deuteronomy 12:5, 21; 1 Kings 7:51; 14:21–28. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Brought in and sent out — 1 Kings 15:15, 18
+
+*He brought into Yahweh's house the things that his father had dedicated, and the things that he himself had
+dedicated: silver, gold, and utensils* (15:15), in the words of Solomon's bringing in David's gifts (7:51). Three verses
+later Asa *took all the silver and the gold that was left in the treasures of Yahweh's house* and sent it to Damascus
+(15:18). The house's treasury refilled after Shishak is paid out by a king of Judah for the first time. See [[Abijam and Asa of Judah]]
+and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1085,6 +1093,7 @@ WEB Deuteronomy 12:5, 21; 1 Kings 7:51; 14:21–28. Hebrew WLC (OpenScriptures m
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:27, 31; *Yahweh's house at Jerusalem* against *houses of high places*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 26–28; *the city which Yahweh had chosen … to put his name there*;
   *the treasures of Yahweh's house* taken.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:15, 18; the dedicated things brought in, and the treasures sent to Ben Hadad.
 
 ## Related themes
 

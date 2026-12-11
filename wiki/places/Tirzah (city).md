@@ -31,11 +31,16 @@ king; at 12:25 Jeroboam *built Shechem … and lived in it*, and the move is not
 built Samaria (16:23–24, stored WEB; not yet ingested). See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1
 Kings 12:25; 14:17; 15:21; 16:8–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+**1 Kings 15:21 — Baasha withdraws.** *When Baasha heard of it, he stopped building Ramah, and lived in Tirzah*
+(15:21). Ben Hadad's invasion turns the northern king back from his southern border to his royal city. See
+[[Abijam and Asa of Judah]].
+
 ## Appears in
 
 - [[My Dove Is Unique]] — Song of Solomon 6:4; a comparison for beauty.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted last.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:17; the king's house, where the child dies.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:21; *he stopped building Ramah, and lived in Tirzah*.
 
 ## Related places
 
@@ -48,3 +53,4 @@ Kings 12:25; 14:17; 15:21; 16:8–24. Hebrew WLC (OpenScriptures morphhb), 2026-
 - No event is set here in the ingested unit; the city is named in a simile.
 - Its king counted last (12:24).
 - The child Abijah dies as his mother reaches the threshold of the king's house — 1 Kings 14:17, [[Ahijah's Word Against Jeroboam]]
+- Baasha withdraws to it from Ramah — 1 Kings 15:21

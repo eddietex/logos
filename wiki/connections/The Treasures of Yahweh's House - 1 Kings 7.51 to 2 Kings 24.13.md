@@ -12,7 +12,7 @@ tags: [connection]
 - [[Rehoboam's Reign in Judah]] — **1 Kings 14:25–26** — Shishak *took away the treasures of Yahweh's house, and the
   treasures of the king's house. He even took away all of it, including all the gold shields which Solomon had made.*
   Stored WEB.
-- **1 Kings 15:18** *(not yet ingested; stored WEB)* — Asa *took all the silver and the gold that was left in the
+- [[Abijam and Asa of Judah]] — **1 Kings 15:15, 18** — Asa *took all the silver and the gold that was left in the
   treasures of Yahweh's house, and the treasures of the king's house*, and sent it to Ben Hadad.
 - **2 Kings 12:18** *(not yet ingested; WEB checked)* — Jehoash of Judah sent the holy things and *all the gold that
   was found in the treasures of Yahweh's house, and of the king's house* to Hazael.
@@ -60,3 +60,13 @@ Sources: stored WEB 1 Kings 7:51; 10:14–22; 14:25–27; 15:18. WEB 2 Kings 12:
 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma
 search for *ʾôṣār* (214) with *bayiṯ* (1004), *YHWH* (3068), and *meleḵ* (4428), 2026-12-11; occurrence claims cover
 those files.
+
+### 1 Kings 15:15, 18 now ingested
+
+In [[Abijam and Asa of Judah]] the treasury is filled and emptied in four verses. *He brought into Yahweh's house the
+things that his father had dedicated, and the things that he himself had dedicated: silver, gold, and utensils* (15:15)
+repeats the shape of 7:51; then Asa *took all the silver and the gold that was left* (15:18) and sent it to Ben Hadad as
+*a present* (*šōḥaḏ*, the law's word for a bribe, Exodus 23:8; Deuteronomy 16:19), with the request to break his treaty
+with Baasha. Kings' only other *šōḥaḏ* is Ahaz's payment to Assyria from the same treasuries (2 Kings 16:8, WLC). The
+first king of Judah to pay out the treasures himself is the first one Kings calls *right in Yahweh's eyes*. Source:
+stored WEB Exodus 23:8; Deuteronomy 16:19; 1 Kings 7:51; 15:15–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

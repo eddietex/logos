@@ -430,6 +430,12 @@ feminine *qəḏēšâ* stands of Tamar (Genesis 38:21–22), in the law, and at
 [[Rehoboam's Reign in Judah]]. Source: stored WEB Genesis 38:21–22; Deuteronomy 23:17; 1 Kings 14:24; 15:12; 22:46.
 WEB 2 Kings 23:7; Hosea 4:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *He put away the sodomites* — 1 Kings 15:12
+
+*He put away the sodomites* (*haqqəḏēšîm*) *out of the land* (15:12), the *qāḏēš* of Rehoboam's reign (14:24). The
+removal is not complete: Jehoshaphat puts away *the remnant of the sodomites, that remained in the days of his father
+Asa* (22:46, stored WEB). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; Absalom and his father's concubines, *in the sight of all Israel*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *Come, lie with me, my sister*; *he forced her, and lay with her*; a
@@ -514,6 +520,7 @@ WEB 2 Kings 23:7; Hosea 4:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (O
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:4; the return to the first husband as *"abomination before Yahweh"*.
 - [[Samson at Gaza]] — Judges 16:1; *saw there a prostitute, and went in to her*; no verdict from the narrator.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:24; *There were also sodomites* (*qāḏēš*) *in the land*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:12; *He put away the sodomites out of the land*.
 
 ## Related themes
 

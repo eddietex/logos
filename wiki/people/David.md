@@ -1529,6 +1529,19 @@ condition of 11:38 returned as a verdict. Kings will add its own reservation at 
 Uriah the Hittite* (stored WEB; not yet ingested). See [[Ahijah's Word Against Jeroboam]] and
 [[A Sure House - The Faithful Priest and the House of David]]. Source: stored WEB 1 Kings 11:38; 14:8; 15:5.
 
+### *Except only in the matter of Uriah the Hittite* — 1 Kings 15:3–5, 11
+
+Two generations after Solomon, David is both the reason and the measure. Abijam's heart *was not perfect with Yahweh
+his God, as the heart of David his father*; *nevertheless for David's sake, Yahweh his God gave him a lamp in
+Jerusalem … because David did that which was right in Yahweh's eyes, and didn't turn away from anything that he
+commanded him all the days of his life, except only in the matter of Uriah the Hittite* (15:3–5). It is the only place
+in Kings where the narrator names [[David and Bathsheba]]; Yahweh's own words of David at 11:38 and 14:8 had no
+exception. Asa then *did that which was right in Yahweh's eyes, as David his father did* (15:11), the first king after
+David of whom Kings says it. *David his father* is said of a great-great-grandson. See [[Abijam and Asa of Judah]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]], and
+[[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 1 Kings 11:38; 14:8;
+15:3–5, 11.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1922,6 +1935,7 @@ Uriah the Hittite* (stored WEB; not yet ingested). See [[Ahijah's Word Against J
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:26; *Now the kingdom will return to David's house*.
 - [[The Man of God from Judah]] — 1 Kings 13:2; *a son will be born to David's house, Josiah by name*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:8; *you have not been as my servant David*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:3–5, 11, 24; the lamp *for David's sake*; *except only in the matter of Uriah the Hittite*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -621,6 +621,13 @@ Kings sets the two side by side and does not say who broke it. Chronicles has *w
 checked). See [[Rehoboam's Reign in Judah]] and [[The Kingdom Divided]]. Source: stored WEB 1 Kings 12:24; 14:30.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *All their days* — 1 Kings 15:6, 16
+
+The war Shemaiah forbade (12:24) is now a permanent condition: *war between Rehoboam and Jeroboam all the days of his
+life* (15:6), *between Asa and Baasha king of Israel all their days* (15:16). Chronicles instead has *the land was
+quiet ten years* and *no more war to the thirty-fifth year* (2 Chronicles 14:1; 15:19, WEB checked); flagged on
+[[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]]. See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -842,6 +849,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 25; the *śāṭān* of 5:4 returns.
 - [[The Kingdom Divided]] — 1 Kings 12:16–24; *You shall not go up or fight against your brothers*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:30; *There was war between Rehoboam and Jeroboam continually*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:6, 16; *war … all their days* between the two kingdoms.
 
 ## Related themes
 

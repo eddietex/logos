@@ -28,6 +28,12 @@ but it attaches her to Absalom throughout (13:1, 4, 20, 22) and distinguishes he
 father only; the wiki takes her to be Maacah's daughter, by that inference. See [[Amnon and Tamar]] and
 [[Tamar (daughter of David)]]. Source: stored WEB 2 Samuel 13:1–22.
 
+### Her namesake — 1 Kings 15:2, 10
+
+Two generations on, Kings names the mother of Abijam and Asa *Maacah the daughter of Abishalom* (15:2, 10), Absalom's
+name in a variant spelling. If that is Absalom son of David, the queen mother of Judah bears his mother's name. See
+[[Maacah (daughter of Abishalom)]] and [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:2, 10.
+
 ## Timeline / key events
 - Bears Absalom to David at Hebron — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
 
@@ -36,6 +42,7 @@ father only; the wiki takes her to be Maacah's daughter, by that inference. See 
 ## Appears in
 - [[Amnon and Tamar]] — 2 Samuel 13:1; not named; mother of Absalom, and by inference of his sister Tamar.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Maacah the daughter of Talmai king of Geshur*, mother of Absalom.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:2, 10; her name borne by *Maacah the daughter of Abishalom*.
 
 ## Related people
 - [[David]] — her husband
@@ -44,6 +51,7 @@ father only; the wiki takes her to be Maacah's daughter, by that inference. See 
 - [[Talmai (king of Geshur)]] — her father
 - [[Ahinoam (of Jezreel)]], [[Abigail (wife of David)]], [[Haggith]], [[Abital]], [[Eglah]] — David's other wives at
   Hebron
+- [[Maacah (daughter of Abishalom)]] — the queen mother of Abijam and Asa, who bears her name
 
 ## Themes associated
 - [[Marriage]]

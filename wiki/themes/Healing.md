@@ -184,6 +184,13 @@ Saul's servants promise a remedy, *he will play with his hand, and you will be w
 last verse reports it: *Saul was refreshed, and was well* (16:23, WLC). *Rāwaḥ*, *refreshed*, *given breathing room*,
 occurs in the Hebrew files checked only here. The relief does not last (18:10; 19:9). See [[David Plays the Harp for Saul]]. Source: stored WEB 1 Samuel 16:14–23; Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+### *Diseased in his feet* — 1 Kings 15:23
+
+*But in the time of his old age he was diseased in his feet* (15:23). Kings gives the illness and no healing, prayer, or
+judgment. Chronicles adds the date and the fault: *yet in his disease he didn't seek Yahweh, but just the physicians*
+(2 Chronicles 16:12, WEB checked) — the physicians set against seeking Yahweh. See
+[[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16, 23; *you will be well*; *Saul was refreshed, and was well*.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
@@ -227,6 +234,7 @@ occurs in the Hebrew files checked only here. The relief does not last (18:10; 1
 - [[The Angel Sent Ahead]] — Exodus 23:20–33; *"I will take sickness away from among you"*.
 - [[Trust in Yahweh with All Your Heart]] — Proverbs 3:8; *rip̄ʾûṯ*, health from the fear of Yahweh
 - [[Miriam and Aaron Against Moses]] — Numbers 12:13–15; the prayer, and seven days.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:23; *in the time of his old age he was diseased in his feet*.
 
 ## Related themes
 

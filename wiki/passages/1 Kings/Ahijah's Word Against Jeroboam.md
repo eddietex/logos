@@ -102,7 +102,7 @@ heart, to do that only which was right in my eyes* (14:8). This is the condition
 do that which is right in my eyes … as David my servant did* — now returned as a verdict. The promise had an *if*, and
 this is the *if* unmet; see [[A Sure House - The Faithful Priest and the House of David]]. David is called the
 standard even though Kings has just told of Bathsheba and Uriah; Kings will say so itself, *except only in the matter
-of Uriah the Hittite* (15:5, stored WEB; not yet ingested).
+of Uriah the Hittite* (15:5; see [[Abijam and Asa of Judah]]).
 
 *But have done evil above all who were before you, and have gone and made for yourself other gods, molten images, to
 provoke me to anger, and have cast me behind your back* (14:9). *Above all who were before you* is strange said of the
@@ -285,7 +285,8 @@ Egyptian; recalled, not verified, and not used here.
 - [[Two Blind Fathers - Genesis 27 and Genesis 48]]
 - [[Rehoboam's Reign in Judah]] (1 Kings 14:23, 29–31) — Judah's Asherim; the book of the kings of Judah; *war between
   Rehoboam and Jeroboam continually*
-- 1 Kings 15:5, 21, 25–30; 16:2–4, 7, 11, 23–25, 30; 21:21–24 *(not yet ingested; stored WEB)*
+- [[Abijam and Asa of Judah]] (1 Kings 15:5, 21) — *except only in the matter of Uriah*; Baasha *lived in Tirzah*
+- 1 Kings 15:25–30; 16:2–4, 7, 11, 23–25, 30; 21:21–24 *(not yet ingested; stored WEB)*
 - 2 Kings 1:2; 8:7–10; 9:10, 36; 17:6, 21–23; 2 Chronicles 7:20; 19:3; Jeremiah 15:3; 16:4; Ezekiel 23:35; Nehemiah
   9:26; Matthew 11:7 *(not yet ingested; WEB checked at bible-api.com)*
 

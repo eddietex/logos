@@ -50,7 +50,8 @@ things*, without the verb *found* that the WEB supplies; Ahijah had said of Jero
 
 **Abijam and Abijah.** Kings spells the heir *ʾĂḇiyyām*; Chronicles, *ʾĂḇiyyâ*, and gives his mother as *Maacah the
 daughter of Absalom* (11:20–22) and later as *Micaiah the daughter of Uriel of Gibeah* (13:2). Kings names Abijam's
-mother *Maacah the daughter of Abishalom* (1 Kings 15:2, stored WEB; not yet ingested). See [[Abijam]].
+mother *Maacah the daughter of Abishalom* (1 Kings 15:2). See [[Abijam]], [[Maacah (daughter of Abishalom)]], [[Abijam and Asa of Judah]], and
+[[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]], which continues this comparison.
 
 **The formula moved.** Chronicles places the accession formula after the invasion, with *for*, so that Rehoboam's
 seventeen years are explained by his having *strengthened himself*; Kings opens the reign with it.

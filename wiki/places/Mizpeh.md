@@ -57,12 +57,20 @@ Named among Benjamin’s second group of fourteen cities with their villages (26
 
 Source: stored WEB Joshua 18:11–28.
 
+### Built by Asa — 1 Kings 15:22
+
+With Geba, Asa builds *Mizpah* (*hammiṣpâ*, with the article, WLC) from the stones and timber of Baasha's fort at
+Ramah (15:22). This is the Benjamite Mizpah of Judges 20 and Samuel. Jeremiah remembers the work: the pit into which
+Ishmael threw Gedaliah's dead was *that which Asa the king had made for fear of Baasha king of Israel* (Jeremiah 41:9,
+WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:22. Hebrew WLC, 2026-12-11.
+
 ## Appears in
 - [[Saul Chosen by Lot at Mizpah]] — 1 Samuel 10:17–25; the assembly, the lot, and the first king acclaimed.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:5–16; the fast, the confession, the battle, and Samuel's circuit.
 - [[Wives for Benjamin]] — Judges 21:1, 5, 8; the oaths, and the town that did not come.
 - [[The War Against Benjamin]] — Judges 20:1–3; the assembly *to Yahweh at Mizpah*.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:22; built by Asa.
 
 ## Related places
 - [[Mizpeh (Moab)]] — *Mizpeh of Moab* (1 Samuel 22:3); same name, a different place
@@ -71,8 +79,10 @@ Source: stored WEB Joshua 18:11–28.
 - [[The Jordan]] — Benjamin’s eastern boundary.
 - [[Shen]] · [[Beth Kar]] — the stone set between Mizpah and Shen; the pursuit to below Beth Kar (1 Samuel 7:11–12).
 - [[Ramah]] · [[Gilgal]] — the other towns of Samuel's circuit (1 Samuel 7:16–17).
+- [[Ramah]] · [[Geba]] — 1 Kings 15:22
 
 ## Events here
 - Israel fasts and confesses; Samuel judges, prays, and offers; Yahweh thunders on the Philistines — 1 Samuel 7:5–11, [[Samuel Judges Israel at Mizpah]]
 - All Israel assembles *as one man* and hears the Levite (Judges 20:1–11).
 - Named in Benjamin’s allotment; no separate conquest is narrated.
+- Built by Asa from Ramah's stones; the pit Asa made, remembered at Gedaliah's murder — 1 Kings 15:22; Jeremiah 41:9

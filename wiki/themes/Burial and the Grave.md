@@ -428,6 +428,12 @@ north's first king, in the same chapter, *slept with his fathers* with no burial
 [[Rehoboam's Reign in Judah]] and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
 Source: stored WEB 1 Kings 2:10; 11:43; 14:20, 31.
 
+### Two kings in David's city — 1 Kings 15:8, 24
+
+*They buried him in David's city* (15:8); *was buried with his fathers in his father David's city* (15:24). Chronicles
+describes Asa's burial — *his own tomb, which he had dug out for himself*, a bed *filled with sweet odors and various
+kinds of spices*, and *a very great fire* (2 Chronicles 16:14, WEB checked). See [[Abijam and Asa of Judah]] and [[Zion]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -576,6 +582,7 @@ Source: stored WEB 1 Kings 2:10; 11:43; 14:20, 31.
   bones*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:11–18; *he only of Jeroboam will come to the grave*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:31; *buried with his fathers in David's city*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:8, 24; Abijam and Asa buried in David's city.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

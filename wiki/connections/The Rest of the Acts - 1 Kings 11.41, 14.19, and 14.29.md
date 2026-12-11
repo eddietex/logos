@@ -19,6 +19,8 @@ tags: [connection]
 - **2 Chronicles 12:15** *(not yet ingested; WEB checked)* — Rehoboam's acts *written in the histories of Shemaiah the
   prophet and of Iddo the seer, in the genealogies*; see
   [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]
+- [[Abijam and Asa of Judah]] — **1 Kings 15:7, 23** — Abijam's and Asa's acts, *written in the book of the chronicles of the kings of
+  Judah*. Stored WEB.
 
 ## Analysis
 
@@ -69,3 +71,12 @@ Sources: stored WEB Joshua 10:13; 1 Kings 11:41; 14:19, 29; 15:23. WEB 2 Chronic
 at bible-api.com (`translation=web`), 2026-12-11; not stored. 2 Kings 15:11, 15, 26, 31; 20:20 from the WLC, WEB not
 checked. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma searches for *yeṯer* (3499) with *dāḇār* (1697) and
 *sēp̄er* (5612), and for *gəḇûrâ* (1369), 2026-12-11; occurrence claims cover those files.
+
+### 1 Kings 15:7, 23 now ingested
+
+In [[Abijam and Asa of Judah]] Judah's book is cited twice more in the question form: *The rest of the acts of Abijam,
+and all that he did, aren't they written in the book of the chronicles of the kings of Judah?* (15:7), and for Asa *the
+rest of all the acts of Asa, and all his might, and all that he did, and the cities which he built* (15:23) — the first
+*all his might* and the first *cities which he built* in the formula. Chronicles cites *the commentary of the prophet
+Iddo* for Abijah (2 Chronicles 13:22) and *the book of the kings of Judah and Israel* for Asa (16:11, both WEB
+checked). Source: stored WEB 1 Kings 15:7, 23.

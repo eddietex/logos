@@ -69,6 +69,14 @@ See [[David's Mighty Men]], [[The Thirty]], and
 [[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]. Source: stored WEB 2 Samuel 11:3,
 14–17; 23:24, 34, 39. 1 Chronicles 11:41 checked at bible-api.com, 2026-12-09.
 
+### *Except only in the matter of Uriah* — 1 Kings 15:5
+
+His name is spoken once more, in a verdict on a king of Judah three generations on: David *didn't turn away from
+anything that he commanded him all the days of his life, except only in the matter of Uriah the Hittite* (1 Kings
+15:5). In the WLC he and David share a verse only in 2 Samuel 11–12 and here. Kings never narrates the matter; it names
+it as the one exception to David's standard. The Greek tradition is reported to lack the clause (recalled, not
+verified). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:5. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 - Identified as Bathsheba's husband — 2 Samuel 11:3
 - Sent for from Rabbah; reports on the war; told to go down to his house — 11:6–8
@@ -89,6 +97,8 @@ See [[David's Mighty Men]], [[The Thirty]], and
 - [[Nathan's Parable]] — 2 Samuel 12:9–10; *You have struck Uriah the Hittite with the sword … with the sword of the
   children of Ammon*.
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:15; *the child that Uriah's wife bore to David*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:5; *except only in the matter of Uriah the Hittite*.
+- [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]
 
 ## Related people
 - [[Bathsheba]] — his wife (11:3, 26)

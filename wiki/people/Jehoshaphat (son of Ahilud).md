@@ -48,6 +48,7 @@ See [[Solomon's Officials and Provisions]] and
 - [[Joab]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]], [[Seraiah (scribe of David)]], and
   [[Benaiah (son of Jehoiada)]] — the officers listed with him (8:16–18)
 - [[Solomon's Twelve Officers]] — *Baana the son of Ahilud* (1 Kings 4:12), perhaps his brother
+- [[Jehoshaphat (son of Asa)]] — king of Judah, the same name (1 Kings 15:24)
 
 ## Themes associated
 - [[Kingship and Empire]]

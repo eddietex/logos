@@ -120,7 +120,7 @@ puts before the formula.
 
 **What the notice does not say.** It gives no evaluation. From Rehoboam on, Kings will judge most kings by a sentence
 (*Judah did that which was evil in Yahweh's sight*, 14:22, [[Rehoboam's Reign in Judah]]; *He walked in all the sins
-of his father*, 15:3, stored WEB, not yet ingested). Solomon's verdict was given before his death, in the narrator's voice (*his heart was not
+of his father*, 15:3, [[Abijam and Asa of Judah]]). Solomon's verdict was given before his death, in the narrator's voice (*his heart was not
 perfect with Yahweh his God, as the heart of David his father was*, 11:4, 6) and in Yahweh's (11:9–13), and it is not
 repeated here. The notice names his wisdom and not his wives.
 
@@ -186,7 +186,7 @@ repeated here. The notice names his wisdom and not his wives.
 - [[The Kingdom Divided]] (1 Kings 12:1–24) — the next pericope; Rehoboam at Shechem; Jeroboam back from Egypt
 - [[Ahijah's Word Against Jeroboam]] (1 Kings 14:19–20) and [[Rehoboam's Reign in Judah]] (1 Kings 14:21–22, 29–31) —
   the next two closing formulas
-- 1 Kings 15:3, 23 *(not yet ingested; stored WEB)*
+- [[Abijam and Asa of Judah]] (1 Kings 15:3, 23) — *He walked in all the sins of his father*; *all his might*
 - 2 Kings 12:1; 20:20 *(not yet ingested; WLC, WEB not checked)*
 - 1 Chronicles 3:10; 29:28; 2 Chronicles 9:29–31; 12:16; Acts 13:21 *(not yet ingested; WEB checked except 1
   Chronicles 3:10 and 2 Chronicles 12:16, WLC)*

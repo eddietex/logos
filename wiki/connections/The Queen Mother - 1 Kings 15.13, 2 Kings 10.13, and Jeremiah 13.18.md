@@ -1,0 +1,48 @@
+---
+type: connection
+subtype: verbal-parallel
+tags: [connection]
+---
+# The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18
+
+## Passages involved
+
+- [[The Death of Adonijah]] — **1 Kings 2:19** — *a throne set for the king's mother; and she sat on his right hand*
+  (the place, without the title)
+- [[Solomon's Adversaries]] — **1 Kings 11:19** — *the sister of Tahpenes the queen* (*haggəḇîrâ*), Pharaoh's wife
+- [[Abijam and Asa of Judah]] — **1 Kings 15:13** — *He also removed Maacah his mother from being queen*
+- **2 Chronicles 15:16** *(not yet ingested; WEB checked)* — the same, in Chronicles
+- **2 Kings 10:13** *(not yet ingested; WEB checked)* — *the children of the king and the children of the queen*
+- **Jeremiah 13:18; 29:2** *(not yet ingested; WEB checked)* — *Say to the king and to the queen mother, "Humble
+  yourselves"*; *Jeconiah the king, the queen mother … had departed from Jerusalem*
+
+## Analysis
+
+**The word.** *Gəḇîrâ* is the feminine of *gəḇîr*, *lord*, *master*; it stands in the WLC in six verses only: 1 Kings
+11:19; 15:13; 2 Kings 10:13; 2 Chronicles 15:16; and Jeremiah 13:18; 29:2. (The related *gəḇereṯ*, *mistress*, is a
+different lemma — Sarai's title over Hagar, Genesis 16:4, 8–9, and Naaman's wife's over her Israelite maid, 2 Kings
+5:3.) Once it is a foreign queen, Pharaoh's wife; once
+the queen of Israel's house (2 Kings 10:13); four times the mother of a reigning king of Judah.
+
+**An office.** At 15:13 Asa removes Maacah *from* it — *wayəsireha miggəḇîrâ*, *he removed her from queenship* — so it
+is a position that can be held and lost, not only a relation. Kings had shown its shape before giving its name:
+Bathsheba enters Solomon's presence, *the king rose up to meet her, and bowed himself to her … and caused a throne to be
+set for the king's mother; and she sat on his right hand* (2:19). From 14:21 the mother is named in every regnal
+formula of Judah, and no king of Israel's.
+
+**The last one.** Jeremiah's two uses are of Nehushta, Jehoiachin's mother (*His mother's name was Nehushta the
+daughter of Elnathan of Jerusalem*; carried away *with the king's mother*, 2 Kings 24:8, 12, 15, WEB checked; not yet
+ingested):
+*Say to the king and to the queen mother, "Humble yourselves. Sit down, for your crowns have come down"* (Jeremiah
+13:18), and the list of the exiles, *Jeconiah the king, the queen mother, the eunuchs* (29:2). The office named first
+when a reforming king takes it away is named last when Babylon takes it away.
+
+## Significance
+
+- [[Kingship and Empire]] — the king's mother at court, named in every Judean formula, and once deposed
+- [[Idolatry]] — Maacah's *abominable image for an Asherah* is the cause of her removal
+- [[Maacah (daughter of Abishalom)]], [[Bathsheba]], [[Tahpenes]], [[Asa]]
+
+Sources: stored WEB Genesis 16:4, 8–9; 1 Kings 2:19; 11:19; 14:21; 15:13. WEB 2 Kings 5:3; 10:13; 24:8, 12, 15; 2 Chronicles 15:16;
+Jeremiah 13:18; 29:2 checked at bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-11: *gəḇîrâ* (1377) in the six verses listed.

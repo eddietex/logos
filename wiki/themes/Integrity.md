@@ -358,6 +358,16 @@ Yahweh, and *didn't go fully after Yahweh* (11:6). See [[Solomon's Wives Turn Hi
 [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source: stored WEB 1 Kings 8:61; 9:4; 11:4–6.
 Hebrew WLC, 2026-12-11.
 
+### *The heart of Asa was perfect* — 1 Kings 15:3, 5, 11, 14
+
+The whole heart (*lēḇāḇ šālēm*) is the measure of both kings: Abijam's *was not perfect with Yahweh his God, as the heart
+of David his father* (15:3), and *the heart of Asa was perfect with Yahweh all his days* (15:14). Asa's verdict is given
+beside an unfinished reform — *But the high places were not taken away* (15:14) — and before an unrebuked bribe (15:19),
+so the integrity Kings credits is of the heart, not of the record. The standard is David, and in the same passage the
+narrator names David's one failure, *except only in the matter of Uriah the Hittite* (15:5). Chronicles sets Asa's late
+reign beside the same verdict (2 Chronicles 15:17; 16:7–12, WEB checked). See [[Abijam and Asa of Judah]] and
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
@@ -502,6 +512,7 @@ Hebrew WLC, 2026-12-11.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4; *in integrity of heart, and in uprightness*, David the measure.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4, 6; *his heart was not perfect with Yahweh*; *didn't go fully
   after Yahweh*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:3, 5, 14; *his heart was not perfect*; *except only in the matter of Uriah*; *the heart of Asa was perfect*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

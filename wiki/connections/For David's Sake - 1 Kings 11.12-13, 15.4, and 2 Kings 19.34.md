@@ -13,7 +13,7 @@ tags: [connection]
   sake … I will give one tribe to your son, for David my servant's sake, and for Jerusalem's sake which I have chosen*
 - [[Ahijah's Torn Garment]] — **1 Kings 11:32, 34, 36** — *for my servant David's sake*; *that David my servant
   may have a lamp always before me in Jerusalem*
-- **1 Kings 15:4** *(not yet ingested; stored WEB)* — *Nevertheless for David's sake, Yahweh his God gave him a lamp
+- [[Abijam and Asa of Judah]] — **1 Kings 15:4** — *Nevertheless for David's sake, Yahweh his God gave him a lamp
   in Jerusalem*
 - **2 Kings 8:19** *(not yet ingested; WEB checked)* — *However Yahweh would not destroy Judah, for David his
   servant's sake, as he promised him to give to him a lamp for his children always*
@@ -68,3 +68,12 @@ construction is *ləmaʿan hĕyôṯ-nîr*, *so that there may be a lamp*, not *
 chose, who kept my commandments and my statutes*: the reason is David's choosing and David's keeping together. The
 oracle that gives ten tribes to Jeroboam is the densest *for David's sake* passage in Kings. Source: stored WEB 1 Kings
 11:32–36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 15:4–5 now ingested
+
+In [[Abijam and Asa of Judah]] the phrase keeps the first bad king of Judah after the division: *Nevertheless for
+David's sake, Yahweh his God gave him a lamp in Jerusalem, to set up his son after him, and to establish Jerusalem*
+(15:4). The lamp of 11:36 is given its meaning — a son on the throne — and the reason is spelled out as David's
+obedience, *because David did that which was right in Yahweh's eyes … except only in the matter of Uriah the Hittite*
+(15:5). The narrator names the exception in the sentence that relies on the rule. Source: stored WEB 1 Kings 11:36;
+15:3–5.

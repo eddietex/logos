@@ -81,6 +81,14 @@ king's humbling (2 Chronicles 11:5–12:12). See [[Rehoboam's Reign in Judah]],
 WEB 2 Chronicles 11:5–12:16 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### *The sins of his father* — 1 Kings 15:3, 6
+
+After his death his reign is cited twice more. His son *walked in all the sins of his father, which he had done before
+him* (15:3): the sins Kings had laid on Judah in his reign (14:22–24). And *there was war between Rehoboam and Jeroboam
+all the days of his life* (15:6), the sentence of 14:30 repeated inside Abijam's reign. His wife Maacah, *the daughter
+of Absalom* in Chronicles, whom he *loved … above all his wives* (2 Chronicles 11:21, WEB checked), is Abijam's mother
+in Kings and is deposed by Asa (15:2, 13). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 14:22–24, 30; 15:2–6, 13.
+
 ## Timeline / key events
 
 - Succeeds Solomon, *his son reigned in his place* — 1 Kings 11:43, [[The Death of Solomon]].
@@ -108,6 +116,7 @@ morphhb), 2026-12-11.
 - [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]
 - [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
 - [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]
+- [[Abijam and Asa of Judah]] — 1 Kings 15:3, 6; *the sins of his father*; *war between Rehoboam and Jeroboam*.
 
 ## Related people
 
@@ -119,6 +128,8 @@ morphhb), 2026-12-11.
 - [[Abijam]] — his son and heir (14:31)
 - [[Adoram (over the forced labor)]] — the officer of forced labor he sends to Israel, who is stoned (12:18)
 - [[Shemaiah the man of God]] — who forbids his war against Israel (12:22–24)
+- [[Maacah (daughter of Abishalom)]] — his wife, Abijam's mother (1 Kings 15:2; 2 Chronicles 11:20–21)
+- [[Asa]] — his grandson (15:8)
 
 ## Themes associated
 

@@ -323,7 +323,8 @@ Solomon 6:8.
 - [[Ahijah's Torn Garment]] (1 Kings 11:26–40) — *a servant of Solomon*; the garment torn in twelve; *one tribe*
 - [[The Death of Solomon]] (1 Kings 11:43) — *Rehoboam his son reigned in his place*
 - [[The Kingdom Divided]] (1 Kings 12:21) — *the house of Judah, and the tribe of Benjamin*
-- 1 Kings 14:8, 21–22, 31; 15:3–4, 14, 23, 26; 21:29 *(not yet ingested; stored WEB)*
+- [[Abijam and Asa of Judah]] (1 Kings 15:3–4, 14, 23) — *his heart was not perfect*; *for David's sake*; *the heart of Asa was perfect*
+- 1 Kings 15:26; 21:29 *(not yet ingested; stored WEB)*
 - 2 Kings 8:19; 17:18; 19:34; 20:6; 23:10–14; Ezra 10:2–3, 10–11; Nehemiah 13:23–27; Psalm 71:9; Isaiah 37:35;
   Jeremiah 32:35; 48:7, 13; Zechariah 14:4 *(not yet ingested; WEB checked)*
 

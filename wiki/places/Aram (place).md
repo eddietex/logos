@@ -67,6 +67,13 @@ the other accounts Edom. The wiki follows the Hebrew. See [[Solomon's Adversarie
 [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 2 Samuel
 8:13; 1 Kings 11:23–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *King of Syria* — 1 Kings 15:18–20
+
+*Ben Hadad, the son of Tabrimmon, the son of Hezion, king of Syria* (*melek ʾărām*, 15:18, WLC), takes Asa's present
+and breaks his treaty with Baasha. *There is a treaty between me and you, between my father and your father* (15:19):
+Syria already had treaties with both kingdoms. See [[Abijam and Asa of Judah]] and [[Damascus]]. Source: stored WEB 1 Kings 15:18–20.
+Hebrew WLC, 2026-12-11.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -77,6 +84,7 @@ the other accounts Edom. The wiki follows the Hebrew. See [[Solomon's Adversarie
 - [[Israel's Repentance Under Ammon]] — Judges 10:6; *the gods of Syria*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:29; *the kings of Syria*, buyers of Solomon's chariots and horses.
 - [[Solomon's Adversaries]] — 1 Kings 11:25; *he abhorred Israel, and reigned over Syria*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -90,3 +98,4 @@ the other accounts Edom. The wiki follows the Hebrew. See [[Solomon's Adversarie
 - Its kings buy chariots and horses from Solomon's merchants — 1 Kings 10:29, [[Solomon's Gold and Horses]].
 - Rezon *reigned over Syria*, an adversary to Israel all the days of Solomon — 1 Kings 11:25,
   [[Solomon's Adversaries]]
+- Ben Hadad of Syria, bought by Asa, invades northern Israel — 1 Kings 15:18–20

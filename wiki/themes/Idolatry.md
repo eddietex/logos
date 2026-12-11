@@ -791,6 +791,15 @@ Source: stored WEB Deuteronomy 12:2; 1 Kings 14:21–24. WEB 2 Kings 16:3; 17:10
 Jeremiah 2:20; 3:6; 17:2; Ezekiel 6:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *He removed all the idols* — 1 Kings 15:12–14
+
+The first reform in Kings. Asa *removed all the idols* (*gillûlîm*, first in Kings, a word Ezekiel will use in
+thirty-six verses) *that his fathers had made* (15:12); deposed the queen mother *because she had made an abominable
+image for an Asherah*, and cut it down and burned it at the Kidron (15:13), with the law's and Gideon's verbs (Exodus
+34:13; Deuteronomy 12:3; Judges 6:25–28). *But the high places were not taken away* (15:14): the first of the refrain
+that limits every good king's reform until Hezekiah. See [[Abijam and Asa of Judah]],
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]], and [[Asherah]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -959,6 +968,7 @@ Jeremiah 2:20; 3:6; 17:2; Ezekiel 6:13 checked at bible-api.com, 2026-12-11. Heb
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:9, 15; *other gods, molten images*; *their Asherah poles*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:23–24; *high places, sacred pillars, and Asherah poles on every high
   hill and under every green tree*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:12–14; the idols removed, the Asherah image burned, *the high places were not taken away*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

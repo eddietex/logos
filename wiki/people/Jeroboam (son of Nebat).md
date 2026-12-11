@@ -131,11 +131,22 @@ he reigned twenty-two years, *slept with his fathers, and Nadab his son reigned 
 Told from the south, his reign is one sentence: *There was war between Rehoboam and Jeroboam continually* (14:30),
 *kol-hayyāmîm*, *all the days*. It is the war Shemaiah forbade at 12:24, *they listened to Yahweh's word*, and Kings
 does not reconcile the two. It points back to *how he fought* in his own formula (14:19). Kings repeats the sentence in
-Abijam's reign (15:6) and adds *There was war between Abijam and Jeroboam* (15:7, stored WEB; not yet ingested). The
+Abijam's reign (15:6) and adds *There was war between Abijam and Jeroboam* (15:7; see [[Abijam and Asa of Judah]]). The
 verdict on Judah in the same pericope is shaped by the one on him: he *provoked* Yahweh *to anger* (14:9), Judah
 *provoked him to jealousy* (14:22), the pair of verbs of Deuteronomy 32:16, 21; he did evil *above all who were before
 you* (14:9), Judah *above all that their fathers had done* (14:22). See [[Rehoboam's Reign in Judah]]. Source: stored
 WEB Deuteronomy 32:16, 21; 1 Kings 12:24; 14:9, 19, 22, 30; 15:6–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### Dated by his years — 1 Kings 15:1, 6–9
+
+From the south, after his death, his reign becomes a calendar: *in the eighteenth year of king Jeroboam the son of
+Nebat, Abijam began to reign over Judah* (15:1), and *In the twentieth year of Jeroboam king of Israel, Asa began to
+reign* (15:9) — the first synchronisms in Kings. The war is given once more under Abijam, *war between Rehoboam and
+Jeroboam all the days of his life* (15:6), and *war between Abijam and Jeroboam* (15:7), with no result. Chronicles
+gives the result to Judah, with Jeroboam's calves and priests named in Abijah's speech and Jeroboam struck by Yahweh
+(2 Chronicles 13:3–20, WEB checked). See [[Abijam and Asa of Judah]] and
+[[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]]. Source: stored WEB 1 Kings 15:1, 6–9. WEB 2
+Chronicles 13 checked at bible-api.com (`translation=web`), 2026-12-11.
 
 ## Timeline / key events
 
@@ -187,6 +198,8 @@ WEB Deuteronomy 32:16, 21; 1 Kings 12:24; 14:9, 19, 22, 30; 15:6–7. Hebrew WLC
 - [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
 - [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:30; *war between Rehoboam and Jeroboam continually*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:1, 6–7, 9; the first synchronisms; *war between Abijam and Jeroboam*.
+- [[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]]
 
 ## Related people
 

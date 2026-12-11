@@ -586,6 +586,28 @@ See [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]],
 [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]], and
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]].
 
+[[Abijam and Asa of Judah]] (15:1–24) uses Judah's frame twice in a row and opens the double chronology: *in the
+eighteenth year of king Jeroboam the son of Nebat, Abijam began to reign over Judah* (15:1), each king from here dated
+by the other kingdom's. Abijam's three years are all formula. *He walked in all the sins of his father … his heart was
+not perfect* (15:3), Solomon's verdict with the name changed; *nevertheless for David's sake, Yahweh his God gave him a
+lamp in Jerusalem, to set up his son after him*, because David *didn't turn away from anything that he commanded him …
+except only in the matter of Uriah the Hittite* (15:4–5), the only place Kings names it. Asa reigns forty-one years,
+and his mother is named in the same words as his father's, *Maacah the daughter of Abishalom* (15:2, 10). *Asa did that
+which was right in Yahweh's eyes, as David his father did* (15:11), the first king after David of whom it is said: he
+put away the *qāḏēš* and the idols (*gillûlîm*), removed Maacah *from being queen* (*gəḇîrâ*) for her *abominable image
+for an Asherah*, and burned it at the Kidron; *but the high places were not taken away. Nevertheless the heart of Asa
+was perfect with Yahweh all his days* (15:12–14). When Baasha fortifies Ramah, Asa sends what is left in both
+treasuries to *Ben Hadad, the son of Tabrimmon, the son of Hezion, king of Syria* as *a present* (*šōḥaḏ*, the law's
+word for a bribe) — *Go, break your treaty with Baasha* — and Ben Hadad strikes Ijon, Dan, Abel Beth Maacah, Chinneroth,
+and Naphtali; Asa's levy carries Ramah off to build Geba and Mizpah (15:16–22). In old age *he was diseased in his
+feet*, and Jehoshaphat succeeds him (15:23–24). Kings gives no prophet and no comment on the bribe; Chronicles gives
+both. Flagged: the doubled mother, and Chronicles' *Micaiah the daughter of Uriel* (2 Chronicles 13:2); Abijam's sins
+against Chronicles' faithful Abijah; the high places removed and not removed; war *all their days* against ten quiet
+years; Baasha in Asa's thirty-sixth year after his death in Asa's twenty-sixth (16:8). See
+[[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]],
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]], and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -637,7 +659,7 @@ merge, or reorder them freely.
 - [x] [[The Man of God from Judah]] — 1 Kings 13:1–34
 - [x] [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:1–20
 - [x] [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31
-- [ ] Abijam and Asa of Judah — 1 Kings 15:1–24
+- [x] [[Abijam and Asa of Judah]] — 1 Kings 15:1–24
 - [ ] Nadab and Baasha of Israel — 1 Kings 15:25–16:7
 - [ ] Elah, Zimri, and Omri — 1 Kings 16:8–28
 - [ ] Ahab King over Israel — 1 Kings 16:29–34
@@ -869,6 +891,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Wealth and Possessions]] and [[The Dwelling of God]] — *the treasures of Yahweh's house*; *shields of brass in
   their place* (14:26–28)
 - [[War]] and [[Strife and Peacemaking]] — Shishak *came up against Jerusalem*; *war … continually* (14:25, 30)
+- [[Integrity]] — *his heart was not perfect*; *the heart of Asa was perfect … all his days* (15:3, 14)
+- [[Compassion and Mercy]] — *Nevertheless for David's sake … a lamp in Jerusalem* (15:4)
+- [[Covenant]] — *Go, break your treaty with Baasha* (15:19)
+- [[Healing]] — *in the time of his old age he was diseased in his feet* (15:23)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1020,7 +1046,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Naamah (mother of Rehoboam)]] — *the Ammonitess*, named twice (14:21, 31)
 - [[Shishak]] — *came up against Jerusalem* and took the treasures (14:25–26)
 - [[Jeroboam (son of Nebat)]] — *war between Rehoboam and Jeroboam continually* (14:30)
-- [[Abijam]] — *his son reigned in his place* (14:31)
+- [[Abijam]] — *his son reigned in his place* (14:31); three years, kept *for David's sake* (15:1–8)
+- [[Asa]] — *right in Yahweh's eyes, as David his father did*; the reform and the bribe (15:8–24)
+- [[Maacah (daughter of Abishalom)]] — mother of both in the formula; removed *from being queen* (15:2, 10, 13)
+- [[Baasha]] — fortifies Ramah against Judah (15:16–22)
+- [[Ben Hadad (son of Tabrimmon)]] — *king of Syria, who lived at Damascus*, paid to break his treaty (15:18–20)
+- [[Jehoshaphat (son of Asa)]] — *reigned in his place* (15:24)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1104,3 +1135,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Egypt]] — *Shishak king of Egypt* (14:25)
 - [[Ammon]] — *Naamah the Ammonitess* (14:21, 31)
 - [[Zion]] — *buried with his fathers in David's city* (14:31)
+- [[The Brook Kidron]] — Maacah's image burned (15:13)
+- [[Ramah]] — Baasha's fort (15:17–22)
+- [[Damascus]] — Ben Hadad's seat (15:18)
+- [[Ijon]], [[Dan (city)]], [[Abel Beth Maacah]], [[Chinneroth]] — struck by Ben Hadad (15:20)
+- [[Tirzah (city)]] — Baasha withdraws there (15:21)
+- [[Geba]] and [[Mizpeh]] — built from Ramah's stones (15:22)

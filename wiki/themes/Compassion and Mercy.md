@@ -562,6 +562,13 @@ in the same noun when Joseph's *heart yearned* (Genesis 43:30). See [[Solomon's 
 stored WEB Genesis 43:14, 30; 1 Kings 8:50. Psalm 106:46; Nehemiah 1:11; Daniel 1:9 at bible-api.com, 2026-12-10.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Nevertheless for David's sake* — 1 Kings 15:4
+
+Abijam *walked in all the sins of his father*, and his heart was not whole; *nevertheless for David's sake, Yahweh his
+God gave him a lamp in Jerusalem, to set up his son after him* (15:3–4). The mercy is the line's continuance, not the
+king's acquittal, and the reason given is another man's obedience. See [[Abijam and Asa of Judah]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -722,6 +729,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *I will not at this time put you to death*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:26; *her heart yearned over her son*; she gives up the child to keep him alive.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:50; *give them compassion before those who carried them captive*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:4; *Nevertheless for David's sake, Yahweh his God gave him a lamp in Jerusalem*.
 
 ## Related themes
 

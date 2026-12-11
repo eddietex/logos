@@ -16,7 +16,7 @@ tags: [connection]
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:2–4, 9** — *surely they will turn away your heart*; *his wives turned
   away his heart*; *his heart was not perfect with Yahweh his God, as the heart of David his father was*; *his heart
   was turned away from Yahweh*
-- **1 Kings 15:3, 14** *(not yet ingested; stored WEB)* — Abijam's heart *not perfect*; *the heart of Asa was perfect
+- [[Abijam and Asa of Judah]] — **1 Kings 15:3, 14** — Abijam's heart *not perfect*; *the heart of Asa was perfect
   with Yahweh all his days*
 - **2 Kings 20:3** *(not yet ingested; WEB checked)* — Hezekiah: *I have walked before you in truth and with a perfect
   heart*
@@ -100,3 +100,14 @@ fulfils (*that his heart not turn away*, Deuteronomy 17:17) do not use *nāṭâ
 7:4, *he will turn away your son*). *Nāṭâ* is Kings' own, and it is the verb of Solomon's prayer, *that he may incline
 our hearts to him* (8:58), so the verdict is written in his words and not in the law's. Source: stored WEB Deuteronomy
 7:4; 17:17; 1 Kings 8:58; 11:2–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 15:3, 14 now ingested
+
+In [[Abijam and Asa of Judah]] the measure is applied to a father and a son in successive reigns. Abijam's verdict
+(15:3) is Solomon's (11:4) with the name changed; Asa's (15:14) is the first positive use since the charge of 8:61, and
+it is framed by *raq*, *nevertheless*, after *the high places were not taken away*. Kings keeps the verdict through the
+bribe to Damascus (15:18–19) without comment. Chronicles repeats it (2 Chronicles 15:17) and then has Hanani say
+*Yahweh's eyes run back and forth throughout the whole earth, to show himself strong in the behalf of them whose heart
+is perfect toward him. You have done foolishly in this* (16:9, WEB checked). See
+[[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 1 Kings 15:3, 14–19.

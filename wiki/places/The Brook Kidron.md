@@ -38,9 +38,20 @@ his home. When Shimei goes and returns, it is to Gath, on the other side of the 
 the Kidron, and when Solomon repeats the terms he does not name it (2:42). See [[The Death of Shimei]]. Source: stored
 WEB 2 Samuel 15:23; 16:5; 1 Kings 2:36–42. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Maacah's image burned — 1 Kings 15:13
+
+*Asa cut down her image and burned it at the brook Kidron* (15:13): the queen mother's *abominable image for an
+Asherah*. It is the first burning at the Kidron. Josiah burns there the vessels made for Baal and Asherah and *the
+Asherah from Yahweh's house*, and casts the altars' dust into it (2 Kings 23:4, 6, 12); Hezekiah's Levites carry the
+temple's uncleanness to it, and the altars of Jerusalem are thrown in (2 Chronicles 29:16; 30:14, all WEB checked). The
+wadi Shimei was forbidden to cross (2:37) becomes the place where Judah's reforms burn what they remove. In the WLC
+*qiḏrôn* stands at 2 Samuel 15:23; 1 Kings 2:37; 15:13; 2 Kings 23:4, 6, 12; 2 Chronicles 15:16; 29:16; 30:14; and
+Jeremiah 31:40. See [[Abijam and Asa of Judah]] and [[Asherah]]. Source: stored WEB 1 Kings 2:37; 15:13. Hebrew WLC, 2026-12-11.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:37; *on the day you go out and pass over the brook Kidron … you will surely die*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:23; *the king also himself passed over the brook Kidron*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:13; *Asa cut down her image and burned it at the brook Kidron*.
 
 ## Related places
 - [[Jerusalem]] — the city on its west
@@ -50,3 +61,4 @@ WEB 2 Samuel 15:23; 16:5; 1 Kings 2:36–42. Hebrew WLC (OpenScriptures morphhb)
 ## Events here
 - David and the people cross it, weeping, toward the wilderness (15:23).
 - Set by Solomon as the line Shimei may not cross on pain of death (1 Kings 2:37).
+- Asa burns the queen mother's Asherah image — 1 Kings 15:13

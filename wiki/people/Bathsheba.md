@@ -125,6 +125,8 @@ morphhb), 2026-12-09.
   Solomon will be considered criminals*; *Let my lord king David live forever!*
 - [[The Death of Adonijah]] — 1 Kings 2:13–22; *Do you come peaceably?*; *Alright. I will speak for you to the king*; a
   throne *for the king's mother*, *on his right hand*; *one small petition*.
+- [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]] — the throne at the king's right hand (1
+  Kings 2:19), the office before its name.
 
 ## Related people
 - [[David]] — who takes her, and later marries her (11:4, 27)

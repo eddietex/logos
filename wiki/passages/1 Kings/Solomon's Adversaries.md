@@ -157,7 +157,7 @@ WEB supplies *of Zobah* to say who *them* are. See [[Gathered to Him - Jephthah'
 wayyimləḵû*): the band went, settled, and *reigned*. David had *put garrisons in Syria of Damascus; and the Syrians
 became servants to David, and brought tribute* (2 Samuel 8:6). Rezon's reign in Damascus undoes that verse as Hadad's
 return undoes 8:14. Kings does not say when Rezon took the city. A later king of Damascus is *Ben Hadad, the son of
-Tabrimmon, the son of Hezion, king of Syria* (15:18, not yet ingested); whether *Hezion* is Rezon is sometimes
+Tabrimmon, the son of Hezion, king of Syria* (15:18; see [[Abijam and Asa of Judah]]); whether *Hezion* is Rezon is sometimes
 proposed (reported, not adopted).
 
 **All the days of Solomon (11:25).** *He was an adversary to Israel all the days of Solomon, besides the mischief of
@@ -299,7 +299,7 @@ a title; why 11:23 has *God* where 11:14 has *Yahweh*; whether Hezion (15:18) is
 - [[Served, Released, Pursued - The Laban Years as Proto-Exodus]]
 - [[Ahijah's Torn Garment]] (1 Kings 11:40) — Jeroboam *fled into Egypt, to Shishak king of Egypt*
 - [[The Kingdom Divided]] (1 Kings 12:2) — Jeroboam in Egypt
-- 1 Kings 15:13, 18 *(not yet ingested; stored WEB)*
+- [[Abijam and Asa of Judah]] (1 Kings 15:13, 18) — Maacah removed *from being queen*; Ben Hadad son of Hezion
 - 2 Kings 10:13; 2 Chronicles 9:29–31; Psalm 60 (title); Jeremiah 13:18; 26:21; 29:2 *(not yet ingested; WLC only, WEB
   not checked)*
 

@@ -887,6 +887,15 @@ with you, and will build you a sure house* (*bayiṯ neʾĕmān*, 1 Kings 11:38;
 with the *if* that David's house was offered after 2:4 (11:38). The covenant with David is not withdrawn: one tribe is
 kept *for David my servant's sake*, and his line's affliction is *not forever* (11:34, 39). See [[Ahijah's Torn Garment]] and [[A Sure House - The Faithful Priest and the House of David]]. Source: stored WEB 1 Samuel 2:35; 2 Samuel 7:16; 1 Kings 2:4; 11:34–39.
 
+### *Break your treaty with Baasha* — 1 Kings 15:19
+
+*There is a treaty* (*bərîṯ*) *between me and you, between my father and your father … Go, break your treaty with
+Baasha king of Israel* (15:19). *Pārar bərîṯ* is the Bible's phrase for breaking Yahweh's covenant (Genesis 17:14;
+Leviticus 26:15; Deuteronomy 31:16, 20); here a king of David's line asks a foreign king to do it to another king, and
+pays him from Yahweh's house. Between named kings the phrase stands elsewhere only in the parallel and Ezekiel 17:15–18
+(WLC). Chronicles sets beside it Asa's earlier covenant *to seek Yahweh* (2 Chronicles 15:12, WEB checked). See
+[[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1220,6 +1229,7 @@ kept *for David my servant's sake*, and his line's affliction is *not forever* (
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:11–13; *you have not kept my covenant*; *for David my servant's
   sake*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:38; *if you will listen … I will build you a sure house, as I built for David*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:19; *There is a treaty between me and you … break your treaty with Baasha*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

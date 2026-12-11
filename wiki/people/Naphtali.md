@@ -212,6 +212,7 @@ recorded, not resolved. See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]
 - Numbers 2 — In Dan's camp on the north. [[The Camp Around the Tent]]
 - Numbers 7:78–83 — Naphtali gives twelfth at the altar's dedication, through Ahira. [[The Offerings of the Twelve Princes]]
 - Numbers 10:27 — Naphtali marches in Dan's camp, last named. [[The March from Sinai]]
+- 1 Kings 15:20 — *all the land of Naphtali* struck by Ben Hadad's captains, at Asa's request. [[Abijam and Asa of Judah]]
 
 ## Appears in
 
@@ -284,6 +285,7 @@ recorded, not resolved. See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]
 - [[The Song of Deborah]] — Judges 5:18; *on the high places of the field*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:15; a provisioning district under one of the twelve officers.
 - [[Hiram's Bronze Work]] — 1 Kings 7:14; the tribe of the bronze worker's mother.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:20; *all Chinneroth, with all the land of Naphtali*.
 
 ## Related people
 

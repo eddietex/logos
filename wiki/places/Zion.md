@@ -119,6 +119,12 @@ Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb
 David's words of 2:10 with *his father* added. Chronicles has *they buried him* (2 Chronicles 9:31, WEB checked). See
 [[The Death of Solomon]]. Source: stored WEB 1 Kings 2:10; 11:43. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Abijam and Asa buried — 1 Kings 15:8, 24
+
+*Abijam slept with his fathers, and they buried him in David's city* (15:8); *Asa slept with his fathers, and was buried
+with his fathers in his father David's city* (15:24). Chronicles adds that Asa had *dug out* his own tomb there (2
+Chronicles 16:14, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:8, 24.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -137,6 +143,7 @@ David's words of 2:10 with *his father* added. Chronicles has *they buried him* 
 - [[Ahijah's Torn Garment]] — 1 Kings 11:27; *repaired the breach of his father David's city*.
 - [[The Death of Solomon]] — 1 Kings 11:43; *buried in his father David's city*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:31; *buried with his fathers in David's city*.
+- [[Abijam and Asa of Judah]] — 1 Kings 15:8, 24; both kings buried in David's city.
 
 ## Related places
 
@@ -160,3 +167,4 @@ David's words of 2:10 with *his father* added. Chronicles has *they buried him* 
 - Pharaoh's daughter comes up out of David's city to her own house — 1 Kings 9:24, [[Solomon's Cities, Forced Labor, and Fleet]].
 - Solomon buried in *his father David's city* — 1 Kings 11:43, [[The Death of Solomon]].
 - Rehoboam buried *with his fathers in David's city* — 1 Kings 14:31, [[Rehoboam's Reign in Judah]].
+- Abijam and Asa buried in David's city — 1 Kings 15:8, 24

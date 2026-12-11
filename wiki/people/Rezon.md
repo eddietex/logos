@@ -25,7 +25,7 @@ Egypt's and Moab's dread of Israel (Exodus 1:12; Numbers 22:3).
 **Flagged.** *All the days of Solomon* sits against *there is no enemy* (5:4) and against *They brought tribute and
 served Solomon all the days of his life* (4:21); and the subject of *reigned over Syria* may be read as Hadad, with
 the Greek reported to read *Edom* (recalled, not checked). The wiki reads Rezon, as the Hebrew most naturally runs.
-Whether he is the *Hezion* who heads the line of Ben Hadad of Damascus (15:18, not yet ingested) is sometimes proposed
+Whether he is the *Hezion* who heads the line of Ben Hadad of Damascus (15:18; see [[Ben Hadad (son of Tabrimmon)]] and [[Abijam and Asa of Judah]]) is sometimes proposed
 (reported, not adopted). See [[Solomon's Adversaries]], [[No Adversary - 1 Kings 5.4 and 11.14-25]], and
 [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]. Source: stored WEB Exodus 1:12; Numbers 22:3; 1
 Samuel 22:2; 2 Samuel 5:16; 8:3–6; 1 Kings 4:21; 5:4; 11:23–25; 15:18. Hebrew WLC (OpenScriptures morphhb),
@@ -44,6 +44,7 @@ Samuel 22:2; 2 Samuel 5:16; 8:3–6; 1 Kings 4:21; 5:4; 11:23–25; 15:18. Hebre
 - [[Solomon's Adversaries]] — 1 Kings 11:23–25; *God raised up an adversary to him, Rezon the son of Eliada*.
 - [[No Adversary - 1 Kings 5.4 and 11.14-25]]
 - [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]
+- [[Abijam and Asa of Judah]] — 1 Kings 15:18; perhaps *Hezion*, grandfather of Ben Hadad (proposed, not stated).
 
 ## Related people
 
@@ -51,6 +52,8 @@ Samuel 22:2; 2 Samuel 5:16; 8:3–6; 1 Kings 4:21; 5:4; 11:23–25; 15:18. Hebre
 - [[Solomon]] — the king he opposed all his days (11:23, 25)
 - [[David]] — who *killed them of Zobah* (11:24), and whose Adullam band his own repeats (1 Samuel 22:2)
 - [[Hadad the Edomite]] — the other adversary (11:14, 25)
+- [[Ben Hadad (son of Tabrimmon)]] — king in Damascus two generations on; whether Rezon is his grandfather *Hezion* is
+  proposed, not stated (15:18)
 
 ## Themes associated
 
