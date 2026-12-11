@@ -309,7 +309,8 @@ read against, the same reading recorded for the horses at 4:26 on
 - [[The Queen of Sheba]] (1 Kings 10:10–11) — the same hundred and twenty talents; *the fleet of Hiram*
 - [[Solomon's Gold and Horses]] (1 Kings 10:14, 22, 26) — the yearly gold; the fleet of Tarshish; the chariot cities
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:1) — Pharaoh's daughter named with the foreign women
-- 1 Kings 11:27–28; 12:4, 18; 20:32; 22:48–49 *(not yet ingested; stored WEB)*
+- [[Ahijah's Torn Garment]] (1 Kings 11:27–28) — *Solomon built Millo*; Jeroboam over *all the labor of the house of Joseph*
+- 1 Kings 12:4, 18; 20:32; 22:48–49 *(not yet ingested; stored WEB)*
 - 2 Kings 14:22; 15:29; 16:6; 2 Chronicles 2:17–18; 8:1–18; 9:10, 21; 20:35–37; 26:2; Isaiah 9:1; 33:21; Ezekiel
   47:19; Amos 1:9; Micah 1:14 *(not yet ingested; WEB checked)*
 

@@ -47,9 +47,18 @@ next is the one that matters to the story: *This was the reason why he lifted up
 Millo, and repaired the breach of his father David's city* (11:27). Chronicles' parallel names neither Millo verse.
 See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:15, 24; 11:27.
 
+### *Repaired the breach* — 1 Kings 11:27
+
+The third Millo verse in three chapters is the one that dates a revolt: *This was the reason why he lifted up his hand
+against the king: Solomon built Millo, and repaired the breach of his father David's city* (11:27). *Repaired* is
+*sāḡar*, *closed*; *sāḡar* with *pereṣ*, *breach*, stands together in the WLC only here. The text gives the building as
+the occasion of Jeroboam's revolt, not its cause, and does not say what the revolt was. See [[Ahijah's Torn Garment]].
+Source: stored WEB 1 Kings 11:27. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:9; *David built around from Millo and inward*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15, 24; built by the levy; *Then he built Millo*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:27; *Solomon built Millo, and repaired the breach of his father David's city*.
 
 ## Related places
 - [[Zion]] — *the stronghold of Zion*, *David's city*, which David builds around from the Millo (5:7, 9)
@@ -59,5 +68,6 @@ See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:
 ## Events here
 - David builds *from Millo and inward* after taking the stronghold — 2 Samuel 5:9.
 - Built by Solomon's levy, and again after Pharaoh's daughter moves — 1 Kings 9:15, 24, [[Solomon's Cities, Forced Labor, and Fleet]].
-- Named in Jeroboam's revolt (1 Kings 11:27), the scene of Joash's murder (2 Kings 12:20), and strengthened by Hezekiah
-  (2 Chronicles 32:5) — not yet ingested.
+- The scene of Joash's murder (2 Kings 12:20), and strengthened by Hezekiah (2 Chronicles 32:5) — not yet ingested.
+- Solomon builds Millo and closes the breach of David's city, the occasion of Jeroboam's revolt — 1 Kings 11:27,
+  [[Ahijah's Torn Garment]]

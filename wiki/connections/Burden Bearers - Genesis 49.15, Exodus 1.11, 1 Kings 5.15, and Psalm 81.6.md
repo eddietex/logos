@@ -15,8 +15,9 @@ tags: [connection]
   burdens*; *chief officers … who ruled over the people*. Stored WEB; *mas*, *nōśēʾ sabbāl* (WLC 5:27–30).
 - [[Solomon's Cities, Forced Labor, and Fleet]] — **1 Kings 9:15–23** — *the levy which king Solomon raised*; *storage cities*; *of the children of
   Israel Solomon made no bondservants*. Stored WEB.
-- **1 Kings 11:28; 12:4, 18** *(not yet ingested; stored WEB)* — Jeroboam *in charge of all the labor* (*sēḇel*) *of the
-  house of Joseph*; *Your father made our yoke difficult*; Adoram stoned.
+- [[Ahijah's Torn Garment]] — **1 Kings 11:28** — Jeroboam *in charge of all the labor* (*sēḇel*) *of the house of Joseph*. Stored
+  WEB.
+- **1 Kings 12:4, 18** *(not yet ingested; stored WEB)* — *Your father made our yoke difficult*; Adoram stoned.
 - **Psalm 81:6** *(not yet ingested; WEB checked)* — *I removed his shoulder from the burden* (*sēḇel*). WLC 81:7.
 
 ## Analysis
@@ -82,3 +83,12 @@ on the peoples of the land (9:21). Then 9:22 denies Israel the status in a sente
 children of Israel Solomon made no bondservants* (*ʿāḇeḏ*)*; but they were the men of war, his servants* (*ʿăḇāḏāyw*).
 The flag above is unchanged; 9:22's two senses of *ʿeḇeḏ* are added to it. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus 1:11;
 Genesis 49:15; 1 Kings 9:15–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 11:28 now ingested
+
+In [[Ahijah's Torn Garment]] *sēḇel* appears for the only time in the historical books: Solomon puts the *industrious*
+young Ephraimite *in charge of all the labor of the house of Joseph*. In the WLC *sēḇel* stands only here, Nehemiah 4:17
+(WLC 4:11), and Psalm 81:6 (WLC 81:7). The man set over the north's burden is the man the north will make king after it
+complains of the yoke (12:4, 20; not yet ingested). Whether *sēḇel* here is the levy of 5:13 or other work, the text does
+not say; the flag on 9:22 above stands. Source: stored WEB 1 Kings 5:13; 9:22; 11:28; 12:4, 20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.

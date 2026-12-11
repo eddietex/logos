@@ -21,8 +21,8 @@ tags: [connection]
   same root *ʾāman*, here placed in a lie). *(stored WEB)*
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:16 — Nathan: *Your house and your kingdom will be made sure forever before you. Your
   throne will be established forever.* (stored WEB)
-- 1 Kings 11:38 — Ahijah to Jeroboam: *… that I will be with you, and will build you a sure house, as I
-  built for David, and will give Israel to you.* *(WEB checked at bible-api.com; not yet ingested)*
+- [[Ahijah's Torn Garment]] — 1 Kings 11:38 — Ahijah to Jeroboam: *… that I will be with you, and will build you a sure house,
+  as I built for David, and will give Israel to you.* *(stored WEB)*
 
 ## Analysis
 
@@ -75,3 +75,14 @@ later, records that *the king put Zadok the priest in the place of Abiathar* (2:
 Chronicles has the assembly anoint *Zadok to be priest* at Solomon's second making king (1 Chronicles 29:22, WEB checked),
 and 1 Kings 4:4 still lists *Zadok and Abiathar* as priests ([[Solomon's Officials and Provisions]]). Source: stored WEB 1 Samuel
 2:35; 1 Kings 2:27, 35; 4:4. WEB 1 Chronicles 29:22 checked at bible-api.com (`translation=web`), 2026-12-10.
+
+### 1 Kings 11:38 now ingested
+
+In [[Ahijah's Torn Garment]] the clause is word for word the priest's: *ûḇānîṯî ləḵā bayiṯ neʾĕmān* (1 Kings 11:38)
+against *ûḇānîṯî lô bayiṯ neʾĕmān* (1 Samuel 2:35). In the WLC *bayiṯ* and *neʾĕmān* share a verse also at 1 Samuel
+22:14; 25:28; 2 Samuel 7:16 and its Chronicles parallel, and elsewhere in other senses; only 1 Samuel 2:35 and 1 Kings
+11:38 have *I will build … a sure house*. The promise was made in 1 Samuel to a priest whose line replaced Eli's (fulfilled
+in Zadok, 1 Kings 2:35), and in 1 Kings to a king whose line is to rule beside David's; the prophet who makes it is from
+Shiloh, Eli's sanctuary. Jeroboam's offer is conditional, *if you will listen to all that I command you* (11:38). Source:
+stored WEB 1 Samuel 2:35; 22:14; 25:28; 2 Samuel 7:16; 1 Kings 2:35; 11:29, 38. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-11.

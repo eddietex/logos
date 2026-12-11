@@ -485,6 +485,13 @@ David (8:16) and the choice of the city outlast the failure of David's son. See 
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB Deuteronomy 12:5; 1 Kings 8:16,
 44, 48; 11:13. Hebrew WLC, 2026-12-11.
 
+### *Whom I chose* and *which I have chosen* — 1 Kings 11:32–37
+
+Ahijah's oracle keeps two elections standing through the tearing: *David my servant … whom I chose* (11:34) and
+*Jerusalem, the city which I have chosen out of all the tribes of Israel* (11:32), *for myself to put my name there*
+(11:36). Beside them a third is made: *I will take you, and you shall reign* (11:37), to Jeroboam, with an *if* (11:38).
+See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:32–38.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -674,6 +681,7 @@ David (8:16) and the choice of the city outlast the failure of David's son. See 
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:51–53; *your people, and your inheritance*; *you separated them from
   among all the peoples*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:13; *for Jerusalem's sake which I have chosen*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:32–37; *David … whom I chose*; *the city which I have chosen*; *I will take you*.
 
 ## Related themes
 

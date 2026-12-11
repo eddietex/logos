@@ -163,7 +163,7 @@ the sentence is Samuel's to Saul almost word for word: *Yahweh has torn the king
 given it to a neighbor of yours who is better than you* (1 Samuel 15:28; *qāraʿ … mēʿāleyḵā … ûnəṯānāh lərēʿăḵā*),
 against *qārōaʿ ʾeqraʿ ʾeṯ-hammamlāḵâ mēʿāleyḵā ûnəṯattîhā ləʿaḇdeḵā*. Saul's kingdom went to *a neighbor*, and Samuel
 said whom at Endor, *even to David* (1 Samuel 28:17); Solomon's goes to *your servant*, and 11:26 will name him:
-*Jeroboam the son of Nebat … a servant of Solomon* (not yet ingested). In the WLC *qāraʿ* with *the kingdom* stands
+*Jeroboam the son of Nebat … a servant of Solomon* (see [[Ahijah's Torn Garment]]). In the WLC *qāraʿ* with *the kingdom* stands
 only in 1 Samuel 15:28; 28:17; and 1 Kings 11:11, 13, 31; 14:8. At 11:30–31 the prophet Ahijah will tear his new
 garment into twelve pieces to act the word out. See
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]] and
@@ -320,7 +320,8 @@ Solomon 6:8.
 - [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
 - [[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]]
 - [[Solomon's Adversaries]] (1 Kings 11:14–25) — the adversaries raised up after the sentence
-- 1 Kings 11:26, 29–36, 43; 12:21; 14:8, 21–22, 31; 15:3–4, 14, 23, 26; 21:29 *(not yet ingested; stored WEB)*
+- [[Ahijah's Torn Garment]] (1 Kings 11:26–40) — *a servant of Solomon*; the garment torn in twelve; *one tribe*
+- 1 Kings 11:43; 12:21; 14:8, 21–22, 31; 15:3–4, 14, 23, 26; 21:29 *(not yet ingested; stored WEB)*
 - 2 Kings 8:19; 17:18; 19:34; 20:6; 23:10–14; Ezra 10:2–3, 10–11; Nehemiah 13:23–27; Psalm 71:9; Isaiah 37:35;
   Jeremiah 32:35; 48:7, 13; Zechariah 14:4 *(not yet ingested; WEB checked)*
 

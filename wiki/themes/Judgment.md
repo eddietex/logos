@@ -1397,6 +1397,13 @@ for Rezon (11:23). The tearing itself is deferred to the son; what Solomon's day
 of Solomon* (11:25). See [[Solomon's Adversaries]] and [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB
 1 Kings 11:11–25.
 
+### *Because that they have forsaken me* — 1 Kings 11:33, 39
+
+Ahijah's oracle states the cause of the tearing: *they have forsaken me, and have worshiped* Ashtoreth, Chemosh, and
+Milcom, and *have not walked in my ways* (11:33) — a plural that the passage page flags, since 11:1–10 charged Solomon.
+The judgment has two limits, both for David: one tribe kept (11:32, 36), and the affliction of David's line *not
+forever* (11:39). See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:1–13, 31–39.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1866,6 +1873,8 @@ of Solomon* (11:25). See [[Solomon's Adversaries]] and [[No Adversary - 1 Kings 
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:9–13; *Yahweh was angry with Solomon*; the kingdom torn, deferred,
   and kept in part.
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23, 25; adversaries raised after the sentence.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:31–39; *because that they have forsaken me*; *I will afflict the offspring of David for this, but
+  not forever*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

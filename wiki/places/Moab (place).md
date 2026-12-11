@@ -445,6 +445,7 @@ abomination of Moab, on the mountain that is before Jerusalem* (11:7), which sto
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:2, 6, 21; *the Moabite lady who came back with Naomi out of the country of Moab*.
 - [[Boaz Redeems at the Gate]] — Ruth 4:3, 5, 10; *Naomi, who has come back out of the country of Moab*; *Ruth the Moabitess*.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:9; *the king of Moab*, among the oppressors.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Chemosh the god of Moab*.
 
 ## Related places
 

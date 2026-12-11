@@ -266,6 +266,14 @@ Ephraim's standard follows the Kohathites, with Elishama son of Ammihud over its
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### *An Ephraimite of Zeredah* — 1 Kings 11:26–28
+
+Jeroboam the son of Nebat is *ʾep̄rāṯî*, *an Ephraimite* (11:26) — the word also used of Bethlehem's Ephrathites (Ruth
+1:2; 1 Samuel 17:12) — and Solomon sets him *in charge of all the labor of the house of Joseph* (11:28), Ephraim and
+Manasseh together. The man to whom Ahijah gives ten tribes is of the tribe that will lead them. See
+[[Ahijah's Torn Garment]] and [[Jeroboam (son of Nebat)]]. Source: stored WEB Ruth 1:2; 1 Samuel 17:12; 1 Kings
+11:26–28. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Born to [[Asenath]] in the seven years of plenty, before the famine — Genesis 41:50,
@@ -335,6 +343,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The March from Sinai]] — Numbers 10:22; leads the third camp, under Elishama.
 - [[The Twelve Spies]] — Numbers 13:8; Hoshea is its man, listed apart from Manasseh
 - [[The Song of Deborah]] — Judges 5:14; the first tribe named among those who came.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:26, 28; *an Ephraimite of Zeredah*; *the house of Joseph*.
 
 ## Related people
 
@@ -344,6 +353,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[Jacob]] — his grandfather, who adopts him, names him first, and gives him the right hand
 - [[Potiphera]] — his maternal grandfather
 - [[Isaac]], [[Jacob]], [[Perez]] — the book's other younger sons who take precedence
+- [[Jeroboam (son of Nebat)]] — *an Ephraimite of Zeredah* (1 Kings 11:26)
 
 ## Themes associated
 

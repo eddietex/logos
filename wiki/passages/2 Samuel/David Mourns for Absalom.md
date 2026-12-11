@@ -332,6 +332,7 @@ answers him with no word at all. Joab's name is not spoken by David in this sect
   Israel's strife; *stolen you away*
 - [[David's Mighty Men]] (2 Samuel 23:10, 12) — *a great victory*
 - 1 Kings 1:42; 17:19–23; 2 Kings 4:26; 9:17–22; 2 Chronicles 30:22; Isaiah 40:2; 52:7–8; Hosea 2:14 *(WEB checked)*
+- [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 
 ## Notes
 

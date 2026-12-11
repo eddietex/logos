@@ -749,6 +749,12 @@ fully after* him (11:6). Josiah will defile the same high places by Solomon's na
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB Deuteronomy 6:14; 1 Kings
 9:6; 11:4–10. WEB 2 Kings 23:13 checked at bible-api.com, 2026-12-11.
 
+### *Ashtoreth … Chemosh … Milcom* — 1 Kings 11:33
+
+The cause given in Ahijah's oracle is the worship of the three gods of 11:5–7, now each *ʾĕlōhê*, *the god of*, rather
+than *the abomination*: *Ashtoreth the goddess of the Sidonians, Chemosh the god of Moab, and Milcom the god of the
+children of Ammon* (11:33). The verbs are plural, *they have forsaken me, and have worshiped*. See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:5–7, 33.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -912,6 +918,7 @@ fully after* him (11:6). Josiah will defile the same high places by Solomon's na
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:6–9; *go and serve other gods*; *laid hold of other gods*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4–10; *after other gods*; Ashtoreth, Milcom, Chemosh, and Molech;
   high places before Jerusalem.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33; *have worshiped Ashtoreth … Chemosh … and Milcom*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

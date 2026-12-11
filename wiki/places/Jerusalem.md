@@ -303,6 +303,17 @@ city which I have chosen, even Jerusalem* (2 Kings 23:27). See [[Solomon's Wives
 32, 36; 14:21. WEB 2 Kings 21:7; 23:27 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *To put my name there* — 1 Kings 11:29–36
+
+Jeroboam is met *when Jeroboam went out of Jerusalem* (11:29), and the oracle given to him outside it twice names the
+city as the reason David's house keeps anything: one tribe *for Jerusalem's sake, the city which I have chosen out of
+all the tribes of Israel* (11:32), *that David my servant may have a lamp always before me in Jerusalem, the city which
+I have chosen for myself to put my name there* (11:36). The second is Deuteronomy's *the place which Yahweh your God
+shall choose out of all your tribes, to put his name there* (Deuteronomy 12:5) with the city named. The kingdom is torn,
+and the choice of the city is not. See [[Ahijah's Torn Garment]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB Deuteronomy 12:5; 1 Kings 11:29,
+32, 36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -372,6 +383,7 @@ city which I have chosen, even Jerusalem* (2 Kings 23:27). See [[Solomon's Wives
   stones in Jerusalem*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7, 13; *the mountain that is before Jerusalem*; *for Jerusalem's
   sake which I have chosen*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:29, 32, 36; *the city which I have chosen for myself to put my name there*.
 
 ## Related places
 
@@ -426,3 +438,5 @@ city which I have chosen, even Jerusalem* (2 Kings 23:27). See [[Solomon's Wives
   [[Solomon's Gold and Horses]]
 - High places for Chemosh and Molech built *on the mountain that is before Jerusalem*; the city named as a reason for
   the one tribe — 1 Kings 11:7, 13, [[Solomon's Wives Turn His Heart]]
+- Jeroboam goes out of Jerusalem and is met by Ahijah; the city named as chosen, and David's lamp kept in it — 1
+  Kings 11:29–36, [[Ahijah's Torn Garment]]

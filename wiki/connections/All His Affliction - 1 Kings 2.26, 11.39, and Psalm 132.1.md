@@ -10,7 +10,7 @@ tags: [connection]
 - [[Abiathar Banished and Joab Killed]] — **1 Kings 2:26** — Solomon to Abiathar: *I will not at this time put you to
   death, because you bore the Lord Yahweh's ark before David my father, and because you were afflicted in all in which
   my father was afflicted* (*hiṯʿannîṯā bəḵōl ʾăšer-hiṯʿannâ ʾāḇî*). Stored WEB.
-- **1 Kings 11:39** *(not yet ingested; stored WEB)* — Ahijah to Jeroboam: *I will afflict the offspring of David for
+- [[Ahijah's Torn Garment]] — **1 Kings 11:39** — Ahijah to Jeroboam: *I will afflict the offspring of David for
   this, but not forever.*
 - **Psalm 132:1, 8** *(not yet ingested; WEB checked)* — *Yahweh, remember David and all his affliction* (*ʾēṯ
   kol-ʿunnôṯô*) …; *Arise, Yahweh, into your resting place; you, and the ark of your strength.*
@@ -49,3 +49,12 @@ that either text depends on the other. See [[Abiathar]], [[David]], [[Suffering]
 Sources: stored WEB 2 Samuel 13:32; 15:24–29; 1 Kings 2:26; 11:39. Psalm 107:17; 132:1–8, 11; Genesis 16:9 (stored);
 Ezra 8:21; Daniel 10:12 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, checked 2026-12-10 (lemma 6031 in the same verse as *David*; lemma 6031 in the hithpael).
+
+### 1 Kings 11:39 now ingested
+
+In [[Ahijah's Torn Garment]] the limit *ʾaḵ lōʾ ḵol-hayyāmîm*, *not all the days*, answers the *lamp always*,
+*kol-hayyāmîm*, of 11:36 three verses earlier. *ʿĀnâ* with *zeraʿ* (*offspring*) shares a verse in the WLC only at 1
+Kings 11:39, Genesis 15:13 (Abram's offspring afflicted four hundred years), and 2 Kings 17:20 (the offspring of Israel
+afflicted, not yet ingested). Psalm 132 has a lamp as well as an affliction: at 132:17 the WLC has *nēr*, a lamp, for *my
+anointed* (WEB not checked). Source: stored WEB
+Genesis 15:13; 1 Kings 11:36, 39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

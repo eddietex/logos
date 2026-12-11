@@ -16,8 +16,8 @@ tags: [connection]
   quench the lamp of Israel* (*wəlōʾ ṯəḵabbeh ʾeṯ-nēr yiśrāʾēl*). Stored WEB.
 - [[David's Song of Deliverance]] — **2 Samuel 22:29** *(now ingested; stored WEB)* — *For you are my lamp* (*nêrî*), *Yahweh. Yahweh will light up
   my darkness.*
-- **1 Kings 11:36** *(not yet ingested; WEB checked)* — *that David my servant may have a lamp always before me in
-  Jerusalem*; also 15:4 and 2 Kings 8:19 (WLC).
+- [[Ahijah's Torn Garment]] — **1 Kings 11:36** — *that David my servant may have a lamp always before me in Jerusalem*; also 15:4
+  and 2 Kings 8:19 (WLC). Stored WEB.
 
 ## Analysis
 
@@ -56,3 +56,12 @@ Sources: stored WEB 1 Samuel 3:3; 2 Samuel 14:7; 21:17; 22:29. 1 Kings 11:36 che
 (`translation=web`), 2026-12-09; 1 Kings 15:4 and 2 Kings 8:19 from the WLC only. Hebrew WLC (OpenScriptures morphhb),
 files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`,
 `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`; occurrence claims cover those files only.
+
+### 1 Kings 11:36 now ingested
+
+In [[Ahijah's Torn Garment]] the lamp is the reason one tribe is kept: *To his son will I give one tribe, that David my
+servant may have a lamp always before me in Jerusalem*. The WLC writes *nîr*; with David's name, lemma 5216 stands at 2
+Samuel 21:17; 1 Kings 11:36; 15:4; 2 Kings 8:19; 2 Chronicles 21:7; and Psalm 132:17. The men of 2 Samuel 21:17 would not
+let David *quench the lamp of Israel*; here the lamp is his line, kept *always* (*kol-hayyāmîm*), and the same oracle limits
+the affliction of his line to *not all the days* (11:39). No verb of quenching appears. Source: stored WEB 2 Samuel 21:17; 1
+Kings 11:36, 39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

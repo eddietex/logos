@@ -361,6 +361,13 @@ hardship. Psalm 132 opens with the same root, *Yahweh, remember David and all hi
 [[Abiathar Banished and Joab Killed]] and [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored
 WEB 1 Samuel 22:23; 1 Kings 2:26. Hebrew WLC, 2026-12-10.
 
+### *I will afflict the offspring of David … but not forever* — 1 Kings 11:39
+
+The oracle ends on affliction with a limit: *wəʾaʿanneh ʾeṯ-zeraʿ dāwiḏ … ʾaḵ lōʾ ḵol-hayyāmîm* (11:39). *ʿĀnâ* with
+*zeraʿ* stands in the WLC also in the word to Abram, *They will afflict them four hundred years* (Genesis 15:13), and of
+the north's end (2 Kings 17:20, not yet ingested). *Not all the days* answers the lamp that is for *all the days*
+(11:36). See [[Ahijah's Torn Garment]] and [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored WEB Genesis 15:13; 1 Kings 11:36, 39. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14–15; Saul *troubled* by an evil spirit from Yahweh.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:20–21; *I went out full, and Yahweh has brought me home again empty*.
@@ -613,6 +620,7 @@ WEB 1 Samuel 22:23; 1 Kings 2:26. Hebrew WLC, 2026-12-10.
 - [[Passover, Weeks, and Booths]] — Deuteronomy 16:1–17; *"the bread of affliction"* (3).
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:6–7; *"our affliction, our toil, and our oppression"* seen by Yahweh.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *you were afflicted in all in which my father was afflicted*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:39; *I will afflict the offspring of David for this, but not forever*.
 
 ## Related themes
 

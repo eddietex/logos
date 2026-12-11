@@ -857,6 +857,13 @@ who were over Solomon's work, who ruled over the people who labored in the work*
 the house* (9:25). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 5:16; 9:15–25. WEB 2 Chronicles 2:18; 8:10 checked at
 bible-api.com, 2026-12-11.
 
+### *The young man … was industrious* — 1 Kings 11:28
+
+*Solomon saw the young man that he was industrious* — *ʿōśēh məlāʾḵâ*, *a doer of work* — *and he put him in charge of
+all the labor of the house of Joseph* (11:28). *Sēḇel*, *labor*, is carried burden, the word Psalm 81:6 uses of Egypt
+(WLC 81:7). The man who rises by work over a burdened people will be the one the north makes king when it complains of
+the yoke (12:4, 20; not yet ingested). See [[Ahijah's Torn Garment]] and [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 11:28; 12:4, 20.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1148,6 +1155,7 @@ bible-api.com, 2026-12-11.
 - [[Hiram's Bronze Work]] — 1 Kings 7:14, 40, 51; *to work all works in brass*; *So Hiram finished doing all the
   work*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–25; the levy's works; *the chief officers who were over Solomon's work*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:28; *industrious*; *in charge of all the labor of the house of Joseph*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

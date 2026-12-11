@@ -62,6 +62,7 @@ stored WEB 1 Kings 5:6; 11:1, 5.
 - [[Israel's Repentance Under Ammon]] — Judges 10:6, 12; their gods served; listed as former oppressors.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6; *nobody among us who knows how to cut timber like the Sidonians*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 5; Sidonian wives; *Ashtoreth the goddess of the Sidonians*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Ashtoreth the goddess of the Sidonians*.
 
 ## Related people
 

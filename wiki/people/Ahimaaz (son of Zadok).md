@@ -69,6 +69,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
   water*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:27, 36; *Ahimaaz your son*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:15; *Ahimaaz, in Naphtali*; not identified with him.
+- [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 
 ## Related people
 - [[Zadok (son of Ahitub)]] — his father (15:27)

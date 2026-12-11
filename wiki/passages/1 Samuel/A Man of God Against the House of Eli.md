@@ -240,6 +240,7 @@ through Abigail's and Nathan's words to David and Ahijah's to Jeroboam.
   [[A Sure House - The Faithful Priest and the House of David]]
 - 1 Samuel 2:10 — *his anointed* — [[His King and His Anointed - Hannah's Song and David's]]
 - Deuteronomy 33:1; Judges 13:6; 1 Kings 13:1 — *man of God*
+- [[Ahijah's Torn Garment]] (1 Kings 11:38) — *will build you a sure house, as I built for David*, the clause of 2:35 offered to Jeroboam
 
 ## Notes
 

@@ -67,6 +67,7 @@ Source: stored WEB Genesis 25:15; 30:25; 36:35; 1 Kings 3:7; 5:4; 11:14–25. He
 - [[Hadad (son of Bedad)]] — an earlier king of Edom with the same name, *who struck Midian* (Genesis 36:35)
 - [[Moses]] — whose childhood at Pharaoh's court and *let … go* his story runs against
 - [[Jacob]] — whose *Send me away … to my country* (Genesis 30:25) he repeats
+- [[Jeroboam (son of Nebat)]] — the next to flee *into Egypt*, from Solomon himself (1 Kings 11:40)
 
 ## Themes associated
 

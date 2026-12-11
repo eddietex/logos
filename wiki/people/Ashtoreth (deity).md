@@ -60,6 +60,14 @@ had built for Ashtoreth the abomination of the Sidonians* (2 Kings 23:13, WEB ch
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:5, 7, 33. WEB 2
 Kings 23:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Ashtoreth the goddess of the Sidonians* — 1 Kings 11:33
+
+Ahijah's oracle names her first of the three gods *they have worshiped* (11:33), in the words of 11:5. The Hebrew is
+*ʿaštōreṯ ʾĕlōhê ṣiḏōnîn*: *ʾĕlōhê*, the common plural *gods of*, with no feminine form; the WEB supplies *goddess*.
+See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:5, 33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+- Named first in Ahijah's charge, *they have worshiped Ashtoreth the goddess of the Sidonians* — 1 Kings 11:33,
+  [[Ahijah's Torn Garment]]
+
 ## Timeline / key events
 
 - **Judges 2:13** — Israel serves *Baal and the Ashtaroth*.
@@ -74,6 +82,7 @@ Kings 23:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures mor
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10; *the Baals and the Ashtaroth* in Israel's remembered confession.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10; Saul's armor put in her house.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:5; *Ashtoreth the goddess of the Sidonians*, the first singular.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33; *they have … worshiped Ashtoreth the goddess of the Sidonians*.
 
 ## Related people
 - [[Baal (deity)]] — named with her.

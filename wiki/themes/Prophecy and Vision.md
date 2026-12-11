@@ -431,6 +431,13 @@ God's coming to Abimelech (Genesis 20:3). The dream needs no interpreter. *Solom
 [[Awoke, and Behold, a Dream - Pharaoh in Genesis 40-41 and Solomon in 1 Kings 3]]. Source: stored WEB Genesis 20:3;
 41:7; 1 Kings 3:5, 15. Hebrew WLC, 2026-12-10.
 
+### A prophet on the road — 1 Kings 11:29–39
+
+After Nathan, the next prophet in Kings is *Ahijah the Shilonite*, who *found* Jeroboam *on the way* and speaks in the
+messenger formula, *for Yahweh, the God of Israel, says* (11:29, 31). He brings the sentence already spoken to Solomon
+(11:11–13) to the man it names, with a sign and a condition. The word will be cited as fulfilled at Shechem and at the
+end of Jeroboam's house (12:15; 15:29, not yet ingested). See [[Ahijah the Shilonite]] and [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:11–13, 29–39; 12:15; 15:29.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -698,6 +705,8 @@ God's coming to Abimelech (Genesis 20:3). The dream needs no interpreter. *Solom
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; *that he might fulfill Yahweh's word … concerning the house of
   Eli*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:5, 15; *Yahweh appeared to Solomon in a dream by night*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:29–39; *the prophet Ahijah the Shilonite found him on the way*; *Yahweh, the God of Israel,
+  says*.
 
 ## Related themes
 

@@ -122,6 +122,7 @@ Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *brought her into David's city*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1; *David's city, which is Zion*, from which the ark is brought up.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:24; *David's city*, from which Pharaoh's daughter comes up.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:27; *repaired the breach of his father David's city*.
 
 ## Related places
 

@@ -229,6 +229,8 @@ Michal come to him.
 - 2 Samuel 16:21–22 and 21:8–14 *(not yet ingested)* — Absalom and his father's concubines; Rizpah on the rock
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:24; *let him not see my face*, with no condition; see
   [[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]]
+- [[Ahijah's Torn Garment]] (1 Kings 11:37) — *you shall reign according to all that your soul desires*, to Jeroboam
+- [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]
 
 ## Notes
 

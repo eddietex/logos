@@ -333,7 +333,7 @@ the king weary, and refreshed, in a place the narrator does not name.
   Shimei's plea and Mephibosheth's; *his bloody house*
 - [[David's Charge to Solomon]] (1 Kings 2:8–9) — David's charge
 - [[The Death of Shimei]] (1 Kings 2:36–46) — Solomon's sentence; *Yahweh will return your wickedness on your own head*
-- 1 Kings 11:35 *(not yet ingested; WEB checked)* — the kingdom given
+- [[Ahijah's Torn Garment]] (1 Kings 11:35) — the kingdom given
 - 1 Chronicles 12:40; 22:8; 28:3 *(WEB checked)* — raisins at Hebron; *a man of war, and have shed blood*
 - Psalm 5:6; 7 (heading, WLC); 109:28 *(WEB checked)* — *the bloodthirsty … man*; Cush the Benjamite; *They may curse,
   but you bless*

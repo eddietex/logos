@@ -1759,6 +1759,12 @@ king is not quoted, but its third limit — *He shall not multiply wives to hims
 [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB Deuteronomy 7:3–4; 17:17;
 Joshua 23:12; 1 Kings 11:2–11.
 
+### *To keep my statutes and my ordinances* — 1 Kings 11:33–38
+
+Ahijah sets David, *who kept my commandments and my statutes* (11:34), against Solomon's house, which did not *keep my
+statutes and my ordinances, as David his father did* (11:33), and puts the same terms to Jeroboam: *to keep my statutes
+and my commandments, as David my servant did* (11:38). See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:33–38.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2153,6 +2159,7 @@ Joshua 23:12; 1 Kings 11:2–11.
   17:16–17 by no one but the reader.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:2, 10–11; the law against the marriages quoted; *he didn't keep that
   which Yahweh commanded*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33–38; *who kept my commandments and my statutes*; *if you will listen to all that I command you*.
 
 ## Related themes
 

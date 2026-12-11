@@ -12,7 +12,7 @@ tags: [connection]
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:5, 7–8** — *Then Solomon built a high place for Chemosh the
   abomination of Moab, on the mountain that is before Jerusalem, and for Molech the abomination of the children of
   Ammon. So he did for all his foreign wives, who burned incense and sacrificed to their gods.*
-- **1 Kings 11:33** *(not yet ingested; stored WEB)* — *they have forsaken me, and have worshiped Ashtoreth the
+- [[Ahijah's Torn Garment]] — **1 Kings 11:33** — *they have forsaken me, and have worshiped Ashtoreth the
   goddess of the Sidonians, Chemosh the god of Moab, and Milcom the god of the children of Ammon*
 - **2 Kings 23:13–14** *(not yet ingested; WEB checked)* — *The king defiled the high places that were before
   Jerusalem, which were on the right hand of the mountain of corruption, which Solomon the king of Israel had built
@@ -65,3 +65,10 @@ bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC (OpenScrip
 2026-12-11: *bāmâ* with *yərûšālaim* (1116, 3389) at 1 Kings 11:7; 2 Kings 18:22; 23:5, 9, 13, 20; 2 Chronicles 1:13;
 21:11; 32:12; 34:3; Isaiah 36:7; Jeremiah 26:18; Micah 1:5; 3:12; *šiqqûṣ* and *tôʿēḇâ* at 2 Kings 23:13. 2 Kings 18:4
 recalled, not checked.
+
+### 1 Kings 11:33 now ingested
+
+In [[Ahijah's Torn Garment]] the three gods are named in the order of 2 Kings 23:13 — Ashtoreth, Chemosh, Milcom — and
+each is *ʾĕlōhê*, *god of*, where 11:5, 7 and 2 Kings 23:13 call them *abomination*. The verbs are plural, *they have
+forsaken me, and have worshiped*, which the passage page flags. The high places themselves are not mentioned in the
+oracle. Source: stored WEB 1 Kings 11:5–7, 33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

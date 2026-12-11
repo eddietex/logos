@@ -262,7 +262,8 @@ distance between the two.
 - [[The Queen of Sheba]] (1 Kings 10:9) — *Blessed is Yahweh your God*
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 5) — Sidonian wives; *Ashtoreth the goddess of the Sidonians*
 - [[Solomon's Adversaries]] (1 Kings 11:14, 23, 25) — *Yahweh raised up an adversary*; *besides the mischief of Hadad*
-- 1 Kings 11:28, 33; 12:4, 18; 16:31 *(not yet ingested; stored WEB)*
+- [[Ahijah's Torn Garment]] (1 Kings 11:28, 33) — *all the labor of the house of Joseph*; *Ashtoreth the goddess of the Sidonians*
+- 1 Kings 12:4, 18; 16:31 *(not yet ingested; stored WEB)*
 - 1 Chronicles 22:2–4, 9; 2 Chronicles 2:1–18; 8:7–10; 10:18; Psalm 81:6; 110:1; Nehemiah 4:10; Ezekiel 27:9, 17; Amos
   1:9–10; Ezra 3:7; Acts 12:20 *(not yet ingested; WEB checked)*
 

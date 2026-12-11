@@ -48,6 +48,13 @@ abomination of Moab* (2 Kings 23:13). See [[Solomon's Wives Turn His Heart]] and
 11:24; 1 Kings 11:5, 7, 33. WEB 2 Kings 23:13; Jeremiah 48:7, 13 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Chemosh the god of Moab* — 1 Kings 11:33
+
+In Ahijah's charge Chemosh is *the god of Moab* (*ʾĕlōhê môʾāḇ*, 11:33) — Jephthah's *Chemosh your god* (Judges 11:24)
+— where 11:7 had called him *the abomination of Moab*. See [[Ahijah's Torn Garment]]. Source: stored WEB Judges 11:24;
+1 Kings 11:7, 33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+- Named in Ahijah's charge among the gods *they have worshiped* — 1 Kings 11:33, [[Ahijah's Torn Garment]]
+
 ## Timeline / key events
 
 - Judges 11:24 — named by Jephthah to the king of Ammon as *your god*.
@@ -63,6 +70,7 @@ not an independent assertion that Chemosh acts alongside Yahweh.
 - [[Sihon and Og]] — Numbers 21:21–35
 - [[Ruth Clings to Naomi]] — Ruth 1:15; unnamed, *her god*, to whom Orpah goes back.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7; *Chemosh the abomination of Moab*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Chemosh the god of Moab*.
 
 ## Related people
 - [[Jephthah]] and [[King of Ammon (of Jephthah's time)]] — *Chemosh your god* (Judges 11:24).

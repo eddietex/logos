@@ -11,7 +11,7 @@ tags: [connection]
   took it from Saul, whom I put away before you*
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:12–13** — *I will not do it in your days, for David your father's
   sake … I will give one tribe to your son, for David my servant's sake, and for Jerusalem's sake which I have chosen*
-- **1 Kings 11:32, 34, 36** *(not yet ingested; stored WEB)* — *for my servant David's sake*; *that David my servant
+- [[Ahijah's Torn Garment]] — **1 Kings 11:32, 34, 36** — *for my servant David's sake*; *that David my servant
   may have a lamp always before me in Jerusalem*
 - **1 Kings 15:4** *(not yet ingested; stored WEB)* — *Nevertheless for David's sake, Yahweh his God gave him a lamp
   in Jerusalem*
@@ -59,3 +59,12 @@ Sources: stored WEB 1 Samuel 15:28; 2 Samuel 7:14–16; 21:17; 1 Kings 11:4, 12�
 20:6; Isaiah 37:35; Psalm 132:10 checked at bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11: *ləmaʿan* with *dāwiḏ* (4616, 1732) at the nine verses listed (1
 Kings 11:36, 39 have *ləmaʿan* in other constructions); Psalm 132:10 *baʿăḇûr* (5668).
+
+### 1 Kings 11:32–36 now ingested
+
+In [[Ahijah's Torn Garment]] the phrase stands three times in five verses, each time with a different thing kept: one
+tribe (11:32), Solomon's own reign, *prince all the days of his life* (11:34), and the lamp in Jerusalem (11:36, where the
+construction is *ləmaʿan hĕyôṯ-nîr*, *so that there may be a lamp*, not *for David's sake*). At 11:34 David is *whom I
+chose, who kept my commandments and my statutes*: the reason is David's choosing and David's keeping together. The
+oracle that gives ten tribes to Jeroboam is the densest *for David's sake* passage in Kings. Source: stored WEB 1 Kings
+11:32–36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

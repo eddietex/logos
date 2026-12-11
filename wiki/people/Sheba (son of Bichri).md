@@ -42,6 +42,7 @@ Source: stored WEB 2 Samuel 16:7; 19:43; 20:1–22. WEB 1 Kings 12:16 checked at
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–22; *a wicked fellow … a Benjamite*; *Every man to his tents, Israel!*
+- [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 
 ## Related people
 - [[David]] — *the son of Jesse*, in whom he says Israel has no portion (20:1)
@@ -49,6 +50,7 @@ Source: stored WEB 2 Samuel 16:7; 19:43; 20:1–22. WEB 1 Kings 12:16 checked at
 - [[The Wise Woman of Abel]] — who gives him up (20:16–22)
 - [[Absalom]] — *Sheba … will do us more harm than Absalom did* (20:6)
 - [[Shimei (son of Gera)]] — another Benjamite of the revolt, who called David *worthless* (16:7)
+- [[Jeroboam (son of Nebat)]] — the later man who *lifted up his hand against the king* (1 Kings 11:26–27)
 
 ## Themes associated
 - [[Strife and Peacemaking]]

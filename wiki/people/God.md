@@ -4368,6 +4368,16 @@ raises is a *śāṭān* against Israel's king. The first raising has *Yahweh*, 
 reason for the change. See [[Solomon's Adversaries]] and [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored
 WEB Judges 2:16; 3:9; 1 Kings 11:14, 23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Yahweh, the God of Israel, says* — 1 Kings 11:31–39
+
+The sentence spoken to Solomon (11:11–13) is spoken again through a prophet, to the man who will receive it, and with a
+sign: *Behold, I will tear the kingdom out of the hand of Solomon, and will give ten tribes to you* (11:31). Every verb
+of the oracle is Yahweh's first person — *I will tear*, *I will give*, *I have chosen*, *I will take you*, *I will be with
+you*, *I will build you a sure house*, *I will afflict* — and two choices stand through it, *David my servant … whom I
+chose* and *Jerusalem, the city which I have chosen for myself to put my name there* (11:34, 36). The promise to Jeroboam
+carries an *if* (11:38); the affliction of David's line carries a limit, *but not forever* (11:39). See
+[[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:11–13, 31–39.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5261,6 +5271,8 @@ WEB Judges 2:16; 3:9; 1 Kings 11:14, 23. Hebrew WLC (OpenScriptures morphhb), 20
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:2, 9–13; quoted as forbidding the marriages; *angry with Solomon*;
   *I will surely tear the kingdom from you … for David my servant's sake*.
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23; *Yahweh raised up an adversary*; *God raised up an adversary*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:31–39; *Yahweh, the God of Israel, says*; *I will tear*; *I will build you a
+  sure house*; *but not forever*.
 
 ## Related people
 

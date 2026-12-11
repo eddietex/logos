@@ -29,8 +29,9 @@ answer, *only let me depart* (*šallēaḥ təšalləḥēnî*), uses the verb o
 **Timing.** He received Hadad *when David was in Edom* (11:15) and was still king, or a Pharaoh was, after Joab died
 early in Solomon's reign (2:34; 11:21). Solomon's alliance with *Pharaoh king of Egypt* is at 3:1 and the gift of
 Gezer at 9:16. Whether one Pharaoh reigned across both, and so whether Solomon's father-in-law also sheltered
-Solomon's adversary, the text does not say. The first Pharaoh Kings names is *Shishak king of Egypt*, who receives
-Jeroboam (11:40, not yet ingested). See [[Solomon's Adversaries]] and
+Solomon's adversary, the text does not say. The first king of Egypt Kings names is *Shishak king of Egypt*, who
+receives Jeroboam (11:40; see [[Ahijah's Torn Garment]] and [[Shishak]]). *Correction, 2026-12-11:* this page said
+*the first Pharaoh Kings names*; the WLC never calls Shishak *Pharaoh*, only *king of Egypt*. See [[Solomon's Adversaries]] and
 [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 47:11–12; Exodus 5:1;
 1 Kings 2:34; 3:1; 9:16; 11:15–22, 40. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
@@ -52,6 +53,7 @@ Jeroboam (11:40, not yet ingested). See [[Solomon's Adversaries]] and
 - [[Genubath]] — raised among his sons
 - [[Pharaoh (of Solomon's time)]] — possibly the same man; not said
 - [[Pharaoh (of the Exodus)]] — the Pharaoh asked to *let my people go*
+- [[Shishak]] — the next king of Egypt in Kings, who shelters Jeroboam as this Pharaoh sheltered Hadad (11:40)
 
 ## Themes associated
 

@@ -54,6 +54,7 @@ Source: stored WEB 1 Samuel 14:3, 18–19, 36–37.
 - [[Phinehas (son of Eli)]] — his grandfather (14:3)
 - [[Eli]] — his great-grandfather, *the priest of Yahweh in Shiloh* (14:3)
 - [[Saul]] — the king he serves (14:18–19)
+- [[Ahijah the Shilonite]] — the prophet of the same name (1 Kings 11:29); the text does not connect them
 
 ## Themes associated
 - [[Priesthood]]

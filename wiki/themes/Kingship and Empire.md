@@ -1443,6 +1443,15 @@ kingdoms from the River … They brought tribute and served Solomon all the days
 adversary to Israel all the days of Solomon* (11:25), flagged. See [[Solomon's Adversaries]]. Source: stored WEB 2
 Samuel 8:6, 14; 1 Kings 4:21; 11:14–25.
 
+### *Ten tribes to you* — 1 Kings 11:26–40
+
+The *servant* of 11:11 is Jeroboam, *a servant of Solomon*, set over *all the labor of the house of Joseph* (11:26, 28).
+Ahijah divides the kingdom by count — ten tribes to Jeroboam, one to Solomon's son (11:31–32, 35–36) — and leaves
+Solomon *prince* (*nāśîʾ*) *all the days of his life* (11:34). To Jeroboam the kingship is offered in Abner's words to
+David, *you shall reign according to all that your soul desires* (11:37; 2 Samuel 3:21), and on David's terms, *a sure
+house, as I built for David*, if he listens (11:38). The king answers by seeking Jeroboam's life (11:40). See
+[[Ahijah's Torn Garment]] and [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]. Source: stored WEB 2 Samuel 3:21; 1 Kings 11:11, 26–40.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1779,6 +1788,8 @@ Samuel 8:6, 14; 1 Kings 4:21; 11:14–25.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:11–13; *I will surely tear the kingdom from you, and will give it to
   your servant*; *one tribe to your son*.
 - [[Solomon's Adversaries]] — 1 Kings 11:14–25; Edom and Damascus come loose; Rezon reigns in Damascus.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:26–40; *I will tear the kingdom out of the hand of Solomon, and will give ten tribes to you*;
+  *you shall reign according to all that your soul desires*.
 
 ## Related themes
 

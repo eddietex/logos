@@ -343,6 +343,13 @@ in uprightness*. The opposite is *turn away from following me* (*mēʾaḥăray*
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:4; 3:14;
 8:25; 9:4–6. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *If you will … walk in my ways* — 1 Kings 11:33, 38
+
+The charge against Solomon's house is *They have not walked in my ways* (11:33); the offer to Jeroboam is *if you will
+listen to all that I command you, and will walk in my ways, and do that which is right in my eyes … as David my servant
+did* (11:38) — the terms given to Solomon at 9:4–5, now given to the man who takes ten tribes from his son. See
+[[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 9:4–5; 11:33, 38.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -416,6 +423,7 @@ in uprightness*. The opposite is *turn away from following me* (*mēʾaḥăray*
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:58, 61; *incline our hearts to him, to walk in all his ways*; *let your
   heart therefore be perfect*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–6; *if you will walk before me, as David your father walked*; *go and serve other gods*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33, 38; *They have not walked in my ways*; *if you … will walk in my ways*.
 
 ## Related themes
 

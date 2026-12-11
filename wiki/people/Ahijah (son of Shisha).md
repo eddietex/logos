@@ -14,8 +14,7 @@ another spelling — *Seraiah*, *Sheva*, *Shavsha* (2 Samuel 8:17; 20:25; 1 Chro
 from father to sons. See [[Seraiah (scribe of David)]]. Nothing else is said of him.
 
 **Not to be confused with** [[Ahijah (son of Ahitub)]], the priest with Saul at Gibeah (1 Samuel 14:3, 18), or with
-Ahijah the Shilonite, the prophet who tears his garment for Jeroboam (1 Kings 11:29–39; not yet ingested), who will need
-his own page. The qualifier here is by father, as for the priest.
+[[Ahijah the Shilonite]], the prophet who tears his garment for Jeroboam (1 Kings 11:29–39), who has his own page. The qualifier here is by father, as for the priest.
 
 See [[Solomon's Officials and Provisions]] and
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
@@ -32,6 +31,7 @@ See [[Solomon's Officials and Provisions]] and
 - [[Elihoreph]] — his brother and fellow scribe
 - [[Seraiah (scribe of David)]] — *Shisha*, his father, if the same man
 - [[Solomon]] — whose scribe he is
+- [[Ahijah the Shilonite]] — the prophet of the same name; not connected by the text
 
 ## Themes associated
 - [[Kingship and Empire]]

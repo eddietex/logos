@@ -617,10 +617,20 @@ Pharaoh *gave him a house, and appointed him food, and gave him land* (11:17–1
 settled Jacob's family *in the best of the land* (Genesis 47:11–12). He married the queen's sister, and his son grew
 up *in Pharaoh's house among the sons of Pharaoh* (11:19–20). His request to go home, *Let me depart*, is the Exodus
 verb *šālaḥ* with Pharaoh (Exodus 5:1), and Pharaoh's *what have you lacked with me?* (11:22) is the last word Egypt
-has in the unit. Kings will send Jeroboam the same way, *into Egypt, to Shishak king of Egypt* (11:40, not yet
-ingested). See [[Solomon's Adversaries]], [[Pharaoh (of Hadad's time)]], and
+has in the unit. Kings will send Jeroboam the same way, *into Egypt, to Shishak king of Egypt* (11:40; see the next
+section). See [[Solomon's Adversaries]], [[Pharaoh (of Hadad's time)]], and
 [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 47:11–12; Exodus 5:1;
 1 Kings 11:17–22, 40. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### *To Shishak king of Egypt* — 1 Kings 11:40
+
+*Solomon sought to kill Jeroboam; but Jeroboam arose, and fled into Egypt, to Shishak king of Egypt, and was in Egypt
+until the death of Solomon* (11:40). Egypt is a refuge from Solomon for the second time in the chapter, after Hadad
+(11:17–22), and its king has a name for the first time: [[Shishak]], never called *Pharaoh*. In the WLC *bāraḥ* with
+*Egypt* stands at Exodus 14:5, where Israel had fled *from* Egypt, and otherwise of men fleeing *into* it: Hadad and
+Jeroboam (1 Kings 11:17, 40; 12:2; 2 Chronicles 10:2) and the prophet Uriah (Jeremiah 26:21). See
+[[Ahijah's Torn Garment]]. Source: stored WEB Exodus 14:5; 1 Kings 11:17–22, 40; 12:2. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
@@ -979,6 +989,7 @@ ingested). See [[Solomon's Adversaries]], [[Pharaoh (of Hadad's time)]], and
 - [[Solomon's Gold and Horses]] — 1 Kings 10:28–29; *The horses which Solomon had were brought out of Egypt*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; *the daughter of Pharaoh*, first named with the foreign women.
 - [[Solomon's Adversaries]] — 1 Kings 11:17–22; Hadad's refuge; *Pharaoh's house*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:40; Jeroboam *fled into Egypt, to Shishak king of Egypt*.
 
 ## Related places
 
@@ -1097,3 +1108,4 @@ ingested). See [[Solomon's Adversaries]], [[Pharaoh (of Hadad's time)]], and
   [[Solomon's Gold and Horses]].
 - Pharaoh shelters the child Hadad of Edom, gives him house, food, land, and a wife; Hadad asks to be let go — 1 Kings
   11:17–22, [[Solomon's Adversaries]]
+- Jeroboam flees to Shishak king of Egypt and stays until Solomon's death — 1 Kings 11:40, [[Ahijah's Torn Garment]]

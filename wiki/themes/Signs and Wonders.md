@@ -265,6 +265,13 @@ it again. The answer is the Philistines' own taunt (14:12). Then *the earth quak
 trembling* (14:15), and the trembling is called *ḥerdaṯ ʾĕlōhîm* (WLC), *a trembling of God*. See [[Jonathan's Attack at Michmash]]. Source: stored
 WEB Genesis 24:14; Judges 6:36–40; 1 Samuel 14:8–15. Hebrew WLC, 2026-11-19.
 
+### The garment torn in twelve — 1 Kings 11:30–31
+
+Ahijah *laid hold of the new garment that was on him, and tore it in twelve pieces*, and said *Take ten pieces* (11:30–31):
+the first act in Kings in which a prophet does something and gives it as Yahweh's word. Saul's grip on Samuel's robe was
+an accident read as a sign (1 Samuel 15:27–28); this tearing is done on purpose and the pieces are counted. See
+[[Ahijah's Torn Garment]] and [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Samuel 15:27–28; 1 Kings 11:30–31.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -378,6 +385,7 @@ WEB Genesis 24:14; Judges 6:36–40; 1 Samuel 14:8–15. Hebrew WLC, 2026-11-19.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:8; the signs and wonders recited over the first fruits.
 - [[The Announcement of Samson's Birth]] — Judges 13:18–20; *incomprehensible* and *an amazing thing*, the angel ascending in the flame.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:16–18; thunder and rain at wheat harvest.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:30–31; *tore it in twelve pieces … Take ten pieces*.
 
 ## Related themes
 

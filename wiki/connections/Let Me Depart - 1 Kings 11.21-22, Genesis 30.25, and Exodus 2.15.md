@@ -19,7 +19,7 @@ tags: [connection]
 - [[Jacob's Family Settles in Egypt]] — **Genesis 47:11–12** — land *in the best of the land* and bread for Jacob's
   family. Stored WEB.
 - **Exodus 5:1** — *Let my people go* (*šallaḥ ʾeṯ-ʿammî*) — the refrain of Exodus 5–14. Stored WEB.
-- **1 Kings 11:40; 12:2** *(not yet ingested; stored WEB)* — Jeroboam *fled into Egypt, to Shishak king of Egypt, and
+- [[Ahijah's Torn Garment]] — **1 Kings 11:40** (and 12:2, not yet ingested; stored WEB) — Jeroboam *fled into Egypt, to Shishak king of Egypt, and
   was in Egypt until the death of Solomon*.
 
 ## Analysis
@@ -52,8 +52,7 @@ goes back to is the one David had garrisoned (2 Samuel 8:14), and the text does 
 
 **Jeroboam.** Fifteen verses later Solomon's next opponent also *fled into Egypt*, to Shishak, and stayed *until the
 death of Solomon* (11:40; also 12:2). Hadad waited in Egypt for David's death, Jeroboam for Solomon's. In the WLC
-*bāraḥ* and *Egypt* share a verse at 1 Kings 11:17, 40; 12:2; 2 Chronicles 10:2; Jeremiah 26:21; and Exodus 14:5. To
-be ingested with 11:26–40.
+*bāraḥ* and *Egypt* share a verse at 1 Kings 11:17, 40; 12:2; 2 Chronicles 10:2; Jeremiah 26:21; and Exodus 14:5. Now ingested; see below.
 
 ## Significance
 
@@ -67,3 +66,13 @@ lines itself; it gives the words and lets them stand. See [[Hadad the Edomite]],
 Sources: stored WEB Genesis 30:25–27; 47:11–12; Exodus 1:16, 22; 2:9–10, 15; 5:1; 14:5; 18:27; 2 Samuel 8:14; 1 Kings
 11:14–22, 40; 12:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma searches 7971+3212+776, 7971+6547,
 1272+4714, 1272+4080, 2026-12-11.
+
+### 1 Kings 11:40 now ingested
+
+In [[Ahijah's Torn Garment]] Jeroboam's flight follows *Solomon sought to kill Jeroboam* (*wayəḇaqqēš … ləhāmîṯ*). The
+Moses verse has the same pair of verbs with *hāraḡ*: *he sought to kill Moses. But Moses fled from the face of Pharaoh*
+(Exodus 2:15). In the WLC *bāqaš* with *mûṯ* (hiphil) and *bāraḥ* shares a verse only at 1 Kings 11:40 and Jeremiah
+26:21, where the prophet Uriah flees to Egypt from King Jehoiakim; with *hāraḡ* only at Exodus 2:15. Moses fled a king
+of Egypt; Jeroboam flees to one, [[Shishak]]. Hadad asked to leave Egypt when David was dead; Jeroboam stays *until the
+death of Solomon*. Source: stored WEB Exodus 2:15; 1 Kings 11:21–22, 40. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-11.

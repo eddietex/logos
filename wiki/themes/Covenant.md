@@ -880,6 +880,13 @@ sake* (11:12–13). The breach is real, and so is the promise; the speech keeps 
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:14–16; 1
 Kings 2:4; 6:12; 9:4–9; 11:11–13.
 
+### *A sure house, as I built for David* — 1 Kings 11:38
+
+The promise of 2 Samuel 7 is offered to a second house, in the words of the promise to the faithful priest: *I will be
+with you, and will build you a sure house* (*bayiṯ neʾĕmān*, 1 Kings 11:38; 1 Samuel 2:35), *as I built for David* — but
+with the *if* that David's house was offered after 2:4 (11:38). The covenant with David is not withdrawn: one tribe is
+kept *for David my servant's sake*, and his line's affliction is *not forever* (11:34, 39). See [[Ahijah's Torn Garment]] and [[A Sure House - The Faithful Priest and the House of David]]. Source: stored WEB 1 Samuel 2:35; 2 Samuel 7:16; 1 Kings 2:4; 11:34–39.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1212,6 +1219,7 @@ Kings 2:4; 6:12; 9:4–9; 11:11–13.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–9; the promise to David with its condition, and Deuteronomy's curses for its breach.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:11–13; *you have not kept my covenant*; *for David my servant's
   sake*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:38; *if you will listen … I will build you a sure house, as I built for David*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

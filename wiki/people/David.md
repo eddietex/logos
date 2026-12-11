@@ -1487,6 +1487,18 @@ Edomite war the six months and the killing of every male; Samuel's account has n
 and [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 1
 Samuel 22:2; 2 Samuel 8:6, 13–14; 1 Kings 11:15–24.
 
+### *As I built for David* — 1 Kings 11:32–39
+
+Ahijah's oracle names David seven times (11:32–39). He is the reason the sentence stops short — *for my servant David's
+sake*, *David my servant … whom I chose, who kept my commandments and my statutes* (11:32, 34) — the reason one tribe is
+kept, *that David my servant may have a lamp always before me in Jerusalem* (11:36), and the measure held up to
+Jeroboam: *as David my servant did … I will … build you a sure house, as I built for David* (11:38). The offer to
+Jeroboam is in Abner's words to David, *you shall reign according to all that your soul desires* (11:37; 2 Samuel 3:21).
+It closes on his line: *I will afflict the offspring of David for this, but not forever* (11:39). Jeroboam's town is
+given with *ʾep̄rāṯî*, the word for David's father *that Ephrathite* (1 Samuel 17:12). See [[Ahijah's Torn Garment]] and
+[[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]. Source: stored WEB 1 Samuel 17:12; 2
+Samuel 3:21; 1 Kings 11:26, 32–39. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1868,6 +1880,10 @@ Samuel 22:2; 2 Samuel 8:6, 13–14; 1 Kings 11:15–24.
 - [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]
 - [[Solomon's Adversaries]] — 1 Kings 11:15, 21, 24; *when David was in Edom*; *David slept with his fathers*; *when
   David killed them of Zobah*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:32–39; *for my servant David's sake*; *a lamp*; *as I built for David*; *the
+  offspring of David … not forever*.
+- [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]
+- [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)
@@ -1949,6 +1965,8 @@ Samuel 22:2; 2 Samuel 8:6, 13–14; 1 Kings 11:15–24.
 - [[Chimham]] — taken over the Jordan in Barzillai's place (19:37–40)
 - [[Abishag]] — *the Shunammite*, who cherishes and serves him in his old age (1 Kings 1:3–4)
 - [[Shimei (with Rei)]] and [[Rei]] — named among those *not with Adonijah* (1 Kings 1:8)
+- [[Jeroboam (son of Nebat)]] — offered the north in the words once spoken to David, and *a sure house, as I built for
+  David* (1 Kings 11:37–38)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king after God's choosing, and the dynasty of promise; borders, tribute, and a court

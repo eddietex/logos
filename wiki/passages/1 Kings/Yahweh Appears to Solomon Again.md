@@ -221,7 +221,8 @@ book will narrate; Chronicles adds an answer to the cases. See
 - [[Shiloh Forsaken - 1 Samuel 4, Psalm 78.60-64, and Jeremiah 7.12-14]]
 - [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:10, 19) — *At the end of twenty years*; *that which Solomon desired to build*
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:9–11) — *who had appeared to him twice, and had commanded him concerning this thing*; *I will surely tear the kingdom from you*
-- 1 Kings 11:36 *(not yet ingested; stored WEB)*
+- [[Ahijah's Torn Garment]] (1 Kings 11:36, 38) — *the city which I have chosen for myself to put my name there*; *if you will … walk in
+  my ways*
 - 2 Kings 17:18–23; 21:7–8; 23:27; 24:20; 25:9; 2 Chronicles 7:11–22; 8:6; Psalm 78:72; 101:2; Isaiah 21:4; Jeremiah
   7:12–15; 15:1; 19:8; 22:8–9; 24:9; 49:17; 50:13; Lamentations 2:15; Micah 3:12 *(not yet ingested; WEB checked)*
 

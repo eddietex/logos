@@ -35210,3 +35210,92 @@ and 1 Kings 11:21; *šālaḥ* + *parʿōh* in forty-one verses (twenty-nine in 
 1 Kings 11:24; 1 Chronicles 12:22; 2 Chronicles 26:11; *qûṣ* (6973) in nine verses, with Israel as object only Exodus
 1:12; Numbers 22:3; 1 Kings 11:25. WEB from the stored books only; 2 Chronicles 17:17 and the Jeremiah and Ezekiel
 verses cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 11.26-40 — Ahijah's Torn Garment
+
+Unattended run (`/ingest auto`). The *servant* of 11:11 named: *Jeroboam the son of Nebat, an Ephraimite of Zeredah, a
+servant of Solomon, whose mother's name was Zeruah, a widow, also lifted up his hand against the king* (11:26); the
+*reason*, a setting and not a deed, *Solomon built Millo, and repaired the breach of his father David's city* (11:27);
+the *mighty man of valor* Solomon saw was *industrious* and set over *all the labor of the house of Joseph* (11:28);
+*the prophet Ahijah the Shilonite* meets him alone in the field, tears *a new garment* into twelve pieces, and says
+*Take ten pieces* (11:29–31); the oracle — ten tribes, *one tribe … for my servant David's sake and for Jerusalem's
+sake*, *because that they have forsaken me*, Solomon *prince all the days of his life*, *a lamp always before me in
+Jerusalem*, *you shall reign according to all that your soul desires*, *if you will listen … I will build you a sure
+house, as I built for David*, *I will afflict the offspring of David for this, but not forever* (11:31–39); *Solomon
+sought to kill Jeroboam*, who *fled into Egypt, to Shishak king of Egypt* (11:40). New passage [[Ahijah's Torn Garment]];
+new people [[Jeroboam (son of Nebat)]], [[Ahijah the Shilonite]], and [[Shishak]]; new place [[Zeredah]]; new connections
+[[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]] and
+[[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]] (both verbal-parallel). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, places); people [[Solomon]] (section, timeline, Appears
+in, related), [[David]] and [[God]] (section, Appears in), [[Ephraim]], [[Joseph]], [[Ashtoreth (deity)]], [[Chemosh]],
+and [[Molech]] (section, Appears in), [[Milcom]] (*not yet ingested* markers replaced), [[Pharaoh (of Hadad's time)]] and
+[[Pharaoh (of Solomon's time)]] (correction, below; Shishak related), [[Ahijah (son of Shisha)]] (now links the prophet)
+and [[Ahijah (son of Ahitub)]], [[The Sidonians]], [[Sheba (son of Bichri)]], [[Abner]], [[Ahimaaz (son of Zadok)]], and
+[[Hadad the Edomite]] (Appears in or related people); places [[Jerusalem]], [[Egypt]], [[Millo (Jerusalem)]], and
+[[Shiloh]] (section, Appears in, events), [[Zion]], [[Moab (place)]], [[Ammon]] (Appears in), [[Zarethan]] and [[Zererah]]
+(related places); themes [[Prophecy and Vision]], [[Signs and Wonders]], [[Kingship and Empire]], [[Judgment]],
+[[Call and Election]], [[Idolatry]], [[Walking with God]], [[Law and Obedience]], [[Covenant]], [[Light and Darkness]],
+[[Work]], and [[Suffering]] (each a section and a key passage); connections
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]],
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]],
+[[A Sure House - The Faithful Priest and the House of David]],
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]],
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]],
+[[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]],
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]], and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]] (*not yet ingested* markers replaced with the
+link; a *now ingested* section each); cross-references in passages [[Solomon's Adversaries]],
+[[Solomon's Wives Turn His Heart]], [[Solomon's Treaty with Hiram]], [[Solomon's Cities, Forced Labor, and Fleet]],
+[[Yahweh Appears to Solomon Again]], [[Abiathar Banished and Joab Killed]], [[Ziba and Shimei]],
+[[The Capture of Rabbah]], and [[The Philistine Giants Fall]] (*not yet ingested* references replaced with links), and
+[[A Man of God Against the House of Eli]], [[Sheba's Revolt]], [[David Mourns for Absalom]], [[Abner Comes Over to David]],
+[[Shimei and Mephibosheth Meet the King]], [[The Levite's Concubine at Gibeah]], and [[Saul Rejected over Amalek]]
+(cross-reference added). Indexes: [[books/index|Books]] (1 Kings 26 / 50); people rows (Ahijah the Shilonite new in A–E,
+Jeroboam in F–M, Shishak in N–Z; David, Chemosh, Ashtoreth, Ephraim, and Ahijah son of Shisha in A–E, God, Milcom,
+Molech, and Joseph in F–M, Solomon, both Pharaohs, and Sheba in N–Z revised); places (Zeredah new; Jerusalem, Egypt,
+Millo, Shiloh, Zion revised); twelve theme rows; connections (Lifted Up His Hand new in I–N, Reign over All in O–S; nine
+rows revised); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 602 passages, 537 people, 681 places, 88
+themes, 1239 connections).
+
+Judgment calls: boundary 11:26–40 as planned — 11:26 opens a new man with a full introduction, and 11:41 opens the
+closing formula of the reign; the flight (11:40) stays with the oracle as its consequence. Title as planned; no other
+book has a passage by that title, and Chronicles has no parallel. The new king is [[Jeroboam (son of Nebat)]], qualified
+by his constant patronymic because Jeroboam son of Joash (2 Kings 14:23) makes the collision certain. The prophet is
+[[Ahijah the Shilonite]], the text's own epithet, following [[Hadad the Edomite]], since two Ahijahs already have
+pages. [[Shishak]] takes a bare name: a personal name, not the title *Pharaoh*, unique in the WLC. [[Zeredah]] takes a
+bare name; Judges' [[Zererah]] is a different lemma (6888 against 6868), and the place is not joined to Chronicles'
+*Zeredah* for Zarethan (2 Chronicles 4:17). No pages for *Nebat* or *Zeruah*, named only as Jeroboam's parents. Two new
+connections rather than more paragraphs on existing pages: the rebel's phrase *lifted up his hand against the king*
+(Sheba, Absalom's men, Jeroboam; two verbs), and *ûmālaḵtā bəḵōl ʾăšer-təʾawweh nap̄šeḵā*, word for word in Abner's
+offer to David and Ahijah's to Jeroboam and nowhere else in the WLC.
+
+Flagged, recorded, and left open: whose garment was torn — the Hebrew *wəhûʾ miṯkasseh* leaves the pronoun open, the
+WEB makes it Ahijah's, and Jeroboam's is also proposed (as at 1 Samuel 15:27); the plural *they have forsaken me … and
+have worshiped* against *as David his father did* (11:33), with singular readings in the versions reported, not
+checked; *one tribe* and the twelfth piece (11:32, 36; the flag of 11:13 carried forward); whether *nāśîʾ* for Solomon
+(11:34) lowers the *nāḡîḏ* of 1:35; what Jeroboam's revolt was. One correction recorded, not overwritten silently:
+[[Pharaoh (of Hadad's time)]] said *the first Pharaoh Kings names is Shishak*, and [[Pharaoh (of Solomon's time)]] that
+*Kings names a Pharaoh for the first time with Shishak*; the WLC never calls Shishak *Pharaoh*, only *king of Egypt*,
+and both pages now say *king of Egypt* with a dated correction note. Reported, not checked: a play on *ṣāraʿaṯ* in
+*Zeruah*; Shishak as Sheshonq I; the identities proposed for the *one tribe*.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *ʾep̄rāṯî* (673) at Judges 12:5; Ruth 1:2; 1
+Samuel 1:1; 17:12; 1 Kings 11:26; *ṣərēḏâ* (6868) only 1 Kings 11:26 and 2 Chronicles 4:17, *ṣərērâ* (6888) only Judges
+7:22; *ṣərûʿâ* (6871) only 11:26; *nəḇāṭ* (5028) only as Jeroboam's father; *šēm* + *ʾēm* in Kings otherwise only in the
+formulas for kings of Judah; *ʾiššâ* + *ʾalmānâ* in 1 Kings at 7:14; 11:26; 17:9–10; *rûm* + *yād* + *meleḵ* only 1 Kings
+11:26–27, Genesis 14:22, Exodus 14:8; *nāśāʾ* + *yād* + *meleḵ* at 2 Samuel 18:28; 20:21; 2 Chronicles 24:11; Esther 5:2;
+*sāḡar* + *pereṣ* only 11:27; *gibbôr* + *ḥayil* (list as given on the page); *naʿar* + *məlāʾḵâ* at 1 Kings 11:28; 1
+Chronicles 29:1; Nehemiah 4:10, 16; 5:16 (WLC); *sēḇel* (5447) only 1 Kings 11:28; Nehemiah 4:11; Psalm 81:7 (WLC);
+*bêṯ yôsēp̄* for the tribes at Joshua 17:17; 18:5; Judges 1:22–23, 35; 2 Samuel 19:21 (WLC); *haššîlōnî* (7888) at 1 Kings
+11:29; 12:15; 15:29; 1 Chronicles 9:5; 2 Chronicles 9:29; 10:15; *śalmâ* + *ḥāḏāš* only 11:29–30 and Joshua 9:13;
+*qāraʿ* + *śalmâ* only 11:30; *qərāʿîm* (7168) only 11:30–31; 2 Kings 2:12; Proverbs 23:21; *nāṯaḥ* + *twelve* only Judges
+19:29; *qāraʿ* + *mamlāḵâ* at 1 Samuel 28:17; 1 Kings 11:11, 13, 31; 14:8; *nāśîʾ* in Kings only 8:1 and 11:34; *nîr*/*nēr*
+(5216) with *David* at 2 Samuel 21:17; 1 Kings 11:36; 15:4; 2 Kings 8:19; 2 Chronicles 21:7; Psalm 132:17; *śîm* + *šēm* +
+*Jerusalem* at 1 Kings 11:36; 14:21; 2 Kings 21:4, 7; 2 Chronicles 12:13; 33:7; *mālaḵ* + *ʾāwâ* + *nep̄eš* only 2 Samuel
+3:21 and 1 Kings 11:37; *bayiṯ* + *neʾĕmān* at 1 Samuel 2:35; 22:14; 25:28; 2 Samuel 7:16; 1 Kings 11:38 and others (the
+*I will build* form only 1 Samuel 2:35 and 1 Kings 11:38); *ʿānâ* + *zeraʿ* only Genesis 15:13; 1 Kings 11:39; 2 Kings
+17:20; *bāqaš* + *mûṯ* (hiphil) + *bāraḥ* only 1 Kings 11:40 and Jeremiah 26:21, with *hāraḡ* only Exodus 2:15; *šîšaq*
+(7895) only 1 Kings 11:40; 14:25; 2 Chronicles 12:2, 5, 7, 9. WEB from the stored books only; 2 Kings, Chronicles,
+Nehemiah, Psalms, Jeremiah, and Esther cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51
+not-yet-started book pages).

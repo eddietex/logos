@@ -44,6 +44,13 @@ commonly explained as those of *bōšeṯ*, *shame*, set on *melek*, *king* (rep
 Source: stored WEB 1 Kings 11:5, 7–8, 33. WEB 2 Kings 23:10, 13; Jeremiah 32:35; Amos 5:26 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### Not named in Ahijah's charge — 1 Kings 11:33
+
+When Ahijah lists the gods *they have worshiped*, Ammon's is *Milcom the god of the children of Ammon* (11:33), as at
+11:5, and not *Molech*, as at 11:7. The verse is one more place where Kings gives Ammon's god the name Milcom; it does
+not settle whether 11:7's *Molech* is the same god. See [[Milcom]] and [[Ahijah's Torn Garment]]. Source: stored WEB 1
+Kings 11:5, 7, 33.
+
 ## Timeline / key events
 
 - Leviticus 18:21 — giving children to Molech forbidden, joined to profaning Yahweh's name.
@@ -61,6 +68,7 @@ Source: stored WEB 1 Kings 11:5, 7–8, 33. WEB 2 Kings 23:10, 13; Jeremiah 32:3
   to Molech*.
 - [[Penalties and a People Set Apart]] — Leviticus 20:2–5; the penalty for giving offspring to Molech.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7; *Molech the abomination of the children of Ammon*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33; Ammon's god named *Milcom*, not Molech.
 
 ## Related people
 

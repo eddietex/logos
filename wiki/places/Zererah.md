@@ -19,6 +19,7 @@ Source: stored WEB Judges 7:22; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
 ## Related places
 - [[Beth Shittah]] — named just before it.
 - [[Abel Meholah]] and [[Tabbath]] — named after it.
+- [[Zeredah]] — Jeroboam's town (1 Kings 11:26); a similar name, a different word.
 
 ## Events here
 - Midian's army flees toward Zererah — Judges 7:22, [[The Sword of Yahweh and of Gideon]]

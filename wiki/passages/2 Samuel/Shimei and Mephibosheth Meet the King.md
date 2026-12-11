@@ -263,6 +263,7 @@ coming first and Israel shut out.
 - [[Sheba's Revolt]] (2 Samuel 20:1–10) — Sheba; Amasa killed
 - [[The Gibeonites Avenged]] (2 Samuel 21:7) — Mephibosheth spared
 - 1 Kings 2:8–9, 26, 46; 3:24–27; 2 Kings 8:3–6; Psalm 15:3; 32:1–2; Ezekiel 24:17; Romans 4:6–8 *(WEB checked)*
+- [[Ahijah's Torn Garment]] (1 Kings 11:28) — *the house of Joseph*
 
 ## Notes
 

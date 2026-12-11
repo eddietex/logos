@@ -34,6 +34,8 @@ same place or a variant spelling of it is not settled, and the wiki records the 
 - [[The Jordan]]
 - [[Succoth (Transjordan)]] — the other end of the foundry ground (1 Kings 7:46)
 - [[The Plain of the Jordan]] — *the plain of the Jordan*, where the foundry lay (1 Kings 7:46)
+- [[Zeredah]] — Chronicles' word where Kings has *Zarethan* (2 Chronicles 4:17); also Jeroboam's town (1 Kings
+  11:26); not joined here.
 
 ## Events here
 - [[Crossing the Jordan]] — the upstream stopping of the water; Israel crosses near Jericho.

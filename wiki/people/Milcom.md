@@ -13,7 +13,8 @@ The god of Ammon, named for the first time in the stored text when Solomon's wiv
 after Ashtoreth the goddess of the Sidonians, and after Milcom the abomination of the Ammonites* (11:5). *Milkōm*,
 WLC; *abomination* is *šiqqûṣ*, the word for a detested idol. The text gives him no attributes, rites, or image — only
 a people, a title of contempt, and a king of Israel who *went after* him. Ahijah names him again among the three gods
-Israel *worshiped* (11:33, not yet ingested), and Josiah defiles the high place *which Solomon the king of Israel had
+*they have worshiped* (11:33; [[Ahijah's Torn Garment]]), there *the god of the children of Ammon*, *ʾĕlōhê
+bənê-ʿammôn*, not *the abomination*; and Josiah defiles the high place *which Solomon the king of Israel had
 built … for Milcom the abomination of the children of Ammon* (2 Kings 23:13, WEB checked; there *tôʿăḇaṯ*, the other
 Hebrew word for *abomination*).
 
@@ -39,13 +40,15 @@ See [[Solomon's Wives Turn His Heart]]. Source: stored WEB 1 Kings 11:5, 7, 33; 
 - 2 Samuel 12:30 — possibly the god whose crown David took at Rabbah, if *malkām* is read *Milcom* (the WEB has *their
   king*). [[The Capture of Rabbah]]
 - 1 Kings 11:5 — Solomon *went after* him. [[Solomon's Wives Turn His Heart]]
-- 1 Kings 11:33 *(not yet ingested)* — named in Ahijah's charge among the gods Israel worshiped.
+- 1 Kings 11:33 — named in Ahijah's charge, *Milcom the god of the children of Ammon*. [[Ahijah's Torn Garment]]
 - 2 Kings 23:13 *(not yet ingested)* — his high place before Jerusalem defiled by Josiah.
 
 ## Appears in
 
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:5; *Milcom the abomination of the Ammonites*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; *the crown of their king*, or of Milcom (undecided).
+- [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Milcom the god of the children of Ammon*, the name of 11:5 and not
+  11:7's *Molech*.
 
 ## Related people
 

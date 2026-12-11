@@ -417,6 +417,12 @@ stands in the WLC only here and in Chronicles' parallel (2 Chronicles 6:1). The 
 but the place of his presence. See [[The Ark Brought into the Temple]] and [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB Exodus 20:21; 2 Samuel 22:10; 1 Kings 8:12. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *A lamp always before me* — 1 Kings 11:36
+
+One tribe is kept for Solomon's son *that David my servant may have a lamp always before me in Jerusalem* (11:36). The
+WLC writes *nîr*, filed by morphhb with *nēr*, *lamp*, the word of *the lamp of Israel* (2 Samuel 21:17) and *you are my
+lamp, Yahweh* (22:29); it comes back for David at 15:4 and 2 Kings 8:19 (not yet ingested). See [[Ahijah's Torn Garment]] and [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]. Source: stored WEB 2 Samuel 21:17; 22:29; 1 Kings 11:36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:4; *as the light of the morning, when the sun rises, a morning without clouds*.
@@ -586,6 +592,7 @@ WLC (OpenScriptures morphhb), 2026-12-10.
 - [[The Cloud over the Tabernacle]] — Numbers 9:15–16; the appearance of fire over the tabernacle by night.
 - [[Samson at Gaza]] — Judges 16:2–3; *until morning light*, and Samson gone *at midnight*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:12; *Yahweh has said that he would dwell in the thick darkness*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:36; *that David my servant may have a lamp always before me in Jerusalem*.
 
 ## Related themes
 

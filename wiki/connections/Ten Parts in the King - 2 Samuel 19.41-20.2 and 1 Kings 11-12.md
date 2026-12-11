@@ -11,7 +11,7 @@ tags: [connection]
   more claim to David than you.* … *The words of the men of Judah were fiercer than the words of the men of Israel.*
 - [[Sheba's Revolt]] — **2 Samuel 20:1–2** — *We have no portion in David, neither have we inheritance in the
   son of Jesse. Every man to his tents, Israel!*
-- **1 Kings 11:31** *(not yet ingested; WEB checked at bible-api.com)* — *Take ten pieces; for … I will give ten tribes to
+- [[Ahijah's Torn Garment]] — **1 Kings 11:31** — *Take ten pieces; for … I will give ten tribes to
   you.*
 - **1 Kings 12:4, 13, 16** *(not yet ingested; WEB checked)* — *Your father made our yoke difficult*; *The king answered the
   people roughly*; *What portion have we in David? We don't have an inheritance in the son of Jesse. To your tents,
@@ -83,3 +83,12 @@ your tents, Israel! … So Israel departed to their tents* (*wayyēleḵ yiśrā
 clause *went to their tents* in those forms stands only at 1 Kings 8:66, 12:16, and 2 Chronicles 10:16. The first time
 the people go home blessing the king; the second, renouncing his house. See [[Solomon Blesses the Assembly]]. Source:
 stored WEB 1 Kings 8:66; 12:16. Hebrew WLC (OpenScriptures morphhb), consonantal search, 2026-12-11.
+
+### 1 Kings 11:31 now ingested
+
+In [[Ahijah's Torn Garment]] the *ten* are counted out in cloth: twelve pieces, *Take ten pieces*, *ten tribes to you*
+(11:30–31, 35), and *one tribe* kept (11:32, 36), the twelfth piece unaccounted for (flagged there). The men of Israel
+claimed *ten parts in the king* (2 Samuel 19:43); Ahijah gives Jeroboam ten tribes out of the king's hand. Jeroboam's
+revolt is also told in the words of Sheba's, *lifted up his hand against the king* (1 Kings 11:26–27; 2 Samuel 20:21);
+see [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]. Source: stored WEB 2 Samuel
+19:43; 20:21; 1 Kings 11:26–36.

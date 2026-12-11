@@ -138,6 +138,14 @@ or describing a stone temple.
 
 Source: stored WEB Joshua 18:1–10.
 
+### *Ahijah the Shilonite* — 1 Kings 11:29
+
+The prophet who tears the kingdom from Solomon is *Ahijah the Shilonite* (11:29), *haššîlōnî*, of Shiloh — the
+sanctuary of Eli's house, whose end Kings marked at Abiathar's banishment, *that he might fulfill Yahweh's word, which
+he spoke concerning the house of Eli in Shiloh* (2:27). Jeroboam's wife will find him there (14:2, not yet ingested).
+The text draws no line between Shiloh's priests and Shiloh's prophet. See [[Ahijah the Shilonite]] and
+[[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 2:27; 11:29; 14:2.
+
 ## Appears in
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3; in Eli's title.
@@ -160,6 +168,7 @@ Source: stored WEB Joshua 18:1–10.
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 - [[The Land Surveyed at Shiloh]] — Joshua 18:1–10.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; named only; *the house of Eli in Shiloh*.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:29; *Ahijah the Shilonite*.
 
 ## Related places
 - [[Ramah]] — Elkanah's home, from which the family goes up yearly (1 Samuel 1:3, 19).

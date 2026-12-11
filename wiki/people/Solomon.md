@@ -740,6 +740,21 @@ over the reign or tells its end, the text does not say. See [[Solomon's Adversar
 [[No Adversary - 1 Kings 5.4 and 11.14-25]], and [[Hadad the Edomite]] and [[Rezon]]. Source: stored WEB 2 Samuel 8:6;
 1 Kings 4:21, 24; 5:4; 11:11–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *I will tear the kingdom out of the hand of Solomon* — 1 Kings 11:26–40
+
+The *servant* of the sentence (11:11) is named: *Jeroboam the son of Nebat … a servant of Solomon* (11:26), a man
+Solomon himself had noticed — *Solomon saw the young man that he was industrious* — and set *in charge of all the labor
+of the house of Joseph* (11:28). Jeroboam's revolt is dated by Solomon's own building, *Solomon built Millo, and
+repaired the breach of his father David's city* (11:27). Ahijah's oracle gives Solomon's sentence in full for the
+first time: the kingdom torn *out of the hand of Solomon*, ten tribes to Jeroboam, one kept; *because that they have
+forsaken me, and have worshiped* Ashtoreth, Chemosh, and Milcom, *as David his father did* not (11:31–33, the plural
+flagged on the passage page); and *I will make him prince* — *nāśîʾ*, not the *nāḡîḏ* of 1:35 — *all the days of his
+life, for David my servant's sake* (11:34). Solomon's last act in Kings before his death notice is to seek a man's
+death: *Solomon sought to kill Jeroboam*, who *fled into Egypt, to Shishak king of Egypt* (11:40). The text does not say
+how Solomon knew of a meeting held *alone in the field*. See [[Ahijah's Torn Garment]] and
+[[Jeroboam (son of Nebat)]]. Source: stored WEB 1 Kings 1:35; 11:11, 26–40. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -817,6 +832,9 @@ over the reign or tells its end, the text does not say. See [[Solomon's Adversar
   [[Solomon's Gold and Horses]].
 - Hadad of Edom and Rezon of Damascus raised up as his adversaries, Rezon *all the days of Solomon* — 1 Kings
   11:14–25, [[Solomon's Adversaries]].
+- Jeroboam, his officer over the labor of the house of Joseph, lifts up his hand against him; Ahijah tears the
+  kingdom from him in ten pieces of twelve; he seeks to kill Jeroboam, who flees to Shishak — 1 Kings 11:26–40,
+  [[Ahijah's Torn Garment]].
 
 ## Appears in
 
@@ -970,6 +988,9 @@ over the reign or tells its end, the text does not say. See [[Solomon's Adversar
 - [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23, 25; *Yahweh raised up an adversary to Solomon*.
 - [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
+- [[Ahijah's Torn Garment]] — 1 Kings 11:26–40; *I will tear the kingdom out of the hand of Solomon*; *prince all the
+  days of his life*; *Solomon sought to kill Jeroboam*.
+- [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 
 ## Related people
 
@@ -1011,6 +1032,9 @@ over the reign or tells its end, the text does not say. See [[Solomon's Adversar
 - [[The Sidonians]] — the people of some of his wives (1 Kings 11:1)
 - [[Hadad the Edomite]] — *an adversary to Solomon* (11:14)
 - [[Rezon]] — *an adversary to Israel all the days of Solomon* (11:23, 25)
+- [[Jeroboam (son of Nebat)]] — his servant, promoted and then hunted (11:26–28, 40)
+- [[Ahijah the Shilonite]] — the prophet who tears the kingdom from him (11:29–39)
+- [[Shishak]] — the king of Egypt who shelters Jeroboam (11:40)
 
 ## Themes associated
 

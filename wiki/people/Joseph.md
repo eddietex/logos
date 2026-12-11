@@ -417,6 +417,13 @@ night of 12:29–42. The earlier sentence is kept as written and this note corre
 
 See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
 
+### *The house of Joseph* — 1 Kings 11:28
+
+Solomon put Jeroboam *in charge of all the labor* (*sēḇel*, carried burden) *of the house of Joseph* (11:28). In the
+WLC *the house of Joseph* for the two tribes stands in Joshua 17:17; 18:5; Judges 1:22–23, 35; Shimei's *the first of
+all the house of Joseph* (2 Samuel 19:20); and here. See [[Ahijah's Torn Garment]]. Source: stored WEB Joshua 17:17;
+18:5; Judges 1:22–23, 35; 2 Samuel 19:20; 1 Kings 11:28. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Born to [[Rachel]] after *"God remembered Rachel"*; *"may Yahweh add another son to me"* — Genesis
@@ -709,6 +716,7 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
   the man whose clothes burn with the fire he holds — where Joseph let his garment go. See
   [[Fire in the Lap and the Garment Left Behind - Proverbs 6.27-29 and Genesis 39]]
 - [[The Census in the Wilderness of Sinai]] — Numbers 1:1–54; counted through two tribes.
+- [[Ahijah's Torn Garment]] — 1 Kings 11:28; *all the labor of the house of Joseph*.
 
 ## Related people
 

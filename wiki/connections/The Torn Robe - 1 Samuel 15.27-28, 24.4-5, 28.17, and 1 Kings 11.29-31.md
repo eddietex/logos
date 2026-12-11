@@ -11,8 +11,7 @@ tags: [connection]
 - [[David Spares Saul at En Gedi]] — 1 Samuel 24:4–5, 11, 20; David cuts off *the skirt of Saul's robe* at En Gedi.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:14, 17 — *an old man … covered with a robe* (*məʿîl*); *Yahweh has torn
   the kingdom out of your hand, and given it to your neighbor, even to David* (stored WEB).
-- 1 Kings 11:29–31 — Ahijah tears his new garment into twelve pieces (WEB checked at bible-api.com, 2026-11-20; not
-  stored).
+- [[Ahijah's Torn Garment]] — 1 Kings 11:29–31 — Ahijah tears his new garment into twelve pieces (stored WEB).
 - 1 Samuel 2:19 — Hannah's *little robe* for Samuel (stored WEB).
 - [[David Hears of Saul's Death]] — 2 Samuel 1:2, 11 — the messenger's *clothes torn*; David *tore* his clothes
   (stored WEB).
@@ -121,3 +120,15 @@ with *the kingdom* stands only at 1 Samuel 15:28; 28:17; 1 Kings 11:11, 13, 31; 
 given to *a neighbor*; Solomon's is torn except one tribe and given to *your servant*. Ahijah's twelve pieces
 (11:30–31) will act out the second sentence as Saul's grip on Samuel's robe acted out the first. Source: stored WEB 1
 Samuel 15:28; 28:17; 1 Kings 11:11–13, 30–31; 14:8. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 1 Kings 11:29–31 now ingested
+
+[[Ahijah's Torn Garment]] supplies the Hebrew of the fourth column. The garment is *śalmâ ḥăḏāšâ*, *a new garment*, not
+*məʿîl*; *qāraʿ* is the verb; and the pieces are *qərāʿîm* (*šənêm ʿāśār qərāʿîm*, 11:30), a noun found in the WLC only
+here, at Elisha's two pieces (2 Kings 2:12), and as Proverbs' *rags* (23:21). Two things in the table above need a
+qualification. **Whose garment**: the Hebrew says *and he had covered himself with a new garment* (*wəhûʾ miṯkasseh*) and
+*the new garment that was on him* (11:29–30); the WEB makes it Ahijah's, and that it was Jeroboam's is also proposed —
+the same pronoun question as 1 Samuel 15:27. **To whom**: the oracle gives *ten tribes* to Jeroboam and keeps *one tribe*
+(11:32, 36), leaving one of twelve pieces unassigned (flagged on the passage page). *Out of the hand of Solomon*
+(*miyyaḏ šəlōmōh*, 11:31) takes up 1 Samuel 28:17's *out of your hand*, as noted above. Source: stored WEB 1 Samuel
+15:27–28; 28:17; Proverbs 23:21; 1 Kings 11:29–36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

@@ -193,7 +193,7 @@ unit except as the one they oppose. It gives no battle, raid, or loss. It does n
 that he reigned there, or what *the mischief* was. It does not date Rezon's seizure of Damascus. It gives no reason
 for the change from *Yahweh* to *God*. It does not say whether the Pharaoh who received Hadad is the Pharaoh whose
 daughter Solomon married. Fifteen verses on, Jeroboam will also flee to a king of Egypt and wait there *until the
-death of Solomon* (11:40, not yet ingested). Kings uses *fled … into Egypt* for him in words like Hadad's (*wayyiḇraḥ
+death of Solomon* (11:40; [[Ahijah's Torn Garment]]). Kings uses *fled … into Egypt* for him in words like Hadad's (*wayyiḇraḥ
 … miṣrayim*, 11:17, 40; also 12:2). In the WLC *bāraḥ* and *Egypt* share a verse at 11:17, 40; 12:2; 2 Chronicles
 10:2; Jeremiah 26:21; and Exodus 14:5, where *the people had fled* from Egypt.
 
@@ -297,7 +297,8 @@ a title; why 11:23 has *God* where 11:14 has *Yahweh*; whether Hezion (15:18) is
 - [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]
 - [[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]]
 - [[Served, Released, Pursued - The Laban Years as Proto-Exodus]]
-- 1 Kings 11:40; 12:2; 15:13, 18 *(not yet ingested; stored WEB)*
+- [[Ahijah's Torn Garment]] (1 Kings 11:40) — Jeroboam *fled into Egypt, to Shishak king of Egypt*
+- 1 Kings 12:2; 15:13, 18 *(not yet ingested; stored WEB)*
 - 2 Kings 10:13; 2 Chronicles 9:29–31; Psalm 60 (title); Jeremiah 13:18; 26:21; 29:2 *(not yet ingested; WLC only, WEB
   not checked)*
 

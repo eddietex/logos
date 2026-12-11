@@ -455,6 +455,26 @@ over Syria* (11:25; the Greek reported to read *Edom*). See [[No Adversary - 1 K
 [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]], and
 [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]].
 
+[[Ahijah's Torn Garment]] (11:26–40) names the *servant* of 11:11. *Jeroboam the son of Nebat, an Ephraimite of
+Zeredah, a servant of Solomon, whose mother's name was Zeruah, a widow, also lifted up his hand against the king* (11:26)
+— the only king of Israel whose mother Kings names, and *ʾep̄rāṯî*, the word for David's father *that Ephrathite*. The
+*reason* given is a setting, not a deed: *Solomon built Millo, and repaired the breach of his father David's city*
+(11:27); Solomon had seen that the *mighty man of valor* was *industrious* and set him over *all the labor of the house of
+Joseph* (11:28). Sheba, *of the hill country of Ephraim*, had *lifted up his hand against the king* in the same phrase (2
+Samuel 20:21). *The prophet Ahijah the Shilonite* — of Shiloh, Eli's sanctuary — meets him alone in the field, tears *a
+new garment* into twelve pieces, and says *Take ten pieces* (11:29–31): the kingdom torn *out of the hand of Solomon*, ten
+tribes to Jeroboam, *one tribe … for my servant David's sake and for Jerusalem's sake* (11:31–32); the cause, *they have
+forsaken me, and have worshiped* Ashtoreth, Chemosh, and Milcom (11:33); Solomon *prince* (*nāśîʾ*) *all the days of his
+life* (11:34); *a lamp always before me in Jerusalem* (11:36). To Jeroboam: *you shall reign according to all that your
+soul desires* — Abner's words to David (2 Samuel 3:21) — and, *if you will listen … I will build you a sure house, as I
+built for David* — the words to the faithful priest (1 Samuel 2:35) (11:37–38); *I will afflict the offspring of David
+for this, but not forever* (11:39). *Solomon sought to kill Jeroboam*, who *fled into Egypt, to Shishak king of Egypt*,
+the first king of Egypt the Bible names (11:40). Flagged: whose garment was torn; the plural *they* of 11:33; one tribe
+and the twelfth piece. See [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]],
+[[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]],
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]], and
+[[A Sure House - The Faithful Priest and the House of David]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -499,7 +519,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Gold and Horses]] — 1 Kings 10:14–29
 - [x] [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–13
 - [x] [[Solomon's Adversaries]] — 1 Kings 11:14–25
-- [ ] Ahijah's Torn Garment — 1 Kings 11:26–40
+- [x] [[Ahijah's Torn Garment]] — 1 Kings 11:26–40
 - [ ] The Death of Solomon — 1 Kings 11:41–43
 - [ ] The Kingdom Divided — 1 Kings 12:1–24
 - [ ] Jeroboam's Golden Calves — 1 Kings 12:25–33
@@ -694,6 +714,16 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   loosened at both ends (11:15–16, 24–25)
 - [[Hospitality]] and [[Land and Sojourning]] — Pharaoh's house, bread, and land; *Let me depart, that I may go to my
   own country* (11:18–22)
+- [[Prophecy and Vision]] and [[Signs and Wonders]] — *the prophet Ahijah the Shilonite*; *tore it in twelve pieces …
+  Take ten pieces* (11:29–31)
+- [[Kingship and Empire]] and [[Judgment]] — *I will tear the kingdom out of the hand of Solomon*; *because that they have
+  forsaken me* (11:31–33)
+- [[Call and Election]] and [[Light and Darkness]] — *David … whom I chose*; *a lamp always before me in Jerusalem, the city
+  which I have chosen* (11:34–36)
+- [[Covenant]], [[Walking with God]], and [[Law and Obedience]] — *if you will listen … I will build you a sure house, as I
+  built for David* (11:38)
+- [[Work]] — *industrious*; *all the labor of the house of Joseph* (11:28)
+- [[Suffering]] — *I will afflict the offspring of David for this, but not forever* (11:39)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -811,6 +841,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Rezon]] — *the son of Eliada*, runaway from [[Hadadezer]], *reigned in Damascus* (11:23–25)
 - [[Pharaoh (of Hadad's time)]], [[Tahpenes]], and [[Genubath]] — Hadad's host, the queen, and his son (11:18–22)
 - [[Joab]] — six months in Edom, cutting off every male; his death frees Hadad (11:15–16, 21)
+- [[Jeroboam (son of Nebat)]] — *an Ephraimite of Zeredah, a servant of Solomon*; given ten pieces; flees to Egypt
+  (11:26–40)
+- [[Ahijah the Shilonite]] — tears the new garment; *Take ten pieces* (11:29–39)
+- [[Solomon]] — *prince all the days of his life*; *sought to kill Jeroboam* (11:34, 40)
+- [[Shishak]] — *king of Egypt*, Jeroboam's refuge (11:40)
+- [[Ashtoreth (deity)]], [[Chemosh]], and [[Milcom]] — *they have worshiped* (11:33)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -874,3 +910,8 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jerusalem]] — *for Jerusalem's sake which I have chosen* (11:13)
 - [[Edom]], [[Midian]], [[Paran]], and [[Egypt]] — Hadad's land and his road to Pharaoh (11:14–21)
 - [[Zobah]], [[Damascus]], and [[Aram (place)]] — Rezon's flight, city, and kingdom (11:23–25)
+- [[Zeredah]] — Jeroboam's town (11:26)
+- [[Millo (Jerusalem)]] and [[Zion]] — *Solomon built Millo, and repaired the breach of his father David's city* (11:27)
+- [[Shiloh]] — *Ahijah the Shilonite* (11:29)
+- [[Jerusalem]] — *the city which I have chosen for myself to put my name there* (11:32, 36)
+- [[Egypt]] — *to Shishak king of Egypt* (11:40)

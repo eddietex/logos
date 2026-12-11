@@ -267,6 +267,7 @@ kingship, the text does not say; readers propose each.
 - [[Amnon and Tamar]] (2 Samuel 13:12) — *Don't you do this folly*, the old man's words in Tamar's mouth
 - [[Absalom Kills Amnon]] (2 Samuel 13:28) — *when Amnon's heart is merry with wine* (19:6, 9, 22); see
   [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]
+- [[Ahijah's Torn Garment]] (1 Kings 11:30) — a garment torn *in twelve pieces*
 
 ## Notes
 
