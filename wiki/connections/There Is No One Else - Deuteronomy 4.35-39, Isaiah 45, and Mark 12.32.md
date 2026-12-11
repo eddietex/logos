@@ -86,6 +86,6 @@ else besides him* of Deuteronomy 4:35, said to Yahweh instead of about him, and 
 Israel heard. *You are God* (*ʾattâ-hûʾ hāʾĕlōhîm*, 7:28) is Moses' *Yahweh is God* (*yhwh hûʾ hāʾĕlōhîm*, 4:35, 39)
 in the second person (WLC). Here the confession is tied to a request rather than a demand: Yahweh, who is unlike any
 god, is asked to do what he has said. Solomon's prayer opens the same way, *there is no God like you, in heaven above,
-or on earth beneath* (1 Kings 8:23, WEB checked). See [[David's Prayer Before Yahweh]] and
+or on earth beneath* (1 Kings 8:23, WEB checked). See [[David's Prayer Before Yahweh]], [[Solomon's Prayer of Dedication]], and
 [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]]. Source: stored WEB
 Deuteronomy 4:35, 39; 2 Samuel 7:22, 28. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

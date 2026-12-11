@@ -86,6 +86,8 @@ destruction as inability or hatred. They remain Yahweh’s people and inheritanc
 - [[Taberah Remembered - Numbers 11, Deuteronomy 9, and Psalm 78]]
 - [[Not for Your Righteousness - The Ancestral Oath and the Gift of the Land]]
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *Lord Yahweh … your people … redeemed … out of Egypt*, the words of 9:26 in David's prayer. See [[Lord Yahweh - The Address of Abram, Moses, and David]].
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:51, 53) — *your people, and your inheritance, which you brought out of
+  Egypt*; *Lord Yahweh*
 
 ## Notes
 

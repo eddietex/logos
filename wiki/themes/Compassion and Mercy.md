@@ -551,6 +551,17 @@ king*, and what proves her claim is that she gives it up, aloud. The earlier sen
 the text of 3:26 is the evidence. See [[Solomon Judges Between Two Mothers]] and [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]]. Source:
 stored WEB Genesis 43:30–31; 1 Kings 3:26–27. Hebrew WLC, 2026-12-10.
 
+### *Give them compassion before those who carried them captive* — 1 Kings 8:50
+
+The last request of Solomon's captivity case is for mercy from the captors: *give them compassion before those who
+carried them captive, that they may have compassion on them* (8:50). The idiom *give … compassion before* stands in
+the WLC at Genesis 43:14 (Jacob, *May God Almighty give you mercy before the man*), here, Psalm 106:46 (*He made them
+also to be pitied by all those who carried them captive*), Nehemiah 1:11, and Daniel 1:9. Jacob's prayer is answered
+in the same noun when Joseph's *heart yearned* (Genesis 43:30). See [[Solomon's Prayer of Dedication]] and
+[[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]]. Source:
+stored WEB Genesis 43:14, 30; 1 Kings 8:50. Psalm 106:46; Nehemiah 1:11; Daniel 1:9 at bible-api.com, 2026-12-10.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -710,6 +721,7 @@ stored WEB Genesis 43:30–31; 1 Kings 3:26–27. Hebrew WLC, 2026-12-10.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:14, 16; *for his mercies are great*; *Yahweh relented*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *I will not at this time put you to death*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:26; *her heart yearned over her son*; she gives up the child to keep him alive.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:50; *give them compassion before those who carried them captive*.
 
 ## Related themes
 

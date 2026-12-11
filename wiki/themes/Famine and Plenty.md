@@ -306,6 +306,17 @@ sustains its king in plenty. See [[Solomon's Twelve Officers]] and
 [[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]]. See [[Solomon's Officials and Provisions]]. Source: stored
 WEB Genesis 45:11; 47:12; 50:21; 2 Samuel 19:32; 1 Kings 4:7, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### The shut sky and the plague — 1 Kings 8:35–40
+
+Two of Solomon's seven cases are the covenant's agricultural curses: *When the sky is shut up, and there is no rain,
+because they have sinned against you* (8:35), Deuteronomy 11:17 word for word, and *famine … pestilence … blight,
+mildew, locust or caterpillar* (8:37), the pair *blight* and *mildew* from Deuteronomy 28:22. The remedy asked is
+prayer toward the house, confession, and turning, and Yahweh is asked to *teach them the good way* and *send rain on
+your land* (8:36). Kings' first narrated drought is Elijah's, *there shall not be dew nor rain these years* (17:1).
+See [[Solomon's Prayer of Dedication]] and
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]]. Source: stored WEB Deuteronomy
+11:17; 28:22; 1 Kings 8:35–40; 17:1.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -405,6 +416,8 @@ WEB Genesis 45:11; 47:12; 50:21; 2 Samuel 19:32; 1 Kings 4:7, 27. Hebrew WLC (Op
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:13; *seven years of famine* offered.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:7, 27; twelve officers *provided food*; *they let nothing be
   lacking*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:35–40; *the sky is shut up, and there is no rain*; famine,
+  pestilence, blight, mildew, locust.
 
 ## Related themes
 

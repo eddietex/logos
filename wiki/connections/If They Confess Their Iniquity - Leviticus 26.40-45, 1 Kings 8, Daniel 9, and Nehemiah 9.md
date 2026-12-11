@@ -13,7 +13,7 @@ tags: [connection]
 - **Jeremiah 29:13–14** — *"You shall seek me, and find me, when you search for me with all your heart"*,
   then *"I will turn again your captivity, and I will gather you"* (WEB).
 - [[Return Restoration and the Circumcised Heart]] — Deuteronomy 30:1–3: return, then *"release you from captivity … gather you"* (WEB).
-- **1 Kings 8:46–50** — Solomon's prayer for a people taken captive: *"We have sinned, and have done
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:46–50** — Solomon's prayer for a people taken captive: *"We have sinned, and have done
   perversely; we have dealt wickedly"* (WEB).
 - **Psalm 106:44–45** — *"He remembered for them his covenant"* (WEB).
 - **Ezekiel 16:60** — *"Nevertheless I will remember my covenant with you"* (WEB).
@@ -70,6 +70,19 @@ listening, with no confession named; its divine act is mercy that does not forge
 promises return to Yahweh, not, in these verses, to the land. Jeremiah 29:13 repeats the seek-and-find
 promise in close WEB English and, in 29:14, adds the gathering Deuteronomy 4 leaves for 30:1–5. No
 Hebrew comparison of the two verses is claimed here.
+
+**Solomon's prayer ingested (added 2026-12-10).** Two further links between 1 Kings 8 and the thread, both checked in
+the WLC. First, the confession Solomon writes for the exiles, *We have sinned, and have done perversely; we have dealt
+wickedly* (*ḥāṭāʾnû wəheʿĕwînû rāšāʿnû*, 8:47), stands with its three verbs otherwise only at 2 Chronicles 6:37, Psalm
+106:6, and Daniel 9:5 — so Daniel's prayer shares Solomon's words as well as Leviticus' (*we have sinned, and have
+dealt perversely, and have done wickedly*, Daniel 9:5, WEB checked). Second, *if they repent*, literally *bring it
+back to their heart* (*wəhēšîḇû ʾel-libbām*, 8:47), is Deuteronomy's idiom at 4:39 and 30:1, *you shall call them to
+mind among all the nations*, and the return *with all their heart and with all their soul* (8:48) is Deuteronomy 30:2.
+Solomon's case uses Deuteronomy's verbs for the turning and still asks only for forgiveness and compassion, not the
+gathering Deuteronomy 30:3 promises; the table above stands. See [[Solomon's Prayer of Dedication]] and
+[[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]]. Sources:
+stored WEB Deuteronomy 4:39; 30:1–3; 1 Kings 8:46–50. Psalm 106:6; Daniel 9:5 at bible-api.com, 2026-12-10. Hebrew WLC
+(OpenScriptures morphhb), all 39 files.
 
 ## Significance
 

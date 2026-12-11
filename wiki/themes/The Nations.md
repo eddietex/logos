@@ -854,6 +854,18 @@ remaining (Joshua 13:5–6). Here they are partners by treaty. The same Sidonian
 wives and their goddess Ashtoreth (11:1, 5). See [[Solomon's Treaty with Hiram]],
 [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], and [[The Gebalites]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Concerning the foreigner* — 1 Kings 8:41–43
+
+One of Solomon's seven cases concerns *the foreigner* (*hannoḵrî*), *who is not of your people Israel*, who comes *out
+of a far country for your name's sake*, having heard of Yahweh's *great name … mighty hand … outstretched arm*
+(8:41–42). It is the only case with no sin, confession, or condition: *do according to all that the foreigner calls to
+you for; that all the peoples of the earth may know your name, to fear you, as do your people Israel* (8:43). The same
+noun turns three chapters later: *king Solomon loved many foreign women* (11:1), and *all his foreign wives … burned
+incense and sacrificed to their gods* (11:8). Isaiah 56:7 promises a *house of prayer for all peoples*, and Jesus
+quotes it in the temple courts (Mark 11:17). See [[Solomon's Prayer of Dedication]] and
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]]. Source: stored WEB 1 Kings
+8:41–43; 11:1, 8. Isaiah 56:6–7; Mark 11:17 at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1225,6 +1237,8 @@ wives and their goddess Ashtoreth (11:1, 5). See [[Solomon's Treaty with Hiram]]
 - [[Solomon's Wisdom]] — 1 Kings 4:30–34; the wisdom of the east and Egypt surpassed; *people of all nations came to
   hear*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; Hiram, the Sidonians, and the Gebalites build with Israel.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:41–43; the foreigner's prayer heard *that all the peoples of the
+  earth may know your name*.
 
 ## Related themes
 

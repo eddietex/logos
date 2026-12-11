@@ -34504,3 +34504,117 @@ cited on the pages (Exodus, Leviticus, Numbers, Deuteronomy, Joshua, 2 Samuel, 1
 Nehemiah 8:14–17; Psalm 24:7–10; 33:14; 49:14; 97:2; 132:7–14; Isaiah 6:4–5; 63:15; Jeremiah 3:16; Ezekiel 10:3–4,
 18–19; 11:23; 43:4–7; 44:4; Habakkuk 3:11; Haggai 2:7; Acts 7:44–50; Hebrews 9:3–5; Revelation 15:8. Hebrew from the
 WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *Solomon's Prayer of Dedication* (8:22–53).
+
+
+## [2026-12-10] ingest | 1 Kings 8.22-53 — Solomon's Prayer of Dedication
+
+Unattended run (`/ingest auto`). Solomon stands before the altar and spreads out his hands toward heaven (8:22);
+*there is no God like you, in heaven above, or on earth beneath; who keeps covenant and loving kindness with your
+servants, who walk before you with all their heart* (8:23); the promise to David kept *as it is today* and asked for
+again with its *if* (8:24–26); *will God in very deed dwell on the earth? Behold, heaven and the heaven of heavens
+can't contain you* (8:27); eyes open toward the house, *hear in heaven, your dwelling place; and when you hear,
+forgive* (8:28–30); seven cases — an oath before the altar, defeat, drought, plague, the foreigner, war, captivity —
+each answered *hear in heaven* (8:31–50); *there is no man who doesn't sin*; *We have sinned, and have done
+perversely; we have dealt wickedly*; *compassion before those who carried them captive* (8:46–50); *your people, and
+your inheritance … from the middle of the iron furnace … as you spoke by Moses your servant … Lord Yahweh* (8:51–53).
+New passage [[Solomon's Prayer of Dedication]]; new connections
+[[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]] (parallel),
+[[Toward This Place - 1 Kings 8.29-48, Jonah 2.4-7, and Daniel 6.10]] (thread),
+[[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]] (thread),
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]] (thread),
+[[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]] (phrase),
+[[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]] (phrase),
+and [[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]] (phrase). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, places); people [[Solomon]] and [[God]] (new 1 Kings
+8:22–53 sections, timeline, Appears in), [[David]], and [[Moses]]; places [[Egypt]] and [[Jerusalem]]; themes
+[[Prayer]], [[The Dwelling of God]], [[Forgiveness]], [[Sin]], [[Covenant]], [[The Nations]], [[Judgment]],
+[[Oaths and Vows]], [[Famine and Plenty]], [[War]], [[Land and Sojourning]], [[Compassion and Mercy]],
+[[The Fear of God]], [[The Names of God]], and [[Call and Election]] (each a section and a key-passage line);
+connections [[If They Confess Their Iniquity - Leviticus 26.40-45, 1 Kings 8, Daniel 9, and Nehemiah 9]] (the triple
+confession and Deuteronomy 30's idiom added),
+[[Struck Before Your Enemies - Leviticus 26, Numbers 14, Deuteronomy 28, and 1 Kings 8]],
+[[What Is Man That He Should Be Clean]] (1 Kings 8:46 in context),
+[[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]] (8:30's *məqôm* noted),
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[Lord Yahweh - The Address of Abram, Moses, and David]],
+[[Return and Rejoice Again - Deuteronomy 4.29-31, 28.63, and 30.1-10]],
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]],
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]],
+[[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]],
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]],
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]],
+[[No Witness Against Her - Numbers 5, Exodus 22, and Deuteronomy 19]], and
+[[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]] (*not yet ingested* references to
+1 Kings 8 replaced with links); cross-references in passages [[The Ark Brought into the Temple]],
+[[David's Charge to Solomon]], [[David's Prayer Before Yahweh]], [[No Form Seen and No Image Made]],
+[[The Place Yahweh Will Choose]], [[Remember the Calf and Moses' Intercession]], [[A People Chosen in Love]],
+[[Righteousness and Wisdom Under Question]], and [[The Second Journey]]. Indexes: [[books/index|Books]] (1 Kings 18 /
+50), four people rows (A–E, F–M, N–Z), two place rows, fifteen theme rows, seven new connection rows (A–C, D–H twice,
+I–N, O–S, T–Z twice) and fourteen revised, and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 594
+passages, 526 people, 677 places, 88 themes, 1215 connections).
+
+Judgment calls: boundary 8:22–53 as planned — from the standing at the altar to *Lord Yahweh*; 8:54, Solomon rising
+from his knees, goes with the blessing (8:54–66), the next box. A split at 8:30 was considered and rejected: 8:28–30
+sets up the refrain the cases repeat. Title as planned, though the prayer never uses *dedicate* (the verb comes at
+8:63); 2 Chronicles 6 is not ingested, and a same-titled page there would put both in the `(Book)` form. The seven
+cases are counted by the *hear in heaven* refrain, and the count is recorded as a reading. No pages for the altar, the
+assembly, the foreigner of 8:41 (a type, not a figure), the petitioners, or heaven as a place. The pairing of the
+foreigner of 8:41–43 with Solomon's *foreign women* (11:1, 8), the drought case with Elijah's drought (17:1), and the
+captivity case with Daniel's open windows are recorded as the text's shared words, not as claims about the writer's
+intent.
+
+Tensions in the text, recorded and left open: Solomon *stood* (8:22) and rose *from kneeling* (8:54), with Chronicles'
+bronze scaffold putting both in one verse (2 Chronicles 6:13); the house as Yahweh's dwelling *forever* (8:13) and
+*heaven … can't contain you* (8:27); Deuteronomy's *them who love him and keep his commandments* (7:9) and Solomon's
+*your servants, who walk before you with all their heart* (8:23); *your servants, who walk before you with all their
+heart* (8:23) and *there is no man who doesn't sin* (8:46); the defeat case asks return to the land (8:34) and the
+captivity case does not, where Deuteronomy 30:3–5 promises gathering; Kings ends the prayer with Moses and the iron
+furnace (8:51–53), Chronicles with Psalm 132 and David (2 Chronicles 6:41–42), followed by fire from heaven (7:1) that
+Kings does not have; Yahweh's answer in Chronicles (7:13–15) adds a paragraph on drought, locust, and pestilence that
+Kings' answer (9:3–9) lacks. Readings recorded as readings: the lengthening direction of prayer (*in this house* …
+*toward their land*); the *šāḇâ*/*šûḇ* sound-play of 8:46–50; Stephen's use of Isaiah 66:1 as for or against Solomon.
+Corrections caught before commit: a draft called it *the longest prayer in the narrative books* — narrowed to *in
+Kings*; a draft listed the kneeling idiom without Job 4:4, which the lemma search returned, and it was added; a draft
+said the defeat, drought, and plague cases all state their cause as sin — the plague case (8:37) does not, and the
+pages now say so; a draft cited *a sure house* for 2 Samuel 7:16 — the phrase is 1 Samuel 2:35 and 25:28, and the page
+now says *made sure* in Nathan's oracle; a draft said Chronicles and Kings share *wəhēšîḇû ʾel-ləḇāḇām* — Kings has
+*libbām*, Chronicles *ləḇāḇām*; a draft said Chronicles always has *from heaven* — it does seven times of eight (not
+6:27); a draft said the northern kingdom never visits the house — replaced with Jeroboam's own words (12:28); a draft
+listed *your people and your inheritance* at Deuteronomy 4:20 — that verse has *a people of inheritance*, and the
+claim was restated with Isaiah 19:25 checked.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma and consonantal searches): *pāraś* + *kap* (6566, 3709)
+at Exodus 9:29, 33; Numbers 4:7; 1 Kings 8:22, 38, 54; Ezra 9:5; Isaiah 1:15; Jeremiah 4:31; Job 11:13; Psalm 44:21
+(WEB 44:20); Proverbs 31:20; 2 Chronicles 6:12, 13, 29; *kāraʿ* + *berek* (3766, 1290) at Judges 7:5, 6; 1 Kings 8:54;
+19:18; 2 Kings 1:13; Ezra 9:5; Isaiah 45:23; Job 4:4; *šāmayim* + *maʿal* + *ʾereṣ* + *taḥaṯ* (8064, 4605, 776, 8478)
+at Exodus 20:4; Deuteronomy 4:39; 5:8; Joshua 2:11; 1 Kings 8:23; *šāmar* + *bərîṯ* + *ḥeseḏ* (8104, 1285, 2617) at
+Deuteronomy 7:9, 12; 1 Kings 8:23; 2 Chronicles 6:14; Nehemiah 1:5; 9:32; Daniel 9:4; Psalm 89:29 (WEB 89:28); *šəmê
+haššāmayim* at Deuteronomy 10:14; 1 Kings 8:27; 2 Chronicles 2:5 (WEB 2:6); 6:18; Nehemiah 9:6; Psalm 148:4; *kûl* +
+*šāmayim* (3557, 8064) at 1 Kings 8:27; 2 Chronicles 2:5; 6:18; Isaiah 40:12; *kûl* in Genesis at 45:11; 47:12; 50:21;
+*ʿayin* + *pāṯaḥ* (5869, 6605) at 1 Kings 8:29, 52; 2 Chronicles 6:20, 40; 7:15; Nehemiah 1:6; 8:5; Isaiah 35:5;
+Jeremiah 40:4; Zechariah 3:9; *rinnâ* + *təp̄illâ* (7440, 8605) at 1 Kings 8:28; 2 Chronicles 6:19; Jeremiah 7:16;
+11:14; Psalm 17:1; 61:2; 88:3; *šāmaʿ* + *šāmayim* in 1 Kings 8 at 8:30, 32, 34, 36, 39, 43, 45, 49; *sālaḥ* (5545) in
+1 Kings at 8:30, 34, 36, 39, 50; *məqôm šiḇtəḵā* only 1 Kings 8:30; *ṣādaq* + *rāšaʿ* (6663, 7561) at Deuteronomy
+25:1; 1 Kings 8:32; Job 9:20; 10:15; 40:8; Proverbs 17:15; *ʿāṣar* + *šāmayim* (6113, 8064) at Deuteronomy 11:17; 1
+Kings 8:35; 2 Chronicles 2:5; 6:26; 7:13; *yārâ* + *dereḵ* + *ṭôḇ* (3384, 1870, 2896) at 1 Samuel 12:23; 1 Kings 8:36;
+2 Chronicles 6:27; Psalm 25:8; *šiddāp̄ôn* + *yērāqôn* (7711, 3420) at Deuteronomy 28:22; 1 Kings 8:37; 2 Chronicles
+6:28; Amos 4:9; Haggai 2:17; *negaʿ* + *lēḇ* only 1 Kings 8:38; *yāḏaʿ* + *ləḇaḏ* + *lēḇ* only 1 Kings 8:39; 2
+Chronicles 6:30; *noḵrî* (5237) in Kings only 1 Kings 8:41, 43; 11:1, 8; *yāḏ ḥăzāqâ* + *zərōaʿ nəṭûyâ* (2389, 2220,
+5186) at Deuteronomy 4:34; 5:15; 7:19; 11:2; 26:8; 1 Kings 8:42; 2 Chronicles 6:32; Jeremiah 21:5; Ezekiel 20:33, 34;
+Psalm 136:12; *ʾên ʾāḏām … lōʾ yeḥĕṭāʾ* (369, 120, 2398) only 1 Kings 8:46; 2 Chronicles 6:36; Ecclesiastes 7:20;
+*šāḇâ* (7617) in 1 Kings 8 at 8:46, 47, 48, 50; *hēšîḇ ʾel-lēḇ* in the forms searched only Deuteronomy 4:39; 30:1; 1
+Kings 8:47, with *ʾel-ləḇāḇām* at 2 Chronicles 6:37; *ḥāṭāʾ* + *ʿāwâ* + *rāšaʿ* (2398, 5753, 7561) only 1 Kings 8:47;
+2 Chronicles 6:37; Psalm 106:6; Daniel 9:5; *šûḇ* + *lēḇ* + *nep̄eš* + *kōl* at Deuteronomy 30:2, 10; 1 Kings 8:48; 2
+Kings 23:25; 2 Chronicles 6:38; *raḥămîm* + *nāṯan* + *pānîm* (7356, 5414, 6440) only Genesis 43:14; 1 Kings 8:50;
+Psalm 106:46; Nehemiah 1:11; Daniel 1:9; *kûr* + *barzel* (3564, 1270) at Deuteronomy 4:20; 1 Kings 8:51; Jeremiah
+11:4; Ezekiel 22:18, 20; *ʿam* + *naḥălâ* + *miṣrayim* at Deuteronomy 4:20; 9:26; 1 Kings 8:51, 53; Isaiah 19:25;
+*bāḏal* + *ʿam* (914, 5971) at Leviticus 20:24, 26; 1 Kings 8:53; Ezra 9:1; 10:11; Nehemiah 10:29; Isaiah 56:3;
+*ḥānaḵ* (2596) at Deuteronomy 20:5; 1 Kings 8:63; 2 Chronicles 7:5; Proverbs 22:6.
+
+Sources: 1 Kings 8:22–53 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as
+cited on the pages (Genesis, Exodus, Leviticus, Deuteronomy, Joshua, 1 and 2 Samuel, 1 Kings, Ecclesiastes). Checked
+at bible-api.com (`translation=web`), 2026-12-10, not stored: 2 Kings 5:15–17; 17:6–7; 19:15–19; 23:25; 25:21; 2
+Chronicles 2:6; 6:12–42; 7:1–3, 12–15; 20:5–9; Nehemiah 1:5–6, 11; 9:6, 32; 13:26; Psalm 25:8; 89:28; 106:6, 44–47;
+148:4; Isaiah 19:25; 40:12; 56:6–7; 66:1; Jeremiah 11:4; 17:10; Daniel 1:9; 6:10; 9:4–5; Jonah 2:4, 7; Mark 11:17;
+John 4:21–23; Acts 1:24; 7:47–50; 17:24; Romans 3:23; 1 John 1:8–9. Hebrew from the WLC (OpenScriptures morphhb), all
+39 files. Next: [[1 Kings]], *Solomon Blesses the Assembly* (8:54–66).

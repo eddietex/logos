@@ -17,7 +17,7 @@ tags: [connection]
 - [[Samuel's Farewell Address]] — **1 Samuel 12:22**; *it has pleased Yahweh to make you a people for himself*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:22–24**; *What one nation in the earth is like your people, even like
   Israel, whom God went to redeem to himself for a people*
-- **1 Kings 8:23, 53** *(not yet ingested; WEB checked)* — *there is no God like you*; *you separated them from among
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:23, 53** — *there is no God like you*; *you separated them from among
   all the peoples of the earth, to be your inheritance*
 
 ## Analysis

@@ -1357,6 +1357,17 @@ judgment*, Psalm 9:7) and for *the thrones of David's house* (122:5). See [[Solo
 [[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]. Source: stored WEB 1 Kings 3:9, 16–28; 7:7. WEB
 Psalm 9:7; 122:5 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Condemning the wicked … justifying the righteous* — 1 Kings 8:31–32, 39
+
+Solomon's first case is a court case without witnesses: a man accused of sinning against his neighbor is put on oath
+*before your altar in this house*, and Yahweh is asked to *judge your servants, condemning the wicked, to bring his
+way on his own head, and justifying the righteous, to give him according to his righteousness* (8:31–32) — the judges'
+duty in Deuteronomy 25:1, asked now of God. The plague case asks him to *give to every man according to all his ways,
+whose heart you know (for you, even you only, know the hearts of all the children of men)* (8:39). In war and in exile
+he is asked to *maintain their cause*, *ʿāśâ mišpāṭ* (8:45, 49). See [[Solomon's Prayer of Dedication]] and
+[[No Witness Against Her - Numbers 5, Exodus 22, and Deuteronomy 19]]. Source: stored WEB Deuteronomy 25:1; 1 Kings
+8:31–32, 39, 45, 49.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1820,6 +1831,8 @@ Psalm 9:7; 122:5 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScripture
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:9–11; *an understanding heart to judge your people*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–28; a case without a witness; *the judgment which the king had judged*.
 - [[Solomon's Palace]] — 1 Kings 7:7; *the porch of the throne where he was to judge, even the porch of judgment*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:31–32, 39, 45, 49; *condemning the wicked … justifying the
+  righteous*; *maintain their cause*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

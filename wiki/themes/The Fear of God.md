@@ -662,6 +662,15 @@ did not burden the people as earlier governors had, *because of the fear of God*
 [[David's Last Words]] and [[The Fear of God in the Ruler - Genesis 20.11, 2 Samuel 23.3, and Nehemiah 5.15]]. Source:
 stored WEB Genesis 20:11; 2 Samuel 23:3. Nehemiah 5:15 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *That they may fear you* — 1 Kings 8:40, 43
+
+Solomon twice names fear as the purpose of Yahweh's hearing. Forgiven and taught, Israel will *fear you all the days
+that they live in the land which you gave to our fathers* (8:40), the purpose of Horeb, *that they may learn to fear
+me all the days that they live on the earth* (Deuteronomy 4:10). And when the foreigner's prayer is answered, *all the
+peoples of the earth may know your name, to fear you, as do your people Israel* (8:43). Fear here is the result of
+being heard and forgiven, not of judgment. See [[Solomon's Prayer of Dedication]]. Source: stored WEB Deuteronomy
+4:10; 1 Kings 8:40, 43.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -962,6 +971,8 @@ stored WEB Genesis 20:11; 2 Samuel 23:3. Nehemiah 5:15 at bible-api.com, 2026-12
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:21; *"All Israel shall hear, and fear"*.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:18; *"he didn't fear God"*, said of the attack on the stragglers.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:14, 18, 20, 24; *Don't be afraid* and *Only fear Yahweh*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:40, 43; *that they may fear you all the days*; *to fear you, as do
+  your people Israel*.
 
 ## Related themes
 

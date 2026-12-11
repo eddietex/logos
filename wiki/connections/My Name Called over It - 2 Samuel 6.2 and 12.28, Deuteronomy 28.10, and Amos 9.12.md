@@ -13,7 +13,7 @@ tags: [connection]
   who sits above the cherubim* (*ʾăšer-niqrāʾ šēm šēm YHWH ṣəḇāʾôṯ yōšēḇ hakkəruḇîm ʿālāyw*)
 - **Deuteronomy 28:10** — *All the peoples of the earth shall see that you are called by Yahweh's name, and they will
   be afraid of you* (*kî šēm YHWH niqrāʾ ʿāleyḵā*)
-- **1 Kings 8:43** *(not yet ingested; WEB checked)* — Solomon: *that they may know that this house which I have built is
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:43** — Solomon: *that they may know that this house which I have built is
   called by your name*
 - **Jeremiah 7:10–11, 14, 30; 25:29** *(not yet ingested; WEB 7:10–11 checked)* — *this house, which is called by my
   name*; *the city which is called by my name* (25:29, WLC)

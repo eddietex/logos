@@ -159,3 +159,11 @@ keep my statutes and my commandments, as your father David walked, then I will l
 riches, and honor of 3:12–13 are given without condition; the long life is not. Here it is God, not David, who speaks
 the *if*, and its subject is the king's days, not the dynasty's throne. See [[Solomon Asks for Wisdom]] and
 [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB 1 Kings 3:12–14.
+
+**Solomon's prayer ingested (added 2026-12-10).** With 8:25 the conditional form has now been spoken by David (2:4),
+by Yahweh (6:12), and by Solomon (8:25), and Yahweh's answer will repeat it (9:4–5). Solomon's version comes two
+verses after he has changed Deuteronomy's *who keeps covenant and loving kindness with them who love him and keep his
+commandments* (Deuteronomy 7:9) to *with your servants, who walk before you with all their heart* (8:23), the
+condition of the Davidic promise. See [[Solomon's Prayer of Dedication]] and
+[[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]]. Source: stored
+WEB Deuteronomy 7:9; 1 Kings 2:4; 6:12; 8:23–26; 9:4–5.

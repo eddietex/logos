@@ -12,7 +12,7 @@ tags: [connection]
   have established* (stored WEB)
 - [[The Ark Brought into the Temple]] — **1 Kings 8:13**: *I have surely built you a house of habitation, a place for
   you to dwell in forever* (stored WEB)
-- **1 Kings 8:39, 43, 49** *(not yet ingested; stored WEB)* — *then hear in heaven, your dwelling place*
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:39, 43, 49** — *then hear in heaven, your dwelling place*
 - **2 Chronicles 6:2, 30, 33, 39** *(not yet ingested)* — the parallels (WLC)
 - **Psalm 33:14** *(not yet ingested; WEB checked)* — *From the place of his habitation he looks out on all the
   inhabitants of the earth*
@@ -30,6 +30,13 @@ So the one phrase is given three locations: a mountain Yahweh plants his people 
 1 Kings 8 holds two of them within forty verses, and between them puts its question, *will God in very deed dwell on
 the earth? Behold, heaven and the heaven of heavens can't contain you; how much less this house that I have built!*
 (8:27). The prayer's answer is that the house is where Israel prays *toward*, and heaven is where Yahweh hears.
+
+**Ingested (added 2026-12-10).** The first time the prayer names heaven as the dwelling place, it uses a different
+noun: *hear in heaven, your dwelling place* at 8:30 is *ʾel-məqôm šiḇtəḵā*, *to the place of your dwelling*, with
+*māqôm*, the word of *toward this place* in the same verse. The three later occurrences (8:39, 43, 49) are *məḵôn
+šiḇtəḵā*, the phrase of 8:13 and Exodus 15:17. See [[Solomon's Prayer of Dedication]] and
+[[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]]. Hebrew WLC (OpenScriptures
+morphhb), consonantal text search, 2026-12-10.
 
 ## Significance
 

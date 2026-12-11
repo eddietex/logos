@@ -311,6 +311,28 @@ with his mouth … and has with his hand fulfilled it* (8:15): *Yahweh has estab
 charge asked for (2:4). Yahweh does not speak. See [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]], [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]], and
 [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]].
 
+[[Solomon's Prayer of Dedication]] (8:22–53) is the longest prayer in Kings. Solomon *stood before Yahweh's altar …
+and spread out his hands toward heaven* (8:22), and by the end is *kneeling on his knees* (8:54). He praises the God
+with *no God like you, in heaven above, or on earth beneath*, *who keeps covenant and loving kindness with your
+servants, who walk before you with all their heart* — Deuteronomy's formula (7:9) bent toward the promise to David —
+and asks that promise kept with its condition quoted: *if only your children take heed to their way* (8:23–26). Then:
+*will God in very deed dwell on the earth? Behold, heaven and the heaven of heavens can't contain you; how much less
+this house that I have built!* (8:27). The house becomes the place prayer is made *toward*, with Yahweh's eyes open on
+it and his hearing in heaven, and seven cases follow, each answered *hear in heaven*: an oath before the altar;
+defeat; drought, *the sky … shut up*; plague; *the foreigner … out of a far country*, heard without condition *that
+all the peoples of the earth may know your name*; war; and captivity, which begins *for there is no man who doesn't
+sin* and writes the exiles' confession, *We have sinned, and have done perversely; we have dealt wickedly* (8:31–50).
+It asks for them forgiveness and *compassion before those who carried them captive*, not return, and ends on Moses'
+argument after the calf: *they are your people, and your inheritance, which you brought out of Egypt, from the middle
+of the iron furnace … Lord Yahweh* (8:50–53). Yahweh does not answer until 9:3. See
+[[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]],
+[[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]],
+[[Toward This Place - 1 Kings 8.29-48, Jonah 2.4-7, and Daniel 6.10]],
+[[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]],
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]],
+[[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]], and
+[[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -347,7 +369,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Palace]] — 1 Kings 7:1–12
 - [x] [[Hiram's Bronze Work]] — 1 Kings 7:13–51
 - [x] [[The Ark Brought into the Temple]] — 1 Kings 8:1–21
-- [ ] Solomon's Prayer of Dedication — 1 Kings 8:22–53
+- [x] [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53
 - [ ] Solomon Blesses the Assembly — 1 Kings 8:54–66
 - [ ] Yahweh Appears to Solomon Again — 1 Kings 9:1–9
 - [ ] Solomon's Cities, Forced Labor, and Fleet — 1 Kings 9:10–28
@@ -487,6 +509,21 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Covenant]] — *nothing in the ark except the two stone tablets*; *the ark, in which is Yahweh's covenant* (8:9, 21)
 - [[Festivals and First Fruits]] — *at the feast, in the month Ethanim, which is the seventh month* (8:2)
 - [[Call and Election]] and [[The Names of God]] — *I chose no city … but I chose David*; *a house for my name* (8:16–20)
+- [[Prayer]] and [[The Dwelling of God]] — *will God in very deed dwell on the earth?*; *hear in heaven, your dwelling
+  place*; prayer *toward this place* (8:27–30)
+- [[Forgiveness]] and [[Sin]] — *when you hear, forgive*; *there is no man who doesn't sin*; *We have sinned, and have
+  done perversely* (8:30, 46–47)
+- [[Covenant]] — *who keeps covenant and loving kindness with your servants*; *if only your children take heed*
+  (8:23–25)
+- [[The Nations]] and [[The Fear of God]] — the foreigner heard *that all the peoples of the earth may know your name,
+  to fear you* (8:41–43)
+- [[Judgment]] and [[Oaths and Vows]] — an oath before the altar; *condemning the wicked … justifying the righteous*
+  (8:31–32)
+- [[Famine and Plenty]] and [[War]] — the shut sky, plague, defeat, and the army sent (8:33–45)
+- [[Land and Sojourning]] and [[Compassion and Mercy]] — captive *far off or near*; *compassion before those who
+  carried them captive* (8:46–50)
+- [[Call and Election]] and [[The Names of God]] — *your people, and your inheritance*; *My name shall be there*;
+  *Lord Yahweh* (8:29, 51–53)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -568,6 +605,8 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[David]] — *it was in the heart of David my father to build a house* (8:17)
 - [[Moses]] — *the two stone tablets which Moses put there at Horeb* (8:9)
 - [[Cherubim]] — their wings over the place of the ark (8:6–7)
+- [[Solomon]] — stands, spreads his hands, and prays at the dedication; kneels by its end (8:22–54)
+- [[Moses]] — *as you spoke by Moses your servant* (8:53)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -609,3 +648,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jerusalem]] — the assembly gathered to the king (8:1)
 - [[Horeb]] — where Moses put the tablets in the ark (8:9)
 - [[Egypt]] — the covenant made *when they came out of the land of Egypt* (8:9, 21)
+- [[Jerusalem]] — *the city which you have chosen*, toward which Israel at war and in exile prays (8:44, 48)
+- [[Egypt]] — *the iron furnace* (8:51)

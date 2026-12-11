@@ -290,6 +290,8 @@ Shimei in those verses; see [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2
 - 1 Chronicles 22:9; 29:26–28; Psalm 132:11–12; 2 Kings 20:3; Acts 2:29; 13:36 *(not yet ingested; WEB checked)*
 - [[The Death of Adonijah]] (1 Kings 2:13–25) — the next pericope; the first of the three settlements, and the one David
   did not ask for
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:25) — the promise quoted again with *if only your children take heed
+  to their way*
 
 ## Notes
 

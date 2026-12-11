@@ -279,6 +279,8 @@ David's answer to that reversal is to call himself *your servant* ten times.
 - Psalm 44:1 *(not yet ingested)* — *We have heard with our ears, God*
 - [[David's Last Words]] (2 Samuel 23:5) — the promise called a covenant
 - Psalm 89:3–4 *(not yet ingested)* — the promise called a covenant
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:23–26) — *there is no God like you*; *please let your word be
+  verified*
 
 ## Notes
 

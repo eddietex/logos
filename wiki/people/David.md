@@ -1656,6 +1656,8 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
   finished — 1 Kings 7:51, [[Hiram's Bronze Work]].
 - Dead; the ark brought up out of his city; Solomon quotes Yahweh's choosing of David and *you did well that it was in
   your heart* — 1 Kings 8:1, 15–21, [[The Ark Brought into the Temple]].
+- Named in Solomon's prayer: the promise to him kept *as it is today*, and asked for again with its condition — 1
+  Kings 8:24–26, [[Solomon's Prayer of Dedication]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1822,6 +1824,8 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
 - [[The Building of the Temple]] — 1 Kings 6:12; dead; *my word … which I spoke to David your father*.
 - [[Hiram's Bronze Work]] — 1 Kings 7:51; dead; *the things which David his father had dedicated*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1, 15–20; dead; *I chose David*; *it was in the heart of David my father to build a house*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:24–26; dead; *your servant David my father*; the promise kept *as it
+  is today*, and asked for with its *if*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

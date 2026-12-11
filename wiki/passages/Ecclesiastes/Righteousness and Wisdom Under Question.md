@@ -128,6 +128,7 @@ No named location. The *city* of 7:19 is unnamed. No place page is created.
   city becomes a story of a city delivered by one poor wise man.
 - [[Folly in High Places and Everyday Work]] — Ecclesiastes 10:20; after 7:21–22's servant who
   curses you, the warning not to curse the king or the rich.
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:46) — *for there is no man who doesn't sin*
 
 ## Notes
 

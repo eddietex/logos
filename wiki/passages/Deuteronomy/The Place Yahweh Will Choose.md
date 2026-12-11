@@ -139,6 +139,8 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
   place and serve and eat with his brothers.
 - [[Where It Pleases Him Best - The Runaway Slave and the Place Yahweh Chooses]] — Deuteronomy 23:16;
   the only *yibḥar* in Deuteronomy whose subject is not Yahweh.
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:29, 44, 48) — *the place of which you have said, 'My name shall be
+  there'*; *the city which you have chosen*
 
 ## Notes
 

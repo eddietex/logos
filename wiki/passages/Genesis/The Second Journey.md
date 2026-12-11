@@ -707,6 +707,7 @@ tent and a curse on his grandson.** The chapter closes on ten men relaxing for t
   of 43:32's *"abomination"* turned round.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:24; *let him not see my face*; see
   [[You Shall Not See My Face - Genesis 43.3, Exodus 10.28, 2 Samuel 3.13, and 14.24]]
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:50) — *give them compassion before those who carried them captive*
 
 ## Notes
 

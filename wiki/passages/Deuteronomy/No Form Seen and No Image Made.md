@@ -120,6 +120,8 @@ Source: stored WEB, Deuteronomy 4:15–31. Full unit copied verbatim.
 - [[The Golden Calf Retold - Deuteronomy 9, Psalm 106, and Acts 7]] — the image Israel did make at Horeb.
 - [[Moses Pleads to Cross the Jordan]] — 3:23–29; the refusal Moses reports again at 4:21–22.
 - [[The Creation of the World]] — Genesis 1:14–28, the creatures and lights listed here.
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:48, 51) — *the iron furnace*; return *with all their heart and with
+  all their soul* in the land of the captors
 
 ## Notes
 

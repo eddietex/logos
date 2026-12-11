@@ -12,7 +12,7 @@ tags: [connection]
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:25–29**; *the word that you have spoken concerning your servant, and
   concerning his house, confirm it forever, and do as you have spoken*
 - **1 Chronicles 17:23–27** *(not yet ingested; WEB checked)* — *let the word … be established forever*
-- **1 Kings 8:24–26** *(not yet ingested; WEB checked)* — Solomon: *please let your word be verified, which you spoke to
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:24–26** — Solomon: *please let your word be verified, which you spoke to
   your servant David my father*
 
 ## Analysis

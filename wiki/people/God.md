@@ -3842,6 +3842,22 @@ would build (8:16–19). Solomon blesses him as the God *who spoke with his mout
 (8:15). See [[The Ark Brought into the Temple]], [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]], and [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB
 Exodus 40:34–35; 1 Kings 6:13; 8:1–21.
 
+### *Hear in heaven, your dwelling place* — 1 Kings 8:22–53
+
+Yahweh does not speak or act in Solomon's prayer; everything in the unit is said to him. He is *Yahweh, the God of
+Israel*, and *there is no God like you, in heaven above, or on earth beneath* (8:23), the confession of Deuteronomy
+4:39; he *keeps covenant and loving kindness*, and has *spoken with your mouth, and … fulfilled it with your hand*
+(8:24). The prayer's account of where he is has two halves. *Heaven and the heaven of heavens can't contain you*
+(8:27); and he is asked to keep his *eyes … open toward this house night and day*, the place of which he said *My name
+shall be there* (8:29), and to *hear in heaven, your dwelling place* (8:30). Eight times he is asked to hear in heaven
+and five times to forgive. *You, even you only, know the hearts of all the children of men* (8:39). He is asked to
+hear the foreigner's prayer too, *that all the peoples of the earth may know your name* (8:43). The prayer's last name
+for him is Moses' at the calf, *Lord Yahweh* (8:53; Deuteronomy 9:26). His answer is at 9:3. See
+[[Solomon's Prayer of Dedication]],
+[[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]], and
+[[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]]. Source: stored
+WEB Deuteronomy 4:39; 9:26; 1 Kings 8:22–53; 9:3.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5155,6 +5171,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   in him, to do justice*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:10–21; his glory fills the house in the cloud; does not speak; his words to David quoted by
   Solomon; *Blessed is Yahweh, the God of Israel*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53; addressed throughout; does not speak; *hear in heaven, your
+  dwelling place; and when you hear, forgive*; *Lord Yahweh*.
 
 ## Related people
 

@@ -892,6 +892,16 @@ to God* (8:2). See [[The Death of Shimei]], [[The Oath of Yahweh - Exodus 22.11,
 [[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB Exodus 22:11; 2 Samuel 19:23;
 21:7; 1 Kings 2:36–43; Ecclesiastes 8:2.
 
+### An oath before the altar — 1 Kings 8:31–32
+
+The first of Solomon's seven cases is an oath: *If a man sins against his neighbor, and an oath is laid on him to
+cause him to swear, and he comes and swears before your altar in this house; then hear in heaven, and act, and judge
+your servants* (8:31–32). The law already sent such disputes to *the oath of Yahweh* (Exodus 22:11); the prayer
+locates the oath at the temple altar and asks Yahweh to be its enforcer. It is the only case in the prayer about one
+person and not the nation. See [[Solomon's Prayer of Dedication]] and
+[[No Witness Against Her - Numbers 5, Exodus 22, and Deuteronomy 19]]. Source: stored WEB Exodus 22:11; 1 Kings
+8:31–32.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1169,6 +1179,7 @@ to God* (8:2). See [[The Death of Shimei]], [[The Oath of Yahweh - Exodus 22.11,
   lives, who has established me*.
 - [[The Death of Shimei]] — 1 Kings 2:42–43; *Didn't I adjure you by Yahweh*; *Why then have you not kept the oath of
   Yahweh*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:31–32; an oath sworn before the altar, and Yahweh asked to judge.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

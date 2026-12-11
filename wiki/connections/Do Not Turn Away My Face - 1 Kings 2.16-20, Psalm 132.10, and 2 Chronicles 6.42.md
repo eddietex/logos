@@ -41,7 +41,7 @@ that Solomon would not refuse Bathsheba in words; he refuses the request.
 of your anointed one* (Psalm 132:10) asks that Yahweh not refuse the king of David's line; the psalm goes on to Yahweh's
 oath to David, *If your children will keep my covenant* (132:11–12, recorded on
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]). Chronicles ends Solomon's dedication
-prayer with the same words (2 Chronicles 6:42); 1 Kings 8 ends it differently (stored WEB; not yet ingested). The king
+prayer with the same words (2 Chronicles 6:42); 1 Kings 8 ends it differently, with Moses and the exodus (8:51–53; see [[Solomon's Prayer of Dedication]]). The king
 who in Kings promises not to turn back his mother's face, and does, is the king who in Chronicles asks Yahweh not to
 turn back his.
 

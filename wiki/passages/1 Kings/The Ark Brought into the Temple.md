@@ -289,7 +289,9 @@ forever!* (2 Chronicles 5:11–13, WEB checked). Kings has the priests come out,
 - [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
 - [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]
 - [[Cloud and Fire - From the Sea to the Filled Tabernacle]]
-- 1 Kings 8:22–66; 12:15 *(not yet ingested; stored WEB)*
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:22–53) — *will God in very deed dwell on the earth?*; *hear in heaven,
+  your dwelling place*
+- 1 Kings 8:54–66; 12:15 *(not yet ingested; stored WEB)*
 - 2 Chronicles 1:3–4; 5:2–6:11; 7:1–3; 35:3; Jeremiah 3:16; Ezekiel 10:3–4; 43:4–7; 44:4; Haggai 2:7; Isaiah 63:15;
   Psalm 132:8, 13–14; Acts 7:46–50; Hebrews 9:4; Revelation 15:8 *(not yet ingested; WEB checked)*
 

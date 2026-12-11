@@ -19,7 +19,7 @@ tags: [connection]
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:18–29**; seven times
 - [[Abiathar Banished and Joab Killed]] — **1 Kings 2:26** — *because you bore the Lord Yahweh's ark before David my
   father*. Stored WEB.
-- **1 Kings 8:53** *(not yet ingested; WEB checked)* — the last words of Solomon's prayer, *when you brought our fathers
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:53** — the last words of Solomon's prayer, *when you brought our fathers
   out of Egypt, Lord Yahweh*
 
 ## Analysis
@@ -88,3 +88,9 @@ this verse only; the ark is elsewhere *the ark of Yahweh*, *of God*, *of the cov
 earth* (Joshua 3:13, a different noun, *ʾăḏôn*). It is the one use in the table above that is not in the second person. See
 [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored WEB Joshua 3:13; 1 Kings 2:26. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+**Solomon's prayer ingested (added 2026-12-10).** Solomon's *Lord Yahweh* closes an argument taken from Moses: *they
+are your people, and your inheritance, which you brought out of Egypt* (8:51) is the plea of Deuteronomy 9:26, 29,
+which also opens *Lord Yahweh*. See [[Solomon's Prayer of Dedication]] and
+[[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]]. Source: stored WEB Deuteronomy
+9:26, 29; 1 Kings 8:51–53.

@@ -1315,6 +1315,17 @@ Benaiah's staff each get a sentence (23:18–21). Then the Thirty are only names
 narrator gives the victory to Yahweh (23:10, 12). The king fights in none of it. See [[David's Mighty Men]] and
 [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB 2 Samuel 23:8–39.
 
+### Defeat and the sent army — 1 Kings 8:33–34, 44–45
+
+Solomon's prayer has two war cases. In one Israel is *struck down before the enemy, because they have sinned against
+you* (8:33), the covenant curse of Leviticus 26:17 and Deuteronomy 28:25; the remedy is to turn, confess, and pray *in
+this house*, and the request is *bring them again to the land* (8:34). In the other Israel goes *out to battle against
+their enemy, by whatever way you shall send them*, and prays *toward the city … and toward the house*; Yahweh is asked
+to *maintain their cause* (8:44–45). The first is war as judgment, the second war as commission. See
+[[Solomon's Prayer of Dedication]] and
+[[Struck Before Your Enemies - Leviticus 26, Numbers 14, Deuteronomy 28, and 1 Kings 8]]. Source: stored WEB Leviticus
+26:17; Deuteronomy 28:25; 1 Kings 8:33–34, 44–45.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1579,6 +1590,8 @@ narrator gives the victory to Yahweh (23:10, 12). The king fights in none of it.
 - [[Samson at Gaza]] — Judges 16:2–3; an ambush at the city gate, escaped at midnight.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2–15; the Philistine muster and Israel's scattering.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–10; the rout on Gilboa and its aftermath.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:33–34, 44–45; *struck down before the enemy*; *by whatever way you
+  shall send them*.
 
 ## Related themes
 

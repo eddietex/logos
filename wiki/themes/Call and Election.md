@@ -465,6 +465,17 @@ choice of the city is implied and stated later in the prayer, *the city which yo
 says it here: *but now I have chosen Jerusalem* (2 Chronicles 6:6, WEB checked). See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]. Source: stored WEB
 Deuteronomy 12:5; 1 Kings 8:16, 44, 48.
 
+### *You separated them … to be your inheritance* — 1 Kings 8:51–53
+
+Solomon's last argument for Israel in exile is its election: *they are your people, and your inheritance, which you
+brought out of Egypt, from the middle of the iron furnace* (8:51), and *you separated them from among all the peoples
+of the earth, to be your inheritance, as you spoke by Moses your servant* (8:53). The first is Moses' plea after the
+calf (Deuteronomy 9:26, 29) and Deuteronomy 4:20; the second Leviticus 20:24, 26, *I … have set you apart from the
+peoples, that you should be mine*. Earlier in the chapter the choice was of David (8:16); at the end it is of the
+people, from before the house was built. See [[Solomon's Prayer of Dedication]] and
+[[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]]. Source: stored WEB Leviticus
+20:24, 26; Deuteronomy 4:20; 9:26, 29; 1 Kings 8:16, 51–53.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -651,6 +662,8 @@ Deuteronomy 12:5; 1 Kings 8:16, 44, 48.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:14; *a man after his own heart*, sought and appointed.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:6; *Gibeah of Saul, the chosen of Yahweh*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:16; *I chose no city … but I chose David to be over my people Israel*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:51–53; *your people, and your inheritance*; *you separated them from
+  among all the peoples*.
 
 ## Related themes
 

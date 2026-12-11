@@ -13,7 +13,7 @@ tags: [connection]
 - **1 Chronicles 21:12** *(not yet ingested; WEB checked)* — *either three years of famine; or three months to be consumed
   before your foes, while the sword of your enemies overtakes you; or else three days the sword of Yahweh, even
   pestilence in the land*
-- **1 Kings 8:37** *(not yet ingested; WEB checked)* — *If there is famine in the land, if there is pestilence … if their
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:37** — *If there is famine in the land, if there is pestilence … if their
   enemy besieges them in the land of their cities; whatever plague, whatever sickness there is*
 - **2 Chronicles 20:9** *(not yet ingested; WEB checked)* — *If evil comes on us—the sword, judgment, pestilence, or
   famine—we will stand before this house*

@@ -834,6 +834,19 @@ and Aaron's rod in it, where Exodus 16:34 and Numbers 17:10 put them *before the
 [[Manna and Quail]]. Source: stored WEB Exodus 16:34; Numbers 17:10; 1 Kings 2:4; 6:12; 8:1–21. Hebrews 9:4 at
 bible-api.com, 2026-12-10.
 
+### *Who keeps covenant and loving kindness* — 1 Kings 8:23–26
+
+Solomon opens his prayer with Deuteronomy's formula, *who keeps covenant and loving kindness*, but changes who it is
+kept with: not *them who love him and keep his commandments* (Deuteronomy 7:9) but *your servants, who walk before you
+with all their heart* (8:23), the language of the promise to David. Then he asks for that promise with its condition
+stated, *if only your children take heed to their way, to walk before me as you have walked before me* (8:25), the
+third time Kings has quoted it with an *if* (2:4; 6:12). Nehemiah and Daniel, praying from exile, use Deuteronomy's
+wording again (Nehemiah 1:5; Daniel 9:4). The covenant at Horeb returns at the prayer's close, as the separation of
+Israel *to be your inheritance, as you spoke by Moses* (8:53). See [[Solomon's Prayer of Dedication]],
+[[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB Deuteronomy 7:9; 1
+Kings 2:4; 6:12; 8:23–26, 53. Nehemiah 1:5; Daniel 9:4 at bible-api.com, 2026-12-10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1160,6 +1173,8 @@ bible-api.com, 2026-12-10.
 - [[The Building of the Temple]] — 1 Kings 6:12–13, 19; *the ark of Yahweh's covenant*; *I will establish my word with
   you* — if.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1, 6, 9, 21; the ark of the covenant; *nothing in the ark except the two stone tablets*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:23–26; *who keeps covenant and loving kindness with your servants*;
+  the promise asked for with its *if*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

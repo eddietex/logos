@@ -39,7 +39,7 @@ tags: [connection]
 - **Job 7:17–18** — Job's own *what is man*, which is neither the friends' nor the psalm's —
   [[The Arrows of the Almighty]]
 - **Psalm 130:3; 143:2; Proverbs 20:9; Ecclesiastes 7:20; 1 Kings 8:46** — the canon's other
-  statements that no one is clean
+  statements that no one is clean; for 1 Kings 8:46 see [[Solomon's Prayer of Dedication]]
 - **Romans 3:10–12, 23** — Paul's catena, and *"all have sinned"*
 - **Job 42:7** ([[The Restoration of Job]]) — *"you have not spoken of me the thing that is right"*
 
@@ -152,6 +152,16 @@ where it came from: God made man upright, but they search for many schemes. See
 
 See [[Righteousness and Wisdom Under Question]]. Sources: stored WEB Ecclesiastes 7:15, 20, 29;
 1 Kings 8:46 verified as above. No source-language claim.
+
+### 1 Kings 8:46 in context
+
+*If they sin against you (for there is no man who doesn't sin)* (8:46). In the WLC the clause *ʾên ʾāḏām ʾăšer
+lōʾ-yeḥĕṭāʾ* stands only here, at 2 Chronicles 6:36, and at Ecclesiastes 7:20. Solomon uses it neither as a verdict
+nor as a diagnosis but as a planning assumption: it opens the last case of his prayer, in which the people sin, go
+into captivity, repent, and are to be heard and forgiven (8:46–50). The universal is the ground of a petition for
+mercy, not of an accusation — the use this page sets against the friends' in Job. See
+[[Solomon's Prayer of Dedication]]. Source: stored WEB Ecclesiastes 7:20; 1 Kings 8:46–50. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-10.
 
 ## Significance
 

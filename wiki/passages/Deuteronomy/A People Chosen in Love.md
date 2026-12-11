@@ -96,6 +96,8 @@ Complete unit, copied from the stored WEB:
 - [[A Holy People and Its Food]] — Deuteronomy 14:2 repeats 7:6 almost word for word, as the ground
   of the food laws.
 - [[The Nations Left to Test Israel]] — Judges 3:5–6; daughters taken and given, and their gods served, with the verbs of 7:3–4.
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:23) — *who keeps covenant and loving kindness with your servants, who
+  walk before you with all their heart*
 
 ## Notes
 

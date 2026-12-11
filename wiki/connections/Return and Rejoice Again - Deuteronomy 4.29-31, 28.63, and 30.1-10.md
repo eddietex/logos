@@ -43,6 +43,12 @@ the divine promise together.
 Sources: stored WEB Deuteronomy 4:29–31, 28:63–64, 29:4, 30:1–10. Hebrew lemma checked in the Open
 Scriptures WLC (morphhb, GitHub), Deuteronomy 28:63 and 30:9, retrieved 2026-11-10.
 
+**Solomon's prayer (added 2026-12-10).** 1 Kings 8:47–48 takes up Deuteronomy 30's vocabulary for the turning in
+exile: *if they repent* (*wəhēšîḇû ʾel-libbām*, *bring back to their heart*), as Deuteronomy 30:1's *call them to
+mind*, and *return to you with all their heart and with all their soul*, as 30:2. It does not take up 30:3–5's
+gathering: the request is forgiveness and compassion from the captors (8:50). See [[Solomon's Prayer of Dedication]].
+Source: stored WEB Deuteronomy 30:1–5; 1 Kings 8:46–50. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Significance
 
 The threatened end of [[Curses for Disobedience]] is not the end of Deuteronomy's account. The

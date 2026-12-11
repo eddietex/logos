@@ -862,6 +862,19 @@ dwelling place* (8:39, 43, 49). The house is *for the name of Yahweh* (8:17–20
 place. See [[The Ark Brought into the Temple]], [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]], [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]], and [[Thick Darkness - Exodus 20.21, 2 Samuel 22.10, and 1 Kings 8.12]]. Source: stored WEB Exodus 15:17; 25:15; 40:34–35; 1 Kings 8:1–21, 27, 39, 43,
 49. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Will God in very deed dwell on the earth?* — 1 Kings 8:27–30
+
+Fourteen verses after calling the house *a place for you to dwell in forever* (8:13), Solomon asks *will God in very
+deed dwell on the earth? Behold, heaven and the heaven of heavens can't contain you; how much less this house that I
+have built!* (8:27). The prayer does not withdraw the house; it redefines it. Yahweh's *name* is there (8:29,
+Deuteronomy 12:11), his *eyes* are open toward it, and his dwelling place is heaven — *hear in heaven, your dwelling
+place* (8:30, 39, 43, 49). The chapter holds both statements and does not reconcile them. Stephen later answers the
+question with Isaiah 66:1, *the Most High doesn't dwell in temples made with hands* (Acts 7:48). See
+[[Solomon's Prayer of Dedication]],
+[[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]], and
+[[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]]. Source: stored WEB Deuteronomy 12:11; 1 Kings
+8:13, 27–30. Acts 7:47–50 at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1035,6 +1048,8 @@ place. See [[The Ark Brought into the Temple]], [[The Glory Filled the House - E
   table, and ten lampstands in the house.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1–21; the ark *to its place*; the cloud and glory fill the house; *a house of habitation, a place
   for you to dwell in forever*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:27–30, 39, 43, 49; *heaven and the heaven of heavens can't contain
+  you*; *heaven, your dwelling place*.
 
 ## Related themes
 

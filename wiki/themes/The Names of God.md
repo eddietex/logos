@@ -405,6 +405,17 @@ The name dwells in the house; the prayer will put Yahweh's own dwelling in heave
 [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]. Source: stored WEB Deuteronomy 12:5, 11; 2 Samuel
 7:13; 1 Kings 8:13, 16–20, 27, 39.
 
+### *My name shall be there* — 1 Kings 8:29–53
+
+In Solomon's prayer the house holds Yahweh's *name* and not Yahweh: *the place of which you have said, 'My name shall
+be there'* (8:29), Deuteronomy's *to cause his name to dwell there* (12:11). Israel in trouble is to *confess your
+name* (8:33, 35); the foreigner comes *for your name's sake* and has heard of *your great name* (8:41–42), so that
+*all the peoples of the earth may know your name* and know *that this house … is called by your name* (8:43). The
+prayer's address moves from *Yahweh, the God of Israel* (8:23) and *Yahweh my God* (8:28) to *Lord Yahweh* (*ʾăḏōnāy
+YHWH*, 8:53), Moses' address after the calf (Deuteronomy 9:26). See [[Solomon's Prayer of Dedication]],
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]], and
+[[Lord Yahweh - The Address of Abram, Moses, and David]]. Source: stored WEB Deuteronomy 9:26; 12:11; 1 Kings 8:23–53.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -656,6 +667,8 @@ The name dwells in the house; the prayer will put Yahweh's own dwelling in heave
 - [[A Prophet Like Moses]] — Deuteronomy 18:19–22; the prophet speaks *"in my name"*; the false one *"in the name of other gods"* (20).
 - [[Samuel's Farewell Address]] — 1 Samuel 12:22; *for his great name's sake*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:16–20; *a house for the name of Yahweh, the God of Israel*, five times.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:29–53; *My name shall be there*; *confess your name*; *called by your
+  name*; *Lord Yahweh*.
 
 ## Related themes
 

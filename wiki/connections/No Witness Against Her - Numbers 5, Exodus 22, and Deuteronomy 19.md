@@ -12,7 +12,7 @@ tags: [connection]
 - **Deuteronomy 17:6** — [[Judges, Worship, and Difficult Cases]]: *"At the mouth of one witness he shall not be put to death."*
 - **Deuteronomy 19:15** — [[Landmarks, Witnesses, and False Testimony]]: *"At the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established."*
 - **Deuteronomy 22:13–19** — [[Marriage Accusations and Sexual Offenses]]: the husband who gives his wife *"a bad name"*.
-- **1 Kings 8:31–32** *(not yet ingested; WEB verified)* — an oath before the altar, and Yahweh asked to judge, *"condemning the wicked … and justifying the righteous"*.
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:31–32** — an oath before the altar, and Yahweh asked to judge, *"condemning the wicked … and justifying the righteous"*.
 
 ## Analysis
 

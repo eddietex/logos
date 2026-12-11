@@ -1,0 +1,63 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17
+
+## Passages involved
+
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:41–43**: *Moreover concerning the foreigner, who is not of your
+  people Israel … hear in heaven … and do according to all that the foreigner calls to you for; that all the peoples
+  of the earth may know your name, to fear you, as do your people Israel* (stored WEB)
+- **1 Kings 10:1–9** *(not yet ingested; stored WEB)* — *When the queen of Sheba heard of the fame of Solomon
+  concerning Yahweh's name, she came*
+- **1 Kings 11:1, 8** *(not yet ingested; stored WEB)* — *king Solomon loved many foreign women*; *all his foreign
+  wives, who burned incense and sacrificed to their gods*
+- **2 Kings 5:15–17** *(not yet ingested; WEB checked)* — Naaman: *I know that there is no God in all the earth, but
+  in Israel*
+- **Nehemiah 13:26** *(not yet ingested; WEB checked)* — *foreign women caused even him to sin*
+- **Isaiah 56:6–7** *(not yet ingested; WEB checked)* — *the foreigners who join themselves to Yahweh … my house will
+  be called a house of prayer for all peoples*
+- **Mark 11:17** *(not yet ingested; WEB checked)* — *My house will be called a house of prayer for all the nations*
+- [[The Eunuch and the Foreigner - Deuteronomy 23.1-8 and Isaiah 56.3-7]]
+
+## Analysis
+
+**The one case without sin.** Six of Solomon's seven cases involve Israel's sin or Israel's need. The fifth does not:
+*the foreigner* (*hannoḵrî*), *not of your people Israel*, who *comes out of a far country for your name's sake (for
+they shall hear of your great name, and of your mighty hand, and of your outstretched arm)* (8:41–42). He has heard
+the exodus — the *mighty hand* and *outstretched arm* are Deuteronomy's (4:34; 26:8). Solomon asks no confession of
+him and attaches no condition: *do according to all that the foreigner calls to you for* (8:43). The purpose is
+universal, *that all the peoples of the earth may know your name, to fear you, as do your people Israel*, and it is
+repeated in the blessing that follows, *that all the peoples of the earth may know that Yahweh himself is God. There
+is no one else* (8:60).
+
+**Who comes.** Kings' next story of a foreigner who hears and comes from far off is the queen of Sheba, who *heard of
+the fame of Solomon concerning Yahweh's name* (10:1) and blesses Yahweh (10:9). Naaman the Aramean comes for healing
+and leaves confessing, *there is no God in all the earth, but in Israel*, and asks for earth to take home to worship
+on (2 Kings 5:15–17). Neither prays toward the house.
+
+**The same noun, the other way.** *Noḵrî* returns in Kings three chapters later: *king Solomon loved many foreign
+women* (*nāšîm noḵriyyôṯ*, 11:1), and *so he did for all his foreign wives, who burned incense and sacrificed to their
+gods* (11:8). The king who prayed that the foreigner would come to know Yahweh's name built high places for the
+foreigners' gods. Nehemiah draws the lesson for his own day: *Didn't Solomon king of Israel sin by these things? …
+Nevertheless foreign women caused even him to sin* (Nehemiah 13:26). In the WLC *noḵrî* appears in Kings only at 8:41,
+43 and 11:1, 8. The wiki records the pairing; Kings does not comment on it.
+
+**Isaiah, and Mark.** Isaiah 56 promises the house to *the foreigners who join themselves to Yahweh* (*bənê hannēḵār*,
+the related noun), whose sacrifices *will be accepted on my altar; for my house will be called a house of prayer for
+all peoples* (56:6–7). Solomon asked that the foreigner be heard; Isaiah has him brought in. Jesus, clearing the
+temple courts, quotes Isaiah: *Isn't it written, 'My house will be called a house of prayer for all the nations?' But
+you have made it a den of robbers!* (Mark 11:17).
+
+## Significance
+
+Solomon's prayer is the first text to set a non-Israelite's prayer inside the temple's purpose. Kings then shows the
+same king undone by *foreign* women, and the prophets and the Gospels take up the house's purpose for the nations. See
+[[The Nations]], [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]], and
+[[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]].
+
+Sources: stored WEB Deuteronomy 4:34; 26:8; 1 Kings 8:41–43, 60; 10:1, 9; 11:1, 8. 2 Kings 5:15–17; Nehemiah 13:26;
+Isaiah 56:6–7; Mark 11:17 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, lemma *noḵrî* (5237) and *nēḵār* (5236).

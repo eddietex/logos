@@ -878,6 +878,18 @@ say what the sin was. When he sees the angel he adds a third verb, *I have sinne
 The same chapter says the anger was *against Israel* before the order was given (24:1); the two statements stand
 together, unresolved. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *There is no man who doesn't sin* — 1 Kings 8:46–47
+
+The last of Solomon's seven cases opens with a parenthesis: *If they sin against you (for there is no man who doesn't
+sin)* (8:46). In the WLC the clause stands only there, at 2 Chronicles 6:36, and at Ecclesiastes 7:20. It comes in a
+prayer that began with Yahweh keeping covenant *with your servants, who walk before you with all their heart* (8:23),
+and it assumes that the people praying in the house will sin, be defeated, lose rain, and go into exile. The
+confession it writes for them is three verbs, *We have sinned, and have done perversely; we have dealt wickedly*
+(8:47), repeated at Psalm 106:6 and Daniel 9:5. Sin in the prayer is named as the cause of defeat and drought (8:33,
+35), but not of plague (8:37). See [[Solomon's Prayer of Dedication]] and [[What Is Man That He Should Be Clean]].
+Source: stored WEB Ecclesiastes 7:20; 1 Kings 8:23, 33–47. Psalm 106:6; Daniel 9:5 at bible-api.com, 2026-12-10.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1196,6 +1208,8 @@ together, unresolved. See [[David's Census and the Threshing Floor]]. Source: st
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:15–16; the withheld wage as *"sin to you"*, and each man's own sin.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10, 19–23; the confession, the request named as evil, and prayerlessness named as sin.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10, 17; *I have sinned greatly*; *I have done perversely*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:46–47; *there is no man who doesn't sin*; *We have sinned, and have
+  done perversely*.
 
 ## Related themes
 

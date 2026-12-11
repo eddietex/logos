@@ -287,6 +287,17 @@ WLC, 2026-12-09.
 punishments, and the chapter ends with the plague stopped and *Yahweh was entreated for the land* (24:25). See [[David's Census and the Threshing Floor]].
 Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *When you hear, forgive* — 1 Kings 8:30–50
+
+Solomon's prayer asks for forgiveness five times — *sālaḥ* at 8:30, 34, 36, 39, and 50 (WLC) — and in each case the
+forgiveness follows prayer *toward this place* and, in the national cases, turning and confession: *if they turn again
+to you, and confess your name* (8:33); *turn from their sin* (8:35); *We have sinned, and have done perversely; we
+have dealt wickedly* (8:47). The first request is general, *when you hear, forgive* (8:30), before any case is named.
+No sacrifice is attached to any of them. The last asks forgiveness for *all their transgressions* in exile, with
+compassion from the captors (8:50). See [[Solomon's Prayer of Dedication]] and
+[[If They Confess Their Iniquity - Leviticus 26.40-45, 1 Kings 8, Daniel 9, and Nehemiah 9]]. Source: stored WEB 1
+Kings 8:30–50. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–23; *Don't let my lord impute iniquity to me*; *You will not die*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; *the king kissed Absalom*, without a word.
@@ -368,6 +379,7 @@ Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026
 - [[Vows of Men and Women]] — Numbers 30:5, 8, 12; *Yahweh will forgive her*, with no offering
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:8; *"Forgive, Yahweh, your people Israel"* — *kipper*, not *sālaḥ*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *put away, I beg you, the iniquity of your servant*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:30, 34, 36, 39, 50; *when you hear, forgive*.
 
 ## Related themes
 

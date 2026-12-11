@@ -573,6 +573,26 @@ is the verb of *Yahweh has established* (*wayyāqem*) his word in the same verse
 6:12) is not repeated here; it returns in the prayer (8:25). See [[The Ark Brought into the Temple]], [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]], and [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]]. Source: stored WEB 1 Kings
 8:1–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Will God in very deed dwell on the earth?* — 1 Kings 8:22–53
+
+Solomon *stood before Yahweh's altar … and spread out his hands toward heaven* (8:22), and by the end he is *kneeling
+on his knees* (8:54). It is the longest speech he makes. He praises Yahweh as the God *who keeps covenant and loving
+kindness with your servants, who walk before you with all their heart* (8:23) — Deuteronomy's formula, with *love* and
+*commandments* replaced by the language of the promise to David — and asks him to keep that promise, quoting it for
+the first time in his own voice with its condition: *if only your children take heed to their way* (8:25). Then he
+asks the question that limits the house he has just called Yahweh's dwelling *forever* (8:13): *will God in very deed
+dwell on the earth? Behold, heaven and the heaven of heavens can't contain you; how much less this house that I have
+built!* (8:27). The house becomes a place to pray *toward*, and seven cases follow, each answered with *hear in
+heaven*. Two of them bear on his own story. The foreigner's case asks Yahweh to hear *the foreigner* (*hannoḵrî*)
+*that all the peoples of the earth may know your name* (8:41–43); 11:1 will begin *king Solomon loved many foreign
+women*, *nāšîm noḵriyyôṯ*, with the same noun. The captivity case begins *for there is no man who doesn't sin* (8:46),
+said by the king whose heart will be turned (11:4). He ends with Moses' argument after the calf: *they are your
+people, and your inheritance, which you brought out of Egypt* (8:51; Deuteronomy 9:26, 29). See
+[[Solomon's Prayer of Dedication]], [[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]],
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]], and
+[[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]]. Source: stored WEB
+Deuteronomy 9:26, 29; 1 Kings 8:22–54; 11:1–4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -628,6 +648,9 @@ is the verb of *Yahweh has established* (*wayyāqem*) his word in the same verse
 - Assembles Israel at the feast of the seventh month and brings the ark from David's city into the inner sanctuary;
   sacrifices past counting; the cloud fills the house; *I have surely built you a house of habitation*; blesses Yahweh
   for the promise kept — 1 Kings 8:1–21, [[The Ark Brought into the Temple]].
+- Stands before the altar with his hands spread toward heaven and prays at the dedication: *there is no God like you*;
+  the promise to David asked for with its *if*; *will God in very deed dwell on the earth?*; seven cases, each with
+  *hear in heaven* — 1 Kings 8:22–53, [[Solomon's Prayer of Dedication]].
 
 ## Appears in
 
@@ -748,6 +771,12 @@ is the verb of *Yahweh has established* (*wayyāqem*) his word in the same verse
   habitation*; *I have risen up in the place of David my father*.
 - [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]
 - [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]]
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53; stands, spreads his hands, and prays; *will God in very deed
+  dwell on the earth?*; *hear in heaven … and forgive*; *there is no man who doesn't sin*.
+- [[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]]
+- [[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]]
+- [[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]]
+- [[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]]
 
 ## Related people
 

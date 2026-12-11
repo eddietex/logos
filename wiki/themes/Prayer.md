@@ -645,6 +645,21 @@ therefore an understanding heart to judge your people* (3:6–9). *This request 
 what he did not ask for (3:11). See [[Solomon Asks for Wisdom]] and
 [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]. Source: stored WEB 1 Kings 3:5–11.
 
+### *Toward this place* — 1 Kings 8:22–53
+
+Solomon's prayer turns the temple into an address. He *spread out his hands toward heaven* (8:22), Moses' gesture at
+Exodus 9:29, and asks that Yahweh's *eyes may be open toward this house night and day … to listen to the prayer which
+your servant prays toward this place* (8:29). Seven cases follow, each a situation in which someone prays *in* or
+*toward* the house, each answered by *hear in heaven*: an oath at the altar, defeat, drought, plague, a foreigner,
+war, and captivity (8:31–51). The direction of prayer lengthens with the distance — *in this house*, *toward this
+place*, *toward the city*, *toward their land* (8:33, 35, 44, 48) — and the hearing is always in heaven. In none of
+the cases is a sacrifice named; the act is prayer, with confession and turning. Later prayers take the instruction
+literally: Jehoshaphat quotes it in the house (2 Chronicles 20:9), Jonah looks *toward your holy temple* from the deep
+(Jonah 2:4), and Daniel kneels with his windows *open … toward Jerusalem* (Daniel 6:10). See
+[[Solomon's Prayer of Dedication]], [[Toward This Place - 1 Kings 8.29-48, Jonah 2.4-7, and Daniel 6.10]], and
+[[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]]. Source: stored WEB Exodus 9:29; 1 Kings 8:22–54. 2
+Chronicles 20:9; Jonah 2:4; Daniel 6:10 at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -893,6 +908,8 @@ what he did not ask for (3:11). See [[Solomon Asks for Wisdom]] and
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1, 14; *sought the face of Yahweh*; *God answered prayer for the land*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10, 17, 25; confession, intercession, and *Yahweh was entreated for the land*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:5–11; *Ask*; the prayer that *pleased the Lord*.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53; the house as the place prayer is made toward; *hear in heaven*
+  eight times.
 
 ## Related themes
 

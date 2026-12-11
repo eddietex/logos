@@ -944,6 +944,8 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
 - [[The Building of the Temple]] — 1 Kings 6:1; *the four hundred and eightieth year after the children of Israel had
   come out of the land of Egypt*: the temple dated from the exodus.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:9, 16, 21; the exodus as the date of the Horeb covenant and of Yahweh's choosing.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:51, 53; *out of Egypt, from the middle of the iron furnace*; *when
+  you brought our fathers out of Egypt*.
 
 ## Related places
 
@@ -1050,3 +1052,6 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
   [[The Four Hundred and Eightieth Year - 1 Kings 6.1, Judges 11.26, and Acts 13.19-20]]
 - The exodus named three times at the temple's dedication, as the date of the covenant in the ark — 1 Kings 8:9, 16,
   21, [[The Ark Brought into the Temple]]
+- Named at the close of Solomon's prayer as *the iron furnace* from which Yahweh took his people and his inheritance —
+  1 Kings 8:51, 53, [[Solomon's Prayer of Dedication]]; see
+  [[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]]

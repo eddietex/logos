@@ -353,6 +353,8 @@ there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you 
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1, 15; the wall not yet built; Solomon before the ark.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1; the assembly gathered to the king in Jerusalem.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:44, 48; not named; *the city which you have chosen*, toward which the
+  soldier and the exile pray.
 
 ## Related places
 
@@ -400,3 +402,5 @@ there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you 
   [[Solomon Asks for Wisdom]]
 - All Israel assembled to Solomon at the feast of the seventh month; the ark brought into the temple — 1 Kings 8:1–21,
   [[The Ark Brought into the Temple]]
+- Solomon prays that Israel at war and in exile may pray *toward the city which you have chosen* — 1 Kings 8:44, 48,
+  [[Solomon's Prayer of Dedication]]

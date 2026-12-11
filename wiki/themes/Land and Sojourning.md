@@ -1250,6 +1250,17 @@ the covenant blessing of Leviticus 25:18–19 and 26:5. See [[From the River of 
 [[Solomon's Officials and Provisions]]. Source: stored WEB Genesis 15:18; Leviticus 25:18–19; 26:5; 1 Kings 4:21–25.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Captive *far off or near* — 1 Kings 8:34, 46–50
+
+Solomon's prayer, spoken at the height of the kingdom, imagines its loss. Defeated Israel is to be brought *again to
+the land which you gave to their fathers* (8:34); sinning Israel is carried *away captive to the land of the enemy,
+far off or near* (8:46), and from there is to pray *toward their land, which you gave to their fathers* (8:48). The
+captivity case asks forgiveness and compassion from the captors, not return (8:50) — narrower than Deuteronomy 30:3–5,
+which promises gathering. 2 Kings ends with both kingdoms carried away (2 Kings 17:6; 25:21). See
+[[Solomon's Prayer of Dedication]] and
+[[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]]. Source:
+stored WEB Deuteronomy 30:3–5; 1 Kings 8:34, 46–50. 2 Kings 17:6; 25:21 at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1745,6 +1756,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:7; Israel abandons its cities, and the Philistines live in them.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:3, 5, 14; *Yahweh's inheritance*; *God answered prayer for the land*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:21–25; the bounds of rule, and the land at peace.
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:34, 46–50; *bring them again to the land*; captivity *far off or
+  near*; prayer *toward their land*.
 
 ## Related themes
 

@@ -16,7 +16,7 @@ tags: [connection]
 - [[The Defeat at Hormah]] — Numbers 14:42
 - Deuteronomy 1:42; 28:7, 25 (stored WEB; both blessing and curse now ingested)
 - [[The Ark Is Captured]] — 1 Samuel 4:2, 3, 10
-- 1 Kings 8:33; 2 Chronicles 6:24 *(WEB checked for 1 Kings, not yet ingested)*
+- [[Solomon's Prayer of Dedication]] — 1 Kings 8:33–34; 2 Chronicles 6:24 *(Chronicles not yet ingested; WEB checked)*
 
 ## Analysis
 
@@ -52,6 +52,14 @@ confess sin nor turn; they send for the ark, and the Niphal returns, *Israel was
 Deuteronomy 28:7 supplies the positive counterpart to 28:25: enemies rising against Israel are defeated and flee in seven directions. In verse 25 Israel instead flees in seven directions. Both clauses are verified in the stored WEB; both units are now ingested. The contrast concerns which side suffers defeat, not a new account of a battle.
 
 Source: stored WEB Deuteronomy 28:1–14 and the comparison verses cited above.
+
+### Solomon's prayer ingested — 1 Kings 8:33–34
+
+The defeat case is the second of the prayer's seven: *When your people Israel are struck down before the enemy,
+because they have sinned against you; if they turn again to you, and confess your name, and pray and make supplication
+to you in this house; then hear in heaven, and forgive the sin of your people Israel, and bring them again to the land
+which you gave to their fathers* (8:33–34). It is the only one of the seven to ask for return to the land; the
+captivity case does not (8:46–50). See [[Solomon's Prayer of Dedication]]. Source: stored WEB 1 Kings 8:33–50.
 
 ## Significance
 
