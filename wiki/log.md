@@ -34714,3 +34714,83 @@ bible-api.com (`translation=web`), 2026-12-11, not stored: 2 Kings 10:10; 14:25;
 Psalm 27:9; 94:14; 119:36; 132:8, 14; Isaiah 27:12; 32:14; Jeremiah 12:7; Amos 1:1; 6:14; Zechariah 14:16; John 7:2,
 37; Hebrews 13:5. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *Yahweh Appears to
 Solomon Again* (9:1–9).
+
+## [2026-12-11] ingest | 1 Kings 9.1-9 — Yahweh Appears to Solomon Again
+
+Unattended run (`/ingest auto`). *When Solomon had finished the building of Yahweh's house, the king's house, and all
+Solomon's desire* (9:1); *Yahweh appeared to Solomon the second time, as he had appeared to him at Gibeon* (9:2); *I
+have heard your prayer and your supplication … I have made this house holy … to put my name there forever; and my eyes
+and my heart shall be there perpetually* (9:3); *As for you, if you will walk before me, as David your father walked,
+in integrity of heart, and in uprightness … then I will establish the throne of your kingdom over Israel forever … There
+shall not fail from you a man on the throne of Israel* (9:4–5); *But if you turn away from following me, you or your
+children … and go and serve other gods* (9:6); Israel cut off from the land, the house cast *out of my sight*, Israel *a
+proverb and a byword among all peoples* (9:7); the passers-by *astonished* and hissing, *Why has Yahweh done this to
+this land, and to this house?* and the answer, *Because they abandoned Yahweh their God … Therefore Yahweh has brought
+all this evil on them* (9:8–9). New passage [[Yahweh Appears to Solomon Again]]; new connections
+[[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]] (parallel),
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]] (verbal parallel),
+[[A Proverb and a Byword - Deuteronomy 28.37, 1 Kings 9.7, and Jeremiah 24.9]] (phrase), and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]] (prophecy → fulfillment). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, places); people [[Solomon]] and [[God]] (new 1 Kings
+9:1–9 sections, timeline, Appears in) and [[David]] (timeline, Appears in); places [[Gibeon]] (new section, Appears
+in, Events here) and [[Egypt]] (Appears in, Events here); themes [[The Dwelling of God]], [[Holiness]], [[Prayer]],
+[[Walking with God]], [[Integrity]], [[Kingship and Empire]], [[Covenant]], [[Law and Obedience]], [[Idolatry]],
+[[Land and Sojourning]], [[Curse]], [[The Nations]], and [[Judgment]] (each a section and a key-passage line);
+connections [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]] (passage line linked; *the
+if in Yahweh's own voice* section), [[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]]
+(the answer at 9:5), [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]] (the second appearance),
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]] (*not yet ingested* line replaced; *tōm*
+section), [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]] (*not yet ingested*
+replaced; *all this evil* section), [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]] (Cain's two losses
+at 9:7), and [[Shiloh Forsaken - 1 Samuel 4, Psalm 78.60-64, and Jeremiah 7.12-14]] (9:7 and Jeremiah 7:15);
+cross-references in passages [[Solomon's Prayer of Dedication]], [[Solomon Blesses the Assembly]], and
+[[Solomon's Palace]] (*not yet ingested* references to 9:1–9 replaced with links), [[Solomon Asks for Wisdom]] (the
+second appearance linked; a stale *not yet ingested* line for 6:1 and 7:1–12 replaced with links to
+[[The Building of the Temple]] and [[Solomon's Palace]]), [[Curses for Disobedience]],
+[[The Covenant in Moab and the Hidden Things]], [[Joshua's Farewell to the Leaders]], and [[Cain and Abel]]. Indexes:
+[[books/index|Books]] (1 Kings 20 / 50), three people rows (A–E, F–M, N–Z), two place rows, thirteen theme rows, four
+new connection rows (O–S once, T–Z three times) and seven revised (D–H three times, I–N twice, O–S twice), and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 596 passages, 526 people, 677 places, 88 themes, 1224
+connections).
+
+Judgment calls: boundary 9:1–9 as planned — 9:1's time clause opens the scene and 9:10's *At the end of twenty years*
+opens the next. Title as planned, from 9:2's *the second time*. 2 Chronicles 7:11–22 is not ingested; a same-titled
+page there would put both in the `(Book)` form. No pages for the passers-by, the house as a place (carried by
+[[The Dwelling of God]]), or the proverb and byword as a theme. The *ʿelyôn* of 9:8 is read as the WEB and Chronicles
+read it (*so high*); the proposed emendation to *ruins* (after Micah 3:12) is recorded as a proposal, not checked
+against any manuscript or version. The two *mēʿal pənê* of 9:7 and Genesis 4:14, Solomon's *šillaḥ mēʿal pānay* and
+Jeremiah 15:1, and Solomon's *proverbs* (4:32) and Israel's *proverb* (9:7) are recorded as shared words, not as
+claims of allusion.
+
+Tensions in the text, recorded and left open: 9:1 places the appearance after the palace — thirteen years after the
+house was finished, by 6:38, 7:1, and 9:10 — while 9:3 answers the dedication prayer, and Kings gives the dedication no
+year (2 Chronicles 7:11–12 has the same sequence); the promise is singular to Solomon and the threat plural, *you or
+your children*, with its penalty on Israel and the house rather than on the throne; Yahweh quotes as his own promise
+(*as I promised to David your father*, 9:5) the conditional form the oracle of 2 Samuel 7 does not contain, the flag
+already standing on [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]; David is named the
+measure of *integrity of heart* though 2 Samuel tells his adultery and murder, and Kings itself will name the
+exception (15:5); Kings' answer takes up none of the prayer's cases, which Chronicles' does (2 Chronicles 7:13–15);
+Kings' *Yahweh their God* against Deuteronomy's and Jeremiah's *the covenant* as what was abandoned; Kings' *promised*
+against Chronicles' *covenanted* (7:18). Corrections caught before commit: a draft said Kings had told David's
+adultery and murder — it is 2 Samuel, and the page says so; a draft gave Chronicles' question as *lāmmâ* — the WLC has
+*bammeh* (2 Chronicles 7:21); a draft described Jeremiah 24:9's people loosely — 24:8 names Zedekiah, *the remnant of
+Jerusalem*, and *those who dwell in the land of Egypt*, and the page quotes it; a draft marked 2 Kings 24:3 as read in
+the WLC only — its WEB was then checked and quoted.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma and consonantal searches): *ḥēšeq* (2837) only 1 Kings
+9:1, 19; 2 Chronicles 8:6; Isaiah 21:4; *təḥinnâ* (8467) in Kings only 8:28, 30, 38, 45, 49, 52, 54; 9:3; *lāśûm
+šəmô/šəmî šām* at Deuteronomy 12:21; 14:24; 1 Kings 9:3; 11:36; *ʿênay wəlibbî* only 1 Kings 9:3; 2 Chronicles 7:16;
+*hiqdaštî* at Numbers 3:13; 8:17; Judges 17:3; 1 Kings 9:3, 7; 2 Chronicles 7:16, 20; Jeremiah 1:5; *tōm* with
+*lēḇ*/*lēḇāḇ* at Genesis 20:5, 6; 1 Kings 9:4; Psalm 78:72; 101:2; *yōšer* (3476) fourteen verses including
+Deuteronomy 9:5 and 1 Kings 9:4; *nirʾâ … paʿămāyim* only 1 Kings 11:9; *mēʿal pənê hāʾăḏāmâ* in thirteen verses, with
+*kārat* only 1 Samuel 20:15; 1 Kings 9:7; Zephaniah 1:3; *šillaḥ* (7971) with *mēʿal pānay* only 1 Kings 9:7 and
+Jeremiah 15:1; *hišlîḵ* (7993) with *mēʿal pānāyw/pānay* at 2 Kings 13:23; 24:20; 2 Chronicles 7:20; Jeremiah 7:15;
+52:3; *hēsîr* (5493) with it at 2 Kings 17:18, 23; 23:27; 24:3; Jeremiah 32:31; *yihyeh šəmî šām* only 1 Kings 8:29; 2
+Kings 23:27; *šənînâ* (8148) only Deuteronomy 28:37; 1 Kings 9:7; 2 Chronicles 7:20; Jeremiah 24:9, each with *māšāl*;
+*šāmēm* with *šāraq* (8074, 8319) only 1 Kings 9:8; Jeremiah 19:8; 49:17; 50:13; *ʿal-meh ʿāśâ YHWH kāḵâ* only
+Deuteronomy 29:23 (WLC); 1 Kings 9:8; Jeremiah 22:8; *ʿal ʾăšer ʿāzəḇû ʾeṯ* only Deuteronomy 29:24 (WLC); 1 Kings 9:9;
+2 Chronicles 7:22; Jeremiah 22:9. WEB checked at bible-api.com (`translation=web`), 2026-12-11, not stored: 2 Kings
+13:23; 17:18–23; 21:7–8; 23:26–27; 24:3, 20; 25:9; 2 Chronicles 7:11–22; 8:6; 33:7; Psalm 78:72; 101:2; Isaiah 21:4;
+Jeremiah 7:12–15; 15:1; 18:16; 19:8; 22:8–9; 24:8–10; 26:18; 49:17; 50:13; Lamentations 2:15; Micah 3:12; Zephaniah
+2:15. Recalled, not checked: 2 Chronicles 6:20, 40; Jeremiah 1:5's wording; the derivation of *šənînâ* from *šānan*.
+`scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

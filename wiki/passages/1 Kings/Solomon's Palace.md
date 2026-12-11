@@ -153,7 +153,8 @@ their positions. It names no builder: Hiram's men and Solomon's levy cut the sto
 *he made*. It does not say what the House of the Forest of Lebanon, the porch of pillars, or the other court were for,
 apart from the throne. It gives no dates beyond *thirteen years*, no cost, and no gold — the gold comes in 10:16–21. It
 offers no judgment on the thirteen years, and no word from Yahweh. The next mention of Solomon's own building is 9:1,
-*all Solomon's desire which he was pleased to do*, and Yahweh's answer to it in 9:3–9.
+*all Solomon's desire which he was pleased to do*, and Yahweh's answer to it in 9:3–9; see
+[[Yahweh Appears to Solomon Again]].
 
 ## Key verses
 
@@ -214,7 +215,8 @@ offers no judgment on the thirteen years, and no word from Yahweh. The next ment
 - [[An Altar of Uncut Stones - Exodus 20, Deuteronomy 27, and Joshua 8]]
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
 - [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]]
-- 1 Kings 9:1, 10, 24; 10:16–21 *(not yet ingested; stored WEB)*
+- [[Yahweh Appears to Solomon Again]] (1 Kings 9:1) — *when Solomon had finished the building of … the king's house*
+- 1 Kings 9:10, 24; 10:16–21 *(not yet ingested; stored WEB)*
 - 2 Chronicles 2:1; 7:11; 8:1, 11; 9:16, 20; 1 Chronicles 22:5; Psalm 122:5; Isaiah 9:10; 22:8; 28:16; Jeremiah
   22:13–15; Amos 5:11; Haggai 1:4; Ezra 6:4 *(not yet ingested; WEB checked)*
 

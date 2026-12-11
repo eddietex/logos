@@ -225,7 +225,8 @@ there was a temple. See [[Your People and Your Inheritance - Deuteronomy 4.20, 9
 [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
 
 **What the unit does not say.** Yahweh does not answer here; he answers at 9:3, *I have heard your prayer and your
-supplication*, and the answer's second half is 9:6–9, the house cast out of his sight. No sacrifice is named in the
+supplication*, and the answer's second half is 9:6–9, the house cast out of his sight; see
+[[Yahweh Appears to Solomon Again]]. No sacrifice is named in the
 seven cases; the act in each is prayer. Chronicles ends the prayer differently — not with Moses and the iron furnace
 but with Psalm 132, *Now therefore arise, Yahweh God, into your resting place* (2 Chronicles 6:41–42) — and then sends
 fire from heaven (7:1). Kings has no fire. See [[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]] and
@@ -336,7 +337,8 @@ fire from heaven (7:1). Kings has no fire. See [[Solomon's Prayer - 1 Kings 8.22
 - [[Return and Rejoice Again - Deuteronomy 4.29-31, 28.63, and 30.1-10]]
 - [[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]]
 - [[Solomon Blesses the Assembly]] (1 Kings 8:54) — *he arose … from kneeling on his knees*
-- 1 Kings 9:3–9; 10:1–9; 11:1, 8; 12:28; 17:1; 18:42; 2 Kings 17:6–7; 23:25; 25:21 *(not yet ingested; stored
+- [[Yahweh Appears to Solomon Again]] (1 Kings 9:3–9) — *I have heard your prayer*; the answer
+- 1 Kings 10:1–9; 11:1, 8; 12:28; 17:1; 18:42; 2 Kings 17:6–7; 23:25; 25:21 *(not yet ingested; stored
   WEB for 1 Kings, WEB checked for 2 Kings)*
 - 2 Chronicles 2:6; 6:12–42; 7:1–3, 12–15; 20:5–9; Ezra 9:5; Nehemiah 1:5–6, 11; 9:6; 13:26; Psalm 106:6, 44–47;
   148:4; Isaiah 56:6–7; 66:1; Jeremiah 11:4; Daniel 1:9; 6:10; 9:4–5; Jonah 2:4, 7; Mark 11:17; John 4:21–23; Acts

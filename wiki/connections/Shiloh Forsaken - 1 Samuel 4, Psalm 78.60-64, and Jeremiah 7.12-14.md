@@ -59,3 +59,11 @@ perpetual reproach* (78:66, WEB checked at bible-api.com, 2026-11-17). *Struck*,
 verb of 1 Samuel 5:6, 9, and the psalm's order, the ark given up and then the enemy struck, matches 1
 Samuel 4–5. That 78:66 refers to the tumors of Ashdod is a common reading; the psalm does not name the
 Philistines. See [[The Ark Among the Philistines]].
+
+### The threat at the dedication — 1 Kings 9:7
+
+Jeremiah's *I will cast you out of my sight* (7:15) had a precedent in Yahweh's answer to Solomon: *this house, which I
+have made holy for my name, I will cast out of my sight* (9:7). Kings threatens the house in the words of its own
+dedication; Jeremiah threatens it with Shiloh's fate. See [[Yahweh Appears to Solomon Again]] and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 9:7.
+Jeremiah 7:14–15 checked at bible-api.com, 2026-12-11.

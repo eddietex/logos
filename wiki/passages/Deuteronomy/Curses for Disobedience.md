@@ -184,6 +184,8 @@ Complete unit copied from stored WEB:
 - 1 Samuel 21:13–15 — *madness*, *šiggāʿôn* (28:28), and *drive you mad* (28:34) share the root of Achish's *madmen*; David feigns the curse — [[David Feigns Madness at Gath]]
 - [[Absalom Returns to the King]] (2 Samuel 14:25) — *from the sole of his foot even to the crown of his head there was
   no defect in him*; see [[The Boil of Deuteronomy 28 on a Blameless Man]]
+- [[Yahweh Appears to Solomon Again]] (1 Kings 9:7) — *Israel will be a proverb and a byword among all peoples*; see
+  [[A Proverb and a Byword - Deuteronomy 28.37, 1 Kings 9.7, and Jeremiah 24.9]]
 
 ## Notes
 

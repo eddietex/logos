@@ -875,6 +875,16 @@ In Deuteronomy Israel is the one who is to know; here it is *all the peoples of 
 [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]]. Source: stored WEB Deuteronomy 4:35, 39; 1
 Kings 8:43, 59–61.
 
+### *Everyone who passes by it* — 1 Kings 9:7–9
+
+Solomon had prayed that *all the peoples of the earth may know your name* (8:43) and *that Yahweh himself is God*
+(8:60). Yahweh's answer gives the peoples another part: if Israel turns away, it will be *a proverb and a byword among
+all peoples* (9:7), and the passers-by will be the ones who ask *Why has Yahweh done this?* and are told the answer
+(9:8–9). In Deuteronomy 29:24 the askers are *all the nations*; in Jeremiah 22:8, *many nations*. Either way the
+peoples learn something about Yahweh from Israel. See [[Yahweh Appears to Solomon Again]] and
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]. Source: stored WEB
+Deuteronomy 29:24; 1 Kings 8:43, 60; 9:7–9. Jeremiah 22:8 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1250,6 +1260,7 @@ Kings 8:43, 59–61.
   earth may know your name*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:60; *that all the peoples of the earth may know that Yahweh himself is
   God. There is no one else*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; a byword *among all peoples*; the passers-by who ask why.
 
 ## Related themes
 

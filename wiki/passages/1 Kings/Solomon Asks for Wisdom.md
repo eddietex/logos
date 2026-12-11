@@ -88,7 +88,7 @@ number is round and the act royal. See [[Gibeon]].
 **Ask (3:5).** *In Gibeon, Yahweh appeared to Solomon in a dream by night* — *baḥălôm hallāylâ*, in the WLC only here and
 in God's coming to Abimelech of Gerar, *in a dream of the night* (Genesis 20:3). *Yahweh appeared* (*nirʾâ YHWH*) with
 Solomon is in three verses of Kings: this; *the second time, as he had appeared to him at Gibeon* (9:2); and the charge
-after his fall, *who had appeared to him twice* (11:9). The second appearance (9:2–9) is the counterpart of this one.
+after his fall, *who had appeared to him twice* (11:9). The second appearance (9:2–9, [[Yahweh Appears to Solomon Again]]) is the counterpart of this one.
 *Šəʾal mâ ʾetten-lāḵ*, *Ask what I shall give you*, is in the WLC only here and in the Chronicler's parallel (2 Chronicles
 1:7); *šəʾal mâ* otherwise only in Elijah's *Ask what I shall do for you, before I am taken from you* (2 Kings 2:9, WEB
 checked). See [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]].
@@ -295,8 +295,10 @@ him, to do justice* (3:28); see [[Solomon Judges Between Two Mothers]].
 - [[Asked of Yahweh - Samuel's Name and Saul's]]
 - [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
 - [[Solomon Judges Between Two Mothers]] (1 Kings 3:16–28) — the next pericope; the gift in use
-- 1 Kings 6:1; 7:1–12; 9:2–9, 15, 24; 11:1, 9, 42 *(not yet ingested; stored WEB)* — the temple, the palace, and the
-  wall; the second appearance; Pharaoh's daughter's house; the foreign wives
+- [[The Building of the Temple]] (1 Kings 6:1) and [[Solomon's Palace]] (1 Kings 7:1–12) — the temple and the palace
+- [[Yahweh Appears to Solomon Again]] (1 Kings 9:2–9) — the second appearance, *as he had appeared to him at Gibeon*
+- 1 Kings 9:15, 24; 11:1, 9, 42 *(not yet ingested; stored WEB)* — the wall; Pharaoh's daughter's house; the foreign
+  wives
 - 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; 23:25; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
 
 ## Notes

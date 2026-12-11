@@ -333,6 +333,16 @@ by the second sentence: *his heart was not perfect with Yahweh his God* (11:4). 
 and [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source: stored WEB 1 Kings 8:58, 61;
 11:4.
 
+### *If you will walk before me, as David your father walked* — 1 Kings 9:4
+
+*Wəʾattâ ʾim-tēlēḵ ləp̄ānay kaʾăšer hālaḵ dāwiḏ ʾāḇîḵā* (9:4, WLC). The walk *before me* is the condition of the
+throne, as in David's charge (*to walk before me in truth*, 2:4) and Solomon's prayer (*to walk before me as you have
+walked before me*, 8:25); at Gibeon it was the condition of long life (3:14). Its manner is *in integrity of heart, and
+in uprightness*. The opposite is *turn away from following me* (*mēʾaḥăray*, 9:6) and *go and serve other gods*
+(*wahălaḵtem*, the same verb, 9:6). See [[Yahweh Appears to Solomon Again]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:4; 3:14;
+8:25; 9:4–6. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -405,6 +415,7 @@ and [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Sou
 - [[The Building of the Temple]] — 1 Kings 6:12; *if you will walk in my statutes … to walk in them*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:58, 61; *incline our hearts to him, to walk in all his ways*; *let your
   heart therefore be perfect*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–6; *if you will walk before me, as David your father walked*; *go and serve other gods*.
 
 ## Related themes
 

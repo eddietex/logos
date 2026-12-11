@@ -1,0 +1,70 @@
+---
+type: connection
+subtype: prophecy-fulfillment
+tags: [connection]
+---
+# This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9
+
+## Passages involved
+
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:29** — *toward the place of which you have said, "My name shall be
+  there"* (stored WEB)
+- [[Yahweh Appears to Solomon Again]] — **1 Kings 9:3, 7** — *to put my name there forever*; *I will cut off Israel
+  out of the land … and I will cast this house, which I have made holy for my name, out of my sight* (stored WEB)
+- **2 Kings 13:23** *(not yet ingested; WEB checked)* — *he didn't cast them from his presence as yet*
+- **2 Kings 17:18–23** *(not yet ingested; WEB checked)* — *Yahweh … removed them out of his sight. There was none left
+  but the tribe of Judah only … until Yahweh removed Israel out of his sight, as he said by all his servants the
+  prophets*
+- **2 Kings 21:7–8** *(not yet ingested; WEB checked)* — Manasseh's image *in the house of which Yahweh said … "In this
+  house, and in Jerusalem … will I put my name forever"*
+- **2 Kings 23:26–27** *(not yet ingested; WEB checked)* — *I will also remove Judah out of my sight, as I have removed
+  Israel, and I will cast off this city which I have chosen, even Jerusalem, and the house of which I said, "My name
+  shall be there."*
+- **2 Kings 24:20; 25:9** *(not yet ingested; WEB checked)* — *until he had cast them out from his presence*; *He
+  burned Yahweh's house*
+- **Jeremiah 7:14–15; 15:1** *(not yet ingested; WEB checked)* — *I will do to the house which is called by my name …
+  as I did to Shiloh. I will cast you out of my sight*; *Cast them out of my sight, and let them go out!*
+
+## Analysis
+
+**The threat.** In 9:7 two things are to be removed. Israel is cut off *from the face of the ground*
+(*mēʿal pənê hāʾăḏāmâ*); the house is sent away *from my face* (*ʾăšallaḥ mēʿal pānāy*). Both phrases are *mēʿal
+pənê*, *from upon the face of*.
+
+**The narration.** Kings tells the removal in stages, with *mēʿal pānāyw* each time and a different verb:
+
+| | verb (WLC) | who | WEB |
+|---|---|---|---|
+| 2 Kings 13:23 | *hišlîḵ* (negated) | Israel | *he didn't cast them from his presence as yet* |
+| 2 Kings 17:18, 23 | *hēsîr* | Israel | *removed them out of his sight* |
+| 2 Kings 23:27 | *hēsîr* | Judah, and the city and house rejected | *I will also remove Judah out of my sight* |
+| 2 Kings 24:3 | *hēsîr* | Judah | *to remove them out of his sight, for the sins of Manasseh* |
+| 2 Kings 24:20 | *hišlîḵ* | Jerusalem and Judah | *until he had cast them out from his presence* |
+
+The verb of 9:7, *šillaḥ*, does not return in these verses; Chronicles' parallel already has *hišlîḵ* (2 Chronicles
+7:20). In the WLC *šillaḥ mēʿal pānay* stands otherwise only at Jeremiah 15:1, where it is said of the people.
+
+**The name.** 23:27 quotes the dedication: *the house of which I said, "My name shall be there"* — *yihyeh šəmî šām*,
+which in the WLC stands only at 1 Kings 8:29 and 2 Kings 23:27. Solomon's prayer quoted it as a promise; the sentence
+on Judah quotes it as the thing now cast off. 21:7 cites the promise in its fullest form, *will I put my name
+forever*, at the moment Manasseh puts an image in the house, and 21:8 attaches the *if* of 9:4–6, *if only they will
+observe to do*.
+
+**The house.** *He burned Yahweh's house, the king's house, and all the houses of Jerusalem* (25:9). The two houses
+whose completion opens 9:1 are named first in 25:9, in the same order.
+
+**Jeremiah.** Jeremiah's temple sermon uses the same threat with Shiloh as its precedent: *I will do to the house which
+is called by my name, in which you trust … as I did to Shiloh. I will cast you out of my sight* (*wəhišlaḵtî ʾeṯḵem
+mēʿal pānāy*, 7:14–15). See [[Shiloh Forsaken - 1 Samuel 4, Psalm 78.60-64, and Jeremiah 7.12-14]].
+
+## Significance
+
+The answer to Solomon's prayer names the end of the book that contains it. Kings narrates that end with the words of
+the threat — *from his presence*, *the house of which I said, My name shall be there* — and lets the reader hold the
+two together. 2 Kings is not ingested; when it is, its pages should link back here. See [[Judgment]],
+[[The Dwelling of God]], [[Land and Sojourning]], and
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]].
+
+Sources: stored WEB 1 Kings 8:29; 9:1, 3, 7. WEB 2 Kings 13:23; 17:18–23; 21:7–8; 23:26–27; 24:3, 20; 25:9; 2
+Chronicles 7:20; Jeremiah 7:12–15; 15:1 checked at bible-api.com (`translation=web`), 2026-12-11; not stored.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

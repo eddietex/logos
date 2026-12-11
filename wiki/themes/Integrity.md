@@ -338,6 +338,16 @@ Uriah the Hittite*; the song's heading points to the Saul years. See [[David's S
 [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 2 Samuel 22:24–33; Deuteronomy 32:4. 1 Kings
 15:5 at bible-api.com, 2026-12-09.
 
+### *In integrity of heart, and in uprightness* — 1 Kings 9:4
+
+*Bəṯām-lēḇāḇ ûḇəyōšer* (9:4, WLC). In the WLC *tōm* with *lēḇ* or *lēḇāḇ* stands at Genesis 20:5–6, Abimelech's
+plea that God grants; 1 Kings 9:4; Psalm 78:72, of David, *according to the integrity of his heart*; and Psalm 101:2,
+*I will walk within my house with a blameless heart*. *Yōšer lēḇāḇ* is what Moses denied Israel had (Deuteronomy 9:5).
+Yahweh names David as the one who walked so, the same David whose adultery and murder 2 Samuel tells; Kings will name
+the exception itself, *except only in the matter of Uriah the Hittite* (15:5, stored WEB). See [[Yahweh Appears to Solomon Again]] and
+[[Sinning Unwittingly - Integrity, Ignorance, and Guilt]]. Source: stored WEB Genesis 20:5–6; Deuteronomy 9:5; 1 Kings
+9:4; 15:5. Psalm 78:72; 101:2 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
@@ -479,6 +489,7 @@ Uriah the Hittite*; the song's heading points to the Saul years. See [[David's S
 - [[A Prophet Like Moses]] — Deuteronomy 18:13; *tāmîm* with Yahweh, against the diviners.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:13–16; one weight and one measure.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:1–5; Samuel's audit of his own career.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4; *in integrity of heart, and in uprightness*, David the measure.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

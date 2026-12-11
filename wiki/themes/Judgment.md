@@ -1368,6 +1368,16 @@ he is asked to *maintain their cause*, *ʿāśâ mišpāṭ* (8:45, 49). See [[S
 [[No Witness Against Her - Numbers 5, Exodus 22, and Deuteronomy 19]]. Source: stored WEB Deuteronomy 25:1; 1 Kings
 8:31–32, 39, 45, 49.
 
+### *Therefore Yahweh has brought all this evil on them* — 1 Kings 9:6–9
+
+The judgment is foretold at the height of the reign, on the occasion of the answered prayer: Israel cut off, the
+house cast out of Yahweh's sight, the ruin explained by those who pass it (9:6–9). The last words, *all this evil*
+(*kol-hārāʿâ hazzōʾṯ*), answer Joshua's warning that as the good words had come so would *all the evil things* (Joshua
+23:15), the other edge of *not one word has failed* (8:56). Kings narrates the outcome with the threat's own phrase,
+*out of his sight* (2 Kings 17:18, 23; 23:27; 24:20), and the house burned (25:9). See [[Yahweh Appears to Solomon Again]] and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Joshua 23:15; 1
+Kings 8:56; 9:6–9. 2 Kings 17:18, 23; 23:27; 24:20; 25:9 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1833,6 +1843,7 @@ he is asked to *maintain their cause*, *ʿāśâ mišpāṭ* (8:45, 49). See [[S
 - [[Solomon's Palace]] — 1 Kings 7:7; *the porch of the throne where he was to judge, even the porch of judgment*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:31–32, 39, 45, 49; *condemning the wicked … justifying the
   righteous*; *maintain their cause*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:6–9; *Therefore Yahweh has brought all this evil on them*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

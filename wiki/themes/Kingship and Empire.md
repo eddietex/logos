@@ -1379,6 +1379,16 @@ words — cedar panelling, cut stone, *a house of measures* — against kings wh
 See [[Solomon's Palace]] and [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]]. Source: stored
 WEB 1 Kings 6:38; 7:1–12. WEB Jeremiah 22:13–15 checked at bible-api.com, 2026-12-10.
 
+### *I will establish the throne of your kingdom over Israel forever* — 1 Kings 9:4–7
+
+Yahweh says in his own voice what David and Solomon had quoted: *There shall not fail from you a man on the throne of
+Israel* (9:5; 2:4; 8:25). The throne is *forever* and conditional in the same sentence — *if you will walk before me*
+(9:4) — and the condition's negative reaches past the dynasty to the people and the house: *I will cut off Israel …
+I will cast this house … out of my sight* (9:6–7). The singular *you* of the promise is Solomon; the plural *you or
+your children* of the threat is his line. See [[Yahweh Appears to Solomon Again]] and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:4; 8:25;
+9:4–7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1707,6 +1717,7 @@ WEB 1 Kings 6:38; 7:1–12. WEB Jeremiah 22:13–15 checked at bible-api.com, 20
   to Gaza*.
 - [[Solomon's Wisdom]] — 1 Kings 4:34; *all kings of the earth* send to hear the king's wisdom.
 - [[Solomon's Palace]] — 1 Kings 7:1–12; the king's own house, thirteen years; the throne hall *where he was to judge*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–7; the throne *forever*, with its *if*.
 
 ## Related themes
 

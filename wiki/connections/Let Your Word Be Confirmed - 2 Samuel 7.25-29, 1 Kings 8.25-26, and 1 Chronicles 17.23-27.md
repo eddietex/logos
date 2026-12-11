@@ -54,3 +54,12 @@ Yahweh to do what he said, in the verbs he used, and the later the prayer, the m
 Sources: stored WEB 1 Samuel 2:35; 25:28; 2 Samuel 7:12–16, 18–29. WEB 1 Chronicles 17:14, 23–27; 1 Kings 8:24–26
 checked at bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb), files `1Sam`, `2Sam`, `1Kgs`, and `1Chr`, checked 2026-12-01.
+
+### The answer — 1 Kings 9:5
+
+Solomon's *please let your word be verified* (8:26) is answered in [[Yahweh Appears to Solomon Again]]: *then I will
+establish* (*wahăqimōṯî*) *the throne of your kingdom over Israel forever, as I promised to David your father* (9:5,
+WLC). The verb is *qûm*, David's *confirm it* (*hāqēm*, 2 Samuel 7:25) and the oracle's *I will set up* (7:12); the
+answer gives back the word asked for, and keeps Solomon's *if* (8:25; 9:4). Chronicles' version of the answer has *as
+I covenanted with David* (2 Chronicles 7:18). Source: stored WEB 2 Samuel 7:12, 25; 1 Kings 8:25–26; 9:4–5. 2
+Chronicles 7:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

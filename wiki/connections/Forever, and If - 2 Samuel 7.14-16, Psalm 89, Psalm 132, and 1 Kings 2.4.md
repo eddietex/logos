@@ -14,7 +14,7 @@ tags: [connection]
   from him*
 - **Psalm 132:11–12** *(not yet ingested; WEB checked)* — *Yahweh has sworn to David in truth … If your children will
   keep my covenant … their children also will sit on your throne forever more*
-- [[David's Charge to Solomon]] — **1 Kings 2:4** (stored WEB); **9:4–7** *(not yet ingested; stored WEB)* — *If your children are careful of their way … there shall not
+- [[David's Charge to Solomon]] — **1 Kings 2:4** (stored WEB); [[Yahweh Appears to Solomon Again]] — **9:4–7** (stored WEB) — *If your children are careful of their way … there shall not
   fail you … a man on the throne of Israel*; *But if you turn away from following me … I will cut off Israel*
 - **1 Chronicles 28:7** *(not yet ingested; WEB checked)* — *I will establish his kingdom forever if he continues to do my
   commandments*
@@ -167,3 +167,17 @@ commandments* (Deuteronomy 7:9) to *with your servants, who walk before you with
 condition of the Davidic promise. See [[Solomon's Prayer of Dedication]] and
 [[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]]. Source: stored
 WEB Deuteronomy 7:9; 1 Kings 2:4; 6:12; 8:23–26; 9:4–5.
+
+### 1 Kings 9:4–9 now ingested — the *if* in Yahweh's own voice
+
+In [[Yahweh Appears to Solomon Again]] Yahweh says for the first time in Kings what David (2:4) and Solomon (8:25) had
+quoted: *There shall not fail from you a man on the throne of Israel* (9:5). He says it with the condition, *if you
+will walk before me, as David your father walked* (9:4), and grounds it in the past promise, *as I promised to David
+your father* (*kaʾăšer dibbartî ʿal-dāwiḏ*, 9:5, WLC) — the oracle of 2 Samuel 7, which, as told, did not contain the
+*if*. The promise is spoken to Solomon in the singular; the threat that follows turns plural, *you or your children*
+(9:6), and its penalty is not the loss of the throne but of the land and the house (9:7). Kings' own outcome will
+keep both: the kingdom torn from Solomon's son and *one tribe* kept *for David my servant's sake* (11:11–13), and
+then Judah too removed *out of my sight* (2 Kings 23:27). The flag above stands. See
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]] and
+[[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 2:4; 8:25;
+9:4–7; 11:11–13. 2 Kings 23:27 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

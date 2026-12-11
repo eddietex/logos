@@ -142,6 +142,8 @@ WEB text, copied from the stored source; the full unit is retained for context.
 - [[Moab and Ammon - The Two Nations Born in the Cave]]
 - [[David's Charge to Solomon]] (1 Kings 2:3) — *that you may prosper in all that you do*
 - [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]
+- [[Yahweh Appears to Solomon Again]] (1 Kings 9:8–9) — *Why has Yahweh done this to this land, and to this house?*; see
+  [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]
 
 ## Notes
 

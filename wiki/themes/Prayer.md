@@ -660,6 +660,16 @@ literally: Jehoshaphat quotes it in the house (2 Chronicles 20:9), Jonah looks *
 [[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]]. Source: stored WEB Exodus 9:29; 1 Kings 8:22–54. 2
 Chronicles 20:9; Jonah 2:4; Daniel 6:10 at bible-api.com, 2026-12-10.
 
+### *I have heard your prayer and your supplication* — 1 Kings 9:3
+
+The dedication prayer's answer begins with its own words, *your prayer and your supplication* (*təp̄illâ*,
+*təḥinnâ*; 8:28; 9:3). The prayer asked *hear* again and again; Yahweh says *šāmaʿtî*, *I have heard*. What follows does
+not take up the prayer's cases — defeat, drought, famine, war, captivity (8:33–50) — and says nothing here of hearing
+from exile; it sets a condition and names the loss of land and house. Chronicles' answer does take them up: *if my
+people … pray, seek my face … then I will hear from heaven* (2 Chronicles 7:13–15). See [[Yahweh Appears to Solomon Again]] and
+[[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 8:28–50;
+9:3. 2 Chronicles 7:13–15 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -910,6 +920,7 @@ Chronicles 20:9; Jonah 2:4; Daniel 6:10 at bible-api.com, 2026-12-10.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:5–11; *Ask*; the prayer that *pleased the Lord*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53; the house as the place prayer is made toward; *hear in heaven*
   eight times.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3; *I have heard your prayer*; the answer to the dedication prayer.
 
 ## Related themes
 

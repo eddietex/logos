@@ -946,6 +946,8 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
 - [[The Ark Brought into the Temple]] — 1 Kings 8:9, 16, 21; the exodus as the date of the Horeb covenant and of Yahweh's choosing.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:51, 53; *out of Egypt, from the middle of the iron furnace*; *when
   you brought our fathers out of Egypt*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:9; *who brought their fathers out of the land of Egypt*, in the
+  answer the passers-by will give for the ruin of land and house.
 
 ## Related places
 
@@ -1055,3 +1057,7 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
 - Named at the close of Solomon's prayer as *the iron furnace* from which Yahweh took his people and his inheritance —
   1 Kings 8:51, 53, [[Solomon's Prayer of Dedication]]; see
   [[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]]
+- The exodus named in the answer to *Why has Yahweh done this to this land, and to this house?* — *Because they
+  abandoned Yahweh their God, who brought their fathers out of the land of Egypt* — 1 Kings 9:9,
+  [[Yahweh Appears to Solomon Again]]; see
+  [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]

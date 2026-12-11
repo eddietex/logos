@@ -353,6 +353,23 @@ blessing, and a different count of the days (2 Chronicles 7:1–10). See
 [[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]], and
 [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]].
 
+[[Yahweh Appears to Solomon Again]] (9:1–9) answers the prayer. When both houses are finished, *Yahweh appeared to
+Solomon the second time, as he had appeared to him at Gibeon* (9:1–2) — after the palace, by Kings' sequence, though
+the answer is to the dedication prayer and Kings gives the dedication no year. *I have heard your prayer and your
+supplication … I have made this house holy … to put my name there forever; and my eyes and my heart shall be there
+perpetually* (9:3). Then the fourth *if* of Solomon's reign, in Yahweh's own voice: *As for you, if you will walk before
+me, as David your father walked, in integrity of heart … then I will establish the throne of your kingdom over Israel
+forever* (9:4–5). The threat turns plural, *you or your children*, and falls on Israel and the house: cut off from the
+land, the house cast *out of my sight*, Israel *a proverb and a byword among all peoples* (9:6–7; Deuteronomy 28:37),
+and the passers-by asking Deuteronomy 29's question, *Why has Yahweh done this to this land, and to this house?*, and
+answered, *Because they abandoned Yahweh their God … Therefore Yahweh has brought all this evil on them* (9:8–9). The
+answer takes up none of the prayer's cases; Chronicles' version does (2 Chronicles 7:13–15). 11:9 will count the two
+appearances against Solomon, and 2 Kings will narrate the end with the threat's words. See
+[[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]],
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]],
+[[A Proverb and a Byword - Deuteronomy 28.37, 1 Kings 9.7, and Jeremiah 24.9]], and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -391,7 +408,7 @@ merge, or reorder them freely.
 - [x] [[The Ark Brought into the Temple]] — 1 Kings 8:1–21
 - [x] [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53
 - [x] [[Solomon Blesses the Assembly]] — 1 Kings 8:54–66
-- [ ] Yahweh Appears to Solomon Again — 1 Kings 9:1–9
+- [x] [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9
 - [ ] Solomon's Cities, Forced Labor, and Fleet — 1 Kings 9:10–28
 - [ ] The Queen of Sheba — 1 Kings 10:1–13
 - [ ] Solomon's Gold and Horses — 1 Kings 10:14–29
@@ -554,6 +571,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   (8:62–64)
 - [[Festivals and First Fruits]] and [[Joy and Enjoyment]] — *seven days and seven more days*; *joyful and glad in
   their hearts* (8:65–66)
+- [[Prayer]] and [[The Dwelling of God]] — *I have heard your prayer*; *my eyes and my heart shall be there
+  perpetually* (9:3)
+- [[Walking with God]], [[Integrity]], and [[Kingship and Empire]] — *if you will walk before me, as David your father
+  walked, in integrity of heart*; the throne *forever* (9:4–5)
+- [[Idolatry]], [[Curse]], and [[Judgment]] — *go and serve other gods*; *a proverb and a byword*; *all this evil*
+  (9:6–9)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -641,6 +664,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[God]] — blessed as the giver of rest; *Yahweh himself is God. There is no one else* (8:56–60)
 - [[Moses]] — *his good promise, which he promised by Moses his servant* (8:56)
 - [[David]] — *all the goodness that Yahweh had shown to David his servant* (8:66)
+- [[God]] — appears to Solomon the second time and answers the prayer, with its *if* (9:2–9)
+- [[Solomon]] — addressed alone in the promise, and with his children in the threat (9:4–6)
+- [[David]] — *as David your father walked, in integrity of heart* (9:4–5)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -685,3 +711,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jerusalem]] — *the city which you have chosen*, toward which Israel at war and in exile prays (8:44, 48)
 - [[Egypt]] — *the iron furnace* (8:51)
 - [[Hamath]] and [[The Brook of Egypt]] — *from the entrance of Hamath to the brook of Egypt* (8:65)
+- [[Gibeon]] — *as he had appeared to him at Gibeon* (9:2)
+- [[Egypt]] — *who brought their fathers out of the land of Egypt* (9:9)

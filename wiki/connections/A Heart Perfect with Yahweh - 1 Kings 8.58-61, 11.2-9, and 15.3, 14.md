@@ -11,7 +11,7 @@ tags: [connection]
   heart to Yahweh, the God of Israel*
 - [[Solomon Blesses the Assembly]] — **1 Kings 8:58, 61** — *that he may incline our hearts to him*; *Let your heart
   therefore be perfect with Yahweh our God*
-- **1 Kings 9:4** *(not yet ingested; stored WEB)* — *if you will walk before me, as David your father walked, in
+- [[Yahweh Appears to Solomon Again]] — **1 Kings 9:4** — *if you will walk before me, as David your father walked, in
   integrity of heart*
 - **1 Kings 11:2–4, 9** *(not yet ingested; stored WEB)* — *surely they will turn away your heart*; *his wives turned
   away his heart*; *his heart was not perfect with Yahweh his God, as the heart of David his father was*; *his heart
@@ -58,7 +58,7 @@ times in Chronicles. In Kings it becomes a measure of kings:
 standard. The man who gave the charge is the first one judged by it. Asa's verdict is given beside a failure, *But the
 high places were not taken away* (15:14): the perfect heart in Kings is not a claim of a perfect reign.
 
-**Integrity of heart, a different word.** Yahweh's answer to the prayer will use another phrase for David's standard:
+**Integrity of heart, a different word.** Yahweh's answer to the prayer uses another phrase for David's standard:
 *if you will walk before me, as David your father walked, in integrity of heart* (*bəṯām-lēḇāḇ*, 9:4, WLC). *Tōm*
 belongs with *tām* and *tāmîm*, *blameless*, not with *šālēm*. English *perfect* and *integrity* keep the two apart;
 the wiki does too.
@@ -82,3 +82,12 @@ Chronicles 28:9; 29:19; Psalm 119:36 checked at bible-api.com (`translation=web`
 (OpenScriptures morphhb), all 39 files: *nāṭâ* (5186) with *lēḇ*/*lēḇāḇ* (3820, 3824) in twenty-one verses, five of
 them in Kings (8:58; 11:2, 3, 4, 9); *šālēm* (8003) with *lēḇ*/*lēḇāḇ* at 1 Kings 8:61; 11:4; 15:3, 14; 2 Kings 20:3;
 Isaiah 38:3; 1 Chronicles 12:39 (WEB 12:38); 28:9; 29:9, 19; 2 Chronicles 15:17; 16:9; 19:9; 25:2, 2026-12-11.
+
+### 1 Kings 9:4 now ingested
+
+In [[Yahweh Appears to Solomon Again]] the standard is David's walk *in integrity of heart, and in uprightness*
+(*bəṯām-lēḇāḇ ûḇəyōšer*). In the WLC *tōm* with *lēḇ*/*lēḇāḇ* stands at Genesis 20:5, 6; 1 Kings 9:4; Psalm 78:72;
+and 101:2 — Abimelech's plea, Yahweh's word to Solomon, and two psalms of David's heart. The two phrases are kept
+apart here as above: the blessing's *šālēm* heart is asked of the people (8:61), the answer's *tōm* heart of Solomon
+(9:4), and 11:4 judges him by the first. Source: stored WEB Genesis 20:5–6; 1 Kings 8:61; 9:4; 11:4. Psalm 78:72;
+101:2 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

@@ -726,6 +726,15 @@ bammalbēn*, 12:31) uses the verb of passing a child *through the fire* to Molec
 Source: stored WEB Leviticus 18:21; Deuteronomy 18:10; 2 Samuel 12:30–31. WEB 1 Kings 11:5, 33; 2 Kings 23:10, 13;
 Jeremiah 49:1–3; Zephaniah 1:5 checked at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *Go and serve other gods, and worship them* — 1 Kings 9:6–9
+
+The one sin Yahweh names to Solomon is the worship of other gods: *go and serve other gods, and worship them* (9:6),
+Joshua's sequence (Joshua 23:16) and Deuteronomy's (Deuteronomy 29:26). The answer for the ruin repeats it with Kings'
+own verb, *laid hold of* (*wayyaḥăziqû*) *other gods, and worshiped them, and served them* (9:9). 11:9–10 will say that
+Yahweh *had commanded him concerning this thing, that he should not go after other gods* — this speech. See
+[[Yahweh Appears to Solomon Again]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Deuteronomy 29:26;
+Joshua 23:16; 1 Kings 9:6–9; 11:9–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -886,6 +895,7 @@ Jeremiah 49:1–3; Zephaniah 1:5 checked at bible-api.com, 2026-12-09. Hebrew WL
 - [[The Song of Deborah]] — Judges 5:8; *they chose new gods. Then war was in the gates*.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10, 21; the Baals and the Ashtaroth; *tōhû*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:9–10; the news sent to *the house of their idols*; the armor in *the house of the Ashtaroth*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:6–9; *go and serve other gods*; *laid hold of other gods*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

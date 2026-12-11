@@ -1272,6 +1272,16 @@ together in one verse only here and at 2 Chronicles 7:8. See [[Solomon Blesses t
 [[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]. Source: stored
 WEB Numbers 34:5, 8; Deuteronomy 12:9–11; 1 Kings 8:56, 65. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *I will cut off Israel out of the land which I have given them* — 1 Kings 9:7
+
+The land given is the land that can be lost: *I will cut off Israel out of the land* (*mēʿal pənê hāʾăḏāmâ*, *from
+the face of the ground*) *which I have given them* (9:7). Joshua had said the same at his farewell, *you will perish
+quickly from off the good land which he has given to you* (Joshua 23:16), and the curse of Deuteronomy 29 ends with
+the people *rooted … out of their land* (29:28). The two *mēʿal pənê* of 9:7 — off the ground, out of Yahweh's sight —
+are Cain's two losses (Genesis 4:14). Chronicles has *pluck them up by the roots out of my land* (2 Chronicles 7:20).
+See [[Yahweh Appears to Solomon Again]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Genesis 4:14;
+Deuteronomy 29:28; Joshua 23:16; 1 Kings 9:7. 2 Chronicles 7:20 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1771,6 +1781,7 @@ WEB Numbers 34:5, 8; Deuteronomy 12:9–11; 1 Kings 8:56, 65. Hebrew WLC (OpenSc
   near*; prayer *toward their land*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:56, 65; *who has given rest to his people Israel*; the assembly *from
   the entrance of Hamath to the brook of Egypt*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7; *I will cut off Israel out of the land which I have given them*.
 
 ## Related themes
 

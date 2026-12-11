@@ -888,6 +888,15 @@ court itself becomes the place of the burnt offering, the meal offering, and the
 only here and at 2 Chronicles 7:7. See [[Solomon Blesses the Assembly]]. Source: stored WEB 1 Kings 8:64. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *I have made this house holy* — 1 Kings 9:3, 7
+
+*Hiqdaštî ʾeṯ-habbayiṯ hazzeh* — Yahweh consecrates the house (9:3). At the dedication Solomon had consecrated only
+the middle of the court, for the overflow of sacrifices (8:64); the house is made holy by Yahweh's word, not by a rite
+the text describes. The holiness is no guarantee: *this house, which I have made holy for my name, I will cast out of
+my sight* (9:7). In the WLC Yahweh says *hiqdaštî* also of the firstborn (Numbers 3:13; 8:17) and of Jeremiah (Jeremiah
+1:5, recalled, not checked). See [[Yahweh Appears to Solomon Again]]. Source: stored WEB Numbers 3:13; 8:17; 1 Kings 8:64; 9:3, 7. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1097,6 +1106,7 @@ only here and at 2 Chronicles 7:7. See [[Solomon Blesses the Assembly]]. Source:
 - [[The Announcement of Samson's Birth]] — Judges 13:5, 7; a Nazirite from the womb to the day of his death.
 - [[The Building of the Temple]] — 1 Kings 6:16, 19–22; *the most holy place*; the gold-lined cube for the ark.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:64; the king consecrates the middle of the court for the offerings.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3, 7; *I have made this house holy*, and the holy house threatened.
 
 ## Related themes
 

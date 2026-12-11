@@ -94,6 +94,15 @@ Yahweh first speaks to Solomon. See [[Solomon Asks for Wisdom]] and
 [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]]. Source: stored WEB Joshua 9:27; 2 Samuel 2:12–17;
 1 Kings 3:4–5; 9:2. 2 Chronicles 1:3–6 checked at bible-api.com (`translation=web`), 2026-12-10; not stored.
 
+### *As he had appeared to him at Gibeon* — 1 Kings 9:2
+
+Gibeon is named once more in Solomon's story, as the measure of the second appearance: *Yahweh appeared to Solomon the
+second time, as he had appeared to him at Gibeon* (*kaʾăšer nirʾâ ʾēlāyw bəḡiḇʿôn*, 9:2, WLC). The second appearance
+names no place and no dream; Gibeon is where the first was. Chronicles' parallel does not name Gibeon here (2 Chronicles
+7:12). See [[Yahweh Appears to Solomon Again]] and
+[[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 3:5; 9:2.
+2 Chronicles 7:12 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:8; *the great stone which is in Gibeon*, where Joab kills Amasa.
@@ -110,6 +119,7 @@ Yahweh first speaks to Solomon. See [[Solomon Asks for Wisdom]] and
 - [[The Gibeonite Deception]] — Joshua 9:1–27
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1–9; through its people, *the Gibeonites*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:4–5; *the great high place*; the thousand burnt offerings and the dream.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:2; recalled as the place of the first appearance.
 
 ## Related places
 - [[Chephirah]]
@@ -127,3 +137,4 @@ Yahweh first speaks to Solomon. See [[Solomon Asks for Wisdom]] and
 - The Gibeonites, wronged by Saul, ask for seven of his sons — 2 Samuel 21:1–6, [[The Gibeonites Avenged]]
 - Solomon offers a thousand burnt offerings; Yahweh appears to him in a dream — 1 Kings 3:4–15,
   [[Solomon Asks for Wisdom]]
+- Recalled when Yahweh appears to Solomon *the second time* — 1 Kings 9:2, [[Yahweh Appears to Solomon Again]]

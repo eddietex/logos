@@ -612,6 +612,24 @@ Chronicles adds Solomon to that list (2 Chronicles 7:10); Kings does not. See [[
 Joshua 23:14; 1 Kings 5:4; 8:54–66; 11:3–4. 2 Chronicles 7:10 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *As for you, if you will walk before me* — 1 Kings 9:1–9
+
+When both houses are finished, *Yahweh appeared to Solomon the second time, as he had appeared to him at Gibeon*
+(9:1–2). The answer to his prayer begins with assent — *I have heard your prayer … I have made this house holy … my
+eyes and my heart shall be there perpetually* (9:3) — and then turns to him alone: *As for you, if you will walk before
+me, as David your father walked, in integrity of heart, and in uprightness … then I will establish the throne of your
+kingdom over Israel forever* (9:4–5). That is the fourth *if* put to Solomon in Kings (2:4; 3:14; 6:12; 9:4), and the
+first time Yahweh himself says *there shall not fail from you a man on the throne of Israel*, which David (2:4) and
+Solomon (8:25) had quoted. The threat that follows is in the plural, *you or your children*, and its penalty falls on
+Israel and the house: cut off from the land, cast out of Yahweh's sight, a proverb and a byword (9:6–7). The count
+*the second time* is the one 11:9 turns against him: *his heart was turned away from Yahweh, the God of Israel, who had
+appeared to him twice, and had commanded him concerning this thing, that he should not go after other gods* (11:9–10).
+9:1 places the appearance after the palace, thirteen years after the house was finished (6:38; 7:1; 9:10); Kings gives
+no year for the dedication, and the gap is recorded on [[Yahweh Appears to Solomon Again]]. See also
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]] and
+[[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 2:4; 3:14;
+6:12, 38; 7:1; 8:25; 9:1–10; 11:9–10. 2 Chronicles 7:11–22 checked at bible-api.com, 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -673,6 +691,9 @@ Joshua 23:14; 1 Kings 5:4; 8:54–66; 11:3–4. 2 Chronicles 7:10 checked at bib
 - Rises from his knees and blesses the assembly: rest given, *not one word* failed; *incline our hearts*; *let your
   heart therefore be perfect*; offers the peace offerings, consecrates the court, and holds the feast fourteen days;
   the people bless him — 1 Kings 8:54–66, [[Solomon Blesses the Assembly]].
+- Finishes both houses; Yahweh appears to him the second time and answers the prayer: *I have heard*; the name, the
+  eyes, and the heart *there perpetually*; *if you will walk before me, as David your father walked*; the threat of
+  land and house lost — 1 Kings 9:1–9, [[Yahweh Appears to Solomon Again]].
 
 ## Appears in
 
@@ -804,6 +825,10 @@ Joshua 23:14; 1 Kings 5:4; 8:54–66; 11:3–4. 2 Chronicles 7:10 checked at bib
 - [[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]]
 - [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]
 - [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]]
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9; Yahweh appears to him *the second time*; *As for you, if you
+  will walk before me*; *you or your children*.
+- [[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]
+- [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]
 
 ## Related people
 

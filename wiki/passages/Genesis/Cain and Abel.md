@@ -200,6 +200,8 @@ the garden.
   durable image.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:6–7, 14, 24; two brothers in the field, told to David as a case; see
   [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7; Israel cut off *from the face of the ground* and the house cast
+  *out of my sight*, Cain's two losses (4:14); see [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]
 
 ## Notes
 

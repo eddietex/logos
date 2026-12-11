@@ -875,6 +875,17 @@ question with Isaiah 66:1, *the Most High doesn't dwell in temples made with han
 [[A Place for You to Dwell In - Exodus 15.17 and 1 Kings 8.13, 39]]. Source: stored WEB Deuteronomy 12:11; 1 Kings
 8:13, 27–30. Acts 7:47–50 at bible-api.com, 2026-12-10.
 
+### *My eyes and my heart shall be there perpetually* — 1 Kings 9:3
+
+Yahweh's answer to the dedication prayer says what will be *there*, in the house: *I have made this house holy, which
+you have built, to put my name there forever; and my eyes and my heart shall be there perpetually* (9:3). Solomon had
+asked only for the eyes, *open toward this house night and day* (8:29); the answer adds the heart (*ʿênay wəlibbî*, in
+the WLC only here and at 2 Chronicles 7:16). It does not say that Yahweh dwells in the house, and it does not retract
+*heaven and the heaven of heavens can't contain you* (8:27). Four verses later the same house, *which I have made holy
+for my name*, is the house he will *cast … out of my sight* (9:7). See [[Yahweh Appears to Solomon Again]] and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 8:27–29;
+9:3, 7. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1050,6 +1061,7 @@ question with Isaiah 66:1, *the Most High doesn't dwell in temples made with han
   for you to dwell in forever*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:27–30, 39, 43, 49; *heaven and the heaven of heavens can't contain
   you*; *heaven, your dwelling place*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3, 7; the name, the eyes, and the heart *there perpetually*; the same house threatened.
 
 ## Related themes
 

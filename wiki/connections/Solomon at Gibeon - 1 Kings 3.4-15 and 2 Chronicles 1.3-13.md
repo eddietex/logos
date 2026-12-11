@@ -56,3 +56,13 @@ dream, the condition, and the *if* are Kings' alone, the Tent and the assembly C
 
 Sources: stored WEB 1 Kings 1:39; 2:28; 3:1–15; 2 Samuel 6:17. 2 Chronicles 1:1–13 checked at bible-api.com
 (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+### The second appearance — 1 Kings 9:2
+
+Kings counts Gibeon as the first of two: *Yahweh appeared to Solomon the second time, as he had appeared to him at
+Gibeon* (9:2). The second names no dream and no place; Chronicles' parallel has *by night* and does not name Gibeon (2
+Chronicles 7:12). The count returns in the judgment, *the God of Israel, who had appeared to him twice* (11:9). The
+condition of 3:14 — *if you will walk in my ways … as your father David walked* — is repeated at the second appearance
+with the throne in place of the days (9:4–5). See [[Yahweh Appears to Solomon Again]] and
+[[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 3:5, 14;
+9:2–5; 11:9. 2 Chronicles 7:12 checked at bible-api.com, 2026-12-11.

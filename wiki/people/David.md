@@ -1660,6 +1660,9 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
   Kings 8:24–26, [[Solomon's Prayer of Dedication]].
 - Dead; the people go home glad *for all the goodness that Yahweh had shown to David his servant* — 1 Kings 8:66,
   [[Solomon Blesses the Assembly]].
+- Dead; the measure set before Solomon at the second appearance, *if you will walk before me, as David your father
+  walked, in integrity of heart*; the promise *as I promised to David your father* — 1 Kings 9:4–5,
+  [[Yahweh Appears to Solomon Again]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1831,6 +1834,8 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:66; dead; *all the goodness that Yahweh had shown to David his
   servant*; the standard of 11:4's *perfect heart* (see
   [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]).
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–5; dead; *as David your father walked, in integrity of heart, and
+  in uprightness*; *as I promised to David your father*. Compare Psalm 78:72, *according to the integrity of his heart*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

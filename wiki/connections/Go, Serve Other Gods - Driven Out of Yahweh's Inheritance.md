@@ -85,3 +85,13 @@ Jesse* (20:1). In the files checked *naḥălaṯ YHWH* with the construct occur
 (*that you may bless Yahweh's inheritance*; see [[The Gibeonites Avenged]]), and at Psalm 127:3. See
 [[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]]. Source: stored WEB 1 Samuel 26:19; 2 Samuel 20:1, 19; 21:3.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### Off the ground and out of his sight — 1 Kings 9:6–7
+
+In [[Yahweh Appears to Solomon Again]] the sequence of this page is put to Israel as a whole. *If you … go and serve
+other gods, and worship them* (9:6), *then I will cut off Israel out of the land* — *mēʿal pənê hāʾăḏāmâ*, *from the face
+of the ground* — *and … cast this house … out of my sight* (*mēʿal pānāy*, 9:7, WLC). Cain's sentence had the same two
+losses: *You have driven me out today from the surface of the ground* (*mēʿal pənê hāʾăḏāmâ*). *I will be hidden from
+your face* (Genesis 4:14). Kings does not cite Genesis; the shared words are recorded. See
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Genesis 4:14; 1
+Kings 9:6–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

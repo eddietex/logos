@@ -115,6 +115,7 @@ as surely bring *all the evil things* if Israel breaks the covenant and serves o
 - [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]
 - [[Solomon Blesses the Assembly]] (1 Kings 8:56) — Solomon repeats *not … one word* (23:14) at the dedication; see
   [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]
+- [[Yahweh Appears to Solomon Again]] (1 Kings 9:6–9) — *go and serve other gods*; *all this evil* (23:15–16)
 
 ## Notes
 

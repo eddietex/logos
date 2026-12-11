@@ -857,6 +857,18 @@ unit apart: the good word blessed here, the evil word stated in Yahweh's reply (
 [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]. Source: stored WEB Joshua
 23:14–15; 1 Kings 8:56; 9:6–9.
 
+### *As I promised to David your father* — 1 Kings 9:4–9
+
+Yahweh's answer joins the two covenants the book has in view. The promise to David is repeated with its condition
+(9:4–5), and the threat that follows is Deuteronomy's: *go and serve other gods* (9:6), cut off from the land (9:7),
+*a proverb and a byword* (9:7; Deuteronomy 28:37), and the nations' question and answer of Deuteronomy 29:24–26 (9:8–9).
+Kings' answer says *they abandoned Yahweh their God*, where Deuteronomy and Jeremiah say *the covenant* (Deuteronomy
+29:25; Jeremiah 22:9). Chronicles calls the promise to David a covenant here, *as I covenanted with David* (2 Chronicles
+7:18), where Kings has *promised* (*dibbartî*). See [[Yahweh Appears to Solomon Again]],
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB Deuteronomy 28:37;
+29:24–26; 1 Kings 9:4–9. 2 Chronicles 7:18; Jeremiah 22:9 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1186,6 +1198,7 @@ unit apart: the good word blessed here, the evil word stated in Yahweh's reply (
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:23–26; *who keeps covenant and loving kindness with your servants*;
   the promise asked for with its *if*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:56; *There has not failed one word of all his good promise*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–9; the promise to David with its condition, and Deuteronomy's curses for its breach.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

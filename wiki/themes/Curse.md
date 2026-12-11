@@ -467,6 +467,16 @@ yourself have likewise cursed others* (7:22) touch the same case. See [[The Deat
 [[Keep the King's Command - 1 Kings 2.42-44 and Ecclesiastes 8.2-5]]. Source: stored WEB 2 Samuel 16:5–13; 1 Kings
 2:44–45; Ecclesiastes 7:21–22; 10:20.
 
+### *A proverb and a byword among all peoples* — 1 Kings 9:7–9
+
+Yahweh's answer to Solomon quotes the curses of Deuteronomy for the case of apostasy. *Israel will be a proverb and a
+byword among all peoples* (9:7) is Deuteronomy 28:37; *šənînâ*, *byword*, stands in the WLC only there, here, at 2
+Chronicles 7:20, and at Jeremiah 24:9. The passers-by who *will be astonished and hiss* (9:8) and the question *Why has
+Yahweh done this to this land?* with its answer (9:8–9) are Deuteronomy 29:24–26. See [[Yahweh Appears to Solomon Again]],
+[[A Proverb and a Byword - Deuteronomy 28.37, 1 Kings 9.7, and Jeremiah 24.9]], and
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]. Source: stored WEB
+Deuteronomy 28:37; 29:24–26; 1 Kings 9:7–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
@@ -584,6 +594,7 @@ yourself have likewise cursed others* (7:22) touch the same case. See [[The Deat
 - [[The Song of Deborah]] — Judges 5:23; Meroz cursed for not coming.
 - [[The Death of Shimei]] — 1 Kings 2:44–45; the curse named as *wickedness*, and answered with *king Solomon will be
   blessed*.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; *a proverb and a byword*; the passers-by's question.
 
 ## Related themes
 

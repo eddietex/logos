@@ -3871,6 +3871,23 @@ falls; Chronicles has fire and glory here (2 Chronicles 7:1–3). See [[Solomon 
 [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]. Source: stored WEB Deuteronomy
 4:35, 39; 1 Kings 8:54–66; 18:39. 2 Chronicles 7:1–3 checked at bible-api.com, 2026-12-11.
 
+### *I have heard your prayer* — 1 Kings 9:1–9
+
+Yahweh speaks for the first time since his word at the building (6:11–13), and now he appears: *Yahweh appeared to
+Solomon the second time, as he had appeared to him at Gibeon* (9:2). He answers the prayer of chapter 8 in its own
+words — *your prayer and your supplication* — and with more than it asked. Solomon had asked that Yahweh's *eyes may be
+open toward this house night and day* (8:29); Yahweh says *I have made this house holy … to put my name there forever;
+and my eyes and my heart shall be there perpetually* (9:3). The heart of God is not said to dwell in the house, and the
+*heaven of heavens* of 8:27 is not withdrawn; the name, the eyes, and the heart are *there*. Then the condition, in the
+first person: *I will establish the throne of your kingdom over Israel forever, as I promised to David your father*
+(9:5), and its negative: *I will cut off Israel … I will cast this house … out of my sight* (9:7). The speech ends with
+the verdict he gives to the passers-by to speak: *Because they abandoned Yahweh their God … Therefore Yahweh has
+brought all this evil on them* (9:9; Deuteronomy 29:24–28). He answers none of the prayer's cases here; Chronicles'
+version does (2 Chronicles 7:13–15). See [[Yahweh Appears to Solomon Again]],
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]], and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Deuteronomy
+29:24–28; 1 Kings 6:11–13; 8:27–29; 9:1–9. 2 Chronicles 7:13–15 checked at bible-api.com, 2026-12-11.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -4301,6 +4318,9 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   [[Nathan and Bathsheba Before David]]
 - Named only in David's charge: *the instruction of Yahweh*; *Yahweh may establish his word*; *I swore to him by Yahweh* —
   1 Kings 2:3–4, 8, [[David's Charge to Solomon]].
+- Appears to Solomon the second time and answers the prayer: *I have heard*; *my eyes and my heart shall be there
+  perpetually*; the throne promised with its *if*; the land and the house threatened — 1 Kings 9:1–9,
+  [[Yahweh Appears to Solomon Again]].
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
@@ -5188,6 +5208,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   dwelling place; and when you hear, forgive*; *Lord Yahweh*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:54–66; blessed as the giver of rest whose word has not failed; asked to
   incline Israel's hearts; *Yahweh himself is God. There is no one else*; does not speak.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9; appears *the second time*; *I have heard your prayer*; *my eyes
+  and my heart shall be there perpetually*; *I will cast this house … out of my sight*.
 
 ## Related people
 

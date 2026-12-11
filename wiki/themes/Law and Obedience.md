@@ -1729,6 +1729,13 @@ people. Joshua had asked the people themselves to *incline your heart to Yahweh*
 [[Solomon Blesses the Assembly]] and [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source:
 stored WEB Joshua 24:23; 1 Kings 8:58, 61.
 
+### *Keep my statutes and my ordinances* — 1 Kings 9:4–6
+
+The condition of the throne is obedience in Deuteronomy's words: *to do according to all that I have commanded you,
+and will keep my statutes and my ordinances* (9:4); the breach is *not keep my commandments and my statutes which I
+have set before you* (9:6). The answer given for the ruin names the first commandment, not the whole law: *they
+abandoned Yahweh their God … and laid hold of other gods* (9:9). See [[Yahweh Appears to Solomon Again]]. Source: stored WEB 1 Kings 9:4–9.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2118,6 +2125,7 @@ stored WEB Joshua 24:23; 1 Kings 8:58, 61.
   all its specifications*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:58, 61; the commandments, statutes, and ordinances, asked for and
   commanded.
+- [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–6; *keep my statutes and my ordinances*; *not keep my commandments*.
 
 ## Related themes
 

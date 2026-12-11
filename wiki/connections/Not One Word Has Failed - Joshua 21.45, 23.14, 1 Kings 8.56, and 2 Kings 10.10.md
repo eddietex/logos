@@ -39,8 +39,8 @@ inheritance*, and Solomon claims it on the day the place of the name is dedicate
 have come on you … so Yahweh will bring on you all the evil things, until he has destroyed you from off this good
 land* (Joshua 23:15). The same reliability that guarantees the promise guarantees the threat. In Kings the two halves
 are spread across the book. Solomon blesses Yahweh for the good word (8:56); Yahweh's reply in the next unit sets the
-other word beside it, *then I will cut off Israel out of the land which I have given them* (9:7, stored WEB, not yet
-ingested); and Jehu uses the idiom of the judgment on Ahab, *nothing will fall to the earth of Yahweh's word* (2 Kings
+other word beside it, *then I will cut off Israel out of the land which I have given them* (9:7; see
+[[Yahweh Appears to Solomon Again]]); and Jehu uses the idiom of the judgment on Ahab, *nothing will fall to the earth of Yahweh's word* (2 Kings
 10:10). The wiki records the sequence; Kings does not cite Joshua 23:15.
 
 ## Significance
@@ -53,3 +53,14 @@ it is said of good and of evil words alike. See [[Covenant]], [[Prophecy and Vis
 Sources: stored WEB Deuteronomy 12:9–10; Joshua 21:43–45; 23:14–15; 1 Samuel 3:19; 1 Kings 8:56; 9:7. 2 Kings 10:10
 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 consonantal search for *nāp̄al* with *dāḇār* and its negatives, 2026-12-11.
+
+### *All this evil* — 1 Kings 9:9, now ingested
+
+[[Yahweh Appears to Solomon Again]] ends on the other half of Joshua's sentence. The passers-by's answer closes,
+*Therefore Yahweh has brought all this evil on them* (*kol-hārāʿâ hazzōʾṯ*, 9:9, WLC), as Joshua had said that *as all
+the good things have come on you … so Yahweh will bring on you all the evil things* (Joshua 23:15). The cause is
+Joshua's too: *when you … go and serve other gods, and bow down yourselves to them* (23:16); *go and serve other gods,
+and worship them* (9:6). Kings sets the good word (8:56) and the evil (9:9) eleven verses apart, the blessing of the
+assembly and Yahweh's answer. See
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]. Source: stored WEB Joshua
+23:15–16; 1 Kings 8:56; 9:6–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

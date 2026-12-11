@@ -192,7 +192,7 @@ words and leaves the comparison as the reader's. See
 
 **What the unit does not say.** Kings has no fire from heaven and no glory here — Chronicles has both before the
 sacrifices (2 Chronicles 7:1–3) — and no Levites with instruments (7:6). Kings does not name the feast, the solemn
-assembly, or the Day of Atonement. Yahweh does not speak; he speaks at 9:3. See
+assembly, or the Day of Atonement. Yahweh does not speak; he speaks at 9:3, in [[Yahweh Appears to Solomon Again]]. See
 [[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]].
 
 ## Key verses
@@ -282,7 +282,8 @@ assembly, or the Day of Atonement. Yahweh does not speak; he speaks at 9:3. See
 - [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]
 - [[Rejoice Before Yahweh - The Feast Meals of Deuteronomy]]
 - [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]
-- 1 Kings 9:3; 11:2–9; 12:16, 32–33; 15:3, 14; 18:39 *(not yet ingested; stored WEB)*
+- [[Yahweh Appears to Solomon Again]] (1 Kings 9:3) — *I have heard your prayer*
+- 1 Kings 11:2–9; 12:16, 32–33; 15:3, 14; 18:39 *(not yet ingested; stored WEB)*
 - 2 Kings 10:10; 14:25; 20:3; 1 Chronicles 22:9; 28:9; 29:19; 2 Chronicles 4:1; 6:41; 7:1–10; 10:16; Ezra 3:4;
   Nehemiah 8:13–18; Esther 5:9; Psalm 27:9; 94:14; 119:36; 132:8, 14; Amos 6:14; Zechariah 14:16; John 7:2, 37 *(not
   yet ingested; WEB checked)*
