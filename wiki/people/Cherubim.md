@@ -107,6 +107,16 @@ temple's carvings is recorded on [[Cherubim, Palm Trees, and Open Flowers - Eden
 [[The Building of the Temple]]. Source: stored WEB Genesis 3:24; Exodus 25:18–20; 1 Kings 6:23–35; 7:36; 8:6. Hebrew
 WLC (OpenScriptures morphhb), lemmas 3742, 8561, 2026-12-10.
 
+### On the bronze bases — 1 Kings 7:29, 36
+
+On the ten wheeled bases Hiram cast for the temple's court, the panels carry *lions, oxen, and cherubim* (7:29), and
+the plates *cherubim, lions, and palm trees, each in its space, with wreaths all around* (7:36). The bases run on
+*four bronze wheels* made *like the work of a chariot wheel* (7:30, 33). Cherubim beside wheels are otherwise
+Ezekiel's — *four wheels beside the cherubim, one wheel beside one cherub* (Ezekiel 10:9, WEB checked) — and in the
+WLC *ʾôp̄an* and *kərûḇ* share a verse only in Ezekiel 10–11. The likeness is recorded without a claim that Ezekiel
+drew on Kings. See [[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 7:27–37. Hebrew WLC (OpenScriptures morphhb),
+2026-12-10.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Figures made on the curtains and inner veil (36:8, 35).
@@ -126,6 +136,8 @@ WLC (OpenScriptures morphhb), lemmas 3742, 8561, 2026-12-10.
 - Yahweh *rode on a cherub, and flew* — 2 Samuel 22:11, [[David's Song of Deliverance]]
 - Two of olive wood, ten cubits high, made for the inner sanctuary; carved with palm trees and open flowers on every wall
   and door — 1 Kings 6:23–35, [[The Building of the Temple]]
+- Cast on the panels of the ten bronze bases, with lions, oxen, and palm trees — 1 Kings 7:29, 36,
+  [[Hiram's Bronze Work]]
 
 ## Appears in
 
@@ -146,6 +158,7 @@ WLC (OpenScriptures morphhb), lemmas 3742, 8561, 2026-12-10.
 - [[David's Song of Deliverance]] — 2 Samuel 22:11; *He rode on a cherub, and flew*.
 - [[The Building of the Temple]] — 1 Kings 6:23–35; two of olive wood, wings touching wall to wall; carved with palm
   trees and open flowers.
+- [[Hiram's Bronze Work]] — 1 Kings 7:29, 36; on the bronze bases, with lions, oxen, and palm trees.
 
 ## Related people
 

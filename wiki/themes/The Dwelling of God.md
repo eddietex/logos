@@ -838,6 +838,18 @@ yourselves to dwell in your paneled houses, while this house lies waste?* (Hagga
 [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]]. Source: stored WEB 1 Kings 6:38; 7:1, 12;
 9:10. WEB Haggai 1:4 checked at bible-api.com, 2026-12-10.
 
+### Bronze in the court, gold in the house — 1 Kings 7:13–51
+
+The temple's furnishings come in two metals and from two makers. Outside, in the court, the bronze worker Hiram's
+pillars at the porch, named *Jachin* and *Boaz* (7:21); the molten sea on twelve oxen (7:23–26); and ten wheeled bases
+with basins, five on each side of the house (7:27–39). Inside, Solomon's gold: *the golden altar and the table that
+the show bread was on*, ten lampstands *before the inner sanctuary*, and the hinges of the doors of *the most holy
+place* (7:48–50). The tabernacle had one basin and one lamp stand (Exodus 30:18; 25:31–37); the temple has ten of each
+and a sea. Kings does not say what any of it was used for (Chronicles does, 2 Chronicles 4:6), and the unit ends on
+the work finished and David's gifts in the treasuries, with the house still empty of the ark (7:51; 8:1). See
+[[Hiram's Bronze Work]], [[Jachin and Boaz]], and [[The Basin Made and Used - Exodus 30, 38, and 40]]. Source: stored
+WEB Exodus 25:31–37; 30:18; 1 Kings 7:13–51; 8:1. WEB 2 Chronicles 4:6 checked at bible-api.com, 2026-12-10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1007,6 +1019,8 @@ yourselves to dwell in your paneled houses, while this house lies waste?* (Hagga
   Israel*.
 - [[Solomon's Palace]] — 1 Kings 7:1, 12; the king's house, thirteen years, beside Yahweh's; *like the inner court of
   Yahweh's house*.
+- [[Hiram's Bronze Work]] — 1 Kings 7:13–51; the pillars, the sea, and the bases in the court; the golden altar, the
+  table, and ten lampstands in the house.
 
 ## Related themes
 

@@ -70,6 +70,16 @@ finished articles or an individually named recipient of Moses’ blessing.
 See [[The Work Completed]]. Source: cited passages checked in the stored WEB Genesis and Exodus
 texts, 2026-10-25.
 
+### The craftsman of Chronicles — 2 Chronicles 2:14
+
+Chronicles gives the temple's bronze worker a mother *of the daughters of Dan*, Oholiab's tribe, and a range of skills
+— *gold … silver … brass … iron … stone … timber … purple … blue … fine linen … crimson … to engrave any kind of
+engraving* (2 Chronicles 2:14, WEB checked) — that matches the work of Oholiab and Bezalel (Exodus 35:35; 38:23).
+Kings makes his mother *of the tribe of Naphtali* and his skill bronze only (1 Kings 7:14). Chronicles does not name
+Oholiab, and the wiki does not claim the Danite mother is meant to recall him. See [[Hiram (bronze worker)]] and
+[[Hiram's Bronze Work]]. Source: stored WEB Exodus 31:6; 35:35; 38:23; 1 Kings 7:14. WEB 2 Chronicles 2:13–14 checked
+at bible-api.com, 2026-12-10.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Contextual member of the commissioned company; no individual task specified.
@@ -100,6 +110,8 @@ texts, 2026-10-25.
 - [[Bezalel]] — fellow appointed craftsman.
 - [[Moses]] — receives the command.
 - [[Dan (person)]] — tribal ancestor.
+- [[Hiram (bronze worker)]] — in Chronicles, the son of a woman of Dan, skilled in the same crafts (2 Chronicles
+  2:14).
 
 ## Themes associated
 

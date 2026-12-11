@@ -17,9 +17,8 @@ tags: [connection]
   workmanship,"*
 - [[Bezalel's Workmen and the Surplus]] — **Exodus 35:31** — *"He has filled him with the Spirit of
   God, in wisdom, in understanding, in knowledge, and in all kinds of workmanship;"*
-- **1 Kings 7:14** — of Hiram of Tyre: *"he was filled with wisdom and understanding and skill, to
-  work all works in brass. He came to king Solomon, and performed all his work."* (WEB verified at
-  bible-api.com; not yet ingested)
+- [[Hiram's Bronze Work]] — **1 Kings 7:14** — of Hiram of Tyre: *"he was filled with wisdom and understanding and skill,
+  to work all works in brass. He came to king Solomon, and performed all his work."*
 - [[Through Wisdom a House Is Built]] — **Proverbs 24:3–4** — *"Through wisdom a house is built; by
   understanding it is established; by knowledge the rooms are filled with all rare and beautiful
   treasure."*
@@ -72,3 +71,15 @@ fear of Yahweh is the beginning of the same wisdom (1:7; 9:10). See [[Wisdom]], 
 
 Sources: Proverbs and Exodus quotations from the stored WEB; 1 Kings 7:14 verified at bible-api.com
 with `translation=web` on 2026-10-26; Hebrew as stated above.
+
+### Hiram the bronze worker — 1 Kings 7:13–14
+
+1 Kings 7:14 is now ingested as [[Hiram's Bronze Work]], and the craftsman has a page, [[Hiram (bronze worker)]]. A
+WLC lemma search across all 39 files (lemmas 2451, 8394, 1847 in one verse) finds the three nouns together only at
+Exodus 31:3; 35:31; 1 Kings 7:14; and Proverbs 2:6 — *For Yahweh gives wisdom. Out of his mouth comes knowledge and
+understanding* — which adds a fifth text to the series, with the order of the last two reversed; Proverbs 3:19–20 and
+24:3–4 spread the three over two verses. The Hebrew of Exodus 35:31, earlier read only in the WEB, has the same three
+nouns as 31:3. Two differences from Bezalel are worth keeping: Hiram is *filled* with no agent named and no *Spirit of
+God*, and he is the son of a Tyrian father. Chronicles keeps two of the three gifts in its own words, *a skillful man,
+endowed with understanding* (*ʾîš-ḥāḵām yôḏēaʿ bînâ*, 2 Chronicles 2:13, WEB checked), and drops the verb *fill*.
+Source: stored WEB Proverbs 2:6; 1 Kings 7:13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.

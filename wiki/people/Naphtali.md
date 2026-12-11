@@ -187,6 +187,13 @@ give their names to [[Solomon's Twelve Officers]]' districts; the others are reg
 lines. Each district fed the king's household for *a month in the year* (4:7). See
 [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 4:7, 15.
 
+### Hiram's mother — 1 Kings 7:14
+
+The craftsman who casts the temple's bronze is *the son of a widow of the tribe of Naphtali* (*mimmaṭṭēh naptālî*),
+and his father a man of Tyre (1 Kings 7:14). Naphtali's lot lay in the north, inland of Asher's, whose border reached *the fortified city of Tyre* (Joshua 19:29, 32–39).
+Chronicles makes the mother *a woman of the daughters of Dan* (2 Chronicles 2:14, WEB checked), and the two are
+recorded, not resolved. See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]]. Source: stored WEB Joshua 19:29, 32–39; 1 Kings 7:14.
+
 ## Timeline / key events
 
 - Born to [[Bilhah]] and named by [[Rachel]]; *"I have wrestled with my sister… and have prevailed"* —
@@ -276,6 +283,7 @@ lines. Each district fed the king's household for *a month in the year* (4:7). S
 - [[The March from Sinai]] — Numbers 10:27; in the rear camp, under Ahira.
 - [[The Song of Deborah]] — Judges 5:18; *on the high places of the field*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:15; a provisioning district under one of the twelve officers.
+- [[Hiram's Bronze Work]] — 1 Kings 7:14; the tribe of the bronze worker's mother.
 
 ## Related people
 
@@ -284,6 +292,7 @@ lines. Each district fed the king's household for *a month in the year* (4:7). S
 - [[Dan (person)]] — his full brother, the first of Bilhah's two
 - [[Leah]] — the named opponent
 - [[Jacob]] — his father, who will use the same verb of himself at 32:28
+- [[Hiram (bronze worker)]] — *the son of a widow of the tribe of Naphtali* (1 Kings 7:14)
 
 ## Themes associated
 

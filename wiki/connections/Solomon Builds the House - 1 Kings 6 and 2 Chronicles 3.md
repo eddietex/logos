@@ -68,3 +68,11 @@ years, in which Solomon had built Yahweh's house and his own house* (8:1) — an
 Pharaoh's daughter, with a reason Kings does not give (8:11). The thirteen years of 1 Kings 7:1 do not appear in
 Chronicles. Source: stored WEB 1 Kings 7:1–12. WEB 2 Chronicles 2:1; 7:11; 8:1, 11 checked at bible-api.com
 (`translation=web`), 2026-12-10.
+
+### The pillars and the furnishings — 1 Kings 7:13–51
+
+2 Chronicles 3 ends with the two pillars (3:15–17), which Kings puts in its next unit, after the palace. The
+comparison of 1 Kings 7:13–51 with 2 Chronicles 3:15–5:1 — the pillars, the sea, the bases, the gold, and the
+craftsman — is on [[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]]. See
+[[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 7:13–51. WEB 2 Chronicles 3:15–17 checked at bible-api.com,
+2026-12-10.

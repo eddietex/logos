@@ -1094,6 +1094,19 @@ buried in the foundation. *Yāsaḏ* with *yāqār* — founding with costly sto
 [[Costly Stones for a Foundation - 1 Kings 5.17, 7.10, and Isaiah 28.16]]. Source: stored WEB 1 Kings 5:17; 7:9–11.
 WEB Isaiah 28:16 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Unweighed, because there were so many* — 1 Kings 7:47–51
+
+*Solomon left all the vessels unweighed, because there were so many of them. The weight of the brass could not be
+determined* (7:47) — *mērōḇ məʾōḏ məʾōḏ*, *from very, very much abundance*. David had laid up *brass in abundance
+without weight* (1 Chronicles 22:3, 14, WEB checked), and Chronicles traces it to the spoil of Hadadezer's cities (1
+Chronicles 18:8). Inside, everything is *pure gold*, down to the hinges (7:49–50). Then *the things which David his
+father had dedicated, the silver, the gold, and the vessels* go into *the treasuries of Yahweh's house* (7:51). The
+same words return at the end: when the Chaldeans carry the bronze to Babylon, *the brass of all these vessels was not
+weighed* (2 Kings 25:16). See [[Hiram's Bronze Work]] and
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB 1
+Kings 7:47–51. WEB 1 Chronicles 18:8; 22:3, 14; 2 Kings 25:16 checked at bible-api.com, 2026-12-10. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1450,6 +1463,8 @@ WEB Isaiah 28:16 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScripture
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:22–23, 26; a day's bread for the palace; forty thousand stalls.
 - [[The Building of the Temple]] — 1 Kings 6:20–35; the whole house overlaid with gold.
 - [[Solomon's Palace]] — 1 Kings 7:9–11; costly stones, great stones, cut to measure, and cedar.
+- [[Hiram's Bronze Work]] — 1 Kings 7:47–51; the bronze unweighed; the vessels of pure gold; David's dedicated silver
+  and gold in the treasuries.
 
 ## Related themes
 

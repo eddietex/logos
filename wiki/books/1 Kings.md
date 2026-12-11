@@ -277,6 +277,25 @@ woe on the king *with a cedar ceiling* (Jeremiah 22:14). See
 [[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]], and
 [[Costly Stones for a Foundation - 1 Kings 5.17, 7.10, and Isaiah 28.16]].
 
+[[Hiram's Bronze Work]] (7:13–51) returns to the temple with its furnishings, in two metals and from two makers. *King
+Solomon sent and brought Hiram out of Tyre* (7:13) — not the king but [[Hiram (bronze worker)]], *the son of a widow
+of the tribe of Naphtali*, his father *a worker in brass* (*ḥōrēš nəḥōšeṯ*, otherwise only Tubal Cain's trade, Genesis
+4:22), *filled with wisdom and understanding and skill*, Bezalel's three gifts (Exodus 31:3). Chronicles makes his
+mother of Dan and his skill every material (2 Chronicles 2:13–14), recorded, not resolved. He casts two bronze pillars
+eighteen cubits high for the porch, named *Jachin* and *Boaz* (7:15–22) — see [[Jachin and Boaz]]; *the molten sea*,
+ten cubits across and thirty around, on twelve oxen *three looking toward* each quarter (7:23–26); ten bases on wheels
+*like the work of a chariot wheel*, panelled with *lions, oxen, and cherubim* (7:27–37); and ten basins (7:38–39). *So
+Hiram finished doing all the work* (7:40), with the verb and noun of Genesis 2:2 and Exodus 40:33. *The king cast them
+in the plain of the Jordan … between Succoth and Zarethan*, and *left all the vessels unweighed, because there were so
+many of them* (7:46–47) — the phrase 2 Kings 25:16 repeats when the Chaldeans carry the bronze to Babylon, as Jeremiah
+27:19–22 had said they would. Then *Solomon made all the vessels* of gold inside the house: the altar, the table, ten
+lampstands, the hinges (7:48–50). *Thus all the work that king Solomon did in Yahweh's house was finished* —
+*wattišlam*, the root of his name — and David's dedicated silver and gold go into the treasuries (7:51). Chronicles'
+account differs on the pillars' height, the sea's capacity, the bronze altar, and the tables, all recorded. See
+[[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]],
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]], and
+[[A Worker in Brass - Genesis 4.22 and 1 Kings 7.14]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -311,7 +330,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18
 - [x] [[The Building of the Temple]] — 1 Kings 6:1–38
 - [x] [[Solomon's Palace]] — 1 Kings 7:1–12
-- [ ] Hiram's Bronze Work — 1 Kings 7:13–51
+- [x] [[Hiram's Bronze Work]] — 1 Kings 7:13–51
 - [ ] The Ark Brought into the Temple — 1 Kings 8:1–21
 - [ ] Solomon's Prayer of Dedication — 1 Kings 8:22–53
 - [ ] Solomon Blesses the Assembly — 1 Kings 8:54–66
@@ -442,6 +461,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Marriage]] — *a house for Pharaoh's daughter (whom Solomon had taken as wife)* (7:8)
 - [[Wealth and Possessions]] — *costly stones, even of cut stone … great stones* (7:9–11)
 - [[The Dwelling of God]] — the king's house beside Yahweh's; *like the inner court of Yahweh's house* (7:1, 12)
+- [[Work]] and [[Wisdom]] — *filled with wisdom and understanding and skill, to work all works in brass*; *So Hiram
+  finished doing all the work* (7:14, 40)
+- [[The Dwelling of God]] and [[Wealth and Possessions]] — bronze in the court, past weighing; gold in the house;
+  David's dedicated things in the treasuries (7:13–51)
+- [[Names and Naming]] — *called its name Jachin … called its name Boaz* (7:21)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -511,6 +535,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Cherubim]] — two of olive wood in the inner sanctuary; carved on every wall and door (6:23–35)
 - [[Solomon]] — *building his own house thirteen years*; the hall of judgment *where he was to judge* (7:1–12)
 - [[Pharaoh's Daughter (of Solomon's time)]] — *a house for Pharaoh's daughter … like this porch* (7:8)
+- [[Hiram (bronze worker)]] — fetched from Tyre; the son of a widow of Naphtali; casts the pillars, the sea, the
+  bases, and the basins (7:13–45)
+- [[Solomon]] — casts the bronze in the Jordan valley and leaves it unweighed; makes the gold vessels; *all the work …
+  was finished* (7:46–51)
+- [[David]] — *the things which David his father had dedicated* (7:51)
+- [[Cherubim]] — on the panels of the bronze bases, with lions, oxen, and palm trees (7:29, 36)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -544,3 +574,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Egypt]] — the house dated from the going out of *the land of Egypt* (6:1)
 - [[The House of the Forest of Lebanon]] — the cedar-pillared hall, one hundred cubits by fifty by thirty (7:2–5)
 - [[Lebanon]] — in the hall's name, and in the cedar of every building (7:2–12)
+- [[Tyre]] — Hiram the bronze worker brought out of it (7:13)
+- [[Jachin and Boaz]] — the two bronze pillars at the porch of the temple (7:21)
+- [[The Plain of the Jordan]], [[Succoth (Transjordan)]], and [[Zarethan]] — the foundry, *in the clay ground between
+  Succoth and Zarethan* (7:46)

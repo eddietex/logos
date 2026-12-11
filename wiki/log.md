@@ -34332,3 +34332,94 @@ on the pages (Genesis, Exodus, Deuteronomy, 1 and 2 Samuel, 1 Kings, Proverbs, E
 Amos 5:11; Haggai 1:4, 9; Romans 9:33; 1 Corinthians 3:10–12; 1 Peter 2:6; Revelation 21:19. Recalled, not checked, and
 so marked on the pages: the Greek of 1 Kings 7:2. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next:
 [[1 Kings]], *Hiram's Bronze Work* (7:13–51).
+
+## [2026-12-10] ingest | 1 Kings 7.13-51 — Hiram's Bronze Work
+
+Unattended run (`/ingest auto`). *King Solomon sent and brought Hiram out of Tyre* (7:13) — a second Hiram, *the son
+of a widow of the tribe of Naphtali*, his father *a man of Tyre, a worker in brass*, *filled with wisdom and
+understanding and skill* (7:14); the two bronze pillars, eighteen cubits high, with capitals, network, pomegranates,
+and lily work, set up at the porch and named *Jachin* and *Boaz* (7:15–22); *the molten sea*, ten cubits across and
+thirty around, on twelve oxen three to a quarter, holding two thousand baths (7:23–26); ten wheeled bases panelled
+with lions, oxen, cherubim, and palm trees (7:27–37), and ten basins (7:38–39); the inventory, *So Hiram finished
+doing all the work* (7:40–45); cast *in the plain of the Jordan, in the clay ground between Succoth and Zarethan*, and
+left unweighed (7:46–47); Solomon's gold — the altar, the table, ten lampstands, the hinges (7:48–50); and *all the
+work … was finished*, with David's dedicated things put in the treasuries (7:51). New passage [[Hiram's Bronze Work]];
+new person [[Hiram (bronze worker)]]; new place [[Jachin and Boaz]]; new connections
+[[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]] (parallel),
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]] (prophecy-fulfillment),
+and [[A Worker in Brass - Genesis 4.22 and 1 Kings 7.14]] (phrase). Revised: book [[1 Kings]] (box checked; overview
+paragraph; key themes, people, places); people [[Solomon]], [[Hiram (king of Tyre)]] (link to the bronze worker, new
+section, overview rewrapped), [[Bezalel]], [[Oholiab]], [[Boaz]], [[David]], [[Cherubim]], [[Naphtali]], and
+[[Tubal Cain]]; places [[Tyre]], [[Succoth (Transjordan)]] (its pre-written 7:46 event now linked), [[Zarethan]], and
+[[The Plain of the Jordan]]; themes [[Work]], [[Wisdom]], [[The Dwelling of God]], [[Wealth and Possessions]], and
+[[Names and Naming]]; connections
+[[Wisdom, Understanding, and Knowledge - The Builder's Gifts in Proverbs, Exodus, and Kings]] (1 Kings 7:14 now
+linked; Proverbs 2:6 added), [[The Basin Made and Used - Exodus 30, 38, and 40]],
+[[Finished Work, Seeing, and Blessing - Creation and the Tabernacle]],
+[[Cherubim, Palm Trees, and Open Flowers - Eden in the Temple and Ezekiel 41]],
+[[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]], and [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]]
+(new sections). Indexes: [[books/index|Books]] (1 Kings 16 / 50), one people row added (F–M) and nine revised, one
+place row added and four revised, five theme rows, three new connection rows (D–H, O–S, T–Z) and six revised, and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 592 passages, 526 people, 677 places, 88 themes, 1205
+connections).
+
+Judgment calls: boundary 7:13–51 as planned. The unit could split at 7:47, bronze from gold, but 7:51 closes both, and
+8:1 turns to the ark. The title is *Hiram's Bronze Work*, as planned, though 7:48–51 is Solomon's gold; the summary
+names the gold. Chronicles' parallel (2 Chronicles 3:15–5:1) is not ingested; if a page there takes the same title,
+both take the `(Book)` form. The craftsman is [[Hiram (bronze worker)]], from *a worker in brass* (7:14), beside the
+existing [[Hiram (king of Tyre)]], whose page was qualified in advance for this verse; *Huram*, *Huram-abi*, and
+*Huram his father* are recorded as other names. The pillars got a place page, [[Jachin and Boaz]], because they are
+named, because kings later stand *by the pillar* (2 Kings 11:14; 23:3; 2 Chronicles 23:13), and because later texts
+name them again; the page title avoids a basename collision with the person [[Boaz]]. The sea, the bases, the basins,
+and the gold vessels got no pages, consistent with the tabernacle's ark, basin, table, and lamp stand, which have
+none. No page for Jachin son of Simeon or the priest Jachin. [[Jerusalem]] was not revised: 7:13–51 names no city. On
+the grammar of 7:14–21 the craftsman, not Solomon, sets up and names the pillars; Chronicles makes Solomon the
+subject. Both are recorded on the pages, and neither is preferred.
+
+Tensions in the text, recorded and left open: the craftsman's mother of Naphtali (7:14) or of Dan (2 Chronicles 2:14),
+and his skill in bronze only or in every material; the pillars eighteen cubits (7:15; 2 Kings 25:17; Jeremiah 52:21)
+or thirty-five (2 Chronicles 3:15); the capitals five cubits (7:16; 2 Chronicles 3:15; Jeremiah 52:22) or three (2
+Kings 25:17); pomegranates two hundred to a capital (7:20) or one hundred (2 Chronicles 3:16; Jeremiah 52:23); *buds*
+under the sea's brim (7:24) or *oxen* (2 Chronicles 4:3); two thousand baths (7:26) or three thousand (2 Chronicles
+4:5); ten across and thirty around (7:23), with the ratio's readings recorded and no claim made about what the writer
+knew; *the basins* at 7:40 where 7:45 and 2 Chronicles 4:11 have *the pots*; *the table* (7:48) or *ten tables* (2
+Chronicles 4:8); the bronze altar absent from Kings' list (but at 8:64) and first in Chronicles' (4:1); Zarethan or
+Zeredah (2 Chronicles 4:17). Readings recorded as readings: the meanings of *Jachin* and *Boaz*; the twelve oxen as
+the twelve tribes; the sea as the waters of creation; *wattišlam* (7:51) as wordplay on *Šəlōmōh*; the pillars
+free-standing or structural; whether the king's pillar in 2 Kings 11 and 23 is one of these. Corrections caught before
+commit: a draft said Zarethan was where the Jordan *rose up in one heap* — Joshua 3:16 puts the heap at Adam, *the
+city that is beside Zarethan*, so the pages now say so; a draft said Naphtali bordered the Tyrian coast — Joshua
+19:29, 34 put Asher between them, so the page now says Naphtali lay inland of Asher; a draft called Tubal Cain the
+seventh generation from Adam — by Genesis 4 he is the eighth, and the claim was dropped; a draft described Hiram's
+father as married to a widow — the text says Hiram was a widow's son, so the line now quotes it; a draft had Solomon
+set up and name the pillars — the grammar of Kings does not change the subject from the craftsman, so the pages record
+the difference from Chronicles instead; a draft quoted Ezekiel 41:19 from memory as *a lion* — the WEB has *a young
+lion*; Jeremiah 27:16, 2 Kings 16:10, 18, Ezra 1:7, and 2 Chronicles 23:13, first given as recalled, were checked and
+quoted; a draft placed the foundry *some forty miles* from Jerusalem — the figure was an estimate and was removed; a
+draft called the pillars *the only pieces of the temple's furniture named in Scripture* — narrowed to *that Kings
+gives a name*.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *ḥokmâ* + *təḇûnâ* + *daʿaṯ* (2451, 8394,
+1847) in one verse only Exodus 31:3; 35:31; 1 Kings 7:14; Proverbs 2:6; *ḥōrēš* + *nəḥōšeṯ* (2794, 5178) only Genesis
+4:22; 1 Kings 7:14; *kiyyôr* (3595) in Exodus 30:18, 28; 31:9; 35:16; 38:8; 39:39; 40:7, 11, 30; Leviticus 8:11; 1
+Samuel 2:14; 1 Kings 7:30, 38, 40, 43; 2 Kings 16:17; 2 Chronicles 4:6, 14; 6:13; Zechariah 12:6; *məḵōnâ* (4350) only
+1 Kings 7:27–43; 2 Chronicles 4:14; 2 Kings 16:17; 25:13, 16; Ezra 3:3; Jeremiah 27:19; 52:17, 20; *Yāḵîn* (3199) at
+Genesis 46:10; Exodus 6:15; Numbers 26:12; 1 Kings 7:21; 1 Chronicles 9:10; 24:17; 2 Chronicles 3:17; Nehemiah 11:10;
+*Bōʿaz* (1162) only Ruth 2–4, 1 Chronicles 2:11–12, 1 Kings 7:21, 2 Chronicles 3:17; *rimmôn* + *ʿammûḏ* (7416, 5982)
+only 1 Kings 7:18, 20, 42; 2 Chronicles 3:16; 4:13; 2 Kings 25:17; Jeremiah 52:22; *šûšan* (7799) architecturally only
+1 Kings 7:19, 22, 26; 2 Chronicles 4:5; *pəqāʿîm* (6497) only 1 Kings 6:18; 7:24; *mišqāl* + *nəḥōšeṯ* (4948, 5178)
+only 1 Samuel 17:5; 2 Samuel 21:16; 1 Kings 7:47; 2 Kings 25:16; 1 Chronicles 22:3, 14; 2 Chronicles 4:18; Jeremiah
+52:20; *ʾôp̄an* + *kərûḇ* (212, 3742) only Ezekiel 10:6, 9, 16, 19; 11:22; *kālâ* + *məlāʾḵâ* (3615, 4399) only
+Genesis 2:2; Exodus 40:33; 1 Kings 7:40; 1 Chronicles 28:20; 2 Chronicles 4:11; 8:16; 29:34; *šālam* + *məlāʾḵâ*
+(7999, 4399) only 1 Kings 7:51; 2 Chronicles 5:1 (and Exodus 22:10, unrelated); *maʿăḇeh* (4568) only 1 Kings 7:46;
+*Ṣārəṯān* (6891) only Joshua 3:16; 1 Kings 4:12; 7:46; *kûn* (3559) at 2 Samuel 7:12, 13; 1 Kings 2:12, 46; the
+craftsman's name *ḥîrôm* at 7:40a and *ḥîrām* at 7:13, 40b, 45; *ḥûrām ʾāḇî* at 2 Chronicles 2:12 (WEB 2:13) and
+*ḥûrām ʾāḇîw* at 4:16.
+
+Sources: 1 Kings 7:13–51 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as
+cited on the pages (Genesis, Exodus, Numbers, Joshua, Ruth, 1 and 2 Samuel, 1 Kings, Proverbs, Song of Solomon).
+Checked at bible-api.com (`translation=web`), 2026-12-10, not stored: 1 Chronicles 18:8; 22:3, 14; 2 Chronicles
+2:13–14; 3:15–17; 4:1–22; 5:1; 6:13; 23:13; 2 Kings 11:14; 16:10, 17, 18; 23:3; 25:13–17; Ezra 1:7; Jeremiah 27:16,
+19–22; 52:17–23; Ezekiel 10:9–10; 41:18–19; 47:1; Hosea 14:5; Zechariah 12:6; Revelation 4:6. Recalled, not checked,
+and so marked on the pages: the KJV of Genesis 4:22. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next:
+[[1 Kings]], *The Ark Brought into the Temple* (8:1–21).

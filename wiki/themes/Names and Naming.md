@@ -637,6 +637,17 @@ name* (5:5; 2 Samuel 7:13). The name, not God himself, is what the house will ho
 explicit. And the narrator sets *šālôm* beside *Šəlōmōh* in 5:12, *There was peace between Hiram and Solomon*, without
 remarking on the name, which Chronicles explains by the word (1 Chronicles 22:9, WEB checked). See [[Solomon's Treaty with Hiram]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Called its name Jachin … called its name Boaz* — 1 Kings 7:21
+
+Two bronze pillars at the porch of the temple are given names — *wayyiqrāʾ ʾeṯ-šəmô*, *and he called its name*, the
+formula of a child's naming and of a place's — the only pieces of the temple's furnishings that Kings gives a name. The text
+does not translate them. *Yāḵîn* is usually taken as *he establishes*, from *kûn*, the verb of *I will establish the
+throne of his kingdom forever* (2 Samuel 7:13); *Bōʿaz* is less certain, usually *in him is strength*. In the WLC
+*Boaz* is otherwise only Ruth's husband, David's great-grandfather. Who names the pillars depends on whose account is
+read: on the grammar of 1 Kings 7:14–21, the craftsman Hiram; in 2 Chronicles 3:15–17, Solomon. See
+[[Jachin and Boaz]] and [[Hiram's Bronze Work]]. Source: stored WEB Ruth 4:21–22; 2 Samuel 7:13; 1 Kings 7:13–22. WEB
+2 Chronicles 3:15–17 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -867,6 +878,7 @@ remarking on the name, which Chronicles explains by the word (1 Chronicles 22:9,
 - [[The Generations of Perez]] — Ruth 4:18–22; a genealogy of ten names; *Salmah* and *Salmon*.
 - [[Solomon's Wisdom]] — 1 Kings 4:31; *his name was in all the nations all around*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:3–5, 12; a house *for the name*; *šālôm* beside *Šəlōmōh*.
+- [[Hiram's Bronze Work]] — 1 Kings 7:21; *called its name Jachin … called its name Boaz*.
 
 ## Related themes
 

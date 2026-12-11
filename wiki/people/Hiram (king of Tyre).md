@@ -8,11 +8,12 @@ tags: [person]
 ## Overview
 
 King of [[Tyre]], David's and Solomon's ally, who sends cedar and craftsmen to both. The page is qualified from its
-first creation because 1 Kings 7:13–14 has a second Hiram out of Tyre, *the son of a widow of the tribe of Naphtali*,
-*a worker in brass*, who casts the bronze for Solomon's temple (WEB checked). In the WLC files checked, *ḥîrām* occurs
-at 2 Samuel 5:11; 1 Kings 5 (eight times, WLC 5:15–32); 7:13, 40, 45 (the bronze worker); 9:11–27; 10:11, 22;
-1 Chronicles 14:1; and 2 Chronicles 4:11 (the bronze worker); 9:10. Chronicles otherwise spells the king's name *Huram* (*As you dealt with
-David my father, and sent him cedars to build him a house*, 2 Chronicles 2:3, WEB checked).
+first creation because 1 Kings 7:13–14 has a second Hiram out of Tyre, [[Hiram (bronze worker)]], *the son of a widow
+of the tribe of Naphtali*, *a worker in brass*, who casts the bronze for Solomon's temple (WEB checked). In the WLC
+files checked, *ḥîrām* occurs at 2 Samuel 5:11; 1 Kings 5 (eight times, WLC 5:15–32); 7:13, 40, 45 (the bronze
+worker); 9:11–27; 10:11, 22; 1 Chronicles 14:1; and 2 Chronicles 4:11 (the bronze worker); 9:10. Chronicles otherwise
+spells the king's name *Huram* (*As you dealt with David my father, and sent him cedars to build him a house*, 2
+Chronicles 2:3, WEB checked).
 
 ### Cedar for David's house — 2 Samuel 5:11
 
@@ -64,6 +65,15 @@ and [[Blessed Be God Who Delivered - Melchizedek and Jethro]].
 See [[Solomon's Treaty with Hiram]]. Source: stored WEB 1 Kings 5:1–18; 9:13. WEB 2 Chronicles 2:1–18; Amos 1:9 checked
 at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### The other Hiram — 1 Kings 7:13–14
+
+The king is not in 1 Kings 7:13–51. The craftsman who is, *Hiram … the son of a widow of the tribe of Naphtali*, whose
+*father was a man of Tyre, a worker in brass* (7:13–14), shares his name and city and nothing else that Kings records.
+Kings has Solomon fetch the craftsman; Chronicles has the king send him with his reply, *Now I have sent a skillful
+man … of Huram my father's* (2 Chronicles 2:13, WEB checked). The WLC spells both men *ḥîrām* and, once each in 1
+Kings, *ḥîrôm* (5:24, 32 of the king; 7:40 of the craftsman). See [[Hiram (bronze worker)]] and
+[[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 7:13–14, 40. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - Sends messengers, cedar, and craftsmen to David; they build David a house — 2 Samuel 5:11, [[David Takes Jerusalem]].
 - Sends to Solomon at his accession; blesses Yahweh for *a wise son*; cedar and cypress for wheat and oil; a treaty —
@@ -79,6 +89,8 @@ at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures mor
 - [[Solomon]] — his treaty partner and *brother* (1 Kings 5:12; 9:13)
 - [[The Sidonians]] — his woodcutters, *like the Sidonians* (5:6)
 - [[The Gebalites]] — the third crew beside his builders (5:18)
+- [[Hiram (bronze worker)]] — the craftsman of Tyre who shares his name (1 Kings 7:13–14); in Chronicles, sent by him
+  (2 Chronicles 2:13)
 
 ## Themes associated
 - [[Kingship and Empire]] — a foreign king's recognition of David's kingdom

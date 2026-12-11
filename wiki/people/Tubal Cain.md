@@ -46,6 +46,14 @@ there and at 1 Samuel 13:20, where every Israelite goes down to the Philistines 
 because no smith is allowed in Israel. See [[No Smith in Israel]]. Source: stored WEB Genesis 4:22; 1 Samuel 13:20.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-19.
 
+### *A worker in brass* — 1 Kings 7:14
+
+The phrase behind Tubal Cain's trade, *ḥōrēš nəḥōšeṯ* (*lōṭēš kol-ḥōrēš nəḥōšeṯ ûḇarzel*, Genesis 4:22), occurs in the
+WLC in one other verse: Hiram's father was *a man of Tyre, a worker in brass* (1 Kings 7:14), and the son casts the
+bronze for Solomon's temple. The link is the phrase alone, and the wiki claims no allusion. See
+[[A Worker in Brass - Genesis 4.22 and 1 Kings 7.14]] and [[Hiram (bronze worker)]]. Source: stored WEB Genesis 4:22;
+1 Kings 7:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - Born to Lamech and Zillah; becomes *"the forger of every cutting instrument of brass and iron"* —
@@ -63,6 +71,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-19.
 - Zillah — his mother, the second of Lamech's two wives
 - Naamah — his sister, named in the same verse and nowhere else
 - [[Cain]] — his ancestor, whose name his own contains
+- [[Hiram (bronze worker)]] — whose father was *a worker in brass*, the only other *ḥōrēš nəḥōšeṯ* (1 Kings 7:14)
 
 ## Themes associated
 

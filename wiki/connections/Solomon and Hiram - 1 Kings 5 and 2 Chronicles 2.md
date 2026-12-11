@@ -64,3 +64,12 @@ people of Sidon and Tyre, to bring cedar trees from Lebanon to the sea, to Joppa
 Sources: stored WEB 1 Kings 5:1–18; 7:13–14; 8:27; 9:22–23; 10:9. WEB 1 Chronicles 22:2–4; 2 Chronicles 2:1–18; 8:7–10;
 Ezra 3:7 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures morphhb),
 `1Kgs` and `2Chr`, 2026-12-10.
+
+### The craftsman — 1 Kings 7:13–14 and 2 Chronicles 2:13–14
+
+Chronicles' letter ends with the king of Tyre sending a craftsman, *Huram-abi* (2:13–14); Kings has no craftsman in
+chapter 5, and Solomon fetches him himself after the palace is built, *King Solomon sent and brought Hiram out of
+Tyre* (7:13). The two accounts also differ on his mother's tribe (Naphtali, Dan) and his trades (bronze; every
+material). See [[Hiram (bronze worker)]], [[Hiram's Bronze Work]], and
+[[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]]. Source: stored WEB 1 Kings 7:13–14.
+WEB 2 Chronicles 2:13–14 checked at bible-api.com, 2026-12-10.

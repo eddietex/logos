@@ -12,6 +12,7 @@ tags: [connection]
 - Exodus 40:7, 30–32 — placement, water, and actual washing; checked in local raw WEB; now ingested in [[The Tabernacle Raised and the Glory]].
 
 - [[The Tabernacle Raised and the Glory]] — Exodus 40:7, 30–32; installed water basin and actual hand-and-foot washing.
+- [[Hiram's Bronze Work]] — 1 Kings 7:23–26, 38–39; ten bronze basins on wheeled bases, and *the molten sea*.
 
 ## Analysis
 
@@ -60,3 +61,17 @@ See [[The Tabernacle Raised and the Glory]]. Source: cited Exodus verses checked
 preparation, and actual washing. [[Work]] and [[Wealth and Possessions]] enter through the women’s
 contribution. Keeping these stages distinct preserves both their service and the particular actions
 assigned to Moses, Aaron, and his sons.
+
+### Ten basins and a sea — 1 Kings 7:23–39
+
+Solomon's temple multiplies the one basin. Hiram casts *ten basins of brass*, each holding *forty baths*, each on its
+own wheeled base, *five on the right side of the house, and five on the left*, and a great tank, *the molten sea*, ten
+cubits across on twelve bronze oxen, holding *two thousand baths*, set *on the right side of the house eastward and
+toward the south* (1 Kings 7:23–26, 38–39). The noun is the tabernacle's, *kiyyôr* (Exodus 30:18; 38:8; 40:7, 30).
+Kings does not say what either was for. Chronicles does: *The things that belonged to the burnt offering were washed
+in them; but the sea was for the priests to wash in* (2 Chronicles 4:6, WEB checked) — so the washing of hands and
+feet that Exodus 30:19–21 gave the basin passes, in Chronicles, to the sea, and the basins wash the offering. Kings
+gives no metal source like the women's mirrors of Exodus 38:8; Chronicles traces the bronze to David's spoil (1
+Chronicles 18:8, WEB checked). See [[Hiram's Bronze Work]] and
+[[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]]. Source: stored WEB Exodus 30:18–21;
+38:8; 1 Kings 7:23–39. Hebrew WLC (OpenScriptures morphhb), lemma 3595, 2026-12-10.

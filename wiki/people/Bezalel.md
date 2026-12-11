@@ -81,7 +81,10 @@ The three nouns of Exodus 31:3 — *wisdom*, *understanding*, *knowledge* (*bə�
 ûḇəḏaʿaṯ* in Sefaria's *Miqra according to the Masorah*, read 2026-10-26) — are the three by which
 Yahweh founds the world in Proverbs 3:19–20, by which *"a house is built"* in Proverbs 24:3–4, and with
 which Hiram of Tyre is filled for the temple's bronze work in 1 Kings 7:14. The wiki records the
-shared vocabulary without claiming that any of the later texts alludes to Bezalel. See
+shared vocabulary without claiming that any of the later texts alludes to Bezalel. 1 Kings 7:14 is now ingested as
+[[Hiram's Bronze Work]]: the craftsman, [[Hiram (bronze worker)]], is *filled* with the three gifts, but with no agent
+named and no *Spirit of God*. In the WLC the three nouns share a verse only at Exodus 31:3; 35:31; 1 Kings 7:14; and
+Proverbs 2:6. See
 [[Wisdom, Understanding, and Knowledge - The Builder's Gifts in Proverbs, Exodus, and Kings]] and
 [[Through Wisdom a House Is Built]].
 
@@ -115,6 +118,8 @@ shared vocabulary without claiming that any of the later texts alludes to Bezale
 
 - [[Through Wisdom a House Is Built]] — Proverbs 24:3–4; not named; the house built with the three gifts given him at Exodus 31:3.
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:4; not named. *So he made the lamp stand* has no stated subject, and Exodus 37:17 reports the making under him.
+- [[Hiram's Bronze Work]] — 1 Kings 7:14; not named; Hiram is *filled with wisdom and understanding and skill*,
+  Bezalel's three gifts.
 
 ## Related people
 
@@ -123,6 +128,7 @@ shared vocabulary without claiming that any of the later texts alludes to Bezale
 - [[Oholiab]] — appointed colleague.
 - [[Moses]] — receives the command.
 - [[Judah]] — ancestor whose name identifies his tribe.
+- [[Hiram (bronze worker)]] — filled with the same three gifts for the temple's bronze (1 Kings 7:14).
 
 ## Themes associated
 

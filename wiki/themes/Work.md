@@ -836,6 +836,18 @@ saws, inside and outside* (7:9). *Məḡērâ*, *saw*, is in the WLC only here a
 20:3). The builders are not named; *he built*, *he made*. See [[Solomon's Palace]]. Source: stored WEB 2 Samuel 12:31;
 1 Kings 6:7, 38; 7:1, 9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *So Hiram finished doing all the work* — 1 Kings 7:13–51
+
+A craftsman is fetched from Tyre *to work all works in brass* (*laʿăśôṯ kol-məlāʾḵâ bannəḥōšeṯ*, 7:14). His father was
+*a worker in brass*, *ḥōrēš nəḥōšeṯ*, a phrase found in the WLC otherwise only of Tubal Cain (Genesis 4:22). He casts
+the pillars, the sea, the bases, and the basins, and *So Hiram finished doing all the work* (*wayəḵal …
+ʾeṯ-kol-hamməlāʾḵâ*, 7:40), with the verb and noun of *God finished his work* (Genesis 2:2) and *So Moses finished the
+work* (Exodus 40:33). The casting is on the valley floor, *in the clay ground between Succoth and Zarethan* (7:46).
+The unit closes on the whole building, *Thus all the work that king Solomon did in Yahweh's house was finished*
+(7:51). See [[Hiram's Bronze Work]], [[A Worker in Brass - Genesis 4.22 and 1 Kings 7.14]], and
+[[Finished Work, Seeing, and Blessing - Creation and the Tabernacle]]. Source: stored WEB Genesis 2:2; 4:22; Exodus
+40:33; 1 Kings 7:13–51. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1124,6 +1136,8 @@ saws, inside and outside* (7:9). *Məḡērâ*, *saw*, is in the WLC only here a
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6, 13–18; the levy, the burden-bearers, the quarrymen, and the overseers.
 - [[The Building of the Temple]] — 1 Kings 6:7, 37–38; stone dressed at the quarry; seven years building.
 - [[Solomon's Palace]] — 1 Kings 7:1, 9; thirteen years; stone *sawed with saws*.
+- [[Hiram's Bronze Work]] — 1 Kings 7:14, 40, 51; *to work all works in brass*; *So Hiram finished doing all the
+  work*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

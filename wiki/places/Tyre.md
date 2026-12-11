@@ -40,12 +40,20 @@ The census reaches *the stronghold of Tyre* (*miḇṣar-ṣōr*, 24:7) before t
 Hivites, and of the Canaanites*. Tyre's king Hiram was David's builder (5:11); the text does not say whether Tyre was
 counted. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Hiram the bronze worker — 1 Kings 7:13–14
+
+*King Solomon sent and brought Hiram out of Tyre*: not the king but a craftsman of the same name, whose *father was a
+man of Tyre, a worker in brass*, and whose mother was *a widow of the tribe of Naphtali* (7:13–14). Tyre supplied the
+temple's cedar through its king (5:8–10) and its bronze through this man, who cast the pillars, the sea, and the bases
+(7:15–45). See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 5:8–10; 7:13–45.
+
 ## Appears in
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–12; Hiram king of Tyre sends to Solomon, supplies the temple's timber,
   and makes a treaty.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *the stronghold of Tyre*, on the census route.
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; Hiram king of Tyre sends cedar and craftsmen.
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.
+- [[Hiram's Bronze Work]] — 1 Kings 7:13–14; the bronze worker brought out of Tyre, the son of a Tyrian father.
 
 ## Related places
 - [[Sidon (city)]] — named in the same register or as a related landmark.
@@ -55,3 +63,5 @@ counted. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Sa
 - Hiram, its king, sends messengers, cedar, and craftsmen to build David's house — 2 Samuel 5:11.
 - Named in the allotment; no separate event is narrated.
 - Hiram, its king, makes a treaty with Solomon and supplies cedar and cypress for wheat and oil — 1 Kings 5:1–12.
+- Solomon brings Hiram the bronze worker out of Tyre to cast the temple's bronze — 1 Kings 7:13–14,
+  [[Hiram's Bronze Work]].

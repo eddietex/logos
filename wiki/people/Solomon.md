@@ -542,6 +542,22 @@ nothing, and here Yahweh says nothing either. See
 [[Costly Stones for a Foundation - 1 Kings 5.17, 7.10, and Isaiah 28.16]]. Source: stored WEB 1 Kings 3:1, 9; 6:38;
 7:1–12; 9:10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *All the work that king Solomon did* — 1 Kings 7:13–51
+
+*King Solomon sent and brought Hiram out of Tyre* (7:13): a second Hiram, *the son of a widow of the tribe of
+Naphtali*, *filled with wisdom and understanding and skill* — the three gifts of Bezalel (Exodus 31:3) — to cast the
+temple's bronze. The craftsman makes the two pillars, Jachin and Boaz, the molten sea on twelve oxen, ten wheeled
+bases, and ten basins (7:15–45); *the king cast them in the plain of the Jordan … between Succoth and Zarethan*, and
+*Solomon left all the vessels unweighed, because there were so many of them* (7:46–47). Then Solomon is the subject:
+*Solomon made all the vessels that were in Yahweh's house* in gold — the altar, the table, ten lampstands, the hinges
+(7:48–50). *Wattišlam kol-hamməlāʾḵâ*, *Thus all the work that king Solomon did in Yahweh's house was finished* (7:51)
+— *šālam*, the root of his name, and in the WLC used with *məlāʾḵâ* only here and in 2 Chronicles 5:1; whether the
+sound is meant the text does not say. He brings in *the things which David his father had dedicated*. As in chapters 6
+and 7:1–12, he says nothing. See [[Hiram's Bronze Work]], [[Hiram (bronze worker)]], [[Jachin and Boaz]],
+[[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]], and
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB 1
+Kings 7:13–51; Exodus 31:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -591,6 +607,9 @@ nothing, and here Yahweh says nothing either. See
 - Sets ministers over the court and twelve officers over twelve districts to provision his house month by month; rules
   from the River to the border of Egypt; peace, and *every man under his vine* — 1 Kings 4:1–28,
   [[Solomon's Officials and Provisions]]
+- Fetches Hiram the bronze worker from Tyre; the pillars, the sea, the bases, and the basins cast in the Jordan valley
+  and left unweighed; makes the gold vessels; *all the work … was finished*; brings in David's dedicated things — 1
+  Kings 7:13–51, [[Hiram's Bronze Work]].
 
 ## Appears in
 
@@ -703,6 +722,10 @@ nothing, and here Yahweh says nothing either. See
   judge*; *a house for Pharaoh's daughter*.
 - [[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]
 - [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]]
+- [[Hiram's Bronze Work]] — 1 Kings 7:13–51; sends for Hiram; casts the bronze and leaves it unweighed; *Solomon made
+  all the vessels*; *all the work … was finished*.
+- [[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]]
+- [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]
 
 ## Related people
 
@@ -736,6 +759,7 @@ nothing, and here Yahweh says nothing either. See
   is *wiser than* (1 Kings 4:31)
 - [[Adoram (over the forced labor)]] — *Adoniram*, over the levy (1 Kings 4:6; 5:14)
 - [[The Sidonians]] and [[The Gebalites]] — the foreign woodcutters and stonecutters of the temple (1 Kings 5:6, 18)
+- [[Hiram (bronze worker)]] — the craftsman from Tyre who casts the temple's bronze for him (1 Kings 7:13–45)
 
 ## Themes associated
 
@@ -760,3 +784,4 @@ nothing, and here Yahweh says nothing either. See
 - [[Walking with God]] and [[Law and Obedience]] — *if you will walk in my statutes, and execute my ordinances* (1 Kings
   6:12)
 - [[Work]] — *So he spent seven years building it* (1 Kings 6:38); *building his own house thirteen years* (7:1)
+- [[Wealth and Possessions]] — bronze past weighing; *pure gold*; David's dedicated silver and gold (1 Kings 7:47–51)

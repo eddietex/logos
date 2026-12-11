@@ -71,6 +71,14 @@ Deuteronomy 34:3, the page files the verse here because of *kikkār*, not becaus
 chose. See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 18:23. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
 
+### The foundry — 1 Kings 7:46
+
+*Bəḵikkar hayyardēn yəṣāqām hammeleḵ*, *The king cast them in the plain of the Jordan, in the clay ground between
+Succoth and Zarethan* (7:46). The *kikkār* is here the Jordan valley at Succoth, which the wiki places near the mouth of the Jabbok, north of the basin by the Salt Sea that Lot chose; the page files the verse here for the word, as it does 2 Samuel
+18:23 and Deuteronomy 34:3, not because the text equates the places. The bronze for Yahweh's house is cast on the
+valley floor and carried up to Jerusalem; how, the text does not say. See [[Hiram's Bronze Work]]. Source: stored WEB
+1 Kings 7:46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
 
 - [[David Mourns for Absalom]] — 2 Samuel 18:23; *Ahimaaz ran by the way of the Plain, and outran the Cushite*.
@@ -81,6 +89,7 @@ chose. See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 18:23. Hebr
   the four kings against the five
 - [[The Destruction of Sodom and Gomorrah]] — Genesis 19:25, 28–29; overthrown entire, *"all the
   plain, all the inhabitants of the cities, and that which grew on the ground"*
+- [[Hiram's Bronze Work]] — 1 Kings 7:46; *the king cast them in the plain of the Jordan*.
 
 ## Related places
 
@@ -89,6 +98,7 @@ chose. See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 18:23. Hebr
 - [[Egypt]] — the irrigated land it is compared to
 - [[Eden]] — *the garden of Yahweh*, its other simile
 - [[Hebron]] — the dry hill country Abram takes instead
+- [[Succoth (Transjordan)]] and [[Zarethan]] — the two towns between which the temple's bronze was cast (1 Kings 7:46)
 
 ## Events here
 
@@ -101,3 +111,4 @@ chose. See [[David Mourns for Absalom]]. Source: stored WEB 2 Samuel 18:23. Hebr
   ground Lot chose for being *"well-watered everywhere"* and *"like the garden of Yahweh"* (13:10) loses
   its vegetation in the same verse as its people, and the Eden simile is closed off with it. Only
   [[Zoar]], at its edge, is left.
+- Solomon's bronze cast *in the clay ground between Succoth and Zarethan* — 1 Kings 7:46, [[Hiram's Bronze Work]]

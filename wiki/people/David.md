@@ -1442,6 +1442,17 @@ cedar David once lived in while the ark was *within curtains* (2 Samuel 7:2) now
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:2; 1 Kings 2:4;
 6:9–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The things which David his father had dedicated* — 1 Kings 7:51
+
+The building account of 1 Kings 6–7 ends on David: *Solomon brought in the things which David his father had
+dedicated, the silver, the gold, and the vessels, and put them in the treasuries of Yahweh's house* (7:51). *Qoḏšê
+dāwiḏ*, *David's holy things*, are the silver and gold he *dedicated to Yahweh … of all the nations which he subdued*
+(2 Samuel 8:11), and Chronicles traces the temple's bronze to the same wars — from Hadadezer's cities *David took very
+much brass, with which Solomon made the bronze sea, the pillars, and the vessels of brass* (1 Chronicles 18:8, WEB
+checked; *a great quantity of brass*, 2 Samuel 8:8). The man who did not build supplies what goes in last before the
+ark. See [[Hiram's Bronze Work]] and [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:8, 11; 1 Kings
+7:51. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1630,6 +1641,8 @@ cedar David once lived in while the ark was *within curtains* (2 Samuel 7:2) now
   to him — 1 Kings 5:1–7, [[Solomon's Treaty with Hiram]].
 - Named in Yahweh's word to Solomon at the building of the house: *I will establish my word with you, which I spoke to
   David your father* — 1 Kings 6:12, [[The Building of the Temple]].
+- Dead; his dedicated silver, gold, and vessels brought into the treasuries of Yahweh's house when the work is
+  finished — 1 Kings 7:51, [[Hiram's Bronze Work]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1794,6 +1807,7 @@ cedar David once lived in while the ark was *within curtains* (2 Samuel 7:2) now
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–7; *Hiram had always loved David*; *could not build … because of the
   wars*; *a wise son* given to him.
 - [[The Building of the Temple]] — 1 Kings 6:12; dead; *my word … which I spoke to David your father*.
+- [[Hiram's Bronze Work]] — 1 Kings 7:51; dead; *the things which David his father had dedicated*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

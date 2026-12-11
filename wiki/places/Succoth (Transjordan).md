@@ -56,12 +56,20 @@ men of Succoth"* with thorns and briers, the harshest reprisal any Israelite tow
 another in the book. [[The Rescue of Lot and Melchizedek]] already cross-references the refusal as
 *"the inverse"* of Melchizedek's unasked hospitality to Abram.
 
+### The foundry — 1 Kings 7:46
+
+*The king cast them in the plain of the Jordan, in the clay ground between Succoth and Zarethan* (7:46): the pillars,
+the sea, the bases, and the bronze vessels of the temple. *Bəmaʿăḇê hāʾăḏāmâ*, the WEB's *clay ground*, uses a noun, *maʿăḇeh*, tagged in the WLC only here; that the valley's clay served for moulds is the usual explanation, and the text does not
+give one. Chronicles has *between Succoth and Zeredah* (2 Chronicles 4:17, WEB checked). See [[Hiram's Bronze Work]]
+and [[The Plain of the Jordan]]. Source: stored WEB 1 Kings 7:46. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Appears in
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:5–8, 14–16; refuses Gideon bread; its seventy-seven princes and elders punished.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 
 - [[The Reconciliation with Esau]] — Genesis 33:17; the first stop after Jacob and Esau part,
   named for the shelters built the day he arrived, and short of both Seir and the Jordan
+- [[Hiram's Bronze Work]] — 1 Kings 7:46; the temple's bronze cast in the clay ground between Succoth and Zarethan.
 
 ## Related places
 
@@ -77,6 +85,6 @@ another in the book. [[The Rescue of Lot and Melchizedek]] already cross-referen
 
 - Jacob builds shelters for his household and his livestock and names the place for them — Genesis
   33:17, [[The Reconciliation with Esau]]
-- Solomon's bronze foundry, in the clay ground between here and Zarethan — 1 Kings 7:46
+- Solomon's bronze foundry, in the clay ground between here and Zarethan — 1 Kings 7:46, [[Hiram's Bronze Work]]
 - Gideon asks bread for his men and is refused; he returns and disciplines the town with thorns and
   briers — Judges 8:5–9, 14–16

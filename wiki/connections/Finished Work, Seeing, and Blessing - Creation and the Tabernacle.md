@@ -15,6 +15,8 @@ tags: [connection]
 - [[The Tabernacle Raised and the Glory]] — Exodus 40:17–35; completed erection followed by filling with glory.
 - [[The Building of the Temple]] — 1 Kings 6:9, 14, 38; *So he built the house, and finished it*; *So he spent seven
   years building it*
+- [[Hiram's Bronze Work]] — 1 Kings 7:22, 40, 51; *so the work of the pillars was finished*; *So Hiram finished doing
+  all the work*; *Thus all the work … was finished*
 
 ## Analysis
 
@@ -83,3 +85,16 @@ noun. There is no *seeing* and no *blessing* in 1 Kings 6 — Solomon will bless
 seven years answer the seven days, the text does not say; it records the number. See [[The Building of the Temple]].
 Source: stored WEB Genesis 2:2; Exodus 40:33; 1 Kings 6:1–38; 7:40. Hebrew WLC (OpenScriptures morphhb), lemmas 3615,
 4399, 2026-12-10.
+
+### The furnishings finished — 1 Kings 7:22, 40, 51
+
+The bronze and gold are finished in three steps, with three verbs. *So the work of the pillars was finished*
+(*wattittōm*, from *tāmam*, 7:22). *So Hiram finished doing all the work that he worked for king Solomon in Yahweh's
+house* (*wayəḵal … ʾeṯ-kol-hamməlāʾḵâ*, 7:40) — *kālâ* with *məlāʾḵâ*, which in the WLC stand in one verse at Genesis
+2:2 (*God finished his work*), Exodus 40:33 (*So Moses finished the work*), here, and in Chronicles (1 Chronicles
+28:20; 2 Chronicles 4:11; 8:16; 29:34). And *Thus all the work that king Solomon did in Yahweh's house was finished*
+(*wattišlam kol-hamməlāʾḵâ*, 7:51), with *šālam*, the root of Solomon's name, used with *məlāʾḵâ* in the WLC only here
+and in 2 Chronicles 5:1. As in chapter 6, no one sees the work and no one blesses; Solomon's blessings come at 8:14
+and 8:55. The verbal match with Genesis 2:2 and Exodus 40:33 is recorded; the text does not draw it. See
+[[Hiram's Bronze Work]]. Source: stored WEB Genesis 2:2; Exodus 40:33; 1 Kings 7:22, 40, 51. Hebrew WLC
+(OpenScriptures morphhb), lemmas 3615, 4399, 7999, 8552, 2026-12-10.

@@ -1012,6 +1012,16 @@ Solomon's admission, *there is nobody among us who knows how to cut timber like 
 another kind: knowing whose skill to ask for. See [[Solomon's Treaty with Hiram]] and
 [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Filled with wisdom and understanding and skill* — 1 Kings 7:14
+
+The craftsman of the temple's bronze is *filled with wisdom and understanding and skill, to work all works in brass* —
+*ḥoḵmâ*, *təḇûnâ*, *daʿaṯ*, the three gifts of Bezalel (Exodus 31:3; 35:31), which in the WLC share a verse only
+there, here, and in Proverbs 2:6. In Kings the wisdom that was Solomon's gift to judge (3:9–12) is also a craftsman's
+gift to cast metal, and the narrator uses the same noun for both. Unlike Bezalel, Hiram is not said to be filled *with
+the Spirit of God*. See [[Hiram's Bronze Work]], [[Hiram (bronze worker)]], and
+[[Wisdom, Understanding, and Knowledge - The Builder's Gifts in Proverbs, Exodus, and Kings]]. Source: stored WEB
+Exodus 31:3; 35:31; Proverbs 2:6; 1 Kings 3:9–12; 7:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1302,6 +1312,8 @@ another kind: knowing whose skill to ask for. See [[Solomon's Treaty with Hiram]
 - [[Solomon's Wisdom]] — 1 Kings 4:29–34; wisdom *as the sand*; above the east, Egypt, and four named sages; three
   thousand proverbs; the nations come to hear.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:7, 12; *a wise son*; *Yahweh gave Solomon wisdom, as he promised him*.
+- [[Hiram's Bronze Work]] — 1 Kings 7:14; *filled with wisdom and understanding and skill, to work all works in
+  brass*.
 
 ## Related themes
 

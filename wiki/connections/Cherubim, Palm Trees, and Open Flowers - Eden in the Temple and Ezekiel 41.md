@@ -15,6 +15,8 @@ tags: [connection]
 - [[The Building of the Temple]] — 1 Kings 6:5, 18, 23–35: side rooms (*ṣəlāʿôṯ*); *buds and open flowers*; two
   cherubim in the inner sanctuary; *cherubim, palm trees, and open flowers* on every wall and door, overlaid with gold
   *(stored WEB)*
+- [[Hiram's Bronze Work]] — 1 Kings 7:24, 29, 36: *buds* under the sea's brim; *lions, oxen, and cherubim*; *cherubim,
+  lions, and palm trees*
 - **Ezekiel 41:5–11, 18–26** — the side rooms; *A palm tree was between cherub and cherub, and every cherub had two
   faces*; cherubim and palm trees on the doors *(not yet ingested; WEB checked at bible-api.com, 2026-12-10)*
 - **Psalm 92:12–13** — *The righteous shall flourish like the palm tree. He will grow like a cedar in Lebanon. They are
@@ -61,3 +63,15 @@ of the holy of holies, entered *once for all* (Hebrews 9:12, recalled) — see
 Source: stored WEB Genesis 2:12, 21–22; 3:24; Exodus 25:12, 18; 26:1, 20, 31; 28:36; Numbers 17:8; 1 Kings 6:1–38; 7:36;
 8:6. Checked at bible-api.com (`translation=web`), 2026-12-10: Ezekiel 41:15–26; 43:1–4; Psalm 92:12–13. Hebrew WLC
 (OpenScriptures morphhb), lemmas 3742, 8561, 6763, 6731, 2026-12-10.
+
+### The bronze bases — 1 Kings 7:24, 29, 36
+
+The vocabulary carries into the court. On the ten wheeled bases are *lions, oxen, and cherubim* (7:29) and *cherubim,
+lions, and palm trees, each in its space, with wreaths all around* (7:36) — the one verse outside the house proper
+where cherubim and palm trees stand together in Kings. Under the brim of the molten sea are *buds* (*pəqāʿîm*, 7:24),
+the noun otherwise only of the cedar *carved with buds and open flowers* (6:18); its brim is *like the flower of a
+lily* (7:26). Lions and oxen are new: the inner house had cherubim, palms, and flowers, and the court adds animals.
+Ezekiel's cherubim have *the face of a man* and *the face of a young lion* (41:19, WEB checked). The Eden reading
+recorded above concerns the house; whether it extends to the court's bronze the text does not say. See
+[[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 6:18; 7:24–36. Hebrew WLC (OpenScriptures morphhb), lemmas 6497,
+3742, 8561, 2026-12-10.

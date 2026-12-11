@@ -93,6 +93,14 @@ nothing is known. Here alone the book names his father, [[Salmon]], and his gran
 prince of Judah in the wilderness. The genealogy gives Obed as his son, where the women had said *A son is
 born to Naomi* (4:17). See [[The Generations of Perez]]. Source: stored WEB Ruth 4:18–22; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+### A pillar's name — 1 Kings 7:21
+
+*He set up the left pillar, and called its name Boaz* (1 Kings 7:21; 2 Chronicles 3:17). In the WLC the name *Bōʿaz*
+belongs only to this man (Ruth 2–4; 1 Chronicles 2:11–12) and to the left-hand bronze pillar at the porch of Solomon's
+temple. He was Solomon's great-great-grandfather (Ruth 4:21–22). The text does not say why the pillar bears the name,
+or that it recalls him, and the wiki makes no claim that it does. See [[Jachin and Boaz]] and [[Hiram's Bronze Work]].
+Source: stored WEB Ruth 4:21–22; 1 Kings 7:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
 ## Timeline / key events
 
 - Introduced as a kinsman of Elimelech, *a mighty man of wealth* — Ruth 2:1
