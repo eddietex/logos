@@ -98,6 +98,13 @@ Yahweh for Solomon (5:7; 10:9). See [[The Queen of Sheba]] and
 [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]. Source: stored WEB 1 Kings 5:7; 9:14,
 26–27; 10:9–12. WEB 2 Chronicles 9:10 checked at bible-api.com (`translation=web`), 2026-12-11.
 
+**With Hiram's fleet (1 Kings 10:22).** *For the king had a fleet of Tarshish at sea with Hiram's fleet. Once every
+three years the fleet of Tarshish came, bringing gold, silver, ivory, apes, and peacocks.* The partnership of 9:26–28
+continues on a longer route; Chronicles has *ships that went to Tarshish with Huram's servants* (2 Chronicles 9:21).
+Whether *a fleet of Tarshish* names a destination or a kind of ship is flagged on [[Tarshish (place)]]. This is Hiram's
+last appearance in Solomon's story. See [[Solomon's Gold and Horses]]. Source: stored WEB 1 Kings 9:26–28; 10:22. WEB 2
+Chronicles 9:21 checked at bible-api.com (`translation=web`), 2026-12-11.
+
 ## Timeline / key events
 - Sends messengers, cedar, and craftsmen to David; they build David a house — 2 Samuel 5:11, [[David Takes Jerusalem]].
 - Sends to Solomon at his accession; blesses Yahweh for *a wise son*; cedar and cypress for wheat and oil; a treaty —
@@ -106,6 +113,7 @@ Yahweh for Solomon (5:7; 10:9). See [[The Queen of Sheba]] and
   9:10–14, [[Solomon's Cities, Forced Labor, and Fleet]].
 - Sends his sailors with Solomon's fleet from Ezion Geber to Ophir — 1 Kings 9:26–28, [[Solomon's Cities, Forced Labor, and Fleet]].
 - His fleet brings almug wood and precious stones from Ophir — 1 Kings 10:11–12, [[The Queen of Sheba]].
+- His fleet sails with Solomon's fleet of Tarshish, once every three years — 1 Kings 10:22, [[Solomon's Gold and Horses]].
 
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; cedar, carpenters, and masons; David's house built.
@@ -113,6 +121,7 @@ Yahweh for Solomon (5:7; 10:9). See [[The Queen of Sheba]] and
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:11–14, 27; the cities of Cabul, *my brother*; the gold; the sailors.
 - [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]
 - [[The Queen of Sheba]] — 1 Kings 10:11; *the fleet of Hiram*, with almug wood and precious stones from Ophir.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:22; *a fleet of Tarshish at sea with Hiram's fleet*.
 
 ## Related people
 - [[David]] — whom he *had always loved* (1 Kings 5:1); his men build David's house

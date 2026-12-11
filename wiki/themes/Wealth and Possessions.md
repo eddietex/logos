@@ -1127,6 +1127,24 @@ hammeleḵ*, the idiom of Ahasuerus' feasts (Esther 1:7; 2:18). Psalm 72 asks th
 [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source: stored WEB 1 Kings 9:14; 10:2, 10–14.
 WEB Esther 1:7; 2:18; Psalm 72:15 checked at bible-api.com, 2026-12-11.
 
+### *Silver as common as stones* — 1 Kings 10:14–29
+
+The count the queen's visit interrupted resumes and reaches its height. *Six hundred sixty-six talents of gold* in one
+year, besides the traders, the merchants, and the tribute of kings and governors (10:14–15); two hundred bucklers and
+three hundred shields of beaten gold (10:16–17); a throne of ivory overlaid with *the finest gold* (10:18); every
+drinking vessel gold, *None were of silver, because it was considered of little value in the days of Solomon* (10:21);
+gold, silver, ivory, apes, and peacocks every three years from the fleet of Tarshish (10:22); tribute *year after year*
+(10:25); and *The king made silver as common as stones in Jerusalem, and cedars as common as the sycamore trees that are
+in the lowland* (10:27). It is the gift of Gibeon kept — *riches and honor … not any among the kings like you* (3:13) —
+and it is what the law of the king forbade him to multiply: *He shall not greatly multiply to himself silver and gold*
+(Deuteronomy 17:17). The text puts the two side by side without comment, and the next chapter turns to the wives. The
+Preacher reports the same gathering, *I also gathered silver and gold for myself, and the treasure of kings*, and finds
+*no profit under the sun* (Ecclesiastes 2:8, 11). See [[Solomon's Gold and Horses]],
+[[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]],
+[[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]], and
+[[Six Hundred Sixty-Six - 1 Kings 10.14, Ezra 2.13, and Revelation 13.18]]. Source: stored WEB Deuteronomy 17:17; 1
+Kings 3:13; 10:14–27; Ecclesiastes 2:8–11.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1488,6 +1506,8 @@ WEB Esther 1:7; 2:18; Psalm 72:15 checked at bible-api.com, 2026-12-11.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:14, 28; a hundred and twenty talents from Hiram; four hundred and twenty from Ophir.
 - [[The Queen of Sheba]] — 1 Kings 10:2, 10–13; gold, spices, and precious stones; the same hundred and twenty talents
   as Hiram's.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; six hundred sixty-six talents a year; gold shields, an ivory throne,
+  gold cups; *silver as common as stones*.
 
 ## Related themes
 

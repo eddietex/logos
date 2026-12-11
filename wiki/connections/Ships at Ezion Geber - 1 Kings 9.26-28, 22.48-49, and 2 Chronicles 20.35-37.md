@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Solomon's Cities, Forced Labor, and Fleet]] — **1 Kings 9:26–28** — *King Solomon made a fleet of ships in Ezion
   Geber … They came to Ophir, and fetched from there gold, four hundred and twenty talents* (stored WEB)
-- [[The Queen of Sheba]] — **1 Kings 10:11**; **10:22** *(not yet ingested; stored WEB)* — *The fleet of Hiram that brought gold from Ophir*; *a fleet of
-  Tarshish … Once every three years*
+- [[The Queen of Sheba]] — **1 Kings 10:11** — *The fleet of Hiram that brought gold from Ophir*; and
+  [[Solomon's Gold and Horses]] — **10:22** — *a fleet of Tarshish … Once every three years*
 - **1 Kings 22:48–49** *(not yet ingested; stored WEB)* — *Jehoshaphat made ships of Tarshish to go to Ophir for gold,
   but they didn't go; for the ships wrecked at Ezion Geber. Then Ahaziah the son of Ahab said to Jehoshaphat, "Let my
   servants go with your servants in the ships." But Jehoshaphat would not.*
@@ -49,3 +49,11 @@ Kings gives no moral; Chronicles supplies one. See [[Ezion Geber]], [[Elath]], [
 Sources: stored WEB Numbers 33:35–36; Deuteronomy 2:8; 1 Kings 9:26–28; 10:11, 22; 22:48–49. WEB 2 Kings 14:22; 16:6;
 2 Chronicles 8:17–18; 20:35–37; 26:2 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11: lemmas 6100 (*ʿeṣyôn geḇer*), 359 (*ʾêlaṯ/ʾêlôṯ*).
+
+### *A fleet of Tarshish* — 1 Kings 10:22
+
+Now ingested in [[Solomon's Gold and Horses]]: *For the king had a fleet of Tarshish at sea with Hiram's fleet. Once
+every three years the fleet of Tarshish came, bringing gold, silver, ivory, apes, and peacocks.* Kings' *ships of
+Tarshish* sail from Ezion Geber to Ophir in Jehoshaphat's day (22:48), so the phrase can name a kind of ship; Chronicles
+twice makes Tarshish the destination (2 Chronicles 9:21; 20:36). Both readings are recorded on [[Tarshish (place)]].
+Source: stored WEB 1 Kings 9:26; 10:22; 22:48. WEB 2 Chronicles 9:21; 20:36 checked at bible-api.com, 2026-12-11.

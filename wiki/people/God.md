@@ -3896,6 +3896,15 @@ Israel forever, therefore he made you king, to do justice and righteousness* (10
 Yahweh's love for Israel, in the terms of Deuteronomy 7:8. See [[The Queen of Sheba]] and
 [[Blessed Be God Who Delivered - Melchizedek and Jethro]]. Source: stored WEB Deuteronomy 7:8; 1 Kings 10:1–13.
 
+**The giver of the wisdom (1 Kings 10:14–29).** In the inventory of Solomon's wealth God is named once, and as the
+source: *All the earth sought the presence of Solomon, to hear his wisdom, which God had put in his heart* (10:24) — the
+general *ʾĕlōhîm*, not Yahweh's name. *Sought the presence* is *sought the face* (*biqqēš pənê*), the phrase used
+elsewhere of seeking God's own face (*David sought the face of Yahweh*, 2 Samuel 21:1; *Seek my face*, Psalm 27:8); here
+the face sought is Solomon's, and the proverb on the ruler's face answers it: *Many seek the ruler's favor, but a man's
+justice comes from Yahweh* (Proverbs 29:26). The text does not draw the contrast. See [[Solomon's Gold and Horses]].
+Source: stored WEB 2 Samuel 21:1; 1 Kings 10:23–24; Proverbs 29:26. WEB Psalm 27:8 checked at bible-api.com,
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -4331,6 +4340,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   [[Yahweh Appears to Solomon Again]].
 - Blessed by the queen of Sheba: *who delighted in you … Because Yahweh loved Israel forever, therefore he made you
   king* — 1 Kings 10:9, [[The Queen of Sheba]].
+- Named as the giver of Solomon's wisdom, *which God had put in his heart* — 1 Kings 10:24,
+  [[Solomon's Gold and Horses]].
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
@@ -5221,6 +5232,7 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9; appears *the second time*; *I have heard your prayer*; *my eyes
   and my heart shall be there perpetually*; *I will cast this house … out of my sight*.
 - [[The Queen of Sheba]] — 1 Kings 10:1–13; named in the report, the house, and the queen's blessing; does not act.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:24; *his wisdom, which God had put in his heart*; does not act.
 
 ## Related people
 

@@ -13,7 +13,7 @@ tags: [connection]
   army into the sea"* (15:4).
 - **Deuteronomy 17:16** — [[The Law for the King]]: the king *"shall not multiply horses
   to himself, nor cause the people to return to Egypt, to the end that he may multiply horses"*.
-- **1 Kings 10:28–29** *(not yet ingested; WEB verified)* — *"The horses which Solomon had were
+- [[Solomon's Gold and Horses]] — **1 Kings 10:28–29** — *"The horses which Solomon had were
   brought out of Egypt"*; a chariot cost six hundred shekels of silver and a horse a hundred
   and fifty.
 - **Song of Solomon 1:9** — [[Delight and the Unawakened Love]]: *"I have compared you, my
@@ -82,3 +82,16 @@ by the district officers (4:28). Chronicles has *four thousand stalls for horses
 checked), and 1 Kings 10:26 has *one thousand four hundred chariots* (WEB checked); the twelve thousand horsemen agree
 throughout. Recorded, not harmonized. Source: stored WEB 1 Kings 4:26, 28. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
+
+### 1 Kings 10:26–29 now ingested
+
+[[Solomon's Gold and Horses]] closes the inventory of Solomon's wealth on the horses: *one thousand four hundred
+chariots, and twelve thousand horsemen* (10:26), *The horses which Solomon had were brought out of Egypt* (10:28), and
+the trade in chariots and horses on *to all the kings of the Hittites, and to the kings of Syria* (10:29); the quotation
+above matches the stored WEB. Two additions. The WEB's *in droves* translates *miqwēh*, which the WEB of 2 Chronicles
+1:16 renders as a place, *Kue* — flagged on the passage page. And in the WLC *sûs* and *miṣrayim* share a verse thirteen
+times, among them Deuteronomy 17:16, the three tellings of Solomon's trade (1 Kings 10:28–29; 2 Chronicles 1:16–17;
+9:28), and Isaiah's *Woe to those who go down to Egypt for help, and rely on horses* (Isaiah 31:1, 3). See
+[[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]]. Source: stored WEB 1 Kings 10:26–29. WEB 2
+Chronicles 1:16–17; Isaiah 31:1, 3 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.

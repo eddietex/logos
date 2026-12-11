@@ -115,6 +115,8 @@ nation, consistent with Proverbs 1:1's *"king of Israel"*.
 - [[The House of Mourning]] — Ecclesiastes 7:13 takes up 1:15: *"who can make that straight, which he has
   made crooked?"* The crooked is now attributed to God's work.
 - [[Righteousness and Wisdom Under Question]] — Ecclesiastes 7:23–25 takes up 1:13, 17's search into wisdom, madness, and folly, and reports wisdom far off.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:23; *in riches and in wisdom*, with *gāḏal* and *ḥoḵmâ* as in 1:16. See
+  [[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]].
 
 ## Notes
 

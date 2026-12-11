@@ -136,6 +136,9 @@ life, now as an unanswered question.
   mirth point in both directions.
 - [[The Wise and the Fool Share One End]] — Ecclesiastes 2:12–17; the next unit, where wisdom is weighed against folly in the face of
   death.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:23, 27; *exceeded all the kings of the earth in riches and in wisdom*;
+  *silver as common as stones*. See
+  [[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]].
 
 ## Notes
 

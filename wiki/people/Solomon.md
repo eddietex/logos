@@ -665,6 +665,31 @@ greater than Solomon is here* (Matthew 12:42). See [[The Queen of Sheba]],
 3:12–13; 10:1–13; 11:2. WEB 2 Chronicles 9:1–12; Psalm 72; Matthew 12:42 checked at bible-api.com, 2026-12-11. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Exceeded all the kings of the earth* — 1 Kings 10:14–29
+
+The reign at its height, counted without a scene. *Six hundred sixty-six talents of gold* in one year (10:14); two
+hundred great bucklers and three hundred shields of beaten gold in the House of the Forest of Lebanon (10:16–17); *a
+great throne of ivory* overlaid with gold, six steps and fourteen lions, *Nothing like it was made in any kingdom*
+(10:18–20); his drinking vessels all gold, *because* silver *was considered of little value in the days of Solomon*
+(10:21); a fleet of Tarshish beside Hiram's (10:22). Then the summary: *So king Solomon exceeded all the kings of the
+earth in riches and in wisdom* (10:23) — the gift of Gibeon, *a wise and understanding heart* and *both riches and
+honor … not any among the kings like you* (3:12–13), stated as fulfilled. *All the earth sought the presence of
+Solomon* — *sought the face*, the phrase used elsewhere of seeking Yahweh (2 Samuel 21:1; Psalm 27:8) — *to hear his
+wisdom, which God had put in his heart* (10:24). Tribute every year; fourteen hundred chariots and twelve thousand
+horsemen; *silver as common as stones in Jerusalem*; horses *brought out of Egypt* and traded north to the Hittites and
+Syria (10:25–29). The narrator does not judge, but the list is the law of the king read backward: *he shall not multiply
+horses … nor cause the people to return to Egypt … He shall not greatly multiply to himself silver and gold*
+(Deuteronomy 17:16–17); and the next sentence is *Now king Solomon loved many foreign women* (11:1). The Preacher, *son
+of David, king in Jerusalem*, tells the same pair as an experiment, *I also gathered silver and gold for myself … So I
+was great … My wisdom also remained with me*, and calls it *vanity* (Ecclesiastes 1:1; 2:8–11). Jesus: *even Solomon in
+all his glory was not dressed like one of these* (Matthew 6:29). See [[Solomon's Gold and Horses]],
+[[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]],
+[[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]],
+[[Six Hundred Sixty-Six - 1 Kings 10.14, Ezra 2.13, and Revelation 13.18]], and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB Deuteronomy 17:16–17; 2
+Samuel 21:1; 1 Kings 3:12–13; 10:14–29; 11:1; Ecclesiastes 1:1; 2:8–11. WEB 2 Chronicles 1:14–17; 9:13–28; Psalm 27:8;
+Matthew 6:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -736,6 +761,10 @@ WLC (OpenScriptures morphhb), 2026-12-11.
 - Tested by the queen of Sheba with riddles, answers all her questions; she blesses Yahweh who made him king *to do
   justice and righteousness*, and gives gold and spices; he gives her all her desire — 1 Kings 10:1–13,
   [[The Queen of Sheba]].
+- Receives six hundred sixty-six talents of gold a year; makes gold shields, a throne of ivory, and gold vessels; keeps a
+  fleet of Tarshish; *exceeded all the kings of the earth in riches and in wisdom*; gathers fourteen hundred chariots
+  and twelve thousand horsemen; makes silver as common as stones; brings horses out of Egypt — 1 Kings 10:14–29,
+  [[Solomon's Gold and Horses]].
 
 ## Appears in
 
@@ -877,6 +906,10 @@ WLC (OpenScriptures morphhb), 2026-12-11.
 - [[The Queen of Sheba]] — 1 Kings 10:1–13; tested with riddles; *not even half was told me*; *he made you king, to do justice and righteousness*.
 - [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]
 - [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]
+- [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; the gold, the throne, the fleet, the chariots, and the horses; *exceeded all the kings of the earth in riches and in wisdom*.
+- [[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]]
+- [[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]]
+- [[Six Hundred Sixty-Six - 1 Kings 10.14, Ezra 2.13, and Revelation 13.18]]
 
 ## Related people
 
@@ -912,6 +945,7 @@ WLC (OpenScriptures morphhb), 2026-12-11.
 - [[The Sidonians]] and [[The Gebalites]] — the foreign woodcutters and stonecutters of the temple (1 Kings 5:6, 18)
 - [[Hiram (bronze worker)]] — the craftsman from Tyre who casts the temple's bronze for him (1 Kings 7:13–45)
 - [[Queen of Sheba (of Solomon's time)]] — who tests him with riddles and blesses Yahweh for him (1 Kings 10:1–13)
+- [[The Hittites]] — whose kings buy his chariots and horses (1 Kings 10:29)
 
 ## Themes associated
 
@@ -941,3 +975,4 @@ WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Slavery and Servitude]] — *a levy of bondservants*; *of the children of Israel Solomon made no bondservants* (1 Kings
   9:21–22)
 - [[Wealth and Possessions]] — four hundred and twenty talents from Ophir (1 Kings 9:28)
+- [[Wealth and Possessions]] — six hundred sixty-six talents a year; *silver as common as stones* (1 Kings 10:14, 27)

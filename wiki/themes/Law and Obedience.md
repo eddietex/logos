@@ -1736,6 +1736,18 @@ and will keep my statutes and my ordinances* (9:4); the breach is *not keep my c
 have set before you* (9:6). The answer given for the ruin names the first commandment, not the whole law: *they
 abandoned Yahweh their God … and laid hold of other gods* (9:9). See [[Yahweh Appears to Solomon Again]]. Source: stored WEB 1 Kings 9:4–9.
 
+### The law of the king, unnamed — 1 Kings 10:14–29
+
+Deuteronomy's law of the king sets three limits: *he shall not multiply horses to himself, nor cause the people to return
+to Egypt … He shall not multiply wives to himself … He shall not greatly multiply to himself silver and gold* (17:16–17).
+1 Kings 10:14–29 reports two of them exceeded — gold by the six hundred sixty-six talents, silver *as common as stones*,
+chariots and horsemen by the thousand, and *The horses which Solomon had were brought out of Egypt* (10:14, 26–28) — and
+11:1–3 reports the third. No one in the text names the law; no prophet speaks; Yahweh is silent. The law asked the king
+to write a copy of it and *read from it all the days of his life* (17:18–19); the narrator lets the reader do the
+reading. Recorded as a reading the order of the text invites, not as a claim the text makes. See
+[[Solomon's Gold and Horses]] and [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source:
+stored WEB Deuteronomy 17:16–19; 1 Kings 10:14–29; 11:1–3.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2126,6 +2138,8 @@ abandoned Yahweh their God … and laid hold of other gods* (9:9). See [[Yahweh 
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:58, 61; the commandments, statutes, and ordinances, asked for and
   commanded.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–6; *keep my statutes and my ordinances*; *not keep my commandments*.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; horses out of Egypt, silver and gold, set beside Deuteronomy
+  17:16–17 by no one but the reader.
 
 ## Related themes
 

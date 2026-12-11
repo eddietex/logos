@@ -55,7 +55,7 @@ his throne for judgment* (9:7). The king's throne of judgment is the earthly for
 heaven; the texts set them side by side, and the wiki records the pairing without drawing a doctrine from it.
 
 **The ivory throne.** The throne in this hall is described at 10:18–20 — ivory, gold, six steps, twelve lions, *Nothing
-like it was made in any kingdom* (stored WEB, not yet ingested). Chronicles repeats it (2 Chronicles 9:17–19, WEB
+like it was made in any kingdom* ([[Solomon's Gold and Horses]]). Chronicles repeats it (2 Chronicles 9:17–19, WEB
 checked). Neither passage says it stood in the porch of judgment; that is the usual inference.
 
 ## Significance
@@ -73,3 +73,13 @@ Sources: stored WEB 1 Samuel 4:18; 1 Kings 3:9, 16, 28; 7:7; 10:9, 18–20; Prov
 122:1–2, 5; Isaiah 9:7; 16:5; Jeremiah 22:2–3; 2 Chronicles 9:17–19. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-10: lemmas 3678 *kissēʾ* with 4941 *mišpāṭ*, with 8199 *šāp̄aṭ*, and with 1779 *dîn*; 197 *ʾûlām* with 3678
 only 1 Kings 7:7.
+
+### The ivory throne — 1 Kings 10:18–20
+
+Now ingested in [[Solomon's Gold and Horses]]. *Kissēʾ-šēn*, *a throne of ivory*, stands in the WLC only at 1 Kings
+10:18 and 2 Chronicles 9:17. Kings overlays it with *the finest gold* (*mûp̄āz*, only here) and gives it a *round* top
+behind; Chronicles has *pure gold* and *a footstool of gold* (9:17–18). Its comparison, *Nothing like it was made in any
+kingdom* (10:20), is the comparison of Gibeon, *not any among the kings like you* (3:13). Nothing in 10:18–20 mentions
+judging; the throne of 7:7 and the throne of 10:18 are joined by inference only, as above. Source: stored WEB 1 Kings
+3:13; 7:7; 10:18–20. WEB 2 Chronicles 9:17–18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.

@@ -60,6 +60,16 @@ bondservants* (9:22) stands against *a levy out of all Israel* (5:13); see [[Sol
 Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 8:7–8 checked at bible-api.com,
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *All the kings of the Hittites* — 1 Kings 10:29
+
+The chariots and horses Solomon's merchants bought in Egypt went on north: *and so they exported them to all the kings
+of the Hittites, and to the kings of Syria* (10:29; *malḵê haḥittîm*). These are kings, not a remnant in the land, and
+they stand beside Aram — the Neo-Hittite states of northern Syria are the usual identification (reported, not checked;
+see [[The Children of Heth]]). The next verse names *Hittites* among Solomon's foreign wives (11:1, not yet ingested).
+The kings of the Hittites return in the panic of the Syrian camp: *the king of Israel has hired against us the kings of
+the Hittites and the kings of the Egyptians* (2 Kings 7:6). See [[Solomon's Gold and Horses]]. Source: stored WEB 1
+Kings 10:29; 11:1. WEB 2 Chronicles 1:17; 2 Kings 7:6 checked at bible-api.com, 2026-12-11.
+
 ## Timeline / key events
 
 - Heth, son of Canaan — [[The Table of Nations]].
@@ -71,6 +81,7 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 - [[Ahimelech the Hittite]] serves in David's fugitive band — [[David Spares Saul at the Hill of Hachilah]].
 - [[Uriah the Hittite]] serves in David's army; killed at Rabbah on David's order — [[David and Bathsheba]].
 - 1 Kings 9:20–21 — those left in the land made *a levy of bondservants* by Solomon. [[Solomon's Cities, Forced Labor, and Fleet]]
+- 1 Kings 10:29 — *all the kings of the Hittites* buy Solomon's chariots and horses. [[Solomon's Gold and Horses]]
 
 ## Appears in
 
@@ -89,6 +100,7 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:26, *the land of the Hittites*.
 - [[The Nations Left to Test Israel]] — Judges 3:5.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:29; *all the kings of the Hittites*.
 
 ## Related people
 

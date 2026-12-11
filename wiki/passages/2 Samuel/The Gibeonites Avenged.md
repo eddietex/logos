@@ -236,7 +236,8 @@ the days of David*.
 - [[Whoever Sheds Man's Blood]] — Numbers 35:33, blood and the land
 - [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]] — *naḥălaṯ YHWH*
 - [[David's Census and the Threshing Floor]] (2 Samuel 24:25) — *Yahweh was entreated for the land*
-- 1 Kings 10:24; 19:10, 14 *(WLC; WEB not checked)* — *the face of Solomon*; Elijah's zeal
+- [[Solomon's Gold and Horses]] (1 Kings 10:24) — *All the earth sought the presence of Solomon*, *the face of Solomon*
+- 1 Kings 19:10, 14 *(WLC; WEB not checked)* — Elijah's zeal
 
 ## Notes
 

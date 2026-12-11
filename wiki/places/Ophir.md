@@ -64,8 +64,11 @@ together in Joktan's line (10:28–29). See [[The Queen of Sheba]] and [[Sheba (
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:28; the fleet comes to Ophir and fetches four hundred and twenty talents.
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 - [[The Queen of Sheba]] — 1 Kings 10:11; almug trees and precious stones from Ophir.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:22, not named; the fleet of Tarshish and its cargo, which some place on the Ophir route.
 
 ## Related places
+- [[Tarshish (place)]] — the other far voyage, *once every three years* (1 Kings 10:22); Jehoshaphat's *ships of
+  Tarshish* were built *to go to Ophir* (22:48)
 
 - [[Havilah]] — the other gold country of Genesis, named beside Ophir among Joktan's sons.
 - [[Cush]] — whose *"topaz"* is named three verses after Ophir's gold in Job 28:19, the far south
@@ -78,3 +81,5 @@ together in Joktan's line (10:28–29). See [[The Queen of Sheba]] and [[Sheba (
 
 - Solomon's and Hiram's servants come to it and fetch gold — 1 Kings 9:28, [[Solomon's Cities, Forced Labor, and Fleet]]; the place itself is not described.
 - Hiram's fleet brings almug trees and precious stones from it — 1 Kings 10:11, [[The Queen of Sheba]].
+- Whether the fleet of Tarshish's three-year voyage went to Ophir is not said — 1 Kings 10:22,
+  [[Solomon's Gold and Horses]]; see [[Tarshish (place)]].

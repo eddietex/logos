@@ -15,7 +15,9 @@ tags: [connection]
 - [[Solomon Asks for Wisdom]] — **1 Kings 3:1–14** — *Solomon made an alliance with Pharaoh king of Egypt … Solomon loved
   Yahweh … you have not asked for yourself long life, nor … riches … I have also given you … both riches and honor … If
   you will walk in my ways, to keep my statutes and my commandments … then I will lengthen your days.* Stored WEB.
-- **1 Kings 10:14–11:4** *(not yet ingested; stored WEB)* — the gold, the horses *brought out of Egypt*, and *seven
+- [[Solomon's Gold and Horses]] — **1 Kings 10:14–29** — the gold, the silver, and the horses *brought out of Egypt*.
+  Stored WEB.
+- **1 Kings 11:1–4** *(not yet ingested; stored WEB)* — *seven
   hundred wives, princesses, and three hundred concubines; and his wives turned away his heart*.
 
 ## Analysis
@@ -64,7 +66,7 @@ The law of the king forbids one thing first: *he shall not multiply horses to hi
 Egypt, to the end that he may multiply horses* (Deuteronomy 17:16; *lōʾ-yarbeh-lô sûsîm*, only there in the WLC). In
 [[Solomon's Officials and Provisions]], a chapter after Gibeon, *Solomon had forty thousand stalls of horses for his
 chariots, and twelve thousand horsemen* (4:26; WLC 5:6). The text counts and does not judge; the horses' source in Egypt
-is named at 10:28–29 (not yet ingested). Chronicles has *four thousand stalls* (2 Chronicles 9:25, WEB checked); the
+is named at 10:28–29 ([[Solomon's Gold and Horses]]). Chronicles has *four thousand stalls* (2 Chronicles 9:25, WEB checked); the
 discrepancy is recorded on the passage page. Source: stored WEB Deuteronomy 17:16; 1 Kings 4:26. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
@@ -73,13 +75,28 @@ discrepancy is recorded on the passage page. Source: stored WEB Deuteronomy 17:1
 The alliance of 3:1 is housed. *He made also a house for Pharaoh's daughter (whom Solomon had taken as wife), like this
 porch* (7:8), at the end of a list of royal buildings of *costly stones* and cedar that took *thirteen years* (7:1, 9).
 Deuteronomy's limits are on horses, wives, and *silver and gold* (17:16–17); 1 Kings 7 mentions none of the three except
-the one wife, and no gold at all. The text counts buildings and does not judge; the wives and the gold arrive in 10:14–11:4
-(not yet ingested). See [[Solomon's Palace]]. Source: stored WEB Deuteronomy 17:16–17; 1 Kings 3:1; 7:1–12.
+the one wife, and no gold at all. The text counts buildings and does not judge; the gold arrives in 10:14–29
+([[Solomon's Gold and Horses]]) and the wives in 11:1–4 (not yet ingested). See [[Solomon's Palace]]. Source: stored WEB Deuteronomy 17:16–17; 1 Kings 3:1; 7:1–12.
 
 ### Chariot cities and Ophir gold — 1 Kings 9:16, 19, 28
 
 The three limits of Deuteronomy 17:16–17 each appear in 9:10–28 without comment. Horses: *the cities for his chariots,
 the cities for his horsemen* (9:19). Wives: the Egyptian wife's dowry is a city, *given … for a wedding gift to his
 daughter, Solomon's wife* (9:16). Silver and gold: a hundred and twenty talents from Hiram and four hundred and twenty
-from Ophir (9:14, 28). The text counts and does not judge; 10:14–11:4 (not yet ingested) brings all three to their
-height. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Deuteronomy 17:16–17; 1 Kings 9:14–28.
+from Ophir (9:14, 28). The text counts and does not judge; 10:14–11:4 brings all three to their height (10:14–29 in
+[[Solomon's Gold and Horses]]; 11:1–4 not yet ingested). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Deuteronomy 17:16–17; 1 Kings 9:14–28.
+
+### *Silver as common as stones* — 1 Kings 10:14–29
+
+Two of the law's three limits reach their height in [[Solomon's Gold and Horses]]. Silver and gold: *six hundred
+sixty-six talents of gold* in one year (10:14), vessels all of gold, silver *considered of little value* (10:21), and
+*The king made silver as common as stones in Jerusalem* (10:27). Horses: *one thousand four hundred chariots, and twelve
+thousand horsemen* (10:26), and *The horses which Solomon had were brought out of Egypt* (10:28) — the very road the
+law closed, *You shall not go back that way again* (Deuteronomy 17:16). The verbal match is thin: the law's verb is
+*rābâ*, *multiply*, three times (*yarbeh*, 17:16–17), and 10:14–29 has only the noun *lārōḇ*, *for abundance* (10:27).
+The text counts and does not judge, and it says the wisdom that drew the wealth was *put in his heart* by God (10:24).
+The third limit follows at once: *Now king Solomon loved many foreign women* (11:1, not yet ingested). The question left
+open above — whether 1 Kings 3 is to be read with Deuteronomy 17 in view — is sharpened here, not settled: 3:13 promised
+the riches, and 10:23 reports them given. See also
+[[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]]. Source: stored WEB Deuteronomy 17:16–17; 1
+Kings 3:13; 10:14–29; 11:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

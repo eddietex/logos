@@ -1333,6 +1333,19 @@ burned it with fire, killed the Canaanites who lived in the city* (9:16) — the
 (*burned Hazor with fire*, Joshua 11:11) — and gave it away as a dowry. Solomon builds cities for chariots and horsemen
 (9:19) but fights no war in 1 Kings 3–10. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 11:11; 1 Kings 9:16, 19.
 
+### Shields of gold and chariot cities — 1 Kings 10:16–17, 26–29
+
+Solomon's reign has peace on all sides (4:24), and its weapons are wealth. Two hundred great bucklers (*ṣinnâ*, the
+body-shield carried before Goliath, 1 Samuel 17:7) and three hundred shields (*māḡēn*) of beaten gold are put in the
+House of the Forest of Lebanon (10:16–17): the text sets them in a hall, not on a field. Their end is
+told later: Shishak of Egypt takes *all the gold shields which Solomon had made*, and Rehoboam makes bronze ones in
+their place (14:26–27, not yet ingested). The chariot force — *one thousand four hundred chariots, and twelve thousand
+horsemen* (10:26) — fights no battle in Solomon's story; its horses come from Egypt, and its surplus is sold to the
+Hittites and Syria (10:28–29). *Some trust in chariots, and some in horses* (Psalm 20:7). See
+[[Solomon's Gold and Horses]] and [[Victory Is with Yahweh - Proverbs 21.31, Exodus 15, and Psalm 20.7]]. Source:
+stored WEB 1 Samuel 17:7; 1 Kings 4:24; 10:16–17, 26–29; 14:26–27. WEB Psalm 20:7 checked at bible-api.com,
+2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1600,6 +1613,8 @@ burned it with fire, killed the Canaanites who lived in the city* (9:16) — the
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:33–34, 44–45; *struck down before the enemy*; *by whatever way you
   shall send them*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; Pharaoh takes and burns Gezer.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:16–17, 26–29; shields of beaten gold; fourteen hundred chariots and twelve
+  thousand horsemen.
 
 ## Related themes
 

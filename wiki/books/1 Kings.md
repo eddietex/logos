@@ -401,6 +401,24 @@ small differences, the throne becoming *his throne* — Yahweh's — and almug b
 [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]], and
 [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]].
 
+[[Solomon's Gold and Horses]] (10:14–29) is an inventory with no scene and no speech. *Six hundred sixty-six talents of
+gold* in one year (10:14), besides traders and *the kings of the mixed people* — or *of Arabia*, as Chronicles has it
+(flagged); two hundred great bucklers and three hundred shields of beaten gold, put in the House of the Forest of
+Lebanon — gold shields that Shishak will carry off (10:16–17; 14:26); a throne of ivory and gold with six steps and fourteen lions,
+*Nothing like it was made in any kingdom* (10:18–20); drinking vessels of gold and silver *of little value* (10:21); a
+fleet of Tarshish, every three years, with *gold, silver, ivory, apes, and peacocks* (10:22). The centre is a sentence:
+*So king Solomon exceeded all the kings of the earth in riches and in wisdom. All the earth sought the presence of
+Solomon, to hear his wisdom, which God had put in his heart* (10:23–24) — the promise of Gibeon kept (3:12–13), and the
+face that is sought is Solomon's, in the phrase used elsewhere of seeking Yahweh's face. Tribute *year after year*;
+fourteen hundred chariots and twelve thousand horsemen; *silver as common as stones in Jerusalem*; and *The horses which
+Solomon had were brought out of Egypt* (10:25–28), traded on to the kings of the Hittites and of Syria (10:29). The
+narrator praises nothing and condemns nothing, but the list is of what the law of the king forbade the king to multiply
+— horses, horses from Egypt, silver and gold (Deuteronomy 17:16–17) — and the next chapter opens on the third limit, the
+wives. See [[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]],
+[[Six Hundred Sixty-Six - 1 Kings 10.14, Ezra 2.13, and Revelation 13.18]],
+[[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]], and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -442,7 +460,7 @@ merge, or reorder them freely.
 - [x] [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9
 - [x] [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28
 - [x] [[The Queen of Sheba]] — 1 Kings 10:1–13
-- [ ] Solomon's Gold and Horses — 1 Kings 10:14–29
+- [x] [[Solomon's Gold and Horses]] — 1 Kings 10:14–29
 - [ ] Solomon's Wives Turn His Heart — 1 Kings 11:1–13
 - [ ] Solomon's Adversaries — 1 Kings 11:14–25
 - [ ] Ahijah's Torn Garment — 1 Kings 11:26–40
@@ -619,6 +637,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   king, to do justice and righteousness* (10:9)
 - [[Seeing and Being Seen]] — *until I came and my eyes had seen it* (10:7)
 - [[Wealth and Possessions]] — gold, spices, precious stones; almug wood (10:2, 10–12)
+- [[Wealth and Possessions]] — *six hundred sixty-six talents of gold*; *silver as common as stones* (10:14, 27)
+- [[Kingship and Empire]] — the throne of ivory, *Nothing like it was made in any kingdom*; tribute *year after year*
+  (10:18–20, 25)
+- [[Wisdom]] and [[The Nations]] — *exceeded all the kings of the earth in riches and in wisdom*; *All the earth sought
+  the presence of Solomon* (10:23–24)
+- [[Law and Obedience]] and [[War]] — chariots, horsemen, and *horses … brought out of Egypt*, against Deuteronomy
+  17:16 (10:26–29)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -720,6 +745,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Solomon]] — answers all her questions; gives her *all her desire* (10:3, 13)
 - [[Hiram (king of Tyre)]] — *the fleet of Hiram* brings almug wood from Ophir (10:11)
 - [[God]] — blessed by the queen: *who delighted in you … Yahweh loved Israel forever* (10:9)
+- [[Solomon]] — receives the gold, makes the shields and the throne, keeps the fleet, gathers chariots, buys horses
+  out of Egypt; *exceeded all the kings of the earth in riches and in wisdom* (10:14–29)
+- [[Hiram (king of Tyre)]] — *Hiram's fleet*, with which the fleet of Tarshish sails (10:22)
+- [[God]] — *his wisdom, which God had put in his heart* (10:24)
+- [[The Hittites]] — *all the kings of the Hittites*, buyers of the chariots and horses (10:29)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -774,3 +804,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Sheba (land)]] — the queen's *own land* (10:1, 6, 13)
 - [[Jerusalem]] — *She came to Jerusalem* (10:2)
 - [[Ophir]] — the almug trees and precious stones (10:11)
+- [[The House of the Forest of Lebanon]] — the gold shields and the vessels of pure gold (10:17, 21)
+- [[Tarshish (place)]] — *a fleet of Tarshish*, once every three years (10:22)
+- [[Jerusalem]] — *silver as common as stones in Jerusalem* (10:26–27)
+- [[Egypt]] and [[Aram (place)]] — horses *brought out of Egypt*, exported to *the kings of Syria* (10:28–29)

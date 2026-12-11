@@ -357,6 +357,8 @@ there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you 
   soldier and the exile pray.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15, 19; *Jerusalem's wall* built by the levy; Solomon's building *in Jerusalem*.
 - [[The Queen of Sheba]] — 1 Kings 10:2; *She came to Jerusalem with a very great caravan*.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:26–27; chariots kept *with the king at Jerusalem*; *silver as common as
+  stones in Jerusalem*.
 
 ## Related places
 
@@ -407,3 +409,5 @@ there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you 
 - Solomon prays that Israel at war and in exile may pray *toward the city which you have chosen* — 1 Kings 8:44, 48,
   [[Solomon's Prayer of Dedication]]
 - The queen of Sheba comes with her caravan to test Solomon — 1 Kings 10:1–13, [[The Queen of Sheba]]
+- Solomon makes silver as common as stones in the city, and keeps chariots there — 1 Kings 10:26–27,
+  [[Solomon's Gold and Horses]]

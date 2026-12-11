@@ -34,7 +34,8 @@ files). The later verses supply what 7:2 leaves out:
 | 2 Chronicles 9:16, 20 | the same two notices |
 | Isaiah 22:8 | *He took away the covering of Judah; and you looked in that day to the armor in the house of the forest* |
 
-(1 Kings 10 stored WEB, not yet ingested; 2 Chronicles 9 and Isaiah 22:8 WEB checked at bible-api.com, 2026-12-10.)
+(1 Kings 10 stored WEB, ingested at [[Solomon's Gold and Horses]]; 2 Chronicles 9 and Isaiah 22:8 WEB checked at
+bible-api.com, 2026-12-10.)
 So the hall held Solomon's gold shields and gold vessels, and by Isaiah's day the city looked to *the armor* there in
 a siege. Isaiah's *house of the forest* drops *Lebanon*; that it is the same building is the usual reading, and the wiki
 follows it as a reading. Shishak took *the treasures of the king's house … including all the gold shields which Solomon
@@ -47,6 +48,8 @@ morphhb), 2026-12-10.
 
 ## Appears in
 - [[Solomon's Palace]] — 1 Kings 7:2–5; built, one hundred cubits by fifty by thirty, on four rows of cedar pillars.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:17, 21; the three hundred gold shields put there; *all the vessels of the
+  House of the Forest of Lebanon were of pure gold*.
 
 ## Related places
 - [[Lebanon]] — whose cedar it is built of, and whose name it carries
@@ -55,5 +58,5 @@ morphhb), 2026-12-10.
 
 ## Events here
 - Built by Solomon as part of his own house — 1 Kings 7:1–5, [[Solomon's Palace]].
-- Solomon's three hundred shields of gold, and gold vessels, kept here — 1 Kings 10:17, 21 *(not yet ingested)*.
+- Solomon's three hundred shields of gold, and gold vessels, kept here — 1 Kings 10:17, 21, [[Solomon's Gold and Horses]].
 - The armor *in the house of the forest* looked to in a siege — Isaiah 22:8 *(not yet ingested)*.

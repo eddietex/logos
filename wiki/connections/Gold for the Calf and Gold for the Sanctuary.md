@@ -89,6 +89,6 @@ Solomon's house is overlaid with gold throughout — the inner sanctuary, the ho
 the doors, and the carvings (1 Kings 6:20–35; *ṣāp̄â* with gold nine times, WLC). Kings gives no source and no weight for
 the gold; Chronicles gives *six hundred talents* for the most holy place (2 Chronicles 3:8, WEB checked). The sanctuary's
 gold in Exodus came as the people's willing offering (Exodus 35:22); the temple's, in Kings, is the king's, and 10:14
-will give his annual income in gold. Jeroboam's golden calves follow within a generation (12:28). See
+will give his annual income in gold ([[Solomon's Gold and Horses]]). Jeroboam's golden calves follow within a generation (12:28). See
 [[The Building of the Temple]]. Source: stored WEB Exodus 35:22; 1 Kings 6:20–35; 10:14; 12:28. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.

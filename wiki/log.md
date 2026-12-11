@@ -34941,3 +34941,85 @@ Chronicles 9:8; Isaiah 66:3; *ʾašrê* with *ʿeḇeḏ* only 1 Kings 10:8; 2 C
 72:1–4, 10–20; 1 Chronicles 15:16; 29:23; 2 Chronicles 2:8; 6:32; 9:1–12; 32:31; 2 Kings 20:13; Esther 1:7; 2:18;
 Isaiah 60:3–6; Jeremiah 6:20; Ezekiel 27:22–23; 38:13; Zechariah 13:2; Matthew 2:1–2, 11; 12:42; Luke 11:31.
 `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 10.14-29 — Solomon's Gold and Horses
+
+Unattended run (`/ingest auto`). An inventory with no scene and no speech: *six hundred sixty-six talents of gold* in
+one year, besides traders, merchants, *the kings of the mixed people*, and the governors (10:14–15); two hundred
+bucklers and three hundred shields of beaten gold put in the House of the Forest of Lebanon (10:16–17); *a great throne
+of ivory* with six steps and fourteen lions, *Nothing like it was made in any kingdom* (10:18–20); vessels all of gold,
+silver *of little value* (10:21); a fleet of Tarshish with Hiram's, once every three years (10:22). *So king Solomon
+exceeded all the kings of the earth in riches and in wisdom. All the earth sought the presence of Solomon, to hear his
+wisdom, which God had put in his heart* (10:23–24); tribute year after year; fourteen hundred chariots and twelve
+thousand horsemen; *silver as common as stones in Jerusalem*; *The horses which Solomon had were brought out of Egypt*,
+traded on to the kings of the Hittites and of Syria (10:25–29). New passage [[Solomon's Gold and Horses]]; new place
+[[Tarshish (place)]]; new connections [[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]]
+(parallel), [[Six Hundred Sixty-Six - 1 Kings 10.14, Ezra 2.13, and Revelation 13.18]] (verbal-parallel), and
+[[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]] (verbal-parallel). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, places); people [[Solomon]] (new section, timeline,
+Appears in, Related people, themes line), [[Hiram (king of Tyre)]] (paragraph, timeline, Appears in), [[God]]
+(paragraph, timeline, Appears in), and [[The Hittites]] (new section, timeline, Appears in); places [[Egypt]] (new
+section, Appears in, Events here), [[Aram (place)]] (new section, Appears in, Events here), [[Jerusalem]] (Appears in,
+Events here), [[The House of the Forest of Lebanon]] (*not yet ingested* markers replaced; Appears in), and [[Ophir]]
+(Appears in, Related places, Events here); themes [[Wealth and Possessions]], [[Kingship and Empire]], [[Wisdom]],
+[[The Nations]], [[Law and Obedience]], and [[War]] (each a section and a key-passage line); connections
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]] (markers replaced; new section),
+[[A Steed in Pharaoh's Chariots - Exodus 14-15, 1 Kings 10.28-29, and Song of Solomon 1.9]] (marker replaced; new
+section), [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]] (marker replaced; new section),
+[[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]] (marker replaced; new section),
+[[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]] (marker replaced; new section),
+[[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]] (new section),
+[[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]] and
+[[Gold for the Calf and Gold for the Sanctuary]] (passage linked); cross-references in passages [[The Queen of Sheba]],
+[[Solomon's Officials and Provisions]], [[Solomon's Palace]], [[Solomon's Cities, Forced Labor, and Fleet]],
+[[The Law for the King]], and [[The Gibeonites Avenged]] (*not yet ingested* references to 10:14–29 replaced with
+links), and [[The Trial of Pleasure]], [[The Burden of Wisdom]], and [[Where There Is No Vision]] (cross-reference
+added). Indexes: [[books/index|Books]] (1 Kings 23 / 50), people rows (Solomon in N–Z; God, Hiram, and the Hittites in
+F–M), places (Tarshish new; Egypt, Jerusalem, Aram, the House of the Forest of Lebanon, and Ophir revised), six theme
+rows, connections (three new — D–H once, O–S twice — and eight revised across D–H, I–N, O–S, and T–Z), and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 599 passages, 527 people, 680 places, 88 themes, 1232
+connections).
+
+Judgment calls: boundary 10:14–29 as planned — 10:13 sends the queen home, 10:14 turns to the year's gold, and 11:1
+opens on the foreign wives; kept whole rather than split at 10:23 or 10:26, as Chronicles keeps the run (2 Chronicles
+9:13–28) and 10:23 is the hinge of the list. Title as planned; no other book has a passage by that title (2 Chronicles
+9 would take the `(Book)` qualifier if given the same one). The place page is [[Tarshish (place)]], qualified from the
+start because the name is also a person's three times (Genesis 10:4; 1 Chronicles 7:10; Esther 1:14), none with a page
+— the same treatment as [[Sheba (land)]]. No pages for the chariot cities, the lowland (Shephelah; the region recurs
+from Joshua onward without a page of its own, left for a lint), Kue, the kings of Syria, the kings of *the mixed
+people*, or the traders. Three connections created: the Chronicles parallel (as for each Solomon unit), the number
+thread (to record the shared number with Ezra and Revelation without claiming a link), and the Ecclesiastes verbal
+parallel (*gāḏal* with *ḥoḵmâ* only in those four verses). The Deuteronomy 17 reading went onto the existing
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]] rather than a new page. Pre-existing finding,
+not fixed: the [[War]] and [[Egypt]] rows in their category indexes have four cells where the header has three; the new
+text was appended to the summary and passage cells as they stand.
+
+Flagged, recorded, and left open: against Chronicles — *the mixed people* (*hāʿereḇ*) against *Arabia* (*ʿărāḇ*),
+which the OpenScriptures morphology also reads in Kings (10:15; 9:14); *three minas* against *three hundred shekels*
+(10:17; 9:16); *the finest gold* (*mûp̄āz*) against *pure gold* (*ṭāhôr*) and *the top … round behind* against *a
+footstool of gold* (10:18–19; 9:17–18); *a fleet of Tarshish* against *ships that went to Tarshish* (10:22; 9:21); *all
+the earth* against *all the kings of the earth* (10:24; 9:23); *silver* against *silver and gold* as stones (10:27;
+1:15); *miqwēh*, *in droves*, against *miqwēʾ*, *from Kue*, in the WEB (10:28; 1:16); and the stalls and chariots — forty
+thousand stalls (4:26), four thousand (2 Chronicles 9:25), fourteen hundred chariots (10:26; 2 Chronicles 1:14). Left
+open: whether *ʾŏnî taršîš* is a destination or a ship-type; where Tarshish was; what *qōp̄îm* and *tukkiyyîm* were;
+whether the twelve lions mean the tribes; whether the six hundred sixty-six is anything but a sum. Recorded as a
+reading the text's order invites and does not state: the unit exceeds two of the three limits of Deuteronomy 17:16–17,
+and 11:1–3 the third. Reported, not checked: Kue as Cilicia; Tartessos for Tarshish; Neo-Hittite states for *the kings
+of the Hittites*; apes/monkeys and peacocks/baboons; gematria and the variant six hundred sixteen for Revelation 13:18.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *šēš* + *mēʾâ* + *šiššîm* (8337, 3967, 8346)
+in 1 Kings 10:14; 2 Chronicles 9:13; Ezra 2:13; Nehemiah 7:18 (the last six hundred sixty-seven); *šāḥûṭ* (7820) only 1
+Kings 10:16–17; 2 Chronicles 9:15–16; *ṣinnâ* (6793) in twenty verses, including 1 Samuel 17:7, 41; *mûp̄āz* (6338) only
+1 Kings 10:18; *kissēʾ* + *šēn* (3678, 8127) only 1 Kings 10:18; 2 Chronicles 9:17; *šenhabbîm*, *qōp̄*, *tukkiyyîm*
+(8143, 6971, 8500) only 1 Kings 10:22; 2 Chronicles 9:21; *sāḡûr* (5462) with *zāhāḇ* in 1 Kings only 6:20–21; 7:49–50;
+10:21; *ʾŏnî/ʾŏniyyâ* + *taršîš* (590/591, 8659) in twelve verses, *taršîš* in twenty-four; *gāḏal* + *ḥoḵmâ* (1431,
+2451) only 1 Kings 10:23; 2 Chronicles 9:22; Ecclesiastes 1:16; 2:9; *biqqēš* with *pānîm* as object at 2 Samuel 21:1; 1
+Kings 10:24; 1 Chronicles 16:11; 2 Chronicles 7:14; 9:23; Psalm 24:6; 27:8; 105:4; Proverbs 29:26; Hosea 5:15; *ʾerez* +
+*šiqmâ* (730, 8256) only 1 Kings 10:27; 2 Chronicles 1:15; 9:27; Isaiah 9:10 (WLC 9:9); *sûs* + *miṣrayim* (5483, 4714) in
+thirteen verses; *miqwēh* (4723) in ten, Genesis 1:10 among them; *ʿrb* at 1 Kings 10:15 and 2 Chronicles 9:14 tagged
+6152 (*Arabia*), against 6154 (*mixed people*) at Jeremiah 25:24; Deuteronomy 17:16–17 *yarbeh* three times against *lārōḇ*
+at 1 Kings 10:27. WEB checked at bible-api.com (`translation=web`), 2026-12-11, not stored: 1 Chronicles 7:10; 27:28; 2
+Chronicles 1:12, 14–17; 9:13–31; 20:36; Ezra 2:13; Nehemiah 5:14; 7:18; Esther 1:14; Psalm 20:7; 27:8; 45:8; 48:7;
+72:8–11; Isaiah 2:7, 16; 9:10; 23:1; 31:1, 3; 60:9; 66:19; Jeremiah 10:9; 25:24; Ezekiel 17:15; 27:12, 21, 25; 38:13;
+Amos 3:15; 4:10; 6:4; 7:14; Jonah 1:3; 4:2; Matthew 6:29; Luke 12:27; Revelation 13:16–18. `scripts/link-check.sh` clean
+(baseline 51 not-yet-started book pages).

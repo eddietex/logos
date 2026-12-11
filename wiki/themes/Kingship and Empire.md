@@ -1409,6 +1409,21 @@ gold of Ophir (9:28) and the gold, horses, and wives (10:14–11:8). See [[The Q
 [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]. Source: stored WEB 1 Kings 9:28; 10:9,
 14–29; 11:1–8. WEB 2 Chronicles 9:8 checked at bible-api.com, 2026-12-11.
 
+### *Nothing like it was made in any kingdom* — 1 Kings 10:14–29
+
+The royal inventory. The throne is its emblem: ivory and *the finest gold*, six steps, two lions at the arms and twelve
+on the steps, and *Nothing like it was made in any kingdom* (10:18–20) — the comparison of Gibeon, *not any among the
+kings like you* (3:13), made of a chair. Then the summary, *So king Solomon exceeded all the kings of the earth in riches
+and in wisdom*; *All the earth sought the presence of Solomon* — *sought the face*, the phrase of seeking God — and
+*Year after year, every man brought his tribute* (10:23–25). The king Samuel described is here in full: he *will take
+your sons … for his chariots, and to be his horsemen* (1 Samuel 8:11); Solomon has *one thousand four hundred chariots,
+and twelve thousand horsemen* in the chariot cities and at Jerusalem (10:26), and horses *brought out of Egypt*
+(10:28), which the law of the king forbade (Deuteronomy 17:16). Kings gives the facts without the verdict; the verdict
+comes in chapter 11. See [[Solomon's Gold and Horses]],
+[[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]], and
+[[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]. Source: stored WEB Deuteronomy 17:16; 1 Samuel
+8:11; 1 Kings 3:13; 10:18–28.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1740,6 +1755,8 @@ gold of Ophir (9:28) and the gold, horses, and wives (10:14–11:8). See [[The Q
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–7; the throne *forever*, with its *if*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–19; the levy's works; storage, chariot, and horse cities; *all the land of his dominion*.
 - [[The Queen of Sheba]] — 1 Kings 10:9; *to set you on the throne of Israel … he made you king*.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; the throne of ivory; tribute; chariots, horsemen, and horses out of
+  Egypt.
 
 ## Related themes
 

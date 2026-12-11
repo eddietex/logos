@@ -595,6 +595,21 @@ land of Egypt* (8:21). 6:1 dated the house's foundation from the exodus; 8:1–2
 same event. Chronicles' parallel drops the exodus from its last verse (*with the children of Israel*, 2 Chronicles 6:11,
 WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samuel 7:6; 1 Kings 6:1; 8:9, 16, 21.
 
+### *The horses which Solomon had were brought out of Egypt* — 1 Kings 10:28–29
+
+The inventory of Solomon's wealth ends in Egypt. *The horses which Solomon had were brought out of Egypt. The king's
+merchants received them in droves, each drove at a price. A chariot came up and went out of Egypt for six hundred
+shekels of silver, and a horse for one hundred fifty* (10:28–29), and the merchants sold them on to the kings of the
+Hittites and of Syria. The law of the king had named this first: *he shall not multiply horses to himself, nor cause
+the people to return to Egypt, to the end that he may multiply horses; because Yahweh has said to you, 'You shall not go
+back that way again'* (Deuteronomy 17:16). Kings does not cite the law. **Flagged:** *in droves* is *miqwēh*, which the
+WEB of 2 Chronicles 1:16 renders as a second source, *Kue*; recorded, not resolved. In the WLC *sûs* and *miṣrayim*
+share a verse thirteen times, and Isaiah's *Woe to those who go down to Egypt for help, and rely on horses* (31:1) is
+the prophetic end of the thread. See [[Solomon's Gold and Horses]] and
+[[A Steed in Pharaoh's Chariots - Exodus 14-15, 1 Kings 10.28-29, and Song of Solomon 1.9]]. Source: stored WEB
+Deuteronomy 17:16; 1 Kings 10:28–29. WEB 2 Chronicles 1:16–17; Isaiah 31:1 checked at bible-api.com, 2026-12-11.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -949,6 +964,7 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:9; *who brought their fathers out of the land of Egypt*, in the
   answer the passers-by will give for the ruin of land and house.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; *Pharaoh king of Egypt* takes Gezer.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:28–29; *The horses which Solomon had were brought out of Egypt*.
 
 ## Related places
 
@@ -1063,3 +1079,5 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
   [[Yahweh Appears to Solomon Again]]; see
   [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]
 - Its king takes and burns Gezer and gives it to his daughter, Solomon's wife — 1 Kings 9:16, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Solomon's horses and chariots bought out of Egypt and traded on to the Hittites and Syria — 1 Kings 10:28–29,
+  [[Solomon's Gold and Horses]].

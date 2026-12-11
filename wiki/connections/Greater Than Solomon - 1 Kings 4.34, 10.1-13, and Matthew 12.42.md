@@ -12,7 +12,7 @@ tags: [connection]
 - [[The Queen of Sheba]] — **1 Kings 10:1–13** — *When the queen of Sheba heard of the fame of Solomon
   concerning Yahweh's name, she came to test him with hard questions* (10:1); *the queen of Sheba had seen all the
   wisdom of Solomon* (10:4).
-- **1 Kings 10:24** *(not yet ingested; stored WEB)* — *All the earth sought the presence of Solomon, to hear his
+- [[Solomon's Gold and Horses]] — **1 Kings 10:24** — *All the earth sought the presence of Solomon, to hear his
   wisdom, which God had put in his heart.* Paralleled in 2 Chronicles 9:23 with *all the kings of the earth* (WEB
   checked).
 - **Matthew 12:42; Luke 11:31** *(not yet ingested; WEB checked)* — *The queen of the south will rise up in the judgment
@@ -53,3 +53,13 @@ measure of Jesus, and the New Testament elsewhere calls Christ *wisdom from God*
 
 Source: stored WEB 1 Kings 3:9; 4:30, 34; 10:1, 4, 24. 2 Chronicles 9:22–23; Matthew 12:42; Luke 11:31 checked at
 bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *Sought the presence of Solomon* — 1 Kings 10:23–24
+
+Now ingested in [[Solomon's Gold and Horses]]. *All the earth sought the presence of Solomon* is *məḇaqšîm ʾeṯ-pənê
+šəlōmōh*, *sought the face of Solomon*. In the WLC *biqqēš* with *pānîm* as its object is otherwise God's face (*David
+sought the face of Yahweh*, 2 Samuel 21:1; Psalm 24:6; 27:8; 105:4; Hosea 5:15) or, once, a ruler's: *Many seek the
+ruler's favor, but a man's justice comes from Yahweh* (Proverbs 29:26). The verse before is the summary, *exceeded all
+the kings of the earth in riches and in wisdom* (10:23). Matthew's *someone greater than Solomon* answers the general
+case as well as the queen's visit. Source: stored WEB 2 Samuel 21:1; 1 Kings 10:23–24; Proverbs 29:26. WEB Psalm 27:8
+checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

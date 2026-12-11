@@ -56,3 +56,12 @@ reign and just before the turn. See [[Solomon]], [[Kingship and Empire]], [[Righ
 Sources: stored WEB 1 Kings 9:28; 10:8–14. WEB Psalm 72:1–4, 10–20; Isaiah 60:6; Ezekiel 27:22; Matthew 2:11 checked at
 bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC (OpenScriptures morphhb), Psalm 72:1, 10; lemmas
 *šəḇāʾ* (7614) and *zāhāḇ* (2091) in one verse, 2026-12-11.
+
+### *Every man brought his tribute* — 1 Kings 10:22–25
+
+The psalm's other half follows the queen's visit in [[Solomon's Gold and Horses]]. *The kings of Tarshish and of the
+islands will bring tribute* (*minḥâ*, Psalm 72:10): Solomon has *a fleet of Tarshish* (10:22), and *Year after year,
+every man brought his tribute* (*minḥāṯô*, 10:25). *All kings shall fall down before him* (72:11): *All the earth sought
+the presence of Solomon* (10:24). The words *Tarshish* and *minḥâ* are shared; Kings does not cite the psalm. See
+[[Tarshish (place)]]. Source: stored WEB 1 Kings 10:22–25. WEB Psalm 72:10–11 checked at bible-api.com, 2026-12-11.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

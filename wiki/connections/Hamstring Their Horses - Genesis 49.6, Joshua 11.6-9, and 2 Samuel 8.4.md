@@ -34,7 +34,7 @@ David hamstrings all *but* a hundred chariots' worth, and the chariots are not s
 comment either way. The law of the king forbids him to *multiply horses to himself, nor cause the people to return to
 Egypt, to the end that he may multiply horses* (Deuteronomy 17:16); a hundred chariots is not a multitude, and Samuel
 neither cites the law nor faults David. Solomon's horses and chariots will be counted in thousands (1 Kings 10:26–29,
-recalled, not checked; see [[A Steed in Pharaoh's Chariots - Exodus 14-15, 1 Kings 10.28-29, and Song of Solomon 1.9]]).
+[[Solomon's Gold and Horses]]; see [[A Steed in Pharaoh's Chariots - Exodus 14-15, 1 Kings 10.28-29, and Song of Solomon 1.9]]).
 
 Jacob's use is the odd one: Simeon and Levi's hamstringing is cursed as violence (Genesis 49:5–7), and it is cattle, not
 war-horses, and no command stands behind it. Genesis 34 does not narrate it.

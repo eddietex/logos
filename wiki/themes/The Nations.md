@@ -904,6 +904,17 @@ in terror at the Jordan (Joshua 5:1). Psalm 72 and Isaiah 60 make Sheba's gifts 
 [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source: stored WEB Genesis 10:7, 28; 25:3;
 Joshua 5:1; 1 Kings 8:41–42; 10:1–13. WEB Psalm 72:10, 15; Isaiah 60:6 checked at bible-api.com, 2026-12-11.
 
+### All the earth, the Hittites, and Syria — 1 Kings 10:14–29
+
+After one foreign ruler's visit, the whole world: *all the kings of the mixed people* (or *of Arabia*) bring gold
+(10:15); Hiram's fleet sails with Solomon's to Tarshish (10:22); *All the earth sought the presence of Solomon, to hear
+his wisdom … Year after year, every man brought his tribute* (10:24–25); Egypt sells horses and chariots, and Solomon's
+merchants sell them on *to all the kings of the Hittites, and to the kings of Syria* (10:28–29). The nations come to
+Israel's king, as the royal psalm asks — *The kings of Tarshish and of the islands will bring tribute* (Psalm 72:10) —
+and Israel's king trades with the nations; the next chapter brings their women and their gods (11:1–8). See
+[[Solomon's Gold and Horses]] and [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source:
+stored WEB 1 Kings 10:15, 22–29; 11:1–8. WEB Psalm 72:10 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1282,6 +1293,8 @@ Joshua 5:1; 1 Kings 8:41–42; 10:1–13. WEB Psalm 72:10, 15; Isaiah 60:6 check
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; a byword *among all peoples*; the passers-by who ask why.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28; Tyre, Egypt, the remaining peoples, Edom, Ophir.
 - [[The Queen of Sheba]] — 1 Kings 10:1–13; a foreign queen hears, comes, and blesses Yahweh.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; *all the earth* seeks Solomon; tribute; the kings of the Hittites
+  and of Syria.
 
 ## Related themes
 

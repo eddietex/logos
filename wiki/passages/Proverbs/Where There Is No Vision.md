@@ -106,6 +106,8 @@ upright and the wicked (27); righteousness does not guarantee everyone’s appro
 - [[Without Revelation and Without Restraint - Proverbs 29.18 and Exodus 32.25]] — Proverbs 29:1, 18.
 - [[The Fear of Man Is a Snare - Proverbs 29.25 and Exodus 1.17]] — Proverbs 29:25–26.
 - [[The Accomplice Who Will Not Testify - Proverbs 29.24 and Leviticus 5.1]] — Proverbs 29:24.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:24; *All the earth sought the presence* (*the face*) *of Solomon*, the
+  phrase of 29:26's *Many seek the ruler's favor*.
 
 ## Notes
 

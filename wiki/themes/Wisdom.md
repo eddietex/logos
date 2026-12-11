@@ -1036,6 +1036,18 @@ Wisdom says the same of herself, *Blessed is the man who hears me* (8:34). Jesus
 [[Greater Than Solomon - 1 Kings 4.34, 10.1-13, and Matthew 12.42]]. Source: stored WEB 1 Kings 4:34; 10:1–13; Proverbs
 1:6; 8:34. WEB Matthew 12:42 checked at bible-api.com, 2026-12-11.
 
+### *Which God had put in his heart* — 1 Kings 10:23–24
+
+*So king Solomon exceeded all the kings of the earth in riches and in wisdom. All the earth sought the presence of
+Solomon, to hear his wisdom, which God had put in his heart* (10:23–24). The narrator states the gift of 3:12–13 as
+fulfilled, riches now named first, and attributes the wisdom to God, not to Solomon. The rest of the unit is gold,
+ivory, chariots, and horses: the wisdom is the reason the world comes, and the wealth is what it brings (10:25). The
+Preacher uses the same pair of words, *I have obtained for myself great wisdom above all who were before me*; *So I was
+great … My wisdom also remained with me* (Ecclesiastes 1:16; 2:9), and finds both *a chasing after wind*. See
+[[Solomon's Gold and Horses]] and
+[[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]]. Source: stored WEB 1 Kings 3:12–13;
+10:23–25; Ecclesiastes 1:16–17; 2:9–11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1329,6 +1341,8 @@ Wisdom says the same of herself, *Blessed is the man who hears me* (8:34). Jesus
 - [[Hiram's Bronze Work]] — 1 Kings 7:14; *filled with wisdom and understanding and skill, to work all works in
   brass*.
 - [[The Queen of Sheba]] — 1 Kings 10:1–13; *she came to test him with hard questions*; *not even half was told me*.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:23–24; *exceeded all the kings of the earth in riches and in wisdom*; *his
+  wisdom, which God had put in his heart*.
 
 ## Related themes
 

@@ -51,6 +51,13 @@ morphhb), 2026-12-01.
 Hadadezer, is helped by *the Syrians of Damascus* (WEB at bible-api.com). See [[Zobah]] and
 [[Saul's Wars and Household]].
 
+### *The kings of Syria* — 1 Kings 10:29
+
+Solomon's merchants sold the chariots and horses they bought in Egypt *to all the kings of the Hittites, and to the
+kings of Syria* (10:29; *malḵê ʾărām*). The plural *kings* fits the several Aramean states of 2 Samuel 8 and 10 — Zobah,
+Damascus, Rehob, Maacah, Tob — which David had made tributary; the text names none. See [[Solomon's Gold and Horses]].
+Source: stored WEB 2 Samuel 8:5–6; 10:6; 1 Kings 10:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -59,6 +66,7 @@ Hadadezer, is helped by *the Syrians of Damascus* (WEB at bible-api.com). See [[
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, an Aramean kingdom by 2 Samuel 8.
 - [[Balaam's First Two Oracles]] — Numbers 22:36–23:26
 - [[Israel's Repentance Under Ammon]] — Judges 10:6; *the gods of Syria*.
+- [[Solomon's Gold and Horses]] — 1 Kings 10:29; *the kings of Syria*, buyers of Solomon's chariots and horses.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -69,3 +77,4 @@ Hadadezer, is helped by *the Syrians of Damascus* (WEB at bible-api.com). See [[
 - Hired by Ammon; beaten before Joab and at Helam; Hadadezer's vassals make peace with Israel — 2 Samuel 10:6–19,
   [[The War with Ammon and Aram]].
 - Absalom's vow made in *Geshur in Syria*, by his account — 2 Samuel 15:8, [[Absalom's Conspiracy]].
+- Its kings buy chariots and horses from Solomon's merchants — 1 Kings 10:29, [[Solomon's Gold and Horses]].
