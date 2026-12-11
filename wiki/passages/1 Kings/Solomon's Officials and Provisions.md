@@ -380,6 +380,8 @@ plainly and does not exclude the second.
 - 1 Kings 12:4, 18 *(not yet ingested; stored WEB)* — *your father made our yoke difficult*; Adoram stoned
 - 1 Chronicles 6:8–10; 22:9; 27:33; 2 Chronicles 9:25–26; Psalm 72:8; Micah 4:4; Zechariah 3:10; 2 Kings 18:31 *(not yet
   ingested; WEB checked)*
+- [[Solomon's Adversaries]] (1 Kings 11:25) — *an adversary to Israel all the days of Solomon*, against *served
+  Solomon all the days of his life* (4:21)
 
 ## Notes
 

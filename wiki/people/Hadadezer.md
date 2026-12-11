@@ -45,12 +45,22 @@ of them fall (8:5). The *shields of gold that were on the servants of Hadadezer*
 cities [[Betah]] and [[Berothai]] (8:7–8). He *had wars with Toi* king of [[Hamath]] (8:10), whose son brings David
 gifts for having struck him. His plunder heads the dedicated spoil (8:12).
 
-He does not speak, and the chapter does not say what became of him. He returns in 2 Samuel 10 (above). 1 Kings 11:23–24 names *Rezon the son of Eliada, who had fled from his
-lord Hadadezer king of Zobah*, and who reigned in [[Damascus]] as Solomon's adversary (WEB checked).
+He does not speak, and the chapter does not say what became of him. He returns in 2 Samuel 10 (above). 1 Kings
+11:23–24 names [[Rezon]] *the son of Eliada, who had fled from his lord
+Hadadezer king of Zobah*, and who reigned in [[Damascus]] as Solomon's adversary; see the next section.
 
 See [[David's Victories and Officials]] and [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]]. Source:
 stored WEB 2 Samuel 8:3–12; 10:16–19. WEB 1 Chronicles 18:3–10; 1 Kings 11:23–24 checked at bible-api.com, 2026-12-01.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### *Who had fled from his lord* — 1 Kings 11:23–24
+
+His last mention is as a master someone ran from: *Rezon the son of Eliada, who had fled from his lord Hadadezer king
+of Zobah. He gathered men to himself, and became captain over a troop, when David killed them of Zobah* (11:23–24).
+*His lord* is *ʾăḏōnāyw*. Rezon's band went to Damascus — the city whose Arameans had come *to help Hadadezer* (2
+Samuel 8:5) — and reigned there, as Solomon's adversary. The text does not say when Rezon fled, or whether Hadadezer
+was still alive. See [[Solomon's Adversaries]] and [[Rezon]]. Source: stored WEB 2 Samuel 8:5; 1 Kings 11:23–25.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ## Timeline / key events
 - Struck by David *as he went to recover his dominion at the River*; horsemen and footmen taken; chariot horses
@@ -60,12 +70,14 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 - His Arameans hired by Ammon and beaten before Joab — 2 Samuel 10:6–13
 - Brings out the Syrians beyond the River under Shobach; beaten at Helam; his vassal kings make peace with Israel —
   2 Samuel 10:16–19, [[The War with Ammon and Aram]]
+- Named as the *lord* from whom Rezon fled — 1 Kings 11:23, [[Solomon's Adversaries]]
 
 ## Appears in
 - [[The War with Ammon and Aram]] — 2 Samuel 10:16, 19; brings out *the Syrians who were beyond the River*; *all the kings who were
   servants to Hadadezer* make peace with Israel.
 - [[David's Victories and Officials]] — 2 Samuel 8:3–12; *the son of Rehob, king of Zobah*; beaten; his shields, bronze,
   and plunder taken; *had wars with Toi*.
+- [[Solomon's Adversaries]] — 1 Kings 11:23; *who had fled from his lord Hadadezer king of Zobah*.
 
 ## Related people
 - [[David]] — who defeats him (8:3)
@@ -73,6 +85,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 - [[Hadad (son of Bedad)]] — an Edomite king whose name carries the same divine name
 - [[Shobach]] — *the captain of the army of Hadadezer*, killed at Helam (10:16, 18)
 - [[Hanun (son of Nahash)]] — the Ammonite king whose people hire his Arameans (10:6)
+- [[Rezon]] — who fled from him and reigned in Damascus (1 Kings 11:23–24)
 
 ## Themes associated
 - [[War]]

@@ -58,6 +58,15 @@ kings of Syria* (10:29; *malḵê ʾărām*). The plural *kings* fits the severa
 Damascus, Rehob, Maacah, Tob — which David had made tributary; the text names none. See [[Solomon's Gold and Horses]].
 Source: stored WEB 2 Samuel 8:5–6; 10:6; 1 Kings 10:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *And reigned over Syria* — 1 Kings 11:25
+
+The unit ends on *wayyimlōḵ ʿal-ʾărām*, *and reigned over Syria* (11:25), most naturally of Rezon, whose band had
+taken Damascus (11:24). **Flagged:** the Greek is reported to read *Edom* (*ʾĕḏôm*) here and to give the clause to
+Hadad (recalled, not checked) — the same *r*/*d* difference recorded at 2 Samuel 8:13, where Samuel has *Syrians* and
+the other accounts Edom. The wiki follows the Hebrew. See [[Solomon's Adversaries]] and
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 2 Samuel
+8:13; 1 Kings 11:23–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -67,6 +76,7 @@ Source: stored WEB 2 Samuel 8:5–6; 10:6; 1 Kings 10:29. Hebrew WLC (OpenScript
 - [[Balaam's First Two Oracles]] — Numbers 22:36–23:26
 - [[Israel's Repentance Under Ammon]] — Judges 10:6; *the gods of Syria*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:29; *the kings of Syria*, buyers of Solomon's chariots and horses.
+- [[Solomon's Adversaries]] — 1 Kings 11:25; *he abhorred Israel, and reigned over Syria*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -78,3 +88,5 @@ Source: stored WEB 2 Samuel 8:5–6; 10:6; 1 Kings 10:29. Hebrew WLC (OpenScript
   [[The War with Ammon and Aram]].
 - Absalom's vow made in *Geshur in Syria*, by his account — 2 Samuel 15:8, [[Absalom's Conspiracy]].
 - Its kings buy chariots and horses from Solomon's merchants — 1 Kings 10:29, [[Solomon's Gold and Horses]].
+- Rezon *reigned over Syria*, an adversary to Israel all the days of Solomon — 1 Kings 11:25,
+  [[Solomon's Adversaries]]

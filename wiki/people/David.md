@@ -1476,6 +1476,17 @@ torn from David's son is kept in part *for David's sake*. See [[Solomon's Wives 
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 1 Samuel 28:17; 1 Kings 11:4–13;
 15:5.
 
+### *When David was in Edom* — 1 Kings 11:15–24
+
+Solomon's adversaries both come out of David's wars. *When David was in Edom*, Joab stayed six months *until he had
+cut off every male in Edom* (11:15–16); the child who escaped, Hadad, waited in Egypt until he heard *that David slept
+with his fathers* (11:21). Rezon fled from Hadadezer and gathered a band *when David killed them of Zobah* (11:24) —
+and his *gathered men to himself, and became captain over a troop* is David's own beginning at Adullam (1 Samuel
+22:2). The garrisons of 2 Samuel 8:6, 14 are where the two adversaries return. Kings adds to Samuel's summary of the
+Edomite war the six months and the killing of every male; Samuel's account has neither. See [[Solomon's Adversaries]]
+and [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 1
+Samuel 22:2; 2 Samuel 8:6, 13–14; 1 Kings 11:15–24.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1677,6 +1688,8 @@ torn from David's son is kept in part *for David's sake*. See [[Solomon's Wives 
   [[Yahweh Appears to Solomon Again]].
 - Dead; the measure of Solomon's heart, *as the heart of David his father was*, and the reason his kingdom is torn
   late and not whole, *for David my servant's sake* — 1 Kings 11:4–13, [[Solomon's Wives Turn His Heart]].
+- Recalled: his war in Edom, Joab's six months, and the killing of Zobah's men, out of which Solomon's two adversaries
+  come — 1 Kings 11:15–24, [[Solomon's Adversaries]]
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1853,6 +1866,8 @@ torn from David's son is kept in part *for David's sake*. See [[Solomon's Wives 
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4, 6, 12–13; dead; *as the heart of David his father was*; *for
   David my servant's sake*.
 - [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]
+- [[Solomon's Adversaries]] — 1 Kings 11:15, 21, 24; *when David was in Edom*; *David slept with his fathers*; *when
+  David killed them of Zobah*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

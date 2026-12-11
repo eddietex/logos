@@ -2450,6 +2450,7 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
   closing argument is Moses' intercession after the calf (Deuteronomy 9:26, 29).
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:56; not present; *his good promise, which he promised by Moses his
   servant* — the rest of Deuteronomy 12:9.
+- [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
 
 ## Related people
 

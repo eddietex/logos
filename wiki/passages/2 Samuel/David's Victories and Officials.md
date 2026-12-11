@@ -367,7 +367,8 @@ are already named (3:2–4).
 - [[Sheba's Revolt]] (2 Samuel 20:23–26); [[Solomon's Officials and Provisions]] (1 Kings 4:1–6) — the later lists of officials
 - [[Abiathar Banished and Joab Killed]] (1 Kings 2:35) — Benaiah and Zadok in Joab's and Abiathar's places
 - 1 Kings 7:51; 10:9 *(not yet ingested)* — David's dedicated things in the treasuries; *to do justice and righteousness*
-- 1 Kings 11:23–25 *(not yet ingested)* — Rezon, *who had fled from his lord Hadadezer king of Zobah*
+- [[Solomon's Adversaries]] (1 Kings 11:15–16, 23–25) — Joab's six months in Edom; Rezon, *who had fled from his lord
+  Hadadezer king of Zobah*, reigns in Damascus
 - 2 Kings 11:10; 14:7 *(not yet ingested)* — David's shields in Yahweh's house; Amaziah in the Valley of Salt
 - Psalm 60 *(not yet ingested)* — the title's Joab in the Valley of Salt; *Moab is my wash basin. I will throw my shoe on
   Edom*

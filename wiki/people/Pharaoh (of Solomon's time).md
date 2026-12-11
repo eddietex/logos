@@ -23,7 +23,8 @@ was, and the wiki does not guess.
 
 What the text says of him later (now ingested; see the next section): he *had gone up, taken Gezer, burned it with fire …
 and given it for a wedding gift to his daughter, Solomon's wife* (1 Kings 9:16, stored WEB). Whether he is the Pharaoh
-of Hadad of Edom's refuge (11:18–22) is not said. Kings names a Pharaoh for the first time with *Shishak king of Egypt*
+of Hadad of Edom's refuge (11:18–22), [[Pharaoh (of Hadad's time)]], is not said. Kings names a Pharaoh for the first
+time with *Shishak king of Egypt*
 (11:40; 14:25), to whom Jeroboam flees; whether that is the same king is a question for that pericope. See
 [[Solomon Asks for Wisdom]] and [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored
 WEB 1 Kings 3:1; 9:16; 11:18–22, 40; 14:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
@@ -56,6 +57,8 @@ bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Solomon]] — his son-in-law
 - [[Pharaoh's Daughter (of Solomon's time)]] — his daughter, Solomon's wife
 - [[Pharaoh (of the Exodus)]] — the Pharaoh whose road back to Egypt the law of the king closed (Deuteronomy 17:16)
+- [[Pharaoh (of Hadad's time)]] — the Pharaoh who sheltered Hadad of Edom (1 Kings 11:18–22); possibly the same man,
+  not said
 
 ## Themes associated
 

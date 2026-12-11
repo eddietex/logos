@@ -26,7 +26,7 @@ tags: [connection]
 - **1 Samuel 29:4** — the Philistine commanders on David: *"lest in the battle he become an
   adversary to us"* — [[The Philistines Send David Away]]
 - **1 Kings 5:4; 11:14, 23, 25** — Solomon has no *śāṭān*, and then two of them, both raised up by
-  Yahweh
+  Yahweh — [[Solomon's Treaty with Hiram]], [[Solomon's Adversaries]]
 - **Psalm 109:6** — *"Set a wicked man over him. Let an adversary stand at his right hand."*
 - **Wisdom of Solomon 2:24; 1 Enoch; Jubilees** — the intertestamental development
 - **Luke 22:31–32; 2 Corinthians 12:7; Revelation 12:9–10** — the New Testament figure
@@ -144,6 +144,7 @@ draws no line between them; the shared verb is recorded here. Also: David refuse
 Kings has the noun four times, all as a human adversary. Solomon writes *ʾên śāṭān*, *there is no adversary* (5:4, the
 WEB's *no enemy*), and the narrator answers in chapter 11: *Yahweh raised up an adversary* (*śāṭān*) *to Solomon: Hadad
 the Edomite* (11:14), and Rezon, *an adversary to Israel all the days of Solomon* (11:23, 25). As in 2 Samuel 24 and
-Numbers 22, Yahweh is the one who sets the adversary up. See [[No Adversary - 1 Kings 5.4 and 11.14-25]] and
-[[Solomon's Treaty with Hiram]]. Source: stored WEB 1 Kings 5:4; 11:14, 23, 25. Hebrew WLC (OpenScriptures morphhb),
+Numbers 22, Yahweh is the one who sets the adversary up. See [[No Adversary - 1 Kings 5.4 and 11.14-25]],
+[[Solomon's Treaty with Hiram]], and [[Solomon's Adversaries]]. Source: stored WEB 1 Kings 5:4; 11:14, 23, 25. Hebrew
+WLC (OpenScriptures morphhb),
 2026-12-10.

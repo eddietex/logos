@@ -16,7 +16,8 @@ tags: [connection]
 - **Romans 9:10–13** — Paul quotes **both**, in that order, as one argument; his next Torah examples
   are Moses (Exodus 33:19) and Pharaoh (Exodus 9:16), at 9:15–18 —
   [[For This Very Purpose - Exodus 9.16 in Romans 9.17]]
-- [[David's Victories and Officials]] (2 Samuel 8:13–14); 1 Kings 11:14–22; 2 Kings 8:20–22 — the political relation
+- [[David's Victories and Officials]] (2 Samuel 8:13–14); [[Solomon's Adversaries]] (1 Kings 11:14–22); 2 Kings
+  8:20–22 — the political relation
   the oracle forecast, established and then lost; see also
   [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]]
 - Genesis 27:29, 37, 40 — Isaac's blessing over Jacob (*"Be lord over your brothers"*) and the
@@ -57,7 +58,7 @@ and the historical books report it happening and then stopping:
 | stage | reference | what it says |
 |---|---|---|
 | subjugation | **2 Samuel 8:13–14** | David garrisons Edom; *"all the Edomites became servants to David"* |
-| erosion | 1 Kings 11:14–22 | Hadad the Edomite returns from Egypt as Solomon's adversary |
+| erosion | [[Solomon's Adversaries]] (1 Kings 11:14–22, 25) | Hadad the Edomite, raised up as Solomon's adversary, asks Pharaoh to let him go home; his return is implied (*the mischief of Hadad*, 11:25), not narrated |
 | **end** | **2 Kings 8:20–22** | *"In his days Edom revolted from under the hand of Judah, and made a king over themselves"* |
 
 **Roughly a century and a half**, and then the elder stops serving. Genesis 27:40's *"you shall shake

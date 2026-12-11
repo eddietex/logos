@@ -4359,6 +4359,15 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - Angry with Solomon, *who had appeared to him twice*; tears the kingdom from him, not in his days and not all of it,
   *for David my servant's sake* — 1 Kings 11:9–13, [[Solomon's Wives Turn His Heart]].
 
+### *Yahweh raised up an adversary* — 1 Kings 11:14, 23
+
+After the sentence of 11:11–13, the narrator makes God the one who raises Solomon's opponents: *Yahweh raised up an
+adversary to Solomon: Hadad the Edomite* (11:14), and *God raised up an adversary to him, Rezon* (11:23). *Wayyāqem
+YHWH* is Judges' verb for the deliverers, *Yahweh raised up judges, who saved them* (Judges 2:16; 3:9); here what he
+raises is a *śāṭān* against Israel's king. The first raising has *Yahweh*, the second *ʾĕlōhîm*; the text gives no
+reason for the change. See [[Solomon's Adversaries]] and [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored
+WEB Judges 2:16; 3:9; 1 Kings 11:14, 23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5251,6 +5260,7 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:24; *his wisdom, which God had put in his heart*; does not act.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:2, 9–13; quoted as forbidding the marriages; *angry with Solomon*;
   *I will surely tear the kingdom from you … for David my servant's sake*.
+- [[Solomon's Adversaries]] — 1 Kings 11:14, 23; *Yahweh raised up an adversary*; *God raised up an adversary*.
 
 ## Related people
 

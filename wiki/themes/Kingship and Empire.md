@@ -1434,6 +1434,15 @@ the rest. The levy and the officials of chapters 4–5 had made the kingdom an e
 [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB Deuteronomy 17:17; 1 Kings
 10:23; 11:1–13, 26; 12:4.
 
+### *Reigned in Damascus* — 1 Kings 11:14–25
+
+David's empire of 2 Samuel 8 loosens at both ends in Solomon's reign: Edom, garrisoned and made *servants to David*
+(8:14), gets back a prince of *the king's offspring* (11:14); Damascus, garrisoned and tributary (8:6), is taken by
+Rezon's band, who *reigned in Damascus*, and *he … reigned over Syria* (11:24–25). Against *Solomon ruled over all the
+kingdoms from the River … They brought tribute and served Solomon all the days of his life* (4:21) stands *an
+adversary to Israel all the days of Solomon* (11:25), flagged. See [[Solomon's Adversaries]]. Source: stored WEB 2
+Samuel 8:6, 14; 1 Kings 4:21; 11:14–25.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1769,6 +1778,7 @@ the rest. The levy and the officials of chapters 4–5 had made the kingdom an e
   Egypt.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:11–13; *I will surely tear the kingdom from you, and will give it to
   your servant*; *one tribe to your son*.
+- [[Solomon's Adversaries]] — 1 Kings 11:14–25; Edom and Damascus come loose; Rezon reigns in Damascus.
 
 ## Related themes
 

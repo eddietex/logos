@@ -319,6 +319,7 @@ Solomon 6:8.
 - [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]
 - [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
 - [[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]]
+- [[Solomon's Adversaries]] (1 Kings 11:14–25) — the adversaries raised up after the sentence
 - 1 Kings 11:26, 29–36, 43; 12:21; 14:8, 21–22, 31; 15:3–4, 14, 23, 26; 21:29 *(not yet ingested; stored WEB)*
 - 2 Kings 8:19; 17:18; 19:34; 20:6; 23:10–14; Ezra 10:2–3, 10–11; Nehemiah 13:23–27; Psalm 71:9; Isaiah 37:35;
   Jeremiah 32:35; 48:7, 13; Zechariah 14:4 *(not yet ingested; WEB checked)*

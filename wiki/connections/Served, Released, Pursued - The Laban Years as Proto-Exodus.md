@@ -20,6 +20,8 @@ tags: [connection]
   the two stories in one verse — [[First Fruits and the Tithe Declaration]]
 - **Exodus 15:1, 20** — Israel sings, and Miriam takes a tambourine — the *šîr* and *tōp* of Laban's
   unfulfilled send-off (Genesis 31:27) — [[The Song of the Sea]]
+- **1 Kings 11:21–22** — Hadad the Edomite to Pharaoh: ***šalləḥēnî***, *let me depart, that I may go to my own
+  country* — [[Solomon's Adversaries]]
 
 ## Analysis
 
@@ -58,6 +60,12 @@ never mentions Laban. **What connects them is a shared vocabulary and a shared s
 connection is made explicit only later — **by Israel itself**, in the confession recited over the
 firstfruits: *"My father was a Syrian ready to perish. He went down into Egypt"* (Deuteronomy
 26:5). **One verse, two servitudes, and the Aramean is the subject of both halves.**
+
+**A later echo (2026-12-11).** Jacob's request — *šalləḥēnî wəʾēlḵâ ʾel-məqômî ûləʾarṣî* (Genesis 30:25) — is repeated
+almost word for word by an Edomite in Egypt: *šalləḥēnî wəʾēlēḵ ʾel-ʾarṣî*, *Let me depart, that I may go to my own
+country* (1 Kings 11:21), spoken to Pharaoh. The two verses carry the reading this page makes in a single request:
+Jacob's words, Pharaoh as the one asked, and the Exodus verb. See
+[[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]].
 
 ## Significance
 

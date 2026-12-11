@@ -926,6 +926,13 @@ stands just before. See [[Solomon's Wives Turn His Heart]] and
 [[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]]. Source: stored WEB 1 Kings
 8:41–43; 10:9; 11:1–8. Hebrew WLC, all 39 files, 2026-12-11.
 
+### Edom, Egypt, and Aram — 1 Kings 11:14–25
+
+Three nations act together against Solomon without any alliance being named: an Edomite prince, an Egyptian king who
+shelters and marries him into the royal house, and an Aramean band that takes Damascus and *abhorred Israel* (11:25;
+*qûṣ*, the verb of Egypt's and Moab's dread of Israel, Exodus 1:12; Numbers 22:3). See [[Solomon's Adversaries]].
+Source: stored WEB Exodus 1:12; Numbers 22:3; 1 Kings 11:14–25.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1308,6 +1315,7 @@ stands just before. See [[Solomon's Wives Turn His Heart]] and
   and of Syria.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–2, 8; the five peoples; *nāḵrî*, the prayer's *foreigner*, now the
   foreign wives.
+- [[Solomon's Adversaries]] — 1 Kings 11:14–25; Edom, Egypt, and Aram; *he abhorred Israel*.
 
 ## Related themes
 

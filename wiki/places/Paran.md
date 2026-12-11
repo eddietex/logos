@@ -63,7 +63,8 @@ range that runs along the same desert. See [[The Birth of Isaac and the Sending 
   from Sinai, and rose from Seir to them. He shone from Mount Paran"* (Deuteronomy 33:2), and *"God
   came from Teman, the Holy One from Mount Paran"* (Habakkuk 3:3). Which mountain is meant is not
   known, and the poems are not trying to say.
-- **It is a road out.** Hadad the Edomite flees through Paran on his way to Egypt (1 Kings 11:18) —
+- **It is a road out.** [[Hadad the Edomite]] flees through Paran on his way to Egypt (1 Kings 11:18;
+  [[Solomon's Adversaries]]) —
   the same direction Hagar took at 16:7 and the same frontier.
 
 **A note on the name.** *Pāʾrān* has no agreed etymology; a connection with *pəʾēr*, to glorify or
@@ -89,6 +90,7 @@ geography of the Torah, which puts Israel's spies in it.
 - [[The Twelve Spies]] — Numbers 13:3, 26; the men go out from it and come back to it
 - [[The People Refuse the Land]] — Numbers 14:1–38; the wilderness of the scene, by 13:26
 - [[The Defeat at Hormah]] — Numbers 14:40; the camp of the failed ascent, by 13:26
+- [[Solomon's Adversaries]] — 1 Kings 11:18; *they took men with them out of Paran*.
 
 ## Related places
 
@@ -114,7 +116,8 @@ geography of the Torah, which puts Israel's spies in it.
 - Israel camps here after Hazeroth — Numbers 12:16, [[Miriam and Aaron Against Moses]]
 - The twelve spies are sent from here and report back here — Numbers 13:3, 26, [[The Twelve Spies]]
 - *"He shone from Mount Paran"* — Deuteronomy 33:2; Habakkuk 3:3
-- Hadad the Edomite passes through on his flight to Egypt — 1 Kings 11:18
+- Hadad the Edomite passes through on his flight to Egypt, and takes men from there — 1 Kings 11:18,
+  [[Solomon's Adversaries]]
 - The refusal, and the sentence of forty years — Numbers 14:1–38, [[The People Refuse the Land]]
 - The failed ascent starts from the camp here — Numbers 14:39–45,
   [[The Defeat at Hormah]]

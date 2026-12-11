@@ -474,6 +474,8 @@ pattern of [[Joseph]] before him, and the New Testament reads it forward. See
   [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]
 - [[Absalom's Conspiracy]] (2 Samuel 15:4) — *Oh that I were made judge in the land*, the question of 2:14 turned
   into a wish
+- [[Solomon's Adversaries]] (1 Kings 11:17–18) — Hadad *fled* by way of Midian *to* Pharaoh; see
+  [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
 
 ## Notes
 

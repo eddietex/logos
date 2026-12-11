@@ -35126,3 +35126,87 @@ Kings' *nāṭâ* (5186); Deuteronomy 17:15 *nāḵrî*; Nehemiah 13:26 *ʾāhû
 (`translation=web`), 2026-12-11, not stored: 2 Kings 8:19; 17:18; 19:34; 20:6; 21:7; 23:10–14, 27; 2 Chronicles 21:7;
 Ezra 10:2–3, 10–11; Nehemiah 13:23–27; Psalm 132:10; Isaiah 37:35; Jeremiah 32:35; 48:7, 13; Amos 5:26; Zechariah
 14:4. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 11.14-25 — Solomon's Adversaries
+
+Unattended run (`/ingest auto`). The first effects of the sentence of 11:11–13: *Yahweh raised up an adversary to
+Solomon: Hadad the Edomite … of the king's offspring in Edom* (11:14); the only narrative of David's Edomite war, Joab
+staying *six months, until he had cut off every male in Edom* (11:15–16); the child Hadad's flight by Midian and Paran
+to Pharaoh, who gives him house, food, land, and *the sister of Tahpenes the queen*; their son Genubath raised *among
+the sons of Pharaoh* (11:17–20); *Let me depart, that I may go to my own country* once David and Joab are dead, and
+Pharaoh's *what have you lacked with me?* (11:21–22); *God raised up an adversary to him, Rezon the son of Eliada*, a
+runaway from Hadadezer who *gathered men to himself, and became captain over a troop* and *reigned in Damascus*
+(11:23–24); *an adversary to Israel all the days of Solomon, besides the mischief of Hadad. He abhorred Israel, and
+reigned over Syria* (11:25). New passage [[Solomon's Adversaries]]; new people [[Hadad the Edomite]], [[Rezon]],
+[[Tahpenes]], [[Genubath]], and [[Pharaoh (of Hadad's time)]]; new connection
+[[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]] (verbal-parallel). Revised: book [[1 Kings]] (box
+checked; overview paragraph; key themes, people, places); people [[Solomon]], [[David]], [[Joab]], [[God]], and
+[[Hadadezer]] (each a new section, Appears in, and timeline or related-people lines), [[Satan]] (link and Appears in),
+[[Hadad (son of Bedad)]] and [[Pharaoh (of Solomon's time)]] (links and related people), [[Moses]] and [[Jacob]]
+(Appears in); places [[Edom]], [[Egypt]], [[Midian]], [[Damascus]], [[Zobah]], and [[Aram (place)]] (each a section,
+Appears in, Events here) and [[Paran]] (links, Appears in); themes [[War]], [[Judgment]], [[Providence]],
+[[Kingship and Empire]], [[The Nations]], [[Hospitality]], [[Land and Sojourning]], and [[Strife and Peacemaking]]
+(each a section and a key-passage line) and [[Adoption]] (Genubath linked; key passage); connections
+[[No Adversary - 1 Kings 5.4 and 11.14-25]] (*not yet ingested* markers replaced; new paragraph),
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]] (links),
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]] (passage added; new section
+*Kings: Joab and six months*; significance line), [[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]]
+(passage added; Rezon paragraph), [[Served, Released, Pursued - The Laban Years as Proto-Exodus]] (passage added;
+paragraph), and [[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]] (links; table row
+corrected, below); cross-references in passages [[Solomon's Treaty with Hiram]], [[David's Victories and Officials]],
+and [[Solomon's Wives Turn His Heart]] (*not yet ingested* references to 11:14–25 replaced with links), and
+[[The Cave of Adullam]], [[Jacob's Flocks]], [[Moses Flees to Midian]], [[The Descendants of Esau]],
+[[Abiathar Banished and Joab Killed]], [[Solomon's Officials and Provisions]], [[The War with Ammon and Aram]], and
+[[Solomon Asks for Wisdom]] (cross-reference added). Indexes: [[books/index|Books]] (1 Kings 25 / 50); people rows
+(Genubath and Hadad the Edomite new in F–M; Pharaoh of Hadad's time, Rezon, and Tahpenes new in N–Z; David in A–E,
+Joab, God, and Hadadezer in F–M, Solomon and Satan in N–Z revised); places (Edom, Egypt, Midian, Paran, Damascus,
+Zobah, Aram revised); nine theme rows; connections (Let Me Depart new in I–N; No Adversary in I–N, Ha-Satan, the
+Elder, and Gathered to Him in D–H, the Valley of Salt in T–Z, and Served, Released, Pursued in O–S revised); and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 601 passages, 534 people, 680 places, 88 themes, 1237
+connections).
+
+Judgment calls: boundary 11:14–25 as planned — 11:13 ends Yahweh's speech, 11:14 opens the first adversary, and 11:26
+opens Jeroboam, who *also lifted up his hand against the king* but has his own scene, prophet, and oracle. Title as
+planned; no other book has a passage by that title, and Chronicles has no parallel. The new Hadad is named
+[[Hadad the Edomite]] after the text's own epithet (*hăḏaḏ hāʾăḏōmî*, 11:14): [[Hadad (son of Bedad)]] is already
+qualified and is also an Edomite, but is never called *the Edomite*; Ishmael's son Hadad (Genesis 25:15) is a
+different name in Hebrew (*ḥăḏaḏ*). [[Rezon]], [[Tahpenes]], and [[Genubath]] take bare names: each is unique in the
+WLC and collides with no place or book; the city Tahpanhes is spelled differently and has its own lemma, and the
+Tahpenes page says so. The Pharaoh of 11:18–22 gets his own page, [[Pharaoh (of Hadad's time)]], under the title rule,
+rather than being filed under [[Pharaoh (of Solomon's time)]]: the text does not say they are one man, and both pages
+now record the question. No pages for Hadad's unnamed father, *the sister of Tahpenes*, or *Eliada* (named only as
+Rezon's father, following the precedent of Hadadezer's father Rehob). One new connection, for the request *šalləḥēnî …
+ʾel-ʾarṣî* shared with Jacob (Genesis 30:25) and the Exodus verb, with the Moses resemblance set out as the reader's;
+the David-at-Adullam echo in Rezon's band went onto the existing
+[[Gathered to Him - Jephthah's Outlaws and David's Four Hundred]], and the war narrative onto the existing Valley of
+Salt page, rather than new pages.
+
+Flagged, recorded, and left open: *an adversary to Israel all the days of Solomon* (11:25) against *served Solomon all
+the days of his life* and *peace on all sides* (4:21, 24) and *there is no satan* (5:4), with Hadad's request falling
+after Joab's death (2:34) — whether the unit tells the end of the reign or reaches back over it, the text does not
+say; the subject of *reigned over Syria* (11:25), read as Rezon, with the Greek reported to read *Edom* and give it to
+Hadad (recalled, not checked) — the same *ʾRM*/*ʾDM* letter as 2 Samuel 8:13; whose dead Joab went *to bury*; why
+Hadad's route starts *out of Midian*; whether Hadad ever went home; whether Hadad's Pharaoh is Solomon's
+father-in-law; why 11:23 has *God* where 11:14 has *Yahweh*. Two corrections recorded, not overwritten silently:
+[[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]] said Hadad *returns from Egypt*, and
+[[Hadad (son of Bedad)]] that he *comes back*; the text gives only his request to go and *the mischief of Hadad*
+(11:22, 25), and both now say his return is implied, not narrated. Reported, not checked: *struck* for *was with* at
+11:15 in the versions; *raised* for *weaned* at 11:20; an Egyptian title (*the king's wife*) behind *Tahpenes*; longer
+Greek text about Hadad; Hezion (15:18) as Rezon.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *śāṭān* (7854) in 1 Kings only at 5:18 (WEB
+5:4) and 11:14, 23, 25; *qûm* + *śāṭān* (6965, 7854) only 11:14, 23; *qûm* + *YHWH* + *yāšaʿ* (6965, 3068, 3467) at
+Judges 2:16, 18; 3:9, 15; Psalm 3:8; *śāṭān* + *raʿ* (7854, 7451) at 1 Kings 5:18; 11:25; Job 1:8; 2:3, 7; *ʾăḏaḏ*
+(111) only 11:17; *hăḏaḏ* (1908) only Genesis 36:35–36, 1 Chronicles 1:46–51, and 1 Kings 11; *rəzôn* (7331) only
+11:23; *gənuḇaṯ* (1592) only 11:20; *taḥpənês* (8472) only 11:19–20, against *taḥpanḥēs* (8471) in Jeremiah and
+Ezekiel 30:18; *gəḇîrâ* (1377) at 1 Kings 11:19; 15:13; 2 Kings 10:13; 2 Chronicles 15:16; Jeremiah 13:18; 29:2;
+*ʾelyāḏāʿ* (450) at 2 Samuel 5:16; 1 Kings 11:23; 1 Chronicles 3:8; 2 Chronicles 17:17; *nāḵâ* + *zāḵār* only 11:15;
+*kāraṯ* + *zāḵār* only 11:16 and Genesis 17:14; *hārag* + *zāḵār* at Genesis 34:25; Exodus 13:15; Numbers 31:7, 17;
+*māṣāʾ* + *ḥēn* + *parʿōh* at Genesis 47:25; 50:4; 1 Kings 11:19; *gāmal* (1580) of weaning at Genesis 21:8; 1 Samuel
+1:22–24; 1 Kings 11:20; *šālaḥ* + *hālaḵ* + *ʾereṣ* (7971, 3212, 776) in nine verses, the request only Genesis 30:25
+and 1 Kings 11:21; *šālaḥ* + *parʿōh* in forty-one verses (twenty-nine in Exodus); *bāraḥ* + *miṣrayim* at Exodus
+14:5; 1 Kings 11:17, 40; 12:2; 2 Chronicles 10:2; Jeremiah 26:21; *bāraḥ* + *midyān* only Exodus 2:15; *qāḇaṣ* + *śar*
+(6908, 8269) in six verses, the fugitive's band only 1 Samuel 22:2 and 1 Kings 11:24; *śar* + *gəḏûḏ* at 2 Samuel 4:2;
+1 Kings 11:24; 1 Chronicles 12:22; 2 Chronicles 26:11; *qûṣ* (6973) in nine verses, with Israel as object only Exodus
+1:12; Numbers 22:3; 1 Kings 11:25. WEB from the stored books only; 2 Chronicles 17:17 and the Jeremiah and Ezekiel
+verses cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

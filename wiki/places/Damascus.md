@@ -47,10 +47,21 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 The city's first part in Israel's own wars. *When the Syrians of Damascus came to help Hadadezer king of Zobah, David
 struck twenty two thousand men of the Syrians. Then David put garrisons in Syria of Damascus; and the Syrians became
 servants to David, and brought tribute* (8:5–6). *Garrisons*, *nəṣîḇîm*, is the word of the Philistine posts in Saul's
-day (1 Samuel 10:5; 13:3). Chronicles spells the name *darmeśeq* (1 Chronicles 18:5–6, WLC). A generation later Rezon,
-a fugitive from Hadadezer, reigns there as Solomon's adversary (1 Kings 11:23–25, WEB checked). See
+day (1 Samuel 10:5; 13:3). Chronicles spells the name *darmeśeq* (1 Chronicles 18:5–6, WLC). A generation later
+[[Rezon]],
+a fugitive from Hadadezer, reigns there as Solomon's adversary (1 Kings 11:23–25; see the next section). See
 [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:1–18. WEB 1 Chronicles 18 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
+
+### *They went to Damascus … and reigned in Damascus* — 1 Kings 11:23–25
+
+Rezon, who had fled from Hadadezer, *gathered men to himself, and became captain over a troop … They went to Damascus,
+and lived there, and reigned in Damascus* (11:24). The verbs are plural: the band took the city. *He was an adversary
+to Israel all the days of Solomon … and reigned over Syria* (11:25). The city David had garrisoned (2 Samuel 8:6) is
+lost in Solomon's reign, and Kings does not say when. From here Damascus is the seat of the kings of Syria who will
+fight Israel through the rest of Kings, beginning with Ben Hadad, *son of Hezion* (15:18, not yet ingested). See
+[[Solomon's Adversaries]] and [[Rezon]]. Source: stored WEB 2 Samuel 8:5–6; 1 Kings 11:23–25; 15:18. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
 
 ## Appears in
 
@@ -61,6 +72,7 @@ morphhb), 2026-12-01.
   God removes him two verses later, his heir
 
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; comparison, not a scene location.
+- [[Solomon's Adversaries]] — 1 Kings 11:24; Rezon's band *reigned in Damascus*.
 
 ## Related places
 
@@ -77,3 +89,5 @@ morphhb), 2026-12-01.
   [[The Rescue of Lot and Melchizedek]]
 - Named as the origin of [[Eliezer of Damascus]], Abram's heir presumptive — Genesis 15:2,
   [[The Covenant Between the Pieces]]
+- Rezon's band takes the city and reigns there, an adversary to Israel all Solomon's days — 1 Kings 11:24–25,
+  [[Solomon's Adversaries]]

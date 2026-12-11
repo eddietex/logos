@@ -172,6 +172,7 @@ checked). The three mighty men come to *the cave of Adullam* at harvest time to 
 - 1 Chronicles 11:15–19; 12:8 — the parallel, and the Gadites (not yet ingested)
 - 2 Samuel 24:11 — *the prophet Gad, David's seer* — [[David's Census and the Threshing Floor]]; 1 Chronicles 29:29 (not yet ingested)
 - Psalms 57 and 142, headings — David *in the cave* (not yet stored)
+- [[Solomon's Adversaries]] (1 Kings 11:24) — Rezon *gathered men to himself, and became captain over a troop*
 
 ## Notes
 

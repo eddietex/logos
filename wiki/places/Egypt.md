@@ -610,6 +610,18 @@ the prophetic end of the thread. See [[Solomon's Gold and Horses]] and
 Deuteronomy 17:16; 1 Kings 10:28–29. WEB 2 Chronicles 1:16–17; Isaiah 31:1 checked at bible-api.com, 2026-12-11.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *To Pharaoh king of Egypt, who gave him a house* — 1 Kings 11:17–22
+
+Egypt is the refuge of Solomon's first adversary. Hadad of Edom, *still a little child*, fled *to go into Egypt*, and
+Pharaoh *gave him a house, and appointed him food, and gave him land* (11:17–18) — house, bread, and land, as Joseph
+settled Jacob's family *in the best of the land* (Genesis 47:11–12). He married the queen's sister, and his son grew
+up *in Pharaoh's house among the sons of Pharaoh* (11:19–20). His request to go home, *Let me depart*, is the Exodus
+verb *šālaḥ* with Pharaoh (Exodus 5:1), and Pharaoh's *what have you lacked with me?* (11:22) is the last word Egypt
+has in the unit. Kings will send Jeroboam the same way, *into Egypt, to Shishak king of Egypt* (11:40, not yet
+ingested). See [[Solomon's Adversaries]], [[Pharaoh (of Hadad's time)]], and
+[[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 47:11–12; Exodus 5:1;
+1 Kings 11:17–22, 40. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -966,6 +978,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; *Pharaoh king of Egypt* takes Gezer.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:28–29; *The horses which Solomon had were brought out of Egypt*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; *the daughter of Pharaoh*, first named with the foreign women.
+- [[Solomon's Adversaries]] — 1 Kings 11:17–22; Hadad's refuge; *Pharaoh's house*.
 
 ## Related places
 
@@ -1082,3 +1095,5 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - Its king takes and burns Gezer and gives it to his daughter, Solomon's wife — 1 Kings 9:16, [[Solomon's Cities, Forced Labor, and Fleet]].
 - Solomon's horses and chariots bought out of Egypt and traded on to the Hittites and Syria — 1 Kings 10:28–29,
   [[Solomon's Gold and Horses]].
+- Pharaoh shelters the child Hadad of Edom, gives him house, food, land, and a wife; Hadad asks to be let go — 1 Kings
+  11:17–22, [[Solomon's Adversaries]]

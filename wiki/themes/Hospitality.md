@@ -364,6 +364,15 @@ declined (2 Samuel 19:33–37) passes to his sons, as Saul's to Jonathan's son (
 [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source: stored WEB 1 Kings 2:7;
 2 Samuel 9:7–13; 19:33–37.
 
+### *Who gave him a house, and appointed him food, and gave him land* — 1 Kings 11:18–22
+
+Pharaoh receives a child refugee from Edom with house, bread, and land (11:18), gives him his wife's sister, and
+raises his son among his own (11:19–20) — the welcome Joseph gave Jacob's family in Egypt (Genesis 47:11–12). When the
+guest asks to leave, the host asks *what have you lacked with me?* (11:22), as Laban kept Jacob (Genesis 30:25–27).
+The guest is Israel's enemy; the text does not judge the host. See [[Solomon's Adversaries]] and
+[[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 30:25–27; 47:11–12; 1
+Kings 11:18–22.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -460,6 +469,7 @@ declined (2 Samuel 19:33–37) passes to his sons, as Saul's to Jonathan's son (
 - [[The Song of Deborah]] — Judges 5:24–26; milk and butter, then the blow; Jael blessed.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:9–10; *he called all his brothers … but he didn't call … Solomon his brother*.
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *let them be among those who eat at your table*.
+- [[Solomon's Adversaries]] — 1 Kings 11:18–22; Pharaoh's house, bread, and land for Hadad.
 
 ## Related themes
 

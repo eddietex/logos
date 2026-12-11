@@ -320,6 +320,7 @@ holds the story of Bathsheba and Uriah between its two halves (11:1; 12:26–31)
 - [[David Mourns for Absalom]] (2 Samuel 19:3) — *as people who are ashamed steal away*
 - 1 Chronicles 19:1–19 *(not yet ingested)* — the parallel
 - Isaiah 20:4 *(not yet ingested)* — *with buttocks uncovered, to the shame of Egypt*
+- [[Solomon's Adversaries]] (1 Kings 11:23) — Rezon, *who had fled from his lord Hadadezer*
 
 ## Notes
 

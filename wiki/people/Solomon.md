@@ -725,6 +725,21 @@ was there no king like him, and he was beloved of his God … Nevertheless forei
 10:20; 17:17; 1 Samuel 15:28; 1 Kings 3:3–5; 8:61; 9:2–6; 11:1–13. Nehemiah 13:26 checked at bible-api.com,
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Yahweh raised up an adversary to Solomon* — 1 Kings 11:14–25
+
+The sentence of 11:11–13 spares Solomon's days the tearing, but not opposition. *Yahweh raised up an adversary to
+Solomon: Hadad the Edomite* (11:14), and *God raised up an adversary to him, Rezon the son of Eliada* (11:23), who
+*was an adversary to Israel all the days of Solomon* (11:25). The noun is *śāṭān*, the one Solomon had used of his own
+reign: *there is no enemy* — *ʾên śāṭān* — *and no evil occurrence* (5:4); 11:25 answers with a *śāṭān* and Hadad's
+*mischief*, *hārāʿâ*. Hadad was a survivor of his father's war in Edom, sheltered by a Pharaoh whom the text does not
+identify with Solomon's father-in-law; he waited for David and Joab to die before asking to go home (11:21). Rezon
+took Damascus, which David had garrisoned (2 Samuel 8:6). Solomon does not act in the unit and is not said to know of
+either man. **Flagged:** *all the days of Solomon* (11:25) sits against *They brought tribute and served Solomon all
+the days of his life* and *peace on all sides* (4:21, 24), and against *no satan* (5:4); whether the unit reaches back
+over the reign or tells its end, the text does not say. See [[Solomon's Adversaries]],
+[[No Adversary - 1 Kings 5.4 and 11.14-25]], and [[Hadad the Edomite]] and [[Rezon]]. Source: stored WEB 2 Samuel 8:6;
+1 Kings 4:21, 24; 5:4; 11:11–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -800,6 +815,8 @@ was there no king like him, and he was beloved of his God … Nevertheless forei
   fleet of Tarshish; *exceeded all the kings of the earth in riches and in wisdom*; gathers fourteen hundred chariots
   and twelve thousand horsemen; makes silver as common as stones; brings horses out of Egypt — 1 Kings 10:14–29,
   [[Solomon's Gold and Horses]].
+- Hadad of Edom and Rezon of Damascus raised up as his adversaries, Rezon *all the days of Solomon* — 1 Kings
+  11:14–25, [[Solomon's Adversaries]].
 
 ## Appears in
 
@@ -951,6 +968,8 @@ was there no king like him, and he was beloved of his God … Nevertheless forei
 - [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]
 - [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]
 - [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]
+- [[Solomon's Adversaries]] — 1 Kings 11:14, 23, 25; *Yahweh raised up an adversary to Solomon*.
+- [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
 
 ## Related people
 
@@ -990,6 +1009,8 @@ was there no king like him, and he was beloved of his God … Nevertheless forei
 - [[Ashtoreth (deity)]] and [[Milcom]] — the gods he *went after* (1 Kings 11:5)
 - [[Chemosh]] and [[Molech]] — the gods he built high places for (1 Kings 11:7)
 - [[The Sidonians]] — the people of some of his wives (1 Kings 11:1)
+- [[Hadad the Edomite]] — *an adversary to Solomon* (11:14)
+- [[Rezon]] — *an adversary to Israel all the days of Solomon* (11:23, 25)
 
 ## Themes associated
 

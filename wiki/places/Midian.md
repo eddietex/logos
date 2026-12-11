@@ -133,6 +133,15 @@ heads no more. The land had rest forty years in the days of Gideon* (8:28). The 
 defeated enemy *Ishmaelites*, to explain their golden earrings (8:24). See [[Gideon's Ephod and Death]]. Source: stored WEB Judges
 8:24, 28.
 
+### *They arose out of Midian* — 1 Kings 11:18
+
+Hadad's party, fleeing Edom for Egypt, *arose out of Midian, and came to Paran* (11:18). Midian is a stage on the way,
+and the text does not say why the route starts there or where Midian lies in relation to Edom in this verse. Moses had
+*fled from the face of Pharaoh, and lived in the land of Midian* (Exodus 2:15); Hadad flees through Midian *to*
+Pharaoh. An earlier Hadad of Edom *struck Midian in the field of Moab* (Genesis 36:35). See [[Solomon's Adversaries]]
+and [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 36:35; Exodus
+2:15; 1 Kings 11:18.
+
 ## Where
 
 **No fixed borders, which is what one expects of a people the Bible mostly describes travelling.** The
@@ -207,6 +216,7 @@ caravan and pastoral clans rather than a kingdom**, and the Bible names five Mid
   comes to the camp, blesses Yahweh, gives the counsel, and *"went his way into his own land"*. **Midian in Exodus is
   the friend; in Numbers it will be the enemy** (Numbers 25; 31)
 - [[The March from Sinai]] — Numbers 10:29–30; Hobab the son of Reuel *the Midianite*, who says he will go to his own land
+- [[Solomon's Adversaries]] — 1 Kings 11:18; *They arose out of Midian*, on Hadad's road to Egypt.
 
 ## Related places
 
@@ -232,3 +242,4 @@ caravan and pastoral clans rather than a kingdom**, and the Bible names five Mid
 - The rout at the middle watch, and the princes killed at the Jordan — Judges 7:16–25, [[The Sword of Yahweh and of Gideon]]
 - The raids Gideon ends — Judges 6–8
 - The kings Zebah and Zalmunna taken at Karkor and killed by Gideon — Judges 8:10–21, [[Ephraim, Succoth, and Penuel]]
+- Hadad of Edom's party sets out from it toward Paran and Egypt — 1 Kings 11:18, [[Solomon's Adversaries]]

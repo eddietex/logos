@@ -440,6 +440,21 @@ even him to sin* (Nehemiah 13:26). See
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]], and
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]].
 
+[[Solomon's Adversaries]] (11:14–25) is what Solomon's own days get in place of the tearing, which waits for his son.
+*Yahweh raised up an adversary to Solomon* — a *śāṭān*, the noun of Solomon's *there is no enemy* (5:4) — *Hadad the
+Edomite … of the king's offspring in Edom* (11:14), a child who survived Joab's six months of cutting off *every male
+in Edom* (11:15–16), the only narrative of that war. He fled by Midian and Paran to Pharaoh, who gave him house, food,
+land, and the queen Tahpenes' sister; their son Genubath grew up *among the sons of Pharaoh* (11:17–20). When David
+and Joab were dead he asked, *Let me depart, that I may go to my own country* — Jacob's words to Laban (Genesis 30:25)
+and the Exodus verb — and the text stops on his request (11:21–22). *God raised up* a second, *Rezon the son of
+Eliada*, a runaway from Hadadezer who *gathered men to himself, and became captain over a troop*, as David had at
+Adullam (1 Samuel 22:2), and *reigned in Damascus* (11:23–24). *He was an adversary to Israel all the days of Solomon,
+besides the mischief of Hadad* (11:25) — both nouns of 5:4 back in one verse. The two ends of David's empire in 2
+Samuel 8, Edom and Damascus, come loose. Flagged: *all the days of Solomon* against 4:21 and 5:4, and who *reigned
+over Syria* (11:25; the Greek reported to read *Edom*). See [[No Adversary - 1 Kings 5.4 and 11.14-25]],
+[[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]], and
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -483,7 +498,7 @@ merge, or reorder them freely.
 - [x] [[The Queen of Sheba]] — 1 Kings 10:1–13
 - [x] [[Solomon's Gold and Horses]] — 1 Kings 10:14–29
 - [x] [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–13
-- [ ] Solomon's Adversaries — 1 Kings 11:14–25
+- [x] [[Solomon's Adversaries]] — 1 Kings 11:14–25
 - [ ] Ahijah's Torn Garment — 1 Kings 11:26–40
 - [ ] The Death of Solomon — 1 Kings 11:41–43
 - [ ] The Kingdom Divided — 1 Kings 12:1–24
@@ -674,6 +689,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Judgment]] and [[Kingship and Empire]] — *I will surely tear the kingdom from you*; not in his days; one tribe
   (11:11–13)
 - [[Call and Election]] — *for Jerusalem's sake which I have chosen* (11:13)
+- [[Providence]] and [[Judgment]] — *Yahweh raised up an adversary*; *God raised up an adversary* (11:14, 23)
+- [[War]] and [[Kingship and Empire]] — Joab's six months in Edom; Rezon's band takes Damascus; David's empire
+  loosened at both ends (11:15–16, 24–25)
+- [[Hospitality]] and [[Land and Sojourning]] — Pharaoh's house, bread, and land; *Let me depart, that I may go to my
+  own country* (11:18–22)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -787,6 +807,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Ashtoreth (deity)]], [[Milcom]], [[Chemosh]], and [[Molech]] — the gods Solomon went after and built for (11:5–7)
 - [[God]] — *angry with Solomon*; *I will surely tear the kingdom from you* (11:9–13)
 - [[David]] — the measure, and the reason for the delay and the one tribe (11:4, 6, 12–13)
+- [[Hadad the Edomite]] — *an adversary to Solomon*; Pharaoh's guest; *only let me depart* (11:14–22, 25)
+- [[Rezon]] — *the son of Eliada*, runaway from [[Hadadezer]], *reigned in Damascus* (11:23–25)
+- [[Pharaoh (of Hadad's time)]], [[Tahpenes]], and [[Genubath]] — Hadad's host, the queen, and his son (11:18–22)
+- [[Joab]] — six months in Edom, cutting off every male; his death frees Hadad (11:15–16, 21)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -848,3 +872,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Moab (place)]], [[Ammon]], and [[Edom]] — the nations of three of the peoples of the wives (11:1, 5, 7)
 - [[The Mount of Olives]] — *the mountain that is before Jerusalem*, by the usual identification (11:7)
 - [[Jerusalem]] — *for Jerusalem's sake which I have chosen* (11:13)
+- [[Edom]], [[Midian]], [[Paran]], and [[Egypt]] — Hadad's land and his road to Pharaoh (11:14–21)
+- [[Zobah]], [[Damascus]], and [[Aram (place)]] — Rezon's flight, city, and kingdom (11:23–25)

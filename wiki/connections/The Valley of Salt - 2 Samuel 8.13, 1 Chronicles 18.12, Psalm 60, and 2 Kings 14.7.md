@@ -12,6 +12,8 @@ tags: [connection]
 - Psalm 60, title (WLC 60:1–2) *(not yet ingested)* — *when Joab returned, and struck of Edom in the Valley of Salt
   twelve thousand*.
 - 2 Kings 14:7; 2 Chronicles 25:11 *(not yet ingested)* — Amaziah's ten thousand Edomites.
+- [[Solomon's Adversaries]] — 1 Kings 11:15–16; *Joab the captain of the army had gone up to bury the slain, and had
+  struck every male in Edom* — six months. Stored WEB.
 
 ## Analysis
 
@@ -47,6 +49,16 @@ the valley of Succoth … Moab is my wash basin. I will throw my shoe on Edom* (
 is the verb of 2 Samuel 8:2, Moab *measured with the line* (WLC). The summary in Samuel has no defeat to lament; the
 psalm does not say which defeat it laments.
 
+### Kings: Joab and six months
+
+1 Kings 11:15–16 is the only narrative of the Edomite war, told to explain Hadad: *when David was in Edom, and Joab
+the captain of the army had gone up to bury the slain, and had struck every male in Edom (for Joab and all Israel
+remained there six months, until he had cut off every male in Edom)*. It names Joab, as the psalm title does, and adds
+what none of the three summaries has: a six-month stay and the killing of every male. It gives no number and does not
+name the Valley of Salt. Kings has *ʾĕḏôm* throughout. **The one letter again:** at 11:25 the Hebrew has *and reigned
+over Syria* (*ʾărām*), and the Greek is reported to read *Edom* (recalled, not checked). See
+[[Solomon's Adversaries]]. Source: stored WEB 1 Kings 11:15–16, 25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Significance
 
 - **The textual question is real and small.** One letter separates the readings, and the surrounding verses favor Edom.
@@ -54,3 +66,5 @@ psalm does not say which defeat it laments.
   David's house.
 - **The valley is Edom's battlefield.** Every other reference sets Edom there, including Amaziah's war a century and more
   later (2 Kings 14:7).
+- **Kings sides with the psalm title.** Joab commands in Edom (1 Kings 11:15–16), and the six months there are what
+  produce Solomon's first adversary.

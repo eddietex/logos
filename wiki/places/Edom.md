@@ -200,7 +200,7 @@ a ranking, and the ranking is political. The Bible records the relation being wh
 then ceasing to be:
 
 - **2 Samuel 8:13–14** — David garrisons Edom, *"and all the Edomites became servants to David."*
-- **1 Kings 11:14–22** — Hadad the Edomite, an adversary raised up against Solomon.
+- **1 Kings 11:14–22** — [[Hadad the Edomite]], an adversary raised up against Solomon ([[Solomon's Adversaries]]).
 - **2 Kings 8:20–22** — *"In his days Edom revolted from under the hand of Judah, and made a king over
   themselves."* The subjection lasts roughly a century and a half and then ends.
 
@@ -241,8 +241,24 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 Transjordan peoples in the list, Edom is the one Deuteronomy does not bar: *You shall not abhor an Edomite; for he is
 your brother* (Deuteronomy 23:7), admitted to the assembly in the third generation (23:8). The unit names no Edomite
 god and builds no high place for one. The next pericope begins with *Hadad the Edomite*, *of the king's offspring in
-Edom*, raised up as Solomon's adversary (11:14, not yet ingested). See [[Solomon's Wives Turn His Heart]]. Source:
+Edom*, raised up as Solomon's adversary (11:14; see the next section). See [[Solomon's Wives Turn His Heart]]. Source:
 stored WEB Deuteronomy 23:7–8; 1 Kings 11:1, 14.
+
+### *Every male in Edom* — 1 Kings 11:14–22, 25
+
+The one narrative of David's Edomite war is told in retrospect, to explain Solomon's first adversary: *when David was
+in Edom, and Joab the captain of the army had gone up to bury the slain, and had struck every male in Edom (for Joab
+and all Israel remained there six months, until he had cut off every male in Edom)* (11:15–16). Samuel had only the
+garrisons and *all the Edomites became servants to David* (2 Samuel 8:14). One child *of the king's offspring in Edom*
+escaped to Egypt (11:14, 17), and when David and Joab were dead he asked Pharaoh, *Let me depart, that I may go to my
+own country* (11:21). The text does not say that Hadad reached Edom, or what *the mischief of Hadad* was (11:25). *You
+shall not abhor an Edomite; for he is your brother* (Deuteronomy 23:7) is not cited. Edom's subjection, set by the
+oracle *the elder will serve the younger* (Genesis 25:23), is here first contested; it ends under Jehoram (2 Kings
+8:20–22, not yet ingested). **Flagged:** at 11:25 the Greek is reported to read *Edom* for *Syria* and to give Hadad a
+reign there (recalled, not checked); the wiki follows the Hebrew. See [[Solomon's Adversaries]],
+[[Hadad the Edomite]], and [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]].
+Source: stored WEB Genesis 25:23; Deuteronomy 23:7; 2 Samuel 8:14; 1 Kings 11:14–25. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13–14; *all the Edomites became servants to David*.
@@ -299,6 +315,8 @@ stored WEB Deuteronomy 23:7–8; 1 Kings 11:1, 14.
 - [[The Song of Deborah]] — Judges 5:4; *when you went out of Seir … the field of Edom*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:26; Ezion Geber *in the land of Edom*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; Edomite women among Solomon's wives.
+- [[Solomon's Adversaries]] — 1 Kings 11:14–22, 25; *Hadad the Edomite … of the king's offspring in Edom*; Joab's six
+  months; *my own country*.
 
 ## Related places
 
@@ -338,3 +356,5 @@ stored WEB Deuteronomy 23:7–8; 1 Kings 11:1, 14.
 - Yahweh's going out from Seir and Edom, in the Song (Judges 5:4).
 - Solomon's shipyard at Ezion Geber *in the land of Edom* — 1 Kings 9:26, [[Solomon's Cities, Forced Labor, and Fleet]].
 - Edomite women among Solomon's foreign wives — 1 Kings 11:1, [[Solomon's Wives Turn His Heart]].
+- Joab and all Israel stay six months and cut off every male; the child Hadad escapes to Egypt — 1 Kings 11:15–17,
+  [[Solomon's Adversaries]]

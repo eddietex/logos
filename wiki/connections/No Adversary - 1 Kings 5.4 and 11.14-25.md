@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:4** — *But now Yahweh my God has given me rest on every side. There is
   no enemy and no evil occurrence.* Stored WEB; *ʾên śāṭān wəʾên peḡaʿ rāʿ* (WLC 5:18).
-- **1 Kings 11:14** *(not yet ingested; stored WEB)* — *Yahweh raised up an adversary to Solomon: Hadad the Edomite.*
-- **1 Kings 11:23, 25** *(not yet ingested; stored WEB)* — *God raised up an adversary to him, Rezon the son of Eliada*;
+- [[Solomon's Adversaries]] — **1 Kings 11:14** — *Yahweh raised up an adversary to Solomon: Hadad the Edomite.*
+- [[Solomon's Adversaries]] — **1 Kings 11:23, 25** — *God raised up an adversary to him, Rezon the son of Eliada*;
   *He was an adversary to Israel all the days of Solomon.*
 - [[One Event Comes to All]] — **Ecclesiastes 9:11** — *time and chance happen to them all.* Stored WEB; *ʿēṯ wāp̄egaʿ*.
 
@@ -40,6 +40,17 @@ David will become *an adversary* in the battle, and 2 Samuel 19:22, David's *you
 of Zeruiah; as Yahweh's angel standing *as an adversary* in Balaam's road (Numbers 22:22, 32); and as *the satan* in Job
 1–2 and Zechariah 3, and without the article at 1 Chronicles 21:1. See
 [[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]].
+
+**Read with the unit (2026-12-11).** Three things the ingest of 11:14–25 adds. First, 11:25 brings back the second
+noun of 5:4 as well: *besides the mischief of Hadad* is *wəʾeṯ-hārāʿâ ʾăšer hăḏāḏ*, and *raʿ* is the *evil* of *no
+evil occurrence* (*pegaʿ rāʿ*). In the WLC *śāṭān* and *raʿ* share a verse in 1 Kings only at 5:4 (WLC 5:18) and
+11:25, and elsewhere only at Job 1:8; 2:3, 7. Second, the raiser is *Yahweh* for Hadad (11:14) and *ʾĕlōhîm* for Rezon
+(11:23); *qûm* with *śāṭān* shares a verse only in those two verses, and the text gives no reason for the change.
+Third, the tension above has a second witness: *They brought tribute and served Solomon all the days of his life*
+(4:21) against *an adversary to Israel all the days of Solomon* (11:25), the same measure of time. Hadad's request
+comes after Joab's death (2:34; 11:21), early in the reign. Both claims are recorded and neither is preferred. See
+[[Solomon's Adversaries]], [[Hadad the Edomite]], and [[Rezon]]. Source: stored WEB 1 Kings 2:34; 4:21; 5:4; 11:14–25.
+Hebrew WLC (OpenScriptures morphhb), lemmas 7854, 7451, 6965, 2026-12-11.
 
 ## Significance
 

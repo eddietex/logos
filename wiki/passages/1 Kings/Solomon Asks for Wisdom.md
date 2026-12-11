@@ -301,6 +301,7 @@ him, to do justice* (3:28); see [[Solomon Judges Between Two Mothers]].
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8–9) — the foreign wives, Pharaoh's daughter first; the two verbs of 3:3; *who had appeared to him twice*
 - 1 Kings 11:42 *(not yet ingested; stored WEB)*
 - 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; 23:25; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
+- [[Solomon's Adversaries]] (1 Kings 11:17, 19) — Hadad *still a little child*; another marriage into Pharaoh's house
 
 ## Notes
 

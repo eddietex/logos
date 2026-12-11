@@ -78,7 +78,8 @@ See [[A Holy People and Its Food]]. Source: stored WEB Deuteronomy 1:31; 8:5; 14
 - **[[Moses]]** — drawn from the river and *"he became her son"* (Exodus 2:10;
   [[The Birth of Moses]]). **Adoption into a foreign
   royal house, and the reverse direction of Genesis 48.**
-- **Genubath** in Egypt (1 Kings 11:20), **Esther by Mordecai** — *"took her for his own daughter"*
+- **[[Genubath]]** in Egypt (1 Kings 11:20; [[Solomon's Adversaries]]), **Esther by Mordecai** — *"took her for his
+  own daughter"*
   (Esther 2:7, 15) — **and Jehosheba hiding Joash** (2 Kings 11:2). **All outside the land or outside
   the law, and all narrated without legal machinery.**
 - **The king as God's son** — *"You are my son. Today I have become your father"* (Psalm 2:7);
@@ -153,6 +154,7 @@ son (28:6). See [[Yahweh's Covenant with David]] and
   [[Israel My Firstborn - Exodus 4.22, Hosea 11.1, and Matthew 2.15]]
 - [[A Holy People and Its Food]] — Deuteronomy 14:1; *"You are the children of Yahweh your God"*.
 - [[The Birth of Obed]] — Ruth 4:16; Naomi lays the child in her bosom and becomes his nurse — read by some as adoption (cf. Genesis 30:3; 50:23); the page records the reading without adopting it.
+- [[Solomon's Adversaries]] — 1 Kings 11:20; Genubath *in Pharaoh's house among the sons of Pharaoh*.
 
 ## Related themes
 

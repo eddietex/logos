@@ -498,6 +498,8 @@ rods from is named by a tree**, *lûz*, which is what [[Bethel]] was called befo
 - Deuteronomy 26:5 — *"My father was a Syrian ready to perish"*, Israel's confession of these years.
 - Hosea 12:12 — *"Jacob fled… and Israel served to get a wife, and for a wife he tended flocks"*: the
   prophets' one-line summary of Genesis 29–31.
+- [[Solomon's Adversaries]] (1 Kings 11:21) — Hadad to Pharaoh, *Let me depart, that I may go to my own country*; see
+  [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
 
 ## Notes
 

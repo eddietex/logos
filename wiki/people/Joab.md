@@ -356,6 +356,19 @@ See [[Abiathar Banished and Joab Killed]], [[Hold of the Horns of the Altar - Ex
 [[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]]. Source: stored WEB Exodus
 21:14; 2 Samuel 2:32; 3:29; 8:16; 18:14; 1 Kings 1:8, 50; 2:28–35. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Until he had cut off every male in Edom* — 1 Kings 11:15–16, 21
+
+After his death Kings tells one more of his campaigns, the only narrative of David's war in Edom: *Joab the captain of
+the army had gone up to bury the slain, and had struck every male in Edom (for Joab and all Israel remained there six
+months, until he had cut off every male in Edom)* (11:15–16). Samuel's summary gives the Edomite victory to David (2
+Samuel 8:13–14) and Chronicles to Abishai (1 Chronicles 18:12); the title of Psalm 60 gives it to Joab, and Kings
+agrees. Whose *slain* he went to bury, the text does not say. One child of Edom's royal house escaped, and waited in
+Egypt until he heard *that David slept with his fathers, and that Joab the captain of the army was dead* (11:21): the
+text names Joab's death beside the king's as what freed Hadad to return. The narrator does not judge the six months.
+See [[Solomon's Adversaries]] and
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 2 Samuel
+8:13–14; 1 Kings 2:34; 11:15–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -397,6 +410,8 @@ See [[Abiathar Banished and Joab Killed]], [[Hold of the Horns of the Altar - Ex
 - Hears the news, flees to Yahweh's Tent and holds the horns of the altar; *No; but I will die here*; killed there by
   Benaiah on Solomon's order for the blood of Abner and Amasa, and buried in his house in the wilderness; Benaiah set
   over the army in his place — 1 Kings 2:28–35, [[Abiathar Banished and Joab Killed]].
+- Recalled after his death: six months in Edom, cutting off every male; his death named with David's as Hadad's signal
+  to return — 1 Kings 11:15–16, 21, [[Solomon's Adversaries]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Joab the son of Zeruiah*; *they followed Adonijah and helped him*.
@@ -439,6 +454,8 @@ See [[Abiathar Banished and Joab Killed]], [[Hold of the Horns of the Altar - Ex
 - [[The Death of Adonijah]] — 1 Kings 2:22; named only; *and for Joab the son of Zeruiah*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28–35; *held onto the horns of the altar*; *No; but I will die
   here*; *fell on him, and killed him*; *buried in his own house in the wilderness*.
+- [[Solomon's Adversaries]] — 1 Kings 11:15–16, 21; *until he had cut off every male in Edom*; *Joab the captain of
+  the army was dead*.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)
@@ -458,6 +475,7 @@ See [[Abiathar Banished and Joab Killed]], [[Hold of the Horns of the Altar - Ex
 - [[Adonijah]] — whom he follows and helps (1 Kings 1:7)
 - [[Solomon]] — who has him killed at the altar (1 Kings 2:29–34)
 - [[Abiathar]] — who followed Adonijah with him, and is spared (1 Kings 1:7; 2:26)
+- [[Hadad the Edomite]] — the Edomite child who escaped his six months in Edom (1 Kings 11:15–17)
 
 ## Themes associated
 - [[War]]

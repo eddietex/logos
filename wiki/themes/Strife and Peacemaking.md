@@ -596,6 +596,13 @@ in Joshua's peace with Gibeon (Joshua 9:15). The claim of *no satan* is answered
 adversary to Solomon* (11:14). See [[Solomon's Treaty with Hiram]], [[No Adversary - 1 Kings 5.4 and 11.14-25]], and
 [[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *No adversary*, and then two — 1 Kings 11:14–25
+
+Solomon's *rest on every side … no enemy and no evil occurrence* (5:4) is answered by *Yahweh raised up an adversary*
+and by *the mischief of Hadad* (11:14, 25) — the same nouns, *śāṭān* and *raʿ*. See [[Solomon's Adversaries]] and
+[[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB 1 Kings 5:4; 11:14, 25. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -814,6 +821,7 @@ adversary to Solomon* (11:14). See [[Solomon's Treaty with Hiram]], [[No Adversa
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:33; *there will be peace forever from Yahweh*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:24–25; *peace on all sides around him*; *every man under his vine*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:4, 12; *rest on every side*; *peace between Hiram and Solomon*; a treaty.
+- [[Solomon's Adversaries]] — 1 Kings 11:14, 25; the *śāṭān* of 5:4 returns.
 
 ## Related themes
 

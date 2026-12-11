@@ -1161,6 +1161,7 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:5; not named. Most readers take him as *"My father … a Syrian ready to perish"*, who *"went down into Egypt"*; Abraham is another reading.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:8; *When Jacob had come into Egypt*, the start of Samuel's history.
 - [[David's Last Words]] — 2 Samuel 23:1; *the anointed of the God of Jacob*.
+- [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
 
 ## Related people
 

@@ -48,11 +48,18 @@ struck (8:3–8) and which hired itself to Ammon (10:6), in the roll of his warr
 Nathan* (1 Chronicles 11:38, WEB checked). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel
 8:3–8; 10:6; 23:36.
 
+### *Who had fled from his lord Hadadezer king of Zobah* — 1 Kings 11:23–24
+
+Zobah's last part in the story is as the kingdom a servant ran from. Rezon *had fled from his lord Hadadezer king of
+Zobah*, and became captain of a band *when David killed them of Zobah* (11:23–24), then took Damascus. The text does
+not say what became of Zobah itself. See [[Solomon's Adversaries]] and [[Rezon]]. Source: stored WEB 1 Kings 11:23–24.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:36; *Igal the son of Nathan of Zobah*, one of the Thirty.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6, 8; *the Syrians of Zobah*, hired by Ammon.
 - [[David's Victories and Officials]] — 2 Samuel 8:3, 5, 12; Hadadezer's kingdom.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, among Saul's enemies.
+- [[Solomon's Adversaries]] — 1 Kings 11:23–24; *Hadadezer king of Zobah*; *when David killed them of Zobah*.
 
 ## Related places
 - [[Aram (place)]] — the wider Aramean region; Zobah is one of its kingdoms in 2 Samuel 8 and 10
@@ -68,3 +75,5 @@ Nathan* (1 Chronicles 11:38, WEB checked). See [[David's Mighty Men]] and [[The 
 - David defeats Hadadezer king of Zobah — 2 Samuel 8:3–12, [[David's Victories and Officials]].
 - Its Arameans hired by Ammon, beaten before Joab; Hadadezer's army beaten at Helam — 2 Samuel 10:6–18,
   [[The War with Ammon and Aram]].
+- Rezon flees from its king and gathers a band after David's slaughter of its men — 1 Kings 11:23–24,
+  [[Solomon's Adversaries]]

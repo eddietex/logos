@@ -1346,6 +1346,16 @@ Hittites and Syria (10:28–29). *Some trust in chariots, and some in horses* (P
 stored WEB 1 Samuel 17:7; 1 Kings 4:24; 10:16–17, 26–29; 14:26–27. WEB Psalm 20:7 checked at bible-api.com,
 2026-12-11.
 
+### *Joab and all Israel remained there six months* — 1 Kings 11:15–16, 24
+
+Kings tells David's Edomite war only in retrospect, to explain an enemy: Joab *had struck every male in Edom … for
+Joab and all Israel remained there six months, until he had cut off every male in Edom* (11:15–16). One royal child
+escaped and came back as Solomon's adversary. Rezon's *troop* (*gəḏûḏ*, a raiding band) formed *when David killed them
+of Zobah* (11:24). The unit reports no battle in Solomon's day; Solomon's chariots (10:26) fight no one, and the
+adversaries are left in place. See [[Solomon's Adversaries]] and
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 1 Kings
+10:26; 11:15–16, 24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1615,6 +1625,7 @@ stored WEB 1 Samuel 17:7; 1 Kings 4:24; 10:16–17, 26–29; 14:26–27. WEB Psa
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; Pharaoh takes and burns Gezer.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:16–17, 26–29; shields of beaten gold; fourteen hundred chariots and twelve
   thousand horsemen.
+- [[Solomon's Adversaries]] — 1 Kings 11:15–16, 24; Joab's six months in Edom; Rezon's raiding band.
 
 ## Related themes
 

@@ -1390,6 +1390,13 @@ which a reader may hear as the *one tribe* of 11:13; the text does not link them
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Samuel 15:28; 1 Kings
 11:9–13; 21:29. WEB 2 Kings 17:18 checked at bible-api.com, 2026-12-11. Hebrew WLC, 2026-12-11.
 
+### *Yahweh raised up an adversary* — 1 Kings 11:14–25
+
+The first effects of the sentence of 11:11–13 are two adversaries raised by God, *Yahweh* for Hadad (11:14) and *God*
+for Rezon (11:23). The tearing itself is deferred to the son; what Solomon's days receive is opposition, *all the days
+of Solomon* (11:25). See [[Solomon's Adversaries]] and [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB
+1 Kings 11:11–25.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1858,6 +1865,7 @@ which a reader may hear as the *one tribe* of 11:13; the text does not link them
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:6–9; *Therefore Yahweh has brought all this evil on them*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:9–13; *Yahweh was angry with Solomon*; the kingdom torn, deferred,
   and kept in part.
+- [[Solomon's Adversaries]] — 1 Kings 11:14, 23, 25; adversaries raised after the sentence.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

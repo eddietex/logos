@@ -18,6 +18,8 @@ tags: [connection]
   Stored WEB.
 - **1 Samuel 30:22** — *all the wicked men and worthless fellows, of those who went with David* —
   [[David Recovers the Captives of Ziklag]].
+- [[Solomon's Adversaries]] — **1 Kings 11:24** — *He gathered men to himself, and became captain over a troop*;
+  *wayyiqbōṣ ʿālāyw ʾănāšîm wayhî śar-gəḏûḏ* (WLC). Stored WEB.
 
 ## Analysis
 
@@ -47,6 +49,15 @@ does in the end describe some of David's men as worthless. It does not do so in 
 
 Sources: stored WEB Judges 9:4; 11:1–11; 1 Samuel 7:7; 8:4–5; 22:1–2; 30:22. Hebrew from the WLC (OpenScriptures
 morphhb, `Judg.xml` and `1Sam.xml`), downloaded 2026-11-30; occurrence claims cover those two files only.
+
+**Rezon (2026-12-11).** Kings tells the type once more, of an enemy. Rezon *had fled from his lord Hadadezer*; *He
+gathered men to himself, and became captain over a troop … They went to Damascus, and lived there, and reigned in
+Damascus* (1 Kings 11:23–24). The two verbs of 1 Samuel 22:2 are there, *qāḇaṣ* and *śar*; in the WLC they share a
+verse in six places, and only these two describe a fugitive who gathers men and becomes their captain. *Gəḏûḏ* is a
+raiding band, the word of Ishbosheth's *captains of raiding bands* (2 Samuel 4:2). David's band began a kingdom in
+Hebron; Rezon's begins one in Damascus, against David's son. See [[Solomon's Adversaries]] and [[Rezon]]. Source:
+stored WEB 1 Samuel 22:2; 2 Samuel 4:2; 1 Kings 11:23–24. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemmas
+6908 and 8269, 2026-12-11.
 
 ## Significance
 

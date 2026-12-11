@@ -1282,6 +1282,14 @@ are Cain's two losses (Genesis 4:14). Chronicles has *pluck them up by the roots
 See [[Yahweh Appears to Solomon Again]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Genesis 4:14;
 Deuteronomy 29:28; Joshua 23:16; 1 Kings 9:7. 2 Chronicles 7:20 checked at bible-api.com, 2026-12-11.
 
+### *That I may go to my own country* — 1 Kings 11:21–22
+
+Hadad, a sojourner in Egypt with house and land, asks *Let me depart, that I may go to my own country* (11:21) —
+Jacob's request to Laban word for word (Genesis 30:25) — and, asked what he lacked, says *Nothing, however only let me
+depart* (11:22). The land he means is Edom, which Israel had garrisoned. See [[Solomon's Adversaries]] and
+[[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 30:25; 1 Kings
+11:21–22.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1782,6 +1790,7 @@ Deuteronomy 29:28; Joshua 23:16; 1 Kings 9:7. 2 Chronicles 7:20 checked at bible
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:56, 65; *who has given rest to his people Israel*; the assembly *from
   the entrance of Hamath to the brook of Egypt*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7; *I will cut off Israel out of the land which I have given them*.
+- [[Solomon's Adversaries]] — 1 Kings 11:21–22; *Let me depart, that I may go to my own country*.
 
 ## Related themes
 

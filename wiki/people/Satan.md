@@ -22,7 +22,8 @@ any character, in heaven or on earth, including in the epilogue that settles eve
 Hebrew proper names do not take the article. *Haśśāṭān* is a title — *the adversary*, *the accuser*,
 roughly *the Prosecutor* — and the noun behind it is an ordinary word for an opponent. David is
 called a *śāṭān* by the Philistine commanders at 1 Samuel 29:4 ([[The Philistines Send David Away]]); Hadad and Rezon are *śāṭān* to
-Solomon at 1 Kings 11:14 and 11:23; Solomon says at 1 Kings 5:4 that he has no *śāṭān*; the psalmist
+Solomon at 1 Kings 11:14 and 11:23 ([[Solomon's Adversaries]]); Solomon says at 1 Kings 5:4 that he has no *śāṭān*;
+the psalmist
 asks for one to be set at his enemy's right hand at Psalm 109:6. **And at Numbers 22:22 and 32 the
 Angel of Yahweh himself stands in Balaam's road *ləśāṭān*, as an adversary** — the same word, used
 of a figure sent by God to obstruct. See [[The Angel of Yahweh]].
@@ -125,6 +126,8 @@ figure with a will of his own, a kingdom, and an end.
   doubted it. The accuser's prediction that Job's *blessing* would become a curse (1:11) ends with *"Yahweh blessed
   the latter end of Job"* (42:12).
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:1; not named — the parallel to 1 Chronicles 21:1, where Yahweh's anger moves David.
+- [[Solomon's Adversaries]] — 1 Kings 11:14, 23, 25; *śāṭān* of two human adversaries, Hadad and Rezon, raised up by
+  God; not a proper name.
 
 ## Related people
 

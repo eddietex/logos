@@ -724,6 +724,14 @@ and Solomon (2:24) say it. See [[The Death of Adonijah]] and
 [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1 Kings 2:13–25; 1:48; 12:15. 1
 Chronicles 10:14 checked at bible-api.com, 2026-12-10.
 
+### *Yahweh raised up an adversary to Solomon* — 1 Kings 11:14, 23
+
+The narrator assigns both of Solomon's opponents to God: *Yahweh raised up an adversary* (11:14); *God raised up an
+adversary* (11:23). Hadad's survival as a child of Joab's slaughter, his welcome in Egypt, and his waiting for David
+and Joab to die (11:15–21) are told as ordinary events, and the opening verb puts them under God's hand. *Wayyāqem
+YHWH* is Judges' verb for the deliverers (Judges 2:16; 3:9). See [[Solomon's Adversaries]]. Source: stored WEB Judges
+2:16; 3:9; 1 Kings 11:14–23.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -950,6 +958,7 @@ Chronicles 10:14 checked at bible-api.com, 2026-12-10.
 - [[The Birth of Obed]] — Ruth 4:13; *Yahweh enabled her to conceive*, the narrator's second act of Yahweh after the bread of 1:6.
 - [[The Generations of Perez]] — Ruth 4:18–22; the story of one family closed inside the line to David.
 - [[The Death of Adonijah]] — 1 Kings 2:15; *the kingdom is turned around … for it was his from Yahweh*.
+- [[Solomon's Adversaries]] — 1 Kings 11:14, 23; *Yahweh raised up*; *God raised up*.
 
 ## Related themes
 

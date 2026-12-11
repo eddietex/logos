@@ -30,8 +30,9 @@ and Genesis does not remark on it.
 
 **It is also common.** A **Hadad** is among Ishmael's twelve sons at 25:15; another **Hadad** is the
 eighth and last king in this list at 1 Chronicles 1:50, where the Chronicler reads *Hadad* for
-Genesis 36:39's [[Hadar]]; and **Hadad the Edomite** is the adversary God raises up against Solomon at
-1 Kings 11:14–22, a survivor of David's campaign who escapes to Egypt as a child and comes back. Later
+Genesis 36:39's [[Hadar]]; and [[Hadad the Edomite]] is the adversary God raises up against Solomon at
+1 Kings 11:14–22 ([[Solomon's Adversaries]]), a survivor of David's campaign who escapes to Egypt as a
+child and asks to go back; his return is not narrated. Later
 Aramean kings of Damascus are *Ben-Hadad*, **son of Hadad**. **The name runs through the whole region
 for a thousand years**, which is the same point the chapter's Reuels, Eliphazes, and Uzzes make.
 
@@ -54,6 +55,8 @@ for a thousand years**, which is the same point the chapter's Reuels, Eliphazes,
 - [[Jobab]] — the second, of Bozrah
 - [[Hadar]] — the last, whom the Chronicler calls Hadad
 - [[Ishmael]] — one of whose twelve sons bears the same name
+- [[Hadad the Edomite]] — a later Edomite of *the king's offspring* with the same name, who flees by way of Midian (1
+  Kings 11:14–18)
 
 ## Themes associated
 

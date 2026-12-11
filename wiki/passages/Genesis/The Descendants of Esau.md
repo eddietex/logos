@@ -363,6 +363,7 @@ brother becomes a country; the other stays a sojourner in a land he does not own
   reports broken
 - [[Twelve Sons - Nahor, Ishmael, and Jacob]] — the other registers of the passed-over lines
 - [[The Death of Abraham and the Line of Ishmael]] — the same device at one-sixth the length
+- [[Solomon's Adversaries]] (1 Kings 11:14) — *Hadad the Edomite … of the king's offspring in Edom*
 
 ## Notes
 

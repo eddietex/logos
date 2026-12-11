@@ -268,6 +268,7 @@ part with Adonijah; he gives Joab five words. Shimei, the third name in David's 
 - 1 Kings 11:39 *(not yet ingested; stored WEB)* — *I will afflict the offspring of David*
 - Jeremiah 1:1; 32:7–9; Psalm 132:1, 8; 1 Chronicles 6:60; 15:11–12; 16:39; 29:22; 2 Chronicles 1:3; 33:20; 36:21;
   2 Kings 21:18; Ezekiel 16:52; Habakkuk 1:13; Ezra 8:21; Daniel 10:12 *(not yet ingested; WEB checked)*
+- [[Solomon's Adversaries]] (1 Kings 11:21) — *Joab the captain of the army was dead*, Hadad's signal to go home
 
 ## Notes
 
