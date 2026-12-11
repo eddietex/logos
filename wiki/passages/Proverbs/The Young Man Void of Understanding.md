@@ -337,6 +337,8 @@ and his teaching (7:1–2), and the vocabulary of Sinai (*miṣwâ*, *tôrâ*, *
 - [[The Field of the Sluggard]] — Proverbs 24:30–32, the other first-person scene, and *ḥăsar-lēḇ* again.
 - [[Righteousness and Wisdom Under Question]] — Ecclesiastes 7:26 moves 7:22–23's snare into the woman's heart. See
   [[More Bitter Than Death - Ecclesiastes 7.26, Proverbs 5.4, and 22.14]].
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1–4) — *foreign women*, the plural of 7:5's *nāḵriyyâ*; *his wives
+  turned away his heart*; see [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]
 
 ## Notes
 

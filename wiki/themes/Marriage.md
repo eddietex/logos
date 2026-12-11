@@ -732,6 +732,21 @@ away*), and Micah 1:14 (*a parting gift*). Then she moves into the house built f
 [[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB Exodus 18:2; 1 Kings 3:1; 9:16, 24. WEB Micah 1:14 checked
 at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Seven hundred wives, princesses, and three hundred concubines* — 1 Kings 11:1–3
+
+Kings tells Solomon's marriages as a breach of law, with the law quoted: *of the nations concerning which Yahweh said
+to the children of Israel, "You shall not go among them, neither shall they come among you; for surely they will turn
+away your heart after their gods." Solomon joined to these in love* (11:2). The quotation is nearest to Joshua 23:12
+and Deuteronomy 7:3–4 and matches neither. *He had seven hundred wives, princesses, and three hundred concubines; and
+his wives turned away his heart* (11:3) — what the law of the king had foreseen, *that his heart not turn away*
+(Deuteronomy 17:17), though Kings' verb (*nāṭâ*) is not the law's (*sûr*). The objection the text gives is religious,
+*after their gods*, not the number alone and not foreignness as such; Pharaoh's daughter, whose people are not in the
+list, is named apart (11:1). *Dāḇaq*, *joined*, is the marriage verb of Genesis 2:24. Nehemiah makes the case a
+precedent (Nehemiah 13:26). See [[Solomon's Wives Turn His Heart]] and
+[[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]]. Source: stored WEB Genesis
+2:24; Deuteronomy 7:3–4; 17:17; Joshua 23:12; 1 Kings 11:1–3. Nehemiah 13:26 checked at bible-api.com, 2026-12-11.
+Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -995,6 +1010,8 @@ at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; the marriage alliance with Pharaoh.
 - [[Solomon's Palace]] — 1 Kings 7:8; a house for Pharaoh's daughter, *like this porch*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16, 24; Gezer a wedding gift; Pharaoh's daughter in her house.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–3; *loved many foreign women*; seven hundred wives and three
+  hundred concubines; *his wives turned away his heart*.
 
 ## Related themes
 

@@ -869,6 +869,17 @@ Kings' answer says *they abandoned Yahweh their God*, where Deuteronomy and Jere
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB Deuteronomy 28:37;
 29:24–26; 1 Kings 9:4–9. 2 Chronicles 7:18; Jeremiah 22:9 checked at bible-api.com, 2026-12-11.
 
+### *You have not kept my covenant* — 1 Kings 11:11–13
+
+*Because this is done by you, and you have not kept my covenant and my statutes … I will surely tear the kingdom from
+you* (11:11). The conditional promise of 2:4, 6:12, and 9:4–9 has reached its *if not*. But the unconditional part of
+2 Samuel 7 holds in the same speech: *my loving kindness will not depart from him, as I took it from Saul* (2 Samuel
+7:15) becomes *not … in your days, for David your father's sake* and *one tribe to your son, for David my servant's
+sake* (11:12–13). The breach is real, and so is the promise; the speech keeps both. See
+[[Solomon's Wives Turn His Heart]], [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:14–16; 1
+Kings 2:4; 6:12; 9:4–9; 11:11–13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1199,6 +1210,8 @@ Kings' answer says *they abandoned Yahweh their God*, where Deuteronomy and Jere
   the promise asked for with its *if*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:56; *There has not failed one word of all his good promise*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–9; the promise to David with its condition, and Deuteronomy's curses for its breach.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:11–13; *you have not kept my covenant*; *for David my servant's
+  sake*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

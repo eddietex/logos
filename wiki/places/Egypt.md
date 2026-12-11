@@ -965,6 +965,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   answer the passers-by will give for the ruin of land and house.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; *Pharaoh king of Egypt* takes Gezer.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:28–29; *The horses which Solomon had were brought out of Egypt*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; *the daughter of Pharaoh*, first named with the foreign women.
 
 ## Related places
 

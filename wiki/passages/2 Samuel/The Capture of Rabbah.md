@@ -232,7 +232,8 @@ it; the narrator lets the kingdom go on gaining while the house is under judgmen
 - [[Amnon and Tamar]] (2 Samuel 13:1) — *After this*
 - 2 Samuel 17:27–29 *(not yet ingested)* — *Shobi the son of Nahash of Rabbah*
 - 1 Chronicles 20:1–3 *(not yet ingested; WEB checked)* — the parallel
-- 1 Kings 11:5, 33; 2 Kings 23:13 *(not yet ingested; WEB checked)* — *Milcom the abomination of the Ammonites*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:5, 7) — *Milcom the abomination of the Ammonites*, and *Molech* two verses later; see [[Milcom]]
+- 1 Kings 11:33; 2 Kings 23:13 *(not yet ingested; WEB checked)*
 - Amos 1:13–15 *(not yet ingested; WEB checked)* — *I will kindle a fire in the wall of Rabbah … and their king will go
   into captivity*
 - Jeremiah 49:1–3 *(not yet ingested; WEB checked)* — *Cry, you daughters of Rabbah … for Malcam will go into captivity*

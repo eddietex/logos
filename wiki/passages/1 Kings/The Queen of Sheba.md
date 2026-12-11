@@ -234,7 +234,7 @@ Solomon* (Matthew 12:42; Luke 11:31). See [[Queen of Sheba (of Solomon's time)]]
 - [[Not in Riddles - Numbers 12.8 and 1 Corinthians 13.12]]
 - [[Abraham's Other Sons in Isaiah 60]]
 - [[Solomon's Gold and Horses]] (1 Kings 10:14, 22–24) — the yearly gold; the fleet of Tarshish; *to hear his wisdom*
-- 1 Kings 11:1–2 *(not yet ingested; stored WEB)*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1–2) — the foreign women, after the foreign queen
 - 2 Chronicles 2:8; 9:1–12; Psalm 72:1–2, 10, 15; Isaiah 60:6; Jeremiah 6:20; Ezekiel 27:22–23; Esther 1:7; 2:18;
   Matthew 12:42; Luke 11:31 *(not yet ingested; WEB checked)*
 

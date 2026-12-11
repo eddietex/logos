@@ -301,7 +301,7 @@ about disappears from the book without their meeting again. The two of them last
 - Ruth 1:4; 4:13–22 — Ruth the Moabitess, and the genealogy that ends in David.
 - 1 Samuel 22:3–4 — David, hunted, lodging his parents with the king of Moab; the wiki notes that
   the text gives no reason and that his great-grandmother was Moabite.
-- 1 Kings 11:5, 7, 33; 14:21 — Chemosh and Milcom on the hills outside Jerusalem, and Naamah the
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 5, 7); 1 Kings 11:33; 14:21 — Chemosh and Milcom on the hills outside Jerusalem, and Naamah the
   Ammonitess as the mother of Rehoboam.
 - Isaiah 15–16; Jeremiah 48; 49:1–6; Ezekiel 25:1–11; Amos 1:13–2:3 — the oracles against both
   nations, which are among the longest in the prophets.

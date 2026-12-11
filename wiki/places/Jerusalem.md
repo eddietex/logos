@@ -292,6 +292,17 @@ exodus, but *chose David*. Chronicles' parallel names the city: *but now I have 
 there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you have chosen* later in the prayer (8:44,
 48). See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]]. Source: stored WEB Deuteronomy 16:15; 1 Kings 8:1–2, 16, 44, 48.
 
+### *For Jerusalem's sake which I have chosen* — 1 Kings 11:7, 13
+
+The high places for Chemosh and Molech are built *on the mountain that is before Jerusalem* (11:7), facing the house
+built for Yahweh's name. And the city is one of the two reasons the kingdom is not torn whole: *I will give one tribe
+to your son, for David my servant's sake, and for Jerusalem's sake which I have chosen* (11:13). The prayer's *the
+city which you have chosen* (8:44, 48) becomes Yahweh's own first-person *which I have chosen* (*ʾăšer bāḥārtî*), here for the first time in Kings; the choice is named again at 11:32, 36 and 14:21, and at the end, in the threat *I will cast off this
+city which I have chosen, even Jerusalem* (2 Kings 23:27). See [[Solomon's Wives Turn His Heart]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 1 Kings 8:16, 44, 48; 11:7, 13,
+32, 36; 14:21. WEB 2 Kings 21:7; 23:27 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -359,6 +370,8 @@ there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you 
 - [[The Queen of Sheba]] — 1 Kings 10:2; *She came to Jerusalem with a very great caravan*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:26–27; chariots kept *with the king at Jerusalem*; *silver as common as
   stones in Jerusalem*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7, 13; *the mountain that is before Jerusalem*; *for Jerusalem's
+  sake which I have chosen*.
 
 ## Related places
 
@@ -411,3 +424,5 @@ there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you 
 - The queen of Sheba comes with her caravan to test Solomon — 1 Kings 10:1–13, [[The Queen of Sheba]]
 - Solomon makes silver as common as stones in the city, and keeps chariots there — 1 Kings 10:26–27,
   [[Solomon's Gold and Horses]]
+- High places for Chemosh and Molech built *on the mountain that is before Jerusalem*; the city named as a reason for
+  the one tribe — 1 Kings 11:7, 13, [[Solomon's Wives Turn His Heart]]

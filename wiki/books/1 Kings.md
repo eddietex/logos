@@ -419,6 +419,27 @@ wives. See [[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-
 [[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]], and
 [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]].
 
+[[Solomon's Wives Turn His Heart]] (11:1–13) is the narrator's verdict. *Now king Solomon loved many foreign women,
+together with the daughter of Pharaoh* — Moabite, Ammonite, Edomite, Sidonian, and Hittite (11:1) — *of the nations
+concerning which Yahweh said … surely they will turn away your heart after their gods*, a quotation nearest to Joshua
+23:12 and Deuteronomy 7:3–4 and matching neither; *Solomon joined to these in love*, *dāḇaq*, the verb of Genesis 2:24
+(11:2). Seven hundred wives and three hundred concubines: the third limit of the law of the king, *that his heart not
+turn away* (Deuteronomy 17:17), with Kings' verb *nāṭâ* where the law has *sûr* (11:3). *When Solomon was old … his
+heart was not perfect with Yahweh his God, as the heart of David his father was* (11:4) — his own charge of 8:61
+turned against him. He goes after Ashtoreth and Milcom, and *did that which was evil in Yahweh's sight*, the formula
+of Judges, used here for the first time in Kings (11:5–6); he builds high places for Chemosh and for *Molech the
+abomination of the children of Ammon* — Milcom everywhere else in Kings, flagged — *on the mountain that is before
+Jerusalem*, and his wives *burned incense and sacrificed*, the two verbs of 3:3 (11:7–8). Yahweh, *who had appeared to
+him twice*, is angry (11:9–10), and speaks Samuel's sentence on Saul in nearly Samuel's words: *I will surely tear the
+kingdom from you, and will give it to your servant* (11:11; 1 Samuel 15:28) — but not in his days, and not all of it,
+*for David my servant's sake, and for Jerusalem's sake which I have chosen*: *one tribe* (11:12–13; flagged against
+the eleven of twelve pieces in 11:30–32). Chronicles omits the whole chapter; Nehemiah cites it: *foreign women caused
+even him to sin* (Nehemiah 13:26). See
+[[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]],
+[[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]],
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]], and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -461,7 +482,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28
 - [x] [[The Queen of Sheba]] — 1 Kings 10:1–13
 - [x] [[Solomon's Gold and Horses]] — 1 Kings 10:14–29
-- [ ] Solomon's Wives Turn His Heart — 1 Kings 11:1–13
+- [x] [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–13
 - [ ] Solomon's Adversaries — 1 Kings 11:14–25
 - [ ] Ahijah's Torn Garment — 1 Kings 11:26–40
 - [ ] The Death of Solomon — 1 Kings 11:41–43
@@ -644,6 +665,15 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   the presence of Solomon* (10:23–24)
 - [[Law and Obedience]] and [[War]] — chariots, horsemen, and *horses … brought out of Egypt*, against Deuteronomy
   17:16 (10:26–29)
+- [[Marriage]] and [[Love]] — *Solomon loved many foreign women*; *joined to these in love*; seven hundred wives and
+  three hundred concubines (11:1–3)
+- [[Idolatry]] and [[Integrity]] — *after other gods*; *his heart was not perfect with Yahweh*; Ashtoreth, Milcom,
+  Chemosh, Molech (11:4–8)
+- [[Law and Obedience]] and [[Covenant]] — *he didn't keep that which Yahweh commanded*; *you have not kept my
+  covenant* (11:10–11)
+- [[Judgment]] and [[Kingship and Empire]] — *I will surely tear the kingdom from you*; not in his days; one tribe
+  (11:11–13)
+- [[Call and Election]] — *for Jerusalem's sake which I have chosen* (11:13)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -750,6 +780,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Hiram (king of Tyre)]] — *Hiram's fleet*, with which the fleet of Tarshish sails (10:22)
 - [[God]] — *his wisdom, which God had put in his heart* (10:24)
 - [[The Hittites]] — *all the kings of the Hittites*, buyers of the chariots and horses (10:29)
+- [[Solomon]] — loves many foreign women; his heart turned *when Solomon was old*; builds high places; sentenced
+  (11:1–13)
+- [[Pharaoh's Daughter (of Solomon's time)]] — named first with the foreign women (11:1)
+- [[The Sidonians]] and [[The Hittites]] — among the peoples of the wives (11:1)
+- [[Ashtoreth (deity)]], [[Milcom]], [[Chemosh]], and [[Molech]] — the gods Solomon went after and built for (11:5–7)
+- [[God]] — *angry with Solomon*; *I will surely tear the kingdom from you* (11:9–13)
+- [[David]] — the measure, and the reason for the delay and the one tribe (11:4, 6, 12–13)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -808,3 +845,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Tarshish (place)]] — *a fleet of Tarshish*, once every three years (10:22)
 - [[Jerusalem]] — *silver as common as stones in Jerusalem* (10:26–27)
 - [[Egypt]] and [[Aram (place)]] — horses *brought out of Egypt*, exported to *the kings of Syria* (10:28–29)
+- [[Moab (place)]], [[Ammon]], and [[Edom]] — the nations of three of the peoples of the wives (11:1, 5, 7)
+- [[The Mount of Olives]] — *the mountain that is before Jerusalem*, by the usual identification (11:7)
+- [[Jerusalem]] — *for Jerusalem's sake which I have chosen* (11:13)

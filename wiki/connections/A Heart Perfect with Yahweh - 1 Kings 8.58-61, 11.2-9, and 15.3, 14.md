@@ -13,7 +13,7 @@ tags: [connection]
   therefore be perfect with Yahweh our God*
 - [[Yahweh Appears to Solomon Again]] — **1 Kings 9:4** — *if you will walk before me, as David your father walked, in
   integrity of heart*
-- **1 Kings 11:2–4, 9** *(not yet ingested; stored WEB)* — *surely they will turn away your heart*; *his wives turned
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:2–4, 9** — *surely they will turn away your heart*; *his wives turned
   away his heart*; *his heart was not perfect with Yahweh his God, as the heart of David his father was*; *his heart
   was turned away from Yahweh*
 - **1 Kings 15:3, 14** *(not yet ingested; stored WEB)* — Abijam's heart *not perfect*; *the heart of Asa was perfect
@@ -91,3 +91,12 @@ and 101:2 — Abimelech's plea, Yahweh's word to Solomon, and two psalms of Davi
 apart here as above: the blessing's *šālēm* heart is asked of the people (8:61), the answer's *tōm* heart of Solomon
 (9:4), and 11:4 judges him by the first. Source: stored WEB Genesis 20:5–6; 1 Kings 8:61; 9:4; 11:4. Psalm 78:72;
 101:2 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 11:1–13 now ingested
+
+In [[Solomon's Wives Turn His Heart]] the four *nāṭâ* verses come in a row, and one detail sharpens the table above:
+the law Kings quotes in 11:2 (*surely they will turn away your heart after their gods*) and the law of the king it
+fulfils (*that his heart not turn away*, Deuteronomy 17:17) do not use *nāṭâ*. Deuteronomy's verb is *sûr* (17:17; and
+7:4, *he will turn away your son*). *Nāṭâ* is Kings' own, and it is the verb of Solomon's prayer, *that he may incline
+our hearts to him* (8:58), so the verdict is written in his words and not in the law's. Source: stored WEB Deuteronomy
+7:4; 17:17; 1 Kings 8:58; 11:2–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

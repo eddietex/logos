@@ -66,3 +66,11 @@ eyes count: David sees from the roof (11:2), tells Joab what not to see as evil 
 Sources: stored WEB Genesis 21:11–12; 38:10; 48:17; 1 Samuel 8:6; 18:8; 2 Samuel 11:25, 27; 12:1. Hebrew from the
 Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`, `Deut`, `Judg`, `1Sam`, and `2Sam`,
 checked 2026-12-09; the claim that the negated form occurs twice covers those files only.
+
+### 1 Kings 11:6 now ingested
+
+In [[Solomon's Wives Turn His Heart]] the narrator first uses the formula of Judges for a king in Kings: *Solomon did
+that which was evil in Yahweh's sight* (*wayyaʿaś … hāraʿ bəʿênê YHWH*, 11:6). Before Kings it is said of a king only
+in Samuel's charge to Saul (1 Samuel 15:19) and Nathan's to David (2 Samuel 12:9), the second answering *the thing that David had done displeased Yahweh* (2 Samuel 11:27; *wayyēraʿ … bəʿênê YHWH*, *was evil in Yahweh's eyes*). From 14:22 on it becomes the verdict on king after
+king. Source: stored WEB Judges 2:11; 1 Samuel 15:19; 2 Samuel 11:27; 12:9; 1 Kings 11:6; 14:22. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.

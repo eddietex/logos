@@ -1099,6 +1099,16 @@ at Gibeon's high place (3:4) give way to a regular offering at the altar he buil
 only here and at Proverbs 7:14. See [[Solomon's Cities, Forced Labor, and Fleet]] and [[Three Times a Year - Exodus 23, Exodus 34, and Deuteronomy 16]].
 Source: stored WEB 1 Kings 3:4; 9:25; Proverbs 7:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Who burned incense and sacrificed to their gods* — 1 Kings 11:8
+
+*So he did for all his foreign wives, who burned incense and sacrificed to their gods* (*maqṭîrôṯ ûməzabbəḥôṯ*, 11:8).
+The two participles are those of 3:3, where *Solomon loved Yahweh … except that he sacrificed and burned incense in
+the high places* (*məzabbēaḥ ûmaqṭîr*), in the other order. At Gibeon the offerer was Solomon and the high place was
+excused *because there was not yet a house built for Yahweh's name* (3:2); here the offerers are his wives, the house
+is built, and the high places are for their gods. See [[Solomon's Wives Turn His Heart]] and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 3:2–3; 11:7–8.
+Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1396,6 +1406,8 @@ Source: stored WEB 1 Kings 3:4; 9:25; Proverbs 7:14. Hebrew WLC (OpenScriptures 
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:62–64; 22,000 cattle and 120,000 sheep; the bronze altar *too little to
   receive* the offerings.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:25; burnt and peace offerings three times a year; incense.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:8; the wives *burned incense and sacrificed to their gods*, the two
+  verbs of 3:3.
 
 ## Related themes
 

@@ -358,7 +358,19 @@ Moab*, with no *sons* (WLC); the WEB supplies it here and at 1 Chronicles 11:22.
 word for a kind of warrior is not decided. The feat is undated; David's war with Moab is told at 8:2. See
 [[David's Mighty Men]]. Source: stored WEB 2 Samuel 8:2; 23:20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Moabite wives and *Chemosh the abomination of Moab* — 1 Kings 11:1, 7
+
+Moabite women are first among the five peoples of Solomon's foreign wives (*môʾăḇiyyôṯ*, 11:1) — the people barred
+from Yahweh's assembly *even to the tenth generation* (Deuteronomy 23:3), and the people of Ruth, the Moabite
+great-grandmother of David (Ruth 4:17–22). For them, or for their god, Solomon *built a high place for Chemosh the
+abomination of Moab, on the mountain that is before Jerusalem* (11:7), which stood until Josiah defiled it (2 Kings
+23:13, WEB checked). Nehemiah names *women … of Moab* among the marriages he condemns, with Solomon as the precedent
+(Nehemiah 13:23, 26). See [[Solomon's Wives Turn His Heart]], [[Chemosh]], and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB Deuteronomy 23:3; Ruth
+4:17–22; 1 Kings 11:1, 7. WEB 2 Kings 23:13; Nehemiah 13:23–26 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 7; Moabite wives; *Chemosh the abomination of Moab*.
 - [[David's Mighty Men]] — 2 Samuel 23:20; *the two sons of Ariel of Moab* (WEB; no *sons* in the Hebrew).
 - [[David's Victories and Officials]] — 2 Samuel 8:2, 12; struck, measured with the line, servants bringing tribute.
 - [[The Cave of Adullam]] — 1 Samuel 22:3–4; David lodges his father and mother with the king of Moab.
@@ -462,3 +474,5 @@ word for a kind of warrior is not decided. The feat is undated; David's war with
 - Its *"mighty men"* sung as trembling at the news of the sea — Exodus 15:15
 - [[Ruth Clings to Naomi]] — Naomi hears of bread in Judah and leaves with her daughters-in-law; Orpah turns back, Ruth stays with Naomi (Ruth 1:6–18).
 - [[Naomi Returns to Bethlehem]] — the country Naomi and *Ruth the Moabitess* have left behind (Ruth 1:22).
+- Moabite women among Solomon's wives; a high place for Chemosh *on the mountain that is before Jerusalem* — 1 Kings
+  11:1, 7, [[Solomon's Wives Turn His Heart]]

@@ -915,6 +915,17 @@ and Israel's king trades with the nations; the next chapter brings their women a
 [[Solomon's Gold and Horses]] and [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source:
 stored WEB 1 Kings 10:15, 22–29; 11:1–8. WEB Psalm 72:10 checked at bible-api.com, 2026-12-11.
 
+### The foreigner and the foreign wives — 1 Kings 11:1–2
+
+*Nāḵrî*, *foreign*, stands in 1 Kings in four verses: twice for *the foreigner … who comes out of a far country for
+your name's sake* in Solomon's prayer (8:41, 43), and twice for the *foreign women* who turn his heart (11:1, 8). The
+temple was to receive the nations' worship of Yahweh; the king receives the nations' gods. The five peoples are named
+— Moab, Ammon, Edom, Sidon, and the Hittites (11:1) — and the law given is about the nations and their gods: *surely
+they will turn away your heart after their gods* (11:2). The queen of Sheba, a foreigner who blessed Yahweh (10:9),
+stands just before. See [[Solomon's Wives Turn His Heart]] and
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]]. Source: stored WEB 1 Kings
+8:41–43; 10:9; 11:1–8. Hebrew WLC, all 39 files, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1295,6 +1306,8 @@ stored WEB 1 Kings 10:15, 22–29; 11:1–8. WEB Psalm 72:10 checked at bible-ap
 - [[The Queen of Sheba]] — 1 Kings 10:1–13; a foreign queen hears, comes, and blesses Yahweh.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; *all the earth* seeks Solomon; tribute; the kings of the Hittites
   and of Syria.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–2, 8; the five peoples; *nāḵrî*, the prayer's *foreigner*, now the
+  foreign wives.
 
 ## Related themes
 

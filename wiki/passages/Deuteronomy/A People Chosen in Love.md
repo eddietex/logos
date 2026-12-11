@@ -98,6 +98,8 @@ Complete unit, copied from the stored WEB:
 - [[The Nations Left to Test Israel]] — Judges 3:5–6; daughters taken and given, and their gods served, with the verbs of 7:3–4.
 - [[Solomon's Prayer of Dedication]] (1 Kings 8:23) — *who keeps covenant and loving kindness with your servants, who
   walk before you with all their heart*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:2) — *surely they will turn away your heart after their gods*, the
+  reason of 7:4 in Kings' words
 
 ## Notes
 

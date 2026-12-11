@@ -16,6 +16,8 @@ tags: [connection]
 - 1 Samuel 2:19 — Hannah's *little robe* for Samuel (stored WEB).
 - [[David Hears of Saul's Death]] — 2 Samuel 1:2, 11 — the messenger's *clothes torn*; David *tore* his clothes
   (stored WEB).
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:11–13 — *I will surely tear the kingdom from you, and will give it
+  to your servant*; *I will not tear away all the kingdom* (stored WEB)
 
 ## Analysis
 
@@ -108,3 +110,14 @@ for Saul. The narrator does not draw the line; the verb does. See [[David Hears 
 checked). Nothing is torn, and no prophet speaks; the man saying it is cursing. The wiki records the echo and that
 Absalom does not keep the kingdom. See [[Ziba and Shimei]] and [[Shimei (son of Gera)]]. Source: stored WEB 1 Samuel
 15:28; 2 Samuel 16:8. Hebrew WLC, 2026-12-09.
+
+### 1 Kings 11:11–13 now ingested
+
+The word comes before the garment. In [[Solomon's Wives Turn His Heart]] Yahweh says to Solomon what Samuel said to
+Saul, without a robe: *I will surely tear the kingdom from you, and will give it to your servant* (11:11; *qārōaʿ
+ʾeqraʿ ʾeṯ-hammamlāḵâ mēʿāleyḵā ûnəṯattîhā ləʿaḇdeḵā*), against *Yahweh has torn the kingdom of Israel from you today,
+and has given it to a neighbor of yours* (1 Samuel 15:28; *qāraʿ … mēʿāleyḵā … ûnəṯānāh lərēʿăḵā*). In the WLC *qāraʿ*
+with *the kingdom* stands only at 1 Samuel 15:28; 28:17; 1 Kings 11:11, 13, 31; and 14:8. Saul's was torn whole and
+given to *a neighbor*; Solomon's is torn except one tribe and given to *your servant*. Ahijah's twelve pieces
+(11:30–31) will act out the second sentence as Saul's grip on Samuel's robe acted out the first. Source: stored WEB 1
+Samuel 15:28; 28:17; 1 Kings 11:11–13, 30–31; 14:8. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

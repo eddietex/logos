@@ -139,7 +139,7 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
 - 1 Samuel 8:4–22 *(not yet ingested)* — Israel asks for a king *"like all the nations"*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; Solomon's gold, silver *as common as stones*, and horses *brought out
   of Egypt*. See [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]].
-- 1 Kings 11:1–4 *(not yet ingested)* — many wives who turned his heart. WEB checked; quoted in the notes.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–4; many wives who turned his heart. See [[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]].
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:1–8; the next pericope. The priests the Levites, keepers of the
   law the king copies, and their due.
 - [[A Prophet Like Moses]] — Deuteronomy 18:9–22; the prophet, the last office in the list, also raised *"of your brothers"*.
@@ -221,6 +221,8 @@ other gods"* (11:4). All WEB, checked at bible-api.com (`translation=web`), 2026
 not stored. Whether 1 Kings was written with Deuteronomy 17 in view, or Deuteronomy 17 with
 Solomon in view, is debated. The match itself is in the English, and no claim is made here that
 the Hebrew verb for *turned away* in 1 Kings 11 is the *sûr* of 17:17; that was not checked.
+
+**Checked, 2026-12-11.** It is not. 1 Kings 11:2, 3, 4, and 9 all use *nāṭâ*, *turn aside* or *incline* (*yaṭṭû*, *wayyaṭṭû*, *hiṭṭû*, *nāṭâ*), the verb of Solomon's own prayer, *that he may incline our hearts to him* (1 Kings 8:58); 17:17 has *yāsûr*, from *sûr*. Nor is *multiply* (*yarbeh*) used of the wives in Kings: 11:3 says only *he had* (*wayhî lô*). The match between this law and 1 Kings 11 is of sense, not of words, and Kings does not cite it; the law Kings quotes is the one against marrying the nations (11:2). 1 Kings is now stored, and the unit is ingested as [[Solomon's Wives Turn His Heart]]. Source: stored WEB 1 Kings 8:58; 11:1–4; Deuteronomy 17:17. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 **What he does not do.** The king has no judicial role here, and no military or priestly one. The
 people of 1 Samuel 8:20 want a king who will *"judge us, and go out before us, and fight our

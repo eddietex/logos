@@ -63,3 +63,14 @@ bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphh
 command, *You shall love Yahweh your God* (6:5; 11:1). The child Yahweh loved (2 Samuel 12:24) keeps the Shema; the same
 verse limits it, *except that he sacrificed and burned incense in the high places*. See [[Solomon Asks for Wisdom]].
 Source: stored WEB Deuteronomy 6:5; 1 Kings 3:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+### 1 Kings 11:1–2 now ingested; Nehemiah 13:26 checked in Hebrew
+
+In [[Solomon's Wives Turn His Heart]] the love of 3:3 changes object: *Now king Solomon loved many foreign women*
+(*ʾāhaḇ*, 11:1), *Solomon joined to these in love* (*ləʾahăḇâ*, 11:2). The Hebrew of Nehemiah 13:26, recalled above
+and not checked, is now checked: *wəʾāhûḇ lēʾlōhāyw hāyâ*, *and he was beloved of his God* — the passive participle of
+*ʾāhaḇ*, not *yāḏîḏ*. Nehemiah's verdict, *gam-ʾôṯô heḥĕṭîʾû hannāšîm hannāḵriyyôṯ*, uses Kings' noun phrase for
+*foreign women* (11:1, 8). See
+[[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]]. Source: stored WEB 1 Kings
+3:3; 11:1–2. Nehemiah 13:26 WEB checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), file `Neh`,
+2026-12-11.

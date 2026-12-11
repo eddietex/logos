@@ -28,7 +28,7 @@ tags: [connection]
   parents with the king of Moab; the Ammonite war
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken and the crown of *malkām* set on David's
   head
-- 1 Kings 11:5, 7, 33; 14:21, 31; 2 Kings 23:13 — Chemosh and Milcom on the hill east of Jerusalem,
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 5, 7); 1 Kings 11:33; 14:21, 31; 2 Kings 23:13 — Chemosh and Milcom on the hill east of Jerusalem,
   and Naamah the Ammonitess, mother of Rehoboam
 - Isaiah 15–16; Jeremiah 48; 49:1–6; Ezekiel 25:1–11; Amos 1:13–2:3 — the oracles
 - Zephaniah 2:8–11 — *"Moab will be as Sodom, and the children of Ammon as Gomorrah"*
@@ -215,3 +215,12 @@ marriage (Ruth 3:9–13; 4:13). Ruth 3 does not call her *the Moabitess* and nev
 comparison is a reading, set out with its limits in
 [[At Night with a Man Who Had Drunk - Genesis 19.30-38 and Ruth 3]]. Source: stored WEB Genesis 19:33;
 Ruth 3:7–14; 4:13; Hebrew WLC, 2026-11-17.
+
+### 1 Kings 11:1–13 now ingested
+
+In [[Solomon's Wives Turn His Heart]] the two nations stand first and second among the peoples of Solomon's wives —
+*women of the Moabites, Ammonites* (11:1) — and their gods are given high places side by side *on the mountain that is
+before Jerusalem*: *Chemosh the abomination of Moab … and … Molech the abomination of the children of Ammon* (11:7),
+with *Milcom* for Ammon's god two verses before (11:5; flagged on [[Molech]] and [[Milcom]]). The two peoples
+Deuteronomy barred from the assembly *forever* (23:3) are the first two named in the king's household. Source: stored
+WEB Deuteronomy 23:3; 1 Kings 11:1–7.

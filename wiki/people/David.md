@@ -1464,6 +1464,18 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
 [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source: stored WEB 2 Samuel 6:17;
 7:1–17; 1 Kings 5:3; 8:1, 15–21.
 
+### *As the heart of David his father was* — 1 Kings 11:4–13
+
+Dead, David is twice the measure Solomon falls short of — *his heart was not perfect with Yahweh his God, as the heart
+of David his father was* (11:4); *didn't go fully after Yahweh, as David his father did* (11:6) — and twice the reason
+the sentence is limited: *I will not do it in your days, for David your father's sake*; *I will give one tribe to your
+son, for David my servant's sake* (11:12–13). Kings will qualify the measure itself: David *didn't turn away from
+anything that he commanded him all the days of his life, except only in the matter of Uriah the Hittite* (15:5, not
+yet ingested). The kingdom torn from Saul was given *to your neighbor, even to David* (1 Samuel 28:17); the kingdom
+torn from David's son is kept in part *for David's sake*. See [[Solomon's Wives Turn His Heart]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 1 Samuel 28:17; 1 Kings 11:4–13;
+15:5.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1663,6 +1675,8 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
 - Dead; the measure set before Solomon at the second appearance, *if you will walk before me, as David your father
   walked, in integrity of heart*; the promise *as I promised to David your father* — 1 Kings 9:4–5,
   [[Yahweh Appears to Solomon Again]].
+- Dead; the measure of Solomon's heart, *as the heart of David his father was*, and the reason his kingdom is torn
+  late and not whole, *for David my servant's sake* — 1 Kings 11:4–13, [[Solomon's Wives Turn His Heart]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1836,6 +1850,9 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
   [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]).
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–5; dead; *as David your father walked, in integrity of heart, and
   in uprightness*; *as I promised to David your father*. Compare Psalm 78:72, *according to the integrity of his heart*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4, 6, 12–13; dead; *as the heart of David his father was*; *for
+  David my servant's sake*.
+- [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

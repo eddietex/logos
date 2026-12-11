@@ -48,11 +48,24 @@ the head *in the house of Dagon* (WEB checked; not yet ingested). See [[The Deat
 Source: stored WEB 1 Samuel 7:3–4; 31:10. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`), 2026-11-30.
 Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### *Ashtoreth the goddess of the Sidonians* — 1 Kings 11:5
+
+*For Solomon went after Ashtoreth the goddess of the Sidonians* (11:5). The singular *ʿaštōreṯ* — recalled on this
+page as the Kings form and not checked — is now stored and checked: in the WLC it stands only at 1 Kings 11:5, 33 and
+2 Kings 23:13, always *of the Sidonians*. *The goddess* is *ʾĕlōhê*, *the god of*; Hebrew has no separate word, and
+the WEB supplies the gender. The vowels are commonly explained as those of *bōšeṯ*, *shame* (reported, not checked).
+Kings does not say a high place was built for her in 11:7, but Josiah defiles one *which Solomon the king of Israel
+had built for Ashtoreth the abomination of the Sidonians* (2 Kings 23:13, WEB checked). See
+[[Solomon's Wives Turn His Heart]], [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:5, 7, 33. WEB 2
+Kings 23:13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - **Judges 2:13** — Israel serves *Baal and the Ashtaroth*.
 - **1 Samuel 7:3–4** — put away at Samuel's word, with the Baals.
 - **1 Samuel 31:10** — Saul's armor put *in the house of the Ashtaroth* by the Philistines.
+- **1 Kings 11:5** — Solomon *went after Ashtoreth the goddess of the Sidonians*.
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -60,11 +73,15 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:3–4; put away with *the foreign gods* and *the Baals*.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10; *the Baals and the Ashtaroth* in Israel's remembered confession.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10; Saul's armor put in her house.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:5; *Ashtoreth the goddess of the Sidonians*, the first singular.
 
 ## Related people
 - [[Baal (deity)]] — named with her.
 - [[God]] — the God Israel abandons.
 - [[Asherah]] — *the Asheroth* of Judges 3:7, whose plural ending matches *the Ashtaroth*.
+- [[Milcom]] — named with her in 1 Kings 11:5
+- [[The Sidonians]] — *the goddess of the Sidonians*
+- [[Solomon]] — who went after her
 
 ## Themes associated
 - [[Idolatry]]

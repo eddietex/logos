@@ -804,6 +804,16 @@ Solomon's own: *Solomon joined to these in love* (11:2), the foreign women. In t
 verse in Kings only at 10:9 and 11:2. See [[The Queen of Sheba]]. Source: stored WEB Deuteronomy 7:8; 1 Kings 10:9;
 11:2. Hebrew WLC (OpenScriptures morphhb), lemma *ʾahăḇâ* (160), 2026-12-11.
 
+### *Solomon loved many foreign women* — 1 Kings 11:1–2
+
+*ʾĀhaḇ* has had three objects in Solomon's story: Yahweh loved him (2 Samuel 12:24); *Solomon loved Yahweh* (1 Kings
+3:3); and now *king Solomon loved many foreign women* (11:1), *Solomon joined to these in love* (*ləʾahăḇâ*, 11:2). In
+chapter 3 the love for Yahweh had one exception, the high places; in chapter 11 the love for the women brings the high
+places with it, and the two verbs of 3:3 return in reverse order (11:8). In the WLC *dāḇaq* and *ʾahăḇâ* share a verse
+only at 11:2. The text does not say he stopped loving Yahweh; it says his heart was not *whole* with him (11:4). See
+[[Solomon's Wives Turn His Heart]] and [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
+Source: stored WEB 2 Samuel 12:24; 1 Kings 3:3; 11:1–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David Mourns for Absalom]] — 2 Samuel 19:6; *you love those who hate you, and hate those who love you*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:17; *Is this your kindness to your friend?*
@@ -991,6 +1001,7 @@ verse in Kings only at 10:9 and 11:2. See [[The Queen of Sheba]]. Source: stored
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6; *Solomon loved Yahweh*; *great loving kindness*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1; *Hiram had always loved David*.
 - [[The Queen of Sheba]] — 1 Kings 10:9; *Because Yahweh loved Israel forever, therefore he made you king*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–2; *Solomon loved many foreign women*; *joined to these in love*.
 
 ## Related themes
 

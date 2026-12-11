@@ -31,7 +31,7 @@ tags: [connection]
 - **Genesis 46:10** — Simeon has a son by a Canaanite woman: the rule broken three times inside the same
   book *(not yet ingested)*
 - **Exodus 34:15–16; Deuteronomy 7:1–4** — the prohibition made law, with a reason attached
-- **Judges 3:5–6; 1 Kings 11:1–8** — the reason demonstrated
+- **Judges 3:5–6**; [[Solomon's Wives Turn His Heart]] — **1 Kings 11:1–8** — the reason demonstrated
 - **Ezra 9–10; Nehemiah 13:23–27** — the prohibition enforced after the exile, at its harshest
 - **Ruth 1:16–17; 4:13–22** — a Moabite woman married into the line of David, and the book's answer
 - **Matthew 1:3, 5** — Tamar, Rahab, and Ruth in the genealogy of Jesus
@@ -224,3 +224,13 @@ and his mother didn't know that it was of Yahweh; for he sought an occasion agai
 family. Judges 14:4 says it of a marriage outside, and for the purpose of a war. The rule is not
 revoked; the marriage lasts a week (14:20). See [[Samson's Riddle]]. Sources: stored WEB Genesis 24:3, 50; 28:1; 34:14;
 Deuteronomy 7:1–3; Judges 14:1–20.
+
+### 1 Kings 11:1–8 now ingested
+
+[[Solomon's Wives Turn His Heart]] quotes the prohibition before it narrates the breach: *of the nations concerning
+which Yahweh said to the children of Israel, "You shall not go among them, neither shall they come among you; for
+surely they will turn away your heart after their gods"* (11:2). The words are Kings' own summary — nearest to Joshua
+23:12 for the first half and Deuteronomy 7:4 and Exodus 34:16 for the second — and the reason given is the one this
+thread has carried from Genesis 24: the gods, not the women. Of Solomon's five peoples, only the Hittites are among
+the peoples of Deuteronomy 7:1; Moab, Ammon, Edom, and Sidon are not, and Kings applies the law to *the nations*
+generally. Source: stored WEB Exodus 34:16; Deuteronomy 7:1–4; Joshua 23:12; 1 Kings 11:1–8.

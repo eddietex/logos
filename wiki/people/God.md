@@ -3905,6 +3905,20 @@ justice comes from Yahweh* (Proverbs 29:26). The text does not draw the contrast
 Source: stored WEB 2 Samuel 21:1; 1 Kings 10:23–24; Proverbs 29:26. WEB Psalm 27:8 checked at bible-api.com,
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+**Angry, and keeping David's part (1 Kings 11:1–13).** He is quoted first, as the giver of the law Solomon broke: *of
+the nations concerning which Yahweh said to the children of Israel, "You shall not go among them … for surely they
+will turn away your heart after their gods"* (11:2) — a summary in Kings' own words, nearest to Joshua 23:12 and
+Deuteronomy 7:3–4. Then *Yahweh was angry with Solomon* (*wayyiṯʾannap̄*, Deuteronomy's word for his anger with Moses,
+Aaron, and Israel), *because his heart was turned away from Yahweh, the God of Israel, who had appeared to him twice*
+(11:9). The appearances are counted against the man who received them. He speaks the sentence without a named
+mediator: *I will surely tear the kingdom from you, and will give it to your servant* — the words of Samuel to Saul (1
+Samuel 15:28) — and then limits it twice, *not … in your days* and *not … all the kingdom*, *for David my servant's
+sake, and for Jerusalem's sake which I have chosen* (11:11–13). The promise of 2 Samuel 7, *my loving kindness will
+not depart from him, as I took it from Saul* (7:15), holds while the sentence stands. See
+[[Solomon's Wives Turn His Heart]] and [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source:
+stored WEB Deuteronomy 1:37; 7:3–4; 9:8, 20; Joshua 23:12; 1 Samuel 15:28; 2 Samuel 7:15; 1 Kings 3:5; 9:2; 11:1–13.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -4342,6 +4356,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   king* — 1 Kings 10:9, [[The Queen of Sheba]].
 - Named as the giver of Solomon's wisdom, *which God had put in his heart* — 1 Kings 10:24,
   [[Solomon's Gold and Horses]].
+- Angry with Solomon, *who had appeared to him twice*; tears the kingdom from him, not in his days and not all of it,
+  *for David my servant's sake* — 1 Kings 11:9–13, [[Solomon's Wives Turn His Heart]].
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
@@ -5233,6 +5249,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   and my heart shall be there perpetually*; *I will cast this house … out of my sight*.
 - [[The Queen of Sheba]] — 1 Kings 10:1–13; named in the report, the house, and the queen's blessing; does not act.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:24; *his wisdom, which God had put in his heart*; does not act.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:2, 9–13; quoted as forbidding the marriages; *angry with Solomon*;
+  *I will surely tear the kingdom from you … for David my servant's sake*.
 
 ## Related people
 

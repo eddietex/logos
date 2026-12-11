@@ -735,6 +735,20 @@ Yahweh *had commanded him concerning this thing, that he should not go after oth
 [[Yahweh Appears to Solomon Again]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored WEB Deuteronomy 29:26;
 Joshua 23:16; 1 Kings 9:6–9; 11:9–10. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *After other gods* — 1 Kings 11:4–10
+
+The sin Yahweh named at the second appearance (9:6) is the one narrated: *his wives turned away his heart after other
+gods* (11:4). Four are named. Solomon *went after* Ashtoreth *the goddess of the Sidonians* and Milcom *the
+abomination of the Ammonites* (11:5), and built high places *on the mountain that is before Jerusalem* for Chemosh
+*the abomination of Moab* and Molech *the abomination of the children of Ammon* (11:7) — Molech where Kings elsewhere
+has Milcom (flagged). *So he did for all his foreign wives, who burned incense and sacrificed to their gods* (11:8).
+*Abomination* is *šiqqûṣ*, the detested thing. The judgment is in Deuteronomy's terms: *that he should not go after
+other gods* (11:10; Deuteronomy 6:14). The text does not say Solomon gave up Yahweh's worship; it says he did not *go
+fully after* him (11:6). Josiah will defile the same high places by Solomon's name (2 Kings 23:13). See
+[[Solomon's Wives Turn His Heart]], [[Milcom]], [[Molech]], [[Chemosh]], [[Ashtoreth (deity)]], and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB Deuteronomy 6:14; 1 Kings
+9:6; 11:4–10. WEB 2 Kings 23:13 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -896,6 +910,8 @@ Joshua 23:16; 1 Kings 9:6–9; 11:9–10. Hebrew WLC (OpenScriptures morphhb), 2
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10, 21; the Baals and the Ashtaroth; *tōhû*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:9–10; the news sent to *the house of their idols*; the armor in *the house of the Ashtaroth*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:6–9; *go and serve other gods*; *laid hold of other gods*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4–10; *after other gods*; Ashtoreth, Milcom, Chemosh, and Molech;
+  high places before Jerusalem.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

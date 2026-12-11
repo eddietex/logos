@@ -283,7 +283,8 @@ assembly, or the Day of Atonement. Yahweh does not speak; he speaks at 9:3, in [
 - [[Rejoice Before Yahweh - The Feast Meals of Deuteronomy]]
 - [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:3) — *I have heard your prayer*
-- 1 Kings 11:2–9; 12:16, 32–33; 15:3, 14; 18:39 *(not yet ingested; stored WEB)*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:2–9) — *his heart was not perfect with Yahweh his God*
+- 1 Kings 12:16, 32–33; 15:3, 14; 18:39 *(not yet ingested; stored WEB)*
 - 2 Kings 10:10; 14:25; 20:3; 1 Chronicles 22:9; 28:9; 29:19; 2 Chronicles 4:1; 6:41; 7:1–10; 10:16; Ezra 3:4;
   Nehemiah 8:13–18; Esther 5:9; Psalm 27:9; 94:14; 119:36; 132:8, 14; Amos 6:14; Zechariah 14:16; John 7:2, 37 *(not
   yet ingested; WEB checked)*

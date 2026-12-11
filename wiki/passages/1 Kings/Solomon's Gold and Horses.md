@@ -255,7 +255,8 @@ clothing: *even Solomon in all his glory was not dressed like one of these* (Mat
 - [[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 - [[Victory Is with Yahweh - Proverbs 21.31, Exodus 15, and Psalm 20.7]]
-- 1 Kings 11:1–3; 14:25–27; 22:39, 48 *(not yet ingested; stored WEB)*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1–3) — the third limit of the law of the king
+- 1 Kings 14:25–27; 22:39, 48 *(not yet ingested; stored WEB)*
 - 2 Chronicles 1:14–17; 9:13–28; 20:36; 1 Chronicles 27:28; Ezra 2:13; Nehemiah 5:14; 7:18; Psalm 27:8; 45:8; 72:10;
   Isaiah 9:10; 31:1, 3; Jeremiah 25:24; Ezekiel 17:15; Amos 3:15; 4:10; 6:4; 7:14; Matthew 6:29; Luke 12:27; Revelation
   13:18 *(not yet ingested; WEB checked)*

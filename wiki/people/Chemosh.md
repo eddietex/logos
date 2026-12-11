@@ -35,6 +35,19 @@ not an independent assertion that Chemosh acts alongside Yahweh.
 
 Source: stored WEB Numbers 21:21–35.
 
+### *Chemosh the abomination of Moab* — 1 Kings 11:7
+
+*Then Solomon built a high place for Chemosh the abomination of Moab, on the mountain that is before Jerusalem*
+(11:7). This settles what the Judges section above recalled and did not verify: 1 Kings 11 names Ammon's god as Milcom
+(11:5) and as Molech (11:7), and Chemosh as Moab's. Jephthah's *Chemosh your god*, said to Ammon's king (Judges
+11:24), is still unexplained by the text. In the WLC *kəmôš* stands at Numbers 21:29; Judges 11:24; 1 Kings 11:7, 33;
+2 Kings 23:13; and Jeremiah 48:7, 13, 46 — where *Chemosh will go out into captivity, his priests and his princes
+together* (48:7), as Malcam does in 49:3. Josiah defiles the high place *which Solomon … had built … for Chemosh the
+abomination of Moab* (2 Kings 23:13). See [[Solomon's Wives Turn His Heart]] and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB Numbers 21:29; Judges
+11:24; 1 Kings 11:5, 7, 33. WEB 2 Kings 23:13; Jeremiah 48:7, 13 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - Judges 11:24 — named by Jephthah to the king of Ammon as *your god*.
@@ -42,16 +55,21 @@ Source: stored WEB Numbers 21:21–35.
 - The deity whose people Moab is called in the quoted Heshbon poem (29). The poem portrays him as
 giving sons into flight and daughters into captivity to Sihon. This is speech within the cited poem,
 not an independent assertion that Chemosh acts alongside Yahweh.
+- 1 Kings 11:7 — *the abomination of Moab*; a high place built for him by Solomon *on the mountain that is before
+  Jerusalem*.
 
 ## Appears in
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:24; *Chemosh your god*, said to Ammon's king.
 - [[Sihon and Og]] — Numbers 21:21–35
 - [[Ruth Clings to Naomi]] — Ruth 1:15; unnamed, *her god*, to whom Orpah goes back.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7; *Chemosh the abomination of Moab*.
 
 ## Related people
 - [[Jephthah]] and [[King of Ammon (of Jephthah's time)]] — *Chemosh your god* (Judges 11:24).
 - [[Moses]] — Israel’s leader in this account.
 - [[Sihon]] and [[Og]] — the two defeated kings.
+- [[Solomon]] — who built him a high place (1 Kings 11:7)
+- [[Milcom]] and [[Molech]] — the names Kings gives Ammon's god (1 Kings 11:5, 7)
 
 ## Themes associated
 - [[War]]

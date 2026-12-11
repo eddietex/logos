@@ -17,7 +17,7 @@ tags: [connection]
   you will walk in my ways, to keep my statutes and my commandments … then I will lengthen your days.* Stored WEB.
 - [[Solomon's Gold and Horses]] — **1 Kings 10:14–29** — the gold, the silver, and the horses *brought out of Egypt*.
   Stored WEB.
-- **1 Kings 11:1–4** *(not yet ingested; stored WEB)* — *seven
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:1–4** — *seven
   hundred wives, princesses, and three hundred concubines; and his wives turned away his heart*.
 
 ## Analysis
@@ -100,3 +100,16 @@ open above — whether 1 Kings 3 is to be read with Deuteronomy 17 in view — i
 the riches, and 10:23 reports them given. See also
 [[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]]. Source: stored WEB Deuteronomy 17:16–17; 1
 Kings 3:13; 10:14–29; 11:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 11:1–13 now ingested
+
+[[Solomon's Wives Turn His Heart]] supplies the third limit. *He shall not multiply wives to himself, that his heart
+not turn away* (Deuteronomy 17:17): *He had seven hundred wives, princesses, and three hundred concubines; and his
+wives turned away his heart* (11:3). The match is of sense, not of words — the law has *yarbeh* and *yāsûr*, Kings
+*wayhî lô* and *wayyaṭṭû* (WLC) — and Kings does not cite Deuteronomy 17 here; it cites a law against marrying the
+nations (11:2). The law of the king has one more word in common with the chapter: *you may not put a foreigner (nāḵrî)
+over you* (17:15), the adjective of Solomon's *foreign women* (11:1, 8). And the law's promise, *that he may prolong
+his days in his kingdom, he and his children* (17:20), is answered by a sentence that spares Solomon's days and takes
+most of the kingdom from his son (11:12–13). See
+[[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]]. Source: stored WEB
+Deuteronomy 17:15–20; 1 Kings 11:1–13. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

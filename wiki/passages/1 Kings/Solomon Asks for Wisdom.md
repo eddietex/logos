@@ -298,7 +298,8 @@ him, to do justice* (3:28); see [[Solomon Judges Between Two Mothers]].
 - [[The Building of the Temple]] (1 Kings 6:1) and [[Solomon's Palace]] (1 Kings 7:1–12) — the temple and the palace
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:2–9) — the second appearance, *as he had appeared to him at Gibeon*
 - [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:15, 24) — the wall; Pharaoh's daughter's house
-- 1 Kings 11:1, 9, 42 *(not yet ingested; stored WEB)* — the foreign wives
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8–9) — the foreign wives, Pharaoh's daughter first; the two verbs of 3:3; *who had appeared to him twice*
+- 1 Kings 11:42 *(not yet ingested; stored WEB)*
 - 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; 23:25; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
 
 ## Notes

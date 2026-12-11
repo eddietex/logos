@@ -9,8 +9,7 @@ tags: [connection]
 
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:6** — *there is nobody among us who knows how to cut timber like the
   Sidonians.* Stored WEB; *kaṣṣiḏōnîm* (WLC 5:20).
-- **1 Kings 11:1, 5, 33** *(not yet ingested; stored WEB)* — *Solomon loved many foreign women … Sidonians*; *Solomon
-  went after Ashtoreth the goddess of the Sidonians*; *they have … worshiped Ashtoreth the goddess of the Sidonians*.
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:1, 5** — *Solomon loved many foreign women … Sidonians*; *Solomon went after Ashtoreth the goddess of the Sidonians*; and **11:33** *(not yet ingested; stored WEB)* — *they have … worshiped Ashtoreth the goddess of the Sidonians*.
 - **1 Kings 16:31** *(not yet ingested; stored WEB)* — Ahab *took as wife Jezebel the daughter of Ethbaal king of the
   Sidonians, and went and served Baal*.
 - **2 Kings 23:13** *(not yet ingested; Hebrew only)* — the high places Solomon built *for Ashtoreth the abomination of
@@ -44,3 +43,11 @@ See [[The Sidonians]], [[Sidon (city)]], [[Idolatry]], [[The Nations]], and
 
 Sources: stored WEB Joshua 13:6; Judges 3:3; 10:6, 12; 1 Kings 5:6; 11:1, 5, 33; 16:31. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, lemma 6722 (*ṣîḏōnî*), 2026-12-10; 2 Kings 23:13 from the WLC only (the WEB not checked).
+
+### 1 Kings 11:1, 5 now ingested
+
+In [[Solomon's Wives Turn His Heart]] the Sidonians are the fourth of five peoples of Solomon's wives (11:1), and
+Ashtoreth is the first god he goes after (11:5) — *ʾĕlōhê ṣiḏōnîm*, *the god of the Sidonians*, the singular
+*ʿaštōreṯ* standing in the WLC only here, at 11:33, and at 2 Kings 23:13. The skill that cut the temple's cedar (5:6)
+and the goddess of the high places come from the same people. See [[Ashtoreth (deity)]]. Source: stored WEB 1 Kings
+5:6; 11:1, 5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

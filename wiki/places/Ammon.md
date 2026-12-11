@@ -242,7 +242,21 @@ displaced five chapters before either of them is born.** See
 roll of the king who took Rabbah (12:26–31). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel
 12:26–31; 23:37.
 
+### Ammonite wives, Milcom, and Molech — 1 Kings 11:1, 5, 7
+
+Ammonite women are among Solomon's foreign wives (11:1), and Ammon's god is named twice in the unit, under two names:
+*Milcom the abomination of the Ammonites*, whom Solomon *went after* (11:5), and *Molech the abomination of the
+children of Ammon*, for whom he built a high place *on the mountain that is before Jerusalem* (11:7). **Flagged:**
+Kings has *Milcom* for Ammon's god everywhere else (11:33; 2 Kings 23:13); whether 11:7's *Molech* is the same god,
+the text does not say. The *what happens there* list above gives the high place to Milcom, following 2 Kings 23:13.
+The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother (14:21, 31, not yet ingested). See
+[[Solomon's Wives Turn His Heart]], [[Milcom]], [[Molech]], and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:1, 5, 7, 33;
+14:21, 31. WEB 2 Kings 23:13 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 5, 7; Ammonite wives; Milcom and Molech, *the abomination of the
+  Ammonites*.
 - [[David's Mighty Men]] — 2 Samuel 23:37; *Zelek the Ammonite*, one of the Thirty.
 - [[David at Mahanaim]] — 2 Samuel 17:27; *Rabbah of the children of Ammon*, Shobi's city.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah taken; *all the cities of the children of Ammon*.
@@ -296,6 +310,6 @@ roll of the king who took Rabbah (12:26–31). See [[David's Mighty Men]] and [[
 - Rabbah besieged; Uriah dies at its wall — 2 Samuel 11:1, 14–17, [[David and Bathsheba]]
 - Rabbah taken; *the crown of their king* (or of Milcom) set on David's head; the people of all its cities put to saws,
   picks, axes, and the brick kiln — 2 Samuel 12:26–31, [[The Capture of Rabbah]]
-- Solomon's high place for Milcom on the hill east of Jerusalem, torn down by Josiah —
-  1 Kings 11:7; 2 Kings 23:13
+- Solomon's high place for Milcom (11:7 has *Molech*) on the hill east of Jerusalem, torn down by Josiah —
+  1 Kings 11:7; 2 Kings 23:13, [[Solomon's Wives Turn His Heart]]
 - Sentenced to the fate of Gomorrah — Zephaniah 2:9

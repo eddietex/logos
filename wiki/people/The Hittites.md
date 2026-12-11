@@ -70,6 +70,13 @@ The kings of the Hittites return in the panic of the Syrian camp: *the king of I
 the Hittites and the kings of the Egyptians* (2 Kings 7:6). See [[Solomon's Gold and Horses]]. Source: stored WEB 1
 Kings 10:29; 11:1. WEB 2 Chronicles 1:17; 2 Kings 7:6 checked at bible-api.com, 2026-12-11.
 
+### Hittite wives — 1 Kings 11:1
+
+The last of the five peoples of Solomon's foreign wives are *Hittites* (*ḥittiyyōṯ*, 11:1), the verse after *all the
+kings of the Hittites* bought his horses (10:29). Esau's Hittite wives *grieved Isaac's and Rebekah's spirits* (Genesis 26:34–35), and Judges 3:5–6 had Israel marry the daughters of the Hittites among the six peoples and
+*serve their gods*. Kings names no Hittite god. See [[Solomon's Wives Turn His Heart]] and
+[[Not from the Daughters of the Canaanites]]. Source: stored WEB Genesis 26:34–35; Judges 3:5–6; 1 Kings 10:29; 11:1.
+
 ## Timeline / key events
 
 - Heth, son of Canaan — [[The Table of Nations]].
@@ -82,6 +89,7 @@ Kings 10:29; 11:1. WEB 2 Chronicles 1:17; 2 Kings 7:6 checked at bible-api.com, 
 - [[Uriah the Hittite]] serves in David's army; killed at Rabbah on David's order — [[David and Bathsheba]].
 - 1 Kings 9:20–21 — those left in the land made *a levy of bondservants* by Solomon. [[Solomon's Cities, Forced Labor, and Fleet]]
 - 1 Kings 10:29 — *all the kings of the Hittites* buy Solomon's chariots and horses. [[Solomon's Gold and Horses]]
+- 1 Kings 11:1 — among the peoples of Solomon's foreign wives. [[Solomon's Wives Turn His Heart]]
 
 ## Appears in
 
@@ -101,6 +109,7 @@ Kings 10:29; 11:1. WEB 2 Chronicles 1:17; 2 Kings 7:6 checked at bible-api.com, 
 - [[The Nations Left to Test Israel]] — Judges 3:5.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:29; *all the kings of the Hittites*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; Hittite women among Solomon's wives.
 
 ## Related people
 

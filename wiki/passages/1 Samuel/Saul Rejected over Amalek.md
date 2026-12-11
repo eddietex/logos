@@ -313,6 +313,8 @@ ingested), begins with Samuel still mourning, and Yahweh telling him to go to Je
 - 2 Samuel 18:18 — Absalom's monument, *yaḏ ʾaḇšālôm*
 - Esther 3:1 — Haman *the Agagite*
 - [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]] — Saul's *yāḏ* at Carmel and *Absalom's monument* (2 Samuel 18:18)
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:11) — *I will surely tear the kingdom from you, and will give it to
+  your servant*, 15:28's sentence on Solomon
 
 ## Notes
 

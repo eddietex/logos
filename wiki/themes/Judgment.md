@@ -1378,6 +1378,18 @@ house cast out of Yahweh's sight, the ruin explained by those who pass it (9:6�
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Joshua 23:15; 1
 Kings 8:56; 9:6–9. 2 Kings 17:18, 23; 23:27; 24:20; 25:9 checked at bible-api.com, 2026-12-11.
 
+### *I will surely tear the kingdom from you* — 1 Kings 11:9–13
+
+*Yahweh was angry with Solomon* (11:9), and the sentence is the one Samuel spoke to Saul: *I will surely tear the
+kingdom from you, and will give it to your servant* (11:11; 1 Samuel 15:28). Two things differ. It is deferred — *I
+will not do it in your days … I will tear it out of your son's hand* (11:12) — and it is partial — *I will not tear
+away all the kingdom* (11:13). Both limits are *for David's sake*. Kings will defer judgment past a lifetime again for
+Ahab, *I will not bring the evil in his days* (21:29, not yet ingested). The anger verb, *ʾānap̄*, returns at the end
+of the north: *Yahweh was very angry with Israel … There was none left but the tribe of Judah only* (2 Kings 17:18) —
+which a reader may hear as the *one tribe* of 11:13; the text does not link them. See [[Solomon's Wives Turn His Heart]] and
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Samuel 15:28; 1 Kings
+11:9–13; 21:29. WEB 2 Kings 17:18 checked at bible-api.com, 2026-12-11. Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1844,6 +1856,8 @@ Kings 8:56; 9:6–9. 2 Kings 17:18, 23; 23:27; 24:20; 25:9 checked at bible-api.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:31–32, 39, 45, 49; *condemning the wicked … justifying the
   righteous*; *maintain their cause*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:6–9; *Therefore Yahweh has brought all this evil on them*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:9–13; *Yahweh was angry with Solomon*; the kingdom torn, deferred,
+  and kept in part.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

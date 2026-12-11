@@ -35023,3 +35023,106 @@ Chronicles 1:12, 14–17; 9:13–31; 20:36; Ezra 2:13; Nehemiah 5:14; 7:18; Esth
 72:8–11; Isaiah 2:7, 16; 9:10; 23:1; 31:1, 3; 60:9; 66:19; Jeremiah 10:9; 25:24; Ezekiel 17:15; 27:12, 21, 25; 38:13;
 Amos 3:15; 4:10; 6:4; 7:14; Jonah 1:3; 4:2; Matthew 6:29; Luke 12:27; Revelation 13:16–18. `scripts/link-check.sh` clean
 (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 11.1-13 — Solomon's Wives Turn His Heart
+
+Unattended run (`/ingest auto`). The narrator's verdict on Solomon: *Now king Solomon loved many foreign women,
+together with the daughter of Pharaoh*, Moabite, Ammonite, Edomite, Sidonian, and Hittite (11:1); the law quoted,
+*surely they will turn away your heart after their gods*, and *Solomon joined to these in love* (11:2); seven hundred
+wives and three hundred concubines (11:3); *When Solomon was old … his heart was not perfect with Yahweh his God, as
+the heart of David his father was* (11:4); Ashtoreth and Milcom followed, *evil in Yahweh's sight*, *didn't go fully
+after Yahweh* (11:5–6); high places for Chemosh and Molech *on the mountain that is before Jerusalem*, the wives
+burning incense and sacrificing (11:7–8); Yahweh angry, *who had appeared to him twice* (11:9–10); *I will surely tear
+the kingdom from you, and will give it to your servant* — not in his days, not all of it, one tribe *for David my
+servant's sake, and for Jerusalem's sake which I have chosen* (11:11–13). New passage
+[[Solomon's Wives Turn His Heart]]; new people [[Milcom]] and [[Molech]]; new connections
+[[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]] (allusion),
+[[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]] (verbal-parallel),
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]] (thread), and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]] (thread). Revised: book [[1 Kings]] (box checked;
+overview paragraph; key themes, people, places); people [[Solomon]] (new section, timeline marker replaced, Appears
+in, Related people, themes), [[God]] (paragraph, timeline, Appears in), [[David]] (new section, timeline, Appears in),
+[[Pharaoh's Daughter (of Solomon's time)]] (new section, timeline marker replaced, Appears in), [[Ashtoreth (deity)]]
+(new section — the singular form, recalled on the page, now checked; timeline, Appears in, Related people),
+[[Chemosh]] (new section — the page's recalled note on 1 Kings 11 now checked; timeline, Appears in, Related people),
+[[The Sidonians]] and [[The Hittites]] (new sections, timeline, Appears in); places [[Moab (place)]], [[Ammon]]
+(Events-here line linked and qualified), [[Edom]], [[The Mount of Olives]], and [[Jerusalem]] (each a section, Appears
+in, Events here), and [[Egypt]] (Appears in); themes [[Marriage]], [[Love]], [[Idolatry]], [[Integrity]],
+[[Law and Obedience]], [[Covenant]], [[Judgment]], [[Kingship and Empire]], [[Call and Election]], [[The Nations]],
+and [[Sacrifice and Offering]] (each a section and a key-passage line); connections
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]],
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]],
+[[Wholly Followed - Mille Ahare in Numbers, Deuteronomy, Joshua, and 1 Kings]],
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]],
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]],
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], [[Not from the Daughters of the Canaanites]], and
+[[Moab and Ammon - The Two Nations Born in the Cave]] (*not yet ingested* markers replaced; new section each),
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]] (new section; the Hebrew of Nehemiah 13:26,
+recalled there, now checked), [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]] and
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]] (passage added; new section), and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]], and
+[[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]] (new section); cross-references in
+passages [[The Queen of Sheba]], [[Solomon's Prayer of Dedication]], [[Solomon Asks for Wisdom]],
+[[Solomon's Gold and Horses]], [[Solomon's Cities, Forced Labor, and Fleet]], [[Yahweh Appears to Solomon Again]],
+[[Solomon's Treaty with Hiram]], [[Solomon Blesses the Assembly]], [[Solomon's Officials and Provisions]],
+[[The Law for the King]], [[The Capture of Rabbah]], and [[Lot and His Daughters]] (*not yet ingested* references to
+11:1–13 replaced with links), and [[Jephthah's Message to the King of Ammon]], [[If You Seek Her as Silver]],
+[[The Strange Woman and the Wife of Your Youth]], [[The Lamp of the Commandment]],
+[[The Young Man Void of Understanding]], [[My Dove Is Unique]], [[Forbidden Unions and the Defiled Land]],
+[[Penalties and a People Set Apart]], [[Joshua's Farewell to the Leaders]], [[A People Chosen in Love]],
+[[Saul Rejected over Amalek]], [[Saul and the Medium at Endor]], and [[Ruth Gleans in the Field of Boaz]]
+(cross-reference added). Indexes: [[books/index|Books]] (1 Kings 24 / 50), people rows (Milcom and Molech new in F–M;
+Solomon, Pharaoh's daughter, and the Sidonians in N–Z; God and the Hittites in F–M; David, Ashtoreth, and Chemosh in
+A–E), places (Moab, Ammon, Edom, the Mount of Olives, Jerusalem, Egypt revised), eleven theme rows, connections (four
+new in D–H; fourteen revised across A–C, D–H, I–N, O–S, and T–Z), and [[index|Wiki Index]] counts (15 / 66 started, 14
+complete; 600 passages, 529 people, 680 places, 88 themes, 1236 connections).
+
+Judgment calls: boundary 11:1–13 as planned — 10:29 ends the horse trade, 11:1 opens on the wives, 11:13 ends Yahweh's
+speech, and 11:14 begins the adversaries; the adversaries and Ahijah carry out the speech but keep their own
+pericopes. Title as planned; no other book has a passage by that title, and Chronicles has no parallel to collide
+with. Two people pages for Ammon's god, [[Milcom]] and [[Molech]], because the text gives both names and does not say
+they are one; Molech had been covered under [[Idolatry]] and the child-sacrifice connection since Leviticus, and a
+third mention, now as a god with a high place, earned it a page. Neither name collides with a place or book, so
+neither is qualified. Deities stay in `people/`, following [[Chemosh]] and [[Ashtoreth (deity)]]. No pages yet for
+Jeroboam (*your servant*) or Rehoboam (*your son*): unnamed here, they get pages when named (11:26, 43). The Moabite,
+Ammonite, and Edomite women are filed under the place pages, following existing practice (no people pages for those
+nations). *The mountain that is before Jerusalem* linked to [[The Mount of Olives]] with the identification marked as
+the reader's; no page for *the mountain of corruption*. Four connections created: the Nehemiah/Ezra use of the phrase
+*foreign women*; the shared *nāḵrî* with Proverbs' *foreigner* (senses kept apart); the high places built in 11:7 and
+defiled in 2 Kings 23:13; and the *for David's sake* thread. The Deuteronomy 17 reading went onto the existing
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]], and the heart language onto
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]], rather than new pages.
+
+Flagged, recorded, and left open: *Molech* (11:7) against *Milcom* for Ammon's god in 11:5, 11:33, and 2 Kings 23:13;
+*one tribe* (11:13, 32, 36) against eleven of Ahijah's twelve pieces (11:30–32) and *Judah and … Benjamin* (12:21);
+whether Pharaoh's daughter is counted among the women who turned his heart (*wəʾeṯ*); the source of the law quoted in
+11:2 (nearest Joshua 23:12 and Deuteronomy 7:3–4, matching neither); which mountain is *before Jerusalem*; how Yahweh
+spoke in 11:11; seven hundred and three hundred (11:3) against Song of Solomon 6:8's sixty and eighty. A correction
+recorded, not overwritten: [[The Law for the King]] had noted, unchecked, that 1 Kings 11's *turned away* might not be
+Deuteronomy 17:17's *sûr*; it is not (Kings uses *nāṭâ* throughout), and a dated note now says so. Reported, not
+checked: the vowels of *ʿaštōreṯ* and *mōleḵ* as those of *bōšeṯ*; *har-hammašḥîṯ* as a play on *the mount of
+anointing*; the marriages as alliances; the readings of the *one tribe*; Hezekiah's removal of the high places (2
+Kings 18:4) and whether it reached these. Pre-existing finding, not fixed: Connections Index D–H now holds 306 rows
+against 190 in A–C, past the half-again redraw rule in `## Category indexes`; left for a lint rather than redrawn
+mid-ingest.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *nāḵrî* (5237) in 1 Kings only at 8:41, 43;
+11:1, 8; *ʾiššâ* + *nāḵrî* (802, 5237) at 1 Kings 11:1, 8; Ezra 10:2, 10, 11, 14, 17, 18, 44; Nehemiah 13:26, 27;
+Proverbs 2:16; 6:24; 7:5; *dāḇaq* + *ʾahăḇâ* (1692, 160) only 1 Kings 11:2; *nāšîm* + *śārôṯ* (802, 8282) only 11:3;
+*ziqnâ* (2209) in six verses, *ləʿēṯ ziqnâ* at 1 Kings 11:4; 15:23; Psalm 71:9; *ʿaštōreṯ* (6253) only 1 Kings 11:5,
+33; 2 Kings 23:13; *milkōm* (4445) at 1 Chronicles 8:9; 1 Kings 11:5, 33; 2 Kings 23:13; Zephaniah 1:5; *mōleḵ* (4432)
+at Leviticus 18:21; 20:2–5; 1 Kings 11:7; 2 Kings 23:10; Jeremiah 32:35; Amos 5:26; *kəmôš* (3645) at Numbers 21:29;
+Judges 11:24; 1 Kings 11:7, 33; 2 Kings 23:13; Jeremiah 48:7, 13, 46; *šiqqûṣ* + *kəmôš* only 1 Kings 11:7; 2 Kings
+23:13; *ʾāz* + *bānâ* (227, 1129) at Joshua 8:30; 1 Kings 9:24; 11:7; 2 Chronicles 8:12; *ʿāśâ hāraʿ bəʿênê YHWH* in
+Judges, 1 Samuel 12:17; 15:19; 2 Samuel 12:9, and in 1 Kings first at 11:6; *hālaḵ ʾaḥărê ʾĕlōhîm ʾăḥērîm* (3212/1980,
+310, 430, 312) in Deuteronomy, Judges 2, Jeremiah, and 1 Kings 9:6; 11:10; 14:9; *ʾānap̄* (599) in Kings at 1 Kings
+8:46; 11:9; 2 Kings 17:18; *paʿămayim* + *rāʾâ* at 1 Kings 11:9; *qāraʿ* + *mamlāḵâ/mamlāḵûṯ* (7167, 4467/4468) only 1
+Samuel 15:28; 28:17; 1 Kings 11:11, 13, 31; 14:8; *ləmaʿan* + *dāwiḏ* (4616, 1732) at 1 Kings 11:12, 13, 32, 34; 15:4;
+2 Kings 8:19; 19:34; 20:6; Isaiah 37:35 (11:36, 39 other constructions); *bāḥar* + *yərûšālaim* (977, 3389) in Kings
+first at 11:13; *bāmâ* + *yərûšālaim* (1116, 3389) in fourteen verses; Deuteronomy 7:4 and 17:17 *sûr* (5493) against
+Kings' *nāṭâ* (5186); Deuteronomy 17:15 *nāḵrî*; Nehemiah 13:26 *ʾāhûḇ* (157) and *heḥĕṭîʾû* (2398); 2 Kings 23:13
+*šiqqûṣ* (8251) for Ashtoreth and Chemosh, *tôʿēḇâ* (8441) for Milcom. WEB checked at bible-api.com
+(`translation=web`), 2026-12-11, not stored: 2 Kings 8:19; 17:18; 19:34; 20:6; 21:7; 23:10–14, 27; 2 Chronicles 21:7;
+Ezra 10:2–3, 10–11; Nehemiah 13:23–27; Psalm 132:10; Isaiah 37:35; Jeremiah 32:35; 48:7, 13; Amos 5:26; Zechariah
+14:4. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

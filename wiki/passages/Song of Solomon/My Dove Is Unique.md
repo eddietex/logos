@@ -87,6 +87,8 @@ Full pericope, copied from the stored WEB.
 - [[They Called Her Blessed - Proverbs 31.28-30 and Song of Solomon 6.8-10]] —
   the public acknowledgment of a singular woman recalls
   [[The Worthy Woman]], while the two poems give beauty different roles.
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:3) — *seven hundred wives, princesses, and three hundred concubines*,
+  against 6:8's *sixty queens, eighty concubines*; not reconciled
 
 ## Notes
 

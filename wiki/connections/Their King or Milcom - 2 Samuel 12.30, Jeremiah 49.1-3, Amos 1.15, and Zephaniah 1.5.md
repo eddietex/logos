@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[The Capture of Rabbah]] — **2 Samuel 12:30** — *He took the crown of their king from off his head* (*ʿăṭereṯ
   malkām*, WLC); parallel 1 Chronicles 20:2, the same words
-- **1 Kings 11:5, 33; 2 Kings 23:13** *(not yet ingested; WEB checked)* — *Milcom the abomination of the Ammonites*;
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:5**; and **11:33; 2 Kings 23:13** *(not yet ingested; WEB checked)* — *Milcom the abomination of the Ammonites*;
   *Milcom the god of the children of Ammon* (*milkōm*, WLC)
-- **1 Kings 11:7** *(not yet ingested; WEB checked)* — *Molech the abomination of the children of Ammon* (*mōleḵ*, WLC)
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:7** — *Molech the abomination of the children of Ammon* (*mōleḵ*, WLC)
 - **Jeremiah 49:1, 3** *(not yet ingested; WEB checked)* — *Why then does Malcam possess Gad … Cry, you daughters of
   Rabbah! … for Malcam will go into captivity, his priests and his princes together* (*malkām*, WLC)
 - **Amos 1:13–15** *(not yet ingested; WEB checked)* — *I will kindle a fire in the wall of Rabbah … and their king will
@@ -57,3 +57,11 @@ Sources: stored WEB 2 Samuel 10:1; 12:29–31. WEB 1 Kings 11:5–7, 33; 2 Kings
 Zephaniah 1:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), files
 `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `Jer`, `Amos`, and `Zeph`, 2026-12-09. Jeremiah 48:7, 13 (Chemosh) and the weight of a
 talent recalled, not checked.
+
+### 1 Kings 11:5, 7 now ingested
+
+In [[Solomon's Wives Turn His Heart]] Kings names Ammon's god twice in three verses, as *Milcom* (11:5) and as
+*Molech* (11:7), and the high place 11:7 gives to Molech is Milcom's in Josiah's list (2 Kings 23:13). The god now has
+a page, [[Milcom]], and so does the other name, [[Molech]], each carrying the question. Neither changes the reading of
+2 Samuel 12:30, which the wiki still leaves open. Source: stored WEB 1 Kings 11:5, 7, 33. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.

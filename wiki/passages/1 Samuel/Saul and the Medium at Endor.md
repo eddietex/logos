@@ -307,6 +307,7 @@ had declared metaphorically at Gilgal: *rebellion is as the sin of witchcraft* (
   come out of the ground
 - [[Absalom Kills Amnon]] (2 Samuel 13:25, 27) — *he pressed him* (*pāraṣ bə-*), the verb of *constrained him* (28:23)
 - [[David's Song of Deliverance]] (2 Samuel 22:42) — *even to Yahweh, but he didn't answer them*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:11–13) — the kingdom torn again, from David's son, but not whole
 
 ## Notes
 

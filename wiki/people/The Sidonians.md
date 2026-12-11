@@ -36,6 +36,15 @@ the Sidonians* (16:31). See [[Solomon's Treaty with Hiram]] and
 [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source: stored WEB 1 Kings 5:6; 11:1, 5, 33;
 16:31. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Sidonian wives, and the goddess of the Sidonians — 1 Kings 11:1, 5
+
+The people whose skill cut the temple's cedar (5:6) are among the peoples of Solomon's wives, *Sidonians*
+(*ṣēḏōniyyōṯ*, 11:1), and theirs is the first god he goes after: *Solomon went after Ashtoreth the goddess of the
+Sidonians* (11:5). They are the one people of the five in 11:1 who are not Israel's kin or neighbours across the
+Jordan — Moab, Ammon, and Edom are — and not one of the peoples of the land, as the Hittites are. See
+[[Solomon's Wives Turn His Heart]] and [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source:
+stored WEB 1 Kings 5:6; 11:1, 5.
+
 ## Timeline / key events
 
 - Name Hermon *Sirion* — [[The Defeat of Og Recounted]].
@@ -43,6 +52,7 @@ the Sidonians* (16:31). See [[Solomon's Treaty with Hiram]] and
 - Left to test Israel — [[The Nations Left to Test Israel]].
 - Listed by Yahweh as a people he saved Israel from — [[Israel's Repentance Under Ammon]].
 - Cut the cedar for the temple, *like the Sidonians* — [[Solomon's Treaty with Hiram]].
+- Among Solomon's foreign wives; their goddess Ashtoreth followed by him — [[Solomon's Wives Turn His Heart]].
 
 ## Appears in
 
@@ -51,6 +61,7 @@ the Sidonians* (16:31). See [[Solomon's Treaty with Hiram]] and
 - [[The Nations Left to Test Israel]] — Judges 3:3.
 - [[Israel's Repentance Under Ammon]] — Judges 10:6, 12; their gods served; listed as former oppressors.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6; *nobody among us who knows how to cut timber like the Sidonians*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 5; Sidonian wives; *Ashtoreth the goddess of the Sidonians*.
 
 ## Related people
 
@@ -59,6 +70,8 @@ the Sidonians* (16:31). See [[Solomon's Treaty with Hiram]] and
 - [[Asher]] — did not drive out the inhabitants of Sidon (Judges 1:31).
 - [[Hiram (king of Tyre)]] — whose woodcutters they are (1 Kings 5:6)
 - [[The Gebalites]] — the other coastal people at work on the temple (1 Kings 5:18)
+- [[Ashtoreth (deity)]] — *the goddess of the Sidonians* (1 Kings 11:5)
+- [[Solomon]] — who married Sidonian women (1 Kings 11:1)
 
 ## Themes associated
 

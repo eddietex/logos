@@ -348,6 +348,16 @@ the exception itself, *except only in the matter of Uriah the Hittite* (15:5, st
 [[Sinning Unwittingly - Integrity, Ignorance, and Guilt]]. Source: stored WEB Genesis 20:5–6; Deuteronomy 9:5; 1 Kings
 9:4; 15:5. Psalm 78:72; 101:2 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *His heart was not perfect with Yahweh* — 1 Kings 11:4
+
+*His heart was not perfect (šālēm) with Yahweh his God, as the heart of David his father was* (11:4) — Solomon's own
+charge, *Let your heart therefore be perfect with Yahweh our God* (8:61), returned to him in the negative. The word is
+*šālēm*, *whole*, not the *tōm* of *integrity of heart* that Yahweh set before him (9:4); the wiki keeps the two
+apart. The verdict is about wholeness, not about abandonment: he went after other gods without being said to leave
+Yahweh, and *didn't go fully after Yahweh* (11:6). See [[Solomon's Wives Turn His Heart]] and
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source: stored WEB 1 Kings 8:61; 9:4; 11:4–6.
+Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
@@ -490,6 +500,8 @@ the exception itself, *except only in the matter of Uriah the Hittite* (15:5, st
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:13–16; one weight and one measure.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:1–5; Samuel's audit of his own career.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4; *in integrity of heart, and in uprightness*, David the measure.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4, 6; *his heart was not perfect with Yahweh*; *didn't go fully
+  after Yahweh*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

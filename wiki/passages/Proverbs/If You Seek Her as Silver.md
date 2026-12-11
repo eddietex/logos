@@ -321,6 +321,8 @@ The book develops the image at length in [[Proverbs]] 4:10–19, a later pericop
   bible-api.com).
 - Hebrews 13:4 — *"Let marriage be held in honor among all"* (WEB, checked against bible-api.com).
 - [[The Two Paths]] — Proverbs 4:18–19; the ways of darkness (2:13) given their consequence.
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8) — *many foreign women*, the plural of 2:16's *nāḵriyyâ*; see
+  [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]
 
 ## Notes
 

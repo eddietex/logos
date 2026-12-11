@@ -235,6 +235,15 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 
 **Joshua 12:1–24 — the list of kings.** Seir again names the direction of Mount Halak's ascent (12:7), not Edomite land taken. See [[The Kings Struck Down]].
 
+### Edomite wives — 1 Kings 11:1
+
+*Edomites* (*ʾăḏōmiyyōṯ*) are the third of the five peoples of Solomon's foreign wives (11:1). Of the three
+Transjordan peoples in the list, Edom is the one Deuteronomy does not bar: *You shall not abhor an Edomite; for he is
+your brother* (Deuteronomy 23:7), admitted to the assembly in the third generation (23:8). The unit names no Edomite
+god and builds no high place for one. The next pericope begins with *Hadad the Edomite*, *of the king's offspring in
+Edom*, raised up as Solomon's adversary (11:14, not yet ingested). See [[Solomon's Wives Turn His Heart]]. Source:
+stored WEB Deuteronomy 23:7–8; 1 Kings 11:1, 14.
+
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13–14; *all the Edomites became servants to David*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18, 22; *Doeg the Edomite* reports to Saul and kills the priests of Nob.
@@ -289,6 +298,7 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 - [[The Kings Struck Down]] — Joshua 12:1–24; Seir as a direction (7).
 - [[The Song of Deborah]] — Judges 5:4; *when you went out of Seir … the field of Edom*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:26; Ezion Geber *in the land of Edom*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; Edomite women among Solomon's wives.
 
 ## Related places
 
@@ -327,3 +337,4 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 - Its chiefs sung as dismayed at the news of the sea — Exodus 15:15
 - Yahweh's going out from Seir and Edom, in the Song (Judges 5:4).
 - Solomon's shipyard at Ezion Geber *in the land of Edom* — 1 Kings 9:26, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Edomite women among Solomon's foreign wives — 1 Kings 11:1, [[Solomon's Wives Turn His Heart]].

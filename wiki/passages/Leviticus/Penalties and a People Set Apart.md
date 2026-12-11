@@ -80,6 +80,8 @@ A final provision prescribes stoning for a man or woman who is a medium or wizar
 - [[A Prophet Like Moses]] — Deuteronomy 18:10–11; the medium and wizard of 20:6, 27, among the arts Israel will not need. See [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]]
 - [[Marriage Accusations and Sexual Offenses]] — Deuteronomy 22:22, 30; death for both adulterers as at 20:10, and the father's wife forbidden without the penalty of 20:11.
 - [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]] — 20:17 and Tamar's proposal (2 Samuel 13:13)
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:7) — *Molech the abomination of the children of Ammon*; see
+  [[Molech]]
 
 ## Notes
 

@@ -1,0 +1,76 @@
+---
+type: person
+also_known_as: [Moloch, Mōleḵ]
+tags: [person]
+---
+# Molech
+
+## Overview
+
+### *You shall not give any of your children as a sacrifice to Molech* — Leviticus 18:21; 20:2–5
+
+The name first stands in the holiness laws: *You shall not give any of your children as a sacrifice to Molech. You
+shall not profane the name of your God. I am Yahweh* (Leviticus 18:21), and, with the penalty, *Anyone … who gives any
+of his offspring to Molech … shall surely be put to death. The people of the land shall stone him with stones*
+(20:2), with Yahweh's own face *set against* the one who does it and against a people who look away (20:3–5). The verb
+of 18:21 is *ləhaʿăḇîr*, *to make pass over*, the verb of Deuteronomy's *who makes his son or his daughter to pass
+through the fire* (Deuteronomy 18:10), which does not name Molech. The laws give no procedure, no place, and no people
+whose god Molech is. Until 1 Kings 11 the wiki covered the name under [[Idolatry]] and
+[[Child Sacrifice and the Redemption of the Firstborn]]; see [[Forbidden Unions and the Defiled Land]] and
+[[Penalties and a People Set Apart]].
+
+Source: stored WEB Leviticus 18:21; 20:2–5; Deuteronomy 18:10. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### *The abomination of the children of Ammon* — 1 Kings 11:7
+
+*Then Solomon built a high place for Chemosh the abomination of Moab, on the mountain that is before Jerusalem, and
+for Molech the abomination of the children of Ammon* (11:7). Here, for the only time, Molech has a people and a
+shrine: Ammon's god, with a high place built by Solomon for his foreign wives (11:8). The unit says nothing of
+children or fire.
+
+**Molech or Milcom — flagged.** Two verses earlier Ammon's god is *Milcom the abomination of the Ammonites* (11:5),
+and Ahijah's charge (11:33) and Josiah's list of these same high places (2 Kings 23:13) both have Milcom. Josiah's
+reform names Molech separately, at Topheth in the valley of Hinnom, *that no man might make his son or his daughter to
+pass through the fire to Molech* (2 Kings 23:10), and Jeremiah puts the same rite at *the high places of Baal, which
+are in the valley of the son of Hinnom* (Jeremiah 32:35). So outside 11:7 the name belongs to the rite in the valley
+and Milcom to the high place on the mountain. Whether 11:7's *Molech* is another name for Milcom, a slip for it, or a
+sign that the two were one, the text does not say; reading it as Milcom is common (reported, not checked). See
+[[Milcom]] and [[Solomon's Wives Turn His Heart]].
+
+**The name.** In the WLC *mōleḵ* (lemma 4432) stands at Leviticus 18:21; 20:2, 3, 4, 5; 1 Kings 11:7; 2 Kings 23:10;
+and Jeremiah 32:35, and the morphology also tags Amos 5:26, where the WEB has *the tent of your king*. The vowels are
+commonly explained as those of *bōšeṯ*, *shame*, set on *melek*, *king* (reported, not checked).
+
+Source: stored WEB 1 Kings 11:5, 7–8, 33. WEB 2 Kings 23:10, 13; Jeremiah 32:35; Amos 5:26 checked at bible-api.com
+(`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+## Timeline / key events
+
+- Leviticus 18:21 — giving children to Molech forbidden, joined to profaning Yahweh's name.
+  [[Forbidden Unions and the Defiled Land]]
+- Leviticus 20:2–5 — the penalty: stoning, and Yahweh's face set against the offender and the people who look away.
+  [[Penalties and a People Set Apart]]
+- 1 Kings 11:7 — *the abomination of the children of Ammon*; a high place built for him by Solomon.
+  [[Solomon's Wives Turn His Heart]]
+- 2 Kings 23:10 *(not yet ingested)* — Topheth defiled by Josiah, *that no man might make his son or his daughter to
+  pass through the fire to Molech*.
+
+## Appears in
+
+- [[Forbidden Unions and the Defiled Land]] — Leviticus 18:21; *You shall not give any of your children as a sacrifice
+  to Molech*.
+- [[Penalties and a People Set Apart]] — Leviticus 20:2–5; the penalty for giving offspring to Molech.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7; *Molech the abomination of the children of Ammon*.
+
+## Related people
+
+- [[Milcom]] — the name Kings gives Ammon's god everywhere but 11:7; one god or two is not said
+- [[Chemosh]] — named with him in 11:7
+- [[Solomon]] — who built him a high place (11:7)
+- [[God]] — *I also will set my face against that person* (Leviticus 20:3)
+
+## Themes associated
+
+- [[Idolatry]] — the forbidden god of the holiness laws, and Ammon's *abomination*
+- [[Sacrifice and Offering]] — children *given* to him in Leviticus; not in 1 Kings 11
+- [[Holiness]] — *You shall not profane the name of your God* (Leviticus 18:21)

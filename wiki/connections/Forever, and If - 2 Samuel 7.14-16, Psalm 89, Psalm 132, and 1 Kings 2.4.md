@@ -181,3 +181,12 @@ then Judah too removed *out of my sight* (2 Kings 23:27). The flag above stands.
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]] and
 [[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 2:4; 8:25;
 9:4–7; 11:11–13. 2 Kings 23:27 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 11:11–13 now ingested
+
+The *if* is broken and the *forever* is not withdrawn. In [[Solomon's Wives Turn His Heart]] Yahweh says *you have not
+kept my covenant and my statutes … I will surely tear the kingdom from you* (11:11) — the *rod of men* of 2 Samuel
+7:14 — and in the same speech keeps the promise of 7:15, *my loving kindness will not depart from him, as I took it
+from Saul*: not in Solomon's days, and not the whole kingdom, *for David my servant's sake* (11:12–13). See
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 2 Samuel 7:14–15; 1 Kings
+11:11–13.

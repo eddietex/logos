@@ -690,6 +690,41 @@ all his glory was not dressed like one of these* (Matthew 6:29). See [[Solomon's
 Samuel 21:1; 1 Kings 3:12–13; 10:14–29; 11:1; Ecclesiastes 1:1; 2:8–11. WEB 2 Chronicles 1:14–17; 9:13–28; Psalm 27:8;
 Matthew 6:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *His wives turned away his heart* — 1 Kings 11:1–13
+
+*Now king Solomon loved many foreign women, together with the daughter of Pharaoh, women of the Moabites, Ammonites,
+Edomites, Sidonians, and Hittites* (11:1). The verb is the one of *Solomon loved Yahweh* (3:3), and the love of
+chapter 3 had had one exception, the high places; the exception now becomes the rule. *Of the nations concerning which
+Yahweh said … surely they will turn away your heart after their gods. Solomon joined to these in love* (11:2) —
+*dāḇaq*, the verb of a man and his wife (Genesis 2:24) and of Israel and its God (Deuteronomy 10:20). *Seven hundred
+wives, princesses, and three hundred concubines; and his wives turned away his heart* (11:3) — the third limit of the
+law of the king, *He shall not multiply wives to himself, that his heart not turn away* (Deuteronomy 17:17), after the
+horses and the gold of 10:14–29. *When Solomon was old, his wives turned away his heart after other gods; and his
+heart was not perfect with Yahweh his God, as the heart of David his father was* (11:4): the negative of his own
+charge, *Let your heart therefore be perfect* (8:61). He *went after* Ashtoreth and Milcom, *did that which was evil
+in Yahweh's sight* — the first use of Judges' formula in Kings — and *didn't go fully after Yahweh*, Caleb's phrase
+turned around (11:5–6). He built high places *on the mountain that is before Jerusalem* for Chemosh and Molech, and
+*so he did for all his foreign wives, who burned incense and sacrificed to their gods* (11:7–8), the two verbs of 3:3.
+The text does not say that he stopped worshiping Yahweh, or that he sacrificed to the gods himself; it says his heart
+was not *whole*.
+
+*Yahweh was angry with Solomon … who had appeared to him twice* (11:9) — Gibeon (3:5) and the second appearance (9:2),
+whose *if you turn away from following me … and go and serve other gods* (9:6) is *this thing* he was commanded and
+did not keep (11:10). The sentence is Saul's: *I will surely tear the kingdom from you, and will give it to your
+servant* (11:11; *Yahweh has torn the kingdom of Israel from you today*, 1 Samuel 15:28). Its limits are David's: *not
+… in your days, for David your father's sake*, and *not … all the kingdom … one tribe to your son, for David my
+servant's sake, and for Jerusalem's sake which I have chosen* (11:12–13). The son of the promise of 2 Samuel 7
+receives its *if* and its *forever* in one speech. Nehemiah draws the moral Kings leaves unstated: *among many nations
+was there no king like him, and he was beloved of his God … Nevertheless foreign women caused even him to sin*
+(Nehemiah 13:26). See [[Solomon's Wives Turn His Heart]],
+[[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]],
+[[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]],
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]], and
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source: stored WEB Genesis 2:24; Deuteronomy
+10:20; 17:17; 1 Samuel 15:28; 1 Kings 3:3–5; 8:61; 9:2–6; 11:1–13. Nehemiah 13:26 checked at bible-api.com,
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -717,7 +752,7 @@ Matthew 6:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures mo
   will walk in my statutes … I will dwell among the children of Israel*. [[The Building of the Temple]]
 - 1 Kings 7:1–12 — builds his own house in thirteen years: the House of the Forest of Lebanon, the porches, the hall of
   judgment, his residence, and a house for Pharaoh's daughter. [[Solomon's Palace]]
-- 1 Kings 11:1–13 *(not yet ingested)* — his heart turned by his wives in old age.
+- 1 Kings 11:1–13 — his heart turned by his wives *when Solomon was old*; high places for Chemosh and Molech; the kingdom to be torn from his son, all but one tribe. [[Solomon's Wives Turn His Heart]]
 - Proverbs 1:1 — named in the book's heading. [[The Purpose of the Proverbs]]
 - Proverbs 25:1 — named in the heading of the collection copied by Hezekiah's men. [[The Glory of Kings]]
 
@@ -910,6 +945,12 @@ Matthew 6:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures mo
 - [[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]]
 - [[Great in Riches and in Wisdom - 1 Kings 10.23 and Ecclesiastes 1.16, 2.8-9]]
 - [[Six Hundred Sixty-Six - 1 Kings 10.14, Ezra 2.13, and Revelation 13.18]]
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–13; *loved many foreign women*; *his heart was not perfect with
+  Yahweh*; *I will surely tear the kingdom from you*.
+- [[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]]
+- [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]
+- [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]
+- [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]
 
 ## Related people
 
@@ -946,6 +987,9 @@ Matthew 6:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures mo
 - [[Hiram (bronze worker)]] — the craftsman from Tyre who casts the temple's bronze for him (1 Kings 7:13–45)
 - [[Queen of Sheba (of Solomon's time)]] — who tests him with riddles and blesses Yahweh for him (1 Kings 10:1–13)
 - [[The Hittites]] — whose kings buy his chariots and horses (1 Kings 10:29)
+- [[Ashtoreth (deity)]] and [[Milcom]] — the gods he *went after* (1 Kings 11:5)
+- [[Chemosh]] and [[Molech]] — the gods he built high places for (1 Kings 11:7)
+- [[The Sidonians]] — the people of some of his wives (1 Kings 11:1)
 
 ## Themes associated
 
@@ -976,3 +1020,6 @@ Matthew 6:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures mo
   9:21–22)
 - [[Wealth and Possessions]] — four hundred and twenty talents from Ophir (1 Kings 9:28)
 - [[Wealth and Possessions]] — six hundred sixty-six talents a year; *silver as common as stones* (1 Kings 10:14, 27)
+- [[Marriage]], [[Love]], and [[Idolatry]] — *loved many foreign women*; *his wives turned away his heart after other
+  gods* (1 Kings 11:1–4)
+- [[Judgment]] — *I will surely tear the kingdom from you* (1 Kings 11:11)

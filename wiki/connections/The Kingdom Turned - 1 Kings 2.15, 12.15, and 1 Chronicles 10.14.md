@@ -53,3 +53,10 @@ and [[Established King over Israel - Saul, David, and Solomon]].
 Sources: stored WEB 1 Kings 1:48; 2:15, 24; 12:15. 1 Chronicles 10:14; 12:23 checked at bible-api.com
 (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files, checked 2026-12-10; occurrence
 claims cover those files only.
+
+### 1 Kings 11:11–13 now ingested
+
+The reason for the turn of 12:15 is given in advance in [[Solomon's Wives Turn His Heart]]: *I will surely tear the
+kingdom from you, and will give it to your servant* (11:11). 2:15 had Adonijah say *the kingdom is turned around … for
+it was his from Yahweh*; 11:11–13 has Yahweh say whose it will be next, and why, before any of the actors of chapter
+12 appear. Source: stored WEB 1 Kings 2:15; 11:11–13; 12:15.

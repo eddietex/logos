@@ -260,7 +260,8 @@ distance between the two.
 - [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]
 - [[The Building of the Temple]] (1 Kings 6:1, 7) and [[Solomon's Cities, Forced Labor, and Fleet]] (9:10–23)
 - [[The Queen of Sheba]] (1 Kings 10:9) — *Blessed is Yahweh your God*
-- 1 Kings 11:1, 5, 14, 23, 25, 28, 33; 12:4, 18; 16:31 *(not yet ingested; stored WEB)*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 5) — Sidonian wives; *Ashtoreth the goddess of the Sidonians*
+- 1 Kings 11:14, 23, 25, 28, 33; 12:4, 18; 16:31 *(not yet ingested; stored WEB)*
 - 1 Chronicles 22:2–4, 9; 2 Chronicles 2:1–18; 8:7–10; 10:18; Psalm 81:6; 110:1; Nehemiah 4:10; Ezekiel 27:9, 17; Amos
   1:9–10; Ezra 3:7; Acts 12:20 *(not yet ingested; WEB checked)*
 

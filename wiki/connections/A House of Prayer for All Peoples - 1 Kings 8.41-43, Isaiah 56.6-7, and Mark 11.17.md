@@ -12,7 +12,7 @@ tags: [connection]
   of the earth may know your name, to fear you, as do your people Israel* (stored WEB)
 - [[The Queen of Sheba]] — **1 Kings 10:1–9** — *When the queen of Sheba heard of the fame of Solomon
   concerning Yahweh's name, she came*
-- **1 Kings 11:1, 8** *(not yet ingested; stored WEB)* — *king Solomon loved many foreign women*; *all his foreign
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:1, 8** — *king Solomon loved many foreign women*; *all his foreign
   wives, who burned incense and sacrificed to their gods*
 - **2 Kings 5:15–17** *(not yet ingested; WEB checked)* — Naaman: *I know that there is no God in all the earth, but
   in Israel*
@@ -63,3 +63,11 @@ same king undone by *foreign* women, and the prophets and the Gospels take up th
 Sources: stored WEB Deuteronomy 4:34; 26:8; 1 Kings 8:41–43, 60; 10:1, 9; 11:1, 8. 2 Kings 5:15–17; Nehemiah 13:26;
 Isaiah 56:6–7; Mark 11:17 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, lemma *noḵrî* (5237) and *nēḵār* (5236).
+
+### 1 Kings 11:1, 8 now ingested
+
+In [[Solomon's Wives Turn His Heart]] *nāḵrî*, the prayer's *foreigner* (8:41, 43), is the adjective of the *foreign
+women* (11:1, 8); in 1 Kings it stands in those four verses only (WLC). The foreigner the prayer asked Yahweh to hear
+came to the house; the foreign women had high places built for their own gods across from it (11:7–8). See also
+[[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]. Source: stored WEB 1 Kings 8:41–43; 11:1–8.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

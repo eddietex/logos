@@ -293,6 +293,8 @@ and the people it wrongs. The divine law is present only in its vocabulary — *
   (7:7).
 
 - [[Love Is Strong as Death]] — Jealousy and the limits of payment recur in [[Love Beyond Purchase - Song of Solomon 8.6-7 and Proverbs 6.30-35]].
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8) — *foreign women*, the plural of 6:24's *nāḵriyyâ*; see
+  [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]
 
 ## Notes
 

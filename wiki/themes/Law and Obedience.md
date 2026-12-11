@@ -1748,6 +1748,17 @@ reading. Recorded as a reading the order of the text invites, not as a claim the
 [[Solomon's Gold and Horses]] and [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source:
 stored WEB Deuteronomy 17:16–19; 1 Kings 10:14–29; 11:1–3.
 
+### *He didn't keep that which Yahweh commanded* — 1 Kings 11:2, 10–11
+
+The unit cites the law twice: once as Yahweh's word to Israel against the marriages (11:2), in wording nearest to
+Joshua 23:12 and Deuteronomy 7:3–4 though matching neither, and once as Yahweh's command to Solomon himself, *that he
+should not go after other gods; but he didn't keep that which Yahweh commanded* (11:10). The sentence names the breach
+in covenant terms: *you have not kept my covenant and my statutes, which I have commanded you* (11:11). The law of the
+king is not quoted, but its third limit — *He shall not multiply wives to himself, that his heart not turn away*
+(Deuteronomy 17:17) — is what 11:3 narrates. See [[Solomon's Wives Turn His Heart]] and
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored WEB Deuteronomy 7:3–4; 17:17;
+Joshua 23:12; 1 Kings 11:2–11.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2140,6 +2151,8 @@ stored WEB Deuteronomy 17:16–19; 1 Kings 10:14–29; 11:1–3.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–6; *keep my statutes and my ordinances*; *not keep my commandments*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; horses out of Egypt, silver and gold, set beside Deuteronomy
   17:16–17 by no one but the reader.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:2, 10–11; the law against the marriages quoted; *he didn't keep that
+  which Yahweh commanded*.
 
 ## Related themes
 

@@ -476,6 +476,15 @@ people, from before the house was built. See [[Solomon's Prayer of Dedication]] 
 [[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]]. Source: stored WEB Leviticus
 20:24, 26; Deuteronomy 4:20; 9:26, 29; 1 Kings 8:16, 51–53.
 
+### *Jerusalem … which I have chosen* — 1 Kings 11:13
+
+The kingdom is kept in part for two reasons, a man and a city: *for David my servant's sake, and for Jerusalem's sake
+which I have chosen* (11:13). Deuteronomy's *the place which Yahweh your God shall choose out of all your tribes, to
+put his name there* (Deuteronomy 12:5) is here named and spoken in the first person, *ʾăšer bāḥārtî*. The choice of
+David (8:16) and the choice of the city outlast the failure of David's son. See [[Solomon's Wives Turn His Heart]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB Deuteronomy 12:5; 1 Kings 8:16,
+44, 48; 11:13. Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -664,6 +673,7 @@ people, from before the house was built. See [[Solomon's Prayer of Dedication]] 
 - [[The Ark Brought into the Temple]] — 1 Kings 8:16; *I chose no city … but I chose David to be over my people Israel*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:51–53; *your people, and your inheritance*; *you separated them from
   among all the peoples*.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:13; *for Jerusalem's sake which I have chosen*.
 
 ## Related themes
 

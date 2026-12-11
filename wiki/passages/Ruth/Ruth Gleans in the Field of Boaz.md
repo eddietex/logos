@@ -268,6 +268,8 @@ that will keep Ruth from going home *empty* (3:17).
 - 1 Samuel 6:9; Ecclesiastes 2:14; 9:2 — *miqreh*, chance
 - Ruth 3:2, 9, 11, 12, 17; 4:5 — *our kinsman*; *spread the corner*; *a worthy woman*; *a kinsman nearer
   than I*; *Don't go empty*; *the name of the dead*
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8) — *nāḵriyyôṯ*, *foreign women*, the plural of Ruth's *nāḵriyyâ*
+  (2:10); see [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]
 
 ## Notes
 

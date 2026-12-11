@@ -80,6 +80,8 @@ individual offenders face cutting off (24–30).
   daughters in the fire"*, without Molech's name.
 - [[Marriage Accusations and Sexual Offenses]] — Deuteronomy 22:22–30; adultery and the father's wife (18:8, 20), with *kǝnap ʾābîw*, *his father's skirt*, for 18:8's *ʿerwâ*.
 - [[He Will Not Withhold Me from You - Half-Sister Marriage from Genesis 20 to 2 Samuel 13]] — 18:9, 11 and Tamar's *speak to the king* (2 Samuel 13:13)
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:7) — *Molech the abomination of the children of Ammon*, given a high
+  place by Solomon; see [[Molech]]
 
 ## Notes
 

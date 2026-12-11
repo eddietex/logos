@@ -1424,6 +1424,16 @@ comes in chapter 11. See [[Solomon's Gold and Horses]],
 [[Thrones for Judgment - 1 Kings 7.7, Psalm 122.5, and Proverbs 20.8]]. Source: stored WEB Deuteronomy 17:16; 1 Samuel
 8:11; 1 Kings 3:13; 10:18–28.
 
+### The kingdom torn from the wise king — 1 Kings 11:1–13
+
+The king who *exceeded all the kings of the earth in riches and in wisdom* (10:23) is judged in the next chapter for
+the third of the law of the king's limits, the wives (Deuteronomy 17:17), and the judgment falls on the kingdom: *I
+will surely tear the kingdom from you, and will give it to your servant* (11:11). The dynasty survives on David's
+account, *one tribe to your son* (11:13), and *your servant* — Jeroboam, *a servant of Solomon* (11:26) — will rule
+the rest. The levy and the officials of chapters 4–5 had made the kingdom an empire; and the complaint at Shechem that completes the tearing will be about the levy's yoke (12:4, not yet ingested). See [[Solomon's Wives Turn His Heart]] and
+[[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]]. Source: stored WEB Deuteronomy 17:17; 1 Kings
+10:23; 11:1–13, 26; 12:4.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1757,6 +1767,8 @@ comes in chapter 11. See [[Solomon's Gold and Horses]],
 - [[The Queen of Sheba]] — 1 Kings 10:9; *to set you on the throne of Israel … he made you king*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:14–29; the throne of ivory; tribute; chariots, horsemen, and horses out of
   Egypt.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:11–13; *I will surely tear the kingdom from you, and will give it to
+  your servant*; *one tribe to your son*.
 
 ## Related themes
 

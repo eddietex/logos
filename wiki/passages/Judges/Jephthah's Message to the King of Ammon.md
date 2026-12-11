@@ -290,6 +290,8 @@ details.
 - [[Hagar and Ishmael]] — Genesis 16:5; *Yahweh judge between me and you*.
 - [[The Three Visitors and Abraham's Intercession]] — Genesis 18:25; *the Judge of all the earth*.
 - [[Jephthah's Vow]] — Judges 11:29–33; the Spirit, the vow, and the battle.
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:5, 7) — now stored and checked: Ammon's god is *Milcom* (11:5) and
+  *Molech* (11:7), and Chemosh is *the abomination of Moab* (11:7); see [[Milcom]], [[Molech]], and [[Chemosh]]
 
 ## Notes
 

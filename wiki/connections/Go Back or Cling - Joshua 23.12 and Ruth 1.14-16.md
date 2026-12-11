@@ -17,6 +17,8 @@ tags: [connection]
 - **Ruth 1:14–16** — [[Ruth Clings to Naomi]]: *"Orpah kissed her mother-in-law, but Ruth joined with
   her."* Naomi: *"your sister-in-law has gone back to her people, and to her god."* Ruth: *"Don't urge me
   to leave you, and to return from following you."*
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:2** — *"You shall not go among them, neither shall they come among
+  you" … Solomon joined to these in love* (*bāhem dāḇaq*)
 
 ## Analysis
 
@@ -78,3 +80,14 @@ in David's word to Ittai (WLC). *Dāḇaq* is not used of him; the verb that car
 over* (15:22). Ruth's clinging made her David's great-grandmother (Ruth 4:17); Ittai's makes him a commander of a third
 of David's army (18:2, stored WEB). See [[David Flees Jerusalem]] and [[Ittai (the Gittite)]]. Source: stored WEB Ruth
 1:16–17; 2:10; 4:17; 2 Samuel 15:19–22; 18:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 11:2 now ingested
+
+[[Solomon's Wives Turn His Heart]] reads like Joshua 23:12 carried out. Joshua warned *if you … hold fast*
+(*ûḏəḇaqtem*) *to the remnant of these nations … and make marriages with them, and go in to them, and they to you*;
+Kings quotes a law, *You shall not go among them, neither shall they come among you* (*lōʾ-ṯāḇōʾû ḇāhem wəhēm
+lōʾ-yāḇōʾû ḇāḵem*), nearest to Joshua's *ûḇāʾṯem bāhem wəhēm bāḵem*, and says *bāhem dāḇaq šəlōmōh ləʾahăḇâ*, *to
+these Solomon clung in love* (11:2). The marriage verb of Genesis 2:24, the covenant verb of Deuteronomy 10:20, and
+Ruth's verb toward Naomi is here the king's toward the nations. In the WLC *dāḇaq* and *ʾahăḇâ* share a verse only
+here. Source: stored WEB Genesis 2:24; Deuteronomy 10:20; Joshua 23:12; Ruth 1:14; 1 Kings 11:2. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.

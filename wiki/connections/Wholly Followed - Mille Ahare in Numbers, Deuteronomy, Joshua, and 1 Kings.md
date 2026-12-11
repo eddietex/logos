@@ -12,7 +12,7 @@ tags: [connection]
   WLC)*
 - [[The Sentence and the Presumptuous Ascent]] — Deuteronomy 1:34–46.
 - [[Caleb Claims Hebron]] — Joshua 14:8–9, 14 (stored WEB; prior Hebrew verification recorded below).
-- 1 Kings 11:6 — Solomon *didn't go fully after Yahweh* *(WEB and WLC checked, not yet ingested)*
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:6 — Solomon *didn't go fully after Yahweh*
 
 ## Analysis
 
@@ -66,3 +66,10 @@ bible-api.com, 2026-11-02. See also [[Caleb and Hebron - Numbers 13, Joshua 14-1
   with the majority.
 - Numbers 14:43 gives the opposite in the same chapter, *šabtem mēʾaḥărê YHWH*, *you turned back from
   following Yahweh*. See [[The Defeat at Hormah]].
+
+### 1 Kings 11:6 now ingested
+
+In [[Solomon's Wives Turn His Heart]] the phrase stands beside the first *did that which was evil in Yahweh's sight*
+in Kings, and both are measured against David: *Solomon did that which was evil in Yahweh's sight, and didn't go fully
+after Yahweh, as David his father did* (11:6). Caleb's is the only *millēʾ ʾaḥărê* the text affirms of a named man;
+Solomon's is the first it denies. Source: stored WEB 1 Kings 11:6.

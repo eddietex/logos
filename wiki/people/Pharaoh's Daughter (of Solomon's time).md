@@ -55,6 +55,18 @@ Millo except by *then*; Chronicles gives Solomon's reason, *the places where Yah
 8:11). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 3:1; 7:8; 9:16, 24. WEB 2 Chronicles
 8:11 checked at bible-api.com, 2026-12-11.
 
+### *Together with the daughter of Pharaoh* — 1 Kings 11:1
+
+*Now king Solomon loved many foreign women, together with the daughter of Pharaoh, women of the Moabites, Ammonites,
+Edomites, Sidonians, and Hittites* (11:1). She is named first and set apart: *wəʾeṯ-baṯ-parʿōh*, *and the daughter of
+Pharaoh*, between *many foreign women* and the list of five peoples. Egypt is not among the peoples, and the quoted
+law that follows concerns *the nations* that would *turn away your heart after their gods* (11:2); no Egyptian god is
+named in the unit, and no high place is built for one. Whether she is counted among the wives who turned his heart,
+the text does not say. Chronicles' reason for her separate house, *the places where Yahweh's ark has come are holy* (2
+Chronicles 8:11), is the only other comment on her, and it is not repeated here. See
+[[Solomon's Wives Turn His Heart]]. Source: stored WEB 1 Kings 11:1–8. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Timeline / key events
 
 - 1 Kings 3:1 — taken by Solomon in a marriage alliance with her father; brought into David's city.
@@ -62,7 +74,7 @@ Millo except by *then*; Chronicles gives Solomon's reason, *the places where Yah
 - 1 Kings 7:8 — a house built for her, *like this porch*. [[Solomon's Palace]]
 - 1 Kings 9:16 — given Gezer by her father as a wedding gift. [[Solomon's Cities, Forced Labor, and Fleet]]
 - 1 Kings 9:24 — she moves into it. [[Solomon's Cities, Forced Labor, and Fleet]]
-- 1 Kings 11:1 *(not yet ingested)* — named with the foreign women Solomon loved.
+- 1 Kings 11:1 — named first, *together with* the foreign women Solomon loved. [[Solomon's Wives Turn His Heart]]
 
 ## Appears in
 
@@ -70,6 +82,7 @@ Millo except by *then*; Chronicles gives Solomon's reason, *the places where Yah
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
 - [[Solomon's Palace]] — 1 Kings 7:8; *a house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16, 24; Gezer her wedding gift; she comes up to her house.
+- [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; *together with the daughter of Pharaoh*.
 
 ## Related people
 

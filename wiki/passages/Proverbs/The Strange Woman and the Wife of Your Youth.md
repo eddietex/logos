@@ -190,6 +190,8 @@ trapped man has sinned. See [[Retribution]].
 - [[The Young Man Void of Understanding]] — Proverbs 7:1–27; her third lecture, told as a scene, ending again at Sheol (7:27).
 - [[Righteousness and Wisdom Under Question]] — Ecclesiastes 7:26 finds more bitter than death the woman whose heart is snares. See
   [[More Bitter Than Death - Ecclesiastes 7.26, Proverbs 5.4, and 22.14]].
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8) — *foreign women*, *nāḵriyyôṯ*, the plural of 5:20's
+  *nāḵriyyâ*; see [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]
 
 ## Notes
 

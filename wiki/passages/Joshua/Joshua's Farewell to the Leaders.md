@@ -116,6 +116,8 @@ as surely bring *all the evil things* if Israel breaks the covenant and serves o
 - [[Solomon Blesses the Assembly]] (1 Kings 8:56) — Solomon repeats *not … one word* (23:14) at the dedication; see
   [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:6–9) — *go and serve other gods*; *all this evil* (23:15–16)
+- [[Solomon's Wives Turn His Heart]] (1 Kings 11:2) — *You shall not go among them, neither shall they come among
+  you*, nearest to 23:12; *Solomon joined to these in love*
 
 ## Notes
 
