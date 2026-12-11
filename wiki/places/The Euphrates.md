@@ -106,6 +106,16 @@ two verses (4:21, 24); Solomon *ruled over* (*mōšēl*) *all the kingdoms from 
 *crossing*. The verbs are of rule and tribute, not settlement; see [[From the River of Egypt to the Euphrates]]. Source:
 stored WEB 1 Kings 4:21, 24.
 
+### *Beyond the River* — 1 Kings 14:15
+
+Ahijah's sentence on Israel: Yahweh *will root up Israel out of this good land which he gave to their fathers, and
+will scatter them beyond the River* (*mēʿēḇer lannāhār*, 14:15). The fathers *lived of old time beyond the River* and
+*served other gods* there before Abraham was taken from it (Joshua 24:2–3); the word of exile sends Israel back across
+it. In the WLC *zārâ*, *scatter*, and *nāhār* share only this verse. It is kept when Assyria carries Israel away to
+*Halah, and on the Habor, the river of Gozan, and in the cities of the Medes* (2 Kings 17:6, WEB checked; not yet
+ingested). See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB Joshua 24:2–3; 1 Kings 14:15. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:16; *the Syrians who were beyond the River*.
@@ -128,6 +138,7 @@ stored WEB 1 Kings 4:21, 24.
 - [[The Angel Sent Ahead]] — Exodus 23:31; *"the River"*, the far limit of the promised border
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:21, 24; *from the River to the land of the Philistines*; *on this
   side the River*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15; *scatter them beyond the River*.
 
 ## Related places
 
@@ -157,3 +168,4 @@ stored WEB 1 Kings 4:21, 24.
 - Nebuchadnezzar takes everything from the brook of Egypt to it — 2 Kings 24:7
 - Dried up for the kings from the sunrise — Revelation 16:12
 - The limit of Solomon's dominion and tribute — 1 Kings 4:21, 24
+- Named as the far side to which Israel will be scattered — 1 Kings 14:15, [[Ahijah's Word Against Jeroboam]]

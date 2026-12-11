@@ -30,7 +30,7 @@ He is *the Shilonite*, of Shiloh, where Eli's house had served the ark and whose
 Abiathar's banishment (2:27). The text draws no line from Shiloh's priesthood to Shiloh's prophet. Kings will cite his
 word as fulfilled when the north breaks away (12:15) and when Baasha destroys Jeroboam's house (15:29), and Jeroboam's
 wife will find him at Shiloh, old and blind (14:2–4); Chronicles names *the prophecy of Ahijah the Shilonite* as a source
-for Solomon's acts (2 Chronicles 9:29). None of those is ingested yet. See [[Ahijah's Torn Garment]] and
+for Solomon's acts (2 Chronicles 9:29). Of those, 12:15 and 14:2–4 are now ingested. See [[Ahijah's Torn Garment]] and
 [[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]]. Source: stored WEB 1 Kings 2:27; 11:11–39;
 12:15; 14:2; 15:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-11; 2 Chronicles 9:29 from the WLC only.
 
@@ -44,12 +44,31 @@ said of the word Ahijah spoke in the field (11:31–39). His torn garment is not
 Source: stored WEB 1 Kings 12:1–24. WEB 2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`),
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *I am sent to you with heavy news* — 1 Kings 14:1–18
+
+He is at Shiloh, and old: *Ahijah could not see; for his eyes were set by reason of his age* (14:4), the words used of
+Eli at Shiloh (1 Samuel 4:15; see [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]). Jeroboam sends
+his wife in disguise to ask about their sick son, and Yahweh tells the prophet beforehand: *Behold, Jeroboam's wife is
+coming … she will pretend to be another woman* (14:5). *When Ahijah heard the sound of her feet as she came in at the
+door, he said, "Come in, Jeroboam's wife! Why do you pretend to be another? For I am sent to you with heavy news"*
+(14:6). The prophet who gave Jeroboam ten pieces of a torn garment now gives the sentence on his house, in the same
+verb: *I … tore the kingdom away from David's house, and gave it you; and yet you have not been as my servant David*
+(14:8). The house will be cut off and swept away; the child will die as his mother reaches home and alone be buried; a
+king will be raised up; and Israel will be rooted up and scattered *beyond the River* (14:10–16). *All Israel buried
+him and mourned for him, according to Yahweh's word, which he spoke by his servant Ahijah the prophet* (14:18). Kings
+will cite this word as fulfilled when Baasha destroys the house, *according to the saying of Yahweh, which he spoke by
+his servant Ahijah the Shilonite* (15:29, stored WEB; not yet ingested). See [[Ahijah's Word Against Jeroboam]] and
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]. Source:
+stored WEB 1 Samuel 4:15; 1 Kings 14:1–18; 15:29. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Meets Jeroboam alone on the way out of Jerusalem; tears a new garment into twelve pieces and gives him ten; speaks
   Yahweh's word of the divided kingdom — 1 Kings 11:29–39, [[Ahijah's Torn Garment]]
 - Named as the prophet whose word is established when Rehoboam refuses the people — 1 Kings 12:15,
   [[The Kingdom Divided]]
+- Old and blind at Shiloh; told by Yahweh that Jeroboam's wife is coming in disguise; names her, and speaks the
+  sentence on Jeroboam's house and on Israel — 1 Kings 14:1–18, [[Ahijah's Word Against Jeroboam]]
 
 ## Appears in
 
@@ -60,6 +79,9 @@ Source: stored WEB 1 Kings 12:1–24. WEB 2 Chronicles 10:1–11:4 checked at bi
 - [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
 - [[The Kingdom Divided]] — 1 Kings 12:15; *that he might establish his word*.
 - [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:1–18; *Come in, Jeroboam's wife! Why do you pretend to be another?*
+- [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]
+- [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]
 
 ## Related people
 
@@ -72,6 +94,9 @@ Source: stored WEB 1 Kings 12:1–24. WEB 2 Chronicles 10:1–11:4 checked at bi
 - [[Ahijah (son of Ahitub)]] and [[Ahijah (son of Shisha)]] — the same name, not connected by the text
 - [[Rehoboam]] — whose refusal fulfils the word (12:15)
 - [[Shemaiah the man of God]] — the man of God who stops the war against the ten tribes (12:22–24)
+- [[Jeroboam's Wife]] — comes to him disguised; named at the door (14:2–6)
+- [[Abijah (son of Jeroboam)]] — the child whose death and burial he foretells (14:12–13)
+- [[Eli]] — the other old priest or prophet at Shiloh whose *eyes were set* (1 Samuel 4:15)
 
 ## Themes associated
 

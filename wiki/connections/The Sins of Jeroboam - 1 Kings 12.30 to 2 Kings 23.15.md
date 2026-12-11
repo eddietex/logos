@@ -10,7 +10,7 @@ tags: [connection]
 - [[Jeroboam's Golden Calves]] — **1 Kings 12:30** — *This thing became a sin*
 - [[The Man of God from Judah]] — **1 Kings 13:33–34** — *Jeroboam didn't return from his evil way*; *This thing became
   sin to the house of Jeroboam, even to cut it off*
-- **1 Kings 14:16** *(not yet ingested; stored WEB)* — *the sins of Jeroboam, which he has sinned, and with which he
+- [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:16** — *the sins of Jeroboam, which he has sinned, and with which he
   has made Israel to sin*
 - **1 Kings 15:30, 34; 16:2, 19, 26; 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that
   follow
@@ -50,6 +50,13 @@ has seen his altar split and his hand withered and healed, and *after this thing
 way* (*lōʾ-šāḇ … middarkô hārāʿâ*), the first time that phrase stands in the WLC; he *again made priests of the high
 places*. Only then does the verdict take its second form, *baddāḇār hazzeh*, with the house named and its end announced:
 *to cut it off, and to destroy it from off the surface of the earth* (13:34). See [[The Man of God from Judah]].
+
+**The first use.** The refrain begins in a prophet's mouth, not the narrator's, and in a sentence on the people rather
+than the king: *He will give Israel up because of the sins of Jeroboam, which he has sinned, and with which he has
+made Israel to sin* (14:16). The verse before gives the end, *he will root up Israel out of this good land … and will
+scatter them beyond the River* (14:15); the formula's last use as cause, at the fall of Samaria (2 Kings 17:21–23),
+keeps it. See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1 Kings 14:15–16. WEB 2 Kings 17:21–23 checked at
+bible-api.com (`translation=web`), 2026-12-11.
 
 ## Significance
 

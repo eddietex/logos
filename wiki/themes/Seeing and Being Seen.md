@@ -614,6 +614,15 @@ came and my eyes had seen it. Behold, not even half was told me!* (10:6–7). Th
 surpassed it. Job's last words have the same order, *I had heard of you by the hearing of the ear, but now my eye sees
 you* (Job 42:5). See [[The Queen of Sheba]]. Source: stored WEB 1 Kings 10:4–7; Job 42:5.
 
+### *Ahijah could not see* — 1 Kings 14:2–6
+
+The king wants his wife not to be *recognized* (*lōʾ yēḏʿû*, 14:2); the prophet *could not see; for his eyes were set
+by reason of his age* (14:4). It is the blind man who knows her. He hears *the sound of her feet* and names her
+(14:6), because Yahweh has told him (14:5). The phrase *his eyes were set* is said in the WLC only of him and of Eli
+(1 Samuel 4:15). See [[Ahijah's Word Against Jeroboam]] and
+[[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
   them*; *Ahithophel saw*.
@@ -988,6 +997,7 @@ you* (Job 42:5). See [[The Queen of Sheba]]. Source: stored WEB 1 Kings 10:4–7
 - [[The Announcement of Samson's Birth]] — Judges 13:20–23; *we have seen God*, and *he wouldn't have shown us*.
 - [[Samson's Riddle]] — Judges 14:1–3, 7; *saw a woman*; *she is right in my eyes*.
 - [[The Queen of Sheba]] — 1 Kings 10:4–7; *until I came and my eyes had seen it*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *so that you won't be recognized*; *Ahijah could not see*.
 
 ## Related themes
 

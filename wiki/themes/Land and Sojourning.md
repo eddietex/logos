@@ -1290,6 +1290,15 @@ depart* (11:22). The land he means is Edom, which Israel had garrisoned. See [[S
 [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]. Source: stored WEB Genesis 30:25; 1 Kings
 11:21–22.
 
+### *Out of this good land … beyond the River* — 1 Kings 14:15
+
+The first word of exile in Kings comes at the start of the northern kingdom: *he will root up Israel out of this good
+land which he gave to their fathers, and will scatter them beyond the River* (14:15). *Root up* (*nāṯaš*) is
+Deuteronomy's curse (Deuteronomy 29:28); *this good land* is Joshua's warning (Joshua 23:15); and *beyond the River*
+is where the fathers served other gods (Joshua 24:2). It is kept at 2 Kings 17:23 (WEB checked). See
+[[Ahijah's Word Against Jeroboam]] and [[The Euphrates]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1791,6 +1800,8 @@ depart* (11:22). The land he means is Edom, which Israel had garrisoned. See [[S
   the entrance of Hamath to the brook of Egypt*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7; *I will cut off Israel out of the land which I have given them*.
 - [[Solomon's Adversaries]] — 1 Kings 11:21–22; *Let me depart, that I may go to my own country*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15; *root up Israel out of this good land … scatter them beyond the
+  River*.
 
 ## Related themes
 

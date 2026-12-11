@@ -568,6 +568,13 @@ The old prophet lays the man of God in his own grave, *and they mourned over him
 *They won't lament for him, saying, "Ah my brother!"* (WEB checked). The lament comes from the man who caused the death.
 See [[The Man of God from Judah]]. Source: stored WEB 1 Kings 13:1–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *All Israel will mourn for him* — 1 Kings 14:13, 18
+
+The child of the condemned house is mourned by *all Israel* (14:13, 18), as Samuel was (1 Samuel 25:1; 28:3). Jeremiah
+will turn the pair round: *they will not be lamented, neither will they be buried. They will be as dung* (Jeremiah
+16:4, WEB checked). His parents' grief is not recorded. See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1
+Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -705,6 +712,7 @@ See [[The Man of God from Judah]]. Source: stored WEB 1 Kings 13:1–34. Hebrew 
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:13; the men of Jabesh Gilead fast seven days.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:10; Rizpah's sackcloth on the rock.
 - [[The Man of God from Judah]] — 1 Kings 13:29–30; *Alas, my brother!*, over the man he deceived.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:13, 18; *All Israel buried him and mourned for him*.
 
 ## Related themes
 

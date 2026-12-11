@@ -44,12 +44,23 @@ are. No collision is expected for the name, so it has no qualifier.
 See [[Othniel the First Judge]]. Source: stored WEB Exodus 34:13; Deuteronomy 7:5; 12:3; 16:21; Judges
 2:13; 3:7; 6:25–30. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-13; Judges 6, 2026-11-15.
 
+### *Their Asherah poles* — 1 Kings 14:15
+
+The first Asherah in Kings is in Ahijah's sentence on the northern kingdom: Yahweh *will root up Israel out of this
+good land … and will scatter them beyond the River, because they have made their Asherah poles, provoking Yahweh to
+anger* (14:15). The Hebrew is *ʾăšērêhem*, *their Asherim*. The narrator had told of calves and high places
+(12:28–31), not of Asherim; the prophet names them as the cause. Judah makes them in the next pericope, *on every high
+hill and under every green tree* (14:23, stored WEB; not yet ingested). In the WLC *Asherah* and *provoke to anger*
+share a verse only here and at 16:33, of Ahab. See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1 Kings
+12:28–31; 14:15, 23; 16:33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
 - **Deuteronomy 16:21** — no Asherah to be planted beside Yahweh's altar.
 - **Judges 3:7** — Israel serves *the Baals and the Asheroth*.
 - **Judges 6:25–30** — the Asherah by Joash's Baal altar cut down, and burned on Yahweh's altar.
+- **1 Kings 14:15** — Israel to be scattered *because they have made their Asherah poles*.
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -58,6 +69,7 @@ See [[Othniel the First Judge]]. Source: stored WEB Exodus 34:13; Deuteronomy 7:
 - [[A People Chosen in Love]] — Deuteronomy 7:5
 - [[The Place Yahweh Will Choose]] — Deuteronomy 12:3
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:21
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.

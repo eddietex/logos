@@ -547,6 +547,26 @@ Flagged: *the cities of Samaria* (13:32) before Omri founds Samaria (16:24). See
 [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]], and
 [[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]].
 
+[[Ahijah's Word Against Jeroboam]] (14:1–20) dates the sentence of 13:34. *Abijah the son of Jeroboam became sick*,
+and the king sends his wife to Shiloh: *disguise yourself, so that you won't be recognized as Jeroboam's wife*, with
+*ten loaves of bread, some cakes, and a jar of honey* (14:1–3). Ahijah *could not see; for his eyes were set by reason
+of his age* — *qāmû ʿênāyw*, said in the WLC only of him and of Eli, both at Shiloh (1 Samuel 4:15) — but Yahweh has
+told him who is coming, and at *the sound of her feet* he says *Come in, Jeroboam's wife! Why do you pretend to be
+another?* (14:4–6). The oracle returns the condition of 11:38 as a verdict, *you have not been as my servant David*;
+names the calves *other gods, molten images*; and says *you have cast me behind your back* (14:8–9). Every male of the
+house is to be cut off — *everyone who urinates on a wall*, swept away *as a man sweeps away dung* — and left to the
+dogs and the birds (14:10–11). The child will die when she reaches home, and he only *will come to the grave, because
+in him there is found some good thing toward Yahweh* (14:12–13). Then the word passes from the house to the people:
+Yahweh *will root up Israel out of this good land … and will scatter them beyond the River, because they have made
+their Asherah poles* (14:15), the first word of exile in Kings, and the first of the refrain *with which he has made
+Israel to sin* (14:16). The child dies on the threshold at Tirzah, new here as the king's seat (14:17). Kings cites
+*the book of the chronicles of the kings of Israel* for the first time, and Jeroboam *slept with his fathers* after
+twenty-two years; Nadab reigns (14:19–20). Flagged: *when your feet enter into the city* (14:12) against *the
+threshold of the house* (14:17); *above all who were before you* (14:9) of the first northern king; the move from
+Shechem to Tirzah untold. See [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]], and
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -596,7 +616,7 @@ merge, or reorder them freely.
 - [x] [[The Kingdom Divided]] — 1 Kings 12:1–24
 - [x] [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33
 - [x] [[The Man of God from Judah]] — 1 Kings 13:1–34
-- [ ] Ahijah's Word Against Jeroboam — 1 Kings 14:1–20
+- [x] [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:1–20
 - [ ] Rehoboam's Reign in Judah — 1 Kings 14:21–31
 - [ ] Abijam and Asa of Judah — 1 Kings 15:1–24
 - [ ] Nadab and Baasha of Israel — 1 Kings 15:25–16:7
@@ -816,6 +836,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   his bones*; *Alas, my brother!* (13:8–9, 30–31)
 -  [[Judgment]] and [[Priesthood]] — *whoever wanted to, he consecrated him*; *to cut it off, and to destroy it*
   (13:33–34)
+- [[Deception]] and [[Seeing and Being Seen]] — *disguise yourself*; *Ahijah could not see*; *Why do you pretend to be
+  another?* (14:2–6)
+- [[Idolatry]] and [[Sin]] — *other gods, molten images*; *you have cast me behind your back*; *with which he has made
+  Israel to sin* (14:9, 16)
+- [[Judgment]], [[Life and Death]], and [[Burial and the Grave]] — *as a man sweeps away dung*; the dogs and the
+  birds; *he only of Jeroboam will come to the grave* (14:10–13)
+- [[Land and Sojourning]] — *root up Israel out of this good land … scatter them beyond the River* (14:15)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -953,6 +980,16 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   (13:11–32)
 - [[Josiah (son of Amon)]] — *a son … born to David's house, Josiah by name* (13:2)
 - [[Jeroboam (son of Nebat)]] — his hand withered and restored; *didn't return from his evil way* (13:4–6, 33)
+- [[Jeroboam's Wife]] — sent in disguise to Shiloh; named at the door; the child dies at her threshold (14:2–17)
+- [[Ahijah the Shilonite]] — old and blind; *I am sent to you with heavy news*; the sentence on Jeroboam's house and
+  on Israel (14:4–16)
+- [[Abijah (son of Jeroboam)]] — the sick child; *some good thing toward Yahweh*; the only one of the house to come to
+  the grave (14:1, 12–13, 17–18)
+- [[Jeroboam (son of Nebat)]] — *you have not been as my servant David*; reigns twenty-two years and *slept with his
+  fathers* (14:7–10, 19–20)
+- [[Nadab (son of Jeroboam)]] — *reigned in his place* (14:20)
+- [[David]] — *my servant David, who kept my commandments* (14:8)
+- [[Asherah]] — *their Asherah poles* (14:15)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1029,3 +1066,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Bethel]] and [[Dan (city)]] — the two calves; the altar and the feast at Bethel (12:29–33)
 - [[Bethel]] — the altar split; the old prophet's house and grave (13:1–32)
 - [[Samaria]] — *the cities of Samaria*, named before the city (13:32)
+- [[Shiloh]] — Ahijah's house, where Jeroboam's wife comes in disguise (14:2, 4)
+- [[Tirzah (city)]] — the king's house; the child dies at its threshold (14:17)
+- [[The Euphrates]] — *beyond the River* (14:15)

@@ -10,7 +10,7 @@ tags: [connection]
 - [[David, Nabal, and Abigail]] — **1 Samuel 25:22, 34** — David's vow against Nabal's house: *if I leave of all that
   belongs to him by the morning light so much as one who urinates on a wall* (22), and repeated to Abigail: *surely
   there wouldn't have been left to Nabal by the morning light so much as one who urinates on a wall* (34). (Stored WEB.)
-- **1 Kings 14:10** *(WEB checked; not yet ingested)* — Ahijah against Jeroboam: *I will bring evil on the house of
+- [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:10** — Ahijah against Jeroboam: *I will bring evil on the house of
   Jeroboam, and will cut off from Jeroboam everyone who urinates on a wall*.
 - **1 Kings 16:11** *(WEB checked; not yet ingested)* — Zimri against Baasha: *he attacked all the house of Baasha. He
   didn't leave him a single one who urinates on a wall among his relatives or his friends.*
@@ -30,7 +30,7 @@ against [[Nabal]]'s house, and four times in the Books of Kings for the eradicat
 | Verse | Speaker | Target house | Carried out? |
 |---|---|---|---|
 | **1 Samuel 25:22, 34** | [[David]] | [[Nabal]]'s house | No — stopped by [[Abigail (wife of David)]]; Yahweh strikes Nabal alone (25:38) |
-| **1 Kings 14:10** | Ahijah the prophet | Jeroboam's house | Yes, by Baasha (1 Kings 15:29, recalled) |
+| **1 Kings 14:10** | [[Ahijah the Shilonite]] | Jeroboam's house | Yes, by Baasha (1 Kings 15:29, stored WEB) |
 | **1 Kings 16:11** | Narrator (of Zimri) | Baasha's house | Yes, by Zimri |
 | **1 Kings 21:21** | Elijah | Ahab's house | Yes, by Jehu |
 | **2 Kings 9:8** | Prophet sent by Elisha | Ahab's house | Yes, by Jehu |
@@ -45,6 +45,16 @@ and David himself later acknowledges that executing his vow would have been *blo
 Note also the subtle royal irony in 1 Samuel 25: Nabal feasts *like the feast of a king* (25:36), and David vows against
 him the very phrase Kings reserves for fallen royal houses.
 
+### 1 Kings 14:10 now ingested
+
+In [[Ahijah's Word Against Jeroboam]] the idiom comes with two others. *He who is shut up and he who is left at large*
+(*ʿāṣûr wəʿāzûḇ*) is Moses' merism for everyone (Deuteronomy 32:36), and stands again at 21:21 and 2 Kings 9:8 against
+Ahab's house and at 2 Kings 14:26. *I will utterly sweep away the house of Jeroboam, as a man sweeps away dung*
+(*gālāl*, only here in the WLC) is kept, without the dung, against Baasha (16:3) and Ahab (21:21). The same three
+houses are given to the dogs and the birds; see [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
+Source: stored WEB Deuteronomy 32:36; 1 Kings 14:10–11; 16:3; 21:21. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-11.
+
 ## Significance
 
 - The rare idiom sharpens the moral stakes of [[David, Nabal, and Abigail]]: what David nearly does in private anger is
@@ -55,4 +65,4 @@ him the very phrase Kings reserves for fallen royal houses.
 
 Sources: stored WEB 1 Samuel 25:22, 34, 36–39. 1 Kings 14:10; 16:11; 21:21; 2 Kings 9:8 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew of 1 Samuel 25:22, 34 from WLC (OpenScriptures morphhb), 2026-11-30. The
-six-verse canonical count and 1 Kings 15:29 are recalled, not exhaustively checked across the full WLC.
+six-verse count (lemma 8366) was checked across all 39 WLC files on 2026-12-11; 1 Kings 15:29 from stored WEB.

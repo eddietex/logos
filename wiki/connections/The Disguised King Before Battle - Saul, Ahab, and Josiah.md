@@ -24,7 +24,8 @@ tags: [connection]
 (lemma 2664, *to search*; *hithpael*, *let oneself be searched for / disguise oneself*) occurs in only four narratives:
 1 Samuel 28:8 (*wayyiṯḥappēś*), 1 Kings 20:38 (*wayyiṯḥappēś*), 1 Kings 22:30 // 2 Chronicles 18:29 (*hiṯḥappēś …
 wayyiṯḥappēś*), and 2 Chronicles 35:22 (*hiṯḥappēś*). (Jeroboam's wife disguising herself to visit the prophet Ahijah in
-1 Kings 14:2 uses a different verb, *hištannîṯ*, from *šānâ*, *change*.)
+1 Kings 14:2 uses a different verb, *hištannîṯ*, from *šānâ*, *change*, the only hithpael of that verb in the WLC; see
+[[Ahijah's Word Against Jeroboam]].)
 
 **Three kings shed their royal appearance on the eve of a fatal battle:**
 

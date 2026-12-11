@@ -411,6 +411,15 @@ of Samaria* (2 Kings 23:18, WEB checked; not yet ingested). See [[The Man of God
 [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and [[Carry Up My Bones - Joseph's Oath and Its Keeping]].
 Source: stored WEB 1 Kings 13:1–34.
 
+### *He only of Jeroboam will come to the grave* — 1 Kings 14:11–18
+
+Against *the dogs will eat … the birds of the sky will eat* (14:11) stands one burial: *All Israel will mourn for him
+and bury him; for he only of Jeroboam will come to the grave* (14:13). The narrator calls the burial, not the death,
+the fulfilment: *All Israel buried him and mourned for him, according to Yahweh's word* (14:18). The same words were
+said of Samuel (1 Samuel 25:1; 28:3). See [[Ahijah's Word Against Jeroboam]] and
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -557,6 +566,7 @@ Source: stored WEB 1 Kings 13:1–34.
   city*.
 -  [[The Man of God from Judah]] — 1 Kings 13:22, 30–31; *not … the tomb of your fathers*; *Lay my bones beside his
   bones*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:11–18; *he only of Jeroboam will come to the grave*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

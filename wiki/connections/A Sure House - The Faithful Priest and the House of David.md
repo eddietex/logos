@@ -86,3 +86,10 @@ in Zadok, 1 Kings 2:35), and in 1 Kings to a king whose line is to rule beside D
 Shiloh, Eli's sanctuary. Jeroboam's offer is conditional, *if you will listen to all that I command you* (11:38). Source:
 stored WEB 1 Samuel 2:35; 22:14; 25:28; 2 Samuel 7:16; 1 Kings 2:35; 11:29, 38. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-11.
+
+### 1 Kings 14:7–11 now ingested
+
+The condition of 11:38 returns in [[Ahijah's Word Against Jeroboam]] as a verdict. *Because I exalted you … and tore
+the kingdom away from David's house, and gave it you; and yet you have not been as my servant David, who kept my
+commandments* (14:7–8). The *sure house* offered *if you will listen* is not built; it is to be swept away *as a man
+sweeps away dung, until it is all gone* (14:10). Source: stored WEB 1 Kings 11:38; 14:7–10.

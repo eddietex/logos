@@ -691,6 +691,15 @@ and asks to lie beside him (13:20–32). Deception in a prophet's mouth, with an
 Deuteronomy's tests leave open. See [[The Man of God from Judah]], [[Old Prophet (of Bethel)]], and
 [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB 1 Kings 13:1–34.
 
+### *Why do you pretend to be another?* — 1 Kings 14:2–6
+
+*Disguise yourself, so that you won't be recognized as Jeroboam's wife* (14:2). The king's wife is sent to deceive a
+prophet, and the deception fails before she reaches the door: *Come in, Jeroboam's wife! Why do you pretend to be
+another?* (14:6). *Mitnakkērâ*, *making herself a stranger*, is Joseph's verb before his brothers (Genesis 42:7); and
+the scene inverts Isaac's, where a disguise before an old man who could not see succeeded (Genesis 27). See
+[[Ahijah's Word Against Jeroboam]] and [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]. Source:
+stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -960,6 +969,7 @@ Deuteronomy's tests leave open. See [[The Man of God from Judah]], [[Old Prophet
 - [[Samson's Riddle]] — Judges 14:6, 9, 15–17; the parents not told, and *Entice your husband*.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:20–26; the children exchanged at midnight; *neither mine nor yours*.
 - [[The Man of God from Judah]] — 1 Kings 13:18; *an angel spoke to me by Yahweh's word … He lied to him*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *disguise yourself*; *Why do you pretend to be another?*
 
 ## Related themes
 

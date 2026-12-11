@@ -909,6 +909,14 @@ death did not turn him. See [[The Man of God from Judah]] and [[The Sins of Jero
 Source: stored WEB 1 Kings 13:1–34. WEB 2 Kings 17:13; Jonah 3:10 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *With which he has made Israel to sin* — 1 Kings 14:16
+
+The refrain begins: *He will give Israel up because of the sins of Jeroboam, which he has sinned, and with which he
+has made Israel to sin* (14:16). The hiphil of *ḥāṭāʾ*, *cause to sin*, with Jeroboam's name stands from here in
+twenty-one verses to 2 Kings 23:15. A king's sin is now the people's, and the people's end. See
+[[Ahijah's Word Against Jeroboam]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1
+Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1232,6 +1240,7 @@ Source: stored WEB 1 Kings 13:1–34. WEB 2 Kings 17:13; Jonah 3:10 checked at b
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:30; *This thing became a sin*.
 -  [[The Man of God from Judah]] — 1 Kings 13:33–34; *didn't return from his evil way*; *This thing became sin to the
   house of Jeroboam*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:16; *the sins of Jeroboam … with which he has made Israel to sin*.
 
 ## Related themes
 

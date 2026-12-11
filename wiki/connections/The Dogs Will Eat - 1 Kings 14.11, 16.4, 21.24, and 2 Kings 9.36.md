@@ -1,0 +1,60 @@
+---
+type: connection
+subtype: idiom
+tags: [connection]
+---
+# The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36
+
+## Passages involved
+
+- **Deuteronomy 28:26** — the covenant curse: *Your dead body will be food to all birds of the sky, and to the animals
+  of the earth; and there will be no one to frighten them away* (stored WEB)
+- [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:11** — *The dogs will eat he who belongs to Jeroboam who dies in
+  the
+  city; and the birds of the sky will eat he who dies in the field: for Yahweh has spoken it*
+- **1 Kings 16:4** *(not yet ingested; stored WEB)* — against Baasha: *The dogs will eat Baasha's descendants who die
+  in
+  the city; and he who dies of his in the field, the birds of the sky will eat*
+- **1 Kings 21:23–24** *(not yet ingested; stored WEB)* — against Jezebel and Ahab: *The dogs will eat he who dies of
+  Ahab in the city; and the birds of the sky will eat he who dies in the field*
+- **2 Kings 9:10, 36** *(not yet ingested; WEB checked)* — *The dogs will eat Jezebel on the plot of ground of
+  Jezreel,
+  and there shall be no one to bury her*; and its fulfilment, *This is Yahweh's word*
+- **Jeremiah 15:3; 16:4** *(not yet ingested; WEB checked)* — *the dogs to tear, the birds of the sky*; *they will not
+  be
+  lamented, neither will they be buried. They will be as dung*
+
+## Analysis
+
+**A fixed form.** In the WLC *dogs* (*kəlāḇîm*), *birds* (*ʿôp̄*), and *eat* share only four verses: 1 Kings 14:11;
+16:4;
+21:24; and Jeremiah 15:3. The three in Kings are one sentence in three mouths — Ahijah's against Jeroboam, Jehu son of
+Hanani's against Baasha, Elijah's against Ahab — each split between *the city* and *the field*: those who die in the
+city
+to the dogs, those who die in the field to the birds. Jezebel alone is given to the dogs (21:23; 2 Kings 9:10, 36).
+The
+same three houses are sentenced with *everyone who urinates on a wall* (14:10; 16:11; 21:21); see
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]].
+
+**What it means.** The threat is not death but what follows it: no burial. Deuteronomy's curse makes the unburied body
+*food to all birds of the sky* (28:26). In 1 Kings 14 the point is made by its exception: *he only of Jeroboam will
+come
+to the grave* (14:13), the son in whom *some good thing toward Yahweh* was found. In 2 Kings 9 it is made by the order
+to bury Jezebel, *for she is a king's daughter*, and the finding that they *found no more of her than the skull, the
+feet, and the palms of her hands* (9:34–35). The
+dogs' place in the Hebrew Bible is the street and the refuse: *you shall cast it to the dogs* (Exodus 22:31; see
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]]).
+
+## Significance
+
+- The formula ties the northern dynasties into one story. Each is sentenced in the same words as the one before, and
+  the
+  word against Baasha says so: *I will make your house like the house of Jeroboam the son of Nebat* (16:3). See
+  [[Judgment]], [[Burial and the Grave]], and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
+
+Sources: stored WEB Exodus 22:31; Deuteronomy 28:26; 1 Kings 14:10–13; 16:3–4, 11; 21:21–24. WEB 2 Kings 9:10, 34–36;
+Jeremiah 15:3; 16:4 checked at bible-api.com (`translation=web`), 2026-12-11.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *keleḇ* with *ʾāḵal* in 1 Kings 14:11; 16:4; 21:23, 24;
+2
+Kings 9:10, 36; Exodus 22:30 (WLC); Jeremiah 15:3; with *ʿôp̄* as well, only 1 Kings 14:11; 16:4; 21:24; Jeremiah
+15:3.

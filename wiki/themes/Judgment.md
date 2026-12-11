@@ -1414,6 +1414,15 @@ from off the surface of the earth* (13:34). The faithful messenger's one disobed
 [[The Man of God from Judah]], [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
 [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]]. Source: stored WEB 1 Kings 13:1–34.
 
+### *As a man sweeps away dung* — 1 Kings 14:10–16
+
+The sentence on Jeroboam's house is total: *everyone who urinates on a wall, he who is shut up and he who is left at
+large*, the house swept away *as a man sweeps away dung, until it is all gone*, its dead to the dogs and the birds
+(14:10–11); a king raised up to cut it off (14:14); and Israel rooted up and scattered (14:15–16). See
+[[Ahijah's Word Against Jeroboam]], [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]], and
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1886,6 +1895,7 @@ from off the surface of the earth* (13:34). The faithful messenger's one disobed
 - [[Ahijah's Torn Garment]] — 1 Kings 11:31–39; *because that they have forsaken me*; *I will afflict the offspring of David for this, but
   not forever*.
 - [[The Man of God from Judah]] — 1 Kings 13:2, 22, 34; the altar, the man of God, and the house of Jeroboam sentenced.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:10–16; *as a man sweeps away dung*; the dogs and the birds.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

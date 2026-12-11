@@ -1246,6 +1246,13 @@ one is claimed by both mothers, and the king orders him cut in two (3:25). The w
 the case: the one who would keep him alive at the cost of losing him is his mother (3:26–27). See [[Solomon Judges Between Two Mothers]]. Source:
 stored WEB 1 Kings 3:16–28. Hebrew WLC, 2026-12-10.
 
+### A death that is a mercy — 1 Kings 14:12–13
+
+The sick child will die as his mother reaches the city — and his death is the one kindness in the oracle: *he only of
+Jeroboam will come to the grave, because in him there is found some good thing toward Yahweh* (14:13). The rest of the
+house will die and lie unburied (14:11). See [[Ahijah's Word Against Jeroboam]] and [[Abijah (son of Jeroboam)]].
+Source: stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1776,6 +1783,7 @@ stored WEB 1 Kings 3:16–28. Hebrew WLC, 2026-12-10.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:19–27; the dead child and the living; *in no way kill him*.
 - [[The Death of Solomon]] — 1 Kings 11:43; a death told without the verb *died*, without an age, and without a
   deathbed; the length of days promised with an *if* at Gibeon (3:14) is not said to have been given or withheld.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:12–13, 17; the child's death, the sign and the mercy.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

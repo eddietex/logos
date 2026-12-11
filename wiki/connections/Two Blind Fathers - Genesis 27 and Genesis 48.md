@@ -19,6 +19,8 @@ tags: [connection]
 - **Hebrews 11:20–21** — the two blessings named in consecutive verses, **both as acts of faith**
 - Compare [[The Younger Son Before an Aged Father - Genesis 27, Genesis 48, and 1 Kings 1]] — **1 Kings 1:11–31** — a
   third aged father and a younger son, with no blindness and no disguise: [[Nathan and Bathsheba Before David]]
+- Compare [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]] — **1 Kings 14:4–6** — a disguise before
+  an old man who could not see, and this time seen through: [[Ahijah's Word Against Jeroboam]]
 
 ## Analysis
 

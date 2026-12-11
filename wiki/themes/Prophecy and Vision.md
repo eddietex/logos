@@ -458,6 +458,16 @@ prophet stakes his bones on it, *will surely happen* (13:32). Fulfilled in 2 Kin
 ingested). See [[The Man of God from Judah]], [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
 [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB 1 Kings 13:1–34.
 
+### Told beforehand — 1 Kings 14:1–18
+
+A blind prophet is told by Yahweh who is coming to him and what she will pretend: *Behold, Jeroboam's wife is coming
+to inquire of you concerning her son … she will pretend to be another woman* (14:5). He names her before she speaks,
+and gives a near sign for a far word: the child will die when her feet enter the city (14:12), and the house and the
+kingdom will fall after (14:10–16). The narrator calls the burial fulfilled, *according to Yahweh's word, which he
+spoke by his servant Ahijah the prophet* (14:18). See [[Ahijah's Word Against Jeroboam]] and
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]. Source:
+stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -730,6 +740,8 @@ ingested). See [[The Man of God from Judah]], [[Josiah by Name - 1 Kings 13.2 an
 - [[The Kingdom Divided]] — 1 Kings 12:15, 22–24; Ahijah's word established; Shemaiah's oracle.
 -  [[The Man of God from Judah]] — 1 Kings 13:1–32; *Altar! Altar!*; Josiah named before his birth; *I also am a prophet
   as you are … He lied to him*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:5–18; the prophet told beforehand, and the child's death as the
+  sign.
 
 ## Related themes
 

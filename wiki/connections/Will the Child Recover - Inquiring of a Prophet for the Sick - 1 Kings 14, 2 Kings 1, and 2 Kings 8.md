@@ -1,0 +1,58 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8
+
+## Passages involved
+
+- [[Saul Comes to the Seer]] — **1 Samuel 9:6–8** — *if we go, what should we bring the man? … there is not a present
+  to
+  bring to the man of God*
+- [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:1–18** — Jeroboam's son sick; his wife sent with bread, cakes, and
+  honey to *inquire* of Ahijah *what will become of the child*
+- **2 Kings 1:2–17** *(not yet ingested; WEB checked)* — Ahaziah, *sick*, sends *to inquire of Baal Zebub, the god of
+  Ekron, whether I will recover of this sickness*; Elijah meets the messengers
+- **2 Kings 8:7–15** *(not yet ingested; WEB checked)* — Ben Hadad, *sick*, sends Hazael with *a present … forty
+  camels'
+  burden* to *inquire of Yahweh by* Elisha, *Will I recover from this sickness?*
+
+## Analysis
+
+**The scene.** Three kings in Kings fall sick, or have a son fall sick, and each sends someone else to ask a prophet
+or
+a god what will happen. None goes himself. In the WLC *dāraš*, *inquire*, stands with *ḥālâ*, *be sick*, only at 1
+Kings 14:5 and 2 Kings 1:2; with *ḥāyâ*, *recover*, at 2 Kings 1:2 and 8:8.
+
+| | **Jeroboam** (1 Kings 14) | **Ahaziah** (2 Kings 1) | **Ben Hadad** (2 Kings 8) |
+|---|---|---|---|
+| **who is sick** | his son Abijah | himself, after a fall | himself |
+| **who is sent** | his wife, disguised | messengers | Hazael |
+| **to whom** | Ahijah, Yahweh's prophet | Baal Zebub, the god of Ekron | Elisha, *the man of God* |
+| **the gift** | ten loaves, cakes, a jar of honey | — | *every good thing of Damascus, forty camels' burden* |
+| **the answer** | *the child will die* (14:12) | *You will surely die* (1:4) | *You will surely recover; however … he will surely die* (8:10) |
+| **the outcome** | the child dies at the threshold (14:17) | Ahaziah dies (1:17) | Hazael smothers him and reigns (8:15) |
+
+Every answer is death. The sickness is never the subject of the oracle; it is the occasion for a word about the king's
+house, or his god, or his successor. Ahijah's answer carries the sentence on Jeroboam's house; Elijah's turns on *Is
+it
+because there is no God in Israel?* (2 Kings 1:3); Elisha's names the man who will reign next.
+
+**The gift.** Saul's servant has *the fourth part of a shekel of silver* for the seer (1 Samuel 9:8). Jeroboam's wife
+brings a commoner's present to fit her disguise. Ben Hadad's forty camels are a king's. The prophet's answer does not
+vary
+with the gift.
+
+## Significance
+
+- The pattern sets the prophet over the king: a king who cannot see what will become of his own house must send to ask
+  it. Ahijah, who promised Jeroboam the kingdom (11:29–39), is the one he sends to. See [[Prophecy and Vision]],
+  [[Life and Death]], [[Ahijah the Shilonite]], [[Jeroboam's Wife]], and [[Abijah (son of Jeroboam)]].
+
+Sources: stored WEB 1 Samuel 9:6–8; 1 Kings 11:29–39; 14:1–18. WEB 2 Kings 1:2–4, 17; 8:7–10, 13–15 checked at
+bible-api.com
+(`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-11: *dāraš* with *ḥālâ* only 1 Kings 14:5 and 2 Kings 1:2; *dāraš* with *ḥāyâ* at 2 Kings 1:2;
+8:8;
+Amos 5:4, 6, 14; Psalms 22:27; 69:33.

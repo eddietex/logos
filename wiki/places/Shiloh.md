@@ -146,6 +146,15 @@ he spoke concerning the house of Eli in Shiloh* (2:27). Jeroboam's wife will fin
 The text draws no line between Shiloh's priests and Shiloh's prophet. See [[Ahijah the Shilonite]] and
 [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 2:27; 11:29; 14:2.
 
+### Ahijah's house — 1 Kings 14:2–4
+
+Jeroboam sends his wife *to Shiloh. Behold, Ahijah the prophet is there* (14:2), and she *went to Shiloh, and came to
+Ahijah's house* (14:4). It is the last time the town is named in Kings; *the Shilonite* recurs at 15:29. The prophet
+there is old, and *his eyes were set* — *qāmû ʿênāyw*, said in the WLC only of him and of Eli, who sat at Shiloh's
+gate when the ark was lost (1 Samuel 4:15). See [[Ahijah's Word Against Jeroboam]] and
+[[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3; in Eli's title.
@@ -169,6 +178,8 @@ The text draws no line between Shiloh's priests and Shiloh's prophet. See [[Ahij
 - [[The Land Surveyed at Shiloh]] — Joshua 18:1–10.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; named only; *the house of Eli in Shiloh*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:29; *Ahijah the Shilonite*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–4; Ahijah's house.
+- [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]
 
 ## Related places
 - [[Ramah]] — Elkanah's home, from which the family goes up yearly (1 Samuel 1:3, 19).
@@ -183,3 +194,4 @@ The text draws no line between Shiloh's priests and Shiloh's prophet. See [[Ahij
 - Hannah's song; the child serves Yahweh before Eli — 1 Samuel 2:1–11, [[The Song of Hannah]]
 - Possibly *Yahweh's house*, the Levite's stated destination — Judges 19:18, [[The Levite's Concubine at Gibeah]]
 - The Tent is set up, the written survey is returned, and Joshua casts lots before Yahweh (1, 9–10).
+- Jeroboam's wife comes in disguise to Ahijah's house and is named at the door — 1 Kings 14:2–16, [[Ahijah's Word Against Jeroboam]]

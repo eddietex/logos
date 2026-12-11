@@ -1521,6 +1521,14 @@ Ahijah promised in Jerusalem (11:36) is what is left. See [[The Kingdom Divided]
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *My servant David, who kept my commandments* — 1 Kings 14:8
+
+In Ahijah's word against Jeroboam he is the measure Jeroboam failed: *you have not been as my servant David, who kept
+my commandments, and who followed me with all his heart, to do that only which was right in my eyes* (14:8), the
+condition of 11:38 returned as a verdict. Kings will add its own reservation at 15:5, *except only in the matter of
+Uriah the Hittite* (stored WEB; not yet ingested). See [[Ahijah's Word Against Jeroboam]] and
+[[A Sure House - The Faithful Priest and the House of David]]. Source: stored WEB 1 Kings 11:38; 14:8; 15:5.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1913,6 +1921,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
   to this day*.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:26; *Now the kingdom will return to David's house*.
 - [[The Man of God from Judah]] — 1 Kings 13:2; *a son will be born to David's house, Josiah by name*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:8; *you have not been as my servant David*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

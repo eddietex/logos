@@ -280,7 +280,8 @@ the priest of Bethel *flee away into the land of Judah, and there eat bread* (Am
 - [[Bethel from Jacob's Pillar to Jeroboam's Calf]]
 - [[As White as Snow - Moses' Hand, Miriam, and Gehazi]]
 - [[Carry Up My Bones - Joseph's Oath and Its Keeping]]
-- 1 Kings 14:10–11; 15:29; 16:24; 20:35–36 *(not yet ingested; stored WEB)*
+- [[Ahijah's Word Against Jeroboam]] (1 Kings 14:10–11) — the sentence of 13:34 dated
+- 1 Kings 15:29; 16:24; 20:35–36 *(not yet ingested; stored WEB)*
 -  2 Kings 17:13, 24–26; 21:24; 23:15–20; Jeremiah 22:18; Lamentations 1:18; Amos 3:14; 7:10–17; 9:1; Jonah 3:10; 2
   Chronicles 9:29; 26:16–21; Galatians 1:8 *(not yet ingested; WEB checked at bible-api.com)*
 

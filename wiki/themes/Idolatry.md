@@ -769,6 +769,14 @@ Jeroboam … with which he made Israel to sin*. See [[Jeroboam's Golden Calves]]
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus 32:4, 8; 1 Kings 11:7; 12:25–33.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Other gods, molten images* — 1 Kings 14:9, 15
+
+The prophet names what the narrator called *two calves of gold* (12:28): *you have gone and made for yourself other
+gods, molten images* (*massēḵôṯ*, the word of the calf at Sinai, Exodus 32:4), *to provoke me to anger, and have cast
+me behind your back* (14:9). The sentence on Israel names a second cause, *their Asherah poles* (14:15), the first in
+Kings. See [[Ahijah's Word Against Jeroboam]] and [[Asherah]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -934,6 +942,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   high places before Jerusalem.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *have worshiped Ashtoreth … Chemosh … and Milcom*.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:28–30; two calves of gold; *behold your gods, Israel*.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:9, 15; *other gods, molten images*; *their Asherah poles*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

@@ -105,6 +105,27 @@ Jeroboam, even to cut it off, and to destroy it from off the surface of the eart
 [[The Man of God from Judah]] and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB 1 Kings
 12:26; 13:1–34.
 
+### *You have not been as my servant David* — 1 Kings 14:1–20
+
+When his son Abijah falls sick, he sends his wife to Shiloh in disguise, to *Ahijah the prophet … who said that I
+would be king over this people* (14:2) — the word of 11:29–39, recalled without its condition. He does not go himself.
+The blind prophet, told by Yahweh who is coming, names her at the door and sends her back with the word against him:
+*Because I exalted you from among the people, and made you prince over my people Israel, and tore the kingdom away
+from David's house, and gave it you; and yet you have not been as my servant David* (14:7–8). The *if* of 11:38 — *if
+you will listen … as David my servant did … I will build you a sure house* — comes back as the charge. The calves are
+*other gods, molten images*, and *you have cast me behind your back* (14:9). His house is to be cut off to the last
+male, *as a man sweeps away dung*, and its dead left to the dogs and the birds (14:10–11); the son who is sick will
+die as his mother reaches home, the only one of the house to *come to the grave* (14:12–13); a king will be raised up
+to cut off the house (14:14); and Israel will be rooted up and scattered *beyond the River* *because of the sins of
+Jeroboam, which he has sinned, and with which he has made Israel to sin* (14:15–16) — the first of the refrain. The
+child dies at the threshold of his house in Tirzah (14:17); the move from Shechem (12:25) is not told. *The rest of
+the acts of Jeroboam, how he fought, and how he reigned* are in *the book of the chronicles of the kings of Israel*;
+he reigned twenty-two years, *slept with his fathers, and Nadab his son reigned in his place* (14:19–20). See
+[[Ahijah's Word Against Jeroboam]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]], and
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -120,6 +141,8 @@ Jeroboam, even to cut it off, and to destroy it from off the surface of the eart
   the eighth month and goes up to the altar at Bethel to burn incense — 1 Kings 12:26–33, [[Jeroboam's Golden Calves]]
 -  At the altar in Bethel his hand withers and is restored; he does not turn, and makes more priests — 1 Kings 13:1–10,
   33–34, [[The Man of God from Judah]]
+- Sends his wife in disguise to Ahijah about his sick son; receives through her the sentence on his house; reigns
+  twenty-two years and dies; Nadab succeeds — 1 Kings 14:1–20, [[Ahijah's Word Against Jeroboam]]
 
 ## Appears in
 
@@ -147,6 +170,10 @@ Jeroboam, even to cut it off, and to destroy it from off the surface of the eart
   *didn't return from his evil way*.
 - [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]
 - [[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]]
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:1–20; *you have not been as my servant David*; *with which he has
+  made Israel to sin*.
+- [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
+- [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
 
 ## Related people
 
@@ -162,6 +189,9 @@ Jeroboam, even to cut it off, and to destroy it from off the surface of the eart
 - [[Aaron]] — whose calf's words he repeats (Exodus 32:4; 1 Kings 12:28)
 - [[Man of God (of Jeroboam's time)]] — cries against his altar and heals his hand (13:1–10)
 - [[Josiah (son of Amon)]] — the son of David's house named against his altar (13:2)
+- [[Jeroboam's Wife]] — sent in disguise to Ahijah (14:2–17)
+- [[Abijah (son of Jeroboam)]] — the son who fell sick and died, *some good thing toward Yahweh* (14:1, 13)
+- [[Nadab (son of Jeroboam)]] — *reigned in his place* (14:20)
 
 ## Themes associated
 

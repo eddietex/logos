@@ -24,16 +24,27 @@ composition date is asserted.
 
 **Joshua 12:1–24 — the list of kings.** Its king closes the list, *the king of Tirzah, one: all the kings thirty-one* (12:24). This is the verse this page already cited; it is now ingested. See [[The Kings Struck Down]].
 
+**1 Kings 14:17 — the king's house.** *Jeroboam's wife arose and departed, and came to Tirzah. As she came to the
+threshold of the house, the child died* (14:17). It is Tirzah's first appearance in Kings, as the seat of the northern
+king; at 12:25 Jeroboam *built Shechem … and lived in it*, and the move is not told. It stays the royal city — Baasha
+*lived in Tirzah* (15:21), Elah and Zimri reign there (16:8–15), and Omri *reigned six years in Tirzah* before he
+built Samaria (16:23–24, stored WEB; not yet ingested). See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1
+Kings 12:25; 14:17; 15:21; 16:8–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 
 - [[My Dove Is Unique]] — Song of Solomon 6:4; a comparison for beauty.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted last.
+- [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:17; the king's house, where the child dies.
 
 ## Related places
 
 - [[Jerusalem]] — paired with Tirzah in the same line of praise (Song 6:4).
+- [[Shechem (city)]] — Jeroboam's first seat (1 Kings 12:25), before Tirzah.
+- [[Samaria]] — the capital that succeeds it (1 Kings 16:23–24).
 
 ## Events here
 
 - No event is set here in the ingested unit; the city is named in a simile.
 - Its king counted last (12:24).
+- The child Abijah dies as his mother reaches the threshold of the king's house — 1 Kings 14:17, [[Ahijah's Word Against Jeroboam]]

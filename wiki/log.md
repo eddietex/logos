@@ -35597,3 +35597,66 @@ in 1 Kings 13. WEB from the stored books; 2 Kings 6:22; 13:21; 14:23–24; 17:13
 44:28; Joshua 1:18; Numbers 20:24; Exodus 32:11; Deuteronomy 9:9; 1 Chronicles 22:9; 2 Chronicles 9:29; 13:9; 26:16–21;
 Luke 1:13, 31; Galatians 1:8 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean
 (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 14.1-20 — Ahijah's Word Against Jeroboam
+
+Unattended run (`/ingest auto`). Created [[Ahijah's Word Against Jeroboam]] (1 Kings 14:1–20): Jeroboam's son Abijah
+falls sick; the king sends his wife in disguise to Shiloh with bread, cakes, and honey; Ahijah, old and blind, is told
+by Yahweh who is coming and greets her at the door, *Come in, Jeroboam's wife! Why do you pretend to be another?*; the
+oracle returns the condition of 11:38 as a verdict, *you have not been as my servant David*, calls the calves *other
+gods, molten images*, sentences the house to be swept away *as a man sweeps away dung* and left to the dogs and birds,
+spares the child only a grave, *because in him there is found some good thing toward Yahweh*, and scatters Israel
+*beyond the River* for *the sins of Jeroboam … with which he has made Israel to sin*; the child dies on the threshold
+at Tirzah; the reign formula closes Jeroboam's twenty-two years. New people: [[Jeroboam's Wife]],
+[[Abijah (son of Jeroboam)]], [[Nadab (son of Jeroboam)]]. New connections:
+[[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]], and
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Revised: [[1 Kings]] (box checked, overview
+paragraph, key themes, people, places); people [[Jeroboam (son of Nebat)]] (new section, timeline, appears in, related
+people), [[Ahijah the Shilonite]] (new section; *none of those is ingested yet* corrected), [[David]], [[Asherah]]
+(new sections); places [[Shiloh]], [[Tirzah (city)]], [[The Euphrates]] (new sections, appears in, events); themes
+[[Prophecy and Vision]], [[Deception]], [[Seeing and Being Seen]], [[Idolatry]], [[Sin]], [[Judgment]],
+[[Life and Death]], [[Burial and the Grave]], [[Mourning and Lament]], [[Land and Sojourning]] (new section and key
+passage each); connections [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]] (14:10 linked,
+new section, six-verse count now checked), [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]] (14:16 linked,
+new paragraph), [[A Sure House - The Faithful Priest and the House of David]] (new section),
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]] and [[Two Blind Fathers - Genesis 27 and Genesis 48]]
+(linked); passages [[The Man of God from Judah]] and [[Ahijah's Torn Garment]] (*not yet ingested* references replaced
+with links), [[The Ark Is Captured]] and [[The Stolen Blessing]] (cross-reference added). Indexes:
+[[books/index|Books]] (1 Kings 31 / 50); people (Abijah new in A–E, Jeroboam's Wife new in F–M, Nadab new in N–Z;
+Jeroboam, Ahijah, Asherah, David revised); places (Shiloh, Tirzah, Euphrates revised); ten theme rows; connections
+(Eyes Set by Age and The Dogs Will Eat new in D–H, Will the Child Recover new in T–Z; five rows revised); and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 607 passages, 545 people, 682 places, 88 themes, 1255
+connections).
+
+Judgment calls: boundary 14:1–20 as planned; *at that time* (14:1) opens the scene and 14:19–20, Jeroboam's closing
+formula, stays with the last story told of him; 14:21 turns to Judah. Title as planned; 2 Chronicles does not tell the
+story, so no collision. Page names: `Jeroboam's Wife` follows `Job's Wife` (unnamed, known by her relation); `Abijah
+(son of Jeroboam)` because `Abijah (son of Samuel)` exists and Chronicles' king Abijah (Kings' Abijam) is ahead;
+`Nadab (son of Jeroboam)` because `Nadab (son of Aaron)` exists, created now from 14:20 and to be filled at 15:25–31.
+No page for the *book of the chronicles of the kings of Israel* (14:19), first cited here; noted on the passage page.
+The Abijah/Bathsheba's-child comparison and the Joseph *mitnakkēr* echo went into the passage and person pages rather
+than new connections. Connections Index D–H is the largest subindex (now 321 lines against 202–298 for the others);
+the ranges were not redrawn in this pass.
+
+Flagged, recorded, and left open: *when your feet enter into the city* (14:12) against *as she came to the threshold
+of the house* (14:17); *above all who were before you* (14:9) said of the first northern king; Jeroboam's seat at
+Shechem (12:25) and his house at Tirzah (14:17), with no move told. Reported, not adopted: the readings of *zeh hayyôm
+ûmeh gam-ʿattâ* (14:14); Nadab and Abijah as an echo of Nadab and Abihu; the Greek tradition's alternative story after
+12:24 naming the wife *Ano* (recalled, not verified); Matthew 11:7 as an echo of the reed of 14:15.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *šānâ* hithpael only 1 Kings 14:2; *nāḵar* hithpael only 1
+Kings 14:5, 6; Genesis 42:7; Proverbs 20:11; *qûm* + *ʿayin* + *rāʾâ* only 1 Kings 14:4 and 1 Samuel 4:15; *śêḇ* only
+14:4; *nikkuḏîm* only 14:3 and Joshua 9:5, 12; *baqbuq* at 14:3 and Jeremiah 19:1, 10; *dāraš* + *ḥālâ* only 1 Kings
+14:5 and 2 Kings 1:2; *dāraš* + *ḥāyâ* at 2 Kings 1:2; 8:8 and Amos and Psalms; *qôl* + *reḡel* only 14:6 and 2 Kings
+6:32; *ʾĕlōhîm ʾăḥērîm* + *massēḵâ* only 14:9; *gaw* + *ʾaḥărê* at 14:9; Ezekiel 23:35; Nehemiah 9:26; *kāʿas* hiphil
+first in Kings at 14:9; *maštîn bəqîr* in six verses (1 Samuel 25:22, 34; 1 Kings 14:10; 16:11; 21:21; 2 Kings 9:8);
+*ʿāṣûr wəʿāzûḇ* at Deuteronomy 32:36; 1 Kings 14:10; 21:21; 2 Kings 9:8; 14:26; *gālāl* only 14:10; *keleḇ* + *ʿôp̄* +
+*ʾāḵal* only 1 Kings 14:11; 16:4; 21:24; Jeremiah 15:3; *dāḇār ṭôḇ* + *māṣāʾ* at 14:13; 2 Chronicles 19:3 and others;
+*sāp̄aḏ* + *qāḇar* at 1 Samuel 25:1; 28:3; 1 Kings 13:29; 14:13, 18; Jeremiah 16:4, 6; 25:33; *qûm* hiphil + *meleḵ*
+at 14:14 among others; *nāṯaš* + *ʾăḏāmâ* at 14:15; Deuteronomy 29:27 (WLC); 2 Chronicles 7:20; Jeremiah 12:14; Amos
+9:15; *zārâ* + *nāhār* and *nûḏ* + *qāneh* only 14:15; *ʾăšērâ* + *kāʿas* only 14:15; 16:33; *Tirṣâ* first in Kings at
+14:17; *ʾĂḇiyyâ* in Kings only 14:1; Shiloh (7887) last in Kings at 14:4; *sēp̄er diḇrê hayyāmîm* first in Kings for
+Israel at 14:19. WEB from the stored books; 2 Kings 1:2–4, 17; 6:32; 8:7–10, 13–15; 9:10, 34–36; 17:6, 21–23; 2
+Chronicles 7:20; 19:3; Jeremiah 15:3; 16:4; Ezekiel 23:35; Nehemiah 9:26; Amos 9:15; Matthew 11:7 checked at
+bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
