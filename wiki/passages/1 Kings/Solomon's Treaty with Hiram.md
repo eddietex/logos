@@ -258,7 +258,8 @@ distance between the two.
 - [[Blessed Be God Who Delivered - Melchizedek and Jethro]]
 - [[An Altar of Uncut Stones - Exodus 20, Deuteronomy 27, and Joshua 8]]
 - [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]
-- 1 Kings 6:1, 7; 9:10–23; 10:9; 11:1, 5, 14, 23, 25, 28, 33; 12:4, 18; 16:31 *(not yet ingested; stored WEB)*
+- [[The Building of the Temple]] (1 Kings 6:1, 7) and [[Solomon's Cities, Forced Labor, and Fleet]] (9:10–23)
+- 1 Kings 10:9; 11:1, 5, 14, 23, 25, 28, 33; 12:4, 18; 16:31 *(not yet ingested; stored WEB)*
 - 1 Chronicles 22:2–4, 9; 2 Chronicles 2:1–18; 8:7–10; 10:18; Psalm 81:6; 110:1; Nehemiah 4:10; Ezekiel 27:9, 17; Amos
   1:9–10; Ezra 3:7; Acts 12:20 *(not yet ingested; WEB checked)*
 

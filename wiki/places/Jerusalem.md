@@ -355,6 +355,7 @@ there* (2 Chronicles 6:6, WEB checked), and Kings speaks of *the city which you 
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1; the assembly gathered to the king in Jerusalem.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:44, 48; not named; *the city which you have chosen*, toward which the
   soldier and the exile pray.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15, 19; *Jerusalem's wall* built by the levy; Solomon's building *in Jerusalem*.
 
 ## Related places
 

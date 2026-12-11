@@ -219,7 +219,8 @@ book will narrate; Chronicles adds an answer to the cases. See
 - [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]
 - [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]
 - [[Shiloh Forsaken - 1 Samuel 4, Psalm 78.60-64, and Jeremiah 7.12-14]]
-- 1 Kings 9:10, 19; 11:9–10, 36 *(not yet ingested; stored WEB)*
+- [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:10, 19) — *At the end of twenty years*; *that which Solomon desired to build*
+- 1 Kings 11:9–10, 36 *(not yet ingested; stored WEB)*
 - 2 Kings 17:18–23; 21:7–8; 23:27; 24:20; 25:9; 2 Chronicles 7:11–22; 8:6; Psalm 78:72; 101:2; Isaiah 21:4; Jeremiah
   7:12–15; 15:1; 19:8; 22:8–9; 24:9; 49:17; 50:13; Lamentations 2:15; Micah 3:12 *(not yet ingested; WEB checked)*
 

@@ -370,6 +370,18 @@ appearances against Solomon, and 2 Kings will narrate the end with the threat's 
 [[A Proverb and a Byword - Deuteronomy 28.37, 1 Kings 9.7, and Jeremiah 24.9]], and
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]].
 
+[[Solomon's Cities, Forced Labor, and Fleet]] (9:10–28) turns from the speech to the accounts. *At the end of twenty years*, Solomon gives Hiram twenty cities in
+Galilee, which Hiram rejects — *What cities are these which you have given me, my brother?* — and calls *the land of
+Cabul* (9:10–14); Chronicles has the cities go the other way (2 Chronicles 8:2). The levy's account lists what it built,
+from Yahweh's house and the Millo to Hazor, Megiddo, and Gezer, which Pharaoh had taken, burned, and given to his
+daughter as a dowry (9:15–19). The peoples Israel *were not able utterly to destroy* become *a levy of bondservants*;
+*of the children of Israel Solomon made no bondservants* (9:20–22) — set against *a levy out of all Israel* (5:13), and
+flagged. Pharaoh's daughter moves to her house; the king offers *three times per year*; *So he finished the house*
+(9:24–25). A fleet on the Red Sea, crewed by Tyrian sailors, brings four hundred and twenty talents from Ophir
+(9:26–28). Yahweh, who spoke in 9:1–9, does not act; the narrator counts and does not judge. See
+[[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]] and
+[[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -409,7 +421,7 @@ merge, or reorder them freely.
 - [x] [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53
 - [x] [[Solomon Blesses the Assembly]] — 1 Kings 8:54–66
 - [x] [[Yahweh Appears to Solomon Again]] — 1 Kings 9:1–9
-- [ ] Solomon's Cities, Forced Labor, and Fleet — 1 Kings 9:10–28
+- [x] [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28
 - [ ] The Queen of Sheba — 1 Kings 10:1–13
 - [ ] Solomon's Gold and Horses — 1 Kings 10:14–29
 - [ ] Solomon's Wives Turn His Heart — 1 Kings 11:1–13
@@ -577,6 +589,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   walked, in integrity of heart*; the throne *forever* (9:4–5)
 - [[Idolatry]], [[Curse]], and [[Judgment]] — *go and serve other gods*; *a proverb and a byword*; *all this evil*
   (9:6–9)
+- [[Slavery and Servitude]] and [[Work]] — *a levy of bondservants*; *of the children of Israel Solomon made no
+  bondservants*; *the chief officers who were over Solomon's work* (9:20–23)
+- [[Kingship and Empire]] and [[Wealth and Possessions]] — storage, chariot, and horse cities; Ophir gold (9:15–19, 28)
+- [[Brotherhood]] — Hiram's *my brother* (9:13)
+- [[Sacrifice and Offering]] and [[Festivals and First Fruits]] — *three times per year* (9:25)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -667,6 +684,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[God]] — appears to Solomon the second time and answers the prayer, with its *if* (9:2–9)
 - [[Solomon]] — addressed alone in the promise, and with his children in the threat (9:4–6)
 - [[David]] — *as David your father walked, in integrity of heart* (9:4–5)
+- [[Hiram (king of Tyre)]] — rejects the cities of Cabul, *my brother*; sends gold and sailors (9:11–14, 27)
+- [[Pharaoh (of Solomon's time)]] — takes Gezer and gives it to his daughter (9:16)
+- [[Pharaoh's Daughter (of Solomon's time)]] — comes up to her house (9:24)
+- [[The Amorites]], [[The Hittites]], [[The Perizzites]], [[The Hivites]], and [[The Jebusites]] — *a levy of
+  bondservants* (9:20–21)
+- [[Solomon]] — builds with the levy, offers three times a year, builds the fleet (9:10–28)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -713,3 +736,8 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Hamath]] and [[The Brook of Egypt]] — *from the entrance of Hamath to the brook of Egypt* (8:65)
 - [[Gibeon]] — *as he had appeared to him at Gibeon* (9:2)
 - [[Egypt]] — *who brought their fathers out of the land of Egypt* (9:9)
+- [[Galilee]] and [[Cabul]] — the twenty cities, *the land of Cabul* (9:11–13)
+- [[Millo (Jerusalem)]], [[Hazor]], [[Megiddo]], and [[Gezer]] — built by the levy (9:15)
+- [[Beth Horon]], [[Baalath]], and [[Tamar (city)]] — built by Solomon (9:17–18)
+- [[Ezion Geber]], [[Elath]], [[The Red Sea]], and [[Edom]] — the shipyard (9:26)
+- [[Ophir]] — four hundred and twenty talents (9:28)

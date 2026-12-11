@@ -724,6 +724,14 @@ house; Chronicles does, *My wife shall not dwell in the house of David king of I
 ark has come are holy* (2 Chronicles 8:11, WEB checked). See [[Solomon's Palace]] and
 [[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB 1 Kings 3:1; 7:8.
 
+### *A wedding gift to his daughter, Solomon's wife* — 1 Kings 9:16, 24
+
+The alliance of 3:1 brings Israel a city: Pharaoh took Gezer *and given it for a wedding gift* (*šillūḥîm*, *a
+sending-off*) *to his daughter, Solomon's wife* (9:16). The word is in the WLC only here, at Exodus 18:2 (Zipporah *sent
+away*), and Micah 1:14 (*a parting gift*). Then she moves into the house built for her (9:24). See [[Solomon's Cities, Forced Labor, and Fleet]] and
+[[Pharaoh's Daughter (of Solomon's time)]]. Source: stored WEB Exodus 18:2; 1 Kings 3:1; 9:16, 24. WEB Micah 1:14 checked
+at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -986,6 +994,7 @@ ark has come are holy* (2 Chronicles 8:11, WEB checked). See [[Solomon's Palace]
 - [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; Adonijah asks for Abishag *as wife*; *Ask for him the kingdom also*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; the marriage alliance with Pharaoh.
 - [[Solomon's Palace]] — 1 Kings 7:8; a house for Pharaoh's daughter, *like this porch*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16, 24; Gezer a wedding gift; Pharaoh's daughter in her house.
 
 ## Related themes
 

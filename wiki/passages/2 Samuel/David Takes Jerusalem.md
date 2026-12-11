@@ -282,7 +282,7 @@ the lists of David's sons (5:14–16; 1 Chronicles 3:5–8; 14:4–7); see
 - [[David Flees Jerusalem]] (2 Samuel 15:16), [[The Counsel of Ahithophel and Hushai]] (16:21–22), and
   [[Sheba's Revolt]] (20:3) — the ten concubines
 - 1 Chronicles 11:4–9; 14:1–7 *(not yet ingested)* — the parallels: Jebus, Joab first, Hiram, thirteen sons
-- 1 Kings 5:1–12; 9:10–15 *(not yet ingested)* — Hiram and Solomon; Millo
+- [[Solomon's Treaty with Hiram]] (1 Kings 5:1–12) and [[Solomon's Cities, Forced Labor, and Fleet]] (9:10–15) — Hiram and Solomon; Millo
 
 ## Notes
 

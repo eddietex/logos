@@ -636,6 +636,17 @@ burden returns at Shechem, *Your father made our yoke difficult* (12:4). See [[S
 [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]], and
 [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source: stored WEB 1 Kings 5:1–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *A levy of bondservants* — 1 Kings 9:20–23
+
+*Of them Solomon raised a levy of bondservants* (*mas ʿōḇēḏ*) *to this day. But of the children of Israel Solomon made no
+bondservants* (*ʿāḇeḏ*)*; but they were the men of war, his servants* (*ʿăḇāḏāyw*)*, his princes …* (9:21–22). The
+surviving peoples of the land bear Issachar's and Gezer's status (*mas ʿōḇēḏ*, Genesis 49:15; Joshua 16:10, the only other
+verses in the WLC); Israel is denied the status and given the title, *slave* and *royal servant* being one word. 9:22 is
+the claim 5:13 (*a levy out of all Israel*) and 12:4 (*Your father made our yoke difficult*) stand against; the
+tension is recorded, not resolved. Overseers again *ruled over the people* (*rāḏâ*, 9:23). See [[Solomon's Cities, Forced Labor, and Fleet]] and
+[[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB Genesis 49:15; Joshua
+16:10; 1 Kings 5:13; 9:20–23; 12:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -960,6 +971,7 @@ burden returns at Shechem, *Your father made our yoke difficult* (12:4). See [[S
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:6, 21; Adoniram over the forced labor; the kingdoms *served
   Solomon*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:13–16; a levy *out of all Israel*; the *mas* laid on Israel.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–23; *a levy of bondservants*; *of the children of Israel Solomon made no bondservants*.
 
 ## Related themes
 

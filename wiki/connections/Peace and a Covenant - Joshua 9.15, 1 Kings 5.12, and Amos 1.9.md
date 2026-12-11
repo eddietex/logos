@@ -11,8 +11,8 @@ tags: [connection]
   them live.* Stored WEB; *wayyaʿaś lāhem yəhôšuaʿ šālôm wayyiḵrōṯ lāhem bərîṯ*.
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:12** — *There was peace between Hiram and Solomon, and the two of them
   made a treaty together.* Stored WEB; *wayhî šālōm bên ḥîrām ûḇên šəlōmōh wayyiḵrəṯû ḇərîṯ šənêhem* (WLC 5:26).
-- **1 Kings 9:11–14** *(not yet ingested; stored WEB)* — twenty cities in Galilee; *What cities are these which you have
-  given me, my brother?*
+- [[Solomon's Cities, Forced Labor, and Fleet]] — **1 Kings 9:11–14** — twenty cities in Galilee; *What cities are these which you have given me, my
+  brother?* Stored WEB.
 - **Amos 1:9–10** *(not yet ingested; WEB checked)* — *For three transgressions of Tyre, yes, for four … because they
   delivered up the whole community to Edom, and didn't remember the brotherly covenant.*
 - **Deuteronomy 7:2; Exodus 23:32** (stored WEB) — *You shall make no covenant with them.*
@@ -52,3 +52,15 @@ successful, a partnership that built the temple, and to a prophet's verdict on T
 Sources: stored WEB Exodus 23:32; Deuteronomy 7:1–2; Joshua 9:14–15; 13:6; 19:29; 1 Kings 5:1, 6, 12; 9:11–14. WEB Amos
 1:9–10 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files:
 *šālôm* with *bərîṯ* in one verse (lemmas 7965, 1285); *bərîṯ ʾaḥîm*, 2026-12-10.
+
+### *My brother*, and the cities — 1 Kings 9:11–14
+
+The treaty's next appearance is a dispute. Solomon gives Hiram *twenty cities in the land of Galilee*; Hiram, displeased,
+says *What cities are these which you have given me, my brother?* and names them *the land of Cabul* (9:11–13); then he
+sends a hundred and twenty talents of gold (9:14), and later his sailors (9:27). *ʾĀḥî*, *my brother*, is the address of
+treaty partners — Ahab will say of a defeated Ben Hadad, *He is my brother* (20:32) — and it is the word in Amos'
+*brotherly covenant* (*bərîṯ ʾaḥîm*, Amos 1:9). Whether Amos has Hiram's treaty in view is still not said. The land
+promised to Asher, whose border ran to Cabul (Joshua 19:27), is here handed by Israel's king to the king of Tyre;
+Chronicles has the cities pass the other way (2 Chronicles 8:2), flagged on
+[[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 19:27;
+1 Kings 9:11–14, 27; 20:32. WEB Amos 1:9; 2 Chronicles 8:2 checked at bible-api.com, 2026-12-11.

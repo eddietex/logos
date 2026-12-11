@@ -216,7 +216,8 @@ offers no judgment on the thirteen years, and no word from Yahweh. The next ment
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
 - [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]]
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:1) — *when Solomon had finished the building of … the king's house*
-- 1 Kings 9:10, 24; 10:16–21 *(not yet ingested; stored WEB)*
+- [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:10, 24) — *At the end of twenty years*; Pharaoh's daughter comes up to her house
+- 1 Kings 10:16–21 *(not yet ingested; stored WEB)*
 - 2 Chronicles 2:1; 7:11; 8:1, 11; 9:16, 20; 1 Chronicles 22:5; Psalm 122:5; Isaiah 9:10; 22:8; 28:16; Jeremiah
   22:13–15; Amos 5:11; Haggai 1:4; Ezra 6:4 *(not yet ingested; WEB checked)*
 

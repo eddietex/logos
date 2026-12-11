@@ -102,6 +102,13 @@ plural of the *təhôm* of Genesis 1:2**; *məṣôlōt* occurs only here in the
 the sea of the Philistines"* (MAM). The sea Israel crossed in chapter 14 is now the first line of the
 land promised beyond it. See [[The Angel Sent Ahead]].
 
+### Solomon's fleet on its shore — 1 Kings 9:26
+
+*Ezion Geber, which is beside Eloth, on the shore of the Red Sea, in the land of Edom* (9:26). *Yam-sûp* stands in the WLC
+in twenty-four verses, and in Kings only here. The sea of the crossing, where *his chosen captains are sunk* (Exodus
+15:4), is now the sea of Solomon's fleet. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus
+15:4; 1 Kings 9:26. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:16; the wilderness road to Kadesh.
 
@@ -132,6 +139,7 @@ land promised beyond it. See [[The Angel Sent Ahead]].
 - [[The Angel Sent Ahead]] — Exodus 23:31; the southern limit of the promised border
 - [[The People Refuse the Land]] — Numbers 14:25; *the way to the Red Sea*, the road away from the
   land
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:26; *on the shore of the Red Sea*, Solomon's shipyard.
 
 ## Related places
 
@@ -151,3 +159,4 @@ land promised beyond it. See [[The Angel Sent Ahead]].
 - Itinerary: Numbers 33:10 has Israel camp *"by the Red Sea"* again after Elim
 - Named as the first limit of Israel's border — Exodus 23:31, [[The Angel Sent Ahead]]
 - Israel is told to turn back toward it — Numbers 14:25, [[The People Refuse the Land]]
+- Solomon builds a fleet on its shore at Ezion Geber — 1 Kings 9:26, [[Solomon's Cities, Forced Labor, and Fleet]].

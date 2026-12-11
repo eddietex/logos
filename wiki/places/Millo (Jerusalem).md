@@ -39,8 +39,17 @@ Source: stored WEB 2 Samuel 5:9; Judges 9:6, 20. WEB 1 Kings 9:15, 24; 11:27; 2 
 2 Chronicles 32:5 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb),
 2026-12-01; occurrence claims cover the files named.
 
+### *Millo, Jerusalem's wall*; *Then he built Millo* — 1 Kings 9:15, 24
+
+Solomon's levy builds *Yahweh's house, his own house, Millo, Jerusalem's wall* (9:15), and after Pharaoh's daughter moves
+to her house, *Then he built Millo* (9:24). Two mentions in ten verses, the second tied to the first only by *then*. The
+next is the one that matters to the story: *This was the reason why he lifted up his hand against the king: Solomon built
+Millo, and repaired the breach of his father David's city* (11:27). Chronicles' parallel names neither Millo verse.
+See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:15, 24; 11:27.
+
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:9; *David built around from Millo and inward*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15, 24; built by the levy; *Then he built Millo*.
 
 ## Related places
 - [[Zion]] — *the stronghold of Zion*, *David's city*, which David builds around from the Millo (5:7, 9)
@@ -49,5 +58,6 @@ Source: stored WEB 2 Samuel 5:9; Judges 9:6, 20. WEB 1 Kings 9:15, 24; 11:27; 2 
 
 ## Events here
 - David builds *from Millo and inward* after taking the stronghold — 2 Samuel 5:9.
-- Built again by Solomon (1 Kings 9:15, 24; 11:27), the scene of Joash's murder (2 Kings 12:20), and strengthened by
-  Hezekiah (2 Chronicles 32:5) — not yet ingested.
+- Built by Solomon's levy, and again after Pharaoh's daughter moves — 1 Kings 9:15, 24, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Named in Jeroboam's revolt (1 Kings 11:27), the scene of Joash's murder (2 Kings 12:20), and strengthened by Hezekiah
+  (2 Chronicles 32:5) — not yet ingested.

@@ -67,6 +67,18 @@ texts give no account of how the Jebusites stayed, nor of how the capture in 1:8
 See [[Judah's Conquests and Achsah's Springs]]. Source: stored WEB Genesis 10:15–16; 15:21; Numbers
 13:29; Joshua 12:10; 15:8, 63; 18:16, 28; Judges 1:8, 21.
 
+### *A levy of bondservants to this day* — 1 Kings 9:20–21
+
+Under Solomon *all the people who were left of the Amorites, the Hittites, the Perizzites, the Hivites, and the
+Jebusites, who were not of the children of Israel … whom the children of Israel were not able utterly to destroy, of
+them Solomon raised a levy of bondservants to this day* (9:20–21). The verb of what Israel could not do is *ḥāram*,
+Deuteronomy's *you shall utterly destroy them* (20:17); the status, *mas ʿōḇēḏ*, is in the WLC only here, at Joshua
+16:10, and at Genesis 49:15. Kings names five peoples where Deuteronomy 20:17 names six, leaving out the Canaanite;
+Chronicles has the same five, with the Hittites first (2 Chronicles 8:7). *Of the children of Israel Solomon made no
+bondservants* (9:22) stands against *a levy out of all Israel* (5:13); see [[Solomon's Cities, Forced Labor, and Fleet]].
+Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 8:7–8 checked at bible-api.com,
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Descended from Canaan in the Table of Nations — [[The Table of Nations]]
@@ -77,6 +89,7 @@ See [[Judah's Conquests and Achsah's Springs]]. Source: stored WEB Genesis 10:15
 - Not driven out by Benjamin — [[Judah's Conquests and Achsah's Springs]]
 - Among the peoples Israel lives among and marries — [[The Nations Left to Test Israel]]
 - Taunt David from Jerusalem with *the blind and the lame*; the stronghold of Zion taken from them — [[David Takes Jerusalem]]
+- 1 Kings 9:20–21 — those left in the land made *a levy of bondservants* by Solomon. [[Solomon's Cities, Forced Labor, and Fleet]]
 
 ## Appears in
 
@@ -91,6 +104,7 @@ See [[Judah's Conquests and Achsah's Springs]]. Source: stored WEB Genesis 10:15
 - [[The Covenant Between the Pieces]] — Genesis 15:21.
 - [[The Table of Nations]] — Genesis 10:16.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–24; *Araunah the Jebusite* sells David his threshing floor.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
 
 ## Related people
 

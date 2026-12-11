@@ -141,3 +141,13 @@ qualification, written into the same book. Read together they make the book's do
 nothing failed, and very much land remains — concrete, city by city. See also
 [[The Southern Conquest and the Land Still Remaining]] and
 [[Hazor Burned and the Northern Land Still Remaining]].
+
+### Hazor, Megiddo, and Gezer built — 1 Kings 9:15–21
+
+Three cities from these lists are named together in Solomon's levy, *to build … Hazor, Megiddo, and Gezer* (1 Kings
+9:15): Hazor, burned by Joshua (Joshua 11:10–13) and ruled again by Jabin (Judges 4:2); Megiddo, whose king is counted
+(Joshua 12:21) but whose people Manasseh did not drive out (Judges 1:27); and Gezer, whose king is counted (Joshua 12:12)
+and whose Canaanites Ephraim did not drive out (Joshua 16:10), until Pharaoh *killed the Canaanites who lived in the
+city* (1 Kings 9:16). Kings gives the summary verdict on the remaining peoples in this book's words: *whom the children
+of Israel were not able utterly to destroy* (9:21). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 11:10–13; 12:12, 21; 16:10;
+Judges 1:27; 4:2; 1 Kings 9:15–21.

@@ -76,3 +76,18 @@ stated in either verse; the tribes' complaint at Shechem (*Your father made our 
 of the officer over the *mas* (12:18) treat the burden as theirs. See [[Solomon's Treaty with Hiram]] and
 [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 5:13–14;
 9:20–22; 12:4, 18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### Gezer taken by Pharaoh; *not able utterly to destroy* — 1 Kings 9:15–21
+
+Kings closes Gezer's story from the outside. *Pharaoh king of Egypt had gone up, taken Gezer, burned it with fire, killed
+the Canaanites who lived in the city, and given it for a wedding gift to his daughter, Solomon's wife* (9:16). The
+Canaanites whom Ephraim *didn't drive out* (Joshua 16:10; Judges 1:29) are killed by Egypt, and the city comes to
+Israel's king as a dowry; he builds it with the levy (9:15, 17). Then the pattern of Joshua and Judges becomes royal
+policy: *their children who were left after them in the land, whom the children of Israel were not able utterly to
+destroy* (*ləhaḥărîmām*, Deuteronomy 20:17's verb), *of them Solomon raised a levy of bondservants to this day*
+(*mas ʿōḇēḏ*, Joshua 16:10's phrase, 9:21). Deuteronomy 20:11 allowed forced labor for a distant city that made peace;
+20:16–17 commanded destruction for the inherited cities. Kings says Israel was *not able*; Judges had said *when Israel
+had grown strong, they put the Canaanites to forced labor* (1:28). The tension this page records — the command and the
+result — is now the narrator's own explanation, and it is *inability*. Chronicles has *didn't consume* (*kālâ*,
+2 Chronicles 8:8). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Deuteronomy 20:10–18; Joshua 16:10; Judges 1:28–29; 1 Kings
+9:15–21. WEB 2 Chronicles 8:8 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

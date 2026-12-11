@@ -1107,6 +1107,15 @@ weighed* (2 Kings 25:16). See [[Hiram's Bronze Work]] and
 Kings 7:47–51. WEB 1 Chronicles 18:8; 22:3, 14; 2 Kings 25:16 checked at bible-api.com, 2026-12-10. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *Four hundred and twenty talents* — 1 Kings 9:11–14, 26–28
+
+Gold comes in twice in the unit: *Hiram sent to the king one hundred twenty talents of gold* (9:14), and the fleet from
+Ezion Geber *came to Ophir, and fetched from there gold, four hundred and twenty talents* (9:28; Chronicles *four hundred
+fifty*, 2 Chronicles 8:18). The next chapter adds the queen of Sheba's hundred and twenty and *six hundred sixty-six
+talents of gold* in one year (10:10, 14). Deuteronomy's king *shall not greatly multiply to himself silver and gold*
+(17:17); Kings counts without applying the law. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Deuteronomy 17:17; 1 Kings 9:14, 28;
+10:10, 14. WEB 2 Chronicles 8:18 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1465,6 +1474,7 @@ Kings 7:47–51. WEB 1 Chronicles 18:8; 22:3, 14; 2 Kings 25:16 checked at bible
 - [[Solomon's Palace]] — 1 Kings 7:9–11; costly stones, great stones, cut to measure, and cedar.
 - [[Hiram's Bronze Work]] — 1 Kings 7:47–51; the bronze unweighed; the vessels of pure gold; David's dedicated silver
   and gold in the treasuries.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:14, 28; a hundred and twenty talents from Hiram; four hundred and twenty from Ophir.
 
 ## Related themes
 

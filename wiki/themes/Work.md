@@ -848,6 +848,15 @@ The unit closes on the whole building, *Thus all the work that king Solomon did 
 [[Finished Work, Seeing, and Blessing - Creation and the Tabernacle]]. Source: stored WEB Genesis 2:2; 4:22; Exodus
 40:33; 1 Kings 7:13–51. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Who ruled over the people who labored in the work* — 1 Kings 9:15–23
+
+*Dəḇar-hammas*, *the account of the levy* (9:15): the work of twenty years is listed by its products, and its workers by
+status — the remaining peoples as bondservants, Israel as soldiers and officers, and *five hundred fifty chief officers
+who were over Solomon's work, who ruled over the people who labored in the work* (*hāʿōśîm bammǝlāʾḵâ*, 9:23). 5:16 had
+3,300 officers; Chronicles has 3,600 and 250 (2 Chronicles 2:18; 8:10). The unit ends the building with *So he finished
+the house* (9:25). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 5:16; 9:15–25. WEB 2 Chronicles 2:18; 8:10 checked at
+bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1138,6 +1147,7 @@ The unit closes on the whole building, *Thus all the work that king Solomon did 
 - [[Solomon's Palace]] — 1 Kings 7:1, 9; thirteen years; stone *sawed with saws*.
 - [[Hiram's Bronze Work]] — 1 Kings 7:14, 40, 51; *to work all works in brass*; *So Hiram finished doing all the
   work*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–25; the levy's works; *the chief officers who were over Solomon's work*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

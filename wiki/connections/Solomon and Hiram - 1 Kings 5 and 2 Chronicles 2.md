@@ -73,3 +73,11 @@ Tyre* (7:13). The two accounts also differ on his mother's tribe (Naphtali, Dan)
 material). See [[Hiram (bronze worker)]], [[Hiram's Bronze Work]], and
 [[Hiram's Bronze and Solomon's Gold - 1 Kings 7.13-51 and 2 Chronicles 3.15-5.1]]. Source: stored WEB 1 Kings 7:13–14.
 WEB 2 Chronicles 2:13–14 checked at bible-api.com, 2026-12-10.
+
+### The cities and the fleet — 1 Kings 9:10–14, 26–28 and 2 Chronicles 8:2, 17–18
+
+The two books part again over the treaty's sequel. Kings: Solomon gives Hiram twenty cities, Hiram rejects them and sends
+gold (9:11–14); Chronicles: *the cities which Huram had given to Solomon* (8:2). Kings: Solomon builds the fleet and Hiram
+sends *his servants, sailors* (9:26–27); Chronicles: *Huram sent him ships and servants* (8:18). The gold from Ophir is
+420 talents in Kings and 450 in Chronicles. See [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]] and
+[[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:10–28. WEB 2 Chronicles 8:1–18 checked at bible-api.com, 2026-12-11.

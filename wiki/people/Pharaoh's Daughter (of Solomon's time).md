@@ -46,12 +46,22 @@ princess, keeps a foreign wife at a distance from the ark, or both, is not said 
 See [[Solomon's Palace]]. Source: stored WEB 1 Kings 3:1; 7:8; 9:24. WEB 2 Chronicles 8:11 checked at bible-api.com
 (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Came up out of David's city to her house* — 1 Kings 9:16, 24
+
+She is named twice in the accounts of 9:10–28. Her father gives Gezer *for a wedding gift to his daughter, Solomon's
+wife* (9:16), *ʾēšeṯ šəlōmōh* in the Hebrew. And the *until* of 3:1 ends: *But Pharaoh's daughter came up out of David's city to her house which Solomon
+had built for her. Then he built Millo* (9:24). Kings gives no reason for the move and does not connect it with the
+Millo except by *then*; Chronicles gives Solomon's reason, *the places where Yahweh's ark has come are holy* (2 Chronicles
+8:11). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 3:1; 7:8; 9:16, 24. WEB 2 Chronicles
+8:11 checked at bible-api.com, 2026-12-11.
+
 ## Timeline / key events
 
 - 1 Kings 3:1 — taken by Solomon in a marriage alliance with her father; brought into David's city.
   [[Solomon Asks for Wisdom]]
 - 1 Kings 7:8 — a house built for her, *like this porch*. [[Solomon's Palace]]
-- 1 Kings 9:24 *(not yet ingested)* — she moves into it.
+- 1 Kings 9:16 — given Gezer by her father as a wedding gift. [[Solomon's Cities, Forced Labor, and Fleet]]
+- 1 Kings 9:24 — she moves into it. [[Solomon's Cities, Forced Labor, and Fleet]]
 - 1 Kings 11:1 *(not yet ingested)* — named with the foreign women Solomon loved.
 
 ## Appears in
@@ -59,6 +69,7 @@ See [[Solomon's Palace]]. Source: stored WEB 1 Kings 3:1; 7:8; 9:24. WEB 2 Chron
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *and took Pharaoh's daughter, and brought her into David's city*.
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
 - [[Solomon's Palace]] — 1 Kings 7:8; *a house for Pharaoh's daughter (whom Solomon had taken as wife), like this porch*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16, 24; Gezer her wedding gift; she comes up to her house.
 
 ## Related people
 

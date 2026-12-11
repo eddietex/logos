@@ -885,6 +885,13 @@ peoples learn something about Yahweh from Israel. See [[Yahweh Appears to Solomo
 [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]. Source: stored WEB
 Deuteronomy 29:24; 1 Kings 8:43, 60; 9:7–9. Jeremiah 22:8 checked at bible-api.com, 2026-12-11.
 
+### Tyre, Egypt, the five peoples, Edom, and Ophir — 1 Kings 9:10–28
+
+Every foreign people in the accounts of 9:10–28 stands in a different relation to Solomon: Tyre an ally who complains
+and supplies sailors (9:12–14, 27); Egypt an in-law who conquers a city and gives it away (9:16); the Amorites, Hittites,
+Perizzites, Hivites, and Jebusites *a levy of bondservants* (9:20–21); Edom the land where the shipyard stands (9:26);
+Ophir a source of gold (9:28). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:10–28.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1261,6 +1268,7 @@ Deuteronomy 29:24; 1 Kings 8:43, 60; 9:7–9. Jeremiah 22:8 checked at bible-api
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:60; *that all the peoples of the earth may know that Yahweh himself is
   God. There is no one else*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; a byword *among all peoples*; the passers-by who ask why.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28; Tyre, Egypt, the remaining peoples, Edom, Ophir.
 
 ## Related themes
 

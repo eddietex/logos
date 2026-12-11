@@ -103,6 +103,16 @@ did not drive them out. Here Yahweh says he will not.
 
 See [[The Angel at Bochim]]. Source: stored WEB Judges 2:1–5.
 
+### *Killed the Canaanites who lived in the city* — 1 Kings 9:16, 20–21
+
+Gezer's Canaanites, left *to this day … servants to do forced labor* in Joshua 16:10 and living *in Gezer among them* in
+Judges 1:29, are killed by an Egyptian: *Pharaoh king of Egypt had gone up, taken Gezer, burned it with fire, killed the
+Canaanites who lived in the city, and given it for a wedding gift to his daughter* (1 Kings 9:16). Five verses later,
+the list of peoples Solomon puts to *a levy of bondservants* names Amorites, Hittites, Perizzites, Hivites, and
+Jebusites, and not the Canaanites, whom Deuteronomy 20:17 lists among the six; the text does not say why. See
+[[Solomon's Cities, Forced Labor, and Fleet]] and [[Forced Labor at Gezer and the Command for the Inherited Cities]].
+Source: stored WEB Deuteronomy 20:17; Joshua 16:10; Judges 1:29; 1 Kings 9:16, 20–21.
+
 ## Timeline / key events
 
 - Descended from Canaan in the Table of Nations — [[The Table of Nations]]
@@ -114,6 +124,7 @@ See [[The Angel at Bochim]]. Source: stored WEB Judges 2:1–5.
 - Remain in Manasseh's cities — [[The Inheritance of Manasseh]]
 - Not driven out by five tribes — [[The Tribes That Did Not Drive Out]]
 - Left to test Israel; Israel lives among them and marries them — [[The Nations Left to Test Israel]]
+- 1 Kings 9:16 — Gezer's Canaanites killed by Pharaoh. [[Solomon's Cities, Forced Labor, and Fleet]]
 
 ## Appears in
 
@@ -136,6 +147,7 @@ See [[The Angel at Bochim]]. Source: stored WEB Judges 2:1–5.
 - [[The Table of Nations]] — Genesis 10:15–18.
 - [[The Song of Deborah]] — Judges 5:19; *the kings of Canaan* at Taanach.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *all the cities … of the Canaanites*, on the census route.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; Gezer's Canaanites killed; absent from the list of 9:20.
 
 ## Related people
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.

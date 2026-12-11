@@ -167,6 +167,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6–14; cedar and cypress cut and floated to Solomon; the levy sent *to
   Lebanon* in monthly shifts.
 - [[Solomon's Palace]] — 1 Kings 7:2–12; *the House of the Forest of Lebanon*; cedar in every building.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:19; *that which Solomon desired to build … in Lebanon*.
 
 ## Related places
 
@@ -186,3 +187,4 @@ listed within the land Israel is told to possess ([[Leave Horeb and Possess the 
 - Hiram's servants cut cedar and cypress and bring it down to the sea; Israel's levy works there a month in three —
   1 Kings 5:6–14, [[Solomon's Treaty with Hiram]].
 - Its cedar becomes Solomon's hall of pillars, *the House of the Forest of Lebanon* — 1 Kings 7:2, [[Solomon's Palace]].
+- Among the places of Solomon's desired building — 1 Kings 9:19, [[Solomon's Cities, Forced Labor, and Fleet]].

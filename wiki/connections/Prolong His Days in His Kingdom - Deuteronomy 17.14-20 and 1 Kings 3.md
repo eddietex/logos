@@ -75,3 +75,11 @@ porch* (7:8), at the end of a list of royal buildings of *costly stones* and ced
 Deuteronomy's limits are on horses, wives, and *silver and gold* (17:16–17); 1 Kings 7 mentions none of the three except
 the one wife, and no gold at all. The text counts buildings and does not judge; the wives and the gold arrive in 10:14–11:4
 (not yet ingested). See [[Solomon's Palace]]. Source: stored WEB Deuteronomy 17:16–17; 1 Kings 3:1; 7:1–12.
+
+### Chariot cities and Ophir gold — 1 Kings 9:16, 19, 28
+
+The three limits of Deuteronomy 17:16–17 each appear in 9:10–28 without comment. Horses: *the cities for his chariots,
+the cities for his horsemen* (9:19). Wives: the Egyptian wife's dowry is a city, *given … for a wedding gift to his
+daughter, Solomon's wife* (9:16). Silver and gold: a hundred and twenty talents from Hiram and four hundred and twenty
+from Ophir (9:14, 28). The text counts and does not judge; 10:14–11:4 (not yet ingested) brings all three to their
+height. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Deuteronomy 17:16–17; 1 Kings 9:14–28.

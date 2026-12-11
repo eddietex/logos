@@ -433,7 +433,7 @@ the boys of a town (Matthew 2:16), and a child who escapes — by going *into* E
   [[The Midwives and Rahab - Deceiving the King to Save Life]] *(new)*
 - Judges 2:8–10 — *"another generation arose after them, who didn't know Yahweh"* —
   [[Another Generation Arose - Exodus 1.6-8 and Judges 2.8-10]] *(new)*
-- 1 Kings 9:19–22 — Solomon's storage cities and levy
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:19–22; Solomon's storage cities and levy
 - Psalm 105:23–25 — *"He turned their heart to hate his people"*
 - Matthew 2:13–18 — Herod's massacre — [[Every Son Who Is Born - Pharaoh's Decree and Herod's]]
   *(new)*

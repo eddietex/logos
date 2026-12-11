@@ -948,6 +948,7 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
   you brought our fathers out of Egypt*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:9; *who brought their fathers out of the land of Egypt*, in the
   answer the passers-by will give for the ruin of land and house.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; *Pharaoh king of Egypt* takes Gezer.
 
 ## Related places
 
@@ -1061,3 +1062,4 @@ WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
   abandoned Yahweh their God, who brought their fathers out of the land of Egypt* — 1 Kings 9:9,
   [[Yahweh Appears to Solomon Again]]; see
   [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]
+- Its king takes and burns Gezer and gives it to his daughter, Solomon's wife — 1 Kings 9:16, [[Solomon's Cities, Forced Labor, and Fleet]].

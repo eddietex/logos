@@ -13,8 +13,8 @@ tags: [connection]
   They built storage cities for Pharaoh.* Stored WEB; *śārê missîm … bəsiḇlōṯām*. Also Exodus 2:11; 5:4–5; 6:6–7.
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:13–16** — *a levy out of all Israel*; *seventy thousand who bore
   burdens*; *chief officers … who ruled over the people*. Stored WEB; *mas*, *nōśēʾ sabbāl* (WLC 5:27–30).
-- **1 Kings 9:15–23** *(not yet ingested; stored WEB)* — *the levy which king Solomon raised*; *storage cities*; *of
-  the children of Israel Solomon made no bondservants*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — **1 Kings 9:15–23** — *the levy which king Solomon raised*; *storage cities*; *of the children of
+  Israel Solomon made no bondservants*. Stored WEB.
 - **1 Kings 11:28; 12:4, 18** *(not yet ingested; stored WEB)* — Jeroboam *in charge of all the labor* (*sēḇel*) *of the
   house of Joseph*; *Your father made our yoke difficult*; Adoram stoned.
 - **Psalm 81:6** *(not yet ingested; WEB checked)* — *I removed his shoulder from the burden* (*sēḇel*). WLC 81:7.
@@ -72,3 +72,13 @@ Sources: stored WEB Genesis 49:15; Exodus 1:11, 13–14; 2:11; 5:4–5; 6:6–7;
 1 Samuel 8:11–17; 1 Kings 5:13–16; 9:15–23; 11:28; 12:4, 18. WEB Psalm 81:6; Nehemiah 4:10; 2 Chronicles 2:2, 17–18
 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files: lemmas 4522
 (*mas*), 5449 (*sabbāl*), 5450 (*siḇlâ*), 5447 (*sēḇel*), 7287 (*rāḏâ*), 2026-12-10.
+
+### *A levy of bondservants* — 1 Kings 9:15–23
+
+The levy's own account (*dəḇar-hammas*, 9:15) uses all three of Egypt's words in one passage: *mas*, *the storage cities
+that Solomon had* (*ʿārê hammiskənôṯ*, 9:19; in the WLC *miskənôṯ* is at Exodus 1:11, here, and five times in 2
+Chronicles), and the overseers *who ruled over the people* (*hārōḏîm*, 9:23). The *mas ʿōḇēḏ* of Issachar's verse is laid
+on the peoples of the land (9:21). Then 9:22 denies Israel the status in a sentence that gives it the title: *of the
+children of Israel Solomon made no bondservants* (*ʿāḇeḏ*)*; but they were the men of war, his servants* (*ʿăḇāḏāyw*).
+The flag above is unchanged; 9:22's two senses of *ʿeḇeḏ* are added to it. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus 1:11;
+Genesis 49:15; 1 Kings 9:15–23. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

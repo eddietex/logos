@@ -42,12 +42,20 @@ out* (Judges 1:27); under Solomon they are one provisioning district. Megiddo wi
 Solomon's levy (9:15, WEB checked; not yet ingested). Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 1 Kings 4:12.
 WEB 1 Kings 9:15 checked at bible-api.com (`translation=web`), 2026-12-10.
 
+### Built by Solomon's levy — 1 Kings 9:15
+
+Named with Hazor and Gezer among the works of the levy (9:15). Its king was struck (Joshua 12:21), but Manasseh *did not
+drive out … the inhabitants of Megiddo* (Judges 1:27); in 1 Kings 4:12 it is in Baana's district, and here Solomon
+builds it. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 12:21; Judges 1:27; 1 Kings
+4:12; 9:15.
+
 ## Appears in
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 - [[The Kings Struck Down]] — Joshua 12:1–24
 - [[The Song of Deborah]] — Judges 5:19; *by the waters of Megiddo*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15; built by the levy.
 
 ## Related places
 - [[Taanach]] — paired with it in the list (12:21) and in 17:11.
@@ -56,3 +64,4 @@ WEB 1 Kings 9:15 checked at bible-api.com (`translation=web`), 2026-12-10.
 - Its king is struck (12:21); no account of the battle is given.
 - The battle of the kings of Canaan nearby (Judges 5:19).
 - In Solomon's fifth provisioning district — 1 Kings 4:12
+- Built by Solomon's levy — 1 Kings 9:15, [[Solomon's Cities, Forced Labor, and Fleet]].

@@ -576,6 +576,15 @@ Adonijah calls the kingdom *my brother's* (2:15); Bathsheba asks for Abishag for
 answers *he is my elder brother* (2:22), and has him killed the same day (2:24–25). The brother who was not called to
 the feast (1:10) passes the sentence. See [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 1:10.
 
+### *My brother*, king to king — 1 Kings 9:13
+
+Hiram, disappointed by the twenty cities, asks *What cities are these which you have given me, my brother?* (*ʾāḥî*,
+9:13). The brotherhood is a treaty's — *the two of them made a treaty together* (5:12) — as when Ahab says of Ben Hadad
+*He is my brother* (20:32) and Amos charges Tyre that it *didn't remember the brotherly covenant* (Amos 1:9). Here the
+word is spoken with a grievance, and the alliance goes on (9:27). See [[Solomon's Cities, Forced Labor, and Fleet]] and
+[[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]]. Source: stored WEB 1 Kings 5:12; 9:13, 27; 20:32.
+WEB Amos 1:9 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -734,6 +743,7 @@ the feast (1:10) passes the sentence. See [[The Death of Adonijah]]. Source: sto
 - [[Adonijah Exalts Himself]] — 1 Kings 1:9–10; *all his brothers, the king's sons*, and *Solomon his brother*, not called.
 - [[The Death of Adonijah]] — 1 Kings 2:15, 21–22, 25; *my brother's*; *Adonijah your brother*; *my elder brother*;
   killed.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:13; Hiram's *my brother*.
 
 ## Related themes
 

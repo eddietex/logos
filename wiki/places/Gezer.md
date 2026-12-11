@@ -49,6 +49,16 @@ arose at Gezer with the Philistines* (1 Chronicles 20:4, WEB checked; not yet in
 [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 2 Samuel 21:18; 1 Chronicles
 20:4 checked at bible-api.com (`translation=web`), 2026-12-09.
 
+### Taken by Pharaoh, given as a wedding gift, built by Solomon — 1 Kings 9:15–17
+
+Gezer is the one city of the levy's list with a story attached: *Pharaoh king of Egypt had gone up, taken Gezer, burned
+it with fire, killed the Canaanites who lived in the city, and given it for a wedding gift to his daughter, Solomon's
+wife. Solomon built in the land Gezer* (9:16–17). Joshua 16:10 had left its Canaanites in place *to this day* as forced
+laborers, and Judges 1:29 had them living *among* Ephraim; Kings has them killed, by Egypt. The city that Joshua
+assigned to the Levites (Joshua 21:21) passes into Israel's hands through an Egyptian dowry. See
+[[Solomon's Cities, Forced Labor, and Fleet]] and [[Forced Labor at Gezer and the Command for the Inherited Cities]].
+Source: stored WEB Joshua 16:10; 21:21; Judges 1:29; 1 Kings 9:15–17.
+
 ## Appears in
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:29; Ephraim does not drive out its Canaanites.
@@ -58,6 +68,7 @@ arose at Gezer with the Philistines* (1 Chronicles 20:4, WEB checked; not yet in
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; the end of the pursuit.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:18; not named; Chronicles' *Gezer* where Samuel has *Gob*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–17; taken and burned by Pharaoh, given as a wedding gift, built by Solomon.
 
 ## Related places
 - [[Lachish]]
@@ -68,3 +79,4 @@ arose at Gezer with the Philistines* (1 Chronicles 20:4, WEB checked; not yet in
 - [[The Southern Cities Taken]] — Horam’s royal city (33). Its king and relief force are defeated while helping Lachish; this is not an explicit report of Gezer’s capture. Joshua 16:10 later records Canaanites continuing to live there.
 - Its king counted (12:12).
 - The Philistines struck *all the way from Geba to Gezer* — 2 Samuel 5:25
+- Taken and burned by Pharaoh, its Canaanites killed; given to Pharaoh's daughter; built by Solomon — 1 Kings 9:15–17, [[Solomon's Cities, Forced Labor, and Fleet]].

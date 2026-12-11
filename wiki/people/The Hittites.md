@@ -48,6 +48,18 @@ The roll of David's mighty men ends on a Hittite, one of four men in it named as
 (Zobah, Ammon, perhaps Maacah). See [[David's Mighty Men]] and [[Uriah the Hittite]]. Source: stored WEB 2 Samuel
 23:34–39.
 
+### *A levy of bondservants to this day* — 1 Kings 9:20–21
+
+Under Solomon *all the people who were left of the Amorites, the Hittites, the Perizzites, the Hivites, and the
+Jebusites, who were not of the children of Israel … whom the children of Israel were not able utterly to destroy, of
+them Solomon raised a levy of bondservants to this day* (9:20–21). The verb of what Israel could not do is *ḥāram*,
+Deuteronomy's *you shall utterly destroy them* (20:17); the status, *mas ʿōḇēḏ*, is in the WLC only here, at Joshua
+16:10, and at Genesis 49:15. Kings names five peoples where Deuteronomy 20:17 names six, leaving out the Canaanite;
+Chronicles has the same five, with the Hittites first (2 Chronicles 8:7). *Of the children of Israel Solomon made no
+bondservants* (9:22) stands against *a levy out of all Israel* (5:13); see [[Solomon's Cities, Forced Labor, and Fleet]].
+Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 8:7–8 checked at bible-api.com,
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Heth, son of Canaan — [[The Table of Nations]].
@@ -58,6 +70,7 @@ The roll of David's mighty men ends on a Hittite, one of four men in it named as
 - Among the peoples Israel lived among and married — [[The Nations Left to Test Israel]].
 - [[Ahimelech the Hittite]] serves in David's fugitive band — [[David Spares Saul at the Hill of Hachilah]].
 - [[Uriah the Hittite]] serves in David's army; killed at Rabbah on David's order — [[David and Bathsheba]].
+- 1 Kings 9:20–21 — those left in the land made *a levy of bondservants* by Solomon. [[Solomon's Cities, Forced Labor, and Fleet]]
 
 ## Appears in
 
@@ -75,6 +88,7 @@ The roll of David's mighty men ends on a Hittite, one of four men in it named as
 - [[After the Death of Moses]] — Joshua 1:4.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:26, *the land of the Hittites*.
 - [[The Nations Left to Test Israel]] — Judges 3:5.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
 
 ## Related people
 

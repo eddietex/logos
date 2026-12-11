@@ -1090,6 +1090,15 @@ that was before Yahweh was too little to receive* them (8:64) — *kûl*, the ve
 stored WEB Leviticus 7:15–16; 1 Kings 8:27, 62–64. 2 Chronicles 4:1 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *Three times per year … So he finished the house* — 1 Kings 9:25
+
+*Solomon offered burnt offerings and peace offerings on the altar which he built to Yahweh three times per year, burning
+incense with them, on the altar that was before Yahweh. So he finished the house* (9:25). The thousand burnt offerings
+at Gibeon's high place (3:4) give way to a regular offering at the altar he built. *Šəlāmîm*, *peace offerings*, and
+*wəšillam*, *he finished*, share the root of Solomon's name; in the WLC the noun and the verb *šillēm* stand in one verse
+only here and at Proverbs 7:14. See [[Solomon's Cities, Forced Labor, and Fleet]] and [[Three Times a Year - Exodus 23, Exodus 34, and Deuteronomy 16]].
+Source: stored WEB 1 Kings 3:4; 9:25; Proverbs 7:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1386,6 +1395,7 @@ stored WEB Leviticus 7:15–16; 1 Kings 8:27, 62–64. 2 Chronicles 4:1 checked 
 - [[The Ark Brought into the Temple]] — 1 Kings 8:5; *sheep and cattle, that could not be counted or numbered for multitude*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:62–64; 22,000 cattle and 120,000 sheep; the bronze altar *too little to
   receive* the offerings.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:25; burnt and peace offerings three times a year; incense.
 
 ## Related themes
 

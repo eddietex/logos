@@ -1326,6 +1326,13 @@ to *maintain their cause* (8:44–45). The first is war as judgment, the second 
 [[Struck Before Your Enemies - Leviticus 26, Numbers 14, Deuteronomy 28, and 1 Kings 8]]. Source: stored WEB Leviticus
 26:17; Deuteronomy 28:25; 1 Kings 8:33–34, 44–45.
 
+### *Taken Gezer, burned it with fire* — 1 Kings 9:16
+
+The only battle in Solomon's accounts so far is fought by someone else. *Pharaoh king of Egypt had gone up, taken Gezer,
+burned it with fire, killed the Canaanites who lived in the city* (9:16) — the verbs of Joshua's conquest at Hazor
+(*burned Hazor with fire*, Joshua 11:11) — and gave it away as a dowry. Solomon builds cities for chariots and horsemen
+(9:19) but fights no war in 1 Kings 3–10. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 11:11; 1 Kings 9:16, 19.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1592,6 +1599,7 @@ to *maintain their cause* (8:44–45). The first is war as judgment, the second 
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–10; the rout on Gilboa and its aftermath.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:33–34, 44–45; *struck down before the enemy*; *by whatever way you
   shall send them*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; Pharaoh takes and burns Gezer.
 
 ## Related themes
 

@@ -630,6 +630,22 @@ no year for the dedication, and the gap is recorded on [[Yahweh Appears to Solom
 [[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 2:4; 3:14;
 6:12, 38; 7:1; 8:25; 9:1–10; 11:9–10. 2 Chronicles 7:11–22 checked at bible-api.com, 2026-12-11.
 
+### *This is the reason of the levy* — 1 Kings 9:10–28
+
+The accounts of the finished building. *At the end of twenty years* Solomon gives Hiram *twenty cities in the land of
+Galilee*, which Hiram rejects — *What cities are these which you have given me, my brother?* — and names *the land of
+Cabul*; Hiram sends a hundred and twenty talents of gold (9:10–14). The levy's list runs from Yahweh's house and the king's
+house through the Millo and Jerusalem's wall to Hazor, Megiddo, and Gezer, the last taken and burned by his
+father-in-law and given to his wife as a wedding gift (9:15–16); then Beth Horon, Baalath, Tamar, storage cities,
+chariot cities, *and that which Solomon desired to build* (9:17–19). The surviving peoples of the land become *a levy of
+bondservants*; *of the children of Israel Solomon made no bondservants* (9:20–22), which stands against *a levy out of
+all Israel* (5:13) and is flagged on [[Solomon's Cities, Forced Labor, and Fleet]]. Pharaoh's daughter moves to her
+house; the Millo is built; he offers *three times per year*, *So he finished the house* (*wəšillam*, the root of his
+name, 9:24–25). He builds a fleet at Ezion Geber on the Red Sea, crewed by Hiram's sailors, which brings four hundred
+and twenty talents from Ophir (9:26–28). Chronicles tells it with the cities going the other way (2 Chronicles 8:2); see
+[[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]. Source: stored WEB 1 Kings 5:13; 9:10–28. WEB
+2 Chronicles 8:1–18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -694,6 +710,10 @@ no year for the dedication, and the gap is recorded on [[Yahweh Appears to Solom
 - Finishes both houses; Yahweh appears to him the second time and answers the prayer: *I have heard*; the name, the
   eyes, and the heart *there perpetually*; *if you will walk before me, as David your father walked*; the threat of
   land and house lost — 1 Kings 9:1–9, [[Yahweh Appears to Solomon Again]].
+- Gives Hiram twenty cities in Galilee, which Hiram calls *the land of Cabul*; builds with the levy from the temple to
+  Hazor, Megiddo, and Gezer; makes the remaining peoples *a levy of bondservants*; moves Pharaoh's daughter; offers three
+  times a year; builds a fleet at Ezion Geber that brings gold from Ophir — 1 Kings 9:10–28,
+  [[Solomon's Cities, Forced Labor, and Fleet]].
 
 ## Appears in
 
@@ -829,6 +849,9 @@ no year for the dedication, and the gap is recorded on [[Yahweh Appears to Solom
   will walk before me*; *you or your children*.
 - [[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]
 - [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:10–28; the cities, the levy, the building, the offerings, and the fleet.
+- [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]
+- [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 
 ## Related people
 
@@ -888,3 +911,6 @@ no year for the dedication, and the gap is recorded on [[Yahweh Appears to Solom
   6:12)
 - [[Work]] — *So he spent seven years building it* (1 Kings 6:38); *building his own house thirteen years* (7:1)
 - [[Wealth and Possessions]] — bronze past weighing; *pure gold*; David's dedicated silver and gold (1 Kings 7:47–51)
+- [[Slavery and Servitude]] — *a levy of bondservants*; *of the children of Israel Solomon made no bondservants* (1 Kings
+  9:21–22)
+- [[Wealth and Possessions]] — four hundred and twenty talents from Ophir (1 Kings 9:28)

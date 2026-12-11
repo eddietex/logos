@@ -288,6 +288,7 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:7–8; the Edomite admitted in the third generation.
 - [[The Kings Struck Down]] — Joshua 12:1–24; Seir as a direction (7).
 - [[The Song of Deborah]] — Judges 5:4; *when you went out of Seir … the field of Edom*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:26; Ezion Geber *in the land of Edom*.
 
 ## Related places
 
@@ -325,3 +326,4 @@ Edom's kings — *"Yahweh shall reign"*** (15:18; cf. *"the kings who reigned in
 - Garrisoned by David; revolts under Jehoram — 2 Samuel 8:13–14; 2 Kings 8:20–22
 - Its chiefs sung as dismayed at the news of the sea — Exodus 15:15
 - Yahweh's going out from Seir and Edom, in the Song (Judges 5:4).
+- Solomon's shipyard at Ezion Geber *in the land of Edom* — 1 Kings 9:26, [[Solomon's Cities, Forced Labor, and Fleet]].

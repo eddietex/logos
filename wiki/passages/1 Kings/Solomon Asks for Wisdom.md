@@ -297,8 +297,8 @@ him, to do justice* (3:28); see [[Solomon Judges Between Two Mothers]].
 - [[Solomon Judges Between Two Mothers]] (1 Kings 3:16–28) — the next pericope; the gift in use
 - [[The Building of the Temple]] (1 Kings 6:1) and [[Solomon's Palace]] (1 Kings 7:1–12) — the temple and the palace
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:2–9) — the second appearance, *as he had appeared to him at Gibeon*
-- 1 Kings 9:15, 24; 11:1, 9, 42 *(not yet ingested; stored WEB)* — the wall; Pharaoh's daughter's house; the foreign
-  wives
+- [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:15, 24) — the wall; Pharaoh's daughter's house
+- 1 Kings 11:1, 9, 42 *(not yet ingested; stored WEB)* — the foreign wives
 - 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; 23:25; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
 
 ## Notes

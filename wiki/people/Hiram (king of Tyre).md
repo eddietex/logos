@@ -74,15 +74,34 @@ man … of Huram my father's* (2 Chronicles 2:13, WEB checked). The WLC spells b
 Kings, *ḥîrôm* (5:24, 32 of the king; 7:40 of the craftsman). See [[Hiram (bronze worker)]] and
 [[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 7:13–14, 40. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *What cities are these … my brother?* — 1 Kings 9:10–14, 26–28
+
+Twenty years on, the narrator recalls that Hiram *had furnished Solomon with cedar trees and cypress trees, and with
+gold, according to all his desire* — gold not mentioned in 1 Kings 5 — and that Solomon *gave Hiram twenty cities in the
+land of Galilee* (9:11). Hiram goes out of Tyre to see them, *and they didn't please him*: *What cities are these which
+you have given me, my brother?* *He called them the land of Cabul to this day* (9:12–13). *My brother* is the treaty
+partner's word (5:12; compare 20:32 and Amos 1:9's *brotherly covenant*), spoken here with a complaint. Then *Hiram sent
+to the king one hundred twenty talents of gold* (9:14) — whether as the price of the cities or as the gold of 9:11, the
+text does not say. **Flagged:** Chronicles has the cities go the other way, *the cities which Huram had given to
+Solomon* (2 Chronicles 8:2). The alliance outlasts the complaint: *Hiram sent in the fleet his servants, sailors who had
+knowledge of the sea, with the servants of Solomon*, and they bring gold from Ophir (9:27–28). See
+[[Solomon's Cities, Forced Labor, and Fleet]] and
+[[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]. Source: stored WEB 1 Kings 5:1–12; 9:10–14,
+26–28. WEB 2 Chronicles 8:2, 18; Amos 1:9 checked at bible-api.com (`translation=web`), 2026-12-11.
+
 ## Timeline / key events
 - Sends messengers, cedar, and craftsmen to David; they build David a house — 2 Samuel 5:11, [[David Takes Jerusalem]].
 - Sends to Solomon at his accession; blesses Yahweh for *a wise son*; cedar and cypress for wheat and oil; a treaty —
   1 Kings 5:1–12, [[Solomon's Treaty with Hiram]]. His builders cut stone for the foundations — 5:18.
-- Twenty cities in Galilee, *the land of Cabul* — 1 Kings 9:10–14 *(not yet ingested)*.
+- Rejects the twenty cities in Galilee, *the land of Cabul*; sends a hundred and twenty talents of gold — 1 Kings
+  9:10–14, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Sends his sailors with Solomon's fleet from Ezion Geber to Ophir — 1 Kings 9:26–28, [[Solomon's Cities, Forced Labor, and Fleet]].
 
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; cedar, carpenters, and masons; David's house built.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; the embassy, the blessing, the timber for food, the treaty.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:11–14, 27; the cities of Cabul, *my brother*; the gold; the sailors.
+- [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]
 
 ## Related people
 - [[David]] — whom he *had always loved* (1 Kings 5:1); his men build David's house

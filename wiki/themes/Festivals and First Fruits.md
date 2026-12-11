@@ -263,6 +263,14 @@ the feast that is in Judah* is in the eighth month (12:32–33). See [[Solomon B
 [[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]]. Source: stored WEB Leviticus 23:34–39; 1
 Kings 8:2, 65–66; 12:32–33. 2 Chronicles 7:8–10 checked at bible-api.com, 2026-12-11.
 
+### *Three times per year* — 1 Kings 9:25
+
+Kings gives Solomon's worship the law's number without the feasts' names: he offered *three times per year* (*šālōš
+pəʿāmîm baššānâ*, 9:25), the count of *Three times in the year all your males shall appear before the Lord Yahweh*
+(Exodus 23:17; Deuteronomy 16:16). Chronicles supplies them — *the feast of unleavened bread … the feast of weeks, and
+… the feast of tents* — with Sabbaths and new moons (2 Chronicles 8:13). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus 23:17;
+Deuteronomy 16:16; 1 Kings 9:25. WEB 2 Chronicles 8:13 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 18, 24–29, 34; the two-day new-moon royal meal and the pretext of a yearly family sacrifice at Bethlehem.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:23; the whole grain season, barley to wheat; no feast named.
@@ -313,6 +321,7 @@ Kings 8:2, 65–66; 12:32–33. 2 Chronicles 7:8–10 checked at bible-api.com, 
 - [[The Ark Brought into the Temple]] — 1 Kings 8:2; the dedication *at the feast, in the month Ethanim, which is the seventh month*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:65–66; the feast kept fourteen days; *on the eighth day he sent the
   people away*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:25; *three times per year*.
 
 ## Related themes
 

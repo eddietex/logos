@@ -1,0 +1,51 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37
+
+## Passages involved
+
+- [[Solomon's Cities, Forced Labor, and Fleet]] — **1 Kings 9:26–28** — *King Solomon made a fleet of ships in Ezion
+  Geber … They came to Ophir, and fetched from there gold, four hundred and twenty talents* (stored WEB)
+- **1 Kings 10:11, 22** *(not yet ingested; stored WEB)* — *The fleet of Hiram that brought gold from Ophir*; *a fleet of
+  Tarshish … Once every three years*
+- **1 Kings 22:48–49** *(not yet ingested; stored WEB)* — *Jehoshaphat made ships of Tarshish to go to Ophir for gold,
+  but they didn't go; for the ships wrecked at Ezion Geber. Then Ahaziah the son of Ahab said to Jehoshaphat, "Let my
+  servants go with your servants in the ships." But Jehoshaphat would not.*
+- **2 Chronicles 20:35–37** *(not yet ingested; WEB checked)* — *Jehoshaphat king of Judah joined himself with Ahaziah
+  king of Israel … to make ships to go to Tarshish. They made the ships in Ezion Geber … "Because you have joined
+  yourself with Ahaziah, Yahweh has destroyed your works." The ships were wrecked*
+- **2 Kings 14:22; 16:6** *(not yet ingested; WEB checked)* — Elath built and restored to Judah; then lost to Rezin,
+  *to this day*
+
+## Analysis
+
+**One port, two fleets.** Kings tells two attempts to sail from Ezion Geber to Ophir and frames the book with them:
+Solomon's, near the start of his reign's accounts, which brings back gold (9:26–28), and Jehoshaphat's in the book's last
+chapter, which never leaves (22:48). Solomon's ships carried *Hiram's servants, sailors who had knowledge of the sea*
+(9:27); Jehoshaphat's had no Tyrian crew, and the only partner offered is Ahaziah of Israel. In the WLC *Ezion Geber*
+stands at Numbers 33:35–36; Deuteronomy 2:8; 1 Kings 9:26; 22:48 (WLC 22:49); 2 Chronicles 8:17; and 20:36. Before
+Solomon it is a wilderness stage; after him it is a shipyard.
+
+**Flagged: did Jehoshaphat join Ahaziah?** Kings: Ahaziah asked, *Let my servants go with your servants in the ships.
+But Jehoshaphat would not* (1 Kings 22:49), and the ships wrecked without a reason given. Chronicles: *Jehoshaphat …
+joined himself with Ahaziah* to make the ships, a prophet, Eliezer son of Dodavahu, condemned the alliance, *and the
+ships were wrecked* (2 Chronicles 20:35–37). The sequences can be ordered — a joint venture wrecked, then a second offer
+refused — but neither text orders them; recorded, not resolved. Kings also sends the ships *to Ophir*, Chronicles *to
+Tarshish*; Kings' *ships of Tarshish* may name a kind of ship rather than a destination (reported, not checked).
+
+**Elath after Solomon.** The port beside Ezion Geber changes hands: Azariah *built Elath, and restored it to Judah*
+(2 Kings 14:22; 2 Chronicles 26:2, *Eloth*), and under Ahaz *Rezin king of Syria recovered Elath to Syria, and drove the
+Jews from Elath* (2 Kings 16:6). The sea of Solomon's fleet is Judah's only as long as Edom is held.
+
+## Significance
+
+The Red Sea fleet is part of Solomon's wealth, and the one later king who tries to repeat it fails at the same port.
+Kings gives no moral; Chronicles supplies one. See [[Ezion Geber]], [[Elath]], [[Ophir]], [[The Red Sea]], and
+[[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]].
+
+Sources: stored WEB Numbers 33:35–36; Deuteronomy 2:8; 1 Kings 9:26–28; 10:11, 22; 22:48–49. WEB 2 Kings 14:22; 16:6;
+2 Chronicles 8:17–18; 20:35–37; 26:2 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11: lemmas 6100 (*ʿeṣyôn geḇer*), 359 (*ʾêlaṯ/ʾêlôṯ*).

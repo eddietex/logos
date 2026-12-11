@@ -34794,3 +34794,75 @@ Deuteronomy 29:23 (WLC); 1 Kings 9:8; Jeremiah 22:8; *ʿal ʾăšer ʿāzəḇû
 Jeremiah 7:12–15; 15:1; 18:16; 19:8; 22:8–9; 24:8–10; 26:18; 49:17; 50:13; Lamentations 2:15; Micah 3:12; Zephaniah
 2:15. Recalled, not checked: 2 Chronicles 6:20, 40; Jeremiah 1:5's wording; the derivation of *šənînâ* from *šānan*.
 `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 9.10-28 — Solomon's Cities, Forced Labor, and Fleet
+
+Unattended run (`/ingest auto`). *At the end of twenty years*, Solomon gives Hiram *twenty cities in the land of Galilee*
+(9:10–11); Hiram, displeased — *What cities are these which you have given me, my brother?* — calls them *the land of
+Cabul to this day*, and sends a hundred and twenty talents of gold (9:12–14). *This is the reason of the levy*: Yahweh's
+house, the king's house, the Millo, Jerusalem's wall, Hazor, Megiddo, and Gezer, which *Pharaoh king of Egypt had …
+taken … burned … and given … for a wedding gift to his daughter* (9:15–16); Beth Horon the lower, Baalath, Tamar,
+storage, chariot, and horse cities (9:17–19). The peoples *the children of Israel were not able utterly to destroy*
+become *a levy of bondservants*; *of the children of Israel Solomon made no bondservants* (9:20–22); five hundred fifty
+officers (9:23). Pharaoh's daughter comes up to her house; *Then he built Millo* (9:24). Offerings *three times per
+year*; *So he finished the house* (9:25). A fleet at Ezion Geber *on the shore of the Red Sea, in the land of Edom*,
+with Hiram's sailors, brings four hundred and twenty talents from Ophir (9:26–28). New passage
+[[Solomon's Cities, Forced Labor, and Fleet]]; new place [[Tamar (city)]]; new connections
+[[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]] (parallel) and
+[[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]] (thread). Revised: book [[1 Kings]] (box
+checked; overview paragraph; key themes, people, places); people [[Solomon]], [[Hiram (king of Tyre)]],
+[[Pharaoh (of Solomon's time)]], [[Pharaoh's Daughter (of Solomon's time)]], [[The Canaanites]], [[The Amorites]],
+[[The Hittites]], [[The Perizzites]], [[The Hivites]], and [[The Jebusites]] (new sections, timeline, Appears in;
+*not yet ingested* timeline lines replaced); places [[Galilee]], [[Cabul]], [[Millo (Jerusalem)]], [[Hazor]],
+[[Megiddo]], [[Gezer]], [[Beth Horon]], [[Baalath]], [[Ezion Geber]], [[Elath]], [[The Red Sea]], and [[Ophir]] (new
+sections), [[Tyre]], [[Jerusalem]], [[Lebanon]], [[Zion]], [[Egypt]], and [[Edom]] (Appears in, Events here); themes
+[[Kingship and Empire]], [[Slavery and Servitude]], [[Work]], [[Wealth and Possessions]], [[Brotherhood]],
+[[Marriage]], [[War]], [[Sacrifice and Offering]], [[Festivals and First Fruits]], and [[The Nations]] (each a section
+and a key-passage line); connections [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]],
+[[Forced Labor at Gezer and the Command for the Inherited Cities]],
+[[Peace and a Covenant - Joshua 9.15, 1 Kings 5.12, and Amos 1.9]], [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]],
+[[Three Times a Year - Exodus 23, Exodus 34, and Deuteronomy 16]],
+[[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]], and
+[[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] (new sections; *not yet ingested* lines
+replaced where present), and [[The Curse of Canaan and the Conquest]] (passage line linked); cross-references in
+passages [[Solomon's Palace]], [[Solomon Asks for Wisdom]], [[Solomon's Officials and Provisions]],
+[[Solomon's Treaty with Hiram]], [[Yahweh Appears to Solomon Again]], [[Laws for Going to War]],
+[[Israel Asks for a King]], [[David Takes Jerusalem]], [[The Oppression in Egypt]], and [[The Table of Nations]] (*not
+yet ingested* references to 9:10–28 replaced with links; stale ones for 1 Kings 5 and 6 linked in the same lines).
+Indexes: [[books/index|Books]] (1 Kings 21 / 50), ten people rows (A–E twice, F–M four times, N–Z four times), eighteen
+place rows revised and one new, ten theme rows, two new connection rows (O–S) and eight revised (A–C twice, D–H, I–N,
+O–S three times, T–Z), and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 597 passages, 526 people, 678
+places, 88 themes, 1226 connections).
+
+Judgment calls: boundary 9:10–28 as planned — 9:10's *At the end of twenty years* opens it, 10:1 the queen of Sheba; kept
+whole rather than split at 9:15 or 9:26 because 9:10 and 9:25 frame it with the finished building and the fleet returns
+to Hiram. Title as planned. New place page [[Tamar (city)]], qualified because three women named Tamar have pages; it
+carries *Tadmor* as an alias rather than a second page, since the two names are readings of one verse. Solomon's Baalath
+filed on the existing [[Baalath]] page (Dan's, Joshua 19:44) by the shared name and WLC lemma, identity stated as not
+given by the text; the land of Cabul likewise on [[Cabul]]. No pages for the five hundred fifty officers or Hiram's
+sailors. The *Events here* claim on [[Ophir]] that nobody is shown arriving there was corrected — 9:28 has the fleet
+arrive. A malformed row for [[Festivals and First Fruits]] in the themes index (no separator after the name) was
+repaired in passing.
+
+Flagged, recorded, and left open: the direction of the cities — Kings has Solomon give them to Hiram (9:11), Chronicles
+has Huram give them to Solomon (2 Chronicles 8:2); whether Israel bore the levy — 9:22 against 5:13–14, 11:28, and 12:4,
+18, already flagged on three pages, with 9:22's own two senses of *ʿeḇeḏ* added; the officers (550 against Chronicles'
+250, with the totals 3,300 + 550 and 3,600 + 250 both 3,850, recorded as arithmetic only); the Ophir gold (420 against
+450); Tamar (written text) against Tadmor (reading tradition and Chronicles); whether 9:14's gold is the price of the
+cities; whether Jehoshaphat joined Ahaziah in the ships (1 Kings 22:49 against 2 Chronicles 20:35–37), recorded ahead
+of its pericope on the new thread page. Reported, not checked: *Cabul* as *as nothing*; Tadmor as Palmyra; *ships of
+Tarshish* as a ship type; the difficulty of *wəhaqṭêr ʾittô* (9:25), beyond the WLC's own accent note.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma searches): *šillūḥîm* (7964) only Exodus 18:2; 1 Kings
+9:16; Micah 1:14; *kāḇûl* (3521) only Joshua 19:27; 1 Kings 9:13; *ʾŏnî* (590) only 1 Kings 9:26, 27; 10:11, 22; Isaiah
+33:21; *miskənôṯ* (4543) at Exodus 1:11; 1 Kings 9:19; 2 Chronicles 8:4, 6; 16:4; 17:12; 32:28; *Tadmōr* (8412) only
+1 Kings 9:18 (*qərê*) and 2 Chronicles 8:4; *gālîl* (1551) at Joshua 20:7; 21:32; 1 Kings 9:11; 2 Kings 15:29; 1
+Chronicles 6:61 (WLC); Isaiah 8:23 (WLC); *ʿeṣyôn geḇer* (6100) at Numbers 33:35, 36; Deuteronomy 2:8; 1 Kings 9:26;
+22:49 (WLC); 2 Chronicles 8:17; 20:36; *ʾêlaṯ/ʾêlôṯ* (359) at Deuteronomy 2:8; 1 Kings 9:26; 2 Kings 14:22; 16:6; 2
+Chronicles 8:17; 26:2; *mas* with *ʿāḇaḏ* (4522, 5647) only Genesis 49:15; Deuteronomy 20:11; Joshua 16:10; 1 Kings
+9:21; *yam sûp* (3220, 5488) in twenty-four verses, in Kings only 9:26; *ḥēp̄eṣ* with *Ḥîrām* (2656, 2438) only 1 Kings
+5:22, 24 (WLC); 9:11; *šəlāmîm* with *šillēm* (8002, 7999) only 1 Kings 9:25; Proverbs 7:14; *baʿălāṯ* (1191) at Joshua
+19:44; 1 Kings 9:18; 2 Chronicles 8:6; 2 Chronicles 8:8 read for *kālâ*. WEB checked at bible-api.com
+(`translation=web`), 2026-12-11, not stored: 2 Kings 14:22; 15:29; 16:6; 1 Chronicles 29:4; 2 Chronicles 2:17–18;
+8:1–18; 9:10, 21; 20:35–37; 26:2; Psalm 45:9; Isaiah 9:1; 33:21; Ezekiel 47:19; Amos 1:9; Micah 1:14.
+`scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

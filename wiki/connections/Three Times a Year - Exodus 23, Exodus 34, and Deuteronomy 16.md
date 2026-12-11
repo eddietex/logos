@@ -123,3 +123,12 @@ Deuteronomy 16:1–17. Hebrew from WLC (morphhb, openscriptures on GitHub), retr
 [[Festivals and First Fruits]] integrates [[Remembrance]], [[Work]], and
 [[Sacrifice and Offering]]. The calendar is repeated with additional requirements and distinct
 emphases; the differences in location, participants, and offerings remain visible.
+
+### *Three times per year* at Solomon's altar — 1 Kings 9:25 and 2 Chronicles 8:12–13
+
+The calendar's first royal keeping: *Solomon offered burnt offerings and peace offerings on the altar which he built to
+Yahweh three times per year* (*šālōš pəʿāmîm baššānâ*, 1 Kings 9:25). Kings gives the number and not the feasts; the
+king, not *all your males*, is the subject. Chronicles names them — *on the Sabbaths, on the new moons, and on the set
+feasts, three times per year, during the feast of unleavened bread, during the feast of weeks, and during the feast of
+tents* — and grounds it in *the commandment of Moses* (2 Chronicles 8:13). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus
+23:14–17; Deuteronomy 16:16; 1 Kings 9:25. WEB 2 Chronicles 8:12–13 checked at bible-api.com, 2026-12-11.

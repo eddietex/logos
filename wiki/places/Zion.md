@@ -121,6 +121,7 @@ Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb
   king Solomon.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *brought her into David's city*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1; *David's city, which is Zion*, from which the ark is brought up.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:24; *David's city*, from which Pharaoh's daughter comes up.
 
 ## Related places
 
@@ -141,3 +142,4 @@ Chronicles 6:41 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb
 - Pharaoh's daughter brought into David's city — 1 Kings 3:1, [[Solomon Asks for Wisdom]]
 - The ark brought up out of *David's city, which is Zion* to Solomon's house — 1 Kings 8:1,
   [[The Ark Brought into the Temple]].
+- Pharaoh's daughter comes up out of David's city to her own house — 1 Kings 9:24, [[Solomon's Cities, Forced Labor, and Fleet]].

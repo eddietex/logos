@@ -37,6 +37,12 @@ is made here.
 
 Source: stored WEB Joshua 10:1–15. No modern identification is assigned.
 
+### *Beth Horon the lower* — 1 Kings 9:17
+
+Solomon builds *Beth Horon the lower* (9:17), the town on Ephraim's border on the way to Gezer (Joshua 16:3). Chronicles has both, *Beth Horon the upper and Beth Horon the lower,
+fortified cities, with walls, gates, and bars* (2 Chronicles 8:5). See [[Solomon's Cities, Forced Labor, and Fleet]].
+Source: stored WEB Joshua 16:3; 1 Kings 9:17. WEB 2 Chronicles 8:5 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
 
 - [[No Smith in Israel]] — 1 Samuel 13:18.
@@ -45,6 +51,7 @@ Source: stored WEB Joshua 10:1–15. No modern identification is assigned.
 - [[The Inheritance of Ephraim]] — Joshua 16:1–10.
 
 - [[The Sun Stands Still at Gibeon]] — Joshua 10:1–15.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:17; *Beth Horon the lower*, built by Solomon.
 
 ## Related places
 
@@ -57,3 +64,4 @@ Source: stored WEB Joshua 10:1–15. No modern identification is assigned.
 - The ascent lies on the route of pursuit from Gibeon (10); the descent is the setting of the hail
 that strikes the fleeing army toward Azekah (11). No distinction between upper and lower settlements
 is made here.
+- Lower Beth Horon built by Solomon — 1 Kings 9:17, [[Solomon's Cities, Forced Labor, and Fleet]].

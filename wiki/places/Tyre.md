@@ -54,6 +54,7 @@ temple's cedar through its king (5:8–10) and its bronze through this man, who 
 - [[David Takes Jerusalem]] — 2 Samuel 5:11; Hiram king of Tyre sends cedar and craftsmen.
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.
 - [[Hiram's Bronze Work]] — 1 Kings 7:13–14; the bronze worker brought out of Tyre, the son of a Tyrian father.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:12; Hiram comes out of Tyre to see the cities.
 
 ## Related places
 - [[Sidon (city)]] — named in the same register or as a related landmark.
@@ -65,3 +66,4 @@ temple's cedar through its king (5:8–10) and its bronze through this man, who 
 - Hiram, its king, makes a treaty with Solomon and supplies cedar and cypress for wheat and oil — 1 Kings 5:1–12.
 - Solomon brings Hiram the bronze worker out of Tyre to cast the temple's bronze — 1 Kings 7:13–14,
   [[Hiram's Bronze Work]].
+- Hiram goes out of it to see the twenty cities of Galilee and rejects them — 1 Kings 9:12–13, [[Solomon's Cities, Forced Labor, and Fleet]].

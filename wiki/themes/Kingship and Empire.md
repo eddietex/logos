@@ -1389,6 +1389,16 @@ your children* of the threat is his line. See [[Yahweh Appears to Solomon Again]
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 2:4; 8:25;
 9:4–7.
 
+### *All the land of his dominion* — 1 Kings 9:15–19
+
+The king's power is shown as construction. The levy builds *Yahweh's house, his own house, Millo, Jerusalem's wall,
+Hazor, Megiddo, and Gezer*, and Solomon builds *the storage cities … the cities for his chariots, the cities for his
+horsemen, and that which Solomon desired to build for his pleasure in Jerusalem, and in Lebanon, and in all the land of
+his dominion* (*memšaltô*, 9:15–19). *Storage cities* is Egypt's phrase (Exodus 1:11); the chariot and horse cities go
+with the law's *he shall not multiply horses to himself* (Deuteronomy 17:16). A foreign king supplies a city (Pharaoh,
+9:16) and another rejects a gift of cities (Hiram, 9:12–13). The narrator records, and does not judge. See
+[[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus 1:11; Deuteronomy 17:16; 1 Kings 9:10–28.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1718,6 +1728,7 @@ your children* of the threat is his line. See [[Yahweh Appears to Solomon Again]
 - [[Solomon's Wisdom]] — 1 Kings 4:34; *all kings of the earth* send to hear the king's wisdom.
 - [[Solomon's Palace]] — 1 Kings 7:1–12; the king's own house, thirteen years; the throne hall *where he was to judge*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–7; the throne *forever*, with its *if*.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–19; the levy's works; storage, chariot, and horse cities; *all the land of his dominion*.
 
 ## Related themes
 

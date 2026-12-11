@@ -373,8 +373,8 @@ plainly and does not exclude the second.
 - [[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]]
 - [[Forced Labor at Gezer and the Command for the Inherited Cities]]
 - [[Twelve Sons - Nahor, Ishmael, and Jacob]]
-- 1 Kings 5:13–16; 9:15–23; 10:26–29; 11:1–13; 12:4, 18 *(not yet ingested; stored WEB)* — the levy; the horses out of
-  Egypt; the turning; *your father made our yoke difficult*; Adoram stoned
+- [[Solomon's Treaty with Hiram]] (1 Kings 5:13–16) and [[Solomon's Cities, Forced Labor, and Fleet]] (9:15–23) — the levy
+- 1 Kings 10:26–29; 11:1–13; 12:4, 18 *(not yet ingested; stored WEB)* — the horses out of Egypt; the turning; *your father made our yoke difficult*; Adoram stoned
 - 1 Chronicles 6:8–10; 22:9; 27:33; 2 Chronicles 9:25–26; Psalm 72:8; Micah 4:4; Zechariah 3:10; 2 Kings 18:31 *(not yet
   ingested; WEB checked)*
 

@@ -21,7 +21,7 @@ tags: [connection]
 - Leviticus 18:24–30; 20:22–24 — the land vomiting out its inhabitants for what they did
 - Deuteronomy 7:1–5; 9:4–5; 20:16–18 — the conquest commanded, and its stated reason
 - Joshua 9:22–27 — the Gibeonites made *"cutters of wood and drawers of water"*
-- Judges 1:28–35; 1 Kings 9:20–21 — Canaanites under forced labour
+- [[The Tribes That Did Not Drive Out]] (Judges 1:28–35) and [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:20–21) — Canaanites under forced labour
 - Ezra 9:1; Nehemiah 9:8 — the peoples of the land named again after the exile
 
 ## Analysis

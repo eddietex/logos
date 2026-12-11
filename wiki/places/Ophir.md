@@ -28,6 +28,15 @@ real trade designation, not only a poetic one. The wiki adopts none of the locat
 Genesis 10 eponym has no person page of his own. If a later pass makes one for Joktan's son, the
 person/place rule in `AGENTS.md` applies and both pages take a qualifier.
 
+### *They came to Ophir* — 1 Kings 9:28
+
+*They came to Ophir, and fetched from there gold, four hundred and twenty talents, and brought it to king Solomon*
+(9:28); Chronicles has *four hundred fifty* (2 Chronicles 8:18). This is the first narrated arrival in Ophir: Solomon's
+fleet with Hiram's sailors. **Correction:** the *Events here* line on this page said that nobody in the Bible is shown
+arriving in Ophir; 9:28 has them arrive, without describing the place. See
+[[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:28. WEB 2 Chronicles 8:18 checked at
+bible-api.com, 2026-12-11.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:29, Ophir son of Joktan, followed by Havilah and Jobab.
@@ -42,6 +51,8 @@ person/place rule in `AGENTS.md` applies and both pages take a qualifier.
 - [[Job's Oath of Innocence]] — Job 31:24–25, not named; **Eliphaz's Ophir answered.** *"If I have made
   gold my hope, and have said to the fine gold, 'You are my confidence'"* — *ketem*, the word paired with
   Ophir at 28:16 — denies under oath what 22:24 assumed, that Job's wealth was his god.
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:28; the fleet comes to Ophir and fetches four hundred and twenty talents.
+- [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 
 ## Related places
 
@@ -52,4 +63,4 @@ person/place rule in `AGENTS.md` applies and both pages take a qualifier.
 
 ## Events here
 
-- None narrated. Nobody in the Bible is shown arriving in Ophir; only its gold arrives.
+- Solomon's and Hiram's servants come to it and fetch gold — 1 Kings 9:28, [[Solomon's Cities, Forced Labor, and Fleet]]; the place itself is not described.

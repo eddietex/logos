@@ -21,22 +21,35 @@ Pharaohs took a patriarch's wife (Genesis 12), raised a patriarch's son (Genesis
 descendants (Exodus 1–14); this one gives a daughter to Israel's king. Neither Kings nor the WEB says which Pharaoh he
 was, and the wiki does not guess.
 
-What the text says of him later is stored but not yet ingested: he *had gone up, taken Gezer, burned it with fire …
+What the text says of him later (now ingested; see the next section): he *had gone up, taken Gezer, burned it with fire …
 and given it for a wedding gift to his daughter, Solomon's wife* (1 Kings 9:16, stored WEB). Whether he is the Pharaoh
 of Hadad of Edom's refuge (11:18–22) is not said. Kings names a Pharaoh for the first time with *Shishak king of Egypt*
 (11:40; 14:25), to whom Jeroboam flees; whether that is the same king is a question for that pericope. See
 [[Solomon Asks for Wisdom]] and [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]. Source: stored
 WEB 1 Kings 3:1; 9:16; 11:18–22, 40; 14:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Pharaoh king of Egypt had gone up, taken Gezer* — 1 Kings 9:16
+
+He acts once, in a parenthesis: *Pharaoh king of Egypt had gone up, taken Gezer, burned it with fire, killed the
+Canaanites who lived in the city, and given it for a wedding gift to his daughter, Solomon's wife* (9:16). Gezer was the
+city whose Canaanites Ephraim *didn't drive out* (Joshua 16:10; Judges 1:29); an Egyptian king finishes what the
+conquest left, and hands the city to Israel's king. *Burned it with fire* is what Joshua did to Hazor (Joshua 11:11).
+*Šillūḥîm*, *wedding gift*, is literally *a sending-off*; in the WLC it stands only here, at Exodus 18:2 of Zipporah
+*sent away*, and at Micah 1:14, *a parting gift*. Kings gives no date and no name. Chronicles leaves the episode out.
+See [[Solomon's Cities, Forced Labor, and Fleet]] and [[Forced Labor at Gezer and the Command for the Inherited Cities]].
+Source: stored WEB Exodus 18:2; Joshua 11:11; 16:10; Judges 1:29; 1 Kings 9:16. WEB Micah 1:14 checked at
+bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 1 Kings 3:1 — Solomon makes a marriage alliance with him and takes his daughter. [[Solomon Asks for Wisdom]]
-- 1 Kings 9:16 *(not yet ingested)* — takes Gezer and gives it to his daughter as a wedding gift.
+- 1 Kings 9:16 — takes Gezer, burns it, kills its Canaanites, and gives it to his daughter as a wedding gift. [[Solomon's Cities, Forced Labor, and Fleet]]
 
 ## Appears in
 
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:1; *Solomon made an alliance with Pharaoh king of Egypt*.
 - [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]]
+- [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16; Gezer taken and given as a wedding gift.
 
 ## Related people
 
