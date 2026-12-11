@@ -755,6 +755,20 @@ The cause given in Ahijah's oracle is the worship of the three gods of 11:5–7,
 than *the abomination*: *Ashtoreth the goddess of the Sidonians, Chemosh the god of Moab, and Milcom the god of the
 children of Ammon* (11:33). The verbs are plural, *they have forsaken me, and have worshiped*. See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:5–7, 33.
 
+### *Behold your gods, Israel* — 1 Kings 12:28–30
+
+Jeroboam *made two calves of gold* and said *It is too much for you to go up to Jerusalem. Look and behold your gods,
+Israel, which brought you up out of the land of Egypt!* (12:28). In the WLC the sentence is the one spoken over Aaron's
+calf (Exodus 32:4, 8) with only its first word changed. The reason given is political — *the heart of this people will
+turn again to their lord* (12:27) — and the narrator's verdict is one clause: *This thing became a sin; for the people
+went even as far as Dan to worship before the one there* (12:30). Unlike Solomon's high places for Chemosh and Milcom
+(11:7), the calves are not said to represent foreign gods; that they were meant as pedestals for Yahweh is often
+proposed (reported, not adopted), but the text calls them *your gods*. Kings carries the deed forward as *the sins of
+Jeroboam … with which he made Israel to sin*. See [[Jeroboam's Golden Calves]],
+[[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]], and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus 32:4, 8; 1 Kings 11:7; 12:25–33.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -919,6 +933,7 @@ children of Ammon* (11:33). The verbs are plural, *they have forsaken me, and ha
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4–10; *after other gods*; Ashtoreth, Milcom, Chemosh, and Molech;
   high places before Jerusalem.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *have worshiped Ashtoreth … Chemosh … and Milcom*.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:28–30; two calves of gold; *behold your gods, Israel*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

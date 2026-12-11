@@ -173,10 +173,19 @@ where Joshua bound them to Yahweh (Joshua 24) and where *all the men of Shechem 
 the pillar* (Judges 9:6); in the WLC the verb *make king* (*mālaḵ*, hiphil) shares a verse with *Shechem* only at
 Judges 9:6, 18 and here, with Chronicles' copy. At Shechem they ask for the yoke to be lightened, hear *I will add to
 your yoke*, cry *To your tents, Israel!*, and stone the king's officer (12:4–18); the ten tribes leave David's house
-from Shechem. The next verse of the chapter has Jeroboam *built Shechem in the hill country of Ephraim, and lived in
-it* (12:25, not yet ingested). See [[The Kingdom Divided]] and [[The Altar at Shechem and the Covenant at Shechem]].
+from Shechem. The next unit has Jeroboam *built Shechem in the hill country of Ephraim, and lived in
+it* (12:25); see below. See [[The Kingdom Divided]] and [[The Altar at Shechem and the Covenant at Shechem]].
 Source: stored WEB 1 Kings 12:1–24. Stored WEB Judges 9:6; 1 Kings 12:25. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
+
+### Built by Jeroboam — 1 Kings 12:25
+
+*Then Jeroboam built Shechem in the hill country of Ephraim, and lived in it; and he went out from there, and built
+Penuel* (12:25). The town where he was made king becomes his first residence. Abimelech had *beat down the city, and
+sowed it with salt* (Judges 9:45); Kings does not say what state it was in, and *built* (*bānâ*) can mean rebuilt or
+fortified. Shechem is the first royal seat of the northern kingdom; the text does not say how long it remained so. See
+[[Jeroboam's Golden Calves]] and [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]]. Source: stored WEB Judges
+9:45; 1 Kings 12:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ## Appears in
 
@@ -230,6 +239,7 @@ Source: stored WEB 1 Kings 12:1–24. Stored WEB Judges 9:6; 1 Kings 12:25. Hebr
   [[Bought, Sacked, or Taken by the Sword - How Jacob Got Shechem]]
 - [[The Kingdom Divided]] — 1 Kings 12:1; *all Israel had come to Shechem to make him king*.
 - [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:25; *Jeroboam built Shechem … and lived in it*.
 
 ## Related places
 
@@ -272,3 +282,4 @@ Source: stored WEB 1 Kings 12:1–24. Stored WEB Judges 9:6; 1 Kings 12:25. Hebr
   [[The Fall of Abimelech]]
 - All Israel gathers to make Rehoboam king; he refuses to lighten the yoke, and the ten tribes leave David's house — 1
   Kings 12:1–20, [[The Kingdom Divided]]
+- Jeroboam builds it and lives in it — 1 Kings 12:25, [[Jeroboam's Golden Calves]]

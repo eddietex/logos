@@ -274,7 +274,8 @@ Gospels cite Kings; see [[A Lighter Yoke - 1 Kings 12.4-14, Matthew 11.28-30, an
 - [[A Fifth to Pharaoh - Joseph's Tax and the Rights of the King]]
 - [[The Altar at Shechem and the Covenant at Shechem]]
 - [[The Death of Solomon - 1 Kings 11.41-43 and 2 Chronicles 9.29-31]]
-- 1 Kings 12:25–33; 14:21, 30 *(not yet ingested; stored WEB)*
+- [[Jeroboam's Golden Calves]] (1 Kings 12:25–33) — Jeroboam's fear that the people will *return*
+- 1 Kings 14:21, 30 *(not yet ingested; stored WEB)*
 - 2 Kings 1:1; 3:5, 7; 4:18; 8:20, 22; Isaiah 14:3; Ezekiel 2:6 *(not yet ingested; WLC, WEB not checked)*
 - 2 Chronicles 10:1–11:4; Matthew 11:28–30; Mark 10:42–45 *(not yet ingested; WEB checked at bible-api.com)*
 

@@ -128,6 +128,18 @@ ridge road, at roughly 2,900 feet; [[Ai]] lies a mile or two east. The ridge bet
 ground with a view in every direction, which is part of why the site is a sanctuary and part of why
 armies keep passing through it.
 
+### The calf, the altar, and the feast — 1 Kings 12:29–33
+
+*He set the one in Bethel, and the other put he in Dan* (12:29). Bethel, at the southern edge of Jeroboam's kingdom on
+the road to Jerusalem, receives more than Dan: the altar *which he had made in Bethel*, *the priests of the high places
+that he had made*, placed *in Bethel*, and the feast *in the eighth month, on the fifteenth day*, at which the king
+*went up to the altar, to burn incense* (12:32–33). Kings recalls nothing of Jacob's night here, and in 12:30 names only
+Dan as the place the people went *to worship before the one there*. In the WLC Bethel and Dan share a verse only at 12:29
+and 2 Kings 10:29. The man of God out of Judah comes to this altar in 13:1 (stored WEB; not yet ingested). See
+[[Jeroboam's Golden Calves]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+[[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]. Source: stored WEB 1 Kings 12:29–33;
+13:1. WEB 2 Kings 10:29 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ### The house of God, and the house of nothing
 
 - **Abram builds an altar and calls on the name** (12:8), and returns to the same altar after Egypt
@@ -139,7 +151,8 @@ armies keep passing through it.
   (Judges 20:18, 26–28), and part of Samuel's circuit (1 Samuel 7:16; [[Samuel Judges Israel at Mizpah]]).
 - **And then Jeroboam puts a golden calf in it** (1 Kings 12:28–29), one of the two he makes so that
   the northern tribes need not go up to Jerusalem, with the line *"behold your gods, Israel, which
-  brought you up out of the land of Egypt"* — the words of Exodus 32:4. From that point Bethel is
+  brought you up out of the land of Egypt"* — in the WLC the words of Exodus 32:4 with the first word changed (see
+  [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]]). From that point Bethel is
   the northern kingdom's royal sanctuary and, to the prophets, its chief scandal.
 - **Amos preaches against it** and is thrown out by its priest (Amos 7:10–13), with the verdict
   *"Bethel will come to nothing"* (5:5) — a pun that Hosea sharpens by renaming the town **Beth
@@ -206,6 +219,8 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
   [[Manasseh]]**, and it reaches them as a dying man's recollection
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted, though no capture is narrated.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2; *the Mount of Bethel*, Saul's station with Michmash.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:29, 32–33; a golden calf, the altar, the priests of the high places, and the
+  feast of the eighth month.
 
 ## Related places
 
@@ -236,7 +251,8 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
   Genesis 35:1–15, [[Return to Bethel; the Deaths of Rachel and Isaac]]
 - [[Deborah (Rebekah's nurse)]] buried under the oak below the town, which is named *Allon Bacuth*,
   oak of weeping — Genesis 35:8
-- Jeroboam sets up a golden calf — 1 Kings 12:28–29
+- Jeroboam sets up a golden calf, an altar, priests, and a feast in the eighth month — 1 Kings 12:28–33,
+  [[Jeroboam's Golden Calves]]
 - Amos is expelled by Amaziah its priest — Amos 7:10–13
 - Josiah destroys the altar — 2 Kings 23:15–16
 - Its king counted (12:16); no capture narrated in Joshua.

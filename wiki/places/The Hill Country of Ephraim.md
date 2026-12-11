@@ -146,6 +146,7 @@ stored WEB 1 Kings 4:8.
 
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:8; Ben Hur's district.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:25; *Jeroboam built Shechem in the hill country of Ephraim*.
 
 ## Related places
 
@@ -165,3 +166,4 @@ stored WEB 1 Kings 4:8.
 - Tola of Issachar lives and is buried at Shamir (Judges 10:1–2).
 - Named as Sheba's home by Joab — 2 Samuel 20:21, [[Sheba's Revolt]].
 - Solomon's first provisioning district — 1 Kings 4:8
+- Jeroboam builds Shechem in it and lives there — 1 Kings 12:25, [[Jeroboam's Golden Calves]]

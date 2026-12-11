@@ -91,6 +91,8 @@ scene.
 ## Cross-references
 - [[Another Generation Arose]] — Judges 2:17; *they quickly turned away from the way*, the words of 32:8; see [[They Turned Aside Quickly - The Golden Calf and the Cycle of Judges]].
 - [[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]] — [[Baal Peor and the Zeal of Phinehas]] develops the comparison at Peor.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:28; the declaration of 32:4 spoken by Jeroboam over two calves; in the WLC
+  identical after its first word. See [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]].
 
 - [[God Does Not Repent - Balaam and the Golden Calf]] — Numbers 23:19–20 and Exodus 32:14.
 

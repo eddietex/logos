@@ -95,6 +95,8 @@ Copied from stored WEB, `raw/bible/Numbers.md`.
 - [[One Man and the Congregation - Intercession in Numbers 14 and 16]]
 - [[Solomon Anointed at Gihon]] (1 Kings 1:40) — *the earth shook with their sound*, the same *wattibbāqaʿ*; see
   [[The Earth Split - Korah in Numbers 16.31 and Solomon in 1 Kings 1.40]]
+- [[Jeroboam's Golden Calves]] (1 Kings 12:28, 31) — *It is too much for you*, and priests *not of the sons of Levi*;
+  see [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
 
 ## Notes
 

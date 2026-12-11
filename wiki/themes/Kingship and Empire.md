@@ -1476,6 +1476,15 @@ labor, and make Jeroboam *king over all Israel* (12:18–20). From here there ar
 [[A Lighter Yoke - 1 Kings 12.4-14, Matthew 11.28-30, and Mark 10.42-45]]. Source: stored WEB 1 Kings 12:1–24. WEB 2
 Chronicles 10:7 checked at bible-api.com, 2026-12-11.
 
+### *Now the kingdom will return to David's house* — 1 Kings 12:25–33
+
+The first king of the north builds two cities (12:25) and then reasons *in his heart* that the pilgrimage to *Yahweh's
+house at Jerusalem* will return the people to Rehoboam, *and they will kill me* (12:26–27). His answer makes worship an
+instrument of the frontier: a shrine at each end of his kingdom (12:29), priests of his making (12:31), a feast in a
+month *he had devised of his own heart* (12:33), and the king himself at the altar (12:32–33). Ahijah had offered him *a
+sure house* on condition that he listen (11:38); the unit does not mention the condition. See
+[[Jeroboam's Golden Calves]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 12:25–33.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1818,6 +1827,8 @@ Chronicles 10:7 checked at bible-api.com, 2026-12-11.
   years*; *Rehoboam his son reigned in his place*.
 - [[The Kingdom Divided]] — 1 Kings 12:1–24; *If you will be a servant to this people today … they will be your
   servants forever*; two kingdoms.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33; *Now the kingdom will return to David's house*; the king's own
+  shrines, priests, and feast.
 
 ## Related themes
 

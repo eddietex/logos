@@ -11,6 +11,8 @@ tags: [connection]
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:6–8, the Levite who comes from the towns
   to the chosen place.
 - [[The Place Yahweh Will Choose]] — Deuteronomy 12, worship at one place and not on every high hill.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:31–32; *priests from among all the people, who were not of the sons of
+  Levi*; *the priests of the high places that he had made*, placed in Bethel.
 - **2 Kings 23:8–9** *(not yet ingested)* — Josiah and the priests of the cities of Judah.
 
 ## Analysis
@@ -49,6 +51,12 @@ reasons for their exclusion are not stated.
 Sources: stored WEB Deuteronomy 12:2–3; 18:6–8. 2 Kings 23:8–9 checked at bible-api.com
 (`translation=web`), 2026-11-07; 2 Kings is not stored. Hebrew from WLC (morphhb, openscriptures,
 GitHub) for Deuteronomy 18:6–8 and 2 Kings 23:9, retrieved 2026-11-07.
+
+**The northern priests.** *Kōhănê habbāmôṯ*, *the priests of the high places*, first appears in Kings for Jeroboam's
+priests at Bethel (1 Kings 12:32), who *were not of the sons of Levi* (12:31). The Judahite priests of 2 Kings 23:9 are
+of another kind: Levites of the country towns, whom Deuteronomy 18:6–8 would have admitted at the chosen place.
+Chronicles says the northern Levites left for Judah because *Jeroboam and his sons cast them off* (2 Chronicles
+11:14). Source: stored WEB 1 Kings 12:31–32; WEB 2 Chronicles 11:13–15 checked at bible-api.com, 2026-12-11.
 
 ## Significance
 

@@ -11,6 +11,8 @@ tags: [connection]
 - [[Remember the Calf and Moses' Intercession]] — Deuteronomy 9:7–29.
 - Psalm 106:19–23 — the calf as forgetfulness, with Moses standing in the breach.
 - Acts 7:39–43 — Stephen's account of rejected leadership and manufactured worship.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:28; not a retelling but a repetition: the Sinai declaration spoken by a
+  king over two new calves. See [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]].
 
 ## Analysis
 

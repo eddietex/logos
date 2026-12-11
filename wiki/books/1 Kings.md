@@ -509,6 +509,25 @@ me*; *they listened* (12:21–24; Deuteronomy 1:42). See
 [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]], and
 [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]].
 
+[[Jeroboam's Golden Calves]] (12:25–33) is the new king's first act, and it breaks the condition of Ahijah's offer
+(11:38). He builds Shechem and Penuel, the two towns Gideon's house had damaged (12:25; Judges 8:17; 9:45), and then
+the narrator opens his heart: *Now the kingdom will return to David's house. If this people goes up to offer
+sacrifices in Yahweh's house at Jerusalem, then the heart of this people will turn again to their lord … and they will
+kill me* (12:26–27) — *šûḇ* three times, the root of 12:24's obedience. *The king took counsel, and made two calves of
+gold*: *It is too much for you to go up to Jerusalem. Look and behold your gods, Israel, which brought you up out of the
+land of Egypt!* (12:28) — in the WLC the people's words at Sinai with only the first word changed (Exodus 32:4), and
+*raḇ-lāḵem*, Korah's *too much* (Numbers 16:3). One calf at Bethel, one at Dan, the two ends of his kingdom (12:29);
+*This thing became a sin* (12:30), the clause that grows into *the sins of Jeroboam … with which he made Israel to sin*,
+twenty-one verses from 14:16 to 2 Kings 23:15. *Houses of high places*, *priests from among all the people, who were not
+of the sons of Levi* (12:31), and a feast *in the eighth month, on the fifteenth day … like the feast that is in Judah*,
+*the month which he had devised of his own heart* (12:32–33). *Make* stands nine times in six verses, and the king
+himself goes up to the altar *to burn incense* (12:33), in the words of the priest's office at 1 Samuel 2:28; the man of
+God from Judah arrives at that altar in 13:1. Flagged: only Dan named in 12:30; the *ketiv* and *qere* of *his own heart*
+(12:33). See [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]], and
+[[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -556,7 +575,7 @@ merge, or reorder them freely.
 - [x] [[Ahijah's Torn Garment]] — 1 Kings 11:26–40
 - [x] [[The Death of Solomon]] — 1 Kings 11:41–43
 - [x] [[The Kingdom Divided]] — 1 Kings 12:1–24
-- [ ] Jeroboam's Golden Calves — 1 Kings 12:25–33
+- [x] [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33
 - [ ] The Man of God from Judah — 1 Kings 13:1–34
 - [ ] Ahijah's Word Against Jeroboam — 1 Kings 14:1–20
 - [ ] Rehoboam's Reign in Judah — 1 Kings 14:21–31
@@ -766,6 +785,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   24)
 - [[Strife and Peacemaking]], [[Brotherhood]], and [[War]] — *You shall not go up or fight against your brothers*
   (12:24)
+- [[Idolatry]] and [[Sin]] — *two calves of gold*; *behold your gods, Israel*; *This thing became a sin* (12:28–30)
+- [[Priesthood]], [[Festivals and First Fruits]], and [[Sacrifice and Offering]] — *priests … not of the sons of Levi*;
+  a feast *in the eighth month*; *went up to the altar, to burn incense* (12:31–33)
+- [[The Dwelling of God]] — *Yahweh's house at Jerusalem* against *houses of high places* (12:27, 31)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -894,6 +917,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jeroboam (son of Nebat)]] — called back from Egypt; made *king over all Israel* (12:2–3, 20)
 - [[Adoram (over the forced labor)]] — stoned by all Israel (12:18)
 - [[Shemaiah the man of God]] — *You shall not go up or fight against your brothers* (12:22–24)
+- [[Jeroboam (son of Nebat)]] — builds Shechem and Penuel; *said in his heart*; makes the calves, the high places, the
+  priests, and the feast (12:25–33)
+- [[Levi]] — the new priests *were not of the sons of Levi* (12:31)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -965,3 +991,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Shechem (city)]] — *all Israel had come to Shechem to make him king* (12:1)
 - [[Egypt]] — where Jeroboam *lived* when he heard (12:2)
 - [[Jerusalem]] — Rehoboam's flight and muster (12:18, 21)
+- [[Shechem (city)]] and [[Peniel]] — *Jeroboam built Shechem … and built Penuel* (12:25)
+- [[Jerusalem]] — *too much for you to go up to Jerusalem* (12:27–28)
+- [[Bethel]] and [[Dan (city)]] — the two calves; the altar and the feast at Bethel (12:29–33)

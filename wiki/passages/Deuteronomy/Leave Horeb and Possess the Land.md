@@ -64,6 +64,8 @@ Complete unit copied verbatim from raw/bible/Deuteronomy.md (WEB).
 - [[The Words of Moses Beyond the Jordan]] — the narrator's frame (1:1–5) that leads into this speech.
 - [[Judges Appointed for the People]] — the next unit (1:9–18), what Moses did *at that time*.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:11, the same three-name oath formula recalled in judgment.
+- [[Jeroboam's Golden Calves]] (1 Kings 12:28) — *raḇ-lāḵem* again, of the road to Jerusalem; see
+  [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
 
 ## Notes
 

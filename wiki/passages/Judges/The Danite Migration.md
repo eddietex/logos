@@ -179,9 +179,11 @@ Dan's blessings read differently after this chapter. Jacob said *Dan will judge 
 a serpent on the trail* (Genesis 49:16–17), and Moses, *Dan is a lion's cub that leaps out of Bashan*
 (Deuteronomy 33:22) (stored WEB). The narrator does not cite either.
 
-What Dan becomes is outside the stored text: 1 Kings 12:29–30 has Jeroboam set one of his two golden
-calves at Dan, so that the city where a Levite served Micah's image becomes a royal shrine of the
-northern kingdom. That is reported from the reference and not quoted (1 Kings not yet in raw).
+What Dan becomes: 1 Kings 12:29–30 has Jeroboam set one of his two golden calves at Dan, so that the
+city where a Levite served Micah's image becomes a royal shrine of the northern kingdom; *the people
+went even as far as Dan to worship before the one there*. Kings does not recall Micah's image or
+Jonathan's line. See [[Jeroboam's Golden Calves]]. (Updated 2026-12-11, when 1 Kings 12:25–33 was
+ingested from stored WEB.)
 
 ## Key verses
 
@@ -255,7 +257,7 @@ northern kingdom. That is reported from the reference and not quoted (1 Kings no
 - [[Lay Your Hand on Your Mouth - Job 21.5, 29.9, and 40.4]] — the gesture at 18:19.
 - Genesis 34:21 — *the land is large enough* (stored WEB).
 - Genesis 49:16–17; Deuteronomy 33:22 — Dan's blessings (stored WEB).
-- 1 Kings 12:29–30 — Jeroboam's calf at Dan (not in raw; reported, not quoted).
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:29–30; Jeroboam's calf at Dan.
 - [[Absalom's Conspiracy]] (2 Samuel 15:9) — *Go in peace*, said to Absalom
 
 ## Notes

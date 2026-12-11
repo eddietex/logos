@@ -14,6 +14,8 @@ tags: [connection]
   Ammon. So he did for all his foreign wives, who burned incense and sacrificed to their gods.*
 - [[Ahijah's Torn Garment]] — **1 Kings 11:33** — *they have forsaken me, and have worshiped Ashtoreth the
   goddess of the Sidonians, Chemosh the god of Moab, and Milcom the god of the children of Ammon*
+- [[Jeroboam's Golden Calves]] — **1 Kings 12:31** — *He made houses of high places* (*bêṯ bāmôṯ*), in the north,
+  the next generation
 - **2 Kings 23:13–14** *(not yet ingested; WEB checked)* — *The king defiled the high places that were before
   Jerusalem, which were on the right hand of the mountain of corruption, which Solomon the king of Israel had built
   for Ashtoreth the abomination of the Sidonians, and for Chemosh the abomination of Moab, and for Milcom the

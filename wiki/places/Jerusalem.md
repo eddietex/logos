@@ -402,6 +402,8 @@ Source: stored WEB 1 Kings 12:1–24.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:29, 32, 36; *the city which I have chosen for myself to put my name there*.
 - [[The Death of Solomon]] — 1 Kings 11:42; *reigned in Jerusalem over all Israel … forty years*.
 - [[The Kingdom Divided]] — 1 Kings 12:18, 21; Rehoboam flees to Jerusalem and musters Judah and Benjamin there.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:27–28; *Yahweh's house at Jerusalem*; *It is too much for you to go up to
+  Jerusalem*.
 
 ## Related places
 
@@ -461,3 +463,5 @@ Source: stored WEB 1 Kings 12:1–24.
 - Solomon's forty-year reign *in Jerusalem over all Israel* closes — 1 Kings 11:42, [[The Death of Solomon]]
 - Rehoboam flees to Jerusalem from Shechem and assembles Judah and Benjamin to fight Israel; the war forbidden by
   Shemaiah — 1 Kings 12:18–24, [[The Kingdom Divided]]
+- Jeroboam, fearing the pilgrimage *to offer sacrifices in Yahweh's house at Jerusalem*, makes his own shrines — 1
+  Kings 12:26–28, [[Jeroboam's Golden Calves]]

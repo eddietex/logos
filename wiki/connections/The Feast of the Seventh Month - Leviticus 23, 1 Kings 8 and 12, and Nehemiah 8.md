@@ -19,7 +19,7 @@ tags: [connection]
   month*
 - [[Solomon Blesses the Assembly]] — **1 Kings 8:65–66** — *seven days and seven more days*; *On the eighth day he
   sent the people away*
-- **1 Kings 12:32–33** *(not yet ingested; stored WEB)* — Jeroboam's feast *in the eighth month … like the feast that
+- [[Jeroboam's Golden Calves]] — **1 Kings 12:32–33** — Jeroboam's feast *in the eighth month … like the feast that
   is in Judah*
 - **2 Chronicles 7:8–10; 8:13** *(not yet ingested; WEB checked)* — the feast and the solemn assembly; *the feast of
   tents* among Solomon's three yearly feasts
@@ -72,6 +72,12 @@ prayer and a blessing but no reading of the law.
 Yahweh of Armies, and to keep the feast of tents*; John sets a whole section of his Gospel at it (7:2), and Jesus' cry
 *on the last and greatest day of the feast* (7:37). Whether that last day is the seventh or the eighth was not settled
 here.
+
+**Jeroboam's feast, now ingested.** [[Jeroboam's Golden Calves]] adds two details to the row above: the *ketiv* of
+12:33 has *millabad*, *apart*, where the *qere* reads *millibbô*, *from his heart* (WLC), and the king himself *went up
+to the altar, to burn incense* at the feast (12:33). Kings gives the month as his own devising and no other reason;
+that the north kept a later harvest or another calendar is often proposed (reported, not adopted). Source: stored WEB
+1 Kings 12:32–33; Hebrew WLC, 2026-12-11.
 
 ## Significance
 

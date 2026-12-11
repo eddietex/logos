@@ -35452,3 +35452,78 @@ Samuel 20:1; 1 Kings 12:16; 2 Chronicles 10:16;
 2 Chronicles 10:1–11:4; 12:5–7, 15; Matthew 11:28–30; Mark 10:42–45 checked at bible-api.com (`translation=web`),
 2026-12-11; 2 Kings, Isaiah, Ezekiel cited from the WLC, WEB not checked. `scripts/link-check.sh` clean (baseline 51
 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 12.25-33 — Jeroboam's Golden Calves
+
+Unattended run (`/ingest auto`). Created [[Jeroboam's Golden Calves]] (1 Kings 12:25–33): Jeroboam builds Shechem and
+Penuel; reasons *in his heart* that the pilgrimage to *Yahweh's house at Jerusalem* will return the people to
+Rehoboam; makes two calves of gold with the Sinai declaration; sets them at Bethel and Dan; makes *houses of high
+places*, priests *not of the sons of Levi*, and a feast in the eighth month; and goes up to the altar *to burn
+incense*. New connections: [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]], and
+[[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]. Revised: [[1 Kings]] (box checked,
+overview paragraph, key themes, people, places); people [[Jeroboam (son of Nebat)]] (new section, timeline, appears
+in, related people, themes), [[Rehoboam]], [[David]], [[Levi]], [[Aaron]]; places [[Bethel]], [[Dan (city)]],
+[[Peniel]], [[Shechem (city)]] (new sections), [[Jerusalem]], [[Egypt]], [[The Hill Country of Ephraim]]; themes
+[[Idolatry]], [[Kingship and Empire]], [[Priesthood]], [[Festivals and First Fruits]], [[Sin]],
+[[The Dwelling of God]], [[Sacrifice and Offering]] (new section and key passage each); connections
+[[Bethel from Jacob's Pillar to Jeroboam's Calf]] (new section), [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]],
+[[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]],
+[[The Priests of the High Places - Deuteronomy 18.6-8 and 2 Kings 23.9]],
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]],
+[[One Place or Every Place - Exodus 20.24, Leviticus 17, and Deuteronomy 12]],
+[[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]],
+[[Gold for the Calf and Gold for the Sanctuary]], and
+[[The Golden Calf Retold - Deuteronomy 9, Psalm 106, and Acts 7]]; cross-references in passages
+[[The Kingdom Divided]], [[Solomon Blesses the Assembly]], [[Solomon's Prayer of Dedication]],
+[[Ephraim, Succoth, and Penuel]], [[Jacob's Ladder at Bethel]], and [[The Danite Migration]] (*not yet ingested*
+references replaced with links), and [[The Golden Calf]], [[A Man of God Against the House of Eli]],
+[[The Rebellion of Korah]], and [[Leave Horeb and Possess the Land]] (cross-reference added). Indexes:
+[[books/index|Books]] (1 Kings 29 / 50); people rows (Jeroboam in F–M revised; Rehoboam, Levi, Aaron, David linked);
+places (Bethel, Dan, Peniel, Shechem, Jerusalem, Egypt, the hill country of Ephraim); seven theme rows; connections
+(Behold Your Gods new in A–C, The Sins of Jeroboam new in O–S, Too Much for You and Went Up to the Altar new in T–Z;
+nine rows revised); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 605 passages, 539 people, 681
+places, 88 themes, 1248 connections).
+
+Judgment calls: boundary 12:25–33 as planned. 12:33 ends with Jeroboam going up *to the altar, to burn incense* and
+13:1 opens with him *standing by the altar to burn incense*, so the next unit is set in this one's last scene; the cut
+is kept at 13:1 because chapter 13 is a single story with its own cast, and the overlap is noted on the passage page.
+Title as planned; no other book has a passage by that title, and 2 Chronicles narrates no calves scene of its own. No
+new person or place pages — every figure and place already has one; Aaron is linked though unnamed, because the
+declaration of 12:28 is his calf's. Four new connections rather than longer paragraphs: the declaration compared in
+the Hebrew, the twenty-one-verse refrain, the phrase *raḇ-lāḵem*, and the three-verse priestly phrase of 1 Samuel 2:28.
+The Deuteronomy 12 point went into the existing [[One Place or Every Place - Exodus 20.24, Leviticus 17, and Deuteronomy 12]],
+and the incense point into [[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]], rather than new
+pages.
+
+Corrections recorded, not overwritten silently: [[Bethel from Jacob's Pillar to Jeroboam's Calf]] had left the
+Hebrew wording of Exodus 32:4 and 1 Kings 12:28 unasserted; its new section records that in the WLC the two are
+identical after the first word (*ʾēlleh* / *hinnēh*), and that Kings itself recalls nothing of Jacob at Bethel, so its
+stage-3 argument is marked as the wiki's reading. [[Bethel]]'s *the words of Exodus 32:4* now says *with the first word
+changed*. [[Dan (city)]] and [[The Danite Migration]] described 1 Kings 12:29–30 as *reported, not in raw*; it is now
+stored and ingested, and the wording was updated. Flagged, recorded, and left open: only Dan named in 12:30 against two
+shrines in 12:29 (the Greek reported to add Bethel); *ketiv* *millabad* against *qere* *millibbô* (12:33); *wayyaʿal*
+as *went up* or *offered* (12:32–33). Reported, not adopted: the calves as pedestals for Yahweh; the eighth month as a
+northern calendar or harvest; Penuel as a frontier fortress or a refuge from Shishak; Jeroboam's sons Abijah and Nadab
+as an echo of Aaron's Nadab and Abihu.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma and consonantal searches): *ʾĕlōhîm* + *Israel* +
+*ʿālâ* hiphil + *Egypt* at Exodus 32:4, 8; Judges 6:8; 1 Samuel 10:18; 1 Kings 12:28; 2 Kings 17:7, with Exodus 32:4
+and 1 Kings 12:28 identical after *ʾēlleh* / *hinnēh*, and Nehemiah 9:18 singular (*zeh … heʿelḵā*); *ʿēgel* + *zāhāḇ*
+at Exodus 32:24; 1 Kings 12:28; 2 Kings 10:29; 2 Chronicles 13:8; *raḇ lāḵem* at Numbers 16:3, 7; Deuteronomy 1:6;
+2:3; 1 Kings 12:28; Ezekiel 44:6; 45:9 (Deuteronomy 3:19 in another sense); *ʾāmar bəlibbô* at
+Genesis 17:17; 27:41; Esther 6:6; Obadiah 3; Psalm 10:6, 11, 13; 14:1; 53:2 (WLC); 1 Kings 12:26 (Exodus 4:14 a regex
+false hit, excluded); *yāʿaṣ* niphal in Kings only 1 Kings 12:6, 8, 9, 28 and 2 Kings 6:8; *Dan* + *Bethel* only 1
+Kings 12:29; 2 Kings 10:29; *Pənûʾēl* at Genesis 32:31–32; Judges 8:8, 9, 17; 1 Kings 12:25; 1 Chronicles 4:4; 8:25;
+*bānâ* + *Shechem* only 1 Kings 12:25; *haddāḇār hazzeh ləḥaṭṭāʾṯ* only 12:30 (13:34 *baddāḇār*); *Jeroboam* + *ḥāṭāʾ*
+hiphil in 21 verses, 1 Kings 14:16 to 2 Kings 23:15; *bêṯ bāmôṯ* only 12:31, *bāttê habbāmôṯ* 1 Kings 13:32; 2 Kings
+23:19, *bêṯ habbāmôṯ* 2 Kings 17:29, 32; *kōhănê habbāmôṯ* at 1 Kings 12:32; 13:2, 33; 2 Kings 17:32; 23:9, 20;
+*miqqəṣôṯ* + *ʿam* only 12:31; 13:33, *miqqəṣôṯām* 2 Kings 17:32; Judges 18:2; *šəmînî* + *ḥōḏeš* at Leviticus 23:39; 1
+Kings 6:38; 12:32, 33; Zechariah 1:1; 1 Chronicles 27:11; *bāḏāʾ* (908) only 12:33 and Nehemiah 6:8; *ketiv* *mlbd*,
+*qere* *mlbw* at 12:33; *ʿālâ* + *mizbēaḥ* + *qāṭar* hiphil only 1 Samuel 2:28; 1 Kings 9:25; 12:33; *ʿāśâ* nine times
+in 12:28–33. WEB from the stored books; 2 Kings 10:28–29; 16:12–13; 17:16, 21–22, 32; 23:15; Hosea 8:5–6; 10:5, 15;
+13:2; Amos 4:4; 8:14; Nehemiah 6:8; 9:18; Psalm 106:19–20; Ezekiel 44:6; 45:9; Acts 7:40–41; 2 Chronicles 11:13–15;
+13:8–9; 1 Kings 15:30, 34; 16:2, 19, 26; 21:22; 22:52; 2 Kings 3:3; 10:31; 13:2, 6, 11; 14:24; 15:9, 18 checked at
+bible-api.com (`translation=web`), 2026-12-11 (2 Kings 15:24, 28 rate-limited, WLC only). `scripts/link-check.sh`
+clean (baseline 51 not-yet-started book pages).

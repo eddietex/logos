@@ -20,7 +20,7 @@ tags: [connection]
   and the spared man builds a new Luz
 - [[The War Against Benjamin]] — Judges 20:18, 26–28; the ark at Bethel, and Israel enquiring of God there
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; Bethel on Samuel's circuit
-- 1 Kings 12:26–33 — Jeroboam's two calves, and the one at Bethel
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33; Jeroboam's two calves, and the one at Bethel
 - 1 Kings 13:1–34 — the man of God out of Judah, and the altar torn
 - 2 Kings 10:29; 17:7–23 — the calves as the sin the northern kingdom never leaves
 - Amos 3:14; 4:4; 5:5–6; 7:10–17 — the altars of Bethel cut off, and Amaziah's expulsion of the
@@ -104,6 +104,18 @@ Kings 12:28–30). **Correction:** a calf does not travel from Sinai to Bethel, 
 Kings declarations are not verbatim identical in the verified WEB. They share the attribution of
 the exodus to the images. The Kings range was checked at bible-api.com, WEB, on 2026-10-24; no
 assertion of exact Hebrew wording is made.
+
+### 1 Kings 12 now ingested — the wording settled in the Hebrew
+
+[[Jeroboam's Golden Calves]] is now ingested, and the comparison the correction above left open can be made in the
+WLC. Exodus 32:4 reads *ʾēlleh ʾĕlōheyḵā yiśrāʾēl ʾăšer heʿĕlûḵā mēʾereṣ miṣrāyim*; 1 Kings 12:28 reads *hinnēh
+ʾĕlōheyḵā …* with the same five words following. The declaration is identical after its first word, *behold* for
+*these*; the WEB's two renderings differ more than the Hebrew does. Kings itself recalls nothing of Jacob at Bethel —
+the argument of stage 3 above, that the site's history made it available, is the wiki's reading, not the narrator's —
+and in 12:30 it names Dan, not Bethel, as the place the people went to worship. Bethel receives the altar, the
+priests, and the feast (12:32–33). See [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus 32:4; 1 Kings 12:28–33. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-11.
 
 ## Significance
 

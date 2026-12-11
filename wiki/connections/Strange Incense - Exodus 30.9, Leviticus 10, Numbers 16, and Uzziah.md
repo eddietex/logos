@@ -20,6 +20,9 @@ tags: [connection]
   censers beaten into a covering for the altar, *"a memorial … to the end that no stranger, who
   isn't of the offspring of Aaron, would come near to burn incense before Yahweh, that he not be as
   Korah"*
+- [[Jeroboam's Golden Calves]] — **1 Kings 12:33** — Jeroboam *went up to the altar, to burn incense*, at the altar
+  he made, with priests *not of the sons of Levi*; see
+  [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]
 - **2 Chronicles 26:16–19** — King Uzziah *"went into Yahweh's temple to burn incense on the altar of
   incense"*; the priests: *"It isn't for you, Uzziah, to burn incense to Yahweh, but for the priests
   the sons of Aaron"*; leprosy breaks out on his forehead *"beside the altar of incense"*

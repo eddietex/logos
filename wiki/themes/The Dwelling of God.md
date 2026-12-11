@@ -886,6 +886,16 @@ for my name*, is the house he will *cast … out of my sight* (9:7). See [[Yahwe
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 8:27–29;
 9:3, 7. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Yahweh's house at Jerusalem* — 1 Kings 12:27–31
+
+Jeroboam names the house Solomon built as the danger: *If this people goes up to offer sacrifices in Yahweh's house at
+Jerusalem, then the heart of this people will turn again to their lord* (12:27). He answers it with *houses of high
+places* (*bêṯ bāmôṯ*, 12:31) and two shrines, Bethel — *God's house* in Jacob's naming (Genesis 28:17–19) — and Dan.
+Deuteronomy had confined sacrifice to *the place which Yahweh your God shall choose* (12:5), and Yahweh had said of the
+Jerusalem house *my eyes and my heart shall be there perpetually* (1 Kings 9:3). See [[Jeroboam's Golden Calves]] and
+[[One Place or Every Place - Exodus 20.24, Leviticus 17, and Deuteronomy 12]]. Source: stored WEB Genesis 28:17–19;
+Deuteronomy 12:5; 1 Kings 9:3; 12:27–31.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1062,6 +1072,7 @@ for my name*, is the house he will *cast … out of my sight* (9:7). See [[Yahwe
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:27–30, 39, 43, 49; *heaven and the heaven of heavens can't contain
   you*; *heaven, your dwelling place*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3, 7; the name, the eyes, and the heart *there perpetually*; the same house threatened.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:27, 31; *Yahweh's house at Jerusalem* against *houses of high places*.
 
 ## Related themes
 

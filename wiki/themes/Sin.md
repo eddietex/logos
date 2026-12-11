@@ -890,6 +890,15 @@ confession it writes for them is three verbs, *We have sinned, and have done per
 Source: stored WEB Ecclesiastes 7:20; 1 Kings 8:23, 33–47. Psalm 106:6; Daniel 9:5 at bible-api.com, 2026-12-10.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *This thing became a sin* — 1 Kings 12:30
+
+The narrator's verdict on the calves is one clause, *wayhî haddāḇār hazzeh ləḥaṭṭāʾṯ* (12:30), without a prophet or a
+sentence. It returns at 13:34 against *the house of Jeroboam*, and from 14:16 becomes the formula *the sins of Jeroboam …
+with which he made Israel to sin*, which in the WLC stands in twenty-one verses through 2 Kings 23:15: a sin that is
+measured not only by what one king did but by what he caused a people to do. See [[Jeroboam's Golden Calves]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 12:30; 13:34; 14:16. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1210,6 +1219,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10, 17; *I have sinned greatly*; *I have done perversely*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:46–47; *there is no man who doesn't sin*; *We have sinned, and have
   done perversely*.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:30; *This thing became a sin*.
 
 ## Related themes
 

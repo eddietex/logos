@@ -437,6 +437,9 @@ See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 - [[Tithes for Feasting and Provision]] — Deuteronomy 14:22–29; not to be forsaken; first among the third-year tithe's recipients.
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:1–8; *"all the tribe of Levi"*, its due, and the country Levite at the place.
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:5; *"the priests the sons of Levi"*, chosen to minister and bless, by whose word every controversy is decided.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:31; Jeroboam's priests *were not of the sons of Levi*; Chronicles adds that
+  the Levites left the north for Judah (2 Chronicles 11:13–14).
+- [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
 
 ## Related people
 

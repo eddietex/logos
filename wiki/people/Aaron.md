@@ -964,6 +964,10 @@ Aaron joins Miriam in speaking against Moses and in claiming that Yahweh has spo
 - [[The People Refuse the Land]] — Numbers 14:2, 5, 26; object of the murmuring, and falls on his
   face.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:6, 8; named with Moses in Samuel's recital of the exodus.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:28; not named, but the words said over his calf are Jeroboam's: *behold your
+  gods, Israel, which brought you up out of the land of Egypt*.
+- [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]]
+- [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
 
 ## Related people
 

@@ -23,6 +23,8 @@ tags: [connection]
   12:15, 22's category for home slaughter.
 - [[Passover, Weeks, and Booths]] — Deuteronomy 16:5–6: *"You may not sacrifice the Passover within any of your gates"*,
   only at the place.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:27–29: *If this people goes up to offer sacrifices in Yahweh's house at
+  Jerusalem* — the one place, now in a rival kingdom — answered with shrines at Bethel and Dan.
 
 ## Analysis
 

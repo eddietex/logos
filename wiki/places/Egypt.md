@@ -1000,6 +1000,9 @@ father* (12:4), *ʿăḇōḏâ qāšâ*, the phrase of Exodus 1:14 and Deuteron
 - [[Ahijah's Torn Garment]] — 1 Kings 11:40; Jeroboam *fled into Egypt, to Shishak king of Egypt*.
 - [[The Kingdom Divided]] — 1 Kings 12:2; *he was yet in Egypt … and Jeroboam lived in Egypt*.
 - [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:28; the calves proclaimed as the gods *which brought you up out of the land
+  of Egypt*.
+- [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]]
 
 ## Related places
 

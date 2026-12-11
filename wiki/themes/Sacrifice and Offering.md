@@ -1109,6 +1109,14 @@ is built, and the high places are for their gods. See [[Solomon's Wives Turn His
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 3:2–3; 11:7–8.
 Hebrew WLC, 2026-12-11.
 
+### *Sacrificing to the calves that he had made* — 1 Kings 12:27, 32–33
+
+Jeroboam fears the people going up *to offer sacrifices in Yahweh's house at Jerusalem* (12:27), and at Bethel he is
+*sacrificing to the calves that he had made* (12:32) and goes up to the altar *to burn incense* (12:33). In the WLC
+*ʿālâ*, *mizbēaḥ*, and the hiphil of *qāṭar* share a verse only at 1 Samuel 2:28, 1 Kings 9:25 (Solomon), and 12:33.
+See [[Jeroboam's Golden Calves]] and [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]].
+Source: stored WEB 1 Samuel 2:28; 1 Kings 9:25; 12:27, 32–33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1408,6 +1416,8 @@ Hebrew WLC, 2026-12-11.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:25; burnt and peace offerings three times a year; incense.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:8; the wives *burned incense and sacrificed to their gods*, the two
   verbs of 3:3.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:27, 32–33; *sacrificing to the calves that he had made*; incense at
+  Bethel.
 
 ## Related themes
 

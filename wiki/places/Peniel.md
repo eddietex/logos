@@ -21,7 +21,7 @@ the Hebrew text itself, not of the translation. Its exact location, like Mahanai
 archaeology, only placed generally on the Jabbok in Gilead.
 
 Later, at Judges 8:8–9 and 17, Gideon destroys the tower of Penuel for refusing his army bread, and
-Jeroboam *built Penuel* again (1 Kings 12:25, WEB checked at bible-api.com; not yet ingested).
+Jeroboam *built Penuel* again (1 Kings 12:25; see below).
 **Correction (2026-11-15):** this page used to say that *Genesis 33:17 and Judges 8 are the only two texts
 that put anyone back at this site after this night*. Genesis 33:17 is about Succoth, not Peniel, and
 1 Kings 12:25 also names Penuel. The sentence was withdrawn.
@@ -38,11 +38,22 @@ the link. See [[Ephraim, Succoth, and Penuel]] and
 [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]]. Source: stored WEB Judges 6:22; 8:8–9, 17;
 Genesis 32:30–31; 33:17; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
 
+### Built by Jeroboam — 1 Kings 12:25
+
+*Then Jeroboam built Shechem in the hill country of Ephraim, and lived in it; and he went out from there, and built
+Penuel* (12:25). The tower Gideon broke down (Judges 8:17) is followed by a king who builds the town. Kings gives no
+reason. That Penuel secured the land east of the Jordan, or served as a refuge from Shishak's campaign, is often
+proposed (reported, not adopted). In the WLC *Pənûʾēl* as a place stands only in Genesis 32:31–32 (WLC numbering),
+Judges 8:8, 9, 17, and 1 Kings 12:25; it is also a personal name twice in Chronicles (1 Chronicles 4:4; 8:25). See
+[[Jeroboam's Golden Calves]] and [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]]. Source: stored WEB Judges
+8:17; 1 Kings 12:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 
 - [[Wrestling at the Jabbok]] — Genesis 32:30–31; named for the wrestling that has just ended, and
   spelled two ways in the two verses that name it
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:8–9, 17; refuses Gideon bread; its tower broken down and its men killed
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:25; *he went out from there, and built Penuel*
 
 ## Related places
 
@@ -58,3 +69,4 @@ Genesis 32:30–31; 33:17; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
   life is preserved"* — Genesis 32:30
 - He passes over it at sunrise, limping — Genesis 32:31
 - Gideon breaks down its tower and kills its men — Judges 8:8–9, 17, [[Ephraim, Succoth, and Penuel]]
+- Jeroboam builds it — 1 Kings 12:25, [[Jeroboam's Golden Calves]]

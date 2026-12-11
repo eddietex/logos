@@ -1036,6 +1036,18 @@ servants of the house kept out of it by the presence it was built for, as Moses 
 40:35). See [[The Ark Brought into the Temple]] and [[The Glory Filled the House - Exodus 40, 1 Kings 8, and Ezekiel 10 and 43]]. Source: stored WEB Exodus 40:35; Numbers 4:15; Deuteronomy 31:9; 1 Kings 8:3–11. 2
 Chronicles 5:4–5 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Priests … who were not of the sons of Levi* — 1 Kings 12:31–33
+
+Jeroboam *made priests from among all the people, who were not of the sons of Levi* (12:31), *placed in Bethel the
+priests of the high places that he had made* (12:32), and himself *went up to the altar, to burn incense* (12:33) — the
+priest's office in the words of 1 Samuel 2:28, *to go up to my altar, to burn incense*. *Miqqəṣôṯ hāʿām*, *from among
+all the people*, stands in the WLC only here and at 13:33. Chronicles adds that *the Levites left their suburbs and
+their possession, and came to Judah and Jerusalem; for Jeroboam and his sons cast them off* (2 Chronicles 11:14). See
+[[Jeroboam's Golden Calves]], [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]], and
+[[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]. Source: stored WEB 1 Samuel
+2:28; 1 Kings 12:31–33. WEB 2 Chronicles 11:13–15 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1290,6 +1302,8 @@ Chronicles 5:4–5 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morp
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:2, 4–5; Azariah *the priest*; *Zadok and Abiathar*; Zabud the
   *kōhēn*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:3–11; the priests carry the ark in; they cannot stand to minister for the cloud.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:31–33; priests *not of the sons of Levi*; the king at the altar to burn
+  incense.
 
 ## Related themes
 

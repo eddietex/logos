@@ -241,6 +241,8 @@ through Abigail's and Nathan's words to David and Ahijah's to Jeroboam.
 - 1 Samuel 2:10 — *his anointed* — [[His King and His Anointed - Hannah's Song and David's]]
 - Deuteronomy 33:1; Judges 13:6; 1 Kings 13:1 — *man of God*
 - [[Ahijah's Torn Garment]] (1 Kings 11:38) — *will build you a sure house, as I built for David*, the clause of 2:35 offered to Jeroboam
+- [[Jeroboam's Golden Calves]] (1 Kings 12:33) — Jeroboam *went up to the altar, to burn incense*; see
+  [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]
 
 ## Notes
 

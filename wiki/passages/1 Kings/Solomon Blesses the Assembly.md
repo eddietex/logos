@@ -285,7 +285,8 @@ assembly, or the Day of Atonement. Yahweh does not speak; he speaks at 9:3, in [
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:3) — *I have heard your prayer*
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:2–9) — *his heart was not perfect with Yahweh his God*
 - [[The Kingdom Divided]] (1 Kings 12:16) — *So Israel departed to their tents*
-- 1 Kings 12:32–33; 15:3, 14; 18:39 *(not yet ingested; stored WEB)*
+- [[Jeroboam's Golden Calves]] (1 Kings 12:32–33) — a feast *in the eighth month … like the feast that is in Judah*
+- 1 Kings 15:3, 14; 18:39 *(not yet ingested; stored WEB)*
 - 2 Kings 10:10; 14:25; 20:3; 1 Chronicles 22:9; 28:9; 29:19; 2 Chronicles 4:1; 6:41; 7:1–10; 10:16; Ezra 3:4;
   Nehemiah 8:13–18; Esther 5:9; Psalm 27:9; 94:14; 119:36; 132:8, 14; Amos 6:14; Zechariah 14:16; John 7:2, 37 *(not
   yet ingested; WEB checked)*

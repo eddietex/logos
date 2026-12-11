@@ -548,7 +548,7 @@ warrant they all appeal to**, and nothing in Genesis 28 authorises any of it. Se
 - Deuteronomy 16:22; Leviticus 26:1 — the standing stone forbidden and hated.
 - Joshua 24:26–27 — a great stone set up under an oak as a witness, on the other side of that
   prohibition.
-- 1 Kings 12:28–29 — the golden calf placed in the house of God.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:28–29; the golden calf placed in the house of God.
 - Amos 5:5; 7:10–13 — *"Bethel will come to nothing"*, and the prophet expelled by its priest.
 - Hosea 12:4 — *"he found him at Bethel, and there he spoke with us"*, the prophets' one direct
   citation of this night.

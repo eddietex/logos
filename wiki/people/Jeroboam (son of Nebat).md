@@ -63,6 +63,35 @@ king. See [[The Kingdom Divided]] and [[The Kingdom Divided - 1 Kings 12.1-24 an
 stored WEB 1 Kings 12:1–24. WEB 2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Said in his heart* — 1 Kings 12:25–33
+
+His first acts as king are told without a word from Yahweh. *Then Jeroboam built Shechem in the hill country of
+Ephraim, and lived in it; and he went out from there, and built Penuel* (12:25) — the two towns Gideon's house had
+damaged (Judges 8:17; 9:45). Then the narrator opens his heart: *Now the kingdom will return to David's house. If this
+people goes up to offer sacrifices in Yahweh's house at Jerusalem, then the heart of this people will turn again to
+their lord, even to Rehoboam king of Judah; and they will kill me* (12:26–27). Ahijah's promise of *a sure house*
+depended on *if you will listen* (11:38); his reasoning does not mention it.
+
+*So the king took counsel, and made two calves of gold; and he said to them, "It is too much for you to go up to
+Jerusalem. Look and behold your gods, Israel, which brought you up out of the land of Egypt!"* (12:28). In the WLC the
+second sentence is the people's at Sinai (Exodus 32:4) with only its first word changed, and *raḇ-lāḵem*, *too much*,
+is Korah's word against Moses and Aaron (Numbers 16:3). He sets one calf at Bethel and one at Dan (12:29), makes
+*houses of high places* and *priests from among all the people, who were not of the sons of Levi* (12:31), and ordains a
+feast *in the eighth month, on the fifteenth day … like the feast that is in Judah*, *in the month which he had devised
+of his own heart* (12:32–33). He himself *went up to the altar, to burn incense* (12:33), the priest's office in the
+words of 1 Samuel 2:28. The verb *make* stands nine times in 12:28–33. The narrator's verdict is one clause, *This thing
+became a sin* (12:30), and from 14:16 on Kings calls him *Jeroboam the son of Nebat, who made Israel to sin*, in
+twenty-one verses through 2 Kings 23:15. See [[Jeroboam's Golden Calves]],
+[[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]], and
+[[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]. Flagged: whether *wayyaʿal* at
+12:32–33 means *went up* or *offered*; the *ketiv* *millabad* and *qere* *millibbô* at 12:33. Reported, not adopted: the
+calves as pedestals for Yahweh; the names of his sons Abijah and Nadab (14:1, 20) as an echo of Aaron's Nadab and
+Abihu. Source: stored WEB Exodus 6:23; 32:4; Numbers 16:3; Judges 8:17; 9:45; 1 Samuel 2:28; 1 Kings 11:38; 12:25–33;
+14:1, 16, 20. WEB 2 Kings 23:15 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -73,6 +102,9 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - Flees from Solomon to Shishak king of Egypt, and stays until Solomon's death — 1 Kings 11:40
 - Called back from Egypt; with the assembly at Shechem; called to the congregation after the secession and made king
   over all Israel — 1 Kings 12:2–3, 12, 20, [[The Kingdom Divided]]
+- Builds Shechem and Penuel — 1 Kings 12:25
+- Makes two calves of gold and sets them at Bethel and Dan; makes high places and non-Levite priests; ordains a feast in
+  the eighth month and goes up to the altar at Bethel to burn incense — 1 Kings 12:26–33, [[Jeroboam's Golden Calves]]
 
 ## Appears in
 
@@ -89,6 +121,13 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
 - [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]]
 - [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33; *Look and behold your gods, Israel*.
+- [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]]
+- [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
+- [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
+- [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]]
+- [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]]
+- [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]]
 
 ## Related people
 
@@ -99,8 +138,12 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Hadad the Edomite]] and [[Rezon]] — the adversaries before him (11:14–25)
 - [[Sheba (son of Bichri)]] — the earlier Ephraimite who *lifted up his hand against the king* (2 Samuel 20:21)
 - [[Ephraim]] and [[Joseph]] — his tribe; *the house of Joseph* (11:26, 28)
-- [[Rehoboam]] — the son of Solomon from whom the ten tribes turn to him (12:1–20)
+- [[Rehoboam]] — the son of Solomon from whom the ten tribes turn to him (12:1–20); *their lord … king of Judah*, to whom
+  he fears they will return (12:27)
+- [[Aaron]] — whose calf's words he repeats (Exodus 32:4; 1 Kings 12:28)
 
 ## Themes associated
 
 - [[Kingship and Empire]], [[Prophecy and Vision]], [[Call and Election]], [[Covenant]], [[Work]]
+- [[Idolatry]], [[Priesthood]], [[Festivals and First Fruits]], [[Sin]] — the calves, the priests, the feast, and *a sin*
+  (12:28–33)

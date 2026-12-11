@@ -15,8 +15,9 @@ tags: [connection]
   face!* (stored WEB).
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:5–9, 13–17. Succoth and Penuel refuse Gideon bread; he
   punishes both (stored WEB).
-- 1 Kings 12:25 — *Then Jeroboam built Shechem in the hill country of Ephraim, and lived in it; and he
-  went out from there, and built Penuel* (WEB checked at bible-api.com; not yet ingested).
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:25. *Then Jeroboam built Shechem in the hill country of Ephraim, and lived
+  in it; and he went out from there, and built Penuel* (stored WEB). Both towns Jeroboam builds were last damaged by
+  Gideon's house — Penuel by Gideon (Judges 8:17), Shechem by Abimelech (Judges 9:45).
 
 ## Analysis
 

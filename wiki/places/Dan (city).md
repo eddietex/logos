@@ -37,7 +37,7 @@ Sidonians* (18:7). The tribe strikes it *with the edge of the sword*, burns it, 
 the name of the city Dan, after the name of Dan their father … however the name of the city used to be
 Laish* (27–29). There the Danites set up Micah's image, with Jonathan son of Gershom and his sons as
 priests *until the day of the captivity of the land* (30). The city that Genesis 14:14 named in advance,
-and that 1 Kings 12:29 will make a royal calf shrine (reported, not in raw), begins as the home of a
+and that 1 Kings 12:29 makes a royal calf shrine, begins as the home of a
 stolen image. See [[The Danite Migration]],
 [[Searched Out, Struck, and Burned - Deuteronomy 13 and Laish]], and
 [[Leshem Becomes Dan - Joshua 19 and Judges 18]]. Source: stored WEB Judges 18:7, 27–31.
@@ -99,6 +99,19 @@ Hushai's counsel, and David's census here measures peace, for the only time. See
 [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. Source: stored
 WEB 1 Kings 4:25.
 
+### The second calf — 1 Kings 12:29–30
+
+*He set the one in Bethel, and the other put he in Dan. This thing became a sin; for the people went even as far as Dan
+to worship before the one there* (12:29–30). The city at the northern edge of the land — *from Dan even to Beersheba*
+(4:25) — becomes the northern of Jeroboam's two shrines. Kings names Dan, and not Bethel, as the place the people went:
+in the Hebrew *the people went before the one as far as Dan* (WLC); the Greek is reported to add Bethel (reported, not
+checked). Judges had already placed an image and a priestly line here, *Jonathan, the son of Gershom, the son of Moses,
+and his sons … until the day of the captivity of the land* (Judges 18:30); Kings does not mention it. Jehu leaves *the
+golden calves that were in Bethel and that were in Dan* (2 Kings 10:29), and Amos hears the oath *As your god, Dan,
+lives* (Amos 8:14). See [[Jeroboam's Golden Calves]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
+Source: stored WEB Judges 18:30; 1 Kings 4:25; 12:29–30. WEB 2 Kings 10:29; Amos 8:14 checked at bible-api.com,
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 15; *from Dan even to Beersheba*, the count and the dead.
 
@@ -111,6 +124,7 @@ WEB 1 Kings 4:25.
 - [[The Death of Moses]] — Deuteronomy 34:1–12; The northern limit of the view (1).
 - [[The Rescue of Lot and Melchizedek]] — Genesis 14:14; the limit of the pursuit
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:29–30; the second calf; *the people went even as far as Dan*.
 
 ## Related places
 
@@ -124,5 +138,5 @@ WEB 1 Kings 4:25.
 - Abram pursues the four kings as far as Dan — Genesis 14:14,
   [[The Rescue of Lot and Melchizedek]]
 - Captured and renamed by the tribe of Dan — Judges 18:27–29
-- Jeroboam sets a golden calf there — 1 Kings 12:29–30
+- Jeroboam sets a golden calf there — 1 Kings 12:29–30, [[Jeroboam's Golden Calves]]
 - The length of the land at peace under Solomon — 1 Kings 4:25

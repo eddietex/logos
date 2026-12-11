@@ -16,6 +16,7 @@ tags: [connection]
 
 - [[The Work Completed]] — Exodus 39:32–43; Moses’ inspection ends in blessing rather than anger.
 - [[Gideon's Ephod and Death]] — Judges 8:24–27; Midian's gold earrings collected by Gideon and made into an ephod.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:28; *two calves of gold*, with the words of Exodus 32:4.
 
 ## Analysis
 
@@ -89,6 +90,6 @@ Solomon's house is overlaid with gold throughout — the inner sanctuary, the ho
 the doors, and the carvings (1 Kings 6:20–35; *ṣāp̄â* with gold nine times, WLC). Kings gives no source and no weight for
 the gold; Chronicles gives *six hundred talents* for the most holy place (2 Chronicles 3:8, WEB checked). The sanctuary's
 gold in Exodus came as the people's willing offering (Exodus 35:22); the temple's, in Kings, is the king's, and 10:14
-will give his annual income in gold ([[Solomon's Gold and Horses]]). Jeroboam's golden calves follow within a generation (12:28). See
+will give his annual income in gold ([[Solomon's Gold and Horses]]). Jeroboam's golden calves follow within a generation (12:28; [[Jeroboam's Golden Calves]]). See
 [[The Building of the Temple]]. Source: stored WEB Exodus 35:22; 1 Kings 6:20–35; 10:14; 12:28. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.

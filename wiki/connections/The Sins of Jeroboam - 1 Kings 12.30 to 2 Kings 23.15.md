@@ -1,0 +1,60 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15
+
+## Passages involved
+
+- [[Jeroboam's Golden Calves]] — **1 Kings 12:30** — *This thing became a sin*
+- **1 Kings 13:34** *(not yet ingested; stored WEB)* — *This thing became sin to the house of Jeroboam, even to cut it
+  off*
+- **1 Kings 14:16** *(not yet ingested; stored WEB)* — *the sins of Jeroboam, which he has sinned, and with which he
+  has made Israel to sin*
+- **1 Kings 15:30, 34; 16:2, 19, 26; 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that
+  follow
+- **2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
+  28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
+- **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
+  sin a great sin*
+- **2 Kings 23:15** *(not yet ingested; WEB checked)* — *the altar that was at Bethel … which Jeroboam the son of
+  Nebat, who made Israel to sin, had made*
+
+## Analysis
+
+**One clause becomes a formula.** The narrator's verdict on the calves is a single clause, *wayhî haddāḇār hazzeh
+ləḥaṭṭāʾṯ* (12:30), with no speaker and no sentence attached. At 13:34 it returns with the house named, *This thing
+became sin to the house of Jeroboam*. From 14:16 on, Kings gives Jeroboam a title and his deed a fixed form: *the sins
+of Jeroboam … with which he made Israel to sin*. In the WLC *Jeroboam* and the hiphil of *ḥāṭāʾ*, *cause to sin*,
+share twenty-one verses, all in Kings, from 1 Kings 14:16 to 2 Kings 23:15 (in the WLC 1 Kings 22:53, the WEB's 22:52).
+
+**What is said of the kings.** The formula is used in three ways. In oracles against a house it is the charge: to
+Baasha, *you have walked in the way of Jeroboam, and have made my people Israel to sin* (16:2), and to Ahab, *I will
+make your house like the house of Jeroboam the son of Nebat* (21:22). In the regnal verdicts it is the measure:
+*walked in the way of Jeroboam* (15:34; 16:19, 26; 22:52) and, through 2 Kings, *He didn't depart from the sins of
+Jeroboam* (3:3; 10:31; 13:2, 11; 14:24; 15:9, 18). And at the end it is the cause: *Jeroboam drove Israel from following
+Yahweh, and made them sin a great sin. The children of Israel walked in all the sins of Jeroboam which he did; they
+didn't depart from them* (2 Kings 17:21–22). Even Jehu, who *destroyed Baal out of Israel*, *didn't depart from the
+sins of Jeroboam … the golden calves that were in Bethel and that were in Dan* (2 Kings 10:28–29). The sin is
+therefore distinguished from Baal worship: a king can remove the one and keep the other.
+
+**The last use.** The twenty-first verse is not about a king of Israel at all. Josiah of Judah breaks down *the altar
+that was at Bethel, and the high place which Jeroboam the son of Nebat, who made Israel to sin, had made* (2 Kings
+23:15). The man of God out of Judah had cried against that altar by name: *a son will be born to David's house, Josiah
+by name* (1 Kings 13:2, stored WEB; not yet ingested).
+
+## Significance
+
+No other king's sin is named in Kings as often as this. The calves of 12:28–30 are the one deed of Jeroboam
+that Kings carries forward, and it keeps them in view to the fall of Samaria and past it. Ahijah's offer had been a
+*sure house, as I built for David* (11:38); in Kings David becomes the measure for the kings of Judah and Jeroboam the
+measure for the kings of Israel. See [[Jeroboam (son of Nebat)]], [[Sin]],
+[[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]],
+[[Bethel from Jacob's Pillar to Jeroboam's Calf]], and [[A Sure House - The Faithful Priest and the House of David]].
+
+Sources: stored WEB 1 Kings 11:38; 12:28–30; 13:2, 34; 14:16. WEB 1 Kings 15:30, 34; 16:2, 19, 26; 21:22; 22:52; 2
+Kings 3:3; 10:28–29, 31; 13:2, 6, 11; 14:24; 15:9, 18; 17:21–22; 23:15 checked at bible-api.com (`translation=web`),
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11: lemma 3379 with 2398 (hiphil) in 21 verses — 1 Kings
+14:16; 15:30, 34; 16:2, 19, 26; 21:22; 22:53; 2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28; 17:21;
+23:15.

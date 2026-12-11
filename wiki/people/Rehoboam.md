@@ -74,6 +74,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]
 - [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]
 - [[Don't Go Up - Numbers 14.39-45 and Deuteronomy 1.41-46]]
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:27; named in Jeroboam's heart, *their lord, even … Rehoboam king of Judah*.
 
 ## Related people
 

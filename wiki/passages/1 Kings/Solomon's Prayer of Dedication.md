@@ -340,7 +340,8 @@ fire from heaven (7:1). Kings has no fire. See [[Solomon's Prayer - 1 Kings 8.22
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:3–9) — *I have heard your prayer*; the answer
 - [[The Queen of Sheba]] (1 Kings 10:1–9) — the foreigner who heard and came
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8, 13) — *foreign women*, the *nāḵrî* of 8:41, 43; *Jerusalem … which I have chosen*
-- 1 Kings 12:28; 17:1; 18:42; 2 Kings 17:6–7; 23:25; 25:21 *(not yet ingested; stored
+- [[Jeroboam's Golden Calves]] (1 Kings 12:28) — *It is too much for you to go up to Jerusalem*
+- 1 Kings 17:1; 18:42; 2 Kings 17:6–7; 23:25; 25:21 *(not yet ingested; stored
   WEB for 1 Kings, WEB checked for 2 Kings)*
 - 2 Chronicles 2:6; 6:12–42; 7:1–3, 12–15; 20:5–9; Ezra 9:5; Nehemiah 1:5–6, 11; 9:6; 13:26; Psalm 106:6, 44–47;
   148:4; Isaiah 56:6–7; 66:1; Jeremiah 11:4; Daniel 1:9; 6:10; 9:4–5; Jonah 2:4, 7; Mark 11:17; John 4:21–23; Acts

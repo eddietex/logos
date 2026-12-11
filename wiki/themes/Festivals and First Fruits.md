@@ -271,6 +271,15 @@ pəʿāmîm baššānâ*, 9:25), the count of *Three times in the year all your 
 … the feast of tents* — with Sabbaths and new moons (2 Chronicles 8:13). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Exodus 23:17;
 Deuteronomy 16:16; 1 Kings 9:25. WEB 2 Chronicles 8:13 checked at bible-api.com, 2026-12-11.
 
+### *A feast in the eighth month* — 1 Kings 12:32–33
+
+*Jeroboam ordained a feast in the eighth month, on the fifteenth day of the month, like the feast that is in Judah*
+(12:32): the law's day (Leviticus 23:34, 39) in another month, *the month which he had devised of his own heart*
+(12:33). The feast copies the one Solomon kept at the dedication *in the month Ethanim, which is the seventh month*
+(8:2). That the north kept another calendar is often proposed (reported, not adopted). See
+[[Jeroboam's Golden Calves]] and [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]].
+Source: stored WEB Leviticus 23:34, 39; 1 Kings 8:2; 12:32–33.
+
 ## Key passages
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 18, 24–29, 34; the two-day new-moon royal meal and the pretext of a yearly family sacrifice at Bethlehem.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:23; the whole grain season, barley to wheat; no feast named.
@@ -322,6 +331,7 @@ Deuteronomy 16:16; 1 Kings 9:25. WEB 2 Chronicles 8:13 checked at bible-api.com,
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:65–66; the feast kept fourteen days; *on the eighth day he sent the
   people away*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:25; *three times per year*.
+- [[Jeroboam's Golden Calves]] — 1 Kings 12:32–33; a feast *in the eighth month … like the feast that is in Judah*.
 
 ## Related themes
 
