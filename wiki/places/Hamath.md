@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *From the entrance of Hamath to the brook of Egypt* — 1 Kings 8:65
+
+The north end of Solomon's feast: *all Israel with him, a great assembly, from the entrance of Hamath to the brook of
+Egypt* (8:65). The pair is Numbers 34's two end points (34:5, 8); in the WLC both stand in one verse only here and at
+2 Chronicles 7:8. Here it measures a gathering, not a border held. Kings uses *the entrance of Hamath* once more, for
+Jeroboam II's restored border (2 Kings 14:25), and Amos turns the same span against Israel (Amos 6:14). See
+[[Solomon Blesses the Assembly]] and
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]. Source: stored
+WEB Numbers 34:5, 8; 1 Kings 8:65. 2 Kings 14:25; Amos 6:14 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ### Toi king of Hamath — 2 Samuel 8:9–10
 
 *When Toi king of Hamath heard that David had struck all the army of Hadadezer*, he sent his son Joram *to greet him, and
@@ -54,6 +65,7 @@ Later texts (WEB and tags; *not yet ingested*): Jeroboam II's restoration from t
 Kings 18:34; Isaiah 10:9), and Ezekiel's northern border (Ezekiel 47:16–20).
 
 ## Appears in
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:65; the north end of the assembly at the feast.
 - [[David's Victories and Officials]] — 2 Samuel 8:9–10; *Toi king of Hamath* sends his son to David.
 - [[The Nations Left to Test Israel]] — Judges 3:3; the northern limit of the Hivites.
 - [[The Land That Remains]] — Joshua 13:1–7.
@@ -71,4 +83,5 @@ Kings 18:34; Isaiah 10:9), and Ezekiel's northern border (Ezekiel 47:16–20).
 
 ## Events here
 
+- All Israel gathered *from the entrance of Hamath* to Solomon's feast — 1 Kings 8:65
 - The spies reach *the entrance of Hamath* — Numbers 13:21

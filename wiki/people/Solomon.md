@@ -593,6 +593,25 @@ people, and your inheritance, which you brought out of Egypt* (8:51; Deuteronomy
 [[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]]. Source: stored WEB
 Deuteronomy 9:26, 29; 1 Kings 8:22–54; 11:1–4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Let your heart therefore be perfect* — 1 Kings 8:54–66
+
+Solomon rises *from kneeling on his knees*, stands, and blesses the assembly a second time, *with a loud voice*
+(8:54–55). He blesses Yahweh *who has given rest to his people Israel* — Deuteronomy's *rest* (12:9), which he had
+claimed for himself to Hiram (5:4) — and says Joshua's words, *There has not failed one word of all his good promise*
+(8:56; Joshua 23:14). He prays that Yahweh *incline our hearts to him* (8:58), and charges the people: *Let your heart
+therefore be perfect with Yahweh our God … as it is today* (8:61). Both sentences come back to judge him. *Nāṭâ*,
+*incline*, is the verb of 11:3–4, *his wives turned away his heart*; and 11:4 is 8:61 negated, *his heart was not
+perfect with Yahweh his God, as the heart of David his father was*. Then he offers 22,000 cattle and 120,000 sheep as
+peace offerings, consecrates the middle of the court because the bronze altar is too small, and holds the feast
+fourteen days with all Israel *from the entrance of Hamath to the brook of Egypt*. The people *blessed the king*, and
+went home glad *for all the goodness that Yahweh had shown to David his servant, and to Israel his people* (8:62–66).
+Chronicles adds Solomon to that list (2 Chronicles 7:10); Kings does not. See [[Solomon Blesses the Assembly]],
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]],
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]], and
+[[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]]. Source: stored WEB Deuteronomy 12:9;
+Joshua 23:14; 1 Kings 5:4; 8:54–66; 11:3–4. 2 Chronicles 7:10 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -651,6 +670,9 @@ Deuteronomy 9:26, 29; 1 Kings 8:22–54; 11:1–4. Hebrew WLC (OpenScriptures mo
 - Stands before the altar with his hands spread toward heaven and prays at the dedication: *there is no God like you*;
   the promise to David asked for with its *if*; *will God in very deed dwell on the earth?*; seven cases, each with
   *hear in heaven* — 1 Kings 8:22–53, [[Solomon's Prayer of Dedication]].
+- Rises from his knees and blesses the assembly: rest given, *not one word* failed; *incline our hearts*; *let your
+  heart therefore be perfect*; offers the peace offerings, consecrates the court, and holds the feast fourteen days;
+  the people bless him — 1 Kings 8:54–66, [[Solomon Blesses the Assembly]].
 
 ## Appears in
 
@@ -777,6 +799,11 @@ Deuteronomy 9:26, 29; 1 Kings 8:22–54; 11:1–4. Hebrew WLC (OpenScriptures mo
 - [[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]]
 - [[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]]
 - [[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]]
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:54–66; blesses the assembly; *let your heart therefore be perfect with
+  Yahweh our God*; 22,000 cattle and 120,000 sheep; the feast; *they blessed the king*.
+- [[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]]
+- [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]
+- [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]]
 
 ## Related people
 

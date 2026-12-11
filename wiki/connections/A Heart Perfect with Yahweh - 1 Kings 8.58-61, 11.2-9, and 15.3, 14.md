@@ -1,0 +1,84 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14
+
+## Passages involved
+
+- [[The Covenant at Shechem]] — **Joshua 24:23** — *put away the foreign gods which are among you, and incline your
+  heart to Yahweh, the God of Israel*
+- [[Solomon Blesses the Assembly]] — **1 Kings 8:58, 61** — *that he may incline our hearts to him*; *Let your heart
+  therefore be perfect with Yahweh our God*
+- **1 Kings 9:4** *(not yet ingested; stored WEB)* — *if you will walk before me, as David your father walked, in
+  integrity of heart*
+- **1 Kings 11:2–4, 9** *(not yet ingested; stored WEB)* — *surely they will turn away your heart*; *his wives turned
+  away his heart*; *his heart was not perfect with Yahweh his God, as the heart of David his father was*; *his heart
+  was turned away from Yahweh*
+- **1 Kings 15:3, 14** *(not yet ingested; stored WEB)* — Abijam's heart *not perfect*; *the heart of Asa was perfect
+  with Yahweh all his days*
+- **2 Kings 20:3** *(not yet ingested; WEB checked)* — Hezekiah: *I have walked before you in truth and with a perfect
+  heart*
+- **1 Chronicles 28:9; 29:19** *(not yet ingested; WEB checked)* — David to Solomon: *serve him with a perfect heart*;
+  *give to Solomon my son a perfect heart*
+- **Psalm 119:36** *(not yet ingested; WEB checked)* — *Turn my heart toward your statutes, not toward selfish gain*
+
+## Analysis
+
+Solomon's blessing in 1 Kings 8 uses two phrases about the heart, and Kings uses both again to judge him.
+
+**Incline (*nāṭâ*).** *Ləhaṭṭôṯ ləḇāḇēnû ʾēlāyw*, *that he may incline our hearts to him* (8:58). The verb is the
+Hiphil of *nāṭâ*, *stretch out*, *turn aside*. Joshua had asked the people to do it — *incline your heart to Yahweh*
+(*wəhaṭṭû ʾeṯ-ləḇaḇḵem*, Joshua 24:23) — and Solomon asks Yahweh to. In the WLC *nāṭâ* with *lēḇ* or *lēḇāḇ* stands in
+Kings only at 8:58 and 11:2, 3, 4, 9:
+
+| | Text | Who turns whose heart, and where |
+|---|---|---|
+| 8:58 | *that he may incline our hearts to him* | Yahweh, Israel's, toward himself (asked) |
+| 11:2 | *surely they will turn away your heart after their gods* | the nations' women, Israel's, toward their gods (warned) |
+| 11:3 | *his wives turned away his heart* | Solomon's wives, his |
+| 11:4 | *his wives turned away his heart after other gods* | the same, *when Solomon was old* |
+| 11:9 | *his heart was turned away from Yahweh* | — (Qal; the heart itself) |
+
+**Perfect (*šālēm*).** *Wəhāyâ ləḇaḇəḵem šālēm ʿim YHWH ʾĕlōhênû*, *Let your heart therefore be perfect with Yahweh
+our God … as it is today* (8:61). *Šālēm* is *whole*, the adjective of the altar's *uncut stones* (Deuteronomy 27:6).
+In the WLC *lēḇ*/*lēḇāḇ* with *šālēm* stands at 1 Kings 8:61; 11:4; 15:3, 14; 2 Kings 20:3; Isaiah 38:3; and eight
+times in Chronicles. In Kings it becomes a measure of kings:
+
+| Text | King | Verdict |
+|---|---|---|
+| 8:61 | (Israel, charged by Solomon) | *Let your heart … be perfect … as it is today* |
+| 11:4 | Solomon | *his heart was not perfect with Yahweh his God, as the heart of David his father was* |
+| 15:3 | Abijam | *his heart was not perfect with Yahweh his God, as the heart of David his father* |
+| 15:14 | Asa | *Nevertheless the heart of Asa was perfect with Yahweh all his days* |
+| 2 Kings 20:3 | Hezekiah | *I have walked before you in truth and with a perfect heart* (his own plea) |
+
+11:4 is 8:61 negated almost word for word — *wəlōʾ-hāyâ ləḇāḇô šālēm ʿim-YHWH ʾĕlōhāyw* — with David added as the
+standard. The man who gave the charge is the first one judged by it. Asa's verdict is given beside a failure, *But the
+high places were not taken away* (15:14): the perfect heart in Kings is not a claim of a perfect reign.
+
+**Integrity of heart, a different word.** Yahweh's answer to the prayer will use another phrase for David's standard:
+*if you will walk before me, as David your father walked, in integrity of heart* (*bəṯām-lēḇāḇ*, 9:4, WLC). *Tōm*
+belongs with *tām* and *tāmîm*, *blameless*, not with *šālēm*. English *perfect* and *integrity* keep the two apart;
+the wiki does too.
+
+**Chronicles' David.** Chronicles has David give Solomon the charge Kings puts in Solomon's mouth: *serve him with a
+perfect heart and with a willing mind* (1 Chronicles 28:9), and pray for it, *give to Solomon my son a perfect heart,
+to keep your commandments* (29:19). Chronicles does not include 1 Kings 8:56–61 (see
+[[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]]), and does not narrate Solomon's wives
+turning his heart.
+
+## Significance
+
+Kings writes its judgment of Solomon in the words of his own blessing. He asked Yahweh to incline Israel's hearts
+toward himself (8:58); his wives inclined his away (11:3–4). He charged Israel to keep a whole heart *as it is today*
+(8:61); *when Solomon was old* his heart was not whole (11:4). The two phrases then become part of the formula for
+every king of Judah, measured against David. See [[Solomon]], [[Walking with God]], [[Law and Obedience]],
+[[Idolatry]], and [[Prolong His Days in His Kingdom - Deuteronomy 17.14-20 and 1 Kings 3]].
+
+Sources: stored WEB Deuteronomy 27:6; Joshua 24:23; 1 Kings 8:58, 61; 9:4; 11:1–9; 15:3, 14. 2 Kings 20:3; 1
+Chronicles 28:9; 29:19; Psalm 119:36 checked at bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC
+(OpenScriptures morphhb), all 39 files: *nāṭâ* (5186) with *lēḇ*/*lēḇāḇ* (3820, 3824) in twenty-one verses, five of
+them in Kings (8:58; 11:2, 3, 4, 9); *šālēm* (8003) with *lēḇ*/*lēḇāḇ* at 1 Kings 8:61; 11:4; 15:3, 14; 2 Kings 20:3;
+Isaiah 38:3; 1 Chronicles 12:39 (WEB 12:38); 28:9; 29:9, 19; 2 Chronicles 15:17; 16:9; 19:9; 25:2, 2026-12-11.

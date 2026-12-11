@@ -251,6 +251,18 @@ will keep it *seven days and seven more days, even fourteen days*. Chronicles ke
 8:14–17, WEB checked). See [[The Ark Brought into the Temple]]. Source: stored WEB Leviticus 23:34; Deuteronomy 16:13–15; 31:10–11; 1 Kings 8:2,
 65–66. 2 Chronicles 5:3; Ezra 3:1–4; Nehemiah 8:14–17 at bible-api.com, 2026-12-10.
 
+### *Seven days and seven more days*; *on the eighth day* — 1 Kings 8:65–66
+
+The feast of 8:2 is kept *seven days and seven more days, even fourteen days*, with *all Israel … a great assembly*,
+and *on the eighth day he sent the people away* (8:65–66). Kings still does not name it; Leviticus' one feast of the
+seventh month is *the feast of tents* with *the eighth day* as a solemn assembly (Leviticus 23:34–36, 39). Chronicles
+divides the fourteen into the altar's dedication and the feast, keeps the eighth-day assembly, and dismisses the
+people on the twenty-third (2 Chronicles 7:8–10); the two counts are recorded, not harmonized. Jeroboam's feast *like
+the feast that is in Judah* is in the eighth month (12:32–33). See [[Solomon Blesses the Assembly]],
+[[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]], and
+[[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]]. Source: stored WEB Leviticus 23:34–39; 1
+Kings 8:2, 65–66; 12:32–33. 2 Chronicles 7:8–10 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 18, 24–29, 34; the two-day new-moon royal meal and the pretext of a yearly family sacrifice at Bethlehem.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:23; the whole grain season, barley to wheat; no feast named.
@@ -299,6 +311,8 @@ will keep it *seven days and seven more days, even fourteen days*. Chronicles ke
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:1–8; first fruits of grain, wine, oil, and fleece to the priest (4).
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:1–11; the first fruits brought in a basket, the history recited over them, worship and rejoicing.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:2; the dedication *at the feast, in the month Ethanim, which is the seventh month*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:65–66; the feast kept fourteen days; *on the eighth day he sent the
+  people away*.
 
 ## Related themes
 

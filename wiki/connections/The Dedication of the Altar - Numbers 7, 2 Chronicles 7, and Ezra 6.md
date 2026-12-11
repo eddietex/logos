@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[The Offerings of the Twelve Princes]] — Numbers 7:10–11, 84, 88; *the dedication of the altar*
-- 1 Kings 8:63 — *"So the king and all the children of Israel dedicated Yahweh’s house."* *(WEB,
-  bible-api.com; not yet ingested)*
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:63 — *"So the king and all the children of Israel dedicated Yahweh’s
+  house."* (now ingested)
 - 2 Chronicles 7:5, 9 — *"they kept the dedication of the altar seven days, and the feast seven days."*
   *(same)*
 - Ezra 6:16–17 — *"for a sin offering for all Israel, twelve male goats, according to the number of the
@@ -56,6 +56,15 @@ The verb occurs in Deuteronomy only here (morphhb lemma 2596). It is used of a p
 confirms that the root is not cultic in every use; what the dedication of a house involved, the text does
 not say. See [[Laws for Going to War]]. Source: stored WEB Deuteronomy 20:5; WLC (morphhb), retrieved
 2026-11-08.
+
+**1 Kings 8:63 now ingested.** In Kings the dedication is not a separate rite: *The king, and all Israel with him,
+offered sacrifice before Yahweh … So the king and all the children of Israel dedicated Yahweh's house* (8:62–63). The
+object is the house, not the altar; Chronicles' parallel keeps *dedicated God's house* (2 Chronicles 7:5) and then
+adds *the dedication of the altar seven days* (7:9), the only other use of Numbers 7's phrase. Kings' fourteen days
+are not divided into an altar week and a feast week. The verb is plural with *the king and all the children of Israel*
+as subject — the king gives the animals, and the people dedicate with him. See [[Solomon Blesses the Assembly]] and
+[[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]]. Source: stored WEB 1 Kings 8:62–65. 2
+Chronicles 7:5, 9 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ## Significance
 

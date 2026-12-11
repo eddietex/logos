@@ -16,6 +16,8 @@ tags: [connection]
 - **1 Kings 12:4, 13, 16** *(not yet ingested; WEB checked)* — *Your father made our yoke difficult*; *The king answered the
   people roughly*; *What portion have we in David? We don't have an inheritance in the son of Jesse. To your tents,
   Israel!*
+- [[Solomon Blesses the Assembly]] — **1 Kings 8:66** — *they blessed the king, and went to their tents joyful and
+  glad in their hearts*. Stored WEB.
 
 ## Analysis
 
@@ -72,3 +74,12 @@ Adoram, who was over the men subject to forced labor; and all Israel stoned him 
 first revolt ends with a head thrown over a wall; the second with the officer of forced labor stoned. See
 [[Adoram (over the forced labor)]]. Source: stored WEB Numbers 18:20; Deuteronomy 10:9; 2 Samuel 20:1–2, 24. WEB
 1 Kings 12:16–18 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### *And went to their tents* — 1 Kings 8:66
+
+The division's cry has a peaceful antecedent four chapters earlier. At the end of the dedication the people *blessed
+the king, and went to their tents* (*wayyēləḵû ləʾāhŏlêhem*) *joyful and glad in their hearts* (8:66); at Shechem, *To
+your tents, Israel! … So Israel departed to their tents* (*wayyēleḵ yiśrāʾēl ləʾōhālāyw*, 12:16). In the WLC the
+clause *went to their tents* in those forms stands only at 1 Kings 8:66, 12:16, and 2 Chronicles 10:16. The first time
+the people go home blessing the king; the second, renouncing his house. See [[Solomon Blesses the Assembly]]. Source:
+stored WEB 1 Kings 8:66; 12:16. Hebrew WLC (OpenScriptures morphhb), consonantal search, 2026-12-11.

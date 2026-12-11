@@ -75,6 +75,7 @@ Stored WEB, Deuteronomy 31:1–8, quoted verbatim.
 - [[Your Eyes Have Seen - Remembered Victory and Joshua’s Courage]] — remembered victories ground courage.
 - [[I Will Not Forsake You - Deuteronomy 31, Joshua 1, and Hebrews 13]] — continuing presence, renewed commission, and later use in Hebrews.
 - [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]] — *be strong* from Moses to Joshua, and from David to Solomon (1 Kings 2:2)
+- [[Solomon Blesses the Assembly]] (1 Kings 8:57) — *Let him not leave us or forsake us*
 
 ## Notes
 

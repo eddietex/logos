@@ -1658,6 +1658,8 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
   your heart* — 1 Kings 8:1, 15–21, [[The Ark Brought into the Temple]].
 - Named in Solomon's prayer: the promise to him kept *as it is today*, and asked for again with its condition — 1
   Kings 8:24–26, [[Solomon's Prayer of Dedication]].
+- Dead; the people go home glad *for all the goodness that Yahweh had shown to David his servant* — 1 Kings 8:66,
+  [[Solomon Blesses the Assembly]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1826,6 +1828,9 @@ intention, and no reason for the refusal. In 5:3 Solomon had given David's wars 
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1, 15–20; dead; *I chose David*; *it was in the heart of David my father to build a house*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:24–26; dead; *your servant David my father*; the promise kept *as it
   is today*, and asked for with its *if*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:66; dead; *all the goodness that Yahweh had shown to David his
+  servant*; the standard of 11:4's *perfect heart* (see
+  [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -324,6 +324,15 @@ of Israel* (6:13) — the walking of Leviticus 26:12, *I will walk among you, an
 See [[The Building of the Temple]] and [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source:
 stored WEB Leviticus 26:12; 1 Kings 3:14; 6:12–13.
 
+### *To walk in all his ways* — 1 Kings 8:58, 61
+
+Solomon asks Yahweh to *incline our hearts to him, to walk in all his ways* (8:58), and charges Israel: *Let your
+heart therefore be perfect with Yahweh our God, to walk in his statutes, and to keep his commandments, as it is today*
+(8:61). The walking is asked of Yahweh and then required of the people, in the same breath. Kings will judge Solomon
+by the second sentence: *his heart was not perfect with Yahweh his God* (11:4). See [[Solomon Blesses the Assembly]]
+and [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source: stored WEB 1 Kings 8:58, 61;
+11:4.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -394,6 +403,8 @@ stored WEB Leviticus 26:12; 1 Kings 3:14; 6:12–13.
 - [[David's Charge to Solomon]] — 1 Kings 2:3–4; *to walk in his ways*; *to walk before me in truth*.
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:3, 6, 14; *walking in the statutes of David*; *If you will walk in my ways*.
 - [[The Building of the Temple]] — 1 Kings 6:12; *if you will walk in my statutes … to walk in them*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:58, 61; *incline our hearts to him, to walk in all his ways*; *let your
+  heart therefore be perfect*.
 
 ## Related themes
 

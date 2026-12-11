@@ -20,6 +20,8 @@ tags: [connection]
   "Strike Amnon," then kill him.* Stored WEB.
 - [[One Event Comes to All]] — **Ecclesiastes 9:7** — *Go your way—eat your bread with joy, and drink your wine with a
   merry heart; for God has already accepted your works.* Stored WEB.
+- [[Solomon Blesses the Assembly]] — **1 Kings 8:66** — *they … went to their tents joyful and glad in their hearts*
+  (*śəmēḥîm wəṭôḇê lēḇ*). Stored WEB.
 
 ## Analysis
 
@@ -62,3 +64,13 @@ Sources: stored WEB Judges 16:25, 30; 19:6, 9, 22; Ruth 3:7; 1 Samuel 25:25, 36�
 Ecclesiastes 9:7. Hebrew from the WLC (OpenScriptures morphhb), 2026-12-09; the search covered the Torah, Joshua,
 Judges, Ruth, Samuel, Kings, and Ecclesiastes, and Esther 1:10 (*when the heart of the king was merry with wine*,
 recalled, not checked) is outside it.
+
+### The good heart at a feast without a trap — 1 Kings 8:66
+
+Kings uses the phrase at the end of the dedication feast: *they blessed the king, and went to their tents joyful and
+glad in their hearts* (*śəmēḥîm wəṭôḇê lēḇ*, 8:66, WLC). No wine is named, no one is off guard, and the gladness is
+*for all the goodness that Yahweh had shown*. *Śāmēaḥ* with *ṭôḇ lēḇ* stands in the WLC only here, at 2 Chronicles
+7:10, and at Esther 5:9, where Haman *went out that day joyful and glad of heart* and the narrative's turn follows at
+once. The Kings instance is the one in which the good heart at a feast is not a narrator's warning. See
+[[Solomon Blesses the Assembly]]. Source: stored WEB 1 Kings 8:66. Esther 5:9 checked at bible-api.com, 2026-12-11.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

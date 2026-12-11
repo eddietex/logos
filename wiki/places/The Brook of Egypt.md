@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *To the brook of Egypt* — 1 Kings 8:65
+
+The south end of Solomon's feast: *a great assembly, from the entrance of Hamath to the brook of Egypt* (8:65),
+Numbers 34's two end points named together (34:5, 8). In the WLC *naḥal miṣrayim* stands at Numbers 34:5; Joshua 15:4,
+47; 1 Kings 8:65; 2 Kings 24:7; Isaiah 27:12; and 2 Chronicles 7:8. Its last use in Kings is the limit of Babylon's
+conquest of Egypt's holdings, *from the brook of Egypt to the river Euphrates* (2 Kings 24:7). See
+[[Solomon Blesses the Assembly]] and
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]. Source: stored
+WEB Numbers 34:5; 1 Kings 8:65. 2 Kings 24:7 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
+
 ### Judah’s cities — Joshua 15:20–63
 
 Closes the Philistine-plain section of Judah's cities: Gaza's towns and villages reach *to the brook of Egypt* (47), as the south border did (4).
@@ -24,6 +35,7 @@ The southern border reaches this brook from Azmon and ends at the sea. This page
 Source: stored WEB Numbers 34:5. No precise modern site is assigned here.
 
 ## Appears in
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:65; the south end of the assembly at the feast.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Borders of Judah]] — Joshua 15:1–12.
 
@@ -35,4 +47,5 @@ Source: stored WEB Numbers 34:5. No precise modern site is assigned here.
 
 ## Events here
 
+- All Israel gathered *to the brook of Egypt* for Solomon's feast — 1 Kings 8:65
 - Named in the commanded boundary; no journey or conquest here is narrated in this unit.

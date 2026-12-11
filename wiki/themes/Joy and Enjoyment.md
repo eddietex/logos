@@ -394,6 +394,17 @@ children (Job 1:13, 18). Here the whole people eats, and nothing breaks in. See
 [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Samuel 30:16; 1 Kings 1:25; 4:20; Job 1:13, 18. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *Joyful and glad in their hearts* — 1 Kings 8:66
+
+The dedication ends with the people going *to their tents joyful and glad in their hearts for all the goodness that
+Yahweh had shown to David his servant, and to Israel his people* (8:66) — Deuteronomy's command for the feast at the
+chosen place, *you shall be altogether joyful* (16:15), kept. *Śāmēaḥ* with *ṭôḇ lēḇ* stands in the WLC only here, at
+2 Chronicles 7:10, and at Esther 5:9, where Haman *went out that day joyful and glad of heart*. Four chapters later
+Israel goes *to their tents* again, at the division (12:16). See [[Solomon Blesses the Assembly]],
+[[Rejoice Before Yahweh - The Feast Meals of Deuteronomy]], and
+[[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]. Source: stored WEB Deuteronomy 16:15; 1 Kings
+8:66; 12:16. Esther 5:9 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:35; *Can your servant taste what I eat or what I drink? Can
   I hear the voice of singing men and singing women any more?*
@@ -466,6 +477,7 @@ children (Job 1:13, 18). Here the whole people eats, and nothing breaks in. See
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:11; rejoicing over the first fruits with the Levite and the foreigner.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:40; *rejoiced with great joy, so that the earth shook with their sound*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:20; *eating and drinking and making merry*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:66; *joyful and glad in their hearts for all the goodness*.
 
 ## Related themes
 

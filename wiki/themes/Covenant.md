@@ -847,6 +847,16 @@ Israel *to be your inheritance, as you spoke by Moses* (8:53). See [[Solomon's P
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB Deuteronomy 7:9; 1
 Kings 2:4; 6:12; 8:23–26, 53. Nehemiah 1:5; Daniel 9:4 at bible-api.com, 2026-12-10.
 
+### *There has not failed one word of all his good promise* — 1 Kings 8:56
+
+Solomon's blessing audits the promise and finds it complete: *There has not failed one word of all his good promise,
+which he promised by Moses his servant* (8:56). The words are Joshua's at the end of his life (Joshua 23:14), whose
+next sentence is the threat — *so Yahweh will bring on you all the evil things* (23:15). Kings sets the two halves a
+unit apart: the good word blessed here, the evil word stated in Yahweh's reply (9:6–9). See
+[[Solomon Blesses the Assembly]] and
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]. Source: stored WEB Joshua
+23:14–15; 1 Kings 8:56; 9:6–9.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1175,6 +1185,7 @@ Kings 2:4; 6:12; 8:23–26, 53. Nehemiah 1:5; Daniel 9:4 at bible-api.com, 2026-
 - [[The Ark Brought into the Temple]] — 1 Kings 8:1, 6, 9, 21; the ark of the covenant; *nothing in the ark except the two stone tablets*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:23–26; *who keeps covenant and loving kindness with your servants*;
   the promise asked for with its *if*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:56; *There has not failed one word of all his good promise*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

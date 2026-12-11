@@ -1720,6 +1720,15 @@ Yahweh's. See [[The Building of the Temple]] and
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 1 Kings 6:12, 38. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
 
+### *His commandments, and his statutes, and his ordinances* — 1 Kings 8:58, 61
+
+The blessing's petition and charge both end in the law's triad: *to keep his commandments, and his statutes, and his
+ordinances, which he commanded our fathers* (8:58), and *to walk in his statutes, and to keep his commandments, as it
+is today* (8:61). The first is asked of Yahweh — *that he may incline our hearts* — and the second is commanded of the
+people. Joshua had asked the people themselves to *incline your heart to Yahweh* (Joshua 24:23). See
+[[Solomon Blesses the Assembly]] and [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source:
+stored WEB Joshua 24:23; 1 Kings 8:58, 61.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2107,6 +2116,8 @@ Yahweh's. See [[The Building of the Temple]] and
   instructed you with*.
 - [[The Building of the Temple]] — 1 Kings 6:12, 38; *my statutes … my ordinances … all my commandments*; *according to
   all its specifications*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:58, 61; the commandments, statutes, and ordinances, asked for and
+  commanded.
 
 ## Related themes
 

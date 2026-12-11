@@ -93,6 +93,8 @@ Source: stored WEB, `raw/bible/Leviticus.md`. Complete unit:
   to seven, and the eighth day's single bull.
 - [[Passover, Weeks, and Booths]] — Deuteronomy 16:13–15; the feast of tents kept seven days after the harvest, with no
   shelters to live in and no eighth day.
+- [[Solomon Blesses the Assembly]] (1 Kings 8:65–66) — the feast of the seventh month kept at the new house, unnamed;
+  see [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]]
 
 ## Notes
 

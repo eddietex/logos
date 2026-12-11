@@ -1078,6 +1078,18 @@ could not be counted or numbered for multitude* (8:5). David had sacrificed ever
 or counted for multitude*, 3:8) and the bronze was past weighing (7:47). The number is given later, at the end of the
 feast (8:63). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samuel 6:13; 1 Kings 3:8; 7:47; 8:5, 63.
 
+### Twenty-two thousand cattle, and the altar too small — 1 Kings 8:62–64
+
+After the prayer, *the king, and all Israel with him, offered sacrifice before Yahweh*: *twenty two thousand head of
+cattle, and one hundred twenty thousand sheep* as peace offerings, the flesh of which is eaten by those who bring it
+(Leviticus 7:15–16). *So the king and all the children of Israel dedicated Yahweh's house* (8:62–63). The burnt
+offering, the meal offering, and the fat are offered in the consecrated middle of the court, *because the bronze altar
+that was before Yahweh was too little to receive* them (8:64) — *kûl*, the verb of *heaven … can't contain you*
+(8:27). Kings never narrates the making of that bronze altar; Chronicles does (2 Chronicles 4:1). See
+[[Solomon Blesses the Assembly]] and [[The Dedication of the Altar - Numbers 7, 2 Chronicles 7, and Ezra 6]]. Source:
+stored WEB Leviticus 7:15–16; 1 Kings 8:27, 62–64. 2 Chronicles 4:1 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1372,6 +1384,8 @@ feast (8:63). See [[The Ark Brought into the Temple]]. Source: stored WEB 2 Samu
 - [[Solomon Asks for Wisdom]] — 1 Kings 3:2–4, 15; the high places; *a thousand burnt offerings*; burnt and peace
   offerings before the ark.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:5; *sheep and cattle, that could not be counted or numbered for multitude*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:62–64; 22,000 cattle and 120,000 sheep; the bronze altar *too little to
+  receive* the offerings.
 
 ## Related themes
 

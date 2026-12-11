@@ -34618,3 +34618,99 @@ Chronicles 2:6; 6:12–42; 7:1–3, 12–15; 20:5–9; Nehemiah 1:5–6, 11; 9:6
 148:4; Isaiah 19:25; 40:12; 56:6–7; 66:1; Jeremiah 11:4; 17:10; Daniel 1:9; 6:10; 9:4–5; Jonah 2:4, 7; Mark 11:17;
 John 4:21–23; Acts 1:24; 7:47–50; 17:24; Romans 3:23; 1 John 1:8–9. Hebrew from the WLC (OpenScriptures morphhb), all
 39 files. Next: [[1 Kings]], *Solomon Blesses the Assembly* (8:54–66).
+
+## [2026-12-11] ingest | 1 Kings 8.54-66 — Solomon Blesses the Assembly
+
+Unattended run (`/ingest auto`). Solomon rises *from kneeling on his knees*, stands, and blesses the assembly *with a
+loud voice* (8:54–55); *Blessed be Yahweh, who has given rest to his people Israel … There has not failed one word of
+all his good promise, which he promised by Moses his servant* (8:56); *with us, as he was with our fathers … not leave
+us or forsake us; that he may incline our hearts to him* (8:57–58); his words *near to Yahweh our God day and night …
+that all the peoples of the earth may know that Yahweh himself is God. There is no one else* (8:59–60); *Let your
+heart therefore be perfect with Yahweh our God … as it is today* (8:61); 22,000 cattle and 120,000 sheep, *so the king
+and all the children of Israel dedicated Yahweh's house* (8:62–63); the middle of the court consecrated because *the
+bronze altar … was too little to receive* the offerings (8:64); the feast *seven days and seven more days* with all
+Israel *from the entrance of Hamath to the brook of Egypt* (8:65); *On the eighth day he sent the people away; and
+they blessed the king, and went to their tents joyful and glad in their hearts* (8:66). New passage
+[[Solomon Blesses the Assembly]]; new connections
+[[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]] (parallel),
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]] (phrase),
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]] (thread),
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]] (phrase), and
+[[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]] (thread). Revised: book
+[[1 Kings]] (box checked; overview paragraph; key themes, people, places); people [[Solomon]] and [[God]] (new 1 Kings
+8:54–66 sections, timeline or Appears in), [[David]], and [[Moses]]; places [[Hamath]] and [[The Brook of Egypt]] (new
+sections, Appears in, Events here); themes [[Blessing]], [[Land and Sojourning]], [[Covenant]], [[Walking with God]],
+[[Law and Obedience]], [[The Nations]], [[Sacrifice and Offering]], [[Holiness]], [[Festivals and First Fruits]], and
+[[Joy and Enjoyment]] (each a section and a key-passage line); connections
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]] (*mənûḥâ* at 8:56),
+[[I Will Not Forsake You - Deuteronomy 31, Joshua 1, and Hebrews 13]] (Solomon's changed verb pair),
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]] (8:60 and 18:39),
+[[The Dedication of the Altar - Numbers 7, 2 Chronicles 7, and Ezra 6]] (*not yet ingested* line replaced with a link;
+section added), [[Heaven and the Heaven of Heavens - Deuteronomy 10.14, 1 Kings 8.27, and Acts 7.48-50]] (*kûl* at
+8:64), [[Ten Parts in the King - 2 Samuel 19.41-20.2 and 1 Kings 11-12]] (*to their tents* at 8:66),
+[[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]] (*ṭôḇ lēḇ* at 8:66),
+[[Rejoice Before Yahweh - The Feast Meals of Deuteronomy]], and
+[[Solomon's Prayer - 1 Kings 8.22-53 and 2 Chronicles 6.12-42]] (pointer to the next parallel); cross-references in
+passages [[Solomon's Prayer of Dedication]] and [[The Ark Brought into the Temple]] (*not yet ingested* references to
+8:54–66 replaced with links), [[Not One Good Thing Failed]], [[Joshua's Farewell to the Leaders]],
+[[The Feast of Booths]], [[The Borders of the Land]], [[The Covenant at Shechem]],
+[[Has Any People Heard God and Lived]], [[Passover, Weeks, and Booths]], [[The Place Yahweh Will Choose]], and
+[[Be Strong as Joshua Takes the Lead]]. Indexes: [[books/index|Books]] (1 Kings 19 / 50), four people rows (A–E, F–M
+twice, N–Z), two place rows, ten theme rows, five new connection rows (D–H three times, I–N, O–S) and nine revised,
+and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 595 passages, 526 people, 677 places, 88 themes, 1220
+connections).
+
+Judgment calls: boundary 8:54–66 as planned — 8:54 narrates the rising from the prayer and belongs with the blessing
+it makes possible; 9:1 opens a new scene. Title as planned, from 8:55; the unit's *assembly* (*qāhāl*) frames it
+(8:55, 65). 2 Chronicles 7 is not ingested; a same-titled page there would put both in the `(Book)` form. The feast is
+taken as Booths on the evidence of 8:2 and Leviticus 23, as on the previous ingest, and the pages say Kings does not
+name it. No pages for the assembly, the bronze altar, the court, or the feast as a page of its own. The two heart
+phrases of 8:58 and 8:61 are tied to 11:2–9 and 15:3, 14 by shared words, recorded on
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]; the *kûl* of 8:27 and 8:64, the *eighth* of
+6:38, 8:66 and 12:32–33, and the *tents* of 8:66 and 12:16 are recorded as shared words, not as claims about the
+writer's intent.
+
+Tensions in the text, recorded and left open: Kings' *seven days and seven more days* and *On the eighth day he sent
+the people away* (8:65–66) against Chronicles' altar week, feast week, eighth-day solemn assembly, and dismissal on
+the twenty-third (2 Chronicles 7:8–10); Chronicles' arithmetic puts the altar's week over the Day of Atonement
+(Leviticus 23:27), which neither book mentions; Kings presupposes a bronze altar (8:64) it never builds, which
+Chronicles builds (2 Chronicles 4:1); Kings follows the prayer with a royal blessing and Chronicles with fire and
+glory (2 Chronicles 7:1–3); Kings lists the goodness *to David … and to Israel*, Chronicles adds Solomon (7:10);
+Nehemiah 8:17's *since the days of Jeshua the son of Nun … had not done so* against Solomon's feast and Ezra 3:4;
+Solomon's *rest to his people* (8:56) and *rest on every side* to himself (5:4); Solomon's forsake-pair (*ʿāzaḇ*,
+*nāṭaš*) against Deuteronomy 31 and Joshua 1's (*rāp̄â*, *ʿāzaḇ*). Corrections caught before commit: a draft called
+*šālēm* the adjective of *whole stones* in Deuteronomy 27:6 — the stored WEB has *uncut stones*, and the page quotes
+it so; a draft said Isaiah 32:14 and Jeremiah 12:7 only describe what is abandoned — Jeremiah 12:7 is Yahweh forsaking
+his own house and heritage, and the pages say so; a draft cited Leviticus 7:15 under a passage title that does not
+exist — corrected to [[Thanksgiving, Vows, and the Peace Offering]]; a draft placed Manasseh's knowing *that Yahweh
+was God* in Babylon — 2 Chronicles 33:13 puts it after his return; a draft listed 1 Chronicles 13:5 as naming the
+brook of Egypt and the entrance of Hamath together — the Hebrew has *šîḥôr*, not *naḥal*, and the pages now say both
+names stand together only at 1 Kings 8:65 and 2 Chronicles 7:8.
+
+Lexical claims checked in the WLC (all 39 morphhb files, lemma and consonantal searches): *nāṯan* + *mənûḥâ* (5414,
+4496) only Deuteronomy 12:9; Ruth 1:9; 1 Kings 8:56; 1 Chronicles 22:9; *mənûḥâ* in Deuteronomy only 12:9; *nāp̄al* +
+*dāḇār* with a negative at Joshua 21:45; 23:14; 1 Samuel 3:19; 1 Kings 8:56; 2 Kings 10:10; *nāp̄al dāḇār ʾeḥāḏ* only
+Joshua 23:14; 1 Kings 8:56; *kaʾăšer hāyâ/hāyîṯî ʿim* at Joshua 1:5, 17; 3:7; 1 Samuel 20:13; 1 Kings 8:57; *ʿāzaḇ* +
+*nāṭaš* (5800, 5203) at 1 Kings 8:57; Isaiah 32:14; Jeremiah 12:7; Psalm 27:9; 94:14; *rāp̄â* + *ʿāzaḇ* (7503, 5800)
+at Deuteronomy 31:6, 8; Joshua 1:5; 1 Chronicles 28:20; Psalm 37:8; *nāṭâ* + *lēḇ/lēḇāḇ* (5186, 3820/3824) in
+twenty-one verses, in Kings only 8:58; 11:2, 3, 4, 9 (11:9 Qal); *šālēm* + *lēḇ/lēḇāḇ* (8003) at 1 Kings 8:61; 11:4;
+15:3, 14; 2 Kings 20:3; Isaiah 38:3; and eight verses of Chronicles; *qārōḇ* + *YHWH* + *ʾĕlōhîm* (7138) at Exodus
+32:27; Deuteronomy 4:7; 1 Kings 8:59; Jeremiah 23:23; *dəḇar-yôm bəyômô* in fourteen verses including Exodus 5:13, 19;
+16:4; Leviticus 23:37; 1 Kings 8:59; Ezra 3:4; *YHWH hûʾ hāʾĕlōhîm* at Deuteronomy 4:35, 39; 1 Kings 8:60; 18:39; 2
+Chronicles 33:13; *ʾên ʿôḏ* in seventeen verses; *kûl* (3557) in 1 Kings at 4:7, 27 (WLC 5:7); 7:26, 38; 8:27, 64;
+17:4, 9; 18:4, 13; 20:27; *mizbaḥ hannəḥōšeṯ* (4196, 5178) in sixteen verses, in Kings 1 Kings 8:64 and 2 Kings 16:14,
+15; *tôḵ heḥāṣēr* only 1 Kings 8:64; 2 Chronicles 7:7; *ḥānaḵ* (2596) at Deuteronomy 20:5; 1 Kings 8:63; 2 Chronicles
+7:5; Proverbs 22:6; *bôʾ* + *ḥămāṯ* (935, 2574) at Numbers 13:21; 34:8; Joshua 13:5; Judges 3:3; 1 Kings 8:65; 2 Kings
+14:25; Amos 6:14; 1 Chronicles 13:5; 2 Chronicles 7:8; Ezekiel 47:20; 48:1; *naḥal* + *miṣrayim* (5158, 4714) at
+Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings 24:7; Isaiah 27:12; 2 Chronicles 7:8 (both pairs together only 1
+Kings 8:65; 2 Chronicles 7:8); *šəmînî* (8066) in 1 Kings at 6:38; 8:66; 12:32, 33; *wayḇārăḵû ʾeṯ-hammeleḵ* and its
+singular only 2 Samuel 14:22; 1 Kings 8:66; *went to their tents* in the forms searched only 1 Kings 8:66; 12:16; 2
+Chronicles 10:16; *śāmēaḥ* + *ṭôḇ* + *lēḇ* (8056, 2896, 3820/3824) only 1 Kings 8:66; Esther 5:9; 2 Chronicles 7:10.
+
+Sources: 1 Kings 8:54–66 from stored WEB (`raw/bible/1 Kings.md`, fetched 2026-12-10). Comparisons from stored WEB as
+cited on the pages (Exodus, Leviticus, Numbers, Deuteronomy, Joshua, 1 and 2 Samuel, 1 Kings). Checked at
+bible-api.com (`translation=web`), 2026-12-11, not stored: 2 Kings 10:10; 14:25; 20:3; 24:7; 1 Chronicles 13:5; 22:9;
+28:9; 29:19; 2 Chronicles 1:5–6; 4:1; 5:13–14; 7:1–10; 8:12–13; 33:11–13; Ezra 3:4; Nehemiah 8:13–18; Esther 5:9;
+Psalm 27:9; 94:14; 119:36; 132:8, 14; Isaiah 27:12; 32:14; Jeremiah 12:7; Amos 1:1; 6:14; Zechariah 14:16; John 7:2,
+37; Hebrews 13:5. Hebrew from the WLC (OpenScriptures morphhb), all 39 files. Next: [[1 Kings]], *Yahweh Appears to
+Solomon Again* (9:1–9).

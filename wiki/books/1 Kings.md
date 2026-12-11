@@ -333,6 +333,26 @@ of the iron furnace … Lord Yahweh* (8:50–53). Yahweh does not answer until 9
 [[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]], and
 [[Your People and Your Inheritance - Deuteronomy 4.20, 9.26-29, and 1 Kings 8.51-53]].
 
+[[Solomon Blesses the Assembly]] (8:54–66) ends the dedication. Solomon rises *from kneeling on his knees*, stands,
+and blesses the assembly a second time *with a loud voice*: *Blessed be Yahweh, who has given rest to his people
+Israel … There has not failed one word of all his good promise, which he promised by Moses his servant* (8:54–56) —
+Deuteronomy's *rest* (12:9) and Joshua's verdict (Joshua 23:14). He asks that Yahweh be *with us, as he was with our
+fathers*, *not leave us or forsake us*, and *incline our hearts to him*, *that all the peoples of the earth may know
+that Yahweh himself is God. There is no one else* (8:57–60), and charges the people, *Let your heart therefore be
+perfect with Yahweh our God … as it is today* (8:61). Both heart sentences return in chapter 11: his wives *turned
+away his heart*, and *his heart was not perfect with Yahweh his God* (11:3–4). Then 22,000 cattle and 120,000 sheep as
+peace offerings — *so the king and all the children of Israel dedicated Yahweh's house* — the middle of the court
+consecrated because the bronze altar, which Kings never builds, is *too little to receive* them, and the unnamed feast
+of the seventh month kept *seven days and seven more days* by *all Israel … from the entrance of Hamath to the brook
+of Egypt* (8:62–65). *On the eighth day* the people *blessed the king, and went to their tents joyful and glad in
+their hearts* (8:66); at 12:16 they will go to their tents again. Chronicles has fire and glory here instead of the
+blessing, and a different count of the days (2 Chronicles 7:1–10). See
+[[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]],
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]],
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]],
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]], and
+[[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -370,7 +390,7 @@ merge, or reorder them freely.
 - [x] [[Hiram's Bronze Work]] — 1 Kings 7:13–51
 - [x] [[The Ark Brought into the Temple]] — 1 Kings 8:1–21
 - [x] [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53
-- [ ] Solomon Blesses the Assembly — 1 Kings 8:54–66
+- [x] [[Solomon Blesses the Assembly]] — 1 Kings 8:54–66
 - [ ] Yahweh Appears to Solomon Again — 1 Kings 9:1–9
 - [ ] Solomon's Cities, Forced Labor, and Fleet — 1 Kings 9:10–28
 - [ ] The Queen of Sheba — 1 Kings 10:1–13
@@ -524,6 +544,16 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   carried them captive* (8:46–50)
 - [[Call and Election]] and [[The Names of God]] — *your people, and your inheritance*; *My name shall be there*;
   *Lord Yahweh* (8:29, 51–53)
+- [[Blessing]] — the king blesses the assembly; the people bless the king (8:55, 66)
+- [[Covenant]] and [[Land and Sojourning]] — *given rest to his people Israel*; *not one word* failed; *from the
+  entrance of Hamath to the brook of Egypt* (8:56, 65)
+- [[Walking with God]] and [[Law and Obedience]] — *incline our hearts to him*; *Let your heart therefore be perfect
+  with Yahweh our God* (8:58, 61)
+- [[The Nations]] — *that all the peoples of the earth may know that Yahweh himself is God* (8:60)
+- [[Sacrifice and Offering]] and [[Holiness]] — 22,000 cattle and 120,000 sheep; the middle of the court made holy
+  (8:62–64)
+- [[Festivals and First Fruits]] and [[Joy and Enjoyment]] — *seven days and seven more days*; *joyful and glad in
+  their hearts* (8:65–66)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -607,6 +637,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Cherubim]] — their wings over the place of the ark (8:6–7)
 - [[Solomon]] — stands, spreads his hands, and prays at the dedication; kneels by its end (8:22–54)
 - [[Moses]] — *as you spoke by Moses your servant* (8:53)
+- [[Solomon]] — rises, blesses the assembly, charges it, sacrifices, and holds the feast (8:54–66)
+- [[God]] — blessed as the giver of rest; *Yahweh himself is God. There is no one else* (8:56–60)
+- [[Moses]] — *his good promise, which he promised by Moses his servant* (8:56)
+- [[David]] — *all the goodness that Yahweh had shown to David his servant* (8:66)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -650,3 +684,4 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Egypt]] — the covenant made *when they came out of the land of Egypt* (8:9, 21)
 - [[Jerusalem]] — *the city which you have chosen*, toward which Israel at war and in exile prays (8:44, 48)
 - [[Egypt]] — *the iron furnace* (8:51)
+- [[Hamath]] and [[The Brook of Egypt]] — *from the entrance of Hamath to the brook of Egypt* (8:65)

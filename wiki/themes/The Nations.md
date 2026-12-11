@@ -866,6 +866,15 @@ quotes it in the temple courts (Mark 11:17). See [[Solomon's Prayer of Dedicatio
 [[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]]. Source: stored WEB 1 Kings
 8:41–43; 11:1, 8. Isaiah 56:6–7; Mark 11:17 at bible-api.com, 2026-12-10.
 
+### *That all the peoples of the earth may know that Yahweh himself is God* — 1 Kings 8:60
+
+The blessing repeats the purpose of the foreigner's case (8:43) and fills it with Deuteronomy 4's confession: *that
+all the peoples of the earth may know that Yahweh himself is God. There is no one else* (8:60; Deuteronomy 4:35, 39).
+In Deuteronomy Israel is the one who is to know; here it is *all the peoples of the earth*, and Israel's kept law
+(8:61) and maintained cause (8:59) are the means. See [[Solomon Blesses the Assembly]] and
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]]. Source: stored WEB Deuteronomy 4:35, 39; 1
+Kings 8:43, 59–61.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1239,6 +1248,8 @@ quotes it in the temple courts (Mark 11:17). See [[Solomon's Prayer of Dedicatio
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–18; Hiram, the Sidonians, and the Gebalites build with Israel.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:41–43; the foreigner's prayer heard *that all the peoples of the
   earth may know your name*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:60; *that all the peoples of the earth may know that Yahweh himself is
+  God. There is no one else*.
 
 ## Related themes
 

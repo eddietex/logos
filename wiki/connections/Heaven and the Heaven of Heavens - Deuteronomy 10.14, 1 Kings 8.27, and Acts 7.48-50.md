@@ -20,6 +20,8 @@ tags: [connection]
   of house will you build to me?*
 - **Acts 7:47–50; 17:24** *(not yet ingested; WEB checked)* — *But Solomon built him a house. However, the Most High
   doesn't dwell in temples made with hands*
+- [[Solomon Blesses the Assembly]] — **1 Kings 8:64**: *the bronze altar that was before Yahweh was too little to
+  receive the burnt offering* (stored WEB)
 
 ## Analysis
 
@@ -59,3 +61,14 @@ Sources: stored WEB Genesis 45:11; 50:21; Deuteronomy 10:14–15; 1 Kings 8:13, 
 stored. Hebrew WLC (OpenScriptures morphhb), all 39 files: *šəmê haššāmayim* by consonantal text search; *kûl* (3557)
 with *šāmayim* (8064) only 1 Kings 8:27; 2 Chronicles 2:5 (WEB 2:6); 6:18; Isaiah 40:12; *kûl* in Genesis at 45:11;
 47:12; 50:21.
+
+### *Too little to receive* — 1 Kings 8:64
+
+The verb of 8:27 returns thirty-seven verses later, at a smaller scale. *The bronze altar that was before Yahweh was
+too little to receive* (*qāṭōn mēhāḵîl*) *the burnt offering, the meal offering, and the fat of the peace offerings*
+(8:64, WLC). In 1 Kings *kûl* is used of the sea that *held two thousand baths* and the basins that *contained forty
+baths* (7:26, 38), of heaven that *can't contain* Yahweh (8:27), and of the altar that cannot contain the offerings
+(8:64); elsewhere in the book it is *provide* or *sustain* (4:7, 27; 17:4, 9; 18:4, 13; 20:27). Neither heaven nor the
+altar is big enough. The wiki records the shared verb; Kings does not comment on it. See
+[[Solomon Blesses the Assembly]]. Source: stored WEB 1 Kings 4:7, 27; 7:26, 38; 8:27, 64; 17:4, 9; 18:4, 13; 20:27.
+Hebrew WLC (OpenScriptures morphhb), *kûl* (3557) in 1 Kings, 2026-12-11.

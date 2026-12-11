@@ -55,6 +55,8 @@ Yahweh's delivery of the enemies, not to a new battle or a named leader's achiev
 - [[Not for Your Righteousness - The Ancestral Oath and the Gift of the Land]] — Deuteronomy 9:5 grounds possession in the ancestral oath rather than Israel's merit.
 - [[The Whole Land Taken]] and [[The Land That Remains]] — completion and unfinished possession.
 - [[The Cities of the Levites]] — the final city register immediately precedes this general verdict.
+- [[Solomon Blesses the Assembly]] (1 Kings 8:56) — *There has not failed one word of all his good promise*; see
+  [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]
 
 ## Notes
 

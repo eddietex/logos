@@ -11,6 +11,8 @@ tags: [connection]
 - [[After the Death of Moses]] — Joshua 1:1–9 (stored WEB).
 - [[The Eastern Tribes Pledge to Cross]] — Joshua 1:16–18 (stored WEB).
 - Hebrews 13:5–6 — verified WEB; not yet ingested.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:57; *May Yahweh our God be with us, as he was with our fathers. Let him
+  not leave us or forsake us* (stored WEB).
 
 ## Analysis
 
@@ -60,6 +62,19 @@ They also turn *As I was with Moses, so I will be with you* (1:5) into a wish: *
 your God be with you, as he was with Moses* (1:17).
 
 Source for this addition: stored WEB Joshua 1:10–18; Hebrew at Sefaria (MAM).
+
+### Solomon's wish — 1 Kings 8:57
+
+Solomon's blessing turns the promise into a prayer in the first person plural: *May Yahweh our God be with us, as he
+was with our fathers. Let him not leave us or forsake us* (8:57). The first clause has the comparison of Joshua 1:5,
+*As I was with Moses, so I will be with you* (*kaʾăšer hāyîṯî ʿim-mōšeh*; Solomon's *kaʾăšer hāyâ ʿim-ʾăḇōṯênû*). The
+second changes the verbs: Deuteronomy 31:6, 8 and Joshua 1:5 have *rāp̄â* and *ʿāzaḇ*, *fail* and *forsake*; Solomon
+has *ʿāzaḇ* and *nāṭaš*, *leave* and *forsake*. In the WLC *ʿāzaḇ* with *nāṭaš* stands otherwise at Psalm 27:9; 94:14;
+Isaiah 32:14; and Jeremiah 12:7, where Yahweh says of himself, *I have forsaken my house. I have cast off my
+heritage*. Hebrews 13:5's double negative is closest in sense to Deuteronomy 31:6, 8; its Greek was not checked here.
+See [[Solomon Blesses the Assembly]]. Source: stored WEB Deuteronomy 31:6, 8; Joshua 1:5; 1 Kings 8:57. Psalm 27:9;
+94:14; Isaiah 32:14; Jeremiah 12:7 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
 
 ## Significance
 

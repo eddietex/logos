@@ -1261,6 +1261,17 @@ which promises gathering. 2 Kings ends with both kingdoms carried away (2 Kings 
 [[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]]. Source:
 stored WEB Deuteronomy 30:3–5; 1 Kings 8:34, 46–50. 2 Kings 17:6; 25:21 at bible-api.com, 2026-12-10.
 
+### *Who has given rest to his people Israel*; *from the entrance of Hamath to the brook of Egypt* — 1 Kings 8:56, 65
+
+Solomon's blessing names the land's promise as kept: *Blessed be Yahweh, who has given rest* (*mənûḥâ*) *to his people
+Israel* (8:56). The noun is Deuteronomy's *the rest and … the inheritance* that Israel had *not yet come to*
+(Deuteronomy 12:9), the condition for the place of the name (12:10–11). The feast that follows gathers *all Israel …
+from the entrance of Hamath to the brook of Egypt* (8:65), Numbers 34's two end points (34:5, 8) — in the WLC named
+together in one verse only here and at 2 Chronicles 7:8. See [[Solomon Blesses the Assembly]],
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]], and
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]. Source: stored
+WEB Numbers 34:5, 8; Deuteronomy 12:9–11; 1 Kings 8:56, 65. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1758,6 +1769,8 @@ stored WEB Deuteronomy 30:3–5; 1 Kings 8:34, 46–50. 2 Kings 17:6; 25:21 at b
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:21–25; the bounds of rule, and the land at peace.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:34, 46–50; *bring them again to the land*; captivity *far off or
   near*; prayer *toward their land*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:56, 65; *who has given rest to his people Israel*; the assembly *from
+  the entrance of Hamath to the brook of Egypt*.
 
 ## Related themes
 

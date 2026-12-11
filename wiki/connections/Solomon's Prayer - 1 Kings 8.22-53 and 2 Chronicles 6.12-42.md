@@ -13,6 +13,7 @@ tags: [connection]
 - **2 Chronicles 7:1–3, 12–15** *(not yet ingested; WEB checked)* — fire from heaven after the prayer; Yahweh's answer
   by night
 - [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]] — the preceding parallel
+- [[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]] — the following parallel
 
 ## Analysis
 

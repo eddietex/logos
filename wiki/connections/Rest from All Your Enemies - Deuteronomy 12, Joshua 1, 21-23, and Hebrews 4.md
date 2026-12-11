@@ -22,6 +22,8 @@ tags: [connection]
   rest from all your enemies* (stored WEB).
 - Psalm 95:11 — *"They won't enter into my rest"* *(WEB via bible-api.com, not yet ingested)*.
 - Hebrews 4:8–9 — *"if Joshua had given them rest"* *(WEB via bible-api.com, not yet ingested)*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:56; *Blessed be Yahweh, who has given rest to his people Israel,
+  according to all that he promised* (stored WEB).
 
 ## Analysis
 
@@ -147,3 +149,17 @@ in the first person, and draws Deuteronomy's conclusion: the rest is the moment 
 Deuteronomy 12:10–11). He adds *There is no enemy* — *ʾên śāṭān* — which chapter 11 will reverse. See
 [[Solomon's Treaty with Hiram]] and [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB Deuteronomy
 12:10–11; 2 Samuel 7:1; 1 Kings 4:24; 5:4–5; 11:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *Who has given rest to his people Israel* — 1 Kings 8:56
+
+*Bārûḵ YHWH ʾăšer nāṯan mənûḥâ ləʿammô yiśrāʾēl* (8:56, WLC) — the noun of Deuteronomy 12:9, *the rest and … the
+inheritance*, at last, and given to the people rather than, as at 5:4, to the king. It is said on the day the place of
+the name is dedicated, which Deuteronomy 12:10–11 had made the rest's consequence. In the WLC *nāṯan* with *mənûḥâ*
+stands only at Deuteronomy 12:9; Ruth 1:9; 1 Kings 8:56; and 1 Chronicles 22:9. The next clause is Joshua's verdict,
+*There has not failed one word of all his good promise* (Joshua 21:45; 23:14). The thread's three claimants of the
+rest in Kings are therefore the king (5:4) and the people (8:56), with the house between them; Chronicles' version of
+the prayer closes instead on Yahweh's own *resting place* (2 Chronicles 6:41; Psalm 132:8). See
+[[Solomon Blesses the Assembly]] and
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]. Source: stored WEB Deuteronomy
+12:9–11; Joshua 21:45; 23:14; 1 Kings 5:4; 8:56. 1 Chronicles 22:9; Psalm 132:8 checked at bible-api.com, 2026-12-11.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

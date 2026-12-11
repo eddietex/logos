@@ -756,6 +756,17 @@ praise. He will bless the assembly again after the prayer (8:55–56). See [[The
 [[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]]. Source: stored WEB 2 Samuel 6:18; 1 Kings 8:14–15,
 55–56.
 
+### *He blessed all the assembly … with a loud voice*; *they blessed the king* — 1 Kings 8:55–66
+
+Solomon blesses the assembly a second time, after the prayer, and again the blessing of the people is spoken as a
+blessing of Yahweh: *Blessed be Yahweh, who has given rest to his people Israel* (8:55–56; compare 8:14–15). Its body
+is wishes — *May Yahweh our God be with us … Let him not leave us or forsake us; that he may incline our hearts to
+him* (8:57–58) — and a charge (8:61). At the end the direction reverses: the people *blessed the king* (*wayḇārăḵû
+ʾeṯ-hammeleḵ*, 8:66), a phrase that in the WLC stands otherwise only at 2 Samuel 14:22, Joab's thanks. The chapter's
+three blessings run king to people (8:14), king to people (8:55), and people to king (8:66). See
+[[Solomon Blesses the Assembly]] and [[Solomon Blesses the Assembly - 1 Kings 8.54-66 and 2 Chronicles 7.1-10]].
+Source: stored WEB 2 Samuel 14:22; 1 Kings 8:14–15, 54–66. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1102,6 +1113,8 @@ praise. He will bless the assembly again after the prayer (8:55–56). See [[The
 - [[The Death of Shimei]] — 1 Kings 2:45; *But king Solomon will be blessed*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:7; Hiram's *Blessed is Yahweh today*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:14–15; the king blesses the standing assembly; *Blessed is Yahweh, the God of Israel*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:55–66; the king blesses the assembly with a loud voice, and the people
+  bless the king.
 
 ## Related themes
 

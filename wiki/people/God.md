@@ -3858,6 +3858,19 @@ for him is Moses' at the calf, *Lord Yahweh* (8:53; Deuteronomy 9:26). His answe
 [[Keeps Covenant and Loving Kindness - Deuteronomy 7.9, 1 Kings 8.23, Nehemiah 1.5, and Daniel 9.4]]. Source: stored
 WEB Deuteronomy 4:39; 9:26; 1 Kings 8:22–53; 9:3.
 
+### *Yahweh himself is God. There is no one else* — 1 Kings 8:54–66
+
+Yahweh is blessed, not addressed, in Solomon's second blessing of the assembly: *Blessed be Yahweh, who has given rest
+to his people Israel, according to all that he promised. There has not failed one word of all his good promise, which
+he promised by Moses his servant* (8:56). He is asked to be *with us, as he was with our fathers*, not to *leave us or
+forsake us*, and to *incline our hearts to him* (8:57–58) — the heart is something he is asked to turn. The purpose is
+Deuteronomy 4's: *that all the peoples of the earth may know that Yahweh himself is God. There is no one else* (8:60;
+Deuteronomy 4:35, 39), words the people will shout at Carmel (18:39). He does not speak in the unit, and no fire
+falls; Chronicles has fire and glory here (2 Chronicles 7:1–3). See [[Solomon Blesses the Assembly]],
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]], and
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]. Source: stored WEB Deuteronomy
+4:35, 39; 1 Kings 8:54–66; 18:39. 2 Chronicles 7:1–3 checked at bible-api.com, 2026-12-11.
+
 ## Timeline / key events
 
 - [[Sihon and Og]] — Yahweh tells Moses not to fear Og and promises delivery of his people and land, using the defeat of Sihon as the precedent (34). The subsequent victory fulfills that assurance within the narrative (35).
@@ -5173,6 +5186,8 @@ See [[The Uneaten Sin Offering]]. Source: stored WEB Leviticus 10:12–20.
   Solomon; *Blessed is Yahweh, the God of Israel*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:22–53; addressed throughout; does not speak; *hear in heaven, your
   dwelling place; and when you hear, forgive*; *Lord Yahweh*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:54–66; blessed as the giver of rest whose word has not failed; asked to
+  incline Israel's hearts; *Yahweh himself is God. There is no one else*; does not speak.
 
 ## Related people
 

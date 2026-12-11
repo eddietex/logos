@@ -880,6 +880,14 @@ The building itself is kept quiet: *no hammer or ax or any tool of iron was hear
 [[The Building of the Temple]] and [[The Veil - Separation in Exodus and Access in Hebrews]]. Source: stored WEB Exodus
 26:31–34; 1 Kings 6:7, 16–32.
 
+### *The king made the middle of the court holy* — 1 Kings 8:64
+
+*The same day the king made the middle of the court holy* (*qiddaš … ʾeṯ-tôḵ heḥāṣēr*) *that was before Yahweh's
+house* (8:64). The king consecrates, not a priest, and the act is practical: the bronze altar is too small, so the
+court itself becomes the place of the burnt offering, the meal offering, and the fat. In the WLC *tôḵ heḥāṣēr* stands
+only here and at 2 Chronicles 7:7. See [[Solomon Blesses the Assembly]]. Source: stored WEB 1 Kings 8:64. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1088,6 +1096,7 @@ The building itself is kept quiet: *no hammer or ax or any tool of iron was hear
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:17; the *qǝdēšâ* and *qādēš* forbidden.
 - [[The Announcement of Samson's Birth]] — Judges 13:5, 7; a Nazirite from the womb to the day of his death.
 - [[The Building of the Temple]] — 1 Kings 6:16, 19–22; *the most holy place*; the gold-lined cube for the ark.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:64; the king consecrates the middle of the court for the offerings.
 
 ## Related themes
 

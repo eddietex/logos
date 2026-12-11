@@ -24,6 +24,8 @@ tags: [connection]
   among you"*.
 - Deuteronomy 27:7 — on Mount Ebal: *"You shall sacrifice peace offerings, and shall eat there. You
   shall rejoice before Yahweh your God"*; see [[Stones and an Altar on Mount Ebal]].
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:65–66: the feast at the new house; the people go home *joyful and glad
+  in their hearts* (stored WEB).
 
 ## Analysis
 
@@ -80,6 +82,17 @@ detailed guest list. Its occasion is entry after the Jordan crossing. The connec
 command to rejoice before Yahweh, not a claim that this is another annual harvest festival.
 
 Source: stored WEB Deuteronomy 27:1–10 and the local Torah texts compared above.
+
+### The feast at the place — 1 Kings 8:65–66
+
+The first feast Kings narrates at the chosen place is kept as Deuteronomy 16:15 commands it — *seven days in the place
+which Yahweh chooses … and you shall be altogether joyful* — and twice as long: *seven days and seven more days*
+(8:65). The peace offerings of 8:63 are the kind eaten by those who bring them (Leviticus 7:15–16), so the 142,000
+animals are also the meal. The people go home *joyful and glad in their hearts* (8:66). Kings names no Levite,
+foreigner, fatherless, or widow at the feast; the guests are *all Israel … a great assembly*. See
+[[Solomon Blesses the Assembly]] and
+[[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]]. Source: stored WEB Leviticus
+7:15–16; Deuteronomy 16:14–15; 1 Kings 8:63–66.
 
 ## Significance
 

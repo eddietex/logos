@@ -94,6 +94,8 @@ Source: stored WEB, Deuteronomy 4:32–40. Full unit copied verbatim.
 - [[I Am Yahweh]] — Exodus 6:6: *I will redeem you with an outstretched arm, and with great judgments*.
 - [[Show Me Your Glory]] — Exodus 33:14–20: *My presence will go with you*; *man may not see me and live*.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:22–23, 28; *no God besides you*; *whom God went to redeem to himself for a people*; *you are God*. See [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
+- [[Solomon Blesses the Assembly]] (1 Kings 8:60) — *that all the peoples of the earth may know that Yahweh himself is
+  God. There is no one else*
 
 ## Notes
 

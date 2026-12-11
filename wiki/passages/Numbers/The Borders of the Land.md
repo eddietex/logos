@@ -99,6 +99,8 @@ establish that Shemuel and Pedahel share a father.
 - [[From the River of Egypt to the Euphrates]] — Genesis 15:18 and the distinct boundary descriptions.
 - [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]] — the eastern inheritance already received.
 - [[The Twelve Spies]] — Numbers 13:21’s Zin and entrance of Hamath recur as boundary references.
+- [[Solomon Blesses the Assembly]] (1 Kings 8:65) — *from the entrance of Hamath to the brook of Egypt*; see
+  [[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]
 
 ## Notes
 

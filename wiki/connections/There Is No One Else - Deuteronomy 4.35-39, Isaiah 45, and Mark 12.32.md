@@ -17,6 +17,8 @@ tags: [connection]
 - Isaiah 45:5–6, 18, 21–22 — *I am Yahweh, and there is no one else.* (WEB, verified via bible-api.com; not yet ingested)
 - Mark 12:29–33 — the scribe's *he is one, and there is none other but he.* (WEB, verified via bible-api.com; not yet ingested)
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:22, 28; *there is no one like you, neither is there any God besides you*; *you are God*.
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:60; *that all the peoples of the earth may know that Yahweh himself is
+  God. There is no one else* (stored WEB).
 
 ## Analysis
 
@@ -89,3 +91,15 @@ god, is asked to do what he has said. Solomon's prayer opens the same way, *ther
 or on earth beneath* (1 Kings 8:23, WEB checked). See [[David's Prayer Before Yahweh]], [[Solomon's Prayer of Dedication]], and
 [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]]. Source: stored WEB
 Deuteronomy 4:35, 39; 2 Samuel 7:22, 28. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### Solomon's blessing — 1 Kings 8:60
+
+*Ləmaʿan daʿaṯ kol-ʿammê hāʾāreṣ kî YHWH hûʾ hāʾĕlōhîm ʾên ʿôḏ* (8:60, WLC): Deuteronomy 4:35 almost word for word,
+*that you might know that Yahweh is God. There is no one else besides him*, with the knowers widened from Israel to
+*all the peoples of the earth*. Two verses earlier the same blessing asked that Yahweh's words be *near to Yahweh our
+God day and night* (8:59), the boast of the same chapter, *a god so near to them, as Yahweh our God is* (Deuteronomy
+4:7). In the WLC *YHWH hûʾ hāʾĕlōhîm* stands at Deuteronomy 4:35, 39; 1 Kings 8:60; 18:39 (twice, the people at
+Carmel); and 2 Chronicles 33:13, where Manasseh, brought back from Babylon, *knew that Yahweh was God*. Kings'
+instances run from Solomon's wish that the peoples know it to Israel's shout when the fire falls. See
+[[Solomon Blesses the Assembly]]. Source: stored WEB Deuteronomy 4:7, 35, 39; 1 Kings 8:59–60; 18:39. 2 Chronicles
+33:11–13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

@@ -2448,6 +2448,8 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[The Ark Brought into the Temple]] — 1 Kings 8:9; not present; *the two stone tablets which Moses put there at Horeb*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:53; not present; *as you spoke by Moses your servant*; Solomon's
   closing argument is Moses' intercession after the calf (Deuteronomy 9:26, 29).
+- [[Solomon Blesses the Assembly]] — 1 Kings 8:56; not present; *his good promise, which he promised by Moses his
+  servant* — the rest of Deuteronomy 12:9.
 
 ## Related people
 

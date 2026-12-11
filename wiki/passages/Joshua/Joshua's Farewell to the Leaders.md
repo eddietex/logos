@@ -113,6 +113,8 @@ as surely bring *all the evil things* if Israel breaks the covenant and serves o
 - [[The Nations Left to Test Israel]] — Judges 3:5–6; the marriages 23:12 warned of.
 - [[David's Charge to Solomon]] (1 Kings 2:2–4) — *I am going the way of all the earth*; *with all their heart and with all their soul*
 - [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]
+- [[Solomon Blesses the Assembly]] (1 Kings 8:56) — Solomon repeats *not … one word* (23:14) at the dedication; see
+  [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]
 
 ## Notes
 
