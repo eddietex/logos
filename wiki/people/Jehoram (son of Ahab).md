@@ -73,6 +73,21 @@ Hareseth, after the king of Moab's sacrifice, *there was great wrath against Isr
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB Joshua 7:7; 1
 Kings 22:4; 2 Kings 3:2–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Am I God, to kill and to make alive?* — 2 Kings 5:5–8
+
+*The king of Israel* who receives the king of Syria's letter about Naaman is not named in 2 Kings 5. In the book's
+order the reigning king is Jehoram, whose twelve years began at 3:1 and whose death comes at 9:24; the wiki files the
+scene here as very likely his, not asserted — the Elisha stories of chapters 4–8 are not all dated, and that some of
+them belong to later reigns is sometimes argued (reported, not adopted). Reading the letter, *that you may heal him of
+his leprosy*, *he tore his clothes, and said, "Am I God, to kill and to make alive, that this man sends to me to heal a
+man of his leprosy? But please consider and see how he seeks a quarrel against me"* (5:7). His theology is
+Deuteronomy's and Hannah's (Deuteronomy 32:39; 1 Samuel 2:6); his conclusion is that the request is a pretext for war.
+He does not think of the prophet, whom a captive girl in Damascus had named (5:3), and Elisha has to send to him: *Why
+have you torn your clothes? Let him come now to me* (5:8). Not *What have I to do with you?* (3:13) this time; the
+prophet steps in for the king's sake, or for Naaman's. See [[Naaman Healed]] and
+[[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]]. Source: stored WEB Deuteronomy
+32:39; 1 Samuel 2:6; 2 Kings 3:1, 13; 5:3–8; 9:24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -80,6 +95,8 @@ Kings 22:4; 2 Kings 3:2–27. Hebrew WLC (OpenScriptures morphhb), all 39 files,
   to the sins of Jeroboam — 2 Kings 3:1–3, [[Jehoram King of Israel]]
 - Musters Israel against Moab with Jehoshaphat and the king of Edom; despairs without water; sent by Elisha to his
   parents' prophets; the land ruined; withdraws from Kir Hareseth — 2 Kings 3:4–27, [[The Campaign Against Moab]]
+- Very likely *the king of Israel* who reads Naaman's letter and tears his clothes, *Am I God?* — 2 Kings 5:5–8,
+  [[Naaman Healed]]
 
 ## Appears in
 
@@ -97,6 +114,8 @@ Kings 22:4; 2 Kings 3:2–27. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 - [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]]
 - [[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]]
 - [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]
+- [[Naaman Healed]] — 2 Kings 5:5–8; not named; *Am I God, to kill and to make alive?*
+- [[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]]
 
 ## Related people
 
@@ -111,6 +130,8 @@ Kings 22:4; 2 Kings 3:2–27. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 - [[Mesha (king of Moab)]] — the king of Moab who rebelled against him (3:5–7)
 - [[Elisha]] — *What have I to do with you?* (3:13)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king of the campaign (3:9)
+- [[King of Syria (of Naaman's time)]] — who sends him the letter about Naaman (5:5–6)
+- [[Naaman the Syrian]] — the leper sent to him to be healed (5:6)
 
 ## Themes associated
 

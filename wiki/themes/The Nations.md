@@ -980,6 +980,18 @@ ruins the land and does not retake it: Moab stays free (13:20; 24:2). See [[The 
 [[Mesha (king of Moab)]], and
 [[Sheep Breeder - 2 Kings 3.4, Amos 1.1, and 2.1]]. Source: stored WEB Deuteronomy 2:9; 2 Kings 3:4–27; 13:20; 24:2.
 
+### *No God in all the earth, but in Israel* — 2 Kings 5:1–19
+
+A Syrian commander, great *because by him Yahweh had given victory to Syria* (5:1), is sent to Israel's prophet by an
+Israelite girl his people had taken captive (5:2–3), healed in Israel's river, and confesses *See now, I know that there
+is no God in all the earth, but in Israel* (5:15). He asks for Israel's earth to sacrifice on, to Yahweh alone, and for
+pardon when he must bow beside his king in the house of Rimmon (5:17–18). His king's letter treats Israel's king as
+the healer (5:6), and Israel's king suspects war (5:7). Luke names him at Nazareth with the widow of Zarephath — the
+foreigners the northern prophets were sent to (Luke 4:25–27). See [[Naaman Healed]], [[Naaman the Syrian]],
+[[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]], and
+[[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]]. Source: stored WEB 2 Kings 5:1–19. WEB Luke 4:25–27
+checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1370,6 +1382,7 @@ ruins the land and does not retake it: Moab stays free (13:20; 24:2). See [[The 
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:23, 28, 31; *Their god is a god of the hills*; *merciful kings*.
 - [[The Campaign Against Moab]] — 2 Kings 3:4–27; Moab's tribute and rebellion; Edom in the alliance; the land ruined
   and not retaken.
+- [[Naaman Healed]] — 2 Kings 5:1–19; a Syrian commander healed; *no God in all the earth, but in Israel*.
 
 ## Related themes
 

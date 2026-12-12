@@ -14,8 +14,7 @@ tags: [connection]
   concerning Yahweh's name, she came*
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:1, 8** — *king Solomon loved many foreign women*; *all his foreign
   wives, who burned incense and sacrificed to their gods*
-- **2 Kings 5:15–17** *(not yet ingested; WEB checked)* — Naaman: *I know that there is no God in all the earth, but
-  in Israel*
+- [[Naaman Healed]] — **2 Kings 5:15–17** — Naaman: *I know that there is no God in all the earth, but in Israel*
 - **Nehemiah 13:26** *(not yet ingested; WEB checked)* — *foreign women caused even him to sin*
 - **Isaiah 56:6–7** *(not yet ingested; WEB checked)* — *the foreigners who join themselves to Yahweh … my house will
   be called a house of prayer for all peoples*
@@ -71,3 +70,13 @@ women* (11:1, 8); in 1 Kings it stands in those four verses only (WLC). The fore
 came to the house; the foreign women had high places built for their own gods across from it (11:7–8). See also
 [[The Foreign Woman - Proverbs 2.16, 6.24, 7.5, and 1 Kings 11.1, 8]]. Source: stored WEB 1 Kings 8:41–43; 11:1–8.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 5 now ingested
+
+[[Naaman Healed]] is the first time in Kings that *the foreigner … out of a far country* of Solomon's prayer (8:41)
+comes to Israel and goes home knowing *that there is no God in all the earth, but in Israel* (5:15) — Solomon's *that
+all the peoples of the earth may know your name* (8:43). He does not come to the house in Jerusalem, or pray toward it;
+he comes to a prophet in Samaria, washes in the Jordan, and asks for Israel's earth to worship on at home (5:17). His
+one prayer is for pardon, *sālaḥ*, the verb of Solomon's five petitions for Israel (8:30–50), which the prayer did not
+use for the foreigner. See [[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]] and
+[[Naaman the Syrian]]. Source: stored WEB 1 Kings 8:30–50; 2 Kings 5:15–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -109,6 +109,17 @@ with Hazael there, when Joram *was keeping Ramoth Gilead, he and all Israel, bec
 8:28; 9:14, WEB checked; not yet ingested). How it passed to Israel is not narrated. See [[The Death of Ahab]]. Source:
 stored WEB 1 Kings 22:31–35.
 
+### *The Syrians had gone out in bands* — 2 Kings 5:1–19
+
+In Elisha's days Syria raids Israel in *bands*, *gəḏûḏîm*, and one raid carries off *a little maiden* who serves in
+the house of the army's commander (5:2). The commander, [[Naaman the Syrian]], is great *because by him Yahweh had
+given victory to Syria* (5:1) — *təšûʿâ*, in Kings only here and in Elisha's *arrow of victory over Syria* (13:17).
+The king of Syria, unnamed ([[King of Syria (of Naaman's time)]]), writes to the king of Israel as to a vassal or an
+equal, and the king of Israel fears a pretext for war (5:5–7). The chapter is Syria's first confession of Yahweh:
+*there is no God in all the earth, but in Israel* (5:15) — and it ends with the king of Syria still worshiping in
+[[House of Rimmon]] (5:18). See [[Naaman Healed]]. Source: stored WEB 2 Kings 5:1–18; 13:17. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -124,10 +135,12 @@ stored WEB 1 Kings 22:31–35.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *the king of Syria*; *Their god is a god of the hills*.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–11; *three years without war*; *push the Syrians*.
 - [[The Death of Ahab]] — 1 Kings 22:31–35; the king of Syria's captains; *facing the Syrians*.
+- [[Naaman Healed]] — 2 Kings 5:1–19; *Syria*; its bands, its commander, its king, and the house of Rimmon.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
   [[Helam]]
+- [[House of Rimmon]] — where its king worships (2 Kings 5:18)
 
 ## Events here
 - Recalled origin of Balaam — [[Balaam's First Two Oracles]].
@@ -144,4 +157,5 @@ stored WEB 1 Kings 22:31–35.
 - Three years of peace with Israel; holds Ramoth Gilead; the target of Zedekiah's horns — 1 Kings 22:1–11, [[Micaiah Prophesies Against Ahab]]
 - The king of Syria's chariots at Ramoth Gilead; the king of Israel dies facing them — 1 Kings 22:31–35,
   [[The Death of Ahab]]
-
+- Its bands carry off an Israelite girl; its commander is healed in the Jordan and confesses Yahweh — 2 Kings 5:1–19,
+  [[Naaman Healed]]

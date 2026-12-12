@@ -37926,3 +37926,97 @@ Kings at the eight verses above; 3967 directly before 376 in thirty-nine; 3967 +
 31:4–10; Nehemiah 10:35–37; Ezekiel 44:30; Matthew 14:15–21; 15:32–38; Mark 6:35–44; 8:1–9, 19–20; Luke 9:12–17; John
 6:5–14 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 5.1-19 — Naaman Healed
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 5:1–19.
+Created [[Naaman Healed]]: *ʾîš gāḏôl* directly together only 1 Samuel 25:2, 2 Samuel 19:33 (WEB 19:32), and here;
+*təšûʿâ* in Kings only 5:1 and 13:17; *məṣōrāʿ* in eighteen verses, *ṣāraʿaṯ* in thirty-three; *gəḏûḏîm* in Kings at
+1 Kings 11:24; 2 Kings 5:2; 6:23; 13:20, 21; 24:2; *naʿărâ qəṭannâ* only 5:2; *naʿar qāṭōn* in six verses; *ʾaḥălê*
+only here and Psalm 119:5; *gəḇereṯ* in nine verses; *ʾāsap̄* with *ṣāraʿaṯ* only 5:3, 6, 7 (and of Miriam, Numbers
+12:14–15); *ḥălîp̄ôṯ bəḡāḏîm* only Judges 14:12–13 and 2 Kings 5:5, 22, 23; tearing the clothes in ten verses of
+Kings; the hiphil of *mûṯ* with the piel/hiphil of *ḥāyâ* in six verses, as God's act only Deuteronomy 32:39, 1 Samuel
+2:6, and here; *mitʾanneh* (hithpael) only here; *yēš nāḇîʾ* only 5:8; *seven times* + *clean* only Leviticus 14:7;
+16:19; 2 Kings 5:10, 14; *wash* + *clean* in eight verses; *ṭāḇal* in sixteen, with the Jordan only Joshua 3:15 and
+here; *qāṣap̄* in Kings only 5:11 and 13:19; *hēnîp̄* with *hand* in ten; *nahărôṯ Dammeśeq*, *Parpar*, and written
+*ʾăḇānâ* only 5:12; *šûḇ* + *bāśār* in fourteen, a *ṣāraʿaṯ* undone only Exodus 4:7 and here; *qaḥ-nāʾ* + *bərāḵâ*
+and *pāṣar* + *lāqaḥ* only Genesis 33:11 and here; *ʾăšer ʿāmaḏtî ləp̄ānāyw* only 1 Kings 17:1; 18:15; 2 Kings 3:14;
+5:16; *maśśāʾ* + *pərāḏîm*, and *burnt offering* + *sacrifice* + *other gods*, only 5:17; *ʾăḏāmâ* + *altar* only
+Exodus 20:24; *sālaḥ* in Kings only 1 Kings 8:30, 34, 36, 39, 50; 2 Kings 5:18; 24:4; *nišʿān* + *hand* at 5:18; 7:2,
+17; *kiḇraṯ-ʾereṣ* only Genesis 35:16; 48:7; 2 Kings 5:19.
+
+New: people [[Naaman the Syrian]], [[Israelite Maiden (of Naaman's house)]], [[King of Syria (of Naaman's time)]],
+and [[Rimmon (deity)]]; places [[Pharpar]] and [[House of Rimmon]]; connections
+[[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]] (`verbal-parallel`),
+[[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]] (`verbal-parallel`),
+[[His Flesh Restored - Exodus 4.7, 2 Kings 5.14, and Job 33.25]] (`verbal-parallel`),
+[[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]] (`allusion`), and
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]] (`thread`). No new theme pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Healing, Idolatry, and Wealth and
+Possessions extended, Clean and Unclean, The Nations, and Forgiveness added; key people Elisha and Jehoram (son of
+Ahab) extended, four added; key places Samaria extended, five added); people [[Elisha]] (new section, timeline, appears
+in, related people, themes), [[Jehoram (son of Ahab)]] (new section, timeline, appears in, related people),
+[[Ben Hadad (of Ahab's time)]] (overview note and related people), [[Ben Hadad (son of Tabrimmon)]] (the 2 Kings 5:18
+"not yet ingested" note linked; related people), and [[Rimmon (the Beerothite)]] (the "recalled, not checked" note
+replaced; related people); places [[Amana]] (river section rewritten from Sefaria to the WLC, new section, appears in,
+related places, events), [[Damascus]], [[The Jordan]], [[Aram (place)]], and [[Samaria]] (new section, appears in,
+related places or events each); themes [[Healing]], [[Clean and Unclean]], [[The Nations]], [[Idolatry]],
+[[Forgiveness]], and [[Wealth and Possessions]] (new section and key passage each); connections
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]] (passage linked; the "will be filled out
+when 2 Kings 5 is ingested" placeholder replaced by a section),
+[[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]],
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]],
+[[Go in Peace - The Parting Word from Jethro to Elisha]],
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]],
+[[A House of Prayer for All Peoples - 1 Kings 8.41-43, Isaiah 56.6-7, and Mark 11.17]],
+[[A Blessing for You - The Gift Called Berakah]] (its "Hebrew not checked" claim for 5:15 now checked),
+[[Am I in God's Place - Jacob at 30.2 and Joseph at 50.19]], and [[Not a Thread nor a Sandal Strap]] (passage linked
+and a "now ingested" section each). Indexes: [[books/index|Books]] (2 Kings 11 / 58); people (Elisha and both Ben
+Hadads revised in A–E; Israelite Maiden and King of Syria new, Jehoram (son of Ahab) revised in F–M; Naaman the Syrian
+and Rimmon (deity) new, Rimmon (the Beerothite) revised in N–Z); places (Pharpar and House of Rimmon new; Amana, Aram
+(place), Damascus, The Jordan, and Samaria revised); themes (the six above); connections (Before Whom I Stand, A
+Blessing for You, and Am I in God's Place revised in A–C; His Flesh Restored new, Go in Peace, Go, Serve Other Gods, and
+A House of Prayer revised in D–H; Many Lepers in Israel new, No God in Israel, Now I Know, and Not a Thread revised in
+I–N; Seven Times and Clean new in O–S; To Kill and to Make Alive and Yahweh Pardon Your Servant new in T–Z); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 637 passages, 600 people, 691 places, 88 themes, 1367
+connections).
+
+Judgment calls: boundary kept as planned, 5:1–19 — the chapter runs on into Gehazi without a break, but 5:20 turns to a
+new actor and act, and *a little way* (5:19) is the hinge. Title kept from the plan; no collision. *Naaman the Syrian*,
+not bare *Naaman*, because Benjamin's son Naaman (Genesis 46:21; Numbers 26:40) shares the name and will need a page;
+the epithet is the text's own (5:20; Luke 4:27). The unnamed king of Syria given his own page under the
+title-only rule, not identified with any Ben Hadad. The unnamed *king of Israel* filed on [[Jehoram (son of Ahab)]] as
+very likely, not asserted (the book's order; the dating of the Elisha stories is reported as disputed). *Abanah* given
+no page: the WLC tags its Qere *ʾămānâ* with Amana's lemma (549), so the river is filed on [[Amana]], whose earlier
+Sefaria-based note is now rechecked in the WLC. *Rimmon (deity)* qualified on the model of Baal (deity); *House of
+Rimmon* unqualified (unique), placed in Damascus by inference only. The captive girl given a page (she drives the
+story); Naaman's wife, his servants, and Elisha's messenger given none. Themes chosen: Healing, Clean and Unclean, The
+Nations, Idolatry, Forgiveness, Wealth and Possessions. [[God]] not revised, following the practice of the 2 Kings
+ingests so far. [[Gehazi]] not revised: he is not in 5:1–19 (the messenger of 5:10 is unnamed). Luke 4:27 given a
+connection as `allusion` (named, not quoted). Linked from new pages but not revised: [[The Reconciliation with Esau]],
+[[Hagar and Ishmael]], [[Return to Bethel; the Deaths of Rachel and Isaac]], [[Jacob Blesses Ephraim and Manasseh]],
+[[The Rescue of Lot and Melchizedek]], [[The Burning Bush]], [[The Altar and the Hebrew Slave]],
+[[Examining Diseases of the Skin]], [[The Cleansing of the Leper]], [[Miriam and Aaron Against Moses]],
+[[The Song of Moses]], [[Crossing the Jordan]], [[The Song of Hannah]], [[David Kills Goliath]],
+[[David Spares Saul at the Hill of Hachilah]], [[Solomon's Prayer of Dedication]], [[The Widow of Zarephath]],
+[[Elijah on Mount Carmel]], [[Elihu Speaks in Anger]], [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]],
+[[As White as Snow - Moses' Hand, Miriam, and Gehazi]], [[Hagar]], [[Moses]], [[Baal (deity)]], and
+[[House of Baal (Samaria)]]. The 5:20–27 anticipations ([[For the Full Price - Machpelah and the Threshing Floor]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]], and the Gehazi pages) are left for the next pericope.
+
+Flagged, recorded, and left open: who the king of Israel and the king of Syria are; who the messenger of 5:10 was; why
+Elisha did not come out, or refused the gift; whether he gave the earth; whether *Go in peace* grants the pardon.
+Reported, not adopted: *ṣāraʿaṯ* as not (only) Hansen's disease; *ʾāsap̄* as *gathered back in*; the earth for an
+altar; Yahweh's worship bound to Israel's soil; *Go in peace* as the pardon granted; Rimmon as the storm god Hadad's
+title; Pharpar as the Awaj and Abanah/Amana as the Barada; Luke 17's Samaritan told with Naaman in mind; some Elisha
+stories belonging to later reigns. No contradiction with an existing page found; the earlier [[Amana]] note (Sefaria)
+agrees with the WLC.
+
+Ketiv/Qere: 5:9 written *bəsûsô*, read *bəsûsāyw* (WEB follows the read form); 5:12 written *ʾăḇānâ* (71), read
+*ʾămānâ* (549; WEB follows the written form); 5:18 a second *nāʾ* written and not read (WEB omits). WEB and WLC agree in
+versification. Translation notes: *heal* for *ʾāsap̄*; *a gift* for *bərāḵâ*; *a little way* for *kiḇraṯ-ʾereṣ*.
+
+Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Psalm 119:5;
+Isaiah 11:6, 15; 19:16; Ezekiel 13:19; Zechariah 12:11; Luke 4:24–27; 17:11–19 checked at bible-api.com; nothing
+fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

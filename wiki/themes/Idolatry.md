@@ -902,6 +902,18 @@ calves kept. See [[Jehoram King of Israel]] and
 [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB Deuteronomy 7:5; 12:3;
 16:22; 2 Kings 3:2–3; 10:19–29.
 
+### *Neither burnt offering nor sacrifice to other gods* — 2 Kings 5:17–18
+
+A Syrian, healed, vows to give up other gods: *your servant will from now on offer neither
+burnt offering nor sacrifice to other gods, but to Yahweh* (5:17) — *burnt offering*, *sacrifice*, and *other gods* in
+one verse in the WLC only here. In the next breath he names the one exception he cannot avoid: *when my master goes
+into the house of Rimmon to worship there, and he leans on my hand, and I bow myself in the house of Rimmon … may
+Yahweh pardon your servant in this thing* (5:18). *Hištaḥăwâ*, *bow*, the verb of the second commandment (Exodus
+20:5), three times. He asks pardon before, not after. Elisha says *Go in peace* (5:19), and the text does not say
+whether that grants it. See [[Naaman Healed]], [[Rimmon (deity)]], [[House of Rimmon]], and
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB Exodus 20:5; 2 Kings
+5:17–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1087,6 +1099,8 @@ calves kept. See [[Jehoram King of Israel]] and
   there is no God in Israel?*
 - [[Jehoram King of Israel]] — 2 Kings 3:2–3; *he put away the pillar of Baal*; *Nevertheless he held to the sins of
   Jeroboam*.
+- [[Naaman Healed]] — 2 Kings 5:17–18; *neither burnt offering nor sacrifice to other gods, but to Yahweh*; *I bow
+  myself in the house of Rimmon*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

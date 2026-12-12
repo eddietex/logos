@@ -16,7 +16,8 @@ tags: [connection]
 - [[Samuel's Farewell Address]] — 1 Samuel 12:3–5; Samuel's audit of his own tenure
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:21–25; David's rule about the plunder, and his gifts from it to Judah
   (30:26–31). See also [[Brought Back All - Abram's Pursuit and David's at Ziklag]].
-- 2 Kings 5:15–27 — Naaman's gift refused by Elisha and taken by Gehazi
+- [[Naaman Healed]] — 2 Kings 5:15–19 — Naaman's gift refused by Elisha; taken by Gehazi in 5:20–27 *(not yet
+  ingested)*
 - Daniel 5:17 — *"Let your gifts be to yourself"*
 - Acts 8:18–24; 20:33–35; 1 Corinthians 9:12–18; 2 Corinthians 11:7–12 — refusing payment in the
   New Testament
@@ -106,3 +107,11 @@ engineers it** (30:32–43). See [[Jacob's Flocks]].
 
 **Genesis draws no line between them.** The formula travels two generations, keeps its logic, and
 loses its self-denial, and the book does not remark on either half.
+
+### 2 Kings 5:15–16 now ingested
+
+In [[Naaman Healed]] Elisha's refusal is an oath, like Abram's: Abram *lifted up my hand to Yahweh* (Genesis 14:22);
+Elisha says *As Yahweh lives, before whom I stand, I will receive none* (5:16). Abram gave a reason, *lest you should
+say, "I have made Abram rich"* (14:23); Elisha gives none. Abram let his allies take their share (14:24); Elisha's
+servant will take a share by a lie (5:20–24, not yet ingested). See [[Naaman the Syrian]] and
+[[A Blessing for You - The Gift Called Berakah]]. Source: stored WEB Genesis 14:22–24; 2 Kings 5:15–24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

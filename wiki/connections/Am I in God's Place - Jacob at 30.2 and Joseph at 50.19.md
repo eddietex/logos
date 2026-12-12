@@ -14,7 +14,7 @@ tags: [connection]
   'Don't be afraid, for **am I in the place of God**? As for you, you meant evil against me, but God
   meant it for good.'"* — [[The Deaths of Jacob and Joseph]]
 - Genesis 25:21 — *"Isaac entreated Yahweh for his wife, because she was barren"*
-- 2 Kings 5:7 — *"Am I God, to kill and to make alive?"*, the king of Israel on receiving Naaman
+- [[Naaman Healed]] — 2 Kings 5:7 — *"Am I God, to kill and to make alive?"*, the king of Israel on receiving Naaman
 
 - [[Joseph Reveals Himself]] — **Genesis 45:5–8**: **the first of [[Joseph]]'s two verdicts, and the
   softer one.** *"It wasn't you who sent me here, but God"* (45:8) states the doctrine by **replacing**
@@ -101,3 +101,12 @@ whole story of the twelve.**
 - **And it sets up the theological summary Genesis ends on.** *"You meant evil against me, but God meant
   it for good"* is the book's last word on how the promise survives the people carrying it — **and it is
   built on a phrase first used to refuse a childless woman.**
+
+### 2 Kings 5:7 now ingested
+
+In [[Naaman Healed]] the question is *hăʾĕlōhîm ʾānî*, *Am I God?* — not *in God's place*, *taḥaṯ ʾĕlōhîm*, as Jacob
+and Joseph ask. The king adds what God does, *to kill and to make alive*, the words of Deuteronomy 32:39 and 1 Samuel
+2:6. Jacob's question refused a demand he could not meet (a child); Joseph's refused a role he would not take
+(judgment); the king of Israel's refuses a request he takes to be a trap. See
+[[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]] and [[Jehoram (son of Ahab)]].
+Source: stored WEB Genesis 30:2; 50:19; 2 Kings 5:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -14,8 +14,8 @@ tags: [connection]
   priest* (stored WEB)
 - [[The Widow of Zarephath]] — **1 Kings 17:24** — the widow: *Now I know that you are a man of God, and that Yahweh's
   word in your mouth is truth* (stored WEB)
-- **2 Kings 5:15** *(not yet ingested; WEB checked)* — Naaman: *See now, I know that there is no God in all the earth,
-  but in Israel*
+- [[Naaman Healed]] — **2 Kings 5:15** — Naaman: *See now, I know that there is no God in all the earth, but in
+  Israel*
 - **Psalm 20:6** *(WLC 20:7; not yet ingested; WEB checked)* — *Now I know that Yahweh saves his anointed*
 
 ## Analysis
@@ -62,3 +62,14 @@ that you are a man of God* after her son was raised (1 Kings 17:24); the Shunamm
 done for her, and after her son is raised she says nothing at all (4:37). Naaman's *See now, I know* (5:15) comes after
 his healing, like the widow's. See [[Shunammite Woman (of Elisha's time)]]. Source: stored WEB 1 Kings 17:24; 2 Kings
 4:9, 37; 5:15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 5:15 now ingested
+
+Naaman's *See now, I know* in [[Naaman Healed]] comes after a washing he had refused and then done (5:11–14), and its
+object is wider than the widow's or Jethro's: not that the man is *a man of God* (1 Kings 17:24), nor that *Yahweh is
+greater than all gods* (Exodus 18:11), but that *there is no God in all the earth, but in Israel*. Like Jethro he
+follows the knowing with an offering — Jethro *took a burnt offering and sacrifices for God* (18:12); Naaman will
+*offer neither burnt offering nor sacrifice to other gods, but to Yahweh* (5:17). Like the Shunammite (4:9) he says
+*hinnēh-nāʾ*. Luke 4:25–27 pairs him with the widow; see
+[[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]] and [[Naaman the Syrian]]. Source: stored WEB Exodus
+18:11–12; 1 Kings 17:24; 2 Kings 4:9; 5:11–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

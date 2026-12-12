@@ -448,6 +448,19 @@ successor. See [[Elijah Taken Up to Heaven]] and
 [[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]. Source: stored WEB Joshua 3:17; 4:18;
 2 Kings 2:6–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Go and wash in the Jordan seven times* — 2 Kings 5:10–14
+
+Elisha's messenger sends [[Naaman the Syrian]] to it: *Go and wash in the Jordan seven times, and your flesh shall
+come again to you, and you shall be clean* (5:10). Naaman sets the rivers of Damascus against it — *Aren't Abanah and
+Pharpar … better than all the waters of Israel?* (5:12) — and his servants bring him back. *Then went he down, and
+dipped himself seven times in the Jordan … and his flesh was restored like the flesh of a little child, and he was
+clean* (5:14). *Ṭāḇal*, *dip*, with the Jordan is otherwise only the priests' feet *dipped in the edge of the water*
+at the crossing (Joshua 3:15). The river that Israel crossed into the land and that Elijah and Elisha crossed on dry
+ground is here entered, and the one who enters is a Syrian. Nothing is said of the water itself; it is clean by the
+word, *according to the saying of the man of God*. See [[Naaman Healed]] and
+[[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]. Source: stored WEB Joshua 3:15; 2 Kings 5:10–14.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:8; *he came down to meet me at the Jordan, and I swore to him by Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; crossed at the start of the census.
@@ -558,6 +571,9 @@ successor. See [[Elijah Taken Up to Heaven]] and
 - [[Elijah Fed by Ravens]] — 1 Kings 17:3, 5; the brook Cherith *before the Jordan*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:6–14; struck with the mantle and crossed *on dry ground*; Elijah taken up
   beyond it; Elisha crosses back.
+- [[Naaman Healed]] — 2 Kings 5:10–14; *Go and wash in the Jordan seven times*; *dipped himself seven times in the
+  Jordan*.
+- [[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]
 
 ## Related places
 
@@ -569,6 +585,7 @@ successor. See [[Elijah Taken Up to Heaven]] and
 - [[Gilead]] — the highland east of it
 - [[Canaan]] — the country it bounds
 - [[The Brook Cherith]] — *before the Jordan* (1 Kings 17:3, 5)
+- [[Pharpar]] and [[Amana]] — *the rivers of Damascus*, which Naaman sets against it (2 Kings 5:12)
 
 ## Events here
 
@@ -589,3 +606,4 @@ successor. See [[Elijah Taken Up to Heaven]] and
 - Judah escorts the king *from the Jordan even to Jerusalem* as Israel follows Sheba — 2 Samuel 20:2, [[Sheba's Revolt]]
 - Elijah strikes it with his mantle and crosses with Elisha on dry ground; Elisha strikes it with the same mantle and
   crosses back alone — 2 Kings 2:6–14, [[Elijah Taken Up to Heaven]]
+- Naaman the Syrian dips seven times in it at Elisha's word and is made clean — 2 Kings 5:14, [[Naaman Healed]]

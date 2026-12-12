@@ -213,6 +213,19 @@ Yahweh; the means, salt thrown from a new jar, is not explained. See [[Elisha He
 [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]. Source: stored WEB Exodus 15:25–26;
 2 Kings 2:19–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Am I God, to kill and to make alive?* — 2 Kings 5:1–19
+
+The king of Israel puts healing a leper beside raising the dead as what only God does: *Am I God, to kill and to make
+alive, that this man sends to me to heal a man of his leprosy?* (5:7) — Deuteronomy's *I kill and I make alive. I wound
+and I heal* (32:39) in a king's mouth. The verb throughout is not *rāp̄āʾ* but *ʾāsap̄*, *gather* — *heal him of his
+leprosy* (5:3, 6, 7, 11) — the word for Miriam *brought in again* after her seven days (Numbers 12:14–15). Naaman
+expected a healer's gestures, *call on the name of Yahweh his God, and wave his hand over the place* (5:11); he is
+given a river and a number, *wash in the Jordan seven times*, and *his flesh was restored like the flesh of a little
+child* (5:14) — the verb of Moses' hand made whole (Exodus 4:7). The prophet is not present. See [[Naaman Healed]],
+[[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]], and
+[[His Flesh Restored - Exodus 4.7, 2 Kings 5.14, and Job 33.25]]. Source: stored WEB Exodus 4:7; Numbers 12:14–15;
+Deuteronomy 32:39; 2 Kings 5:3–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16, 23; *you will be well*; *Saul was refreshed, and was well*.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
@@ -258,6 +271,8 @@ Yahweh; the means, salt thrown from a new jar, is not explained. See [[Elisha He
 - [[Miriam and Aaron Against Moses]] — Numbers 12:13–15; the prayer, and seven days.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:23; *in the time of his old age he was diseased in his feet*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–4, 17; *whether I will recover of this sickness*; *you will surely die*.
+- [[Naaman Healed]] — 2 Kings 5:1–19; *Am I God … to heal a man of his leprosy?*; *his flesh was restored like the
+  flesh of a little child*.
 
 ## Related themes
 

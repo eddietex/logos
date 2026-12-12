@@ -179,6 +179,28 @@ their doubting count, and their baskets left over, are set beside it. See
 [[Bread for the Man of God - 1 Samuel 9.7, 1 Kings 14.3, and 2 Kings 4.42]], and
 [[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]].
 
+[[Naaman Healed]] (5:1–19) is the first Elisha story set abroad, and its hero is a foreigner. [[Naaman the Syrian]],
+*captain of the army of the king of Syria*, is *a great man … because by him Yahweh had given victory to Syria … but
+he was a leper* (5:1). A captive Israelite girl, [[Israelite Maiden (of Naaman's house)]], says to her mistress *I wish
+that my lord were with the prophet who is in Samaria!* (5:3). [[King of Syria (of Naaman's time)]], unnamed, sends him
+with a letter and gifts to the king of Israel, who tears his clothes — *Am I God, to kill and to make alive?*, the words
+of Deuteronomy 32:39 and Hannah's song — and suspects a quarrel (5:5–7). Elisha sends for him, *and he shall know that
+there is a prophet in Israel* (5:8), but does not come out to him: a messenger says *Go and wash in the Jordan seven
+times* (5:10), the law's *seven times* and *wash … and be clean* for the leper (Leviticus 14:7–9) without its rite.
+Naaman, who had expected the prophet to *call on the name of Yahweh his God, and wave his hand*, goes off in a rage —
+*Aren't Abanah and Pharpar, the rivers of Damascus, better?* — and his servants bring him back: *Wash, and be clean*
+(5:11–13). *His flesh was restored like the flesh of a little child*, in the verb of Moses' hand (Exodus 4:7), *and he
+was clean* (5:14). He returns and confesses, *See now, I know that there is no God in all the earth, but in Israel*,
+presses a *blessing* on Elisha as Jacob on Esau, and is refused under oath (5:15–16); asks *two mules' burden of
+earth*, to sacrifice to Yahweh alone, and pardon in advance for bowing beside his master in [[House of Rimmon]] —
+*sālaḥ*, otherwise in Kings only in Solomon's prayer and against Manasseh (5:17–18). *Go in peace* (5:19). See
+[[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]],
+[[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]],
+[[His Flesh Restored - Exodus 4.7, 2 Kings 5.14, and Job 33.25]],
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]],
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]], and
+[[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -213,7 +235,7 @@ merge, or reorder them freely.
 - [x] [[The Shunammite's Son]] — 2 Kings 4:8–37
 - [x] [[Death in the Pot]] — 2 Kings 4:38–41
 - [x] [[A Hundred Men Fed]] — 2 Kings 4:42–44
-- [ ] Naaman Healed — 2 Kings 5:1–19
+- [x] [[Naaman Healed]] — 2 Kings 5:1–19
 - [ ] Gehazi's Greed — 2 Kings 5:20–27
 - [ ] The Floating Axe Head — 2 Kings 6:1–7
 - [ ] The Blinded Arameans — 2 Kings 6:8–23
@@ -264,8 +286,9 @@ merge, or reorder them freely.
 
 ## Key themes
 - [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
-  6, 16)
-- [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4)
+  6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18)
+- [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
+  *his flesh was restored like the flesh of a little child* (5:3–14)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
   spoken* (1:4, 6, 16–17)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12)
@@ -277,7 +300,8 @@ merge, or reorder them freely.
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1)
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
-- [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7)
+- [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7); talents, gold, and
+  changes of clothing; *I will receive none* (5:5, 15–16)
 - [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
 - [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10)
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
@@ -288,6 +312,9 @@ merge, or reorder them freely.
 - [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
   twenty loaves for a hundred men, *and had some left over* (4:42–44)
 - [[Festivals and First Fruits]] — *bread of the first fruits*, brought to the man of God and given to the people (4:42)
+- [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14)
+- [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15)
+- [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -297,10 +324,11 @@ merge, or reorder them freely.
 - [[Baal Zebub]] — *the god of Ekron* (1:2)
 - [[Captains of Fifty (of Ahaziah's time)]] — two consumed by fire; the third kneels and is spared (1:9–15)
 - [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17); twelve years; evil, *but not like his father*; puts
-  away the pillar of Baal (3:1–3)
+  away the pillar of Baal (3:1–3); very likely *the king of Israel*, not named, who tears his clothes, *Am I God?* (5:7)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
-- [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19)
+- [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
+  in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
@@ -312,10 +340,15 @@ merge, or reorder them freely.
   very likely the unnamed servant who sets on the pot (4:38), and who asks *What, should I set this before a hundred
   men?* (4:43)
 - [[Shunammite's Son]] — promised, born, dead on his mother's knees, and raised (4:16–37)
+- [[Naaman the Syrian]] — *captain of the army of the king of Syria … but he was a leper*; healed in the Jordan; *See
+  now, I know* (5:1–19)
+- [[Israelite Maiden (of Naaman's house)]] — *a little maiden*, captive; *the prophet who is in Samaria* (5:2–4)
+- [[King of Syria (of Naaman's time)]] — sends the letter; worships in the house of Rimmon (5:5–6, 18)
+- [[Rimmon (deity)]] — *the house of Rimmon* (5:18)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
-- [[Samaria]] — the upper room; *the king of Samaria* (1:2–3)
+- [[Samaria]] — the upper room; *the king of Samaria* (1:2–3); *the prophet who is in Samaria* (5:3)
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
 - [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
@@ -323,3 +356,8 @@ merge, or reorder them freely.
 - [[Carmel (mountain)]] — where the Shunammite finds the man of God (4:25)
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
+- [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2)
+- [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14)
+- [[Damascus]] — *the rivers of Damascus* (5:12)
+- [[Pharpar]] and [[Amana]] — *Abanah and Pharpar*, the rivers set against the Jordan (5:12)
+- [[House of Rimmon]] — where the king of Syria worships (5:18)

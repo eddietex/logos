@@ -12,8 +12,8 @@ tags: [connection]
   today that you are God in Israel* (stored WEB)
 - [[Ahaziah Inquires of Baal Zebub]] — **2 Kings 1:3, 6, 16** — *Is it because there is no God in Israel, that you go to
   inquire of Baal Zebub, the god of Ekron?* (stored WEB)
-- **2 Kings 5:15** *(not yet ingested; stored WEB)* — Naaman: *See now, I know that there is no God in all the earth,
-  but in Israel.*
+- [[Naaman Healed]] — **2 Kings 5:15** — Naaman: *See now, I know that there is no God in all the earth, but in
+  Israel.* (stored WEB)
 - Compare [[The Crossing of the Sea]] — **Exodus 14:11** — *Because there were no graves in Egypt, have you taken us away
   to die in the wilderness?* (stored WEB)
 - [[Elijah Taken Up to Heaven]] — **2 Kings 2:14** — *Where is Yahweh, the God of Elijah?* (stored WEB)
@@ -51,10 +51,22 @@ and the Jordan divides. *ʾAyyēh YHWH* is in the WLC only there and at Jeremiah
 - The claim is never abstract: in every case it is to be shown by an act — a stone, fire on an altar, a king's death,
   a leper's flesh restored. See [[Idolatry]], [[Prophecy and Vision]], [[The Nations]], [[Elijah the Tishbite]],
   [[Ahaziah (son of Ahab)]], and [[David]].
-- The same phrase marks a contrast between the king who sends to Ekron and the foreigner who comes to Samaria; it will
-  be filled out when 2 Kings 5 is ingested.
+- The same phrase marks a contrast between the king who sends to Ekron and the foreigner who comes to Samaria; see the
+  section on 2 Kings 5 below.
 
 Sources: stored WEB Exodus 14:11; 1 Samuel 5:10; 17:46; 1 Kings 18:21, 36; 2 Kings 1:3, 6, 16; 5:15. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12: *ʾĕlōhîm* followed by *bə-* or *lə-yiśrāʾēl* in eight verses (Genesis
 46:2; 1 Samuel 17:46; 1 Kings 18:36; 2 Kings 1:3, 6, 16; Psalm 76:2; 1 Chronicles 17:24); *hamibbəlî ʾên* only Exodus
 14:11 and 2 Kings 1:3, 6, 16.
+
+### 2 Kings 5:8–15 now ingested
+
+In [[Naaman Healed]] the confession comes in two steps. Elisha first says Naaman *shall know that there is a prophet in
+Israel* — *yēš nāḇîʾ bəyiśrāʾēl* (5:8), the words directly together only there, David's *yēš ʾĕlōhîm ləyiśrāʾēl* (1
+Samuel 17:46) with *prophet* for *God*. Naaman, healed, says more than he was promised: *there is no God in all the
+earth, but in Israel* (5:15) — not *a* God in Israel, but none elsewhere. The phrase is not among the eight verses
+counted above because *kî ʾim*, *but*, stands between *ʾĕlōhîm* and *bəyiśrāʾēl*. David spoke *that all the earth may
+know*; the first of *all the earth* in Kings to say it is a Syrian. Ahaziah, a king of Israel, sent abroad as if there
+were no God in Israel (1:3); a king of Israel, in 5:7, says rightly what God does and does not think of the prophet;
+the foreigner comes to Samaria and goes home knowing. See [[Naaman the Syrian]]. Source: stored WEB 1 Samuel 17:46;
+2 Kings 1:3; 5:7–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12. *Yēš* directly before *nāḇîʾ* only 2 Kings 5:8.

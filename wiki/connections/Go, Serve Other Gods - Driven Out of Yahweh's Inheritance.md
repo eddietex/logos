@@ -24,8 +24,7 @@ tags: [connection]
 - [[David Among the Philistines at Ziklag]] — **1 Samuel 27:1–28:2** — David flees *into the land of the Philistines* to
   Achish of Gath for sixteen months; neither *Yahweh* nor *God* is named once in the pericope. *(stored WEB)*
 - **2 Kings 5:17** — Naaman asks Elisha for *two mules' burden of earth*, because *your servant will from now on offer
-  neither burnt offering nor sacrifice to other gods, but to Yahweh* *(WEB checked at bible-api.com, 2026-11-30; not
-  yet ingested)*.
+  neither burnt offering nor sacrifice to other gods, but to Yahweh* — [[Naaman Healed]].
 
 ## Analysis
 
@@ -95,3 +94,14 @@ losses: *You have driven me out today from the surface of the ground* (*mēʿal 
 your face* (Genesis 4:14). Kings does not cite Genesis; the shared words are recorded. See
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Genesis 4:14; 1
 Kings 9:6–7. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 2 Kings 5:17 now ingested
+
+In [[Naaman Healed]] the request is *two mules' burden of earth*, *ʾăḏāmâ*, *for your servant will from now on offer
+neither burnt offering nor sacrifice to other gods, but to Yahweh* (5:17). Naaman does not say why he needs Israel's
+soil. *ʾĂḏāmâ* with *altar* is in the WLC only at Exodus 20:24, *You shall make an altar of earth for me*; that he
+meant such an altar in Damascus is the usual reading (reported). David, driven out, feared he would be made to *serve
+other gods* abroad (1 Samuel 26:19); Naaman, going abroad, vows to serve none, and takes the land's earth with him. The
+territorial reading recorded above is, for Naaman, the most natural one, but it remains a reading; the text gives only
+the request. See [[Naaman the Syrian]] and [[Damascus]]. Source: stored WEB Exodus 20:24; 1 Samuel 26:19; 2 Kings
+5:17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

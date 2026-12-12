@@ -298,6 +298,16 @@ compassion from the captors (8:50). See [[Solomon's Prayer of Dedication]] and
 [[If They Confess Their Iniquity - Leviticus 26.40-45, 1 Kings 8, Daniel 9, and Nehemiah 9]]. Source: stored WEB 1
 Kings 8:30–50. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *In this thing may Yahweh pardon your servant* — 2 Kings 5:18
+
+*Sālaḥ* in Kings after Solomon's prayer (1 Kings 8:30–50) is first asked by a Syrian. Naaman, healed, asks it twice,
+for an act he has not yet done and expects to do in his king's service: bowing in the house of Rimmon while his master
+leans on his hand (5:18). Solomon's prayer asked forgiveness for Israel, and for the foreigner asked only that Yahweh
+*hear* and *do* (8:41–43). Elisha answers *Go in peace* (5:19). The verb's last use in Kings is the refusal: *Yahweh
+would not pardon* Manasseh's innocent blood (24:4). See [[Naaman Healed]] and
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB 1 Kings 8:30–50;
+2 Kings 5:18–19; 24:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–23; *Don't let my lord impute iniquity to me*; *You will not die*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; *the king kissed Absalom*, without a word.
@@ -380,6 +390,7 @@ Kings 8:30–50. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:8; *"Forgive, Yahweh, your people Israel"* — *kipper*, not *sālaḥ*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *put away, I beg you, the iniquity of your servant*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:30, 34, 36, 39, 50; *when you hear, forgive*.
+- [[Naaman Healed]] — 2 Kings 5:18; *In this thing may Yahweh pardon your servant*, twice.
 
 ## Related themes
 

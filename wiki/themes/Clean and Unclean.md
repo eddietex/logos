@@ -598,6 +598,18 @@ correction on [[Kept from Women - Consecration at Sinai, the Holy Camp, and Nob]
 [[Bodily Purification - Childbirth and Discharges in Leviticus 12 and 15]]. Source: stored WEB 2 Samuel 11:2, 4, 11;
 Leviticus 15:19–28; Deuteronomy 23:9–14. Hebrew WLC, 2026-12-09.
 
+### *Wash, and be clean* — 2 Kings 5:10–14
+
+Elisha's word to Naaman is in the law's vocabulary of cleansing: *Go and wash in the Jordan seven times … and you shall
+be clean* (5:10). *Rāḥaṣ* with *ṭāhēr* in one verse is otherwise the law's closing formula, the healed leper who *shall
+bathe himself in water; and he shall be clean* (Leviticus 14:8–9; 15:13; 17:15; Numbers 19:19); *seven times* with
+*clean* is otherwise the priest's sprinkling of the leper and the altar (Leviticus 14:7; 16:19). But the order is
+reversed — in Leviticus the washing declares clean a man already healed (14:3); here the washing heals — and there is
+no priest, no inspection, no birds, no offering, and the man is a Syrian. *He was clean* (5:14), *wayyiṭhār*, the
+qal narrative form of the verb in the WLC only here. See [[Naaman Healed]] and
+[[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]. Source: stored WEB Leviticus 14:3–9; 15:13; 16:19;
+17:15; Numbers 19:19; 2 Kings 5:10–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[David and Bathsheba]] — 2 Samuel 11:4; *she was purified from her uncleanness*.
@@ -748,6 +760,7 @@ Leviticus 15:19–28; Deuteronomy 23:9–14. Hebrew WLC, 2026-12-09.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:14; the holy tithe not eaten unclean or *"given … for the dead"*.
 - [[The Announcement of Samson's Birth]] — Judges 13:4, 7, 14; *don't eat any unclean thing*, laid on the mother.
 - [[Samson's Riddle]] — Judges 14:8–9; honey taken from the lion's carcass, and not explained.
+- [[Naaman Healed]] — 2 Kings 5:10–14; *Go and wash in the Jordan seven times … and you shall be clean*.
 
 ## Related themes
 

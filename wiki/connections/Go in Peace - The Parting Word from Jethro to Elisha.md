@@ -18,8 +18,8 @@ tags: [connection]
 - [[The Philistines Send David Away]] — **1 Samuel 29:7** — *Therefore now return, and go in peace, that you not
   displease the lords of the Philistines.*
 - [[Absalom's Conspiracy]] — **2 Samuel 15:9** — *The king said to him, "Go in peace." So he arose, and went to Hebron.*
-- **2 Kings 5:19** *(not yet ingested; WEB checked)* — Elisha to Naaman: *He said to him, "Go in peace." So he departed
-  from him a little way.*
+- [[Naaman Healed]] — **2 Kings 5:19** — Elisha to Naaman: *He said to him, "Go in peace." So he departed from him a
+  little way.*
 
 ## Analysis
 
@@ -59,3 +59,15 @@ Sources: stored WEB Exodus 4:18; Judges 18:6, 27; 1 Samuel 1:17; 20:42; 29:7; 2 
 bible-api.com (`translation=web`), 2026-12-09. Hebrew from the WLC (OpenScriptures morphhb), files `Gen` through `2Kgs`,
 `1Chr`, `2Chr`, `Ruth`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Ezek`, and `Amos`; occurrence claims cover those
 files only. The search was for the imperative of *hālaḵ* in the same verse as *šālôm*, read by hand.
+
+### 2 Kings 5:19 now ingested
+
+In [[Naaman Healed]] *Go in peace* answers a request: Naaman has asked for earth to carry home, and for Yahweh's pardon
+when he bows beside his master in the house of Rimmon (5:17–18). Elisha says neither yes nor no; he says *lēḵ
+ləšālôm*. As with Eli's words to Hannah (1 Samuel 1:17), the formula follows a petition; but Eli added *may the God of
+Israel grant your petition*, and Elisha adds nothing. Whether his *Go in peace* grants the request the text does not
+say; that it does is the common reading (reported, not adopted). *So he departed from him a little way*
+— *kiḇraṯ-ʾereṣ*, otherwise only of the stretch of road where Rachel died (Genesis 35:16; 48:7) — and on that road
+Gehazi will overtake him (5:20–21). See [[Naaman the Syrian]] and
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB Genesis 35:16; 48:7;
+1 Samuel 1:17; 2 Kings 5:17–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -138,6 +138,14 @@ the verse. See [[Jehoram King of Israel]]. Source: stored WEB 1 Kings 16:24; 2 K
 The campaign starts from the capital: *King Jehoram went out of Samaria at that time, and mustered all Israel* (3:6).
 See [[The Campaign Against Moab]]. Source: stored WEB 2 Kings 3:6.
 
+### *The prophet who is in Samaria* — 2 Kings 5:3
+
+A captive Israelite girl in Damascus knows Elisha as *the prophet who is in Samaria* (5:3); Elisha had *returned to
+Samaria* at 2:25. The king of Syria writes instead to *the king of Israel* (5:5–6), whose city it also is. The
+house at whose door Naaman stands with his horses and chariots (5:9) is not placed by the text; Samaria is implied by
+5:3 and 5:8. See [[Naaman Healed]].
+Source: stored WEB 2 Kings 2:25; 5:3–9.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -161,6 +169,7 @@ See [[The Campaign Against Moab]]. Source: stored WEB 2 Kings 3:6.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:25; *from there he returned to Samaria*.
 - [[Jehoram King of Israel]] — 2 Kings 3:1; *began to reign over Israel in Samaria*.
 - [[The Campaign Against Moab]] — 2 Kings 3:6; *King Jehoram went out of Samaria*.
+- [[Naaman Healed]] — 2 Kings 5:3; *the prophet who is in Samaria*.
 
 ## Related places
 
@@ -196,3 +205,5 @@ See [[The Campaign Against Moab]]. Source: stored WEB 2 Kings 3:6.
 - Elisha returns there from Carmel at the end of his first circuit — 2 Kings 2:25, [[Elisha Mocked at Bethel]]
 - Jehoram son of Ahab begins to reign there, twelve years — 2 Kings 3:1, [[Jehoram King of Israel]]
 - [[The Campaign Against Moab]] — Jehoram musters Israel from Samaria against Moab (2 Kings 3:6).
+- Named by a captive girl as the prophet's city; Naaman comes to Elisha's door, by implication there — 2 Kings 5:3–9,
+  [[Naaman Healed]]

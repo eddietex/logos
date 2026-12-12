@@ -10,7 +10,8 @@ not identify him with [[Ben Hadad (son of Tabrimmon)]], who took Asa's present i
 does not say whether he is that king, his son, or another king of the name. He is therefore qualified by the king he
 appears with, as the schema does for figures known only by a title. Whether the Ben Hadad who besieges Samaria in
 Elisha's days (2 Kings 6:24) and lies sick in Damascus when Hazael comes (8:7–15) is this man is left for those
-passages. *Ben-Hădaḏ* is *son of Hadad*, the storm god's name (reported).
+passages. The king of Syria who sends Naaman to be healed (2 Kings 5:5) is not named, and has his own page,
+[[King of Syria (of Naaman's time)]]. *Ben-Hădaḏ* is *son of Hadad*, the storm god's name (reported).
 
 ## Overview
 
@@ -107,6 +108,7 @@ alone. The captains find Jehoshaphat instead and turn back; the king of Israel i
 
 - [[Ahab (son of Omri)]] — whom he besieges, and who spares him as *my brother* (20:1–34)
 - [[Ben Hadad (son of Tabrimmon)]] — the earlier Ben Hadad of 15:18–20; the relation is not stated
+- [[King of Syria (of Naaman's time)]] — the unnamed king of 2 Kings 5; the relation is not stated
 - [[Jezebel (daughter of Ethbaal)]] — the other speaker of the oath with *the gods* (19:2; 20:10)
 - [[Elah (son of Baasha)]] — the other king *drinking himself drunk* (16:9; 20:16)
 - [[The Prophet (at the siege of Samaria)]] and [[Man of God (at Aphek)]] — who announce his defeats (20:13, 28)

@@ -1211,6 +1211,17 @@ and the family keeps the surplus. See [[The Widow's Oil]],
 [[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]]. Source: stored WEB Exodus 22:1–15; Deuteronomy 15:2; 2 Kings
 4:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *I will receive none* — 2 Kings 5:5, 15–16
+
+Naaman comes with *ten talents of silver, and six thousand pieces of gold, and ten changes of clothing* (5:5) — gifts
+sent king to king. Healed, he offers Elisha *a gift*, *bərāḵâ*, *a blessing* (5:15). Elisha swears *As Yahweh lives,
+before whom I stand, I will receive none*; *He urged him to take it; but he refused* (5:16). *Pāṣar* with *lāqaḥ* is
+otherwise only Genesis 33:11, where Jacob *urged* Esau, *and he took it*. Abram refused the king of Sodom's goods *lest
+you should say, "I have made Abram rich"* (Genesis 14:23); Elisha gives no reason. His servant takes what he refused
+in the next pericope (5:20–27). See [[Naaman Healed]], [[Not a Thread nor a Sandal Strap]], and
+[[A Blessing for You - The Gift Called Berakah]]. Source: stored WEB Genesis 14:23; 33:11; 2 Kings 5:5, 15–16, 20–27.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1581,6 +1592,7 @@ and the family keeps the surplus. See [[The Widow's Oil]],
 - [[The Death of Ahab]] — 1 Kings 22:39; *the ivory house which he built, and all the cities that he built*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:48–49; *ships of Tarshish to go to Ophir for gold*, wrecked in port.
 - [[The Widow's Oil]] — 2 Kings 4:1–7; a pot of oil, borrowed vessels, the debt paid and *the rest* to live on.
+- [[Naaman Healed]] — 2 Kings 5:5, 15–16; talents, gold, and changes of clothing; a *blessing* refused under oath.
 
 ## Related themes
 

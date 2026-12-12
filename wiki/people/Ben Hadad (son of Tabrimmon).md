@@ -27,7 +27,7 @@ seer's verdict on the alliance (2 Chronicles 16:7, WEB checked). See [[Abijam an
 
 **His fathers.** *Tabrimmon* (*Ṭaḇrimmôn*) and *Hezion* (*Ḥezyôn*) are each named once in the WLC, here, and have no
 pages. *Rimmon* in Tabrimmon's name is the god of *the house of Rimmon* where Naaman's master, the king of Syria,
-worships (2 Kings 5:18, WEB checked; not yet ingested). Whether Hezion is the [[Rezon]] who *went to Damascus, and lived there, and reigned in Damascus* in Solomon's
+worships (2 Kings 5:18); see [[Rimmon (deity)]], [[House of Rimmon]], and [[Naaman Healed]]. Whether Hezion is the [[Rezon]] who *went to Damascus, and lived there, and reigned in Damascus* in Solomon's
 days (11:24) is sometimes proposed (reported, not adopted).
 
 Source: stored WEB 1 Kings 11:23–25; 15:18–20; 20:1. WEB 2 Kings 5:18; 2 Chronicles 16:2–7 checked at bible-api.com
@@ -59,6 +59,7 @@ took* fits 15:20 and *from your father* does not, unless *father* means *predece
 - [[Asa]] — who pays him (15:18–19)
 - [[Baasha]] — whose treaty he breaks (15:19–20)
 - [[Rezon]] — king in Damascus in Solomon's days; perhaps his grandfather *Hezion* (proposed, not stated)
+- [[Rimmon (deity)]] — the god whose name is in his father's, *Tabrimmon* (15:18)
 - [[Ben Hadad (of Ahab's time)]] — the Ben Hadad of 1 Kings 20; the relation is not stated
 
 ## Themes associated

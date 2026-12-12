@@ -88,6 +88,15 @@ in Samaria* (20:34). *Ḥûṣôṯ*, *streets*, is usually read as trading quar
 adopted). For once the traffic runs the other way: Damascus, which took Asa's silver (15:18), opens itself to Israel by
 treaty. See [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 15:18; 20:34.
 
+### *The rivers of Damascus* — 2 Kings 5:12, 18
+
+Damascus is named in 2 Kings 5 only in Naaman's anger: *Aren't Abanah and Pharpar, the rivers of Damascus, better than
+all the waters of Israel?* (5:12). *Nahărôṯ Dammeśeq* is in the WLC only here; the rivers are filed on [[Amana]]
+(*Abanah*, read *Amana*) and [[Pharpar]]. The king of Syria's city is not named in the chapter, and *the house of
+Rimmon* where he worships (5:18) is placed in Damascus by inference — see [[House of Rimmon]]. Naaman, healed in the
+Jordan, asks for Israel's earth to take back with him (5:17). See [[Naaman Healed]]. Source: stored WEB 2 Kings
+5:10–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6; its Arameans help Hadadezer, are struck, and are garrisoned.
@@ -101,6 +110,7 @@ treaty. See [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 15:18; 20
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria, who lived at Damascus*.
 - [[Elijah at Horeb]] — 1 Kings 19:15; *the wilderness of Damascus*, where Elijah is sent to anoint Hazael.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:34; *You shall make streets for yourself in Damascus*.
+- [[Naaman Healed]] — 2 Kings 5:12; *Abanah and Pharpar, the rivers of Damascus*.
 
 ## Related places
 
@@ -110,6 +120,8 @@ treaty. See [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 15:18; 20
 - [[The Euphrates]] — the great river beyond it, and the far edge of the promise made four verses
   after Eliezer is named
 - [[Zobah]] — whose king its Arameans came to help (2 Samuel 8:5)
+- [[Pharpar]] and [[Amana]] — its rivers (2 Kings 5:12)
+- [[House of Rimmon]] — the king of Syria's temple, placed here by inference (2 Kings 5:18)
 
 ## Events here
 
@@ -124,3 +136,4 @@ treaty. See [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 15:18; 20
   [[Elijah at Horeb]]
 - Ben Hadad, defeated at Aphek, grants Ahab *streets* in Damascus by covenant — 1 Kings 20:34,
   [[Ahab's Wars with Ben Hadad]]
+- Naaman sets its rivers against the Jordan — 2 Kings 5:12, [[Naaman Healed]]

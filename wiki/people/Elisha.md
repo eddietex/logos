@@ -203,6 +203,24 @@ is to give away what was brought to him. See [[A Hundred Men Fed]],
 23:14–20; Numbers 18:13; 1 Kings 19:21; 2 Kings 2:22; 4:41–44. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+### *There is a prophet in Israel* — 2 Kings 5:1–19
+
+When the king of Israel tears his clothes over the king of Syria's letter, Elisha sends to him: *Why have you torn your
+clothes? Let him come now to me, and he shall know that there is a prophet in Israel* (5:8) — *yēš nāḇîʾ bəyiśrāʾēl*,
+only here, David's *there is a God in Israel* (1 Samuel 17:46) with *prophet* for *God*. A captive girl had already
+called him *the prophet who is in Samaria* (5:3). When [[Naaman the Syrian]] comes with horses and chariots to his
+door, Elisha does not come out; he sends a messenger, *Go and wash in the Jordan seven times, and your flesh shall
+come again to you, and you shall be clean* (5:10) — the law's words for the leper's cleansing (Leviticus 14:7–9),
+without priest or rite. Naaman had expected him to *stand, and call on the name of Yahweh his God, and wave his hand*
+(5:11); he does none of it, and is not present at the cure. *According to the saying of the man of God* Naaman dips
+seven times and is clean (5:14). To the confession and the gift he answers with Elijah's oath, *As Yahweh lives,
+before whom I stand, I will receive none*, and refuses though urged (5:16), where Jacob's urging made Esau take
+(Genesis 33:11). He gives no answer to the request for earth or for pardon in the house of Rimmon except *Go in peace*
+(5:17–19). See [[Naaman Healed]], [[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]],
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]], and
+[[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]]. Source: stored WEB Genesis 33:11; Leviticus 14:7–9;
+1 Samuel 17:46; 2 Kings 5:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -235,6 +253,8 @@ He tells Hazael he will be king over Syria
   the stew is made safe — 2 Kings 4:38–41, [[Death in the Pot]]
 - Given first fruits by a man from Baal Shalishah; *Give to the people, that they may eat*; *for Yahweh says*; a hundred
   men eat from twenty loaves, with some left over — 2 Kings 4:42–44, [[A Hundred Men Fed]]
+- Sends for Naaman the Syrian, *he shall know that there is a prophet in Israel*; sends him by a messenger to wash seven
+  times in the Jordan, and he is clean; refuses his gift under oath; *Go in peace* — 2 Kings 5:8–19, [[Naaman Healed]]
 
 ## Appears in
 
@@ -303,6 +323,10 @@ He tells Hazael he will be king over Syria
 - [[Bread of the First Fruits - Leviticus 2.14, 23.14-20, Numbers 18.13, and 2 Kings 4.42]]
 - [[Bread for the Man of God - 1 Samuel 9.7, 1 Kings 14.3, and 2 Kings 4.42]]
 - [[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]
+- [[Naaman Healed]] — 2 Kings 5:8–19; *there is a prophet in Israel*; *Go and wash in the Jordan seven times*; *As
+  Yahweh lives, before whom I stand, I will receive none*; *Go in peace*.
+- [[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]
+- [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]]
 
 ## Related people
 
@@ -321,6 +345,8 @@ He tells Hazael he will be king over Syria
 - [[Gehazi]] — his servant (4:12–36); very likely the unnamed servant who sets on the pot (4:38) and counts the loaves
   against a hundred men (4:43)
 - [[Shunammite's Son]] — the child he raises (4:34–35)
+- [[Naaman the Syrian]] — whom he sends to the Jordan, and from whom he will take nothing (5:8–19)
+- [[Israelite Maiden (of Naaman's house)]] — who names him *the prophet who is in Samaria* (5:3)
 
 ## Themes associated
 
@@ -343,6 +369,8 @@ He tells Hazael he will be king over Syria
 - [[The Poor and the Vulnerable]]
 - [[Wealth and Possessions]]
 - [[Hospitality]]
+- [[Clean and Unclean]]
+- [[The Nations]]
 - [[Holiness]]
 - [[Prayer]]
 - [[Life and Death]]

@@ -14,8 +14,7 @@ tags: [connection]
 - [[The Campaign Against Moab]] — **2 Kings 3:14** — Elisha to Jehoram king of Israel: *As Yahweh of Armies lives,
   before whom I stand, surely, were it not that I respect the presence of Jehoshaphat the king of Judah, I would not
   look toward you, nor see you* (stored WEB)
-- **2 Kings 5:16** — Elisha to Naaman: *As Yahweh lives, before whom I stand, I will receive none* (WEB checked; not
-  yet ingested)
+- [[Naaman Healed]] — **2 Kings 5:16** — Elisha to Naaman: *As Yahweh lives, before whom I stand, I will receive none*
 - [[Adonijah Exalts Himself]] — **1 Kings 1:2** — *Let her stand before the king, and cherish him* (stored WEB)
 - [[The Queen of Sheba]] — **1 Kings 10:8** — *happy are these your servants, who stand continually before you*
   (stored WEB)
@@ -72,3 +71,12 @@ refusal and an exception together: *I would not look toward you, nor see you* �
 presence* is *pənê … ʾănî nōśēʾ*, *I lift the face*, the idiom of favour. The servant's phrase, *before whom I stand*,
 is said here to a king who has just been told to go to other prophets (3:13): Elisha names whose servant he is before
 he speaks. Source: stored WEB 1 Kings 17:1; 18:15; 2 Kings 3:13–14.
+
+### 2 Kings 5:16 now ingested
+
+The fourth oath, in [[Naaman Healed]], is the only one said to a foreigner, and it refuses a gift. Naaman has just
+*stood before him*, *wayyaʿămōḏ ləp̄ānāyw* (5:15), the same verb and preposition; Elisha answers that he stands before
+another: *ʾăšer ʿāmaḏtî ləp̄ānāyw ʾim-ʾeqqāḥ*, *before whom I stand, if I take* — the oath form, *I will not take*.
+Naaman *urged him to take it; but he refused* (5:16). Elijah's two oaths were about rain and about showing himself;
+Elisha's two are about a king he will not regard (3:14) and a gift he will not receive. See [[Naaman the Syrian]] and
+[[Not a Thread nor a Sandal Strap]]. Source: stored WEB 2 Kings 3:14; 5:15–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
