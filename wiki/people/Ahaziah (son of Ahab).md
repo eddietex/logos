@@ -23,9 +23,7 @@ not bring the evil in his days; but I will bring the evil on his house in his so
 which son is meant; Ahab *had seventy sons in Samaria* (2 Kings 10:1, WEB checked), and the house falls under Jehoram,
 Ahaziah's brother and successor (2 Kings 1:17; 9:24–26, WEB checked).
 
-His reign is introduced at 22:51–53; see the section below. Ahead, not yet ingested: his fall
-*through the lattice in his upper room*, his messengers to Baal Zebub, and Elijah's word, *You will surely die*; *he
-died according to Yahweh's word which Elijah had spoken* (2 Kings 1:2–17, WEB checked in part). See
+His reign is introduced at 22:51–53 and its one story is told at 2 Kings 1; see the sections below. See
 [[The Death of Ahab]]. Source: stored WEB 1 Kings 21:29; 22:34–40, 51. WEB 2 Kings 1:17; 3:1; 8:24–26; 9:24–27; 10:1
 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
@@ -69,12 +67,36 @@ seventeenth year of 22:51 against Ahab's twenty-two years from Asa's thirty-eigh
 WEB Deuteronomy 17:3; 1 Kings 15:25; 16:8, 29–33; 22:51–53. WEB 2 Kings 1:2–18; 3:1–2; 9:22; 15:23; 24:9 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *Is it because there is no God in Israel?* — 2 Kings 1:1–18
+
+The one story Kings tells of him. *Moab rebelled against Israel after the death of Ahab* (1:1); then *Ahaziah fell down
+through the lattice in his upper room that was in Samaria, and was sick*, and sent messengers: *Go, inquire of Baal
+Zebub, the god of Ekron, whether I will recover of this sickness* (1:2). Of the three kings in Kings who send to ask
+about a sickness — Jeroboam for his son, Ahaziah, Ben Hadad — he is the only one who sends to another god. Yahweh's angel
+sends Elijah to turn the messengers back with *Is it because there is no God in Israel …?* and a sentence, *you will
+not come down from the bed where you have gone up, but you will surely die* (1:3–4). He knows the man from their
+description, *It's Elijah the Tishbite* (1:8), and sends three captains of fifty in turn to make him *come down*; two are
+burned with their men by fire from the sky, and the third kneels (1:9–14). Elijah comes down and says the sentence a
+third time, to his face (1:16). *So he died according to Yahweh's word which Elijah had spoken*; *Jehoram began to reign
+in his place … because he had no son* (1:17). The closing formula follows, with no burial notice (1:18).
+
+The king who *served Baal and worshiped him* (1 Kings 22:53) is shown doing so once, from his bed. His name, *Yahweh has
+grasped*, is borne by a king who sends to Ekron; the chapter's question is whether there is a God in Israel. See
+[[Ahaziah Inquires of Baal Zebub]], [[Baal Zebub]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]], and
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]. **Flagged:** the synchronism of 1:17
+against 3:1 and 8:16; recorded on the passage page, not resolved. Source: stored WEB 1 Kings 22:51–53; 2 Kings 1:1–18;
+3:1; 8:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Ahab — 1 Kings 22:40, [[The Death of Ahab]]
 - Offers Jehoshaphat a share in the ships; refused — 1 Kings 22:49, [[Jehoshaphat King of Judah]]
 - Begins to reign over Israel in Samaria in Jehoshaphat's seventeenth year; two years; evil, in the way of his father,
   his mother, and Jeroboam; serves Baal — 1 Kings 22:51–53, [[Ahaziah King of Israel]]
+- Falls through the lattice; sends to Baal Zebub; turned back by Elijah's word; sends three captains of fifty; dies
+  *according to Yahweh's word which Elijah had spoken*; succeeded by his brother Jehoram, *because he had no son* — 2
+  Kings 1:1–18, [[Ahaziah Inquires of Baal Zebub]]
 
 ## Appears in
 
@@ -88,6 +110,10 @@ bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphh
 - [[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]]
 - [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–18; *Go, inquire of Baal Zebub, the god of Ekron*; *you will surely
+  die*.
+- [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]
+- [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]
 
 ## Related people
 
@@ -95,12 +121,16 @@ bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphh
 - [[Jezebel (daughter of Ethbaal)]] — his father's wife (16:31); *the way of his mother* (22:52), the mother not named in
   Kings
 - [[Jehoshaphat (son of Asa)]] — king of Judah, by whose seventeenth year his reign is dated (22:51)
-- [[Elijah the Tishbite]] — whose word against Ahab's house (21:21–24) falls in the sons' days
+- [[Elijah the Tishbite]] — whose word against Ahab's house (21:21–24) falls in the sons' days; who turns back his
+  messengers and gives him the sentence of death (2 Kings 1:3–16)
 - [[Jehoram (son of Jehoshaphat)]] — king of Judah after Jehoshaphat; married to Ahab's daughter (2 Kings 8:18)
 - [[Jeroboam (son of Nebat)]] — *the way of Jeroboam the son of Nebat, in which he made Israel to sin* (22:52)
 - [[Baal (deity)]] — *He served Baal and worshiped him* (22:53)
 - [[Nadab (son of Jeroboam)]] and [[Elah (son of Baasha)]] — the other sons in Kings who reign *two years* over Israel
   (15:25; 16:8)
+- [[Baal Zebub]] — *the god of Ekron*, to whom he sends (2 Kings 1:2)
+- [[Jehoram (son of Ahab)]] — his brother and successor, *because he had no son* (2 Kings 1:17)
+- [[Captains of Fifty (of Ahaziah's time)]] — the three he sends to bring Elijah down (2 Kings 1:9–13)
 
 ## Themes associated
 
@@ -110,4 +140,5 @@ bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphh
 - [[Idolatry]]
 - [[Walking with God]]
 - [[Sin]]
-
+- [[Healing]]
+- [[Prophecy and Vision]]

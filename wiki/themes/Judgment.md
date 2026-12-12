@@ -1469,6 +1469,17 @@ reigned in his place* (22:40). See [[The Death of Ahab]],
 [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]], and
 [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1 Kings 21:19–29; 22:34–40.
 
+### *Fire came down from the sky, and consumed him and his fifty* — 2 Kings 1:9–17
+
+The king's two captains come with the king's order, *Man of God, the king has said, "Come down!"*, and each is answered
+with fire from the sky that consumes him and his fifty (1:9–12) — the fire that accepted the offering on Carmel (1 Kings
+18:38), now on men, as it fell on Nadab and Abihu and on Korah's company (Leviticus 10:2; Numbers 16:35). The third,
+who kneels and asks for mercy, is spared (1:13–15). The king himself is judged by word, not fire, and dies as the word
+said (1:16–17). Jesus refuses the disciples' wish to repeat the sign on a Samaritan village (Luke 9:54–55, WEB checked).
+See [[Ahaziah Inquires of Baal Zebub]] and
+[[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]]. Source: stored WEB
+Leviticus 10:2; Numbers 16:35; 1 Kings 18:38; 2 Kings 1:9–17.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1949,6 +1960,8 @@ reigned in his place* (22:40). See [[The Death of Ahab]],
 - [[Naboth's Vineyard]] — 1 Kings 21:19–29; sentence on Ahab, his house, and Jezebel; deferred to his son's day.
 - [[The Death of Ahab]] — 1 Kings 22:38; *the dogs licked up his blood … according to Yahweh's word*; the place and the
   deferral flagged.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:10, 12, 16–17; fire from the sky on two captains and their fifties;
+  the king dies at the word.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

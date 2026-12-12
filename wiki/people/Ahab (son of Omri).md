@@ -232,6 +232,14 @@ in the Hebrew, on *ʾāḇîw*, *his father*. See [[Ahaziah King of Israel]] and
 16:31–33; 22:51–53. WEB 2 Kings 24:9 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
 
+### *After the death of Ahab* — 2 Kings 1:1, 17
+
+2 Kings opens by dating from his death: *Moab rebelled against Israel after the death of Ahab* (1:1), the rebellion told
+at 3:4–27. His son Ahaziah serves Baal in his way and dies at the word of the prophet Ahab called *my enemy* (1 Kings
+21:20; 2 Kings 1:17); his house passes to his second son, Jehoram, *because he had no son* (1:17). The evil deferred *in
+his son's day* (1 Kings 21:29) has not yet fallen. See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings
+21:20, 29; 2 Kings 1:1, 17; 3:1, 5.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -317,6 +325,7 @@ in the Hebrew, on *ʾāḇîw*, *his father*. See [[Ahaziah King of Israel]] and
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:41; *in the fourth year of Ahab king of Israel*.
 - [[Ahaziah King of Israel]] — 1 Kings 22:52–53; *the way of his father*; *in all the ways that his father had done so*.
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1, 17; *Moab rebelled against Israel after the death of Ahab*.
 
 ## Related people
 
@@ -346,6 +355,7 @@ in the Hebrew, on *ʾāḇîw*, *his father*. See [[Ahaziah King of Israel]] and
 - [[Four Hundred Prophets (of Ahab's time)]] — whom he consults (22:6)
 - [[Zedekiah (son of Chenaanah)]] — who makes him horns of iron (22:11)
 - [[Ahaziah (son of Ahab)]] — his son and successor (22:40)
+- [[Jehoram (son of Ahab)]] — his second son, who succeeds Ahaziah (2 Kings 1:17; 3:1)
 
 ## Themes associated
 

@@ -73,6 +73,16 @@ Ekron marks the northern boundary of the stretch from the Shihor (Joshua 13:3). 
 
 Source: stored WEB Joshua 13:1–7.
 
+### *Baal Zebub, the god of Ekron* — 2 Kings 1:2–16
+
+The city's god is the one a king of Israel sends to: *Go, inquire of Baal Zebub, the god of Ekron, whether I will recover
+of this sickness* (2 Kings 1:2). The phrase *Baal Zebub, the god of Ekron* is repeated four times in the chapter (1:2,
+3, 6, 16); the god is named nowhere else in the WLC. The messengers never arrive: Elijah meets them on the road with *Is
+it because there is no God in Israel?* (1:3). Ekron was the city that cried out when *the ark of the God of Israel* was
+brought to it, *to kill us and our people* (1 Samuel 5:10); its god is now consulted by Ahab's son. See
+[[Ahaziah Inquires of Baal Zebub]] and [[Baal Zebub]]. Source: stored WEB 1 Samuel 5:10; 2 Kings 1:2–16. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[David Kills Goliath]] — 1 Samuel 17:52; the pursuit *to the gates of Ekron*.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:14; *from Ekron even to Gath*, the towns restored.
@@ -83,6 +93,7 @@ Source: stored WEB Joshua 13:1–7.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Borders of Judah]] — Joshua 15:1–12.
 - [[The Land That Remains]] — Joshua 13:1–7.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2, 3, 6, 16; *Baal Zebub, the god of Ekron*.
 
 ## Related places
 - [[Shihor]] · [[Gaza]] · [[Ashdod]] · [[Gath]]
@@ -94,3 +105,5 @@ Source: stored WEB Joshua 13:1–7.
 - Taken by Judah — Judges 1:18 — [[Judah's Conquests and Achsah's Springs]]
 - The five lords return there from the border of Beth Shemesh — 1 Samuel 6:16, [[The Ark Returns to Israel]]
 - Towns *from Ekron even to Gath* restored to Israel — 1 Samuel 7:14, [[Samuel Judges Israel at Mizpah]]
+- Ahaziah of Israel sends messengers to inquire of its god, Baal Zebub; they are turned back on the road — 2 Kings
+  1:2–6, [[Ahaziah Inquires of Baal Zebub]]

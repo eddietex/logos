@@ -191,6 +191,16 @@ judgment. Chronicles adds the date and the fault: *yet in his disease he didn't 
 (2 Chronicles 16:12, WEB checked) — the physicians set against seeking Yahweh. See
 [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *Whether I will recover of this sickness* — 2 Kings 1:2–4
+
+Ahaziah falls through the lattice of his upper room and is sick, and asks not for healing but for a forecast: *inquire of
+Baal Zebub … whether I will recover of this sickness* (2 Kings 1:2) — *ʾeḥyeh*, *will I live*. The answer comes from
+Yahweh instead, and it is *you will surely die* (1:4). Asa, in Chronicles, *didn't seek Yahweh, but just the physicians*
+(2 Chronicles 16:12, WEB checked); Ahaziah seeks a foreign god. The scene is one of three in Kings where a king sends to
+ask whether the sick will live, and every answer is death; see
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]] and
+[[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 2 Kings 1:2–4, 17.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16, 23; *you will be well*; *Saul was refreshed, and was well*.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
@@ -235,6 +245,7 @@ judgment. Chronicles adds the date and the fault: *yet in his disease he didn't 
 - [[Trust in Yahweh with All Your Heart]] — Proverbs 3:8; *rip̄ʾûṯ*, health from the fear of Yahweh
 - [[Miriam and Aaron Against Moses]] — Numbers 12:13–15; the prayer, and seven days.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:23; *in the time of his old age he was diseased in his feet*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–4, 17; *whether I will recover of this sickness*; *you will surely die*.
 
 ## Related themes
 

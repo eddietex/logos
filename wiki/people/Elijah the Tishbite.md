@@ -196,13 +196,41 @@ word to Ahab's son, will name him: *he died according to Yahweh's word which Eli
 checked). See [[The Death of Ahab]]. Source: stored WEB 1 Kings 21:19, 29; 22:37–38. WEB 2 Kings 1:17 checked at
 bible-api.com (`translation=web`), 2026-12-12.
 
+### *Is it because there is no God in Israel?* — 2 Kings 1:1–18
+
+Yahweh's angel, who once fed him under the broom bush (1 Kings 19:7), sends him a last time to a king of Israel: *Arise,
+go up to meet the messengers of the king of Samaria* (2 Kings 1:3). Ahaziah, fallen through the lattice of his upper
+room, has sent *to inquire of Baal Zebub, the god of Ekron*, and Elijah turns the messengers back with a question and a
+sentence: *Is it because there is no God in Israel …? … you will not come down from the bed where you have gone up, but
+you will surely die* (1:3–4). The king knows him from the messengers' description, *a hairy man, and wearing a leather
+belt around his waist* — *It's Elijah the Tishbite* (1:8) — the only physical description Kings gives of him.
+
+The king sends three captains with their fifties to bring him down. He is *sitting on the top of the hill*; to the first
+two, who order *Man of God, the king has said, "Come down!"*, he answers *If I am a man of God, then let fire come down
+from the sky* — *ʾîš*, *man*, and *ʾēš*, *fire* — and it consumes them (1:9–12). The fire that answered his prayer on
+Carmel as acceptance answers his word as judgment. The third captain kneels and begs, *let my life … be precious in your
+sight* (1:13–14), and the angel says *Go down with him. Don't be afraid of him* (1:15). The man who had fled Jezebel's
+oath (1 Kings 19:3) goes down to the king and speaks the sentence to his face (1:16). *So he died according to Yahweh's
+word which Elijah had spoken* (1:17) — the formula that closed the miracle of the jar, *according to Yahweh's word,
+which he spoke by Elijah* (1 Kings 17:16), now closing a king's life. The Hebrew uses the short
+form of his name, *ʾēlîyâ*, at 1:3, 4, 8, 12. It is the last word Kings gives him to speak to a king;
+Chronicles adds a letter from him to Jehoram of Judah (2 Chronicles 21:12, WEB checked).
+
+See [[Ahaziah Inquires of Baal Zebub]], [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]],
+[[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]],
+[[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]], and
+[[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]]. Source: stored WEB 1 Kings
+17:16; 18:38; 19:3, 7; 2 Kings 1:1–18. WEB Luke 9:54; Matthew 3:4; 2 Chronicles 21:12 checked at bible-api.com (`translation=web`), 2026-12-12.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
-2 Kings 1–2 are his: Ahaziah's messengers (2 Kings 1); and
-the whirlwind across the Jordan (2 Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the
-prophet before the great and terrible day of Yahweh comes* (Malachi 4:5, WEB checked); the Gospels take it up, and he
-stands with Moses at the Transfiguration (see [[Shining on the Mountain - Moses and the Transfiguration]]). Listed
-here from the stored and checked text; each will be written as it is ingested.
+The whirlwind across the Jordan, and the mantle left to Elisha (2 Kings 2:1–14). Malachi closes the prophets with
+*Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes* (Malachi 4:5, WEB
+checked); the Gospels take it up — John the Baptist with *a leather belt around his waist* (Matthew 3:4), *this is
+Elijah, who is to come* (Matthew 11:14) — and he stands with Moses at the Transfiguration (see
+[[Shining on the Mountain - Moses and the Transfiguration]]). Listed here from the stored and checked text; each will be
+written as it is ingested.
 
 **Flagged.** Luke 4:25 and James 5:17 give the drought *three years and six months* (WEB checked); 1 Kings 18:1 dates
 Yahweh's word to send rain *in the third year* and gives no total. James 5:17–18 says Elijah *prayed earnestly that it
@@ -232,6 +260,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   serves him — 1 Kings 19:19–21, [[The Call of Elisha]]
 - Sent to meet Ahab in Naboth's vineyard; *I have found you*; pronounces the sentence on Ahab, his house, and Jezebel; told
   that Ahab has humbled himself — 1 Kings 21:17–29, [[Naboth's Vineyard]]
+- Sent by Yahweh's angel to turn back Ahaziah's messengers to Baal Zebub; *Is it because there is no God in Israel?*;
+  known by his hair and leather belt; calls fire down on two captains and their fifties; goes down with the third and
+  gives the king the sentence to his face; the king dies *according to Yahweh's word which Elijah had spoken* — 2 Kings
+  1:1–18, [[Ahaziah Inquires of Baal Zebub]]
 
 ## Appears in
 
@@ -282,6 +314,13 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
 - [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
 - [[The Death of Ahab]] — 1 Kings 22:38; not present; the dogs of his word at the pool of Samaria.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:3–17; *Is it because there is no God in Israel?*; *a hairy man … a
+  leather belt*; *If I am a man of God, then let fire come down from the sky*.
+- [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]
+- [[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]]
+- [[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]]
+- [[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]]
+- [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]
 
 ## Related people
 
@@ -301,6 +340,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   (19:19–21)
 - [[The Angel of Yahweh]] — who touches and feeds him under the broom bush (19:5–7)
 - [[Naboth the Jezreelite]] — whose blood he is sent to charge to Ahab (21:19)
+- [[Ahaziah (son of Ahab)]] — the king whose messengers he turns back, and to whose face he gives the sentence (2 Kings
+  1:3–16)
+- [[Captains of Fifty (of Ahaziah's time)]] — two consumed at his word; the third spared (2 Kings 1:9–15)
+- [[Baal Zebub]] — *the god of Ekron*, whom the king sends to instead of Yahweh (2 Kings 1:3)
 
 ## Themes associated
 

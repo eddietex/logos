@@ -1616,6 +1616,17 @@ the books is not the narrator's. See [[Ahaziah King of Israel]] and
 [[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]]. Source: stored WEB 1 Kings 15:25; 16:8;
 22:51. WEB 2 Kings 1:17–18; 15:23 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *The king has said, "Come down!"* — 2 Kings 1:1–18
+
+2 Kings opens on a vassal lost, *Moab rebelled against Israel after the death of Ahab* (1:1), and a king who cannot rise
+from his bed. The king's word is set against the prophet's: three times he sends men with *the king has said, "Come
+down!"* (1:9, 11), and the prophet comes down only at the angel's word (1:15). The frame opened at 1 Kings 22:51 closes
+at 1:17–18: the king dies, *Jehoram began to reign in his place … because he had no son*, and *the rest of the acts of
+Ahaziah* are referred to *the book of the chronicles of the kings of Israel*, with no burial notice. The succession
+passes to a brother for the first time in Israel. **Flagged:** the synchronism of 1:17 against 3:1 and 8:16, recorded on
+the passage page. See [[Ahaziah Inquires of Baal Zebub]] and [[Jehoram (son of Ahab)]]. Source: stored WEB 1 Kings
+22:51; 2 Kings 1:1, 9–18; 3:1; 8:16.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1979,6 +1990,8 @@ the books is not the narrator's. See [[Ahaziah King of Israel]] and
   close.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:41–50; the frame of a reign; *There was no king in Edom. A deputy ruled*.
 - [[Ahaziah King of Israel]] — 1 Kings 22:51; the northern frame, *two years*; the book ends before the reign does.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1, 9–18; *the king has said, "Come down!"*; the frame closed, the
+  successor a brother *because he had no son*.
 
 ## Related themes
 

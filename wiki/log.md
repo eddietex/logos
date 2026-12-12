@@ -37126,3 +37126,89 @@ Kings at seventeen verses; 3379 with 2398 hiphil at 1 Kings 22:53 the eighth of 
 Kings 1:1–18; 3:1–3; 8:17–18, 26; 9:22, 30–37; 10:1, 13, 18; 14:3; 15:3, 8, 23–26, 34; 16:2; 21:19–22; 22:2; 23:32; 24:9; 2
 Chronicles 20:35; 22:2–4 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean
 (baseline 51 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 1.1-18 — Ahaziah Inquires of Baal Zebub
+
+Unattended run (`/ingest auto`). With 1 Kings complete, every `## Priority` book complete, and no book `in-progress`,
+this run opens [[2 Kings]] in canonical order: `raw/bible/2 Kings.md` fetched (25 chapters), the book page created with
+a 58-pericope plan, and the book marked `in-progress` (1 / 58). The first pericope: *Moab rebelled against Israel after
+the death of Ahab*; Ahaziah's fall *through the lattice in his upper room*; the messengers *to inquire of Baal Zebub, the
+god of Ekron*; Yahweh's angel sending Elijah with *Is it because there is no God in Israel?* and the sentence of the bed,
+said three times; *a hairy man … a leather belt*; the three captains of fifty, two burned by fire from the sky, the third
+kneeling, *let my life … be precious in your sight*; *Go down with him. Don't be afraid of him*; *So he died according
+to Yahweh's word which Elijah had spoken*, and Jehoram's accession *because he had no son*. New passage
+[[Ahaziah Inquires of Baal Zebub]]; new book page [[2 Kings]]; new people [[Baal Zebub]], [[Jehoram (son of Ahab)]], and
+[[Captains of Fifty (of Ahaziah's time)]]; new connections
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]] (`thread`),
+[[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]] (`thread`),
+[[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]] (`typology`), and
+[[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]] (`verbal-parallel`).
+
+Revised: people [[Elijah the Tishbite]] (new section; the *Ahead* note trimmed to 2 Kings 2 and the NT; timeline,
+appears in, related people), [[Ahaziah (son of Ahab)]] (the *Ahead* sentence replaced by a pointer; new section,
+timeline, appears in, related people, themes), [[Baal (deity)]] (the *not yet ingested* note replaced; new section,
+timeline, appears in, related people), [[Jehoram (son of Jehoshaphat)]] (intro now links the namesake; new section on
+the synchronism; timeline, appears in, related people), [[The Angel of Yahweh]] (new section, timeline, appears in,
+related people), and [[Ahab (son of Omri)]] (new section, appears in, related people); places [[Ekron]], [[Samaria]],
+and [[Moab (place)]] (new section, appears in, events each); themes [[Idolatry]], [[Healing]],
+[[Prophecy and Vision]], [[Judgment]], [[Compassion and Mercy]], and [[Kingship and Empire]] (new section and key
+passage each); connections
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]] and
+[[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]] (unlinked 2 Kings 1 entries replaced
+with the passage link; new section each),
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]] (passage link; new section),
+[[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]] and
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]] (new section each).
+Indexes: [[books/index|Books]] (2 Kings `in-progress`, 1 / 58); people (Baal Zebub and Captains of Fifty new, Ahab,
+Ahaziah, the Angel of Yahweh, Baal, and Elijah revised in A–E; Jehoram son of Ahab new and Jehoram son of Jehoshaphat
+revised in F–M); places (Ekron, Moab, Samaria); six theme rows; connections (A Hairy Man and Fire Came Down new, Fire
+Consumed revised in D–H; No God in Israel new in I–N; Precious in Your Sight new and Served Baal revised in O–S; Belt on
+the Waist revised in A–C; Will the Child Recover and Two Years over Israel revised in T–Z); and [[index|Wiki Index]]
+counts (16 / 66 started, 15 complete; 627 passages, 589 people, 687 places, 88 themes, 1324 connections).
+
+Judgment calls: the pericope plan for 2 Kings is new and entirely provisional — 58 units, with the Elijah–Elisha stories
+split at their scene changes (2:1–14, 15–22, 23–25; 4:1–7, 8–37, 38–41, 42–44; 5:1–19, 20–27; 6:1–7, 8–23; 6:24–7:2;
+7:3–20; 8:1–6, 7–15), the regnal notices of 3:1–3, 8:16–24, and 8:25–29 given their own boxes as 1 Kings 22:41–53 were,
+chapter 15 drawn as four (1–7, 8–16, 17–31, 32–38), Hezekiah's crisis as four (18:13–37; 19:1–7, 8–19, 20–37), and the
+fall of Jerusalem as two (24:18–25:7; 25:8–21). The plan uses WEB numbering; the WLC numbers WEB 11:21 as 12:1 and 12:1–21
+as 12:2–22, which the book page records. Boundary 1:1–18: the whole chapter, one story closed by its regnal formula; a
+split at 1:9 was considered and not taken, because the third telling of the sentence (1:16) belongs to both halves; the
+Moab verse (1:1) is kept where it stands though its story is chapter 3. Title from the verb of 1:2, *dāraš*, used five
+times in the chapter; checked against every passage title in the wiki and every planned 2 Kings title, with no collision
+(*Ahaziah King of Judah* is reserved for 8:25–29). Ahab's successor son paged as [[Jehoram (son of Ahab)]] by patronymic,
+beside the existing [[Jehoram (son of Jehoshaphat)]], with *Joram* as a name variant on the page. [[Baal Zebub]] paged
+under the bare name, as a deity page like [[Baal Berith]] and [[Baal Peor]], and kept separate from [[Baal (deity)]],
+the relation between them recorded as unstated. The three captains are one group page qualified by their king, like
+[[Prophets of Baal (of Elijah's time)]]; the messengers and *the hill* get no page. Not paged: John the Baptist, Mesha
+(named at 3:4), and Naaman (5:15), each cited ahead of its own ingest. [[God]] not revised, as for the last several
+pericopes, though *Is it because there is no God in Israel?* is central; the claim is carried on the new thread page.
+Themes chosen: Idolatry, Healing, Prophecy and Vision, Judgment, Compassion and Mercy, Kingship and Empire.
+
+Corrected while writing, not a contradiction with an existing page: a draft said the fulfilment formula named Elijah for
+the first time at 1:17; it already did at 1 Kings 17:16, and the pages say so. A draft called 1:16 Elijah's last words
+before the whirlwind; he speaks in chapter 2, and the pages now say *his last words to a king in Kings*, with Chronicles'
+letter to Jehoram of Judah (2 Chronicles 21:12) noted. A draft counted Zechariah 13:4 as *śēʿār* with *ʾîš* in the
+sense of 2 Kings 1:8; the *ʾîš* there is *each*, and the pages now cite the *ʾadderet śēʿār* of Genesis 25:25 and
+Zechariah 13:4 instead. A draft said the WEB follows the Hebrew Jehoram/Joram spelling throughout; it prints *Joram* at
+9:15, where the WLC has *yəhôrām*, and the page says so.
+
+Flagged, recorded, and left open: the synchronism of 1:17 (*the second year of Jehoram the son of Jehoshaphat*) against
+3:1 (*the eighteenth year of Jehoshaphat*) and 8:16 (*the fifth year of Joram the son of Ahab, Jehoshaphat being king of
+Judah then*), added to the flags already on [[Jehoshaphat King of Judah]] and [[Ahaziah King of Israel]]; co-regency
+reported, not adopted. Reported, not adopted: *zəḇul* behind *Baal Zebub*, and the identification with the Gospels'
+*Beelzebul*; the authenticity of *just as Elijah did* and the longer text of Luke 9:55–56.
+
+Lexical claims checked in the WLC (all 39 morphhb files): lemma 1176 (Baal Zebub) only 2 Kings 1:2, 3, 6, 16; lemma 2070
+(*zəḇûḇ*) only Ecclesiastes 10:1 and Isaiah 7:18; *hmbly ʾyn* only Exodus 14:11 and 2 Kings 1:3, 6, 16; *ʾlhym* with
+*b-/l-yśrʾl* in eight verses (Genesis 46:2; 1 Samuel 17:46; 1 Kings 18:36; 2 Kings 1:3, 6, 16; Psalm 76:2; 1 Chronicles
+17:24); 1167 with 8181 only 2 Kings 1:8; 232 with 5785 only 2 Kings 1:8; 155 with 8181 only Genesis 25:25 and Zechariah
+13:4; 8269 with 2572 in thirteen verses; 784, 3381, and 8064 together only 2 Kings 1:10, 12, 14 and 2 Chronicles 7:1;
+*ʾš ʾlhym* only 2 Kings 1:12 and Job 1:16; 3365, 5315, and 5869 together only 1 Samuel 26:21; 2 Kings 1:13, 14; Isaiah
+43:4; Psalm 72:14; 7639 (*śəḇāḵâ*) in twelve verses; 5944 (*ʿălîyâ*) in twenty; 6586 with 4124 only 2 Kings 1:1; 3:5, 7;
+*lʾ hyh lw bn* only 2 Kings 1:17; 4296 with 3381 and 5927 only 2 Kings 1:4, 6, 16; *mwt tmwt* in thirteen verses;
+*mšpṭ hʾyš* only 2 Kings 1:7; *ldrš bdbrw* only 2 Kings 1:16; *malʾaḵ YHWH* in Kings only 1 Kings 19:7; 2 Kings 1:3, 15;
+19:35; in 2 Kings 1, *yārad* twelve times, *ʿālâ* eight, *malʾāḵ* six; the short form *ʾlyh* of the prophet at 2 Kings
+1:3, 4, 8, 12 and Malachi 3:23. WEB from the stored books; Job 1:16; Ecclesiastes 10:1; Isaiah 7:18; 43:4; Psalm 72:14;
+Zechariah 13:4; Malachi 4:5; 1 Chronicles 10:13–14; 2 Chronicles 7:1; 16:12; 21:12; Matthew 3:4; 10:25; 11:14; 12:24;
+17:12–13; Mark 1:6; 3:22; Luke 1:17; 9:51–56; 11:15; Revelation 13:13; 20:9 checked at bible-api.com
+(`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

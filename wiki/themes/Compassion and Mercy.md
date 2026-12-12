@@ -578,6 +578,17 @@ pericope calls the mercy a failure to destroy *the man whom I had devoted to des
 here is a king's to give, and the chapter does not say whether this one was right. See [[Ahab's Wars with Ben Hadad]].
 Source: stored WEB 1 Kings 20:31–34, 42. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *Let my life … be precious in your sight* — 2 Kings 1:13–15
+
+The third captain of fifty, having seen two fifties burned, does not repeat the king's order: he *fell on his knees
+before Elijah, and begged him* — *wayyiṯḥannēn*, he sought grace — *please let my life, and the life of these fifty of
+your servants, be precious in your sight* (1:13–14). The plea is Saul's word to David on the hill of Hachilah, *my life
+was precious in your eyes today* (1 Samuel 26:21), and Isaiah gives it to Yahweh, *you have been precious and honored
+in my sight* (Isaiah 43:4, WEB checked). He is spared, and Yahweh's angel sends Elijah down with him (1:15). See
+[[Ahaziah Inquires of Baal Zebub]] and
+[[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]]. Source: stored WEB 1 Samuel
+26:21; 2 Kings 1:13–15.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -740,6 +751,8 @@ Source: stored WEB 1 Kings 20:31–34, 42. Hebrew WLC (OpenScriptures morphhb), 
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:50; *give them compassion before those who carried them captive*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:4; *Nevertheless for David's sake, Yahweh his God gave him a lamp in Jerusalem*.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:31–32; *the kings of the house of Israel are merciful kings*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:13–15; *let my life … be precious in your sight*; the third captain
+  spared.
 
 ## Related themes
 

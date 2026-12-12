@@ -399,6 +399,18 @@ Yahweh (19:4), and the angel answers with bread. The wilderness of Beersheba is 
 Hagar (Genesis 21:17). See [[Elijah at Horeb]]. Source: stored WEB Genesis 21:17; 2 Samuel 24:16; 1 Kings 19:4–7.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Arise, go up to meet the messengers* — 2 Kings 1:3, 15
+
+He speaks to Elijah twice more, and in 2 Kings 1 he is the only one who sends the prophet anywhere. Ahaziah has sent
+*messengers*, *malʾāḵîm*, to Baal Zebub; *Yahweh's angel*, *malʾaḵ YHWH*, sends Elijah to meet them, *Arise, go up to
+meet the messengers of the king of Samaria* (1:3) — the word *malʾāḵ* is used six times in the chapter, for the king's
+envoys and for Yahweh's. The *Arise* is his word to Elijah under the broom bush, *Arise and eat* (1 Kings 19:5, 7).
+Later, when the third captain of fifty kneels, he tells Elijah *Go down with him. Don't be afraid of him* (1:15): the
+king's three sendings fail to bring the prophet down, and the angel's one word does. In Kings *malʾaḵ YHWH* is named only
+at 1 Kings 19:7, here (2 Kings 1:3, 15), and at the Assyrian camp (2 Kings 19:35, not yet ingested). See
+[[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings 19:5–7; 2 Kings 1:2–3, 15; 19:35. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Exodus 33 — the promised angel grouped here without identifying him (33:2). [[Show Me Your Glory]]
@@ -440,6 +452,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
   3:1–5
 
 - Exodus 32 — The angel is promised before the people, with judgment still pending (32:34). [[The Golden Calf]]
+- Sends Elijah to meet Ahaziah's messengers; tells him to go down with the third captain, *Don't be afraid of him* — 2
+  Kings 1:3, 15, [[Ahaziah Inquires of Baal Zebub]]
 
 ## Appears in
 
@@ -513,6 +527,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–17; *the angel who destroyed the people*; *It is enough. Now withdraw your hand*; *Yahweh's angel was
   by the threshing floor of Araunah*.
 - [[Elijah at Horeb]] — 1 Kings 19:5–7; *an angel touched him*; *Yahweh's angel came again the second time*; *Arise and eat*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:3, 15; *Arise, go up to meet the messengers*; *Go down with him. Don't
+  be afraid of him*.
 
 ## Related people
 
@@ -525,7 +541,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 - [[Ephraim]] and [[Manasseh]] — the only people in Scripture a blessing is asked of him for
 - [[Moses]] — to whom he appears in the bush
 - [[David]] — who sees him strike the people and asks that the hand fall on himself (2 Samuel 24:17)
-- [[Elijah the Tishbite]] — fed twice under the broom bush (1 Kings 19:5–7)
+- [[Elijah the Tishbite]] — fed twice under the broom bush (1 Kings 19:5–7); sent to Ahaziah's messengers, and down to
+  the king (2 Kings 1:3, 15)
 
 ## Themes associated
 

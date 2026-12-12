@@ -11,8 +11,8 @@ tags: [connection]
   feet, and your staff in your hand; and you shall eat it in haste* (stored WEB)
 - [[The Drought Ends]] — **1 Kings 18:46** — *Yahweh's hand was on Elijah; and he tucked his cloak into his belt and
   ran before Ahab* (stored WEB)
-- **2 Kings 1:8** — *He was a hairy man, and wearing a leather belt around his waist.* … *It's Elijah the Tishbite*
-  (WEB checked; not yet ingested)
+- [[Ahaziah Inquires of Baal Zebub]] — **2 Kings 1:8** — *He was a hairy man, and wearing a leather belt around his
+  waist.* … *It's Elijah the Tishbite* (stored WEB)
 - **2 Kings 4:29; 9:1** — Elisha to Gehazi, *Tuck your cloak into your belt, take my staff in your hand, and go your
   way*; to one of the sons of the prophets, *Put your belt on your waist, take this vial of oil in your hand, and go*
   (WEB checked; not yet ingested)
@@ -66,3 +66,12 @@ their bodies*, *wayyaḥgərû śaqqîm bəmoṯnêhem*, *girded sackcloth on th
 waist girded for war at the start of the chapter is girded in sackcloth at its end. See [[Ahab's Wars with Ben Hadad]]
 and [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]. Source: stored WEB 1 Kings 20:11, 32.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
+### The belt as a sign — 2 Kings 1:8, now ingested
+
+In [[Ahaziah Inquires of Baal Zebub]] the belt is not an image of readiness but a mark of identity: the king has not seen
+the man who turned his messengers back, and knows him from *a hairy man, and wearing a leather belt around his waist*
+(2 Kings 1:8). The pairing *ʾēzôr ʿôr*, *leather belt*, is in the WLC only there, and the Gospels give the same belt to
+John the Baptist (Matthew 3:4; Mark 1:6, WEB checked). That line is followed on
+[[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]]. Source: stored WEB 2 Kings 1:7–8.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

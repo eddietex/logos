@@ -1,0 +1,148 @@
+---
+type: book
+testament: Old
+genre: Historical narrative — from Ahaziah of Israel and Elijah's departure, through the fall of Samaria, to the fall of Jerusalem and Jehoiachin in Babylon
+author: Anonymous; the book names no author. In the Hebrew Bible 1 and 2 Kings are one book. It cites its sources by name — *the book of the chronicles of the kings of Israel* (1:18) and *of the kings of Judah* (8:23)
+canonical_order: 12
+tags: [book]
+status: in-progress
+---
+# 2 Kings
+
+## Overview
+
+2 Kings carries on from [[1 Kings]] without a break: 1 Kings ended on the opening frame of Ahaziah's reign over Israel
+(1 Kings 22:51–53), and 2 Kings opens inside that reign, with *Moab rebelled against Israel after the death of Ahab*
+(1:1), and closes the frame seventeen verses later (1:17–18). In the Hebrew Bible 1 and 2 Kings are one book; the
+division is reported here, not argued. As the pericope list below draws it, the book runs in five movements: Elijah's
+last word and his taking up, and the stories of Elisha (1–8); Jehu's revolt against the house of Ahab, and Athaliah's
+against the house of David (9–12); the kings of both kingdoms to the fall of Samaria and the reasons given for it
+(13–17); Hezekiah, Assyria, and Isaiah (18–20); and Judah from Manasseh to the burning of the temple, Gedaliah, and
+Jehoiachin released in Babylon (21–25). It keeps 1 Kings' frame for every reign — accession dated by the other kingdom,
+verdict, source, death, and heir — and its two measures, David for Judah and Jeroboam for Israel.
+
+[[Ahaziah Inquires of Baal Zebub]] (1:1–18) is the one story Kings tells of [[Ahaziah (son of Ahab)]], and the last it
+tells of [[Elijah the Tishbite]] before the whirlwind. The king *fell down through the lattice in his upper room that was
+in Samaria, and was sick*, and sent messengers *to inquire of Baal Zebub, the god of Ekron, whether I will recover of
+this sickness* (1:2). [[The Angel of Yahweh]] sends Elijah to meet them with a question, *Is it because there is no God
+in Israel?*, and a sentence, *You will not come down from the bed where you have gone up, but you will surely die*
+(1:3–4) — said three times in the chapter (1:4, 6, 16), the third to the king's face. The king knows the prophet from his
+description, *a hairy man … a leather belt around his waist* (1:8), and sends three captains of fifty to bring him down;
+fire comes down from the sky on the first two and their fifties (1:10, 12), and the third kneels, *let my life … be
+precious in your sight* (1:13), and is spared. Elijah goes down only at the angel's word (1:15). *So he died according to
+Yahweh's word which Elijah had spoken*, and [[Jehoram (son of Ahab)]] reigns *because he had no son* (1:17); the
+synchronism of 1:17 against 3:1 and 8:16 is flagged on the passage page. See
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]],
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]],
+[[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]],
+[[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]], and
+[[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]].
+
+## Structure
+
+1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
+   Jehoram and the campaign against Moab; the widow's oil, the Shunammite and her son, the pot, the loaves; Naaman and
+   Gehazi; the axe head, the blinded Arameans, the siege of Samaria and its lifting; the Shunammite's land; Hazael; the
+   kings of Judah married into Ahab's house.
+2. **Jehu and Athaliah** (9–12) — Jehu anointed; Joram, Ahaziah, and Jezebel killed; Ahab's house and Baal's worshipers
+   destroyed; Athaliah overthrown and Joash crowned; the temple repaired.
+3. **To the fall of Samaria** (13–17) — the house of Jehu; Elisha's death; Amaziah and Jeroboam son of Joash; Azariah;
+   the last kings of Israel; Jotham and Ahaz; Hoshea and the exile of Israel; the reasons given, and the resettlement.
+4. **Hezekiah** (18–20) — the reform; Sennacherib, the Rabshakeh, and Isaiah; the prayer and the deliverance; the illness
+   and the sign; the envoys from Babylon.
+5. **Judah to the exile** (21–25) — Manasseh and Amon; Josiah, the book of the law, the reform, and the Passover;
+   Jehoahaz, Jehoiakim, and Jehoiachin; Zedekiah, the siege, the burning of the temple; Gedaliah; Jehoiachin released.
+
+The plan uses WEB numbering. The WLC numbers WEB 11:21 as 12:1 and WEB 12:1–21 as 12:2–22; elsewhere in the book the two
+are expected to agree, and each passage page records any difference it meets.
+
+## Pericopes
+
+Ingestion queue. `- [x]` = ingested (links to its passage page), `- [ ]` = not yet. The first
+unchecked box is what `/ingest` picks up next. Unchecked boxes are provisional — edit, split,
+merge, or reorder them freely.
+
+- [x] [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1–18
+- [ ] Elijah Taken Up to Heaven — 2 Kings 2:1–14
+- [ ] Elisha Heals the Waters of Jericho — 2 Kings 2:15–22
+- [ ] Elisha Mocked at Bethel — 2 Kings 2:23–25
+- [ ] Jehoram King of Israel — 2 Kings 3:1–3
+- [ ] The Campaign Against Moab — 2 Kings 3:4–27
+- [ ] The Widow's Oil — 2 Kings 4:1–7
+- [ ] The Shunammite's Son — 2 Kings 4:8–37
+- [ ] Death in the Pot — 2 Kings 4:38–41
+- [ ] A Hundred Men Fed — 2 Kings 4:42–44
+- [ ] Naaman Healed — 2 Kings 5:1–19
+- [ ] Gehazi's Greed — 2 Kings 5:20–27
+- [ ] The Floating Axe Head — 2 Kings 6:1–7
+- [ ] The Blinded Arameans — 2 Kings 6:8–23
+- [ ] Famine in Besieged Samaria — 2 Kings 6:24–7:2
+- [ ] The Lepers and the Lifting of the Siege — 2 Kings 7:3–20
+- [ ] The Shunammite's Land Restored — 2 Kings 8:1–6
+- [ ] Hazael Kills Ben Hadad — 2 Kings 8:7–15
+- [ ] Jehoram King of Judah — 2 Kings 8:16–24
+- [ ] Ahaziah King of Judah — 2 Kings 8:25–29
+- [ ] Jehu Anointed King — 2 Kings 9:1–13
+- [ ] Jehu Kills Joram and Ahaziah — 2 Kings 9:14–29
+- [ ] The Death of Jezebel — 2 Kings 9:30–37
+- [ ] The Slaughter of Ahab's House — 2 Kings 10:1–17
+- [ ] Jehu Destroys the Worship of Baal — 2 Kings 10:18–36
+- [ ] Athaliah Overthrown and Joash Crowned — 2 Kings 11:1–21
+- [ ] Joash Repairs the Temple — 2 Kings 12:1–16
+- [ ] The End of Joash's Reign — 2 Kings 12:17–21
+- [ ] Jehoahaz and Jehoash of Israel — 2 Kings 13:1–13
+- [ ] The Death of Elisha — 2 Kings 13:14–25
+- [ ] Amaziah King of Judah — 2 Kings 14:1–22
+- [ ] Jeroboam the Son of Joash — 2 Kings 14:23–29
+- [ ] Azariah King of Judah — 2 Kings 15:1–7
+- [ ] Zechariah and Shallum — 2 Kings 15:8–16
+- [ ] Menahem, Pekahiah, and Pekah — 2 Kings 15:17–31
+- [ ] Jotham King of Judah — 2 Kings 15:32–38
+- [ ] Ahaz King of Judah — 2 Kings 16:1–20
+- [ ] The Fall of Samaria — 2 Kings 17:1–6
+- [ ] Why Israel Was Exiled — 2 Kings 17:7–23
+- [ ] The Resettlement of Samaria — 2 Kings 17:24–41
+- [ ] Hezekiah King of Judah — 2 Kings 18:1–12
+- [ ] Sennacherib Threatens Jerusalem — 2 Kings 18:13–37
+- [ ] Hezekiah Sends to Isaiah — 2 Kings 19:1–7
+- [ ] Hezekiah's Prayer — 2 Kings 19:8–19
+- [ ] Isaiah's Answer and the Fall of Sennacherib — 2 Kings 19:20–37
+- [ ] Hezekiah's Illness — 2 Kings 20:1–11
+- [ ] Envoys from Babylon — 2 Kings 20:12–21
+- [ ] Manasseh King of Judah — 2 Kings 21:1–18
+- [ ] Amon King of Judah — 2 Kings 21:19–26
+- [ ] The Book of the Law Found — 2 Kings 22:1–20
+- [ ] Josiah's Reform — 2 Kings 23:1–20
+- [ ] Josiah's Passover and Death — 2 Kings 23:21–30
+- [ ] Jehoahaz and Jehoiakim — 2 Kings 23:31–24:7
+- [ ] Jehoiachin Taken to Babylon — 2 Kings 24:8–17
+- [ ] Jerusalem Besieged and Zedekiah Captured — 2 Kings 24:18–25:7
+- [ ] The Temple Burned — 2 Kings 25:8–21
+- [ ] Gedaliah Governor of Judah — 2 Kings 25:22–26
+- [ ] Jehoiachin Released from Prison — 2 Kings 25:27–30
+
+## Key themes
+- [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
+  6, 16)
+- [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4)
+- [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
+  spoken* (1:4, 6, 16–17)
+- [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12)
+- [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15)
+- [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
+  son* (1:9, 11, 17–18)
+
+## Key people
+- [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
+- [[Elijah the Tishbite]] — *a hairy man … a leather belt*; calls down fire; gives the sentence to the king's face
+  (1:3–16)
+- [[The Angel of Yahweh]] — sends Elijah to the messengers, and down with the third captain (1:3, 15)
+- [[Baal Zebub]] — *the god of Ekron* (1:2)
+- [[Captains of Fifty (of Ahaziah's time)]] — two consumed by fire; the third kneels and is spared (1:9–15)
+- [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17)
+- [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
+
+## Key places
+- [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
+- [[Samaria]] — the upper room; *the king of Samaria* (1:2–3)
+- [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)

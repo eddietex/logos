@@ -111,6 +111,15 @@ to reign there after his grandfather Omri and his father Ahab. The one story tol
 room that was in Samaria*, from which he fell (2 Kings 1:2, WEB checked). See [[Ahaziah King of Israel]]. Source: stored
 WEB 1 Kings 16:23–29; 22:51. WEB 2 Kings 1:2 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *His upper room that was in Samaria* — 2 Kings 1:2–17
+
+Ahaziah's one story begins in his palace: he *fell down through the lattice in his upper room that was in Samaria, and
+was sick* (2 Kings 1:2). Yahweh's angel calls him *the king of Samaria* (1:3), the title Kings gave Ahab when Naboth's
+vineyard was *next to the palace of Ahab king of Samaria* (1 Kings 21:1). The messengers go out from Samaria toward
+Ekron and come back without arriving; the captains of fifty go out to the hill where Elijah sits; Elijah comes down to
+the king in Samaria and gives the sentence to his face, and the king dies there in his bed (1:16–17). No burial is
+recorded. See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings 21:1; 2 Kings 1:2–17.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -130,6 +139,7 @@ WEB 1 Kings 16:23–29; 22:51. WEB 2 Kings 1:2 checked at bible-api.com (`transl
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:10, 26; *at the entrance of the gate of Samaria*; *Amon the governor of the city*.
 - [[The Death of Ahab]] — 1 Kings 22:37–39; Ahab brought and buried; the pool; the ivory house.
 - [[Ahaziah King of Israel]] — 1 Kings 22:51; *began to reign over Israel in Samaria*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–3; *his upper room that was in Samaria*; *the king of Samaria*.
 
 ## Related places
 
@@ -160,4 +170,5 @@ WEB 1 Kings 16:23–29; 22:51. WEB 2 Kings 1:2 checked at bible-api.com (`transl
 - Ahab brought dead and buried; his chariot washed at the pool, and the dogs lick his blood — 1 Kings 22:37–38,
   [[The Death of Ahab]]
 - Ahaziah son of Ahab begins to reign there, two years — 1 Kings 22:51, [[Ahaziah King of Israel]]
-
+- Ahaziah falls through the lattice of his upper room; Elijah comes down to him with the sentence; he dies — 2 Kings
+  1:2–17, [[Ahaziah Inquires of Baal Zebub]]

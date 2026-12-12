@@ -70,3 +70,13 @@ its sheath* (1 Chronicles 21:27), and Solomon's by *the dedication of the altar 
   files, 2026-12-11: *ʾēš* + *ʾāḵal* + *ʿōlâ* in a verse only Leviticus 6:3; 9:24; 1 Kings 18:38; 2 Chronicles 7:1;
   *ʿānâ* + *ʾēš* in 1 Kings 18:24; 1 Chronicles 21:26 (and 2 Kings 1:10, 12, where *answered* is Elijah's reply and
   *fire* a separate clause); fire as subject of *nāp̄al* only 1 Kings 18:38 and Job 1:16.
+
+### The same fire against men — 2 Kings 1:10–14
+
+Elijah's fire falls again in [[Ahaziah Inquires of Baal Zebub]], not on an altar but on two captains of fifty and their
+men: *let fire come down from the sky, and consume you and your fifty!* (2 Kings 1:10, 12). *Fire*, *came down*, and *the
+sky* share a verse in the WLC only there (1:10, 12, 14) and at 2 Chronicles 7:1, the acceptance of Solomon's temple —
+the vocabulary of this page's fire of acceptance, turned to judgment. That side of the fire is followed on
+[[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]]. Source: stored WEB
+1 Kings 18:38; 2 Kings 1:10–14. WEB 2 Chronicles 7:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

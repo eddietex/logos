@@ -12,8 +12,8 @@ tags: [connection]
   bring to the man of God*
 - [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:1–18** — Jeroboam's son sick; his wife sent with bread, cakes, and
   honey to *inquire* of Ahijah *what will become of the child*
-- **2 Kings 1:2–17** *(not yet ingested; WEB checked)* — Ahaziah, *sick*, sends *to inquire of Baal Zebub, the god of
-  Ekron, whether I will recover of this sickness*; Elijah meets the messengers
+- [[Ahaziah Inquires of Baal Zebub]] — **2 Kings 1:2–17** — Ahaziah, *sick*, sends *to inquire of Baal Zebub, the god
+  of Ekron, whether I will recover of this sickness*; Elijah meets the messengers
 - **2 Kings 8:7–15** *(not yet ingested; WEB checked)* — Ben Hadad, *sick*, sends Hazael with *a present … forty
   camels'
   burden* to *inquire of Yahweh by* Elisha, *Will I recover from this sickness?*
@@ -66,3 +66,16 @@ accuses the prophet (17:18). The prophet does not give an oracle; he prays (17:2
 in this set that is not death: *Behold, your son lives* (17:23). Jeroboam's wife came home and the child died at the
 threshold (14:17); this mother's son is carried down from the upper room alive. See [[The Widow of Zarephath]] and
 [[Widow of Zarephath's Son]]. Source: stored WEB 1 Kings 14:1–17; 17:17–24.
+
+### The king who sent to another god — 2 Kings 1:2–17, now ingested
+
+Ahaziah's is the scene in the set where the inquiry never reaches its address. The messengers are met on the road by
+Elijah, sent by Yahweh's angel, and the answer comes from the God not asked: *Is it because there is no God in Israel,
+that you go to inquire of Baal Zebub, the god of Ekron?* (2 Kings 1:3). The sickness is the occasion, as in the other
+two; the oracle is about the god, not the injury. Like Jeroboam, Ahaziah does not go himself; unlike Jeroboam's wife and
+Hazael, his messengers carry no gift, and the narrator gives them no names. When Elijah comes down to the king, the
+question is restated with *to inquire of his word* (*lidrōš bidḇārô*, 1:16) — the phrase of Jehoshaphat's request to
+Ahab, *Please inquire first for Yahweh's word* (1 Kings 22:5). And as in the other two, the answer is death, carried out
+*according to Yahweh's word which Elijah had spoken* (1:17). See [[Ahaziah Inquires of Baal Zebub]] and
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]. Source: stored WEB 1 Kings 14:1–6; 22:5;
+2 Kings 1:2–17; 8:8–9. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

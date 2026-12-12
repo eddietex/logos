@@ -880,6 +880,18 @@ God in Israel?* (2 Kings 1:2–3, WEB checked). See [[Ahaziah King of Israel]] a
 [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source: stored WEB Deuteronomy 17:3;
 1 Kings 16:31; 22:53. WEB 2 Kings 1:2–3 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *Is it because there is no God in Israel?* — 2 Kings 1:2–16
+
+The king whose verdict was *He served Baal and worshiped him* (1 Kings 22:53) is shown at it once: fallen and sick, he
+sends *to inquire of Baal Zebub, the god of Ekron, whether I will recover* (2 Kings 1:2). The rebuke is a question,
+asked three times, *Is it because there is no God in Israel …?* (1:3, 6, 16) — the form *hamibbəlî ʾên …*, used
+otherwise in the WLC only in Israel's taunt at the sea (Exodus 14:11). Idolatry here is not an image or an altar but an
+inquiry: going to another god for a word about one's life. Chronicles makes the same charge against Saul, who *asked
+counsel of one who had a familiar spirit, to inquire, and didn't inquire of Yahweh* (1 Chronicles 10:13–14, WEB
+checked). See [[Ahaziah Inquires of Baal Zebub]], [[Baal Zebub]], and
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]. Source: stored WEB Exodus 14:11; 1 Kings
+22:53; 2 Kings 1:2–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1061,6 +1073,8 @@ God in Israel?* (2 Kings 1:2–3, WEB checked). See [[Ahaziah King of Israel]] a
   burned incense on the high places*.
 - [[Ahaziah King of Israel]] — 1 Kings 22:53; *He served Baal and worshiped him … in all the ways that his father had
   done so*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–16; *Go, inquire of Baal Zebub, the god of Ekron*; *Is it because
+  there is no God in Israel?*
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

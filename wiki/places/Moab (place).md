@@ -369,6 +369,17 @@ abomination of Moab, on the mountain that is before Jerusalem* (11:7), which sto
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB Deuteronomy 23:3; Ruth
 4:17–22; 1 Kings 11:1, 7. WEB 2 Kings 23:13; Nehemiah 13:23–26 checked at bible-api.com, 2026-12-11.
 
+### *Moab rebelled against Israel after the death of Ahab* — 2 Kings 1:1
+
+2 Kings opens with Moab: *Moab rebelled against Israel after the death of Ahab* (2 Kings 1:1) — *wayyip̄šaʿ môʾāḇ
+bəyiśrāʾēl*, the verb used when *Israel rebelled against David's house* (1 Kings 12:19). David had made the Moabites
+*servants to David* who *brought tribute* (2 Samuel 8:2); the verse records the end of a subjection that 3:4 shows paid, by
+then, to the king of Israel, and nothing follows from it in chapter 1. It is taken up at 3:4–7 (not yet ingested), where *Mesha king of Moab*
+paid the king of Israel the wool of a hundred thousand lambs and a hundred thousand rams and *when Ahab was dead, the
+king of Moab rebelled against the king of Israel*. In the WLC *pāšaʿ* with Moab is only at 1:1; 3:5, 7. See
+[[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 2 Samuel 8:2; 1 Kings 12:19; 2 Kings 1:1; 3:4–7. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 7; Moabite wives; *Chemosh the abomination of Moab*.
 - [[David's Mighty Men]] — 2 Samuel 23:20; *the two sons of Ariel of Moab* (WEB; no *sons* in the Hebrew).
@@ -446,6 +457,7 @@ abomination of Moab, on the mountain that is before Jerusalem* (11:7), which sto
 - [[Boaz Redeems at the Gate]] — Ruth 4:3, 5, 10; *Naomi, who has come back out of the country of Moab*; *Ruth the Moabitess*.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:9; *the king of Moab*, among the oppressors.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Chemosh the god of Moab*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1; *Moab rebelled against Israel after the death of Ahab*.
 
 ## Related places
 
@@ -477,3 +489,4 @@ abomination of Moab, on the mountain that is before Jerusalem* (11:7), which sto
 - [[Naomi Returns to Bethlehem]] — the country Naomi and *Ruth the Moabitess* have left behind (Ruth 1:22).
 - Moabite women among Solomon's wives; a high place for Chemosh *on the mountain that is before Jerusalem* — 1 Kings
   11:1, 7, [[Solomon's Wives Turn His Heart]]
+- Rebels against Israel after Ahab's death — 2 Kings 1:1, [[Ahaziah Inquires of Baal Zebub]]

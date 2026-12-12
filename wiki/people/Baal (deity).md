@@ -104,10 +104,20 @@ calves*, Hosea 13:2, WEB checked). Paul quotes it, *who have not bowed the knee 
 The last verse of 1 Kings gives Ahab's son his father's words: *He served Baal and worshiped him, and provoked Yahweh,
 the God of Israel, to anger, in all the ways that his father had done so* (22:53). With Baal the object of both verbs
 the pair stands in the WLC only here (WLC 22:54) and at 16:31. The one story told of Ahaziah, in 2 Kings, has him send
-in sickness to *Baal Zebub, the god of Ekron* (2 Kings 1:2, WEB checked; not yet ingested). See
+in sickness to *Baal Zebub, the god of Ekron* (2 Kings 1:2); see the next section. See
 [[Ahaziah King of Israel]] and [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source:
 stored WEB 1 Kings 16:31; 22:53. WEB 2 Kings 1:2 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
+
+### *Baal Zebub, the god of Ekron* — 2 Kings 1:2–16
+
+The king who *served Baal* sends, when he falls sick, not to Baal of Samaria but to a Baal of the Philistines: *Go,
+inquire of Baal Zebub, the god of Ekron, whether I will recover of this sickness* (2 Kings 1:2). The text does not say
+whether Baal Zebub is a form of the Baal of 1 Kings 16:31 or a separate god; it calls him only *the god of Ekron*, and
+he has his own page, [[Baal Zebub]]. Elijah's question, *Is it because there is no God in Israel?* (1:3, 6, 16), is the
+Carmel question again — *If Yahweh is God, follow him; but if Baal, then follow him* (1 Kings 18:21) — now put to the
+king alone, and answered by fire from the sky (1:10, 12). See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB
+1 Kings 16:31; 18:21; 22:53; 2 Kings 1:2–16.
 
 ## Timeline / key events
 
@@ -124,6 +134,7 @@ stored WEB 1 Kings 16:31; 22:53. WEB 2 Kings 1:2 checked at bible-api.com (`tran
 - Seven thousand in Israel have not bowed to him or kissed him — 1 Kings 19:18, [[Elijah at Horeb]]
 - Served and worshiped by Ahaziah son of Ahab, *in all the ways that his father had done* — 1 Kings 22:53,
   [[Ahaziah King of Israel]]
+- Ahaziah sends in sickness to *Baal Zebub, the god of Ekron* — 2 Kings 1:2, [[Ahaziah Inquires of Baal Zebub]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -142,6 +153,8 @@ stored WEB 1 Kings 16:31; 22:53. WEB 2 Kings 1:2 checked at bible-api.com (`tran
 - [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
 - [[Elijah at Horeb]] — 1 Kings 19:18; *all the knees of which have not bowed to Baal, and every mouth which has not kissed him*.
 - [[Ahaziah King of Israel]] — 1 Kings 22:53; *He served Baal and worshiped him*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–16; *Baal Zebub, the god of Ekron*; *Is it because there is no God in
+  Israel?*
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).
@@ -156,6 +169,7 @@ stored WEB 1 Kings 16:31; 22:53. WEB 2 Kings 1:2 checked at bible-api.com (`tran
 - [[Ethbaal]] — whose name contains his (1 Kings 16:31).
 - [[Prophets of Baal (of Elijah's time)]] — his four hundred fifty prophets, summoned to Carmel (1 Kings 18:19).
 - [[Ahaziah (son of Ahab)]] — who served and worshiped him as his father had (1 Kings 22:53).
+- [[Baal Zebub]] — *the god of Ekron*, to whom Ahaziah sends (2 Kings 1:2); the relation to Baal is not stated
 
 ## Themes associated
 - [[Idolatry]]

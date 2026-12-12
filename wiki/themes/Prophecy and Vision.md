@@ -609,6 +609,16 @@ Deuteronomy 18:22. Flagged on the passage page: the place of the dogs differs fr
 evil to Ahab's son. See [[The Death of Ahab]] and [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source:
 stored WEB Deuteronomy 18:22; 1 Kings 21:19, 29; 22:12–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *According to Yahweh's word which Elijah had spoken* — 2 Kings 1:3–17
+
+The word is given three times in the chapter in the same form — *you will not come down from the bed where you have gone
+up, but you will surely die* (1:4, 6, 16) — first by Elijah to the messengers, then by the messengers to the king, then
+by Elijah to the king's face. The prophet is known by his dress, *a hairy man … a leather belt* (1:8), and his title is
+tested: *If I am a man of God, then let fire come down from the sky* (1:10, 12). The word is fulfilled exactly, and the
+formula names the prophet: *So he died according to Yahweh's word which Elijah had spoken* (1:17). See
+[[Ahaziah Inquires of Baal Zebub]] and
+[[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]]. Source: stored WEB 2 Kings 1:3–17.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -904,6 +914,8 @@ stored WEB Deuteronomy 18:22; 1 Kings 21:19, 29; 22:12–38. Hebrew WLC (OpenScr
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:6–28; four hundred prophets and Micaiah; the flock and the council; *If you return at all in peace*.
 - [[The Death of Ahab]] — 1 Kings 22:29–38; Micaiah's two visions and his test carried out; the dogs *according to
   Yahweh's word*.
+- [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:3–17; the sentence said three times; *If I am a man of God*;
+  *according to Yahweh's word which Elijah had spoken*.
 
 ## Related themes
 

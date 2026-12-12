@@ -56,3 +56,11 @@ Sources: stored WEB Genesis 41:1; 2 Samuel 2:10; 13:23; 14:28; 1 Kings 15:25–3
 Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-12: *šnṯym* in twelve verses (Genesis 11:10;
 41:1; 45:6; 2 Samuel 13:23; 14:28; 1 Kings 15:25; 16:8; 22:52; 2 Kings 15:23; Jeremiah 28:3, 11; Amos 1:1), as a reign's
 length only at 1 Kings 15:25; 16:8; 22:52; 2 Kings 15:23.
+
+### Ahaziah's end — 2 Kings 1:17–18, now ingested
+
+The second of the four reigns is closed in [[Ahaziah Inquires of Baal Zebub]]: *So he died according to Yahweh's word
+which Elijah had spoken. Jehoram began to reign in his place … because he had no son* (2 Kings 1:17). He is the one of
+the four who is not killed by the man who succeeds him, and his successor is his brother, [[Jehoram (son of Ahab)]].
+The closing formula refers *the rest of the acts of Ahaziah* to the chronicles of the kings of Israel and gives no
+burial (1:18). Source: stored WEB 2 Kings 1:17–18.

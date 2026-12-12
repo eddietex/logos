@@ -41,7 +41,8 @@ It describes the king in the words the law uses for the person it condemns; the 
 the father's verbs and adds two clauses of measure: *and provoked Yahweh, the God of Israel, to anger*, Ahab's phrase of
 16:33, and *in all the ways that his father had done so* (*kəḵōl ʾăšer-ʿāśâ ʾāḇîw*). Before it, the son is said to have
 walked *in the way of his father, and in the way of his mother* (22:52). The one scene 2 Kings gives Ahaziah shows a
-different Baal: in sickness he sends *to inquire of Baal Zebub, the god of Ekron* (2 Kings 1:2, WEB checked). Ahab's
+different Baal: in sickness he sends *to inquire of Baal Zebub, the god of Ekron* (2 Kings 1:2), now ingested as
+[[Ahaziah Inquires of Baal Zebub]]. Ahab's
 other son *put away the pillar of Baal that his father had made* (2 Kings 3:2), and Jehu says *Ahab served Baal a
 little; but Jehu will serve him much*, as a ruse (2 Kings 10:18, WEB checked; not yet ingested) — the verb *ʿāḇaḏ* with
 Baal once more, in the mouth of the man who will destroy his house. See
@@ -59,3 +60,12 @@ checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew from the Westmi
 morphhb), all 39 files, 2026-12-11: *wayyēleḵ … wayyaʿăḇōḏ … wayyištaḥû* in sequence at Deuteronomy 17:3; 29:25;
 1 Kings 16:31; 22:54; 2 Kings 21:21; Jeremiah 16:11; lemmas 5647, 7812, 1168 in one verse at 1 Kings 16:31; 22:54;
 2 Kings 17:16; 21:3; 2 Chronicles 33:3.
+
+### The service shown — 2 Kings 1:2–16
+
+The son's verdict says he *served Baal and worshiped him* (1 Kings 22:53); his story shows neither verb. What it shows is
+an inquiry: *Go, inquire of Baal Zebub, the god of Ekron* (2 Kings 1:2). The god inquired of is not the Baal of Samaria
+named in the verdict, and the text does not say how the two are related (see [[Baal Zebub]]). Elijah's answer, *Is it
+because there is no God in Israel?* (1:3, 6, 16), puts the capital case of Deuteronomy 17:3 as a question rather than a
+sentence of stoning; the sentence that follows is Yahweh's own, *you will surely die* (1:4). Source: stored WEB
+Deuteronomy 17:3–5; 1 Kings 22:53; 2 Kings 1:2–16.
