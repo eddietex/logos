@@ -9,8 +9,9 @@ King of Syria who besieges Samaria and fights Ahab twice (1 Kings 20). Kings giv
 not identify him with [[Ben Hadad (son of Tabrimmon)]], who took Asa's present in Baasha's days (15:18–20): the text
 does not say whether he is that king, his son, or another king of the name. He is therefore qualified by the king he
 appears with, as the schema does for figures known only by a title. Whether the Ben Hadad who besieges Samaria in
-Elisha's days (2 Kings 6:24) and lies sick in Damascus when Hazael comes (8:7–15) is this man is left for those
-passages. The king of Syria who sends Naaman to be healed (2 Kings 5:5) is not named, and has his own page,
+Elisha's days (2 Kings 6:24) and lies sick in Damascus when Hazael comes (8:7–15) is this man the text does not say; he
+has his own page, [[Ben Hadad (of Elisha's time)]], as a filing decision, and the shared wording of the two sieges is
+set out on [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]. The king of Syria who sends Naaman to be healed (2 Kings 5:5) is not named, and has his own page,
 [[King of Syria (of Naaman's time)]]. *Ben-Hădaḏ* is *son of Hadad*, the storm god's name (reported).
 
 ## Overview
@@ -103,6 +104,7 @@ alone. The captains find Jehoshaphat instead and turn back; the king of Israel i
 - [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–3; *the king of Syria*, who holds Ramoth Gilead.
 - [[The Death of Ahab]] — 1 Kings 22:31; *Don't fight with small nor great, except only with the king of Israel*.
+- [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]
 
 ## Related people
 
@@ -114,6 +116,8 @@ alone. The captains find Jehoshaphat instead and turn back; the king of Israel i
 - [[The Prophet (at the siege of Samaria)]] and [[Man of God (at Aphek)]] — who announce his defeats (20:13, 28)
 - [[The Wounded Prophet (at the wayside)]] — who names him Yahweh's *ḥērem* (20:42)
 - [[Agag]] — the other enemy king spared against a ban (1 Samuel 15:9)
+- [[Ben Hadad (of Elisha's time)]] — who besieges Samaria with the same verbs (2 Kings 6:24); not identified with him by
+  the text
 
 ## Themes associated
 

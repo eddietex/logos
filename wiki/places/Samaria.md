@@ -155,6 +155,23 @@ coming out of this city taken alive, *for peace* or *for war*, and they killed h
 Syrians brought into it alive are given *a great feast* and sent home (6:22–23). The next verse begins the siege of the city by Ben Hadad (6:24). See
 [[The Blinded Arameans]]. Source: stored WEB 1 Kings 20:17–20; 2 Kings 6:19–24.
 
+### *Besieged Samaria* — 2 Kings 6:24–7:2
+
+The city's second siege by a king named Ben Hadad, told with the verbs of the first, *gathered all his army … and went
+up and besieged Samaria* (6:24; 1 Kings 20:1); *ṣûr* with Samaria is otherwise only Shalmaneser's siege that ends the
+kingdom (17:5; 18:9). It is the city's second famine in Kings, after Elijah's drought (1 Kings 18:2), and its prices are
+given: *a donkey's head … for eighty pieces of silver*, a quarter-kab of *dove's dung* for five (6:25). Three places in
+the city are named. *The wall*, *haḥōmâ*, along which the king walks and is seen in sackcloth (6:26, 30). Elisha's
+*house*, where he sits with the elders and has the door held against the king's man (6:32). And *the gate of Samaria*,
+where Elisha says flour and barley will sell for a shekel *tomorrow about this time* (7:1), the gate by whose threshing
+floor Ahab and Jehoshaphat sat before Micaiah (1 Kings 22:10). Two mothers there eat one son and hide another
+(6:28–29), the covenant curse of the siege (Deuteronomy 28:53–57) told as a case. The prophet who led a Syrian army into
+*the middle of Samaria* and had it fed (6:20–23) is in the same city through the famine. See
+[[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]. Ahead, not yet
+ingested: the lepers at the gate, the empty Syrian camp, and the captain trampled in the gate (7:3–20). Source: stored
+WEB Deuteronomy 28:53–57; 1 Kings 18:2; 20:1; 22:10; 2 Kings 6:20–7:20; 17:5; 18:9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -180,6 +197,9 @@ Syrians brought into it alive are given *a great feast* and sent home (6:22–23
 - [[The Campaign Against Moab]] — 2 Kings 3:6; *King Jehoram went out of Samaria*.
 - [[Naaman Healed]] — 2 Kings 5:3; *the prophet who is in Samaria*.
 - [[The Blinded Arameans]] — 2 Kings 6:19–23; *He led them to Samaria*; *in the middle of Samaria*; the feast
+- [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2; besieged by Ben Hadad; the famine; the wall; Elisha's house;
+  *in the gate of Samaria*.
+- [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]
 
 ## Related places
 
@@ -219,3 +239,6 @@ Syrians brought into it alive are given *a great feast* and sent home (6:22–23
   [[Naaman Healed]]
 - Elisha leads the blinded Syrian army into the city; their eyes are opened; the king of Israel feeds them and sends
   them home — 2 Kings 6:19–23, [[The Blinded Arameans]]
+- Besieged by Ben Hadad; famine, a donkey's head for eighty pieces of silver; two mothers' case cried to the king on the
+  wall; the king in sackcloth swears against Elisha; Elisha in his house with the elders foretells flour and barley for
+  a shekel in the gate *tomorrow* — 2 Kings 6:24–7:2, [[Famine in Besieged Samaria]]

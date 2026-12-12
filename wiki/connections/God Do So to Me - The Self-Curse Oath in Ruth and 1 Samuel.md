@@ -123,3 +123,17 @@ David's oath to Amasa, *God do so to me, and more also, if you aren't captain of
 of Joab* (19:13), is the form used to bind the speaker to a promise rather than to a threat. It is kept for a few
 days: Amasa is killed by Joab at Gibeon in the next chapter (20:8–10, [[Sheba's Revolt]]). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
 2 Samuel 19:13; 20:8–10.
+
+### 2 Kings 6:31 now ingested — Jezebel's son against Elisha
+
+The king of Israel in the siege of Samaria, very likely [[Jehoram (son of Ahab)]], swears *God do so to me, and more
+also, if the head of Elisha the son of Shaphat stays on him today* (6:31). His verbs are singular, *kōh-yaʿăśeh-llî
+ʾĕlōhîm wəḵōh yōsip̄*, the Israelite form, where his mother's were plural (1 Kings 19:2). With *ʾĕlōhîm* the full formula is
+in ten verses of the WLC (all 39 files): 1 Samuel 3:17; 14:44; 25:22; 2 Samuel 3:9, 35; 19:14 (WEB 19:13); 1 Kings 2:23;
+19:2; 20:10; and this one, the last in canonical order. With *YHWH* it is in Ruth 1:17 and 1 Samuel 20:13. Like
+Jezebel's and Ben Hadad's, it is a threat sent by messenger in a time of siege or pursuit; like theirs, it is not kept.
+The deadline is *today*, *hayyôm*, and Elisha's answer sets Yahweh's own deadline in the words of Jezebel's oath and
+Ben Hadad's message, *Tomorrow about this time*, *kāʿēṯ māḥār* (7:1). Joshua 11:6 has the same words in reverse order,
+*māḥār kāʿēṯ hazzōʾṯ*, in Yahweh's promise to Joshua, and is not in the eight-verse list above. See
+[[Famine in Besieged Samaria]] and [[Elisha]]. Source: stored WEB Joshua 11:6; 1 Kings 19:2; 20:6, 10; 2 Kings
+6:31–7:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

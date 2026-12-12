@@ -11,7 +11,7 @@ tags: [connection]
   "Help, O king!" The king said to her, "What ails you?"* Stored WEB; *hôšîʿâ hammeleḵ … mah-lāḵ* (WLC).
 - [[Nathan and Bathsheba Before David]] — **1 Kings 1:16** — *Bathsheba bowed, and showed respect to the king. The king said, "What would you
   like?"* Stored WEB; *mah-lāḵ* (WLC).
-- **2 Kings 6:26–30** *(not yet ingested)* — *a woman cried to him, saying, "Help, my lord, O king!" … The king said to
+- [[Famine in Besieged Samaria]] — **2 Kings 6:26–30** — *a woman cried to him, saying, "Help, my lord, O king!" … The king said to
   her, "What is your problem?"*; her story of two sons and a bargain; *he tore his clothes*. WEB checked; *hôšîʿâ
   ʾăḏōnî hammeleḵ … mah-lāḵ* (WLC).
 - [[Solomon Judges Between Two Mothers]] — **1 Kings 3:16–17, 26** — *two women who were prostitutes came to the king, and stood before him. The one
@@ -69,3 +69,19 @@ In 1 Kings 3, the mother who would give up her son to keep him alive is the moth
 son to keep him alive is accused for it. Kings does not draw the comparison. See [[Solomon Judges Between Two Mothers]] and
 [[Two Mothers (of Solomon's time)]]. Source: stored WEB 1 Samuel 1:26; 1 Kings 3:16–28. WEB 2 Kings 6:26–30 checked at
 bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 2 Kings 6:26–30 now ingested
+
+The siege scene is ingested as [[Famine in Besieged Samaria]], and the two women have their own page,
+[[Two Mothers (of Elisha's time)]]. Three things the full text adds to the comparison above. First, the king's
+answer before he asks *mah-lāḵ* — *If Yahweh doesn't help you, where could I get help for you? From the threshing
+floor, or from the wine press?* (6:27) — turns her *hôšîʿâ* back on her twice, once with Yahweh as subject and once
+with himself, so that he refuses before he has heard. Second, *ʿāḇar*, *pass by*, with *ṣāʿaq* and *the king* is in the
+WLC only here and in the disguised prophet's case before Ahab, *As the king passed by, he cried to the king* (1 Kings
+20:39): that was a story invented to trap a king into judging himself, after he spared Ben Hadad; this one is true, is
+told to Ahab's son, and comes in a siege by Ben Hadad's army. See [[A Prophet Condemns Ahab]]. Third, the hidden son is
+hidden, *taḥbîʾ*, with the hiphil of *ḥāḇāʾ*, the verb of Rahab and Obadiah (Joshua 6:17, 25; 1 Kings 18:4, 13), which
+supports the table's reading that the mother who hid her son is the one keeping him alive. With the full WLC (all 39
+files), *hôšîʿâ* with *hammeleḵ* is in three verses, the third being Psalm 20:10 (WEB 20:9), as listed above; with
+*ʾăḏōnî hammeleḵ* only 2 Kings 6:26. Source: stored WEB Joshua 6:25; 1 Kings 18:4; 20:39; 2 Kings 6:26–30. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.

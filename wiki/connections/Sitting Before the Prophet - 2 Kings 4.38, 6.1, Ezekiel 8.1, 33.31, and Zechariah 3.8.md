@@ -58,4 +58,16 @@ same verb (6:1–2). *Ṣar* with *māqôm* and *yāšaḇ* is otherwise only Is
 lesson but work and a wonder. Source: stored WEB 2 Kings 6:1–2. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+## 2 Kings 6:32 now ingested
+
+In the siege of Samaria the sitters are not the sons of the prophets but *the elders*: *Elisha was sitting in his
+house, and the elders were sitting with him* (6:32), *ʾittô*, *with him*, not *before him*. *Yāšaḇ*, *bayiṯ*, and
+*zāqēn* together are in the WLC in three verses: this one; Ezekiel 8:1, *as I sat in my house, and the elders of Judah
+sat before me*, which is the closest wording of any verse on this page; and Joel 1:14, the elders gathered to *the
+house of Yahweh*. In Ezekiel 8 the sitting opens a vision of Jerusalem's abominations; in 2 Kings 6 it is interrupted
+by a king's messenger sent to take the prophet's head, and closes with a word of Yahweh about the price of flour (7:1).
+Like the Gilgal sitting (4:38), it is in a famine. See [[Famine in Besieged Samaria]]. Source: stored WEB 2 Kings 4:38;
+6:32–7:1. WEB Ezekiel 8:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 See also [[Sons of the Prophets]], [[Elisha]], and [[Prophecy and Vision]].

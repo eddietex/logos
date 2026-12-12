@@ -38273,3 +38273,100 @@ raiding* for *lōʾ yāsəp̄û ʿôḏ lāḇôʾ*.
 Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Jonah 1:11–12;
 Isaiah 54:11; Ezekiel 3:17; Psalm 34:7; 2 Chronicles 20:15; 28:8–15; 32:7–8; Romans 12:20 checked at bible-api.com;
 nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 6.24-7.2 — Famine in Besieged Samaria
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 6:24–7:2.
+Created [[Famine in Besieged Samaria]]. WLC checks: *qāḇaṣ* + *ʿālâ* + *ṣûr* only 1 Kings 20:1 and 2 Kings 6:24 (Ben
+Hadad + *ṣûr* the same two); *ṣûr* + Samaria in five verses (1 Kings 20:1; 2 Kings 6:24, 25; 17:5; 18:9); *qaḇ* (6894),
+*diḇyônîm* (1686) only here; Ketiv *ḥărê* (2755) only 6:25 and 18:27; *hôšîʿâ* + *ʾăḏōnî* + *hammeleḵ* only 6:26,
+*hôšîʿâ hammeleḵ* in three verses (2 Samuel 14:4; Psalm 20:10; 2 Kings 6:26); *ʿāḇar* + *ṣāʿaq* + *meleḵ* only 1 Kings
+20:39 and 2 Kings 6:26; *gōren* + *yeqeḇ* in seven verses; *nāṯan* + *bēn* + *ʾāḵal* with Deuteronomy 28:53, 55; *bāšal*
++ *bēn* in four verses (Leviticus 8:31; 2 Kings 4:38; 6:29; 2 Chronicles 35:13), + *yeled* only Lamentations 4:10;
+*ḥāḇāʾ* hiphil in six verses (Joshua 6:17, 25; 1 Kings 18:4, 13; 2 Kings 6:29; Isaiah 49:2); *śaq* + *bāśār* only 1
+Kings 21:27 and 2 Kings 6:30; *qāraʿ* + *beged* + *śaq* in six verses; the self-curse formula with *ʾĕlōhîm* in ten
+verses, 2 Kings 6:31 the last; *rōʾš* + Elisha in four verses (2:3, 5; 6:31, 32); *rāṣaḥ* piel in five verses; *hēsîr* +
+*rōʾš* in ten verses; *lāḥaṣ* + *deleṯ* only here; *qôl raḡlê* only 1 Kings 14:6 and 2 Kings 6:32; *yāšaḇ* + *bayiṯ* +
+*zāqēn* in three verses (2 Kings 6:32; Ezekiel 8:1; Joel 1:14); *rāʿ* + *yāraḏ* + *mēʾēṯ YHWH* only 2 Kings 6:33 and
+Micah 1:12; *yāḥal* hiphil + YHWH in thirteen verses; *kāʿēṯ māḥār* in eight verses in that order (Joshua 11:6 reversed);
+*səʾâ* + *sōleṯ* only Genesis 18:6 and 2 Kings 7:1, 16, 18; *šālîš* in eighteen verses; *šāʿan* + *yāḏ* in six verses;
+*ʾărubbôṯ* + *šāmayim* in five verses (Genesis 7:11; 8:2; 2 Kings 7:2, 19; Malachi 3:10); *rāʾâ* + *ʿênayim* + *šām* +
+*lōʾ* only Deuteronomy 34:4 and 2 Kings 7:2, 19.
+
+New: people [[Ben Hadad (of Elisha's time)]], [[Two Mothers (of Elisha's time)]], and [[King's Captain (at Samaria)]];
+connections [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]] (`verbal-parallel`),
+[[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]] (`verbal-parallel`),
+[[Evil Has Come Down from Yahweh - 2 Kings 6.33 and Micah 1.12]] (`verbal-parallel`),
+[[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]] (`verbal-parallel`), and
+[[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]] (`verbal-parallel`). No new place or theme
+pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Kingship and Empire,
+War, Mourning and Lament, Famine and Plenty, and Oaths and Vows extended, Curse, Hope, and Faith added; key people
+Jehoram (son of Ahab) and Elisha extended, the three new people added; key places Samaria and Aram (place) extended);
+people [[Elisha]] (new section, timeline, appears in, related people, Famine and Plenty and Hope added),
+[[Jehoram (son of Ahab)]] (new section, "ahead" note narrowed to 7:3–20, timeline, appears in, related people, three
+themes), [[Ahab (son of Omri)]] (new section, appears in), [[Ben Hadad (of Ahab's time)]] (overview note, appears in,
+related people), [[King of Syria (of Naaman's time)]] (overview note, related people), and
+[[Two Mothers (of Solomon's time)]] (forward note now linked; related people); places [[Samaria]] and [[Aram (place)]]
+(new section, appears in, events each); themes [[Famine and Plenty]], [[War]], [[Curse]], [[Kingship and Empire]],
+[[Mourning and Lament]], [[Oaths and Vows]], [[Hope]], [[Prophecy and Vision]], and [[Faith]] (new section and key
+passage each); connections [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]] (bullet linked; "now
+ingested" section), [[The Staff of Bread - Leviticus 26.26-29, Deuteronomy 28, and Ezekiel 4-5]] (bullet linked;
+section), [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]] (section),
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]] (section), and
+[[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]] (section). Indexes:
+[[books/index|Books]] (2 Kings 15 / 58); people (Ben Hadad (of Elisha's time) new, Ben Hadad (of Ahab's time), Elisha,
+and Ahab (son of Omri) revised in A–E; King's Captain (at Samaria) new, Jehoram (son of Ahab) and King of Syria (of
+Naaman's time) revised in F–M; Two Mothers (of Elisha's time) new in N–Z); places (Samaria, Aram (place)); themes (the
+nine above); connections (Ben Hadad Besieges Samaria new in A–C; Evil Has Come Down new, Help, O King and God Do So to
+Me revised in D–H; Sackcloth on His Flesh new, The Staff of Bread, Sitting Before the Prophet, and Shut the Door revised
+in O–S; Windows in Heaven and You Will See It new in T–Z); and [[index|Wiki Index]] counts (16 / 66 started, 15
+complete; 641 passages, 604 people, 691 places, 88 themes, 1386 connections).
+
+Judgment calls: boundary kept as planned, 6:24–7:2 (7:3 turns to the four lepers at the gate; 7:1–2 kept with the
+siege as the answer to 6:33). Title *Famine in Besieged Samaria* kept from the plan; no collision. The Ben Hadad of 6:24
+given his own page, [[Ben Hadad (of Elisha's time)]], rather than filed on [[Ben Hadad (of Ahab's time)]] or
+[[King of Syria (of Naaman's time)]]: the text names him with no father, and the earlier pages had left the question for
+this passage; a filing decision, stated on all three pages. The sick Ben Hadad of 8:7–15 is expected to file on the new
+page, to be decided at that ingest. The unnamed king of Israel filed on [[Jehoram (son of Ahab)]] as *very likely*, as at
+5:7 and 6:21. The two women given one page, [[Two Mothers (of Elisha's time)]], after
+[[Two Mothers (of Solomon's time)]]. The *šālîš* given a page, [[King's Captain (at Samaria)]], qualified by place after
+[[Elisha's Servant (at Dothan)]], because he dies at 7:17–20 and will need it. No pages for the elders, the messenger, *the people* on the wall,
+or Shaphat (named only as Elisha's father; no page exists). Kept on the passage page rather than given connection pages:
+*gōren* + *yeqeḇ* (Hosea 9:2; Joel 2:24), *ḥāḇāʾ* (Rahab, Obadiah), *qôl raḡlê* (1 Kings 14:6), *rāṣaḥ* piel, *hēsîr*
++ *rōʾš*, *yāḥal* with Yahweh, *səʾâ sōleṯ* (Genesis 18:6), *šāʿan* (2 Chronicles 16:7), *ʿāḇar* + *ṣāʿaq* (1 Kings
+20:39, also added to the Help, O King page). Themes chosen: Famine and Plenty, War, Curse, Kingship and Empire, Mourning
+and Lament, Oaths and Vows, Hope, Prophecy and Vision, Faith. [[God]] not revised, following the practice of the 2 Kings
+ingests so far. Linked from new pages but not revised: [[Noah and the Flood]], [[The Waters Recede]],
+[[The Three Visitors and Abraham's Intercession]], [[Covenant Warnings and Remembered Promises]],
+[[Curses for Disobedience]], [[Passover, Weeks, and Booths]], [[The Death of Moses]], [[The Wise Woman of Tekoa]],
+[[Solomon Judges Between Two Mothers]], [[Ahijah's Word Against Jeroboam]], [[Elijah at Horeb]],
+[[Ahab's Wars with Ben Hadad]], [[A Prophet Condemns Ahab]], [[Naboth's Vineyard]], [[Death in the Pot]],
+[[The Blinded Arameans]], [[Hope Deferred and the Tree of Life - Proverbs 13.12 and the Hope of Job]],
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]], [[Moses]], [[Rahab]],
+[[Obadiah (steward of Ahab)]], and [[The Woman of Tekoa]].
+
+Contradiction flagged and corrected in the open: none found against existing pages. The
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]] page's eight-verse list for *kāʿēṯ māḥār* agrees with
+the WLC in that word order; Joshua 11:6 (reversed, with *hazzōʾṯ*) noted there as outside it. The earlier
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]] claim that *hôšîʿâ* to the king is in a woman's
+mouth only twice holds with all 39 files.
+
+Flagged, recorded, and left open: who speaks 6:33 (messenger by grammar; king by 7:17); whether the Ben Hadad of 6:24 is
+the king of 1 Kings 20, of 2 Kings 5, or of 6:8–23; the king of Israel's name; what the hidden sackcloth meant; what
+*dove's dung* was; who the elders were; the fate of the hidden son and of the case. Tension recorded, not resolved: *the
+bands of Syria stopped raiding* (6:23) against the siege (6:24), already flagged on [[The Blinded Arameans]]; Elisha in
+the city through the famine after feeding the Syrian army. Reported, not adopted: *qaḇ* as about 1.2 litres; *dove's
+dung* as fuel, food, or a plant; *diḇyônîm* as euphemism; 6:27 as jussive; the elders as the city's; *son of a murderer*
+as Ahab's son or a murderer himself; *hammalʾāḵ* emended to *hammeleḵ*; *šālîš* as *third man*; *Ben Hadad* as a
+throne name; the WEB's *waits* at Micah 1:12 as interpretation of *ḥûl*.
+
+Ketiv/Qere at 6:25 (*ḥărê-yônîm* / *diḇyônîm*); the WEB follows the Ketiv's sense. WEB and WLC agree in versification.
+Translation notes: *Syria* for *ʾărām*; *help* for *hôšîʿâ*; *body* for *bāśār* (6:30); *captain* for *šālîš*;
+*windows* for *ʾărubbôṯ*; *wait* for *ʾôḥîl*.
+
+Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Hosea 9:2; Joel
+2:24; Micah 1:1–12; 7:7; Malachi 3:10; Isaiah 24:18; Lamentations 2:20; 4:10; Psalm 130:5, 7; Ezekiel 8:1; 2 Chronicles
+16:7 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

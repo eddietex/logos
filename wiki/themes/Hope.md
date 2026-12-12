@@ -199,6 +199,17 @@ sure to be. The later promises to David's line use the same verb: *There I will 
 [[David's Last Words]] and [[To Make It Grow - 2 Samuel 23.5, Psalm 132.17, and Jeremiah 23.5 and 33.15]]. Source:
 stored WEB 2 Samuel 23:5. Psalm 132:17; Jeremiah 33:15 at bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Why should I wait for Yahweh any longer?* — 2 Kings 6:33
+
+The hiphil of *yāḥal*, *wait*, *hope*, with Yahweh is in thirteen verses of the WLC. Everywhere else it is commended:
+*Israel, hope in Yahweh* (Psalm 130:7; 131:3); *I will wait for the God of my salvation* (Micah 7:7); *therefore I will
+hope in him* (Lamentations 3:24). In the siege of Samaria it is refused: *Behold, this evil is from Yahweh. Why should
+I wait for Yahweh any longer?*, *mah-ʾôḥîl laYHWH ʿôḏ* (6:33). The speaker is the messenger by the grammar and very
+likely the king by the context (flagged on the passage page). The refusal is answered at once, not rebuked: *Hear
+Yahweh's word … Tomorrow about this time* (7:1). See [[Famine in Besieged Samaria]] and
+[[Evil Has Come Down from Yahweh - 2 Kings 6.33 and Micah 1.12]]. Source: stored WEB 2 Kings 6:33–7:1. WEB Psalm
+130:5, 7; Micah 7:7 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *all my salvation, and all my desire, although he doesn't make it grow*.
@@ -331,6 +342,8 @@ stored WEB 2 Samuel 23:5. Psalm 132:17; Jeremiah 33:15 at bible-api.com, 2026-12
   [[There Is Hope for a Tree - The Stump That Sprouts]].
 - [[Do Not Envy Sinners]] — Proverbs 23:18; *"Your hope will not be cut off"*, grounded in an *ʾaḥărît*.
 - [[Through Wisdom a House Is Built]] — Proverbs 24:14; Wisdom found gives a latter end; *"your hope will not be cut off"*.
+- [[Famine in Besieged Samaria]] — 2 Kings 6:33–7:1; *Why should I wait for Yahweh any longer?*; answered with *Tomorrow about this
+  time*.
 
 ## Related themes
 

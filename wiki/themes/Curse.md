@@ -511,6 +511,17 @@ cite it. A pericope apart, the city Joshua cursed is healed and the house of God
 Deuteronomy 10:8; 21:5; 1 Samuel 17:43; 2 Samuel 6:18; 2 Kings 2:19–24. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-12.
 
+### The siege curse told as a case — 2 Kings 6:28–29
+
+Leviticus 26:29 and Deuteronomy 28:53–57 threatened that in a siege Israel would eat *the flesh of your sons*. In the
+siege of Samaria it happens, and it comes to the king not as a curse fulfilled but as a dispute: *This woman said to me,
+"Give your son, that we may eat him today, and we will eat my son tomorrow." So we boiled my son, and ate him … and she
+has hidden her son* (6:28–29). *Nāṯan*, *bēn*, and *ʾāḵal* together are the words of Deuteronomy 28:53, 55. No one in the
+scene names the curse; the king answers with torn clothes, sackcloth, and an oath against the prophet (6:30–31). See
+[[Famine in Besieged Samaria]], [[Two Mothers (of Elisha's time)]], and
+[[The Staff of Bread - Leviticus 26.26-29, Deuteronomy 28, and Ezekiel 4-5]]. Source: stored WEB Leviticus 26:29;
+Deuteronomy 28:53–57; 2 Kings 6:28–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
@@ -633,6 +644,8 @@ files, 2026-12-12.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:19–22; the water of the city once cursed healed; the curse not named.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:24; *cursed them in Yahweh's name*, in the WLC the phrase only here; the
   curse's words not given.
+- [[Famine in Besieged Samaria]] — 2 Kings 6:28–29; *Give your son, that we may eat him today*; the curse of Deuteronomy 28:53–57
+  told as a case.
 
 ## Related themes
 

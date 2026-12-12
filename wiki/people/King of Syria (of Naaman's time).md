@@ -10,8 +10,8 @@ tags: [person]
 The king of Aram whose commander is [[Naaman the Syrian]]. 2 Kings 5 does not name him, and the page is qualified by
 the man he appears with, under the schema's rule for figures known only by a title. The king of Syria who besieges
 Samaria is named, *Ben Hadad king of Syria*, at 6:24, and a sick Ben Hadad meets Hazael at 8:7–15; whether this king
-is that man, or [[Ben Hadad (of Ahab's time)]], the text does not say, and the wiki keeps the page separate until it
-does. The king *at war against Israel* who hunts Elisha at Dothan (6:8–23) is also unnamed, and is filed here: a filing
+is that man, filed on [[Ben Hadad (of Elisha's time)]], or [[Ben Hadad (of Ahab's time)]], the text does not say, and
+the wiki keeps the pages separate until it does. The king *at war against Israel* who hunts Elisha at Dothan (6:8–23) is also unnamed, and is filed here: a filing
 decision, since the narrative runs on from chapter 5 without a change of reign, not an identification the text makes.
 
 ### *I will send a letter to the king of Israel* — 2 Kings 5:1–6
@@ -65,6 +65,9 @@ Source: stored WEB 2 Kings 5:1–18; 6:8–24; 7:2, 17; 8:7–15; Jonah 1:11, 13
 - [[Ben Hadad (of Ahab's time)]] — king of Syria in Ahab's wars; not identified with him
 - [[Rimmon (deity)]] — the god in whose house he worships (5:18)
 - [[Elisha]] — the prophet who tells his words to the king of Israel, and whom he sends to take (6:12–14)
+- [[Ben Hadad (of Elisha's time)]] — the king of Syria named at the siege of Samaria (6:24); not identified with him by
+  the text
+- [[King's Captain (at Samaria)]] — the other officer in 2 Kings on whose hand a king *leans* (7:2; compare 5:18)
 
 ## Themes associated
 

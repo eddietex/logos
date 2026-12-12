@@ -56,3 +56,13 @@ bəʿaḏ šənêhem*, 4:33). In 2 Kings 4 the shut door is where both wonders h
 neither is seen by anyone outside it. Jesus at Jairus's house *put them all out* before raising the girl (Mark 5:40, WEB
 checked), the same privacy without the door. Source: stored WEB 2 Kings 4:4–5, 21, 33–35. WEB Mark 5:39–42 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 6:32 now ingested — the door shut against the king's man
+
+In [[Famine in Besieged Samaria]] Elisha's door is shut from the other side of the motif: not on someone inside, for
+prayer or a wonder, but against someone coming in. *Sigrû haddeleṯ ûləḥaṣtem ʾōṯô baddeleṯ*, *shut the door, and hold
+the door shut against him* (6:32) — *sāḡar* with *deleṯ*, without *baʿaḏ*. *Lāḥaṣ*, *press*, *oppress*, with *deleṯ*
+is in the WLC only here; its other narrative use is Balaam's donkey pressing his foot against the wall (Numbers 22:25).
+The house with the elders inside and the king's messenger outside is the reverse of Ehud's upper room (Judges 3:23),
+where the door was shut on a king by the man who had killed him. Source: stored WEB Numbers 22:25; Judges 3:23; 2
+Kings 6:32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

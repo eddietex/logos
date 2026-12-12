@@ -25,7 +25,8 @@ of the other woman, and does not name either.
 The narrative is usually read as identifying the first speaker (3:17–21) with the true mother, since the *Oh, my lord* of
 3:26 repeats the opening of 3:17; the text does not state it. The wiki keeps both on one page because the text never
 separates them by name. The narrative-keyed qualifier distinguishes them from the two mothers of the Samarian famine,
-whose case comes before the king of Israel in 2 Kings 6:26–29 *(not yet ingested; WEB checked)*. See
+whose case comes before the king of Israel in 2 Kings 6:26–29, now ingested as [[Famine in Besieged Samaria]], with
+their own page, [[Two Mothers (of Elisha's time)]]. See
 [[Solomon Judges Between Two Mothers]], [[Her Heart Yearned - Genesis 43.30 and 1 Kings 3.26]],
 [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]], and
 [[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]].
@@ -54,6 +55,8 @@ WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Rahab]] — *Rahab the prostitute* (Joshua 6:17, 25), a woman of the narrative books called *zônâ* who speaks
   for her own household's life (Joshua 2:12–13)
 - [[Hannah]] — the other mother whose plea opens *Oh, my lord* (1 Samuel 1:26)
+- [[Two Mothers (of Elisha's time)]] — the other two mothers with two sons whose case comes before a king (2 Kings
+  6:26–29)
 
 ## Themes associated
 

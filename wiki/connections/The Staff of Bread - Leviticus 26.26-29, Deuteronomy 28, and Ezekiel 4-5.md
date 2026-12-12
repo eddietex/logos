@@ -21,7 +21,8 @@ tags: [connection]
 - **Ezekiel 14:13, 21** — the staff of bread again, and *"my four severe judgments"* (WEB).
 - **Psalm 105:16** — the phrase of Joseph's famine; WEB has *"He destroyed the food supplies"*.
 - **Jeremiah 19:9** — *"the flesh of their sons and the flesh of their daughters"* (WEB).
-- **2 Kings 6:28–29; Lamentations 4:10** — the thing narrated: at a siege, and after one (WEB).
+- [[Famine in Besieged Samaria]] — **2 Kings 6:28–29**; and **Lamentations 4:10** — the thing narrated: at a siege, and after
+  one (WEB).
 
 ## Analysis
 
@@ -73,3 +74,19 @@ The metals swap and the sense does not change.
 
 Sources: stored WEB Leviticus 26; WEB of the other verses via bible-api.com, 2026-10-30. Hebrew from
 WLC (Open Scriptures morphhb); the explanations of the staff image are general knowledge, not checked.
+
+### 2 Kings 6:24–30 now ingested
+
+The siege of Samaria is ingested as [[Famine in Besieged Samaria]]. It is the first narrative in the wiki to tell the
+curse as an event. The vocabulary is Deuteronomy's: *nāṯan*, *bēn*, and *ʾāḵal* together are in Deuteronomy 28:53, 55
+and in 2 Kings 6:28–29 — *Give your son, that we may eat him* against the father who *will not give to any of them of
+the flesh of his children whom he will eat* (28:55). *Bāšal*, *boil*, with *son* or *children* as what is boiled is in
+the WLC only at 2 Kings 6:29 and Lamentations 4:10, *The hands of the pitiful women have boiled their own children* (WEB
+checked); elsewhere *bāšal* with *sons* is food boiled *for* sons (Leviticus 8:31; 2 Kings 4:38; 2 Chronicles 35:13).
+The siege itself is priced before the case is told: *a donkey's head … for eighty pieces of silver* (6:25), the famine of
+*bread by weight* (Leviticus 26:26) carried to its end. Deuteronomy's mother eats *secretly* and her eye is *evil toward
+… her son* (28:56–57); in Samaria the second mother *hid her son* (6:29), and is accused of it. Kings does not cite the
+curse, and the king does not name it; his response is to swear against the prophet (6:31). See
+[[Two Mothers (of Elisha's time)]] and [[Curse]]. Source: stored WEB Leviticus 8:31; 26:26–29; Deuteronomy 28:53–57;
+2 Kings 4:38; 6:24–31. WEB Lamentations 2:20; 4:10 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.

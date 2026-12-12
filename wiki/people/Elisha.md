@@ -269,6 +269,27 @@ raids stop (6:21–23). He sees the fire without being shown it, and never says 
 [[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB Genesis 19:11;
 Deuteronomy 20:1; 2 Kings 2:12; 5:8; 6:8–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *This son of a murderer* — 2 Kings 6:24–7:2
+
+In the siege of Samaria, while mothers eat their sons, the king swears *God do so to me, and more also, if the head of
+Elisha the son of Shaphat stays on him today* (6:31), the oath his mother swore against Elijah (1 Kings 19:2), and sends
+a man. Elisha is *sitting in his house, and the elders were sitting with him*, the posture of Ezekiel 8:1. Before the
+messenger arrives he says *Do you see how this son of a murderer has sent to take away my head?* — the murderer being
+Ahab, to whom Elijah said *Have you killed?* (1 Kings 21:19) — and *shut the door*; *Isn't the sound of his master's feet
+behind him?*, the *sound of feet* by which the blind Ahijah knew Jeroboam's wife (1 Kings 14:6). To *this evil is from
+Yahweh. Why should I wait for Yahweh any longer?* he answers *Hear Yahweh's word*: *Tomorrow about this time a seah of
+fine flour will be sold for a shekel … in the gate of Samaria* (6:32–7:1). To the captain who says *if Yahweh made
+windows in heaven, could this thing be?* he gives the words Yahweh said to Moses on Pisgah: *you will see it with your
+eyes, but will not eat of it* (7:2; Deuteronomy 34:4). He does not answer the mother's case or the king's oath, and he
+does not pray. The prophet who fed the Syrian army in Samaria (6:22–23) sits in the same city through the famine; the
+text does not explain why the word comes only now. See [[Famine in Besieged Samaria]],
+[[King's Captain (at Samaria)]], [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]],
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]],
+[[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]], and
+[[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]. Source: stored WEB Deuteronomy 34:4; 1
+Kings 14:6; 19:2; 21:19; 2 Kings 6:22–7:2. WEB Ezekiel 8:1 checked at bible-api.com (`translation=web`), 2026-12-12.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -310,6 +331,9 @@ He tells Hazael he will be king over Syria
 - Warns the king of Israel of the Syrian camps; named by a Syrian servant as hearing the king's bedroom; surrounded at
   Dothan; *Don't be afraid*; prays the servant's eyes open, the army blind, and its eyes open in Samaria; forbids the
   king to strike them; *Set bread and water before them* — 2 Kings 6:8–23, [[The Blinded Arameans]]
+- In the siege of Samaria, sought by the king under oath; sitting with the elders, knows the messenger is coming;
+  *shut the door*; *Hear Yahweh's word*: flour and barley for a shekel *tomorrow about this time*; to the doubting
+  captain, *you will see it with your eyes, but will not eat of it* — 2 Kings 6:31–7:2, [[Famine in Besieged Samaria]]
 
 ## Appears in
 
@@ -399,6 +423,12 @@ He tells Hazael he will be king over Syria
 - [[The Man Whom You Seek - Judges 4.22, 2 Samuel 17.3, and 2 Kings 6.19]]
 - [[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]]
 - [[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]
+- [[Famine in Besieged Samaria]] — 2 Kings 6:31–7:2; *the head of Elisha the son of Shaphat*; *this son of a
+  murderer*; *shut the door*; *Hear Yahweh's word*; *you will see it with your eyes, but will not eat of it*.
+- [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]
+- [[Evil Has Come Down from Yahweh - 2 Kings 6.33 and Micah 1.12]]
+- [[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]]
+- [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]
 
 ## Related people
 
@@ -424,6 +454,9 @@ He tells Hazael he will be king over Syria
 - [[Elisha's Servant (at Dothan)]] — *Alas, my master! What shall we do?*; his eyes opened at Elisha's prayer (6:15–17)
 - [[King of Syria (of Naaman's time)]] — who plans his camps against Israel, learns that Elisha tells his words, and
   sends an army to Dothan to take him (6:8–14)
+- [[King's Captain (at Samaria)]] — who says *if Yahweh made windows in heaven*, and is told he will see and not eat
+  (7:2)
+- [[Ben Hadad (of Elisha's time)]] — whose siege of Samaria he sits through, and whose lifting he foretells (6:24–7:1)
 
 ## Themes associated
 
@@ -455,3 +488,5 @@ He tells Hazael he will be king over Syria
 - [[Festivals and First Fruits]]
 - [[Compassion and Mercy]]
 - [[Deception]]
+- [[Famine and Plenty]]
+- [[Hope]]

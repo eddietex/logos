@@ -1467,6 +1467,16 @@ those whom you have taken captive with your sword and with your bow?* (6:22) —
 [[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB Deuteronomy 20:1;
 2 Kings 6:8–24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Went up and besieged Samaria* — 2 Kings 6:24–25
+
+Ben Hadad's second siege of Samaria is told without a battle. The army is never seen; the war is known inside the walls
+by the price of a donkey's head (6:25), a king walking the wall (6:26), and what two mothers do (6:28–29), the siege of
+Deuteronomy 28:53–57, *in the siege and in the distress with which your enemies will distress you*. The verbs are the
+first siege's (1 Kings 20:1), but there a prophet came to the king with a battle plan (20:13–14); here the king turns on
+the prophet (6:31), and the word Elisha gives is not about fighting but about the price of flour *tomorrow* (7:1). See
+[[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]. Source: stored WEB Deuteronomy
+28:53–57; 1 Kings 20:1–14; 2 Kings 6:24–7:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1753,6 +1763,8 @@ those whom you have taken captive with your sword and with your bow?* (6:22) —
   the siege broken off.
 - [[The Blinded Arameans]] — 2 Kings 6:8–23; camps betrayed; Dothan surrounded; *Don't be afraid*; captives spared; the
   raids stop.
+- [[Famine in Besieged Samaria]] — 2 Kings 6:24–25; *gathered all his army, and went up and besieged Samaria*; the famine of the
+  siege.
 
 ## Related themes
 

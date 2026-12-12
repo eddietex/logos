@@ -959,6 +959,15 @@ the *ʾim* of the oath form, *if I take*, meaning *I will not*. Gehazi: *ḥay-y
 [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]. Source: stored WEB 2 Kings 5:16, 20. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *If the head of Elisha … stays on him today* — 2 Kings 6:31
+
+The king of Israel swears the self-curse oath, *God do so to me, and more also*, against a prophet, as his mother
+swore it against Elijah (1 Kings 19:2) and Ben Hadad against Samaria (1 Kings 20:10); with *ʾĕlōhîm* it is the tenth and
+last such verse in the WLC. Like theirs it is not kept. Elisha's answer sets Yahweh's deadline in the words of
+Jezebel's oath, *Tomorrow about this time* (7:1). See [[Famine in Besieged Samaria]] and
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB 1 Kings 19:2; 20:10; 2 Kings
+6:31–7:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1245,6 +1254,8 @@ WLC (OpenScriptures morphhb), 2026-12-12.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:14–16; *As Yahweh lives, what Yahweh says to me*; *How many times do I have to adjure you*.
 - [[Gehazi's Greed]] — 2 Kings 5:20; *As Yahweh lives, I will run after him, and take something from him*, against
   Elisha's *I will receive none* (5:16).
+- [[Famine in Besieged Samaria]] — 2 Kings 6:31; *God do so to me, and more also, if the head of Elisha the son of Shaphat stays on
+  him today*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

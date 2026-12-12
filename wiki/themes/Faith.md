@@ -442,6 +442,18 @@ son dies she accuses the prophet (17:18); when he is given back she says *Now I 
 her among those who by faith *received their dead by resurrection* (WEB checked). See [[The Widow of Zarephath]].
 Source: stored WEB 1 Kings 17:8–24.
 
+### *If Yahweh made windows in heaven, could this thing be?* — 2 Kings 7:2
+
+Unbelief at its plainest in Kings, from the king's own officer. To Elisha's *Tomorrow about this time a seah of fine
+flour will be sold for a shekel* (7:1), the captain answers that even Yahweh opening *the windows of heaven*, the
+flood's floodgates (Genesis 7:11), could not bring it about. Malachi will use the same phrase as Yahweh's dare, *test me
+now in this … if I will not open you the windows of heaven* (Malachi 3:10). The sentence is the one Moses received for
+not believing (Numbers 20:12; Deuteronomy 34:4): *you will see it with your eyes, but will not eat of it*. In the same
+scene the king says, or hears his messenger say, *Why should I wait for Yahweh any longer?* (6:33). See [[Famine in Besieged Samaria]],
+[[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]], and
+[[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]. Source: stored WEB Genesis 7:11; Numbers
+20:12; Deuteronomy 34:4; 2 Kings 6:33–7:2. WEB Malachi 3:10 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -627,6 +639,8 @@ Source: stored WEB 1 Kings 17:8–24.
 - [[The People Refuse the Land]] — Numbers 14:8–11; *how long will they not believe in me*
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:19; Yahweh's presence and the valley not taken.
 - [[The Widow of Zarephath]] — 1 Kings 17:13–24; she does *according to the saying of Elijah*; *Now I know*.
+- [[Famine in Besieged Samaria]] — 2 Kings 7:2; *if Yahweh made windows in heaven, could this thing be?*; *you will see it with your
+  eyes, but will not eat of it*.
 
 ## Related themes
 

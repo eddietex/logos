@@ -393,6 +393,22 @@ word* (4:44). Whether the famine of 4:38 still held the text does not say. See [
 Ruth 2:14–18; 2 Kings 4:38–44. WEB 2 Chronicles 31:10 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
 
+### *Tomorrow about this time a seah of fine flour* — 2 Kings 6:24–7:2
+
+The third famine of the Elisha stories, and the first made by a siege rather than a drought or a season. Its prices are
+given: *a donkey's head was sold for eighty pieces of silver, and the fourth part of a kab of dove's dung for five
+pieces of silver* (6:25), an unclean animal's least part and a thing whose meaning is disputed (reported). Then the
+covenant curse is told as a case: two mothers agree to eat their sons, and one son is boiled and eaten (6:28–29;
+Deuteronomy 28:53–57). The king can give nothing: *From the threshing floor, or from the wine press?* (6:27), the pair
+the law fills at harvest (Deuteronomy 16:13) and Hosea empties, *The threshing floor and the wine press won't feed them*
+(Hosea 9:2). Plenty is announced as a price: *a seah of fine flour will be sold for a shekel, and two seahs of barley for
+a shekel, in the gate of Samaria* (7:1), the fine flour of Abraham's three seahs for his guests (Genesis 18:6). The
+captain who says it could not happen even *if Yahweh made windows in heaven* uses the flood's phrase for rain (Genesis
+7:11; 7:2), and is told he will see the grain and not eat it. See [[Famine in Besieged Samaria]],
+[[The Staff of Bread - Leviticus 26.26-29, Deuteronomy 28, and Ezekiel 4-5]], and
+[[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]]. Source: stored WEB Genesis 7:11; 18:6;
+Deuteronomy 16:13; 28:53–57; 2 Kings 6:24–7:2. WEB Hosea 9:2 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -503,6 +519,8 @@ morphhb), all 39 files, 2026-12-12.
   *there was a great rain*.
 - [[Death in the Pot]] — 2 Kings 4:38–41; *there was a famine in the land*; wild gourds in the stew; meal thrown in.
 - [[A Hundred Men Fed]] — 2 Kings 4:42–44; twenty barley loaves for a hundred men; *they ate, and had some left over*.
+- [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2; *a donkey's head … for eighty pieces of silver*; *So we boiled my son*; *a seah of
+  fine flour … for a shekel*.
 
 ## Related themes
 

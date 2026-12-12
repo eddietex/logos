@@ -695,6 +695,17 @@ your bedroom* (6:12) — the room the Preacher warns may have a bird in it (Eccl
 Ecclesiastes 10:20; 2 Kings 6:9–12. WEB Ezekiel 3:17 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
 
+### *Isn't the sound of his master's feet behind him?* — 2 Kings 6:32–7:2
+
+Elisha knows the king's messenger is coming before he arrives, and that the king follows: *Do you see how this son of a
+murderer has sent to take away my head? … Isn't the sound of his master's feet behind him?* (6:32). *Qôl raḡlê*, *the
+sound of feet*, is otherwise only the blind Ahijah's knowing of Jeroboam's wife at the door (1 Kings 14:6). Then the
+word of Yahweh is given with a deadline and a price, *Tomorrow about this time a seah of fine flour will be sold for a
+shekel* (7:1), checkable in the market by the next evening, and a personal sentence on the captain who doubts it, *you
+will see it with your eyes, but will not eat of it* (7:2), in the words of Yahweh to Moses (Deuteronomy 34:4). See
+[[Famine in Besieged Samaria]] and [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]. Source: stored WEB
+Deuteronomy 34:4; 1 Kings 14:6; 2 Kings 6:32–7:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1003,6 +1014,8 @@ morphhb), all 39 files, 2026-12-12.
   *according to Yahweh's word*.
 - [[Gehazi's Greed]] — 2 Kings 5:26; *Didn't my heart go with you?*; the prophet's knowledge of what he did not see.
 - [[The Blinded Arameans]] — 2 Kings 6:9–12; *Beware*; *not once or twice*; *the words that you speak in your bedroom*.
+- [[Famine in Besieged Samaria]] — 2 Kings 6:32–7:2; the sound of the master's feet; *Hear Yahweh's word*; flour for a shekel
+  *tomorrow*.
 
 ## Related themes
 

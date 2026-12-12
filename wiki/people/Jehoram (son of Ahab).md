@@ -29,7 +29,7 @@ eighteenth year of Jehoshaphat king of Judah*, and 8:16 dates Jehoram of Judah's
 the son of Ahab*. A co-regency of Jehoshaphat with his son is the usual harmonisation (reported, not adopted). Recorded
 on [[Ahaziah Inquires of Baal Zebub]], [[Jehoshaphat King of Judah]], and [[Ahaziah King of Israel]]; not resolved.
 
-Ahead, not yet ingested: the siege of Samaria (6:24–7:20); his wound at Ramoth Gilead and his death at Jehu's bow in the plot of Naboth (8:28–29;
+Ahead, not yet ingested: the lifting of the siege of Samaria (7:3–20); his wound at Ramoth Gilead and his death at Jehu's bow in the plot of Naboth (8:28–29;
 9:14–26). Listed from the stored text; each will be written as it is ingested. See
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]].
 
@@ -102,6 +102,24 @@ prepared a great feast for them* (6:22–23). Ahab his father was condemned by a
 [[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB 1 Kings 20:42; 2 Kings
 2:12; 3:13; 6:8–23; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *If Yahweh doesn't help you, where could I get help for you?* — 2 Kings 6:24–7:2
+
+*The king of Israel* in Ben Hadad's siege is again unnamed, and filed here on the same terms as at 5:7. *Passing by on
+the wall*, he is stopped by a woman's cry, *Help, my lord, O king!*, and answers before he hears her, *If Yahweh doesn't
+help you, where could I get help for you? From the threshing floor, or from the wine press?* (6:26–27). He hears the case
+of the boiled son and the hidden one, *tore his clothes*, and the people see *sackcloth underneath on his body*: sackcloth
+on the flesh is otherwise only his father's, when Ahab heard Elijah's sentence and Yahweh moved *the evil* to *his son's
+day* (1 Kings 21:27–29). The next words are an oath, *God do so to me, and more also, if the head of Elisha the son of
+Shaphat stays on him today* (6:31), with singular verbs, against the prophet he called *My father* in the last story
+(6:21); his mother had sworn the same oath against Elijah (1 Kings 19:2). Elisha calls him *this son of a murderer*
+(6:32). Whether he follows his messenger to the door and says *this evil is from Yahweh. Why should I wait for Yahweh
+any longer?* (6:33), the grammar does not say; 7:17 says *the king came down to him*, and the wiki records the speaker as
+uncertain. He leans on the hand of a captain who disbelieves the word (7:2). See [[Famine in Besieged Samaria]],
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]],
+[[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]], and
+[[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB 1 Kings 19:2; 21:27–29; 2 Kings
+6:21–7:2, 17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -113,6 +131,9 @@ prepared a great feast for them* (6:22–23). Ahab his father was condemned by a
   [[Naaman Healed]]
 - Very likely *the king of Israel*, not named, warned by Elisha of the Syrian camps; *My father, shall I strike them?*;
   forbidden, gives the blinded army a great feast and sends it home — 2 Kings 6:9–23, [[The Blinded Arameans]]
+- Very likely *the king of Israel*, not named, in Ben Hadad's siege: hears the mothers' case on the wall; tears his
+  clothes over sackcloth; swears against Elisha's head and sends to take it; leans on the captain's hand — 2 Kings
+  6:26–7:2, [[Famine in Besieged Samaria]]
 
 ## Appears in
 
@@ -135,6 +156,9 @@ prepared a great feast for them* (6:22–23). Ahab his father was condemned by a
 - [[The Blinded Arameans]] — 2 Kings 6:9–23; not named; *My father, shall I strike them? Shall I strike them?*; *a great
   feast*.
 - [[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]
+- [[Famine in Besieged Samaria]] — 2 Kings 6:26–7:2; *If Yahweh doesn't help you*; sackcloth underneath; *God do so to
+  me*; *this son of a murderer*.
+- [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
 
 ## Related people
 
@@ -151,6 +175,9 @@ prepared a great feast for them* (6:22–23). Ahab his father was condemned by a
 - [[King of Edom (of Jehoshaphat's time)]] — the third king of the campaign (3:9)
 - [[King of Syria (of Naaman's time)]] — who sends him the letter about Naaman (5:5–6)
 - [[Naaman the Syrian]] — the leper sent to him to be healed (5:6)
+- [[Two Mothers (of Elisha's time)]] — whose case he hears on the wall and cannot judge (6:26–30)
+- [[King's Captain (at Samaria)]] — *on whose hand the king leaned* (7:2)
+- [[Ben Hadad (of Elisha's time)]] — who besieges his capital (6:24)
 
 ## Themes associated
 
@@ -160,3 +187,6 @@ prepared a great feast for them* (6:22–23). Ahab his father was condemned by a
 - [[Sin]]
 - [[War]]
 - [[Hospitality]]
+- [[Mourning and Lament]]
+- [[Oaths and Vows]]
+- [[Famine and Plenty]]

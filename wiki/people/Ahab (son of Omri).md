@@ -256,6 +256,17 @@ battle?* (3:7; 1 Kings 22:4). Elisha sends that son *to the prophets of your fat
 told Ahab *Go up* to Ramoth Gilead (1 Kings 22:6). See [[The Campaign Against Moab]]. Source: stored WEB 1 Kings
 22:4–6; 2 Kings 1:1; 3:5–13.
 
+### *This son of a murderer* — 2 Kings 6:30–32
+
+Ahab is not named in the siege of Samaria, but he is in it twice. The king of Israel tears his clothes and the people see
+*sackcloth underneath on his body* (6:30); sackcloth on the flesh is otherwise only Ahab's, when he heard Elijah's
+sentence over Naboth (1 Kings 21:27), and Yahweh's answer to that sackcloth was *I will bring the evil on his house in
+his son's day* (21:29). And Elisha calls the king *this son of a murderer*, *ben-hamərassēaḥ* (6:32), the piel of the
+verb in Elijah's *Have you killed?*, *hărāṣaḥtā* (1 Kings 21:19). Whether *son of a murderer* names his father or calls
+him a murderer himself, as *son of* can, the text leaves open (both reported). See [[Famine in Besieged Samaria]] and
+[[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]. Source: stored WEB 1 Kings 21:19, 27–29; 2 Kings
+6:30–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -347,6 +358,8 @@ told Ahab *Go up* to Ramoth Gilead (1 Kings 22:6). See [[The Campaign Against Mo
 - [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
 - [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]
 - [[The Campaign Against Moab]] — 2 Kings 3:5, 13; *when Ahab was dead*; *the prophets of your father*.
+- [[Famine in Besieged Samaria]] — 2 Kings 6:32; not named; *this son of a murderer*.
+- [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
 
 ## Related people
 

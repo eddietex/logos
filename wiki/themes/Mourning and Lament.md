@@ -603,6 +603,15 @@ away: *Leave her alone*. See [[The Shunammite's Son]] and
 [[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]]. Source: stored WEB 1 Samuel 1:10; 2 Kings 4:20–28; Job
 3:20; 27:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Sackcloth underneath on his body* — 2 Kings 6:30
+
+The king of Israel tears his clothes at the mothers' case, *and the people looked, and behold, he had sackcloth
+underneath on his body*, *mibbāyiṯ*, *within* (6:30). Sackcloth on the flesh is in the WLC only here and in Ahab's
+mourning after Elijah's sentence (1 Kings 21:27). Ahab's was public and was answered; his son's is hidden until the
+torn robe shows it, and is followed at once by an oath to kill the prophet (6:31). The text does not say what it
+meant. See [[Famine in Besieged Samaria]] and [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]. Source: stored WEB 1 Kings
+21:27–29; 2 Kings 6:30–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -744,6 +753,7 @@ away: *Leave her alone*. See [[The Shunammite's Son]] and
 - [[Naboth's Vineyard]] — 1 Kings 21:27; torn clothes, sackcloth, fasting, *went softly*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:12; *My father, my father*; the clothes torn in two for a master taken alive.
 - [[The Shunammite's Son]] — 2 Kings 4:27–28; *her soul is troubled within her*; *Did I ask you for a son?*
+- [[Famine in Besieged Samaria]] — 2 Kings 6:30; *he tore his clothes*; *sackcloth underneath on his body*.
 
 ## Related themes
 

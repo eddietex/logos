@@ -129,6 +129,16 @@ of Israel* (6:23) — the *bands*, *gəḏûḏîm*, that had carried off Naaman
 Hadad and *all his army* against Samaria (6:24); the text does not reconcile the two. See [[The Blinded Arameans]].
 Source: stored WEB 2 Kings 5:2; 6:8–24.
 
+### *Benhadad king of Syria gathered all his army* — 2 Kings 6:24–25
+
+*After this* Syria's whole army comes up under [[Ben Hadad (of Elisha's time)]] and besieges Samaria (6:24), in the
+words of the first siege (1 Kings 20:1). The text does not reconcile it with *the bands of Syria stopped raiding*
+(6:23), the verse before. The army is never seen or heard in the scene: the siege is known inside the city by its
+prices (6:25). Ahead, not yet ingested: it hears *the sound of chariots, and the sound of horses* and flees, leaving its
+camp (7:6–7). See [[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]].
+Source: stored WEB 1 Kings 20:1; 2 Kings 6:23–25; 7:6–7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -147,6 +157,8 @@ Source: stored WEB 2 Kings 5:2; 6:8–24.
 - [[Naaman Healed]] — 2 Kings 5:1–19; *Syria*; its bands, its commander, its king, and the house of Rimmon.
 - [[The Blinded Arameans]] — 2 Kings 6:8–23; *the king of Syria was at war against Israel*; *the bands of Syria stopped
   raiding the land of Israel*
+- [[Famine in Besieged Samaria]] — 2 Kings 6:24; *Benhadad king of Syria gathered all his army, and went up and
+  besieged Samaria*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -172,3 +184,5 @@ Source: stored WEB 2 Kings 5:2; 6:8–24.
   [[Naaman Healed]]
 - Its king's camps betrayed by Elisha's warnings; its army sent to Dothan, blinded, led to Samaria, fed, and sent
   home; its raiding bands stop — 2 Kings 6:8–23, [[The Blinded Arameans]]
+- Its king Ben Hadad gathers all his army and besieges Samaria; famine in the city — 2 Kings 6:24–25,
+  [[Famine in Besieged Samaria]]

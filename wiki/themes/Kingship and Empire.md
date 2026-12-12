@@ -1638,6 +1638,16 @@ See [[Jehoram King of Israel]] and
 [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source: stored WEB 1 Kings 16:23; 22:43; 2 Kings 3:1–3; 9:24–26; 17:2.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Where could I get help for you?* — 2 Kings 6:26–27
+
+The king as court of last appeal, failing. A woman cries to the king of Israel on the wall, *Help, my lord, O king!*,
+the cry the woman of Tekoa made to David (2 Samuel 14:4), and he answers before hearing her, *If Yahweh doesn't help you,
+where could I get help for you? From the threshing floor, or from the wine press?* (6:27). He hears the case and gives
+no verdict. Solomon, given a case of two mothers and two sons, ruled (1 Kings 3:16–28); this king tears his clothes and
+swears to kill the prophet (6:30–31), and leans on the hand of a captain who disbelieves Yahweh's word (7:2). See
+[[Famine in Besieged Samaria]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source: stored WEB 2 Samuel
+14:4; 1 Kings 3:16–28; 2 Kings 6:26–7:2.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2004,6 +2014,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1, 9–18; *the king has said, "Come down!"*; the frame closed, the
   successor a brother *because he had no son*.
 - [[Jehoram King of Israel]] — 2 Kings 3:1–3; the frame, *twelve years*; a graded verdict; no closing frame.
+- [[Famine in Besieged Samaria]] — 2 Kings 6:26–31; *If Yahweh doesn't help you, where could I get help for you?*; no verdict.
 
 ## Related themes
 
