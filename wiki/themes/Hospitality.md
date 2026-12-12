@@ -236,6 +236,7 @@ See [[The Assembly and the Holy Camp]]. Source: stored WEB Deuteronomy 23:1–14
   ([[The Widow of Zarephath]]); Luke 4:25–26 makes her the example of a foreigner receiving what Israel would not.
 - **2 Kings 4:8–17** — the Shunammite builds a room on the roof for a passing prophet, and is
   promised a son *"at this season, when the time comes round"* — Genesis 18:14's own idiom.
+  See [[The Shunammite's Son]].
 - **Job 31:32** — *"the foreigner has not camped in the street, but I have opened my doors to the
   traveler"*, in Job's oath of clearing: hospitality as the last item a righteous man swears to.
 - **Isaiah 58:7** — *"bring the poor who are cast out to your house"*, the fast God chooses.
@@ -401,6 +402,19 @@ queen keeps eight hundred and fifty prophets of Baal and the Asherah in the open
 [[Elijah and Obadiah]] and [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source:
 stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 17:4, 9; 18:4, 13, 19.
 
+### *A little room on the roof* — 2 Kings 4:8–17
+
+The fullest host in Kings. A woman of Shunem *persuaded* Elisha *to eat bread*, and *as often as he passed by, he turned
+in there to eat bread* (4:8); then, with her husband, she builds *a little room on the roof* with *a bed, a table, a
+chair, and a lamp stand* — table and lampstand together otherwise the furniture of the tabernacle — so that *when he
+comes to us, he can stay there* (4:10). Elisha answers the hospitality as a debt, *you have cared for us with all this
+care. What is to be done for you?* (4:13), and she refuses payment. The son promised her is promised in the words of
+Mamre, *kāʿēṯ ḥayyâ* (Genesis 18:10, 14; 2 Kings 4:16): the founding scene of hospitality rewarded is the template.
+Matthew 10:41, *He who receives a prophet in the name of a prophet will receive a prophet's reward* (WEB checked),
+states the rule. See [[The Shunammite's Son]] and
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]. Source: stored WEB Genesis 18:1–14; 2 Kings
+4:8–17; Exodus 26:35; 40:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -504,6 +518,7 @@ stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 17:4, 9; 18:4, 13, 19.
   first*.
 - [[Elijah and Obadiah]] — 1 Kings 18:4, 13, 19; a hundred prophets fed bread and water in caves; the prophets *who
   eat at Jezebel's table*.
+- [[The Shunammite's Son]] — 2 Kings 4:8–17; bread whenever he passes; *a little room on the roof*; *What is to be done for you?*
 
 ## Related themes
 

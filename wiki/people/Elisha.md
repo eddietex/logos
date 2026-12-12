@@ -152,6 +152,25 @@ or rebuke the creditor. See [[The Widow's Oil]],
 [[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]. Source: stored WEB 2 Kings 1:9–13;
 2:9; 3:11; 4:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *A holy man of God* — 2 Kings 4:8–37
+
+At Shunem he is a guest before he is a wonder-worker: a woman *persuaded him to eat bread*, and he turns in whenever
+he passes; she calls him *a holy man of God* — *ʾîš ʾĕlōhîm qāḏôš*, the phrase in the WLC only here — and builds him a
+room on the roof (4:8–11). He deals with her through [[Gehazi]], offers her a word *to the king, or to the captain of
+the army*, and on Gehazi's *she has no son* promises one in the words of the promise to Sarah, *at this season, when the
+time comes around* (4:12–16). When the son has died and the mother catches his feet at Carmel, he says *Yahweh has
+hidden it from me, and has not told me* (4:27) — the one time in his cycle he says he does not know. His first remedy
+is delegated: girded servant, staff, and no greetings on the way (4:29); it fails (4:31). The mother swears his own
+oath to Elijah, *As Yahweh lives, and as your soul lives, I will not leave you*, and he *arose, and followed her*
+(4:30). In the house he does what Elijah did and more: shuts the door, prays, lies on the child *mouth on his mouth*,
+*stretched himself* — *gāhar*, Elijah's crouch on Carmel — walks the house once, and lies on him again; the flesh warms,
+the child sneezes seven times and opens his eyes (4:32–35). *Take up your son* (4:36). See [[The Shunammite's Son]],
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]],
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]],
+[[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]], and
+[[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]]. Source: stored WEB 1 Kings 17:17–24; 18:42–44; 2 Kings
+2:2–6; 4:8–37; Genesis 18:10–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -177,6 +196,9 @@ He tells Hazael he will be king over Syria
   [[The Campaign Against Moab]]
 - Asked by a prophet's widow for help against a creditor; *What should I do for you?*; the oil poured into borrowed
   vessels; first called *the man of God*; *Go, sell the oil, and pay your debt* — 2 Kings 4:1–7, [[The Widow's Oil]]
+- Fed and lodged by a prominent woman of Shunem in a room on the roof; promises her a son, who is born; *Yahweh has
+  hidden it from me*; sends Gehazi with his staff, which fails; follows the mother home, prays, lies on the dead child,
+  and raises him — 2 Kings 4:8–37, [[The Shunammite's Son]]
 
 ## Appears in
 
@@ -223,6 +245,15 @@ He tells Hazael he will be king over Syria
   of God*.
 - [[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]
 - [[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]]
+- [[The Shunammite's Son]] — 2 Kings 4:8–37; *a holy man of God*; the promise *at this season*; *Yahweh has hidden it
+  from me*; the staff; *mouth on his mouth*; *Take up your son*.
+- [[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]
+- [[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]]
+- [[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]]
+- [[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]
+- [[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]]
+- [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
+- [[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]]
 
 ## Related people
 
@@ -236,6 +267,9 @@ He tells Hazael he will be king over Syria
   sake he speaks (2 Kings 3:13–14)
 - [[Mesha (king of Moab)]] — the king whose land his word gives into the kings' hand (3:18)
 - [[Prophet's Widow (of Elisha's time)]] — who cries to him against the creditor, and to whom he gives the oil (4:1–7)
+- [[Shunammite Woman (of Elisha's time)]] — his hostess at Shunem, whose son he promises and raises (4:8–37)
+- [[Gehazi]] — his servant (4:12–36)
+- [[Shunammite's Son]] — the child he raises (4:34–35)
 
 ## Themes associated
 
@@ -257,3 +291,7 @@ He tells Hazael he will be king over Syria
 - [[War]]
 - [[The Poor and the Vulnerable]]
 - [[Wealth and Possessions]]
+- [[Hospitality]]
+- [[Holiness]]
+- [[Prayer]]
+- [[Life and Death]]

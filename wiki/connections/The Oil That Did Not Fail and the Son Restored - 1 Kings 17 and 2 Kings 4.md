@@ -11,7 +11,7 @@ tags: [connection]
   and her son revived in the upper room (stored WEB)
 - [[The Widow's Oil]] — **2 Kings 4:1–7** — Elisha and a prophet's widow: *a pot of oil* poured into
   borrowed containers until *the oil stopped flowing*
-- **2 Kings 4:8–37** *(not yet ingested; WEB checked)* — Elisha and the Shunammite: a roof room with *a bed*, a son
+- [[The Shunammite's Son]] — **2 Kings 4:8–37** — Elisha and the Shunammite: a roof room with *a bed*, a son
   promised, dead, laid *on the man of God's bed*, and revived
 
 ## Analysis
@@ -73,3 +73,18 @@ man of God* (17:24); here the narrator gives Elisha the title for the first time
 widows begin from *a little oil* — *ʾāsûḵ šāmen*, a noun in the WLC only at 4:2, and the *ṣappaḥaṯ* of 1 Kings 17:12.
 See [[Prophet's Widow (of Elisha's time)]]. Source: stored WEB 1 Kings 17:12–24; 2 Kings 4:1–7. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 4:8–37 now ingested
+
+The second half of Elisha's pair is ingested in [[The Shunammite's Son]], and the table above holds against the stored
+text. Three things it adds. The Shunammite is a hostess before she is a petitioner: she feeds the prophet and builds the
+room (4:8–10), where the widow of Zarephath was commanded to feed Elijah (1 Kings 17:9); her son is the prophet's gift
+(4:16–17), where the widow's was hers already. The raising is the more bodily — *mouth on his mouth, and his eyes on his
+eyes, and his hands on his hands*, and *the child's flesh grew warm* (4:34), which Kings otherwise says only of Abishag
+the Shunammite and the old king (1 Kings 1:2); see
+[[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]]. And the second story begins in the words of
+Genesis 18, not 1 Kings 17: *kāʿēṯ ḥayyâ* (4:16); see
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]. The confession row of the table stays empty: the
+Shunammite *fell at his feet, and bowed herself to the ground* and said nothing (4:37). See
+[[Shunammite Woman (of Elisha's time)]] and [[Shunammite's Son]]. Source: stored WEB 1 Kings 1:2; 17:9–24; 2 Kings
+4:8–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

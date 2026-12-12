@@ -1,0 +1,53 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7
+
+## Passages involved
+
+- [[The Three Visitors and Abraham's Intercession]] — **Genesis 18:17** — *Yahweh said, "Will I hide from Abraham what
+  I do?"* (stored WEB)
+- [[The Shunammite's Son]] — **2 Kings 4:27** — *Leave her alone; for her soul is troubled within her; and Yahweh has
+  hidden it from me, and has not told me* (stored WEB)
+- **2 Kings 5:26; 6:12** *(not yet ingested; stored WEB)* — *Didn't my heart go with you, when the man turned from his
+  chariot to meet you?*; *Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in
+  your bedroom*
+- **Amos 3:7** *(not yet ingested; WEB checked)* — *Surely the Lord Yahweh will do nothing, unless he reveals his
+  secret to his servants the prophets*
+
+## Analysis
+
+**Hidden and told.** Elisha's sentence has two verbs: *heʿlîm*, hiphil of *ʿālam*, *hide*, and *lōʾ higgîḏ*, *did not
+tell*. The hiphil of *ʿālam* is in nine WLC verses: of a people who *hide their eyes* from a man who gives his child
+to Molech (Leviticus 20:4), of a judge who takes a bribe *to blind my eyes* (1 Samuel 12:3), of God who will *hide*
+his eyes from spread hands (Isaiah 1:15), of priests who *have hidden their eyes from my Sabbaths* (Ezekiel 22:26), of
+*Why do you hide yourself in times of trouble?* (Psalm 10:1), *Don't hide your ear from my sighing* (Lamentations 3:56),
+*one who closes his eyes* to the poor (Proverbs 28:27), Job's *Who is this who hides counsel without knowledge?* (Job
+42:3), and here. Only here is the one who hides Yahweh and the one hidden from a prophet. Genesis 18:17 uses a
+different verb, *kāsâ*, *cover*.
+
+**The rule and the exception.** At Mamre Yahweh decides not to hide from Abraham what he is about to do, *since
+Abraham will surely become a great and mighty nation* (18:17–18), and the intercession follows. Amos states as a rule
+that Yahweh *will do nothing, unless he reveals his secret to his servants the prophets* (3:7, WEB checked). Elisha's
+own cycle shows him knowing what is out of sight: Gehazi's errand after Naaman (5:26) and the words of the king of Syria
+*in your bedroom* (6:12). At Carmel the same prophet does not know that the child he promised is dead, and says so,
+and says who hid it.
+
+**What it does in the story.** The admission explains why the mother had to come, why Gehazi misread her, and why the
+first remedy was a staff sent ahead: the prophet does not yet know what he is dealing with. It also places the
+initiative with her. She knows what he does not, and she brings it.
+
+## Significance
+
+- The prophet's knowledge is given, not owned. The text that makes Elisha see chariots of fire (6:17) and read
+  Gehazi's heart (5:26) also records the day Yahweh told him nothing.
+- See [[Elisha]], [[Shunammite Woman (of Elisha's time)]], [[Prophecy and Vision]], and
+  [[The Lifted Face and the Hidden Face - Numbers 6 and Deuteronomy 31]].
+
+Sources: stored WEB Genesis 18:17–18; Leviticus 20:4; 1 Samuel 12:3; 2 Kings 4:27; 5:26; 6:12, 17; Job 42:3; Proverbs
+28:27. WEB Amos 3:7; Psalm 10:1; Isaiah 1:15; Ezekiel 22:26; Lamentations 3:56 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12: 5956 in the hiphil in nine verses (1 Samuel 12:3; 2 Kings 4:27; Ezekiel 22:26; Isaiah 1:15; Job 42:3;
+Lamentations 3:56; Leviticus 20:4; Proverbs 28:27; Psalm 10:1).

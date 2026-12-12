@@ -12,8 +12,8 @@ tags: [connection]
   paid attention* (stored WEB)
 - [[Gideon Throws Down Baal's Altar]] — **Judges 6:31** — *If he is a god, let him contend for himself, because
   someone has broken down his altar!* (stored WEB)
-- **2 Kings 4:31** — Gehazi lays Elisha's staff on the Shunammite's son: *there was no voice and no hearing … The
-  child has not awakened* (WEB checked; not yet ingested)
+- [[The Shunammite's Son]] — **2 Kings 4:31** — Gehazi lays Elisha's staff on the Shunammite's son: *there was no
+  voice and no hearing … The child has not awakened* (stored WEB)
 - **Psalm 115:4–8** — *They have mouths, but they don't speak … They have ears, but they don't hear … Those who make
   them will be like them* (WEB checked; not yet ingested)
 - **Isaiah 46:7** — *one may cry to it, yet it can not answer. It cannot save him out of his trouble* (WEB checked;
@@ -68,3 +68,13 @@ for he is a god* (18:27). Both put Baal's godhood to the test of whether he acts
   bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *qôl*
   + *qešeḇ* only 1 Kings 18:29; 2 Kings 4:31; *yāšēn* + *yāqaṣ* only 1 Kings 18:27; Psalm 78:65; *qešeḇ* otherwise
   only Isaiah 21:7.
+
+### 2 Kings 4:31 now ingested
+
+Read in place in [[The Shunammite's Son]], Gehazi's report *lōʾ hēqîṣ hannāʿar*, *The child has not awakened*, uses
+*hēqîṣ*, the verb Isaiah and Daniel use of the dead waking from the dust (Isaiah 26:19; Daniel 12:2, WEB checked) and
+Job of their not waking (Job 14:12); Elijah's taunt on Carmel used the related *yāqaṣ* of Baal, *perhaps he sleeps and must be awakened*, and it was
+*at noon*, *baṣṣohŏrayim* (1 Kings 18:27) — the hour the child died, *ʿaḏ-haṣṣohŏrayim* (2 Kings 4:20). The
+staff is Elisha's own, carried by his servant, and it is silent as Baal was; the answer comes when the prophet *prayed
+to Yahweh* behind a shut door (4:33). The text does not say the staff was wrong to send. See [[Gehazi]] and
+[[Shunammite's Son]]. Source: stored WEB 1 Kings 18:26–29; 2 Kings 4:20, 29–35; Job 14:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

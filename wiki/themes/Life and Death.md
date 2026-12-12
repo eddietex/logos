@@ -1290,6 +1290,18 @@ and [[The Hope of Resurrection in the Old Testament]]. Source: stored WEB Genesi
 Elisha throws something in and the death is gone. Elijah, taken without dying, is searched for three days and not found
 (2:17). See [[Elisha Heals the Waters of Jericho]]. Source: stored WEB 2 Kings 2:17, 21; 4:40–41.
 
+### *The child's flesh grew warm* — 2 Kings 4:18–37
+
+A child dies of no named cause, *on her knees until noon* (4:20), and is called dead three times by the narrator and
+the servant (4:20, 31, 32). The return is told in the body: mouth, eyes, and hands laid on mouth, eyes, and hands; *the
+child's flesh grew warm*; seven sneezes; *opened his eyes* (4:34–35). *Lie* and *be warm* together are otherwise the
+vocabulary of David's dying (1 Kings 1:1–2) and of Ecclesiastes' *how can one keep warm alone?* (4:11). The servant's
+*The child has not awakened* (4:31) uses *hēqîṣ*, the waking of the dead in Isaiah 26:19 and Daniel 12:2. It is a
+return to this life, the second in Kings after Zarephath (1 Kings 17:22). See [[The Shunammite's Son]],
+[[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]], and
+[[The Hope of Resurrection in the Old Testament]]. Source: stored WEB 1 Kings 1:1–2; 17:17–24; 2 Kings 4:18–37;
+Ecclesiastes 4:11. WEB Isaiah 26:19; Daniel 12:2 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1826,6 +1838,7 @@ Elisha throws something in and the death is gone. Elijah, taken without dying, i
 - [[Elijah at Horeb]] — 1 Kings 19:2–4, 10, 14; *ran for his life*; *It is enough. Now, O Yahweh, take away my life*; *they seek my life*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–11; Elijah taken up by a whirlwind into heaven without dying, as Enoch was taken.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:21; *There shall not be from there any more death*.
+- [[The Shunammite's Son]] — 2 Kings 4:18–37; dead on his mother's knees; *the child's flesh grew warm*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

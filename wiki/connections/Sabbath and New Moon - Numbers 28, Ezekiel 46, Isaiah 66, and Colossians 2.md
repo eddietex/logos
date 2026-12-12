@@ -13,6 +13,8 @@ tags: [connection]
   month's beginning — [[Daily, Sabbath, and New Moon Offerings]].
 - **1 Samuel 20:5, 18, 24–27, 34** — the new moon observed at Saul's court as a two-day royal feast requiring ritual
   cleanness — [[Jonathan's Covenant and the Arrows]].
+- [[The Shunammite's Son]] — **2 Kings 4:23** — *Why would you want go to him today? It is not a new moon or a
+  Sabbath* (stored WEB).
 - **Ezekiel 46:1–7** — the inner east gate opened *"on the Sabbath day … and on the day of the new
   moon"*; the prince's Sabbath offering *"six lambs without defect and a ram without defect"*, and at
   the new moon *"a young bull without defect, and six lambs, and a ram"* (not yet ingested).
@@ -61,3 +63,13 @@ assumed as an ordinary court obligation. Source: stored WEB 1 Samuel 20:5, 18, 2
 The pairing that begins as an offering schedule becomes a shorthand for Israel's whole calendar of
 worship — condemned when emptied, extended to the nations in Isaiah's vision, and relativized in
 Colossians. See [[Sabbath]] and [[Festivals and First Fruits]].
+
+### 2 Kings 4:23 now ingested
+
+The husband's question in [[The Shunammite's Son]] — *maddûaʿ ʾatt hōleḵeṯ ʾēlāyw hayyôm lōʾ-ḥōḏeš wəlōʾ šabbāṯ* —
+assumes that the new moon and the Sabbath were days on which one went to the man of God. It is the only verse in Kings
+with the pair, and the only one in the WLC that ties them to visiting a prophet rather than to offerings or trade (the
+pair is in fourteen WLC verses, including Amos 8:5, Isaiah 1:13, and 66:23, WEB checked). The text does not say what
+was done there; the inference that prophets were consulted on holy days rests on this line alone. Source: stored WEB
+2 Kings 4:22–23. WEB Amos 8:5; Isaiah 1:13 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12: 2320 with 7676 in 14 verses.

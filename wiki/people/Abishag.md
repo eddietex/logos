@@ -37,7 +37,16 @@ is not mentioned again. See [[The Death of Adonijah]] and
 **Not the Shulammite.** The woman of the Song is called *Shulammite* (Song of Solomon 6:13); some readers have connected
 the two names and the two women (recalled, not checked). The texts do not, and the wiki keeps them apart; see
 [[The Woman (Song of Solomon)]]. The *Shunammite* of 2 Kings 4:8–37, who houses Elisha, is another woman of the same
-town.
+town; see [[Shunammite Woman (of Elisha's time)]].
+
+**The other Shunammite.** Kings uses *haššûnammîṯ* only of Abishag (1 Kings 1:3, 15; 2:17, 21, 22) and of Elisha's
+hostess (2 Kings 4:12, 25, 36). *Šāḵaḇ* and *ḥāmam*, *lie down* and *be warm*, stand together in a WLC verse only in
+the plan for Abishag, *let her lie in your bosom, that my lord the king may keep warm* (1 Kings 1:2), in Elisha's
+raising of the Shunammite's son, *lay on the child … and the child's flesh grew warm* (2 Kings 4:34), and in
+Ecclesiastes 4:11. The warmth a woman of Shunem could not keep in an old king, a prophet gives back to a boy of Shunem.
+See [[The Shunammite's Son]] and
+[[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]]. Source: stored WEB 1 Kings 1:1–4; 2 Kings
+4:34; Ecclesiastes 4:11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 See [[Adonijah Exalts Himself]]. Source: stored WEB 1 Kings 1:1–4, 15; 2:17–25; Joshua 19:18; Song of Solomon 6:13.
 Isaiah 22:15 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
@@ -53,12 +62,15 @@ Isaiah 22:15 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WL
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:15; *Abishag the Shunammite was serving the king*.
 - [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; not present; *that he give me Abishag the Shunammite as wife*; *Ask
   for him the kingdom also*.
+- [[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]] — *that my lord the king may keep warm*,
+  beside the Shunammite's son.
 
 ## Related people
 - [[David]] — the king she cherishes and serves
 - [[Adonijah]] — who asks for her as wife (2:17)
 - [[Solomon]] — who refuses the request (2:22)
 - [[Bathsheba]] — who carries the request (2:13–21)
+- [[Shunammite Woman (of Elisha's time)]] — the other woman Kings calls *the Shunammite* (2 Kings 4:12)
 
 ## Themes associated
 - [[Kingship and Empire]]

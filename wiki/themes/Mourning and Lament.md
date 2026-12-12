@@ -593,6 +593,16 @@ master taken alive. The same cry will be said by Joash over the dying Elisha, we
 [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]. Source: stored WEB 2 Samuel 1:11; 2 Kings
 2:12; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Her soul is troubled within her* — 2 Kings 4:20–28
+
+A mother's grief with none of the rite: no torn garment, no dust, no wailing. She lays the dead boy on the prophet's
+bed, shuts the door, says *šālôm* to her husband and to Gehazi, and rides (4:21–26). The grief comes out at the
+prophet's feet: *nap̄šāh mārâ-lāh*, *her soul is bitter* (4:27), Hannah's *bitterness of soul* (1 Samuel 1:10) and
+Job's (Job 3:20; 27:2), and it is a reproach, *Did I ask you for a son, my lord?* (4:28). Elisha forbids it to be pushed
+away: *Leave her alone*. See [[The Shunammite's Son]] and
+[[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]]. Source: stored WEB 1 Samuel 1:10; 2 Kings 4:20–28; Job
+3:20; 27:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -733,6 +743,7 @@ master taken alive. The same cry will be said by Joash over the dying Elisha, we
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:13, 18; *All Israel buried him and mourned for him*.
 - [[Naboth's Vineyard]] — 1 Kings 21:27; torn clothes, sackcloth, fasting, *went softly*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:12; *My father, my father*; the clothes torn in two for a master taken alive.
+- [[The Shunammite's Son]] — 2 Kings 4:27–28; *her soul is troubled within her*; *Did I ask you for a son?*
 
 ## Related themes
 

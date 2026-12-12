@@ -129,6 +129,25 @@ rest* (4:7). The debt is paid, not cancelled, and the prophet is not in the room
 [[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]], and
 [[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]].
 
+[[The Shunammite's Son]] (4:8–37) is the second story of the pair, and the longest Elisha story yet. *A prominent
+woman* of [[Shunem]] feeds Elisha whenever he passes and builds him a furnished room on the roof; she perceives *a holy
+man of God* (4:9, the phrase only here) and, offered a word to the king, answers *I dwell among my own people* (4:13).
+[[Gehazi]], Elisha's servant and here first named, says what she has not: *she has no son, and her husband is old*
+(4:14). Elisha promises a son *at this season, when the time comes around* — *kāʿēṯ ḥayyâ*, in the WLC only here and in
+the promise to Sarah (Genesis 18:10, 14) — and she answers *do not lie to your servant* (4:16); the birth is told in the
+words of Isaac's (4:17; Genesis 21:2). The boy dies on her knees at noon (4:20). She lays him on the prophet's bed,
+shuts the door, tells her husband and Gehazi only *šālôm*, and catches Elisha's feet at [[Carmel (mountain)]]; Elisha
+says *her soul is troubled … and Yahweh has hidden it from me* (4:27), and she: *Did I ask you for a son, my lord?*
+(4:28). She swears Elisha's own oath, *I will not leave you* (4:30). The staff Gehazi lays on the child brings *no voice
+and no hearing* (4:31), Baal's silence on Carmel. Elisha shuts the door, prays, lies on the child mouth to mouth, and
+*the child's flesh grew warm* — *lie* and *warm* together otherwise only of Abishag the Shunammite and in Ecclesiastes
+4:11 — and on the second attempt *the child sneezed seven times, and … opened his eyes* (4:34–35). *Take up your son*
+(4:36). See [[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]],
+[[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]],
+[[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]],
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]], and
+[[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -160,7 +179,7 @@ merge, or reorder them freely.
 - [x] [[Jehoram King of Israel]] — 2 Kings 3:1–3
 - [x] [[The Campaign Against Moab]] — 2 Kings 3:4–27
 - [x] [[The Widow's Oil]] — 2 Kings 4:1–7
-- [ ] The Shunammite's Son — 2 Kings 4:8–37
+- [x] [[The Shunammite's Son]] — 2 Kings 4:8–37
 - [ ] Death in the Pot — 2 Kings 4:38–41
 - [ ] A Hundred Men Fed — 2 Kings 4:42–44
 - [ ] Naaman Healed — 2 Kings 5:1–19
@@ -229,6 +248,12 @@ merge, or reorder them freely.
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
 - [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7)
 - [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
+- [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10)
+- [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
+- [[Holiness]] — *a holy man of God* (4:9)
+- [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35)
+- [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33)
+- [[Mourning and Lament]] — *her soul is troubled within her* (4:27)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -246,6 +271,10 @@ merge, or reorder them freely.
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
 - [[Sons of the Prophets]] — the companies at Bethel and Jericho (2:3–18); one of them dead in debt (4:1)
+- [[Shunammite Woman (of Elisha's time)]] — *a prominent woman*; the roof room; *I dwell among my own people*; *Did I
+  ask you for a son?*; *I will not leave you* (4:8–37)
+- [[Gehazi]] — Elisha's servant, first named; *she has no son*; the staff that does not wake the child (4:12–36)
+- [[Shunammite's Son]] — promised, born, dead on his mother's knees, and raised (4:16–37)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
@@ -253,3 +282,5 @@ merge, or reorder them freely.
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
 - [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
+- [[Shunem]] — where Elisha turns in to eat bread (4:8)
+- [[Carmel (mountain)]] — where the Shunammite finds the man of God (4:25)

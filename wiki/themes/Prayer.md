@@ -711,6 +711,15 @@ again, and the sky gave rain* (James 5:18). Kings and James are both recorded, n
 [[The Drought Ends]]. Source: stored WEB 1 Kings 8:22, 35, 54; 18:42–44. WEB 2 Kings 4:34–35; James 5:17–18 checked at
 bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *He shut the door on them both, and prayed to Yahweh* — 2 Kings 4:33
+
+Elijah's prayer over the widow's son is given in words, twice (1 Kings 17:20–21); Elisha's has none: *wayyiṯpallēl
+ʾel-YHWH*, behind a shut door (4:33), and then the body — mouth, eyes, hands, the crouch (*gāhar*) of Elijah praying on
+Carmel (1 Kings 18:42). The text puts prayer before the raising and does not say what was asked. The staff sent first,
+without prayer, did nothing (4:31). See [[The Shunammite's Son]] and
+[[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]. Source: stored WEB 1 Kings
+17:20–22; 18:42; 2 Kings 4:31–35. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -968,6 +977,7 @@ bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24–37; *call on the name*; *Baal, hear us!*; *Hear me, Yahweh, hear me*.
 - [[The Drought Ends]] — 1 Kings 18:42; *bowed himself down on the earth, and put his face between his knees*; no
   words given.
+- [[The Shunammite's Son]] — 2 Kings 4:33; *shut the door on them both, and prayed to Yahweh*.
 
 ## Related themes
 

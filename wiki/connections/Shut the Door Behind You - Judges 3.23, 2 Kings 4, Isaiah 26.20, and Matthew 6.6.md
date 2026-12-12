@@ -12,7 +12,7 @@ tags: [connection]
   and locked them.* Stored WEB.
 - [[The Widow's Oil]] — **2 Kings 4:4–5** — *Go in and shut the door on you and on your sons, and pour oil into all
   those containers … So she went from him, and shut the door on herself and on her sons.* Stored WEB.
-- **2 Kings 4:21, 33** *(not yet ingested; stored WEB)* — *She went up and laid him on the man of God's bed, and shut
+- [[The Shunammite's Son]] — **2 Kings 4:21, 33** — *She went up and laid him on the man of God's bed, and shut
   the door on him, and went out*; *He went in therefore, and shut the door on them both, and prayed to Yahweh.*
 - **Isaiah 26:20** *(not yet ingested; WEB checked)* — *Come, my people, enter into your rooms, and shut your doors
   behind you. Hide yourself for a little moment, until the indignation is past.*
@@ -47,3 +47,12 @@ Sources: stored WEB Genesis 7:16; Judges 3:23; 1 Kings 18:39; 2 Kings 4:4–5, 2
 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: *sāḡar* (5462) with *deleṯ* (1817) and *baʿaḏ* (1157) only Judges 3:23; 2 Kings 4:4, 5, 33; Isaiah 26:20;
 *sāḡar* with *baʿaḏ* also Genesis 7:16; Judges 3:22; 9:51; 1 Samuel 1:6; 2 Kings 4:21. Matthew not checked in Greek.
+
+### 2 Kings 4:21, 33 now ingested
+
+In [[The Shunammite's Son]] the door is shut twice on the same child. The mother shuts it on him dead and goes out
+(*wattisgōr baʿăḏô*, 4:21, without *deleṯ*); the prophet shuts it on the two of them and prays (*wayyisgōr haddeleṯ
+bəʿaḏ šənêhem*, 4:33). In 2 Kings 4 the shut door is where both wonders happen — oil (4:4–5) and life (4:33–35) — and
+neither is seen by anyone outside it. Jesus at Jairus's house *put them all out* before raising the girl (Mark 5:40, WEB
+checked), the same privacy without the door. Source: stored WEB 2 Kings 4:4–5, 21, 33–35. WEB Mark 5:39–42 checked at
+bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

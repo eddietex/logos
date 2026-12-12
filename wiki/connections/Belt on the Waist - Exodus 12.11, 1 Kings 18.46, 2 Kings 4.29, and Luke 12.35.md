@@ -13,9 +13,9 @@ tags: [connection]
   ran before Ahab* (stored WEB)
 - [[Ahaziah Inquires of Baal Zebub]] — **2 Kings 1:8** — *He was a hairy man, and wearing a leather belt around his
   waist.* … *It's Elijah the Tishbite* (stored WEB)
-- **2 Kings 4:29; 9:1** — Elisha to Gehazi, *Tuck your cloak into your belt, take my staff in your hand, and go your
-  way*; to one of the sons of the prophets, *Put your belt on your waist, take this vial of oil in your hand, and go*
-  (WEB checked; not yet ingested)
+- [[The Shunammite's Son]] — **2 Kings 4:29; 9:1** — Elisha to Gehazi, *Tuck your cloak into your belt, take my
+  staff in your hand, and go your way*; to one of the sons of the prophets, *Put your belt on your waist, take this
+  vial of oil in your hand, and go* (4:29 stored WEB, ingested; 9:1 WEB checked, not yet ingested)
 - **Jeremiah 1:17** — *You therefore put your belt on your waist, arise, and say to them all that I command you* (WEB
   checked; not yet ingested)
 - **Luke 12:35** — *Let your waist be dressed and your lamps burning* (WEB checked; not yet ingested)
@@ -75,3 +75,11 @@ the man who turned his messengers back, and knows him from *a hairy man, and wea
 John the Baptist (Matthew 3:4; Mark 1:6, WEB checked). That line is followed on
 [[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]]. Source: stored WEB 2 Kings 1:7–8.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 4:29 now ingested
+
+In [[The Shunammite's Son]] the girding sends [[Gehazi]] ahead with *my staff in your hand*, the Passover's *your staff
+in your hand* (Exodus 12:11, *maqqel*; here *mišʿeneṯ*), and adds the charge to greet no one on the road; see
+[[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]]. Elijah girded himself and ran before the king with *Yahweh's
+hand* on him (1 Kings 18:46); Elisha's servant is girded and sent, and the errand fails (4:31). The belt marks haste,
+not power. Source: stored WEB Exodus 12:11; 1 Kings 18:46; 2 Kings 4:29–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

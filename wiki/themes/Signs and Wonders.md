@@ -357,6 +357,16 @@ present. Elijah's jars lasted until the rain (1 Kings 17:14); this oil lasts unt
 [[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]. Source: stored WEB Joshua 3:16; 1
 Kings 17:14–16; 2 Kings 4:2–6.
 
+### A son at the set time, and a child raised — 2 Kings 4:8–37
+
+Two wonders in one story. The first is a birth promised and kept to the season, *as Elisha had said to her* (4:17),
+in the words of Isaac's. The second is a raising, and it is the only wonder in the Elisha cycle that fails at the first
+attempt: the staff laid on the face brings *no voice and no hearing* (4:31), and the prophet's own body succeeds only
+on the second stretching (4:34–35). *The child sneezed seven times* — *zārar*, in the WLC only here — the seven of
+Elijah's servant on Carmel (1 Kings 18:43) and of Naaman's dips (2 Kings 5:10, 14). See [[The Shunammite's Son]] and
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]. Source: stored WEB 1 Kings
+18:43; 2 Kings 4:16–35; 5:10, 14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -481,6 +491,7 @@ Kings 17:14–16; 2 Kings 4:2–6.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:24; two bears come out of the woods at the curse.
 - [[The Campaign Against Moab]] — 2 Kings 3:16–22; water without wind or rain; the water *red as blood*.
 - [[The Widow's Oil]] — 2 Kings 4:2–6; oil poured into borrowed vessels until there is no other.
+- [[The Shunammite's Son]] — 2 Kings 4:17, 31–35; the son at the set time; the staff that fails; seven sneezes.
 
 ## Related themes
 

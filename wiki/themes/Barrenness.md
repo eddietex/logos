@@ -124,7 +124,8 @@ See [[Blessing and the Removal of the Nations]]. Source: stored WEB Deuteronomy 
 - **Hannah** — 1 Samuel 1–2. The most fully told: the provocation, the vow, the prayer taken for
   drunkenness, and then Samuel — and a song (2:1–10) that turns her private reversal into a political
   one, *"the barren has borne seven"*, which Mary's Magnificat will take up almost line for line.
-- **The Shunammite** — 2 Kings 4:8–17, and the son given, lost, and raised again.
+- **The Shunammite** — 2 Kings 4:8–17, and the son given, lost, and raised again; never called *barren* — *she has no
+  son, and her husband is old*. See [[The Shunammite's Son]].
 - **Elizabeth** — Luke 1:7, 24–25. *"They had no child, because Elizabeth was barren, and they both
   were well advanced in years"* — the formula of Genesis 11:30 and 18:11 together, deliberately, at
   the opening of the New Testament.
@@ -184,6 +185,16 @@ Yahweh's name ends it: *There shall not be from there any more death or barren w
 [[Elisha Heals the Waters of Jericho]] and
 [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]. Source: stored WEB Exodus 23:26; 2 Kings
 2:19–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### *She has no son, and her husband is old* — 2 Kings 4:14
+
+The Shunammite is in the barren matriarchs' line without the word. *ʿĂqārâ* is not in 2 Kings 4; the want is named by
+someone else, Gehazi, *ʾăḇāl bēn ʾên-lāh*, with God's *ʾăḇāl* to Abraham (Genesis 17:19), and the age is the husband's,
+in Sarah's words (*my lord being old also*, 18:12). She has not asked, and does not want to be deceived (4:16, 28). The
+promise and the birth come in the words of Isaac's, and then the son dies and is raised: the only story in the pattern
+in which the child given is lost and given again. See [[The Shunammite's Son]], [[The Barren Matriarchs]], and
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]. Source: stored WEB Genesis 17:19; 18:9–15; 21:2;
+2 Kings 4:14–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Key passages
 
@@ -282,6 +293,7 @@ Yahweh's name ends it: *There shall not be from there any more death or barren w
 - [[The Announcement of Samson's Birth]] — Judges 13:2–3, 24; Manoah's barren wife, the annunciation, and Samson's birth.
 - [[The Birth of Obed]] — Ruth 4:13; *Yahweh enabled her to conceive* after a marriage in Moab with no child reported.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:19–21; *the land is barren*, *məšakkāleṯ*, *bereaving*; *no more … barren wasteland*.
+- [[The Shunammite's Son]] — 2 Kings 4:14–17; *she has no son, and her husband is old*; the son at the set time.
 
 ## Related themes
 

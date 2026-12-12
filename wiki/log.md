@@ -37668,3 +37668,101 @@ at 2:9, 10; 4:3, 28; 6:5; 8:6; 3332 in Kings at 1 Kings 7:16, 24, 33, 46; 18:34;
 and 26 further verses for Elisha to 13:19; 7999 in Exodus 21:34–22:14. WEB from the stored books; Isaiah 24:2; 26:20;
 50:1; Jeremiah 15:10; Nehemiah 5:5, 7; Psalm 109:11; Matthew 6:6; 18:25; Mark 10:51 checked at bible-api.com; nothing
 fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 4.8-37 — The Shunammite's Son
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 4:8–37.
+Created [[The Shunammite's Son]]: *ʾiššâ ḡəḏôlâ* (of a woman only here); *hinnēh-nāʾ yāḏaʿtî* (only Genesis 12:11; 2
+Kings 4:9; 5:15); *ʾîš ʾĕlōhîm qāḏôš* (only here); *ʿăliyyaṯ-qîr* (only here) furnished with bed, table, chair, and
+lampstand — table with lampstand otherwise tabernacle and temple furniture; *ḥāraḏ ḥărāḏâ* as a host's care; *I dwell
+among my own people* against 8:1–6; Gehazi's *ʾăḇāl bēn* (only here and Genesis 17:19) and *her husband is old*
+(Genesis 18:12); *kāʿēṯ ḥayyâ* (only Genesis 18:10, 14; 2 Kings 4:16, 17) and the birth in Isaac's words (Genesis
+21:2); *do not lie*, *kāzaḇ* (Numbers 23:19); the death at noon on her knees (*yāšaḇ* + *birkayim* only here; noon the
+hour of 1 Kings 18:27); the shut door; *not a new moon or a Sabbath*; *šālôm* twice over a dead son; *ḥāzaq bəraḡlāyw*
+(only here); *nap̄šāh mārâ-lāh* (*mārar* + *nep̄eš* only here, Job 27:2, Isaiah 38:17; Hannah's *mar nep̄eš*); *Yahweh has
+hidden it from me* (hiphil *ʿālam*, nine verses); *tašleh* (hiphil *šālâ* only here); the girding, the staff
+(*mišʿeneṯ*, eleven verses), and *don't greet him* (*bāraḵ* + *ʿānâ* only here; Luke 10:4); the oath of 2:2–6 and
+*wayyāqom wayyēleḵ ʾaḥăreyhā* (the sequence only here and 1 Kings 19:21); *no voice and no hearing* (Baal's silence) and
+*hēqîṣ*; the prayer without words; mouth, eyes, hands; *gāhar*; *ḥāmam* + *šāḵaḇ* (only 1 Kings 1:2; 2 Kings 4:34;
+Ecclesiastes 4:11); *zārar* (only here) seven times; *Take up your son*; *fell at his feet* (Abigail, Esther).
+
+New: people [[Shunammite Woman (of Elisha's time)]], [[Gehazi]], and [[Shunammite's Son]]; connections
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]] (`verbal-parallel`),
+[[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]] (`verbal-parallel`),
+[[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]] (`verbal-parallel`),
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]] (`thread`), and
+[[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]] (`thread`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Hospitality, Barrenness, Holiness, Life
+and Death, Prayer, Mourning and Lament; key people the Shunammite, Gehazi, and her son; key places Shunem and Carmel);
+people [[Elisha]] (new section, timeline, appears in, related people, four themes), [[Abishag]] (the 2 Kings 4 mention
+linked; new paragraph on the two Shunammites; appears in; related people), [[Sarah]] and [[Hannah]] (new section,
+appears in, related people each), and [[Widow of Zarephath's Son]] (mention linked; appears in; related people);
+places [[Shunem]] (the "not yet ingested" note replaced; new section; appears in, related places, events) and
+[[Carmel (mountain)]] (new section; appears in, related places, events); themes [[Hospitality]] (new section; key passage; the
+existing 2 Kings 4:8–17 bullet under Development linked), [[Barrenness]] (new section; overview bullet linked; key passage),
+[[Holiness]], [[Life and Death]], [[Prayer]], [[Signs and Wonders]], and [[Mourning and Lament]] (new section and key
+passage each); connections [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]],
+[[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]],
+[[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]],
+[[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]], and
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]] (unlinked "not yet ingested"
+entries replaced with the passage link; new section each), [[The Barren Matriarchs]] and
+[[Sabbath and New Moon - Numbers 28, Ezekiel 46, Isaiah 66, and Colossians 2]] (passage added to the list; new section
+each), [[The Hope of Resurrection in the Old Testament]] (passage added; new section),
+[[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]],
+[[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]], and [[Is Anything Too Hard for Yahweh]]
+(new section each); passage [[The Three Visitors and Abraham's Intercession]] (its 2 Kings 4:8–17 cross-reference
+linked). Indexes: [[books/index|Books]] (2 Kings 8 / 58); people (Elisha and Abishag revised in A–E; Gehazi new, Hannah
+revised in F–M; Shunammite Woman and Shunammite's Son new, Sarah and Widow of Zarephath's Son revised in N–Z); places
+(Shunem, Carmel (mountain)); connections (Bitter of Soul new, As Yahweh Lives, Belt on the Waist, The Barren Matriarchs
+revised in A–C; Greet No One new, He Gave Him and The Hope of Resurrection revised in D–H; If Two Lie Together new, Is
+Anything Too Hard, Is It Well, No Voice, Now I Know revised in I–N; The Oil That Did Not Fail, Sabbath and New Moon,
+Shut the Door revised in O–S; When the Season Comes Round and Yahweh Has Hidden It new in T–Z); seven theme rows; and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 634 passages, 596 people, 688 places, 88 themes, 1352
+connections).
+
+Judgment calls: boundary kept as planned, 4:8–37 — 4:38 opens a new scene at Gilgal; the sequel at 8:1–6 stays its own
+pericope. Title kept from the plan; no collision. The woman given a page as [[Shunammite Woman (of Elisha's time)]]:
+unnamed, known by the gentilic Kings also gives [[Abishag]], so a bare *The Shunammite* would be ambiguous; qualified by
+the prophet she appears with, on the model of [[Prophet's Widow (of Elisha's time)]]. The boy as [[Shunammite's Son]],
+on the model of [[Widow of Zarephath's Son]]. [[Gehazi]] given a page now, at his first appearance; the unnamed servant
+of 4:43 is noted there as very likely him, not asserted. No pages for the husband or the two servants (on her page).
+[[God]] not revised, as for the last several pericopes. Themes chosen: Hospitality, Barrenness, Holiness, Life and
+Death, Prayer, Signs and Wonders, Mourning and Lament. Linked from new pages but not revised: [[Abram in Egypt]],
+[[Circumcision, the Sign of the Covenant]], [[The Birth of Isaac and the Sending of Hagar]],
+[[Hannah Asks Yahweh for a Son]], [[David, Nabal, and Abigail]], [[Adonijah Exalts Himself]], [[Elijah on Mount Carmel]],
+[[The Drought Ends]], and [[The Widow of Zarephath]] (its forward notes on 2 Kings 4:10–11, 34–35 already agree with the
+stored text). [[Isaac]], [[Eli]], [[Abigail (wife of David)]], [[Abraham]], and [[David]] linked from new pages, not
+revised.
+
+Flagged, recorded, and left open: why the staff failed, why the raising took two attempts, the cause of the boy's
+death, and whether the husband ever learned of it — the text says none of these. Reported, not adopted: sunstroke; that
+Gehazi disobeyed the charge not to greet; that the mother's trust was in the prophet and not the staff; resuscitation
+readings of 4:34; the Shunem–Carmel distance (25–30 km) and Nain's position across the hill of Moreh; the meaning of
+*Gehazi*; that Luke 10:4 echoes the Greek of 2 Kings 4:29. No contradiction with an existing page found; the "context
+is recalled" note on the Is It Well page is now checked and holds.
+
+Translation notes, not contradictions between pages: Ketiv *ʾty* / Qere *ʾatt* at 4:16 and 4:23; Ketiv *hlkty* / Qere
+*hōleḵeṯ* at 4:23; Ketiv *kpw* / Qere *kappāyw* at 4:34; the WEB follows the Qere. *Gēḥăzî* is written with and without
+*yod* in the chapter. WEB and WLC agree in versification for 4:8–37.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 6256 + 2416 in sequence only Genesis 18:10, 14; 2 Kings 4:16,
+17; 4150 + 2088 only Genesis 17:21; 2 Kings 4:16, 17; 61 with 1121 only Genesis 17:19; 2 Kings 4:14; 802 + 1419 only 2
+Kings 4:8; Nehemiah 5:1; 5944 + 7023 only 2 Kings 4:10; 4296 + 7979 + 3678 + 4501 only 2 Kings 4:10; 7979 with 4501 in
+eight verses (Exodus 26:35; 30:27; 31:8; 40:4, 24; Numbers 3:31; 2 Chronicles 13:11; 2 Kings 4:10); 2729 with 2731 at
+Genesis 27:33; 1 Samuel 14:15; 2 Kings 4:13; Ezekiel 26:16; 6918 with 376 and 430 at 2 Kings 4:9 (and, not as a phrase,
+Leviticus 21:7; 1 Samuel 6:20); 2263 in twelve verses; 3576 in the piel in twelve; 1290 with 3427 only 2 Kings 4:20;
+2320 with 7676 in fourteen; 7323 with 7125 at Genesis 18:2; 24:17; 29:13; 33:4; 2 Kings 4:26; 5:21; Jeremiah 51:31;
+Psalm 59:5; 2388 with 7272 only 2 Kings 4:27; 1920 in eleven verses; 5315 with 4843 only 2 Kings 4:27; Isaiah 38:17;
+Job 27:2; 5315 with 4751 in thirteen; 5956 in the hiphil in nine; 7952 in the hiphil only 2 Kings 4:28; 1288 with 3808
+and 6030 only 2 Kings 4:29; 2296 with 4975 in eight; 4938 in eleven; 6965 + 3212 + 310 in sequence only 1 Kings 19:21;
+2 Kings 4:30; 7182 only 1 Kings 18:29; 2 Kings 4:31; Isaiah 21:7; 6974 in 22 verses; 1457 only 1 Kings 18:42; 2 Kings
+4:34, 35; 2552 with 7901 only 1 Kings 1:2; 2 Kings 4:34; Ecclesiastes 4:11; 2552 with 1320 only 2 Kings 4:34; Isaiah
+44:16; 2237 only 2 Kings 4:35; 6491 with 5869 in sixteen; 5307 with 7272 in ten; 7767 only 1 Kings 1:3, 15; 2:17, 21,
+22; 2 Kings 4:12, 25, 36. WEB from the stored books; Psalm 10:1; 23:4; Isaiah 1:13, 15; 26:19; 38:15–17; 44:16;
+Ezekiel 22:26; 27:31; Lamentations 3:56; Daniel 12:2; Amos 3:7; 8:5; Esther 8:3; Matthew 10:41; 28:9; Mark 5:39–42;
+Luke 4:25–27; 7:11–17; 8:52–55; 9:54; 10:1–5, 17; John 11:11–14; Acts 20:9–12; Hebrews 11:35 checked at
+bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
+pages).

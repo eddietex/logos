@@ -24,7 +24,7 @@ mother* with *Behold, your son lives* (17:23). He does not speak.
 
 Whether he had died is flagged on [[The Widow of Zarephath]]: the text says his breath was gone and his soul returned;
 a reading that he was only near death is recalled and not adopted. Hebrews 11:35, *Women received their dead by
-resurrection*, reads it as a raising. The Shunammite's son (2 Kings 4:18–37) and the widow's son at Nain (Luke
+resurrection*, reads it as a raising. The [[Shunammite's Son]] (2 Kings 4:18–37, [[The Shunammite's Son]]) and the widow's son at Nain (Luke
 7:11–17) repeat the pattern. See [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]],
 [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]], and [[The Hope of Resurrection in the Old Testament]].
 Source: stored WEB Joshua 11:11; 1 Kings 17:12–24. WEB 2 Kings 4:18–37; Luke 7:11–17; Hebrews 11:35 checked at
@@ -44,12 +44,14 @@ bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]]
 - [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]
 - [[The Hope of Resurrection in the Old Testament]]
+- [[The Shunammite's Son]] — 2 Kings 4:18–37; the second son raised, in the same upper room and bed pattern.
 
 ## Related people
 
 - [[Widow of Zarephath (of Elijah's time)]] — his mother
 - [[Elijah the Tishbite]] — who carries him up, prays, and gives him back (17:19–23)
 - [[Abijah (son of Jeroboam)]] — the sick son in 1 Kings 14 for whom a prophet's word was death (14:12, 17)
+- [[Shunammite's Son]] — the second son raised, by Elisha (2 Kings 4:32–35)
 
 ## Themes associated
 

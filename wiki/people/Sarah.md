@@ -381,6 +381,17 @@ exemplar. Genesis returns to her name three more times, always as an occupant of
 Isaiah 51:2 pairs her with Abraham as the two the nation is told to look back to. None of that is
 legible from Genesis 11, where she is a name, a marriage, and an absence.
 
+### Her promise in another woman's story — 2 Kings 4:14–17
+
+Kings tells the promise to Elisha's hostess at Shunem in Sarah's words. *ʾĂḇāl* with *bēn*, *No, but … a son*, is in
+the WLC only in God's answer to Abraham (Genesis 17:19) and Gehazi's *Most certainly she has no son* (2 Kings 4:14);
+*her husband is old* is Sarah's *my lord being old also* (18:12); the woman *stood in the door* where Sarah *heard in
+the tent door* (18:10); *kāʿēṯ ḥayyâ*, *when the season comes round*, is only Genesis 18:10, 14 and 2 Kings 4:16, 17;
+and the birth, *conceived, and bore a son … as Elisha had said*, is Isaac's (21:2). Where Sarah laughed, the
+Shunammite says *do not lie to your servant*. See
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]] and [[The Shunammite's Son]]. Source: stored WEB
+Genesis 17:19–21; 18:9–15; 21:1–2; 2 Kings 4:14–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Abram; her parentage withheld where Milcah's is given — Genesis 11:29,
@@ -480,6 +491,8 @@ stopped. See [[A Wife for Isaac]] and [[Rebekah]].
   that turns her husband's twelve great-grandsons into tribes**, and **the field she was the occasion
   of buying** (23:1–20) **is the only ground the family owns when it does.** See
   [[Buried at Machpelah - The Six Graves of Genesis]]
+- [[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]] — her promise and Isaac's birth, retold for
+  the Shunammite.
 
 ## Related people
 
@@ -504,6 +517,7 @@ stopped. See [[A Wife for Isaac]] and [[Rebekah]].
 - [[Rebekah]] — her successor, named in the genealogy four verses before her own death notice, and
   brought into her tent at 24:67 in the same verse that says Isaac was comforted after his mother's
   death — the only thing the book ever puts between the two women
+- [[Shunammite Woman (of Elisha's time)]] — promised a son in Sarah's words (2 Kings 4:16–17)
 
 ## Themes associated
 

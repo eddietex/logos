@@ -42,3 +42,13 @@ listened to the voice of Elijah* (17:20–22). Jesus *touched the coffin* and sa
 Sources: stored WEB 1 Kings 17:10–24. WEB Luke 4:25–26; 7:11–17; Hebrews 11:35 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files,
 2026-12-11.
+
+### 2 Kings 4:36 now ingested
+
+In [[The Shunammite's Son]] Elisha does not hand the child over; he has Gehazi call the mother and says *śəʾî ḇənēḵ*,
+*Take up your son* (4:36), and she *picked up her son, and went out* (4:37). Of the three raisings of an only or
+promised son, only Elijah's and Jesus' have the giving (*nāṯan*; *edōken*, recalled), and only Elijah's has a word of
+life, *your son lives*. Nain, where Luke sets the third, is commonly placed a few kilometres from Shunem across the hill
+of Moreh (reported, not checked) — the reason this page's opening calls Zarephath's scene *closer than Shunem*. See
+[[Shunammite's Son]]. Source: stored WEB 1 Kings 17:23; 2 Kings 4:36–37. WEB Luke 7:11–17 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12; Luke's Greek not checked.

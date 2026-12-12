@@ -454,7 +454,8 @@ the sparing of the place he argued for.
   visitor who refuses it and will not give his name.
 - 2 Kings 4:8–17 — the Shunammite: hospitality to a passing holy man, *"at this season, when the
   time comes round, you will embrace a son"*, and the woman's disbelief. Genesis 18 with the parts
-  rearranged.
+  rearranged. Now ingested: [[The Shunammite's Son]]; see
+  [[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]].
 - Jeremiah 5:1 — *"if you can find a man, if there is anyone who does justly … then I will pardon
   her"*: Abraham's question taken down to one.
 - Ezekiel 14:12–20 — Noah, Daniel, and Job in a condemned land, delivering *"but their own souls"*:

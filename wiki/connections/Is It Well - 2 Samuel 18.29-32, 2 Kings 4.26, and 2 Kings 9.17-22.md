@@ -11,7 +11,7 @@ tags: [connection]
   lifted up his eyes, and looked, and, behold, a man running alone* (18:24); *I think the running of the first one is like
   the running of Ahimaaz the son of Zadok* (18:27); *Ahimaaz called, and said to the king, "All is well"* (18:28); *The
   king said, "Is it well with the young man Absalom?"* (18:29, 32). Stored WEB.
-- **2 Kings 4:26** *(not yet ingested; WEB checked)* — *Please run now to meet her, and ask her, 'Is it well with you? Is
+- [[The Shunammite's Son]] — **2 Kings 4:26** — *Please run now to meet her, and ask her, 'Is it well with you? Is
   it well with your husband? Is it well with your child?'" She answered, "It is well."*
 - **2 Kings 9:17–22** *(not yet ingested; WEB checked)* — *Now the watchman was standing on the tower in Jezreel, and he
   spied the company of Jehu as he came, and said, "I see a company." Joram said, "Take a horseman, and send to meet them,
@@ -75,3 +75,14 @@ David's charge to Solomon names the same act in the same word: Joab *shed the bl
 1 Kings 2:5, WEB checked). Of the fourteen uses, this and the day of Jehu (2 Kings 9) are the two where the question is a
 prelude to a killing. See [[The Kisses of an Enemy - 2 Samuel 20.9, Proverbs 27.6, and Matthew 26.49]]. Source: stored
 WEB 2 Samuel 20:9–10. WEB 1 Kings 2:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Kings 4:26 now ingested
+
+Read in place in [[The Shunammite's Son]], the context recalled above holds: the boy *sat on her knees until noon, and
+then died*, and she laid him on the man of God's bed and shut the door (4:20–21, stored WEB). She says *šālôm* twice,
+not once: first to her husband, who asks why she is going *today*, when *It is not a new moon or a Sabbath* — WEB *It's
+alright* (4:23) — and then to Gehazi's three questions, *It is well* (4:26). Gehazi's *rûṣ-nāʾ liqrāʾṯāh*, *run now to
+meet her*, has the runner going out to the one who comes, as Abraham *ran to meet* his visitors (Genesis 18:2). In this
+scene alone of the three, the one who says *šālôm* over a death says it to keep the news for the one who can answer
+it. See [[Shunammite Woman (of Elisha's time)]] and [[Gehazi]]. Source: stored WEB Genesis 18:2; 2 Kings 4:20–28.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

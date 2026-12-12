@@ -74,6 +74,16 @@ has six. See [[The Sins of Eli's Sons]] and [[The Barren Matriarchs]].
 
 Source: stored WEB 1 Samuel 2:5, 19–21; Genesis 21:1. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+### *Bitterness of soul* beside the Shunammite — 2 Kings 4:27
+
+Hannah's *mārat nāp̄eš*, *bitterness of soul* (1 Samuel 1:10), comes back in Elisha's word for the Shunammite at
+Carmel, *nap̄šāh mārâ-lāh*, *her soul is troubled within her* (2 Kings 4:27). Both women are misread by the holy man's
+house — Eli takes Hannah for drunk (1:13–14), Gehazi comes *to thrust her away* — and both answer *No, my lord* (1:15;
+2 Kings 4:16). Hannah asked for her son and gave him to Yahweh; the Shunammite did not ask, and has hers given back.
+Hannah's *Yahweh kills, and makes alive* (2:6) is the Shunammite's story in one line. See
+[[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]] and [[The Shunammite's Son]]. Source: stored WEB
+1 Samuel 1:10–17; 2:6; 2 Kings 4:16–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Barren, provoked by her rival at Shiloh year by year — 1 Samuel 1:2–8.
@@ -88,6 +98,7 @@ Source: stored WEB 1 Samuel 2:5, 19–21; Genesis 21:1. Hebrew WLC (OpenScriptur
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:1–28.
 - [[The Song of Hannah]] — 1 Samuel 2:1–10.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:19–21.
+- [[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]] — *bitterness of soul*, beside the Shunammite.
 
 ## Related people
 
@@ -97,6 +108,7 @@ Source: stored WEB 1 Samuel 2:5, 19–21; Genesis 21:1. Hebrew WLC (OpenScriptur
 - [[Samuel]] — her son, asked and given
 - [[Sarah]], [[Rebekah]], [[Rachel]], [[Manoah's Wife]] — the barren wives before her
 - [[Leah]] — who also said *Yahweh has looked at my affliction* (Genesis 29:32)
+- [[Shunammite Woman (of Elisha's time)]] — *her soul is troubled within her*; *No, my lord* (2 Kings 4:16, 27)
 
 ## Themes associated
 

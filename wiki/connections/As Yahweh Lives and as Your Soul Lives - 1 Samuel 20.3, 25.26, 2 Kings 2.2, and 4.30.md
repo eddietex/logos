@@ -13,7 +13,7 @@ tags: [connection]
   Yahweh has withheld you from blood guiltiness …* (stored WEB)
 - [[Elijah Taken Up to Heaven]] — **2 Kings 2:2, 4, 6** — Elisha to Elijah, three times: *As Yahweh lives, and as your
   soul lives, I will not leave you* (stored WEB)
-- **2 Kings 4:30** *(not yet ingested; stored WEB)* — the Shunammite to Elisha: *As Yahweh lives, and as your soul
+- [[The Shunammite's Son]] — **2 Kings 4:30** — the Shunammite to Elisha: *As Yahweh lives, and as your soul
   lives, I will not leave you.* *So he arose, and followed her.*
 - [[David and Bathsheba]] — **2 Samuel 11:11** — Uriah to David, without Yahweh's name: *As you live, and as your soul
   lives, I will not do this thing!* (stored WEB)
@@ -44,3 +44,13 @@ succession, *I will not fail you nor forsake you* (Joshua 1:5; see
 
 Source: stored WEB Joshua 1:5; Ruth 1:16; 1 Samuel 20:3; 25:26; 2 Samuel 11:11; 2 Kings 2:2, 4, 6; 4:29–30. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12; occurrence claims cover those files.
+
+### 2 Kings 4:30 now ingested
+
+In [[The Shunammite's Son]] the oath answers a dismissal: Elisha has just sent Gehazi ahead with the staff (4:29), and
+the mother refuses to go home with the servant. Like Abigail, who also *fell at his feet* (1 Samuel 25:24), she swears
+it to the man on whom her household's life depends; like Elisha at 2:2–6, she is refusing to be left behind. *So he
+arose, and followed her* — *wayyāqom wayyēleḵ ʾaḥăreyhā*: *arose, went, after* in sequence is in the WLC only here and
+at Elisha's call, *he arose, and went after Elijah* (*wayyāqom wayyēleḵ ʾaḥărê ʾēliyyāhû*, 1 Kings 19:21). See [[Shunammite Woman (of Elisha's time)]]. Source: stored WEB 1 Samuel 25:24–26; 1 Kings 19:21; 2
+Kings 2:2–6; 4:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 6965, 3212, 310 in sequence only
+1 Kings 19:21; 2 Kings 4:30.

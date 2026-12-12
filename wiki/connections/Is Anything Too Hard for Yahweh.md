@@ -111,3 +111,12 @@ Source: stored WEB Genesis 18:14; Judges 13:18–19; Hebrew WLC (OpenScriptures 
   or a deed attached — *at the set time*, a sealed deed in a jar, a child named before conception.
   Genesis 18:14 is a defence of a specific word, and the second half of the verse is the appointment
   it is defending.
+
+### 2 Kings 4:16–17 — the appointment kept for another woman
+
+The second half of Genesis 18:14, *At the set time I will return to you, when the season comes round*, is reused in 2
+Kings 4:16–17, where Elisha promises the Shunammite a son *at this season, when the time comes around*, and she bears
+him *at that season … as Elisha had said*. *Kāʿēṯ ḥayyâ* is in the WLC only in those four verses. The question *Is
+anything too hard?* is not repeated there; the appointment is. See [[The Shunammite's Son]] and
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]. Source: stored WEB Genesis 18:10–14; 2 Kings
+4:16–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

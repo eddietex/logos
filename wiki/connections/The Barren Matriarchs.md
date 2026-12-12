@@ -23,6 +23,7 @@ tags: [connection]
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:21; *Yahweh visited Hannah*; three sons and two daughters
 - Psalm 113:9; Isaiah 54:1; Galatians 4:27 — the barren woman as a figure for the people
 - [[The Birth of Obed]] — Ruth 4:13; *Yahweh enabled her to conceive* (Ruth is not called barren)
+- [[The Shunammite's Son]] — 2 Kings 4:14–17; *she has no son, and her husband is old* (not called barren)
 
 ## Analysis
 
@@ -144,6 +145,17 @@ daughters* after Samuel (2:21), when *Yahweh visited Hannah*, the verb of *Yahwe
 (Genesis 21:1, *pāqaḏ*, WLC); see [[The Sins of Eli's Sons]]. See [[The Song of Hannah]] and
 [[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]]. Source: stored WEB 1 Samuel 2:4–6,
 21. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
+
+### 2 Kings 4:14–17 read in place — no son, and the husband old
+
+The Shunammite is not called *ʿăqārâ*, and the want is named not by her but by Gehazi: *ʾăḇāl bēn ʾên-lāh wəʾîšāh
+zāqēn*, *Most certainly she has no son, and her husband is old* (4:14). Every term is Genesis's — *ʾăḇāl* with *bēn* is
+otherwise only God's *No, but Sarah … will bear you a son* (Genesis 17:19), *zāqēn* is Sarah's objection about Abraham
+(18:12) — but this time the age is the husband's and not the woman's, and the woman has not asked. The promise is the
+prophet's, and the birth is told in Isaac's words (4:17; Genesis 21:2). The pattern then goes where none of the others
+go: the son dies and is given back (4:20–37). See [[The Shunammite's Son]] and
+[[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]. Source: stored WEB Genesis 17:19; 18:12; 21:2; 2
+Kings 4:14–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Significance
 

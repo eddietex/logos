@@ -67,6 +67,16 @@ of Elijah's contest and of the cloud from the sea is Elisha's next stage; the te
 It is where the Shunammite will come to *the man of God to Mount Carmel* when her son has died (4:25). See
 [[Elisha Mocked at Bethel]]. Source: stored WEB 1 Kings 18:19–46; 2 Kings 2:25; 4:25.
 
+### *She came to the man of God to Mount Carmel* — 2 Kings 4:25–30
+
+The Shunammite rides from [[Shunem]] to find Elisha *to Mount Carmel*, *ʾel-har hakkarmel* (4:25); he sees her *afar
+off* and sends Gehazi running to meet her, and she catches his feet *at the hill*, *ʾel-hāhār* (4:27). The text gives
+no reason for his being there; after 2:25 it is where Elisha is found. The mountain of Elijah's fire and of his crouch
+in prayer (1 Kings 18:38, 42) is where Elisha learns that the child is dead, and from it he goes down to stretch
+himself over the boy with Elijah's verb, *gāhar* (2 Kings 4:34–35; 1 Kings 18:42). See [[The Shunammite's Son]].
+Source: stored WEB 1 Kings 18:38–42; 2 Kings 2:25; 4:25–35. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
 ## Appears in
 
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48; Asher’s border.
@@ -76,6 +86,7 @@ It is where the Shunammite will come to *the man of God to Mount Carmel* when he
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; the contest, Yahweh's altar repaired, the fire.
 - [[The Drought Ends]] — 1 Kings 18:41–46; *the top of Carmel*; the cloud seen from it, rising out of the sea.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:25; Elisha's stage between Bethel and Samaria.
+- [[The Shunammite's Son]] — 2 Kings 4:25–27; where the Shunammite finds the man of God.
 
 ## Related places
 
@@ -84,6 +95,7 @@ It is where the Shunammite will come to *the man of God to Mount Carmel* when he
 - [[The Great Sea]] — *look toward the sea*, from its top (1 Kings 18:43–44)
 - [[Jezreel]] — where Ahab rides down to in the rain (1 Kings 18:45–46)
 - [[Bethel]] and [[Samaria]] — the stages before and after it in Elisha's return (2 Kings 2:23–25)
+- [[Shunem]] — the Shunammite's town, from which she rides to Carmel (2 Kings 4:24–25)
 
 ## Events here
 
@@ -94,3 +106,5 @@ No event at this site is narrated in the ingested Song passage.
   [[Elijah on Mount Carmel]]
 - Elijah bows on its top; the cloud like a man's hand is seen from it — 1 Kings 18:42–44, [[The Drought Ends]]
 - Elisha goes there from Bethel, and from there returns to Samaria — 2 Kings 2:25, [[Elisha Mocked at Bethel]]
+- The Shunammite comes to Elisha there, catches his feet, and will not leave him — 2 Kings 4:25–30,
+  [[The Shunammite's Son]]

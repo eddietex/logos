@@ -897,6 +897,15 @@ my sight* (9:7). In the WLC Yahweh says *hiqdaštî* also of the firstborn (Numb
 1:5, recalled, not checked). See [[Yahweh Appears to Solomon Again]]. Source: stored WEB Numbers 3:13; 8:17; 1 Kings 8:64; 9:3, 7. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *A holy man of God* — 2 Kings 4:9
+
+*ʾÎš ʾĕlōhîm qāḏôš hûʾ* — the only time in the WLC that a *man of God* is called *holy*, and the only time Kings calls a
+prophet *qāḏôš*. It is not the narrator's verdict but a woman's perception, *See now, I perceive* (4:9), and what she
+does with it is domestic: a room on the roof with a bed, a table, a chair, and a lampstand (4:10). Holiness here is
+recognized in a man passing by and given a place to stay. The same story shows the holy man's limits — *Yahweh has
+hidden it from me* (4:27) — and the holy man's bed is where the dead child is laid (4:21). See
+[[The Shunammite's Son]]. Source: stored WEB 2 Kings 4:9–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1107,6 +1116,7 @@ my sight* (9:7). In the WLC Yahweh says *hiqdaštî* also of the firstborn (Numb
 - [[The Building of the Temple]] — 1 Kings 6:16, 19–22; *the most holy place*; the gold-lined cube for the ark.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:64; the king consecrates the middle of the court for the offerings.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3, 7; *I have made this house holy*, and the holy house threatened.
+- [[The Shunammite's Son]] — 2 Kings 4:9; *a holy man of God*.
 
 ## Related themes
 

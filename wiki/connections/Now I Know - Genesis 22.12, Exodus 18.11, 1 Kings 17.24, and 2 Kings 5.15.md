@@ -53,3 +53,12 @@ Sources: stored WEB Genesis 22:12; Exodus 5:2; 18:8–11; Judges 17:13; 18:20–
 20:6; Luke 4:25–27 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad
 Codex (OpenScriptures morphhb), all 39 files, 2026-12-11: the surface text *ʿttâ (zh) ydʿty* at Genesis 22:12; Exodus
 18:11; Judges 17:13; 1 Kings 17:24; Psalm 20:7; *hnh-nʾ ydʿty* at Genesis 12:11; 2 Kings 4:9; 5:15.
+
+### 2 Kings 4:9 now ingested
+
+The middle verse of the *hinnēh-nāʾ yāḏaʿtî* trio is the Shunammite's, in [[The Shunammite's Son]]: *See now, I
+perceive that this is a holy man of God who passes by us continually* (4:9). The widow of Zarephath said *Now I know
+that you are a man of God* after her son was raised (1 Kings 17:24); the Shunammite says it before anything has been
+done for her, and after her son is raised she says nothing at all (4:37). Naaman's *See now, I know* (5:15) comes after
+his healing, like the widow's. See [[Shunammite Woman (of Elisha's time)]]. Source: stored WEB 1 Kings 17:24; 2 Kings
+4:9, 37; 5:15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

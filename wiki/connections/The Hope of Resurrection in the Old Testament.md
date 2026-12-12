@@ -24,6 +24,9 @@ tags: [connection]
   life, not a resurrection to a new one, and Hebrews 11:35 counts it among those who *received their dead by
   resurrection*. See [[The Widow of Zarephath]] and
   [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]].
+- **2 Kings 4:18–37** — the Shunammite's son: *the child's flesh grew warm … the child sneezed seven times, and the
+  child opened his eyes* (4:34–35); the second raising, and like the first a return to this life. See
+  [[The Shunammite's Son]].
 - **Genesis 5:24; 2 Kings 2:11** — Enoch taken, Elijah taken: two men removed from death rather than
   through it. See [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]] and [[Elijah Taken Up to Heaven]], where the man
   who had asked Yahweh to *take away my life* (1 Kings 19:4) is taken up without dying.
@@ -130,3 +133,16 @@ verse nobody can construe. The later texts say plainly what he could not.
 
 Related pages: [[I Know That My Redeemer Lives]], [[Sheol]], [[Life and Death]], [[Hope]],
 [[Retribution]], [[Job (person)]], and [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]].
+
+### 2 Kings 4:18–37 now ingested
+
+The servant's report over the dead child in [[The Shunammite's Son]] is *lōʾ hēqîṣ hannāʿar*, *The child has not
+awakened* (4:31). *Hēqîṣ* is the verb of three of this page's texts: Job's *they shall not awake, nor be roused out of
+their sleep* (Job 14:12), Isaiah's *Awake and sing, you who dwell in the dust* (26:19), and Daniel's *Many of those who
+sleep in the dust of the earth will awake* (12:2, WEB checked). Kings uses the word of a raising to this life; the
+prophets use it of the last waking. Hebrews 11:35, *Women received their dead by resurrection*, has both mothers of
+Kings in view. Jesus' *Our friend, Lazarus, has fallen asleep, but I am going so that I may awake him* (John 11:11, WEB
+checked) puts the same picture in the Gospel. Source: stored WEB 2 Kings 4:31–35; Job 14:12. WEB Isaiah 26:19; Daniel
+12:2; John 11:11–14; Hebrews 11:35 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12: 6974 in 22 verses, including 2 Kings 4:31; Isaiah 26:19; Daniel
+12:2; Job 14:12.
