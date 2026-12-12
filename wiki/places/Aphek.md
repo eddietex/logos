@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### *He went up to Aphek* — 1 Kings 20:26–30
+
+*At the return of the year, Ben Hadad mustered the Syrians, and went up to Aphek, to fight against Israel* (20:26). It
+is a city with a wall, near the level ground the Syrians chose because *their god is a god of the hills* (20:23, 25).
+Israel camps opposite for seven days; on the seventh the Syrians lose a hundred thousand foot soldiers, *the rest fled
+to Aphek, into the city; and the wall fell on twenty-seven thousand men who were left*, and Ben Hadad hides *into the
+city, into an inner room* (20:29–30). The WLC gives it the same lemma (*ʾăp̄ēq*, 663) as the other Apheks; Kings does
+not say which Aphek it is, and as with the other notices the shared name is not taken to establish one site. The
+falling wall on the seventh day echoes Jericho; see
+[[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]] and [[Ahab's Wars with Ben Hadad]]. Source: stored
+WEB 1 Kings 20:23–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ### The last Philistine muster — 1 Samuel 29:1–11
 
 *Now the Philistines gathered together all their armies to Aphek; and the Israelites encamped by the spring which is in
@@ -47,6 +59,7 @@ Royal city whose king is counted in Joshua 12:18. No battle is narrated. Joshua 
 Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:26–30; Ben Hadad's muster; the wall falls on the survivors.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1; the Philistine muster; David refused and sent home.
 - [[The Ark Is Captured]] — 1 Samuel 4:1; the Philistine camp.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:31; as *Aphik*, not driven out by Asher.
@@ -58,10 +71,13 @@ Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigne
 - [[Lassharon]] — named beside it in the list (12:18).
 - [[Ebenezer]] — Israel's camp facing it (1 Samuel 4:1).
 - [[Jezreel]] — Israel's camp by the spring while the Philistines muster here, and their next march (1 Samuel 29:1, 11).
+- [[Samaria]] — where the first battle with Ben Hadad was fought (1 Kings 20:1–21).
 
 ## Events here
 - Its king is struck (12:18); no account of the battle is given.
 - The Philistines camp here, defeat Israel twice, and take the ark — 1 Samuel 4:1–11, [[The Ark Is Captured]]
 - The Philistines muster here before Gilboa; their princes send David away — 1 Samuel 29:1–11,
   [[The Philistines Send David Away]]
+- Ben Hadad musters here the second year; the wall falls on twenty-seven thousand Syrians; Ben Hadad hides in an
+  inner room — 1 Kings 20:26–30, [[Ahab's Wars with Ben Hadad]]
 

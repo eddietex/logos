@@ -391,6 +391,15 @@ verdict in 1:5; the claimant gives one himself later, *it was his from Yahweh* (
 1 Kings 1:5; 2:15; Numbers 16:3; Proverbs 30:32. WEB 1 Chronicles 29:11 checked at bible-api.com, 2026-12-10. Hebrew WLC,
 2026-12-10.
 
+### *Don't let him who puts on his armor brag* — 1 Kings 20:10–11
+
+Ben Hadad swears by his gods that *the dust of Samaria* will not be enough for a handful for each of his men (20:10).
+Ahab answers in four Hebrew words, *ʾal-yiṯhallēl ḥōḡēr kiməp̄attēaḥ*, *let not the one girding boast like the one
+loosing* (20:11) — the negated *hiṯhallēl* of Proverbs 27:1 and Jeremiah 9:23 (WLC). The chapter tells the proverb out:
+the boaster is drunk at noon, escapes on a horse, hides in an inner room, and comes out in sackcloth (20:16–32). See
+[[Ahab's Wars with Ben Hadad]] and [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]. Source:
+stored WEB 1 Kings 20:10–32. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:28; *your eyes are on the haughty, that you may bring them down*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
@@ -498,6 +507,7 @@ verdict in 1:5; the claimant gives one himself later, *it was his from Yahweh* (
 - [[Judges, Worship, and Difficult Cases]] — Deuteronomy 16:18–17:13; *zādôn*, presumption, as refusal of the verdict.
 - [[The Law for the King]] — Deuteronomy 17:14–20; *"that his heart not be lifted up above his brothers"* (20).
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5; *exalted himself, saying, "I will be king"* (*mitnaśśēʾ*).
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:10–11; *the dust of Samaria*; *Don't let him who puts on his armor brag*.
 
 ## Related themes
 

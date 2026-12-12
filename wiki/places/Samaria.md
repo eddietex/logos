@@ -57,6 +57,19 @@ drought is said to bite hardest; the king's response is to send his steward afte
 [[Elijah and Obadiah]]. Source: stored WEB Genesis 41:56–57; 1 Kings 16:32; 18:2–5. WEB 2 Kings 25:3 checked at
 bible-api.com, 2026-12-11.
 
+### *He went up and besieged Samaria* — 1 Kings 20:1–34
+
+The capital Omri built (16:24) is besieged for the first time: *Ben Hadad the king of Syria gathered all his army
+together … He went up and besieged Samaria, and fought against it* (20:1). Its king is shut in it; the Syrian's
+messengers come *into the city* (20:2). Ben Hadad swears that *the dust of Samaria* will not be enough for a handful for
+each of his men (20:10). The first battle goes out of its gate — *Men are coming out from Samaria* (20:17) — at noon,
+led by the young men of the princes of the provinces, and the Syrians flee. In the treaty that ends the chapter Ben
+Hadad offers *streets* in Damascus *as my father made in Samaria* (20:34): Syrian quarters in the city that the text
+has not narrated, flagged on the passage page. The same opening — Ben Hadad *gathered all his army, and went up and
+besieged Samaria* — comes back in Elisha's days (2 Kings 6:24, WEB checked; ahead). See
+[[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 16:24; 20:1–34. WEB 2 Kings 6:24 checked at bible-api.com,
+2026-12-12.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -70,6 +83,7 @@ bible-api.com, 2026-12-11.
 - [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 - [[Elijah and Obadiah]] — 1 Kings 18:2; *The famine was severe in Samaria*.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *He went up and besieged Samaria*; *the dust of Samaria*.
 
 ## Related places
 
@@ -78,6 +92,8 @@ bible-api.com, 2026-12-11.
 - [[Tirzah (city)]] — the capital before it; Omri's first six years (16:23)
 - [[Gibbethon]] — where the army made Omri king (16:16)
 - [[House of Baal (Samaria)]] — the temple Ahab built in it (16:32)
+- [[Aphek]] — where the second battle with Ben Hadad is fought (20:26–30)
+- [[Damascus]] — *streets* in each city by treaty (20:34)
 
 ## Events here
 
@@ -87,3 +103,5 @@ bible-api.com, 2026-12-11.
 - Ahab reigns there twenty-two years; builds the house of Baal and raises an altar in it; makes the Asherah — 1 Kings
   16:29–33, [[Ahab King over Israel]]
 - Severe famine in the third year of the drought — 1 Kings 18:2, [[Elijah and Obadiah]]
+- Besieged by Ben Hadad and thirty-two kings; the young men go out at noon and the Syrians flee — 1 Kings 20:1–21,
+  [[Ahab's Wars with Ben Hadad]]

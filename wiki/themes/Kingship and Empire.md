@@ -1555,6 +1555,15 @@ well as within it. In Kings the commission is carried out by Elisha and his mess
 9:6, WEB checked). See [[Elijah at Horeb]], [[Hazael]], and [[Jehu (son of Nimshi)]]. Source: stored WEB 1 Kings
 19:15–17.
 
+### *My lord, O king* … *my brother* — 1 Kings 20:1–34
+
+Kingship in this chapter is measured by titles. Besieged, Ahab answers Ben Hadad as a vassal: *my lord, O king. I am
+yours, and all that I have*, and calls himself *your servant* (20:4, 9). Ben Hadad's own servants advise him to *take
+the kings away … and put captains in their place* (20:24), turning thirty-two allies into governors. At the end the
+roles are reversed: *Your servant Ben Hadad says, "Please let me live,"* and the king of Israel answers *He is my
+brother*, takes him into his chariot, and makes a covenant with him (20:32–34) — one king's rank restored by another's
+word. See [[Ahab's Wars with Ben Hadad]] and [[Ben Hadad (of Ahab's time)]]. Source: stored WEB 1 Kings 20:1–34.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1910,6 +1919,8 @@ well as within it. In Kings the commission is carried out by Elisha and his mess
   Baal.
 - [[The Drought Ends]] — 1 Kings 18:41–46; the king obeys the prophet's orders; the prophet runs before his chariot.
 - [[Elijah at Horeb]] — 1 Kings 19:15–17; a prophet sent to anoint a king of Syria and a king of Israel.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:4, 9, 24, 32–34; *my lord, O king*; kings replaced by governors; *your
+  servant* and *my brother*.
 
 ## Related themes
 

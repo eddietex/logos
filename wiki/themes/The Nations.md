@@ -960,6 +960,17 @@ Naaman (Luke 4:25–27). See [[The Widow of Zarephath]] and
 [[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]]. Source: stored WEB 1 Kings 17:8–24.
 Exodus 18:11; 1 Kings 16:31.
 
+### *Their god is a god of the hills* — 1 Kings 20:23, 28
+
+A Syrian court's theology is quoted and answered. Ben Hadad's servants account for their defeat: *Their god is a god
+of the hills; therefore they were stronger than we. But let us fight against them in the plain* (20:23). The god of
+a people, on this view, has a territory. Yahweh answers through a man of God with the Syrians' words and his own name
+put in them — *Because the Syrians have said, "Yahweh is a god of the hills, but he is not a god of the valleys";
+therefore I will deliver all this great multitude into your hand, and you shall know that I am Yahweh* (20:28) — and
+the plain at Aphek is Israel's. The nations are also given a voice of hope: Ben Hadad's servants have heard that *the
+kings of the house of Israel are merciful kings* (20:31). See [[Ahab's Wars with Ben Hadad]] and
+[[Man of God (at Aphek)]]. Source: stored WEB 1 Kings 20:23–31.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1347,6 +1358,7 @@ Exodus 18:11; 1 Kings 16:31.
   Shishak.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; Ben Hadad of Damascus paid to invade Israel.
 - [[The Widow of Zarephath]] — 1 Kings 17:9–24; a Sidonian widow swears by *Yahweh your God* and confesses his word.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:23, 28, 31; *Their god is a god of the hills*; *merciful kings*.
 
 ## Related themes
 

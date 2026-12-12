@@ -904,6 +904,14 @@ of Yahweh, the God of their fathers* (Deuteronomy 29:25; WLC 29:24). Yahweh does
 answers with the seven thousand who have not bowed to Baal (19:18). See [[Elijah at Horeb]]. Source: stored WEB
 Deuteronomy 29:25; 1 Kings 19:10, 14, 18. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *I will let you go with this covenant* — 1 Kings 20:34
+
+The war ends in a *bərîṯ* between kings. Ben Hadad offers the cities his father took and *streets* in Damascus; Ahab
+answers *I will let you go with this covenant*, *babbərîṯ*, *So he made a covenant with him, and let him go* (20:34).
+Like Asa's treaty with Ben Hadad son of Tabrimmon (15:19), it is a covenant between a king of Israel and a king of
+Syria, made without consulting Yahweh. The verdict on it is the next pericope's (20:42, stored WEB). See
+[[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 15:19; 20:34, 42.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1239,6 +1247,7 @@ Deuteronomy 29:25; 1 Kings 19:10, 14, 18. Hebrew WLC (OpenScriptures morphhb), 2
 - [[Ahijah's Torn Garment]] — 1 Kings 11:38; *if you will listen … I will build you a sure house, as I built for David*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:19; *There is a treaty between me and you … break your treaty with Baasha*.
 - [[Elijah at Horeb]] — 1 Kings 19:10, 14; *the children of Israel have forsaken your covenant*, said at Horeb.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:34; *So he made a covenant with him, and let him go*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

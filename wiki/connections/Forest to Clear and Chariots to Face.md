@@ -12,6 +12,8 @@ tags: [connection]
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[Caleb Claims Hebron]] — Joshua 14:6–15.
 - [[Laws for Going to War]] — Deuteronomy 20:1–4.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:23–28; *Their god is a god of the hills*; *horse for horse, and chariot
+  for chariot*.
 
 ## Analysis
 
@@ -54,6 +56,21 @@ Joshua 17:18 remains an assurance, whereas 17:12–13 reports non-removal. The c
 not establish fulfillment or explain that tension away.
 
 Sources: stored WEB Joshua 14:6–15; 17:12–18; Deuteronomy 20:1–4. All comparisons are paraphrases.
+
+### *A god of the hills* — 1 Kings 20:23–28
+
+The Syrians draw the conclusion that Joshua 17:16 and Judges 1:19 left open. After their defeat at Samaria, Ben
+Hadad's servants explain it: *Their god is a god of the hills; therefore they were stronger than we. But let us fight
+against them in the plain, and surely we will be stronger than they*, with an army *horse for horse, and chariot for
+chariot* (20:23–25). Judah had held the hill country and not the valley *because they had chariots of iron* (Judges
+1:19; the Danites likewise kept out of the valley, 1:34); the Syrians read the same map as theology. A man of God
+answers it by name — *Because the Syrians have said, "Yahweh is a god of the hills, but he is not a god of the
+valleys"; therefore I will deliver all this great multitude into your hand* (20:28) — and the battle on the level
+ground at Aphek is Israel's (20:29–30). Joshua's *you shall drive out the Canaanites, though they have chariots of
+iron* (Joshua 17:18) is not cited, but the answer is the same kind: Yahweh's, not the terrain's. *Har*, *hill
+country*, and *ʿēmeq*, *valley*, stand together in the WLC at Joshua 17:16; Judges 1:19, 34; and 1 Kings 20:28, among
+a few others. See [[Ahab's Wars with Ben Hadad]] and [[Man of God (at Aphek)]]. Source: stored WEB Joshua 17:16–18;
+Judges 1:19, 34; 1 Kings 20:23–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Significance
 

@@ -242,7 +242,7 @@ Adonijah only in the list of David's sons (1 Chronicles 3:2, WLC) and does not n
 - [[Abijam and Asa of Judah]] (1 Kings 15:13) — the king's mother as *queen*; see
   [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
 - [[Elijah at Horeb]] (1 Kings 19:2) — Jezebel's oath, with the verbs made plural, *the gods*
-- 1 Kings 20:10 *(not yet ingested; stored WEB)*
+- [[Ahab's Wars with Ben Hadad]] (1 Kings 20:10) — Ben Hadad's oath, *The gods do so to me*
 - 1 Chronicles 3:2; 10:14; 12:23; 2 Chronicles 6:42; 2 Kings 6:31; 18:24; 24:15; Psalm 45:9; 110:1; 132:10; Esther 5:3;
   Mark 6:23 *(not yet ingested; WEB checked)*
 

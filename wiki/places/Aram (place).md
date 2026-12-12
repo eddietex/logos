@@ -82,6 +82,17 @@ escapes from the sword of Hazael, Jehu will kill* (19:17). Syria's sword is name
 [[Elijah at Horeb]], [[Hazael]], and
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:15–17.
 
+### *Their god is a god of the hills* — 1 Kings 20:1–34
+
+*Ben Hadad the king of Syria* comes against Samaria with thirty-two kings (20:1), and *the Syrians* (*ʾărām*, WLC) fill
+the chapter: they flee before the young men of the provinces (20:20), *filled the country* at Aphek (20:27), and lose a
+hundred thousand foot soldiers in a day (20:29). Their king's servants supply the book's first statement of a
+Syrian theology: *Their god is a god of the hills; therefore they were stronger than we. But let us fight against them
+in the plain* (20:23). Yahweh's answer, through a man of God, quotes them with his name put in — *Because the Syrians
+have said, "Yahweh is a god of the hills, but he is not a god of the valleys"* — and promises the victory in the valley
+(20:28). The war ends in a covenant between the two kings (20:34). See [[Ahab's Wars with Ben Hadad]] and
+[[Ben Hadad (of Ahab's time)]]. Source: stored WEB 1 Kings 20:1–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -94,6 +105,7 @@ escapes from the sword of Hazael, Jehu will kill* (19:17). Syria's sword is name
 - [[Solomon's Adversaries]] — 1 Kings 11:25; *he abhorred Israel, and reigned over Syria*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria*.
 - [[Elijah at Horeb]] — 1 Kings 19:15, 17; *anoint Hazael to be king over Syria*.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *the king of Syria*; *Their god is a god of the hills*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -109,3 +121,5 @@ escapes from the sword of Hazael, Jehu will kill* (19:17). Syria's sword is name
   [[Solomon's Adversaries]]
 - Ben Hadad of Syria, bought by Asa, invades northern Israel — 1 Kings 15:18–20
 - Hazael named at Horeb to be anointed its king — 1 Kings 19:15, [[Elijah at Horeb]]
+- Its king besieges Samaria and is beaten twice, at Samaria and at Aphek; its servants call Israel's god *a god of the
+  hills*; a covenant with Ahab — 1 Kings 20:1–34, [[Ahab's Wars with Ben Hadad]]

@@ -19,6 +19,8 @@ tags: [connection]
 - **Jeremiah 1:17** — *You therefore put your belt on your waist, arise, and say to them all that I command you* (WEB
   checked; not yet ingested)
 - **Luke 12:35** — *Let your waist be dressed and your lamps burning* (WEB checked; not yet ingested)
+- [[Ahab's Wars with Ben Hadad]] — **1 Kings 20:11, 32** — *him who puts on his armor*; *they put sackcloth on their
+  bodies* (stored WEB)
 
 ## Analysis
 
@@ -54,3 +56,13 @@ Sources: stored WEB Exodus 12:11; 1 Kings 18:46. WEB 2 Kings 1:8; 4:29; 9:1; Jer
 bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11:
 *šānas* only 1 Kings 18:46; *ʾāzar* with *motnayim* only 2 Kings 1:8 and Jeremiah 1:17; *ḥāḡar* with *motnayim* at
 Exodus 12:11; 2 Samuel 20:8; 1 Kings 20:32; 2 Kings 4:29; 9:1; Ezekiel 44:18; Proverbs 31:17; Daniel 10:5.
+
+### Girding for battle and for surrender — 1 Kings 20:11, 32
+
+Two girdings in one chapter, with the verb *ḥāḡar*. Ahab's proverb, *Don't let him who puts on his armor brag like he
+who takes it off* (20:11), is in Hebrew *ʾal-yiṯhallēl ḥōḡēr kiməp̄attēaḥ*, *let not the one girding boast like the one
+loosing*: the belt put on for battle, not yet taken off. Twenty verses later Ben Hadad's servants *put sackcloth on
+their bodies*, *wayyaḥgərû śaqqîm bəmoṯnêhem*, *girded sackcloth on their loins* (20:32, WLC), to ask for his life. The
+waist girded for war at the start of the chapter is girded in sackcloth at its end. See [[Ahab's Wars with Ben Hadad]]
+and [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]. Source: stored WEB 1 Kings 20:11, 32.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

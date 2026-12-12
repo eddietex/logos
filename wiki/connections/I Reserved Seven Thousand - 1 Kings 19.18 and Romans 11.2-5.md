@@ -18,6 +18,8 @@ tags: [connection]
   Baal." Even so then at this present time also there is a remnant according to the election of grace.* (WEB checked;
   *not yet ingested*)
 - [[The Call of Elisha]] — **1 Kings 19:20** — *Let me please kiss my father and my mother, and then I will follow you*
+- [[Ahab's Wars with Ben Hadad]] — **1 Kings 20:15** — *he mustered all the people, even all the children of Israel,
+  being seven thousand*
 
 ## Analysis
 
@@ -61,3 +63,13 @@ where Elisha asks *Let me please kiss my father and my mother, and then I will f
 withheld from Baal marks the seven thousand; the kiss asked for is a son's farewell before following Yahweh's prophet.
 See [[The Call of Elisha]]. Source: stored WEB 1 Kings 19:18–21. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-11.
+
+### 1 Kings 20:15 — seven thousand again
+
+In the next chapter, mustering against Ben Hadad, Ahab counts *all the people, even all the children of Israel, being
+seven thousand* (20:15) — *šiḇʿaṯ ʾălāp̄îm*, the same two words as 19:18 (WLC). The text makes nothing of the number,
+and the wiki does not identify the army with the seven thousand who have not bowed to Baal: one is a muster of *all the
+children of Israel* under Ahab, the other a remnant reserved by Yahweh. The repetition is recorded. A prophet of Yahweh
+also appears in the same chapter, unnamed (20:13), after Elijah's *I, even I only, am left*. See
+[[Ahab's Wars with Ben Hadad]] and [[The Prophet (at the siege of Samaria)]]. Source: stored WEB 1 Kings 19:18; 20:13,
+15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

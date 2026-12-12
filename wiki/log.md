@@ -36578,3 +36578,88 @@ Samuel 15:11; 1 Kings 9:6; 19:21 among others; *ʾaḥărê habbāqār* at 1 Sam
 WEB from the stored books; Luke 9:30, 54, 57–62; Matthew 8:19–22; 2 Kings 2:1–15; 3:11; 4:42–44; 5:20–21; 6:15;
 Micah 6:3; Amos 7:14–15 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean
 (baseline 51 not-yet-started book pages).
+
+## [2026-12-12] ingest | 1 Kings 20.1-34 — Ahab's Wars with Ben Hadad
+
+Unattended run (`/ingest auto`). Created [[Ahab's Wars with Ben Hadad]]: the siege of Samaria and the two campaigns;
+the reversal *my lord, O king* / *your servant* (20:4, 9) → *Your servant Ben Hadad* / *my brother* (20:32); *maḥmad
+ʿênayim* with Ezekiel 24 and Lamentations 2:4; *kāʿēṯ māḥār* with Jezebel's message (19:2); the plural-verb oath by *the
+gods*, only Jezebel's and Ben Hadad's; *šōʿal* with Isaiah 40:12 and Ezekiel 13:19; Ahab's proverb *ʾal-yiṯhallēl ḥōḡēr
+kiməp̄attēaḥ*, with no word for *armor*; *sukkôṯ* with Uriah's booths; the knowledge formula *wəyāḏaʿtā / wîḏaʿtem kî
+ʾănî YHWH*, in Kings only 20:13, 28; *ʾāsar hammilḥāmâ* with 2 Chronicles 13:3; *mədînâ*, in Kings only this chapter;
+*šiḇʿaṯ ʾălāp̄îm* with 19:18, recorded and not identified; *šōṯeh šikkôr*; *litšûḇaṯ haššānâ*; the god of the hills
+against Judges 1:19 and Joshua 17:16; *paḥôṯ*; *ḥāśîp̄* and *ḥālaṭ* as hapaxes; seven days and *wattippōl haḥômâ*
+with Jericho; *ḥeḏer bəḥāḏer* with 22:25 and 2 Kings 9:2; *malkê ḥeseḏ* only here; ropes on the head only 20:31–32;
+*nāḥaš* as divination vocabulary in *observed diligently*; *wayyaʿălēhû ʿal-hammerkāḇâ* with Jehu and Jehonadab. New
+people [[Ben Hadad (of Ahab's time)]], [[The Prophet (at the siege of Samaria)]], and [[Man of God (at Aphek)]]. New
+connections [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]],
+[[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]], and
+[[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]] (all `verbal-parallel`). No new place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, key people, key places); people
+[[Ahab (son of Omri)]] (new section; timeline, appears in, related people, themes) and
+[[Ben Hadad (son of Tabrimmon)]] (introduction points to the new page; new section on 20:34; appears in, related
+people); places [[Samaria]], [[Aphek]], [[Damascus]], and [[Aram (place)]] (new section, appears in, events each;
+related places on Samaria and Aphek); themes [[War]], [[Kingship and Empire]], [[The Nations]], [[The Names of God]],
+[[Pride and Self-Exaltation]], [[Prophecy and Vision]], [[Covenant]], [[Brotherhood]], and [[Compassion and Mercy]]
+(new section and key passage each); connections
+[[Drinking Himself Drunk - 1 Kings 16.9, 20.16, and Joel 1.5]] (forward reference linked; new section; *both are
+struck* clarified as Ben Hadad's army, not himself), [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]
+(Jezebel's 19:2, never added before, and Ben Hadad's 20:10 added with a section on the plural oath),
+[[Who Is Yahweh - Pharaoh's Question and the Knowledge of Yahweh]],
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]], [[Forest to Clear and Chariots to Face]],
+[[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]], and
+[[Do Not Boast About Tomorrow - Proverbs 27.1, Luke 12.16-21, and James 4.13-16]] (passage added and new section
+each); passages [[Elah, Zimri, and Omri]], [[The Death of Adonijah]], [[Elijah at Horeb]], and
+[[Solomon's Cities, Forced Labor, and Fleet]] (forward references to 20:6, 10, 16, 32 replaced with the link). Indexes:
+[[books/index|Books]] (1 Kings 44 / 50); people (Ben Hadad (of Ahab's time) new and Ahab and Ben Hadad (son of
+Tabrimmon) revised in A–E; Man of God (at Aphek) new in F–M; The Prophet (at the siege of Samaria) new in N–Z); places
+(Samaria, Aphek, Damascus, Aram); nine theme rows; connections (At the Return of the Year new and Belt on the Waist
+revised in A–C; Drinking Himself Drunk, God Do So to Me, Do Not Boast About Tomorrow, and Forest to Clear revised in
+D–H; Let Not Him Boast new and I Reserved Seven Thousand revised in I–N; On the Seventh Day new in O–S; Who Is Yahweh
+revised in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 620 passages, 577 people, 686 places,
+88 themes, 1299 connections).
+
+Judgment calls: boundary 20:1–34 as planned — one antagonist, two campaigns joined by *at the return of the year*;
+20:35–43 is the verdict scene and stays the next pericope. Title as planned; no other book has it. Ben Hadad of 1 Kings
+20 given his own page, `Ben Hadad (of Ahab's time)`, rather than folded into the son of Tabrimmon's: Kings gives him no
+father, the existing page had already declined the identification, and the schema's rule for figures qualified by
+whom they appear with fits; whether the Ben Hadad of 2 Kings 6:24 and 8:7 is the same man is left to those passages.
+The prophet of 20:13, 22 and the man of God of 20:28 given two pages, keyed to the scene (`at the siege of Samaria`,
+`at Aphek`) rather than `of Ahab's time`, because Ahab's reign has other unnamed prophets (20:35; 22:6) and Elijah is
+himself called *man of God* (17:18, 24); not identified with each other, since the text gives them different titles.
+Not paged: the thirty-two kings, the elders, the young men of the princes of the provinces, Ben Hadad's servants, the
+captains. Aphek's notice added to the existing shared [[Aphek]] page on that page's terms (same lemma, no single site
+asserted). Themes chosen: War, Kingship and Empire, The Nations, The Names of God, Pride and Self-Exaltation, Prophecy
+and Vision, Covenant, Brotherhood, Compassion and Mercy; Wealth and Possessions (the silver and gold of 20:3) and Oaths
+and Vows (20:10, already carried by the God Do So to Me page) left off. The hills-and-valleys material went into the
+existing [[Forest to Clear and Chariots to Face]] page rather than a new connection, since that page already holds
+Joshua 17:16 and Judges 1:19. *Ḥeḏer bəḥāḏer* (20:30; 22:25; 2 Kings 9:2) noted on the passage page only; a connection
+page can wait for 22:25. A sentence drafted for Let Not Him Boast citing Paul's use of Jeremiah 9:24 was cut before
+commit: it was not checked.
+
+Flagged, recorded, and left open: *the cities which my father took from your father* (20:34) against 15:20 (Ben Hadad
+son of Tabrimmon took cities from Baasha, not Omri) and the unnarrated Syrian *streets* in Samaria; the identity of
+this Ben Hadad with the son of Tabrimmon; the identity of the prophet and the man of God. Reported, not adopted: Ben
+Hadad as Ben Hadad II or the Hadadezer of Assyrian records; the ropes as offering the neck; *ḥûṣôṯ* as bazaars; the
+army's seven thousand as the seven thousand of 19:18; drunkenness as the cause of *take them alive*; the return of the
+year as specifically spring.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *maḥmad* (4261) with *ʿayin* only 1 Kings 20:6; Ezekiel
+24:16, 21, 25; Lamentations 2:4; *kāʿēṯ māḥār* at Exodus 9:18; 1 Samuel 9:16; 20:12; 1 Kings 19:2; 20:6; 2 Kings 7:1, 18;
+10:6; *šōʿal* (8168) only 1 Kings 20:10; Isaiah 40:12; Ezekiel 13:19; negated *yiṯhallēl/tiṯhallēl* only 1 Kings
+20:11; Jeremiah 9:22 (WEB 9:23); Proverbs 27:1; *ḥāḡar* with *pāṯaḥ* only 20:11; *sukkôṯ* at 1 Kings 20:12, 16 and 2
+Samuel 11:11 among others; *wîḏaʿtā/wîḏaʿtem kî ʾănî YHWH* in 34 verses (Exodus 6:7; 10:2; 16:12; Ezekiel ×26;
+Isaiah 49:23; 60:16; Joel 4:17; 1 Kings 20:13, 28); *ʾāsar* (631) with *milḥāmâ* only 1 Kings 20:14; 2 Chronicles 13:3;
+*mədînâ* (4082) in Kings only 1 Kings 20:14, 15, 17, 19; *šōṯeh šikkôr* only 1 Kings 16:9; 20:16; Joel 1:5; *təšûḇâ* +
+*šānâ* only 2 Samuel 11:1; 1 Kings 20:22, 26; 1 Chronicles 20:1; 2 Chronicles 36:10; *har* + *ʿēmeq* at Joshua 17:16;
+Judges 1:19, 34; 1 Kings 20:28 among ten; *mîšôr* (4334) at Deuteronomy 3:10; Joshua 13:9, 16, 17, 21; 1 Kings 20:23,
+25 among others; *peḥâ* (6346) in Kings at 1 Kings 10:15; 20:24; 2 Kings 18:24; *ḥāśîp̄* (2835) and *ḥālaṭ* (2480) only
+1 Kings 20:27, 33; *nāp̄al* + *ḥômâ* at Joshua 6:5, 20; 2 Samuel 20:15; 1 Kings 20:30; Isaiah 30:13; Jeremiah 50:15;
+51:44; Ezekiel 38:20; *ḥeḏer bəḥāḏer* only 1 Kings 20:30; 22:25; 2 Kings 9:2; 2 Chronicles 18:24; *malkê ḥeseḏ* only
+1 Kings 20:31; *śaq* + *ḥeḇel* only 1 Kings 20:31–32; *nāḥaš* (5172) at Genesis 30:27; 44:5, 15; Leviticus 19:26;
+Deuteronomy 18:10; 1 Kings 20:33; 2 Kings 17:17; 21:6; 2 Chronicles 33:6; *wayyaʿălēhû ʿal-hammerkāḇâ* only 1 Kings
+20:33; 2 Kings 10:15; *šiḇʿaṯ ʾălāp̄îm* at 1 Kings 19:18; 20:15. WEB from the stored books; 2 Kings 6:12, 24; 8:7;
+9:2; 10:15; 18:24; 1 Chronicles 20:1; 2 Chronicles 13:3; Isaiah 40:12; Jeremiah 9:23–24; Ezekiel 13:19; 24:16; Amos
+1:3–5 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51
+not-yet-started book pages).

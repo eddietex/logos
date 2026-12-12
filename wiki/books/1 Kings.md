@@ -788,6 +788,24 @@ plow, and looking back* (Luke 9:62) keeps the plow and refuses the farewell. See
 [[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]], and
 [[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]].
 
+[[Ahab's Wars with Ben Hadad]] (20:1–34) turns from the prophet to the king, and Elijah is not in it. Ben Hadad of
+Syria besieges Samaria with thirty-two kings and claims Ahab's silver, gold, wives, and children; Ahab yields, *my
+lord, O king. I am yours, and all that I have* (20:4), then on the elders' *Don't listen* refuses the search of his
+house, and answers Ben Hadad's oath by *the gods* — the plural-verb oath otherwise only Jezebel's (19:2) — with a
+proverb: *Don't let him who puts on his armor brag like he who takes it off* (20:10–11). An unnamed prophet promises
+victory, *Then you will know that I am Yahweh*, the Exodus clause in Kings only here and at 20:28 (WLC), and names the
+young men of the princes of the provinces to begin it; they go out at noon while Ben Hadad is *drinking himself drunk*
+in the booths, Elah's words (16:9), and the Syrians flee (20:13–21). *At the return of the year* (2 Samuel 11:1) the
+Syrians come back to fight on the plain, because *Their god is a god of the hills*; a man of God answers with
+Yahweh's name, and at Aphek, on the seventh day, a hundred thousand fall and the wall falls on twenty-seven thousand
+more (20:22–30). Ben Hadad's servants come out in sackcloth to *merciful kings*; *Your servant Ben Hadad* becomes *my
+brother*, and Ahab makes a covenant with him and lets him go (20:31–34). Flagged: *the cities which my father took from
+your father* (20:34) names a war with Omri that Kings does not narrate. See [[Ben Hadad (of Ahab's time)]],
+[[The Prophet (at the siege of Samaria)]], [[Man of God (at Aphek)]],
+[[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]],
+[[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]], and
+[[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -850,7 +868,7 @@ merge, or reorder them freely.
 - [x] [[The Drought Ends]] — 1 Kings 18:41–46
 - [x] [[Elijah at Horeb]] — 1 Kings 19:1–18
 - [x] [[The Call of Elisha]] — 1 Kings 19:19–21
-- [ ] Ahab's Wars with Ben Hadad — 1 Kings 20:1–34
+- [x] [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34
 - [ ] A Prophet Condemns Ahab — 1 Kings 20:35–43
 - [ ] Naboth's Vineyard — 1 Kings 21:1–29
 - [ ] Micaiah Prophesies Against Ahab — 1 Kings 22:1–28
@@ -1140,6 +1158,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   *went after Elijah, and served him* (19:19–21)
 - [[Work]], [[Sacrifice and Offering]], and [[Love]] — twelve yoke of oxen; *Let me please kiss my father and my
   mother*; the yoke killed and boiled on the oxen's gear (19:19–21)
+- [[War]] and [[Kingship and Empire]] — Samaria besieged by thirty-two kings; *my lord, O king … I am yours*; the kings
+  replaced by governors; *at the return of the year*; Aphek (20:1–30)
+- [[Pride and Self-Exaltation]] — *the dust of Samaria*; *Don't let him who puts on his armor brag like he who takes it
+  off* (20:10–11)
+- [[The Names of God]], [[The Nations]], and [[Prophecy and Vision]] — *Then you will know that I am Yahweh*; *Their god
+  is a god of the hills*, answered by name; an unnamed prophet and a man of God (20:13, 23, 28)
+- [[Compassion and Mercy]], [[Brotherhood]], and [[Covenant]] — *merciful kings*; *He is my brother*; *I will let you go
+  with this covenant* (20:31–34)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1353,6 +1379,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   (19:19–20)
 - [[Elisha]] — plowing with twelve yoke of oxen; asks to kiss his father and mother; feeds the people with the yoke;
   follows and serves Elijah (19:19–21)
+- [[Ben Hadad (of Ahab's time)]] — king of Syria; besieges Samaria with thirty-two kings; drunk in the booths; defeated
+  at Samaria and Aphek; *Your servant Ben Hadad says, "Please let me live"* (20:1–34)
+- [[Ahab (son of Omri)]] — *I am yours, and all that I have*; *Don't let him who puts on his armor brag*; wins twice;
+  *He is my brother*; makes a covenant with Ben Hadad (20:2–34)
+- [[The Prophet (at the siege of Samaria)]] — *Then you will know that I am Yahweh*; the young men of the princes of the
+  provinces; *at the return of the year* (20:13–14, 22)
+- [[Man of God (at Aphek)]] — *Yahweh is a god of the hills, but he is not a god of the valleys* answered (20:28)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1465,3 +1498,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Horeb]] — *God's Mountain*; the cave; Yahweh passes by (19:8–13)
 - [[Damascus]] and [[Aram (place)]] — *the wilderness of Damascus*; Hazael *king over Syria* (19:15)
 - [[Abel Meholah]] — Elisha's town (19:16)
+- [[Samaria]] — besieged by Ben Hadad; *the dust of Samaria* (20:1, 10)
+- [[Aphek]] — the second battle; the wall falls on the survivors; the inner room (20:26–30)
+- [[Aram (place)]] and [[Damascus]] — *the king of Syria*; *streets for yourself in Damascus* (20:1, 34)

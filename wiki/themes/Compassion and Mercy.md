@@ -569,6 +569,15 @@ God gave him a lamp in Jerusalem, to set up his son after him* (15:3–4). The m
 king's acquittal, and the reason given is another man's obedience. See [[Abijam and Asa of Judah]] and
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *Merciful kings* — 1 Kings 20:31–32
+
+A Syrian king's hope rests on Israel's reputation: *we have heard that the kings of the house of Israel are merciful
+kings* — *malkê ḥeseḏ*, a phrase in the WLC only here (20:31). They come out in sackcloth with ropes on their heads, and
+*Please let me live* is granted (20:32–34). The text does not say whether the reputation was deserved, and the next
+pericope calls the mercy a failure to destroy *the man whom I had devoted to destruction* (20:42, stored WEB). Mercy
+here is a king's to give, and the chapter does not say whether this one was right. See [[Ahab's Wars with Ben Hadad]].
+Source: stored WEB 1 Kings 20:31–34, 42. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -730,6 +739,7 @@ king's acquittal, and the reason given is another man's obedience. See [[Abijam 
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:26; *her heart yearned over her son*; she gives up the child to keep him alive.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:50; *give them compassion before those who carried them captive*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:4; *Nevertheless for David's sake, Yahweh his God gave him a lamp in Jerusalem*.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:31–32; *the kings of the house of Israel are merciful kings*.
 
 ## Related themes
 

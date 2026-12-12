@@ -426,6 +426,15 @@ is God!*, twice (18:39), Moses' words in Deuteronomy 4:35, 39. See [[Elijah on M
 [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]]. Source: stored WEB Exodus 3:15; Deuteronomy
 4:35, 39; 1 Kings 18:24–39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Then you will know that I am Yahweh* — 1 Kings 20:13, 28
+
+Exodus's recognition clause, *wəyāḏaʿtā kî ʾănî YHWH*, comes into Kings only in this chapter, twice, as the stated
+purpose of two victories over Syria (20:13, 28; WLC). The second is provoked by a claim about the name: *Yahweh is a god
+of the hills, but he is not a god of the valleys*. The Syrians had said *their god* (20:23); the man of God repeats it
+with *Yahweh* in it, so that the name is what is being defended. See [[Ahab's Wars with Ben Hadad]] and
+[[Who Is Yahweh - Pharaoh's Question and the Knowledge of Yahweh]]. Source: stored WEB 1 Kings 20:13, 23, 28. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -681,6 +690,7 @@ is God!*, twice (18:39), Moses' words in Deuteronomy 4:35, 39. See [[Elijah on M
   name*; *Lord Yahweh*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24, 32, 36, 39; *call on Yahweh's name*; *the God of Abraham, of Isaac, and
   of Israel*; *Yahweh, he is God!*
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:13, 28; *you will know that I am Yahweh*; *Yahweh is a god of the hills*.
 
 ## Related themes
 

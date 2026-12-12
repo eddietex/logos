@@ -1398,6 +1398,19 @@ capital: *Omri went up from Gibbethon, and all Israel with him, and they besiege
 Tibni* (16:22). The only war Kings narrates in these reigns is civil. See [[Elah, Zimri, and Omri]]. Source: stored
 WEB 1 Kings 16:8–28.
 
+### *At the return of the year* — 1 Kings 20:1–34
+
+Syria had struck Israel's northern cities for Asa's silver (15:20); now it comes for the capital. Ben Hadad besieges
+Samaria with thirty-two kings (20:1); Ahab's two hundred thirty-two *young men of the princes of the provinces* and
+seven thousand men go out at noon and rout him (20:15–21). A prophet warns that he will come back *at the return of
+the year* — the season of 2 Samuel 11:1 — and he does, with an army rebuilt *horse for horse, and chariot for chariot*
+and a plan to fight on the plain (20:22–26). Israel camps *like two little flocks of young goats*; on the seventh day
+a hundred thousand Syrians fall, and the wall of Aphek falls on twenty-seven thousand more (20:27–30). The war ends
+not in a sentence on the enemy king but in a covenant with him (20:34). See [[Ahab's Wars with Ben Hadad]],
+[[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]], and
+[[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]]. Source: stored WEB 1 Kings 15:20; 20:1–34; 2
+Samuel 11:1.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1674,6 +1687,8 @@ WEB 1 Kings 16:8–28.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:6–7, 16–22; *war … all their days*; Ramah fortified and dismantled.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:27, 32; the siege of Gibbethon; *war … all their days*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:15–22; Gibbethon abandoned; Tirzah besieged and taken; Omri's half prevails.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; the siege of Samaria; *at the return of the year*; the hills and the
+  plain; Aphek.
 
 ## Related themes
 

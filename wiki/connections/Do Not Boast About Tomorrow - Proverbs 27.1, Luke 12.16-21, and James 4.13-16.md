@@ -15,6 +15,8 @@ tags: [connection]
 
 - [[The Labor Left to Another]] — Ecclesiastes 2:18–26.
 
+- [[Ahab's Wars with Ben Hadad]] — **1 Kings 20:11** — *"Don't let him who puts on his armor brag like he who takes it
+  off."*
 - **Proverbs 27:1** — *"Don't boast about tomorrow; for you don't know what a day may bring."* —
   [[Do Not Boast About Tomorrow]]
 - **Proverbs 16:1, 9** — *"The plans of the heart belong to man, but the answer of the tongue is from
@@ -107,6 +109,15 @@ limit: give to seven or eight, and sow morning and evening. Sources for this ext
 WEB Ecclesiastes 11:1–6; Proverbs 27:1.
 
 See [[Cast Your Bread on the Waters]].
+
+### Before the armor comes off — 1 Kings 20:11
+
+Ahab's answer to Ben Hadad's oath, *Don't let him who puts on his armor brag like he who takes it off* (20:11), uses the
+proverb's own verb: *ʾal-yiṯhallēl* there, *ʾal-tiṯhallēl* in Proverbs 27:1 (WLC). Its reason is the proverb's in
+military form — the outcome of the day is not yet known — and the chapter tells it out: the king who swore by his gods
+is drinking at noon, defeated, and asking for his life by the end (20:10–32). Jeremiah 9:23–24 uses the same negated
+verb with a different reason. See [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]. Source:
+stored WEB 1 Kings 20:10–32; Proverbs 27:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

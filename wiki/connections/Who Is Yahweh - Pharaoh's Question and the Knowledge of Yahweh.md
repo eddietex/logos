@@ -41,6 +41,8 @@ tags: [connection]
 - **Exodus 14:4, 18** — *"the Egyptians shall know that I am Yahweh"* — [[The Crossing of the Sea]]
 - **Exodus 15:11** — *"Who is like you, Yahweh, among the gods?"* — [[The Song of the Sea]]
 - **Exodus 18:11** — Jethro: *"Now I know that Yahweh is greater than all gods"* — [[Jethro's Counsel]]
+- [[Ahab's Wars with Ben Hadad]] — **1 Kings 20:13, 28** — *Then you will know that I am Yahweh*, said to Ahab; *you
+  shall know that I am Yahweh*, said to Israel after the Syrians call him *a god of the hills*
 - Compare **Job 21:14–15** — *"we don't want to know about your ways. What is the Almighty, that we
   should serve him?"*
 - Compare **Proverbs 30:9** — *"lest I be full, deny you, and say, 'Who is Yahweh?'"*
@@ -201,3 +203,18 @@ Jethro's *Now I know that Yahweh is greater than all gods* (Exodus 18:11) is mat
 *See now, I know that there is no God in all the earth, but in Israel* (2 Kings 5:15, WEB checked). See
 [[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]] and [[The Widow of Zarephath]]. Source:
 stored WEB Exodus 18:11; 1 Kings 17:24.
+
+### *You will know that I am Yahweh* — 1 Kings 20:13, 28
+
+Exodus's clause comes into Kings only twice, both in one chapter and both before a battle with Syria. An unnamed prophet
+to Ahab, besieged in Samaria: *Behold, I will deliver it into your hand today. Then you will know that I am Yahweh*,
+*wəyāḏaʿtā kî ʾănî YHWH* (20:13); and a man of God before Aphek: *Because the Syrians have said, "Yahweh is a god of
+the hills, but he is not a god of the valleys"; therefore I will deliver all this great multitude into your hand, and
+you shall know that I am Yahweh*, *wîḏaʿtem* (20:28). In the WLC the exact clause *wîḏaʿtā / wîḏaʿtem kî ʾănî YHWH* is
+in thirty-four verses — three in Exodus (6:7; 10:2; 16:12), twenty-six in Ezekiel, two in Isaiah, one in Joel — and in
+Kings only these. As in Exodus, the knowledge is the stated purpose of the deliverance, and the second oracle, like
+Exodus 12:12, is set against a rival claim about gods: the Syrians' theology of hills and valleys, quoted back with
+Yahweh's name in it. The one addressed the first time is Ahab, the king Kings called evil *above all that were before
+him* (16:30); the chapter does not say whether he came to know. See [[Ahab's Wars with Ben Hadad]],
+[[The Prophet (at the siege of Samaria)]], and [[Man of God (at Aphek)]]. Source: stored WEB Exodus 6:7; 10:2; 16:12;
+1 Kings 16:30; 20:13, 23, 28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

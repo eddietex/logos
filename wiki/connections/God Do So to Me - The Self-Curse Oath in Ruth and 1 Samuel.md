@@ -22,6 +22,11 @@ tags: [connection]
 
 - [[Joab Murders Abner]] — **2 Samuel 3:35** (stored WEB) — David: *"God do so to me, and more also, if I taste bread, or
   anything else, until the sun goes down."*
+- [[Elijah at Horeb]] — **1 Kings 19:2** (stored WEB) — Jezebel: *"So let the gods do to me, and more also, if I don't
+  make your life as the life of one of them by tomorrow about this time!"*
+- [[Ahab's Wars with Ben Hadad]] — **1 Kings 20:10** (stored WEB) — Ben Hadad: *"The gods do so to me, and more also, if
+  the dust of Samaria will be enough for handfuls for all the people who follow me."*
+
 ## Analysis
 
 **The form.** *Kōh yaʿăśeh … wəḵōh yōsîp*, *so may he do … and so may he add*. The speaker calls on God to
@@ -85,6 +90,20 @@ Adonijah shall be put to death today* — and unlike Saul's it is carried out th
 asked for an oath that he would *not* be killed (1:51). See [[The Death of Adonijah]] and
 [[Who Has Redeemed My Soul - David's Oath in 2 Samuel 4.9 and 1 Kings 1.29]]. Source: stored WEB 1 Samuel 14:44–45; 1
 Kings 1:51; 2:23–25. Hebrew WLC, 2026-12-10.
+
+### 1 Kings 19:2 and 20:10 — *the gods*: Jezebel and Ben Hadad
+
+In every Israelite mouth the oath has a singular verb, *God do so* or *Yahweh do so*. Twice in Kings it is sworn by a
+foreigner, and both times the verbs are plural — *kōh-yaʿăśûn … wəḵōh yôsip̄ûn*, *so may they do … and so may they
+add* (WLC; 20:10 has the shorter *yôsip̄û*): Jezebel's against Elijah (19:2) and Ben Hadad's against Samaria (20:10).
+The plural makes *ʾĕlōhîm* *the gods*, as the WEB renders it in both. The two oaths share more than the plural. Both
+are threats, both are sent by messenger, and both carry a deadline or a boast about tomorrow — Jezebel's *by tomorrow
+about this time*, *kāʿēṯ māḥār*, and Ben Hadad's search of Ahab's house *tomorrow about this time* in the same words,
+in his second message (20:6, WLC). Neither oath is kept: Elijah escapes, and the dust of Samaria is never gathered;
+within the chapter Ben Hadad is asking for his life (20:32). See [[Elijah at Horeb]], [[Ahab's Wars with Ben Hadad]],
+and [[Jezebel (daughter of Ethbaal)]]. Source: stored WEB 1 Kings 19:2–3; 20:6, 10, 32. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12: *kāʿēṯ māḥār* at Exodus 9:18; 1 Samuel 9:16; 20:12; 1 Kings 19:2; 20:6; 2 Kings
+7:1, 18; 10:6.
 
 ## Significance
 

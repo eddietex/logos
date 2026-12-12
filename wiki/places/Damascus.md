@@ -80,6 +80,14 @@ where an Israelite prophet is sent to name its next king. Elisha, not Elijah, wi
 he will reign (2 Kings 8:7–13, WEB checked; ahead). See [[Elijah at Horeb]] and [[Hazael]]. Source: stored WEB 1 Kings
 11:24; 15:18; 19:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Streets for yourself in Damascus* — 1 Kings 20:34
+
+The Ben Hadad who besieges Samaria (see [[Ben Hadad (of Ahab's time)]]) is not said in 1 Kings 20 to live at Damascus;
+the city is named only in his terms of surrender: *You shall make streets for yourself in Damascus, as my father made
+in Samaria* (20:34). *Ḥûṣôṯ*, *streets*, is usually read as trading quarters for Israelite merchants (reported, not
+adopted). For once the traffic runs the other way: Damascus, which took Asa's silver (15:18), opens itself to Israel by
+treaty. See [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 15:18; 20:34.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6; its Arameans help Hadadezer, are struck, and are garrisoned.
@@ -92,6 +100,7 @@ he will reign (2 Kings 8:7–13, WEB checked; ahead). See [[Elijah at Horeb]] an
 - [[Solomon's Adversaries]] — 1 Kings 11:24; Rezon's band *reigned in Damascus*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria, who lived at Damascus*.
 - [[Elijah at Horeb]] — 1 Kings 19:15; *the wilderness of Damascus*, where Elijah is sent to anoint Hazael.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:34; *You shall make streets for yourself in Damascus*.
 
 ## Related places
 
@@ -113,3 +122,5 @@ he will reign (2 Kings 8:7–13, WEB checked; ahead). See [[Elijah at Horeb]] an
 - Ben Hadad, paid by Asa, sends his captains against Israel — 1 Kings 15:18–20
 - Elijah sent back *to the wilderness of Damascus* to anoint Hazael king over Syria — 1 Kings 19:15,
   [[Elijah at Horeb]]
+- Ben Hadad, defeated at Aphek, grants Ahab *streets* in Damascus by covenant — 1 Kings 20:34,
+  [[Ahab's Wars with Ben Hadad]]

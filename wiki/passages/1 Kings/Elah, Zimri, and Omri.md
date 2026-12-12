@@ -299,7 +299,7 @@ begins with the next verse.
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[Ahab King over Israel]] (1 Kings 16:29–33) — Ahab's reign opened
 - [[Elijah and Obadiah]] (1 Kings 18:3) — Obadiah *over the household* under Ahab
-- 1 Kings 20:16 *(not yet ingested; stored WEB)*
+- [[Ahab's Wars with Ben Hadad]] (1 Kings 20:16) — Ben Hadad *drinking himself drunk in the pavilions*
 - 2 Kings 5:23; 8:26; 9:31; 15:13, 25; 21:11; Jeremiah 8:19; Joel 1:5; Micah 6:16 *(not yet ingested; WEB checked at
   bible-api.com)*
 

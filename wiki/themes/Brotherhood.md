@@ -594,6 +594,15 @@ battle against the children of Benjamin my brother?* (Judges 20:23). Here the wa
 it starts. See [[The Kingdom Divided]] and [[Gathered to Go Up Against Their Brothers - Joshua 22 and Judges 20]].
 Source: stored WEB 1 Kings 12:1–24. Stored WEB Judges 20:23; 2 Samuel 2:26.
 
+### *He is my brother* — 1 Kings 20:32–33
+
+Ben Hadad's servants come in sackcloth with *Your servant Ben Hadad says, "Please let me live,"* and Ahab answers *Is
+he still alive? He is my brother* (20:32). Kings bound by treaty call each other *brother* (Hiram to Solomon, 9:13);
+Ahab gives the title before any treaty is made. The servants take the word as an omen — *yənaḥăšû*, the verb of
+divination — catch it, and give it back: *Your brother Ben Hadad* (20:33). The word that makes the enemy a brother
+makes the covenant that follows (20:34). See [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 9:13; 20:32–34.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -754,6 +763,7 @@ Source: stored WEB 1 Kings 12:1–24. Stored WEB Judges 20:23; 2 Samuel 2:26.
   killed.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:13; Hiram's *my brother*.
 - [[The Kingdom Divided]] — 1 Kings 12:24; *your brothers, the children of Israel*.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:32–33; *He is my brother*; *Your brother Ben Hadad*.
 
 ## Related themes
 

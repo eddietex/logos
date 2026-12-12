@@ -562,6 +562,16 @@ the commission said *anoint*; the scene narrates no anointing. See [[The Call of
 19:13–21. WEB 2 Kings 2:13–14; 3:11 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *Behold, a prophet came near* — 1 Kings 20:13–28
+
+The chapter after *I, even I only, am left* (19:10, 14) has two more of Yahweh's spokesmen in it, both unnamed: *a
+prophet* who brings Ahab a promise of victory, a battle plan, and a warning of the return of the year (20:13–14, 22),
+and *a man of God* who answers the Syrians' *god of the hills* (20:28). Both oracles end *you will know that I am
+Yahweh*, both are fulfilled in the chapter, and neither carries a rebuke or a condition; the king they are given to is
+the one Kings called evil *above all that were before him* (16:30). Elijah is absent. See
+[[Ahab's Wars with Ben Hadad]], [[The Prophet (at the siege of Samaria)]], and [[Man of God (at Aphek)]]. Source:
+stored WEB 1 Kings 16:30; 19:10, 14; 20:13–28.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -850,6 +860,8 @@ the commission said *anoint*; the scene narrates no anointing. See [[The Call of
   the prophets of Baal killed.
 - [[Elijah at Horeb]] — 1 Kings 19:9–18; *What are you doing here, Elijah?*; *I only am left*; *anoint Elisha … to be prophet in your place*.
 - [[The Call of Elisha]] — 1 Kings 19:19–21; the mantle on the successor; *served him*.
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:13–14, 22, 28; an unnamed prophet and a man of God, each with *you will
+  know that I am Yahweh*.
 
 ## Related themes
 

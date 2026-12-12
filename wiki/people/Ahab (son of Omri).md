@@ -105,6 +105,26 @@ Jezebel who acts. At Horeb, while he reigns, Yahweh names his successor: *Anoint
 Israel* (19:16); the charge Jehu is given will be *You must strike your master Ahab's house* (2 Kings 9:7, WEB checked;
 ahead). See [[Elijah at Horeb]] and [[Jehu (son of Nimshi)]]. Source: stored WEB 1 Kings 19:1, 16.
 
+### *I am yours, and all that I have* … *He is my brother* — 1 Kings 20:1–34
+
+Besieged in Samaria by Ben Hadad and thirty-two kings, he answers the first demand — silver, gold, wives, children —
+as a vassal: *It is according to your saying, my lord, O king. I am yours, and all that I have* (20:4). The second, a
+search of his house and his servants' houses, he takes to *all the elders of the land*, and on their *Don't listen,
+and don't consent* refuses it, still as *your servant* (20:7–9). To Ben Hadad's oath by the gods he answers with a
+proverb, *Don't let him who puts on his armor brag like he who takes it off* (20:11). An unnamed prophet brings him
+Yahweh's word, *I will deliver it into your hand today. Then you will know that I am Yahweh* (20:13); the king whom
+Kings called evil *above all that were before him* (16:30) is given a victory for the stated purpose that he will
+know. He asks *By whom?* and *Who shall begin the battle?*, is told *You*, and does it (20:14–21). A year later a man
+of God promises the same against the Syrians' *god of the hills*, and the battle at Aphek is won (20:28–30). Then Ben
+Hadad's servants come in sackcloth with *Your servant Ben Hadad says, "Please let me live"*, and Ahab answers *Is he
+still alive? He is my brother*; he takes him into his chariot, accepts the return of cities and *streets* in Damascus,
+*made a covenant with him, and let him go* (20:32–34). The chapter turns his *my lord* into *my brother*. The verdict
+on the covenant is the next pericope's (20:35–43, stored WEB). Flagged on the passage page: Ben Hadad's *the cities
+which my father took from your father* (20:34) names a war with Omri that Kings does not narrate. See
+[[Ahab's Wars with Ben Hadad]], [[Ben Hadad (of Ahab's time)]], and
+[[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]. Source: stored WEB 1 Kings 15:20; 16:24,
+30; 20:1–43.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -118,6 +138,8 @@ ahead). See [[Elijah at Horeb]] and [[Jehu (son of Nimshi)]]. Source: stored WEB
 - Eats and drinks at Elijah's word; harnesses and rides to Jezreel in the rain, with Elijah running before him — 1
   Kings 18:41–46, [[The Drought Ends]]
 - Tells Jezebel all that Elijah had done; his successor named at Horeb — 1 Kings 19:1, 16, [[Elijah at Horeb]]
+- Besieged by Ben Hadad; yields, consults the elders, refuses; wins two battles at prophets' words; spares Ben Hadad
+  as *my brother* and makes a covenant with him — 1 Kings 20:1–34, [[Ahab's Wars with Ben Hadad]]
 
 ## Appears in
 
@@ -138,6 +160,11 @@ ahead). See [[Elijah at Horeb]] and [[Jehu (son of Nimshi)]]. Source: stored WEB
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20; *So Ahab sent to all the children of Israel*.
 - [[The Drought Ends]] — 1 Kings 18:41–46; *Get up, eat and drink*; *Ahab rode, and went to Jezreel*.
 - [[Elijah at Horeb]] — 1 Kings 19:1; *Ahab told Jezebel all that Elijah had done*; Jehu named to succeed him (19:16).
+- [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *I am yours, and all that I have*; *Is he still alive? He is my
+  brother*.
+- [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]
+- [[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]]
+- [[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]]
 
 ## Related people
 
@@ -153,6 +180,9 @@ ahead). See [[Elijah at Horeb]] and [[Jehu (son of Nimshi)]]. Source: stored WEB
 - [[Prophets of Baal (of Elijah's time)]] — summoned to Carmel at Elijah's word (18:19)
 - [[Elijah's Servant]] — sent to him with *Get ready and go down* (18:44)
 - [[Jehu (son of Nimshi)]] — named at Horeb to be king over Israel while Ahab reigns (19:16)
+- [[Ben Hadad (of Ahab's time)]] — king of Syria, who besieges him and whom he spares as *my brother* (20:1–34)
+- [[The Prophet (at the siege of Samaria)]] — *I will deliver it into your hand today* (20:13–14, 22)
+- [[Man of God (at Aphek)]] — *Yahweh is a god of the hills* answered (20:28)
 
 ## Themes associated
 
@@ -161,3 +191,6 @@ ahead). See [[Elijah at Horeb]] and [[Jehu (son of Nimshi)]]. Source: stored WEB
 - [[Marriage]]
 - [[Sin]]
 - [[Famine and Plenty]]
+- [[War]]
+- [[Covenant]]
+- [[Brotherhood]]
