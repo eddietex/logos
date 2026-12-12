@@ -111,9 +111,27 @@ prophets seized, brings them down to the Kishon, *and killed them there* (18:38�
 [[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]]. Source: stored WEB 1 Kings 18:20–40. WEB 2
 Kings 1:3, 6, 16 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Yahweh's hand was on Elijah* — 1 Kings 18:41–46
+
+He hears the rain before there is a cloud: *Get up, eat and drink; for there is the sound of abundance of rain*
+(18:41). He sends the king to his table and goes up to the top of Carmel, where *he bowed himself down on the earth,
+and put his face between his knees* (18:42) — *gāhar*, a verb used again only of Elisha stretched over the
+Shunammite's son (2 Kings 4:34–35). Kings gives him no words there; James 5:18 calls it prayer (see the flag below).
+He sends [[Elijah's Servant]] up seven times to look toward the sea, and on the seventh the servant sees *a small
+cloud, like a man's hand* (18:43–44). Then Elijah gives the king his orders a second time — *Get ready and go down,
+so that the rain doesn't stop you* — and when *there was a great rain*, *Yahweh's hand was on Elijah; and he tucked
+his cloak into his belt and ran before Ahab to the entrance of Jezreel* (18:45–46). The phrase *Yahweh's hand* on a
+prophet is first used here; Kings uses it again only of Elisha (2 Kings 3:15), and Ezekiel six times. The belt will
+be how he is recognized (2 Kings 1:8). The prophet who swore the drought (17:1) runs ahead of the king's chariot as
+its outrider. See [[The Drought Ends]],
+[[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]], and
+[[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]]. Source: stored WEB 1 Kings
+18:41–46. WEB 2 Kings 1:8; 3:15; 4:34–35; James 5:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-11.
+
 ### Ahead — not yet ingested
 
-The rest of 1 Kings 18–19 and 21, and 2 Kings 1–2, are his: the rain (18:41–46); the flight
+The rest of 1 Kings 19 and 21, and 2 Kings 1–2, are his: the flight
 to Horeb (19:1–18), where he asks to die (19:4; see [[Take My Life - Moses, Elijah, and Jonah]]); the call of Elisha
 (19:19–21); Naboth's vineyard (21:17–29); Ahaziah's messengers (2 Kings 1); and the whirlwind across the Jordan (2
 Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the prophet before the great and
@@ -124,7 +142,7 @@ checked text; each will be written as it is ingested.
 **Flagged.** Luke 4:25 and James 5:17 give the drought *three years and six months* (WEB checked); 1 Kings 18:1 dates
 Yahweh's word to send rain *in the third year* and gives no total. James 5:17–18 says Elijah *prayed earnestly that it
 might not rain … He prayed again, and the sky gave rain*; 1 Kings 17:1 narrates an oath, not a prayer, and 18:42 a
-posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
+posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Drought Ends]], not resolved.
 
 ## Timeline / key events
 
@@ -139,6 +157,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
   Kings 18:1–19, [[Elijah and Obadiah]]
 - Challenges the people on Carmel; Baal's prophets unanswered; repairs Yahweh's altar with twelve stones; prays, and
   Yahweh's fire falls; the prophets of Baal killed at the Kishon — 1 Kings 18:20–40, [[Elijah on Mount Carmel]]
+- Hears the rain; bows on the top of Carmel; his servant sees the small cloud on the seventh look; with Yahweh's hand
+  on him, runs before Ahab to Jezreel — 1 Kings 18:41–46, [[The Drought Ends]]
 
 ## Appears in
 
@@ -170,6 +190,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]
 - [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
 - [[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]]
+- [[The Drought Ends]] — 1 Kings 18:41–46; *the sound of abundance of rain*; his face between his knees; *Yahweh's
+  hand was on Elijah*.
+- [[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]
+- [[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]]
 
 ## Related people
 
@@ -183,6 +207,7 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Widow of Zarephath's Son]] — revived at his prayer (17:17–23)
 - [[Obadiah (steward of Ahab)]] — Ahab's steward, who meets him on the road and fears to carry his message (18:7–16)
 - [[Prophets of Baal (of Elijah's time)]] — whom he summons to Carmel (18:19)
+- [[Elijah's Servant]] — sent up seven times to look toward the sea (18:43–44); left at Beersheba (19:3, ahead)
 
 ## Themes associated
 

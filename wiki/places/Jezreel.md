@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *Ahab rode, and went to Jezreel* — 1 Kings 18:45–46
+
+The first time Kings names the town since Solomon's districts, and the first time with a king in it. When the rain
+comes, *Ahab rode, and went to Jezreel*, *yizrəʿeʾlâ*, and Elijah, with Yahweh's hand on him, *ran before Ahab to the
+entrance of Jezreel* (18:45–46), *ʿad-bōʾăḵâ*, to its edge and no further. Kings has not said why the king of Samaria
+goes there; 21:1 will name *the palace of Ahab king of Samaria* in Jezreel, beside Naboth's vineyard (stored WEB), and
+it is at Jezreel that his son Joram will harness his chariot to meet Jehu (2 Kings 9:21, WEB checked). The distance
+from Carmel is not given. See [[The Drought Ends]] and [[Carmel (mountain)]]. Source: stored WEB 1 Kings 18:45–46;
+21:1. WEB 2 Kings 9:21 checked at bible-api.com, 2026-12-11.
+
 ### The news from Jezreel — 2 Samuel 4:4
 
 *He was five years old when the news came about Saul and Jonathan out of Jezreel; and his nurse picked him up and fled*
@@ -49,6 +59,7 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
 - [[The Philistines Send David Away]] — 1 Samuel 29:1, 11; Israel's camp by the spring; the Philistines go up to it.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
+- [[The Drought Ends]] — 1 Kings 18:45–46; *Ahab rode, and went to Jezreel*; Elijah runs before him to its entrance.
 
 ## Related places
 - [[The Jordan]] — see the same tribal register.
@@ -56,6 +67,7 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
 - [[Aphek]], [[Shunem]], and [[Gilboa]] — the Philistine muster, the Philistine camp, and Saul's camp (1 Samuel 28:4; 29:1)
 - [[Jezreel (Judah)]] — the different Jezreel of Ahinoam (1 Samuel 25:43)
 - [[The Ashurites]] and [[Gilead]] — named with it under *ʾel* in Ishbosheth's kingdom (2 Samuel 2:9)
+- [[Carmel (mountain)]] — from whose top Ahab goes down to it in the rain (1 Kings 18:42–45)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
@@ -63,3 +75,5 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
   [[The Philistines Send David Away]]
 - Placed under Ishbosheth by Abner — 2 Samuel 2:9, [[Ishbosheth Made King over Israel]]
 - In Solomon's fifth provisioning district — 1 Kings 4:12
+- Ahab rides there in the great rain, with Elijah running before him to the entrance — 1 Kings 18:45–46,
+  [[The Drought Ends]]

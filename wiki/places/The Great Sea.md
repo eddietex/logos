@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Look toward the sea* — 1 Kings 18:43–44
+
+Elijah, on the top of Carmel, sends his servant: *Go up now, and look toward the sea*, *derek yām*. Six times there is
+nothing; the seventh time, *a small cloud, like a man's hand, is rising out of the sea* (18:43–44), and the rain
+follows. The text says only *the sea*; from Carmel, which runs out to the coast, the sea in view is this one, to the
+west, and the weather comes off it. Jesus' *When you see a cloud rising from the west, immediately you say, "A shower
+is coming"* (Luke 12:54, WEB checked) describes the same weather. See [[The Drought Ends]] and
+[[Carmel (mountain)]]. Source: stored WEB 1 Kings 18:43–45. WEB Luke 12:54 checked at bible-api.com, 2026-12-11.
+
 ### Joshua's farewell to the leaders — Joshua 23:1–16
 
 *The great sea toward the going down of the sun* (4) is the western limit of the land Joshua says he has allotted, in the same words as 1:4.
@@ -81,6 +90,7 @@ See [[Set These Words Before You]]. Source: stored WEB Deuteronomy 11:18–32.
 See [[The Death of Moses]]. Source: stored WEB Deuteronomy 34:1–12.
 
 ## Appears in
+- [[The Drought Ends]] — 1 Kings 18:43–44; *look toward the sea*; *a small cloud … rising out of the sea*.
 - [[Joshua's Farewell to the Leaders]] — Joshua 23:1–16; western limit of the allotted land (4).
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48; Asher’s border ends at it.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
@@ -98,7 +108,11 @@ See [[The Death of Moses]]. Source: stored WEB Deuteronomy 34:1–12.
 ## Related places
 
 - [[Canaan]]
+- [[Carmel (mountain)]] — from whose top Elijah's servant looks out over it (1 Kings 18:43)
 
 ## Events here
+
+- The small cloud like a man's hand rises out of it on the servant's seventh look — 1 Kings 18:44,
+  [[The Drought Ends]]
 
 - Named in the commanded boundary; no journey or conquest here is narrated in this unit.

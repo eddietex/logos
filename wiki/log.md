@@ -36341,3 +36341,70 @@ Deuteronomy 1:14; 1 Samuel 26:16; 1 Kings 2:38, 42; 18:24; Nehemiah 5:9; *qîš�
 16; 3:20; 4:31–35; 5:15; 17:34; Psalm 44:23; 78:65; 115:4–8; 121:4; 141:2; Isaiah 31:5; 46:7; Jeremiah 10:5; 16:6;
 Malachi 4:5–6; Luke 1:16–17 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean
 (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 18.41-46 — The Drought Ends
+
+Unattended run (`/ingest auto`). Created [[The Drought Ends]]: Ahab named again after his absence from the contest and
+told *Get up, eat and drink*; *qôl hămôn haggešem*, *hămôn* with *gešem* only here; *ʿālâ*, *go up*, seven times in
+18:41–44 before the order *go down*; the rain promised as *māṭār* (18:1) arriving as *gešem* (17:7's word); *gāhar*
+only here and 2 Kings 4:34–35, with the *ketiv*/*qere* *brkw*/*birkāyw*; Solomon's kneeling with spread palms for the
+shut sky (8:22, 35, 54) set beside Elijah's posture; *šeḇaʿ pəʿāmîm* (Genesis 33:3; Leviticus; Joshua 6; 2 Kings 4:35;
+5:10, 14); *kap̄* of the cloud, the widow's handful (17:12), and Solomon's palms; *ʿāḇ* + *qāṭān* only here; Luke 12:54
+as a proverb of the same weather, not an allusion; *ʾāsar* + chariot (Genesis 46:29; Exodus 14:6; 2 Kings 9:21);
+*ʿāṣar*, the verb of the shut sky, in *so that the rain doesn't stop you*; *hiṯqaddərû* the only reflexive of
+*qāḏar*; Jezreel's first appearance with Ahab; *yad yhwh* in Kings only 18:46 and 2 Kings 3:15; *šānas* a hapax;
+*rûṣ lip̄nê* and Samuel's runners before the king's chariots. New person [[Elijah's Servant]]. New connections
+[[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]] (`thread`) and
+[[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]] (`thread`). No new place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Elijah the Tishbite]] (new section; the rain removed from the *ahead* paragraph; flag pointed at the new page;
+timeline, appears in, related people), [[Ahab (son of Omri)]] (new section, timeline, appears in, related people),
+[[God]] (new section, appears in); places [[Carmel (mountain)]] (the forward reference to 18:42 replaced; new section;
+appears in; related places; events), [[Jezreel]] and [[The Great Sea]] (new section, appears in, related places,
+events each); themes [[Famine and Plenty]], [[Prayer]], [[Signs and Wonders]], [[The Spirit of God]],
+[[Kingship and Empire]] (new section and key passage each); connections
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]] (forward reference replaced; new section on
+*ʿāṣar*), [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]] (18:46 added as the
+prophet who runs before the king), and
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]] (*seven times* beside *gāhar*); passages
+[[Elijah on Mount Carmel]], [[Solomon's Prayer of Dedication]], and [[Elijah Fed by Ravens]] (forward references to
+18:41–46 replaced with links; Elijah Fed by Ravens' stale *18:39 not yet ingested* fixed in the same line). Indexes:
+[[books/index|Books]] (1 Kings 41 / 50); people (Elijah's Servant new in A–E; Elijah and Ahab revised in A–E; God in
+F–M); places (Carmel, Jezreel, The Great Sea); five theme rows; connections (Belt on the Waist new in A–C, The Hand of
+Yahweh on the Prophet new in D–H; Chariots and Fifty Runners revised in A–C; The Oil That Did Not Fail and The Sky
+Shut Up revised in O–S); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 617 passages, 571 people, 686
+places, 88 themes, 1290 connections).
+
+Judgment calls: boundary 18:41–46 as planned, the run to Jezreel kept as the close of the rain scene, with 19:1
+turning to Jezebel. Title as planned; no other book has it. The servant given a page because he acts and speaks here
+and returns at 19:3; named [[Elijah's Servant]] without a qualifier, after [[Abraham's Servant]], because Kings gives
+Elijah no other *naʿar* — Elisha *served* him (19:21) with *šārat* and will have his own page. *The sea* linked to
+[[The Great Sea]] by direction from Carmel; the text does not name it. The *gāhar* parallel was already on
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]] and was extended there rather than given
+a page; the runners before the chariot likewise extended
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Belt on the Waist is a thread of
+image only — *šānas* is a hapax, and Exodus 12:11, 2 Kings 4:29; 9:1 use *ḥāḡar*, Jeremiah 1:17 and 2 Kings 1:8
+*ʾāzar* — and the page says so. A draft claim that *ʿāṣar* stands with *šāmayim* only in the shut-sky texts was
+narrowed before commit to *māṭār*, because 2 Chronicles 2:5 (WEB 2:6) has *ʿāṣar* with *šāmayim* in another sense.
+
+Flagged, recorded, and left open: James 5:18's *He prayed again* beside 18:42's posture without words or a verb of
+praying (already flagged on [[Elijah Fed by Ravens]] and [[Elijah the Tishbite]], now with the text). No
+contradiction between pages found. Reported, not adopted: Ahab's meal as the end of a fast; the servant as the widow's
+son; the run as honor to the king or hope of his repentance; the rain as a polemic against Baal the storm god.
+Pre-existing, noted for the next lint and not fixed here: the [[The Great Sea]] row in [[places/index|Places]] has its
+summary and key-passage text interleaved across its three columns; this ingest added to its first and last columns
+only.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *hămôn* + *gešem* only 1 Kings 18:41; *gāhar* only 1 Kings
+18:42; 2 Kings 4:34, 35; *šeḇaʿ* + *pəʿāmîm* at Genesis 33:3; Leviticus 4:6, 17; 8:11; 14:7, 16, 27, 51; 16:14, 19;
+25:8; Numbers 19:4; Joshua 6:4, 15; 1 Kings 18:43; 2 Kings 4:35; 5:10, 14; the ordinal *šəḇîʿî* + *paʿam* only Joshua
+6:4, 15, 16; *ʿāḇ* + *qāṭān* only 18:44; *kap̄* in 1 Kings at 5:17; 7:50; 8:22, 38, 54; 17:12; 18:44; *ʾāsar* + chariot
+(*merkāḇâ* or *reḵeḇ*) only Genesis 46:29; Exodus 14:6; 2 Kings 9:21; *ʿāṣar* + *gešem* only 18:44, + *māṭār* only
+Deuteronomy 11:17; 1 Kings 8:35; 2 Chronicles 6:26; 7:13; *qāḏar* in the hitpael only 18:45; *yad* immediately followed
+by *yhwh* in Kings only 1 Kings 18:46; 2 Kings 3:15, and in Ezekiel at 1:3; 3:14, 22; 33:22; 37:1; 40:1; *šānas* only
+18:46; *rûṣ* + *lip̄nê* only 1 Samuel 8:11; 2 Samuel 15:1; 1 Kings 1:5; 18:46; Jeremiah 49:19; 50:44; Job 16:14; Daniel
+8:6; *ʾāzar* + *motnayim* only 2 Kings 1:8; Jeremiah 1:17; *ʿālâ* seven times in 18:41–44; *gešem* in 1 Kings at 17:7,
+14; 18:41, 44, 45, *māṭār* at 8:35, 36; 17:1; 18:1. WEB from the stored books; 2 Kings 1:8; 3:15; 4:29, 34–35; 9:1,
+21; 2 Chronicles 6:26; 7:13; Jeremiah 1:17; Ezekiel 1:3; 3:22; 37:1; Luke 12:35–36, 54; James 5:17–18 checked at
+bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

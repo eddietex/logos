@@ -4469,6 +4469,17 @@ Against him Baal gives *no voice, no answer* (18:26, 29). See [[Elijah on Mount 
 Kings 18:20–40. WEB 1 Chronicles 29:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-11.
 
+### *Yahweh's hand was on Elijah* — 1 Kings 18:41–46
+
+He does not speak in the six verses of the rain, and he is named once: *Yahweh's hand was on Elijah* (18:46). The
+rain itself was his promise, *I will send rain on the earth* (18:1), and Elijah had told the widow it would come
+*the day that Yahweh sends rain* (17:14); the narrator does not repeat the attribution when *there was a great rain*
+(18:45). *Yad yhwh*, which before Kings was most often a hand against Egypt, the Philistines, or rebellious Israel (Exodus
+9:3; 1 Samuel 5:6; 12:15), here comes on a prophet and moves him, as it will on Elisha (2 Kings 3:15) and Ezekiel (Ezekiel
+1:3). See [[The Drought Ends]] and
+[[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]. Source: stored WEB Exodus 9:3; 1
+Samuel 5:6; 12:15; 1 Kings 17:14; 18:1, 45–46. WEB 2 Kings 3:15; Ezekiel 1:3 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5379,6 +5390,7 @@ Kings 18:20–40. WEB 1 Chronicles 29:18 checked at bible-api.com, 2026-12-11. H
   stand*; *Yahweh's Spirit*; *Yahweh's commandments* forsaken.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24, 30–39; *the God who answers by fire*; *the God of Abraham, of Isaac, and
   of Israel*; *Yahweh's fire fell*; *Yahweh, he is God!*
+- [[The Drought Ends]] — 1 Kings 18:46; *Yahweh's hand was on Elijah*.
 
 ## Related people
 

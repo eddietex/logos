@@ -34,9 +34,8 @@ Asher's border reaches *to Carmel westward* (19:26); the verse says only *Carmel
 The mountain is first named as the place of an event in Elijah's order to Ahab: *send, and gather to me all Israel to
 Mount Carmel, and four hundred fifty of the prophets of Baal, and four hundred of the prophets of the Asherah*
 (18:19). *Har hakkarmel*, with *har*, *mount*, removes the doubt this page recorded for Joshua 12:22 and 19:26.
-*Qāḇaṣ*, *gather*, with *Carmel* is in the WLC only at 18:19–20. The contest is written in the next section; Elijah's
-prayer for
-rain *on the top of Carmel* (18:42) are ahead. Amos will make the mountain's top the first thing to wither when Yahweh
+*Qāḇaṣ*, *gather*, with *Carmel* is in the WLC only at 18:19–20. The contest and Elijah's posture *on the top of
+Carmel* (18:42) are written in the sections below. Amos will make the mountain's top the first thing to wither when Yahweh
 roars from Zion (Amos 1:2, WEB checked); Jeremiah swears by it, *like Carmel by the sea* (Jeremiah 46:18, WEB
 checked). See [[Elijah and Obadiah]]. Source: stored WEB Joshua 12:22; 19:26; 1 Kings 18:19–20, 42. WEB Amos 1:2;
 Jeremiah 46:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
@@ -52,6 +51,15 @@ foot. Who built the first altar, and who threw it down, the text does not say; t
 of Deuteronomy 12 is not remarked. See [[Elijah on Mount Carmel]] and [[Kishon]]. Source: stored WEB Deuteronomy
 12:13–14; 1 Kings 18:20–40.
 
+### *The top of Carmel* — 1 Kings 18:41–46
+
+After the contest Ahab *went up to eat and to drink*, and *Elijah went up to the top of Carmel*, *rōʾš hakkarmel*, and
+bowed to the ground with his face between his knees (18:42). From there, or from higher still, the servant is sent to
+*look toward the sea* (18:43), which from Carmel is west, over [[The Great Sea]]; the cloud comes *rising out of the
+sea* (18:44). Then the order is to *go down* (18:44), and the rain falls on the road to [[Jezreel]] (18:45). *The top
+of Carmel* is Amos's phrase too, for what withers when Yahweh roars (Amos 1:2, WEB checked). See
+[[The Drought Ends]]. Source: stored WEB 1 Kings 18:41–46. WEB Amos 1:2 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
 
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48; Asher’s border.
@@ -59,11 +67,14 @@ of Deuteronomy 12 is not remarked. See [[Elijah on Mount Carmel]] and [[Kishon]]
 - [[The Kings Struck Down]] — Joshua 12:1–24; *Jokneam in Carmel*.
 - [[Elijah and Obadiah]] — 1 Kings 18:19; *gather to me all Israel to Mount Carmel*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; the contest, Yahweh's altar repaired, the fire.
+- [[The Drought Ends]] — 1 Kings 18:41–46; *the top of Carmel*; the cloud seen from it, rising out of the sea.
 
 ## Related places
 
 - [[Lebanon]], [[Heshbon]], and [[Damascus]] — other geographical images in Song 7:4–5, not an itinerary.
 - [[Kishon]] — the brook below, where the prophets of Baal are killed (1 Kings 18:40)
+- [[The Great Sea]] — *look toward the sea*, from its top (1 Kings 18:43–44)
+- [[Jezreel]] — where Ahab rides down to in the rain (1 Kings 18:45–46)
 
 ## Events here
 
@@ -72,3 +83,4 @@ No event at this site is narrated in the ingested Song passage.
   [[Elijah and Obadiah]]
 - The contest with the prophets of Baal; Yahweh's altar repaired; Yahweh's fire falls — 1 Kings 18:20–39,
   [[Elijah on Mount Carmel]]
+- Elijah bows on its top; the cloud like a man's hand is seen from it — 1 Kings 18:42–44, [[The Drought Ends]]

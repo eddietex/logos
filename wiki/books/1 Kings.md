@@ -742,6 +742,21 @@ are not named after 18:19, and an altar outside the chosen place. See
 [[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]], and
 [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]].
 
+[[The Drought Ends]] (18:41–46) is the rain. Ahab, absent from the contest, is told *Get up, eat and drink; for there
+is the sound of abundance of rain* (18:41), and goes up to his meal; Elijah goes up to the top of Carmel, *bowed
+himself down on the earth, and put his face between his knees* (18:42) — *gāhar*, the verb Kings will use again only
+of Elisha over the Shunammite's son. His servant looks toward the sea seven times; *on the seventh time* there is *a
+small cloud, like a man's hand* (18:44). *ʿĀlâ*, *go up*, is said seven times in four verses before the order *go
+down*. Ahab is told to harness *so that the rain doesn't stop you* — *ʿāṣar*, the verb of the shut sky in Deuteronomy
+11:17 and 1 Kings 8:35 — the sky goes black, *there was a great rain*, and Ahab rides to Jezreel; *Yahweh's hand was
+on Elijah*, the phrase's only use in Kings besides 2 Kings 3:15, and he girds himself and runs before the king's
+chariot to the entrance of Jezreel (18:45–46), as the king's runners of 1 Samuel 8:11 would. No word of Yahweh, no
+prayer in words, and no word from Ahab. Flagged: James 5:18's *He prayed again* beside a posture Kings does not call
+prayer. See [[Elijah's Servant]],
+[[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]],
+[[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]], and
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -801,7 +816,7 @@ merge, or reorder them freely.
 - [x] [[The Widow of Zarephath]] — 1 Kings 17:8–24
 - [x] [[Elijah and Obadiah]] — 1 Kings 18:1–19
 - [x] [[Elijah on Mount Carmel]] — 1 Kings 18:20–40
-- [ ] The Drought Ends — 1 Kings 18:41–46
+- [x] [[The Drought Ends]] — 1 Kings 18:41–46
 - [ ] Elijah at Horeb — 1 Kings 19:1–18
 - [ ] The Call of Elisha — 1 Kings 19:19–21
 - [ ] Ahab's Wars with Ben Hadad — 1 Kings 20:1–34
@@ -1077,6 +1092,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   fire, let him be God*; *Yahweh's fire fell, and consumed the burnt offering* (18:23–24, 38)
 - [[The Names of God]] and [[Names and Naming]] — *Israel shall be your name*; *the God of Abraham, of Isaac, and of
   Israel*; *Yahweh, he is God!* (18:31, 36, 39)
+- [[Famine and Plenty]] and [[Prayer]] — *the sound of abundance of rain*; face between his knees; *there was a great
+  rain* (18:41–45)
+- [[The Spirit of God]] and [[Kingship and Empire]] — *Yahweh's hand was on Elijah*; the prophet runs before the
+  king's chariot (18:46)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1273,6 +1292,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   Yahweh, hear me*; the prophets killed at the Kishon (18:21–40)
 - [[Prophets of Baal (of Elijah's time)]] — call on Baal from morning to the time of the offering, cut themselves, and
   are killed at the Kishon (18:22–29, 40)
+- [[Elijah the Tishbite]] — hears the rain; bows on the top of Carmel; runs before Ahab with Yahweh's hand on him
+  (18:41–46)
+- [[Ahab (son of Omri)]] — eats and drinks, harnesses, and rides to Jezreel at Elijah's word, and says nothing
+  (18:41–45)
+- [[Elijah's Servant]] — looks toward the sea seven times; *a small cloud, like a man's hand* (18:43–44)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1378,3 +1402,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Carmel (mountain)]] — *gather to me all Israel to Mount Carmel* (18:19)
 - [[Carmel (mountain)]] — the contest; Yahweh's altar repaired; the fire (18:20–39)
 - [[Kishon]] — *the brook Kishon*, where the prophets of Baal are killed (18:40)
+- [[Carmel (mountain)]] — *the top of Carmel*, where Elijah bows to the ground (18:42)
+- [[The Great Sea]] — *look toward the sea*; the cloud *rising out of the sea* (18:43–44)
+- [[Jezreel]] — Ahab rides there; Elijah runs before him *to the entrance of Jezreel* (18:45–46)

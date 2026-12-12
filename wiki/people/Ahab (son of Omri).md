@@ -86,6 +86,17 @@ while the people waver, the prophets call, the fire falls, and his queen's pensi
 next verse that names him is Elijah's *Get up, eat and drink* (18:41). See [[Elijah on Mount Carmel]]. Source: stored
 WEB 1 Kings 18:19–41.
 
+### *Ahab rode, and went to Jezreel* — 1 Kings 18:41–46
+
+He is given two orders and obeys both without a word. *Get up, eat and drink; for there is the sound of abundance of
+rain*: *So Ahab went up to eat and to drink* (18:41–42), while the prophet goes up to the top of Carmel. Then, by the
+servant, *Get ready and go down, so that the rain doesn't stop you* (18:44) — *ʾĕsōr*, *harness*, the verb his son
+Joram will use at Jezreel when he drives out to meet Jehu (2 Kings 9:21). *Ahab rode, and went to Jezreel* (18:45):
+the first time Kings puts him there, where his palace stands beside Naboth's vineyard (21:1, stored WEB). The man he
+called *troubler of Israel* runs before his chariot as an outrider, *Yahweh's hand* on him, to the city's entrance
+(18:46). He speaks in none of the six verses. See [[The Drought Ends]] and [[Jezreel]]. Source: stored WEB 1 Kings
+18:17, 41–46; 21:1. WEB 2 Kings 9:21 checked at bible-api.com, 2026-12-11.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -96,6 +107,8 @@ WEB 1 Kings 18:19–41.
   Israel and the prophets to Carmel — 1 Kings 18:1–19, [[Elijah and Obadiah]]
 - Gathers Israel and the prophets to Carmel, and is absent from the contest — 1 Kings 18:20,
   [[Elijah on Mount Carmel]]
+- Eats and drinks at Elijah's word; harnesses and rides to Jezreel in the rain, with Elijah running before him — 1
+  Kings 18:41–46, [[The Drought Ends]]
 
 ## Appears in
 
@@ -114,6 +127,7 @@ WEB 1 Kings 18:19–41.
 - [[Elijah and Obadiah]] — 1 Kings 18:1–19; *Is that you, you troubler of Israel?*
 - [[The Valley of Achor - Trouble Turned to a Door of Hope]]
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20; *So Ahab sent to all the children of Israel*.
+- [[The Drought Ends]] — 1 Kings 18:41–46; *Get up, eat and drink*; *Ahab rode, and went to Jezreel*.
 
 ## Related people
 
@@ -127,6 +141,7 @@ WEB 1 Kings 18:19–41.
 - [[Elijah the Tishbite]] — who swears the drought to him (17:1)
 - [[Obadiah (steward of Ahab)]] — his steward, *over the household* (18:3)
 - [[Prophets of Baal (of Elijah's time)]] — summoned to Carmel at Elijah's word (18:19)
+- [[Elijah's Servant]] — sent to him with *Get ready and go down* (18:44)
 
 ## Themes associated
 

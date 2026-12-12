@@ -350,6 +350,18 @@ Yahweh's prophets are kept alive in two caves on *bread and water* (18:4, 13) �
 the widow — while the prophets of Baal and the Asherah *eat at Jezebel's table* (18:19). See [[Elijah and Obadiah]].
 Source: stored WEB Genesis 41:56–57; 1 Kings 17:4, 9; 18:1–19.
 
+### *There was a great rain* — 1 Kings 18:41–46
+
+The drought ends in six verses. Elijah tells the king to *eat and drink; for there is the sound of abundance of rain*
+(18:41) — *hămôn*, the word for a crowd's roar, with *gešem*, only here — before a cloud is in the sky. On the seventh
+look a cloud the size of a man's palm rises from the sea (18:44): *kap̄*, the word of the widow's *handful of meal*
+(17:12) at the drought's worst. *The sky grew black with clouds and wind, and there was a great rain* (18:45), and
+the warning to Ahab, *so that the rain doesn't stop you*, uses *ʿāṣar*, the verb of the sky *shut up* in Deuteronomy
+11:17. The rain is the *gešem* whose absence dried the brook (17:7), and it comes as Yahweh promised in 18:1. Nothing
+is said of crops, of the famine's end in Samaria, or of the land; James 5:18 supplies *the earth produced its fruit*.
+See [[The Drought Ends]] and [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]. Source:
+stored WEB Deuteronomy 11:17; 1 Kings 17:7, 12; 18:1, 41–46. WEB James 5:18 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -456,6 +468,8 @@ Source: stored WEB Genesis 41:56–57; 1 Kings 17:4, 9; 18:1–19.
   that do not fail.
 - [[Elijah and Obadiah]] — 1 Kings 18:1–6; *the famine was severe in Samaria*; grass for the horses and mules; *I will
   send rain on the earth*.
+- [[The Drought Ends]] — 1 Kings 18:41–46; *the sound of abundance of rain*; *a small cloud, like a man's hand*;
+  *there was a great rain*.
 
 ## Related themes
 

@@ -1535,6 +1535,17 @@ only in his closing formula (22:39, stored WEB). See [[Ahab King over Israel]] a
 [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 16:29–34;
 22:39.
 
+### *He ran before Ahab* — 1 Kings 18:41–46
+
+The king takes orders. *Get up, eat and drink*, and *Ahab went up to eat and to drink*; *Get ready and go down*, and
+*Ahab rode* (18:41–45). He answers neither, as he did not answer the summons to Carmel (18:19–20). Then the prophet
+takes the place Samuel said the king would give Israel's sons: *they will run before his chariots* (1 Samuel 8:11),
+the fifty men Absalom and Adonijah gave themselves (2 Samuel 15:1; 1 Kings 1:5). *Yahweh's hand was on Elijah; and
+he … ran before Ahab to the entrance of Jezreel* (18:46). Whether the run honors the king, escorts him, or simply
+outpaces him, the text does not say; it stops at the city's entrance. See [[The Drought Ends]] and
+[[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Samuel 8:11;
+2 Samuel 15:1; 1 Kings 1:5; 18:19–20, 41–46.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1888,6 +1899,7 @@ only in his closing formula (22:39, stored WEB). See [[Ahab King over Israel]] a
   Tibni*; Samaria built.
 - [[Ahab King over Israel]] — 1 Kings 16:29–33; twenty-two years in Samaria; the verdict given twice; a house built for
   Baal.
+- [[The Drought Ends]] — 1 Kings 18:41–46; the king obeys the prophet's orders; the prophet runs before his chariot.
 
 ## Related themes
 

@@ -299,6 +299,15 @@ God in Israel* (18:36), and the people's confession follows (18:39). See [[Elija
 [[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]. Source: stored WEB 1 Kings
 18:24–39.
 
+### *A small cloud, like a man's hand* — 1 Kings 18:44
+
+The sign of the rain is the smallest thing in the chapter. Six looks toward the sea find *nothing*; on the seventh,
+*Behold, a small cloud, like a man's hand, is rising out of the sea* (18:43–44). Elijah has already heard *the sound
+of abundance of rain* (18:41), and treats the cloud as enough: he sends the king down at once. The count of seven is
+the count of Jericho's last day (Joshua 6:15–16) and of the Shunammite's son's sneezes (2 Kings 4:35). Unlike the fire,
+the rain is not set as a test and not called a sign; it is what was promised in 18:1. See [[The Drought Ends]].
+Source: stored WEB Joshua 6:15–16; 1 Kings 18:1, 41–45. WEB 2 Kings 4:35 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -417,6 +426,7 @@ God in Israel* (18:36), and the people's confession follows (18:39). See [[Elija
   withered and restored; the lion that did not eat.
 - [[The Widow of Zarephath]] — 1 Kings 17:14–24; the jars that do not fail; the child revived.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24, 33–39; *the God who answers by fire*; the fire on the drenched altar.
+- [[The Drought Ends]] — 1 Kings 18:43–45; seven looks; *a small cloud, like a man's hand*; *a great rain*.
 
 ## Related themes
 

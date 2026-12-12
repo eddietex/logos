@@ -18,6 +18,8 @@ tags: [connection]
   will be king." Then he prepared him chariots and horsemen, and fifty men to run before him. … he was also a very
   handsome man; and he was born after Absalom*; the sacrifice by the stone of Zoheleth; *Haven't you heard that Adonijah
   the son of Haggith reigns?*; *all the guests of Adonijah were afraid, and rose up, and each man went his way.*
+- [[The Drought Ends]] — **1 Kings 18:46** — *Yahweh's hand was on Elijah; and he tucked his cloak into his belt and ran
+  before Ahab to the entrance of Jezreel* (stored WEB)
 
 ## Analysis
 
@@ -69,6 +71,14 @@ spies, and Adonijah's cry was reported, not narrated (1:25); Solomon's horn and 
 then done (1:39). The mule is the mount of the king's sons in 2 Samuel — *every man got up on his mule* after Absalom's
 feast (13:29), and Absalom's mule left him hanging in the oak (18:9) — but this one is the king's. See
 [[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:5, 25, 32–40; 2 Samuel 13:29; 18:9.
+
+**Now ingested — 1 Kings 18:46.** The runner before the chariot appears once more, and it is a prophet. *Wayyāroṣ
+lip̄nê ʾaḥʾāḇ*, *ran before Ahab*: *rûṣ* and *lip̄nê* stand together in a verse of the WLC in 1 Samuel 8:11, 2 Samuel
+15:1, 1 Kings 1:5, and 1 Kings 18:46, and otherwise only in poetry and vision (Jeremiah 49:19; 50:44; Job 16:14;
+Daniel 8:6). Samuel's king *will take your sons … and they will run before his chariots*; two sons took fifty men for
+the part; and Elijah, who has just given Ahab his orders, takes it himself, alone, *Yahweh's hand* on him, and only as
+far as *the entrance of Jezreel*. Not a claim to the throne, and the narrator gives no reason for it. See
+[[The Drought Ends]]. Source: stored WEB 1 Samuel 8:11; 2 Samuel 15:1; 1 Kings 1:5; 18:41–46.
 
 ## Significance
 

@@ -250,6 +250,18 @@ from three years in which no one could find him, and Elijah answers with an oath
 1 Kings 18:12, 15. WEB 2 Kings 2:16; Ezekiel 3:12–14; 8:3; Acts 8:39 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *Yahweh's hand was on Elijah* — 1 Kings 18:46
+
+Obadiah's fear was that *Yahweh's Spirit* would carry Elijah off (18:12). What moves him in fact, at the end of the
+chapter, is named with another word: *Yahweh's hand was on Elijah; and he tucked his cloak into his belt and ran
+before Ahab to the entrance of Jezreel* (18:46). *Yad yhwh* on a prophet is new here, and Kings has it again only
+when the musician plays for Elisha (2 Kings 3:15). Ezekiel joins the two words: *Yahweh's hand was on me, and he
+brought me out in Yahweh's Spirit* (Ezekiel 37:1). Kings keeps them apart, and this page records the hand here as
+the nearest thing in Kings to what the Spirit did for the judges — power that comes on a person and drives the body —
+without making the two one. See [[The Drought Ends]] and
+[[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]. Source: stored WEB 1 Kings 18:12,
+46. WEB 2 Kings 3:15; Ezekiel 37:1 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:2; *Yahweh's Spirit spoke by me. His word was on my tongue.*
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20, 23; *God's Spirit came on Saul's messengers*; *came on him also*.
@@ -283,6 +295,7 @@ from three years in which no one could find him, and Elijah answers with an oath
 - [[Samson's Riddle]] — Judges 14:6, 19; *Yahweh's Spirit came mightily on him*.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:14; *Yahweh's Spirit came mightily on him* at Lehi.
 - [[Elijah and Obadiah]] — 1 Kings 18:12; *Yahweh's Spirit will carry you I don't know where*.
+- [[The Drought Ends]] — 1 Kings 18:46; *Yahweh's hand was on Elijah*; the run to Jezreel.
 
 ## Related themes
 

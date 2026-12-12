@@ -225,7 +225,7 @@ narrates an oath. Recorded with both sources.
 - [[The Widow of Zarephath]] (1 Kings 17:8–24) — *I have commanded a widow there to sustain you*; *Yahweh's word in
   your mouth is truth*
 - [[Elijah and Obadiah]] (1 Kings 18:1, 4, 13, 15, 17) — *show yourself to Ahab*; the hidden prophets fed; *before whom I stand*; *troubler of Israel*
-- 1 Kings 18:39, 41–45 *(not yet ingested; stored WEB)*
+- [[Elijah on Mount Carmel]] (1 Kings 18:39) and [[The Drought Ends]] (1 Kings 18:41–45) — the rain returns
 - 2 Kings 1:3, 8; 3:14; 5:16; Malachi 4:5; Luke 4:25–26; James 5:17–18; Revelation 11:6 *(not yet ingested; WEB
   checked at bible-api.com)*
 

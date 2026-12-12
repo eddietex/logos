@@ -22,7 +22,8 @@ tags: [connection]
   because there was no rain in the land* (stored WEB)
 - [[Elijah and Obadiah]] — **1 Kings 18:1–2, 18** — *in the third year … I will send rain on the earth*; *The famine
   was severe in Samaria*; *you have forsaken Yahweh's commandments, and you have followed the Baals* (stored WEB)
-- **1 Kings 18:41–45** — *there was a great rain* (stored WEB; not yet ingested)
+- [[The Drought Ends]] — **1 Kings 18:41–45** — *so that the rain doesn't stop you*; *there was a great rain* (stored
+  WEB)
 - **2 Chronicles 7:13** — *If I shut up the sky so that there is no rain* (WEB checked)
 - **Amos 4:7** — *I also have withheld the rain from you* (WEB checked)
 - **Luke 4:25–26** — *there were many widows in Israel in the days of Elijah, when the sky was shut up three years and
@@ -89,3 +90,18 @@ and you have followed the Baals* (18:18) — Deuteronomy's *turn aside, and serv
 Judges used for Israel's apostasy. Kings now says outright what 17:1 left to the reader. *In the third year* is the
 only date Kings gives; Luke and James's *three years and six months* is recorded on [[Elijah Fed by Ravens]] and
 [[Elijah and Obadiah]]. Source: stored WEB Deuteronomy 11:16–17; Judges 2:11; 1 Kings 17:1; 18:1–18.
+
+### 1 Kings 18:41–46 — the sky opened
+
+The rain comes after Carmel, as this page anticipated. Elijah hears *the sound of abundance of rain* (18:41), bows on
+the top of the mountain with his face between his knees (18:42), and on the seventh look a cloud like a man's hand
+rises from the sea (18:44). His warning to Ahab, *Get ready and go down, so that the rain doesn't stop you*, uses the
+law's verb: *wəlōʾ yaʿaṣārəḵâ haggāšem*, *ʿāṣar*, the verb of *he shut up the sky* (Deuteronomy 11:17) and of *When
+the sky is shut up* (1 Kings 8:35; 2 Chronicles 6:26; 7:13). In the WLC *ʿāṣar* stands with *gešem* only here, and
+with *māṭār* only in Deuteronomy 11:17, 1 Kings 8:35, and 2 Chronicles 6:26; 7:13. The sky that was held back now holds the king
+back. The remedy of Solomon's prayer was confession toward the house; what Kings narrates is a contest on Carmel, the
+people's *Yahweh, he is God!* (18:39), and a prophet bowed to the ground — no confession, no temple, and no words.
+James 5:18 calls it prayer, *He prayed again, and the sky gave rain, and the earth produced its fruit*; Kings gives
+the posture. Recorded on [[The Drought Ends]]; the flag above, on the drought's length and on prayer versus oath,
+stands. Source: stored WEB Deuteronomy 11:17; 1 Kings 8:35–36; 18:39–46. WEB 2 Chronicles 6:26; 7:13; James 5:17–18
+checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

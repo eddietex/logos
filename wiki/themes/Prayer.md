@@ -699,6 +699,18 @@ you, Yahweh, are God, and that you have turned their heart back again*. The answ
 [[Elijah on Mount Carmel]], [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]],
 and [[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]]. Source: stored WEB 1 Kings 18:24–38.
 
+### *His face between his knees* — 1 Kings 18:42
+
+After the prayer at the altar, a posture with no words. *Elijah went up to the top of Carmel; and he bowed himself down
+on the earth, and put his face between his knees* (18:42). *Gāhar*, *crouch*, is used otherwise only of Elisha over
+the Shunammite's son (2 Kings 4:34–35). Kings does not call it prayer and gives no words, and the servant is sent up
+seven times while he stays down. Solomon had prayed for this very case, *When the sky is shut up, and there is no
+rain*, standing and then *kneeling on his knees with his hands spread out toward heaven* (8:22, 35, 54); Elijah's
+body is folded to the ground, his face hidden, on a mountain in the north. James reads it as prayer: *He prayed
+again, and the sky gave rain* (James 5:18). Kings and James are both recorded, not harmonized. See
+[[The Drought Ends]]. Source: stored WEB 1 Kings 8:22, 35, 54; 18:42–44. WEB 2 Kings 4:34–35; James 5:17–18 checked at
+bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -954,6 +966,8 @@ and [[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]]. Sou
 - [[The Widow of Zarephath]] — 1 Kings 17:20–22; *have you also brought evil …?*; *please let this child's soul come
   into him again*; *Yahweh listened*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24–37; *call on the name*; *Baal, hear us!*; *Hear me, Yahweh, hear me*.
+- [[The Drought Ends]] — 1 Kings 18:42; *bowed himself down on the earth, and put his face between his knees*; no
+  words given.
 
 ## Related themes
 

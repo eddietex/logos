@@ -37,7 +37,9 @@ as two stories back to back in a single chapter:
 and 2 Kings 4:10. The prophets' bodily acts are named with different verbs: Elijah's *wayyiṯmōḏēḏ* (*māḏaḏ*,
 *measure*, its only reflexive form in the WLC) and Elisha's *wayyiḡhar* (*gāhar*, *crouch*), which is used elsewhere
 only of Elijah on Carmel (1 Kings 18:42; 2 Kings 4:34, 35). The narrator does not let the two scenes be the same
-scene.
+scene. Elisha's crouch over the son also borrows the rest of Elijah's Carmel scene: *the child sneezed seven times*
+(2 Kings 4:35), and Elijah's servant was sent up *seven times* before the cloud appeared (1 Kings 18:43); *gāhar* and
+*šeḇaʿ pəʿāmîm* stand together only in 2 Kings 4:35. See [[The Drought Ends]].
 
 **Where they differ.** The second story is longer and harder: Elisha does not know at first (*Yahweh has hidden it
 from me*, 4:27), his staff fails (4:31), and the raising takes two attempts. The Shunammite is not a widow and not a

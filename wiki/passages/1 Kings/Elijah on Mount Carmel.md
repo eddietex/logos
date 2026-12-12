@@ -351,7 +351,8 @@ not resolved; the same question attends Samuel at Mizpah and Ramah and Gideon at
 - [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]
 - [[Incense and Consuming Fire - Leviticus 10 and Numbers 16]]
 - [[I Am the God of Abraham - Exodus 3.6 and the Resurrection]]
-- 1 Kings 18:41–46; 19:10, 14, 18 *(not yet ingested; stored WEB)*
+- [[The Drought Ends]] (1 Kings 18:41–46) — the rain that follows
+- 1 Kings 19:10, 14, 18 *(not yet ingested; stored WEB)*
 - 1 Chronicles 21:26; 29:18; 2 Chronicles 7:1–3; 30:6; 2 Kings 1:3, 6, 16; 3:20; 4:31; 7:1; 10:7, 14; 17:34; Psalm
   44:23; 78:65; 115:4–8; 121:4; 141:2; Isaiah 46:7; Jeremiah 10:5; 16:6; Malachi 4:5–6; Luke 1:16–17 *(not yet
   ingested; WEB checked at bible-api.com)*
