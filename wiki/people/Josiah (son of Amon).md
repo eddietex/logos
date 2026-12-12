@@ -43,6 +43,7 @@ days (Jeremiah 1:2), and says of his son Jehoiakim, *They won't lament for him, 
 - [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]
 - [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
+- [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 
 ## Related people
 

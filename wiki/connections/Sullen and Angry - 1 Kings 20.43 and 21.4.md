@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[A Prophet Condemns Ahab]] — **1 Kings 20:43** — *The king of Israel went to his house sullen and angry, and came to
   Samaria* (stored WEB)
-- **1 Kings 21:4–5** *(not yet ingested; stored WEB)* — *Ahab came into his house sullen and angry because of the word
+- [[Naboth's Vineyard]] — **1 Kings 21:4–5** — *Ahab came into his house sullen and angry because of the word
   which Naboth the Jezreelite had spoken to him … He laid himself down on his bed, and turned away his face, and would
   eat no bread. But Jezebel his wife came to him, and said to him, "Why is your spirit so sad, that you eat no bread?"*
 
@@ -34,3 +34,12 @@ Ahab answers a word of judgment and a refusal from a subject in the same way. Se
 
 Sources: stored WEB 1 Kings 20:43; 21:1–5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 5620 at 1
 Kings 20:43; 21:4, 5; 2198 at 1 Kings 20:43; 21:4.
+
+### 1 Kings 21 now ingested
+
+In [[Naboth's Vineyard]] the mood leads somewhere it did not in 20:43. Ahab lies down, turns his face away, and will
+not eat (21:4); Jezebel's *Why is your spirit so sad* (*sārâ*, 21:5) takes up his *sar*, and her answer is the letters
+that kill Naboth. Ahab's retelling to her drops Naboth's oath and *the inheritance of my fathers*, and gives the refusal
+as *I will not give you my vineyard* (21:6). The chapter ends with Ahab in sackcloth, *went softly* (21:27): the sulk
+of 21:4 and the humbling of 21:27 are both told by what he does with his body and his food. Source: stored WEB 1 Kings
+21:4–7, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

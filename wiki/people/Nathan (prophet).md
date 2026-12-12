@@ -145,6 +145,7 @@ minister, the king's friend*. **Not decided** whether their father is the prophe
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44–45; in Jonathan's report; *Zadok the priest and Nathan the prophet
   have anointed him*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:5; *the son of Nathan*, twice; this Nathan or David's son.
+- [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
 
 ## Related people
 

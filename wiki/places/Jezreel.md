@@ -17,6 +17,17 @@ it is at Jezreel that his son Joram will harness his chariot to meet Jehu (2 Kin
 from Carmel is not given. See [[The Drought Ends]] and [[Carmel (mountain)]]. Source: stored WEB 1 Kings 18:45–46;
 21:1. WEB 2 Kings 9:21 checked at bible-api.com, 2026-12-11.
 
+### Naboth's vineyard and *the rampart of Jezreel* — 1 Kings 21:1, 23
+
+*Naboth the Jezreelite had a vineyard, which was in Jezreel, next to the palace of Ahab king of Samaria* (21:1). The
+palace is the reason Ahab went there after Carmel (18:45–46), and the chapter keeps both cities in view: Ahab is *king of
+Samaria … who dwells in Samaria* (21:1, 18), yet the vineyard *is near my house* (21:2). The letters go to *the elders
+and to the nobles who were in his city*, and Naboth is stoned *out of the city* (21:8, 13), so the trial and the
+stoning are at Jezreel. Yahweh's sentence names the town again for Jezebel: *The dogs will eat Jezebel by the rampart
+of Jezreel* (*bəḥēl yizrəʿeʾl*, 21:23), where 2 Kings 9:10, 36 read *on the plot of Jezreel* (*bəḥēleq*, WEB checked).
+See [[Naboth's Vineyard]] and [[Naboth the Jezreelite]]. Source: stored WEB 1 Kings 18:45–46; 21:1–23. WEB 2 Kings
+9:10, 36 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ### The news from Jezreel — 2 Samuel 4:4
 
 *He was five years old when the news came about Saul and Jonathan out of Jezreel; and his nurse picked him up and fled*
@@ -60,6 +71,7 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
 - [[The Drought Ends]] — 1 Kings 18:45–46; *Ahab rode, and went to Jezreel*; Elijah runs before him to its entrance.
+- [[Naboth's Vineyard]] — 1 Kings 21:1, 23; Naboth's vineyard beside Ahab's palace; *the rampart of Jezreel*.
 
 ## Related places
 - [[The Jordan]] — see the same tribal register.
@@ -68,6 +80,7 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
 - [[Jezreel (Judah)]] — the different Jezreel of Ahinoam (1 Samuel 25:43)
 - [[The Ashurites]] and [[Gilead]] — named with it under *ʾel* in Ishbosheth's kingdom (2 Samuel 2:9)
 - [[Carmel (mountain)]] — from whose top Ahab goes down to it in the rain (1 Kings 18:42–45)
+- [[Samaria]] — Ahab's capital; *Ahab king of Samaria* has a palace in Jezreel (1 Kings 21:1, 18)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
@@ -77,3 +90,5 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
 - In Solomon's fifth provisioning district — 1 Kings 4:12
 - Ahab rides there in the great rain, with Elijah running before him to the entrance — 1 Kings 18:45–46,
   [[The Drought Ends]]
+- Naboth refuses his vineyard to Ahab; accused by two false witnesses at a proclaimed fast and stoned outside the city;
+  Ahab takes possession and is met there by Elijah — 1 Kings 21:1–24, [[Naboth's Vineyard]]

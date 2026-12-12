@@ -709,6 +709,16 @@ away from his eyes*, and the king recognizes him (20:41). Jeroboam's wife was se
 [[A Prophet Condemns Ahab]] and [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1
 Kings 14:2–6; 20:38–41; 22:30–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### Letters, a fast, and two witnesses — 1 Kings 21:8–13
+
+The deception that kills Naboth follows the forms of law. The letters are in the king's name and under his seal; the
+town proclaims a fast; Naboth is seated *on high among the people*; *two men, wicked fellows*, testify *You cursed God
+and the king!*; and he is carried out and stoned (21:8–13), as Deuteronomy prescribes for a capital case on the word
+of two witnesses (17:5–7). Only the testimony is false. The elders do *as Jezebel had instructed them in the letters*
+(21:11). See [[Naboth's Vineyard]] and
+[[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]]. Source: stored WEB Deuteronomy
+17:5–7; 1 Kings 21:8–13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -980,6 +990,7 @@ Kings 14:2–6; 20:38–41; 22:30–34. Hebrew WLC (OpenScriptures morphhb), 202
 - [[The Man of God from Judah]] — 1 Kings 13:18; *an angel spoke to me by Yahweh's word … He lied to him*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *disguise yourself*; *Why do you pretend to be another?*
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:38–41; the headband; an invented case told as the teller's own.
+- [[Naboth's Vineyard]] — 1 Kings 21:8–13; forged letters, a staged fast, and false witnesses.
 
 ## Related themes
 

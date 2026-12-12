@@ -57,11 +57,29 @@ Jezebel on the plot of ground of Jezreel* (2 Kings 9:10, WEB checked; ahead). Se
 WEB Ruth 1:17; 1 Samuel 3:17; 1 Kings 2:23; 19:1–2; 20:10. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-11.
 
+### *I will give you the vineyard* — 1 Kings 21:5–25
+
+Her second scene in Scripture. Finding Ahab on his bed, she asks *Why is your spirit so sad?* and answers his story
+with *Do you now govern the kingdom of Israel? Arise, and eat bread, and let your heart be merry. I will give you the
+vineyard of Naboth the Jezreelite* (21:5–7). *I will give* is the verb Naboth had refused. She writes letters *in Ahab's
+name, and sealed them with his seal* to the elders and nobles of Naboth's city (21:8); in the WLC *ḥāṯam*, *seal*,
+with *šēm*, *name*, is otherwise only in Esther 3:12; 8:8, 10, Haman's decree and Mordecai's. The letters prescribe a
+fast, two *wicked fellows* as witnesses, the charge *You cursed God and the king*, and stoning outside the city
+(21:9–10), all following Deuteronomy's forms. The elders do exactly as she wrote and report to her (21:11–14), and she
+tells Ahab to *take possession* (21:15). Yahweh's sentence names her: *The dogs will eat Jezebel by the rampart of
+Jezreel* (21:23). The narrator's verdict on Ahab ends with her: *whom Jezebel his wife stirred up* (*hēsattâ*, 21:25),
+Deuteronomy's verb for the one who entices to other gods (Deuteronomy 13:6, WLC 13:7), in the chapter that commands
+the enticer be stoned. See [[Naboth's Vineyard]] and [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
+Source: stored WEB Deuteronomy 13:6–10; 1 Kings 21:5–25. WEB Esther 3:12 checked at bible-api.com, 2026-12-12. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
 - Cuts off Yahweh's prophets; feeds the prophets of Baal and of the Asherah at her table — 1 Kings 18:4, 13, 19, [[Elijah and Obadiah]]
 - Swears by *the gods* to take Elijah's life by tomorrow; he flees — 1 Kings 19:1–2, [[Elijah at Horeb]]
+- Writes letters in Ahab's name to have Naboth accused and stoned; tells Ahab to take possession; sentenced to the dogs by
+  the rampart of Jezreel — 1 Kings 21:5–25, [[Naboth's Vineyard]]
 
 ## Appears in
 
@@ -73,6 +91,10 @@ WEB Ruth 1:17; 1 Samuel 3:17; 1 Kings 2:23; 19:1–2; 20:10. Hebrew WLC (OpenScr
 - [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]
 - [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]
 - [[Elijah at Horeb]] — 1 Kings 19:1–2; *So let the gods do to me, and more also*.
+- [[Naboth's Vineyard]] — 1 Kings 21:5–25; *Do you now govern the kingdom of Israel?*; *I will give you the vineyard*.
+- [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
+- [[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]]
+- [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]
 
 ## Related people
 
@@ -83,9 +105,14 @@ WEB Ruth 1:17; 1 Samuel 3:17; 1 Kings 2:23; 19:1–2; 20:10. Hebrew WLC (OpenScr
 - [[Obadiah (steward of Ahab)]] — her husband's steward, who hid a hundred prophets from her (18:4, 13)
 - [[Prophets of Baal (of Elijah's time)]] — who eat at her table (18:19)
 - [[Asherah]] — whose four hundred prophets eat at her table (18:19)
+- [[Naboth the Jezreelite]] — whose death she arranges by letters (21:8–14)
+- [[Elijah the Tishbite]] — whose life she swore to take (19:2), and who brings Yahweh's sentence on her (21:23)
 
 ## Themes associated
 
 - [[Marriage]]
 - [[Idolatry]]
 - [[Prophecy and Vision]]
+- [[Deception]]
+- [[Judgment]]
+- [[Kingship and Empire]]

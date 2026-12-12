@@ -1564,6 +1564,16 @@ roles are reversed: *Your servant Ben Hadad says, "Please let me live,"* and the
 brother*, takes him into his chariot, and makes a covenant with him (20:32–34) — one king's rank restored by another's
 word. See [[Ahab's Wars with Ben Hadad]] and [[Ben Hadad (of Ahab's time)]]. Source: stored WEB 1 Kings 20:1–34.
 
+### *Do you now govern the kingdom of Israel?* — 1 Kings 21:7–8
+
+Jezebel's question to the sulking king, *ʾattâ ʿattâ taʿăśeh məlûḵâ ʿal-yiśrāʾēl* (21:7), can be read as a question or
+as an exclamation. Either way it defines kingship as the power to take, the way Samuel described it (*he will take your
+fields, your vineyards*, 1 Samuel 8:14), against the law of the king (Deuteronomy 17:16–20). She then uses the king's
+authority without him: letters *in Ahab's name*, *sealed … with his seal* (21:8), as Haman does with Ahasuerus' ring
+(Esther 3:12, WEB checked). See [[Naboth's Vineyard]] and
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]]. Source: stored WEB Deuteronomy
+17:16–20; 1 Samuel 8:14; 1 Kings 21:7–8.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1921,6 +1931,7 @@ word. See [[Ahab's Wars with Ben Hadad]] and [[Ben Hadad (of Ahab's time)]]. Sou
 - [[Elijah at Horeb]] — 1 Kings 19:15–17; a prophet sent to anoint a king of Syria and a king of Israel.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:4, 9, 24, 32–34; *my lord, O king*; kings replaced by governors; *your
   servant* and *my brother*.
+- [[Naboth's Vineyard]] — 1 Kings 21:7–8; *Do you now govern the kingdom of Israel?*; letters in the king's name and seal.
 
 ## Related themes
 

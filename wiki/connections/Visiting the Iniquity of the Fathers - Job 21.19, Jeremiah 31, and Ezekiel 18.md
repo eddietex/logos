@@ -17,7 +17,7 @@ tags: [connection]
   principle refused to human courts — [[Pledges, Wages, Justice, and Gleaning]]
 - [[The Death of Bathsheba's Child]] — **2 Samuel 12:14–18** — *the child also who is born to you will surely die*;
   *Yahweh struck the child that Uriah's wife bore to David … On the seventh day, the child died*
-- **1 Kings 21:27–29** *(not yet ingested; WEB checked)* — Ahab humbles himself: *I will not bring the evil in his days;
+- [[Naboth's Vineyard]] — **1 Kings 21:27–29** — Ahab humbles himself: *I will not bring the evil in his days;
   but I will bring the evil on his house in his son's day*
 - **2 Kings 14:5–6** — Amaziah executes his father's assassins and spares their sons, *"according to
   that which is written in the book of the law of Moses"*, quoting Deuteronomy 24:16
@@ -166,3 +166,14 @@ of the guilty balanced, which is the injustice it set out to rule out. Job sees 
 Related pages: [[Why Do the Wicked Live]], [[Retribution]], [[Sin]], [[Judgment]],
 [[Job's Children]], [[The Prosperity of the Wicked]],
 [[Shall Not the Judge of All the Earth Do Right]], and [[Job (person)]].
+
+### 1 Kings 21:29 now ingested
+
+The deferral noted above under 2 Samuel 12 is now in the wiki: [[Naboth's Vineyard]]. Ahab tears his clothes, puts on
+sackcloth, fasts, and *went softly*; Yahweh says to Elijah, *Because he humbles himself before me, I will not bring the
+evil in his days; but I will bring the evil on his house in his son's day* (21:27–29). The son is not named, and the
+sentence was spoken against the house before Ahab's repentance (21:21–22), so the son inherits an existing sentence
+rather than a new one. Job's *Let him recompense it to himself* (Job 21:19) is not answered here. See
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]] and
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]. Source: stored WEB 1 Kings 21:21–29;
+Job 21:19.

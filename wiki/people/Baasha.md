@@ -69,6 +69,12 @@ to a prophet's word. Jehu's sentence is fulfilled in its first half; the dogs an
 See [[Elah, Zimri, and Omri]] and [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]].
 Source: stored WEB 1 Kings 16:4, 8–14.
 
+### *Like the house of Baasha the son of Ahijah* — 1 Kings 21:22
+
+The sentence once spoken against Baasha, *I will make your house like the house of Jeroboam* (16:3), becomes in its
+turn the measure for Ahab's: *like the house of Jeroboam the son of Nebat, and like the house of Baasha the son of
+Ahijah* (21:22). See [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 16:3; 21:22.
+
 ## Timeline / key events
 
 - At war with Asa all their days; fortifies Ramah; withdraws to Tirzah when Ben Hadad strikes the north — 1 Kings
@@ -93,6 +99,7 @@ Source: stored WEB 1 Kings 16:4, 8–14.
 - [[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]]
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:11–13; *Zimri destroyed all the house of Baasha*.
 - [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]
+- [[Naboth's Vineyard]] — 1 Kings 21:22; *like the house of Baasha the son of Ahijah*.
 
 ## Related people
 

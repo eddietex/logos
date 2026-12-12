@@ -76,6 +76,14 @@ After the verdict on the road, the king goes home to Samaria, *sar wəzāʿēp̄
 was besieged and delivered is where he goes with the sentence. See [[A Prophet Condemns Ahab]] and
 [[Sullen and Angry - 1 Kings 20.43 and 21.4]]. Source: stored WEB 1 Kings 20:43.
 
+### *Ahab king of Samaria, who dwells in Samaria* — 1 Kings 21:1, 18
+
+In [[Naboth's Vineyard]] Samaria is the king's title and residence, *Ahab king of Samaria* (21:1) and *Ahab king of
+Israel, who dwells in Samaria* (21:18), while the action is at Jezreel. *King of Samaria* (*meleḵ šōmərôn*) names the
+king by his city. The oracle of 21:19 promises that dogs will lick Ahab's blood where they licked Naboth's; 22:38 places
+the licking *by the pool of Samaria* (stored WEB; not yet ingested), flagged on the passage page. Source: stored WEB 1
+Kings 21:1, 18–19; 22:38.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -91,6 +99,7 @@ was besieged and delivered is where he goes with the sentence. See [[A Prophet C
 - [[Elijah and Obadiah]] — 1 Kings 18:2; *The famine was severe in Samaria*.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *He went up and besieged Samaria*; *the dust of Samaria*.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:43; the king *came to Samaria* sullen and angry.
+- [[Naboth's Vineyard]] — 1 Kings 21:1, 18; *Ahab king of Samaria … who dwells in Samaria*.
 
 ## Related places
 
@@ -113,3 +122,5 @@ was besieged and delivered is where he goes with the sentence. See [[A Prophet C
 - Besieged by Ben Hadad and thirty-two kings; the young men go out at noon and the Syrians flee — 1 Kings 20:1–21,
   [[Ahab's Wars with Ben Hadad]]
 - The king returns there *sullen and angry* after the prophet's verdict — 1 Kings 20:43, [[A Prophet Condemns Ahab]]
+- Named as Ahab's title and residence while he takes Naboth's vineyard in Jezreel — 1 Kings 21:1, 18,
+  [[Naboth's Vineyard]]

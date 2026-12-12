@@ -1936,6 +1936,7 @@ David of whom Kings says it. *David his father* is said of a great-great-grandso
 - [[The Man of God from Judah]] — 1 Kings 13:2; *a son will be born to David's house, Josiah by name*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:8; *you have not been as my servant David*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:3–5, 11, 24; the lamp *for David's sake*; *except only in the matter of Uriah the Hittite*.
+- [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

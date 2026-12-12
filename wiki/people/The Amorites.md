@@ -109,6 +109,15 @@ bondservants* (9:22) stands against *a levy out of all Israel* (5:13); see [[Sol
 Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 8:7–8 checked at bible-api.com,
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *According to all that the Amorites did* — 1 Kings 21:26
+
+The narrator's verdict on Ahab: *He did very abominably in following idols, according to all that the Amorites did,
+whom Yahweh cast out before the children of Israel* (21:26). The same comparison is later made of Manasseh, *above all
+that the Amorites did* (2 Kings 21:11, WEB checked; not yet ingested). The people driven out for their practices become
+the measure of a king of Israel. See [[Naboth's Vineyard]] and
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 21:26. WEB
+2 Kings 21:11 checked at bible-api.com, 2026-12-12.
+
 ## Timeline / key events
 
 - Descended from Canaan in the Table of Nations — [[The Table of Nations]]
@@ -140,6 +149,7 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 - [[The Gibeonites Avenged]] — 2 Samuel 21:2; *the remnant of the Amorites*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:19; *the country of Sihon king of the Amorites*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
+- [[Naboth's Vineyard]] — 1 Kings 21:26; *according to all that the Amorites did*.
 
 ## Related people
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.

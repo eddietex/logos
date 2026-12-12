@@ -1448,6 +1448,15 @@ the place of his people* (20:42). This pericope does not narrate its fulfillment
 [[You Are the Man - Parables That Make the Hearer Judge]]. Source: stored WEB 1 Kings 20:39–43. WEB Isaiah 10:23;
 28:22; Daniel 9:26–27 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *Have you killed and also taken possession?* — 1 Kings 21:19–24
+
+Yahweh's sentence on Ahab comes in three parts: on Ahab, *dogs will lick your blood, even yours* (21:19); on his house,
+the formula already spoken over Jeroboam's and Baasha's (21:21–22, 24); and on Jezebel, *The dogs will eat Jezebel by the
+rampart of Jezreel* (21:23). It is then deferred: *I will not bring the evil in his days; but I will bring the evil on
+his house in his son's day* (21:29). Flagged on the passage page: 22:38 reports Ahab's own blood licked by dogs in
+Samaria. See [[Naboth's Vineyard]] and [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]].
+Source: stored WEB 1 Kings 21:19–29; 22:38.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1925,6 +1934,7 @@ the place of his people* (20:42). This pericope does not narrate its fulfillment
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:11–13, 25; Baasha's house destroyed; Omri *above all who were before him*.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:40–42; *So shall your judgment be*; *your life will take the place of his
   life*.
+- [[Naboth's Vineyard]] — 1 Kings 21:19–29; sentence on Ahab, his house, and Jezebel; deferred to his son's day.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

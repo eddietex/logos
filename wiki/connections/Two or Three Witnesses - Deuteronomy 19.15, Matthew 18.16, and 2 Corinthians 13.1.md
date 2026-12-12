@@ -15,7 +15,7 @@ tags: [connection]
 - [[Landmarks, Witnesses, and False Testimony]] — **Deuteronomy 19:15** — *"One witness shall not rise up
   against a man for any iniquity, or for any sin, in any sin that he sins. At the mouth of two witnesses, or
   at the mouth of three witnesses, shall a matter be established."*
-- **1 Kings 21:10, 13** *(not yet ingested)* — Jezebel's *"two men, wicked fellows"*, who testify that
+- [[Naboth's Vineyard]] — **1 Kings 21:10, 13** — Jezebel's *"two men, wicked fellows"*, who testify that
   Naboth *"cursed God and the king"*.
 - **Matthew 18:15–17** *(not yet ingested)* — *"take one or two more with you, that at the mouth of two or
   three witnesses every word may be established."*
@@ -102,3 +102,13 @@ accuser of the other, and they say the same sentence crossed (3:22). The king do
 child divided, and the claimants' answers stand in for testimony (3:24–27). Where David divided Ziba's and
 Mephibosheth's land and left it there (2 Samuel 19:29), Solomon's division is never carried out. See [[Solomon Judges Between Two Mothers]]. Source:
 stored WEB Deuteronomy 19:15; 2 Samuel 19:29; 1 Kings 3:16–28.
+
+### 1 Kings 21 now ingested
+
+In [[Naboth's Vineyard]] the procedure is complete and correct in form. A fast is proclaimed; Naboth is seated *on high
+among the people*; *two men* testify; he is *carried out* of the city and stoned (21:9–13). Deuteronomy 17:5–7 gives
+the same order: two witnesses, *bring out … to your gates*, stone. In the WLC *sāqal*, *stone*, with *yāṣāʾ*, *bring
+out*, is in only six verses, four of them in Deuteronomy (13:10; 17:5; 22:21, 24) and two in this chapter (21:10, 13).
+The law's safeguard against a single liar is met by hiring a second one. Deuteronomy 19:16–19 provides for that case,
+*you shall do to him as he had thought to do to his brother*; Naboth's witnesses are not heard of again. Source:
+stored WEB Deuteronomy 13:10; 17:5–7; 19:15–19; 1 Kings 21:9–13. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

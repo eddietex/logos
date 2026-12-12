@@ -17,7 +17,8 @@ tags: [connection]
 - [[Elah, Zimri, and Omri]] — **1 Kings 16:13, 19, 26** — *the sins of Baasha, and the sins of Elah*; Zimri's and Omri's verdicts
 - [[Ahab King over Israel]] — **1 Kings 16:31** — *As if it had been a light thing for him to walk in the sins of
   Jeroboam the son of Nebat*
-- **1 Kings 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that follow
+- [[Naboth's Vineyard]] — **1 Kings 21:22** — *like the house of Jeroboam the son of Nebat, and like the house of Baasha*;
+  and **1 Kings 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that follow
 - **2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
   28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
@@ -106,3 +107,11 @@ thing for him to walk in the sins of Jeroboam the son of Nebat, he took as wife 
 Every northern verdict so far had made Jeroboam's way the whole charge; Ahab's makes it the floor. See
 [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]. Source: stored WEB 1 Kings 16:31. Hebrew WLC,
 2026-12-11.
+
+### 1 Kings 21:22 now ingested
+
+In [[Naboth's Vineyard]] Elijah's sentence measures Ahab's house by two that have already fallen: *I will make your
+house like the house of Jeroboam the son of Nebat, and like the house of Baasha the son of Ahijah for the provocation
+with which you have provoked me to anger, and have made Israel to sin* (21:22). The charge, *made Israel to sin*
+(*wattaḥăṭiʾ ʾeṯ-yiśrāʾēl*), is Jeroboam's, applied now to a king whose own sin is Baal. The sins of Jeroboam are the
+standard even where they are not the offence. Source: stored WEB 1 Kings 14:16; 16:2; 21:22.

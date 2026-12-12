@@ -117,6 +117,7 @@ in Kings and is deposed by Asa (15:2, 13). See [[Abijam and Asa of Judah]]. Sour
 - [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
 - [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]
 - [[Abijam and Asa of Judah]] — 1 Kings 15:3, 6; *the sins of his father*; *war between Rehoboam and Jeroboam*.
+- [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 
 ## Related people
 

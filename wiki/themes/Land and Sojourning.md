@@ -1309,6 +1309,16 @@ it, the prophet who speaks for the land's God owns none of the land. The Greek r
 [[A Stranger and a Foreigner - The Sojourner's Confession]]. Source: stored WEB Genesis 23:4; Leviticus 25:23; 1 Kings
 17:1. Hebrew WLC, 2026-12-11.
 
+### *The inheritance of my fathers* — 1 Kings 21:3
+
+Naboth refuses the king a fair price for his vineyard with an oath: *May Yahweh forbid me, that I should give the
+inheritance of my fathers to you!* (21:3). *Naḥălat ʾăḇōṯay* is the law's term for land that *shall not be sold in
+perpetuity, for the land is mine* (Leviticus 25:23), and that each Israelite *shall keep* (Numbers 36:7). Ahab wants
+it for *a garden of herbs*, Deuteronomy's phrase for Egypt (11:10). When Naboth is dead, Jezebel tells Ahab to *take
+possession* (*yāraš*), the verb of the conquest, and Yahweh's question joins it to murder: *Have you killed and also
+taken possession?* (21:15–19). See [[Naboth's Vineyard]] and [[The Land Is Mine - Pharaoh's Freehold and the Jubilee]].
+Source: stored WEB Leviticus 25:23; Numbers 36:7; Deuteronomy 11:10; 1 Kings 21:1–19. Hebrew WLC, 2026-12-12.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1813,6 +1823,8 @@ it, the prophet who speaks for the land's God owns none of the land. The Greek r
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15; *root up Israel out of this good land … scatter them beyond the
   River*.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; *one of the settlers* (*tôšāḇ*) *of Gilead*.
+- [[Naboth's Vineyard]] — 1 Kings 21:3, 15–19; *the inheritance of my fathers*; *Have you killed and also taken
+  possession?*
 
 ## Related themes
 

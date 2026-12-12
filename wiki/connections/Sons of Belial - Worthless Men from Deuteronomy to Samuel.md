@@ -33,6 +33,8 @@ tags: [connection]
 - [[The Surety, the Sluggard, and the Seven Abominations]] — **Proverbs 6:12** — *A worthless person, a man of
   iniquity, is he who walks with a perverse mouth*. Stored WEB.
 - **Proverbs 16:27; 19:28** — *A worthless man devises mischief*; *A corrupt witness mocks justice*. Stored WEB.
+- [[Naboth's Vineyard]] — **1 Kings 21:10, 13** — *Set two men, wicked fellows, before him, and let them testify against
+  him* — the only use in Kings. Stored WEB.
 
 ## Analysis
 
@@ -101,3 +103,13 @@ now the narrator applies the same phrase to a Benjamite who leads Israel away fr
 sons of Belial* of Gibeah in Benjamin (Judges 19:22; 20:13) ends its run through Samuel's narrative on another man of
 Benjamin; the last two uses in 2 Samuel are poetic (22:5; 23:6, not yet ingested). See
 [[Sheba (son of Bichri)]]. Source: stored WEB Judges 19:22; 20:13; 2 Samuel 16:7; 20:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Kings 21 — false witnesses for hire
+
+In [[Naboth's Vineyard]] Jezebel's letters ask for *two men, sons of worthlessness* (*šənayim ʾănāšîm bənê-bəliyyaʿal*,
+21:10), and they *came in and sat before him* and testified (21:13). It is the only use of the phrase in Kings. In
+Deuteronomy 13:13 the *bənê-bəliyyaʿal* are the men who lead a town to other gods, and the chapter commands that
+such a town be investigated and its guilty stoned; here the worthless men are used to stone an innocent man in the
+name of God. Proverbs 19:28 has the phrase *ʿēḏ bəliyyaʿal*, *a worthless witness … mocks justice* (WLC; WEB *a corrupt
+witness*). Source: stored WEB Deuteronomy 13:12–15; Proverbs 19:28; 1 Kings 21:10, 13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12: 1100 in 26 verses, in Kings only 1 Kings 21:10, 13.

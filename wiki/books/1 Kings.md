@@ -821,6 +821,27 @@ Hadad is narrated before the verdict. See [[The Wounded Prophet (at the wayside)
 [[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]], and
 [[Sullen and Angry - 1 Kings 20.43 and 21.4]].
 
+[[Naboth's Vineyard]] (21:1–29) moves from the battlefield to a vineyard in Jezreel. Ahab asks Naboth the Jezreelite
+for the vineyard beside his palace, *for a garden of herbs* — Deuteronomy's phrase for Egypt (11:10), in the WLC only
+there and here — and offers a better one or its price. Naboth refuses with an oath: *May Yahweh forbid me, that I should
+give the inheritance of my fathers to you!* (21:3; Leviticus 25:23). The king goes home *sullen and angry* (21:4), and
+Jezebel answers *Do you now govern the kingdom of Israel? … I will give you the vineyard* (21:7). Her letters, in Ahab's
+name and under his seal, follow every form of the law: a fast, two witnesses — *bənê-bəliyyaʿal*, the phrase's only use
+in Kings — the charge *You cursed God and the king* (Exodus 22:28; Hebrew *bērakta*, *you blessed*, as in Job), and
+stoning outside the city in Deuteronomy's words (21:8–13). Yahweh sends Elijah to meet Ahab in the vineyard: *Have you
+killed and also taken possession?* (21:19) — *rāṣaḥ*, the commandment's verb. Ahab's *Have you found me, my enemy?* is
+answered with *you have sold yourself to do that which is evil* (21:20), a hithpael found otherwise only in
+Deuteronomy 28:68 and 2 Kings 17:17. The house is sentenced like Jeroboam's and Baasha's, Jezebel to the dogs *by the
+rampart of Jezreel* (21:21–24), and the narrator adds that *there was no one like Ahab … whom Jezebel his wife stirred
+up* (21:25–26). Then Ahab tears his clothes, wears sackcloth, fasts, and *went softly*, and Yahweh says to Elijah, *See
+how Ahab humbles himself before me?*; the evil is deferred to *his son's day* (21:27–29), as Solomon's was *for David
+your father's sake* (11:12). Flagged: 21:19 names the place of Naboth's death and 21:29 defers the evil, while 22:38
+has the dogs lick Ahab's blood at the pool of Samaria; Jehu quotes the word with *the blood of his sons* (2 Kings 9:26),
+which 1 Kings 21 does not mention. See [[Naboth the Jezreelite]],
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]],
+[[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]], and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -885,7 +906,7 @@ merge, or reorder them freely.
 - [x] [[The Call of Elisha]] — 1 Kings 19:19–21
 - [x] [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34
 - [x] [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43
-- [ ] Naboth's Vineyard — 1 Kings 21:1–29
+- [x] [[Naboth's Vineyard]] — 1 Kings 21:1–29
 - [ ] Micaiah Prophesies Against Ahab — 1 Kings 22:1–28
 - [ ] The Death of Ahab — 1 Kings 22:29–40
 - [ ] Jehoshaphat King of Judah — 1 Kings 22:41–50
@@ -1186,6 +1207,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Parables]], [[Deception]], and [[Judgment]] — the headband; the lost prisoner; *So shall your judgment be. You
   yourself have decided it* (20:38–41)
 - [[Retribution]] — *the man whom I had devoted to destruction*; *your life will take the place of his life* (20:42)
+- [[Land and Sojourning]] — *the inheritance of my fathers*; *a garden of herbs*; *take possession* (21:2–3, 15–19)
+- [[Kingship and Empire]] and [[Deception]] — *Do you now govern the kingdom of Israel?*; letters in the king's name; a
+  fast, two witnesses, and a false charge (21:7–13)
+- [[Judgment]] and [[Retribution]] — *Have you killed and also taken possession?*; *dogs will lick your blood, even
+  yours*; the house like Jeroboam's and Baasha's (21:19–24)
+- [[Mourning and Lament]] and [[Divine Grief and Relenting]] — sackcloth and fasting; *See how Ahab humbles himself
+  before me?*; the evil deferred to his son's day (21:27–29)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1410,6 +1438,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   recognized; *Yahweh says* (20:35–42)
 - [[Sons of the Prophets]] — the prophetic company, first named here (20:35)
 - [[Ahab (son of Omri)]] — *You yourself have decided it*; sentenced; *sullen and angry* (20:40–43)
+- [[Naboth the Jezreelite]] — *May Yahweh forbid me, that I should give the inheritance of my fathers to you!*; falsely
+  accused and stoned (21:1–14)
+- [[Ahab (son of Omri)]] — *Give me your vineyard*; sullen on his bed; takes possession; *Have you found me, my enemy?*;
+  humbles himself (21:2–29)
+- [[Jezebel (daughter of Ethbaal)]] — *I will give you the vineyard*; the letters; sentenced to the dogs; *stirred up*
+  Ahab (21:5–25)
+- [[Elijah the Tishbite]] — *I have found you*; the sentence on Ahab, his house, and Jezebel (21:17–29)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1526,3 +1561,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Aphek]] — the second battle; the wall falls on the survivors; the inner room (20:26–30)
 - [[Aram (place)]] and [[Damascus]] — *the king of Syria*; *streets for yourself in Damascus* (20:1, 34)
 - [[Samaria]] — the king goes home there *sullen and angry* (20:43)
+- [[Jezreel]] — Naboth's vineyard beside Ahab's palace; the trial and stoning; *the rampart of Jezreel* (21:1–23)
+- [[Samaria]] — *Ahab king of Samaria … who dwells in Samaria* (21:1, 18)

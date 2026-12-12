@@ -41,6 +41,7 @@ campaign against the remnant of Amalek (1 Chronicles 4:43); see [[Amalek]].
 - [[The Glory of Kings]] — Proverbs 25:1; named in the heading as the king whose men copied out the
   collection; he does not speak or act in the unit.
 - [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]
+- [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed

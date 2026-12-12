@@ -13,6 +13,7 @@ tags: [connection]
 - [[The Rebellion of Korah]] — Numbers 16:12–14.
 - **Leviticus 26:4, 19** — rain in season, and a sky like iron.
 - **Deuteronomy 28:12, 23–24** — verified in the stored WEB; 28:12 now ingested, 23–24 still ahead.
+- [[Naboth's Vineyard]] — 1 Kings 21:2; Ahab wants Naboth's vineyard *for a garden of herbs*.
 
 ## Analysis
 
@@ -55,3 +56,12 @@ Source: stored WEB Deuteronomy 28:1–14 and the comparison verses cited above.
 The land's goodness is defined by its exposure to the sky, and so to its giver. A land that
 cannot be watered by human effort makes obedience a matter of the harvest. It also overturns
 the rebels' nostalgia for Egypt.
+
+### 1 Kings 21:2 — a garden of herbs
+
+*Gan-yārāq*, *a garden of herbs*, is in the WLC only at Deuteronomy 11:10 and 1 Kings 21:2. In Deuteronomy it is the
+mark of Egypt, *where you sowed your seed, and watered it with your foot, as a garden of herbs*; in Kings it is what Ahab
+wants to make of Naboth's vineyard, *because it is near my house* (21:2). The vineyard is *the inheritance of my
+fathers* (21:3) in the land that *drinks water of the rain of the sky*. Kings does not cite Deuteronomy here; the
+phrase is shared and recorded. See [[Naboth's Vineyard]]. Source: stored WEB Deuteronomy 11:10–11; 1 Kings 21:2–3.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 1588 with 3419 only Deuteronomy 11:10; 1 Kings 21:2.

@@ -9,6 +9,7 @@ tags: [connection]
 
 - [[Laws of Holiness and Compassion]] — Exodus 22:28.
 - [[The Blasphemer and One Law for All]] — Leviticus 24:10–23.
+- [[Naboth's Vineyard]] — 1 Kings 21:10, 13; the charge *You cursed God and the king!*
 
 ## Analysis
 
@@ -31,3 +32,13 @@ No claim about exact Hebrew wording is needed for this comparison.
 The prohibition and the narrative together distinguish knowing a command from
 receiving judgment in a particular case. See [[The Names of God]],
 [[Language and Speech]], and [[Judgment]].
+
+### 1 Kings 21 — the law used as a weapon
+
+In [[Naboth's Vineyard]] the charge brought against Naboth is the two halves of Exodus 22:28 together: *You shall not
+blaspheme God, nor curse a ruler of your people*, and the witnesses say *You cursed God and the king!* (21:10, 13).
+The penalty is Leviticus 24's: the offender is taken outside and stoned (24:14, 23; 21:13). In Leviticus the case is
+real, Yahweh is asked, and the people carry out his ruling; in 1 Kings 21 the case is invented, the queen gives the
+ruling by letter, and the town carries it out. The Hebrew of 1 Kings 21 uses the euphemism *bērakta*, *you blessed*;
+see [[Renounce God and Die - The Euphemism and the Accuser's Prediction]]. Source: stored WEB Exodus 22:28; Leviticus
+24:10–23; 1 Kings 21:10–13.

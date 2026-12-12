@@ -14,7 +14,7 @@ tags: [connection]
   Jeroboam, and will cut off from Jeroboam everyone who urinates on a wall*.
 - [[Elah, Zimri, and Omri]] — **1 Kings 16:11** — Zimri against Baasha: *he attacked all the house of Baasha. He
   didn't leave him a single one who urinates on a wall among his relatives or his friends.*
-- **1 Kings 21:21** *(WEB checked; not yet ingested)* — Elijah against Ahab: *I will cut off from Ahab everyone who
+- [[Naboth's Vineyard]] — **1 Kings 21:21** — Elijah against Ahab: *I will cut off from Ahab everyone who
   urinates against a wall*.
 - **2 Kings 9:8** *(WEB checked; not yet ingested)* — Elisha's young prophet to Jehu against Ahab's house: *I will cut
   off from Ahab everyone who urinates against a wall*.
@@ -90,3 +90,13 @@ land and avenge blood (Numbers 35:19; Deuteronomy 19:6, 12); in the WLC *gōʾē
 only here and at Joshua 20:5, the law for a man who *struck his neighbor unintentionally*. In Kings' other uses the
 idiom names the house; here it names the men who would have avenged it. See [[Elah, Zimri, and Omri]]. Source: stored
 WEB Numbers 35:19; Deuteronomy 19:6, 12; Joshua 20:5; 1 Kings 16:11–12. Hebrew WLC, 2026-12-11.
+
+### 1 Kings 21:21 now ingested
+
+The third oracle against a northern house, and the first spoken by Elijah. It keeps all of Ahijah's terms but the dung:
+*I will bring evil on you, and will utterly sweep you away* (*ûḇiʿartî ʾaḥărêḵā*, the verb of 14:10), *and will cut
+off from Ahab everyone who urinates against a wall, and him who is shut up and him who is left at large in Israel*.
+The next verse makes the chain explicit: *like the house of Jeroboam … and like the house of Baasha* (21:22). Unlike
+the first two, this one is partly deferred: *I will not bring the evil in his days; but … in his son's day* (21:29).
+See [[Naboth's Vineyard]] and [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB
+1 Kings 14:10; 21:21–22, 29. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

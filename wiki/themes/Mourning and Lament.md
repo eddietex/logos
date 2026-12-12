@@ -575,6 +575,15 @@ will turn the pair round: *they will not be lamented, neither will they be burie
 16:4, WEB checked). His parents' grief is not recorded. See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1
 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Sackcloth on his flesh — 1 Kings 21:27
+
+*He tore his clothes, and put sackcloth on his flesh, and fasted, and lay in sackcloth, and went softly* (21:27). In the
+WLC *śaq ʿal-bəśārô*, *sackcloth on his flesh*, is only here and at 2 Kings 6:30, of the king of Israel, by the order of the
+narrative Ahab's son, during the siege of Samaria
+(WEB checked). The same chapter has two fasts: the one Jezebel proclaims to frame Naboth (21:9, 12), and the one Ahab
+keeps when he hears the sentence (21:27). See [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 21:9–12, 27. WEB 2
+Kings 6:30 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -713,6 +722,7 @@ Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:10; Rizpah's sackcloth on the rock.
 - [[The Man of God from Judah]] — 1 Kings 13:29–30; *Alas, my brother!*, over the man he deceived.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:13, 18; *All Israel buried him and mourned for him*.
+- [[Naboth's Vineyard]] — 1 Kings 21:27; torn clothes, sackcloth, fasting, *went softly*.
 
 ## Related themes
 

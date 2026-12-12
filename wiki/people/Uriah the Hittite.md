@@ -99,6 +99,7 @@ verified). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:5. Heb
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:15; *the child that Uriah's wife bore to David*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:5; *except only in the matter of Uriah the Hittite*.
 - [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]
+- [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
 
 ## Related people
 - [[Bathsheba]] — his wife (11:3, 26)
@@ -107,6 +108,7 @@ verified). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:5. Heb
 - [[Eliam (father of Bathsheba)]] — his father-in-law (11:3)
 - [[Ahimelech the Hittite]] — the earlier Hittite in David's service (1 Samuel 26:6)
 - [[The Hittites]] — his people
+- [[Naboth the Jezreelite]] — the other subject killed by a king's letters, compared on the connection page (1 Kings 21)
 
 ## Themes associated
 - [[Integrity]]

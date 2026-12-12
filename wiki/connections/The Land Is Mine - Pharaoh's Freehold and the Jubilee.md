@@ -32,7 +32,7 @@ tags: [connection]
   [[Nahor's Line and the Burial of Sarah]]
 - Compare **Numbers 27:1–11; 36:1–12** — the daughters of Zelophehad, and keeping an inheritance
   inside its tribe
-- Compare **1 Kings 21:1–4** — *"Yahweh forbid it me, that I should give the inheritance of my
+- Compare [[Naboth's Vineyard]] — **1 Kings 21:1–4** — *"Yahweh forbid it me, that I should give the inheritance of my
   fathers to you"*
 - Compare **Isaiah 5:8**; **Micah 2:1–2** — the prophets on field added to field
 
@@ -163,3 +163,14 @@ finally alienable because it is not finally the seller's — **and Genesis has n
 yet.** **It is stated, for the first time, at Leviticus 25:23**, and the wiki notes that the law
 arrives after the narrative rather than before it, which is the usual order in the Pentateuch and not
 an accident. See [[Land and Sojourning]], [[Wealth and Possessions]] and [[Kingship and Empire]].
+
+### 1 Kings 21 now ingested
+
+[[Naboth's Vineyard]] quotes the stored WEB as *May Yahweh forbid me, that I should give the inheritance of my fathers to
+you!* (21:3); the quotation in the list above is an older wording and is kept as written there. Ahab's offer is a
+fair market price, *a better vineyard* or *its worth in money* (21:2), and the refusal does not dispute the price. It
+names the land as *naḥălat ʾăḇōṯay*, which Leviticus 25:23 puts outside the market. When Jezebel tells Ahab to *take
+possession* (*yāraš*, 21:15), she uses the verb of the conquest, and Yahweh asks *Have you killed and also taken
+possession?* (21:19). Elijah's charge is that the king has *sold* himself (21:20; see
+[[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]]). Source: stored WEB Leviticus
+25:23; 1 Kings 21:1–20.

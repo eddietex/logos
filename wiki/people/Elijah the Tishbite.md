@@ -175,9 +175,20 @@ am left* now has someone at his side. See [[The Call of Elisha]] and
 [[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB 1 Kings 19:11–21. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Have you found me, my enemy?* — 1 Kings 21:17–29
+
+Yahweh's word sends him a second time to Ahab, not at Samaria but in the vineyard of Naboth: *Arise, go down to meet
+Ahab … Behold, he is in the vineyard of Naboth* (21:18). He carries a question and a sentence, *Have you killed and
+also taken possession?* and *dogs will lick your blood, even yours* (21:19). Ahab's greeting is *Have you found me, my
+enemy?*, and Elijah takes up the verb: *I have found you, because you have sold yourself to do that which is evil in
+Yahweh's sight* (21:20). He speaks the sentence on the house in the words of Ahijah and Jehu son of Hanani, and against
+Jezebel, whose oath had driven him to Horeb (21:21–24). Then Yahweh's word comes to him again, about Ahab: *See how
+Ahab humbles himself before me?* (21:29). The second word is addressed to Elijah, and he is not told to carry it to
+Ahab. See [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 19:2; 21:17–29.
+
 ### Ahead — not yet ingested
 
-The rest of 1 Kings 21 and 2 Kings 1–2 are his: Naboth's vineyard (21:17–29); Ahaziah's messengers (2 Kings 1); and
+2 Kings 1–2 are his: Ahaziah's messengers (2 Kings 1); and
 the whirlwind across the Jordan (2 Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the
 prophet before the great and terrible day of Yahweh comes* (Malachi 4:5, WEB checked); the Gospels take it up, and he
 stands with Moses at the Transfiguration (see [[Shining on the Mountain - Moses and the Transfiguration]]). Listed
@@ -209,7 +220,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   Kings 19:1–18, [[Elijah at Horeb]]
 - Finds Elisha plowing and throws his mantle on him; *Go back again; for what have I done to you?*; Elisha follows and
   serves him — 1 Kings 19:19–21, [[The Call of Elisha]]
-
+- Sent to meet Ahab in Naboth's vineyard; *I have found you*; pronounces the sentence on Ahab, his house, and Jezebel; told
+  that Ahab has humbled himself — 1 Kings 21:17–29, [[Naboth's Vineyard]]
 
 ## Appears in
 
@@ -255,7 +267,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   done to you?*
 - [[He Served Him - Joshua for Moses and Elisha for Elijah]]
 - [[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]]
-
+- [[Naboth's Vineyard]] — 1 Kings 21:17–29; *Have you killed and also taken possession?*; *I have found you*.
+- [[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]]
+- [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
+- [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
 
 ## Related people
 
@@ -274,6 +289,7 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Elisha]] — *to be prophet in your place* (19:16); found at the plow, given the mantle, follows and serves him
   (19:19–21)
 - [[The Angel of Yahweh]] — who touches and feeds him under the broom bush (19:5–7)
+- [[Naboth the Jezreelite]] — whose blood he is sent to charge to Ahab (21:19)
 
 ## Themes associated
 
@@ -293,4 +309,4 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[The Wilderness]]
 - [[The Glory of God]]
 - [[Call and Election]]
-
+- [[Judgment]]

@@ -178,6 +178,13 @@ Bethelite*, from the city of Jeroboam's calf (12:29; 16:34). See [[Ahab King ove
 [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]. Source: stored WEB 1 Kings 12:29; 14:20;
 15:26–16:34. Hebrew WLC, 2026-12-11.
 
+### *Like the house of Jeroboam* — 1 Kings 21:22
+
+Elijah's sentence on Ahab makes Jeroboam's house the measure a second time: *I will make your house like the house of
+Jeroboam the son of Nebat, and like the house of Baasha the son of Ahijah … and have made Israel to sin* (21:22). The
+charge that began with Jeroboam is applied to a king whose sin is Baal. See [[Naboth's Vineyard]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 21:22.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -238,6 +245,7 @@ Bethelite*, from the city of Jeroboam's calf (12:29; 16:34). See [[Ahab King ove
 - [[Ahab King over Israel]] — 1 Kings 16:31; *as if it had been a light thing for him to walk in the sins of Jeroboam
   the son of Nebat*.
 - [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]
+- [[Naboth's Vineyard]] — 1 Kings 21:22; *I will make your house like the house of Jeroboam the son of Nebat*.
 
 ## Related people
 

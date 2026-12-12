@@ -142,6 +142,30 @@ the verdict. See [[A Prophet Condemns Ahab]], [[The Wounded Prophet (at the ways
 [[You Are the Man - Parables That Make the Hearer Judge]], and [[Sullen and Angry - 1 Kings 20.43 and 21.4]]. Source:
 stored WEB 1 Samuel 15:19; 1 Kings 20:32–43; 21:4; 22:30.
 
+### *Have you killed and also taken possession?* — 1 Kings 21:1–29
+
+Ahab asks Naboth the Jezreelite for the vineyard beside his palace in Jezreel, *for a garden of herbs*, and offers a
+better one or its price (21:2). Refused with an oath, *the inheritance of my fathers* (21:3), he goes home *sullen and
+angry*, the words of 20:43, lies on his bed with his face turned away, and will not eat (21:4). Telling Jezebel, he
+leaves out Naboth's oath and the inheritance (21:6). She answers *Do you now govern the kingdom of Israel?* and writes
+the letters in his name and under his seal; the text does not say he read them (21:7–8). When Naboth is dead he goes
+down *to take possession* (21:16). Elijah meets him there with Yahweh's question, *Have you killed and also taken
+possession?*, and the sentence, *dogs will lick your blood, even yours* (21:19). Ahab's greeting, *Have you found me,
+my enemy?* (21:20), answers the prophet as he did at 18:17. The house is sentenced like Jeroboam's and Baasha's
+(21:21–22), and the narrator adds that *there was no one like Ahab, who sold himself to do that which was evil … whom
+Jezebel his wife stirred up* (21:25). Then, unlike Jeroboam and Baasha before him, he responds: he tears his
+clothes, puts on sackcloth, fasts, and *went softly* (21:27). Yahweh points it out to Elijah, *See how Ahab humbles
+himself before me?*, and defers the evil to *his son's day* (21:29). He says nothing, and he is not said to give the
+vineyard back.
+
+**Flagged** on the passage page: 21:19 says the dogs will lick his blood where they licked Naboth's, 21:29 defers the
+evil to his son, and 22:38 reports the dogs licking his blood at the pool of Samaria *according to Yahweh's word*
+(stored WEB; not yet ingested). See [[Naboth's Vineyard]],
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]],
+[[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]], and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1 Kings 18:17; 20:43;
+21:1–29; 22:38.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -159,6 +183,9 @@ stored WEB 1 Samuel 15:19; 1 Kings 20:32–43; 21:4; 22:30.
   as *my brother* and makes a covenant with him — 1 Kings 20:1–34, [[Ahab's Wars with Ben Hadad]]
 - Judges a disguised prophet's case and is sentenced by his own verdict, *your life will take the place of his life*;
   goes home sullen and angry — 1 Kings 20:35–43, [[A Prophet Condemns Ahab]]
+- Asks for Naboth's vineyard and is refused; sulks; Jezebel has Naboth stoned by letters in his name; takes possession;
+  sentenced by Elijah; humbles himself, and the evil is deferred to his son's day — 1 Kings 21:1–29,
+  [[Naboth's Vineyard]]
 
 ## Appears in
 
@@ -191,6 +218,13 @@ stored WEB 1 Samuel 15:19; 1 Kings 20:32–43; 21:4; 22:30.
 - [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
 - [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]
 - [[Sullen and Angry - 1 Kings 20.43 and 21.4]]
+- [[Naboth's Vineyard]] — 1 Kings 21:1–29; *Give me your vineyard*; *Have you found me, my enemy?*; *See how Ahab humbles
+  himself before me?*
+- [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
+- [[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]]
+- [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
+- [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
+- [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
 
 ## Related people
 
@@ -211,6 +245,10 @@ stored WEB 1 Samuel 15:19; 1 Kings 20:32–43; 21:4; 22:30.
 - [[Man of God (at Aphek)]] — *Yahweh is a god of the hills* answered (20:28)
 - [[The Wounded Prophet (at the wayside)]] — who condemns him with a parable (20:35–42)
 - [[Saul]] — the other king condemned for sparing an enemy king, in the same words (1 Samuel 15:19)
+- [[Naboth the Jezreelite]] — whose vineyard he wanted, and in whose death he took possession (21:1–19)
+- [[Baasha]] — whose house, with Jeroboam's, is the measure of his (21:22)
+- [[David]] — the other king confronted by a prophet over a subject's death, whose sentence also fell on his son
+  (2 Samuel 12:13–14)
 
 ## Themes associated
 
@@ -224,3 +262,8 @@ stored WEB 1 Samuel 15:19; 1 Kings 20:32–43; 21:4; 22:30.
 - [[Brotherhood]]
 - [[Judgment]]
 - [[Parables]]
+- [[Land and Sojourning]]
+- [[Deception]]
+- [[Retribution]]
+- [[Divine Grief and Relenting]]
+- [[Mourning and Lament]]

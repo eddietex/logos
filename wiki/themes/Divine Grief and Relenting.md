@@ -209,6 +209,15 @@ YHWH ʾel-hārāʿâ*, 24:16), the phrase of Exodus 32:14 and Jeremiah 26:13, 19
 has pleaded yet — David's intercession comes in the next verse (24:17). The relenting is narrated as Yahweh's own. See
 [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *See how Ahab humbles himself before me?* — 1 Kings 21:29
+
+After the sentence, Ahab tears his clothes, puts on sackcloth, fasts, and *went softly* (21:27), and Yahweh says to
+Elijah, *See how Ahab humbles himself before me? Because he humbles himself before me, I will not bring the evil in his
+days; but I will bring the evil on his house in his son's day* (21:29). The sentence is postponed, not withdrawn. It is
+the same deferral Solomon was given *for David your father's sake* (11:12), now granted for the king's own humbling. See
+[[Naboth's Vineyard]] and [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1
+Kings 11:12; 21:27–29.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; relenting asked for in Joel's and Nineveh's words, and not granted.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11, 29, 35; *it grieves me*, *will not … repent*, and *Yahweh grieved*, in one chapter.
@@ -250,6 +259,7 @@ has pleaded yet — David's intercession comes in the next verse (24:17). The re
   God to relent
 - [[The People Refuse the Land]] — Numbers 14:11–20; a stated purpose changed, without *nāḥam*
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16; *Yahweh relented of the disaster*, before David's plea.
+- [[Naboth's Vineyard]] — 1 Kings 21:27–29; *Because he humbles himself before me, I will not bring the evil in his days*.
 
 ## Related themes
 

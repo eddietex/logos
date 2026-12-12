@@ -20,7 +20,7 @@ tags: [connection]
   righteousness, and will not let it go."* — [[I Will Not Put Away My Integrity]]
 - **Genesis 3:1–6, 17** — the serpent's question, the woman's giving, and *"because you have
   listened to your wife's voice"* — [[The Fall]]
-- **1 Kings 21:10, 13** — the two false witnesses against Naboth: *"You blasphemed God and the
+- [[Naboth's Vineyard]] — **1 Kings 21:10, 13** — the two false witnesses against Naboth: *"You blasphemed God and the
   king"*, the same euphemism
 - **Job 2:3** — *"He still maintains his integrity"*
 
@@ -109,3 +109,11 @@ voice"*. **Job listens and declines. Adam does not listen; he obeys and then bla
   away my integrity (tummātî) … I hold fast (heḥĕzaqtî) to my righteousness."* The noun, the verb, and
   the death are all there. Job keeps the integrity and accepts the dying, and declines only the
   renouncing. See [[I Will Not Put Away My Integrity]].
+
+### 1 Kings 21 now ingested
+
+The stored WEB of [[Naboth's Vineyard]] reads *You cursed God and the king!* (21:10) and *Naboth cursed God and the
+king!* (21:13); the Hebrew is *bērakta ʾĕlōhîm wāmeleḵ*, *you blessed God and king*, the same piel and the same object
+as Job 1:5 and 2:9. The charge also adds *the king*, matching Exodus 22:28, *You shall not blaspheme God, nor curse a
+ruler of your people*. Jezebel's letters invent the curse that Job's wife urged and Job would not speak. Source: stored
+WEB Exodus 22:28; Job 1:5; 2:9; 1 Kings 21:10, 13. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

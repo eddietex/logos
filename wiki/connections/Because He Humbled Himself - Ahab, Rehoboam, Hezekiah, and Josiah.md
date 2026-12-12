@@ -1,0 +1,67 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah
+
+## Passages involved
+
+- [[Naboth's Vineyard]] — **1 Kings 21:27–29** — Ahab tears his clothes, puts on sackcloth, fasts: *See how Ahab humbles
+  himself before me? Because he humbles himself before me, I will not bring the evil in his days; but I will bring the
+  evil on his house in his son's day* (stored WEB)
+- **2 Kings 22:19–20** *(not yet ingested; WEB checked)* — to Josiah: *because your heart was tender, and you humbled
+  yourself before Yahweh … and have torn your clothes, and wept before me; I also have heard you … Your eyes will not
+  see all the evil which I will bring on this place*; with **2 Chronicles 34:27–28**
+- **2 Chronicles 12:6–7, 12** *(not yet ingested; WEB checked)* — Rehoboam and the princes before Shishak: *They have
+  humbled themselves. I will not destroy them … When he humbled himself, Yahweh's wrath turned from him, so as not to
+  destroy him altogether*
+- **2 Chronicles 32:26** *(not yet ingested; WEB checked)* — *Hezekiah humbled himself for the pride of his heart … so
+  that Yahweh's wrath didn't come on them in the days of Hezekiah*; compare **2 Kings 20:19**, *Isn't it so, if peace
+  and truth will be in my days?*
+- Contrast [[Solomon's Wives Turn His Heart]] — **1 Kings 11:12** — *Nevertheless, I will not do it in your days, for David
+  your father's sake; but I will tear it out of your son's hand* (stored WEB)
+- Compare [[The Death of Bathsheba's Child]] — **2 Samuel 12:13–14** — *You will not die. However … the child … will
+  surely die*
+
+## Analysis
+
+**The word.** The niphal of *kānaʿ*, *be humbled*, *humble oneself*, with a person as subject, is in Kings only at 1
+Kings 21:29 (twice) and 2 Kings 22:19. Chronicles uses it often: of Rehoboam (2 Chronicles 12:6, 7, 12), Hezekiah
+(32:26), Manasseh (33:12, 19), Josiah (34:27), and in Yahweh's promise to Solomon, *if my people … humble themselves*
+(7:14). In the WLC the niphal stands in twenty-one verses; elsewhere it is mostly used of enemies *subdued* (Judges
+3:30; 8:28; 11:33; 1 Samuel 7:13).
+
+**The pattern.** In each case a sentence of evil has been spoken; the king responds with signs of humility (torn
+clothes, sackcloth, fasting, weeping); and Yahweh answers by holding back the evil *in his days*. The evil itself is
+not withdrawn:
+
+- Ahab: *not … in his days; but … in his son's day* (1 Kings 21:29).
+- Rehoboam: *not destroy them altogether* (2 Chronicles 12:7, 12), but Shishak still takes the treasures.
+- Hezekiah: *didn't come on them in the days of Hezekiah* (2 Chronicles 32:26); in Kings he answers Isaiah's word of
+  exile with *peace and truth … in my days* (2 Kings 20:19).
+- Josiah: *your eyes will not see all the evil* (2 Kings 22:20).
+
+**Solomon: the same deferral, another reason.** The first deferral in Kings is Solomon's, and it uses the same
+terms, *not … in your days … your son* (*bəyāmêḵā lōʾ … miyyaḏ binḵā*, 11:12; *lōʾ … bəyāmāyw bîmê-ḇənô*, 21:29; WLC). Solomon
+is spared *for David your father's sake*, not because he humbled himself; the text records no response from him. Ahab
+has no David to plead for him, and the only reason given is his own humbling.
+
+**Ahab and Josiah.** The two Kings texts are the closest. Both scenes open with the same clause: *wayhî kišmōaʿ …
+wayyiqraʿ … bəḡāḏāw*, *when Ahab heard those words, he tore his clothes* (1 Kings 21:27), *when the king had heard the
+words of the book of the law, he tore his clothes* (2 Kings 22:11; WLC). Both are told the evil will wait for their
+death.
+Kings judges them as the worst and the best of its kings: *there was no one like Ahab* (1 Kings 21:25), and *there was
+no king like him* of Josiah (2 Kings 23:25). The same response to the word brings the same deferral to both.
+
+## Significance
+
+The thread shows Yahweh responding to humility even in the worst king in Kings, and shows that deferral is not
+cancellation: the judgment on Ahab's house and on Jerusalem still comes. See [[Divine Grief and Relenting]],
+[[Ahab (son of Omri)]], [[Rehoboam]], [[Hezekiah]], [[Josiah (son of Amon)]], and
+[[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]].
+
+Sources: stored WEB 2 Samuel 12:13–14; 1 Kings 21:25–29. WEB 2 Kings 20:19; 22:11, 19–20; 23:25; 2 Chronicles 12:6–7,
+12; 32:26; 34:27–28 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-12: *kānaʿ* (3665) niphal in 21 verses, with a person humbling himself before Yahweh in Kings only
+1 Kings 21:29; 2 Kings 22:19.

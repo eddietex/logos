@@ -36731,3 +36731,86 @@ Exodus 11:7; Leviticus 22:22; Joshua 10:21; 2 Samuel 5:24; 1 Kings 20:40; Isaiah
 ʾeṯ* only 1 Kings 20:42; *sar* (5620) only 1 Kings 20:43; 21:4, 5; *zāʿēp̄* (2198) only 1 Kings 20:43; 21:4. WEB from
 the stored books; 2 Kings 2:3; 6:26; 8:3; 9:1; 10:24–25; Isaiah 10:23; 28:22; 34:5; Daniel 9:26–27 checked at
 bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-12] ingest | 1 Kings 21.1-29 — Naboth's Vineyard
+
+Unattended run (`/ingest auto`). Created [[Naboth's Vineyard]]: *gan-yārāq*, *a garden of herbs*, only here and
+Deuteronomy 11:10 (Egypt); *ḥālîlâ lî mēYHWH* with David's refusals (1 Samuel 24:6; 26:11); *naḥălat ʾăḇōṯay* with
+Leviticus 25:23 and Numbers 36:7; Ahab's retelling to Jezebel without the oath or the inheritance; *ʾattâ ʿattâ
+taʿăśeh məlûḵâ* read as question or exclamation; *ḥāṯam* with *šēm* only here and Esther 3:12; 8:8, 10; the trial's
+forms point by point (*qirʾû ṣôm*; two witnesses; *bənê-bəliyyaʿal*, the only use in Kings; *bērakta*, *blessed*
+for *cursed*, with Job and Exodus 22:28; *sāqal* with *yāṣāʾ*, otherwise only Deuteronomy); *rāṣaḥ*, the commandment's
+verb, in Kings only here and 2 Kings 6:32; *lāqaq* only Judges 7 and 1 Kings 21:19; 22:38; *māṣāʾ* with *ʾōyēḇ* and
+Saul at En Gedi; the hithpael *hiṯmakkēr* only four times; *raq lōʾ-hāyâ ḵəʾaḥʾāḇ* beside the incomparability
+formulas for Solomon, Hezekiah, and Josiah; *hēsattâ* with Deuteronomy 13:6's enticer; *gillûlîm*; *śaq ʿal-bəśārô*
+only here and 2 Kings 6:30; *ʾaṭ*; the niphal of *kānaʿ*, in Kings only 21:29 and 2 Kings 22:19. New person
+[[Naboth the Jezreelite]]. New connections
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]] (`comparison`),
+[[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]] (`verbal-parallel`), and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]] (`thread`, with Solomon's deferral at 11:12 as
+the contrast). No new place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, key people, key places); people
+[[Ahab (son of Omri)]], [[Jezebel (daughter of Ethbaal)]], and [[Elijah the Tishbite]] (new section, timeline, appears
+in, related people, themes; Elijah's "Ahead" note trimmed), [[Jeroboam (son of Nebat)]], [[Baasha]], and
+[[The Amorites]] (new section, appears in), [[Uriah the Hittite]], [[David]], [[Nathan (prophet)]],
+[[Josiah (son of Amon)]], [[Rehoboam]], and [[Hezekiah]] (appears in; Uriah also related people); places [[Jezreel]]
+and [[Samaria]] (new section, appears in, events; Jezreel related places); themes [[Land and Sojourning]],
+[[Kingship and Empire]], [[Deception]], [[Judgment]], [[Retribution]], [[Divine Grief and Relenting]], and
+[[Mourning and Lament]] (new section and key passage each); connections
+[[Sullen and Angry - 1 Kings 20.43 and 21.4]], [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]],
+[[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]],
+[[The Land Is Mine - Pharaoh's Freehold and the Jubilee]], and
+[[Renounce God and Die - The Euphemism and the Accuser's Prediction]] (forward references to 1 Kings 21 replaced with
+the link, and a new section each), and [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]],
+[[Blasphemy Forbidden and Judged - Exodus 22 and Leviticus 24]],
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]],
+[[Watered with Your Foot - Egypt and the Land That Drinks the Rain]], and
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]] (passage added and a new section
+each). Indexes: [[books/index|Books]] (1 Kings 46 / 50); people (Ahab, Baasha, Elijah, The Amorites revised in A–E;
+Jeroboam and Jezebel revised in F–M; Naboth the Jezreelite new in N–Z); places (Jezreel, Samaria); seven theme rows;
+connections (Because He Humbled Himself new and Blasphemy revised in A–C; Have You Killed new and The Dogs Will Eat,
+Everyone Who Urinates, Evil Above All, and Fields and Vineyards revised in D–H; The Land Is Mine revised in I–N; Sold
+Himself new and Sullen and Angry, The Sins of Jeroboam, Renounce God and Die, and Sons of Belial revised in O–S; Two or
+Three Witnesses, Visiting the Iniquity, and Watered with Your Foot revised in T–Z); and [[index|Wiki Index]] counts
+(15 / 66 started, 14 complete; 622 passages, 580 people, 686 places, 88 themes, 1304 connections).
+
+Judgment calls: boundary 21:1–29 as planned; the crime (21:1–16) and the word (21:17–29) kept together because the
+second half answers the first point by point. Title as planned; no other book has it. The person paged as
+`Naboth the Jezreelite`, the chapter's own sixfold epithet, though the bare name collides with nothing. Not paged: the
+elders and nobles of the city, and the two *wicked fellows*, who are covered by the Sons of Belial connection. Themes
+chosen: Land and Sojourning, Kingship and Empire, Deception, Judgment, Retribution, Divine Grief and Relenting, Mourning
+and Lament; The Poor and the Vulnerable left off, since the text does not call Naboth poor. The David–Uriah parallel
+made a new `comparison` page rather than a section on the existing You Are the Man page, because the shared features
+are the crime and the deferred sentence, not the parable. The Widow's Borders connection already cites 21:3 and was left
+as it is.
+
+Flagged, recorded, and left open: 21:19 places the dogs where Naboth's blood was licked (Jezreel) and 21:29 defers
+the evil to Ahab's son, while 22:38 has the dogs lick Ahab's own blood at the pool of Samaria *according to Yahweh's
+word*, and 2 Kings 9:25–26 applies the oracle to Joram's body on Naboth's plot; Jehu's *the blood of his sons* (2 Kings
+9:26) names a killing 1 Kings 21 does not narrate; *kerem*, *vineyard*, here and *ḥelqat śəḏēh*, *plot of the field*,
+in 2 Kings 9; *bəḥēl*, *rampart* (21:23), against *bəḥēleq*, *plot* (2 Kings 9:10, 36). Reported, not adopted: the
+Greek order placing chapter 21 before 20 (recalled, not checked); the fast as a response to drought or calamity;
+Naboth's sons killed so the land would pass to the crown; confiscation of a traitor's property; *went softly* as
+barefoot mourning; Naboth tried in Samaria.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 1588 with 3419 only Deuteronomy 11:10; 1 Kings 21:2; 2486
+with 3068 in nine verses (1 Samuel 2:30; 12:23; 14:45; 24:7; 26:11; 2 Samuel 23:17; 1 Kings 21:3; Joshua 22:29; 24:16);
+5437 with 6440 and 4296 only 1 Kings 21:4; 2856 with 8034 only 1 Kings 21:8; Esther 3:12; 8:8, 10; 7121 with 6685 in ten
+verses (1 Kings 21:9, 12; Jeremiah 36:6, 9; Ezra 8:21; 2 Chronicles 20:3; Joel 1:14; 2:15; Isaiah 58:5; Jonah 3:5);
+1100 in 26 verses, in Kings only 21:10, 13; 5619 with 3318 only Deuteronomy 13:11 (WLC); 17:5; 22:21, 24; 1 Kings
+21:10, 13; 7275 with 3318 only Leviticus 24:14, 23; Numbers 15:36; 5619 pual only 21:14, 15; 7523 in Kings only 1 Kings
+21:19; 2 Kings 6:32; 3952 only Judges 7:5–7; 1 Kings 21:19; 22:38; 4672 with 341 at 1 Samuel 24:20 (WLC); 1 Kings
+21:20 among seven; 4376 hithpael only Deuteronomy 28:68; 1 Kings 21:20, 25; 2 Kings 17:17; 5496 at Deuteronomy 13:7
+(WLC); 2 Samuel 24:1; 1 Chronicles 21:1; Job 2:3; 1 Kings 21:25 among eighteen; 1544 in 45 verses, 36 in Ezekiel, in
+Kings 1 Kings 15:12; 21:26; 2 Kings 17:12; 21:11, 21; 23:24; 567 with 6213 and 3605 in Kings only 1 Kings 21:26; 2 Kings
+21:11; 8242 with 1320 only 1 Kings 21:27; 2 Kings 6:30; 328 only Genesis 33:14; 2 Samuel 18:5; 1 Kings 21:27; Isaiah
+8:6; 19:3; Job 15:11; 3665 niphal in 21 verses, of a person before Yahweh in Kings only 1 Kings 21:29; 2 Kings 22:19;
+1197 piel at 1 Kings 14:10; 21:21; 2426 with 3157 only 1 Kings 21:23; 2506 with 3157 only 2 Kings 9:10, 36, 37; 5022 in
+eighteen verses, 1 Kings 21 and 2 Kings 9:21, 25, 26. WEB from the stored books; 2 Kings 6:30, 32; 9:10, 21–26, 36–37;
+10:10–11, 17; 17:17; 18:5; 20:2, 19; 21:11; 22:11, 19–20; 23:25; 2 Chronicles 12:6–7, 12; 32:26; 34:27–28; Esther 3:12;
+Isaiah 8:6, 21 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51
+not-yet-started book pages).

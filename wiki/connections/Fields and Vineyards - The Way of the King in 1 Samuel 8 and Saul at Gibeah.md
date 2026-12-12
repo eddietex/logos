@@ -13,6 +13,8 @@ tags: [connection]
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:7: *Hear now, you Benjamites! Will the son of Jesse give everyone of
   you fields and vineyards? Will he make you all captains of thousands and captains of hundreds*; and 22:17, *The king
   said to the guard who stood about him* *(stored WEB)*
+- [[Naboth's Vineyard]] — 1 Kings 21:1–16: the king asks for a subject's vineyard, is refused, and takes possession after
+  the owner's death.
 
 ## Analysis
 
@@ -69,3 +71,13 @@ his chariots, and twelve thousand horsemen* (4:26). Kings does not cite 1 Samuel
 *they let nothing be lacking* (4:27). The people's word comes at 12:4, *Your father made our yoke difficult* (stored
 WEB; not yet ingested). The wiki records the correspondence and does not say the narrator draws it. Source: stored WEB
 1 Samuel 8:11–17; 1 Kings 4:7, 26–27; 12:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *Give me your vineyard* — 1 Kings 21:1–16
+
+Samuel warned that the king *will take your fields, your vineyards, and your olive groves, even their best, and give
+them to his servants* (1 Samuel 8:14). Ahab first asks rather than takes, and offers a better vineyard or its price
+(21:2). When Naboth refuses, Jezebel's *Do you now govern the kingdom of Israel?* (21:7) treats taking as a king's
+right, and the vineyard is taken after Naboth is killed (21:15–16). Samuel's verb is *lāqaḥ*, *take*; Kings' is
+*yāraš*, *possess*. See [[Naboth's Vineyard]] and
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]. Source: stored WEB 1 Samuel 8:14; 1
+Kings 21:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

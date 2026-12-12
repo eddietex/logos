@@ -14,7 +14,7 @@ tags: [connection]
   city; and the birds of the sky will eat he who dies in the field: for Yahweh has spoken it*
 - [[Nadab and Baasha of Israel]] — **1 Kings 16:4** — Jehu son of Hanani against Baasha: *The dogs will eat Baasha's
   descendants who die in the city; and he who dies of his in the field, the birds of the sky will eat*
-- **1 Kings 21:23–24** *(not yet ingested; stored WEB)* — against Jezebel and Ahab: *The dogs will eat he who dies of
+- [[Naboth's Vineyard]] — **1 Kings 21:19, 23–24** — against Jezebel and Ahab: *The dogs will eat he who dies of
   Ahab in the city; and the birds of the sky will eat he who dies in the field*
 - **2 Kings 9:10, 36** *(not yet ingested; WEB checked)* — *The dogs will eat Jezebel on the plot of ground of
   Jezreel,
@@ -76,3 +76,18 @@ dies of his in the field, the birds of the sky will eat* (16:4). The fulfilment 
 burial (16:9–14). As with Jeroboam's house (15:29), the dogs of the oracle are not narrated; the first fulfilment that
 names them is Jezebel's (2 Kings 9:36, not yet ingested). See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings
 15:29; 16:4, 9–14.
+
+### 1 Kings 21 now ingested — the dogs named twice
+
+[[Naboth's Vineyard]] adds two things to the formula. First, before the house is sentenced, Ahab himself is: *In the
+place where dogs licked the blood of Naboth, dogs will lick your blood, even yours* (21:19). *Lāqaq*, *lap*, is in the
+WLC only here, at 22:38, and in Gideon's test at the water (Judges 7:5–7). Second, Jezebel is given to the dogs by
+name, *by the rampart of Jezreel* (*bəḥēl*, 21:23), where 2 Kings 9:10, 36 read *on the plot of Jezreel* (*bəḥēleq*).
+The city-and-field formula follows unchanged, *he who dies of Ahab* (21:24).
+
+**Flagged.** 21:19 names the place of Naboth's death; 22:38 has the dogs lick Ahab's blood *by the pool of Samaria …
+according to Yahweh's word* (stored WEB; not yet ingested); and 21:29 defers the evil to *his son's day*, which Jehu
+applies to Joram's body on Naboth's plot (2 Kings 9:25–26, WEB checked). Recorded on the passage page, not harmonized.
+Source: stored WEB Judges 7:5–7; 1 Kings 21:19–29; 22:38. WEB 2 Kings 9:10, 25–26, 36 checked at bible-api.com,
+2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12: 3952 only Judges 7:5, 6, 7; 1 Kings 21:19; 22:38; *ḥēl*
+with Jezreel only 1 Kings 21:23; *ḥēleq* with Jezreel only 2 Kings 9:10, 36, 37.

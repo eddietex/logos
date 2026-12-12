@@ -16,6 +16,8 @@ tags: [connection]
   the kings of Israel who were before him* (stored WEB)
 - **2 Kings 21:11** *(not yet ingested; WEB checked)* — *Because Manasseh king of Judah has done these abominations,
   and has done wickedly above all that the Amorites did, who were before him*
+- [[Naboth's Vineyard]] — **1 Kings 21:25–26** — *there was no one like Ahab, who sold himself to do that which was evil in
+  Yahweh's sight … He did very abominably in following idols, according to all that the Amorites did*
 
 ## Analysis
 
@@ -66,3 +68,15 @@ were before him* (2 Kings 17:2, WEB checked). The two ends of the scale stand at
 16:33 Kings names what the comparison rests on, as it did not for Omri: Jezebel, Baal, the house of Baal, the Asherah.
 Source: stored WEB 1 Kings 16:29–34. WEB 2 Kings 17:2 checked at bible-api.com, 2026-12-11. Hebrew WLC, lemmas 3254 and
 3707 in one verse only at 1 Kings 16:33; *malḵê yiśrāʾēl ʾăšer hāyû ləp̄ānāyw* at 1 Kings 16:33 and 2 Kings 17:2.
+
+### 1 Kings 21:25–26 now ingested
+
+[[Naboth's Vineyard]] gives Ahab a second verdict, this time from the narrator in the middle of the story: *Surely
+there was none like Ahab* (*raq lōʾ-hāyâ ḵəʾaḥʾāḇ*, 21:25). Kings uses the same kind of formula for Solomon's wisdom
+(3:12–13), Hezekiah's trust (2 Kings 18:5), and Josiah's turning (2 Kings 23:25); only here is it used of evil. The
+comparison with *the Amorites* (21:26) is the one later made of Manasseh, *above all that the Amorites did* (2 Kings
+21:11, WEB checked); in the WLC *the Amorites* with *ʿāśâ* and *kōl* share verses only at 1 Kings 21:26 and 2 Kings 21:11
+among the Kings texts. The verdict then names Jezebel as the one who *stirred him up* (*hēsattâ*). See
+[[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]]. Source: stored WEB 1 Kings
+3:12–13; 21:25–26. WEB 2 Kings 18:5; 21:11; 23:25 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-12.

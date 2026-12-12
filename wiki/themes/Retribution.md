@@ -899,6 +899,13 @@ his place. See [[A Prophet Condemns Ahab]] and
 [[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]. Source: stored WEB
 Exodus 21:23; 1 Kings 20:39–42. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *In the place where dogs licked the blood of Naboth* — 1 Kings 21:19
+
+The sentence matches the crime by place and by blood: *In the place where dogs licked the blood of Naboth, dogs will
+lick your blood, even yours* (21:19). Jehu later applies it to Ahab's son, throwing Joram's body *in the plot of the field
+of Naboth the Jezreelite* and quoting *I will repay you in this plot of ground* (2 Kings 9:25–26, WEB checked). See
+[[Naboth's Vineyard]]. Source: stored WEB 1 Kings 21:19. WEB 2 Kings 9:25–26 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1266,6 +1273,7 @@ Exodus 21:23; 1 Kings 20:39–42. Hebrew WLC (OpenScriptures morphhb), 2026-12-1
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:18–20; Zimri dies in the fire *for his sins*; *his treason that he
   committed*.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:39, 42; *your life will take the place of his life*.
+- [[Naboth's Vineyard]] — 1 Kings 21:19; *dogs will lick your blood, even yours*.
 
 ## Related themes
 
