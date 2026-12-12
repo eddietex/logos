@@ -4454,6 +4454,21 @@ named as something that might carry the prophet off (18:12). And his *commandmen
 has forsaken for *the Baals* (18:18). Ahab does not name him. See [[Elijah and Obadiah]]. Source: stored WEB 1 Kings
 18:1–19.
 
+### *The God who answers by fire* — 1 Kings 18:20–40
+
+Elijah sets the test in his name: *I will call on Yahweh's name. The God who answers by fire, let him be God* (18:24).
+His altar on Carmel *had been thrown down* and is repaired with twelve stones for the sons of Jacob, *to whom Yahweh's
+word came, saying, "Israel shall be your name"* (18:30–31). He is prayed to as *Yahweh, the God of Abraham, of Isaac,
+and of Israel* — with *Israel* for *Jacob*, as in 1 Chronicles 29:18 and 2 Chronicles 30:6 — *let it be known today
+that you are God in Israel*, and *Hear me, Yahweh, hear me … that you have turned their heart back again* (18:36–37).
+*Then Yahweh's fire fell, and consumed the burnt offering, the wood, the stones, and the dust, and licked up the
+water* (18:38), and the people confess him in Moses' words, *Yahweh, he is God!* (18:39; Deuteronomy 4:35, 39).
+Against him Baal gives *no voice, no answer* (18:26, 29). See [[Elijah on Mount Carmel]],
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]], and
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]]. Source: stored WEB Deuteronomy 4:35, 39; 1
+Kings 18:20–40. WEB 1 Chronicles 29:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5362,6 +5377,8 @@ has forsaken for *the Baals* (18:18). Ahab does not name him. See [[Elijah and O
   *according to Yahweh's word*; *Yahweh listened to the voice of Elijah*.
 - [[Elijah and Obadiah]] — 1 Kings 18:1–19; *I will send rain on the earth*; *As Yahweh of Armies lives, before whom I
   stand*; *Yahweh's Spirit*; *Yahweh's commandments* forsaken.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:24, 30–39; *the God who answers by fire*; *the God of Abraham, of Isaac, and
+  of Israel*; *Yahweh's fire fell*; *Yahweh, he is God!*
 
 ## Related people
 

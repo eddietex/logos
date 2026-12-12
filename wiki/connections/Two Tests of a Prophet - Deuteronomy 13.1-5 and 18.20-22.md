@@ -19,6 +19,8 @@ tags: [connection]
   out into the world"* (WEB, verified from bible-api.com).
 - [[The Man of God from Judah]] — 1 Kings 13:3–5, 18–22; a sign that happens the same day, and a prophet who lies in
   an angel's name and then speaks Yahweh's true word.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:22–40; four hundred fifty prophets of Baal, unanswered, and killed at the
+  Kishon.
 
 ## Analysis
 
@@ -92,3 +94,14 @@ preached to you*, is often read with this story (reported). See [[The Man of God
 [[Old Prophet (of Bethel)]], and
 [[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]]. Sources: stored WEB
 Deuteronomy 13:1–5; 18:20–22; 1 Kings 13:1–32. WEB Galatians 1:8 checked at bible-api.com, 2026-12-11.
+
+### 1 Kings 18 — prophets in the name of another god
+
+The prophets of Baal are the case Deuteronomy 18:20 names in its second clause: *the prophet … who speaks in the name
+of other gods, that same prophet shall die*. They *called on the name of Baal* (18:26) and *prophesied* (18:29); the
+test of Deuteronomy 18:22 does not arise, because no word is given to come true or fail — *there was no voice, no
+answer*. Elijah's prayer instead asks for the test of Numbers 16:28, *that I have done all these things at your word*
+(18:36). After the fire he orders *Seize the prophets of Baal! Don't let one of them escape!*, and kills them at the
+Kishon (18:40). Deuteronomy 13:5 says such a prophet *shall be put to death*; Kings narrates the sentence without
+citing the law. See [[Elijah on Mount Carmel]] and [[Prophets of Baal (of Elijah's time)]]. Sources: stored WEB
+Numbers 16:28; Deuteronomy 13:5; 18:20–22; 1 Kings 18:22–40.

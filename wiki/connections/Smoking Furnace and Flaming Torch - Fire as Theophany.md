@@ -29,6 +29,7 @@ tags: [connection]
 - **Acts 2:3** — tongues *"like fire"* distributed and resting on each of them.
 - **Hebrews 12:18–29** — Sinai's fire set against Zion's, closing *"for our God is a consuming
   fire."*
+- [[Elijah on Mount Carmel]] — 1 Kings 18:24, 38; *The God who answers by fire*; *Yahweh's fire fell*.
 
 ## Analysis
 
@@ -163,6 +164,17 @@ sight* (6:21); here the departure and the flame are one event. The wife's reason
 acceptance explicit: Yahweh *received a burnt offering and a meal offering at our hand* (13:23).
 
 Source: stored WEB Judges 6:21; 13:19–23.
+
+### Fire on Carmel — 1 Kings 18:38, ingested
+
+[[Elijah on Mount Carmel]] makes fire the agreed test of godhood: *The God who answers by fire, let him be God*
+(18:24). It *fell*, *wattippōl*, and *consumed the burnt offering, the wood, the stones, and the dust, and licked up
+the water* (18:38). Fire as the subject of *nāp̄al* is in the WLC otherwise only in Job 1:16, *the fire of God has
+fallen from the sky*, where it destroys. On Carmel it consumes the altar itself, which the offerings at the tabernacle
+and the temple did not do. The next chapter is the one this page has already noted: at Horeb, *Yahweh was not in the
+fire* (19:12, stored WEB). The fire that answered on Carmel is followed by a revelation not in fire. See
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]. Source: stored WEB Job
+1:16; 1 Kings 18:24, 38; 19:11–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
 ## Significance
 

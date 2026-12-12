@@ -25,6 +25,8 @@ tags: [connection]
 - **Romans 11:2–4** — Paul quotes Elijah: *Lord, they have killed your prophets, they have broken down your altars;
   and I am left alone, and they seek my life*, and the answer, *I have reserved for myself seven thousand men, who
   have not bowed the knee to Baal* (WEB checked; not yet ingested)
+- [[Elijah on Mount Carmel]] — **1 Kings 18:22** — *I, even I only, am left as a prophet of Yahweh; but Baal's
+  prophets are four hundred fifty men* (stored WEB); **18:40** — the prophets of Baal killed at the Kishon
 
 ## Analysis
 

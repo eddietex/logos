@@ -416,6 +416,16 @@ YHWH*, 8:53), Moses' address after the calf (Deuteronomy 9:26). See [[Solomon's 
 [[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]], and
 [[Lord Yahweh - The Address of Abram, Moses, and David]]. Source: stored WEB Deuteronomy 9:26; 12:11; 1 Kings 8:23–53.
 
+### *Yahweh, the God of Abraham, of Isaac, and of Israel* — 1 Kings 18:24–39
+
+*You call on the name of your god, and I will call on Yahweh's name* (18:24); the altar is built *in Yahweh's name*
+(18:32). Elijah prays to *Yahweh, the God of Abraham, of Isaac, and of Israel* (18:36): the patriarchal name of Exodus
+3:15 with *Israel* for *Jacob*, a form in the WLC otherwise only in 1 Chronicles 29:18 and 2 Chronicles 30:6, and the
+name *Israel* has just been quoted from Bethel (18:31). The people's confession is *Yahweh hûʾ hāʾĕlōhîm*, *Yahweh, he
+is God!*, twice (18:39), Moses' words in Deuteronomy 4:35, 39. See [[Elijah on Mount Carmel]] and
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]]. Source: stored WEB Exodus 3:15; Deuteronomy
+4:35, 39; 1 Kings 18:24–39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -669,6 +679,8 @@ YHWH*, 8:53), Moses' address after the calf (Deuteronomy 9:26). See [[Solomon's 
 - [[The Ark Brought into the Temple]] — 1 Kings 8:16–20; *a house for the name of Yahweh, the God of Israel*, five times.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:29–53; *My name shall be there*; *confess your name*; *called by your
   name*; *Lord Yahweh*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:24, 32, 36, 39; *call on Yahweh's name*; *the God of Abraham, of Isaac, and
+  of Israel*; *Yahweh, he is God!*
 
 ## Related themes
 

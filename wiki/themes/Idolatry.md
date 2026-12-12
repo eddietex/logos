@@ -839,6 +839,18 @@ of the prophets of the Asherah, who eat at Jezebel's table* (18:19). See [[Elija
 [[Prophets of Baal (of Elijah's time)]]. Source: stored WEB Judges 2:11; 1 Samuel 7:4; 12:10; 1 Kings 16:31–33;
 18:18–19.
 
+### *If Yahweh is God, follow him; but if Baal* — 1 Kings 18:21–39
+
+Elijah makes the people choose: *How long will you waver between the two sides? If Yahweh is God, follow him; but if
+Baal, then follow him*, and they *didn't say a word* (18:21). The test is an answer by fire (18:24). Baal's prophets
+call from morning to the time of the offering, dance, and cut themselves, and the narrator answers three times with
+nothing: *no voice, no answer, and nobody paid attention* (18:26, 29). Elijah's mockery — *he is deep in thought, or
+he has gone somewhere … perhaps he sleeps* (18:27) — is the narrative form of the idol satire Isaiah 46:7 and Psalm
+115 will argue: *one may cry to it, yet it can not answer*. The people end with *Yahweh, he is God!* (18:39). See
+[[Elijah on Mount Carmel]] and
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]. Source: stored WEB 1 Kings
+18:21–39. WEB Isaiah 46:7; Psalm 115:4–8 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1013,6 +1025,8 @@ of the prophets of the Asherah, who eat at Jezebel's table* (18:19). See [[Elija
 - [[Ahab King over Israel]] — 1 Kings 16:31–33; Baal served and worshiped; an altar in the house of Baal; *Ahab made the
   Asherah*.
 - [[Elijah and Obadiah]] — 1 Kings 18:18–19; *you have followed the Baals*; the prophets of Baal and the Asherah.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:21–39; *If Yahweh is God, follow him; but if Baal, then follow him*; *no
+  voice, no answer*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

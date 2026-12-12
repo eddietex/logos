@@ -526,6 +526,18 @@ prophets beside *I, even I only, am left* (18:22; 19:10). See [[Elijah and Obadi
 [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]. Source: stored WEB 1 Kings
 18:1–19.
 
+### *I only am left as a prophet of Yahweh* — 1 Kings 18:22–40
+
+One prophet of Yahweh against four hundred fifty of Baal (18:22). Baal's prophets *prophesied*, *wayyiṯnabbəʾû*, the
+hitpael of the band at the hill of God and of Saul in his house (1 Samuel 10:5–6; 18:10), *until the time of the
+evening offering*, with no answer (18:29). Elijah is called *Elijah the prophet* by the narrator for the first time
+(18:36), and prays that it be known *that I am your servant, and that I have done all these things at your word* —
+vindication of the prophet with the God, as with Moses before Korah (Numbers 16:28). The prophets of Baal are killed
+at the Kishon (18:40), the sentence Deuteronomy sets on the prophet *who speaks in the name of other gods* (18:20).
+Flagged: *I only am left* beside Obadiah's hundred hidden prophets (18:4, 13). See [[Elijah on Mount Carmel]] and
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB Numbers 16:28; Deuteronomy 18:20; 1
+Samuel 10:5–6; 18:10; 1 Kings 18:4, 13, 22–40.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -810,6 +822,8 @@ prophets beside *I, even I only, am left* (18:22; 19:10). See [[Elijah and Obadi
   word in your mouth is truth*.
 - [[Elijah and Obadiah]] — 1 Kings 18:1–19; Yahweh's prophets cut off and hidden; the prophets of Baal and the Asherah
   at Jezebel's table.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:22–40; *I only am left*; Baal's prophets *prophesied*; *Elijah the prophet*;
+  the prophets of Baal killed.
 
 ## Related themes
 

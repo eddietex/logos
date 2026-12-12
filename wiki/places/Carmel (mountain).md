@@ -9,7 +9,8 @@ tags: [place]
 
 ### The last three lots — Joshua 19:24–48
 
-Asher’s border *reached to Carmel westward, and to Shihorlibnath* (26). As at 12:22, the verse says only *Carmel*; the mountain reading remains this page’s, not the verse’s.
+Asher’s border *reached to Carmel westward, and to Shihorlibnath* (26). As at 12:22, the verse says only *Carmel*; the
+mountain reading remains this page’s, not the verse’s.
 
 See [[The Lots of Asher, Naphtali, and Dan]]. Source: stored WEB Joshua 19:24–48; comparisons as cited.
 
@@ -24,18 +25,32 @@ Carmel (town). No claim about the precise feature compared to her head is requir
 Sources: stored WEB Song 7:5; 1 Kings 18:19 and Joshua 15:55 checked at bible-api.com
 (`translation=web`), 2026-10-28, with single-verse requests; neither book added to raw.
 
-**Joshua 12:1–24 — the list of kings.** *Jokneam in Carmel* (12:22) is linked here because the setting is northern and Asher's border reaches *to Carmel westward* (19:26); the verse says only *Carmel*, and does not say mountain. See [[The Kings Struck Down]].
+**Joshua 12:1–24 — the list of kings.** *Jokneam in Carmel* (12:22) is linked here because the setting is northern and
+Asher's border reaches *to Carmel westward* (19:26); the verse says only *Carmel*, and does not say mountain. See
+[[The Kings Struck Down]].
 
 ### *Gather to me all Israel to Mount Carmel* — 1 Kings 18:19
 
 The mountain is first named as the place of an event in Elijah's order to Ahab: *send, and gather to me all Israel to
 Mount Carmel, and four hundred fifty of the prophets of Baal, and four hundred of the prophets of the Asherah*
 (18:19). *Har hakkarmel*, with *har*, *mount*, removes the doubt this page recorded for Joshua 12:22 and 19:26.
-*Qāḇaṣ*, *gather*, with *Carmel* is in the WLC only at 18:19–20. The contest itself (18:20–40) and Elijah's prayer for
+*Qāḇaṣ*, *gather*, with *Carmel* is in the WLC only at 18:19–20. The contest is written in the next section; Elijah's
+prayer for
 rain *on the top of Carmel* (18:42) are ahead. Amos will make the mountain's top the first thing to wither when Yahweh
 roars from Zion (Amos 1:2, WEB checked); Jeremiah swears by it, *like Carmel by the sea* (Jeremiah 46:18, WEB
 checked). See [[Elijah and Obadiah]]. Source: stored WEB Joshua 12:22; 19:26; 1 Kings 18:19–20, 42. WEB Amos 1:2;
 Jeremiah 46:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### *Yahweh, he is God!* — 1 Kings 18:20–40
+
+*Ahab … gathered the prophets together to Mount Carmel* (18:20), and the mountain becomes the place of the contest.
+There was already *Yahweh's altar* on it, *thrown down*; Elijah *repaired* it, *wayrappēʾ*, *healed*, with twelve
+stones, and dug a trench around it (18:30–32). Two altars stand on the mountain, Baal's, about which the prophets
+*leaped* (18:26), and Yahweh's, on which the fire falls and *consumed the burnt offering, the wood, the stones, and
+the dust* (18:38). From it Elijah brings the prophets of Baal *down* to the brook Kishon (18:40), at the mountain's
+foot. Who built the first altar, and who threw it down, the text does not say; that it stands outside the chosen place
+of Deuteronomy 12 is not remarked. See [[Elijah on Mount Carmel]] and [[Kishon]]. Source: stored WEB Deuteronomy
+12:13–14; 1 Kings 18:20–40.
 
 ## Appears in
 
@@ -43,12 +58,17 @@ Jeremiah 46:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures 
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; geographical comparison.
 - [[The Kings Struck Down]] — Joshua 12:1–24; *Jokneam in Carmel*.
 - [[Elijah and Obadiah]] — 1 Kings 18:19; *gather to me all Israel to Mount Carmel*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; the contest, Yahweh's altar repaired, the fire.
 
 ## Related places
 
 - [[Lebanon]], [[Heshbon]], and [[Damascus]] — other geographical images in Song 7:4–5, not an itinerary.
+- [[Kishon]] — the brook below, where the prophets of Baal are killed (1 Kings 18:40)
 
 ## Events here
 
 No event at this site is narrated in the ingested Song passage.
-- Elijah tells Ahab to gather all Israel and the prophets of Baal and the Asherah there — 1 Kings 18:19, [[Elijah and Obadiah]]
+- Elijah tells Ahab to gather all Israel and the prophets of Baal and the Asherah there — 1 Kings 18:19,
+  [[Elijah and Obadiah]]
+- The contest with the prophets of Baal; Yahweh's altar repaired; Yahweh's fire falls — 1 Kings 18:20–39,
+  [[Elijah on Mount Carmel]]

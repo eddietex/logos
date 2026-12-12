@@ -1117,6 +1117,18 @@ Jeroboam fears the people going up *to offer sacrifices in Yahweh's house at Jer
 See [[Jeroboam's Golden Calves]] and [[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]].
 Source: stored WEB 1 Samuel 2:28; 1 Kings 9:25; 12:27, 32–33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Yahweh's fire fell, and consumed the burnt offering* — 1 Kings 18:23–38
+
+The contest is a burnt offering on each side, prepared by the law's verbs — the bull *cut in pieces* (*nittaḥ*,
+Leviticus 1:6, 12), the wood *put in order* (*ʿāraḵ*, Leviticus 1:7; Genesis 22:9) — with *no fire under* (18:23, 33).
+Baal's prophets offer their own blood (18:28); Elijah offers *at the time of the evening offering*, *laʿălôṯ
+hamminḥâ*, the hour of the daily offering (18:29, 36). The fire *fell, and consumed the burnt offering*, *wattōʾḵal
+ʾeṯ-hāʿōlâ*, as at the altar's first day (Leviticus 9:24) and at Solomon's dedication (2 Chronicles 7:1), and goes on
+to the wood, the stones, the dust, and the water (18:38). The altar is on Carmel, not in Jerusalem; the narrator does
+not remark it. See [[Elijah on Mount Carmel]] and
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]. Source: stored WEB Genesis
+22:9; Leviticus 1:6–12; 9:24; 1 Kings 18:23–38. WEB 2 Chronicles 7:1 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1418,6 +1430,8 @@ Source: stored WEB 1 Samuel 2:28; 1 Kings 9:25; 12:27, 32–33. Hebrew WLC (Open
   verbs of 3:3.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:27, 32–33; *sacrificing to the calves that he had made*; incense at
   Bethel.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:23–38; two bulls with no fire; *Yahweh's fire fell, and consumed the burnt
+  offering*.
 
 ## Related themes
 

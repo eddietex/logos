@@ -732,6 +732,7 @@ destination persists through the crisis over God’s accompaniment. See [[Show M
 - [[I Am Yahweh]] — Exodus 6:3, 8; **named second of the three to whom God *"appeared … as God
   Almighty"***; he had spoken the name himself in blessing Jacob (Genesis 28:3) —
   [[God Almighty - El Shaddai in Genesis and Exodus]]
+- [[Elijah on Mount Carmel]] — 1 Kings 18:36; *Yahweh, the God of Abraham, of Isaac, and of Israel*.
 
 ## Related people
 

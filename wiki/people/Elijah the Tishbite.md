@@ -90,9 +90,30 @@ am left* (18:22; 19:10, 14); not resolved. See [[Elijah and Obadiah]],
 19:10, 14. WEB 1 Chronicles 2:7; 2 Kings 2:16; 3:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-11.
 
+### *Yahweh, he is God!* — 1 Kings 18:20–40
+
+He comes near to all the people and asks *How long will you waver between the two sides? If Yahweh is God, follow him;
+but if Baal, then follow him*, and they say nothing (18:21). *I, even I only, am left as a prophet of Yahweh* (18:22),
+he says, after Obadiah has told him of a hundred hidden alive (18:13); see the flag below. He sets the terms — a bull
+on each altar and *no fire under*, *The God who answers by fire, let him be God* (18:23–24) — gives Baal's prophets
+the first turn because *you are many*, and at noon mocks them: *Cry aloud; for he is a god … perhaps he sleeps and
+must be awakened* (18:27), the two verbs Psalm 78:65 uses of Yahweh. Then *Come near to me!* He repairs *Yahweh's
+altar that had been thrown down* with twelve stones for *the sons of Jacob, to whom Yahweh's word came, saying,
+"Israel shall be your name"* (18:30–31), has the altar drenched, and at the time of the offering — the narrator calls
+him *Elijah the prophet* for the first time — prays to *the God of Abraham, of Isaac, and of Israel* *that you are God
+in Israel, and that I am your servant, and that I have done all these things at your word*, and *Hear me, Yahweh, hear
+me … that you have turned their heart back again* (18:36–37). *God in Israel* returns in the message he is sent to
+carry to Ahaziah (2 Kings 1:3, 6, 16, WEB checked). The fire falls; the people say *Yahweh, he is God!*; and he has
+Baal's
+prophets seized, brings them down to the Kishon, *and killed them there* (18:38–40). See [[Elijah on Mount Carmel]],
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]],
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]], and
+[[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]]. Source: stored WEB 1 Kings 18:20–40. WEB 2
+Kings 1:3, 6, 16 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ### Ahead — not yet ingested
 
-The rest of 1 Kings 18–19 and 21, and 2 Kings 1–2, are his: the contest on Carmel and the rain (18:20–46); the flight
+The rest of 1 Kings 18–19 and 21, and 2 Kings 1–2, are his: the rain (18:41–46); the flight
 to Horeb (19:1–18), where he asks to die (19:4; see [[Take My Life - Moses, Elijah, and Jonah]]); the call of Elisha
 (19:19–21); Naboth's vineyard (21:17–29); Ahaziah's messengers (2 Kings 1); and the whirlwind across the Jordan (2
 Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the prophet before the great and
@@ -116,6 +137,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - Meets Obadiah on the road; swears *As Yahweh of Armies lives, before whom I stand*; called *troubler of Israel* by
   Ahab, and answers that Ahab has troubled it; summons Israel and the prophets of Baal and the Asherah to Carmel — 1
   Kings 18:1–19, [[Elijah and Obadiah]]
+- Challenges the people on Carmel; Baal's prophets unanswered; repairs Yahweh's altar with twelve stones; prays, and
+  Yahweh's fire falls; the prophets of Baal killed at the Kishon — 1 Kings 18:20–40, [[Elijah on Mount Carmel]]
 
 ## Appears in
 
@@ -142,6 +165,11 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]]
 - [[Take My Life - Moses, Elijah, and Jonah]] — 1 Kings 19:4, ahead
 - [[Shining on the Mountain - Moses and the Transfiguration]] — the Transfiguration, ahead
+- [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; *How long will you waver?*; *The God who answers by fire*; *Hear me,
+  Yahweh, hear me*; *Yahweh, he is God!*
+- [[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]
+- [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
+- [[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]]
 
 ## Related people
 
@@ -168,3 +196,6 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Life and Death]]
 - [[The Spirit of God]]
 - [[Seeing and Being Seen]]
+- [[Idolatry]]
+- [[Sacrifice and Offering]]
+- [[Signs and Wonders]]

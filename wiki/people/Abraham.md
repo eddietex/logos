@@ -1053,6 +1053,7 @@ promise persists even when the terms of divine accompaniment are disputed. See
   Almighty"***, and to whom the land was sworn with the lifted hand. The name *ʾĒl Šadday* goes back
   to his covenant (Genesis 17:1), and the formula *"to be a God to you"* (17:7–8) is now said to the
   nation — [[I Will Take You as My People - The Covenant Formula]]
+- [[Elijah on Mount Carmel]] — 1 Kings 18:36; *Yahweh, the God of Abraham, of Isaac, and of Israel*.
 
 ## Related people
 

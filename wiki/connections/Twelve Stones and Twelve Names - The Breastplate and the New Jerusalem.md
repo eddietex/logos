@@ -20,6 +20,8 @@ tags: [connection]
   ingested)*.
 - [[The Priestly Garments Made]] — Exodus 39:1–31; Named shoulder and breastplate stones made; English gem list matches chapter 28.
 - [[His Name on Them, Their Names on Him - Numbers 6 and Exodus 28]] — Israel's names on Aaron, and Yahweh's name on Israel.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:31; *twelve stones, according to the number of the tribes of the sons of
+  Jacob*.
 
 ## Analysis
 
@@ -57,6 +59,16 @@ between names and stones without changing the later comparison’s limits: it do
 mineral identities or add a claim that Revelation directly quotes this passage.
 
 See [[The Priestly Garments Made]]. Source: cited Exodus verses checked in local raw WEB, 2026-10-25.
+
+### An altar of twelve stones — 1 Kings 18:31
+
+*Twelve* with *stones* (*ʾăḇānîm*) is in the WLC at the breastplate (Exodus 28:21; 39:14), at the Jordan (Joshua 4:3,
+8, 9, 20), and on Carmel, where Elijah *took twelve stones, according to the number of the tribes of the sons of
+Jacob* and *built an altar in Yahweh's name* (1 Kings 18:31–32). Moses' altar at Sinai had *twelve pillars for the
+twelve tribes of Israel* beside it (Exodus 24:4). On the breastplate the stones bear the names before Yahweh; at the
+Jordan they are a memorial; on Carmel they are the altar itself, built for twelve tribes in a kingdom of ten (11:31).
+See [[Elijah on Mount Carmel]] and [[The Twelve Stones from the Jordan]]. Source: stored WEB Exodus 24:4; 28:21;
+39:14; Joshua 4:3–20; 1 Kings 11:31; 18:31–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
 ## Significance
 

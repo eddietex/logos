@@ -10,7 +10,7 @@ tags: [connection]
 - [[Holy Living in Field and Community]] — Leviticus 19:28.
 - [[The Holiness of the Priests]] — Leviticus 21:5.
 - [[A Holy People and Its Food]] — Deuteronomy 14:1.
-- 1 Kings 18:28 — the prophets of Baal cut themselves (not yet ingested).
+- [[Elijah on Mount Carmel]] — 1 Kings 18:28; the prophets of Baal cut themselves *in their way*.
 - Jeremiah 16:6 — cutting and baldness as mourning in Judah (not yet ingested).
 
 ## Analysis
@@ -53,6 +53,17 @@ Sources: stored WEB Leviticus 19:28, 21:1–5; Deuteronomy 7:6, 14:1–2, 34:8. 
 Jeremiah 16:6 verified from bible-api.com (WEB) without storing those books. Hebrew from WLC
 (morphhb, openscriptures on GitHub), Leviticus 19:28, 21:5; Deuteronomy 14:1; 1 Kings 18:28,
 retrieved 2026-11-06.
+
+### Carmel ingested — 1 Kings 18:28
+
+With [[Elijah on Mount Carmel]] ingested, the verse reads in context: the prophets of Baal *cried aloud, and cut
+themselves in their way*, *kəmišpāṭām*, *according to their custom*, *with knives and lances, until the blood gushed
+out on them* (18:28). The narrator calls the cutting a custom of Baal's worship, between the mockery (18:27) and the
+prophesying (18:29), and passes no sentence on it; the killing at the Kishon follows the fire, not the cutting. In the
+WLC the hitpael of *gādad* is at Deuteronomy 14:1; 1 Kings 18:28; Jeremiah 5:7; 16:6; 41:5; 47:5; Micah 4:14 (WEB
+5:1); and Psalm 94:21 (Jeremiah 5:7, Micah 4:14, and Psalm 94:21 are usually read as a homonym, *gather in troops*;
+not decided here). Source: stored WEB Deuteronomy 14:1; 1 Kings 18:27–29, 40. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-11.
 
 ## Significance
 

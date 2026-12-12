@@ -648,6 +648,15 @@ read: on the grammar of 1 Kings 7:14–21, the craftsman Hiram; in 2 Chronicles 
 [[Jachin and Boaz]] and [[Hiram's Bronze Work]]. Source: stored WEB Ruth 4:21–22; 2 Samuel 7:13; 1 Kings 7:13–22. WEB
 2 Chronicles 3:15–17 checked at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Israel shall be your name* — 1 Kings 18:31
+
+Elijah's twelve stones are *according to the number of the tribes of the sons of Jacob, to whom Yahweh's word came,
+saying, "Israel shall be your name"* (18:31). The words are Bethel's (Genesis 35:10), and in the WLC stand only there
+and here. The kingdom gathered on Carmel calls itself Israel and is ten tribes (11:31); the altar is built for twelve,
+under the name God gave. See [[Elijah on Mount Carmel]] and
+[[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB Genesis 35:10; 1 Kings 11:31;
+18:31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -879,6 +888,7 @@ read: on the grammar of 1 Kings 7:14–21, the craftsman Hiram; in 2 Chronicles 
 - [[Solomon's Wisdom]] — 1 Kings 4:31; *his name was in all the nations all around*.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:3–5, 12; a house *for the name*; *šālôm* beside *Šəlōmōh*.
 - [[Hiram's Bronze Work]] — 1 Kings 7:21; *called its name Jachin … called its name Boaz*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:31; *Israel shall be your name*.
 
 ## Related themes
 

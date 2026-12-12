@@ -720,6 +720,28 @@ hidden prophets beside Elijah's *I, even I only, am left* (18:22; 19:10, 14). Se
 [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]], and
 [[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]].
 
+[[Elijah on Mount Carmel]] (18:20–40) is the contest. Ahab gathers *the prophets* as he was told, and Elijah puts the
+question to the people: *How long will you waver between the two sides? If Yahweh is God, follow him; but if Baal,
+then follow him* — *pōsəḥîm*, the verb that will describe Baal's prophets *leaping* about their altar — and *the
+people didn't say a word* (18:21, 26). *I, even I only, am left as a prophet of Yahweh* (18:22), said beside Obadiah's
+hundred hidden prophets. The terms are a burnt offering on each side and *no fire under*: *The God who answers by
+fire, let him be God*, and the people agree, *What you say is good* (18:23–24). The pericope turns on *ʿānâ*,
+*answer*, eight times in twenty-one verses. Baal's prophets call *Baal, answer us!* from morning to noon, are mocked —
+*he is a god … perhaps he sleeps and must be awakened* — and cut themselves *until the blood gushed out on them*, *but
+there was no voice, no answer, and nobody paid attention* (18:26–29). Elijah repairs *Yahweh's altar that had been
+thrown down* with twelve stones *according to the number of the tribes of the sons of Jacob*, quoting Bethel, *Israel
+shall be your name* (Genesis 35:10), has four jars of water poured on it three times, and prays to *the God of
+Abraham, of Isaac, and of Israel*: *Hear me, Yahweh, hear me, that this people may know that you, Yahweh, are God, and
+that you have turned their heart back again* (18:30–37). *Yahweh's fire fell, and consumed the burnt offering, the
+wood, the stones, and the dust, and licked up the water*; the people *saw* and *fell on their faces*, the words of
+Leviticus 9:24, and said *Yahweh, he is God!* twice; and the prophets of Baal are killed at the brook Kishon
+(18:38–40). Flagged: Elijah's *I only am left* beside Obadiah's hundred, the four hundred prophets of the Asherah who
+are not named after 18:19, and an altar outside the chosen place. See
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]],
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]],
+[[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]], and
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -778,7 +800,7 @@ merge, or reorder them freely.
 - [x] [[Elijah Fed by Ravens]] — 1 Kings 17:1–7
 - [x] [[The Widow of Zarephath]] — 1 Kings 17:8–24
 - [x] [[Elijah and Obadiah]] — 1 Kings 18:1–19
-- [ ] Elijah on Mount Carmel — 1 Kings 18:20–40
+- [x] [[Elijah on Mount Carmel]] — 1 Kings 18:20–40
 - [ ] The Drought Ends — 1 Kings 18:41–46
 - [ ] Elijah at Horeb — 1 Kings 19:1–18
 - [ ] The Call of Elisha — 1 Kings 19:19–21
@@ -1049,6 +1071,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   stand*; *Yahweh's Spirit will carry you I don't know where* (18:10–15)
 - [[Idolatry]] and [[Law and Obedience]] — *you have forsaken Yahweh's commandments, and you have followed the Baals*
   (18:18)
+- [[Idolatry]] and [[Prayer]] — *If Yahweh is God, follow him; but if Baal, then follow him*; *Baal, hear us!* with
+  *no voice, no answer*; *Hear me, Yahweh, hear me* (18:21–29, 37)
+- [[Sacrifice and Offering]] and [[Signs and Wonders]] — two bulls on the wood with no fire; *The God who answers by
+  fire, let him be God*; *Yahweh's fire fell, and consumed the burnt offering* (18:23–24, 38)
+- [[The Names of God]] and [[Names and Naming]] — *Israel shall be your name*; *the God of Abraham, of Isaac, and of
+  Israel*; *Yahweh, he is God!* (18:31, 36, 39)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1241,6 +1269,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   19)
 - [[Prophets of Baal (of Elijah's time)]] — four hundred fifty, with four hundred of the Asherah, summoned to Carmel
   (18:19)
+- [[Elijah the Tishbite]] — *How long will you waver?*; mocks Baal's prophets; repairs Yahweh's altar; *Hear me,
+  Yahweh, hear me*; the prophets killed at the Kishon (18:21–40)
+- [[Prophets of Baal (of Elijah's time)]] — call on Baal from morning to the time of the offering, cut themselves, and
+  are killed at the Kishon (18:22–29, 40)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1344,3 +1376,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Sidon (city)]] — the city Zarephath belongs to (17:9)
 - [[Samaria]] — *the famine was severe in Samaria* (18:2)
 - [[Carmel (mountain)]] — *gather to me all Israel to Mount Carmel* (18:19)
+- [[Carmel (mountain)]] — the contest; Yahweh's altar repaired; the fire (18:20–39)
+- [[Kishon]] — *the brook Kishon*, where the prophets of Baal are killed (18:40)

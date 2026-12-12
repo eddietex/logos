@@ -95,6 +95,13 @@ stood for; the verse does not decide. The stored WEB of 18:20–40 names only Ba
 these four hundred came is not said, and is recorded on [[Elijah and Obadiah]] for the next ingest. Source: stored WEB
 1 Kings 16:33; 18:19–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### Not named at the contest — 1 Kings 18:20–40
+
+After the summons the four hundred prophets of the Asherah are not named again. *Ahab … gathered the prophets together
+to Mount Carmel* (18:20), and from then on only *the prophets of Baal* are counted (18:22), given the bull (18:25),
+and seized and killed (18:40). Whether these four hundred came, and what became of them, the text does not say.
+Recorded on [[Elijah on Mount Carmel]]; not resolved. Source: stored WEB 1 Kings 18:19–40.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -106,6 +113,7 @@ these four hundred came is not said, and is recorded on [[Elijah and Obadiah]] f
 - **1 Kings 15:13** — Asa cuts down and burns the queen mother's *abominable image for an Asherah* at the Kidron.
 - **1 Kings 16:33** — *Ahab made the Asherah*.
 - **1 Kings 18:19** — *four hundred of the prophets of the Asherah, who eat at Jezebel's table*.
+- **1 Kings 18:20–40** — the prophets of the Asherah not named at the contest.
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -121,6 +129,7 @@ these four hundred came is not said, and is recorded on [[Elijah and Obadiah]] f
 - [[Ahab King over Israel]] — 1 Kings 16:33; *Ahab made the Asherah*.
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 - [[Elijah and Obadiah]] — 1 Kings 18:19; *four hundred of the prophets of the Asherah*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; her prophets, summoned in 18:19, not named at the contest.
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.

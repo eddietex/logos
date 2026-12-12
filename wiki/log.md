@@ -36259,3 +36259,85 @@ Lexical claims checked in the WLC (all 39 morphhb files): *šālaḥ* + *bāqaš
 2:7; 2 Kings 2:16–17; 3:14; 17:16; 25:3; 2 Chronicles 24:20–21; Nehemiah 9:26; Esther 6:2; Psalm 104:10, 14; Jeremiah
 37:18; 52:6; Ezekiel 3:12–14; 8:3; Amos 1:2; Acts 8:39–40; Romans 11:2–4 checked at bible-api.com
 (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 18.20-40 — Elijah on Mount Carmel
+
+Unattended run (`/ingest auto`). Created [[Elijah on Mount Carmel]]: Ahab *gathered the prophets* as ordered and
+leaves the scene until 18:41; *ʿānâ*, *answer*, eight times in twenty-one verses, from the people's silence (18:21) to
+*Answer me, Yahweh* (18:37); *pāsaḥ* for the people's *waver* and the prophets' *leaped* (18:21, 26), the verb
+otherwise of the Passover and of the lame, with the Passover echo reported and not adopted; Joshua 24:15's choice set
+beside 18:21 as a shared shape, not shared words; *I, even I only, am left* (18:22); the burnt-offering verbs *nittaḥ*
+and *ʿāraḵ* (Leviticus 1; Genesis 22:9); *answers by fire* with *ʿānâ* + *ʾēš* otherwise only 1 Chronicles 21:26;
+*What you say is good*, Shimei's and Deuteronomy 1:14's phrase; *call on the name of* + Baal only 18:25–26; *hātal* as
+mockery of a god only here; *śîg* a hapax; *sleep* and *awake* together only here and Psalm 78:65; the hitpael of
+*gādad* (Deuteronomy 14:1); *qôl* + *qešeḇ* only here and 2 Kings 4:31, with *hēqîṣ*; *ʿălôṯ hamminḥâ* with no word
+for *evening*; *rāp̄āʾ* of an altar only here; *hāras* + altar only Judges 6:25 and 1 Kings 18:30; 19:10, 14; twelve
+stones (Exodus 28:21; 39:14; Joshua 4) and *Israel shall be your name* only here and Genesis 35:10; the *kad* of the
+widow's meal; *the God of Abraham, of Isaac, and of Israel* only here, 1 Chronicles 29:18, and 2 Chronicles 30:6; *God
+in Israel* (2 Kings 1:3, 6, 16); Numbers 16:28; *ʾăḥōrannîṯ* and its two readings; fire as subject of *nāp̄al* only
+here and Job 1:16; fire + consume + burnt offering only Leviticus 6:3 (WEB 6:10); 9:24; 1 Kings 18:38; 2 Chronicles
+7:1; Leviticus 9:24's *all the people saw … fell on their faces*; *Yahweh hûʾ hāʾĕlōhîm*; *šāḥaṭ* with prophets only
+here; Deuteronomy 13:5 and 18:20; the Kishon. New connections:
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]] (`verbal-parallel`),
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]] (`thread`), and
+[[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]] (`thread`). No new person or place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Elijah the Tishbite]] (new section; *the contest on Carmel* removed from the *ahead* sentence; timeline, appears in,
+themes), [[Ahab (son of Omri)]], [[Baal (deity)]], [[Asherah]], [[God]], [[Jacob]] (a section each),
+[[Prophets of Baal (of Elijah's time)]] (the *ahead* section replaced by the contest, the Asherah flag kept),
+[[Abraham]] and [[Isaac]] (appears in); places [[Carmel (mountain)]] and [[Kishon]] (a section each; related places
+linked to each other); themes [[Idolatry]], [[Sacrifice and Offering]], [[Prayer]], [[Signs and Wonders]],
+[[Prophecy and Vision]], [[The Names of God]], [[Names and Naming]], [[Blood]] (new section and key passage each);
+connections [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]] (the people at Carmel),
+[[Smoking Furnace and Flaming Torch - Fire as Theophany]] (fire on Carmel),
+[[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]] (forward reference replaced; 18:28 in
+context), [[Renamed and Still Called Jacob - The Two Namings of Israel]] (Elijah quotes Bethel),
+[[Twelve Stones and Twelve Names - The Breastplate and the New Jerusalem]] (an altar of twelve stones),
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]] (prophets in the name of another god),
+[[Break Down Their Altars - Exodus 34.13, Deuteronomy 7.5, Judges 2.2, and Judges 6.25-32]] (Yahweh's altar thrown
+down), and [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]] (18:22 and 18:40
+listed); passage [[Elijah and Obadiah]] (forward reference to 18:20–40 replaced with a link; both flags pointed to the
+new page). Indexes: [[books/index|Books]] (1 Kings 40 / 50); people (Elijah, Ahab, Baal, Asherah, Abraham revised in
+A–E; God, Jacob, Isaac in F–M; Prophets of Baal in N–Z); places (Carmel, Kishon); eight theme rows; connections (Fire
+Consumed the Burnt Offering new in D–H, No Voice and No Answer new in I–N, Turned Their Heart Back new in T–Z;
+Cuttings for the Dead and Break Down Their Altars revised in A–C, Smoking Furnace and Renamed and Still Called Jacob
+in O–S, There Is No One Else, Twelve Stones, Two Tests of a Prophet, and They Killed Your Prophets in T–Z); and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 616 passages, 570 people, 686 places, 88 themes, 1288
+connections).
+
+Judgment calls: boundary 18:20–40 as planned; the killing at the Kishon kept here as Elijah's last order to the people
+who have been the audience since 18:21, with 18:41 turning to Ahab and the rain. Title as planned; no other book has
+it. No new pages: the people of Israel have none, Carmel and the Kishon already have pages, and the prophets of the
+Asherah stay on [[Prophets of Baal (of Elijah's time)]] and [[Asherah]]. Connection subtypes: `verbal-parallel` for
+Fire Consumed the Burnt Offering (shared clause with Leviticus 9:24), `thread` for No Voice and No Answer and Turned
+Their Heart Back. Turned Their Heart Back is recorded as a thread of figure and theme only: 18:37 has *sāḇaḇ* and
+Malachi 3:24 (WEB 4:6) *šûḇ*, and the page says so. The Joshua 24:15 choice, Exodus 32:26's *come to me*, and the
+seahs of 2 Kings 7 are on the passage page only, with no allusion claimed. A draft claim that Leviticus 9:24 was the
+*only other* time fire consumed an offering before the people was corrected before commit to include 2 Chronicles 7:3.
+On [[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]], the morphhb lemma for *gādad* also covers
+Jeremiah 5:7, Micah 4:14, and Psalm 94:21, which are usually read as a homonym; noted, not decided.
+
+Flagged, recorded, and left open: Elijah's *I, even I only, am left* (18:22) beside Obadiah's hundred hidden prophets
+(18:4, 13), still open, with Horeb (19:10, 14, 18) ahead; the four hundred prophets of the Asherah, summoned in 18:19
+and not named from 18:20 on; Elijah's altar on Carmel, outside the place of Deuteronomy 12:13–14, not remarked by the
+narrator. No contradiction between pages found. Reported, not adopted: *śîg* as a euphemism for relieving himself; the
+reading of 18:37 as Yahweh having let the people turn away; *pāsaḥ* as a Passover echo.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *pāsaḥ* only Exodus 12:13, 23, 27; 2 Samuel 4:4; 5:6; 1
+Kings 18:21, 26; Isaiah 31:5; *səʿippîm* lemma only 1 Kings 18:21; Job 4:13; 20:2; *hātal* at Genesis 31:7; Exodus
+8:25; Judges 16:10, 13, 15; 1 Kings 18:27; Isaiah 44:20; Jeremiah 9:4; Job 13:9; *śîg* only 18:27; *yāšēn* + *yāqaṣ*
+only 18:27 and Psalm 78:65; *qôl* + *qešeḇ* only 18:29 and 2 Kings 4:31; *ʾēš* + *ʾāḵal* + *ʿōlâ* only Leviticus 6:3;
+9:24; 1 Kings 18:38; 2 Chronicles 7:1; *ʿānâ* + *ʾēš* at 1 Kings 18:24; 1 Chronicles 21:26 (and 2 Kings 1:10, 12, not
+a fire-answer); *ʾēš* as subject of *nāp̄al* only 18:38 and Job 1:16; *rāp̄āʾ* + altar only 18:30; *hāras* + altar
+only Judges 6:25; 1 Kings 18:30; 19:10, 14; *twelve* + *stones* at Exodus 28:21; 39:14; Joshua 4:3, 8, 9, 20; 1 Kings
+18:31; *Israel shall be your name* only Genesis 35:10 and 18:31; *stones* + *altar* + *build* only Exodus 20:25;
+Deuteronomy 27:5–6; 1 Kings 18:32; Abraham + Isaac + Israel + God at Exodus 3:15–16; 1 Kings 18:36; 1 Chronicles
+29:18; 2 Chronicles 30:6 (the triad with *Israel* only the last three); *God in Israel* as a phrase at 1 Kings 18:36;
+2 Kings 1:3, 6, 16; Psalm 76:2; *ʾăḥōrannîṯ* only Genesis 9:23; 1 Samuel 4:18; 1 Kings 18:37; 2 Kings 20:10–11; Isaiah
+38:8; *šāḥaṭ* + *nāḇîʾ* only 18:40; *call on the name of* + Baal only 18:25–26; *ṭôḇ haddāḇār* at Exodus 18:17;
+Deuteronomy 1:14; 1 Samuel 26:16; 1 Kings 2:38, 42; 18:24; Nehemiah 5:9; *qîšôn* only Judges 4:7, 13; 5:21; 1 Kings
+18:40; Psalm 83:10. WEB from the stored books; 1 Chronicles 21:26–27; 29:18; 2 Chronicles 7:1–3, 8–9; 2 Kings 1:3, 6,
+16; 3:20; 4:31–35; 5:15; 17:34; Psalm 44:23; 78:65; 115:4–8; 121:4; 141:2; Isaiah 31:5; 46:7; Jeremiah 10:5; 16:6;
+Malachi 4:5–6; Luke 1:16–17 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean
+(baseline 51 not-yet-started book pages).

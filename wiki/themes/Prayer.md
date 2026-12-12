@@ -688,6 +688,17 @@ Numbers 21:3, Joshua 10:14, and Judges 13:9. It is Elijah's first recorded praye
 it might not rain* (James 5:17) is not narrated in Kings. See [[The Widow of Zarephath]]. Source: stored WEB 1 Kings
 17:8–24. Exodus 5:22; Numbers 11:11; 21:3; Joshua 10:14; Judges 13:9; Ruth 1:21.
 
+### *Hear me, Yahweh, hear me* — 1 Kings 18:24–37
+
+*You call on the name of your god, and I will call on Yahweh's name* (18:24). Baal's prophets *called on the name of
+Baal from morning even until noon, saying, "Baal, hear us!"*, then *cried aloud* and *prophesied* until the time of
+the offering, with no answer (18:26–29). Elijah's prayer is two verses: *Yahweh, the God of Abraham, of Isaac, and of
+Israel, let it be known today that you are God in Israel, and that I am your servant … Hear me, Yahweh, hear me*,
+*ʿănēnî yhwh ʿănēnî*, *answer me* (18:36–37). It asks for knowledge, not for fire: *that this people may know that
+you, Yahweh, are God, and that you have turned their heart back again*. The answer is immediate (18:38). See
+[[Elijah on Mount Carmel]], [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]],
+and [[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]]. Source: stored WEB 1 Kings 18:24–38.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -942,6 +953,7 @@ it might not rain* (James 5:17) is not narrated in Kings. See [[The Widow of Zar
 - [[The Man of God from Judah]] — 1 Kings 13:6; *intercede for the favor of Yahweh your God*; the king's hand restored.
 - [[The Widow of Zarephath]] — 1 Kings 17:20–22; *have you also brought evil …?*; *please let this child's soul come
   into him again*; *Yahweh listened*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:24–37; *call on the name*; *Baal, hear us!*; *Hear me, Yahweh, hear me*.
 
 ## Related themes
 

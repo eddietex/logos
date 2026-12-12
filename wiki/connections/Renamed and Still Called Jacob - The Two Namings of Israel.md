@@ -40,6 +40,8 @@ tags: [connection]
   *Jacob rose up* (46:5), *the sons of Israel carried Jacob* (46:5) — **and God, in the one speech He
   makes in the whole Joseph cycle, uses the old name twice**: *"Jacob, Jacob!"* **The narrator says
   *Israel* in the same verse in which the voice says *Jacob*, and Genesis does not remark on it**
+- [[Elijah on Mount Carmel]] — 1 Kings 18:31, 36; twelve stones for *the sons of Jacob, to whom Yahweh's word came,
+  saying, "Israel shall be your name"*; *the God of Abraham, of Isaac, and of Israel*.
 
 ## Analysis
 
@@ -114,6 +116,17 @@ Hosea, the one prophet who retells the Jabbok, does the same thing: *"Yahweh has
 with **Judah**, and will punish **Jacob** according to his ways… In the womb he took his brother by
 the heel; and in his manhood he contended with God"* (Hosea 12:2–3). **He uses the name the wrestling
 was supposed to retire, in the sentence about the wrestling.**
+
+### Elijah quotes Bethel — 1 Kings 18:31, ingested
+
+On Carmel Elijah takes *twelve stones, according to the number of the tribes of the sons of Jacob, to whom Yahweh's
+word came, saying, "Israel shall be your name"* (18:31). *Yiśrāʾēl yihyeh šəmeḵā* is Bethel's wording (Genesis 35:10),
+not the Jabbok's (32:28), and stands in the WLC only in those two verses. The verse keeps both names as this page has
+traced them: the tribes are *the sons of Jacob*, and the name given is *Israel*. Elijah then prays to *the God of
+Abraham, of Isaac, and of Israel* (18:36), the new name where Exodus 3:15 kept the old. 2 Kings 17:34 will say it once
+more of the fallen north, *the children of Jacob, whom he named Israel* (WEB checked). See [[Elijah on Mount Carmel]].
+Source: stored WEB Genesis 32:28; 35:10; Exodus 3:15; 1 Kings 18:31, 36. WEB 2 Kings 17:34 checked at bible-api.com,
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
 ## Significance
 

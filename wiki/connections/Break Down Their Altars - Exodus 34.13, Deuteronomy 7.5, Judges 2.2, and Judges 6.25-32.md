@@ -21,6 +21,7 @@ tags: [connection]
   [[Gideon Throws Down Baal's Altar]].
 
 All quotations from stored WEB.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:30; *He repaired Yahweh's altar that had been thrown down*.
 
 ## Analysis
 
@@ -56,6 +57,16 @@ Peace* (6:24). See [[Sacrifice and Offering]].
 of Penuel (8:9, 17) and when Abimelech breaks down Shechem (9:45). The verb meant for Canaan's altars
 is used by Gideon against an Israelite town's tower, and by his son against an Israelite city. See
 [[Ephraim, Succoth, and Penuel]] and [[The Fall of Abimelech]].
+
+### Yahweh's altar thrown down — 1 Kings 18:30
+
+*Hāras*, *throw down*, with *altar* is in the WLC in four verses: Gideon told to *throw down the altar of Baal that
+your father has* (Judges 6:25); Elijah repairing *Yahweh's altar that had been thrown down* (*hehārûs*, 1 Kings
+18:30); and his charge at Horeb, *the children of Israel have … thrown down your altars* (19:10, 14). The command of
+this page ran against the nations' altars and then Baal's; by Ahab's reign the verb has turned on Yahweh's. Elijah's
+answer is not to throw down Baal's altar but to *repair* Yahweh's, *wayrappēʾ*, *heal*, a verb used of an altar only
+here. See [[Elijah on Mount Carmel]]. Source: stored WEB Judges 6:25; 1 Kings 18:30; 19:10, 14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.
 
 ## Significance
 

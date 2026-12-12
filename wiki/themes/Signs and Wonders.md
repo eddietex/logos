@@ -289,6 +289,16 @@ Neither is called a sign. The woman's response treats the second as one: *Now I 
 (17:24). Elisha's ministry repeats both in one chapter (2 Kings 4:1–37, WEB checked). See [[The Widow of Zarephath]]
 and [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB 1 Kings 17:8–24.
 
+### *The God who answers by fire* — 1 Kings 18:24, 38
+
+The sign is agreed beforehand by both sides and the people: *The God who answers by fire, let him be God* — *What you
+say is good* (18:24). Elijah makes it harder, with four jars of water poured three times and a trench filled
+(18:33–35). *Then Yahweh's fire fell, and consumed the burnt offering, the wood, the stones, and the dust, and licked
+up the water that was in the trench* (18:38). Its purpose is stated in the prayer: *let it be known today that you are
+God in Israel* (18:36), and the people's confession follows (18:39). See [[Elijah on Mount Carmel]] and
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]. Source: stored WEB 1 Kings
+18:24–39.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -406,6 +416,7 @@ and [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]
 -  [[The Man of God from Judah]] — 1 Kings 13:3–6, 28; the altar split and its ashes poured out; the king's hand
   withered and restored; the lion that did not eat.
 - [[The Widow of Zarephath]] — 1 Kings 17:14–24; the jars that do not fail; the child revived.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:24, 33–39; *the God who answers by fire*; the fire on the drenched altar.
 
 ## Related themes
 

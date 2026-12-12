@@ -78,6 +78,14 @@ says he did it (18:20). In nineteen verses he does not name Yahweh. See [[Elijah
 Numbers 26:53–55; 1 Kings 18:1–20. WEB 1 Chronicles 2:7 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *So Ahab sent to all the children of Israel* — 1 Kings 18:20
+
+He does what Elijah ordered: *So Ahab sent to all the children of Israel, and gathered the prophets together to Mount
+Carmel* (18:20), *wayyiqbōṣ* answering Elijah's *qəḇōṣ* (18:19). Then he disappears from the scene. He is not named
+while the people waver, the prophets call, the fire falls, and his queen's pensioners are killed at the Kishon; the
+next verse that names him is Elijah's *Get up, eat and drink* (18:41). See [[Elijah on Mount Carmel]]. Source: stored
+WEB 1 Kings 18:19–41.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -86,6 +94,8 @@ Numbers 26:53–55; 1 Kings 18:1–20. WEB 1 Chronicles 2:7 checked at bible-api
 - Elijah swears before him that there will be no dew or rain — 1 Kings 17:1, [[Elijah Fed by Ravens]]
 - Sends Obadiah to look for grass for his horses; meets Elijah, calls him *troubler of Israel*, and is told to gather
   Israel and the prophets to Carmel — 1 Kings 18:1–19, [[Elijah and Obadiah]]
+- Gathers Israel and the prophets to Carmel, and is absent from the contest — 1 Kings 18:20,
+  [[Elijah on Mount Carmel]]
 
 ## Appears in
 
@@ -103,6 +113,7 @@ Numbers 26:53–55; 1 Kings 18:1–20. WEB 1 Chronicles 2:7 checked at bible-api
 - [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]
 - [[Elijah and Obadiah]] — 1 Kings 18:1–19; *Is that you, you troubler of Israel?*
 - [[The Valley of Achor - Trouble Turned to a Door of Hope]]
+- [[Elijah on Mount Carmel]] — 1 Kings 18:20; *So Ahab sent to all the children of Israel*.
 
 ## Related people
 

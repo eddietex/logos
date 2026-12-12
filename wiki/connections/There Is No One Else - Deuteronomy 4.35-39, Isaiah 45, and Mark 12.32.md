@@ -19,6 +19,8 @@ tags: [connection]
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:22, 28; *there is no one like you, neither is there any God besides you*; *you are God*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:60; *that all the peoples of the earth may know that Yahweh himself is
   God. There is no one else* (stored WEB).
+- [[Elijah on Mount Carmel]] — 1 Kings 18:21, 24, 39; *If Yahweh is God, follow him*; *Yahweh, he is God! Yahweh, he
+  is God!* (stored WEB).
 
 ## Analysis
 
@@ -103,3 +105,15 @@ Carmel); and 2 Chronicles 33:13, where Manasseh, brought back from Babylon, *kne
 instances run from Solomon's wish that the peoples know it to Israel's shout when the fire falls. See
 [[Solomon Blesses the Assembly]]. Source: stored WEB Deuteronomy 4:7, 35, 39; 1 Kings 8:59–60; 18:39. 2 Chronicles
 33:11–13 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### The people at Carmel — 1 Kings 18:39, ingested
+
+The shout Solomon's blessing wished for (8:60) is given by the people at Carmel, twice: *Yahweh hûʾ hāʾĕlōhîm*,
+*Yahweh, he is God!* (18:39). The scene builds to it. Elijah's question used the same words as a condition, *If Yahweh
+is God* (*ʾim-yhwh hāʾĕlōhîm*, 18:21), and the people *didn't say a word*; his terms used them as a definition, *the
+God who answers by fire, he is God* (*hûʾ hāʾĕlōhîm*, 18:24); his prayer, *that this people may know that you, Yahweh,
+are God* (18:37) — Deuteronomy's *so that you might know that Yahweh is God* (4:35). What Moses said Israel was
+*shown* at the exodus, the people at Carmel *saw* in the fire (18:39), and confessed in his words. Unlike Deuteronomy
+4 and 1 Kings 8, the people do not add *there is no one else*; the verse that follows is the killing of Baal's
+prophets (18:40). See [[Elijah on Mount Carmel]]. Source: stored WEB Deuteronomy 4:35, 39; 1 Kings 8:60; 18:21–40.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

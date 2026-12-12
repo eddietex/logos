@@ -553,6 +553,15 @@ names no blood. See [[The Death of Shimei]] and
 [[His Blood on His Head - Joshua 2.19, 2 Samuel 1.16, 1 Kings 2.37, and Ezekiel 33.4]]. Source: stored WEB Joshua 2:19;
 2 Samuel 1:16; 1 Kings 2:9, 37, 46.
 
+### *Until the blood gushed out on them* — 1 Kings 18:28
+
+Baal's prophets *cried aloud, and cut themselves in their way with knives and lances, until the blood gushed out on
+them* (18:28). *ʿAḏ-šəp̄āḵ-dām*: *šāp̄aḵ*, *pour out*, is the verb of blood shed (Genesis 9:6) and of the blood poured
+at the base of the altar (Leviticus 4:7). Here the blood is the worshipers' own, poured out to a god who does not
+answer, and the cutting is what Deuteronomy 14:1 forbids. See [[Elijah on Mount Carmel]] and
+[[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]]. Source: stored WEB Genesis 9:6; Leviticus
+4:7; Deuteronomy 14:1; 1 Kings 18:28.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -676,6 +685,7 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31–33; *the blood, which Joab shed without cause*; *their blood
   will return on the head of Joab*.
 - [[The Death of Shimei]] — 1 Kings 2:37; *Your blood will be on your own head*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:28; *until the blood gushed out on them*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

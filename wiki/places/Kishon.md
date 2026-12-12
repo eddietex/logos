@@ -33,15 +33,27 @@ it occurs also at Psalm 83:10 (Hebrew numbering; WEB 83:9).
 
 Source: stored WEB Judges 4:7, 13; 5:21; Hebrew WLC, 2026-11-13.
 
+### *The brook Kishon* — 1 Kings 18:40
+
+*Elijah brought them down to the brook Kishon, and killed them there* (18:40). *Naḥal qîšôn* is the stream the WEB
+calls *the river Kishon* in Judges; the name is in the WLC only at Judges 4:7, 13; 5:21; 1 Kings 18:40; and Psalm
+83:10 (WEB 83:9). The river that swept away Sisera's army is where the prophets of Baal are killed, *brought … down*
+from the mountain. The rain that will fill it is promised (18:1) and has not yet fallen. See
+[[Elijah on Mount Carmel]]. Source: stored WEB Judges 4:7, 13; 5:21; 1 Kings 18:1, 40. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-11.
+
 ## Appears in
 - [[Deborah and Barak]] — Judges 4:7, 13; where Yahweh draws Sisera's chariots.
 - [[The Song of Deborah]] — Judges 5:21; *the river Kishon swept them away*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:40; *the brook Kishon*, where the prophets of Baal are killed.
 
 ## Related places
 - [[Tabor]] — Barak's position above it.
 - [[Harosheth of the Gentiles]] — where the chariots come from.
 - [[Taanach]] and [[Megiddo]] — *at Taanach by the waters of Megiddo* (5:19).
+- [[Carmel (mountain)]] — from which Elijah brings the prophets down (1 Kings 18:40).
 
 ## Events here
 - Sisera's army confused and routed (4:13–15).
 - The enemy swept away (5:21).
+- The prophets of Baal killed (1 Kings 18:40).

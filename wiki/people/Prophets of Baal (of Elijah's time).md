@@ -27,26 +27,44 @@ See [[Elijah and Obadiah]] and [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 
 Source: stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 16:32; 18:4, 13, 18–19. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-11.
 
-### Ahead — not yet ingested
+### *There was no voice, no answer* — 1 Kings 18:20–40
 
-On Carmel they call on Baal *from morning even until noon*, leap about the altar, are mocked by Elijah, cut themselves
-*until the blood gushed out on them*, and prophesy until the evening offering, *but there was no voice, no answer, and
-nobody paid attention*; after the fire falls, Elijah has them seized and killed at the brook Kishon (18:20–40, stored
-WEB). Each will be written as it is ingested.
+Ahab *gathered the prophets together to Mount Carmel* (18:20). Elijah counts them against himself, *Baal's prophets
+are four hundred fifty men* (18:22), and gives them the first bull and the first turn, *for you are many* (18:25).
+They *called on the name of Baal from morning even until noon, saying, "Baal, hear us!"* — *habbaʿal ʿănēnû*, *answer
+us* — *But there was no voice, and nobody answered. They leaped about the altar*, *wayəp̄assəḥû*, the verb of the
+people's *waver* (18:21, 26). Mocked at noon, they *cried aloud, and cut themselves in their way with knives and
+lances, until the blood gushed out on them* — *wayyiṯgōdədû kəmišpāṭām*, the cutting Deuteronomy 14:1 forbids, called
+*their way*, a custom — and *prophesied until the time of the evening offering; but there was no voice, no answer, and
+nobody paid attention* (18:28–29). After the fire Elijah says *Seize the prophets of Baal! Don't let one of them
+escape!*, and they are brought down to the brook Kishon and killed, *wayyišḥāṭēm*, the verb of sacrificial slaughter,
+with prophets as its object only here (18:40). Deuteronomy's sentence on *the prophet … who speaks in the name of
+other gods* is death (18:20). See [[Elijah on Mount Carmel]],
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]],
+[[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]], and
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB Deuteronomy 14:1; 18:20; 1 Kings
+18:20–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
-**Flagged.** Four hundred prophets of the Asherah are summoned with them (18:19); the stored WEB of 18:20–40 names
-only the prophets of Baal at the contest and at the Kishon. Whether the four hundred came is not said. Recorded on
-[[Elijah and Obadiah]].
+**Flagged.** Four hundred prophets of the Asherah were summoned with them (18:19). 18:20 says only *the prophets*;
+from 18:22 to 18:40 only the prophets of Baal are named, counted, mocked, or killed. Whether the four hundred came,
+and what became of them, the text does not say. Recorded on [[Elijah and Obadiah]] and [[Elijah on Mount Carmel]]; not
+resolved.
 
 ## Timeline / key events
 
 - Summoned by Elijah through Ahab to Mount Carmel, four hundred fifty, with four hundred prophets of the Asherah, *who
   eat at Jezebel's table* — 1 Kings 18:19, [[Elijah and Obadiah]]
+- Call on Baal from morning to the time of the offering, leap about the altar, cut themselves; *no voice, no answer*;
+  seized and killed at the brook Kishon — 1 Kings 18:20–40, [[Elijah on Mount Carmel]]
 
 ## Appears in
 
 - [[Elijah and Obadiah]] — 1 Kings 18:19; *four hundred fifty of the prophets of Baal … who eat at Jezebel's table*.
 - [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]
+- [[Elijah on Mount Carmel]] — 1 Kings 18:22–40; *Baal, hear us!*; *no voice, no answer*; killed at the Kishon.
+- [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
+- [[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]]
+- [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
 
 ## Related people
 
@@ -61,3 +79,6 @@ only the prophets of Baal at the contest and at the Kishon. Whether the four hun
 - [[Idolatry]]
 - [[Prophecy and Vision]]
 - [[Hospitality]]
+- [[Sacrifice and Offering]]
+- [[Blood]]
+- [[Prayer]]

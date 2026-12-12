@@ -750,6 +750,16 @@ He is named once, as *Israel*, in *Israel's firstborn* (20). The seventy of Exod
 
 See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
 
+### *Israel shall be your name* — 1 Kings 18:31, 36
+
+On Carmel Elijah takes *twelve stones, according to the number of the tribes of the sons of Jacob, to whom Yahweh's
+word came, saying, "Israel shall be your name"* (1 Kings 18:31). *Yiśrāʾēl yihyeh šəmeḵā* stands in the WLC only there
+and at Bethel (Genesis 35:10), and *Yahweh's word came to* is the prophetic formula, used of the patriarch. Five
+verses later Elijah prays to *the God of Abraham, of Isaac, and of Israel* (18:36) — the new name in the triad where
+Exodus 3:15 has *Jacob*. 2 Kings 17:34 will recall *the children of Jacob, whom he named Israel* (WEB checked). See
+[[Elijah on Mount Carmel]] and [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB
+Genesis 35:10; Exodus 3:15; 1 Kings 18:31, 36. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1), not personally present.
@@ -1162,6 +1172,8 @@ See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:8; *When Jacob had come into Egypt*, the start of Samuel's history.
 - [[David's Last Words]] — 2 Samuel 23:1; *the anointed of the God of Jacob*.
 - [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
+- [[Elijah on Mount Carmel]] — 1 Kings 18:31, 36; *Israel shall be your name*; *the God of Abraham, of Isaac, and of
+  Israel*.
 
 ## Related people
 

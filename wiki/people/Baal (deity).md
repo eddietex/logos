@@ -77,6 +77,19 @@ staff: *four hundred fifty of the prophets of Baal*, fed with the prophets of th
 WEB Judges 2:11; 3:7; 1 Samuel 7:4; 12:10; 1 Kings 16:31–32; 18:18–19. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-11.
 
+### *Baal, hear us!* — 1 Kings 18:21–29
+
+Elijah sets Baal beside Yahweh as the people's choice, *If Yahweh is God, follow him; but if Baal, then follow him*
+(18:21), and the test is which *answers by fire* (18:24). His prophets *called on the name of Baal from morning even
+until noon, saying, "Baal, hear us!"* — *call on the name of* with *Baal* only in 18:25–26 — *But there was no voice,
+and nobody answered* (18:26). Elijah's taunt gives him a god's absences: *he is deep in thought, or he has gone
+somewhere, or he is on a journey, or perhaps he sleeps and must be awakened* (18:27), as Joash had said at Ophrah, *If
+he is a god, let him contend for himself* (Judges 6:31). Until the time of the offering *there was no voice, no
+answer, and nobody paid attention* (18:29). The people's verdict names only Yahweh (18:39). See
+[[Elijah on Mount Carmel]] and
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]. Source: stored WEB Judges
+6:31; 1 Kings 18:21–39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -87,6 +100,8 @@ files, 2026-12-11.
 - **1 Kings 16:31–32** — Ahab serves and worships Baal, raises an altar for him, and builds the house of Baal in
   Samaria.
 - **1 Kings 18:18–19** — Elijah: *you have followed the Baals*; four hundred fifty prophets of Baal summoned to Carmel.
+- **1 Kings 18:21–29** — *If Baal, then follow him*; called on from morning to the time of the offering; *no voice, no
+  answer*.
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -101,6 +116,8 @@ files, 2026-12-11.
 - [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 - [[Elijah and Obadiah]] — 1 Kings 18:18–19; *you have followed the Baals*; *the prophets of Baal*.
+- [[Elijah on Mount Carmel]] — 1 Kings 18:21–29; *Baal, hear us!*; *no voice, no answer*.
+- [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).
