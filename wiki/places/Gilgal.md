@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### *Elisha came again to Gilgal* — 2 Kings 4:38–41
+
+*Wəʾĕlîšāʿ šāḇ haggilgālâ*, *Elisha returned to Gilgal* (4:38): the place Elijah's last walk began (2:1), now without
+Elijah, and *in the famine*. The sons of the prophets sit before him there, and the stew of wild gourds that makes them
+cry *death in the pot!* is made safe with a handful of meal (4:38–41). Gilgal was where Israel first *ate of the produce
+of the land* and *the manna ceased* (Joshua 5:11–12); here its prophets go hungry. *Šûḇ* with Gilgal is otherwise of
+Joshua returning *to the camp to Gilgal* (Joshua 10:15, 43), Ehud turning back *from the stone idols that were by
+Gilgal* (Judges 3:19), and David's return to the Jordan with Judah gathered at Gilgal (2 Samuel 19:15). Whether this is
+the camp of Joshua or a second Gilgal near Bethel is the question flagged in the section below, and it stays open. See
+[[Death in the Pot]]. Source: stored WEB Joshua 5:11–12; 10:15, 43; Judges 3:19; 2 Samuel 19:15; 2 Kings 2:1; 4:38–41.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### *Elijah went with Elisha from Gilgal* — 2 Kings 2:1–2
 
 Elijah's last walk begins here: *Elijah went with Elisha from Gilgal*, and from it *they went down to Bethel* (2:1–2),
@@ -185,6 +197,7 @@ both pages qualified.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:1–25; not named; the setting implied by 11:14–15.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:4–15; the seven days, the burnt offering, and the sentence.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–2; Elijah and Elisha set out from it; *they went down to Bethel*.
+- [[Death in the Pot]] — 2 Kings 4:38–41; *Elisha came again to Gilgal*; the famine and the pot.
 
 ## Related places
 
@@ -210,3 +223,5 @@ both pages qualified.
 - The king crosses to Gilgal with Chimham, Judah, and half of Israel; the quarrel over *ten parts in the king* —
   2 Samuel 19:40–43, [[Barzillai and the Quarrel over the King]].
 - Elijah and Elisha set out on Elijah's last walk — 2 Kings 2:1–2, [[Elijah Taken Up to Heaven]]
+- Elisha returns in a famine; the sons of the prophets sit before him; death in the pot, and the meal — 2 Kings
+  4:38–41, [[Death in the Pot]]

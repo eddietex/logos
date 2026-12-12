@@ -1302,6 +1302,18 @@ return to this life, the second in Kings after Zarephath (1 Kings 17:22). See [[
 [[The Hope of Resurrection in the Old Testament]]. Source: stored WEB 1 Kings 1:1–2; 17:17–24; 2 Kings 4:18–37;
 Ecclesiastes 4:11. WEB Isaiah 26:19; Daniel 12:2 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *There is death in the pot!* — 2 Kings 4:38–41
+
+*Māweṯ bassîr*, *death in the pot* (4:40) — *māweṯ* with *sîr* only here in the WLC. The death is in the food, gathered
+by one of the company from a wild vine *for they didn't recognize them* (4:39). Elisha throws in meal, and the narrator's
+verdict answers the cry: *wəlōʾ hāyâ dāḇār rāʿ bassîr*, *there was nothing harmful in the pot* (4:41). It is the second
+time Elisha throws something in where there is death — at Jericho, *There shall not be from there any more death*
+(2:21). Over a pot of stew Esau said *I am about to die* (Genesis 25:32), Israel in the wilderness wished it had died
+*when we sat by the meat pots* (Exodus 16:3), and the widow of Zarephath baked her last meal *that we may eat it, and
+die* (1 Kings 17:12). See [[Death in the Pot]], [[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]], and
+[[A Pot of Stew - Genesis 25.29-34, 2 Kings 4.38-40, and Haggai 2.12]]. Source: stored WEB Genesis 25:29–34; Exodus
+16:3; 1 Kings 17:12; 2 Kings 2:21; 4:38–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1839,6 +1851,7 @@ Ecclesiastes 4:11. WEB Isaiah 26:19; Daniel 12:2 checked at bible-api.com (`tran
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–11; Elijah taken up by a whirlwind into heaven without dying, as Enoch was taken.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:21; *There shall not be from there any more death*.
 - [[The Shunammite's Son]] — 2 Kings 4:18–37; dead on his mother's knees; *the child's flesh grew warm*.
+- [[Death in the Pot]] — 2 Kings 4:40–41; *Man of God, there is death in the pot!*; *nothing harmful in the pot*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -9,7 +9,8 @@ A group page for *the sons of the prophets*, *bənê hannəḇîʾîm*, the prop
 days of Ahab and Elisha. *Sons* here marks membership, not descent. In the WLC the phrase is found at 1 Kings 20:35 and
 nine times in 2 Kings (2:3, 5, 7, 15; 4:1, 38; 5:22; 6:1; 9:1), all in the Elijah and Elisha narratives. Their
 companies are placed at Bethel (2 Kings 2:3) and at Jericho (2:5), and one of them has a widow and children (4:1, [[The Widow's Oil]]).
-Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 4:1 are not yet ingested.
+In a famine they sit before Elisha at Gilgal and are fed (4:38–41, [[Death in the Pot]]).
+Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 4:38 are not yet ingested.
 
 Unqualified, because the phrase names one recurring company within one narrative span and no other page shares the
 name. The earlier *band of prophets* and *company of the prophets* of Samuel's time use different words (*ḥeḇel
@@ -68,6 +69,20 @@ its widows; she goes to its head. See [[The Widow's Oil]], [[Prophet's Widow (of
 [[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]]. Source: stored WEB 1 Kings 18:3–13; 2 Kings 4:1–7.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Sitting before him* — 2 Kings 4:38–41
+
+At Gilgal, *in the famine*, *the sons of the prophets were sitting before him* — *yōšəḇîm ləp̄ānāyw* (4:38). Until now the
+company has stood (2:7) or come out to meet the prophets (2:3, 5); here, for the first time, it sits before Elisha, the
+posture of Ezekiel's elders (Ezekiel 8:1; 14:1; 20:1) and the words they will use of their own place, *where we live and
+meet with you* (6:1). Elisha has stew boiled for them. *One went out into the field to gather herbs* and brought back
+wild gourds, *for they didn't recognize them* — the verb plural, the whole company unknowing (4:39). They cry *Man of
+God, there is death in the pot!* and cannot eat; he throws in meal and calls them *the people*: *Serve it to the people,
+that they may eat* (4:40–41). The page records that the company was hungry, fed from the common pot, and nearly killed
+by its own gathering; the text says nothing of how it was otherwise supported. See [[Death in the Pot]] and
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]. Source: stored WEB 2 Kings
+2:3–7; 4:38–41; 6:1. WEB Ezekiel 8:1; 14:1; 20:1 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - One of them asks his fellow to strike him, and condemns Ahab with a parable — 1 Kings 20:35–42,
@@ -77,6 +92,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - The company at Jericho confesses *The spirit of Elijah rests on Elisha* and bows to him; presses him to let fifty men
   search for Elijah, who search three days and do not find him — 2 Kings 2:15–18, [[Elisha Heals the Waters of Jericho]]
 - One of them dies in debt; his widow cries to Elisha against the creditor — 2 Kings 4:1, [[The Widow's Oil]]
+- Sit before Elisha at Gilgal in a famine; wild gourds in the stew; *death in the pot!*; fed when he throws in meal —
+  2 Kings 4:38–41, [[Death in the Pot]]
 
 ## Appears in
 
@@ -88,6 +105,9 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
 - [[The Widow's Oil]] — 2 Kings 4:1; *a certain woman of the wives of the sons of the prophets*.
 - [[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]]
+- [[Death in the Pot]] — 2 Kings 4:38–41; *sitting before him* in the famine; *Man of God, there is death in the pot!*
+- [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]
+- [[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]]
 
 ## Related people
 
@@ -95,7 +115,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Band of Prophets (of Samuel's time)]] — the earlier prophetic company, in other words
 - [[Elijah the Tishbite]] — *I, even I only, am left* (19:10, 14)
 - [[Elisha]] — with whom the company is chiefly associated in 2 Kings; told twice that his master will be taken (2:3, 5);
-  confessed by them to bear Elijah's spirit, and bowed to (2:15)
+  confessed by them to bear Elijah's spirit, and bowed to (2:15); before whom they sit, and who feeds them (4:38–41)
 - [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets (18:4)
 - [[Prophet's Widow (of Elisha's time)]] — the widow of one of them (4:1)
 
@@ -105,3 +125,4 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Seeing and Being Seen]]
 - [[The Spirit of God]]
 - [[The Poor and the Vulnerable]]
+- [[Famine and Plenty]]

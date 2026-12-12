@@ -82,4 +82,12 @@ is confirmed by the pericope boundary: 2:14 and 2:19–22 are one walk from the 
 WEB Exodus 15:25–26; 23:25–26; 2 Kings 2:14–22; 4:40–41; 6:6. WEB Ezekiel 47:8–11 checked at bible-api.com, 2026-12-12.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+**2 Kings 4:38–41 now ingested.** The meal thrown into the pot is ingested in [[Death in the Pot]], and the note above
+holds against the stored text: *wayyašlēḵ ʾel-hassîr*, *he threw it into the pot*, with *qemaḥ*, ordinary meal, and the
+death named in the men's cry, *there is death in the pot!* (4:40). What the pot lacks is the healing word — no *rāpāʾ*,
+no *Yahweh says*, only the narrator's *there was nothing harmful in the pot* (4:41). The four throwings, Marah, Jericho,
+the pot, and the axe head, are set out together in
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]]. Source: stored WEB Exodus 15:25; 2 Kings 2:21; 4:38–41;
+6:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 See also [[Healing]], [[Signs and Wonders]], and [[Moses]].

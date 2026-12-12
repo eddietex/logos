@@ -37766,3 +37766,77 @@ Ezekiel 22:26; 27:31; Lamentations 3:56; Daniel 12:2; Amos 3:7; 8:5; Esther 8:3;
 Luke 4:25–27; 7:11–17; 8:52–55; 9:54; 10:1–5, 17; John 11:11–14; Acts 20:9–12; Hebrews 11:35 checked at
 bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
 pages).
+
+## [2026-12-12] ingest | 2 Kings 4.38-41 — Death in the Pot
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 4:38–41.
+Created [[Death in the Pot]]: *šāḇ haggilgālâ* (Elisha's return to where Elijah's walk began, 2:1); *wəhārāʿāḇ
+bāʾāreṣ* with the article (*rāʿāḇ* directly before *bāʾāreṣ* in ten verses); *yōšəḇîm ləp̄ānāyw* (*yāšaḇ* directly
+before *ləp̄nê* in ten verses, six of them before a prophet or priest; 6:1, 32 ahead); *šəp̄ōṯ hassîr* (*šāp̄aṯ* +
+*sîr* only here and Ezekiel 24:3); *yāšaḇ* + *sîr* only here and Exodus 16:3; *bāšal* + *sîr* only here, Zechariah
+14:21, 2 Chronicles 35:13; *hassîr haggəḏôlâ* only here; *nāzîḏ* (six verses: Genesis 25:29, 34; 2 Kings 4:38–40;
+Haggai 2:12); *bāšal* + *ʿam* + *ʾāḵal* only 1 Kings 19:21 and Deuteronomy 14:21; *ʾōrōṯ* as *herbs* only here and
+Isaiah 26:19; *gep̄en* before *śāḏeh* only here and Malachi 3:11; *paqquʿōṯ* only here, *pəqāʿîm* the temple's gourd
+ornaments (WEB *buds*, 1 Kings 6:18; 7:24); *məlōʾ biḡdô* only here; *pālaḥ* (five verses, only here of food); the
+plural *yāḏāʿû*; *yāṣaq* + *ʾāḵal* only here and 2 Samuel 13:9; *ṣāʿaq* as at 4:1; *māweṯ* + *sîr* only here; *qemaḥ*
+(fourteen verses; in Kings only Solomon's provision and Zarephath); *qemaḥ* + *šālaḵ* only here; *ṣaq lāʿām
+wəyōʾḵēlû* and the *men* become *the people*; *dāḇār rāʿ* answering *māweṯ*.
+
+New: connections [[Set On the Pot - Exodus 16.3, 2 Kings 4.38, Ezekiel 24.3, and Zechariah 14.21]] (`thread`),
+[[A Pot of Stew - Genesis 25.29-34, 2 Kings 4.38-40, and Haggai 2.12]] (`verbal-parallel`),
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]] (`thread`),
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]] (`thread`), and
+[[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]] (`thread`). No new person, place, or theme
+pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Famine and Plenty added, Life and Death
+extended; key people Sons of the Prophets and Gehazi extended; key places Gilgal added); people [[Elisha]] (new section,
+timeline, appears in, related people Sons of the Prophets and Gehazi, theme Famine and Plenty),
+[[Sons of the Prophets]] (intro sentence and the "not yet ingested" note moved to after 4:38; new section; timeline;
+appears in; related people; theme), and [[Gehazi]] (new section on the unnamed servant of 4:38; timeline; appears in);
+place [[Gilgal]] (new section at the head of the overview; appears in; events here); themes [[Famine and Plenty]] (new
+section; key passage; the "Beyond Genesis" bullet linked), [[Life and Death]], and [[Signs and Wonders]] (new section
+and key passage each); connections [[Bitter Water Made Sweet - Marah and Elisha's Spring]] (new paragraph; its forward
+note on 4:40–41 holds) and [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]] (passage added;
+new section on the meal). Indexes: [[books/index|Books]] (2 Kings 9 / 58); people (Elisha in A–E, Gehazi in F–M, Sons
+of the Prophets in N–Z revised); places (Gilgal); themes (Famine and Plenty, Life and Death, Signs and Wonders);
+connections (Bitter Water Made Sweet revised in A–C; Gave to the People and He Threw It In new in D–H; A Pot of Stew,
+Set On the Pot, and Sitting Before the Prophet new, The Oil That Did Not Fail revised in O–S); and [[index|Wiki Index]]
+counts (16 / 66 started, 15 complete; 635 passages, 596 people, 688 places, 88 themes, 1357 connections).
+
+Judgment calls: boundary kept as planned, 4:38–41 — 4:42 brings a new figure and a second wonder; the two are a pair
+joined by *the people, that they may eat* (4:41, 42, 43), noted on the page and in the Gave to the People connection,
+but kept as separate pericopes. Title kept from the plan, the company's own cry; no collision. No page for the
+gatherer of 4:39 (one of the company). The servant of 4:38 recorded on [[Gehazi]]'s page as very likely him, not
+asserted, matching the existing note on 4:43. Gilgal kept as one page, as before; the second-Gilgal question left open.
+Themes chosen: Famine and Plenty, Life and Death, Signs and Wonders. [[God]] not revised (Yahweh is not named in the
+pericope). Connection titled *Gave to the People, and They Ate … 2 Kings 4.41-44* to take in the next pericope's *give to
+the people, that they may eat* in advance; 4:42–44 is quoted from the stored WEB and flagged as not yet ingested. Linked
+from new pages but not revised: [[Jacob and Esau and the Sold Birthright]], [[The Second Journey]],
+[[Bitter Water at Marah]], [[Manna and Quail]], [[A Holy People and Its Food]],
+[[Passover at Gilgal and the End of the Manna]], [[Amnon and Tamar]], [[The Building of the Temple]],
+[[Hiram's Bronze Work]], [[The Widow of Zarephath]], [[Elijah and Obadiah]], [[The Call of Elisha]], and
+[[Elisha Heals the Waters of Jericho]]; [[Moses]], [[Holiness]], [[Clean and Unclean]], [[Birthright and the Firstborn]],
+[[Healing]], [[Hospitality]], and [[Prophecy and Vision]] linked from new connection pages, not revised.
+
+Flagged, recorded, and left open: whether the famine is the seven-year famine of 8:1; who gathered the gourds; whether
+they were deadly or only bitter; whether anyone was harmed. Reported, not adopted: colocynth; the sitting as a school's
+posture; meal as a natural remedy; a second Gilgal near Bethel; Amos 8:11 as a comment on the scene; Mark 16:18 set
+beside it. No contradiction with an existing page found.
+
+Translation notes, not contradictions between pages: WEB *Get* for *šəp̄ōṯ*, *set on*; *a lap full* for *məlōʾ biḡdô*;
+*Serve it* for *ṣaq*, *pour out*; *Then* supplied at 4:41. No Ketiv/Qere in 4:38–41. WEB and WLC agree in versification.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 7458 directly before 776 in ten verses; 3427 directly before
+6440 in ten (Genesis 43:33; 2 Samuel 7:18; 1 Chronicles 17:16; 2 Kings 4:38; Isaiah 23:18; Ezekiel 8:1; 14:1; 20:1;
+33:31; Zechariah 3:8); 3427 + 6440 + 5030 at 1 Kings 22:10; 2 Chronicles 18:9; 2 Kings 4:38; 6:1; 8239 in four verses,
+with 5518 only 2 Kings 4:38 and Ezekiel 24:3; 3427 + 5518 only Exodus 16:3 and 2 Kings 4:38; 1310 + 5518 only 2
+Chronicles 35:13, 2 Kings 4:38, Zechariah 14:21; 5518 + 1419 only 2 Kings 4:38; 5138 in six; 1310 + 5971 + 398 only 1
+Kings 19:21 and Deuteronomy 14:21; 5971 + 398 + 5414 in ten; 219 in four; 1612 directly before 7704 only 2 Kings 4:39
+and Malachi 3:11; 6498 only 2 Kings 4:39; 6497 only 1 Kings 6:18; 7:24; 4393 + 899 only 2 Kings 4:39; 6398 in five;
+3332 + 398 only 2 Samuel 13:9 and 2 Kings 4:40, 41; 4194 + 5518 only 2 Kings 4:40; 7058 in fourteen; 7058 + 7993 only
+2 Kings 4:41; 7993 in the hiphil at Exodus 15:25; 1 Kings 19:19; 2 Kings 2:21; 4:41; 6:6; 4194 + 7993 only 2 Kings
+2:21; 5518 in Kings only 1 Kings 7:45; 2 Kings 4:38–41; 25:14. WEB from the stored books; Isaiah 23:18; 26:19; Jeremiah
+1:13; Ezekiel 8:1; 11:3, 7, 11; 14:1; 20:1; 24:1–6, 11; 33:31; Amos 8:11; Haggai 2:12–13; Zechariah 3:8; 14:20–21;
+Malachi 3:11; 2 Chronicles 35:13; Mark 16:18 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

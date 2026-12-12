@@ -207,7 +207,7 @@ on Joseph's Egyptian marriage. See [[Wealth and Possessions]], [[Kingship and Em
 - **2 Samuel 21:1; 24:13** — famine as a stated judgment, which Genesis never does.
 - **1 Kings 17–18** — Elijah's drought ([[Elijah Fed by Ravens]], [[The Widow of Zarephath]]), a widow's jar that does
   not run out, and **the one famine Scripture answers by multiplying food instead of storing it.**
-- **2 Kings 4:38–44; 6:25** — famine in Elisha's ministry, down to the price of a donkey's head.
+- **2 Kings 4:38–44; 6:25** — famine in Elisha's ministry ([[Death in the Pot]]), down to the price of a donkey's head.
 - **Amos 8:11** — *"not a famine of bread, nor a thirst for water, but of hearing Yahweh's words"* — **the
   metaphor's sharpest use.**
 - **Acts 11:28** — a famine *"over all the world"* prophesied by Agabus, **answered by a collection sent
@@ -362,6 +362,21 @@ is said of crops, of the famine's end in Samaria, or of the land; James 5:18 sup
 See [[The Drought Ends]] and [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]. Source:
 stored WEB Deuteronomy 11:17; 1 Kings 17:7, 12; 18:1, 41–46. WEB James 5:18 checked at bible-api.com, 2026-12-11.
 
+### *There was a famine in the land* — 2 Kings 4:38–41
+
+*Wəhārāʿāḇ bāʾāreṣ*, *and the famine was in the land* (4:38) — with the article, *the* famine, and no cause, length, or
+place given beyond Gilgal. *Rāʿāḇ* directly before *bāʾāreṣ* is in ten verses of the WLC, from Abram's famine (Genesis
+12:10) and Ruth's (Ruth 1:1) to Amos's *famine in the land, not a famine of bread* (Amos 8:11). The famine food is what
+can be gathered — *herbs*, and gourds from *a wild vine* that nobody recognizes — and it nearly kills the company: *there
+is death in the pot!* (4:39–40). In famine an inedible pot is not thrown away; it is made safe, with a handful of
+*qemaḥ*, ordinary meal, the widow of Zarephath's word (1 Kings 17:12–16). Israel had once sat *by the meat pots* and
+wished it had died there rather than *with hunger* (Exodus 16:3); here the hungry sit before the prophet, and eat. Whether
+this is the seven-year famine Elisha announces at 8:1 the text does not say. See [[Death in the Pot]],
+[[Set On the Pot - Exodus 16.3, 2 Kings 4.38, Ezekiel 24.3, and Zechariah 14.21]], and
+[[A Pot of Stew - Genesis 25.29-34, 2 Kings 4.38-40, and Haggai 2.12]]. Source: stored WEB Genesis 12:10; Exodus 16:3;
+Ruth 1:1; 1 Kings 17:12–16; 2 Kings 4:38–41; 8:1. WEB Amos 8:11 checked at bible-api.com, 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -470,6 +485,7 @@ stored WEB Deuteronomy 11:17; 1 Kings 17:7, 12; 18:1, 41–46. WEB James 5:18 ch
   send rain on the earth*.
 - [[The Drought Ends]] — 1 Kings 18:41–46; *the sound of abundance of rain*; *a small cloud, like a man's hand*;
   *there was a great rain*.
+- [[Death in the Pot]] — 2 Kings 4:38–41; *there was a famine in the land*; wild gourds in the stew; meal thrown in.
 
 ## Related themes
 

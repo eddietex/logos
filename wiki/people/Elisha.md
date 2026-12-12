@@ -171,6 +171,20 @@ the child sneezes seven times and opens his eyes (4:32–35). *Take up your son*
 [[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]]. Source: stored WEB 1 Kings 17:17–24; 18:42–44; 2 Kings
 2:2–6; 4:8–37; Genesis 18:10–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Then bring meal* — 2 Kings 4:38–41
+
+*Elisha came again to Gilgal* — *šāḇ*, *returned*, to the place Elijah's last walk began (2:1) — in *the famine*, with
+the sons of the prophets *sitting before him* (4:38). He has his servant set on the large pot and *boil stew* for them,
+the verb of his own farewell meal at the plow (*boiled their meat … and gave to the people, and they ate*, 1 Kings
+19:21). When the gourds one of them gathered make the company cry *Man of God, there is death in the pot!*, he says only
+*Then bring meal*, throws it in, and *Serve it to the people, that they may eat*; *there was nothing harmful in the pot*
+(4:40–41). No prayer and no word of Yahweh is quoted. *Wayyašlēḵ*, *he threw*, is the verb of the salt at Jericho (2:21)
+and of Moses' tree at Marah (Exodus 15:25). See [[Death in the Pot]],
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]],
+[[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]], and
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]. Source: stored WEB Exodus
+15:25; 1 Kings 19:21; 2 Kings 2:1, 21; 4:38–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -199,6 +213,8 @@ He tells Hazael he will be king over Syria
 - Fed and lodged by a prominent woman of Shunem in a room on the roof; promises her a son, who is born; *Yahweh has
   hidden it from me*; sends Gehazi with his staff, which fails; follows the mother home, prays, lies on the dead child,
   and raises him — 2 Kings 4:8–37, [[The Shunammite's Son]]
+- Returns to Gilgal in a famine; has stew boiled for the sons of the prophets; at *death in the pot* throws in meal, and
+  the stew is made safe — 2 Kings 4:38–41, [[Death in the Pot]]
 
 ## Appears in
 
@@ -254,13 +270,20 @@ He tells Hazael he will be king over Syria
 - [[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]]
 - [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
 - [[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]]
+- [[Death in the Pot]] — 2 Kings 4:38–41; back at Gilgal in the famine; *Then bring meal*; *Serve it to the people,
+  that they may eat*.
+- [[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]]
+- [[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]]
+- [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]
+- [[Set On the Pot - Exodus 16.3, 2 Kings 4.38, Ezekiel 24.3, and Zechariah 14.21]]
 
 ## Related people
 
 - [[Elijah the Tishbite]] — whose successor he is named to be (19:16); who throws his mantle on him, and whom he
   follows and serves (19:19–21); whom he will not leave, sees taken up, and calls *My father* (2 Kings 2:1–14)
 - [[Sons of the Prophets]] — who ask him at Bethel and Jericho whether he knows his master will be taken (2 Kings 2:3, 5);
-  who confess Elijah's spirit on him, bow to him, and press him into a search (2:15–18)
+  who confess Elijah's spirit on him, bow to him, and press him into a search (2:15–18); who sit before him in the famine
+  at Gilgal and cry *death in the pot* (4:38–40)
 - [[Joshua (son of Nun)]] — *Moses' servant* before he was Moses' successor; the same verb, *šāraṯ*
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17)
 - [[Jehoram (son of Ahab)]] and [[Jehoshaphat (son of Asa)]] — the king he will not look at, and the king for whose
@@ -268,7 +291,7 @@ He tells Hazael he will be king over Syria
 - [[Mesha (king of Moab)]] — the king whose land his word gives into the kings' hand (3:18)
 - [[Prophet's Widow (of Elisha's time)]] — who cries to him against the creditor, and to whom he gives the oil (4:1–7)
 - [[Shunammite Woman (of Elisha's time)]] — his hostess at Shunem, whose son he promises and raises (4:8–37)
-- [[Gehazi]] — his servant (4:12–36)
+- [[Gehazi]] — his servant (4:12–36); very likely the unnamed servant who sets on the pot (4:38)
 - [[Shunammite's Son]] — the child he raises (4:34–35)
 
 ## Themes associated
@@ -295,3 +318,4 @@ He tells Hazael he will be king over Syria
 - [[Holiness]]
 - [[Prayer]]
 - [[Life and Death]]
+- [[Famine and Plenty]]

@@ -148,6 +148,21 @@ and no hearing* (4:31), Baal's silence on Carmel. Elisha shuts the door, prays, 
 [[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]], and
 [[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]].
 
+[[Death in the Pot]] (4:38–41) is the third story of the chapter, and the first about the whole company. *Elisha came
+again to Gilgal* — *šāḇ*, *returned*, to where Elijah's last walk began (2:1) — *and there was a famine in the land*,
+with the article and no cause given; *the sons of the prophets were sitting before him* (4:38), a posture Ezekiel's
+elders share (Ezekiel 8:1). He has his servant, unnamed and very likely [[Gehazi]], *set on the large pot* — *šāp̄aṯ*
+with *sîr* otherwise only in Ezekiel's pot of the bloody city (Ezekiel 24:3) — and *boil stew*, *nāzîḏ*, Jacob's word
+(Genesis 25:29, 34). One of them gathers *wild gourds* from *a wild vine*, *paqquʿōṯ*, only here, *for they didn't
+recognize them* (4:39). *Man of God, there is death in the pot!*; *Then bring meal* — *qemaḥ*, the widow of Zarephath's
+word — *He threw it into the pot*, the verb of Marah and of the salt at Jericho; *Serve it to the people, that they may
+eat. And there was nothing harmful in the pot* (4:40–41). No prayer and no word of Yahweh is quoted. See
+[[Set On the Pot - Exodus 16.3, 2 Kings 4.38, Ezekiel 24.3, and Zechariah 14.21]],
+[[A Pot of Stew - Genesis 25.29-34, 2 Kings 4.38-40, and Haggai 2.12]],
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]],
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]], and
+[[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -180,7 +195,7 @@ merge, or reorder them freely.
 - [x] [[The Campaign Against Moab]] — 2 Kings 3:4–27
 - [x] [[The Widow's Oil]] — 2 Kings 4:1–7
 - [x] [[The Shunammite's Son]] — 2 Kings 4:8–37
-- [ ] Death in the Pot — 2 Kings 4:38–41
+- [x] [[Death in the Pot]] — 2 Kings 4:38–41
 - [ ] A Hundred Men Fed — 2 Kings 4:42–44
 - [ ] Naaman Healed — 2 Kings 5:1–19
 - [ ] Gehazi's Greed — 2 Kings 5:20–27
@@ -251,9 +266,10 @@ merge, or reorder them freely.
 - [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10)
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
 - [[Holiness]] — *a holy man of God* (4:9)
-- [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35)
+- [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35); *there is death in the pot!* (4:40)
 - [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33)
 - [[Mourning and Lament]] — *her soul is troubled within her* (4:27)
+- [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -270,10 +286,12 @@ merge, or reorder them freely.
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
-- [[Sons of the Prophets]] — the companies at Bethel and Jericho (2:3–18); one of them dead in debt (4:1)
+- [[Sons of the Prophets]] — the companies at Bethel and Jericho (2:3–18); one of them dead in debt (4:1);
+  sitting before Elisha at Gilgal in the famine, and fed (4:38–41)
 - [[Shunammite Woman (of Elisha's time)]] — *a prominent woman*; the roof room; *I dwell among my own people*; *Did I
   ask you for a son?*; *I will not leave you* (4:8–37)
-- [[Gehazi]] — Elisha's servant, first named; *she has no son*; the staff that does not wake the child (4:12–36)
+- [[Gehazi]] — Elisha's servant, first named; *she has no son*; the staff that does not wake the child (4:12–36);
+  very likely the unnamed servant who sets on the pot (4:38)
 - [[Shunammite's Son]] — promised, born, dead on his mother's knees, and raised (4:16–37)
 
 ## Key places
@@ -284,3 +302,4 @@ merge, or reorder them freely.
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
 - [[Shunem]] — where Elisha turns in to eat bread (4:8)
 - [[Carmel (mountain)]] — where the Shunammite finds the man of God (4:25)
+- [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)

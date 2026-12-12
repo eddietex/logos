@@ -39,6 +39,13 @@ makes the third call, *Call this Shunammite!*, and the story ends without him (4
 [[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]]. Source: stored WEB Genesis
 17:19; 18:2, 12; 1 Samuel 1:13–14; 2 Kings 4:8–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *His servant* — 2 Kings 4:38
+
+At Gilgal Elisha *said to his servant, "Get the large pot, and boil stew for the sons of the prophets"* (4:38). The
+servant is not named. *Naʿărô*, *his servant*, is the word used of Gehazi at 4:12 and 4:25 in the story just before, so
+he is the likeliest reading; the wiki does not assert it. See [[Death in the Pot]]. Source: stored WEB 2 Kings 4:12,
+25, 38.
+
 ### Ahead — not yet ingested
 
 He is very likely the unnamed *servant* of 4:43 who asks *What, should I set this before a hundred men?* (the text does
@@ -56,6 +63,7 @@ the text does not say (stored WEB).
 - Comes near to thrust her away from Elisha's feet, and is stopped — 2 Kings 4:27
 - Sent ahead with the staff; *The child has not awakened* — 2 Kings 4:29–31
 - Calls her to take up her son — 2 Kings 4:36
+- Very likely the unnamed servant told to set on the large pot at Gilgal — 2 Kings 4:38, [[Death in the Pot]]
 
 ## Appears in
 
@@ -67,6 +75,7 @@ the text does not say (stored WEB).
 - [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]
 - [[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]]
 - [[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]
+- [[Death in the Pot]] — 2 Kings 4:38; *his servant*, unnamed, very likely him.
 
 ## Related people
 

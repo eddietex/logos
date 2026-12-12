@@ -367,6 +367,16 @@ Elijah's servant on Carmel (1 Kings 18:43) and of Naaman's dips (2 Kings 5:10, 1
 [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]. Source: stored WEB 1 Kings
 18:43; 2 Kings 4:16–35; 5:10, 14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### Meal in the pot — 2 Kings 4:41
+
+The barest wonder of the cycle so far: no prayer, no word of Yahweh quoted, and no closing *according to … word*. Elisha
+says *Then bring meal*, *threw it into the pot*, and *there was nothing harmful in the pot* (4:41). Meal does not undo
+poison, as salt does not heal a spring; the thing thrown is the sign, not the remedy. *Wayyašlēḵ*, *he threw*, is the
+verb of Moses' tree at Marah (Exodus 15:25), of the salt at Jericho (2:21), and of the stick for the axe head (6:6;
+stored WEB, not yet ingested). See [[Death in the Pot]] and
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]]. Source: stored WEB Exodus 15:25; 2 Kings 2:21–22;
+4:38–44; 6:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -492,6 +502,7 @@ Elijah's servant on Carmel (1 Kings 18:43) and of Naaman's dips (2 Kings 5:10, 1
 - [[The Campaign Against Moab]] — 2 Kings 3:16–22; water without wind or rain; the water *red as blood*.
 - [[The Widow's Oil]] — 2 Kings 4:2–6; oil poured into borrowed vessels until there is no other.
 - [[The Shunammite's Son]] — 2 Kings 4:17, 31–35; the son at the set time; the staff that fails; seven sneezes.
+- [[Death in the Pot]] — 2 Kings 4:41; meal thrown into the pot; *there was nothing harmful in the pot*.
 
 ## Related themes
 

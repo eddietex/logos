@@ -13,6 +13,8 @@ tags: [connection]
   borrowed containers until *the oil stopped flowing*
 - [[The Shunammite's Son]] — **2 Kings 4:8–37** — Elisha and the Shunammite: a roof room with *a bed*, a son
   promised, dead, laid *on the man of God's bed*, and revived
+- [[Death in the Pot]] — **2 Kings 4:38–41** — Elisha in a famine: *Then bring meal*, thrown into a pot with
+  *death* in it
 
 ## Analysis
 
@@ -88,3 +90,14 @@ Genesis 18, not 1 Kings 17: *kāʿēṯ ḥayyâ* (4:16); see
 Shunammite *fell at his feet, and bowed herself to the ground* and said nothing (4:37). See
 [[Shunammite Woman (of Elisha's time)]] and [[Shunammite's Son]]. Source: stored WEB 1 Kings 1:2; 17:9–24; 2 Kings
 4:8–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 4:38–41 — the meal
+
+The chapter's third story, [[Death in the Pot]], carries the Zarephath pairing one word further. Elijah's widow had
+*a handful of meal in a jar*, to bake *that we may eat it, and die*, and *the jar of meal didn't run out* (1 Kings 17:12,
+16); in a famine at Gilgal Elisha says *Then bring meal* — *qemaḥ*, the same word, in Kings otherwise only of Solomon's
+provision (1 Kings 4:22) — throws it into a pot of stew with *death* in it, and the company eats (2 Kings 4:40–41). So 2
+Kings 4 answers 1 Kings 17 with oil (4:1–7), a son (4:8–37), and meal (4:38–41), in that order, where 1 Kings 17 had
+meal and oil first and the son after. Both meals are eaten in hunger: the drought that became *the famine … in
+Samaria* (1 Kings 18:2), and *the famine in the land* (2 Kings 4:38). Source: stored WEB 1 Kings 4:22; 17:12–16; 2 Kings 4:38–41.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
