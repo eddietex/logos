@@ -589,6 +589,15 @@ in my sight* (Isaiah 43:4, WEB checked). He is spared, and Yahweh's angel sends 
 [[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]]. Source: stored WEB 1 Samuel
 26:21; 2 Kings 1:13–15.
 
+### *You shall not strike them* — 2 Kings 6:21–23
+
+The king of Israel, with an enemy army helpless inside his city, asks twice, *shall I strike them?*, and Elisha says
+*You shall not strike them* (6:21–22). The reason he gives is not pity but title — *Would you strike those whom you have
+taken captive with your sword and with your bow?* — for the king did not take them. The mercy goes beyond refusal:
+*Set bread and water before them*, and the king gives a feast (6:22–23). A prophet condemned Ahab for sparing Ben Hadad
+(1 Kings 20:42); a prophet forbids Ahab's son to kill Ben Hadad's men. See [[The Blinded Arameans]] and
+[[Help for an Enemy - Exodus 23, Proverbs 25, and Matthew 5]]. Source: stored WEB 1 Kings 20:42; 2 Kings 6:21–23.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -753,6 +762,7 @@ in my sight* (Isaiah 43:4, WEB checked). He is spared, and Yahweh's angel sends 
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:31–32; *the kings of the house of Israel are merciful kings*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:13–15; *let my life … be precious in your sight*; the third captain
   spared.
+- [[The Blinded Arameans]] — 2 Kings 6:21–23; *You shall not strike them*; *Set bread and water before them*.
 
 ## Related themes
 

@@ -38173,3 +38173,103 @@ down a stick* for *qāṣaḇ ʿēṣ*; *made … float* for hiphil *ṣûp̄*; 
 Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Psalm 136:13;
 Isaiah 49:19–21; 53:8; Lamentations 3:53–55; 2 Chronicles 3:7 checked at bible-api.com; nothing fetched into `raw/`
 this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 6.8-23 — The Blinded Arameans
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 6:8–23.
+Created [[The Blinded Arameans]]: *sanwērîm* (5575) only Genesis 19:11 and 2 Kings 6:18, both with *hikkâ*; *taḥănōṯ*
+(8466), *nəḥittîm* (5185), *ʾêḵōh* (351), and *kērâ* (3740) each only here; *pəlōnî ʾalmōnî* in three verses (Ruth 4:1;
+1 Samuel 21:3; 2 Kings 6:8); *hizhîr* (2094) in nineteen verses, fourteen in Ezekiel 3 and 33; *lōʾ ʾaḥaṯ wəlōʾ
+šəṯāyim* only here; *sāʿar* (5590) in seven verses, only here of a heart; *šel* (7945) with Jonah 1:12; *ḥăḏar
+miškāḇ* in four verses (Exodus 7:28; 2 Samuel 4:7; Ecclesiastes 10:20; 2 Kings 6:12); *Dothan* (1886) only Genesis 37:17
+and 2 Kings 6:13; *ḥayil kāḇēḏ* in five verses (1 Kings 10:2; 2 Kings 6:14; 18:17; Isaiah 36:2; 2 Chronicles 9:1);
+*šāraṯ* + *naʿar* in eight verses; *yārēʾ* + *raḇ* in eight verses (Deuteronomy 20:1; 2 Kings 6:16; 2 Chronicles 20:15;
+32:7 among them); *pāqaḥ* + *ʿayin* in sixteen verses, God opening another's eyes only Genesis 21:19 and 2 Kings 6:17,
+20; *reḵeḇ* + *ʾēš* in three verses (2 Kings 2:11; 6:17; Nahum 2:4); *the man whom you seek* in three verses (Judges
+4:22; 2 Samuel 17:3; 2 Kings 6:19); *hāʾakkeh ʾakkeh* only here; *ʾāḇ* + *Elisha* in four verses (2 Kings 2:12; 3:13;
+6:21; 13:14); *ḥereḇ* + *qešeṯ* in eighteen verses, with *šāḇâ* only here; *śîm* + *leḥem* + *mayim* + *lip̄nê* only
+here; *gəḏûḏîm* + *ʾărām* in three verses (2 Kings 5:2; 6:23; 24:2); *yāsap̄* + *ʿôḏ* + *bôʾ* in eight verses, nearest
+1 Samuel 7:13.
+
+New: person [[Elisha's Servant (at Dothan)]]; connections
+[[Struck with Blindness - Genesis 19.11 and 2 Kings 6.18]] (`verbal-parallel`),
+[[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]] (`verbal-parallel`),
+[[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]] (`verbal-parallel`),
+[[The Man Whom You Seek - Judges 4.22, 2 Samuel 17.3, and 2 Kings 6.19]] (`verbal-parallel`),
+[[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]] (`verbal-parallel`), and
+[[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]] (`thematic-parallel`). No new place or theme
+pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Compassion and Mercy,
+War, Signs and Wonders, Hospitality, Prayer, and Deception extended, Seeing and Being Seen added; key people Elisha,
+King of Syria (of Naaman's time), and Jehoram (son of Ahab) extended, Elisha's Servant (at Dothan) added; key places
+Samaria and Aram (place) extended, Dothan added); people [[Elisha]] (new section, timeline, appears in, related people,
+Compassion and Mercy and Deception added to themes), [[King of Syria (of Naaman's time)]] (overview note, new section,
+timeline, appears in, related people, War added), [[Jehoram (son of Ahab)]] (new section, timeline, appears in, War and
+Hospitality added), and [[Gehazi]] (the Dothan servant note linked; related people); places [[Dothan]] (new section,
+correction note, appears in, events, related places), [[Samaria]], and [[Aram (place)]] (new section, appears in,
+events each); themes [[Seeing and Being Seen]], [[Prayer]], [[War]], [[Compassion and Mercy]], [[Hospitality]],
+[[Prophecy and Vision]], [[Deception]], and [[Signs and Wonders]] (new section and key passage each); connections
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]] (6:17, 21 entry linked; "now ingested"
+section), [[Help for an Enemy - Exodus 23, Proverbs 25, and Matthew 5]] (passage added; section),
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]] (6:12 entry linked; section),
+[[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]] (6:15 section), and
+[[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]] (pointer to the new bedroom page).
+Indexes: [[books/index|Books]] (2 Kings 14 / 58); people (Elisha revised and Elisha's Servant (at Dothan) new in A–E;
+Jehoram (son of Ahab) and King of Syria (of Naaman's time) revised in F–M); places (Aram (place), Dothan, Samaria);
+themes (the eight above); connections (Captives Fed new, Alas and The Chariots of Israel revised in A–C; Help for an
+Enemy revised in D–H; More Are with Us and The Man Whom You Seek new in I–N; Open His Eyes, The Room of the Bed, and
+Struck with Blindness new, Struck in His Chamber revised in O–S; Yahweh Has Hidden It revised in T–Z); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 640 passages, 601 people, 691 places, 88 themes, 1381
+connections).
+
+Judgment calls: boundary kept as planned, 6:8–23 (6:24 opens Ben Hadad's siege, *After this*). Title *The Blinded
+Arameans* kept from the plan, though the WEB says *Syrians*; no collision. The unnamed king of Syria filed on
+[[King of Syria (of Naaman's time)]] as a filing decision, not an identification, and said so on that page; not
+identified with Ben Hadad, who is named at 6:24. The unnamed king of Israel filed on [[Jehoram (son of Ahab)]] as *very
+likely*, as at 5:7. The servant of 6:15–17 given his own page, [[Elisha's Servant (at Dothan)]], rather than filed on
+[[Gehazi]]: he is unnamed, Gehazi has just been struck with leprosy (5:27), and the earlier Gehazi page had already
+declined the identification; qualified by place, after [[Elijah's Servant]]. No page for the Syrian king's servant
+(6:12), the army, or *the mountain* (6:17). The Ezekiel watchman (*hizhîr*), Genesis 32:1–2 (*maḥănê ʾĕlōhîm*), Psalm
+34:7, 1 Samuel 7:13, Joshua 24:12 and Genesis 48:22 (*sword and bow*), and Deuteronomy 27:18 kept on the passage page
+and theme sections rather than given connection pages. 2 Chronicles 28:8–15 given its own page rather than folded into
+[[Help for an Enemy - Exodus 23, Proverbs 25, and Matthew 5]], since it shares the captives, Samaria, and the prophet;
+the enemy-feeding parallel to Proverbs 25:21 filed as a section on the existing page. Themes chosen: Seeing and Being
+Seen, Prayer, War, Compassion and Mercy, Hospitality, Prophecy and Vision, Deception, Signs and Wonders. [[God]] not
+revised, following the practice of the 2 Kings ingests so far. Linked from new pages but not revised: [[The Fall]],
+[[The Destruction of Sodom and Gomorrah]], [[The Birth of Isaac and the Sending of Hagar]], [[Wrestling at the Jabbok]],
+[[Joseph Sold into Slavery]], [[Jacob Blesses Ephraim and Manasseh]], [[Frogs, Lice, and Flies]], [[Show Me Your Glory]],
+[[Be Holy and Love Your Neighbor]], [[Laws for Going to War]], [[The People Answer Amen to the Curses]],
+[[The Covenant at Shechem]], [[Jael and Sisera]], [[Boaz Redeems at the Gate]], [[Yahweh Calls Samuel]],
+[[Samuel Judges Israel at Mizpah]], [[David at Nob]], [[The Murder of Ishbosheth]],
+[[The Counsel of Ahithophel and Hushai]], [[The Queen of Sheba]], [[Jeroboam's Golden Calves]], [[The Call of Elisha]],
+[[Ahab's Wars with Ben Hadad]], [[A Prophet Condemns Ahab]], [[The Glory of Kings]],
+[[Folly in High Places and Everyday Work]], [[Elijah Taken Up to Heaven]], [[Elisha Heals the Waters of Jericho]],
+[[The Campaign Against Moab]], [[The Shunammite's Son]], [[A Hundred Men Fed]], [[Naaman Healed]], [[Gehazi's Greed]],
+[[The Floating Axe Head]], [[Hagar]], [[Joshua (son of Nun)]], and [[Samuel]].
+
+Contradiction flagged and corrected in the open: [[Dothan]] said, before this ingest, that the two Dothan stories have
+*no shared vocabulary*. The WLC shows a shared sequence of common words (*go … see*, *where*, *tell*, *seek*); the old
+sentence is kept on the page with a correction note below it, and the page's conclusion (no citation either way)
+stands. Also flagged, not resolved: *So the bands of Syria stopped raiding* (6:23) against Ben Hadad's siege in the
+next verse (6:24); 1 Kings 20:42 (a prophet condemns sparing the Syrian king) against 6:22 (a prophet forbids striking
+the Syrian army). The [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]] page's claim that
+*reḵeḇ ʾēš* with *sûsê ʾēš* is only 2:11 and 6:17 is nuanced there: 6:17 has *sûsîm wəreḵeḇ ʾēš*, and Nahum 2:4 has the
+two words apart. Earlier forward notes on [[The Destruction of Sodom and Gomorrah]], [[The Birth of Isaac and the Sending of Hagar]],
+[[Joseph Sold into Slavery]], [[Gehazi]], and [[King of Syria (of Naaman's time)]] agree with the WLC.
+
+Flagged, recorded, and left open: the kings' names; who the servant is; who told the king *he is in Dothan*; what the
+fire did; what *sanwērîm* did to the eyes; whether 6:19 is a ruse; how the king of Syria received his army. Reported,
+not adopted: *nəḥittîm* as disputed; *sanwērîm* as dazzling, with an Akkadian cognate; the two readings of 6:22; *kērâ*
+from *kārâ*, *buy*; the distance from Dothan to Samaria; the chapters out of chronological order; Deuteronomy 27:18 as
+bearing on 6:19; the Chronicler shaping Oded's story on Elisha's.
+
+Ketiv/Qere at 6:10 (*wəhizhîrāh* / *wəhizhîrô*); the WEB follows the Qere. WEB and WLC agree in versification. The WEB's
+*Elishah's word* (6:18) is noted as its spelling. Translation notes: *Syria* for *ʾărām*; *my camp* for *taḥănōṯî*;
+*such and such* for *pəlōnî ʾalmōnî*; *saved himself* for *nišmar*; *very troubled* for *yissāʿēr*; *bedroom* for *ḥăḏar
+miškāḇ*; *servant* for *məšārēṯ*, *young man* for *naʿar*; *blindness* for *sanwērîm*; *feast* for *kērâ*; *stopped
+raiding* for *lōʾ yāsəp̄û ʿôḏ lāḇôʾ*.
+
+Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Jonah 1:11–12;
+Isaiah 54:11; Ezekiel 3:17; Psalm 34:7; 2 Chronicles 20:15; 28:8–15; 32:7–8; Romans 12:20 checked at bible-api.com;
+nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

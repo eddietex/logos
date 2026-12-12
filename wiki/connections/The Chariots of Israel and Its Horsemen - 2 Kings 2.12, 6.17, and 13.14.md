@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Elijah Taken Up to Heaven]] — **2 Kings 2:11–12** — *a chariot of fire and horses of fire separated them*; Elisha
   cries *My father, my father, the chariots of Israel and its horsemen!* (stored WEB)
-- **2 Kings 6:17** *(not yet ingested; stored WEB)* — *Yahweh opened the young man's eyes; and he saw: and behold, the
-  mountain was full of horses and chariots of fire around Elisha.*
+- [[The Blinded Arameans]] — **2 Kings 6:17, 21** — *Yahweh opened the young man's eyes; and he saw: and behold, the
+  mountain was full of horses and chariots of fire around Elisha*; *My father, shall I strike them?* (stored WEB)
 - **2 Kings 13:14** *(not yet ingested; stored WEB)* — Elisha's last illness: *Joash the king of Israel came down to
   him, and wept over him, and said, "My father, my father, the chariots of Israel and its horsemen!"*
 - Set against the kings' own chariotry: Solomon's *one thousand four hundred chariots, and twelve thousand horsemen*
@@ -40,6 +40,18 @@ use settles what the phrase can mean, not what Elisha meant by it the first time
 **Father.** *My father* is a son's address to the man whose heir he is; Elisha has just asked for the firstborn's
 *double portion* (2:9; Deuteronomy 21:17). The king of Israel calls Elisha *My father* at Dothan (6:21), and Naaman's
 servants call their master so (5:13).
+
+### 2 Kings 6:17, 21 now ingested
+
+In [[The Blinded Arameans]] the fire is shown to Elisha's servant only when Elisha prays *Yahweh, please open his eyes,
+that he may see* (6:17). The Hebrew is *sûsîm wəreḵeḇ ʾēš*, *horses and chariotry of fire* — *ʾēš* in construct with
+*reḵeḇ* only, where 2:11 had *reḵeḇ-ʾēš wəsûsê ʾēš*, both nouns *of fire*; the pairing of *chariot* and *fire* as a
+phrase is still the WLC's only at 2:11 and 6:17 (Nahum 2:3, WLC 2:4, has the two words, of steel flashing on
+chariots). The army that came to take Elisha is *horses, chariots, and a great army* (6:14) and is *around the city*
+(6:15); the fire is *around Elisha* (6:17). It does nothing — the Syrians are stopped by blindness, not by fire — and
+the scene closes with the king of Israel calling Elisha *My father* (6:21). Joash will add the rest of the title over
+Elisha's deathbed (13:14). Source: stored WEB 2 Kings 2:11; 6:14–21; 13:14. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-12.
 
 ## Significance
 

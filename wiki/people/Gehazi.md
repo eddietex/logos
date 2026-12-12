@@ -93,7 +93,8 @@ He is at the king's court, *Gehazi the servant of the man of God*, telling *all 
 when the Shunammite comes in, and he speaks for her: *this is the woman, and this is her son, whom Elisha restored to
 life* (8:4–5). Whether 8:4–5 comes before or after 5:27 in time the text does not say, and the sentence on his
 *offspring forever* is not followed up anywhere in Kings (stored WEB). The servant of Dothan, *the servant of the man of
-God* (6:15), is not named; whether he is Gehazi, the text does not say.
+God* (6:15), is not named; whether he is Gehazi, the text does not say, and the wiki gives him his own page,
+[[Elisha's Servant (at Dothan)]].
 
 ## Timeline / key events
 
@@ -148,6 +149,7 @@ God* (6:15), is not named; whether he is Gehazi, the text does not say.
 - [[Sons of the Prophets]] — two of whom he invents, *from the hill country of Ephraim* (5:22)
 - [[Achan]] — who also took silver and a garment and hid them in his dwelling (Joshua 7:21)
 - [[Miriam]] — the other Israelite made *leprous, as white as snow* for an offense (Numbers 12:10)
+- [[Elisha's Servant (at Dothan)]] — the unnamed servant at Dothan (6:15–17); not identified with him
 
 ## Themes associated
 

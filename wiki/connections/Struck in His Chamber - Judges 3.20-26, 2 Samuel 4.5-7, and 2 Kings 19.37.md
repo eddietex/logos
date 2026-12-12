@@ -47,6 +47,12 @@ and 2 Kings 6:12 (WLC).
 Sennacherib's sons reach Ararat, and another son reigns (2 Kings 19:37). Rechab and Baanah escape from the house only to
 walk all night to the one man who will put them to death (2 Samuel 4:7–12).
 
+**2 Kings 6:12 now ingested.** The fourth verse with *ḥăḏar miškāḇ* in the WLC (all 39 files) is Ecclesiastes 10:20,
+*don't curse the rich in your bedroom: for a bird of the sky may carry your voice*; the phrase and its four uses have
+their own page, [[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]]. 2 Kings 6:12
+is no killing: what reaches the Syrian king's bedroom is a prophet's hearing. See [[The Blinded Arameans]]. Source:
+stored WEB Ecclesiastes 10:20; 2 Kings 6:12.
+
 ## Significance
 
 The texts do not cite one another. What they share is a type-scene: the king's privacy, the pretext that gets the

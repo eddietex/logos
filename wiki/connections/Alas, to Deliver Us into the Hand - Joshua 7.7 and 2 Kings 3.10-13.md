@@ -34,3 +34,14 @@ shall we do?* (6:15, ahead). Ten of the fifteen WLC verses with *ʾăhāh* addre
 no one; the two later ones are said to the prophet, and both are answered at once. See [[The Floating Axe Head]].
 Source: stored WEB Joshua 7:7; 2 Kings 3:10; 6:5, 15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12:
 *ʾăhāh* (162) in fifteen verses, with *ʾăḏōnāy* (136) in ten, with *ʾāḏôn* (113) only 2 Kings 6:5, 15.
+
+## 2 Kings 6:15 — *Alas, my master! What shall we do?*
+
+Now ingested. At Dothan [[Elisha's Servant (at Dothan)]] sees the Syrian army around the city and cries *ʾĂhāh ʾăḏōnî
+ʾêḵâ naʿăśeh* (6:15). Jehoram's *Alas* in the dry wilderness ended *Yahweh has called these three kings together to
+deliver them into the hand of Moab* (3:10); the servant's ends in a question. He is answered with Deuteronomy's word for
+the man who sees *horses, chariots, and a people more than you*, *Don't be afraid* (6:16; Deuteronomy 20:1), and with
+sight: his eyes are opened to the horses and chariots of fire (6:17). Of the three *Alas* cries in Kings, the king's
+blames Yahweh, and the two servants' are answered by the prophet. See [[The Blinded Arameans]] and
+[[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]]. Source: stored WEB Deuteronomy 20:1;
+2 Kings 3:10; 6:15–17.

@@ -415,6 +415,17 @@ states the rule. See [[The Shunammite's Son]] and
 [[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]. Source: stored WEB Genesis 18:1–14; 2 Kings
 4:8–17; Exodus 26:35; 40:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *A great feast* — 2 Kings 6:22–23
+
+Elisha's order is the minimum, *Set bread and water before them, that they may eat and drink, and go to their master*
+(6:22); the king of Israel gives *a great feast*, *kērâ gəḏôlâ* — *kērâ* only here in the WLC — and sends them away
+(6:23). The guests are an army sent to seize the prophet. The meal is what ends the raids: *So the bands of Syria
+stopped raiding the land of Israel*. Israel's later release of Judah's captives at Oded's word — clothed, fed, given
+drink, carried on donkeys — follows the same course (2 Chronicles 28:15). See [[The Blinded Arameans]] and
+[[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB 2 Kings 6:22–23. WEB
+2 Chronicles 28:15 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -519,6 +530,7 @@ states the rule. See [[The Shunammite's Son]] and
 - [[Elijah and Obadiah]] — 1 Kings 18:4, 13, 19; a hundred prophets fed bread and water in caves; the prophets *who
   eat at Jezebel's table*.
 - [[The Shunammite's Son]] — 2 Kings 4:8–17; bread whenever he passes; *a little room on the roof*; *What is to be done for you?*
+- [[The Blinded Arameans]] — 2 Kings 6:22–23; *Set bread and water before them*; *a great feast* for an enemy army.
 
 ## Related themes
 

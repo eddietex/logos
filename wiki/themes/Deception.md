@@ -751,6 +751,17 @@ prophet's door (5:24). The second lie is answered at once: *Didn't my heart go w
 deceivers, he is judged for it in the same scene. See [[Gehazi's Greed]] and
 [[Taken and Hidden - Achan's Tent and Gehazi's House]]. Source: stored WEB 1 Kings 2:36, 42; 2 Kings 4:1, 38; 5:20–27.
 
+### *This is not the way, neither is this the city* — 2 Kings 6:19
+
+Elisha to the blinded army: *This is not the way, neither is this the city. Follow me, and I will bring you to the man
+whom you seek* (6:19). Whether this is a lie, the text does not say. Read as true clause by clause, they are off their
+road, they will not take him in this city, and he does bring them to the man they seek, himself; read as a ruse, it is
+the war-story trick of Jael's *Come, and I will show you the man whom you seek* (Judges 4:22). The law curses *he who
+leads the blind astray on the road* (Deuteronomy 27:18); whether that bears on 6:19 is a reader's question, not the
+text's. See [[The Blinded Arameans]] and
+[[The Man Whom You Seek - Judges 4.22, 2 Samuel 17.3, and 2 Kings 6.19]]. Source: stored WEB Deuteronomy 27:18;
+Judges 4:22; 2 Kings 6:19.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -1028,6 +1039,7 @@ deceivers, he is judged for it in the same scene. See [[Gehazi's Greed]] and
   the arrow not.
 - [[Gehazi's Greed]] — 2 Kings 5:22, 25; *My master has sent me*; *Your servant went nowhere*; *Didn't my heart go
   with you?*
+- [[The Blinded Arameans]] — 2 Kings 6:19; *This is not the way, neither is this the city*.
 
 ## Related themes
 

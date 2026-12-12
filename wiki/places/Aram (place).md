@@ -120,6 +120,15 @@ equal, and the king of Israel fears a pretext for war (5:5–7). The chapter is 
 [[House of Rimmon]] (5:18). See [[Naaman Healed]]. Source: stored WEB 2 Kings 5:1–18; 13:17. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The bands of Syria stopped raiding* — 2 Kings 6:8–23
+
+*The king of Syria was at war against Israel* (6:8): a standing war of camps and ambushes, each one foiled by the
+prophet's warning (6:9–10). The king sends *horses, chariots, and a great army* to Dothan to take Elisha (6:14); it is
+blinded, led to Samaria, fed, and sent back *to their master* (6:18–23). *So the bands of Syria stopped raiding the land
+of Israel* (6:23) — the *bands*, *gəḏûḏîm*, that had carried off Naaman's little maiden (5:2). The next verse brings Ben
+Hadad and *all his army* against Samaria (6:24); the text does not reconcile the two. See [[The Blinded Arameans]].
+Source: stored WEB 2 Kings 5:2; 6:8–24.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -136,6 +145,8 @@ equal, and the king of Israel fears a pretext for war (5:5–7). The chapter is 
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–11; *three years without war*; *push the Syrians*.
 - [[The Death of Ahab]] — 1 Kings 22:31–35; the king of Syria's captains; *facing the Syrians*.
 - [[Naaman Healed]] — 2 Kings 5:1–19; *Syria*; its bands, its commander, its king, and the house of Rimmon.
+- [[The Blinded Arameans]] — 2 Kings 6:8–23; *the king of Syria was at war against Israel*; *the bands of Syria stopped
+  raiding the land of Israel*
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -159,3 +170,5 @@ equal, and the king of Israel fears a pretext for war (5:5–7). The chapter is 
   [[The Death of Ahab]]
 - Its bands carry off an Israelite girl; its commander is healed in the Jordan and confesses Yahweh — 2 Kings 5:1–19,
   [[Naaman Healed]]
+- Its king's camps betrayed by Elisha's warnings; its army sent to Dothan, blinded, led to Samaria, fed, and sent
+  home; its raiding bands stop — 2 Kings 6:8–23, [[The Blinded Arameans]]

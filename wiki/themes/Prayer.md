@@ -720,6 +720,14 @@ without prayer, did nothing (4:31). See [[The Shunammite's Son]] and
 [[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]. Source: stored WEB 1 Kings
 17:20–22; 18:42; 2 Kings 4:31–35. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Elisha prayed* — 2 Kings 6:17–20
+
+Three prayers in four verses, two with *wayyiṯpallēl*, *he prayed*: for the servant, *Yahweh, please open his eyes, that
+he may see* (6:17); against the army, *Please strike this people with blindness* (6:18); and for the army, *Yahweh, open
+these men's eyes, that they may see* (6:20). Each is answered in its own words — *Yahweh opened*, *He struck them*,
+*Yahweh opened* — and *according to Elisha's word* (6:18). The prophet who at the Shunammite's bed *prayed* behind a shut
+door (4:33) prays here in the open, and for the enemy as well as for his own. See [[The Blinded Arameans]]. Source: stored WEB 2 Kings 6:8–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -978,6 +986,8 @@ without prayer, did nothing (4:31). See [[The Shunammite's Son]] and
 - [[The Drought Ends]] — 1 Kings 18:42; *bowed himself down on the earth, and put his face between his knees*; no
   words given.
 - [[The Shunammite's Son]] — 2 Kings 4:33; *shut the door on them both, and prayed to Yahweh*.
+- [[The Blinded Arameans]] — 2 Kings 6:17–20; *Yahweh, please open his eyes*; *Please strike this people with
+  blindness*; *open these men's eyes*.
 
 ## Related themes
 

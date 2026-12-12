@@ -249,6 +249,26 @@ prayer and no word of Yahweh is quoted; it is his fourth throw, after Moses' tre
 [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB Exodus 15:25; 2 Kings 2:2–6;
 4:41; 6:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Those who are with us are more* — 2 Kings 6:8–23
+
+*The man of God* warns the king of Israel where the Syrians will camp, *not once or twice*, until the king of Syria's
+servants tell him *Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in your
+bedroom* (6:9–12) — what Naaman was sent to learn, *he shall know that there is a prophet in Israel* (5:8). An army is
+sent to Dothan to take him. To his frightened servant he says *Don't be afraid; for those who are with us are more than
+those who are with them*, in the terms of Deuteronomy 20:1, and prays three times: that the young man's eyes be opened,
+and *the mountain was full of horses and chariots of fire around Elisha*; that the Syrians be struck *with blindness*,
+*sanwērîm*, the word of Sodom's door (Genesis 19:11); and, after leading them to Samaria with *This is not the way,
+neither is this the city*, that their eyes be opened (6:16–20). The king of Israel calls him *My father*, the title
+Elisha gave Elijah (2:12), and asks *shall I strike them?*; he forbids it — *Set bread and water before them* — and the
+raids stop (6:21–23). He sees the fire without being shown it, and never says what he sees. See
+[[The Blinded Arameans]], [[Elisha's Servant (at Dothan)]],
+[[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]],
+[[Struck with Blindness - Genesis 19.11 and 2 Kings 6.18]],
+[[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]],
+[[The Man Whom You Seek - Judges 4.22, 2 Samuel 17.3, and 2 Kings 6.19]], and
+[[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB Genesis 19:11;
+Deuteronomy 20:1; 2 Kings 2:12; 5:8; 6:8–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -287,6 +307,9 @@ He tells Hazael he will be king over Syria
   Naaman's leprosy — 2 Kings 5:25–27, [[Gehazi's Greed]]
 - Goes with the sons of the prophets to the Jordan to build; makes a borrowed axe head float with a stick; *Take it* —
   2 Kings 6:1–7, [[The Floating Axe Head]]
+- Warns the king of Israel of the Syrian camps; named by a Syrian servant as hearing the king's bedroom; surrounded at
+  Dothan; *Don't be afraid*; prays the servant's eyes open, the army blind, and its eyes open in Samaria; forbids the
+  king to strike them; *Set bread and water before them* — 2 Kings 6:8–23, [[The Blinded Arameans]]
 
 ## Appears in
 
@@ -368,6 +391,14 @@ He tells Hazael he will be king over Syria
 - [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]
 - [[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]]
 - [[The Iron Fell from the Wood - Deuteronomy 19.5 and 2 Kings 6.5-6]]
+- [[The Blinded Arameans]] — 2 Kings 6:8–23; *the prophet who is in Israel*; *Don't be afraid*; *Yahweh, please open his
+  eyes*; *This is not the way*; *My father*; *Set bread and water before them*.
+- [[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]]
+- [[Struck with Blindness - Genesis 19.11 and 2 Kings 6.18]]
+- [[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]]
+- [[The Man Whom You Seek - Judges 4.22, 2 Samuel 17.3, and 2 Kings 6.19]]
+- [[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]]
+- [[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]
 
 ## Related people
 
@@ -390,6 +421,9 @@ He tells Hazael he will be king over Syria
 - [[Shunammite's Son]] — the child he raises (4:34–35)
 - [[Naaman the Syrian]] — whom he sends to the Jordan, and from whom he will take nothing (5:8–19)
 - [[Israelite Maiden (of Naaman's house)]] — who names him *the prophet who is in Samaria* (5:3)
+- [[Elisha's Servant (at Dothan)]] — *Alas, my master! What shall we do?*; his eyes opened at Elisha's prayer (6:15–17)
+- [[King of Syria (of Naaman's time)]] — who plans his camps against Israel, learns that Elisha tells his words, and
+  sends an army to Dothan to take him (6:8–14)
 
 ## Themes associated
 
@@ -419,3 +453,5 @@ He tells Hazael he will be king over Syria
 - [[Life and Death]]
 - [[Famine and Plenty]]
 - [[Festivals and First Fruits]]
+- [[Compassion and Mercy]]
+- [[Deception]]

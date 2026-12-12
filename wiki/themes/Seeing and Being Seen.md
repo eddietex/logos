@@ -644,6 +644,18 @@ the ascension are *looking* when he is taken up (Acts 1:9–11). See [[Elijah Ta
 [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]. Source: stored WEB 2 Kings 2:7–12; 6:17.
 WEB Acts 1:9–11 checked at bible-api.com, 2026-12-12.
 
+### *Open his eyes, that he may see* — 2 Kings 6:13–21
+
+The Dothan story is built on sight. The king of Syria sends men to *Go and see where he is* (6:13); Elisha's servant
+sees the army *around the city* and not the fire around Elisha until Elisha prays, *Yahweh, please open his eyes, that
+he may see* (6:15–17); the army is struck with *sanwērîm*, the blindness of Sodom's door (Genesis 19:11), and led to
+Samaria, where *Yahweh, open these men's eyes, that they may see* shows them *they were in the middle of Samaria*
+(6:18–20); and the king of Israel, *when he saw them*, wants to strike (6:21). Elisha alone sees throughout, and never
+says what. The opening of eyes adds nothing that was not there — as with Hagar's well (Genesis 21:19). See
+[[The Blinded Arameans]], [[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]], and
+[[Struck with Blindness - Genesis 19.11 and 2 Kings 6.18]]. Source: stored WEB Genesis 19:11; 21:19; 2 Kings 6:8–23.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
   them*; *Ahithophel saw*.
@@ -1021,6 +1033,8 @@ WEB Acts 1:9–11 checked at bible-api.com, 2026-12-12.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *so that you won't be recognized*; *Ahijah could not see*.
 - [[Elijah and Obadiah]] — 1 Kings 18:1–17; *Go, show yourself to Ahab*; *he recognized him*; *when Ahab saw Elijah*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:10–12; *If you see me when I am taken*; *Elisha saw it*; *He saw him no more*.
+- [[The Blinded Arameans]] — 2 Kings 6:13–21; *Go and see where he is*; *open his eyes, that he may see*; *strike this
+  people with blindness*; *in the middle of Samaria*.
 
 ## Related themes
 

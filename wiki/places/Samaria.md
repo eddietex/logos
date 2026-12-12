@@ -146,6 +146,15 @@ house at whose door Naaman stands with his horses and chariots (5:9) is not plac
 5:3 and 5:8. See [[Naaman Healed]].
 Source: stored WEB 2 Kings 2:25; 5:3–9.
 
+### *In the middle of Samaria* — 2 Kings 6:19–23
+
+Elisha leads the Syrian army, blinded at Dothan, *to Samaria*, and prays there that their eyes be opened: *behold, they
+were in the middle of Samaria*, *bəṯôḵ šōmərôn* (6:19–20). The force sent to take one man in a small town finds itself
+inside the capital, before the king of Israel, who asks *shall I strike them?* (6:21). Ben Hadad once ordered the men
+coming out of this city taken alive, *for peace* or *for war*, and they killed his army instead (1 Kings 20:17–20); now
+Syrians brought into it alive are given *a great feast* and sent home (6:22–23). The next verse begins the siege of the city by Ben Hadad (6:24). See
+[[The Blinded Arameans]]. Source: stored WEB 1 Kings 20:17–20; 2 Kings 6:19–24.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -170,6 +179,7 @@ Source: stored WEB 2 Kings 2:25; 5:3–9.
 - [[Jehoram King of Israel]] — 2 Kings 3:1; *began to reign over Israel in Samaria*.
 - [[The Campaign Against Moab]] — 2 Kings 3:6; *King Jehoram went out of Samaria*.
 - [[Naaman Healed]] — 2 Kings 5:3; *the prophet who is in Samaria*.
+- [[The Blinded Arameans]] — 2 Kings 6:19–23; *He led them to Samaria*; *in the middle of Samaria*; the feast
 
 ## Related places
 
@@ -207,3 +217,5 @@ Source: stored WEB 2 Kings 2:25; 5:3–9.
 - [[The Campaign Against Moab]] — Jehoram musters Israel from Samaria against Moab (2 Kings 3:6).
 - Named by a captive girl as the prophet's city; Naaman comes to Elisha's door, by implication there — 2 Kings 5:3–9,
   [[Naaman Healed]]
+- Elisha leads the blinded Syrian army into the city; their eyes are opened; the king of Israel feeds them and sends
+  them home — 2 Kings 6:19–23, [[The Blinded Arameans]]

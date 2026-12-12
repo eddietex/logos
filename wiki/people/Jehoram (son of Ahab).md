@@ -88,6 +88,20 @@ prophet steps in for the king's sake, or for Naaman's. See [[Naaman Healed]] and
 [[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]]. Source: stored WEB Deuteronomy
 32:39; 1 Samuel 2:6; 2 Kings 3:1, 13; 5:3–8; 9:24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *My father, shall I strike them?* — 2 Kings 6:8–23
+
+*The king of Israel* of the Syrian wars is again unnamed, and is filed here on the same terms as at 5:7. *The man of
+God* sends him word where the Syrians lie in wait, and *the king of Israel sent to the place … and he saved himself
+there, not once or twice* (6:9–10): this king, unlike at 3:13, acts on the prophet's word. When Elisha leads the blinded
+army into Samaria, the king asks *My father, shall I strike them? Shall I strike them?* (6:21) — *ʾāḇî*, the title
+Elisha gave Elijah (2:12) and Joash will give Elisha (13:14), from the king who was told *What have I to do with you?*
+(3:13). The doubled *hāʾakkeh ʾakkeh* is in the WLC only here. Forbidden — *Would you strike those whom you have taken
+captive with your sword and with your bow?* — he does more than he is told: Elisha said *bread and water*, and *he
+prepared a great feast for them* (6:22–23). Ahab his father was condemned by a prophet for letting the king of Syria go
+(1 Kings 20:42); the son is forbidden by a prophet to strike the king of Syria's army. See [[The Blinded Arameans]] and
+[[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB 1 Kings 20:42; 2 Kings
+2:12; 3:13; 6:8–23; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -97,6 +111,8 @@ prophet steps in for the king's sake, or for Naaman's. See [[Naaman Healed]] and
   parents' prophets; the land ruined; withdraws from Kir Hareseth — 2 Kings 3:4–27, [[The Campaign Against Moab]]
 - Very likely *the king of Israel* who reads Naaman's letter and tears his clothes, *Am I God?* — 2 Kings 5:5–8,
   [[Naaman Healed]]
+- Very likely *the king of Israel*, not named, warned by Elisha of the Syrian camps; *My father, shall I strike them?*;
+  forbidden, gives the blinded army a great feast and sends it home — 2 Kings 6:9–23, [[The Blinded Arameans]]
 
 ## Appears in
 
@@ -116,6 +132,9 @@ prophet steps in for the king's sake, or for Naaman's. See [[Naaman Healed]] and
 - [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]
 - [[Naaman Healed]] — 2 Kings 5:5–8; not named; *Am I God, to kill and to make alive?*
 - [[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]]
+- [[The Blinded Arameans]] — 2 Kings 6:9–23; not named; *My father, shall I strike them? Shall I strike them?*; *a great
+  feast*.
+- [[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]
 
 ## Related people
 
@@ -140,3 +159,4 @@ prophet steps in for the king's sake, or for Naaman's. See [[Naaman Healed]] and
 - [[Idolatry]]
 - [[Sin]]
 - [[War]]
+- [[Hospitality]]

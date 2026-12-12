@@ -14,6 +14,7 @@ tags: [connection]
   ingested.
 - [[Through Wisdom a House Is Built]] — Proverbs 24:17–18.
 - [[Care for the Neighbor and Ordered Distinctions]] — Deuteronomy 22:1–4, the law restated for *"your brother"*.
+- [[The Blinded Arameans]] — 2 Kings 6:21–23, bread and water for a captured enemy army.
 
 ## Analysis
 
@@ -100,6 +101,19 @@ you good for that which you have done to me today* (24:19). David's own reason i
 cite help owed to an enemy; he refuses because Saul is *Yahweh's anointed* (24:6, 10). See [[David Spares Saul at En Gedi]].
 Source: stored WEB Exodus 23:4–5; Proverbs 25:21–22; 1 Samuel 24:6, 10, 19. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
+
+### *Set bread and water before them* — 2 Kings 6:21–23
+
+Kings narrates what Proverbs 25:21 commands, without citing it. The king of Israel has a Syrian army, blinded and led
+into Samaria, at his mercy, and asks Elisha *shall I strike them?* Elisha: *You shall not strike them … Set bread and
+water before them, that they may eat and drink, and go to their master* (6:21–22). Proverbs' *give him food to eat … give
+him water to drink*, *haʾăḵilēhû leḥem … hašqēhû māyim*, and Elisha's *leḥem wāmayim … wəyōʾḵəlû wəyištû* share *bread*
+and *water* and the eating and drinking, not the form of the verbs (WLC). The king gives *a great feast* (6:23); Kings
+reports no coals and no reward, only the result, *So the bands of Syria stopped raiding the land of Israel*. Elisha's
+stated reason is not that they are enemies to be loved but that the king did not take them, *with your sword and with
+your bow* (6:22). See [[The Blinded Arameans]] and
+[[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB Proverbs 25:21–22;
+2 Kings 6:21–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Significance
 

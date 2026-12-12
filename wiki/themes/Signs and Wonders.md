@@ -398,6 +398,15 @@ into something gone wrong, after Marah's tree, Jericho's salt, and Gilgal's meal
 [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]. Source: stored WEB Exodus 15:25; Deuteronomy
 11:4; 2 Kings 4:41; 6:5–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Horses and chariots of fire* — 2 Kings 6:17–20
+
+The wonders at Dothan are all of sight: *the mountain was full of horses and chariots of fire around Elisha*, seen
+when the servant's eyes are opened (6:17); the army struck *with blindness* (6:18); and its eyes opened in Samaria
+(6:20). The fire does nothing — no chariot moves, no Syrian is burned — and the war is ended by a meal. The *chariot of
+fire* is otherwise only Elijah's (2:11). See [[The Blinded Arameans]] and
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]. Source: stored WEB 2 Kings 2:11;
+6:17–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -526,6 +535,8 @@ into something gone wrong, after Marah's tree, Jericho's salt, and Gilgal's meal
 - [[Death in the Pot]] — 2 Kings 4:41; meal thrown into the pot; *there was nothing harmful in the pot*.
 - [[A Hundred Men Fed]] — 2 Kings 4:43–44; twenty loaves made enough for a hundred, *according to Yahweh's word*.
 - [[The Floating Axe Head]] — 2 Kings 6:6; a stick thrown into the Jordan; *made the iron float*.
+- [[The Blinded Arameans]] — 2 Kings 6:17–20; the mountain full of horses and chariots of fire; the army blinded and its
+  eyes opened.
 
 ## Related themes
 

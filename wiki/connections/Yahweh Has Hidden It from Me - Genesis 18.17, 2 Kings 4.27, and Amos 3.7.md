@@ -11,8 +11,8 @@ tags: [connection]
   I do?"* (stored WEB)
 - [[The Shunammite's Son]] — **2 Kings 4:27** — *Leave her alone; for her soul is troubled within her; and Yahweh has
   hidden it from me, and has not told me* (stored WEB)
-- [[Gehazi's Greed]] — **2 Kings 5:26**; and **6:12** *(not yet ingested; stored WEB)* — *Didn't my heart go with you, when the man turned from his
-  chariot to meet you?*; *Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in
+- [[Gehazi's Greed]] — **2 Kings 5:26**; and [[The Blinded Arameans]] — **6:12** — *Didn't my heart go with you, when
+  the man turned from his chariot to meet you?*; *Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in
   your bedroom*
 - **Amos 3:7** *(not yet ingested; WEB checked)* — *Surely the Lord Yahweh will do nothing, unless he reveals his
   secret to his servants the prophets*
@@ -60,3 +60,13 @@ go with you, when the man turned from his chariot to meet you?* (5:25–26). The
 Yahweh told him; it gives no formula of revelation, only the question. Between 4:27 and 5:26 the narrator shows both
 sides of the prophet's knowledge within two chapters. See [[Gehazi]] and [[Prophecy and Vision]]. Source: stored WEB
 2 Kings 4:27; 5:25–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 6:12 now ingested
+
+In [[The Blinded Arameans]] the prophet's knowledge is reported by an enemy: *Elisha, the prophet who is in Israel, tells
+the king of Israel the words that you speak in your bedroom* (6:12). The narrator shows only the result — *the man of
+God sent to the king of Israel* (6:9) — and, again, no formula of revelation. Where 4:27 had Yahweh hiding and 5:26 had
+the prophet's *heart* going, 6:12 has a foreign king's servant crediting the prophet with what Amos says Yahweh does,
+revealing *his secret to his servants the prophets* (Amos 3:7). See
+[[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]]. Source: stored WEB 2 Kings
+6:9–12. WEB Amos 3:7 checked at bible-api.com, 2026-12-12.

@@ -1456,6 +1456,17 @@ besieged wall, a burnt offering, *great wrath against Israel*, and withdrawal (3
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB Deuteronomy
 20:19; 2 Kings 3:4–27.
 
+### *Would you strike those whom you have taken captive?* — 2 Kings 6:8–23
+
+A war of camps and ambushes, *not once or twice* foiled by a prophet's warning (6:8–10); an army sent by night against
+one man (6:14); the law's case of *horses, chariots, and a people more than you*, answered in the law's words, *Don't be
+afraid* (6:15–16; Deuteronomy 20:1); and captives in the capital. Elisha forbids the king to kill them: *Would you strike
+those whom you have taken captive with your sword and with your bow?* (6:22) — and the war ends, for a time, at a feast:
+*So the bands of Syria stopped raiding the land of Israel* (6:23). The next verse is a siege (6:24). See
+[[The Blinded Arameans]], [[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]], and
+[[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]]. Source: stored WEB Deuteronomy 20:1;
+2 Kings 6:8–24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1740,6 +1751,8 @@ besieged wall, a burnt offering, *great wrath against Israel*, and withdrawal (3
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:45; *his might that he showed, and how he fought*.
 - [[The Campaign Against Moab]] — 2 Kings 3:4–27; *I am as you are*; *fell every good tree*; *Moab, to the plunder!*;
   the siege broken off.
+- [[The Blinded Arameans]] — 2 Kings 6:8–23; camps betrayed; Dothan surrounded; *Don't be afraid*; captives spared; the
+  raids stop.
 
 ## Related themes
 

@@ -233,6 +233,26 @@ of Yahweh is quoted. See [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and La
 [[The Iron Fell from the Wood - Deuteronomy 19.5 and 2 Kings 6.5-6]], and
 [[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]].
 
+[[The Blinded Arameans]] (6:8–23) opens the Syrian wars. [[King of Syria (of Naaman's time)]], unnamed, plans his
+camps against Israel, and *the man of God* warns *the king of Israel*, very likely [[Jehoram (son of Ahab)]], *not once
+or twice* (6:8–10) — *hizhîr*, *warned*, the verb of Ezekiel's watchman. The Syrian king's heart is *storm-tossed*, and
+his servant names the leak: *Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in
+your bedroom* — *ḥăḏar miškāḇ*, otherwise the room of Pharaoh's frogs, of Ish-bosheth's murder, and of the Preacher's
+bird (6:11–12). An army is sent by night to take Elisha at [[Dothan]], the town of Joseph's sale (6:13–14).
+[[Elisha's Servant (at Dothan)]] cries *Alas, my master! What shall we do?*; Elisha answers in Deuteronomy's words for
+the man who sees *horses, chariots, and a people more than you*, *Don't be afraid* (Deuteronomy 20:1), and prays:
+*Yahweh, please open his eyes, that he may see* — *the mountain was full of horses and chariots of fire around Elisha*
+(6:15–17). The army is struck with *sanwērîm*, *blindness*, the word otherwise only of Sodom's door (Genesis 19:11), told
+*This is not the way, neither is this the city*, and led to [[Samaria]], where its eyes are opened (6:18–20). The king
+asks *My father, shall I strike them?*; Elisha forbids it, *Set bread and water before them*; the king gives *a great
+feast* and sends them home, *So the bands of Syria stopped raiding the land of Israel* (6:21–23) — followed at once by
+Ben Hadad's siege (6:24), flagged. See [[Struck with Blindness - Genesis 19.11 and 2 Kings 6.18]],
+[[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]],
+[[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]],
+[[The Man Whom You Seek - Judges 4.22, 2 Samuel 17.3, and 2 Kings 6.19]],
+[[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]], and
+[[Captives Fed and Sent Home - 2 Kings 6.21-23 and 2 Chronicles 28.8-15]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -270,7 +290,7 @@ merge, or reorder them freely.
 - [x] [[Naaman Healed]] — 2 Kings 5:1–19
 - [x] [[Gehazi's Greed]] — 2 Kings 5:20–27
 - [x] [[The Floating Axe Head]] — 2 Kings 6:1–7
-- [ ] The Blinded Arameans — 2 Kings 6:8–23
+- [x] [[The Blinded Arameans]] — 2 Kings 6:8–23
 - [ ] Famine in Besieged Samaria — 2 Kings 6:24–7:2
 - [ ] The Lepers and the Lifting of the Siege — 2 Kings 7:3–20
 - [ ] The Shunammite's Land Restored — 2 Kings 8:1–6
@@ -322,13 +342,15 @@ merge, or reorder them freely.
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
   *his flesh was restored like the flesh of a little child* (5:3–14)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
-  spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26)
+  spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26); *the words that you speak in your bedroom* (6:12)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12)
-- [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15)
+- [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
+  not strike them* (6:22)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18)
-- [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27)
-- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6)
+- [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
+  surrounded, captives spared, the raids ended (6:8–23)
+- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
   master! For it was borrowed* (6:5)
@@ -337,11 +359,12 @@ merge, or reorder them freely.
   changes of clothing; *I will receive none* (5:5, 15–16); two talents taken by a lie; *Is it a time to receive money?*
   (5:20–26)
 - [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
-- [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10)
+- [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10); *a great feast* for an enemy army (6:23)
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
 - [[Holiness]] — *a holy man of God* (4:9)
 - [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35); *there is death in the pot!* (4:40)
-- [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33)
+- [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33); *Yahweh, please open his eyes*; *strike this
+  people with blindness* (6:17–20)
 - [[Mourning and Lament]] — *her soul is troubled within her* (4:27)
 - [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
   twenty loaves for a hundred men, *and had some left over* (4:42–44)
@@ -350,11 +373,14 @@ merge, or reorder them freely.
   as snow* (5:27)
 - [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
-- [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25)
+- [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
+  the city* (6:19)
 - [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20)
 - [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5)
 - [[Theft and Restitution]] — a borrowed iron lost in the owner's absence (6:5; Exodus 22:14)
+- [[Seeing and Being Seen]] — *Go and see where he is*; *open his eyes, that he may see*; *in the middle of Samaria*
+  (6:13–20)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -364,12 +390,14 @@ merge, or reorder them freely.
 - [[Baal Zebub]] — *the god of Ekron* (1:2)
 - [[Captains of Fifty (of Ahaziah's time)]] — two consumed by fire; the third kneels and is spared (1:9–15)
 - [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17); twelve years; evil, *but not like his father*; puts
-  away the pillar of Baal (3:1–3); very likely *the king of Israel*, not named, who tears his clothes, *Am I God?* (5:7)
+  away the pillar of Baal (3:1–3); very likely *the king of Israel*, not named, who tears his clothes, *Am I God?* (5:7),
+  and who asks *My father, shall I strike them?* and feasts the Syrians (6:21–23)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
   in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
-  you?* (5:26); *I will go*; *Where did it fall?*; makes the iron float (6:3–7)
+  you?* (5:26); *I will go*; *Where did it fall?*; makes the iron float (6:3–7); warns the king; *Don't be afraid*; prays for sight and
+  blindness; *Set bread and water before them* (6:9–22)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
@@ -385,12 +413,15 @@ merge, or reorder them freely.
 - [[Naaman the Syrian]] — *captain of the army of the king of Syria … but he was a leper*; healed in the Jordan; *See
   now, I know* (5:1–19); gets down from his chariot for Gehazi, and gives him two talents (5:21–23)
 - [[Israelite Maiden (of Naaman's house)]] — *a little maiden*, captive; *the prophet who is in Samaria* (5:2–4)
-- [[King of Syria (of Naaman's time)]] — sends the letter; worships in the house of Rimmon (5:5–6, 18)
+- [[King of Syria (of Naaman's time)]] — sends the letter; worships in the house of Rimmon (5:5–6, 18); at war with
+  Israel, sends an army to Dothan to take Elisha (6:8–14), filed here, not identified by the text
+- [[Elisha's Servant (at Dothan)]] — *Alas, my master! What shall we do?*; his eyes opened to the fire (6:15–17)
 - [[Rimmon (deity)]] — *the house of Rimmon* (5:18)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
-- [[Samaria]] — the upper room; *the king of Samaria* (1:2–3); *the prophet who is in Samaria* (5:3)
+- [[Samaria]] — the upper room; *the king of Samaria* (1:2–3); *the prophet who is in Samaria* (5:3); *in the middle of
+  Samaria* (6:20)
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
 - [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
@@ -398,7 +429,8 @@ merge, or reorder them freely.
 - [[Carmel (mountain)]] — where the Shunammite finds the man of God (4:25)
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
-- [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2)
+- [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2); whose bands stop raiding (6:23)
+- [[Dothan]] — *Behold, he is in Dothan*; surrounded by night (6:13–14)
 - [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
   water* (6:2–6)
 - [[Damascus]] — *the rivers of Damascus* (5:12)

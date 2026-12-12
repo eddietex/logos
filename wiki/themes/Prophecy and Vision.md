@@ -683,6 +683,18 @@ same knowledge of what is said out of sight returns at 6:12. See [[Gehazi's Gree
 [[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]. Source: stored WEB 2 Kings 4:27;
 5:25–26; 6:12.
 
+### *The words that you speak in your bedroom* — 2 Kings 6:9–12
+
+Elisha's knowledge here is military intelligence: *Beware that you not pass this place; for the Syrians are coming down
+there* (6:9), and *the king of Israel … saved himself there, not once or twice* (6:10). The verb, *hizhîr*, *warned*, is
+in fourteen of its nineteen WLC verses the work of Ezekiel's watchman (Ezekiel 3:17–21; 33:3–9). The Syrian king's
+servant names the source: *Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in
+your bedroom* (6:12) — the room the Preacher warns may have a bird in it (Ecclesiastes 10:20). See
+[[The Blinded Arameans]] and
+[[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]]. Source: stored WEB
+Ecclesiastes 10:20; 2 Kings 6:9–12. WEB Ezekiel 3:17 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -990,6 +1002,7 @@ same knowledge of what is said out of sight returns at 6:12. See [[Gehazi's Gree
 - [[A Hundred Men Fed]] — 2 Kings 4:43–44; *for Yahweh says, "They will eat, and will have some left over"*;
   *according to Yahweh's word*.
 - [[Gehazi's Greed]] — 2 Kings 5:26; *Didn't my heart go with you?*; the prophet's knowledge of what he did not see.
+- [[The Blinded Arameans]] — 2 Kings 6:9–12; *Beware*; *not once or twice*; *the words that you speak in your bedroom*.
 
 ## Related themes
 
