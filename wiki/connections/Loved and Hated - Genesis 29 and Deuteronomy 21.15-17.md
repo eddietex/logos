@@ -26,6 +26,8 @@ tags: [connection]
   generation on: *loved more*, then *hated*
 - Compare **Malachi 1:2–3; Romans 9:13** — *"I loved Jacob; but Esau I hated"*, the same idiom applied
   to God
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:9** — *Please let a double portion of your spirit be on me*: the firstborn's *pî šənayim* asked
+  of a master (stored WEB)
 
 ## Analysis
 
@@ -111,6 +113,13 @@ narrates it happening; **Genesis nowhere condemns it**, and the deathbed reason 
 Reuben's own conduct at 35:22, not Jacob's preference. **Whether the law is a rebuke of this household
 or simply describes a common situation is not decidable from either text**, and neither reading is
 adopted here.
+
+**The double portion outside the family — 2 Kings 2:9.** *Pî šənayim*, the share Deuteronomy 21:17 secures to the
+firstborn of the hated wife, is in the WLC as a share only there, at Zechariah 13:8 (*two parts*), and in Elisha's
+request of Elijah, *Please let a double portion of your spirit be on me*. The law's inheritance of goods becomes a
+disciple's inheritance of his master's spirit, and Elisha calls Elijah *My father* three verses later (2:12). See
+[[Elijah Taken Up to Heaven]] and [[Birthright and the Firstborn]]. Source: stored WEB Deuteronomy 21:17; 2 Kings 2:9–12. WEB Zechariah
+13:8 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

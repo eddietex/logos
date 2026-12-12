@@ -223,9 +223,38 @@ See [[Ahaziah Inquires of Baal Zebub]], [[No God in Israel - 1 Samuel 17.46, 1 K
 17:16; 18:38; 19:3, 7; 2 Kings 1:1–18. WEB Luke 9:54; Matthew 3:4; 2 Chronicles 21:12 checked at bible-api.com (`translation=web`), 2026-12-12.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Elijah went up by a whirlwind into heaven* — 2 Kings 2:1–14
+
+Kings tells his end first: *When Yahweh was about to take Elijah up by a whirlwind into heaven* (2:1). He walks with
+Elisha from Gilgal to Bethel, to Jericho, and to the Jordan, each stage introduced as Yahweh's sending, and three times
+tells Elisha *Please wait here*; three times Elisha swears *As Yahweh lives, and as your soul lives, I will not leave
+you* (2:2, 4, 6). The road runs Israel's entry under Joshua backwards, out of the land. At the river he rolls up the
+mantle he had wrapped his face in at Horeb and thrown on Elisha at the plow (1 Kings 19:13, 19), strikes the waters —
+*wayyak ʾeṯ-hammayim*, the words of Moses' rod at the Nile (Exodus 7:20) — and the two cross *on dry ground* (2:8).
+Across the Jordan, on the side where Moses died and was buried where *no man knows* (Deuteronomy 34:6), he makes his
+last offer, *Ask what I shall do for you, before I am taken from you*, and answers the request for *a double portion of
+your spirit* — the firstborn's share (Deuteronomy 21:17) — with his last words in Kings: *You have asked a hard thing.
+If you see me when I am taken from you, it will be so for you* (2:9–10).
+
+*As they continued on and talked, behold, a chariot of fire and horses of fire separated them, and Elijah went up by a
+whirlwind into heaven* (2:11). He does not die. The verb of his going, *lāqaḥ*, *take*, is the verb of Enoch, *God took
+him* (Genesis 5:24); the man who asked Yahweh to *take away my life* (1 Kings 19:4, the same verb) is taken without
+death. Elisha cries *My father, my father, the chariots of Israel and its horsemen!* (2:12) — a title that Joash will
+give Elisha in turn (13:14) — and takes up *Elijah's mantle that fell from him*, asking *Where is Yahweh, the God of
+Elijah?* (2:13–14). The search of 2:16–17 finds nothing, as Obadiah once feared (1 Kings 18:12).
+
+See [[Elijah Taken Up to Heaven]], [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]],
+[[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]],
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]],
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]],
+[[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]], and
+[[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]. Source: stored WEB Genesis 5:24; Exodus 7:20;
+Deuteronomy 21:17; 34:6; 1 Kings 18:12; 19:4, 13, 19; 2 Kings 2:1–17; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
-The whirlwind across the Jordan, and the mantle left to Elisha (2 Kings 2:1–14). Malachi closes the prophets with
+Malachi closes the prophets with
 *Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes* (Malachi 4:5, WEB
 checked); the Gospels take it up — John the Baptist with *a leather belt around his waist* (Matthew 3:4), *this is
 Elijah, who is to come* (Matthew 11:14) — and he stands with Moses at the Transfiguration (see
@@ -264,6 +293,9 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   known by his hair and leather belt; calls fire down on two captains and their fifties; goes down with the third and
   gives the king the sentence to his face; the king dies *according to Yahweh's word which Elijah had spoken* — 2 Kings
   1:1–18, [[Ahaziah Inquires of Baal Zebub]]
+- Walks with Elisha from Gilgal by Bethel and Jericho to the Jordan; strikes the river with his mantle and crosses on
+  dry ground; offers *Ask what I shall do for you*; taken up by a whirlwind into heaven as a chariot and horses of fire
+  part the two; his mantle falls to Elisha — 2 Kings 2:1–14, [[Elijah Taken Up to Heaven]]
 
 ## Appears in
 
@@ -321,6 +353,16 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]]
 - [[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]]
 - [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14; *Please wait here*; the Jordan struck with the mantle; *Ask what I
+  shall do for you*; *a chariot of fire and horses of fire*; *Elijah went up by a whirlwind into heaven*.
+- [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]
+- [[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]]
+- [[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]
+- [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]
+- [[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]]
+- [[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]]
+- [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]
+- [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]
 
 ## Related people
 
@@ -337,7 +379,9 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Elijah's Servant]] — sent up seven times to look toward the sea (18:43–44); left at Beersheba (19:3)
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the kings he is sent to anoint (19:15–16)
 - [[Elisha]] — *to be prophet in your place* (19:16); found at the plow, given the mantle, follows and serves him
-  (19:19–21)
+  (19:19–21); will not leave him, asks a double portion of his spirit, sees him taken, and takes up the mantle (2 Kings
+  2:1–14)
+- [[Sons of the Prophets]] — the companies at Bethel and Jericho who know he will be taken (2 Kings 2:3, 5, 7)
 - [[The Angel of Yahweh]] — who touches and feeds him under the broom bush (19:5–7)
 - [[Naboth the Jezreelite]] — whose blood he is sent to charge to Ahab (21:19)
 - [[Ahaziah (son of Ahab)]] — the king whose messengers he turns back, and to whose face he gives the sentence (2 Kings
@@ -364,3 +408,6 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[The Glory of God]]
 - [[Call and Election]]
 - [[Judgment]]
+- [[Walking with God]]
+- [[Birthright and the Firstborn]]
+- [[Mourning and Lament]]

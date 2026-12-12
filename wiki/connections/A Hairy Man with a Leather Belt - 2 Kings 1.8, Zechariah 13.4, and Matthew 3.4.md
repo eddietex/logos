@@ -30,7 +30,7 @@ allows both. The pairing *ʾēzôr ʿôr* is in the WLC only here.
 at birth (Genesis 25:25), and Zechariah's prophets who in the day of cleansing will be ashamed of their visions and
 *neither … wear a hairy mantle to deceive* (Zechariah 13:4). There the hairy mantle is the dress a prophet was known by,
 worn falsely. Elijah's own *ʾadderet* is the mantle he throws on Elisha (1 Kings 19:19), which divides the Jordan
-(2 Kings 2:8, 13–14, not yet ingested).
+(2 Kings 2:8, 13–14; [[Elijah Taken Up to Heaven]] and [[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]]).
 
 **John.** Malachi closes with Elijah sent *before the great and terrible day of Yahweh* (Malachi 4:5). Matthew and Mark
 introduce John the Baptist in the wilderness by his clothing before his food: *camel's hair, with a leather belt around

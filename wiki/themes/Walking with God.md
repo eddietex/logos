@@ -370,6 +370,15 @@ father measures a bad son by both parents; the next king of Israel is judged *no
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
 15:26; 22:43, 52. WEB 2 Kings 3:2 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC, 2026-12-12.
 
+### *As they continued on and talked* — 2 Kings 2:11
+
+*Hōləḵîm hālôḵ wəḏabbēr* — *going on walking and talking* — and in the walk the chariot comes. Enoch *walked with God,
+and he was not found, for God took him* (Genesis 5:24); Elijah is taken while walking with his disciple, on a road whose
+every stage is *Yahweh has sent me* (2:2, 4, 6). The verb is *hālaḵ* in the qal, not Enoch's *hiṯhallēḵ*, and the
+companion is a man, not God; the likeness is in the ending. See [[Elijah Taken Up to Heaven]] and
+[[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]. Source: stored WEB Genesis 5:24; 2 Kings 2:1–11. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -448,6 +457,7 @@ father measures a bad son by both parents; the next king of Israel is judged *no
   it*.
 - [[Ahaziah King of Israel]] — 1 Kings 22:52; *walked in the way of his father, and in the way of his mother, and in the
   way of Jeroboam*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:11; *as they continued on and talked*, and Elijah taken from the road.
 
 ## Related themes
 

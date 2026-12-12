@@ -23,8 +23,9 @@ tags: [connection]
 - [[Elijah at Horeb]] — **1 Kings 19:16** — *anoint Elisha the son of Shaphat of Abel Meholah to be prophet in your
   place*
 - [[The Call of Elisha]] — **1 Kings 19:21** — *Then he arose, and went after Elijah, and served him.*
-- **2 Kings 2:8–15** — the Jordan struck with the mantle and crossed *on dry ground*; *Please let a double portion of
-  your spirit be on me*; *The spirit of Elijah rests on Elisha* (WEB checked; *not yet ingested*)
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:8–14** — the Jordan struck with the mantle and crossed *on dry ground*; *Please let a double
+  portion of your spirit be on me*; Elisha strikes it again and crosses back (stored WEB); *The spirit of Elijah rests on
+  Elisha* follows at 2:15 (*not yet ingested*)
 - **2 Kings 3:11** — *Elisha the son of Shaphat, who poured water on the hands of Elijah, is here* (WEB checked; *not
   yet ingested*)
 
@@ -50,8 +51,11 @@ becomes the successor.
 | **the Jordan** | Israel crosses *on dry ground* near Jericho (Joshua 3:16–17) | the Jordan struck with the mantle, crossed *on dry ground*, toward Jericho (2 Kings 2:8, 14–15) |
 | **named by the service afterward** | *Joshua the son of Nun, Moses' servant* (Joshua 1:1) | *Elisha … who poured water on the hands of Elijah* (2 Kings 3:11) |
 
-The rows for 2 Kings 2 and 3 are from the WEB checked at bible-api.com, not yet ingested; they will be revised when
-2 Kings is.
+The 2 Kings 2:8–14 rows are now ingested ([[Elijah Taken Up to Heaven]]): Elijah's crossing is *on dry ground*, *beḥārāḇâ*, the word of
+Joshua 3:17, and Elisha's crossing back follows his oath *I will not leave you* (2:2, 4, 6), the verb of Yahweh's *I will
+not fail you nor forsake you* to Joshua (Joshua 1:5). The rows for 2:15 and 3:11 are from the WEB checked at
+bible-api.com and will be revised when those pericopes are. See
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]].
 
 **Limits.** Neither Kings nor the Pentateuch cites the other. *Šāraṯ* occurs about a hundred times in the WLC, most of
 them of sanctuary service, so the verb alone proves little; the likeness is in the sequence of attendant, mountain,

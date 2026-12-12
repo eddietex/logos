@@ -257,6 +257,16 @@ of the work. The text does not say whether there were sons between them, or how 
 [[Ahab King over Israel]], [[Abiram (son of Hiel)]], and [[Segub (son of Hiel)]]. Source: stored WEB Joshua 6:26;
 1 Kings 16:34.
 
+### *A double portion of your spirit* — 2 Kings 2:9
+
+*Pî šənayim*, the *double portion* the law secures to the firstborn even when he is the son of the hated wife
+(Deuteronomy 21:17), is what Elisha asks of Elijah: *Please let a double portion of your spirit be on me*. In the WLC the
+phrase as a share is otherwise only in Zechariah 13:8, *two parts*. Among the sons of the prophets Elisha asks to be the
+eldest son, the heir; three verses later he calls Elijah *My father* (2:12). The reading *twice Elijah's power* is
+reported, not adopted. See [[Elijah Taken Up to Heaven]] and [[Loved and Hated - Genesis 29 and Deuteronomy 21.15-17]]. Source: stored WEB
+Deuteronomy 21:17; 2 Kings 2:9–12. WEB Zechariah 13:8 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -429,6 +439,7 @@ of the work. The text does not say whether there were sons between them, or how 
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43, 51, 53; *swear to me first*; the elder bows to the younger.
 - [[The Death of Adonijah]] — 1 Kings 2:15, 22; *the kingdom was mine*; *he is my elder brother*.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *Abiram his firstborn … his youngest son Segub*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:9, 12; *a double portion of your spirit*, the firstborn's share; *My father, my father*.
 
 ## Related themes
 

@@ -43,13 +43,14 @@ scene. Elisha's crouch over the son also borrows the rest of Elijah's Carmel sce
 
 **Where they differ.** The second story is longer and harder: Elisha does not know at first (*Yahweh has hidden it
 from me*, 4:27), his staff fails (4:31), and the raising takes two attempts. The Shunammite is not a widow and not a
-foreigner; she does not confess. The double portion Elisha asked for (2 Kings 2:9, recalled, not checked) can be seen
-here as a doubling of Elijah's two miracles, though the text does not say so.
+foreigner; she does not confess. The double portion Elisha asked for (2 Kings 2:9, [[Elijah Taken Up to Heaven]]) can be seen
+here as a doubling of Elijah's two miracles, though the text does not say so; the phrase *pî šənayim* is the
+firstborn's share (Deuteronomy 21:17), and the wiki reads it as the heir's portion rather than twice the power.
 
 ## Significance
 
 - It shows Kings shaping Elisha's ministry as a reprise of Elijah's, a pattern that runs through the parted Jordan (2
-  Kings 2:8, 14), the widow's oil, and the raised son (recalled for 2 Kings 2; 2 Kings 4 WEB checked).
+  Kings 2:8, 14), the widow's oil, and the raised son (2 Kings 2 stored WEB; 2 Kings 4 WEB checked).
 - The pattern continues in the Gospels at Nain, where Jesus raises a widow's only son and *gave him to his mother*
   (Luke 7:11–17). See [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]].
 - See [[Elijah the Tishbite]], [[Widow of Zarephath (of Elijah's time)]], [[Widow of Zarephath's Son]],

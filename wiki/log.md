@@ -37212,3 +37212,93 @@ Lexical claims checked in the WLC (all 39 morphhb files): lemma 1176 (Baal Zebub
 Zechariah 13:4; Malachi 4:5; 1 Chronicles 10:13–14; 2 Chronicles 7:1; 16:12; 21:12; Matthew 3:4; 10:25; 11:14; 12:24;
 17:12–13; Mark 1:6; 3:22; Luke 1:17; 9:51–56; 11:15; Revelation 13:13; 20:9 checked at bible-api.com
 (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 2.1-14 — Elijah Taken Up to Heaven
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 2:1–14. Elijah's
+last walk from Gilgal by Bethel and Jericho to the Jordan, each stage *Yahweh has sent me*; *Please wait here* three times
+and Elisha's oath three times, *As Yahweh lives, and as your soul lives, I will not leave you*; the sons of the prophets
+at Bethel and Jericho, *Do you know that Yahweh will take away your master from your head today?*; the fifty at a
+distance; the mantle rolled up and the Jordan struck and crossed *on dry ground*; *Ask what I shall do for you*; *a double
+portion of your spirit*; *If you see me when I am taken*; *a chariot of fire and horses of fire separated them, and
+Elijah went up by a whirlwind into heaven*; *My father, my father, the chariots of Israel and its horsemen!*; the clothes
+torn in two; the mantle taken up; *Where is Yahweh, the God of Elijah?*; the waters divided and Elisha crossing back. New
+passage [[Elijah Taken Up to Heaven]]; new connections
+[[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]] (`verbal-parallel`),
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]] (`thread`),
+[[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]] (`thread`),
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]] (`typology`),
+[[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]] (`typology`), and
+[[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph); people [[Elijah the Tishbite]] (new section; the
+*Ahead* note no longer lists 2 Kings 2:1–14; timeline, appears in, related people, themes), [[Elisha]] (new section;
+*Ahead* trimmed; timeline, appears in, related people, themes), and [[Sons of the Prophets]] (new section; the *not yet
+ingested* note narrowed to 2:15 on; timeline, appears in, related people, themes); places [[Gilgal]] (new section at the
+top, with the flag below), [[Bethel]], [[Jericho]], and [[The Jordan]] (new section, appears in, events each; related
+places for Gilgal and Bethel); themes [[Prophecy and Vision]], [[The Spirit of God]], [[Birthright and the Firstborn]],
+[[Life and Death]], [[Signs and Wonders]], [[Walking with God]], [[Seeing and Being Seen]], and [[Mourning and Lament]]
+(new section and key passage each); connections
+[[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]],
+[[He Served Him - Joshua for Moses and Elisha for Elijah]],
+[[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]],
+[[The Hope of Resurrection in the Old Testament]],
+[[The Torn Robe - 1 Samuel 15.27-28, 24.4-5, 28.17, and 1 Kings 11.29-31]],
+[[Bitter Water Made Sweet - Marah and Elisha's Spring]],
+[[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]], and
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]] (each one's *not yet ingested* or
+*recalled, not checked* 2 Kings 2 reference replaced with the passage link; new paragraph on Enoch, He Served Him, the
+Torn Robe, and Ask What I Shall Give You), and
+[[Loved and Hated - Genesis 29 and Deuteronomy 21.15-17]],
+[[Dry Ground in the Midst of the Sea - Creation, Flood, and Exodus 14]],
+[[From Elihu's Storm to the Whirlwind - Job 36.27-37.24 and 38.1]],
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]],
+[[I Will Not Forsake You - Deuteronomy 31, Joshua 1, and Hebrews 13]], and
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]] (passage entry and a new paragraph each).
+Indexes: [[books/index|Books]] (2 Kings 2 / 58); people (Elijah and Elisha in A–E; Sons of the Prophets in N–Z); places
+(Bethel, Gilgal, Jericho, the Jordan); eight theme rows; connections (As Yahweh Lives and as Your Soul Lives and The
+Chariots of Israel new, Ask What I Shall Give You and Bitter Water revised in A–C; Elijah's Mantle new, A Hairy Man,
+Dry Ground, From Elihu's Storm, Go Back or Cling, He Served Him, and The Hope of Resurrection revised in D–H; I Will Not
+Forsake You, Loved and Hated, and No God in Israel revised in I–N; Struck the Waters new and The Oil That Did Not Fail
+revised in O–S; Taken Up While They Watched and Where Is Yahweh new, The Taking of Enoch and The Torn Robe revised in
+T–Z); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 628 passages, 589 people, 687 places, 88 themes,
+1330 connections).
+
+Judgment calls: boundary kept as planned, 2:1–14; 2:15 (*The spirit of Elijah rests on Elisha*) could close the story
+but opens the Jericho scene and stays with 2:15–22. Title kept from the plan; checked against every passage title in the
+wiki and every planned 2 Kings title, no collision. No new person or place pages: the fifty of 2:7 belong to
+[[Sons of the Prophets]], and the chariot and horses of fire get no page. One [[Gilgal]] page kept despite the
+*went down to Bethel* difficulty, because the text gives no qualifier and the page already holds the Deuteronomy 11:30
+Gilgal on the same terms. *Pî šənayim* read as the firstborn's share by the law's idiom (Deuteronomy 21:17); *twice the
+power* reported, not adopted. The cry of 2:12 recorded as either a description of the fiery chariot or a title for
+Elijah, with 13:14 showing it can be a title; not decided. [[God]] not revised, as for the last several pericopes, though
+*Where is Yahweh, the God of Elijah?* is central; the claim is carried on the new Where Is Yahweh page. Themes chosen:
+Prophecy and Vision, The Spirit of God, Birthright and the Firstborn, Life and Death, Signs and Wonders, Walking with
+God, Seeing and Being Seen, Mourning and Lament. Not paged: Joash king of Israel (13:14), the Shunammite (4:30), cited
+ahead of their own ingests.
+
+Corrected while writing, not a contradiction with an existing page: a draft cited Judges 1:22 and 2:1 for the ascent
+from Gilgal to Bethel; Judges 2:1 goes up to Bochim, and the pages now cite Joshua 16:1 (*going up from Jericho through
+the hill country to Bethel*) and Joshua 7:2. A draft said three of the seven *ḥārāḇâ* verses are crossings; it is four
+(Exodus 14:21; Joshua 3:17; 4:18; 2 Kings 2:8). A draft of the Bitter Water index row linked the passage for 2:19–22;
+it now links it for 2:14 and leaves 2:19–22 plain for the next pericope.
+
+Flagged, recorded, and left open: *they went down to Bethel* (2:2) from a Gilgal that, if Joshua's camp by Jericho, lies
+far below Bethel; a second Gilgal north of Bethel is proposed for 2:1 and 4:38 (recalled, not checked; reported, not
+adopted). Recorded on the passage page and on [[Gilgal]]. Reported, not adopted: reading *ʾap̄-hûʾ* (2:14) with the
+question; the Septuagint's *analambanō* for Elijah's taking up (recalled, not checked); Acts 1:4–5 (recalled).
+
+Lexical claims checked in the WLC (all 39 morphhb files): lemma 5591 (*səʿārâ*) in twenty-two verses, with 8064 only
+2 Kings 2:1, 11, and with 5927 only 2 Kings 2:1, 11; 155 (*ʾadderet*) in twelve verses; 1563 (*gālam*) only 2 Kings 2:8;
+2673 (*ḥāṣâ*) in fourteen verses; 2724 (*ḥārāḇâ*) in seven; *wyk ʾt hmym* only Exodus 7:20 and 2 Kings 2:8, 14; *hnh
+whnh* only Joshua 8:20, 1 Kings 20:40, 2 Kings 2:8, 14; 7185 with 7592 only 2 Kings 2:10; 7393 with 784 only 2 Kings
+2:11; 6:17 and Nahum 2:4 (the last not *chariot of fire*); 5483 with 784 in five verses; *ʾby ʾby* as *my father, my
+father* and *rkb yśrʾl wpršyw* only 2 Kings 2:12; 13:14; 2388, 899, and 7167 together only 2 Samuel 1:11 and 2 Kings
+2:12; 7168 (*qərāʿîm*) in four verses; 8193 with 3383 only 2 Kings 2:13; *ʾyh yhwh* only 2 Kings 2:14 and Jeremiah 2:6,
+8; *ʾp hwʾ wykh* only 2 Kings 2:14; *pî šənayim* at Deuteronomy 17:6 (witnesses), 21:17, 2 Kings 2:9, Zechariah 13:8;
+*ḥy yhwh wḥy npšk* only 1 Samuel 20:3; 25:26; 2 Kings 2:2, 4, 6; 4:30, and *wḥy npšk* otherwise only 2 Samuel 11:11;
+*mʿl rʾšk* only 2 Kings 2:3, 5; 2814 (*ḥāšâ*) in sixteen verses; 6504 (*pāraḏ*) in twenty-six, Ruth 1:17 among them;
+3947 in 1 Kings 19:4; Genesis 5:24 *lqḥ ʾtw ʾlhym* and *wytḥlk*; in 2 Kings 2:1–14, *lāqaḥ* six times, *šənayim* six,
+*rāʾâ* three. WEB from the stored books; Jeremiah 2:6–8; Zechariah 13:8; Psalm 42:3; Joel 2:17; Micah 7:10; Malachi
+2:17; 4:5; Luke 9:51; 24:51; Acts 1:2, 8–11 checked at bible-api.com (`translation=web`), 2026-12-12.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

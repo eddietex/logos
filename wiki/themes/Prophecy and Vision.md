@@ -619,6 +619,15 @@ formula names the prophet: *So he died according to Yahweh's word which Elijah h
 [[Ahaziah Inquires of Baal Zebub]] and
 [[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]]. Source: stored WEB 2 Kings 1:3–17.
 
+### *Yahweh will take away your master* — 2 Kings 2:1–14
+
+The first succession of one named prophet by another that Kings narrates. The companies at Bethel and Jericho know the
+day in advance (2:3, 5); Elijah moves only as *Yahweh has sent me* (2:2, 4, 6); Elisha asks for *a double portion of
+your spirit*, the heir's share, and receives it on condition of sight (2:9–10). The office passes by a garment and a
+sign: the mantle, thrown on Elisha at his call (1 Kings 19:19), *fell from him*, and the waters divide for the
+successor as they did for the master (2:13–14). See [[Elijah Taken Up to Heaven]] and
+[[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]]. Source: stored WEB 1 Kings 19:19; 2 Kings 2:1–14.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -916,6 +925,8 @@ formula names the prophet: *So he died according to Yahweh's word which Elijah h
   Yahweh's word*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:3–17; the sentence said three times; *If I am a man of God*;
   *according to Yahweh's word which Elijah had spoken*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14; the sons of the prophets foreknow the day; the double portion; the mantle; the
+  waters divided for the successor.
 
 ## Related themes
 

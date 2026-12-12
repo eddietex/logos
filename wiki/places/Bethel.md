@@ -188,6 +188,15 @@ gentilic, is used only here in the WLC. The man who rebuilds the city Joshua cur
 calf (12:29), and loses his sons *according to Yahweh's word* by Joshua. See [[Ahab King over Israel]] and [[Hiel]].
 Source: stored WEB 1 Kings 12:29; 16:34. Hebrew WLC, 2026-12-11.
 
+### *The sons of the prophets who were at Bethel* — 2 Kings 2:2–3
+
+Elijah's second stage: *Yahweh has sent me as far as Bethel* (2:2). The city of Jeroboam's calf and altar (1 Kings
+12:29–33) has *the sons of the prophets who were at Bethel* (2:3), the first company of Yahweh's prophets Kings places
+in a town; they come out to Elisha with *Do you know that Yahweh will take away your master from your head today?*
+Bethel will appear again in the next scene but one, where Elisha *went up from there to Bethel* and is mocked by its
+youths (2:23). See [[Elijah Taken Up to Heaven]] and [[Sons of the Prophets]]. Source: stored WEB 1 Kings 12:29–33;
+2 Kings 2:2–3, 23.
+
 ## Appears in
 - [[Samuel Anoints Saul]] — 1 Samuel 10:3; three men going up *to God to Bethel*.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; first town on Samuel's yearly circuit.
@@ -241,6 +250,7 @@ Source: stored WEB 1 Kings 12:29; 16:34. Hebrew WLC, 2026-12-11.
 -  [[The Man of God from Judah]] — 1 Kings 13:1–32; the altar cried against and split; the old prophet's house and the
   man of God's grave.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *Hiel the Bethelite*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:2–3; *Yahweh has sent me as far as Bethel*; the sons of the prophets there.
 
 ## Related places
 
@@ -258,6 +268,7 @@ Source: stored WEB 1 Kings 12:29; 16:34. Hebrew WLC, 2026-12-11.
 -  [[Samaria]] — *the houses of the high places which are in the cities of Samaria*, named with Bethel's altar (1 Kings
   13:32)
 - [[Jericho]] — rebuilt by Hiel the Bethelite (1 Kings 16:34)
+- [[Gilgal]] — from which Elijah and Elisha *went down to Bethel* (2 Kings 2:2)
 
 ## Events here
 
@@ -284,3 +295,5 @@ Source: stored WEB 1 Kings 12:29; 16:34. Hebrew WLC, 2026-12-11.
 -  A man of God from Judah cries against the altar; the altar splits; he is deceived, killed, and buried here — 1 Kings
   13:1–32, [[The Man of God from Judah]]
 - Home of Hiel, who rebuilds Jericho in Ahab's days — 1 Kings 16:34, [[Ahab King over Israel]]
+- A company of the sons of the prophets tells Elisha that Yahweh will take his master today — 2 Kings 2:2–3,
+  [[Elijah Taken Up to Heaven]]

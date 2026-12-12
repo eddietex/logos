@@ -26,6 +26,8 @@ tags: [connection]
   as through a desert"* (WEB; *not yet ingested*)
 - **Hebrews 11:29** — *"By faith, they passed through the Red Sea as on dry land"* (WEB) —
   [[Baptized into Moses - The Sea in 1 Corinthians 10 and Hebrews 11]]
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:8** — the Jordan struck with Elijah's mantle, *so that they both went over on dry ground*
+  (stored WEB)
 
 ## Analysis
 
@@ -75,6 +77,13 @@ from land, and for drowning the land again** — and that the sea crossing rever
 the flood split the deep and killed what was on the dry land; the sea is split and what is on the dry land
 lives. [[The Flood as Un-Creation]] reads the flood as creation run backwards; **on that reading Exodus 14
 runs it forwards again, for one people, for one night.**
+
+**2 Kings 2:8.** *Ḥārāḇâ*, the *dry land* of Exodus 14:21 and the *dry ground* of Joshua 3:17 and 4:18, is used once
+more of a parted water: Elijah strikes the Jordan with his mantle *so that they both went over on dry ground*. In the
+WLC the word is in seven verses (Genesis 7:22; Exodus 14:21; Joshua 3:17; 4:18; 2 Kings 2:8; Ezekiel 30:12; Haggai
+2:6). The crossing is out of the land, not into it; Elisha's crossing back (2:14) does not repeat the word. See
+[[Elijah Taken Up to Heaven]] and [[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]. Source: stored WEB
+2 Kings 2:8, 14. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

@@ -216,6 +216,16 @@ Benjamin's city list (Joshua 18:21), Eglon takes *the city of palm trees* (Judge
 say. See [[Ahab King over Israel]], [[Hiel]], and [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB
 Joshua 6:26; 18:21; Judges 3:13; 2 Samuel 10:5; 1 Kings 16:34.
 
+### *The sons of the prophets who were at Jericho* — 2 Kings 2:4–5
+
+The third stage: *Yahweh has sent me to Jericho* (2:4). The city rebuilt by Hiel in Ahab's days, at the cost of his
+sons (1 Kings 16:34), has a company of the sons of the prophets (2:5), who ask Elisha what the company at Bethel asked;
+fifty of them go on to the Jordan to watch (2:7). Here Joshua's entry began, and here Elijah's exit runs: the Jordan
+*near Jericho* (Joshua 3:16) is crossed the other way. Elisha will come back to the city, and heal its water (2:15–22).
+See [[Elijah Taken Up to Heaven]] and
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]. Source: stored WEB Joshua 3:16; 1 Kings
+16:34; 2 Kings 2:4–7, 15–22.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:5; *Wait at Jericho until your beards have grown*.
@@ -263,6 +273,7 @@ Joshua 6:26; 18:21; Judges 3:13; 2 Samuel 10:5; 1 Kings 16:34.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted first.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *Hiel the Bethelite built Jericho*.
 - [[Joshua’s Curse on Jericho and Hiel’s Sons]]
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:4–5; *Yahweh has sent me to Jericho*; the sons of the prophets there.
 
 ## Related places
 
@@ -281,3 +292,5 @@ Joshua 6:26; 18:21; Judges 3:13; 2 Samuel 10:5; 1 Kings 16:34.
 - David's shamed envoys wait here until their beards grow — 2 Samuel 10:5, [[The War with Ammon and Aram]].
 - Rebuilt by Hiel the Bethelite in Ahab's days, at the cost of his firstborn and his youngest son — 1 Kings 16:34,
   [[Ahab King over Israel]]
+- A company of the sons of the prophets tells Elisha that Yahweh will take his master today — 2 Kings 2:4–5,
+  [[Elijah Taken Up to Heaven]]

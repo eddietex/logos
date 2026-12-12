@@ -21,6 +21,8 @@ tags: [connection]
   you" … Solomon joined to these in love* (*bāhem dāḇaq*)
 - **1 Kings 19:20–21** — [[The Call of Elisha]]: *Elisha left the oxen … "Let me please kiss my father and my
   mother, and then I will follow you." … He returned from following him*
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:2, 4, 6, 11** — *As Yahweh lives, and as your soul lives, I will not leave you*; *a chariot of
+  fire and horses of fire separated them* (stored WEB)
 
 ## Analysis
 
@@ -57,6 +59,14 @@ share a verse at Deuteronomy 13:17 and 28:60, English numbering, where *cling* i
 thing and of diseases, not of people.) Proverbs 18:24's friend who
 *sticks closer than a brother* uses the same verb (see
 [[A Friend Loves at All Times - Proverbs 17.17 and Job 6.14]]).
+
+**Elisha's version — 2 Kings 2.** Ruth's two verbs return in Elisha's story. *Don't urge me to leave you* (*ʿāzaḇ*,
+Ruth 1:16) is Elisha's *I will not leave you*, sworn three times when Elijah tells him to stay behind (2 Kings 2:2, 4,
+6). *If anything but death parts you and me* (*pāraḏ* in the hiphil, Ruth 1:17) is the verb of the chariot of fire that
+*separated them* (2:11) — and what parts them is not death. Ruth is told to go back and clings; Elisha is told to wait
+and goes on. See [[Elijah Taken Up to Heaven]] and
+[[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]]. Source: stored WEB Ruth
+1:16–17; 2 Kings 2:2–11. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

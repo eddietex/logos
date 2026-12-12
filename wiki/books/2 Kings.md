@@ -38,6 +38,22 @@ synchronism of 1:17 against 3:1 and 8:16 is flagged on the passage page. See
 [[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]], and
 [[Precious in Your Sight - 1 Samuel 26.21, 2 Kings 1.13, Isaiah 43.4, and Psalm 72.14]].
 
+[[Elijah Taken Up to Heaven]] (2:1–14) is Elijah's end and Elisha's beginning, told as one walk from [[Gilgal]] by
+[[Bethel]] and [[Jericho]] to [[The Jordan]] — Israel's entry under Joshua run backwards. Three times Elijah says *Please
+wait here*, and three times Elisha swears *As Yahweh lives, and as your soul lives, I will not leave you* (2:2, 4, 6);
+the [[Sons of the Prophets]] at Bethel and Jericho know *Yahweh will take away your master … today* (2:3, 5). Elijah
+strikes the river with his mantle and they cross *on dry ground* (2:8); Elisha asks *a double portion of your spirit*,
+the firstborn's share (Deuteronomy 21:17), and is told it hangs on seeing (2:9–10). *A chariot of fire and horses of
+fire separated them, and Elijah went up by a whirlwind into heaven* (2:11). Elisha cries *My father, my father, the
+chariots of Israel and its horsemen!* — the cry Joash will make over Elisha (13:14) — takes up the mantle, asks *Where is
+Yahweh, the God of Elijah?*, and the waters divide for him (2:12–14). See
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]],
+[[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]],
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]],
+[[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]],
+[[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]], and
+[[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -63,7 +79,7 @@ unchecked box is what `/ingest` picks up next. Unchecked boxes are provisional �
 merge, or reorder them freely.
 
 - [x] [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1–18
-- [ ] Elijah Taken Up to Heaven — 2 Kings 2:1–14
+- [x] [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14
 - [ ] Elisha Heals the Waters of Jericho — 2 Kings 2:15–22
 - [ ] Elisha Mocked at Bethel — 2 Kings 2:23–25
 - [ ] Jehoram King of Israel — 2 Kings 3:1–3

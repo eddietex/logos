@@ -11,7 +11,7 @@ tags: [connection]
   said, "Ask for what I should give you."* Stored WEB.
 - **2 Chronicles 1:7** *(not yet ingested; WEB checked)* — *That night, God appeared to Solomon and said to him, "Ask for
   what you want me to give you."*
-- **2 Kings 2:9** *(not yet ingested; WEB checked)* — *Elijah said to Elisha, "Ask what I shall do for you, before I am
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:9** — *Elijah said to Elisha, "Ask what I shall do for you, before I am
   taken from you." Elisha said, "Please let a double portion of your spirit be on me."*
 - **Psalm 2:8** *(not yet ingested; WEB checked)* — *Ask of me, and I will give the nations for your inheritance.*
 - **Mark 6:22–23** *(not yet ingested; WEB checked)* — *The king said to the young lady, "Ask me whatever you want, and I
@@ -28,7 +28,8 @@ reign, a prophet's successor at his master's departure.
 enjoyment. Solomon asks for *an understanding heart to judge your people* (3:9); Elisha for *a double portion of your
 spirit* (2 Kings 2:9), the firstborn's share (Deuteronomy 21:17). Solomon's request *pleased the Lord* and is granted with
 more besides (3:10–13); Elisha's is called *a hard thing*, granted on a condition, *If you see me when I am taken from
-you* (2:10, recalled; not checked).
+you* (2:10). The offer is made across the Jordan, after the river has parted, and it is Elijah's last offer; his answer
+to the request is his last speech in Kings. See [[Elijah Taken Up to Heaven]].
 
 **The open offer elsewhere.** Psalm 2:8 has the king told *Ask of me* (*šəʾal mimmennî*, a different form), and the
 gift is the nations. In Mark 6:22–23 the offer is a king's own, sworn at a feast to a dancer, *up to half of my kingdom*,
@@ -42,5 +43,5 @@ asks for what he needs to serve, Elisha for what he needs to succeed, and Herod'
 [[Prayer]], [[Wisdom]], [[Solomon]], [[God]], and [[Asked of Yahweh - Samuel's Name and Saul's]].
 
 Sources: stored WEB 1 Kings 3:5–13; Deuteronomy 21:17. 2 Chronicles 1:7; 2 Kings 2:9; Psalm 2:8; Mark 6:22–23 checked at
-bible-api.com (`translation=web`), 2026-12-10; not stored. 2 Kings 2:10 recalled, not checked. Hebrew WLC
+bible-api.com (`translation=web`), 2026-12-10; 2 Kings 2:9–10 since stored (2026-12-12). Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-10; occurrence claims cover those files. Mark not checked in Greek.

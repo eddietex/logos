@@ -13,6 +13,7 @@ tags: [connection]
 - Hebrews 13:5–6 — verified WEB; not yet ingested.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:57; *May Yahweh our God be with us, as he was with our fathers. Let him
   not leave us or forsake us* (stored WEB).
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:2, 4, 6** — Elisha to Elijah: *I will not leave you* (stored WEB)
 
 ## Analysis
 
@@ -75,6 +76,13 @@ heritage*. Hebrews 13:5's double negative is closest in sense to Deuteronomy 31:
 See [[Solomon Blesses the Assembly]]. Source: stored WEB Deuteronomy 31:6, 8; Joshua 1:5; 1 Kings 8:57. Psalm 27:9;
 94:14; Isaiah 32:14; Jeremiah 12:7 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
+
+**The successor's vow — 2 Kings 2:2, 4, 6.** Yahweh's *I will not fail you nor forsake you* to Joshua at the
+succession (Joshua 1:5) uses *ʿāzaḇ*; at the next succession of a master by his servant, the vow runs the other way,
+from the servant: *As Yahweh lives, and as your soul lives, I will not leave you* (*ʾim-ʾeʿezḇeḵā*), sworn three times by
+Elisha to Elijah. See [[Elijah Taken Up to Heaven]] and
+[[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]]. Source: stored WEB Joshua 1:5;
+2 Kings 2:2–6. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

@@ -38,7 +38,7 @@ the spring.**
 
 **Elisha has just received Moses' kind of sign.** The verses before the spring have him strike the Jordan
 with Elijah's mantle: *"When he also had struck the waters, they were divided apart, and Elisha went over"*
-(2 Kings 2:14; WEB; *not yet ingested*). **The new prophet crosses water and then heals water, in that
+(2 Kings 2:14; [[Elijah Taken Up to Heaven]]). **The new prophet crosses water and then heals water, in that
 order — the order of Exodus 14–15.** Whether 2 Kings intends the sequence, or the parallel arises from the stock of prophetic signs, the
 text does not say (reported, not decided).
 

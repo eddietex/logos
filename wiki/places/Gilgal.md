@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *Elijah went with Elisha from Gilgal* — 2 Kings 2:1–2
+
+Elijah's last walk begins here: *Elijah went with Elisha from Gilgal*, and from it *they went down to Bethel* (2:1–2),
+then to Jericho and the Jordan. Read against Joshua, the walk runs the entry backwards — Jordan, Gilgal, Jericho, Bethel
+in Joshua 3–8; Gilgal, Bethel, Jericho, Jordan here. **Flagged:** the Gilgal of Joshua's camp lay *on the east border of
+Jericho* (Joshua 4:19), in the Jordan valley, and the way from Jericho to Bethel goes *up* through the hill country
+(Joshua 16:1); *went down to Bethel* fits a Gilgal higher than Bethel. A second Gilgal north of Bethel is often proposed
+for this verse and for 4:38, *Elisha came again to Gilgal* (recalled, not checked; reported, not adopted). The text
+gives the place no qualifier, and this page keeps one Gilgal, as it already does for Deuteronomy 11:30. See
+[[Elijah Taken Up to Heaven]]. Source: stored WEB Joshua 4:19; 16:1; 2 Kings 2:1–2; 4:38.
+
 ### *Judah came to Gilgal* — 2 Samuel 19:15
 
 When David comes back from Mahanaim, *the king returned, and came to the Jordan. Judah came to Gilgal, to go to meet the
@@ -173,6 +184,7 @@ both pages qualified.
 - [[Set These Words Before You]] — Deuteronomy 11:30; a landmark for locating Gerizim and Ebal.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:1–25; not named; the setting implied by 11:14–15.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:4–15; the seven days, the burnt offering, and the sentence.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–2; Elijah and Elisha set out from it; *they went down to Bethel*.
 
 ## Related places
 
@@ -181,6 +193,7 @@ both pages qualified.
 - [[Jericho]] — Joshua 4:19 places the camp at Gilgal on its east border.
 - [[The Jordan]] — the crossing that leads to the camp at Gilgal in Joshua 4.
 - [[Bochim]] — where the angel goes up to from Gilgal (Judges 2:1).
+- [[Bethel]] — the next stage of Elijah's last walk; *they went down to Bethel* (2 Kings 2:2)
 
 ## Events here
 - Saul is rejected from being king; Samuel cuts Agag in pieces *before Yahweh in Gilgal* — 1 Samuel 15:12–33, [[Saul Rejected over Amalek]].
@@ -196,3 +209,4 @@ both pages qualified.
 - Judah gathers to meet the returning king and bring him over the Jordan — 2 Samuel 19:15, [[Shimei and Mephibosheth Meet the King]].
 - The king crosses to Gilgal with Chimham, Judah, and half of Israel; the quarrel over *ten parts in the king* —
   2 Samuel 19:40–43, [[Barzillai and the Quarrel over the King]].
+- Elijah and Elisha set out on Elijah's last walk — 2 Kings 2:1–2, [[Elijah Taken Up to Heaven]]

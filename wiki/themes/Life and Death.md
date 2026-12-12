@@ -1273,6 +1273,16 @@ given bread instead, twice, and *the journey is too great for you* (19:7). See [
 [[Take My Life - Moses, Elijah, and Jonah]]. Source: stored WEB 1 Kings 19:2–14. WEB Jonah 4:3, 8 checked at
 bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Taken, not dead — 2 Kings 2:1–11
+
+Elijah has no death notice, no burial, and no age. *Yahweh will take away your master* (2:3, 5), *before I am taken from
+you* (2:9): *lāqaḥ*, the verb of Enoch, *God took him* (Genesis 5:24), and the verb of Elijah's own prayer under the
+broom bush, *take away my life* (1 Kings 19:4). *A chariot of fire and horses of fire separated them* (2:11) — *pāraḏ*,
+Ruth's word for the parting only death should make (Ruth 1:17) — *and Elijah went up by a whirlwind into heaven*. The
+man who asked to die is taken without dying. See [[Elijah Taken Up to Heaven]], [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]],
+and [[The Hope of Resurrection in the Old Testament]]. Source: stored WEB Genesis 5:24; Ruth 1:17; 1 Kings 19:4; 2 Kings
+2:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1807,6 +1817,7 @@ bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[The Widow of Zarephath]] — 1 Kings 17:17–23; *no breath left in him*; *the soul of the child came into him again*;
   *your son lives*.
 - [[Elijah at Horeb]] — 1 Kings 19:2–4, 10, 14; *ran for his life*; *It is enough. Now, O Yahweh, take away my life*; *they seek my life*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–11; Elijah taken up by a whirlwind into heaven without dying, as Enoch was taken.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

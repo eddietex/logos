@@ -52,9 +52,36 @@ See [[The Call of Elisha]], [[He Served Him - Joshua for Moses and Elisha for El
 Kings 19:10, 16–21; Job 1:3; 42:12. WEB 2 Kings 2:1–15; 3:11; 4:42–44; Luke 9:57–62 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *My father, my father* — 2 Kings 2:1–14
+
+He goes with Elijah from Gilgal, and three times, at Gilgal, Bethel, and Jericho, Elijah tells him *Please wait here*
+and he swears *As Yahweh lives, and as your soul lives, I will not leave you* (2:2, 4, 6) — *ʿāzaḇ*, the verb of the
+oxen he *left* to follow (1 Kings 19:20). The man once told *Go back again* (19:20) does not go back. Twice the sons of
+the prophets ask him *Do you know that Yahweh will take away your master from your head today?*, and twice he answers
+*Yes, I know it. Hold your peace* (2:3, 5). Across the Jordan, offered *Ask what I shall do for you*, he asks *Please let
+a double portion of your spirit be on me* — *pî-šənayim*, the firstborn's share of the father's goods (Deuteronomy
+21:17): the heir's portion, not twice Elijah's power (that reading reported, not adopted). The gift is made to hang on
+seeing, and *Elisha saw it*: the chariot and horses of fire, and Elijah going up by the whirlwind (2:9–12).
+
+He cries *My father, my father, the chariots of Israel and its horsemen!* — the words Joash will say over his own
+deathbed (13:14) — takes hold of his clothes and tears them in two, as David did at the news of Saul and Jonathan
+(2 Samuel 1:11). He takes up *Elijah's mantle that fell from him*, stands on the bank, strikes the waters as Elijah did,
+and asks *Where is Yahweh, the God of Elijah?* — the question Jeremiah's priests did not ask (Jeremiah 2:8). The waters
+divide, *and Elisha went over* (2:13–14), as Joshua crossed after Moses. His first act alone is a question, and the
+answer is the water.
+
+See [[Elijah Taken Up to Heaven]], [[He Served Him - Joshua for Moses and Elisha for Elijah]],
+[[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]],
+[[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]],
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]],
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]], and
+[[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]]. Source: stored WEB Deuteronomy 21:17; 2 Samuel 1:11; 1 Kings
+19:20; 2 Kings 2:1–14; 13:14. WEB Jeremiah 2:8 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
-He sees Elijah taken up and takes up his mantle (2 Kings 2:8–14, WEB checked), tells Hazael he will be king over Syria
+The spirit of Elijah confessed to rest on him at Jericho (2:15). He tells Hazael he will be king over Syria
 (2 Kings 8:13), and sends the prophet who anoints Jehu (2 Kings 9:1–3). See
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]].
 
@@ -64,6 +91,9 @@ He sees Elijah taken up and takes up his mantle (2 Kings 2:8–14, WEB checked),
   [[Elijah at Horeb]]
 - Found plowing with twelve yoke of oxen; Elijah's mantle thrown on him; kisses his parents, slaughters the yoke, boils
   it on the oxen's gear, feeds the people, and follows and serves Elijah — 1 Kings 19:19–21, [[The Call of Elisha]]
+- Refuses three times to leave Elijah; crosses the Jordan with him on dry ground; asks a double portion of his spirit;
+  sees him taken up; cries *My father, my father*; tears his clothes; takes up the mantle, strikes the Jordan, asks
+  *Where is Yahweh, the God of Elijah?*, and crosses back — 2 Kings 2:1–14, [[Elijah Taken Up to Heaven]]
 
 ## Appears in
 
@@ -80,11 +110,21 @@ He sees Elijah taken up and takes up his mantle (2 Kings 2:8–14, WEB checked),
 - [[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]] — *Yahweh's hand came on him*,
   ahead
 - [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]] — Elijah's phrase in his mouth, ahead
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14; *I will not leave you*; *a double portion of your spirit*; *My father,
+  my father, the chariots of Israel and its horsemen!*; *Where is Yahweh, the God of Elijah?*
+- [[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]]
+- [[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]]
+- [[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]
+- [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]
+- [[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]]
+- [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]
+- [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]
 
 ## Related people
 
 - [[Elijah the Tishbite]] — whose successor he is named to be (19:16); who throws his mantle on him, and whom he
-  follows and serves (19:19–21)
+  follows and serves (19:19–21); whom he will not leave, sees taken up, and calls *My father* (2 Kings 2:1–14)
+- [[Sons of the Prophets]] — who ask him at Bethel and Jericho whether he knows his master will be taken (2 Kings 2:3, 5)
 - [[Joshua (son of Nun)]] — *Moses' servant* before he was Moses' successor; the same verb, *šāraṯ*
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17)
 
@@ -95,3 +135,9 @@ He sees Elijah taken up and takes up his mantle (2 Kings 2:8–14, WEB checked),
 - [[Work]]
 - [[Love]]
 - [[Sacrifice and Offering]]
+- [[The Spirit of God]]
+- [[Birthright and the Firstborn]]
+- [[Seeing and Being Seen]]
+- [[Signs and Wonders]]
+- [[Mourning and Lament]]
+- [[Oaths and Vows]]

@@ -584,6 +584,15 @@ narrative Ahab's son, during the siege of Samaria
 keeps when he hears the sentence (21:27). See [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 21:9–12, 27. WEB 2
 Kings 6:30 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *My father, my father* — 2 Kings 2:12
+
+Elisha *cried* — *ṣāʿaq* — *My father, my father, the chariots of Israel and its horsemen!*, *saw him no more*, and *took
+hold of his own clothes, and tore them in two pieces* (2:12). *Took hold of his clothes, and tore them* is in the WLC
+only here and where David mourns Saul and Jonathan (2 Samuel 1:11). Nobody has died: the mourning rite is used for a
+master taken alive. The same cry will be said by Joash over the dying Elisha, weeping (13:14). See [[Elijah Taken Up to Heaven]] and
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]. Source: stored WEB 2 Samuel 1:11; 2 Kings
+2:12; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -723,6 +732,7 @@ Kings 6:30 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morp
 - [[The Man of God from Judah]] — 1 Kings 13:29–30; *Alas, my brother!*, over the man he deceived.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:13, 18; *All Israel buried him and mourned for him*.
 - [[Naboth's Vineyard]] — 1 Kings 21:27; torn clothes, sackcloth, fasting, *went softly*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:12; *My father, my father*; the clothes torn in two for a master taken alive.
 
 ## Related themes
 

@@ -71,6 +71,12 @@ The same verb, *nāṯan*, and the same noun. The neighbor is unnamed until Absa
 cite Samuel. See [[Nathan's Parable]]. Source: stored WEB 1 Samuel 15:28; 28:17; 2 Samuel 12:11; 16:22. Hebrew WLC,
 2026-12-09.
 
+**2 Kings 2:12 now ingested.** In [[Elijah Taken Up to Heaven]] Elisha *took hold of his own clothes, and tore them in two pieces*,
+*lišnayim qərāʿîm*, as Elijah is taken up. It is his own garment and a mourner's act, not a sign-act about a kingdom;
+*ḥāzaq*, *beged*, and *qāraʿ* stand together in the WLC only there and at David's mourning for Saul and Jonathan (2
+Samuel 1:11). The garment he then takes up is Elijah's mantle, which is not torn. Source: stored WEB 2 Samuel 1:11; 2
+Kings 2:12–13. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Significance
 
 - The kingdom passes in 1 Samuel by a garment before it passes by a battle. Saul's last scene with Samuel alive

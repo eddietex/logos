@@ -272,6 +272,17 @@ Zedekiah claims. See [[Micaiah Prophesies Against Ahab]] and
 [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]. Source: stored WEB 1 Kings 22:21–25. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
 
+### *A double portion of your spirit* — 2 Kings 2:9
+
+*Please let a double portion of your spirit be on me* — *bərûḥăḵā*, *in your spirit*: the spirit is Elijah's, and
+Elisha asks to inherit it as a firstborn inherits (*pî šənayim*, Deuteronomy 21:17). Elijah does not say it is his to
+give — *You have asked a hard thing* — and makes it hang on sight (2:10). At Jericho the sons of the prophets will say
+*The spirit of Elijah rests on Elisha* (2:15). Moses' wish that Yahweh *would put his Spirit on* all his people
+(Numbers 11:29) and Joshua *full of the spirit of wisdom* after Moses' hands (Deuteronomy 34:9) are the nearest
+precedents; the Spirit that comes after the master is taken up returns in Acts 1:8–9. See [[Elijah Taken Up to Heaven]] and
+[[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]. Source: stored WEB Numbers 11:29;
+Deuteronomy 21:17; 34:9; 2 Kings 2:9–15. WEB Acts 1:8–9 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:2; *Yahweh's Spirit spoke by me. His word was on my tongue.*
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20, 23; *God's Spirit came on Saul's messengers*; *came on him also*.
@@ -307,6 +318,7 @@ Zedekiah claims. See [[Micaiah Prophesies Against Ahab]] and
 - [[Elijah and Obadiah]] — 1 Kings 18:12; *Yahweh's Spirit will carry you I don't know where*.
 - [[The Drought Ends]] — 1 Kings 18:46; *Yahweh's hand was on Elijah*; the run to Jezreel.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:21–24; *the spirit* in the council; *Which way did Yahweh's Spirit go from me?*
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:9–10; *Please let a double portion of your spirit be on me*.
 
 ## Related themes
 

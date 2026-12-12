@@ -436,6 +436,18 @@ Elijah is sent to *hide yourself by the brook Cherith, that is before the Jordan
 Cherith that is before the Jordan* (17:5). *ʿAl-pənê hayyardēn* can mean *facing* or *east of* the river; the text
 does not settle the bank. See [[The Brook Cherith]] and [[Elijah Fed by Ravens]]. Source: stored WEB 1 Kings 17:3–5.
 
+### *Struck the waters, and they were divided* — 2 Kings 2:6–14
+
+*Yahweh has sent me to the Jordan* (2:6). Elijah rolls up his mantle and *struck the waters, and they were divided here
+and there, so that they both went over on dry ground* (2:8) — *ḥārāḇâ*, the word of Israel's crossing under Joshua
+*on dry ground* (Joshua 3:17; 4:18). Fifty of the sons of the prophets watch from a distance (2:7). On the east bank
+Elijah is taken up by a whirlwind (2:11); Elisha comes back to the bank, *śəp̄aṯ hayyardēn* (in the WLC only here),
+strikes the waters with the fallen mantle, and asks *Where is Yahweh, the God of Elijah?*; they divide, *and Elisha went
+over* (2:13–14). The river Israel crossed into the land is crossed out of it by the master and back into it by his
+successor. See [[Elijah Taken Up to Heaven]] and
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]. Source: stored WEB Joshua 3:17; 4:18;
+2 Kings 2:6–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:8; *he came down to meet me at the Jordan, and I swore to him by Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; crossed at the start of the census.
@@ -544,6 +556,8 @@ does not settle the bank. See [[The Brook Cherith]] and [[Elijah Fed by Ravens]]
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; some Hebrews cross it to Gad and Gilead.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:7; Israelites *beyond the Jordan* abandon their cities to the Philistines.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:3, 5; the brook Cherith *before the Jordan*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:6–14; struck with the mantle and crossed *on dry ground*; Elijah taken up
+  beyond it; Elisha crosses back.
 
 ## Related places
 
@@ -573,3 +587,5 @@ does not settle the bank. See [[The Brook Cherith]] and [[Elijah Fed by Ravens]]
 - The king crosses back with all the people; Barzillai, eighty, goes over with him and turns back; Chimham goes on with
   the king — 2 Samuel 19:31–41, [[Barzillai and the Quarrel over the King]]
 - Judah escorts the king *from the Jordan even to Jerusalem* as Israel follows Sheba — 2 Samuel 20:2, [[Sheba's Revolt]]
+- Elijah strikes it with his mantle and crosses with Elisha on dry ground; Elisha strikes it with the same mantle and
+  crosses back alone — 2 Kings 2:6–14, [[Elijah Taken Up to Heaven]]

@@ -16,6 +16,7 @@ tags: [connection]
   but in Israel.*
 - Compare [[The Crossing of the Sea]] — **Exodus 14:11** — *Because there were no graves in Egypt, have you taken us away
   to die in the wilderness?* (stored WEB)
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:14** — *Where is Yahweh, the God of Elijah?* (stored WEB)
 
 ## Analysis
 
@@ -38,6 +39,12 @@ first is not something the text says; the construction is rare enough to note.
 Israel; Yahweh to Israel's king; and a Syrian to an Israelite prophet. The king of Israel is the one who acts as though
 the sentence were false, and he sends to the god of a Philistine city, [[Ekron]], which once cried out at *the ark of
 the God of Israel* (1 Samuel 5:10). Within four chapters a foreign general says what the king would not.
+
+**Between 1:3 and 5:15 — 2 Kings 2:14.** Between the king who acts as if *there is no God in Israel* (1:3) and the
+Aramean who confesses there is none *but in Israel* (5:15), the new prophet asks *Where is Yahweh, the God of Elijah?*
+and the Jordan divides. *ʾAyyēh YHWH* is in the WLC only there and at Jeremiah 2:6, 8. See [[Elijah Taken Up to Heaven]] and
+[[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]]. Source: stored WEB 2 Kings 1:3; 2:14; 5:15. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

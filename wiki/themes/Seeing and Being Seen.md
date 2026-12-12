@@ -633,6 +633,17 @@ him differently — *my lord Elijah* to the steward, the troubler to the king. S
 stored WEB 1 Kings 3:5; 9:2; 11:9; 17:3; 18:1–17. Hebrew WLC (OpenScriptures morphhb), niphal of *rāʾâ* in Kings
 checked by morphology code, 2026-12-11.
 
+### *If you see me when I am taken* — 2 Kings 2:10–12
+
+The gift is made to hang on sight: *If you see me when I am taken from you, it will be so for you; but if not, it will
+not be so* (2:10). *Elisha saw it* (2:12), and then *He saw him no more*. *Rāʾâ* is used three times in the pericope,
+all of Elisha. The fifty sons of the prophets *stood opposite them at a distance* (2:7) and see only the crossings. The
+same chariots of fire are seen again at Dothan only when Yahweh opens the servant's eyes (6:17), and the disciples at
+the ascension are *looking* when he is taken up (Acts 1:9–11). See [[Elijah Taken Up to Heaven]],
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]], and
+[[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]. Source: stored WEB 2 Kings 2:7–12; 6:17.
+WEB Acts 1:9–11 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
   them*; *Ahithophel saw*.
@@ -1009,6 +1020,7 @@ checked by morphology code, 2026-12-11.
 - [[The Queen of Sheba]] — 1 Kings 10:4–7; *until I came and my eyes had seen it*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *so that you won't be recognized*; *Ahijah could not see*.
 - [[Elijah and Obadiah]] — 1 Kings 18:1–17; *Go, show yourself to Ahab*; *he recognized him*; *when Ahab saw Elijah*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:10–12; *If you see me when I am taken*; *Elisha saw it*; *He saw him no more*.
 
 ## Related themes
 

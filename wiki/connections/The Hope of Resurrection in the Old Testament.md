@@ -25,7 +25,8 @@ tags: [connection]
   resurrection*. See [[The Widow of Zarephath]] and
   [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]].
 - **Genesis 5:24; 2 Kings 2:11** — Enoch taken, Elijah taken: two men removed from death rather than
-  through it. See [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]].
+  through it. See [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]] and [[Elijah Taken Up to Heaven]], where the man
+  who had asked Yahweh to *take away my life* (1 Kings 19:4) is taken up without dying.
 - **Isaiah 25:8** — *"He has swallowed up death forever!"*
 - **Isaiah 26:19** — *"Your dead shall live. My dead bodies shall arise. Awake and sing, you who
   dwell in the dust."*

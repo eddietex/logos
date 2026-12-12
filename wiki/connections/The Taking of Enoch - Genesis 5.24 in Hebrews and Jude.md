@@ -9,7 +9,7 @@ tags: [connection]
 
 - **Genesis 5:21–24** — *"Enoch walked with God, and he was not found, for God took him"* —
   [[From Adam to Noah]]
-- **2 Kings 2:1–12** *(not yet ingested)* — Elijah taken up, the Bible's only comparable departure
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:1–12** — Elijah taken up, the Bible's only comparable departure
 - **Job 7:8, 21** — *"Your eyes shall be on me, but I shall not be"* — *wəʾênennî*, the first-person
   form of Genesis 5:24's *wəʾênennû*, *"he was not."* Job uses Enoch's word for a disappearance with
   no one taking him: *"You will seek me diligently, but I shall not be."* — [[The Arrows of the Almighty]]
@@ -92,6 +92,15 @@ inference stacked on inference; the connection worth keeping is simpler. Genesis
 as the rule of human life in the most relentless way available to it, and in the same chapter records
 one exception. Everything the Bible later says about resurrection and about not seeing death has this
 verse behind it as the first precedent.
+
+**2 Kings 2 now ingested.** In [[Elijah Taken Up to Heaven]] *lāqaḥ* is used four times of Elijah being taken: *Yahweh will take away your
+master* (2:3, 5), *before I am taken from you* (2:9, niphal), *when I am taken from you* (2:10, pual). The scene also
+has Enoch's walking: *as they continued on and talked* (2:11), though with *hālaḵ* in the qal, not Enoch's
+*hiṯhallēḵ*, and with a human companion. Like Enoch, Elijah *was not found*: fifty men search three days *but didn't
+find him* (2:17). Unlike Enoch, his going is seen and narrated — the chariot and horses of fire, the whirlwind — and it
+is made the condition of his successor's gift (2:10). See
+[[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]. Source: stored WEB 2 Kings 2:1–17. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

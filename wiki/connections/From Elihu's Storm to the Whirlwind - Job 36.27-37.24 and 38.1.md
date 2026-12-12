@@ -24,6 +24,7 @@ tags: [connection]
 - **Job 9:17** — Job: God *"breaks me with a storm"* — *śəʿārâ*, the word of 38:1 — [[There Is No Umpire Between Us]]
 - **Job 28:26** — *"When he made a decree for the rain, and a way for the lightning of the thunder"* — the
   same Hebrew as 38:25b — [[Where Shall Wisdom Be Found]]
+- [[Elijah Taken Up to Heaven]] — **2 Kings 2:1, 11** — *Elijah went up by a whirlwind into heaven* (stored WEB)
 
 ## Analysis
 
@@ -82,6 +83,12 @@ which is a harder answer to Job, and a stranger one, than anything Elihu said.
 And Job's own word stands at the start of it. *"He breaks me with a storm"* (9:17), Job said, in the speech
 where he despaired of ever getting a hearing. *Śəʿārâ* is the storm of 38:1. The storm Job feared would
 crush him is the place from which God answers him.
+
+**The same whirlwind elsewhere — 2 Kings 2:1, 11.** *Səʿārâ*, the whirlwind Yahweh answers Job out of (38:1; 40:6),
+is in the WLC in twenty-two verses, and twice it carries a man up: *When Yahweh was about to take Elijah up by a
+whirlwind into heaven* (2 Kings 2:1), *Elijah went up by a whirlwind into heaven* (2:11) — with *haššāmāyim*, *into
+heaven*, only there. Out of the *səʿārâ* Yahweh speaks to Job; by it he takes Elijah. See [[Elijah Taken Up to Heaven]]. Source: stored WEB
+Job 38:1; 40:6; 2 Kings 2:1, 11. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

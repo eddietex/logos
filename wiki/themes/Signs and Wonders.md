@@ -308,6 +308,16 @@ the count of Jericho's last day (Joshua 6:15–16) and of the Shunammite's son's
 the rain is not set as a test and not called a sign; it is what was promised in 18:1. See [[The Drought Ends]].
 Source: stored WEB Joshua 6:15–16; 1 Kings 18:1, 41–45. WEB 2 Kings 4:35 checked at bible-api.com, 2026-12-11.
 
+### The waters divided, and the chariot of fire — 2 Kings 2:8, 11, 14
+
+Elijah's mantle *struck the waters, and they were divided here and there, so that they both went over on dry ground*
+(2:8) — *struck the waters* is said in the WLC only here, at 2:14, and of Moses' rod at the Nile (Exodus 7:20); *dry
+ground* is the sea's and the Jordan's under Moses and Joshua (Exodus 14:21; Joshua 3:17). *A chariot of fire and horses
+of fire* part the two men (2:11), seen again only around Elisha at Dothan (6:17). Elisha repeats the stroke, the waters
+divide, and the sign marks him as successor (2:14–15). See [[Elijah Taken Up to Heaven]] and
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]. Source: stored WEB Exodus 7:20; 14:21;
+Joshua 3:17; 2 Kings 2:8–15; 6:17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -427,6 +437,7 @@ Source: stored WEB Joshua 6:15–16; 1 Kings 18:1, 41–45. WEB 2 Kings 4:35 che
 - [[The Widow of Zarephath]] — 1 Kings 17:14–24; the jars that do not fail; the child revived.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24, 33–39; *the God who answers by fire*; the fire on the drenched altar.
 - [[The Drought Ends]] — 1 Kings 18:43–45; seven looks; *a small cloud, like a man's hand*; *a great rain*.
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:8, 11, 14; the Jordan divided twice; *a chariot of fire and horses of fire*.
 
 ## Related themes
 
