@@ -379,6 +379,16 @@ companion is a man, not God; the likeness is in the ending. See [[Elijah Taken U
 [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]. Source: stored WEB Genesis 5:24; 2 Kings 2:1–11. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *He held to the sins of Jeroboam* — 2 Kings 3:3
+
+The vocabulary of loyalty turned the wrong way. Deuteronomy asks Israel to *walk after Yahweh your God … and cling to
+him* (13:4); Joshua, *hold fast to Yahweh your God* (23:8). Jehoram *held to* (*dāḇēq*) *the sins of Jeroboam* and
+*didn't depart* from them (3:3). The same two verbs, in the same verse, praise Hezekiah: *he joined with Yahweh. He
+didn't depart from following him* (18:6) — in the WLC the only two verses where they stand together. See
+[[Jehoram King of Israel]] and
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB Deuteronomy 13:4; Joshua 23:8; 2 Kings
+3:3; 18:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -458,6 +468,7 @@ companion is a man, not God; the likeness is in the ending. See [[Elijah Taken U
 - [[Ahaziah King of Israel]] — 1 Kings 22:52; *walked in the way of his father, and in the way of his mother, and in the
   way of Jeroboam*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:11; *as they continued on and talked*, and Elijah taken from the road.
+- [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam*; *He didn't depart from them*.
 
 ## Related themes
 

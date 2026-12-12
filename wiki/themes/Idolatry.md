@@ -892,6 +892,16 @@ checked). See [[Ahaziah Inquires of Baal Zebub]], [[Baal Zebub]], and
 [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]. Source: stored WEB Exodus 14:11; 1 Kings
 22:53; 2 Kings 1:2–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *He put away the pillar of Baal that his father had made* — 2 Kings 3:2
+
+A partial reform in Israel. Jehoram *put away* (*hēsîr*) one object, *the pillar of Baal* — a *maṣṣēḇâ*, which the law
+commands Israel to *dash in pieces* (Deuteronomy 7:5; 12:3) and says Yahweh *hates* (16:22) — and left the cult: the
+house of Baal, its prophets, worshipers, and priests stand until Jehu (10:19–21), and a pillar of Baal is broken down
+then (10:27). And the next verse keeps the older idolatry, *he held to the sins of Jeroboam* (3:3): Baal touched, the
+calves kept. See [[Jehoram King of Israel]] and
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB Deuteronomy 7:5; 12:3;
+16:22; 2 Kings 3:2–3; 10:19–29.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1075,6 +1085,8 @@ checked). See [[Ahaziah Inquires of Baal Zebub]], [[Baal Zebub]], and
   done so*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–16; *Go, inquire of Baal Zebub, the god of Ekron*; *Is it because
   there is no God in Israel?*
+- [[Jehoram King of Israel]] — 2 Kings 3:2–3; *he put away the pillar of Baal*; *Nevertheless he held to the sins of
+  Jeroboam*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

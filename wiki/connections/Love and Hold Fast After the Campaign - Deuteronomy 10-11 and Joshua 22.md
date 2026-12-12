@@ -47,3 +47,11 @@ law also joins communities whose homes lie on different sides of the Jordan.
 See [[Law and Obedience]], [[Love]], and [[Covenant]].
 
 Sources: stored WEB Deuteronomy 10–11 and Joshua 22:1–9. No source-language claim is made.
+
+### 2 Kings 3:3 — the verb turned
+
+The *hold fast* of Deuteronomy 10:20 and Joshua 22:5 (*dāḇaq*) is used in Kings of a king of Israel who *held to the
+sins of Jeroboam* and *didn't depart from them* (2 Kings 3:3), and of Hezekiah, who *joined with Yahweh* and *didn't
+depart from following him* (18:6). See [[Jehoram King of Israel]] and
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB Deuteronomy 10:20; Joshua 22:5; 2 Kings
+3:3; 18:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

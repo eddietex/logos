@@ -20,7 +20,9 @@ tags: [connection]
 - [[Naboth's Vineyard]] — **1 Kings 21:22** — *like the house of Jeroboam the son of Nebat, and like the house of Baasha*
 - [[Ahaziah King of Israel]] — **1 Kings 22:52** — *in the way of Jeroboam the son of Nebat, in which he made Israel to
   sin*, after *the way of his father, and … the way of his mother*
-- **2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
+- [[Jehoram King of Israel]] — **2 Kings 3:3** — *Nevertheless he held to the sins of Jeroboam the son of Nebat, with
+  which he made Israel to sin. He didn't depart from them.*
+- **2 Kings 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
   28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
   sin a great sin*
@@ -123,3 +125,16 @@ house like the house of Jeroboam the son of Nebat, and like the house of Baasha 
 with which you have provoked me to anger, and have made Israel to sin* (21:22). The charge, *made Israel to sin*
 (*wattaḥăṭiʾ ʾeṯ-yiśrāʾēl*), is Jeroboam's, applied now to a king whose own sin is Baal. The sins of Jeroboam are the
 standard even where they are not the offence. Source: stored WEB 1 Kings 14:16; 16:2; 21:22.
+
+### 2 Kings 3:3 now ingested
+
+In [[Jehoram King of Israel]] the refrain changes form. 1 Kings measured its northern kings by walking — *walked in
+the way of Jeroboam*, *in his sin*, *in the sins of Jeroboam* (15:26, 34; 16:19, 26, 31; 22:52). The first northern
+verdict of 2 Kings measures by not leaving: *he held to (dāḇēq) the sins of Jeroboam … He didn't depart from them*
+(*lōʾ-sār mimmennâ*, singular, *from it*). It is the ninth of the twenty-one verses, the first in 2 Kings, and the
+first of the *didn't depart* verdicts that run to the fall of Samaria (17:22, again *mimmennâ*). It follows a reform:
+Jehoram *put away the pillar of Baal* (3:2), the first instance of what this page says of Jehu, that a king can remove
+Baal and keep Jeroboam. See
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]] and [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source:
+stored WEB 1 Kings 15:26, 34; 16:19, 26, 31; 22:52; 2 Kings 3:2–3; 10:28–29; 17:22. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

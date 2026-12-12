@@ -240,6 +240,15 @@ at 3:4–27. His son Ahaziah serves Baal in his way and dies at the word of the 
 his son's day* (1 Kings 21:29) has not yet fallen. See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings
 21:20, 29; 2 Kings 1:1, 17; 3:1, 5.
 
+### *The pillar of Baal that his father had made* — 2 Kings 3:1–3
+
+His second son is measured against him and set apart: Jehoram did evil, *but not like his father, and like his mother,
+for he put away the pillar of Baal that his father had made* (3:2). The pillar is credited to Ahab here and nowhere in
+his own account, which names an altar, the house of Baal, and the Asherah (1 Kings 16:32–33). His house is given its
+last twelve years as Omri was given its first (16:23; 3:1). See [[Jehoram King of Israel]] and
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB 1 Kings 16:23, 32–33; 2
+Kings 3:1–3.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -326,6 +335,10 @@ his son's day* (1 Kings 21:29) has not yet fallen. See [[Ahaziah Inquires of Baa
 - [[Ahaziah King of Israel]] — 1 Kings 22:52–53; *the way of his father*; *in all the ways that his father had done so*.
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1, 17; *Moab rebelled against Israel after the death of Ahab*.
+- [[Jehoram King of Israel]] — 2 Kings 3:1–2; *Jehoram the son of Ahab*; *not like his father*; *the pillar of Baal
+  that his father had made*.
+- [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
+- [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]
 
 ## Related people
 

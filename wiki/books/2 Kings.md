@@ -79,6 +79,19 @@ See [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 
 [[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]], and
 [[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]].
 
+[[Jehoram King of Israel]] (3:1–3) is the opening frame of the reign of [[Jehoram (son of Ahab)]], the last king of
+Omri's house: *in the eighteenth year of Jehoshaphat*, which reads on from Ahaziah's frame but not with 1:17
+(flagged), and *twelve years*, the length Kings otherwise gives only Omri (1 Kings 16:23). The verdict turns twice on
+*raq*, *only*: evil, *but not like his father, and like his mother, for he put away the pillar of Baal that his father
+had made*; *Nevertheless he held to the sins of Jeroboam … He didn't depart from them* (3:2–3). It is the first of 2
+Kings' *didn't depart* verdicts, and with Hoshea's (17:2) one of two softened verdicts on a king of Israel. The pillar
+is named nowhere in Ahab's account, and a pillar of Baal is broken down by Jehu (10:27); the tension is set out, not
+resolved. Kings gives the reign no closing frame. See
+[[Evil, but Not Like - 2 Kings 3.2 and 17.2]],
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]],
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]], and
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -107,7 +120,7 @@ merge, or reorder them freely.
 - [x] [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14
 - [x] [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22
 - [x] [[Elisha Mocked at Bethel]] — 2 Kings 2:23–25
-- [ ] Jehoram King of Israel — 2 Kings 3:1–3
+- [x] [[Jehoram King of Israel]] — 2 Kings 3:1–3
 - [ ] The Campaign Against Moab — 2 Kings 3:4–27
 - [ ] The Widow's Oil — 2 Kings 4:1–7
 - [ ] The Shunammite's Son — 2 Kings 4:8–37
@@ -180,7 +193,8 @@ merge, or reorder them freely.
 - [[The Angel of Yahweh]] — sends Elijah to the messengers, and down with the third captain (1:3, 15)
 - [[Baal Zebub]] — *the god of Ekron* (1:2)
 - [[Captains of Fifty (of Ahaziah's time)]] — two consumed by fire; the third kneels and is spared (1:9–15)
-- [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17)
+- [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17); twelve years; evil, *but not like his father*; puts
+  away the pillar of Baal (3:1–3)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
 
 ## Key places

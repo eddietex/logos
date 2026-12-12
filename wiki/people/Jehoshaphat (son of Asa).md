@@ -104,6 +104,15 @@ two fathers' ways. The synchronism remains flagged on [[Jehoshaphat King of Juda
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
 22:43, 51–52.
 
+### *In the eighteenth year of Jehoshaphat* — 2 Kings 3:1
+
+Ahab's second son is dated by him too: *Jehoram the son of Ahab began to reign over Israel in Samaria in the
+eighteenth year of Jehoshaphat king of Judah* (3:1), which reads on from Ahaziah's seventeenth (1 Kings 22:51) and not
+with 1:17, *the second year of Jehoram the son of Jehoshaphat*. Flagged on [[Jehoshaphat King of Judah]]; not
+resolved. His own verdict's qualification, *However the high places were not taken away* (22:43), is the Judahite
+mirror of Jehoram's. See [[Jehoram King of Israel]] and [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source: stored
+WEB 1 Kings 22:43, 51; 2 Kings 1:17; 3:1–3.
+
 ## Timeline / key events
 
 - Succeeds his father Asa — 1 Kings 15:24, [[Abijam and Asa of Judah]]
@@ -136,6 +145,8 @@ two fathers' ways. The synchronism remains flagged on [[Jehoshaphat King of Juda
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[Ahaziah King of Israel]] — 1 Kings 22:51; *in the seventeenth year of Jehoshaphat king of Judah*.
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
+- [[Jehoram King of Israel]] — 2 Kings 3:1; *in the eighteenth year of Jehoshaphat king of Judah*.
+- [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]
 
 ## Related people
 
@@ -148,6 +159,7 @@ two fathers' ways. The synchronism remains flagged on [[Jehoshaphat King of Juda
 - [[Jehu (son of Hanani)]] — who rebukes the alliance in Chronicles (2 Chronicles 19:2)
 - [[Ben Hadad (of Ahab's time)]] — *the king of Syria*, whose captains take him for the king of Israel (22:31–33)
 - [[Ahaziah (son of Ahab)]] — king of Israel from his seventeenth year (22:51); his offer of partnership refused (22:49)
+- [[Jehoram (son of Ahab)]] — king of Israel from his eighteenth year (2 Kings 3:1), his ally against Moab (3:7)
 
 ## Themes associated
 

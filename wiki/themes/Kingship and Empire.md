@@ -1627,6 +1627,17 @@ passes to a brother for the first time in Israel. **Flagged:** the synchronism o
 the passage page. See [[Ahaziah Inquires of Baal Zebub]] and [[Jehoram (son of Ahab)]]. Source: stored WEB 1 Kings
 22:51; 2 Kings 1:1, 9–18; 3:1; 8:16.
 
+### *And reigned twelve years* — 2 Kings 3:1
+
+The northern frame for Ahab's second son: *in the eighteenth year of Jehoshaphat king of Judah*, *twelve years* (3:1)
+— a reign's length the WLC gives otherwise only to Omri (1 Kings 16:23), so that the house of Omri has twelve years at
+its founding and twelve at its end. The verdict is graded, *evil … but not like his father*, a softening Kings gives
+one other king of Israel, Hoshea (17:2); in Judah the grading runs the other way, *However the high places were not
+taken away*. No closing frame follows: the reign ends at Jehu's bow (9:24) with no *rest of the acts* and no burial.
+See [[Jehoram King of Israel]] and
+[[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source: stored WEB 1 Kings 16:23; 22:43; 2 Kings 3:1–3; 9:24–26; 17:2.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1992,6 +2003,7 @@ the passage page. See [[Ahaziah Inquires of Baal Zebub]] and [[Jehoram (son of A
 - [[Ahaziah King of Israel]] — 1 Kings 22:51; the northern frame, *two years*; the book ends before the reign does.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1, 9–18; *the king has said, "Come down!"*; the frame closed, the
   successor a brother *because he had no son*.
+- [[Jehoram King of Israel]] — 2 Kings 3:1–3; the frame, *twelve years*; a graded verdict; no closing frame.
 
 ## Related themes
 

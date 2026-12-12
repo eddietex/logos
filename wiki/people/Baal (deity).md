@@ -119,6 +119,16 @@ Carmel question again — *If Yahweh is God, follow him; but if Baal, then follo
 king alone, and answered by fire from the sky (1:10, 12). See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB
 1 Kings 16:31; 18:21; 22:53; 2 Kings 1:2–16.
 
+### *The pillar of Baal that his father had made* — 2 Kings 3:2
+
+Ahab's second son *put away the pillar of Baal that his father had made* (3:2) — *maṣṣəḇaṯ habbaʿal*, a standing
+stone, named nowhere in Ahab's account of the altar, the house, and the Asherah (1 Kings 16:32–33). The verb is
+*hēsîr*, *put away*, not the law's *dash in pieces*. One object is removed and the cult stays: the house of Baal, its
+prophets, its worshipers, and its priests are all still there for Jehu (10:19–21), and *the pillar of Baal* is broken
+down then (10:27) — flagged, not resolved. See [[Jehoram King of Israel]] and
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB Deuteronomy 7:5; 1
+Kings 16:32–33; 2 Kings 3:2; 10:19–27.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -135,6 +145,7 @@ king alone, and answered by fire from the sky (1:10, 12). See [[Ahaziah Inquires
 - Served and worshiped by Ahaziah son of Ahab, *in all the ways that his father had done* — 1 Kings 22:53,
   [[Ahaziah King of Israel]]
 - Ahaziah sends in sickness to *Baal Zebub, the god of Ekron* — 2 Kings 1:2, [[Ahaziah Inquires of Baal Zebub]]
+- His pillar, made by Ahab, put away by Jehoram — 2 Kings 3:2, [[Jehoram King of Israel]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -155,6 +166,8 @@ king alone, and answered by fire from the sky (1:10, 12). See [[Ahaziah Inquires
 - [[Ahaziah King of Israel]] — 1 Kings 22:53; *He served Baal and worshiped him*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–16; *Baal Zebub, the god of Ekron*; *Is it because there is no God in
   Israel?*
+- [[Jehoram King of Israel]] — 2 Kings 3:2; *he put away the pillar of Baal that his father had made*.
+- [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).
@@ -170,6 +183,7 @@ king alone, and answered by fire from the sky (1:10, 12). See [[Ahaziah Inquires
 - [[Prophets of Baal (of Elijah's time)]] — his four hundred fifty prophets, summoned to Carmel (1 Kings 18:19).
 - [[Ahaziah (son of Ahab)]] — who served and worshiped him as his father had (1 Kings 22:53).
 - [[Baal Zebub]] — *the god of Ekron*, to whom Ahaziah sends (2 Kings 1:2); the relation to Baal is not stated
+- [[Jehoram (son of Ahab)]] — who put away his pillar (2 Kings 3:2)
 
 ## Themes associated
 - [[Idolatry]]

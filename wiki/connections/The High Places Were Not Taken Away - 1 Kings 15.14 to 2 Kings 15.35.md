@@ -71,3 +71,12 @@ pair of statements it made for Asa. Recorded, not resolved; see
 WEB 2 Chronicles 17:6; 20:33 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-12.
 
+### 2 Kings 3:2–3 — the formula's mirror in Israel
+
+The first northern verdict of 2 Kings uses this refrain's particle and verb the other way round. Where a good king of
+Judah is lowered by *raq habbāmôṯ lōʾ-sārû*, *only the high places did not depart*, Jehoram of Israel is raised by
+*raq lōʾ kəʾāḇîw*, *only not like his father*, because *he put away* (*wayyāsar*) *the pillar of Baal*, and lowered
+again by a second *raq*, *he didn't depart* (*lōʾ-sār*) from the sins of Jeroboam (3:2–3). See
+[[Jehoram King of Israel]] and
+[[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source: stored WEB 2 Kings 3:2–3. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-12.

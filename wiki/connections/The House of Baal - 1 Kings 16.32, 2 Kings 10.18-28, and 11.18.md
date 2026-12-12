@@ -9,6 +9,8 @@ tags: [connection]
 
 - [[Ahab King over Israel]] — **1 Kings 16:32** — *He raised up an altar for Baal in the house of Baal, which he had built in
   Samaria.* (stored WEB)
+- [[Jehoram King of Israel]] — **2 Kings 3:2** — *he put away the pillar of Baal that his father had made*; the house is
+  not named
 - **2 Kings 10:18–28** *(not yet ingested; WEB checked)* — *Ahab served Baal a little; but Jehu will serve him much*;
   *the house of Baal was filled from one end to another*; *they … broke down the house of Baal, and made it a latrine,
   to this day. Thus Jehu destroyed Baal out of Israel.*
@@ -50,3 +52,12 @@ house falls with Athaliah, the daughter of Omri's house who ruled in Judah. See 
 Sources: stored WEB Judges 9:4; 1 Kings 16:32. WEB 2 Kings 8:18, 26; 9:7; 10:18–28; 11:18 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files,
 2026-12-11: *bêṯ habbaʿal* as above.
+
+### 2 Kings 3:2 now ingested
+
+Between the building and the breaking, Ahab's second son *put away the pillar of Baal that his father had made* (3:2).
+The verse does not say the pillar stood in the house of Baal, and it does not touch the house: when Jehu comes, the
+house is still *filled from one end to another* (10:21), its pillars are brought out and burned, and *the pillar of
+Baal* is broken down with it (10:26–27). How the pillar Jehoram removed relates to the one Jehu broke is set out on
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]], not resolved. See
+[[Jehoram King of Israel]]. Source: stored WEB 1 Kings 16:32; 2 Kings 3:2; 10:21–27.

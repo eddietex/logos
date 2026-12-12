@@ -127,6 +127,12 @@ he returned to Samaria* (2 Kings 2:25). *Returned*, *šāḇ*, though Kings has 
 verse begins Jehoram son of Ahab's reign *over Israel in Samaria* (3:1), and Elisha will be known in Aram as *the
 prophet who is in Samaria* (5:3). See [[Elisha Mocked at Bethel]]. Source: stored WEB 2 Kings 2:1–25; 3:1; 5:3.
 
+### *Began to reign over Israel in Samaria* — 2 Kings 3:1
+
+The frame of Ahab's second son repeats his brother's: *Jehoram the son of Ahab began to reign over Israel in Samaria*
+(3:1), twelve years, the last of Omri's house in Omri's city. The pillar of Baal he put away (3:2) is not located by
+the verse. See [[Jehoram King of Israel]]. Source: stored WEB 1 Kings 16:24; 2 Kings 3:1–3.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -148,6 +154,7 @@ prophet who is in Samaria* (5:3). See [[Elisha Mocked at Bethel]]. Source: store
 - [[Ahaziah King of Israel]] — 1 Kings 22:51; *began to reign over Israel in Samaria*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–3; *his upper room that was in Samaria*; *the king of Samaria*.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:25; *from there he returned to Samaria*.
+- [[Jehoram King of Israel]] — 2 Kings 3:1; *began to reign over Israel in Samaria*.
 
 ## Related places
 
@@ -181,3 +188,4 @@ prophet who is in Samaria* (5:3). See [[Elisha Mocked at Bethel]]. Source: store
 - Ahaziah falls through the lattice of his upper room; Elijah comes down to him with the sentence; he dies — 2 Kings
   1:2–17, [[Ahaziah Inquires of Baal Zebub]]
 - Elisha returns there from Carmel at the end of his first circuit — 2 Kings 2:25, [[Elisha Mocked at Bethel]]
+- Jehoram son of Ahab begins to reign there, twelve years — 2 Kings 3:1, [[Jehoram King of Israel]]

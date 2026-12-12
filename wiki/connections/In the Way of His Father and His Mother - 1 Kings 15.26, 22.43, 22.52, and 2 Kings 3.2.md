@@ -13,8 +13,8 @@ tags: [connection]
   from it, doing that which was right in Yahweh's eyes.*
 - [[Ahaziah King of Israel]] — **1 Kings 22:52–53** — *walked in the way of his father, and in the way of his mother,
   and in the way of Jeroboam the son of Nebat … in all the ways that his father had done so.*
-- **2 Kings 3:2** *(not yet ingested; WEB checked)* — Jehoram son of Ahab: *He did that which was evil in Yahweh's
-  sight, but not like his father, and like his mother, for he put away the pillar of Baal that his father had made.*
+- [[Jehoram King of Israel]] — **2 Kings 3:2** — Jehoram son of Ahab: *He did that which was evil in Yahweh's sight, but
+  not like his father, and like his mother, for he put away the pillar of Baal that his father had made.*
 - **2 Kings 14:3; 15:3, 34; 21:21; 22:2; 23:32; 24:9** *(not yet ingested; WEB checked)* — the son measured by the
   father, for good and for evil
 - **2 Chronicles 22:3** *(not yet ingested; WEB checked)* — Ahaziah of Judah: *He also walked in the ways of Ahab's
@@ -68,3 +68,16 @@ the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-
 22:53; 2 Chronicles 20:32; *wbdrk ʾmw* only 1 Kings 22:53; lemmas 517 with 1870 in one verse at Deuteronomy 22:6;
 1 Kings 22:53; Ezekiel 21:26; 2 Chronicles 22:3; *kkl ʾšr ʿśh ʾbyw* at 1 Kings 22:54; 2 Kings 24:9, and with a name
 between at 2 Kings 14:3; 15:3, 34; 18:3; 2 Chronicles 26:4; 27:2; 29:2; *kkl ʾšr ʿśw ʾbtyw* at 2 Kings 23:32, 37.
+
+### 2 Kings 3:2 now ingested
+
+In [[Jehoram King of Israel]] the second son is measured by the same two as the first, and set apart from both: *raq
+lōʾ kəʾāḇîw ûḵəʾimmô*, *only not like his father and like his mother*. One negative stands before both comparisons,
+and the wiki reads it as governing both; the WEB's *and like his mother* is quoted verbatim, not taken as a positive
+comparison. The reason given is one act against the father's work, *for he put away the pillar of Baal that his father
+had made*. Ten verses on, Elisha sends him back to the same pair: *Go to the prophets of your father, and to the
+prophets of your mother* (3:13). The two brothers' verdicts remain the only ones in Kings that measure a king by his
+mother. See
+[[Evil, but Not Like - 2 Kings 3.2 and 17.2]] and
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB 2 Kings 3:2, 13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

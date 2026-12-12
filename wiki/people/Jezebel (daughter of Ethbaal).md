@@ -87,6 +87,17 @@ not adopted). She is still alive at the end of 1 Kings; her death is at 2 Kings 
 16:31; 21:25; 22:52. WEB 2 Kings 3:2; 9:22, 30–37 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
 
+### *And like his mother* — 2 Kings 3:2
+
+Ahab's second son is measured by his mother as his brother was, and set apart from her: *He did that which was evil in
+Yahweh's sight, but not like his father, and like his mother* (3:2), the one negative read as governing both. She is
+not named in the verdict; Jehu names her to his face, *the prostitution of your mother Jezebel and her witchcraft*
+(9:22). These are the only two verdicts in Kings that measure a king by his mother. Whether the pillar of Baal he put
+away was later set up again — by her or anyone — the text does not say (reported, not adopted). See
+[[Jehoram King of Israel]] and
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB 2 Kings 3:2; 9:22;
+10:27. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
@@ -96,6 +107,8 @@ not adopted). She is still alive at the end of 1 Kings; her death is at 2 Kings 
   the rampart of Jezreel — 1 Kings 21:5–25, [[Naboth's Vineyard]]
 - *The way of his mother* named in the verdict on Ahab's son, the mother unnamed — 1 Kings 22:52,
   [[Ahaziah King of Israel]]
+- *Not like his father, and like his mother*: Jehoram's verdict measures him by her, unnamed — 2 Kings 3:2,
+  [[Jehoram King of Israel]]
 
 ## Appears in
 
@@ -113,6 +126,8 @@ not adopted). She is still alive at the end of 1 Kings; her death is at 2 Kings 
 - [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]
 - [[Ahaziah King of Israel]] — 1 Kings 22:52; *and in the way of his mother* (unnamed).
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
+- [[Jehoram King of Israel]] — 2 Kings 3:2; *but not like his father, and like his mother*.
+- [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
 
 ## Related people
 
@@ -126,6 +141,8 @@ not adopted). She is still alive at the end of 1 Kings; her death is at 2 Kings 
 - [[Naboth the Jezreelite]] — whose death she arranges by letters (21:8–14)
 - [[Elijah the Tishbite]] — whose life she swore to take (19:2), and who brings Yahweh's sentence on her (21:23)
 - [[Ahaziah (son of Ahab)]] — Ahab's son, who walked *in the way of his mother* (22:52); her son is not stated
+- [[Jehoram (son of Ahab)]] — her son, *your mother Jezebel* (2 Kings 9:22); *not like his father, and like his
+  mother* (3:2)
 
 ## Themes associated
 

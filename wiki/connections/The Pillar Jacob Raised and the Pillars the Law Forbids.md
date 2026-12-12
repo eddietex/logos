@@ -28,6 +28,8 @@ tags: [connection]
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:12; Ebenezer, *Yahweh helped us until now*
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:23; *high places, sacred pillars, and Asherah poles on every high hill*,
   built by Judah in its first reign
+- [[Jehoram King of Israel]] — 2 Kings 3:2; *he put away the pillar of Baal that his father had made*, the only pillar in
+  the WLC that is *put away* (*hēsîr*) rather than broken
 - 2 Kings 17:10; 18:4; 23:14 — the pillars Israel keeps putting up and the kings who break them
 - Hosea 3:4; 10:1–2 — pillars as both loss and indictment
 - Isaiah 19:19 — *"a pillar at its border to Yahweh"*, in Egypt
@@ -135,3 +137,13 @@ and Deuteronomy would rather lose Jacob's stone than keep Jeroboam's.**
 See [[Jacob's Ladder at Bethel]], [[Bethel from Jacob's Pillar to Jeroboam's Calf]], [[Jacob]],
 [[Bethel]], [[Remembrance]], [[Sacrifice and Offering]], [[Sacrifice Before the Priesthood]], and
 [[The Trees of the Patriarchs]].
+
+### 2 Kings 3:2 now ingested
+
+The first pillar named in 2 Kings is Baal's, and it is named in being removed: Jehoram *put away the pillar of Baal
+that his father had made* (3:2). The law's verb for the nations' pillars is *šibbar*, *dash in pieces* (Deuteronomy
+7:5; 12:3), and Hezekiah and Josiah use it (18:4; 23:14); Jehoram's verb is *hēsîr*, *put away*, and a pillar of Baal
+is broken down a reign later by Jehu (10:27). This is the forbidden kind of pillar without any of the ambiguity this
+page records for Jacob's: it belongs to another god by name. See [[Jehoram King of Israel]] and
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB Deuteronomy 7:5; 12:3;
+2 Kings 3:2; 10:26–27; 18:4; 23:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

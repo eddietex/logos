@@ -37429,3 +37429,73 @@ Leviticus 26:22; Ezekiel 5:17; 14:15; *baddereḵ* at 1 Kings 13:24 and 2 Kings 
 11:6–7; Jeremiah 20:8; Ezekiel 5:17; 14:15; Amos 5:19; Habakkuk 1:10; Lamentations 3:10; 2 Chronicles 22:2; 36:16;
 Luke 9:54–55 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 3.1-3 — Jehoram King of Israel
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 3:1–3.
+Created [[Jehoram King of Israel]]: the opening frame of the reign of the last king of Omri's house, with no closing
+frame anywhere in Kings (no *rest of the acts*, no burial; 9:24–26); *the eighteenth year of Jehoshaphat* read on from
+1 Kings 22:51 and the 1:17 and 8:16 dates left flagged; *twelve years*, as a reign's length in the WLC only Omri's (1
+Kings 16:23) and his; *raq lōʾ kəʾāḇîw ûḵəʾimmô*, with the one negative read as governing both comparisons, the second
+and last verdict in Kings to measure a king by his mother, and Elisha's *the prophets of your father, and … the
+prophets of your mother* (3:13) noted ahead; *raq lōʾ* with the evil verdict only here and of Hoshea (17:2), set
+against Judah's *raq habbāmôṯ lōʾ-sārû*; *the pillar of Baal*, named nowhere in Ahab's account, *put away* (*hēsîr*)
+where the law and Hezekiah and Josiah *dash in pieces* (*šibbar*), and the relative clause of Asa's reform (1 Kings
+15:12); *dāḇēq*, Deuteronomy's verb of clinging to Yahweh, and *lōʾ-sār mimmennâ*, singular, the first *didn't depart*
+verdict and the ninth of the twenty-one Jeroboam verses. New connections [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]
+(`verbal-parallel`), [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]] (`tension`), and
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]] (`contrast`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; the Jehoram key-people line); people
+[[Jehoram (son of Ahab)]] (the "Ahead" note trimmed; new section, timeline, appears in, related people Jeroboam and
+Baal, themes Idolatry and Sin), [[Ahab (son of Omri)]] (new section, appears in), [[Jezebel (daughter of Ethbaal)]]
+(new section, timeline, appears in, related people Jehoram), [[Jehoshaphat (son of Asa)]] (new section, appears in,
+related people Jehoram), [[Jeroboam (son of Nebat)]] (new section, timeline, appears in), and [[Baal (deity)]] (new
+section, timeline, appears in, related people Jehoram); place [[Samaria]] (new section, appears in, events); themes
+[[Kingship and Empire]], [[Idolatry]], [[Sin]], and [[Walking with God]] (new section and key passage each);
+connections [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]] (unlinked 3:2 and 3:3 entries replaced with the passage
+link; new section each), [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]] and
+[[The Pillar Jacob Raised and the Pillars the Law Forbids]] (passage entry and new section each),
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] and
+[[Love and Hold Fast After the Campaign - Deuteronomy 10-11 and Joshua 22]] (new section each). Indexes:
+[[books/index|Books]] (2 Kings 5 / 58); people (Ahab, Baal in A–E; Jehoram, Jehoshaphat, Jeroboam, Jezebel in F–M);
+places (Samaria); four theme rows; connections (Evil, but Not Like and Held Fast new, The House of Baal and The High
+Places revised in D–H; In the Way of His Father and Love and Hold Fast revised in I–N; The Pillar of Baal new, The
+Pillar Jacob Raised and The Sins of Jeroboam revised in O–S); and [[index|Wiki Index]] counts (16 / 66 started, 15
+complete; 631 passages, 589 people, 687 places, 88 themes, 1338 connections).
+
+Judgment calls: boundary kept as planned, 3:1–3, a closed regnal frame, with Mesha and the campaign (3:4–27) left to
+the next box. Title kept from the plan; no collision with any passage title, and the planned *Jehoram King of Judah*
+(8:16–24) is distinct. No new person or place pages: Hoshea, Hezekiah, Mesha, and Jehu son of Nimshi's purge are cited
+ahead from the stored text and left for their pericopes. [[House of Baal (Samaria)]] not revised: 3:2 does not locate
+the pillar, and the connection page carries the point. [[God]] not revised, as for the last several pericopes.
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]] cited from the new contrast page but not revised. [[Asa]] not
+revised: the parallel with 1 Kings 15:12–13 is on the passage page only. The pillar tension given its own page rather
+than a section on The House of Baal, because the house is not named in 3:2 and the readings need room. Themes chosen:
+Kingship and Empire, Idolatry, Sin, Walking with God.
+
+Translation note, not a contradiction between pages: *raq lōʾ kəʾāḇîw ûḵəʾimmô* is read with one negative governing
+both comparisons — *not like his father or his mother* — and the WEB's *and like his mother* is quoted verbatim but
+not taken as a positive comparison; this agrees with what
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]] already said (*separated
+from both*). *Mimmennâ* is singular; the WEB has *from them*.
+
+Flagged, recorded, and left open: the accession dates of 3:1 against 1:17 and 8:16, carried from
+[[Ahaziah Inquires of Baal Zebub]] and [[Jehoshaphat King of Judah]]; 8:25 (*twelfth year of Joram*) against 9:29
+(*eleventh year*), noted for those ingests; the pillar of Baal put away (3:2) and the pillar of Baal broken down
+(10:27), set out with three readings on [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]].
+Reported, not adopted: that the pillar was restored, by Jezebel or anyone; that it stood in the palace; that the
+reform was political; the co-regency harmonisation of the dates.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 4676 (*maṣṣēḇâ*) with 1168 (*baʿal*) only 2 Kings 3:2;
+10:26, 27; 4676 in Kings at 1 Kings 14:23; 2 Kings 3:2; 10:26, 27; 17:10; 18:4; 23:14; 4676 with 5493 at 2 Kings 3:2;
+18:4; 2 Chronicles 14:2; 4676 with 7665 at Exodus 23:24; 34:13; Deuteronomy 7:5; 12:3; 2 Kings 18:4; 23:14; Jeremiah
+43:13; 2 Chronicles 14:2; 31:1; 1692 with 5493 only 2 Kings 3:3; 18:6; 1692 in Kings at 1 Kings 11:2; 2 Kings 3:3;
+5:27; 18:6; 1692 with 3068 in thirteen verses; 7535 with 3808 and 7451 only 1 Kings 21:25; 2 Kings 3:2; 17:2; 7535
+with 1116 and 5493 at 1 Kings 15:14; 2 Kings 12:4; 14:4; 15:4, 35; 2 Chronicles 15:17, and 389 with them at 1 Kings
+22:44; 2 Chronicles 20:33; 5493 with 6213 and 1 in ten verses, among them 1 Kings 15:12 and 2 Kings 3:2; 5493 with
+2403 and 3379 at 2 Kings 3:3; 10:31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28; 17:22 (and 10:29 with 2399), *mimmennâ* at
+3:3; 13:2; 17:22; 4427 with 8147, 6240, and 8141 in ten verses, as a reign's length only 1 Kings 16:23 and 2 Kings
+3:1. WEB from the stored books (2 Kings, 1 Kings, Deuteronomy, Joshua, Exodus); nothing fetched this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

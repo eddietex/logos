@@ -193,6 +193,17 @@ verses in which Jeroboam's name and the hiphil of *ḥāṭāʾ* stand together,
 [[Ahaziah King of Israel]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings
 22:52. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *He held to the sins of Jeroboam* — 2 Kings 3:3
+
+The first northern verdict of 2 Kings changes the refrain's form. Jehoram *held to the sins of Jeroboam the son of
+Nebat, with which he made Israel to sin. He didn't depart from them* (3:3): from here on the kings of Israel *didn't
+depart* from Jeroboam's sins (10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28; 17:22), where 1 Kings had them *walk
+in* his way. It is the ninth of the twenty-one verses that join his name to the hiphil of *ḥāṭāʾ*, and it follows the
+removal of a pillar of Baal: Baal touched, Jeroboam kept, as Jehu will do at full size (10:28–29). See
+[[Jehoram King of Israel]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB 2 Kings 3:2–3; 10:28–29. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -213,6 +224,7 @@ verses in which Jeroboam's name and the hiphil of *ḥāṭāʾ* stand together,
 - At war with Rehoboam all his days — 1 Kings 14:30, [[Rehoboam's Reign in Judah]]
 - His house destroyed by Baasha, *according to the saying of Yahweh* by Ahijah; his way becomes the measure of the
   kings of Israel — 1 Kings 15:25–16:7, [[Nadab and Baasha of Israel]]
+- His sins *held to* by Jehoram, the first *didn't depart* verdict — 2 Kings 3:3, [[Jehoram King of Israel]]
 
 ## Appears in
 
@@ -255,6 +267,8 @@ verses in which Jeroboam's name and the hiphil of *ḥāṭāʾ* stand together,
 - [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]
 - [[Naboth's Vineyard]] — 1 Kings 21:22; *I will make your house like the house of Jeroboam the son of Nebat*.
 - [[Ahaziah King of Israel]] — 1 Kings 22:52; *in the way of Jeroboam the son of Nebat, in which he made Israel to sin*.
+- [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam the son of Nebat*.
+- [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
 
 ## Related people
 

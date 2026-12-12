@@ -966,6 +966,17 @@ See [[Ahaziah King of Israel]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 King
 [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored WEB
 1 Kings 15:30; 16:13, 26, 33; 22:52–53. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *He didn't depart from them* — 2 Kings 3:3
+
+From 2 Kings 3:3 the refrain of Jeroboam's sin takes a new form: not *walked in the way of Jeroboam*, but *held to the
+sins of Jeroboam … He didn't depart from them*. *Held to* is *dāḇēq*, Deuteronomy's verb for clinging to Yahweh
+(10:20); *from them* is singular in the Hebrew, *mimmennâ*, *from it*, as though the sins were one thing. The new form
+is the one the narrator uses at the fall of Samaria: *they didn't depart from them* (17:22, also *mimmennâ*). See
+[[Jehoram King of Israel]],
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]], and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Deuteronomy 10:20; 2 Kings 3:3; 17:22.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1298,6 +1309,7 @@ See [[Ahaziah King of Israel]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 King
 - [[Ahab King over Israel]] — 1 Kings 16:30–33; *as if it had been a light thing … to walk in the sins of Jeroboam*.
 - [[Ahaziah King of Israel]] — 1 Kings 22:52–53; *in which he made Israel to sin*; *provoked Yahweh, the God of Israel,
   to anger*.
+- [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam … He didn't depart from them*.
 
 ## Related themes
 
