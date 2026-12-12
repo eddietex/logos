@@ -184,6 +184,34 @@ See [[Micaiah Prophesies Against Ahab]], [[Micaiah (son of Imlah)]], [[I Am as Y
 and [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]. Source: stored WEB 1 Kings 20:34;
 21:27; 22:1–28.
 
+### *I will disguise myself, and go into the battle* — 1 Kings 22:29–40
+
+He goes up to Ramoth Gilead with Jehoshaphat after Micaiah's *If you return at all in peace, Yahweh has not spoken by
+me* (22:28), and does not answer it. He goes into the battle disguised, and tells Jehoshaphat to wear his robes (22:30):
+the verb of Saul going to Endor and of the prophet with the headband who trapped him (1 Samuel 28:8; 1 Kings 20:38). The
+text does not say whether he believed Micaiah, or whether he meant Jehoshaphat to draw the Syrians. *The king of Syria*
+— the Ben Hadad he spared as *my brother* (20:32–34), if the wiki's identification holds — orders his thirty-two
+captains to fight *only with the king of Israel* (22:31). They find Jehoshaphat instead; *a certain man drew his bow at
+random*, *lətummô*, and struck the king of Israel *between the joints of the armor* (22:34). *Turn your hand, and carry
+me out of the battle; for I am severely wounded*: he is held up in his chariot facing the Syrians while the battle
+increases, and dies at evening, the blood of the wound running into the chariot (22:34–35). At sundown the army
+disperses, *Every man to his city* (22:36) — the flock of Micaiah's vision. *The king died, and came to Samaria* (22:37,
+WLC *wayyāḇôʾ*): he had said *until I come in peace* (22:27). He is buried in Samaria, and *the dogs licked up his
+blood* at the pool where the chariot was washed, *according to Yahweh's word which he spoke* (22:38).
+
+His closing formula names *the ivory house which he built, and all the cities that he built*, and cites the book of the
+chronicles of the kings of Israel; *So Ahab slept with his fathers; and Ahaziah his son reigned in his place*
+(22:39–40). Of the thirty-three verses in the WLC that say a king *slept with his fathers*, his is the only one that
+follows a narrated death in battle.
+
+**Flagged** on the passage page: Elijah's word put the dogs *in the place where dogs licked the blood of Naboth*
+(21:19), and they lick at the pool of Samaria; 21:29 deferred the evil to his son's days, and he dies in his own; the
+fulfilment formula names no prophet. See [[The Death of Ahab]],
+[[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]],
+[[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]], and
+[[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Samuel 28:8; 1 Kings 20:32–34, 38,
+42; 21:19, 29; 22:17, 27–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -207,6 +235,9 @@ and [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]
 - Proposes to retake Ramoth Gilead with Jehoshaphat; consults four hundred prophets; names Micaiah as the one he hates;
   hears the visions of the flock and the council; imprisons Micaiah — 1 Kings 22:1–28,
   [[Micaiah Prophesies Against Ahab]]
+- Goes up to Ramoth Gilead disguised; struck by an arrow drawn *at random*; held up in his chariot until evening and
+  dies; buried in Samaria; the dogs lick his blood at the pool; *slept with his fathers* — 1 Kings 22:29–40,
+  [[The Death of Ahab]]
 
 ## Appears in
 
@@ -254,6 +285,15 @@ and [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]
 - [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]]
 - [[The Divine Council]]
 - [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]
+- [[The Death of Ahab]] — 1 Kings 22:29–40; *I will disguise myself*; *I am severely wounded*; *So Ahab slept with his
+  fathers*.
+- [[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]]
+- [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]
+- [[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]]
+- [[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]
+- [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
+- [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
+- [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
 
 ## Related people
 
@@ -282,6 +322,7 @@ and [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]
 - [[Micaiah (son of Imlah)]] — the prophet he hates and imprisons (22:8–27)
 - [[Four Hundred Prophets (of Ahab's time)]] — whom he consults (22:6)
 - [[Zedekiah (son of Chenaanah)]] — who makes him horns of iron (22:11)
+- [[Ahaziah (son of Ahab)]] — his son and successor (22:40)
 
 ## Themes associated
 
@@ -302,4 +343,8 @@ and [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]
 - [[Mourning and Lament]]
 - [[Prophecy and Vision]]
 - [[Oaths and Vows]]
+- [[Providence]]
+- [[Blood]]
+- [[Burial and the Grave]]
+- [[Wealth and Possessions]]
 

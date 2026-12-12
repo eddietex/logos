@@ -215,8 +215,8 @@ Ahab is not said to give the vineyard back, and Naboth's blood is not mentioned 
 
 1. **Where the dogs lick Ahab's blood.** Yahweh says *in the place where dogs licked the blood of Naboth* (21:19).
    Naboth was stoned *out of the city*, his city being Jezreel (21:1, 13). At Ahab's death *they washed the chariot by
-   the pool of Samaria; and the dogs licked up his blood … according to Yahweh's word* (22:38, stored WEB; not yet
-   ingested). The place named in the fulfilment is not the place named in the oracle.
+   the pool of Samaria; and the dogs licked up his blood … according to Yahweh's word* (22:38; see
+   [[The Death of Ahab]]). The place named in the fulfilment is not the place named in the oracle.
 2. **When.** 21:29 defers the evil to *his son's day*. Yet 22:38 reports the dogs licking Ahab's own blood *according
    to Yahweh's word*, and Jehu has Joram's body thrown *in the plot of the field of Naboth the Jezreelite* to fulfil
    *I will repay you in this plot of ground* (2 Kings 9:25–26, WEB checked). The deferral and the two fulfilments are
@@ -320,7 +320,7 @@ are covered by [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]].
 - [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]
 - [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 - [[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]]
-- 1 Kings 22:38 *(not yet ingested; stored WEB)* — the dogs lick Ahab's blood at the pool of Samaria
+- [[The Death of Ahab]] (1 Kings 22:38) — the dogs lick Ahab's blood at the pool of Samaria
 - 2 Kings 6:30, 32; 9:10, 21–26, 36–37; 10:10–11, 17; 17:17; 18:5; 20:2; 21:11; 22:19–20; 23:25; 2 Chronicles 12:6–7,
   12; 32:26; 34:27–28; Esther 3:12 *(not yet ingested; WEB checked at bible-api.com)*
 

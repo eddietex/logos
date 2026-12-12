@@ -28,7 +28,7 @@ security for an outcome he cannot fully control.
 |---|---|---|---|
 | **Joshua 2:14** | the spies, to Rahab | her household's safety, if she keeps silent | Rahab's house is spared at Jericho (Joshua 6:22–25) |
 | **1 Kings 20:39** | a soldier, in a prophet's invented case | a prisoner he was set to guard | *he was gone*; the king holds him to the pledge |
-| **1 Kings 20:42** | Ahab, by Yahweh's sentence | Ben Hadad, whom he let go | not narrated in this pericope; see 22:35 (stored WEB, not yet ingested) |
+| **1 Kings 20:42** | Ahab, by Yahweh's sentence | Ben Hadad, whom he let go | Ahab dies in battle against Ben Hadad's army (22:31–35); the text does not cite 20:42 |
 | **2 Kings 10:24** | Jehu's eighty men | the worshipers of Baal shut in the house of Baal | *Let no one escape*; they are struck with the sword (10:25, WEB checked; not yet ingested) |
 
 **The guard's rule.** In 1 Kings 20:39 and 2 Kings 10:24 the formula is a guard's rule: whoever lets a prisoner get
@@ -52,3 +52,12 @@ Sources: stored WEB Exodus 21:23; Leviticus 24:18; Joshua 2:14; 6:22–25; 1 Kin
 2026-12-12: lemmas 5315 + 8478 in one verse at Exodus 21:23; Leviticus 24:18; Deuteronomy 21:14; Joshua 2:14; 1 Samuel
 26:21; 1 Kings 19:4; 20:39, 42; 2 Kings 10:24; Isaiah 43:4; 53:12; Jeremiah 18:20; Psalm 35:12; Job 16:4, not all of
 them the formula.
+
+### 1 Kings 22:29–40 — the sentence and the battle
+
+In [[The Death of Ahab]] the king of Syria, whom Ahab let go (20:34), orders his chariots to fight *only with the king
+of Israel* (22:31), and Ahab dies of an arrow at Ramoth Gilead; at sundown his army is dismissed, *Every man to his
+city* (22:36). *Your life will take the place of his life, and your people take the place of his people* (20:42) fits
+the outcome: the king dies and the people are scattered while Ben Hadad lives. But the narrator does not cite 20:42 at
+the death, and the formula *according to Yahweh's word* (22:38) is attached to the dogs of Elijah's word (21:19). The
+fit is recorded, not asserted. Source: stored WEB 1 Kings 20:34, 42; 21:19; 22:31–38.

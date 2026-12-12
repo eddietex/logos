@@ -1457,6 +1457,18 @@ his house in his son's day* (21:29). Flagged on the passage page: 22:38 reports 
 Samaria. See [[Naboth's Vineyard]] and [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]].
 Source: stored WEB 1 Kings 21:19–29; 22:38.
 
+### *The dogs licked up his blood* — 1 Kings 22:34–40
+
+The sentence of 21:19, *dogs will lick your blood, even yours*, is reported carried out at Ahab's death: *They washed
+the chariot by the pool of Samaria; and the dogs licked up his blood … according to Yahweh's word which he spoke*
+(22:38). It is the first of the dog oracles in Kings whose fulfilment names the dogs. Two tensions are recorded on the
+passage page and not resolved: the oracle named *the place where dogs licked the blood of Naboth*, at Jezreel, and the
+licking is at Samaria; and after Ahab humbled himself Yahweh deferred *the evil* to *his son's day* (21:29), yet Ahab
+dies in his own. The judgment on the house is still ahead; the formula's last words name the son, *Ahaziah his son
+reigned in his place* (22:40). See [[The Death of Ahab]],
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]], and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1 Kings 21:19–29; 22:34–40.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1935,6 +1947,8 @@ Source: stored WEB 1 Kings 21:19–29; 22:38.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:40–42; *So shall your judgment be*; *your life will take the place of his
   life*.
 - [[Naboth's Vineyard]] — 1 Kings 21:19–29; sentence on Ahab, his house, and Jezebel; deferred to his son's day.
+- [[The Death of Ahab]] — 1 Kings 22:38; *the dogs licked up his blood … according to Yahweh's word*; the place and the
+  deferral flagged.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

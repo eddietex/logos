@@ -33,6 +33,11 @@ and [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored
 Chronicles 18:5–22 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
 2026-12-12.
 
+**After the battle.** They promised *Go up to Ramoth Gilead, and prosper; for Yahweh will deliver it into the king's
+hand* (22:12). The king of Israel goes up and is killed, and the army disperses (22:34–36); Ramoth Gilead is not said to
+be taken. By the test Micaiah applied (22:28; Deuteronomy 18:22), their word was not Yahweh's. They are not mentioned
+again. See [[The Death of Ahab]]. Source: stored WEB Deuteronomy 18:22; 1 Kings 22:12, 28–38.
+
 ## Timeline / key events
 
 - Gathered by the king of Israel; *Go up; for the Lord will deliver it* — 1 Kings 22:6
@@ -46,6 +51,7 @@ Chronicles 18:5–22 checked at bible-api.com (`translation=web`), 2026-12-12. H
 - [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]
 - [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
+- [[The Death of Ahab]] — 1 Kings 22:29–38; not present; their *prosper* answered by the king's death.
 
 ## Related people
 

@@ -65,3 +65,15 @@ Sources: stored WEB 2 Samuel 12:13–14; 1 Kings 21:25–29. WEB 2 Kings 20:19; 
 12; 32:26; 34:27–28 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-12: *kānaʿ* (3665) niphal in 21 verses, with a person humbling himself before Yahweh in Kings only
 1 Kings 21:29; 2 Kings 22:19.
+
+### 1 Kings 22:29–40 — Ahab's death in his own days
+
+Yahweh's word after Ahab humbled himself was *I will not bring the evil in his days; but I will bring the evil on his
+house in his son's day* (21:29). In [[The Death of Ahab]], Ahab dies in his own days, in battle, and the dogs lick his
+blood *according to Yahweh's word* (22:38) — the word of 21:19, spoken before the deferral. Kings does not say how the
+two relate. One reading is that *the evil* deferred is the destruction of the house (21:21–24), not Ahab's own death;
+the text does not say so, and the passage page records the tension rather than resolving it. Josiah, the last king on
+this page, is promised *you will be gathered to your grave in peace* (2 Kings 22:20) and dies of archers' wounds at
+Megiddo (2 Chronicles 35:23–24, WEB checked), in the same words as Ahab, *I am seriously wounded*. Source: stored WEB 1
+Kings 21:19–29; 22:34–38. WEB 2 Kings 22:20; 2 Chronicles 35:23–24 checked at bible-api.com (`translation=web`),
+2026-12-12.

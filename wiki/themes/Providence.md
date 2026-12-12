@@ -768,6 +768,18 @@ forty nights* (19:8). It answers a request for death, not a request for food: he
 was fed. The *cake* (*ʿuḡâ*) and the *jar* (*ṣappaḥaṯ*) are the widow's words (17:12–13). See [[Elijah at Horeb]].
 Source: stored WEB 1 Kings 17:4–16; 19:4–8.
 
+### *A certain man drew his bow at random* — 1 Kings 22:34
+
+*Wəʾîš māšaḵ baqqešeṯ lətummô*, *a man drew on the bow in his simplicity* (22:34): an unnamed archer, aiming at no one,
+strikes the one man thirty-two captains had been sent to find and could not, *between the joints of the armor*. The
+narrator does not say that Yahweh guided the arrow; he has already told, through Micaiah, that Yahweh asked *Who will
+entice Ahab, that he may go up and fall at Ramoth Gilead?* (22:20), and he closes with *according to Yahweh's word which
+he spoke* (22:38). Between the word and its fulfilment the text puts only chance. *Lətummô* is the word used of
+Absalom's guests, who *went in their simplicity; and they didn't know anything* (2 Samuel 15:11). See
+[[The Death of Ahab]], [[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]], and
+[[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB 2 Samuel 15:11; 1 Kings 22:20,
+31–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -999,6 +1011,8 @@ Source: stored WEB 1 Kings 17:4–16; 19:4–8.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:4–7; *I have commanded the ravens to feed you there*.
 - [[The Widow of Zarephath]] — 1 Kings 17:9–16; *I have commanded a widow there to sustain you*.
 - [[Elijah at Horeb]] — 1 Kings 19:5–8; *Arise and eat*; the cake and the jar of water; *in the strength of that food forty days and forty nights*.
+- [[The Death of Ahab]] — 1 Kings 22:34; *a certain man drew his bow at random*, *lətummô*; the word fulfilled through
+  chance.
 
 ## Related themes
 

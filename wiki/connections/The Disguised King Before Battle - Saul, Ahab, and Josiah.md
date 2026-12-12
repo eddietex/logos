@@ -11,9 +11,9 @@ tags: [connection]
   and two men with him, and they came to the woman by night.* (stored WEB)
 - [[A Prophet Condemns Ahab]] — **1 Kings 20:38** — *So the prophet departed, and waited for the king by the way, and
   disguised himself with his headband over his eyes.* (stored WEB)
-- **1 Kings 22:30 // 2 Chronicles 18:29** — *The king of Israel said to Jehoshaphat, "I will disguise myself, and go into
-  the battle; but you put on your robes." The king of Israel disguised himself, and went into the battle.* (checked at
-  bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
+- [[The Death of Ahab]] — **1 Kings 22:30 // 2 Chronicles 18:29** — *The king of Israel said to Jehoshaphat, "I will
+  disguise myself, and go into the battle; but you put on your robes." The king of Israel disguised himself, and went
+  into the battle.* (stored WEB; 2 Chronicles checked at bible-api.com, `translation=web`, 2026-11-30)
 - **2 Chronicles 35:22** — *Nevertheless Josiah would not turn his face from him, but disguised himself, that he might
   fight with him, and didn't listen to the words of Neco from the mouth of God, and came to fight in the valley of
   Megiddo.* (checked at bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
@@ -69,3 +69,18 @@ remain the only ones where someone disguises himself. See [[A Prophet Condemns A
 Sources: stored WEB 1 Samuel 28:8, 12, 17; 31:1–6. 1 Kings 14:2; 20:38; 22:30; 2 Chronicles 18:29; 35:22 checked at
 bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), files `Gen` through `2Chr`,
 2026-11-30; occurrence claims cover those files only.
+
+### 1 Kings 22:29–40 now ingested — Ahab and Josiah in the same words
+
+[[The Death of Ahab]] shows that Josiah's death at Megiddo repeats Ahab's at Ramoth Gilead in more than the disguise.
+Both kings disguise themselves (*hiṯḥappēś*, 22:30; 2 Chronicles 35:22); both are shot by archers, Ahab by *a certain
+man* who *drew his bow at random* (22:34), Josiah by *the archers* (*hayyōrîm*, 35:23); both say to those with them
+*take me out … for I am wounded*, and the verb is the same rare hophal, *hāḥŏlêṯî* — in the WLC only 1 Kings 22:34, 2
+Chronicles 18:33, and 2 Chronicles 35:23 (Micah 6:13 has the consonants in the hiphil). Both are in chariots; Ahab is
+held up in his until evening (22:35), Josiah is moved to *the second chariot that he had* and dies at Jerusalem (35:24).
+The difference is the end: Ahab *slept with his fathers* and the dogs lick his blood (22:38, 40); Josiah is *buried in
+the tombs of his fathers*, mourned by all Judah, and lamented by Jeremiah (35:24–25). The disguise also worked for a
+time at Ramoth Gilead: the Syrian captains, ordered to fight only the king of Israel, pursued Jehoshaphat in his robes
+and missed him (22:31–33). What found the king was not a man who saw through the disguise but one who was not looking.
+Source: stored WEB 1 Kings 22:29–40. WEB 2 Chronicles 18:33; 35:20–25 checked at bible-api.com (`translation=web`),
+2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

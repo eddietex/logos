@@ -1420,6 +1420,17 @@ go … or should I refrain?* (22:6) is answered twice: *Go up … and prosper* b
 *scattered on the mountains* (22:17). See [[Micaiah Prophesies Against Ahab]] and
 [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]]. Source: stored WEB 1 Kings 15:16, 32; 22:1–17.
 
+### *The battle increased that day* — 1 Kings 22:29–36
+
+The two kings go up to Ramoth Gilead (22:29), and the battle is told from the side of the losing king. The king of Syria
+gives his chariots a single target, *Don't fight with small nor great, except only with the king of Israel* (22:31); the
+king of Israel goes in disguised, and the captains pursue Jehoshaphat instead (22:30–33). The battle is decided by an
+arrow drawn *at random* (22:34), and the wounded king is held up in his chariot *facing the Syrians* while *the battle
+increased that day* (22:35), so that the army does not see him fall. At sundown the cry is not victory or retreat but
+dismissal: *Every man to his city, and every man to his country!* (22:36). Ramoth Gilead is not said to be taken. See
+[[The Death of Ahab]] and [[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]]. Source: stored
+WEB 1 Kings 22:29–36.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1699,6 +1710,8 @@ go … or should I refrain?* (22:6) is answered twice: *Go up … and prosper* b
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; the siege of Samaria; *at the return of the year*; the hills and the
   plain; Aphek.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:3–17; Ramoth Gilead; *I am as you are … my horses as your horses*; *Go up … and prosper*.
+- [[The Death of Ahab]] — 1 Kings 22:29–36; the disguise; the single target; *the battle increased that day*; *Every man
+  to his city*.
 
 ## Related themes
 

@@ -368,6 +368,15 @@ narrator names David's one failure, *except only in the matter of Uriah the Hitt
 reign beside the same verdict (2 Chronicles 15:17; 16:7–12, WEB checked). See [[Abijam and Asa of Judah]] and
 [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *At random*, *lətummô* — 1 Kings 22:34
+
+*Tōm*, *integrity*, *wholeness*, appears in the death of Ahab as the archer's innocence: *a certain man drew his bow
+lətummô*, *in his simplicity* — the WEB's *at random* (22:34; 2 Chronicles 18:33). In the WLC the suffixed form is
+otherwise only Absalom's two hundred guests, who *went in their simplicity; and they didn't know anything* (2 Samuel
+15:11). Here *tōm* is not a moral achievement but an absence of knowledge and intent: the man did not know whom he
+struck. See [[The Death of Ahab]] and [[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]]. Source: stored WEB 2
+Samuel 15:11; 1 Kings 22:34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
@@ -513,6 +522,7 @@ reign beside the same verdict (2 Chronicles 15:17; 16:7–12, WEB checked). See 
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:4, 6; *his heart was not perfect with Yahweh*; *didn't go fully
   after Yahweh*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:3, 5, 14; *his heart was not perfect*; *except only in the matter of Uriah*; *the heart of Asa was perfect*.
+- [[The Death of Ahab]] — 1 Kings 22:34; *drew his bow at random*, *lətummô*, *in his simplicity*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

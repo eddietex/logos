@@ -562,6 +562,16 @@ answer, and the cutting is what Deuteronomy 14:1 forbids. See [[Elijah on Mount 
 [[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]]. Source: stored WEB Genesis 9:6; Leviticus
 4:7; Deuteronomy 14:1; 1 Kings 18:28.
 
+### *The blood ran out of the wound* — 1 Kings 22:35–38
+
+*Wayyiṣeq dam-hammakkâ ʾel-ḥêq hārāḵeḇ*, *the blood of the wound poured into the bosom of the chariot* (22:35): the king
+is held up facing the enemy while his blood fills the floor of his chariot. The chariot is washed at the pool of
+Samaria, and *the dogs licked up his blood* (22:38), the blood Elijah's word had set beside Naboth's: *In the place
+where dogs licked the blood of Naboth, dogs will lick your blood, even yours* (21:19). Naboth's blood was shed by false
+witness at Ahab's word; Ahab's is shed by a chance arrow, and the narrator joins them with *according to Yahweh's word*.
+Jehu will add *the blood of his sons* (2 Kings 9:26, WEB checked; not yet ingested). See [[The Death of Ahab]] and
+[[Naboth's Vineyard]]. Source: stored WEB 1 Kings 21:13, 19; 22:35–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -686,6 +696,8 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
   will return on the head of Joab*.
 - [[The Death of Shimei]] — 1 Kings 2:37; *Your blood will be on your own head*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:28; *until the blood gushed out on them*.
+- [[The Death of Ahab]] — 1 Kings 22:35–38; *the blood ran out of the wound into the bottom of the chariot*; *the dogs
+  licked up his blood*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -42,6 +42,15 @@ prosper* (22:4, 12). In Micaiah's vision it is the place appointed for Ahab's fa
 go up and fall at Ramoth Gilead?* (22:20). See [[Micaiah Prophesies Against Ahab]]. Source: stored WEB 1 Kings 4:13;
 22:1–29.
 
+### *So the king of Israel and Jehoshaphat … went up to Ramoth Gilead* — 1 Kings 22:29–36
+
+The battle for the city is fought and lost (22:29–36). The king of Israel goes in disguised; the Syrian chariots,
+ordered to fight him alone, pursue Jehoshaphat and turn back; an arrow drawn *at random* strikes the king, who is held
+up in his chariot facing the Syrians and dies at evening; and at sundown the army disperses, *Every man to his city, and
+every man to his country!* The city is not said to be taken, and it is still a battlefield under Ahab's son Joram, who
+is wounded *at Ramah, when he fought against Hazael king of Syria* (2 Kings 8:28–29; 9:14–15, WEB checked; not yet
+ingested). See [[The Death of Ahab]]. Source: stored WEB 1 Kings 22:29–36.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -49,6 +58,7 @@ go up and fall at Ramoth Gilead?* (22:20). See [[Micaiah Prophesies Against Ahab
 - [[Three Cities Beyond the Jordan]] — Deuteronomy 4:41–43.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *Ramoth Gilead*, Ben Geber's seat.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:3–29; *Ramoth Gilead is ours*; *that he may go up and fall at Ramoth Gilead*.
+- [[The Death of Ahab]] — 1 Kings 22:29–36; the battle; the king of Israel struck.
 
 ## Related places
 - [[Gilead]] · [[The Jordan]]
@@ -62,4 +72,6 @@ go up and fall at Ramoth Gilead?* (22:20). See [[Micaiah Prophesies Against Ahab
   refuge case is narrated; see [[Three Cities Beyond the Jordan]].
 - Seat of Solomon's sixth provisioning district — 1 Kings 4:13
 - Held by the king of Syria; Ahab and Jehoshaphat resolve to retake it, and Micaiah names it as the place of Ahab's fall — 1 Kings 22:1–28, [[Micaiah Prophesies Against Ahab]]
+- The king of Israel, disguised, struck by an arrow drawn *at random*; dies at evening; the army disperses — 1 Kings
+  22:29–36, [[The Death of Ahab]]
 

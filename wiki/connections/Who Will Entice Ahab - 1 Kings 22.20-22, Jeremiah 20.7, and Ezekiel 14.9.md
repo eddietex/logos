@@ -56,3 +56,12 @@ Micaiah tells the king in front of the four hundred that their spirit is a lie, 
 Sources: stored WEB Exodus 22:16; Deuteronomy 13:1–5; Judges 16:5; 1 Kings 22:19–23. WEB 2 Chronicles 18:18–22; Jeremiah
 20:7, 9; Ezekiel 14:4, 9; Micah 2:11 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-12.
+
+### 1 Kings 22:29–40 now ingested — the enticement carried out
+
+Yahweh's question was *Who will entice Ahab, that he may go up and fall at Ramoth Gilead?* (22:20), and the spirit's
+commission ended *You will entice him, and will also prevail* (22:22). In [[The Death of Ahab]] both halves happen: *So
+the king of Israel and Jehoshaphat … went up to Ramoth Gilead* (22:29), and he falls there to an arrow drawn *at random*
+(22:34). The enticement did not work by concealment: Ahab had been told of the lying spirit to his face (22:23), and
+went up disguised (22:30), as if he half-believed it. The text does not say what he believed. Source: stored WEB 1 Kings
+22:20–35.

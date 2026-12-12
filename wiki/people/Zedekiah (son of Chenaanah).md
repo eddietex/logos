@@ -31,6 +31,12 @@ See [[Micaiah Prophesies Against Ahab]], [[With These You Will Push - Deuteronom
 22:10–25; Deuteronomy 33:17. WEB 2 Kings 24:17; 2 Chronicles 18:10, 23–24; Ezekiel 34:21 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+**After the battle.** Micaiah told him *you will see on that day, when you go into an inner room to hide yourself*
+(22:25). The battle at Ramoth Gilead is narrated (22:29–38), and his hiding is not; he is not mentioned again in Kings
+or in the parallel in Chronicles. His horns of iron promised *With these you will push the Syrians, until they are
+consumed* (22:11); the battle ends with Israel dispersing, *Every man to his city* (22:36). See [[The Death of Ahab]].
+Source: stored WEB 1 Kings 22:11, 25, 29–38.
+
 ## Timeline / key events
 
 - Makes horns of iron and prophesies victory over Syria in Yahweh's name — 1 Kings 22:11
@@ -43,6 +49,7 @@ See [[Micaiah Prophesies Against Ahab]], [[With These You Will Push - Deuteronom
 - [[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 18.1-27]]
 - [[With These You Will Push - Deuteronomy 33.17 and 1 Kings 22.11]]
 - [[Struck on the Cheek - 1 Kings 22.24, Micah 5.1, Isaiah 50.6, and John 18.22]]
+- [[The Death of Ahab]] — 1 Kings 22:29–38; not present; his *inner room* not narrated.
 
 ## Related people
 

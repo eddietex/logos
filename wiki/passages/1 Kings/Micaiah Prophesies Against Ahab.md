@@ -137,7 +137,7 @@ king who will not hear evil is the one who demands the truth.
 *ʾên-lāhem rōʿeh* is only here and in Moses' prayer for a successor, *that the congregation of Yahweh may not be as sheep
 which have no shepherd* (Numbers 27:17). The shepherd lost is the king. *Lōʾ-ʾăḏōnîm lāʾēlleh*, *these have no masters*
 — *ʾăḏōnîm*, the plural of the word the four hundred used for God in 22:6. *Let them each return to his house in peace*:
-the battle will end with *Every man to his city, and every man to his country!* (22:36, stored WEB; not yet ingested).
+the battle will end with *Every man to his city, and every man to his country!* (22:36; see [[The Death of Ahab]]).
 See [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]].
 
 **The council (22:19–22).** *I saw Yahweh sitting on his throne* — *yōšēḇ ʿal-kisʾô*. The two kings sit on their
@@ -288,7 +288,7 @@ army of heaven* and *the spirit* of the council, covered by [[The Divine Council
 - [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]
 - [[Struck on the Cheek - 1 Kings 22.24, Micah 5.1, Isaiah 50.6, and John 18.22]]
 - [[Hear, All You Peoples - 1 Kings 22.28 and Micah 1.2]]
-- 1 Kings 22:29–38 *(not yet ingested; stored WEB)* — the battle; *Every man to his city*
+- [[The Death of Ahab]] (1 Kings 22:29–38) — the battle; *Every man to his city*
 - 2 Kings 3:7; 7:1, 18; 9:2; 2 Chronicles 16:10; 18:1–27; 19:1–3; Isaiah 6:1; 30:20; 50:6; Jeremiah 20:7; 23:18–22;
   28:8–9; 37:15–18; 38:6; Lamentations 3:30; Ezekiel 14:9; 34:21; Micah 1:1–2; 4:13; 5:1; Psalm 3:7; Matthew 5:39;
   26:67; John 18:22–23; Acts 23:2–3 *(not yet ingested; WEB checked at bible-api.com)*

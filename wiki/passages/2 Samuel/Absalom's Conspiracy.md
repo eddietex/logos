@@ -325,7 +325,8 @@ grew. See [[The Sword Will Never Depart - Nathan's Sentence on David's House]].
 - [[David's Mighty Men]] (2 Samuel 23:34) — *Eliam the son of Ahithophel the Gilonite*
 - 1 Kings 1:5–6, 9, 11, 34, 39, 41, 49 *(not yet ingested; WEB checked)* — Adonijah's chariots, runners, sacrifice, and
   guests; Solomon's horn
-- 1 Kings 8:32; 22:34 *(not yet ingested; WEB checked)* — *justifying the righteous*; *at random*
+- [[Solomon's Prayer of Dedication]] (1 Kings 8:32) and [[The Death of Ahab]] (1 Kings 22:34) — *justifying the
+  righteous*; *at random*; see [[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]]
 - 2 Kings 5:19; 9:13 *(not yet ingested; WEB checked)* — *Go in peace*; *Jehu is king*
 - 1 Chronicles 27:33 *(not yet ingested; WEB checked)* — *Ahithophel was the king's counselor*
 - Deuteronomy 1:16–17; 16:18; 25:1 — *Hear cases*; *judges … in all your gates*; *justify the righteous*

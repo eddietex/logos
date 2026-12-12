@@ -863,6 +863,24 @@ Flagged: Micaiah's first answer follows his oath; the lying word is commanded; Z
 [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]], and
 [[Hear, All You Peoples - 1 Kings 22.28 and Micah 1.2]].
 
+[[The Death of Ahab]] (22:29–40) carries both visions out. The two kings go up; the king of Israel says *I will disguise
+myself, and go into the battle; but you put on your robes* (22:30) — the verb of Saul at Endor and of the prophet with
+the headband (1 Samuel 28:8; 1 Kings 20:38). The king of Syria's *thirty-two captains*, the thirty-two kings of 20:1
+made captains at 20:24, are ordered to fight *only with the king of Israel*; they take Jehoshaphat for him, and he
+*cried out* (22:31–33), where Chronicles adds *Yahweh helped him* (2 Chronicles 18:31). Then *a certain man drew his bow
+at random* — *lətummô*, *in his simplicity*, the word of Absalom's guests (2 Samuel 15:11) — and struck the king
+*between the joints of the armor*; *Turn your hand … for I am severely wounded*, the words of Josiah at Megiddo (2
+Chronicles 35:23) and the gesture of Joram before Jehu's arrow (2 Kings 9:23–24). Held up in his chariot facing the
+Syrians, he dies at evening, and the cry is *Every man to his city* — the scattered flock (22:34–36). *The king died,
+and came to Samaria*, as he said he would, dead; the dogs lick his blood at the pool of Samaria *according to Yahweh's
+word* (22:37–38). The closing formula gives *the ivory house*, the only *bêṯ haššēn* besides Amos 3:15, and *Ahab slept
+with his fathers; and Ahaziah his son reigned in his place* (22:39–40). Flagged: the pool of Samaria is not the place of
+21:19, and the death is in Ahab's days after 21:29 deferred the evil to his son's. See
+[[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]],
+[[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]],
+[[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]],
+[[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]], [[The Pool of Samaria]], and [[Ahaziah (son of Ahab)]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -929,7 +947,7 @@ merge, or reorder them freely.
 - [x] [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43
 - [x] [[Naboth's Vineyard]] — 1 Kings 21:1–29
 - [x] [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–28
-- [ ] The Death of Ahab — 1 Kings 22:29–40
+- [x] [[The Death of Ahab]] — 1 Kings 22:29–40
 - [ ] Jehoshaphat King of Judah — 1 Kings 22:41–50
 - [ ] Ahaziah King of Israel — 1 Kings 22:51–53
 
@@ -1243,6 +1261,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   many times do I have to adjure you*; *with one mouth* (22:13–16)
 - [[The Spirit of God]] and [[Suffering]] — *Which way did Yahweh's Spirit go from me?*; struck on the cheek; *bread of
   affliction and … water of affliction* (22:24–27)
+- [[Deception]] and [[War]] — *I will disguise myself … but you put on your robes*; thirty-two captains and one target
+  (22:30–33)
+- [[Providence]] and [[Integrity]] — *a certain man drew his bow at random*, *lətummô* (22:34)
+- [[Judgment]], [[Blood]], and [[Prophecy and Vision]] — *the dogs licked up his blood … according to Yahweh's word*;
+  *Every man to his city* (22:36–38)
+- [[Burial and the Grave]] and [[Wealth and Possessions]] — buried in Samaria; *the ivory house which he built*; *slept
+  with his fathers* (22:37–40)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1482,6 +1507,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Four Hundred Prophets (of Ahab's time)]] — *Go up; for the Lord will deliver it into the hand of the king* (22:6, 12)
 - [[Zedekiah (son of Chenaanah)]] — horns of iron; strikes Micaiah on the cheek (22:11, 24)
 - [[Ben Hadad (of Ahab's time)]] — *the king of Syria*, who still holds Ramoth Gilead (22:3)
+- [[Ahab (son of Omri)]] — disguised; struck *at random*; held up in his chariot until evening; buried in Samaria
+  (22:29–40)
+- [[Jehoshaphat (son of Asa)]] — in his robes, taken for the king of Israel; *Jehoshaphat cried out* (22:30–33)
+- [[Ben Hadad (of Ahab's time)]] — *the king of Syria*: *Don't fight with small nor great, except only with the king of
+  Israel* (22:31)
+- [[Ahaziah (son of Ahab)]] — *Ahaziah his son reigned in his place* (22:40)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1603,4 +1634,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Ramoth]] — *Ramoth Gilead is ours*; the city the kings go up to take (22:3–6, 20)
 - [[Samaria]] — the threshing floor *at the entrance of the gate of Samaria* (22:10)
 - [[Aram (place)]] — *three years without war between Syria and Israel*; *push the Syrians* (22:1, 11)
+- [[Ramoth]] — the battle; the king struck and held up facing the Syrians (22:29–35)
+- [[Samaria]] and [[The Pool of Samaria]] — the king buried; the chariot washed, the dogs (22:37–38)
 

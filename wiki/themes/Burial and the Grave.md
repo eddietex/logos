@@ -450,6 +450,16 @@ slept with his fathers, and was buried in Samaria* (16:28), the first king burie
 [[Elah, Zimri, and Omri]] and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source:
 stored WEB 1 Kings 16:8–28.
 
+### *They buried the king in Samaria* — 1 Kings 22:37–40
+
+Ahab, sentenced by Elijah to have his blood licked by dogs, is not denied burial: *So the king died, and was brought to
+Samaria; and they buried the king in Samaria* (22:37), where Omri was buried (16:28). The dogs lick the blood in the
+chariot, not the body (22:38). The sentence of no burial was spoken over the house — *he who dies of Ahab in the city*
+(21:24) — and over Jezebel, not over Ahab himself. His formula is the ordinary one, *So Ahab slept with his fathers*
+(22:40); of the thirty-three verses in the WLC that use it of a king, his is the only one that follows a narrated death
+in battle. See [[The Death of Ahab]] and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
+Source: stored WEB 1 Kings 16:28; 21:19–24; 22:37–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -601,6 +611,8 @@ stored WEB 1 Kings 16:8–28.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:8, 24; Abijam and Asa buried in David's city.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:29–31; 16:4–6; no burial for Nadab; the dogs; Baasha *buried in Tirzah*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:14, 18–20, 28; no burial for Elah or Zimri; Omri *buried in Samaria*.
+- [[The Death of Ahab]] — 1 Kings 22:37–40; *they buried the king in Samaria*; the dogs at the blood, not the body;
+  *slept with his fathers*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

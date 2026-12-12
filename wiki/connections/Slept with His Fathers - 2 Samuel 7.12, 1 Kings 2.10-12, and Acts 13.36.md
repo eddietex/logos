@@ -83,3 +83,17 @@ in Samaria; and Ahab his son reigned in his place* (16:28). Elah and Zimri, like
 closing formula without it — no sleep, no burial, no son. In the north the formula marks the kings who die in peace
 and pass the throne on; it is withheld from those killed or dead by their own hand. See [[Elah, Zimri, and Omri]].
 Source: stored WEB 1 Kings 15:31; 16:6, 14, 20, 28.
+
+### 1 Kings 22:40 — a king killed in battle who sleeps with his fathers
+
+**Revises the section above.** The note on 16:14–28 says that in the north the formula *is withheld from those killed or
+dead by their own hand*. [[The Death of Ahab]] does not fit it: Ahab is shot by an archer at Ramoth Gilead, dies in his
+chariot at evening (22:34–35), and the formula follows, *So Ahab slept with his fathers; and Ahaziah his son reigned in
+his place* (22:40). Of the thirty-three verses in the WLC that say a king *wayyiškaḇ … ʿim-ʾăḇōṯāyw*, his is the only
+one that follows a narrated death in battle; Josiah, who dies of archers' wounds the same way, is not given it (2
+Chronicles 35:23–24, WEB checked). The pattern above holds for Nadab, Elah, and Zimri, who are killed by conspirators or
+by their own hand and leave no son on the throne; Ahab is killed by an enemy and leaves his son. The formula marks the
+passing of the throne to a son, not the manner of the death. Both readings of the evidence are kept here: the earlier
+claim as stated, and this case against its wording. Source: stored WEB 1 Kings 15:31; 16:14, 20, 28; 22:34–40. WEB 2
+Chronicles 35:23–24 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-12.

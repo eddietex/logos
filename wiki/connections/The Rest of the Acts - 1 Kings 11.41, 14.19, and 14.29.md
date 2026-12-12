@@ -101,3 +101,14 @@ deeds with his crime: *the rest of the acts of Zimri, and his treason that he co
 *ûḡəḇûrāṯô ʾăšer ʿāśâ* (16:27): the narrator acknowledges deeds it has not told and refers the reader elsewhere. Of
 the three, only Omri's formula is followed by *slept with his fathers* and a burial (16:28). See
 [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 15:23; 16:5, 14, 20, 27–28. Hebrew WLC, 2026-12-11.
+
+### 1 Kings 22:39 — Ahab
+
+*Now the rest of the acts of Ahab, and all that he did, and the ivory house which he built, and all the cities that he
+built, aren't they written in the book of the chronicles of the kings of Israel?* (22:39). Ahab's reign takes six
+chapters of Kings (16:29–22:40), more than any northern king before him, and the formula still points elsewhere for *all
+that he did*, adding two kinds of building the narrative never describes: *the ivory house*, *bêṯ haššēn*, otherwise
+only Amos 3:15 in the WLC, and *all the cities that he built*. As with Omri, the formula is followed by *slept with his
+fathers* and the son's accession (22:40), though Ahab has just been shown dying in battle. See [[The Death of Ahab]] and
+[[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Kings 16:27–29; 22:39–40. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-12.

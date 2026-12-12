@@ -36894,3 +36894,89 @@ in seven verses, among them 1 Kings 22:27; Jeremiah 37:15, 18; *śr hʿyr* in si
 Ezekiel 14:4, 9; 34:21; Daniel 8:4; Micah 1:1–3; 2:11; 4:13; 5:1–2; Psalm 3:7; Matthew 5:39; 26:67; John 18:22–23; Acts
 23:2–3 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51
 not-yet-started book pages).
+
+## [2026-12-12] ingest | 1 Kings 22.29-40 — The Death of Ahab
+
+Unattended run (`/ingest auto`). Created [[The Death of Ahab]]: the two kings go up after 22:28 with no answer to
+Micaiah; *hiṯḥappēś* with Saul at Endor, the wayside prophet, and Josiah; the thirty-two kings of 20:1 made captains at
+20:24, now with a single target; Jehoshaphat's cry, which Chronicles answers with *Yahweh helped him*; *lətummô* only
+here, the parallel, and (plural) 2 Samuel 15:11; *māšaḵ* with *qešeṯ* only here, the parallel, and Isaiah 66:19;
+*dəḇeq* and *širyān*; *hăp̄ōḵ yāḏ* of a king in a chariot only here, the parallel, and Joram (2 Kings 9:23);
+*hāḥŏlêṯî* only here, the parallel, and Josiah (2 Chronicles 35:23); *moʿŏmāḏ* (hophal) against Chronicles'
+*maʿămîḏ*; *ḥêq* with *reḵeḇ* only here; *rinnâ* in a camp only here; *ʾîš ʾel-ʿîrô* only here and *ʾîš ʾel-ʾarṣô*
+only here and Isaiah 13:14; *wayyāḇôʾ šōmərôn* answering *ʿaḏ-bōʾî ḇəšālôm* (22:27); *bərēḵaṯ šōmərôn* only here;
+*lāqaq* with Judges 7 and 21:19; *kiḏḇar YHWH ʾăšer dibbēr* in ten verses; *bêṯ haššēn* only here and Amos 3:15; and
+*slept with his fathers* after a narrated death in battle, alone of thirty-three verses. New person
+[[Ahaziah (son of Ahab)]]; new place [[The Pool of Samaria]]. New connections
+[[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]] (`parallel`),
+[[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]] and
+[[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]] (`verbal-parallel`), and
+[[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]] (`thread`).
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, key people, key places); people
+[[Ahab (son of Omri)]] (new section, timeline, appears in, related people, themes), [[Jehoshaphat (son of Asa)]] (new
+section, timeline, appears in, related people, themes; forward note and an empty source parenthesis fixed),
+[[Ben Hadad (of Ahab's time)]] (new section, timeline, appears in), [[Micaiah (son of Imlah)]] (the "Ahead" note
+replaced by a section; timeline, appears in), [[Elijah the Tishbite]], [[Naboth the Jezreelite]],
+[[Zedekiah (son of Chenaanah)]], and [[Four Hundred Prophets (of Ahab's time)]] (new section and appears in each);
+places [[Samaria]] (new section, appears in, related places, events; forward reference updated), [[Ramoth]] and
+[[Aram (place)]] (new section, appears in, events); themes [[War]], [[Deception]], [[Providence]],
+[[Prophecy and Vision]], [[Judgment]], [[Blood]], [[Burial and the Grave]], [[Integrity]], [[Wealth and Possessions]],
+and [[Kingship and Empire]] (new section and key passage each); connections
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]] (passage link; new section on Ahab and Josiah),
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]],
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]], [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 18.1-27]],
+[[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]],
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]], and
+[[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]] (new section each; the
+Sheep and Two Tests pages had empty `translation=web` parentheses filled); passages
+[[Micaiah Prophesies Against Ahab]], [[Naboth's Vineyard]], and [[Absalom's Conspiracy]] (unlinked forward references
+to 22:34–38 replaced with the passage link). Indexes: [[books/index|Books]] (1 Kings 48 / 50); people (Ahaziah new,
+Ahab, Ben Hadad, Elijah revised in A–E; Jehoshaphat, Four Hundred, Micaiah revised in F–M; Naboth and Zedekiah revised
+in N–Z); places (The Pool of Samaria new; Samaria, Ramoth, Aram revised); ten theme rows; connections (An Arrow in the
+Chariot and The Battle at Ramoth Gilead new, Because He Humbled Himself revised in A–C; The Disguised King and The
+Dogs Will Eat revised in D–H; In Their Simplicity and The Ivory House new, Micaiah Before Ahab revised in I–N; Sheep
+Without a Shepherd, The Rest of the Acts, and Slept with His Fathers revised in O–S; Two Tests, Who Will Entice Ahab,
+and Your Life for His Life revised in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 624
+passages, 584 people, 687 places, 88 themes, 1315 connections).
+
+Judgment calls: boundary 22:29–40 as planned, the regnal close kept with the death it closes. Title as planned; no other
+book has it, and 2 Chronicles 18:28–34 will need its own title or the `(Book)` qualifier. Ahaziah paged now because
+22:40 names him, as Ahab was at 16:28, and qualified `(son of Ahab)` against Ahaziah of Judah (2 Kings 8:24–27). The
+pool of Samaria paged as a place, like the Stone of Zoheleth. *The king of Syria* identified with
+[[Ben Hadad (of Ahab's time)]] by context, as on the earlier pages; chapter 22 does not name him. Not paged: the archer,
+the chariot driver, the thirty-two captains, the prostitutes at the pool. Josiah's matching words added to the existing
+Disguised King page instead of a new connection; the *every man to his land* parallel in Isaiah 13:14 added to Sheep
+Without a Shepherd instead of a new page. Themes chosen: War, Deception, Providence, Prophecy and Vision, Judgment,
+Blood, Burial and the Grave, Integrity, Wealth and Possessions, Kingship and Empire; Prayer added to Jehoshaphat's
+themes for Chronicles' reading of his cry.
+
+Contradictions with existing pages, written out rather than overwritten: [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
+said the formula is withheld in the north from kings who are killed, and Ahab is killed and given it; the new section
+keeps the earlier claim and states the case against its wording. [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
+called Jezebel's (2 Kings 9:36) the first fulfilment to name the dogs; 22:38 is earlier, and the new section says so.
+
+Flagged, recorded, and left open: the dogs lick Ahab's blood at the pool of Samaria, not *the place where dogs licked
+the blood of Naboth* (21:19); Ahab dies in his own days after 21:29 deferred the evil to his son's; *according to
+Yahweh's word* (22:38) names no prophet; Jehoshaphat's cry is unexplained in Kings and answered in Chronicles;
+Micaiah's release, Zedekiah's inner room, and Jehoshaphat's return are not narrated in Kings. Reported, not adopted:
+that Ahab meant Jehoshaphat to draw the attack; the cry as a war cry or a cry of identification; the Greek's swine and
+prostitutes bathing in the blood (recalled, not checked); cult prostitutes at the pool; the ivory house as an
+ivory-inlaid palace known from excavation (recalled, not checked); the death as the fulfilment of 20:42 rather than
+21:19.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *ltmw* only 1 Kings 22:34; 2 Chronicles 18:33, *ltmm* only
+2 Samuel 15:11; 4900 with 7198 only Isaiah 66:19; 1 Kings 22:34; 2 Chronicles 18:33; 1694 only Isaiah 41:7; 1 Kings
+22:34; 2 Chronicles 18:33; 8302 in eight verses, among them 1 Samuel 17:5, 38; 2015 with 3027 in twelve verses, of a
+king in a chariot only 1 Kings 22:34; 2 Kings 9:23; 2 Chronicles 18:33; *hḥlyty* only 1 Kings 22:34; 2 Chronicles
+18:33; 35:23; Micah 6:13 (hiphil); 5975 hophal participle 1 Kings 22:35, hiphil participle 2 Chronicles 18:34; 2436
+with 7393 only 1 Kings 22:35; 7440 in 33 verses, with 4264 only 1 Kings 22:36; *ʾyš ʾl ʿyrw* only 1 Kings 22:36; *ʾyš
+ʾl ʾrṣw* only 1 Kings 22:36; Isaiah 13:14; 1295 in fifteen verses, with 8111 only 1 Kings 22:38; 2185 with 7364 only
+1 Kings 22:38; *kdbr yhwh ʾšr dbr* in ten verses (1 Kings 13:26; 14:18; 15:29; 16:12, 34; 17:16; 22:38; 2 Kings 1:17;
+10:17; 24:2); 8127 with 1004 only 1 Kings 22:39; Amos 3:15; *wyškb … ʿm ʾbtyw* in 33 verses; 935 qal at 1 Kings 22:27,
+37. WEB from the stored books; 2 Kings 1:2–4, 17; 3:1; 8:24–29; 9:6–7, 14–15, 21–27; 10:1; 22:20; 2 Chronicles
+18:28–34; 19:1–3; 35:20–25; Isaiah 13:14; 41:7; 66:19; Amos 1:1; 3:15; 6:1, 4; Psalm 45:8 checked at bible-api.com
+(`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

@@ -51,3 +51,10 @@ Chronicles.
 
 Sources: stored WEB 1 Kings 22:1–35. WEB 2 Chronicles 18:1–34; 19:1–3 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
+### 1 Kings 22:29–40 now ingested
+
+The battle that follows has its own parallel page,
+[[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]], with the passage page
+[[The Death of Ahab]]. Chronicles stops at the king of Israel's death (18:34) and omits the burial, the dogs, and the
+regnal close.

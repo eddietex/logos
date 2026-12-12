@@ -39,8 +39,16 @@ See [[Micaiah Prophesies Against Ahab]], [[That I Will Speak - Balaam and Micaia
 [[Hear, All You Peoples - 1 Kings 22.28 and Micah 1.2]]. Source: stored WEB 1 Kings 22:1–28; Numbers 22:38; 24:13;
 27:17; Deuteronomy 18:22. WEB 2 Chronicles 18:1–27; Micah 1:2 checked at bible-api.com (`translation=web`), 2026-12-12.
 
-Ahead, not yet ingested: the battle at Ramoth Gilead and the king's death (22:29–38, stored WEB), which apply the test
-of 22:28.
+### *According to Yahweh's word* — 1 Kings 22:29–38
+
+He does not appear in the battle, and his release from prison is not narrated. His words are carried out in order. The
+king who was to *go up and fall at Ramoth Gilead* (22:20) goes up and is struck there (22:29, 34). The flock *scattered
+on the mountains … Let them each return to his house in peace* (22:17) is the army at sundown, *Every man to his city,
+and every man to his country!* (22:36). And the test he staked his name on, *If you return at all in peace, Yahweh has
+not spoken by me* (22:28), is answered by *So the king died, and came to Samaria* (22:37): by Deuteronomy 18:22, the
+word was Yahweh's. The fulfilment formula of 22:38, *according to Yahweh's word which he spoke*, names no prophet, and
+is attached to the dogs of Elijah's word rather than to his. See [[The Death of Ahab]]. Source: stored WEB Deuteronomy
+18:22; 1 Kings 21:19; 22:17–38.
 
 ## Timeline / key events
 
@@ -50,6 +58,7 @@ of 22:28.
 - Struck on the cheek by Zedekiah; foretells his hiding — 1 Kings 22:24–25
 - Imprisoned on bread and water of affliction; *If you return at all in peace, Yahweh has not spoken by me* — 1 Kings
   22:26–28, [[Micaiah Prophesies Against Ahab]]
+- His visions and his test carried out at Ramoth Gilead; not mentioned — 1 Kings 22:29–38, [[The Death of Ahab]]
 
 ## Appears in
 
@@ -63,6 +72,7 @@ of 22:28.
 - [[Struck on the Cheek - 1 Kings 22.24, Micah 5.1, Isaiah 50.6, and John 18.22]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
 - [[Hear, All You Peoples - 1 Kings 22.28 and Micah 1.2]]
+- [[The Death of Ahab]] — 1 Kings 22:29–38; not present; *Every man to his city*; *the king died, and came to Samaria*.
 
 ## Related people
 

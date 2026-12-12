@@ -100,6 +100,15 @@ Zedekiah's horns of iron are a sign against Syria, *With these you will push the
 (22:11). The king of Syria is not named in these verses. See [[Micaiah Prophesies Against Ahab]] and
 [[With These You Will Push - Deuteronomy 33.17 and 1 Kings 22.11]]. Source: stored WEB 1 Kings 20:34; 22:1–11.
 
+### *Facing the Syrians* — 1 Kings 22:31–35
+
+*The king of Syria* commands *the thirty-two captains of his chariots* to fight *only with the king of Israel* (22:31);
+they pursue Jehoshaphat and turn back (22:32–33). The wounded king of Israel is held up in his chariot *nōḵaḥ ʾărām*,
+*facing Aram*, until evening (22:35). Ramoth Gilead is not said to be taken here; the next account of it is Joram's war
+with Hazael there, when Joram *was keeping Ramoth Gilead, he and all Israel, because of Hazael king of Syria* (2 Kings
+8:28; 9:14, WEB checked; not yet ingested). How it passed to Israel is not narrated. See [[The Death of Ahab]]. Source:
+stored WEB 1 Kings 22:31–35.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -114,6 +123,7 @@ Zedekiah's horns of iron are a sign against Syria, *With these you will push the
 - [[Elijah at Horeb]] — 1 Kings 19:15, 17; *anoint Hazael to be king over Syria*.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *the king of Syria*; *Their god is a god of the hills*.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–11; *three years without war*; *push the Syrians*.
+- [[The Death of Ahab]] — 1 Kings 22:31–35; the king of Syria's captains; *facing the Syrians*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -132,4 +142,6 @@ Zedekiah's horns of iron are a sign against Syria, *With these you will push the
 - Its king besieges Samaria and is beaten twice, at Samaria and at Aphek; its servants call Israel's god *a god of the
   hills*; a covenant with Ahab — 1 Kings 20:1–34, [[Ahab's Wars with Ben Hadad]]
 - Three years of peace with Israel; holds Ramoth Gilead; the target of Zedekiah's horns — 1 Kings 22:1–11, [[Micaiah Prophesies Against Ahab]]
+- The king of Syria's chariots at Ramoth Gilead; the king of Israel dies facing them — 1 Kings 22:31–35,
+  [[The Death of Ahab]]
 

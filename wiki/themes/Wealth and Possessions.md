@@ -1180,6 +1180,16 @@ the team, not a statement. What he does with the part the text follows is plain:
 own gear, and given *to the people, and they ate* (19:21). The other eleven are not mentioned. See
 [[The Call of Elisha]]. Source: stored WEB 1 Kings 19:19–21; Job 1:3; 42:12.
 
+### *The ivory house which he built* — 1 Kings 22:39
+
+Ahab's closing formula lists, besides *all that he did*, *the ivory house which he built, and all the cities that he
+built* (22:39). *Bêṯ haššēn* is in the WLC only here and, plural, in Amos 3:15, *the houses of ivory will perish*, where
+Amos names the north's luxury among the things Yahweh will strike; Amos 6:4 adds *beds of ivory*. Solomon's *great
+throne of ivory* (10:18) is the first royal ivory work in Kings. Kings records the house without comment, beside a king
+who wanted his neighbor's vineyard for *a garden of herbs* (21:2). See [[The Death of Ahab]] and
+[[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Kings 10:18; 21:2; 22:39. WEB Amos
+3:15; 6:4 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1547,6 +1557,7 @@ own gear, and given *to the people, and they ate* (19:21). The other eleven are 
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–19; *all the silver and the gold that was left*; *a present* (*šōḥaḏ*).
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:24; the hill of Samaria bought for two talents of silver.
 - [[The Call of Elisha]] — 1 Kings 19:19–21; twelve yoke of oxen; one yoke killed and given to the people.
+- [[The Death of Ahab]] — 1 Kings 22:39; *the ivory house which he built, and all the cities that he built*.
 
 ## Related themes
 

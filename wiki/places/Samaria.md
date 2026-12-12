@@ -81,7 +81,7 @@ was besieged and delivered is where he goes with the sentence. See [[A Prophet C
 In [[Naboth's Vineyard]] Samaria is the king's title and residence, *Ahab king of Samaria* (21:1) and *Ahab king of
 Israel, who dwells in Samaria* (21:18), while the action is at Jezreel. *King of Samaria* (*meleḵ šōmərôn*) names the
 king by his city. The oracle of 21:19 promises that dogs will lick Ahab's blood where they licked Naboth's; 22:38 places
-the licking *by the pool of Samaria* (stored WEB; not yet ingested), flagged on the passage page. Source: stored WEB 1
+the licking *by the pool of Samaria* (see the 22:37–39 section below), flagged on the passage page. Source: stored WEB 1
 Kings 21:1, 18–19; 22:38.
 
 ### *In an open place at the entrance of the gate of Samaria* — 1 Kings 22:10
@@ -92,6 +92,17 @@ and in the parallel (2 Chronicles 18:9). *The gate of Samaria* is where Elisha w
 (2 Kings 7:1, 18, WEB checked; not yet ingested). From there Micaiah is sent back *to Amon the governor of the city*, to
 prison (22:26–27). See [[Micaiah Prophesies Against Ahab]]. Source: stored WEB 1 Kings 22:10, 26–27. WEB 2 Kings 7:1, 18
 checked at bible-api.com (), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
+### *They buried the king in Samaria* — 1 Kings 22:37–39
+
+*So the king died, and came to Samaria; and they buried the king in Samaria* (22:37). Ahab is buried in the city his
+father built, where Omri was buried (16:24, 28). The chariot in which he died is washed *by the pool of Samaria*, and
+the dogs lick his blood there (22:38); see [[The Pool of Samaria]]. His closing formula names *the ivory house which he
+built* (22:39), a building Kings does not locate; Amos will name *the houses of ivory* among the things Yahweh will
+strike in the north, and *those who are secure on the mountain of Samaria* among those who *lie on beds of ivory* (Amos
+3:15; 6:1, 4, WEB checked). See [[The Death of Ahab]] and
+[[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Kings 16:24, 28; 22:37–39. WEB Amos
+3:15; 6:1, 4 checked at bible-api.com (`translation=web`), 2026-12-12.
 
 ## Appears in
 
@@ -110,6 +121,7 @@ checked at bible-api.com (), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 20
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:43; the king *came to Samaria* sullen and angry.
 - [[Naboth's Vineyard]] — 1 Kings 21:1, 18; *Ahab king of Samaria … who dwells in Samaria*.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:10, 26; *at the entrance of the gate of Samaria*; *Amon the governor of the city*.
+- [[The Death of Ahab]] — 1 Kings 22:37–39; Ahab brought and buried; the pool; the ivory house.
 
 ## Related places
 
@@ -121,6 +133,7 @@ checked at bible-api.com (), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 20
 - [[Aphek]] — where the second battle with Ben Hadad is fought (20:26–30)
 - [[Damascus]] — *streets* in each city by treaty (20:34)
 - [[Ramoth]] — Ramoth Gilead, which its king resolves to retake (22:3)
+- [[The Pool of Samaria]] — where Ahab's chariot is washed (22:38)
 
 ## Events here
 
@@ -136,4 +149,6 @@ checked at bible-api.com (), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 20
 - Named as Ahab's title and residence while he takes Naboth's vineyard in Jezreel — 1 Kings 21:1, 18,
   [[Naboth's Vineyard]]
 - Ahab and Jehoshaphat sit on their thrones at the threshing floor by the gate; the four hundred prophesy; Micaiah tells the council; Micaiah imprisoned under the governor of the city — 1 Kings 22:10–27, [[Micaiah Prophesies Against Ahab]]
+- Ahab brought dead and buried; his chariot washed at the pool, and the dogs lick his blood — 1 Kings 22:37–38,
+  [[The Death of Ahab]]
 

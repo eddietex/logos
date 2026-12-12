@@ -101,9 +101,19 @@ be shepherd of my people Israel*. The simple forms of 1 Samuel 18:13, 16 describ
 congregation *as sheep which have no shepherd*, *scattered* (*nəp̄ōṣîm*) *on the mountains*. Yahweh's *These have no
 master* uses *ʾăḏōnîm*, the plural of *ʾăḏōnāy*, the word the four hundred used for God (22:6). The dismissal, *Let them
 each return to his house in peace*, is carried out when the king has died: *Every man to his city, and every man to his
-country!* (22:36, stored WEB; not yet ingested). Ezekiel 34, the long shepherd chapter, also has the fat sheep who *push
+country!* (22:36; see below). Ezekiel 34, the long shepherd chapter, also has the fat sheep who *push
 all the diseased with your horns, until you have scattered them* (34:21, WEB checked) — the verb of Zedekiah's horns
 (22:11); see [[With These You Will Push - Deuteronomy 33.17 and 1 Kings 22.11]]. Source: stored WEB Numbers 27:17;
-1 Kings 22:6, 11, 17, 36. WEB Ezekiel 34:21 checked at bible-api.com (), 2026-12-12. Hebrew WLC
+1 Kings 22:6, 11, 17, 36. WEB Ezekiel 34:21 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
 
+### 1 Kings 22:36 now ingested — every man to his city
+
+In [[The Death of Ahab]] the vision is carried out at sundown, when the king has died: *A cry went throughout the army
+about the going down of the sun, saying, "Every man to his city, and every man to his country!"* (22:36). *ʾÎš ʾel-ʿîrô*
+is in the WLC only here; *ʾîš ʾel-ʾarṣô* only here and Isaiah 13:14, which joins it to the same image: *like sheep that
+no one gathers, they will each turn to their own people, and will each flee to their own land* (WEB checked). Micaiah
+saw *these have no master … return … in peace* (22:17); the army goes home, and the shepherd is brought to Samaria dead
+(22:37). The king had been held up in his chariot until evening, *facing the Syrians* (22:35), so that the flock did not
+scatter while he lived. Source: stored WEB 1 Kings 22:17, 35–37. WEB Isaiah 13:14 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

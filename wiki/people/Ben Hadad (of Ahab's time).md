@@ -64,6 +64,17 @@ named in 22:1–28, and the king of Israel's prophets promise to *push the Syria
 inner room at Aphek (20:30), *ḥeḏer bəḥeḏer*, is the phrase Micaiah uses of Zedekiah's hiding (22:25). See
 [[Micaiah Prophesies Against Ahab]]. Source: stored WEB 1 Kings 20:30, 34; 22:1–3, 11, 25, 31.
 
+### *Except only with the king of Israel* — 1 Kings 22:31
+
+*The king of Syria had commanded the thirty-two captains of his chariots, saying, "Don't fight with small nor great,
+except only with the king of Israel"* (22:31). He is not named in chapter 22; the wiki takes *the king of Syria* to be
+the Ben Hadad of chapter 20, three years after Aphek (22:1), and the number agrees: *thirty-two kings* were with him at
+Samaria (20:1, 16), and after the defeat in the hills his servants told him to *take the kings away … and put captains
+in their place* (20:24). The king Ahab spared and called *my brother* (20:32–34) now sends his chariots after Ahab
+alone. The captains find Jehoshaphat instead and turn back; the king of Israel is killed by an arrow drawn *at random*
+(22:32–34). Whether 20:42's *your life will take the place of his life* is meant to be read here is not said. See
+[[The Death of Ahab]]. Source: stored WEB 1 Kings 20:1, 16, 24, 32–34, 42; 22:1, 31–35.
+
 ## Timeline / key events
 
 - Besieges Samaria with thirty-two kings; claims Ahab's silver, gold, wives, and children; swears by the gods — 1
@@ -75,6 +86,8 @@ inner room at Aphek (20:30), *ḥeḏer bəḥeḏer*, is the phrase Micaiah use
 - Named by Yahweh, unnamed in the text, as *the man whom I had devoted to destruction* — 1 Kings 20:42,
   [[A Prophet Condemns Ahab]]
 - Holds Ramoth Gilead through three years of peace with Israel — 1 Kings 22:1–3, [[Micaiah Prophesies Against Ahab]]
+- Orders his thirty-two chariot captains to fight only the king of Israel at Ramoth Gilead — 1 Kings 22:31,
+  [[The Death of Ahab]]
 
 ## Appears in
 
@@ -88,6 +101,7 @@ inner room at Aphek (20:30), *ḥeḏer bəḥeḏer*, is the phrase Micaiah use
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:42; *the man whom I had devoted to destruction*.
 - [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–3; *the king of Syria*, who holds Ramoth Gilead.
+- [[The Death of Ahab]] — 1 Kings 22:31; *Don't fight with small nor great, except only with the king of Israel*.
 
 ## Related people
 

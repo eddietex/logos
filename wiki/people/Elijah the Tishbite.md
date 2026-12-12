@@ -186,6 +186,16 @@ Jezebel, whose oath had driven him to Horeb (21:21–24). Then Yahweh's word com
 Ahab humbles himself before me?* (21:29). The second word is addressed to Elijah, and he is not told to carry it to
 Ahab. See [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 19:2; 21:17–29.
 
+### *The dogs licked up his blood* — 1 Kings 22:38
+
+He does not appear at Ahab's death, and he is not named at it. Ahab is struck at Ramoth Gilead and buried in Samaria,
+and *they washed the chariot by the pool of Samaria; and the dogs licked up his blood … according to Yahweh's word which
+he spoke* (22:38). The dogs and the licking, *lāqaq*, are from his word at Naboth's vineyard, *dogs will lick your
+blood, even yours* (21:19); the place is not, and the deferral of 21:29 is not mentioned. The next fulfilment, of his
+word to Ahab's son, will name him: *he died according to Yahweh's word which Elijah had spoken* (2 Kings 1:17, WEB
+checked). See [[The Death of Ahab]]. Source: stored WEB 1 Kings 21:19, 29; 22:37–38. WEB 2 Kings 1:17 checked at
+bible-api.com (`translation=web`), 2026-12-12.
+
 ### Ahead — not yet ingested
 
 2 Kings 1–2 are his: Ahaziah's messengers (2 Kings 1); and
@@ -271,6 +281,7 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]]
 - [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
 - [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
+- [[The Death of Ahab]] — 1 Kings 22:38; not present; the dogs of his word at the pool of Samaria.
 
 ## Related people
 

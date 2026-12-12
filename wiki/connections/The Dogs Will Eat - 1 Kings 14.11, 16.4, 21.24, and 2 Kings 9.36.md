@@ -86,8 +86,22 @@ name, *by the rampart of Jezreel* (*bəḥēl*, 21:23), where 2 Kings 9:10, 36 r
 The city-and-field formula follows unchanged, *he who dies of Ahab* (21:24).
 
 **Flagged.** 21:19 names the place of Naboth's death; 22:38 has the dogs lick Ahab's blood *by the pool of Samaria …
-according to Yahweh's word* (stored WEB; not yet ingested); and 21:29 defers the evil to *his son's day*, which Jehu
+according to Yahweh's word* (now ingested; see below); and 21:29 defers the evil to *his son's day*, which Jehu
 applies to Joram's body on Naboth's plot (2 Kings 9:25–26, WEB checked). Recorded on the passage page, not harmonized.
 Source: stored WEB Judges 7:5–7; 1 Kings 21:19–29; 22:38. WEB 2 Kings 9:10, 25–26, 36 checked at bible-api.com,
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12: 3952 only Judges 7:5, 6, 7; 1 Kings 21:19; 22:38; *ḥēl*
 with Jezreel only 1 Kings 21:23; *ḥēleq* with Jezreel only 2 Kings 9:10, 36, 37.
+
+### 1 Kings 22:38 now ingested — the first fulfilment that names the dogs
+
+[[The Death of Ahab]] reports the sentence of 21:19 carried out: *They washed the chariot by the pool of Samaria; and
+the dogs licked up his blood where the prostitutes washed themselves; according to Yahweh's word which he spoke*
+(22:38). *Wayyālōqqû hakkəlāḇîm ʾeṯ-dāmô*: the verb *lāqaq* of 21:19, and the fulfilment formula *kiḏḇar YHWH ʾăšer
+dibbēr*. This revises the section above, which called Jezebel's (2 Kings 9:36) the first fulfilment to name the dogs:
+that holds for the city-and-field formula, but the separate word against Ahab's own blood is fulfilled first, here. What
+the dogs take is blood washed from a chariot, not an unburied body; Ahab himself is buried in Samaria (22:37). The two
+tensions flagged above stand: the place is the pool of Samaria, not *the place where dogs licked the blood of Naboth*,
+and 21:29 had deferred the evil to *his son's day*. The formula names no prophet; compare *which Elijah had spoken* (2
+Kings 1:17, WEB checked). See [[The Pool of Samaria]] and
+[[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB 1 Kings 21:19, 29; 22:37–38. WEB 2
+Kings 1:17 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

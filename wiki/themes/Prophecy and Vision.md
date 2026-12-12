@@ -596,6 +596,19 @@ Yahweh has not spoken by me* (22:28; Deuteronomy 18:22). See [[Micaiah Prophesie
 [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB 1 Kings 22:1–28; Numbers 22:38; 24:13;
 Deuteronomy 18:22.
 
+### *According to Yahweh's word which he spoke* — 1 Kings 22:29–38
+
+The battle carries out three prophetic words without citing any of them by name. Micaiah's council vision, *Who will
+entice Ahab, that he may go up and fall at Ramoth Gilead?* (22:20): he goes up and falls. Micaiah's flock vision, *as
+sheep that have no shepherd … Let them each return to his house in peace* (22:17): at sundown, *Every man to his city*
+(22:36). Micaiah's test, *If you return at all in peace, Yahweh has not spoken by me* (22:28): *the king died, and came
+to Samaria* (22:37). Then the narrator's formula, *according to Yahweh's word which he spoke* (22:38), is set not on
+Micaiah's words but on the dogs licking the blood, from Elijah's word at Naboth's vineyard (21:19). In the WLC *kiḏḇar
+YHWH ʾăšer dibbēr* is in ten verses, seven in 1 Kings. The four hundred's *prosper* (22:12) fails by the test of
+Deuteronomy 18:22. Flagged on the passage page: the place of the dogs differs from 21:19, and 21:29 had deferred the
+evil to Ahab's son. See [[The Death of Ahab]] and [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source:
+stored WEB Deuteronomy 18:22; 1 Kings 21:19, 29; 22:12–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -889,6 +902,8 @@ Deuteronomy 18:22.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43; *the sons of the prophets*; the wounded prophet's sign and parable;
   *Yahweh says*.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:6–28; four hundred prophets and Micaiah; the flock and the council; *If you return at all in peace*.
+- [[The Death of Ahab]] — 1 Kings 22:29–38; Micaiah's two visions and his test carried out; the dogs *according to
+  Yahweh's word*.
 
 ## Related themes
 

@@ -730,6 +730,17 @@ is not explained. See [[Micaiah Prophesies Against Ahab]] and
 [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]. Source: stored WEB 1 Kings 22:14–23.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *I will disguise myself* — 1 Kings 22:30
+
+The king of Israel answers Micaiah's vision of the lying spirit with a deception of his own: *I will disguise myself,
+and go into the battle; but you put on your robes* (22:30). *Hiṯḥappēś* is the verb of Saul at Endor and of the prophet
+with the headband (1 Samuel 28:8; 1 Kings 20:38). The disguise works on the captains, who are ordered to fight the king
+of Israel alone and pursue Jehoshaphat in his robes (22:31–33), and does not work on the arrow, drawn *at random* by a
+man who was aiming at no one (22:34). The king who was enticed by a lying spirit tries to hide from the word, and the
+word finds him without anyone recognizing him. Whether he meant Jehoshaphat to be taken for him is not said. See
+[[The Death of Ahab]] and [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1 Samuel
+28:8; 1 Kings 20:38; 22:20–23, 30–34.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -1003,6 +1014,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:38–41; the headband; an invented case told as the teller's own.
 - [[Naboth's Vineyard]] — 1 Kings 21:8–13; forged letters, a staged fast, and false witnesses.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:20–23; *Who will entice Ahab?*; *a lying spirit in the mouth of all his prophets*.
+- [[The Death of Ahab]] — 1 Kings 22:30–34; *I will disguise myself … but you put on your robes*; the captains deceived,
+  the arrow not.
 
 ## Related themes
 

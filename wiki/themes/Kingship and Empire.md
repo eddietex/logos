@@ -1583,6 +1583,18 @@ the battle is taken in the second court, not the first. Yahweh's *These have no 
 death will mean: a flock without its shepherd. See [[Micaiah Prophesies Against Ahab]] and [[The Divine Council]].
 Source: stored WEB 1 Kings 22:10–19.
 
+### *But you put on your robes* — 1 Kings 22:29–40
+
+At the gate the two kings sat *each on his throne, arrayed in their robes* (22:10); in the battle one of them puts the
+robes off. *I will disguise myself … but you put on your robes* (22:30): the king of Israel goes into the battle not
+looking like a king, and the robes mark the king of Judah for the Syrian chariots, ordered to fight *only with the king
+of Israel* (22:31–32). The king is held up in his chariot until evening so that the army will not see him fall (22:35),
+and when he dies the army is dismissed without a king, *Every man to his city* — the shepherdless flock of Micaiah's
+vision (22:17, 36). The reign closes with the formula: the rest of the acts, *the ivory house*, the cities, the book of
+the chronicles of the kings of Israel; *Ahab slept with his fathers; and Ahaziah his son reigned in his place*
+(22:39–40). See [[The Death of Ahab]] and [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]].
+Source: stored WEB 1 Kings 22:10, 17, 29–40.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1942,6 +1954,8 @@ Source: stored WEB 1 Kings 22:10–19.
   servant* and *my brother*.
 - [[Naboth's Vineyard]] — 1 Kings 21:7–8; *Do you now govern the kingdom of Israel?*; letters in the king's name and seal.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:10, 17, 19; two kings robed on their thrones; Yahweh on his; *These have no master*.
+- [[The Death of Ahab]] — 1 Kings 22:29–40; the king disguised and the king robed; *Every man to his city*; the regnal
+  close.
 
 ## Related themes
 

@@ -119,5 +119,17 @@ him*; the text does not say what becomes of Zedekiah or the four hundred. See [[
 [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]. Jeremiah applies the same test to Hananiah:
 *The prophet who prophesies of peace, when the word of the prophet happens, then the prophet will be known* (Jeremiah
 28:9, WEB checked). Sources: stored WEB Deuteronomy 13:3; 18:20–22; 1 Kings 22:11–28. WEB Jeremiah 28:8–9 checked at
-bible-api.com (), 2026-12-12.
+bible-api.com (`translation=web`), 2026-12-12.
 
+### 1 Kings 22:29–38 — the test answered
+
+[[The Death of Ahab]] answers the test Micaiah set in advance. He said *If you return at all in peace, Yahweh has not
+spoken by me* (22:28); the king had said *until I come in peace* (*ʿaḏ-bōʾî ḇəšālôm*, 22:27). The narrator answers with
+the same verb: *So the king died, and came to Samaria* (*wayyāḇôʾ šōmərôn*, 22:37). By Deuteronomy 18:22 Micaiah's word
+was Yahweh's, and the four hundred's *Go up to Ramoth Gilead, and prosper* (22:12) was not. The test is passed by the
+event, and the narrator does not draw the conclusion aloud; the formula that follows, *according to Yahweh's word which
+he spoke* (22:38), is attached to Elijah's dogs, not to Micaiah. Neither Micaiah's release nor any sentence on the four
+hundred is narrated. Chronicles gives the other king the condition Micaiah set: *Jehoshaphat the king of Judah returned
+to his house in peace* (2 Chronicles 19:1, WEB checked). Source: stored WEB Deuteronomy 18:22; 1 Kings 22:12, 27–38. WEB
+2 Chronicles 19:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
+2026-12-12.

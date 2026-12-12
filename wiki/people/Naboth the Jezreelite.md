@@ -35,6 +35,14 @@ your blood, even yours* (21:19). See [[Naboth's Vineyard]].
 plot of the field of Naboth* (*ḥelqat śəḏēh nāḇôṯ*) in 2 Kings 9:21, 25 (WLC). Recorded, not harmonized; see the
 passage page.
 
+### *The dogs licked up his blood* — 1 Kings 22:38
+
+The word over his blood is answered at Ahab's death: *They washed the chariot by the pool of Samaria; and the dogs
+licked up his blood … according to Yahweh's word which he spoke* (22:38). The oracle had said *in the place where dogs
+licked the blood of Naboth* (21:19); his death was at Jezreel, and the licking is at Samaria. Recorded on
+[[The Death of Ahab]], not harmonized. His plot is named again when Jehu throws Ahab's son there (2 Kings 9:25–26, WEB
+checked; not yet ingested). Source: stored WEB 1 Kings 21:13, 19; 22:38.
+
 ## Timeline / key events
 
 - Refuses to give or sell the vineyard beside Ahab's palace: *the inheritance of my fathers* — 1 Kings 21:1–3,
@@ -57,6 +65,7 @@ passage page.
 - [[Blasphemy Forbidden and Judged - Exodus 22 and Leviticus 24]]
 - [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
 - [[The Widow's Borders - Proverbs 15.25 and the Ancient Boundary Stone]]
+- [[The Death of Ahab]] — 1 Kings 22:38; the dogs of 21:19 at the pool of Samaria.
 
 ## Related people
 
