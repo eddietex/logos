@@ -806,6 +806,21 @@ your father* (20:34) names a war with Omri that Kings does not narrate. See [[Be
 [[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]], and
 [[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]].
 
+[[A Prophet Condemns Ahab]] (20:35–43) gives the verdict on that covenant. *A certain man of the sons of the
+prophets* — the company's first appearance, a phrase otherwise only in 2 Kings — asks his fellow *by Yahweh's word*
+to strike him. The fellow refuses, is sentenced in Samuel's words to Saul, *you have not obeyed Yahweh's voice*, and a
+lion kills him on the road, as in 1 Kings 13. Wounded by a second man and disguised with a headband, the prophet cries
+to the passing king a soldier's case: a prisoner lost, *your life … for his life, or else … a talent of silver*. The
+king judges, *So shall your judgment be. You yourself have decided it* (20:40). The headband comes off, and Yahweh's
+word follows: *Because you have let go out of your hand the man whom I had devoted to destruction* — *ʾîš-ḥermî* —
+*your life will take the place of his life, and your people take the place of his people* (20:42). The king goes home
+*sullen and angry* (20:43), the pair of words used of him again at Naboth's refusal (21:4). Flagged: no ban on Ben
+Hadad is narrated before the verdict. See [[The Wounded Prophet (at the wayside)]], [[Sons of the Prophets]],
+[[You Are the Man - Parables That Make the Hearer Judge]],
+[[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]],
+[[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]], and
+[[Sullen and Angry - 1 Kings 20.43 and 21.4]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -869,7 +884,7 @@ merge, or reorder them freely.
 - [x] [[Elijah at Horeb]] — 1 Kings 19:1–18
 - [x] [[The Call of Elisha]] — 1 Kings 19:19–21
 - [x] [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34
-- [ ] A Prophet Condemns Ahab — 1 Kings 20:35–43
+- [x] [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43
 - [ ] Naboth's Vineyard — 1 Kings 21:1–29
 - [ ] Micaiah Prophesies Against Ahab — 1 Kings 22:1–28
 - [ ] The Death of Ahab — 1 Kings 22:29–40
@@ -1166,6 +1181,11 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   is a god of the hills*, answered by name; an unnamed prophet and a man of God (20:13, 23, 28)
 - [[Compassion and Mercy]], [[Brotherhood]], and [[Covenant]] — *merciful kings*; *He is my brother*; *I will let you go
   with this covenant* (20:31–34)
+- [[Prophecy and Vision]] and [[Law and Obedience]] — *the sons of the prophets*; *Please strike me!*; *Because you have
+  not obeyed Yahweh's voice*, and the lion (20:35–37)
+- [[Parables]], [[Deception]], and [[Judgment]] — the headband; the lost prisoner; *So shall your judgment be. You
+  yourself have decided it* (20:38–41)
+- [[Retribution]] — *the man whom I had devoted to destruction*; *your life will take the place of his life* (20:42)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1386,6 +1406,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[The Prophet (at the siege of Samaria)]] — *Then you will know that I am Yahweh*; the young men of the princes of the
   provinces; *at the return of the year* (20:13–14, 22)
 - [[Man of God (at Aphek)]] — *Yahweh is a god of the hills, but he is not a god of the valleys* answered (20:28)
+- [[The Wounded Prophet (at the wayside)]] — *a certain man of the sons of the prophets*; struck, disguised, and
+  recognized; *Yahweh says* (20:35–42)
+- [[Sons of the Prophets]] — the prophetic company, first named here (20:35)
+- [[Ahab (son of Omri)]] — *You yourself have decided it*; sentenced; *sullen and angry* (20:40–43)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1501,3 +1525,4 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Samaria]] — besieged by Ben Hadad; *the dust of Samaria* (20:1, 10)
 - [[Aphek]] — the second battle; the wall falls on the survivors; the inner room (20:26–30)
 - [[Aram (place)]] and [[Damascus]] — *the king of Syria*; *streets for yourself in Damascus* (20:1, 34)
+- [[Samaria]] — the king goes home there *sullen and angry* (20:43)

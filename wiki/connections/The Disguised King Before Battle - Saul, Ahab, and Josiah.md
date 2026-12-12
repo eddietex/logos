@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Saul and the Medium at Endor]] — **1 Samuel 28:8** — *Saul disguised himself and put on other clothing, and went, he
   and two men with him, and they came to the woman by night.* (stored WEB)
-- **1 Kings 20:38** — *So the prophet departed, and waited for the king by the way, and disguised himself with his
-  headband over his eyes.* (checked at bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
+- [[A Prophet Condemns Ahab]] — **1 Kings 20:38** — *So the prophet departed, and waited for the king by the way, and
+  disguised himself with his headband over his eyes.* (stored WEB)
 - **1 Kings 22:30 // 2 Chronicles 18:29** — *The king of Israel said to Jehoshaphat, "I will disguise myself, and go into
   the battle; but you put on your robes." The king of Israel disguised himself, and went into the battle.* (checked at
   bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
@@ -47,6 +47,13 @@ judgment in battle, and cannot.
 **What the thread does not claim.** The wiki records a verified lexical and narrative pattern across Samuel, Kings, and
 Chronicles without claiming that the later writers consciously modeled Josiah on Ahab or Ahab on Saul. In each case the
 text itself notes the disguise without commentary and lets the battle deliver the verdict.
+
+**1 Kings 20 now ingested.** The prophet's disguise is the only one of the four that works. The king does not see
+through it until the headband comes off (20:41), and by then he has given his verdict. The same verb, in the piel, is
+Ben Hadad's threat in the same chapter, *they will search your house* (20:6). The search for all files of the WLC
+(all 39, 2026-12-12) adds one more hithpael, Job 30:18, used of a garment, not a person; the four narratives above
+remain the only ones where someone disguises himself. See [[A Prophet Condemns Ahab]] and
+[[The Wounded Prophet (at the wayside)]].
 
 ## Significance
 

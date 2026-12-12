@@ -27,8 +27,11 @@ his words come true in the same chapter. He gives no rebuke and no condition. Se
 [[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]].
 
 The *man of God* who speaks before the second battle (20:28) is given a different title and is not said to be the same
-man; see [[Man of God (at Aphek)]]. Whether he is the prophet of 20:35–43, who is recognized as *one of the prophets*
-(20:41, stored WEB), is for that passage.
+man; see [[Man of God (at Aphek)]]. The prophet of 20:35–43, *a certain man of the sons of the prophets* recognized as
+*one of the prophets* (20:41), is not identified with him either. The text introduces the later man afresh, with
+*ʾîš ʾeḥāḏ*, *a certain man*, and gives no link. The wiki keeps them on separate pages; see
+[[The Wounded Prophet (at the wayside)]]. If they were the same man, the prophet who promised Ahab the victory would
+also be the one who condemned him for what he did with it. The text does not say so.
 
 Source: stored WEB 1 Kings 16:30; 18:4; 19:10, 14; 20:13–43; 22:6. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
@@ -49,6 +52,7 @@ Source: stored WEB 1 Kings 16:30; 18:4; 19:10, 14; 20:13–43; 22:6. Hebrew WLC 
 - [[Ahab (son of Omri)]] — to whom he speaks (20:13–14, 22)
 - [[Ben Hadad (of Ahab's time)]] — whose defeat and return he announces (20:13, 22)
 - [[Man of God (at Aphek)]] — who speaks before the second battle; not identified with him
+- [[The Wounded Prophet (at the wayside)]] — who condemns Ahab after the battle (20:35–42); not identified with him
 - [[Elijah the Tishbite]] — *I, even I only, am left* (19:10, 14), a chapter earlier
 - [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets (18:4)
 

@@ -119,11 +119,28 @@ of God promises the same against the Syrians' *god of the hills*, and the battle
 Hadad's servants come in sackcloth with *Your servant Ben Hadad says, "Please let me live"*, and Ahab answers *Is he
 still alive? He is my brother*; he takes him into his chariot, accepts the return of cities and *streets* in Damascus,
 *made a covenant with him, and let him go* (20:32–34). The chapter turns his *my lord* into *my brother*. The verdict
-on the covenant is the next pericope's (20:35–43, stored WEB). Flagged on the passage page: Ben Hadad's *the cities
+on the covenant follows in [[A Prophet Condemns Ahab]]. Flagged on the passage page: Ben Hadad's *the cities
 which my father took from your father* (20:34) names a war with Omri that Kings does not narrate. See
 [[Ahab's Wars with Ben Hadad]], [[Ben Hadad (of Ahab's time)]], and
 [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]. Source: stored WEB 1 Kings 15:20; 16:24,
 30; 20:1–43.
+
+### *So shall your judgment be. You yourself have decided it* — 1 Kings 20:35–43
+
+On his way home a wounded man in a headband cries out to him a soldier's case: a prisoner left in his keeping, on
+pain of *your life … for his life, or else … a talent of silver*, and lost while he was *busy here and there*. Ahab
+does not ask a question or offer mercy, though he had just called Ben Hadad *my brother* (20:32): *So shall your
+judgment be. You yourself have decided it* (20:40). The headband comes off, he recognizes *one of the prophets*, and
+he hears his own verdict turned on him: *Because you have let go out of your hand the man whom I had devoted to
+destruction, therefore your life will take the place of his life, and your people take the place of his people*
+(20:42). The king who was given two victories *so that you will know that I am Yahweh* is now given a sentence. He
+makes no answer. *The king of Israel went to his house sullen and angry, and came to Samaria* (20:43). The same two
+words describe him a chapter later, when Naboth refuses him his vineyard (21:4, stored WEB). Saul was condemned for
+sparing Agag in the same words, *you have not obeyed Yahweh's voice* (1 Samuel 15:19), and like Saul he will disguise
+himself before his last battle (22:30, stored WEB). Flagged on the passage page: no ban on Ben Hadad is narrated before
+the verdict. See [[A Prophet Condemns Ahab]], [[The Wounded Prophet (at the wayside)]],
+[[You Are the Man - Parables That Make the Hearer Judge]], and [[Sullen and Angry - 1 Kings 20.43 and 21.4]]. Source:
+stored WEB 1 Samuel 15:19; 1 Kings 20:32–43; 21:4; 22:30.
 
 ## Timeline / key events
 
@@ -140,6 +157,8 @@ which my father took from your father* (20:34) names a war with Omri that Kings 
 - Tells Jezebel all that Elijah had done; his successor named at Horeb — 1 Kings 19:1, 16, [[Elijah at Horeb]]
 - Besieged by Ben Hadad; yields, consults the elders, refuses; wins two battles at prophets' words; spares Ben Hadad
   as *my brother* and makes a covenant with him — 1 Kings 20:1–34, [[Ahab's Wars with Ben Hadad]]
+- Judges a disguised prophet's case and is sentenced by his own verdict, *your life will take the place of his life*;
+  goes home sullen and angry — 1 Kings 20:35–43, [[A Prophet Condemns Ahab]]
 
 ## Appears in
 
@@ -165,6 +184,13 @@ which my father took from your father* (20:34) names a war with Omri that Kings 
 - [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]
 - [[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]]
 - [[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]]
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43; *So shall your judgment be. You yourself have decided it*; *sullen
+  and angry*.
+- [[You Are the Man - Parables That Make the Hearer Judge]]
+- [[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]
+- [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
+- [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]
+- [[Sullen and Angry - 1 Kings 20.43 and 21.4]]
 
 ## Related people
 
@@ -183,6 +209,8 @@ which my father took from your father* (20:34) names a war with Omri that Kings 
 - [[Ben Hadad (of Ahab's time)]] — king of Syria, who besieges him and whom he spares as *my brother* (20:1–34)
 - [[The Prophet (at the siege of Samaria)]] — *I will deliver it into your hand today* (20:13–14, 22)
 - [[Man of God (at Aphek)]] — *Yahweh is a god of the hills* answered (20:28)
+- [[The Wounded Prophet (at the wayside)]] — who condemns him with a parable (20:35–42)
+- [[Saul]] — the other king condemned for sparing an enemy king, in the same words (1 Samuel 15:19)
 
 ## Themes associated
 
@@ -194,3 +222,5 @@ which my father took from your father* (20:34) names a war with Omri that Kings 
 - [[War]]
 - [[Covenant]]
 - [[Brotherhood]]
+- [[Judgment]]
+- [[Parables]]

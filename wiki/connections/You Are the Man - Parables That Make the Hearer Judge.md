@@ -14,9 +14,9 @@ tags: [connection]
   fought together in the field … the one struck the other, and killed him* (14:6); the king: *As Yahweh lives, not one
   hair of your son shall fall to the earth* (14:11); she: *in speaking this word the king is as one who is guilty, in
   that the king does not bring home again his banished one* (14:13).
-- **1 Kings 20:35–43** *(not yet ingested)* — a prophet, wounded and disguised, tells the king of Israel he let a
-  prisoner escape; the king: *So shall your judgment be. You yourself have decided it* (20:40); the prophet: *your life
-  will take the place of his life* (20:42). (WEB checked at bible-api.com, 2026-12-09.)
+- [[A Prophet Condemns Ahab]] — **1 Kings 20:35–43** — a prophet, wounded and disguised, tells the king of Israel he
+  let a prisoner escape; the king: *So shall your judgment be. You yourself have decided it* (20:40); the prophet:
+  *your life will take the place of his life* (20:42). (stored WEB)
 - **Isaiah 5:1–7** *(not yet ingested)* — the song of the vineyard: *Now, inhabitants of Jerusalem and men of Judah,
   please judge between me and my vineyard* (5:3); *For the vineyard of Yahweh of Armies is the house of Israel* (5:7).
   (WEB checked at bible-api.com, 2026-12-09.)
@@ -67,6 +67,21 @@ built on an older one, Cain and Abel (Genesis 4:8), and alters the facts so the 
 a planned killing. And the hearer sees through it, *Is the hand of Joab with you in all this?* (14:19), and keeps his
 verdict anyway. See [[The Wise Woman of Tekoa]] and [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]].
 Source: stored WEB Genesis 4:8; 2 Samuel 14:4–21.
+
+### 1 Kings 20 now ingested — the wounded prophet
+
+The third case told to a king adds two things. First, the teller prepares his own body as evidence. He has himself
+struck and wounded (20:35–37) and puts a headband over his eyes (20:38), so the story comes with the marks of the
+battle it describes. Nathan needed no props, and the woman of Tekoa dressed as a mourner at Joab's direction (2 Samuel
+14:2). Second, the case is a soldier's, built on a rule the king would enforce, *your life shall be for his life*
+(20:39), so the king does not need to be angered. He only needs to apply the rule. *So shall your judgment be. You
+yourself have decided it* — *ʾattâ ḥārāṣtā* (20:40), a verdict with no oath and no anger in it, unlike David's. The
+turn is not *You are the man* but the face uncovered: *the king of Israel recognized that he was one of the prophets*
+(20:41). The king recognizes the teller, then hears the sentence. He gives no confession and goes home *sullen and
+angry* (20:43). See [[The Wounded Prophet (at the wayside)]],
+[[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]], and
+[[Sullen and Angry - 1 Kings 20.43 and 21.4]]. Source: stored WEB 2 Samuel 12:5–13; 14:2; 1 Kings 20:35–43. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

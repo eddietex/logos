@@ -572,6 +572,17 @@ the one Kings called evil *above all that were before him* (16:30). Elijah is ab
 [[Ahab's Wars with Ben Hadad]], [[The Prophet (at the siege of Samaria)]], and [[Man of God (at Aphek)]]. Source:
 stored WEB 1 Kings 16:30; 19:10, 14; 20:13–28.
 
+### *A certain man of the sons of the prophets* — 1 Kings 20:35–43
+
+The prophetic company appears here by name for the first time: *bənê hannəḇîʾîm*, *the sons of the prophets*, a phrase
+otherwise found only in the Elisha narratives of 2 Kings (WLC). One of them makes his own body part of the message.
+He is struck and wounded at his own request, disguised with a headband, and presented to the king as a wounded
+soldier, so that the king will pass judgment before he knows the case is his own. Then comes *Yahweh says*, and a
+sentence on the king and his people. The same chapter that brought Ahab two promises of victory by unnamed prophets
+ends with a third unnamed prophet bringing him a death sentence. See [[A Prophet Condemns Ahab]],
+[[Sons of the Prophets]], and [[The Wounded Prophet (at the wayside)]]. Source: stored WEB 1 Kings 20:13–43. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -862,6 +873,8 @@ stored WEB 1 Kings 16:30; 19:10, 14; 20:13–28.
 - [[The Call of Elisha]] — 1 Kings 19:19–21; the mantle on the successor; *served him*.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:13–14, 22, 28; an unnamed prophet and a man of God, each with *you will
   know that I am Yahweh*.
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43; *the sons of the prophets*; the wounded prophet's sign and parable;
+  *Yahweh says*.
 
 ## Related themes
 

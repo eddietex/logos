@@ -890,6 +890,15 @@ Jezebel will throw his name at the next conspirator (2 Kings 9:31, WEB checked).
 [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]], and
 [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]. Source: stored WEB 1 Kings 16:8–28.
 
+### *Your life will take the place of his life* — 1 Kings 20:39, 42
+
+The parable's penalty, *nap̄šəḵā taḥaṯ nap̄šô*, *your life in place of his life*, is a guard's rule (compare 2 Kings
+10:24, WEB checked) and echoes the law's *life for life* (Exodus 21:23). The sentence on Ahab takes the rule and adds
+to it: *and your people take the place of his people* (20:42). The king who let the devoted man go is to stand in
+his place. See [[A Prophet Condemns Ahab]] and
+[[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]. Source: stored WEB
+Exodus 21:23; 1 Kings 20:39–42. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1256,6 +1265,7 @@ Jezebel will throw his name at the next conspirator (2 Kings 9:31, WEB checked).
 - [[Nadab and Baasha of Israel]] — 1 Kings 16:7; *and because he struck him*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:18–20; Zimri dies in the fire *for his sins*; *his treason that he
   committed*.
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:39, 42; *your life will take the place of his life*.
 
 ## Related themes
 

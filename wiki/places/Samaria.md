@@ -70,6 +70,12 @@ besieged Samaria* — comes back in Elisha's days (2 Kings 6:24, WEB checked; ah
 [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 16:24; 20:1–34. WEB 2 Kings 6:24 checked at bible-api.com,
 2026-12-12.
 
+### *He went to his house sullen and angry, and came to Samaria* — 1 Kings 20:43
+
+After the verdict on the road, the king goes home to Samaria, *sar wəzāʿēp̄*, *sullen and angry*. The city where he
+was besieged and delivered is where he goes with the sentence. See [[A Prophet Condemns Ahab]] and
+[[Sullen and Angry - 1 Kings 20.43 and 21.4]]. Source: stored WEB 1 Kings 20:43.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -84,6 +90,7 @@ besieged Samaria* — comes back in Elisha's days (2 Kings 6:24, WEB checked; ah
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 - [[Elijah and Obadiah]] — 1 Kings 18:2; *The famine was severe in Samaria*.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *He went up and besieged Samaria*; *the dust of Samaria*.
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:43; the king *came to Samaria* sullen and angry.
 
 ## Related places
 
@@ -105,3 +112,4 @@ besieged Samaria* — comes back in Elisha's days (2 Kings 6:24, WEB checked; ah
 - Severe famine in the third year of the drought — 1 Kings 18:2, [[Elijah and Obadiah]]
 - Besieged by Ben Hadad and thirty-two kings; the young men go out at noon and the Syrians flee — 1 Kings 20:1–21,
   [[Ahab's Wars with Ben Hadad]]
+- The king returns there *sullen and angry* after the prophet's verdict — 1 Kings 20:43, [[A Prophet Condemns Ahab]]

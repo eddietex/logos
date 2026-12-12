@@ -54,6 +54,8 @@ Source: stored WEB 1 Samuel 10:5–13; 19:18–24. Hebrew WLC (OpenScriptures mo
 - [[Saul]] — who prophesies among them
 - [[Samuel]] — who foretells the meeting, and at 19:20 stands at the head of a company of prophets
 - [[Seventy Elders (of Moses' time)]] — the earlier group on whom the Spirit rests and who prophesy (Numbers 11:25)
+- [[Sons of the Prophets]] — the later prophetic company of Ahab's and Elisha's time (1 Kings 20:35), named in other
+  words; not identified with this band
 
 ## Themes associated
 - [[Prophecy and Vision]]

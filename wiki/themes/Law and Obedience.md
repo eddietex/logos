@@ -1787,6 +1787,17 @@ WEB checked). See [[Elijah and Obadiah]] and
 [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]. Source: stored WEB Deuteronomy 11:16–17; 1
 Kings 18:18. WEB 2 Kings 17:16 checked at bible-api.com, 2026-12-11.
 
+### *Because you have not obeyed Yahweh's voice* — 1 Kings 20:36
+
+A man of the sons of the prophets asks his fellow, *by Yahweh's word*, to strike him. The fellow refuses, and is
+sentenced in the words Samuel used to Saul over Amalek, *lōʾ šāmaʿtā bəqôl YHWH* (1 Samuel 15:19; 28:18; also
+Deuteronomy 28:45, 62; Jeremiah 22:21; WLC). A lion kills him on the road. The command he refused was to wound a
+prophet, which looks like decency, and the text gives no reason he should have known the word was Yahweh's. It records
+only that the word was given and not obeyed. Compare *disobedient to Yahweh's mouth* in 1 Kings 13, where a prophet dies
+for obeying a lie. See [[A Prophet Condemns Ahab]] and
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]]. Source: stored WEB 1 Samuel 15:19; 28:18; 1 Kings
+13:21–24; 20:35–36. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2185,6 +2196,8 @@ Kings 18:18. WEB 2 Kings 17:16 checked at bible-api.com, 2026-12-11.
 -  [[The Man of God from Judah]] — 1 Kings 13:9, 21–22; *Because you have been disobedient to Yahweh's mouth, and have
   not kept the commandment*.
 - [[Elijah and Obadiah]] — 1 Kings 18:18; *you have forsaken Yahweh's commandments, and you have followed the Baals*.
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:36, 42; *Because you have not obeyed Yahweh's voice*; the devoted man let
+  go.
 
 ## Related themes
 

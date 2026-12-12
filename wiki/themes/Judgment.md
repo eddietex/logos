@@ -1439,6 +1439,15 @@ avenge blood, are named among the dead. Omri is then judged *above all who were 
 verdict given by the narrator rather than a prophet. See [[Elah, Zimri, and Omri]] and
 [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 16:8–28.
 
+### *So shall your judgment be* — 1 Kings 20:40–42
+
+*Kēn mišpāṭeḵā ʾattâ ḥārāṣtā*: the king of Israel judges a soldier's case strictly, and the verdict is turned on him.
+*Ḥāraṣ*, *decide*, is used in Isaiah and Daniel for a destruction that has been decreed (Isaiah 10:23; 28:22; Daniel
+9:26–27; WLC). The sentence reaches beyond the king, *your life will take the place of his life, and your people take
+the place of his people* (20:42). This pericope does not narrate its fulfillment. See [[A Prophet Condemns Ahab]] and
+[[You Are the Man - Parables That Make the Hearer Judge]]. Source: stored WEB 1 Kings 20:39–43. WEB Isaiah 10:23;
+28:22; Daniel 9:26–27 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1914,6 +1923,8 @@ verdict given by the narrator rather than a prophet. See [[Elah, Zimri, and Omri
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:10–16; *as a man sweeps away dung*; the dogs and the birds.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:29–16:7; *I will make your house like the house of Jeroboam*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:11–13, 25; Baasha's house destroyed; Omri *above all who were before him*.
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:40–42; *So shall your judgment be*; *your life will take the place of his
+  life*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

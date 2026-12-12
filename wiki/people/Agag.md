@@ -35,6 +35,16 @@ Haman in Esther is *the son of Hammedatha the Agagite* (Esther 3:1, WEB checked 
 stored). Reading the gentilic as a link to this Agag, and the book as the old war with Amalek, is common (recalled);
 Esther 3:1 itself does not explain it.
 
+### A spared king again — 1 Kings 20:42
+
+Kings does not name Agag, but the verdict on Ahab follows his pattern. A king of Israel spares an enemy king whom
+Yahweh calls his ban, *the man whom I had devoted to destruction* (*ʾîš-ḥermî*, 1 Kings 20:42). The charge in the
+same scene, *you have not obeyed Yahweh's voice* (20:36), is the one Samuel brought against Saul (1 Samuel 15:19).
+Saul spared Agag under an explicit command (15:3). Ahab spared Ben Hadad without one being narrated (flagged on the
+passage page). See [[A Prophet Condemns Ahab]] and
+[[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]. Source: stored WEB 1
+Samuel 15:3, 9, 19; 1 Kings 20:34–42.
+
 ## Timeline / key events
 
 - Numbers 24:7 — named in Balaam's oracle, *higher than Agag*; not a narrated encounter.
@@ -45,12 +55,14 @@ Esther 3:1 itself does not explain it.
 ## Appears in
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:8–9, 20, 32–33; spared by Saul, killed by Samuel.
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:42; not named; Ben Hadad spared as Agag was.
 
 ## Related people
 - [[Amalek]] — his people
 - [[Saul]] — who spares him
 - [[Samuel]] — who kills him
 - [[Balaam]] — whose oracle names an Agag
+- [[Ben Hadad (of Ahab's time)]] — the other enemy king spared against a ban (1 Kings 20:42)
 
 ## Themes associated
 - [[Kingship and Empire]]

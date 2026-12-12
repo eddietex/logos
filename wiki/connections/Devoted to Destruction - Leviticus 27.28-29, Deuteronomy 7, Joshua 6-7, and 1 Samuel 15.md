@@ -39,6 +39,8 @@ tags: [connection]
   vocabulary.
 - [[The War Against Midian]] — Numbers 31; a war of vengeance with no *ḥērem* vocabulary, whose plunder is
   kept, divided, and levied.
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:42; *the man whom I had devoted to destruction*, *ʾîš-ḥermî*; a king
+  spared, as Agag was.
 
 ## Analysis
 
@@ -245,3 +247,19 @@ Baasha's destruction of Jeroboam's house is told in the words of Joshua 11:14, *
 breathed, until he had destroyed him* (15:29), though the text does not call it *ḥērem* and does not say it was
 commanded. See [[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]] and
 [[Nadab and Baasha of Israel]]. Source: stored WEB Joshua 11:14; 1 Kings 15:29.
+
+### 1 Kings 20:42 — *the man of my ḥērem*
+
+*Because you have let go out of your hand the man whom I had devoted to destruction* — *ʾîš-ḥermî*, *the man of my
+ḥērem*. In the WLC the noun of the ban with the first-person suffix is found only here and at Isaiah 34:5, *the people
+of my curse* (*ʿam ḥermî*), of Edom (WEB checked); Ezekiel 32:3's *ḥermî* is the homonym, *my net*. Here Yahweh calls a
+single enemy king his own *ḥērem*. As with Saul and Agag, it is a king, not a people, who is spared, and the sentence
+comes through a prophet. The charge against the fellow who would not strike the prophet, *you have not obeyed Yahweh's
+voice* (20:36), uses the words Samuel used to Saul (1 Samuel 15:19; 28:18). The difference is the command. Saul was
+told before the battle, *utterly destroy all that they have* (15:3). In 1 Kings 20 no ban is narrated before the
+verdict; the two oracles said only *I will deliver it into your hand* (20:13, 28). Deuteronomy 7:2 joins delivery and
+destruction for the nations of the land, and Syria is not among them. The passage page flags this and does not
+resolve it. *Šillaḥtā*, *you let go*, takes up the last word of the treaty scene, *wayšalləḥēhû*, *and let him go*
+(20:34). See [[A Prophet Condemns Ahab]] and [[Agag]]. Source: stored WEB Deuteronomy 7:2; 1 Samuel 15:3, 19; 28:18;
+1 Kings 20:13, 28, 34–42. WEB Isaiah 34:5 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-12.

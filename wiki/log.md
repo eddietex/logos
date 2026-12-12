@@ -36663,3 +36663,71 @@ Deuteronomy 18:10; 1 Kings 20:33; 2 Kings 17:17; 21:6; 2 Chronicles 33:6; *wayya
 9:2; 10:15; 18:24; 1 Chronicles 20:1; 2 Chronicles 13:3; Isaiah 40:12; Jeremiah 9:23–24; Ezekiel 13:19; 24:16; Amos
 1:3–5 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51
 not-yet-started book pages).
+
+## [2026-12-12] ingest | 1 Kings 20.35-43 — A Prophet Condemns Ahab
+
+Unattended run (`/ingest auto`). Created [[A Prophet Condemns Ahab]]: the verdict on the covenant of 20:34; *bənê
+hannəḇîʾîm*, the company's first appearance (otherwise only nine times in 2 Kings); *biḏḇar YHWH* and the lion with 1
+Kings 13; the fellow sentenced in Saul's words, *lōʾ šāmaʿtā bəqôl YHWH* (1 Samuel 15:19; 28:18); *wayəmāʾēn* with
+Pharaoh and Saul at Endor; *pāṣaʿ* with Deuteronomy 23:1 and Song 5:7; the hithpael *wayyiṯḥappēś* with Saul, Ahab,
+and Josiah, and the piel *search* of 20:6; *ʾăp̄ēr* only in this scene; *ṣāʿaq* to *the king* with 2 Kings 6:26
+(also *ʿōḇēr*, the king passing by) and 8:3, 5; *ʾim-hippāqēḏ yippāqēḏ* with David's empty seat; *nap̄šəḵā taḥaṯ
+nap̄šô* only here, beside the law's *nep̄eš taḥaṯ nāp̄eš* and Jehu's guard rule (2 Kings 10:24); the talent of silver
+against Omri's two for Samaria (16:24); *ḥāraṣ* with Isaiah 10:23; 28:22 and Daniel 9:26–27; *ʾîš-ḥermî*, the ban
+noun with *my* only here and Isaiah 34:5; *šillaḥtā* answering *wayšalləḥēhû* (20:34); *sar wəzāʿēp̄* only 20:43 and
+21:4. New people [[The Wounded Prophet (at the wayside)]] and [[Sons of the Prophets]] (group page). New connections
+[[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]] and
+[[Sullen and Angry - 1 Kings 20.43 and 21.4]] (both `verbal-parallel`). No new place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, key people, key places); people
+[[Ahab (son of Omri)]] (new section; timeline, appears in, related people, themes), [[Ben Hadad (of Ahab's time)]]
+(forward reference to 20:42 replaced; timeline, appears in, related people), [[The Prophet (at the siege of Samaria)]]
+(the open question about 20:35–43 answered: not identified), [[Agag]] (new section, appears in, related people), and
+[[Band of Prophets (of Samuel's time)]] (related people); place [[Samaria]] (new section, appears in, events); themes
+[[Prophecy and Vision]], [[Parables]], [[Judgment]], [[Law and Obedience]], [[Deception]], and [[Retribution]] (new
+section and key passage each; Parables related people); connections
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]],
+[[You Are the Man - Parables That Make the Hearer Judge]],
+[[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]], and
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]] (forward references to 1 Kings 20 replaced with the link,
+and a new section each; the Disguised King page's search widened from Genesis–2 Chronicles to all 39 files, which adds
+only Job 30:18, of a garment). Indexes: [[books/index|Books]] (1 Kings 45 / 50); people (Ahab, Ben Hadad (of Ahab's
+time), Agag, and Band of Prophets revised in A–E; Sons of the Prophets and The Wounded Prophet new and The Prophet (at
+the siege of Samaria) revised in N–Z); places (Samaria); six theme rows; connections (Devoted to Destruction and The
+Disguised King revised in D–H; A Lion by the Way revised in I–N; Sullen and Angry new in O–S; Your Life for His Life
+new and You Are the Man revised in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 621 passages,
+579 people, 686 places, 88 themes, 1301 connections).
+
+Judgment calls: boundary 20:35–43 as planned; 21:1 opens *after these things*, and the shared *sullen and angry* is
+recorded as a connection page rather than by merging the pericopes. Title as planned; no other book has it. The
+prophet paged as `The Wounded Prophet (at the wayside)`, keyed to the scene like the two unnamed spokesmen of 20:13–28,
+and not identified with the prophet of 20:13, 22, since the text introduces him afresh as *a certain man of the sons of
+the prophets*. `Sons of the Prophets` paged unqualified as a group, since the phrase is one recurring company in one
+narrative span and collides with nothing; kept separate from the Band of Prophets of Samuel's time, whose Hebrew is
+different. Not paged: the fellow killed by the lion, the man who struck the prophet, and the two men of the fictional
+case. Themes chosen: Prophecy and Vision, Parables, Judgment, Law and Obedience, Deception, Retribution; Kingship and
+Empire and Life and Death left off. The Saul–Agag parallel went into the existing Devoted to Destruction page and the
+Agag page rather than a new connection. *Sullen and Angry* created now, one pericope early, because its first verse is
+this pericope's last and the pair occurs nowhere else.
+
+Flagged, recorded, and left open: no ban on Ben Hadad is narrated before *the man whom I had devoted to destruction*
+(20:42); the oracles said only *I will deliver it into your hand* (20:13, 28), and Deuteronomy 7:2's joining of
+delivery and ban applies to the nations of the land. Also left open: why the fellow should have known the request was
+Yahweh's (20:35–36). Reported, not adopted: the headband as a bandage over the wound, the KJV's *ashes* (reading
+*ʾēp̄er*, recalled, not checked), a prophetic mark on the forehead, the sons of the prophets as a guild or school,
+fulfillment of 20:42 at Ramoth Gilead (22:35) rather than in later losses, and the fellow's death as a warning to Ahab.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *bənê hannəḇîʾîm* (consonantal) only 1 Kings 20:35; 2 Kings
+2:3, 5, 7, 15; 4:1, 38; 5:22; 6:1; 9:1; *lōʾ šāmaʿtā bəqôl* only 1 Kings 20:36; Deuteronomy 28:45, 62; 1 Samuel
+15:19; 28:18; Jeremiah 22:21; *māʾēn* (3985) at Exodus 4:23; 7:14; 1 Samuel 28:23; 1 Kings 20:35 among others;
+*pāṣaʿ* (6481) only 1 Kings 20:37; Deuteronomy 23:2 (WLC); Song 5:7; *tḥpś* (hithpael) at 1 Samuel 28:8; 1 Kings 20:38;
+22:30; 2 Chronicles 18:29; 35:22; Job 30:18 (Proverbs 2:4 is qal); 2664 at 1 Kings 20:6 (piel); *ʾăp̄ēr* (666) only 1
+Kings 20:38, 41; *ṣāʿaq* (6817) with *melek* only 1 Kings 20:39; 2 Kings 3:21; 6:26; 8:3, 5; Jeremiah 49:3; *yippāqēḏ*
+at 1 Samuel 20:18, 25, 27; *nap̄šəḵā taḥaṯ nap̄šô* only 1 Kings 20:39, 42; *nep̄eš taḥaṯ nāp̄eš* only Exodus 21:23;
+Leviticus 24:18; 5315 + 8478 also Joshua 2:14; 2 Kings 10:24 among fourteen; *kikkar kesep* with *šāqal* only 1 Kings
+20:39; Ezra 8:26; Esther 3:9; *hēnnâ wāhēnnâ* only 1 Kings 20:40; Joshua 8:20; 2 Kings 2:8, 14; *ḥāraṣ* (2782) at
+Exodus 11:7; Leviticus 22:22; Joshua 10:21; 2 Samuel 5:24; 1 Kings 20:40; Isaiah 10:22, 23; 28:22; Job 14:5; Daniel
+9:26, 27; 11:36; *ḥermî* with the suffix only 1 Kings 20:42; Isaiah 34:5 (ban) and Ezekiel 32:3 (net, sense b); *šillaḥtā
+ʾeṯ* only 1 Kings 20:42; *sar* (5620) only 1 Kings 20:43; 21:4, 5; *zāʿēp̄* (2198) only 1 Kings 20:43; 21:4. WEB from
+the stored books; 2 Kings 2:3; 6:26; 8:3; 9:1; 10:24–25; Isaiah 10:23; 28:22; 34:5; Daniel 9:26–27 checked at
+bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

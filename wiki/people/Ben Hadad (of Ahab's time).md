@@ -46,9 +46,11 @@ leaves with a covenant (20:34). The king who began by calling Ahab's goods his o
 
 **Flagged.** *The cities which my father took from your father* (20:34): the only Syrian conquest of Israelite cities
 Kings narrates is that of the son of Tabrimmon, from Baasha (15:20), and no war with Omri is narrated. Recorded on
-[[Ahab's Wars with Ben Hadad]], not harmonized. Ahead (not yet ingested, stored WEB): the verdict that Ahab let go *the
-man whom I had devoted to destruction* (20:42). Amos names *the palaces of Ben Hadad* in his oracle against Damascus
-(Amos 1:4, WEB checked), without saying which.
+[[Ahab's Wars with Ben Hadad]], not harmonized. The verdict follows at once: Ahab let go *the man whom I had devoted to
+destruction* (20:42), *ʾîš-ḥermî*, *the man of my ḥērem*. Ben Hadad is not named in that scene and is not present;
+Yahweh claims him as his own ban, and the sentence falls on the king who released him (see [[A Prophet Condemns Ahab]]
+and [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]). Amos names
+*the palaces of Ben Hadad* in his oracle against Damascus (Amos 1:4, WEB checked), without saying which.
 
 Source: stored WEB 1 Kings 15:18–20; 16:9; 19:2; 20:1–43. WEB 2 Kings 6:24; 8:7; Amos 1:3–5 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
@@ -61,6 +63,8 @@ Source: stored WEB 1 Kings 15:18–20; 16:9; 19:2; 20:1–43. WEB 2 Kings 6:24; 
 - Takes his servants' counsel of the plain; musters at Aphek *at the return of the year*; defeated; hides in an inner
   room — 1 Kings 20:23–30
 - Comes to Ahab as *your servant*; called *my brother*; restores cities and makes a covenant — 1 Kings 20:31–34
+- Named by Yahweh, unnamed in the text, as *the man whom I had devoted to destruction* — 1 Kings 20:42,
+  [[A Prophet Condemns Ahab]]
 
 ## Appears in
 
@@ -71,6 +75,8 @@ Source: stored WEB 1 Kings 15:18–20; 16:9; 19:2; 20:1–43. WEB 2 Kings 6:24; 
 - [[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]]
 - [[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]]
 - [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:42; *the man whom I had devoted to destruction*.
+- [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
 
 ## Related people
 
@@ -79,6 +85,8 @@ Source: stored WEB 1 Kings 15:18–20; 16:9; 19:2; 20:1–43. WEB 2 Kings 6:24; 
 - [[Jezebel (daughter of Ethbaal)]] — the other speaker of the oath with *the gods* (19:2; 20:10)
 - [[Elah (son of Baasha)]] — the other king *drinking himself drunk* (16:9; 20:16)
 - [[The Prophet (at the siege of Samaria)]] and [[Man of God (at Aphek)]] — who announce his defeats (20:13, 28)
+- [[The Wounded Prophet (at the wayside)]] — who names him Yahweh's *ḥērem* (20:42)
+- [[Agag]] — the other enemy king spared against a ban (1 Samuel 15:9)
 
 ## Themes associated
 

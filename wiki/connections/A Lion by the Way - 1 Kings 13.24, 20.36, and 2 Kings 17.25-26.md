@@ -9,8 +9,8 @@ tags: [connection]
 
 -  [[The Man of God from Judah]] — **1 Kings 13:24–28** — *a lion met him by the way and killed him … The lion had not
   eaten the body, nor mauled the donkey*
--  **1 Kings 20:35–36** *(not yet ingested; stored WEB)* — *Because you have not obeyed Yahweh's voice, behold, as soon
-  as you have departed from me, a lion will kill you*
+- [[A Prophet Condemns Ahab]] — **1 Kings 20:35–36** — *Because you have not obeyed Yahweh's voice, behold, as soon as
+  you have departed from me, a lion will kill you*
 - **2 Kings 17:25–26** *(not yet ingested; WEB checked)* — *Yahweh sent lions among them, which killed some of them*
 
 ## Analysis
@@ -35,6 +35,18 @@ region whose cities the old prophet of Bethel had named (1 Kings 13:32).
 
 In the WLC *ʾaryēh*, *lion*, and the hiphil of *mûṯ*, *kill*, share a verse only at 1 Kings 13:24, 26; 2 Kings 17:26;
 and Ecclesiastes 9:4 (a proverb); 1 Kings 20:36 uses *nāḵâ*, *strike*.
+
+### 1 Kings 20 now ingested
+
+The sentence on the fellow is in Saul's words. *Because you have not obeyed Yahweh's voice*, *lōʾ šāmaʿtā bəqôl YHWH*,
+is in the WLC in six verses, two of them Samuel's verdicts on Saul over Amalek (1 Samuel 15:19; 28:18). The pericope
+ends with Ahab condemned for sparing the man Yahweh had devoted (20:42), as Saul was for Agag. The two prophet stories
+in Kings that end with a lion are mirror images. In 1 Kings 13 the prophet who carries the word disobeys it, because
+another prophet lies to him. In 1 Kings 20 the prophet carries the word faithfully, and the man who hears it refuses.
+Neither text explains why the hearer should have known the word was Yahweh's. In both the lion comes on the road, as
+soon as the man has gone (*wayyēleḵ … wayyimṣāʾēhû*, 13:24 and 20:36, WLC). See [[A Prophet Condemns Ahab]] and
+[[The Wounded Prophet (at the wayside)]]. Source: stored WEB 1 Samuel 15:19; 28:18; 1 Kings 13:24; 20:35–42. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-12.
 
 ## Significance
 

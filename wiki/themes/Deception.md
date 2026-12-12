@@ -700,6 +700,15 @@ the scene inverts Isaac's, where a disguise before an old man who could not see 
 [[Ahijah's Word Against Jeroboam]] and [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]. Source:
 stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Disguised himself with his headband over his eyes* — 1 Kings 20:38–41
+
+A prophet disguises himself (*wayyiṯḥappēś*) and tells the king of Israel an invented case as if it were his own. The
+deception serves Yahweh's word and is meant to be undone: once the verdict is given, *he hurried, and took the headband
+away from his eyes*, and the king recognizes him (20:41). Jeroboam's wife was seen through before she reached the door
+(14:6). This disguise works, and two chapters later Ahab's own disguise fails (22:30, 34, stored WEB). See
+[[A Prophet Condemns Ahab]] and [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1
+Kings 14:2–6; 20:38–41; 22:30–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -970,6 +979,7 @@ stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:20–26; the children exchanged at midnight; *neither mine nor yours*.
 - [[The Man of God from Judah]] — 1 Kings 13:18; *an angel spoke to me by Yahweh's word … He lied to him*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *disguise yourself*; *Why do you pretend to be another?*
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:38–41; the headband; an invented case told as the teller's own.
 
 ## Related themes
 

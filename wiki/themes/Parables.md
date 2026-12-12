@@ -58,7 +58,20 @@ a *māšāl*. It is built on Cain and Abel and alters the facts of Absalom's cri
 [[You Are the Man - Parables That Make the Hearer Judge]], and
 [[Two Brothers in the Field - Genesis 4.8 and 2 Samuel 14.6]]. Source: stored WEB 2 Samuel 12:1–7; 14:1–20.
 
+### The lost prisoner — 1 Kings 20:39–40
+
+A prophet, wounded and disguised, tells the king of Israel a soldier's case: a prisoner given into his keeping on pain
+of *your life … for his life, or else … a talent of silver*, and lost while *your servant was busy here and there*. The
+king gives judgment on the soldier's own terms, *So shall your judgment be. You yourself have decided it* (20:40), and
+the prophet turns it on him: *your life will take the place of his life* (20:42). Like Tekoa's case, this one is
+presented as real and not called a *māšāl*. Unlike either case in 2 Samuel, the teller's body is part of the story:
+the wound is real, and the disguise hides the teller, not the facts. See [[A Prophet Condemns Ahab]],
+[[You Are the Man - Parables That Make the Hearer Judge]], and
+[[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]. Source: stored WEB 1
+Kings 20:35–43.
+
 ## Key passages
+- [[A Prophet Condemns Ahab]] — 1 Kings 20:39–42; the lost prisoner; *You yourself have decided it*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:4–13; the widow's two sons; the oath; *his banished one*.
 - [[Nathan's Parable]] — 2 Samuel 12:1–7; the rich man, the poor man's lamb, and *You are the man*.
 - [[Jotham's Fable]] — Judges 9:7–21; the trees, the bramble, and the fire.
@@ -72,3 +85,4 @@ a *māšāl*. It is built on Cain and Abel and alters the facts of Absalom's cri
 ## Related people
 - [[Jotham (son of Gideon)]] — the teller of the first fable.
 - [[Nathan (prophet)]] — the teller of the poor man's lamb (2 Samuel 12:1–7).
+- [[The Wounded Prophet (at the wayside)]] — the teller of the lost prisoner (1 Kings 20:39–40).
