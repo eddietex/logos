@@ -20,8 +20,9 @@ tags: [connection]
 - [[Ahab King over Israel]] — **1 Kings 16:31** — *went and served Baal, and worshiped him* (stored WEB)
 - [[Elijah Fed by Ravens]] — **1 Kings 17:1, 7** — *there shall not be dew nor rain these years*; *the brook dried up,
   because there was no rain in the land* (stored WEB)
-- **1 Kings 18:1, 41–45** — *in the third year … I will send rain on the earth*; *there was a great rain* (stored WEB;
-  not yet ingested)
+- [[Elijah and Obadiah]] — **1 Kings 18:1–2, 18** — *in the third year … I will send rain on the earth*; *The famine
+  was severe in Samaria*; *you have forsaken Yahweh's commandments, and you have followed the Baals* (stored WEB)
+- **1 Kings 18:41–45** — *there was a great rain* (stored WEB; not yet ingested)
 - **2 Chronicles 7:13** — *If I shut up the sky so that there is no rain* (WEB checked)
 - **Amos 4:7** — *I also have withheld the rain from you* (WEB checked)
 - **Luke 4:25–26** — *there were many widows in Israel in the days of Elijah, when the sky was shut up three years and
@@ -77,3 +78,14 @@ that Yahweh *commanded a widow there to sustain you* (17:9); that Israel's own w
 reading. The drought touches her too — she is preparing her last meal (17:12) — and Elijah's word to her sets its
 term: *until the day that Yahweh sends rain on the earth* (17:14). See [[Zarephath]]. Source: stored WEB 1 Kings
 17:9–14. WEB Luke 4:25–26 checked, 2026-12-11.
+
+### 1 Kings 18:1–18 — the reason given
+
+*After many days, Yahweh's word came to Elijah, in the third year, saying, "Go, show yourself to Ahab; and I will send
+rain on the earth"* (18:1). The rain is promised in Yahweh's own voice before anything is done on Carmel, and with
+*māṭār*, the word of Elijah's oath (17:1) and of Deuteronomy 11:17. Seventeen verses later Elijah gives Ahab the
+reason the law had attached to the shut sky and the narrator had withheld: *you have forsaken Yahweh's commandments,
+and you have followed the Baals* (18:18) — Deuteronomy's *turn aside, and serve other gods* (11:16) in the plural
+Judges used for Israel's apostasy. Kings now says outright what 17:1 left to the reader. *In the third year* is the
+only date Kings gives; Luke and James's *three years and six months* is recorded on [[Elijah Fed by Ravens]] and
+[[Elijah and Obadiah]]. Source: stored WEB Deuteronomy 11:16–17; Judges 2:11; 1 Kings 17:1; 18:1–18.

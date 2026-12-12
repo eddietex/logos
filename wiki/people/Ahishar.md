@@ -31,6 +31,7 @@ cited from the WLC search, English not checked.
 ## Related people
 - [[Solomon]] — whose household he is over
 - [[Joseph]] — over Potiphar's house and Pharaoh's (Genesis 39:4; 41:40)
+- [[Obadiah (steward of Ahab)]] — *over the household* under Ahab (1 Kings 18:3)
 
 ## Themes associated
 - [[Kingship and Empire]]

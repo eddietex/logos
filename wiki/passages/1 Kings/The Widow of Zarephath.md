@@ -338,7 +338,8 @@ Yahweh or God listening to a voice. Recorded as a verbal tension, not a contradi
 - [[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]]
 - [[The Hope of Resurrection in the Old Testament]]
 - [[Within Your Gates - The Levite, the Foreigner, the Fatherless, and the Widow]]
-- 1 Kings 18:1, 10, 34, 42; 19:6 *(not yet ingested; stored WEB)*
+- [[Elijah and Obadiah]] (1 Kings 18:1, 10) — *I will send rain on the earth*; Obadiah's *As Yahweh your God lives*
+- 1 Kings 18:34, 42; 19:6 *(not yet ingested; stored WEB)*
 - 2 Kings 3:13; 4:1–37; 5:15; Obadiah 20; Psalm 20:6; Ezekiel 21:23–24; 29:16; Luke 4:25–27; 7:11–17; Hebrews 11:35
   *(not yet ingested; WEB checked at bible-api.com)*
 

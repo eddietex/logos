@@ -36190,3 +36190,72 @@ and *ʿuggâ* within four verses only Genesis 18:4–6 and 1 Kings 17:10–13; *
 from the stored books; 2 Kings 3:13; 4:1–37; 5:15; Obadiah 20; Psalm 20:6; Ezekiel 21:23–24; 29:16; Matthew 10:41;
 Mark 5:7; Luke 4:25–27; 7:11–17; Hebrews 11:35 checked at bible-api.com (`translation=web`), 2026-12-11.
 `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 18.1-19 — Elijah and Obadiah
+
+Unattended run (`/ingest auto`). Created [[Elijah and Obadiah]]: Yahweh's word *in the third year*, *Go, show yourself
+to Ahab; and I will send rain on the earth* (18:1) — *hērāʾēh*, the niphal of *rāʾâ* that Kings otherwise uses of a
+person only for Yahweh appearing to Solomon (3:5; 9:2; 11:9) — against *hide yourself* (17:3); *the famine was severe
+in Samaria*; Obadiah *over the household*, the office of Ahishar and Arza, *feared Yahweh greatly* (adjective with
+*greatly* only here) and hid a hundred prophets *by fifty in a cave*, fed with *kilkēl*, the ravens' and the widow's
+verb, for the third pericope running; Rahab's *hid*; Ahab's first words in Kings about grass for his horses, *nakrîṯ*
+beside Jezebel's *hiḵrîṯ*; springs, brooks, and grass with the animals together only in Psalm 104; *ḥālaq* with the
+land, the inheritance verb; *haʾattâ zeh* framing the pericope (18:7, 17); *meh ḥāṭāʾṯî* in five verses; *As Yahweh
+your God lives*, only the widow's and Obadiah's; Ahab's oath laid on kingdoms; *send*, *seek*, and *find* together only
+here, 2 Kings 2:17, and Esther 6:2; *rûaḥ yhwh* carrying a prophet only here and 2 Kings 2:16; *feared Yahweh from my
+youth*; *As Yahweh of Armies lives, before whom I stand*, only Elijah's and Elisha's; *ʿōḵēr yiśrāʾēl*, only Ahab's
+word and the Chronicler's title for Achan (1 Chronicles 2:7), and Elijah's *I have not troubled Israel; but you*;
+*habbəʿālîm*, in Kings only 18:18; the summons to Carmel and the prophets *who eat at Jezebel's table*. New people:
+[[Obadiah (steward of Ahab)]], [[Prophets of Baal (of Elijah's time)]]. New connections:
+[[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]],
+[[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]], and
+[[What Is My Sin - Genesis 20.9, 31.36, 1 Samuel 20.1, 1 Kings 18.9, and Jeremiah 37.18]].
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Elijah the Tishbite]] (new section; Obadiah removed from the *ahead* sentence; appears in, related people, themes),
+[[Ahab (son of Omri)]], [[Jezebel (daughter of Ethbaal)]] (the purge and the table moved out of *ahead*), [[God]],
+[[Baal (deity)]], [[Asherah]] (a section each), [[Arza]], [[Ahishar]], [[Widow of Zarephath (of Elijah's time)]]
+(related people); places [[Samaria]] and [[Carmel (mountain)]] (a section each); themes [[Famine and Plenty]],
+[[The Fear of God]], [[Prophecy and Vision]], [[Idolatry]], [[Oaths and Vows]], [[The Spirit of God]],
+[[Hospitality]], [[Law and Obedience]], [[Seeing and Being Seen]] (new section and key passage each); connections
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]] (18:15 linked; *of Armies* only Elijah's and
+Elisha's), [[The Valley of Achor - Trouble Turned to a Door of Hope]] (the troubler of Israel),
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]] (Jezebel's table),
+[[The Midwives and Rahab - Deceiving the King to Save Life]] (Obadiah's hidden prophets), and
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]] (the rain promised and the reason given);
+passages [[The Widow of Zarephath]], [[Elijah Fed by Ravens]], [[Ahab King over Israel]], and
+[[Elah, Zimri, and Omri]] (forward references to 18:1–19 replaced with links; on the last, the stale *not yet
+ingested* 16:29–33 also replaced by a link to [[Ahab King over Israel]]). Indexes: [[books/index|Books]] (1 Kings 39 /
+50); people (Obadiah and Prophets of Baal new in N–Z; Ahab, Elijah, Asherah, Baal, Arza, Ahishar revised in A–E; God
+and Jezebel in F–M; the widow in N–Z); places (Samaria, Carmel revised); nine theme rows; connections (The Spirit of
+Yahweh Will Carry You new in O–S, They Killed Your Prophets and What Is My Sin new in T–Z; Before Whom I Stand and At
+the King's Table revised in A–C, The Midwives and Rahab in I–N, The Sky Shut Up in O–S, The Valley of Achor in T–Z);
+and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 615 passages, 570 people, 686 places, 88 themes, 1285
+connections).
+
+Judgment calls: boundary 18:1–19 as planned; 18:19's summons kept here as the close of the exchange that 18:17 opens,
+with 18:20 narrating its carrying out. Title as planned; no other book has it. Obadiah's page is
+`Obadiah (steward of Ahab)` rather than `Obadiah (person)`, since a bare `Obadiah` collides with the book page and the
+name also belongs to the prophet of the book and about a dozen men in Chronicles, Ezra, and Nehemiah; the traditional
+identification with the prophet is reported and not adopted. The prophets of Baal get a collective page, named by the
+unnamed-figure convention, `Prophets of Baal (of Elijah's time)`; the four hundred prophets of the Asherah are recorded
+on [[Asherah]] and on that page, with no page of their own. Connection subtypes: `thread` for The Spirit of Yahweh Will
+Carry You and They Killed Your Prophets, `verbal-parallel` for What Is My Sin. Rahab's *hid*, the midwives' *saved
+alive*, Psalm 104's springs and grass, and *ḥālaq* with the land are recorded on the passage page only, with no
+allusion claimed. A draft claim that springs, brooks, grass, and animals stand together *in one place* outside 18:5 was
+narrowed before commit: springs and brooks share a verse four other times, and only Psalm 104 has both pairs.
+
+Flagged, recorded, and left open: Obadiah's hundred hidden prophets (18:13) beside Elijah's *I, even I only, am left*
+(18:22; 19:10, 14); whether the four hundred prophets of the Asherah came to Carmel, since 18:20–40 names only Baal's;
+*the third year* (18:1) beside the *three years and six months* of Luke 4:25 and James 5:17. No contradiction between
+pages found. Reported, not adopted: Obadiah identified with the prophet of the book of Obadiah (recalled, not checked).
+
+Lexical claims checked in the WLC (all 39 morphhb files): *šālaḥ* + *bāqaš* + *māṣāʾ* only 1 Kings 18:10; 2 Kings
+2:17; Esther 6:2; *yārēʾ* (verb) + *nəʿurîm* only 18:12; *yārēʾ* (adjective) + Yahweh + *məʾōḏ* only 18:3;
+*maʿyān* + *naḥal* at 1 Kings 18:5; 2 Chronicles 32:4; Joel 4:18; Psalm 74:15; 104:10; *ḥāṣîr* + *bəhēmâ* only 1 Kings
+18:5; Psalm 104:14; *ʿāḵar* + *Israel* at Joshua 6:18; 7:25; 1 Kings 18:17, 18; 1 Chronicles 2:7, the participle only
+18:17 and 1 Chronicles 2:7; *ḥay* + Yahweh + *ṣəḇāʾôṯ* + *ʿāmaḏ* only 1 Kings 18:15; 2 Kings 3:14; *rûaḥ yhwh* (adjacent)
++ *nāśāʾ* only 1 Kings 18:12; 2 Kings 2:16; *šāḇaʿ* + *mamlāḵâ* only 18:10. WEB from the stored books; 1 Chronicles
+2:7; 2 Kings 2:16–17; 3:14; 17:16; 25:3; 2 Chronicles 24:20–21; Nehemiah 9:26; Esther 6:2; Psalm 104:10, 14; Jeremiah
+37:18; 52:6; Ezekiel 3:12–14; 8:3; Amos 1:2; Acts 8:39–40; Romans 11:2–4 checked at bible-api.com
+(`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

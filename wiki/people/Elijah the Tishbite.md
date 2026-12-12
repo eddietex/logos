@@ -66,16 +66,39 @@ foreigner. See [[The Widow of Zarephath]], [[Widow of Zarephath (of Elijah's tim
 [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB Genesis 18:4–5;
 Exodus 5:22; Numbers 11:11; 1 Kings 16:31; 17:4, 8–24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Go, show yourself to Ahab* — 1 Kings 18:1–19
+
+*After many days, Yahweh's word came to Elijah, in the third year, saying, "Go, show yourself to Ahab; and I will send
+rain on the earth"* (18:1). The man told to *hide yourself* (17:3) is told to be seen: *hērāʾēh*, the niphal of
+*rāʾâ*, which in Kings is otherwise said of a person only when Yahweh appears to Solomon (3:5; 9:2; 11:9). Ahab has
+meanwhile hunted him in *every nation or kingdom* and made them swear *that they didn't find you* (18:10). He meets
+Ahab's steward [[Obadiah (steward of Ahab)]] on the road; Obadiah falls on his face, *Is it you, my lord Elijah?*, and
+Elijah sends him with *Go, tell your lord, "Behold, Elijah is here!"* (18:7–8). Obadiah fears that *Yahweh's Spirit
+will carry you I don't know where* (18:12) — a reputation for vanishing that the sons of the prophets will repeat
+after the whirlwind (2 Kings 2:16, WEB checked). Elijah's second oath answers him: *As Yahweh of Armies lives, before
+whom I stand, I will surely show myself to him today* (18:15), *of Armies* in that oath only his and Elisha's (2 Kings
+3:14). Ahab greets him, *Is that you, you troubler of Israel?* — *ʿōḵēr yiśrāʾēl*, the Chronicler's title for Achan (1
+Chronicles 2:7, WEB checked) — and Elijah gives the drought its reason for the first time: *I have not troubled
+Israel; but you, and your father's house, in that you have forsaken Yahweh's commandments, and you have followed the
+Baals* (18:17–18). Then he gives the king an order: gather *all Israel to Mount Carmel*, and the *four hundred fifty
+of the prophets of Baal, and four hundred of the prophets of the Asherah, who eat at Jezebel's table* (18:19).
+Flagged: Obadiah tells him a hundred of Yahweh's prophets are hidden alive (18:13), and he will say *I, even I only,
+am left* (18:22; 19:10, 14); not resolved. See [[Elijah and Obadiah]],
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]],
+[[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]], and
+[[The Valley of Achor - Trouble Turned to a Door of Hope]]. Source: stored WEB 1 Kings 3:5; 9:2; 11:9; 17:3; 18:1–22;
+19:10, 14. WEB 1 Chronicles 2:7; 2 Kings 2:16; 3:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-11.
+
 ### Ahead — not yet ingested
 
-The rest of 1 Kings 17–19 and 21, and 2 Kings 1–2, are his: Obadiah and
-the contest on Carmel (18); the flight to Horeb (19:1–18), where he asks to die (19:4; see
-[[Take My Life - Moses, Elijah, and Jonah]]); the call of Elisha (19:19–21); Naboth's vineyard (21:17–29); Ahaziah's
-messengers (2 Kings 1); and the whirlwind across the Jordan (2 Kings 2:1–14). Malachi closes the prophets with
-*Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes* (Malachi 4:5, WEB
-checked); the Gospels take it up, and he stands with Moses at the Transfiguration (see
-[[Shining on the Mountain - Moses and the Transfiguration]]). Listed here from the stored and checked text; each will
-be written as it is ingested.
+The rest of 1 Kings 18–19 and 21, and 2 Kings 1–2, are his: the contest on Carmel and the rain (18:20–46); the flight
+to Horeb (19:1–18), where he asks to die (19:4; see [[Take My Life - Moses, Elijah, and Jonah]]); the call of Elisha
+(19:19–21); Naboth's vineyard (21:17–29); Ahaziah's messengers (2 Kings 1); and the whirlwind across the Jordan (2
+Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the prophet before the great and
+terrible day of Yahweh comes* (Malachi 4:5, WEB checked); the Gospels take it up, and he stands with Moses at the
+Transfiguration (see [[Shining on the Mountain - Moses and the Transfiguration]]). Listed here from the stored and
+checked text; each will be written as it is ingested.
 
 **Flagged.** Luke 4:25 and James 5:17 give the drought *three years and six months* (WEB checked); 1 Kings 18:1 dates
 Yahweh's word to send rain *in the third year* and gives no total. James 5:17–18 says Elijah *prayed earnestly that it
@@ -90,6 +113,9 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - Sent to Zarephath; fed by a widow from a jar of meal and a jar of oil that do not fail — 1 Kings 17:8–16,
   [[The Widow of Zarephath]]
 - Cries to Yahweh over the widow's son, who revives; *Now I know that you are a man of God* — 1 Kings 17:17–24
+- Meets Obadiah on the road; swears *As Yahweh of Armies lives, before whom I stand*; called *troubler of Israel* by
+  Ahab, and answers that Ahab has troubled it; summons Israel and the prophets of Baal and the Asherah to Carmel — 1
+  Kings 18:1–19, [[Elijah and Obadiah]]
 
 ## Appears in
 
@@ -108,6 +134,11 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]]
 - [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]
 - [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]]
+- [[Elijah and Obadiah]] — 1 Kings 18:1–19; *Go, show yourself to Ahab*; Obadiah on the road; *you troubler of
+  Israel*; the summons to Carmel.
+- [[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]]
+- [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]
+- [[The Valley of Achor - Trouble Turned to a Door of Hope]]
 - [[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]]
 - [[Take My Life - Moses, Elijah, and Jonah]] — 1 Kings 19:4, ahead
 - [[Shining on the Mountain - Moses and the Transfiguration]] — the Transfiguration, ahead
@@ -122,6 +153,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Ahijah the Shilonite]] — the prophet before him whose word Kings fulfils by its formula (14:18; 15:29)
 - [[Widow of Zarephath (of Elijah's time)]] — who sustains him at Zarephath and confesses his word (17:9–24)
 - [[Widow of Zarephath's Son]] — revived at his prayer (17:17–23)
+- [[Obadiah (steward of Ahab)]] — Ahab's steward, who meets him on the road and fears to carry his message (18:7–16)
+- [[Prophets of Baal (of Elijah's time)]] — whom he summons to Carmel (18:19)
 
 ## Themes associated
 
@@ -133,3 +166,5 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Hospitality]]
 - [[Prayer]]
 - [[Life and Death]]
+- [[The Spirit of God]]
+- [[Seeing and Being Seen]]

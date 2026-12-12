@@ -4444,6 +4444,16 @@ soul; *Yahweh listened to the voice of Elijah; and the soul of the child came in
 raising of the dead in Scripture is his answer to a prophet's prayer, and the one who confesses *Yahweh's word in your
 mouth is truth* is a foreign widow (17:24). See [[The Widow of Zarephath]]. Source: stored WEB 1 Kings 17:8–24.
 
+### *Go, show yourself to Ahab; and I will send rain* — 1 Kings 18:1–19
+
+His word ends the hiding: *Go, show yourself to Ahab; and I will send rain on the earth* (18:1), the term set at
+Zarephath now in his first person, and given before anything is done on Carmel. His prophets have been *cut off* by
+the queen and a hundred are hidden by a steward who *feared Yahweh greatly* (18:3–4). He is sworn by twice: as *Yahweh
+your God* by Obadiah (18:10), as *Yahweh of Armies … before whom I stand* by Elijah (18:15). *Yahweh's Spirit* is
+named as something that might carry the prophet off (18:12). And his *commandments* are what Elijah says Ahab's house
+has forsaken for *the Baals* (18:18). Ahab does not name him. See [[Elijah and Obadiah]]. Source: stored WEB 1 Kings
+18:1–19.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5350,6 +5360,8 @@ mouth is truth* is a foreign widow (17:24). See [[The Widow of Zarephath]]. Sour
   ravens to feed you there*.
 - [[The Widow of Zarephath]] — 1 Kings 17:8–24; *I have commanded a widow there to sustain you*; the jars kept
   *according to Yahweh's word*; *Yahweh listened to the voice of Elijah*.
+- [[Elijah and Obadiah]] — 1 Kings 18:1–19; *I will send rain on the earth*; *As Yahweh of Armies lives, before whom I
+  stand*; *Yahweh's Spirit*; *Yahweh's commandments* forsaken.
 
 ## Related people
 

@@ -18,6 +18,8 @@ tags: [connection]
 - [[David's Charge to Solomon]] — **1 Kings 2:7** — David to Solomon: *show kindness to the sons of Barzillai the Gileadite, and let
   them be among those who eat at your table; for so they came to me when I fled from Absalom your brother.* Stored WEB.
 - [[Solomon's Officials and Provisions]] — **1 Kings 4:27** — *all who came to king Solomon's table*.
+- [[Elijah and Obadiah]] — **1 Kings 18:19** — *four hundred fifty of the prophets of Baal, and four hundred of the
+  prophets of the Asherah, who eat at Jezebel's table* (stored WEB).
 - **2 Kings 25:27–30** *(not yet ingested)* — Evil-merodach *lifted up the head of Jehoiachin king of Judah out of
   prison … Jehoiachin ate bread before him continually all the days of his life; and for his allowance, there was a
   continual allowance given him from the king*. WEB checked.
@@ -111,3 +113,14 @@ Solomon, and for all who came to king Solomon's table* (*kol-haqqārēḇ ʾel-�
 They let nothing be lacking* (4:27; WLC 5:7). The table that had places for Mephibosheth (2 Samuel 9:11) and the sons of
 Barzillai (1 Kings 2:7) is now an institution with a supply roster of twelve districts, and the text does not count who
 sits at it. Source: stored WEB 2 Samuel 9:11; 1 Kings 2:7; 4:27. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 18:19 now ingested
+
+The table changes hands. *ʾŌḵəlê šulḥan ʾîzāḇel*, *who eat at Jezebel's table* (18:19): the phrase that made
+Mephibosheth and Barzillai's sons the king's dependants (2 Samuel 9:7–13; 1 Kings 2:7) is used of eight hundred and
+fifty prophets, and the table is the queen's. In the same pericope the prophets of Yahweh eat *bread and water* in two
+caves, fed by the king's own steward in secret (18:4, 13). In the WLC *ʾāḵal* with *šulḥān* is in 1 Samuel 20:34; 2
+Samuel 9:7, 10, 11, 13; 19:28 (WLC 19:29); 1 Kings 2:7; 18:19; and Isaiah 21:5. Who eats at a ruler's table says whom
+the ruler keeps; Jezebel keeps prophets. See [[Elijah and Obadiah]] and [[Prophets of Baal (of Elijah's time)]].
+Source: stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 18:4, 13, 19. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-11.

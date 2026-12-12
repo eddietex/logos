@@ -671,6 +671,17 @@ peoples of the earth may know your name, to fear you, as do your people Israel* 
 being heard and forgiven, not of judgment. See [[Solomon's Prayer of Dedication]]. Source: stored WEB Deuteronomy
 4:10; 1 Kings 8:40, 43.
 
+### *Obadiah feared Yahweh greatly* — 1 Kings 18:3, 12
+
+Kings gives the fear of Yahweh to a man inside Ahab's house. *Now Obadiah feared Yahweh greatly* (18:3), *yārēʾ
+ʾeṯ-yhwh məʾōḏ* — the adjective with *greatly* is in the WLC only here — and the proof follows at once: when Jezebel
+cut off Yahweh's prophets he hid a hundred of them and fed them (18:4). He says it of himself, *I, your servant, have
+feared Yahweh from my youth* (18:12), the only verse in the WLC with that fear and *youth*. The same man is afraid of
+Ahab three times, *to kill me … he will kill me … he will kill me* (18:9, 12, 14). As with the midwives who *feared
+God* and *saved the baby boys alive* (Exodus 1:17), the fear of God is shown as keeping the threatened alive under a
+hostile king. See [[Elijah and Obadiah]] and [[Obadiah (steward of Ahab)]]. Source: stored WEB Exodus 1:17; 1 Kings
+18:3–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -973,6 +984,8 @@ being heard and forgiven, not of judgment. See [[Solomon's Prayer of Dedication]
 - [[Samuel's Farewell Address]] — 1 Samuel 12:14, 18, 20, 24; *Don't be afraid* and *Only fear Yahweh*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:40, 43; *that they may fear you all the days*; *to fear you, as do
   your people Israel*.
+- [[Elijah and Obadiah]] — 1 Kings 18:3, 12; *Obadiah feared Yahweh greatly*; *I, your servant, have feared Yahweh
+  from my youth*.
 
 ## Related themes
 

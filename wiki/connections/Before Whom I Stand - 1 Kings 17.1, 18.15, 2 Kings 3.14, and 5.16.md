@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Elijah Fed by Ravens]] — **1 Kings 17:1** — Elijah to Ahab: *As Yahweh, the God of Israel, lives, before whom I
   stand, there shall not be dew nor rain these years, but according to my word* (stored WEB)
-- **1 Kings 18:15** — Elijah to Obadiah: *As Yahweh of Armies lives, before whom I stand, I will surely show myself to
-  him today* (stored WEB; not yet ingested)
+- [[Elijah and Obadiah]] — **1 Kings 18:15** — Elijah to Obadiah: *As Yahweh of Armies lives, before whom I stand, I
+  will surely show myself to him today* (stored WEB)
 - **2 Kings 3:14** — Elisha to Jehoram king of Israel: *As Yahweh of Armies lives, before whom I stand, surely, were
   it not that I respect the presence of Jehoshaphat the king of Judah, I would not look toward you, nor see you* (WEB
   checked; not yet ingested)
@@ -51,3 +51,15 @@ spirit (*Please let a double portion of your spirit be on me*, 2:9, WEB checked;
   Samuel 14:39; 19:6; 1 Kings 1:2; 2:24; 10:8; 12:8; 17:1; 18:15. WEB 2 Kings 2:9; 3:14; 5:16 checked at bible-api.com
   (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *ʾăšer ʿāmaḏtî
   ləp̄ānāyw* only 1 Kings 17:1; 18:15; 2 Kings 3:14; 5:16.
+
+### 1 Kings 18:15 now ingested
+
+The second oath is said to the king's steward, not to the king, and it answers a fear. Obadiah has called Elijah *my
+lord* and Ahab *my lord* (18:7, 10, 13), has sworn *As Yahweh your God lives* (18:10), and expects that *Yahweh's
+Spirit will carry you I don't know where* and Ahab will kill him (18:12). Elijah swears *As Yahweh of Armies lives,
+before whom I stand, I will surely show myself to him today* (18:15). *Ḥay yhwh ṣəḇāʾôṯ* — the oath with *of Armies* —
+is in the WLC only here and at 2 Kings 3:14, both times with *before whom I stand*: the fuller form belongs to the
+same two prophets. The clause that told Ahab whom Elijah serves tells Obadiah that the prophet is not his own master
+and will not vanish; *I will surely show myself*, *ʾērāʾeh*, takes up Yahweh's command, *Go, show yourself to Ahab*
+(18:1). See [[Elijah and Obadiah]] and [[Obadiah (steward of Ahab)]]. Source: stored WEB 1 Kings 18:1–15. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.

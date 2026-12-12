@@ -919,6 +919,17 @@ I don't have a cake* (17:12). In the WLC the oath in that form is spoken only by
 She swears by a God she calls his, to say she has nothing. See [[The Widow of Zarephath]]. Source: stored WEB 1 Kings
 17:8–24. 1 Kings 18:10.
 
+### *As Yahweh of Armies lives* — 1 Kings 18:10, 15
+
+Three oaths in one conversation. Obadiah swears to Elijah *As Yahweh your God lives* (18:10), the widow's form
+(17:12), and in the WLC only theirs. He reports that Ahab *took an oath of the kingdom and nation, that they didn't
+find you* (18:10) — a king making foreign kingdoms swear, the causative of *šāḇaʿ* with *kingdom* only here. And
+Elijah answers with his second oath, *As Yahweh of Armies lives, before whom I stand, I will surely show myself to him
+today* (18:15); the oath with *of Armies* is in the WLC only his and Elisha's (2 Kings 3:14). The first oath shut the
+sky (17:1); this one binds the prophet to be seen. See [[Elijah and Obadiah]] and
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]. Source: stored WEB 1 Kings 17:1, 12; 18:10, 15.
+WEB 2 Kings 3:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1199,6 +1210,8 @@ She swears by a God she calls his, to say she has nothing. See [[The Widow of Za
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:31–32; an oath sworn before the altar, and Yahweh asked to judge.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; *As Yahweh, the God of Israel, lives, before whom I stand*.
 - [[The Widow of Zarephath]] — 1 Kings 17:12; *As Yahweh your God lives*, a foreigner's oath.
+- [[Elijah and Obadiah]] — 1 Kings 18:10, 15; *As Yahweh your God lives*; the oath Ahab put on kingdoms; *As Yahweh of
+  Armies lives, before whom I stand*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

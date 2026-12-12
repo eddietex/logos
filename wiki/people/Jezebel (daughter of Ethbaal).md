@@ -22,26 +22,42 @@ such marriages *for he will turn away your son from following me, that they may 
 and Solomon's Sidonian wives had already turned his heart (11:1–5).
 
 Kings gives its own account of her part later, in the retrospect on Ahab's reign: *there was no one like Ahab, who
-sold himself to do that which was evil in Yahweh's sight, whom Jezebel his wife stirred up* (21:25, stored WEB). Ahead,
-not yet ingested: she cuts off Yahweh's prophets (18:4, 13), feeds the prophets of Baal and of the Asherah at her
-table (18:19), threatens Elijah (19:1–2), and contrives Naboth's death (21:5–15); Yahweh's word that *the dogs will eat
-Jezebel by the rampart of Jezreel* (21:23) is fulfilled in 2 Kings 9:30–37. Her name stands in the WLC twenty-two
-times, in nineteen verses, all in 1 and 2 Kings.
+sold himself to do that which was evil in Yahweh's sight, whom Jezebel his wife stirred up* (21:25, stored WEB).
+Ahead, not yet ingested: she threatens Elijah (19:1–2), and contrives Naboth's death (21:5–15); Yahweh's word that
+*the dogs will eat Jezebel by the rampart of Jezreel* (21:23) is fulfilled in 2 Kings 9:30–37. Her name stands in the
+WLC twenty-two times, in nineteen verses, all in 1 and 2 Kings.
 
 See [[Ahab King over Israel]], [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], and
 [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source: stored WEB Deuteronomy 7:3–4;
 1 Kings 11:1–5; 14:1–17; 16:31; 18:4, 13, 19; 21:25. WEB Revelation 2:20 checked at bible-api.com, 2026-12-11. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, lemma 348, 2026-12-11.
 
+### *When Jezebel cut off Yahweh's prophets* — 1 Kings 18:4, 13, 19
+
+She is not on stage in 1 Kings 18:1–19, but two things are said of her. The narrator: *when Jezebel cut off Yahweh's
+prophets, Obadiah took one hundred prophets, and hid them* (18:4); Obadiah: *when Jezebel killed Yahweh's prophets*
+(18:13). Kings has not narrated the purge and does not date it; *hiḵrîṯ*, *cut off*, is the verb of destruction by
+decree. And Elijah: *four hundred fifty of the prophets of Baal, and four hundred of the prophets of the Asherah, who
+eat at Jezebel's table* (18:19) — the phrase of the royal pensioners, Mephibosheth and Barzillai's sons (2 Samuel
+9:7–13; 1 Kings 2:7). Yahweh's prophets eat bread and water in caves; Baal's and the Asherah's eat at her table. Her
+own king's steward is the man who hid the hundred. See [[Elijah and Obadiah]],
+[[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]], and
+[[Prophets of Baal (of Elijah's time)]]. Source: stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 18:3–19.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
+- Cuts off Yahweh's prophets; feeds the prophets of Baal and of the Asherah at her table — 1 Kings 18:4, 13, 19, [[Elijah and Obadiah]]
 
 ## Appears in
 
 - [[Ahab King over Israel]] — 1 Kings 16:31; *he took as wife Jezebel the daughter of Ethbaal king of the Sidonians*.
 - [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]
 - [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]
+- [[Elijah and Obadiah]] — 1 Kings 18:4, 13, 19; *when Jezebel cut off Yahweh's prophets*; *who eat at Jezebel's
+  table*.
+- [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]
+- [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]
 
 ## Related people
 
@@ -49,8 +65,12 @@ WLC (OpenScriptures morphhb), all 39 files, lemma 348, 2026-12-11.
 - [[Ethbaal]] — her father, *king of the Sidonians* (16:31)
 - [[The Sidonians]] — her father's people (16:31)
 - [[Baal (deity)]] — whom Ahab served after the marriage (16:31)
+- [[Obadiah (steward of Ahab)]] — her husband's steward, who hid a hundred prophets from her (18:4, 13)
+- [[Prophets of Baal (of Elijah's time)]] — who eat at her table (18:19)
+- [[Asherah]] — whose four hundred prophets eat at her table (18:19)
 
 ## Themes associated
 
 - [[Marriage]]
 - [[Idolatry]]
+- [[Prophecy and Vision]]

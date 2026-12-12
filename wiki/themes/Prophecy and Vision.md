@@ -515,6 +515,17 @@ Elijah* (17:15). The question 17:1–2 left open — *according to my word*, *Ya
 *follows* (Deuteronomy 18:18, 22); hers is the first verdict on Elijah. See [[The Widow of Zarephath]]. Source: stored
 WEB 1 Kings 17:8–24. Deuteronomy 18:18, 22; 1 Kings 15:29; 16:12, 34.
 
+### *When Jezebel cut off Yahweh's prophets* — 1 Kings 18:1–19
+
+Three sets of prophets in nineteen verses. Yahweh's are *cut off* by the queen, and a hundred survive hidden in caves
+(18:4, 13); Baal's four hundred fifty and the Asherah's four hundred *eat at Jezebel's table* (18:19); and Elijah,
+told by *Yahweh's word* to show himself (18:1), is the one who is seen. Obadiah expects the prophet to be carried off
+by *Yahweh's Spirit* (18:12). Elijah's word to Ahab gives the drought its cause, *you have forsaken Yahweh's
+commandments* (18:18), and summons the rival prophets to Carmel. Flagged on the passage page: the hundred hidden
+prophets beside *I, even I only, am left* (18:22; 19:10). See [[Elijah and Obadiah]] and
+[[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]. Source: stored WEB 1 Kings
+18:1–19.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -797,6 +808,8 @@ WEB 1 Kings 17:8–24. Deuteronomy 18:18, 22; 1 Kings 15:29; 16:12, 34.
   according to Yahweh's word*.
 - [[The Widow of Zarephath]] — 1 Kings 17:14–24; *according to Yahweh's word, which he spoke by Elijah*; *Yahweh's
   word in your mouth is truth*.
+- [[Elijah and Obadiah]] — 1 Kings 18:1–19; Yahweh's prophets cut off and hidden; the prophets of Baal and the Asherah
+  at Jezebel's table.
 
 ## Related themes
 

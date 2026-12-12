@@ -623,6 +623,16 @@ by reason of his age* (14:4). It is the blind man who knows her. He hears *the s
 [[Eyes Set by Age - Genesis 27.1, 1 Samuel 4.15, and 1 Kings 14.4]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *Go, show yourself to Ahab* — 1 Kings 18:1–17
+
+The prophet told to *hide yourself* (17:3) is told to be seen: *Go, show yourself to Ahab* (18:1), *hērāʾēh*, the
+niphal of *rāʾâ* that Kings otherwise uses of a person only for Yahweh appearing to Solomon (3:5; 9:2; 11:9). The
+pericope is a run of sightings: Obadiah *recognized him, and fell on his face* (18:7); Elijah swears *I will surely
+show myself to him today* (18:15); *when Ahab saw Elijah* he names him *troubler of Israel* (18:17). Each viewer sees
+him differently — *my lord Elijah* to the steward, the troubler to the king. See [[Elijah and Obadiah]]. Source:
+stored WEB 1 Kings 3:5; 9:2; 11:9; 17:3; 18:1–17. Hebrew WLC (OpenScriptures morphhb), niphal of *rāʾâ* in Kings
+checked by morphology code, 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
   them*; *Ahithophel saw*.
@@ -998,6 +1008,7 @@ by reason of his age* (14:4). It is the blind man who knows her. He hears *the s
 - [[Samson's Riddle]] — Judges 14:1–3, 7; *saw a woman*; *she is right in my eyes*.
 - [[The Queen of Sheba]] — 1 Kings 10:4–7; *until I came and my eyes had seen it*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *so that you won't be recognized*; *Ahijah could not see*.
+- [[Elijah and Obadiah]] — 1 Kings 18:1–17; *Go, show yourself to Ahab*; *he recognized him*; *when Ahab saw Elijah*.
 
 ## Related themes
 

@@ -67,6 +67,16 @@ Joash's did at Ophrah (Judges 6:25). Ahead, not yet ingested: Jehu destroys the 
 [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB Deuteronomy 17:3; Judges 2:11;
 3:7; 6:25; 1 Kings 16:31–33.
 
+### *You have followed the Baals* — 1 Kings 18:18–19
+
+Elijah's answer to Ahab names the cause of the drought: *you have forsaken Yahweh's commandments, and you have
+followed the Baals* (18:18). *Habbəʿālîm*, the plural of Judges and Samuel (Judges 2:11; 3:7; 1 Samuel 7:4; 12:10), is
+in Kings only here; in 16:31–32 Ahab served *Baal*, singular, and built him a house. The next verse gives Baal a
+staff: *four hundred fifty of the prophets of Baal*, fed with the prophets of the Asherah *at Jezebel's table*
+(18:19), summoned to Carmel. See [[Elijah and Obadiah]] and [[Prophets of Baal (of Elijah's time)]]. Source: stored
+WEB Judges 2:11; 3:7; 1 Samuel 7:4; 12:10; 1 Kings 16:31–32; 18:18–19. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-11.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -76,6 +86,7 @@ Joash's did at Ophrah (Judges 6:25). Ahead, not yet ingested: Jehu destroys the 
   contend for himself*; the name *Jerub-Baal*.
 - **1 Kings 16:31–32** — Ahab serves and worships Baal, raises an altar for him, and builds the house of Baal in
   Samaria.
+- **1 Kings 18:18–19** — Elijah: *you have followed the Baals*; four hundred fifty prophets of Baal summoned to Carmel.
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -89,6 +100,7 @@ Joash's did at Ophrah (Judges 6:25). Ahead, not yet ingested: Jehu destroys the 
 - [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]
 - [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
+- [[Elijah and Obadiah]] — 1 Kings 18:18–19; *you have followed the Baals*; *the prophets of Baal*.
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).
@@ -101,6 +113,7 @@ Joash's did at Ophrah (Judges 6:25). Ahead, not yet ingested: Jehu destroys the 
 - [[Ahab (son of Omri)]] — who served and worshiped him and built him a house in Samaria (1 Kings 16:31–32).
 - [[Jezebel (daughter of Ethbaal)]] — the marriage named in the same sentence (1 Kings 16:31).
 - [[Ethbaal]] — whose name contains his (1 Kings 16:31).
+- [[Prophets of Baal (of Elijah's time)]] — his four hundred fifty prophets, summoned to Carmel (1 Kings 18:19).
 
 ## Themes associated
 - [[Idolatry]]

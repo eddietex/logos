@@ -233,7 +233,8 @@ my word* (17:1, stored WEB).
 - [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
 - [[The Statutes of Omri - 1 Kings 16.25-26 and Micah 6.16]]
-- 1 Kings 17:1, 16; 18:4, 13, 19; 21:25; 22:39–41, 53 *(not yet ingested; stored WEB)*
+- [[Elijah and Obadiah]] (1 Kings 18:4, 13, 19) — Jezebel cuts off Yahweh's prophets; the prophets *who eat at Jezebel's table*
+- 1 Kings 21:25; 22:39–41, 53 *(not yet ingested; stored WEB)*
 - 2 Kings 8:18; 10:18–28; 11:18; 13:6; 17:2, 16; 21:3; Ezekiel 8:17; 1 Chronicles 2:21–22; Revelation 2:20 *(not yet
   ingested; WEB checked at bible-api.com)*
 

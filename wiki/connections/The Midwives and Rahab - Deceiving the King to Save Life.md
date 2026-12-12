@@ -23,6 +23,9 @@ tags: [connection]
   messengers, and sent them out another way?"*
 - **Acts 5:29** — *"We must obey God rather than men"*
 
+- [[Elijah and Obadiah]] — **1 Kings 18:3–4, 13** — *Obadiah feared Yahweh greatly; for when Jezebel cut off Yahweh's
+  prophets, Obadiah took one hundred prophets, and hid them by fifty in a cave, and fed them with bread and water*
+  (stored WEB)
 - [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 17:18–20** — the woman of Bahurim hides Jonathan and Ahimaaz in the well and tells
   Absalom's servants *They have gone over the brook of water*. *(stored WEB)*
 
@@ -100,3 +103,17 @@ king's searchers are sent off with a false direction and *returned to Jerusalem*
 to the fords of the Jordan* (2:7). Like Rahab's and Michal's, her lie is not judged by the narrator. Unlike them she is
 not named, and nothing follows for her. See [[The Woman of Bahurim]]. Source: stored WEB Joshua 2:4–7; 2 Samuel
 17:18–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### Obadiah — 1 Kings 18:3–4, 13
+
+The first man in the thread as it stands, and the first who serves the ruler he defies. The midwives *feared God, and
+didn't do what the king of Egypt commanded them, but saved the baby boys alive* (Exodus 1:17); *Obadiah feared Yahweh
+greatly* and hid a hundred of Yahweh's prophets when Jezebel was cutting them off (18:3–4). Fear of God is the
+narrator's reason both times. *Wayyaḥbîʾēm*, *he hid them*, is the verb of Rahab, *she hid the messengers* (Joshua
+6:17, 25). Unlike the women before him, Obadiah is not shown lying — the text does not say how the prophets were kept
+hidden, only that they were fed *with bread and water* — and he is not caught or questioned. One verse later his
+master sends him to *save … alive*, *ûnəḥayyeh*, the midwives' verb (Exodus 1:17–18), not people but horses and mules
+(18:5). When he is afraid, it is of carrying a prophet's message to his king, and he pleads his record: *Wasn't it
+told my lord what I did when Jezebel killed Yahweh's prophets?* (18:13). See [[Obadiah (steward of Ahab)]] and
+[[Elijah and Obadiah]]. Source: stored WEB Exodus 1:17–18; Joshua 6:17, 25; 1 Kings 18:3–13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.

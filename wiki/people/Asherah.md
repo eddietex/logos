@@ -86,6 +86,15 @@ and after Jehu's purge *the Asherah also remained in Samaria* (2 Kings 13:6). Se
 [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB Judges
 6:25; 1 Kings 16:32–33. WEB 2 Kings 13:6; 21:3 checked at bible-api.com, 2026-12-11.
 
+### *Four hundred of the prophets of the Asherah* — 1 Kings 18:19
+
+The Asherah Ahab made (16:33) now has prophets: *four hundred of the prophets of the Asherah, who eat at Jezebel's
+table*, summoned with Baal's four hundred fifty to Carmel (18:19). *Nəḇîʾê hāʾăšērâ* is in the WLC only here. With the
+article, *the Asherah*, the phrase can be read as the prophets of the cult object in Samaria or of the goddess it
+stood for; the verse does not decide. The stored WEB of 18:20–40 names only Baal's prophets at the contest; whether
+these four hundred came is not said, and is recorded on [[Elijah and Obadiah]] for the next ingest. Source: stored WEB
+1 Kings 16:33; 18:19–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -96,6 +105,7 @@ and after Jehu's purge *the Asherah also remained in Samaria* (2 Kings 13:6). Se
 - **1 Kings 14:23** — Judah builds *Asherah poles on every high hill and under every green tree*.
 - **1 Kings 15:13** — Asa cuts down and burns the queen mother's *abominable image for an Asherah* at the Kidron.
 - **1 Kings 16:33** — *Ahab made the Asherah*.
+- **1 Kings 18:19** — *four hundred of the prophets of the Asherah, who eat at Jezebel's table*.
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -110,6 +120,7 @@ and after Jehu's purge *the Asherah also remained in Samaria* (2 Kings 13:6). Se
 - [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
 - [[Ahab King over Israel]] — 1 Kings 16:33; *Ahab made the Asherah*.
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
+- [[Elijah and Obadiah]] — 1 Kings 18:19; *four hundred of the prophets of the Asherah*.
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.
@@ -118,6 +129,8 @@ and after Jehu's purge *the Asherah also remained in Samaria* (2 Kings 13:6). Se
 - [[Maacah (daughter of Abishalom)]] — who made *an abominable image for an Asherah* (1 Kings 15:13)
 - [[Asa]] — who cut it down and burned it (15:13)
 - [[Ahab (son of Omri)]] — who *made the Asherah* in Samaria (16:33)
+- [[Prophets of Baal (of Elijah's time)]] — summoned with her four hundred prophets (18:19)
+- [[Jezebel (daughter of Ethbaal)]] — at whose table her prophets eat (18:19)
 
 ## Themes associated
 - [[Idolatry]]

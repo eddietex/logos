@@ -339,6 +339,17 @@ rain on the earth* (17:14). *Ḥāsēr*, *fail* or *lack*, is the wilderness ver
 [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB 1 Kings 17:8–24.
 Deuteronomy 2:7.
 
+### *The famine was severe in Samaria* — 1 Kings 18:1–6
+
+In the third year the drought has reached the capital: *The famine was severe in Samaria* (18:2), *ḥāzāq*, the word
+for Joseph's famine that *was severe in all the earth* (Genesis 41:56–57). The rain is promised before anything else
+happens, *I will send rain on the earth* (18:1). Meanwhile the king's concern is his stable: *Go through the land, to
+all the springs of water, and to all the brooks. Perhaps we may find grass and save the horses and mules alive*
+(18:5), and he and his steward *divided the land between them* to look (18:6). In the same verses a hundred of
+Yahweh's prophets are kept alive in two caves on *bread and water* (18:4, 13) — *kilkēl*, the verb of the ravens and
+the widow — while the prophets of Baal and the Asherah *eat at Jezebel's table* (18:19). See [[Elijah and Obadiah]].
+Source: stored WEB Genesis 41:56–57; 1 Kings 17:4, 9; 18:1–19.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -443,6 +454,8 @@ Deuteronomy 2:7.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1–7; no dew nor rain; the ravens' bread and meat; the brook dried up.
 - [[The Widow of Zarephath]] — 1 Kings 17:12–16; *that we may eat it, and die*; the jar of meal and the jar of oil
   that do not fail.
+- [[Elijah and Obadiah]] — 1 Kings 18:1–6; *the famine was severe in Samaria*; grass for the horses and mules; *I will
+  send rain on the earth*.
 
 ## Related themes
 

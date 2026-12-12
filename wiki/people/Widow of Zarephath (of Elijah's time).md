@@ -84,6 +84,7 @@ bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 20
   God* (10:9)
 - [[The Medium of Endor]] — the only other woman in Samuel–Kings called *baʿălaṯ* (1 Samuel 28:7)
 - [[Naomi]] — the widow whose *restorer of life* uses the words of Elijah's prayer (Ruth 4:15)
+- [[Obadiah (steward of Ahab)]] — the only other speaker of the oath *As Yahweh your God lives*, also to Elijah (18:10)
 
 ## Themes associated
 

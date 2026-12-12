@@ -14,7 +14,7 @@ the WLC only here.
 
 *Now he was in Tirzah, drinking himself drunk in the house of Arza, who was over the household in Tirzah; and Zimri
 went in and struck him, and killed him* (16:9–10). *ʾĂšer ʿal-habbayiṯ*, *over the household*, is the office of the
-royal steward: Ahishar under Solomon (4:6), Obadiah under Ahab (18:3, stored WEB; not yet ingested). The king is
+royal steward: Ahishar under Solomon (4:6), Obadiah under Ahab (18:3; see [[Obadiah (steward of Ahab)]]). The king is
 killed in his own steward's house while the army is encamped against Gibbethon (16:15). The text says nothing of
 Arza's part, if any; that he was Zimri's accomplice is a reading sometimes offered, reported here and not adopted. See
 [[Elah, Zimri, and Omri]] and [[Drinking Himself Drunk - 1 Kings 16.9, 20.16, and Joel 1.5]].
@@ -35,6 +35,7 @@ Source: stored WEB 1 Kings 4:6; 16:9–15; 18:3. Hebrew WLC (OpenScriptures morp
 - [[Elah (son of Baasha)]] — the king killed in his house (16:9–10)
 - [[Zimri (king of Israel)]] — the killer (16:9–10)
 - [[Ahishar]] — *over the household* under Solomon (4:6)
+- [[Obadiah (steward of Ahab)]] — *over the household* under Ahab (18:3)
 
 ## Themes associated
 

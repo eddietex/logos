@@ -237,6 +237,19 @@ narrator's, the second David's own. Balaam's last oracles also begin with the Sp
 [[The Spirit Rushed on Him - Samson, Saul, and David]]. Source: stored WEB Numbers 24:2; 1 Samuel 16:13; 2 Samuel 23:2.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Yahweh's Spirit will carry you* — 1 Kings 18:12
+
+The Spirit enters Kings as a fear. Obadiah, told to announce Elijah, expects him to be gone before Ahab arrives: *It
+will happen, as soon as I leave you, that Yahweh's Spirit will carry you I don't know where* (18:12). *Rûaḥ yhwh* with
+*nāśāʾ*, *carry*, is in the WLC only here and at 2 Kings 2:16, where the sons of the prophets fear the same after the
+whirlwind (WEB checked). Ezekiel will say *the Spirit lifted me up* (Ezekiel 3:12, 14; 8:3), and Acts that *the Spirit
+of the Lord caught Philip away* (Acts 8:39). Nothing in Kings has yet shown the Spirit moving Elijah; Obadiah speaks
+from three years in which no one could find him, and Elijah answers with an oath that he will stay (18:15). See
+[[Elijah and Obadiah]] and
+[[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]]. Source: stored WEB
+1 Kings 18:12, 15. WEB 2 Kings 2:16; Ezekiel 3:12–14; 8:3; Acts 8:39 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:2; *Yahweh's Spirit spoke by me. His word was on my tongue.*
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20, 23; *God's Spirit came on Saul's messengers*; *came on him also*.
@@ -269,6 +282,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 - [[The Announcement of Samson's Birth]] — Judges 13:25; *Yahweh's Spirit began to move him*.
 - [[Samson's Riddle]] — Judges 14:6, 19; *Yahweh's Spirit came mightily on him*.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:14; *Yahweh's Spirit came mightily on him* at Lehi.
+- [[Elijah and Obadiah]] — 1 Kings 18:12; *Yahweh's Spirit will carry you I don't know where*.
 
 ## Related themes
 

@@ -392,6 +392,15 @@ poorest host in Scripture's hospitality scenes is a foreigner, and her guest is 
 [[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]]. Source: stored WEB 1 Kings 17:8–24.
 Genesis 18:4–6.
 
+### Bread and water in a cave; a seat at Jezebel's table — 1 Kings 18:4, 13, 19
+
+Two tables in one pericope. The king's steward keeps a hundred of Yahweh's prophets alive in secret, *by fifty in a
+cave*, and *fed them with bread and water* (18:4, 13), *kilkēl*, the verb of the ravens and the widow (17:4, 9). The
+queen keeps eight hundred and fifty prophets of Baal and the Asherah in the open: they *eat at Jezebel's table*
+(18:19), the phrase of the royal pensioners Mephibosheth and Barzillai's sons (2 Samuel 9:7–13; 1 Kings 2:7). See
+[[Elijah and Obadiah]] and [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]. Source:
+stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 17:4, 9; 18:4, 13, 19.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -493,6 +502,8 @@ Genesis 18:4–6.
   refused and then accepted.
 - [[The Widow of Zarephath]] — 1 Kings 17:10–15; *a little water … a morsel of bread*; *make me a little cake from it
   first*.
+- [[Elijah and Obadiah]] — 1 Kings 18:4, 13, 19; a hundred prophets fed bread and water in caves; the prophets *who
+  eat at Jezebel's table*.
 
 ## Related themes
 

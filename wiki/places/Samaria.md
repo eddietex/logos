@@ -48,6 +48,15 @@ also remained in Samaria* (2 Kings 13:6). See [[Ahab King over Israel]], [[House
 [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB 1 Kings 16:23–33. WEB 2 Kings
 10:27; 13:6 checked at bible-api.com, 2026-12-11.
 
+### *The famine was severe in Samaria* — 1 Kings 18:2
+
+*Elijah went to show himself to Ahab. The famine was severe in Samaria* (18:2). *Wəhārāʿāḇ ḥāzāq bəšōmərôn*: the
+adjective with *famine* is in the WLC only here, and the verb is used of Joseph's famine in Egypt (Genesis 41:56–57)
+and of Jerusalem's under siege (2 Kings 25:3, WEB checked). The capital built around a house of Baal is where the
+drought is said to bite hardest; the king's response is to send his steward after grass for the horses (18:5). See
+[[Elijah and Obadiah]]. Source: stored WEB Genesis 41:56–57; 1 Kings 16:32; 18:2–5. WEB 2 Kings 25:3 checked at
+bible-api.com, 2026-12-11.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -60,6 +69,7 @@ also remained in Samaria* (2 Kings 13:6). See [[Ahab King over Israel]], [[House
   Samaria*.
 - [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
+- [[Elijah and Obadiah]] — 1 Kings 18:2; *The famine was severe in Samaria*.
 
 ## Related places
 
@@ -76,3 +86,4 @@ also remained in Samaria* (2 Kings 13:6). See [[Ahab King over Israel]], [[House
 - Omri buried there — 16:28
 - Ahab reigns there twenty-two years; builds the house of Baal and raises an altar in it; makes the Asherah — 1 Kings
   16:29–33, [[Ahab King over Israel]]
+- Severe famine in the third year of the drought — 1 Kings 18:2, [[Elijah and Obadiah]]

@@ -13,6 +13,8 @@ tags: [connection]
 - [[Jephthah's Vow]] — Judges 11:35: *"you are one of those who trouble me"* (stored WEB), *bəʿōkərāy*.
 - [[Saul's Rash Oath]] — 1 Samuel 14:29: *"My father has troubled the land"* (stored WEB), *ʿāḵar ʾāḇî
   ʾeṯ-hāʾāreṣ* (WLC).
+- [[Elijah and Obadiah]] — 1 Kings 18:17–18: *Is that you, you troubler of Israel?* — *I have not troubled Israel; but
+  you, and your father's house* (stored WEB). *ʿŌḵēr yiśrāʾēl*, the Chronicler's title for Achan.
 - Joshua 15:7 — the valley of Achor on Judah's northern border *(stored WEB; not yet ingested)*.
 - 1 Chronicles 2:7 — *"The son of Carmi: Achar, the troubler of Israel, who committed a trespass in
   the devoted thing."* *(WEB, verified at bible-api.com, 2026-11-10; not yet ingested)*
@@ -71,3 +73,19 @@ Sources: stored WEB Genesis 34:30; Joshua 7:24–26; 15:7. 1 Chronicles 2:7, Hos
 65:10 verified at bible-api.com (WEB), 2026-11-10. Hebrew of Joshua 7:24–26 from WLC (morphhb),
 retrieved 2026-11-10. The Hebrew of Genesis 34:30 is identified by the page
 [[Dinah and the Massacre at Shechem]] and is not re-verified here.
+
+### 1 Kings 18:17–18 — the troubler of Israel
+
+Ahab's first words to Elijah in three years are *Is that you, you troubler of Israel?*, *haʾattâ zeh ʿōḵēr yiśrāʾēl*
+(18:17). The participle with *Israel* stands in the WLC in two verses only: this one, and the Chronicler's gloss on
+Achan, *Achar, the troubler of Israel, who committed a trespass in the devoted thing* (1 Chronicles 2:7, WEB checked).
+Ahab gives the prophet whose oath dried the land the title of the man whose theft brought defeat on all Israel at Ai.
+Elijah sends it back: *I have not troubled Israel; but you, and your father's house, in that you have forsaken
+Yahweh's commandments, and you have followed the Baals* (18:18). It is the verb's sixth and seventh occurrence in
+narrative, after Genesis 34:30, Joshua 6:18, 7:25, Judges 11:35, and 1 Samuel 14:29, and again the troubler is the one
+who points away from himself: Jacob blamed his sons, Jephthah his daughter, Ahab the prophet. Jonathan alone named his
+own father, and Elijah names Ahab's. Proverbs has the shape of Elijah's answer, *He who troubles his own house shall
+inherit the wind* (Proverbs 11:29; 15:27, stored WEB). See [[Elijah and Obadiah]]. Source: stored WEB Proverbs 11:29;
+15:27; 1 Kings 18:17–18. WEB 1 Chronicles 2:7 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, lemma 5916, 2026-12-11: *ʿāḵar* in Genesis 34:30; Joshua 6:18; 7:25; Judges 11:35; 1 Samuel
+14:29; 1 Kings 18:17, 18; 1 Chronicles 2:7; Psalm 39:3; Proverbs 11:17, 29; 15:6, 27.

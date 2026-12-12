@@ -701,6 +701,25 @@ counts it a resurrection); Joshua 10:14's *no day like that … that Yahweh list
 [[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]], and
 [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]].
 
+[[Elijah and Obadiah]] (18:1–19) ends the hiding. *After many days … in the third year* Yahweh sends Elijah to be
+seen: *Go, show yourself to Ahab; and I will send rain on the earth* (18:1), the rain promised before Carmel. *The
+famine was severe in Samaria* (18:2), and Ahab's first words in Kings are about grass for his horses and mules (18:5).
+His steward [[Obadiah (steward of Ahab)]], *over the household*, *feared Yahweh greatly*, and when *Jezebel cut off
+Yahweh's prophets* he hid a hundred of them *by fifty in a cave* and *fed them with bread and water* (18:3–4) —
+*kilkēl*, the verb of the ravens and the widow, for the third pericope running. Meeting Elijah on the road he falls on
+his face, *Is it you, my lord Elijah?*, and is afraid to carry the message: Ahab has made every kingdom swear it was
+not hiding the prophet, and *Yahweh's Spirit will carry you I don't know where* (18:10–12). Elijah swears a second
+oath, *As Yahweh of Armies lives, before whom I stand* (18:15). The king greets him *Is that you, you troubler of
+Israel?* — *ʿōḵēr yiśrāʾēl*, the Chronicler's title for Achan (1 Chronicles 2:7) — and Elijah gives the drought its
+reason for the first time: *I have not troubled Israel; but you, and your father's house … you have followed the
+Baals* (18:17–18). He orders Ahab to gather all Israel to Mount Carmel, with *four hundred fifty of the prophets of
+Baal, and four hundred of the prophets of the Asherah, who eat at Jezebel's table* (18:19). Flagged: Obadiah's hundred
+hidden prophets beside Elijah's *I, even I only, am left* (18:22; 19:10, 14). See
+[[Prophets of Baal (of Elijah's time)]], [[Carmel (mountain)]],
+[[The Valley of Achor - Trouble Turned to a Door of Hope]],
+[[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]], and
+[[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -758,7 +777,7 @@ merge, or reorder them freely.
 - [x] [[Ahab King over Israel]] — 1 Kings 16:29–34
 - [x] [[Elijah Fed by Ravens]] — 1 Kings 17:1–7
 - [x] [[The Widow of Zarephath]] — 1 Kings 17:8–24
-- [ ] Elijah and Obadiah — 1 Kings 18:1–19
+- [x] [[Elijah and Obadiah]] — 1 Kings 18:1–19
 - [ ] Elijah on Mount Carmel — 1 Kings 18:20–40
 - [ ] The Drought Ends — 1 Kings 18:41–46
 - [ ] Elijah at Horeb — 1 Kings 19:1–18
@@ -1022,6 +1041,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   into him again*; *Yahweh listened to the voice of Elijah* (17:17–22)
 - [[The Nations]] and [[Faith]] — a Sidonian widow swears by *Yahweh your God* and confesses *Yahweh's word in your
   mouth is truth* (17:12, 24)
+- [[Famine and Plenty]] and [[Seeing and Being Seen]] — *Go, show yourself to Ahab; and I will send rain*; *the famine
+  was severe in Samaria*; grass for the horses (18:1–6)
+- [[The Fear of God]] and [[Hospitality]] — *Obadiah feared Yahweh greatly*; a hundred prophets hidden and fed on
+  bread and water; the prophets *who eat at Jezebel's table* (18:3–4, 12–13, 19)
+- [[Oaths and Vows]] and [[The Spirit of God]] — *As Yahweh your God lives*; *As Yahweh of Armies lives, before whom I
+  stand*; *Yahweh's Spirit will carry you I don't know where* (18:10–15)
+- [[Idolatry]] and [[Law and Obedience]] — *you have forsaken Yahweh's commandments, and you have followed the Baals*
+  (18:18)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1205,6 +1232,15 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Widow of Zarephath (of Elijah's time)]] — feeds Elijah from a last handful; *Now I know that you are a man of God*
   (17:9–24)
 - [[Widow of Zarephath's Son]] — no breath left in him; revived at Elijah's prayer (17:17–23)
+- [[Elijah the Tishbite]] — told to show himself to Ahab; *As Yahweh of Armies lives*; *I have not troubled Israel*
+  (18:1–19)
+- [[Obadiah (steward of Ahab)]] — *over the household*; *feared Yahweh greatly*; hid a hundred prophets; afraid to
+  carry Elijah's message (18:3–16)
+- [[Ahab (son of Omri)]] — seeks grass for his horses; *Is that you, you troubler of Israel?* (18:5–17)
+- [[Jezebel (daughter of Ethbaal)]] — *cut off Yahweh's prophets*; the prophets *eat at Jezebel's table* (18:4, 13,
+  19)
+- [[Prophets of Baal (of Elijah's time)]] — four hundred fifty, with four hundred of the Asherah, summoned to Carmel
+  (18:19)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1306,3 +1342,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Gilead]] — Elijah *one of the settlers of Gilead* (17:1)
 - [[Zarephath]] — *which belongs to Sidon*; the widow's town (17:9–10)
 - [[Sidon (city)]] — the city Zarephath belongs to (17:9)
+- [[Samaria]] — *the famine was severe in Samaria* (18:2)
+- [[Carmel (mountain)]] — *gather to me all Israel to Mount Carmel* (18:19)

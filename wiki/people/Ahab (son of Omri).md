@@ -60,12 +60,32 @@ the third year*, Ahab's first words are *Is that you, you troubler of Israel?* (
 [[Elijah Fed by Ravens]] and [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]. Source:
 stored WEB Deuteronomy 11:16–17; 1 Kings 16:31; 17:1; 18:1, 17.
 
+### *Is that you, you troubler of Israel?* — 1 Kings 18:1–19
+
+His first words in Kings are about his animals. With *the famine … severe in Samaria* (18:2), he sends his steward
+through the land *to all the springs of water, and to all the brooks. Perhaps we may find grass and save the horses
+and mules alive, that we not lose all the animals* (18:5); *nakrîṯ*, *lose*, is literally *cut off*, the verb the
+verse before used of his wife's purge of Yahweh's prophets (18:4). King and steward *divided the land between them*,
+*ḥālaq*, the verb of the tribal inheritance, and go *each by himself* (18:6). Obadiah reports that he has sent to
+*every nation or kingdom* to find Elijah and made them swear they had not (18:10), and fears Ahab will kill him for an
+empty report (18:9, 12, 14). When they meet, Ahab says *Is that you, you troubler of Israel?* (18:17) — *ʿōḵēr
+yiśrāʾēl*, in the WLC otherwise only the Chronicler's title for Achan (1 Chronicles 2:7, WEB checked). Elijah answers
+*I have not troubled Israel; but you, and your father's house, in that you have forsaken Yahweh's commandments, and
+you have followed the Baals* (18:18), the first reason given for the drought, and tells him to gather Israel and the
+eight hundred fifty prophets *who eat at Jezebel's table* to Mount Carmel (18:19). He does not answer; the next verse
+says he did it (18:20). In nineteen verses he does not name Yahweh. See [[Elijah and Obadiah]],
+[[Obadiah (steward of Ahab)]], and [[The Valley of Achor - Trouble Turned to a Door of Hope]]. Source: stored WEB
+Numbers 26:53–55; 1 Kings 18:1–20. WEB 1 Chronicles 2:7 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
 - Begins to reign in Asa's thirty-eighth year; twenty-two years in Samaria — 1 Kings 16:29, [[Ahab King over Israel]]
 - Marries Jezebel; serves Baal; builds the house of Baal in Samaria; makes the Asherah — 1 Kings 16:31–33
 - Elijah swears before him that there will be no dew or rain — 1 Kings 17:1, [[Elijah Fed by Ravens]]
+- Sends Obadiah to look for grass for his horses; meets Elijah, calls him *troubler of Israel*, and is told to gather
+  Israel and the prophets to Carmel — 1 Kings 18:1–19, [[Elijah and Obadiah]]
 
 ## Appears in
 
@@ -81,6 +101,8 @@ stored WEB Deuteronomy 11:16–17; 1 Kings 16:31; 17:1; 18:1, 17.
 - [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; addressed by Elijah's oath, and silent.
 - [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]
+- [[Elijah and Obadiah]] — 1 Kings 18:1–19; *Is that you, you troubler of Israel?*
+- [[The Valley of Achor - Trouble Turned to a Door of Hope]]
 
 ## Related people
 
@@ -92,6 +114,8 @@ stored WEB Deuteronomy 11:16–17; 1 Kings 16:31; 17:1; 18:1, 17.
 - [[Jeroboam (son of Nebat)]] — whose sins were *a light thing* to him (16:31)
 - [[Hiel]] — who rebuilt Jericho *in his days* (16:34)
 - [[Elijah the Tishbite]] — who swears the drought to him (17:1)
+- [[Obadiah (steward of Ahab)]] — his steward, *over the household* (18:3)
+- [[Prophets of Baal (of Elijah's time)]] — summoned to Carmel at Elijah's word (18:19)
 
 ## Themes associated
 
@@ -99,3 +123,4 @@ stored WEB Deuteronomy 11:16–17; 1 Kings 16:31; 17:1; 18:1, 17.
 - [[Idolatry]]
 - [[Marriage]]
 - [[Sin]]
+- [[Famine and Plenty]]

@@ -1776,6 +1776,17 @@ Being deceived does not lift it. See [[The Man of God from Judah]] and
 [[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]]. Source: stored WEB 1 Kings
 13:1–34.
 
+### *You have forsaken Yahweh's commandments* — 1 Kings 18:18
+
+Elijah's first stated reason for the drought is the law: *you, and your father's house … have forsaken Yahweh's
+commandments, and you have followed the Baals* (18:18). *Forsaken* is plural, the whole house of Omri; *followed* is
+singular, Ahab. The charge is Deuteronomy's sanction read as fact — turn aside and serve other gods, and *he shut up
+the sky, so that there is no rain* (Deuteronomy 11:16–17) — though Elijah does not cite it. Kings' summary of the
+northern kingdom will use the same words, *They abandoned all the commandments of Yahweh their God* (2 Kings 17:16,
+WEB checked). See [[Elijah and Obadiah]] and
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]. Source: stored WEB Deuteronomy 11:16–17; 1
+Kings 18:18. WEB 2 Kings 17:16 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2173,6 +2184,7 @@ Being deceived does not lift it. See [[The Man of God from Judah]] and
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33–38; *who kept my commandments and my statutes*; *if you will listen to all that I command you*.
 -  [[The Man of God from Judah]] — 1 Kings 13:9, 21–22; *Because you have been disobedient to Yahweh's mouth, and have
   not kept the commandment*.
+- [[Elijah and Obadiah]] — 1 Kings 18:18; *you have forsaken Yahweh's commandments, and you have followed the Baals*.
 
 ## Related themes
 
