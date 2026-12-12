@@ -1430,6 +1430,15 @@ utterly sweep away Baasha and his house; and I will make your house like the hou
 (16:3). The pattern is set for the north. See [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *Zimri destroyed all the house of Baasha* — 1 Kings 16:11–13
+
+The sentence of 16:3 is carried out within two years of Baasha's burial, by the means that ended Jeroboam's house: an
+officer's conspiracy, a son killed in his second year, and every male of the house cut off — *He didn't leave him a
+single one who urinates on a wall among his relatives or his friends* (16:11). The *gōʾălîm*, the kinsmen who would
+avenge blood, are named among the dead. Omri is then judged *above all who were before him* (16:25), the first such
+verdict given by the narrator rather than a prophet. See [[Elah, Zimri, and Omri]] and
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1904,6 +1913,7 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 - [[The Man of God from Judah]] — 1 Kings 13:2, 22, 34; the altar, the man of God, and the house of Jeroboam sentenced.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:10–16; *as a man sweeps away dung*; the dogs and the birds.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:29–16:7; *I will make your house like the house of Jeroboam*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:11–13, 25; Baasha's house destroyed; Omri *above all who were before him*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

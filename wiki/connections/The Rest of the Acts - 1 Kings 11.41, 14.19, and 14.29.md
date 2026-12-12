@@ -92,3 +92,12 @@ heir stand in every earlier closing formula in Kings. Baasha's has *and what he 
 the book of the kings of Israel* for Jehoshaphat's acts (2 Chronicles 20:34, WEB checked): the prophet who spoke against
 Baasha is named as a source. See [[Jehu (son of Hanani)]]. Source: stored WEB 1 Kings 15:23, 31; 16:5. WEB 2 Chronicles
 20:34 checked at bible-api.com (`translation=web`), 2026-12-11.
+
+### 1 Kings 16:14, 20, 27 — Elah, Zimri, and Omri
+
+Three more formulas, each with its own addition. Elah's is plain, *and all that he did* (16:14). Zimri's replaces his
+deeds with his crime: *the rest of the acts of Zimri, and his treason that he committed*, *wəqišrô ʾăšer qāšar*
+(16:20). Omri's repeats Asa's and Baasha's *his might* (15:23; 16:5) with a verb, *his might that he showed*,
+*ûḡəḇûrāṯô ʾăšer ʿāśâ* (16:27): the narrator acknowledges deeds it has not told and refers the reader elsewhere. Of
+the three, only Omri's formula is followed by *slept with his fathers* and a burial (16:28). See
+[[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 15:23; 16:5, 14, 20, 27–28. Hebrew WLC, 2026-12-11.

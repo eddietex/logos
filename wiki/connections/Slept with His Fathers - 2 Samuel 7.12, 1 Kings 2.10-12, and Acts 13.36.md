@@ -75,3 +75,11 @@ Rehoboam, with the sentence of 11:11–13 and 11:31–35 hanging over it: the so
 *out of* whose *hand* the ten tribes are to be taken. Correction: [[David's Charge to Solomon]] and [[Zion]] gave
 *wayyiqqāḇēr bəʿîr dāwiḏ* as only 1 Kings 2:10 and 11:43; it also stands at 2 Chronicles 12:16 (Rehoboam). Source:
 stored WEB 1 Kings 11:11–13, 31–35, 43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 1 Kings 16:14, 20, 28 — who sleeps with his fathers
+
+Of the three kings of 1 Kings 16:8–28 only Omri receives the formula: *So Omri slept with his fathers, and was buried
+in Samaria; and Ahab his son reigned in his place* (16:28). Elah and Zimri, like Nadab before them (15:31), have the
+closing formula without it — no sleep, no burial, no son. In the north the formula marks the kings who die in peace
+and pass the throne on; it is withheld from those killed or dead by their own hand. See [[Elah, Zimri, and Omri]].
+Source: stored WEB 1 Kings 15:31; 16:6, 14, 20, 28.

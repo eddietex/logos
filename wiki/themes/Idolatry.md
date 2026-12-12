@@ -807,6 +807,16 @@ The king who destroys Jeroboam's house keeps Jeroboam's worship: Baasha *walked 
 (12:28–30) without mentioning them. See [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *With their vanities* — 1 Kings 16:13, 26
+
+*To provoke Yahweh, the God of Israel, to anger with their vanities* (16:13, 26). *Hăḇālîm*, *breaths*, *vapours*, is
+the Song of Moses' name for what Israel served in place of God: *They have moved me to jealousy with that which is not
+God. They have provoked me to anger with their vanities* (Deuteronomy 32:21). With *kāʿas* it stands in the WLC only
+there, in these two verses, and at Jeremiah 8:19. Kings does not say what the *vanities* of Baasha's and Omri's houses
+were; the calves of Jeroboam are implied by the formula and not named. See [[Elah, Zimri, and Omri]] and
+[[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored
+WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -977,6 +987,7 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
   hill and under every green tree*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:12–14; the idols removed, the Asherah image burned, *the high places were not taken away*.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:34; 16:2; the calves kept by the king who ended Jeroboam's house.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:13, 26; *to provoke Yahweh … to anger with their vanities*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

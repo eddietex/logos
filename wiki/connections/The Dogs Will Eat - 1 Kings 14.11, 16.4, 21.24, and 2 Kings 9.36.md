@@ -67,3 +67,12 @@ Jeroboam the son of Nebat* (16:3). The formula passes from Ahijah to Jehu unchan
 *the one of Baasha who dies*, in place of the one *of Jeroboam*. Baasha himself is *buried in Tirzah* (16:6); as with
 Jeroboam, the sentence falls on the son. See [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
 Source: stored WEB 1 Kings 14:11; 15:29; 16:3–6. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 16:11–13 — a fulfilment without the dogs
+
+Jehu son of Hanani's word against Baasha said *The dogs will eat Baasha's descendants who die in the city; and he who
+dies of his in the field, the birds of the sky will eat* (16:4). The fulfilment notice reports the house destroyed
+*according to Yahweh's word* (16:12) and says nothing of dogs or birds; Elah is killed in Tirzah and is given no
+burial (16:9–14). As with Jeroboam's house (15:29), the dogs of the oracle are not narrated; the first fulfilment that
+names them is Jezebel's (2 Kings 9:36, not yet ingested). See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings
+15:29; 16:4, 9–14.

@@ -1163,6 +1163,15 @@ What Asa dedicates (15:15) he spends (15:18). *Behold, I have sent to you a pres
 (15:19): the law's word for a bribe, *a bribe blinds those who have sight* (Exodus 23:8; Deuteronomy 16:19). The
 treasury buys a foreign army, and it works; Kings records it without a verdict. See [[Abijam and Asa of Judah]]. Source: stored WEB Exodus 23:8; Deuteronomy 16:19; 1 Kings 15:15–19.
 
+### *Two talents of silver* — 1 Kings 16:24
+
+*He bought the hill Samaria of Shemer for two talents of silver* (16:24). Two talents is six thousand shekels by the
+reckoning of Exodus 38:25–26 — against Abraham's four hundred shekels for Machpelah (Genesis 23:16) and David's fifty
+for the threshing floor (2 Samuel 24:24). In the WLC *two talents of silver* recurs only when Naaman presses them on
+Gehazi (2 Kings 5:23, WEB checked). The king pays for ground on which there is no grave and no altar, and builds his
+capital on it. See [[Elah, Zimri, and Omri]] and [[For the Full Price - Machpelah and the Threshing Floor]]. Source:
+stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1528,6 +1537,7 @@ treasury buys a foreign army, and it works; Kings records it without a verdict. 
   gold cups; *silver as common as stones*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:25–28; *He even took away all of it*; *shields of brass in their place*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–19; *all the silver and the gold that was left*; *a present* (*šōḥaḏ*).
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:24; the hill of Samaria bought for two talents of silver.
 
 ## Related themes
 

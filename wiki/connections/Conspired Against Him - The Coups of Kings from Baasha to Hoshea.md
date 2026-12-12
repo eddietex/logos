@@ -13,7 +13,7 @@ tags: [connection]
   conspirators with Absalom* (stored WEB)
 - [[Nadab and Baasha of Israel]] — **1 Kings 15:27** — *Baasha the son of Ahijah, of the house of Issachar, conspired
   against him; and Baasha struck him at Gibbethon* (stored WEB)
-- **1 Kings 16:9, 16, 20** *(not yet ingested; stored WEB)* — *His servant Zimri, captain of half his chariots,
+- [[Elah, Zimri, and Omri]] — **1 Kings 16:9, 16, 20** — *His servant Zimri, captain of half his chariots,
   conspired against him*; *Zimri had conspired*; *his treason that he committed*
 - **2 Kings 9:14; 10:9** *(not yet ingested; WEB checked)* — *Jehu the son of Jehoshaphat the son of Nimshi conspired
   against Joram*; *I conspired against my master and killed him*
@@ -30,7 +30,8 @@ tags: [connection]
 **Before Kings, the word is an accusation.** *Qāšar*, *bind*, *tie*, used of a conspiracy, first describes a plot
 against a king in Saul's mouth: he accuses his servants and then Ahimelech the priest of conspiring with David (1
 Samuel 22:8, 13), and the charge is false. Absalom's *conspiracy was strong* (2 Samuel 15:12), and it drove David from
-Jerusalem, but it did not kill him. No king is killed by a conspiracy in Samuel; Ishbosheth is killed in his bed by two
+Jerusalem, but it did not kill him. No king is killed by a conspiracy in Samuel; Ishbosheth is killed in his bed by
+two
 of his captains (2 Samuel 4:5–7), and the verb is not used.
 
 **In Kings it is how the north changes hands.** Baasha's is the first: *conspired against him … struck him … killed
@@ -49,10 +50,12 @@ Six kings of Israel are killed by a conspirator who reigns in their place; Menah
 and reigns in his place (2 Kings 15:14, WEB checked), without the verb. Three of the conspirators are
 officers (Zimri, Jehu, Pekah), and two of the kings killed are sons in their second year (Nadab, Pekahiah; Elah too
 reigned *two years*, 16:8). In Judah the verb is used of three kings killed by their own servants or people — Joash,
-Amaziah, and Amon (2 Kings 12:20; 14:19; 21:23) — and in each case the throne passes to the dead king's son, not to the
+Amaziah, and Amon (2 Kings 12:20; 14:19; 21:23) — and in each case the throne passes to the dead king's son, not to
+the
 conspirator. The house of David is not replaced by conspiracy; the houses of Israel are.
 
-**Prophecy and conspiracy.** Two of the northern coups are said to fulfil a prophet's word: Baasha's (15:29, Ahijah) and
+**Prophecy and conspiracy.** Two of the northern coups are said to fulfil a prophet's word: Baasha's (15:29, Ahijah)
+and
 Zimri's (16:12, Jehu son of Hanani), and Jehu son of Nimshi is anointed for his (2 Kings 9:1–10). The prophet himself
 can be charged with the crime: Amaziah of Bethel reports to Jeroboam son of Joash, *Amos has conspired against you*
 (Amos 7:10). The last use in Israel turns outward. Hoshea, who came to the throne by conspiracy, is found in
@@ -70,6 +73,21 @@ can be charged with the crime: Amaziah of Bethel reports to Jeroboam son of Joas
 Sources: stored WEB 1 Samuel 22:8, 13; 2 Samuel 4:5–7; 15:12, 31; 1 Kings 15:27–29; 16:8–20. WEB 2 Kings 9:14; 10:9;
 12:20; 15:14; 14:19; 15:10, 25, 30; 17:4; 21:23; Amos 7:10 checked at bible-api.com (`translation=web`), 2026-12-11.
 Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-11: *qāšar* (7194) as
-*conspire* in 1 Samuel 22:8, 13; 2 Samuel 15:31; 1 Kings 15:27; 16:9, 16; 2 Kings 9:14; 10:9; 12:21 (WEB 12:20); 14:19;
-15:10, 25, 30; 21:23–24; 2 Chronicles 24:21, 25–26; 33:24–25; Amos 7:10; the noun *qešer* (7195) in Samuel and Kings at
+*conspire* in 1 Samuel 22:8, 13; 2 Samuel 15:31; 1 Kings 15:27; 16:9, 16; 2 Kings 9:14; 10:9; 12:21 (WEB 12:20);
+14:19;
+15:10, 25, 30; 21:23–24; 2 Chronicles 24:21, 25–26; 33:24–25; Amos 7:10; the noun *qešer* (7195) in Samuel and Kings
+at
 2 Samuel 15:12; 1 Kings 16:20; 2 Kings 11:14; 12:21; 14:19; 15:15, 30; 17:4.
+
+### 1 Kings 16 now ingested — the conspirator overthrown
+
+[[Elah, Zimri, and Omri]] adds two things the table does not show. Zimri's coup is the first to be answered: *The
+people who were encamped heard that Zimri had conspired, and had also killed the king. Therefore all Israel made Omri,
+the captain of the army, king* (16:16), and Zimri dies in the king's house within seven days (16:15–18). The first
+conspirator who does not keep the throne is the one whose name becomes a byword for the crime (2 Kings 9:31, WEB
+checked; see [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]). And his closing formula is the
+first place in Kings where the noun *qešer* is used: *the rest of the acts of Zimri, and his treason that he
+committed*, *wəqišrô ʾăšer qāšar* (16:20, WLC) — the formula's place for a king's deeds filled with his conspiracy. He
+dies in *ʾarmôn bêṯ-hammeleḵ*, *the fortified part of the king's house* (16:18), which in the WLC is named again only
+where Pekah kills Pekahiah (2 Kings 15:25, WEB checked). Source: stored WEB 1 Kings 16:9–20. WEB 2 Kings 9:31; 15:25
+checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC, 2026-12-11.

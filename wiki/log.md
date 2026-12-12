@@ -35900,3 +35900,76 @@ word of Yahweh which he spoke by the hand of his servant* at 1 Kings 8:56; 14:18
 14:19; 15:10, 14, 23, 25, 30; 17:4; 21:23; 2 Chronicles 16:7; 19:2; 20:34; Hosea 1:1, 4; Isaiah 10:5–7, 12; Amos 7:10
 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started
 book pages).
+
+## [2026-12-11] ingest | 1 Kings 16.8-28 — Elah, Zimri, and Omri
+
+Unattended run (`/ingest auto`). Created [[Elah, Zimri, and Omri]]: Elah's two years from Asa's twenty-sixth, killed
+*drinking himself drunk in the house of Arza, who was over the household in Tirzah* by *his servant Zimri, captain of
+half his chariots*; Zimri's destruction of Baasha's house, *not … a single one who urinates on a wall among his
+relatives* (*gōʾălāyw*, the avengers of blood) *or his friends*, *according to Yahweh's word … by Jehu the prophet*,
+*with their vanities* (*heḇel*, Deuteronomy 32:21); Zimri's seven days, the army's acclamation of Omri *that day in
+the camp* at Gibbethon, the siege of Tirzah, and Zimri burning *the king's house over him with fire*; *his treason
+that he committed*; the people *divided into two parts* between Tibni and Omri; Omri's twelve years, six in Tirzah;
+the hill of Samaria bought from Shemer for two talents of silver and named after him; *dealt wickedly above all who
+were before him*; buried in Samaria; Ahab. New people: [[Zimri (king of Israel)]], [[Omri (king of Israel)]],
+[[Tibni]], [[Arza]], [[Shemer (of Samaria)]], [[Ahab (son of Omri)]]. New connections:
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]],
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]],
+[[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]],
+[[The Statutes of Omri - 1 Kings 16.25-26 and Micah 6.16]], and
+[[Drinking Himself Drunk - 1 Kings 16.9, 20.16, and Joel 1.5]].
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Elah (son of Baasha)]] (the *ahead, not yet ingested* text replaced by a section), [[Baasha]] (likewise),
+[[Jehu (son of Hanani)]], [[Asa]], [[Jeroboam (son of Nebat)]], [[God]], [[The Philistines]] (new section and appears
+in each), [[Zimri (son of Salu)]] (disambiguation line); places [[Tirzah (city)]], [[Gibbethon]], [[Samaria]] (new
+section, appears in, events; *not yet ingested* notes on 16:15–17 and 16:24 removed); themes [[Kingship and Empire]],
+[[Sin]], [[Idolatry]], [[Vanity]], [[Prophecy and Vision]], [[Judgment]], [[Retribution]], [[War]],
+[[Strife and Peacemaking]], [[Wealth and Possessions]], [[Burial and the Grave]] (new section and key passage each);
+connections [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] and
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]] (16:x bullets linked; new sections),
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]],
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[We Will Burn Your House - Judges 12.1, 14.15, and 15.6]], [[Draw Your Sword - The Deaths of Abimelech and Saul]],
+[[For the Full Price - Machpelah and the Threshing Floor]], and [[Leshem Becomes Dan - Joshua 19 and Judges 18]] (a
+section each). Indexes: [[books/index|Books]] (1 Kings 35 / 50); people (Ahab, Arza new and Asa, Baasha, Elah revised
+in A–E; God, Jehu, Jeroboam revised in F–M; Omri, Shemer, Tibni, Zimri (king of Israel) new and Zimri (son of Salu),
+The Philistines revised in N–Z); places (Tirzah, Gibbethon, Samaria); eleven theme rows; connections (Evil Above All
+and Drinking Himself Drunk new in D–H, Provoked to Anger and The Statutes of Omri new in O–S, Zimri new in T–Z; twelve
+rows revised); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 611 passages, 560 people, 683 places, 88
+themes, 1269 connections).
+
+Judgment calls: boundary 16:8–28 as planned — the three reigns kept together because each is the cause of the next
+(Zimri's coup fulfils the word against Elah's house; Omri's acclamation answers Zimri's coup), and Tibni's
+half-kingdom belongs to neither; 16:29 opens Ahab with a new synchronism. Title as planned; Tibni left out because the
+text does not count him as a king. Page names: `Zimri (king of Israel)` and `Omri (king of Israel)`, qualified by
+office because neither has a patronymic and the WLC names other Zimris (Numbers 25:14, already paged as
+[[Zimri (son of Salu)]]; 1 Chronicles 2:6; 8:36; 9:42) and other Omris (1 Chronicles 7:8; 9:4; 27:18); `Shemer (of
+Samaria)` because of the Shemers of 1 Chronicles 6:31 (WEB 6:46), 7:34, 8:12; `Ahab (son of Omri)` because of Ahab son
+of Kolaiah (Jeremiah 29:21), created now on the 16:28 mention as Elah was on 16:6. Arza and Tibni are unique in the
+WLC and take no qualifier. No page for Ginath, named only as Tibni's father (as Baasha's father Ahijah got none). The
+steward's office (*ʾăšer ʿal-habbayiṯ*) and the *gōʾēl* extension of the idiom went onto existing pages rather than
+new connections; 2 Kings 9:9 (*like the house of Baasha the son of Ahijah*) was noted on the Zimri connection and left
+for the Jehu ingest.
+
+Flagged, recorded, and left open: the length of the division between Tibni and Omri (about four years) and the
+counting of Omri's twelve years from the acclamation in Asa's twenty-seventh year are the wiki's reckoning from the
+synchronisms (16:15, 23, 29), not statements of the text; Tibni's death is not explained; *all Israel* makes Omri king
+(16:16) and half of Israel then follows Tibni (16:21); Elah has no verdict formula but his sins are counted (16:13);
+Jehu's dogs and birds (16:4) are not reported in the fulfilment (16:12). Reported, not adopted: Arza as Zimri's
+accomplice; a link between the burned palace in Tirzah and the move to Samaria. Outside the text: Omri in the Mesha
+inscription and Assyrian records, from general knowledge and not checked against an edition; nothing rests on it.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *šāṯâ* (8354) with *šikkôr* (7910) only 1 Kings 16:9; 20:16;
+Joel 1:5; *heḇel* (1892) with *kāʿas* (3707) only Deuteronomy 32:21; 1 Kings 16:13, 26; Jeremiah 8:19; *ʾarmôn* +
+*bayiṯ* + *meleḵ* (759, 1004, 4428) only 1 Kings 16:18; 2 Kings 15:25; *gōʾēl* (1350) with *rēaʿ* (7453) only 1 Kings
+16:11; Joshua 20:5; *rāʿaʿ* (7489) with *mikkōl … ləp̄ānāyw* at 1 Kings 14:9; 16:25; 2 Kings 21:11 (and Jeremiah 38:9;
+40:4 in other senses); *kikkərayim kesep* only 1 Kings 16:24; 2 Kings 5:23; *Zimri* (2174), *Omri* (6018), *Tibni*
+(8402), *Arza* (777), *Shemer* (8106) occurrence lists as given on the pages; *ḥēṣî hāʿām* at 1 Kings 16:21 and 2
+Samuel 19:41 (WEB 19:40); Judges 12:1 and 1 Kings 16:18 compared; 16:26 ketiv/qere *bəḥaṭṭōʾṯāyw*/*bəḥaṭṭāʾṯô*. WEB
+from the stored books; 2 Kings 5:23; 8:26; 9:6–10, 17–31; 10:30, 36; 15:13, 14, 25; 21:10–11; 2 Chronicles 22:2;
+Jeremiah 8:19; Joel 1:5; Micah 6:9, 16 checked at bible-api.com (`translation=web`), 2026-12-11.
+`scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

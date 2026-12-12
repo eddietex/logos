@@ -626,6 +626,29 @@ did it. Flagged, not resolved: 15:29 against 16:7. See
 [[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]], and
 [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
 
+[[Elah, Zimri, and Omri]] (16:8–28) ends the second northern house as the first ended and puts the third on the throne
+by civil war. [[Elah (son of Baasha)]] reigns *two years* from Asa's twenty-sixth and is killed *drinking himself
+drunk in the house of Arza, who was over the household in Tirzah* by *his servant Zimri, captain of half his chariots*
+(16:8–10). [[Zimri (king of Israel)]] destroys the house of Baasha — *not … a single one who urinates on a wall among
+his relatives or his friends*, the *gōʾălîm* who would have avenged it — *according to Yahweh's word, which he spoke
+against Baasha by Jehu the prophet*, and the sins of father and son are counted *with their vanities*, *heḇel*, the
+Song of Moses' word for idols (16:11–13; Deuteronomy 32:21). Zimri reigns *seven days*, the shortest reign in Kings:
+the army at Gibbethon makes [[Omri (king of Israel)]], *the captain of the army*, king *that day in the camp*,
+abandons the siege for Tirzah, and Zimri goes *into the fortified part of the king's house, and burned the king's
+house over him with fire, and died*; his closing formula records *his treason that he committed* (16:15–20). *Half of
+the people followed* [[Tibni]] *the son of Ginath … and half followed Omri*; *Tibni died, and Omri reigned*
+(16:21–22). Omri's twelve years, which the synchronisms count from the camp (16:15, 23, 29), include six in Tirzah; he
+buys *the hill Samaria of Shemer for two talents of silver* and names the city after the seller (16:24); and he *dealt
+wickedly above all who were before him*, the verdict Ahijah gave Jeroboam (14:9) and the narrator will give Ahab
+(16:30) (16:25–26). He is buried in [[Samaria]], and [[Ahab (son of Omri)]] reigns (16:28). No prophet speaks and
+Yahweh says nothing in the twenty-one verses. Flagged: the length of the division and the count of Omri's years are
+inferred from the synchronisms; Tibni's death is not explained. See
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]],
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]],
+[[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]],
+[[The Statutes of Omri - 1 Kings 16.25-26 and Micah 6.16]], and
+[[Drinking Himself Drunk - 1 Kings 16.9, 20.16, and Joel 1.5]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -679,7 +702,7 @@ merge, or reorder them freely.
 - [x] [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31
 - [x] [[Abijam and Asa of Judah]] — 1 Kings 15:1–24
 - [x] [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7
-- [ ] Elah, Zimri, and Omri — 1 Kings 16:8–28
+- [x] [[Elah, Zimri, and Omri]] — 1 Kings 16:8–28
 - [ ] Ahab King over Israel — 1 Kings 16:29–34
 - [ ] Elijah Fed by Ravens — 1 Kings 17:1–7
 - [ ] The Widow of Zarephath — 1 Kings 17:8–24
@@ -921,6 +944,16 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[The Poor and the Vulnerable]] — *I exalted you out of the dust* (16:2)
 - [[Retribution]] — *and because he struck him* (16:7)
 - [[Burial and the Grave]] — no burial for Nadab; the dogs and the birds; *buried in Tirzah* (15:28–31; 16:4, 6)
+- [[Kingship and Empire]] — three reigns; *Omri, the captain of the army, king … that day in the camp*; a new capital
+  (16:8–28)
+- [[Judgment]] and [[Prophecy and Vision]] — *Zimri destroyed all the house of Baasha, according to Yahweh's word*
+  (16:12)
+- [[Idolatry]], [[Sin]], and [[Vanity]] — *to provoke Yahweh … to anger with their vanities* (16:13, 26)
+- [[Retribution]] — *burned the king's house over him with fire, and died, for his sins* (16:18–19)
+- [[War]] and [[Strife and Peacemaking]] — Gibbethon and Tirzah besieged; *the people of Israel were divided into two
+  parts* (16:15–22)
+- [[Wealth and Possessions]] — *the hill Samaria … for two talents of silver* (16:24)
+- [[Burial and the Grave]] — no burial for Elah or Zimri; Omri *buried in Samaria* (16:14, 20, 28)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1084,6 +1117,15 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jehu (son of Hanani)]] — the word against Baasha (16:1–4, 7)
 - [[Elah (son of Baasha)]] — *reigned in his place* (16:6)
 - [[Issachar]] — Baasha's tribe (15:27)
+- [[Elah (son of Baasha)]] — two years; killed while drunk in Arza's house (16:8–14)
+- [[Zimri (king of Israel)]] — *captain of half his chariots*; seven days; dies in the burning palace (16:9–20)
+- [[Arza]] — *over the household in Tirzah* (16:9)
+- [[Jehu (son of Hanani)]] — his word against Baasha fulfilled (16:12)
+- [[Omri (king of Israel)]] — made king in the camp; twelve years; builds Samaria; *evil … above all who were before
+  him* (16:16–28)
+- [[Tibni]] — *the son of Ginath*; followed by half the people (16:21–22)
+- [[Shemer (of Samaria)]] — *the owner of the hill* (16:24)
+- [[Ahab (son of Omri)]] — *reigned in his place* (16:28)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1175,3 +1217,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Geba]] and [[Mizpeh]] — built from Ramah's stones (15:22)
 - [[Gibbethon]] — *which belonged to the Philistines*, besieged by Israel; Nadab killed there (15:27)
 - [[Tirzah (city)]] — Baasha's capital and grave (15:33; 16:6)
+- [[Tirzah (city)]] — Elah killed there; Zimri's seven days; the king's house burned; Omri's first six years (16:8–23)
+- [[Gibbethon]] — the army in the camp makes Omri king and leaves the siege (16:15–17)
+- [[Samaria]] — bought from Shemer, built, and named; Omri's grave (16:24, 28)

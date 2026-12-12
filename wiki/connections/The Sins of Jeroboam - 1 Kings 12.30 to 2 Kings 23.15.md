@@ -14,7 +14,8 @@ tags: [connection]
   has made Israel to sin*
 - [[Nadab and Baasha of Israel]] — **1 Kings 15:26, 30, 34; 16:2** — the formula in the verdicts on Nadab and Baasha and
   in Jehu son of Hanani's word
-- **1 Kings 16:19, 26; 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that follow
+- [[Elah, Zimri, and Omri]] — **1 Kings 16:13, 19, 26** — *the sins of Baasha, and the sins of Elah*; Zimri's and Omri's verdicts
+- **1 Kings 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that follow
 - **2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
   28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
@@ -84,3 +85,14 @@ measures a man of another house by him: Baasha *walked in the way of Jeroboam, a
 word to Baasha moves the phrase from Jeroboam to Baasha himself, *you … have made my people Israel to sin* (16:2). From
 the second dynasty on, *the way of Jeroboam* is not a family inheritance but a royal one. Source: stored WEB 1 Kings
 15:26–34; 16:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 16:8–28 — the formula without the deeds
+
+Zimri reigned seven days, and his only recorded acts are a murder, a massacre, and a fire; yet he dies *for his sins
+which he sinned in doing that which was evil in Yahweh's sight, in walking in the way of Jeroboam, and in his sin
+which he did, to make Israel to sin* (16:19). The formula does not need him to have built or kept a calf; it measures
+the king by the system he took over. Omri *walked in all the way of Jeroboam the son of Nebat* (16:26), the first
+verdict with *all*, and the written text (ketiv) reads *his sins* in the plural where the reading tradition (qere) has
+*his sin*. Elah is given no verdict, but *the sins of Elah* are counted with his father's (16:13). See
+[[Elah, Zimri, and Omri]] and [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source:
+stored WEB 1 Kings 16:13–26. Hebrew WLC, 2026-12-11.

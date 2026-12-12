@@ -11,6 +11,8 @@ A prince of a fathers’ house among the Simeonites, named after his death (Numb
 Cozbi before Moses and the weeping congregation; Phinehas follows and kills them both (6–8). The
 text does not narrate his words or motive.
 
+Not [[Zimri (king of Israel)]], who killed Elah and reigned seven days in Tirzah (1 Kings 16:9–20).
+
 ## Timeline / key events
 
 - Numbers 25:1–18 — A prince of a fathers’ house among the Simeonites, named after his death (Numbers 25:14).
@@ -24,6 +26,7 @@ text does not narrate his words or motive.
 - [[Salu]] — his father.
 - [[Cozbi]] — the Midianite woman killed with him.
 - [[Phinehas (son of Eleazar)]] — kills him.
+- [[Zimri (king of Israel)]] — a different man of the same name (1 Kings 16)
 
 ## Themes associated
 

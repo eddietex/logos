@@ -84,3 +84,13 @@ anger, says it: *Who struck Abimelech the son of Jerubbesheth? Didn't a woman ca
 wall, so that he died at Thebez?* (2 Samuel 11:21). The armor bearer's sword does not enter the retelling. See
 [[Who Struck Abimelech - Judges 9.53 and 2 Samuel 11.21]] and [[David and Bathsheba]]. Source: stored WEB Judges 9:53–54;
 2 Samuel 11:21.
+
+### 1 Kings 16:18 — Zimri, a third
+
+A third man who ruled in Israel dies by his own act at the moment of defeat. Abimelech asked his armor bearer to kill
+him; Saul fell on his own sword; Zimri, when *the city was taken*, *went into the fortified part of the king's house,
+and burned the king's house over him with fire, and died* (16:18). Abimelech feared what men would say, and Saul what
+the uncircumcised would do; Zimri is given no words and no reason. He has no armor bearer and asks no one. Ahithophel,
+a counsellor and not a king, *hanged himself* when his counsel was not followed (2 Samuel 17:23, stored WEB). See
+[[Elah, Zimri, and Omri]] and [[We Will Burn Your House - Judges 12.1, 14.15, and 15.6]]. Source: stored WEB Judges
+9:54; 1 Samuel 31:4; 2 Samuel 17:23; 1 Kings 16:18.

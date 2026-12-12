@@ -66,6 +66,13 @@ third year*; Baasha begins *in the third year of Asa* and reigns twenty-four (15
 given again from Israel's side in the same words, *There was war between Asa and Baasha king of Israel all their days*
 (15:32; compare 15:16). See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:16, 25–33.
 
+### *In the twenty-seventh year of Asa* — 1 Kings 16:8–28
+
+Three more reigns of Israel are dated by his years: Elah from his twenty-sixth (16:8), Zimri's seven days in his
+twenty-seventh (16:10, 15), and Omri from his thirty-first (16:23); Ahab will begin in his thirty-eighth (16:29,
+stored WEB). By the time Omri reigns alone Asa has outlived four kings of Israel and two of its houses. See
+[[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 16:8–29.
+
 ## Timeline / key events
 
 - Succeeds his father Abijam in Jeroboam's twentieth year — 1 Kings 15:8–10, [[Abijam and Asa of Judah]]
@@ -85,6 +92,7 @@ given again from Israel's side in the same words, *There was war between Asa and
 - [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:25, 28, 32–33; the synchronisms of Nadab and Baasha.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:8, 10, 15, 23; the synchronisms of Elah, Zimri, and Omri.
 
 ## Related people
 

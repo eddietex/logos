@@ -1513,6 +1513,17 @@ when the house is being sentenced. See [[Conspired Against Him - The Coups of Ki
 [[Prince over My People - Nagid from Saul to Hezekiah]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *King over Israel that day in the camp* — 1 Kings 16:8–28
+
+Three kings in twenty-one verses, and three ways to the throne. Elah inherits it (16:6, 8); Zimri, *captain of half
+his chariots*, takes it by conspiracy and holds it seven days (16:9–15); and the army at Gibbethon makes its own
+commander king — *all Israel made Omri, the captain of the army, king over Israel that day in the camp* (16:16). Then
+for the first time the north has two claimants and no king: *half of the people followed Tibni the son of Ginath, to
+make him king; and half followed Omri*, until *Tibni died, and Omri reigned* (16:21–22). No prophet designates any of
+them. Omri moves the capital from Tirzah to a hill he buys and names Samaria (16:23–24), and the house he founds is
+judged *above all who were before him* (16:25). See [[Elah, Zimri, and Omri]] and
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1862,6 +1873,8 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:1–24; the first synchronisms; the queen mother removed *from being queen*; *No one was exempted*.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7; the first northern verdicts; the first change of dynasty; *prince
   over my people Israel*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:8–28; a king made by the army in the camp; *half of the people followed
+  Tibni*; Samaria built.
 
 ## Related themes
 

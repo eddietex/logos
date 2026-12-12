@@ -476,6 +476,14 @@ it (16:1–4). The narrator gives the word twice, before and after Baasha's deat
 [[Jehu (son of Hanani)]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *According to Yahweh's word … by Jehu the prophet* — 1 Kings 16:12
+
+Jehu son of Hanani's word against Baasha is fulfilled on his son: *Thus Zimri destroyed all the house of Baasha,
+according to Yahweh's word, which he spoke against Baasha by Jehu the prophet* (16:12), the formula of Ahijah's
+fulfilment at 15:29. Nothing else in the twenty-one verses is prophetic: no prophet speaks, and none designates Zimri,
+Tibni, or Omri. The second northern house falls by a prophet's word; the third rises without one. See
+[[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -751,6 +759,8 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:5–18; the prophet told beforehand, and the child's death as the
   sign.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:29; 16:1–7; Ahijah's word fulfilled; Jehu son of Hanani's word.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:12; Jehu son of Hanani's word fulfilled; no prophet for Zimri, Tibni, or
+  Omri.
 
 ## Related themes
 

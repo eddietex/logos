@@ -880,6 +880,16 @@ instrument of a just sentence is judged for his own act. See
 [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *For his sins which he sinned* — 1 Kings 16:18–19
+
+Zimri does to Baasha's house what Baasha did to Jeroboam's, and unlike Baasha he does not survive it: within seven
+days the army besieges Tirzah, and *he went into the fortified part of the king's house, and burned the king's house
+over him with fire, and died, for his sins which he sinned* (16:18–19). The narrator gives the reason as the sins of
+Jeroboam's way, not the murder; the closing formula supplies the murder, *his treason that he committed* (16:20).
+Jezebel will throw his name at the next conspirator (2 Kings 9:31, WEB checked). See [[Elah, Zimri, and Omri]],
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]], and
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]. Source: stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1244,6 +1254,8 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31–34; *Yahweh will return his blood on his own head*.
 - [[The Death of Shimei]] — 1 Kings 2:44; *Yahweh will return your wickedness on your own head*.
 - [[Nadab and Baasha of Israel]] — 1 Kings 16:7; *and because he struck him*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:18–20; Zimri dies in the fire *for his sins*; *his treason that he
+  committed*.
 
 ## Related themes
 

@@ -53,11 +53,21 @@ See [[Nadab and Baasha of Israel]], [[Conspired Against Him - The Coups of Kings
 [[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]], and
 [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
 
-Ahead, not yet ingested: Zimri *destroyed all the house of Baasha, according to Yahweh's word, which he spoke against
-Baasha by Jehu the prophet* (16:11–13, stored WEB).
+The word is fulfilled on his son: see the section below.
 
 Source: stored WEB Joshua 11:14; 1 Samuel 2:8; 1 Kings 14:10–11; 15:25–16:13. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
+
+### *Zimri destroyed all the house of Baasha* — 1 Kings 16:11–13
+
+Two years after his burial his son Elah is killed by Zimri, and *as soon as he sat on his throne, he attacked all the
+house of Baasha. He didn't leave him a single one who urinates on a wall among his relatives or his friends. Thus
+Zimri destroyed all the house of Baasha, according to Yahweh's word, which he spoke against Baasha by Jehu the
+prophet, for all the sins of Baasha, and the sins of Elah his son* (16:11–13). What he did to Jeroboam's house is done
+to his, by the same means — an officer's conspiracy against a son in his second year — and it is credited, as his was,
+to a prophet's word. Jehu's sentence is fulfilled in its first half; the dogs and the birds of 16:4 are not reported.
+See [[Elah, Zimri, and Omri]] and [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]].
+Source: stored WEB 1 Kings 16:4, 8–14.
 
 ## Timeline / key events
 
@@ -67,6 +77,8 @@ Source: stored WEB Joshua 11:14; 1 Samuel 2:8; 1 Kings 14:10–11; 15:25–16:13
   [[Nadab and Baasha of Israel]]
 - Reigns twenty-four years in Tirzah, *in the way of Jeroboam*; Jehu son of Hanani's word against his house; buried in
   Tirzah — 1 Kings 15:33–16:7, [[Nadab and Baasha of Israel]]
+- His house destroyed by Zimri in his son's second year, *according to Yahweh's word* — 1 Kings 16:11–13,
+  [[Elah, Zimri, and Omri]]
 
 ## Appears in
 
@@ -79,6 +91,8 @@ Source: stored WEB Joshua 11:14; 1 Samuel 2:8; 1 Kings 14:10–11; 15:25–16:13
 - [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
 - [[Prince over My People - Nagid from Saul to Hezekiah]]
 - [[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]]
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:11–13; *Zimri destroyed all the house of Baasha*.
+- [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]
 
 ## Related people
 
@@ -90,6 +104,7 @@ Source: stored WEB Joshua 11:14; 1 Samuel 2:8; 1 Kings 14:10–11; 15:25–16:13
 - [[Elah (son of Baasha)]] — his son and successor (16:6)
 - [[Ahijah the Shilonite]] — whose word he fulfils (15:29)
 - [[Issachar]] — his tribe (15:27)
+- [[Zimri (king of Israel)]] — who destroys his house (16:11–12)
 
 ## Themes associated
 

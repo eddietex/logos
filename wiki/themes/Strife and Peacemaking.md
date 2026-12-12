@@ -628,6 +628,15 @@ life* (15:6), *between Asa and Baasha king of Israel all their days* (15:16). Ch
 quiet ten years* and *no more war to the thirty-fifth year* (2 Chronicles 14:1; 15:19, WEB checked); flagged on
 [[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]]. See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *Divided into two parts* — 1 Kings 16:21–22
+
+*Then the people of Israel were divided into two parts: half of the people followed Tibni the son of Ginath, to make
+him king; and half followed Omri* (16:21). The kingdom that had divided from Judah now divides within itself; *half*
+is said three times in one verse. It ends without a settlement — *the people who followed Omri prevailed … so Tibni
+died, and Omri reigned* (16:22) — and the text does not say how long it lasted or how Tibni died. The last *half the
+people of Israel* had been at the Jordan on David's return, just before the men of Israel quarrelled with Judah and
+followed Sheba (2 Samuel 19:40–20:2). See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -850,6 +859,7 @@ quiet ten years* and *no more war to the thirty-fifth year* (2 Chronicles 14:1; 
 - [[The Kingdom Divided]] — 1 Kings 12:16–24; *You shall not go up or fight against your brothers*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:30; *There was war between Rehoboam and Jeroboam continually*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:6, 16; *war … all their days* between the two kingdoms.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:21–22; *half of the people followed Tibni … and half followed Omri*.
 
 ## Related themes
 

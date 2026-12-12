@@ -158,6 +158,15 @@ name then becomes a standard for other houses: Baasha *walked in the way of Jero
 will make your house like the house of Jeroboam the son of Nebat* (16:3, 7). See [[Nadab and Baasha of Israel]] and
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *All the way of Jeroboam* — 1 Kings 16:19, 26
+
+His way is the measure for Zimri, who reigned seven days, *in walking in the way of Jeroboam, and in his sin which he
+did, to make Israel to sin* (16:19), and for Omri, who *walked in all the way of Jeroboam the son of Nebat* (16:26),
+with *all* added. Omri is also judged *above all who were before him* (16:25), the comparison Ahijah first made of
+Jeroboam: *you have done evil above all who were before you* (14:9). See [[Elah, Zimri, and Omri]] and
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 14:9;
+16:19–26.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -213,6 +222,8 @@ will make your house like the house of Jeroboam the son of Nebat* (16:3, 7). See
 - [[Abijam and Asa of Judah]] — 1 Kings 15:1, 6–7, 9; the first synchronisms; *war between Abijam and Jeroboam*.
 - [[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]]
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7; *He didn't leave to Jeroboam any who breathed*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:19, 26; *walked in all the way of Jeroboam the son of Nebat*.
+- [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]
 
 ## Related people
 

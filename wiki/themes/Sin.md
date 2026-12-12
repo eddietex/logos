@@ -936,6 +936,16 @@ A king's sin is measured by the sin he causes in others. See
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *The sins of Baasha, and the sins of Elah his son* — 1 Kings 16:13, 19, 26
+
+The formula of Jeroboam's sin is applied to three more kings. Elah has no verdict of his own, but his sins are counted
+with his father's as the reason his house is destroyed: *for all the sins of Baasha, and the sins of Elah his son,
+which they sinned, and with which they made Israel to sin* (16:13). Zimri, who reigned seven days, receives the full
+verdict, *in walking in the way of Jeroboam, and in his sin which he did, to make Israel to sin* (16:19), measured by
+the system he took over rather than by any act he had time for. Omri *walked in all the way of Jeroboam the son of
+Nebat, and in his sins* (16:26) — *all* added, and the written text's plural *sins*. See [[Elah, Zimri, and Omri]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1263,6 +1273,8 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:22; *Judah did that which was evil in Yahweh's sight … above all that
   their fathers had done*.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:26, 30, 34; 16:2; *with which he made Israel to sin*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:13, 19, 26; *the sins of Baasha, and the sins of Elah*; Zimri's seven-day
+  verdict; *all the way of Jeroboam*.
 
 ## Related themes
 

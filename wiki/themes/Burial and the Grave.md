@@ -442,6 +442,14 @@ his descendants: *The dogs will eat Baasha's descendants who die in the city* (1
 [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *Buried in Samaria* — 1 Kings 16:14, 18, 20, 28
+
+Of the three kings, only the one who dies in peace is buried. Elah's closing formula has no burial (16:14), like
+Nadab's; Zimri dies in the fire of the king's house, which is his pyre, and his formula has none (16:18, 20). *So Omri
+slept with his fathers, and was buried in Samaria* (16:28), the first king buried in the city he built. See
+[[Elah, Zimri, and Omri]] and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source:
+stored WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -592,6 +600,7 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:31; *buried with his fathers in David's city*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:8, 24; Abijam and Asa buried in David's city.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:29–31; 16:4–6; no burial for Nadab; the dogs; Baasha *buried in Tirzah*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:14, 18–20, 28; no burial for Elah or Zimri; Omri *buried in Samaria*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

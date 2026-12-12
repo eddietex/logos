@@ -1389,6 +1389,15 @@ restated from Israel's side, *There was war between Asa and Baasha king of Israe
 [[Gibbethon]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### *They besieged Tirzah* — 1 Kings 16:15–22
+
+The army is *encamped against Gibbethon, which belonged to the Philistines* (16:15), the siege at which Nadab was
+killed, when news of Zimri's coup arrives. It makes Omri king, abandons the Philistine town, and besieges Israel's own
+capital: *Omri went up from Gibbethon, and all Israel with him, and they besieged Tirzah* (16:17). The city is taken
+(16:18), and the war turns inward again: *the people who followed Omri prevailed against the people who followed
+Tibni* (16:22). The only war Kings narrates in these reigns is civil. See [[Elah, Zimri, and Omri]]. Source: stored
+WEB 1 Kings 16:8–28.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1664,6 +1673,7 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
   Jeroboam continually*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:6–7, 16–22; *war … all their days*; Ramah fortified and dismantled.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:27, 32; the siege of Gibbethon; *war … all their days*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:15–22; Gibbethon abandoned; Tirzah besieged and taken; Omri's half prevails.
 
 ## Related themes
 

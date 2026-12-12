@@ -49,3 +49,17 @@ Sources: stored WEB Genesis 23:7–20; 2 Samuel 24:20–24. 1 Chronicles 21:22�
 (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures morphhb), 2026-12-10; occurrence claim covers
 the files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`,
 `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph` only.
+
+### 1 Kings 16:24 — a king buys a capital
+
+*He bought the hill Samaria of Shemer for two talents of silver; and he built on the hill, and called the name of the
+city which he built Samaria, after the name of Shemer, the owner of the hill* (16:24). *Wayyiqen*, *he bought*, the
+verb of Abraham's purchase (Genesis 25:10; 49:30; 50:13), of Jacob's at Shechem (33:19), and of David's (2 Samuel
+24:24). There is no offered gift and no refusal, and no sacred purpose: the ground is for a royal city. The price is
+*kikkərayim kesep*, *two talents of silver* — six thousand shekels by the reckoning of Exodus 38:25–26, where a
+hundred talents and 1,775 shekels make 603,550 half-shekels — against four hundred for Machpelah and fifty for the
+threshing floor. In the WLC *two talents of silver* recurs only at 2 Kings 5:23. Like Ephron and Araunah, the seller
+is named; unlike them, his name is kept in the place, *after the name of Shemer*. See [[Elah, Zimri, and Omri]],
+[[Shemer (of Samaria)]], and [[Samaria]]. Source: stored WEB Genesis 23:16; 25:10; 33:19; 49:30; 50:13; Exodus
+38:25–26; 2 Samuel 24:24; 1 Kings 16:24. WEB 2 Kings 5:23 checked at bible-api.com (`translation=web`), 2026-12-11.
+Hebrew WLC, all 39 files, 2026-12-11.

@@ -94,3 +94,14 @@ Kings 15:25). Nadab's two years run from Asa's second year to his third (15:25, 
 a whole. See [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 15:25–28;
 16:8–10; 22:51. WEB 2 Kings 15:23, 25 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 16:8–29 — Elah, and the count of Omri's twelve years
+
+Elah *began to reign … in the twenty-sixth year of Asa … for two years* and is killed *in the twenty-seventh year*
+(16:8, 10): two years that touch two regnal years of Asa, as Nadab's did (15:25, 28). The same count settles Omri's
+twelve. He *began to reign over Israel* in Asa's thirty-first year *for twelve years* (16:23), and Ahab begins in
+Asa's thirty-eighth (16:29); twelve from the thirty-first would end in the forty-second or forty-third, but twelve
+from the twenty-seventh, when the army made him king (16:15–16), end in the thirty-eighth when the part year is
+counted whole. The wiki takes the twelve years as counted from the camp and the thirty-first year as the end of the
+division with Tibni; this is a reckoning from the text's numbers, not a statement in it. See
+[[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 15:25, 28; 16:8–29.

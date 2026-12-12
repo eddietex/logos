@@ -57,3 +57,14 @@ foxes (15:4–5, *wayyabʿer*, WLC *bāʿar*); the Philistines answer with *śā
 *wayyiśrəpû ʾôtāh wəʾet-ʾābîhā bāʾēš* (15:6, WLC). Then the ropes on Samson's arms become *as flax that
 was burned with fire*, *bāʿărû bāʾēš* (15:14). The chapter's three fires are a field, a house, and a
 binding. See [[Samson Against the Philistines at Lehi]]. Sources: stored WEB Judges 15:4–6, 14; Hebrew WLC, 2026-11-16.
+
+### 1 Kings 16:18 — the threat carried out by the man inside
+
+*When Zimri saw that the city was taken, he went into the fortified part of the king's house, and burned the king's
+house over him with fire, and died* (16:18). The words are Ephraim's threat to Jephthah turned on the speaker: Judges
+12:1 *bêṯəḵā nisrōp̄ ʿāleyḵā bāʾēš*, *your house we will burn over you with fire*; 1 Kings 16:18 *wayyiśrōp̄ ʿālāyw
+ʾeṯ-bêṯ-meleḵ bāʾēš*, *he burned over himself the king's house with fire* (WLC). The same verb, the same *ʿal* with
+the man in the house, the same *bāʾēš*. In Judges the threat comes from outside and is not carried out; in Kings the
+besieger is outside and the man in the house sets the fire himself. See [[Elah, Zimri, and Omri]] and
+[[Draw Your Sword - The Deaths of Abimelech and Saul]]. Source: stored WEB Judges 12:1; 1 Kings 16:18. Hebrew WLC,
+2026-12-11.

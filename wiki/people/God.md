@@ -4401,6 +4401,16 @@ the prince only set over them. The second notice gives his reasons as *all the e
 him* (16:7): the act that fulfilled his word is counted against its doer. See [[Nadab and Baasha of Israel]] and
 [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]]. Source: stored WEB 1 Kings 15:29–16:7.
 
+### *According to Yahweh's word … with their vanities* — 1 Kings 16:8–28
+
+He does not speak in these twenty-one verses. The only word of his in them is the one being fulfilled: *Zimri
+destroyed all the house of Baasha, according to Yahweh's word, which he spoke against Baasha by Jehu the prophet*
+(16:12). He is twice the one provoked, *to provoke Yahweh, the God of Israel, to anger with their vanities* (16:13,
+26), the complaint of the Song of Moses, *They have provoked me to anger with their vanities* (Deuteronomy 32:21). No
+prophet designates Zimri, Tibni, or Omri; the army and the people make the kings. See [[Elah, Zimri, and Omri]] and
+[[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored
+WEB Deuteronomy 32:21; 1 Kings 16:8–28.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5299,6 +5309,8 @@ him* (16:7): the act that fulfilled his word is counted against its doer. See [[
 - [[The Kingdom Divided]] — 1 Kings 12:15, 22–24; *a thing brought about from Yahweh*; *this thing is from me*.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:29–16:7; *I exalted you out of the dust, and made you prince over my
   people Israel*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:12–13, 19, 25–26; *according to Yahweh's word*; provoked *with their
+  vanities*.
 
 ## Related people
 

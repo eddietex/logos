@@ -188,6 +188,17 @@ comparison passages identified on that page.
 
 *Don't turn away to go after vain things which can't profit or deliver, for they are vain* (12:21). The word is *tōhû*, the *formless* of Genesis 1:2 and the *waste* of Deuteronomy 32:10; in the WLC of Genesis–2 Samuel those are its only other occurrences. Vanity here is measured by function: what cannot *profit* or *deliver*. See [[Samuel's Farewell Address]]. Source: stored WEB 1 Samuel 12.
 
+### *Hăḇālîm* as idols — 1 Kings 16:13, 26
+
+The word of Ecclesiastes' refrain appears in Kings as a name for idols: Baasha, Elah, and Omri *provoke Yahweh, the
+God of Israel, to anger with their vanities*, *bəhaḇlêhem* (16:13, 26). The usage is the Song of Moses', *They have
+provoked me to anger with their vanities* (Deuteronomy 32:21), and Jeremiah's, *Why have they provoked me to anger
+with their engraved images, and with foreign idols?* (Jeremiah 8:19, WEB checked; the WEB renders *hăḇālîm* there as
+*idols*). The same word that Ecclesiastes uses of all labour under the sun is here the thing a king puts in God's
+place: breath that cannot answer. See [[Elah, Zimri, and Omri]] and
+[[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored
+WEB 1 Kings 16:8–28.
+
 ## Key passages
 
 - [[The End of the Matter]] — Ecclesiastes 12:9–14; The refrain remains beside truthful teaching, obedience, and judgment.
@@ -227,6 +238,7 @@ comparison passages identified on that page.
 
 - [[Vanity of Vanities]] — Ecclesiastes 1:1–11; the opening verdict and its illustrations.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:21; *tōhû*, *which can't profit or deliver*.
+- [[Elah, Zimri, and Omri]] — 1 Kings 16:13, 26; *heḇel* as a name for idols.
 
 ## Related themes
 

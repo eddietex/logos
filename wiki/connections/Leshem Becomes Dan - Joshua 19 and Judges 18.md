@@ -63,3 +63,10 @@ named Mahaneh Dan (12); Micah's image, ephod, teraphim, and Levite taken on the 
 what they choose to tell. See [[The Danite Migration]] and
 [[Searched Out, Struck, and Burned - Deuteronomy 13 and Laish]]. Source: stored WEB Joshua 19:47; Judges
 18:1–31.
+
+### 1 Kings 16:24 — Samaria, after the name of Shemer
+
+A later city named after a man: Omri *called the name of the city which he built Samaria, after the name of Shemer,
+the owner of the hill*, *ʿal šem-šemer* (16:24, WLC). The Danites named Laish for their forefather (Judges 18:29);
+Omri names his capital for the man he bought the hill from, not for himself. See [[Elah, Zimri, and Omri]] and
+[[Samaria]]. Source: stored WEB Judges 18:29; 1 Kings 16:24.

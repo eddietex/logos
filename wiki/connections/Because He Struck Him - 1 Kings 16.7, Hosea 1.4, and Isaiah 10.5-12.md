@@ -54,3 +54,14 @@ use Yahweh makes of it.
 Sources: stored WEB 1 Kings 15:29–34; 16:1–7. WEB 2 Kings 9:7; 10:29–30; Hosea 1:1, 4; Isaiah 10:5–7, 12 checked at
 bible-api.com (`translation=web`), 2026-12-11. Hebrew of 1 Kings 16:7 from the Westminster Leningrad Codex
 (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Kings 16:11–20 — the next agent
+
+Zimri does to Baasha's house what Baasha did to Jeroboam's, and the narrator credits it in the same way: *Thus Zimri
+destroyed all the house of Baasha, according to Yahweh's word, which he spoke against Baasha by Jehu the prophet*
+(16:12). This time no second notice counts the act against its doer; instead the doer dies within the week, *for his
+sins which he sinned … in walking in the way of Jeroboam* (16:18–19), and his formula records *his treason that he
+committed* (16:20). The text does not say his death is the penalty for the massacre. Jezebel draws the conclusion for
+Jehu son of Nimshi: *Do you come in peace, Zimri, you murderer of your master?* (2 Kings 9:31, WEB checked). See
+[[Elah, Zimri, and Omri]] and [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]. Source: stored WEB
+1 Kings 16:11–20. WEB 2 Kings 9:31 checked at bible-api.com (`translation=web`), 2026-12-11.
