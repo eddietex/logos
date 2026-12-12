@@ -205,8 +205,8 @@ on Joseph's Egyptian marriage. See [[Wealth and Possessions]], [[Kingship and Em
 - **Ruth 1:1** — *"there was a famine in the land"*, and a family goes to Moab. **The book that opens the
   same way Genesis 12 does, and ends with a great-grandson named David.**
 - **2 Samuel 21:1; 24:13** — famine as a stated judgment, which Genesis never does.
-- **1 Kings 17–18** — Elijah's drought, a widow's jar that does not run out, and **the one famine
-  Scripture answers by multiplying food instead of storing it.**
+- **1 Kings 17–18** — Elijah's drought ([[Elijah Fed by Ravens]], [[The Widow of Zarephath]]), a widow's jar that does
+  not run out, and **the one famine Scripture answers by multiplying food instead of storing it.**
 - **2 Kings 4:38–44; 6:25** — famine in Elisha's ministry, down to the price of a donkey's head.
 - **Amos 8:11** — *"not a famine of bread, nor a thirst for water, but of hearing Yahweh's words"* — **the
   metaphor's sharpest use.**
@@ -329,6 +329,16 @@ land* (17:7). *Kilkēl*, *sustain*, is again the verb (17:4), Joseph's in Egypt'
 [[Meat in the Evening, Bread in the Morning - Exodus 16.8-12 and 1 Kings 17.6]]. Source: stored WEB Exodus 16:8, 12;
 Deuteronomy 11:17; 1 Kings 8:35; 17:1–7.
 
+### *The jar of meal will not run out* — 1 Kings 17:12–16
+
+The drought sworn in Samaria reaches Sidon: a widow is gathering sticks to bake *a handful of meal* and *a little oil*
+*for me and my son, that we may eat it, and die* (17:12). Elijah's word is not that the famine will end but that her
+supply will not: *The jar of meal will not run out, and the jar of oil will not fail, until the day that Yahweh sends
+rain on the earth* (17:14). *Ḥāsēr*, *fail* or *lack*, is the wilderness verb, *You have lacked nothing* (Deuteronomy
+2:7). Joseph stored grain against famine; here a little is kept from running out. See [[The Widow of Zarephath]] and
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB 1 Kings 17:8–24.
+Deuteronomy 2:7.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -431,6 +441,8 @@ Deuteronomy 11:17; 1 Kings 8:35; 17:1–7.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:35–40; *the sky is shut up, and there is no rain*; famine,
   pestilence, blight, mildew, locust.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1–7; no dew nor rain; the ravens' bread and meat; the brook dried up.
+- [[The Widow of Zarephath]] — 1 Kings 17:12–16; *that we may eat it, and die*; the jar of meal and the jar of oil
+  that do not fail.
 
 ## Related themes
 

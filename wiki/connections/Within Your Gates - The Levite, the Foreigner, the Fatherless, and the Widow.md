@@ -97,3 +97,10 @@ Deuteronomy 24:14–21.
 into the calendar — the yearly feasts, the harvest, and the third-year tithe — and into the
 household's own worship. The landless Levite stands among them, which ties [[Priesthood]] to the
 same provision. See also [[Land and Sojourning]].
+
+### A widow at the gate of a foreign city — 1 Kings 17:10
+
+The law's widow is *within your gates* to be fed (Deuteronomy 14:29). At Zarephath Elijah finds *a widow … gathering
+sticks* *at the gate of the city* (1 Kings 17:10), and she is commanded to feed him (17:9). The provision runs the
+other way, from a foreign widow to Israel's prophet, and returns to her: *she, and he, and her house, ate many days*
+(17:15). See [[The Widow of Zarephath]]. Source: stored WEB Deuteronomy 14:29; 1 Kings 17:9–15.

@@ -1,0 +1,59 @@
+---
+type: connection
+subtype: typology
+tags: [connection]
+---
+# The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4
+
+## Passages involved
+
+- [[The Widow of Zarephath]] — **1 Kings 17:8–24** — Elijah, a widow's jar of meal and jar of oil that do not fail,
+  and her son revived in the upper room (stored WEB)
+- **2 Kings 4:1–7** *(not yet ingested; WEB checked)* — Elisha and a prophet's widow: *a pot of oil* poured into
+  borrowed containers until *the oil stopped flowing*
+- **2 Kings 4:8–37** *(not yet ingested; WEB checked)* — Elisha and the Shunammite: a roof room with *a bed*, a son
+  promised, dead, laid *on the man of God's bed*, and revived
+
+## Analysis
+
+**The same two stories, in the same order.** Kings tells Elijah's provision and raising as one pericope, and Elisha's
+as two stories back to back in a single chapter:
+
+| | **Elijah** (1 Kings 17) | **Elisha** (2 Kings 4) |
+|---|---|---|
+| **the woman** | a widow of Sidon, a stranger | first a prophet's widow in Israel; then a *prominent woman* of Shunem, married |
+| **the want** | the last meal before death (17:12) | a creditor taking her two children (4:1) |
+| **the vessel** | *kad* and *ṣappaḥaṯ*, meal and oil | *a pot of oil*, and *empty containers* |
+| **the end of the supply** | *until the day that Yahweh sends rain* (17:14) | *There isn't another container. Then the oil stopped flowing* (4:6) |
+| **the room** | *the room where he stayed … his own bed* (17:19) | *a little room on the roof … a bed, a table, a chair, and a lamp stand* (4:10) |
+| **the son** | hers already; sick until no breath was left (17:17) | promised by the prophet, born, and dead *on her knees* (4:16–20) |
+| **the mother** | accuses the prophet (17:18) | rides to Carmel and *caught hold of his feet* (4:27) |
+| **the prophet's act** | *stretched himself on the child three times* and prayed aloud (17:21) | sends his staff first; then prays, lies on him *mouth on his mouth*, walks, stretches out again (4:29–35) |
+| **the sign of life** | *he revived* (17:22) | *the child's flesh grew warm … sneezed seven times … opened his eyes* (4:34–35) |
+| **the giving back** | *delivered him to his mother … Behold, your son lives* (17:23) | *Take up your son* (4:36) |
+| **the confession** | *Now I know that you are a man of God* (17:24) | — (she *fell at his feet*, 4:37) |
+
+**The words.** *ʿĂliyyâ*, *room on the roof*, and *miṭṭâ*, *bed*, stand in one verse of the WLC only at 1 Kings 17:19
+and 2 Kings 4:10. The prophets' bodily acts are named with different verbs: Elijah's *wayyiṯmōḏēḏ* (*māḏaḏ*,
+*measure*, its only reflexive form in the WLC) and Elisha's *wayyiḡhar* (*gāhar*, *crouch*), which is used elsewhere
+only of Elijah on Carmel (1 Kings 18:42; 2 Kings 4:34, 35). The narrator does not let the two scenes be the same
+scene.
+
+**Where they differ.** The second story is longer and harder: Elisha does not know at first (*Yahweh has hidden it
+from me*, 4:27), his staff fails (4:31), and the raising takes two attempts. The Shunammite is not a widow and not a
+foreigner; she does not confess. The double portion Elisha asked for (2 Kings 2:9, recalled, not checked) can be seen
+here as a doubling of Elijah's two miracles, though the text does not say so.
+
+## Significance
+
+- It shows Kings shaping Elisha's ministry as a reprise of Elijah's, a pattern that runs through the parted Jordan (2
+  Kings 2:8, 14), the widow's oil, and the raised son (recalled for 2 Kings 2; 2 Kings 4 WEB checked).
+- The pattern continues in the Gospels at Nain, where Jesus raises a widow's only son and *gave him to his mother*
+  (Luke 7:11–17). See [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]].
+- See [[Elijah the Tishbite]], [[Widow of Zarephath (of Elijah's time)]], [[Widow of Zarephath's Son]],
+  [[Signs and Wonders]], [[Life and Death]], and [[The Hope of Resurrection in the Old Testament]].
+
+Sources: stored WEB 1 Kings 17:8–24; 18:42. WEB 2 Kings 4:1–37; Luke 7:11–17 checked at bible-api.com
+(`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files,
+2026-12-11: *ʿăliyyâ* (5944) with *miṭṭâ* (4296) only 1 Kings 17:19; 2 Kings 4:10; *māḏaḏ* (4058) in the hitpolel only
+1 Kings 17:21; *gāhar* (1457) only 1 Kings 18:42; 2 Kings 4:34, 35.

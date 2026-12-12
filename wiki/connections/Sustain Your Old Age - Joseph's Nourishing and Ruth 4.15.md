@@ -12,6 +12,8 @@ tags: [connection]
 - [[The Deaths of Jacob and Joseph]] — Genesis 50:21 *(stored WEB)*
 - [[The Brothers' First Journey to Egypt]] — Genesis 42:38 *(stored WEB)*
 - [[The Birth of Obed]] — Ruth 4:15 *(stored WEB)*
+- [[The Widow of Zarephath]] — **1 Kings 17:9, 21–22** — *I have commanded a widow there to sustain you*; *let this
+  child's soul come into him again* (stored WEB)
 
 ## Analysis
 
@@ -89,3 +91,13 @@ provisioning a prophet in a drought, as it described Joseph in a famine. Obadiah
 Yahweh's hidden prophets *with bread and water* with the same verb (18:4, 13, stored WEB). See
 [[Elijah Fed by Ravens]] and [[Elijah the Tishbite]]. Source: stored WEB 1 Kings 4:7, 27; 17:4, 9; 18:4, 13. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-11.
+
+### *A restorer of life* — 1 Kings 17:9, 21–22
+
+Ruth 4:15 joins two phrases: *He shall be to you a restorer of life*, *mēšîḇ nep̄eš*, *and sustain you in your old
+age*, *ləḵalkēl*. It is the only verse in the WLC with *kilkēl* and *šûḇ* with *nep̄eš* together.
+[[The Widow of Zarephath]] has both, eleven verses apart: Yahweh *commanded a widow there to sustain you* (17:9), and
+Elijah prays *let this child's soul come into him again*, *tāšoḇ … nep̄eš-hayyeleḏ*, and *the soul of the child came
+into him again* (17:21–22). In Ruth a son is born to restore a widow's life; at Zarephath a widow who sustained the
+prophet has her son's life restored. The wiki records the shared words and claims no allusion. Source: stored WEB Ruth
+4:15; 1 Kings 17:9, 21–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

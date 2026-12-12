@@ -505,6 +505,16 @@ own terms, *he went and did according to Yahweh's word* (17:5), as the man of Go
 [[Elijah Fed by Ravens]] and [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]. Source: stored WEB
 1 Kings 13:18–24; 17:1–5, 24; 18:1, 36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Yahweh's word in your mouth is truth* — 1 Kings 17:14–24
+
+Elijah speaks in the messenger's form for the first time, *For Yahweh, the God of Israel says* (17:14), and the
+narrator answers with Kings' fulfilment formula, *according to Yahweh's word, which he spoke by Elijah* (17:16), used
+of Ahijah, Jehu, and Joshua before him (15:29; 16:12, 34). A verse earlier the widow did *according to the saying of
+Elijah* (17:15). The question 17:1–2 left open — *according to my word*, *Yahweh's word came to him* — is answered at
+17:24 by the widow: *Yahweh's word in your mouth is truth*. Deuteronomy's test of a prophet is whether his word
+*follows* (Deuteronomy 18:18, 22); hers is the first verdict on Elijah. See [[The Widow of Zarephath]]. Source: stored
+WEB 1 Kings 17:8–24. Deuteronomy 18:18, 22; 1 Kings 15:29; 16:12, 34.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -785,6 +795,8 @@ own terms, *he went and did according to Yahweh's word* (17:5), as the man of Go
 - [[Ahab King over Israel]] — 1 Kings 16:34; *according to Yahweh's word, which he spoke by Joshua the son of Nun*.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1–5; *but according to my word*; *Yahweh's word came to him*; *he went and did
   according to Yahweh's word*.
+- [[The Widow of Zarephath]] — 1 Kings 17:14–24; *according to Yahweh's word, which he spoke by Elijah*; *Yahweh's
+  word in your mouth is truth*.
 
 ## Related themes
 

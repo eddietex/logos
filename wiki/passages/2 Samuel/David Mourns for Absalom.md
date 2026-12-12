@@ -167,12 +167,13 @@ form to David at Carmel, *now therefore let your enemies, and those who seek evi
 ḵənāḇāl ʾōyəḇeyḵā*, 1 Samuel 25:26), before Nabal was dead; ten days later he was (25:38). The Cushite's wish is said
 over a man already dead, and it says so without the word. Neither runner says *dead*; the second says it by blessing.
 
-**"My son Absalom! My son, my son Absalom!" (18:33; WLC 19:1).** *Wayyirgaz hammeleḵ*, *the king trembled*. *Rāgaz*, *to
-shake*, is Nathan's oracle of a people who *will … be moved no more* (7:10) and the song's *foundations of heaven* that
-*quaked* (22:8); in 1 Samuel it is *the earth* that *quaked* at Michmash (14:15) and Samuel's ghost asking *Why have you disturbed me?*
-(28:15). He goes up *to the room over the gate*, *ʿăliyyaṯ haššaʿar*. *ʿĂliyyâ*, *upper room*, is Eglon's *cool upper
-room* (Judges 3:20–25) and the room into which Elijah carried the widow's dead son, *Give me your son … Behold, your son
-lives* (1 Kings 17:19–23, WEB checked); the wiki records the room and claims nothing from it.
+**"My son Absalom! My son, my son Absalom!" (18:33; WLC 19:1).** *Wayyirgaz hammeleḵ*, *the king trembled*. *Rāgaz*,
+*to shake*, is Nathan's oracle of a people who *will … be moved no more* (7:10) and the song's *foundations of heaven*
+that *quaked* (22:8); in 1 Samuel it is *the earth* that *quaked* at Michmash (14:15) and Samuel's ghost asking *Why
+have you disturbed me?* (28:15). He goes up *to the room over the gate*, *ʿăliyyaṯ haššaʿar*. *ʿĂliyyâ*, *upper room*,
+is Eglon's *cool upper room* (Judges 3:20–25) and the room into which Elijah carried the widow's dead son, *Give me
+your son … Behold, your son lives* (1 Kings 17:19–23; [[The Widow of Zarephath]]); the wiki records the room and
+claims nothing from it.
 
 The lament, as he goes (*bəleḵtô*), in the WLC: *bənî ʾaḇšālôm bənî ḇənî ʾaḇšālôm mî-yittēn mûṯî ʾănî taḥteyḵā
 ʾaḇšālôm bənî ḇənî*. *My son* five times, *Absalom* three. David's other laments are poems in the lament form, for Saul

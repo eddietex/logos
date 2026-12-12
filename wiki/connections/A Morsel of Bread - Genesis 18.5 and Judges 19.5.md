@@ -57,3 +57,12 @@ slaughtered in the house, kneaded flour, and *unleavened bread* (*maṣṣôṯ*
 bread in Genesis 19:3 and Gideon's meal in Judges 6:19). Unlike Mamre's morning departure, Saul eats and walks out *that
 night* (28:25) toward his death. Source: stored WEB Genesis 18:5–7; 19:3; Judges 6:19; 1 Samuel 28:22–25. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### 1 Kings 17:11 — the guest asks for the morsel
+
+At Zarephath the order is reversed: the guest asks for the morsel, *Please bring me a morsel of bread in your hand*
+(17:11), and the host has only enough for a last cake. With *a little water* (17:10) and the *cake* of *meal*
+(17:12–13) the scene uses all three of Abraham's words of Genesis 18:4–6, the only other four-verse window in the WLC
+that does. See [[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]] and
+[[The Widow of Zarephath]]. Source: stored WEB Genesis 18:4–6; 1 Kings 17:10–13. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-11.

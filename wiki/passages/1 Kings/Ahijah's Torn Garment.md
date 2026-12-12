@@ -50,15 +50,15 @@ father; the WEB, rightly by context, renders it *Ephraimite*, and the wiki recor
 Zeredah* for Kings' *between Succoth and Zarethan* (7:46). Whether one place is meant, the text does not say, and the
 wiki does not join them; see [[Zeredah]] and [[Zarethan]].
 
-*A servant of Solomon* — *ʿeḇeḏ lišlōmōh*. Yahweh's sentence said the kingdom would go *to your servant*
-(*ləʿaḇdeḵā*, 11:11); the noun comes back here with a name. *Whose mother's name was Zeruah, a widow* — *wəšēm ʾimmô
-ṣərûʿâ ʾiššâ ʾalmānâ*. In the WLC of Kings a mother is named with *šēm* otherwise only in the opening formula of a king
-of Judah, from Rehoboam's *His mother's name was Naamah the Ammonitess* (14:21, 31) to Zedekiah's (2 Kings 24:18). No
-other king of Israel in Kings has his mother named, and Jeroboam's is named before he is king. *ʾIššâ ʾalmānâ*, *a widow
-woman*, is the description of Hiram the bronze worker's mother, *the son of a widow of the tribe of Naphtali* (7:14),
-and of the woman of Zarephath (17:9–10, not yet ingested); in 1 Kings it stands only in those three places. *Zeruah*
-(*ṣərûʿâ*) stands only here. That the name looks like the root of *ṣāraʿaṯ*, the skin disease, is often noted (reported,
-not adopted); the text makes nothing of it.
+*A servant of Solomon* — *ʿeḇeḏ lišlōmōh*. Yahweh's sentence said the kingdom would go *to your servant* (*ləʿaḇdeḵā*,
+11:11); the noun comes back here with a name. *Whose mother's name was Zeruah, a widow* — *wəšēm ʾimmô ṣərûʿâ ʾiššâ
+ʾalmānâ*. In the WLC of Kings a mother is named with *šēm* otherwise only in the opening formula of a king of Judah,
+from Rehoboam's *His mother's name was Naamah the Ammonitess* (14:21, 31) to Zedekiah's (2 Kings 24:18). No other king
+of Israel in Kings has his mother named, and Jeroboam's is named before he is king. *ʾIššâ ʾalmānâ*, *a widow woman*,
+is the description of Hiram the bronze worker's mother, *the son of a widow of the tribe of Naphtali* (7:14), and of
+the woman of Zarephath (17:9–10, [[The Widow of Zarephath]]); in 1 Kings it stands only in those three places.
+*Zeruah* (*ṣərûʿâ*) stands only here. That the name looks like the root of *ṣāraʿaṯ*, the skin disease, is often noted
+(reported, not adopted); the text makes nothing of it.
 
 *Also lifted up his hand against the king* — *wayyāreym yāḏ bammeleḵ*. *Also* (the WEB's word; the Hebrew has only the
 *and* of the verb) sets him after Hadad and Rezon (11:14–25), but the text does not say that Yahweh *raised him up*, as
@@ -351,7 +351,7 @@ whether *Zeruah* plays on *ṣāraʿaṯ*; Shishak's relation to the Pharaoh of 
   Shishak against Jerusalem
 - [[Nadab and Baasha of Israel]] (1 Kings 15:29) — *the saying of Yahweh, which he spoke by his servant Ahijah the
   Shilonite*
-- 1 Kings 17:9–10 *(not yet ingested; stored WEB)*
+- [[The Widow of Zarephath]] (1 Kings 17:9–10) — *a widow woman*
 - 2 Kings 2:12; 10:29; 17:20–21; 2 Chronicles 4:17; 9:29; 10:2, 15; Nehemiah 4:17; Psalm 81:6; 132:17; Jeremiah 26:21
   *(not yet ingested; WLC, WEB not checked)*
 

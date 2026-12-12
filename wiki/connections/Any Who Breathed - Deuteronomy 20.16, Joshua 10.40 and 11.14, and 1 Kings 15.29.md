@@ -60,3 +60,12 @@ Sources: stored WEB Genesis 2:7; Deuteronomy 20:16–18; Joshua 10:40; 11:11, 14
 Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-11: *nəšāmâ* (5397) with
 *šāʾar* (7604) in Joshua 10:40; 11:14; 1 Kings 15:29; Daniel 10:17 (niphal, of breath remaining in the seer); as the
 object of the hiphil only Joshua 11:14 and 1 Kings 15:29.
+
+### *No breath left in him* — 1 Kings 17:17
+
+The breath that the conquest and Baasha's purge left in no one (Joshua 11:11, *There was no one left who breathed*; 1
+Kings 15:29) is used of one child: the widow of Zarephath's son was sick *until there was no breath left in him*,
+*lōʾ-nôṯrâ-ḇô nəšāmâ* (17:17). *Nəšāmâ* with *nôṯar*, *be left*, is in the WLC only there and at Joshua 11:11. In
+Joshua and 1 Kings 15 no breath is left because a sword has taken it; at Zarephath the breath goes and the *nep̄eš* is
+given back (17:22). See [[The Widow of Zarephath]]. Source: stored WEB Joshua 11:11; 1 Kings 15:29; 17:17, 22. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

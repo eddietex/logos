@@ -662,6 +662,16 @@ in Psalm 113:7, and here. The man raised from the dust is reminded of it in the 
 [[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]].
 See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 
+### A widow and her son at the end of their meal — 1 Kings 17:9–24
+
+The law names the widow among those Yahweh feeds (*He does execute justice for the fatherless and widow, and loves the
+foreigner, in giving him food and clothing*, Deuteronomy 10:18). At Zarephath a foreign widow with a last handful of
+meal is commanded to feed Israel's prophet (17:9–12), and is fed with him; then her only son dies and is given back
+(17:17–23). Elijah's complaint names her by her state, *the widow with whom I am staying* (17:20). Luke takes her as
+the instance of Yahweh's care passing beyond Israel's own widows (Luke 4:25–26, WEB checked). See
+[[The Widow of Zarephath]] and [[Widow of Zarephath (of Elijah's time)]]. Source: stored WEB 1 Kings 17:8–24.
+Deuteronomy 10:18.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -788,6 +798,7 @@ See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:12–13; the third-year tithe given so the four *"eat within your gates, and be filled"*, and declared before Yahweh.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–18; two prostitutes, no witness, heard by the king.
 - [[Nadab and Baasha of Israel]] — 1 Kings 16:2; *I exalted you out of the dust*.
+- [[The Widow of Zarephath]] — 1 Kings 17:9–24; a foreign widow at her last meal; her only son revived.
 
 ## Related themes
 

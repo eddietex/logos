@@ -56,3 +56,13 @@ bible-api.com
 all 39 files, 2026-12-11: *dāraš* with *ḥālâ* only 1 Kings 14:5 and 2 Kings 1:2; *dāraš* with *ḥāyâ* at 2 Kings 1:2;
 8:8;
 Amos 5:4, 6, 14; Psalms 22:27; 69:33.
+
+### The son who lives — 1 Kings 17:17–24
+
+Between Jeroboam's son and Ahaziah's fall stands a sick child for whom no one inquires. The widow of Zarephath's son
+*became sick; and his sickness was so severe that there was no breath left in him* (17:17) — *ḥālâ*, the verb of 1
+Kings 14:1 — but the prophet is already in the house. The mother does not ask what will become of the child; she
+accuses the prophet (17:18). The prophet does not give an oracle; he prays (17:20–21). And the answer is the only one
+in this set that is not death: *Behold, your son lives* (17:23). Jeroboam's wife came home and the child died at the
+threshold (14:17); this mother's son is carried down from the upper room alive. See [[The Widow of Zarephath]] and
+[[Widow of Zarephath's Son]]. Source: stored WEB 1 Kings 14:1–17; 17:17–24.

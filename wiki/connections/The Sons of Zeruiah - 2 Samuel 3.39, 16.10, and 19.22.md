@@ -86,3 +86,13 @@ their fathers, *Abner the son of Ner … and Amasa the son of Jether* (2:32). Th
 was *too hard for me* (2 Samuel 3:39) is killed by David's son at the altar, and David's *May Yahweh reward the evildoer
 according to his wickedness* becomes Solomon's *Yahweh will return his blood on his own head* (1 Kings 2:32). Abishai,
 the other son of Zeruiah, is not mentioned in Kings. Source: stored WEB 2 Samuel 3:39; 1 Kings 2:28–34.
+
+### *What have I to do with you?* elsewhere — 1 Kings 17:18
+
+David's *mah-llî wəlāḵem* has a singular form, *mah-lî wālāḵ*, said in the WLC by Jephthah to Ammon's king (Judges
+11:12), by Elisha to Israel's king (2 Kings 3:13, WEB checked), by Neco to Josiah (2 Chronicles 35:21), and by the
+widow of Zarephath to Elijah: *What have I to do with you, you man of God? You have come to me to bring my sin to
+memory, and to kill my son!* (1 Kings 17:18). Each time it pushes away someone who has come near. David uses it to
+refuse his own men's zeal; the widow uses it to refuse a prophet she thinks has brought death. See
+[[The Widow of Zarephath]]. Source: stored WEB Judges 11:12; 1 Kings 17:18. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-11.

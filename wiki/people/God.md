@@ -4433,6 +4433,17 @@ land* (17:7). The text does not say he sent Elijah to Ahab, only that he provide
 [[Elijah Fed by Ravens]] and [[Meat in the Evening, Bread in the Morning - Exodus 16.8-12 and 1 Kings 17.6]]. Source:
 stored WEB Exodus 16:8, 12; 1 Kings 16:1; 17:1–9; 18:1.
 
+### *I have commanded a widow there to sustain you* — 1 Kings 17:8–24
+
+His word sends Elijah to Zarephath with the ravens' verbs, *I have commanded a widow there to sustain you* (17:9), and
+promises through the prophet that *the jar of meal will not run out, and the jar of oil will not fail, until the day
+that Yahweh sends rain on the earth* (17:14) — the first word in Kings that he will end the drought. It keeps
+*according to Yahweh's word, which he spoke by Elijah* (17:16). A Sidonian swears by him as *Yahweh your God* (17:12).
+Elijah accuses him, *have you also brought evil on the widow … by killing her son?*, and then asks him for the child's
+soul; *Yahweh listened to the voice of Elijah; and the soul of the child came into him again* (17:20–22). The first
+raising of the dead in Scripture is his answer to a prophet's prayer, and the one who confesses *Yahweh's word in your
+mouth is truth* is a foreign widow (17:24). See [[The Widow of Zarephath]]. Source: stored WEB 1 Kings 17:8–24.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5337,6 +5348,8 @@ stored WEB Exodus 16:8, 12; 1 Kings 16:1; 17:1–9; 18:1.
   *Yahweh's word, which he spoke by Joshua*.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1–7; *as Yahweh … lives*; *Yahweh's word came to him*; *I have commanded the
   ravens to feed you there*.
+- [[The Widow of Zarephath]] — 1 Kings 17:8–24; *I have commanded a widow there to sustain you*; the jars kept
+  *according to Yahweh's word*; *Yahweh listened to the voice of Elijah*.
 
 ## Related people
 

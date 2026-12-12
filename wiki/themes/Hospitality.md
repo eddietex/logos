@@ -232,8 +232,8 @@ See [[The Assembly and the Holy Camp]]. Source: stored WEB Deuteronomy 23:1–14
   two hundred loaves; the refusal nearly costs a household its life.
 - **2 Samuel 12:4** — Nathan's parable turns on a traveller who has to be fed, and on the man who
   takes his neighbour's lamb to do it.
-- **1 Kings 17:8–24** — the widow of Zarephath feeds the prophet out of her last handful of meal;
-  Luke 4:25–26 makes her the example of a foreigner receiving what Israel would not.
+- **1 Kings 17:8–24** — the widow of Zarephath feeds the prophet out of her last handful of meal
+  ([[The Widow of Zarephath]]); Luke 4:25–26 makes her the example of a foreigner receiving what Israel would not.
 - **2 Kings 4:8–17** — the Shunammite builds a room on the roof for a passing prophet, and is
   promised a son *"at this season, when the time comes round"* — Genesis 18:14's own idiom.
 - **Job 31:32** — *"the foreigner has not camped in the street, but I have opened my doors to the
@@ -382,6 +382,16 @@ about an angel (13:15–19). At that table the host pronounces his guest's death
 own grave (13:30). Here hospitality is the snare, and refusing it the obedience. See [[The Man of God from Judah]].
 Source: stored WEB 1 Kings 13:1–34.
 
+### *Make me a little cake from it first* — 1 Kings 17:10–15
+
+The guest asks and the host has almost nothing. Elijah asks a widow at Zarephath's gate for *a little water* and *a
+morsel of bread* (17:10–11) — Abraham's words to the three visitors, followed, as at Mamre, by a *cake* of *meal*
+(Genesis 18:4–6). She has *a handful of meal in a jar, and a little oil*, for a last meal with her son (17:12). Told
+*make me a little cake from it first*, she does, and *she, and he, and her house, ate many days* (17:13–15). The
+poorest host in Scripture's hospitality scenes is a foreigner, and her guest is Israel's prophet. See
+[[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]]. Source: stored WEB 1 Kings 17:8–24.
+Genesis 18:4–6.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -481,6 +491,8 @@ Source: stored WEB 1 Kings 13:1–34.
 - [[Solomon's Adversaries]] — 1 Kings 11:18–22; Pharaoh's house, bread, and land for Hadad.
 -  [[The Man of God from Judah]] — 1 Kings 13:7–9, 15–22; *Come home with me, and eat bread*; the forbidden table,
   refused and then accepted.
+- [[The Widow of Zarephath]] — 1 Kings 17:10–15; *a little water … a morsel of bread*; *make me a little cake from it
+  first*.
 
 ## Related themes
 

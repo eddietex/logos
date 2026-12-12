@@ -150,10 +150,11 @@ men speak in Scripture.
   and of the cake and *jar of water* at Elijah's head under the broom tree (1 Kings 19:6, WLC checked). See
   [[Yahweh Doesn't Save with Sword and Spear - 1 Samuel 13.22, 17.47, and Judges 5.8]].
 - ***The jar of water.*** *Ṣappaḥaṯ hammayim* (11, 12, 16, WLC; lemma 6835). Outside these three verses, *ṣappaḥaṯ*
-  occurs in Samuel–Kings only in Elijah's narratives: the widow of Zarephath's *jar of oil* (1 Kings 17:12, 14, 16) and
-  the *jar of water* (*ṣappaḥaṯ mayim*) set *at his head* (*məraʾăšōṯāyw*) in the wilderness (1 Kings 19:6, both WEB
-  and WLC checked). Together the spear and the water jar represent the king's weapon and his life-supply in the desert.
-  In verse 22 David tells Saul to send a young man for the spear and does not mention the jar again.
+  occurs in Samuel–Kings only in Elijah's narratives: the widow of Zarephath's *jar of oil* (1 Kings 17:12, 14, 16;
+  [[The Widow of Zarephath]]) and the *jar of water* (*ṣappaḥaṯ mayim*) set *at his head* (*məraʾăšōṯāyw*) in the
+  wilderness (1 Kings 19:6, both WEB and WLC checked). Together the spear and the water jar represent the king's
+  weapon and his life-supply in the desert. In verse 22 David tells Saul to send a young man for the spear and does
+  not mention the jar again.
 - ***Strike him with the spear to the earth at one stroke, and I will not strike him the second time.*** *ʾAkkennû nāʾ
   baḥănîṯ ûḇāʾāreṣ paʿam ʾaḥaṯ wəlōʾ ʾešneh lô* (8, WLC). Abishai uses *sāḡar* (*God has delivered up*, *siggar*) —
   echoing Saul's verb at Keilah (23:7, 11–12, 20; see [[Delivered Up - Saul's Claim at Keilah and the Hand of God]]).

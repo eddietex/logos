@@ -950,6 +950,16 @@ The first foreign intervention between the two kingdoms is bought by Judah: *Ben
 Damascus* takes Asa's present and strikes Israel's north (15:18–20). The towns he takes are those Assyria will take at
 the beginning of the north's end (2 Kings 15:29, WEB checked). See [[Abijam and Asa of Judah]] and [[Ben Hadad (son of Tabrimmon)]]. Source: stored WEB 1 Kings 15:1–24.
 
+### A widow of Sidon — 1 Kings 17:9–24
+
+Yahweh's word sends his prophet into Sidonian territory, the realm of Jezebel's father (16:31; 17:9). The widow there
+swears by *Yahweh your God* (17:12), and after her son is revived says *Now I know that you are a man of God, and that
+Yahweh's word in your mouth is truth* (17:24) — the first in Kings to call Elijah's word Yahweh's, and a foreigner.
+Her *now I know* stands with Jethro's and Naaman's (Exodus 18:11; 2 Kings 5:15, WEB checked), and Luke pairs her with
+Naaman (Luke 4:25–27). See [[The Widow of Zarephath]] and
+[[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]]. Source: stored WEB 1 Kings 17:8–24.
+Exodus 18:11; 1 Kings 16:31.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1336,6 +1346,7 @@ the beginning of the north's end (2 Kings 15:29, WEB checked). See [[Abijam and 
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–26; Naamah the Ammonitess; *the abominations of the nations*;
   Shishak.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; Ben Hadad of Damascus paid to invade Israel.
+- [[The Widow of Zarephath]] — 1 Kings 17:9–24; a Sidonian widow swears by *Yahweh your God* and confesses his word.
 
 ## Related themes
 

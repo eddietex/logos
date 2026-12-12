@@ -305,6 +305,16 @@ The second and last use of the idiom (after 1 Samuel 24:5): *David's heart struc
 (24:10). No prophet has spoken and no disaster has come; the conscience moves first, and the confession follows on its
 own. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *To bring my sin to memory* — 1 Kings 17:18
+
+When her son stops breathing the widow of Zarephath accuses the prophet: *You have come to me to bring my sin to
+memory, and to kill my son!* (17:18). She names no sin. *Ləhazkîr ʿāwōn*, *to bring iniquity to memory*, is the phrase
+of the suspected wife's offering (Numbers 5:15) and of Ezekiel 21:23–24 and 29:16 — the only five verses in the WLC.
+She reads her son's death as a sentence on a hidden guilt brought to God's notice by a holy man in her house; the text
+does not confirm it, and the son is given back. See
+[[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]]. Source: stored WEB 1 Kings
+17:8–24. Numbers 5:15.
+
 ## Key passages
 - [[Absalom Returns to the King]] — 2 Samuel 14:32; *if there is iniquity in me, let him kill me*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:9, 13; *may the iniquity be on me*; *the king is as one who is guilty*.
@@ -404,6 +414,7 @@ own. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42; *guiltless towards Yahweh, and towards Israel* (22).
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:1–9; the nearest town clears itself by oath of blood it did not shed.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *David's heart struck him after he had counted the people*.
+- [[The Widow of Zarephath]] — 1 Kings 17:18; *You have come to me to bring my sin to memory*.
 
 ## Related themes
 

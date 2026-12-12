@@ -19,6 +19,11 @@ tags: [connection]
   see corruption."*
 - **Psalm 49:15** — *"But God will redeem my soul from the power of Sheol, for he will receive me."*
 - **Psalm 73:23–26** — *"You will guide me with your counsel, and afterward receive me to glory."*
+- **1 Kings 17:17–24** — the widow of Zarephath's son: *Yahweh listened to the voice of Elijah; and the soul of the
+  child came into him again, and he revived* (17:22). The first raising of the dead in Scripture; a return to this
+  life, not a resurrection to a new one, and Hebrews 11:35 counts it among those who *received their dead by
+  resurrection*. See [[The Widow of Zarephath]] and
+  [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]].
 - **Genesis 5:24; 2 Kings 2:11** — Enoch taken, Elijah taken: two men removed from death rather than
   through it. See [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]].
 - **Isaiah 25:8** — *"He has swallowed up death forever!"*

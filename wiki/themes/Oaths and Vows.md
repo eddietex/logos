@@ -912,6 +912,13 @@ WEB checked); Kings narrates an oath. Flagged on [[Elijah Fed by Ravens]]. See
 [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]] and
 [[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Kings 17:1; 18:15. Hebrew WLC, 2026-12-11.
 
+### *As Yahweh your God lives* — 1 Kings 17:12
+
+A Sidonian widow answers Elijah with the oath he swore to Ahab (17:1), but with *your God*: *As Yahweh your God lives,
+I don't have a cake* (17:12). In the WLC the oath in that form is spoken only by her and by Obadiah to Elijah (18:10).
+She swears by a God she calls his, to say she has nothing. See [[The Widow of Zarephath]]. Source: stored WEB 1 Kings
+17:8–24. 1 Kings 18:10.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1191,6 +1198,7 @@ WEB checked); Kings narrates an oath. Flagged on [[Elijah Fed by Ravens]]. See
   Yahweh*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:31–32; an oath sworn before the altar, and Yahweh asked to judge.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; *As Yahweh, the God of Israel, lives, before whom I stand*.
+- [[The Widow of Zarephath]] — 1 Kings 17:12; *As Yahweh your God lives*, a foreigner's oath.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

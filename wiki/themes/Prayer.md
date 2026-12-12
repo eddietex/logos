@@ -678,6 +678,16 @@ and the king's hand was restored to him again* (13:6). The prayer is answered at
 God* shows whose God he takes Yahweh to be, and he does not turn (13:33). See [[The Man of God from Judah]]. Source:
 stored WEB 1 Kings 13:1–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Yahweh listened to the voice of Elijah* — 1 Kings 17:20–22
+
+Elijah *cried to Yahweh* twice over the widow's son. The first cry is a complaint in Moses' and Naomi's verb, *have
+you also brought evil on the widow with whom I am staying, by killing her son?* (17:20; Exodus 5:22; Numbers 11:11;
+Ruth 1:21). The second, after he *stretched himself on the child three times*, is a plea: *Yahweh my God, please let
+this child's soul come into him again* (17:21). *Yahweh listened to the voice of Elijah* (17:22) — the words of
+Numbers 21:3, Joshua 10:14, and Judges 13:9. It is Elijah's first recorded prayer; James's *he prayed earnestly that
+it might not rain* (James 5:17) is not narrated in Kings. See [[The Widow of Zarephath]]. Source: stored WEB 1 Kings
+17:8–24. Exodus 5:22; Numbers 11:11; 21:3; Joshua 10:14; Judges 13:9; Ruth 1:21.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -930,6 +940,8 @@ stored WEB 1 Kings 13:1–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   eight times.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3; *I have heard your prayer*; the answer to the dedication prayer.
 - [[The Man of God from Judah]] — 1 Kings 13:6; *intercede for the favor of Yahweh your God*; the king's hand restored.
+- [[The Widow of Zarephath]] — 1 Kings 17:20–22; *have you also brought evil …?*; *please let this child's soul come
+  into him again*; *Yahweh listened*.
 
 ## Related themes
 

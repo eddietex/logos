@@ -683,6 +683,24 @@ the third year*; James has Elijah pray, where Kings narrates an oath. See [[The 
 [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]], and
 [[Meat in the Evening, Bread in the Morning - Exodus 16.8-12 and 1 Kings 17.6]].
 
+[[The Widow of Zarephath]] (17:8–24) sends Elijah out of Israel to *Zarephath, which belongs to Sidon* — the realm of
+Jezebel's father (16:31) — with the ravens' verbs: *I have commanded a widow there to sustain you* (17:9). He asks her
+for *a little water* and *a morsel of bread*, Abraham's words to his guests (Genesis 18:4–6); she swears *As Yahweh
+your God lives* and shows him *a handful of meal in a jar, and a little oil in a jar*, enough to *eat it, and die*
+(17:12). *The jar of meal will not run out, and the jar of oil will not fail, until the day that Yahweh sends rain on
+the earth*, and it keeps *according to Yahweh's word, which he spoke by Elijah* (17:14–16), Kings' fulfilment formula
+used of Elijah for the first time. Her son's breath fails; she accuses *you man of God* of coming *to bring my sin to
+memory* (17:18), the phrase of the suspected wife's offering (Numbers 5:15); Elijah carries him to the upper room,
+asks Yahweh *have you also brought evil on the widow*, *stretched himself on the child three times*, and prays for his
+soul to return. *Yahweh listened to the voice of Elijah* (17:22), and the widow says *Now I know that you are a man of
+God, and that Yahweh's word in your mouth is truth* (17:24) — the answer to 17:1's *according to my word*, given by a
+Sidonian. Flagged: whether the boy had died (Kings says his breath was gone and his soul returned; Hebrews 11:35
+counts it a resurrection); Joshua 10:14's *no day like that … that Yahweh listened to the voice of a man*. See
+[[Zarephath]], [[Widow of Zarephath (of Elijah's time)]],
+[[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]],
+[[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]], and
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -739,7 +757,7 @@ merge, or reorder them freely.
 - [x] [[Elah, Zimri, and Omri]] — 1 Kings 16:8–28
 - [x] [[Ahab King over Israel]] — 1 Kings 16:29–34
 - [x] [[Elijah Fed by Ravens]] — 1 Kings 17:1–7
-- [ ] The Widow of Zarephath — 1 Kings 17:8–24
+- [x] [[The Widow of Zarephath]] — 1 Kings 17:8–24
 - [ ] Elijah and Obadiah — 1 Kings 18:1–19
 - [ ] Elijah on Mount Carmel — 1 Kings 18:20–40
 - [ ] The Drought Ends — 1 Kings 18:41–46
@@ -998,6 +1016,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   according to my word*; *Yahweh's word came to him* (17:1–2)
 - [[Famine and Plenty]], [[Providence]], and [[Land and Sojourning]] — no dew nor rain; the ravens' bread and meat;
   the brook dried up; *one of the settlers of Gilead* (17:1–7)
+- [[Hospitality]], [[Famine and Plenty]], and [[The Poor and the Vulnerable]] — *a little water … a morsel of bread*;
+  a widow's last handful of meal; the jars that do not fail (17:10–16)
+- [[Life and Death]], [[Prayer]], and [[Signs and Wonders]] — *no breath left in him*; *let this child's soul come
+  into him again*; *Yahweh listened to the voice of Elijah* (17:17–22)
+- [[The Nations]] and [[Faith]] — a Sidonian widow swears by *Yahweh your God* and confesses *Yahweh's word in your
+  mouth is truth* (17:12, 24)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1178,6 +1202,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Abiram (son of Hiel)]] and [[Segub (son of Hiel)]] — his firstborn and his youngest, lost at the foundation and the
   gates (16:34)
 - [[Elijah the Tishbite]] — *one of the settlers of Gilead*; swears the drought; fed by ravens at Cherith (17:1–7)
+- [[Widow of Zarephath (of Elijah's time)]] — feeds Elijah from a last handful; *Now I know that you are a man of God*
+  (17:9–24)
+- [[Widow of Zarephath's Son]] — no breath left in him; revived at Elijah's prayer (17:17–23)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1277,3 +1304,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Bethel]] — Hiel's city (16:34)
 - [[The Brook Cherith]] — *before the Jordan*; Elijah hides and is fed there until it dries (17:3–7)
 - [[Gilead]] — Elijah *one of the settlers of Gilead* (17:1)
+- [[Zarephath]] — *which belongs to Sidon*; the widow's town (17:9–10)
+- [[Sidon (city)]] — the city Zarephath belongs to (17:9)

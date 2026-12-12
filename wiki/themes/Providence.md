@@ -752,6 +752,13 @@ you* (17:9, stored WEB). See [[Elijah Fed by Ravens]] and
 [[Who Provides for the Raven - Job 38.41, Psalm 147.9, and Luke 12.24]]. Source: stored WEB Leviticus 11:15;
 Deuteronomy 14:14; Job 38:41; 1 Kings 17:4–9. WEB Psalm 147:9 checked, 2026-12-11.
 
+### *I have commanded a widow there to sustain you* — 1 Kings 17:9–16
+
+Yahweh repeats to Elijah, of a widow, what he said of the ravens: *I have commanded … to sustain you* (17:4, 9). The
+widow herself knows nothing of a command; she is preparing to die (17:12). The provision arrives through a word obeyed
+— *she went and did according to the saying of Elijah* — and is kept *according to Yahweh's word* (17:15–16). See
+[[The Widow of Zarephath]]. Source: stored WEB 1 Kings 17:8–24.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -981,6 +988,7 @@ Deuteronomy 14:14; Job 38:41; 1 Kings 17:4–9. WEB Psalm 147:9 checked, 2026-12
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23; *Yahweh raised up*; *God raised up*.
 - [[The Kingdom Divided]] — 1 Kings 12:15, 24; *a thing brought about from Yahweh*; *this thing is from me*.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:4–7; *I have commanded the ravens to feed you there*.
+- [[The Widow of Zarephath]] — 1 Kings 17:9–16; *I have commanded a widow there to sustain you*.
 
 ## Related themes
 

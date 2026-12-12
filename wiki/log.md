@@ -36103,3 +36103,90 @@ Psalm 74:15; *miqqēṣ yāmîm* at Genesis 4:3; 2 Samuel 14:26; Jeremiah 13:6; 
 18:4, 13 among its other uses. WEB from the stored books; 2 Kings 1:8; 2:9; 3:14; 5:16; Psalm 74:15; 147:9; Malachi
 4:5; Luke 4:25–26; 12:24; James 5:17–18; Revelation 11:6; 2 Chronicles 7:13; Amos 4:7 checked at bible-api.com
 (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 17.8-24 — The Widow of Zarephath
+
+Unattended run (`/ingest auto`). Created [[The Widow of Zarephath]]: Elijah sent to *Zarephath, which belongs to
+Sidon* — Jezebel's father's realm (16:31) — with the ravens' verbs *ṣiwwîṯî … ləḵalkəleḵā* (17:4, 9); *qāšaš ʿēṣîm*,
+*gathering sticks*, otherwise only of the Sabbath-breaker (Numbers 15:32–33); *a little water*, *a morsel of bread*,
+and *cake* of *meal*, within four verses only here and at Genesis 18:4–6; the oath *As Yahweh your God lives*, only
+hers and Obadiah's (18:10); *kad* and *ṣappaḥaṯ*, the latter in the WLC only in Saul's camp and Elijah's story; meal
+and oil in one verse with Numbers 5:15; *kālâ* and *ḥāsēr* together only at 17:14; the term *until the day that Yahweh
+sends rain*; ketiv/qere in 17:14–15; Kings' fulfilment formula used of Elijah for the first time (17:16); *baʿălaṯ
+habbāyiṯ*, *baʿălâ* otherwise only of the woman of Endor and Nahum 3:4; *no breath left* (*nəšāmâ* + *nôṯar*) only
+here and Joshua 11:11; *mah-lî wālāḵ*; *to bring my sin to memory*, the hiphil of *zāḵar* with *ʿāwōn* in five verses;
+the *ʿăliyyâ* and the bed, together only here and 2 Kings 4:10; Elijah's complaint in Moses' and Naomi's verb;
+*mitgôrēr*, the sojourner; *wayyiṯmōḏēḏ*, the only hitpolel of *māḏaḏ*, against Elisha's *gāhar*; *šûḇ* with *nep̄eš*
+and *kilkēl*, together only in Ruth 4:15; *Yahweh listened to the voice of*; *delivered him to his mother* and Luke
+7:15; *the living one is my son* (3:22) and Jeroboam's son (14:12, 17); *now I know*; *Yahweh's word in your mouth is
+truth* as the answer to 17:1's *according to my word*; Luke 4:25–27 and Hebrews 11:35; 2 Kings 4 as Elisha's double.
+New people: [[Widow of Zarephath (of Elijah's time)]], [[Widow of Zarephath's Son]]. New place: [[Zarephath]]. New
+connections: [[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]],
+[[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]],
+[[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]],
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]], and
+[[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]].
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Elijah the Tishbite]] (new section; the widow removed from *Ahead*; timeline, appears in, related people, themes),
+[[God]] (new section and appears-in); place [[Sidon (city)]] (new section, appears in, related places); themes
+[[Hospitality]] (new section and key passage; the *Beyond* bullet linked), [[Famine and Plenty]] (same),
+[[Providence]], [[The Poor and the Vulnerable]], [[The Nations]], [[Prophecy and Vision]], [[Oaths and Vows]],
+[[Faith]], [[Guilt and Conscience]], [[Prayer]], [[Life and Death]], [[Signs and Wonders]] (new section and key
+passage each); connections [[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]] (passage and section: Ruth
+4:15's two phrases both in 17:9, 21–22), [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]
+(Luke 4:26 section),
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]] (the son who
+lives), [[The Hope of Resurrection in the Old Testament]] (passage bullet),
+[[A Morsel of Bread - Genesis 18.5 and Judges 19.5]], [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]
+(*mah-lî wālāḵ* elsewhere), [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]],
+[[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]],
+[[Who Is Yahweh - Pharaoh's Question and the Knowledge of Yahweh]], and
+[[Within Your Gates - The Levite, the Foreigner, the Fatherless, and the Widow]] (a section each); passages
+[[Elijah Fed by Ravens]], [[Ahijah's Torn Garment]], [[The Suspected Wife]],
+[[David Spares Saul at the Hill of Hachilah]], and [[David Mourns for Absalom]] (forward references to 1 Kings 17:8–24
+replaced with links). Indexes: [[books/index|Books]] (1 Kings 38 / 50); people (Widow of Zarephath and her son new in
+N–Z; Elijah revised in A–E; God in F–M); places (Zarephath new; Sidon revised); twelve theme rows; connections
+(Bringing Iniquity new and Any Who Breathed revised in A–C; He Gave Him new and Hope of Resurrection revised in D–H; A
+Little Water and Now I Know new and A Morsel of Bread, Like the Sidonians revised in I–N; The Oil That Did Not Fail
+new and Sustain, Sky Shut Up, Sons of Zeruiah revised in O–S; Will the Child Recover, Who Is Yahweh, Within Your Gates
+revised in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 614 passages, 568 people, 686 places,
+88 themes, 1282 connections).
+
+Judgment calls: boundary 17:8–24 as planned, the meal-and-oil episode and the raising kept as one pericope because
+they share the house, the woman, and the run of *word* from 17:8 to 17:24, and because 2 Kings 4 retells them as a
+pair. Title as planned; since the passage holds the bare title, the woman's page follows the unnamed-figure
+convention, `Widow of Zarephath (of Elijah's time)`, as `Queen of Sheba (of Solomon's time)` and `Two Mothers (of
+Solomon's time)`; her son gets a page, named like `Bathsheba's First Son`, because he is the first person raised from
+death in Scripture; both file under W. No page for the city gate or the upper room. Connection subtypes:
+`verbal-parallel` for A Little Water and Bringing Iniquity, `thread` for Now I Know, `typology` for The Oil That Did
+Not Fail and He Gave Him. Luke 4:25–27 went onto The Sky Shut Up rather than a page of its own. *Qāšaš ʿēṣîm* with
+Numbers 15, *baʿălâ* with Endor, *yeleḏ* + *ḥāyâ* with Exodus 1:17–18, and *gûr* with *ʾalmānâ* are recorded on the
+passage page only, with no allusion claimed.
+
+Flagged, recorded, and left open: whether the boy had died (Kings: breath gone, soul returned; Hebrews 11:35 counts a
+resurrection; a near-death reading recalled and not adopted); Joshua 10:14's *no day like that … that Yahweh listened
+to the voice of a man* beside 17:22, recorded as a verbal tension and not a contradiction; Luke 4:25–26's contrast
+with Israel's widows, which is Luke's reading and not Kings' statement. No contradiction between pages found.
+Reported, not adopted: Luke 7:15 as a quotation of the Greek of 1 Kings 17:23; the Greek *Sarepta*; Hebrews 13:2 as
+the gloss on Mamre. Outside the text: Zarephath identified with Sarafand between Tyre and Sidon, recalled and not
+checked.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *ṣārəp̄aṯ* (6886) only 1 Kings 17:9, 10; Obadiah 20; *qāšaš*
+(7197) at Exodus 5:7, 12; Numbers 15:32, 33; 1 Kings 17:10, 12; Zephaniah 2:1; *kad* (3537) at Genesis 24 (eight
+verses), Judges 7:16, 19, 20, 1 Kings 17:12, 14, 16; 18:34, Ecclesiastes 12:6; *ṣappaḥaṯ* (6835) only 1 Samuel 26:11,
+12, 16; 1 Kings 17:12, 14, 16; 19:6; *māʿôg* (4580) only 1 Kings 17:12 and Psalm 35:16; *ʿuggâ* (5692) at Genesis
+18:6; Exodus 12:39; Numbers 11:8; 1 Kings 17:13; 19:6; Ezekiel 4:12; Hosea 7:8; *məʿaṭ* + *mayim*, *pat* + *leḥem*,
+and *ʿuggâ* within four verses only Genesis 18:4–6 and 1 Kings 17:10–13; *qemaḥ* + *šemen* only Numbers 5:15; 1 Kings
+17:12, 14, 16; 1 Chronicles 12:41; *ḥay-yhwh ʾĕlōheyḵā* only 1 Kings 17:12; 18:10; *kālâ* + *ḥāsēr* (2637) only 17:14;
+*gešem* + *ʾăḏāmâ* only 17:14 and Jeremiah 14:4; *baʿălâ* (1172) only 1 Samuel 28:7 (twice); 1 Kings 17:17; Nahum 3:4;
+*nəšāmâ* + *yāṯar* only 1 Kings 17:17; Joshua 11:11; *mah-lî wālāḵ* at Judges 11:12; 2 Samuel 16:10; 19:23; 1 Kings
+17:18; 2 Kings 3:13; 2 Chronicles 35:21; hiphil *zāḵar* + *ʿāwōn* only Numbers 5:15; 1 Kings 17:18; Ezekiel 21:28, 29;
+29:16 (by morphology code); *ʿăliyyâ* (5944) + *miṭṭâ* (4296) only 1 Kings 17:19; 2 Kings 4:10; *gûr* + *ʾalmānâ* only
+17:20; *māḏaḏ* (4058) hitpolel only 17:21 (by morphology code); *gāhar* (1457) only 1 Kings 18:42; 2 Kings 4:34, 35;
+*šûḇ* + *nep̄eš* + *kilkēl* only Ruth 4:15; *yeleḏ* + *ḥāyâ* only 1 Kings 17:22; Exodus 1:17, 18; *nāṯan* + *ʾēm* +
+*yeleḏ* only 17:23; *ʿattâ (zeh) yāḏaʿtî* at Genesis 22:12; Exodus 18:11; Judges 17:13; 1 Kings 17:24; Psalm 20:7;
+*hinnēh-nāʾ yāḏaʿtî* at Genesis 12:11; 2 Kings 4:9; 5:15; *dāḇār* + *peh* + *ʾĕmeṯ* only 17:24 and Psalm 119:43. WEB
+from the stored books; 2 Kings 3:13; 4:1–37; 5:15; Obadiah 20; Psalm 20:6; Ezekiel 21:23–24; 29:16; Matthew 10:41;
+Mark 5:7; Luke 4:25–27; 7:11–17; Hebrews 11:35 checked at bible-api.com (`translation=web`), 2026-12-11.
+`scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

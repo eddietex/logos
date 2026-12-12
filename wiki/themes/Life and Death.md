@@ -1253,6 +1253,16 @@ Jeroboam will come to the grave, because in him there is found some good thing t
 house will die and lie unburied (14:11). See [[Ahijah's Word Against Jeroboam]] and [[Abijah (son of Jeroboam)]].
 Source: stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Behold, your son lives* — 1 Kings 17:17–23
+
+The widow's son sickens *until there was no breath left in him* (17:17), the *nəšāmâ* of Genesis 2:7. Elijah prays
+*let this child's soul come into him again* — the *nep̄eš* that departs at death in Genesis 35:18 — and *the soul of
+the child came into him again, and he revived* (17:21–22). *Behold, your son lives* (17:23). It is the first raising
+of the dead in Scripture, and it happens in a foreign widow's upper room. Elsewhere in 1 Kings a mother's son is *the
+dead one* (3:22) or dies at her threshold (14:17). See [[The Widow of Zarephath]], [[Widow of Zarephath's Son]], and
+[[The Hope of Resurrection in the Old Testament]]. Source: stored WEB 1 Kings 17:8–24. Genesis 2:7; 35:18; 1 Kings
+3:22; 14:17.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1784,6 +1794,8 @@ Source: stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-
 - [[The Death of Solomon]] — 1 Kings 11:43; a death told without the verb *died*, without an age, and without a
   deathbed; the length of days promised with an *if* at Gibeon (3:14) is not said to have been given or withheld.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:12–13, 17; the child's death, the sign and the mercy.
+- [[The Widow of Zarephath]] — 1 Kings 17:17–23; *no breath left in him*; *the soul of the child came into him again*;
+  *your son lives*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

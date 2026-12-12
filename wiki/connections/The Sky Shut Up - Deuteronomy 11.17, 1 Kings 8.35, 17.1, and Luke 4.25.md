@@ -68,3 +68,12 @@ of the drought; neither text says. James also says Elijah *prayed* for the droug
   26:19; Deuteronomy 11:16–17; 28:23–24; 1 Kings 8:35–36; 12:28–29; 16:31; 17:1, 7, 9; 18:1, 39–45. WEB 2 Chronicles
   7:13; Amos 4:7; Luke 4:25–26; James 5:16–18; Revelation 11:6 checked at bible-api.com (`translation=web`),
   2026-12-11.
+
+### Luke 4:25–26 and Zarephath
+
+Luke's use is now matched by an ingested passage: *Elijah was sent to none of them, except to Zarephath, in the land
+of Sidon, to a woman who was a widow* (Luke 4:26) is [[The Widow of Zarephath]] (1 Kings 17:8–24). Kings says only
+that Yahweh *commanded a widow there to sustain you* (17:9); that Israel's own widows were passed over is Luke's
+reading. The drought touches her too — she is preparing her last meal (17:12) — and Elijah's word to her sets its
+term: *until the day that Yahweh sends rain on the earth* (17:14). See [[Zarephath]]. Source: stored WEB 1 Kings
+17:9–14. WEB Luke 4:25–26 checked, 2026-12-11.

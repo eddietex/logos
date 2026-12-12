@@ -193,3 +193,11 @@ once: the nations through the Philistine, and Israel, *all this assembly*, which
 afraid* (17:11). *Yēš ʾĕlōhîm*, *there is a God*, occurs as a pair only here in the files checked (WLC). See
 [[David Kills Goliath]]. Source: stored WEB Exodus 9:14; Joshua 4:24; 1 Samuel 17:11, 46–47; Hebrew WLC (OpenScriptures
 morphhb), 2026-11-21.
+
+### *Now I know* — 1 Kings 17:24
+
+Jethro's *Now I know that Yahweh is greater than all gods* (Exodus 18:11) is matched in Kings by a Sidonian widow,
+*Now I know that you are a man of God, and that Yahweh's word in your mouth is truth* (1 Kings 17:24), and by Naaman,
+*See now, I know that there is no God in all the earth, but in Israel* (2 Kings 5:15, WEB checked). See
+[[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]] and [[The Widow of Zarephath]]. Source:
+stored WEB Exodus 18:11; 1 Kings 17:24.

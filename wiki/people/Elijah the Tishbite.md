@@ -46,9 +46,29 @@ dries up, *because there was no rain in the land* (17:7). The drought he announc
 12; Leviticus 25:23; Deuteronomy 11:16–17; 1 Samuel 20:5, 24; 1 Kings 1:2; 8:35; 10:8; 17:1–7; 18:15. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Yahweh's word in your mouth is truth* — 1 Kings 17:8–24
+
+When the brook dries he is sent out of Israel: *Arise, go to Zarephath, which belongs to Sidon, and stay there.
+Behold, I have commanded a widow there to sustain you* (17:9), the verbs of the ravens (17:4). The man who was *one of
+the settlers of Gilead* now lives as a sojourner, *mitgôrēr* (17:20), in a Sidonian widow's house, in the realm of
+Jezebel's father (16:31). He asks her for *a little water* and *a morsel of bread*, a guest's words from Mamre
+(Genesis 18:4–5), and asks to be fed first; for the first time he speaks in the messenger's form, *For Yahweh, the God
+of Israel says*, and promises jars of meal and oil that will not fail *until the day that Yahweh sends rain on the
+earth* (17:13–14). The narrator confirms it with Kings' fulfilment formula, *according to Yahweh's word, which he
+spoke by Elijah* (17:16) — the first time it is used of him. When her son's breath fails she calls him *man of God* as
+an accusation (17:18). He carries the child to his own bed and cries to Yahweh twice: first a complaint in Moses'
+words, *have you also brought evil on the widow with whom I am staying, by killing her son?* (17:20; Exodus 5:22;
+Numbers 11:11), then, after he *stretched himself on the child three times*, a plea, *please let this child's soul
+come into him again* (17:21). *Yahweh listened to the voice of Elijah* (17:22). He gives the boy back, *Behold, your
+son lives*, and the widow answers *Now I know that you are a man of God, and that Yahweh's word in your mouth is
+truth* (17:23–24). The word he swore on his own authority in 17:1 is called Yahweh's for the first time, by a
+foreigner. See [[The Widow of Zarephath]], [[Widow of Zarephath (of Elijah's time)]], [[Zarephath]], and
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB Genesis 18:4–5;
+Exodus 5:22; Numbers 11:11; 1 Kings 16:31; 17:4, 8–24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ### Ahead — not yet ingested
 
-The rest of 1 Kings 17–19 and 21, and 2 Kings 1–2, are his: the widow of Zarephath and her son (17:8–24); Obadiah and
+The rest of 1 Kings 17–19 and 21, and 2 Kings 1–2, are his: Obadiah and
 the contest on Carmel (18); the flight to Horeb (19:1–18), where he asks to die (19:4; see
 [[Take My Life - Moses, Elijah, and Jonah]]); the call of Elisha (19:19–21); Naboth's vineyard (21:17–29); Ahaziah's
 messengers (2 Kings 1); and the whirlwind across the Jordan (2 Kings 2:1–14). Malachi closes the prophets with
@@ -67,11 +87,16 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - Swears to Ahab that there will be no dew or rain *but according to my word* — 1 Kings 17:1, [[Elijah Fed by Ravens]]
 - Sent by Yahweh's word to hide by the brook Cherith; fed by ravens morning and evening — 1 Kings 17:2–6
 - The brook dries up — 1 Kings 17:7
+- Sent to Zarephath; fed by a widow from a jar of meal and a jar of oil that do not fail — 1 Kings 17:8–16,
+  [[The Widow of Zarephath]]
+- Cries to Yahweh over the widow's son, who revives; *Now I know that you are a man of God* — 1 Kings 17:17–24
 
 ## Appears in
 
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1–7; *As Yahweh, the God of Israel, lives, before whom I stand*; fed by ravens
   at Cherith.
+- [[The Widow of Zarephath]] — 1 Kings 17:8–24; sent to a widow of Sidon; the jars that do not fail; her son revived;
+  *Yahweh's word in your mouth is truth*.
 - [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]
 - [[Neither Dew nor Rain - 2 Samuel 1.21, 1 Kings 17.1, and Job 38.28]]
 - [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]
@@ -79,6 +104,11 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Who Provides for the Raven - Job 38.41, Psalm 147.9, and Luke 12.24]]
 - [[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]]
 - [[A Stranger and a Foreigner - The Sojourner's Confession]]
+- [[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]]
+- [[Now I Know - Genesis 22.12, Exodus 18.11, 1 Kings 17.24, and 2 Kings 5.15]]
+- [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]
+- [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]]
+- [[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]]
 - [[Take My Life - Moses, Elijah, and Jonah]] — 1 Kings 19:4, ahead
 - [[Shining on the Mountain - Moses and the Transfiguration]] — the Transfiguration, ahead
 
@@ -90,6 +120,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Moses]] — whose wilderness bread and meat Elijah is given (Exodus 16:8, 12), and who stands with him at the
   Transfiguration
 - [[Ahijah the Shilonite]] — the prophet before him whose word Kings fulfils by its formula (14:18; 15:29)
+- [[Widow of Zarephath (of Elijah's time)]] — who sustains him at Zarephath and confesses his word (17:9–24)
+- [[Widow of Zarephath's Son]] — revived at his prayer (17:17–23)
 
 ## Themes associated
 
@@ -98,3 +130,6 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]], not resolved.
 - [[Providence]]
 - [[Famine and Plenty]]
 - [[Land and Sojourning]]
+- [[Hospitality]]
+- [[Prayer]]
+- [[Life and Death]]

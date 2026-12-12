@@ -281,6 +281,14 @@ altar against the prophet, *dried up, so that he could not draw it back*, and is
 (13:28) — a sign by restraint, which the old prophet reads at once (13:26). See [[The Man of God from Judah]] and
 [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]]. Source: stored WEB 1 Kings 13:1–34.
 
+### The jars and the child — 1 Kings 17:14–24
+
+Two wonders at Zarephath, each announced or asked in Yahweh's name: the jar of meal and jar of oil that do not run out
+*until the day that Yahweh sends rain* (17:14–16), and the child whose soul returns at Elijah's prayer (17:21–22).
+Neither is called a sign. The woman's response treats the second as one: *Now I know that you are a man of God*
+(17:24). Elisha's ministry repeats both in one chapter (2 Kings 4:1–37, WEB checked). See [[The Widow of Zarephath]]
+and [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB 1 Kings 17:8–24.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -397,6 +405,7 @@ altar against the prophet, *dried up, so that he could not draw it back*, and is
 - [[Ahijah's Torn Garment]] — 1 Kings 11:30–31; *tore it in twelve pieces … Take ten pieces*.
 -  [[The Man of God from Judah]] — 1 Kings 13:3–6, 28; the altar split and its ashes poured out; the king's hand
   withered and restored; the lion that did not eat.
+- [[The Widow of Zarephath]] — 1 Kings 17:14–24; the jars that do not fail; the child revived.
 
 ## Related themes
 

@@ -161,12 +161,12 @@ page does not treat the two as the same thing. The woman's guilt is unknown when
 is called *her offering* (15), but her husband brings it. See
 [[Flour for a Sin Offering - Leviticus 2 and 5]].
 
-**Memory turned round.** *Zikkārôn*, *memorial*, is ordinarily the word of the Passover day (Exodus
-12:14) and the stones on Aaron's shoulders (Exodus 28:12). Here it is joined to *mazkeret ʿāwōn*
-(15, WLC), a causative participle of *zākar*: *bringing iniquity to memory*. WEB uses the same
-phrase at Ezekiel 29:16, and the widow at 1 Kings 17:18 says *You have come to me to bring my sin to
-memory* (both verified at bible-api.com). The *memorial* portion of verse 26 is the *ʾazkārâ* of
-Leviticus 2:2, and this is the only time the word occurs outside Leviticus (WLC).
+**Memory turned round.** *Zikkārôn*, *memorial*, is ordinarily the word of the Passover day (Exodus 12:14) and the
+stones on Aaron's shoulders (Exodus 28:12). Here it is joined to *mazkeret ʿāwōn* (15, WLC), a causative participle of
+*zākar*: *bringing iniquity to memory*. WEB uses the same phrase at Ezekiel 29:16, and the widow at 1 Kings 17:18
+([[The Widow of Zarephath]]) says *You have come to me to bring my sin to memory* (both verified at bible-api.com).
+The *memorial* portion of verse 26 is the *ʾazkārâ* of Leviticus 2:2, and this is the only time the word occurs
+outside Leviticus (WLC).
 
 **Holy water, dust, clay.** *Mayim qədōšîm* (17) occurs only here, by Strong's tags (WLC), and the
 text does not say where it comes from. The clay vessel recalls the rite for the cleansed leper

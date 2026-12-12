@@ -434,6 +434,14 @@ the battle is Yahweh's* (17:46–47). He goes *in the name of Yahweh of Armies* 
 was no sword in the hand of David* (17:50), confirms the confession in the event. Hannah had sung *for no man shall
 prevail by strength* (2:9). See [[David Kills Goliath]]. Source: stored WEB 1 Samuel 2:9; 17:37, 45–50.
 
+### *She went and did according to the saying of Elijah* — 1 Kings 17:13–15
+
+Told to bake for a stranger first and promised that *the jar of meal will not run out*, the widow of Zarephath *went
+and did according to the saying of Elijah* (17:15) before the jar was tested. The word *faith* is not used. When her
+son dies she accuses the prophet (17:18); when he is given back she says *Now I know* (17:24). Hebrews 11:35 counts
+her among those who by faith *received their dead by resurrection* (WEB checked). See [[The Widow of Zarephath]].
+Source: stored WEB 1 Kings 17:8–24.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -618,6 +626,7 @@ prevail by strength* (2:9). See [[David Kills Goliath]]. Source: stored WEB 1 Sa
 - [[The Twelve Spies]] — Numbers 13:30–31; *we are well able* and *We aren't able*
 - [[The People Refuse the Land]] — Numbers 14:8–11; *how long will they not believe in me*
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:19; Yahweh's presence and the valley not taken.
+- [[The Widow of Zarephath]] — 1 Kings 17:13–24; she does *according to the saying of Elijah*; *Now I know*.
 
 ## Related themes
 

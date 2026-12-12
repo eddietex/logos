@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *Zarephath, which belongs to Sidon* — 1 Kings 17:9
+
+Yahweh sends Elijah to *Zarephath, which belongs to Sidon* (17:9), eight verses after Ahab married *Jezebel the
+daughter of Ethbaal king of the Sidonians* (16:31). The first person outside Israel in Kings to call Elijah's word
+Yahweh's is a widow of Sidon's territory (17:24); Luke's *Zarephath, in the land of Sidon* (Luke 4:26, WEB checked)
+makes the point of her country. See [[Zarephath]] and [[The Widow of Zarephath]]. Source: stored WEB 1 Kings 16:31;
+17:9, 24.
+
 ### Laish *in the way of the Sidonians* — Judges 18:7, 28
 
 The Danite spies find Laish living *in safety, in the way of the Sidonians, quiet and secure … far from
@@ -92,6 +100,7 @@ The census circuit goes *around to Sidon* (24:6) after Dan Jaan, the northernmos
 counted or the route only skirted it. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
 ## Appears in
+- [[The Widow of Zarephath]] — 1 Kings 17:9; *Zarephath, which belongs to Sidon*, where Elijah is sent.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; *around to Sidon*, on the census route.
 - [[The Danite Migration]] — Judges 18:7, 28; Laish lives *in the way of the Sidonians*, and is too far from Sidon to be saved.
 - [[Israel's Repentance Under Ammon]] — Judges 10:6, 12; its gods served; its people listed as former oppressors.
@@ -112,6 +121,7 @@ counted or the route only skirted it. See [[David's Census and the Threshing Flo
 
 ## Related places
 
+- [[Zarephath]] — the town that *belongs to Sidon* (1 Kings 17:9)
 - [[Canaan]] — the land whose northern border Genesis 10:19 fixes at Sidon
 - [[The Land of the Philistines]] — the coast south of it; **Genesis's two seaboard references sit at
   opposite ends of the same shoreline**

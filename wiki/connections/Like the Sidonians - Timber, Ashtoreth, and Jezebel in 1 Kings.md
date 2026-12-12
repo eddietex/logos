@@ -58,3 +58,11 @@ and in the same sentence, *went and served Baal, and worshiped him* (16:31). Sol
 goddess; Ahab's bring Baal, and a house for him in Samaria (16:32). Ethbaal's name contains the god's. See
 [[Jezebel (daughter of Ethbaal)]] and [[Ethbaal]]. Source: stored WEB 1 Kings 16:31–32. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-11.
+
+### 1 Kings 17:9 — Zarephath, which belongs to Sidon
+
+The next Sidonian in 1 Kings after Jezebel is a widow. Yahweh sends Elijah to *Zarephath, which belongs to Sidon*
+(17:9), and there a woman swears by *Yahweh your God* (17:12) and ends by saying *Yahweh's word in your mouth is
+truth* (17:24). Solomon's Sidonian wives turned his heart to Ashtoreth (11:1, 5); Ahab's Sidonian wife brought Baal
+(16:31–32); a Sidonian widow confesses Yahweh's word. See [[The Widow of Zarephath]], [[Zarephath]], and
+[[Widow of Zarephath (of Elijah's time)]]. Source: stored WEB 1 Kings 11:1, 5; 16:31–32; 17:9–24.
