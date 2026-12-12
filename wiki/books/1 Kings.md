@@ -649,6 +649,23 @@ inferred from the synchronisms; Tibni's death is not explained. See
 [[The Statutes of Omri - 1 Kings 16.25-26 and Micah 6.16]], and
 [[Drinking Himself Drunk - 1 Kings 16.9, 20.16, and Joel 1.5]].
 
+[[Ahab King over Israel]] (16:29–34) opens the longest northern reign in the book, and the regnal formula, one
+sentence for every king of Israel before him, runs to five verses. [[Ahab (son of Omri)]] begins *in the thirty-eighth
+year of Asa* and reigns *twenty-two years* in [[Samaria]], Jeroboam's span (16:29; 14:20). He *did that which was evil
+in Yahweh's sight above all that were before him*, his father's verdict given again (16:30). *As if it had been a light
+thing for him to walk in the sins of Jeroboam*, he marries [[Jezebel (daughter of Ethbaal)]], *the daughter of*
+[[Ethbaal]] *king of the Sidonians*, *and went and served Baal, and worshiped him* — the law's words for the capital
+case of Deuteronomy 17:3 — raises *an altar for Baal in the house of Baal, which he had built in Samaria*, and *made the
+Asherah*; *Ahab did more yet to provoke Yahweh … to anger than all the kings of Israel who were before him* (16:31–33).
+Then, *in his days*, [[Hiel]] *the Bethelite* rebuilds [[Jericho]] with *the loss of Abiram his firstborn* and *his
+youngest son Segub*, *according to Yahweh's word, which he spoke by Joshua the son of Nun* (16:34; Joshua 6:26). Flagged:
+Jericho is named as a place between the curse and Hiel (Joshua 18:21; Judges 3:13; 2 Samuel 10:5); Kings calls
+Joshua's oath Yahweh's word. See [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]],
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]], and
+[[Joshua’s Curse on Jericho and Hiel’s Sons]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -703,7 +720,7 @@ merge, or reorder them freely.
 - [x] [[Abijam and Asa of Judah]] — 1 Kings 15:1–24
 - [x] [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7
 - [x] [[Elah, Zimri, and Omri]] — 1 Kings 16:8–28
-- [ ] Ahab King over Israel — 1 Kings 16:29–34
+- [x] [[Ahab King over Israel]] — 1 Kings 16:29–34
 - [ ] Elijah Fed by Ravens — 1 Kings 17:1–7
 - [ ] The Widow of Zarephath — 1 Kings 17:8–24
 - [ ] Elijah and Obadiah — 1 Kings 18:1–19
@@ -954,6 +971,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   parts* (16:15–22)
 - [[Wealth and Possessions]] — *the hill Samaria … for two talents of silver* (16:24)
 - [[Burial and the Grave]] — no burial for Elah or Zimri; Omri *buried in Samaria* (16:14, 20, 28)
+- [[Kingship and Empire]] and [[Sin]] — *above all that were before him*, twice; *as if it had been a light thing … to
+  walk in the sins of Jeroboam* (16:30–33)
+- [[Idolatry]] and [[Marriage]] — *he took as wife Jezebel … and went and served Baal, and worshiped him*; the house of
+  Baal; the Asherah (16:31–33)
+- [[Curse]], [[Prophecy and Vision]], and [[Birthright and the Firstborn]] — Hiel's firstborn and youngest, *according to
+  Yahweh's word, which he spoke by Joshua* (16:34)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1126,6 +1149,13 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Tibni]] — *the son of Ginath*; followed by half the people (16:21–22)
 - [[Shemer (of Samaria)]] — *the owner of the hill* (16:24)
 - [[Ahab (son of Omri)]] — *reigned in his place* (16:28)
+- [[Ahab (son of Omri)]] — twenty-two years in Samaria; *evil … above all that were before him*; Baal, the house of Baal,
+  the Asherah (16:29–33)
+- [[Jezebel (daughter of Ethbaal)]] — *the daughter of Ethbaal king of the Sidonians*, Ahab's wife (16:31)
+- [[Ethbaal]] — *king of the Sidonians* (16:31)
+- [[Hiel]] — *the Bethelite*, who rebuilds Jericho (16:34)
+- [[Abiram (son of Hiel)]] and [[Segub (son of Hiel)]] — his firstborn and his youngest, lost at the foundation and the
+  gates (16:34)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1220,3 +1250,6 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Tirzah (city)]] — Elah killed there; Zimri's seven days; the king's house burned; Omri's first six years (16:8–23)
 - [[Gibbethon]] — the army in the camp makes Omri king and leaves the siege (16:15–17)
 - [[Samaria]] — bought from Shemer, built, and named; Omri's grave (16:24, 28)
+- [[Samaria]] and [[House of Baal (Samaria)]] — Ahab's capital; the house of Baal and its altar (16:29, 32)
+- [[Jericho]] — rebuilt by Hiel (16:34)
+- [[Bethel]] — Hiel's city (16:34)

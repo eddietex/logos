@@ -45,6 +45,14 @@ Jordan — Moab, Ammon, and Edom are — and not one of the peoples of the land,
 [[Solomon's Wives Turn His Heart]] and [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source:
 stored WEB 1 Kings 5:6; 11:1, 5.
 
+### *Ethbaal king of the Sidonians* — 1 Kings 16:31
+
+The last of the five uses of *Sidonians* in 1 Kings: Ahab *took as wife Jezebel the daughter of Ethbaal king of the
+Sidonians, and went and served Baal* (16:31). They gave the temple its cedar (5:6) and Solomon a goddess (11:5); now
+they give Israel a queen, and Baal comes with her. *Meleḵ ṣîḏōnîm*, *king of the Sidonians*; Hiram was *king of Tyre*
+(5:1), and the text does not say whether the titles name one realm. See [[Ahab King over Israel]] and
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source: stored WEB 1 Kings 5:1, 6; 11:5; 16:31.
+
 ## Timeline / key events
 
 - Name Hermon *Sirion* — [[The Defeat of Og Recounted]].
@@ -63,6 +71,7 @@ stored WEB 1 Kings 5:6; 11:1, 5.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:6; *nobody among us who knows how to cut timber like the Sidonians*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 5; Sidonian wives; *Ashtoreth the goddess of the Sidonians*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Ashtoreth the goddess of the Sidonians*.
+- [[Ahab King over Israel]] — 1 Kings 16:31; *Jezebel the daughter of Ethbaal king of the Sidonians*.
 
 ## Related people
 
@@ -73,6 +82,8 @@ stored WEB 1 Kings 5:6; 11:1, 5.
 - [[The Gebalites]] — the other coastal people at work on the temple (1 Kings 5:18)
 - [[Ashtoreth (deity)]] — *the goddess of the Sidonians* (1 Kings 11:5)
 - [[Solomon]] — who married Sidonian women (1 Kings 11:1)
+- [[Ethbaal]] — *king of the Sidonians* (1 Kings 16:31)
+- [[Jezebel (daughter of Ethbaal)]] — his daughter, Ahab's wife (1 Kings 16:31)
 
 ## Themes associated
 

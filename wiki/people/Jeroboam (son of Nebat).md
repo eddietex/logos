@@ -167,6 +167,17 @@ Jeroboam: *you have done evil above all who were before you* (14:9). See [[Elah,
 [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 14:9;
 16:19–26.
 
+### *As if it had been a light thing* — 1 Kings 16:31
+
+With Ahab his sins become the measure that is exceeded. *As if it had been a light thing for him to walk in the sins of
+Jeroboam the son of Nebat, he took as wife Jezebel … and went and served Baal* (16:31). Every northern verdict since
+Nadab's has named Jeroboam's way as the whole charge (15:26, 34; 16:19, 26); Ahab's verdict counts it and moves past
+it, from a second sanctuary for Yahweh to another god. The two are also given the same span, *twenty-two years*
+(14:20; 16:29), in Kings the reign of no other king. And the man who rebuilds Jericho *in his days* is *Hiel the
+Bethelite*, from the city of Jeroboam's calf (12:29; 16:34). See [[Ahab King over Israel]] and
+[[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]. Source: stored WEB 1 Kings 12:29; 14:20;
+15:26–16:34. Hebrew WLC, 2026-12-11.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -224,6 +235,9 @@ Jeroboam: *you have done evil above all who were before you* (14:9). See [[Elah,
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7; *He didn't leave to Jeroboam any who breathed*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:19, 26; *walked in all the way of Jeroboam the son of Nebat*.
 - [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]
+- [[Ahab King over Israel]] — 1 Kings 16:31; *as if it had been a light thing for him to walk in the sins of Jeroboam
+  the son of Nebat*.
+- [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]
 
 ## Related people
 

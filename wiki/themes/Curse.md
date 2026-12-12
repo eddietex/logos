@@ -477,6 +477,16 @@ Yahweh done this to this land?* with its answer (9:8–9) are Deuteronomy 29:24�
 [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]. Source: stored WEB
 Deuteronomy 28:37; 29:24–26; 1 Kings 9:7–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Joshua's curse fulfilled — 1 Kings 16:34
+
+*Cursed is the man before Yahweh, who rises up and builds this city Jericho* (Joshua 6:26). Kings records the man and
+the cost: *In his days Hiel the Bethelite built Jericho. He laid its foundation with the loss of Abiram his firstborn,
+and set up its gates with the loss of his youngest son Segub, according to Yahweh's word, which he spoke by Joshua the
+son of Nun* (16:34). The curse was conditional — on whoever would build — and lay unfulfilled until someone did; its
+terms are met word for word. The text does not say how the sons died or that Hiel knew the curse. See
+[[Ahab King over Israel]] and [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB Joshua 6:26; 1 Kings
+16:34.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
@@ -595,6 +605,7 @@ Deuteronomy 28:37; 29:24–26; 1 Kings 9:7–9. Hebrew WLC (OpenScriptures morph
 - [[The Death of Shimei]] — 1 Kings 2:44–45; the curse named as *wickedness*, and answered with *king Solomon will be
   blessed*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; *a proverb and a byword*; the passers-by's question.
+- [[Ahab King over Israel]] — 1 Kings 16:34; Joshua's curse on the builder of Jericho fulfilled on Hiel's sons.
 
 ## Related themes
 

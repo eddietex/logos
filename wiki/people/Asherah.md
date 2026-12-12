@@ -77,6 +77,15 @@ removed by a king of Judah belonged to the king's mother. See [[Abijam and Asa o
 [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]. Source: stored WEB Exodus 34:13; Deuteronomy
 12:3; Judges 6:25–30; 1 Kings 15:13. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Ahab made the Asherah* — 1 Kings 16:33
+
+*Ahab made the Asherah* (16:33), with the article, in the verse after the altar for Baal in the house of Baal (16:32):
+the altar and the Asherah together, as in Joash's yard at Ophrah (Judges 6:25). Kings does not describe it or say where
+it stood. Ahead, not yet ingested (WEB checked): Manasseh *made an Asherah, as Ahab king of Israel did* (2 Kings 21:3),
+and after Jehu's purge *the Asherah also remained in Samaria* (2 Kings 13:6). See [[Ahab King over Israel]] and
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB Judges
+6:25; 1 Kings 16:32–33. WEB 2 Kings 13:6; 21:3 checked at bible-api.com, 2026-12-11.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -86,6 +95,7 @@ removed by a king of Judah belonged to the king's mother. See [[Abijam and Asa o
 - **1 Kings 14:15** — Israel to be scattered *because they have made their Asherah poles*.
 - **1 Kings 14:23** — Judah builds *Asherah poles on every high hill and under every green tree*.
 - **1 Kings 15:13** — Asa cuts down and burns the queen mother's *abominable image for an Asherah* at the Kidron.
+- **1 Kings 16:33** — *Ahab made the Asherah*.
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -98,6 +108,8 @@ removed by a king of Judah belonged to the king's mother. See [[Abijam and Asa o
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:23; *Asherah poles on every high hill and under every green tree*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:13
 - [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
+- [[Ahab King over Israel]] — 1 Kings 16:33; *Ahab made the Asherah*.
+- [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.
@@ -105,6 +117,7 @@ removed by a king of Judah belonged to the king's mother. See [[Abijam and Asa o
 - [[God]] — beside whose altar no Asherah may stand.
 - [[Maacah (daughter of Abishalom)]] — who made *an abominable image for an Asherah* (1 Kings 15:13)
 - [[Asa]] — who cut it down and burned it (15:13)
+- [[Ahab (son of Omri)]] — who *made the Asherah* in Samaria (16:33)
 
 ## Themes associated
 - [[Idolatry]]

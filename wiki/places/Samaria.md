@@ -38,6 +38,16 @@ Samaria* and builds *the house of Baal, which he had built in Samaria* (16:29, 3
 Source: stored WEB Genesis 4:17; Exodus 38:25–26; Judges 18:29; 1 Kings 16:23–32. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-11.
 
+### *Reigned over Israel in Samaria twenty-two years* — 1 Kings 16:29–33
+
+Ahab is the first king of Israel to reign all his years in Samaria (16:29); Omri had six in Tirzah first (16:23). The
+capital's first building after its founding is a temple for another god: *He raised up an altar for Baal in the house
+of Baal, which he had built in Samaria*, and *Ahab made the Asherah* (16:32–33). Ahead, not yet ingested (WEB
+checked): Jehu breaks down the house of Baal and makes it *a latrine, to this day* (2 Kings 10:27), and *the Asherah
+also remained in Samaria* (2 Kings 13:6). See [[Ahab King over Israel]], [[House of Baal (Samaria)]], and
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB 1 Kings 16:23–33. WEB 2 Kings
+10:27; 13:6 checked at bible-api.com, 2026-12-11.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -46,6 +56,10 @@ all 39 files, 2026-12-11.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:24, 28; *he built on the hill, and called the name of the city which he built
   Samaria*.
 - [[For the Full Price - Machpelah and the Threshing Floor]]
+- [[Ahab King over Israel]] — 1 Kings 16:29, 32; Ahab's twenty-two years; *the house of Baal, which he had built in
+  Samaria*.
+- [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
+- [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 
 ## Related places
 
@@ -53,9 +67,12 @@ all 39 files, 2026-12-11.
 - [[Shechem (city)]] — Jeroboam's first royal city (12:25)
 - [[Tirzah (city)]] — the capital before it; Omri's first six years (16:23)
 - [[Gibbethon]] — where the army made Omri king (16:16)
+- [[House of Baal (Samaria)]] — the temple Ahab built in it (16:32)
 
 ## Events here
 
 - The cities of Samaria named in the old prophet's word — 1 Kings 13:32
 - Bought by Omri from Shemer for two talents of silver; built and named — 1 Kings 16:24, [[Elah, Zimri, and Omri]]
 - Omri buried there — 16:28
+- Ahab reigns there twenty-two years; builds the house of Baal and raises an altar in it; makes the Asherah — 1 Kings
+  16:29–33, [[Ahab King over Israel]]

@@ -56,7 +56,7 @@ Copied from stored WEB, `raw/bible/Numbers.md`.
 - [[Reuben]]
 - [[Izhar]]
 - [[Dathan]]
-- [[Abiram]]
+- [[Abiram (son of Eliab)]]
 - [[Eliab (father of Dathan and Abiram)]]
 - [[On (son of Peleth)]]
 - [[Peleth]]

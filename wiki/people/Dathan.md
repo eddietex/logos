@@ -38,7 +38,7 @@ separate speeches or offenses.
 - [[The Rebellion of Korah]] — Numbers 16:1–40.
 
 ## Related people
-- [[Abiram]]
+- [[Abiram (son of Eliab)]]
 - [[Eliab (father of Dathan and Abiram)]]
 - [[Reuben]]
 - [[Korah (son of Izhar)]]

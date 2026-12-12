@@ -54,6 +54,19 @@ After Gideon's death *the children of Israel turned again, and played the prosti
 and made Baal Berith their god* (Judges 8:33). The man named *Let Baal contend against him* (6:32) has
 died, and Baal is restored. See [[Gideon's Ephod and Death]] and [[Baal Berith]]. Source: stored WEB Judges 6:32; 8:33.
 
+### *Went and served Baal, and worshiped him* — 1 Kings 16:31–32
+
+Baal is first named in Kings in Ahab's verdict: *he took as wife Jezebel the daughter of Ethbaal king of the Sidonians,
+and went and served Baal, and worshiped him. He raised up an altar for Baal in the house of Baal, which he had built in
+Samaria* (16:31–32). In Judges *the Baals* were served by the people (Judges 2:11; 3:7); here a king of Israel serves
+Baal, in the singular and with the article, *habbaʿal*, and builds him a house in the capital. The verbs are the law's,
+*has gone and served other gods, and worshiped them* (Deuteronomy 17:3). His altar stands with an Asherah (16:33), as
+Joash's did at Ophrah (Judges 6:25). Ahead, not yet ingested: Jehu destroys the house of Baal and *Baal out of Israel*
+(2 Kings 10:18–28, WEB checked). See [[Ahab King over Israel]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]], and
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB Deuteronomy 17:3; Judges 2:11;
+3:7; 6:25; 1 Kings 16:31–33.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -61,6 +74,8 @@ died, and Baal is restored. See [[Gideon's Ephod and Death]] and [[Baal Berith]]
 - **Judges 3:7** — Israel *forgot Yahweh* and served *the Baals and the Asheroth*; the first oppression follows.
 - **Judges 6:25–32** — Joash's Baal altar at Ophrah thrown down by Gideon; *If he is a god, let him
   contend for himself*; the name *Jerub-Baal*.
+- **1 Kings 16:31–32** — Ahab serves and worships Baal, raises an altar for him, and builds the house of Baal in
+  Samaria.
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -70,6 +85,10 @@ died, and Baal is restored. See [[Gideon's Ephod and Death]] and [[Baal Berith]]
 - [[Israel's Repentance Under Ammon]] — Judges 10:6, 10, 16; served, confessed, put away.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:4; *the Baals* removed at Samuel's word.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10; *the Baals and the Ashtaroth* in Israel's remembered confession.
+- [[Ahab King over Israel]] — 1 Kings 16:31–32; *went and served Baal, and worshiped him*; the house of Baal in Samaria.
+- [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]
+- [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
+- [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).
@@ -79,6 +98,9 @@ died, and Baal is restored. See [[Gideon's Ephod and Death]] and [[Baal Berith]]
 - [[Joash (father of Gideon)]] — keeper of the Baal altar at Ophrah, who tells Baal to contend for himself.
 - [[Gideon]] — *Jerub-Baal*, who throws the altar down.
 - [[Baal Berith]] — the Baal of Shechem's house, made Israel's god (Judges 8:33).
+- [[Ahab (son of Omri)]] — who served and worshiped him and built him a house in Samaria (1 Kings 16:31–32).
+- [[Jezebel (daughter of Ethbaal)]] — the marriage named in the same sentence (1 Kings 16:31).
+- [[Ethbaal]] — whose name contains his (1 Kings 16:31).
 
 ## Themes associated
 - [[Idolatry]]

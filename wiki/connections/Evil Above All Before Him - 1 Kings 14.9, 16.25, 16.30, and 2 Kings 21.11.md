@@ -11,9 +11,9 @@ tags: [connection]
   before you, and have gone and made yourself other gods* (stored WEB)
 - [[Elah, Zimri, and Omri]] — **1 Kings 16:25** — *Omri did that which was evil in Yahweh's sight, and dealt wickedly
   above all who were before him* (stored WEB)
-- **1 Kings 16:30, 33** *(not yet ingested; stored WEB)* — *Ahab the son of Omri did that which was evil in Yahweh's
+- [[Ahab King over Israel]] — **1 Kings 16:30, 33** — *Ahab the son of Omri did that which was evil in Yahweh's
   sight above all that were before him*; *Ahab did more yet to provoke Yahweh, the God of Israel, to anger than all
-  the kings of Israel who were before him*
+  the kings of Israel who were before him* (stored WEB)
 - **2 Kings 21:11** *(not yet ingested; WEB checked)* — *Because Manasseh king of Judah has done these abominations,
   and has done wickedly above all that the Amorites did, who were before him*
 
@@ -56,3 +56,13 @@ Sources: stored WEB 1 Kings 14:9; 15:26, 34; 16:25–33. WEB 2 Kings 21:10–11 
 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-11: *rāʿaʿ*
 (7489) with *mikkōl* and *ləp̄ānāyw* (3605, 6440) in one verse at 1 Kings 14:9; 16:25; 2 Kings 21:11; Jeremiah 38:9;
 40:4 (the last two other senses); 1 Kings 16:30, 33 checked by verse.
+### 1 Kings 16:29–34 now ingested
+
+In [[Ahab King over Israel]] the comparison is given to Ahab twice in four verses, and the second time it is narrowed
+to *all the kings of Israel who were before him* (16:33), with a verb found with *kāʿas* nowhere else in the WLC:
+*wayyôsep̄ … ləhaḵʿîs*, *he added … to provoke*. The phrase *the kings of Israel who were before him* returns once, for
+the last king of Israel, reversed: Hoshea *did that which was evil in Yahweh's sight, yet not as the kings of Israel who
+were before him* (2 Kings 17:2, WEB checked). The two ends of the scale stand at Ahab and Hoshea. Between 16:30 and
+16:33 Kings names what the comparison rests on, as it did not for Omri: Jezebel, Baal, the house of Baal, the Asherah.
+Source: stored WEB 1 Kings 16:29–34. WEB 2 Kings 17:2 checked at bible-api.com, 2026-12-11. Hebrew WLC, lemmas 3254 and
+3707 in one verse only at 1 Kings 16:33; *malḵê yiśrāʾēl ʾăšer hāyû ləp̄ānāyw* at 1 Kings 16:33 and 2 Kings 17:2.

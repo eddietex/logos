@@ -183,6 +183,11 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
 
 **Joshua 12:1–24 — the list of kings.** Its king is counted (12:16), and it locates Ai (9). Joshua narrates no capture of Bethel or death of its king — its men only pursue Israel from Ai (8:17). Judges 1:22–25 (WEB checked, not yet ingested) has the house of Joseph take the city after Joshua's death. See [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]] and [[The Kings Struck Down]].
 
+**1 Kings 16:34 — Hiel the Bethelite.** *In his days Hiel the Bethelite built Jericho* (16:34). *Bêṯ hāʾĕlî*, the
+gentilic, is used only here in the WLC. The man who rebuilds the city Joshua cursed comes from the city of Jeroboam's
+calf (12:29), and loses his sons *according to Yahweh's word* by Joshua. See [[Ahab King over Israel]] and [[Hiel]].
+Source: stored WEB 1 Kings 12:29; 16:34. Hebrew WLC, 2026-12-11.
+
 ## Appears in
 - [[Samuel Anoints Saul]] — 1 Samuel 10:3; three men going up *to God to Bethel*.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; first town on Samuel's yearly circuit.
@@ -235,6 +240,7 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
   feast of the eighth month.
 -  [[The Man of God from Judah]] — 1 Kings 13:1–32; the altar cried against and split; the old prophet's house and the
   man of God's grave.
+- [[Ahab King over Israel]] — 1 Kings 16:34; *Hiel the Bethelite*.
 
 ## Related places
 
@@ -251,6 +257,7 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
 - [[Bethel (Negev)]] — the southern Bethel of David's gift list (1 Samuel 30:27); not this city.
 -  [[Samaria]] — *the houses of the high places which are in the cities of Samaria*, named with Bethel's altar (1 Kings
   13:32)
+- [[Jericho]] — rebuilt by Hiel the Bethelite (1 Kings 16:34)
 
 ## Events here
 
@@ -276,3 +283,4 @@ altar, no comment: the gate of heaven finishes the Old Testament as a town on a 
 - Three pilgrims going up to God at Bethel give Saul two loaves on the way — 1 Samuel 10:3–4, [[Samuel Anoints Saul]]
 -  A man of God from Judah cries against the altar; the altar splits; he is deceived, killed, and buried here — 1 Kings
   13:1–32, [[The Man of God from Judah]]
+- Home of Hiel, who rebuilds Jericho in Ahab's days — 1 Kings 16:34, [[Ahab King over Israel]]

@@ -484,6 +484,15 @@ fulfilment at 15:29. Nothing else in the twenty-one verses is prophetic: no prop
 Tibni, or Omri. The second northern house falls by a prophet's word; the third rises without one. See
 [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 16:8–28.
 
+### *According to Yahweh's word, which he spoke by Joshua* — 1 Kings 16:34
+
+The fulfilment formula of Ahijah's words (14:18; 15:29), *kiḏḇar yhwh ʾăšer dibber bəyaḏ*, is applied to Joshua's oath
+over Jericho (Joshua 6:26): Hiel's sons die *according to Yahweh's word, which he spoke by Joshua the son of Nun*
+(16:34). Joshua's book calls it his oath; Kings counts it as Yahweh's word, and counts Joshua among those by whom
+Yahweh spoke. The formula's next use is for Elijah (17:16, stored WEB). In the WLC it stands at 1 Kings 14:18; 15:29;
+16:34; 17:16; and 2 Kings 24:2. See [[Ahab King over Israel]] and [[Joshua’s Curse on Jericho and Hiel’s Sons]].
+Source: stored WEB Joshua 6:26; 1 Kings 14:18; 15:29; 16:34; 17:16. Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -761,6 +770,7 @@ Tibni, or Omri. The second northern house falls by a prophet's word; the third r
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:29; 16:1–7; Ahijah's word fulfilled; Jehu son of Hanani's word.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:12; Jehu son of Hanani's word fulfilled; no prophet for Zimri, Tibni, or
   Omri.
+- [[Ahab King over Israel]] — 1 Kings 16:34; *according to Yahweh's word, which he spoke by Joshua the son of Nun*.
 
 ## Related themes
 

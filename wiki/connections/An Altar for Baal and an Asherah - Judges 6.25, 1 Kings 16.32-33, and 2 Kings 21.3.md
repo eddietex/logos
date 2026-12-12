@@ -1,0 +1,49 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3
+
+## Passages involved
+
+- [[Judges, Worship, and Difficult Cases]] — **Deuteronomy 16:21** — *You shall not plant for yourselves an Asherah of
+  any kind of tree beside Yahweh your God's altar* (stored WEB)
+- [[Gideon Throws Down Baal's Altar]] — **Judges 6:25** — *throw down the altar of Baal that your father has, and cut
+  down the Asherah that is by it* (stored WEB)
+- [[Ahab King over Israel]] — **1 Kings 16:32–33** — *He raised up an altar for Baal … Ahab made the Asherah* (stored
+  WEB)
+- **2 Kings 13:6** *(not yet ingested; WEB checked)* — *and the Asherah also remained in Samaria*
+- **2 Kings 21:3** *(not yet ingested; WEB checked)* — Manasseh *raised up altars for Baal, and made an Asherah, as
+  Ahab king of Israel did*
+
+## Analysis
+
+**A pair.** The altar of Baal and the Asherah go together. In Judges the pair stands in Joash's yard at Ophrah, and
+Gideon is told to pull down the one and cut down the other, and to burn the Asherah's wood on Yahweh's altar (Judges
+6:25–26). In Kings Ahab sets up both in Samaria, one verse after the other (16:32–33). Deuteronomy had forbidden an
+Asherah *beside Yahweh your God's altar* (16:21); in Ophrah and in Samaria it stands beside Baal's.
+
+**The same verbs for Manasseh.** *Wayyāqem mizbəḥōṯ labbaʿal wayyaʿaś ʾăšērâ kaʾăšer ʿāśâ ʾaḥʾāḇ meleḵ yiśrāʾēl*, *he
+raised up altars for Baal, and made an Asherah, as Ahab king of Israel did* (2 Kings 21:3). The verbs are Ahab's,
+*wayyāqem* (16:32) and *wayyaʿaś* (16:33), and Kings names the source. A king of Israel is the pattern a king of Judah
+copies, and the comparison is made at the reign Kings will hold responsible for Judah's fall (2 Kings 21:10–15, not yet ingested;
+21:10–11 WEB checked).
+
+**Outliving the house.** Jehu breaks down the house of Baal (2 Kings 10:27), and the Asherah is still standing a
+generation later: *Nevertheless they didn't depart from the sins of the house of Jeroboam … and the Asherah also
+remained in Samaria* (2 Kings 13:6, WEB checked). Kings does not say whether it is the same Asherah Ahab made.
+
+**What the text does not say.** Kings does not describe Ahab's Asherah or say where in Samaria it stood. *Hāʾăšērâ*,
+with the article, can be read as a cult object or as the goddess' image; the text does not settle it here.
+
+## Significance
+
+The thread follows one act of Ahab's from its precedent in the judges to its copy in Judah. See [[Asherah]],
+[[Baal (deity)]], [[Ahab (son of Omri)]], [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]], and
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]].
+
+Sources: stored WEB Deuteronomy 16:21; Judges 6:25–26; 1 Kings 16:32–33. WEB 2 Kings 10:27; 13:6; 21:3 checked at
+bible-api.com (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all
+39 files, 2026-12-11: lemmas 1168 and 842 (Baal, Asherah) in one verse at Judges 3:7; 6:25, 28, 30; 1 Kings 18:19;
+2 Kings 17:16; 21:3; 23:4; 2 Chronicles 33:3; 34:4.

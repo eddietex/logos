@@ -248,6 +248,15 @@ swears is that the elder will die (2:24). See [[The Death of Adonijah]] and
 [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]. Source: stored WEB 1 Kings 2:13–25; 1:51; Genesis 25:33. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *With the loss of Abiram his firstborn* — 1 Kings 16:34
+
+Joshua's curse is written in terms of birth order: the builder of Jericho will lay its foundation *with the loss of his
+firstborn* and set up its gates *with the loss of his youngest son* (Joshua 6:26). Kings names them, *Abiram his
+firstborn* and *his youngest son Segub* (16:34). The first and the last of a man's sons mark the beginning and the end
+of the work. The text does not say whether there were sons between them, or how the two died. See
+[[Ahab King over Israel]], [[Abiram (son of Hiel)]], and [[Segub (son of Hiel)]]. Source: stored WEB Joshua 6:26;
+1 Kings 16:34.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -419,6 +428,7 @@ WLC (OpenScriptures morphhb), 2026-12-10.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:13, 30; the younger son named by oath.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:43, 51, 53; *swear to me first*; the elder bows to the younger.
 - [[The Death of Adonijah]] — 1 Kings 2:15, 22; *the kingdom was mine*; *he is my elder brother*.
+- [[Ahab King over Israel]] — 1 Kings 16:34; *Abiram his firstborn … his youngest son Segub*.
 
 ## Related themes
 

@@ -15,6 +15,8 @@ tags: [connection]
 - [[Nadab and Baasha of Israel]] — **1 Kings 15:26, 30, 34; 16:2** — the formula in the verdicts on Nadab and Baasha and
   in Jehu son of Hanani's word
 - [[Elah, Zimri, and Omri]] — **1 Kings 16:13, 19, 26** — *the sins of Baasha, and the sins of Elah*; Zimri's and Omri's verdicts
+- [[Ahab King over Israel]] — **1 Kings 16:31** — *As if it had been a light thing for him to walk in the sins of
+  Jeroboam the son of Nebat*
 - **1 Kings 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that follow
 - **2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
   28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
@@ -96,3 +98,11 @@ verdict with *all*, and the written text (ketiv) reads *his sins* in the plural 
 *his sin*. Elah is given no verdict, but *the sins of Elah* are counted with his father's (16:13). See
 [[Elah, Zimri, and Omri]] and [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source:
 stored WEB 1 Kings 16:13–26. Hebrew WLC, 2026-12-11.
+### 1 Kings 16:31 — the sins of Jeroboam as a light thing
+
+In [[Ahab King over Israel]] the sins of Jeroboam are named and set below the new charge: *As if it had been a light
+thing for him to walk in the sins of Jeroboam the son of Nebat, he took as wife Jezebel … and went and served Baal*
+(16:31). The noun is plural and spelled in full, *bəḥaṭṭōʾwṯ*, and the verse lacks the *made Israel to sin* clause.
+Every northern verdict so far had made Jeroboam's way the whole charge; Ahab's makes it the floor. See
+[[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]. Source: stored WEB 1 Kings 16:31. Hebrew WLC,
+2026-12-11.

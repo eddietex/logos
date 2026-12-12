@@ -415,6 +415,17 @@ and Deuteronomy 1:38 gives him a different reason. See [[The People Refuse the L
 
 **Joshua 12:1–24 — the list of kings.** The western kings are those *Joshua and the children of Israel struck*, and Joshua gives the land *for a possession according to their divisions* — the act verse 6 assigns to Moses (7). Thirty-one kings are counted (24). See [[The Kings Struck Down]].
 
+### *Yahweh's word, which he spoke by Joshua the son of Nun* — 1 Kings 16:34
+
+Joshua is named once in Kings, as a prophet. His oath at the fall of Jericho — *Cursed is the man before Yahweh, who
+rises up and builds this city Jericho. With the loss of his firstborn he will lay its foundation, and with the loss of
+his youngest son he will set up its gates* (Joshua 6:26) — is fulfilled on Hiel the Bethelite *in his days*, Ahab's,
+*according to Yahweh's word, which he spoke by Joshua the son of Nun* (1 Kings 16:34). Joshua 6:26 gives the words as
+Joshua's oath; Kings counts them as Yahweh's word spoken by Joshua, with the fulfilment formula it uses for Ahijah's
+words (14:18; 15:29) and next for Elijah's (17:16). See [[Ahab King over Israel]] and
+[[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB Joshua 6:26; 1 Kings 14:18; 15:29; 16:34; 17:16.
+Hebrew WLC, 2026-12-11.
+
 ## Timeline / key events
 
 - Joshua 1:1–9 — Yahweh's first word to him after Moses' death; land, presence, courage, and the book of the law. [[After the Death of Moses]]
@@ -437,6 +448,8 @@ and Deuteronomy 1:38 gives him a different reason. See [[The People Refuse the L
   [[The People Refuse the Land]]
 - Joshua 12:7–24 — thirty-one western kings counted as his.
 - Judges 1:1 — Dead; Israel asks Yahweh who will go up first. [[Judah Goes Up First]]
+- 1 Kings 16:34 — his oath over Jericho fulfilled on Hiel's sons, *according to Yahweh's word, which he spoke by Joshua
+  the son of Nun*; [[Ahab King over Israel]].
 
 ## Appears in
 
@@ -523,6 +536,7 @@ and Deuteronomy 1:38 gives him a different reason. See [[The People Refuse the L
 - [[The People Refuse the Land]] — Numbers 14:6–9, 30, 38; pleads with Caleb, is threatened, and
   survives.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the western kings counted.
+- [[Ahab King over Israel]] — 1 Kings 16:34; *according to Yahweh's word, which he spoke by Joshua the son of Nun*.
 
 ## Related people
 
@@ -536,6 +550,7 @@ and Deuteronomy 1:38 gives him a different reason. See [[The People Refuse the L
 - [[Ephraim]] — his tribe, per Numbers 13:8
 - [[Caleb (son of Jephunneh)]] — the other spy who survives
 - [[The Ten Spies]] — the men sent with him
+- [[Hiel]] — on whose sons his curse on Jericho's builder falls (1 Kings 16:34)
 
 ## Themes associated
 

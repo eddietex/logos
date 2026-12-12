@@ -1524,6 +1524,17 @@ them. Omri moves the capital from Tirzah to a hill he buys and names Samaria (16
 judged *above all who were before him* (16:25). See [[Elah, Zimri, and Omri]] and
 [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 16:8–28.
 
+### *Ahab the son of Omri began to reign* — 1 Kings 16:29–34
+
+The longest reign of the north opens with the fullest verdict yet. Ahab reigns *twenty-two years* in Samaria (16:29),
+and the formula, which has given every king of Israel one sentence of judgment since Nadab, now runs to five verses:
+the comparison *above all that were before him* twice (16:30, 33), the sins of Jeroboam counted *a light thing*, a
+foreign queen, a god served, a temple built for him in the capital, an Asherah (16:31–33). The king's building, which
+under Solomon was a house for Yahweh, is under Ahab a house for Baal; his *ivory house* and his cities are mentioned
+only in his closing formula (22:39, stored WEB). See [[Ahab King over Israel]] and
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 16:29–34;
+22:39.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1875,6 +1886,8 @@ judged *above all who were before him* (16:25). See [[Elah, Zimri, and Omri]] an
   over my people Israel*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:8–28; a king made by the army in the camp; *half of the people followed
   Tibni*; Samaria built.
+- [[Ahab King over Israel]] — 1 Kings 16:29–33; twenty-two years in Samaria; the verdict given twice; a house built for
+  Baal.
 
 ## Related themes
 

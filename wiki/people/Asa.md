@@ -73,6 +73,14 @@ twenty-seventh (16:10, 15), and Omri from his thirty-first (16:23); Ahab will be
 stored WEB). By the time Omri reigns alone Asa has outlived four kings of Israel and two of its houses. See
 [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 16:8–29.
 
+### *In the thirty-eighth year of Asa* — 1 Kings 16:29
+
+Ahab begins *in the thirty-eighth year of Asa king of Judah* (16:29). Asa reigned forty-one years (15:10), and his son
+Jehoshaphat begins *in the fourth year of Ahab* (22:41, stored WEB): Ahab's fourth year is Asa's forty-first, counting
+part years whole. Seven kings of Israel are now dated in his reign or beside it: Jeroboam, Nadab, Baasha, Elah, Zimri,
+Omri, and Ahab (15:9, 25, 33; 16:8, 15, 23, 29). See [[Ahab King over Israel]]. Source: stored WEB 1 Kings
+15:10; 16:29; 22:41.
+
 ## Timeline / key events
 
 - Succeeds his father Abijam in Jeroboam's twentieth year — 1 Kings 15:8–10, [[Abijam and Asa of Judah]]
@@ -93,6 +101,7 @@ stored WEB). By the time Omri reigns alone Asa has outlived four kings of Israel
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:25, 28, 32–33; the synchronisms of Nadab and Baasha.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:8, 10, 15, 23; the synchronisms of Elah, Zimri, and Omri.
+- [[Ahab King over Israel]] — 1 Kings 16:29; *in the thirty-eighth year of Asa king of Judah*.
 
 ## Related people
 

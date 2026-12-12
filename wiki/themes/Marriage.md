@@ -747,6 +747,17 @@ precedent (Nehemiah 13:26). See [[Solomon's Wives Turn His Heart]] and
 2:24; Deuteronomy 7:3–4; 17:17; Joshua 23:12; 1 Kings 11:1–3. Nehemiah 13:26 checked at bible-api.com, 2026-12-11.
 Hebrew WLC, 2026-12-11.
 
+### *He took as wife Jezebel* — 1 Kings 16:31
+
+*He took as wife Jezebel the daughter of Ethbaal king of the Sidonians, and went and served Baal, and worshiped him*
+(16:31). The marriage and the worship are one sentence joined by *and*; Kings does not say here that the wife caused
+it, and says it later, *whom Jezebel his wife stirred up* (21:25, stored WEB). The law had forbidden the marriage for
+this reason, *he will turn away your son from following me, that they may serve other gods* (Deuteronomy 7:3–4), and
+Solomon's Sidonian wives had already shown it (11:1–5). Unlike Solomon's, Ahab's marriage is a single named alliance
+with a king. See [[Ahab King over Israel]], [[Jezebel (daughter of Ethbaal)]], and
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source: stored WEB Deuteronomy 7:3–4; 1 Kings
+11:1–5; 16:31; 21:25.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1012,6 +1023,7 @@ Hebrew WLC, 2026-12-11.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:16, 24; Gezer a wedding gift; Pharaoh's daughter in her house.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–3; *loved many foreign women*; seven hundred wives and three
   hundred concubines; *his wives turned away his heart*.
+- [[Ahab King over Israel]] — 1 Kings 16:31; *he took as wife Jezebel the daughter of Ethbaal king of the Sidonians*.
 
 ## Related themes
 

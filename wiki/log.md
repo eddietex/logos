@@ -35973,3 +35973,69 @@ Samuel 19:41 (WEB 19:40); Judges 12:1 and 1 Kings 16:18 compared; 16:26 ketiv/qe
 from the stored books; 2 Kings 5:23; 8:26; 9:6–10, 17–31; 10:30, 36; 15:13, 14, 25; 21:10–11; 2 Chronicles 22:2;
 Jeremiah 8:19; Joel 1:5; Micah 6:9, 16 checked at bible-api.com (`translation=web`), 2026-12-11.
 `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 16.29-34 — Ahab King over Israel
+
+Unattended run (`/ingest auto`). Created [[Ahab King over Israel]]: Ahab's synchronism (Asa's thirty-eighth year) and
+twenty-two years in Samaria, Jeroboam's span (14:20); *Ahab the son of Omri* three times, the only verses with the
+patronymic; the comparative verdict twice (16:30, 33), the second with *wayyôsep̄ … ləhaḵʿîs*; *as if it had been a
+light thing* (*hănāqēl*) to walk in the sins of Jeroboam; Jezebel the daughter of Ethbaal king of the Sidonians; *went
+and served Baal, and worshiped him*, the verbs of Deuteronomy 17:3; the altar in the house of Baal built in Samaria;
+the Asherah; Hiel the Bethelite's rebuilding of Jericho at the cost of Abiram and Segub, *according to Yahweh's word …
+by Joshua the son of Nun*. New people: [[Jezebel (daughter of Ethbaal)]], [[Ethbaal]], [[Hiel]],
+[[Abiram (son of Hiel)]], [[Segub (son of Hiel)]]. New place: [[House of Baal (Samaria)]]. New connections:
+[[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]], and
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]].
+
+Renamed: `Abiram` → [[Abiram (son of Eliab)]], because Hiel's firstborn is a second Abiram; inbound links fixed in
+[[Numbers]], [[The Rebellion of Korah]], [[The Second Census]], [[Remember His Deeds and Guard Your Hearts]],
+[[Dathan]], [[Eliab (father of Dathan and Abiram)]], and People Index A–E; a disambiguation line added to the page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Ahab (son of Omri)]] (the *ahead, not yet ingested* text replaced by a section), [[Omri (king of Israel)]], [[Asa]],
+[[Jeroboam (son of Nebat)]], [[Joshua (son of Nun)]], [[God]], [[Baal (deity)]], [[Asherah]], [[The Sidonians]] (new
+section and appears in each); places [[Samaria]], [[Jericho]], [[Bethel]]; themes [[Kingship and Empire]],
+[[Idolatry]], [[Sin]], [[Marriage]], [[Curse]], [[Prophecy and Vision]], [[Birthright and the Firstborn]] (new section
+and key passage each); connections [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]],
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]], [[Joshua’s Curse on Jericho and Hiel’s Sons]]
+(16:x bullets linked; *now ingested* sections), [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+[[The Statutes of Omri - 1 Kings 16.25-26 and Micah 6.16]] (a section each). Indexes: [[books/index|Books]] (1 Kings
+36 / 50); people (Abiram (son of Hiel), Ethbaal new and Abiram (son of Eliab), Ahab, Asa, Asherah, Baal revised in
+A–E; Hiel, Jezebel new and God, Jeroboam, Joshua revised in F–M; Segub new and Omri, The Sidonians revised in N–Z);
+places (House of Baal (Samaria) new; Samaria, Jericho, Bethel revised); seven theme rows; connections (An Altar for
+Baal new in A–C, The House of Baal new in D–H, A Light Thing new in I–N, Served Baal new in O–S; five rows revised);
+and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 612 passages, 565 people, 684 places, 88 themes, 1273
+connections).
+
+Judgment calls: boundary 16:29–34 as planned — 16:34 kept with the opening formula because it is dated by it (*in his
+days*) and has no narrative of its own; 17:1 brings Elijah in without a formula. Title as planned. Page names: `Jezebel
+(daughter of Ethbaal)`, qualified by patronymic from the start because of the Jezebel of Revelation 2:20, following
+`Maacah (daughter of Abishalom)`; `Segub (son of Hiel)`, qualified because of Segub son of Hezron (1 Chronicles
+2:21–22, not yet paged); `Abiram (son of Hiel)` with the rename above; `House of Baal (Samaria)` as a place page,
+qualified because of the house of Baal in Jerusalem (2 Kings 11:18). Ethbaal and Hiel are unique in the WLC and take
+no qualifier. No page for the Asherah of Samaria apart from [[Asherah]]. The *twenty-two years* shared by Jeroboam and
+Ahab, and the fulfilment formula's run from Ahijah through Joshua to Elijah, went onto the passage and person pages
+rather than into new connections. [[Sidon (city)]] was not revised: 16:31 names the people, not the city.
+
+Flagged, recorded, and left open: Jericho is named as a place between Joshua's curse and Hiel's building (Joshua
+18:21; Judges 3:13; 2 Samuel 10:5), and the wiki reads *built* as building it again as a walled city; Joshua 6:26 is
+Joshua's oath, 1 Kings 16:34 calls it Yahweh's word by Joshua; the agreement of the synchronisms (15:10; 16:29; 22:41)
+counts part years whole. Reported, not adopted: Hiel's sons as foundation sacrifices; Ahab as the one who commissioned
+the rebuilding. Outside the text: Ethbaal as the Ithobaal of Josephus' citation of Menander, and Ahab at Qarqar in
+Shalmaneser III's inscription, from general knowledge and not checked; nothing rests on them.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *ʾaḥʾāḇ ben-ʿomrî* only 1 Kings 16:29, 30; *twenty-two
+years* as a reign only 1 Kings 14:20; 16:29 (Judges 10:3 a judge; 2 Kings 8:26; 21:19 ages); interrogative niphal
+*hănāqēl* only 1 Samuel 18:23; 1 Kings 16:31; Ezekiel 8:17; Jezebel (348) twenty-two times in nineteen verses, all in
+Kings; Ethbaal (856) and Hiel (2419) only 1 Kings 16:31, 34; Abiram (48) and Segub (7687, ketiv *Segib*) occurrence
+lists as on the pages; *bêṯ habbaʿal* at 1 Kings 16:32; 2 Kings 10:21–27; 11:18; 2 Chronicles 23:17; *bêṯ hāʾĕlî*
+only 16:34; *yāsap̄* with *kāʿas* only 16:33; *malḵê yiśrāʾēl ʾăšer hāyû ləp̄ānāyw* only 1 Kings 16:33 and 2 Kings 17:2;
+the served/worshiped sequence at Deuteronomy 17:3; 29:25; 1 Kings 16:31; 22:54; 2 Kings 21:21; Jeremiah 16:11; Baal
+with *ʿāḇaḏ* and *hištaḥăwâ* in one verse at 1 Kings 16:31; 22:54; 2 Kings 17:16; 21:3; 2 Chronicles 33:3; Baal and
+Asherah in one verse as listed on the Asherah connection; *kiḏḇar yhwh ʾăšer dibber bəyaḏ* at 1 Kings 14:18; 15:29;
+16:34; 17:16; 2 Kings 24:2; Baal (1168) first in Kings at 16:31. WEB from the stored books; 2 Kings 8:18; 9:7;
+10:18–28; 11:18; 13:6; 17:2, 16; 21:3; Ezekiel 8:17; Jeremiah 16:11; 1 Chronicles 2:21–22; Revelation 2:20 checked at
+bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book
+pages).

@@ -946,6 +946,16 @@ the system he took over rather than by any act he had time for. Omri *walked in 
 Nebat, and in his sins* (16:26) — *all* added, and the written text's plural *sins*. See [[Elah, Zimri, and Omri]] and
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 16:8–28.
 
+### *As if it had been a light thing* — 1 Kings 16:31
+
+*As if it had been a light thing for him to walk in the sins of Jeroboam the son of Nebat* (16:31). *Hănāqēl*, *was it
+light?*, asked inside a narrative sentence: the sins that every northern verdict has named become the baseline that
+Ahab exceeds. The same question is asked of Judah in Ezekiel's vision, *Is it a light thing to the house of Judah that
+they commit the abominations …?* (Ezekiel 8:17, WEB checked). Sin in Kings is measured by comparison — *above all that
+were before him* (16:30, 33) — and here the comparison is drawn inside a single king's verdict. See
+[[Ahab King over Israel]] and [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]. Source: stored WEB
+1 Kings 16:30–33.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1275,6 +1285,7 @@ Nebat, and in his sins* (16:26) — *all* added, and the written text's plural *
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:26, 30, 34; 16:2; *with which he made Israel to sin*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:13, 19, 26; *the sins of Baasha, and the sins of Elah*; Zimri's seven-day
   verdict; *all the way of Jeroboam*.
+- [[Ahab King over Israel]] — 1 Kings 16:30–33; *as if it had been a light thing … to walk in the sins of Jeroboam*.
 
 ## Related themes
 

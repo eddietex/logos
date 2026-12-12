@@ -817,6 +817,19 @@ were; the calves of Jeroboam are implied by the formula and not named. See [[Ela
 [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored
 WEB 1 Kings 16:8–28.
 
+### *Went and served Baal, and worshiped him* — 1 Kings 16:31–33
+
+Until Ahab, idolatry in the north has been *the sins of Jeroboam*: calves at Bethel and Dan, set up as Israel's own
+gods (12:28). Ahab's verdict counts that as *a light thing* and names another god. *He … went and served Baal, and
+worshiped him* — the verbs of the law's capital case, *has gone and served other gods, and worshiped them*
+(Deuteronomy 17:3) — *He raised up an altar for Baal in the house of Baal, which he had built in Samaria. Ahab made the
+Asherah* (16:31–33). The altar and the Asherah together are the pair Gideon pulled down at Ophrah (Judges 6:25), and
+Manasseh will set them up again *as Ahab king of Israel did* (2 Kings 21:3, WEB checked). The marriage to the daughter
+of the Sidonian king stands in the same sentence as the worship, as Solomon's wives stood beside his high places
+(11:1–8). See [[Ahab King over Israel]], [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+and [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB
+Deuteronomy 17:3; Judges 6:25; 1 Kings 11:1–8; 12:28; 16:31–33.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -988,6 +1001,8 @@ WEB 1 Kings 16:8–28.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:12–14; the idols removed, the Asherah image burned, *the high places were not taken away*.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:34; 16:2; the calves kept by the king who ended Jeroboam's house.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:13, 26; *to provoke Yahweh … to anger with their vanities*.
+- [[Ahab King over Israel]] — 1 Kings 16:31–33; Baal served and worshiped; an altar in the house of Baal; *Ahab made the
+  Asherah*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

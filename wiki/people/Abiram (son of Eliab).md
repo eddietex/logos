@@ -1,9 +1,12 @@
 ---
 type: person
-also_known_as: []
+also_known_as: [Abiram, ʾĂḇîrām]
 tags: [person]
 ---
-# Abiram
+# Abiram (son of Eliab)
+
+Reubenite, son of Eliab and brother of Dathan (Numbers 16:1). Renamed from `Abiram` when 1 Kings 16:34 was ingested:
+the WLC names a second Abiram, the firstborn of Hiel the Bethelite — see [[Abiram (son of Hiel)]].
 
 ## Overview
 

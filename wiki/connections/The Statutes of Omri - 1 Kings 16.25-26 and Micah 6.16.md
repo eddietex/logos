@@ -38,3 +38,10 @@ Sources: stored WEB 1 Kings 16:24–30. WEB Micah 6:9, 16; 2 Kings 8:26; 2 Chron
 (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), all 39 files, 2026-12-11: *Omri* (6018) at 1 Kings 16:16–30; 2 Kings 8:26; 2 Chronicles 22:2; Micah 6:16;
 and three other men in 1 Chronicles 7:8; 9:4; 27:18.
+### 1 Kings 16:29–33 now ingested
+
+[[Ahab King over Israel]] gives *the works of Ahab's house* their first content: the marriage to Jezebel, the service
+of Baal, the house of Baal and its altar in Samaria, and the Asherah (16:31–33). Where Kings named nothing Omri did
+to earn his verdict, it names four things for his son, and Micah's pairing of *the statutes of Omri* with *all the works
+of Ahab's house* joins a verdict without particulars to one full of them. Source: stored WEB 1 Kings 16:25–33. WEB
+Micah 6:16 checked at bible-api.com, 2026-12-11.

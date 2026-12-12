@@ -14,28 +14,73 @@ son of Kolaiah* (Jeremiah 29:21).
 
 He enters Kings in his father's closing formula: *So Omri slept with his fathers, and was buried in Samaria; and Ahab
 his son reigned in his place* (16:28). The verses before it give Omri the worst verdict yet, *evil … above all who
-were before him* (16:25). Ahead, not yet ingested: *In the thirty-eighth year of Asa king of Judah, Ahab the son of
-Omri began to reign over Israel … in Samaria twenty-two years*, and he *did that which was evil in Yahweh's sight
-above all that were before him* — his father's verdict raised again — marries *Jezebel the daughter of Ethbaal king of
-the Sidonians*, and serves Baal (16:29–33, stored WEB). See [[Elah, Zimri, and Omri]] and
+were before him* (16:25). His own reign begins at once with the same verdict (16:29–33; see the next section). See
+[[Elah, Zimri, and Omri]] and
 [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]].
 
 Source: stored WEB 1 Kings 16:25–33. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Ahab the son of Omri began to reign over Israel* — 1 Kings 16:29–34
+
+*In the thirty-eighth year of Asa king of Judah, Ahab the son of Omri began to reign over Israel. Ahab the son of Omri
+reigned over Israel in Samaria twenty-two years* (16:29). *Twenty-two years* is the span of Jeroboam's reign (14:20) and,
+in the WLC, of no other king's; all of them are in Samaria. *Ahab the son of Omri* is said three times in two verses,
+and only in these two verses with the patronymic.
+
+The verdict is his father's, raised. *Ahab the son of Omri did that which was evil in Yahweh's sight above all that were
+before him* (16:30), and again, *Ahab did more yet to provoke Yahweh, the God of Israel, to anger than all the kings of
+Israel who were before him* (16:33). Between the two Kings gives what it rarely gives in a regnal formula, the
+particulars. *As if it had been a light thing for him to walk in the sins of Jeroboam the son of Nebat, he took as wife
+Jezebel the daughter of Ethbaal king of the Sidonians, and went and served Baal, and worshiped him* (16:31) — the three
+verbs of the law's capital case, *has gone and served other gods, and worshiped them* (Deuteronomy 17:3). *He raised up
+an altar for Baal in the house of Baal, which he had built in Samaria* (16:32): a temple for another god, built by a
+king of Israel in his own capital. *Ahab made the Asherah* (16:33), and Manasseh will be measured by it, *as Ahab king of
+Israel did* (2 Kings 21:3, WEB checked). The sins of Jeroboam were a second sanctuary for Yahweh; Ahab's are another
+god.
+
+*In his days Hiel the Bethelite built Jericho*, and Joshua's curse falls on his sons (16:34). The verse is dated by
+Ahab's reign and does not say he ordered the work. The reign opened here runs to 22:40; Elijah meets him in the next
+verse (17:1, stored WEB).
+
+See [[Ahab King over Israel]], [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]], and
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB
+Deuteronomy 17:3; 1 Kings 14:20; 16:29–34; 17:1; 22:40. WEB 2 Kings 21:3 checked at bible-api.com, 2026-12-11. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
+- Begins to reign in Asa's thirty-eighth year; twenty-two years in Samaria — 1 Kings 16:29, [[Ahab King over Israel]]
+- Marries Jezebel; serves Baal; builds the house of Baal in Samaria; makes the Asherah — 1 Kings 16:31–33
 
 ## Appears in
 
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:28; *Ahab his son reigned in his place*.
 - [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]
 - [[The Statutes of Omri - 1 Kings 16.25-26 and Micah 6.16]]
+- [[Ahab King over Israel]] — 1 Kings 16:29–34; *Ahab the son of Omri did that which was evil in Yahweh's sight above
+  all that were before him*.
+- [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]
+- [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]
+- [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
+- [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
+- [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]
 
 ## Related people
 
 - [[Omri (king of Israel)]] — his father (16:28)
+- [[Jezebel (daughter of Ethbaal)]] — his wife (16:31)
+- [[Ethbaal]] — his father-in-law, *king of the Sidonians* (16:31)
+- [[Baal (deity)]] — whom he served and worshiped (16:31–32)
+- [[Asa]] — king of Judah, by whose thirty-eighth year he is dated (16:29)
+- [[Jeroboam (son of Nebat)]] — whose sins were *a light thing* to him (16:31)
+- [[Hiel]] — who rebuilt Jericho *in his days* (16:34)
 
 ## Themes associated
 
 - [[Kingship and Empire]]
+- [[Idolatry]]
+- [[Marriage]]
+- [[Sin]]

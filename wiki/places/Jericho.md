@@ -205,6 +205,17 @@ Israel does not enter or conquer Jericho in this unit.
 
 **Joshua 12:1–24 — the list of kings.** Its king heads the western list, *the king of Jericho, one* (12:9). See [[The Kings Struck Down]].
 
+### *In his days Hiel the Bethelite built Jericho* — 1 Kings 16:34
+
+*He laid its foundation with the loss of Abiram his firstborn, and set up its gates with the loss of his youngest son
+Segub, according to Yahweh's word, which he spoke by Joshua the son of Nun* (16:34). The verse fills Joshua's oath
+(Joshua 6:26) with names, word for word, and dates it *in his days*, Ahab's. *Built* is the oath's word, with the
+foundation and the gates. Flagged, not resolved: the city is not empty between the curse and Hiel — it is in
+Benjamin's city list (Joshua 18:21), Eglon takes *the city of palm trees* (Judges 3:13), and David's envoys wait there
+(2 Samuel 10:5); the wiki reads Hiel's work as building it again as a walled city. How the sons died the text does not
+say. See [[Ahab King over Israel]], [[Hiel]], and [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB
+Joshua 6:26; 18:21; Judges 3:13; 2 Samuel 10:5; 1 Kings 16:34.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:5; *Wait at Jericho until your beards have grown*.
@@ -250,6 +261,8 @@ Israel does not enter or conquer Jericho in this unit.
 
 - [[Balak Sends for Balaam]] — Numbers 22:1–21.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted first.
+- [[Ahab King over Israel]] — 1 Kings 16:34; *Hiel the Bethelite built Jericho*.
+- [[Joshua’s Curse on Jericho and Hiel’s Sons]]
 
 ## Related places
 
@@ -257,6 +270,7 @@ Israel does not enter or conquer Jericho in this unit.
 - [[The Jordan]]
 - [[Ai]]
 - [[Valley of Achor]]
+- [[Bethel]] — Hiel's city (1 Kings 16:34)
 
 ## Events here
 
@@ -265,3 +279,5 @@ Israel does not enter or conquer Jericho in this unit.
 - [[The Sin of Achan]] — Joshua 7:1, 21; devoted things taken from its plunder.
 - Its king counted first among the thirty-one (12:9).
 - David's shamed envoys wait here until their beards grow — 2 Samuel 10:5, [[The War with Ammon and Aram]].
+- Rebuilt by Hiel the Bethelite in Ahab's days, at the cost of his firstborn and his youngest son — 1 Kings 16:34,
+  [[Ahab King over Israel]]

@@ -51,7 +51,7 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
 - [[Moses]]
 - [[Pharaoh (of the Exodus)]]
 - [[Dathan]]
-- [[Abiram]]
+- [[Abiram (son of Eliab)]]
 - [[Eliab (father of Dathan and Abiram)]]
 - [[Reuben]]
 

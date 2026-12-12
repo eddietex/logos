@@ -38,7 +38,7 @@ son of Helon, the Zebulunite prince in Numbers 1:9.
 
 ## Related people
 - [[Dathan]]
-- [[Abiram]]
+- [[Abiram (son of Eliab)]]
 - [[Reuben]]
 
 ## Themes associated

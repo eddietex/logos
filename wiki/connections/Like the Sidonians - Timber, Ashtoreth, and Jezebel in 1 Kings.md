@@ -10,7 +10,7 @@ tags: [connection]
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:6** — *there is nobody among us who knows how to cut timber like the
   Sidonians.* Stored WEB; *kaṣṣiḏōnîm* (WLC 5:20).
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:1, 5** — *Solomon loved many foreign women … Sidonians*; *Solomon went after Ashtoreth the goddess of the Sidonians*; and **11:33** *(not yet ingested; stored WEB)* — *they have … worshiped Ashtoreth the goddess of the Sidonians*.
-- **1 Kings 16:31** *(not yet ingested; stored WEB)* — Ahab *took as wife Jezebel the daughter of Ethbaal king of the
+- [[Ahab King over Israel]] — **1 Kings 16:31** — Ahab *took as wife Jezebel the daughter of Ethbaal king of the
   Sidonians, and went and served Baal*.
 - **2 Kings 23:13** *(not yet ingested; Hebrew only)* — the high places Solomon built *for Ashtoreth the abomination of
   the Sidonians*, defiled by Josiah.
@@ -51,3 +51,10 @@ Ashtoreth is the first god he goes after (11:5) — *ʾĕlōhê ṣiḏōnîm*, 
 *ʿaštōreṯ* standing in the WLC only here, at 11:33, and at 2 Kings 23:13. The skill that cut the temple's cedar (5:6)
 and the goddess of the high places come from the same people. See [[Ashtoreth (deity)]]. Source: stored WEB 1 Kings
 5:6; 11:1, 5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+### 1 Kings 16:31 now ingested
+
+In [[Ahab King over Israel]] the fifth use closes the thread: *Jezebel the daughter of Ethbaal king of the Sidonians*,
+and in the same sentence, *went and served Baal, and worshiped him* (16:31). Solomon's Sidonians brought Ashtoreth, the
+goddess; Ahab's bring Baal, and a house for him in Samaria (16:32). Ethbaal's name contains the god's. See
+[[Jezebel (daughter of Ethbaal)]] and [[Ethbaal]]. Source: stored WEB 1 Kings 16:31–32. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-11.

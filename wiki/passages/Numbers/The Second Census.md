@@ -53,7 +53,7 @@ Copied from stored WEB, raw/bible/Numbers.md.
 - [[Aaron]]
 - [[Korah (son of Izhar)]]
 - [[Dathan]]
-- [[Abiram]]
+- [[Abiram (son of Eliab)]]
 - [[Eliab (father of Dathan and Abiram)]]
 - [[Jochebed]]
 - [[Amram]]

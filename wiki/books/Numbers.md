@@ -396,7 +396,7 @@ merge, or reorder them freely.
 
 - [[Eliab (father of Dathan and Abiram)]] — named in the rebellion account (16:1–40).
 
-- [[Abiram]] — named in the rebellion account (16:1–40).
+- [[Abiram (son of Eliab)]] — named in the rebellion account (16:1–40).
 
 - [[Dathan]] — named in the rebellion account (16:1–40).
 

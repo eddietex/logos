@@ -4411,6 +4411,16 @@ prophet designates Zimri, Tibni, or Omri; the army and the people make the kings
 [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored
 WEB Deuteronomy 32:21; 1 Kings 16:8–28.
 
+### *To provoke Yahweh … to anger*; *according to Yahweh's word … by Joshua* — 1 Kings 16:29–34
+
+He does not speak in these six verses either. He is the one in whose sight Ahab does evil *above all that were before
+him* (16:30), and the one Ahab *did more yet to provoke … to anger than all the kings of Israel who were before him*
+(16:33). For the first time in Kings another god is named beside him as served and worshiped by a king of Israel, with
+a house and an altar in the capital (16:31–32). The only word of his in the passage is one spoken long before: Joshua's
+curse on the builder of Jericho, which Kings calls *Yahweh's word, which he spoke by Joshua the son of Nun*, falls on
+Hiel's sons (16:34). See [[Ahab King over Israel]] and [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored
+WEB Joshua 6:26; 1 Kings 16:29–34.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5311,6 +5321,8 @@ WEB Deuteronomy 32:21; 1 Kings 16:8–28.
   people Israel*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:12–13, 19, 25–26; *according to Yahweh's word*; provoked *with their
   vanities*.
+- [[Ahab King over Israel]] — 1 Kings 16:30, 33–34; provoked *more … than all the kings of Israel who were before him*;
+  *Yahweh's word, which he spoke by Joshua*.
 
 ## Related people
 
