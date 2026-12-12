@@ -30,7 +30,7 @@ against [[Nabal]]'s house, and four times in the Books of Kings for the eradicat
 | Verse | Speaker | Target house | Carried out? |
 |---|---|---|---|
 | **1 Samuel 25:22, 34** | [[David]] | [[Nabal]]'s house | No — stopped by [[Abigail (wife of David)]]; Yahweh strikes Nabal alone (25:38) |
-| **1 Kings 14:10** | [[Ahijah the Shilonite]] | Jeroboam's house | Yes, by Baasha (1 Kings 15:29, stored WEB) |
+| **1 Kings 14:10** | [[Ahijah the Shilonite]] | Jeroboam's house | Yes, by Baasha (1 Kings 15:29) |
 | **1 Kings 16:11** | Narrator (of Zimri) | Baasha's house | Yes, by Zimri |
 | **1 Kings 21:21** | Elijah | Ahab's house | Yes, by Jehu |
 | **2 Kings 9:8** | Prophet sent by Elisha | Ahab's house | Yes, by Jehu |
@@ -66,3 +66,12 @@ files, 2026-12-11.
 Sources: stored WEB 1 Samuel 25:22, 34, 36–39. 1 Kings 14:10; 16:11; 21:21; 2 Kings 9:8 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew of 1 Samuel 25:22, 34 from WLC (OpenScriptures morphhb), 2026-11-30. The
 six-verse count (lemma 8366) was checked across all 39 WLC files on 2026-12-11; 1 Kings 15:29 from stored WEB.
+
+### 1 Kings 15:29 now ingested
+
+In [[Nadab and Baasha of Israel]] the sentence on Jeroboam's house is carried out, and the narrator reports it not with
+the idiom of 14:10 but with the language of the conquest: *He didn't leave to Jeroboam any who breathed, until he had
+destroyed him* (15:29), the words of Joshua 11:14. Jehu son of Hanani then gives Baasha the verb of 14:10 without the
+dung, *I will utterly sweep away Baasha and his house* (16:3), and Zimri's fulfilment will use the idiom again (16:11,
+stored WEB). See [[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]]. Source: stored WEB
+Joshua 11:14; 1 Kings 14:10; 15:29; 16:3, 11.

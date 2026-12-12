@@ -1504,6 +1504,15 @@ Abishalom* (15:2, 10). The king's mother is shown to hold an office, *queen* (*g
 her (15:13); see [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]. Asa conscripts all Judah —
 *No one was exempted* (15:22) — the levy his grandfather lost the north over. See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *In the second year of Asa* — 1 Kings 15:25–16:7
+
+The northern kings receive the regnal frame, dated by Judah's king, and the first change of dynasty is told: *Baasha
+… conspired against him … killed him, and reigned in his place* (15:27–28). Yahweh's word to the new king uses the
+title of the founders, *I … made you prince over my people Israel* (16:2), and it is spoken, as it was to Jeroboam,
+when the house is being sentenced. See [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] and
+[[Prince over My People - Nagid from Saul to Hezekiah]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1851,6 +1860,8 @@ her (15:13); see [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31; the first regnal formula of Judah; *His mother's name was Naamah
   the Ammonitess*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:1–24; the first synchronisms; the queen mother removed *from being queen*; *No one was exempted*.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7; the first northern verdicts; the first change of dynasty; *prince
+  over my people Israel*.
 
 ## Related themes
 

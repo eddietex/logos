@@ -164,6 +164,13 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
 1 Kings 4:7, 17.
 
+### *Of the house of Issachar* — 1 Kings 15:27
+
+Baasha, who ends Jeroboam's house and reigns twenty-four years over Israel, is *the son of Ahijah, of the house of
+Issachar* (15:27). The tribe that had given Israel one judge, Tola (Judges 10:1), gives the northern kingdom its second
+dynasty, as Ephraim had given it the first (11:26). See [[Nadab and Baasha of Israel]]. Source: stored WEB Judges 10:1;
+1 Kings 11:26; 15:27–33.
+
 ## Timeline / key events
 
 - Born to [[Leah]] after *"God listened to Leah"*; *"God has given me my hire"* — Genesis 30:17–18,
@@ -182,6 +189,7 @@ fed the king's household for *a month in the year* (4:7). See [[Solomon's Offici
 - Numbers 2 — In Judah's camp on the east. [[The Camp Around the Tent]]
 - Numbers 7:18–23 — Issachar gives second at the altar's dedication, through Nethanel. [[The Offerings of the Twelve Princes]]
 - Numbers 10:15 — Issachar marches in Judah's camp. [[The March from Sinai]]
+- Baasha of Issachar takes the throne of Israel — 1 Kings 15:27, [[Nadab and Baasha of Israel]]
 
 ## Appears in
 
@@ -247,6 +255,7 @@ fed the king's household for *a month in the year* (4:7). See [[Solomon's Offici
 - [[The Song of Deborah]] — Judges 5:15; *the princes of Issachar were with Deborah*.
 - [[Tola and Jair]] — Judges 10:1; Tola, *a man of Issachar*, judges Israel.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:17; a provisioning district under one of the twelve officers.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:27; *Baasha the son of Ahijah, of the house of Issachar*.
 
 ## Related people
 
@@ -257,6 +266,7 @@ fed the king's household for *a month in the year* (4:7). See [[Solomon's Offici
 - [[Zebulun]] — his full brother, born next; the two are paired in both blessings
 - [[Jacob]] — his father, hired for the night that produced him
 - [[Tola (son of Puah)]] — the judge from his tribe, who bears his first son's name
+- [[Baasha]] — king of Israel, *of the house of Issachar* (1 Kings 15:27)
 
 ## Themes associated
 

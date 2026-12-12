@@ -59,6 +59,13 @@ Source: stored WEB 1 Kings 14:24; 15:1–33; 16:8, 23, 29; 22:41, 46. WEB 2 Chro
 Jeremiah 41:9; Matthew 1:7–8 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### *In the second year of Asa* — 1 Kings 15:25–33
+
+The kings of Israel are now dated by his years: Nadab begins *in the second year of Asa king of Judah* and dies *in the
+third year*; Baasha begins *in the third year of Asa* and reigns twenty-four (15:25, 28, 33). The war over Ramah is
+given again from Israel's side in the same words, *There was war between Asa and Baasha king of Israel all their days*
+(15:32; compare 15:16). See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:16, 25–33.
+
 ## Timeline / key events
 
 - Succeeds his father Abijam in Jeroboam's twentieth year — 1 Kings 15:8–10, [[Abijam and Asa of Judah]]
@@ -77,6 +84,7 @@ morphhb), 2026-12-11.
 - [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]
 - [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:25, 28, 32–33; the synchronisms of Nadab and Baasha.
 
 ## Related people
 

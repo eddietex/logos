@@ -190,7 +190,7 @@ king who *didn't return*. See [[Filling the Hand - Aaron's Sons, the Levites at 
 
 *This thing became sin to the house of Jeroboam, even to cut it off, and to destroy it from off the surface of the
 earth* (13:34). The verdict of 12:30 returns with the article shifted (*baddāḇār hazzeh*) and the house named; it is
-carried out by Baasha at 15:29 (stored WEB; not yet ingested). See
+carried out by Baasha at 15:29; see [[Nadab and Baasha of Israel]] and
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
 
 **Reading the whole.** The chapter has two messengers and one word. The word against the altar holds though its
@@ -281,7 +281,8 @@ the priest of Bethel *flee away into the land of Judah, and there eat bread* (Am
 - [[As White as Snow - Moses' Hand, Miriam, and Gehazi]]
 - [[Carry Up My Bones - Joseph's Oath and Its Keeping]]
 - [[Ahijah's Word Against Jeroboam]] (1 Kings 14:10–11) — the sentence of 13:34 dated
-- 1 Kings 15:29; 16:24; 20:35–36 *(not yet ingested; stored WEB)*
+- [[Nadab and Baasha of Israel]] (1 Kings 15:29) — the house of Jeroboam cut off
+- 1 Kings 16:24; 20:35–36 *(not yet ingested; stored WEB)*
 -  2 Kings 17:13, 24–26; 21:24; 23:15–20; Jeremiah 22:18; Lamentations 1:18; Amos 3:14; 7:10–17; 9:1; Jonah 3:10; 2
   Chronicles 9:29; 26:16–21; Galatians 1:8 *(not yet ingested; WEB checked at bible-api.com)*
 

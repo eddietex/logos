@@ -411,6 +411,13 @@ After Eleazar's fight, *the people returned after him only to take plunder* (*l�
 at Gilboa, *when the Philistines came to strip the slain* (1 Samuel 31:8). See [[David's Mighty Men]]. Source: stored WEB
 1 Samuel 31:8; 2 Samuel 23:9–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### *Gibbethon, which belonged to the Philistines* — 1 Kings 15:27
+
+They appear in Kings as the holders of a town Joshua had given to Dan and the Levites (Joshua 19:44; 21:23): *Nadab and
+all Israel were besieging Gibbethon*, which *belonged to the Philistines*, when Baasha killed him there (15:27). The
+siege is still on twenty-four years later (16:15, stored WEB). See [[Nadab and Baasha of Israel]] and [[Gibbethon]].
+Source: stored WEB Joshua 19:44; 21:23; 1 Kings 15:27; 16:15–17.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -449,6 +456,7 @@ at Gilboa, *when the Philistines came to strip the slain* (1 Samuel 31:8). See [
 - Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
 - War *again*: four champions *born to the giant* killed by David's servants at Gob and Gath — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
 - Struck by Eleazar and Shammah; garrison in Bethlehem broken through for water — 2 Samuel 23:9–17, [[David's Mighty Men]]
+- Hold Gibbethon against Israel's siege — 1 Kings 15:27, [[Nadab and Baasha of Israel]]
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9; not present; *he saved us out of the hand of the Philistines*.
@@ -506,6 +514,7 @@ at Gilboa, *when the Philistines came to strip the slain* (1 Samuel 31:8). See [
 - [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; *The Philistines had war again with Israel*; four sons of the giant.
 - [[David's Mighty Men]] — 2 Samuel 23:9–17; *defied*; *gathered together into a troop*; *the garrison of the
   Philistines was then in Bethlehem*.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:27; *Gibbethon, which belonged to the Philistines*.
 
 ## Related people
 

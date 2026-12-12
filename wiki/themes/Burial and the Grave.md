@@ -434,6 +434,14 @@ Source: stored WEB 1 Kings 2:10; 11:43; 14:20, 31.
 describes Asa's burial — *his own tomb, which he had dug out for himself*, a bed *filled with sweet odors and various
 kinds of spices*, and *a very great fire* (2 Chronicles 16:14, WEB checked). See [[Abijam and Asa of Judah]] and [[Zion]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *Buried in Tirzah* — 1 Kings 15:31; 16:4–6
+
+Nadab's reign closes with no burial and no heir, the house destroyed in the place of the formula (15:29–31). Baasha
+*slept with his fathers, and was buried in Tirzah* (16:6), and the sentence on his house is the denial of burial to
+his descendants: *The dogs will eat Baasha's descendants who die in the city* (16:4). See
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -583,6 +591,7 @@ kinds of spices*, and *a very great fire* (2 Chronicles 16:14, WEB checked). See
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:11–18; *he only of Jeroboam will come to the grave*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:31; *buried with his fathers in David's city*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:8, 24; Abijam and Asa buried in David's city.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:29–31; 16:4–6; no burial for Nadab; the dogs; Baasha *buried in Tirzah*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

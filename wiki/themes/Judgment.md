@@ -1423,6 +1423,13 @@ large*, the house swept away *as a man sweeps away dung, until it is all gone*, 
 [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *Like the house of Jeroboam* — 1 Kings 15:29–16:7
+
+Judgment on one house is carried out by the founder of the next, who is then sentenced in the same words: *I will
+utterly sweep away Baasha and his house; and I will make your house like the house of Jeroboam the son of Nebat*
+(16:3). The pattern is set for the north. See [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1896,6 +1903,7 @@ large*, the house swept away *as a man sweeps away dung, until it is all gone*, 
   not forever*.
 - [[The Man of God from Judah]] — 1 Kings 13:2, 22, 34; the altar, the man of God, and the house of Jeroboam sentenced.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:10–16; *as a man sweeps away dung*; the dogs and the birds.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:29–16:7; *I will make your house like the house of Jeroboam*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

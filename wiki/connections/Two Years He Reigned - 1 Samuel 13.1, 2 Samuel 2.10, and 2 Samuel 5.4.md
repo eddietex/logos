@@ -84,3 +84,13 @@ forty years* (11:42), *wəhayyāmîm ʾăšer mālaḵ*, David's words of 2:11. 
 each king of the undivided kingdom has forty years in the Bible's count; Samuel's own figure for Saul remains the *two
 years* discussed above. No age is given for Solomon at his accession or death. Source: stored WEB 1 Kings 2:11; 11:42.
 WEB Acts 13:21 checked at bible-api.com, 2026-12-11. Hebrew WLC, 2026-12-11.
+
+### 1 Kings 15:25 now ingested
+
+[[Nadab and Baasha of Israel]] tells Nadab's two years. *Šənāṯāyim*, *two years*, is the whole reign of four kings of
+Israel in the WLC: Nadab (1 Kings 15:25), Elah (16:8), Ahaziah (22:52, WEB 22:51), and Pekahiah (2 Kings 15:23, WEB
+checked); Nadab, Elah, and Pekahiah are each killed by a conspirator who reigns in their place (15:27–28; 16:9–10; 2
+Kings 15:25). Nadab's two years run from Asa's second year to his third (15:25, 28), the count that takes a part year as
+a whole. See [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 15:25–28;
+16:8–10; 22:51. WEB 2 Kings 15:23, 25 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.

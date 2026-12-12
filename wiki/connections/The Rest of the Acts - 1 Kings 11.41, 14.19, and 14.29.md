@@ -19,6 +19,8 @@ tags: [connection]
 - **2 Chronicles 12:15** *(not yet ingested; WEB checked)* — Rehoboam's acts *written in the histories of Shemaiah the
   prophet and of Iddo the seer, in the genealogies*; see
   [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]
+- [[Nadab and Baasha of Israel]] — **1 Kings 15:31; 16:5** — Nadab's and Baasha's acts, *written in the book of the
+  chronicles of the kings of Israel*. Stored WEB.
 - [[Abijam and Asa of Judah]] — **1 Kings 15:7, 23** — Abijam's and Asa's acts, *written in the book of the chronicles of the kings of
   Judah*. Stored WEB.
 
@@ -80,3 +82,13 @@ rest of all the acts of Asa, and all his might, and all that he did, and the cit
 *all his might* and the first *cities which he built* in the formula. Chronicles cites *the commentary of the prophet
 Iddo* for Abijah (2 Chronicles 13:22) and *the book of the kings of Judah and Israel* for Asa (16:11, both WEB
 checked). Source: stored WEB 1 Kings 15:7, 23.
+
+### 1 Kings 15:31 and 16:5 now ingested
+
+In [[Nadab and Baasha of Israel]] the formula is given to the second and third kings of Israel. Nadab's is the bare
+form, *and all that he did* (15:31), although Kings has told only his sin and his death; it stands where a burial and an
+heir stand in every earlier closing formula in Kings. Baasha's has *and what he did, and his might* (16:5), the
+*gəḇûrāṯô* first given to Asa (15:23). Chronicles will cite *the history of Jehu the son of Hanani, which is included in
+the book of the kings of Israel* for Jehoshaphat's acts (2 Chronicles 20:34, WEB checked): the prophet who spoke against
+Baasha is named as a source. See [[Jehu (son of Hanani)]]. Source: stored WEB 1 Kings 15:23, 31; 16:5. WEB 2 Chronicles
+20:34 checked at bible-api.com (`translation=web`), 2026-12-11.

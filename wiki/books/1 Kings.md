@@ -608,6 +608,24 @@ years; Baasha in Asa's thirty-sixth year after his death in Asa's twenty-sixth (
 [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]], and
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]].
 
+[[Nadab and Baasha of Israel]] (15:25–16:7) turns north and gives Israel the same frame, dated by Asa: *Nadab the son of
+Jeroboam began to reign over Israel in the second year of Asa … and he reigned over Israel two years* (15:25). The first
+regnal verdict on a king of Israel sets the measure for the rest: *He did that which was evil in Yahweh's sight, and
+walked in the way of his father, and in his sin with which he made Israel to sin* (15:26). *Baasha the son of Ahijah, of
+the house of Issachar, conspired against him* while *Nadab and all Israel were besieging Gibbethon, which belonged to
+the Philistines* (15:27) — the first conspiracy in Scripture that kills a king and takes his throne — and destroys
+Jeroboam's house in Joshua's words, *He didn't leave to Jeroboam any who breathed, until he had destroyed him*,
+*according to the saying of Yahweh, which he spoke by his servant Ahijah the Shilonite* (15:29; Joshua 11:14). Nadab
+has no burial and no heir. Baasha reigns twenty-four years in Tirzah, *walked in the way of Jeroboam* (15:33–34), and
+a new prophet, Jehu son of Hanani, repeats Ahijah's sentence to him with his name in it: *Because I exalted you out of
+the dust, and made you prince over my people Israel … I will make your house like the house of Jeroboam the son of
+Nebat. The dogs will eat Baasha's descendants* (16:1–4). After his burial the word is given again with a second reason,
+*and because he struck him* (16:7): the act the narrator had credited to Yahweh's word is counted against the man who
+did it. Flagged, not resolved: 15:29 against 16:7. See
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]],
+[[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]], and
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -660,7 +678,7 @@ merge, or reorder them freely.
 - [x] [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:1–20
 - [x] [[Rehoboam's Reign in Judah]] — 1 Kings 14:21–31
 - [x] [[Abijam and Asa of Judah]] — 1 Kings 15:1–24
-- [ ] Nadab and Baasha of Israel — 1 Kings 15:25–16:7
+- [x] [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7
 - [ ] Elah, Zimri, and Omri — 1 Kings 16:8–28
 - [ ] Ahab King over Israel — 1 Kings 16:29–34
 - [ ] Elijah Fed by Ravens — 1 Kings 17:1–7
@@ -895,6 +913,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Compassion and Mercy]] — *Nevertheless for David's sake … a lamp in Jerusalem* (15:4)
 - [[Covenant]] — *Go, break your treaty with Baasha* (15:19)
 - [[Healing]] — *in the time of his old age he was diseased in his feet* (15:23)
+- [[Kingship and Empire]] and [[Sin]] — the first northern verdict, *walked in the way of his father, and in his sin
+  with which he made Israel to sin* (15:26, 34)
+- [[War]] — *Nadab and all Israel were besieging Gibbethon* (15:27)
+- [[Judgment]] and [[Prophecy and Vision]] — *according to the saying of Yahweh*; *I will make your house like the house
+  of Jeroboam* (15:29; 16:3)
+- [[The Poor and the Vulnerable]] — *I exalted you out of the dust* (16:2)
+- [[Retribution]] — *and because he struck him* (16:7)
+- [[Burial and the Grave]] — no burial for Nadab; the dogs and the birds; *buried in Tirzah* (15:28–31; 16:4, 6)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1052,6 +1078,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Baasha]] — fortifies Ramah against Judah (15:16–22)
 - [[Ben Hadad (son of Tabrimmon)]] — *king of Syria, who lived at Damascus*, paid to break his treaty (15:18–20)
 - [[Jehoshaphat (son of Asa)]] — *reigned in his place* (15:24)
+- [[Nadab (son of Jeroboam)]] — two years; *the way of his father*; killed at Gibbethon (15:25–31)
+- [[Baasha]] — *of the house of Issachar*; conspires, destroys Jeroboam's house, reigns twenty-four years (15:27–16:6)
+- [[Ahijah the Shilonite]] — his word fulfilled (15:29)
+- [[Jehu (son of Hanani)]] — the word against Baasha (16:1–4, 7)
+- [[Elah (son of Baasha)]] — *reigned in his place* (16:6)
+- [[Issachar]] — Baasha's tribe (15:27)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1141,3 +1173,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Ijon]], [[Dan (city)]], [[Abel Beth Maacah]], [[Chinneroth]] — struck by Ben Hadad (15:20)
 - [[Tirzah (city)]] — Baasha withdraws there (15:21)
 - [[Geba]] and [[Mizpeh]] — built from Ramah's stones (15:22)
+- [[Gibbethon]] — *which belonged to the Philistines*, besieged by Israel; Nadab killed there (15:27)
+- [[Tirzah (city)]] — Baasha's capital and grave (15:33; 16:6)

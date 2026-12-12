@@ -4390,6 +4390,17 @@ against each other, as Absalom's choice of Hushai's counsel was told (2 Samuel 1
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *I exalted you out of the dust* — 1 Kings 15:29–16:7
+
+His word is the frame of both reigns. The narrator says Baasha's slaughter of Jeroboam's house was *according to the
+saying of Yahweh, which he spoke by his servant Ahijah the Shilonite* (15:29), and that it fell *because of his
+provocation with which he provoked Yahweh, the God of Israel, to anger* (15:30). Then he speaks to Baasha through Jehu
+son of Hanani in the first person: *Because I exalted you out of the dust, and made you prince over my people Israel …
+behold, I will utterly sweep away Baasha and his house* (16:2–3). He calls Israel *my people* twice in one sentence,
+the prince only set over them. The second notice gives his reasons as *all the evil that he did … and because he struck
+him* (16:7): the act that fulfilled his word is counted against its doer. See [[Nadab and Baasha of Israel]] and
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]]. Source: stored WEB 1 Kings 15:29–16:7.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5286,6 +5297,8 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:31–39; *Yahweh, the God of Israel, says*; *I will tear*; *I will build you a
   sure house*; *but not forever*.
 - [[The Kingdom Divided]] — 1 Kings 12:15, 22–24; *a thing brought about from Yahweh*; *this thing is from me*.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:29–16:7; *I exalted you out of the dust, and made you prince over my
+  people Israel*.
 
 ## Related people
 

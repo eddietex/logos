@@ -349,7 +349,9 @@ whether *Zeruah* plays on *ṣāraʿaṯ*; Shishak's relation to the Pharaoh of 
   have not been as my servant David*
 - [[Rehoboam's Reign in Judah]] (1 Kings 14:21, 25–26) — *the city which Yahweh had chosen … to put his name there*;
   Shishak against Jerusalem
-- 1 Kings 15:29; 17:9–10 *(not yet ingested; stored WEB)*
+- [[Nadab and Baasha of Israel]] (1 Kings 15:29) — *the saying of Yahweh, which he spoke by his servant Ahijah the
+  Shilonite*
+- 1 Kings 17:9–10 *(not yet ingested; stored WEB)*
 - 2 Kings 2:12; 10:29; 17:20–21; 2 Chronicles 4:17; 9:29; 10:2, 15; Nehemiah 4:17; Psalm 81:6; 132:17; Jeremiah 26:21
   *(not yet ingested; WLC, WEB not checked)*
 

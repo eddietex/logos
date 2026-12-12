@@ -156,7 +156,7 @@ at home and sends.
 who will cut off the house of Jeroboam* (14:14). *Hēqîm*, *raise up*, is the verb Kings used of Solomon's adversaries,
 *Yahweh raised up an adversary* (11:14, 23), and the narrator never used it of Jeroboam; the king raised up is Baasha,
 who carries out the word at 15:29, *according to the saying of Yahweh, which he spoke by his servant Ahijah the
-Shilonite* (stored WEB; not yet ingested). The end of the verse is obscure. The WEB's *This is the day! What? Even
+Shilonite*; see [[Nadab and Baasha of Israel]]. The end of the verse is obscure. The WEB's *This is the day! What? Even
 now.* renders *zeh hayyôm ûmeh gam-ʿattâ*, literally *this the day, and what? also now*; the clause is read as *this
 very day, indeed already now*, or *this is the day — and what, even now?*, and the Septuagint tradition differs
 (reported, not adopted; recalled, not verified).
@@ -286,7 +286,9 @@ Egyptian; recalled, not verified, and not used here.
 - [[Rehoboam's Reign in Judah]] (1 Kings 14:23, 29–31) — Judah's Asherim; the book of the kings of Judah; *war between
   Rehoboam and Jeroboam continually*
 - [[Abijam and Asa of Judah]] (1 Kings 15:5, 21) — *except only in the matter of Uriah*; Baasha *lived in Tirzah*
-- 1 Kings 15:25–30; 16:2–4, 7, 11, 23–25, 30; 21:21–24 *(not yet ingested; stored WEB)*
+- [[Nadab and Baasha of Israel]] (1 Kings 15:25–16:7) — the house struck *according to the saying of Yahweh*; the
+  sentence repeated against Baasha
+- 1 Kings 16:11, 23–25, 30; 21:21–24 *(not yet ingested; stored WEB)*
 - 2 Kings 1:2; 8:7–10; 9:10, 36; 17:6, 21–23; 2 Chronicles 7:20; 19:3; Jeremiah 15:3; 16:4; Ezekiel 23:35; Nehemiah
   9:26; Matthew 11:7 *(not yet ingested; WEB checked at bible-api.com)*
 

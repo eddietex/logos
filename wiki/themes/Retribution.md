@@ -872,6 +872,14 @@ text gives both grounds without weighing them. See [[The Death of Shimei]] and
 [[Yahweh Has Returned It on Your Head - Shimei's Charge and Solomon's Verdict]]. Source: stored WEB 2 Samuel 16:8;
 1 Kings 2:42–44.
 
+### *And because he struck him* — 1 Kings 16:7
+
+Baasha's slaughter of Jeroboam's house fulfilled Yahweh's word (15:29), and Yahweh's word counts it against him:
+*because of all the evil that he did … in being like the house of Jeroboam, and because he struck him* (16:7). The
+instrument of a just sentence is judged for his own act. See
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1235,6 +1243,7 @@ text gives both grounds without weighing them. See [[The Death of Shimei]] and
 - [[The Death of Adonijah]] — 1 Kings 2:23–25; *against his own life*; *he fell on him, so that he died*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:31–34; *Yahweh will return his blood on his own head*.
 - [[The Death of Shimei]] — 1 Kings 2:44; *Yahweh will return your wickedness on your own head*.
+- [[Nadab and Baasha of Israel]] — 1 Kings 16:7; *and because he struck him*.
 
 ## Related themes
 

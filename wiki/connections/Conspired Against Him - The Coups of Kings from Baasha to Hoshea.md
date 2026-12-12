@@ -1,0 +1,75 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Conspired Against Him - The Coups of Kings from Baasha to Hoshea
+
+## Passages involved
+
+- [[Saul Kills the Priests of Nob]] — **1 Samuel 22:8, 13** — *all of you have conspired against me*; *Why have you
+  conspired against me, you and the son of Jesse?* (stored WEB)
+- [[Absalom's Conspiracy]] — **2 Samuel 15:12, 31** — *The conspiracy was strong*; *Ahithophel is among the
+  conspirators with Absalom* (stored WEB)
+- [[Nadab and Baasha of Israel]] — **1 Kings 15:27** — *Baasha the son of Ahijah, of the house of Issachar, conspired
+  against him; and Baasha struck him at Gibbethon* (stored WEB)
+- **1 Kings 16:9, 16, 20** *(not yet ingested; stored WEB)* — *His servant Zimri, captain of half his chariots,
+  conspired against him*; *Zimri had conspired*; *his treason that he committed*
+- **2 Kings 9:14; 10:9** *(not yet ingested; WEB checked)* — *Jehu the son of Jehoshaphat the son of Nimshi conspired
+  against Joram*; *I conspired against my master and killed him*
+- **2 Kings 15:10, 25, 30** *(not yet ingested; WEB checked)* — Shallum against Zechariah, Pekah against Pekahiah,
+  Hoshea against Pekah
+- **2 Kings 17:4** *(not yet ingested; WEB checked)* — *The king of Assyria found conspiracy in Hoshea*
+- **2 Kings 12:20; 14:19; 21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Joash, Amaziah, and
+  Amon of Judah
+- **Amos 7:10** *(not yet ingested; WEB checked)* — *Amos has conspired against you in the middle of the house of
+  Israel*
+
+## Analysis
+
+**Before Kings, the word is an accusation.** *Qāšar*, *bind*, *tie*, used of a conspiracy, first describes a plot
+against a king in Saul's mouth: he accuses his servants and then Ahimelech the priest of conspiring with David (1
+Samuel 22:8, 13), and the charge is false. Absalom's *conspiracy was strong* (2 Samuel 15:12), and it drove David from
+Jerusalem, but it did not kill him. No king is killed by a conspiracy in Samuel; Ishbosheth is killed in his bed by two
+of his captains (2 Samuel 4:5–7), and the verb is not used.
+
+**In Kings it is how the north changes hands.** Baasha's is the first: *conspired against him … struck him … killed
+him, and reigned in his place* (1 Kings 15:27–28). The sequence *qāšar … hikkâ … wayyamlōḵ taḥtāyw* becomes a pattern:
+
+| Conspirator | King killed | Reference |
+|---|---|---|
+| Baasha, *of the house of Issachar* | Nadab son of Jeroboam | 1 Kings 15:27–28 |
+| Zimri, *captain of half his chariots* | Elah son of Baasha | 1 Kings 16:9–10 |
+| Jehu son of Nimshi | Joram son of Ahab | 2 Kings 9:14–24 |
+| Shallum son of Jabesh | Zechariah son of Jeroboam | 2 Kings 15:10 |
+| Pekah son of Remaliah, *his captain* | Pekahiah son of Menahem | 2 Kings 15:25 |
+| Hoshea son of Elah | Pekah son of Remaliah | 2 Kings 15:30 |
+
+Six kings of Israel are killed by a conspirator who reigns in their place; Menahem also kills Shallum
+and reigns in his place (2 Kings 15:14, WEB checked), without the verb. Three of the conspirators are
+officers (Zimri, Jehu, Pekah), and two of the kings killed are sons in their second year (Nadab, Pekahiah; Elah too
+reigned *two years*, 16:8). In Judah the verb is used of three kings killed by their own servants or people — Joash,
+Amaziah, and Amon (2 Kings 12:20; 14:19; 21:23) — and in each case the throne passes to the dead king's son, not to the
+conspirator. The house of David is not replaced by conspiracy; the houses of Israel are.
+
+**Prophecy and conspiracy.** Two of the northern coups are said to fulfil a prophet's word: Baasha's (15:29, Ahijah) and
+Zimri's (16:12, Jehu son of Hanani), and Jehu son of Nimshi is anointed for his (2 Kings 9:1–10). The prophet himself
+can be charged with the crime: Amaziah of Bethel reports to Jeroboam son of Joash, *Amos has conspired against you*
+(Amos 7:10). The last use in Israel turns outward. Hoshea, who came to the throne by conspiracy, is found in
+*conspiracy* against the king of Assyria (2 Kings 17:4), and the kingdom ends.
+
+## Significance
+
+- The thread draws the line Kings draws between the two kingdoms. Judah's kings are judged by *David his father* and
+  succeeded by sons; Israel's are judged by *the way of Jeroboam* and repeatedly succeeded by the men who killed them.
+  See [[Kingship and Empire]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+  [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
+- For the earlier pattern of a usurper's chariots and runners, see
+  [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]].
+
+Sources: stored WEB 1 Samuel 22:8, 13; 2 Samuel 4:5–7; 15:12, 31; 1 Kings 15:27–29; 16:8–20. WEB 2 Kings 9:14; 10:9;
+12:20; 15:14; 14:19; 15:10, 25, 30; 17:4; 21:23; Amos 7:10 checked at bible-api.com (`translation=web`), 2026-12-11.
+Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-11: *qāšar* (7194) as
+*conspire* in 1 Samuel 22:8, 13; 2 Samuel 15:31; 1 Kings 15:27; 16:9, 16; 2 Kings 9:14; 10:9; 12:21 (WEB 12:20); 14:19;
+15:10, 25, 30; 21:23–24; 2 Chronicles 24:21, 25–26; 33:24–25; Amos 7:10; the noun *qešer* (7195) in Samuel and Kings at
+2 Samuel 15:12; 1 Kings 16:20; 2 Kings 11:14; 12:21; 14:19; 15:15, 30; 17:4.

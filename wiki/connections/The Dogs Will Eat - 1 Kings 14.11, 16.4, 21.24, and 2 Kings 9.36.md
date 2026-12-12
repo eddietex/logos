@@ -12,9 +12,8 @@ tags: [connection]
 - [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:11** — *The dogs will eat he who belongs to Jeroboam who dies in
   the
   city; and the birds of the sky will eat he who dies in the field: for Yahweh has spoken it*
-- **1 Kings 16:4** *(not yet ingested; stored WEB)* — against Baasha: *The dogs will eat Baasha's descendants who die
-  in
-  the city; and he who dies of his in the field, the birds of the sky will eat*
+- [[Nadab and Baasha of Israel]] — **1 Kings 16:4** — Jehu son of Hanani against Baasha: *The dogs will eat Baasha's
+  descendants who die in the city; and he who dies of his in the field, the birds of the sky will eat*
 - **1 Kings 21:23–24** *(not yet ingested; stored WEB)* — against Jezebel and Ahab: *The dogs will eat he who dies of
   Ahab in the city; and the birds of the sky will eat he who dies in the field*
 - **2 Kings 9:10, 36** *(not yet ingested; WEB checked)* — *The dogs will eat Jezebel on the plot of ground of
@@ -58,3 +57,13 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *keleḇ* with *�
 2
 Kings 9:10, 36; Exodus 22:30 (WLC); Jeremiah 15:3; with *ʿôp̄* as well, only 1 Kings 14:11; 16:4; 21:24; Jeremiah
 15:3.
+
+### 1 Kings 16:4 now ingested
+
+In [[Nadab and Baasha of Israel]] the sentence is spoken by [[Jehu (son of Hanani)]] to the man who carried out the
+first one. Baasha destroyed Jeroboam's house *according to the saying of Yahweh* (15:29), and the next oracle gives
+Baasha's house the same dogs and birds, with the comparison made explicit: *I will make your house like the house of
+Jeroboam the son of Nebat* (16:3). The formula passes from Ahijah to Jehu unchanged but for the name: *hammēṯ ləḇaʿšāʾ*,
+*the one of Baasha who dies*, in place of the one *of Jeroboam*. Baasha himself is *buried in Tirzah* (16:6); as with
+Jeroboam, the sentence falls on the son. See [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]].
+Source: stored WEB 1 Kings 14:11; 15:29; 16:3–6. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

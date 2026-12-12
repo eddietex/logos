@@ -35831,3 +35831,72 @@ Chronicles 16:6; *šāʿan* in 2 Chronicles 13:18; 14:10 (WEB 14:11); 16:7, 8. W
 8:19; 9:2; 10:13; 12:3; 14:4; 15:4, 29, 35; 18:22; 23:4–6, 8, 12; 24:8, 12, 15; 2 Chronicles 11:20–22; 13:1–16:14;
 21:7; 29:16; 30:14; Psalm 132:17; Jeremiah 13:18; 29:2; 41:9; Matthew 1:7–8 checked at bible-api.com
 (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 15.25-16.7 — Nadab and Baasha of Israel
+
+Unattended run (`/ingest auto`). Created [[Nadab and Baasha of Israel]] (1 Kings 15:25–16:7): Nadab's two years dated
+by Asa, running from Asa's second year into his third (the part-year count, observed within these reigns and not
+adopted as a rule); the first regnal verdict on a king of Israel, *walked in the way of his father, and in his sin with
+which he made Israel to sin*; Baasha *of the house of Issachar* conspiring at the siege of *Gibbethon, which belonged to
+the Philistines* — the first conspiracy that kills a king and takes his throne; the house of Jeroboam destroyed in
+Joshua's words, *didn't leave … any who breathed, until he had destroyed him* (Joshua 11:14), *according to the saying
+of Yahweh* by Ahijah; Nadab without burial or heir; 15:16 repeated verbatim at 15:32; Baasha's twenty-four years in
+Tirzah *in the way of Jeroboam*; Jehu son of Hanani's oracle cut on Ahijah's pattern (*yaʿan ʾăšer hărîmōṯîḵā … nāḡîḏ
+ʿal ʿammî yiśrāʾēl*), with *out of the dust* for *from among the people*; *sweep away*, the dogs and the birds; Baasha's
+burial in Tirzah and Elah; the second notice after the burial, *and because he struck him*. New people:
+[[Jehu (son of Hanani)]], [[Elah (son of Baasha)]]. New connections:
+[[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]],
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]], and
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]].
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Nadab (son of Jeroboam)]] and [[Baasha]] (the *ahead, not yet ingested* text replaced by a section; timeline, appears
+in, related, themes), [[Ahijah the Shilonite]], [[Jeroboam (son of Nebat)]], [[Asa]], [[Issachar]],
+[[The Philistines]], [[God]] (new section and appears in each); places [[Gibbethon]] and [[Tirzah (city)]] (new
+section, appears in, events); themes [[Kingship and Empire]], [[Sin]], [[Idolatry]], [[Prophecy and Vision]],
+[[Judgment]], [[Retribution]], [[War]], [[Burial and the Grave]], [[The Poor and the Vulnerable]] (new section and key
+passage each); connections [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Prince over My People - Nagid from Saul to Hezekiah]] (1 Kings 1:35 and 14:7 also linked to their passages),
+[[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]], and
+[[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]] (linked; *now ingested*
+sections); passages [[Ahijah's Word Against Jeroboam]], [[The Man of God from Judah]], [[Ahijah's Torn Garment]], and
+[[Abijam and Asa of Judah]] (*not yet ingested* references to 15:25–16:7 replaced with links). Indexes:
+[[books/index|Books]] (1 Kings 34 / 50); people (Elah new and Baasha rewritten in A–E; Jehu new in F–M; Nadab
+rewritten in N–Z; Ahijah the Shilonite, Asa, Issachar, Jeroboam, God, The Philistines revised); places (Gibbethon,
+Tirzah revised); nine theme rows; connections (three new in A–C; eight rows revised); and [[index|Wiki Index]] counts
+(15 / 66 started, 14 complete; 610 passages, 554 people, 683 places, 88 themes, 1264 connections). Paragraphs added
+this pass that ran past the wrap width were reflowed, links kept whole.
+
+Judgment calls: boundary 15:25–16:7 as planned — Nadab's seven verses kept with Baasha's because 15:29 is both the end
+of Nadab's house and Baasha's first act, and 16:7, placed after Baasha's burial formula, kept with the reign it judges;
+16:8 opens Elah with a new synchronism. Title as planned, the northern counterpart of *Abijam and Asa of Judah*. Page
+names: `Jehu (son of Hanani)`, qualified from the start because Jehu son of Nimshi (2 Kings 9) will need his own page;
+`Elah (son of Baasha)`, qualified because the WLC names other Elahs (Genesis 36:41; 1 Chronicles 4:15; 9:8; 2 Kings
+15:30) and the valley of Elah. No pages for Baasha's father Ahijah (a patronymic only; the text does not remark that
+an Ahijah's son fulfils Ahijah's word) or for Hanani (his acts are in 2 Chronicles 16, not yet ingested). The *kāʿas*
+refrain went into the passage and the Sins of Jeroboam connection rather than a page of its own; the
+prophecy–fulfilment formula (*kiḏḇar yhwh ʾăšer dibber bəyaḏ ʿaḇdô*) was noted on the passage page and left for a
+connection when more of its uses are ingested.
+
+Flagged, recorded, and left open: 15:29 credits Baasha's slaughter of Jeroboam's house to *the saying of Yahweh*, and
+16:7 counts *because he struck him* against him; the referent of *him* in 16:7. Reported, not adopted: *because he
+[Yahweh] struck him* as a reading of 16:7; Hanani the seer of 2 Chronicles 16:7 as Jehu's father (Chronicles' *son of
+Hanani the seer* supports it); the part-year count as a general rule for the synchronisms.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *nəšāmâ* (5397) with *šāʾar* (7604) at Joshua 10:40; 11:14;
+1 Kings 15:29; Daniel 10:17, as the hiphil's object only Joshua 11:14 and 1 Kings 15:29; *rûm* (7311) with *ʿāp̄ār*
+(6083) only 1 Samuel 2:8; Psalm 113:7; 1 Kings 16:2; *Gibbethon* (1405) only Joshua 19:44; 21:23; 1 Kings 15:27; 16:15,
+17; *Jehu* with *Hanani* (3058 + 2607) only 1 Kings 16:1, 7; 2 Chronicles 19:2; 20:34; *bāʿar* + *ʾaḥărê* of a house
+only 1 Kings 14:10; 16:3; 21:21; *maʿăśê yāḏayim* with *kāʿas* at Deuteronomy 31:29; 1 Kings 16:7; 2 Kings 22:17;
+2 Chronicles 34:25; Jeremiah 25:6, 7; 32:30; 44:8 (2 Kings 23:19 has the two lemmas apart); *kāʿas* (3707) in 1 Kings
+14:9, 15; 15:30; 16:2, 7, 13, 26, 33; 21:22; 22:54 and seven verses of 2 Kings; *qāšar* (7194) and *qešer* (7195) as
+listed on the conspiracy connection; *šənāṯāyim* as a whole reign at 1 Kings 15:25; 16:8; 22:52; 2 Kings 15:23; *the
+word of Yahweh which he spoke by the hand of his servant* at 1 Kings 8:56; 14:18; 15:29; 2 Kings 9:36; 10:10; 14:25;
+24:2; 1 Kings 14:7 and 16:2 opening and closing alike. WEB from the stored books; 2 Kings 9:7, 14; 10:9, 29, 30; 12:20;
+14:19; 15:10, 14, 23, 25, 30; 17:4; 21:23; 2 Chronicles 16:7; 19:2; 20:34; Hosea 1:1, 4; Isaiah 10:5–7, 12; Amos 7:10
+checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started
+book pages).

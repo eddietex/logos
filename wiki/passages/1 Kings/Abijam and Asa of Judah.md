@@ -158,7 +158,8 @@ which David his father had dedicated, the silver, the gold, and the vessels*. Sh
 (14:26); Asa refills them with his father's gifts and his own. Three verses later he empties them again.
 
 **Baasha and Ben Hadad (15:16–22).** *There was war between Asa and Baasha king of Israel all their days* (15:16). Baasha
-has not yet been introduced; his coup and reign come in the next pericope (15:27–16:7). *Baasha king of Israel went up
+has not yet been introduced; his coup and reign come in the next pericope,
+[[Nadab and Baasha of Israel]] (15:27–16:7). *Baasha king of Israel went up
 against Judah, and built Ramah, that he might not allow anyone to go out or come in to Asa king of Judah* (15:17). Ramah
 is in Benjamin, on the road north from Jerusalem; *build* is *fortify*, and the purpose is a blockade. Chronicles has
 Baasha's move *in the thirty-sixth year of Asa's reign* (2 Chronicles 16:1), but by Kings' own dates Baasha died in
@@ -324,7 +325,8 @@ word. Chronicles, telling the same reign, sends a seer to say the word, and the 
 - [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]
 - [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
-- 1 Kings 15:25–16:8, 23; 21:26; 22:41–46 *(not yet ingested; stored WEB)*
+- [[Nadab and Baasha of Israel]] (1 Kings 15:25–16:7) — the synchronisms by Asa's years; the war restated
+- 1 Kings 16:8, 23; 21:26; 22:41–46 *(not yet ingested; stored WEB)*
 - 2 Kings 8:19; 10:13; 12:2–3, 18; 14:3–4; 15:3–4, 29, 34–35; 16:8; 18:3–4, 15, 22; 22:2; 23:4, 6, 12; 2 Chronicles
   11:20–22; 13:1–16:14; 21:7; 29:16; 30:14; Psalm 132:17; Jeremiah 13:18; 29:2; 41:9; Matthew 1:7–8 *(not yet
   ingested; WEB checked at bible-api.com, except 2 Kings 12:2; 14:3; 15:3, 34; 18:3; 22:2, WLC only)*

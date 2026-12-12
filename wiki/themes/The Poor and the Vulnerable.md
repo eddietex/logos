@@ -654,6 +654,14 @@ The text does not comment on their trade and does not explain it; it lets them s
 the king hear them through. The judgment that follows is the one *all Israel heard* (3:28). See [[Solomon Judges Between Two Mothers]] and
 [[Two Mothers (of Solomon's time)]]. Source: stored WEB 1 Kings 3:16–28.
 
+### *Out of the dust* — 1 Kings 16:2
+
+Hannah's *He raises up the poor out of the dust* (1 Samuel 2:8) is spoken by Yahweh of a king: *Because I exalted you
+out of the dust, and made you prince over my people Israel* (16:2). In the WLC *rûm* with *ʿāp̄ār* stands only there,
+in Psalm 113:7, and here. The man raised from the dust is reminded of it in the word that ends his house. See
+[[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -779,6 +787,7 @@ the king hear them through. The judgment that follows is the one *all Israel hea
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:6–22; the mill, the pledge, the wage, the widow's garment, and the gleanings.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:12–13; the third-year tithe given so the four *"eat within your gates, and be filled"*, and declared before Yahweh.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–18; two prostitutes, no witness, heard by the king.
+- [[Nadab and Baasha of Israel]] — 1 Kings 16:2; *I exalted you out of the dust*.
 
 ## Related themes
 

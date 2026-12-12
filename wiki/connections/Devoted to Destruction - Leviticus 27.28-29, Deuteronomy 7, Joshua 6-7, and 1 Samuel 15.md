@@ -238,3 +238,10 @@ vocabulary is not: no word of Yahweh commands it, Saul's own guard refuses it (2
 (22:18). Like Numbers 31 above, it is a total killing that the text does not call *ḥērem*. See [[Saul Kills the Priests of Nob]] and
 [[From Man to Woman, Infant to Nursing Baby - Amalek Spared and Nob Struck]]. Source: stored WEB 1 Samuel 15:3;
 22:17–19. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 1 Kings 15:29 — the conquest's words turned on Israel
+
+Baasha's destruction of Jeroboam's house is told in the words of Joshua 11:14, *He didn't leave to Jeroboam any who
+breathed, until he had destroyed him* (15:29), though the text does not call it *ḥērem* and does not say it was
+commanded. See [[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]] and
+[[Nadab and Baasha of Israel]]. Source: stored WEB Joshua 11:14; 1 Kings 15:29.

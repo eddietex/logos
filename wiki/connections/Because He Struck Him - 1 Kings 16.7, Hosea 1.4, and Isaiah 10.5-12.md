@@ -1,0 +1,56 @@
+---
+type: connection
+subtype: thematic-parallel
+tags: [connection]
+---
+# Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12
+
+## Passages involved
+
+- [[Nadab and Baasha of Israel]] — **1 Kings 15:29; 16:7** — Baasha destroys Jeroboam's house *according to the
+  saying of Yahweh*; then Yahweh's word comes against him *in being like the house of Jeroboam, and because he struck
+  him* (stored WEB)
+- **2 Kings 9:7; 10:30** *(not yet ingested; WEB checked)* — Jehu son of Nimshi commissioned, *You must strike your
+  master Ahab's house*, and commended, *Because you have done well in executing that which is right in my eyes … your
+  descendants shall sit on the throne of Israel to the fourth generation*
+- **Hosea 1:4** *(not yet ingested; WEB checked)* — *I will avenge the blood of Jezreel on the house of Jehu, and will
+  cause the kingdom of the house of Israel to cease*
+- **Isaiah 10:5–7, 12** *(not yet ingested; WEB checked)* — *Alas Assyrian, the rod of my anger … However he doesn't
+  mean so … I will punish the fruit of the willful proud heart of the king of Assyria*
+
+## Analysis
+
+**One act, two verdicts.** In 1 Kings 15:29 the narrator says Baasha's destruction of Jeroboam's house fulfilled
+*the saying of Yahweh, which he spoke by his servant Ahijah the Shilonite*. In 16:7 Yahweh's word through Jehu son of
+Hanani gives two grounds for the sentence on Baasha's own house: *all the evil that he did … in being like the house of
+Jeroboam, and because he struck him* (*wəʿal ʾăšer-hikkâ ʾōṯô*). On the usual reading *him* is Jeroboam, or his
+house, and the act that fulfilled the word is counted against the man who did it. Some read *because he [Yahweh]
+struck him* instead, which removes the tension (reported, not adopted). Kings sets the two verses nine apart and does
+not reconcile them.
+
+**The same shape in Jehu son of Nimshi.** The case returns with the next dynasty but one. Jehu is anointed and told,
+*You must strike your master Ahab's house* (2 Kings 9:7), and after it is done Yahweh says, *you have done well in
+executing that which is right in my eyes* (10:30). Hosea, prophesying *in the days of Jeroboam the son of Joash* (Hosea
+1:1), Jehu's great-grandson, names his first son for the place of that slaughter: *I will avenge the blood of Jezreel on
+the house of Jehu* (Hosea 1:4). The commissioned act is commended in Kings and avenged in Hosea. Kings itself has
+already said that Jehu *didn't depart from the sins of Jeroboam* (2 Kings 10:29, WEB checked), so that the agent of the
+judgment shared the sin of those he judged — as Baasha did (1 Kings 15:34).
+
+**The rod of my anger.** Isaiah gives the principle in general form for a foreign instrument. Assyria is *the rod of my
+anger*, sent *against the people who anger me*; *however he doesn't mean so, neither does his heart think so; but it is
+in his heart to destroy*; and when Yahweh *has performed his whole work on Mount Zion*, he will *punish the fruit of the
+willful proud heart of the king of Assyria* (Isaiah 10:5–7, 12). The instrument is judged by its own intent, not by the
+use Yahweh makes of it.
+
+## Significance
+
+- The three texts keep two claims together: Yahweh's word governs the fall of a house, and the man who brings it down
+  answers for his own violence and his own heart. Baasha, Jehu, and Assyria each fulfil a sentence and each come under
+  one. See [[Providence]], [[Retribution]], [[Judgment]], and [[Kingship and Empire]].
+- Kings' formula makes the point for Baasha without comment: *I will make your house like the house of Jeroboam*
+  (16:3). See [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]] and
+  [[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]].
+
+Sources: stored WEB 1 Kings 15:29–34; 16:1–7. WEB 2 Kings 9:7; 10:29–30; Hosea 1:1, 4; Isaiah 10:5–7, 12 checked at
+bible-api.com (`translation=web`), 2026-12-11. Hebrew of 1 Kings 16:7 from the Westminster Leningrad Codex
+(OpenScriptures morphhb), 2026-12-11.

@@ -21,8 +21,10 @@ tags: [connection]
   above all his house, to appoint me prince over the people of Yahweh, over Israel.* (stored WEB)
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* (stored WEB)
-- **1 Kings 1:35; 14:7; 16:2; 2 Kings 20:5** *(not yet ingested)* — Solomon, Jeroboam, Baasha, and Hezekiah (WEB
-  checked).
+- [[Solomon Anointed at Gihon]] — **1 Kings 1:35** — Solomon *prince over Israel and over Judah* (stored WEB)
+- [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:7** — *I exalted you from among the people* (stored WEB)
+- [[Nadab and Baasha of Israel]] — **1 Kings 16:2** — *I exalted you out of the dust* (stored WEB)
+- **2 Kings 20:5** *(not yet ingested; WEB checked)* — Hezekiah, *the prince of my people*
 
 ## Analysis
 
@@ -93,3 +95,12 @@ him whom Yahweh has chosen?* of Saul (1 Samuel 10:24), so the verse sets the two
 was chosen *above* the other. *Ləṣawwōṯ*, *to appoint*, *to command*, is the verb of 1 Samuel 13:14, *Yahweh has
 appointed him to be prince over his people*, *wayṣawwēhû* (WLC). See [[The Ark Brought to the City of David]].
 Source: stored WEB 1 Samuel 10:24; 13:14; 2 Samuel 6:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 1 Kings 16:2 ingested
+
+In [[Nadab and Baasha of Israel]] Baasha's appointment is given in Jeroboam's words with one phrase changed. Both
+oracles open *yaʿan ʾăšer hărîmōṯîḵā*, *because I exalted you*, and continue *wāʾettenḵā nāḡîḏ ʿal ʿammî yiśrāʾēl*, *and
+made you prince over my people Israel* (14:7; 16:2, WLC); Jeroboam was raised *from among the people*, Baasha *out of
+the dust*. The title is again spoken only in the sentence that ends the house. See
+[[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]]. Source: stored WEB 1 Kings 14:7; 16:2. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.

@@ -12,8 +12,9 @@ tags: [connection]
   sin to the house of Jeroboam, even to cut it off*
 - [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:16** — *the sins of Jeroboam, which he has sinned, and with which he
   has made Israel to sin*
-- **1 Kings 15:30, 34; 16:2, 19, 26; 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that
-  follow
+- [[Nadab and Baasha of Israel]] — **1 Kings 15:26, 30, 34; 16:2** — the formula in the verdicts on Nadab and Baasha and
+  in Jehu son of Hanani's word
+- **1 Kings 16:19, 26; 21:22; 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that follow
 - **2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
   28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
@@ -72,3 +73,14 @@ Kings 3:3; 10:28–29, 31; 13:2, 6, 11; 14:24; 15:9, 18; 17:21–22; 23:15 check
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11: lemma 3379 with 2398 (hiphil) in 21 verses — 1 Kings
 14:16; 15:30, 34; 16:2, 19, 26; 21:22; 22:53; 2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28; 17:21;
 23:15.
+
+### 1 Kings 15:26–16:2 now ingested
+
+[[Nadab and Baasha of Israel]] gives the formula its first uses as a regnal verdict. The first does not name Jeroboam:
+Nadab *walked in the way of his father, and in his sin with which he made Israel to sin* (15:26), so 15:26 is not among
+the twenty-one verses counted above, though it is the same sentence. The second names him as the cause of his own
+house's fall, *for the sins of Jeroboam which he sinned, and with which he made Israel to sin* (15:30). The third
+measures a man of another house by him: Baasha *walked in the way of Jeroboam, and in his sin* (15:34), and Yahweh's
+word to Baasha moves the phrase from Jeroboam to Baasha himself, *you … have made my people Israel to sin* (16:2). From
+the second dynasty on, *the way of Jeroboam* is not a family inheritance but a royal one. Source: stored WEB 1 Kings
+15:26–34; 16:2. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.

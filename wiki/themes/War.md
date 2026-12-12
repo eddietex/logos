@@ -1381,6 +1381,14 @@ money: Baasha fortifies Ramah, Asa buys Ben Hadad, Baasha withdraws, and Judah's
 and Mizpah (15:17–22). Chronicles tells a pitched battle for Abijah and another for Asa (2 Chronicles 13:3–20;
 14:9–15, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *Besieging Gibbethon* — 1 Kings 15:27, 32
+
+The king of Israel is killed at the siege of a Philistine-held town, *for Nadab and all Israel were besieging
+Gibbethon* (15:27), and the siege is still on twenty-four years later (16:15, stored WEB). The war with Judah is
+restated from Israel's side, *There was war between Asa and Baasha king of Israel all their days* (15:32). See
+[[Gibbethon]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1655,6 +1663,7 @@ and Mizpah (15:17–22). Chronicles tells a pitched battle for Abijah and anothe
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:25–30; Shishak *came up against Jerusalem*; *war between Rehoboam and
   Jeroboam continually*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:6–7, 16–22; *war … all their days*; Ramah fortified and dismantled.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:27, 32; the siege of Gibbethon; *war … all their days*.
 
 ## Related themes
 

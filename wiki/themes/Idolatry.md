@@ -800,6 +800,13 @@ image for an Asherah*, and cut it down and burned it at the Kidron (15:13), with
 that limits every good king's reform until Hezekiah. See [[Abijam and Asa of Judah]],
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]], and [[Asherah]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *The way of Jeroboam* — 1 Kings 15:34; 16:2
+
+The king who destroys Jeroboam's house keeps Jeroboam's worship: Baasha *walked in the way of Jeroboam, and in his sin*
+(15:34). Kings does not describe the worship again; *the way of Jeroboam* now names the calves of Bethel and Dan
+(12:28–30) without mentioning them. See [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -969,6 +976,7 @@ that limits every good king's reform until Hezekiah. See [[Abijam and Asa of Jud
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:23–24; *high places, sacred pillars, and Asherah poles on every high
   hill and under every green tree*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:12–14; the idols removed, the Asherah image burned, *the high places were not taken away*.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:34; 16:2; the calves kept by the king who ended Jeroboam's house.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

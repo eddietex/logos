@@ -468,6 +468,14 @@ spoke by his servant Ahijah the prophet* (14:18). See [[Ahijah's Word Against Je
 [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]. Source:
 stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *According to the saying of Yahweh* — 1 Kings 15:29; 16:1–7
+
+Ahijah's word against Jeroboam's house is marked fulfilled, *according to the saying of Yahweh, which he spoke by his
+servant Ahijah the Shilonite* (15:29), and a new prophet, Jehu son of Hanani, repeats it against the man who fulfilled
+it (16:1–4). The narrator gives the word twice, before and after Baasha's death (16:1, 7). See
+[[Jehu (son of Hanani)]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -742,6 +750,7 @@ stored WEB 1 Kings 14:1–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   as you are … He lied to him*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:5–18; the prophet told beforehand, and the child's death as the
   sign.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:29; 16:1–7; Ahijah's word fulfilled; Jehu son of Hanani's word.
 
 ## Related themes
 

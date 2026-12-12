@@ -927,6 +927,15 @@ Yahweh* (2 Chronicles 12:14, WEB checked). Each kingdom's first verdict says it 
 [[Rehoboam's Reign in Judah]] and [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]. Source: stored
 WEB 1 Kings 14:9, 22. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *His sin with which he made Israel to sin* — 1 Kings 15:26–16:2
+
+The phrase becomes a formula in four verses: Nadab *walked … in his sin with which he made Israel to sin* (15:26),
+Jeroboam's house falls *for the sins of Jeroboam which he sinned, and with which he made Israel to sin* (15:30), Baasha
+*walked in the way of Jeroboam, and in his sin* (15:34), and is told *you … have made my people Israel to sin* (16:2).
+A king's sin is measured by the sin he causes in others. See
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
+See [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1253,6 +1262,7 @@ WEB 1 Kings 14:9, 22. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:16; *the sins of Jeroboam … with which he has made Israel to sin*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:22; *Judah did that which was evil in Yahweh's sight … above all that
   their fathers had done*.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:26, 30, 34; 16:2; *with which he made Israel to sin*.
 
 ## Related themes
 

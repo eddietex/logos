@@ -9,6 +9,7 @@ tags: [connection]
 
 - [[The Song of Hannah]] — 1 Samuel 2:5, 8 *(stored WEB)*
 - Psalm 113:7–9 *(WEB checked at bible-api.com; not yet ingested)*
+- [[Nadab and Baasha of Israel]] — 1 Kings 16:2 *(stored WEB)*
 
 ## Analysis
 
@@ -52,3 +53,13 @@ Sources: stored WEB 1 Samuel 2:5, 8. Psalm 113:4–9 checked against the WEB at 
 (`translation=web`) on 2026-11-17; not stored in raw. Hebrew from the Westminster Leningrad Codex
 (OpenScriptures morphhb) `1Sam` and `Ps` XML, with `Gen` through `Ruth` and `Job` for the *ʾašpōṯ*
 occurrence claim, downloaded 2026-11-17.
+
+### 1 Kings 16:2 — the line spoken to a king
+
+Yahweh's word to Baasha through Jehu son of Hanani takes up the first half of the line: *Because I exalted you out of
+the dust (hărîmōṯîḵā min-heʿāp̄ār), and made you prince over my people Israel* (16:2, WLC). In the WLC *rûm*, *raise*,
+and *ʿāp̄ār*, *dust*, stand together only in 1 Samuel 2:8, Psalm 113:7, and here, and in both the song and the psalm the
+one raised is set *with princes* (*nəḏîḇîm*); Baasha is made *nāḡîḏ*. Hannah's song and the psalm praise the reversal;
+the oracle recalls it to the man who received it, as the ground of the charge against him. See
+[[Prince over My People - Nagid from Saul to Hezekiah]] and [[Nadab and Baasha of Israel]]. Source: stored WEB 1 Samuel
+2:8; 1 Kings 16:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

@@ -148,6 +148,16 @@ gives the result to Judah, with Jeroboam's calves and priests named in Abijah's 
 [[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]]. Source: stored WEB 1 Kings 15:1, 6–9. WEB 2
 Chronicles 13 checked at bible-api.com (`translation=web`), 2026-12-11.
 
+### *Like the house of Jeroboam* — 1 Kings 15:25–16:7
+
+His son Nadab reigns two years and is the first king of Israel to be judged, by Jeroboam's measure: *walked in the way
+of his father, and in his sin with which he made Israel to sin* (15:26). Baasha kills Nadab at Gibbethon and *struck all
+the house of Jeroboam. He didn't leave to Jeroboam any who breathed* (15:29), *for the sins of Jeroboam which he
+sinned, and with which he made Israel to sin, because of his provocation with which he provoked Yahweh* (15:30). His
+name then becomes a standard for other houses: Baasha *walked in the way of Jeroboam* (15:34; 16:2), and is told *I
+will make your house like the house of Jeroboam the son of Nebat* (16:3, 7). See [[Nadab and Baasha of Israel]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 15:25–16:7.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -166,6 +176,8 @@ Chronicles 13 checked at bible-api.com (`translation=web`), 2026-12-11.
 - Sends his wife in disguise to Ahijah about his sick son; receives through her the sentence on his house; reigns
   twenty-two years and dies; Nadab succeeds — 1 Kings 14:1–20, [[Ahijah's Word Against Jeroboam]]
 - At war with Rehoboam all his days — 1 Kings 14:30, [[Rehoboam's Reign in Judah]]
+- His house destroyed by Baasha, *according to the saying of Yahweh* by Ahijah; his way becomes the measure of the
+  kings of Israel — 1 Kings 15:25–16:7, [[Nadab and Baasha of Israel]]
 
 ## Appears in
 
@@ -200,6 +212,7 @@ Chronicles 13 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:30; *war between Rehoboam and Jeroboam continually*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:1, 6–7, 9; the first synchronisms; *war between Abijam and Jeroboam*.
 - [[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]]
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7; *He didn't leave to Jeroboam any who breathed*.
 
 ## Related people
 

@@ -35,12 +35,17 @@ Kings 12:25; 14:17; 15:21; 16:8–24. Hebrew WLC (OpenScriptures morphhb), 2026-
 (15:21). Ben Hadad's invasion turns the northern king back from his southern border to his royal city. See
 [[Abijam and Asa of Judah]].
 
+**1 Kings 15:33; 16:6 — Baasha's capital.** *Baasha the son of Ahijah began to reign over all Israel in Tirzah for
+twenty-four years* (15:33): Tirzah is named in the regnal formula itself for the first time. *Baasha slept with his
+fathers, and was buried in Tirzah* (16:6), the first king of Israel buried there. See [[Nadab and Baasha of Israel]].
+
 ## Appears in
 
 - [[My Dove Is Unique]] — Song of Solomon 6:4; a comparison for beauty.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted last.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:17; the king's house, where the child dies.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:21; *he stopped building Ramah, and lived in Tirzah*.
+- [[Nadab and Baasha of Israel]] — 1 Kings 15:33; 16:6; Baasha reigns and is buried there.
 
 ## Related places
 
@@ -54,3 +59,4 @@ Kings 12:25; 14:17; 15:21; 16:8–24. Hebrew WLC (OpenScriptures morphhb), 2026-
 - Its king counted last (12:24).
 - The child Abijah dies as his mother reaches the threshold of the king's house — 1 Kings 14:17, [[Ahijah's Word Against Jeroboam]]
 - Baasha withdraws to it from Ramah — 1 Kings 15:21
+- Baasha reigns there twenty-four years and is buried there — 1 Kings 15:33; 16:6, [[Nadab and Baasha of Israel]]
