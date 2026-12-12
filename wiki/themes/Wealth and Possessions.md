@@ -1190,6 +1190,16 @@ who wanted his neighbor's vineyard for *a garden of herbs* (21:2). See [[The Dea
 [[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Kings 10:18; 21:2; 22:39. WEB Amos
 3:15; 6:4 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *Ships of Tarshish to go to Ophir for gold* — 1 Kings 22:48–49
+
+Solomon's fleet brought *four hundred and twenty talents* of gold from Ophir (9:28). Jehoshaphat builds *ships of
+Tarshish to go to Ophir for gold* at the same port, *but they didn't go; for the ships wrecked at Ezion Geber* (22:48).
+Kings gives no cause; Chronicles gives a prophet's (2 Chronicles 20:37). Ahaziah's offer of crews, *Let my servants go
+with your servants*, repeats Solomon's terms with Hiram (5:6), and Jehoshaphat refuses it (22:49). Solomon's wealth is
+not recovered by the one king who tries the same route. See [[Jehoshaphat King of Judah]] and
+[[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]. Source: stored WEB 1 Kings 5:6;
+9:26–28; 22:48–49.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1558,6 +1568,7 @@ who wanted his neighbor's vineyard for *a garden of herbs* (21:2). See [[The Dea
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:24; the hill of Samaria bought for two talents of silver.
 - [[The Call of Elisha]] — 1 Kings 19:19–21; twelve yoke of oxen; one yoke killed and given to the people.
 - [[The Death of Ahab]] — 1 Kings 22:39; *the ivory house which he built, and all the cities that he built*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:48–49; *ships of Tarshish to go to Ophir for gold*, wrecked in port.
 
 ## Related themes
 

@@ -260,6 +260,20 @@ reign there (recalled, not checked); the wiki follows the Hebrew. See [[Solomon'
 Source: stored WEB Genesis 25:23; Deuteronomy 23:7; 2 Samuel 8:14; 1 Kings 11:14–25. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
 
+### *There was no king in Edom. A deputy ruled* — 1 Kings 22:47
+
+In Jehoshaphat's notice the narrator states Edom's condition in five Hebrew words: *There was no king in Edom. A deputy
+ruled* — *niṣṣāḇ meleḵ*, *a deputy was king*, with the participle Kings used for Solomon's officers (4:5, 7; 9:23). The
+sentence stands between the removal of the *qāḏēš* and the building of the fleet (22:46–48), and explains the fleet:
+Ezion Geber is *in the land of Edom* (9:26), and a king of Judah can build there while Edom is held. Genesis had dated
+Edom's kings *before any king reigned over the children of Israel* (Genesis 36:31); now Israel and Judah have kings and
+Edom has none. **Flagged:** 2 Kings 3:9 has *the king of Edom* march with Jehoshaphat against Moab; the deputy given the
+title is the usual reconciliation (reported, not adopted). Under Jehoshaphat's son Edom *made a king over themselves*
+(2 Kings 8:20, WEB checked; not yet ingested). See [[Jehoshaphat King of Judah]] and
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. Source: stored WEB Genesis 36:31; 1 Kings 4:5,
+7; 9:23, 26; 22:46–48. WEB 2 Kings 3:9; 8:20–22 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13–14; *all the Edomites became servants to David*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18, 22; *Doeg the Edomite* reports to Saul and kills the priests of Nob.
@@ -317,6 +331,8 @@ morphhb), 2026-12-11.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; Edomite women among Solomon's wives.
 - [[Solomon's Adversaries]] — 1 Kings 11:14–22, 25; *Hadad the Edomite … of the king's offspring in Edom*; Joab's six
   months; *my own country*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:47; *There was no king in Edom. A deputy ruled*.
+- [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]
 
 ## Related places
 
@@ -358,3 +374,5 @@ morphhb), 2026-12-11.
 - Edomite women among Solomon's foreign wives — 1 Kings 11:1, [[Solomon's Wives Turn His Heart]].
 - Joab and all Israel stay six months and cut off every male; the child Hadad escapes to Egypt — 1 Kings 11:15–17,
   [[Solomon's Adversaries]]
+- Ruled by a deputy, with no king, in Jehoshaphat's reign — 1 Kings 22:47, [[Jehoshaphat King of Judah]].
+

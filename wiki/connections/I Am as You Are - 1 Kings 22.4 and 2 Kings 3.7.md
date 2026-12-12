@@ -38,3 +38,14 @@ Chronicles 19:2); see [[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 1
 
 Sources: stored WEB Ruth 1:16; 1 Kings 22:4–5, 44. WEB 2 Kings 3:7, 11; 2 Chronicles 18:3 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 1 Kings 22:44, 49 — peace, and a refusal
+
+Now ingested in [[Jehoshaphat King of Judah]]. *Jehoshaphat made peace with the king of Israel* (22:44) is the notice
+the two pledges illustrate. Between them Kings records one refusal: when Ahaziah son of Ahab asks *Let my servants go
+with your servants in the ships*, *Jehoshaphat would not* (22:49). He says *I am as you are* to Ahab and to Ahab's son
+Jehoram, and no to Ahab's other son between them; Kings gives no reason. Chronicles has him join Ahaziah instead (2
+Chronicles
+20:35–37). Source: stored WEB 1 Kings 22:4, 44, 49. WEB 2 Chronicles 20:35–37 checked at bible-api.com
+(`translation=web`), 2026-12-12.
+

@@ -112,3 +112,16 @@ only Amos 3:15 in the WLC, and *all the cities that he built*. As with Omri, the
 fathers* and the son's accession (22:40), though Ahab has just been shown dying in battle. See [[The Death of Ahab]] and
 [[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Kings 16:27–29; 22:39–40. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-12.
+
+### 1 Kings 22:45 — Jehoshaphat
+
+*Now the rest of the acts of Jehoshaphat, and his might that he showed, and how he fought, aren't they written in the
+book of the chronicles of the kings of Judah?* (22:45). *His might that he showed* is Omri's phrase (16:27); *and how he
+fought* (*waʾăšer nilḥām*) is new, and in the WLC *gəḇûrâ* with *nilḥam* stands otherwise only in the formulas of Joash
+and Jeroboam of Israel (2 Kings 13:12; 14:15, 28) and in Jeremiah 51:30 — no other king of Judah's. Kings has narrated
+only one of his battles, in which he did not fight (22:32–33). Chronicles refers the reign instead to *the history of
+Jehu the son of Hanani, which is included in the book of the kings of Israel* (2 Chronicles 20:34). See
+[[Jehoshaphat King of Judah]] and [[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]]. Source:
+stored WEB 1 Kings 16:27; 22:32–33, 45. WEB 2 Kings 13:12; 14:15, 28; 2 Chronicles 20:34 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+

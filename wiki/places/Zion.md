@@ -125,6 +125,11 @@ David's words of 2:10 with *his father* added. Chronicles has *they buried him* 
 with his fathers in his father David's city* (15:24). Chronicles adds that Asa had *dug out* his own tomb there (2
 Chronicles 16:14, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:8, 24.
 
+### Jehoshaphat buried — 1 Kings 22:50
+
+*Jehoshaphat slept with his fathers, and was buried with his fathers in his father David's city* (22:50), his father's
+words (15:24) unchanged but for the name. See [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 15:24; 22:50.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -144,6 +149,7 @@ Chronicles 16:14, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored 
 - [[The Death of Solomon]] — 1 Kings 11:43; *buried in his father David's city*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:31; *buried with his fathers in David's city*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:8, 24; both kings buried in David's city.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
 
 ## Related places
 
@@ -168,3 +174,5 @@ Chronicles 16:14, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored 
 - Solomon buried in *his father David's city* — 1 Kings 11:43, [[The Death of Solomon]].
 - Rehoboam buried *with his fathers in David's city* — 1 Kings 14:31, [[Rehoboam's Reign in Judah]].
 - Abijam and Asa buried in David's city — 1 Kings 15:8, 24
+- Jehoshaphat buried *with his fathers in his father David's city* — 1 Kings 22:50, [[Jehoshaphat King of Judah]].
+

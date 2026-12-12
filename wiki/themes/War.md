@@ -1431,6 +1431,16 @@ dismissal: *Every man to his city, and every man to his country!* (22:36). Ramot
 [[The Death of Ahab]] and [[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]]. Source: stored
 WEB 1 Kings 22:29–36.
 
+### *His might that he showed, and how he fought* — 1 Kings 22:45
+
+Jehoshaphat's closing formula refers to *his might that he showed, and how he fought* (22:45). In the WLC *gəḇûrâ* and
+*nilḥam* share a verse only here, in the formulas of Joash and Jeroboam of Israel (2 Kings 13:12; 14:15, 28, WEB
+checked), and in Jeremiah 51:30; no other king of Judah's formula mentions his fighting. Kings narrates one battle of
+his, at Ramoth Gilead, where he *cried out* and the captains turned back (22:32–33). Chronicles narrates another in
+which Judah is told *You will not need to fight this battle* and the nations hear *that Yahweh fought against the
+enemies of Israel* (2 Chronicles 20:17, 29, WEB checked). See [[Jehoshaphat King of Judah]] and
+[[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]]. Source: stored WEB 1 Kings 22:32–33, 45.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1712,6 +1722,7 @@ WEB 1 Kings 22:29–36.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:3–17; Ramoth Gilead; *I am as you are … my horses as your horses*; *Go up … and prosper*.
 - [[The Death of Ahab]] — 1 Kings 22:29–36; the disguise; the single target; *the battle increased that day*; *Every man
   to his city*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:45; *his might that he showed, and how he fought*.
 
 ## Related themes
 

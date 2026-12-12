@@ -27,16 +27,32 @@ Jehoshaphat's, is wrecked in port (22:48). See [[Solomon's Cities, Forced Labor,
 [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]. Source: stored WEB Numbers 33:35–36;
 Deuteronomy 2:8; 1 Kings 9:26–28; 22:48.
 
+### Jehoshaphat's ships — 1 Kings 22:48–49
+
+*Jehoshaphat made ships of Tarshish to go to Ophir for gold, but they didn't go; for the ships wrecked at Ezion Geber*
+(22:48). The second fleet built at the port never leaves it; the verse before notes that *There was no king in Edom. A
+deputy ruled* (22:47), which is what gives Judah the port. Ahaziah of Israel then offers *Let my servants go with your
+servants in the ships*, and Jehoshaphat refuses (22:49); Chronicles has the two kings build the ships together *in Ezion
+Geber* and a prophet condemn it (2 Chronicles 20:36–37). Flagged on the connection page; not resolved. See
+[[Jehoshaphat King of Judah]] and [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]].
+Source: stored WEB 1 Kings 9:26; 22:47–49. WEB 2 Chronicles 20:35–37 checked at bible-api.com (`translation=web`),
+2026-12-12.
+
 ## Appears in
 
 - [[Around Seir and Past Moab and Ammon]] — Deuteronomy 2:1–23.
 - [[The Stages of the Journey]] — Numbers 33:1–49
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:26; the fleet built.
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:48; *the ships wrecked at Ezion Geber*.
 
 ## Related places
 - See the neighboring stages in [[The Stages of the Journey]].
+- [[Edom]] — the land it lies in (9:26); *no king in Edom* when Jehoshaphat builds there (22:47)
+- [[Ophir]] — the goal of both fleets (9:28; 22:48)
 
 ## Events here
 - Named in the remembered route from Egypt to the plains of Moab; no additional event is inferred.
 - Solomon builds a fleet here, which sails to Ophir — 1 Kings 9:26–28, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Jehoshaphat's ships of Tarshish are wrecked here before sailing — 1 Kings 22:48, [[Jehoshaphat King of Judah]].
+

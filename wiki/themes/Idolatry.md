@@ -860,6 +860,17 @@ The seven thousand are defined by what they have not done. See [[Elijah at Horeb
 [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source: stored WEB Job 31:27; 1 Kings 19:18. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *The people still sacrificed and burned incense on the high places* — 1 Kings 22:43
+
+Jehoshaphat's verdict carries Asa's limit, *However the high places were not taken away* (22:43; 15:14), and adds the
+people: *The people still sacrificed and burned incense on the high places*. The verbs are those used of Solomon and the
+people before the temple was built, *the people sacrificed in the high places … he sacrificed and burned incense in the
+high places* (3:2–3), when the reason given was *there was not yet a house built for Yahweh's name*. The house has
+stood since chapter 8, and the practice continues; the refrain keeps this second clause through 2 Kings 15:35. Unlike
+Asa's, Jehoshaphat's limit is not answered by a word about his heart. See [[Jehoshaphat King of Judah]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 1 Kings 3:2–3; 15:14;
+22:43.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1037,6 +1048,8 @@ WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:21–39; *If Yahweh is God, follow him; but if Baal, then follow him*; *no
   voice, no answer*.
 - [[Elijah at Horeb]] — 1 Kings 19:18; knees that have not bowed to Baal, mouths that have not kissed him.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:43; *the high places were not taken away. The people still sacrificed and
+  burned incense on the high places*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

@@ -44,6 +44,14 @@ Yahweh's word, which he spoke against Baasha by Jehu the prophet* (16:12). The f
 house destroyed and *the sins of Baasha, and the sins of Elah his son* (16:13); the dogs and the birds of his oracle
 (16:4) are not mentioned in the fulfilment. See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 16:1–14.
 
+### *The history of Jehu the son of Hanani* — 2 Chronicles 20:34
+
+Where Kings refers Jehoshaphat's acts to *the book of the chronicles of the kings of Judah* (1 Kings 22:45), Chronicles
+refers them to *the history of Jehu the son of Hanani, which is included in the book of the kings of Israel* (2
+Chronicles 20:34, WEB checked; not yet ingested). See
+[[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]].
+Source: stored WEB 1 Kings 22:45. WEB 2 Chronicles 20:34 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Timeline / key events
 
 - Speaks Yahweh's word against Baasha and his house: *I will make your house like the house of Jeroboam* — 1 Kings
@@ -59,6 +67,8 @@ house destroyed and *the sins of Baasha, and the sins of Elah his son* (16:13); 
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:12; *according to Yahweh's word, which he spoke against Baasha by Jehu the
   prophet*.
 - [[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 18.1-27]] — 2 Chronicles 19:2; *Should you help the wicked?*
+- [[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]] — 2 Chronicles 20:34; *the history of Jehu the
+  son of Hanani*.
 
 ## Related people
 

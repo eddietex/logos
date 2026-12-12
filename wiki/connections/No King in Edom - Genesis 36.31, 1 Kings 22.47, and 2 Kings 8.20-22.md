@@ -1,0 +1,65 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22
+
+## Passages involved
+
+- [[The Descendants of Esau]] — **Genesis 36:31** — *These are the kings who reigned in the land of Edom, before any
+  king reigned over the children of Israel*
+- [[The Stolen Blessing]] — **Genesis 27:40** — *you will serve your brother. It will happen, when you will break loose,
+  that you shall shake his yoke from off your neck*
+- [[Edom Refuses Passage]] — **Numbers 20:14–21** — *the king of Edom* refuses Israel passage
+- [[David's Victories and Officials]] — **2 Samuel 8:14** — *all the Edomites became servants to David*
+- [[Solomon's Adversaries]] — **1 Kings 11:14** — *Hadad the Edomite. He was one of the king's offspring in Edom*
+- [[Jehoshaphat King of Judah]] — **1 Kings 22:47** — *There was no king in Edom. A deputy ruled*
+- **2 Kings 3:9** *(not yet ingested; WEB checked)* — *the king of Israel went with the king of Judah and the king of
+  Edom*
+- **2 Kings 8:20–22; 2 Chronicles 21:8–10** *(not yet ingested; WEB checked)* — *In his days Edom revolted from under
+  the hand of Judah, and made a king over themselves … So Edom revolted from under the hand of Judah to this day*
+
+## Analysis
+
+**Kings before Israel's kings.** Genesis lists eight kings of Edom and dates them by Israel: they reigned *before any
+king reigned over the children of Israel* (Genesis 36:31). In the WLC the verb *mālaḵ* with *meleḵ* and *ʾĕḏôm* in one
+verse stands only there, in its copy (1 Chronicles 1:43), and at the revolt under Jehoram (2 Kings 8:20; 2 Chronicles
+21:8). Moses sent messengers to a *king of Edom*, who refused Israel passage (Numbers 20:14–21); see
+[[King of Edom (of Moses' time)]].
+
+**Kings without a king in Edom.** David garrisons Edom and its people become his *servants* (2 Samuel 8:14), Isaac's
+word
+to Esau, *you will serve your brother* (Genesis 27:40). Under Solomon, Hadad *of the king's offspring in Edom* returns
+from Egypt as an adversary (1 Kings 11:14–22, 25), and Kings does not say he became king. Under Jehoshaphat the narrator
+states the arrangement: *There was no king in Edom. A deputy ruled* — *niṣṣāḇ meleḵ*, *a deputy was king*, with the
+participle Kings used for Solomon's officers (4:5, 7; 9:23). The sentence stands between the reform and the fleet
+(22:46–48), and the fleet depends on it: Ezion Geber is *in the land of Edom* (9:26).
+
+**A king of Edom again.** 2 Kings 3:9 has *the king of Edom* march with the kings of Israel and Judah against Moab, in
+Jehoshaphat's lifetime. Either the deputy is given the royal title there, or Edom had a king again before the revolt;
+the first is the usual reading (reported, not adopted). Flagged; not resolved.
+
+**The revolt.** In the days of Jehoshaphat's son, *Edom revolted from under the hand of Judah, and made a king over
+themselves* (2 Kings 8:20), and Jehoram's night attack does not undo it: *So Edom revolted from under the hand of Judah
+to this day* (8:22). Isaac's second clause — *you shall shake his yoke from off your neck* — is the only text that
+foretells the ending; the narrator of Kings does not cite it. See
+[[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]] and
+[[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]].
+
+## Significance
+
+The sentence *There was no king in Edom* marks the midpoint of a thread that begins with Edom's kings preceding Israel's
+and ends with Edom making a king again. Between those two points Edom's kingship is absent, and Judah's reach to the Red
+Sea depends on the absence. The thread is political, as the oracle of Genesis 25:23 is about nations; the wiki keeps
+the stages as the books record them.
+
+- [[Kingship and Empire]] — a land with a deputy for a king
+- [[The Nations]] — Edom subject, then free
+- [[Brotherhood]] — *you will serve your brother*
+- [[Edom]], [[Ezion Geber]], [[Jehoshaphat (son of Asa)]], [[Jehoram (son of Jehoshaphat)]], [[Hadad the Edomite]]
+
+Sources: stored WEB Genesis 27:40; 36:31–39; Numbers 20:14–21; 2 Samuel 8:14; 1 Kings 4:5, 7; 9:23, 26; 11:14–25;
+22:46–48. WEB 2 Kings 3:9; 8:20–22; 2 Chronicles 21:8–10 checked at bible-api.com (`translation=web`), 2026-12-12.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 4427 with 4428 and 123 at Genesis 36:31; 1 Chronicles
+1:43; 2 Kings 8:20; 2 Chronicles 21:8; 5324 niphal at 1 Kings 22:48 (WEB 22:47).

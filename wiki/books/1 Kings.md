@@ -881,6 +881,24 @@ with his fathers; and Ahaziah his son reigned in his place* (22:39–40). Flagge
 [[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]],
 [[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]], [[The Pool of Samaria]], and [[Ahaziah (son of Ahab)]].
 
+[[Jehoshaphat King of Judah]] (22:41–50) returns to Judah for the first time since 15:24, and gives the king who has
+just sat beside Ahab his own regnal frame: *in the fourth year of Ahab*, thirty-five years old, twenty-five years in
+Jerusalem, his mother *Azubah the daughter of Shilhi* (22:41–42). He is measured by his father, *He walked in all the
+way of Asa his father* — the first son in the book whose father's way is a good one — and limited by the refrain, *the
+high places were not taken away*, now with *The people still sacrificed and burned incense on the high places* (22:43).
+*Jehoshaphat made peace with the king of Israel* (22:44) ends the war that ran through every reign of Judah since the
+division; the hiphil of *šālam* is otherwise said, in narrative, of those who come to terms with a stronger party. His
+formula adds *how he fought* (22:45), which no other king of Judah's has. He removes *the remnant of the sodomites, that
+remained in the days of his father Asa* (22:46). *There was no king in Edom. A deputy ruled* (22:47), with the
+participle of Solomon's officers, and so Ezion Geber, *in the land of Edom* (9:26), is open: he builds *ships of
+Tarshish to go to Ophir for gold*, and they break in port (22:48). Ahaziah offers *Let my servants go with your
+servants* — Solomon's words to Hiram (5:6) — *But Jehoshaphat would not* (22:49), where Chronicles has him join
+Ahaziah and a prophet condemn it (2 Chronicles 20:35–37). He is buried in his father's words (22:50). See
+[[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]],
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]],
+[[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]],
+[[Azubah (daughter of Shilhi)]], and [[Jehoram (son of Jehoshaphat)]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -948,7 +966,7 @@ merge, or reorder them freely.
 - [x] [[Naboth's Vineyard]] — 1 Kings 21:1–29
 - [x] [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–28
 - [x] [[The Death of Ahab]] — 1 Kings 22:29–40
-- [ ] Jehoshaphat King of Judah — 1 Kings 22:41–50
+- [x] [[Jehoshaphat King of Judah]] — 1 Kings 22:41–50
 - [ ] Ahaziah King of Israel — 1 Kings 22:51–53
 
 Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbers 4:21–34 as 5:1–14 and 5:1–18 as
@@ -1268,6 +1286,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   *Every man to his city* (22:36–38)
 - [[Burial and the Grave]] and [[Wealth and Possessions]] — buried in Samaria; *the ivory house which he built*; *slept
   with his fathers* (22:37–40)
+- [[Walking with God]] and [[Idolatry]] — *He walked in all the way of Asa his father*; *The people still sacrificed
+  and burned incense on the high places* (22:43)
+- [[Strife and Peacemaking]] — *Jehoshaphat made peace with the king of Israel* (22:44)
+- [[Sexual Sin]] — *the remnant of the sodomites … he put away out of the land* (22:46)
+- [[Kingship and Empire]] and [[Wealth and Possessions]] — *no king in Edom*; *ships of Tarshish to go to Ophir for
+  gold* (22:47–48)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1513,6 +1537,12 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Ben Hadad (of Ahab's time)]] — *the king of Syria*: *Don't fight with small nor great, except only with the king of
   Israel* (22:31)
 - [[Ahaziah (son of Ahab)]] — *Ahaziah his son reigned in his place* (22:40)
+- [[Jehoshaphat (son of Asa)]] — *walked in all the way of Asa his father*; peace with Israel; the ships; *Jehoshaphat
+  would not* (22:41–50)
+- [[Azubah (daughter of Shilhi)]] — his mother (22:42)
+- [[Asa]] — the measure of his son's verdict; the *qāḏēš* that remained in his days (22:43, 46)
+- [[Ahaziah (son of Ahab)]] — *Let my servants go with your servants in the ships* (22:49)
+- [[Jehoram (son of Jehoshaphat)]] — *Jehoram his son reigned in his place* (22:50)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1636,4 +1666,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Aram (place)]] — *three years without war between Syria and Israel*; *push the Syrians* (22:1, 11)
 - [[Ramoth]] — the battle; the king struck and held up facing the Syrians (22:29–35)
 - [[Samaria]] and [[The Pool of Samaria]] — the king buried; the chariot washed, the dogs (22:37–38)
+- [[Jerusalem]] — Jehoshaphat's twenty-five years (22:42)
+- [[Edom]] — *There was no king in Edom. A deputy ruled* (22:47)
+- [[Ezion Geber]], [[Ophir]], and [[Tarshish (place)]] — *ships of Tarshish to go to Ophir for gold*; wrecked at Ezion
+  Geber (22:48)
+- [[Zion]] — *his father David's city*, Jehoshaphat's burial (22:50)
 

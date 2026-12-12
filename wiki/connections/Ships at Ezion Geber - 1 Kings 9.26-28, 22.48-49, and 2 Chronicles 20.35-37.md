@@ -11,7 +11,7 @@ tags: [connection]
   Geber … They came to Ophir, and fetched from there gold, four hundred and twenty talents* (stored WEB)
 - [[The Queen of Sheba]] — **1 Kings 10:11** — *The fleet of Hiram that brought gold from Ophir*; and
   [[Solomon's Gold and Horses]] — **10:22** — *a fleet of Tarshish … Once every three years*
-- **1 Kings 22:48–49** *(not yet ingested; stored WEB)* — *Jehoshaphat made ships of Tarshish to go to Ophir for gold,
+- [[Jehoshaphat King of Judah]] — **1 Kings 22:48–49** — *Jehoshaphat made ships of Tarshish to go to Ophir for gold,
   but they didn't go; for the ships wrecked at Ezion Geber. Then Ahaziah the son of Ahab said to Jehoshaphat, "Let my
   servants go with your servants in the ships." But Jehoshaphat would not.*
 - **2 Chronicles 20:35–37** *(not yet ingested; WEB checked)* — *Jehoshaphat king of Judah joined himself with Ahaziah
@@ -57,3 +57,21 @@ every three years the fleet of Tarshish came, bringing gold, silver, ivory, apes
 Tarshish* sail from Ezion Geber to Ophir in Jehoshaphat's day (22:48), so the phrase can name a kind of ship; Chronicles
 twice makes Tarshish the destination (2 Chronicles 9:21; 20:36). Both readings are recorded on [[Tarshish (place)]].
 Source: stored WEB 1 Kings 9:26; 10:22; 22:48. WEB 2 Chronicles 9:21; 20:36 checked at bible-api.com, 2026-12-11.
+
+### 1 Kings 22:47–49 now ingested
+
+In [[Jehoshaphat King of Judah]] the fleet comes one verse after *There was no king in Edom. A deputy ruled* (22:47):
+the port is *in the land of Edom* (9:26), and the note explains how Judah reaches it; see
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. Three further details from the Hebrew. The
+written text (*ketiv*) of 22:48 (WLC 22:49) has *ʿśr* where the reading (*qere*) has *ʿāśâ*, *made*, and the
+OpenScriptures tagging takes the written form as a numeral; a reading *ten ships* is sometimes proposed (reported, not
+adopted). The written *wrecked* is singular (*nišbərâ*) where the reading is plural, and *they didn't go* is singular,
+*lōʾ hālāḵ*. And Ahaziah's *Let my servants go with your servants* (*ʿăḇāḏay ʿim-ʿăḇāḏeyḵā*) is in the WLC only at 22:49
+(WLC 22:50) and in Solomon's request to Hiram, *My servants will be with your servants* (5:6, WLC 5:20; 2 Chronicles
+2:8): Ahaziah offers the partnership that gave Solomon Hiram's sailors, and Jehoshaphat refuses it. The psalm's *With
+the east wind, you break the ships of Tarshish* (Psalm 48:7) shares *šāḇar*, *ʾŏniyyôṯ*, and *taršîš* with this verse
+and with 2 Chronicles 20:37, and with no other verse in the WLC. The question of whether Jehoshaphat joined Ahaziah
+stays flagged above. Source: stored WEB 1 Kings 5:6; 9:26–27; 22:47–49. WEB 2 Chronicles 2:8; 20:35–37; Psalm 48:7
+checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+

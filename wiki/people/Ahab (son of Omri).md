@@ -212,6 +212,14 @@ fulfilment formula names no prophet. See [[The Death of Ahab]],
 [[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Samuel 28:8; 1 Kings 20:32–34, 38,
 42; 21:19, 29; 22:17, 27–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *In the fourth year of Ahab* — 1 Kings 22:41, 44
+
+After his burial the narrative returns to Judah and dates Jehoshaphat by him: *Jehoshaphat the son of Asa began to
+reign over Judah in the fourth year of Ahab king of Israel* (22:41). The notice then says *Jehoshaphat made peace with
+the king of Israel* (22:44) without naming the king; the chapter has shown the alliance with Ahab (22:2–4), and the
+next verses show Jehoshaphat refusing Ahab's son (22:49). See [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings
+16:29; 22:2–4, 41–49.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -294,6 +302,7 @@ fulfilment formula names no prophet. See [[The Death of Ahab]],
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:41; *in the fourth year of Ahab king of Israel*.
 
 ## Related people
 

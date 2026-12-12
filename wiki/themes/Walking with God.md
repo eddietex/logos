@@ -350,6 +350,16 @@ listen to all that I command you, and will walk in my ways, and do that which is
 did* (11:38) — the terms given to Solomon at 9:4–5, now given to the man who takes ten tribes from his son. See
 [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 9:4–5; 11:33, 38.
 
+### *He walked in all the way of Asa his father* — 1 Kings 22:43
+
+*He walked in all the way of Asa his father. He didn't turn away from it, doing that which was right in Yahweh's eyes*
+(22:43). The verb of walking is used of a son following a father: in Kings it has been a charge — Nadab *walked in the
+way of his father, and in his sin* (15:26), and Ahaziah will walk *in the way of his father, and in the way of his
+mother* (22:52) — and here, for the first time, the father's way is good. *Didn't turn away from it* (*lōʾ sār*) is the
+negative of the law's *turn aside from the way* (Deuteronomy 11:28; 31:29), and was said of David (15:5). The next king
+measured by a father's way in good part is Josiah, *in all the way of David his father* (2 Kings 22:2, WEB checked). See
+[[Jehoshaphat King of Judah]]. Source: stored WEB Deuteronomy 11:28; 31:29; 1 Kings 15:5, 26; 22:43, 52.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -424,6 +434,8 @@ did* (11:38) — the terms given to Solomon at 9:4–5, now given to the man who
   heart therefore be perfect*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:4–6; *if you will walk before me, as David your father walked*; *go and serve other gods*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33, 38; *They have not walked in my ways*; *if you … will walk in my ways*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:43; *He walked in all the way of Asa his father. He didn't turn away from
+  it*.
 
 ## Related themes
 

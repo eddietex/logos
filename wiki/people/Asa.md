@@ -81,6 +81,16 @@ part years whole. Seven kings of Israel are now dated in his reign or beside it:
 Omri, and Ahab (15:9, 25, 33; 16:8, 15, 23, 29). See [[Ahab King over Israel]]. Source: stored WEB 1 Kings
 15:10; 16:29; 22:41.
 
+### *He walked in all the way of Asa his father* — 1 Kings 22:41–46
+
+His son's verdict is measured by him: *He walked in all the way of Asa his father. He didn't turn away from it, doing
+that which was right in Yahweh's eyes* (22:43) — the first time in Kings a king of Judah is measured against his own
+father rather than David. The limit that qualified Asa's verdict, *the high places were not taken away* (15:14), is
+repeated for the son. And his reform is shown to have been incomplete: *The remnant of the sodomites, that remained in
+the days of his father Asa, he put away out of the land* (22:46). See [[Jehoshaphat King of Judah]] and
+[[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]. Source: stored WEB 1 Kings
+15:11–14; 22:41–46.
+
 ## Timeline / key events
 
 - Succeeds his father Abijam in Jeroboam's twentieth year — 1 Kings 15:8–10, [[Abijam and Asa of Judah]]
@@ -102,6 +112,9 @@ Omri, and Ahab (15:9, 25, 33; 16:8, 15, 23, 29). See [[Ahab King over Israel]]. 
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:25, 28, 32–33; the synchronisms of Nadab and Baasha.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:8, 10, 15, 23; the synchronisms of Elah, Zimri, and Omri.
 - [[Ahab King over Israel]] — 1 Kings 16:29; *in the thirty-eighth year of Asa king of Judah*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:41, 43, 46; *He walked in all the way of Asa his father*; *the remnant of
+  the sodomites, that remained in the days of his father Asa*.
+- [[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]
 
 ## Related people
 

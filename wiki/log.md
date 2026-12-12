@@ -36980,3 +36980,84 @@ with 7393 only 1 Kings 22:35; 7440 in 33 verses, with 4264 only 1 Kings 22:36; *
 37. WEB from the stored books; 2 Kings 1:2–4, 17; 3:1; 8:24–29; 9:6–7, 14–15, 21–27; 10:1; 22:20; 2 Chronicles
 18:28–34; 19:1–3; 35:20–25; Isaiah 13:14; 41:7; 66:19; Amos 1:1; 3:15; 6:1, 4; Psalm 45:8 checked at bible-api.com
 (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-12] ingest | 1 Kings 22.41-50 — Jehoshaphat King of Judah
+
+Unattended run (`/ingest auto`). Created [[Jehoshaphat King of Judah]]: the frame placed after Ahab's death though the
+reign began in Ahab's fourth year; the mother formula with *Azubah the daughter of Shilhi*, of whom nothing else is
+said; the verdict measured by Asa rather than David, the first son in Kings whose father's way is good (against Nadab,
+Ahaziah, Amon), with *lōʾ sār* of the king and *lōʾ sārû* of the high places a clause apart; the refrain's second
+clause, *The people still sacrificed and burned incense*, with the verbs of 3:2–3; *made peace with the king of Israel*
+as the end of the war of every earlier reign of Judah, and the hiphil of *šālam* otherwise used in narrative of the
+party coming to terms with a stronger one; *how he fought* in no other king of Judah's formula; *yeṯer* twice in two
+verses; *biʿēr* as Deuteronomy's purge verb and Chronicles' verb for the Asheroth (2 Chronicles 19:3); *niṣṣāḇ meleḵ*
+with the participle of Solomon's officers, and the note on Edom as the condition of the fleet; the ketiv *ʿśr* and the
+singular verbs of 22:48; *ships of Tarshish* with *šāḇar* shared only with Psalm 48:7 and the parallel; *my servants
+… with your servants* shared only with Solomon's request to Hiram (5:6); the burial in Asa's words. New people
+[[Azubah (daughter of Shilhi)]] and [[Jehoram (son of Jehoshaphat)]]. New connections
+[[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]] (`parallel`),
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]] (`thread`), and
+[[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]] (`thread`).
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, key people, key places); people
+[[Jehoshaphat (son of Asa)]] (the "Ahead" note replaced; new section, timeline, appears in, related people, themes),
+[[Asa]], [[Ahaziah (son of Ahab)]], [[Ahab (son of Omri)]], [[David]], and [[Jehu (son of Hanani)]] (new section and
+appears in each); places [[Edom]], [[Ezion Geber]], [[Ophir]], [[Tarshish (place)]], [[Jerusalem]], and [[Zion]] (new
+section, appears in, events; Ezion Geber's related places); themes [[Kingship and Empire]], [[Walking with God]],
+[[Idolatry]], [[Sexual Sin]], [[Strife and Peacemaking]], [[War]], [[Wealth and Possessions]], and
+[[Burial and the Grave]] (new section and key passage each); connections
+[[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] (unlinked 1 Kings references replaced with
+the passage link; new section each), [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]], and
+[[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]] (new section each); passages
+[[Solomon's Cities, Forced Labor, and Fleet]], [[Rehoboam's Reign in Judah]], and [[Abijam and Asa of Judah]] (unlinked
+forward references to 22:41–49 replaced with the passage link; on Abijam and Asa the stale 16:8, 23 and 21:26
+references linked to [[Elah, Zimri, and Omri]] and [[Naboth's Vineyard]] in the same line). Indexes:
+[[books/index|Books]] (1 Kings 49 / 50); people (Azubah new, Ahab, Ahaziah, Asa, David revised in A–E; Jehoram new,
+Jehoshaphat and Jehu son of Hanani revised in F–M, Jehoshaphat's stale "not yet ingested" removed); places (six rows
+revised); eight theme rows; connections (The Elder Will Serve and The High Places revised in D–H; Jehoshaphat's Reign
+and No King in Edom new, I Am as You Are revised in I–N; Sodomites in the Land new, Ships at Ezion Geber, The Rest of
+the Acts, and Slept with His Fathers revised in O–S); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete;
+625 passages, 586 people, 687 places, 88 themes, 1318 connections).
+
+Judgment calls: boundary 22:41–50 as planned; the Ahaziah episode (22:49) kept in Jehoshaphat's notice where Kings
+puts it, though it falls in Ahaziah's two years. Title as planned; no other book has it, and 2 Chronicles 17–20 will
+need its own titles or the `(Book)` qualifier. Azubah paged and qualified `(daughter of Shilhi)` against Caleb's wife of
+1 Chronicles 2:18 (no page), as Maacah and Naamah were paged; Shilhi not paged, as Tabrimmon and Hezion were not.
+Jehoram paged now because 22:50 names him, as Ahaziah was at 22:40, and qualified `(son of Jehoshaphat)` against
+Jehoram son of Ahab. The deputy in Edom not paged. The *qāḏēš* thread given its own connection page rather than a
+section on Rehoboam's Reign; Ahaziah's offer added to the existing Ships page and I Am as You Are rather than a new
+connection; the Edom stage added to The Elder Will Serve as a pointer to the new No King in Edom page. Themes chosen:
+Kingship and Empire, Walking with God, Idolatry, Sexual Sin, Strife and Peacemaking, War, Wealth and Possessions,
+Burial and the Grave.
+
+Corrected while writing, not a contradiction with an existing page: a draft sentence counted every WLC *qāḏēš* as
+singular; 1 Kings 15:12, 2 Kings 23:7, and Job 36:14 are plural, and the passage and connection pages say so. The
+existing [[Sexual Sin]] section on 14:24 lists the same six verses and makes no number claim.
+
+Flagged, recorded, and left open: Kings' *Jehoshaphat would not* (22:49) against Chronicles' *joined himself with
+Ahaziah* (2 Chronicles 20:35–37); *the high places were not taken away* (22:43; 2 Chronicles 20:33) against *he took
+away the high places* (2 Chronicles 17:6); *no king in Edom* (22:47) against *the king of Edom* (2 Kings 3:9); the
+synchronisms of 16:29, 22:41, 22:51, 2 Kings 1:17, 3:1, and 8:16, which do not all agree on a plain count; peace with
+Israel (22:44) beside *strengthened himself against Israel* (2 Chronicles 17:1). Reported, not adopted: Azubah from
+*ʿāzaḇ*; the hiphil *šālam* as a sign of subordination; the *qāḏēš* as cult prostitute or other functionary; the king of
+Edom of 2 Kings 3:9 as the deputy; the ketiv read as *ten ships*; co-regency; a second Greek notice of Jehoshaphat after
+16:28 (recalled, not checked).
+
+Lexical claims checked in the WLC (all 39 morphhb files): 7999 hiphil in thirteen verses, with 5973 at Deuteronomy
+20:12; 1 Kings 22:45; Job 23:14; 1 Chronicles 19:19, with 3092 only 1 Kings 22:45; 6945 in six verses (singular
+Deuteronomy 23:18; 1 Kings 14:24; 22:47; plural 1 Kings 15:12; 2 Kings 23:7; Job 36:14); 3499 with 6945 only 1 Kings
+22:47; 1197 piel with 776 at Deuteronomy 13:6; 2 Samuel 4:11; 1 Kings 22:47; 2 Kings 23:24; 2 Chronicles 19:3; 5324
+niphal with 4428 in eight verses (1 Samuel 22:17; 2 Samuel 13:31; 1 Kings 4:5, 7; 5:7; 22:48; Psalm 45:10; 2 Chronicles
+8:10); 4428 with 369 and 123 only 1 Kings 22:48; 4427 with 4428 and 123 only Genesis 36:31; 1 Chronicles 1:43; 2 Kings
+8:20; 2 Chronicles 21:8; 591 with 8659 in eleven verses; 7665 with 591 and 8659 only Psalm 48:8; 1 Kings 22:49; 2
+Chronicles 20:37; 1369 with 3898 only 1 Kings 22:46; 2 Kings 13:12; 14:15, 28; Jeremiah 51:30; *ʿbdy … ʿm ʿbdyk* only 1
+Kings 5:20; 22:50; 2 Chronicles 2:7; 5806 at 1 Kings 22:42; 1 Chronicles 2:18, 19; 2 Chronicles 20:31; 7977 only 1
+Kings 22:42; 2 Chronicles 20:31; ketiv *ʿśr* / qere *ʿśh* and ketiv *nšbrh* / qere *nšbrw* at 1 Kings 22:49; 5493 at 1
+Kings 15:5; 22:43, 44; Deuteronomy 11:28; 31:29; *walked in the way of his father* at 1 Kings 15:26; 22:43, 53; 2 Kings
+21:21; 22:2. WEB from the stored books; 2 Kings 1:17; 3:1, 7, 9; 8:16–24; 13:12; 14:15, 28; 21:21; 22:2; 23:7; 1
+Chronicles 2:18; 2 Chronicles 2:8; 17:1–19; 18:1; 19:1–11; 20:1–37; 21:1, 8–10; Psalm 48:7; Jonah 1:3–4 checked at
+bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51 not-yet-started book
+pages).

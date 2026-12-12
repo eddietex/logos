@@ -1542,6 +1542,12 @@ David of whom Kings says it. *David his father* is said of a great-great-grandso
 [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 1 Kings 11:38; 14:8;
 15:3–5, 11.
 
+### *Buried with his fathers in his father David's city* — 1 Kings 22:50
+
+Jehoshaphat is measured by Asa, not by David (22:43), and David enters his notice only in the burial: *buried with his
+fathers in his father David's city* (22:50), Asa's words (15:24). *His father David* is now five generations back. See
+[[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 15:24; 22:43, 50.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1937,6 +1943,7 @@ David of whom Kings says it. *David his father* is said of a great-great-grandso
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:8; *you have not been as my servant David*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:3–5, 11, 24; the lamp *for David's sake*; *except only in the matter of Uriah the Hittite*.
 - [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

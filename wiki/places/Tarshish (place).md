@@ -47,10 +47,22 @@ Source: stored WEB Genesis 10:4–5; 1 Kings 9:26–28; 10:11, 22; 22:48. Checke
 files, 2026-12-11: *taršîš* (lemma 8659) in twenty-four verses, with *ʾŏnî* or *ʾŏniyyâ* (590, 591) in the twelve
 listed.
 
+### *Ships of Tarshish to go to Ophir* — 1 Kings 22:48
+
+Now ingested in [[Jehoshaphat King of Judah]]: *Jehoshaphat made ships of Tarshish to go to Ophir for gold, but they
+didn't go; for the ships wrecked at Ezion Geber* (22:48). It is the verse that makes *ships of Tarshish* a kind of ship
+in Kings, since they are bound for Ophir from the Red Sea. The psalm's *With the east wind, you break the ships of
+Tarshish* (Psalm 48:7) uses the same three words, *šāḇar*, *ʾŏniyyôṯ*, *taršîš*, which in the WLC share a verse only
+there, here (WLC 22:49), and in the Chronicles parallel (2 Chronicles 20:37), where the ships are bound *to Tarshish*.
+Source: stored WEB 1 Kings 22:48. WEB Psalm 48:7; 2 Chronicles 20:36–37 checked at bible-api.com (`translation=web`),
+2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Appears in
 - [[Solomon's Gold and Horses]] — 1 Kings 10:22; *a fleet of Tarshish at sea with Hiram's fleet*
 - [[Solomon's Wealth - 1 Kings 10.14-29 and 2 Chronicles 1.14-17, 9.13-28]]
 - [[The Table of Nations]] — Genesis 10:4; Tarshish among the sons of Javan (as a name; see Overview)
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:48; *ships of Tarshish to go to Ophir for gold*
+- [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 
 ## Related places
 - [[Ophir]] — the other far voyage of Solomon's and Hiram's ships (9:28; 10:11); Jehoshaphat's *ships of Tarshish* were
@@ -62,3 +74,6 @@ listed.
 ## Events here
 - Solomon's fleet of Tarshish arrives once every three years with gold, silver, ivory, apes, and peacocks — 1 Kings
   10:22, [[Solomon's Gold and Horses]]
+- Jehoshaphat's *ships of Tarshish* are wrecked at Ezion Geber before sailing for Ophir — 1 Kings 22:48,
+  [[Jehoshaphat King of Judah]]
+

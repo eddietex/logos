@@ -312,7 +312,7 @@ read against, the same reading recorded for the horses at 4:26 on
 - [[Ahijah's Torn Garment]] (1 Kings 11:27–28) — *Solomon built Millo*; Jeroboam over *all the labor of the house of Joseph*
 - [[The Kingdom Divided]] (1 Kings 12:4, 18) — *the hard service of your father*; Adoram stoned
 - [[Ahab's Wars with Ben Hadad]] (1 Kings 20:32) — *He is my brother*, king to king
-- 1 Kings 22:48–49 *(not yet ingested; stored WEB)*
+- [[Jehoshaphat King of Judah]] (1 Kings 22:47–49) — *no king in Edom*; Jehoshaphat's ships wrecked at Ezion Geber
 - 2 Kings 14:22; 15:29; 16:6; 2 Chronicles 2:17–18; 8:1–18; 9:10, 21; 20:35–37; 26:2; Isaiah 9:1; 33:21; Ezekiel
   47:19; Amos 1:9; Micah 1:14 *(not yet ingested; WEB checked)*
 

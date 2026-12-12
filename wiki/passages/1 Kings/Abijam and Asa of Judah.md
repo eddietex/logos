@@ -326,7 +326,11 @@ word. Chronicles, telling the same reign, sends a seer to say the word, and the 
 - [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[Nadab and Baasha of Israel]] (1 Kings 15:25–16:7) — the synchronisms by Asa's years; the war restated
-- 1 Kings 16:8, 23; 21:26; 22:41–46 *(not yet ingested; stored WEB)*
+- [[Elah, Zimri, and Omri]] (1 Kings 16:8, 23) and [[Naboth's Vineyard]] (1 Kings 21:26) — the synchronisms by Asa's
+  years;
+  *idols*
+- [[Jehoshaphat King of Judah]] (1 Kings 22:41–46) — measured by *the way of Asa his father*; the remnant of the
+  *qāḏēš*
 - 2 Kings 8:19; 10:13; 12:2–3, 18; 14:3–4; 15:3–4, 29, 34–35; 16:8; 18:3–4, 15, 22; 22:2; 23:4, 6, 12; 2 Chronicles
   11:20–22; 13:1–16:14; 21:7; 29:16; 30:14; Psalm 132:17; Jeremiah 13:18; 29:2; 41:9; Matthew 1:7–8 *(not yet
   ingested; WEB checked at bible-api.com, except 2 Kings 12:2; 14:3; 15:3, 34; 18:3; 22:2, WLC only)*

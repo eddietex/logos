@@ -637,6 +637,19 @@ died, and Omri reigned* (16:22) — and the text does not say how long it lasted
 people of Israel* had been at the Jordan on David's return, just before the men of Israel quarrelled with Judah and
 followed Sheba (2 Samuel 19:40–20:2). See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 16:8–28.
 
+### *Jehoshaphat made peace with the king of Israel* — 1 Kings 22:44
+
+The war between the kingdoms ran through every reign of Judah since the division — Rehoboam and Jeroboam
+*continually* (14:30), Abijam and Jeroboam (15:7), Asa and Baasha *all their days* (15:16) — and ends in one sentence:
+*Jehoshaphat made peace with the king of Israel* (22:44). *Wayyašlēm … ʿim*: in narrative the hiphil of *šālam* is
+otherwise said of the party that comes to terms with a stronger one — Gibeon (Joshua 10:1, 4), the cities that did not
+(Joshua 11:19), Hadadezer's servants who *made peace with Israel, and served them* (2 Samuel 10:19). Whether it marks
+Judah as the lesser party here the text does not say (reported, not adopted). Kings passes no verdict on the peace;
+Chronicles has Jehu son of Hanani ask *Should you help the wicked, and love those who hate Yahweh?* (2 Chronicles
+19:2), and the next generation seals it with a marriage to Ahab's daughter (2 Kings 8:18, WEB checked). See
+[[Jehoshaphat King of Judah]] and [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]]. Source: stored WEB Joshua 10:1,
+4; 11:19; 2 Samuel 10:19; 1 Kings 14:30; 15:7, 16; 22:44.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -860,6 +873,7 @@ followed Sheba (2 Samuel 19:40–20:2). See [[Elah, Zimri, and Omri]]. Source: s
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:30; *There was war between Rehoboam and Jeroboam continually*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:6, 16; *war … all their days* between the two kingdoms.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:21–22; *half of the people followed Tibni … and half followed Omri*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:44; *Jehoshaphat made peace with the king of Israel*.
 
 ## Related themes
 

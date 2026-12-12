@@ -1595,6 +1595,17 @@ the chronicles of the kings of Israel; *Ahab slept with his fathers; and Ahaziah
 (22:39–40). See [[The Death of Ahab]] and [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]].
 Source: stored WEB 1 Kings 22:10, 17, 29–40.
 
+### *No king in Edom* — 1 Kings 22:41–47, 50
+
+Jehoshaphat's notice is a regnal frame with nothing narrated in it: synchronism, age, years, mother, verdict, source,
+burial, heir (22:41–45, 50). Between them one sentence describes kingship elsewhere: *There was no king in Edom. A
+deputy ruled* — *niṣṣāḇ meleḵ*, *a deputy was king* (22:47), with the participle Kings used for Solomon's officers
+(4:5, 7). Edom's kings had reigned *before any king reigned over the children of Israel* (Genesis 36:31); now the king
+of Judah reaches the Red Sea through a land without one, until Edom *made a king over themselves* under his son (2
+Kings 8:20, WEB checked). See [[Jehoshaphat King of Judah]] and
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. Source: stored WEB Genesis 36:31; 1 Kings 4:5,
+7; 22:41–50.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1956,6 +1967,7 @@ Source: stored WEB 1 Kings 22:10, 17, 29–40.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:10, 17, 19; two kings robed on their thrones; Yahweh on his; *These have no master*.
 - [[The Death of Ahab]] — 1 Kings 22:29–40; the king disguised and the king robed; *Every man to his city*; the regnal
   close.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:41–50; the frame of a reign; *There was no king in Edom. A deputy ruled*.
 
 ## Related themes
 

@@ -460,6 +460,14 @@ chariot, not the body (22:38). The sentence of no burial was spoken over the hou
 in battle. See [[The Death of Ahab]] and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
 Source: stored WEB 1 Kings 16:28; 21:19–24; 22:37–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Buried with his fathers in his father David's city* — 1 Kings 22:50
+
+*Jehoshaphat slept with his fathers, and was buried with his fathers in his father David's city* (22:50) — Asa's
+formula (15:24) word for word, with the name changed. After Ahab's death in battle and burial in Samaria (22:34–37), the
+king of Judah dies with no narrated death at all. See [[Jehoshaphat King of Judah]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 15:24; 22:34–37,
+50.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -613,6 +621,7 @@ Source: stored WEB 1 Kings 16:28; 21:19–24; 22:37–40. Hebrew WLC (OpenScript
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:14, 18–20, 28; no burial for Elah or Zimri; Omri *buried in Samaria*.
 - [[The Death of Ahab]] — 1 Kings 22:37–40; *they buried the king in Samaria*; the dogs at the blood, not the body;
   *slept with his fathers*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

@@ -117,3 +117,11 @@ and this wiki keeps the two levels visible rather than merging them.
 - **And the narrative undercuts the ranking at exactly the point it would sting.** The brother the
   oracle subordinates is the one who runs, embraces, and weeps at Genesis 33:4. **Genesis ranks them
   and then declines to make the passed-over one the villain.**
+
+### 1 Kings 22:47 — *There was no king in Edom*
+
+Between the erosion under Solomon and the end under Jehoram, Kings records one more stage: *There was no king in Edom.
+A deputy ruled* (1 Kings 22:47), in Jehoshaphat's reign. The elder still serves; its land has a deputy for a king, and
+Judah's fleet is built on its shore (9:26; 22:48). The thread is set out on
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. See [[Jehoshaphat King of Judah]]. Source:
+stored WEB 1 Kings 9:26; 22:47–48.

@@ -284,7 +284,7 @@ Yahweh had chosen … to put his name there* — in the same verse that begins t
 - [[Evil in His Eyes - Genesis 21.11-12, 38.10, 1 Samuel 8.6, and 2 Samuel 11.25-27]]
 - [[Abijam and Asa of Judah]] (1 Kings 15:1–14, 18) — the frame used twice; the *qāḏēš* put away; the treasures paid out
 - [[Elijah at Horeb]] (1 Kings 19:10, 14) — *I have been very jealous for Yahweh*
-- 1 Kings 22:42–46 *(not yet ingested; stored WEB)*
+- [[Jehoshaphat King of Judah]] (1 Kings 22:42–46) — the high places; *the remnant of the sodomites*
 - 2 Kings 11:4, 19; 12:18; 14:14; 16:3–4, 8; 17:10; 18:4, 15–16; 21:2, 7; 23:7; 24:13; 2 Chronicles 11:5–12:16;
   13:1–2; 14:3; 24:26; 28:3–4; 31:1; 33:2; Psalm 78:58; Isaiah 57:5; Jeremiah 2:20; 3:6, 13; 17:2; Ezekiel 6:13; 40:7;
   Hosea 4:14; Matthew 1:7 *(not yet ingested; WEB checked at bible-api.com, except 2 Chronicles 24:26 and Ezekiel 40,

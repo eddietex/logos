@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Abijam and Asa of Judah]] — **1 Kings 15:14** — *But the high places were not taken away. Nevertheless the heart
   of Asa was perfect with Yahweh all his days*
-- **1 Kings 22:43** *(not yet ingested; stored WEB)* — Jehoshaphat: *However the high places were not taken away. The
+- [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — Jehoshaphat: *However the high places were not taken away. The
   people still sacrificed and burned incense on the high places*
 - **2 Kings 12:3; 14:4; 15:4, 35** *(not yet ingested; WEB checked)* — Joash, Amaziah, Azariah, Jotham: *However the
   high places were not taken away. The people still sacrificed and burned incense in the high places*
@@ -55,3 +55,19 @@ Sources: stored WEB Deuteronomy 12:5, 13–14; 1 Kings 15:11–14; 22:43. WEB 2 
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-11: *bāmôṯ* (1116) with *sûr* (5493) and *lōʾ* (3808) at the eight verses listed, and at 2 Kings 18:22; 2
 Chronicles 32:12; Isaiah 36:7 in the positive sense (*hēsîr*, *he took away*).
+
+### 1 Kings 22:43 — Jehoshaphat
+
+Now ingested in [[Jehoshaphat King of Judah]]. The refrain is used the second time, and the second clause enters here:
+*However the high places were not taken away. The people still sacrificed and burned incense on the high places*. The
+two verbs are those of 3:2–3, where the people's sacrifices on high places were excused *because there was not yet a
+house built for Yahweh's name*; the house has stood since chapter 8. Asa's limit was answered, *Nevertheless the heart
+of Asa was perfect* (15:14); Jehoshaphat's is not. The refrain also plays on its own verb: *He didn't turn away from it*
+(*lōʾ sār*) of the king, then *the high places lōʾ sārû* of the shrines. **Flagged:** Chronicles says both that
+Jehoshaphat *took away the high places and the Asherah poles out of Judah* (2 Chronicles 17:6) and that *the high places
+were not taken away, and the people had still not set their hearts on the God of their fathers* (20:33) — the same
+pair of statements it made for Asa. Recorded, not resolved; see
+[[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]]. Source: stored WEB 1 Kings 3:2–3; 15:14; 22:43.
+WEB 2 Chronicles 17:6; 20:33 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-12.
+

@@ -97,3 +97,12 @@ passing of the throne to a son, not the manner of the death. Both readings of th
 claim as stated, and this case against its wording. Source: stored WEB 1 Kings 15:31; 16:14, 20, 28; 22:34–40. WEB 2
 Chronicles 35:23–24 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-12.
+
+### 1 Kings 22:50 — Jehoshaphat
+
+*Jehoshaphat slept with his fathers, and was buried with his fathers in his father David's city. Jehoram his son reigned
+in his place* (22:50) — his father Asa's formula (15:24) with only the names changed; Chronicles repeats it (2
+Chronicles 21:1). Ten verses after Ahab, killed in battle and given the formula (22:40), the king of Judah is given it
+with no death narrated. See [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 15:24; 22:40, 50. WEB 2
+Chronicles 21:1 checked at bible-api.com (`translation=web`), 2026-12-12.
+

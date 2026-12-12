@@ -350,6 +350,14 @@ establish Jerusalem* (15:4), the lamp promised *always before me in Jerusalem* (
 to close the road into it (15:17). See [[Abijam and Asa of Judah]] and
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 1 Kings 11:36; 15:2–4, 10, 17.
 
+### *Twenty-five years in Jerusalem* — 1 Kings 22:42
+
+*Jehoshaphat was thirty-five years old when he began to reign; and he reigned twenty-five years in Jerusalem* (22:42).
+The city is named only in the formula; Kings narrates Jehoshaphat in Samaria and at Ramoth Gilead (22:2–33) and has no
+scene of him in his own capital. Chronicles has his prayer *in Yahweh's house, before the new court*, and his return *to
+Jerusalem with joy* (2 Chronicles 20:5, 27). See [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 22:2–42. WEB
+2 Chronicles 20:5, 27 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -426,6 +434,7 @@ to close the road into it (15:17). See [[Abijam and Asa of Judah]] and
   Jerusalem*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 25; *the city which Yahweh had chosen*; Shishak comes up against it.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:2–4, 10; *a lamp in Jerusalem … to establish Jerusalem*.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:42; *he reigned twenty-five years in Jerusalem*.
 
 ## Related places
 
@@ -490,3 +499,5 @@ to close the road into it (15:17). See [[Abijam and Asa of Judah]] and
 - Rehoboam reigns seventeen years; Shishak takes the treasures of the temple and palace and the gold shields; bronze
   shields carried when the king goes into Yahweh's house — 1 Kings 14:21–28, [[Rehoboam's Reign in Judah]]
 - Abijam and Asa reign; *a lamp in Jerusalem* for David's sake — 1 Kings 15:1–24
+- Jehoshaphat reigns twenty-five years — 1 Kings 22:42, [[Jehoshaphat King of Judah]]
+

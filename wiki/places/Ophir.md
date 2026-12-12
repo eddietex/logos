@@ -47,6 +47,14 @@ inside the queen of Sheba's visit, so that Sheba's gold and Ophir's arrive in th
 together in Joktan's line (10:28–29). See [[The Queen of Sheba]] and [[Sheba (land)]]. Source: stored WEB Genesis
 10:28–29; 1 Kings 10:10–12. WEB 2 Chronicles 2:8; 9:10 checked at bible-api.com, 2026-12-11.
 
+### *To go to Ophir for gold* — 1 Kings 22:48
+
+Jehoshaphat builds *ships of Tarshish to go to Ophir for gold*, at Solomon's port, for Solomon's cargo, *but they didn't
+go; for the ships wrecked at Ezion Geber* (22:48). Ophir is the last place named in Kings' account of Judah's
+seafaring; the ships never reach it. Chronicles sends the same ships *to go to Tarshish* (2 Chronicles 20:36). See
+[[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 9:26–28; 22:48. WEB 2 Chronicles 20:36 checked at
+bible-api.com (`translation=web`), 2026-12-12.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:29, Ophir son of Joktan, followed by Havilah and Jobab.
@@ -65,6 +73,7 @@ together in Joktan's line (10:28–29). See [[The Queen of Sheba]] and [[Sheba (
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 - [[The Queen of Sheba]] — 1 Kings 10:11; almug trees and precious stones from Ophir.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:22, not named; the fleet of Tarshish and its cargo, which some place on the Ophir route.
+- [[Jehoshaphat King of Judah]] — 1 Kings 22:48; *ships of Tarshish to go to Ophir for gold*, wrecked before they sail.
 
 ## Related places
 - [[Tarshish (place)]] — the other far voyage, *once every three years* (1 Kings 10:22); Jehoshaphat's *ships of
@@ -83,3 +92,5 @@ together in Joktan's line (10:28–29). See [[The Queen of Sheba]] and [[Sheba (
 - Hiram's fleet brings almug trees and precious stones from it — 1 Kings 10:11, [[The Queen of Sheba]].
 - Whether the fleet of Tarshish's three-year voyage went to Ophir is not said — 1 Kings 10:22,
   [[Solomon's Gold and Horses]]; see [[Tarshish (place)]].
+- Jehoshaphat's ships set out for it and are wrecked in port — 1 Kings 22:48, [[Jehoshaphat King of Judah]].
+
