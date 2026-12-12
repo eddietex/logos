@@ -650,6 +650,17 @@ to the mockery is immediate. As with the fire on the fifties (2 Kings 1:10–12)
 [[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]]. Source: stored WEB
 2 Kings 1:10–12; 2:19–24. WEB Jeremiah 20:8; 2 Chronicles 36:16 checked at bible-api.com, 2026-12-12.
 
+### *Bring me a musician* — 2 Kings 3:11–19
+
+The prophet is found by a servant (3:11), sought by three kings who go down to him (3:12), refuses one of them and
+speaks for the sake of another (3:13–14), and prophesies only after music: *When the musician played, Yahweh's hand
+came on him* (3:15). The oracle names its particulars — trenches, water without wind or rain, Moab given into their
+hand, cities, trees, springs, fields — and every one is carried out (3:20–25), with no *according to the word*
+formula; the repetition does the work. The withdrawal at the end is not in the oracle, and is flagged against *He will
+also deliver the Moabites into your hand* (3:18). See [[The Campaign Against Moab]] and
+[[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]. Source: stored WEB 2 Kings
+3:11–27.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -952,6 +963,8 @@ to the mockery is immediate. As with the fire on the fifties (2 Kings 1:10–12)
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22; the successor confessed; *Didn't I tell you?*; *Yahweh says, "I have healed these waters"*; *according to Elisha's word*.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:23–25; the new prophet mocked; the curse in Yahweh's name answered; the
   circuit ends in Samaria.
+- [[The Campaign Against Moab]] — 2 Kings 3:11–19; *Isn't there a prophet of Yahweh here?*; *bring me a musician*; the
+  word carried out in order.
 
 ## Related themes
 

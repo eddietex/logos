@@ -267,12 +267,26 @@ ruled* — *niṣṣāḇ meleḵ*, *a deputy was king*, with the participle Kin
 sentence stands between the removal of the *qāḏēš* and the building of the fleet (22:46–48), and explains the fleet:
 Ezion Geber is *in the land of Edom* (9:26), and a king of Judah can build there while Edom is held. Genesis had dated
 Edom's kings *before any king reigned over the children of Israel* (Genesis 36:31); now Israel and Judah have kings and
-Edom has none. **Flagged:** 2 Kings 3:9 has *the king of Edom* march with Jehoshaphat against Moab; the deputy given the
+Edom has none. **Flagged:** 2 Kings 3:9 has *the king of Edom* march with Jehoshaphat against Moab ([[The Campaign Against Moab]]); the deputy given the
 title is the usual reconciliation (reported, not adopted). Under Jehoshaphat's son Edom *made a king over themselves*
 (2 Kings 8:20, WEB checked; not yet ingested). See [[Jehoshaphat King of Judah]] and
 [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. Source: stored WEB Genesis 36:31; 1 Kings 4:5,
 7; 9:23, 26; 22:46–48. WEB 2 Kings 3:9; 8:20–22 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
+
+### *The way of the wilderness of Edom* — 2 Kings 3:8–26
+
+The kings of Israel and Judah go against Moab by *the way of the wilderness of Edom* (3:8), and *the king of Edom*
+goes with them (3:9, 12) — the flag above stands; see [[King of Edom (of Jehoshaphat's time)]]. The seven-day march
+round by Edom runs out of water (3:9), and the water Elisha promises comes *by the way of Edom* (3:20). Two verses
+later the Moabites see it *ʾăḏummîm kaddām*, *red as blood* (3:22): *ʾāḏōm*, the colour that gave the country its name
+(Genesis 25:30). At the end, Moab's sortie aims *to break through to the king of Edom; but they could not* (3:26);
+Amos will condemn Moab *because he burned the bones of the king of Edom into lime* (Amos 2:1, not yet ingested),
+without saying when. See [[The Campaign Against Moab]],
+[[Red as Blood - Genesis 25.30, 2 Kings 3.22, and Isaiah 63.1-2]], and
+[[Sheep Breeder - 2 Kings 3.4, Amos 1.1, and 2.1]]. Source: stored WEB Genesis 25:30; 2 Kings 3:8–26. WEB Amos 2:1
+checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13–14; *all the Edomites became servants to David*.
@@ -333,6 +347,8 @@ title is the usual reconciliation (reported, not adopted). Under Jehoshaphat's s
   months; *my own country*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:47; *There was no king in Edom. A deputy ruled*.
 - [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]
+- [[The Campaign Against Moab]] — 2 Kings 3:8–26; *the way of the wilderness of Edom*; *the king of Edom*; water *by
+  the way of Edom*.
 
 ## Related places
 
@@ -350,6 +366,7 @@ title is the usual reconciliation (reported, not adopted). Under Jehoshaphat's s
   the same name
 - [[Midian]] — struck by an Edomite king in the field of Moab at Genesis 36:35, in the only battle
   the chapter records
+- [[Kir Hareseth]] — the Moabite city whose king tried to break through to Edom's (2 Kings 3:26)
 
 ## Events here
 
@@ -375,4 +392,6 @@ title is the usual reconciliation (reported, not adopted). Under Jehoshaphat's s
 - Joab and all Israel stay six months and cut off every male; the child Hadad escapes to Egypt — 1 Kings 11:15–17,
   [[Solomon's Adversaries]]
 - Ruled by a deputy, with no king, in Jehoshaphat's reign — 1 Kings 22:47, [[Jehoshaphat King of Judah]].
+- [[The Campaign Against Moab]] — the three kings march round by its wilderness; the water comes by its way (2 Kings
+  3:8–20).
 

@@ -249,6 +249,13 @@ last twelve years as Omri was given its first (16:23; 3:1). See [[Jehoram King o
 [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB 1 Kings 16:23, 32–33; 2
 Kings 3:1–3.
 
+### *When Ahab was dead* — 2 Kings 3:5, 7, 13
+
+Moab's rebellion is dated by his death again (3:5; 1:1), and his son uses his words: *Will you go with me … to
+battle?* (3:7; 1 Kings 22:4). Elisha sends that son *to the prophets of your father* (3:13) — the four hundred who
+told Ahab *Go up* to Ramoth Gilead (1 Kings 22:6). See [[The Campaign Against Moab]]. Source: stored WEB 1 Kings
+22:4–6; 2 Kings 1:1; 3:5–13.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -339,6 +346,7 @@ Kings 3:1–3.
   that his father had made*.
 - [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
 - [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]
+- [[The Campaign Against Moab]] — 2 Kings 3:5, 13; *when Ahab was dead*; *the prophets of your father*.
 
 ## Related people
 

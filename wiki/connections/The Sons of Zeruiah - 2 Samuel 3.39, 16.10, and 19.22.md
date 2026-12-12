@@ -96,3 +96,10 @@ memory, and to kill my son!* (1 Kings 17:18). Each time it pushes away someone w
 refuse his own men's zeal; the widow uses it to refuse a prophet she thinks has brought death. See
 [[The Widow of Zarephath]]. Source: stored WEB Judges 11:12; 1 Kings 17:18. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-11.
+
+### *What have I to do with you?* — 2 Kings 3:13
+
+Now ingested in [[The Campaign Against Moab]]. Elisha says *mah-lî wālāḵ* to Jehoram of Israel, and gives the reason
+with it: *Go to the prophets of your father, and to the prophets of your mother*. Like David's, it refuses someone who
+has come near asking for help; unlike David's, it is then partly withdrawn, for a third party's sake (3:14). Source:
+stored WEB 2 Kings 3:13–14.

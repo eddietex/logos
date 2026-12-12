@@ -1141,6 +1141,18 @@ and [[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]]. Source: 
 8:31; Deuteronomy 12:21; 1 Samuel 2:13, 15; 2 Samuel 24:22; 1 Kings 19:21. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-11.
 
+### *Offered him for a burnt offering on the wall* — 2 Kings 3:20, 27
+
+Two offerings frame the battle. The water comes *in the morning, about the time of offering the sacrifice* (*kaʿălôṯ
+hamminḥâ*, 3:20), the hour-phrase of Carmel (1 Kings 18:29, 36). And the campaign ends with the king of Moab's: *he
+took his oldest son who would have reigned in his place, and offered him for a burnt offering on the wall* (3:27) —
+*wayyaʿălēhû ʿōlâ*, the words of Genesis 22:2 and Judges 11:31, and the only verse in the WLC with *firstborn* and
+*burnt offering* together. No god is named; *There was great wrath against Israel*, and the armies withdraw. See
+[[The Campaign Against Moab]],
+[[Child Sacrifice and the Redemption of the Firstborn]], and
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB Genesis 22:2;
+Judges 11:31; 1 Kings 18:29, 36; 2 Kings 3:20, 27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1446,6 +1458,8 @@ files, 2026-12-11.
   offering*.
 - [[The Call of Elisha]] — 1 Kings 19:21; *killed them* (*zāḇaḥ*); meat boiled on the oxen's gear and given to the
   people.
+- [[The Campaign Against Moab]] — 2 Kings 3:20, 27; *about the time of offering the sacrifice*; the firstborn offered
+  on the wall.
 
 ## Related themes
 

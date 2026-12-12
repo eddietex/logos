@@ -12,8 +12,8 @@ tags: [connection]
   (stored WEB)
 - [[The Drought Ends]] — **1 Kings 18:46** — *Yahweh's hand was on Elijah; and he tucked his cloak into his belt and
   ran before Ahab to the entrance of Jezreel* (stored WEB)
-- **2 Kings 3:15** — *"But now bring me a musician." When the musician played, Yahweh's hand came on him* (WEB checked;
-  not yet ingested)
+- [[The Campaign Against Moab]] — **2 Kings 3:15** — *"But now bring me a musician." When the musician played, Yahweh's
+  hand came on him* (stored WEB)
 - **Ezekiel 1:3; 3:14, 22; 33:22; 37:1; 40:1** — *Yahweh's hand was there on him*; *Yahweh's hand was on me, and he
   brought me out in Yahweh's Spirit* (1:3; 3:22; 37:1 WEB checked; not yet ingested)
 
@@ -57,3 +57,14 @@ morphhb), all 39 files, 2026-12-11: *yad* immediately followed by *yhwh* before 
 Numbers 11:23; Deuteronomy 2:15; Joshua 4:24; 22:31; Judges 2:15; Ruth 1:13; 1 Samuel 5:6, 9; 7:13; 12:15; 2 Samuel
 24:14; in Kings only 1 Kings 18:46; 2 Kings 3:15; in Ezekiel at 1:3; 3:14, 22; 33:22; 37:1; 40:1; and in Isaiah,
 Jeremiah, and elsewhere. Stored WEB Numbers 11:23; Joshua 4:24.
+
+### 2 Kings 3:15 now ingested
+
+Now ingested in [[The Campaign Against Moab]]. The hand comes on Elisha after he has refused the king of Israel and
+asked for music, and before *Yahweh says, "Make this valley full of trenches"* (3:16). The musician is *mənaggēn*, the
+participle of David's playing before Saul (1 Samuel 16:16, 23); the text does not say why the prophet asked for him.
+In Kings the hand comes on two prophets in two water stories: on Elijah after the rain at Carmel, and on Elisha before
+water without rain (3:17). See
+[[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]]. Source: stored WEB 1 Samuel 16:16, 23; 1 Kings
+18:45–46; 2 Kings 3:13–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 5059 at 1 Samuel 16:16–18,
+23; 18:10; 19:9; 2 Kings 3:15.

@@ -336,6 +336,17 @@ spring (2:20–22), and beasts that maul. See [[Elisha Mocked at Bethel]] and
 [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB 2
 Kings 2:20–24.
 
+### *You will not see wind, neither will you see rain* — 2 Kings 3:16–22
+
+Water in a dry wadi, promised without the signs of rain that came at Carmel (*clouds and wind, and … a great rain*, 1
+Kings 18:45) and arriving *about the time of offering the sacrifice* (3:20). The same water becomes the means of the
+victory: *the sun shone on the water, and the Moabites saw the water opposite them as red as blood* (3:22). In Egypt
+the water was turned to blood (Exodus 7:20); here it only looks like blood, and the enemy's misreading is the wonder's
+second half. See [[The Campaign Against Moab]],
+[[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]], and
+[[Red as Blood - Genesis 25.30, 2 Kings 3.22, and Isaiah 63.1-2]]. Source: stored WEB Exodus 7:20; 1 Kings 18:45; 2
+Kings 3:16–22.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -458,6 +469,7 @@ Kings 2:20–24.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:8, 11, 14; the Jordan divided twice; *a chariot of fire and horses of fire*.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:20–22; salt thrown into the spring; *the waters were healed to this day*.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:24; two bears come out of the woods at the curse.
+- [[The Campaign Against Moab]] — 2 Kings 3:16–22; water without wind or rain; the water *red as blood*.
 
 ## Related themes
 

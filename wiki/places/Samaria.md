@@ -133,6 +133,11 @@ The frame of Ahab's second son repeats his brother's: *Jehoram the son of Ahab b
 (3:1), twelve years, the last of Omri's house in Omri's city. The pillar of Baal he put away (3:2) is not located by
 the verse. See [[Jehoram King of Israel]]. Source: stored WEB 1 Kings 16:24; 2 Kings 3:1–3.
 
+### *Went out of Samaria* — 2 Kings 3:6
+
+The campaign starts from the capital: *King Jehoram went out of Samaria at that time, and mustered all Israel* (3:6).
+See [[The Campaign Against Moab]]. Source: stored WEB 2 Kings 3:6.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -155,6 +160,7 @@ the verse. See [[Jehoram King of Israel]]. Source: stored WEB 1 Kings 16:24; 2 K
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–3; *his upper room that was in Samaria*; *the king of Samaria*.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:25; *from there he returned to Samaria*.
 - [[Jehoram King of Israel]] — 2 Kings 3:1; *began to reign over Israel in Samaria*.
+- [[The Campaign Against Moab]] — 2 Kings 3:6; *King Jehoram went out of Samaria*.
 
 ## Related places
 
@@ -189,3 +195,4 @@ the verse. See [[Jehoram King of Israel]]. Source: stored WEB 1 Kings 16:24; 2 K
   1:2–17, [[Ahaziah Inquires of Baal Zebub]]
 - Elisha returns there from Carmel at the end of his first circuit — 2 Kings 2:25, [[Elisha Mocked at Bethel]]
 - Jehoram son of Ahab begins to reign there, twelve years — 2 Kings 3:1, [[Jehoram King of Israel]]
+- [[The Campaign Against Moab]] — Jehoram musters Israel from Samaria against Moab (2 Kings 3:6).

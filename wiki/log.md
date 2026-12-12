@@ -37499,3 +37499,97 @@ with 1116 and 5493 at 1 Kings 15:14; 2 Kings 12:4; 14:4; 15:4, 35; 2 Chronicles 
 3:3; 13:2; 17:22; 4427 with 8147, 6240, and 8141 in ten verses, as a reign's length only 1 Kings 16:23 and 2 Kings
 3:1. WEB from the stored books (2 Kings, 1 Kings, Deuteronomy, Joshua, Exodus); nothing fetched this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 3.4-27 — The Campaign Against Moab
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 3:4–27.
+Created [[The Campaign Against Moab]]: Mesha *a sheep breeder* (*nōqēḏ*, in the WLC only his word and Amos 1:1), the
+wool tribute David's conquest had imposed (2 Samuel 8:2), and the rebellion of 1:1 retold king against king; Jehoshaphat's
+*I am as you are* given a second time to a son of Ahab, and his *Isn't there a prophet of Yahweh here?* (only 1 Kings
+22:7; 2 Kings 3:11; 2 Chronicles 18:6); Jehoram's *Alas … to deliver them into the hand of Moab*, said twice, Joshua's
+complaint at Ai (Joshua 7:7) in the same words and answered with the hands exchanged (3:18); Elisha named by a servant as
+*who poured water on the hands of Elijah*, his *What have I to do with you?*, the prophets *of your father … of your
+mother* (the pair of 3:2), Elijah's oath with *of Armies*, the musician (*mənaggēn*, David's verb) and *Yahweh's hand*;
+the trenches (*gēḇîm*, Jeremiah 14:3's word), water without wind or rain (together in the narrative books only here and 1
+Kings 18:45), *an easy thing in Yahweh's sight*; the water at *ʿălôṯ hamminḥâ*, Carmel's hour-phrase (1 Kings 18:29,
+36); the water *ʾăḏummîm kaddām* beside *ʾĕḏôm* (Genesis 25:30); the imagined *struck each other*; the ruin carried out
+in a different order from the oracle; Kir Hareseth and the slingers (*qallāʿîm*, only here); the firstborn offered
+*ʿōlâ* on the wall in the vocabulary of Genesis 22:2 and Judges 11:31 (*bəḵôr* with *ʿōlâ* only here); and *qeṣep
+gāḏôl*, owner unnamed.
+
+New connections [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]] (`tension`),
+[[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]] (`verbal-parallel`),
+[[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]] (`verbal-parallel`),
+[[Red as Blood - Genesis 25.30, 2 Kings 3.22, and Isaiah 63.1-2]] (`motif`), and
+[[Sheep Breeder - 2 Kings 3.4, Amos 1.1, and 2.1]] (`verbal-parallel`). New people [[Mesha (king of Moab)]],
+[[Mesha's Son]], and [[King of Edom (of Jehoshaphat's time)]]; new place [[Kir Hareseth]].
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes War, Signs and Wonders, Sacrifice and
+Offering; key people Mesha, Elisha, the king of Edom, Mesha's son; key places Edom, Kir Hareseth); people
+[[Jehoram (son of Ahab)]] (the "Ahead" note trimmed; new section, timeline, appears in, related people, theme War),
+[[Jehoshaphat (son of Asa)]] (the 2 Kings 3:7 mention linked; new section, timeline, appears in, related people),
+[[Elisha]] (new section, timeline, appears in, related people, theme War), [[Elijah the Tishbite]],
+[[Ahab (son of Omri)]], [[Jezebel (daughter of Ethbaal)]], and [[Chemosh]] (new section and appears in each; Chemosh
+also related people), [[King of Edom (of Moses' time)]] (related people only); places [[Moab (place)]] (the 1:1
+section's "not yet ingested" linked; new section, appears in, related places, events), [[Edom]] (the 1 Kings 22:47 flag
+linked; new section, appears in, related places, events), [[Samaria]] (new section, appears in, events); themes [[War]],
+[[Prophecy and Vision]], [[Signs and Wonders]], [[Sacrifice and Offering]], and [[The Nations]] (new section and key
+passage each); connections [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]],
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]],
+[[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]],
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]],
+[[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]], and
+[[He Served Him - Joshua for Moses and Elisha for Elijah]] (unlinked "not yet ingested" entries replaced with the
+passage link; new section each), [[Child Sacrifice and the Redemption of the Firstborn]] (table row linked; new
+section), [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]],
+[[Yahweh Confused Them - Hamam in the Wars of Yahweh]],
+[[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]], and
+[[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]] (new section each). Indexes:
+[[books/index|Books]] (2 Kings 6 / 58); people (Ahab, Chemosh, Elijah, Elisha in A–E; Jehoram, Jehoshaphat, Jezebel
+revised and King of Edom (of Jehoshaphat's time), Mesha, Mesha's Son new in F–M); places (Kir Hareseth new; Moab, Edom,
+Samaria revised); five theme rows; connections (Alas and At the Time of the Offering new, Before Whom I Stand and Child
+Sacrifice revised in A–C; Great Wrath new, He Served Him, The Hand of Yahweh, and The Harp of David revised in D–H; I
+Am as You Are, Is the Tree, No King in Edom, and A Light Thing revised in I–N; Red as Blood and Sheep Breeder new, The
+Sons of Zeruiah revised in O–S; Yahweh Confused Them revised in T–Z); and [[index|Wiki Index]] counts (16 / 66 started,
+15 complete; 632 passages, 592 people, 688 places, 88 themes, 1343 connections).
+
+Judgment calls: boundary kept as planned, 3:4–27 — the campaign is one story from the tribute to the withdrawal, and 4:1
+turns to the prophets' widow. Title kept from the plan; no collision. The third king given a page as
+[[King of Edom (of Jehoshaphat's time)]], qualified by the king he marches with, per the title-figure convention; Mesha
+qualified *(king of Moab)* because 1 Chronicles 2:42 and 8:9 give two other men the English name (different Hebrew
+spellings). The firstborn given a page, [[Mesha's Son]], on the model of [[Jephthah's Daughter]]. No pages for the
+musician, the servant who names Elisha, Shaphat, or *the wilderness of Edom* (folded into [[Edom]]). [[God]] not
+revised, as for the last several pericopes. [[Isaac]], [[Jephthah's Daughter]], [[Joshua (son of Nun)]], and
+[[Ruddy - Esau and David]] linked from new pages but not revised. Themes chosen: War, Prophecy and Vision, Signs and
+Wonders, Sacrifice and Offering, The Nations. Fixed in passing: a stray `{V}` placeholder in
+[[Child Sacrifice and the Redemption of the Firstborn]] (the Judges 11 section) replaced with [[Jephthah's Vow]].
+
+Flagged, recorded, and left open: *the king of Edom* (3:9, 12, 26) against *There was no king in Edom* (1 Kings 22:47),
+carried from [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]; *He will also deliver the Moabites
+into your hand* (3:18) against the withdrawal and Moab's continued independence (13:20; 24:2); *fell every good tree*
+(3:19, 25) against Deuteronomy 20:19, carried from
+[[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]]; and whose *great wrath* (3:27), three
+readings set out on [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Narrative
+order noted, not flagged: Jehoshaphat is alive and at war here after Kings has told his death (1 Kings 22:50), because
+Kings tells each reign whole. Reported, not adopted: the southern route to avoid the Arnon defences; a flash flood from
+unseen rain in Edom; red earth or sandstone under the morning sun; music to calm Elisha's anger; the son as the king of
+Edom's heir (from Amos 2:1); the offering as to Chemosh; the Mesha Stele (general knowledge, not checked, and not used).
+
+Translation notes, not contradictions between pages: 3:4 ends on *ṣāmer*, *wool*, and the WEB's *the wool of … lambs,
+and of … rams* is one reading; 3:16 *gēḇîm gēḇîm*, *pits, pits*; 3:20 *the sacrifice* is *hamminḥâ*; 3:24 Ketiv *wybw
+bh*, *they went into it*, Qere *wayyakkû-ḇāh*, *they struck it*, the WEB following neither closely.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 5349 only 2 Kings 3:4; Amos 1:1; 6586 with 4124 only 2 Kings
+1:1; 3:5, 7; 3644 doubled (*kāmônî ḵāmôḵā*) at 1 Kings 22:4; 2 Kings 3:7 (2 Chronicles 18:3 per the existing page);
+369 with 6311 and 5030 only 1 Kings 22:7; 2 Kings 3:11; 2 Chronicles 18:6; 162 with 5414 and 3027 only Joshua 7:7; 2
+Kings 3:10; 3332 at 1 Kings 18:34 (WEB 18:33) and 2 Kings 3:11; 5059 at 1 Samuel 16:16, 17, 18, 23; 18:10; 19:9; 2
+Kings 3:15 and four poetic verses; 1356 at 1 Kings 6:9; 2 Kings 3:16; Jeremiah 14:3; 7307 with 1653 at 1 Kings 18:45; 2
+Kings 3:17; Ezekiel 13:11, 13; Proverbs 25:14, 23; 7043 with 5869 at Genesis 16:4, 5; 1 Samuel 18:23; 2 Samuel 6:22; 2
+Kings 3:18; 4004 only 2 Kings 3:19; 4599 with 5640 only 2 Kings 3:19, 25; 2 Chronicles 32:4; the infinitive of 5927
+with 4503 as a time-phrase at 1 Kings 18:29, 36; 2 Kings 3:20; 122 with 1818 only 2 Kings 3:22; 122 with 123 only
+Genesis 25:30; 7051 only 2 Kings 3:25; 7025 only 2 Kings 3:25; Isaiah 16:7, 11; Jeremiah 48:31, 36; 1060 with 5930 only
+2 Kings 3:27; 7110 (sense a) in 28 verses, with 3478 at Numbers 1:53; 18:5; Joshua 22:20; 2 Kings 3:27; 1 Chronicles
+27:24, and of human anger only Esther 1:18; Ecclesiastes 5:16 (WEB 5:17); 4338 only 2 Kings 3:4 (4337 at 1 Chronicles
+2:42, 4331 at 8:9). WEB from the stored books; Amos 1:1; 2:1–2; Isaiah 16:7, 11; 63:1–3; Jeremiah 14:3; 48:31, 36;
+Micah 6:7; 1 Chronicles 27:24; 2 Chronicles 19:2; 20:23; Esther 1:18 checked at bible-api.com; nothing fetched into
+`raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

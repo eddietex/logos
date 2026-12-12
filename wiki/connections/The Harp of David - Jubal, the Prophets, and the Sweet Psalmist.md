@@ -74,3 +74,12 @@ here and in the lament, *Saul and Jonathan were lovely and pleasant* (1:23), so 
 it. The WEB's *psalmist* reads *zəmirôṯ* as *songs*; another rendering takes it as *strength* (compare *Yah is my strength
 and song*, Exodus 15:2) and reads *the favorite of the Strong One of Israel* (recalled, not checked). The harp is not named
 in 2 Samuel 23. Source: stored WEB Exodus 15:2; 2 Samuel 1:23; 23:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### *Bring me a musician* — 2 Kings 3:15
+
+Now ingested in [[The Campaign Against Moab]]. Elisha asks for a *mənaggēn*, the participle of *niggēn*, the verb of
+David's playing before Saul (1 Samuel 16:16–18, 23), and *when the musician played, Yahweh's hand came on him*. It is
+the thread's link between David's harp and the prophets: Samuel's band came down from the high place *with a lute, a
+tambourine, a pipe, and a harp* (1 Samuel 10:5), and here a single player precedes a single prophet's word. The text
+gives no instrument and no reason. Source: stored WEB 1 Samuel 10:5; 16:16–23; 2 Kings 3:15. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12: 5059 at 1 Samuel 16:16, 17, 18, 23; 18:10; 19:9; 2 Kings 3:15.

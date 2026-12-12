@@ -29,8 +29,7 @@ eighteenth year of Jehoshaphat king of Judah*, and 8:16 dates Jehoram of Judah's
 the son of Ahab*. A co-regency of Jehoshaphat with his son is the usual harmonisation (reported, not adopted). Recorded
 on [[Ahaziah Inquires of Baal Zebub]], [[Jehoshaphat King of Judah]], and [[Ahaziah King of Israel]]; not resolved.
 
-Ahead, not yet ingested: the campaign against Moab with Jehoshaphat (3:4–27);
-the siege of Samaria (6:24–7:20); his wound at Ramoth Gilead and his death at Jehu's bow in the plot of Naboth (8:28–29;
+Ahead, not yet ingested: the siege of Samaria (6:24–7:20); his wound at Ramoth Gilead and his death at Jehu's bow in the plot of Naboth (8:28–29;
 9:14–26). Listed from the stored text; each will be written as it is ingested. See
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]].
 
@@ -58,11 +57,29 @@ Kings gives his reign no closing frame. See [[Jehoram King of Israel]],
 [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB 1 Kings 16:23; 21:29; 22:51; 2 Kings 1:17;
 3:1–3; 10:27; 17:2; 18:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The king of Moab has rebelled against me* — 2 Kings 3:4–27
+
+His one war told from start to finish. When Mesha withholds his tribute, *King Jehoram went out of Samaria at that
+time, and mustered all Israel*, and sends to Jehoshaphat with his father's words, *Will you go with me … to battle?*,
+and gets his father's answer, *I am as you are* (3:6–7; 1 Kings 22:4). When the water runs out he despairs and lays it
+on Yahweh, twice: *Alas! For Yahweh has called these three kings together to deliver them into the hand of Moab*
+(3:10, 13) — Joshua's complaint at Ai in the same words (Joshua 7:7), but spoken about Yahweh and not to him. It is
+Jehoshaphat who asks for a prophet. Elisha will not look at him: *What have I to do with you? Go to the prophets of
+your father, and to the prophets of your mother* (3:13) — the father and mother of his verdict (3:2) — and speaks only
+*were it not that I respect the presence of Jehoshaphat* (3:14). The word is kept, the land is ruined, and at Kir
+Hareseth, after the king of Moab's sacrifice, *there was great wrath against Israel; and they departed from him*
+(3:27). Moab is not retaken. See [[The Campaign Against Moab]],
+[[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]], and
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB Joshua 7:7; 1
+Kings 22:4; 2 Kings 3:2–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
 - Reigns twelve years over Israel in Samaria from Jehoshaphat's eighteenth year; puts away the pillar of Baal; holds
   to the sins of Jeroboam — 2 Kings 3:1–3, [[Jehoram King of Israel]]
+- Musters Israel against Moab with Jehoshaphat and the king of Edom; despairs without water; sent by Elisha to his
+  parents' prophets; the land ruined; withdraws from Kir Hareseth — 2 Kings 3:4–27, [[The Campaign Against Moab]]
 
 ## Appears in
 
@@ -75,6 +92,11 @@ Kings gives his reign no closing frame. See [[Jehoram King of Israel]],
 - [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
 - [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
+- [[The Campaign Against Moab]] — 2 Kings 3:6–27; *Will you go with me against Moab to battle?*; *Alas!*; *Go to the
+  prophets of your father, and to the prophets of your mother*.
+- [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]]
+- [[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]]
+- [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]
 
 ## Related people
 
@@ -86,6 +108,9 @@ Kings gives his reign no closing frame. See [[Jehoram King of Israel]],
 - [[Elijah the Tishbite]] — whose word against Ahab's house falls in his day (1 Kings 21:21–29)
 - [[Jeroboam (son of Nebat)]] — whose sins he *held to* (3:3)
 - [[Baal (deity)]] — whose pillar he put away (3:2)
+- [[Mesha (king of Moab)]] — the king of Moab who rebelled against him (3:5–7)
+- [[Elisha]] — *What have I to do with you?* (3:13)
+- [[King of Edom (of Jehoshaphat's time)]] — the third king of the campaign (3:9)
 
 ## Themes associated
 
@@ -93,3 +118,4 @@ Kings gives his reign no closing frame. See [[Jehoram King of Israel]],
 - [[Judgment]]
 - [[Idolatry]]
 - [[Sin]]
+- [[War]]

@@ -15,7 +15,7 @@ tags: [connection]
 - [[David's Victories and Officials]] — **2 Samuel 8:14** — *all the Edomites became servants to David*
 - [[Solomon's Adversaries]] — **1 Kings 11:14** — *Hadad the Edomite. He was one of the king's offspring in Edom*
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:47** — *There was no king in Edom. A deputy ruled*
-- **2 Kings 3:9** *(not yet ingested; WEB checked)* — *the king of Israel went with the king of Judah and the king of
+- [[The Campaign Against Moab]] — **2 Kings 3:9** — *the king of Israel went with the king of Judah and the king of
   Edom*
 - **2 Kings 8:20–22; 2 Chronicles 21:8–10** *(not yet ingested; WEB checked)* — *In his days Edom revolted from under
   the hand of Judah, and made a king over themselves … So Edom revolted from under the hand of Judah to this day*
@@ -63,3 +63,12 @@ Sources: stored WEB Genesis 27:40; 36:31–39; Numbers 20:14–21; 2 Samuel 8:14
 22:46–48. WEB 2 Kings 3:9; 8:20–22; 2 Chronicles 21:8–10 checked at bible-api.com (`translation=web`), 2026-12-12.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 4427 with 4428 and 123 at Genesis 36:31; 1 Chronicles
 1:43; 2 Kings 8:20; 2 Chronicles 21:8; 5324 niphal at 1 Kings 22:48 (WEB 22:47).
+
+### 2 Kings 3:9, 12, 26 — now ingested
+
+Now ingested in [[The Campaign Against Moab]]. *The king of Edom* is named three times and never by name: he marches
+with the other two (3:9), goes down with them to Elisha (3:12), and is the point Moab's sortie aims at and fails to
+reach (3:26). The campaign's road is *the way of the wilderness of Edom* (3:8) — a route that requires Edom's consent,
+which is consistent with a land held by Judah's deputy as much as with an ally. Nothing in 2 Kings 3 decides between
+the readings above; the flag stands. The figure has a page, [[King of Edom (of Jehoshaphat's time)]], qualified by the
+king he marches with. Source: stored WEB 1 Kings 22:47; 2 Kings 3:8–26.

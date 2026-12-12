@@ -12,7 +12,7 @@ tags: [connection]
   horses."* Stored WEB.
 - **2 Chronicles 18:3** *(not yet ingested; WEB checked)* — *I am as you are, and my people as your people. We will be
   with you in the war.*
-- **2 Kings 3:7** *(not yet ingested; WEB checked)* — Jehoram of Israel: *The king of Moab has rebelled against me. Will
+- [[The Campaign Against Moab]] — **2 Kings 3:7** — Jehoram of Israel: *The king of Moab has rebelled against me. Will
   you go with me against Moab to battle?* Jehoshaphat: *I will go up. I am as you are, my people as your people, my
   horses as your horses.*
 
@@ -22,8 +22,7 @@ tags: [connection]
 horses each time, to two kings of the house of Omri: to Ahab before Ramoth Gilead and to Ahab's son Jehoram before the
 war with Moab. Both times the question is the same, *Will you go with me … to battle?* (*hăṯēlēḵ ʾittî*), and both times
 the king of Judah answers before any prophet has been consulted, and then asks for one: *Please inquire first for
-Yahweh's word* (1 Kings 22:5); *Isn't there a prophet of Yahweh here, that we may inquire of Yahweh by him?* (2 Kings 3:11, WEB checked; not yet
-ingested).
+Yahweh's word* (1 Kings 22:5); *Isn't there a prophet of Yahweh here, that we may inquire of Yahweh by him?* (2 Kings 3:11).
 
 The phrase is a formula of full alliance: the two kings' persons, armies, and chariot horses are pledged as one. Ruth's
 *Your people will be my people* (Ruth 1:16) is a different construction and is not counted here.
@@ -49,3 +48,17 @@ Chronicles
 20:35–37). Source: stored WEB 1 Kings 22:4, 44, 49. WEB 2 Chronicles 20:35–37 checked at bible-api.com
 (`translation=web`), 2026-12-12.
 
+### 2 Kings 3:7–14 — now ingested
+
+Now ingested in [[The Campaign Against Moab]]. The second pledge repeats the first exactly and adds one word before
+it, *ʾeʿĕleh*, *I will go up* — the verb Ahab's prophets had used, *Go up* (1 Kings 22:6). The second request for a
+prophet repeats the first nearly exactly: *hăʾên pōh nāḇîʾ la-YHWH*, *Isn't there here a prophet of Yahweh?*, stands
+in the WLC only at 1 Kings 22:7, 2 Kings 3:11, and 2 Chronicles 18:6. The difference is the circumstance: at Ramoth
+Gilead four hundred prophets had already spoken; in the wilderness of Edom none had, and the king of Israel had
+already decided Yahweh meant to destroy them (3:10). This time the prophet found speaks for Jehoshaphat's sake — *were
+it not that I respect the presence of Jehoshaphat the king of Judah, I would not look toward you* (3:14) — and the
+word is victory. The alliance again ends without the verdict Chronicles gives the first (2 Chronicles 19:2), and with
+*great wrath against Israel* (3:27), unexplained; see
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB 1 Kings
+22:6–7; 2 Kings 3:7–14, 27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 5927 at 2 Kings 3:7; 369
+with 6311 and 5030 at 1 Kings 22:7; 2 Kings 3:11; 2 Chronicles 18:6.

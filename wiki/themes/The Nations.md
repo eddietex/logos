@@ -971,6 +971,15 @@ the plain at Aphek is Israel's. The nations are also given a voice of hope: Ben 
 kings of the house of Israel are merciful kings* (20:31). See [[Ahab's Wars with Ben Hadad]] and
 [[Man of God (at Aphek)]]. Source: stored WEB 1 Kings 20:23–31.
 
+### *The king of Moab rebelled against the king of Israel* — 2 Kings 3:4–27
+
+Moab, the nation Israel was forbidden to dispossess (Deuteronomy 2:9), appears as a tributary paying in wool (3:4) and
+a rebel (3:5); Edom, the brother-nation, marches with Israel and Judah against it (3:9). Moab's king is named —
+*Mesha* — the first king of Moab Kings names, and his last act is a burnt offering of his heir (3:27). The campaign
+ruins the land and does not retake it: Moab stays free (13:20; 24:2). See [[The Campaign Against Moab]],
+[[Mesha (king of Moab)]], and
+[[Sheep Breeder - 2 Kings 3.4, Amos 1.1, and 2.1]]. Source: stored WEB Deuteronomy 2:9; 2 Kings 3:4–27; 13:20; 24:2.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1359,6 +1368,8 @@ kings of the house of Israel are merciful kings* (20:31). See [[Ahab's Wars with
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; Ben Hadad of Damascus paid to invade Israel.
 - [[The Widow of Zarephath]] — 1 Kings 17:9–24; a Sidonian widow swears by *Yahweh your God* and confesses his word.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:23, 28, 31; *Their god is a god of the hills*; *merciful kings*.
+- [[The Campaign Against Moab]] — 2 Kings 3:4–27; Moab's tribute and rebellion; Edom in the alliance; the land ruined
+  and not retaken.
 
 ## Related themes
 

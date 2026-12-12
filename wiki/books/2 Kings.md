@@ -92,6 +92,29 @@ resolved. Kings gives the reign no closing frame. See
 [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]], and
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]].
 
+[[The Campaign Against Moab]] (3:4–27) is the one war of Jehoram's reign told from start to finish.
+[[Mesha (king of Moab)]], *a sheep breeder* — *nōqēḏ*, in the WLC only his word and Amos's — had paid Israel's king
+the wool of a hundred thousand lambs and rams, and *when Ahab was dead* he rebelled (3:4–5). Jehoram asks Jehoshaphat
+his father's question, and Jehoshaphat gives Ahab's answer again, *I am as you are* (3:7); with
+[[King of Edom (of Jehoshaphat's time)]] — a king where 1 Kings 22:47 said there was none, flagged — they go round by
+the wilderness of Edom and run out of water. Jehoram blames Yahweh (3:10, 13); Jehoshaphat asks for a prophet; a
+servant names *Elisha the son of Shaphat, who poured water on the hands of Elijah* (3:11). Elisha sends Jehoram to
+*the prophets of your father, and … of your mother*, speaks only for Jehoshaphat's sake, calls for a musician, and
+*Yahweh's hand came on him*: trenches, water *without wind … neither … rain*, Moab given into their hand, its land to
+be ruined (3:13–19). The water comes *about the time of offering the sacrifice* (3:20), as Carmel's answer came at the
+evening offering; the Moabites see it *red as blood* — *ʾăḏummîm*, beside *ʾĕḏôm* — take it for the kings' mutual
+slaughter, and are routed (3:22–24). The land is ruined in the order the prophet gave, to the walls of
+[[Kir Hareseth]] (3:25). There the king of Moab, failing to break through to the king of Edom, *took his oldest son
+who would have reigned in his place, and offered him for a burnt offering on the wall. There was great wrath against
+Israel*, and the armies went home (3:26–27). Whose wrath, the text does not say; the outcome against *He will also
+deliver the Moabites into your hand* (3:18), and the felled trees against Deuteronomy 20:19, are flagged. See
+[[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]],
+[[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]],
+[[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]],
+[[Red as Blood - Genesis 25.30, 2 Kings 3.22, and Isaiah 63.1-2]],
+[[Sheep Breeder - 2 Kings 3.4, Amos 1.1, and 2.1]], and
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -121,7 +144,7 @@ merge, or reorder them freely.
 - [x] [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22
 - [x] [[Elisha Mocked at Bethel]] — 2 Kings 2:23–25
 - [x] [[Jehoram King of Israel]] — 2 Kings 3:1–3
-- [ ] The Campaign Against Moab — 2 Kings 3:4–27
+- [x] [[The Campaign Against Moab]] — 2 Kings 3:4–27
 - [ ] The Widow's Oil — 2 Kings 4:1–7
 - [ ] The Shunammite's Son — 2 Kings 4:8–37
 - [ ] Death in the Pot — 2 Kings 4:38–41
@@ -185,6 +208,9 @@ merge, or reorder them freely.
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18)
+- [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27)
+- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22)
+- [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -196,8 +222,14 @@ merge, or reorder them freely.
 - [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17); twelve years; evil, *but not like his father*; puts
   away the pillar of Baal (3:1–3)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
+- [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
+- [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19)
+- [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
+- [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
 - [[Samaria]] — the upper room; *the king of Samaria* (1:2–3)
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
+- [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20)
+- [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)

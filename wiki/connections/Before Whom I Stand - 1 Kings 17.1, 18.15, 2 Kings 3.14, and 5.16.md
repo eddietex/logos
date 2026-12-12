@@ -11,9 +11,9 @@ tags: [connection]
   stand, there shall not be dew nor rain these years, but according to my word* (stored WEB)
 - [[Elijah and Obadiah]] — **1 Kings 18:15** — Elijah to Obadiah: *As Yahweh of Armies lives, before whom I stand, I
   will surely show myself to him today* (stored WEB)
-- **2 Kings 3:14** — Elisha to Jehoram king of Israel: *As Yahweh of Armies lives, before whom I stand, surely, were
-  it not that I respect the presence of Jehoshaphat the king of Judah, I would not look toward you, nor see you* (WEB
-  checked; not yet ingested)
+- [[The Campaign Against Moab]] — **2 Kings 3:14** — Elisha to Jehoram king of Israel: *As Yahweh of Armies lives,
+  before whom I stand, surely, were it not that I respect the presence of Jehoshaphat the king of Judah, I would not
+  look toward you, nor see you* (stored WEB)
 - **2 Kings 5:16** — Elisha to Naaman: *As Yahweh lives, before whom I stand, I will receive none* (WEB checked; not
   yet ingested)
 - [[Adonijah Exalts Himself]] — **1 Kings 1:2** — *Let her stand before the king, and cherish him* (stored WEB)
@@ -63,3 +63,12 @@ same two prophets. The clause that told Ahab whom Elijah serves tells Obadiah th
 and will not vanish; *I will surely show myself*, *ʾērāʾeh*, takes up Yahweh's command, *Go, show yourself to Ahab*
 (18:1). See [[Elijah and Obadiah]] and [[Obadiah (steward of Ahab)]]. Source: stored WEB 1 Kings 18:1–15. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 3:14 now ingested
+
+Now ingested in [[The Campaign Against Moab]]. Elisha's first use of the oath is to a king of Ahab's house, as
+Elijah's was (1 Kings 17:1), and with the fuller *Yahweh of Armies* that Elijah used to Obadiah (18:15). It binds a
+refusal and an exception together: *I would not look toward you, nor see you* — but for Jehoshaphat. *I respect the
+presence* is *pənê … ʾănî nōśēʾ*, *I lift the face*, the idiom of favour. The servant's phrase, *before whom I stand*,
+is said here to a king who has just been told to go to other prophets (3:13): Elisha names whose servant he is before
+he speaks. Source: stored WEB 1 Kings 17:1; 18:15; 2 Kings 3:13–14.

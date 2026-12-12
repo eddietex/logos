@@ -264,6 +264,15 @@ body, no grave, and a search that finds nothing. See [[Elisha Heals the Waters o
 [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]. Source: stored WEB Joshua 2:22; 1 Kings
 18:10, 12; 2 Kings 2:15–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Who poured water on the hands of Elijah* — 2 Kings 3:11, 14
+
+After the whirlwind, Elijah is named in 2 Kings 3 only as the man Elisha served: *Elisha the son of Shaphat, who
+poured water on the hands of Elijah, is here* (3:11). Elisha then swears Elijah's oath, *As Yahweh of Armies lives,
+before whom I stand* (3:14; 1 Kings 18:15), and his oracle comes at *the time of offering the sacrifice* (3:20),
+Carmel's hour (1 Kings 18:29, 36). See [[The Campaign Against Moab]] and
+[[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]]. Source: stored WEB 1 Kings 18:15, 29, 36; 2
+Kings 3:11–20.
+
 ### Ahead — not yet ingested
 
 Malachi closes the prophets with
@@ -381,6 +390,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
 - [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]
 - [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]
+- [[The Campaign Against Moab]] — 2 Kings 3:11; *who poured water on the hands of Elijah*.
+- [[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]]
 
 ## Related people
 

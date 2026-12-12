@@ -55,6 +55,16 @@ In Ahijah's charge Chemosh is *the god of Moab* (*ʾĕlōhê môʾāḇ*, 11:33)
 1 Kings 11:7, 33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - Named in Ahijah's charge among the gods *they have worshiped* — 1 Kings 11:33, [[Ahijah's Torn Garment]]
 
+### Not named — 2 Kings 3:27
+
+When the king of Moab offers his firstborn on the wall of Kir Hareseth, the text names no god, and then says *There
+was great wrath against Israel* (3:27), naming no one who felt it. That the offering was made to Chemosh is the usual
+and likely reading, and that the wrath was his — or was believed by Moab or Israel to be his — is one of three
+readings set out on
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]] (reported, not adopted). Kings
+nowhere else grants another god's anger force against Israel. See [[The Campaign Against Moab]] and
+[[Mesha (king of Moab)]]. Source: stored WEB Numbers 21:29; 1 Kings 11:7, 33; 2 Kings 3:26–27.
+
 ## Timeline / key events
 
 - Judges 11:24 — named by Jephthah to the king of Ammon as *your god*.
@@ -71,6 +81,8 @@ not an independent assertion that Chemosh acts alongside Yahweh.
 - [[Ruth Clings to Naomi]] — Ruth 1:15; unnamed, *her god*, to whom Orpah goes back.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7; *Chemosh the abomination of Moab*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Chemosh the god of Moab*.
+- [[The Campaign Against Moab]] — 2 Kings 3:27; not named; the god to whom the son on the wall is usually taken to be
+  offered.
 
 ## Related people
 - [[Jephthah]] and [[King of Ammon (of Jephthah's time)]] — *Chemosh your god* (Judges 11:24).
@@ -78,6 +90,8 @@ not an independent assertion that Chemosh acts alongside Yahweh.
 - [[Sihon]] and [[Og]] — the two defeated kings.
 - [[Solomon]] — who built him a high place (1 Kings 11:7)
 - [[Milcom]] and [[Molech]] — the names Kings gives Ammon's god (1 Kings 11:5, 7)
+- [[Mesha (king of Moab)]] — king of Moab, whose offering on the wall the text does not assign to any god (2 Kings
+  3:27)
 
 ## Themes associated
 - [[War]]

@@ -31,6 +31,7 @@ distinguishes this ruler without identifying him with the earlier kings of Genes
 - [[Jephthah]] — who retells the refusal (Judges 11:17).
 - [[Moses]] — sends the request.
 - [[Esau]] — ancestor of Edom, not this king.
+- [[King of Edom (of Jehoshaphat's time)]] — a later, unnamed king of Edom, in the campaign against Moab (2 Kings 3:9)
 
 ## Themes associated
 - [[Brotherhood]]

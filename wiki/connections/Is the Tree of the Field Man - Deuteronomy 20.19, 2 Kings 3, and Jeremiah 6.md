@@ -11,9 +11,9 @@ tags: [connection]
   down; only trees *"that you know are not trees for food"* may be used for siege works.
 - [[Holy Living in Field and Community]] — Leviticus 19:23–25; *"all kinds of trees for food"*, whose
   fruit is forbidden three years and holy in the fourth.
-- 2 Kings 3:19, 25 — Elisha's word against Moab: *"shall fell every good tree, and stop all springs of
-  water, and mar every good piece of land with stones"*, and Israel does so. *(WEB, bible-api.com; not yet
-  ingested)*
+- [[The Campaign Against Moab]] — 2 Kings 3:19, 25 — Elisha's word against Moab: *"shall fell every good
+  tree, and stop all springs of water, and mar every good piece of land with stones"*, and Israel does so.
+  *(stored WEB)*
 - Jeremiah 6:6 — *"Cut down trees, and cast up a mound against Jerusalem."* *(WEB, bible-api.com; not yet
   ingested)*
 - Deuteronomy 28:52–53 — the siege turned on Israel, *"in the siege and in the distress with which your
@@ -62,3 +62,19 @@ checked at bible-api.com (`translation=web`), 2026-11-08; neither book is stored
 (morphhb, openscriptures, GitHub), retrieved 2026-11-08: Leviticus 19:23; Deuteronomy 20:19–20; 28:52;
 2 Kings 3:19. Jeremiah 6:6 in Hebrew was not checked. *Bal tašḥît* is described from general knowledge of
 the tradition, not from a checked source.
+
+### 2 Kings 3 — now ingested
+
+Now ingested in [[The Campaign Against Moab]]. Read in place, the command is part of a prophet's oracle given *when
+the musician played* and *Yahweh's hand came on him* (3:15): *You shall strike every fortified city, and every choice
+city, and shall fell every good tree, and stop all springs of water, and mar every good piece of land with stones*
+(3:19). The narrator carries it out in a different order — cities, fields, springs, trees (3:25) — and adds no
+*according to the word*; the repetition is the fulfilment. Two points from the full text bear on the tension. The
+campaign is not a siege to take a city, which is Deuteronomy 20:19's case (*When you shall besiege a city a long time,
+in making war against it to take it*), until it reaches Kir Hareseth, and there it is not the trees but the city that
+is attacked (3:25). And the campaign ends with *great wrath against Israel* (3:27); that the wrath answered the
+felling of the trees is one reading of that verse, set out on
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]] and not adopted. The tension
+between the law and the oracle stands, as before, unresolved. Source: stored WEB Deuteronomy 20:19; 2 Kings 3:15–27.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 4599 with 5640 only 2 Kings 3:19, 25; 2 Chronicles
+32:4.

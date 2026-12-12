@@ -51,3 +51,12 @@ Sources: stored WEB 1 Samuel 18:23; 1 Kings 15:26; 16:31–33. WEB Ezekiel 8:17 
 (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files,
 2026-12-11: lemma 7043 (*qālal*) niphal with the interrogative *hă-* at 1 Samuel 18:23; 1 Kings 16:31; Ezekiel 8:17
 (Isaiah 3:5 *wəhanniqleh* has the article and is not a question).
+
+### Light in Yahweh's sight — 2 Kings 3:18
+
+Not a question, and so outside the three counted above, but the same niphal with the same measure, *in the eyes of*:
+*This is an easy thing in Yahweh's sight* — *wənāqal zōʾṯ bəʿênê YHWH* (2 Kings 3:18), of water in a dry wadi and Moab
+given into the kings' hand. Here the weight is on Yahweh's side and is found light. Hezekiah uses the word the same
+way of the sign on the steps, *It is a light thing for the shadow to go forward ten steps* (20:10, not yet ingested).
+See [[The Campaign Against Moab]]. Source: stored WEB 2 Kings 3:18; 20:10. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12: 7043 with 5869 at Genesis 16:4, 5; 1 Samuel 18:23; 2 Samuel 6:22; 2 Kings 3:18.

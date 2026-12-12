@@ -374,11 +374,28 @@ abomination of Moab, on the mountain that is before Jerusalem* (11:7), which sto
 2 Kings opens with Moab: *Moab rebelled against Israel after the death of Ahab* (2 Kings 1:1) — *wayyip̄šaʿ môʾāḇ
 bəyiśrāʾēl*, the verb used when *Israel rebelled against David's house* (1 Kings 12:19). David had made the Moabites
 *servants to David* who *brought tribute* (2 Samuel 8:2); the verse records the end of a subjection that 3:4 shows paid, by
-then, to the king of Israel, and nothing follows from it in chapter 1. It is taken up at 3:4–7 (not yet ingested), where *Mesha king of Moab*
+then, to the king of Israel, and nothing follows from it in chapter 1. It is taken up at 3:4–7 ([[The Campaign Against Moab]]), where *Mesha king of Moab*
 paid the king of Israel the wool of a hundred thousand lambs and a hundred thousand rams and *when Ahab was dead, the
 king of Moab rebelled against the king of Israel*. In the WLC *pāšaʿ* with Moab is only at 1:1; 3:5, 7. See
 [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 2 Samuel 8:2; 1 Kings 12:19; 2 Kings 1:1; 3:4–7. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### *He will also deliver the Moabites into your hand* — 2 Kings 3:4–27
+
+The rebellion of 1:1 is given a king, a tribute, and a war. *Mesha king of Moab was a sheep breeder*, and paid the
+king of Israel *the wool of one hundred thousand lambs, and of one hundred thousand rams* (3:4) — the sheep country of
+the plateau, counted in tribute. Israel, Judah, and Edom come up from the south by *the way of the wilderness of Edom*
+(3:8), and Elisha's oracle prescribes the land's ruin: *strike every fortified city, and every choice city, and … fell
+every good tree, and stop all springs of water, and mar every good piece of land with stones* (3:19). Moab musters
+*all who were able to put on armor, young and old* on its border (3:21), takes the sunlit water for blood, and is
+routed (3:22–24); the cities are beaten down, every field stoned, the springs stopped, the trees felled, *until in Kir
+Hareseth all they left was its stones* (3:25). There the king offers his firstborn on the wall, *there was great wrath
+against Israel*, and the armies go home (3:27). Moab is not retaken: its bands raid Israel in the year Elisha dies
+(13:20) and are sent against Judah at the end (24:2). Deuteronomy had forbidden Israel to take Moab's land
+(Deuteronomy 2:9); here Israel does not take it, but ruins it. See [[The Campaign Against Moab]], [[Kir Hareseth]],
+[[Mesha (king of Moab)]], and
+[[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]]. Source: stored WEB Deuteronomy 2:9; 2
+Kings 3:4–27; 13:20; 24:2.
 
 ## Appears in
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 7; Moabite wives; *Chemosh the abomination of Moab*.
@@ -458,6 +475,7 @@ king of Moab rebelled against the king of Israel*. In the WLC *pāšaʿ* with Mo
 - [[Samuel's Farewell Address]] — 1 Samuel 12:9; *the king of Moab*, among the oppressors.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Chemosh the god of Moab*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1; *Moab rebelled against Israel after the death of Ahab*.
+- [[The Campaign Against Moab]] — 2 Kings 3:4–27; the tribute and rebellion; the rout; the land ruined; Kir Hareseth.
 
 ## Related places
 
@@ -468,6 +486,7 @@ king of Moab rebelled against the king of Israel*. In the WLC *pāšaʿ* with Mo
   and still a Moabite refuge in Isaiah 15:5 and Jeremiah 48:34
 - [[Canaan]] — the land across the Jordan, which Israel may take and Moab may not be taken for
 - [[The Plain of the Jordan]] — the burned *kikkar* the cave overlooked
+- [[Kir Hareseth]] — the last city of the campaign of the three kings (2 Kings 3:25)
 
 ## Events here
 
@@ -490,3 +509,5 @@ king of Moab rebelled against the king of Israel*. In the WLC *pāšaʿ* with Mo
 - Moabite women among Solomon's wives; a high place for Chemosh *on the mountain that is before Jerusalem* — 1 Kings
   11:1, 7, [[Solomon's Wives Turn His Heart]]
 - Rebels against Israel after Ahab's death — 2 Kings 1:1, [[Ahaziah Inquires of Baal Zebub]]
+- [[The Campaign Against Moab]] — Israel, Judah, and Edom invade; Moab routed and its land ruined; the king's son
+  offered on the wall; the armies withdraw (2 Kings 3:4–27).

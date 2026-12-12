@@ -98,6 +98,12 @@ away was later set up again — by her or anyone — the text does not say (repo
 [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB 2 Kings 3:2; 9:22;
 10:27. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *The prophets of your mother* — 2 Kings 3:13
+
+Unnamed, as in 3:2: Elisha sends Jehoram *to the prophets of your mother*. Her prophets were *the four hundred … of
+the Asherah, who eat at Jezebel's table* (1 Kings 18:19), with the prophets of Baal she fed. See
+[[The Campaign Against Moab]]. Source: stored WEB 1 Kings 18:19; 2 Kings 3:2, 13.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
@@ -128,6 +134,7 @@ away was later set up again — by her or anyone — the text does not say (repo
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 - [[Jehoram King of Israel]] — 2 Kings 3:2; *but not like his father, and like his mother*.
 - [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
+- [[The Campaign Against Moab]] — 2 Kings 3:13; *the prophets of your mother*, unnamed.
 
 ## Related people
 

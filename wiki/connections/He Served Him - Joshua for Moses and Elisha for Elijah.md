@@ -27,8 +27,8 @@ tags: [connection]
   portion of your spirit be on me*; Elisha strikes it again and crosses back (stored WEB)
 - [[Elisha Heals the Waters of Jericho]] — **2 Kings 2:15** — *The spirit of Elijah rests on Elisha.* They came to meet
   him, and bowed themselves to the ground before him (stored WEB)
-- **2 Kings 3:11** — *Elisha the son of Shaphat, who poured water on the hands of Elijah, is here* (WEB checked; *not
-  yet ingested*)
+- [[The Campaign Against Moab]] — **2 Kings 3:11** — *Elisha the son of Shaphat, who poured water on the hands of
+  Elijah, is here* (stored WEB)
 
 ## Analysis
 
@@ -85,3 +85,12 @@ Sources: stored WEB Genesis 39:4; 40:4; Exodus 24:13; 33:11; Numbers 3:6; 11:28;
 Joshua 1:1; 3:16–17; 1 Samuel 2:11; 3:1; 1 Kings 1:4, 15; 19:8, 16, 19–21. WEB 2 Kings 2:1–15; 3:11; 4:42–44; 6:15
 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-11: lemma 8334 *šāraṯ*.
+
+### 2 Kings 3:11 now ingested
+
+Now ingested in [[The Campaign Against Moab]]. The description is a servant's, given to three kings who need water:
+one of Jehoram's servants knows Elisha by the service, not by his miracles at Jericho and Bethel. *Yāṣaq mayim
+ʿal-yəḏê*, *poured water on the hands of*, is in the WLC only here; the verb *yāṣaq* is the one of Elijah's water on
+the altar at Carmel (1 Kings 18:33, WLC 18:34). The text does not say whether the phrase is a title for a prophet's
+attendant or a memory of the man. Source: stored WEB 1 Kings 18:33; 2 Kings 3:11. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-12.

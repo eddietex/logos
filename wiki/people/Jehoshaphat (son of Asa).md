@@ -29,7 +29,7 @@ Source: stored WEB 1 Kings 4:3, 17; 15:24; 22:1–50. WEB 2 Kings 9:2; Matthew 1
 He *came down to the king of Israel* in the third year of peace with Syria, and when asked *Will you go with me to battle
 to Ramoth Gilead?* answers with a pledge of full alliance, *I am as you are, my people as your people, my horses as your
 horses* (22:2–4) — *kāmônî ḵāmôḵā*, which the WLC has only here, the Chronicles parallel, and his answer to Ahab's son
-Jehoram before the war with Moab (2 Kings 3:7, WEB checked). Having given his word, he asks for Yahweh's: *Please inquire
+Jehoram before the war with Moab (2 Kings 3:7; see [[The Campaign Against Moab]]). Having given his word, he asks for Yahweh's: *Please inquire
 first for Yahweh's word* (22:5). When the four hundred answer with *the Lord*, he asks *Isn't there here a prophet of
 Yahweh, that we may inquire of him?* (22:7), and when the king says he hates Micaiah, he answers *Don't let the king say
 so* (22:8). He sits robed on his throne at the gate beside the king of Israel through the whole scene, and says nothing
@@ -113,6 +113,22 @@ resolved. His own verdict's qualification, *However the high places were not tak
 mirror of Jehoram's. See [[Jehoram King of Israel]] and [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source: stored
 WEB 1 Kings 22:43, 51; 2 Kings 1:17; 3:1–3.
 
+### *I am as you are* again — 2 Kings 3:7–14
+
+Kings has already told his death and burial (1 Kings 22:50), because it tells each reign whole; here, in the reign of
+Jehoram of Israel that 3:1 dates from his eighteenth year, he is alive and at war. Jehoram asks him Ahab's question,
+and he gives Ahab's answer again, word for word, with *I will go up* before it: *I am as you are, my people as your
+people, my horses as your horses* (3:7). The last time he said it, he was taken for the king of Israel and nearly
+killed (1 Kings 22:32–33). When the water runs out, he asks the question he asked at Ramoth Gilead — *Isn't there a
+prophet of Yahweh here, that we may inquire of Yahweh by him?* (3:11; 1 Kings 22:7) — and when Elisha is named, says
+*Yahweh's word is with him* (3:12). He is the reason the word is given: *were it not that I respect the presence of
+Jehoshaphat the king of Judah, I would not look toward you, nor see you* (3:14). Kings passes no verdict on this
+alliance either; Chronicles had already set *wrath … from before Yahweh* on him for the first (2 Chronicles 19:2), and
+the campaign ends with *great wrath against Israel* (3:27), unexplained. See [[The Campaign Against Moab]],
+[[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]], and
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB 1 Kings 22:7,
+32–33, 50; 2 Kings 3:1–27. WEB 2 Chronicles 19:2 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Asa — 1 Kings 15:24, [[Abijam and Asa of Judah]]
@@ -125,6 +141,8 @@ WEB 1 Kings 22:43, 51; 2 Kings 1:17; 3:1–3.
 - Makes peace with the king of Israel; removes the remnant of the *qāḏēš* — 22:44, 46
 - Builds ships of Tarshish at Ezion Geber for Ophir; they are wrecked; refuses Ahaziah's offer — 22:48–49
 - Dies and is buried in David's city; Jehoram succeeds — 22:50
+- Joins Jehoram of Israel and the king of Edom against Moab, *I am as you are*; asks for a prophet; Elisha speaks for
+  his sake — 2 Kings 3:7–14, [[The Campaign Against Moab]]
 
 ## Appears in
 
@@ -147,6 +165,9 @@ WEB 1 Kings 22:43, 51; 2 Kings 1:17; 3:1–3.
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 - [[Jehoram King of Israel]] — 2 Kings 3:1; *in the eighteenth year of Jehoshaphat king of Judah*.
 - [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]
+- [[The Campaign Against Moab]] — 2 Kings 3:7–14; *I will go up. I am as you are*; *Isn't there a prophet of Yahweh
+  here?*; *were it not that I respect the presence of Jehoshaphat*.
+- [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]
 
 ## Related people
 
@@ -160,6 +181,10 @@ WEB 1 Kings 22:43, 51; 2 Kings 1:17; 3:1–3.
 - [[Ben Hadad (of Ahab's time)]] — *the king of Syria*, whose captains take him for the king of Israel (22:31–33)
 - [[Ahaziah (son of Ahab)]] — king of Israel from his seventeenth year (22:51); his offer of partnership refused (22:49)
 - [[Jehoram (son of Ahab)]] — king of Israel from his eighteenth year (2 Kings 3:1), his ally against Moab (3:7)
+- [[Elisha]] — who speaks to Jehoram only for his sake (2 Kings 3:14)
+- [[King of Edom (of Jehoshaphat's time)]] — the third king of the Moab campaign, whose title 1 Kings 22:47
+  complicates
+- [[Mesha (king of Moab)]] — the king against whom he marched (2 Kings 3:4–27)
 
 ## Themes associated
 

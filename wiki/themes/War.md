@@ -1441,6 +1441,21 @@ which Judah is told *You will not need to fight this battle* and the nations hea
 enemies of Israel* (2 Chronicles 20:17, 29, WEB checked). See [[Jehoshaphat King of Judah]] and
 [[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]]. Source: stored WEB 1 Kings 22:32–33, 45.
 
+### *Strike every fortified city … fell every good tree* — 2 Kings 3:4–27
+
+A war against a rebel tributary, told as two campaigns. The kings' campaign is an alliance sworn in a dead king's
+words (*I am as you are*, 3:7), a seven-day march round by Edom that runs out of water, and a king who says Yahweh has
+*called these three kings together to deliver them into the hand of Moab* (3:10). Yahweh's campaign is a prophet's
+word that prescribes the war as total devastation — *strike every fortified city … fell every good tree, and stop all
+springs of water, and mar every good piece of land with stones* (3:19) — and a battle won by the enemy's misreading:
+the Moabites take the water for blood, the kings for having *struck each other*, and go *to the plunder* (3:23). The
+land is ruined in the prophet's order (3:25), against the letter of Deuteronomy 20:19 on trees (flagged). It ends at a
+besieged wall, a burnt offering, *great wrath against Israel*, and withdrawal (3:27). See
+[[The Campaign Against Moab]],
+[[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]], and
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB Deuteronomy
+20:19; 2 Kings 3:4–27.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1723,6 +1738,8 @@ enemies of Israel* (2 Chronicles 20:17, 29, WEB checked). See [[Jehoshaphat King
 - [[The Death of Ahab]] — 1 Kings 22:29–36; the disguise; the single target; *the battle increased that day*; *Every man
   to his city*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:45; *his might that he showed, and how he fought*.
+- [[The Campaign Against Moab]] — 2 Kings 3:4–27; *I am as you are*; *fell every good tree*; *Moab, to the plunder!*;
+  the siege broken off.
 
 ## Related themes
 

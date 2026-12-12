@@ -118,6 +118,26 @@ See [[Elisha Mocked at Bethel]],
 [[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]]. Source: stored WEB Leviticus 13:40; 2 Kings 1:8; 2:1–25; 5:3.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Who poured water on the hands of Elijah* — 2 Kings 3:11–19
+
+His first word to a king. Nothing has said he went with the army; when three kings are dying of thirst in the
+wilderness of Edom and Jehoshaphat asks for a prophet, one of Jehoram's servants knows him by his service: *Elisha the
+son of Shaphat, who poured water on the hands of Elijah, is here* (3:11). *Yāṣaq*, *poured*, is the verb of Elijah's
+water on the altar at Carmel (1 Kings 18:33, WLC 18:34). The kings go down to him (3:12). To Jehoram he gives the
+widow's push and the prophet's oath: *What have I to do with you? Go to the prophets of your father, and to the
+prophets of your mother* (3:13); *As Yahweh of Armies lives, before whom I stand, surely, were it not that I respect
+the presence of Jehoshaphat … I would not look toward you, nor see you* (3:14) — Elijah's oath with *of Armies*, in
+the WLC only his at 1 Kings 18:15 and this. Then *bring me a musician*, and *when the musician played, Yahweh's hand
+came on him* (3:15), as it came on Elijah after the rain (1 Kings 18:46). The oracle: trenches; *You will not see
+wind, neither will you see rain, yet that valley will be filled with water*; *This is an easy thing in Yahweh's sight.
+He will also deliver the Moabites into your hand*; and the ruin of the land — cities, trees, springs, fields
+(3:16–19). The water comes at the hour of the morning offering (3:20), and the land is ruined in his order (3:25). He
+is not named again in the chapter; the sacrifice on the wall and the *great wrath* are not his, and the withdrawal
+they cause is flagged against his *deliver the Moabites into your hand*. See [[The Campaign Against Moab]],
+[[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]], and
+[[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]]. Source: stored WEB 1 Kings 18:15, 33,
+46; 2 Kings 3:11–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -138,6 +158,9 @@ He tells Hazael he will be king over Syria
   [[Elisha Heals the Waters of Jericho]]
 - Goes up to Bethel; mocked by its youths, *Go up, you baldy!*; curses them in Yahweh's name, and two bears maul
   forty-two; goes on to Carmel and returns to Samaria — 2 Kings 2:23–25, [[Elisha Mocked at Bethel]]
+- Named by a servant as *who poured water on the hands of Elijah*; refuses Jehoram, speaks for Jehoshaphat's sake;
+  calls for a musician; prophesies water without rain and Moab's defeat, both fulfilled — 2 Kings 3:11–25,
+  [[The Campaign Against Moab]]
 
 ## Appears in
 
@@ -173,6 +196,13 @@ He tells Hazael he will be king over Syria
   Carmel and Samaria.
 - [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]
 - [[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]]
+- [[The Campaign Against Moab]] — 2 Kings 3:11–19; *who poured water on the hands of Elijah*; *What have I to do with
+  you?*; *bring me a musician*; *Make this valley full of trenches*.
+- [[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]]
+- [[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]]
+- [[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]]
+- [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]
+- [[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]]
 
 ## Related people
 
@@ -182,6 +212,9 @@ He tells Hazael he will be king over Syria
   who confess Elijah's spirit on him, bow to him, and press him into a search (2:15–18)
 - [[Joshua (son of Nun)]] — *Moses' servant* before he was Moses' successor; the same verb, *šāraṯ*
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17)
+- [[Jehoram (son of Ahab)]] and [[Jehoshaphat (son of Asa)]] — the king he will not look at, and the king for whose
+  sake he speaks (2 Kings 3:13–14)
+- [[Mesha (king of Moab)]] — the king whose land his word gives into the kings' hand (3:18)
 
 ## Themes associated
 
@@ -200,3 +233,4 @@ He tells Hazael he will be king over Syria
 - [[Curse]]
 - [[Judgment]]
 - [[Language and Speech]]
+- [[War]]

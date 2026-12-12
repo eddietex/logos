@@ -116,3 +116,11 @@ Jonathan's *It may be that Yahweh will work for us* (14:6), in *ḥerdaṯ ʾĕl
 in the narrator's *So Yahweh saved Israel that day* (14:23). See [[Jonathan's Attack at Michmash]] and
 [[Yahweh Saved Israel That Day - The Sea and the Pass at Michmash]]. Sources: stored WEB Deuteronomy 7:23; Judges
 7:22; 1 Samuel 14:6, 15, 20, 23. Hebrew WLC (OpenScriptures morphhb), 2026-11-19.
+
+### 2 Kings 3:23 — the confusion imagined
+
+Now ingested in [[The Campaign Against Moab]]. The Moabites see the water *red as blood* and say *This is blood. The
+kings are surely destroyed, and they have struck each other* — *wayyakkû ʾîš ʾeṯ-rēʿēhû* (3:23). It is the outcome of
+Judges 7:22 and 1 Samuel 14:20, *every man … against his fellow*, but here it has not happened: it is what the enemy
+thinks it sees, and its belief sends it *to the plunder* and into the rout. Neither *hāmam* nor *məhûmâ* is used.
+Source: stored WEB Judges 7:22; 1 Samuel 14:20; 2 Kings 3:22–24.

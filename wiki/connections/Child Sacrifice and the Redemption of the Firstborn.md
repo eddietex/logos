@@ -108,7 +108,7 @@ between two prophets, not as an appearance to be dissolved.**
 |---|---|---|---|
 | Genesis 22 | Abraham | **stopped**; a ram *instead of his son* | the act of a man who fears God |
 | Judges 11:29–40 | Jephthah | **carried out** on the plain reading; disputed (see below) | none — the text reports and does not judge |
-| 2 Kings 3:26–27 | the king of Moab | carried out, on the wall | *"there was great wrath against Israel"*, unexplained |
+| 2 Kings 3:26–27 ([[The Campaign Against Moab]]) | the king of Moab | carried out, on the wall | *"there was great wrath against Israel"*, unexplained |
 | 2 Kings 16:3; 21:6 | Ahaz, Manasseh | carried out | *"like the abominations of the nations"* |
 
 **The comparison that matters is Jephthah.** The same elements are present — a vow, a child, a
@@ -122,7 +122,7 @@ that is the plain reading: the vow named a burnt offering (11:31), and *he did w
 his vow which he had vowed* (11:39). But the fulfillment does not repeat the words *burnt offering*,
 and it adds *She was a virgin* (11:39). On that clause, and on her mourning *my virginity* (11:37), an
 old minority reading holds that she was dedicated to Yahweh unmarried for life. The wiki does not
-choose. It records both readings on {V}, and keeps the table's entry because it is the plain sense.
+choose. It records both readings on [[Jephthah's Vow]], and keeps the table's entry because it is the plain sense.
 The shared vocabulary with Genesis 22, *yāḥîd* and *wəhaʿălēhû … ʿōlâ*, is set out at
 [[Your Only Son - Genesis 22 and Judges 11]]. Source: stored WEB Judges 11:29–40; Hebrew WLC
 (OpenScriptures morphhb), 2026-11-15.
@@ -210,3 +210,17 @@ Exodus 34:1–28 checked in `raw/bible/Exodus.md` (WEB), 2026-10-24.
   support each, and neither is smoothed. See [[The Ram Instead of the Son - Substitution at Moriah]].
 - **And it put Jephthah's daughter in the wiki's field of view early.** Judges 11 is now ingested
   as [[Jephthah's Vow]]: the vow that is kept, in a book with no voice from the sky in it.
+
+### 2 Kings 3:27 — now ingested
+
+Now ingested in [[The Campaign Against Moab]]. *Then he took his oldest son who would have reigned in his place, and
+offered him for a burnt offering on the wall* (3:27). The vocabulary is the Bible's own for this act: *wayyaʿălēhû
+ʿōlâ*, the hiphil of *ʿālâ* with the noun, as at Moriah (*wəhaʿălēhû … ləʿōlâ*, Genesis 22:2) and in Jephthah's vow
+(*wəhaʿălîṯihû ʿōlâ*, Judges 11:31); and *bənô habbəḵôr*, *his firstborn son*, the subject of the firstborn laws,
+beside *ʿōlâ* in one verse of the WLC only here. Of the three narrative cases with that vocabulary, the angel stops
+one, nobody stops Jephthah, and this one is done by a foreign king on a city wall in sight of Israel's army. The
+table's last column stands: the narrator's only comment is *There was great wrath against Israel*, and it is not said
+whose; the three readings are set out on
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. The son has a page,
+[[Mesha's Son]], and his father, [[Mesha (king of Moab)]]. Source: stored WEB Genesis 22:2; Judges 11:31; 2 Kings
+3:26–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 1060 with 5930 only 2 Kings 3:27.
