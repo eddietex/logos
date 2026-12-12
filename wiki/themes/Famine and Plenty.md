@@ -207,7 +207,8 @@ on Joseph's Egyptian marriage. See [[Wealth and Possessions]], [[Kingship and Em
 - **2 Samuel 21:1; 24:13** — famine as a stated judgment, which Genesis never does.
 - **1 Kings 17–18** — Elijah's drought ([[Elijah Fed by Ravens]], [[The Widow of Zarephath]]), a widow's jar that does
   not run out, and **the one famine Scripture answers by multiplying food instead of storing it.**
-- **2 Kings 4:38–44; 6:25** — famine in Elisha's ministry ([[Death in the Pot]]), down to the price of a donkey's head.
+- **2 Kings 4:38–44; 6:25** — famine in Elisha's ministry ([[Death in the Pot]], [[A Hundred Men Fed]]), down to the
+  price of a donkey's head.
 - **Amos 8:11** — *"not a famine of bread, nor a thirst for water, but of hearing Yahweh's words"* — **the
   metaphor's sharpest use.**
 - **Acts 11:28** — a famine *"over all the world"* prophesied by Agabus, **answered by a collection sent
@@ -377,6 +378,21 @@ this is the seven-year famine Elisha announces at 8:1 the text does not say. See
 Ruth 1:1; 1 Kings 17:12–16; 2 Kings 4:38–41; 8:1. WEB Amos 8:11 checked at bible-api.com, 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *They will eat, and will have some left over* — 2 Kings 4:42–44
+
+The pair of famine stories ends with plenty. After the pot made safe (4:38–41), a man brings twenty barley loaves and
+fresh grain, *bread of the first fruits*, and Elisha says *Give to the people, that they may eat* (4:42). Twenty
+loaves for *a hundred men* is not enough, and the servant says so; *for Yahweh says, "They will eat, and will have some
+left over"* (4:43). *ʾāḵōl wəhôṯēr*, *eating and leaving over*, is in the WLC only here and at 2 Chronicles 31:10,
+where the first fruits brought under Hezekiah mean *we have eaten and had enough, and have plenty left over*. The
+manna once *left over* against the word *bred worms* (Exodus 16:20, the same verb form); Ruth *ate, and was satisfied,
+and left some* for Naomi (Ruth 2:14, 18). Here the leftover is the sign that the word held: *according to Yahweh's
+word* (4:44). Whether the famine of 4:38 still held the text does not say. See [[A Hundred Men Fed]],
+[[Eat and Have Some Left Over - Exodus 16.20, 36.7, Ruth 2.14, 2 Kings 4.43-44, and 2 Chronicles 31.10]], and
+[[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]. Source: stored WEB Exodus 16:18–20;
+Ruth 2:14–18; 2 Kings 4:38–44. WEB 2 Chronicles 31:10 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -486,6 +502,7 @@ Ruth 1:1; 1 Kings 17:12–16; 2 Kings 4:38–41; 8:1. WEB Amos 8:11 checked at b
 - [[The Drought Ends]] — 1 Kings 18:41–46; *the sound of abundance of rain*; *a small cloud, like a man's hand*;
   *there was a great rain*.
 - [[Death in the Pot]] — 2 Kings 4:38–41; *there was a famine in the land*; wild gourds in the stew; meal thrown in.
+- [[A Hundred Men Fed]] — 2 Kings 4:42–44; twenty barley loaves for a hundred men; *they ate, and had some left over*.
 
 ## Related themes
 

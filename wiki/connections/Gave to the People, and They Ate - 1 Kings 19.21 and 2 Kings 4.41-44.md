@@ -14,7 +14,7 @@ tags: [connection]
   people, that they may eat."* — [[Death in the Pot]]
 - **2 Kings 4:42–44** — *"Give to the people, that they may eat" … "Give the people, that they may eat; for Yahweh says,
   'They will eat, and will have some left over.'" So he set it before them, and they ate, and had some left over,
-  according to Yahweh's word.* (stored WEB; not yet ingested)
+  according to Yahweh's word.* — [[A Hundred Men Fed]]
 
 ## Analysis
 
@@ -42,9 +42,23 @@ at 4:42–44 they are a hundred men.
 The farewell meal of 1 Kings 19:21 is Elisha's first act, before he serves Elijah; feeding *the people* is the first
 thing Elisha does in public and the thing he does in two stories back to back in 2 Kings 4. The thread is verbal and
 the narrator draws no line between the scenes. 2 Kings 4:42–44, with its *left over*, is the nearer parallel to the
-gospel feedings, and will be taken up when that pericope is ingested.
+gospel feedings; see below.
 
 Source: stored WEB Deuteronomy 14:21; 1 Kings 19:19–21; 2 Kings 4:38–44. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-12.
 
 See also [[Elisha]], [[Famine and Plenty]], and [[Hospitality]].
+
+### 2 Kings 4:42–44 now ingested
+
+In [[A Hundred Men Fed]] the phrase is said twice, *tēn lāʿām wəyōʾḵēlû* (4:42, 43), and fulfilled in the narrator's
+words, *wayyittēn lip̄nêhem wayyōʾḵəlû*, *he set it before them, and they ate* (4:44). The giver changes each time. At
+his call Elisha gave his own oxen; at Gilgal he served the company's own pot; here he gives what was brought to him —
+*bread of the first fruits*, which the law assigns to Yahweh and the priest (Leviticus 23:20; Numbers 18:13) — and his
+own attendant, *məšārəṯô*, sets it out, as Elisha once *served* Elijah (*wayšārəṯēhû*, 1 Kings 19:21). The man who left
+his plow with a meal for *the people* ends 2 Kings 4 with a meal for a hundred. *ʿAm*, *ʾāḵal*, and *nāṯan* share a verse
+at 1 Kings 19:21 and 2 Kings 4:42, 43; the last scene adds *wayyôṯirû*, *and they left over*, which neither earlier
+scene has. See
+[[Eat and Have Some Left Over - Exodus 16.20, 36.7, Ruth 2.14, 2 Kings 4.43-44, and 2 Chronicles 31.10]] and
+[[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]. Source: stored WEB Leviticus 23:20;
+Numbers 18:13; 1 Kings 19:21; 2 Kings 4:41–44. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

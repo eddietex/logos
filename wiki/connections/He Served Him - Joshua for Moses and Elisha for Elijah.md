@@ -29,6 +29,7 @@ tags: [connection]
   him, and bowed themselves to the ground before him (stored WEB)
 - [[The Campaign Against Moab]] — **2 Kings 3:11** — *Elisha the son of Shaphat, who poured water on the hands of
   Elijah, is here* (stored WEB)
+- [[A Hundred Men Fed]] — **2 Kings 4:43** — *His servant said, "What, should I set this before a hundred men?"*
 
 ## Analysis
 
@@ -94,3 +95,13 @@ one of Jehoram's servants knows Elisha by the service, not by his miracles at Je
 the altar at Carmel (1 Kings 18:33, WLC 18:34). The text does not say whether the phrase is a title for a prophet's
 attendant or a memory of the man. Source: stored WEB 1 Kings 18:33; 2 Kings 3:11. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-12.
+
+### 2 Kings 4:43 now ingested
+
+Now ingested in [[A Hundred Men Fed]]. The first time 2 Kings calls Elisha's servant by the word of his own service,
+*məšārəṯô*, *his servant*, the servant is objecting: *What, should I set this before a hundred men?* (4:43). Until here
+the servant had been *naʿărô* (4:12, 25, 38). The attendant who had served Elijah's meal to *the people* at his call
+(1 Kings 19:21) now has an attendant who sets Elisha's loaves before them (4:44). Whether the *məšārēṯ* of 4:43 is
+Gehazi the text does not say; at 6:15 *məšārēṯ* and *naʿar* are used of the same man (stored WEB). See [[Gehazi]].
+Source: stored WEB 1 Kings 19:21; 2 Kings 4:12, 25, 38, 42–44; 6:15. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12.

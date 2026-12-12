@@ -661,6 +661,18 @@ also deliver the Moabites into your hand* (3:18). See [[The Campaign Against Moa
 [[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]. Source: stored WEB 2 Kings
 3:11–27.
 
+### *For Yahweh says* — 2 Kings 4:42–44
+
+The Elisha stories of chapter 4 quote no word of Yahweh until the last. The oil (4:1–7), the son (4:8–37), and the pot
+(4:38–41) are worked by the prophet's instructions; the loaves are worked by an oracle in the messenger form, *kōh ʾāmar
+yhwh*, given as two infinitives, *ʾāḵōl wəhôṯēr*, *eating and leaving over* (4:43), and closed with *according to
+Yahweh's word* (4:44). *Kiḏḇar yhwh* with the divine name directly after it is in twenty-six verses of the WLC,
+seventeen of them in Kings, among them the jar of meal (1 Kings 17:16) and, ahead, the barley sold at Samaria's gate
+(2 Kings 7:16). Here no prophet is named in the formula; at Jericho it was *according to Elisha's word* (2:22). The
+servant's objection is answered not by a sign but by the word, and the word by the result. See [[A Hundred Men Fed]].
+Source: stored WEB 1 Kings 17:16; 2 Kings 2:22; 4:1–44; 7:16. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -965,6 +977,8 @@ also deliver the Moabites into your hand* (3:18). See [[The Campaign Against Moa
   circuit ends in Samaria.
 - [[The Campaign Against Moab]] — 2 Kings 3:11–19; *Isn't there a prophet of Yahweh here?*; *bring me a musician*; the
   word carried out in order.
+- [[A Hundred Men Fed]] — 2 Kings 4:43–44; *for Yahweh says, "They will eat, and will have some left over"*;
+  *according to Yahweh's word*.
 
 ## Related themes
 

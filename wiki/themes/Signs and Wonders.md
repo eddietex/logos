@@ -377,6 +377,16 @@ stored WEB, not yet ingested). See [[Death in the Pot]] and
 [[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]]. Source: stored WEB Exodus 15:25; 2 Kings 2:21–22;
 4:38–44; 6:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### Twenty loaves for a hundred — 2 Kings 4:42–44
+
+Where the pot was made safe with no word of Yahweh quoted (4:41), the loaves are made enough by one: *for Yahweh says,
+"They will eat, and will have some left over"* (4:43), and the closing formula returns, *according to Yahweh's word*
+(4:44). No act of the prophet's is described — no throwing in, no prayer, no touch; he gives the bread away, and the
+servant sets it out. The increase is not narrated, only its result. The gospel feedings, with their barley loaves,
+their doubting count, and their baskets left over, are set beside it in
+[[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]. See [[A Hundred Men Fed]]. Source:
+stored WEB 2 Kings 4:41–44. WEB John 6:5–14; Mark 6:35–44 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -503,6 +513,7 @@ stored WEB, not yet ingested). See [[Death in the Pot]] and
 - [[The Widow's Oil]] — 2 Kings 4:2–6; oil poured into borrowed vessels until there is no other.
 - [[The Shunammite's Son]] — 2 Kings 4:17, 31–35; the son at the set time; the staff that fails; seven sneezes.
 - [[Death in the Pot]] — 2 Kings 4:41; meal thrown into the pot; *there was nothing harmful in the pot*.
+- [[A Hundred Men Fed]] — 2 Kings 4:43–44; twenty loaves made enough for a hundred, *according to Yahweh's word*.
 
 ## Related themes
 

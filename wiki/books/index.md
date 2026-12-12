@@ -35,7 +35,7 @@ canonical order below. Edit this list to reprioritize.
 - [x] [[1 Samuel]] — complete (47 / 47 pericopes)
 - [x] [[2 Samuel]] — complete (43 / 43 pericopes)
 - [x] [[1 Kings]] — complete (50 / 50 pericopes)
-- [ ] [[2 Kings]] — in-progress (9 / 58 pericopes)
+- [ ] [[2 Kings]] — in-progress (10 / 58 pericopes)
 - [ ] [[1 Chronicles]] — not-started
 - [ ] [[2 Chronicles]] — not-started
 - [ ] [[Ezra]] — not-started

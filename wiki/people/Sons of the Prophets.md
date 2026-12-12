@@ -9,8 +9,9 @@ A group page for *the sons of the prophets*, *bənê hannəḇîʾîm*, the prop
 days of Ahab and Elisha. *Sons* here marks membership, not descent. In the WLC the phrase is found at 1 Kings 20:35 and
 nine times in 2 Kings (2:3, 5, 7, 15; 4:1, 38; 5:22; 6:1; 9:1), all in the Elijah and Elisha narratives. Their
 companies are placed at Bethel (2 Kings 2:3) and at Jericho (2:5), and one of them has a widow and children (4:1, [[The Widow's Oil]]).
-In a famine they sit before Elisha at Gilgal and are fed (4:38–41, [[Death in the Pot]]).
-Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 4:38 are not yet ingested.
+In a famine they sit before Elisha at Gilgal and are fed (4:38–41, [[Death in the Pot]]), and they are very likely the
+hundred men fed from twenty loaves (4:42–44, [[A Hundred Men Fed]]).
+Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 4:44 are not yet ingested.
 
 Unqualified, because the phrase names one recurring company within one narrative span and no other page shares the
 name. The earlier *band of prophets* and *company of the prophets* of Samuel's time use different words (*ḥeḇel
@@ -83,6 +84,18 @@ by its own gathering; the text says nothing of how it was otherwise supported. S
 2:3–7; 4:38–41; 6:1. WEB Ezekiel 8:1; 14:1; 20:1 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
 
+### *A hundred men* — 2 Kings 4:42–44
+
+The story after the pot does not name the company. Elisha is given twenty barley loaves and says *Give to the people,
+that they may eat*; his servant asks *What, should I set this before a hundred men?*; *they ate, and had some left over,
+according to Yahweh's word* (4:42–44). That the hundred are the sons of the prophets of 4:38 is the natural reading and
+is often taken (reported, not adopted); the text joins the stories by *to the people, that they may eat* (4:41, 42, 43)
+and not by place or time. A hundred of *Yahweh's prophets* had been hidden and fed *with bread and water* by Obadiah in
+Ahab's day (1 Kings 18:4, 13). If the company is meant, its size is given here and nowhere else: fifty of them stood
+at the Jordan (2:7), and fifty searched for Elijah (2:17). See [[A Hundred Men Fed]] and
+[[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]. Source: stored WEB 1 Kings 18:4, 13; 2 Kings
+2:7, 17; 4:38–44. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - One of them asks his fellow to strike him, and condemns Ahab with a parable — 1 Kings 20:35–42,
@@ -94,6 +107,8 @@ morphhb), all 39 files, 2026-12-12.
 - One of them dies in debt; his widow cries to Elisha against the creditor — 2 Kings 4:1, [[The Widow's Oil]]
 - Sit before Elisha at Gilgal in a famine; wild gourds in the stew; *death in the pot!*; fed when he throws in meal —
   2 Kings 4:38–41, [[Death in the Pot]]
+- Very likely the hundred men who eat from twenty barley loaves, with some left over — 2 Kings 4:42–44,
+  [[A Hundred Men Fed]]
 
 ## Appears in
 
@@ -108,6 +123,8 @@ morphhb), all 39 files, 2026-12-12.
 - [[Death in the Pot]] — 2 Kings 4:38–41; *sitting before him* in the famine; *Man of God, there is death in the pot!*
 - [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]
 - [[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]]
+- [[A Hundred Men Fed]] — 2 Kings 4:43–44; not named; very likely the *hundred men*.
+- [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]
 
 ## Related people
 
@@ -115,8 +132,8 @@ morphhb), all 39 files, 2026-12-12.
 - [[Band of Prophets (of Samuel's time)]] — the earlier prophetic company, in other words
 - [[Elijah the Tishbite]] — *I, even I only, am left* (19:10, 14)
 - [[Elisha]] — with whom the company is chiefly associated in 2 Kings; told twice that his master will be taken (2:3, 5);
-  confessed by them to bear Elijah's spirit, and bowed to (2:15); before whom they sit, and who feeds them (4:38–41)
-- [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets (18:4)
+  confessed by them to bear Elijah's spirit, and bowed to (2:15); before whom they sit, and who feeds them (4:38–44)
+- [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets and fed them with bread (18:4, 13)
 - [[Prophet's Widow (of Elisha's time)]] — the widow of one of them (4:1)
 
 ## Themes associated

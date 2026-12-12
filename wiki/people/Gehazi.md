@@ -46,10 +46,22 @@ servant is not named. *Naʿărô*, *his servant*, is the word used of Gehazi at 
 he is the likeliest reading; the wiki does not assert it. See [[Death in the Pot]]. Source: stored WEB 2 Kings 4:12,
 25, 38.
 
+### *His servant*, *məšārəṯô* — 2 Kings 4:43
+
+When the man from Baal Shalishah's twenty barley loaves are to be given *to the people*, *his servant said, "What, should
+I set this before a hundred men?"* (4:43). The word is not *naʿar*, used of Gehazi at 4:12 and 4:25 and of the
+servant at the pot (4:38), but *məšārēṯ*, *attendant* — the participle of *šāraṯ*, used of Joshua as *Moses'
+servant* (Exodus 24:13; Joshua 1:1) and of Elisha, who *went after Elijah, and served him* (1 Kings 19:21). Both
+words are used of one man at Dothan, *the servant of the man of God* (6:15), so the change of word does not show a
+change of man. He is very likely Gehazi; the text does not name him, and the wiki does not assert it. His question is a
+count, not a refusal, and once Elisha has said *for Yahweh says*, *he set it before them* (4:44). See
+[[A Hundred Men Fed]] and [[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB Exodus
+24:13; Joshua 1:1; 1 Kings 19:21; 2 Kings 4:12, 25, 38, 42–44; 6:15. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
-He is very likely the unnamed *servant* of 4:43 who asks *What, should I set this before a hundred men?* (the text does
-not name him). He runs after Naaman, takes silver and garments by a lie, is asked *Didn't my heart go with you?*, and
+He runs after Naaman, takes silver and garments by a lie, is asked *Didn't my heart go with you?*, and
 goes out *a leper as white as snow* (5:20–27). He is at the king's court, *Gehazi the servant of the man of God*,
 telling *all the great things that Elisha has done*, when the Shunammite comes in, and he speaks for her: *this is the
 woman, and this is her son, whom Elisha restored to life* (8:4–5). Whether 8:4–5 comes before or after 5:27 in time
@@ -64,6 +76,8 @@ the text does not say (stored WEB).
 - Sent ahead with the staff; *The child has not awakened* — 2 Kings 4:29–31
 - Calls her to take up her son — 2 Kings 4:36
 - Very likely the unnamed servant told to set on the large pot at Gilgal — 2 Kings 4:38, [[Death in the Pot]]
+- Very likely the servant who asks *What, should I set this before a hundred men?*, and sets the loaves before them —
+  2 Kings 4:43–44, [[A Hundred Men Fed]]
 
 ## Appears in
 
@@ -76,6 +90,8 @@ the text does not say (stored WEB).
 - [[Bitter of Soul - 1 Samuel 1.10, 2 Kings 4.27, and Job 3.20]]
 - [[When the Season Comes Round - Genesis 18.14 and 2 Kings 4.16-17]]
 - [[Death in the Pot]] — 2 Kings 4:38; *his servant*, unnamed, very likely him.
+- [[A Hundred Men Fed]] — 2 Kings 4:43–44; *his servant*, *məšārəṯô*, unnamed, very likely him.
+- [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]
 
 ## Related people
 

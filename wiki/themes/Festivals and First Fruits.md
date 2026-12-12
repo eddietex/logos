@@ -280,6 +280,21 @@ Deuteronomy 16:16; 1 Kings 9:25. WEB 2 Chronicles 8:13 checked at bible-api.com,
 [[Jeroboam's Golden Calves]] and [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]].
 Source: stored WEB Leviticus 23:34, 39; 1 Kings 8:2; 12:32–33.
 
+### *Bread of the first fruits* to the man of God — 2 Kings 4:42
+
+*A man from Baal Shalishah came, and brought the man of God some bread of the first fruits: twenty loaves of barley and
+fresh ears of grain in his sack* (4:42). *Leḥem bikkûrîm* is otherwise only the Feast of Weeks' loaves, *holy to
+Yahweh for the priest* (Leviticus 23:20); *karmel*, *fresh grain*, is otherwise only in the first-fruits meal offering
+(Leviticus 2:14) and in the rule that no *bread, or roasted grain, or fresh grain* be eaten before the first sheaf is
+brought (23:14). The law gives the first fruits to the priests (Numbers 18:13; Deuteronomy 18:4); here they are brought
+to a prophet in the north, where Jeroboam had made priests *not of the sons of Levi* (1 Kings 12:31), and given at once
+to *the people*. The text does not say whether this was lawful, or why it was brought to Elisha; that northerners
+brought first fruits to the prophets for want of a lawful priest is a common reading (reported, not adopted). See
+[[A Hundred Men Fed]] and
+[[Bread of the First Fruits - Leviticus 2.14, 23.14-20, Numbers 18.13, and 2 Kings 4.42]]. Source: stored WEB
+Leviticus 2:14; 23:10–20; Numbers 18:13; Deuteronomy 18:4; 1 Kings 12:31; 2 Kings 4:42. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 18, 24–29, 34; the two-day new-moon royal meal and the pretext of a yearly family sacrifice at Bethlehem.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:23; the whole grain season, barley to wheat; no feast named.
@@ -332,6 +347,7 @@ Source: stored WEB Leviticus 23:34, 39; 1 Kings 8:2; 12:32–33.
   people away*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:25; *three times per year*.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:32–33; a feast *in the eighth month … like the feast that is in Judah*.
+- [[A Hundred Men Fed]] — 2 Kings 4:42; *bread of the first fruits* brought to the man of God and given to the people.
 
 ## Related themes
 

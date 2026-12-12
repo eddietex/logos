@@ -63,6 +63,16 @@ gives the Old Testament's own reading — *"that he might teach you that man doe
 man lives by every word that proceeds out of Yahweh's mouth"* (8:3) — which Jesus quotes in the wilderness
 (Matthew 4:4).
 
+### The barley loaves — 2 Kings 4:42–44
+
+The feeding that opens John 6 has an Old Testament likeness besides the manna: Elisha's twenty barley loaves for a
+hundred men, with a servant's *What, should I set this before a hundred men?* and *they ate, and had some left over*
+(2 Kings 4:43–44), beside the boy's *five barley loaves* and Andrew's *what are these among so many?* (John 6:9), and
+*twelve baskets … left over* (6:13). Where the discourse argues from the manna, the sign itself is closer to Elisha's,
+and the crowd's conclusion, *This is truly the prophet* (6:14), names a prophet. See [[A Hundred Men Fed]] and
+[[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]. Source: stored WEB 2 Kings 4:42–44.
+WEB John 6:5–14 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Significance
 
 **Exodus 16 already pointed past the food.** Its purpose clauses are about knowledge — *"you shall know that

@@ -185,6 +185,24 @@ and of Moses' tree at Marah (Exodus 15:25). See [[Death in the Pot]],
 [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]. Source: stored WEB Exodus
 15:25; 1 Kings 19:21; 2 Kings 2:1, 21; 4:38–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Give the people, that they may eat* — 2 Kings 4:42–44
+
+A man from [[Baal Shalishah]] brings *the man of God* *bread of the first fruits: twenty loaves of barley and fresh ears
+of grain* — the law's words for what is Yahweh's and the priest's (Leviticus 2:14; 23:14, 20; Numbers 18:13) — and
+Elisha keeps none of it: *Give to the people, that they may eat* (4:42). It is the sentence of his call, *gave to the
+people, and they ate* (1 Kings 19:21), and of the pot just before, *Serve it to the people* (4:41). His servant, now
+*məšārəṯô*, the word for Elisha's own service to Elijah, counts twenty loaves against *a hundred men*; Elisha says it
+again with a reason, *for Yahweh says, "They will eat, and will have some left over"*, and *they ate, and had some left
+over, according to Yahweh's word* (4:43–44). Unlike the pot, this wonder is carried by a quoted word of Yahweh, and the
+formula names Yahweh and not the prophet — not *according to Elisha's word*, as at Jericho (2:22). Elisha's own act
+is to give away what was brought to him. See [[A Hundred Men Fed]],
+[[Eat and Have Some Left Over - Exodus 16.20, 36.7, Ruth 2.14, 2 Kings 4.43-44, and 2 Chronicles 31.10]],
+[[Bread of the First Fruits - Leviticus 2.14, 23.14-20, Numbers 18.13, and 2 Kings 4.42]],
+[[Bread for the Man of God - 1 Samuel 9.7, 1 Kings 14.3, and 2 Kings 4.42]], and
+[[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]. Source: stored WEB Leviticus 2:14;
+23:14–20; Numbers 18:13; 1 Kings 19:21; 2 Kings 2:22; 4:41–44. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -215,6 +233,8 @@ He tells Hazael he will be king over Syria
   and raises him — 2 Kings 4:8–37, [[The Shunammite's Son]]
 - Returns to Gilgal in a famine; has stew boiled for the sons of the prophets; at *death in the pot* throws in meal, and
   the stew is made safe — 2 Kings 4:38–41, [[Death in the Pot]]
+- Given first fruits by a man from Baal Shalishah; *Give to the people, that they may eat*; *for Yahweh says*; a hundred
+  men eat from twenty loaves, with some left over — 2 Kings 4:42–44, [[A Hundred Men Fed]]
 
 ## Appears in
 
@@ -276,6 +296,13 @@ He tells Hazael he will be king over Syria
 - [[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]]
 - [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]
 - [[Set On the Pot - Exodus 16.3, 2 Kings 4.38, Ezekiel 24.3, and Zechariah 14.21]]
+- [[A Hundred Men Fed]] — 2 Kings 4:42–44; *Give to the people, that they may eat*; *for Yahweh says, "They will eat,
+  and will have some left over."*
+- [[Eat and Have Some Left Over - Exodus 16.20, 36.7, Ruth 2.14, 2 Kings 4.43-44, and 2 Chronicles 31.10]]
+- [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]
+- [[Bread of the First Fruits - Leviticus 2.14, 23.14-20, Numbers 18.13, and 2 Kings 4.42]]
+- [[Bread for the Man of God - 1 Samuel 9.7, 1 Kings 14.3, and 2 Kings 4.42]]
+- [[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]
 
 ## Related people
 
@@ -283,7 +310,7 @@ He tells Hazael he will be king over Syria
   follows and serves (19:19–21); whom he will not leave, sees taken up, and calls *My father* (2 Kings 2:1–14)
 - [[Sons of the Prophets]] — who ask him at Bethel and Jericho whether he knows his master will be taken (2 Kings 2:3, 5);
   who confess Elijah's spirit on him, bow to him, and press him into a search (2:15–18); who sit before him in the famine
-  at Gilgal and cry *death in the pot* (4:38–40)
+  at Gilgal and cry *death in the pot* (4:38–40); very likely the hundred men he feeds (4:43–44)
 - [[Joshua (son of Nun)]] — *Moses' servant* before he was Moses' successor; the same verb, *šāraṯ*
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17)
 - [[Jehoram (son of Ahab)]] and [[Jehoshaphat (son of Asa)]] — the king he will not look at, and the king for whose
@@ -291,7 +318,8 @@ He tells Hazael he will be king over Syria
 - [[Mesha (king of Moab)]] — the king whose land his word gives into the kings' hand (3:18)
 - [[Prophet's Widow (of Elisha's time)]] — who cries to him against the creditor, and to whom he gives the oil (4:1–7)
 - [[Shunammite Woman (of Elisha's time)]] — his hostess at Shunem, whose son he promises and raises (4:8–37)
-- [[Gehazi]] — his servant (4:12–36); very likely the unnamed servant who sets on the pot (4:38)
+- [[Gehazi]] — his servant (4:12–36); very likely the unnamed servant who sets on the pot (4:38) and counts the loaves
+  against a hundred men (4:43)
 - [[Shunammite's Son]] — the child he raises (4:34–35)
 
 ## Themes associated
@@ -319,3 +347,4 @@ He tells Hazael he will be king over Syria
 - [[Prayer]]
 - [[Life and Death]]
 - [[Famine and Plenty]]
+- [[Festivals and First Fruits]]

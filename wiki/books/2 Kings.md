@@ -163,6 +163,22 @@ eat. And there was nothing harmful in the pot* (4:40–41). No prayer and no wor
 [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]], and
 [[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]].
 
+[[A Hundred Men Fed]] (4:42–44) closes the chapter. *A man from Baal Shalishah* — [[Baal Shalishah]], named only
+here — brings *the man of God* *bread of the first fruits: twenty loaves of barley and fresh ears of grain* (4:42), the
+words of the law's first fruits, which belong to Yahweh and the priest (Leviticus 23:14, 20; Numbers 18:13). Elisha
+gives them on at once: *Give to the people, that they may eat.* His servant, here *məšārəṯô*, the participle of Joshua's
+and Elisha's own service, counts: *What, should I set this before a hundred men?* — *a hundred men* and *bread*
+otherwise together only in Obadiah's hundred hidden prophets (1 Kings 18:4, 13). *For Yahweh says, "They will eat, and
+will have some left over"* — *ʾāḵōl wəhôṯēr*, two infinitives, the pair otherwise only in Hezekiah's storehouses (2
+Chronicles 31:10) — *and they ate, and had some left over, according to Yahweh's word* (4:43–44); *wayyôṯirû*, *they
+left over*, is otherwise the manna kept against the word (Exodus 16:20). The gospel feedings, with their barley loaves,
+their doubting count, and their baskets left over, are set beside it. See
+[[Eat and Have Some Left Over - Exodus 16.20, 36.7, Ruth 2.14, 2 Kings 4.43-44, and 2 Chronicles 31.10]],
+[[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]],
+[[Bread of the First Fruits - Leviticus 2.14, 23.14-20, Numbers 18.13, and 2 Kings 4.42]],
+[[Bread for the Man of God - 1 Samuel 9.7, 1 Kings 14.3, and 2 Kings 4.42]], and
+[[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -196,7 +212,7 @@ merge, or reorder them freely.
 - [x] [[The Widow's Oil]] — 2 Kings 4:1–7
 - [x] [[The Shunammite's Son]] — 2 Kings 4:8–37
 - [x] [[Death in the Pot]] — 2 Kings 4:38–41
-- [ ] A Hundred Men Fed — 2 Kings 4:42–44
+- [x] [[A Hundred Men Fed]] — 2 Kings 4:42–44
 - [ ] Naaman Healed — 2 Kings 5:1–19
 - [ ] Gehazi's Greed — 2 Kings 5:20–27
 - [ ] The Floating Axe Head — 2 Kings 6:1–7
@@ -269,7 +285,9 @@ merge, or reorder them freely.
 - [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35); *there is death in the pot!* (4:40)
 - [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33)
 - [[Mourning and Lament]] — *her soul is troubled within her* (4:27)
-- [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41)
+- [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
+  twenty loaves for a hundred men, *and had some left over* (4:42–44)
+- [[Festivals and First Fruits]] — *bread of the first fruits*, brought to the man of God and given to the people (4:42)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -287,11 +305,12 @@ merge, or reorder them freely.
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
 - [[Sons of the Prophets]] — the companies at Bethel and Jericho (2:3–18); one of them dead in debt (4:1);
-  sitting before Elisha at Gilgal in the famine, and fed (4:38–41)
+  sitting before Elisha at Gilgal in the famine, and fed (4:38–41); very likely the hundred men fed (4:43–44)
 - [[Shunammite Woman (of Elisha's time)]] — *a prominent woman*; the roof room; *I dwell among my own people*; *Did I
   ask you for a son?*; *I will not leave you* (4:8–37)
 - [[Gehazi]] — Elisha's servant, first named; *she has no son*; the staff that does not wake the child (4:12–36);
-  very likely the unnamed servant who sets on the pot (4:38)
+  very likely the unnamed servant who sets on the pot (4:38), and who asks *What, should I set this before a hundred
+  men?* (4:43)
 - [[Shunammite's Son]] — promised, born, dead on his mother's knees, and raised (4:16–37)
 
 ## Key places
@@ -303,3 +322,4 @@ merge, or reorder them freely.
 - [[Shunem]] — where Elisha turns in to eat bread (4:8)
 - [[Carmel (mountain)]] — where the Shunammite finds the man of God (4:25)
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
+- [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)

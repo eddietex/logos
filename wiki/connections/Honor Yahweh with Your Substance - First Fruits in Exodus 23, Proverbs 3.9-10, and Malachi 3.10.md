@@ -86,6 +86,18 @@ everything else. These verses prescribe duties without promising full barns.
 
 Source for this addition: stored WEB Leviticus 2, 19, 23; Exodus 23, 34.
 
+### First fruits to the man of God — 2 Kings 4:42–44
+
+In [[A Hundred Men Fed]] a man from Baal Shalishah brings *the man of God* *bread of the first fruits: twenty loaves of
+barley and fresh ears of grain* (2 Kings 4:42) — the *bread*, *roasted grain*, and *fresh grain* that Leviticus 23:14
+forbids eating until the first sheaf is brought. The gift goes to a prophet, not to the house of Yahweh, and the
+prophet gives it to *the people*; *they ate, and had some left over, according to Yahweh's word* (4:44). The barns of
+Proverbs 3:10 are not filled here, but the first fruits feed a hundred. Under Hezekiah the first fruits brought to the
+temple left *plenty left over* (2 Chronicles 31:5, 10; WEB checked). See
+[[Bread of the First Fruits - Leviticus 2.14, 23.14-20, Numbers 18.13, and 2 Kings 4.42]]. Source: stored WEB
+Leviticus 23:14; 2 Kings 4:42–44. WEB 2 Chronicles 31:5–10 checked at bible-api.com (`translation=web`),
+2026-12-12.
+
 ## Significance
 
 - It ties [[Festivals and First Fruits]] to wisdom: the harvest law becomes a principle for the use of

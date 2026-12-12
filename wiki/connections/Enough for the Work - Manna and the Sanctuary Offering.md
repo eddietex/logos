@@ -45,6 +45,17 @@ inventory supports accountability without answering every question about the sur
 See [[The Altar, the Basin, the Court, and the Inventory]]. Source: the cited Exodus passages
 checked in local raw WEB, 2026-10-25.
 
+### Left over at Elisha's word — 2 Kings 4:42–44
+
+The two verbs of this page meet again in [[A Hundred Men Fed]]. *Wəhôṯēr*, the infinitive of Exodus 36:7's *and too
+much*, is the second word of Elisha's oracle, *ʾāḵōl wəhôṯēr*, *They will eat, and will have some left over* (2 Kings
+4:43); and *wayyôṯirû*, *they left over*, the manna kept against Moses' word (Exodus 16:20), is in the WLC only there
+and at 2 Kings 4:44, *they ate, and had some left over, according to Yahweh's word*. The surplus that spoiled in the
+wilderness and the surplus that stopped the giving at the tabernacle are both forms of the one verb that, in Kings,
+marks the word fulfilled. See
+[[Eat and Have Some Left Over - Exodus 16.20, 36.7, Ruth 2.14, 2 Kings 4.43-44, and 2 Chronicles 31.10]]. Source:
+stored WEB Exodus 16:19–20; 36:7; 2 Kings 4:42–44. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Significance
 
 [[Wealth and Possessions]], [[Sacrifice and Offering]], and [[Law and Obedience]] meet in a

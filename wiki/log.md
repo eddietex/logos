@@ -37840,3 +37840,89 @@ and Malachi 3:11; 6498 only 2 Kings 4:39; 6497 only 1 Kings 6:18; 7:24; 4393 + 8
 1:13; Ezekiel 8:1; 11:3, 7, 11; 14:1; 20:1; 24:1–6, 11; 33:31; Amos 8:11; Haggai 2:12–13; Zechariah 3:8; 14:20–21;
 Malachi 3:11; 2 Chronicles 35:13; Mark 16:18 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 4.42-44 — A Hundred Men Fed
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 4:42–44.
+Created [[A Hundred Men Fed]]: *Baʿal Šālišâ* only here (one lemma, 1190; *Šālišâ* of 1 Samuel 9:4 is 8031); *leḥem
+bikkûrîm* only here and Leviticus 23:20; *bikkûrîm* in sixteen verses; *leḥem* directly before *śəʿōrîm* only here and
+Judges 7:13; *karmel* as grain only Leviticus 2:14; 23:14 and here (with *leḥem* only 23:14; with *bikkûrîm* only 2:14);
+*ṣiqlōn* only here; *məšārəṯô* (not *naʿar*) for the servant, *šāraṯ* in Kings at 1 Kings 1:4, 15; 8:11; 10:5; 19:21; 2
+Kings 4:43; 6:15; 25:14, and *məšārēṯ* and *naʿar* of one man at 6:15; *mēʾâ ʾîš* in thirty-nine verses, *a hundred* +
+*men* + *bread* only 1 Kings 18:4, 13; the infinitive pair *ʾāḵōl … wəhôṯēr* only here and 2 Chronicles 31:10;
+*wəhôṯēr* also Exodus 36:7; *eat* + *be satisfied* + *leave over* only Ruth 2:14 and 2 Chronicles 31:10; *wayyôṯirû*
+only here and Exodus 16:20; *kiḏḇar yhwh* (divine name directly after) in twenty-six verses, seventeen in Kings, here
+with no prophet named; *bread* with *man of God* only 1 Samuel 9:7, 1 Kings 13:8, and here.
+
+New: place [[Baal Shalishah]]; connections
+[[Eat and Have Some Left Over - Exodus 16.20, 36.7, Ruth 2.14, 2 Kings 4.43-44, and 2 Chronicles 31.10]]
+(`verbal-parallel`), [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]] (`verbal-parallel`),
+[[Bread of the First Fruits - Leviticus 2.14, 23.14-20, Numbers 18.13, and 2 Kings 4.42]] (`thread`),
+[[Bread for the Man of God - 1 Samuel 9.7, 1 Kings 14.3, and 2 Kings 4.42]] (`thread`), and
+[[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]] (`parallel`). No new person or theme
+pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Famine and Plenty extended and Festivals
+and First Fruits added; key people Sons of the Prophets and Gehazi extended; key places Baal Shalishah added); people
+[[Elisha]] (new section, timeline, appears in, related people, theme Festivals and First Fruits), [[Gehazi]] (new
+section on *məšārəṯô*; the 4:43 sentence moved out of "Ahead"; timeline; appears in), and [[Sons of the Prophets]]
+(intro, "not yet ingested" note moved to after 4:44; new section; timeline; appears in; related people); place
+[[The Land of Shalishah]] (the "recalled, not verified" note replaced by a new section; appears in; related places);
+themes [[Famine and Plenty]], [[Signs and Wonders]], [[Festivals and First Fruits]], and [[Prophecy and Vision]] (new
+section and key passage each; Famine and Plenty's "Beyond Genesis" bullet linked); connections
+[[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]] (passage line linked; "now ingested" section),
+[[He Served Him - Joshua for Moses and Elisha for Elijah]] (passage and section on 4:43),
+[[Enough for the Work - Manna and the Sanctuary Offering]],
+[[Honor Yahweh with Your Substance - First Fruits in Exodus 23, Proverbs 3.9-10, and Malachi 3.10]],
+[[Bread from Heaven - The Manna and John 6]], and
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]] (new section each; passage added to the
+last). Indexes: [[books/index|Books]] (2 Kings 10 / 58); people (Elisha in A–E, Gehazi in F–M, Sons of the Prophets in
+N–Z revised); places (Baal Shalishah new; The Land of Shalishah revised); themes (Famine and Plenty, Signs and Wonders,
+Festivals and First Fruits, Prophecy and Vision); connections (Barley Loaves, Bread for the Man of God, and Bread of the
+First Fruits new, Bread from Heaven revised in A–C; Eat and Have Some Left Over and A Hundred Men and Bread new, Gave to
+the People, He Served Him, Enough for the Work, and Honor Yahweh revised in D–H; The Oil That Did Not Fail revised in
+O–S); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 636 passages, 596 people, 689 places, 88 themes,
+1362 connections).
+
+Judgment calls: boundary kept as planned, 4:42–44 — chapter 5 opens with Naaman; the story stays apart from 4:38–41,
+with which it pairs by *to the people, that they may eat*. Title kept from the plan; no collision. [[Baal Shalishah]]
+made its own page rather than merged with [[The Land of Shalishah]]: different WLC lemmas, and no text identifies them;
+the two are cross-linked and the identification reported. No page for the man from Baal Shalishah (unnamed, one verse).
+The servant of 4:43 recorded on [[Gehazi]]'s page as very likely him, not asserted, as before. The hundred men recorded
+on [[Sons of the Prophets]] as very likely the company, not asserted. Themes chosen: Famine and Plenty, Festivals and
+First Fruits, Signs and Wonders, Prophecy and Vision. [[God]] not revised, following the practice of the 2 Kings ingests
+so far (the page has no 2 Kings sections yet), though Yahweh speaks here (*for Yahweh says*, 4:43). The gospel
+feedings given a connection page of their own (`parallel`, not `typology`: no gospel names Elisha). The first-fruits
+question set out in a new connection rather than only in the existing Honor Yahweh page, which gets a section pointing
+to it. Linked from new pages but not revised: [[Manna and Quail]], [[Bezalel's Workmen and the Surplus]],
+[[The Meal Offering]], [[First Fruits and the Feast of Weeks]], [[The Portion of the Priests and Levites]],
+[[The Dream of the Barley Loaf]], [[Naomi Returns to Bethlehem]], [[Ruth Gleans in the Field of Boaz]],
+[[Saul Comes to the Seer]], [[Jeroboam's Golden Calves]], [[Ahijah's Word Against Jeroboam]],
+[[The Widow of Zarephath]], [[Elijah and Obadiah]], [[The Call of Elisha]], [[Elisha Heals the Waters of Jericho]],
+[[The Widow's Oil]], and [[Death in the Pot]]; [[Obadiah (steward of Ahab)]], [[Carmel (mountain)]], [[Gilgal]],
+[[Baal Perazim]], [[Baal Hazor]], [[The Hill Country of Ephraim]], [[Hospitality]], and
+[[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]] linked, not revised.
+
+Flagged, recorded, and left open: who the man from Baal Shalishah was and why he came; whether the hundred are the sons
+of the prophets; whether the famine of 4:38 still held; whether bringing first fruits to a prophet was lawful; how much
+was left over. Reported, not adopted: Baal Shalishah in the land of Shalishah; northern first fruits brought to the
+prophets for want of lawful priests; the hundred as the sons of the prophets; the gospel feedings told with this story
+in mind. No contradiction with an existing page found.
+
+Translation notes, not contradictions between pages: WEB *What, should I set this* for *māh ʾettēn zeh*; *They will
+eat, and will have some left over* for the infinitives *ʾāḵōl wəhôṯēr*; *fresh ears of grain* for *karmel*, which is
+spelled as Mount Carmel but is a different lemma (3759, not 3760). No Ketiv/Qere in 4:42–44. WEB and WLC agree in
+versification.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 1190 only 2 Kings 4:42; 1061 in sixteen verses; 3899 directly
+before 1061 only Leviticus 23:20 and 2 Kings 4:42; 1061 + 3899 only Leviticus 23:17, 20 and 2 Kings 4:42; 3899 directly
+before 8184 only Judges 7:13 and 2 Kings 4:42; 8184 in thirty-two verses; 3759 in thirteen, with 3899 only Leviticus
+23:14 and 2 Kings 4:42, with 1061 only Leviticus 2:14 and 2 Kings 4:42; 6861 only 2 Kings 4:42; 8334 in ninety-two, in
+Kings at the eight verses above; 3967 directly before 376 in thirty-nine; 3967 + 376 + 3899 only 1 Kings 18:4, 13;
+3498 in the hiphil in twenty-four; 398 + 7646 + 3498 only Ruth 2:14 and 2 Chronicles 31:10; the infinitive absolute
+*wəhôṯēr* only Exodus 36:7, 2 Kings 4:43, 2 Chronicles 31:10, with the infinitive absolute of 398 only the last two;
+*wayyôṯirû* only Exodus 16:20 and 2 Kings 4:44; *kiḏḇar* + 3068 in twenty-six verses, seventeen in Kings; 3899 with
+376 directly before 430 only 1 Samuel 9:7, 1 Kings 13:8, and 2 Kings 4:42. WEB from the stored books; 2 Chronicles
+31:4–10; Nehemiah 10:35–37; Ezekiel 44:30; Matthew 14:15–21; 15:32–38; Mark 6:35–44; 8:1–9, 19–20; Luke 9:12–17; John
+6:5–14 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

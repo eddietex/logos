@@ -15,6 +15,7 @@ tags: [connection]
   promised, dead, laid *on the man of God's bed*, and revived
 - [[Death in the Pot]] — **2 Kings 4:38–41** — Elisha in a famine: *Then bring meal*, thrown into a pot with
   *death* in it
+- [[A Hundred Men Fed]] — **2 Kings 4:42–44** — twenty loaves for a hundred men, *according to Yahweh's word*
 
 ## Analysis
 
@@ -101,3 +102,13 @@ Kings 4 answers 1 Kings 17 with oil (4:1–7), a son (4:8–37), and meal (4:38�
 meal and oil first and the son after. Both meals are eaten in hunger: the drought that became *the famine … in
 Samaria* (1 Kings 18:2), and *the famine in the land* (2 Kings 4:38). Source: stored WEB 1 Kings 4:22; 17:12–16; 2 Kings 4:38–41.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 4:42–44 — the bread
+
+The chapter closes with [[A Hundred Men Fed]], and with the formula of Zarephath. Elijah's jar of meal *didn't run out
+… according to Yahweh's word, which he spoke by Elijah* (1 Kings 17:16); Elisha's twenty loaves feed a hundred men, *and
+they ate, and had some left over, according to Yahweh's word* (2 Kings 4:44) — *kiḏḇar yhwh* in both. In both the
+supply is small and the word comes first: *Yahweh, the God of Israel, says, "The jar of meal will not run out"* (1 Kings
+17:14), and *Yahweh says, "They will eat, and will have some left over"* (2 Kings 4:43). The difference is in the size of
+the household: a widow, her son, and the prophet at Zarephath; a hundred men in Elisha's company. Source: stored WEB 1
+Kings 17:14–16; 2 Kings 4:42–44. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
