@@ -63,3 +63,11 @@ is named; unlike them, his name is kept in the place, *after the name of Shemer*
 [[Shemer (of Samaria)]], and [[Samaria]]. Source: stored WEB Genesis 23:16; 25:10; 33:19; 49:30; 50:13; Exodus
 38:25–26; 2 Samuel 24:24; 1 Kings 16:24. WEB 2 Kings 5:23 checked at bible-api.com (`translation=web`), 2026-12-11.
 Hebrew WLC, all 39 files, 2026-12-11.
+
+### 2 Kings 5:23 now ingested
+
+The other *two talents of silver*, *kikkərayim kesep*, are Naaman's to Gehazi in [[Gehazi's Greed]]: *Be pleased to take
+two talents. He urged him, and bound two talents of silver in two bags* (5:23). Omri paid them for a hill and built a
+capital; Gehazi receives them for nothing, by a lie, and *stored them in the house* (5:24). Elisha's question names what
+such silver could buy — *olive groves and vineyards* (5:26). See [[Gehazi]]. Source: stored WEB 1 Kings 16:24; 2 Kings
+5:23–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

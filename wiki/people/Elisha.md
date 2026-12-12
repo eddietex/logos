@@ -221,6 +221,21 @@ before whom I stand, I will receive none*, and refuses though urged (5:16), wher
 [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]]. Source: stored WEB Genesis 33:11; Leviticus 14:7–9;
 1 Samuel 17:46; 2 Kings 5:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Didn't my heart go with you?* — 2 Kings 5:20–27
+
+His refusal has a sequel in his own house. [[Gehazi]] calls it a fault — *my master has spared this Naaman the Syrian*
+— and swears by the oath Elisha had used to refuse, *As Yahweh lives*, that he will take (5:20). When Gehazi stands
+before him with the silver stored away, Elisha asks *Where did you come from, Gehazi?*, hears *Your servant went
+nowhere*, and answers with the servant's own verb: *Didn't my heart go with you, when the man turned from his chariot to
+meet you?* (5:25–26). The prophet who said at Carmel *Yahweh has hidden it from me* (4:27) here knows what happened out
+of his sight; the text does not say how. *Is it a time to receive money?* — the question runs on to olive groves,
+vineyards, flocks, and servants — and the sentence: *the leprosy of Naaman will cling to you and to your offspring
+forever* (5:26–27). Elisha the servant who *ran after* Elijah (1 Kings 19:20) is master of a servant who *runs after*
+Naaman. See [[Gehazi's Greed]], [[He Ran After - Elisha After Elijah and Gehazi After Naaman]],
+[[Is It a Time - 2 Kings 5.26 and Haggai 1.4]], and
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]. Source: stored WEB 1 Kings 19:20;
+2 Kings 4:27; 5:16–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -255,6 +270,8 @@ He tells Hazael he will be king over Syria
   men eat from twenty loaves, with some left over — 2 Kings 4:42–44, [[A Hundred Men Fed]]
 - Sends for Naaman the Syrian, *he shall know that there is a prophet in Israel*; sends him by a messenger to wash seven
   times in the Jordan, and he is clean; refuses his gift under oath; *Go in peace* — 2 Kings 5:8–19, [[Naaman Healed]]
+- Knows what Gehazi did on the road, *Didn't my heart go with you?*; *Is it a time to receive money?*; sentences him to
+  Naaman's leprosy — 2 Kings 5:25–27, [[Gehazi's Greed]]
 
 ## Appears in
 
@@ -327,6 +344,10 @@ He tells Hazael he will be king over Syria
   Yahweh lives, before whom I stand, I will receive none*; *Go in peace*.
 - [[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]
 - [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]]
+- [[Gehazi's Greed]] — 2 Kings 5:20–27; *my master has spared this Naaman*; *Didn't my heart go with you?*; *Is it a
+  time to receive money?*; the leprosy *will cling to you*.
+- [[He Ran After - Elisha After Elijah and Gehazi After Naaman]]
+- [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]]
 
 ## Related people
 
@@ -343,7 +364,8 @@ He tells Hazael he will be king over Syria
 - [[Prophet's Widow (of Elisha's time)]] — who cries to him against the creditor, and to whom he gives the oil (4:1–7)
 - [[Shunammite Woman (of Elisha's time)]] — his hostess at Shunem, whose son he promises and raises (4:8–37)
 - [[Gehazi]] — his servant (4:12–36); very likely the unnamed servant who sets on the pot (4:38) and counts the loaves
-  against a hundred men (4:43)
+  against a hundred men (4:43); who takes Naaman's silver by a lie, and whom he sentences to Naaman's leprosy
+  (5:20–27)
 - [[Shunammite's Son]] — the child he raises (4:34–35)
 - [[Naaman the Syrian]] — whom he sends to the Jordan, and from whom he will take nothing (5:8–19)
 - [[Israelite Maiden (of Naaman's house)]] — who names him *the prophet who is in Samaria* (5:3)

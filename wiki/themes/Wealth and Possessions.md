@@ -1222,6 +1222,20 @@ in the next pericope (5:20–27). See [[Naaman Healed]], [[Not a Thread nor a Sa
 [[A Blessing for You - The Gift Called Berakah]]. Source: stored WEB Genesis 14:23; 33:11; 2 Kings 5:5, 15–16, 20–27.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Is it a time to receive money?* — 2 Kings 5:20–27
+
+What Elisha refused under oath, his servant swears by the same life to take: *As Yahweh lives, I will run after him,
+and take something from him* (5:20). [[Gehazi]] asks a talent of silver and two changes of clothing in his master's
+name for two invented young prophets; [[Naaman the Syrian]] doubles it, and Gehazi stores it *in the house* (5:22–24).
+Elisha's question runs past what was taken: *Is it a time to receive money, and to receive garments, and olive groves and
+vineyards, and sheep and cattle, and male servants and female servants?* (5:26). *Olive groves and vineyards* with
+*take* are what Samuel's king takes (1 Samuel 8:14); *sheep and cattle, male servants and female servants* are the
+patriarch's wealth from Pharaoh, Abimelech, and Yahweh (Genesis 12:16; 20:14; 24:35). The silver becomes leprosy (5:27).
+See [[Gehazi's Greed]], [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]],
+[[Taken and Hidden - Achan's Tent and Gehazi's House]], and
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]]. Source: stored WEB Genesis 12:16;
+20:14; 24:35; 1 Samuel 8:14; 2 Kings 5:16–27. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1593,6 +1607,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:48–49; *ships of Tarshish to go to Ophir for gold*, wrecked in port.
 - [[The Widow's Oil]] — 2 Kings 4:1–7; a pot of oil, borrowed vessels, the debt paid and *the rest* to live on.
 - [[Naaman Healed]] — 2 Kings 5:5, 15–16; talents, gold, and changes of clothing; a *blessing* refused under oath.
+- [[Gehazi's Greed]] — 2 Kings 5:20–27; two talents and two changes of clothing taken by a lie; *Is it a time to receive
+  money … olive groves and vineyards?*
 
 ## Related themes
 

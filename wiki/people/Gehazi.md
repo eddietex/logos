@@ -59,13 +59,41 @@ count, not a refusal, and once Elisha has said *for Yahweh says*, *he set it bef
 24:13; Joshua 1:1; 1 Kings 19:21; 2 Kings 4:12, 25, 38, 42–44; 6:15. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-12.
 
+### *As Yahweh lives, I will run after him* — 2 Kings 5:20–27
+
+The only story in which he acts on his own. Named in full, *Gehazi the servant of Elisha the man of God* (5:20), he
+judges his master's refusal of Naaman's gift a fault — *my master has spared*, *ḥāśaḵ*, *withheld*, *this Naaman the
+Syrian* — and swears by the oath Elisha had just sworn the other way: *As Yahweh lives, I will run after him, and take
+something from him* (5:20; against *As Yahweh lives, before whom I stand, I will receive none*, 5:16). He *runs after*
+Naaman, *rûṣ ʾaḥărê*, the phrase of Elisha running after Elijah at his call (1 Kings 19:20), and nowhere else in the
+WLC. Naaman gets down from his chariot for him, *Is all well?*, and Gehazi answers *All is well* — the question he had
+put to the Shunammite at Carmel (4:26).
+
+He lies twice, each time with his master's name or presence. To Naaman: *My master has sent me*, for two young men of
+the [[Sons of the Prophets]] *from the hill country of Ephraim* (5:22) — a talent of silver and two changes of clothing.
+Naaman presses two talents on him in two bags, with two of his own servants to carry them; *at the hill* Gehazi takes
+them, *stored them in the house*, and sends the men away (5:23–24). To Elisha, standing before him: *Your servant went
+nowhere*, *ʾānâ wāʾānâ*, Shimei's phrase (1 Kings 2:36, 42). Elisha: *Didn't my heart go with you, when the man turned
+from his chariot to meet you? Is it a time to receive money, and to receive garments, and olive groves and vineyards,
+and sheep and cattle, and male servants and female servants?* (5:26). *Therefore the leprosy of Naaman will cling to you
+and to your offspring forever.* *He went out from his presence a leper, as white as snow* (5:27) — *dāḇaq* with a
+disease otherwise only in Deuteronomy's curses (28:21, 60).
+
+The servant who in chapter 4 misread a grieving woman and could not wake a dead child here misreads his master's
+refusal, and takes for himself what the prophet would not take for the prophet's God. See [[Gehazi's Greed]],
+[[He Ran After - Elisha After Elijah and Gehazi After Naaman]], [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]],
+[[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]],
+[[Taken and Hidden - Achan's Tent and Gehazi's House]], and
+[[As White as Snow - Moses' Hand, Miriam, and Gehazi]]. Source: stored WEB 1 Kings 2:36, 42; 19:20; 2 Kings 4:26;
+5:16–27; Deuteronomy 28:21, 60. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
-He runs after Naaman, takes silver and garments by a lie, is asked *Didn't my heart go with you?*, and
-goes out *a leper as white as snow* (5:20–27). He is at the king's court, *Gehazi the servant of the man of God*,
-telling *all the great things that Elisha has done*, when the Shunammite comes in, and he speaks for her: *this is the
-woman, and this is her son, whom Elisha restored to life* (8:4–5). Whether 8:4–5 comes before or after 5:27 in time
-the text does not say (stored WEB).
+He is at the king's court, *Gehazi the servant of the man of God*, telling *all the great things that Elisha has done*,
+when the Shunammite comes in, and he speaks for her: *this is the woman, and this is her son, whom Elisha restored to
+life* (8:4–5). Whether 8:4–5 comes before or after 5:27 in time the text does not say, and the sentence on his
+*offspring forever* is not followed up anywhere in Kings (stored WEB). The servant of Dothan, *the servant of the man of
+God* (6:15), is not named; whether he is Gehazi, the text does not say.
 
 ## Timeline / key events
 
@@ -78,6 +106,11 @@ the text does not say (stored WEB).
 - Very likely the unnamed servant told to set on the large pot at Gilgal — 2 Kings 4:38, [[Death in the Pot]]
 - Very likely the servant who asks *What, should I set this before a hundred men?*, and sets the loaves before them —
   2 Kings 4:43–44, [[A Hundred Men Fed]]
+- Swears *As Yahweh lives* to take something from Naaman; runs after him; asks a talent and two changes of clothing in
+  Elisha's name, and is given two talents — 2 Kings 5:20–23, [[Gehazi's Greed]]
+- Stores the silver in the house; *Your servant went nowhere* — 2 Kings 5:24–25
+- *Didn't my heart go with you?*; the leprosy of Naaman *will cling to you and to your offspring forever*; goes out *a
+  leper, as white as snow* — 2 Kings 5:26–27
 
 ## Appears in
 
@@ -92,6 +125,16 @@ the text does not say (stored WEB).
 - [[Death in the Pot]] — 2 Kings 4:38; *his servant*, unnamed, very likely him.
 - [[A Hundred Men Fed]] — 2 Kings 4:43–44; *his servant*, *məšārəṯô*, unnamed, very likely him.
 - [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]
+- [[Gehazi's Greed]] — 2 Kings 5:20–27; the oath to take; the invented errand; *Your servant went nowhere*; *a leper, as
+  white as snow*.
+- [[As White as Snow - Moses' Hand, Miriam, and Gehazi]]
+- [[He Ran After - Elisha After Elijah and Gehazi After Naaman]]
+- [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]]
+- [[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]
+- [[Taken and Hidden - Achan's Tent and Gehazi's House]]
+- [[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]
+- [[Not a Thread nor a Sandal Strap]]
+- [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]
 
 ## Related people
 
@@ -100,9 +143,18 @@ the text does not say (stored WEB).
 - [[Shunammite's Son]] — on whose face he lays the staff (4:31)
 - [[Eli]] — the other attendant of a holy place who misread a woman bitter of soul (1 Samuel 1:13–14)
 - [[Elijah the Tishbite]] — whose servant Elisha had been (1 Kings 19:21; 2 Kings 3:11)
+- [[Naaman the Syrian]] — whom he runs after, lies to, and takes two talents from; whose leprosy clings to him
+  (5:20–27)
+- [[Sons of the Prophets]] — two of whom he invents, *from the hill country of Ephraim* (5:22)
+- [[Achan]] — who also took silver and a garment and hid them in his dwelling (Joshua 7:21)
+- [[Miriam]] — the other Israelite made *leprous, as white as snow* for an offense (Numbers 12:10)
 
 ## Themes associated
 
 - [[Prophecy and Vision]]
 - [[Signs and Wonders]]
 - [[Work]]
+- [[Wealth and Possessions]]
+- [[Deception]]
+- [[Retribution]]
+- [[Clean and Unclean]]

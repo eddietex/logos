@@ -201,6 +201,22 @@ earth*, to sacrifice to Yahweh alone, and pardon in advance for bowing beside hi
 [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]], and
 [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]].
 
+[[Gehazi's Greed]] (5:20–27) turns the chapter inside out. [[Gehazi]], *the servant of Elisha the man of God*, thinks his
+master has *spared this Naaman the Syrian*, and swears by the oath Elisha used to refuse, *As Yahweh lives*, that he will
+*run after him, and take something* (5:20) — *rûṣ ʾaḥărê*, the phrase of Elisha running after Elijah (1 Kings 19:20).
+Naaman gets down from his chariot for him, *Is all well?*; Gehazi invents two young men of the
+[[Sons of the Prophets]] from [[The Hill Country of Ephraim]], and Naaman presses on him *two talents of silver in two
+bags, with two changes of clothing* (5:21–23). Gehazi stores them *in the house*, stands before Elisha, and says *Your
+servant went nowhere* (5:24–25). *Didn't my heart go with you, when the man turned from his chariot to meet you? Is it a
+time to receive money …, and olive groves and vineyards, and sheep and cattle, and male servants and female servants?*
+— the list of Samuel's king and of the patriarch's wealth (5:26). *The leprosy of Naaman will cling to you and to your
+offspring forever*, in the verb of Deuteronomy's curses; *he went out from his presence a leper, as white as snow*
+(5:27). See [[He Ran After - Elisha After Elijah and Gehazi After Naaman]],
+[[Is It a Time - 2 Kings 5.26 and Haggai 1.4]],
+[[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]],
+[[Taken and Hidden - Achan's Tent and Gehazi's House]], and
+[[As White as Snow - Moses' Hand, Miriam, and Gehazi]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -236,7 +252,7 @@ merge, or reorder them freely.
 - [x] [[Death in the Pot]] — 2 Kings 4:38–41
 - [x] [[A Hundred Men Fed]] — 2 Kings 4:42–44
 - [x] [[Naaman Healed]] — 2 Kings 5:1–19
-- [ ] Gehazi's Greed — 2 Kings 5:20–27
+- [x] [[Gehazi's Greed]] — 2 Kings 5:20–27
 - [ ] The Floating Axe Head — 2 Kings 6:1–7
 - [ ] The Blinded Arameans — 2 Kings 6:8–23
 - [ ] Famine in Besieged Samaria — 2 Kings 6:24–7:2
@@ -290,7 +306,7 @@ merge, or reorder them freely.
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
   *his flesh was restored like the flesh of a little child* (5:3–14)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
-  spoken* (1:4, 6, 16–17)
+  spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
@@ -301,7 +317,8 @@ merge, or reorder them freely.
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1)
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
 - [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7); talents, gold, and
-  changes of clothing; *I will receive none* (5:5, 15–16)
+  changes of clothing; *I will receive none* (5:5, 15–16); two talents taken by a lie; *Is it a time to receive money?*
+  (5:20–26)
 - [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
 - [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10)
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
@@ -312,9 +329,13 @@ merge, or reorder them freely.
 - [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
   twenty loaves for a hundred men, *and had some left over* (4:42–44)
 - [[Festivals and First Fruits]] — *bread of the first fruits*, brought to the man of God and given to the people (4:42)
-- [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14)
+- [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14); *a leper, as white
+  as snow* (5:27)
 - [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
+- [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25)
+- [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27)
+- [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -328,20 +349,22 @@ merge, or reorder them freely.
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
-  in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19)
+  in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
+  you?* (5:26)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
 - [[Sons of the Prophets]] — the companies at Bethel and Jericho (2:3–18); one of them dead in debt (4:1);
-  sitting before Elisha at Gilgal in the famine, and fed (4:38–41); very likely the hundred men fed (4:43–44)
+  sitting before Elisha at Gilgal in the famine, and fed (4:38–41); very likely the hundred men fed (4:43–44); two
+  invented by Gehazi (5:22)
 - [[Shunammite Woman (of Elisha's time)]] — *a prominent woman*; the roof room; *I dwell among my own people*; *Did I
   ask you for a son?*; *I will not leave you* (4:8–37)
 - [[Gehazi]] — Elisha's servant, first named; *she has no son*; the staff that does not wake the child (4:12–36);
   very likely the unnamed servant who sets on the pot (4:38), and who asks *What, should I set this before a hundred
-  men?* (4:43)
+  men?* (4:43); runs after Naaman, takes two talents by a lie, and goes out *a leper, as white as snow* (5:20–27)
 - [[Shunammite's Son]] — promised, born, dead on his mother's knees, and raised (4:16–37)
 - [[Naaman the Syrian]] — *captain of the army of the king of Syria … but he was a leper*; healed in the Jordan; *See
-  now, I know* (5:1–19)
+  now, I know* (5:1–19); gets down from his chariot for Gehazi, and gives him two talents (5:21–23)
 - [[Israelite Maiden (of Naaman's house)]] — *a little maiden*, captive; *the prophet who is in Samaria* (5:2–4)
 - [[King of Syria (of Naaman's time)]] — sends the letter; worships in the house of Rimmon (5:5–6, 18)
 - [[Rimmon (deity)]] — *the house of Rimmon* (5:18)
@@ -361,3 +384,4 @@ merge, or reorder them freely.
 - [[Damascus]] — *the rivers of Damascus* (5:12)
 - [[Pharpar]] and [[Amana]] — *Abanah and Pharpar*, the rivers set against the Jordan (5:12)
 - [[House of Rimmon]] — where the king of Syria worships (5:18)
+- [[The Hill Country of Ephraim]] — where Gehazi's invented young men came from (5:22)

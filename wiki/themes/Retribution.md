@@ -906,6 +906,16 @@ lick your blood, even yours* (21:19). Jehu later applies it to Ahab's son, throw
 of Naboth the Jezreelite* and quoting *I will repay you in this plot of ground* (2 Kings 9:25–26, WEB checked). See
 [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 21:19. WEB 2 Kings 9:25–26 checked at bible-api.com, 2026-12-12.
 
+### *The leprosy of Naaman will cling to you* — 2 Kings 5:27
+
+The sentence on [[Gehazi]] matches the offense: he took what was Naaman's, and Naaman's leprosy goes with it,
+*to you and to your offspring forever*. *Dāḇaq*, *cling*, with a disease is otherwise only Deuteronomy's curses on a
+disobedient Israel (28:21, 60). The offspring clause extends the sentence past the man; Kings records no children of his
+and no end, and at 8:4–5 he is at the king's court (the order of events is not stated). The text gives the cause
+plainly here, unlike the leprosy of Leviticus 13–14, which has none. See [[Gehazi's Greed]] and
+[[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]. Source: stored WEB Deuteronomy 28:21, 60;
+2 Kings 5:27; 8:4–5. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1274,6 +1284,7 @@ of Naboth the Jezreelite* and quoting *I will repay you in this plot of ground* 
   committed*.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:39, 42; *your life will take the place of his life*.
 - [[Naboth's Vineyard]] — 1 Kings 21:19; *dogs will lick your blood, even yours*.
+- [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you and to your offspring forever*.
 
 ## Related themes
 

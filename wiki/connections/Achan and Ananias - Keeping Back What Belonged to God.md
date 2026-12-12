@@ -44,3 +44,10 @@ greed can endanger. The parallel is a reader's comparison; Acts does not cite Jo
 [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]].
 
 Sources: stored WEB Joshua 7; Acts 5:1–11 verified at bible-api.com (WEB), 2026-11-10.
+
+### Gehazi — 2 Kings 5:20–27
+
+Between the two stands [[Gehazi's Greed]]: silver and garments taken from a foreigner's refused gift, stored *in the
+house*, a lie told to the prophet's face, and a sentence on the taker *and … your offspring forever* (5:24–27). It is
+set beside Achan on [[Taken and Hidden - Achan's Tent and Gehazi's House]]. Unlike both, Gehazi is not killed. Source:
+stored WEB 2 Kings 5:20–27.

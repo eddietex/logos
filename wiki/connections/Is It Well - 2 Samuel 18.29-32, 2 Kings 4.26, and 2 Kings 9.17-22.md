@@ -86,3 +86,11 @@ meet her*, has the runner going out to the one who comes, as Abraham *ran to mee
 scene alone of the three, the one who says *šālôm* over a death says it to keep the news for the one who can answer
 it. See [[Shunammite Woman (of Elisha's time)]] and [[Gehazi]]. Source: stored WEB Genesis 18:2; 2 Kings 4:20–28.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 5:21–22 now ingested
+
+In [[Gehazi's Greed]] the question is put to Gehazi rather than by him. Naaman gets down from his chariot for the running
+servant and asks *Hăšālôm*, *Is all well?*; Gehazi answers *Šālôm*, *All is well*, and goes straight into the lie,
+*My master has sent me* (5:21–22). At the Shunammite's door the one who said *šālôm* was hiding grief; here the one who
+says it is hiding greed. See [[Gehazi]] and [[Naaman the Syrian]]. Source: stored WEB 2 Kings 4:26; 5:21–22. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.

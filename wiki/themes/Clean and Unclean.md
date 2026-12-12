@@ -610,6 +610,16 @@ qal narrative form of the verb in the WLC only here. See [[Naaman Healed]] and
 [[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]. Source: stored WEB Leviticus 14:3–9; 15:13; 16:19;
 17:15; Numbers 19:19; 2 Kings 5:10–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *A leper, as white as snow* — 2 Kings 5:27
+
+The chapter that cleansed a foreigner in the Jordan ends with an Israelite made *məṣōrāʿ kaššāleg*, the phrase of
+Moses' hand and of Miriam (Exodus 4:6; Numbers 12:10), and the leprosy is called *Naaman's*: the same disease, passed
+from the one healed to the one who took his silver. As with Miriam, the cause is stated and no priest is involved;
+unlike Miriam's seven days, Gehazi's is *forever*. The four lepers at Samaria's gate (7:3) show the exclusion of the
+law (Leviticus 13:46) in force in this period; whether Gehazi was excluded, the text does not say. See
+[[Gehazi's Greed]] and [[As White as Snow - Moses' Hand, Miriam, and Gehazi]]. Source: stored WEB Exodus 4:6;
+Leviticus 13:46; Numbers 12:10; 2 Kings 5:27; 7:3.
+
 ## Key passages
 
 - [[David and Bathsheba]] — 2 Samuel 11:4; *she was purified from her uncleanness*.
@@ -761,6 +771,7 @@ qal narrative form of the verb in the WLC only here. See [[Naaman Healed]] and
 - [[The Announcement of Samson's Birth]] — Judges 13:4, 7, 14; *don't eat any unclean thing*, laid on the mother.
 - [[Samson's Riddle]] — Judges 14:8–9; honey taken from the lion's carcass, and not explained.
 - [[Naaman Healed]] — 2 Kings 5:10–14; *Go and wash in the Jordan seven times … and you shall be clean*.
+- [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you*; *a leper, as white as snow*.
 
 ## Related themes
 

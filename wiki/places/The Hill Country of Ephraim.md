@@ -125,6 +125,14 @@ The first of [[Solomon's Twelve Officers]]' districts (4:8), and the first named
 but a region, *har ʾep̄rāyim*; the district list uses tribes where a tribe serves and regions where it does not. Source:
 stored WEB 1 Kings 4:8.
 
+### Two young men who did not exist — 2 Kings 5:22
+
+Named in a lie. [[Gehazi]] tells Naaman that *two young men of the sons of the prophets have come to me from the hill
+country of Ephraim* (5:22). The region is a plausible origin: Bethel, where a company of the sons of the prophets was
+met (2 Kings 2:3), lies in or at the edge of it (Deborah judged *between Ramah and Bethel in the hill country of
+Ephraim*, Judges 4:5). The text does not say there were any such men. See [[Gehazi's Greed]]. Source: stored WEB
+Judges 4:5; 2 Kings 2:3; 5:22.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:21; Sheba *a man of the hill country of Ephraim*, by Joab's account.
@@ -147,6 +155,7 @@ stored WEB 1 Kings 4:8.
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:8; Ben Hur's district.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:25; *Jeroboam built Shechem in the hill country of Ephraim*.
+- [[Gehazi's Greed]] — 2 Kings 5:22; the invented young men's home.
 
 ## Related places
 

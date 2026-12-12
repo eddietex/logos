@@ -71,3 +71,11 @@ say; that it does is the common reading (reported, not adopted). *So he departed
 Gehazi will overtake him (5:20–21). See [[Naaman the Syrian]] and
 [[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB Genesis 35:16; 48:7;
 1 Samuel 1:17; 2 Kings 5:17–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 5:20–21 now ingested
+
+*Go in peace* leaves Naaman on the road *a little way* off (5:19), and in [[Gehazi's Greed]] the road is where the peace
+is tested: Gehazi runs after him, and Naaman's first word is *Is all well?*, *hăšālôm*, answered *All is well* by a
+lie (5:21–22). The parting word stands; what Naaman takes home is not touched by the servant's errand, and he leaves the
+story unaware of it. See [[Gehazi]] and [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]].
+Source: stored WEB 2 Kings 5:19–22.

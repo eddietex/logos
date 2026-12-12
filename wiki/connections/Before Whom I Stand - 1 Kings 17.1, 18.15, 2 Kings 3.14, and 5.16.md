@@ -80,3 +80,12 @@ another: *ʾăšer ʿāmaḏtî ləp̄ānāyw ʾim-ʾeqqāḥ*, *before whom I s
 Naaman *urged him to take it; but he refused* (5:16). Elijah's two oaths were about rain and about showing himself;
 Elisha's two are about a king he will not regard (3:14) and a gift he will not receive. See [[Naaman the Syrian]] and
 [[Not a Thread nor a Sandal Strap]]. Source: stored WEB 2 Kings 3:14; 5:15–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### The servant's oath — 2 Kings 5:20
+
+Four verses after Elisha's *As Yahweh lives, before whom I stand, I will receive none*, his servant swears by the same
+life without the clause: *ḥay-yhwh kî-ʾim-raṣtî ʾaḥărāyw wəlāqaḥtî*, *As Yahweh lives, I will run after him, and take
+something from him* (5:20). The master's oath uses the negative form (*ʾim-ʾeqqāḥ*, *if I take*) and the servant's the
+positive (*kî-ʾim*, *surely*), with the same verb. Gehazi *stood before* Elisha afterward with the silver stored away
+(5:25), and went out *from his presence* a leper (5:27). See [[Gehazi's Greed]], [[Gehazi]], and [[Oaths and Vows]].
+Source: stored WEB 2 Kings 5:16–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

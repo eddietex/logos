@@ -11,7 +11,7 @@ tags: [connection]
   I do?"* (stored WEB)
 - [[The Shunammite's Son]] — **2 Kings 4:27** — *Leave her alone; for her soul is troubled within her; and Yahweh has
   hidden it from me, and has not told me* (stored WEB)
-- **2 Kings 5:26; 6:12** *(not yet ingested; stored WEB)* — *Didn't my heart go with you, when the man turned from his
+- [[Gehazi's Greed]] — **2 Kings 5:26**; and **6:12** *(not yet ingested; stored WEB)* — *Didn't my heart go with you, when the man turned from his
   chariot to meet you?*; *Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in
   your bedroom*
 - **Amos 3:7** *(not yet ingested; WEB checked)* — *Surely the Lord Yahweh will do nothing, unless he reveals his
@@ -51,3 +51,12 @@ Sources: stored WEB Genesis 18:17–18; Leviticus 20:4; 1 Samuel 12:3; 2 Kings 4
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: 5956 in the hiphil in nine verses (1 Samuel 12:3; 2 Kings 4:27; Ezekiel 22:26; Isaiah 1:15; Job 42:3;
 Lamentations 3:56; Leviticus 20:4; Proverbs 28:27; Psalm 10:1).
+
+### 2 Kings 5:26 now ingested
+
+In [[Gehazi's Greed]] the prophet who was not told the Shunammite's grief knows what his servant did on the road. Gehazi
+says *Your servant went nowhere*, *lōʾ-hālaḵ*, and Elisha answers in the same verb, *lōʾ-libbî hālaḵ*, *Didn't my heart
+go with you, when the man turned from his chariot to meet you?* (5:25–26). The text does not say how he knew, or whether
+Yahweh told him; it gives no formula of revelation, only the question. Between 4:27 and 5:26 the narrator shows both
+sides of the prophet's knowledge within two chapters. See [[Gehazi]] and [[Prophecy and Vision]]. Source: stored WEB
+2 Kings 4:27; 5:25–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

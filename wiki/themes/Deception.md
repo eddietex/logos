@@ -741,6 +741,16 @@ word finds him without anyone recognizing him. Whether he meant Jehoshaphat to b
 [[The Death of Ahab]] and [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 1 Samuel
 28:8; 1 Kings 20:38; 22:20–23, 30–34.
 
+### *Your servant went nowhere* — 2 Kings 5:20–27
+
+[[Gehazi]] lies twice, and both lies use his master. To [[Naaman the Syrian]]: *My master has sent me*, with two young
+men of the sons of the prophets newly come from the hill country of Ephraim, who need silver and clothes (5:22) — an
+errand made plausible by the company's known poverty (4:1, 38). To [[Elisha]]: *Your servant went nowhere*, *ʾānâ
+wāʾānâ* (5:25), the phrase of Shimei's confinement (1 Kings 2:36, 42). The porters are sent back before they reach the
+prophet's door (5:24). The second lie is answered at once: *Didn't my heart go with you?* (5:26). Unlike Genesis's
+deceivers, he is judged for it in the same scene. See [[Gehazi's Greed]] and
+[[Taken and Hidden - Achan's Tent and Gehazi's House]]. Source: stored WEB 1 Kings 2:36, 42; 2 Kings 4:1, 38; 5:20–27.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -1016,6 +1026,8 @@ word finds him without anyone recognizing him. Whether he meant Jehoshaphat to b
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:20–23; *Who will entice Ahab?*; *a lying spirit in the mouth of all his prophets*.
 - [[The Death of Ahab]] — 1 Kings 22:30–34; *I will disguise myself … but you put on your robes*; the captains deceived,
   the arrow not.
+- [[Gehazi's Greed]] — 2 Kings 5:22, 25; *My master has sent me*; *Your servant went nowhere*; *Didn't my heart go
+  with you?*
 
 ## Related themes
 

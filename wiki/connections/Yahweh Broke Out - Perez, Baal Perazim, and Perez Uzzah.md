@@ -74,3 +74,10 @@ danger into prophecy. See [[Baal Perazim]], [[Holiness]], [[Names and Naming]], 
 14:11; 15:13; Isaiah 28:21 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and
 `Isa`, 2026-12-01; occurrence claims cover those files only.
+
+### 2 Kings 5:23 now ingested
+
+In [[Gehazi's Greed]], *wayyip̄roṣ-bô*, *he urged him*, is Naaman pressing the doubled gift on Gehazi (5:23). Seven
+verses earlier Naaman had *urged* Elisha with a different verb, *pāṣar*, and been refused (5:16); the second urging,
+with *pāraṣ*, succeeds. See [[Naaman the Syrian]]. Source: stored WEB 2 Kings 5:16, 23. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

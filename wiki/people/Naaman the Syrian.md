@@ -53,14 +53,25 @@ is is a common reading (reported). See [[No God in Israel - 1 Samuel 17.46, 1 Ki
 [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]], [[House of Rimmon]], and
 [[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]].
 
-**Ahead, not yet ingested.** Gehazi runs after him, and Naaman gets down from his chariot to meet him, *Is all well?*,
-and presses two talents on him (5:21–23); his leprosy clings to Gehazi (5:27). Jesus names him at Nazareth as the one
-leper of Elisha's time who was cleansed (Luke 4:27, WEB checked). See
+Jesus names him at Nazareth as the one leper of Elisha's time who was cleansed (Luke 4:27, WEB checked). See
 [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]].
 
 Source: stored WEB Genesis 33:11; 46:21; Exodus 4:7; Numbers 26:40; Joshua 3:15; 1 Samuel 25:2; 2 Samuel 19:32;
 2 Kings 5:1–27. WEB Luke 4:27 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### *Is all well?* — 2 Kings 5:20–27
+
+[[Gehazi]] runs after him, and *when Naaman saw one running after him, he came down from the chariot to meet him* —
+*wayyippōl mēʿal hammerkāḇâ*, Rebekah's idiom for getting off the camel (Genesis 24:64) — and asks *Is all well?*
+(5:21). The commander steps down for a prophet's servant. Told that Elisha wants a talent and two changes of clothing
+for two young prophets, he says *Be pleased to take two talents*, *urged him*, binds the silver in two bags, and sends
+two of his own servants to carry it (5:22–23): the man who wanted to give the prophet a *blessing* (5:15) gives double
+what is asked. He is not told he was lied to, and he leaves the story here, on the road home. His leprosy does not:
+*the leprosy of Naaman will cling to you and to your offspring forever* (5:27). What the Jordan took from him goes to
+the Israelite who took his silver. See [[Gehazi's Greed]] and
+[[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]. Source: stored WEB Genesis 24:64; 2 Kings
+5:15–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Timeline / key events
 
@@ -70,6 +81,8 @@ morphhb), all 39 files, 2026-12-12.
   5:8–14, [[Naaman Healed]]
 - Confesses *no God in all the earth, but in Israel*; his gift refused; asks for earth and for pardon in the house of
   Rimmon; *Go in peace* — 2 Kings 5:15–19, [[Naaman Healed]]
+- Gets down from his chariot for Gehazi; gives two talents and two changes of clothing for an errand Gehazi invents; his
+  leprosy passes to Gehazi — 2 Kings 5:20–27, [[Gehazi's Greed]]
 
 ## Appears in
 
@@ -85,6 +98,8 @@ morphhb), all 39 files, 2026-12-12.
 - [[His Flesh Restored - Exodus 4.7, 2 Kings 5.14, and Job 33.25]]
 - [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]]
 - [[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]
+- [[Gehazi's Greed]] — 2 Kings 5:21–27; *Is all well?*; *Be pleased to take two talents*; *the leprosy of Naaman*.
+- [[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]
 
 ## Related people
 
@@ -92,7 +107,7 @@ morphhb), all 39 files, 2026-12-12.
 - [[Israelite Maiden (of Naaman's house)]] — the captive girl whose word sends him to Samaria (5:2–4)
 - [[Jehoram (son of Ahab)]] — *the king of Israel*, not named here, who receives the letter (5:6–7)
 - [[Elisha]] — *the man of God*, who sends him to the Jordan and will take nothing (5:8–19)
-- [[Gehazi]] — *(ahead)* who runs after him (5:20–27)
+- [[Gehazi]] — who runs after him, takes two talents by a lie, and is given his leprosy (5:20–27)
 - [[Rimmon (deity)]] — in whose house his master worships (5:18)
 - [[Widow of Zarephath (of Elijah's time)]] — the foreigner Luke sets beside him (Luke 4:25–27)
 

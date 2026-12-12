@@ -38020,3 +38020,86 @@ versification. Translation notes: *heal* for *ʾāsap̄*; *a gift* for *bərā�
 Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Psalm 119:5;
 Isaiah 11:6, 15; 19:16; Ezekiel 13:19; Zechariah 12:11; Luke 4:24–27; 17:11–19 checked at bible-api.com; nothing
 fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 5.20-27 — Gehazi's Greed
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 5:20–27.
+Created [[Gehazi's Greed]]: *ḥāśaḵ* in twenty-seven verses (Genesis 20:6; 22:12, 16 among them); *məʾûmâ* + *lāqaḥ* +
+*yāḏ* only 1 Samuel 12:4 and 2 Kings 5:20; *rûṣ* directly followed by *ʾaḥărê* only 1 Kings 19:20 and 2 Kings 5:20, 21;
+*nāp̄al mēʿal* as getting down from a mount, Genesis 24:64 (among sixty-one verses of the pair); *merkāḇâ* + *liqraʾṯ*
+in four verses (Genesis 46:29; 2 Kings 5:21, 26; 10:15); *naʿar* + *nāḇîʾ* in 4:38, 5:22, 9:4; *hôʾēl* imperative in
+five verses (Judges 19:6; 2 Samuel 7:29; Job 6:28; 2 Kings 5:23; 6:3); *ḥărîṭ* only 2 Kings 5:23 and Isaiah 3:22;
+*ʿōp̄el* (6076) in nine verses, as *hill* only 2 Kings 5:24, Isaiah 32:14, Micah 4:8 (the Jerusalem Ophel is 6077, five
+verses); *ʾānâ wāʾānâ* only 1 Kings 2:36, 42; 2 Kings 5:25; interrogative *hăʿēṯ* only 2 Kings 5:26 and Haggai 1:4;
+*hāp̄aḵ* + *merkāḇâ* only 2 Kings 5:26 and Haggai 2:22; olive groves + vineyards + *lāqaḥ* only 1 Samuel 8:14; 2 Kings
+5:26; 18:32; sheep + cattle + male and female servants in five verses (Genesis 12:16; 20:14; 24:35; 2 Kings 5:26;
+Ecclesiastes 2:7), all eight items only 5:26; *dāḇaq* with a disease only Deuteronomy 28:21, 60 and 2 Kings 5:27;
+*ṣāraʿaṯ* with *dāḇaq*, with *zeraʿ*, and with *ʿôlām* each only 5:27; *məṣōrāʿ* + *kaššāleg* in three verses (already
+on file).
+
+New: connections [[He Ran After - Elisha After Elijah and Gehazi After Naaman]] (`verbal-parallel`),
+[[Is It a Time - 2 Kings 5.26 and Haggai 1.4]] (`verbal-parallel`),
+[[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]] (`verbal-parallel`), and
+[[Taken and Hidden - Achan's Tent and Gehazi's House]] (`typology`). No new person, place, or theme pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Wealth and Possessions,
+and Clean and Unclean extended, Deception, Retribution, and Oaths and Vows added; key people Elisha, Sons of the
+Prophets, Gehazi, and Naaman the Syrian extended; key place The Hill Country of Ephraim added); people [[Gehazi]] (new
+section replacing the 5:20–27 "ahead" note; new "ahead" note for 8:4–5 and 6:15; timeline, appears in, related people
+Naaman, Sons of the Prophets, Achan, Miriam; themes), [[Elisha]] (new section, timeline, appears in, related people),
+[[Naaman the Syrian]] (the "ahead" note replaced by a section; timeline, appears in, related people), and
+[[Sons of the Prophets]] (new section, timeline, appears in, related people); place [[The Hill Country of Ephraim]] (new
+section, appears in); themes [[Wealth and Possessions]], [[Deception]], [[Retribution]], [[Clean and Unclean]],
+[[Prophecy and Vision]], and [[Oaths and Vows]] (new section and key passage each); connections
+[[As White as Snow - Moses' Hand, Miriam, and Gehazi]] and
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]] (the "not yet ingested" entries linked; a
+"now ingested" section each), [[Not a Thread nor a Sandal Strap]] (same, with 1 Samuel 12:4 and Genesis 12:16; 20:14),
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]],
+[[For the Full Price - Machpelah and the Threshing Floor]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[Go in Peace - The Parting Word from Jethro to Elisha]],
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]],
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]], and
+[[Achan and Ananias - Keeping Back What Belonged to God]] (a section each). Indexes: [[books/index|Books]] (2 Kings
+12 / 58); people (Elisha in A–E; Gehazi in F–M, its "Ahead" clause rewritten; Naaman the Syrian and Sons of the Prophets
+in N–Z); places (The Hill Country of Ephraim); themes (the six above); connections (As White as Snow, Before Whom I
+Stand, and Achan and Ananias revised in A–C; He Ran After new, For the Full Price, Go in Peace, and Fields and Vineyards
+revised in D–H; Is It a Time and It Will Cling to You new, Is It Well and Not a Thread revised in I–N; Taken and Hidden
+new, Yahweh Has Hidden It and Yahweh Broke Out revised in T–Z); and [[index|Wiki Index]] counts (16 / 66 started, 15
+complete; 638 passages, 600 people, 691 places, 88 themes, 1371 connections).
+
+Judgment calls: boundary kept as planned, 5:20–27 (chapter 6 opens a new scene). Title *Gehazi's Greed* kept from the
+plan, though the text has no word for greed; no collision. No page for *hāʿōp̄el*, *the hill* (a common noun in the WEB,
+unlocated), nor for Naaman's two porters. The two young men of 5:22 filed on [[Sons of the Prophets]] and
+[[The Hill Country of Ephraim]] only as Gehazi's invention. Achan and Gehazi given their own typology page rather than
+folded into [[Achan and Ananias - Keeping Back What Belonged to God]], which gets a pointer section; the vocabulary
+differences are written out on the new page. The Samuel's-farewell parallel (*məʾûmâ*) filed on
+[[Not a Thread nor a Sandal Strap]] rather than given a page. Themes chosen: Wealth and Possessions, Deception,
+Retribution, Clean and Unclean, Prophecy and Vision, Oaths and Vows. [[God]] not revised, following the practice of
+the 2 Kings ingests so far. Linked from new pages but not revised: [[The Binding of Isaac]], [[Abraham and Abimelech]],
+[[Abram in Egypt]], [[A Wife for Isaac]], [[The Burning Bush]], [[Miriam and Aaron Against Moses]],
+[[What Yahweh Requires of Israel]], [[Curses for Disobedience]], [[The Sin of Achan]], [[Deborah and Barak]],
+[[The Levite's Concubine at Gibeah]], [[Israel Asks for a King]], [[Samuel's Farewell Address]],
+[[The Death of Shimei]], [[Elah, Zimri, and Omri]], [[The Call of Elisha]], [[The Trial of Pleasure]],
+[[The Widow's Oil]], [[Death in the Pot]], [[A Hundred Men Fed]], [[The Shunammite's Son]], [[Achan]], [[Miriam]],
+[[Bethel]], [[Elijah the Tishbite]], [[Theft and Restitution]],
+[[The Diseases of Egypt - The Plagues in Deuteronomy 28]],
+[[He Served Him - Joshua for Moses and Elisha for Elijah]], [[Saw, Coveted, Took - Eve and Achan]], and
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]].
+
+Flagged, recorded, and left open: where *the hill* was and whose house; how Elisha knew; what *time* he meant; whether
+Gehazi meant to buy land and servants; whether the sentence on his offspring was carried out; whether 8:4–5 comes
+before or after 5:27; whether the servant of 6:15 is Gehazi. Reported, not adopted: *this Naaman* as contempt; *the
+hill* as Samaria's citadel; the *time* as the hour of a foreigner's conversion; the list as what Gehazi meant to buy;
+the harmonizations of 8:4–5 with 5:27; leprosy clinging where faithfulness should (the *dāḇaq* pun); Matthew 10:8 as
+told with Gehazi in mind. No contradiction with an existing page found; the earlier claims on
+[[As White as Snow - Moses' Hand, Miriam, and Gehazi]], [[The Death of Shimei]], [[Elah, Zimri, and Omri]], and
+[[The Call of Elisha]] about 5:23, 5:25, and 5:20–21 agree with the WLC.
+
+Ketiv/Qere: 5:25 written *mēʾān*, read *mēʾayin* (same sense). WEB and WLC agree in versification. Translation notes:
+*spared* for *ḥāśaḵ*; *followed after* for *rāḏap̄*; *came down* for *nāp̄al*; *the hill* for *ʿōp̄el*; *stored* for
+*pāqaḏ*; *went nowhere* for *ʾānâ wāʾānâ*.
+
+Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Isaiah 3:22;
+32:14; Micah 4:8; Haggai 1:4; Matthew 10:8; Acts 5:1–4 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

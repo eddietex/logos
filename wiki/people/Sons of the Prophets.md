@@ -96,6 +96,15 @@ at the Jordan (2:7), and fifty searched for Elijah (2:17). See [[A Hundred Men F
 [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]. Source: stored WEB 1 Kings 18:4, 13; 2 Kings
 2:7, 17; 4:38–44. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Two young men of the sons of the prophets* — 2 Kings 5:22
+
+Invented. [[Gehazi]] tells Naaman *My master has sent me, saying, "Behold, even now two young men of the sons of the
+prophets have come to me from the hill country of Ephraim. Please give them a talent of silver and two changes of
+clothing"* (5:22). The lie works because the company is known to be poor — a widow in debt (4:1), a famine at Gilgal
+(4:38), a hundred men fed from twenty loaves (4:42–44) — and because Naaman, who could not give to the prophet,
+is glad to give to his men. No such young men are said to exist; they are recorded here only as Gehazi's claim. See
+[[Gehazi's Greed]]. Source: stored WEB 2 Kings 4:1, 38–44; 5:22.
+
 ## Timeline / key events
 
 - One of them asks his fellow to strike him, and condemns Ahab with a parable — 1 Kings 20:35–42,
@@ -109,6 +118,8 @@ at the Jordan (2:7), and fifty searched for Elijah (2:17). See [[A Hundred Men F
   2 Kings 4:38–41, [[Death in the Pot]]
 - Very likely the hundred men who eat from twenty barley loaves, with some left over — 2 Kings 4:42–44,
   [[A Hundred Men Fed]]
+- Two of them invented by Gehazi, as *from the hill country of Ephraim*, to get Naaman's silver — 2 Kings 5:22,
+  [[Gehazi's Greed]]
 
 ## Appears in
 
@@ -125,6 +136,7 @@ at the Jordan (2:7), and fifty searched for Elijah (2:17). See [[A Hundred Men F
 - [[Gave to the People, and They Ate - 1 Kings 19.21 and 2 Kings 4.41-44]]
 - [[A Hundred Men Fed]] — 2 Kings 4:43–44; not named; very likely the *hundred men*.
 - [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]
+- [[Gehazi's Greed]] — 2 Kings 5:22; *two young men of the sons of the prophets*, invented.
 
 ## Related people
 
@@ -135,6 +147,7 @@ at the Jordan (2:7), and fifty searched for Elijah (2:17). See [[A Hundred Men F
   confessed by them to bear Elijah's spirit, and bowed to (2:15); before whom they sit, and who feeds them (4:38–44)
 - [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets and fed them with bread (18:4, 13)
 - [[Prophet's Widow (of Elisha's time)]] — the widow of one of them (4:1)
+- [[Gehazi]] — who invents two of them to get Naaman's silver (5:22)
 
 ## Themes associated
 

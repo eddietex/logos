@@ -673,6 +673,16 @@ servant's objection is answered not by a sign but by the word, and the word by t
 Source: stored WEB 1 Kings 17:16; 2 Kings 2:22; 4:1–44; 7:16. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+### *Didn't my heart go with you?* — 2 Kings 5:26
+
+At Carmel Elisha said of the Shunammite's grief, *Yahweh has hidden it from me, and has not told me* (4:27). Here he
+knows what happened on the road out of his sight, and says so in the servant's own verb: *Your servant went nowhere* /
+*Didn't my heart go with you, when the man turned from his chariot to meet you?* (5:25–26). The text does not say how
+he knew — by vision, by a word, or otherwise — and the prophet's knowledge comes and goes at Yahweh's discretion. The
+same knowledge of what is said out of sight returns at 6:12. See [[Gehazi's Greed]] and
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]. Source: stored WEB 2 Kings 4:27;
+5:25–26; 6:12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -979,6 +989,7 @@ Source: stored WEB 1 Kings 17:16; 2 Kings 2:22; 4:1–44; 7:16. Hebrew WLC (Open
   word carried out in order.
 - [[A Hundred Men Fed]] — 2 Kings 4:43–44; *for Yahweh says, "They will eat, and will have some left over"*;
   *according to Yahweh's word*.
+- [[Gehazi's Greed]] — 2 Kings 5:26; *Didn't my heart go with you?*; the prophet's knowledge of what he did not see.
 
 ## Related themes
 

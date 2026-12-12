@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Burning Bush]] — Exodus 4:6; *his hand was leprous, as white as snow*
 - [[Miriam and Aaron Against Moses]] — Numbers 12:10; *Miriam was leprous, as white as snow*
-- **2 Kings 5:27** — *He went out from his presence a leper, as white as snow* (WEB) *(not yet ingested)*
+- [[Gehazi's Greed]] — **2 Kings 5:27** — *He went out from his presence a leper, as white as snow* (stored WEB)
 - **2 Chronicles 26:20** — Uzziah, *leprous in his forehead* (WEB) *(not yet ingested)*
 
 ## Analysis
@@ -31,3 +31,13 @@ tags: [connection]
 Leprosy in these stories is not only a medical condition. It separates a person in a visible way, and in the two sentences it comes from God at once. Leviticus 13–14 gives the ordinary case with no cause assigned, and these stories should not be read back into every case. See [[Clean and Unclean]] and [[Judgment]].
 
 Sources: WEB of Exodus and Numbers from `raw/bible/`; 2 Kings and 2 Chronicles at bible-api.com (`translation=web`), 2026-11-02. Hebrew and word locations from WLC (morphhb), by tags.
+
+### 2 Kings 5:27 now ingested
+
+In [[Gehazi's Greed]] the leprosy is named as *Naaman's*: *the leprosy of Naaman will cling to you and to your offspring
+forever* (5:27). It is the only one of the three where the disease is transferred, from a foreigner healed to the
+Israelite who took his silver, and the only one where the sentence names descendants. *Dāḇaq*, *cling*, with a disease
+is otherwise only Deuteronomy's curses (28:21, 60). Like Miriam's, Gehazi's case has a stated cause and no priest; unlike
+hers, it has no term and no intercession. See [[Gehazi]] and
+[[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]. Source: stored WEB Numbers 12:10–15;
+Deuteronomy 28:21, 60; 2 Kings 5:27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

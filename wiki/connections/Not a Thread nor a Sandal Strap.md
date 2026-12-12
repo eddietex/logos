@@ -16,8 +16,8 @@ tags: [connection]
 - [[Samuel's Farewell Address]] — 1 Samuel 12:3–5; Samuel's audit of his own tenure
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:21–25; David's rule about the plunder, and his gifts from it to Judah
   (30:26–31). See also [[Brought Back All - Abram's Pursuit and David's at Ziklag]].
-- [[Naaman Healed]] — 2 Kings 5:15–19 — Naaman's gift refused by Elisha; taken by Gehazi in 5:20–27 *(not yet
-  ingested)*
+- [[Naaman Healed]] — 2 Kings 5:15–19 — Naaman's gift refused by Elisha
+- [[Gehazi's Greed]] — 2 Kings 5:20–27 — taken by Gehazi (now ingested)
 - Daniel 5:17 — *"Let your gifts be to yourself"*
 - Acts 8:18–24; 20:33–35; 1 Corinthians 9:12–18; 2 Corinthians 11:7–12 — refusing payment in the
   New Testament
@@ -113,5 +113,19 @@ loses its self-denial, and the book does not remark on either half.
 In [[Naaman Healed]] Elisha's refusal is an oath, like Abram's: Abram *lifted up my hand to Yahweh* (Genesis 14:22);
 Elisha says *As Yahweh lives, before whom I stand, I will receive none* (5:16). Abram gave a reason, *lest you should
 say, "I have made Abram rich"* (14:23); Elisha gives none. Abram let his allies take their share (14:24); Elisha's
-servant will take a share by a lie (5:20–24, not yet ingested). See [[Naaman the Syrian]] and
+servant will take a share by a lie (5:20–24, now ingested below). See [[Naaman the Syrian]] and
 [[A Blessing for You - The Gift Called Berakah]]. Source: stored WEB Genesis 14:22–24; 2 Kings 5:15–24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 5:20–27 now ingested
+
+In [[Gehazi's Greed]] the refusal is undone by the refuser's servant. Gehazi swears by the same life Elisha swore by,
+*As Yahweh lives*, to *take something*, *məʾûmâ*, from Naaman (5:20). *Lāqaḥ* with *məʾûmâ* and *yāḏ*, *take anything
+from a hand*, is in the WLC only there and in the people's answer to Samuel's audit, *neither have you taken anything
+from anyone's hand* (1 Samuel 12:4): the man who took nothing, and the servant who swears to take something. Elisha's
+question then lists what such silver becomes — *olive groves and vineyards, and sheep and cattle, and male servants and
+female servants* (5:26) — and *sheep and cattle, male servants and female servants* is the list of what Abram had from
+Pharaoh (Genesis 12:16) and Abraham from Abimelech (20:14): the wealth from foreign kings that Abram took in Egypt and
+refused from Sodom. Gehazi takes the leprosy with the silver (5:27). See [[Gehazi]],
+[[Taken and Hidden - Achan's Tent and Gehazi's House]], and [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]]. Source:
+stored WEB Genesis 12:16; 20:14; 1 Samuel 12:3–5; 2 Kings 5:16–27. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
