@@ -93,6 +93,13 @@ have said, "Yahweh is a god of the hills, but he is not a god of the valleys"* �
 (20:28). The war ends in a covenant between the two kings (20:34). See [[Ahab's Wars with Ben Hadad]] and
 [[Ben Hadad (of Ahab's time)]]. Source: stored WEB 1 Kings 20:1–34. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *Three years without war between Syria and Israel* — 1 Kings 22:1–28
+
+The covenant of Aphek holds for three years (22:1), but Ramoth Gilead remains *in the hand of the king of Syria* (22:3).
+Zedekiah's horns of iron are a sign against Syria, *With these you will push the Syrians, until they are consumed*
+(22:11). The king of Syria is not named in these verses. See [[Micaiah Prophesies Against Ahab]] and
+[[With These You Will Push - Deuteronomy 33.17 and 1 Kings 22.11]]. Source: stored WEB 1 Kings 20:34; 22:1–11.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -106,6 +113,7 @@ have said, "Yahweh is a god of the hills, but he is not a god of the valleys"* �
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria*.
 - [[Elijah at Horeb]] — 1 Kings 19:15, 17; *anoint Hazael to be king over Syria*.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *the king of Syria*; *Their god is a god of the hills*.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–11; *three years without war*; *push the Syrians*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -123,3 +131,5 @@ have said, "Yahweh is a god of the hills, but he is not a god of the valleys"* �
 - Hazael named at Horeb to be anointed its king — 1 Kings 19:15, [[Elijah at Horeb]]
 - Its king besieges Samaria and is beaten twice, at Samaria and at Aphek; its servants call Israel's god *a god of the
   hills*; a covenant with Ahab — 1 Kings 20:1–34, [[Ahab's Wars with Ben Hadad]]
+- Three years of peace with Israel; holds Ramoth Gilead; the target of Zedekiah's horns — 1 Kings 22:1–11, [[Micaiah Prophesies Against Ahab]]
+

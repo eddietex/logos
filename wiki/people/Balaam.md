@@ -107,10 +107,12 @@ men righteously* (2 Samuel 23:3). See [[David's Last Words]] and
   blessing.
 - [[Let Me Die - Balaam's Wish and Samson's]] — *Let me die the death of the righteous* (Numbers 23:10) beside Samson's *Let me die with the Philistines* (Judges 16:30).
 - [[The Oracle of the Man - Numbers 24.3, 24.15, 2 Samuel 23.1, and Proverbs 30.1]] — *the man … says* (Numbers 24:3, 15), used again by David (2 Samuel 23:1).
+- [[That I Will Speak - Balaam and Micaiah]]
 
 ## Related people
 
 - [[Beor (father of Balaam)]] · [[Balak]]
+- [[Micaiah (son of Imlah)]] — the prophet of Yahweh who swears *what Yahweh says to me, that I will speak* (1 Kings 22:14)
 
 ## Themes associated
 

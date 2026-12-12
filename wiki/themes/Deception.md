@@ -719,6 +719,17 @@ of two witnesses (17:5–7). Only the testimony is false. The elders do *as Jeze
 [[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]]. Source: stored WEB Deuteronomy
 17:5–7; 1 Kings 21:8–13.
 
+### A lying spirit in the mouth of the prophets — 1 Kings 22:19–23
+
+Yahweh asks his council *Who will entice Ahab?* (*mî yəp̄atteh*), and a spirit volunteers, *I will go out and will be a
+lying spirit in the mouth of all his prophets*; Yahweh answers *You will entice him, and will also prevail* (22:20–22).
+*Rûaḥ šeqer* is in the WLC only here and in the parallel (2 Chronicles 18:21–22). The deception is then disclosed: Micaiah
+tells the king before the battle that *Yahweh has put a lying spirit in the mouth of all these your prophets* (22:23),
+and the king goes up anyway. Micaiah's own first answer, the four hundred's words repeated after his oath (22:14–15),
+is not explained. See [[Micaiah Prophesies Against Ahab]] and
+[[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]. Source: stored WEB 1 Kings 22:14–23.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -991,6 +1002,7 @@ of two witnesses (17:5–7). Only the testimony is false. The elders do *as Jeze
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:2–6; *disguise yourself*; *Why do you pretend to be another?*
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:38–41; the headband; an invented case told as the teller's own.
 - [[Naboth's Vineyard]] — 1 Kings 21:8–13; forged letters, a staged fast, and false witnesses.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:20–23; *Who will entice Ahab?*; *a lying spirit in the mouth of all his prophets*.
 
 ## Related themes
 

@@ -105,3 +105,19 @@ answer*. Elijah's prayer instead asks for the test of Numbers 16:28, *that I hav
 Kishon (18:40). Deuteronomy 13:5 says such a prophet *shall be put to death*; Kings narrates the sentence without
 citing the law. See [[Elijah on Mount Carmel]] and [[Prophets of Baal (of Elijah's time)]]. Sources: stored WEB
 Numbers 16:28; Deuteronomy 13:5; 18:20–22; 1 Kings 18:22–40.
+
+### 1 Kings 22:1–28 — the test applied in advance
+
+Micaiah stakes his name on Deuteronomy 18:22 before the event: *If you return at all in peace, Yahweh has not spoken by
+me* (22:28). He names the test himself, and applies it to his own word. The four hundred also speak *in
+Yahweh's name* (22:11–12), with a sign-act, and *with one mouth* (22:13); by 18:22 the two words can only be told apart
+when the battle is over. Micaiah's vision adds what neither test anticipates: the false word is in their mouths because
+Yahweh sent *a lying spirit* to entice the king (22:22–23), as Deuteronomy 13:3 had said a true sign from a false
+prophet is Yahweh *testing you*. Deuteronomy 18:20 sentences the prophet who speaks *a word … which I have not commanded
+him*; the text does not say what becomes of Zedekiah or the four hundred. See [[Micaiah Prophesies Against Ahab]],
+[[Four Hundred Prophets (of Ahab's time)]], and
+[[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]. Jeremiah applies the same test to Hananiah:
+*The prophet who prophesies of peace, when the word of the prophet happens, then the prophet will be known* (Jeremiah
+28:9, WEB checked). Sources: stored WEB Deuteronomy 13:3; 18:20–22; 1 Kings 22:11–28. WEB Jeremiah 28:8–9 checked at
+bible-api.com (), 2026-12-12.
+

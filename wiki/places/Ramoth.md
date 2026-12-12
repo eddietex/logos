@@ -29,8 +29,18 @@ Source: stored WEB Deuteronomy 4:41–43.
 
 *Ben Geber, in Ramoth Gilead* (*bərāmōṯ gilʿāḏ*, 4:13), the sixth of [[Solomon's Twelve Officers]], with *the towns of
 Jair* and *the region of Argob*. The wiki files *Ramoth Gilead* on this page, Gad's Levitical city *Ramoth in Gilead*
-(Joshua 20:8; 21:38); the city will be the scene of Ahab's death (22:3–37; not yet ingested). Source: stored WEB Joshua
+(Joshua 20:8; 21:38); the city will be the scene of Ahab's death (22:3–37; 22:1–28 now ingested, below). Source: stored WEB Joshua
 20:8; 21:38; 1 Kings 4:13; 22:3.
+
+### *Ramoth Gilead is ours* — 1 Kings 22:1–28
+
+After three years of peace the king of Israel tells his servants *You know that Ramoth Gilead is ours, and we do
+nothing, and don't take it out of the hand of the king of Syria?* (22:3). The city of refuge and Levitical city of Gad,
+Solomon's sixth district seat, is now held by Syria; the text does not say when it was lost. The king asks Jehoshaphat
+*Will you go with me to battle to Ramoth Gilead?* and the four hundred prophets answer *Go up to Ramoth Gilead, and
+prosper* (22:4, 12). In Micaiah's vision it is the place appointed for Ahab's fall: *Who will entice Ahab, that he may
+go up and fall at Ramoth Gilead?* (22:20). See [[Micaiah Prophesies Against Ahab]]. Source: stored WEB 1 Kings 4:13;
+22:1–29.
 
 ## Appears in
 
@@ -38,13 +48,18 @@ Jair* and *the region of Argob*. The wiki files *Ramoth Gilead* on this page, Ga
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Three Cities Beyond the Jordan]] — Deuteronomy 4:41–43.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *Ramoth Gilead*, Ben Geber's seat.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:3–29; *Ramoth Gilead is ours*; *that he may go up and fall at Ramoth Gilead*.
 
 ## Related places
 - [[Gilead]] · [[The Jordan]]
 - [[Ramoth of the South]] — David's gift town in the Negev (1 Samuel 30:27); not this city.
 - [[Havvoth Jair]], [[Argob]], [[Bashan]] — the rest of Ben Geber's district (1 Kings 4:13)
+- [[Samaria]] — where the kings sit at the gate and decide to go up (1 Kings 22:10)
+- [[Aram (place)]] — whose king holds it (1 Kings 22:3)
 
 ## Events here
 - [[Moses]] designates this city for the descendants of [[Gad (son of Jacob)]]. No individual
   refuge case is narrated; see [[Three Cities Beyond the Jordan]].
 - Seat of Solomon's sixth provisioning district — 1 Kings 4:13
+- Held by the king of Syria; Ahab and Jehoshaphat resolve to retake it, and Micaiah names it as the place of Ahab's fall — 1 Kings 22:1–28, [[Micaiah Prophesies Against Ahab]]
+

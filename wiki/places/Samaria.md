@@ -84,6 +84,15 @@ king by his city. The oracle of 21:19 promises that dogs will lick Ahab's blood 
 the licking *by the pool of Samaria* (stored WEB; not yet ingested), flagged on the passage page. Source: stored WEB 1
 Kings 21:1, 18–19; 22:38.
 
+### *In an open place at the entrance of the gate of Samaria* — 1 Kings 22:10
+
+The two kings sit *each on his throne, arrayed in their robes*, *bəḡōren*, *at a threshing floor*, *at the entrance of the
+gate of Samaria*, while the four hundred prophesy before them (22:10). In the WLC *gōren* stands with *šaʿar* only here
+and in the parallel (2 Chronicles 18:9). *The gate of Samaria* is where Elisha will set the price of flour after the siege
+(2 Kings 7:1, 18, WEB checked; not yet ingested). From there Micaiah is sent back *to Amon the governor of the city*, to
+prison (22:26–27). See [[Micaiah Prophesies Against Ahab]]. Source: stored WEB 1 Kings 22:10, 26–27. WEB 2 Kings 7:1, 18
+checked at bible-api.com (), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -100,6 +109,7 @@ Kings 21:1, 18–19; 22:38.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; *He went up and besieged Samaria*; *the dust of Samaria*.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:43; the king *came to Samaria* sullen and angry.
 - [[Naboth's Vineyard]] — 1 Kings 21:1, 18; *Ahab king of Samaria … who dwells in Samaria*.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:10, 26; *at the entrance of the gate of Samaria*; *Amon the governor of the city*.
 
 ## Related places
 
@@ -110,6 +120,7 @@ Kings 21:1, 18–19; 22:38.
 - [[House of Baal (Samaria)]] — the temple Ahab built in it (16:32)
 - [[Aphek]] — where the second battle with Ben Hadad is fought (20:26–30)
 - [[Damascus]] — *streets* in each city by treaty (20:34)
+- [[Ramoth]] — Ramoth Gilead, which its king resolves to retake (22:3)
 
 ## Events here
 
@@ -124,3 +135,5 @@ Kings 21:1, 18–19; 22:38.
 - The king returns there *sullen and angry* after the prophet's verdict — 1 Kings 20:43, [[A Prophet Condemns Ahab]]
 - Named as Ahab's title and residence while he takes Naboth's vineyard in Jezreel — 1 Kings 21:1, 18,
   [[Naboth's Vineyard]]
+- Ahab and Jehoshaphat sit on their thrones at the threshing floor by the gate; the four hundred prophesy; Micaiah tells the council; Micaiah imprisoned under the governor of the city — 1 Kings 22:10–27, [[Micaiah Prophesies Against Ahab]]
+

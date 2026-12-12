@@ -55,6 +55,15 @@ and [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, an
 Source: stored WEB 1 Kings 15:18–20; 16:9; 19:2; 20:1–43. WEB 2 Kings 6:24; 8:7; Amos 1:3–5 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *In the hand of the king of Syria* — 1 Kings 22:1–3
+
+*They continued three years without war between Syria and Israel* (22:1), the length of the peace made by the covenant
+of Aphek (20:34). Ramoth Gilead is still *in the hand of the king of Syria* (22:3), though he had promised *The cities
+which my father took from your father I will restore* (20:34); whether the promise covered Ramoth is not said. He is not
+named in 22:1–28, and the king of Israel's prophets promise to *push the Syrians, until they are consumed* (22:11). His
+inner room at Aphek (20:30), *ḥeḏer bəḥeḏer*, is the phrase Micaiah uses of Zedekiah's hiding (22:25). See
+[[Micaiah Prophesies Against Ahab]]. Source: stored WEB 1 Kings 20:30, 34; 22:1–3, 11, 25, 31.
+
 ## Timeline / key events
 
 - Besieges Samaria with thirty-two kings; claims Ahab's silver, gold, wives, and children; swears by the gods — 1
@@ -65,6 +74,7 @@ Source: stored WEB 1 Kings 15:18–20; 16:9; 19:2; 20:1–43. WEB 2 Kings 6:24; 
 - Comes to Ahab as *your servant*; called *my brother*; restores cities and makes a covenant — 1 Kings 20:31–34
 - Named by Yahweh, unnamed in the text, as *the man whom I had devoted to destruction* — 1 Kings 20:42,
   [[A Prophet Condemns Ahab]]
+- Holds Ramoth Gilead through three years of peace with Israel — 1 Kings 22:1–3, [[Micaiah Prophesies Against Ahab]]
 
 ## Appears in
 
@@ -77,6 +87,7 @@ Source: stored WEB 1 Kings 15:18–20; 16:9; 19:2; 20:1–43. WEB 2 Kings 6:24; 
 - [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:42; *the man whom I had devoted to destruction*.
 - [[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]]
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–3; *the king of Syria*, who holds Ramoth Gilead.
 
 ## Related people
 

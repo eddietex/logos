@@ -36814,3 +36814,83 @@ eighteen verses, 1 Kings 21 and 2 Kings 9:21, 25, 26. WEB from the stored books;
 10:10–11, 17; 17:17; 18:5; 20:2, 19; 21:11; 22:11, 19–20; 23:25; 2 Chronicles 12:6–7, 12; 32:26; 34:27–28; Esther 3:12;
 Isaiah 8:6, 21 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51
 not-yet-started book pages).
+
+## [2026-12-12] ingest | 1 Kings 22.1-28 — Micaiah Prophesies Against Ahab
+
+Unattended run (`/ingest auto`). Created [[Micaiah Prophesies Against Ahab]]: three years of peace after Aphek, with
+Ramoth Gilead still Syrian against 20:34's promise; *kāmônî ḵāmôḵā* only here, 2 Chronicles 18:3, and 2 Kings 3:7; the
+four hundred's *ʾăḏōnāy* against Jehoshaphat's *prophet of Yahweh*; *bəḡōren*, a threshing floor at the gate, only here
+and 2 Chronicles 18:9; *nāḡaḥ* with *qeren* only Deuteronomy 33:17, Ezekiel 34:21, and the two accounts, and *qeren* with
+*barzel* beside Micah 4:13; *peh ʾeḥāḏ* otherwise only Joshua 9:2; *ʾōṯô ʾăḏabbēr* otherwise only Balaam (Numbers 22:38;
+24:13); *ʿaḏ-kammeh pəʿāmîm* only here and the parallel; *ʾên-lāhem rōʿeh* only here and Numbers 27:17; *lōʾ-ʾăḏōnîm*
+against 22:6; the council's form beside Job 1 and Isaiah 6; *pāṯâ* with *nāḇîʾ* only here and Ezekiel 14:9, with
+Jeremiah 20:7; *rûaḥ šeqer* only 22:22–23 and the parallel; *nāḵâ* with *ləḥî*; *ḥeḏer bəḥeḏer* with Ben Hadad's room
+(20:30) and 2 Kings 9:2; *ləḥem laḥaṣ* only here and Isaiah 30:20, distinct from Deuteronomy 16:3's *ləḥem ʿōnî*; the
+test of Deuteronomy 18:22 applied in advance; *šimʿû ʿammîm kullām* only here, the parallel, and Micah 1:2. New people
+[[Micaiah (son of Imlah)]], [[Zedekiah (son of Chenaanah)]], and [[Four Hundred Prophets (of Ahab's time)]]. New
+connections [[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 18.1-27]] (`parallel`),
+[[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]], [[With These You Will Push - Deuteronomy 33.17 and 1 Kings 22.11]],
+[[That I Will Speak - Balaam and Micaiah]], and [[Hear, All You Peoples - 1 Kings 22.28 and Micah 1.2]]
+(`verbal-parallel`), and [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]] and
+[[Struck on the Cheek - 1 Kings 22.24, Micah 5.1, Isaiah 50.6, and John 18.22]] (`thread`). No new place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, key people, key places); people
+[[Ahab (son of Omri)]] and [[Jehoshaphat (son of Asa)]] (new section, timeline, appears in, related people, themes;
+Jehoshaphat's "Ahead" note updated), [[Ben Hadad (of Ahab's time)]] (new section, timeline, appears in), [[Balaam]]
+(appears in, related people), [[Prophets of Baal (of Elijah's time)]] (related people), and [[Jehu (son of Hanani)]]
+(appears in); places [[Ramoth]], [[Samaria]], and [[Aram (place)]] (new section, appears in, events; Ramoth and Samaria
+related places; Ramoth's forward reference updated); themes [[Prophecy and Vision]], [[Deception]], [[War]],
+[[Kingship and Empire]], [[Oaths and Vows]], [[The Spirit of God]], [[Suffering]], and [[Language and Speech]] (new
+section and key passage each); connections [[The Divine Council]], [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]],
+[[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]], and
+[[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]] (new section each; the last two had their
+unlinked 1 Kings 22 entries replaced with the passage link, and An Evil Spirit's *rûaḥ šeqer*, recalled and unchecked
+there, is now checked in all 39 WLC files), and [[Let Us Go Down - The Divine Plural in Genesis]] and
+[[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]] (passage link added). Indexes:
+[[books/index|Books]] (1 Kings 47 / 50); people (Ahab, Balaam, Ben Hadad revised in A–E; Four Hundred Prophets and
+Micaiah new, Jehoshaphat and Jehu son of Hanani revised in F–M; Zedekiah new and Prophets of Baal revised in N–Z);
+places (Aram, Ramoth, Samaria); eight theme rows; connections (The Divine Council and An Evil Spirit revised, Hear, All
+You Peoples new in D–H; I Am as You Are and Micaiah Before Ahab new, Let Us Go Down revised in I–N; Struck on the Cheek
+new, Sheep Without a Shepherd and Sit at My Right Hand revised in O–S; That I Will Speak, Who Will Entice Ahab, and With
+These You Will Push new, Two Tests revised in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 623
+passages, 583 people, 686 places, 88 themes, 1311 connections).
+
+Judgment calls: boundary 22:1–28 as planned; the battle (22:29–40) kept as the next pericope, though it answers 22:28.
+Title as planned; no other book has it, and 2 Chronicles 18 will need its own title or the `(Book)` qualifier when
+ingested. Micaiah qualified `(son of Imlah)` because the WLC has other Micaiahs and the name is the long form of
+Micah's; Zedekiah qualified `(son of Chenaanah)` against Judah's last king; the four hundred paged as a group keyed to
+the narrative, like the prophets of Baal, and not identified with the four hundred prophets of the Asherah (18:19).
+Not paged: Imlah; the officer and messenger; *Amon the governor of the city* and *Joash the king's son*, whose names
+belong to later kings and who appear only here; *the army of heaven* and *the spirit*, covered by the Divine Council
+and Who Will Entice Ahab pages. Themes chosen: Prophecy and Vision, Deception, War, Kingship and Empire, Oaths and
+Vows, The Spirit of God, Suffering, Language and Speech; Judgment and Providence left off, since the sentence is
+carried out in the next pericope. The Disguised King connection, which already cites 22:30, is left for the battle.
+The Chronicles parallel was made a page of its own, following the existing Rehoboam and Abijam-Asa parallels.
+
+Flagged, recorded, and left open: Micaiah's first answer repeats the four hundred after his oath to speak only what
+Yahweh says (22:14–15); the false word is commanded by Yahweh in the council (22:20–23) against Deuteronomy 18:20's
+sentence on the prophet who speaks what was not commanded; the vision is told only after the first answer is
+rejected; Zedekiah's hiding (22:25) and Micaiah's release are never narrated; Ramoth Gilead is still Syrian though 20:34
+promised the cities back. Reported, not adopted: the story first told of an unnamed king; *Listen, all you people!* as
+a scribal gloss identifying Micaiah with Micah, absent from the Greek (recalled, not checked); the four hundred as
+calf-cult prophets of Yahweh; *the spirit* as the spirit of prophecy personified; Micaiah's first answer as sarcasm;
+the four hundred's oracle as deliberately ambiguous about which king.
+
+Lexical claims checked in the WLC (all 39 morphhb files): consonantal *kmwny kmwk* only 1 Kings 22:4; 2 Chronicles 18:3;
+2 Kings 3:7; 1637 with 8179 only 1 Kings 22:10; 2 Chronicles 18:9; *šʿr šmrwn* only 1 Kings 22:10; 2 Kings 7:1, 18; 2
+Chronicles 18:9; 5055 with 7161 only Deuteronomy 33:17; 1 Kings 22:11; Ezekiel 34:21; 2 Chronicles 18:10; 7161 with 1270
+only 1 Kings 22:11; 2 Chronicles 18:10; Jeremiah 17:1; Micah 4:13; *ph ʾḥd* only Joshua 9:2; 1 Kings 22:13; 2 Chronicles
+18:12; *ʾtw ʾdbr* only Numbers 22:38; 24:13; 1 Kings 22:14; 2 Chronicles 18:13; *ʿd kmh pʿmym* only 1 Kings 22:16; 2
+Chronicles 18:15; *ʾyn lhm rʿh* only Numbers 27:17; 1 Kings 22:17; *lʾ ʾdnym* and *lbytw bšlwm* only 1 Kings 22:17; 2
+Chronicles 18:16; 3427 with 3678 and 6635 only 1 Kings 22:19; 2 Chronicles 18:18; *mymynw wmśmʾlw* only 2 Samuel 16:6; 1
+Kings 22:19; 6601 with 5030 only 1 Kings 22:22; 2 Chronicles 18:21; Ezekiel 14:9; *rwḥ šqr* only 1 Kings 22:22, 23; 2
+Chronicles 18:21, 22; 5221 with 3895 in nine verses (1 Kings 22:24; 2 Chronicles 18:23; Judges 15:15, 16; Job 16:10;
+Micah 4:14; Isaiah 50:6; Lamentations 3:30; Psalm 3:8); *ḥdr bḥdr* only 1 Kings 20:30; 22:25; 2 Kings 9:2; 2 Chronicles
+18:24; 3906 with 3899 only 1 Kings 22:27; 2 Chronicles 18:26; Isaiah 30:20; *lḥm ʿny* only Deuteronomy 16:3; *byt (h)klʾ*
+in seven verses, among them 1 Kings 22:27; Jeremiah 37:15, 18; *śr hʿyr* in six, among them Judges 9:30; 2 Kings 23:8;
+*bn hmlk* in fourteen, among them Jeremiah 36:26; 38:6; *šmʿw ʿmym klm* only 1 Kings 22:28; 2 Chronicles 18:27; Micah 1:2;
+*rʾyty* in 1 Kings only 22:17, 19. WEB from the stored books; 2 Kings 3:7, 11; 7:1; 9:2; 24:17; 2 Chronicles 16:7–10;
+18:1–34; 19:1–3; Isaiah 6:1; 30:20; 50:6; Jeremiah 17:1; 20:7, 9; 23:18–22; 28:8–9; 37:15–18; 38:6; Lamentations 3:30;
+Ezekiel 14:4, 9; 34:21; Daniel 8:4; Micah 1:1–3; 2:11; 4:13; 5:1–2; Psalm 3:7; Matthew 5:39; 26:67; John 18:22–23; Acts
+23:2–3 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51
+not-yet-started book pages).

@@ -262,6 +262,16 @@ without making the two one. See [[The Drought Ends]] and
 [[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]. Source: stored WEB 1 Kings 18:12,
 46. WEB 2 Kings 3:15; Ezekiel 37:1 checked at bible-api.com, 2026-12-11.
 
+### *Which way did Yahweh's Spirit go from me?* — 1 Kings 22:21–24
+
+Two spirits are named in the scene. In Micaiah's vision *the spirit* (*hārûaḥ*, with the article) comes out before Yahweh
+and volunteers to be *a lying spirit* in the prophets' mouths (22:21–22). Zedekiah, striking Micaiah, claims the other:
+*Which way did Yahweh's Spirit* (*rûaḥ-YHWH*) *go from me to speak to you?* (22:24). Micaiah does not dispute the
+question; he answers with the day Zedekiah will hide. The narrative does not say whether the spirit of 22:21 is the Spirit
+Zedekiah claims. See [[Micaiah Prophesies Against Ahab]] and
+[[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]. Source: stored WEB 1 Kings 22:21–25. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:2; *Yahweh's Spirit spoke by me. His word was on my tongue.*
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20, 23; *God's Spirit came on Saul's messengers*; *came on him also*.
@@ -296,6 +306,7 @@ without making the two one. See [[The Drought Ends]] and
 - [[Samson Against the Philistines at Lehi]] — Judges 15:14; *Yahweh's Spirit came mightily on him* at Lehi.
 - [[Elijah and Obadiah]] — 1 Kings 18:12; *Yahweh's Spirit will carry you I don't know where*.
 - [[The Drought Ends]] — 1 Kings 18:46; *Yahweh's hand was on Elijah*; the run to Jezreel.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:21–24; *the spirit* in the council; *Which way did Yahweh's Spirit go from me?*
 
 ## Related themes
 

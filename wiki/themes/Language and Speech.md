@@ -791,6 +791,15 @@ here, Elijah?* (19:9, 13), and the same answer twice, in the same twenty-four He
 [[Elijah at Horeb]] and [[Eliphaz's First Speech]]. Source: stored WEB Job 4:16; 1 Kings 19:9–14. WEB Psalm 107:29
 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *With one mouth* — 1 Kings 22:13–16
+
+The messenger tells Micaiah that *the prophets declare good to the king with one mouth* (*peh-ʾeḥāḏ*), and asks *let your
+word be like the word of one of them* (22:13). In the WLC *peh ʾeḥāḏ* is otherwise only Joshua 9:2, the kings of Canaan
+gathering *with one accord*. Unanimity is the argument; Micaiah's vision explains it: one spirit *in the mouth of all his
+prophets* (22:22). The king, who knows the difference, asks for *nothing but the truth* (*raq ʾĕmeṯ*) *in Yahweh's name*
+(22:16). See [[Micaiah Prophesies Against Ahab]]. Source: stored WEB Joshua 9:2; 1 Kings 22:13–22. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
@@ -1142,6 +1151,7 @@ checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-
 - [[Solomon's Wisdom]] — 1 Kings 4:32–33; *he spoke*, three times; three thousand proverbs, none quoted.
 - [[The Kingdom Divided]] — 1 Kings 12:7, 13–16; *good words*; *the king answered the people roughly*.
 - [[Elijah at Horeb]] — 1 Kings 19:9–14; *a still small voice*; the same question and the same answer, twice.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:13–16, 22; *with one mouth*; *nothing but the truth in Yahweh's name*.
 
 ## Related themes
 

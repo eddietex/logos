@@ -19,7 +19,8 @@ tags: [connection]
   see"*: the deliberation and the descent both repeated in the **singular**, one chapter into the
   Abraham cycle. See [[The Three Visitors and Abraham's Intercession]].
 - **Isaiah 6:8** — *"Whom shall I send, and who will go for us?"*
-- **1 Kings 22:19–22; Psalm 82:1; Daniel 7:9–10** — the council seen, seated, and consulted.
+- **1 Kings 22:19–22; Psalm 82:1; Daniel 7:9–10** — the council seen, seated, and consulted. See
+  [[Micaiah Prophesies Against Ahab]].
 
 ## Analysis
 

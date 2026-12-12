@@ -15,7 +15,7 @@ tags: [connection]
   David played with his hand, as he did day by day. Saul had his spear in his hand*. Stored WEB.
 - [[Michal Helps David Escape]] — **1 Samuel 19:9** — *An evil spirit from Yahweh was on Saul, as he sat in his house
   with his spear in his hand; and David was playing with his hand*. Stored WEB.
-- **1 Kings 22:19–23** — Micaiah's vision: *I saw Yahweh sitting on his throne* (19); *Who will entice Ahab,
+- [[Micaiah Prophesies Against Ahab]] — **1 Kings 22:19–23** — Micaiah's vision: *I saw Yahweh sitting on his throne* (19); *Who will entice Ahab,
   that he may go up and fall at Ramoth Gilead?* (20); *A spirit came out and stood before Yahweh, and said, 'I will entice him.' … 'I will go out
   and will be a lying spirit in the mouth of all his prophets.' … Now therefore, behold, Yahweh has put a lying spirit
   in the mouth of all these your prophets; and Yahweh has spoken evil concerning you.* WEB checked at bible-api.com,
@@ -91,3 +91,17 @@ messengers and then on Saul, and he prophesies (19:20, 23, WLC). At 18:10 the ev
 the same *hitpael* (WLC). So in 18:10–19:24 two different spirits come on Saul, and both are followed by prophesying.
 The narrator names them differently and does not explain the relation. See [[Saul Among the Prophets at Naioth]].
 Source: stored WEB 1 Samuel 18:10; 19:9, 20–24. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
+### 1 Kings 22:19–23 now ingested — the Hebrew checked
+
+The recalled phrase is confirmed: *rûaḥ šeqer*, *a lying spirit* (22:22, 23), and it is in the WLC only in these two
+verses and the parallel (2 Chronicles 18:21, 22); *rûaḥ rāʿâ* is not used in 1 Kings 22. The spirit comes forward as
+*hārûaḥ*, *the spirit*, with the article (22:21), and it is not said to be *from Yahweh* in the way Saul's is: it
+volunteers in Yahweh's presence and is sent, *Go out and do so* (22:22). Unlike Abimelech's and Saul's, it does not
+come on the king at all. It goes into the mouths of his prophets, and its work is a word. Its target is told of it
+before it succeeds (22:23). The occurrence claim in the sources line above is now extended to all 39 WLC files for
+*rûaḥ šeqer*. See [[Micaiah Prophesies Against Ahab]] and
+[[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]. Source: stored WEB 1 Kings 22:19–23. WEB
+2 Chronicles 18:18–22 checked at bible-api.com (), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-12.
+

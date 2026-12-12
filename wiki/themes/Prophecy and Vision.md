@@ -583,6 +583,19 @@ ends with a third unnamed prophet bringing him a death sentence. See [[A Prophet
 [[Sons of the Prophets]], and [[The Wounded Prophet (at the wayside)]]. Source: stored WEB 1 Kings 20:13–43. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-12.
 
+### Four hundred and one — 1 Kings 22:1–28
+
+The first scene in Kings in which prophets contradict one another before a king. About four hundred prophets say *Go up*
+*with one mouth*, first with *the Lord* and then with Yahweh's name, and one of them acts it out with horns of iron
+(22:6, 11–13). Micaiah, the one prophet the king hates *for he does not prophesy good concerning me, but evil* (22:8),
+swears Balaam's oath, *what Yahweh says to me, that I will speak* (22:14; Numbers 22:38; 24:13), and reports two visions
+— *rāʾîṯî*, *I saw*, is in 1 Kings only at 22:17 and 22:19 (WLC): the scattered flock, and Yahweh enthroned in his council sending *a lying
+spirit in the mouth of all his prophets* (22:17–23). The test he leaves is Deuteronomy's: *If you return at all in peace,
+Yahweh has not spoken by me* (22:28; Deuteronomy 18:22). See [[Micaiah Prophesies Against Ahab]],
+[[That I Will Speak - Balaam and Micaiah]], [[The Divine Council]], and
+[[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB 1 Kings 22:1–28; Numbers 22:38; 24:13;
+Deuteronomy 18:22.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -875,6 +888,7 @@ WLC (OpenScriptures morphhb), 2026-12-12.
   know that I am Yahweh*.
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43; *the sons of the prophets*; the wounded prophet's sign and parable;
   *Yahweh says*.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:6–28; four hundred prophets and Micaiah; the flock and the council; *If you return at all in peace*.
 
 ## Related themes
 

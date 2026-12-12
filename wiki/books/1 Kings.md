@@ -842,6 +842,27 @@ which 1 Kings 21 does not mention. See [[Naboth the Jezreelite]],
 [[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]], and
 [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]].
 
+[[Micaiah Prophesies Against Ahab]] (22:1–28) begins three years after the covenant of Aphek, with Ramoth Gilead still
+*in the hand of the king of Syria*. Jehoshaphat of Judah comes down to the king of Israel and pledges himself, *I am as
+you are, my people as your people, my horses as your horses* — words he will say again to Ahab's son (2 Kings 3:7) —
+and asks him first to *inquire … for Yahweh's word* (22:4–5). About four hundred prophets say *Go up; for the Lord will
+deliver it into the hand of the king*; Jehoshaphat asks for *a prophet of Yahweh* besides, and the king names *Micaiah
+the son of Imlah; but I hate him, for he does not prophesy good concerning me, but evil* (22:6–8). At a threshing floor
+by the gate of Samaria the two kings sit robed on their thrones; Zedekiah the son of Chenaanah makes horns of iron with
+the verb of Moses' blessing of Joseph, *With these you will push the Syrians* (22:10–11; Deuteronomy 33:17). Micaiah
+swears Balaam's oath, *what Yahweh says to me, that I will speak* (22:14; Numbers 22:38), answers first in the four
+hundred's words, and, adjured, tells two visions: *all Israel scattered on the mountains, as sheep that have no
+shepherd* (Numbers 27:17), and Yahweh on his throne with *all the army of heaven*, asking *Who will entice Ahab?* — the
+only time Ahab is named in the scene — while a spirit volunteers to be *a lying spirit in the mouth of all his
+prophets* (22:15–23). Zedekiah strikes him on the cheek; the king sends him to prison on *bread of affliction*, *until I
+come in peace*; and Micaiah applies Deuteronomy's test, *If you return at all in peace, Yahweh has not spoken by me*,
+with the words that open the book of Micah, *Listen, all you people!* (22:24–28; Deuteronomy 18:22; Micah 1:2).
+Flagged: Micaiah's first answer follows his oath; the lying word is commanded; Zedekiah's hiding is not narrated. See
+[[Micaiah (son of Imlah)]], [[Zedekiah (son of Chenaanah)]], [[Four Hundred Prophets (of Ahab's time)]],
+[[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 18.1-27]],
+[[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]], and
+[[Hear, All You Peoples - 1 Kings 22.28 and Micah 1.2]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -907,7 +928,7 @@ merge, or reorder them freely.
 - [x] [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34
 - [x] [[A Prophet Condemns Ahab]] — 1 Kings 20:35–43
 - [x] [[Naboth's Vineyard]] — 1 Kings 21:1–29
-- [ ] Micaiah Prophesies Against Ahab — 1 Kings 22:1–28
+- [x] [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–28
 - [ ] The Death of Ahab — 1 Kings 22:29–40
 - [ ] Jehoshaphat King of Judah — 1 Kings 22:41–50
 - [ ] Ahaziah King of Israel — 1 Kings 22:51–53
@@ -1214,6 +1235,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   yours*; the house like Jeroboam's and Baasha's (21:19–24)
 - [[Mourning and Lament]] and [[Divine Grief and Relenting]] — sackcloth and fasting; *See how Ahab humbles himself
   before me?*; the evil deferred to his son's day (21:27–29)
+- [[Prophecy and Vision]] and [[Deception]] — four hundred prophets *with one mouth*; *a lying spirit in the mouth of all
+  his prophets*; *Who will entice Ahab?* (22:6–23)
+- [[War]] and [[Kingship and Empire]] — *Ramoth Gilead is ours*; *I am as you are … my horses as your horses*; two kings
+  on their thrones, and Yahweh on his (22:3–4, 10, 19)
+- [[Oaths and Vows]] and [[Language and Speech]] — *As Yahweh lives, what Yahweh says to me, that I will speak*; *How
+  many times do I have to adjure you*; *with one mouth* (22:13–16)
+- [[The Spirit of God]] and [[Suffering]] — *Which way did Yahweh's Spirit go from me?*; struck on the cheek; *bread of
+  affliction and … water of affliction* (22:24–27)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1445,6 +1474,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Jezebel (daughter of Ethbaal)]] — *I will give you the vineyard*; the letters; sentenced to the dogs; *stirred up*
   Ahab (21:5–25)
 - [[Elijah the Tishbite]] — *I have found you*; the sentence on Ahab, his house, and Jezebel (21:17–29)
+- [[Jehoshaphat (son of Asa)]] — *I am as you are*; *Please inquire first for Yahweh's word*; *Isn't there here a prophet
+  of Yahweh?* (22:2–8)
+- [[Ahab (son of Omri)]] — *the king of Israel*; *I hate him*; *Didn't I tell you?*; sends Micaiah to prison (22:3–27)
+- [[Micaiah (son of Imlah)]] — *what Yahweh says to me, that I will speak*; the flock and the council; *If you return
+  at all in peace, Yahweh has not spoken by me* (22:8–28)
+- [[Four Hundred Prophets (of Ahab's time)]] — *Go up; for the Lord will deliver it into the hand of the king* (22:6, 12)
+- [[Zedekiah (son of Chenaanah)]] — horns of iron; strikes Micaiah on the cheek (22:11, 24)
+- [[Ben Hadad (of Ahab's time)]] — *the king of Syria*, who still holds Ramoth Gilead (22:3)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1563,3 +1600,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Samaria]] — the king goes home there *sullen and angry* (20:43)
 - [[Jezreel]] — Naboth's vineyard beside Ahab's palace; the trial and stoning; *the rampart of Jezreel* (21:1–23)
 - [[Samaria]] — *Ahab king of Samaria … who dwells in Samaria* (21:1, 18)
+- [[Ramoth]] — *Ramoth Gilead is ours*; the city the kings go up to take (22:3–6, 20)
+- [[Samaria]] — the threshing floor *at the entrance of the gate of Samaria* (22:10)
+- [[Aram (place)]] — *three years without war between Syria and Israel*; *push the Syrians* (22:1, 11)
+

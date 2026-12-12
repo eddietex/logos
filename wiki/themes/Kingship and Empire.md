@@ -1574,6 +1574,15 @@ authority without him: letters *in Ahab's name*, *sealed … with his seal* (21:
 [[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]]. Source: stored WEB Deuteronomy
 17:16–20; 1 Samuel 8:14; 1 Kings 21:7–8.
 
+### Two thrones at the gate, one in heaven — 1 Kings 22:10, 19
+
+*The king of Israel and Jehoshaphat the king of Judah were sitting each on his throne, arrayed in their robes, in an open
+place at the entrance of the gate of Samaria* (22:10). Micaiah's vision answers with another throne: *I saw Yahweh sitting
+on his throne, and all the army of heaven standing by him on his right hand and on his left* (22:19). The decision about
+the battle is taken in the second court, not the first. Yahweh's *These have no master* (22:17) says what the king's
+death will mean: a flock without its shepherd. See [[Micaiah Prophesies Against Ahab]] and [[The Divine Council]].
+Source: stored WEB 1 Kings 22:10–19.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1932,6 +1941,7 @@ authority without him: letters *in Ahab's name*, *sealed … with his seal* (21:
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:4, 9, 24, 32–34; *my lord, O king*; kings replaced by governors; *your
   servant* and *my brother*.
 - [[Naboth's Vineyard]] — 1 Kings 21:7–8; *Do you now govern the kingdom of Israel?*; letters in the king's name and seal.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:10, 17, 19; two kings robed on their thrones; Yahweh on his; *These have no master*.
 
 ## Related themes
 

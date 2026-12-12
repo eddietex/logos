@@ -939,6 +939,16 @@ oath (20:10). Elijah's oaths swore by *Yahweh … before whom I stand* (17:1; 18
 not kept. See [[Elijah at Horeb]] and [[Jezebel (daughter of Ethbaal)]]. Source: stored WEB Ruth 1:17; 1 Samuel 3:17;
 1 Kings 2:23; 17:1; 18:15; 19:2; 20:10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *As Yahweh lives* and *How many times do I have to adjure you* — 1 Kings 22:14–16
+
+Micaiah answers the messenger with an oath, *As Yahweh lives, what Yahweh says to me, that I will speak* (22:14), and then
+speaks the four hundred's words (22:15). The king answers with his own: *How many times do I have to adjure you*
+(*mašbîʿeḵā*, hiphil of *šāḇaʿ*) *that you speak to me nothing but the truth in Yahweh's name?* (22:16). *ʿAḏ-kammeh
+pəʿāmîm*, *how many times*, is in the WLC only here and in the parallel. The oath of the prophet and the adjuration of the
+king both bind the word to Yahweh's name; the text does not say how the first answer squares with the oath. See
+[[Micaiah Prophesies Against Ahab]]. Source: stored WEB 1 Kings 22:14–16. Hebrew WLC (OpenScriptures morphhb),
+2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1222,6 +1232,7 @@ not kept. See [[Elijah at Horeb]] and [[Jezebel (daughter of Ethbaal)]]. Source:
 - [[Elijah and Obadiah]] — 1 Kings 18:10, 15; *As Yahweh your God lives*; the oath Ahab put on kingdoms; *As Yahweh of
   Armies lives, before whom I stand*.
 - [[Elijah at Horeb]] — 1 Kings 19:2; *So let the gods do to me, and more also*: the oath formula with plural verbs.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:14–16; *As Yahweh lives, what Yahweh says to me*; *How many times do I have to adjure you*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

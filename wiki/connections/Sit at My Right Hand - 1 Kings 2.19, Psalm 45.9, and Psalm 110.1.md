@@ -21,7 +21,7 @@ tags: [connection]
 **The phrase.** *Yāšaḇ lîmîn*, *to sit at the right hand*: in the WLC files checked it occurs in two verses only,
 Bathsheba's *wattēšeḇ lîmînô*, *she sat on his right hand* (1 Kings 2:19), and Yahweh's *šēḇ lîmînî*, *Sit at my right
 hand* (Psalm 110:1). Psalm 45:9 has the queen *standing* there, *niṣṣəḇâ šēḡal lîmînəḵā*. Elsewhere the right hand is
-where the army of heaven stands (1 Kings 22:19), and *in your right hand there are pleasures forever more* (Psalm
+where the army of heaven stands (1 Kings 22:19; see [[Micaiah Prophesies Against Ahab]]), and *in your right hand there are pleasures forever more* (Psalm
 16:11); no other verse in the WLC seats someone there.
 
 | | 1 Kings 2:19 | Psalm 45:9 | Psalm 110:1 |

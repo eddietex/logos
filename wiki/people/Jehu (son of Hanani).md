@@ -58,6 +58,7 @@ house destroyed and *the sins of Baasha, and the sins of Elah his son* (16:13); 
 - [[Prince over My People - Nagid from Saul to Hezekiah]]
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:12; *according to Yahweh's word, which he spoke against Baasha by Jehu the
   prophet*.
+- [[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 18.1-27]] — 2 Chronicles 19:2; *Should you help the wicked?*
 
 ## Related people
 

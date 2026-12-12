@@ -368,6 +368,15 @@ The oracle ends on affliction with a limit: *wəʾaʿanneh ʾeṯ-zeraʿ dāwi�
 the north's end (2 Kings 17:20, not yet ingested). *Not all the days* answers the lamp that is for *all the days*
 (11:36). See [[Ahijah's Torn Garment]] and [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored WEB Genesis 15:13; 1 Kings 11:36, 39. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### The cheek and the prison — 1 Kings 22:24–27
+
+Micaiah's word costs him a blow and a cell. Zedekiah *struck Micaiah on the cheek* (22:24), the insult Job (16:10), the
+servant of Isaiah 50:6, and the judge of Micah 5:1 receive; the king orders him put *in the prison*, fed *with bread of
+affliction and with water of affliction, until I come in peace* (22:27) — *ləḥem laḥaṣ*, in the WLC otherwise only Isaiah
+30:20. What becomes of him is not told. See [[Micaiah Prophesies Against Ahab]] and
+[[Struck on the Cheek - 1 Kings 22.24, Micah 5.1, Isaiah 50.6, and John 18.22]]. Source: stored WEB 1 Kings 22:24–27;
+Job 16:10. WEB Isaiah 30:20; 50:6; Micah 5:1 checked at bible-api.com (), 2026-12-12.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14–15; Saul *troubled* by an evil spirit from Yahweh.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:20–21; *I went out full, and Yahweh has brought me home again empty*.
@@ -621,6 +630,7 @@ the north's end (2 Kings 17:20, not yet ingested). *Not all the days* answers th
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:6–7; *"our affliction, our toil, and our oppression"* seen by Yahweh.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *you were afflicted in all in which my father was afflicted*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:39; *I will afflict the offspring of David for this, but not forever*.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:24–27; struck on the cheek; *bread of affliction and … water of affliction*.
 
 ## Related themes
 

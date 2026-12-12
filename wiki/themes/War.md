@@ -1411,6 +1411,15 @@ not in a sentence on the enemy king but in a covenant with him (20:34). See [[Ah
 [[On the Seventh Day the Wall Fell - Joshua 6 and 1 Kings 20.29-30]]. Source: stored WEB 1 Kings 15:20; 20:1–34; 2
 Samuel 11:1.
 
+### *Will you go with me to battle?* — 1 Kings 22:1–28
+
+After three years of peace the king of Israel proposes to retake Ramoth Gilead (22:1–3), and for the first time in Kings since the
+division a king of Judah goes to war beside a king of Israel: *I am as you are, my people as your people, my horses as
+your horses* (22:4). Before the battle the prophets are consulted, as Jehoshaphat asks (22:5), and the question *Should I
+go … or should I refrain?* (22:6) is answered twice: *Go up … and prosper* by four hundred, and by Micaiah with Israel
+*scattered on the mountains* (22:17). See [[Micaiah Prophesies Against Ahab]] and
+[[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]]. Source: stored WEB 1 Kings 15:16, 32; 22:1–17.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1689,6 +1698,7 @@ Samuel 11:1.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:15–22; Gibbethon abandoned; Tirzah besieged and taken; Omri's half prevails.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:1–34; the siege of Samaria; *at the return of the year*; the hills and the
   plain; Aphek.
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:3–17; Ramoth Gilead; *I am as you are … my horses as your horses*; *Go up … and prosper*.
 
 ## Related themes
 

@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[Joshua Commissioned]] — Numbers 27:17: *"that the congregation of Yahweh may not be as sheep
   which have no shepherd"* (stored WEB).
-- **1 Kings 22:17** — *"I saw all Israel scattered on the mountains, as sheep that have no
-  shepherd. Yahweh said, 'These have no master. Let them each return to his house in peace.'"*
-  *(verified WEB, not yet ingested)*.
+- [[Micaiah Prophesies Against Ahab]] — **1 Kings 22:17** — *"I saw all Israel scattered on the mountains, as sheep
+  that have no shepherd. Yahweh said, 'These have no master. Let them each return to his house in peace.'"* Stored
+  WEB.
 - **Matthew 9:36** — *"he was moved with compassion for them, because they were harassed and
   scattered, like sheep without a shepherd"* *(verified WEB, not yet ingested)*.
 - **Mark 6:34** — *"he had compassion on them, because they were like sheep without a shepherd,
@@ -93,3 +93,17 @@ congregation of Yahweh may not be as sheep which have no shepherd*; the tribes' 
 be shepherd of my people Israel*. The simple forms of 1 Samuel 18:13, 16 described David's own going out and coming in;
 5:2 says he took Israel with him. Source: stored WEB Numbers 27:17; 1 Samuel 18:13, 16; 2 Samuel 5:2. WEB 1 Chronicles
 11:2 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 1 Kings 22:17 now ingested
+
+*Kaṣṣōʾn ʾăšer ʾên-lāhem rōʿeh*: *ʾên-lāhem rōʿeh*, *they have no shepherd*, is in the WLC only here and Numbers 27:17
+(*kaṣṣōʾn ʾăšer ʾên-lāhem rōʿeh*, the same four words). Micaiah's vision is Moses' prayer seen unanswered: the
+congregation *as sheep which have no shepherd*, *scattered* (*nəp̄ōṣîm*) *on the mountains*. Yahweh's *These have no
+master* uses *ʾăḏōnîm*, the plural of *ʾăḏōnāy*, the word the four hundred used for God (22:6). The dismissal, *Let them
+each return to his house in peace*, is carried out when the king has died: *Every man to his city, and every man to his
+country!* (22:36, stored WEB; not yet ingested). Ezekiel 34, the long shepherd chapter, also has the fat sheep who *push
+all the diseased with your horns, until you have scattered them* (34:21, WEB checked) — the verb of Zedekiah's horns
+(22:11); see [[With These You Will Push - Deuteronomy 33.17 and 1 Kings 22.11]]. Source: stored WEB Numbers 27:17;
+1 Kings 22:6, 11, 17, 36. WEB Ezekiel 34:21 checked at bible-api.com (), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+

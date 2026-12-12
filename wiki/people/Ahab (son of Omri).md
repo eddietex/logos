@@ -166,6 +166,24 @@ evil to his son, and 22:38 reports the dogs licking his blood at the pool of Sam
 [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1 Kings 18:17; 20:43;
 21:1–29; 22:38.
 
+### *I hate him, for he does not prophesy good concerning me, but evil* — 1 Kings 22:1–28
+
+Three years after the covenant with Ben Hadad, he tells his servants *Ramoth Gilead is ours, and we do nothing* (22:3),
+and asks Jehoshaphat of Judah to go up with him; Jehoshaphat pledges *I am as you are* and asks for Yahweh's word first
+(22:4–5). He gathers about four hundred prophets, who promise the city *into the hand of the king* (22:6). Asked for a
+prophet of Yahweh besides, he names Micaiah and says why he did not call him: *I hate him, for he does not prophesy good
+concerning me, but evil* (22:8). Through the whole scene he is *the king of Israel*; his name is spoken only by Yahweh in
+Micaiah's vision, *Who will entice Ahab, that he may go up and fall at Ramoth Gilead?* (22:20). When Micaiah repeats the
+four hundred, he will not accept it — *How many times do I have to adjure you that you speak to me nothing but the truth
+in Yahweh's name?* (22:16) — and when Micaiah tells the scattered flock, he turns to Jehoshaphat: *Didn't I tell you?*
+(22:18). He hears the council and the lying spirit told to his face, and answers by sending Micaiah to prison on bread
+and water of affliction *until I come in peace* (22:26–27). In 21:27 he heard Elijah's sentence and humbled himself;
+here he hears Micaiah's and imprisons the prophet.
+
+See [[Micaiah Prophesies Against Ahab]], [[Micaiah (son of Imlah)]], [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]],
+and [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]. Source: stored WEB 1 Kings 20:34;
+21:27; 22:1–28.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -186,6 +204,9 @@ evil to his son, and 22:38 reports the dogs licking his blood at the pool of Sam
 - Asks for Naboth's vineyard and is refused; sulks; Jezebel has Naboth stoned by letters in his name; takes possession;
   sentenced by Elijah; humbles himself, and the evil is deferred to his son's day — 1 Kings 21:1–29,
   [[Naboth's Vineyard]]
+- Proposes to retake Ramoth Gilead with Jehoshaphat; consults four hundred prophets; names Micaiah as the one he hates;
+  hears the visions of the flock and the council; imprisons Micaiah — 1 Kings 22:1–28,
+  [[Micaiah Prophesies Against Ahab]]
 
 ## Appears in
 
@@ -225,6 +246,14 @@ evil to his son, and 22:38 reports the dogs licking his blood at the pool of Sam
 - [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 - [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
 - [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
+- [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–28; *I hate him*; *Who will entice Ahab?*; *until I come in
+  peace*.
+- [[Micaiah Before Ahab - 1 Kings 22.1-28 and 2 Chronicles 18.1-27]]
+- [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]]
+- [[Who Will Entice Ahab - 1 Kings 22.20-22, Jeremiah 20.7, and Ezekiel 14.9]]
+- [[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]]
+- [[The Divine Council]]
+- [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]
 
 ## Related people
 
@@ -249,6 +278,10 @@ evil to his son, and 22:38 reports the dogs licking his blood at the pool of Sam
 - [[Baasha]] — whose house, with Jeroboam's, is the measure of his (21:22)
 - [[David]] — the other king confronted by a prophet over a subject's death, whose sentence also fell on his son
   (2 Samuel 12:13–14)
+- [[Jehoshaphat (son of Asa)]] — king of Judah, his ally against Ramoth Gilead: *I am as you are* (22:4)
+- [[Micaiah (son of Imlah)]] — the prophet he hates and imprisons (22:8–27)
+- [[Four Hundred Prophets (of Ahab's time)]] — whom he consults (22:6)
+- [[Zedekiah (son of Chenaanah)]] — who makes him horns of iron (22:11)
 
 ## Themes associated
 
@@ -267,3 +300,6 @@ evil to his son, and 22:38 reports the dogs licking his blood at the pool of Sam
 - [[Retribution]]
 - [[Divine Grief and Relenting]]
 - [[Mourning and Lament]]
+- [[Prophecy and Vision]]
+- [[Oaths and Vows]]
+

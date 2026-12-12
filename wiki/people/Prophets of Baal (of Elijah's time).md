@@ -83,6 +83,8 @@ stored WEB 1 Kings 18:13; 19:1–2, 10, 14. Hebrew WLC (OpenScriptures morphhb),
 - [[Jezebel (daughter of Ethbaal)]] — at whose table they eat (18:19)
 - [[Ahab (son of Omri)]] — who is told to gather them (18:19)
 - [[Elijah the Tishbite]] — who summons them to Carmel (18:19)
+- [[Four Hundred Prophets (of Ahab's time)]] — the prophets Ahab gathers before Ramoth Gilead, *about four hundred
+  men*, who speak in Yahweh's name; not identified with the four hundred of the Asherah (1 Kings 22:6)
 
 ## Themes associated
 
