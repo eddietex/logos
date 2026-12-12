@@ -36510,3 +36510,71 @@ at Numbers 13:5; 1 Kings 19:16, 19; 2 Kings 3:11; 6:31; 1 Chronicles 3:22; 5:12;
 8:7–15; 9:1–10; 10:16, 32; Isaiah 22:16; 25:7; 29:6; 45:23; Hosea 13:2; Jonah 4:3–8; Zechariah 13:4; Psalm 105:15;
 107:29; 120:4; Romans 11:2–5; James 5:17 checked at bible-api.com (`translation=web`), 2026-12-11.
 `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 19.19-21 — The Call of Elisha
+
+Unattended run (`/ingest auto`). Created [[The Call of Elisha]]: *So he departed from there* against Yahweh's order
+(Hazael named first, Elisha found first); *ṣemeḏ bāqār* in four WLC verses (Job 1:3; 42:12; 1 Samuel 11:7; here) and
+twelve yoke as a large team, the twelve-tribes reading reported, not adopted; *wayyaʿăḇōr* beside *Yahweh passed by*,
+recorded without weight; *šālaḵ* + *ʾadderet* only here, the WEB's *put* noted as softer than *threw*; *ʿāzaḇ* with
+19:10 and 2 Kings 2:2–6; *rûṣ ʾaḥărê* with Gehazi; *nāšaq* in 1 Kings only 19:18, 20; *hālaḵ ʾaḥărê* with 18:21;
+*meh-ʿāśîṯî lāḵ* only here, Numbers 22:28, and Micah 6:3, and the answer left open (release, reminder, rebuke); *šûḇ
+mēʾaḥărê* as the idiom of apostasy and Ruth's refusal, here the step before following; *wayyiqqaḥ … ṣemeḏ … -ēhû* with
+Saul's oxen; *zāḇaḥ* as sacrifice or home slaughter (Deuteronomy 12:21), not settled; *bāšal* + *bāśār* otherwise only
+priestly; *kəlî habbāqār* only here and 2 Samuel 24:22; *nāṯan lāʿām … ʾāḵal* with Elisha's own 2 Kings 4:42–43;
+*šāraṯ* with Joshua, Samuel, Abishag, and Elisha's own *məšārēṯ*; Luke 9:57–62. New connections
+[[He Served Him - Joshua for Moses and Elisha for Elijah]] (`typology`),
+[[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]] (`verbal-parallel`), and
+[[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]] (`allusion`). No new person or place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, key people); people [[Elisha]] (new section;
+*ahead* section cut to 2 Kings; timeline, appears in, related people, themes), [[Elijah the Tishbite]] (new section;
+call of Elisha removed from the *ahead* paragraph; timeline, appears in, related people, themes), [[Elijah's Servant]]
+(*his own page to come* replaced with the link), and [[Joshua (son of Nun)]] (appears in); place [[Abel Meholah]]
+(forward reference replaced; appears in); themes [[Call and Election]], [[Prophecy and Vision]], [[Work]],
+[[Wealth and Possessions]], [[Sacrifice and Offering]], [[Love]] (new section and key passage each); connections
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]] (passage linked; new section),
+[[Cut Limb by Limb - The Burnt Offering, the Concubine, and Saul's Oxen]],
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]],
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]],
+[[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]], and
+[[Never Yoked - The Red Heifer and the Philistine Cows]] (passage added and new section each); passage
+[[Elijah at Horeb]] (forward reference to 19:19–21 replaced with the link). Indexes: [[books/index|Books]] (1 Kings
+43 / 50); people (Elijah and Elisha revised in A–E); places (Abel Meholah); six theme rows; connections (He Served Him
+new in D–H; The Instruments of the Oxen and Let Me Kiss My Father new in I–N; Anoint Hazael and Cut Limb by Limb
+revised in A–C, Go Back or Cling in D–H, I Reserved Seven Thousand and Never Yoked in I–N, Taken from Following the
+Sheep in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 619 passages, 574 people, 686 places, 88
+themes, 1296 connections).
+
+Judgment calls: boundary 19:19–21 as planned — three verses, but a complete call scene, and 20:1 turns to Ben Hadad
+with neither prophet present. Title as planned; no other book has it. No page for Shaphat (named only as a father,
+as decided at 19:16), Elisha's parents, or *the people*. No place is named, so Abel Meholah is listed on the passage
+page only as context (Elisha's town at 19:16), with the field unplaced. The themes chosen are Call and Election,
+Prophecy and Vision, Work, Wealth and Possessions, Sacrifice and Offering, and Love (the kiss); no *Family* theme
+exists and none was created. Luke 9:61–62 classed as an `allusion`, not a quotation, since Luke names neither
+prophet; Matthew 8:21–22 included for the *bury my father* request only. The Moses–Joshua / Elijah–Elisha typology
+given its own page rather than folded into [[The Servant of Yahweh - Moses' Title Given to Joshua]], because that page
+is about *ʿeḇeḏ yhwh* and this one about *šāraṯ*. A sentence drafted for I Reserved Seven Thousand calling Elisha *the
+first of the seven thousand the narrative names* was cut before commit: the text does not say so.
+
+Flagged, recorded, and left open: *anoint … Elisha* (19:16) against *put his mantle on him* (19:19), no oil and no
+word, already flagged on the Anoint Hazael page and now with the scene; Hazael named first and Elisha found first.
+Reported, not adopted: the twelve yoke as the twelve tribes; the mantle as investiture rather than summons; any one
+sense of *what have I done to you?*; the meal as sacrifice or as farewell feast; the family's wealth (inferred from
+the team, not stated).
+
+Lexical claims checked in the WLC (all 39 morphhb files): *ṣemeḏ* (6776) at fifteen verses, with *bāqār* only 1 Kings
+19:21; 1 Samuel 11:7; Job 1:3; 42:12 (19:19 has *ṣəmāḏîm* without *bāqār*); *šālaḵ* + *ʾadderet* only 1 Kings 19:19;
+*ʾadderet* at Genesis 25:25; Joshua 7:21, 24; 1 Kings 19:13, 19; 2 Kings 2:8, 13, 14; Ezekiel 17:8; Jonah 3:6;
+Zechariah 11:3; 13:4; *nāšaq* in 1 Kings only 19:18, 20, and with *father* and *mother* in a verse only 19:20;
+*rûṣ* + *ʾaḥărê* at 1 Kings 19:20; 2 Kings 5:20, 21 among others; *meh-ʿāśîṯî lāḵ* as a string only Numbers 22:28; 1
+Kings 19:20; Micah 6:3; *ʿāzaḇ* in 1 Kings 19 and 2 Kings 2 at 1 Kings 19:10, 14, 20; 2 Kings 2:2, 4, 6; *kəlê
+habbāqār* only 2 Samuel 24:22; 1 Kings 19:21 (lemmas 3627 + 1241 also at Jeremiah 52:20, a different phrase; 1
+Chronicles 21:23 lacks it); *zāḇaḥ* + *bāqār* in fifteen verses including Deuteronomy 12:21; *bāšal* + *bāśār* only
+Exodus 29:31; Leviticus 8:31; 1 Samuel 2:13, 15; 1 Kings 19:21; *nāṯan* + *ʿam* + *ʾāḵal* with *tēn lāʿām wəyōʾḵēlû* at
+2 Kings 4:42–43; *šāraṯ* (8334) at Exodus 24:13; 33:11; Numbers 11:28; Joshua 1:1; 1 Samuel 2:11, 18; 3:1; 1 Kings
+1:4, 15; 19:21; 2 Kings 4:43; 6:15 among about a hundred verses; *šûḇ* + *mēʾaḥărê* at Joshua 22:16; Ruth 1:16; 1
+Samuel 15:11; 1 Kings 9:6; 19:21 among others; *ʾaḥărê habbāqār* at 1 Samuel 11:5; *mēʾaḥărê haṣṣōʾn* at Amos 7:15.
+WEB from the stored books; Luke 9:30, 54, 57–62; Matthew 8:19–22; 2 Kings 2:1–15; 3:11; 4:42–44; 5:20–21; 6:15;
+Micah 6:3; Amos 7:14–15 checked at bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean
+(baseline 51 not-yet-started book pages).

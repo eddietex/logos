@@ -814,6 +814,18 @@ only at 11:2. The text does not say he stopped loving Yahweh; it says his heart 
 [[Solomon's Wives Turn His Heart]] and [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
 Source: stored WEB 2 Samuel 12:24; 1 Kings 3:3; 11:1–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Let me please kiss my father and my mother* — 1 Kings 19:20
+
+Called by the mantle, Elisha asks one thing before he follows: *Let me please kiss my father and my mother, and then I
+will follow you* (19:20). *Nāšaq*, *kiss*, is in 1 Kings only here and two verses before, of the seven thousand
+*every mouth which has not kissed him*, Baal (19:18). Ruth 1 sets a kiss in the same place: Orpah *kissed her
+mother-in-law* and went back, and Ruth refused *to leave you, and to return from following you* (Ruth 1:14–16) — the
+verbs of Elisha's leaving and turning back (*ʿāzaḇ*, *šûḇ mēʾaḥărê*). Elijah lets him go; in Luke, Jesus does not let
+the man who asks the same go (Luke 9:61–62, WEB checked). See [[The Call of Elisha]],
+[[Go Back or Cling - Joshua 23.12 and Ruth 1.14-16]], and [[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]].
+Source: stored WEB Ruth 1:14–16; 1 Kings 19:18–21. WEB Luke 9:61–62 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Key passages
 - [[David Mourns for Absalom]] — 2 Samuel 19:6; *you love those who hate you, and hate those who love you*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:17; *Is this your kindness to your friend?*
@@ -1002,6 +1014,7 @@ Source: stored WEB 2 Samuel 12:24; 1 Kings 3:3; 11:1–8. Hebrew WLC (OpenScript
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1; *Hiram had always loved David*.
 - [[The Queen of Sheba]] — 1 Kings 10:9; *Because Yahweh loved Israel forever, therefore he made you king*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–2; *Solomon loved many foreign women*; *joined to these in love*.
+- [[The Call of Elisha]] — 1 Kings 19:20; *Let me please kiss my father and my mother*.
 
 ## Related themes
 

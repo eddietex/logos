@@ -17,6 +17,7 @@ tags: [connection]
   life." But how does God answer him? "I have reserved for myself seven thousand men, who have not bowed the knee to
   Baal." Even so then at this present time also there is a remnant according to the election of grace.* (WEB checked;
   *not yet ingested*)
+- [[The Call of Elisha]] — **1 Kings 19:20** — *Let me please kiss my father and my mother, and then I will follow you*
 
 ## Analysis
 
@@ -52,3 +53,11 @@ Sources: stored WEB 1 Kings 15:29; 16:11; 18:4, 13, 22; 19:10, 14, 18. WEB Roman
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *yāṯar* niphal with
 *ləḇad* at Genesis 32:25 (WEB 32:24); 44:20; 1 Kings 18:22; 19:10, 14; *šāʾar* hiphil in 1 Kings at 15:29; 16:11;
 19:18. Greek *katelipon* recalled, not checked.
+
+### 1 Kings 19:20 — the other kiss
+
+*Every mouth which has not kissed him* (19:18): *nāšaq*, *kiss*, is in 1 Kings in only one other verse, two later,
+where Elisha asks *Let me please kiss my father and my mother, and then I will follow you* (19:20, WLC). The kiss
+withheld from Baal marks the seven thousand; the kiss asked for is a son's farewell before following Yahweh's prophet.
+See [[The Call of Elisha]]. Source: stored WEB 1 Kings 19:18–21. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-11.

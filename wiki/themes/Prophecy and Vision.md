@@ -550,6 +550,18 @@ the three with oil in Kings. See [[Elijah at Horeb]] and
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 17:2, 8;
 18:1; 19:9–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Put his mantle on him* — 1 Kings 19:19–21
+
+The prophet named at Horeb *in your place* (19:16) is found three verses later, and the succession begins without oil
+and without a word: Elijah throws his *ʾadderet*, the mantle he wrapped his face in before the voice (19:13), on a
+man at a plow (19:19). The prophet-to-be does not prophesy; he *served him*, *šāraṯ* (19:21), the attendant's verb of
+Joshua for Moses (Exodus 24:13; Joshua 1:1). He will be known as the one *who poured water on the hands of Elijah* (2
+Kings 3:11, WEB checked) and will take up the mantle when Elijah is taken (2 Kings 2:13–14, WEB checked). Flagged:
+the commission said *anoint*; the scene narrates no anointing. See [[The Call of Elisha]] and
+[[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB Exodus 24:13; Joshua 1:1; 1 Kings
+19:13–21. WEB 2 Kings 2:13–14; 3:11 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -837,6 +849,7 @@ the three with oil in Kings. See [[Elijah at Horeb]] and
 - [[Elijah on Mount Carmel]] — 1 Kings 18:22–40; *I only am left*; Baal's prophets *prophesied*; *Elijah the prophet*;
   the prophets of Baal killed.
 - [[Elijah at Horeb]] — 1 Kings 19:9–18; *What are you doing here, Elijah?*; *I only am left*; *anoint Elisha … to be prophet in your place*.
+- [[The Call of Elisha]] — 1 Kings 19:19–21; the mantle on the successor; *served him*.
 
 ## Related themes
 

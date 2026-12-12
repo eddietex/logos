@@ -10,7 +10,7 @@ tags: [connection]
 - [[Elijah at Horeb]] — **1 Kings 19:15–17** — *anoint Hazael to be king over Syria. Anoint Jehu the son of Nimshi to be
   king over Israel; and anoint Elisha the son of Shaphat of Abel Meholah to be prophet in your place. He who escapes
   from the sword of Hazael, Jehu will kill; and he who escapes from the sword of Jehu, Elisha will kill.*
-- **1 Kings 19:19** — *Elijah went over to him, and put his mantle on him* (stored WEB; *not yet ingested*)
+- [[The Call of Elisha]] — **1 Kings 19:19** — *Elijah went over to him, and put his mantle on him*
 - **2 Kings 8:7–15** — Elisha at Damascus: *Yahweh has shown me that you will be king over Syria* (8:13); Hazael smothers
   Ben Hadad, *and Hazael reigned in his place* (8:15) (WEB checked; *not yet ingested*)
 - **2 Kings 9:1–10** — Elisha sends one of the sons of the prophets to Ramoth Gilead: *pour it on his head, and say,
@@ -43,3 +43,13 @@ Elisha will kill* (19:17). Hazael's sword falls on Israel (2 Kings 8:12; 10:32, 
 Sources: stored WEB 1 Kings 19:15–19. WEB 2 Kings 8:7–15; 9:1–10; 10:32 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *māšaḥ* + *nāḇîʾ* in a
 verse at 1 Kings 1:34, 45; 19:16; Daniel 9:24, with a prophet as the one anointed only at 19:16.
+
+### 1 Kings 19:19–21 now ingested
+
+The one commission Elijah carries out is told in [[The Call of Elisha]]. He *departed from there* and *found Elisha* —
+not Hazael, whom Yahweh named first (19:15). The act is *wayyašlēḵ ʾaddartô ʾēlāyw*, *threw his mantle on him*; in the
+WLC *šālaḵ* with *ʾadderet* is only here. No oil, no word of office, and no *in your place*: Elijah's only speech is
+*Go back again; for what have I done to you?* (19:20). The successor's first role is *served him* (19:21), the
+attendant's *šāraṯ*. Whether the mantle is the anointing, a sign of it, or something other than it is not said, and
+the flag above stands. See [[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB 1 Kings
+19:15–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

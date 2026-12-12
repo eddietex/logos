@@ -18,6 +18,7 @@ tags: [connection]
   as one man"* (WEB checked at bible-api.com, 2026-11-17; 1 Samuel not yet in raw).
 - **1 Kings 11:30** — Ahijah *"tore it in twelve pieces"*, his new garment (WEB checked at bible-api.com;
   not in raw). Different verb and object; listed for the number only.
+- [[The Call of Elisha]] — **1 Kings 19:21** — *took the yoke of oxen, and killed them* (stored WEB)
 
 ## Analysis
 
@@ -79,3 +80,16 @@ cuts up the woman; Saul cuts up the *ṣemeḏ*. The verb is the same, *wayənat
 kind the law cuts for the burnt offering, not a person; his message is spoken and conditional, *so shall it be
 done to his oxen*. See [[Saul Rescues Jabesh Gilead]]. Sources: stored WEB Judges 19:3, 10, 29; 1 Samuel 11:7;
 Hebrew WLC (OpenScriptures morphhb), 2026-11-18.
+
+### 1 Kings 19:21 — Elisha's yoke of oxen
+
+The phrase comes back once more in the history. Saul *came following the oxen out of the field* and *took a yoke of
+oxen, and cut them in pieces*, *wayyiqqaḥ ṣemeḏ bāqār wayənattəḥēhû* (1 Samuel 11:5, 7). Elisha, called from the plow,
+*took the yoke of oxen, and killed them*, *wayyiqqaḥ ʾeṯ-ṣemeḏ habbāqār wayyizbāḥēhû* (1 Kings 19:21, WLC): the same
+verb, the same noun phrase, and the same singular suffix on the second verb, with *zāḇaḥ*, *slaughter* or *sacrifice*,
+in place of *nittaḥ*, *cut in pieces*. In the WLC *ṣemeḏ bāqār* is in only four verses, these two and Job's wealth (Job
+1:3; 42:12). Saul's pieces are sent through Israel as a threat and bring the people out to war; Elisha's oxen are
+boiled on their own gear and given *to the people, and they ate*. Both men are farmers taken from behind oxen, the
+first to be king and the second to follow a prophet. See [[The Call of Elisha]] and
+[[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]]. Source: stored WEB 1 Samuel 11:5, 7; 1 Kings
+19:19–21; Job 1:3; 42:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

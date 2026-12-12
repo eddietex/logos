@@ -776,6 +776,18 @@ anointed by Elijah with oil in Kings; *I only am left* against Obadiah's hundred
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]], and
 [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]].
 
+[[The Call of Elisha]] (19:19–21) is the one of the three commissions that Elijah carries out himself, and he does it
+without oil or a word. Leaving Horeb he finds Elisha the son of Shaphat *plowing with twelve yoke of oxen*, crosses to
+him, and throws his mantle on him (19:19). Elisha leaves the oxen, runs after him, and asks to kiss his father and
+mother first; Elijah answers *Go back again; for what have I done to you?* (19:20) — release, reminder, or rebuke, the
+text does not say. Elisha slaughters the yoke, boils the meat *with the instruments of the oxen* — a phrase the WLC has
+otherwise only at Araunah's threshing floor (2 Samuel 24:22) — gives it to the people, *and went after Elijah, and
+served him* (19:21): *šāraṯ*, the attendant's verb of Joshua for Moses. Luke's *No one, having put his hand to the
+plow, and looking back* (Luke 9:62) keeps the plow and refuses the farewell. See [[Elisha]],
+[[He Served Him - Joshua for Moses and Elisha for Elijah]],
+[[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]], and
+[[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -837,7 +849,7 @@ merge, or reorder them freely.
 - [x] [[Elijah on Mount Carmel]] — 1 Kings 18:20–40
 - [x] [[The Drought Ends]] — 1 Kings 18:41–46
 - [x] [[Elijah at Horeb]] — 1 Kings 19:1–18
-- [ ] The Call of Elisha — 1 Kings 19:19–21
+- [x] [[The Call of Elisha]] — 1 Kings 19:19–21
 - [ ] Ahab's Wars with Ben Hadad — 1 Kings 20:1–34
 - [ ] A Prophet Condemns Ahab — 1 Kings 20:35–43
 - [ ] Naboth's Vineyard — 1 Kings 21:1–29
@@ -1124,6 +1136,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   *prophet in your place* (19:10, 14, 16)
 - [[Kingship and Empire]] and [[Idolatry]] — Hazael and Jehu to be anointed; seven thousand who have not bowed to Baal
   (19:15–18)
+- [[Call and Election]] and [[Prophecy and Vision]] — the mantle thrown on Elisha at the plow; *I will follow you*;
+  *went after Elijah, and served him* (19:19–21)
+- [[Work]], [[Sacrifice and Offering]], and [[Love]] — twelve yoke of oxen; *Let me please kiss my father and my
+  mother*; the yoke killed and boiled on the oxen's gear (19:19–21)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1333,6 +1349,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Hazael]] — to be anointed king over Syria (19:15)
 - [[Jehu (son of Nimshi)]] — to be anointed king over Israel (19:16)
 - [[Elisha]] — *the son of Shaphat of Abel Meholah*, to be prophet in Elijah's place (19:16)
+- [[Elijah the Tishbite]] — finds Elisha and throws his mantle on him; *Go back again; for what have I done to you?*
+  (19:19–20)
+- [[Elisha]] — plowing with twelve yoke of oxen; asks to kiss his father and mother; feeds the people with the yoke;
+  follows and serves Elijah (19:19–21)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)

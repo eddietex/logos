@@ -8,11 +8,11 @@ tags: [person]
 ## Overview
 
 The unnamed young man, *naʿărô*, *his servant* or *his young man* (1 Kings 18:43, WLC), who is with
-[[Elijah the Tishbite]] on the top of Carmel. Named by whose servant he is, as [[Abraham's Servant]] is; no
-qualifier is needed, because Kings gives Elijah no other servant. Elisha, who will *serve* Elijah after his call
-(19:21, stored WEB; not yet ingested), is a different man with his own page to come, and the verb there is *šārat*,
-not *naʿar*. Who he is, and where he joined Elijah, the text does not say; that he is the widow's son of
-[[The Widow of Zarephath]] is a reading, reported and not adopted.
+[[Elijah the Tishbite]] on the top of Carmel. Named by whose servant he is, as [[Abraham's Servant]] is; no qualifier
+is needed, because Kings gives Elijah no other servant. [[Elisha]], who *served* Elijah after his call (19:21; see
+[[The Call of Elisha]]), is a different man, and the verb there is *šāraṯ*, not *naʿar*. Who he is, and where he
+joined Elijah, the text does not say; that he is the widow's son of [[The Widow of Zarephath]] is a reading, reported
+and not adopted.
 
 ### *Go up now, and look toward the sea* — 1 Kings 18:43–44
 

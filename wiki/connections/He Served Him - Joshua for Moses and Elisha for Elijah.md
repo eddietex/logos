@@ -1,0 +1,74 @@
+---
+type: connection
+subtype: typology
+tags: [connection]
+---
+# He Served Him - Joshua for Moses and Elisha for Elijah
+
+## Passages involved
+
+- [[The Blood of the Covenant]] — **Exodus 24:13** — *Moses rose up with Joshua, his servant, and Moses went up onto
+  God's Mountain.*
+- [[Show Me Your Glory]] — **Exodus 33:11** — *his servant Joshua, the son of Nun, a young man, didn't depart from the
+  Tent.*
+- [[The Seventy Elders and the Quail]] — **Numbers 11:28** — *Joshua the son of Nun, the servant of Moses, one of his
+  chosen men*
+- [[Joshua Commissioned]] — **Numbers 27:18–20** — *Take Joshua the son of Nun, a man in whom is the Spirit, and lay
+  your hand on him … You shall give authority to him*
+- [[The Death of Moses]] — **Deuteronomy 34:9** — *Joshua the son of Nun was full of the spirit of wisdom; for Moses
+  had laid his hands on him.*
+- [[After the Death of Moses]] — **Joshua 1:1** — *Yahweh spoke to Joshua the son of Nun, Moses' servant*
+- [[Crossing the Jordan]] — **Joshua 3:16–17** — *the people passed over near Jericho … all Israel crossed over on dry
+  ground*
+- [[Elijah at Horeb]] — **1 Kings 19:16** — *anoint Elisha the son of Shaphat of Abel Meholah to be prophet in your
+  place*
+- [[The Call of Elisha]] — **1 Kings 19:21** — *Then he arose, and went after Elijah, and served him.*
+- **2 Kings 2:8–15** — the Jordan struck with the mantle and crossed *on dry ground*; *Please let a double portion of
+  your spirit be on me*; *The spirit of Elijah rests on Elisha* (WEB checked; *not yet ingested*)
+- **2 Kings 3:11** — *Elisha the son of Shaphat, who poured water on the hands of Elijah, is here* (WEB checked; *not
+  yet ingested*)
+
+## Analysis
+
+**The verb.** *Šāraṯ*, *serve*, *minister*, *attend*, is not *ʿāḇaḏ*. *ʿĀḇaḏ* is the work of a slave and the worship
+of a god; *šāraṯ* is the attendance of someone close to a master — the priests' and Levites' service at the sanctuary
+(Numbers 3:6; Deuteronomy 10:8), Joseph *serving* Potiphar and then the prisoners (Genesis 39:4; 40:4), Abishag
+*serving* the old king (1 Kings 1:4, 15). Of a man attending a prophet it is in the WLC used of Joshua for Moses —
+the participle *məšārēṯ*, *Joshua, his servant* (Exodus 24:13; 33:11; Numbers 11:28; Joshua 1:1) — of the boy Samuel
+*before Eli* (1 Samuel 2:11; 3:1), and then of Elisha: *wayšārəṯēhû*, *and served him* (1 Kings 19:21). When Elisha
+has his own attendant, the same participle names him: *his servant*, *məšārəṯô* (2 Kings 4:43; 6:15, WLC).
+
+**The shape.** In both pairs the attendant is named early, is beside the master at a mountain or a crossing, and
+becomes the successor.
+
+| | Moses and Joshua | Elijah and Elisha |
+|---|---|---|
+| **attendant** | *Joshua, his servant*, *məšārəṯô* (Exodus 24:13) | *went after Elijah, and served him* (1 Kings 19:21) |
+| **at the mountain** | goes up God's Mountain with Moses (Exodus 24:13) | named at Horeb, God's Mountain (1 Kings 19:8, 16) |
+| **marked as successor** | hands laid on him; *give authority to him* (Numbers 27:18–20) | the mantle thrown on him (1 Kings 19:19) |
+| **the spirit** | *full of the spirit of wisdom; for Moses had laid his hands on him* (Deuteronomy 34:9) | *a double portion of your spirit*; *the spirit of Elijah rests on Elisha* (2 Kings 2:9, 15) |
+| **the Jordan** | Israel crosses *on dry ground* near Jericho (Joshua 3:16–17) | the Jordan struck with the mantle, crossed *on dry ground*, toward Jericho (2 Kings 2:8, 14–15) |
+| **named by the service afterward** | *Joshua the son of Nun, Moses' servant* (Joshua 1:1) | *Elisha … who poured water on the hands of Elijah* (2 Kings 3:11) |
+
+The rows for 2 Kings 2 and 3 are from the WEB checked at bible-api.com, not yet ingested; they will be revised when
+2 Kings is.
+
+**Limits.** Neither Kings nor the Pentateuch cites the other. *Šāraṯ* occurs about a hundred times in the WLC, most of
+them of sanctuary service, so the verb alone proves little; the likeness is in the sequence of attendant, mountain,
+mark, spirit, and Jordan, and that sequence is the wiki's arrangement of the texts. The typology is commonly drawn
+(recalled), and the table records only what each text says. One difference is plain: Joshua is commissioned by
+Yahweh's command through Moses in public, *before all the congregation* (Numbers 27:19, 22); Elisha is called in a field
+by a gesture and no word.
+
+## Significance
+
+Elijah's complaint was *I, even I only, am left* (1 Kings 19:10, 14). Yahweh's answer included a successor, and the
+successor's first role is the one Joshua had: the attendant who stays near. Prophecy in Kings, like leadership in
+the Pentateuch, passes by apprenticeship as well as by call. See [[Elisha]], [[Joshua (son of Nun)]],
+[[Elijah the Tishbite]], [[Moses]], [[Call and Election]], and
+[[The Servant of Yahweh - Moses' Title Given to Joshua]].
+
+Sources: stored WEB Genesis 39:4; 40:4; Exodus 24:13; 33:11; Numbers 3:6; 11:28; 27:18–22; Deuteronomy 10:8; 34:9;
+Joshua 1:1; 3:16–17; 1 Samuel 2:11; 3:1; 1 Kings 1:4, 15; 19:8, 16, 19–21. WEB 2 Kings 2:1–15; 3:11; 4:42–44; 6:15
+checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-11: lemma 8334 *šāraṯ*.

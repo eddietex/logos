@@ -34,7 +34,7 @@ canonical order below. Edit this list to reprioritize.
 - [x] [[Ruth]] — complete (8 / 8 pericopes)
 - [x] [[1 Samuel]] — complete (47 / 47 pericopes)
 - [x] [[2 Samuel]] — complete (43 / 43 pericopes)
-- [ ] [[1 Kings]] — in-progress (42 / 50 pericopes)
+- [ ] [[1 Kings]] — in-progress (43 / 50 pericopes)
 - [ ] [[2 Kings]] — not-started
 - [ ] [[1 Chronicles]] — not-started
 - [ ] [[2 Chronicles]] — not-started

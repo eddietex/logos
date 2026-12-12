@@ -161,14 +161,27 @@ not reconciled. See [[Elijah at Horeb]], [[Take My Life - Moses, Elijah, and Jon
 34:6; 2 Samuel 24:16. WEB Jonah 4:8; 2 Kings 8:13; 9:6; Romans 11:2–5 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Elijah went over to him, and put his mantle on him* — 1 Kings 19:19–21
+
+*So he departed from there*. Yahweh named Hazael first (19:15); the text tells only that Elijah *found Elisha the son
+of Shaphat*, plowing behind twelve yoke of oxen. He *went over to him* — *ʿāḇar*, the verb of *Yahweh passed by*
+(19:11) — and threw his mantle on him, the *ʾadderet* he had wrapped his face in at the cave (19:13). *Šālaḵ* with
+*ʾadderet*, *throw the mantle*, is in the WLC only here. He says nothing until Elisha runs after him and asks to kiss
+his father and mother first; then only *Go back again; for what have I done to you?* (19:20), which can be heard as a
+release, a reminder, or a rebuke, and the text does not choose. Elisha goes back, makes a meal of the oxen on their
+own gear, *and went after Elijah, and served him* (19:21). Of the three anointings Elijah was given at Horeb, this is
+the only one he carries out himself, and it is done without oil and without a word; the man who said *I, even I only,
+am left* now has someone at his side. See [[The Call of Elisha]] and
+[[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB 1 Kings 19:11–21. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ### Ahead — not yet ingested
 
-The rest of 1 Kings 19 and 21, and 2 Kings 1–2, are his: the call of Elisha
-(19:19–21); Naboth's vineyard (21:17–29); Ahaziah's messengers (2 Kings 1); and the whirlwind across the Jordan (2
-Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the prophet before the great and
-terrible day of Yahweh comes* (Malachi 4:5, WEB checked); the Gospels take it up, and he stands with Moses at the
-Transfiguration (see [[Shining on the Mountain - Moses and the Transfiguration]]). Listed here from the stored and
-checked text; each will be written as it is ingested.
+The rest of 1 Kings 21 and 2 Kings 1–2 are his: Naboth's vineyard (21:17–29); Ahaziah's messengers (2 Kings 1); and
+the whirlwind across the Jordan (2 Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the
+prophet before the great and terrible day of Yahweh comes* (Malachi 4:5, WEB checked); the Gospels take it up, and he
+stands with Moses at the Transfiguration (see [[Shining on the Mountain - Moses and the Transfiguration]]). Listed
+here from the stored and checked text; each will be written as it is ingested.
 
 **Flagged.** Luke 4:25 and James 5:17 give the drought *three years and six months* (WEB checked); 1 Kings 18:1 dates
 Yahweh's word to send rain *in the third year* and gives no total. James 5:17–18 says Elijah *prayed earnestly that it
@@ -194,6 +207,9 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   forty days and forty nights to Horeb; asked twice *What are you doing here?*; Yahweh passes by, not in wind,
   earthquake, or fire; a still small voice; sent to anoint Hazael, Jehu, and Elisha; told of the seven thousand — 1
   Kings 19:1–18, [[Elijah at Horeb]]
+- Finds Elisha plowing and throws his mantle on him; *Go back again; for what have I done to you?*; Elisha follows and
+  serves him — 1 Kings 19:19–21, [[The Call of Elisha]]
+
 
 ## Appears in
 
@@ -235,6 +251,11 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]
 - [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]
 - [[Forty Days and Forty Nights - The Flood, Sinai, Horeb, and the Wilderness]]
+- [[The Call of Elisha]] — 1 Kings 19:19–21; the mantle thrown on Elisha at the plow; *Go back again; for what have I
+  done to you?*
+- [[He Served Him - Joshua for Moses and Elisha for Elijah]]
+- [[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]]
+
 
 ## Related people
 
@@ -250,7 +271,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Prophets of Baal (of Elijah's time)]] — whom he summons to Carmel (18:19)
 - [[Elijah's Servant]] — sent up seven times to look toward the sea (18:43–44); left at Beersheba (19:3)
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the kings he is sent to anoint (19:15–16)
-- [[Elisha]] — *to be prophet in your place* (19:16)
+- [[Elisha]] — *to be prophet in your place* (19:16); found at the plow, given the mantle, follows and serves him
+  (19:19–21)
 - [[The Angel of Yahweh]] — who touches and feeds him under the broom bush (19:5–7)
 
 ## Themes associated
@@ -270,3 +292,5 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Signs and Wonders]]
 - [[The Wilderness]]
 - [[The Glory of God]]
+- [[Call and Election]]
+

@@ -306,7 +306,8 @@ recorded on [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, 
 - [[He Treads on the Waves of the Sea - Job 9.8-11 and the Walking on the Water]]
 - [[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]]
 - [[Break Down Their Altars - Exodus 34.13, Deuteronomy 7.5, Judges 2.2, and Judges 6.25-32]]
-- 1 Kings 19:19–21; 20:10; 21:7 *(not yet ingested; stored WEB)*
+- [[The Call of Elisha]] (1 Kings 19:19–21) — the mantle thrown on Elisha
+- 1 Kings 20:10; 21:7 *(not yet ingested; stored WEB)*
 - 2 Kings 2:8, 13–14; 8:7–15; 9:1–10; 10:16; Isaiah 29:6; Hosea 13:2; Jonah 4:3, 8; Zechariah 13:4; Psalm 107:29;
   Romans 11:2–5; James 5:17 *(not yet ingested; WEB checked at bible-api.com)*
 

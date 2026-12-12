@@ -1129,6 +1129,18 @@ not remark it. See [[Elijah on Mount Carmel]] and
 [[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]. Source: stored WEB Genesis
 22:9; Leviticus 1:6–12; 9:24; 1 Kings 18:23–38. WEB 2 Chronicles 7:1 checked at bible-api.com, 2026-12-11.
 
+### *Killed them, and boiled their meat* — 1 Kings 19:21
+
+Elisha *took the yoke of oxen, and killed them* — *wayyizbāḥēhû*, from *zāḇaḥ*, the verb of sacrifice, which is also
+the verb of slaughter to eat at home when the chosen place is far (Deuteronomy 12:21). *Bāšal* with *bāśār*, *boil
+meat*, is in the WLC otherwise only of the ordination ram and Eli's sons' portions (Exodus 29:31; Leviticus 8:31; 1
+Samuel 2:13, 15). The fire is fed with *the instruments of the oxen*, the phrase of Araunah's offer, *the yokes of the
+oxen for the wood* (2 Samuel 24:22), and the meat is *given to the people*. Kings names no altar, priest, or deity, and
+whether the meal is a sacrifice is not settled; the wiki records both senses of the verb. See [[The Call of Elisha]]
+and [[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]]. Source: stored WEB Exodus 29:31; Leviticus
+8:31; Deuteronomy 12:21; 1 Samuel 2:13, 15; 2 Samuel 24:22; 1 Kings 19:21. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1432,6 +1444,8 @@ not remark it. See [[Elijah on Mount Carmel]] and
   Bethel.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:23–38; two bulls with no fire; *Yahweh's fire fell, and consumed the burnt
   offering*.
+- [[The Call of Elisha]] — 1 Kings 19:21; *killed them* (*zāḇaḥ*); meat boiled on the oxen's gear and given to the
+  people.
 
 ## Related themes
 

@@ -1172,6 +1172,14 @@ Gehazi (2 Kings 5:23, WEB checked). The king pays for ground on which there is n
 capital on it. See [[Elah, Zimri, and Omri]] and [[For the Full Price - Machpelah and the Threshing Floor]]. Source:
 stored WEB 1 Kings 16:8–28.
 
+### *Twelve yoke of oxen* — 1 Kings 19:19–21
+
+Elisha plows *with twelve yoke of oxen before him* (19:19) — the unit in which Job's wealth is counted, *five hundred
+yoke of oxen* and at the end *one thousand* (Job 1:3; 42:12). That his family was well off is a likely inference from
+the team, not a statement. What he does with the part the text follows is plain: one yoke slaughtered, boiled on its
+own gear, and given *to the people, and they ate* (19:21). The other eleven are not mentioned. See
+[[The Call of Elisha]]. Source: stored WEB 1 Kings 19:19–21; Job 1:3; 42:12.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1538,6 +1546,7 @@ stored WEB 1 Kings 16:8–28.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:25–28; *He even took away all of it*; *shields of brass in their place*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–19; *all the silver and the gold that was left*; *a present* (*šōḥaḏ*).
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:24; the hill of Samaria bought for two talents of silver.
+- [[The Call of Elisha]] — 1 Kings 19:19–21; twelve yoke of oxen; one yoke killed and given to the people.
 
 ## Related themes
 

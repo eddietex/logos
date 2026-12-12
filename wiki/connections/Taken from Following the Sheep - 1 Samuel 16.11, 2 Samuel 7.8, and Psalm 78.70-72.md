@@ -18,6 +18,9 @@ tags: [connection]
   following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his
   inheritance. So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness
   of his hands.* WEB checked at bible-api.com, 2026-11-20.
+- [[The Call of Elisha]] — **1 Kings 19:19–21** — *plowing with twelve yoke of oxen before him* … *went after Elijah,
+  and served him* (stored WEB)
+- **Amos 7:15** (not yet stored) — *Yahweh took me from following the flock* (WEB checked at bible-api.com, 2026-12-11)
 
 ## Analysis
 
@@ -67,3 +70,16 @@ The shepherd's word for his people comes back once more, in David's own mouth, a
 strike, he says *I have sinned, and I have done perversely; but these sheep, what have they done? Please let your hand be
 against me, and against my father's house* (24:17). *Haṣṣōʾn*, *the flock*, is the word of 1 Samuel 16:11 and 2 Samuel
 7:8; the shepherd asks to take the blow meant for it. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Kings 19:19–21 and Amos 7:15 — from the oxen and the flock
+
+Two more men are called from behind animals. Elisha is found *plowing with twelve yoke of oxen before him, and he with
+the twelfth* (1 Kings 19:19); Saul, before him, had *come following the oxen out of the field*, *ʾaḥărê habbāqār*
+(1 Samuel 11:5, WLC). Amos tells his own call in David's words: *Yahweh took me from following the flock*,
+*wayyiqqāḥēnî yhwh mēʾaḥărê haṣṣōʾn*, *and Yahweh said to me, 'Go, prophesy to my people Israel'* (Amos 7:15, WEB
+checked; WLC) — the verb *lāqaḥ* and *mēʾaḥărê haṣṣōʾn* of 2 Samuel 7:8. Elisha's call differs: no one says *I took
+you*; he ends the work himself, killing the yoke and burning the gear, and then *went after Elijah* (19:21). David was
+taken from following the sheep to lead; Elisha leaves the oxen to follow. See [[The Call of Elisha]] and
+[[Cut Limb by Limb - The Burnt Offering, the Concubine, and Saul's Oxen]]. Source: stored WEB 1 Samuel 11:5; 2 Samuel
+7:8; 1 Kings 19:19–21. WEB Amos 7:14–15 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-11.

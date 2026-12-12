@@ -864,6 +864,17 @@ all the labor of the house of Joseph* (11:28). *Sēḇel*, *labor*, is carried b
 (WLC 81:7). The man who rises by work over a burdened people will be the one the north makes king when it complains of
 the yoke (12:4, 20; not yet ingested). See [[Ahijah's Torn Garment]] and [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 11:28; 12:4, 20.
 
+### *Plowing with twelve yoke of oxen* — 1 Kings 19:19–21
+
+Elisha is called at work: *plowing with twelve yoke of oxen before him, and he with the twelfth* (19:19). In the WLC
+*ṣemeḏ bāqār*, *a yoke of oxen*, otherwise counts Job's wealth (Job 1:3; 42:12) and is the pair Saul cut in pieces
+when he came *following the oxen out of the field* (1 Samuel 11:5, 7). He leaves the work by ending it: the yoke is
+slaughtered and boiled *with the instruments of the oxen* — the gear of the plow is the firewood — and the meat is given
+to *the people* (19:21). *Kəlî habbāqār* is in the WLC only here and at Araunah's threshing floor (2 Samuel 24:22). See
+[[The Call of Elisha]] and [[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]]. Source: stored WEB 1
+Samuel 11:5, 7; 2 Samuel 24:22; 1 Kings 19:19–21; Job 1:3; 42:12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-11.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1156,6 +1167,7 @@ the yoke (12:4, 20; not yet ingested). See [[Ahijah's Torn Garment]] and [[Burde
   work*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–25; the levy's works; *the chief officers who were over Solomon's work*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:28; *industrious*; *in charge of all the labor of the house of Joseph*.
+- [[The Call of Elisha]] — 1 Kings 19:19–21; plowing with twelve yoke of oxen; the gear burned to cook the team.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

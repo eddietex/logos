@@ -492,6 +492,20 @@ Ahijah's oracle keeps two elections standing through the tearing: *David my serv
 (11:36). Beside them a third is made: *I will take you, and you shall reign* (11:37), to Jeroboam, with an *if* (11:38).
 See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:32–38.
 
+### *Went after Elijah, and served him* — 1 Kings 19:19–21
+
+The call of Elisha has no spoken summons. Yahweh's word at Horeb named him (19:16); Elijah finds him plowing *with
+twelve yoke of oxen*, crosses to him, and throws his mantle on him (19:19). It is Elisha who speaks: *Let me please kiss
+my father and my mother, and then I will follow you* (19:20). Elijah's answer, *Go back again; for what have I done to
+you?*, can be heard as release, reminder, or rebuke, and the text does not choose. Elisha goes back, slaughters the
+yoke, boils the meat on the oxen's gear, feeds the people, *and went after Elijah, and served him* (19:21). Like David
+*taken … from following the sheep* (2 Samuel 7:8) and Amos taken *from following the flock* (Amos 7:15, WEB checked),
+he is called from the animals of his work; unlike them, he ends the work himself. Luke's *No one, having put his hand
+to the plow, and looking back, is fit for God's Kingdom* (Luke 9:62, WEB checked) keeps the plow and refuses the
+farewell. See [[The Call of Elisha]], [[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]], and
+[[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB 2 Samuel 7:8; 1 Kings 19:16–21. WEB
+Amos 7:15; Luke 9:61–62 checked at bible-api.com, 2026-12-11.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -682,6 +696,8 @@ See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:32–38.
   among all the peoples*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:13; *for Jerusalem's sake which I have chosen*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:32–37; *David … whom I chose*; *the city which I have chosen*; *I will take you*.
+- [[The Call of Elisha]] — 1 Kings 19:19–21; the mantle thrown on him at the plow; *I will follow you*; *went after
+  Elijah, and served him*.
 
 ## Related themes
 

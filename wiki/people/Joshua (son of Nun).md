@@ -537,6 +537,8 @@ Hebrew WLC, 2026-12-11.
   survives.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the western kings counted.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *according to Yahweh's word, which he spoke by Joshua the son of Nun*.
+- [[He Served Him - Joshua for Moses and Elisha for Elijah]] — *Moses' servant* (*məšārēṯ*) before he was Moses'
+  successor; Elisha *served* Elijah (1 Kings 19:21) with the same verb.
 
 ## Related people
 

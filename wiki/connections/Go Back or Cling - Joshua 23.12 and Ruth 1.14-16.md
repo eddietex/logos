@@ -19,6 +19,8 @@ tags: [connection]
   to leave you, and to return from following you."*
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:2** — *"You shall not go among them, neither shall they come among
   you" … Solomon joined to these in love* (*bāhem dāḇaq*)
+- **1 Kings 19:20–21** — [[The Call of Elisha]]: *Elisha left the oxen … "Let me please kiss my father and my
+  mother, and then I will follow you." … He returned from following him*
 
 ## Analysis
 
@@ -91,3 +93,16 @@ these Solomon clung in love* (11:2). The marriage verb of Genesis 2:24, the cove
 Ruth's verb toward Naomi is here the king's toward the nations. In the WLC *dāḇaq* and *ʾahăḇâ* share a verse only
 here. Source: stored WEB Genesis 2:24; Deuteronomy 10:20; Joshua 23:12; Ruth 1:14; 1 Kings 11:2. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 1 Kings 19:20–21 — Elisha goes back, and follows
+
+Ruth's sentence, *Don't urge me to leave you, and to return from following you*, *ləʿāzəḇēḵ lāšûḇ mēʾaḥărāyiḵ* (Ruth
+1:16, WLC), has two of its verbs in Elisha's call. He *left the oxen*, *wayyaʿăzōḇ ʾeṯ-habbāqār*, asked to *kiss my
+father and my mother, and then I will follow you*; Elijah said *Go back*, *lēḵ šûḇ*; and *he returned from following
+him*, *wayyāšāḇ mēʾaḥărāyw* (1 Kings 19:20–21, WLC). Orpah *kissed her mother-in-law* and went back to her people
+(Ruth 1:14–15); Elisha's leave to kiss is followed by a return that ends in *went after Elijah, and served him*.
+*Šûḇ mēʾaḥărê* is elsewhere the idiom of apostasy — Saul *has turned back from following me* (1 Samuel 15:11); *to turn
+away today from following Yahweh* (Joshua 22:16) — and Ruth uses it of what she will not do; in Elisha's case the
+turning back is the last thing he does before following. *Dāḇaq* is not used of him. See [[The Call of Elisha]] and
+[[Let Me Kiss My Father - 1 Kings 19.20 and Luke 9.59-62]]. Source: stored WEB Joshua 22:16; Ruth 1:14–16; 1 Samuel
+15:11; 1 Kings 19:20–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.

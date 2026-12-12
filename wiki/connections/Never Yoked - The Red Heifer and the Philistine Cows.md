@@ -12,6 +12,8 @@ tags: [connection]
   hasn't been worked with, and which has not drawn in the yoke*, *ʾăšer lōʾ-māšəḵâ bəʿōl* (stored WEB; WLC)
 - [[The Ark Returns to Israel]] — **1 Samuel 6:7** — *two milk cows, on which there has come no yoke*, *ʾăšer
   lōʾ-ʿālâ ʿălêhem ʿōl* (stored WEB; WLC); **6:14** — *offered up the cows for a burnt offering to Yahweh*
+- [[The Call of Elisha]] — **1 Kings 19:21** — *the yoke of oxen … boiled their meat with the instruments of the oxen*
+  (stored WEB)
 
 ## Analysis
 
@@ -46,3 +48,12 @@ burnt offering. The narrator does not cite Numbers. See [[Sacrifice and Offering
 
 Sources: stored WEB Numbers 19:2–9; Deuteronomy 21:3–9; 1 Samuel 6:7–14. Hebrew from the Westminster
 Leningrad Codex (OpenScriptures morphhb), 2026-11-17. The phrase comparison is the wiki's.
+
+### 1 Kings 19:21 — the yoked oxen
+
+The opposite case: Elisha's oxen are working animals, taken from the plow — *the yoke of oxen*, *ṣemeḏ habbāqār* —
+and killed and boiled on *the instruments of the oxen* (1 Kings 19:21). The law's never-yoked heifer is set apart
+because it has done no work; Elisha's pair is chosen because it has. As with the Philistine cows, the animals and the
+wood they pulled go into one fire (1 Samuel 6:14). Kings does not call the meal an offering. See
+[[The Call of Elisha]] and [[The Instruments of the Oxen - 2 Samuel 24.22 and 1 Kings 19.21]]. Source: stored WEB 1
+Samuel 6:14; 1 Kings 19:21.
