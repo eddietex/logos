@@ -37593,3 +37593,78 @@ Genesis 25:30; 7051 only 2 Kings 3:25; 7025 only 2 Kings 3:25; Isaiah 16:7, 11; 
 2:42, 4331 at 8:9). WEB from the stored books; Amos 1:1; 2:1–2; Isaiah 16:7, 11; 63:1–3; Jeremiah 14:3; 48:31, 36;
 Micah 6:7; 1 Chronicles 27:24; 2 Chronicles 19:2; 20:23; Esther 1:18 checked at bible-api.com; nothing fetched into
 `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 4.1-7 — The Widow's Oil
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 4:1–7.
+Created [[The Widow's Oil]]: *a certain woman of the wives of the sons of the prophets* (the phrase only here); her cry
+(*ṣāʿaq*, the verb of the widow's cry in Exodus 22:22–23, and of the cries brought to Elisha through his cycle); *your
+servant feared Yahweh*, *hāyâ yārēʾ ʾeṯ-YHWH*, otherwise only of Obadiah (1 Kings 18:3) and of Samaria's settlers (2
+Kings 17:32); *hannōšeh*, the creditor, against the law's limits on lending and debt service; Elisha's *What should I
+do for you?* (Elijah's question of 2:9) and *what do you have in the house?*; *ʾāsûḵ šāmen* (*ʾāsûḵ* only here); the
+empty vessels borrowed of *all your neighbors* (*šāʾal* with *šāḵēn* only here and Exodus 3:22); *ʾal-tamʿîṭî* and the
+manna's *māʿaṭ*; the shut door (*sāḡar* + *deleṯ* + *baʿaḏ*, five verses); *yāṣaq*, Elisha's own verb at 3:11; *the oil
+stood*, *ʿāmaḏ*, the Jordan's verb; Elisha *the man of God* for the first time; *nəšî*, *debt*, only here; the debt paid,
+not cancelled, and *the rest* to live on (*yāṯar*, again at 4:43–44).
+
+New: person [[Prophet's Widow (of Elisha's time)]]; connections
+[[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]] (`verbal-parallel`),
+[[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]] (`verbal-parallel`),
+[[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]] (`motif`), and
+[[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]] (`thread`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes The Poor and the Vulnerable, Slavery and
+Servitude, Wealth and Possessions, The Fear of God; key people the prophet's widow and the Sons of the Prophets); people
+[[Elisha]] (new section, timeline, appears in, related people, two themes), [[Sons of the Prophets]] (the 4:1 mention
+linked; "not yet ingested" moved past 4:1; new section, timeline, appears in, related people, theme),
+[[Obadiah (steward of Ahab)]] (new section on the tradition; appears in; related people), and
+[[Widow of Zarephath (of Elijah's time)]] (the "Ahead and after" note; appears in; related people); themes
+[[The Poor and the Vulnerable]], [[Slavery and Servitude]], [[Signs and Wonders]], [[The Fear of God]], and
+[[Wealth and Possessions]] (new section and key passage each); connections
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]] and
+[[They Are My Servants - Leviticus 25.42, 55, Nehemiah 5, and 1 Corinthians 7]] (unlinked "not yet ingested" entries
+replaced with the passage link; new section each),
+[[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]] (2 Kings 4:2 added; new section),
+[[You Shall Not Go Empty-Handed - The Plunder of Egypt]],
+[[He Who Gathered Much - Exodus 16.18 and 2 Corinthians 8.15]], and
+[[Lending Without Interest - Exodus 22.25 and the Poor Brother]] (new section each). Indexes: [[books/index|Books]]
+(2 Kings 7 / 58); people (Elisha in A–E; Obadiah, Sons of the Prophets, Widow of Zarephath revised and Prophet's Widow
+new in N–Z); connections (Ask of Your Neighbor new, Ask What I Shall Give You revised in A–C; He Who Gathered Much
+revised in D–H; Lending Without Interest revised in I–N; The Oil That Did Not Fail revised, Shut the Door new in O–S;
+They Are My Servants and You Shall Not Go Empty-Handed revised, Which of My Creditors and Your Servant Feared Yahweh new
+in T–Z); five theme rows; and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 633 passages, 593 people, 688
+places, 88 themes, 1347 connections).
+
+Judgment calls: boundary kept as planned, 4:1–7 — 4:8 opens a new story at Shunem. Title kept from the plan, *The
+Widow's Oil*, though the text never uses *ʾalmānâ* (noted on the page); no collision. The woman given a page as
+[[Prophet's Widow (of Elisha's time)]], qualified by the prophet she appears with on the model of
+[[Widow of Zarephath (of Elijah's time)]]; no pages for her two sons, her husband, or the creditor (all on her page). No
+place page: no place is named. [[God]] not revised, as for the last several pericopes. Themes chosen: The Poor and the
+Vulnerable, Slavery and Servitude, Wealth and Possessions, Signs and Wonders, The Fear of God. Linked from new pages
+but not revised: [[Noah and the Flood]], [[Ehud and Eglon]], [[The Burning Bush]], [[Elijah and Obadiah]], and the law
+passages cited. [[Noah and the Flood]] already notes *baʿădô* at 2 Kings 4:4–5; left as is.
+
+Flagged, recorded, and left open: whether the creditor's claim was the six years' service the law allowed (Exodus 21:2;
+Deuteronomy 15:12) or the slavery Leviticus 25:39–42 forbids — the text does not say, and does not call him wicked.
+Reported, not adopted: the Jewish tradition (recalled, not checked; Josephus and the Targum not consulted) that the
+husband was Obadiah, in debt from feeding the hundred prophets; *ʾāsûḵ* as a flask of anointing oil; the vessels
+returned full to the neighbors.
+
+Translation notes, not contradictions between pages: Ketiv *-kî* suffixes with Qere *-k* at 4:2 (*lky*), 4:3
+(*šknky*), and 4:7 (*nšyky*, *bnyky*), and Ketiv *myṣqt* / Qere *môṣāqeṯ* at 4:5; the WEB follows the Qere. WEB Exodus
+22:22–25 is WLC 22:21–24.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 802 with 1121 and 5030 only 2 Kings 4:1 and Jeremiah 43:6
+(the phrase *wives of the sons of the prophets* only 2 Kings 4:1); 1961 directly before 3372/3373, then *ʾeṯ* and
+3068, only 1 Kings 18:3; 2 Kings 4:1; 17:32; 5383 in twelve verses (Exodus 22:24; Deuteronomy 15:2; 24:10, 11; 2 Kings
+4:1; Isaiah 24:2; 50:1; Jeremiah 15:10; Nehemiah 5:7, 10, 11; Psalm 109:11); 5378 at 1 Samuel 22:2; 1 Kings 8:31;
+Isaiah 24:2; Psalm 89:23; 610 only 2 Kings 4:2; 5386 only 2 Kings 4:7; 7592 with 7934 only Exodus 3:22; 2 Kings 4:3;
+3627 with 7386 only 2 Kings 4:3; 4591 in 21 verses including Exodus 16:17, 18; 5462 with 1817 and 1157 only Judges
+3:23; 2 Kings 4:4, 5, 33; Isaiah 26:20, and 5462 with 1157 also Genesis 7:16; Judges 3:22; 9:51; 1 Samuel 1:6; 2 Kings
+4:21; 5975 with 8081 only 2 Kings 4:6; Jeremiah 40:10, and with 4325 at Joshua 3:8, 13, 16 among nine; 4100 with 6213
+in 2 Kings at 2:9; 4:2, 13, 14; 8:13; 23:17; 6817 in 2 Kings at 2:12; 3:21; 4:1, 40; 6:5, 26; 8:3, 5; 7592 in 2 Kings
+at 2:9, 10; 4:3, 28; 6:5; 8:6; 3332 in Kings at 1 Kings 7:16, 24, 33, 46; 18:34; 22:35; 2 Kings 3:11; 4:4, 5, 40, 41;
+9:3, 6; 3498 in 2 Kings at 4:7, 43, 44; 20:17; *ʾîš hāʾĕlōhîm* (376 before 430) in 2 Kings at 1:9–13 (Elijah), then 4:7
+and 26 further verses for Elisha to 13:19; 7999 in Exodus 21:34–22:14. WEB from the stored books; Isaiah 24:2; 26:20;
+50:1; Jeremiah 15:10; Nehemiah 5:5, 7; Psalm 109:11; Matthew 6:6; 18:25; Mark 10:51 checked at bible-api.com; nothing
+fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

@@ -13,6 +13,8 @@ tags: [connection]
   what you want me to give you."*
 - [[Elijah Taken Up to Heaven]] — **2 Kings 2:9** — *Elijah said to Elisha, "Ask what I shall do for you, before I am
   taken from you." Elisha said, "Please let a double portion of your spirit be on me."*
+- [[The Widow's Oil]] — **2 Kings 4:2** — *Elisha said to her, "What should I do for you? Tell me: what do you have in
+  the house?"* Stored WEB.
 - **Psalm 2:8** *(not yet ingested; WEB checked)* — *Ask of me, and I will give the nations for your inheritance.*
 - **Mark 6:22–23** *(not yet ingested; WEB checked)* — *The king said to the young lady, "Ask me whatever you want, and I
   will give it to you." He swore to her, "Whatever you shall ask of me, I will give you, up to half of my kingdom."*
@@ -45,3 +47,12 @@ asks for what he needs to serve, Elisha for what he needs to succeed, and Herod'
 Sources: stored WEB 1 Kings 3:5–13; Deuteronomy 21:17. 2 Chronicles 1:7; 2 Kings 2:9; Psalm 2:8; Mark 6:22–23 checked at
 bible-api.com (`translation=web`), 2026-12-10; 2 Kings 2:9–10 since stored (2026-12-12). Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-10; occurrence claims cover those files. Mark not checked in Greek.
+
+### 2 Kings 4:2 — the offer passed on
+
+In [[The Widow's Oil]] Elisha asks a prophet's widow *mâ ʾeʿĕśeh-lāk*, *What should I do for you?* (4:2) — Elijah's
+words to him at the Jordan without the imperative *šəʾal*, *ask*. *Mâ* with *ʿāśâ* is in six verses of 2 Kings: 2:9;
+4:2, 13, 14; 8:13; 23:17. Elisha turns the open offer at once into a second question, *what do you have in the
+house?*, and the gift is made from her own pot of oil. He puts it to the Shunammite in another form, *What is to be done
+for you?* (4:13). Elijah's offer was to a successor; Elisha's are to two women of Israel in want. Source: stored WEB 2
+Kings 2:9; 4:2, 13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

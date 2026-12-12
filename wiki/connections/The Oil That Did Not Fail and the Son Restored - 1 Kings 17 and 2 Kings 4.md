@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Widow of Zarephath]] — **1 Kings 17:8–24** — Elijah, a widow's jar of meal and jar of oil that do not fail,
   and her son revived in the upper room (stored WEB)
-- **2 Kings 4:1–7** *(not yet ingested; WEB checked)* — Elisha and a prophet's widow: *a pot of oil* poured into
+- [[The Widow's Oil]] — **2 Kings 4:1–7** — Elisha and a prophet's widow: *a pot of oil* poured into
   borrowed containers until *the oil stopped flowing*
 - **2 Kings 4:8–37** *(not yet ingested; WEB checked)* — Elisha and the Shunammite: a roof room with *a bed*, a son
   promised, dead, laid *on the man of God's bed*, and revived
@@ -60,3 +60,16 @@ Sources: stored WEB 1 Kings 17:8–24; 18:42. WEB 2 Kings 4:1–37; Luke 7:11–
 (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files,
 2026-12-11: *ʿăliyyâ* (5944) with *miṭṭâ* (4296) only 1 Kings 17:19; 2 Kings 4:10; *māḏaḏ* (4058) in the hitpolel only
 1 Kings 17:21; *gāhar* (1457) only 1 Kings 18:42; 2 Kings 4:34, 35.
+
+### 2 Kings 4:1–7 now ingested
+
+The first half of Elisha's pair is ingested in [[The Widow's Oil]]. Read beside Zarephath, it differs in four ways the
+table above does not show. The supply's end is set differently: Zarephath's jars last *until the day that Yahweh sends
+rain* (1 Kings 17:14), and this oil stops when *There isn't another container* (2 Kings 4:6) — the limit is the borrowing,
+not the oil. The oil is for selling, not eating: *sell the oil, and pay your debt; and you and your sons live on the
+rest* (4:7). The prophet is absent: Elijah ate at the widow's table; Elisha sends the widow home to *shut the door* and
+is not there when the oil flows (4:4–5). And the confession is moved: the widow of Zarephath ends by calling Elijah *a
+man of God* (17:24); here the narrator gives Elisha the title for the first time as she comes back to him (4:7). Both
+widows begin from *a little oil* — *ʾāsûḵ šāmen*, a noun in the WLC only at 4:2, and the *ṣappaḥaṯ* of 1 Kings 17:12.
+See [[Prophet's Widow (of Elisha's time)]]. Source: stored WEB 1 Kings 17:12–24; 2 Kings 4:1–7. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -49,8 +49,9 @@ recognition after seeing what Israel's God has done. See
 
 Jesus makes her the instance of a prophet sent beyond Israel: *Elijah was sent to none of them, except to Zarephath,
 in the land of Sidon, to a woman who was a widow* (Luke 4:26). Hebrews counts her with those who by faith *received
-their dead by resurrection* (Hebrews 11:35). The Shunammite of 2 Kings 4 plays her part again for Elisha, but is not a
-widow. See [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB
+their dead by resurrection* (Hebrews 11:35). Elisha's first story of provision is for a widow in Israel, a prophet's, whose *pot of oil* fills borrowed vessels and
+pays her husband's debt ([[The Widow's Oil]], 2 Kings 4:1–7); the Shunammite of 2 Kings 4 plays her part again for
+Elisha, but is not a widow. See [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]]. Source: stored WEB
 Deuteronomy 10:18; 14:29; 1 Kings 17:8–24; 18:10. WEB Luke 4:25–27; Hebrews 11:35; 2 Kings 4:1–37; 5:15 checked at
 bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
@@ -73,6 +74,7 @@ bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 20
 - [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]]
 - [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]] — Luke 4:26
 - [[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]]
+- [[The Widow's Oil]] — 2 Kings 4:2; the other widow of Kings who begins from a little oil
 
 ## Related people
 
@@ -85,6 +87,7 @@ bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 20
 - [[The Medium of Endor]] — the only other woman in Samuel–Kings called *baʿălaṯ* (1 Samuel 28:7)
 - [[Naomi]] — the widow whose *restorer of life* uses the words of Elijah's prayer (Ruth 4:15)
 - [[Obadiah (steward of Ahab)]] — the only other speaker of the oath *As Yahweh your God lives*, also to Elijah (18:10)
+- [[Prophet's Widow (of Elisha's time)]] — Elisha's widow, an Israelite, with *a pot of oil* (2 Kings 4:2)
 
 ## Themes associated
 

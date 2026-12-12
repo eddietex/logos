@@ -347,6 +347,16 @@ second half. See [[The Campaign Against Moab]],
 [[Red as Blood - Genesis 25.30, 2 Kings 3.22, and Isaiah 63.1-2]]. Source: stored WEB Exodus 7:20; 1 Kings 18:45; 2
 Kings 3:16–22.
 
+### Oil until the vessels ran out — 2 Kings 4:2–6
+
+A wonder with no witness but a family. From *a pot of oil*, poured behind a shut door into every vessel the
+neighbors would lend, the oil runs *when the containers were full* and stops at *There isn't another container* (4:6);
+*wayyaʿămōḏ haššāmen*, *the oil stood*, with the verb of the Jordan's waters (Joshua 3:16). The prophet is not
+present. Elijah's jars lasted until the rain (1 Kings 17:14); this oil lasts until the vessels. See
+[[The Widow's Oil]], [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]], and
+[[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]. Source: stored WEB Joshua 3:16; 1
+Kings 17:14–16; 2 Kings 4:2–6.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -470,6 +480,7 @@ Kings 3:16–22.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:20–22; salt thrown into the spring; *the waters were healed to this day*.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:24; two bears come out of the woods at the curse.
 - [[The Campaign Against Moab]] — 2 Kings 3:16–22; water without wind or rain; the water *red as blood*.
+- [[The Widow's Oil]] — 2 Kings 4:2–6; oil poured into borrowed vessels until there is no other.
 
 ## Related themes
 

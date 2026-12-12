@@ -52,3 +52,12 @@ this pass).
 
 See [[Manna and Quail]], [[Wealth and Possessions]], and
 [[The God Who Has Fed Me - The First Time God Is a Shepherd]].
+
+### 2 Kings 4:3 — *Don't borrow just a few*
+
+*Māʿaṭ*, *be few*, *make few*, is the verb of Exodus 16:17–18's *some less* and *he who gathered little*. Elisha uses it
+to a prophet's widow, *ʾal-tamʿîṭî*, *don't make few*, of the empty vessels she is to borrow (2 Kings 4:3), and the oil
+fills every one and stops when there is no other (4:6). The manna came out to an omer however much was gathered; the oil
+comes out to exactly what was gathered. Both put the measure in the gatherers' hands and the supply in Yahweh's. See
+[[The Widow's Oil]]. Source: stored WEB Exodus 16:16–18; 2 Kings 4:3–6. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12: *māʿaṭ* (4591) in 21 verses, among them Exodus 16:17, 18 and 2 Kings 4:3.

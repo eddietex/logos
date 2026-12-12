@@ -136,3 +136,9 @@ See [[Fugitives, Interest, Vows, and a Neighbor's Produce]]. Source: stored WEB 
 - It belongs with the theme [[The Poor and the Vulnerable]] and with
   [[Bread to the Hungry and Clothing to the Naked - Job 22.6-9, Job 31, and Matthew 25]], which
   traces the pledge law beside it.
+
+**2 Kings 4:1 now ingested**, in [[The Widow's Oil]]. *Hannōšeh*, *the creditor*, is Exodus 22:25's word (WLC
+22:24), *you shall not be to him as a creditor*, and in 2 Kings it comes for a dead prophet's two children. The thread of
+the word through its twelve WLC verses is traced on
+[[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]]. Source: stored WEB
+Exodus 22:25; 2 Kings 4:1, 7. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

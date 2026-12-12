@@ -672,6 +672,17 @@ the instance of Yahweh's care passing beyond Israel's own widows (Luke 4:25–26
 [[The Widow of Zarephath]] and [[Widow of Zarephath (of Elijah's time)]]. Source: stored WEB 1 Kings 17:8–24.
 Deuteronomy 10:18.
 
+### A prophet's widow and the creditor — 2 Kings 4:1–7
+
+The widow, the fatherless, and the debtor in one household. *Your servant my husband is dead … the creditor has come
+to take for himself my two children to be slaves* (4:1). The law had promised that Yahweh would hear the widow's cry
+(Exodus 22:22–23), forbidden Israel to be *as a creditor* to the poor (22:25), and limited debt service; here the cry
+goes to Elisha. She has nothing *except a pot of oil*; her neighbors' empty vessels and her sons' hands do the rest, and
+the oil pays the debt with something left to live on (4:2–7). Beside Zarephath's widow, a foreigner kept alive with a
+prophet, this one is an Israelite kept free. See [[The Widow's Oil]], [[Prophet's Widow (of Elisha's time)]], and
+[[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]]. Source: stored WEB
+Exodus 22:22–25; 1 Kings 17:8–16; 2 Kings 4:1–7.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -799,6 +810,7 @@ Deuteronomy 10:18.
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:16–18; two prostitutes, no witness, heard by the king.
 - [[Nadab and Baasha of Israel]] — 1 Kings 16:2; *I exalted you out of the dust*.
 - [[The Widow of Zarephath]] — 1 Kings 17:9–24; a foreign widow at her last meal; her only son revived.
+- [[The Widow's Oil]] — 2 Kings 4:1–7; a prophet's widow, her two sons, and the creditor; the debt paid in oil.
 
 ## Related themes
 

@@ -682,6 +682,16 @@ God* and *saved the baby boys alive* (Exodus 1:17), the fear of God is shown as 
 hostile king. See [[Elijah and Obadiah]] and [[Obadiah (steward of Ahab)]]. Source: stored WEB Exodus 1:17; 1 Kings
 18:3–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *You know that your servant feared Yahweh* — 2 Kings 4:1
+
+The fear of Yahweh pleaded as a claim. A prophet's widow brings it to Elisha first among her reasons, before the debt:
+*your servant feared Yahweh*, *hāyâ yārēʾ ʾeṯ-YHWH* (4:1), words in that order in the WLC only of Obadiah (1 Kings
+18:3), of her husband, and of the peoples of Samaria who *feared Yahweh, and also served their own gods* (2 Kings
+17:32–33). His fear did not keep him from debt or his sons from the creditor; the text does not explain that, and
+answers the claim with oil. See [[The Widow's Oil]] and
+[[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]]. Source: stored WEB 1 Kings 18:3, 12; 2 Kings 4:1;
+17:32–34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -986,6 +996,7 @@ hostile king. See [[Elijah and Obadiah]] and [[Obadiah (steward of Ahab)]]. Sour
   your people Israel*.
 - [[Elijah and Obadiah]] — 1 Kings 18:3, 12; *Obadiah feared Yahweh greatly*; *I, your servant, have feared Yahweh
   from my youth*.
+- [[The Widow's Oil]] — 2 Kings 4:1; *You know that your servant feared Yahweh*.
 
 ## Related themes
 

@@ -144,3 +144,11 @@ counted above (lemma search; Job was not in this file set). Source: stored WEB 1
 nothing in hand is here a weapon's praise: the sword came back from battle full. It is the sword Saul fell on (1 Samuel
 31:4). Source: stored WEB Exodus 3:21; 23:15; 1 Samuel 31:4; 2 Samuel 1:22. Hebrew WLC (OpenScriptures morphhb),
 2026-11-30.
+
+**2 Kings 4:3 is now ingested**, in [[The Widow's Oil]]. *Šāʾal*, *ask*, with *šāḵēn*, *neighbor*, stands in a WLC verse
+only at Exodus 3:22 and 2 Kings 4:3. Elisha tells a prophet's widow, *Go, borrow empty containers from of all your
+neighbors* — *kēlîm rēqîm*, vessels with nothing in them, where Israel's women asked for *kəlê ḵesep̄ ûḵəlê zāhāḇ* so as
+not to go out *rêqām* (3:21–22). The emptiness she gathers is the measure of the oil she is given, and the oil buys her
+sons out of slavery. Kings says nothing of the vessels' return. See
+[[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]]. Source: stored WEB Exodus 3:21–22; 2 Kings 4:1–7. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.

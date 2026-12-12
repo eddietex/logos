@@ -138,6 +138,20 @@ they cause is flagged against his *deliver the Moabites into your hand*. See [[T
 [[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]]. Source: stored WEB 1 Kings 18:15, 33,
 46; 2 Kings 3:11–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *What should I do for you?* — 2 Kings 4:1–7
+
+A prophet's widow cries to him that the creditor is coming for her two sons (4:1), and he asks her the question Elijah
+asked him at the Jordan, *mâ ʾeʿĕśeh-lāk*, *What should I do for you?* (4:2; 2:9), and then a second: *what do you
+have in the house?* From a pot of oil he gives three commands — borrow empty vessels, *not … just a few*; shut the door
+on yourself and your sons; pour — and he is not present when they are carried out (4:3–5). *Yāṣaq*, the verb of his own
+service to Elijah (3:11), is now hers. When she comes back he is called *the man of God* for the first time, Elijah's
+title in 1:9–13 and his own in twenty-six more verses to 13:19, and his last word settles the debt by paying it: *Go,
+sell the oil, and pay your debt; and you and your sons live on the rest* (4:7). He does not pray aloud, touch the oil,
+or rebuke the creditor. See [[The Widow's Oil]],
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]], and
+[[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]. Source: stored WEB 2 Kings 1:9–13;
+2:9; 3:11; 4:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -161,6 +175,8 @@ He tells Hazael he will be king over Syria
 - Named by a servant as *who poured water on the hands of Elijah*; refuses Jehoram, speaks for Jehoshaphat's sake;
   calls for a musician; prophesies water without rain and Moab's defeat, both fulfilled — 2 Kings 3:11–25,
   [[The Campaign Against Moab]]
+- Asked by a prophet's widow for help against a creditor; *What should I do for you?*; the oil poured into borrowed
+  vessels; first called *the man of God*; *Go, sell the oil, and pay your debt* — 2 Kings 4:1–7, [[The Widow's Oil]]
 
 ## Appears in
 
@@ -203,6 +219,10 @@ He tells Hazael he will be king over Syria
 - [[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]]
 - [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]
 - [[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]]
+- [[The Widow's Oil]] — 2 Kings 4:1–7; *What should I do for you?*; the borrowed vessels and the shut door; *the man
+  of God*.
+- [[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]
+- [[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]]
 
 ## Related people
 
@@ -215,6 +235,7 @@ He tells Hazael he will be king over Syria
 - [[Jehoram (son of Ahab)]] and [[Jehoshaphat (son of Asa)]] — the king he will not look at, and the king for whose
   sake he speaks (2 Kings 3:13–14)
 - [[Mesha (king of Moab)]] — the king whose land his word gives into the kings' hand (3:18)
+- [[Prophet's Widow (of Elisha's time)]] — who cries to him against the creditor, and to whom he gives the oil (4:1–7)
 
 ## Themes associated
 
@@ -234,3 +255,5 @@ He tells Hazael he will be king over Syria
 - [[Judgment]]
 - [[Language and Speech]]
 - [[War]]
+- [[The Poor and the Vulnerable]]
+- [[Wealth and Possessions]]

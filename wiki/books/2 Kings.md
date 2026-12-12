@@ -115,6 +115,20 @@ deliver the Moabites into your hand* (3:18), and the felled trees against Deuter
 [[Sheep Breeder - 2 Kings 3.4, Amos 1.1, and 2.1]], and
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]].
 
+[[The Widow's Oil]] (4:1–7) is the first of the Elisha stories with no king in them, and no town or date. *A
+certain woman of the wives of the sons of the prophets* — the phrase only here — cries to Elisha that her husband is
+dead, that *your servant feared Yahweh*, in the words used of Obadiah (1 Kings 18:3, 12), and that *the creditor has
+come to take for himself my two children to be slaves* (4:1). *What should I do for you?* is Elijah's question of 2:9
+in Elisha's mouth; *what do you have in the house?* finds *a pot of oil* (4:2). She borrows *empty containers* from all
+her neighbors — *šāʾal* with *šāḵēn* otherwise only of Israel's women asking the Egyptians, Exodus 3:22 — shuts the
+door on herself and her sons, and pours; *There isn't another container. Then the oil stopped flowing* (4:3–6). For
+the first time Elisha is *the man of God*: *Go, sell the oil, and pay your debt; and you and your sons live on the
+rest* (4:7). The debt is paid, not cancelled, and the prophet is not in the room. See
+[[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]],
+[[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]],
+[[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]], and
+[[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -145,7 +159,7 @@ merge, or reorder them freely.
 - [x] [[Elisha Mocked at Bethel]] — 2 Kings 2:23–25
 - [x] [[Jehoram King of Israel]] — 2 Kings 3:1–3
 - [x] [[The Campaign Against Moab]] — 2 Kings 3:4–27
-- [ ] The Widow's Oil — 2 Kings 4:1–7
+- [x] [[The Widow's Oil]] — 2 Kings 4:1–7
 - [ ] The Shunammite's Son — 2 Kings 4:8–37
 - [ ] Death in the Pot — 2 Kings 4:38–41
 - [ ] A Hundred Men Fed — 2 Kings 4:42–44
@@ -211,6 +225,10 @@ merge, or reorder them freely.
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27)
 - [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
+- [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1)
+- [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
+- [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7)
+- [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -226,6 +244,8 @@ merge, or reorder them freely.
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
+- [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
+- [[Sons of the Prophets]] — the companies at Bethel and Jericho (2:3–18); one of them dead in debt (4:1)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)

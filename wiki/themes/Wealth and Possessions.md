@@ -1200,6 +1200,17 @@ not recovered by the one king who tries the same route. See [[Jehoshaphat King o
 [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]. Source: stored WEB 1 Kings 5:6;
 9:26–28; 22:48–49.
 
+### *Go, sell the oil, and pay your debt* — 2 Kings 4:1–7
+
+A household's whole estate is *a pot of oil* (4:2) against a debt that will cost two sons. The remedy runs through the
+ordinary economy: vessels borrowed from neighbors, oil sold, a creditor paid, *the rest* lived on (4:3–7). *Nəšî*,
+*debt*, is in the WLC only at 4:7, from the root of *nōšeh*, *creditor* (4:1); *šallmî*, *pay*, is the restitution
+verb of Exodus 22. The debt is not cancelled, as the year of release would cancel it (Deuteronomy 15:2); it is paid,
+and the family keeps the surplus. See [[The Widow's Oil]],
+[[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]], and
+[[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]]. Source: stored WEB Exodus 22:1–15; Deuteronomy 15:2; 2 Kings
+4:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1569,6 +1580,7 @@ not recovered by the one king who tries the same route. See [[Jehoshaphat King o
 - [[The Call of Elisha]] — 1 Kings 19:19–21; twelve yoke of oxen; one yoke killed and given to the people.
 - [[The Death of Ahab]] — 1 Kings 22:39; *the ivory house which he built, and all the cities that he built*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:48–49; *ships of Tarshish to go to Ophir for gold*, wrecked in port.
+- [[The Widow's Oil]] — 2 Kings 4:1–7; a pot of oil, borrowed vessels, the debt paid and *the rest* to live on.
 
 ## Related themes
 

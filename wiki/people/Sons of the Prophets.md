@@ -8,8 +8,8 @@ tags: [person]
 A group page for *the sons of the prophets*, *bənê hannəḇîʾîm*, the prophetic company of the northern kingdom in the
 days of Ahab and Elisha. *Sons* here marks membership, not descent. In the WLC the phrase is found at 1 Kings 20:35 and
 nine times in 2 Kings (2:3, 5, 7, 15; 4:1, 38; 5:22; 6:1; 9:1), all in the Elijah and Elisha narratives. Their
-companies are placed at Bethel (2 Kings 2:3) and at Jericho (2:5), and one of them has a widow and children (4:1).
-Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 2:15 are not yet ingested.
+companies are placed at Bethel (2 Kings 2:3) and at Jericho (2:5), and one of them has a widow and children (4:1, [[The Widow's Oil]]).
+Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 4:1 are not yet ingested.
 
 Unqualified, because the phrase names one recurring company within one narrative span and no other page shares the
 name. The earlier *band of prophets* and *company of the prophets* of Samuel's time use different words (*ḥeḇel
@@ -58,6 +58,16 @@ company's first correction from its new head. Not they but *the men of the city*
 [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]. Source: stored WEB 2 Kings 2:15–19. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *A certain woman of the wives of the sons of the prophets* — 2 Kings 4:1
+
+The company had families. One of its men has died, leaving *a certain woman of the wives of the sons of the prophets*
+— the phrase in the WLC only here — and two children, whom a creditor is coming to take as slaves (4:1). His widow
+calls him *your servant* to Elisha and says *you know that your servant feared Yahweh*, the words used of Obadiah, who
+hid a hundred of Yahweh's prophets (1 Kings 18:3–4, 12). Nothing says the company could pay its own debts or support
+its widows; she goes to its head. See [[The Widow's Oil]], [[Prophet's Widow (of Elisha's time)]], and
+[[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]]. Source: stored WEB 1 Kings 18:3–13; 2 Kings 4:1–7.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - One of them asks his fellow to strike him, and condemns Ahab with a parable — 1 Kings 20:35–42,
@@ -66,6 +76,7 @@ company's first correction from its new head. Not they but *the men of the city*
   Jordan — 2 Kings 2:3–7, [[Elijah Taken Up to Heaven]]
 - The company at Jericho confesses *The spirit of Elijah rests on Elisha* and bows to him; presses him to let fifty men
   search for Elijah, who search three days and do not find him — 2 Kings 2:15–18, [[Elisha Heals the Waters of Jericho]]
+- One of them dies in debt; his widow cries to Elisha against the creditor — 2 Kings 4:1, [[The Widow's Oil]]
 
 ## Appears in
 
@@ -75,6 +86,8 @@ company's first correction from its new head. Not they but *the men of the city*
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–18; *The spirit of Elijah rests on Elisha*; the three-day search.
 - [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]
 - [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
+- [[The Widow's Oil]] — 2 Kings 4:1; *a certain woman of the wives of the sons of the prophets*.
+- [[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]]
 
 ## Related people
 
@@ -84,9 +97,11 @@ company's first correction from its new head. Not they but *the men of the city*
 - [[Elisha]] — with whom the company is chiefly associated in 2 Kings; told twice that his master will be taken (2:3, 5);
   confessed by them to bear Elijah's spirit, and bowed to (2:15)
 - [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets (18:4)
+- [[Prophet's Widow (of Elisha's time)]] — the widow of one of them (4:1)
 
 ## Themes associated
 
 - [[Prophecy and Vision]]
 - [[Seeing and Being Seen]]
 - [[The Spirit of God]]
+- [[The Poor and the Vulnerable]]

@@ -12,8 +12,7 @@ tags: [connection]
   shall not be sold as slaves."* — [[The Poor Brother and Redemption from Service]]
 - **Leviticus 25:55** — *"For to me the children of Israel are servants; they are my servants whom
   I brought out of the land of Egypt."*
-- **2 Kings 4:1** — *"the creditor has come to take for himself my two children to be slaves"*
-  *(not yet ingested)*
+- [[The Widow's Oil]] — **2 Kings 4:1** — *"the creditor has come to take for himself my two children to be slaves"*
 - **Nehemiah 5:5, 8** — *"we bring our sons and our daughters into bondage to be servants"*; *"We,
   after our ability, have redeemed our brothers the Jews that were sold to the nations; and would
   you even sell your brothers, and should they be sold to us?"* *(not yet ingested)*
@@ -62,3 +61,10 @@ The thread gives a theological reason for release that is not sentiment: **a per
 by someone who does not own him.** See [[Slavery and Servitude]], [[Redemption]],
 [[With Harshness - Exodus 1.13-14 and Leviticus 25]], and
 [[The Hebrew Servant Goes Free - Exodus 21, Deuteronomy 15, and Jeremiah 34]].
+
+**2 Kings 4:1 is now ingested**, in [[The Widow's Oil]]. *Laʿăḇāḏîm*, *to be slaves*, is the word Leviticus 25:42
+forbids for Yahweh's servants, said by the widow of a man who *feared Yahweh*. The text does not say whether the
+creditor's claim was lawful (six years' service, Exodus 21:2, Deuteronomy 15:12) or the slavery Leviticus forbids; it
+ends the threat by paying the debt. See
+[[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]]. Source: stored WEB
+Exodus 21:2; Leviticus 25:39–42; Deuteronomy 15:12; 2 Kings 4:1–7.

@@ -658,6 +658,16 @@ labor*, whom they stone (12:18). See [[The Kingdom Divided]],
 [[Burden Bearers - Genesis 49.15, Exodus 1.11, 1 Kings 5.15, and Psalm 81.6]]. Source: stored WEB 1 Kings 12:1–24.
 Stored WEB Exodus 1:14; 6:9; Deuteronomy 26:6.
 
+### *To take for himself my two children to be slaves* — 2 Kings 4:1
+
+Debt slavery in Israel, of a prophet's children. The creditor comes for *two children … laʿăḇāḏîm*, *to be slaves*
+(4:1). The law allowed a Hebrew to serve six years for debt and go free (Exodus 21:2; Deuteronomy 15:12) but forbade a
+poor brother to serve *as a slave*, *for they are my servants* (Leviticus 25:39–42). The text does not say which the
+creditor intends, and ends the threat by paying him. See [[The Widow's Oil]],
+[[They Are My Servants - Leviticus 25.42, 55, Nehemiah 5, and 1 Corinthians 7]], and
+[[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]]. Source: stored WEB Exodus 21:2; Leviticus 25:39–42;
+Deuteronomy 15:12; 2 Kings 4:1–7.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -984,6 +994,7 @@ Stored WEB Exodus 1:14; 6:9; Deuteronomy 26:6.
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:13–16; a levy *out of all Israel*; the *mas* laid on Israel.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–23; *a levy of bondservants*; *of the children of Israel Solomon made no bondservants*.
 - [[The Kingdom Divided]] — 1 Kings 12:4, 7, 18; *the hard service of your father*; Adoram stoned.
+- [[The Widow's Oil]] — 2 Kings 4:1, 7; *my two children to be slaves*; the debt paid.
 
 ## Related themes
 
