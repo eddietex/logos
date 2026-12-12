@@ -77,5 +77,15 @@ The first of the *other uses* listed above is now ingested. *Wəḵilkəlû ʾe�
 provided food for the king and his household* (4:7), and again *those officers provided food for king Solomon* (4:27;
 WLC 5:7). In Joseph, Ruth, and Barzillai one person sustains another in famine, flight, or old age; here a nation, by a
 monthly roster, sustains a king in plenty. Two chapters on, the verb returns to need: ravens and a widow *sustain*
-Elijah (17:4, 9; not yet ingested). See [[Solomon's Officials and Provisions]] and [[Solomon's Twelve Officers]].
+Elijah (17:4, 9; see below). See [[Solomon's Officials and Provisions]] and [[Solomon's Twelve Officers]].
 Source: stored WEB 1 Kings 4:7, 27. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### *I have commanded the ravens to feed you there* — 1 Kings 17:4, 9
+
+*Wəʾeṯ-hāʿōrəḇîm ṣiwwîṯî ləḵalkelḵā šām*, *I have commanded the ravens to feed you there* (17:4), and five verses
+later *I have commanded a widow there to sustain you*, *ləḵalkəleḵā* (17:9, stored WEB; not yet ingested). The verb
+that under Solomon described a nation provisioning its king (4:7, 27) now describes birds and a foreign widow
+provisioning a prophet in a drought, as it described Joseph in a famine. Obadiah, Ahab's own steward, will *feed*
+Yahweh's hidden prophets *with bread and water* with the same verb (18:4, 13, stored WEB). See
+[[Elijah Fed by Ravens]] and [[Elijah the Tishbite]]. Source: stored WEB 1 Kings 4:7, 27; 17:4, 9; 18:4, 13. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-11.

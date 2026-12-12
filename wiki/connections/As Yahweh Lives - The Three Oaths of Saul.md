@@ -101,3 +101,7 @@ Yahweh lives, you have been upright* (29:6, WLC). It is not one of Saul's oaths 
 above, but it stands beside the last of them. Saul swore by Yahweh's life to shield a medium; a Philistine king swears
 by it to vouch for a man who has been deceiving him (27:8–12). See [[The Philistines Send David Away]]. Source: stored
 WEB 1 Samuel 27:8–12; 28:10; 29:6. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+**Later: a servant's clause.** Elijah swears the same formula to Ahab with a clause Saul never used: *As Yahweh, the
+God of Israel, lives, before whom I stand* (1 Kings 17:1). See [[Elijah Fed by Ravens]] and
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]].

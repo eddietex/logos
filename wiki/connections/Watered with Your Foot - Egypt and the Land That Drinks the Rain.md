@@ -36,9 +36,10 @@ The conditional rain has a history in the stored text. Leviticus 26:4 promises "
 their season" for obedience, and 26:19 threatens a sky "like iron". Deuteronomy 11:14, 17 gives
 the same pair as the early and late rain and a shut sky. Deuteronomy 28:12 and 23–24 expand
 both sides: Yahweh's "good treasure in the sky" for blessing, and a sky of brass and rain of
-"powder and dust" for curse. Its blessing section (28:1–14) is now ingested; the curses remain ahead. Later narratives of
-withheld rain, such as Elijah's drought in 1 Kings 17–18, are named here only by reference.
-They are not quoted, because those books are not yet stored.
+"powder and dust" for curse. Its blessing section (28:1–14) is now ingested; the curses remain ahead. Elijah's drought,
+*there shall not be dew nor rain these years* (1 Kings 17:1), is now ingested in
+[[Elijah Fed by Ravens]]; see
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]].
 
 Sources: stored WEB Deuteronomy 11:6–17, 28:12, 23–24; Genesis 13:10; Numbers 16:12–14;
 Leviticus 26:4, 19. No source-language claim is made.

@@ -227,7 +227,7 @@ them (Judges 11:1–11), and where the *shibboleth* test is administered at the 
 **a dialect boundary within Israel, three hundred miles and several centuries from the language
 boundary Genesis 31 records on the same hills.**
 
-It is **Elijah's country** — *"Elijah the Tishbite, of the inhabitants of Gilead"* (1 Kings 17:1) —
+It is **Elijah's country** ([[Elijah the Tishbite]]) — *"Elijah the Tishbite, of the inhabitants of Gilead"* (1 Kings 17:1) —
 and it is where David goes when Absalom takes Jerusalem (2 Samuel 17:22–24). **Jeremiah asks *"is
 there no balm in Gilead?"*** (Jeremiah 8:22), from the resin the caravans in Genesis 37:25 are
 already carrying down to Egypt; **Amos opens his oracles against Damascus with a charge about
@@ -250,6 +250,15 @@ Gilead is divided among [[Solomon's Twelve Officers]]: *Ben Geber, in Ramoth Gil
 in Gilead* (4:13), and *Geber the son of Uri, in the land of Gilead, the country of Sihon king of the Amorites and of Og
 king of Bashan; and he was the only officer who was in the land* (4:19). Whether *the land* of 4:19 is Gilead or Judah
 is not decided. Source: stored WEB 1 Kings 4:13, 19.
+
+### *One of the settlers of Gilead* — 1 Kings 17:1
+
+[[Elijah the Tishbite]] is introduced as *mittōšāḇê gilʿāḏ*, *of the settlers of Gilead* (17:1). *Tôšāḇ* is a resident
+without land of his own, the word of Genesis 23:4 and Leviticus 25:23, and it is used nowhere else in Kings; as the
+WEB reads it, the prophet is a sojourner in the land east of the Jordan. The Greek reads *from Tishbe of Gilead*
+(recalled, not checked). Elijah is sent *eastward* to the brook Cherith *before the Jordan* (17:3), but the text does
+not say it is in Gilead. See [[Elijah Fed by Ravens]] and [[A Stranger and a Foreigner - The Sojourner's Confession]].
+Source: stored WEB Genesis 23:4; Leviticus 25:23; 1 Kings 17:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *the sons of Barzillai the Gileadite*.
@@ -303,6 +312,7 @@ is not decided. Source: stored WEB 1 Kings 4:13, 19.
 - [[The Song of Deborah]] — Judges 5:17; *Gilead lived beyond the Jordan*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; where some Hebrews flee.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13, 19; Ramoth Gilead; *the land of Gilead*.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:1; Elijah *one of the settlers of Gilead*.
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)
@@ -317,6 +327,7 @@ is not decided. Source: stored WEB 1 Kings 4:13, 19.
   never to cross to each other
 - [[Shechem (city)]] — the next place named on this journey, once the Jordan is behind him
 - [[The Ashurites]] — named after it in Ishbosheth's kingdom (2 Samuel 2:9)
+- [[The Brook Cherith]] — where Elijah, a settler of Gilead, is sent to hide, *before the Jordan* (17:3)
 
 ## Events here
 
@@ -333,4 +344,6 @@ is not decided. Source: stored WEB 1 Kings 4:13, 19.
 - Jair the Gileadite judges Israel twenty-two years; his sons hold thirty cities here — Judges 10:3–4
 - Ishbosheth made king over it by Abner — 2 Samuel 2:9, [[Ishbosheth Made King over Israel]]
 - Divided between Solomon's sixth and twelfth provisioning districts — 1 Kings 4:13, 19
+- Elijah the Tishbite, *one of the settlers of Gilead*, swears the drought to Ahab — 1 Kings 17:1,
+  [[Elijah Fed by Ravens]]
 

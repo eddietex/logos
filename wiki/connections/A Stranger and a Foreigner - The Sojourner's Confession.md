@@ -104,6 +104,16 @@ readers as *"the chosen ones who are living as foreigners in the Dispersion"* (1
 self-description Abraham used to a Hittite assembly at a city gate becomes, by the end of the canon,
 the standing description of a religious community's relation to the world it lives in.**
 
+### A settler of Gilead
+
+The noun of Genesis 23:4 and Leviticus 25:23, *tôšāḇ*, introduces Elijah: *Elijah the Tishbite, who was one of the
+settlers of Gilead*, *mittōšāḇê gilʿāḏ* (1 Kings 17:1). It is the word's only use in Kings. Abraham used it of himself
+to buy a grave; Leviticus used it of all Israel to say the land is Yahweh's; Kings uses it of the prophet who swears
+by Yahweh's life that the land will have no rain. The Greek reads the same consonants as *from Tishbe of Gilead*
+(recalled, not checked), and the wiki follows the Hebrew vowels and the WEB. See [[Elijah Fed by Ravens]] and
+[[Elijah the Tishbite]]. Source: stored WEB Genesis 23:4; Leviticus 25:23; 1 Kings 17:1. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-11.
+
 ## Significance
 
 **Four hundred shekels bought one field, and the sentence Abraham said while buying it outlasted

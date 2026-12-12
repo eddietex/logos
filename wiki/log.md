@@ -36039,3 +36039,67 @@ Asherah in one verse as listed on the Asherah connection; *kiḏḇar yhwh ʾă�
 10:18–28; 11:18; 13:6; 17:2, 16; 21:3; Ezekiel 8:17; Jeremiah 16:11; 1 Chronicles 2:21–22; Revelation 2:20 checked at
 bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book
 pages).
+
+## [2026-12-11] ingest | 1 Kings 17.1-7 — Elijah Fed by Ravens
+
+Unattended run (`/ingest auto`). Created [[Elijah Fed by Ravens]]: Elijah's entry without father, call, or sign; *the
+Tishbite* (six verses in the WLC) and *of the settlers* (*tôšāḇ*) *of Gilead*, the word of Genesis 23:4 and Leviticus
+25:23, its only use in Kings; the name *my God is Yahweh*, long form throughout 1 Kings, short form at 2 Kings 1 and
+Malachi 3:23; the oath *as Yahweh … lives, before whom I stand*, a clause only Elijah and Elisha use; *dew and rain*
+together in four verses, David's curse on Gilboa among them; the drought set beside Deuteronomy 11:16–17 and 1 Kings
+8:35 without putting the citation in the narrator's mouth; *according to my word* (only here) a verse from *Yahweh's
+word came to him*; *hide yourself*, David's verb; *ṣiwwîṯî* and *kilkēl* repeated at 17:4 and 17:9; the ravens in all
+ten WLC verses; bread, meat, morning, and evening together only here and at Exodus 16:8, 12; the brook dried up,
+*gešem* for *māṭār*. New person: [[Elijah the Tishbite]]. New place: [[The Brook Cherith]]. New connections:
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]],
+[[Neither Dew nor Rain - 2 Samuel 1.21, 1 Kings 17.1, and Job 38.28]],
+[[Meat in the Evening, Bread in the Morning - Exodus 16.8-12 and 1 Kings 17.6]], and
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]].
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people [[Ahab (son of Omri)]]
+(new section; the closing *Elijah meets him* sentence linked), [[God]] (new section and appears-in); places [[Gilead]]
+(new section; *Elijah's country* linked; appears in, related places, events), [[The Jordan]] (new section, appears in,
+related places); themes [[Prophecy and Vision]], [[Oaths and Vows]], [[Famine and Plenty]], [[Providence]],
+[[Land and Sojourning]] (new section and key passage each); connections
+[[Who Provides for the Raven - Job 38.41, Psalm 147.9, and Luke 12.24]] (passage and section: the raven that feeds),
+[[Sustain Your Old Age - Joseph's Nourishing and Ruth 4.15]] (section; *not yet ingested* note updated),
+[[A Stranger and a Foreigner - The Sojourner's Confession]] (section),
+[[Watered with Your Foot - Egypt and the Land That Drinks the Rain]] (the *named only by reference* sentence
+replaced), [[As Yahweh Lives - The Three Oaths of Saul]] (closing paragraph),
+[[Take My Life - Moses, Elijah, and Jonah]] and [[Shining on the Mountain - Moses and the Transfiguration]] (a pointer
+to the new person page each). Indexes: [[books/index|Books]] (1 Kings 37 / 50); people (Elijah the Tishbite new and
+Ahab revised in A–E; God revised in F–M); places (The Brook Cherith new; Gilead, The Jordan revised); five theme rows;
+connections (Before Whom I Stand new and As Yahweh Lives revised in A–C; Meat in the Evening and Neither Dew nor Rain
+new in I–N; The Sky Shut Up new and Sustain, A Stranger, Shining revised in O–S; Who Provides, Watered, Take My Life
+revised in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 14 complete; 613 passages, 566 people, 685 places,
+88 themes, 1277 connections).
+
+Judgment calls: boundary 17:1–7 as planned — 17:1 kept with Elijah rather than with Ahab's opening formula, because
+its speaker is the subject of 17:2–7 and its drought dries the brook; 17:8 begins a new word and a new place. Title as
+planned. Page names: `Elijah the Tishbite`, by the text's epithet as `Ahijah the Shilonite` and `Hadad the Edomite`,
+because three other men are named Elijah (1 Chronicles 8:27; Ezra 10:21, 26), none paged yet; `The Brook Cherith`,
+following `The Brook Kidron` and `The Brook Besor`, filed under B. No page for Tishbe (never named as a place in the
+Hebrew Bible) or for the ravens. Zarephath is left unlinked on the Elijah page until 17:8–24 creates it. Connection
+subtypes: `thread` for Before Whom I Stand and Neither Dew nor Rain, `typology` for Meat in the Evening,
+`prophecy-fulfillment` for The Sky Shut Up. The Psalm 74:15 pairing of *naḥal* and *yāḇēš*, the *miqqēṣ yāmîm*
+parallels, and the David-hiding verb went onto the passage page rather than into connections. The Oaths and Vows row
+in the themes index was already irregular (four cells); this pass appended to it without restructuring it.
+
+Flagged, recorded, and left open: Luke 4:25 and James 5:17 give *three years and six months*, 1 Kings 18:1 *in the
+third year*; James 5:17–18 has Elijah pray for drought and rain, 1 Kings 17:1 narrates an oath and 18:42 a posture.
+Reported, not adopted: *ʿōrəḇîm* read as Arabs or Orebites; particular wadis for Cherith; the Greek *from Tishbe of
+Gilead* and its *bread in the morning, meat in the evening*. Outside the text: Baal as a storm-god answered by a
+drought, from Ugaritic texts, recalled and not checked; Kings does not name Baal in 17:1–7.
+
+Lexical claims checked in the WLC (all 39 morphhb files): Elijah (452) in 1 Kings 17–19, 21, 2 Kings 1–3, 9–10, 2
+Chronicles 21:12, Malachi 3:23, and of other men at 1 Chronicles 8:27; Ezra 10:21, 26; short form *ʾēlîyâ* of the
+prophet at 2 Kings 1:3, 4, 8, 12; Malachi 3:23; *hattišbî* (8664) at 1 Kings 17:1; 21:17, 28; 2 Kings 1:3, 8; 9:36;
+*tôšāḇ* (8453) once in Kings; *kərîṯ* (3747) only 17:3, 5; *ʾăšer ʿāmaḏtî ləp̄ānāyw* only 1 Kings 17:1; 18:15; 2 Kings
+3:14; 5:16; *ləp̄î dəḇārî* only 17:1; *ṭal* with *māṭār* only Deuteronomy 32:2; 2 Samuel 1:21; 1 Kings 17:1; Job
+38:28; *ʿōrēḇ* (6158) in ten verses (Genesis 8:7; Leviticus 11:15; Deuteronomy 14:14; 1 Kings 17:4, 6; Job 38:41;
+Psalm 147:9; Proverbs 30:17; Song 5:11; Isaiah 34:11), with *naḥal* only 1 Kings 17:4, 6 and Proverbs 30:17; *leḥem*,
+*bāśār*, *bōqer*, *ʿereḇ* in one verse only Exodus 16:8, 12; 1 Kings 17:6; *naḥal* with *yāḇēš* only 1 Kings 17:7;
+Psalm 74:15; *miqqēṣ yāmîm* at Genesis 4:3; 2 Samuel 14:26; Jeremiah 13:6; 1 Kings 17:7; *kilkēl* (3557) at 17:4, 9;
+18:4, 13 among its other uses. WEB from the stored books; 2 Kings 1:8; 2:9; 3:14; 5:16; Psalm 74:15; 147:9; Malachi
+4:5; Luke 4:25–26; 12:24; James 5:17–18; Revelation 11:6; 2 Chronicles 7:13; Amos 4:7 checked at bible-api.com
+(`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

@@ -317,6 +317,18 @@ See [[Solomon's Prayer of Dedication]] and
 [[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]]. Source: stored WEB Deuteronomy
 11:17; 28:22; 1 Kings 8:35–40; 17:1.
 
+### *There shall not be dew nor rain* — 1 Kings 17:1–7
+
+Kings' first drought is sworn, not reported: *there shall not be dew nor rain these years, but according to my word*
+(17:1). It is the case Solomon's prayer named (8:35) and the sanction of Deuteronomy 11:17, and the text cites
+neither. In it one man is fed: ravens bring Elijah *bread and meat in the morning, and bread and meat in the evening*
+(17:6), Exodus 16's ration given whole at both times, until *the brook dried up, because there was no rain in the
+land* (17:7). *Kilkēl*, *sustain*, is again the verb (17:4), Joseph's in Egypt's famine. See [[Elijah Fed by Ravens]],
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]],
+[[Neither Dew nor Rain - 2 Samuel 1.21, 1 Kings 17.1, and Job 38.28]], and
+[[Meat in the Evening, Bread in the Morning - Exodus 16.8-12 and 1 Kings 17.6]]. Source: stored WEB Exodus 16:8, 12;
+Deuteronomy 11:17; 1 Kings 8:35; 17:1–7.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -418,6 +430,7 @@ See [[Solomon's Prayer of Dedication]] and
   lacking*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:35–40; *the sky is shut up, and there is no rain*; famine,
   pestilence, blight, mildew, locust.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:1–7; no dew nor rain; the ravens' bread and meat; the brook dried up.
 
 ## Related themes
 

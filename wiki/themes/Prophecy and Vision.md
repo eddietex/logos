@@ -493,6 +493,18 @@ Yahweh spoke. The formula's next use is for Elijah (17:16, stored WEB). In the W
 16:34; 17:16; and 2 Kings 24:2. See [[Ahab King over Israel]] and [[Joshua’s Curse on Jericho and Hiel’s Sons]].
 Source: stored WEB Joshua 6:26; 1 Kings 14:18; 15:29; 16:34; 17:16. Hebrew WLC, 2026-12-11.
 
+### *According to my word* — 1 Kings 17:1–5
+
+The first prophet of the Elijah narrative arrives without a call, a father, or a title; he calls himself *a prophet of
+Yahweh* at 18:22, and the narrator first calls him *Elijah the prophet* at 18:36. His first sentence is an oath, and
+it ends *but according to my word*, *kî ʾim-ləp̄î dəḇārî* (17:1), a phrase only here in the WLC. The next verse is
+*Then Yahweh's word came to him* (17:2): *my word* and *Yahweh's word* a verse apart, and the narrator has not said
+Yahweh sent him to Ahab. The rain returns at Yahweh's word, *I will send rain on the earth* (18:1), and at the end of
+the chapter the widow says *Yahweh's word in your mouth is truth* (17:24). Elijah obeys the word he is given in its
+own terms, *he went and did according to Yahweh's word* (17:5), as the man of God from Judah did not (13:18–24). See
+[[Elijah Fed by Ravens]] and [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]. Source: stored WEB
+1 Kings 13:18–24; 17:1–5, 24; 18:1, 36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -771,6 +783,8 @@ Source: stored WEB Joshua 6:26; 1 Kings 14:18; 15:29; 16:34; 17:16. Hebrew WLC, 
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:12; Jehu son of Hanani's word fulfilled; no prophet for Zimri, Tibni, or
   Omri.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *according to Yahweh's word, which he spoke by Joshua the son of Nun*.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:1–5; *but according to my word*; *Yahweh's word came to him*; *he went and did
+  according to Yahweh's word*.
 
 ## Related themes
 

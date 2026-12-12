@@ -31,3 +31,5 @@ question, and no one is given death. See [[Prayer]], [[Suffering]], and [[Mediat
 
 Sources: WEB of Numbers from `raw/bible/`; 1 Kings and Jonah at bible-api.com (`translation=web`), 2026-11-01, with the wider chapters
 cited by reference from memory and not re-read here. Hebrew of Numbers 11:15 from WLC (morphhb).
+
+See [[Elijah the Tishbite]] for the prophet, first ingested at [[Elijah Fed by Ravens]] (1 Kings 17:1–7).

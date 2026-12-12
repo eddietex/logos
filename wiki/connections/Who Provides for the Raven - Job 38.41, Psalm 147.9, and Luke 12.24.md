@@ -22,6 +22,8 @@ tags: [connection]
 - **Luke 12:24** — *"Consider the ravens: they don't sow, they don't reap, they have no warehouse or barn,
   and God feeds them. How much more valuable are you than birds!"*
 - **Luke 12:6–7** — the sparrows, *"Not one of them is forgotten by God"*
+- [[Elijah Fed by Ravens]] — **1 Kings 17:4, 6** — *I have commanded the ravens to feed you there*; *The ravens
+  brought him bread and meat in the morning, and bread and meat in the evening* (stored WEB)
 
 ## Analysis
 
@@ -53,6 +55,17 @@ Gospel is it turned into a promise.
 ark, which *"went back and forth"* and did not return (Genesis 8:7; see [[The Waters Recede]]). That the
 creature God is said to feed is a scavenger and an unclean one is part of the point in every passage: the
 provision is not a reward.
+
+**The raven that feeds — 1 Kings 17:4–6.**
+
+In every other passage on this page the raven is fed. At the brook Cherith it does the feeding: *I have commanded the
+ravens to feed you there* (17:4), and they bring Elijah *bread and meat in the morning, and bread and meat in the
+evening* (17:6). *Ṣiwwîṯî*, *I have commanded*, makes the ravens servants of the same God who in Job provides for
+them. The narrative does not remark that the bird is unclean (Leviticus 11:15; Deuteronomy 14:14), and does not
+compare the prophet to the raven's young; the point the other passages make by argument, it makes by event. In the WLC
+*ʿōrēḇ* stands in ten verses, and with *naḥal*, *brook* or *valley*, only here and in Proverbs 30:17, *the ravens of
+the valley*. See [[Elijah Fed by Ravens]] and [[Elijah the Tishbite]]. Source: stored WEB Leviticus 11:15; Deuteronomy
+14:14; 1 Kings 17:4–6; Proverbs 30:17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
 ## Significance
 

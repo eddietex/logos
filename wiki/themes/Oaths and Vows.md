@@ -902,6 +902,16 @@ person and not the nation. See [[Solomon's Prayer of Dedication]] and
 [[No Witness Against Her - Numbers 5, Exodus 22, and Deuteronomy 19]]. Source: stored WEB Exodus 22:11; 1 Kings
 8:31–32.
 
+### *As Yahweh … lives, before whom I stand* — 1 Kings 17:1
+
+Elijah's first words are an oath to a king: *As Yahweh, the God of Israel, lives, before whom I stand, there shall not
+be dew nor rain these years* (17:1). The formula is Saul's, David's, and Solomon's; the clause *before whom I stand*,
+a servant's phrase, is added to it in the WLC only by Elijah (17:1; 18:15) and Elisha (2 Kings 3:14; 5:16). The oath
+binds the sky, not the speaker. James reads it as a prayer, *he prayed earnestly that it might not rain* (James 5:17,
+WEB checked); Kings narrates an oath. Flagged on [[Elijah Fed by Ravens]]. See
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]] and
+[[As Yahweh Lives - The Three Oaths of Saul]]. Source: stored WEB 1 Kings 17:1; 18:15. Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1180,6 +1190,7 @@ person and not the nation. See [[Solomon's Prayer of Dedication]] and
 - [[The Death of Shimei]] — 1 Kings 2:42–43; *Didn't I adjure you by Yahweh*; *Why then have you not kept the oath of
   Yahweh*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:31–32; an oath sworn before the altar, and Yahweh asked to judge.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:1; *As Yahweh, the God of Israel, lives, before whom I stand*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

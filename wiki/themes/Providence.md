@@ -741,6 +741,17 @@ from me* (12:24). *Sibbâ* stands in the WLC only at 12:15; Chronicles has *nəs
 See [[The Kingdom Divided]] and [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored
 WEB 1 Kings 12:1–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *I have commanded the ravens to feed you there* — 1 Kings 17:4–7
+
+The word that sends Elijah into hiding promises his food in the same breath: *You shall drink from the brook. I have
+commanded the ravens to feed you there* (17:4). The raven is unclean food in both lists (Leviticus 11:15; Deuteronomy
+14:14) and the bird God feeds in Job 38:41 and Psalm 147:9; here it feeds a man, *bread and meat in the morning, and
+bread and meat in the evening* (17:6). The provision ends not because it is withdrawn but because the drought Elijah
+swore reaches the brook (17:7), and the next verse has a second command, *I have commanded a widow there to sustain
+you* (17:9, stored WEB). See [[Elijah Fed by Ravens]] and
+[[Who Provides for the Raven - Job 38.41, Psalm 147.9, and Luke 12.24]]. Source: stored WEB Leviticus 11:15;
+Deuteronomy 14:14; Job 38:41; 1 Kings 17:4–9. WEB Psalm 147:9 checked, 2026-12-11.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -969,6 +980,7 @@ WEB 1 Kings 12:1–24. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[The Death of Adonijah]] — 1 Kings 2:15; *the kingdom is turned around … for it was his from Yahweh*.
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23; *Yahweh raised up*; *God raised up*.
 - [[The Kingdom Divided]] — 1 Kings 12:15, 24; *a thing brought about from Yahweh*; *this thing is from me*.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:4–7; *I have commanded the ravens to feed you there*.
 
 ## Related themes
 

@@ -1,0 +1,70 @@
+---
+type: connection
+subtype: prophecy-fulfillment
+tags: [connection]
+---
+# The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25
+
+## Passages involved
+
+- [[Covenant Warnings and Remembered Promises]] — **Leviticus 26:19** — *I will make your sky like iron, and your soil
+  like brass* (stored WEB)
+- [[Remember His Deeds and Guard Your Hearts]] — **Deuteronomy 11:16–17** — *Be careful, lest your heart be deceived,
+  and you turn away, and serve other gods, and worship them; and Yahweh's anger be kindled against you, and he shut up
+  the sky, so that there is no rain* (stored WEB)
+- [[Curses for Disobedience]] — **Deuteronomy 28:23–24** — *Your sky that is over your head will be brass … Yahweh
+  will make the rain of your land powder and dust* (stored WEB)
+- [[Solomon's Prayer of Dedication]] — **1 Kings 8:35–36** — *When the sky is shut up, and there is no rain, because
+  they have sinned against you; if they pray toward this place … then hear in heaven … and send rain on your land*
+  (stored WEB)
+- [[Ahab King over Israel]] — **1 Kings 16:31** — *went and served Baal, and worshiped him* (stored WEB)
+- [[Elijah Fed by Ravens]] — **1 Kings 17:1, 7** — *there shall not be dew nor rain these years*; *the brook dried up,
+  because there was no rain in the land* (stored WEB)
+- **1 Kings 18:1, 41–45** — *in the third year … I will send rain on the earth*; *there was a great rain* (stored WEB;
+  not yet ingested)
+- **2 Chronicles 7:13** — *If I shut up the sky so that there is no rain* (WEB checked)
+- **Amos 4:7** — *I also have withheld the rain from you* (WEB checked)
+- **Luke 4:25–26** — *there were many widows in Israel in the days of Elijah, when the sky was shut up three years and
+  six months* (WEB checked)
+- **James 5:17–18** — *he prayed earnestly that it might not rain, and it didn't rain on the earth for three years and
+  six months* (WEB checked)
+- **Revelation 11:6** — the two witnesses *have the power to shut up the sky, that it may not rain during the days of
+  their prophecy* (WEB checked)
+
+## Analysis
+
+**The law's sequence.** Deuteronomy 11:16–17 puts two things in one sentence: *serve other gods, and worship them*,
+and *he shut up the sky*. Leviticus 26:19 and Deuteronomy 28:23–24 give the same consequence as iron and brass.
+Solomon's prayer takes Deuteronomy 11:17's words as its third case, *When the sky is shut up, and there is no rain,
+because they have sinned against you* (1 Kings 8:35), and asks that confession toward the temple bring the rain back
+(8:36).
+
+**Kings' first drought.** Kings has no drought before Elijah's. It comes in the verse after Ahab *went and served
+Baal, and worshiped him* (16:31), the two verbs of Deuteronomy 11:16. Elijah gives Ahab no reason (17:1), and the
+narrator does not cite the law. The sequence of the two chapters is the law's sequence; the wiki records it and does
+not put the citation in the narrator's mouth. Solomon's remedy — prayer toward the house in Jerusalem — is not
+available in the north, where Jeroboam's calves stand at Bethel and Dan (12:28–29); the rain returns after the contest
+on Carmel and Elijah's posture on its top (18:39–45, not yet ingested).
+
+**The New Testament's reading.** Luke and James both count the drought as *three years and six months* and both name
+it as the sky *shut up* or the rain withheld. Luke uses it to say Elijah was sent outside Israel, to a widow of Sidon
+(4:25–26); James uses it as an example of the prayer of a righteous man (5:16–18). Revelation gives the power *to shut
+up the sky* to its two witnesses (11:6), without naming Elijah.
+
+**Flagged.** 1 Kings 18:1 says Yahweh's word came *after many days … in the third year*, and gives no total for the
+drought; Luke 4:25 and James 5:17 give *three years and six months*. The two may count from different starting points
+(from the oath of 17:1, or from the move to Zarephath at 17:9), and the third year may be of Elijah's stay rather than
+of the drought; neither text says. James also says Elijah *prayed* for the drought, where 1 Kings narrates an oath
+(17:1). Both recorded, not resolved.
+
+## Significance
+
+- It shows the covenant curse of drought moving from law (Leviticus 26, Deuteronomy 11 and 28) to prayer (1 Kings 8)
+  to event (1 Kings 17–18), and then to example (Luke, James) and vision (Revelation).
+- It is the clearest case in Kings so far of the narrative enacting a sanction the law names, without saying so.
+- See [[Elijah the Tishbite]], [[Famine and Plenty]], [[Curse]],
+  [[Watered with Your Foot - Egypt and the Land That Drinks the Rain]], and
+  [[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]]. Source: stored WEB Leviticus
+  26:19; Deuteronomy 11:16–17; 28:23–24; 1 Kings 8:35–36; 12:28–29; 16:31; 17:1, 7, 9; 18:1, 39–45. WEB 2 Chronicles
+  7:13; Amos 4:7; Luke 4:25–26; James 5:16–18; Revelation 11:6 checked at bible-api.com (`translation=web`),
+  2026-12-11.

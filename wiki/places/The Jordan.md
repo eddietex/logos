@@ -430,6 +430,12 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 *They passed over the Jordan, and encamped in Aroer* (24:5): Joab's count begins on the east side and works north. See
 [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### The brook before the Jordan — 1 Kings 17:3, 5
+
+Elijah is sent to *hide yourself by the brook Cherith, that is before the Jordan* (17:3), and *lived by the brook
+Cherith that is before the Jordan* (17:5). *ʿAl-pənê hayyardēn* can mean *facing* or *east of* the river; the text
+does not settle the bank. See [[The Brook Cherith]] and [[Elijah Fed by Ravens]]. Source: stored WEB 1 Kings 17:3–5.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:8; *he came down to meet me at the Jordan, and I swore to him by Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; crossed at the start of the census.
@@ -537,6 +543,7 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 - [[The Song of Deborah]] — Judges 5:17; *Gilead lived beyond the Jordan*.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; some Hebrews cross it to Gad and Gilead.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:7; Israelites *beyond the Jordan* abandon their cities to the Philistines.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:3, 5; the brook Cherith *before the Jordan*.
 
 ## Related places
 
@@ -547,6 +554,7 @@ the family looks at and does not cross.** See [[Land and Sojourning]].
 - [[Abel Mizraim]] — located *beyond* it, twice, in the book's last chapter
 - [[Gilead]] — the highland east of it
 - [[Canaan]] — the country it bounds
+- [[The Brook Cherith]] — *before the Jordan* (1 Kings 17:3, 5)
 
 ## Events here
 

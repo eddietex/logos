@@ -666,6 +666,23 @@ Joshua's oath Yahweh's word. See [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31
 [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]], and
 [[Joshua’s Curse on Jericho and Hiel’s Sons]].
 
+[[Elijah Fed by Ravens]] (17:1–7) brings the book's fourth movement in without a formula. [[Elijah the Tishbite]],
+*one of the settlers of Gilead* — *tôšāḇ*, the law's word for a resident foreigner — says one sentence to
+[[Ahab (son of Omri)]]: *As Yahweh, the God of Israel, lives, before whom I stand, there shall not be dew nor rain
+these years, but according to my word* (17:1). He has no father, no call, and no sign; the oath's clause *before whom
+I stand* is a servant's phrase that in the WLC only he and Elisha use (17:1; 18:15; 2 Kings 3:14; 5:16). *Dew and
+rain* together recall David's curse on Gilboa (2 Samuel 1:21), and the drought itself is the law's sanction for those
+who *serve other gods, and worship them* (Deuteronomy 11:16–17) and Solomon's case of *the sky … shut up* (8:35); the
+narrator cites neither. *Then Yahweh's word came to him*: hide *by the brook Cherith, that is before the Jordan*, *I
+have commanded the ravens to feed you there*; they bring *bread and meat in the morning, and bread and meat in the
+evening*, the wilderness ration of Exodus 16:8, 12 given at both times; and *the brook dried up, because there was no
+rain in the land* (17:2–7). Flagged: Luke 4:25 and James 5:17 count *three years and six months*, where 18:1 has *in
+the third year*; James has Elijah pray, where Kings narrates an oath. See [[The Brook Cherith]],
+[[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]],
+[[Neither Dew nor Rain - 2 Samuel 1.21, 1 Kings 17.1, and Job 38.28]],
+[[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]], and
+[[Meat in the Evening, Bread in the Morning - Exodus 16.8-12 and 1 Kings 17.6]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -721,7 +738,7 @@ merge, or reorder them freely.
 - [x] [[Nadab and Baasha of Israel]] — 1 Kings 15:25–16:7
 - [x] [[Elah, Zimri, and Omri]] — 1 Kings 16:8–28
 - [x] [[Ahab King over Israel]] — 1 Kings 16:29–34
-- [ ] Elijah Fed by Ravens — 1 Kings 17:1–7
+- [x] [[Elijah Fed by Ravens]] — 1 Kings 17:1–7
 - [ ] The Widow of Zarephath — 1 Kings 17:8–24
 - [ ] Elijah and Obadiah — 1 Kings 18:1–19
 - [ ] Elijah on Mount Carmel — 1 Kings 18:20–40
@@ -977,6 +994,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   Baal; the Asherah (16:31–33)
 - [[Curse]], [[Prophecy and Vision]], and [[Birthright and the Firstborn]] — Hiel's firstborn and youngest, *according to
   Yahweh's word, which he spoke by Joshua* (16:34)
+- [[Prophecy and Vision]] and [[Oaths and Vows]] — *As Yahweh, the God of Israel, lives, before whom I stand … but
+  according to my word*; *Yahweh's word came to him* (17:1–2)
+- [[Famine and Plenty]], [[Providence]], and [[Land and Sojourning]] — no dew nor rain; the ravens' bread and meat;
+  the brook dried up; *one of the settlers of Gilead* (17:1–7)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1156,6 +1177,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Hiel]] — *the Bethelite*, who rebuilds Jericho (16:34)
 - [[Abiram (son of Hiel)]] and [[Segub (son of Hiel)]] — his firstborn and his youngest, lost at the foundation and the
   gates (16:34)
+- [[Elijah the Tishbite]] — *one of the settlers of Gilead*; swears the drought; fed by ravens at Cherith (17:1–7)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1253,3 +1275,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Samaria]] and [[House of Baal (Samaria)]] — Ahab's capital; the house of Baal and its altar (16:29, 32)
 - [[Jericho]] — rebuilt by Hiel (16:34)
 - [[Bethel]] — Hiel's city (16:34)
+- [[The Brook Cherith]] — *before the Jordan*; Elijah hides and is fed there until it dries (17:3–7)
+- [[Gilead]] — Elijah *one of the settlers of Gilead* (17:1)

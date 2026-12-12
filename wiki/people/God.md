@@ -4421,6 +4421,18 @@ curse on the builder of Jericho, which Kings calls *Yahweh's word, which he spok
 Hiel's sons (16:34). See [[Ahab King over Israel]] and [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored
 WEB Joshua 6:26; 1 Kings 16:29–34.
 
+### *I have commanded the ravens to feed you there* — 1 Kings 17:1–7
+
+Elijah swears by his life, *As Yahweh, the God of Israel, lives, before whom I stand* (17:1), and then, for the first
+time since Jehu son of Hanani (16:1), *Yahweh's word came* to a prophet in Kings (17:2). It sends Elijah away to hide
+and promises him food: *I have commanded the ravens to feed you there* (17:4), *ṣiwwîṯî*, the verb he uses again of
+the widow of Zarephath (17:9). The ravens bring *bread and meat in the morning, and bread and meat in the evening*
+(17:6), the four words of the wilderness ration (Exodus 16:8, 12). The drought is sworn by his life and ended by his
+word (18:1, *I will send rain on the earth*), and the brook that fed Elijah dries up *because there was no rain in the
+land* (17:7). The text does not say he sent Elijah to Ahab, only that he provided for him afterwards. See
+[[Elijah Fed by Ravens]] and [[Meat in the Evening, Bread in the Morning - Exodus 16.8-12 and 1 Kings 17.6]]. Source:
+stored WEB Exodus 16:8, 12; 1 Kings 16:1; 17:1–9; 18:1.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5323,6 +5335,8 @@ WEB Joshua 6:26; 1 Kings 16:29–34.
   vanities*.
 - [[Ahab King over Israel]] — 1 Kings 16:30, 33–34; provoked *more … than all the kings of Israel who were before him*;
   *Yahweh's word, which he spoke by Joshua*.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:1–7; *as Yahweh … lives*; *Yahweh's word came to him*; *I have commanded the
+  ravens to feed you there*.
 
 ## Related people
 

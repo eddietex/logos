@@ -39,8 +39,8 @@ Israel did* (2 Kings 21:3, WEB checked). The sins of Jeroboam were a second sanc
 god.
 
 *In his days Hiel the Bethelite built Jericho*, and Joshua's curse falls on his sons (16:34). The verse is dated by
-Ahab's reign and does not say he ordered the work. The reign opened here runs to 22:40; Elijah meets him in the next
-verse (17:1, stored WEB).
+Ahab's reign and does not say he ordered the work. The reign opened here runs to 22:40; [[Elijah the Tishbite]] meets
+him in the next verse (17:1).
 
 See [[Ahab King over Israel]], [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]],
 [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
@@ -49,11 +49,23 @@ See [[Ahab King over Israel]], [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, 
 Deuteronomy 17:3; 1 Kings 14:20; 16:29–34; 17:1; 22:40. WEB 2 Kings 21:3 checked at bible-api.com, 2026-12-11. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *There shall not be dew nor rain these years* — 1 Kings 17:1
+
+The first word spoken to Ahab in Kings is an oath against his kingdom. [[Elijah the Tishbite]] says to him, *As
+Yahweh, the God of Israel, lives, before whom I stand, there shall not be dew nor rain these years, but according to
+my word* (17:1). Ahab does not answer, and the narrative leaves him: the rest of the pericope is at the brook Cherith.
+It comes three verses after he *served Baal, and worshiped him* (16:31), the verbs that Deuteronomy 11:16–17 joins to
+a shut sky, but neither Elijah nor the narrator gives the drought a reason. The next time Ahab and Elijah meet, *in
+the third year*, Ahab's first words are *Is that you, you troubler of Israel?* (18:1, 17, stored WEB). See
+[[Elijah Fed by Ravens]] and [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]. Source:
+stored WEB Deuteronomy 11:16–17; 1 Kings 16:31; 17:1; 18:1, 17.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
 - Begins to reign in Asa's thirty-eighth year; twenty-two years in Samaria — 1 Kings 16:29, [[Ahab King over Israel]]
 - Marries Jezebel; serves Baal; builds the house of Baal in Samaria; makes the Asherah — 1 Kings 16:31–33
+- Elijah swears before him that there will be no dew or rain — 1 Kings 17:1, [[Elijah Fed by Ravens]]
 
 ## Appears in
 
@@ -67,6 +79,8 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 - [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 - [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]
+- [[Elijah Fed by Ravens]] — 1 Kings 17:1; addressed by Elijah's oath, and silent.
+- [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]
 
 ## Related people
 
@@ -77,6 +91,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 - [[Asa]] — king of Judah, by whose thirty-eighth year he is dated (16:29)
 - [[Jeroboam (son of Nebat)]] — whose sins were *a light thing* to him (16:31)
 - [[Hiel]] — who rebuilt Jericho *in his days* (16:34)
+- [[Elijah the Tishbite]] — who swears the drought to him (17:1)
 
 ## Themes associated
 

@@ -53,3 +53,5 @@ paraphrases of those responses. No source-language claim or new raw book is intr
 [[Mediation and Advocacy]] links the commands Moses conveys to the Gospel voice's direction
 to hear the Son. This is a comparison across distinct scenes, not a claim that Exodus 34
 explicitly predicts the Transfiguration or that all three Gospels use identical details.
+
+See [[Elijah the Tishbite]] for the prophet, first ingested at [[Elijah Fed by Ravens]] (1 Kings 17:1–7).

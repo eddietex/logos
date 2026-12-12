@@ -1299,6 +1299,16 @@ is where the fathers served other gods (Joshua 24:2). It is kept at 2 Kings 17:2
 [[Ahijah's Word Against Jeroboam]] and [[The Euphrates]]. Source: stored WEB 1 Kings 14:1–20. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *One of the settlers of Gilead* — 1 Kings 17:1
+
+Elijah is introduced as *mittōšāḇê gilʿāḏ*, *of the settlers of Gilead* (17:1). *Tôšāḇ* is Abraham's word for himself
+among the Hittites, *I am a stranger and a foreigner living with you* (Genesis 23:4), and Yahweh's for Israel, *you
+are strangers and live as foreigners with me* (Leviticus 25:23); it is used nowhere else in Kings. As the WEB reads
+it, the prophet who speaks for the land's God owns none of the land. The Greek reads *from Tishbe of Gilead*
+(recalled, not checked), which would make the word a place name. See [[Elijah Fed by Ravens]] and
+[[A Stranger and a Foreigner - The Sojourner's Confession]]. Source: stored WEB Genesis 23:4; Leviticus 25:23; 1 Kings
+17:1. Hebrew WLC, 2026-12-11.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1802,6 +1812,7 @@ is where the fathers served other gods (Joshua 24:2). It is kept at 2 Kings 17:2
 - [[Solomon's Adversaries]] — 1 Kings 11:21–22; *Let me depart, that I may go to my own country*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15; *root up Israel out of this good land … scatter them beyond the
   River*.
+- [[Elijah Fed by Ravens]] — 1 Kings 17:1; *one of the settlers* (*tôšāḇ*) *of Gilead*.
 
 ## Related themes
 

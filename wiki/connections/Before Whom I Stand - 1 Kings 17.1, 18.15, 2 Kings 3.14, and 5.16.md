@@ -1,0 +1,53 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16
+
+## Passages involved
+
+- [[Elijah Fed by Ravens]] — **1 Kings 17:1** — Elijah to Ahab: *As Yahweh, the God of Israel, lives, before whom I
+  stand, there shall not be dew nor rain these years, but according to my word* (stored WEB)
+- **1 Kings 18:15** — Elijah to Obadiah: *As Yahweh of Armies lives, before whom I stand, I will surely show myself to
+  him today* (stored WEB; not yet ingested)
+- **2 Kings 3:14** — Elisha to Jehoram king of Israel: *As Yahweh of Armies lives, before whom I stand, surely, were
+  it not that I respect the presence of Jehoshaphat the king of Judah, I would not look toward you, nor see you* (WEB
+  checked; not yet ingested)
+- **2 Kings 5:16** — Elisha to Naaman: *As Yahweh lives, before whom I stand, I will receive none* (WEB checked; not
+  yet ingested)
+- [[Adonijah Exalts Himself]] — **1 Kings 1:2** — *Let her stand before the king, and cherish him* (stored WEB)
+- [[The Queen of Sheba]] — **1 Kings 10:8** — *happy are these your servants, who stand continually before you*
+  (stored WEB)
+- **Deuteronomy 10:8** — the Levites set apart *to stand before Yahweh to minister to him* (stored WEB)
+
+## Analysis
+
+**An oath with a servant's clause.** *Ḥay-yhwh … ʾăšer ʿāmaḏtî ləp̄ānāyw*. The oath *as Yahweh lives* is common — Saul
+swears it (1 Samuel 14:39; 19:6; see [[As Yahweh Lives - The Three Oaths of Saul]]), and David, and Solomon (1 Kings
+2:24). The clause *before whom I stand* is added to it in the WLC in four verses only, and only by two men: Elijah
+twice, Elisha twice. Each time it is said to someone with power — a king, a king's steward, a king again, a foreign
+general — and each time the speaker refuses or overrides what that power would expect: no rain for Ahab; a meeting
+Obadiah fears will not happen; no regard for Jehoram but for Jehoshaphat's sake; no gift from Naaman.
+
+**What standing before means.** *ʿĀmaḏ lip̄nê*, *stand before*, is the posture of a servant in attendance. In Kings it
+is first used of Abishag, sought to *stand before the king* (1:2), then of Solomon's servants, *who stand continually
+before you, who hear your wisdom* (10:8), and of Rehoboam's young men *who stood before him* (12:8). Deuteronomy uses
+it of the tribe of Levi, *to stand before Yahweh to minister to him* (10:8). Elijah and Elisha are not Levites in the
+text and hold no office at court; the phrase puts them in the court of another king. Said to Ahab, it answers the
+question Ahab's reign has just raised (16:31–33): whom does this man serve?
+
+**Passed from master to disciple.** Elisha takes the formula word for word. Nothing in the text says he learned it
+from Elijah; the four verses are the evidence that the two men speak alike, and 2 Kings 2 is the transfer of the
+spirit (*Please let a double portion of your spirit be on me*, 2:9, WEB checked; not yet ingested).
+
+## Significance
+
+- It is the self-description of the two prophets of the north at the moment each confronts power, and it is unique to
+  them.
+- It sets the prophet's service against the king's: the man who stands before Yahweh speaks to the king as a servant
+  of a greater master.
+- See [[Elijah the Tishbite]], [[Oaths and Vows]], and [[Prophecy and Vision]]. Source: stored WEB Deuteronomy 10:8; 1
+  Samuel 14:39; 19:6; 1 Kings 1:2; 2:24; 10:8; 12:8; 17:1; 18:15. WEB 2 Kings 2:9; 3:14; 5:16 checked at bible-api.com
+  (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *ʾăšer ʿāmaḏtî
+  ləp̄ānāyw* only 1 Kings 17:1; 18:15; 2 Kings 3:14; 5:16.
