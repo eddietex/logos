@@ -638,6 +638,18 @@ prophet's, though the word Elisha spoke was *Yahweh says*. See [[Elisha Heals th
 [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]. Source: stored WEB 1 Kings 15:29;
 16:34; 17:16; 2 Kings 1:17; 2:15–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Go up, you baldy!* — 2 Kings 2:23–24
+
+The new prophet's authority is tested twice after the Jordan. At Jericho the men of the city ask and receive
+(2:19–22); at Bethel the youths of the city jeer, *Go up, you baldy!*, and Elisha curses them in Yahweh's name
+(2:23–24). The mockery of a prophet, *qālas*, is Jeremiah's lot too — *Yahweh's word has been made a reproach to me,
+and a derision, all day* (Jeremiah 20:8, *qeles*) — and Chronicles ends Judah's history on it, *they mocked the
+messengers of God … and scoffed at his prophets, until Yahweh's wrath arose* (2 Chronicles 36:16). In Kings the answer
+to the mockery is immediate. As with the fire on the fifties (2 Kings 1:10–12), the narrator does not comment. See
+[[Elisha Mocked at Bethel]] and
+[[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]]. Source: stored WEB
+2 Kings 1:10–12; 2:19–24. WEB Jeremiah 20:8; 2 Chronicles 36:16 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -938,6 +950,8 @@ prophet's, though the word Elisha spoke was *Yahweh says*. See [[Elisha Heals th
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14; the sons of the prophets foreknow the day; the double portion; the mantle; the
   waters divided for the successor.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22; the successor confessed; *Didn't I tell you?*; *Yahweh says, "I have healed these waters"*; *according to Elisha's word*.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:23–25; the new prophet mocked; the curse in Yahweh's name answered; the
+  circuit ends in Samaria.
 
 ## Related themes
 

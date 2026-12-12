@@ -197,6 +197,18 @@ Bethel will appear again in the next scene but one, where Elisha *went up from t
 youths (2:23). See [[Elijah Taken Up to Heaven]] and [[Sons of the Prophets]]. Source: stored WEB 1 Kings 12:29–33;
 2 Kings 2:2–3, 23.
 
+### *Some youths came out of the city and mocked him* — 2 Kings 2:23–24
+
+Elisha's way back from the Jordan passes through Bethel again: *He went up from there to Bethel* (2:23). The town that
+has a company of Yahweh's prophets (2:3) sends out *youths* who jeer, *Go up, you baldy!*, and Elisha *cursed them in
+Yahweh's name*; *two female bears came out of the woods* — the woods near the town, which get no name — *and mauled
+forty-two of those youths* (2:24). The lion that met the man of God from Judah after Bethel met him *by the way*,
+*baddereḵ* (1 Kings 13:24); Elisha too is cursed at *by the way*, *baddereḵ*. Jericho, the city under Joshua's curse,
+has just been healed; Bethel, *house of God*, is the place of the curse. Kings does not say the youths spoke for the
+calf cult. See [[Elisha Mocked at Bethel]], [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]], and
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB 1
+Kings 12:29; 13:24; 2 Kings 2:3, 19–24.
+
 ## Appears in
 - [[Samuel Anoints Saul]] — 1 Samuel 10:3; three men going up *to God to Bethel*.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; first town on Samuel's yearly circuit.
@@ -251,6 +263,8 @@ youths (2:23). See [[Elijah Taken Up to Heaven]] and [[Sons of the Prophets]]. S
   man of God's grave.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *Hiel the Bethelite*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:2–3; *Yahweh has sent me as far as Bethel*; the sons of the prophets there.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:23–24; youths come out of the city and mock Elisha; two bears from the
+  woods.
 
 ## Related places
 
@@ -297,3 +311,5 @@ youths (2:23). See [[Elijah Taken Up to Heaven]] and [[Sons of the Prophets]]. S
 - Home of Hiel, who rebuilds Jericho in Ahab's days — 1 Kings 16:34, [[Ahab King over Israel]]
 - A company of the sons of the prophets tells Elisha that Yahweh will take his master today — 2 Kings 2:2–3,
   [[Elijah Taken Up to Heaven]]
+- Youths of the city mock Elisha, *Go up, you baldy!*; he curses them in Yahweh's name, and two bears maul forty-two —
+  2 Kings 2:23–24, [[Elisha Mocked at Bethel]]

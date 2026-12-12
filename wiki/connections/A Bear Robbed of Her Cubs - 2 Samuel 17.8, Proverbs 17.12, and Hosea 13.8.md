@@ -12,6 +12,7 @@ tags: [connection]
 - **Proverbs 17:12** — *Let a bear robbed of her cubs meet a man, rather than a fool in his folly.* (stored WEB)
 - **Hosea 13:8** — Yahweh of himself: *I will meet them like a bear that is bereaved of her cubs, and will tear the
   covering of their heart. There I will devour them like a lioness.* (WEB checked)
+- [[Elisha Mocked at Bethel]] — **2 Kings 2:24** — *two female bears came out of the woods, and mauled forty-two of those youths* (stored WEB)
 - [[David Comes to the Camp]] — **1 Samuel 17:34–36** — *a lion or a bear came, and took a lamb out of the flock … Your
   servant struck both the lion and the bear* (stored WEB)
 
@@ -34,6 +35,17 @@ wiki records the conjunction, not a dependence.
 
 **Hosea's bear is Yahweh.** *I will meet them* (*ʾep̄gəšēm*) uses *pāḡaš*, the verb of Proverbs' *meet* (*pāḡôš*). In
 Hosea the bereaved bear is no longer a danger to be avoided but the judge of Israel.
+
+### 2 Kings 2:24 now ingested
+
+The one narrative in which bears attack people is Elisha at Bethel: *two female bears came out of the woods, and
+mauled forty-two of those youths* (2 Kings 2:24). *Mauled*, *wattəḇaqqaʿnâ*, is *bāqaʿ*, *tear open*; in the WLC *dōḇ*
+and *bāqaʿ* share a verse only there and at Hosea 13:8, where the bereaved bear is followed by *the wild animal will
+tear them* (*təḇaqqəʿēm*). The bears at Bethel are not called bereaved, and Kings does not use *šākal* of them; the
+previous pericope used it of Jericho's land (*məšakkāleṯ*, 2:19). Hosea's bear is Yahweh in judgment, and Elisha's
+bears come at a curse in Yahweh's name; neither text cites the other. See [[Elisha Mocked at Bethel]] and
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB 2
+Kings 2:19–24. WEB Hosea 13:8 as above. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Significance
 

@@ -68,6 +68,17 @@ Kings otherwise keeps for Yahweh's word. Whether the healing lifts Joshua's curs
 [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]], and
 [[Bitter Water Made Sweet - Marah and Elisha's Spring]].
 
+[[Elisha Mocked at Bethel]] (2:23–25) closes the chapter. Elisha *went up from there to Bethel*, and *some youths came
+out of the city and mocked him* — *Go up, you baldy! Go up, you baldy!* — with the chapter's verb for Elijah's going
+up, and a word, *qērēaḥ*, *bald*, set against Elijah the *hairy man* (1:8). *He looked behind him and saw them, and
+cursed them in Yahweh's name* — in the WLC the phrase only here — *then two female bears came out of the woods, and
+mauled forty-two of those youths* (2:23–24). The text gives no reason and no verdict. Jericho, the city Joshua cursed,
+was healed in Yahweh's name; Bethel, the house of God and the city of the calf, is cursed in it. Then Elisha goes on
+to [[Carmel (mountain)]] and *returned to Samaria* (2:25), and Elijah's departure and Elisha's beginning are complete.
+See [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]],
+[[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]], and
+[[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -95,7 +106,7 @@ merge, or reorder them freely.
 - [x] [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1–18
 - [x] [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14
 - [x] [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22
-- [ ] Elisha Mocked at Bethel — 2 Kings 2:23–25
+- [x] [[Elisha Mocked at Bethel]] — 2 Kings 2:23–25
 - [ ] Jehoram King of Israel — 2 Kings 3:1–3
 - [ ] The Campaign Against Moab — 2 Kings 3:4–27
 - [ ] The Widow's Oil — 2 Kings 4:1–7

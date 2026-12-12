@@ -100,6 +100,24 @@ See [[Elisha Heals the Waters of Jericho]],
 [[Bitter Water Made Sweet - Marah and Elisha's Spring]]. Source: stored WEB Numbers 11:25; 1 Kings 17:1; 2 Kings
 2:15–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Go up, you baldy!* — 2 Kings 2:23–25
+
+From Jericho he *went up … to Bethel*, the town of Jeroboam's calf and of the company of prophets who had met him two
+days before (2:3). On the road *some youths came out of the city and mocked him*: *Go up, you baldy! Go up, you
+baldy!* (2:23). *Go up* is the chapter's verb for Elijah's taking (2:1, 11); *bald*, *qērēaḥ*, is in the WLC only here
+and at Leviticus 13:40, and it is the word for the successor of *a hairy man* (1:8). *He looked behind him and saw
+them, and cursed them in Yahweh's name* — *qillēl bəšēm YHWH*, in the WLC only here — *then two female bears came out
+of the woods, and mauled forty-two of those youths* (2:24). His first two acts in Yahweh's name, at Jericho and at
+Bethel, are a healing and a curse. The text does not say why the youths jeered, what the curse said, or whether it was
+just; the readings that answer those questions are reported on the passage page, not adopted. Then he goes to
+[[Carmel (mountain)]], Elijah's mountain, and *returned to Samaria* (2:25), where he will be *the prophet who is in
+Samaria* (5:3).
+
+See [[Elisha Mocked at Bethel]],
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]], and
+[[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]]. Source: stored WEB Leviticus 13:40; 2 Kings 1:8; 2:1–25; 5:3.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -118,6 +136,8 @@ He tells Hazael he will be king over Syria
 - Confessed by the sons of the prophets at Jericho to bear Elijah's spirit; refuses their search for Elijah, yields, and
   is proved right; heals Jericho's spring with salt, *Yahweh says, "I have healed these waters"* — 2 Kings 2:15–22,
   [[Elisha Heals the Waters of Jericho]]
+- Goes up to Bethel; mocked by its youths, *Go up, you baldy!*; curses them in Yahweh's name, and two bears maul
+  forty-two; goes on to Carmel and returns to Samaria — 2 Kings 2:23–25, [[Elisha Mocked at Bethel]]
 
 ## Appears in
 
@@ -149,6 +169,10 @@ He tells Hazael he will be king over Syria
 - [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
 - [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]
 - [[Bitter Water Made Sweet - Marah and Elisha's Spring]]
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:23–25; *Go up, you baldy!*; *cursed them in Yahweh's name*; two bears;
+  Carmel and Samaria.
+- [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]
+- [[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]]
 
 ## Related people
 
@@ -173,3 +197,6 @@ He tells Hazael he will be king over Syria
 - [[Signs and Wonders]]
 - [[Mourning and Lament]]
 - [[Oaths and Vows]]
+- [[Curse]]
+- [[Judgment]]
+- [[Language and Speech]]

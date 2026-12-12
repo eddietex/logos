@@ -22,6 +22,8 @@ tags: [connection]
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; Bethel on Samuel's circuit
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:25–33; Jeroboam's two calves, and the one at Bethel
 - [[The Man of God from Judah]] — 1 Kings 13:1–34; the man of God out of Judah, and the altar torn
+- [[Elijah Taken Up to Heaven]] — 2 Kings 2:2–3; the sons of the prophets at Bethel
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:23–24; the youths of the city mock Elisha, and two bears maul forty-two
 - 2 Kings 10:29; 17:7–23 — the calves as the sin the northern kingdom never leaves
 - Amos 3:14; 4:4; 5:5–6; 7:10–17 — the altars of Bethel cut off, and Amaziah's expulsion of the
   prophet
@@ -116,6 +118,15 @@ and in 12:30 it names Dan, not Bethel, as the place the people went to worship. 
 priests, and the feast (12:32–33). See [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]] and
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus 32:4; 1 Kings 12:28–33. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 2 Kings 2 now ingested — the prophets' town and the youths' town
+
+Kings' next Bethel after the man of God from Judah has two faces in one chapter. It has *the sons of the prophets who
+were at Bethel* (2 Kings 2:3), a company of Yahweh's prophets in the calf's town; and it has *youths* who *came out of
+the city and mocked* Elisha, *Go up, you baldy!*, and are mauled by two bears after he curses them *in Yahweh's name*
+(2:23–24). Kings does not say the youths spoke for the calf, and the reading that they did is reported on the passage
+page, not adopted. What the text gives is the curse at *house of God* set beside the healing at Jericho, the city
+Joshua cursed (2:19–22). See [[Elisha Mocked at Bethel]]. Source: stored WEB 2 Kings 2:3, 19–24.
 
 ## Significance
 

@@ -60,6 +60,13 @@ sea* (18:44). Then the order is to *go down* (18:44), and the rain falls on the 
 of Carmel* is Amos's phrase too, for what withers when Yahweh roars (Amos 1:2, WEB checked). See
 [[The Drought Ends]]. Source: stored WEB 1 Kings 18:41–46. WEB Amos 1:2 checked at bible-api.com, 2026-12-11.
 
+### *He went from there to Mount Carmel* — 2 Kings 2:25
+
+After Bethel, *he went from there to Mount Carmel, and from there he returned to Samaria* (2 Kings 2:25). The mountain
+of Elijah's contest and of the cloud from the sea is Elisha's next stage; the text says nothing of what he did there.
+It is where the Shunammite will come to *the man of God to Mount Carmel* when her son has died (4:25). See
+[[Elisha Mocked at Bethel]]. Source: stored WEB 1 Kings 18:19–46; 2 Kings 2:25; 4:25.
+
 ## Appears in
 
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48; Asher’s border.
@@ -68,6 +75,7 @@ of Carmel* is Amos's phrase too, for what withers when Yahweh roars (Amos 1:2, W
 - [[Elijah and Obadiah]] — 1 Kings 18:19; *gather to me all Israel to Mount Carmel*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; the contest, Yahweh's altar repaired, the fire.
 - [[The Drought Ends]] — 1 Kings 18:41–46; *the top of Carmel*; the cloud seen from it, rising out of the sea.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:25; Elisha's stage between Bethel and Samaria.
 
 ## Related places
 
@@ -75,6 +83,7 @@ of Carmel* is Amos's phrase too, for what withers when Yahweh roars (Amos 1:2, W
 - [[Kishon]] — the brook below, where the prophets of Baal are killed (1 Kings 18:40)
 - [[The Great Sea]] — *look toward the sea*, from its top (1 Kings 18:43–44)
 - [[Jezreel]] — where Ahab rides down to in the rain (1 Kings 18:45–46)
+- [[Bethel]] and [[Samaria]] — the stages before and after it in Elisha's return (2 Kings 2:23–25)
 
 ## Events here
 
@@ -84,3 +93,4 @@ No event at this site is narrated in the ingested Song passage.
 - The contest with the prophets of Baal; Yahweh's altar repaired; Yahweh's fire falls — 1 Kings 18:20–39,
   [[Elijah on Mount Carmel]]
 - Elijah bows on its top; the cloud like a man's hand is seen from it — 1 Kings 18:42–44, [[The Drought Ends]]
+- Elisha goes there from Bethel, and from there returns to Samaria — 2 Kings 2:25, [[Elisha Mocked at Bethel]]

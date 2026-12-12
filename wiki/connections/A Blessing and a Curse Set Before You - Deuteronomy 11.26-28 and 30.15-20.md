@@ -16,6 +16,7 @@ tags: [connection]
 - **Deuteronomy 4:26** *(ingested)* — *"I call heaven and earth to witness against you today"*, the
   same witness formula 30:19 uses. See [[No Form Seen and No Image Made]].
 
+- [[Elisha Heals the Waters of Jericho]] and [[Elisha Mocked at Bethel]] — 2 Kings 2:19–24; a healing in Yahweh's name at Jericho, a curse in Yahweh's name at Bethel
 - [[Joshua's Farewell to the Leaders]] — Joshua 23:14–16; *"as all the good things have come on you
   … so Yahweh will bring on you all the evil things"* (15, stored WEB). The pair is spoken as two
   certainties rather than set before Israel as a choice. It is related, but not a quotation.
@@ -59,3 +60,10 @@ Sources: stored WEB Deuteronomy 4:26, 11:21–28, 30:15–20.
   Deuteronomy, heaven and earth are called as witnesses; at Shechem, the people are witnesses
   against themselves (24:22), and a stone is set up as witness (24:27). See
   [[The Covenant at Shechem]].
+
+- Elisha's first two acts in Yahweh's name after the Jordan are set side by side: at Jericho, the city Joshua cursed,
+  *I have healed these waters. There shall not be from there any more death* (2 Kings 2:21); at Bethel, *house of
+  God*, *he … cursed them in Yahweh's name* (2:24). Life and the blessing, death and the curse (Deuteronomy 30:19), in
+  two scenes a day's walk apart. Kings does not cite Deuteronomy, and the pairing is the wiki's reading of the
+  narrator's juxtaposition. See [[Elisha Heals the Waters of Jericho]] and [[Elisha Mocked at Bethel]]. Source: stored
+  WEB Deuteronomy 30:19; 2 Kings 2:19–24.

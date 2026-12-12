@@ -10,6 +10,7 @@ tags: [connection]
 - [[Ahaziah Inquires of Baal Zebub]] — **2 Kings 1:7–8** — *What kind of man was he …?* … *He was a hairy man, and
   wearing a leather belt around his waist.* He said, *It's Elijah the Tishbite.* (stored WEB)
 - [[The Call of Elisha]] — **1 Kings 19:19** — *Elijah went over to him, and put his mantle on him* (stored WEB)
+- [[Elisha Mocked at Bethel]] — **2 Kings 2:23** — *Go up, you baldy! Go up, you baldy!* (stored WEB)
 - **Genesis 25:25** — Esau *came out red all over, like a hairy garment* (stored WEB)
 - **Zechariah 13:4** *(not yet ingested; WEB checked)* — *neither will they wear a hairy mantle to deceive*
 - **Malachi 4:5** *(not yet ingested; WEB checked)* — *Behold, I will send you Elijah the prophet before the great and
@@ -38,6 +39,15 @@ his waist* (Matthew 3:4; Mark 1:6). The leather belt is Elijah's; the hair is at
 the Elijah of Malachi, *this is Elijah, who is to come* (Matthew 11:14), and *the disciples understood that he spoke to
 them of John the Baptizer* (17:13); Luke's angel gives John *the spirit and power of Elijah* (Luke 1:17). The Gospels do
 not quote 2 Kings 1:8, but the description is unmistakable.
+
+### The bald successor — 2 Kings 2:23
+
+A chapter after Elijah is known as *a hairy man*, *ʾîš baʿal śēʿār* (2 Kings 1:8), the youths of Bethel greet his
+successor as *qērēaḥ*, *bald* (2:23). *Qērēaḥ* is in the WLC only there and at Leviticus 13:40, *he is bald. He is
+clean*. The text does not say whether Elisha's baldness was natural or shaven, and it does not set the two words
+against each other; the contrast is between the two descriptions, not drawn by the narrator. Elisha takes up Elijah's
+mantle (2:13); nothing is said of the hair. See [[Elisha Mocked at Bethel]]. Source: stored WEB Leviticus 13:40; 2
+Kings 1:8; 2:13, 23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Significance
 

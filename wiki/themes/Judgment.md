@@ -1480,6 +1480,19 @@ See [[Ahaziah Inquires of Baal Zebub]] and
 [[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]]. Source: stored WEB
 Leviticus 10:2; Numbers 16:35; 1 Kings 18:38; 2 Kings 1:9–17.
 
+### *Two female bears came out of the woods* — 2 Kings 2:24
+
+The youths who mocked Elisha at Bethel are mauled, forty-two of them, by two bears out of the woods (2 Kings 2:24).
+Kings has four judgments by beasts: the lion on the man of God from Judah (1 Kings 13:24) and on the prophet's fellow
+(20:36), the bears here, and the lions *Yahweh sent* among Samaria's settlers (2 Kings 17:25). Only the last is said
+to be sent. Leviticus names wild animals among the covenant curses (26:22), and Ezekiel repeats it (5:17; 14:15). The
+text does not say the forty-two died, or give the reason for the judgment beyond the mockery and the curse. See
+[[Elisha Mocked at Bethel]],
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]],
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]], and
+[[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]]. Source: stored WEB Leviticus 26:22; 1 Kings 13:24; 20:36; 2
+Kings 2:23–24; 17:25. WEB Ezekiel 5:17; 14:15 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1962,6 +1975,8 @@ Leviticus 10:2; Numbers 16:35; 1 Kings 18:38; 2 Kings 1:9–17.
   deferral flagged.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:10, 12, 16–17; fire from the sky on two captains and their fifties;
   the king dies at the word.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:24; two bears out of the woods maul forty-two of the youths who mocked the
+  prophet.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

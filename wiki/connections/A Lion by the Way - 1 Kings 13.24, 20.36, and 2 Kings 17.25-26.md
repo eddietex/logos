@@ -11,6 +11,7 @@ tags: [connection]
   eaten the body, nor mauled the donkey*
 - [[A Prophet Condemns Ahab]] — **1 Kings 20:35–36** — *Because you have not obeyed Yahweh's voice, behold, as soon as
   you have departed from me, a lion will kill you*
+- [[Elisha Mocked at Bethel]] — **2 Kings 2:24** — *two female bears came out of the woods, and mauled forty-two of those youths*
 - **2 Kings 17:25–26** *(not yet ingested; WEB checked)* — *Yahweh sent lions among them, which killed some of them*
 
 ## Analysis
@@ -47,6 +48,17 @@ Neither text explains why the hearer should have known the word was Yahweh's. In
 soon as the man has gone (*wayyēleḵ … wayyimṣāʾēhû*, 13:24 and 20:36, WLC). See [[A Prophet Condemns Ahab]] and
 [[The Wounded Prophet (at the wayside)]]. Source: stored WEB 1 Samuel 15:19; 28:18; 1 Kings 13:24; 20:35–42. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-12.
+
+### 2 Kings 2:23–24 — the bears at Bethel
+
+Between the lions of 1 Kings and those of 2 Kings 17 stand the bears of Bethel (2 Kings 2:24). Elisha is *going up by
+the way*, *baddereḵ*, the word for where the lion met the man of God from Judah after he left Bethel (1 Kings 13:24);
+the youths of the city jeer at him; he curses them in Yahweh's name; and *two female bears came out of the woods*. The
+difference is who is struck: the lions of 1 Kings 13 and 20 kill men of the prophets who disobeyed a word, the bears
+maul those who mocked a prophet. Like the lion of 13:24, they are not said to be sent; only 2 Kings 17:25 says *Yahweh
+sent*. See [[Elisha Mocked at Bethel]] and
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB 1
+Kings 13:24; 2 Kings 2:23–24; 17:25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Significance
 

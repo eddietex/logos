@@ -800,6 +800,15 @@ prophets* (22:22). The king, who knows the difference, asks for *nothing but the
 (22:16). See [[Micaiah Prophesies Against Ahab]]. Source: stored WEB Joshua 9:2; 1 Kings 22:13–22. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
 
+### *Go up, you baldy!* — 2 Kings 2:23
+
+The youths of Bethel *mocked him* — *wayyiṯqalləsû-ḇô*, *qālas*, in four WLC verses (2 Kings 2:23; Ezekiel 16:31;
+22:5; Habakkuk 1:10, where the Chaldean *scoffs at kings*). Their taunt is two words said twice, *ʿălēh qērēaḥ*: *go
+up*, the chapter's verb for Elijah's departure, and *bald*, said of the successor of *a hairy man* (1:8). The answer
+is a curse whose words the text does not record (2:24). See [[Elisha Mocked at Bethel]]. Source: stored WEB 2 Kings
+1:8; 2:23–24. WEB Habakkuk 1:10 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
@@ -1152,6 +1161,7 @@ prophets* (22:22). The king, who knows the difference, asks for *nothing but the
 - [[The Kingdom Divided]] — 1 Kings 12:7, 13–16; *good words*; *the king answered the people roughly*.
 - [[Elijah at Horeb]] — 1 Kings 19:9–14; *a still small voice*; the same question and the same answer, twice.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:13–16, 22; *with one mouth*; *nothing but the truth in Yahweh's name*.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:23; *mocked*, *qālas*; *Go up, you baldy!*
 
 ## Related themes
 

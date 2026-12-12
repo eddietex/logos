@@ -120,6 +120,13 @@ Ekron and come back without arriving; the captains of fifty go out to the hill w
 the king in Samaria and gives the sentence to his face, and the king dies there in his bed (1:16–17). No burial is
 recorded. See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings 21:1; 2 Kings 1:2–17.
 
+### *From there he returned to Samaria* — 2 Kings 2:25
+
+Elisha's circuit from Gilgal by Bethel, Jericho, the Jordan, Bethel again, and Carmel ends in the capital: *from there
+he returned to Samaria* (2 Kings 2:25). *Returned*, *šāḇ*, though Kings has not placed him there before. The next
+verse begins Jehoram son of Ahab's reign *over Israel in Samaria* (3:1), and Elisha will be known in Aram as *the
+prophet who is in Samaria* (5:3). See [[Elisha Mocked at Bethel]]. Source: stored WEB 2 Kings 2:1–25; 3:1; 5:3.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -140,6 +147,7 @@ recorded. See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings 21:
 - [[The Death of Ahab]] — 1 Kings 22:37–39; Ahab brought and buried; the pool; the ivory house.
 - [[Ahaziah King of Israel]] — 1 Kings 22:51; *began to reign over Israel in Samaria*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–3; *his upper room that was in Samaria*; *the king of Samaria*.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:25; *from there he returned to Samaria*.
 
 ## Related places
 
@@ -172,3 +180,4 @@ recorded. See [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings 21:
 - Ahaziah son of Ahab begins to reign there, two years — 1 Kings 22:51, [[Ahaziah King of Israel]]
 - Ahaziah falls through the lattice of his upper room; Elijah comes down to him with the sentence; he dies — 2 Kings
   1:2–17, [[Ahaziah Inquires of Baal Zebub]]
+- Elisha returns there from Carmel at the end of his first circuit — 2 Kings 2:25, [[Elisha Mocked at Bethel]]

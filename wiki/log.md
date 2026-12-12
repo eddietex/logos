@@ -37371,3 +37371,61 @@ times, ten with *yhwh*, once *ʾlyšʿ* (2 Kings 2:22), once *ywsp* (Genesis 44:
 *biqʿâ*. WEB from the stored books; Isaiah 11:2; Ezekiel 36:12–14; 37:1; 47:8–11; Malachi 3:11; Psalm 107:33–36; Luke
 1:17; Hebrews 11:5 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 2.23-25 — Elisha Mocked at Bethel
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 2:23–25.
+Elisha *went up from there to Bethel*; *some youths came out of the city and mocked him*, *Go up, you baldy! Go up,
+you baldy!*; *He looked behind him and saw them, and cursed them in Yahweh's name. Then two female bears came out of
+the woods, and mauled forty-two of those youths*; *He went from there to Mount Carmel, and from there he returned to
+Samaria*. New passage [[Elisha Mocked at Bethel]]; new connections
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]] (`motif`) and
+[[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph); person [[Elisha]] (new section; timeline, appears
+in, themes Curse, Judgment, Language and Speech added); places [[Bethel]], [[Carmel (mountain)]], and [[Samaria]] (new
+section, appears in, and events each; Carmel's related places); themes [[Curse]], [[Judgment]],
+[[Prophecy and Vision]], [[Signs and Wonders]], and [[Language and Speech]] (new section and key passage each);
+connections [[A Bear Robbed of Her Cubs - 2 Samuel 17.8, Proverbs 17.12, and Hosea 13.8]],
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]], [[Bethel from Jacob's Pillar to Jeroboam's Calf]],
+and [[A Hairy Man with a Leather Belt - 2 Kings 1.8, Zechariah 13.4, and Matthew 3.4]] (passage entry and new section
+each), and [[A Blessing and a Curse Set Before You - Deuteronomy 11.26-28 and 30.15-20]] (passage entry and a closing
+bullet). Indexes: [[books/index|Books]] (2 Kings 4 / 58); people (Elisha in A–E); places (Bethel, Carmel (mountain),
+Samaria); five theme rows; connections (A Bear, Bethel, and A Blessing and a Curse revised in A–C; Forty-Two new and A
+Hairy Man revised in D–H; A Lion by the Way revised in I–N; Wild Animals new in T–Z); and [[index|Wiki Index]] counts
+(16 / 66 started, 15 complete; 630 passages, 589 people, 687 places, 88 themes, 1335 connections).
+
+Judgment calls: boundary kept as planned, 2:23–25; 2:25 stays with the bears because it closes the itinerary begun at
+Gilgal (2:1), and 3:1 opens Jehoram's regnal frame. Title kept from the plan — the mockery, not the bears, is what the
+scene turns on; checked against every passage title in the wiki and every planned 2 Kings title, no collision. No new
+person or place pages: the youths are an unnamed group with one line on the passage page; *the woods* are part of
+[[Bethel]]. [[God]] not revised, as for the last several pericopes; *in Yahweh's name* is carried on the passage page
+and on [[Curse]]. [[Elijah the Tishbite]] and [[Sons of the Prophets]] not revised: neither is named in 2:23–25, and
+the readings that bring Elijah in (*Go up* as a taunt about his ascent) are reported, not adopted.
+[[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]] cited from the
+passage page and Prophecy and Vision but not revised: Luke 9:54–55 speaks to the fire, not the bears, and the page has
+nothing to correct. [[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]] made a page rather than a note because the
+count recurs in Kings (10:14) and joins two Elisha-and-Jehu scenes; it proposes no symbolism. Themes chosen: Curse,
+Judgment, Prophecy and Vision, Signs and Wonders, Language and Speech.
+
+Flagged, not resolved: 2 Kings 8:26 makes Ahaziah of Judah *twenty-two* at his accession and 2 Chronicles 22:2 makes
+him *forty-two*; recorded on [[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]] for the 2 Kings 8 ingest. Not a
+contradiction between pages: the youths' age is left open (*nəʿārîm qəṭannîm*, *yəlāḏîm*; 1 Kings 3:7; 12:8), noting
+the WEB's *youths* against older English *little children* (recalled).
+
+Reported, not adopted: that *Go up* taunts Elisha to ascend as Elijah did; that the youths spoke for Bethel's calf
+cult; that the curse vindicates the prophet's office as the fire did Elijah's; that the forty-two died (the text says
+*mauled*); that the bears enact Leviticus 26:22 — the link is recorded as the wiki's reading on
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]], since Kings does not
+cite it or say the bears were *sent*.
+
+Lexical claims checked in the WLC (all 39 morphhb files): 7046 (*qālas*) only 2 Kings 2:23; Ezekiel 16:31; 22:5;
+Habakkuk 1:10; 7047 (*qeles*) Jeremiah 20:8; Psalm 44:14; 79:4; 7142 (*qērēaḥ*) only 2 Kings 2:23 and Leviticus 13:40;
+1677 (*dōḇ*) in twelve verses; 1677 with 1234 (*bāqaʿ*) only 2 Kings 2:24 and Hosea 13:8; 1234 in 2 Kings at 2:24;
+3:26; 8:12; 15:16; 25:4; 5288 with 6996 in seven verses; 7043 with 8034 and 3068 only 2 Kings 2:24 (Nahum 1:14 a
+different construction); 1288 with 8034 and 3068 in seventeen; 6437 with 310 in twelve, among them 2 Samuel 1:7; 2:20;
+705 with 8147 in seventeen, the count of the slain only Judges 12:6; 2 Kings 2:24; 10:14; 2416 with 7921 only
+Leviticus 26:22; Ezekiel 5:17; 14:15; *baddereḵ* at 1 Kings 13:24 and 2 Kings 2:23. WEB from the stored books; Isaiah
+11:6–7; Jeremiah 20:8; Ezekiel 5:17; 14:15; Amos 5:19; Habakkuk 1:10; Lamentations 3:10; 2 Chronicles 22:2; 36:16;
+Luke 9:54–55 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

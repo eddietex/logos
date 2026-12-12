@@ -327,6 +327,15 @@ tree (Exodus 15:25) — and Elisha will throw again, meal into the pot of death 
 [[Elisha Heals the Waters of Jericho]] and [[Bitter Water Made Sweet - Marah and Elisha's Spring]]. Source: stored WEB
 Exodus 15:25; 2 Kings 2:20–22; 4:41; 6:6.
 
+### The bears from the woods — 2 Kings 2:24
+
+*Then two female bears came out of the woods* (2 Kings 2:24). The bears come at the curse, and the narrator links them
+with *then*, *wattēṣeʾnâ*, and nothing more; they are not said to be sent, and their coming out echoes the youths who
+*came out of the city* (2:23). Elisha's second sign after the Jordan is the reverse of his first: salt that healed a
+spring (2:20–22), and beasts that maul. See [[Elisha Mocked at Bethel]] and
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB 2
+Kings 2:20–24.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -448,6 +457,7 @@ Exodus 15:25; 2 Kings 2:20–22; 4:41; 6:6.
 - [[The Drought Ends]] — 1 Kings 18:43–45; seven looks; *a small cloud, like a man's hand*; *a great rain*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:8, 11, 14; the Jordan divided twice; *a chariot of fire and horses of fire*.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:20–22; salt thrown into the spring; *the waters were healed to this day*.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:24; two bears come out of the woods at the curse.
 
 ## Related themes
 

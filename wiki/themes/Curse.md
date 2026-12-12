@@ -496,6 +496,21 @@ here, not adopted. What the text does share is the formula: Hiel's loss came *ac
 by Joshua*, and the healing *according to Elisha's word which he spoke*. See [[Elisha Heals the Waters of Jericho]] and
 [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB Joshua 6:26; 1 Kings 16:34; 2 Kings 2:19–22.
 
+### *Cursed them in Yahweh's name* — 2 Kings 2:24
+
+At Bethel Elisha *looked behind him and saw them, and cursed them in Yahweh's name* (2 Kings 2:24). *Qillēl* with
+*bəšēm YHWH* is in the WLC only here; the phrase the law gives the Levites is the opposite, *to bless in his name*
+(Deuteronomy 10:8; 21:5), and David *blessed the people in the name of Yahweh of Armies* (2 Samuel 6:18). The one
+other curse by a god's name in the books ingested is Goliath's, *cursed David by his gods* (1 Samuel 17:43). The words
+of Elisha's curse are not given, and the text does not say it was just or unjust. What follows is the law's threat in
+Leviticus 26:22, *I will send the wild animals among you, which will rob you of your children*, though Kings does not
+cite it. A pericope apart, the city Joshua cursed is healed and the house of God is cursed. See
+[[Elisha Mocked at Bethel]],
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]], and
+[[A Blessing and a Curse Set Before You - Deuteronomy 11.26-28 and 30.15-20]]. Source: stored WEB Leviticus 26:22;
+Deuteronomy 10:8; 21:5; 1 Samuel 17:43; 2 Samuel 6:18; 2 Kings 2:19–24. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
@@ -616,6 +631,8 @@ by Joshua*, and the healing *according to Elisha's word which he spoke*. See [[E
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; *a proverb and a byword*; the passers-by's question.
 - [[Ahab King over Israel]] — 1 Kings 16:34; Joshua's curse on the builder of Jericho fulfilled on Hiel's sons.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:19–22; the water of the city once cursed healed; the curse not named.
+- [[Elisha Mocked at Bethel]] — 2 Kings 2:24; *cursed them in Yahweh's name*, in the WLC the phrase only here; the
+  curse's words not given.
 
 ## Related themes
 
