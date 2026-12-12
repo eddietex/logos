@@ -54,6 +54,20 @@ Yahweh, the God of Elijah?*, and the waters divide for him (2:12–14). See
 [[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]], and
 [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]].
 
+[[Elisha Heals the Waters of Jericho]] (2:15–22) is Elisha's first work alone, at [[Jericho]]. The company that watched
+from a distance confesses *The spirit of Elijah rests on Elisha* and bows to him (2:15), then presses him into a search
+for Elijah: *Perhaps Yahweh's Spirit has taken him up, and put him on some mountain*; fifty men search three days *but
+didn't find him*, in the words of the search for Joshua's spies from the same city (Joshua 2:22), and Elisha says
+*Didn't I tell you, "Don't go?"* (2:16–18). The men of the city say *the water is bad, and the land is barren* —
+*məšakkāleṯ*, *bereaving* — and he throws salt from a new jar into the spring: *Yahweh says, "I have healed these
+waters"*; *so the waters were healed to this day, according to Elisha's word which he spoke* (2:19–22), the formula
+Kings otherwise keeps for Yahweh's word. Whether the healing lifts Joshua's curse on the city (Joshua 6:26; 1 Kings
+16:34), the text does not say. See
+[[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]],
+[[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]],
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]], and
+[[Bitter Water Made Sweet - Marah and Elisha's Spring]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -80,7 +94,7 @@ merge, or reorder them freely.
 
 - [x] [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1–18
 - [x] [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14
-- [ ] Elisha Heals the Waters of Jericho — 2 Kings 2:15–22
+- [x] [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22
 - [ ] Elisha Mocked at Bethel — 2 Kings 2:23–25
 - [ ] Jehoram King of Israel — 2 Kings 3:1–3
 - [ ] The Campaign Against Moab — 2 Kings 3:4–27

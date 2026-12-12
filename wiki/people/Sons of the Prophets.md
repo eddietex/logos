@@ -9,7 +9,7 @@ A group page for *the sons of the prophets*, *bənê hannəḇîʾîm*, the prop
 days of Ahab and Elisha. *Sons* here marks membership, not descent. In the WLC the phrase is found at 1 Kings 20:35 and
 nine times in 2 Kings (2:3, 5, 7, 15; 4:1, 38; 5:22; 6:1; 9:1), all in the Elijah and Elisha narratives. Their
 companies are placed at Bethel (2 Kings 2:3) and at Jericho (2:5), and one of them has a widow and children (4:1).
-Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 2:7 are not yet ingested.
+Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 2:15 are not yet ingested.
 
 Unqualified, because the phrase names one recurring company within one narrative span and no other page shares the
 name. The earlier *band of prophets* and *company of the prophets* of Samuel's time use different words (*ḥeḇel
@@ -44,28 +44,49 @@ At Elisha's return they confess *The spirit of Elijah rests on Elisha* (2:15, th
 [[Elijah Taken Up to Heaven]]. Source: stored WEB 1 Kings 12:29; 2 Kings 2:1–15. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-12.
 
+### *The spirit of Elijah rests on Elisha* — 2 Kings 2:15–18
+
+The fifty who watched *over against him* at Jericho see Elisha come back over the river and say *The spirit of Elijah
+rests on Elisha*; they *came to meet him, and bowed themselves to the ground before him* (2:15). The company that twice
+came out to Elisha with news about his master now treats him as master. In the same breath they doubt what they have
+seen: they offer *fifty strong men* to *seek your master* — *Perhaps Yahweh's Spirit has taken him up, and put him on
+some mountain, or into some valley* — and when Elisha says *Don't send them*, they *urged him until he was ashamed*
+(2:16–17). The fifty search three days and do not find him; Elisha's *Didn't I tell you, "Don't go?"* (2:18) is the
+company's first correction from its new head. Not they but *the men of the city* bring Elisha the bad water (2:19). See
+[[Elisha Heals the Waters of Jericho]],
+[[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]], and
+[[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]. Source: stored WEB 2 Kings 2:15–19. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - One of them asks his fellow to strike him, and condemns Ahab with a parable — 1 Kings 20:35–42,
   [[A Prophet Condemns Ahab]]
 - Companies at Bethel and Jericho tell Elisha that Yahweh will take his master today; fifty stand at a distance by the
   Jordan — 2 Kings 2:3–7, [[Elijah Taken Up to Heaven]]
+- The company at Jericho confesses *The spirit of Elijah rests on Elisha* and bows to him; presses him to let fifty men
+  search for Elijah, who search three days and do not find him — 2 Kings 2:15–18, [[Elisha Heals the Waters of Jericho]]
 
 ## Appears in
 
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:35; *a certain man of the sons of the prophets*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:3, 5, 7; *Do you know that Yahweh will take away your master from your head
   today?*; fifty *stood opposite them at a distance*.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–18; *The spirit of Elijah rests on Elisha*; the three-day search.
+- [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]
+- [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
 
 ## Related people
 
 - [[The Wounded Prophet (at the wayside)]] — one of them (20:35)
 - [[Band of Prophets (of Samuel's time)]] — the earlier prophetic company, in other words
 - [[Elijah the Tishbite]] — *I, even I only, am left* (19:10, 14)
-- [[Elisha]] — with whom the company is chiefly associated in 2 Kings; told twice that his master will be taken (2:3, 5)
+- [[Elisha]] — with whom the company is chiefly associated in 2 Kings; told twice that his master will be taken (2:3, 5);
+  confessed by them to bear Elijah's spirit, and bowed to (2:15)
 - [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets (18:4)
 
 ## Themes associated
 
 - [[Prophecy and Vision]]
 - [[Seeing and Being Seen]]
+- [[The Spirit of God]]

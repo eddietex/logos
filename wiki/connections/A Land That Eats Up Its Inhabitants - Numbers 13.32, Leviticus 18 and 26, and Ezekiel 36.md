@@ -47,3 +47,16 @@ eating God's people *as they eat bread* (WEB checked), so the image is not tied 
 - The report borrowed a real idea, the land's power over those on it, and left out the reason
   Leviticus gave for it, which was sin.
 - Ezekiel treats the slander of the land as something God answers.
+
+### 2 Kings 2:19–21 — the other word of Ezekiel 36:13
+
+Ezekiel 36:13 pairs two charges: *a devourer of men* (*ʾōkelet ʾādām*, the word of Numbers 13:32) and *a bereaver of
+your nation* (*məšakkeleṯ*). The second is the word the men of Jericho use of their own land: *the water is bad, and
+the land is barren*, *məšakkāleṯ* (2 Kings 2:19), answered by Elisha's *Yahweh says, "I have healed these waters. There
+shall not be from there any more death or barren wasteland"* (2:21). The participle is otherwise in the WLC only at
+Exodus 23:26. So both of Ezekiel's charges against the land have earlier uses: the spies' slander, and a real complaint
+at Jericho that Yahweh answers through Elisha, as he answers the slander through Ezekiel. See
+[[Elisha Heals the Waters of Jericho]] and
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]. Source: stored WEB Exodus 23:26; 2 Kings
+2:19–21. WEB Ezekiel 36:13–14 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.

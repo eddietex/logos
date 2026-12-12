@@ -37302,3 +37302,72 @@ father* and *rkb yśrʾl wpršyw* only 2 Kings 2:12; 13:14; 2388, 899, and 7167 
 *rāʾâ* three. WEB from the stored books; Jeremiah 2:6–8; Zechariah 13:8; Psalm 42:3; Joel 2:17; Micah 7:10; Malachi
 2:17; 4:5; Luke 9:51; 24:51; Acts 1:2, 8–11 checked at bible-api.com (`translation=web`), 2026-12-12.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 2.15-22 — Elisha Heals the Waters of Jericho
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 2:15–22. The
+company at Jericho sees Elisha come back over the river and confesses *The spirit of Elijah rests on Elisha*, bowing to
+him; then presses him, *until he was ashamed*, to let fifty men search for Elijah — *Perhaps Yahweh's Spirit has taken
+him up, and put him on some mountain, or into some valley* — who search three days *but didn't find him*; *Didn't I tell
+you, "Don't go?"*. The men of the city: *the water is bad, and the land is barren*; a new jar, salt thrown into the
+spring, *Yahweh says, "I have healed these waters. There shall not be from there any more death or barren wasteland"*;
+*the waters were healed to this day, according to Elisha's word which he spoke*. New passage
+[[Elisha Heals the Waters of Jericho]]; new connections
+[[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]] (`verbal-parallel`),
+[[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]] (`verbal-parallel`), and
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph); people [[Elisha]] (new section; *Ahead* trimmed;
+timeline, appears in, related people, themes), [[Elijah the Tishbite]] (new section; timeline, appears in), and
+[[Sons of the Prophets]] (new section; the *not yet ingested* note narrowed to after 2:15; timeline, appears in, related
+people, themes); place [[Jericho]] (new section, appears in, events); themes [[The Spirit of God]], [[Healing]],
+[[Signs and Wonders]], [[Prophecy and Vision]], [[Barrenness]], [[Curse]], and [[Life and Death]] (new section each; key
+passage added, and Healing's existing 2:19–22 key-passage line now links the passage); connections
+[[Bitter Water Made Sweet - Marah and Elisha's Spring]] (*not yet ingested* entry replaced with the passage link; new
+paragraph, which narrows its own earlier contrast — see below),
+[[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]],
+[[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]],
+[[He Served Him - Joshua for Moses and Elisha for Elijah]],
+[[Joshua’s Curse on Jericho and Hiel’s Sons]],
+[[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]], and
+[[A Land That Eats Up Its Inhabitants - Numbers 13.32, Leviticus 18 and 26, and Ezekiel 36]] (passage entry or
+paragraph each). Indexes: [[books/index|Books]] (2 Kings 3 / 58); people (Elijah and Elisha in A–E; Sons of the Prophets
+in N–Z); places (Jericho); seven theme rows; connections (Bitter Water revised in A–C; Elijah's Mantle and He Served Him
+revised in D–H; A Land That Bereaves new, A Land That Eats and Joshua's Curse revised in I–N; The Spirit Rested on Them
+new and The Spirit of Yahweh Will Carry You revised in O–S; Three Days Searched new and The Taking of Enoch revised in
+T–Z); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 629 passages, 589 people, 687 places, 88 themes,
+1333 connections).
+
+Judgment calls: boundary kept as planned, 2:15–22; 2:15 stays here because it opens the Jericho scene, and 2:18 (*he
+stayed at Jericho*) joins the search to the spring; 2:23 (*He went up from there to Bethel*) begins the next box. Title
+kept from the plan; checked against every passage title in the wiki and every planned 2 Kings title, no collision. No
+new person or place pages: the fifty strong men belong to [[Sons of the Prophets]]; *the men of the city* (2:19) are an
+unnamed group with one line; the spring is part of [[Jericho]]. [[God]] not revised, as for the last several pericopes;
+*Yahweh says, "I have healed these waters"* is carried on the passage page and on [[Healing]].
+[[A Covenant of Salt - Leviticus 2 and Numbers 18]] cited from the passage page but not revised: the salt at Jericho is
+not called covenant salt, and the page has nothing to correct. Themes chosen: The Spirit of God, Prophecy and Vision,
+Healing, Signs and Wonders, Barrenness, Life and Death, Curse.
+
+Revised in light of this pericope, not a contradiction between pages: [[Bitter Water Made Sweet - Marah and Elisha's Spring]]
+contrasted Marah's healing by God with Jericho's *gift "according to Elisha's word"*. The Jericho word is itself *kōh ʾāmar
+YHWH … rippîṯî*, *Yahweh says, "I have healed"*, so in both the healer is Yahweh; the new paragraph says so and leaves the
+earlier sentence standing as the page's first reading. Recorded on [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]
+and on the passage page: the WEB's Genesis 5:24 *he was not found* renders Hebrew *wəʾênennû*, *and he was not*; *not
+found* is Hebrews 11:5's wording (following the Septuagint, recalled, not checked), so the *not found* link between Enoch
+and Elijah (2:17) holds in the WEB and Hebrews, not in the Hebrew of Genesis.
+
+Reported, not adopted: that the bad water was Joshua's curse (Joshua 6:26) and the healing its lifting — the text names
+no curse, and the curse fell on the rebuilder and was fulfilled on Hiel (1 Kings 16:34); recorded on the passage page,
+[[Jericho]], [[Curse]], and [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Any natural explanation of the salt.
+
+Lexical claims checked in the WLC (all 39 morphhb files): lemmas 5117 and 7307 together in nine verses (Numbers 11:25,
+26; 2 Kings 2:15; Isaiah 7:2; 11:2; 63:14; Ezekiel 37:1; Zechariah 6:8; Ecclesiastes 7:9); *rwḥ ʾlyhw* only 2 Kings
+2:15; 5375, 7307, 3068, and 7993 together only 2 Kings 2:16; 6484 (*pāṣar*) in seven verses; *ʿd bš* only Judges 3:25;
+2 Kings 2:17; 8:11; 1245, 4672, 7969, and 3117 together only Joshua 2:22 and 2 Kings 2:17; 7921 (*šākal*) in twenty-two
+verses, the piel participle feminine at Exodus 23:26; 2 Kings 2:19, 21; Ezekiel 36:13; 6746 (*ṣəlōḥîṯ*) only 2 Kings
+2:20; 4417 (*melaḥ*) in twenty-six verses; 4161 with 4325 in six verses; 7495 with 4325 in five (Jeremiah 15:18 not of
+healed water); 7495 with 4417 only 2 Kings 2:21 and Ezekiel 47:11; 4420 (*məlēḥâ*) in three; *kdbr X ʾšr dbr* twelve
+times, ten with *yhwh*, once *ʾlyšʿ* (2 Kings 2:22), once *ywsp* (Genesis 44:2); Genesis 5:24 *wʾynnw*; Ezekiel 37:1
+*biqʿâ*. WEB from the stored books; Isaiah 11:2; Ezekiel 36:12–14; 37:1; 47:8–11; Malachi 3:11; Psalm 107:33–36; Luke
+1:17; Hebrews 11:5 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

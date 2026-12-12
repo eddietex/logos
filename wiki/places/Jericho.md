@@ -226,6 +226,23 @@ See [[Elijah Taken Up to Heaven]] and
 [[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]. Source: stored WEB Joshua 3:16; 1 Kings
 16:34; 2 Kings 2:4–7, 15–22.
 
+### *I have healed these waters* — 2 Kings 2:15–22
+
+Elisha comes back over the Jordan to the city, and *stayed at Jericho* (2:18) while the company's fifty search the hills
+for Elijah three days and find nothing — the words of the search are those of Joshua 2:22, when the pursuers from Jericho
+sought Joshua's spies at the mountain three days and did not find them. Then *the men of the city* speak: *the situation
+of this city is pleasant, as my lord sees; but the water is bad, and the land is barren* (2:19) — *məšakkāleṯ*,
+*bereaving*, a participle of the verb of losing children. Elisha throws salt from a new jar into *the spring of the
+waters* and says *Yahweh says, "I have healed these waters. There shall not be from there any more death or barren
+wasteland"*; *so the waters were healed to this day* (2:20–22). The city is inhabited and has *men of the city* a
+generation after Hiel. Whether the bad water was Joshua's curse (Joshua 6:26), and the healing its lifting, the text does
+not say (the joined reading reported, not adopted). The healing is closed by the formula that closed Hiel's loss,
+*according to … word, which he spoke* (1 Kings 16:34; 2 Kings 2:22). The spring is not named or placed in the text. See
+[[Elisha Heals the Waters of Jericho]], [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]],
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]], and
+[[Bitter Water Made Sweet - Marah and Elisha's Spring]]. Source: stored WEB Joshua 2:22; 6:26; 1 Kings 16:34; 2 Kings
+2:15–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:5; *Wait at Jericho until your beards have grown*.
@@ -274,6 +291,10 @@ See [[Elijah Taken Up to Heaven]] and
 - [[Ahab King over Israel]] — 1 Kings 16:34; *Hiel the Bethelite built Jericho*.
 - [[Joshua’s Curse on Jericho and Hiel’s Sons]]
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:4–5; *Yahweh has sent me to Jericho*; the sons of the prophets there.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22; *he stayed at Jericho*; *the water is bad, and the land is
+  barren*; *I have healed these waters*.
+- [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
+- [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]
 
 ## Related places
 
@@ -294,3 +315,5 @@ See [[Elijah Taken Up to Heaven]] and
   [[Ahab King over Israel]]
 - A company of the sons of the prophets tells Elisha that Yahweh will take his master today — 2 Kings 2:4–5,
   [[Elijah Taken Up to Heaven]]
+- The company of the sons of the prophets confesses Elijah's spirit on Elisha and searches three days for Elijah; Elisha
+  heals the city's spring with salt — 2 Kings 2:15–22, [[Elisha Heals the Waters of Jericho]]

@@ -8,6 +8,8 @@ tags: [connection]
 ## Passages involved
 - [[The Fall of Jericho]] — Joshua 6:26.
 - [[Ahab King over Israel]] — 1 Kings 16:34 (stored WEB).
+- Compare [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:19–22 (stored WEB); the city's water healed, the curse not
+  named.
 
 ## Analysis
 
@@ -36,3 +38,17 @@ sacrifice is described, and the mechanism of the sons' loss is unspecified. Flag
 named as a place between Joshua and Hiel (Joshua 18:21; Judges 3:13; 2 Samuel 10:5). See [[Hiel]],
 [[Abiram (son of Hiel)]], and [[Segub (son of Hiel)]]. Source: stored WEB Joshua 6:26; 1 Kings 14:18; 15:29; 16:34;
 17:16. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 2 Kings 2:19–22 — the healed water
+
+[[Elisha Heals the Waters of Jericho]] is the next thing Kings tells of the city. *The men of the city* say *the water is
+bad, and the land is barren* — *məšakkāleṯ*, a participle of *šākal*, the verb of losing children — and Elisha says
+*Yahweh says, "I have healed these waters. There shall not be from there any more death or barren wasteland"* (2:19,
+21). The healing is closed with the formula that closed Hiel's loss: *according to Yahweh's word, which he spoke by
+Joshua* (1 Kings 16:34); *according to Elisha's word which he spoke* (2 Kings 2:22) — in Kings the only use of the
+formula with a man's name in place of Yahweh's. The text does not say the bad water was Joshua's curse or that the
+healing lifted it; Joshua's oath fell on the rebuilder, and it has already been fulfilled. The joined reading — the
+cursed city's barrenness healed — is common (recalled, not checked) and is reported here, not adopted. The page's
+position on the mechanism of Hiel's loss is unchanged. See
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]. Source: stored WEB Joshua 6:26; 1 Kings
+16:34; 2 Kings 2:19–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

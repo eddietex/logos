@@ -1283,6 +1283,13 @@ man who asked to die is taken without dying. See [[Elijah Taken Up to Heaven]], 
 and [[The Hope of Resurrection in the Old Testament]]. Source: stored WEB Genesis 5:24; Ruth 1:17; 1 Kings 19:4; 2 Kings
 2:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *No more death* — 2 Kings 2:21
+
+*Yahweh says, "I have healed these waters. There shall not be from there any more death or barren wasteland"* (2:21).
+*Māweṯ*, *death*, is put in the water, as it will be put in the pot — *there is death in the pot!* (4:40) — and in both
+Elisha throws something in and the death is gone. Elijah, taken without dying, is searched for three days and not found
+(2:17). See [[Elisha Heals the Waters of Jericho]]. Source: stored WEB 2 Kings 2:17, 21; 4:40–41.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1818,6 +1825,7 @@ and [[The Hope of Resurrection in the Old Testament]]. Source: stored WEB Genesi
   *your son lives*.
 - [[Elijah at Horeb]] — 1 Kings 19:2–4, 10, 14; *ran for his life*; *It is enough. Now, O Yahweh, take away my life*; *they seek my life*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–11; Elijah taken up by a whirlwind into heaven without dying, as Enoch was taken.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:21; *There shall not be from there any more death*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

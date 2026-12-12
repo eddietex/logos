@@ -201,6 +201,18 @@ ask whether the sick will live, and every answer is death; see
 [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]] and
 [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 2 Kings 1:2–4, 17.
 
+### *I have healed these waters* — 2 Kings 2:19–22
+
+Elisha's first word in Yahweh's name is a healing, and its object is water: *Yahweh says, "I have healed these waters.
+There shall not be from there any more death or barren wasteland"* (2:21) — *rippîṯî*, piel, and then *wayyērāpû
+hammayim*, *the waters were healed to this day* (2:22). At Marah Yahweh *heals* the people and the water is *made sweet*
+(Exodus 15:25–26); at Jericho the water is healed. In the WLC only Ezekiel's river from the temple has water healed
+again (Ezekiel 47:8–9, WEB checked), where the marshes *will not be healed* but *given up to salt* (47:11). The healer is
+Yahweh; the means, salt thrown from a new jar, is not explained. See [[Elisha Heals the Waters of Jericho]],
+[[Bitter Water Made Sweet - Marah and Elisha's Spring]], and
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]. Source: stored WEB Exodus 15:25–26;
+2 Kings 2:19–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16, 23; *you will be well*; *Saul was refreshed, and was well*.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
@@ -237,7 +249,7 @@ ask whether the sick will live, and every answer is death; see
 - [[Miriam and Aaron Against Moses]] — Numbers 12:13; *"Heal her, God, I beg you!"*
 - **Deuteronomy 28:60; 32:39** — the diseases of Egypt brought back; *"I wound and I heal"* *(not yet
   ingested)*
-- **2 Kings 2:19–22** — *"I have healed these waters"* — [[Bitter Water Made Sweet - Marah and Elisha's Spring]]
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:19–22; *"I have healed these waters"*; see [[Bitter Water Made Sweet - Marah and Elisha's Spring]]
   *(not yet ingested)*
 
 - [[Laws of Violence and Injury]] — Exodus 21:12–36; distinctions and remedies for injury and loss

@@ -24,8 +24,9 @@ tags: [connection]
   place*
 - [[The Call of Elisha]] — **1 Kings 19:21** — *Then he arose, and went after Elijah, and served him.*
 - [[Elijah Taken Up to Heaven]] — **2 Kings 2:8–14** — the Jordan struck with the mantle and crossed *on dry ground*; *Please let a double
-  portion of your spirit be on me*; Elisha strikes it again and crosses back (stored WEB); *The spirit of Elijah rests on
-  Elisha* follows at 2:15 (*not yet ingested*)
+  portion of your spirit be on me*; Elisha strikes it again and crosses back (stored WEB)
+- [[Elisha Heals the Waters of Jericho]] — **2 Kings 2:15** — *The spirit of Elijah rests on Elisha.* They came to meet
+  him, and bowed themselves to the ground before him (stored WEB)
 - **2 Kings 3:11** — *Elisha the son of Shaphat, who poured water on the hands of Elijah, is here* (WEB checked; *not
   yet ingested*)
 
@@ -56,6 +57,14 @@ Joshua 3:17, and Elisha's crossing back follows his oath *I will not leave you* 
 not fail you nor forsake you* to Joshua (Joshua 1:5). The rows for 2:15 and 3:11 are from the WEB checked at
 bible-api.com and will be revised when those pericopes are. See
 [[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]].
+
+**2 Kings 2:15 now ingested.** In [[Elisha Heals the Waters of Jericho]] the confession follows the crossing as Israel's
+regard for Joshua followed his: *On that day, Yahweh magnified Joshua in the sight of all Israel; and they feared him, as
+they feared Moses* (Joshua 4:14), at the Jordan by Jericho; *the spirit of Elijah rests on Elisha. They came to meet him,
+and bowed themselves to the ground before him* (2 Kings 2:15), at the Jordan by Jericho. Both acknowledgments come from
+onlookers who saw the river parted. *Rests*, *nûaḥ*, is the verb of the spirit taken from Moses and put on the seventy
+(Numbers 11:25); see [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]. Source: stored WEB
+Numbers 11:25; Joshua 4:14; 2 Kings 2:15.
 
 **Limits.** Neither Kings nor the Pentateuch cites the other. *Šāraṯ* occurs about a hundred times in the WLC, most of
 them of sanctuary service, so the verb alone proves little; the likeness is in the sequence of attendant, mountain,

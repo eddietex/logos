@@ -487,6 +487,15 @@ terms are met word for word. The text does not say how the sons died or that Hie
 [[Ahab King over Israel]] and [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB Joshua 6:26; 1 Kings
 16:34.
 
+### Jericho's water healed — 2 Kings 2:19–22
+
+The city rebuilt under Joshua's curse (Joshua 6:26; 1 Kings 16:34) has bad water and a land that *bereaves*
+(*məšakkāleṯ*), and Elisha heals it in Yahweh's name (2 Kings 2:19–22). The text does not name the curse or say the
+healing lifted it; the curse was on the rebuilder and was fulfilled on Hiel. The joined reading is common and reported
+here, not adopted. What the text does share is the formula: Hiel's loss came *according to Yahweh's word, which he spoke
+by Joshua*, and the healing *according to Elisha's word which he spoke*. See [[Elisha Heals the Waters of Jericho]] and
+[[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB Joshua 6:26; 1 Kings 16:34; 2 Kings 2:19–22.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
@@ -606,6 +615,7 @@ terms are met word for word. The text does not say how the sons died or that Hie
   blessed*.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:7–9; *a proverb and a byword*; the passers-by's question.
 - [[Ahab King over Israel]] — 1 Kings 16:34; Joshua's curse on the builder of Jericho fulfilled on Hiel's sons.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:19–22; the water of the city once cursed healed; the curse not named.
 
 ## Related themes
 

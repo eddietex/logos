@@ -106,7 +106,7 @@ Connection pages filed under A–C, ignoring a leading *A*, *An*, or *The*. Part
 | [[A Bill of Divorce - Deuteronomy 24.1-4, Isaiah 50.1, and Jeremiah 3]] | prophetic-reuse | [[Divorce, Remarriage, and the Newlywed]] (Deuteronomy 24:1–4) · Jeremiah 3:1, 8 · Isaiah 50:1 · Malachi 2:16 · Numbers 35:33 |
 | [[The Binding of Isaac in the New Testament]] | quotation | Genesis 22:1–19 · Hebrews 11:17–19 · James 2:21–23 · Romans 8:32 · John 3:16 |
 | [[Birds and Cleansing - Persons and Houses in Leviticus 14]] | legal-ritual-parallel | [[The Cleansing of the Leper]] · [[Mildew in a House]] (Leviticus 14:1–57) |
-| [[Bitter Water Made Sweet - Marah and Elisha's Spring]] | parallel | Exodus 15:23–26 · [[Elijah Taken Up to Heaven]] (2 Kings 2:14) · 2 Kings 2:19–22 · Ezekiel 47:8–9 · Revelation 22:2 |
+| [[Bitter Water Made Sweet - Marah and Elisha's Spring]] | parallel | Exodus 15:23–26 · [[Elijah Taken Up to Heaven]] (2 Kings 2:14) · [[Elisha Heals the Waters of Jericho]] (2 Kings 2:19–22) · Ezekiel 47:8–9 · Revelation 22:2 |
 | [[Blameless Before Anyone Is Watching]] | parallel | Genesis 6:9 · Job 1:1 · Job 1:8, 2:3 · Genesis 7:1 · Ezekiel 14:12–20 · James 5:11 · Hebrews 11:7 |
 | [[Blasphemy Forbidden and Judged - Exodus 22 and Leviticus 24]] | parallel | Exodus 22:28 · Leviticus 24:10–23 · [[Naboth's Vineyard]] (1 Kings 21:10, 13) |
 | [[Blessed Among Women - Jael in Judges 5.24 and Mary in Luke 1]] | literary-parallel | [[The Song of Deborah]] (Judges 5:24) · Luke 1:28, 42 |

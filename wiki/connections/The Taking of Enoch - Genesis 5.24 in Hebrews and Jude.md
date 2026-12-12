@@ -102,6 +102,15 @@ is made the condition of his successor's gift (2:10). See
 [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]. Source: stored WEB 2 Kings 2:1–17. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-12.
 
+**2 Kings 2:17 now ingested — and a limit on *not found*.** In [[Elisha Heals the Waters of Jericho]] the fifty *searched
+for three days, but didn't find him*, *wəlōʾ məṣāʾuhû*. The WEB's Genesis 5:24 reads *he was not found*, which makes the
+match look verbal; but the Hebrew of Genesis 5:24 is *wəʾênennû*, *and he was not*, with no verb *find*. *He was not
+found* is the wording of Hebrews 11:5 (WEB checked), which follows the Septuagint (recalled, not checked). So Elijah and
+Enoch share *not found* in the WEB and in Hebrews, and share *lāqaḥ*, *take*, in the Hebrew; the search that finds
+nothing is Elijah's alone. See [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]. Source: stored WEB
+Genesis 5:24; 2 Kings 2:16–18. WEB Hebrews 11:5 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-12.
+
 ## Significance
 
 Genesis 5:24 is the Old Testament's earliest hint that the sentence of Genesis 3 is not the last word

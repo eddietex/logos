@@ -283,6 +283,18 @@ precedents; the Spirit that comes after the master is taken up returns in Acts 1
 [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]. Source: stored WEB Numbers 11:29;
 Deuteronomy 21:17; 34:9; 2 Kings 2:9–15. WEB Acts 1:8–9 checked at bible-api.com, 2026-12-12.
 
+### *The spirit of Elijah rests on Elisha* — 2 Kings 2:15–16
+
+The sons of the prophets at Jericho see Elisha come back over the parted river and confess *nāḥâ rûaḥ ʾēlîyāhû
+ʿal-ʾĕlîšāʿ*, *the spirit of Elijah rests on Elisha* (2:15) — the verb of the Spirit taken from Moses and resting on the
+seventy (Numbers 11:25–26), and of Isaiah's *Yahweh's Spirit will rest on him* (Isaiah 11:2, WEB checked). *The spirit
+of Elijah* is in the WLC only here; in the next verse the same company speaks of *Yahweh's Spirit*, which may have *taken
+him up, and put him on some mountain* (2:16), Obadiah's fear (1 Kings 18:12). The text does not distinguish the prophet's
+spirit from Yahweh's; it puts the two phrases side by side. See [[Elisha Heals the Waters of Jericho]],
+[[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]], and
+[[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]]. Source: stored WEB
+Numbers 11:25–26; 1 Kings 18:12; 2 Kings 2:15–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:2; *Yahweh's Spirit spoke by me. His word was on my tongue.*
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20, 23; *God's Spirit came on Saul's messengers*; *came on him also*.
@@ -319,6 +331,7 @@ Deuteronomy 21:17; 34:9; 2 Kings 2:9–15. WEB Acts 1:8–9 checked at bible-api
 - [[The Drought Ends]] — 1 Kings 18:46; *Yahweh's hand was on Elijah*; the run to Jezreel.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:21–24; *the spirit* in the council; *Which way did Yahweh's Spirit go from me?*
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:9–10; *Please let a double portion of your spirit be on me*.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–16; *The spirit of Elijah rests on Elisha*; *Perhaps Yahweh's Spirit has taken him up*.
 
 ## Related themes
 

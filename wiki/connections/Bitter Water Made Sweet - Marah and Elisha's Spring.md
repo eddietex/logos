@@ -13,7 +13,7 @@ tags: [connection]
 - **2 Kings 2:19–22** — *"the water is bad, and the land is barren." He said, "Bring me a new jar, and put
   salt in it." … He went out to the spring of the waters, and threw salt into it, and said, "Yahweh says,
   'I have healed these waters. There shall not be from there any more death or barren wasteland.'" So the
-  waters were healed to this day, according to Elisha's word which he spoke.* (WEB; *not yet ingested*)
+  waters were healed to this day, according to Elisha's word which he spoke.* — [[Elisha Heals the Waters of Jericho]]
 
 ## Analysis
 
@@ -65,5 +65,21 @@ the WLC search covered Isaiah, Jeremiah, Ezekiel, 2 Kings, and Psalms, not the w
 together, Marah and Jericho show the sign passing from the lawgiver to the prophets, and Ezekiel carries the
 healed water forward to the end.** Marah ties the healing to the God who heals and to a condition; Jericho
 ties it to the prophet's word and to the place. Both end in water anyone can drink.
+
+**2 Kings 2:19–22 now ingested.** [[Elisha Heals the Waters of Jericho]] adds four things to the table above. First,
+the *barren* land is *məšakkāleṯ*, a participle of *šākal*, the verb of losing children: the land *bereaves* (see
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]); and the verse before Exodus 23:26
+promises *he will bless your bread and your water, and I will take sickness away* (Exodus 23:25). Second, the healing
+word at Jericho is Yahweh's in Elisha's mouth — *kōh ʾāmar YHWH rippîṯî*, *Yahweh says, "I have healed"* — so the
+contrast drawn above between Marah's God who heals and Jericho's prophet's word is narrower than it looked: in both the
+healer is Yahweh, and Kings' closing *according to Elisha's word which he spoke* is the formula Kings otherwise uses ten
+times of *Yahweh's* word (1 Kings 15:29; 17:16; 2 Kings 1:17 and others). Third, *rāpāʾ* and *melaḥ* share a verse in
+the WLC only at 2 Kings 2:21 and Ezekiel 47:11, where the marshes *will not be healed. They will be given up to salt*:
+the same salt heals in Kings and marks what is left unhealed in Ezekiel. Fourth, Elisha *throws* (*šālak*) again —
+meal into the pot of *death* (2 Kings 4:40–41) and a stick into the water for the axe head (6:6), the second the nearest
+to Marah's wood in water (stored WEB; not yet ingested). The sequence noted above, water crossed and then water healed,
+is confirmed by the pericope boundary: 2:14 and 2:19–22 are one walk from the Jordan to Jericho's spring. Source: stored
+WEB Exodus 15:25–26; 23:25–26; 2 Kings 2:14–22; 4:40–41; 6:6. WEB Ezekiel 47:8–11 checked at bible-api.com, 2026-12-12.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 See also [[Healing]], [[Signs and Wonders]], and [[Moses]].

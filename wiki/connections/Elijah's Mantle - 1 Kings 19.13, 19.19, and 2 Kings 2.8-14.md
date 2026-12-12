@@ -41,7 +41,9 @@ mantle's name but asks *Where is Yahweh, the God of Elijah?* (2:14).
   by him at Elijah's going.
 - Its uses track Elijah's story from the cave, where he asked to die, to the river, where he is taken without dying.
 - The phrase *the mantle of Elijah* for an inherited office comes from this chapter; the text's own sign of the
-  succession is the parted water and the sons' confession, *The spirit of Elijah rests on Elisha* (2:15).
+  succession is the parted water and the sons' confession, *The spirit of Elijah rests on Elisha* (2:15; now ingested,
+  [[Elisha Heals the Waters of Jericho]]). The confession names the spirit, not the mantle: what the company saw was the
+  river divide for the man holding it.
 
 Source: stored WEB Genesis 25:25; Exodus 7:20; 33:22; Joshua 7:21, 24; 1 Kings 19:13, 16, 19; 2 Kings 2:8, 13–15. WEB
 Zechariah 13:4 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12;

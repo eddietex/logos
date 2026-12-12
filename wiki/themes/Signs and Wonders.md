@@ -318,6 +318,15 @@ divide, and the sign marks him as successor (2:14–15). See [[Elijah Taken Up t
 [[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]]. Source: stored WEB Exodus 7:20; 14:21;
 Joshua 3:17; 2 Kings 2:8–15; 6:17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### Salt in the spring — 2 Kings 2:20–22
+
+Elisha's first sign after the crossing: *Bring me a new jar, and put salt in it*; he throws the salt into *the spring of
+the waters* and speaks Yahweh's word over it (2:20–21). The act is Marah's — *wayyašlek*, *he threw*, as Moses threw the
+tree (Exodus 15:25) — and Elisha will throw again, meal into the pot of death (2 Kings 4:41) and a stick into the water
+(6:6). The sign is attested by its duration: *the waters were healed to this day* (2:22). See
+[[Elisha Heals the Waters of Jericho]] and [[Bitter Water Made Sweet - Marah and Elisha's Spring]]. Source: stored WEB
+Exodus 15:25; 2 Kings 2:20–22; 4:41; 6:6.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -438,6 +447,7 @@ Joshua 3:17; 2 Kings 2:8–15; 6:17. Hebrew WLC (OpenScriptures morphhb), all 39
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24, 33–39; *the God who answers by fire*; the fire on the drenched altar.
 - [[The Drought Ends]] — 1 Kings 18:43–45; seven looks; *a small cloud, like a man's hand*; *a great rain*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:8, 11, 14; the Jordan divided twice; *a chariot of fire and horses of fire*.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:20–22; salt thrown into the spring; *the waters were healed to this day*.
 
 ## Related themes
 

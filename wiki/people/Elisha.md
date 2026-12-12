@@ -79,9 +79,30 @@ See [[Elijah Taken Up to Heaven]], [[He Served Him - Joshua for Moses and Elisha
 19:20; 2 Kings 2:1–14; 13:14. WEB Jeremiah 2:8 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
 
+### *I have healed these waters* — 2 Kings 2:15–22
+
+The company at Jericho that watched from a distance sees him come back over the river and says *The spirit of Elijah
+rests on Elisha* — *nāḥâ*, the verb of the spirit resting on the seventy elders (Numbers 11:25) — and bows to the ground
+before him (2:15). In the next breath they want fifty men to search for Elijah, *Perhaps Yahweh's Spirit has taken him
+up*; he says *Don't send them*, is pressed *until he was ashamed*, and gives way; they search three days and do not find
+him, and he says only *Didn't I tell you, "Don't go?"* (2:16–18). The men of the city bring him the city's need, *the
+water is bad, and the land is barren* — *məšakkāleṯ*, *bereaving* — and he asks for *a new jar* with salt, throws the
+salt into the spring, and speaks his first word in the messenger form: *Yahweh says, "I have healed these waters. There
+shall not be from there any more death or barren wasteland"* (2:19–21). *So the waters were healed to this day,
+according to Elisha's word which he spoke* (2:22) — in Kings the only time the formula *according to the word … which he
+spoke* names a man rather than Yahweh. His first acts alone are a refusal proved right and a gift that lasts. Elijah's
+work began with water withheld (1 Kings 17:1); his begins with water healed.
+
+See [[Elisha Heals the Waters of Jericho]],
+[[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]],
+[[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]],
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]], and
+[[Bitter Water Made Sweet - Marah and Elisha's Spring]]. Source: stored WEB Numbers 11:25; 1 Kings 17:1; 2 Kings
+2:15–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
-The spirit of Elijah confessed to rest on him at Jericho (2:15). He tells Hazael he will be king over Syria
+He tells Hazael he will be king over Syria
 (2 Kings 8:13), and sends the prophet who anoints Jehu (2 Kings 9:1–3). See
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]].
 
@@ -94,6 +115,9 @@ The spirit of Elijah confessed to rest on him at Jericho (2:15). He tells Hazael
 - Refuses three times to leave Elijah; crosses the Jordan with him on dry ground; asks a double portion of his spirit;
   sees him taken up; cries *My father, my father*; tears his clothes; takes up the mantle, strikes the Jordan, asks
   *Where is Yahweh, the God of Elijah?*, and crosses back — 2 Kings 2:1–14, [[Elijah Taken Up to Heaven]]
+- Confessed by the sons of the prophets at Jericho to bear Elijah's spirit; refuses their search for Elijah, yields, and
+  is proved right; heals Jericho's spring with salt, *Yahweh says, "I have healed these waters"* — 2 Kings 2:15–22,
+  [[Elisha Heals the Waters of Jericho]]
 
 ## Appears in
 
@@ -119,12 +143,19 @@ The spirit of Elijah confessed to rest on him at Jericho (2:15). He tells Hazael
 - [[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]]
 - [[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]]
 - [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22; *The spirit of Elijah rests on Elisha*; *Didn't I tell you,
+  "Don't go?"*; *I have healed these waters*.
+- [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]
+- [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
+- [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]
+- [[Bitter Water Made Sweet - Marah and Elisha's Spring]]
 
 ## Related people
 
 - [[Elijah the Tishbite]] — whose successor he is named to be (19:16); who throws his mantle on him, and whom he
   follows and serves (19:19–21); whom he will not leave, sees taken up, and calls *My father* (2 Kings 2:1–14)
-- [[Sons of the Prophets]] — who ask him at Bethel and Jericho whether he knows his master will be taken (2 Kings 2:3, 5)
+- [[Sons of the Prophets]] — who ask him at Bethel and Jericho whether he knows his master will be taken (2 Kings 2:3, 5);
+  who confess Elijah's spirit on him, bow to him, and press him into a search (2:15–18)
 - [[Joshua (son of Nun)]] — *Moses' servant* before he was Moses' successor; the same verb, *šāraṯ*
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17)
 
@@ -138,6 +169,7 @@ The spirit of Elijah confessed to rest on him at Jericho (2:15). He tells Hazael
 - [[The Spirit of God]]
 - [[Birthright and the Firstborn]]
 - [[Seeing and Being Seen]]
+- [[Healing]]
 - [[Signs and Wonders]]
 - [[Mourning and Lament]]
 - [[Oaths and Vows]]

@@ -174,6 +174,17 @@ The vindicated wife *shall be free, and shall conceive offspring* (28). The text
 
 See [[The Suspected Wife]]. Source: stored WEB Numbers 5.
 
+### *The land is barren* — 2 Kings 2:19–21
+
+At Jericho barrenness is said of a land: *the water is bad, and the land is barren* (2:19). The Hebrew is
+*məšakkāleṯ*, a participle of *šākal*, *bereave*, *miscarry* — the land that loses young, whether people's, flocks', or
+fields' the text does not say. It is the word of Exodus 23:26's promise, *No one will miscarry or be barren in your
+land*, and of Ezekiel's land that *has been a bereaver of your nation* (Ezekiel 36:13, WEB checked). Elisha's word in
+Yahweh's name ends it: *There shall not be from there any more death or barren wasteland* (2:21). See
+[[Elisha Heals the Waters of Jericho]] and
+[[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]. Source: stored WEB Exodus 23:26; 2 Kings
+2:19–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:23; *Michal the daughter of Saul had no child to the day of her death*.
@@ -270,6 +281,7 @@ See [[The Suspected Wife]]. Source: stored WEB Numbers 5.
 - [[The Suspected Wife]] — Numbers 5:27–28; offspring as the outcome of innocence.
 - [[The Announcement of Samson's Birth]] — Judges 13:2–3, 24; Manoah's barren wife, the annunciation, and Samson's birth.
 - [[The Birth of Obed]] — Ruth 4:13; *Yahweh enabled her to conceive* after a marriage in Moab with no child reported.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:19–21; *the land is barren*, *məšakkāleṯ*, *bereaving*; *no more … barren wasteland*.
 
 ## Related themes
 

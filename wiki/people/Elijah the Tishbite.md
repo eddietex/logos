@@ -252,6 +252,18 @@ See [[Elijah Taken Up to Heaven]], [[Taken Up While They Watched - 2 Kings 2.9-1
 Deuteronomy 21:17; 34:6; 1 Kings 18:12; 19:4, 13, 19; 2 Kings 2:1–17; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-12.
 
+### *They searched for three days, but didn't find him* — 2 Kings 2:15–18
+
+After the whirlwind the company at Jericho confesses *The spirit of Elijah rests on Elisha* — *rûaḥ ʾēlîyāhû*, the only
+place in the WLC where the spirit is named by a man — and then wants to search for him: *Perhaps Yahweh's Spirit has
+taken him up, and put him on some mountain, or into some valley* (2:15–16). It is Obadiah's fear (1 Kings 18:12) said
+after the event, and it fails as Ahab's search did (18:10): fifty men search three days *but didn't find him* (2:17). The
+words of the search match Joshua 2:22, the search for the spies from the same city. Elijah's own story ends with no
+body, no grave, and a search that finds nothing. See [[Elisha Heals the Waters of Jericho]],
+[[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]], and
+[[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]. Source: stored WEB Joshua 2:22; 1 Kings
+18:10, 12; 2 Kings 2:15–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 Malachi closes the prophets with
@@ -296,6 +308,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - Walks with Elisha from Gilgal by Bethel and Jericho to the Jordan; strikes the river with his mantle and crosses on
   dry ground; offers *Ask what I shall do for you*; taken up by a whirlwind into heaven as a chariot and horses of fire
   part the two; his mantle falls to Elisha — 2 Kings 2:1–14, [[Elijah Taken Up to Heaven]]
+- His spirit confessed to rest on Elisha; searched for three days by fifty men of the sons of the prophets, and not
+  found — 2 Kings 2:15–18, [[Elisha Heals the Waters of Jericho]]
 
 ## Appears in
 
@@ -362,6 +376,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]]
 - [[As Yahweh Lives and as Your Soul Lives - 1 Samuel 20.3, 25.26, 2 Kings 2.2, and 4.30]]
 - [[Ask What I Shall Give You - 1 Kings 3.5, 2 Kings 2.9, and Mark 6.22-23]]
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–18; *The spirit of Elijah rests on Elisha*; sought three days
+  and not found.
+- [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
+- [[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]
 - [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]
 
 ## Related people

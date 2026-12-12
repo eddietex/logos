@@ -628,6 +628,16 @@ sign: the mantle, thrown on Elisha at his call (1 Kings 19:19), *fell from him*,
 successor as they did for the master (2:13–14). See [[Elijah Taken Up to Heaven]] and
 [[Elijah's Mantle - 1 Kings 19.13, 19.19, and 2 Kings 2.8-14]]. Source: stored WEB 1 Kings 19:19; 2 Kings 2:1–14.
 
+### *According to Elisha's word which he spoke* — 2 Kings 2:15–22
+
+The successor is confessed by the prophetic company, *The spirit of Elijah rests on Elisha* (2:15), and his word is
+tested both ways at once: *Don't send them*, overruled and proved right, *Didn't I tell you, "Don't go?"* (2:16–18); and
+*Yahweh says, "I have healed these waters"*, his first word in the messenger form (2:21). The closing formula,
+*according to Elisha's word which he spoke* (2:22), is used in Kings ten times with Yahweh's name and only here with a
+prophet's, though the word Elisha spoke was *Yahweh says*. See [[Elisha Heals the Waters of Jericho]] and
+[[The Spirit Rested on Them - Numbers 11.25-26, 2 Kings 2.15, and Isaiah 11.2]]. Source: stored WEB 1 Kings 15:29;
+16:34; 17:16; 2 Kings 1:17; 2:15–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -927,6 +937,7 @@ successor as they did for the master (2:13–14). See [[Elijah Taken Up to Heave
   *according to Yahweh's word which Elijah had spoken*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:1–14; the sons of the prophets foreknow the day; the double portion; the mantle; the
   waters divided for the successor.
+- [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–22; the successor confessed; *Didn't I tell you?*; *Yahweh says, "I have healed these waters"*; *according to Elisha's word*.
 
 ## Related themes
 
