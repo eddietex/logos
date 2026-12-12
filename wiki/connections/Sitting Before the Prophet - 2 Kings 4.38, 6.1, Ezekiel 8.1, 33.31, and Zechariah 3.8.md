@@ -9,8 +9,8 @@ tags: [connection]
 
 - **2 Kings 4:38** — *There was a famine in the land; and the sons of the prophets were sitting before him.* —
   [[Death in the Pot]]
-- **2 Kings 6:1** — *See now, the place where we live and meet with you is too small for us.* (stored WEB; not yet
-  ingested) — and 6:32, *Elisha was sitting in his house, and the elders were sitting with him*
+- **2 Kings 6:1** — *See now, the place where we live and meet with you is too small for us.* —
+  [[The Floating Axe Head]]; and 6:32, *Elisha was sitting in his house, and the elders were sitting with him*
 - **Ezekiel 8:1; 14:1; 20:1** — *as I sat in my house, and the elders of Judah sat before me*; *came to me, and sat
   before me*; *came to inquire of Yahweh, and sat before me* (WEB checked; not yet ingested)
 - **Ezekiel 33:31** — *they sit before you as my people, and they hear your words, but don't do them* (WEB checked; not
@@ -46,6 +46,16 @@ sitting before the prophet is not the same as doing his word.
 
 Source: stored WEB Genesis 43:33; 2 Samuel 7:18; 2 Kings 4:38; 6:1, 32. WEB Isaiah 23:18; Ezekiel 8:1; 14:1; 20:1;
 33:31; Zechariah 3:8 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
+## 2 Kings 6:1 now ingested
+
+The company's second sitting is ingested in [[The Floating Axe Head]]. The WEB's *the place where we live and meet with
+you* renders the single participle *yōšəḇîm*, with *šām ləp̄ānêḵā*, *there before you*: the place of sitting before the
+prophet has become *too small*, *ṣar*, and they go to the Jordan to build *a place … where we may live*, *lāšeḇeṯ*, the
+same verb (6:1–2). *Ṣar* with *māqôm* and *yāšaḇ* is otherwise only Isaiah 49:20; see
+[[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]]. Here, as at Gilgal, what follows the sitting is not a
+lesson but work and a wonder. Source: stored WEB 2 Kings 6:1–2. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
 See also [[Sons of the Prophets]], [[Elisha]], and [[Prophecy and Vision]].

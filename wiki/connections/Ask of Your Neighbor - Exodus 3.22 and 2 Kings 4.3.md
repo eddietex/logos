@@ -42,3 +42,11 @@ See [[Prophet's Widow (of Elisha's time)]], [[Wealth and Possessions]], and [[Sl
 
 Sources: stored WEB Exodus 3:21–22; 2 Kings 4:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12:
 *šāʾal* (7592) with *šāḵēn* (7934) only Exodus 3:22 and 2 Kings 4:3; *kəlî* (3627) with *rêq* (7386) only 2 Kings 4:3.
+
+## 2 Kings 6:5 — the borrowed iron
+
+*Šāʾal* returns two chapters on, in its passive participle: *Alas, my master! For it was borrowed*, *wəhûʾ šāʾûl* (6:5).
+The widow's borrowing is commanded by the prophet and its return is never mentioned; this borrowing is a neighbor's tool
+lost in the owner's absence, the case of Exodus 22:14, and the prophet's wonder is what lets it go back. See
+[[The Floating Axe Head]] and [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB
+Exodus 22:14; 2 Kings 4:3; 6:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

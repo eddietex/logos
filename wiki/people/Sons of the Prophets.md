@@ -105,6 +105,19 @@ clothing"* (5:22). The lie works because the company is known to be poor — a w
 is glad to give to his men. No such young men are said to exist; they are recorded here only as Gehazi's claim. See
 [[Gehazi's Greed]]. Source: stored WEB 2 Kings 4:1, 38–44; 5:22.
 
+### *The place … is too small for us* — 2 Kings 6:1–7
+
+The company has grown. *See now, the place where we live and meet with you is too small for us* — literally *where we
+sit there before you*, the posture of 4:38 — and they propose *let us go to the Jordan, and each man take a beam from
+there, and let us make us a place there, where we may live* (6:1–2). They do not go without leave, and ask Elisha to
+come: *Please be pleased to go with your servants* (6:3). *Each man one beam* is a building put up by their own hands;
+and the tool one of them is using is not his own — *Alas, my master! For it was borrowed* (6:5). The poverty the company
+has shown since the widow's debt (4:1) is in that sentence. Elisha makes the iron float, and *the one* takes it up
+himself (6:6–7). Where they had been living, how many they were, and whether the new place was built, the text does not
+say. See [[The Floating Axe Head]], [[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]], and
+[[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB 2 Kings 4:1, 38; 6:1–7. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - One of them asks his fellow to strike him, and condemns Ahab with a parable — 1 Kings 20:35–42,
@@ -120,6 +133,8 @@ is glad to give to his men. No such young men are said to exist; they are record
   [[A Hundred Men Fed]]
 - Two of them invented by Gehazi, as *from the hill country of Ephraim*, to get Naaman's silver — 2 Kings 5:22,
   [[Gehazi's Greed]]
+- Outgrow their place before Elisha; go with him to the Jordan to cut beams and build; one loses a borrowed axe head,
+  and Elisha makes it float — 2 Kings 6:1–7, [[The Floating Axe Head]]
 
 ## Appears in
 
@@ -137,6 +152,10 @@ is glad to give to his men. No such young men are said to exist; they are record
 - [[A Hundred Men Fed]] — 2 Kings 4:43–44; not named; very likely the *hundred men*.
 - [[A Hundred Men and Bread - 1 Kings 18.4, 18.13, and 2 Kings 4.43]]
 - [[Gehazi's Greed]] — 2 Kings 5:22; *two young men of the sons of the prophets*, invented.
+- [[The Floating Axe Head]] — 2 Kings 6:1–7; *the place … is too small for us*; *each man … a beam*; *Alas, my master!
+  For it was borrowed*.
+- [[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]]
+- [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]
 
 ## Related people
 
@@ -144,7 +163,8 @@ is glad to give to his men. No such young men are said to exist; they are record
 - [[Band of Prophets (of Samuel's time)]] — the earlier prophetic company, in other words
 - [[Elijah the Tishbite]] — *I, even I only, am left* (19:10, 14)
 - [[Elisha]] — with whom the company is chiefly associated in 2 Kings; told twice that his master will be taken (2:3, 5);
-  confessed by them to bear Elijah's spirit, and bowed to (2:15); before whom they sit, and who feeds them (4:38–44)
+  confessed by them to bear Elijah's spirit, and bowed to (2:15); before whom they sit, and who feeds them (4:38–44);
+  whom they ask to come with them to the Jordan, and who raises the borrowed iron (6:1–7)
 - [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets and fed them with bread (18:4, 13)
 - [[Prophet's Widow (of Elisha's time)]] — the widow of one of them (4:1)
 - [[Gehazi]] — who invents two of them to get Naaman's silver (5:22)
@@ -156,3 +176,4 @@ is glad to give to his men. No such young men are said to exist; they are record
 - [[The Spirit of God]]
 - [[The Poor and the Vulnerable]]
 - [[Famine and Plenty]]
+- [[Work]]

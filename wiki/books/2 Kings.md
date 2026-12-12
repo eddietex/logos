@@ -217,6 +217,22 @@ offspring forever*, in the verb of Deuteronomy's curses; *he went out from his p
 [[Taken and Hidden - Achan's Tent and Gehazi's House]], and
 [[As White as Snow - Moses' Hand, Miriam, and Gehazi]].
 
+[[The Floating Axe Head]] (6:1–7) is the last story before the wars with Syria, and like the widow's oil, the pot,
+and the loaves it has no king in it. The [[Sons of the Prophets]] tell Elisha
+*the place where we live and meet with you is too small for us* — *ṣar* with *place* and *dwell*, otherwise only in
+Isaiah's restored Zion (Isaiah 49:20) — and go to [[The Jordan]], *each man* to *take a beam*, and build; at their asking
+Elisha goes too (6:1–4). As one fells a beam, *the ax head fell into the water* — *habbarzel*, *the iron*, Deuteronomy's
+word for the head that *slips from the handle* (19:5) — and he cries *Alas, my master! For it was borrowed*: *šāʾûl*,
+in the WLC otherwise only Hannah's *he is given to Yahweh* (1 Samuel 1:28), and the case of the borrower's law (Exodus
+22:14) (6:5). *The man of God* asks *Where did it fall?*, cuts a stick, throws it in — the fourth throw after Marah —
+*and made the iron float*, *ṣûp̄*, otherwise only the Red Sea over Egypt's chariots (Deuteronomy 11:4) and the waters
+over the singer's head (Lamentations 3:54). *Take it*; *he put out his hand and took it* (6:6–7). No prayer and no word
+of Yahweh is quoted. See [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]],
+[[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]],
+[[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]],
+[[The Iron Fell from the Wood - Deuteronomy 19.5 and 2 Kings 6.5-6]], and
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -253,7 +269,7 @@ merge, or reorder them freely.
 - [x] [[A Hundred Men Fed]] — 2 Kings 4:42–44
 - [x] [[Naaman Healed]] — 2 Kings 5:1–19
 - [x] [[Gehazi's Greed]] — 2 Kings 5:20–27
-- [ ] The Floating Axe Head — 2 Kings 6:1–7
+- [x] [[The Floating Axe Head]] — 2 Kings 6:1–7
 - [ ] The Blinded Arameans — 2 Kings 6:8–23
 - [ ] Famine in Besieged Samaria — 2 Kings 6:24–7:2
 - [ ] The Lepers and the Lifting of the Siege — 2 Kings 7:3–20
@@ -312,9 +328,10 @@ merge, or reorder them freely.
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27)
-- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22)
+- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
-- [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1)
+- [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
+  master! For it was borrowed* (6:5)
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
 - [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7); talents, gold, and
   changes of clothing; *I will receive none* (5:5, 15–16); two talents taken by a lie; *Is it a time to receive money?*
@@ -336,6 +353,8 @@ merge, or reorder them freely.
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25)
 - [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20)
+- [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5)
+- [[Theft and Restitution]] — a borrowed iron lost in the owner's absence (6:5; Exodus 22:14)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -350,13 +369,13 @@ merge, or reorder them freely.
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
   in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
-  you?* (5:26)
+  you?* (5:26); *I will go*; *Where did it fall?*; makes the iron float (6:3–7)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
 - [[Sons of the Prophets]] — the companies at Bethel and Jericho (2:3–18); one of them dead in debt (4:1);
   sitting before Elisha at Gilgal in the famine, and fed (4:38–41); very likely the hundred men fed (4:43–44); two
-  invented by Gehazi (5:22)
+  invented by Gehazi (5:22); their place *too small*; beams cut at the Jordan; the borrowed iron (6:1–7)
 - [[Shunammite Woman (of Elisha's time)]] — *a prominent woman*; the roof room; *I dwell among my own people*; *Did I
   ask you for a son?*; *I will not leave you* (4:8–37)
 - [[Gehazi]] — Elisha's servant, first named; *she has no son*; the staff that does not wake the child (4:12–36);
@@ -380,7 +399,8 @@ merge, or reorder them freely.
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
 - [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2)
-- [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14)
+- [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
+  water* (6:2–6)
 - [[Damascus]] — *the rivers of Damascus* (5:12)
 - [[Pharpar]] and [[Amana]] — *Abanah and Pharpar*, the rivers set against the Jordan (5:12)
 - [[House of Rimmon]] — where the king of Syria worships (5:18)

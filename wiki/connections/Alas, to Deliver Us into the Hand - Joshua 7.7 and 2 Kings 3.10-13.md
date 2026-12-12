@@ -24,3 +24,13 @@ tags: [connection]
 The echo is small and the narrator does not mark it, but it frames Jehoram as the opposite of a Joshua: the king who reads the danger as Yahweh's design without inquiring of Yahweh, and whose complaint is answered only for another king's sake (3:14). The outcome, too, is unlike Ai: the Moabites are given into Israel's hand in the field, and the last city is not taken (3:24–27). See [[Jehoram (son of Ahab)]], [[Joshua (son of Nun)]], and [[War]].
 
 Sources: stored WEB Joshua 7:6–11; 2 Kings 3:10–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 162 with 5414 and 3027 only Joshua 7:7; 2 Kings 3:10; 7121 with 7969 and 4428 (*called these three kings*) among its eleven verses only 2 Kings 3:10, 13 in that sense.
+
+## 2 Kings 6:5 — *Alas, my master!*
+
+*ʾĂhāh* is in Kings only three times, all in 2 Kings: Jehoram's *Alas!* here (3:10), the man whose borrowed iron sinks
+in the Jordan, *Alas, my master! For it was borrowed* (6:5), and Elisha's servant at Dothan, *Alas, my master! What
+shall we do?* (6:15, ahead). Ten of the fifteen WLC verses with *ʾăhāh* address *the Lord Yahweh*, Joshua's among them
+(Joshua 7:7); *ʾăhāh ʾăḏōnî*, *my master*, to a man, is only 6:5 and 6:15. Jehoram's *Alas* is said about Yahweh and to
+no one; the two later ones are said to the prophet, and both are answered at once. See [[The Floating Axe Head]].
+Source: stored WEB Joshua 7:7; 2 Kings 3:10; 6:5, 15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12:
+*ʾăhāh* (162) in fifteen verses, with *ʾăḏōnāy* (136) in ten, with *ʾāḏôn* (113) only 2 Kings 6:5, 15.

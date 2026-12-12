@@ -236,6 +236,19 @@ Naaman. See [[Gehazi's Greed]], [[He Ran After - Elisha After Elijah and Gehazi 
 [[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]. Source: stored WEB 1 Kings 19:20;
 2 Kings 4:27; 5:16–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Take it* — 2 Kings 6:1–7
+
+The company that sat before him at Gilgal tells him *the place where we live and meet with you is too small for us*, and
+asks leave to go to the Jordan and build; he says *Go!*, and when one of them asks *Please be pleased to go with your
+servants*, *I will go* (6:1–3). The man who swore three times not to leave his own master (2:2, 4, 6) is now the master
+asked to come along. When a borrowed axe head sinks and its user cries *Alas, my master!*, *the man of God* asks *Where
+did it fall?*, cuts a stick, throws it in, *and made the iron float*; *Take it* (6:5–7). As at the pot (4:41), no
+prayer and no word of Yahweh is quoted; it is his fourth throw, after Moses' tree at Marah. See
+[[The Floating Axe Head]], [[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]],
+[[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]], and
+[[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB Exodus 15:25; 2 Kings 2:2–6;
+4:41; 6:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -272,6 +285,8 @@ He tells Hazael he will be king over Syria
   times in the Jordan, and he is clean; refuses his gift under oath; *Go in peace* — 2 Kings 5:8–19, [[Naaman Healed]]
 - Knows what Gehazi did on the road, *Didn't my heart go with you?*; *Is it a time to receive money?*; sentences him to
   Naaman's leprosy — 2 Kings 5:25–27, [[Gehazi's Greed]]
+- Goes with the sons of the prophets to the Jordan to build; makes a borrowed axe head float with a stick; *Take it* —
+  2 Kings 6:1–7, [[The Floating Axe Head]]
 
 ## Appears in
 
@@ -348,6 +363,11 @@ He tells Hazael he will be king over Syria
   time to receive money?*; the leprosy *will cling to you*.
 - [[He Ran After - Elisha After Elijah and Gehazi After Naaman]]
 - [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]]
+- [[The Floating Axe Head]] — 2 Kings 6:1–7; *Go!*; *I will go*; *Where did it fall?*; *made the iron float*; *Take it*.
+- [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]
+- [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]
+- [[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]]
+- [[The Iron Fell from the Wood - Deuteronomy 19.5 and 2 Kings 6.5-6]]
 
 ## Related people
 
@@ -355,7 +375,8 @@ He tells Hazael he will be king over Syria
   follows and serves (19:19–21); whom he will not leave, sees taken up, and calls *My father* (2 Kings 2:1–14)
 - [[Sons of the Prophets]] — who ask him at Bethel and Jericho whether he knows his master will be taken (2 Kings 2:3, 5);
   who confess Elijah's spirit on him, bow to him, and press him into a search (2:15–18); who sit before him in the famine
-  at Gilgal and cry *death in the pot* (4:38–40); very likely the hundred men he feeds (4:43–44)
+  at Gilgal and cry *death in the pot* (4:38–40); very likely the hundred men he feeds (4:43–44); who outgrow their
+  place before him, take him with them to the Jordan, and one of whom he spares a borrowed axe head (6:1–7)
 - [[Joshua (son of Nun)]] — *Moses' servant* before he was Moses' successor; the same verb, *šāraṯ*
 - [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17)
 - [[Jehoram (son of Ahab)]] and [[Jehoshaphat (son of Asa)]] — the king he will not look at, and the king for whose

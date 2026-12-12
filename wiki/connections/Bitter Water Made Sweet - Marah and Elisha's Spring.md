@@ -90,4 +90,11 @@ the pot, and the axe head, are set out together in
 [[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]]. Source: stored WEB Exodus 15:25; 2 Kings 2:21; 4:38–41;
 6:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+**2 Kings 6:1–7 now ingested.** The stick thrown for the axe head is ingested in [[The Floating Axe Head]]. It is the
+nearest of Elisha's throws to Marah in its materials — wood into water, *ʿēṣ* … *wayyašlēḵ* (6:6; Exodus 15:25) — and
+the furthest in its purpose: the water is not healed and needs nothing; it gives back what fell into it. See
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]] and
+[[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]. Source: stored WEB Exodus 15:25; 2 Kings
+6:5–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 See also [[Healing]], [[Signs and Wonders]], and [[Moses]].

@@ -264,6 +264,16 @@ See [[Absalom Returns to the King]] and
 [[Fire in Another Man's Field - Exodus 22.6, Judges 15.4-6, and 2 Samuel 14.30-31]]. Source: stored WEB Exodus 22:6;
 2 Samuel 12:6; 14:30–31.
 
+### The borrowed iron — 2 Kings 6:5
+
+*If a man borrows anything of his neighbor's, and it is injured, or dies, its owner not being with it, he shall surely
+make restitution* (Exodus 22:14). By the Jordan the case happens: an iron axe head, *borrowed*, *šāʾûl*, falls into the
+water while its owner is elsewhere (6:5). No restitution is needed — Elisha makes the iron float and the borrower takes
+it up (6:6–7) — but the man's cry shows he knew the law's weight. *Šāʾûl* is otherwise only Hannah's *he is given to
+Yahweh* (1 Samuel 1:28). See [[The Floating Axe Head]] and
+[[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB Exodus 22:14–15; 1 Samuel 1:28;
+2 Kings 6:5–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Absalom Returns to the King]] — 2 Samuel 14:30–31; Joab's barley burned; no restitution recorded.
 - [[Nathan's Parable]] — 2 Samuel 12:5–6; *He must restore the lamb fourfold*.
@@ -315,6 +325,7 @@ See [[Absalom Returns to the King]] and
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — Deuteronomy 23:24–25; eat in the field, carry nothing away.
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:7; the man who steals a brother.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:3–5; restitution offered, and nothing found.
+- [[The Floating Axe Head]] — 2 Kings 6:5; a borrowed iron lost in the owner's absence, and given back.
 
 ## Related themes
 

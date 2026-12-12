@@ -683,6 +683,16 @@ prophet, this one is an Israelite kept free. See [[The Widow's Oil]], [[Prophet'
 [[Which of My Creditors - Exodus 22.25, Deuteronomy 15.2, 2 Kings 4.1, Isaiah 50.1, and Nehemiah 5]]. Source: stored WEB
 Exodus 22:22–25; 1 Kings 17:8–16; 2 Kings 4:1–7.
 
+### *For it was borrowed* — 2 Kings 6:5
+
+A man of the prophetic company, felling timber to build the company a place to live, loses the iron head of his axe in
+the Jordan, and cries *Alas, my master! For it was borrowed* (6:5). The law made the borrower liable for what was lost
+in the owner's absence (Exodus 22:14); the cry is a poor man's, who cannot replace it. The company's want runs through
+these chapters — a widow in debt (4:1), a famine (4:38), a hundred men and twenty loaves (4:42–44) — and the prophet's
+wonders meet it at the scale of one household or one tool. See [[The Floating Axe Head]] and
+[[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB Exodus 22:14; 2 Kings 4:1,
+38–44; 6:5.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -811,6 +821,7 @@ Exodus 22:22–25; 1 Kings 17:8–16; 2 Kings 4:1–7.
 - [[Nadab and Baasha of Israel]] — 1 Kings 16:2; *I exalted you out of the dust*.
 - [[The Widow of Zarephath]] — 1 Kings 17:9–24; a foreign widow at her last meal; her only son revived.
 - [[The Widow's Oil]] — 2 Kings 4:1–7; a prophet's widow, her two sons, and the creditor; the debt paid in oil.
+- [[The Floating Axe Head]] — 2 Kings 6:5; *Alas, my master! For it was borrowed*.
 
 ## Related themes
 

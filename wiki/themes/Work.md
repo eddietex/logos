@@ -875,6 +875,17 @@ to *the people* (19:21). *Kəlî habbāqār* is in the WLC only here and at Arau
 Samuel 11:5, 7; 2 Samuel 24:22; 1 Kings 19:19–21; Job 1:3; 42:12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-11.
 
+### *Each man … a beam* — 2 Kings 6:1–7
+
+The sons of the prophets build their own house: *let us go to the Jordan, and each man take a beam from there, and let
+us make us a place there, where we may live* (6:2). *They cut down wood* — *gāzar*, in the WLC only here of timber (6:4)
+— and one of them is *felling the beam* with an iron that is not his: *Alas, my master! For it was borrowed* (6:5). The
+prophet comes along at their asking and does not lift a beam in the text; his part is to recover the tool. The work is
+manual, shared, and done with borrowed means. Deuteronomy's woodcutter, whose axe head *slips from the handle* (19:5),
+is the same accident with a worse end. See [[The Floating Axe Head]] and
+[[The Iron Fell from the Wood - Deuteronomy 19.5 and 2 Kings 6.5-6]]. Source: stored WEB Deuteronomy 19:5; 2 Kings
+6:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1168,6 +1179,7 @@ Samuel 11:5, 7; 2 Samuel 24:22; 1 Kings 19:19–21; Job 1:3; 42:12. Hebrew WLC (
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–25; the levy's works; *the chief officers who were over Solomon's work*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:28; *industrious*; *in charge of all the labor of the house of Joseph*.
 - [[The Call of Elisha]] — 1 Kings 19:19–21; plowing with twelve yoke of oxen; the gear burned to cook the team.
+- [[The Floating Axe Head]] — 2 Kings 6:2–5; each man a beam; timber felled at the Jordan with a borrowed iron.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

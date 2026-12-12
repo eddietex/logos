@@ -38103,3 +38103,73 @@ Ketiv/Qere: 5:25 written *mēʾān*, read *mēʾayin* (same sense). WEB and WLC 
 Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Isaiah 3:22;
 32:14; Micah 4:8; Haggai 1:4; Matthew 10:8; Acts 5:1–4 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 6.1-7 — The Floating Axe Head
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 6:1–7.
+Created [[The Floating Axe Head]]: *ṣar* + *māqôm* + *yāšaḇ* only 2 Kings 6:1 and Isaiah 49:20; *qôrâ* (6982) in five
+verses (Genesis 19:8; 2 Kings 6:2, 5; Song of Solomon 1:17; 2 Chronicles 3:7); *gāzar* (1504) in thirteen verses, of
+timber only 2 Kings 6:4; *ʾăhāh* (162) in fifteen verses, in Kings only 2 Kings 3:10; 6:5, 15, with *ʾăḏōnāy* in ten,
+with *ʾāḏôn* only 6:5, 15; *šāʾûl* (7592, qal passive participle) only 1 Samuel 1:28 and 2 Kings 6:5; *ṣāʿaq* + *šālaḵ*
+in one verse only Exodus 15:25; *qāṣaḇ* (7094) only 2 Kings 6:6 and Song of Solomon 4:2; *ṣûp̄* (6687) only Deuteronomy
+11:4; 2 Kings 6:6; Lamentations 3:54, with *gāzar* only Lamentations 3:54; *hārēm* imperative (7311) in five verses
+(Exodus 14:16; 2 Kings 6:7; Isaiah 58:1; Ezekiel 21:31; Psalm 74:3); *barzel* + *ʿēṣ* in ten verses.
+
+New: connections [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]] (`verbal-parallel`),
+[[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]] (`verbal-parallel`),
+[[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]] (`verbal-parallel`), and
+[[The Iron Fell from the Wood - Deuteronomy 19.5 and 2 Kings 6.5-6]] (`verbal-parallel`). No new person, place, or theme
+pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Signs and Wonders and The Poor and the
+Vulnerable extended, Work and Theft and Restitution added; key people Elisha and Sons of the Prophets extended; key
+place The Jordan extended); people [[Elisha]] (new section, timeline, appears in, related people) and
+[[Sons of the Prophets]] (new section, timeline, appears in, related people, Work added to themes); place
+[[The Jordan]] (new section, appears in, events here); themes [[Signs and Wonders]], [[Work]],
+[[The Poor and the Vulnerable]], and [[Theft and Restitution]] (new section and key passage each); connections
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]] (6:6 entry linked; "now ingested" section),
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]] (same),
+[[Bitter Water Made Sweet - Marah and Elisha's Spring]],
+[[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]],
+[[Alas, to Deliver Us into the Hand - Joshua 7.7 and 2 Kings 3.10-13]], and
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]] (a section each). Indexes:
+[[books/index|Books]] (2 Kings 13 / 58); people (Elisha in A–E; Sons of the Prophets in N–Z); places (The Jordan);
+themes (the four above); connections (Alas, Ask of Your Neighbor, and Bitter Water revised in A–C; He Threw It In
+revised in D–H; The Iron Fell from the Wood, It Was Borrowed, and Made to Float new in I–N; The Place Is Too Small new,
+Sitting Before the Prophet and Struck the Waters revised in O–S); and [[index|Wiki Index]] counts (16 / 66 started, 15
+complete; 639 passages, 600 people, 691 places, 88 themes, 1375 connections).
+
+Judgment calls: boundary kept as planned, 6:1–7 (6:8 opens the Syrian wars). Title *The Floating Axe Head* kept from
+the plan, though the Hebrew has only *habbarzel*, *the iron*; no collision. No page for the man who lost the iron (*the
+one*, three verses), the implied lender, or the company's unlocated *place*. The Deuteronomy 19:5 parallel given its
+own page rather than folded into [[A Place to Flee - Exodus 21 and Numbers 35]], which is linked from it. Hannah's
+*šāʾûl* and the borrower's law of Exodus 22:14 put on one page, since the passage's single word carries both; the Saul
+pun recorded there as Hannah's chapter's question, not this one's. The Red Sea vocabulary (*gāzar*, *ṣûp̄*, *hārēm*)
+filed on [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]] with a pointer section on
+[[Struck the Waters and They Were Divided - Exodus 14, Joshua 3, and 2 Kings 2]], not given a typology page: Kings marks
+none of it. The *ʾăhāh ʾăḏōnî* pair (6:5, 15) filed on the existing *Alas* page rather than a new one, since 6:15 is not
+yet ingested. Themes chosen: Signs and Wonders, Work, The Poor and the Vulnerable, Theft and Restitution. [[God]] not
+revised, following the practice of the 2 Kings ingests so far. Linked from new pages but not revised:
+[[The Destruction of Sodom and Gomorrah]], [[The Waters Recede]], [[The Crossing of the Sea]], [[Bitter Water at Marah]],
+[[Laws of Property and Restitution]], [[Remember His Deeds and Guard Your Hearts]],
+[[Refuge for the Unwitting Killer]], [[The Children of Joseph Ask for More]], [[Hannah Asks Yahweh for a Son]],
+[[No Smith in Israel]], [[Solomon Judges Between Two Mothers]], [[Delight and the Unawakened Love]],
+[[You Are All Beautiful]], [[Elijah Taken Up to Heaven]], [[Elisha Heals the Waters of Jericho]],
+[[The Campaign Against Moab]], [[The Widow's Oil]], [[Death in the Pot]], [[Naaman Healed]], [[Gehazi's Greed]],
+[[Hannah]], [[Land and Sojourning]], and [[A Place to Flee - Exodus 21 and Numbers 35]].
+
+Flagged, recorded, and left open: where the company had been living; how many they were; whether the building was
+finished; who lent the iron; whether *the one* of 6:3 is *the one* of 6:5; how the iron rose; why Elisha did it.
+Reported, not adopted: Gilgal or Jericho as the place; the cost of iron (1 Samuel 13:19–21) as the measure of the loss;
+*ʾeṯ* marking a subject in 6:5; the rationalizing readings of 6:6; the wood as a figure of the cross (Irenaeus and
+others, not checked). No contradiction with an existing page found; the earlier forward notes on
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]], [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]],
+[[The Widow's Oil]], and [[Gehazi's Greed]] about 6:1, 3, 5, and 6 agree with the WLC.
+
+No Ketiv/Qere in 6:1–7. WEB and WLC agree in versification. Translation notes: *live and meet with you* for *yōšəḇîm …
+ləp̄ānêḵā*; *too small* for *ṣar*; *cut down wood* for *gāzar*; *ax head* for *habbarzel*; *borrowed* for *šāʾûl*; *cut
+down a stick* for *qāṣaḇ ʿēṣ*; *made … float* for hiphil *ṣûp̄*; *Take it* for *hārem lāḵ*.
+
+Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB from the stored books; Psalm 136:13;
+Isaiah 49:19–21; 53:8; Lamentations 3:53–55; 2 Chronicles 3:7 checked at bible-api.com; nothing fetched into `raw/`
+this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

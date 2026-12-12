@@ -387,6 +387,17 @@ their doubting count, and their baskets left over, are set beside it in
 [[Barley Loaves and Food Left Over - 2 Kings 4.42-44 and the Gospel Feedings]]. See [[A Hundred Men Fed]]. Source:
 stored WEB 2 Kings 4:41–44. WEB John 6:5–14; Mark 6:35–44 checked at bible-api.com, 2026-12-12.
 
+### The iron made to float — 2 Kings 6:6
+
+A borrowed axe head sinks in the Jordan, and *the man of God* cuts a stick, throws it in, *and made the iron float*
+(6:6). The verb, *ṣûp̄*, is in the WLC otherwise only for the Red Sea *made … to overflow* Egypt's chariots (Deuteronomy
+11:4) and the waters over the singer's head (Lamentations 3:54). As at the pot (4:41), there is no prayer and no word
+of Yahweh quoted, and no closing *according to … word*; the wonder is told in one clause. It is the fourth thing thrown
+into something gone wrong, after Marah's tree, Jericho's salt, and Gilgal's meal. See [[The Floating Axe Head]],
+[[He Threw It In - Exodus 15.25, 2 Kings 2.21, 4.41, and 6.6]], and
+[[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]. Source: stored WEB Exodus 15:25; Deuteronomy
+11:4; 2 Kings 4:41; 6:5–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -514,6 +525,7 @@ stored WEB 2 Kings 4:41–44. WEB John 6:5–14; Mark 6:35–44 checked at bible
 - [[The Shunammite's Son]] — 2 Kings 4:17, 31–35; the son at the set time; the staff that fails; seven sneezes.
 - [[Death in the Pot]] — 2 Kings 4:41; meal thrown into the pot; *there was nothing harmful in the pot*.
 - [[A Hundred Men Fed]] — 2 Kings 4:43–44; twenty loaves made enough for a hundred, *according to Yahweh's word*.
+- [[The Floating Axe Head]] — 2 Kings 6:6; a stick thrown into the Jordan; *made the iron float*.
 
 ## Related themes
 

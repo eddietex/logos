@@ -45,3 +45,13 @@ him, and the sons of the prophets draw the conclusion: *The spirit of Elijah res
 
 Source: stored WEB Genesis 7:22; Exodus 7:20; 14:16, 21; Joshua 1:5; 3:7, 13, 16–17; 4:18; 2 Kings 2:8, 14–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12; occurrence claims cover those
 files.
+
+## 2 Kings 6:1–7 — the sea's words at the Jordan again
+
+Elisha's next wonder at the river does not divide it, but it carries three words that stand at the sea. *Hārem lāḵ*,
+*Take it* — literally *lift it up* — is the imperative of *Lift up your rod* (Exodus 14:16); *ṣûp̄*, *made the iron
+float*, is otherwise the verb of the Red Sea *made … to overflow* Egypt's chariots (Deuteronomy 11:4); and *gāzar*,
+*they cut down wood* (6:4), is the verb of *him who divided the Red Sea apart* (Psalm 136:13, WEB checked; not yet
+ingested). Kings marks none of it. See [[The Floating Axe Head]] and
+[[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]. Source: stored WEB Exodus 14:16; Deuteronomy
+11:4; 2 Kings 6:4–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -461,6 +461,18 @@ word, *according to the saying of the man of God*. See [[Naaman Healed]] and
 [[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]. Source: stored WEB Joshua 3:15; 2 Kings 5:10–14.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The ax head fell into the water* — 2 Kings 6:1–7
+
+The sons of the prophets go to it for timber: *Please let us go to the Jordan, and each man take a beam from there, and
+let us make us a place there, where we may live* (6:2). *When they came to the Jordan, they cut down wood* (6:4) — the
+WLC has *hayyardēnâ*, *to the Jordan*, with the ending of direction. The river is here a woodland and a building site,
+and its water is where a borrowed axe head sinks: *the ax head fell into the water* (6:5). Elisha throws a stick in *and
+made the iron float* (6:6), in the verb used otherwise only of the Red Sea overflowing Egypt (Deuteronomy 11:4) and of
+waters over the singer's head (Lamentations 3:54). The river divided in the sea's words at 2:8 and 2:14, and entered
+for cleansing at 5:14, now gives back what fell into it. See [[The Floating Axe Head]] and
+[[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]. Source: stored WEB Deuteronomy 11:4; 2 Kings
+2:8, 14; 5:14; 6:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:8; *he came down to meet me at the Jordan, and I swore to him by Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; crossed at the start of the census.
@@ -574,6 +586,9 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Naaman Healed]] — 2 Kings 5:10–14; *Go and wash in the Jordan seven times*; *dipped himself seven times in the
   Jordan*.
 - [[Seven Times and Clean - Leviticus 14.7-9 and 2 Kings 5.10-14]]
+- [[The Floating Axe Head]] — 2 Kings 6:2–6; *let us go to the Jordan*; *they cut down wood*; *the ax head fell into the
+  water*; *made the iron float*.
+- [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]
 
 ## Related places
 
@@ -607,3 +622,5 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - Elijah strikes it with his mantle and crosses with Elisha on dry ground; Elisha strikes it with the same mantle and
   crosses back alone — 2 Kings 2:6–14, [[Elijah Taken Up to Heaven]]
 - Naaman the Syrian dips seven times in it at Elisha's word and is made clean — 2 Kings 5:14, [[Naaman Healed]]
+- The sons of the prophets cut beams beside it to build; a borrowed axe head sinks in it, and Elisha makes the iron
+  float — 2 Kings 6:1–7, [[The Floating Axe Head]]

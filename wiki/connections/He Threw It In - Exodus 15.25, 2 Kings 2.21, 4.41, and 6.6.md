@@ -14,7 +14,7 @@ tags: [connection]
   [[Elisha Heals the Waters of Jericho]]
 - **2 Kings 4:41** — *But he said, "Then bring meal." He threw it into the pot … And there was nothing harmful in the
   pot.* — [[Death in the Pot]]
-- **2 Kings 6:6** — *He cut down a stick, threw it in there, and made the iron float.* (stored WEB; not yet ingested)
+- **2 Kings 6:6** — *He cut down a stick, threw it in there, and made the iron float.* — [[The Floating Axe Head]]
 
 ## Analysis
 
@@ -50,5 +50,18 @@ is ordinary — water, supper, a borrowed tool — and each time the remedy is s
 
 Source: stored WEB Exodus 15:23–26; 1 Kings 19:19; 2 Kings 2:19–22; 4:38–41; 6:1–7. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+## 2 Kings 6:1–7 now ingested
+
+The fourth throw is ingested in [[The Floating Axe Head]], and the table above holds against the stored text:
+*wayyiqṣoḇ-ʿēṣ wayyašlēḵ-šāmmâ wayyāṣep̄ habbarzel*, *he cut down a stick, threw it in there, and made the iron float*
+(6:6). Two details draw it nearer Marah than the other two. The man *cried*, *wayyiṣʿaq* (6:5), as Moses *cried to
+Yahweh* before he was shown the tree (Exodus 15:25) — *ṣāʿaq* and *šālaḵ* share a verse in the WLC only at Exodus 15:25,
+and stand here a verse apart. And there is a *showing*: at Marah *Yahweh showed him a tree*, *wayyôrēhû* (*yārâ*); at the
+Jordan the man *showed him the place*, *wayyarʾēhû* (*rāʾâ*), and the prophet finds the wood himself. The thing thrown is
+*ʿēṣ* both times, *a tree* and *a stick*. The verb of the result, *ṣûp̄*, is in the WLC otherwise only for the Red Sea
+overflowing Egypt (Deuteronomy 11:4) and the waters over the singer's head (Lamentations 3:54); see
+[[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]. No word of Yahweh is quoted, as at Gilgal.
+Source: stored WEB Exodus 15:25; 2 Kings 6:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 See also [[Signs and Wonders]], [[Healing]], [[Elisha]], and [[Moses]].
