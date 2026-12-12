@@ -59,6 +59,13 @@ to forty years and six months; 1 Kings 2:11 and 1 Chronicles 29:27 give *seven y
 checked). Source: stored WEB Genesis 41:46; Numbers 4:3; 2 Samuel 5:3–5. WEB 1 Kings 2:11; 1 Chronicles 29:27 checked
 at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
+**The northern two years.** The kings of Israel are given their reign's length in a different form, and four of them
+reign the dual *šənāṯāyim*, *two years*: Nadab, Elah, Ahaziah, and Pekahiah (1 Kings 15:25; 16:8; 22:51; 2 Kings
+15:23), each a son who succeeded his father. Ishbosheth, the first son to reign over Israel without Judah, is the earlier
+case in the other form of words. See [[Ahaziah King of Israel]] and
+[[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]]. Source: stored WEB 1 Kings 15:25; 16:8;
+22:51. WEB 2 Kings 15:23 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC, 2026-12-12.
+
 ## Significance
 
 The formula is the narrator's way of saying that a reign has begun and will end. Saul's is placed at the start of his

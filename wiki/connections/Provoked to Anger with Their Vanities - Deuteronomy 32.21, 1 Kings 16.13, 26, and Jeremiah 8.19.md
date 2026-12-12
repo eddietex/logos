@@ -35,6 +35,14 @@ Jeroboam* (16:26), and Kings never calls the calves *heḇel* elsewhere. Jeremia
 *pəsîlîm*, *carved images*, which makes the reference to images explicit there. The wiki records the usage and does
 not decide what Baasha's or Omri's *vanities* were.
 
+**The full title.** Without *heḇel*, the hiphil of *kāʿas* with *Yahweh, the God of Israel* as its object stands in the
+WLC in five verses, all in 1 Kings and all said of kings of Israel: Jeroboam (15:30), Baasha and Elah (16:13), Omri
+(16:26), Ahab, who *did more yet to provoke Yahweh, the God of Israel, to anger than all the kings of Israel who were
+before him* (16:33), and Ahaziah, the last verse of the book (22:53, WLC 22:54). 2 Kings keeps the verb (2 Kings 17:11,
+17; 21:6, 15; 22:17; 23:19, 26, WLC) and drops *the God of Israel*. See [[Ahaziah King of Israel]]. Source: stored WEB
+1 Kings 15:30; 16:13, 26, 33; 22:53. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: lemma 3707
+(hiphil) with 3068, 430, and 3478 in one verse only at 1 Kings 15:30; 16:13, 26, 33; 22:54.
+
 ## Significance
 
 *Heḇel* is the refrain of Ecclesiastes, *vanity of vanities* (Ecclesiastes 1:2). In the Song, Kings, and Jeremiah the

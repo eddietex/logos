@@ -99,6 +99,16 @@ calves*, Hosea 13:2, WEB checked). Paul quotes it, *who have not bowed the knee 
 [[Elijah at Horeb]] and [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source: stored WEB 1 Kings
 19:18. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *He served Baal and worshiped him* — 1 Kings 22:53
+
+The last verse of 1 Kings gives Ahab's son his father's words: *He served Baal and worshiped him, and provoked Yahweh,
+the God of Israel, to anger, in all the ways that his father had done so* (22:53). With Baal the object of both verbs
+the pair stands in the WLC only here (WLC 22:54) and at 16:31. The one story told of Ahaziah, in 2 Kings, has him send
+in sickness to *Baal Zebub, the god of Ekron* (2 Kings 1:2, WEB checked; not yet ingested). See
+[[Ahaziah King of Israel]] and [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source:
+stored WEB 1 Kings 16:31; 22:53. WEB 2 Kings 1:2 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -112,6 +122,8 @@ calves*, Hosea 13:2, WEB checked). Paul quotes it, *who have not bowed the knee 
 - **1 Kings 18:21–29** — *If Baal, then follow him*; called on from morning to the time of the offering; *no voice, no
   answer*.
 - Seven thousand in Israel have not bowed to him or kissed him — 1 Kings 19:18, [[Elijah at Horeb]]
+- Served and worshiped by Ahaziah son of Ahab, *in all the ways that his father had done* — 1 Kings 22:53,
+  [[Ahaziah King of Israel]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -129,6 +141,7 @@ calves*, Hosea 13:2, WEB checked). Paul quotes it, *who have not bowed the knee 
 - [[Elijah on Mount Carmel]] — 1 Kings 18:21–29; *Baal, hear us!*; *no voice, no answer*.
 - [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
 - [[Elijah at Horeb]] — 1 Kings 19:18; *all the knees of which have not bowed to Baal, and every mouth which has not kissed him*.
+- [[Ahaziah King of Israel]] — 1 Kings 22:53; *He served Baal and worshiped him*.
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).
@@ -142,6 +155,7 @@ calves*, Hosea 13:2, WEB checked). Paul quotes it, *who have not bowed the knee 
 - [[Jezebel (daughter of Ethbaal)]] — the marriage named in the same sentence (1 Kings 16:31).
 - [[Ethbaal]] — whose name contains his (1 Kings 16:31).
 - [[Prophets of Baal (of Elijah's time)]] — his four hundred fifty prophets, summoned to Carmel (1 Kings 18:19).
+- [[Ahaziah (son of Ahab)]] — who served and worshiped him as his father had (1 Kings 22:53).
 
 ## Themes associated
 - [[Idolatry]]

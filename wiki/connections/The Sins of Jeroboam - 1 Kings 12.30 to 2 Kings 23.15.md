@@ -17,8 +17,9 @@ tags: [connection]
 - [[Elah, Zimri, and Omri]] — **1 Kings 16:13, 19, 26** — *the sins of Baasha, and the sins of Elah*; Zimri's and Omri's verdicts
 - [[Ahab King over Israel]] — **1 Kings 16:31** — *As if it had been a light thing for him to walk in the sins of
   Jeroboam the son of Nebat*
-- [[Naboth's Vineyard]] — **1 Kings 21:22** — *like the house of Jeroboam the son of Nebat, and like the house of Baasha*;
-  and **1 Kings 22:52** *(not yet ingested; stored WEB)* — the formula in the reigns that follow
+- [[Naboth's Vineyard]] — **1 Kings 21:22** — *like the house of Jeroboam the son of Nebat, and like the house of Baasha*
+- [[Ahaziah King of Israel]] — **1 Kings 22:52** — *in the way of Jeroboam the son of Nebat, in which he made Israel to
+  sin*, after *the way of his father, and … the way of his mother*
 - **2 Kings 3:3; 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
   28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
@@ -62,6 +63,13 @@ made Israel to sin* (14:16). The verse before gives the end, *he will root up Is
 scatter them beyond the River* (14:15); the formula's last use as cause, at the fall of Samaria (2 Kings 17:21–23),
 keeps it. See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB 1 Kings 14:15–16. WEB 2 Kings 17:21–23 checked at
 bible-api.com (`translation=web`), 2026-12-11.
+
+**The last use in 1 Kings.** In [[Ahaziah King of Israel]] the refrain is the third of three ways: Ahaziah *walked in
+the way of his father, and in the way of his mother, and in the way of Jeroboam the son of Nebat, in which he made Israel
+to sin* (22:52). His father's verdict had made Jeroboam's sins *a light thing* beside Baal (16:31); the son's names both
+the way of Jeroboam and the service of Baal (22:53). It is the eighth of the twenty-one verses, and the last in 1 Kings.
+See [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1
+Kings 16:31; 22:52–53.
 
 ## Significance
 

@@ -73,6 +73,20 @@ the enticer be stoned. See [[Naboth's Vineyard]] and [[The Dogs Will Eat - 1 Kin
 Source: stored WEB Deuteronomy 13:6–10; 1 Kings 21:5–25. WEB Esther 3:12 checked at bible-api.com, 2026-12-12. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *In the way of his mother* — 1 Kings 22:52
+
+She is not named in the verdict on Ahab's son, but a mother is: Ahaziah *walked in the way of his father, and in the way
+of his mother, and in the way of Jeroboam* (22:52). *In the way of his mother* is in the WLC only here; Kings names the
+mothers of kings of Judah in their opening frames and never the mother of a king of Israel. She is the only wife of
+Ahab Kings names (16:31), and the narrator has said she *stirred up* Ahab (21:25); Jehu calls her the mother of
+Ahaziah's brother, *the prostitution of your mother Jezebel* (2 Kings 9:22), and that brother is judged *not like his
+father, and like his mother* (2 Kings 3:2). That she is meant here is the natural reading and is not stated (reported,
+not adopted). She is still alive at the end of 1 Kings; her death is at 2 Kings 9:30–37 (WEB checked). See
+[[Ahaziah King of Israel]] and
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
+16:31; 21:25; 22:52. WEB 2 Kings 3:2; 9:22, 30–37 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
@@ -80,6 +94,8 @@ WLC (OpenScriptures morphhb), 2026-12-12.
 - Swears by *the gods* to take Elijah's life by tomorrow; he flees — 1 Kings 19:1–2, [[Elijah at Horeb]]
 - Writes letters in Ahab's name to have Naboth accused and stoned; tells Ahab to take possession; sentenced to the dogs by
   the rampart of Jezreel — 1 Kings 21:5–25, [[Naboth's Vineyard]]
+- *The way of his mother* named in the verdict on Ahab's son, the mother unnamed — 1 Kings 22:52,
+  [[Ahaziah King of Israel]]
 
 ## Appears in
 
@@ -95,6 +111,8 @@ WLC (OpenScriptures morphhb), 2026-12-12.
 - [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]
 - [[Two or Three Witnesses - Deuteronomy 19.15, Matthew 18.16, and 2 Corinthians 13.1]]
 - [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]]
+- [[Ahaziah King of Israel]] — 1 Kings 22:52; *and in the way of his mother* (unnamed).
+- [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 
 ## Related people
 
@@ -107,6 +125,7 @@ WLC (OpenScriptures morphhb), 2026-12-12.
 - [[Asherah]] — whose four hundred prophets eat at her table (18:19)
 - [[Naboth the Jezreelite]] — whose death she arranges by letters (21:8–14)
 - [[Elijah the Tishbite]] — whose life she swore to take (19:2), and who brings Yahweh's sentence on her (21:23)
+- [[Ahaziah (son of Ahab)]] — Ahab's son, who walked *in the way of his mother* (22:52); her son is not stated
 
 ## Themes associated
 

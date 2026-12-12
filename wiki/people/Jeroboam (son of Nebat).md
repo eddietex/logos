@@ -185,6 +185,14 @@ Jeroboam the son of Nebat, and like the house of Baasha the son of Ahijah … an
 charge that began with Jeroboam is applied to a king whose sin is Baal. See [[Naboth's Vineyard]] and
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 21:22.
 
+### *In the way of Jeroboam the son of Nebat* — 1 Kings 22:52
+
+The last king of Israel judged in 1 Kings is measured by him after his own father and mother: Ahaziah walked *in the way
+of Jeroboam the son of Nebat, in which he made Israel to sin* (22:52). In the WLC this is the eighth of the twenty-one
+verses in which Jeroboam's name and the hiphil of *ḥāṭāʾ* stand together, and the last in 1 Kings. See
+[[Ahaziah King of Israel]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings
+22:52. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -246,6 +254,7 @@ charge that began with Jeroboam is applied to a king whose sin is Baal. See [[Na
   the son of Nebat*.
 - [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]
 - [[Naboth's Vineyard]] — 1 Kings 21:22; *I will make your house like the house of Jeroboam the son of Nebat*.
+- [[Ahaziah King of Israel]] — 1 Kings 22:52; *in the way of Jeroboam the son of Nebat, in which he made Israel to sin*.
 
 ## Related people
 

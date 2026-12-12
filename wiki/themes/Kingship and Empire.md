@@ -1606,6 +1606,16 @@ Kings 8:20, WEB checked). See [[Jehoshaphat King of Judah]] and
 [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. Source: stored WEB Genesis 36:31; 1 Kings 4:5,
 7; 22:41–50.
 
+### *He reigned two years over Israel* — 1 Kings 22:51
+
+1 Kings ends inside a reign. Its last pericope is the opening frame of Ahaziah's, dated by the king of Judah — *in the
+seventeenth year of Jehoshaphat* — with the dual *šənāṯāyim*, *two years*, that the WLC uses as a reign's length only
+for four sons of northern kings: Nadab, Elah, Ahaziah, and Pekahiah (1 Kings 15:25; 16:8; 22:51; 2 Kings 15:23). The
+closing frame, with *the rest of the acts* and the successor, is at 2 Kings 1:17–18 (WEB checked); the division between
+the books is not the narrator's. See [[Ahaziah King of Israel]] and
+[[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]]. Source: stored WEB 1 Kings 15:25; 16:8;
+22:51. WEB 2 Kings 1:17–18; 15:23 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1968,6 +1978,7 @@ Kings 8:20, WEB checked). See [[Jehoshaphat King of Judah]] and
 - [[The Death of Ahab]] — 1 Kings 22:29–40; the king disguised and the king robed; *Every man to his city*; the regnal
   close.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:41–50; the frame of a reign; *There was no king in Edom. A deputy ruled*.
+- [[Ahaziah King of Israel]] — 1 Kings 22:51; the northern frame, *two years*; the book ends before the reign does.
 
 ## Related themes
 

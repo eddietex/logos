@@ -360,6 +360,16 @@ negative of the law's *turn aside from the way* (Deuteronomy 11:28; 31:29), and 
 measured by a father's way in good part is Josiah, *in all the way of David his father* (2 Kings 22:2, WEB checked). See
 [[Jehoshaphat King of Judah]]. Source: stored WEB Deuteronomy 11:28; 31:29; 1 Kings 15:5, 26; 22:43, 52.
 
+### *In the way of his father, and in the way of his mother* — 1 Kings 22:52
+
+Nine verses after Jehoshaphat *walked in all the way of Asa his father* (22:43), Ahab's son is given three ways: *walked
+in the way of his father, and in the way of his mother, and in the way of Jeroboam the son of Nebat* (22:52). The
+mother's way is in the WLC only here, and the mother is not named. The same verb that measures a good son by a good
+father measures a bad son by both parents; the next king of Israel is judged *not like his father, and like his mother*
+(2 Kings 3:2, WEB checked). See [[Ahaziah King of Israel]] and
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
+15:26; 22:43, 52. WEB 2 Kings 3:2 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC, 2026-12-12.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -436,6 +446,8 @@ measured by a father's way in good part is Josiah, *in all the way of David his 
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33, 38; *They have not walked in my ways*; *if you … will walk in my ways*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:43; *He walked in all the way of Asa his father. He didn't turn away from
   it*.
+- [[Ahaziah King of Israel]] — 1 Kings 22:52; *walked in the way of his father, and in the way of his mother, and in the
+  way of Jeroboam*.
 
 ## Related themes
 

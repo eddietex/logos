@@ -95,6 +95,15 @@ Joshua 10:1, 4; 11:19; 2 Samuel 10:19; 1 Kings 5:6; 15:24, 26; 16:29; 22:41–52
 2 Chronicles 17:1–21:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-12.
 
+### *In the seventeenth year of Jehoshaphat* — 1 Kings 22:51
+
+The northern king after Ahab is dated by him: *Ahaziah the son of Ahab began to reign over Israel in Samaria in the
+seventeenth year of Jehoshaphat king of Judah* (22:51). The verdict on Ahaziah, *walked in the way of his father*
+(22:52), stands nine verses after his own, *He walked in all the way of Asa his father* (22:43): two sons, two kingdoms,
+two fathers' ways. The synchronism remains flagged on [[Jehoshaphat King of Judah]]. See [[Ahaziah King of Israel]] and
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
+22:43, 51–52.
+
 ## Timeline / key events
 
 - Succeeds his father Asa — 1 Kings 15:24, [[Abijam and Asa of Judah]]
@@ -125,6 +134,8 @@ all 39 files, 2026-12-12.
 - [[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
+- [[Ahaziah King of Israel]] — 1 Kings 22:51; *in the seventeenth year of Jehoshaphat king of Judah*.
+- [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 
 ## Related people
 

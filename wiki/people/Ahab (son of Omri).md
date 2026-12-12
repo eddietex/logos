@@ -220,6 +220,18 @@ the king of Israel* (22:44) without naming the king; the chapter has shown the a
 next verses show Jehoshaphat refusing Ahab's son (22:49). See [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings
 16:29; 22:2–4, 41–49.
 
+### *In the way of his father* — 1 Kings 22:51–53
+
+The last verdict of 1 Kings is given to his son and measured by him twice: Ahaziah *walked in the way of his father, and
+in the way of his mother* (22:52), and *served Baal and worshiped him, and provoked Yahweh, the God of Israel, to anger,
+in all the ways that his father had done so* (22:53). The two verbs of Baal worship and the provocation with Yahweh's full
+title are Ahab's own from 16:31, 33. *According to all that his father had done* is in exactly these words otherwise only
+of Jehoiachin (2 Kings 24:9, WEB checked); with a name inserted it is the praise of good kings of Judah. The book ends,
+in the Hebrew, on *ʾāḇîw*, *his father*. See [[Ahaziah King of Israel]] and
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
+16:31–33; 22:51–53. WEB 2 Kings 24:9 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -303,6 +315,8 @@ next verses show Jehoshaphat refusing Ahab's son (22:49). See [[Jehoshaphat King
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:41; *in the fourth year of Ahab king of Israel*.
+- [[Ahaziah King of Israel]] — 1 Kings 22:52–53; *the way of his father*; *in all the ways that his father had done so*.
+- [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 
 ## Related people
 

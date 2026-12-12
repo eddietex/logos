@@ -104,6 +104,13 @@ strike in the north, and *those who are secure on the mountain of Samaria* among
 [[The Ivory House - 1 Kings 22.39, Amos 3.15, and Psalm 45.8]]. Source: stored WEB 1 Kings 16:24, 28; 22:37–39. WEB Amos
 3:15; 6:1, 4 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *Began to reign over Israel in Samaria* — 1 Kings 22:51
+
+Ahaziah's frame names the city as the seat of his reign, *began to reign over Israel in Samaria* (22:51), the third king
+to reign there after his grandfather Omri and his father Ahab. The one story told of him in 2 Kings is set in *his upper
+room that was in Samaria*, from which he fell (2 Kings 1:2, WEB checked). See [[Ahaziah King of Israel]]. Source: stored
+WEB 1 Kings 16:23–29; 22:51. WEB 2 Kings 1:2 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -122,6 +129,7 @@ strike in the north, and *those who are secure on the mountain of Samaria* among
 - [[Naboth's Vineyard]] — 1 Kings 21:1, 18; *Ahab king of Samaria … who dwells in Samaria*.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:10, 26; *at the entrance of the gate of Samaria*; *Amon the governor of the city*.
 - [[The Death of Ahab]] — 1 Kings 22:37–39; Ahab brought and buried; the pool; the ivory house.
+- [[Ahaziah King of Israel]] — 1 Kings 22:51; *began to reign over Israel in Samaria*.
 
 ## Related places
 
@@ -151,4 +159,5 @@ strike in the north, and *those who are secure on the mountain of Samaria* among
 - Ahab and Jehoshaphat sit on their thrones at the threshing floor by the gate; the four hundred prophesy; Micaiah tells the council; Micaiah imprisoned under the governor of the city — 1 Kings 22:10–27, [[Micaiah Prophesies Against Ahab]]
 - Ahab brought dead and buried; his chariot washed at the pool, and the dogs lick his blood — 1 Kings 22:37–38,
   [[The Death of Ahab]]
+- Ahaziah son of Ahab begins to reign there, two years — 1 Kings 22:51, [[Ahaziah King of Israel]]
 

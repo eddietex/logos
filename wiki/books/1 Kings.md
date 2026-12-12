@@ -5,7 +5,7 @@ genre: Historical narrative — from David's old age and Solomon's accession, th
 author: Anonymous; the book names no author. In the Hebrew Bible 1 and 2 Kings are one book. It cites its own sources by name — *the book of the acts of Solomon* (11:41), *the book of the chronicles of the kings of Israel* (14:19), and *of the kings of Judah* (14:29)
 canonical_order: 11
 tags: [book]
-status: in-progress
+status: complete
 ---
 # 1 Kings
 
@@ -899,6 +899,30 @@ Ahaziah and a prophet condemn it (2 Chronicles 20:35–37). He is buried in his 
 [[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]],
 [[Azubah (daughter of Shilhi)]], and [[Jehoram (son of Jehoshaphat)]].
 
+[[Ahaziah King of Israel]] (22:51–53) ends the book inside a reign. Ahab's son *began to reign over Israel in Samaria
+in the seventeenth year of Jehoshaphat king of Judah, and he reigned two years* (22:51) — the dual *šənāṯāyim* that the
+WLC uses as a reign's length only for four sons of northern kings, Nadab, Elah, Ahaziah, and Pekahiah. He *walked in the
+way of his father, and in the way of his mother, and in the way of Jeroboam the son of Nebat* (22:52): *the way of his
+mother* is in the WLC only here, and the mother is not named. He *served Baal and worshiped him*, Ahab's verbs of 16:31,
+and *provoked Yahweh, the God of Israel, to anger*, the last of five uses of that full phrase, all in this book, *in all
+the ways that his father had done so* (22:53). There is no closing formula: his story and his death at Elijah's word are
+in 2 Kings 1, and in the Hebrew the book's last word is *ʾāḇîw*, *his father*. See
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]], and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
+
+**The book as a whole.** 1 Kings begins with a king too old to keep warm and a son who exalted himself (1:1, 5), and ends
+with a son who did all his father had done (22:53). Between them it builds the temple and divides the kingdom, and it
+learns two measures for its kings — David for Judah, *as David his father did* (11:6; 15:11), and Jeroboam for
+Israel, *the sins of Jeroboam … with which he made Israel to sin* (14:16 onward) — and holds every reign to one or the
+other in a fixed frame of accession, verdict, source, death, and heir. In its last six chapters the prophets carry the
+story: Elijah against Baal and against Ahab's house, the unnamed prophets of the Aramean wars, Micaiah before the two
+kings. The word against Ahab is spoken (21:19–24), half fulfilled at the pool of Samaria (22:38), and deferred *in his
+son's day* (21:29); the book stops at the start of that son's reign. It is not an ending the narrator marks. In the
+Hebrew Bible 1 and 2 Kings are one book, and [[2 Kings]] opens with *Moab rebelled against Israel after the death of
+Ahab* (2 Kings 1:1, WEB checked) and goes on with Ahaziah.
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -967,7 +991,7 @@ merge, or reorder them freely.
 - [x] [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:1–28
 - [x] [[The Death of Ahab]] — 1 Kings 22:29–40
 - [x] [[Jehoshaphat King of Judah]] — 1 Kings 22:41–50
-- [ ] Ahaziah King of Israel — 1 Kings 22:51–53
+- [x] [[Ahaziah King of Israel]] — 1 Kings 22:51–53
 
 Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbers 4:21–34 as 5:1–14 and 5:1–18 as
 5:15–32, and divides 22:43 in two, so that 22:44–54 in the Hebrew are 22:43b–53 in the WEB.
@@ -1292,6 +1316,10 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Sexual Sin]] — *the remnant of the sodomites … he put away out of the land* (22:46)
 - [[Kingship and Empire]] and [[Wealth and Possessions]] — *no king in Edom*; *ships of Tarshish to go to Ophir for
   gold* (22:47–48)
+- [[Kingship and Empire]] — *he reigned two years over Israel*; the book ends before the reign does (22:51)
+- [[Walking with God]] and [[Sin]] — *walked in the way of his father, and in the way of his mother, and in the way of
+  Jeroboam*; *provoked Yahweh, the God of Israel, to anger* (22:52–53)
+- [[Idolatry]] — *He served Baal and worshiped him* (22:53)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1543,6 +1571,9 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Asa]] — the measure of his son's verdict; the *qāḏēš* that remained in his days (22:43, 46)
 - [[Ahaziah (son of Ahab)]] — *Let my servants go with your servants in the ships* (22:49)
 - [[Jehoram (son of Jehoshaphat)]] — *Jehoram his son reigned in his place* (22:50)
+- [[Ahaziah (son of Ahab)]] — two years over Israel; *in the way of his father, and in the way of his mother*; *served
+  Baal and worshiped him* (22:51–53)
+- [[Jezebel (daughter of Ethbaal)]] — Ahab's named wife; *the way of his mother*, the mother unnamed (22:52)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1671,4 +1702,5 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Ezion Geber]], [[Ophir]], and [[Tarshish (place)]] — *ships of Tarshish to go to Ophir for gold*; wrecked at Ezion
   Geber (22:48)
 - [[Zion]] — *his father David's city*, Jehoshaphat's burial (22:50)
+- [[Samaria]] — *began to reign over Israel in Samaria* (22:51)
 

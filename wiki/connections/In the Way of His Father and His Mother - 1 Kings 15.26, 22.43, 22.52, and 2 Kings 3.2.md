@@ -1,0 +1,70 @@
+---
+type: connection
+subtype: thread
+tags: [connection]
+---
+# In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2
+
+## Passages involved
+
+- [[Nadab and Baasha of Israel]] — **1 Kings 15:26** — Nadab: *He did that which was evil in Yahweh's sight, and walked
+  in the way of his father, and in his sin with which he made Israel to sin.*
+- [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — *He walked in all the way of Asa his father. He didn't turn away
+  from it, doing that which was right in Yahweh's eyes.*
+- [[Ahaziah King of Israel]] — **1 Kings 22:52–53** — *walked in the way of his father, and in the way of his mother,
+  and in the way of Jeroboam the son of Nebat … in all the ways that his father had done so.*
+- **2 Kings 3:2** *(not yet ingested; WEB checked)* — Jehoram son of Ahab: *He did that which was evil in Yahweh's
+  sight, but not like his father, and like his mother, for he put away the pillar of Baal that his father had made.*
+- **2 Kings 14:3; 15:3, 34; 21:21; 22:2; 23:32; 24:9** *(not yet ingested; WEB checked)* — the son measured by the
+  father, for good and for evil
+- **2 Chronicles 22:3** *(not yet ingested; WEB checked)* — Ahaziah of Judah: *He also walked in the ways of Ahab's
+  house, because his mother was his counselor in acting wickedly.*
+
+## Analysis
+
+**The father's way.** Kings measures the kings of Judah by David and the kings of Israel by Jeroboam, and beside those
+two standards it sometimes measures a son by his own father. *In the way of his father* (*bəḏereḵ ʾāḇîw*) stands in the
+WLC at 1 Kings 15:26, of Nadab, at 1 Kings 22:52 (WLC 22:53), of Ahaziah, and in Chronicles' account of Jehoshaphat (2
+Chronicles 20:32); Kings' own verdict on Jehoshaphat names the father, *in all the way of Asa his father* (22:43). Two
+sons of Israel walk in a bad father's way and one son of Judah in a good one. 2 Kings continues the pattern both ways:
+Amon *walked in all the ways that his father walked in, and served the idols that his father served* (2 Kings 21:21),
+and Josiah *walked in all the way of David his father* (22:2), where *father* is the ancestor and the standard of Judah
+at once.
+
+**All that his father had done.** The second form, *kəḵōl ʾăšer-ʿāśâ ʾāḇîw*, *according to all that his father had
+done*, is in exactly those words twice in the WLC, both times in a verdict of evil: Ahaziah (1 Kings 22:53, WLC 22:54)
+and Jehoiachin, *according to all that his father had done* (2 Kings 24:9). With the father's name inserted it is the
+form for good kings of Judah — Amaziah, *according to all that Joash his father had done*; Azariah, *according to all
+that his father Amaziah had done*; Jotham, *according to all that his father Uzziah had done* (2 Kings 14:3; 15:3, 34).
+With *fathers* in the plural it closes on Jehoahaz and Jehoiakim (2 Kings 23:32, 37). The same clause praises and
+condemns; what it measures is continuity.
+
+**The mother's way.** *Ûḇəḏereḵ ʾimmô*, *and in the way of his mother*, is in the WLC only at 1 Kings 22:52. Kings names
+the mother of most kings of Judah in the opening frame, and never the mother of a king of Israel; here, in a northern
+verdict, a mother is named by her relation alone. The next king of Israel, Ahaziah's brother, is measured by both
+parents and separated from both: evil, *but not like his father, and like his mother* (2 Kings 3:2). Jehu names the
+mother of that brother, *the prostitution of your mother Jezebel* (2 Kings 9:22). Chronicles gives the same charge to the
+other Ahaziah, of Judah, whose mother is Athaliah, *the daughter of Omri* (2 Kings 8:26; 2 Chronicles 22:2), married
+to Jehoram of Judah as *Ahab's daughter* (2 Kings 8:18): *his mother was his counselor in acting wickedly* (2 Chronicles
+22:3). In both kingdoms the mother
+measured beside the father is of Ahab's house.
+
+**What the text does not say.** Kings does not name Ahaziah's mother, and does not say what *the way of his mother* was.
+That it was Jezebel's way, and that Jezebel is meant, is the natural reading of 16:31, 21:25, and 2 Kings 3:2; 9:22,
+and is not stated (reported, not adopted).
+
+## Significance
+
+Kings keeps two standards, David and Jeroboam, and the father-son verdicts run inside them: a good king can be his
+father's son, as Jehoshaphat is, and so can a bad one. At the end of 1 Kings the formula is extended once to a mother,
+in the one house where the narrator has already said the king's wife *stirred up* the king (21:25). See
+[[Ahaziah (son of Ahab)]], [[Jezebel (daughter of Ethbaal)]], [[Ahab (son of Omri)]], [[Walking with God]],
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]], and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
+
+Sources: stored WEB 1 Kings 15:26; 16:31; 21:25; 22:43, 51–53. WEB 2 Kings 3:1–3; 8:18, 26; 9:22; 14:3; 15:3, 34;
+21:21–22; 22:2; 23:32; 24:9; 2 Chronicles 22:2–4 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew from
+the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-12: *bdrk ʾbyw* at 1 Kings 15:26;
+22:53; 2 Chronicles 20:32; *wbdrk ʾmw* only 1 Kings 22:53; lemmas 517 with 1870 in one verse at Deuteronomy 22:6;
+1 Kings 22:53; Ezekiel 21:26; 2 Chronicles 22:3; *kkl ʾšr ʿśh ʾbyw* at 1 Kings 22:54; 2 Kings 24:9, and with a name
+between at 2 Kings 14:3; 15:3, 34; 18:3; 2 Chronicles 26:4; 27:2; 29:2; *kkl ʾšr ʿśw ʾbtyw* at 2 Kings 23:32, 37.

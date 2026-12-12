@@ -51,6 +51,7 @@ WEB 1 Kings 15:25–28; 16:8–15; 20:16. Hebrew WLC (OpenScriptures morphhb), a
 - [[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]]
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
 - [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]
+- [[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]]
 
 ## Related people
 
@@ -59,6 +60,7 @@ WEB 1 Kings 15:25–28; 16:8–15; 20:16. Hebrew WLC (OpenScriptures morphhb), a
 - [[Nadab (son of Jeroboam)]] — the son of the first dynasty, who also reigned two years and was killed (15:25–28)
 - [[Zimri (king of Israel)]] — *his servant … captain of half his chariots*, who kills him (16:9–10)
 - [[Arza]] — *over the household in Tirzah*, in whose house he is killed (16:9)
+- [[Ahaziah (son of Ahab)]] — the later son who also reigned *two years* over Israel (22:51)
 
 ## Themes associated
 

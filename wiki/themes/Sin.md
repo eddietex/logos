@@ -956,6 +956,16 @@ were before him* (16:30, 33) — and here the comparison is drawn inside a singl
 [[Ahab King over Israel]] and [[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]]. Source: stored WEB
 1 Kings 16:30–33.
 
+### *In which he made Israel to sin* — 1 Kings 22:52–53
+
+The verdict that closes 1 Kings puts the king's sin in two registers. It is inherited — *the way of his father, and …
+the way of his mother*, *in all the ways that his father had done so* — and it is Jeroboam's, the sin *in which he made
+Israel to sin* (22:52), the eighth use in Kings of that refrain. Its effect is named with Yahweh's full title: *provoked
+Yahweh, the God of Israel, to anger* (22:53), the fifth and last time Kings uses that whole phrase, all five in 1 Kings.
+See [[Ahaziah King of Israel]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+[[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored WEB
+1 Kings 15:30; 16:13, 26, 33; 22:52–53. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1286,6 +1296,8 @@ were before him* (16:30, 33) — and here the comparison is drawn inside a singl
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:13, 19, 26; *the sins of Baasha, and the sins of Elah*; Zimri's seven-day
   verdict; *all the way of Jeroboam*.
 - [[Ahab King over Israel]] — 1 Kings 16:30–33; *as if it had been a light thing … to walk in the sins of Jeroboam*.
+- [[Ahaziah King of Israel]] — 1 Kings 22:52–53; *in which he made Israel to sin*; *provoked Yahweh, the God of Israel,
+  to anger*.
 
 ## Related themes
 

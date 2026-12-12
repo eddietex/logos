@@ -871,6 +871,15 @@ Asa's, Jehoshaphat's limit is not answered by a word about his heart. See [[Jeho
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 1 Kings 3:2–3; 15:14;
 22:43.
 
+### *He served Baal and worshiped him* — 1 Kings 22:53
+
+The last verse of 1 Kings gives Ahab's son his father's Baal worship in his father's words — *served Baal and worshiped
+him* (16:31), the verbs of Deuteronomy 17:3 — and adds *in all the ways that his father had done so*. In 2 Kings his
+one scene shows it: in sickness he sends to *Baal Zebub, the god of Ekron*, and Elijah asks *Is it because there is no
+God in Israel?* (2 Kings 1:2–3, WEB checked). See [[Ahaziah King of Israel]] and
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source: stored WEB Deuteronomy 17:3;
+1 Kings 16:31; 22:53. WEB 2 Kings 1:2–3 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1050,6 +1059,8 @@ Asa's, Jehoshaphat's limit is not answered by a word about his heart. See [[Jeho
 - [[Elijah at Horeb]] — 1 Kings 19:18; knees that have not bowed to Baal, mouths that have not kissed him.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:43; *the high places were not taken away. The people still sacrificed and
   burned incense on the high places*.
+- [[Ahaziah King of Israel]] — 1 Kings 22:53; *He served Baal and worshiped him … in all the ways that his father had
+  done so*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

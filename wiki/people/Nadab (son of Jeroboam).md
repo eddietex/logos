@@ -48,6 +48,8 @@ third, the count that takes a part year as a whole. See [[Nadab and Baasha of Is
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:25–31; *Baasha struck him at Gibbethon*.
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
 - [[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]]
+- [[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]]
+- [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 
 ## Related people
 
@@ -57,6 +59,7 @@ third, the count that takes a part year as a whole. See [[Nadab and Baasha of Is
 - [[Baasha]] — who conspires against him and kills him (15:27–28)
 - [[Asa]] — king of Judah, by whose years his reign is dated (15:25, 28)
 - [[Ahijah the Shilonite]] — whose word his death fulfils (15:29)
+- [[Ahaziah (son of Ahab)]] — the later son who also reigned *two years* and *walked in the way of his father* (22:51–52)
 
 ## Themes associated
 

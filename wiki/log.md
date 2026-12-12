@@ -37061,3 +37061,68 @@ Kings 15:5; 22:43, 44; Deuteronomy 11:28; 31:29; *walked in the way of his fathe
 Chronicles 2:18; 2 Chronicles 2:8; 17:1–19; 18:1; 19:1–11; 20:1–37; 21:1, 8–10; Psalm 48:7; Jonah 1:3–4 checked at
 bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean (baseline 51 not-yet-started book
 pages).
+
+## [2026-12-12] ingest | 1 Kings 22.51-53 — Ahaziah King of Israel
+
+Unattended run (`/ingest auto`). The last pericope of 1 Kings; the book is now `complete` (50 / 50). Created
+[[Ahaziah King of Israel]]: an opening frame with no closing one, the reign's story and formula left to 2 Kings 1 and
+the division between the books noted as the reader's, not the narrator's; the seventeenth year of Jehoshaphat read
+forward against 2 Kings 3:1 (consistent on an inclusive count) and the earlier discrepancy left flagged on
+[[Jehoshaphat King of Judah]]; the dual *šənāṯāyim* as a reign's length, used only for Nadab, Elah, Ahaziah, and
+Pekahiah, each a son succeeding his father; *the way of his father* set beside Jehoshaphat's nine verses earlier;
+*ûḇəḏereḵ ʾimmô*, *in the way of his mother*, only here in the WLC, the first verdict to measure a king by his mother
+(the second is Jehoram's, 2 Kings 3:2), with Chronicles' Ahaziah of Judah and Athaliah beside it; the refrain of
+Jeroboam's sin in its eighth verse; Ahab's Baal verbs of 16:31; *provoked Yahweh, the God of Israel, to anger*, the last
+of five verses with the full title, all in 1 Kings; *kəḵōl ʾăšer-ʿāśâ ʾāḇîw*, exactly so only here and of Jehoiachin,
+and with a father's name the praise of good kings of Judah; the book's last Hebrew word, *ʾāḇîw*. New connections
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]] (`thread`) and
+[[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]] (`thread`).
+
+Revised: book [[1 Kings]] (last box checked, status `complete`, overview paragraph for the pericope and a closing
+paragraph on the book as a whole, key themes, key people, key places); people [[Ahaziah (son of Ahab)]] (the "Ahead"
+note trimmed; new section, timeline, appears in, related people, themes; the Jezebel related-people line revised),
+[[Ahab (son of Omri)]], [[Jezebel (daughter of Ethbaal)]], [[Jeroboam (son of Nebat)]], [[Baal (deity)]], and
+[[Jehoshaphat (son of Asa)]] (new section and appears in each; timeline on Jezebel and Baal; related people on Jezebel
+and Baal), [[Nadab (son of Jeroboam)]] and [[Elah (son of Baasha)]] (appears in, related people); place [[Samaria]]
+(new section, appears in, events); themes [[Kingship and Empire]], [[Walking with God]], [[Idolatry]], and [[Sin]] (new
+section and key passage each); connections
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]] (unlinked 22:52–53 entries replaced with the passage link; new
+section each), [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]] and
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]] (new section each). Indexes:
+[[books/index|Books]] (1 Kings `complete`, 50 / 50); people (Ahaziah, Ahab, Baal, Elah revised in A–E; Jezebel,
+Jeroboam, Jehoshaphat in F–M; Nadab in N–Z); places (Samaria); four theme rows; connections (In the Way of His Father
+new in I–N; Served Baal, The Sins of Jeroboam, Provoked to Anger revised in O–S; Two Years over Israel new and Two Years
+He Reigned revised in T–Z); and [[index|Wiki Index]] counts (15 / 66 started, 15 complete; 626 passages, 586 people,
+687 places, 88 themes, 1320 connections). No book is now `in-progress` and every `## Priority` book is complete, so the
+next run opens [[2 Kings]] in canonical order.
+
+Judgment calls: boundary 22:51–53 as planned, ending where the book ends rather than where the reign does. Title as
+planned; Ahaziah of Judah (2 Kings 8:25–29) will need a distinct title. No new person or place pages: Pekahiah, Menahem,
+Jehoiachin, Amaziah, Azariah, Jotham, Athaliah, and Baal Zebub are cited from books not yet ingested and left for them.
+No page for Ahaziah's unnamed mother; Jezebel linked as the natural reading and not adopted. The father/mother verdicts
+given their own connection page rather than a section on [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]],
+which it links; the four northern two-year reigns given their own page, with a pointer section on Two Years He Reigned.
+[[God]] not revised, as for the last several pericopes. Themes chosen: Kingship and Empire, Walking with God,
+Idolatry, Sin.
+
+Corrected while writing, not a contradiction with an existing page: a draft said the mother verdict was the only one in
+Kings; 2 Kings 3:2 is a second, and the pages say so. A draft said Kings names the mother of every king of Judah; it
+does not (Jehoram and Ahaz have none), and the pages say *regularly* or *most*. A draft called Athaliah *the daughter of
+Ahab* in Kings; Kings calls her *the daughter of Omri* (2 Kings 8:26) and says Jehoram married *Ahab's daughter* (8:18),
+and the connection page now says exactly that.
+
+Flagged, recorded, and left open: the synchronism of 22:51 against 16:29 and 22:41, and Jehoram of Israel's two
+accession dates (2 Kings 1:17; 3:1), carried from [[Jehoshaphat King of Judah]]. Reported, not adopted: Jezebel as
+Ahaziah's mother.
+
+Lexical claims checked in the WLC (all 39 morphhb files): *wbdrk ʾmw* only 1 Kings 22:53; lemmas 517 with 1870 in one
+verse at Deuteronomy 22:6; 1 Kings 22:53; Ezekiel 21:26; 2 Chronicles 22:3; 517 with 7451 or 1870 in Kings only at 1
+Kings 22:53; 2 Kings 3:2; *bdrk ʾbyw* at 1 Kings 15:26; 22:53; 2 Chronicles 20:32; *kkl ʾšr ʿśh ʾbyw* at 1 Kings 22:54;
+2 Kings 24:9, and with a name between at 2 Kings 14:3; 15:3, 34; 18:3; 2 Chronicles 26:4; 27:2; 29:2; *kkl ʾšr ʿśw
+ʾbtyw* at 2 Kings 23:32, 37; *šnṯym* in twelve verses, as a reign's length only at 1 Kings 15:25; 16:8; 22:52; 2 Kings
+15:23; lemma 3707 (hiphil) with 3068, 430, and 3478 only at 1 Kings 15:30; 16:13, 26, 33; 22:54, and 3707 hiphil in
+Kings at seventeen verses; 3379 with 2398 hiphil at 1 Kings 22:53 the eighth of twenty-one. WEB from the stored books; 2
+Kings 1:1–18; 3:1–3; 8:17–18, 26; 9:22, 30–37; 10:1, 13, 18; 14:3; 15:3, 8, 23–26, 34; 16:2; 21:19–22; 22:2; 23:32; 24:9; 2
+Chronicles 20:35; 22:2–4 checked at bible-api.com (`translation=web`), 2026-12-12. `scripts/link-check.sh` clean
+(baseline 51 not-yet-started book pages).

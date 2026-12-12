@@ -10,7 +10,7 @@ tags: [connection]
 - [[Judges, Worship, and Difficult Cases]] — **Deuteronomy 17:2–5** — *a man or woman … has gone and served other gods,
   and worshiped them … you shall stone them to death with stones* (stored WEB)
 - [[Ahab King over Israel]] — **1 Kings 16:31** — *and went and served Baal, and worshiped him* (stored WEB)
-- **1 Kings 22:53** *(not yet ingested; stored WEB; WLC 22:54)* — Ahaziah son of Ahab: *He served Baal and worshiped
+- [[Ahaziah King of Israel]] — **1 Kings 22:53** (WLC 22:54) — Ahaziah son of Ahab: *He served Baal and worshiped
   him, and provoked Yahweh, the God of Israel, to anger, in all the ways that his father had done so.*
 - [[The Covenant in Moab and the Hidden Things]] — **Deuteronomy 29:26** (WLC 29:25) — *they went and served other
   gods, and worshiped them*
@@ -36,6 +36,17 @@ the verse of the whole people in Deuteronomy 29 and Jeremiah 16 share their word
 
 **What the text does not say.** Kings does not cite Deuteronomy 17, and it does not say Ahab should have been tried.
 It describes the king in the words the law uses for the person it condemns; the comparison is the wiki's.
+
+**The son's verse, ingested.** In [[Ahaziah King of Israel]] the pair closes 1 Kings. The verdict on the son repeats
+the father's verbs and adds two clauses of measure: *and provoked Yahweh, the God of Israel, to anger*, Ahab's phrase of
+16:33, and *in all the ways that his father had done so* (*kəḵōl ʾăšer-ʿāśâ ʾāḇîw*). Before it, the son is said to have
+walked *in the way of his father, and in the way of his mother* (22:52). The one scene 2 Kings gives Ahaziah shows a
+different Baal: in sickness he sends *to inquire of Baal Zebub, the god of Ekron* (2 Kings 1:2, WEB checked). Ahab's
+other son *put away the pillar of Baal that his father had made* (2 Kings 3:2), and Jehu says *Ahab served Baal a
+little; but Jehu will serve him much*, as a ruse (2 Kings 10:18, WEB checked; not yet ingested) — the verb *ʿāḇaḏ* with
+Baal once more, in the mouth of the man who will destroy his house. See
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
+16:31–33; 22:51–53. WEB 2 Kings 1:2; 3:2; 10:18 checked at bible-api.com (`translation=web`), 2026-12-12.
 
 ## Significance
 
