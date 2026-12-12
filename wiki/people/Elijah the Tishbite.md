@@ -129,10 +129,41 @@ its outrider. See [[The Drought Ends]],
 18:41–46. WEB 2 Kings 1:8; 3:15; 4:34–35; James 5:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-11.
 
+### *What are you doing here, Elijah?* — 1 Kings 19:1–18
+
+Jezebel swears by *the gods* — a plural verb, in the WLC only hers and Ben Hadad's (20:10) — to make his life *as the
+life of one of them by tomorrow*, and he runs: south out of Israel to Beersheba, *which belongs to Judah*, where he
+leaves his servant, and a day on into the wilderness alone (19:1–4). Under a broom bush he asks to die: *It is enough.
+Now, O Yahweh, take away my life; for I am not better than my fathers* (19:4) — the words *requested for himself that
+he might die* are Jonah's (Jonah 4:8), and *It is enough; now* is what Yahweh said to the destroying angel (2 Samuel
+24:16). An angel touches him twice, *Arise and eat*, with a cake on the coals and a jar of water at his head, and on
+that food he walks *forty days and forty nights to Horeb, God's Mountain* (19:5–8), the mountain and the count of
+Moses. No word of Yahweh sends him there.
+
+In a cave he is asked *What are you doing here, Elijah?* and answers *I have been very jealous for Yahweh, the God of
+Armies; for the children of Israel have forsaken your covenant, thrown down your altars, and killed your prophets with
+the sword. I, even I only, am left; and they seek my life, to take it away* (19:10). Told to stand on the mountain, he
+sees Yahweh *pass by* as Moses did (Exodus 33:22; 34:6): wind that tears the mountains, an earthquake, a fire — *but
+Yahweh was not in* them — and then *a still small voice*, *qôl dəmāmâ daqqâ*. He wraps his face in his mantle, the
+*ʾadderet* named here for the first time, goes to the mouth of the cave, is asked the same question, and gives the same
+answer in the same twenty-four Hebrew words (19:11–14). Yahweh answers with errands: anoint Hazael king over Syria,
+Jehu king over Israel, and *Elisha … to be prophet in your place*; and *Yet I reserved seven thousand in Israel* who
+have not bowed to Baal (19:15–18). The answer neither rebukes nor endorses his complaint; it gives him a successor and
+a larger count than his own. Paul quotes the exchange as the pattern of a remnant (Romans 11:2–5, WEB checked).
+
+Flagged: he is told to anoint three, and in Kings anoints none of them with oil — he throws his mantle on Elisha
+(19:19), Elisha names Hazael (2 Kings 8:13), and a son of the prophets anoints Jehu (2 Kings 9:6). And his *I only am
+left* (18:22; 19:10, 14) stands beside Obadiah's hundred (18:4, 13) and Yahweh's seven thousand (19:18). Both recorded,
+not reconciled. See [[Elijah at Horeb]], [[Take My Life - Moses, Elijah, and Jonah]],
+[[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]], and
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source: stored WEB 1 Kings 19:1–19; Exodus 33:22;
+34:6; 2 Samuel 24:16. WEB Jonah 4:8; 2 Kings 8:13; 9:6; Romans 11:2–5 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ### Ahead — not yet ingested
 
-The rest of 1 Kings 19 and 21, and 2 Kings 1–2, are his: the flight
-to Horeb (19:1–18), where he asks to die (19:4; see [[Take My Life - Moses, Elijah, and Jonah]]); the call of Elisha
+The rest of 1 Kings 19 and 21, and 2 Kings 1–2, are his: the call of Elisha
 (19:19–21); Naboth's vineyard (21:17–29); Ahaziah's messengers (2 Kings 1); and the whirlwind across the Jordan (2
 Kings 2:1–14). Malachi closes the prophets with *Behold, I will send you Elijah the prophet before the great and
 terrible day of Yahweh comes* (Malachi 4:5, WEB checked); the Gospels take it up, and he stands with Moses at the
@@ -159,6 +190,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   Yahweh's fire falls; the prophets of Baal killed at the Kishon — 1 Kings 18:20–40, [[Elijah on Mount Carmel]]
 - Hears the rain; bows on the top of Carmel; his servant sees the small cloud on the seventh look; with Yahweh's hand
   on him, runs before Ahab to Jezreel — 1 Kings 18:41–46, [[The Drought Ends]]
+- Flees Jezebel's oath to Beersheba and the wilderness; asks to die under a broom bush; fed twice by an angel; walks
+  forty days and forty nights to Horeb; asked twice *What are you doing here?*; Yahweh passes by, not in wind,
+  earthquake, or fire; a still small voice; sent to anoint Hazael, Jehu, and Elisha; told of the seven thousand — 1
+  Kings 19:1–18, [[Elijah at Horeb]]
 
 ## Appears in
 
@@ -183,7 +218,7 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]
 - [[The Valley of Achor - Trouble Turned to a Door of Hope]]
 - [[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]]
-- [[Take My Life - Moses, Elijah, and Jonah]] — 1 Kings 19:4, ahead
+- [[Take My Life - Moses, Elijah, and Jonah]] — 1 Kings 19:4
 - [[Shining on the Mountain - Moses and the Transfiguration]] — the Transfiguration, ahead
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; *How long will you waver?*; *The God who answers by fire*; *Hear me,
   Yahweh, hear me*; *Yahweh, he is God!*
@@ -194,12 +229,18 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   hand was on Elijah*.
 - [[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]
 - [[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]]
+- [[Elijah at Horeb]] — 1 Kings 19:1–18; *It is enough*; *Arise and eat*; *What are you doing here, Elijah?*; *I, even
+  I only, am left*; the still small voice; *Yet I reserved seven thousand*.
+- [[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]]
+- [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]
+- [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]
+- [[Forty Days and Forty Nights - The Flood, Sinai, Horeb, and the Wilderness]]
 
 ## Related people
 
 - [[Ahab (son of Omri)]] — the king to whom he swears the drought (17:1)
 - [[God]] — *before whom I stand*; whose word sends him to Cherith (17:1–4)
-- [[Jezebel (daughter of Ethbaal)]] — Ahab's wife, who will seek his life (19:2, ahead)
+- [[Jezebel (daughter of Ethbaal)]] — Ahab's wife, who swears to take his life (19:2)
 - [[Moses]] — whose wilderness bread and meat Elijah is given (Exodus 16:8, 12), and who stands with him at the
   Transfiguration
 - [[Ahijah the Shilonite]] — the prophet before him whose word Kings fulfils by its formula (14:18; 15:29)
@@ -207,7 +248,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Widow of Zarephath's Son]] — revived at his prayer (17:17–23)
 - [[Obadiah (steward of Ahab)]] — Ahab's steward, who meets him on the road and fears to carry his message (18:7–16)
 - [[Prophets of Baal (of Elijah's time)]] — whom he summons to Carmel (18:19)
-- [[Elijah's Servant]] — sent up seven times to look toward the sea (18:43–44); left at Beersheba (19:3, ahead)
+- [[Elijah's Servant]] — sent up seven times to look toward the sea (18:43–44); left at Beersheba (19:3)
+- [[Hazael]] and [[Jehu (son of Nimshi)]] — the kings he is sent to anoint (19:15–16)
+- [[Elisha]] — *to be prophet in your place* (19:16)
+- [[The Angel of Yahweh]] — who touches and feeds him under the broom bush (19:5–7)
 
 ## Themes associated
 
@@ -224,3 +268,5 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[Idolatry]]
 - [[Sacrifice and Offering]]
 - [[Signs and Wonders]]
+- [[The Wilderness]]
+- [[The Glory of God]]

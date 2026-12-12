@@ -538,6 +538,18 @@ Flagged: *I only am left* beside Obadiah's hundred hidden prophets (18:4, 13). S
 [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]. Source: stored WEB Numbers 16:28; Deuteronomy 18:20; 1
 Samuel 10:5–6; 18:10; 1 Kings 18:4, 13, 22–40.
 
+### *Prophet in your place* — 1 Kings 19:1–18
+
+Yahweh's word, which sent Elijah to Cherith, Zarephath, and Ahab (17:2, 8; 18:1), does not send him to Horeb; it meets
+him there with a question, *What are you doing here, Elijah?* (19:9, 13). His answer is the prophet's complaint:
+*killed your prophets with the sword. I, even I only, am left* (19:10, 14). The revelation that follows has no words
+until the question comes again: wind, earthquake, fire, and *a still small voice* (19:11–12). Then the commission:
+anoint two kings and *anoint Elisha … to be prophet in your place* (19:16) — the only verse in the WLC where a prophet
+is anointed. The answer to *I only am left* is a successor and seven thousand (19:18). Flagged: Elijah anoints none of
+the three with oil in Kings. See [[Elijah at Horeb]] and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 17:2, 8;
+18:1; 19:9–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -824,6 +836,7 @@ Samuel 10:5–6; 18:10; 1 Kings 18:4, 13, 22–40.
   at Jezebel's table.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:22–40; *I only am left*; Baal's prophets *prophesied*; *Elijah the prophet*;
   the prophets of Baal killed.
+- [[Elijah at Horeb]] — 1 Kings 19:9–18; *What are you doing here, Elijah?*; *I only am left*; *anoint Elisha … to be prophet in your place*.
 
 ## Related themes
 

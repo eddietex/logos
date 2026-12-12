@@ -18,9 +18,9 @@ tags: [connection]
 - **Exodus 34:28** — *"He was there with Yahweh forty days and forty nights; he neither ate bread, nor
   drank water"*
 - **Deuteronomy 9:9–11** — *"I stayed on the mountain forty days and forty nights. I neither ate
-  bread nor drank water"* (WEB; *not yet ingested*)
+  bread nor drank water"* — [[Remember the Calf and Moses' Intercession]]
 - **1 Kings 19:8** — Elijah *"went in the strength of that food forty days and forty nights to Horeb,
-  God's Mountain"* (WEB; *not yet ingested*)
+  God's Mountain"* — [[Elijah at Horeb]]
 - **Matthew 4:2** — *"When he had fasted forty days and forty nights, he was hungry afterward"* (WEB;
   *not yet ingested*)
 
@@ -65,6 +65,16 @@ Exodus 34:1–28 checked in `raw/bible/Exodus.md` (WEB), 2026-10-24.
 
 **Numbers 13:25** gives the spies forty days, *miqqēṣ ʾarbāʿîm yôm* (WLC), without *forty nights*.
 It is the same count as Sinai, and Numbers 14:34 turns it into forty years, *yôm laššānâ yôm laššānâ*, a year for each day. See [[The People Refuse the Land]] and [[A Day for a Year - Numbers 14.34 and Ezekiel 4.6]]. Deuteronomy 2:14 counts thirty-eight (WEB checked).
+
+### Elijah's forty days — 1 Kings 19:8
+
+Now ingested. In the WLC *forty days and forty nights* stands in ten verses: the Flood (Genesis 7:4, 12), Moses at the
+mountain (Exodus 24:18; 34:28; Deuteronomy 9:9, 11, 18, 25; 10:10), and 1 Kings 19:8 — the only one outside the Flood
+and Moses. Elijah's forty are not a fast but a journey made *in the strength of that food*, the cake and the water the
+angel set at his head twice (19:5–7): Moses *neither ate bread, nor drank water* through his (Exodus 34:28), and Elijah
+went on one meal eaten twice. The destination is the same mountain, named with Exodus 3:1's words, *har hāʾĕlōhîm
+ḥōrēḇ*. See [[Elijah at Horeb]] and [[Horeb]]. Source: stored WEB 1 Kings 19:5–8. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-11.
 
 ## Significance
 

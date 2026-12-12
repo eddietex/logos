@@ -14,6 +14,9 @@ tags: [connection]
   forward.* (stored WEB)
 - [[Solomon Anointed at Gihon]] — **1 Kings 1:39** — *Zadok the priest took the horn of oil from the Tent, and anointed
   Solomon.* (stored WEB)
+- [[Elijah at Horeb]] — **1 Kings 19:15–16** — *anoint Hazael to be king over Syria. Anoint Jehu the son of Nimshi to
+  be king over Israel; and anoint Elisha … to be prophet in your place* — the commission the vial of 2 Kings 9 carries
+  out for Jehu; see [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]
 - **2 Kings 9:1–3, 6** — Elisha to one of the sons of the prophets: *take this vial of oil in your hand … Then take the
   vial of oil, and pour it on his head, and say, 'Yahweh says, "I have anointed you king over Israel"'*; *he poured the
   oil on his head* (WEB checked; not yet ingested)

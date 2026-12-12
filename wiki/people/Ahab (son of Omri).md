@@ -97,6 +97,14 @@ called *troubler of Israel* runs before his chariot as an outrider, *Yahweh's ha
 (18:46). He speaks in none of the six verses. See [[The Drought Ends]] and [[Jezreel]]. Source: stored WEB 1 Kings
 18:17, 41–46; 21:1. WEB 2 Kings 9:21 checked at bible-api.com, 2026-12-11.
 
+### *Ahab told Jezebel all that Elijah had done* — 1 Kings 19:1
+
+The king who said nothing on Carmel or on the road to Jezreel (18:20, 41–46) speaks first to his wife, and what he
+reports is the killing, *how he had killed all the prophets with the sword* (19:1), not the fire or the rain. It is
+Jezebel who acts. At Horeb, while he reigns, Yahweh names his successor: *Anoint Jehu the son of Nimshi to be king over
+Israel* (19:16); the charge Jehu is given will be *You must strike your master Ahab's house* (2 Kings 9:7, WEB checked;
+ahead). See [[Elijah at Horeb]] and [[Jehu (son of Nimshi)]]. Source: stored WEB 1 Kings 19:1, 16.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -109,6 +117,7 @@ called *troubler of Israel* runs before his chariot as an outrider, *Yahweh's ha
   [[Elijah on Mount Carmel]]
 - Eats and drinks at Elijah's word; harnesses and rides to Jezreel in the rain, with Elijah running before him — 1
   Kings 18:41–46, [[The Drought Ends]]
+- Tells Jezebel all that Elijah had done; his successor named at Horeb — 1 Kings 19:1, 16, [[Elijah at Horeb]]
 
 ## Appears in
 
@@ -128,6 +137,7 @@ called *troubler of Israel* runs before his chariot as an outrider, *Yahweh's ha
 - [[The Valley of Achor - Trouble Turned to a Door of Hope]]
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20; *So Ahab sent to all the children of Israel*.
 - [[The Drought Ends]] — 1 Kings 18:41–46; *Get up, eat and drink*; *Ahab rode, and went to Jezreel*.
+- [[Elijah at Horeb]] — 1 Kings 19:1; *Ahab told Jezebel all that Elijah had done*; Jehu named to succeed him (19:16).
 
 ## Related people
 
@@ -142,6 +152,7 @@ called *troubler of Israel* runs before his chariot as an outrider, *Yahweh's ha
 - [[Obadiah (steward of Ahab)]] — his steward, *over the household* (18:3)
 - [[Prophets of Baal (of Elijah's time)]] — summoned to Carmel at Elijah's word (18:19)
 - [[Elijah's Servant]] — sent to him with *Get ready and go down* (18:44)
+- [[Jehu (son of Nimshi)]] — named at Horeb to be king over Israel while Ahab reigns (19:16)
 
 ## Themes associated
 

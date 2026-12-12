@@ -930,6 +930,15 @@ sky (17:1); this one binds the prophet to be seen. See [[Elijah and Obadiah]] an
 [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]. Source: stored WEB 1 Kings 17:1, 12; 18:10, 15.
 WEB 2 Kings 3:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *So let the gods do to me* — 1 Kings 19:2
+
+Jezebel's oath against Elijah uses Israel's self-curse, *kōh yaʿăśeh … wəḵōh yôsîp̄* (Ruth 1:17; 1 Samuel 3:17; 1 Kings
+2:23), with both verbs made plural: *So let the gods do to me, and more also, if I don't make your life as the life of
+one of them by tomorrow about this time!* (19:2). In the WLC the formula has a plural verb only here and in Ben Hadad's
+oath (20:10). Elijah's oaths swore by *Yahweh … before whom I stand* (17:1; 18:15); hers swears by *the gods*, and is
+not kept. See [[Elijah at Horeb]] and [[Jezebel (daughter of Ethbaal)]]. Source: stored WEB Ruth 1:17; 1 Samuel 3:17;
+1 Kings 2:23; 17:1; 18:15; 19:2; 20:10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1212,6 +1221,7 @@ WEB 2 Kings 3:14 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScripture
 - [[The Widow of Zarephath]] — 1 Kings 17:12; *As Yahweh your God lives*, a foreigner's oath.
 - [[Elijah and Obadiah]] — 1 Kings 18:10, 15; *As Yahweh your God lives*; the oath Ahab put on kingdoms; *As Yahweh of
   Armies lives, before whom I stand*.
+- [[Elijah at Horeb]] — 1 Kings 19:2; *So let the gods do to me, and more also*: the oath formula with plural verbs.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

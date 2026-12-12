@@ -387,6 +387,18 @@ faces in sackcloth, and ends with *he put his sword back into its sheath* (1 Chr
 the other notices here, inclusion is a grouping by the phrase *Yahweh's angel*, not a settled identification. See [[David's Census and the Threshing Floor]]
 and [[The Door and the Destroyer - Lot's House and the Passover Night]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### Under the broom bush — 1 Kings 19:5–7
+
+*Behold, an angel touched him, and said to him, "Arise and eat!"* (19:5); then *Yahweh's angel came again the second
+time, and touched him, and said, "Arise and eat, because the journey is too great for you"* (19:7). The first is *a
+malʾāḵ*, unqualified; the second is *malʾaḵ yhwh*, and the text treats them as the same visitor coming *again the second
+time*. He touches, *nāḡaʿ* in the qal, which in the WLC stands in the same verse with *malʾāḵ* only here, and he brings a cake
+baked on the coals and a jar of water. The last time Kings or Samuel named *Yahweh's angel*, he stood with his hand
+stretched out over Jerusalem and was told *It is enough* (2 Samuel 24:16); here Elijah has just said *It is enough* to
+Yahweh (19:4), and the angel answers with bread. The wilderness of Beersheba is where *the angel of God* called to
+Hagar (Genesis 21:17). See [[Elijah at Horeb]]. Source: stored WEB Genesis 21:17; 2 Samuel 24:16; 1 Kings 19:4–7.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Timeline / key events
 
 - Exodus 33 — the promised angel grouped here without identifying him (33:2). [[Show Me Your Glory]]
@@ -423,7 +435,7 @@ and [[The Door and the Destroyer - Lot's House and the Passover Night]]. Source:
 - Announces Samson's birth to a woman who is barren, and refuses to give his name — Judges 13:3–22
 - Stretches out his hand toward Jerusalem to destroy it, and is stopped by the threshing floor of Araunah — 2 Samuel
   24:16–17, [[David's Census and the Threshing Floor]]; in Chronicles, *between earth and the sky, having a drawn sword* — 1 Chronicles 21:15–16
-- Feeds Elijah under the broom tree — 1 Kings 19:5–7
+- Feeds Elijah under the broom tree — 1 Kings 19:5–7, [[Elijah at Horeb]]
 - Stands in the heavenly court beside Joshua the high priest and rebukes the accuser — Zechariah
   3:1–5
 
@@ -500,6 +512,7 @@ and [[The Door and the Destroyer - Lot's House and the Passover Night]]. Source:
 - [[The Announcement of Samson's Birth]] — Judges 13:3–21; announces Samson to his barren mother, refuses food and name, and ascends in the altar flame.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–17; *the angel who destroyed the people*; *It is enough. Now withdraw your hand*; *Yahweh's angel was
   by the threshing floor of Araunah*.
+- [[Elijah at Horeb]] — 1 Kings 19:5–7; *an angel touched him*; *Yahweh's angel came again the second time*; *Arise and eat*.
 
 ## Related people
 
@@ -512,6 +525,7 @@ and [[The Door and the Destroyer - Lot's House and the Passover Night]]. Source:
 - [[Ephraim]] and [[Manasseh]] — the only people in Scripture a blessing is asked of him for
 - [[Moses]] — to whom he appears in the bush
 - [[David]] — who sees him strike the people and asks that the hand fall on himself (2 Samuel 24:17)
+- [[Elijah the Tishbite]] — fed twice under the broom bush (1 Kings 19:5–7)
 
 ## Themes associated
 

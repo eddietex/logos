@@ -1,0 +1,54 @@
+---
+type: connection
+subtype: quotation
+tags: [connection]
+---
+# I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5
+
+## Passages involved
+
+- [[Elijah at Horeb]] — **1 Kings 19:10, 14** — *the children of Israel have forsaken your covenant, thrown down your
+  altars, and killed your prophets with the sword. I, even I only, am left; and they seek my life, to take it away*;
+  **19:18** — *Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal, and every mouth
+  which has not kissed him*
+- [[Elijah on Mount Carmel]] — **1 Kings 18:22** — *I, even I only, am left as a prophet of Yahweh*
+- **Romans 11:2–5** — *Or don't you know what the Scripture says about Elijah? How he pleads with God against Israel:
+  "Lord, they have killed your prophets, they have broken down your altars; and I am left alone, and they seek my
+  life." But how does God answer him? "I have reserved for myself seven thousand men, who have not bowed the knee to
+  Baal." Even so then at this present time also there is a remnant according to the election of grace.* (WEB checked;
+  *not yet ingested*)
+
+## Analysis
+
+**Two verbs for *left*.** Elijah's *I am left* is *wāʾiwwāṯēr*, the niphal of *yāṯar*, *be left over*. Yahweh's *I
+reserved* is *wəhišʾartî*, the hiphil of *šāʾar*, *leave*, *let remain* — the root of *šəʾār* and *šəʾērîṯ*,
+*remnant*. Elijah describes himself as what is left; Yahweh speaks of what he has kept. In 1 Kings the hiphil of
+*šāʾar* had been the verb of exterminations — Baasha *didn't leave to Jeroboam any who breathed* (15:29), Zimri *didn't
+leave him a single one* (16:11) — and at 19:18 it is Yahweh's, of seven thousand.
+
+**Past or future.** *Wəhišʾartî* is *wə-* with the perfect, a form that can carry a future sense (*I will leave*) or a
+past one. The WEB has *I reserved*; Paul has *I have reserved*, *katelipon*. The wiki follows the WEB and records the
+other reading.
+
+**What Paul changes.** He gives Elijah's charges as *they have killed your prophets, they have broken down your
+altars* — the reverse of 19:10's order — and omits *forsaken your covenant*. He adds *for myself* to Yahweh's answer,
+and *men* to the seven thousand. He drops the kiss. And he calls Elijah's words a pleading *against Israel*, then
+reads Yahweh's answer as *a remnant according to the election of grace* (11:5). The Greek and its relation to the
+Septuagint were not checked for this page.
+
+**What Kings does not say.** 19:18 does not call the seven thousand a remnant, does not say who they are or how
+Yahweh kept them, and does not say whether the number is a count or a round figure. Paul's *election of grace* is
+his reading.
+
+## Significance
+
+- Elijah's *I only am left* is the claim of a prophet whose hundred hidden colleagues (18:4, 13) are already on record;
+  Yahweh's answer enlarges the count without rebuking him. See
+  [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]].
+- Paul takes the pair as the pattern of his own time. See
+  [[To Preserve a Remnant - Shearith from Genesis 45 to Romans 11]], [[Elijah the Tishbite]], and [[Idolatry]].
+
+Sources: stored WEB 1 Kings 15:29; 16:11; 18:4, 13, 22; 19:10, 14, 18. WEB Romans 11:2–5 checked at bible-api.com
+(`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *yāṯar* niphal with
+*ləḇad* at Genesis 32:25 (WEB 32:24); 44:20; 1 Kings 18:22; 19:10, 14; *šāʾar* hiphil in 1 Kings at 15:29; 16:11;
+19:18. Greek *katelipon* recalled, not checked.

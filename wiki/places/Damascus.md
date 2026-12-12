@@ -71,6 +71,15 @@ Israel* (15:18–19). The king in Damascus has treaties with both Hebrew kingdom
 army: Ben Hadad strikes the north from Ijon to Naphtali (15:20). It is the first time Kings sends Damascus against
 Israel. See [[Abijam and Asa of Judah]] and [[Ben Hadad (son of Tabrimmon)]]. Source: stored WEB 1 Kings 15:18–20.
 
+### *The wilderness of Damascus* — 1 Kings 19:15
+
+At Horeb Yahweh sends Elijah back: *Go, return on your way to the wilderness of Damascus. When you arrive, anoint
+Hazael to be king over Syria* (19:15). *Midbar dammeśeq* is a name the WLC has only here; the text does not say where
+it lies or why Elijah is to go there. The city that has been the seat of Rezon and of Ben Hadad (11:24; 15:18) is now
+where an Israelite prophet is sent to name its next king. Elisha, not Elijah, will come *to Damascus* and tell Hazael
+he will reign (2 Kings 8:7–13, WEB checked; ahead). See [[Elijah at Horeb]] and [[Hazael]]. Source: stored WEB 1 Kings
+11:24; 15:18; 19:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6; its Arameans help Hadadezer, are struck, and are garrisoned.
@@ -82,6 +91,7 @@ Israel. See [[Abijam and Asa of Judah]] and [[Ben Hadad (son of Tabrimmon)]]. So
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; comparison, not a scene location.
 - [[Solomon's Adversaries]] — 1 Kings 11:24; Rezon's band *reigned in Damascus*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria, who lived at Damascus*.
+- [[Elijah at Horeb]] — 1 Kings 19:15; *the wilderness of Damascus*, where Elijah is sent to anoint Hazael.
 
 ## Related places
 
@@ -101,3 +111,5 @@ Israel. See [[Abijam and Asa of Judah]] and [[Ben Hadad (son of Tabrimmon)]]. So
 - Rezon's band takes the city and reigns there, an adversary to Israel all Solomon's days — 1 Kings 11:24–25,
   [[Solomon's Adversaries]]
 - Ben Hadad, paid by Asa, sends his captains against Israel — 1 Kings 15:18–20
+- Elijah sent back *to the wilderness of Damascus* to anoint Hazael king over Syria — 1 Kings 19:15,
+  [[Elijah at Horeb]]

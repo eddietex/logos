@@ -124,7 +124,19 @@ Hushai's counsel, and David's census here measures peace, for the only time. See
 [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. Source: stored
 WEB 1 Kings 4:25.
 
+### *Which belongs to Judah* — 1 Kings 19:3–4
+
+Fleeing Jezebel, Elijah *came to Beersheba, which belongs to Judah, and left his servant there* (19:3). *Which belongs
+to Judah*, *ʾăšer lîhûḏâ*: in the divided kingdom the town is outside Ahab's realm, and the narrator says so, as 17:9
+said Zarephath *belongs to Sidon*. From here *he himself went a day's journey into the wilderness* and asked to die
+under a broom bush (19:4) — the wilderness of Beersheba where Hagar set her child *under one of the shrubs* and sat
+down so as not to see him die, and *the angel of God* called to her (Genesis 21:14–17); Elijah too is reached by an
+angel (19:5–7). The southern end of *from Dan even to Beersheba* (4:25) is where the prophet of the north leaves the
+last person with him. See [[Elijah at Horeb]] and [[Elijah's Servant]]. Source: stored WEB Genesis 21:14–17; 1 Kings
+4:25; 17:9; 19:3–7.
+
 ## Appears in
+- [[Elijah at Horeb]] — 1 Kings 19:3–4; *Beersheba, which belongs to Judah*; Elijah leaves his servant and goes on into the wilderness.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 7, 15; the southern end of the census and of the plague.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:11; *from Dan even to Beersheba*, Hushai's muster against David.
 - [[Abner Comes Over to David]] — 2 Samuel 3:10; *from Dan even to Beersheba*, David's throne sworn by Abner.
@@ -204,6 +216,6 @@ WEB 1 Kings 4:25.
 - Jacob departs from here for Haran — Genesis 28:10, [[Jacob's Ladder at Bethel]]
 - Jacob sacrifices here and is given leave to go down to Egypt — Genesis 46:1–5,
   [[Jacob's Family Settles in Egypt]]
-- Elijah leaves his servant here and goes on into the wilderness — 1 Kings 19:3–4
+- Elijah leaves his servant here and goes on into the wilderness — 1 Kings 19:3–4, [[Elijah at Horeb]]
 - Condemned as a pilgrimage shrine — Amos 5:5; 8:14
 - The length of the land at peace under Solomon — 1 Kings 4:25

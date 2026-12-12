@@ -19,6 +19,8 @@ tags: [connection]
 - **Micah 2:12; 4:7; 5:7–8** — the remnant gathered *"as the sheep of Bozrah"*
 - **Ezra 9:8** — *"now for a little moment grace has been shown from Yahweh our God, to leave us a
   remnant to escape"* — ***pəlêṭâ*** **and** ***šəʾērît*** **together, as at 45:7**
+- [[Elijah at Horeb]] — **1 Kings 19:18** — *"Yet I reserved seven thousand in Israel"* — the verb
+  ***šāʾar***, the root of ***šəʾērît***, without the noun
 - **Romans 9:27; 11:5** — *"even so then at this present time also there is a remnant according to
   the election of grace"*
 
@@ -66,6 +68,16 @@ rather than earned** — *"for a little moment grace has been shown."*
 is quoting Isaiah 10:22 at Romans 9:27 and is not citing Genesis**, but the logic he is arguing — **God
 preserves a line through an event that looks like the line ending** — **is the logic of the Joseph
 cycle**, and Genesis 45:7 is where the vocabulary for it starts.
+
+### The seven thousand — 1 Kings 19:18
+
+*Wəhišʾartî*, *I reserved*, *I have left*: the hiphil of *šāʾar*, the verb behind *šəʾērît*. In 1 Kings the hiphil had
+been the verb of royal exterminations — *he didn't leave … any who breathed* (15:29), *he didn't leave him a single
+one* (16:11) — and at 19:18 Yahweh is its subject. Kings does not use the noun or call the seven thousand a remnant;
+Romans 11:4–5 does, and it is Paul's reading of this verse that the *remnant according to the election of grace*
+comes from. See [[Elijah at Horeb]] and [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source:
+stored WEB 1 Kings 15:29; 16:11; 19:18. WEB Romans 11:4–5 checked at bible-api.com, 2026-12-11. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-11.
 
 ## Significance
 

@@ -43,6 +43,15 @@ laughs at it (18:12); the widow obeys before she sees anything (17:15).
 the reader to hear Mamre at Zarephath is not stated in the text; the wiki records the pattern. The reversal — guest
 asking, poor host giving — is the wiki's observation.
 
+### The cake at Elijah's head — 1 Kings 19:6
+
+Elijah, fed by a widow's *cake* at Zarephath, is fed again by an angel under the broom bush: *there was at his head a
+cake baked on the coals, and a jar of water* (19:6). *ʿUḡâ* is the cake of Genesis 18:6 and 1 Kings 17:13; the *jar*,
+*ṣappaḥaṯ*, is the widow's jar of oil (17:12–16) and, otherwise in the WLC, only the jar of water at Saul's head
+(1 Samuel 26:11–16). The host this time is not a woman with a last handful but a messenger of Yahweh, and the guest is
+not asking for food but for death. See [[Elijah at Horeb]]. Source: stored WEB 1 Samuel 26:11–16; 1 Kings 17:12–16;
+19:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Significance
 
 - It places the widow of Zarephath in the line of Scripture's hospitality scenes as the poorest host in it, and the

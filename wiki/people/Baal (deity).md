@@ -90,6 +90,15 @@ answer, and nobody paid attention* (18:29). The people's verdict names only Yahw
 [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]. Source: stored WEB Judges
 6:31; 1 Kings 18:21–39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *Knees … not bowed to Baal* — 1 Kings 19:18
+
+At Horeb Yahweh's last word to Elijah is about Baal: *Yet I reserved seven thousand in Israel, all the knees of which
+have not bowed to Baal, and every mouth which has not kissed him* (19:18). Two acts of worship: *kāraʿ*, *bow*, *kneel*
+— with *labbaʿal* only here in the WLC — and the kiss, the gesture Hosea gives the calf-worshipers (*they … kiss the
+calves*, Hosea 13:2, WEB checked). Paul quotes it, *who have not bowed the knee to Baal* (Romans 11:4). See
+[[Elijah at Horeb]] and [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source: stored WEB 1 Kings
+19:18. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -102,6 +111,7 @@ answer, and nobody paid attention* (18:29). The people's verdict names only Yahw
 - **1 Kings 18:18–19** — Elijah: *you have followed the Baals*; four hundred fifty prophets of Baal summoned to Carmel.
 - **1 Kings 18:21–29** — *If Baal, then follow him*; called on from morning to the time of the offering; *no voice, no
   answer*.
+- Seven thousand in Israel have not bowed to him or kissed him — 1 Kings 19:18, [[Elijah at Horeb]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -118,6 +128,7 @@ answer, and nobody paid attention* (18:29). The people's verdict names only Yahw
 - [[Elijah and Obadiah]] — 1 Kings 18:18–19; *you have followed the Baals*; *the prophets of Baal*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:21–29; *Baal, hear us!*; *no voice, no answer*.
 - [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
+- [[Elijah at Horeb]] — 1 Kings 19:18; *all the knees of which have not bowed to Baal, and every mouth which has not kissed him*.
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).

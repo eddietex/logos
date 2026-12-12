@@ -782,6 +782,15 @@ people roughly* (*qāšâ*, 12:13), the same adjective as the *hard* service (12
 away wrath, but a harsh word stirs up anger* (15:1). The people answer the king *a word* (*dāḇār*) of their own,
 Sheba's cry (12:16). See [[The Kingdom Divided]]. Source: stored WEB 1 Kings 12:1–24. Stored WEB Proverbs 15:1.
 
+### *A still small voice* — 1 Kings 19:9–14
+
+*Qôl dəmāmâ daqqâ* (19:12): *qôl*, *voice* or *sound*; *dəmāmâ*, *silence*, *calm*, in the WLC only here, Job 4:16, and
+Psalm 107:29; *daq*, *thin*, *fine*. A sound at the edge of silence, after wind, earthquake, and fire, and it is the
+sound Elijah moves for (19:13). Around it the speech is exact repetition: the same question twice, *What are you doing
+here, Elijah?* (19:9, 13), and the same answer twice, in the same twenty-four Hebrew words (19:10, 14). See
+[[Elijah at Horeb]] and [[Eliphaz's First Speech]]. Source: stored WEB Job 4:16; 1 Kings 19:9–14. WEB Psalm 107:29
+checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
@@ -1132,6 +1141,7 @@ Sheba's cry (12:16). See [[The Kingdom Divided]]. Source: stored WEB 1 Kings 12:
 - [[Samson's Riddle]] — Judges 14:12–18; the riddle, the counter-riddle, and *plowed with my heifer*.
 - [[Solomon's Wisdom]] — 1 Kings 4:32–33; *he spoke*, three times; three thousand proverbs, none quoted.
 - [[The Kingdom Divided]] — 1 Kings 12:7, 13–16; *good words*; *the king answered the people roughly*.
+- [[Elijah at Horeb]] — 1 Kings 19:9–14; *a still small voice*; the same question and the same answer, twice.
 
 ## Related themes
 

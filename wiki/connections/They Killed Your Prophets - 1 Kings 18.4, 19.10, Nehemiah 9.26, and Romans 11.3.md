@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[Elijah and Obadiah]] — **1 Kings 18:4, 13** — *when Jezebel cut off Yahweh's prophets*; *when Jezebel killed
   Yahweh's prophets, how I hid one hundred men of Yahweh's prophets with fifty to a cave* (stored WEB)
-- **1 Kings 19:10, 14** — Elijah at Horeb: *the children of Israel have forsaken your covenant, thrown down your
-  altars, and killed your prophets with the sword. I, even I only, am left; and they seek my life, to take it away*
-  (stored WEB; not yet ingested)
+- [[Elijah at Horeb]] — **1 Kings 19:10, 14** — *the children of Israel have forsaken your covenant, thrown down
+  your altars, and killed your prophets with the sword. I, even I only, am left; and they seek my life, to take it
+  away*
 - **2 Chronicles 24:20–21** — Zechariah son of Jehoiada: *Because you have forsaken Yahweh, he has also forsaken you*;
   *They conspired against him, and stoned him with stones at the commandment of the king in the court of Yahweh's
   house* (WEB checked; not yet ingested)
@@ -48,6 +48,17 @@ forsaken you* and is stoned *at the commandment of the king* (2 Chronicles 24:20
 have forsaken Yahweh's commandments* (18:18). Jesus names *the blood of Zachariah, who perished between the altar and
 the sanctuary* as the last of the prophets killed (Luke 11:51), and laments Jerusalem *who kills the prophets*
 (Matthew 23:37). That Luke's Zachariah is the Chronicler's is the usual reading, recalled and not argued here.
+
+### The charge at Horeb — 1 Kings 19:1–18
+
+Now ingested. The chapter opens with the verb turned on Baal's prophets — Ahab tells Jezebel *how he had killed all the
+prophets with the sword* (19:1) — and Jezebel's oath answers it with Elijah's life (19:2). At Horeb Elijah lays the
+killing of Yahweh's prophets on *the children of Israel*, twice in the same words (19:10, 14), and Yahweh does not
+dispute the charge; he answers it with a sword that will pass from Hazael to Jehu to Elisha (19:17) and with seven
+thousand who have not bowed to Baal (19:18). Paul's quotation reverses the order of the first two charges and drops
+*forsaken your covenant* (Romans 11:3). See [[Elijah at Horeb]] and
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source: stored WEB 1 Kings 19:1–18. WEB Romans 11:2–5
+checked at bible-api.com, 2026-12-11.
 
 ## Significance
 

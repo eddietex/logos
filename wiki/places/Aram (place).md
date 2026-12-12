@@ -74,6 +74,14 @@ and breaks his treaty with Baasha. *There is a treaty between me and you, betwee
 Syria already had treaties with both kingdoms. See [[Abijam and Asa of Judah]] and [[Damascus]]. Source: stored WEB 1 Kings 15:18–20.
 Hebrew WLC, 2026-12-11.
 
+### *Anoint Hazael to be king over Syria* — 1 Kings 19:15–17
+
+An Israelite prophet is told at Horeb to anoint a king of Syria: *anoint Hazael to be king over Syria* (19:15). The text
+gives no reason, only the consequence — *He who
+escapes from the sword of Hazael, Jehu will kill* (19:17). Syria's sword is named before Israel's. See
+[[Elijah at Horeb]], [[Hazael]], and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:15–17.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -85,6 +93,7 @@ Hebrew WLC, 2026-12-11.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:29; *the kings of Syria*, buyers of Solomon's chariots and horses.
 - [[Solomon's Adversaries]] — 1 Kings 11:25; *he abhorred Israel, and reigned over Syria*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:18–20; *Ben Hadad … king of Syria*.
+- [[Elijah at Horeb]] — 1 Kings 19:15, 17; *anoint Hazael to be king over Syria*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -99,3 +108,4 @@ Hebrew WLC, 2026-12-11.
 - Rezon *reigned over Syria*, an adversary to Israel all the days of Solomon — 1 Kings 11:25,
   [[Solomon's Adversaries]]
 - Ben Hadad of Syria, bought by Asa, invades northern Israel — 1 Kings 15:18–20
+- Hazael named at Horeb to be anointed its king — 1 Kings 19:15, [[Elijah at Horeb]]

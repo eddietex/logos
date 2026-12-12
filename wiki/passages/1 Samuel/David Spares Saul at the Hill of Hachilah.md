@@ -349,7 +349,7 @@ against Amasa repeats Abishai's *not a second time* (2 Samuel 20:10).
   12:5 WEB checked; not yet ingested)
 - 1 Samuel 17:20 — *the place of the wagons* (*maʿgāl*) — [[David Comes to the Camp]]
 - 1 Samuel 19:13, 16; Genesis 28:11, 18; 1 Kings 19:6 — *at his head* (*məraʾăšōṯ*) and *jar of water* (*ṣappaḥaṯ*) —
-  [[Michal Helps David Escape]], [[Jacob's Ladder at Bethel]] (1 Kings 19:6 WEB and WLC checked; not yet ingested)
+  [[Michal Helps David Escape]], [[Jacob's Ladder at Bethel]], [[Elijah at Horeb]]
 - 1 Samuel 2:36 — *sāp̄aḥ* (*attach / cling*) — [[A Man of God Against the House of Eli]]
 - 1 Samuel 18:30; 2 Kings 1:13–14 — *precious* (*yāqar*) — [[David Marries Michal]] (2 Kings 1:13–14 WEB checked; not
   yet ingested)

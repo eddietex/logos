@@ -851,6 +851,15 @@ he has gone somewhere … perhaps he sleeps* (18:27) — is the narrative form o
 [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]. Source: stored WEB 1 Kings
 18:21–39. WEB Isaiah 46:7; Psalm 115:4–8 checked at bible-api.com, 2026-12-11.
 
+### *Knees that have not bowed, mouths that have not kissed* — 1 Kings 19:18
+
+Yahweh's last word at Horeb names idolatry by two acts of the body: *all the knees of which have not bowed to Baal,
+and every mouth which has not kissed him* (19:18). *Kāraʿ* with *labbaʿal* is only here in the WLC; the kiss is
+Hosea's *they … kiss the calves* (Hosea 13:2, WEB checked) and Job's *my hand threw a kiss from my mouth* (Job 31:27).
+The seven thousand are defined by what they have not done. See [[Elijah at Horeb]] and
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source: stored WEB Job 31:27; 1 Kings 19:18. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1027,6 +1036,7 @@ he has gone somewhere … perhaps he sleeps* (18:27) — is the narrative form o
 - [[Elijah and Obadiah]] — 1 Kings 18:18–19; *you have followed the Baals*; the prophets of Baal and the Asherah.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:21–39; *If Yahweh is God, follow him; but if Baal, then follow him*; *no
   voice, no answer*.
+- [[Elijah at Horeb]] — 1 Kings 19:18; knees that have not bowed to Baal, mouths that have not kissed him.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

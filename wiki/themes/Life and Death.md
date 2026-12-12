@@ -1263,6 +1263,16 @@ dead one* (3:22) or dies at her threshold (14:17). See [[The Widow of Zarephath]
 [[The Hope of Resurrection in the Old Testament]]. Source: stored WEB 1 Kings 17:8–24. Genesis 2:7; 35:18; 1 Kings
 3:22; 14:17.
 
+### *Take away my life* — 1 Kings 19:2–4, 10, 14
+
+*Nep̄eš*, *life*, runs through the flight: Jezebel swears to make Elijah's *life as the life of one of them* (19:2); he
+runs *for his life* (19:3); under the broom bush he *requested for himself that he might die* — words the WLC has
+together only here and of Jonah (Jonah 4:8) — *It is enough. Now, O Yahweh, take away my life* (19:4); and at Horeb,
+twice, *they seek my life, to take it away* (19:10, 14). He asks Yahweh to take what he fled the queen to keep. He is
+given bread instead, twice, and *the journey is too great for you* (19:7). See [[Elijah at Horeb]] and
+[[Take My Life - Moses, Elijah, and Jonah]]. Source: stored WEB 1 Kings 19:2–14. WEB Jonah 4:3, 8 checked at
+bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1796,6 +1806,7 @@ dead one* (3:22) or dies at her threshold (14:17). See [[The Widow of Zarephath]
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:12–13, 17; the child's death, the sign and the mercy.
 - [[The Widow of Zarephath]] — 1 Kings 17:17–23; *no breath left in him*; *the soul of the child came into him again*;
   *your son lives*.
+- [[Elijah at Horeb]] — 1 Kings 19:2–4, 10, 14; *ran for his life*; *It is enough. Now, O Yahweh, take away my life*; *they seek my life*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

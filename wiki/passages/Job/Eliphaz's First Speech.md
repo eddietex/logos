@@ -249,7 +249,7 @@ the *"thorns"* the hungry harvest from (5:5), and *"the stones of the field"* (5
 - [[The Restoration of Job]] — Job 42:7–9 — the verdict on this speech's speaker, and his restoration through the man he
   counselled.
 - Genesis 2:21; 15:12 — *tardēmâ*, the deep sleep of 4:13.
-- 1 Kings 19:12 — *qôl dəmāmâ daqqâ*, the *"still small voice"* at Horeb; 4:16 has the same two
+- [[Elijah at Horeb]] (1 Kings 19:12) — *qôl dəmāmâ daqqâ*, the *"still small voice"* at Horeb; 4:16 has the same two
   nouns in the other order, *dəmāmâ wāqôl*, *"silence, then … a voice"*.
 - Deuteronomy 32:39; Hosea 6:1 — the wound-and-heal pair of 5:18, with the same verbs.
 - 1 Samuel 2:7–8; Psalm 113:7–8; Luke 1:52 — the God who lifts the lowly, 5:11.

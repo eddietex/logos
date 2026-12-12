@@ -4480,6 +4480,20 @@ rain itself was his promise, *I will send rain on the earth* (18:1), and Elijah 
 [[The Hand of Yahweh on the Prophet - 1 Kings 18.46, 2 Kings 3.15, and Ezekiel 1.3]]. Source: stored WEB Exodus 9:3; 1
 Samuel 5:6; 12:15; 1 Kings 17:14; 18:1, 45–46. WEB 2 Kings 3:15; Ezekiel 1:3 checked at bible-api.com, 2026-12-11.
 
+### *Behold, Yahweh passed by* — 1 Kings 19:1–18
+
+Yahweh is not named in the flight until Elijah asks him for death, *Now, O Yahweh, take away my life* (19:4), and the
+answer comes as *Yahweh's angel* with bread, twice (19:5–7). No word sends Elijah to Horeb; at Horeb *Yahweh's word came
+to him* as a question, *What are you doing here, Elijah?* — asked twice, and twice answered the same (19:9–14). Then
+*Yahweh passed by*, *ʿōḇēr*, the verb of his passing before Moses at the same mountain (Exodus 33:19, 22; 34:6). Wind
+tearing the mountains, earthquake, fire: and three times *Yahweh was not in* them. After the fire *a still small voice*,
+*qôl dəmāmâ daqqâ*; the text does not say Yahweh was in that either, only that Elijah heard it and went out (19:11–13).
+Elijah names him *Yahweh, the God of Armies*, *yhwh ʾĕlōhê ṣəḇāʾôṯ* (19:10, 14). His reply is not an argument but a
+set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved seven thousand in Israel* (19:15–18) —
+*hišʾartî*, *I have left*, Yahweh's *remnant* verb, against Elijah's *I only am left*. See [[Elijah at Horeb]] and
+[[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]]. Source: stored WEB Exodus 33:19, 22; 34:6; 1 Kings
+19:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12, 16–17; *Yahweh worked a great victory*; *poured it out to Yahweh*; *Be
   it far from me, Yahweh*.
@@ -5391,6 +5405,7 @@ Samuel 5:6; 12:15; 1 Kings 17:14; 18:1, 45–46. WEB 2 Kings 3:15; Ezekiel 1:3 c
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24, 30–39; *the God who answers by fire*; *the God of Abraham, of Isaac, and
   of Israel*; *Yahweh's fire fell*; *Yahweh, he is God!*
 - [[The Drought Ends]] — 1 Kings 18:46; *Yahweh's hand was on Elijah*.
+- [[Elijah at Horeb]] — 1 Kings 19:9–18; *What are you doing here, Elijah?*; *Yahweh passed by*; not in the wind, the earthquake, or the fire; *Yet I reserved seven thousand*.
 
 ## Related people
 

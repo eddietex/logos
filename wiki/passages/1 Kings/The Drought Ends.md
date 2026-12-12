@@ -173,7 +173,8 @@ recorded, as on [[Elijah Fed by Ravens]] and [[Elijah the Tishbite]]; not resolv
 - [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]
 - [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]] — *gāhar* and *seven times*, both
   again only in 2 Kings 4:34–35
-- 1 Kings 19:1–3; 21:1 *(not yet ingested; stored WEB)*
+- [[Elijah at Horeb]] (1 Kings 19:1–3) — Jezebel's oath; the flight to Beersheba; the servant left there
+- 1 Kings 21:1 *(not yet ingested; stored WEB)*
 - 2 Kings 1:8; 3:15; 4:29, 34–35; 5:10, 14; 9:1, 21; Jeremiah 1:17; Ezekiel 1:3; 3:22; 37:1; Luke 12:35, 54; James
   5:17–18 *(not yet ingested; WEB checked at bible-api.com)*
 

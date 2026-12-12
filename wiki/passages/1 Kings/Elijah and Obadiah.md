@@ -192,7 +192,7 @@ calls him the troubler; the prophet names the trouble as Ahab's own.
 **Flagged.** *I only am left.* Obadiah tells Elijah that a hundred of Yahweh's prophets are alive in two caves
 (18:13). In the next pericope Elijah tells the people *I, even I only, am left as a prophet of Yahweh* (18:22, stored
 WEB), and at Horeb, twice, *I, even I only, am left* (19:10, 14). The text does not reconcile them. Recorded, not
-resolved; 18:22 is now on [[Elijah on Mount Carmel]], where it stays open, and 19:10 is ahead.
+resolved; 18:22 is now on [[Elijah on Mount Carmel]], where it stays open, and 19:10 is on [[Elijah at Horeb]], where Yahweh's seven thousand stand beside it (19:18).
 
 **Flagged.** *The prophets of the Asherah.* Four hundred are summoned (18:19). The stored WEB of 18:20–40 names only
 *the prophets of Baal* at the contest and at the Kishon (18:22, 25, 40), and does not say whether the prophets of the
@@ -285,7 +285,7 @@ from what; Luke 4:25 and James 5:17 count *three years and six months*. Not reso
 - [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]
 - [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]]
 - [[Elijah on Mount Carmel]] (1 Kings 18:20–40) — the contest; *I, even I only, am left* (18:22)
-- 1 Kings 19:10, 14 *(not yet ingested; stored WEB)*
+- [[Elijah at Horeb]] (1 Kings 19:10, 14) — *I, even I only, am left*; *killed your prophets with the sword*
 - 2 Kings 2:16–17; 3:14; 17:16; 25:3; 1 Chronicles 2:7; 2 Chronicles 24:20; Nehemiah 9:26; Psalm 104:10, 14; Jeremiah
   37:18; Ezekiel 3:12–14; 8:3; Amos 1:2; Acts 8:39; Romans 11:3 *(not yet ingested; WEB checked at bible-api.com)*
 

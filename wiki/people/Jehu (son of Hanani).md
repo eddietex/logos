@@ -5,9 +5,9 @@ tags: [person]
 ---
 # Jehu (son of Hanani)
 
-Qualified by his father from the start, because Kings will name a second and better-known Jehu, *the son of
-Jehoshaphat the son of Nimshi* (2 Kings 9:2, 14), who destroys the house of Ahab. The two are not connected by the
-text.
+Qualified by his father from the start, because Kings names a second and better-known Jehu, *the son of
+Jehoshaphat the son of Nimshi* (2 Kings 9:2, 14), who destroys the house of Ahab; he is first named at 1 Kings 19:16
+and has his own page, [[Jehu (son of Nimshi)]]. The two are not connected by the text.
 
 ## Overview
 

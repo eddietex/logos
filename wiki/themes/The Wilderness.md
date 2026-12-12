@@ -314,6 +314,16 @@ again he is fed by those who come out to meet him, as by Abigail (1 Samuel 25:18
 [[Ziba and Shimei]] and [[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]].
 Source: stored WEB 1 Samuel 25:18; 2 Samuel 16:2, 14; 17:29. Hebrew WLC, 2026-12-09.
 
+### *A day's journey into the wilderness* — 1 Kings 19:4–15
+
+Elijah goes *a day's journey into the wilderness* beyond Beersheba to die (19:4) — Hagar's wilderness (Genesis
+21:14) — and then forty days and forty nights through it to Horeb (19:8), the number of Moses on the mountain and,
+in Numbers, of the spies' days that became the wilderness years (Numbers 14:34). He is fed in it, as Israel was, by
+what is set down for him: a cake and a jar of water (19:6). And he is sent back by way of another wilderness, *the
+wilderness of Damascus* (19:15), with work to do. See [[Elijah at Horeb]] and
+[[Forty Days and Forty Nights - The Flood, Sinai, Horeb, and the Wilderness]]. Source: stored WEB Genesis 21:14;
+Numbers 14:34; 1 Kings 19:4–15.
+
 ## Key passages
 - [[David at Mahanaim]] — 2 Samuel 17:29; *The people are hungry, and weary, and thirsty in the wilderness*.
 - [[Ziba and Shimei]] — 2 Samuel 16:2, 14; *those who are faint in the wilderness*; *came weary*.
@@ -381,6 +391,7 @@ Source: stored WEB 1 Samuel 25:18; 2 Samuel 16:2, 14; 17:29. Hebrew WLC, 2026-12
 - [[Miriam and Aaron Against Moses]] — Numbers 12:15–16; a seven-day halt, and the camp in Paran.
 - [[The Twelve Spies]] — Numbers 13:3, 21, 26; Paran and Zin
 - [[The People Refuse the Land]] — Numbers 14:25–35; the wilderness as a sentence
+- [[Elijah at Horeb]] — 1 Kings 19:4, 8, 15; a day into the wilderness to die; forty days to Horeb; *the wilderness of Damascus*.
 
 ## Related themes
 

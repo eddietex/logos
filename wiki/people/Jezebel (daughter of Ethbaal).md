@@ -44,10 +44,24 @@ own king's steward is the man who hid the hundred. See [[Elijah and Obadiah]],
 [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]], and
 [[Prophets of Baal (of Elijah's time)]]. Source: stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 18:3–19.
 
+### *So let the gods do to me* — 1 Kings 19:1–2
+
+Ahab tells her *all that Elijah had done, and how he had killed all the prophets with the sword* (19:1), and she
+answers with a messenger and an oath: *So let the gods do to me, and more also, if I don't make your life as the life
+of one of them by tomorrow about this time!* (19:2). The self-curse *kōh yaʿăśeh … wəḵōh yôsîp̄* is Israel's oath
+formula (Ruth 1:17; 1 Samuel 3:17; 1 Kings 2:23), always with a singular verb; in her mouth both verbs are plural, *the
+gods*, which in the WLC is so only here and in Ben Hadad's oath (20:10). It is her first speech in Scripture. The oath
+is not kept: Elijah runs, and she is not mentioned again in the pericope. Her *malʾāḵ*, *messenger*, sent with a death,
+is followed by Yahweh's *malʾāḵ*, sent with bread (19:5, 7). Yahweh's charge to Jehu will name her: *The dogs will eat
+Jezebel on the plot of ground of Jezreel* (2 Kings 9:10, WEB checked; ahead). See [[Elijah at Horeb]]. Source: stored
+WEB Ruth 1:17; 1 Samuel 3:17; 1 Kings 2:23; 19:1–2; 20:10. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-11.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
 - Cuts off Yahweh's prophets; feeds the prophets of Baal and of the Asherah at her table — 1 Kings 18:4, 13, 19, [[Elijah and Obadiah]]
+- Swears by *the gods* to take Elijah's life by tomorrow; he flees — 1 Kings 19:1–2, [[Elijah at Horeb]]
 
 ## Appears in
 
@@ -58,6 +72,7 @@ own king's steward is the man who hid the hundred. See [[Elijah and Obadiah]],
   table*.
 - [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]
 - [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]
+- [[Elijah at Horeb]] — 1 Kings 19:1–2; *So let the gods do to me, and more also*.
 
 ## Related people
 

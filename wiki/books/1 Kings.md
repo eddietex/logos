@@ -757,6 +757,25 @@ prayer. See [[Elijah's Servant]],
 [[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]], and
 [[The Sky Shut Up - Deuteronomy 11.17, 1 Kings 8.35, 17.1, and Luke 4.25]].
 
+[[Elijah at Horeb]] (19:1–18) is the flight. Ahab tells Jezebel of the killing, and she swears *So let the gods do to
+me* — Israel's oath formula with its verbs made plural, in the WLC only hers and Ben Hadad's (20:10) — to make
+Elijah's life as one of the dead prophets' by tomorrow (19:1–2). He runs to Beersheba, *which belongs to Judah*, leaves
+his servant, and goes a day into the wilderness to ask under a broom bush, *It is enough. Now, O Yahweh, take away my
+life* (19:3–4), the narrator's words for it otherwise only Jonah's (Jonah 4:8). An angel, then *Yahweh's angel*,
+touches him twice with *Arise and eat*, and on that food he goes *forty days and forty nights to Horeb, God's
+Mountain* (19:5–8), unsent. Twice he is asked *What are you doing here, Elijah?* and twice gives the same answer in the
+same words — zeal, the covenant forsaken, the altars thrown down, the prophets killed, *I, even I only, am left*
+(19:9–14). Between the two, *Yahweh passed by*, as before Moses at the same mountain (Exodus 34:6): wind, earthquake,
+fire, *but Yahweh was not in* them, and then *a still small voice*, *qôl dəmāmâ daqqâ*; he wraps his face in his
+mantle (19:11–13). The answer is three anointings — Hazael over Syria, Jehu over Israel, *Elisha … to be prophet in your
+place* — a sword passed from each to the next, and *Yet I reserved seven thousand in Israel* who have not bowed to Baal
+(19:15–18), the verb of Baasha's and Zimri's exterminations with Yahweh as its subject. Flagged: none of the three is
+anointed by Elijah with oil in Kings; *I only am left* against Obadiah's hundred and Yahweh's seven thousand. See
+[[Hazael]], [[Jehu (son of Nimshi)]], [[Elisha]],
+[[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]], and
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]].
+
 ## Structure
 
 1. **The succession** (1–2) — Adonijah's bid, Nathan and Bathsheba, Solomon anointed at Gihon; David's charge, and the
@@ -817,7 +836,7 @@ merge, or reorder them freely.
 - [x] [[Elijah and Obadiah]] — 1 Kings 18:1–19
 - [x] [[Elijah on Mount Carmel]] — 1 Kings 18:20–40
 - [x] [[The Drought Ends]] — 1 Kings 18:41–46
-- [ ] Elijah at Horeb — 1 Kings 19:1–18
+- [x] [[Elijah at Horeb]] — 1 Kings 19:1–18
 - [ ] The Call of Elisha — 1 Kings 19:19–21
 - [ ] Ahab's Wars with Ben Hadad — 1 Kings 20:1–34
 - [ ] A Prophet Condemns Ahab — 1 Kings 20:35–43
@@ -1096,6 +1115,15 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
   rain* (18:41–45)
 - [[The Spirit of God]] and [[Kingship and Empire]] — *Yahweh's hand was on Elijah*; the prophet runs before the
   king's chariot (18:46)
+- [[Oaths and Vows]] and [[Life and Death]] — *So let the gods do to me*; *ran for his life*; *take away my life*
+  (19:2–4)
+- [[Providence]] and [[The Wilderness]] — *Arise and eat*; the cake and the jar; forty days and forty nights (19:5–8)
+- [[The Glory of God]] and [[Language and Speech]] — *Yahweh passed by*; not in wind, earthquake, or fire; *a still
+  small voice* (19:11–12)
+- [[Covenant]] and [[Prophecy and Vision]] — *forsaken your covenant … killed your prophets*; *I, even I only, am left*;
+  *prophet in your place* (19:10, 14, 16)
+- [[Kingship and Empire]] and [[Idolatry]] — Hazael and Jehu to be anointed; seven thousand who have not bowed to Baal
+  (19:15–18)
 
 ## Key people
 - [[David]] — old, cold, and unaware (1:1–4); swears *As Yahweh lives, who has redeemed my soul* that Solomon will
@@ -1297,6 +1325,14 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Ahab (son of Omri)]] — eats and drinks, harnesses, and rides to Jezreel at Elijah's word, and says nothing
   (18:41–45)
 - [[Elijah's Servant]] — looks toward the sea seven times; *a small cloud, like a man's hand* (18:43–44)
+- [[Jezebel (daughter of Ethbaal)]] — *So let the gods do to me, and more also* (19:2)
+- [[Elijah the Tishbite]] — flees; asks to die; fed by an angel; at Horeb asked *What are you doing here?*; sent to
+  anoint (19:3–18)
+- [[Elijah's Servant]] — left at Beersheba (19:3)
+- [[The Angel of Yahweh]] — touches Elijah twice: *Arise and eat* (19:5–7)
+- [[Hazael]] — to be anointed king over Syria (19:15)
+- [[Jehu (son of Nimshi)]] — to be anointed king over Israel (19:16)
+- [[Elisha]] — *the son of Shaphat of Abel Meholah*, to be prophet in Elijah's place (19:16)
 
 ## Key places
 - [[Shunem]] — Abishag's town (1:3)
@@ -1405,3 +1441,7 @@ Versification: the plan uses the WEB's English numbering. The Hebrew (WLC) numbe
 - [[Carmel (mountain)]] — *the top of Carmel*, where Elijah bows to the ground (18:42)
 - [[The Great Sea]] — *look toward the sea*; the cloud *rising out of the sea* (18:43–44)
 - [[Jezreel]] — Ahab rides there; Elijah runs before him *to the entrance of Jezreel* (18:45–46)
+- [[Beersheba]] — *which belongs to Judah*; the servant left there (19:3)
+- [[Horeb]] — *God's Mountain*; the cave; Yahweh passes by (19:8–13)
+- [[Damascus]] and [[Aram (place)]] — *the wilderness of Damascus*; Hazael *king over Syria* (19:15)
+- [[Abel Meholah]] — Elisha's town (19:16)

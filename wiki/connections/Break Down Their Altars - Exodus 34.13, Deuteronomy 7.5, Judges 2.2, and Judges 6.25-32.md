@@ -22,6 +22,7 @@ tags: [connection]
 
 All quotations from stored WEB.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:30; *He repaired Yahweh's altar that had been thrown down*.
+- [[Elijah at Horeb]] — 1 Kings 19:10, 14; *the children of Israel have … thrown down your altars*.
 
 ## Analysis
 

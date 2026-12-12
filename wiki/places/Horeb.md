@@ -7,6 +7,21 @@ tags: [place]
 
 ## Overview
 
+### Elijah's forty days, and the still small voice — 1 Kings 19:8–18
+
+*He went in the strength of that food forty days and forty nights to Horeb, God's Mountain* (19:8). *Har hāʾĕlōhîm
+ḥōrēḇ*: in the WLC the three words stand together only here and at Moses' first coming, *to God's mountain, to Horeb*
+(Exodus 3:1). *Forty days and forty nights* is otherwise the Flood's and Moses' on this mountain (Exodus 24:18; 34:28;
+Deuteronomy 9:9–25; 10:10). Elijah comes to *the cave* — not the *cleft of the rock* of Exodus 33:22, which is another
+word; the identification is reported, not adopted. Yahweh *passed by*, as he did before Moses (Exodus 33:19, 22; 34:6),
+and the signs of Sinai — fire, a quaking mountain (Exodus 19:18) — go by with wind, and *Yahweh was not in* them; then
+*a still small voice*. Elijah *wrapped his face in his mantle*, as Moses at the bush *hid his face* (Exodus 3:6). He is
+sent away from the mountain with three anointings to give. In the WLC Horeb is named after this only
+in 2 Chronicles 5:10 (the parallel of 1 Kings 8:9), Psalm 106:19, and Malachi 3:22 (WEB 4:4). See
+[[Elijah at Horeb]] and [[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]]. Source: stored WEB Exodus 3:1, 6;
+19:18; 24:18; 33:19–22; 34:6, 28; Deuteronomy 9:9–25; 10:10; 1 Kings 19:8–18. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-11.
+
 ### *Even Sinai* — Judges 5:5
 
 *The mountains quaked Yahweh's presence, even Sinai at the presence of Yahweh, the God of Israel*
@@ -923,6 +938,7 @@ action at the tent and altar and outside the camp, without naming the mountain. 
 - [[A Prophet Like Moses]] — Deuteronomy 18:16; the request at Horeb that grounds the promise of a prophet.
 - [[The Song of Deborah]] — Judges 5:5; *even Sinai at the presence of Yahweh*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:9; *the two stone tablets which Moses put there at Horeb*.
+- [[Elijah at Horeb]] — 1 Kings 19:8–18; *Horeb, God's Mountain*; the cave; Yahweh passes by; the still small voice.
 
 ## Related places
 
@@ -955,7 +971,7 @@ action at the tent and altar and outside the camp, without naming the mountain. 
 - The assembly, covenant offer, and descent in fire — Exodus 19:1–25, [[Israel at Mount Sinai]]
 - The tabernacle instructions, the calf, and the second tablets — Exodus 25–34, culminating in
   [[The Shining Face of Moses]].
-- *(ahead)* Elijah's forty days, and the still small voice — 1 Kings 19:8–18
+- Elijah's forty days, and the still small voice — 1 Kings 19:8–18, [[Elijah at Horeb]]
 
 - [[The Ten Commandments]] — public commandments, trembling, and Moses’ approach (20:1–21)
 - [[The Altar and the Hebrew Slave]] — the altar law and the first ordinances (20:22–21:11)

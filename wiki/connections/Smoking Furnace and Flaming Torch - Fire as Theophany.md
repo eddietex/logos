@@ -24,7 +24,7 @@ tags: [connection]
   and trembling (WEB from `raw/bible/Exodus.md`).
 - **Leviticus 9:24; 1 Kings 18:38; 1 Chronicles 21:26; 2 Chronicles 7:1** — fire falling to accept a
   sacrifice.
-- **1 Kings 19:11–12** — and God explicitly not in the fire, at Horeb, for Elijah.
+- [[Elijah at Horeb]] — **1 Kings 19:11–12** — and God explicitly not in the fire, at Horeb, for Elijah.
 - **Isaiah 6:6; Ezekiel 1:4, 27; Daniel 7:9–10** — fire in the throne visions.
 - **Acts 2:3** — tongues *"like fire"* distributed and resting on each of them.
 - **Hebrews 12:18–29** — Sinai's fire set against Zion's, closing *"for our God is a consuming
@@ -108,7 +108,10 @@ them. See [[Sacrifice and Offering]].
 
 **And 1 Kings 19 turns the tradition inside out.** Elijah, at the same mountain, gets wind,
 earthquake, and fire, and is told God is in none of them; what comes after is *"a still small
-voice"*. The Old Testament's own correction to reading theophany off the pyrotechnics.
+voice"*. It is often read as the Old Testament's own correction to reading theophany off the pyrotechnics. Now that
+the chapter is ingested ([[Elijah at Horeb]]), the wiki narrows that: the text says only that *Yahweh was not in* the
+wind, the earthquake, or the fire *that time*, does not say he was in the voice, and does not generalize. The
+corrective reading is recorded, not adopted.
 
 **Acts 2:3** distributes it: what appeared once as one furnace and one torch appears as tongues of
 fire resting on each of a hundred and twenty people. The imagery of the covenant with Abraham is

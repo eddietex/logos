@@ -759,6 +759,15 @@ widow herself knows nothing of a command; she is preparing to die (17:12). The p
 — *she went and did according to the saying of Elijah* — and is kept *according to Yahweh's word* (17:15–16). See
 [[The Widow of Zarephath]]. Source: stored WEB 1 Kings 17:8–24.
 
+### *Arise and eat* — 1 Kings 19:5–8
+
+The third feeding of Elijah, after the ravens and the widow (17:4–16): *an angel touched him, and said to him, "Arise
+and eat!"*; *there was at his head a cake baked on the coals, and a jar of water* (19:5–6). The provision comes twice,
+the second time with a reason, *because the journey is too great for you* (19:7), and it carries him *forty days and
+forty nights* (19:8). It answers a request for death, not a request for food: he asked Yahweh to take his life, and
+was fed. The *cake* (*ʿuḡâ*) and the *jar* (*ṣappaḥaṯ*) are the widow's words (17:12–13). See [[Elijah at Horeb]].
+Source: stored WEB 1 Kings 17:4–16; 19:4–8.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -989,6 +998,7 @@ widow herself knows nothing of a command; she is preparing to die (17:12). The p
 - [[The Kingdom Divided]] — 1 Kings 12:15, 24; *a thing brought about from Yahweh*; *this thing is from me*.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:4–7; *I have commanded the ravens to feed you there*.
 - [[The Widow of Zarephath]] — 1 Kings 17:9–16; *I have commanded a widow there to sustain you*.
+- [[Elijah at Horeb]] — 1 Kings 19:5–8; *Arise and eat*; the cake and the jar of water; *in the strength of that food forty days and forty nights*.
 
 ## Related themes
 

@@ -896,6 +896,14 @@ pays him from Yahweh's house. Between named kings the phrase stands elsewhere on
 (WLC). Chronicles sets beside it Asa's earlier covenant *to seek Yahweh* (2 Chronicles 15:12, WEB checked). See
 [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *The children of Israel have forsaken your covenant* — 1 Kings 19:10, 14
+
+Elijah's first charge at Horeb, the mountain of the covenant: *the children of Israel have forsaken your covenant*,
+*ʿāzəḇû ḇərîṯəḵā* (19:10, 14). It is Deuteronomy's own reason for the ruined land, *Because they abandoned the covenant
+of Yahweh, the God of their fathers* (Deuteronomy 29:25; WLC 29:24). Yahweh does not dispute it; he
+answers with the seven thousand who have not bowed to Baal (19:18). See [[Elijah at Horeb]]. Source: stored WEB
+Deuteronomy 29:25; 1 Kings 19:10, 14, 18. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1230,6 +1238,7 @@ pays him from Yahweh's house. Between named kings the phrase stands elsewhere on
   sake*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:38; *if you will listen … I will build you a sure house, as I built for David*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:19; *There is a treaty between me and you … break your treaty with Baasha*.
+- [[Elijah at Horeb]] — 1 Kings 19:10, 14; *the children of Israel have forsaken your covenant*, said at Horeb.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

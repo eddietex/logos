@@ -1,0 +1,45 @@
+---
+type: connection
+subtype: prophecy-fulfillment
+tags: [connection]
+---
+# Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6
+
+## Passages involved
+
+- [[Elijah at Horeb]] — **1 Kings 19:15–17** — *anoint Hazael to be king over Syria. Anoint Jehu the son of Nimshi to be
+  king over Israel; and anoint Elisha the son of Shaphat of Abel Meholah to be prophet in your place. He who escapes
+  from the sword of Hazael, Jehu will kill; and he who escapes from the sword of Jehu, Elisha will kill.*
+- **1 Kings 19:19** — *Elijah went over to him, and put his mantle on him* (stored WEB; *not yet ingested*)
+- **2 Kings 8:7–15** — Elisha at Damascus: *Yahweh has shown me that you will be king over Syria* (8:13); Hazael smothers
+  Ben Hadad, *and Hazael reigned in his place* (8:15) (WEB checked; *not yet ingested*)
+- **2 Kings 9:1–10** — Elisha sends one of the sons of the prophets to Ramoth Gilead: *pour it on his head, and say,
+  "Yahweh says, 'I have anointed you king over Israel'"* (9:3, 6) (WEB checked; *not yet ingested*)
+
+## Analysis
+
+**Three commissions, given to one man and carried out by others.** At Horeb Yahweh gives Elijah three anointings in
+the order Hazael, Jehu, Elisha. In Kings Elijah carries out one, and not with oil: he finds Elisha plowing and throws
+his mantle on him (19:19). Hazael is told he will be king by Elisha, who weeps over what he will do to Israel (2 Kings
+8:11–13), and no oil is mentioned. Jehu is anointed with oil — by an unnamed young prophet whom Elisha sends (9:1–6).
+The order of fulfillment is Elisha, Hazael, Jehu: the reverse of the first two, and the successor first.
+
+**The record, not a harmony.** The text does not say that Elijah's commission passed to Elisha, nor that the mantle
+counts as an anointing, nor that Elisha's word to Hazael is one. Each of those is a way of reading the gap; the wiki
+records the commission and the three events side by side and leaves it there. *Māšaḥ*, *anoint*, with a prophet as its
+object is in the WLC only at 19:16.
+
+**The sword.** *He who escapes from the sword of Hazael, Jehu will kill; and he who escapes from the sword of Jehu,
+Elisha will kill* (19:17). Hazael's sword falls on Israel (2 Kings 8:12; 10:32, WEB checked); Jehu's on Ahab's house
+(2 Kings 9–10, recalled, not checked). Kings does not narrate Elisha killing with a sword.
+
+## Significance
+
+- The answer to Elijah's *I only am left* at Horeb is a succession of others — two kings and a prophet — and the
+  history from 1 Kings 19 to 2 Kings 10 is in part the working out of it, by hands other than his.
+- See [[Hazael]], [[Jehu (son of Nimshi)]], [[Elisha]], [[Elijah the Tishbite]], and
+  [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]].
+
+Sources: stored WEB 1 Kings 19:15–19. WEB 2 Kings 8:7–15; 9:1–10; 10:32 checked at bible-api.com
+(`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *māšaḥ* + *nāḇîʾ* in a
+verse at 1 Kings 1:34, 45; 19:16; Daniel 9:24, with a prophet as the one anointed only at 19:16.

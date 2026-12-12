@@ -50,12 +50,21 @@ from 18:22 to 18:40 only the prophets of Baal are named, counted, mocked, or kil
 and what became of them, the text does not say. Recorded on [[Elijah and Obadiah]] and [[Elijah on Mount Carmel]]; not
 resolved.
 
+### *He had killed all the prophets with the sword* — 1 Kings 19:1
+
+Ahab's report to Jezebel is the last time they are mentioned: *how he had killed all the prophets with the sword*
+(19:1). *Hāraḡ*, *kill*, with *prophets* as its object, is otherwise said in Kings of Yahweh's prophets (18:13; 19:10,
+14); here it is said of Baal's. Jezebel's oath answers it: Elijah's life *as the life of one of them* (19:2). See
+[[Elijah at Horeb]] and [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]. Source:
+stored WEB 1 Kings 18:13; 19:1–2, 10, 14. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
 ## Timeline / key events
 
 - Summoned by Elijah through Ahab to Mount Carmel, four hundred fifty, with four hundred prophets of the Asherah, *who
   eat at Jezebel's table* — 1 Kings 18:19, [[Elijah and Obadiah]]
 - Call on Baal from morning to the time of the offering, leap about the altar, cut themselves; *no voice, no answer*;
   seized and killed at the brook Kishon — 1 Kings 18:20–40, [[Elijah on Mount Carmel]]
+- Their killing reported to Jezebel — 1 Kings 19:1, [[Elijah at Horeb]]
 
 ## Appears in
 
@@ -65,6 +74,7 @@ resolved.
 - [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
 - [[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
+- [[Elijah at Horeb]] — 1 Kings 19:1–2; *he had killed all the prophets with the sword*; *as the life of one of them*.
 
 ## Related people
 

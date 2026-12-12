@@ -248,7 +248,7 @@ the third thing a defence needs — the oath that the injury was not deserved.
   but see darkness"*: 30:26 in the mouth of the nation.
 - Lamentations 5:15; Amos 8:10 — *"Our dance is turned into mourning"*; *"I will turn your feasts into
   mourning"*. Psalm 30:11 is the reversal reversed: *"You have turned my mourning into dancing for me."*
-- 1 Kings 19:4–5 — Elijah asking to die under a *rōtem*, the WEB's *juniper tree*; the *broom* whose
+- [[Elijah at Horeb]] (1 Kings 19:4–5) — Elijah asking to die under a *rōtem*, the WEB's *juniper tree*; the *broom* whose
   roots the outcasts eat at 30:4.
 
 ## Notes

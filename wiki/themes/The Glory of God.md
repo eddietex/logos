@@ -253,6 +253,16 @@ filling after the prayer, with fire from heaven (2 Chronicles 7:1–2); Kings ha
 Source: stored WEB Exodus 40:34–35; 1 Kings 8:10–11. 2 Chronicles 7:1–2; Ezekiel 10:3–4; 43:5; 44:4; Haggai 2:7 at
 bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Yahweh was not in the wind* — 1 Kings 19:11–13
+
+At the mountain where Yahweh's glory passed before Moses (Exodus 33:22; 34:6), Elijah is told *stand on the mountain
+before Yahweh. Behold, Yahweh passed by* (19:11). What passes is the company of a theophany — a wind tearing the
+mountains, an earthquake, a fire, the signs of Sinai (Exodus 19:18) — and the text says three times that *Yahweh was
+not in* them; then *a still small voice* (19:11–12). The word *glory* is not used. Elijah covers his face with his
+mantle, as Moses was covered by Yahweh's hand (Exodus 33:22). See [[Elijah at Horeb]] and
+[[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]]. Source: stored WEB Exodus 19:18; 33:22; 34:6; 1 Kings
+19:11–13.
+
 ## Key passages
 
 - [[The Ark Returns to Israel]] — 1 Samuel 6:5; *give glory to the God of Israel*.
@@ -299,6 +309,7 @@ bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
   earth
 - [[The Song of Deborah]] — Judges 5:4–5; earth, sky, and Sinai shaking as Yahweh comes.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:10–11; the cloud fills the temple, and the priests cannot stand to minister.
+- [[Elijah at Horeb]] — 1 Kings 19:11–13; *Yahweh passed by*; not in wind, earthquake, or fire; the face wrapped in the mantle.
 
 ## Related themes
 

@@ -36408,3 +36408,105 @@ by *yhwh* in Kings only 1 Kings 18:46; 2 Kings 3:15, and in Ezekiel at 1:3; 3:14
 14; 18:41, 44, 45, *māṭār* at 8:35, 36; 17:1; 18:1. WEB from the stored books; 2 Kings 1:8; 3:15; 4:29, 34–35; 9:1,
 21; 2 Chronicles 6:26; 7:13; Jeremiah 1:17; Ezekiel 1:3; 3:22; 37:1; Luke 12:35–36, 54; James 5:17–18 checked at
 bible-api.com (`translation=web`), 2026-12-11. `scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).
+
+## [2026-12-11] ingest | 1 Kings 19.1-18 — Elijah at Horeb
+
+Unattended run (`/ingest auto`). Created [[Elijah at Horeb]]: Jezebel's oath with the self-curse's verbs made plural,
+*the gods* (WLC: only 19:2 and Ben Hadad's 20:10); *nep̄eš* through the flight; *wayyar'* recorded beside the reading *he
+was afraid*; Beersheba *which belongs to Judah* and Hagar's wilderness; *rōṯem* (19:4–5; Job 30:4; Psalm 120:4) and the
+*ketiv*/*qere* *ʾḥt*/*ʾeḥāḏ*; *wayyišʾal ʾeṯ-nap̄šô lāmûṯ* only here and Jonah 4:8; *raḇ ʿattâ* with 2 Samuel 24:16, and
+*raḇ* again in *the journey is too great for you* beside Deuteronomy 1:6; Jezebel's *malʾāḵ* and Yahweh's, the
+chapter's only three; *qûm ʾĕḵōl* only 19:5, 7 and Jezebel's 21:7; the *ʿuḡâ* and the *ṣappaḥaṯ* with 17:12–16 and 1
+Samuel 26; *forty days and forty nights* in ten WLC verses, this the only one outside the Flood and Moses; *har
+hāʾĕlōhîm ḥōrēḇ* only here and Exodus 3:1; *the cave* beside Obadiah's caves, with Moses' *cleft* reported, not
+adopted; *qannōʾ qinnēʾṯî* with Phinehas and Saul, and Jehu's *zeal* ahead; *ʿāzaḇ bərîṯ* with Deuteronomy 29:25;
+*yāṯar* + *ləḇad* with Genesis 32:24 and 44:20; *Yahweh passed by* with Exodus 33:19–22 and 34:6; *pāraq* + mountains
+only here; *raʿaš* + *ʾēš* with Isaiah 29:6; *qôl dəmāmâ daqqâ*; *lûṭ* and the *ʾadderet*'s first appearance; 19:10 and
+19:14 identical in all twenty-four Hebrew words; *midbar dammeśeq* only here; a prophet anointed only at 19:16;
+*hišʾartî* as the verb of Baasha's and Zimri's exterminations turned to Yahweh's; *kāraʿ … labbaʿal* only here; Romans
+11:2–5. New people [[Hazael]], [[Jehu (son of Nimshi)]], [[Elisha]]. New connections
+[[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]] (`parallel`),
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]] (`prophecy-fulfillment`), and
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]] (`quotation`). No new place page.
+
+Revised: book [[1 Kings]] (box checked, overview paragraph, key themes, people, places); people
+[[Elijah the Tishbite]] (new section; Horeb removed from the *ahead* paragraph; timeline, appears in, related people,
+themes), [[Jezebel (daughter of Ethbaal)]], [[Ahab (son of Omri)]], [[Elijah's Servant]] (the *ahead* section
+replaced), [[The Angel of Yahweh]], [[God]], [[Baal (deity)]], [[Prophets of Baal (of Elijah's time)]] (new section
+and appears-in each), and [[Jehu (son of Hanani)]] (pointer to the new Jehu page); places [[Beersheba]], [[Horeb]]
+(new section at the head of the overview; the *ahead* event linked), [[Damascus]], [[Aram (place)]], [[Abel Meholah]]
+(forward reference replaced; new section); themes [[Life and Death]], [[The Wilderness]], [[Providence]],
+[[Oaths and Vows]], [[Prophecy and Vision]], [[The Glory of God]], [[Language and Speech]], [[Covenant]],
+[[Idolatry]], [[Kingship and Empire]] (new section and key passage each); connections
+[[Take My Life - Moses, Elijah, and Jonah]] (passage linked; new section on Elijah's words),
+[[Forty Days and Forty Nights - The Flood, Sinai, Horeb, and the Wilderness]] (1 Kings 19:8 and the stale *not yet
+ingested* on Deuteronomy 9:9–11 both linked; new section),
+[[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]],
+[[To Preserve a Remnant - Shearith from Genesis 45 to Romans 11]], and
+[[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]] (new section each),
+[[A Little Water and a Morsel of Bread - Genesis 18.4-6 and 1 Kings 17.10-13]] (new section),
+[[Smoking Furnace and Flaming Torch - Fire as Theophany]],
+[[He Treads on the Waves of the Sea - Job 9.8-11 and the Walking on the Water]],
+[[Break Down Their Altars - Exodus 34.13, Deuteronomy 7.5, Judges 2.2, and Judges 6.25-32]], and
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]] (passage linked); passages
+[[Elijah and Obadiah]], [[Elijah on Mount Carmel]], [[The Drought Ends]], [[The Death of Adonijah]],
+[[Rehoboam's Reign in Judah]], [[Eliphaz's First Speech]], [[Now They Mock Me]], and
+[[David Spares Saul at the Hill of Hachilah]] (forward references to 1 Kings 19 replaced with links). Indexes:
+[[books/index|Books]] (1 Kings 42 / 50); people (Elisha new in A–E, Hazael and Jehu (son of Nimshi) new in F–M; Ahab,
+The Angel of Yahweh, Baal, Elijah, Elijah's Servant revised in A–E; God and Jezebel in F–M; Prophets of Baal in N–Z);
+places (Beersheba, Horeb, Damascus, Aram, Abel Meholah); ten theme rows; connections (Anoint Hazael new in A–C, I
+Reserved Seven Thousand new in I–N, Yahweh Passed By new in T–Z; ten rows revised across A–C, D–H, I–N, O–S, T–Z); and
+[[index|Wiki Index]] counts (15 / 66 started, 14 complete; 618 passages, 574 people, 686 places, 88 themes, 1293
+connections).
+
+Judgment calls: boundary 19:1–18 as planned, with 19:19 *So he departed from there* opening the call of Elisha; the
+flight and Horeb kept together because Horeb answers the broom bush. Title as planned; no other book has it. Hazael,
+Jehu, and Elisha paged now, though none acts yet, because each is named in Yahweh's commission and carries 2 Kings;
+*Jehu (son of Nimshi)* qualified against the existing [[Jehu (son of Hanani)]], with 2 Kings 9:2's fuller *son of
+Jehoshaphat the son of Nimshi* recorded on the page. No pages for Shaphat or Nimshi (fathers only; Shaphat shares his
+name with at least four others in the WLC), Jezebel's messenger, or the seven thousand. No *Judah* kingdom page
+exists, so 19:3 is linked through [[Beersheba]] only. *The wilderness of Damascus* linked to [[Damascus]] and *Syria*
+to [[Aram (place)]]. The *angel* of 19:5 and *Yahweh's angel* of 19:7 both linked to [[The Angel of Yahweh]], as the
+text treats them as one visitor *again the second time*. Romans 11 given its own quotation page rather than folded
+into They Killed Your Prophets, because the quotation is the seven thousand, not the killing.
+
+Synthesis narrowed, not overwritten: [[Smoking Furnace and Flaming Torch - Fire as Theophany]] called 1 Kings 19 *the
+Old Testament's own correction to reading theophany off the pyrotechnics*; with the chapter ingested, that is now
+recorded as a common reading, and the page says the text claims only that Yahweh was not in the wind, earthquake,
+and fire, does not say he was in the voice, and does not generalize.
+
+Flagged, recorded, and left open: three anointings commanded and none performed by Elijah with oil (mantle on Elisha,
+19:19; Elisha's word to Hazael, 2 Kings 8:13; a son of the prophets' vial on Jehu, 2 Kings 9:6), in the reverse
+order; *I only am left* (18:22; 19:10, 14) against Obadiah's hundred (18:4, 13) and Yahweh's seven thousand (19:18),
+already flagged on two pages and now with Yahweh's answer; *wəhišʾartî* past or future; Romans 11:3's reversed order
+and missing *forsaken your covenant*; Jehu *son of Nimshi* beside *son of Jehoshaphat son of Nimshi*. No contradiction
+between pages found. Reported, not adopted: the flight as failure of faith or as prudence; *the cave* as Moses' cleft;
+the voice as a rebuke of Carmel's fire or of spectacular revelation; *my fathers* as the earlier prophets; a
+particular episode as Elisha's *killing*.
+
+Lexical claims checked in the WLC (all 39 morphhb files): the *kōh yaʿăśeh … yôsîp̄* oath in twelve verses, plural
+verbs only 1 Kings 19:2; 20:10; *rōṯem* only 1 Kings 19:4, 5; Job 30:4; Psalm 120:4; *dəmāmâ* only 1 Kings 19:12; Job
+4:16; Psalm 107:29; *qôl* + *dəmāmâ* only 19:12 and Job 4:16; *ṣappaḥaṯ* only 1 Kings 17:12, 14, 16; 19:6; 1 Samuel
+26:11, 12, 16; *ʿuḡâ* at Genesis 18:6; Exodus 12:39; Numbers 11:8; 1 Kings 17:13; 19:6; Ezekiel 4:12; Hosea 7:8;
+*ʾadderet* at Genesis 25:25; Joshua 7:21, 24; 1 Kings 19:13, 19; 2 Kings 2:8, 13, 14; Ezekiel 17:8; Jonah 3:6;
+Zechariah 11:3; 13:4; *məʿārâ* in 1 Kings only 18:4, 13; 19:9, 13; *šāʾal* + *nep̄eš* + *mût* only 1 Kings 19:4 and Jonah
+4:8; *raḇ ʿattâ* at Exodus 5:5; 2 Samuel 24:16; 1 Kings 19:4; 1 Chronicles 21:15; *raḇ-lāḵem* with the mountain at
+Deuteronomy 1:6; 2:3; *malʾāḵ* in 1 Kings 19 only 19:2, 5, 7; *nāḡaʿ* qal with *malʾāḵ* in a verse only 19:5, 7;
+*qûm* + *ʾĕḵōl* imperatives only 1 Kings 19:5, 7; 21:7; forty days and forty nights at Genesis 7:4, 12; Exodus 24:18;
+34:28; Deuteronomy 9:9, 11, 18, 25; 10:10; 1 Kings 19:8; *har* + *ʾĕlōhîm* + *ḥōrēḇ* only Exodus 3:1; 1 Kings 19:8;
+*Horeb* after 1 Kings 19:8 only 2 Chronicles 5:10; Psalm 106:19; Malachi 3:22; *mah-ləḵā p̄ōh* at Judges 18:3; 1 Kings
+19:9, 13; 2 Kings 7:3; Isaiah 22:16; 52:5; *qānāʾ* piel at twenty-six verses, *qinnēʾ lə-* of human zeal Numbers 25:13;
+2 Samuel 21:2; 1 Kings 19:10, 14; *ʿāzaḇ* + *bərîṯ* at Deuteronomy 29:24 (WEB 29:25); 1 Kings 19:10, 14; Jeremiah 22:9;
+Daniel 11:30; *yāṯar* niphal + *ləḇad* only Genesis 32:25; 44:20; 1 Kings 18:22; 19:10, 14; 19:10 and 19:14 identical,
+twenty-four words; *ʿāḇar* + *yhwh* + *lip̄nê* at Exodus 34:6 among others, 1 Kings 19:11 *yhwh ʿōḇēr*; *pāraq* +
+*har* only 19:11; *raʿaš* + *ʾēš* only 1 Kings 19:12; Isaiah 9:4; 29:6; Ezekiel 38:19; *daq* at Genesis 41 (six
+verses); Exodus 16:14; Leviticus 13:30; 16:12; 21:20; 1 Kings 19:12; Isaiah 29:5; 40:15; *lûṭ* only 1 Samuel 21:10 (WEB
+21:9); 1 Kings 19:13; Isaiah 25:7; *midbar dammeśeq* only 19:15; *māšaḥ* + *nāḇîʾ* only 1 Kings 1:34, 45; 19:16; Daniel
+9:24; *māšîaḥ* ‖ *nāḇîʾ* only Psalm 105:15; 1 Chronicles 16:22; *šāʾar* hiphil in 1 Kings only 15:29; 16:11; 19:18;
+*kāraʿ* + *berek* at Judges 7:5, 6; 1 Kings 8:54; 19:18; 2 Kings 1:13; Ezra 9:5; Job 4:4; Isaiah 45:23; *kāraʿ* + *Baal*
+only 19:18; *Hazael* in twenty-one verses; *Nimshi* at 1 Kings 19:16; 2 Kings 9:2, 14, 20; 2 Chronicles 22:7; *Shaphat*
+at Numbers 13:5; 1 Kings 19:16, 19; 2 Kings 3:11; 6:31; 1 Chronicles 3:22; 5:12; 27:29; *Elisha* in fifty-two verses;
+*malʾaḵ yhwh* in Samuel–Kings only 2 Samuel 24:16 and 1 Kings 19:7. WEB from the stored books; 2 Kings 1:13; 2:8–14;
+8:7–15; 9:1–10; 10:16, 32; Isaiah 22:16; 25:7; 29:6; 45:23; Hosea 13:2; Jonah 4:3–8; Zechariah 13:4; Psalm 105:15;
+107:29; 120:4; Romans 11:2–5; James 5:17 checked at bible-api.com (`translation=web`), 2026-12-11.
+`scripts/link-check.sh` clean (baseline 51 not-yet-started book pages).

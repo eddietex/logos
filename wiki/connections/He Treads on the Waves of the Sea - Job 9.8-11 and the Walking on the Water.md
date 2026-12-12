@@ -21,8 +21,8 @@ tags: [connection]
   of the deep?"* God's question back. — [[Out of the Whirlwind]]
 - **Exodus 33:19–23; 34:6** — *"I will make all my goodness pass before you… while my glory passes
   by… and Yahweh passed by before him, and proclaimed."*
-- **1 Kings 19:11** — *"Behold, Yahweh passed by"* — to Elijah at Horeb, not in the wind, the
-  earthquake, or the fire.
+- [[Elijah at Horeb]] — **1 Kings 19:11** — *"Behold, Yahweh passed by"* — to Elijah at Horeb, not in the
+  wind, the earthquake, or the fire. See [[Yahweh Passed By - Exodus 33.22, 34.6, and 1 Kings 19.11]].
 - **Psalm 77:19** — *"Your way was through the sea, your paths in the great waters. Your footsteps
   were not known."*
 - **Habakkuk 3:15; Isaiah 43:16; 51:10** — Yahweh treading the sea, making a way through it.

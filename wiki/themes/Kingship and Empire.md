@@ -1546,6 +1546,15 @@ outpaces him, the text does not say; it stops at the city's entrance. See [[The 
 [[Chariots and Fifty Runners - Absalom and Adonijah in 2 Samuel 15 and 1 Kings 1]]. Source: stored WEB 1 Samuel 8:11;
 2 Samuel 15:1; 1 Kings 1:5; 18:19–20, 41–46.
 
+### *Anoint Hazael … anoint Jehu* — 1 Kings 19:15–17
+
+At Horeb a prophet is sent to make kings — one of Syria, *Hazael to be king over Syria*, and one of Israel while Ahab
+still reigns, *Jehu the son of Nimshi to be king over Israel* (19:15–16) — and the kings are named as swords: *He who
+escapes from the sword of Hazael, Jehu will kill* (19:17). Kingship here is given by Yahweh's word across the border as
+well as within it. In Kings the commission is carried out by Elisha and his messenger, not by Elijah (2 Kings 8:13;
+9:6, WEB checked). See [[Elijah at Horeb]], [[Hazael]], and [[Jehu (son of Nimshi)]]. Source: stored WEB 1 Kings
+19:15–17.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -1900,6 +1909,7 @@ outpaces him, the text does not say; it stops at the city's entrance. See [[The 
 - [[Ahab King over Israel]] — 1 Kings 16:29–33; twenty-two years in Samaria; the verdict given twice; a house built for
   Baal.
 - [[The Drought Ends]] — 1 Kings 18:41–46; the king obeys the prophet's orders; the prophet runs before his chariot.
+- [[Elijah at Horeb]] — 1 Kings 19:15–17; a prophet sent to anoint a king of Syria and a king of Israel.
 
 ## Related themes
 
