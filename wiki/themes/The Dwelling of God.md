@@ -944,6 +944,17 @@ is stripped again in his son's reign. Chronicles adds that they were *with Obed-
 [[Amaziah King of Judah]] and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB
 2 Kings 12:4–18; 14:14. WEB 2 Chronicles 25:24 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *He built the upper gate of Yahweh's house* — 2 Kings 15:35
+
+The one deed Kings gives Jotham is at Yahweh's house: *hûʾ bānâ ʾeṯ-šaʿar bêṯ-YHWH hāʿelyôn* (15:35). In the WLC *the
+upper gate* is also where Joash is brought down from the house to the king's house (2 Chronicles 23:20), where Jeremiah
+is put in the stocks, *the upper gate of Benjamin, which was in Yahweh's house* (Jeremiah 20:2), and where the six men
+with weapons come from in Ezekiel's vision of judgment on the house (Ezekiel 9:2). Chronicles keeps the king out of the
+house itself — *However he didn't enter into Yahweh's temple* (2 Chronicles 27:2) — in the reign after his father's
+incense there (26:16). See [[The Upper Gate]] and [[Jotham King of Judah]]. Source: stored WEB 2 Kings 15:35. WEB 2
+Chronicles 23:20; 26:16; 27:2–3; Jeremiah 20:2; Ezekiel 9:2 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1127,6 +1138,7 @@ is stripped again in his son's reign. Chronicles adds that they were *with Obed-
 - [[Joash Repairs the Temple]] — 2 Kings 12:4–16; *repair the damage to the house*; the chest beside the altar; no new vessels made.
 - [[The End of Joash's Reign]] — 2 Kings 12:18; the dedicated things and the gold of Yahweh's house sent to Hazael.
 - [[Amaziah King of Judah]] — 2 Kings 14:14; the vessels of Yahweh's house taken to Samaria.
+- [[Jotham King of Judah]] — 2 Kings 15:35; *He built the upper gate of Yahweh's house*.
 
 ## Related themes
 

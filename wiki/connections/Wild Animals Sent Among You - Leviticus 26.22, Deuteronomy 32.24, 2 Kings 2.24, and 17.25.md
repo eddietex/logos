@@ -70,3 +70,16 @@ Sources: stored WEB Leviticus 26:21–22; Deuteronomy 32:24; 1 Kings 13:24–26;
 morphhb), all 39 files, 2026-12-12: lemmas 2416 (*ḥayyâ*) and 7921 (*šākal*) together only Leviticus 26:22; Ezekiel
 5:17; 14:15; 5288 with 6996 in seven verses (1 Samuel 16:11; 20:35; 1 Kings 3:7; 11:17; 2 Kings 2:23; 5:14; Isaiah
 11:6); 1677 (*dōḇ*) in twelve.
+
+### 2 Kings 15:37 — the same verb, with kings
+
+Leviticus 26:22's *I will send the wild animals among you* is *wəhišlaḥtî*, the causative (*hiphil*) of *šālaḥ*;
+Deuteronomy 32:24 (*ʾăšallaḥ*) and 2 Kings 17:25 (*wayšallaḥ*) use the intensive form instead. In the WLC the causative
+is in five verses only, and in four Yahweh sends a plague — flies on Egypt (Exodus 8:21, WLC 8:17), the wild animals
+(Leviticus 26:22), famine (Ezekiel 14:13), and *a famine … of hearing Yahweh's words* (Amos 8:11). The fifth is
+[[Jotham King of Judah]]: *In those days, Yahweh began to send* (*ləhašlîaḥ*) *Rezin the king of Syria and Pekah the son
+of Remaliah against Judah* (2 Kings 15:37). Two kings are sent in the word used for the beasts. See
+[[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]. Source: stored WEB Exodus 8:21; Leviticus 26:22; Deuteronomy
+32:24; 2 Kings 15:37; 17:25. WEB Ezekiel 14:13; Amos 8:11 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: the hiphil of lemma 7971 at Exodus 8:17; Leviticus 26:22;
+2 Kings 15:37; Ezekiel 14:13; Amos 8:11 only.

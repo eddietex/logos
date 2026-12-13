@@ -12,7 +12,7 @@ tags: [connection]
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — Jehoshaphat: *However the high places were not taken away. The
   people still sacrificed and burned incense on the high places*
 - [[Joash Repairs the Temple]] — **2 Kings 12:3** — Joash; the sentence as below
-- [[Amaziah King of Judah]] — **2 Kings 14:4**; [[Azariah King of Judah]] — **15:4**; and **15:35** *(not yet ingested; WEB checked)* — Amaziah, Azariah, Jotham: *However the
+- [[Amaziah King of Judah]] — **2 Kings 14:4**; [[Azariah King of Judah]] — **15:4**; and [[Jotham King of Judah]] — **15:35** — Amaziah, Azariah, Jotham: *However the
   high places were not taken away. The people still sacrificed and burned incense in the high places*
 - **2 Kings 18:4, 22** *(not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
   Assyrian taunts him for it
@@ -108,3 +108,14 @@ incense* (*məqaṭṭərîm*) stands two verses before *Yahweh struck the king*
 Chronicles drops the high places and gives the incense to the king, in the temple (2 Chronicles 26:16–19). See
 [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB 2 Kings 12:3; 14:4; 15:3–5. WEB 2
 Chronicles 26:16–19 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 15:35 — Jotham, the last
+
+In [[Jotham King of Judah]] the clause is said for the last time, word for word as under Joash, Amaziah, and Azariah
+(12:3; 14:4; 15:4), after a verdict measured by the father, *according to all that his father Uzziah had done* (15:34).
+It is followed directly, with no conjunction, by the king's one deed, *He built the upper gate of Yahweh's house*
+(15:35). The next king of Judah is not given the reservation, because the high places are no longer the people's alone:
+*He sacrificed and burned incense in the high places, on the hills, and under every green tree* (16:4). Chronicles
+replaces the clause with a sentence of the same shape — *However he didn't enter into Yahweh's temple. The people still
+acted corruptly* (2 Chronicles 27:2). See [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB
+2 Kings 12:3; 14:4; 15:4, 34–35; 16:4. WEB 2 Chronicles 27:2 checked at bible-api.com (`translation=web`), 2026-12-13.

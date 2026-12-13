@@ -172,6 +172,15 @@ Flagged on [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]], not resolve
 Source: stored WEB 2 Kings 12:21; 14:20; 15:7. WEB 2 Chronicles 26:23 checked at bible-api.com (`translation=web`),
 2026-12-13.
 
+### Jotham buried — 2 Kings 15:38
+
+*Jotham slept with his fathers, and was buried with his fathers in his father David's city* (15:38). With both *with his
+fathers* and *in the city of David his father*, the burial is in the WLC only for Asa, Jehoshaphat, and Jotham (1 Kings
+15:24; 22:50); his son will be buried *with his fathers in David's city* (16:20). Chronicles has *they buried him in
+David's city* (2 Chronicles 27:9). See [[Jotham King of Judah]]. Source: stored WEB 1 Kings 15:24; 22:50; 2 Kings 15:38;
+16:20. WEB 2 Chronicles 27:9 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -197,6 +206,7 @@ Source: stored WEB 2 Kings 12:21; 14:20; 15:7. WEB 2 Chronicles 26:23 checked at
 - [[The End of Joash's Reign]] — 2 Kings 12:21; *buried him with his fathers in David's city*.
 - [[Amaziah King of Judah]] — 2 Kings 14:20; *buried at Jerusalem with his fathers in David's city*.
 - [[Azariah King of Judah]] — 2 Kings 15:7; *they buried him with his fathers in David's city*.
+- [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
 
 ## Related places
 
@@ -228,3 +238,4 @@ Source: stored WEB 2 Kings 12:21; 14:20; 15:7. WEB 2 Chronicles 26:23 checked at
 - Joash of Judah buried *with his fathers in David's city* — 2 Kings 12:21, [[The End of Joash's Reign]].
 - Amaziah buried there — 2 Kings 14:20, [[Amaziah King of Judah]]
 - Azariah buried *with his fathers in David's city* — 2 Kings 15:7, [[Azariah King of Judah]]
+- Jotham buried *with his fathers in his father David's city* — 2 Kings 15:38, [[Jotham King of Judah]]

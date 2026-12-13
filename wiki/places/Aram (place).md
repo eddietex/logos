@@ -191,6 +191,15 @@ will strike Syria just three times* (13:19). *Təšûʿâ*, *victory*, is in Kin
 from his father (13:25). Syria is not consumed. See [[The Death of Elisha]]. Source: stored WEB 2 Kings 5:1; 13:17–25.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Rezin the king of Syria* — 2 Kings 15:37
+
+After Ben Hadad son of Hazael (13:24–25), Kings names no king of Syria until *In those days, Yahweh began to send Rezin
+the king of Syria and Pekah the son of Remaliah against Judah* (15:37). Under Hazael Syria was the instrument against
+Israel — *In those days Yahweh began to cut away parts of Israel; and Hazael struck them* (10:32); under Rezin it is
+sent against Judah, in the same words. See [[Rezin (king of Syria)]], [[Jotham King of Judah]], and
+[[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]. Source: stored WEB 2 Kings 10:32; 13:24–25; 15:37. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -219,6 +228,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3–7; *out from under the hand of the Syrians*; *like the dust in threshing*.
 - [[The Death of Elisha]] — 2 Kings 13:17–25; *the arrow of victory over Syria*; *Hazael king of Syria died*; *recovered
   the cities of Israel*.
+- [[Jotham King of Judah]] — 2 Kings 15:37; *Rezin the king of Syria*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -257,3 +267,4 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
   [[Jehoahaz and Jehoash of Israel]]
 - The arrow of victory over it shot from Elisha's window; Hazael dies; its king Ben Hadad beaten three times and the
   cities of Israel recovered — 2 Kings 13:17–25, [[The Death of Elisha]]
+- Its king Rezin sent by Yahweh, with Pekah, against Judah — 2 Kings 15:37, [[Jotham King of Judah]]

@@ -39982,3 +39982,71 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; 1 Chronicles 5:6, 25–26; 19:6; 2 Chronicles 28:5–6, 20; Isaiah 7:1–9; 8:6; 9:1–2;
 66:19; Hosea 5:13; 7:11; 8:9–10; 10:6; Matthew 4:12–16 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 15.32-38 — Jotham King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 15:32–38.
+Created [[Jotham King of Judah]]. WLC checks: lemma 3388 (*Jerusha*) only 2 Kings 15:33 and 2 Chronicles 27:1; lemma
+6659 (*Zadok*) in fifty verses, several men; lemma 7526 (*Rezin*) in eleven verses, the king in nine and a
+temple-servant family in two (Ezra 2:48; Nehemiah 7:50); *Rəṣîn meleḵ ʾĂrām* at 2 Kings 15:37; 16:5, 6; Isaiah 7:1;
+lemma 271 (*Ahaz*) in thirty-nine verses, two men; lemma 3147 (*Jotham*) in twenty-four, three men; *hēḥēl YHWH* and
+*bayyāmîm hāhēm hēḥēl* only 2 Kings 10:32 and 15:37; the hiphil of lemma 7971 only Exodus 8:17; Leviticus 26:22; 2 Kings
+15:37; Ezekiel 14:13; Amos 8:11; *šaʿar* with *hāʿelyôn* only 2 Kings 15:35; 2 Chronicles 23:20; 27:3; Jeremiah 20:2;
+Ezekiel 9:2; *hûʾ bānâ* in Kings only 14:22 and 15:35; *kəḵōl ʾăšer-ʿāśâ* + name + *ʾāḇîw ʿāśâ* only 14:3 and 15:34;
+*wəyeṯer diḇrê* + name + *ʾăšer ʿāśâ* without *wəḵol* in six verses of Kings, with *wəḵol* in nineteen; *wayyiqqāḇēr
+ʿim-ʾăḇōṯāyw bəʿîr Dāwiḏ ʾāḇîw* only 1 Kings 15:24; 22:51 and 2 Kings 15:38; no written/read variants in the pericope.
+
+New: passage [[Jotham King of Judah]]; people [[Jerusha]], [[Rezin (king of Syria)]], and [[Ahaz (son of Jotham)]];
+place [[The Upper Gate]]; connections [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]] (`parallel`) and
+[[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Kingship and Empire, Sacrifice and
+Offering, The Dwelling of God, War, Judgment, Burial and the Grave, and The Nations extended; key people Jotham,
+Azariah, and Pekah extended, Jerusha, Rezin, and Ahaz added; key places Jerusalem, Zion, and Aram extended, The Upper
+Gate added); people [[Jotham (son of Azariah)]] (the "ahead" note replaced by a section; timeline, appears-in, related
+people, themes), [[Pekah]] (a section; the "ahead" note trimmed; timeline), [[Azariah (son of Amaziah)]] (a section),
+and [[Jecoliah]] (Jerusha linked); places [[Jerusalem]], [[Zion]], and [[Aram (place)]] (a section each); themes
+[[Kingship and Empire]], [[Idolatry]], [[Sacrifice and Offering]], [[The Dwelling of God]], [[War]], [[Judgment]],
+[[Burial and the Grave]], and [[The Nations]] (a section and key passage each); connections
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] ("not yet ingested" bullet linked; a section),
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]], and
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]] (a section each), and
+[[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]] (significance linked); passages [[Azariah King of Judah]],
+[[Menahem, Pekahiah, and Pekah]] ("not yet ingested" cross-reference linked), [[Jehu Destroys the Worship of Baal]], and
+[[Athaliah Overthrown and Joash Crowned]] (a cross-reference each). Indexes: [[books/index|Books]] (2 Kings 36 / 58);
+people (Ahaz new in A–E, Jerusha new in F–M, Rezin new in N–Z; Jotham, Pekah, Azariah, Jecoliah extended); places (The
+Upper Gate new; Jerusalem, Zion, Aram extended); themes (the eight above); connections (two new in I–N; seven extended);
+and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 662 passages, 639 people, 702 places, 88 themes, 1453
+connections).
+
+Judgment calls: boundary kept as planned, 15:32–38; Hoshea's coup dated by Jotham's years (15:30) left in Pekah's frame.
+Title kept from the plan; no collision. Rezin qualified `(king of Syria)` because lemma 7526 also names a temple-servant
+family; the WEB's title, after `Pul (king of Assyria)`. Ahaz qualified by patronymic because lemma 271 also names Ahaz
+son of Micah (1 Chronicles 8:35–36; 9:42); given a page now as the named successor, as Jotham was at 15:7. Jerusha
+unqualified, one woman. No pages for Zadok, Jerusha's father, whose identity the text does not give, or for Remaliah.
+New place page for the upper gate, gathering every *upper gate* of the WLC without asserting they are one gate. Isaiah 7
+(Rezin and Pekah against Ahaz) left without a connection page until 16:5, where Kings tells the siege. [[God]] and
+[[David]] not revised, following the practice of the 2 Kings ingests.
+
+Contradictions flagged, recorded, not resolved: *the twentieth year of Jotham* (15:30) against his sixteen years (15:33)
+and 17:1 (already flagged; recorded again on the passage page); the pairing of Jotham with Jeroboam in Hosea 1:1 and 1
+Chronicles 5:17 against Kings' synchronisms (on
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]). Recorded as a difference, not a
+contradiction: Kings has Yahweh *begin* to send Rezin and Pekah in Jotham's days, Chronicles tells the war only under
+Ahaz.
+
+Reported, not adopted: the regency counted inside Jotham's sixteen years; Jerusha of the priestly house; *Yərûšāʾ* from
+*yāraš*; the upper gate as Jeremiah's *new gate*; the several *upper gates* as one; Rezin as the *Raḫianu* of Assyrian
+inscriptions.
+
+Versification: WEB and WLC agree in 15:32–38. Translation notes (*and all that he did* supplying a *wəḵol* the WLC lacks
+at 15:36; *Jerusha* and *Jerushah*) on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 1 Chronicles 3:12–13; 5:17; 6:12; 8:35–36; 9:42; 12:28; 2 Chronicles 23:20; 26:2, 16,
+21–23; 27:1–9; 28:1–27; Ezra 2:48; Nehemiah 3:4, 26–29; 7:50; Isaiah 1:1; 7:1–9; 8:6; 9:11–12; 14:28; Jeremiah 20:2;
+36:10; Ezekiel 9:2; 14:13; Hosea 1:1; 5:8–10; Amos 8:11; Micah 1:1 checked at bible-api.com; nothing fetched into `raw/`
+this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

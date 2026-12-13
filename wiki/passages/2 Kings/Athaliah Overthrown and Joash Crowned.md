@@ -349,6 +349,7 @@ king's daughter, a nurse, a priest, captains, and a crowd. There is no verdict o
 - [[Joash Repairs the Temple]] (12:1–16) — *in the seventh year of Jehu*; Jehoiada's instruction; the trumpets not made
 - 2 Kings 12:17–21; 23:3, 30 *(stored WEB; not yet ingested)*; 2 Chronicles 22:10–23:21; 24:1–3; Matthew 2:13–18; Psalm
   132:17–18; Ezekiel 21:14–17 *(WEB checked)*
+- [[The Upper Gate]] — *the gate of the guard* (11:19), where Chronicles' account has *the upper gate* (2 Chronicles 23:20)
 
 ## Notes
 

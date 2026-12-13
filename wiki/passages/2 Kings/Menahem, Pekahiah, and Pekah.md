@@ -235,8 +235,8 @@ reported, not adopted.
 - [[Abijam and Asa of Judah]] (1 Kings 15:20) — Ijon, Abel Beth Maacah, and *all the land of Naphtali*, struck by Ben
   Hadad
 - [[Amaziah King of Judah]] (14:5) — *As soon as the kingdom was established in his hand*
-- 2 Kings 15:32–38; 16:1–10; 17:1–6 *(stored WEB; not yet ingested)* — Jotham's sixteen years; Ahaz and Tiglath
-  Pileser; Hoshea's accession and fall. 1 Chronicles 5:6, 26; 19:6; 2 Chronicles 28:5–6, 20; Isaiah 7:1–9; 8:6; 9:1;
+- [[Jotham King of Judah]] (15:32–38) — Jotham's sixteen years, against *the twentieth year of Jotham*; Pekah sent against Judah
+- 2 Kings 16:1–10; 17:1–6 *(stored WEB; not yet ingested)* — Ahaz and Tiglath Pileser; Hoshea's accession and fall. 1 Chronicles 5:6, 26; 19:6; 2 Chronicles 28:5–6, 20; Isaiah 7:1–9; 8:6; 9:1;
   66:19; Hosea 5:13; 7:11; 8:9–10; Matthew 4:12–16 *(WEB checked)*
 
 ## Notes

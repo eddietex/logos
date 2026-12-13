@@ -68,7 +68,7 @@ king Uzziah died* (Isaiah 6:1).
 - **One sentence, two readings.** Kings reports the leprosy as an act of Yahweh with no explanation, in a reign it judges right; Chronicles makes it the end of a story of success and pride, like Amaziah's before it. The father's pride is told in Kings and the son's only in Chronicles.
 - **The prophets.** Kings' reign has no prophet. Chronicles has Zechariah, *who had understanding in the vision of God* (26:5), otherwise unknown, and names Isaiah as the reign's historian; Hosea, Amos, and Isaiah date their books by him.
 - **What Kings keeps.** Kings keeps the regency and the separate house, which Chronicles also keeps, and the high places, which Chronicles drops; it gives the leprosy more weight by giving it nothing around it.
-- See [[Azariah (son of Amaziah)]], [[Jotham (son of Azariah)]], [[Jecoliah]], and [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]].
+- See [[Azariah (son of Amaziah)]], [[Jotham (son of Azariah)]], [[Jecoliah]], [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]], and the next reign, [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]].
 
 Sources: stored WEB Genesis 12:17; Exodus 30:7–9; Numbers 16:40; 2 Kings 14:21–22; 15:1–7, 13, 30–34. WEB 2 Chronicles
 21:20; 24:25; 26:1–23; 32:32; Isaiah 6:1 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew

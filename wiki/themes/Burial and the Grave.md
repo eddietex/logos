@@ -541,6 +541,16 @@ even in the grave: *in the field of burial which belonged to the kings, for they
 15:7. WEB 2 Chronicles 26:23 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *Buried with his fathers in his father David's city* — 2 Kings 15:38
+
+*Wayyiqqāḇēr ʿim-ʾăḇōṯāyw bəʿîr Dāwiḏ ʾāḇîw*: with both *with his fathers* and *in the city of David his father*, the
+burial formula is in the WLC only for Asa (1 Kings 15:24), Jehoshaphat (1 Kings 22:51, WEB 22:50), and Jotham — three
+kings Kings judged right. Solomon is buried *in his father David's city* without *with his fathers* (1 Kings 11:43), and
+after Jotham no king is buried *in the city of David his father*. Chronicles drops *with his fathers* (2 Chronicles
+27:9). See [[Jotham King of Judah]] and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
+Source: stored WEB 1 Kings 11:43; 15:24; 22:50; 2 Kings 15:38; 16:20. WEB 2 Chronicles 27:9 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -704,6 +714,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[The Death of Elisha]] — 2 Kings 13:20–21; *they buried him*; *Elisha's tomb*; *touched Elisha's bones*.
 - [[Amaziah King of Judah]] — 2 Kings 14:16, 20, 22; brought back on horses; buried with his fathers, with no *slept*.
 - [[Azariah King of Judah]] — 2 Kings 15:7; *slept with his fathers; and they buried him with his fathers in David's city*.
+- [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

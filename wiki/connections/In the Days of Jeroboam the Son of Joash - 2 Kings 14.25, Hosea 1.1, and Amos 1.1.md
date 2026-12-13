@@ -64,3 +64,16 @@ Jeroboam *slept with his fathers* (14:29). The flag above stands. Kings attribut
 (15:12), not to Amos, and does not name Amos. Hosea's *All their kings have fallen* (Hosea 7:7) and *They have set up
 kings, but not by me* (8:4) are the prophets' view of the years that follow. Source: stored WEB 2 Kings 14:29; 15:8–12.
 WEB Amos 7:9–11; Hosea 7:7; 8:4 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### Jotham — Hosea 1:1, Micah 1:1, and 1 Chronicles 5:17
+
+[[Jotham King of Judah]] is the second of Hosea's four kings of Judah (Hosea 1:1), and the first of Micah's: *in the
+days of Jotham, Ahaz, and Hezekiah, kings of Judah* (Micah 1:1). Chronicles makes the same pairing as Hosea's heading,
+Jotham of Judah with Jeroboam of Israel: the Gadites *were listed by genealogies in the days of Jotham king of Judah,
+and in the days of Jeroboam king of Israel* (1 Chronicles 5:17). By Kings' numbers the two reigns do not meet:
+Jeroboam's forty-one years end before Azariah's thirty-eighth (14:23; 15:8), and Jotham reigns from Pekah's second year,
+after Azariah's fifty-second (15:27, 32). **Flagged** as a further instance of the tension this page records: the
+pairing in Hosea 1:1 and 1 Chronicles 5:17 against Kings' synchronisms. It is eased if Jotham's regency (15:5) is
+counted, which Kings does not date; recorded, not reconciled, and the co-regency reported, not adopted. Source: stored
+WEB 2 Kings 14:23; 15:5, 8, 27, 32. WEB Hosea 1:1; Micah 1:1; 1 Chronicles 5:17 checked at bible-api.com
+(`translation=web`), 2026-12-13.

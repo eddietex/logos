@@ -157,3 +157,15 @@ he made* (15:15), as Zimri's did (1 Kings 16:20). See
 Pekahiah's and Pekah's say *behold, they are written* (15:26, 31), as Zechariah's and Shallum's did. All three have *and
 all that he did*. Menahem's is followed by the only peaceful death of the run, *Menahem slept with his fathers* (15:22),
 without a burial; Pekahiah's and Pekah's follow their murders. Source: stored WEB 2 Kings 15:11–31.
+
+### 2 Kings 15:36 — Jotham, *which he did*
+
+In [[Jotham King of Judah]] the WLC has the shorter formula, *wəyeṯer diḇrê Yôṯām ʾăšer ʿāśâ*, *the rest of the acts of
+Jotham which he did*, without *wəḵol*. The WEB's *and all that he did* supplies it, though at 16:19 it prints the same
+shorter form as it stands, *the rest of the acts of Ahaz which he did*. In Kings the shorter form is in six verses (1
+Kings 16:27; 2 Kings 1:18; 14:15; 15:36; 16:19; 21:25), the form with *wəḵol* in nineteen. Chronicles cites *the book of
+the kings of Israel and Judah* for *all his wars, and his ways* (2 Chronicles 27:7). After the formula Kings sets one
+more sentence of the reign, *In those days, Yahweh began to send Rezin … and Pekah* (15:37), as it set Asa's diseased
+feet after his (1 Kings 15:23). See [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB 1
+Kings 15:23; 2 Kings 15:36–37; 16:19. WEB 2 Chronicles 27:7 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -23,7 +23,7 @@ Jerusalem*, after [[Zibiah]] *of Beersheba* (12:1).
 
 **What is not said.** Kings gives nothing else: not her father, not whether she saw her husband killed at Lachish
 (14:19), and not whether she outlived the son who was *a leper to the day of his death* (15:5). The next queen mother,
-Jotham's, is *Jerusha the daughter of Zadok* (15:33, stored WEB; not yet ingested).
+Jotham's, is [[Jerusha]], *the daughter of Zadok* (15:33), named by her father rather than her town.
 
 Source: stored WEB 2 Kings 12:1; 14:2, 19; 15:2, 5, 33. WEB 2 Chronicles 26:3 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma 3203 at 2 Kings
@@ -41,6 +41,7 @@ Source: stored WEB 2 Kings 12:1; 14:2, 19; 15:2, 5, 33. WEB 2 Chronicles 26:3 ch
 - [[Amaziah (son of Joash)]] — the king's father, and so her husband (15:1)
 - [[Jehoaddin]] — her husband's mother (14:2)
 - [[Jotham (son of Azariah)]] — her grandson (15:5, 7)
+- [[Jerusha]] — her son's wife, Jotham's mother (15:33)
 
 ## Themes associated
 - [[Kingship and Empire]] — the queen mother named in the frame (15:2)

@@ -1173,6 +1173,13 @@ does not connect the people's incense with the king's leprosy. See [[Azariah Kin
 [[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]]. Source: stored WEB 2 Kings 15:3–4. WEB 2
 Chronicles 26:16–18 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *The people still sacrificed and burned incense in the high places* — 2 Kings 15:35
+
+The same participles as under Azariah, *məzabbəḥîm ûməqaṭṭərîm* (15:4). Under the next king the subject changes: Ahaz
+himself *sacrificed and burned incense in the high places, on the hills, and under every green tree* (16:4). Beside the
+people's sacrifices Kings sets the king's building at Yahweh's house, *He built the upper gate* (15:35), with no word
+between them. See [[Jotham King of Judah]]. Source: stored WEB 2 Kings 15:4, 35; 16:4.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1482,6 +1489,7 @@ Chronicles 26:16–18 checked at bible-api.com (`translation=web`), 2026-12-13.
   on the wall.
 - [[Joash Repairs the Temple]] — 2 Kings 12:4, 16; the valuation money; the freewill gift; *the money for the trespass offerings, and the money for the sin offerings … was the priests'*.
 - [[Azariah King of Judah]] — 2 Kings 15:4; *the people still sacrificed and burned incense in the high places*.
+- [[Jotham King of Judah]] — 2 Kings 15:35; *the people still sacrificed and burned incense in the high places*.
 
 ## Related themes
 

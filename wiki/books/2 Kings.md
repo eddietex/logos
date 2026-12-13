@@ -604,6 +604,20 @@ place (15:30). The date given for that coup, *the twentieth year of Jotham*, is 
 (15:33) and Hoshea's own frame (17:1). See [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] and
 [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]].
 
+[[Jotham King of Judah]] (15:32–38) returns to Judah and to the regent of 15:5. [[Jotham (son of Azariah)]] begins *in
+the second year of Pekah*, at twenty-five, for sixteen years, with [[Jerusha]] *the daughter of Zadok* as his mother —
+named by her father after three queen mothers named by their towns — and is right *according to all that his father
+Uzziah had done*, the third king of Judah in succession measured by his father; *the high places were not taken away*,
+for the last time in Kings (15:32–35). His one deed is *He built the upper gate of Yahweh's house* (15:35), set beside
+the people's sacrifices with no word between. After the source formula comes an omen: *In those days, Yahweh began to
+send Rezin the king of Syria and Pekah the son of Remaliah against Judah* (15:37) — *Yahweh began*, in the narrator's
+voice, is in the WLC only here and at 10:32, of Hazael against Israel, and the causative *send* is otherwise used only
+of plagues. Kings gives no cause in a reign it judges right. He is buried *with his fathers in his father David's city*,
+and [[Ahaz (son of Jotham)]] reigns (15:38). Chronicles drops the high places and the war, adds *he didn't enter into
+Yahweh's temple*, Ophel, towers, and three years of Ammonite tribute, and ends *Jotham became mighty* (2 Chronicles 27).
+See [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]], [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]],
+and [[The Upper Gate]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -663,7 +677,7 @@ merge, or reorder them freely.
 - [x] [[Azariah King of Judah]] — 2 Kings 15:1–7
 - [x] [[Zechariah and Shallum]] — 2 Kings 15:8–16
 - [x] [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17–31
-- [ ] Jotham King of Judah — 2 Kings 15:32–38
+- [x] [[Jotham King of Judah]] — 2 Kings 15:32–38
 - [ ] Ahaz King of Judah — 2 Kings 16:1–20
 - [ ] The Fall of Samaria — 2 Kings 17:1–6
 - [ ] Why Israel Was Exiled — 2 Kings 17:7–23
@@ -690,7 +704,7 @@ merge, or reorder them freely.
 ## Key themes
 - [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
   6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18);
-  *Thus Jehu destroyed Baal out of Israel*; the golden calves kept (10:28–29); the house of Baal in Jerusalem broken down; Mattan killed (11:18); *the high places were not taken away* (12:3); *the Asherah also remained in Samaria* (13:6); *the high places were not taken away* (14:4); *the high places were not taken away* (15:4); *as his fathers had done*; *the sins of Jeroboam the son of Nebat* (15:9); *He didn't depart all his days* (15:18); the refrain for Pekahiah and Pekah (15:24, 28)
+  *Thus Jehu destroyed Baal out of Israel*; the golden calves kept (10:28–29); the house of Baal in Jerusalem broken down; Mattan killed (11:18); *the high places were not taken away* (12:3); *the Asherah also remained in Samaria* (13:6); *the high places were not taken away* (14:4); *the high places were not taken away* (15:4); *as his fathers had done*; *the sins of Jeroboam the son of Nebat* (15:9); *He didn't depart all his days* (15:18); the refrain for Pekahiah and Pekah (15:24, 28); *the high places were not taken away*, the last time (15:35)
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
   *his flesh was restored like the flesh of a little child* (5:3–14); *Will I recover from this sickness?* (8:8); *returned to be healed in Jezreel* (8:29)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
@@ -705,7 +719,7 @@ merge, or reorder them freely.
   *the dogs will eat Jezebel* (9:8–10); Ahab's son thrown on Naboth's plot (9:24–26); Jezebel thrown down; *the skull,
   the feet, and the palms of her hands* (9:33–37); seventy heads at the gate; *until he left him no one remaining*; the
   forty-two at Beth Eked (10:7–17);
-  the worshipers of Baal killed in his house; *Yahweh began to cut away parts of Israel* (10:25, 32); *Yahweh's anger burned against Israel, and he delivered them into the hand of Hazael* (13:3); *Yahweh struck the king*, with no cause given (15:5)
+  the worshipers of Baal killed in his house; *Yahweh began to cut away parts of Israel* (10:25, 32); *Yahweh's anger burned against Israel, and he delivered them into the hand of Hazael* (13:3); *Yahweh struck the king*, with no cause given (15:5); *Yahweh began to send*, with no cause given in a reign judged right (15:37)
 - [[Vengeance]] — *that I may avenge the blood of my servants the prophets* (9:7); *see my zeal for Yahweh* (10:16)
 - [[Righteousness]] — *You are righteous*, said over two heaps of heads; *Is your heart right?* (10:9, 15)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
@@ -718,13 +732,13 @@ merge, or reorder them freely.
   treason, Ahaziah!*; an accession dated after a burial (9:14–29); *We will not make any man king*; a dynasty ended by
   letter (10:1–17);
   *to the fourth generation*; *all his might*; twenty-eight years (10:30, 34–36); a queen with no frame; the hidden heir crowned, anointed, and acclaimed, *Long live the king!*; *He sat on the
-  throne of the kings* (11:3, 12, 19); forty years; *all his days in which Jehoiada the priest instructed him*; *Why don't you repair the damage to the house?* (12:1–7); a king who pays Hazael rather than fights; killed by his servants; the son succeeds (12:17–21); two northern frames dated by one king of Judah, and not adding up; *his might*; *Jeroboam sat on his throne* (13:1–13); *yet not like David … according to all that Joash his father had done*; a king taken alive; a second closing; *all the people of Judah took Azariah* (14:3, 13–16, 21); forty-one years; *by the hand of Jeroboam*; *slept with his fathers, even with the kings of Israel* (14:23–29); fifty-two years; *Jotham, the king's son was over the household, judging the people of the land* (15:2, 5); six months and a month; *killed him, and reigned in his place*, twice (15:8–14); *to confirm the kingdom in his hand*, with Pul's hand (15:19); Pekahiah killed by his captain in the fortress of the king's house; Hoshea's conspiracy (15:25, 30)
+  throne of the kings* (11:3, 12, 19); forty years; *all his days in which Jehoiada the priest instructed him*; *Why don't you repair the damage to the house?* (12:1–7); a king who pays Hazael rather than fights; killed by his servants; the son succeeds (12:17–21); two northern frames dated by one king of Judah, and not adding up; *his might*; *Jeroboam sat on his throne* (13:1–13); *yet not like David … according to all that Joash his father had done*; a king taken alive; a second closing; *all the people of Judah took Azariah* (14:3, 13–16, 21); forty-one years; *by the hand of Jeroboam*; *slept with his fathers, even with the kings of Israel* (14:23–29); fifty-two years; *Jotham, the king's son was over the household, judging the people of the land* (15:2, 5); six months and a month; *killed him, and reigned in his place*, twice (15:8–14); *to confirm the kingdom in his hand*, with Pul's hand (15:19); Pekahiah killed by his captain in the fortress of the king's house; Hoshea's conspiracy (15:25, 30); the regent reigns in his own name sixteen years; *according to all that his father Uzziah had done*; the queen mother named by her father (15:32–34)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
-  against Hazael, *the Syrians wounded Joram* (8:28); Gath taken; *set his face to go up to Jerusalem*; bought off (12:17–18); *fifty horsemen, and ten chariots, and ten thousand footmen*; *like the dust in threshing* (13:7); *until you have consumed them*; Moabite bands; *recovered the cities of Israel* (13:17–25); ten thousand in the Valley of Salt; Sela *by war*; *let us look one another in the face*; Beth Shemesh; *each man fled to his tent*; the wall broken (14:7–13); *his might, how he fought, and how he recovered Damascus, and Hamath* (14:28); Tiphsah struck *because they didn't open*; its pregnant women ripped up (15:16); Tiglath Pileser *came and took* the north and Gilead (15:29)
+  against Hazael, *the Syrians wounded Joram* (8:28); Gath taken; *set his face to go up to Jerusalem*; bought off (12:17–18); *fifty horsemen, and ten chariots, and ten thousand footmen*; *like the dust in threshing* (13:7); *until you have consumed them*; Moabite bands; *recovered the cities of Israel* (13:17–25); ten thousand in the Valley of Salt; Sela *by war*; *let us look one another in the face*; Beth Shemesh; *each man fled to his tent*; the wall broken (14:7–13); *his might, how he fought, and how he recovered Damascus, and Hamath* (14:28); Tiphsah struck *because they didn't open*; its pregnant women ripped up (15:16); Tiglath Pileser *came and took* the north and Gilead (15:29); *Yahweh began to send Rezin … and Pekah … against Judah* (15:37)
 - [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6); *all the great things that Elisha has done* (8:4); the arrows; *as soon as the man touched Elisha's bones, he revived* (13:15–21)
-- [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27); *the money for the trespass offerings, and the money for the sin offerings … was the priests'* (12:16); *the people still sacrificed and burned incense in the high places* (15:4)
+- [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27); *the money for the trespass offerings, and the money for the sin offerings … was the priests'* (12:16); *the people still sacrificed and burned incense in the high places* (15:4); *the people still sacrificed and burned incense in the high places*, under Jotham (15:35)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
   master! For it was borrowed* (6:5); *all their women who were with child* (15:16)
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
@@ -750,7 +764,7 @@ merge, or reorder them freely.
 - [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14); *a leper, as white
   as snow* (5:27); four lepers at the gate (7:3); *a leper to the day of his death, and lived in a separate house* (15:5)
 - [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15);
-  the king of Syria inquires of Yahweh (8:8); Edom revolts *from under the hand of Judah* (8:20–22); the king of Syria at Gath and at Jerusalem (12:17–18); *Pul the king of Assyria came against the land* (15:19); Tiglath Pileser (15:29)
+  the king of Syria inquires of Yahweh (8:8); Edom revolts *from under the hand of Judah* (8:20–22); the king of Syria at Gath and at Jerusalem (12:17–18); *Pul the king of Assyria came against the land* (15:19); Tiglath Pileser (15:29); Rezin the king of Syria, sent by Yahweh against Judah (15:37)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
   the city* (6:19); *He told me that you would surely recover* (8:14);
@@ -775,13 +789,13 @@ merge, or reorder them freely.
 - [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18); *in the way of Ahab's house* (8:27); *the sins of the house of Jeroboam* (13:2, 6, 11); *he didn't depart from all the sins of Jeroboam the son of Nebat* (14:24)
 - [[Light and Darkness]] — *a lamp for his children always* (8:19)
 - [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24); *bury her; for she is a king's
-  daughter*; *so that they won't say, "This is Jezebel"* (9:34–37); *buried him with his fathers in David's city*, with no *slept* (12:21); *buried in Samaria with the kings of Israel* (13:13); *Elisha died, and they buried him*; *Elisha's tomb* (13:20–21); *brought him on horses*; *with his fathers in David's city*, with no *slept* (14:20); *slept with his fathers; and they buried him with his fathers in David's city* (15:7)
+  daughter*; *so that they won't say, "This is Jezebel"* (9:34–37); *buried him with his fathers in David's city*, with no *slept* (12:21); *buried in Samaria with the kings of Israel* (13:13); *Elisha died, and they buried him*; *Elisha's tomb* (13:20–21); *brought him on horses*; *with his fathers in David's city*, with no *slept* (14:20); *slept with his fathers; and they buried him with his fathers in David's city* (15:7); *buried with his fathers in his father David's city* (15:38)
 - [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
 - [[Law and Obedience]] — *Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31); *written in the book of the law of Moses*; Deuteronomy 24:16 quoted (14:6)
 - [[Priesthood]] — *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; officers over the house (11:9–18); *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'* (12:2–16)
 - [[Sabbath]] — *who come in on the Sabbath … who go out on the Sabbath* (11:5–9)
 - [[Adoption]] — Jehosheba hides and keeps her nephew (11:2–3)
-- [[The Dwelling of God]] — *repair the damage to the house*; the chest *beside the altar*; no new vessels made (12:4–14); the treasures of Yahweh's house sent to Hazael (12:18); the vessels of Yahweh's house taken to Samaria (14:14)
+- [[The Dwelling of God]] — *repair the damage to the house*; the chest *beside the altar*; no new vessels made (12:4–14); the treasures of Yahweh's house sent to Hazael (12:18); the vessels of Yahweh's house taken to Samaria (14:14); *He built the upper gate of Yahweh's house* (15:35)
 - [[Integrity]] — *they didn't demand an accounting … for they dealt faithfully* (12:15)
 - [[Redemption]] — *Yahweh gave Israel a savior*, unnamed; *out from under the hand of the Syrians* (13:5); *he saved them by the hand of Jeroboam the son of Joash* (14:27)
 - [[Favor and Grace]] — *Yahweh was gracious to them* (13:23)
@@ -902,7 +916,7 @@ merge, or reorder them freely.
 - [[Abraham]], [[Isaac]], and [[Jacob]] — *his covenant with Abraham, Isaac, and Jacob* (13:23)
 - [[Jehoaddin]] — *His mother's name was Jehoaddin of Jerusalem* (14:2)
 - [[Moses]] — *the book of the law of Moses* (14:6)
-- [[Azariah (son of Amaziah)]] — made king at sixteen by *all the people of Judah*; builds Elath (14:21–22); fifty-two years; right, as his father; *Yahweh struck the king*; a leper in a separate house; buried in David's city (15:1–7); his thirty-ninth, fiftieth, and fifty-second years date Menahem, Pekahiah, and Pekah (15:17, 23, 27)
+- [[Azariah (son of Amaziah)]] — made king at sixteen by *all the people of Judah*; builds Elath (14:21–22); fifty-two years; right, as his father; *Yahweh struck the king*; a leper in a separate house; buried in David's city (15:1–7); his thirty-ninth, fiftieth, and fifty-second years date Menahem, Pekahiah, and Pekah (15:17, 23, 27); *Uzziah*, by whom his son is measured (15:32, 34)
 - [[Jonah (person)]] — *his servant Jonah the son of Amittai, the prophet, who was from Gath Hepher* (14:25)
 - [[Zechariah (son of Jeroboam)]] — *Zechariah his son reigned in his place* (14:29); six months; evil, *as his fathers had done*; killed by Shallum before the people; *So it came to pass* (15:8–12)
 - [[Shallum (son of Jabesh)]] — conspires against Zechariah and kills him; reigns a month; killed by Menahem; *his
@@ -910,13 +924,16 @@ merge, or reorder them freely.
 - [[Menahem]] — *the son of Gadi*; goes up from Tirzah and kills Shallum; strikes Tiphsah and rips up its pregnant women
   (15:14–16); ten years; evil *all his days*; pays Pul a thousand talents *to confirm the kingdom in his hand*; dies in peace (15:17–22)
 - [[Pekahiah]] — *Pekahiah his son reigned in his place*; two years; killed by his captain in the fortress of the king's house (15:22–26)
-- [[Pekah]] — *the son of Remaliah, his captain*; kills Pekahiah with fifty Gileadites; twenty years; killed by Hoshea (15:25–31)
+- [[Pekah]] — *the son of Remaliah, his captain*; kills Pekahiah with fifty Gileadites; twenty years; killed by Hoshea (15:25–31); his second year dates Jotham's accession; sent with Rezin against Judah (15:32, 37)
 - [[Pul (king of Assyria)]] — *came against the land*; paid a thousand talents; *turned back* (15:19–20)
 - [[Tiglath Pileser]] — *came and took* the north and Gilead; *carried them captive to Assyria* (15:29)
 - [[Hoshea (son of Elah)]] — *made a conspiracy against Pekah*, killed him, and reigned in his place (15:30)
 - [[Naphtali]] — *all the land of Naphtali*, taken (15:29)
 - [[Jecoliah]] — *His mother's name was Jecoliah of Jerusalem* (15:2)
-- [[Jotham (son of Azariah)]] — *the king's son*, over the household, judging the people of the land; reigns in his father's place (15:5, 7); *the twentieth year of Jotham*, flagged (15:30)
+- [[Jotham (son of Azariah)]] — *the king's son*, over the household, judging the people of the land; reigns in his father's place (15:5, 7); *the twentieth year of Jotham*, flagged (15:30); sixteen years from Pekah's second; right, as his father; the high places left; builds the upper gate of Yahweh's house; buried in his father David's city (15:32–38)
+- [[Jerusha]] — *the daughter of Zadok*, Jotham's mother (15:33)
+- [[Rezin (king of Syria)]] — sent by Yahweh with Pekah against Judah (15:37)
+- [[Ahaz (son of Jotham)]] — *Ahaz his son reigned in his place* (15:38)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1); *the bands of the Moabites invaded the land* (13:20)
@@ -933,7 +950,7 @@ merge, or reorder them freely.
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
 - [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2); whose bands stop raiding (6:23); whose army
-  besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15); *the Syrians wounded Joram* (8:28–29); its king Hazael at Gath and paid off from Jerusalem (12:17–18); Hazael and Ben Hadad oppress Israel *continually*; *out from under the hand of the Syrians* (13:3–7); *the arrow of victory over Syria*; the cities recovered (13:17–25)
+  besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15); *the Syrians wounded Joram* (8:28–29); its king Hazael at Gath and paid off from Jerusalem (12:17–18); Hazael and Ben Hadad oppress Israel *continually*; *out from under the hand of the Syrians* (13:3–7); *the arrow of victory over Syria*; the cities recovered (13:17–25); *Rezin the king of Syria*, sent against Judah (15:37)
 - [[Dothan]] — *Behold, he is in Dothan*; surrounded by night (6:13–14)
 - [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
   water* (6:2–6); the end of the Syrians' trail (7:15);
@@ -947,14 +964,14 @@ merge, or reorder them freely.
 - [[Zair]] — where Jehoram crosses against Edom (8:21)
 - [[Libnah (city)]] — revolts *at the same time* (8:22)
 - [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26); Ahaziah
-  carried there dead (9:28); *the city was quiet* (11:20); *he reigned forty years in Jerusalem*; Yahweh's house repaired (12:1–16); *Hazael set his face to go up to Jerusalem*; *he went away from Jerusalem* (12:17–18); the wall broken from the gate of Ephraim to the corner gate; the conspiracy; Amaziah buried (14:13, 19–20); *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem* (15:2)
+  carried there dead (9:28); *the city was quiet* (11:20); *he reigned forty years in Jerusalem*; Yahweh's house repaired (12:1–16); *Hazael set his face to go up to Jerusalem*; *he went away from Jerusalem* (12:17–18); the wall broken from the gate of Ephraim to the corner gate; the conspiracy; Amaziah buried (14:13, 19–20); *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem* (15:2); *he reigned sixteen years in Jerusalem*; the upper gate of Yahweh's house (15:33, 35)
 - [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13);
   *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
   Jezreel* (9:10); the watchman on the tower; Naboth's land, where Joram is shot (9:15–26); the gate, the window, and
   the wall; *the plot of Jezreel*, where Jezebel's body is left (9:30–37); two heaps of heads at its gate; the rest of
   Ahab's house struck (10:6–11)
-- [[Zion]] — *David's city*, where Jehoram is buried (8:24); Ahaziah buried *in David's city* (9:28); Joash buried *with his fathers in David's city* (12:21); Amaziah buried *in David's city* (14:20); Azariah buried *with his fathers in David's city* (15:7)
+- [[Zion]] — *David's city*, where Jehoram is buried (8:24); Ahaziah buried *in David's city* (9:28); Joash buried *with his fathers in David's city* (12:21); Amaziah buried *in David's city* (14:20); Azariah buried *with his fathers in David's city* (15:7); Jotham buried *with his fathers in his father David's city* (15:38)
 - [[The Garden House]] — *the way of the garden house*, Ahaziah's flight (9:27)
 - [[The Ascent of Gur]] — where Ahaziah is struck (9:27)
 - [[Ibleam]] — *which is by Ibleam* (9:27)
@@ -985,3 +1002,4 @@ merge, or reorder them freely.
 - [[Ijon]], [[Abel Beth Maacah]], [[Janoah (Naphtali)]], [[Kedesh]], [[Hazor]], and [[Galilee]] — taken by Tiglath Pileser (15:29)
 - [[Gilead]] — *fifty men of the Gileadites* (15:25); taken by Tiglath Pileser (15:29)
 - [[Argob]] — *with Argob and Arieh*, a man's name (15:25)
+- [[The Upper Gate]] — *He built the upper gate of Yahweh's house* (15:35)

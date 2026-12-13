@@ -1837,6 +1837,16 @@ and is killed by [[Hoshea (son of Elah)]], who *made a conspiracy* (15:30). A ki
 Assyria's pleasure. See [[Menahem, Pekahiah, and Pekah]] and [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]. Source: stored WEB 2 Kings 15:17–31.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *According to all that his father Uzziah had done* — 2 Kings 15:32–38
+
+The regent of 15:5 reigns in his own name: [[Jotham (son of Azariah)]] begins in Pekah's second year and reigns sixteen
+years (15:32–33). His verdict is his father's, and he is the third king of Judah in succession measured by his father
+and not by David (14:3; 15:3, 34); David returns as the measure only with Hezekiah (18:3). His mother is named by her
+father, *Jerusha the daughter of Zadok* (15:33), after three queen mothers named by their towns. Kings gives him one
+deed, a gate of Yahweh's house, and one omen, *Yahweh began to send* two kings against Judah (15:35, 37). See
+[[Jotham King of Judah]] and [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB 2 Kings 14:3;
+15:3, 5, 32–38; 18:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2225,6 +2235,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Azariah King of Judah]] — 2 Kings 15:1–7; fifty-two years; the king a leper in a separate house; the king's son over the household and judging.
 - [[Zechariah and Shallum]] — 2 Kings 15:8–15; six months and a month; two kings killed in Samaria; the end of Jehu's house.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17–31; Menahem's kingdom confirmed by Pul's hand; Pekahiah killed by his captain; Pekah by Hoshea.
+- [[Jotham King of Judah]] — 2 Kings 15:32–38; the regent reigns sixteen years; measured by his father; the upper gate; Rezin and Pekah sent.
 
 ## Related themes
 

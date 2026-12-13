@@ -166,3 +166,14 @@ of his disease, not by a conspiracy. Chronicles puts the grave *in the field of 
 they said, "He is a leper"* (2 Chronicles 26:23); flagged on [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]].
 Source: stored WEB 2 Kings 12:21; 14:20; 15:7. WEB 2 Chronicles 26:23 checked at bible-api.com (`translation=web`),
 2026-12-13.
+
+### 2 Kings 15:38 — Jotham, in the city of David his father
+
+[[Jotham King of Judah]] has the full closing, with *his father* added to David: *Jotham slept with his fathers, and was
+buried with his fathers in his father David's city* (15:38). With *with his fathers* and *in the city of David his
+father* together, the burial is in the WLC only for Asa (1 Kings 15:24), Jehoshaphat (22:51, WEB 22:50), and Jotham;
+Solomon has *his father David's city* without *with his fathers* (11:43). The *father* of the phrase is the dynasty's
+founder, to whom it was said, *When your days are fulfilled, and you sleep with your fathers, I will set up your
+offspring after you* (2 Samuel 7:12). Chronicles has *they buried him in David's city* (2 Chronicles 27:9). Source:
+stored WEB 2 Samuel 7:12; 1 Kings 11:43; 15:24; 22:50; 2 Kings 15:38. WEB 2 Chronicles 27:9 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

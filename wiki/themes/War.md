@@ -1578,6 +1578,15 @@ the land of Naphtali* (15:29). The north lost in a verse, with no battle describ
 fighting; the first two towns are those Ben Hadad struck for Asa (1 Kings 15:20). See [[Menahem, Pekahiah, and Pekah]] and
 [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings 15:29.
 
+### *Yahweh began to send Rezin … and Pekah* — 2 Kings 15:37
+
+War against Judah is announced as Yahweh's sending a reign before it is fought: *In those days, Yahweh began to send
+Rezin the king of Syria and Pekah the son of Remaliah against Judah* (15:37). The siege comes under Ahaz, and fails:
+*They besieged Ahaz, but could not overcome him* (16:5). Chronicles gives Jotham no war but the one he wins, against the
+Ammonites, *and prevailed against them* (2 Chronicles 27:5). See [[Jotham King of Judah]] and
+[[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]. Source: stored WEB 2 Kings 15:37; 16:5. WEB 2 Chronicles 27:5
+checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1878,6 +1887,7 @@ fighting; the first two towns are those Ben Hadad struck for Asa (1 Kings 15:20)
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:28; *his might, how he fought*; Damascus and Hamath recovered.
 - [[Zechariah and Shallum]] — 2 Kings 15:16; Tiphsah struck *because they didn't open*.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the north and Gilead taken by Tiglath Pileser.
+- [[Jotham King of Judah]] — 2 Kings 15:37; *Yahweh began to send Rezin the king of Syria and Pekah … against Judah*.
 
 ## Related themes
 

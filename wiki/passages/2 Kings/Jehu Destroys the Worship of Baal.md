@@ -313,6 +313,7 @@ well* names *Ahab's house*, not the house of Baal (10:30).
   Isaiah 1:13; Jeremiah 9:2–4; 41:5–7; Hosea 1:4; 12:3; Psalm 78:9–10; Ezekiel 39:17; Nehemiah 12:43; 2 Chronicles
   23:17 *(WEB checked)*
 - [[Zechariah and Shallum]] (15:8–12) — the fourth generation, and the promise quoted at its end
+- [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]] — *Yahweh began to cut away parts of Israel* (10:32), and its pair in Jotham's reign
 
 ## Notes
 

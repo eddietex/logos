@@ -119,6 +119,18 @@ Kings 15:11; 22:43; 2 Kings 12:2, 18; 14:3; 15:3, 34. Hebrew WLC (OpenScriptures
 In [[Azariah King of Judah]] the verdict keeps the second of Amaziah's two measures and drops the first: *He did that
 which was right in Yahweh's eyes, according to all that his father Amaziah had done* (15:3). David is not named. Amaziah
 was measured *not like David* and *according to all that Joash his father had done* (14:3); his son is measured by him,
-and so at one remove short of David. Jotham will be measured by Azariah (15:34). Chronicles' verdict is the same
+and so at one remove short of David. Jotham is measured by Azariah (15:34; below). Chronicles' verdict is the same
 sentence (2 Chronicles 26:4). Source: stored WEB 2 Kings 14:3; 15:3, 34. WEB 2 Chronicles 26:4 checked at bible-api.com
 (`translation=web`), 2026-12-13.
+
+### 2 Kings 15:34 — Jotham, measured by Uzziah
+
+In [[Jotham King of Judah]] the measure is passed down again: *He did according to all that his father Uzziah had done*
+(15:34). *Kəḵōl ʾăšer-ʿāśâ ʿUzziyyāhû ʾāḇîw ʿāśâ*, with the verb before and after the name, is in the WLC only here and
+in Amaziah's verdict (14:3). Three kings of Judah in succession — Amaziah, Azariah, Jotham — are measured by their
+fathers, and David is not named; he returns with Hezekiah, *according to all that David his father had done* (18:3).
+Between them Ahaz breaks the chain: *He didn't do that which was right in Yahweh his God's eyes, like David his father*
+(16:2). Chronicles keeps the sentence and adds *However he didn't enter into Yahweh's temple* (2 Chronicles 27:2): the
+son follows the father except where the father fell (26:16). Source: stored WEB 2 Kings 14:3; 15:3, 34; 16:2; 18:3. WEB
+2 Chronicles 26:16; 27:2 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-13.

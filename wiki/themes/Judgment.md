@@ -1566,6 +1566,17 @@ incense altar (2 Chronicles 26:16–20) — and the difference is **flagged**, r
 12:17; 2 Kings 15:3–5. WEB 2 Chronicles 26:16–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Yahweh began to send* — 2 Kings 15:37
+
+*Hēḥēl YHWH ləhašlîaḥ*: in the WLC *Yahweh began* in the narrator's voice is only here and at 10:32, where Hazael cut
+away Israel's land, and the causative of *send* is otherwise used only of plagues — flies, wild animals, famine (Exodus
+8:21; Leviticus 26:22; Ezekiel 14:13; Amos 8:11). As with his father's leprosy (15:5), Kings gives no cause in a reign
+it judges right (15:34). Chronicles tells the war under Ahaz and gives it one, *because they had forsaken Yahweh* (2
+Chronicles 28:6); recorded as a difference of placement, not flagged as a contradiction. See [[Jotham King of Judah]]
+and [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]. Source: stored WEB Exodus 8:21; Leviticus 26:22; 2 Kings
+10:32; 15:5, 34, 37. WEB 2 Chronicles 28:6; Ezekiel 14:13; Amos 8:11 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2060,6 +2071,7 @@ incense altar (2 Chronicles 26:16–20) — and the difference is **flagged**, r
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:25, 32–33; the worshipers of Baal struck; *Yahweh began to cut away parts of Israel*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3; *Yahweh's anger burned against Israel, and he delivered them into the hand*.
 - [[Azariah King of Judah]] — 2 Kings 15:5; *Yahweh struck the king*, with no cause given.
+- [[Jotham King of Judah]] — 2 Kings 15:37; *Yahweh began to send*, with no cause given.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -58,6 +58,16 @@ Three more northern accessions are dated by him: Menahem's in his thirty-ninth y
 agree; the problem with 15:8 against chapter 14 stands (flagged on [[Zechariah and Shallum]]). Hoshea's coup is dated
 *in the twentieth year of Jotham the son of Uzziah* (15:30), the patronymic using his other name. See [[Menahem, Pekahiah, and Pekah]]. Source: stored WEB 2 Kings 15:2, 17–30.
 
+### *According to all that his father Uzziah had done* — 2 Kings 15:32–34
+
+In his son's frame he is *Uzziah* twice: *Jotham the son of Uzziah king of Judah began to reign* (15:32), and *He did
+according to all that his father Uzziah had done* (15:34). Kings uses *Azariah* in his own frame and *Uzziah* in the
+frames of others (15:13, 30, 32, 34). He becomes the measure of his son as Amaziah was his (15:3), the third generation
+in succession measured by the father. Chronicles' verdict on the son adds what the father did not keep: *However he
+didn't enter into Yahweh's temple* (2 Chronicles 27:2; 26:16). See [[Jotham King of Judah]] and
+[[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB 2 Kings 15:3, 13, 30, 32–34. WEB 2
+Chronicles 26:16; 27:2 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Timeline / key events
 - Made king at sixteen by *all the people of Judah* after his father's murder — 2 Kings 14:21, [[Amaziah King of Judah]]
 - Builds Elath and restores it to Judah — 2 Kings 14:22, [[Amaziah King of Judah]]
@@ -65,6 +75,7 @@ agree; the problem with 15:8 against chapter 14 stands (flagged on [[Zechariah a
 - Struck by Yahweh with leprosy to the day of his death; lives in a separate house; Jotham over the household — 2 Kings 15:5, [[Azariah King of Judah]]
 - Sleeps with his fathers; buried in David's city; Jotham reigns — 2 Kings 15:7, [[Azariah King of Judah]]
 - Menahem's, Pekahiah's, and Pekah's accessions dated by his thirty-ninth, fiftieth, and fifty-second years — 2 Kings 15:17, 23, 27
+- The measure of his son's reign, as *Uzziah* — 2 Kings 15:32–34, [[Jotham King of Judah]]
 
 ## Appears in
 - [[Amaziah King of Judah]] — 2 Kings 14:21–22; *All the people of Judah took Azariah*; *He built Elath*.
@@ -77,6 +88,8 @@ agree; the problem with 15:8 against chapter 14 stands (flagged on [[Zechariah a
 - [[Zechariah and Shallum]] — 2 Kings 15:8, 13; *Azariah king of Judah*, and the first *Uzziah king of Judah* in Kings,
   in the synchronisms of Zechariah and Shallum.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17, 23, 27, 30; the synchronisms
+- [[Jotham King of Judah]] — 2 Kings 15:32, 34; *Jotham the son of Uzziah*; *according to all that his father Uzziah had done*.
+- [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]
 
 ## Related people
 - [[Amaziah (son of Joash)]] — his father (14:21)
@@ -85,6 +98,8 @@ agree; the problem with 15:8 against chapter 14 stands (flagged on [[Zechariah a
 - [[Jeroboam (son of Joash)]] — king of Israel through most of his reign (14:23; 15:1)
 - [[Jecoliah]] — his mother (15:2)
 - [[Jotham (son of Azariah)]] — his son; over the household while he is a leper; reigns in his place (15:5, 7)
+- [[Jerusha]] — Jotham's mother, and so his wife (15:33)
+- [[Ahaz (son of Jotham)]] — his grandson (15:38)
 
 ## Themes associated
 - [[Kingship and Empire]] — made king by the people (14:21)

@@ -423,6 +423,15 @@ gate, at the valley gate, and at the turning of the wall*, and engines on them (
 [[Azariah King of Judah]] and [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB 2 Kings 14:2;
 15:1–7. WEB 2 Chronicles 26:9, 15 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *He reigned sixteen years in Jerusalem* — 2 Kings 15:32–38
+
+Jotham *reigned sixteen years in Jerusalem* (15:33), and the one deed Kings gives him is in the city: *He built the
+upper gate of Yahweh's house* (15:35). Chronicles adds *he built much on the wall of Ophel* (2 Chronicles 27:3). In his
+days *Yahweh began to send Rezin the king of Syria and Pekah the son of Remaliah against Judah* (15:37); under his son
+they *came up to Jerusalem to wage war* and besieged it, *but could not overcome him* (16:5; Isaiah 7:1). See
+[[Jotham King of Judah]] and [[The Upper Gate]]. Source: stored WEB 2 Kings 15:33–37; 16:5. WEB 2 Chronicles 27:3;
+Isaiah 7:1 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -512,6 +521,7 @@ gate, at the valley gate, and at the turning of the wall*, and engines on them (
   treasures taken; the conspiracy.
 - [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]
 - [[Azariah King of Judah]] — 2 Kings 15:2; *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem*.
+- [[Jotham King of Judah]] — 2 Kings 15:33, 35; *he reigned sixteen years in Jerusalem*; *the upper gate of Yahweh's house*.
 
 ## Related places
 
@@ -523,6 +533,7 @@ gate, at the valley gate, and at the turning of the wall*, and engines on them (
 - [[Tirzah (city)]] — paired measures of the beloved's beauty (Song 6:4).
 - [[House of Baal (Jerusalem)]] — the temple of Baal in the city (2 Kings 11:18)
 - [[The Gate of Ephraim]] and [[The Corner Gate]] — gates in its wall (2 Kings 14:13)
+- [[The Upper Gate]] — a gate of Yahweh's house, built by Jotham (2 Kings 15:35)
 
 ## Events here
 
@@ -589,3 +600,4 @@ gate, at the valley gate, and at the turning of the wall*, and engines on them (
   [[Amaziah King of Judah]]
 - Azariah reigns fifty-two years; struck with leprosy, he lives in a separate house while Jotham judges the people —
   2 Kings 15:1–7, [[Azariah King of Judah]]
+- Jotham reigns sixteen years and builds the upper gate of Yahweh's house — 2 Kings 15:32–38, [[Jotham King of Judah]]

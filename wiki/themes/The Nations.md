@@ -1025,6 +1025,14 @@ same years, describes Israel's side: *Ephraim went to Assyria, and sent to king 
 lovers for himself* (8:9). See [[Menahem, Pekahiah, and Pekah]] and [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 2 Kings 15:17–31. WEB 1
 Chronicles 5:26; Hosea 5:13; 8:9 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Rezin the king of Syria* — 2 Kings 15:37
+
+After Assyria's first entry (15:19–29), Syria returns: *Yahweh began to send Rezin the king of Syria and Pekah the son
+of Remaliah against Judah* (15:37). The king of Syria is set beside the king of Israel as one instrument sent by Yahweh,
+as Hazael was against Israel (10:32; 13:3). Isaiah names the alliance *Syria, Ephraim, and the son of Remaliah* (Isaiah
+7:5). See [[Rezin (king of Syria)]] and [[Jotham King of Judah]]. Source: stored WEB 2 Kings 10:32; 13:3; 15:19–29, 37.
+WEB Isaiah 7:5 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1420,6 +1428,7 @@ Chronicles 5:26; Hosea 5:13; 8:9 checked at bible-api.com (`translation=web`), 2
 - [[Jehoram King of Judah]] — 2 Kings 8:20–22; Edom *made a king over themselves*, free *to this day*.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–18; the king of Syria at Gath and at Jerusalem.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20, 29; Pul paid; Tiglath Pileser takes the north and deports its people.
+- [[Jotham King of Judah]] — 2 Kings 15:37; Rezin the king of Syria, sent by Yahweh against Judah.
 
 ## Related themes
 

@@ -987,6 +987,16 @@ which closes the refrain in the WLC only here (15:18) — Pekahiah (15:24), and 
 verdicts distinguishes the kings. See [[Menahem, Pekahiah, and Pekah]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 15:17–31. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *However the high places were not taken away* — 2 Kings 15:35
+
+The last time Kings says it, word for word as under Joash, Amaziah, and Azariah (12:3; 14:4; 15:4). The next king of
+Judah *sacrificed and burned incense in the high places* himself (16:4), and the one after him *removed the high places*
+(18:4). Chronicles replaces the clause with a sentence of the same shape, *However he didn't enter into Yahweh's temple.
+The people still acted corruptly* (2 Chronicles 27:2). See [[Jotham King of Judah]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 2 Kings 12:3; 14:4; 15:4,
+35; 16:4; 18:4. WEB 2 Chronicles 27:2 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1183,6 +1193,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Azariah King of Judah]] — 2 Kings 15:4; *the high places were not taken away*.
 - [[Zechariah and Shallum]] — 2 Kings 15:9; *as his fathers had done*; *the sins of Jeroboam the son of Nebat*.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:18, 24, 28; the refrain three times; *all his days*.
+- [[Jotham King of Judah]] — 2 Kings 15:35; *the high places were not taken away*, the last time.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any
