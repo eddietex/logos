@@ -78,3 +78,14 @@ side, by the city that sheltered him, at a woman's counsel. Joab had himself rec
 *on Abimelech's head* (11:21; Judges 9:53); see
 [[A Woman on the Wall - Judges 9.53, 2 Samuel 11.21, and 20.21-22]]. Source: stored WEB Judges 9:53; 2 Samuel 11:21;
 20:21–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Kings 10:6–9 now ingested
+
+[[The Slaughter of Ahab's House]] settles what the table above recalled. Jehu's order is written and explicit: *take the
+heads of the men who are your master's sons, and come to me to Jezreel by tomorrow this time* (10:6); and his words over
+the heaps are *You are righteous. Behold, I conspired against my master and killed him, but who killed all these?*
+(10:9). The WEB's second *killed* is *hikkâ*, *struck* (WLC). The recalled wording above stands; the citations are now
+stored WEB. *Ṣibbur*, *heap*, is in the WLC only at 10:8. Where David's answer to the bringers of a head was to execute
+them (2 Samuel 4:12), Jehu's is to call the onlookers *righteous* and name Yahweh's word as the cause (10:9–10); the
+bringers are not mentioned again. Source: stored WEB 2 Samuel 4:12; 2 Kings 10:6–10. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

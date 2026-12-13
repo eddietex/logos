@@ -108,6 +108,8 @@ descends from this Phinehas. See [[Hannah Asks Yahweh for a Son]].
 - [[Baal Peor and the Zeal of Phinehas]] — Numbers 25:1–18.
 
 - [[The Heads of the Fathers' Houses]] — Exodus 6:25; **the last name in the list**
+- [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]] — *jealous for his God* (Numbers 25:13),
+  the phrase Elijah and Jehu use of themselves
 
 ## Related people
 

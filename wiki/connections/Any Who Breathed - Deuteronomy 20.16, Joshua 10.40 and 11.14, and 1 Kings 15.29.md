@@ -69,3 +69,16 @@ Kings 15:29) is used of one child: the widow of Zarephath's son was sick *until 
 Joshua and 1 Kings 15 no breath is left because a sword has taken it; at Zarephath the breath goes and the *nep̄eš* is
 given back (17:22). See [[The Widow of Zarephath]]. Source: stored WEB Joshua 11:11; 1 Kings 15:29; 17:17, 22. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 10:11 — *no one remaining*, from the conquest to Jezreel
+
+Joshua 10:40 in the table joins *nəšāmâ* to another word of the conquest, *śārîḏ*, *survivor*: *lōʾ hišʾîr śārîḏ*, *he
+left no one remaining*. The hiphil of *šāʾar* with *śārîḏ* is in the WLC in twelve verses. Eleven are the conquest:
+Sihon and Og (Numbers 21:35; Deuteronomy 2:34; 3:3), Ai (Joshua 8:22), Makkedah, Libnah, Gezer, Hebron, Debir, and the
+south (Joshua 10:28, 30, 33, 37, 39, 40), and the northern kings (11:8). The twelfth is Jehu in Jezreel: *Jehu struck all
+that remained of Ahab's house in Jezreel, with all his great men, his familiar friends, and his priests, until he left
+him no one remaining* (*ʿaḏ-biltî hišʾîr-lô śārîḏ*, 2 Kings 10:11). Like Baasha's *any who breathed* (1 Kings 15:29), it
+turns the conquest's phrase on an Israelite house, and adds the court — friends and priests — to the dynasty. Kings
+does not call it *ḥērem*. See [[The Slaughter of Ahab's House]]. Source: stored WEB Numbers 21:35; Deuteronomy 2:34; 3:3;
+Joshua 8:22; 10:28–40; 11:8; 2 Kings 10:11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: lemmas 7604
+(hiphil) and 8300 together in the twelve verses listed.

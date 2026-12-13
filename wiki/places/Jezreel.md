@@ -95,6 +95,8 @@ of Israel is lying there wounded (8:29) as the oracle is spoken. See [[Jehu Anoi
 - [[Jehu Anointed King]] — 2 Kings 9:10; *the dogs will eat Jezebel on the plot of ground of Jezreel*.
 - [[The Death of Jezebel]] — 2 Kings 9:30–37; the gate, the window, the wall; *the plot of Jezreel*; *the field on
   Jezreel's land*.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:1–11; Jehu writes from it; the seventy heads laid in two heaps at its
+  gate; the rest of Ahab's house struck there.
 
 ### *On Naboth the Jezreelite's land* — 2 Kings 9:14–26
 
@@ -119,6 +121,19 @@ Naboth's vineyard here (1 Kings 21:1); by the end of the chapter Ahab's son and 
 town's ground. See [[The Death of Jezebel]]. Source: stored WEB 1 Kings 21:1, 23; 2 Kings 9:10, 16, 30–37. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Two heaps at the entrance of the gate* — 2 Kings 10:1–11
+
+Jehu stays in Jezreel and writes to Samaria. The *rulers of Jezreel* to whom the letters go are in Samaria (10:1) —
+whether officers of this town who had gone to the capital, or a reading to be corrected, is not settled (flagged on
+[[The Slaughter of Ahab's House]]). The second letter summons the heads *to me to Jezreel by tomorrow this time*
+(10:6), and the baskets come *to him to Jezreel* (10:7). He has them laid *in two heaps at the entrance of the gate
+until the morning* (10:8) — the gate he entered the day before under Jezebel's window (9:31) — and in the morning
+tells the people, *You are righteous* (10:9). Then *Jehu struck all that remained of Ahab's house in Jezreel, with all
+his great men, his familiar friends, and his priests, until he left him no one remaining* (10:11). Hosea's word on the
+house of Jehu, *I will avenge the blood of Jezreel* (Hosea 1:4, WEB checked), names the town without naming which of
+its killings. Source: stored WEB 2 Kings 9:31; 10:1–11. WEB Hosea 1:4 checked at bible-api.com (`translation=web`),
+2026-12-12.
+
 ## Related places
 - [[The Jordan]] — see the same tribal register.
 - [[The Valley of Jezreel]] — the plain named for it
@@ -129,6 +144,7 @@ town's ground. See [[The Death of Jezebel]]. Source: stored WEB 1 Kings 21:1, 23
 - [[Samaria]] — Ahab's capital; *Ahab king of Samaria* has a palace in Jezreel (1 Kings 21:1, 18)
 - [[Ramoth]] — Ramoth Gilead, from which Joram returns wounded (2 Kings 8:29)
 - [[The Garden House]] — the road Ahaziah flees by from it (2 Kings 9:27)
+- [[Beth Eked]] — on Jehu's road from it to Samaria (2 Kings 10:12)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
@@ -148,3 +164,5 @@ town's ground. See [[The Death of Jezebel]]. Source: stored WEB 1 Kings 21:1, 23
 - Jezebel looks down from a window as Jehu enters the gate; thrown down, her blood on the wall; Jehu eats; her body
   found as the skull, the feet, and the palms of the hands, the word fulfilled *on the plot of Jezreel* — 2 Kings
   9:30–37, [[The Death of Jezebel]]
+- The seventy heads of Ahab's sons brought in baskets and laid in two heaps at the gate; *You are righteous*; the rest
+  of Ahab's house, his great men, friends, and priests struck — 2 Kings 10:6–11, [[The Slaughter of Ahab's House]]

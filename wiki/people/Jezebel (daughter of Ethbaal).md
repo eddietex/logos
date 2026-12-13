@@ -166,6 +166,17 @@ gave her time to repent* (Revelation 2:20–23, WEB checked). See [[The Death of
 Kings 16:9–18, 31; 21:2–23; 2 Kings 9:22–37. WEB Jeremiah 4:30; Revelation 2:20–23 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The children of the queen* — 2 Kings 10:6, 13
+
+The day after her death she is spoken of twice without her name. Jehu's second letter to Samaria sets the deadline she
+once set Elijah, *by tomorrow this time* (*kāʿēṯ māḥār*, 10:6; 1 Kings 19:2), and the heads of her husband's sons come
+to Jezreel in it. On the road, Ahaziah's kinsmen are *going down to greet the children of the king and the children of
+the queen* (*ûḇənê haggəḇîrâ*, 10:13): the title of the king's mother, in the WLC used of Israel's court only here, and
+she is the only woman it can mean. They have not heard that she is dead. See [[The Slaughter of Ahab's House]],
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]], and
+[[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]. Source: stored WEB 1 Kings 19:2; 2 Kings 9:33;
+10:6, 13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
@@ -184,6 +195,8 @@ Kings 16:9–18, 31; 21:2–23; 2 Kings 9:22–37. WEB Jeremiah 4:30; Revelation
 - Paints her eyes and looks down from a window; greets Jehu as *Zimri, you murderer of your master*; thrown down by
   her eunuchs at his word and trampled; *this cursed woman … a king's daughter*; found as the skull, the feet, and the
   palms of the hands; the word named as Elijah's — 2 Kings 9:30–37, [[The Death of Jezebel]]
+- Not named; *the queen*, whose children Ahaziah's kin go down to greet the day after her death — 2 Kings 10:13,
+  [[The Slaughter of Ahab's House]]
 
 ## Appears in
 
@@ -217,6 +230,8 @@ Kings 16:9–18, 31; 21:2–23; 2 Kings 9:22–37. WEB Jeremiah 4:30; Revelation
 - [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]
 - [[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]]
 - [[That Woman Jezebel - 2 Kings 9.30-37 and Revelation 2.20-23]]
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:6, 13; *by tomorrow this time*; *the children of the queen*.
+- [[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]
 
 ## Related people
 

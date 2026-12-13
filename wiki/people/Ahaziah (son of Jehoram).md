@@ -76,6 +76,18 @@ Ahead, not yet ingested: his brothers, forty-two men, killed at the shearing hou
 reign (11:1–3). Source: stored WEB 2 Kings 8:25–29; 9:16–29; 10:13–14; 11:1–3; 23:29–30. WEB 2 Chronicles 22:7–9 checked
 at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *We are the brothers of Ahaziah* — 2 Kings 10:4, 13–14
+
+Dead, he is one of *the two kings* who *didn't stand before* Jehu (10:4), and the elders of Samaria cite him as the
+reason they will not fight. His kinsmen, *the brothers of Ahaziah*, forty-two of them, are on the road from Judah *going
+down to greet the children of the king and the children of the queen*, not knowing that the king and the queen are dead;
+Jehu has them taken alive and slaughtered at the pit of [[Beth Eked]] (10:13–14). If *brothers* is meant strictly they
+were Athaliah's sons, Ahab's grandsons through a daughter (8:26). Chronicles calls them *the sons of the brothers of
+Ahaziah* and says his brothers were already dead (2 Chronicles 21:17; 22:1, 8, WEB checked) — flagged on
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]. See [[The Slaughter of Ahab's House]]. Source:
+stored WEB 2 Kings 8:26; 10:4, 13–14. WEB 2 Chronicles 21:17; 22:1, 8 checked at bible-api.com (`translation=web`),
+2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoram — 2 Kings 8:24, [[Jehoram King of Judah]]
@@ -84,6 +96,8 @@ at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures mor
 - In Jezreel when Jehu rides in; drives out with Joram; flees by the way of the garden house; struck at the ascent of
   Gur by Ibleam; dies at Megiddo; carried to Jerusalem and buried in David's city; a second accession date — 2 Kings
   9:16–29, [[Jehu Kills Joram and Ahaziah]]
+- One of *the two kings* who did not stand; his forty-two kinsmen slaughtered at Beth Eked on their way to greet the
+  royal house — 2 Kings 10:4, 13–14, [[The Slaughter of Ahab's House]]
 
 ## Appears in
 
@@ -97,6 +111,8 @@ at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures mor
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:16, 21, 23, 27–29; *This is treason, Ahaziah!*; *He fled to Megiddo, and
   died there*; *In the eleventh year of Joram*.
 - [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:4, 13–14; *the two kings*; *the brothers of Ahaziah*.
+- [[Slaughtered at the Pit - 2 Kings 10.14 and Jeremiah 41.7]]
 
 ## Related people
 

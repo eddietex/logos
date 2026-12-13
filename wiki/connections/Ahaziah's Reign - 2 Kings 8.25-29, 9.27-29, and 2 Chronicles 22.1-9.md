@@ -104,3 +104,15 @@ closes the story in the place where the frame's close should be. The flag on the
 also [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB 2
 Kings 8:25; 9:14–29; 10:12–14. WEB 2 Chronicles 22:7–9 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 10:12–14 now ingested — the kinsmen
+
+[[The Slaughter of Ahab's House]] gives Kings' account of the kin: *the brothers of Ahaziah*, *going down to greet the
+children of the king and the children of the queen*, met by Jehu at [[Beth Eked]], taken alive, and slaughtered at its
+pit, *forty-two men* (10:13–14). Chronicles has *the princes of Judah and the sons of the brothers of Ahaziah, serving
+Ahaziah* (22:8), and has already said that raiders carried off Jehoram's sons *so that there was no son left him,
+except Jehoahaz, the youngest* (21:17), and *had slain all the oldest* (22:1). By Chronicles, then, Ahaziah had no
+living brothers to go down to Jezreel. Flagged, not reconciled: Kings' *brothers* against Chronicles' *sons of the
+brothers*, with Chronicles' own account of the brothers' deaths. *ʾĀḥ* can mean *kinsman* (reported as the usual
+harmonization, not adopted). The order of the two deaths remains flagged above. Source: stored WEB 2 Kings 10:12–14.
+WEB 2 Chronicles 21:17; 22:1, 8 checked at bible-api.com (`translation=web`), 2026-12-12.

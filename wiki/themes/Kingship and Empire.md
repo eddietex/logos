@@ -1711,6 +1711,18 @@ and the formula that should have opened his reign is placed after his burial, wi
 [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB 2 Kings
 9:14–29.
 
+### *We will not make any man king* — 2 Kings 10:1–17
+
+A dynasty ends by correspondence. Samaria has the heirs, *chariots and horses, a fortified city also, and armor*, and
+Jehu's first letter invites its leaders to *set him on his father's throne, and fight for your master's house* (10:2–3).
+They reckon by what they have seen — *the two kings didn't stand before him* — and answer *We are your servants … We
+will not make any man king* (10:4–5). The palace officer, *he who was over the household*, the office of Ahishar and
+Obadiah (1 Kings 4:6; 18:3), signs the submission. The second letter turns the guardians of the princes into their
+killers (10:6–7). Then the court is purged, *his great men, his familiar friends, and his priests* (10:11), and the
+royal kin of Judah are killed on the road (10:13–14). See [[The Slaughter of Ahab's House]] and
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 4:6; 18:3; 2 Kings
+10:1–14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2085,6 +2097,8 @@ and the formula that should have opened his reign is placed after his burial, wi
 - [[Jehu Anointed King]] — 2 Kings 9:1–13; a king anointed in an inner room and acclaimed by the army, *Jehu is king*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–29; two kings killed in one day; *This is treason, Ahaziah!*; a king
   of Judah's accession dated after his burial.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; *We will not make any man king*; the heirs killed by their
+  guardians; the court purged.
 
 ## Related themes
 

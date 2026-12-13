@@ -129,3 +129,10 @@ question, *Who is on my side? Who?* (9:32). At Mahanaim the watchman's *Is it we
 18:29, 32); at Jezreel the mother does not ask after her son at all. See
 [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]. Source: stored WEB 2 Samuel 18:29, 32; 2 Kings
 9:17–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 10:13 now ingested — *to the peace of* the dead
+
+The word comes back once more the next day, in [[The Slaughter of Ahab's House]], from men who have not heard: Ahaziah's
+kinsmen are going down *lišlôm*, *to the peace of*, *to greet*, *the children of the king and the children of the queen*
+(10:13). Joram and Jezebel are dead (9:24, 33). Jehu answers with *Take them alive!* (10:14). Source: stored WEB 2 Kings
+9:24, 33; 10:13–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

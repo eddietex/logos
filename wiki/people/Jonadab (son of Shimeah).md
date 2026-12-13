@@ -29,7 +29,7 @@ only is dead; for by the appointment of Absalom this has been determined from th
 (13:32–33, stored WEB), and *Behold, the king's sons are coming! It is as your servant said* (13:35). He knew.
 
 **Name.** *Yônāḏāḇ* (13:3, 32, 35) and *Yəhônāḏāḇ* (13:5), WLC; the long form carries the divine name. The qualifier
-keeps him apart from *Jonadab* (or *Jehonadab*) *the son of Rechab*, Jehu's ally and the Rechabites' ancestor (2 Kings
+keeps him apart from [[Jehonadab (son of Rechab)]], Jehu's ally and the Rechabites' ancestor (2 Kings
 10:15; Jeremiah 35:6, WEB checked).
 
 Source: stored WEB Genesis 41:33, 39; 1 Samuel 16:9; 2 Samuel 13:3–6, 32–35; 14:2. WEB 1 Chronicles 2:13; 2 Kings 10:15;
@@ -66,6 +66,7 @@ Source: stored WEB 1 Samuel 25:25; 2 Samuel 13:30–35. Hebrew WLC (OpenScriptur
 - [[Tamar (daughter of David)]] — his cousin
 - [[Absalom]] — his cousin, whose intent he knows (13:32)
 - [[Jonathan (son of Shimeah)]] — by the shared father, his brother; kills the six-fingered man of Gath (2 Samuel 21:21)
+- [[Jehonadab (son of Rechab)]] — the same name, Jehu's ally; not connected by the text
 
 ## Themes associated
 - [[Wisdom]]

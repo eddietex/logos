@@ -39029,3 +39029,93 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Psalm 83:9–10; 141:6; Isaiah 54:11; 63:3; Jeremiah 4:30; 8:2; 9:22; 16:4; 25:33;
 Ezekiel 23:40; 1 Chronicles 10:10; 29:2; Revelation 2:20–23 checked at bible-api.com; nothing fetched into `raw/` this
 run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 10.1-17 — The Slaughter of Ahab's House
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 10:1–17.
+Created [[The Slaughter of Ahab's House]]. WLC checks: qal participle of *ʾāman* (539) only Numbers 11:12; Ruth 4:16;
+2 Samuel 4:4; 2 Kings 10:1, 5; Esther 2:7; Isaiah 49:23; *kāʿēṯ māḥār* (6256 with 4279) only Exodus 9:18; Joshua 11:6;
+1 Samuel 9:16; 20:12; 1 Kings 19:2; 20:6; 2 Kings 7:1, 18; 10:6; *ṣibbur* (6652) only 2 Kings 10:8; *dûḏ* (1731) in six
+verses; *šāḥaṭ* (7819) in seventy verses, with *bôr* only 2 Kings 10:14; Jeremiah 41:7, with *tāp̄aś* (8610) only 1 Kings
+18:40; 2 Kings 10:14, with *bənê* and *meleḵ* only 2 Kings 10:7; Jeremiah 39:6; 52:10; *tāp̄aś* with *ḥay* only Joshua
+8:23; 1 Samuel 15:8; 1 Kings 20:18; 2 Kings 7:12; 10:14; hiphil *šāʾar* with *śārîḏ* only Numbers 21:35; Deuteronomy
+2:34; 3:3; Joshua 8:22; 10:28, 30, 33, 37, 39, 40; 11:8; 2 Kings 10:11; pual participle of *yāḏaʿ* in eight verses;
+*kōhēn* with Ahab only 2 Kings 10:11; *Bêṯ-ʿēqeḏ* (1044) only 2 Kings 10:12, 14; *qānāʾ* + *lə-* with Yahweh or God only
+Numbers 25:13; 1 Kings 19:10, 14; *qinʾâ* + *laYHWH* only 2 Kings 10:16; *ṭôḇ* with *yāšār* in fifteen verses;
+*ʿăḇāḏeyḵā ʾănaḥnû* in ten; *ṣaddîq* with *ʾattem* in fourteen; *lēḇāḇ* with *yāšār* in six; hiphil *ʿālâ* with
+*merkāḇâ* only 1 Kings 20:33; 2 Kings 10:15; 2 Chronicles 1:17; hiphil *rāḵaḇ* with *reḵeḇ* only 2 Kings 10:16; 2
+Chronicles 35:24; *bērēḵ* with *liqrāʾṯ* only Numbers 24:1; 2 Samuel 6:20; 2 Kings 10:15; Jehonadab spelled 3082 and
+3122; Hosea 1:4's verb *pāqaḏ*.
+
+New: person [[Jehonadab (son of Rechab)]]; place [[Beth Eked]]; connections
+[[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]] (`verbal-parallel`),
+[[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]] (`phrase`),
+[[Slaughtered at the Pit - 2 Kings 10.14 and Jeremiah 41.7]] (`verbal-parallel`),
+[[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]] (`verbal-parallel`), and
+[[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]] (`parallel`). No new themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Judgment, Vengeance,
+and Kingship and Empire extended, Righteousness added; key people Elijah the Tishbite, Jehoram (son of Ahab), Ahaziah
+(son of Jehoram), Jehu (son of Nimshi), Ahab (son of Omri), and Jezebel (daughter of Ethbaal) extended, Jehonadab added;
+key places Samaria and Jezreel extended, Beth Eked added); people [[Jehu (son of Nimshi)]] (the "ahead" paragraph
+replaced by a section; a new "ahead" for 10:18–36), [[Ahab (son of Omri)]], [[Ahaziah (son of Jehoram)]],
+[[Jehoram (son of Ahab)]], [[Elijah the Tishbite]], and [[Jezebel (daughter of Ethbaal)]] (a section each);
+[[Phinehas (son of Eleazar)]] (appears-in line); [[Rechab (son of Rimmon)]] (the *recalled, not checked* note on the
+other Rechab replaced by a link); [[Jonadab (son of Shimeah)]] (the plain-text name linked; related person added);
+places [[Samaria]] and [[Jezreel]] (a section each); themes [[Judgment]], [[Prophecy and Vision]],
+[[Kingship and Empire]], [[Righteousness]], and [[Vengeance]] (a section and key passage each); connections
+[[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]],
+[[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]] (its *recalled, not
+checked* citations of 10:6, 9 now stored WEB),
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]],
+[[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]],
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]],
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]],
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]],
+[[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]],
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]],
+[[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]], and
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]] (a section each). Indexes:
+[[books/index|Books]] (2 Kings 24 / 58); people (Ahab, Ahaziah (son of Jehoram), Elijah in A–E; Jehu, Jehoram (son of
+Ahab), Jezebel, Jonadab (son of Shimeah) in F–M, Jehonadab new in F–M; Phinehas (son of Eleazar) and Rechab (son of
+Rimmon) in N–Z); places (Samaria, Jezreel; Beth Eked new); themes (the five above); connections (By Tomorrow new in A–C,
+Jonadab new in I–N, Seized and Slaughtered and Slaughtered at the Pit new in O–S, Zeal for Yahweh new in T–Z; the twelve
+above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 650 passages, 610 people, 695 places,
+88 themes, 1419 connections).
+
+Judgment calls: boundary kept as planned, 10:1–17 — Ahab's seventy sons to *all who remained to Ahab in Samaria*,
+closed by the fulfilment formula; the Beth Eked killing (10:12–14) kept inside, as it lies on the road between the two
+strikes; 10:18 turns to Baal's worshipers. Title kept from the plan; no collision. Jehonadab's page qualified by his
+patronymic and filed under the Kings spelling, *Jehonadab*, with *Jonadab* (Jeremiah's WEB spelling) as an alias; his
+father Rechab given no page (named only as father and ancestor). *Bêṯ-ʿēqeḏ* filed as a place named [[Beth Eked]],
+as the WLC treats it, though the WEB translates it. No pages for the seventy sons, the guardians and elders, the two
+officers, Ahab's great men, friends, and priests, or the forty-two: unnamed, one act each. *The queen* (10:13) filed
+on Jezebel as the evident referent. [[Athaliah (daughter of Ahab)]] not revised: not named in the pericope; noted on
+Ahab's page as next. [[Ahishar]] and [[Obadiah (steward of Ahab)]] not revised: the office is named, not the men.
+[[God]] not revised, following the practice of the 2 Kings ingests so far. Themes chosen: Judgment, Prophecy and
+Vision, Kingship and Empire, Righteousness, Vengeance. Kept on the passage page rather than given connection pages:
+*hāʾōmənîm*; *haṭṭôḇ wəhayyāšār*; *ʿăḇāḏeyḵā ʾănaḥnû* and the Gibeonites; *ṣibbur*; *dûḏîm*; *məyuddāʿîm*; Ahab's
+chariot and Ben Hadad (1 Kings 20:33).
+
+Contradiction flagged and corrected in the open: none against existing pages. The *Head Brought to the King* page had
+cited 2 Kings 10:6, 9 as *recalled, not checked*; its wording is confirmed against the stored WEB, and noted in a new
+section. Recorded, not resolved: *the rulers of Jezreel* addressed in Samaria (10:1); Kings' *brothers of Ahaziah*
+(10:13) against Chronicles' *sons of the brothers* and its account of the brothers' deaths (2 Chronicles 21:17; 22:1,
+8), carried on the *Ahaziah's Reign* page with its existing flag on the order of the deaths; Jehu's *who killed all
+these?* (10:9) beside his written order (10:6); the forty-two killed outside the terms of Elijah's sentence on Ahab's
+males.
+
+Flagged, recorded, and left open: how many of the seventy were sons and how many grandsons; whether the first letter
+was meant; whose priests were killed (10:11); why Ahaziah's kin had not heard; where Beth Eked was; why Jehonadab came.
+Reported, not adopted: ancient versions reading *the city* or *Samaria* for *Jezreel* at 10:1; *the heads of the men*
+(10:6) as deliberately ambiguous between heads and chiefs; Ahab's priests as Baal's; *ʾāḥ* as *kinsman* to harmonize
+with Chronicles; *ʿēqeḏ* as *binding*; Jehonadab already known for the Rechabite rule in Jehu's day.
+
+WEB and WLC agree in versification for 10:1–17; no Ketiv/Qere noted in the verses. Translation notes on the passage
+page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 21:17; 22:1, 7–9; Jeremiah 24:1–2; 35:1–19; 39:6; 41:4–9; 52:10; Hosea
+1:4; 1 Chronicles 2:55 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
+(baseline 50 not-yet-started book pages).

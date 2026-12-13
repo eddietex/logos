@@ -98,8 +98,33 @@ quotation of 9:26. Twice in one day the man who carries out the word is the one 
 [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB Exodus 32:26; 1 Kings 16:9–18; 21:23; 2 Kings
 9:25–37; 10:6, 9–10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
-**Ahead — not yet ingested.** Ahab's seventy sons (10:1–11); *I conspired against my master and killed him* (10:9);
-Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the blood of Jezreel on the house of Jehu*
+### *Come with me, and see my zeal for Yahweh* — 2 Kings 10:1–17
+
+He takes Samaria without going there. Two letters to the men raising Ahab's seventy sons: the first dares them to crown
+one and *fight for your master's house* (10:2–3); the second, after they answer *We are your servants … We will not
+make any man king* (10:5), asks for *the heads of the men who are your master's sons … by tomorrow this time* (10:6) —
+*If you are on my side*, the window's question in writing, and the deadline Jezebel once sent Elijah (1 Kings 19:2).
+The heads come in baskets, and he has them laid *in two heaps at the entrance of the gate until the morning* (10:8). In
+the morning he tells the people *You are righteous*, owns one killing and disowns seventy — *I conspired against my
+master and killed him, but who killed all these?* — and names the cause as the word *which Yahweh spoke concerning
+Ahab's house … by his servant Elijah*, of which *nothing will fall to the earth* (10:9–10). Then he strikes all that is
+left of Ahab's house in Jezreel, *his great men, his familiar friends, and his priests, until he left him no one
+remaining* (10:11) — the conquest's phrase for Sihon, Og, and the cities of Canaan.
+
+On the road he meets forty-two kinsmen of Ahaziah of Judah, going down *to greet* the royal house: *Take them alive!*;
+they are slaughtered at the pit of [[Beth Eked]] (10:12–14), with the two verbs Elijah used at Kishon (1 Kings 18:40).
+Then [[Jehonadab (son of Rechab)]]: *Is your heart right, as my heart is with your heart?*, a hand, and a seat in the
+chariot, *Come with me, and see my zeal for Yahweh* (10:15–16) — a man's zeal *for* Yahweh, a phrase otherwise used by
+Elijah of himself and by Yahweh of Phinehas. In Samaria he *struck all who remained to Ahab … until he had destroyed
+him, according to Yahweh's word, which he spoke to Elijah* (10:17). The chapter's verdict on him is still ahead. See
+[[The Slaughter of Ahab's House]], [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]],
+[[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]], and
+[[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]. Source: stored WEB Numbers 25:11–13; 1 Kings
+18:40; 19:2, 10, 14; 2 Kings 9:32; 10:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+**Ahead — not yet ingested.** The assembly for Baal and its slaughter (10:18–28); *you have done well … your descendants
+shall sit on the throne of Israel to the fourth generation*, and *Jehu took no heed to walk in the law of Yahweh … with
+all his heart* (10:30–31); twenty-eight years (10:36); Hosea's *I will avenge the blood of Jezreel on the house of Jehu*
 (Hosea 1:4, WEB checked).
 
 ## Timeline / key events
@@ -112,6 +137,9 @@ Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the
   Yahweh's word*; has Ahaziah of Judah struck in flight — 2 Kings 9:14–27, [[Jehu Kills Joram and Ahaziah]]
 - Called *Zimri* by Jezebel at the window; *Who is on my side?*; has her thrown down and tramples her; eats and drinks;
   orders her burial, and names the word as Elijah's — 2 Kings 9:30–37, [[The Death of Jezebel]]
+- Writes to Samaria; the seventy heads brought in baskets and laid at the gate; *You are righteous … who killed all
+  these?*; strikes the rest of Ahab's house in Jezreel; slaughters Ahaziah's forty-two kinsmen at Beth Eked; takes
+  Jehonadab into his chariot; destroys what remains to Ahab in Samaria — 2 Kings 10:1–17, [[The Slaughter of Ahab's House]]
 
 ## Appears in
 
@@ -138,6 +166,15 @@ Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the
   woman*; *This is Yahweh's word, which he spoke by his servant Elijah the Tishbite*.
 - [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]
 - [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; *If you are on my side*; *Lay them in two heaps*; *You are
+  righteous*; *Take them alive!*; *Is your heart right?*; *see my zeal for Yahweh*.
+- [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]]
+- [[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]]
+- [[Slaughtered at the Pit - 2 Kings 10.14 and Jeremiah 41.7]]
+- [[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]
+- [[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]]
+- [[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]]
+- [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]
 
 ## Related people
 
@@ -157,6 +194,8 @@ Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the
 - [[Ahaziah (son of Jehoram)]] — king of Judah, whom he has struck in flight (9:27)
 - [[Naboth the Jezreelite]] — on whose plot he throws Joram's body, quoting *the blood of Naboth, and the blood of his
   sons* (9:25–26)
+- [[Jehonadab (son of Rechab)]] — who comes to meet him; taken into his chariot to see his zeal (10:15–16)
+- [[Phinehas (son of Eleazar)]] — *jealous for his God* (Numbers 25:13), the zeal Jehu claims (10:16)
 
 ## Themes associated
 
@@ -165,3 +204,4 @@ Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the
 - [[Judgment]]
 - [[Vengeance]]
 - [[Retribution]]
+- [[Righteousness]]

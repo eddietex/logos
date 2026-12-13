@@ -313,6 +313,19 @@ as Ahab did, and turns his hands as Ahab told his driver to (9:23–24; 1 Kings 
 [[Jehu Kills Joram and Ahaziah]] and [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB
 1 Kings 18:44–45; 21:29; 22:34; 2 Kings 9:16–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Now Ahab had seventy sons in Samaria* — 2 Kings 10:1–17
+
+His house ends in two days, by letter and on the road. *Ahab had seventy sons in Samaria* (10:1) — sons and grandsons,
+the text does not divide them — and the men raising them, at Jehu's second letter, slaughter all seventy and send the
+heads to Jezreel (10:6–7). Jehu then strikes *all that remained of Ahab's house in Jezreel, with all his great men, his
+familiar friends, and his priests* (10:11), and in Samaria *all who remained to Ahab … until he had destroyed him,
+according to Yahweh's word, which he spoke to Elijah* (10:17). *His priests*: in the WLC *kōhēn* and Ahab stand in one
+verse only here; whose priests they were is not said. The evil Ahab's humbling had moved to *his son's day* (1 Kings
+21:29) is done to the last man, in the conquest's words, *until he left him no one remaining* (10:11). His daughter
+Athaliah's house in Judah is the one branch untouched; her turn is next (11:1, not yet ingested). See
+[[The Slaughter of Ahab's House]] and [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]]. Source: stored WEB
+1 Kings 21:21, 29; 2 Kings 8:18, 26; 10:1–17; 11:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -346,6 +359,8 @@ as Ahab did, and turns his hands as Ahab told his driver to (9:23–24; 1 Kings 
   [[Jehu Anointed King]]
 - His son Joram shot by Jehu, once his rider, and thrown on Naboth's plot; *Yahweh laid this burden on him* — 2 Kings
   9:16–26, [[Jehu Kills Joram and Ahaziah]]
+- His seventy sons slaughtered in Samaria and their heads laid at Jezreel's gate; all that remained of his house, his
+  great men, friends, and priests struck in Jezreel and Samaria — 2 Kings 10:1–17, [[The Slaughter of Ahab's House]]
 
 ## Appears in
 
@@ -420,6 +435,9 @@ as Ahab did, and turns his hands as Ahab told his driver to (9:23–24; 1 Kings 
 - [[Jehu Anointed King]] — 2 Kings 9:7–9; *your master Ahab's house*; *the whole house of Ahab will perish*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:25–26; *when you and I rode together after Ahab his father, Yahweh laid
   this burden on him*.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; *Ahab had seventy sons*; *Ahab's house*; *all who remained to
+  Ahab*.
+- [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]]
 
 ## Related people
 

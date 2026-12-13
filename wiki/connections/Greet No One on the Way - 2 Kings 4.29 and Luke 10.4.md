@@ -45,3 +45,12 @@ door.
 Sources: stored WEB 1 Samuel 13:10; 2 Kings 4:26–31; 10:15. WEB Luke 4:25–27; 9:54; 10:1–5, 17 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-12: 1288 with 3808 and 6030 only 2 Kings 4:29. Luke's Greek not checked.
+
+### 2 Kings 10:15 now ingested
+
+The greeting cited above, Jehu's of Jehonadab, is on [[The Slaughter of Ahab's House]]: *he met Jehonadab the son of
+Rechab coming to meet him. He greeted him* (*wayəḇārəḵēhû*, 10:15). Jehu is on an errand too, *until he had destroyed
+him* (10:17), and he does stop on the way — once to kill Ahaziah's kin, who were going down *to greet* (*lišlôm*,
+10:13), and once to greet. *Bērēḵ* with *liqrāʾṯô*, *to meet him*, is in the WLC only at Numbers 24:1, 2 Samuel 6:20, and
+here. See [[Jehonadab (son of Rechab)]]. Source: stored WEB 2 Kings 10:13–17. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-12.

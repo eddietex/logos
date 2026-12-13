@@ -1523,6 +1523,19 @@ her name: *so that they won't say, "This is Jezebel"* (9:37). The burial is orde
 [[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]]. Source: stored
 WEB 1 Kings 21:23; 2 Kings 9:10, 30–37.
 
+### *Until he left him no one remaining* — 2 Kings 10:1–17
+
+The sentence on Ahab's house (1 Kings 21:21–22, 29; 2 Kings 9:7–10) is carried out in full. The seventy sons are
+slaughtered by their own guardians at Jehu's letter (10:6–7); *all that remained of Ahab's house in Jezreel, with all his
+great men, his familiar friends, and his priests* are struck *until he left him no one remaining* — *śārîḏ*, the
+conquest's word for Sihon, Og, and the cities of Canaan (10:11; Numbers 21:35; Joshua 10:28–40) — and in Samaria *all
+who remained to Ahab … until he had destroyed him, according to Yahweh's word* (10:17). The judgment passes beyond the
+sentence's terms on the road: forty-two kinsmen of Judah's king, not of Ahab's house by the male line, are slaughtered at
+Beth Eked (10:13–14), and the narrator does not say this was commanded. See [[The Slaughter of Ahab's House]],
+[[Any Who Breathed - Deuteronomy 20.16, Joshua 10.40 and 11.14, and 1 Kings 15.29]], and
+[[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]]. Source: stored WEB Numbers 21:35; Joshua 10:28–40; 1 Kings
+21:21–22, 29; 2 Kings 9:7–10; 10:1–17.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2012,6 +2025,8 @@ WEB 1 Kings 21:23; 2 Kings 9:10, 30–37.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:24–27; Ahab's son thrown on Naboth's plot, *according to Yahweh's word*.
 - [[The Death of Jezebel]] — 2 Kings 9:30–37; Jezebel thrown down and trampled; *the dogs will eat the flesh of
   Jezebel*; *so that they won't say, "This is Jezebel"*.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; Ahab's seventy sons, his court, and *all who remained to Ahab*
+  destroyed; forty-two of Judah's kin slaughtered at Beth Eked.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

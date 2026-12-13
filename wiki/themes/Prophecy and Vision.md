@@ -770,6 +770,18 @@ record before (9:26, 36–37); the narrator neither corrects nor confirms him. R
 [[The Death of Jezebel]]. Source: stored WEB 1 Kings 21:23; 2 Kings 9:10, 25–26, 36–37; 10:10. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Nothing will fall to the earth of Yahweh's word* — 2 Kings 10:10, 17
+
+Jehu says over the heaps of heads, *Know now that nothing will fall to the earth of Yahweh's word, which Yahweh spoke
+concerning Ahab's house. For Yahweh has done that which he spoke by his servant Elijah* (10:10) — the idiom of Joshua
+21:45 and 1 Kings 8:56 for good words kept, said by the man who carried out the evil one. The narrator says it again in
+his own voice: *according to Yahweh's word, which he spoke to Elijah* (10:17). *By* Elijah in Jehu's mouth, *to*
+Elijah in the narrator's. The deadline Jezebel once set the prophet, *by tomorrow about this time* (1 Kings 19:2),
+returns in Jehu's letter (10:6). See [[The Slaughter of Ahab's House]],
+[[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]], and
+[[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]. Source: stored WEB Joshua 21:45; 1 Kings 8:56;
+19:2; 2 Kings 10:6, 10, 17.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1088,6 +1100,8 @@ record before (9:26, 36–37); the narrator neither corrects nor confirms him. R
   and fulfilled *according to Yahweh's word*.
 - [[The Death of Jezebel]] — 2 Kings 9:36–37; *This is Yahweh's word, which he spoke by his servant Elijah the
   Tishbite*; the word quoted in a longer form than 1 Kings 21:23.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:10, 17; *nothing will fall to the earth of Yahweh's word*; *according
+  to Yahweh's word, which he spoke to Elijah*.
 
 ## Related themes
 

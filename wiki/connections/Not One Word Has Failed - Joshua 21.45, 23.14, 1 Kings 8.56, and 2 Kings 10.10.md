@@ -64,3 +64,13 @@ and worship them* (9:6). Kings sets the good word (8:56) and the evil (9:9) elev
 assembly and Yahweh's answer. See
 [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]. Source: stored WEB Joshua
 23:15–16; 1 Kings 8:56; 9:6–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 2 Kings 10:10 now ingested — the idiom over two heaps of heads
+
+In [[The Slaughter of Ahab's House]] Jehu says the line in the morning, standing at the gate of Jezreel beside the
+heads of Ahab's seventy sons: *Know now that nothing will fall to the earth of Yahweh's word, which Yahweh spoke
+concerning Ahab's house. For Yahweh has done that which he spoke by his servant Elijah* (10:10). It is the only use in
+the table spoken by the agent of the fulfilment, and the only one said of a word of judgment rather than of good. It
+also answers his own question in the verse before — *who killed all these?* (10:9) — by naming Yahweh's word and not
+the men who had done it at his letter's order (10:6–7). The narrator repeats the claim in his own voice a few verses on,
+*according to Yahweh's word, which he spoke to Elijah* (10:17). Source: stored WEB 2 Kings 10:6–10, 17.

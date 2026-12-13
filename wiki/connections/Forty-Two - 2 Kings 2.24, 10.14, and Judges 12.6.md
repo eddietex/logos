@@ -44,3 +44,13 @@ and is not joined here. See [[Judgment]] and [[Elisha]].
 Sources: stored WEB Judges 12:6; 2 Kings 2:23–24; 8:26; 9:1–10; 10:10–17. WEB 2 Chronicles 22:2 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: lemmas
 705 and 8147 in seventeen verses, of which the count of the slain is Judges 12:6; 2 Kings 2:24; 10:14.
+
+### 2 Kings 10:14 now ingested — the same verb as Judges 12:6
+
+In [[The Slaughter of Ahab's House]] the forty-two are *taken alive* and *slaughtered* (*wayyišḥāṭûm*, 10:14) at the pit
+of [[Beth Eked]]. *Šāḥaṭ*, the sacrificial verb, is also the verb of Judges 12:6, *they seized him, and killed him at the
+fords of the Jordan* (*wayyišḥāṭûhû*) — so two of the three counts of forty-two slain are told with it, and the
+Bethel youths, *mauled* (*bāqaʿ*, 2:24), are not. The Beth Eked killing shares its verb and its pit with Ishmael's
+murder of the pilgrims at Mizpah (Jeremiah 41:7); see [[Slaughtered at the Pit - 2 Kings 10.14 and Jeremiah 41.7]].
+Source: stored WEB Judges 12:6; 2 Kings 2:24; 10:12–14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.

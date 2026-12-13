@@ -183,6 +183,21 @@ named six times in the chapter (7:1, 3, 17 twice, 18, 20). See [[The Lepers and 
 [[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]]. Source: stored WEB 1 Kings 22:10;
 2 Kings 7:1–20.
 
+### *Now Ahab had seventy sons in Samaria* — 2 Kings 10:1–17
+
+The capital is taken by letter. Ahab's seventy sons are in Samaria, with *chariots and horses, a fortified city also,
+and armor* (10:1–2) — the city that had held out against Ben Hadad's siege (6:24–7:20). Jehu, in Jezreel, writes to its
+rulers, elders, and guardians to crown one of the sons and fight; *he who was over the household, and he who was over
+the city* answer *We are your servants … We will not make any man king* (10:4–5). At the second letter *the great men
+of the city* slaughter the seventy and send the heads to Jezreel in baskets (10:6–7). Jehu comes to Samaria last, by
+way of [[Beth Eked]], and *struck all who remained to Ahab in Samaria, until he had destroyed him, according to Yahweh's
+word, which he spoke to Elijah* (10:12, 17). The city Omri bought and Ahab ruled from (1 Kings 16:24, 29) ends his house
+without a siege. See [[The Slaughter of Ahab's House]]. Source: stored WEB 1 Kings 16:24, 29; 2 Kings 6:24–7:20;
+10:1–17.
+
+**Ahead — not yet ingested.** The house of Baal in Samaria emptied and torn down (10:18–28); Jehu buried in Samaria
+(10:35).
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -213,6 +228,8 @@ named six times in the chapter (7:1, 3, 17 twice, 18, 20). See [[The Lepers and 
 - [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–20; four lepers *at the entrance of the gate*; the
   gatekeepers; the camp plundered; prices *in the gate of Samaria*; the captain trampled in the gate.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; Ahab's seventy sons there; its leaders submit by letter; Jehu
+  destroys the rest of Ahab's house in it.
 
 ## Related places
 
@@ -225,6 +242,7 @@ named six times in the chapter (7:1, 3, 17 twice, 18, 20). See [[The Lepers and 
 - [[Damascus]] — *streets* in each city by treaty (20:34)
 - [[Ramoth]] — Ramoth Gilead, which its king resolves to retake (22:3)
 - [[The Pool of Samaria]] — where Ahab's chariot is washed (22:38)
+- [[Beth Eked]] — on the way to it from Jezreel (2 Kings 10:12)
 
 ## Events here
 
@@ -257,3 +275,5 @@ named six times in the chapter (7:1, 3, 17 twice, 18, 20). See [[The Lepers and 
   a shekel in the gate *tomorrow* — 2 Kings 6:24–7:2, [[Famine in Besieged Samaria]]
 - The siege lifted: four lepers at the gate find the Syrian camp empty; the people plunder it; flour and barley sell
   for a shekel; the captain trampled in the gate — 2 Kings 7:3–20, [[The Lepers and the Lifting of the Siege]]
+- Its rulers, elders, and guardians submit to Jehu by letter and slaughter Ahab's seventy sons; Jehu destroys the rest
+  of Ahab's house there — 2 Kings 10:1–17, [[The Slaughter of Ahab's House]]

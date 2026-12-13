@@ -46,3 +46,12 @@ when a reforming king takes it away is named last when Babylon takes it away.
 Sources: stored WEB Genesis 16:4, 8–9; 1 Kings 2:19; 11:19; 14:21; 15:13. WEB 2 Kings 5:3; 10:13; 24:8, 12, 15; 2 Chronicles 15:16;
 Jeremiah 13:18; 29:2 checked at bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-11: *gəḇîrâ* (1377) in the six verses listed.
+
+### 2 Kings 10:13 now ingested
+
+In [[The Slaughter of Ahab's House]] the title is spoken by Ahaziah's kinsmen on the road: *We are going down to greet
+the children of the king and the children of the queen* (*ûḇənê haggəḇîrâ*, 10:13). The queen is not named; the only
+woman who can be meant is Jezebel, Joram's mother, thrown down the day before (9:33). It is the one use of the title for
+Israel's court, and it is said of a dead woman by men who do not know she is dead. Of Judah the office is named for a
+deposition (Asa's Maacah) and an exile (Nehushta); of Israel, for a greeting that will not be given. Source: stored WEB
+2 Kings 9:33; 10:13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

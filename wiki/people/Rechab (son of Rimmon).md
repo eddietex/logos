@@ -25,7 +25,8 @@ Their town, [[Beeroth]], was one of the Gibeonite cities (Joshua 9:17) reckoned 
 [[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]], and
 [[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]].
 
-**Not to be confused with** Rechab the father of Jonadab (2 Kings 10:15, 23; Jeremiah 35) (recalled, not checked).
+**Not to be confused with** Rechab the father of [[Jehonadab (son of Rechab)]] (2 Kings 10:15, 23; Jeremiah 35:6, WEB
+checked), who has no page of his own.
 
 Source: stored WEB Joshua 9:17; 18:25; 2 Samuel 4:1–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 

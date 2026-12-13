@@ -104,3 +104,13 @@ cry names the act from his side with another word, *mirmâ*, *deceit* (9:23), wh
 verb, *qešer qāšer*, *Treason! Treason!* (11:14). Jehu kills two kings, not one; the second, Ahaziah of Judah, is not
 his master. Source: stored WEB 2 Kings 9:14–27; 10:35–36; 11:14. WEB 2 Chronicles 24:25 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 10:9 now ingested — the conspirator's own word
+
+In [[The Slaughter of Ahab's House]] the verb comes out of the conspirator's mouth, the one time in the table it does:
+*Behold, I conspired against my master and killed him* (*qāšartî ʿal-ʾăḏōnî wāʾeherḡēhû*, 10:9, WLC). He uses Jezebel's
+verb for himself, *hāraḡ* (*hōrēḡ ʾăḏōnāyw*, 9:31), and sets it against the seventy dead at the gate, *but who killed
+all these?* — a confession that makes the people, who had no part in his conspiracy, *righteous*, and the men who
+killed the seventy at his order unnamed. The dynasty-ending follows the pattern of Baasha's and Zimri's, *until he had
+destroyed him, according to Yahweh's word* (10:17; 1 Kings 15:29; 16:12). Source: stored WEB 1 Kings 15:29; 16:12;
+2 Kings 9:31; 10:9, 17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

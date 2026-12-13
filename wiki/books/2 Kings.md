@@ -410,6 +410,28 @@ they won't say, "This is Jezebel"* (9:36–37) — flagged, as his quotation ove
 [[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]], and
 [[That Woman Jezebel - 2 Kings 9.30-37 and Revelation 2.20-23]].
 
+[[The Slaughter of Ahab's House]] (10:1–17) ends the dynasty in two days, and Jehu takes [[Samaria]] by letter. *Ahab
+had seventy sons in Samaria*; Jehu writes to its rulers and the princes' guardians to crown the best and *fight for your
+master's house*, and they answer *the two kings didn't stand before him! How then shall we stand? … We are your
+servants* (10:1–5). The second letter — *If you are on my side … take the heads … by tomorrow this time*, the deadline
+Jezebel once sent Elijah (1 Kings 19:2) — turns the guardians into the killers, and seventy heads come to [[Jezreel]] in
+baskets and lie *in two heaps at the entrance of the gate until the morning* (10:6–8). Jehu tells the people *You are
+righteous*, owns one killing and asks *who killed all these?*, and answers with Yahweh's word *by his servant Elijah*, of
+which *nothing will fall to the earth* (10:9–10); then strikes the rest of Ahab's house in Jezreel, *his great men, his
+familiar friends, and his priests, until he left him no one remaining* — the conquest's phrase for Sihon and Og
+(10:11). On the road, at [[Beth Eked]], forty-two kinsmen of Ahaziah of Judah going down *to greet the children of the
+king and the children of the queen* are taken alive and slaughtered at the pit, in the two verbs of Elijah's slaughter
+at Kishon (10:12–14; 1 Kings 18:40). [[Jehonadab (son of Rechab)]], asked *Is your heart right?*, rides into Samaria in
+Jehu's chariot to *see my zeal for Yahweh* — a man's zeal *for* Yahweh, the word of Phinehas and of Elijah at Horeb —
+and Jehu destroys *all who remained to Ahab in Samaria … according to Yahweh's word, which he spoke to Elijah*
+(10:15–17). Kings' *brothers of Ahaziah* against Chronicles' *sons of the brothers* (2 Chronicles 22:8) is flagged. See
+[[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]],
+[[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]],
+[[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]],
+[[Slaughtered at the Pit - 2 Kings 10.14 and Jeremiah 41.7]],
+[[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]], and
+[[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -457,7 +479,7 @@ merge, or reorder them freely.
 - [x] [[Jehu Anointed King]] — 2 Kings 9:1–13
 - [x] [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–29
 - [x] [[The Death of Jezebel]] — 2 Kings 9:30–37
-- [ ] The Slaughter of Ahab's House — 2 Kings 10:1–17
+- [x] [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17
 - [ ] Jehu Destroys the Worship of Baal — 2 Kings 10:18–36
 - [ ] Athaliah Overthrown and Joash Crowned — 2 Kings 11:1–21
 - [ ] Joash Repairs the Temple — 2 Kings 12:1–16
@@ -504,11 +526,14 @@ merge, or reorder them freely.
   God had said* (7:16–20); a seven-year famine foretold; *according to the man of God's word* (8:1–2); *Yahweh has shown
   me*, a death and a kingdom (8:10, 13); the script, the oracle, and the report; *this mad fellow* (9:3–12); *Yahweh
   laid this burden on him*; the word quoted in a fourth form and done *according to Yahweh's word* (9:25–26); *This is
-  Yahweh's word, which he spoke by his servant Elijah the Tishbite* (9:36)
+  Yahweh's word, which he spoke by his servant Elijah the Tishbite* (9:36); *nothing will fall to the earth of Yahweh's
+  word*; *which he spoke to Elijah* (10:10, 17)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12); *the whole house of Ahab will perish*;
   *the dogs will eat Jezebel* (9:8–10); Ahab's son thrown on Naboth's plot (9:24–26); Jezebel thrown down; *the skull,
-  the feet, and the palms of her hands* (9:33–37)
-- [[Vengeance]] — *that I may avenge the blood of my servants the prophets* (9:7)
+  the feet, and the palms of her hands* (9:33–37); seventy heads at the gate; *until he left him no one remaining*; the
+  forty-two at Beth Eked (10:7–17)
+- [[Vengeance]] — *that I may avenge the blood of my servants the prophets* (9:7); *see my zeal for Yahweh* (10:16)
+- [[Righteousness]] — *You are righteous*, said over two heaps of heads; *Is your heart right?* (10:9, 15)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
   not strike them* (6:22)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
@@ -516,7 +541,8 @@ merge, or reorder them freely.
   hers* (8:6); *you will be king over Syria*; *Hazael reigned in his place* (8:13, 15); the first full notice of a king
   of Judah; Edom *made a king over themselves* (8:16–24); a frame opened and not closed, and the first queen mother
   named (8:25–29); a king anointed in an inner room; *Jehu is king* (9:1–13); two kings killed in one day; *This is
-  treason, Ahaziah!*; an accession dated after a burial (9:14–29)
+  treason, Ahaziah!*; an accession dated after a burial (9:14–29); *We will not make any man king*; a dynasty ended by
+  letter (10:1–17)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
@@ -578,7 +604,7 @@ merge, or reorder them freely.
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
 - [[Elijah the Tishbite]] — *a hairy man … a leather belt*; calls down fire; gives the sentence to the king's face
-  (1:3–16); *his servant Elijah the Tishbite*, whose word on Jezebel Jehu names (9:36)
+  (1:3–16); *his servant Elijah the Tishbite*, whose word on Jezebel Jehu names (9:36); and on Ahab's house (10:10, 17)
 - [[The Angel of Yahweh]] — sends Elijah to the messengers, and down with the third captain (1:3, 15)
 - [[Baal Zebub]] — *the god of Ekron* (1:2)
 - [[Captains of Fifty (of Ahaziah's time)]] — two consumed by fire; the third kneels and is spared (1:9–15)
@@ -589,7 +615,7 @@ merge, or reorder them freely.
   captain over the gate (7:12–17); asks Gehazi for Elisha's *great things*, hears the Shunammite, and restores her land
   (8:4–6); his fifth year the date of Jehoram of Judah's accession (8:16); his twelfth, of Ahaziah's (8:25); wounded at
   Ramoth Gilead, *returned to be healed in Jezreel* (8:28–29); *Is it peace, Jehu?*; *This is treason, Ahaziah!*; shot
-  in his chariot and thrown on Naboth's plot (9:14–26)
+  in his chariot and thrown on Naboth's plot (9:14–26); *I conspired against my master and killed him* (10:9)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17);
   reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
@@ -639,19 +665,21 @@ merge, or reorder them freely.
   Omri*, Ahaziah's mother (8:26)
 - [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24); one year; *son-in-law of Ahab's house*;
   with Joram at Ramoth Gilead, and down to Jezreel to see him (8:25–29); flees, is struck at the ascent of Gur, dies at
-  Megiddo; *the eleventh year* (9:16–29)
+  Megiddo; *the eleventh year* (9:16–29); *the brothers of Ahaziah*, forty-two, killed at Beth Eked (10:13–14)
 - [[Omri (king of Israel)]] — *Athaliah the daughter of Omri king of Israel* (8:26)
 - [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24)
 - [[Jehu (son of Nimshi)]] — *To which of us all?*; anointed in an inner room at Ramoth Gilead; charged to strike Ahab's
   house; *Jehu is king* (9:2–13); conspires; *he drives furiously*; *What peace?*; shoots Joram; *Strike him also*
-  (9:14–27); *Who is on my side?*; *Throw her down!*; *This is Yahweh's word* (9:32–36)
+  (9:14–27); *Who is on my side?*; *Throw her down!*; *This is Yahweh's word* (9:32–36); two letters to Samaria; *You
+  are righteous*; *Take them alive!*; *see my zeal for Yahweh* (10:1–17)
+- [[Jehonadab (son of Rechab)]] — *Is your heart right?*; *It is*; rides in Jehu's chariot (10:15–16)
 - [[The Young Prophet (at Ramoth Gilead)]] — *the young man, even the young man, the prophet*; pours the oil, speaks the
   oracle, and flees; *this mad fellow* (9:1–11)
 - [[Ahab (son of Omri)]] — *your master Ahab's house*; *the whole house of Ahab will perish* (9:7–9); *when you and I
-  rode together after Ahab his father* (9:25)
+  rode together after Ahab his father* (9:25); *Ahab had seventy sons*; *all who remained to Ahab* (10:1, 17)
 - [[Jezebel (daughter of Ethbaal)]] — *at the hand of Jezebel*; *the dogs will eat Jezebel* (9:7, 10); *the prostitution
   of your mother Jezebel and her witchcraft* (9:22); paints her eyes; *Do you come in peace, Zimri?*; thrown down;
-  *this cursed woman … a king's daughter* (9:30–37)
+  *this cursed woman … a king's daughter* (9:30–37); *the children of the queen* (10:13)
 - [[Zimri (king of Israel)]] — *Zimri, you murderer of your master* (9:31)
 - [[Ethbaal]] — *for she is a king's daughter*, unnamed (9:34)
 - [[Bidkar]] — *Bidkar his captain*, who rode with Jehu behind Ahab (9:25)
@@ -661,7 +689,8 @@ merge, or reorder them freely.
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
 - [[Samaria]] — the upper room; *the king of Samaria* (1:2–3); *the prophet who is in Samaria* (5:3); *in the middle of
   Samaria* (6:20); besieged; the wall; *in the gate of Samaria* (6:24–7:1); the lepers at the gate; the captain
-  trampled in it (7:3–20)
+  trampled in it (7:3–20); Ahab's seventy sons there; *We will not make any man king*; the rest of Ahab's house
+  destroyed (10:1–17)
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
 - [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20); revolts from Judah and makes its own king (8:20–22)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
@@ -688,9 +717,11 @@ merge, or reorder them freely.
   *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
   Jezreel* (9:10); the watchman on the tower; Naboth's land, where Joram is shot (9:15–26); the gate, the window, and
-  the wall; *the plot of Jezreel*, where Jezebel's body is left (9:30–37)
+  the wall; *the plot of Jezreel*, where Jezebel's body is left (9:30–37); two heaps of heads at its gate; the rest of
+  Ahab's house struck (10:6–11)
 - [[Zion]] — *David's city*, where Jehoram is buried (8:24); Ahaziah buried *in David's city* (9:28)
 - [[The Garden House]] — *the way of the garden house*, Ahaziah's flight (9:27)
 - [[The Ascent of Gur]] — where Ahaziah is struck (9:27)
 - [[Ibleam]] — *which is by Ibleam* (9:27)
+- [[Beth Eked]] — *the shearing house of the shepherds*; the pit (10:12–14)
 - [[Megiddo]] — *He fled to Megiddo, and died there* (9:27)

@@ -58,3 +58,11 @@ narrator's *bāʾ*, *coming in*; her question is *hăšālôm*, the fifth *Is it
 Jehu will describe his own act in Zimri's terms, *I conspired against my master, and killed him* (10:9) — *qāšar*, the
 verb of Zimri's conspiracy (1 Kings 16:9), and *hāraḡ*, the verb of Jezebel's *hōrēḡ*. Source: stored WEB 1 Kings 16:9;
 2 Kings 9:31–33; 10:9. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 10:9 now ingested
+
+Jehu's *I conspired against my master and killed him* (10:9), anticipated above, is now on
+[[The Slaughter of Ahab's House]]. The next verses complete the likeness to Zimri's coup on Jehu's side: Zimri *destroyed
+all the house of Baasha, according to Yahweh's word* (1 Kings 16:12); Jehu *struck all who remained to Ahab in Samaria,
+until he had destroyed him, according to Yahweh's word* (2 Kings 10:17). Zimri's seven days are not repeated; the
+taunt's prediction stays unfulfilled. Source: stored WEB 1 Kings 16:12; 2 Kings 10:9, 17.

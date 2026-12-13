@@ -198,6 +198,13 @@ Kings gives him no closing formula, no burial, and no successor. The WLC calls h
 and [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 1 Kings 18:44; 21:29;
 22:3, 34; 2 Kings 8:28–29; 9:14–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *I conspired against my master and killed him* — 2 Kings 10:2–9
+
+Dead, he is *your master* in Jehu's letters (10:2–3, 6) and one of *the two kings* (10:4), and Jehu claims his death in
+front of the people of Jezreel: *Behold, I conspired against my master and killed him* (10:9). His *sons*, if any, are
+among Ahab's seventy — *your master's sons* (10:2–3, 6) — and are killed with them. Not named in the chapter. See
+[[The Slaughter of Ahab's House]]. Source: stored WEB 2 Kings 10:1–9.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -223,6 +230,8 @@ and [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Sourc
 - Keeping Ramoth Gilead against Hazael, healing in Jezreel; sends two horsemen with *Is it peace?*; drives out with
   Ahaziah to meet Jehu on Naboth's land; flees, *This is treason, Ahaziah!*; shot through the heart in his chariot; his
   body thrown on Naboth's plot — 2 Kings 9:14–26, [[Jehu Kills Joram and Ahaziah]]
+- *Your master* in Jehu's letters; *I conspired against my master and killed him* — 2 Kings 10:2–9,
+  [[The Slaughter of Ahab's House]]
 
 ## Appears in
 
@@ -265,6 +274,7 @@ and [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Sourc
 - [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
 - [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]]
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:2–9; *your master*, *the two kings*, *I conspired against my master*.
 
 ## Related people
 

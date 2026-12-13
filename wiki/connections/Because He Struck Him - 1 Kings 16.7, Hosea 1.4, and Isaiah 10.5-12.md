@@ -65,3 +65,14 @@ committed* (16:20). The text does not say his death is the penalty for the massa
 Jehu son of Nimshi: *Do you come in peace, Zimri, you murderer of your master?* (2 Kings 9:31, WEB checked). See
 [[Elah, Zimri, and Omri]] and [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]. Source: stored WEB
 1 Kings 16:11–20. WEB 2 Kings 9:31 checked at bible-api.com (`translation=web`), 2026-12-11.
+
+### 2 Kings 10:1–17 now ingested — the blood of Jezreel
+
+[[The Slaughter of Ahab's House]] narrates the killings that Hosea's *the blood of Jezreel* (Hosea 1:4) most
+plainly names: in Jezreel itself, the seventy heads at the gate and *all that remained of Ahab's house in Jezreel, with
+all his great men, his familiar friends, and his priests* (10:6–11); and on the road, forty-two of Judah's royal kin who
+were not of Ahab's house in the male line (10:13–14). The narrator credits the end of the house to Yahweh's word, *until
+he had destroyed him, according to Yahweh's word* (10:17), as he credited Baasha's (1 Kings 15:29); Jehu claims *zeal
+for Yahweh* (10:16). Which of the killings Hosea means, or whether he means all of them, the text does not say. The
+verdict within Kings follows at 10:30–31 (not yet ingested). Source: stored WEB 1 Kings 15:29; 2 Kings 10:6–17. WEB
+Hosea 1:4 checked at bible-api.com (`translation=web`), 2026-12-12.

@@ -285,6 +285,21 @@ after he has been taken up (2:11). See
 [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 19:2; 21:23; 2 Kings
 2:11; 9:36–37; 10:10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *According to Yahweh's word, which he spoke to Elijah* — 2 Kings 10:10, 17
+
+His name is said twice more over Ahab's house. Jehu, at the heaps of heads in Jezreel: *Yahweh has done that which he
+spoke by his servant Elijah* (*bəyaḏ ʿaḇdô ʾēliyyāhû*, 10:10); the narrator, after Samaria: *according to Yahweh's
+word, which he spoke to Elijah* (*ʾel-ʾēliyyāhû*, 10:17) — *by* Elijah in the mouth of the man who carries the word
+out, *to* Elijah in the narrator's, as the word at Naboth's vineyard *came to Elijah the Tishbite* (1 Kings 21:17, 28).
+Two other threads of his life close here. Jezebel's message to him, *by tomorrow about this time* (1 Kings 19:2), is the
+deadline Jehu writes to Samaria (10:6). And his *I have been very jealous for Yahweh* at Horeb (19:10, 14), answered by
+the command to anoint Jehu (19:16), comes back in Jehu's *see my zeal for Yahweh* (10:16); the seizing and slaughter at
+Beth Eked is told in the two verbs of his own at Kishon (1 Kings 18:40; 2 Kings 10:14). See
+[[The Slaughter of Ahab's House]], [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]],
+[[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]], and
+[[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]. Source: stored WEB 1 Kings 18:40; 19:2, 10, 14,
+16; 21:17, 28; 2 Kings 10:6, 10, 14, 16–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 Malachi closes the prophets with
@@ -333,6 +348,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   found — 2 Kings 2:15–18, [[Elisha Heals the Waters of Jericho]]
 - His word against Jezebel named by Jehu as fulfilled, *which he spoke by his servant Elijah the Tishbite* — 2 Kings
   9:36–37, [[The Death of Jezebel]]
+- *His servant Elijah*, by whom and to whom the word on Ahab's house was spoken, named at its fulfilment — 2 Kings
+  10:10, 17, [[The Slaughter of Ahab's House]]
 
 ## Appears in
 
@@ -407,6 +424,10 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[The Campaign Against Moab]] — 2 Kings 3:11; *who poured water on the hands of Elijah*.
 - [[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]]
 - [[The Death of Jezebel]] — 2 Kings 9:36; *This is Yahweh's word, which he spoke by his servant Elijah the Tishbite*.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:10, 17; *by his servant Elijah*; *which he spoke to Elijah*.
+- [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]]
+- [[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]]
+- [[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]
 
 ## Related people
 

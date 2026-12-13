@@ -533,6 +533,17 @@ kingship, not as a report of it, and by a foreigner. Psalm 72, headed *for Solom
 [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]. Source: stored WEB Genesis 18:19; 2 Samuel
 8:15; 1 Kings 10:9. WEB Psalm 72:1–2 checked at bible-api.com, 2026-12-11.
 
+### *You are righteous* — 2 Kings 10:9, 15
+
+At the gate of Jezreel, with the heads of Ahab's seventy sons in two heaps beside him, Jehu tells the people *Ṣaddiqîm
+ʾattem*, *You are righteous* (10:9) — the judge's verdict of innocence, given to a crowd by the man who had ordered the
+killing they are looking at (10:6), with the confession *I conspired against my master and killed him, but who killed
+all these?* The verdict is his, not the narrator's. On the road he asks Jehonadab the other question of the chapter,
+*Is your heart right* (*yāšār*), *as my heart is with your heart?* (10:15); Kings answers the same question about Jehu
+in its own voice at 10:30–31 (not yet ingested). See [[The Slaughter of Ahab's House]] and
+[[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]]. Source: stored WEB 2 Kings 10:6–15, 30–31. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *One who rules over men righteously*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–27; *according to my righteousness*; the claim against 11–12 recorded, not reconciled.
@@ -787,6 +798,8 @@ kingship, not as a report of it, and by a foreigner. Psalm 72, headed *for Solom
 - [[Samuel's Farewell Address]] — 1 Samuel 12:7–11; *the righteous acts of Yahweh*, recited as the history of deliverance.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; *two men more righteous and better than he*.
 - [[The Queen of Sheba]] — 1 Kings 10:9; *he made you king, to do justice and righteousness*.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:9, 15; *You are righteous*, said over two heaps of heads; *Is your
+  heart right?*
 
 ## Related themes
 

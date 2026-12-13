@@ -399,6 +399,18 @@ itself visited on his house (Hosea 1:4), and Revelation hears *he has avenged th
 Deuteronomy 32:43; 2 Kings 9:7. WEB Hosea 1:4; Revelation 19:2 checked at bible-api.com, 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-12.
 
+### *See my zeal for Yahweh* — 2 Kings 10:16
+
+The vengeance of 9:7, *that I may avenge the blood of my servants the prophets*, is carried out in this chapter under
+another name. Jehu calls it *my zeal for Yahweh* (*qinʾāṯî laYHWH*, 10:16) — in the WLC a man's zeal *for* Yahweh, in
+the noun, only here; the verb is Phinehas's and Elijah's (Numbers 25:13; 1 Kings 19:10, 14). Hosea turns the word back:
+*I will avenge the blood of Jezreel on the house of Jehu* (Hosea 1:4, WEB checked) — the WEB's *avenge* for *pāqaḏ*,
+*visit*, not 9:7's *nāqam* (WLC). Kings records both Jehu's claim and Yahweh's *you have done well* (10:30, not yet
+ingested), and leaves Hosea's word for its own place. See [[The Slaughter of Ahab's House]] and
+[[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]]. Source: stored WEB Numbers 25:13; 1 Kings
+19:10, 14; 2 Kings 9:7; 10:16, 30. WEB Hosea 1:4 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Jehu Anointed King]] — 2 Kings 9:7; *that I may avenge the blood of my servants the prophets*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:48; *the God who executes vengeance for me*.
@@ -507,6 +519,7 @@ Deuteronomy 32:43; 2 Kings 9:7. WEB Hosea 1:4; Revelation 19:2 checked at bible-
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:19; *"you shall blot out the memory of Amalek"*, where Exodus 17:14 had *"I will"*.
 - [[Samson's Riddle]] — Judges 14:19; thirty struck at Ashkelon; *His anger burned*.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:3–11; *surely I will take revenge on you*; *As they did to me*.
+- [[The Slaughter of Ahab's House]] — 2 Kings 10:16; *see my zeal for Yahweh*; the vengeance of 9:7 named as zeal.
 
 ## Related themes
 
