@@ -1200,6 +1200,17 @@ Deuteronomy 18:10. Kings names no god for the rite and does not say what it was.
 high places, as the nations … did* (17:11). See [[Why Israel Was Exiled]] and
 [[Child Sacrifice and the Redemption of the Firstborn]]. Source: stored WEB Deuteronomy 18:10; 2 Kings 16:3; 17:11, 17.
 
+### *The Sepharvites burned their children in the fire* — 2 Kings 17:31–36
+
+The nations brought into Samaria do what Deuteronomy said the nations did: *they even burn their sons and their
+daughters in the fire to their gods* (Deuteronomy 12:31). *The Sepharvites burned their children in the fire to
+Adrammelech and Anammelech* (17:31), with the same verb, *śārap̄*. Israel's rite fourteen verses earlier was *caused …
+to pass through the fire* (17:17). The settlers' priests *sacrificed for them in the houses of the high places* (17:32).
+The covenant quoted says *nor sacrifice to them … and you shall sacrifice to him* (17:35–36). See
+[[The Resettlement of Samaria]], [[Adrammelech (deity)]], and [[Child Sacrifice and the Redemption of the Firstborn]].
+Source: stored WEB Deuteronomy 12:31; 2 Kings 17:17, 31–36. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1512,6 +1523,7 @@ high places, as the nations … did* (17:11). See [[Why Israel Was Exiled]] and
 - [[Jotham King of Judah]] — 2 Kings 15:35; *the people still sacrificed and burned incense in the high places*.
 - [[Ahaz King of Judah]] — 2 Kings 16:3, 12–15; a son through the fire; the king's offerings; the daily service moved to *the great altar*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:11, 17; children through the fire; incense in the high places.
+- [[The Resettlement of Samaria]] — 2 Kings 17:31–36; children burned to the gods of Sepharvaim; *you shall sacrifice to him*.
 
 ## Related themes
 

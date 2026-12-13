@@ -1092,6 +1092,17 @@ no priest objects; Chronicles' Azariah and eighty priests *resisted* Uzziah at t
 judgment on Urijah. See [[Urijah the priest]] and [[Ahaz King of Judah]]. Source: stored WEB Genesis 6:22; Exodus 40:16;
 2 Kings 12:2–16; 16:10–16. WEB 2 Chronicles 26:17–18 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *One of the priests whom they had carried away* — 2 Kings 17:27–32
+
+Two priesthoods in Samaria after the exile. The first is one deported priest, sent back by the king of Assyria, who
+*lived in Bethel, and taught them how they should fear Yahweh* (17:28). The verb is *yārâ*, the teaching verb behind
+*tôrâ*. Teaching is the priest's task in Deuteronomy 33:10 and Leviticus 10:11. The second is the settlers' own: *they …
+made from among themselves priests of the high places, who sacrificed for them in the houses of the high places*
+(17:32). *From among themselves*, *miqqəṣôṯām*, is Jeroboam's word: the lemma for *end* with *priest* is in the WLC only
+at 1 Kings 12:31, 13:33, and here. The text does not say whether the priest at Bethel was a Levite. See
+[[The Resettlement of Samaria]] and [[Exiled Priest (at Bethel)]]. Source: stored WEB Leviticus 10:11; Deuteronomy
+33:10; 1 Kings 12:31; 13:33; 2 Kings 17:27–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1353,6 +1364,7 @@ judgment on Urijah. See [[Urijah the priest]] and [[Ahaz King of Judah]]. Source
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:9–18; *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; *The priest appointed officers over Yahweh's house*.
 - [[Joash Repairs the Temple]] — 2 Kings 12:2–16; *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'*.
 - [[Ahaz King of Judah]] — 2 Kings 16:10–16; Urijah builds the altar from Damascus and does *according to all that king Ahaz commanded*.
+- [[The Resettlement of Samaria]] — 2 Kings 17:27–32; a deported priest sent back to teach at Bethel; *priests of the high places* made *from among themselves*.
 
 ## Related themes
 

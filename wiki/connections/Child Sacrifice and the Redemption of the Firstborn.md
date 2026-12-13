@@ -247,3 +247,14 @@ Deuteronomy 18:10's list; *qesem* and *nāḥaš* stand together in the WLC only
 sons, as in Deuteronomy 18:10 and 12:31. Kings had said it only of Ahaz before (16:3); it will say it of Manasseh
 (21:6). Source: stored WEB Deuteronomy 12:31; 18:10; 2 Kings 16:3; 17:17; 21:6. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-13.
+
+### 2 Kings 17:31 now ingested — the Sepharvites
+
+*The Sepharvites burned their children in the fire to Adrammelech and Anammelech, the gods of Sepharvaim* (17:31). The
+verb is Deuteronomy's, *śārap̄*, from the verse that says what the nations did: *they even burn their sons and their
+daughters in the fire to their gods* (Deuteronomy 12:31). Fourteen verses earlier Israel *caused their sons and their
+daughters to pass through the fire* (17:17). Kings uses *pass through* for Israel, Ahaz, and Manasseh, and *burn* for
+the foreign settlers. Jeremiah uses *burn* of Judah (7:31; 19:5). Both god names end in *-melech*, *king*; Kings does
+not link them to Molech. See [[The Resettlement of Samaria]], [[Adrammelech (deity)]], and [[Anammelech]]. Source:
+stored WEB Deuteronomy 12:31; 2 Kings 16:3; 17:17, 31; 21:6. WEB Jeremiah 7:31; 19:5 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

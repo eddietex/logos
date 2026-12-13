@@ -1373,6 +1373,16 @@ The summary of the fall ends on the land: *So Israel was carried away out of the
 today*. *To this day* sets the writer after the deportation, with the exile unfinished. See [[Why Israel Was Exiled]].
 Source: stored WEB Deuteronomy 29:28; 2 Kings 17:8, 11, 23.
 
+### *The law of the god of the land* — 2 Kings 17:24–28
+
+Israel is *carried away out of their own land* (17:23), and the next verse fills the land: the settlers *possessed
+Samaria, and lived in its cities* (17:24). *Possessed*, *yāraš*, is the verb of Israel's own conquest. The settlers
+think of Yahweh as a god belonging to a territory. Their trouble with lions is that they *don't know the law of the god
+of the land* (17:26), a phrase in the WLC only at 17:26–27. The same assumption is behind David's *Go, serve other
+gods!* (1 Samuel 26:19) and Naaman's two mules' burden of earth (5:17). Kings reports the idea and does not adopt it.
+See [[The Resettlement of Samaria]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored
+WEB 1 Samuel 26:19; 2 Kings 5:17; 17:23–28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1884,6 +1894,7 @@ Source: stored WEB Deuteronomy 29:28; 2 Kings 17:8, 11, 23.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the first deportation to Assyria.
 - [[The Fall of Samaria]] — 2 Kings 17:6; Israel carried to Assyria and settled in Halah, on the Habor, and in the cities of the Medes.
 - [[Why Israel Was Exiled]] — 2 Kings 17:23; *out of their own land … to this day*.
+- [[The Resettlement of Samaria]] — 2 Kings 17:24–28; *they possessed Samaria*; *the law of the god of the land*.
 
 ## Related themes
 

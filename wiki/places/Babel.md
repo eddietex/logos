@@ -61,11 +61,20 @@ the mother of the prostitutes"* (Revelation 17:5), a city that is also an empire
 hour (Revelation 18:2, 10, 21), with 1 Peter 5:13 apparently using it of Rome. The entire arc starts
 as one entry in a king's city list. See [[Babel and Babylon the Great]].
 
+### *The men of Babylon* — 2 Kings 17:24, 30
+
+Babylon's first mention in Kings, *Bāḇel*, the same name as Genesis's Babel. It is one of the five places from which the
+king of Assyria brings settlers to Samaria (17:24), and *the men of Babylon made Succoth Benoth* (17:30). Here it is a
+city under Assyria. From 20:12 Babylon sends envoys to Hezekiah, and from 24:1 it is the empire that takes Judah (not
+yet ingested). See [[The Resettlement of Samaria]] and [[Succoth Benoth]]. Source: stored WEB 2 Kings 17:24, 30; 20:12;
+24:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13. Lemma 894 in Kings first at 2 Kings 17:24.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
 - [[The Tower of Babel]] — Genesis 11:1–9: founded, abandoned, and named; the only narrative
   Scripture gives the city, and the source of everything the canon later does with the word
+- [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; *the men of Babylon made Succoth Benoth*
 
 ## Related places
 
@@ -80,3 +89,4 @@ as one entry in a king's city list. See [[Babel and Babylon the Great]].
   its etymology — Genesis 11:1–9, [[The Tower of Babel]]
 - Amraphel king of Shinar joins the coalition Abram defeats — Genesis 14:1, 9 *(not yet ingested)*
 - Judah deported and the temple vessels carried here — 2 Kings 25; Daniel 1:1–2
+- Men from Babylon are settled in the cities of Samaria, and make Succoth Benoth — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]

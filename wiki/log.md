@@ -40299,3 +40299,86 @@ above. WEB from the stored books; 2 Chronicles 7:14; 30:8; 36:13–16; Nehemiah 
 33:8; 48:4; Jeremiah 2:5, 11; 7:25–26; 17:23; 18:11; 19:15; 23:16; 25:4–5; 31:37; 32:31; 33:24–26; 35:15; 44:4; Ezekiel
 33:11; Amos 3:7; Jonah 3:8–10; Zechariah 1:4–6 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 17.24-41 — The Resettlement of Samaria
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 17:24–41.
+Created [[The Resettlement of Samaria]]. WLC checks: lemma 8118 (*Samaritans*) only 2 Kings 17:29; 3575 (Cuthah) only
+17:24, 30; 5755 (Avva/Ivvah) at 17:24; 18:34; 19:13; Isaiah 37:13; 5757 (Avvites) 17:31; Joshua 13:3; 5617
+(Sepharvaim) in six verses; 5616, 5524, 5370, 807, 5026, 8662, 6048 each only at 17:30–31; 152 (Adrammelech) at 17:31;
+19:37; Isaiah 37:38; lemma 894 (Babylon) in Kings first at 17:24; lemmas 738 and 7971 only 17:25, 26; *mišpaṭ ʾĕlōhê
+hāʾāreṣ* only 17:26, 27; lemma 4941 eight times in 17:26–40; lemmas 7098 and 3548 only 1 Kings 12:31; 13:33; 2 Kings
+17:32; *bêṯ/bāttê habbāmôṯ* only 1 Kings 13:32; 2 Kings 17:29, 32; 23:19; lemmas 8313, 1121, 784 in ten verses; lemmas
+3372, 3068, 5647, 430 in eight; lemmas 3372, 430, 312 only 2 Kings 17:7, 35, 37, 38; lemmas 3290, 7760, 8034, 3478 only
+17:34; lemmas 2220 and 5186 in seventeen verses, with 3581 and 1419 only Deuteronomy 9:29; 2 Kings 17:36; Jeremiah 27:5;
+32:17; lemmas 7911 and 1285 in six verses; lemmas 5337, 3027, 341, 3605 only Judges 8:34; Psalm 18:1 (WLC); 2 Kings
+17:39; lemmas 6456 and 5647 only 2 Chronicles 33:22; 2 Kings 17:41; *yārēʾ* in eleven verses of the pericope.
+Written/read variant at 17:31.
+
+New: passage [[The Resettlement of Samaria]]; people [[The Samaritans]], [[Exiled Priest (at Bethel)]],
+[[Succoth Benoth]], [[Nergal]], [[Ashima]], [[Nibhaz]], [[Tartak]], [[Adrammelech (deity)]], and [[Anammelech]];
+places [[Cuthah]], [[Avva]], and [[Sepharvaim]]; connections
+[[You Shall Not Fear Other Gods - Judges 6.10 and 2 Kings 17.35-38]] (`verbal-parallel`),
+[[They Feared Yahweh and Served Their Own Gods - Joshua 24.14, 1 Kings 18.21, and Zephaniah 1.5]] (`thread`),
+[[The Samaritans - 2 Kings 17.29, Ezra 4.2, and John 4.22]] (`thread`), and
+[[Great Power and an Outstretched Arm - Deuteronomy 9.29, 2 Kings 17.36, and Jeremiah 32.17]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes The Fear of God, Idolatry, Covenant, Law and
+Obedience, The Nations, Judgment, Priesthood, Sacrifice and Offering, Land and Sojourning, and Redemption extended,
+Remembrance added; key people Shalmaneser and Jacob extended, the new people and Molech added; key places Samaria,
+Bethel, Hamath, Assyria, and Egypt extended, Babel, Cuthah, Avva, and Sepharvaim added); people [[Jacob]],
+[[Shalmaneser]], and [[Molech]] (a section each; appears-in, timeline, or related people); places [[Samaria]],
+[[Bethel]], [[Hamath]], [[Babel]], and [[Assyria]] (a section, appears-in, and event each), [[Egypt]] (appears-in and
+event); themes [[The Fear of God]], [[Idolatry]], [[Covenant]], [[Law and Obedience]], [[The Nations]], [[Judgment]],
+[[Priesthood]], [[Sacrifice and Offering]], [[Land and Sojourning]], [[Redemption]], and [[Remembrance]] (a section and
+key passage each); connections [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]],
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]], and
+[[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]] ("not yet ingested" bullet linked; a section each),
+[[Hearing the Law and Learning to Fear - Exodus 24 and Deuteronomy 4, 17, and 31]] (a bullet and a section),
+[[Renamed and Still Called Jacob - The Two Namings of Israel]],
+[[Child Sacrifice and the Redemption of the Firstborn]],
+[[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+[[Bethel from Jacob's Pillar to Jeroboam's Calf]] (a section each); forward references to 2 Kings 17:24–41 linked in
+[[Why Israel Was Exiled]], [[The Man of God from Judah]], [[Midian's Oppression and the Prophet]] (its from-memory
+citation of 17:35–38 now checked), [[Elijah on Mount Carmel]], [[The Widow's Oil]], [[Elisha Mocked at Bethel]],
+[[Jeroboam's Golden Calves]], [[Obadiah (steward of Ahab)]], [[Jacob]], [[Samaria]], [[Judgment]], and
+[[Renamed and Still Called Jacob - The Two Namings of Israel]]. Indexes: [[books/index|Books]] (2 Kings 40 / 58);
+people (four new rows in A–E, five in N–Z; Shalmaneser, Jacob, Molech extended); places (three new; six extended);
+themes (eleven extended); connections (one new in D–H, one in O–S, two in T–Z; nine extended or linked); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 666 passages, 651 people, 711 places, 88 themes, 1470
+connections).
+
+Judgment calls: boundary kept as planned, 17:24–41, from the resettlement to the closing *to this day*; 17:34–40 not
+split off, because 17:41 returns to the settlers. Title kept from the plan; no collision. Each of the seven named gods
+given a page, on the model of [[Rimmon (deity)]]; [[Adrammelech (deity)]] qualified from the start because
+Sennacherib's son Adrammelech arrives at 19:37 and will take *Adrammelech (son of Sennacherib)*. [[The Samaritans]]
+given a group page (as [[The Hittites]]), since the word is used only here in the Old Testament and the group recurs
+in the New. The unnamed priest given a page as [[Exiled Priest (at Bethel)]]. The unnamed *king of Assyria* filed with
+[[Shalmaneser]], as at 17:4–6, without identifying them. Babylon filed under [[Babel]], whose page already carries the
+name. *Avva* and *Ivvah* (one lemma) treated as one place, page titled by the first appearance. [[Molech]] given a
+section but not an appearance, since the text does not name him. [[God]] not revised, following the practice of the
+2 Kings ingests. Four connections created: the *fear other gods* phrase, unique to this chapter; the fear/serve split;
+the Samaritans thread to Ezra and John; and *great power and an outstretched arm*. The lion, beasts, *feared Yahweh*,
+Jacob-naming, child-burning, teaching-to-fear, land-god, Jeroboam's-priests, and Bethel threads added to existing
+pages rather than given new ones.
+
+Contradictions flagged, recorded, not resolved: *They don't fear Yahweh* (17:34) against *they feared Yahweh* (17:32,
+33, 41). Recorded as differences, not contradictions: the unnamed king of 17:24 against Esarhaddon and Osnappar (Ezra
+4:2, 10); *instead of the children of Israel* (17:24) against the remnant of Israel in 2 Chronicles 30:6, 10–11.
+
+Reported, not adopted: the plural of 17:27 as companions or a scribal slip; the identifications of Cuthah (Kutha),
+Sepharvaim (Sippar or Sibraim), Avva/Ivvah, and the seven gods; Ashima as Amos 8:14's *sin of Samaria*; 17:34–40 as
+having Israel for its subject, or as a later addition; the Gospels' Samaritans as descended from the settlers, from an
+Israelite remnant, or from both; Osnappar as Ashurbanipal; Sargon II's settlements (recalled, not checked); the rabbinic
+*Cutheans* and the derivation of Nibhaz (recalled, not checked).
+
+Versification: WEB and WLC agree in 17:24–41. Psalm 44:17 is WLC 44:18; Psalm 18's heading is WLC 18:1; Deuteronomy 13:4
+is WLC 13:5. Ketiv/qere at 17:31 (*ʾlh sprym* / *ʾĕlōhê səp̄arwāyim*) on the passage page, with translation notes on
+*mišpāṭ* and the possessive of 17:34.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 30:6, 10–11; 33:22; Ezra 4:1–3, 9–10; Psalm 44:17; Isaiah 36:19; 37:13;
+Jeremiah 7:31; 19:5; 27:5; 32:17; 50:5; Ezekiel 47:16; Amos 8:14; Zephaniah 1:5; 2:11; John 4:9, 12, 20–22; Luke 10:33;
+17:16–18 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

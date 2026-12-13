@@ -197,3 +197,13 @@ Ahijah's word, 1 Kings 14:8. The sin is named with the golden calf's phrase, *�
 aside* (*sûr*) from it, so Yahweh *turned them aside* (*hēsîr*) out of his sight. The written text has *wayyaddēʾ*, the
 margin *wayyaddaḥ*, *drove away*. Source: stored WEB Genesis 20:9; Exodus 32:21, 30–31; 1 Kings 14:8; 2 Kings 17:21–23.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 17:29–32 — Jeroboam's shrines, reused
+
+After the exile, Jeroboam's institutions outlast his people. The settlers put their gods *in the houses of the high
+places which the Samaritans had made* (17:29). Jeroboam *made houses of high places* (1 Kings 12:31). They make *priests
+of the high places* *from among themselves*, *miqqəṣôṯām* (17:32). Jeroboam made priests *from among all the people*,
+*miqqəṣôṯ hāʿām* (1 Kings 12:31; 13:33). The lemma for *end* with *priest* is in the WLC only in those three verses.
+Bethel, where Jeroboam set the calf, is where the deported priest teaches (17:28). See [[The Resettlement of Samaria]].
+Source: stored WEB 1 Kings 12:29–31; 13:33; 2 Kings 17:28–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.

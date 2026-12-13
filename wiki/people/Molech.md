@@ -51,6 +51,15 @@ When Ahijah lists the gods *they have worshiped*, Ammon's is *Milcom the god of 
 not settle whether 11:7's *Molech* is the same god. See [[Milcom]] and [[Ahijah's Torn Garment]]. Source: stored WEB 1
 Kings 11:5, 7, 33.
 
+### Not named: *Adrammelech and Anammelech* — 2 Kings 17:31
+
+*The Sepharvites burned their children in the fire to Adrammelech and Anammelech, the gods of Sepharvaim* (17:31). Both
+names end in *-melech*, *king*, the word behind Molech's name, and the rite is the one Leviticus links to Molech
+(Leviticus 18:21; 20:2–5). Kings does not name Molech here or connect the Sepharvite gods with him; the link is the form
+of the names and the rite, and it is not adopted. See [[The Resettlement of Samaria]], [[Adrammelech (deity)]], and
+[[Anammelech]]. Source: stored WEB Leviticus 18:21; 20:2–5; 2 Kings 17:31. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Timeline / key events
 
 - Leviticus 18:21 — giving children to Molech forbidden, joined to profaning Yahweh's name.
@@ -76,6 +85,7 @@ Kings 11:5, 7, 33.
 - [[Chemosh]] — named with him in 11:7
 - [[Solomon]] — who built him a high place (11:7)
 - [[God]] — *I also will set my face against that person* (Leviticus 20:3)
+- [[Adrammelech (deity)]] and [[Anammelech]] — *the gods of Sepharvaim*, whose names end in *-melech*, and to whom children were burned (2 Kings 17:31)
 
 ## Themes associated
 

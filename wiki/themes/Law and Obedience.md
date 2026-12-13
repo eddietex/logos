@@ -1833,6 +1833,16 @@ statutes of the nations* and *the statutes of Israel* (17:8, 15–16, 19). *Stat
 and the nations' and the kings' in 17:8, 19. Judah is charged in the same terms: *Also Judah didn't keep the
 commandments of Yahweh their God* (17:19). See [[Why Israel Was Exiled]]. Source: stored WEB 2 Kings 17:8–19.
 
+### *The law of the god of the land* — 2 Kings 17:26–40
+
+The settlers' word for what they lack is *mišpāṭ*: they *don't know the law of the god of the land* (17:26). The phrase
+*mišpaṭ ʾĕlōhê hāʾāreṣ* is in the WLC only at 17:26 and 17:27. The same noun runs through the chapter eight times. The
+settlers keep their own *mišpāṭ*, *after the ways of the nations* (17:33), and *do what they did before* (17:34, 40).
+The covenant's *statutes, or the ordinances, or the law, or the commandment … which he wrote for you, you shall observe
+to do forever more* (17:34, 37) are set against both. The answer to the law is *they did not listen* (17:40), the
+verdict already given on Israel (17:14). See [[The Resettlement of Samaria]]. Source: stored WEB 2 Kings 17:24–41.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2236,6 +2246,7 @@ commandments of Yahweh their God* (17:19). See [[Why Israel Was Exiled]]. Source
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:31; *Jehu took no heed to walk in the law of Yahweh, the God of Israel, with all his heart*.
 - [[Amaziah King of Judah]] — 2 Kings 14:6; *written in the book of the law of Moses*; Deuteronomy 24:16 quoted.
 - [[Why Israel Was Exiled]] — 2 Kings 17:13–19; *according to all the law*; the statutes of the nations against Yahweh's.
+- [[The Resettlement of Samaria]] — 2 Kings 17:26–40; *the law of the god of the land*; *the statutes, or the ordinances, or the law, or the commandment*; *they did not listen*.
 
 ## Related themes
 

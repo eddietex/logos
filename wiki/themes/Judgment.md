@@ -1484,7 +1484,7 @@ Leviticus 10:2; Numbers 16:35; 1 Kings 18:38; 2 Kings 1:9–17.
 
 The youths who mocked Elisha at Bethel are mauled, forty-two of them, by two bears out of the woods (2 Kings 2:24).
 Kings has four judgments by beasts: the lion on the man of God from Judah (1 Kings 13:24) and on the prophet's fellow
-(20:36), the bears here, and the lions *Yahweh sent* among Samaria's settlers (2 Kings 17:25). Only the last is said
+(20:36), the bears here, and the lions *Yahweh sent* among Samaria's settlers (2 Kings 17:25; [[The Resettlement of Samaria]]). Only the last is said
 to be sent. Leviticus names wild animals among the covenant curses (26:22), and Ezekiel repeats it (5:17; 14:15). The
 text does not say the forty-two died, or give the reason for the judgment beyond the mockery and the curse. See
 [[Elisha Mocked at Bethel]],
@@ -1600,6 +1600,17 @@ yet* of 13:23 ends. And one verse warns of the next judgment: *Also Judah didn't
 [[Rejected All the Offspring of Israel - Leviticus 26.44, 2 Kings 17.20, and Jeremiah 31.37]]. Source: stored WEB
 Leviticus 26:44; Judges 2:14–16; 2 Kings 13:23; 17:18–23. WEB Jeremiah 31:37 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### *Yahweh sent lions among them* — 2 Kings 17:25–26
+
+The fourth judgment by beasts in Kings, and the only one the text says Yahweh *sent* (17:25). Its object is the new
+people in the land, *at the beginning of their dwelling there*, because *they didn't fear Yahweh*. *Lion* and *send*
+share a verse in the WLC only in 17:25–26. The covenant curse had said *I will send the wild animals among you*
+(Leviticus 26:22). The settlers' report reads the judgment as ignorance of *the law of the god of the land* (17:26), and
+the king of Assyria answers with a teacher, not a sacrifice. See [[The Resettlement of Samaria]],
+[[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]], and
+[[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB
+Leviticus 26:22; 2 Kings 17:25–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
@@ -2098,6 +2109,7 @@ Leviticus 26:44; Judges 2:14–16; 2 Kings 13:23; 17:18–23. WEB Jeremiah 31:37
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Yahweh began to send*, with no cause given.
 - [[The Fall of Samaria]] — 2 Kings 17:1–6; the end of Israel narrated before its cause is given (17:7; 18:12).
 - [[Why Israel Was Exiled]] — 2 Kings 17:18–23; Israel removed out of Yahweh's sight; Judah warned.
+- [[The Resettlement of Samaria]] — 2 Kings 17:25–26; *Yahweh sent lions among them, which killed some of them*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

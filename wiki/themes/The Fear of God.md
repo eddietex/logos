@@ -692,6 +692,20 @@ answers the claim with oil. See [[The Widow's Oil]] and
 [[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]]. Source: stored WEB 1 Kings 18:3, 12; 2 Kings 4:1;
 17:32–34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *They feared Yahweh, and also served their own gods* — 2 Kings 17:25–41
+
+The chapter where *fear* is said most often in Kings. The verb *yārēʾ* is in eleven of its eighteen verses. The settlers
+in Samaria *didn't fear Yahweh* (17:25), and lions were sent. A priest *taught them how they should fear Yahweh*
+(17:28), the lesson Deuteronomy wanted Israel to *learn* (Deuteronomy 4:10; 31:12–13). Then *They feared Yahweh, and
+also served their own gods* (17:33), and the next verse says *They don't fear Yahweh* (17:34). The contradiction is
+flagged on the passage page and left open. The covenant is quoted with fear as its verb: *You shall not fear other
+gods*, three times, a phrase in the WLC only in this chapter (17:7, 35, 37, 38), and *you shall fear Yahweh … and he
+will deliver you* (17:36, 39). Deuteronomy joined fear and service — *You shall fear Yahweh your God; and you shall
+serve him* (6:13). The settlers split them. See [[The Resettlement of Samaria]],
+[[They Feared Yahweh and Served Their Own Gods - Joshua 24.14, 1 Kings 18.21, and Zephaniah 1.5]], and
+[[You Shall Not Fear Other Gods - Judges 6.10 and 2 Kings 17.35-38]]. Source: stored WEB Deuteronomy 4:10; 6:13;
+31:12–13; 2 Kings 17:7, 24–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -997,6 +1011,7 @@ answers the claim with oil. See [[The Widow's Oil]] and
 - [[Elijah and Obadiah]] — 1 Kings 18:3, 12; *Obadiah feared Yahweh greatly*; *I, your servant, have feared Yahweh
   from my youth*.
 - [[The Widow's Oil]] — 2 Kings 4:1; *You know that your servant feared Yahweh*.
+- [[The Resettlement of Samaria]] — 2 Kings 17:25–41; *taught them how they should fear Yahweh*; *They feared Yahweh, and also served their own gods*; *They don't fear Yahweh*.
 
 ## Related themes
 

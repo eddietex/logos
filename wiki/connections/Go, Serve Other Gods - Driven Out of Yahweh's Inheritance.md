@@ -105,3 +105,13 @@ other gods* abroad (1 Samuel 26:19); Naaman, going abroad, vows to serve none, a
 territorial reading recorded above is, for Naaman, the most natural one, but it remains a reading; the text gives only
 the request. See [[Naaman the Syrian]] and [[Damascus]]. Source: stored WEB Exodus 20:24; 1 Samuel 26:19; 2 Kings
 5:17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 17:26 — the god of the land
+
+The settlers in Samaria state the assumption behind David's complaint in so many words: the nations placed in the land
+*don't know the law of the god of the land*, and *therefore he has sent lions among them* (17:26). David said that being
+driven from Yahweh's inheritance meant being told *Go, serve other gods!* (1 Samuel 26:19). Naaman took the land's earth
+with him in order to worship its God elsewhere (5:17). The settlers come into the land and take up the land's god. Kings
+narrates the lions as Yahweh's doing and leaves the theology with the speakers. See [[The Resettlement of Samaria]].
+Source: stored WEB 1 Samuel 26:19; 2 Kings 5:17; 17:26–27. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.

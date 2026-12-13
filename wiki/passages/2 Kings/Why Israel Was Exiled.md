@@ -305,7 +305,8 @@ says: Israel was exiled because it did not keep the covenant, and Judah is warne
 - [[Ahaz King of Judah]] (16:3–4) — *pass through the fire*; *under every green tree*, said first of a king of Judah
 - [[Naboth's Vineyard]] (1 Kings 21:20–25) — *sold yourself to do that which is evil*
 - [[The Death of Elisha]] (13:23) — *he didn't cast them from his presence as yet*
-- 2 Kings 17:24–41; 18:8, 12; 21:2–15; 23:10, 27; 24:2–3, 20 *(stored WEB; not yet ingested)*; 2 Chronicles 36:13–16; Nehemiah 9:16–17, 29–30; Job 27:12; Psalm 62:10; Jeremiah 2:5; 7:25–26; 23:16; 25:4–5; 31:37; 33:24–26; Ezekiel 33:11; Zechariah 1:4–6 *(WEB checked)*
+- [[The Resettlement of Samaria]] (17:24–41) — the settlers, and the second and third *to this day*
+- 2 Kings 18:8, 12; 21:2–15; 23:10, 27; 24:2–3, 20 *(stored WEB; not yet ingested)*; 2 Chronicles 36:13–16; Nehemiah 9:16–17, 29–30; Job 27:12; Psalm 62:10; Jeremiah 2:5; 7:25–26; 23:16; 25:4–5; 31:37; 33:24–26; Ezekiel 33:11; Zechariah 1:4–6 *(WEB checked)*
 - [[The Golden Calf]] (Exodus 32) — *a stiff-necked people*; *a great sin*
 - [[Covenant Warnings and Remembered Promises]] (Leviticus 26:14–46) — *if you shall reject my statutes*; *I will not reject them*
 - [[No Form Seen and No Image Made]] (Deuteronomy 4:15–31) — *all the army of the sky*
@@ -318,7 +319,7 @@ says: Israel was exiled because it did not keep the covenant, and Judah is warne
 
 **Boundary.** 17:7–23, as planned. 17:7 opens with *wayhî kî*, *It was so because*, and the reasons run to the summary
 of 17:23, *So Israel was carried away … to this day*. 17:24 turns to the people *the king of Assyria brought … and
-placed … in the cities of Samaria instead of the children of Israel* — the next box, *The Resettlement of Samaria*,
+placed … in the cities of Samaria instead of the children of Israel* — the next box, [[The Resettlement of Samaria]],
 whose own *to this day* (17:34, 41) answers this one.
 
 **Title.** *Why Israel Was Exiled*, kept from the plan. No other passage page has the title.

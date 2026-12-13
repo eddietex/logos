@@ -894,6 +894,18 @@ son* stands against *Three sons were born to Absalom* (14:27), and the wiki reco
 and [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. Source: stored WEB 1 Samuel 15:12;
 2 Samuel 14:27; 18:18. WEB Isaiah 56:5 checked at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
 
+### *You shall not forget the covenant* — 2 Kings 17:38
+
+In the covenant the narrator quotes, *You shall not forget the covenant that I have made with you* (17:38) stands
+between two repetitions of *You shall not fear other gods*. *Forget* with *covenant* is Moses' warning, *Be careful,
+lest you forget the covenant of Yahweh your God … and make yourselves a carved image* (Deuteronomy 4:23), and his
+promise that Yahweh will not *forget the covenant of your fathers which he swore to them* (4:31). The next clause, *he
+will deliver you out of the hand of all your enemies* (17:39), has the words of Judges 8:34, *The children of Israel
+didn't remember Yahweh their God, who had delivered them out of the hand of all their enemies*. The forgetting is given
+as a warning here, after Kings has already told it. See [[The Resettlement of Samaria]] and
+[[No Form Seen and No Image Made]]. Source: stored WEB Deuteronomy 4:23, 31; Judges 8:34; 2 Kings 17:38–39. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1217,6 +1229,7 @@ and [[A Pillar and a Name - Genesis 35.20, 2 Samuel 18.18, and Isaiah 56.5]]. So
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:5–13; the history recited over the basket in the first person plural, and *"neither have I forgotten them"*.
 - [[The Death of Solomon]] — 1 Kings 11:41; *aren't they written in the book of the acts of Solomon?* — the first of
   Kings' citations of a written record of a reign; see [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]].
+- [[The Resettlement of Samaria]] — 2 Kings 17:38; *You shall not forget the covenant that I have made with you*.
 
 ## Related themes
 

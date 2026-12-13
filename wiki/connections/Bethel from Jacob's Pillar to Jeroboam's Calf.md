@@ -156,3 +156,12 @@ tribe which will supply the other half of Jeroboam's pair.** **[[Dan (person)]]'
 belongs to the tribe that steals a Levite and a graven image in Judges 18** and gives its name to
 [[Dan (city)]], **where 1 Kings 12:29 puts the second calf.** **Genesis says none of that**, and the
 wiki records the trajectory rather than reading it into the verse.
+
+### 2 Kings 17:28 now ingested — the priest sent back
+
+After the exile, Bethel is a school. *One of the priests whom they had carried away from Samaria came and lived in
+Bethel, and taught them how they should fear Yahweh* (17:28). The place where Jacob was named Israel and Jeroboam set
+his calf is where foreigners are taught Israel's God. The result is fear of Yahweh alongside their own gods (17:33). The
+chapter recalls *the children of Jacob, whom he named Israel* (17:34). See [[The Resettlement of Samaria]] and
+[[Exiled Priest (at Bethel)]]. Source: stored WEB Genesis 35:10; 1 Kings 12:29; 2 Kings 17:28–34. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

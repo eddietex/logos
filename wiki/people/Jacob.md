@@ -756,7 +756,7 @@ On Carmel Elijah takes *twelve stones, according to the number of the tribes of 
 word came, saying, "Israel shall be your name"* (1 Kings 18:31). *Yiśrāʾēl yihyeh šəmeḵā* stands in the WLC only there
 and at Bethel (Genesis 35:10), and *Yahweh's word came to* is the prophetic formula, used of the patriarch. Five
 verses later Elijah prays to *the God of Abraham, of Isaac, and of Israel* (18:36) — the new name in the triad where
-Exodus 3:15 has *Jacob*. 2 Kings 17:34 will recall *the children of Jacob, whom he named Israel* (WEB checked). See
+Exodus 3:15 has *Jacob*. 2 Kings 17:34 recalls *the children of Jacob, whom he named Israel* ([[The Resettlement of Samaria]]). See
 [[Elijah on Mount Carmel]] and [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB
 Genesis 35:10; Exodus 3:15; 1 Kings 18:31, 36. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
@@ -769,6 +769,17 @@ are in the WLC only here, at Exodus 2:24, and at Leviticus 26:42. Judah was spar
 the fathers. Jacob is recalled, not present. See [[The Death of Elisha]] and
 [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB
 Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### *The children of Jacob, whom he named Israel* — 2 Kings 17:34
+
+At the end of the northern kingdom, Kings uses the patriarch's two names for the people the covenant was given to: *the
+commandment which Yahweh commanded the children of Jacob, whom he named Israel* (17:34). With these four lemmas together
+the phrase is in the WLC only here. The naming it recalls happened at Bethel (Genesis 35:10), and Elijah had quoted it
+at Carmel (1 Kings 18:31). In the same chapter a deported priest lives at Bethel and teaches the settlers *how they
+should fear Yahweh* (17:28). The verse belongs to the stretch whose subject is disputed, the settlers or Israel's
+descendants; the flag is on the passage page. See [[The Resettlement of Samaria]] and
+[[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB Genesis 35:10; 1 Kings 18:31; 2 Kings
+17:28, 34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 
@@ -1188,6 +1199,7 @@ Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures mo
   Israel*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
 - [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
+- [[The Resettlement of Samaria]] — 2 Kings 17:34; *the children of Jacob, whom he named Israel*.
 
 ## Related people
 

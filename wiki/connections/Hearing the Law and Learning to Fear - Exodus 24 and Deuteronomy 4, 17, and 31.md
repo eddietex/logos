@@ -13,6 +13,7 @@ tags: [connection]
 - [[Hear Israel and Love Yahweh]] — Deuteronomy 6:6–9.
 - [[The Law for the King]] — Deuteronomy 17:18–20.
 - [[Read the Law to All Israel]] — Deuteronomy 31:9–13.
+- [[The Resettlement of Samaria]] — **2 Kings 17:27–28** — *let him teach them the law of the god of the land … and taught them how they should fear Yahweh*. Stored WEB.
 
 ## Analysis
 
@@ -47,3 +48,13 @@ Written preservation serves audible instruction and practiced obedience. Ruler, 
 priests, elders, children, and resident foreigners participate in different ways; possession
 of a written text does not replace learning it. See [[Law and Obedience]], [[Remembrance]],
 and [[The Fear of God]].
+
+### 2 Kings 17:27–28 — fear taught to foreigners
+
+Deuteronomy wanted the reading of the law to make Israel, and the foreigner within its gates, *learn to fear Yahweh*
+(31:12–13). In 2 Kings 17 the fear of Yahweh is taught by order of the king of Assyria: a deported priest *taught them
+how they should fear Yahweh* (17:28). The verb is *yārâ*, the teaching verb behind *tôrâ*, not Deuteronomy's *lāmaḏ*.
+The lesson produced fear and not exclusive service: *They feared Yahweh, and also served their own gods* (17:33). No
+book is read and no assembly gathered. The covenant the narrator then quotes ends *You shall not forget the covenant*
+(17:38). See [[The Resettlement of Samaria]]. Source: stored WEB Deuteronomy 31:12–13; 2 Kings 17:27–38. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -1063,6 +1063,17 @@ deportation (17:6, 23). The people who were given the land on the nations' remov
 nations did. See [[Why Israel Was Exiled]] and [[Like All the Nations - Deuteronomy 17.14 and 1 Samuel 8.5, 20]].
 Source: stored WEB 2 Kings 17:6–15, 23.
 
+### *These nations feared Yahweh* — 2 Kings 17:24–41
+
+The nations Yahweh *cast out from before the children of Israel* (17:8) are answered by other nations brought in.
+Settlers from Babylon, Cuthah, Avva, Hamath, and Sepharvaim *possessed Samaria* (17:24), with *yāraš*, the verb of the
+conquest. They call themselves, through their spokesmen, *the nations which you have carried away* (17:26). Each nation
+makes its own god (17:29), and they serve *after the ways of the nations from among whom they had been carried away*
+(17:33). The last verse calls them *these nations*, who feared Yahweh and served their images *to this day* (17:41).
+This is the first place the Old Testament names *the Samaritans* (17:29). See [[The Resettlement of Samaria]],
+[[The Samaritans]], and [[The Samaritans - 2 Kings 17.29, Ezra 4.2, and John 4.22]]. Source: stored WEB 2 Kings 17:8,
+24–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1462,6 +1473,7 @@ Source: stored WEB 2 Kings 17:6–15, 23.
 - [[Ahaz King of Judah]] — 2 Kings 16:3, 7–10; *the abominations of the nations*; Assyria hired; an altar from Damascus.
 - [[The Fall of Samaria]] — 2 Kings 17:3–6; Assyria takes Samaria; Egypt courted; Israel settled among the Medes.
 - [[Why Israel Was Exiled]] — 2 Kings 17:8–15; the nations cast out, and Israel carried away as they were.
+- [[The Resettlement of Samaria]] — 2 Kings 17:24–41; five nations settled in Samaria; *these nations feared Yahweh, and also served their engraved images*.
 
 ## Related themes
 

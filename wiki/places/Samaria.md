@@ -18,8 +18,7 @@ Samaria, will surely happen* (13:32). In the WLC *Šōmərôn* stands first here
 Omri *bought the hill Samaria of Shemer for two talents of silver … and called the name of the city which he built
 Samaria, after the name of Shemer, the owner of the hill*. In the old prophet's mouth the name is ahead of its time; the
 narrator writes from a day when *the cities of Samaria* meant the northern kingdom, as in 2 Kings 17:24–26 and 23:19,
-where Josiah removes *all the houses also of the high places that were in the cities of Samaria* (WEB checked; not yet
-ingested). Flagged, not harmonized. See [[The Man of God from Judah]]. Source: stored WEB 1 Kings 13:32; 16:24. WEB 2
+where Josiah removes *all the houses also of the high places that were in the cities of Samaria* (WEB checked; 23:19 not yet ingested). Flagged, not harmonized. See [[The Man of God from Judah]] and [[The Resettlement of Samaria]]. Source: stored WEB 1 Kings 13:32; 16:24. WEB 2
 Kings 17:24–26; 23:18–19 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
@@ -255,6 +254,17 @@ narrator's. See [[The Fall of Samaria]], [[Samaria Was Taken - 2 Kings 17.3-6 an
 20:1, 20; 2 Kings 6:24; 7:6–7; 17:1–6; 18:9–10. WEB Micah 1:6 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Instead of the children of Israel* — 2 Kings 17:24–41
+
+The land and its cities are given new people: *The king of Assyria brought men from Babylon, from Cuthah, from Avva, and
+from Hamath and Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel; and they
+possessed Samaria, and lived in its cities* (17:24). *The cities of Samaria*, the old prophet's phrase (1 Kings 13:32),
+names the whole northern country. A priest *carried away from Samaria* is sent back to teach at Bethel (17:28). Each
+nation puts its gods in *the houses of the high places which the Samaritans had made* (17:29), the only place the Old
+Testament uses the word *Samaritans*. They fear Yahweh and serve their own gods *to this day* (17:33, 41). See
+[[The Resettlement of Samaria]], [[The Samaritans]], and [[The Samaritans - 2 Kings 17.29, Ezra 4.2, and John 4.22]].
+Source: stored WEB 1 Kings 13:32; 2 Kings 17:24–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -296,6 +306,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The Fall of Samaria]] — 2 Kings 17:1–6; Hoshea's nine years; besieged three years and taken; Israel carried to Assyria.
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]]
+- [[The Resettlement of Samaria]] — 2 Kings 17:24–41; *the cities of Samaria instead of the children of Israel*; *the Samaritans*
 
 ## Related places
 
@@ -353,3 +364,4 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
   15:8–14, [[Zechariah and Shallum]]
 - Pekahiah killed by Pekah in the fortress of the king's house — 2 Kings 15:25
 - Hoshea reigns nine years; Samaria besieged three years and taken by the king of Assyria; Israel carried away — 2 Kings 17:1–6, [[The Fall of Samaria]]
+- Resettled by the king of Assyria with men from five nations, who fear Yahweh and serve their own gods — 2 Kings 17:24–41, [[The Resettlement of Samaria]]

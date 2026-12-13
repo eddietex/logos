@@ -1023,6 +1023,18 @@ charged before to a particular king, of Israel or of Judah; here they are summed
 [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]. Source: stored WEB 1 Kings 15:12;
 21:26; 2 Kings 17:7–17; 21:11, 21; 23:24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Every nation made gods of their own* — 2 Kings 17:29–41
+
+After the exile the land fills with other gods, named one by one: Succoth Benoth, Nergal, Ashima, Nibhaz, Tartak,
+Adrammelech, and Anammelech, each name in the WLC only here except Adrammelech (17:30–31). They are set *in the houses
+of the high places which the Samaritans had made* (17:29), in the shrines Israel built. The settlers do not leave Yahweh
+out; they add him: *They feared Yahweh, and also served their own gods* (17:33), *and also served their engraved images*
+(17:41). *Serve* with *pəsîlîm* as its object is in the WLC only here and at 2 Chronicles 33:22. Kings gives no
+description of any of these gods, only the peoples who made them. See [[The Resettlement of Samaria]],
+[[Succoth Benoth]], [[Nergal]], [[Ashima]], [[Nibhaz]], [[Tartak]], [[Adrammelech (deity)]], and [[Anammelech]]. Source:
+stored WEB 2 Kings 17:24–41. WEB 2 Chronicles 33:22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1222,6 +1234,7 @@ charged before to a particular king, of Israel or of Judah; here they are summed
 - [[Jotham King of Judah]] — 2 Kings 15:35; *the high places were not taken away*, the last time.
 - [[Ahaz King of Judah]] — 2 Kings 16:3–4; the way of the kings of Israel; a son through the fire; the king in the high places.
 - [[Why Israel Was Exiled]] — 2 Kings 17:7–17; the catalogue of the reasons for the fall.
+- [[The Resettlement of Samaria]] — 2 Kings 17:29–41; every nation's gods in the houses of the high places; *served their engraved images*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

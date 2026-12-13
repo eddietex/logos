@@ -77,6 +77,14 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 Later texts (WEB and tags; *not yet ingested*): Assyrian conquest (2 Kings 18:34; Isaiah 10:9), and Ezekiel's northern
 border (Ezekiel 47:16–20).
 
+### *The men of Hamath made Ashima* — 2 Kings 17:24, 30
+
+Hamath, whose *entrance* had marked Israel's northern border and which Jeroboam son of Joash recovered (14:25, 28), now
+sends settlers into Israel's land: *the king of Assyria brought men from … Hamath*, and *the men of Hamath made Ashima*
+(17:24, 30). In the Rabshakeh's taunt it heads the list of cities whose gods did not save them, *Where are the gods of
+Hamath?* (18:34; not yet ingested). See [[The Resettlement of Samaria]] and [[Ashima]]. Source: stored WEB 2 Kings
+14:25, 28; 17:24, 30; 18:34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25, 28; the north end of the restored border; *Hamath, which had belonged to
   Judah*, recovered.
@@ -88,6 +96,7 @@ border (Ezekiel 47:16–20).
 - [[The Borders of the Land]] — Numbers 34:1–29.
 
 - [[The Twelve Spies]] — Numbers 13:21; *the entrance of Hamath*
+- [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; settlers from Hamath; *the men of Hamath made Ashima*
 
 ## Related places
 
@@ -103,3 +112,4 @@ border (Ezekiel 47:16–20).
 - The spies reach *the entrance of Hamath* — Numbers 13:21
 - Jeroboam son of Joash restores Israel's border from its entrance, and recovers the city — 2 Kings 14:25, 28,
   [[Jeroboam the Son of Joash]]
+- Its men are settled in the cities of Samaria, and make Ashima — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]

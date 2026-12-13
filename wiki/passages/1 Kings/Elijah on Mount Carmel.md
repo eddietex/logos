@@ -151,8 +151,7 @@ saying, "Israel shall be your name."* The kingdom on Carmel is ten tribes (11:31
 and here; Moses built *an altar under the mountain, and twelve pillars for the twelve tribes of Israel* (Exodus 24:4).
 *ʾĂšer hāyâ ḏəḇar-yhwh ʾēlāyw*, *to whom Yahweh's word came*: the prophetic formula of 17:2, 8 and 18:1, used of
 Jacob. *Yiśrāʾēl yihyeh šəmeḵā*, *Israel shall be your name*, stands in the WLC only here and at Bethel (Genesis
-35:10); 2 Kings 17:34 will echo it at the fall of the north, *the children of Jacob, whom he named Israel* (WEB
-checked). See [[Twelve Stones and Twelve Names - The Breastplate and the New Jerusalem]],
+35:10); 2 Kings 17:34 will echo it at the fall of the north, *the children of Jacob, whom he named Israel* (see [[The Resettlement of Samaria]]). See [[Twelve Stones and Twelve Names - The Breastplate and the New Jerusalem]],
 [[Renamed and Still Called Jacob - The Two Namings of Israel]], and [[Jacob]].
 
 *With the stones he built an altar in Yahweh's name*. *Stones*, *build*, and *altar* share a verse otherwise only in

@@ -204,8 +204,7 @@ of Jabin, *he mightily oppressed* (4:3; all WLC). The prophet's history ends wit
 WLC). Joshua 24:15 has *ʾĕlōhê hāʾĕmōrî ʾăšer ʾattem yōšəbîm bəʾarṣām* (WLC), the same clause except for
 the spelling of the participle. Joshua offered the gods of the Amorites as one choice Israel might make.
 The prophet treats that choice as already made. The command not to *fear* other gods, rather than not
-to *serve* them, appears later in 2 Kings 17:35–38; that is from memory, and the book is not stored, so
-it is cited by reference only.
+to *serve* them, appears later in 2 Kings 17:35–38, now ingested; see [[The Resettlement of Samaria]] and [[You Shall Not Fear Other Gods - Judges 6.10 and 2 Kings 17.35-38]].
 
 **Where the speech ends.** No *therefore* follows the charge. A common reading is that the speech was
 cut off, or left open so that 6:11 can supply the answer. Some scholars also note that a Dead Sea Scroll
@@ -229,5 +228,4 @@ Numbers 31:7, 10 from stored WEB. Hebrew read from the Westminster Leningrad Cod
 morphhb, GitHub `wlc/Gen.xml`, `Exod.xml`, `Lev.xml`, `Deut.xml`, `Josh.xml`, `Judg.xml`), with its
 lemma and morphology data, 2026-11-15. The *only here* claims are limited to those six files. Reported,
 not verified: the derivations of *minhārâ*; *dālal* and *dal* as one root; 4QJudg^a's text of 6:6–11;
-the readings of the speech's ending and of Midian after Numbers 31. 2 Kings 17:35–38 cited from memory
-by reference only.
+the readings of the speech's ending and of Midian after Numbers 31. 2 Kings 17:35–38 was first cited from memory; now checked against stored WEB, 2026-12-13.

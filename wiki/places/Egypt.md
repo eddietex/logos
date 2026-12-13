@@ -1028,6 +1028,7 @@ again, as the land Yahweh *brought them up out of* (17:7, [[Why Israel Was Exile
 - [[The Fall of Samaria]] — 2 Kings 17:4; *he had sent messengers to So king of Egypt*.
 - [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
 - [[Why Israel Was Exiled]] — 2 Kings 17:7; *who brought them up out of the land of Egypt from under the hand of Pharaoh king of Egypt*, the ground of the charge
+- [[The Resettlement of Samaria]] — 2 Kings 17:36; *who brought you up out of the land of Egypt with great power and with an outstretched arm*
 
 ## Related places
 
@@ -1152,3 +1153,4 @@ again, as the land Yahweh *brought them up out of* (17:7, [[Why Israel Was Exile
   [[Rehoboam's Reign in Judah]]
 - Hoshea sends messengers to So king of Egypt, and is imprisoned by the king of Assyria — 2 Kings 17:4, [[The Fall of Samaria]]
 - The Exodus remembered at the head of the reasons for the fall of Samaria — 2 Kings 17:7, [[Why Israel Was Exiled]]
+- Recalled as the place Yahweh brought Israel up from *with great power and with an outstretched arm*, in the covenant quoted to the settlers — 2 Kings 17:36, [[The Resettlement of Samaria]]

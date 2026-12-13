@@ -958,6 +958,19 @@ fathers that held off the end *as yet* (13:23) no longer does. See [[Why Israel 
 Leviticus 26:15, 44; 2 Kings 13:23; 17:15, 20. WEB Isaiah 33:8; Jeremiah 31:37 checked at bible-api.com
 (`translation=web`), 2026-12-13.
 
+### *With whom Yahweh had made a covenant* — 2 Kings 17:35–39
+
+The covenant is quoted at length at the end of the northern kingdom, to people who were never party to it. *With whom
+Yahweh had made a covenant, and commanded them* (17:35) introduces a speech that is not any one verse of the Torah: no
+other gods, fear Yahweh *who brought you up out of the land of Egypt with great power and with an outstretched arm*,
+keep the statutes *forever more*, and *You shall not forget the covenant that I have made with you* (17:35–38). *Forget*
+with *covenant* is in the WLC at Deuteronomy 4:23, 31, here, and in Proverbs 2:17, Psalm 44:17 (WLC 44:18), and Jeremiah
+50:5. The promise attached is deliverance *out of the hand of all your enemies* (17:39), and the response is *However
+they did not listen* (17:40). See [[The Resettlement of Samaria]] and
+[[Great Power and an Outstretched Arm - Deuteronomy 9.29, 2 Kings 17.36, and Jeremiah 32.17]]. Source: stored WEB
+Deuteronomy 4:23, 31; Proverbs 2:17; 2 Kings 17:34–40. WEB Psalm 44:17; Jeremiah 50:5 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1298,6 +1311,7 @@ Leviticus 26:15, 44; 2 Kings 13:23; 17:15, 20. WEB Isaiah 33:8; Jeremiah 31:37 c
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:4, 17; *made a covenant with them*; *a covenant between Yahweh and the king and the people, that they should be Yahweh's people*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:15, 20; the covenant rejected; *Yahweh rejected all the offspring of Israel*.
+- [[The Resettlement of Samaria]] — 2 Kings 17:35–39; *with whom Yahweh had made a covenant*; *You shall not forget the covenant*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

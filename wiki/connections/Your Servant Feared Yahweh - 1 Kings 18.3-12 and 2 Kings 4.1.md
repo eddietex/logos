@@ -12,7 +12,7 @@ tags: [connection]
   water* (18:3–4); *But I, your servant, have feared Yahweh from my youth* (18:12). Stored WEB.
 - [[The Widow's Oil]] — **2 Kings 4:1** — *Your servant my husband is dead. You know that your servant feared Yahweh.
   Now the creditor has come to take for himself my two children to be slaves.* Stored WEB.
-- **2 Kings 17:32–33** *(not yet ingested; stored WEB)* — *So they feared Yahweh, and also made from among themselves
+- [[The Resettlement of Samaria]] — **2 Kings 17:32–33** — *So they feared Yahweh, and also made from among themselves
   priests of the high places … They feared Yahweh, and also served their own gods.*
 
 ## Analysis
@@ -51,3 +51,13 @@ Obadiah and the dead prophet is, in Kings' last use of it, what a divided worshi
 Sources: stored WEB 1 Kings 18:3–13; 2 Kings 4:1; 17:32–34. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: *hāyâ* (1961) directly before *yārēʾ* (3372 or 3373), then *ʾeṯ* and *YHWH*, only 1 Kings 18:3; 2 Kings
 4:1; 17:32. The tradition is reported from memory; Josephus and the Targum were not consulted.
+
+### 2 Kings 17:32–33 now ingested — the same words, divided
+
+The third use of *was fearing Yahweh* has the plural, *wayyihyû yərēʾîm ʾeṯ-YHWH*, *So they feared Yahweh* (17:32), and
+17:33 puts the object first, *ʾeṯ-YHWH hāyû yərēʾîm*. Then it adds what the other two do not: *and also served their own
+gods*. For Obadiah and the prophet's husband, fearing Yahweh meant keeping his prophets alive. For the settlers it sits
+alongside other gods, and the next verse says *They don't fear Yahweh* (17:34). The phrase that commended two servants
+of Yahweh describes a fear the text then denies. See [[The Resettlement of Samaria]] and
+[[They Feared Yahweh and Served Their Own Gods - Joshua 24.14, 1 Kings 18.21, and Zephaniah 1.5]]. Source: stored WEB 1
+Kings 18:3, 12; 2 Kings 4:1; 17:32–34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

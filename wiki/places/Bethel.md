@@ -217,6 +217,17 @@ before (10:28) keeps the calves, and the two towns are named together as at thei
 [[Jehu Destroys the Worship of Baal]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB
 1 Kings 12:29; 2 Kings 10:28–29.
 
+### *Came and lived in Bethel, and taught them* — 2 Kings 17:28
+
+After the exile Bethel has a priest again. *One of the priests whom they had carried away from Samaria came and lived in
+Bethel, and taught them how they should fear Yahweh* (17:28). The text does not say why Bethel, but it was the royal
+shrine of Jeroboam's calf (1 Kings 12:29–33) and the place where Jacob was named Israel (Genesis 35:10), and the same
+chapter speaks of *the children of Jacob, whom he named Israel* (17:34). What the priest taught at Bethel produced a
+people who *feared Yahweh, and also served their own gods* (17:33). Josiah will come to Bethel's altar and to *all the
+houses also of the high places that were in the cities of Samaria* (23:15–20; not yet ingested). See
+[[The Resettlement of Samaria]] and [[Exiled Priest (at Bethel)]]. Source: stored WEB Genesis 35:10; 1 Kings 12:29–33; 2
+Kings 17:28–34; 23:15–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Samuel Anoints Saul]] — 1 Samuel 10:3; three men going up *to God to Bethel*.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; first town on Samuel's yearly circuit.
@@ -274,6 +285,7 @@ before (10:28) keeps the calves, and the two towns are named together as at thei
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:23–24; youths come out of the city and mock Elisha; two bears from the
   woods.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29; *the golden calves that were in Bethel and that were in Dan*, kept by Jehu.
+- [[The Resettlement of Samaria]] — 2 Kings 17:28; the deported priest lives there and teaches the settlers
 
 ## Related places
 
@@ -323,3 +335,4 @@ before (10:28) keeps the calves, and the two towns are named together as at thei
 - Youths of the city mock Elisha, *Go up, you baldy!*; he curses them in Yahweh's name, and two bears maul forty-two —
   2 Kings 2:23–24, [[Elisha Mocked at Bethel]]
 - Its calf kept by Jehu after Baal is destroyed — 2 Kings 10:29, [[Jehu Destroys the Worship of Baal]]
+- A priest sent back from Assyria lives there and teaches the settlers how to fear Yahweh — 2 Kings 17:28, [[The Resettlement of Samaria]]

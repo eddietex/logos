@@ -12,7 +12,7 @@ tags: [connection]
 - [[A Prophet Condemns Ahab]] — **1 Kings 20:35–36** — *Because you have not obeyed Yahweh's voice, behold, as soon as
   you have departed from me, a lion will kill you*
 - [[Elisha Mocked at Bethel]] — **2 Kings 2:24** — *two female bears came out of the woods, and mauled forty-two of those youths*
-- **2 Kings 17:25–26** *(not yet ingested; WEB checked)* — *Yahweh sent lions among them, which killed some of them*
+- [[The Resettlement of Samaria]] — **2 Kings 17:25–26** — *Yahweh sent lions among them, which killed some of them*
 
 ## Analysis
 
@@ -69,3 +69,13 @@ lion is a messenger of a word disobeyed. See [[Judgment]], [[Signs and Wonders]]
 Sources: stored WEB 1 Kings 13:24–28, 32; 20:35–36. WEB 2 Kings 17:24–26 checked at bible-api.com (`translation=web`),
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11: lemmas 738 + 4191 at 1 Kings 13:24, 26; 2 Kings 17:26;
 Ecclesiastes 9:4; 738 + 5221 at 1 Kings 20:36; *biḏḇar YHWH* in Kings only 1 Kings 13:1, 2, 5, 9, 17, 18, 32; 20:35.
+
+### 2 Kings 17 now ingested — the lions of Samaria
+
+The third lion story differs from the first two at every point. The victims are not prophets but settlers, the lions are
+many (*hāʾărāyôt*), the cause is not a broken word but that *they didn't fear Yahweh* (17:25), and the text says Yahweh
+*sent* them; *lion* and *send* share a verse in the WLC only at 17:25–26. The settlers read the lions as a land god's
+anger at people who *don't know the law of the god of the land* (17:26), and the remedy is a teacher, a priest sent back
+to Bethel (17:27–28). The lions of 1 Kings 13 were met on the road out of Bethel, and the cure for the lions of 2 Kings
+17 is taught in Bethel. See [[The Resettlement of Samaria]] and [[Exiled Priest (at Bethel)]]. Source: stored WEB 1
+Kings 13:24; 2 Kings 17:25–28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

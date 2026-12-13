@@ -15,7 +15,7 @@ tags: [connection]
 - [[The Man of God from Judah]] — **1 Kings 13:24** — *a lion met him by the way and killed him* (stored WEB)
 - [[Elisha Mocked at Bethel]] — **2 Kings 2:24** — *two female bears came out of the woods, and mauled forty-two of
   those youths* (stored WEB)
-- **2 Kings 17:25** *(not yet ingested; stored WEB)* — *they didn't fear Yahweh. Therefore Yahweh sent lions among
+- [[The Resettlement of Samaria]] — **2 Kings 17:25** — *they didn't fear Yahweh. Therefore Yahweh sent lions among
   them, which killed some of them*
 - **Ezekiel 5:17; 14:15** *(not yet ingested; WEB checked)* — *I will send on you famine and evil animals, and they
   will bereave you*; *If I cause evil animals to pass through the land*
@@ -83,3 +83,12 @@ of Remaliah against Judah* (2 Kings 15:37). Two kings are sent in the word used 
 32:24; 2 Kings 15:37; 17:25. WEB Ezekiel 14:13; Amos 8:11 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: the hiphil of lemma 7971 at Exodus 8:17; Leviticus 26:22;
 2 Kings 15:37; Ezekiel 14:13; Amos 8:11 only.
+
+### 2 Kings 17:25 now ingested
+
+The curse falls on the land's new people, not the old. Leviticus threatened Israel with the beasts *among you* (26:22).
+Kings has Yahweh send lions *among them*, among the settlers placed *instead of the children of Israel*, *at the
+beginning of their dwelling there* (17:24–25). The curse attaches to the land and to the fear owed in it, not only to
+Israel. The settlers say the same in their own terms, *the law of the god of the land* (17:26). See
+[[The Resettlement of Samaria]]. Source: stored WEB Leviticus 26:22; 2 Kings 17:24–26. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.

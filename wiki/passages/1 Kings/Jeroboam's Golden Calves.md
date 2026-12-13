@@ -114,7 +114,7 @@ made* (2 Kings 23:15). See [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.
 [[Bethel from Jacob's Pillar to Jeroboam's Calf]], [[Bethel]], and [[Dan (city)]].
 
 **High places and priests (12:31).** *He made houses of high places* — *bêṯ bāmôṯ*, a singular construct, *a house of
-high places*; the plural *bāttê habbāmôṯ* follows at 13:32 and 2 Kings 23:19, and *bêṯ habbāmôṯ* at 2 Kings 17:29, 32. Solomon had sacrificed
+high places*; the plural *bāttê habbāmôṯ* follows at 13:32 and 2 Kings 23:19, and *bêṯ habbāmôṯ* at 2 Kings 17:29, 32 ([[The Resettlement of Samaria]]). Solomon had sacrificed
 *in the high places* before the house was built (3:2–4) and built them for his wives' gods afterward (11:7). *And made
 priests from among all the people* — *miqqəṣôṯ hāʿām*, *from the ends of the people*, a phrase the WLC has only here and
 at 13:33 (2 Kings 17:32 has *miqqəṣôṯām*, as does Judges 18:2 of the five Danite spies) — *who were not of the sons of Levi*. The law gave the priesthood to Aaron

@@ -124,7 +124,7 @@ word came, saying, "Israel shall be your name"* (18:31). *Yiśrāʾēl yihyeh š
 not the Jabbok's (32:28), and stands in the WLC only in those two verses. The verse keeps both names as this page has
 traced them: the tribes are *the sons of Jacob*, and the name given is *Israel*. Elijah then prays to *the God of
 Abraham, of Isaac, and of Israel* (18:36), the new name where Exodus 3:15 kept the old. 2 Kings 17:34 will say it once
-more of the fallen north, *the children of Jacob, whom he named Israel* (WEB checked). See [[Elijah on Mount Carmel]].
+more of the fallen north, *the children of Jacob, whom he named Israel* (see [[The Resettlement of Samaria]]). See [[Elijah on Mount Carmel]].
 Source: stored WEB Genesis 32:28; 35:10; Exodus 3:15; 1 Kings 18:31, 36. WEB 2 Kings 17:34 checked at bible-api.com,
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
@@ -151,3 +151,11 @@ Mighty One of **Jacob** … the stone of **Israel**"*** (49:24). **49:2 inverts 
 *Jacob* was told and *Israel* sat up; here the sons summoned are *Jacob's* and the father they are to
 hear is *Israel*. **And the death is the plain name**: *"When **Jacob** finished charging his sons"*
 (49:33).
+
+### 2 Kings 17:34 now ingested
+
+*The children of Jacob, whom he named Israel* (17:34). With these four lemmas together the phrase is in the WLC only
+here. As at Carmel, the tribes are Jacob's sons and the name given is Israel, and here the naming is recalled when the
+kingdom that carried the name *Israel* has been removed from its land (17:23). The priest who teaches the settlers lives
+at Bethel (17:28), the place of the second naming (Genesis 35:10). See [[The Resettlement of Samaria]]. Source: stored
+WEB Genesis 35:10; 1 Kings 18:31; 2 Kings 17:23–34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

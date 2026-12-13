@@ -97,7 +97,7 @@ will send the teeth of animals on them* (Deuteronomy 32:24); and Ezekiel repeats
 they will bereave you* (Ezekiel 5:17, WEB checked; 14:15). *Šākal*, *bereave*, is the word of the previous pericope's
 land, *məšakkāleṯ* (2:19), which Yahweh's word through Elisha healed (2:21). At Jericho the bereaving stopped; at
 Bethel the beasts come out and bereave. Kings does not cite Leviticus here, and it does not say Yahweh *sent* the
-bears, as it will say he *sent lions* among the settlers of Samaria (2 Kings 17:25). See
+bears, as it will say he *sent lions* among the settlers of Samaria (2 Kings 17:25; [[The Resettlement of Samaria]]). See
 [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]].
 
 **Jericho and Bethel.** The two scenes after the Jordan are set side by side and answer each other. Jericho is the

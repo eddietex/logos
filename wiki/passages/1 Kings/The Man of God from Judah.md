@@ -154,8 +154,7 @@ sign rather than an accident is the lion's restraint, which the narrator states 
 not eaten the body, nor mauled the donkey* (13:28). The lion, the donkey, and the corpse stand together on the road; the
 beast kills and does not feed. At 20:35–36 a man of *the sons of the prophets* who will not strike his fellow *by
 Yahweh's word* is told *because you have not obeyed Yahweh's voice … a lion will kill you*, and it does (stored WEB; not
-yet ingested); and in 2 Kings 17:25–26 *Yahweh sent lions* among the settlers in *the cities of Samaria* who *didn't
-fear Yahweh* (WEB checked). See [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]].
+yet ingested); and in 2 Kings 17:25–26 *Yahweh sent lions* among the settlers in *the cities of Samaria* who *didn't fear Yahweh* (see [[The Resettlement of Samaria]]). See [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]].
 
 **"Alas, my brother!" (13:29–32).** The old prophet brings the body back on the donkey *to mourn, and to bury him*, and
 lays it *in his own grave* (*bəqiḇrô*, 13:30). The sentence of 13:22 is kept exactly: not the tomb of his fathers, but a
@@ -174,7 +173,7 @@ liar's bones are spared because they lie beside the true prophet's. On the buria
 the *bêṯ bāmôṯ* Jeroboam made (12:31), and the first time *Šōmərôn* stands in the WLC. The city is built and named only
 at 16:24, when Omri *bought the hill Samaria of Shemer … and called the name of the city which he built Samaria* (stored
 WEB; not yet ingested). In the old prophet's mouth the name is ahead of its time; the narrator writes from a day when
-*the cities of Samaria* meant the northern kingdom, as in 2 Kings 17:24–26 and 23:19. Recorded as the text has it, not
+*the cities of Samaria* meant the northern kingdom, as in 2 Kings 17:24–26 ([[The Resettlement of Samaria]]) and 23:19. Recorded as the text has it, not
 harmonized. See [[Samaria]].
 
 **Jeroboam did not return (13:33–34).** *After this thing Jeroboam didn't return from his evil way* (*lōʾ-šāḇ … middarkô

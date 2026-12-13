@@ -83,6 +83,15 @@ up (16:7–9) now ends the kingdom of Israel. The places of settlement — [[Hal
 are named here and in the second telling (18:11). See [[The Fall of Samaria]] and
 [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings 15:19–20; 16:7–9; 17:3–6; 18:9–11.
 
+### *The nations which you have carried away* — 2 Kings 17:24–27
+
+Assyria does to the land of Israel what it did to Israel. It carries peoples away and places them elsewhere. Its king
+brings settlers from Babylon, Cuthah, Avva, Hamath, and Sepharvaim and places them *in the cities of Samaria* (17:24).
+He hears their complaint about the lions and sends back a deported priest (17:26–27). Kings records the policy without
+comment: one people removed, others brought in, and the cult of *the god of the land* taught to the newcomers by order
+of the king. See [[The Resettlement of Samaria]]. Source: stored WEB 2 Kings 17:6, 24–27. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -98,6 +107,7 @@ are named here and in the second telling (18:11). See [[The Fall of Samaria]] an
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
 - [[Why Israel Was Exiled]] — 2 Kings 17:23; *carried away out of their own land to Assyria to this day*
+- [[The Resettlement of Samaria]] — 2 Kings 17:24–27; its king resettles Samaria and sends back a priest
 
 ## Related places
 
@@ -119,3 +129,4 @@ are named here and in the second telling (18:11). See [[The Fall of Samaria]] an
 - Ahaz hires its king; Damascus taken; changes to Yahweh's house *because of the king of Assyria* — 2 Kings 16:7–18, [[Ahaz King of Judah]]
 - Hoshea made Shalmaneser's servant; imprisoned; Samaria taken; Israel deported to Halah, the Habor, Gozan, and the cities of the Medes — 2 Kings 17:3–6, [[The Fall of Samaria]]
 - Israel in Assyria *to this day* — 2 Kings 17:23, [[Why Israel Was Exiled]]
+- Its king brings men from five places into the cities of Samaria — 2 Kings 17:24, [[The Resettlement of Samaria]]

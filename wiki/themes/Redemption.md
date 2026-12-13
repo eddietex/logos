@@ -547,6 +547,17 @@ brought them up out of the land of Egypt from under the hand of Pharaoh king of 
 with Egypt is Jethro's phrase (Exodus 18:10). The deliverance is the ground of the charge; Kings narrates no redemption
 from Assyria. See [[Why Israel Was Exiled]]. Source: stored WEB Exodus 18:10; 2 Kings 17:7.
 
+### *Who brought you up out of the land of Egypt with great power* — 2 Kings 17:36, 39
+
+The covenant quoted to the settlers grounds the fear of Yahweh in the Exodus: *who brought you up out of the land of
+Egypt with great power and with an outstretched arm* (17:36). With *great power*, the phrase is in the WLC only here, at
+Deuteronomy 9:29, and at Jeremiah 27:5 and 32:17, where it is said of creation. It promises deliverance to come: *he
+will deliver you out of the hand of all your enemies* (17:39), words found elsewhere only in Judges 8:34, where Israel
+*didn't remember* the God who had done it, and in the heading of Psalm 18. See [[The Resettlement of Samaria]] and
+[[Great Power and an Outstretched Arm - Deuteronomy 9.29, 2 Kings 17.36, and Jeremiah 32.17]]. Source: stored WEB
+Deuteronomy 9:29; Judges 8:34; 2 Kings 17:36–39. WEB Jeremiah 27:5; 32:17 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -640,6 +651,7 @@ from Assyria. See [[Why Israel Was Exiled]]. Source: stored WEB Exodus 18:10; 2 
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:5; *Yahweh gave Israel a savior*, unnamed.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *he saved them by the hand of Jeroboam the son of Joash*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:7; the Exodus as the ground of the charge.
+- [[The Resettlement of Samaria]] — 2 Kings 17:36, 39; *with great power and with an outstretched arm*; *he will deliver you*.
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

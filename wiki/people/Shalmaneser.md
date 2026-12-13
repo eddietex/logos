@@ -30,20 +30,37 @@ there), is read by some as this king and by others as a Moabite king. All report
 Source: stored WEB 2 Kings 17:3–6; 18:9–13. WEB Isaiah 20:1; Hosea 10:14 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The king of Assyria brought men from Babylon* — 2 Kings 17:24–27
+
+The king who resettles Samaria is not named either. *The king of Assyria brought men from Babylon, from Cuthah, from
+Avva, and from Hamath and Sepharvaim, and placed them in the cities of Samaria* (17:24). When lions kill some of them,
+the report comes to him, and he commands a deported priest to be sent back to teach *the law of the god of the land*
+(17:26–27). He is filed here, with the last king of Assyria Kings has named, and is not identified with him. Ezra gives
+two other names in connection with the settlers: the people who come to Zerubbabel say they have sacrificed to Yahweh
+*since the days of Esar Haddon king of Assyria, who brought us up here* (Ezra 4:2), and their letter names *the nations
+whom the great and noble Osnappar brought over* (Ezra 4:10). Sargon II's inscriptions are commonly cited as claiming
+settlements in Samaria (recalled, not checked). Several deportations under several kings is the common account
+(reported, not adopted). See [[The Resettlement of Samaria]] and
+[[The Samaritans - 2 Kings 17.29, Ezra 4.2, and John 4.22]]. Source: stored WEB 2 Kings 17:24–27. WEB Ezra 4:2, 10
+checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Timeline / key events
 - Comes up against Hoshea; receives his submission and tribute — 2 Kings 17:3
 - *(Unnamed, 17:4–6)* finds Hoshea's conspiracy; imprisons him; besieges Samaria three years and takes it; deports Israel
 - *(Not yet ingested)* Named as the besieger of Samaria in Hezekiah's fourth year — 18:9
+- *(Unnamed, 17:24–27)* settles men from five places in the cities of Samaria; sends back a priest to teach them
 
 ## Appears in
 - [[The Fall of Samaria]] — 2 Kings 17:3–6
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
+- [[The Resettlement of Samaria]] — 2 Kings 17:24, 26–27; *the king of Assyria*, unnamed
 
 ## Related people
 - [[Hoshea (son of Elah)]] — his servant, who conspired against him (17:3–4)
 - [[So (king of Egypt)]] — the king to whom Hoshea sent (17:4)
 - [[Tiglath Pileser]] and [[Pul (king of Assyria)]] — the kings of Assyria before him in Kings (15:19, 29)
+- [[Exiled Priest (at Bethel)]] — the priest *the king of Assyria* sends back (17:27–28)
 
 ## Themes associated
 - [[Kingship and Empire]] — the overlord of Israel's last king (17:3)

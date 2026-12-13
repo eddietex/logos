@@ -48,8 +48,7 @@ Yahweh* (18:22) and *I, even I only, am left* (19:10, 14) (stored WEB; not yet i
 ### In tradition, the prophet's widow's husband — 2 Kings 4:1
 
 A prophet's widow tells Elisha *your servant feared Yahweh* (2 Kings 4:1), *hāyâ yārēʾ ʾeṯ-YHWH*: with the words in
-that order the phrase is in the WLC only of Obadiah (1 Kings 18:3), of her husband, and of the peoples settled in
-Samaria (2 Kings 17:32). An old Jewish tradition makes the dead man Obadiah, in debt from feeding the hundred prophets
+that order the phrase is in the WLC only of Obadiah (1 Kings 18:3), of her husband, and of the peoples settled in Samaria (2 Kings 17:32; [[The Resettlement of Samaria]]). An old Jewish tradition makes the dead man Obadiah, in debt from feeding the hundred prophets
 (recalled, not checked; reported, not adopted). The text does not name the husband, does not count Obadiah among the
 sons of the prophets, and does not tell of Obadiah's death. See
 [[Your Servant Feared Yahweh - 1 Kings 18.3-12 and 2 Kings 4.1]] and [[The Widow's Oil]]. Source: stored WEB 1 Kings

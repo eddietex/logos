@@ -41,7 +41,7 @@ master! For it was borrowed* (6:5), the woman on the wall of Samaria (6:26), and
 *Your servant my husband is dead* — *ʿaḇdəḵā ʾîšî mēṯ*. She does not call herself a widow; *ʾalmānâ* is not in the
 pericope, and the title is the wiki's. *You know that your servant feared Yahweh* — *hāyâ yārēʾ ʾeṯ-YHWH*. With the
 words in that order, the phrase is in the WLC only here, of Obadiah (*Now Obadiah feared Yahweh greatly*, 1 Kings
-18:3), and of the peoples settled in Samaria, who *feared Yahweh, and also … served their own gods* (2 Kings 17:32–33).
+18:3), and of the peoples settled in Samaria, who *feared Yahweh, and also … served their own gods* (2 Kings 17:32–33; [[The Resettlement of Samaria]]).
 Obadiah said it of himself in nearly her words, *I, your servant, have feared Yahweh from my youth* (1 Kings 18:12),
 and the one deed told of him is that he hid a hundred of Yahweh's prophets and fed them (18:4, 13). An old Jewish
 tradition makes her husband that Obadiah, in debt from feeding the prophets (recalled, not checked; reported, not
