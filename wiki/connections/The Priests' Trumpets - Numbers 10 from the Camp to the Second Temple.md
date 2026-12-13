@@ -10,7 +10,7 @@ tags: [connection]
 - [[The Two Silver Trumpets]] — Numbers 10:1–10
 - [[The War Against Midian]] — Numbers 31:6, *the trumpets for the alarm* with Phinehas
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:14 — trumpets at the crowning of Joash
-- 2 Kings 12:13 — trumpets among the temple vessels *(WEB checked, not yet ingested)*
+- [[Joash Repairs the Temple]] — 2 Kings 12:13 — trumpets among the temple vessels not made from the repair money
 - 1 Chronicles 15:24; 16:6 — priests blow before the ark *(WEB checked, not yet ingested)*
 - 2 Chronicles 5:12–13 — 120 priests, and the cloud fills the house *(WEB checked, not yet ingested)*
 - 2 Chronicles 13:12–15 — Abijah's priests in battle *(WEB checked, not yet ingested)*
@@ -79,3 +79,15 @@ blew trumpets* (11:14). The trumpets stand with the captains, not with the pries
 is in the scene but is not said to sound them. The open question above, who may blow, stands. Chronicles adds singers
 with instruments (2 Chronicles 23:13). Source: stored WEB Numbers 10:8; 2 Kings 11:14. WEB 2 Chronicles 23:13 checked at
 bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 12:13 — now ingested
+
+In [[Joash Repairs the Temple]]. *There were not made for Yahweh's house cups of silver, snuffers, basins, trumpets, any
+vessels of gold, or vessels of silver, of the money that was brought into Yahweh's house* (12:13; WLC 12:14). The
+trumpets stand in a list otherwise drawn from Solomon's furnishings — *the cups, the snuffers, the basins* (1 Kings
+7:50) — and so are counted among the house's vessels. The same people who *blew trumpets* at Joash's crowning (11:14)
+give money from which none are made: the repair takes it all. Chronicles says vessels were made from what was left
+(2 Chronicles 24:14), and does not name trumpets; flagged on
+[[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. Source: stored WEB 1 Kings 7:50; 2 Kings
+11:14; 12:13. WEB 2 Chronicles 24:14 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-13.

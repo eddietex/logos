@@ -938,6 +938,15 @@ only here. No king orders it and no prophet foretold it; it follows the covenant
 (11:17). See [[Athaliah Overthrown and Joash Crowned]] and [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB
 2 Kings 10:28; 11:17–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *However the high places were not taken away* — 2 Kings 12:3
+
+The king whose crowning ended with the house of Baal broken down (11:18) leaves Yahweh's high places standing: *The
+people still sacrificed and burned incense in the high places* (12:3), Jehoshaphat's sentence word for word (1 Kings
+22:43). The limit falls on a good verdict, as it does on every good king of Judah until Hezekiah. See
+[[Joash Repairs the Temple]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 1 Kings 22:43; 2 Kings
+11:18; 12:3.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1128,6 +1137,7 @@ only here. No king orders it and no prophet foretold it; it follows the covenant
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–29; *Ahab served Baal a little; but Jehu will serve him much*; *Thus Jehu destroyed Baal out of
   Israel*; the golden calves kept.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *All the people of the land went to the house of Baal, and broke it down*.
+- [[Joash Repairs the Temple]] — 2 Kings 12:3; *the high places were not taken away*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

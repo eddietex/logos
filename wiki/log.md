@@ -39297,3 +39297,85 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; 2 Chronicles 22:10–12; 23:1–21; 24:1–3, 6–7, 20; Matthew 2:13–18; Psalm 132:17–18;
 Ezekiel 21:14–17; Isaiah 49:23 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 12.1-16 — Joash Repairs the Temple
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 12:1–16.
+Created [[Joash Repairs the Temple]]. WLC checks: *Ṣiḇyâ* (6645) only 2 Kings 12:2 (WEB 12:1); 2 Chronicles 24:1, and
+*Ṣiḇyāʾ* (6644) only 1 Chronicles 8:9; hiphil *yārâ* (3384) with *kōhēn* (3548) in six verses (Deuteronomy 24:8; 2
+Kings 12:3; 17:27, 28; 2 Chronicles 15:3; Micah 3:11); *bāmôṯ* with *lōʾ sārû* as already tabled; *kesep̄ ʿōḇēr* only
+here and Genesis 23:16; *ʿērek* (6187) with *nep̄eš* only here, Leviticus 5:15; 27:2; *ʿālâ ʿal lēḇ* in seven verses;
+*makkār* (4378) only 12:6, 8 (WLC); *bedeq* (919) in eight verses, all with *ḥāzaq*, only 2
+Kings 12; 22:5; Ezekiel 27:9, 27; piel *ḥāzaq* with *bêṯ YHWH* in ten; niphal *ʾûṯ* (225) only here and Genesis 34:15,
+22, 23; *ʾārôn* (727) in 174 verses, outside the ark sense only Genesis 50:26; 2 Kings 12:10–11; 2 Chronicles 24:8, 10,
+11; *nāqaḇ* with *ḥōr* only here; *šōmərê hassap̄* in ten; *hakkōhēn haggāḏôl* in twenty, first in Kings at 12:11 (WLC);
+*mānâ* with *kesep̄* only here; *tāḵan* (8505) in thirteen, only here of money; *ḥārāšê hāʿēṣ* in four; *gōḏēr* (1443)
+in ten; *ḥōṣəḇê hāʾeḇen* only here and 1 Chronicles 22:2; *ʾaḇnê maḥṣēḇ* only here, 22:6, and 2 Chronicles 34:11;
+*məzammərôṯ* (4212) in five; *ʾĕmûnâ* with *ʿāśâ* in eight, *kî ḇeʾĕmûnâ hēm ʿōśîm* at 12:16 (WLC) and 22:7; piel
+*ḥāšaḇ* in sixteen; *ʾāšām* with *kesep̄* only here and Leviticus 5:15.
+
+New: passage [[Joash Repairs the Temple]]; person [[Zibiah]]; connections
+[[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]] (`parallel`),
+[[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]] (`verbal-parallel`), and
+[[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]] (`motif`). No new places or
+themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Kingship and Empire, Priesthood,
+Wealth and Possessions, Work, and Sacrifice and Offering extended, The Dwelling of God and Integrity added; key people
+Joash, Jehoiada, and Jehu extended, Zibiah added; key places Jerusalem extended, Beersheba added); people
+[[Joash (son of Ahaziah)]] and [[Jehoiada (priest)]] (their "ahead" paragraphs replaced by sections),
+[[Jehu (son of Nimshi)]] (a section), and [[Ahaziah (son of Jehoram)]] (related people); places [[Jerusalem]] and
+[[Beersheba]] (a section each); themes [[Kingship and Empire]], [[Priesthood]], [[The Dwelling of God]],
+[[Idolatry]], [[Wealth and Possessions]], [[Work]], [[Integrity]], and [[Sacrifice and Offering]] (a section and key
+passage each); connections
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]],
+[[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]], and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]] (markers replaced by links; a section each),
+[[Embalmed and Put in a Coffin - The Only Two Mummies in Scripture]] (correction section),
+[[Willing Hearts - The Sanctuary, the Temple, and the Collection]],
+[[The Half Shekel - Census, Ransom, and the Temple Tax]],
+[[Restitution to the Neighbor and for Holy Things]],
+[[A King Under Instruction - Proverbs 31.1-5 and Deuteronomy 17.17-20]],
+[[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]], and
+[[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]] (a section each); passage
+[[Athaliah Overthrown and Joash Crowned]] (its forward cross-reference to 12:1–21 linked). Indexes:
+[[books/index|Books]] (2 Kings 27 / 58); people (Joash (son of Ahaziah), Jehoiada (priest), and Jehu (son of Nimshi)
+extended in F–M, their "ahead" notes revised; Zibiah new in N–Z); places (Jerusalem, Beersheba); themes (the eight
+above); connections (The Chest Beside the Altar new in A–C, Joash and the Temple Repair new in I–N, Repairing the Breach
+of the House new in O–S; the ten above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 653
+passages, 617 people, 696 places, 88 themes, 1431 connections).
+
+Judgment calls: boundary kept as planned, 12:1–16, with Hazael, the source formula, and the murder (12:17–21) left as the
+next box, so Jehoash's closing frame falls in the next pericope. Title kept from the plan, *Joash* though the pericope
+says *Jehoash*, matching the person page; no collision now — Chronicles' parallel will need a `(Book)` qualifier when
+ingested. Zibiah unqualified: one woman of the name. No pages for the priests as a body, the keepers of the threshold,
+the king's scribe, the overseers, the craftsmen, or the chest; the chest got a connection page. Yahweh's house filed
+under [[The Dwelling of God]] as before. *The high priest* of 12:10 not identified with Jehoiada on any page beyond
+"the natural reading". [[God]] not revised: Yahweh is the subject of no verb in the pericope. Themes chosen: Kingship
+and Empire, Priesthood, The Dwelling of God, Idolatry, Wealth and Possessions, Work, Integrity, Sacrifice and Offering.
+Kept on the passage page rather than given connection pages: *kesep̄ ʿōḇēr* and Machpelah; niphal *ʾûṯ* and Genesis 34;
+*tāḵan* and Yahweh weighing hearts; *gāḏar* and the repairer of the breach; *šōmərê hassap̄* from Joash to Riblah;
+*məzammərôṯ* from Solomon to Babylon.
+
+Contradiction flagged and corrected in the open:
+[[Embalmed and Put in a Coffin - The Only Two Mummies in Scripture]] said that the only two uses of *ʾārôn* outside the
+ark sense are Joseph's coffin and 2 Kings 12:9; Chronicles' copy of the chest uses it three more times (2 Chronicles
+24:8, 10, 11). The sentence stands as true of the objects, not the uses, and the new section governs. Recorded, not
+resolved: the verdict's *all his days in which* against Chronicles' *all the days of Jehoiada* and its later apostasy;
+the three kinds of money against *the tax of Moses*; priests against Levites; the chest *beside the altar* against
+*outside at the gate*; *the high priest* against *the chief priest's officer*; no vessels made against vessels made
+from the rest — all tabled on the parallel page.
+
+Flagged, recorded, and left open: why the priests did not repair; whether they kept the money; how long the delay ran;
+how the house was damaged; who the high priest was. Reported, not adopted: *all his days* as *because*; *current money*
+as a separate category, or the half-shekel as included; *makkār* as acquaintance or assessor; the high priest as
+Jehoiada; the two vessel statements as referring to different times; *Zibiah* as *gazelle*; the chest moved between
+altar and gate.
+
+Versification: WEB 12:1–16 is WLC 12:2–17. Ketiv/Qere at 12:9, 11 (WLC 12:10, 12). Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 15:3; 23:2–8; 24:1–22; 29:3; 34:8–13; 1 Chronicles 9:19; 22:2; 26:27;
+Isaiah 40:12–13; 44:13; 58:12; 65:17; Jeremiah 3:16; 7:31; 35:4; 44:21; Ezekiel 18:25; 22:30; 27:9; Amos 9:11; Micah
+3:11; Esther 2:21; Mark 12:41–44; Luke 21:1–4 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

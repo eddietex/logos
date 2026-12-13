@@ -12,6 +12,7 @@ tags: [connection]
 - **2 Chronicles 22:10–23:21** *(not yet ingested; WEB checked)* — the same events in fifteen verses against Kings'
   twenty-one
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]] — the reign before, compared the same way
+- [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]] — the reign after, compared the same way
 
 ## Analysis
 
@@ -76,3 +77,11 @@ restoration by priests and Levites under a priest, with the law of the sanctuary
 Sources: stored WEB 2 Kings 11:1–21; 12:1. WEB 2 Chronicles 22:10–12; 23:1–21; 24:1–3 checked at bible-api.com
 (`translation=web`), 2026-12-13; not stored. 2 Chronicles 24:20 checked the same day. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13: 2 Kings 11 and 2 Chronicles 22:10–23:21 compared at the points tabled.
+
+### 2 Kings 12:1–16 — the reign that follows
+
+The comparison continues on [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. The pattern of
+2 Kings 11 holds there: where Kings has priests and the keepers of the threshold, Chronicles has Levites, and Chronicles
+supplies a cause Kings leaves unstated — *the sons of Athaliah, that wicked woman, had broken up God's house* (2
+Chronicles 24:7). Kings never says the temple was damaged under Athaliah; it says only that it needed repair (12:5).
+Source: stored WEB 2 Kings 12:5. WEB 2 Chronicles 24:7 checked at bible-api.com (`translation=web`), 2026-12-13.

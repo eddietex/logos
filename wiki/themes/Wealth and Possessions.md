@@ -1243,6 +1243,18 @@ with Achan's verb, *ṭāman* (Joshua 7:21), two chapters after Gehazi stored Na
 (5:24). They stop themselves: *We aren't doing right* (7:9). Then the whole city plunders the camp, and grain is cheap
 (7:16). See [[The Lepers and the Lifting of the Siege]] and [[Taken and Hidden - Achan's Tent and Gehazi's House]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *The money that was brought into Yahweh's house* — 2 Kings 12:4–16
+
+Silver comes into the house under three or four heads — how the list divides is not certain: the holy money, *current
+money* — a phrase used elsewhere only of Abraham's four hundred shekels for Machpelah (Genesis 23:16) — the money of
+persons by valuation (Leviticus 27:2), and the free gift *that it comes into any man's heart to bring* (12:4). Held by
+the priests, it repairs nothing for twenty-three years (12:6). Put in a chest, it is seen to be *much money*, tied up,
+counted, *weighed out* — *tāḵan*, a verb used elsewhere of Yahweh weighing hearts (Proverbs 16:2; 21:2) — and paid to the
+workmen (12:9–12). None of it goes to gold or silver vessels (12:13). The guilt and sin money stays with the priests
+(12:16). See [[Joash Repairs the Temple]] and
+[[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]. Source: stored WEB Genesis
+23:16; Leviticus 27:2; Proverbs 16:2; 21:2; 2 Kings 12:4–16.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1617,6 +1629,7 @@ with Achan's verb, *ṭāman* (Joshua 7:21), two chapters after Gehazi stored Na
 - [[Gehazi's Greed]] — 2 Kings 5:20–27; two talents and two changes of clothing taken by a lie; *Is it a time to receive
   money … olive groves and vineyards?*
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:8, 16; silver, gold, and clothing hidden; the camp plundered.
+- [[Joash Repairs the Temple]] — 2 Kings 12:4–16; three streams of silver; the chest; *much money*; counted, weighed, paid out; no vessels made.
 
 ## Related themes
 

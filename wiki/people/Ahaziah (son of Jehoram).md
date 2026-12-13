@@ -138,6 +138,7 @@ Ahaziah*, *the son of Ahaziah*. See [[Athaliah Overthrown and Joash Crowned]] an
 - [[Josiah (son of Amon)]] — the other king of Judah who dies at Megiddo and is carried home in a chariot (23:29–30)
 - [[Joash (son of Ahaziah)]] — his son, the survivor (11:2)
 - [[Jehosheba]] — his sister (11:2)
+- [[Zibiah]] — his wife, mother of Joash, *of Beersheba* (12:1)
 
 ## Themes associated
 

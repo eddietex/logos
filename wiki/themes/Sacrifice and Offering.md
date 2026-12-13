@@ -1153,6 +1153,17 @@ took his oldest son who would have reigned in his place, and offered him for a b
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB Genesis 22:2;
 Judges 11:31; 1 Kings 18:29, 36; 2 Kings 3:20, 27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The money for the trespass offerings, and the money for the sin offerings* — 2 Kings 12:4, 16
+
+The offerings appear here as money. The *money of the people for whom each man is evaluated* (12:4) is the vow of a
+person valued in silver (Leviticus 27:2); the gift *that it comes into any man's heart to bring* is the willing offering
+of the tabernacle (Exodus 35:5, 21–22). *The money for the trespass offerings, and the money for the sin offerings was
+not brought into Yahweh's house. It was the priests'* (12:16): the trespass offering *according to your estimation in
+silver* with its added fifth *given to the priest* (Leviticus 5:15–16), and the law's *The priest who makes atonement
+with them shall have it* (Leviticus 7:7). The repair money and the priests' portion are kept apart. See
+[[Joash Repairs the Temple]] and [[Restitution to the Neighbor and for Holy Things]]. Source: stored WEB Exodus 35:5,
+21–22; Leviticus 5:15–16; 7:7; 27:2; 2 Kings 12:4, 16.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1460,6 +1471,7 @@ Judges 11:31; 1 Kings 18:29, 36; 2 Kings 3:20, 27. Hebrew WLC (OpenScriptures mo
   people.
 - [[The Campaign Against Moab]] — 2 Kings 3:20, 27; *about the time of offering the sacrifice*; the firstborn offered
   on the wall.
+- [[Joash Repairs the Temple]] — 2 Kings 12:4, 16; the valuation money; the freewill gift; *the money for the trespass offerings, and the money for the sin offerings … was the priests'*.
 
 ## Related themes
 

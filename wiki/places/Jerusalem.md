@@ -385,6 +385,13 @@ king's house* (11:19). Then *all the people of the land rejoiced, and the city w
 judges' verb for the land at rest (Judges 3:11), used in Kings only here. The city is not named in the chapter. See
 [[Athaliah Overthrown and Joash Crowned]]. Source: stored WEB Judges 3:11; 2 Kings 11:1–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He reigned forty years in Jerusalem* — 2 Kings 12:1–16
+
+Jehoash reigns *forty years in Jerusalem* (12:1), and the house in it is repaired: money brought *into Yahweh's house*,
+a chest *beside the altar, on the right side as one comes into Yahweh's house*, carpenters, builders, masons, and stone
+cutters, *timber and cut stone to repair the damage to Yahweh's house* (12:4–12). The house is filed under
+[[The Dwelling of God]]. See [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings 12:1–16.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -468,6 +475,7 @@ judges' verb for the land at rest (Judges 3:11), used in Kings only here. The ci
 - [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–20; *the city was quiet*.
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
+- [[Joash Repairs the Temple]] — 2 Kings 12:1–16; *he reigned forty years in Jerusalem*; the temple repaired.
 
 ## Related places
 
@@ -537,3 +545,4 @@ judges' verb for the land at rest (Judges 3:11), used in Kings only here. The ci
 - Jehoram of Judah reigns eight years — 2 Kings 8:17, [[Jehoram King of Judah]]
 - Ahaziah of Judah reigns one year — 2 Kings 8:26, [[Ahaziah King of Judah]]
 - Ahaziah of Judah brought home dead in a chariot from Megiddo — 2 Kings 9:28, [[Jehu Kills Joram and Ahaziah]]
+- Jehoash reigns forty years; the temple repaired — 2 Kings 12:1–16, [[Joash Repairs the Temple]]

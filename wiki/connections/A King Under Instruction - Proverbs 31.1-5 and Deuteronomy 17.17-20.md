@@ -19,6 +19,8 @@ tags: [connection]
   not for drunkenness. See
   [[Woe to the Land - Proverbs 31.4-5, Isaiah 3.4, 5.11, and Ecclesiastes 10.16-17]].
 - [[Gideon's Ephod and Death]] — Judges 8:22–30; Gideon refuses to rule, then has much gold and *many wives*.
+- [[Joash Repairs the Temple]] — 2 Kings 12:2; *Jehoash did that which was right in Yahweh's eyes all his days in which
+  Jehoiada the priest instructed him*.
 
 ## Analysis
 
@@ -67,3 +69,16 @@ Source: stored WEB Deuteronomy 17:17–20.
 things Deuteronomy 17:17 withholds from a king. Judges does not cite Deuteronomy, and Gideon is not
 king; the overlap is in the nouns *wives* and *gold*, not the verb (WLC). See [[Gideon's Ephod and Death]]. Source: stored WEB
 Deuteronomy 17:17; Judges 8:23, 26, 30; Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-15.
+
+### A king taught by a priest — 2 Kings 12:2
+
+Now ingested in [[Joash Repairs the Temple]]. Kings' one verdict that names a king's teacher: *Jehoash did that which was
+right in Yahweh's eyes all his days in which Jehoiada the priest instructed him* (12:2). *Hôrāhû*, *instructed him*, is
+the verb Deuteronomy uses of the priests whom the king, like every Israelite, must heed: *according to all that they
+shall teach you* (Deuteronomy 17:10–11), in the chapter whose law for the king follows. Joash was crowned at seven
+(11:21) and taught by the priest who crowned him. Whether the verdict lasts only as long as the teaching — *in which* —
+or covers the reign because of it — *because* — the Hebrew does not decide; Chronicles reads it as Jehoiada's lifetime
+and tells a fall after his death (2 Chronicles 24:2, 17–22). Lemuel's teacher was his mother (Proverbs 31:1); Joash's
+is a priest. Source: stored WEB Deuteronomy 17:10–11; 2 Kings 11:21; 12:2; Proverbs 31:1. WEB 2 Chronicles 24:2, 17–22
+checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.

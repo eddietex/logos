@@ -1069,6 +1069,19 @@ anoint the king and Levites guard him (2 Chronicles 23:7, 11). See [[Athaliah Ov
 [[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]]. Source: stored WEB Numbers 3:32; 2 Kings 11:4–18. WEB
 2 Chronicles 23:7, 11 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Why don't you repair the damage to the house?* — 2 Kings 12:2–16
+
+The same priest who made the king now teaches him — *all his days in which Jehoiada the priest instructed him* (12:2),
+*hôrāhû*, the priest's verb of *tôrâ* (Leviticus 10:11; Deuteronomy 33:10) — and is called to account by him. The priests
+take the holy money *each man from his donor* to repair the house, and by the twenty-third year have not (12:5–6). The
+king takes the money and the repair out of their hands, and they *consented* (12:7–8). The priest who was rebuked bores
+the chest; *the priests who kept the threshold* take the money in; *the high priest*, his first title in Kings, counts it
+with the king's scribe (12:9–10). The workmen are trusted without an accounting (12:15). And the priests' portion is
+kept: *The money for the trespass offerings, and the money for the sin offerings … was the priests'* (12:16; Leviticus
+7:7; Numbers 18:9). See [[Joash Repairs the Temple]] and
+[[Restitution to the Neighbor and for Holy Things]]. Source: stored WEB Leviticus 7:7; 10:11; Numbers 18:9; Deuteronomy
+33:10; 2 Kings 12:2–16.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1328,6 +1341,7 @@ anoint the king and Levites guard him (2 Chronicles 23:7, 11). See [[Athaliah Ov
 -  [[The Man of God from Judah]] — 1 Kings 13:2, 33; *the priests of the high places*; *whoever wanted to, he
   consecrated him*.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:9–18; *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; *The priest appointed officers over Yahweh's house*.
+- [[Joash Repairs the Temple]] — 2 Kings 12:2–16; *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'*.
 
 ## Related themes
 

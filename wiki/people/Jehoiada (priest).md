@@ -34,15 +34,31 @@ Zechariah (24:20). Chronicles also has him choose two wives for the king (24:3).
 2 Kings 11:4–20. WEB 2 Chronicles 22:11; 23:1–21; 24:1–3, 6, 20 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
-**Ahead — not yet ingested (stored WEB).** *Jehoash did that which was right in Yahweh's eyes all his days in which
-Jehoiada the priest instructed him* (12:2); the king calls *Jehoiada the priest, and the other priests* to account over
-the temple repairs, and *Jehoiada the priest took a chest* and bored a hole in its lid (12:7–9).
+### *Jehoiada the priest instructed him* — 2 Kings 12:2–16
+
+The king's goodness is tied to him: *Jehoash did that which was right in Yahweh's eyes all his days in which Jehoiada the
+priest instructed him* (12:2). *Hôrāhû* is the hiphil of *yārâ*, the verb of *tôrâ*; with *kōhēn* in the same verse it is
+in the WLC in six verses, among them the priests who *teach* (Deuteronomy 24:8), the priest who *taught them how they
+should fear Yahweh* at Bethel (17:28), and *her priests teach for a price* (Micah 3:11). Whether the verdict lasted
+only while he taught, or covered the reign because he taught, the text leaves open. Then he is rebuked: by the king's
+twenty-third year the priests have not repaired the house, and the king calls *Jehoiada the priest, and … the other
+priests*: *Why don't you repair the damage to the house?* (12:6–7). The priests consent to take no more money and to
+leave the repair (12:8). *But Jehoiada the priest took a chest, and bored a hole in its lid, and set it beside the altar*
+(12:9): the one rebuked makes the remedy. *The high priest* who counts the money with the king's scribe (12:10) is
+unnamed; that he is Jehoiada is the natural reading, not said. Chronicles has *Jehoiada the chief* rebuked, the chest
+made at the king's command, and *the chief priest's officer* at the count (2 Chronicles 24:6, 8, 11), and tells his death
+at a hundred and thirty and his burial *among the kings* (24:15–16); Kings tells no death. See
+[[Joash Repairs the Temple]], [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]], and
+[[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]. Source: stored WEB Deuteronomy
+24:8; 2 Kings 12:2–10; 17:28. WEB 2 Chronicles 24:6–16; Micah 3:11 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 - Brings in the captains, makes covenant and oath, shows them the king's son; plans the guard; crowns and anoints Joash;
   has Athaliah killed outside the temple; makes the covenant of Yahweh, king, and people; appoints officers — 2 Kings
   11:4–20, [[Athaliah Overthrown and Joash Crowned]]
-- *(Not yet ingested)* Instructs the king; the chest for the temple repairs — 2 Kings 12:2–9
+- Instructs the king; rebuked with the priests; sets the chest beside the altar — 2 Kings 12:2–10,
+  [[Joash Repairs the Temple]]
 
 ## Appears in
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:4–20; *Jehoiada the priest*; *Don't let her be slain in
@@ -50,6 +66,12 @@ the temple repairs, and *Jehoiada the priest took a chest* and bored a hole in i
 - [[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]]
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 - [[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]]
+- [[Joash Repairs the Temple]] — 2 Kings 12:2–10; *all his days in which Jehoiada the priest instructed him*; the
+  chest.
+- [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]
+- [[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]
+- [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]
+- [[A King Under Instruction - Proverbs 31.1-5 and Deuteronomy 17.17-20]]
 
 ## Related people
 - [[Joash (son of Ahaziah)]] — the king he hid, crowned, and instructed (11:4–12; 12:2)
@@ -63,3 +85,4 @@ the temple repairs, and *Jehoiada the priest took a chest* and bored a hole in i
 - [[Priesthood]] — a priest who crowns a king and orders the temple (11:4–18)
 - [[Covenant]] — the captains' covenant; the covenant of Yahweh, king, and people (11:4, 17)
 - [[Kingship and Empire]] — the restoration of David's line (11:4–20)
+- [[The Dwelling of God]] — the chest beside the altar; the house repaired (12:9–14)

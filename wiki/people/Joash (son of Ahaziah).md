@@ -33,20 +33,38 @@ silent throughout; every verb of his crowning has another subject. See [[Athalia
 [[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]], and
 [[The King by the Pillar - 2 Kings 11.14 and 23.3]].
 
-**Ahead — not yet ingested (stored WEB).** He reigns forty years in Jerusalem; his mother is *Zibiah of Beersheba*; he
-*did that which was right in Yahweh's eyes all his days in which Jehoiada the priest instructed him*, but the high places
-remain (12:1–3). He orders the temple repaired (12:4–16), buys off Hazael with the temple treasures (12:17–18), and is
-killed by his servants in a conspiracy (12:20–21) — the *qešer* Athaliah cried at his crowning (11:14).
+### *Jehoash did that which was right in Yahweh's eyes* — 2 Kings 12:1–16
 
-Source: stored WEB 2 Samuel 7:12; 2 Kings 8:19; 11:1–21; 12:1–21; 13:9–10. Hebrew WLC (OpenScriptures morphhb), all 39
-files, 2026-12-13.
+His frame: *Jehoash began to reign in the seventh year of Jehu, and he reigned forty years in Jerusalem. His mother's
+name was Zibiah of Beersheba* (12:1). Forty years is David's and Solomon's span, and Kings gives it to no other king of
+Judah. His verdict is good and bounded twice: *right in Yahweh's eyes all his days in which Jehoiada the priest
+instructed him* — or *all his days, because* Jehoiada instructed him; the Hebrew allows both — and *the high places
+were not taken away* (12:2–3). No measure is given against David; his son Amaziah is measured by him (14:3).
+
+The one act of his reign told at length is the repair of the house he was hidden and crowned in. He orders the priests
+to take the holy money and *repair the damage to the house* (12:4–5); by his twenty-third year they have not (12:6). His
+first recorded words are a rebuke to the priest who crowned him: *Why don't you repair the damage to the house?* (12:7).
+The money is taken out of the priests' hands, Jehoiada's chest is set beside the altar, and the king's scribe counts
+with the high priest (12:8–10); the workmen are paid and not audited, *for they dealt faithfully* (12:15). **Flagged:**
+Chronicles reads the verdict as *all the days of Jehoiada the priest* and tells a turn to the Asherah poles and the
+stoning of Jehoiada's son Zechariah after the priest's death (2 Chronicles 24:2, 17–22); Kings tells neither. Recorded
+on [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]], not reconciled. See
+[[Joash Repairs the Temple]] and [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]].
+
+**Ahead — not yet ingested (stored WEB).** He buys off Hazael with the temple treasures (12:17–18), and is killed by his
+servants in a conspiracy at the house of Millo (12:20–21) — the *qešer* Athaliah cried at his crowning (11:14).
+
+Source: stored WEB 2 Samuel 7:12; 2 Kings 8:19; 11:1–21; 12:1–21; 13:9–10; 14:3. WEB 2 Chronicles 24:1–22 checked at
+bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 - Saved from Athaliah's massacre by Jehosheba; hidden six years in Yahweh's house — 2 Kings 11:1–3,
   [[Athaliah Overthrown and Joash Crowned]]
 - Shown to the captains; crowned, given the testimony, anointed, acclaimed; enthroned at seven — 2 Kings 11:4–21,
   [[Athaliah Overthrown and Joash Crowned]]
-- *(Not yet ingested)* Reigns forty years; repairs the temple; killed by conspiracy — 2 Kings 12
+- Reigns forty years; right *all his days in which Jehoiada the priest instructed him*; rebukes the priests and has the
+  temple repaired — 2 Kings 12:1–16, [[Joash Repairs the Temple]]
+- *(Not yet ingested)* Buys off Hazael; killed by conspiracy — 2 Kings 12:17–21
 
 ## Appears in
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–21; *Joash the son of Ahaziah*; *Long live the king!*; *Jehoash
@@ -58,12 +76,20 @@ files, 2026-12-13.
 - [[The King by the Pillar - 2 Kings 11.14 and 23.3]]
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 - [[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]]
+- [[Joash Repairs the Temple]] — 2 Kings 12:1–16; *right in Yahweh's eyes all his days in which Jehoiada the priest
+  instructed him*; *Why don't you repair the damage to the house?*
+- [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]
+- [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]
+- [[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]
+- [[A King Under Instruction - Proverbs 31.1-5 and Deuteronomy 17.17-20]]
+- [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]
 
 ## Related people
 - [[Ahaziah (son of Jehoram)]] — his father (11:2)
 - [[Athaliah (daughter of Ahab)]] — his grandmother, by 8:26; who sought to kill him (11:1)
 - [[Jehosheba]] — his aunt, who saved him (11:2)
 - [[Jehoiada (priest)]] — who crowned him and instructed him (11:4–17; 12:2)
+- [[Zibiah]] — his mother, *of Beersheba* (12:1)
 - [[Jehoram (son of Jehoshaphat)]] — his grandfather
 - [[David]] — his forefather; *the spears and shields that had been king David's* guard him (11:10)
 - [[Joash (father of Gideon)]] — not this man
@@ -72,3 +98,5 @@ files, 2026-12-13.
 - [[Kingship and Empire]] — the hidden heir crowned (11:12)
 - [[Covenant]] — the covenant of Yahweh, king, and people (11:17)
 - [[Providence]] — preserved without a narrated word of Yahweh (11:1–3)
+- [[Priesthood]] — taught by a priest; rebukes the priests (12:2, 7)
+- [[The Dwelling of God]] — repairs the house he was hidden in (12:4–14)

@@ -153,6 +153,12 @@ wiki. See [[Jehu Destroys the Worship of Baal]], [[A Great Sacrifice - Judges 16
 **Ahead — not yet ingested (stored WEB).** The fourth generation, Zechariah son of Jeroboam, killed after six months:
 *This was Yahweh's word which he spoke to Jehu … So it came to pass* (15:8–12).
 
+### *In the seventh year of Jehu* — 2 Kings 12:1
+
+Judah's next king is dated by his reign: *Jehoash began to reign in the seventh year of Jehu* (12:1). The synchronism
+agrees with the chapter before — Jehu and Athaliah came to power in the same year, and Athaliah reigned six (9:27; 11:1–4).
+See [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings 9:27; 11:1–4; 12:1.
+
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Israel; the second sword — 1 Kings 19:16–17,
@@ -215,6 +221,7 @@ wiki. See [[Jehu Destroys the Worship of Baal]], [[A Great Sacrifice - Judges 16
 - [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 - [[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
+- [[Joash Repairs the Temple]] — 2 Kings 12:1; *in the seventh year of Jehu*.
 
 ## Related people
 

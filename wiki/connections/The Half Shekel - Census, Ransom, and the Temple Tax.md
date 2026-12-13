@@ -24,6 +24,8 @@ tags: [connection]
 - [[The War Against Midian]] — Numbers 31:48–54; after counting their men, *there lacks not one man of
   us*, the officers bring gold *to make atonement for our souls before Yahweh*, and it goes into the Tent
   *for a memorial for the children of Israel before Yahweh*
+- [[Joash Repairs the Temple]] — **2 Kings 12:4** — the temple money under Joash, by kind; **2 Chronicles 24:6, 9** names
+  it *the tax of Moses* *(not yet ingested; WEB checked)*
 
 ## Analysis
 
@@ -109,3 +111,16 @@ for what follows a count: the *plague* stopped at the end is *maggēpâ* (24:21,
 (24:13, 15); Exodus 30:12 has *negep*, from the same root as *maggēpâ* (WLC). The silver that does change hands in the
 chapter is the fifty shekels David pays for the threshing floor and oxen (24:24), so that his offering will not *cost me
 nothing*. The ransom reading remains an inference. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 2 Kings 12:4 and 2 Chronicles 24:6, 9 — Joash's repair
+
+Now ingested in [[Joash Repairs the Temple]]. Kings names the money for the temple repair by kind — *the money of the
+holy things*, *current money*, *the money of the people for whom each man is evaluated*, and the free gift (12:4) — and
+does not mention the census half-shekel. Chronicles' copy names only the half-shekel: *Why haven't you required of the
+Levites to bring in the tax of Moses the servant of Yahweh … for the Tent of the Testimony?*, proclaimed through Judah
+and Jerusalem as *the tax that Moses the servant of God laid on Israel in the wilderness* (2 Chronicles 24:6, 9) — the
+*atonement money* of Exodus 30:16, *for the service of the Tent of Meeting*. That Kings' *money of the people for whom
+each man is evaluated* includes the half-shekel is reported, not adopted; the phrase's nearest match is the vow of a
+person by valuation (Leviticus 27:2). See
+[[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. Source: stored WEB Exodus 30:13–16;
+Leviticus 27:2; 2 Kings 12:4. WEB 2 Chronicles 24:5–9 checked at bible-api.com (`translation=web`), 2026-12-13.

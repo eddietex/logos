@@ -112,3 +112,11 @@ from the twenty-seventh, when the army made him king (16:15–16), end in the th
 counted whole. The wiki takes the twelve years as counted from the camp and the thirty-first year as the end of the
 division with Tibni; this is a reckoning from the text's numbers, not a statement in it. See
 [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 15:25, 28; 16:8–29.
+
+### 2 Kings 12:1 now ingested
+
+In [[Joash Repairs the Temple]]. *Jehoash began to reign in the seventh year of Jehu, and he reigned forty years in
+Jerusalem* (12:1; WLC 12:2, *wəʾarbāʿîm šānâ mālaḵ*). In the WLC the age stands in the verse before (11:21, WLC 12:1),
+so the formula is whole across the chapter break. Forty is David's span (2 Samuel 5:4) and Solomon's (1 Kings 11:42),
+and no other king of Judah has it in Kings. Source: stored WEB 2 Samuel 5:4; 1 Kings 11:42; 2 Kings 11:21; 12:1. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

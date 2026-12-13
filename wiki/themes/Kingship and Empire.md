@@ -1746,6 +1746,17 @@ boy survives, stands *by the pillar, as the tradition was* (11:14), is bound in 
 [[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]]. Source: stored WEB 2 Samuel 7:12; 2 Kings 11:1–21.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *All his days in which Jehoiada the priest instructed him* — 2 Kings 12:1–8
+
+The boy crowned without a frame gets one: *in the seventh year of Jehu … forty years in Jerusalem*, his mother named
+(12:1). His verdict is the first in Kings tied to a teacher rather than to a father: *right in Yahweh's eyes all his
+days in which Jehoiada the priest instructed him* (12:2) — or *because* Jehoiada instructed him; the Hebrew allows both.
+The king who was silent through his crowning speaks first as the house's owner calling its priests to account: *Why
+don't you repair the damage to the house?* (12:7). Chronicles tells a fall after the priest's death (2 Chronicles
+24:17–22); Kings does not. See [[Joash Repairs the Temple]] and
+[[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. Source: stored WEB 2 Kings 12:1–16. WEB 2 Chronicles 24:17–22
+checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2124,6 +2135,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
   guardians; the court purged.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:30, 34–36; *your descendants shall sit on the throne of Israel to the fourth generation*.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:3, 12, 19–21; *while Athaliah reigned over the land*; *Long live the king!*; *He sat on the throne of the kings*.
+- [[Joash Repairs the Temple]] — 2 Kings 12:1–8; forty years; *all his days in which Jehoiada the priest instructed him*; the king calls the priests to account.
 
 ## Related themes
 

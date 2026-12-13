@@ -18,6 +18,8 @@ tags: [connection]
   (*nādab*), now of volunteers for war.
 - 1 Chronicles 29:1–17 — gifts for the temple and David's prayer; verified WEB, not yet ingested.
 - 2 Corinthians 9:1–15 — the collection for the saints; verified WEB, not yet ingested.
+- [[Joash Repairs the Temple]] — 2 Kings 12:4; *all the money that it comes into any man's heart to bring into Yahweh's
+  house*, turned to the repair.
 
 ## Analysis
 
@@ -77,3 +79,15 @@ checked in local raw WEB, 2026-10-25.
 [[Sacrifice and Offering]] and [[Wealth and Possessions]] can include a freely directed heart,
 shared preparation, and a purpose beyond the donor. The comparison preserves the different
 beneficiaries and settings instead of making every gift a building contribution.
+
+### What comes into a man's heart — 2 Kings 12:4
+
+Now ingested in [[Joash Repairs the Temple]]. Among the money Jehoash turns to the repair of the temple is *all the money
+that it comes into any man's heart to bring into Yahweh's house* — *ʾăšer yaʿăleh ʿal leḇ-ʾîš*, *that goes up on a man's
+heart* (12:4). The words are not Exodus' *nāḏîḇ lēḇ*, *willing heart* (Exodus 35:5), but the gift is the same kind:
+unrequired, and the giver's own idea. *ʿĀlâ ʿal lēḇ* is otherwise a prophets' phrase, mostly of what never came to mind
+(Isaiah 65:17; Jeremiah 3:16; 7:31). The tabernacle's willing gifts had to be stopped for excess (Exodus 36:5–7); the
+temple's sat twenty-three years unspent (12:6), until a chest made them visible as *much money* (12:10). See
+[[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]. Source: stored WEB Exodus 35:5;
+36:5–7; 2 Kings 12:4–10. WEB Isaiah 65:17; Jeremiah 3:16; 7:31 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

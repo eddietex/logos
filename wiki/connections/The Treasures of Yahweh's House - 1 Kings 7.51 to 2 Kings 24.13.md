@@ -14,6 +14,8 @@ tags: [connection]
   Stored WEB.
 - [[Abijam and Asa of Judah]] — **1 Kings 15:15, 18** — Asa *took all the silver and the gold that was left in the
   treasures of Yahweh's house, and the treasures of the king's house*, and sent it to Ben Hadad.
+- [[Joash Repairs the Temple]] — **2 Kings 12:4, 13** — *the money of the holy things*; no vessels of gold or silver made
+  from it
 - **2 Kings 12:18** *(not yet ingested; WEB checked)* — Jehoash of Judah sent the holy things and *all the gold that
   was found in the treasures of Yahweh's house, and of the king's house* to Hazael.
 - **2 Kings 14:14** *(not yet ingested; WEB checked)* — Jehoash of Israel *took all the gold and silver, and all the
@@ -70,3 +72,15 @@ repeats the shape of 7:51; then Asa *took all the silver and the gold that was l
 with Baasha. Kings' only other *šōḥaḏ* is Ahaz's payment to Assyria from the same treasuries (2 Kings 16:8, WLC). The
 first king of Judah to pay out the treasures himself is the first one Kings calls *right in Yahweh's eyes*. Source:
 stored WEB Exodus 23:8; Deuteronomy 16:19; 1 Kings 7:51; 15:15–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 2 Kings 12:4, 13 — the holy money and the vessels not made
+
+Now ingested in [[Joash Repairs the Temple]]. Before Jehoash empties the treasuries for Hazael (12:18, not yet
+ingested), he directs what comes into them: *All the money of the holy things that is brought into Yahweh's house* goes
+to the priests for the repair (12:4–5), and then through the chest to the workmen (12:9–12). *There were not made for
+Yahweh's house cups of silver, snuffers, basins, trumpets, any vessels of gold, or vessels of silver, of the money that
+was brought into Yahweh's house* (12:13). Solomon made those vessels (1 Kings 7:50), and Nebuchadnezzar's captain will
+take them (25:14–15); in Joash's reign none are added. Chronicles says the remainder made *vessels of gold and silver*
+(2 Chronicles 24:14) — flagged on
+[[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. Source: stored WEB 1 Kings 7:50; 2 Kings
+12:4–18; 25:14–15. WEB 2 Chronicles 24:14 checked at bible-api.com (`translation=web`), 2026-12-13.

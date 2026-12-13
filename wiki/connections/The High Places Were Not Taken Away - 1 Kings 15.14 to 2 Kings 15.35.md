@@ -11,7 +11,8 @@ tags: [connection]
   of Asa was perfect with Yahweh all his days*
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — Jehoshaphat: *However the high places were not taken away. The
   people still sacrificed and burned incense on the high places*
-- **2 Kings 12:3; 14:4; 15:4, 35** *(not yet ingested; WEB checked)* — Joash, Amaziah, Azariah, Jotham: *However the
+- [[Joash Repairs the Temple]] — **2 Kings 12:3** — Joash; the sentence as below
+- **2 Kings 14:4; 15:4, 35** *(not yet ingested; WEB checked)* — Amaziah, Azariah, Jotham: *However the
   high places were not taken away. The people still sacrificed and burned incense in the high places*
 - **2 Kings 18:4, 22** *(not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
   Assyrian taunts him for it
@@ -80,3 +81,13 @@ again by a second *raq*, *he didn't depart* (*lōʾ-sār*) from the sins of Jero
 [[Jehoram King of Israel]] and
 [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source: stored WEB 2 Kings 3:2–3. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-12.
+
+### 2 Kings 12:3 — Joash
+
+Now ingested in [[Joash Repairs the Temple]]. *However the high places were not taken away. The people still sacrificed
+and burned incense in the high places* — *raq habbāmôṯ lōʾ-sārû; ʿôḏ hāʿām məzabbəḥîm ûməqaṭṭərîm babbāmôṯ*,
+Jehoshaphat's sentence (1 Kings 22:43, WLC 22:44) with *bə-*, *in*, for the WEB's *on*. The good verdict it limits is
+itself limited: *all his days in which Jehoiada the priest instructed him* (12:2). The king at whose crowning the
+people broke down the house of Baal in Jerusalem (11:18) leaves the high places of Yahweh standing; Kings does not say
+that any of them were Baal's. Source: stored WEB 1 Kings 22:43; 2 Kings 11:18; 12:2–3. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.

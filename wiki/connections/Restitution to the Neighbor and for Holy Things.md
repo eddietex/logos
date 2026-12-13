@@ -14,6 +14,8 @@ tags: [connection]
 - [[Eating the Holy Things]] — Leviticus 22:14.
 - [[The Unclean Sent Out and Wrongs Repaid]] — Numbers 5:5–10.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:3–17; the Philistines' *trespass offering* for the ark.
+- [[Joash Repairs the Temple]] — 2 Kings 12:16; *the money for the trespass offerings, and the money for the sin
+  offerings … was the priests'*.
 
 ## Analysis
 
@@ -87,3 +89,14 @@ repayment as the same penalty. See [[Theft and Restitution]], [[Holiness]], and 
 
 Sources: stored WEB Exodus 22:1–15 and Leviticus 5:14–6:7. This is a comparison of the stated
 legal provisions, not a claim of literary dependence or a new Hebrew lexical argument.
+
+### Trespass money kept for the priests — 2 Kings 12:16
+
+Now ingested in [[Joash Repairs the Temple]]. When Jehoash takes the temple money out of the priests' hands for the
+repair, one stream is left with them: *The money for the trespass offerings, and the money for the sin offerings was not
+brought into Yahweh's house. It was the priests'* (12:16). *Kesep̄ ʾāšām*, *guilt money*, is only here; *ʾāšām* and
+*kesep̄* otherwise share a verse in the WLC only in the trespass offering for holy things, *according to your estimation
+in silver by shekels* (Leviticus 5:15), with its restitution and added fifth *given to the priest* (5:16). Numbers gives
+restitution with no kinsman to receive it to the priest (5:8–10), and Leviticus 7:7 the trespass offering itself. The
+reform of 2 Kings 12 keeps exactly what this law assigns. Source: stored WEB Leviticus 5:15–16; 7:7; Numbers 5:8–10;
+2 Kings 12:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -886,6 +886,17 @@ is the same accident with a worse end. See [[The Floating Axe Head]] and
 [[The Iron Fell from the Wood - Deuteronomy 19.5 and 2 Kings 6.5-6]]. Source: stored WEB Deuteronomy 19:5; 2 Kings
 6:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *They paid it out to the carpenters and the builders* — 2 Kings 12:11–15
+
+The repair is told through its workers: *those who did the work, who had the oversight of Yahweh's house*, and under
+them *the carpenters and the builders … the masons and the stone cutters*, with *timber and cut stone* bought (12:11–12).
+The carpenters are the trade Hiram sent to build David's house (2 Samuel 5:11); the stone cutters are the trade David
+set to the temple (1 Chronicles 22:2). The money goes to wages and materials, not to new vessels (12:14). The workmen
+are not audited: *they didn't demand an accounting from the men … for they dealt faithfully* (12:15), the sentence
+Josiah's repair repeats (22:7). See [[Joash Repairs the Temple]] and
+[[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]. Source: stored WEB 2 Samuel 5:11; 2 Kings
+12:11–15; 22:7. WEB 1 Chronicles 22:2 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1180,6 +1191,7 @@ is the same accident with a worse end. See [[The Floating Axe Head]] and
 - [[Ahijah's Torn Garment]] — 1 Kings 11:28; *industrious*; *in charge of all the labor of the house of Joseph*.
 - [[The Call of Elisha]] — 1 Kings 19:19–21; plowing with twelve yoke of oxen; the gear burned to cook the team.
 - [[The Floating Axe Head]] — 2 Kings 6:2–5; each man a beam; timber felled at the Jordan with a borrowed iron.
+- [[Joash Repairs the Temple]] — 2 Kings 12:11–15; carpenters, builders, masons, stone cutters; *for they dealt faithfully*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -377,6 +377,16 @@ otherwise only Absalom's two hundred guests, who *went in their simplicity; and 
 struck. See [[The Death of Ahab]] and [[In Their Simplicity - 2 Samuel 15.11 and 1 Kings 22.34]]. Source: stored WEB 2
 Samuel 15:11; 1 Kings 22:34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *For they dealt faithfully* — 2 Kings 12:15
+
+*Kî ḇeʾĕmûnâ hēm ʿōśîm*, *for in faithfulness they were acting*: the reason no accounting was demanded of the men who
+paid the workmen (12:15). In Leviticus the priest *reckons* the money of valuation and redemption (*ḥāšaḇ*, Leviticus
+27:18, 23); here the priests who had held the holy money for twenty-three years without repairing the house are relieved
+of it (12:6–8), and the overseers are not reckoned with at all. Trust is withdrawn from one set of hands and given to
+another, and Kings says only that it was deserved. The sentence returns word for word under Josiah (22:7). See
+[[Joash Repairs the Temple]] and [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]. Source: stored WEB
+Leviticus 27:18, 23; 2 Kings 12:6–15; 22:7.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
@@ -523,6 +533,7 @@ Samuel 15:11; 1 Kings 22:34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 
   after Yahweh*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:3, 5, 14; *his heart was not perfect*; *except only in the matter of Uriah*; *the heart of Asa was perfect*.
 - [[The Death of Ahab]] — 1 Kings 22:34; *drew his bow at random*, *lətummô*, *in his simplicity*.
+- [[Joash Repairs the Temple]] — 2 Kings 12:15; *they didn't demand an accounting … for they dealt faithfully*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

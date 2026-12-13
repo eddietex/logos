@@ -914,6 +914,19 @@ later Asa *took all the silver and the gold that was left in the treasures of Ya
 (15:18). The house's treasury refilled after Shishak is paid out by a king of Judah for the first time. See [[Abijam and Asa of Judah]]
 and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:1–24.
 
+### *Repair the damage to the house* — 2 Kings 12:4–16
+
+The house Solomon built and Joash was hidden in is breached — *bedeq*, a word Kings uses only of this house (12:5–12;
+22:5) — and repaired. Kings does not say how it was damaged; Chronicles blames *the sons of Athaliah* (2 Chronicles
+24:7). Its upkeep is paid from what comes into it: the holy money, the valuation money, and what *comes into any man's
+heart to bring into Yahweh's house* (12:4). A chest stands *beside the altar, on the right side as one comes into
+Yahweh's house* (12:9). Carpenters, builders, masons, and stone cutters, the trades of David's and Solomon's building,
+buy *timber and cut stone* (12:11–12; 2 Samuel 5:11; 1 Chronicles 22:2). Nothing new is made for it — *there were not
+made for Yahweh's house cups of silver, snuffers, basins, trumpets* (12:13) — only the fabric is made whole. See
+[[Joash Repairs the Temple]] and [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]. Source: stored WEB
+2 Samuel 5:11; 2 Kings 12:4–16; 22:5. WEB 1 Chronicles 22:2; 2 Chronicles 24:7 checked at bible-api.com
+(`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1094,6 +1107,7 @@ and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source:
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 26–28; *the city which Yahweh had chosen … to put his name there*;
   *the treasures of Yahweh's house* taken.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:15, 18; the dedicated things brought in, and the treasures sent to Ben Hadad.
+- [[Joash Repairs the Temple]] — 2 Kings 12:4–16; *repair the damage to the house*; the chest beside the altar; no new vessels made.
 
 ## Related themes
 

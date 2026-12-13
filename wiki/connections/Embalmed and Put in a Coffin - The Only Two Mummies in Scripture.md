@@ -13,6 +13,8 @@ tags: [connection]
 - **Genesis 23:1–20** — the Hebrew alternative: a cave bought for cash —
   [[Nahor's Line and the Burial of Sarah]]
 - **Exodus 25:10** — the second *ʾārôn* in the Torah — [[The Ark, the Table, and the Lampstand]]
+- [[Joash Repairs the Temple]] — **2 Kings 12:9** — Jehoiada's chest, an *ʾārôn*; and Chronicles' copy, 2 Chronicles
+  24:8, 10, 11
 
 ## Analysis
 
@@ -84,3 +86,15 @@ is the distance the book ends on.**
 man is finished with. A preserved one is waiting.** **Joseph's body is the only thing in Genesis
 that is deliberately left unresolved**, and it is unresolved because he asked for it to be. Filed as
 [[Carry Up My Bones - Joseph's Oath and Its Keeping]].
+
+### Correction — the chest at 2 Kings 12:9 and Chronicles' copy
+
+**Flagged and corrected in the open.** *The coffin* above says that *the only two other uses* of *ʾārôn* outside the
+ark sense *are Joseph's coffin here and the chest Jehoiada bores a hole in for the temple collection at 2 Kings 12:9*.
+Checking the WLC's 174 verses with *ʾārôn* (727) when [[Joash Repairs the Temple]] was ingested: the non-ark uses are
+Genesis 50:26; 2 Kings 12:10–11 (WEB 12:9–10); and 2 Chronicles 24:8, 10, 11, Chronicles' copy of the same chest. So
+there are two non-ark *objects* — a coffin and a collection chest — but five verses, three of them in Chronicles. The
+sentence above stands as true of the objects and not of the uses; it is left as written, and this note governs. See
+[[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]. Source: stored WEB Genesis 50:26;
+2 Kings 12:9–10. WEB 2 Chronicles 24:8–11 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

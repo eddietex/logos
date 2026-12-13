@@ -469,6 +469,21 @@ Yahweh is the subject of no verb. The parallel in Chronicles, with Levites for t
 [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]], and
 [[The King by the Pillar - 2 Kings 11.14 and 23.3]].
 
+[[Joash Repairs the Temple]] (12:1–16) gives the crowned boy his frame — *in the seventh year of Jehu*, *forty years in
+Jerusalem*, his mother [[Zibiah]] *of Beersheba* — and a verdict bounded twice: *right in Yahweh's eyes all his days in
+which Jehoiada the priest instructed him*, and *the high places were not taken away* (12:1–3). The rest is an account of
+money. The king turns the temple's silver — the holy money, the valuation money, and what *comes into any man's heart
+to bring* — over to the priests for the repair of *the damage to the house*; by his twenty-third year nothing is done,
+and his first recorded words rebuke the priest who crowned him: *Why don't you repair the damage to the house?*
+(12:4–7). The priests give up the money and the work; [[Jehoiada (priest)]] bores a hole in a chest and sets it beside
+the altar; the king's scribe and *the high priest*, the title's first use in Kings, count it; carpenters, builders,
+masons, and stone cutters are paid, no vessels are made, and no accounting is asked, *for they dealt faithfully*; the
+guilt and sin money stays the priests' (12:8–16). The account returns almost word for word under Josiah (22:3–7).
+Chronicles' version — a tax, Levites, a chest at the gate, vessels from the surplus, and a fall after Jehoiada's death —
+is tabled. See [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]],
+[[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]], and
+[[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -519,7 +534,7 @@ merge, or reorder them freely.
 - [x] [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17
 - [x] [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36
 - [x] [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–21
-- [ ] Joash Repairs the Temple — 2 Kings 12:1–16
+- [x] [[Joash Repairs the Temple]] — 2 Kings 12:1–16
 - [ ] The End of Joash's Reign — 2 Kings 12:17–21
 - [ ] Jehoahaz and Jehoash of Israel — 2 Kings 13:1–13
 - [ ] The Death of Elisha — 2 Kings 13:14–25
@@ -555,7 +570,7 @@ merge, or reorder them freely.
 ## Key themes
 - [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
   6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18);
-  *Thus Jehu destroyed Baal out of Israel*; the golden calves kept (10:28–29); the house of Baal in Jerusalem broken down; Mattan killed (11:18)
+  *Thus Jehu destroyed Baal out of Israel*; the golden calves kept (10:28–29); the house of Baal in Jerusalem broken down; Mattan killed (11:18); *the high places were not taken away* (12:3)
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
   *his flesh was restored like the flesh of a little child* (5:3–14); *Will I recover from this sickness?* (8:8); *returned to be healed in Jezreel* (8:29)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
@@ -583,19 +598,19 @@ merge, or reorder them freely.
   treason, Ahaziah!*; an accession dated after a burial (9:14–29); *We will not make any man king*; a dynasty ended by
   letter (10:1–17);
   *to the fourth generation*; *all his might*; twenty-eight years (10:30, 34–36); a queen with no frame; the hidden heir crowned, anointed, and acclaimed, *Long live the king!*; *He sat on the
-  throne of the kings* (11:3, 12, 19)
+  throne of the kings* (11:3, 12, 19); forty years; *all his days in which Jehoiada the priest instructed him*; *Why don't you repair the damage to the house?* (12:1–7)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
   against Hazael, *the Syrians wounded Joram* (8:28)
 - [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6); *all the great things that Elisha has done* (8:4)
-- [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
+- [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27); *the money for the trespass offerings, and the money for the sin offerings … was the priests'* (12:16)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
   master! For it was borrowed* (6:5)
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
 - [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7); talents, gold, and
   changes of clothing; *I will receive none* (5:5, 15–16); two talents taken by a lie; *Is it a time to receive money?*
-  (5:20–26); silver, gold, and clothing hidden (7:8)
+  (5:20–26); silver, gold, and clothing hidden (7:8); the holy money, the valuation money, the free gift; the chest; *much money*, counted and weighed out (12:4–12)
 - [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
 - [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10); *a great feast* for an enemy army (6:23)
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
@@ -624,7 +639,7 @@ merge, or reorder them freely.
   that to him* (7:20); *I will repay you in this plot of ground* (9:26); *as dung on the face of the field* (9:37)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20); *God do so to me* against
   Elisha's head (6:31)
-- [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5)
+- [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5); carpenters, builders, masons, stone cutters; timber and cut stone (12:11–12)
 - [[Theft and Restitution]] — a borrowed iron lost in the owner's absence (6:5; Exodus 22:14)
 - [[Seeing and Being Seen]] — *Go and see where he is*; *open his eyes, that he may see*; *in the middle of Samaria*
   (6:13–20)
@@ -643,9 +658,11 @@ merge, or reorder them freely.
   daughter*; *so that they won't say, "This is Jezebel"* (9:34–37)
 - [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
 - [[Law and Obedience]] — *Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31)
-- [[Priesthood]] — *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; officers over the house (11:9–18)
+- [[Priesthood]] — *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; officers over the house (11:9–18); *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'* (12:2–16)
 - [[Sabbath]] — *who come in on the Sabbath … who go out on the Sabbath* (11:5–9)
 - [[Adoption]] — Jehosheba hides and keeps her nephew (11:2–3)
+- [[The Dwelling of God]] — *repair the damage to the house*; the chest *beside the altar*; no new vessels made (12:4–14)
+- [[Integrity]] — *they didn't demand an accounting … for they dealt faithfully* (12:15)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -721,7 +738,7 @@ merge, or reorder them freely.
   (9:14–27); *Who is on my side?*; *Throw her down!*; *This is Yahweh's word* (9:32–36); two letters to Samaria; *You
   are righteous*; *Take them alive!*; *see my zeal for Yahweh* (10:1–17);
   *Jehu will serve him much*; destroys Baal out of Israel; keeps the calves; *to the fourth generation*;
-  *took no heed*; twenty-eight years (10:18–36)
+  *took no heed*; twenty-eight years (10:18–36); *in the seventh year of Jehu* (12:1)
 - [[Jehonadab (son of Rechab)]] — *Is your heart right?*; *It is*; rides in Jehu's chariot (10:15–16);
   goes into the house of Baal with Jehu (10:23)
 - [[The Young Prophet (at Ramoth Gilead)]] — *the young man, even the young man, the prophet*; pours the oil, speaks the
@@ -742,11 +759,12 @@ merge, or reorder them freely.
 - [[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh]] — *the Gadites, and the Reubenites, and the Manassites*, whose
   land Hazael takes (10:33)
 - [[Jehosheba]] — *the daughter of king Joram, sister of Ahaziah*; steals Joash away and hides him (11:2–3)
-- [[Joash (son of Ahaziah)]] — hidden six years; crowned, anointed, enthroned at seven (11:2–21)
+- [[Joash (son of Ahaziah)]] — hidden six years; crowned, anointed, enthroned at seven (11:2–21); reigns forty years; right while Jehoiada instructs him; rebukes the priests; the temple repaired (12:1–16)
 - [[Jehoiada (priest)]] — the covenant, the guard, the crowning, Athaliah's death, the covenant of king and people
-  (11:4–19)
+  (11:4–19); instructs the king; rebuked with the priests; the chest beside the altar (12:2–9)
 - [[The Carites]] — with the guard, under the captains (11:4, 19)
 - [[Mattan (priest of Baal)]] — killed before the altars (11:18)
+- [[Zibiah]] — *His mother's name was Zibiah of Beersheba* (12:1)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
@@ -777,7 +795,7 @@ merge, or reorder them freely.
 - [[Zair]] — where Jehoram crosses against Edom (8:21)
 - [[Libnah (city)]] — revolts *at the same time* (8:22)
 - [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26); Ahaziah
-  carried there dead (9:28); *the city was quiet* (11:20)
+  carried there dead (9:28); *the city was quiet* (11:20); *he reigned forty years in Jerusalem*; Yahweh's house repaired (12:1–16)
 - [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13);
   *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
@@ -796,3 +814,4 @@ merge, or reorder them freely.
   and Bashan* (10:33)
 - [[House of Baal (Jerusalem)]] — broken down by the people of the land (11:18)
 - [[Jachin and Boaz]] — *the king stood by the pillar, as the tradition was* (11:14)
+- [[Beersheba]] — *Zibiah of Beersheba* (12:1)

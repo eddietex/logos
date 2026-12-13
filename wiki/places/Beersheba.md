@@ -135,6 +135,13 @@ angel (19:5–7). The southern end of *from Dan even to Beersheba* (4:25) is whe
 last person with him. See [[Elijah at Horeb]] and [[Elijah's Servant]]. Source: stored WEB Genesis 21:14–17; 1 Kings
 4:25; 17:9; 19:3–7.
 
+### *Zibiah of Beersheba* — 2 Kings 12:1
+
+The mother of Jehoash of Judah is from here: *His mother's name was Zibiah of Beersheba* (12:1; 2 Chronicles 24:1). She
+is the only queen mother Kings places at Beersheba, and the town's only appearance in 2 Kings before Josiah defiles the
+high places *from Geba to Beersheba* (23:8). See [[Zibiah]] and [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings
+12:1; 23:8. WEB 2 Chronicles 24:1 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[Elijah at Horeb]] — 1 Kings 19:3–4; *Beersheba, which belongs to Judah*; Elijah leaves his servant and goes on into the wilderness.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 7, 15; the southern end of the census and of the plague.
@@ -178,6 +185,7 @@ last person with him. See [[Elijah at Horeb]] and [[Elijah's Servant]]. Source: 
   **He leaves the land from here for the second time in his life** — 28:10 was the first — and Genesis
   does not name the town again
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
+- [[Joash Repairs the Temple]] — 2 Kings 12:1; *Zibiah of Beersheba*, the king's mother.
 
 ## Related places
 
@@ -219,3 +227,4 @@ last person with him. See [[Elijah at Horeb]] and [[Elijah's Servant]]. Source: 
 - Elijah leaves his servant here and goes on into the wilderness — 1 Kings 19:3–4, [[Elijah at Horeb]]
 - Condemned as a pilgrimage shrine — Amos 5:5; 8:14
 - The length of the land at peace under Solomon — 1 Kings 4:25
+- Home of Zibiah, mother of Jehoash of Judah — 2 Kings 12:1
