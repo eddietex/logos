@@ -33,19 +33,35 @@ all 39 files, 2026-12-12.
 counselor in acting wickedly* in *the ways of Ahab's house*; Kings does not state it. Source: stored WEB 2 Kings 8:18,
 26. WEB 2 Chronicles 22:2–3 checked at bible-api.com (`translation=web`), 2026-12-12.
 
-Ahead, not yet ingested: named as Ahaziah's mother (8:26); when Ahaziah is dead, *she arose and destroyed all the royal
+### *His mother's name was Athaliah the daughter of Omri king of Israel* — 2 Kings 8:26
+
+She is named in her son's frame, the first mother named in a regnal frame in 2 Kings: *wəšēm ʾimmô ʿăṯalyāhû
+baṯ-ʿomrî meleḵ yiśrāʾēl*. *Baṯ-ʿomrî* is in the WLC only here and in 2 Chronicles 22:2, which lacks *king of Israel*.
+The flag above stands: 8:18 has *Ahab's daughter*, 8:26 *the daughter of Omri*. Her name is a Yahweh name, like those of
+Ahab's two sons who reign in Israel, *ʾĂḥazyāhû* and *Yəhôrām*; her son bears her brother's name. The verdict on him
+names her house three times, *the way of Ahab's house … as did Ahab's house … the son-in-law of Ahab's house* (8:27),
+and does not name her; Chronicles does, *his mother was his counselor in acting wickedly* (2 Chronicles 22:3). This is
+the only verse in Kings that names her before her son's death. See [[Ahaziah King of Judah]] and
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]. Source: stored WEB 2 Kings 8:18, 26–27;
+11:1. WEB 2 Chronicles 22:2–3 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.
+
+Ahead, not yet ingested: when Ahaziah is dead, *she arose and destroyed all the royal
 offspring*, and reigns over the land six years while Joash is hidden in the temple (11:1–3); killed when Jehoiada crowns
 Joash (11:13–16). A house of Baal stands in Jerusalem in her reign (11:18).
 
 ## Timeline / key events
 
 - Married to Jehoram son of Jehoshaphat; the reason given for his verdict — 2 Kings 8:18, [[Jehoram King of Judah]]
+- Named as Ahaziah's mother, *the daughter of Omri king of Israel* — 2 Kings 8:26, [[Ahaziah King of Judah]]
 
 ## Appears in
 
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *for he married Ahab's daughter*.
 - [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
+- [[Ahaziah King of Judah]] — 2 Kings 8:26; *His mother's name was Athaliah the daughter of Omri king of Israel*.
+- [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 
 ## Related people
 

@@ -62,3 +62,13 @@ word is victory. The alliance again ends without the verdict Chronicles gives th
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB 1 Kings
 22:6–7; 2 Kings 3:7–14, 27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 5927 at 2 Kings 3:7; 369
 with 6311 and 5030 at 1 Kings 22:7; 2 Kings 3:11; 2 Chronicles 18:6.
+
+### 2 Kings 8:28 — the third king of Judah to go
+
+In [[Ahaziah King of Judah]] Jehoshaphat's grandson goes to war with Ahab's son, and Kings gives him no pledge and no
+question: *He went with Joram the son of Ahab to war against Hazael king of Syria at Ramoth Gilead* (8:28). There is no
+*Will you go with me?*, no *I am as you are*, and no request for a prophet; the alliance is now kinship, *the son-in-law
+of Ahab's house* (8:27). It is the second war at Ramoth Gilead, and again Israel's king is struck; see
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Chronicles makes the going *their counsel* (2
+Chronicles 22:5). Source: stored WEB 1 Kings 22:4–7; 2 Kings 3:7–11; 8:27–28. WEB 2 Chronicles 22:5 checked at
+bible-api.com (`translation=web`), 2026-12-12.

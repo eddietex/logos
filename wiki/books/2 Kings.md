@@ -344,6 +344,20 @@ brothers, Elijah's letter, and a burial *not in the tombs of the kings*, flagged
 [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]], and
 [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]].
 
+[[Ahaziah King of Judah]] (8:25–29) opens a reign and does not close it. [[Ahaziah (son of Jehoram)]] begins *in the
+twelfth year of Joram the son of Ahab* (8:25; *the eleventh*, 9:29, flagged), twenty-two years old (*forty-two* in 2
+Chronicles 22:2, flagged), and reigns one year in [[Jerusalem]]. The first mother named in a frame in 2 Kings is his:
+*Athaliah the daughter of Omri king of Israel* (8:26), the *Ahab's daughter* of 8:18. The verdict names Ahab's house
+three times, *for he was the son-in-law of Ahab's house* (8:27) — Ahab's grandson by the text, his father the one who
+married in. In place of a closing formula, a war: he goes *with Joram the son of Ahab* against [[Hazael]], now *king of
+Syria*, at [[Ramoth]] Gilead, where Ahab was struck with Jehoshaphat beside him; *the Syrians wounded Joram*, who goes
+back *to be healed* in [[Jezreel]], and Ahaziah *went down to see* him there (8:28–29). The chapter ends with both kings
+in Ahab's palace town; Ahaziah's death will come in Jehu's story (9:27–28). Chronicles says why: *the destruction of
+Ahaziah was of God, in that he went to Joram* (2 Chronicles 22:7). See
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]],
+[[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]], and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -387,7 +401,7 @@ merge, or reorder them freely.
 - [x] [[The Shunammite's Land Restored]] — 2 Kings 8:1–6
 - [x] [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15
 - [x] [[Jehoram King of Judah]] — 2 Kings 8:16–24
-- [ ] Ahaziah King of Judah — 2 Kings 8:25–29
+- [x] [[Ahaziah King of Judah]] — 2 Kings 8:25–29
 - [ ] Jehu Anointed King — 2 Kings 9:1–13
 - [ ] Jehu Kills Joram and Ahaziah — 2 Kings 9:14–29
 - [ ] The Death of Jezebel — 2 Kings 9:30–37
@@ -431,7 +445,7 @@ merge, or reorder them freely.
 - [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
   6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18)
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
-  *his flesh was restored like the flesh of a little child* (5:3–14); *Will I recover from this sickness?* (8:8)
+  *his flesh was restored like the flesh of a little child* (5:3–14); *Will I recover from this sickness?* (8:8); *returned to be healed in Jezreel* (8:29)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
   spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26); *the words that you speak in your bedroom* (6:12);
   *the sound of his master's feet*; *Tomorrow about this time* (6:32–7:1); *according to Yahweh's word*; *as the man of
@@ -443,10 +457,12 @@ merge, or reorder them freely.
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18); *If Yahweh doesn't help you, where could I get help for you?* (6:27); *Restore all that was
   hers* (8:6); *you will be king over Syria*; *Hazael reigned in his place* (8:13, 15);
-  the first full notice of a king of Judah; Edom *made a king over themselves* (8:16–24)
+  the first full notice of a king of Judah; Edom *made a king over themselves* (8:16–24); a frame opened and not
+  closed, and the first queen mother named (8:25–29)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
-  plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21)
+  plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
+  against Hazael, *the Syrians wounded Joram* (8:28)
 - [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6); *all the great things that Elisha has done* (8:4)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
@@ -494,8 +510,8 @@ merge, or reorder them freely.
   and … her land* (8:1–6)
 - [[Providence]] — *as he was telling … behold, the woman* (8:5)
 - [[Covenant]] — *for David his servant's sake, as he promised him to give to him a lamp* (8:19)
-- [[Marriage]] — *for he married Ahab's daughter* (8:18)
-- [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18)
+- [[Marriage]] — *for he married Ahab's daughter* (8:18); *for he was the son-in-law of Ahab's house* (8:27)
+- [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18); *in the way of Ahab's house* (8:27)
 - [[Light and Darkness]] — *a lamp for his children always* (8:19)
 - [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24)
 
@@ -512,7 +528,8 @@ merge, or reorder them freely.
   wears sackcloth beneath, and swears against Elisha's head (6:26–31); suspects an ambush, *Go and see*; sets the
   captain over the gate (7:12–17); asks Gehazi for Elisha's *great things*, hears the Shunammite, and restores her land
   (8:4–6);
-  his fifth year the date of Jehoram of Judah's accession (8:16)
+  his fifth year the date of Jehoram of Judah's accession (8:16); his twelfth, of Ahaziah's (8:25); wounded at Ramoth
+  Gilead, *returned to be healed in Jezreel* (8:28–29)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17);
   reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
@@ -548,7 +565,7 @@ merge, or reorder them freely.
 - [[Ben Hadad (of Elisha's time)]] — *gathered all his army, and went up and besieged Samaria* (6:24); not named when
   his army flees (7:6–7); sick in Damascus, inquires of Yahweh, dies (8:7–15)
 - [[Hazael]] — sent with forty camels' burden; *who is but a dog*; told he will be king; *reigned in his place*
-  (8:8–15)
+  (8:8–15); *Hazael king of Syria*, at war with Joram and Ahaziah at Ramoth Gilead (8:28–29)
 - [[Two Mothers (of Elisha's time)]] — *Help, my lord, O king!*; the boiled son and the hidden one (6:26–29)
 - [[King's Captain (at Samaria)]] — *on whose hand the king leaned*; *if Yahweh made windows in heaven* (7:2); trampled
   in the gate (7:17–20)
@@ -556,8 +573,11 @@ merge, or reorder them freely.
   (7:3–10)
 - [[The Hittites]] — *the kings of the Hittites*, imagined as hired against Syria (7:6)
 - [[Jehoshaphat (son of Asa)]] — *I am as you are* (3:7); *Jehoshaphat being king of Judah then* (8:16)
-- [[Athaliah (daughter of Ahab)]] — *Ahab's daughter*, Jehoram of Judah's wife (8:18)
-- [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24)
+- [[Athaliah (daughter of Ahab)]] — *Ahab's daughter*, Jehoram of Judah's wife (8:18); *Athaliah the daughter of
+  Omri*, Ahaziah's mother (8:26)
+- [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24); one year; *son-in-law of Ahab's
+  house*; with Joram at Ramoth Gilead, and down to Jezreel to see him (8:25–29)
+- [[Omri (king of Israel)]] — *Athaliah the daughter of Omri king of Israel* (8:26)
 - [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24)
 
 ## Key places
@@ -573,7 +593,7 @@ merge, or reorder them freely.
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
 - [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2); whose bands stop raiding (6:23); whose army
-  besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15)
+  besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15); *the Syrians wounded Joram* (8:28–29)
 - [[Dothan]] — *Behold, he is in Dothan*; surrounded by night (6:13–14)
 - [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
   water* (6:2–6); the end of the Syrians' trail (7:15)
@@ -585,5 +605,7 @@ merge, or reorder them freely.
 - [[The Land of the Philistines]] — where the Shunammite sojourns seven years (8:2–3)
 - [[Zair]] — where Jehoram crosses against Edom (8:21)
 - [[Libnah (city)]] — revolts *at the same time* (8:22)
-- [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17)
+- [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26)
+- [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29)
+- [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29)
 - [[Zion]] — *David's city*, where Jehoram is buried (8:24)

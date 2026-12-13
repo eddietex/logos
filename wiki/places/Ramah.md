@@ -153,6 +153,7 @@ conflicts with Kings' date for Baasha's death (16:8); flagged on [[Baasha]]. See
 - [[Naioth]] — *Naioth in Ramah*, where David and Samuel stay (1 Samuel 19:18–23)
 - [[Secu]] — the great well on Saul's way to Ramah (1 Samuel 19:22)
 - [[Geba]] · [[Mizpeh]] — built with its stones (1 Kings 15:22)
+- [[Ramoth]] — Ramoth Gilead, called *Ramah* at 2 Kings 8:29 and 2 Chronicles 22:6; filed there, not here
 
 ## Events here
 - Samuel's burial *in Ramah, even in his own city* recalled before Saul's night visit to Endor — 1 Samuel 28:3,

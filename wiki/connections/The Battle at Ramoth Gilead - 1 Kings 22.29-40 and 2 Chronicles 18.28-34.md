@@ -47,3 +47,11 @@ and a rebuke in the other. See [[Jehoshaphat (son of Asa)]], [[Ahab (son of Omri
 
 Sources: stored WEB 1 Kings 22:28–40. WEB 2 Chronicles 18:2, 27–34; 19:1–3 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
+### The second battle — 2 Kings 8:28–29
+
+The city is fought for again under Ahab's son, with Jehoshaphat's grandson beside him, against Hazael; *the Syrians
+wounded Joram*, who goes to Jezreel to be healed (2 Kings 8:28–29; 2 Chronicles 22:5–6). Chronicles tells both battles,
+and both times it has a word against the king of Judah for going (2 Chronicles 19:2; 22:7). See [[Ahaziah King of Judah]] and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 2 Kings 8:28–29. WEB
+2 Chronicles 19:2; 22:5–7 checked at bible-api.com (`translation=web`), 2026-12-12.

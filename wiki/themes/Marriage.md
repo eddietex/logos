@@ -767,6 +767,15 @@ Israel* took (1 Kings 22:44; *allied himself with Ahab*, 2 Chronicles 18:1). The
 [[Athaliah (daughter of Ahab)]] by 8:26. See [[Jehoram King of Judah]]. Source: stored WEB 1 Kings 11:4; 16:31; 22:44;
 2 Kings 8:18, 26. WEB 2 Chronicles 18:1 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *For he was the son-in-law of Ahab's house* — 2 Kings 8:27
+
+The reason for Ahaziah of Judah's verdict, like his father's, is a marriage tie: *kî ḥăṯan bêṯ-ʾaḥʾāḇ hûʾ* (8:27). He
+is Ahab's grandson by his mother; his father married in (8:18). *Ḥāṯān* is son-in-law or bridegroom, a kinsman by
+marriage; whether it is used loosely here or Ahaziah also married into the house, the text does not say (both
+reported). *Son-in-law of a house* is in the WLC only here. See [[Ahaziah King of Judah]] and
+[[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]. Source: stored WEB 2 Kings 8:18,
+26–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1034,6 +1043,7 @@ Israel* took (1 Kings 22:44; *allied himself with Ahab*, 2 Chronicles 18:1). The
   hundred concubines; *his wives turned away his heart*.
 - [[Ahab King over Israel]] — 1 Kings 16:31; *he took as wife Jezebel the daughter of Ethbaal king of the Sidonians*.
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *for he married Ahab's daughter*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:27; *for he was the son-in-law of Ahab's house*.
 
 ## Related themes
 

@@ -65,3 +65,12 @@ Israel* (8:12). Whether this is the anointing of 19:15, a substitute for it, or 
 does not say, and the flag above stands. Hazael reigns the next day (8:15). See
 [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB 1 Kings 19:15–17;
 2 Kings 8:7–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 8:28–29 — the sword of Hazael begins
+
+In [[Ahaziah King of Judah]] the first of the three swords is drawn: *Hazael king of Syria* fights Joram of Israel and
+Ahaziah of Judah at Ramoth Gilead, *and the Syrians wounded Joram* (8:28). The wounded king goes to Jezreel (8:29), and
+the next verse sends Elisha's messenger to Ramoth Gilead to anoint Jehu (9:1–6). Joram escapes Hazael's sword
+wounded and dies by Jehu's (9:24), which can be read as *he who escapes from the sword of Hazael, Jehu will kill* (1
+Kings 19:17) fulfilled in its order (reported, not adopted); Kings does not cite Horeb here. See [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 19:17;
+2 Kings 8:28–29; 9:1–6, 24.

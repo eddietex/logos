@@ -64,6 +64,15 @@ Zarethan, beneath Jezreel, from Beth Shean to Abel Meholah, as far as beyond Jok
 [[Solomon's Twelve Officers]]. Beth Shean is *beneath Jezreel* (*mittaḥaṯ ləyizrəʿeʾl*); the northern Jezreel gives its
 height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 1 Kings 4:12.
 
+### *King Joram returned to be healed in Jezreel* — 2 Kings 8:29
+
+Ahab's son comes back from Ramoth Gilead wounded *to be healed in Jezreel* (*ləhiṯrappēʾ bəyizrəʿeʾl*), and Ahaziah of
+Judah *went down to see Joram the son of Ahab in Jezreel, because he was sick* (8:29). The town is named twice in the
+verse. It is the town of *the palace of Ahab king of Samaria* beside Naboth's vineyard, and of Elijah's word *The dogs
+will eat Jezebel by the rampart of Jezreel* (1 Kings 21:1, 23); the notice leaves both kings there, and the next chapter
+rides to it (9:15–17, not yet ingested). See [[Ahaziah King of Judah]]. Source: stored WEB 1 Kings 21:1, 23; 2 Kings
+8:29; 9:15–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; *the news came about Saul and Jonathan out of Jezreel*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; one of the territories of Ishbosheth's kingdom.
@@ -72,6 +81,9 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
 - [[The Drought Ends]] — 1 Kings 18:45–46; *Ahab rode, and went to Jezreel*; Elijah runs before him to its entrance.
 - [[Naboth's Vineyard]] — 1 Kings 21:1, 23; Naboth's vineyard beside Ahab's palace; *the rampart of Jezreel*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:29; *returned to be healed in Jezreel*; *went down to see Joram … in
+  Jezreel*.
+- [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 
 ## Related places
 - [[The Jordan]] — see the same tribal register.
@@ -81,6 +93,7 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
 - [[The Ashurites]] and [[Gilead]] — named with it under *ʾel* in Ishbosheth's kingdom (2 Samuel 2:9)
 - [[Carmel (mountain)]] — from whose top Ahab goes down to it in the rain (1 Kings 18:42–45)
 - [[Samaria]] — Ahab's capital; *Ahab king of Samaria* has a palace in Jezreel (1 Kings 21:1, 18)
+- [[Ramoth]] — Ramoth Gilead, from which Joram returns wounded (2 Kings 8:29)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
@@ -92,3 +105,5 @@ height as a reference point. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22; 
   [[The Drought Ends]]
 - Naboth refuses his vineyard to Ahab; accused by two false witnesses at a proclaimed fast and stoned outside the city;
   Ahab takes possession and is met there by Elijah — 1 Kings 21:1–24, [[Naboth's Vineyard]]
+- Joram returns there wounded to be healed, and Ahaziah of Judah goes down to see him — 2 Kings 8:29,
+  [[Ahaziah King of Judah]]

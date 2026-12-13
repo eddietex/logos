@@ -278,6 +278,18 @@ Chronicles' copy (2 Chronicles 21:6); the daughter is not named until her son's 
 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+### *The son-in-law of Ahab's house* — 2 Kings 8:25–29
+
+The next king of Judah is measured by Ahab's house three times in one verse: *He walked in the way of Ahab's house, and
+did that which was evil in Yahweh's sight, as did Ahab's house; for he was the son-in-law of Ahab's house* (8:27).
+*Bəḏereḵ bêṯ ʾaḥʾāḇ* is in the WLC only there. Ahaziah is Ahab's grandson through Athaliah; his father was the
+son-in-law (8:18). Ahab's son and grandson then go together to Ramoth Gilead against the king of Syria, as Ahab had
+gone with Jehoshaphat, and the son is struck there as the father was — *wayyakkû*, *the wounds*, *sick* (8:28–29;
+1 Kings 22:34–35) — and leaves alive for Jezreel, where Elijah had put the evil *in his son's day* (21:29). See
+[[Ahaziah King of Judah]], [[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]], and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 21:29; 22:29–35;
+2 Kings 8:18, 25–29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -305,6 +317,8 @@ checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScript
   dies; buried in Samaria; the dogs lick his blood at the pool; *slept with his fathers* — 1 Kings 22:29–40,
   [[The Death of Ahab]]
 - His house the measure of a king of Judah; his daughter Jehoram of Judah's wife — 2 Kings 8:18, [[Jehoram King of Judah]]
+- His house the measure of his grandson, *the son-in-law of Ahab's house*; his son wounded at Ramoth Gilead — 2 Kings
+  8:27–29, [[Ahaziah King of Judah]]
 
 ## Appears in
 
@@ -373,6 +387,9 @@ checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScript
 - [[Famine in Besieged Samaria]] — 2 Kings 6:32; not named; *this son of a murderer*.
 - [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *as did Ahab's house; for he married Ahab's daughter*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:25–29; *Ahab's house*, three times; *Joram the son of Ahab*.
+- [[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]
+- [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 
 ## Related people
 

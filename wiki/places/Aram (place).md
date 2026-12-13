@@ -160,6 +160,13 @@ Israel is named with it (8:12). *Then Hazael reigned in his place* (8:15). See [
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:15;
 2 Kings 8:7–15.
 
+### *The Syrians wounded Joram* — 2 Kings 8:28–29
+
+Under its new king it is at war with Israel at once: *Hazael king of Syria* against Joram of Israel and Ahaziah of
+Judah at Ramoth Gilead; *the Syrians wounded Joram* (8:28), *the wounds which the Syrians had given him at Ramah* (8:29).
+The outcome of the battle is not given; Kings says only that the king of Israel was wounded. See [[Ahaziah King of Judah]]. Source:
+stored WEB 2 Kings 8:28–29.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -183,6 +190,7 @@ Israel is named with it (8:12). *Then Hazael reigned in his place* (8:15). See [
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:4–16; *the camp of the Syrians*, abandoned at a sound and
   plundered.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15; *Benhadad the king of Syria*; *you will be king over Syria*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *Hazael king of Syria*; *the Syrians wounded Joram*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -214,3 +222,5 @@ Israel is named with it (8:12). *Then Hazael reigned in his place* (8:15). See [
   2 Kings 7:6–16, [[The Lepers and the Lifting of the Siege]]
 - Its sick king inquires of Yahweh by Elisha; Hazael told he will be its king, and reigns in Ben Hadad's place —
   2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]
+- Its king Hazael at war with Joram and Ahaziah at Ramoth Gilead; Joram wounded — 2 Kings 8:28–29,
+  [[Ahaziah King of Judah]]

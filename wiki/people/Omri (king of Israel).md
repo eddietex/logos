@@ -60,6 +60,15 @@ Yahweh's sight above all that were before him* (16:30). Ahab begins in Asa's thi
 Omri's twelve as the wiki counts them from the camp. See [[Ahab King over Israel]]. Source: stored WEB 1 Kings
 16:23–30.
 
+### *Athaliah the daughter of Omri king of Israel* — 2 Kings 8:26
+
+Named once more in Kings, in a king of Judah's frame: Ahaziah's mother is *ʿăṯalyāhû baṯ-ʿomrî meleḵ yiśrāʾēl*. *Baṯ-ʿomrî*
+is in the WLC only there and in 2 Chronicles 22:2, which lacks *king of Israel*. Eight verses earlier she was *Ahab's
+daughter* (8:18); *daughter* read as *granddaughter* is the usual reading (reported, not adopted; flagged on
+[[Athaliah (daughter of Ahab)]]). The verdict that follows names not Omri but *Ahab's house* (8:27). See
+[[Ahaziah King of Judah]]. Source: stored WEB 2 Kings 8:18, 26–27. WEB 2 Chronicles 22:2 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Captain of the army at the siege of Gibbethon; made king by the army *that day in the camp* — 1 Kings 16:15–16,
@@ -69,6 +78,8 @@ Omri's twelve as the wiki counts them from the camp. See [[Ahab King over Israel
 - Reigns twelve years, six in Tirzah; buys the hill of Samaria from Shemer for two talents and builds the city —
   16:23–24
 - *Evil … above all who were before him*; dies and is buried in Samaria; Ahab succeeds — 16:25–28
+- Named in Ahaziah of Judah's frame, *Athaliah the daughter of Omri king of Israel* — 2 Kings 8:26,
+  [[Ahaziah King of Judah]]
 
 ## Appears in
 
@@ -82,6 +93,7 @@ Omri's twelve as the wiki counts them from the camp. See [[Ahab King over Israel
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[Ahab King over Israel]] — 1 Kings 16:29–30; *Ahab the son of Omri*, three times.
+- [[Ahaziah King of Judah]] — 2 Kings 8:26; *Athaliah the daughter of Omri king of Israel*.
 
 ## Related people
 
@@ -91,6 +103,7 @@ Omri's twelve as the wiki counts them from the camp. See [[Ahab King over Israel
 - [[Ahab (son of Omri)]] — his son and successor (16:28)
 - [[Jeroboam (son of Nebat)]] — *all the way of Jeroboam* (16:26)
 - [[Asa]] — king of Judah, by whose years he is dated (16:23)
+- [[Athaliah (daughter of Ahab)]] — *the daughter of Omri* (2 Kings 8:26)
 
 ## Themes associated
 

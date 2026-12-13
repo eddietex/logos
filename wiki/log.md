@@ -38722,3 +38722,71 @@ does not say whose people; *a lamp for his children* for *nîr ləḇānāyw* (C
 Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
 above. WEB from the stored books; 2 Chronicles 18:1; 21:1–22:4; 28:2; Micah 6:16; Matthew 1:8 checked at bible-api.com;
 nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 8.25-29 — Ahaziah King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 8:25–29.
+Created [[Ahaziah King of Judah]]. WLC checks: *wəšānâ ʾaḥaṯ mālaḵ* only 2 Kings 8:26; 2 Chronicles 22:2; *baṯ-ʿomrî*
+only 2 Kings 8:26; 2 Chronicles 22:2; *bəḏereḵ bêṯ ʾaḥʾāḇ* only 2 Kings 8:27 (*bəḏarḵê*, 2 Chronicles 22:3);
+*kəḇêṯ ʾaḥʾāḇ* only 2 Kings 8:27; 2 Chronicles 22:4; *ḥăṯan* (2860) in nineteen verses, *ḥăṯan* + *ʾaḥʾāḇ* only 8:27;
+*ləhiṯrappēʾ* only 2 Kings 8:29; 9:15; 2 Chronicles 22:6; *Ramah* (7414) with *Hazael* only 2 Kings 8:29; 2 Chronicles
+22:6; *yāraḏ lirʾôṯ* with *Yôrām* only 2 Kings 8:29; 9:16; *makkâ* (4347) in Kings only 1 Kings 20:21; 22:35; 2 Kings
+8:29; 9:15; *ḥālâ* (2470) in 2 Kings at 1:2; 8:7, 29; 13:4, 14; 20:1, 12. *Yôrām* (3141) for the king of Israel
+throughout 8:25–29, *Yəhôrām* (3088) for Ahaziah's father; 2 Chronicles 22:6 has *ʿĂzaryāhû*.
+
+New: connections [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]] (`parallel`),
+[[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]] (`thread`), and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]] (`verbal-parallel`). No new people, places, or
+themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, War, Healing, Marriage,
+and Sin extended; key people Jehoram (son of Ahab), Hazael, Athaliah (daughter of Ahab), and Ahaziah (son of Jehoram)
+extended, Omri (king of Israel) added; key places Aram (place) and Jerusalem extended, Ramoth and Jezreel added); people
+[[Ahaziah (son of Jehoram)]] ("ahead" paragraph replaced by a section; a new "ahead" for 9:16–28 and 10:13–14),
+[[Athaliah (daughter of Ahab)]], [[Jehoram (son of Ahab)]] ("ahead" text updated), [[Hazael]] ("ahead" text trimmed),
+[[Omri (king of Israel)]], [[Ahab (son of Omri)]], and [[Jehoram (son of Jehoshaphat)]] (a section each); places
+[[Ramoth]], [[Jezreel]], [[Jerusalem]], [[Aram (place)]] (a section each), and [[Ramah]] (a related-places note); themes
+[[Kingship and Empire]], [[Sin]], [[Marriage]], [[War]], and [[Healing]] (new section and key passage each); connections
+[[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]],
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]], and
+[[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]] (a section each). Indexes:
+[[books/index|Books]] (2 Kings 20 / 58); people (Ahaziah (son of Jehoram) rewritten, its "ahead" text replaced;
+Athaliah and Ahab extended in A–E; Hazael, Jehoram (son of Ahab), and Jehoram (son of Jehoshaphat) in F–M; Omri in N–Z);
+places (Ramoth, Jezreel, Jerusalem, Aram (place), Ramah); themes (the five above); connections (Ahaziah's Reign new in
+A–C; Son-in-Law and Struck at Ramoth Gilead new in O–S; the six above extended); and [[index|Wiki Index]] counts (16 /
+66 started, 15 complete; 646 passages, 607 people, 692 places, 88 themes, 1404 connections).
+
+Judgment calls: boundary kept as planned, 8:25–29 — the frame and the war that leaves both kings in Jezreel; 9:1 turns
+to Elisha and Jehu. 8:28–29 is retold at 9:14–16; kept here, to be noted again when 9:14–29 is ingested. Title kept from
+the plan, on the pattern of [[Jehoram King of Judah]] and [[Ahaziah King of Israel]]; no collision. *Ramah* at 8:29
+filed on [[Ramoth]] (Ramoth Gilead), not on [[Ramah]] of Benjamin, with a note on both pages. No page created for the
+*Syrians* as a people; [[Aram (place)]] carries them, as in earlier ingests. [[Jehu (son of Nimshi)]], [[Elisha]],
+[[Jezebel (daughter of Ethbaal)]], and [[Naboth the Jezreelite]] not revised: none is named in 8:25–29, though Jezreel's
+associations are written on the passage page. [[God]] not revised, following the practice of the 2 Kings ingests so
+far. Themes chosen: Kingship and Empire, Sin, Marriage, War, Healing. Given connection pages: the parallel with 2
+Chronicles 22; *ḥāṯān* as a thread; the two kings struck at Ramoth Gilead. Kept on the passage page rather than given
+connection pages: the first queen mother named in 2 Kings; the Yahweh names of Ahab's children; Matthew 1:8.
+
+Contradiction flagged and corrected in the open: none found against existing pages. Flagged against Chronicles, not
+resolved: *twenty-two* (8:26) against *forty-two* (2 Chronicles 22:2), which would make Ahaziah older than his father;
+Kings' death near Ibleam and Megiddo and burial in David's city (9:27–28) against Chronicles' *hiding in Samaria* (2
+Chronicles 22:9), flagged ahead for the ingest of 9:14–29; *Azariah* for Ahaziah at 2 Chronicles 22:6. Flagged within
+Kings: *the twelfth year* (8:25) against *the eleventh* (9:29), with the synchronisms of 1:17, 3:1, and 8:16; *daughter
+of Omri* (8:26) against *Ahab's daughter* (8:18), already flagged on [[Athaliah (daughter of Ahab)]].
+
+Flagged, recorded, and left open: how the grandson is *son-in-law of Ahab's house*; when Israel took Ramoth Gilead back
+from Syria (1 Kings 22:3; 2 Kings 9:14); Matthew 1:8's omission. Reported, not adopted: two ways of counting the
+accession year; *forty-two* as a copyist's error, and Greek and Syriac *twenty-two* or *twenty* (not checked);
+*daughter* as *granddaughter*; *ḥăṯan* as loose kinship or as a second marriage into Ahab's house; harmonizations of
+the two death accounts; *Azariah* as a slip for *Ahaziah*; Joram's death by Jehu as Horeb's order of swords fulfilled.
+
+No Ketiv/Qere in 8:25–29. WEB and WLC agree in versification. Translation notes: *wounded* for *wayyakkû*, *struck*
+(8:28); *son-in-law* for *ḥăṯan* (8:27); *went down to see* for *yāraḏ lirʾôṯ* (8:29).
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 18:33; 19:2; 21:5, 20; 22:1–9; Nehemiah 6:18; 13:28; Psalm 19:5 checked
+at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
+pages).

@@ -29,8 +29,8 @@ eighteenth year of Jehoshaphat king of Judah*, and 8:16 dates Jehoram of Judah's
 the son of Ahab*. A co-regency of Jehoshaphat with his son is the usual harmonisation (reported, not adopted). Recorded
 on [[Ahaziah Inquires of Baal Zebub]], [[Jehoshaphat King of Judah]], and [[Ahaziah King of Israel]]; not resolved.
 
-Ahead, not yet ingested: his wound at Ramoth Gilead and his death at Jehu's bow in the plot of Naboth (8:28–29;
-9:14–26). Listed from the stored text; each will be written as it is ingested. See
+Ahead, not yet ingested: his death at Jehu's bow in the plot of Naboth (9:14–26); his wound at Ramoth Gilead (8:28–29)
+now ingested, below. Listed from the stored text; each will be written as it is ingested. See
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]].
 
 Source: stored WEB 1 Kings 21:29; 2 Kings 1:17; 3:1–3; 8:16, 25–29; 9:14–26. Hebrew WLC (OpenScriptures morphhb), all 39
@@ -156,6 +156,22 @@ year of Jehoram the son of Jehoshaphat*. The WLC spells him *Yôrām* here. His 
 Judah's wife (8:18). The synchronisms of 1:17, 3:1, 8:16, 8:25, and 9:29 do not agree as written; flagged on
 [[Jehoram King of Judah]], not resolved. Source: stored WEB 2 Kings 1:17; 3:1; 8:16–18, 25; 9:29.
 
+### *The Syrians wounded Joram* — 2 Kings 8:25–29
+
+His twelfth year — the last of the twelve (3:1) — dates the accession of his nephew [[Ahaziah (son of Jehoram)]] (8:25;
+*the eleventh*, 9:29, flagged). Ahaziah *went with Joram the son of Ahab to war against Hazael king of Syria at Ramoth
+Gilead* (8:28): the city where his father Ahab was struck, with a king of Judah beside him (1 Kings 22:29–35). The
+son is struck there too, *the Syrians wounded Joram* — *wayyakkû*, the verb of 1 Kings 22:34 — and he *returned to be
+healed in Jezreel from the wounds which the Syrians had given him at Ramah* (8:29). *Makkîm*, *wounds*, and *ḥōleh*,
+*sick*, are the words of Ahab's wound (*hammakkâ*; *hoḥŏlêṯî*, 22:34–35). The father died at Ramoth Gilead; the son
+leaves it alive, for Jezreel and the palace beside Naboth's vineyard, where Elijah's word had put the evil *in his son's
+day* (1 Kings 21:29). He is the third sick king in 2 Kings, after his brother (1:2) and Ben Hadad (8:7), and the only one
+who sends to no god and no prophet. *Ləhiṯrappēʾ*, *to be healed*, is in the WLC only here, in 9:15, and in 2
+Chronicles 22:6. The WLC calls him *Yôrām* throughout 8:25–29. See [[Ahaziah King of Judah]] and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 21:29; 22:29–35;
+2 Kings 1:2; 3:1; 8:7, 25–29; 9:15, 29. WEB 2 Chronicles 22:5–6 checked at bible-api.com (`translation=web`),
+2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -176,6 +192,8 @@ Judah's wife (8:18). The synchronisms of 1:17, 3:1, 8:16, 8:25, and 9:29 do not 
   sends an officer to restore her house, field, and seven years' produce — 2 Kings 8:4–6,
   [[The Shunammite's Land Restored]]
 - His fifth year the date of Jehoram of Judah's accession — 2 Kings 8:16, [[Jehoram King of Judah]]
+- Wounded by the Syrians at Ramoth Gilead fighting Hazael, with Ahaziah of Judah beside him; returns to Jezreel to be
+  healed, and Ahaziah comes down to see him — 2 Kings 8:28–29, [[Ahaziah King of Judah]]
 
 ## Appears in
 
@@ -207,6 +225,10 @@ Judah's wife (8:18). The synchronisms of 1:17, 3:1, 8:16, 8:25, and 9:29 do not 
   done*; *Restore all that was hers*.
 - [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]
 - [[Jehoram King of Judah]] — 2 Kings 8:16; *in the fifth year of Joram the son of Ahab*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:25–29; his twelfth year; *the Syrians wounded Joram*; *returned to be healed
+  in Jezreel*.
+- [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
+- [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 
 ## Related people
 
@@ -228,6 +250,9 @@ Judah's wife (8:18). The synchronisms of 1:17, 3:1, 8:16, 8:25, and 9:29 do not 
 - [[Ben Hadad (of Elisha's time)]] — who besieges his capital (6:24)
 - [[Four Lepers (at Samaria)]] — whose news reaches his household (7:9–11)
 - [[Athaliah (daughter of Ahab)]] — his sister, by 2 Kings 8:18
+- [[Ahaziah (son of Jehoram)]] — king of Judah, his sister's son, who goes to war with him and visits him wounded
+  (8:28–29)
+- [[Hazael]] — king of Syria, against whom he is wounded (8:28–29)
 
 ## Themes associated
 
@@ -240,3 +265,4 @@ Judah's wife (8:18). The synchronisms of 1:17, 3:1, 8:16, 8:25, and 9:29 do not 
 - [[Mourning and Lament]]
 - [[Oaths and Vows]]
 - [[Famine and Plenty]]
+- [[Healing]]

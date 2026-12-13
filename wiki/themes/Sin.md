@@ -987,6 +987,14 @@ forsaken Yahweh*, 2 Chronicles 21:10). See [[Jehoram King of Judah]]. Source: st
 2 Chronicles 21:10 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
 2026-12-12.
 
+### *In the way of Ahab's house* — 2 Kings 8:27
+
+The verdict on Ahaziah of Judah drops *the kings of Israel* from his father's (8:18) and keeps one house: *He walked in
+the way of Ahab's house, and did that which was evil in Yahweh's sight, as did Ahab's house* (8:27). *Bəḏereḵ bêṯ
+ʾaḥʾāḇ* is in the WLC only there. The way is still not described; Chronicles attributes it to counsel, *his mother was
+his counselor in acting wickedly* (2 Chronicles 22:3). See [[Ahaziah King of Judah]]. Source: stored WEB 2 Kings 8:18,
+27. WEB 2 Chronicles 22:3–4 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1321,6 +1329,7 @@ forsaken Yahweh*, 2 Chronicles 21:10). See [[Jehoram King of Judah]]. Source: st
   to anger*.
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam … He didn't depart from them*.
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *He did that which was evil in Yahweh's sight*; *in the way of the kings of Israel*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:27; *did that which was evil in Yahweh's sight, as did Ahab's house*.
 
 ## Related themes
 

@@ -1505,6 +1505,15 @@ is otherwise in the WLC the end of a lost battle (1 Samuel 4:10; 2 Kings 14:12),
 breakout, not a victory, is the common reading (reported, not adopted). See [[Jehoram King of Judah]]. Source: stored
 WEB 1 Samuel 4:10; 2 Kings 8:20–22; 14:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *To war against Hazael king of Syria at Ramoth Gilead* — 2 Kings 8:28
+
+The third war in which a king of Judah goes out beside a king of Israel (1 Kings 22:29; 2 Kings 3:7), and the second at
+Ramoth Gilead: Ahaziah *went with Joram the son of Ahab to war against Hazael king of Syria* (8:28). The outcome is not
+told; *the Syrians wounded Joram*, as the father was struck at the same city (1 Kings 22:34). The sword of Hazael
+(1 Kings 19:17) begins here. See [[Ahaziah King of Judah]] and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 19:17; 22:29, 34; 2 Kings
+3:7; 8:28.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1796,6 +1805,7 @@ WEB 1 Samuel 4:10; 2 Kings 8:20–22; 14:12. Hebrew WLC (OpenScriptures morphhb)
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6–16; the Syrian camp abandoned at a sound; a feared ambush; the camp plundered.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:12; strongholds, young men, little ones, pregnant women; *the evil that you will do*.
 - [[Jehoram King of Judah]] — 2 Kings 8:21; surrounded at Zair; a night breakout; *the people fled to their tents*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:28; Ramoth Gilead against Hazael; *the Syrians wounded Joram*.
 
 ## Related themes
 

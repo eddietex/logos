@@ -77,3 +77,13 @@ the frame, the verdict, the marriage, the promise, the revolt, and the burial ci
 Sources: stored WEB 1 Kings 11:12–13; 15:4; 2 Kings 1:17; 2:11; 3:11–14; 8:16–24. WEB 2 Chronicles 21:1–22:4 checked at
 bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: 2 Kings 8:16–24 and 2 Chronicles 21:5–10 compared word for word at the points tabled.
+
+### The reign after — 2 Kings 8:25–29
+
+The next reign is compared the same way in
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]. Two of this page's threads continue there.
+Chronicles' *the inhabitants of Jerusalem made Ahaziah his youngest son king* (2 Chronicles 22:1) has no counterpart in
+Kings, which says only *Ahaziah his son reigned in his place* (8:24). And Jehoram's age, thirty-two at accession with
+eight years (8:17; 2 Chronicles 21:5, 20), is what makes Chronicles' *forty-two* for Ahaziah (22:2) impossible as
+written; flagged there. Source: stored WEB 2 Kings 8:17, 24–26. WEB 2 Chronicles 21:5, 20; 22:1–2 checked at
+bible-api.com (`translation=web`), 2026-12-12.

@@ -235,6 +235,15 @@ some read as true of the sickness and not of the man (reported, not adopted). He
 the sickness. See [[Hazael Kills Ben Hadad]] and
 [[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]. Source: stored WEB 2 Kings 8:7–15.
 
+### *King Joram returned to be healed in Jezreel* — 2 Kings 8:29
+
+The third sick king in 2 Kings 1–8 (*ḥālâ*: 1:2; 8:7, 29), and the only one who sends to no god and no prophet: Joram
+*returned to be healed in Jezreel from the wounds which the Syrians had given him*, and Ahaziah of Judah comes down to
+see him *because he was sick* (8:29). *Ləhiṯrappēʾ*, the hithpael, *to get oneself healed*, is in the WLC only there, in
+9:15, and in 2 Chronicles 22:6. He recovers from the wound his father died of at the same city (1 Kings 22:34–35). See
+[[Ahaziah King of Judah]] and [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB
+1 Kings 22:34–35; 2 Kings 1:2; 8:7, 29; 9:15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16, 23; *you will be well*; *Saul was refreshed, and was well*.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
@@ -284,6 +293,7 @@ the sickness. See [[Hazael Kills Ben Hadad]] and
   flesh of a little child*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–10; *Will I recover from this sickness?*; *You will surely recover; however … he will surely
   die*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:29; *returned to be healed in Jezreel*; *because he was sick*.
 
 ## Related themes
 

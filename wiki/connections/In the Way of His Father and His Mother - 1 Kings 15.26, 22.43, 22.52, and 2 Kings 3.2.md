@@ -92,3 +92,15 @@ he is also the one king of Judah in 2 Kings whose opening frame names no mother.
 daughter, is measured *in the way of Ahab's house* (8:27). See [[Athaliah (daughter of Ahab)]]. Source: stored WEB 1 Kings
 22:43; 2 Kings 8:17–18, 27; 16:2–3. WEB 2 Chronicles 21:6, 13; 28:2 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 8:27 — the way of Ahab's house
+
+In [[Ahaziah King of Judah]] the measure narrows again. The father walked *in the way of the kings of Israel, as did
+Ahab's house* (8:18); the son *walked in the way of Ahab's house … as did Ahab's house; for he was the son-in-law of
+Ahab's house* (8:27). *Bəḏereḵ bêṯ ʾaḥʾāḇ* is in the WLC only there; Chronicles has the plural and names the mother as
+the cause: *He also walked in the ways of Ahab's house, because his mother was his counselor in acting wickedly* (2
+Chronicles 22:3), listed above. So the pattern of this page is completed in Judah: a son measured in Kings by his
+mother's father's house, and in Chronicles by his mother. See
+[[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]. Source: stored WEB 2 Kings 8:18,
+26–27. WEB 2 Chronicles 22:3 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

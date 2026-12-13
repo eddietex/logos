@@ -365,6 +365,14 @@ make *the inhabitants of Jerusalem play the prostitute* (2 Chronicles 21:11, 13)
 make his youngest son king (22:1). See [[Jehoram King of Judah]]. Source: stored WEB 2 Kings 8:17. WEB 2 Chronicles
 21:11, 13; 22:1 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *He reigned one year in Jerusalem* — 2 Kings 8:26
+
+Ahaziah of Judah *reigned one year in Jerusalem* (8:26) — *wəšānâ ʾaḥaṯ mālaḵ*, in the WLC only there and in 2
+Chronicles 22:2. The city is again named only in the formula; the king's one recorded act is a journey out of it, to
+Ramoth Gilead and then *down* to Jezreel (8:28–29). Kings brings him back to it dead, *in a chariot to Jerusalem*, for
+burial in David's city (9:28, not yet ingested). See [[Ahaziah King of Judah]]. Source: stored WEB 2 Kings 8:26–29;
+9:28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -443,6 +451,7 @@ make his youngest son king (22:1). See [[Jehoram King of Judah]]. Source: stored
 - [[Abijam and Asa of Judah]] — 1 Kings 15:2–4, 10; *a lamp in Jerusalem … to establish Jerusalem*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:42; *he reigned twenty-five years in Jerusalem*.
 - [[Jehoram King of Judah]] — 2 Kings 8:17; *He reigned eight years in Jerusalem*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:26; *he reigned one year in Jerusalem*.
 
 ## Related places
 
@@ -509,3 +518,4 @@ make his youngest son king (22:1). See [[Jehoram King of Judah]]. Source: stored
 - Abijam and Asa reign; *a lamp in Jerusalem* for David's sake — 1 Kings 15:1–24
 - Jehoshaphat reigns twenty-five years — 1 Kings 22:42, [[Jehoshaphat King of Judah]]
 - Jehoram of Judah reigns eight years — 2 Kings 8:17, [[Jehoram King of Judah]]
+- Ahaziah of Judah reigns one year — 2 Kings 8:26, [[Ahaziah King of Judah]]

@@ -1677,6 +1677,16 @@ was no king in Edom. A deputy ruled* (1 Kings 22:47); now *Edom … made a king 
 day* (8:20–22), in the words of Israel's break with David's house (1 Kings 12:19). See [[Jehoram King of Judah]] and
 [[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]. Source: stored WEB 1 Kings 12:19; 22:47; 2 Kings 8:16–24.
 
+### *He reigned one year in Jerusalem* — 2 Kings 8:25–29
+
+Ahaziah of Judah's notice opens with every element of a frame — synchronism, age, years, capital, mother, verdict
+(8:25–27) — and does not close: no source, no *slept with his fathers*, no successor. In place of the close, a war
+beside the king of Israel and a visit to him in Jezreel (8:28–29); his death is told in another king's story (9:27–28).
+His mother, *Athaliah the daughter of Omri king of Israel*, is the first queen mother named in a frame in 2 Kings, and
+the only one who will reign herself, *Athaliah reigned over the land* (11:3). See [[Ahaziah King of Judah]] and
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]. Source: stored WEB 2 Kings 8:23–29; 9:27–28;
+11:3.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2047,6 +2057,7 @@ day* (8:20–22), in the words of Israel's break with David's house (1 Kings 12:
 - [[The Shunammite's Land Restored]] — 2 Kings 8:3–6; a woman cries to the king, and he restores her house and field.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:13–15; *you will be king over Syria*; *Hazael reigned in his place*.
 - [[Jehoram King of Judah]] — 2 Kings 8:16–24; the first full notice of a king of Judah in 2 Kings; Edom *made a king over themselves*.
+- [[Ahaziah King of Judah]] — 2 Kings 8:25–29; a frame opened and not closed; the first queen mother named in 2 Kings.
 
 ## Related themes
 

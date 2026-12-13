@@ -90,3 +90,12 @@ is given doubled — *You will surely recover; however Yahweh has shown me that 
 about the successor, and the successor is the man who asked it. Ben Hadad does not die of the sickness: a wet cloth is
 spread on his face (8:15). See [[Hazael Kills Ben Hadad]]. Source: stored WEB 2 Kings 1:2; 8:7–15. WEB Isaiah 38:9 checked at
 bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### A sick king who does not inquire — 2 Kings 8:29
+
+In [[Ahaziah King of Judah]] a third king of 2 Kings 1–8 is sick — *ḥōleh*, as Ben Hadad was (8:7) — and nobody
+inquires. Joram *returned to be healed in Jezreel*, and Ahaziah of Judah comes down to see him *because he was sick*
+(8:29). No messenger is sent, no god or prophet is asked, and no oracle is given. The scene is not part of the set
+above, but it stands beside it: the question *Will I recover?* is not asked, and the answer comes anyway, by Jehu's
+arrow (9:24). Source: stored WEB 2 Kings 1:2; 8:7–10, 29; 9:24. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.

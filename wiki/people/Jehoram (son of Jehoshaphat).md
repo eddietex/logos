@@ -63,6 +63,14 @@ letter are **flagged**. See [[Jehoram King of Judah]],
 2 Kings 1:17; 3:1; 8:16–29; 9:29; 16:2–3. WEB 2 Chronicles 21:1–22:1 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Ahaziah the son of Jehoram king of Judah* — 2 Kings 8:25–29
+
+Named twice more as his son's father (8:25, 29), *Yəhôrām* in the WLC both times. By the numbers of 8:17 and 8:26 he was
+eighteen when Ahaziah was born, and died at forty; Chronicles' *forty-two* for Ahaziah (2 Chronicles 22:2) would make the
+son older than the father, **flagged** on [[Ahaziah King of Judah]]. The son's verdict follows his own and narrows it:
+his was *the way of the kings of Israel, as did Ahab's house* (8:18), the son's *the way of Ahab's house* (8:27). Source:
+stored WEB 2 Kings 8:17–18, 25–29. WEB 2 Chronicles 22:2 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoshaphat — 1 Kings 22:50, [[Jehoshaphat King of Judah]]
@@ -81,6 +89,7 @@ letter are **flagged**. See [[Jehoram King of Judah]],
 - [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]
 - [[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]
 - [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]
+- [[Ahaziah King of Judah]] — 2 Kings 8:25, 29; *Ahaziah the son of Jehoram king of Judah*.
 
 ## Related people
 

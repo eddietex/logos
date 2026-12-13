@@ -51,6 +51,19 @@ every man to his country!* The city is not said to be taken, and it is still a b
 is wounded *at Ramah, when he fought against Hazael king of Syria* (2 Kings 8:28–29; 9:14–15, WEB checked; not yet
 ingested). See [[The Death of Ahab]]. Source: stored WEB 1 Kings 22:29–36.
 
+### *To war against Hazael king of Syria at Ramoth Gilead* — 2 Kings 8:28–29
+
+A generation after Ahab's death there, Ahab's son Joram and Ahab's grandson Ahaziah of Judah go to war *against Hazael
+king of Syria at Ramoth Gilead*, *and the Syrians wounded Joram* (8:28) — the second king of Israel struck at the city,
+each with a king of Judah beside him (1 Kings 22:29–35). Joram is wounded *at Ramah* (*bārāmâ*, 8:29), *the height*: the
+short form of the name, which with Hazael is in the WLC only there and in 2 Chronicles 22:6; filed here and not on
+[[Ramah]], a filing decision. Kings does not say who held the city in this war; 9:14 says *Joram was keeping Ramoth
+Gilead, he and all Israel, because of Hazael king of Syria*, and 9:1–4 sends Elisha's young prophet there to anoint
+Jehu. When it passed back from Syria to Israel after 1 Kings 22:3, Kings does not say. See [[Ahaziah King of Judah]] and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 22:3, 29–35; 2 Kings
+8:28–29; 9:1–4, 14. WEB 2 Chronicles 22:5–6 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -59,6 +72,8 @@ ingested). See [[The Death of Ahab]]. Source: stored WEB 1 Kings 22:29–36.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *Ramoth Gilead*, Ben Geber's seat.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:3–29; *Ramoth Gilead is ours*; *that he may go up and fall at Ramoth Gilead*.
 - [[The Death of Ahab]] — 1 Kings 22:29–36; the battle; the king of Israel struck.
+- [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *to war against Hazael king of Syria at Ramoth Gilead*; *at Ramah*.
+- [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 
 ## Related places
 - [[Gilead]] · [[The Jordan]]
@@ -66,6 +81,8 @@ ingested). See [[The Death of Ahab]]. Source: stored WEB 1 Kings 22:29–36.
 - [[Havvoth Jair]], [[Argob]], [[Bashan]] — the rest of Ben Geber's district (1 Kings 4:13)
 - [[Samaria]] — where the kings sit at the gate and decide to go up (1 Kings 22:10)
 - [[Aram (place)]] — whose king holds it (1 Kings 22:3)
+- [[Jezreel]] — where Joram goes back from it to be healed (2 Kings 8:29)
+- [[Ramah]] — Benjamin's Ramah; not the *Ramah* of 2 Kings 8:29, which is this city
 
 ## Events here
 - [[Moses]] designates this city for the descendants of [[Gad (son of Jacob)]]. No individual
@@ -74,4 +91,5 @@ ingested). See [[The Death of Ahab]]. Source: stored WEB 1 Kings 22:29–36.
 - Held by the king of Syria; Ahab and Jehoshaphat resolve to retake it, and Micaiah names it as the place of Ahab's fall — 1 Kings 22:1–28, [[Micaiah Prophesies Against Ahab]]
 - The king of Israel, disguised, struck by an arrow drawn *at random*; dies at evening; the army disperses — 1 Kings
   22:29–36, [[The Death of Ahab]]
-
+- Joram of Israel and Ahaziah of Judah fight Hazael there; *the Syrians wounded Joram* — 2 Kings 8:28–29,
+  [[Ahaziah King of Judah]]

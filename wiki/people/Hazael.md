@@ -43,7 +43,18 @@ to call him *son of a nobody* who seized the throne (reported, not checked). See
 [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]]. Source: stored WEB 1 Kings 19:15; 2 Kings 8:7–15.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
-**Ahead — not yet ingested.** Joram of Israel and Ahaziah of Judah fight him at Ramoth Gilead (8:28–29); *Hazael struck
+### *Hazael king of Syria* — 2 Kings 8:28–29
+
+His first verse as king is a war with Israel: Ahaziah of Judah *went with Joram the son of Ahab to war against Hazael
+king of Syria at Ramoth Gilead, and the Syrians wounded Joram* (8:28). The servant who called himself *a dog* in 8:13 is
+*Hazael king of Syria* twice in two verses, and the sword named at Horeb, *he who escapes from the sword of Hazael* (1
+Kings 19:17), falls first on the son of Ahab. He is not said to win; Kings says only that the king of Israel was
+wounded, and that Israel was *keeping Ramoth Gilead … because of Hazael king of Syria* (9:14). Elisha had wept for *the
+evil that you will do to the children of Israel* (8:12); this is its beginning. See [[Ahaziah King of Judah]] and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:17;
+2 Kings 8:12–13, 28–29; 9:14.
+
+**Ahead — not yet ingested.** *Hazael struck
 them in all the borders of Israel … all the land of Gilead* (10:32–33); he takes Gath and sets his face toward
 Jerusalem, and is bought off (12:17–18); Yahweh gives Israel into his hand and his son Ben Hadad's *continually*, and he
 oppresses Israel all the days of Jehoahaz (13:3, 22); Amos: *I will send a fire into the house of Hazael* (Amos 1:4, WEB
@@ -56,6 +67,8 @@ checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22
 - Sent by the sick Ben Hadad to Elisha with forty camels' burden; told the king will die and he will reign; wept over
   by Elisha; *who is but a dog*; reports half the answer; the king dies under a wet cloth, *and Hazael reigned in his
   place* — 2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]
+- At war with Joram of Israel and Ahaziah of Judah at Ramoth Gilead; *the Syrians wounded Joram* — 2 Kings 8:28–29,
+  [[Ahaziah King of Judah]]
 
 ## Appears in
 
@@ -66,6 +79,9 @@ checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22
 - [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]
 - [[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]]
 - [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]]
+- [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *Hazael king of Syria*; *the Syrians wounded Joram*.
+- [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
+- [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 
 ## Related people
 
@@ -73,6 +89,8 @@ checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22
 - [[Jehu (son of Nimshi)]] — whose sword follows his (19:17)
 - [[Elisha]] — who weeps over him and tells him he will be king (2 Kings 8:10–13)
 - [[Ben Hadad (of Elisha's time)]] — the master who sends him, and in whose place he reigns (2 Kings 8:7–15)
+- [[Jehoram (son of Ahab)]] and [[Ahaziah (son of Jehoram)]] — the kings of Israel and Judah who fight him at Ramoth
+  Gilead (2 Kings 8:28–29)
 
 ## Themes associated
 
