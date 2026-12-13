@@ -315,6 +315,14 @@ does not confirm it, and the son is given back. See
 [[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]]. Source: stored WEB 1 Kings
 17:8–24. Numbers 5:15.
 
+### *We aren't doing right* — 2 Kings 7:9
+
+No prophet accuses the lepers; they accuse themselves: *We aren't doing right. Today is a day of good news, and we keep
+silent. If we wait until the morning light, punishment will overtake us* — *ûmṣāʾānû ʿāwôn*, *iniquity will find us*
+(7:9), the shape of *be sure your sin will find you out* (Numbers 32:23). The fault they name is their silence, not their
+taking. See [[The Lepers and the Lifting of the Siege]], [[Do You Stand Still - Judges 18.9, 1 Kings 22.3, and 2 Kings 7.9]], and
+[[A Day of Good News - 2 Samuel 4.10, 18.20-27, 2 Kings 7.9, and Isaiah 52.7]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 - [[Absalom Returns to the King]] — 2 Samuel 14:32; *if there is iniquity in me, let him kill me*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:9, 13; *may the iniquity be on me*; *the king is as one who is guilty*.
@@ -415,6 +423,7 @@ does not confirm it, and the son is given back. See
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:1–9; the nearest town clears itself by oath of blood it did not shed.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *David's heart struck him after he had counted the people*.
 - [[The Widow of Zarephath]] — 1 Kings 17:18; *You have come to me to bring my sin to memory*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:9; *We aren't doing right … punishment will overtake us*.
 
 ## Related themes
 

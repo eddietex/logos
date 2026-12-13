@@ -916,6 +916,13 @@ plainly here, unlike the leprosy of Leviticus 13–14, which has none. See [[Geh
 [[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]. Source: stored WEB Deuteronomy 28:21, 60;
 2 Kings 5:27; 8:4–5. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *It happened like that to him* — 2 Kings 7:17–20
+
+The captain who scoffed at Elisha's word dies in the gate where the word is fulfilled, trampled by the people coming to
+buy (7:17). The narrator tells the scoff and the sentence again and closes *wayhî-lô ḵēn*, *It happened like that to
+him* (7:20). The measure fits the offence: he would not believe grain could come, and he sees it and does not eat. See
+[[The Lepers and the Lifting of the Siege]] and [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1285,6 +1292,7 @@ plainly here, unlike the leprosy of Leviticus 13–14, which has none. See [[Geh
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:39, 42; *your life will take the place of his life*.
 - [[Naboth's Vineyard]] — 1 Kings 21:19; *dogs will lick your blood, even yours*.
 - [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you and to your offspring forever*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:17–20; *the people trampled over him in the gate, and he died*.
 
 ## Related themes
 

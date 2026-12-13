@@ -58,6 +58,10 @@ Beth Rehob are not in Chronicles at all.
 - **Shobach or Shophach** (10:16, 18; 19:16, 18), separate lemmas in morphhb (7731, 7780).
 - **Peace with Israel or with David** (10:19; 19:19).
 
+**Hired, and afraid of hirelings.** *Śāḵar* with *meleḵ* is otherwise in the siege of Samaria, where the Syrian army,
+hired here, flees from a sound it takes for *the kings of the Hittites and the kings of the Egyptians* hired against it
+(2 Kings 7:6). See [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]].
+
 ## Significance
 
 - **The two accounts agree on the shape.** A refused kindness, a hired coalition, two fronts held by two brothers, a

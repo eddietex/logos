@@ -473,6 +473,13 @@ for cleansing at 5:14, now gives back what fell into it. See [[The Floating Axe 
 [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]. Source: stored WEB Deuteronomy 11:4; 2 Kings
 2:8, 14; 5:14; 6:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *They went after them to the Jordan* — 2 Kings 7:15
+
+The two chariots sent from Samaria follow the fleeing Syrians *to the Jordan; and behold, all the path was full of
+garments and equipment which the Syrians had cast away in their haste* (7:15). The river is the end of the trail, the
+line the army crossed going home toward Damascus; the text says no more. See [[The Lepers and the Lifting of the Siege]].
+Source: stored WEB 2 Kings 7:14–15.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:8; *he came down to meet me at the Jordan, and I swore to him by Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; crossed at the start of the census.
@@ -589,6 +596,8 @@ for cleansing at 5:14, now gives back what fell into it. See [[The Floating Axe 
 - [[The Floating Axe Head]] — 2 Kings 6:2–6; *let us go to the Jordan*; *they cut down wood*; *the ax head fell into the
   water*; *made the iron float*.
 - [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:15; *They went after them to the Jordan*; the path *full of
+  garments and equipment*.
 
 ## Related places
 
@@ -624,3 +633,4 @@ for cleansing at 5:14, now gives back what fell into it. See [[The Floating Axe 
 - Naaman the Syrian dips seven times in it at Elisha's word and is made clean — 2 Kings 5:14, [[Naaman Healed]]
 - The sons of the prophets cut beams beside it to build; a borrowed axe head sinks in it, and Elisha makes the iron
   float — 2 Kings 6:1–7, [[The Floating Axe Head]]
+- The fleeing Syrian army's trail of thrown-away gear followed to it — 2 Kings 7:15, [[The Lepers and the Lifting of the Siege]]

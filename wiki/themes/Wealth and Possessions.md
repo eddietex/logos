@@ -1236,6 +1236,13 @@ See [[Gehazi's Greed]], [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]],
 [[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]]. Source: stored WEB Genesis 12:16;
 20:14; 24:35; 1 Samuel 8:14; 2 Kings 5:16–27. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *Silver, gold, and clothing … and hid it* — 2 Kings 7:8
+
+Starving men in an empty camp eat first, then carry *silver, gold, and clothing* out of two tents *and hid it* (7:8),
+with Achan's verb, *ṭāman* (Joshua 7:21), two chapters after Gehazi stored Naaman's silver and clothing in his house
+(5:24). They stop themselves: *We aren't doing right* (7:9). Then the whole city plunders the camp, and grain is cheap
+(7:16). See [[The Lepers and the Lifting of the Siege]] and [[Taken and Hidden - Achan's Tent and Gehazi's House]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1609,6 +1616,7 @@ See [[Gehazi's Greed]], [[Is It a Time - 2 Kings 5.26 and Haggai 1.4]],
 - [[Naaman Healed]] — 2 Kings 5:5, 15–16; talents, gold, and changes of clothing; a *blessing* refused under oath.
 - [[Gehazi's Greed]] — 2 Kings 5:20–27; two talents and two changes of clothing taken by a lie; *Is it a time to receive
   money … olive groves and vineyards?*
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:8, 16; silver, gold, and clothing hidden; the camp plundered.
 
 ## Related themes
 

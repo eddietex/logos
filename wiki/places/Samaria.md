@@ -167,10 +167,21 @@ where Elisha says flour and barley will sell for a shekel *tomorrow about this t
 floor Ahab and Jehoshaphat sat before Micaiah (1 Kings 22:10). Two mothers there eat one son and hide another
 (6:28–29), the covenant curse of the siege (Deuteronomy 28:53–57) told as a case. The prophet who led a Syrian army into
 *the middle of Samaria* and had it fed (6:20–23) is in the same city through the famine. See
-[[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]. Ahead, not yet
-ingested: the lepers at the gate, the empty Syrian camp, and the captain trampled in the gate (7:3–20). Source: stored
+[[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]. Source: stored
 WEB Deuteronomy 28:53–57; 1 Kings 18:2; 20:1; 22:10; 2 Kings 6:20–7:20; 17:5; 18:9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### *In the gate of Samaria* — 2 Kings 7:3–20
+
+The siege ends at the gate. Four lepers sit *at the entrance of the gate* (7:3), *peṯaḥ haššaʿar*, the place where Ahab
+and Jehoshaphat sat on their thrones *at the entrance of the gate of Samaria* (1 Kings 22:10); the law keeps them out of
+the city, and the siege keeps them from leaving. They find the Syrian camp empty and call to *the city gatekeepers*,
+and the news goes in to *the king's household* (7:10–11). The people go out and plunder the camp, and flour and barley
+sell at a shekel *according to Yahweh's word* (7:16) — *in the gate of Samaria*, as Elisha said (7:1, 18). The king
+sets his captain over the gate, and *the people trampled over him in the gate, and he died* (7:17, 20). *The gate* is
+named six times in the chapter (7:1, 3, 17 twice, 18, 20). See [[The Lepers and the Lifting of the Siege]] and
+[[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]]. Source: stored WEB 1 Kings 22:10;
+2 Kings 7:1–20.
 
 ## Appears in
 
@@ -200,6 +211,8 @@ morphhb), all 39 files, 2026-12-12.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2; besieged by Ben Hadad; the famine; the wall; Elisha's house;
   *in the gate of Samaria*.
 - [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–20; four lepers *at the entrance of the gate*; the
+  gatekeepers; the camp plundered; prices *in the gate of Samaria*; the captain trampled in the gate.
 
 ## Related places
 
@@ -242,3 +255,5 @@ morphhb), all 39 files, 2026-12-12.
 - Besieged by Ben Hadad; famine, a donkey's head for eighty pieces of silver; two mothers' case cried to the king on the
   wall; the king in sackcloth swears against Elisha; Elisha in his house with the elders foretells flour and barley for
   a shekel in the gate *tomorrow* — 2 Kings 6:24–7:2, [[Famine in Besieged Samaria]]
+- The siege lifted: four lepers at the gate find the Syrian camp empty; the people plunder it; flour and barley sell
+  for a shekel; the captain trampled in the gate — 2 Kings 7:3–20, [[The Lepers and the Lifting of the Siege]]

@@ -134,10 +134,21 @@ Source: stored WEB 2 Kings 5:2; 6:8–24.
 *After this* Syria's whole army comes up under [[Ben Hadad (of Elisha's time)]] and besieges Samaria (6:24), in the
 words of the first siege (1 Kings 20:1). The text does not reconcile it with *the bands of Syria stopped raiding*
 (6:23), the verse before. The army is never seen or heard in the scene: the siege is known inside the city by its
-prices (6:25). Ahead, not yet ingested: it hears *the sound of chariots, and the sound of horses* and flees, leaving its
-camp (7:6–7). See [[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]].
+prices (6:25). See [[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]].
 Source: stored WEB 1 Kings 20:1; 2 Kings 6:23–25; 7:6–7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
+
+### *The camp of the Syrians* — 2 Kings 7:4–16
+
+The besieging army is *maḥănēh ʾărām*, *the camp of Syria*, seven times in the chapter (7:4–16). *The Lord had made the army of
+the Syrians to hear the sound of chariots, and the sound of horses*, and it fled in the twilight, *the camp as it was*
+(7:6–7), thinking Israel had hired *the kings of the Hittites and the kings of the Egyptians* — the kings who bought
+chariots and horses with *the kings of Syria* in Solomon's trade (1 Kings 10:29). The road to the Jordan is *full of
+garments and equipment which the Syrians had cast away in their haste* (7:15), and *the people went out and plundered
+the camp of the Syrians* (7:16). See [[The Lepers and the Lifting of the Siege]],
+[[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]], and
+[[Flee When No One Pursues - Leviticus 26.17, 36, Proverbs 28.1, and 2 Kings 7.6-7]]. Source: stored WEB 1 Kings
+10:29; 2 Kings 7:4–16.
 
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
@@ -159,6 +170,8 @@ Source: stored WEB 1 Kings 20:1; 2 Kings 6:23–25; 7:6–7. Hebrew WLC (OpenScr
   raiding the land of Israel*
 - [[Famine in Besieged Samaria]] — 2 Kings 6:24; *Benhadad king of Syria gathered all his army, and went up and
   besieged Samaria*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:4–16; *the camp of the Syrians*, abandoned at a sound and
+  plundered.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -186,3 +199,5 @@ Source: stored WEB 1 Kings 20:1; 2 Kings 6:23–25; 7:6–7. Hebrew WLC (OpenScr
   home; its raiding bands stop — 2 Kings 6:8–23, [[The Blinded Arameans]]
 - Its king Ben Hadad gathers all his army and besieges Samaria; famine in the city — 2 Kings 6:24–25,
   [[Famine in Besieged Samaria]]
+- Its army hears chariots and horses, flees in the twilight to the Jordan, and leaves its camp to be plundered —
+  2 Kings 7:6–16, [[The Lepers and the Lifting of the Siege]]

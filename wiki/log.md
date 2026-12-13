@@ -38370,3 +38370,105 @@ Lexical claims checked in the WLC (all 39 morphhb files), as listed above. WEB f
 2:24; Micah 1:1–12; 7:7; Malachi 3:10; Isaiah 24:18; Lamentations 2:20; 4:10; Psalm 130:5, 7; Ezekiel 8:1; 2 Chronicles
 16:7 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 7.3-20 — The Lepers and the Lifting of the Siege
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 7:3–20.
+Created [[The Lepers and the Lifting of the Siege]]. WLC checks: *məṣōrāʿ* in eighteen verses, six in 2 Kings (5:1, 11,
+27; 7:3, 8; 15:5); *peṯaḥ haššaʿar* with 1 Kings 22:10; *yāšaḇ* + *mûṯ* + *rāʿāḇ* + *nāp̄al* + *ḥāyâ* only 2 Kings 7:4
+and Jeremiah 21:9; *nāp̄al* participle + *meleḵ* (deserters) 2 Kings 25:11, Jeremiah 52:15, Esther 7:8; *qəṣēh* +
+*maḥăneh* in seven verses (Numbers 11:1; Joshua 3:2, another sense; Judges 7:11, 17, 19; 2 Kings 7:5, 8); *nešep̄* in
+twelve verses; *ʾăḏōnāy* alone in 2 Kings only 7:6 and 19:23; hiphil *šāmaʿ* + *maḥăneh* only 7:6; *qôl* + *reḵeḇ* +
+*sûs* in three verses (1 Kings 20:25, lemma coincidence; 2 Kings 7:6; Ezekiel 26:10); *śāḵar* + *meleḵ* in five
+verses (2 Samuel 10:6; 1 Chronicles 19:7; 2 Chronicles 24:12; 2 Kings 7:6; Ezra 4:5); *malḵê haḥittîm* only 1 Kings
+10:29, 2 Chronicles 1:17, 2 Kings 7:6, also the only verses with *horse* + *Egypt* + *Hittites*; *nûs* + *nep̄eš* in
+ten verses, *nûs ʾel-nap̄šām* only 7:7; *ṭāman* + *ʾōhel* in four verses (Joshua 7:21, 22; 2 Kings 7:8; Job 20:26), +
+*kesep̄* + *zāhāḇ* only Joshua 7:21 and 2 Kings 7:8; *kesep̄* + *zāhāḇ* + *beḡeḏ* in four verses (Genesis 24:53; 2 Kings
+5:5; 7:8; Zechariah 14:14); *bəśōrâ* in six verses (2 Samuel 4:10; 18:20, 22, 25, 27; 2 Kings 7:9); *biśśar* in
+twenty-one; *ḥāšâ* hiphil participle in five verses (Judges 18:9; 1 Kings 22:3; 2 Kings 7:9; Isaiah 57:11; Nehemiah
+8:11); *ʿāwōn* + *māṣāʾ* in nine verses; *ʿaḏ-ʾôr habbōqer* in eleven; *qôl ʾāḏām* adjacent only 2 Kings 7:10 and
+Daniel 8:16; *sûs* + *ḥămôr* + *ʾāsûr* only 7:10; *rəʿēḇîm* + *yāḏaʿ* only 7:12; *ḥāḇâ* niphal in five verses (Joshua
+2:16; 1 Kings 22:25; 2 Kings 7:12; Isaiah 26:20; Jeremiah 49:10); *tāmam* + *hāmôn* only 7:13; *ḥāp̄az* in nine verses,
++ *qôl* only Psalm 31:23 and 104:7 (WLC); *ḥippāzôn* in three; *nûs* + *rōḏēp̄* + *ʾên* only Leviticus 26:17, 36 and
+Proverbs 28:1; *nûs* + *qôl* in seven verses; *bāzaz* + *maḥăneh* only 7:16; *rāmas* in nineteen verses, in Kings only
+7:17, 20; 9:33; 14:9; *ḥiphqîḏ* + *šaʿar* only 7:17; *šaʿar* six times in the chapter, *maḥănēh ʾărām* seven.
+
+New: people [[Four Lepers (at Samaria)]]; connections
+[[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]] (`verbal-parallel`),
+[[The Edge of the Camp - Judges 7.11-22 and 2 Kings 7.5-8]] (`literary-parallel`),
+[[Flee When No One Pursues - Leviticus 26.17, 36, Proverbs 28.1, and 2 Kings 7.6-7]] (`thematic-parallel`),
+[[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]] (`verbal-parallel`),
+[[A Day of Good News - 2 Samuel 4.10, 18.20-27, 2 Kings 7.9, and Isaiah 52.7]] (`verbal-parallel`),
+[[Do You Stand Still - Judges 18.9, 1 Kings 22.3, and 2 Kings 7.9]] (`verbal-parallel`), and
+[[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]] (`verbal-parallel`). No new place or theme pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, War, Signs and Wonders,
+Wealth and Possessions, Life and Death, Famine and Plenty, Clean and Unclean, Retribution, and Faith extended, Guilt
+and Conscience added; key people Jehoram (son of Ahab), Elisha, Ben Hadad (of Elisha's time), and King's Captain (at
+Samaria) extended, Four Lepers (at Samaria) and The Hittites added; key places Samaria, Aram (place), and The Jordan
+extended, Egypt added); [[Famine in Besieged Samaria]] (forward reference linked; cross-reference added); people
+[[Jehoram (son of Ahab)]], [[King's Captain (at Samaria)]], [[Elisha]], and [[Ben Hadad (of Elisha's time)]] (new
+section each; "ahead" notes for 7:3–20 removed), [[The Hittites]] (links, timeline, appears-in); places [[Samaria]],
+[[Aram (place)]], and [[The Jordan]] (new section each), [[Egypt]] (appears-in); themes [[Famine and Plenty]],
+[[Clean and Unclean]], [[War]], [[Signs and Wonders]], [[Life and Death]], [[Wealth and Possessions]],
+[[Guilt and Conscience]], [[Prophecy and Vision]], [[Faith]], and [[Retribution]] (new section and key passage each);
+connections [[Taken and Hidden - Achan's Tent and Gehazi's House]] (passage and section added),
+[[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]] (fulfilment section; "ahead" removed),
+[[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]] ("ahead" replaced by link),
+[[Who Is Put Out of the Camp - Numbers 5 and the Purity Laws]] (2 Kings 7:3 now ingested),
+[[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]] (section),
+[[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]] (how the siege ends),
+[[If I Am Bereaved, I Am Bereaved - Jacob and Esther]] and
+[[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]] (passage linked),
+[[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]],
+[[Horns, a Shout, and a Fallen Enemy - Jericho and the Camp of Midian]],
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]], and
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]] (a paragraph each pointing to the new
+pages). Indexes: [[books/index|Books]] (2 Kings 16 / 58); people (Four Lepers (at Samaria) new, King's Captain (at
+Samaria), Jehoram (son of Ahab), and The Hittites revised in F–M; Elisha and Ben Hadad (of Elisha's time) revised in
+A–E); places (Samaria, Aram (place), The Jordan, Egypt); themes (the ten above); connections (A Day of Good News, Do You
+Stand Still, The Edge of the Camp, and Flee When No One Pursues new in D–H; Kings of the Hittites new in I–N; Stay and
+Die new in O–S; Trampled new in T–Z; the twelve revised pages' rows extended); and [[index|Wiki Index]] counts (16 / 66
+started, 15 complete; 642 passages, 605 people, 691 places, 88 themes, 1393 connections).
+
+Judgment calls: boundary kept as planned, 7:3–20 (8:1 opens the Shunammite's land with a new scene and time). Title
+kept from the plan; no collision. The four lepers given one page, [[Four Lepers (at Samaria)]], after
+[[Two Mothers (of Elisha's time)]], qualified by place after [[King's Captain (at Samaria)]]; the rabbinic
+identification with Gehazi and his sons (Sotah 47a) reported on the page, not adopted, and not filed on [[Gehazi]]. The
+unnamed king filed on [[Jehoram (son of Ahab)]] as *very likely*, as at 5:7, 6:21, and 6:26. The army filed on
+[[Ben Hadad (of Elisha's time)]], who is not named in the passage. *The kings of the Hittites* linked to [[The Hittites]]
+rather than given a page. No pages for the gatekeepers, the king's servant of 7:13, or the messengers. Themes chosen:
+Famine and Plenty, Clean and Unclean, War, Signs and Wonders, Life and Death, Wealth and Possessions, Guilt and
+Conscience, Prophecy and Vision, Faith, Retribution. [[God]] not revised, following the practice of the 2 Kings ingests
+so far. Kept on the passage page rather than given connection pages: *peṯaḥ haššaʿar* (1 Kings 22:10); *yāšaḇ* + *mûṯ*
+(Exodus 16:3); *nûs ʾel-nep̄eš* beside 1 Kings 19:3; *śāḵar* (2 Samuel 10:6, also added to the Shaved Envoys page);
+*ʿāwōn* + *māṣāʾ* (Numbers 32:23; Genesis 44:16); *ḥāḇâ* (1 Kings 22:25; Joshua 2:16); the Ai stratagem (Joshua 8:6);
+*tāmam* (Numbers 32:13; Joshua 5:6); *ḥāp̄az* (Deuteronomy 20:3; Psalm 48:5). A claim that the doubled fulfilment
+notice of 7:17–20 is the longest in Kings was drafted and withdrawn as unchecked. Linked from new pages but not revised:
+[[Gideon's Three Hundred]], [[The Dream of the Barley Loaf]], [[The Sin of Achan]], [[The Capture of Ai]],
+[[Elijah at Horeb]], [[Solomon's Gold and Horses]], [[Covenant Warnings and Remembered Promises]],
+[[The Wicked Flee When No One Pursues]], [[The Murder of Ishbosheth]], [[The Death of Absalom]],
+[[The Danite Migration]], [[Micaiah Prophesies Against Ahab]], [[Outside the Camp and Back Again - Leviticus 13 and 14]],
+[[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]], [[Gehazi]], [[Naaman the Syrian]],
+[[Achan]], [[Gideon]], [[Language and Speech]], and [[Kingship and Empire]].
+
+Contradiction flagged and corrected in the open: none found against existing pages. 7:17's *who spoke when the king came
+down to him* bears on the speaker of 6:33, which [[Famine in Besieged Samaria]] records as uncertain; the new page sets
+the verse out as the evidence for the king and keeps the question open, consistent with the earlier page. The
+[[A Good Man with Good News - 2 Samuel 18.27 and 1 Kings 1.42]] counts (*biśśar* twenty-one verses, *bəśōrâ* six) agree
+with all 39 files.
+
+Flagged, recorded, and left open: who the four were; *nešep̄* as evening or dawn; what the Syrians heard; five horses
+asked for and two chariots sent; whether the lepers' hiding is condemned; the king's name; the speaker of 6:33. Tension
+recorded, not resolved: Elisha's word fulfilled with the prophet absent and by means he did not name. Reported, not
+adopted: the four as Gehazi and his sons; *the kings of the Hittites* as the Neo-Hittite states; the doubled clause of
+7:13 as a copying error; *bəśōrâ* behind the Greek *euangelion* (Greek not checked).
+
+Ketiv/Qere at 7:12 (*bhśdh* / *baśśāḏeh*), 7:13 (*hehāmôn* / *hămôn*), and 7:15 (*bəhēḥāp̄zām* / *bəḥop̄zām*). WEB and
+WLC agree in versification. Translation notes: *the Lord* for *ʾăḏōnāy* (7:6); *surrender* for *nāp̄al ʾel* (7:4);
+*punishment* for *ʿāwōn* (7:9); *two measures* for *sāʾṯayim* (7:16).
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Jeremiah 21:8–9; 37:13; 38:2; Isaiah 40:9; 52:7; 61:1; Psalm 31:22; 48:4–6; 96:2;
+104:7; Esther 4:16; Ezekiel 26:10; Proverbs 28:1; Luke 4:27; 17:12 checked at bible-api.com; nothing fetched into
+`raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

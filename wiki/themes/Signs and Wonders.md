@@ -407,6 +407,14 @@ fire* is otherwise only Elijah's (2:11). See [[The Blinded Arameans]] and
 [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]. Source: stored WEB 2 Kings 2:11;
 6:17–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The Lord had made the army of the Syrians to hear* — 2 Kings 7:6
+
+The wonder that lifts the siege is a sound: *the sound of chariots, and the sound of horses, even the noise of a great
+army* (7:6), heard by the Syrians only. At Dothan Elisha's servant was made to see horses and chariots of fire (6:17);
+here the enemy is made to hear them. The text does not say whether there was anything to hear. *ʾĂḏōnāy*, *the Lord*,
+stands alone as the subject, the only time in 2 Kings before 19:23. See [[The Lepers and the Lifting of the Siege]] and
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -537,6 +545,7 @@ fire* is otherwise only Elijah's (2:11). See [[The Blinded Arameans]] and
 - [[The Floating Axe Head]] — 2 Kings 6:6; a stick thrown into the Jordan; *made the iron float*.
 - [[The Blinded Arameans]] — 2 Kings 6:17–20; the mountain full of horses and chariots of fire; the army blinded and its
   eyes opened.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6; *the Lord had made the army of the Syrians to hear the sound of chariots*.
 
 ## Related themes
 

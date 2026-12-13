@@ -454,6 +454,14 @@ scene the king says, or hears his messenger say, *Why should I wait for Yahweh a
 [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]. Source: stored WEB Genesis 7:11; Numbers
 20:12; Deuteronomy 34:4; 2 Kings 6:33–7:2. WEB Malachi 3:10 checked at bible-api.com, 2026-12-12.
 
+### *They know that we are hungry* — 2 Kings 7:12–20
+
+Two refusals to believe in the same chapter. The king hears that the camp is empty and reads it as a trap, *I will now
+show you what the Syrians have done to us* (7:12); a servant has to propose *Let us send and see* (7:13). The captain who
+said *if Yahweh made windows in heaven, could this thing be?* is set over the gate, sees the grain, and is trampled
+there, *as the man of God had said* (7:17–20). Four lepers with nothing to lose are the first to walk into the camp. See
+[[The Lepers and the Lifting of the Siege]] and [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -641,6 +649,7 @@ scene the king says, or hears his messenger say, *Why should I wait for Yahweh a
 - [[The Widow of Zarephath]] — 1 Kings 17:13–24; she does *according to the saying of Elijah*; *Now I know*.
 - [[Famine in Besieged Samaria]] — 2 Kings 7:2; *if Yahweh made windows in heaven, could this thing be?*; *you will see it with your
   eyes, but will not eat of it*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:12–20; the king's suspicion; the captain sees and does not eat.
 
 ## Related themes
 

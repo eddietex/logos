@@ -29,7 +29,7 @@ eighteenth year of Jehoshaphat king of Judah*, and 8:16 dates Jehoram of Judah's
 the son of Ahab*. A co-regency of Jehoshaphat with his son is the usual harmonisation (reported, not adopted). Recorded
 on [[Ahaziah Inquires of Baal Zebub]], [[Jehoshaphat King of Judah]], and [[Ahaziah King of Israel]]; not resolved.
 
-Ahead, not yet ingested: the lifting of the siege of Samaria (7:3–20); his wound at Ramoth Gilead and his death at Jehu's bow in the plot of Naboth (8:28–29;
+Ahead, not yet ingested: his wound at Ramoth Gilead and his death at Jehu's bow in the plot of Naboth (8:28–29;
 9:14–26). Listed from the stored text; each will be written as it is ingested. See
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]].
 
@@ -120,6 +120,19 @@ uncertain. He leans on the hand of a captain who disbelieves the word (7:2). See
 [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB 1 Kings 19:2; 21:27–29; 2 Kings
 6:21–7:2, 17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *I will now show you what the Syrians have done to us* — 2 Kings 7:3–20
+
+Still unnamed, and filed here on the same terms. When the lepers' news reaches *the king's household within*, *the king
+arose in the night* and reads it as a trap: *They know that we are hungry. Therefore are they gone out of the camp to
+hide themselves in the field*, to take the city when it comes out (7:12) — the stratagem of Ai (Joshua 8:6). The king
+who told the woman *If Yahweh doesn't help you, where could I get help for you?* (6:27) does not believe the help when it
+comes; it is a servant who proposes *Let us send and see*, and the king who sends two chariots with *Go and see*
+(7:13–14), the Syrian king's words at Dothan (6:13). When the camp is plundered and the prices are those of Elisha's
+word, he sets *the captain on whose hand he leaned* over the gate, where the people trample him (7:17). The narrator
+recalls that the man of God *spoke when the king came down to him* (7:17), the one statement that the king came to
+Elisha's door at 6:33. See [[The Lepers and the Lifting of the Siege]] and [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB Joshua 8:6;
+2 Kings 6:13, 27, 33; 7:11–20.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -134,6 +147,8 @@ uncertain. He leans on the hand of a captain who disbelieves the word (7:2). See
 - Very likely *the king of Israel*, not named, in Ben Hadad's siege: hears the mothers' case on the wall; tears his
   clothes over sackcloth; swears against Elisha's head and sends to take it; leans on the captain's hand — 2 Kings
   6:26–7:2, [[Famine in Besieged Samaria]]
+- Very likely *the king of Israel*, not named, when the siege lifts: rises at night and suspects an ambush; sends two
+  chariots to the Jordan; sets the captain over the gate, where he is trampled — 2 Kings 7:11–17, [[The Lepers and the Lifting of the Siege]]
 
 ## Appears in
 
@@ -159,6 +174,8 @@ uncertain. He leans on the hand of a captain who disbelieves the word (7:2). See
 - [[Famine in Besieged Samaria]] — 2 Kings 6:26–7:2; *If Yahweh doesn't help you*; sackcloth underneath; *God do so to
   me*; *this son of a murderer*.
 - [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6–17; not named; *They know that we are hungry*; *Go and see*;
+  the captain set over the gate.
 
 ## Related people
 
@@ -178,6 +195,7 @@ uncertain. He leans on the hand of a captain who disbelieves the word (7:2). See
 - [[Two Mothers (of Elisha's time)]] — whose case he hears on the wall and cannot judge (6:26–30)
 - [[King's Captain (at Samaria)]] — *on whose hand the king leaned* (7:2)
 - [[Ben Hadad (of Elisha's time)]] — who besieges his capital (6:24)
+- [[Four Lepers (at Samaria)]] — whose news reaches his household (7:9–11)
 
 ## Themes associated
 

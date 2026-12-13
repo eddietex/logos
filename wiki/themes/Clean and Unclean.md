@@ -620,6 +620,14 @@ law (Leviticus 13:46) in force in this period; whether Gehazi was excluded, the 
 [[Gehazi's Greed]] and [[As White as Snow - Moses' Hand, Miriam, and Gehazi]]. Source: stored WEB Exodus 4:6;
 Leviticus 13:46; Numbers 12:10; 2 Kings 5:27; 7:3.
 
+### *Four leprous men at the entrance of the gate* — 2 Kings 7:3–10
+
+The law puts the leper *outside of the camp* (Leviticus 13:46; Numbers 5:2–3); in besieged Samaria four lepers sit
+*at the entrance of the gate* (7:3), outside the city and inside the siege. They are not cleansed and no prophet comes to
+them. They are the ones who find the empty camp and carry the *good news* to the city that excluded them (7:9–10). The
+text draws no moral from it. See [[The Lepers and the Lifting of the Siege]], [[Four Lepers (at Samaria)]], and
+[[Who Is Put Out of the Camp - Numbers 5 and the Purity Laws]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 
 - [[David and Bathsheba]] — 2 Samuel 11:4; *she was purified from her uncleanness*.
@@ -772,6 +780,7 @@ Leviticus 13:46; Numbers 12:10; 2 Kings 5:27; 7:3.
 - [[Samson's Riddle]] — Judges 14:8–9; honey taken from the lion's carcass, and not explained.
 - [[Naaman Healed]] — 2 Kings 5:10–14; *Go and wash in the Jordan seven times … and you shall be clean*.
 - [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you*; *a leper, as white as snow*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–10; four lepers outside the gate bring the city its news.
 
 ## Related themes
 

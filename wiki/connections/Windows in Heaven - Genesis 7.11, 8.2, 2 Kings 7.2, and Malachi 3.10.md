@@ -11,7 +11,7 @@ tags: [connection]
   opened.* (stored WEB)
 - [[The Waters Recede]] — **Genesis 8:2** — *The deep's fountains and the sky's windows were also stopped, and the rain
   from the sky was restrained.* (stored WEB)
-- [[Famine in Besieged Samaria]] — **2 Kings 7:2** (and its repetition at 7:19, ahead) — *Behold, if Yahweh made windows
+- [[Famine in Besieged Samaria]] — **2 Kings 7:2** (and its repetition at 7:19, in [[The Lepers and the Lifting of the Siege]]) — *Behold, if Yahweh made windows
   in heaven, could this thing be?* (stored WEB)
 - **Malachi 3:10** *(not yet ingested)* — *test me now in this … if I will not open you the windows of heaven, and pour
   you out a blessing, that there will not be room enough for.* (WEB checked)

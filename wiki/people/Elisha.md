@@ -290,6 +290,17 @@ text does not explain why the word comes only now. See [[Famine in Besieged Sama
 Kings 14:6; 19:2; 21:19; 2 Kings 6:22–7:2. WEB Ezekiel 8:1 checked at bible-api.com (`translation=web`), 2026-12-12.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *According to Yahweh's word* — 2 Kings 7:3–20
+
+Elisha is not in the scene that fulfils his word. Four lepers find the Syrian camp empty, because *the Lord had made the
+army of the Syrians to hear the sound of chariots, and the sound of horses* (7:6) — the horses and chariots his servant
+was shown at Dothan (6:17), here heard and not seen. The city plunders the camp, *So a seah of fine flour was sold for a
+shekel, and two measures of barley for a shekel, according to Yahweh's word* (7:16), within the day he named. The
+captain dies in the gate *as the man of God had said*, and the narrator repeats the whole exchange (7:17–20). The
+formula names Yahweh's word, not Elisha's, unlike the healing at Jericho, *according to Elisha's word* (2:22). See
+[[The Lepers and the Lifting of the Siege]] and [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]].
+Source: stored WEB 2 Kings 2:22; 6:17; 7:6–20.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -334,6 +345,8 @@ He tells Hazael he will be king over Syria
 - In the siege of Samaria, sought by the king under oath; sitting with the elders, knows the messenger is coming;
   *shut the door*; *Hear Yahweh's word*: flour and barley for a shekel *tomorrow about this time*; to the doubting
   captain, *you will see it with your eyes, but will not eat of it* — 2 Kings 6:31–7:2, [[Famine in Besieged Samaria]]
+- His word fulfilled without him: the Syrian camp abandoned, the prices *according to Yahweh's word*, the captain
+  trampled *as the man of God had said* — 2 Kings 7:16–20, [[The Lepers and the Lifting of the Siege]]
 
 ## Appears in
 
@@ -429,6 +442,9 @@ He tells Hazael he will be king over Syria
 - [[Evil Has Come Down from Yahweh - 2 Kings 6.33 and Micah 1.12]]
 - [[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]]
 - [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:16–20; not present; *according to Yahweh's word*; *as the man
+  of God had said*.
+- [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]
 
 ## Related people
 

@@ -1012,6 +1012,9 @@ his death his gold goes there. See [[Shishak]] and [[Rehoboam's Reign in Judah]]
   of Egypt*.
 - [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]]
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:25; *Shishak king of Egypt came up against Jerusalem*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6; *the kings of the Egyptians*, imagined by the Syrians as hired
+  against them.
+- [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]]
 
 ## Related places
 

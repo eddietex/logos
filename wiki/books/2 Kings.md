@@ -273,6 +273,27 @@ See [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]],
 [[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]], and
 [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]].
 
+[[The Lepers and the Lifting of the Siege]] (7:3–20) answers it. [[Four Lepers (at Samaria)]] sit *at the entrance of the gate*, where the law
+puts them, and reason it out: *If we say, "We will enter into the city," then the famine is in the city … If we sit still
+here, we also die … let us surrender to the army of the Syrians* — the choice Jeremiah will put to Jerusalem (Jeremiah
+21:9) — and at twilight they reach *the outermost part of the camp*, Gideon's word at Midian (Judges 7:11), and find no
+one (7:3–5). *The Lord had made the army of the Syrians to hear the sound of chariots, and the sound of horses*, and they
+fled, imagining *the kings of the Hittites and the kings of the Egyptians* hired against them (7:6–7), the kings of
+Solomon's horse trade (1 Kings 10:29). The lepers eat, carry off silver, gold, and clothing and hide it, Achan's verb,
+then stop: *We aren't doing right. Today is a day of good news, and we keep silent* (7:8–9) — *bəśōrâ*, otherwise only
+news of a death in 2 Samuel. The king, very likely [[Jehoram (son of Ahab)]], suspects an ambush (7:12); two chariots
+follow a road strewn with gear to [[The Jordan]] (7:15); the city plunders the camp, and flour and barley sell *according
+to Yahweh's word* (7:16). [[King's Captain (at Samaria)]], set over the gate, is trampled there *as the man of God had
+said*, and the narrator tells the exchange of 7:1–2 again before *It happened like that to him* (7:17–20); 7:17's *when
+the king came down to him* bears on the speaker of 6:33, left open. See
+[[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]],
+[[The Edge of the Camp - Judges 7.11-22 and 2 Kings 7.5-8]],
+[[Flee When No One Pursues - Leviticus 26.17, 36, Proverbs 28.1, and 2 Kings 7.6-7]],
+[[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]],
+[[A Day of Good News - 2 Samuel 4.10, 18.20-27, 2 Kings 7.9, and Isaiah 52.7]],
+[[Do You Stand Still - Judges 18.9, 1 Kings 22.3, and 2 Kings 7.9]], and
+[[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -312,7 +333,7 @@ merge, or reorder them freely.
 - [x] [[The Floating Axe Head]] — 2 Kings 6:1–7
 - [x] [[The Blinded Arameans]] — 2 Kings 6:8–23
 - [x] [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2
-- [ ] The Lepers and the Lifting of the Siege — 2 Kings 7:3–20
+- [x] [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–20
 - [ ] The Shunammite's Land Restored — 2 Kings 8:1–6
 - [ ] Hazael Kills Ben Hadad — 2 Kings 8:7–15
 - [ ] Jehoram King of Judah — 2 Kings 8:16–24
@@ -363,42 +384,46 @@ merge, or reorder them freely.
   *his flesh was restored like the flesh of a little child* (5:3–14)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
   spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26); *the words that you speak in your bedroom* (6:12);
-  *the sound of his master's feet*; *Tomorrow about this time* (6:32–7:1)
+  *the sound of his master's feet*; *Tomorrow about this time* (6:32–7:1); *according to Yahweh's word*; *as the man of
+  God had said* (7:16–20)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
   not strike them* (6:22)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18); *If Yahweh doesn't help you, where could I get help for you?* (6:27)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
-  surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25)
-- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20)
+  surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
+  plundered (7:6–16)
+- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
   master! For it was borrowed* (6:5)
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
 - [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7); talents, gold, and
   changes of clothing; *I will receive none* (5:5, 15–16); two talents taken by a lie; *Is it a time to receive money?*
-  (5:20–26)
+  (5:20–26); silver, gold, and clothing hidden (7:8)
 - [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
 - [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10); *a great feast* for an enemy army (6:23)
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
 - [[Holiness]] — *a holy man of God* (4:9)
-- [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35); *there is death in the pot!* (4:40)
+- [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35); *there is death in the pot!* (4:40); *if they kill us, we
+  will only die* (7:4)
 - [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33); *Yahweh, please open his eyes*; *strike this
   people with blindness* (6:17–20)
 - [[Mourning and Lament]] — *her soul is troubled within her* (4:27); torn clothes over *sackcloth underneath on his
   body* (6:30)
 - [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
   twenty loaves for a hundred men, *and had some left over* (4:42–44); a donkey's head for eighty pieces of silver;
-  flour for a shekel *tomorrow* (6:25; 7:1)
+  flour for a shekel *tomorrow* (6:25; 7:1), and sold so (7:16)
 - [[Festivals and First Fruits]] — *bread of the first fruits*, brought to the man of God and given to the people (4:42)
 - [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14); *a leper, as white
-  as snow* (5:27)
+  as snow* (5:27); four lepers at the gate (7:3)
 - [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
   the city* (6:19)
-- [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27)
+- [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27); *It happened like
+  that to him* (7:20)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20); *God do so to me* against
   Elisha's head (6:31)
 - [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5)
@@ -407,7 +432,8 @@ merge, or reorder them freely.
   (6:13–20)
 - [[Curse]] — *Give your son, that we may eat him today* (6:28–29; Deuteronomy 28:53–57)
 - [[Hope]] — *Why should I wait for Yahweh any longer?* (6:33)
-- [[Faith]] — *if Yahweh made windows in heaven, could this thing be?* (7:2)
+- [[Faith]] — *if Yahweh made windows in heaven, could this thing be?* (7:2); *They know that we are hungry* (7:12)
+- [[Guilt and Conscience]] — *We aren't doing right … punishment will overtake us* (7:9)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -419,14 +445,15 @@ merge, or reorder them freely.
 - [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17); twelve years; evil, *but not like his father*; puts
   away the pillar of Baal (3:1–3); very likely *the king of Israel*, not named, who tears his clothes, *Am I God?* (5:7),
   and who asks *My father, shall I strike them?* and feasts the Syrians (6:21–23); hears the mothers' case on the wall,
-  wears sackcloth beneath, and swears against Elisha's head (6:26–31)
+  wears sackcloth beneath, and swears against Elisha's head (6:26–31); suspects an ambush, *Go and see*; sets the
+  captain over the gate (7:12–17)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
   in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
   you?* (5:26); *I will go*; *Where did it fall?*; makes the iron float (6:3–7); warns the king; *Don't be afraid*; prays for sight and
   blindness; *Set bread and water before them* (6:9–22); *this son of a murderer*; *Tomorrow about this time*; *you
-  will see it with your eyes, but will not eat of it* (6:32–7:2)
+  will see it with your eyes, but will not eat of it* (6:32–7:2); the word fulfilled in his absence (7:16–20)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
@@ -446,14 +473,20 @@ merge, or reorder them freely.
   Israel, sends an army to Dothan to take Elisha (6:8–14), filed here, not identified by the text
 - [[Elisha's Servant (at Dothan)]] — *Alas, my master! What shall we do?*; his eyes opened to the fire (6:15–17)
 - [[Rimmon (deity)]] — *the house of Rimmon* (5:18)
-- [[Ben Hadad (of Elisha's time)]] — *gathered all his army, and went up and besieged Samaria* (6:24)
+- [[Ben Hadad (of Elisha's time)]] — *gathered all his army, and went up and besieged Samaria* (6:24); not named when
+  his army flees (7:6–7)
 - [[Two Mothers (of Elisha's time)]] — *Help, my lord, O king!*; the boiled son and the hidden one (6:26–29)
-- [[King's Captain (at Samaria)]] — *on whose hand the king leaned*; *if Yahweh made windows in heaven* (7:2)
+- [[King's Captain (at Samaria)]] — *on whose hand the king leaned*; *if Yahweh made windows in heaven* (7:2); trampled
+  in the gate (7:17–20)
+- [[Four Lepers (at Samaria)]] — *Why do we sit here until we die?*; the empty camp; *Today is a day of good news*
+  (7:3–10)
+- [[The Hittites]] — *the kings of the Hittites*, imagined as hired against Syria (7:6)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
 - [[Samaria]] — the upper room; *the king of Samaria* (1:2–3); *the prophet who is in Samaria* (5:3); *in the middle of
-  Samaria* (6:20); besieged; the wall; *in the gate of Samaria* (6:24–7:1)
+  Samaria* (6:20); besieged; the wall; *in the gate of Samaria* (6:24–7:1); the lepers at the gate; the captain
+  trampled in it (7:3–20)
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
 - [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
@@ -462,11 +495,12 @@ merge, or reorder them freely.
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
 - [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2); whose bands stop raiding (6:23); whose army
-  besieges Samaria (6:24)
+  besieges Samaria (6:24), and flees from its camp (7:6–16)
 - [[Dothan]] — *Behold, he is in Dothan*; surrounded by night (6:13–14)
 - [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
-  water* (6:2–6)
+  water* (6:2–6); the end of the Syrians' trail (7:15)
 - [[Damascus]] — *the rivers of Damascus* (5:12)
 - [[Pharpar]] and [[Amana]] — *Abanah and Pharpar*, the rivers set against the Jordan (5:12)
 - [[House of Rimmon]] — where the king of Syria worships (5:18)
 - [[The Hill Country of Ephraim]] — where Gehazi's invented young men came from (5:22)
+- [[Egypt]] — *the kings of the Egyptians*, imagined (7:6)

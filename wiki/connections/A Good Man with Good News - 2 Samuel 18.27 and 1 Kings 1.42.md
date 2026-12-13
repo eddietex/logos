@@ -44,6 +44,10 @@ Aphek (1 Samuel 4:17), the Philistines' news of Saul (31:9), *Don't publish it i
 (18:19–20, 26, 31). Adonijah's is the last of the verb in Samuel–Kings, and it too is a sentence of death deferred — *if
 wickedness is found in him, he shall die* (1 Kings 1:52).
 
+**The one good day.** The noun's only verse outside 2 Samuel is the lepers' *Today is a day of good news* at the gate of
+Samaria (2 Kings 7:9), the first time in Samuel–Kings the news is a deliverance; see
+[[A Day of Good News - 2 Samuel 4.10, 18.20-27, 2 Kings 7.9, and Isaiah 52.7]].
+
 ## Significance
 
 A verbal parallel within the court history: the same expectation, spoken by a king's son and by a king, and twice

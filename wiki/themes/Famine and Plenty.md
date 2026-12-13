@@ -409,6 +409,15 @@ captain who says it could not happen even *if Yahweh made windows in heaven* use
 [[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]]. Source: stored WEB Genesis 7:11; 18:6;
 Deuteronomy 16:13; 28:53–57; 2 Kings 6:24–7:2. WEB Hosea 9:2 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *A seah of fine flour was sold for a shekel* — 2 Kings 7:3–20
+
+The famine that made a donkey's head worth eighty pieces of silver (6:25) ends in a day. Four lepers outside the gate
+reason that *the famine is in the city* and go to the enemy instead (7:4); they find the Syrian camp abandoned, *ate and
+drink*, and tell the city (7:8–10). *The people went out and plundered the camp of the Syrians. So a seah of fine flour
+was sold for a shekel, and two measures of barley for a shekel, according to Yahweh's word* (7:16). Plenty comes as
+plunder, by a sound Yahweh made the besiegers hear (7:6), and the man who said it could not happen sees it and does not
+eat (7:17–20). See [[The Lepers and the Lifting of the Siege]] and [[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -521,6 +530,7 @@ Deuteronomy 16:13; 28:53–57; 2 Kings 6:24–7:2. WEB Hosea 9:2 checked at bibl
 - [[A Hundred Men Fed]] — 2 Kings 4:42–44; twenty barley loaves for a hundred men; *they ate, and had some left over*.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2; *a donkey's head … for eighty pieces of silver*; *So we boiled my son*; *a seah of
   fine flour … for a shekel*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:4, 16; *the famine is in the city*; flour and barley for a shekel *according to Yahweh's word*.
 
 ## Related themes
 

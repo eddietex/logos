@@ -53,6 +53,11 @@ the scene closes with the king of Israel calling Elisha *My father* (6:21). Joas
 Elisha's deathbed (13:14). Source: stored WEB 2 Kings 2:11; 6:14–21; 13:14. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-12.
 
+**Heard and not seen (2 Kings 7:6).** At Dothan the servant was made to *see* horses and chariots of fire (6:17); at
+Samaria the Syrian army is made to *hear* *the sound of chariots, and the sound of horses, even the noise of a great
+army*, and flees. The text does not say they were the same; it puts the two scenes a chapter apart, both Elisha's. See
+[[The Lepers and the Lifting of the Siege]].
+
 ## Significance
 
 - Kings counts the kings' chariots and horsemen; the phrase names the prophet as the force that defends Israel. It is

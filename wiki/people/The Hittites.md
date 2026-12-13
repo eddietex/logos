@@ -67,7 +67,8 @@ of the Hittites, and to the kings of Syria* (10:29; *malḵê haḥittîm*). The
 they stand beside Aram — the Neo-Hittite states of northern Syria are the usual identification (reported, not checked;
 see [[The Children of Heth]]). The next verse names *Hittites* among Solomon's foreign wives (11:1, not yet ingested).
 The kings of the Hittites return in the panic of the Syrian camp: *the king of Israel has hired against us the kings of
-the Hittites and the kings of the Egyptians* (2 Kings 7:6). See [[Solomon's Gold and Horses]]. Source: stored WEB 1
+the Hittites and the kings of the Egyptians* (2 Kings 7:6). See [[Solomon's Gold and Horses]],
+[[The Lepers and the Lifting of the Siege]], and [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]]. Source: stored WEB 1
 Kings 10:29; 11:1. WEB 2 Chronicles 1:17; 2 Kings 7:6 checked at bible-api.com, 2026-12-11.
 
 ### Hittite wives — 1 Kings 11:1
@@ -90,6 +91,7 @@ kings of the Hittites* bought his horses (10:29). Esau's Hittite wives *grieved 
 - 1 Kings 9:20–21 — those left in the land made *a levy of bondservants* by Solomon. [[Solomon's Cities, Forced Labor, and Fleet]]
 - 1 Kings 10:29 — *all the kings of the Hittites* buy Solomon's chariots and horses. [[Solomon's Gold and Horses]]
 - 1 Kings 11:1 — among the peoples of Solomon's foreign wives. [[Solomon's Wives Turn His Heart]]
+- 2 Kings 7:6 — *the kings of the Hittites*, imagined by the Syrian army as hired against it. [[The Lepers and the Lifting of the Siege]]
 
 ## Appears in
 
@@ -110,6 +112,8 @@ kings of the Hittites* bought his horses (10:29). Esau's Hittite wives *grieved 
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:29; *all the kings of the Hittites*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1; Hittite women among Solomon's wives.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6; *the kings of the Hittites and the kings of the Egyptians*.
+- [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]]
 
 ## Related people
 

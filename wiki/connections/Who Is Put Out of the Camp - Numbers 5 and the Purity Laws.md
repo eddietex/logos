@@ -16,7 +16,8 @@ tags: [connection]
 - Numbers 19:11–22 — stored WEB; see [[The Red Heifer]].
 - [[The War Against Midian]] — Numbers 31:19, soldiers outside the camp seven days.
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:9–14.
-- 2 Kings 7:3; 2 Chronicles 26:21; Luke 17:12–14 — WEB, not yet ingested.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3, four leprous men *at the entrance of the gate*.
+- 2 Chronicles 26:21; Luke 17:12–14 — WEB, not yet ingested.
 
 ## Analysis
 
@@ -65,7 +66,7 @@ Miriam is shut outside the camp seven days, and the people do not travel until s
 (Numbers 12:14–15). Deuteronomy 23:10–14 sends out a man unclean from what happens by night, in a
 military camp, with a reason close to Numbers 5:3: *for Yahweh your God walks in the middle of your
 camp*. After settlement the pattern continues without a camp. Four leprous men sit *at the entrance of
-the gate* (2 Kings 7:3); King Uzziah *lived in a separate house* (2 Chronicles 26:21); and ten lepers
+the gate* (2 Kings 7:3; see [[The Lepers and the Lifting of the Siege]]); King Uzziah *lived in a separate house* (2 Chronicles 26:21); and ten lepers
 meet Jesus and stand *at a distance* (Luke 17:12).
 
 **Miriam now ingested.** Numbers 12:14–15 uses Leviticus 13's verb *sāgar* and its seven days, and Leviticus 13:46's *outside of the camp*, while Leviticus has the leper out for as long as the disease lasts. No priest examines her. See [[Miriam and Aaron Against Moses]].

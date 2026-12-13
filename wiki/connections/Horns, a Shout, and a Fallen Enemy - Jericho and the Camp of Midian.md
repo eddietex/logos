@@ -58,6 +58,11 @@ days of obedience; at Ebenezer it comes when the elders have fetched the ark on 
 Philistines hear it and are afraid (4:6–7), where Midian's camp had fled, and then they win. The comparison
 between Jericho and 1 Samuel 4 is a reader's; the shared phrase is the WLC's. See [[The Ark Is Captured]].
 
+**A camp that flees with no army.** 2 Kings 7 has the flight of Judges 7 without the three hundred: the Syrians at
+Samaria *hear the sound of chariots, and the sound of horses* that no one makes, and run in the twilight (2 Kings
+7:6–7). Four lepers reach the edge of the camp, as Gideon did, and find it empty. See
+[[The Edge of the Camp - Judges 7.11-22 and 2 Kings 7.5-8]].
+
 ## Significance
 
 Both battles are told so that no one can say *My own hand has saved me* (Judges 7:2). Jericho gives

@@ -33,6 +33,12 @@ The wiki keeps [[Ben Hadad (of Ahab's time)]] and [[Ben Hadad (of Elisha's time)
 records the shared words. Whether *Ben Hadad* was one king's name or a royal name borne by several is discussed outside
 the text (reported, not adopted).
 
+**How the second siege ends (2 Kings 7:3–16).** The first siege was broken by the young men of the provincial governors
+going out at noon, at a prophet's word (1 Kings 20:13–21). The second is broken by no one: *the Lord had made the army
+of the Syrians to hear the sound of chariots, and the sound of horses*, and they fled in the twilight, leaving the camp
+*as it was* (7:6–7). Four lepers find it, and *the people went out and plundered the camp of the Syrians* (7:16). Ben
+Hadad is not named in the chapter. See [[The Lepers and the Lifting of the Siege]].
+
 **The later sieges.** *Ṣûr* with Samaria is in three more verses: the famine verse (6:25), and Shalmaneser's siege that
 ends the kingdom, *the king of Assyria … went up to Samaria, and besieged it three years* (17:5; 18:9). The first two
 sieges end in deliverance; the third does not.
@@ -43,5 +49,5 @@ sieges end in deliverance; the third does not.
   the king turns on the prophet, and the deliverance needs no Israelite army.
 - The page is the wiki's record of the identification question; see [[Kingship and Empire]] and [[War]].
 
-Source: stored WEB 1 Kings 20:1–34; 22:1; 2 Kings 6:24–31; 7:6–7; 17:5; 18:9. Hebrew WLC (OpenScriptures morphhb), all
+Source: stored WEB 1 Kings 20:1–34; 22:1; 2 Kings 6:24–31; 7:3–16; 17:5; 18:9. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-12; occurrence claims cover those files.

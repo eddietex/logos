@@ -706,6 +706,14 @@ will see it with your eyes, but will not eat of it* (7:2), in the words of Yahwe
 [[Famine in Besieged Samaria]] and [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]. Source: stored WEB
 Deuteronomy 34:4; 1 Kings 14:6; 2 Kings 6:32–7:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *According to Yahweh's word* — 2 Kings 7:16–20
+
+Elisha's word of 7:1 comes true within the day and without him: *a seah of fine flour was sold for a shekel … according
+to Yahweh's word* (7:16), and the captain dies *as the man of God had said* (7:17). The narrator then repeats the
+prophecy and the exchange in full (7:18–19) and closes *It happened like that to him* (7:20) — the fulfilment told twice, and Deuteronomy's test of
+the prophet, *if the thing … happen* (18:22), shown in detail. See
+[[The Lepers and the Lifting of the Siege]] and [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1016,6 +1024,7 @@ Deuteronomy 34:4; 1 Kings 14:6; 2 Kings 6:32–7:2. Hebrew WLC (OpenScriptures m
 - [[The Blinded Arameans]] — 2 Kings 6:9–12; *Beware*; *not once or twice*; *the words that you speak in your bedroom*.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:32–7:2; the sound of the master's feet; *Hear Yahweh's word*; flour for a shekel
   *tomorrow*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:16–20; *according to Yahweh's word*; *as the man of God had said*; the word repeated in full.
 
 ## Related themes
 

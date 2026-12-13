@@ -14,6 +14,9 @@ tags: [connection]
 - [[Gehazi's Greed]] — 2 Kings 5:23–24: *two talents of silver in two bags, with two changes of clothing … he took them
   from their hand, and stored them in the house*; 5:27: *the leprosy of Naaman will cling to you and to your offspring
   forever*. *(stored WEB)*
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:8: *they went into one tent, and ate and drink, and carried
+  away silver, gold, and clothing, and went and hid it. Then they came back, and entered into another tent, and carried
+  things from there also, and went and hid them.* *(stored WEB)*
 - Acts 5:1–4 — Ananias *kept back part of the price*; *You haven't lied to men, but to God.* *(WEB checked at
   bible-api.com; not yet ingested)*
 
@@ -38,6 +41,15 @@ Achan dies by stoning and fire; Gehazi lives, a leper. The vocabulary differs: *
 *hide*, not *pāqaḏ*, *deposit*. Joshua 7:11 lists *taken … stolen … deceived* (*lāqaḥ … gānaḇ … kiḥēš*); Gehazi does
 the first and the third, and Kings uses none of the verbs but *lāqaḥ*.
 
+**The lepers at Samaria (2 Kings 7:8).** Two chapters after Gehazi, four lepers outside Samaria's gate find the Syrian
+camp empty, carry *silver, gold, and clothing* out of a tent, *and went and hid it* — *wayyaṭminû*, Achan's verb, which
+Gehazi's story does not use. *Ṭāman* with *ʾōhel*, *tent*, is in the WLC in Joshua 7:21–22, 2 Kings 7:8, and Job 20:26;
+with *silver* and *gold* only Achan and the lepers. The shape breaks at the next step: the plunder is no devoted thing
+but Yahweh's gift to a starving city, no prophet exposes them, and they stop themselves, *We aren't doing right … If we
+wait until the morning light, punishment will overtake us* (7:9). The text gives no judgment on the taking. Achan was
+found by the lot; Gehazi by the prophet's heart; the lepers by their own fear of being found, *ûmṣāʾānû ʿāwôn*, *iniquity
+will find us*. See [[Four Lepers (at Samaria)]].
+
 **Ananias.** Acts 5 is the third story of the shape — property kept back and hidden, a lie, exposure by the apostle,
 and death — and is compared with Achan on [[Achan and Ananias - Keeping Back What Belonged to God]]. Neither Kings nor
 Acts cites the earlier story; the series is a reader's.
@@ -49,5 +61,5 @@ Elisha's ministry, the first days of the church — and a holy thing is endanger
 [[Achan]], [[Gehazi]], [[Theft and Restitution]], [[Deception]], [[Wealth and Possessions]], and
 [[Saw, Coveted, Took - Eve and Achan]].
 
-Sources: stored WEB Joshua 7:1–26; 2 Kings 5:16–27. WEB Acts 5:1–4 checked at bible-api.com (`translation=web`),
+Sources: stored WEB Joshua 7:1–26; 2 Kings 5:16–27; 7:8–9. WEB Acts 5:1–4 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

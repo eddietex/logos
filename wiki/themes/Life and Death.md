@@ -1314,6 +1314,14 @@ die* (1 Kings 17:12). See [[Death in the Pot]], [[He Threw It In - Exodus 15.25,
 [[A Pot of Stew - Genesis 25.29-34, 2 Kings 4.38-40, and Haggai 2.12]]. Source: stored WEB Genesis 25:29–34; Exodus
 16:3; 1 Kings 17:12; 2 Kings 2:21; 4:38–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *If they save us alive, we will live* — 2 Kings 7:3–4
+
+*Why do we sit here until we die?* Four lepers lay out three deaths, the city's famine, the gate's waiting, and the
+enemy's sword, and choose the only one that might be life: *If they save us alive, we will live; and if they kill us,
+we will only die* (7:4). The pair *keep alive … kill*, *ḥāyâ* and *mûṯ*, is the one the king disclaimed, *Am I God, to
+kill and to make alive?* (5:7). Jeremiah gives the same choice to Jerusalem as Yahweh's word (Jeremiah 21:9). See
+[[The Lepers and the Lifting of the Siege]] and [[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1852,6 +1860,7 @@ die* (1 Kings 17:12). See [[Death in the Pot]], [[He Threw It In - Exodus 15.25,
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:21; *There shall not be from there any more death*.
 - [[The Shunammite's Son]] — 2 Kings 4:18–37; dead on his mother's knees; *the child's flesh grew warm*.
 - [[Death in the Pot]] — 2 Kings 4:40–41; *Man of God, there is death in the pot!*; *nothing harmful in the pot*.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–4; *Why do we sit here until we die?*; *if they kill us, we will only die*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

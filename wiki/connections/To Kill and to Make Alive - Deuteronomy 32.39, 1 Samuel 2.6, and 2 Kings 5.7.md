@@ -21,7 +21,8 @@ verse in six places in the WLC. Three are the claim traced here, that putting to
 in Hannah's song (1 Samuel 2:6); and *hăʾĕlōhîm ʾānî ləhāmîṯ ûləhaḥăyôṯ*, *Am I God, to kill and to make alive?*, in the
 king of Israel's (2 Kings 5:7). The other three are human acts: David measuring the Moabites, *two lines to put to
 death, and one full line to keep alive* (2 Samuel 8:2); the four lepers at Samaria's gate, *if they save us alive, we
-will live; and if they kill us, we will only die* (2 Kings 7:4); and the false prophetesses *to kill the souls who
+will live; and if they kill us, we will only die* (2 Kings 7:4; see
+[[The Lepers and the Lifting of the Siege]]), handing the Syrians the power the king of Israel disclaimed; and the false prophetesses *to kill the souls who
 should not die, and to save the souls alive who should not live* (Ezekiel 13:19).
 
 **Healing as life.** Deuteronomy pairs the two with *I wound and I heal* — *rāp̄āʾ*. The king of Israel takes healing a

@@ -30,15 +30,28 @@ Rimmon (5:18). *Šāʿan* is also the verb of trust; Hanani's rebuke to Asa, *Be
 and have not relied on Yahweh your God* (2 Chronicles 16:7), has it twice. The king of Israel leans on the one man in
 the scene who says the word cannot be true. See [[King of Syria (of Naaman's time)]].
 
-Ahead, not yet ingested: the king sets him over the gate, *the people trampled over him in the gate, and he died as the
-man of God had said* (7:17–20), and the sentence of 7:2 is quoted again in full. Source: stored WEB Genesis 7:11; 8:2;
+Source: stored WEB Genesis 7:11; 8:2;
 Exodus 14:7; Deuteronomy 34:4; 2 Kings 5:18; 7:1–2, 17–20. WEB Malachi 3:10; 2 Chronicles 16:7 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### *The people trampled over him in the gate* — 2 Kings 7:17–20
+
+When the Syrian camp is found empty and plundered, flour and barley sell at Elisha's prices *according to Yahweh's word*
+(7:16). *The king appointed the captain on whose hand he leaned to be in charge of the gate; and the people trampled
+over him in the gate, and he died as the man of God had said* (7:17). He sees the grain in the gate where it is sold, and
+does not eat it. The narrator then tells his exchange with the man of God a second time, with *such a thing*,
+*kaddāḇār*, for *this thing* (7:19), and ends *It happened like that to him* (7:20). *Rāmas*, *trample*, is in Kings only
+here and in the deaths of Jezebel (9:33) and the thistle of Jehoash's fable (14:9). Who trampled him, the text says only
+*the people*; whether it was the crush of the market or something else, it does not say. See
+[[The Lepers and the Lifting of the Siege]] and [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB
+2 Kings 7:16–20; 9:33; 14:9. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Timeline / key events
 
 - Scoffs at Elisha's word of cheap grain *tomorrow*: *if Yahweh made windows in heaven, could this thing be?*; told
   *you will see it with your eyes, but will not eat of it* — 2 Kings 7:2, [[Famine in Besieged Samaria]]
+- Set over the gate; trampled by the people there, and dies *as the man of God had said* — 2 Kings 7:17–20,
+  [[The Lepers and the Lifting of the Siege]]
 
 ## Appears in
 
@@ -46,6 +59,9 @@ Exodus 14:7; Deuteronomy 34:4; 2 Kings 5:18; 7:1–2, 17–20. WEB Malachi 3:10;
   heaven*.
 - [[Windows in Heaven - Genesis 7.11, 8.2, 2 Kings 7.2, and Malachi 3.10]]
 - [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:17–20; set over the gate and trampled; the exchange of 7:2
+  repeated.
+- [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]
 
 ## Related people
 
@@ -59,3 +75,4 @@ Exodus 14:7; Deuteronomy 34:4; 2 Kings 5:18; 7:1–2, 17–20. WEB Malachi 3:10;
 - [[Faith]]
 - [[Prophecy and Vision]]
 - [[Famine and Plenty]]
+- [[Retribution]]

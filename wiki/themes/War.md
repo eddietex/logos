@@ -1477,6 +1477,16 @@ the prophet (6:31), and the word Elisha gives is not about fighting but about th
 [[Famine in Besieged Samaria]] and [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]]. Source: stored WEB Deuteronomy
 28:53–57; 1 Kings 20:1–14; 2 Kings 6:24–7:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *They arose and fled in the twilight* — 2 Kings 7:5–16
+
+The second siege of Samaria ends without a battle. *The Lord had made the army of the Syrians to hear the sound of
+chariots, and the sound of horses, even the noise of a great army*; they took it for *the kings of the Hittites and the
+kings of the Egyptians* hired against them and fled, leaving the camp *as it was* (7:6–7). The king of Israel suspects an
+ambush on the plan of Ai (7:12; Joshua 8:6); two chariots follow a road *full of garments and equipment* to the Jordan
+(7:14–15); the city plunders the camp (7:16). See [[The Lepers and the Lifting of the Siege]],
+[[The Edge of the Camp - Judges 7.11-22 and 2 Kings 7.5-8]], and
+[[Flee When No One Pursues - Leviticus 26.17, 36, Proverbs 28.1, and 2 Kings 7.6-7]]. Source: stored WEB 2 Kings 7:3–20.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1765,6 +1775,7 @@ the prophet (6:31), and the word Elisha gives is not about fighting but about th
   raids stop.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:24–25; *gathered all his army, and went up and besieged Samaria*; the famine of the
   siege.
+- [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6–16; the Syrian camp abandoned at a sound; a feared ambush; the camp plundered.
 
 ## Related themes
 

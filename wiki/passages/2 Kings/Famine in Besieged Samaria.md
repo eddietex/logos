@@ -41,7 +41,8 @@ and someone, the messenger or the king, says *this evil is from Yahweh. Why shou
 (6:33). Elisha answers with Yahweh's word: *Tomorrow about this time* a seah of fine flour will sell for a shekel, and
 two of barley for a shekel, *in the gate of Samaria* (7:1). [[King's Captain (at Samaria)]], *on whose hand the king
 leaned*, scoffs, *if Yahweh made windows in heaven, could this thing be?*, and is told *you will see it with your eyes,
-but will not eat of it* (7:2). The next pericope, *The Lepers and the Lifting of the Siege* (7:3–20, not yet ingested), fulfils both halves.
+but will not eat of it* (7:2). The next pericope,
+[[The Lepers and the Lifting of the Siege]] (7:3–20), fulfils both halves.
 
 **After this (6:24).** *Wayhî ʾaḥărê-ḵēn* follows directly on *So the bands of Syria stopped raiding the land of Israel*
 (6:23). That a siege by *all his army* comes straight after the end of the raids is flagged on
@@ -251,6 +252,7 @@ Yahweh's last word to Moses: *I have caused you to see it with your eyes, but yo
 - [[Curses for Disobedience]] — *You will eat the fruit of your own body … in the siege* (Deuteronomy 28:53–57)
 - [[Covenant Warnings and Remembered Promises]] — *You will eat the flesh of your sons* (Leviticus 26:29)
 - [[A Prophet Condemns Ahab]] — *As the king passed by, he cried to the king* (1 Kings 20:39)
+- [[The Lepers and the Lifting of the Siege]] — the word of 7:1–2 fulfilled (7:3–20)
 
 ## Notes
 
