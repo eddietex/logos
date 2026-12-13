@@ -1802,7 +1802,7 @@ for obeying a lie. See [[A Prophet Condemns Ahab]] and
 
 The first king's verdict in Kings to name *the law*: *But Jehu took no heed to walk in the law of Yahweh, the God of
 Israel, with all his heart* (10:31). *Tôrâ* is in Kings once before, in David's charge to Solomon (1 Kings 2:3), and
-next after this in Amaziah's reign (2 Kings 14:6). *Šāmar*, *lāleḵeṯ*, and *tôrâ* share a verse in the WLC in
+next after this in Amaziah's reign (2 Kings 14:6; see below). *Šāmar*, *lāleḵeṯ*, and *tôrâ* share a verse in the WLC in
 eight places, among them Joshua's charge to the eastern tribes, *take diligent heed … to walk in all his ways … with all
 your heart* (Joshua 22:5), David's to Solomon (1 Kings 2:3–4), and Psalm 78:10 on Ephraim, *refused to walk in his
 law*. Jehu is commended for doing *according to all that was in my heart* to Ahab's house (10:30) and found wanting in
@@ -1811,6 +1811,18 @@ the text lets both verdicts stand. See [[Jehu Destroys the Worship of Baal]] and
 [[To the Fourth Generation - 2 Kings 10.30 and 15.12]]. Source: stored WEB Joshua 22:5; 1 Kings 2:3–4; 2 Kings
 10:29–31. WEB Psalm 78:10 checked at bible-api.com, 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
+
+### *According to that which is written in the book of the law of Moses* — 2 Kings 14:5–6
+
+Amaziah kills his father's killers *but the children of the murderers he didn't put to death; according to that which
+is written in the book of the law of Moses, as Yahweh commanded, saying, "The fathers shall not be put to death for the
+children, nor the children be put to death for the fathers; but every man shall die for his own sin"* (14:6). The
+narrator quotes Deuteronomy 24:16 nearly word for word — the first time Kings says a king's act kept a quoted
+commandment. *Sēp̄er tôraṯ Mōšeh* is in the WLC four times (Joshua 8:31; 23:6; 2 Kings 14:6; Nehemiah 8:1), and the
+two that quote it are Joshua's altar of uncut stones and this. The law kept here limits the king. See
+[[Amaziah King of Judah]] and [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]]. Source:
+stored WEB Deuteronomy 24:16; Joshua 8:31; 23:6; 2 Kings 14:5–6. WEB Nehemiah 8:1 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
@@ -2213,6 +2225,7 @@ the text lets both verdicts stand. See [[Jehu Destroys the Worship of Baal]] and
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:36, 42; *Because you have not obeyed Yahweh's voice*; the devoted man let
   go.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:31; *Jehu took no heed to walk in the law of Yahweh, the God of Israel, with all his heart*.
+- [[Amaziah King of Judah]] — 2 Kings 14:6; *written in the book of the law of Moses*; Deuteronomy 24:16 quoted.
 
 ## Related themes
 

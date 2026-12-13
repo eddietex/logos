@@ -28,21 +28,31 @@ Salt* (8:13). The next verse puts garrisons in Edom. The three accounts of the b
 and does not choose. See
 [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]].
 
-**Ahead.** Amaziah king of Judah *killed ten thousand Edomites in the Valley of Salt, and took Sela by war* (2 Kings 14:7,
-WEB checked; not yet ingested).
-
 See [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:13–14. WEB 1 Chronicles 18:12; 2 Kings 14:7
 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *He killed ten thousand Edomites in the Valley of Salt* — 2 Kings 14:7
+
+Amaziah king of Judah *killed ten thousand Edomites in the Valley of Salt, and took Sela by war* (14:7). The WLC writes
+*bəḡê-hammelaḥ*, *the Valley of the Salt*, and reads *melaḥ*, as everywhere else. In all five verses that name it
+(2 Samuel 8:13; 1 Chronicles 18:12; Psalm 60 title; 2 Kings 14:7; 2 Chronicles 25:11), the enemy is Edom, except
+Samuel's *Syrians*. Chronicles calls the slain *the children of Seir* and adds ten thousand captives thrown from *the
+rock* (2 Chronicles 25:11–12). It is the battle that lifts Amaziah's heart, in Jehoash's words (14:10). See
+[[Amaziah King of Judah]] and [[Sela]]. Source: stored WEB 2 Kings 14:7–10. WEB 2 Chronicles 25:11–12 checked at
+bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13; eighteen thousand struck.
+- [[Amaziah King of Judah]] — 2 Kings 14:7; ten thousand Edomites.
+- [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
 
 ## Related places
 - [[Edom]] — the enemy in Chronicles, Psalm 60, and Kings, and garrisoned in the next verse (8:14)
 - [[Aram (place)]] — the enemy in Samuel's text
 - [[The Salt Sea]] — not identified with it
+- [[Sela]] — taken after the battle (14:7)
 
 ## Events here
 - David strikes eighteen thousand — 2 Samuel 8:13 (Abishai in 1 Chronicles 18:12; Joab, twelve thousand, in the title of
   Psalm 60)
-- Amaziah strikes ten thousand Edomites — 2 Kings 14:7 *(not yet ingested)*
+- Amaziah strikes ten thousand Edomites and goes on to take Sela — 2 Kings 14:7, [[Amaziah King of Judah]]

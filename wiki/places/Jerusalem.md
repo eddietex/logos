@@ -402,6 +402,17 @@ servants and buried *in David's city* (12:20–21). See [[The End of Joash's Rei
 [[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]. Source: stored WEB 2 Kings
 12:17–21. WEB Ezekiel 21:2 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Broke down the wall of Jerusalem* — 2 Kings 14:1–22
+
+Amaziah *reigned twenty-nine years in Jerusalem*, and his mother was *Jehoaddin of Jerusalem* (14:2). After Beth
+Shemesh, Jehoash king of Israel *came to Jerusalem, and broke down the wall of Jerusalem from the gate of Ephraim to the
+corner gate, four hundred cubits*, and took the gold, the silver, the vessels of Yahweh's house, the king's treasures,
+and hostages to Samaria (14:13–14) — the first breach of the city's wall in Kings, made by a king of Israel, who leaves
+the king of Judah on his throne. Then *they made a conspiracy against him in Jerusalem*; he is killed at Lachish,
+brought back on horses, and *buried at Jerusalem with his fathers in David's city* (14:19–20). See
+[[Amaziah King of Judah]], [[The Gate of Ephraim]], [[The Corner Gate]], and
+[[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 2 Kings 14:1–22.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -487,6 +498,9 @@ servants and buried *in David's city* (12:20–21). See [[The End of Joash's Rei
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 - [[Joash Repairs the Temple]] — 2 Kings 12:1–16; *he reigned forty years in Jerusalem*; the temple repaired.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–21; *set his face to go up to Jerusalem*; *he went away from Jerusalem*.
+- [[Amaziah King of Judah]] — 2 Kings 14:2, 13–14, 19–20; the wall broken from the gate of Ephraim to the corner gate; the
+  treasures taken; the conspiracy.
+- [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]
 
 ## Related places
 
@@ -497,6 +511,7 @@ servants and buried *in David's city* (12:20–21). See [[The End of Joash's Rei
 - [[Lebanon]] — source of the timber for Solomon's buildings (1 Kings 5:6; 7:2) and his carriage (Song 3:9).
 - [[Tirzah (city)]] — paired measures of the beloved's beauty (Song 6:4).
 - [[House of Baal (Jerusalem)]] — the temple of Baal in the city (2 Kings 11:18)
+- [[The Gate of Ephraim]] and [[The Corner Gate]] — gates in its wall (2 Kings 14:13)
 
 ## Events here
 
@@ -559,3 +574,5 @@ servants and buried *in David's city* (12:20–21). See [[The End of Joash's Rei
 - Jehoash reigns forty years; the temple repaired — 2 Kings 12:1–16, [[Joash Repairs the Temple]]
 - Hazael turned from the city with the temple and palace treasures; Jehoash killed at the house of Millo — 2 Kings
   12:17–21, [[The End of Joash's Reign]]
+- Four hundred cubits of its wall broken down by Jehoash of Israel; treasures and hostages taken — 2 Kings 14:13–14,
+  [[Amaziah King of Judah]]

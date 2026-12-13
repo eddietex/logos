@@ -39597,3 +39597,96 @@ Versification: WEB and WLC agree in 13:14–25. Translation notes on the passage
 Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
 above. WEB from the stored books; Ezekiel 37:1–14; Exodus 33:19; Psalm 105:8–10 checked at bible-api.com; nothing fetched
 into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 14.1-22 — Amaziah King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 14:1–22.
+Created [[Amaziah King of Judah]]. WLC checks: *raq lōʾ kəḏāwiḏ ʾāḇîw* only 14:3; *kəḵōl ʾăšer-ʿāśâ … ʾāḇîw* in seven
+verses, first 14:3 (then 15:3, 34; 18:3; 2 Chronicles 26:4; 27:2; 29:2); *ḥāzəqâ hammamlāḵâ bəyāḏô* at 14:5; 15:19 and
+2 Chronicles 25:3 (1 Kings 2:46 has *nəḵônâ*); *sēp̄er tôraṯ Mōšeh* in four verses (Joshua 8:31; 23:6; 2 Kings 14:6;
+Nehemiah 8:1), *tôraṯ Mōšeh* in fourteen; *kakkāṯûḇ* in sixteen; *ʾîš bəḥeṭʾô* only Deuteronomy 24:16; 2 Kings 14:6;
+2 Chronicles 25:4; the Valley of Salt in five verses; *Yāqṯəʾēl* (3371) only Joshua 15:38 and 2 Kings 14:7; *Selaʿ* as a
+proper name (5554) only 2 Kings 14:7; Isaiah 16:1; 42:11; *nitrāʾeh/wayyiṯrāʾû pānîm* only 14:8, 11 and Chronicles' copy
+(Genesis 42:1 without *pānîm*); *nəśāʾăḵā libbeḵā* only 14:10 and its copy; *hiṯgārâ* (1624) in thirteen verses, with
+Deuteronomy 2:5, 9, 19, 24; *Yôʾāḥāz* only 2 Kings 14:1 in Kings; *nûs* with *ʾōhel* in ten verses, the lost-battle
+ones 1 Samuel 4:10; 2 Samuel 18:17; 19:9; 2 Kings 8:21; 14:12; 2 Chronicles 25:22; *niḡap̄* in thirteen verses of
+Samuel and Kings; *tāp̄aś* with a king as object at Joshua 8:23; 1 Samuel 15:8; 2 Kings 14:13; 25:6; *pāraṣ* with *ḥômâ*
+in nine verses; *šaʿar ʾEp̄rayim* and *šaʿar happinnâ* four each; *bənê hattaʿărûḇôṯ*, *ʿal-hassûsîm*, *ʾaḥărê šəḵaḇ*, and
+*wayəḥî … ʾaḥărê môṯ* each only in 2 Kings 14 and Chronicles' copy; *wayyamlîḵû ʾōṯô taḥaṯ ʾāḇîw* only 14:21; 23:30;
+2 Chronicles 26:1; Lachish in Kings only 14:19; 18:14, 17; 19:8; *Yəhôʿaddîn* (3086) only 14:2 and 2 Chronicles 25:1;
+*ʿUzziyyâ(hû)* (5818) in twenty-six verses, in Kings 15:13, 30, 32, 34.
+
+New: passage [[Amaziah King of Judah]]; people [[Jehoaddin]] and [[Azariah (son of Amaziah)]]; places [[Sela]],
+[[The Gate of Ephraim]], and [[The Corner Gate]]; connections
+[[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]] (`parallel`),
+[[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]] (`verbal-parallel`),
+[[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]] (`thematic`), and
+[[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]] (`thematic`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Kingship and Empire, War, Wealth
+and Possessions, Burial and the Grave, Law and Obedience, and The Dwelling of God extended, Retribution, Pride and
+Self-Exaltation, and Parables added; key people Amaziah, Joash son of Jehoahaz, Joash son of Ahaziah, Jozacar and
+Jehozabad, Jeroboam son of Joash, and David extended, Jehoaddin, Moses, and Azariah added; key places Jerusalem, Samaria,
+Zion, and Edom extended, the Valley of Salt, Sela, Lebanon, Beth Shemesh, the two gates, Lachish, and Elath added);
+people [[Amaziah (son of Joash)]] and [[Joash (son of Jehoahaz)]] ("ahead" notes replaced by sections),
+[[Joash (son of Ahaziah)]], [[Jozacar (son of Shimeath)]], [[Jehozabad (son of Shomer)]], and [[David]] (a section
+each), [[Jeroboam (son of Joash)]] (14:16 added), [[Moses]], [[Jehoahaz (son of Jehu)]], [[Jehu (son of Nimshi)]], and
+[[Ahaziah (son of Jehoram)]] (appears-in bullets); places [[The Valley of Salt]] ("ahead" note replaced), [[Edom]],
+[[Lebanon]], [[Beth Shemesh]], [[Lachish]], [[Elath]], [[Jerusalem]], [[Samaria]], and [[Zion]] (a section each), and
+[[Joktheel]] (distinguished from Sela); themes [[Kingship and Empire]], [[War]], [[Law and Obedience]],
+[[Retribution]], [[Pride and Self-Exaltation]], [[Parables]], [[Idolatry]], [[Wealth and Possessions]],
+[[The Dwelling of God]], and [[Burial and the Grave]] (a section and key passage each); connections
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]],
+[[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]],
+[[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]],
+[[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]],
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]],
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]],
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]],
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]],
+[[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]], and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]] (*not yet ingested* bullets now linked, a
+section each), and [[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]] (a section linking Azariah).
+Indexes: [[books/index|Books]] (2 Kings 31 / 58); people (Jehoaddin, Azariah son of Amaziah new; Amaziah and Joash son
+of Jehoahaz "ahead" text replaced; Joash son of Ahaziah, Jozacar, Jehozabad, Jeroboam son of Joash extended); places
+(Sela, The Gate of Ephraim, The Corner Gate new; the Valley of Salt, Beth Shemesh, Lachish, Elath, Lebanon, Edom,
+Joktheel, Jerusalem, Samaria, Zion extended); themes (the ten above); connections (Amaziah's Reign and The Book of the
+Law of Moses new in A–C, Your Heart Has Lifted You Up and The Wall of Jerusalem Broken Down new in T–Z; the twelve above
+extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 657 passages, 625 people, 700 places, 88
+themes, 1442 connections).
+
+Judgment calls: boundary kept as planned, 14:1–22, with Jehoash's second closing (14:15–16) inside it where Kings puts
+it, and Azariah's accession and Elath (14:21–22) kept here rather than moved to 15:1–7, because Kings tells them before
+Jeroboam's frame. Title kept from the plan; no collision. Azariah's page filed under *Azariah*, the name Kings gives
+first, qualified by patronymic, with *Uzziah* as an alias, not a second page. Jehoaddin filed under the WLC's written
+form, which the WEB prints. The Edomite *Joktheel* filed as an alias on [[Sela]] rather than as a second Joktheel page
+or a rename of the existing [[Joktheel]] (Joshua 15:38) and its inbound links; the Judah page now says it is a different
+place. The two gates given their own pages because both recur in Nehemiah, Jeremiah, and Chronicles. No pages for the
+unnamed conspirators or the hostages. [[God]] not revised, following the practice of the 2 Kings ingests; Yahweh does
+not act in the pericope. Kept on the passage page rather than given connection pages: *look one another in the face*
+with Genesis 42:1; *hiṯgārâ* with Deuteronomy 2:5, 9, 19; *each man fled to his tent*; *tāp̄aś* of captured kings;
+renamed conquered places (Deuteronomy 3:14; Judges 18:29). Amaziah is called the first king of Judah of whom Kings says
+*according to all that his father had done*, not the first measured by his father, since Jehoshaphat *walked in all the
+way of Asa his father* (1 Kings 22:43).
+
+Contradictions flagged, recorded, not resolved: the synchronisms of 14:1–2, 17, 23 against 15:1 (Amaziah's death falls
+about Jeroboam's fifteenth year by 14:23, his twenty-seventh by 15:1) — on the passage page and [[Amaziah (son of Joash)]];
+Kings against Chronicles on the burial (*David's city* / *the City of Judah*), on Edom (Sela taken / ten thousand thrown
+from the rock), and on cause (none / the gods of Edom) — tabled on
+[[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]].
+
+Reported, not adopted: Sela as Petra; Chronicles' rock as Sela; Jehoash's *meddle* as a deliberate echo of Deuteronomy
+2:5; the second closing of Jehoash as a chronological realignment; *the king* of 14:22 as Azariah; co-regencies to
+reconcile 14:23 with 15:1; the Gate of Ephraim on the north side; *the City of Judah* as a name for David's city;
+Amaziah's pride over Edom set against Edom's pride in its rock.
+
+Versification: WEB and WLC agree in 14:1–22. Written and read forms at 14:2, 6, 7, 12, 13, and translation notes, on the
+passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 21:20; 24:3, 25, 27; 25:1–28; 26:1–23; Nehemiah 1:3; 8:1–3, 16; 12:39;
+Jeremiah 31:29–30, 38; 49:16; 52:14; Ezekiel 18:20; Isaiah 16:1; 42:11; Obadiah 1–4; Zechariah 14:10; Ezra 3:2; 7:6;
+Daniel 9:11, 13; Malachi 4:4; 2 Chronicles 8:17; 23:18; 30:16; 35:12; Amos 1:11–12; Proverbs 16:18 checked at
+bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
+pages).

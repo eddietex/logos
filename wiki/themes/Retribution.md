@@ -750,7 +750,7 @@ comparison passages identified on that page.
 
 *"The fathers shall not be put to death for the children, neither shall the children be put to death for
 the fathers. Every man shall be put to death for his own sin."* The verb is the hophal of *mût*, the
-passive of judicial execution (WLC): the law binds human courts. 2 Kings 14:6 cites it. Its relation to
+passive of judicial execution (WLC): the law binds human courts. 2 Kings 14:6 cites it (see below). Its relation to
 5:9, *"visiting the iniquity of the fathers on the children"*, is left as Deuteronomy leaves it, and as
 this page has recorded it above. See [[Pledges, Wages, Justice, and Gleaning]] and
 [[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]]. Source: stored WEB Deuteronomy 24:6–22.
@@ -939,6 +939,15 @@ that Ahab could have his field for *a garden of herbs* (1 Kings 21:2, 8–15); h
 *as dung on the face of the field on Jezreel's land* (9:37). The oath she swore against Elijah's life *by tomorrow
 about this time* (1 Kings 19:2) was not kept; his word against hers is, *by his servant Elijah the Tishbite* (9:36). See
 [[The Death of Jezebel]]. Source: stored WEB 1 Kings 19:2; 21:2, 8–15, 23; 2 Kings 9:26, 33–37.
+
+### *Every man shall die for his own sin* — 2 Kings 14:5–6
+
+The law of Deuteronomy 24:16 kept by a king: Amaziah executes *his servants who had slain the king his father* but not
+their children (14:5–6). Kings has just told the opposite twice — Ahab's seventy sons killed for their father (10:1–11)
+and the royal offspring destroyed by Athaliah (11:1). The written form in Kings is *yāmûṯ*, *shall die*, and the read
+form *yûmāṯ*, *shall be put to death*, the verb of the law (WLC). See [[Amaziah King of Judah]] and
+[[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]]. Source: stored WEB Deuteronomy
+24:16; 2 Kings 10:1–11; 11:1; 14:5–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
@@ -1313,6 +1322,7 @@ about this time* (1 Kings 19:2) was not kept; his word against hers is, *by his 
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:25–26; *I will repay you in this plot of ground*.
 - [[The Death of Jezebel]] — 2 Kings 9:33–37; thrown down and trampled; *as dung on the face of the field on Jezreel's
   land*.
+- [[Amaziah King of Judah]] — 2 Kings 14:5–6; the killers executed, their children spared; *every man shall die for his own sin*.
 
 ## Related themes
 

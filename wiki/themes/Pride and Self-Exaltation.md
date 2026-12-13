@@ -400,6 +400,18 @@ the boaster is drunk at noon, escapes on a horse, hides in an inner room, and co
 [[Ahab's Wars with Ben Hadad]] and [[Let Not Him Boast - 1 Kings 20.11, Proverbs 27.1, and Jeremiah 9.23-24]]. Source:
 stored WEB 1 Kings 20:10–32. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *Your heart has lifted you up* — 2 Kings 14:10
+
+Jehoash diagnoses Amaziah after his victory over Edom: *You have indeed struck Edom, and your heart has lifted you up.
+Enjoy the glory of it, and stay at home; for why should you meddle to your harm, that you fall, even you, and Judah with
+you?* (14:10). The heart as subject lifting its owner (*ûnəśāʾăḵā libbeḵā*) is in the WLC only in this sentence and
+its copy. The law for the king forbade that *his heart not be lifted up above his brothers* (Deuteronomy 17:20); the
+warning comes from an enemy king and is true, and Amaziah *would not listen* (14:11). Chronicles says it of his son,
+*his heart was lifted up* (2 Chronicles 26:16). See [[Amaziah King of Judah]] and
+[[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]]. Source: stored WEB
+Deuteronomy 17:20; 2 Kings 14:10–11. WEB 2 Chronicles 26:16 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:28; *your eyes are on the haughty, that you may bring them down*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
@@ -508,6 +520,7 @@ stored WEB 1 Kings 20:10–32. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 - [[The Law for the King]] — Deuteronomy 17:14–20; *"that his heart not be lifted up above his brothers"* (20).
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5; *exalted himself, saying, "I will be king"* (*mitnaśśēʾ*).
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:10–11; *the dust of Samaria*; *Don't let him who puts on his armor brag*.
+- [[Amaziah King of Judah]] — 2 Kings 14:10; *your heart has lifted you up*; *why should you meddle to your harm?*
 
 ## Related themes
 

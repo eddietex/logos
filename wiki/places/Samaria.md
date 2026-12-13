@@ -213,6 +213,13 @@ the grandson *with the kings of Israel* (13:9, 13), a phrase in the WLC only her
 destruction of the house of Baal in the same city (10:27). See [[Jehoahaz and Jehoash of Israel]] and [[Asherah]]. Source: stored WEB 2
 Kings 10:27, 35; 13:1–13; 14:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *And returned to Samaria* — 2 Kings 14:14–16
+
+Jehoash brings back to Samaria the gold and silver and vessels of Yahweh's house in Jerusalem, the treasures of the
+king's house, and the hostages (14:14) — the only time in Kings that the temple's treasures go to Israel's capital. He
+is buried there *with the kings of Israel* in his second closing (14:16). See [[Amaziah King of Judah]]. Source:
+stored WEB 2 Kings 14:14–16.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -247,6 +254,7 @@ Kings 10:27, 35; 13:1–13; 14:16. Hebrew WLC (OpenScriptures morphhb), all 39 f
   destroys the rest of Ahab's house in it.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36; the house of Baal destroyed there; Jehu buried there after twenty-eight years.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–13; two reigns and two burials; *the Asherah also remained in Samaria*.
+- [[Amaziah King of Judah]] — 2 Kings 14:14, 16; the treasures and hostages brought there; Jehoash buried there.
 
 ## Related places
 
@@ -298,3 +306,4 @@ Kings 10:27, 35; 13:1–13; 14:16. Hebrew WLC (OpenScriptures morphhb), all 39 f
   10:18–36, [[Jehu Destroys the Worship of Baal]]
 - Jehoahaz and Jehoash reign and are buried; the Asherah remains — 2 Kings 13:1–13,
   [[Jehoahaz and Jehoash of Israel]]
+- The treasures of Yahweh's house and hostages from Jerusalem brought there — 2 Kings 14:14, [[Amaziah King of Judah]]

@@ -81,8 +81,21 @@ Source: stored WEB 1 Kings 15:18; 2 Kings 11:14; 12:17–21; 14:3, 5. WEB 2 Chro
 After his death Kings turns north and dates two reigns of Israel by his years: Jehoahaz *in the twenty-third year of
 Joash the son of Ahaziah, king of Judah*, for seventeen years (13:1), and Jehoash *in the thirty-seventh year of Joash
 king of Judah* (13:10). The numbers do not add: twenty-three and seventeen make forty. **Flagged** on
-[[Jehoahaz and Jehoash of Israel]], not resolved. For those years a *Jehoash* or *Joash* sat on each throne; Kings uses both forms for
-both kings. See [[Joash (son of Jehoahaz)]]. Source: stored WEB 2 Kings 13:1, 9–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+[[Jehoahaz and Jehoash of Israel]], not resolved. For those years a *Jehoash* or *Joash* sat on each throne; Kings uses
+both forms for both kings. See [[Joash (son of Jehoahaz)]]. Source: stored WEB 2 Kings 13:1, 9–13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### *According to all that Joash his father had done* — 2 Kings 14:3, 5–6
+
+His son is measured by him: Amaziah *did that which was right in Yahweh's eyes, yet not like David his father. He did
+according to all that Joash his father had done* (14:3) — the first king of Judah of whom Kings says he did *according
+to all that* his father *had done* (Jehoshaphat is said instead to have *walked in all the way of Asa his father*, 1
+Kings 22:43). Whether *all that Joash … had done* takes in the end of the reign, the treasures sent to Hazael (12:18),
+or only the verdict of 12:2, is not said. His murder is answered when the kingdom is established in his son's hand: *he
+killed his servants who had slain the king his father, but the children of the murderers he didn't put to death*, by the
+law of Deuteronomy 24:16 (14:5–6). His wife is named in the son's frame, [[Jehoaddin]] of Jerusalem (14:2). See
+[[Amaziah King of Judah]]. Source: stored WEB 2 Kings 12:2, 18–21; 14:1–6. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
 
 ## Timeline / key events
 - Saved from Athaliah's massacre by Jehosheba; hidden six years in Yahweh's house — 2 Kings 11:1–3,
@@ -95,6 +108,8 @@ both kings. See [[Joash (son of Jehoahaz)]]. Source: stored WEB 2 Kings 13:1, 9�
   David's city — 2 Kings 12:17–21, [[The End of Joash's Reign]]
 - Jehoahaz and Jehoash of Israel dated by his twenty-third and thirty-seventh years — 2 Kings 13:1, 10,
   [[Jehoahaz and Jehoash of Israel]]
+- His son measured by him; his killers executed and their children spared — 2 Kings 14:3, 5–6,
+  [[Amaziah King of Judah]]
 
 ## Appears in
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–21; *Joash the son of Ahaziah*; *Long live the king!*; *Jehoash
@@ -121,6 +136,8 @@ both kings. See [[Joash (son of Jehoahaz)]]. Source: stored WEB 2 Kings 13:1, 9�
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1, 10; the synchronisms.
+- [[Amaziah King of Judah]] — 2 Kings 14:1, 3, 5, 13; *according to all that Joash his father had done*; *his servants
+  who had slain the king his father*.
 
 ## Related people
 - [[Ahaziah (son of Jehoram)]] — his father (11:2)
@@ -136,6 +153,7 @@ both kings. See [[Joash (son of Jehoahaz)]]. Source: stored WEB 2 Kings 13:1, 9�
 - [[Jehoshaphat (son of Asa)]] — his great-grandfather, whose dedicated things he sends away (12:18)
 - [[Joash (father of Gideon)]] — not this man
 - [[Joash (son of Jehoahaz)]] — king of Israel, his namesake, dated by his thirty-seventh year (13:10)
+- [[Jehoaddin]] — the mother of his son, and so his wife (14:2)
 
 ## Themes associated
 - [[Kingship and Empire]] — the hidden heir crowned (11:12)

@@ -955,6 +955,15 @@ no reform. Ahab made one there (1 Kings 16:33); whether this is it, the text doe
 [[Asherah]], and [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored
 WEB 1 Kings 16:33; 2 Kings 10:28–29; 13:6.
 
+### *However the high places were not taken away* — 2 Kings 14:4
+
+The refrain again, in the same words as under Joash (12:3): *However the high places were not taken away. The people
+still sacrificed and burned incense in the high places* (14:4). Kings names no other cult in Amaziah's reign; Chronicles
+has him bring back the gods of Edom and worship them (2 Chronicles 25:14), flagged on
+[[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]. See [[Amaziah King of Judah]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 2 Kings 12:3; 14:4. WEB
+2 Chronicles 25:14 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1147,6 +1156,7 @@ WEB 1 Kings 16:33; 2 Kings 10:28–29; 13:6.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *All the people of the land went to the house of Baal, and broke it down*.
 - [[Joash Repairs the Temple]] — 2 Kings 12:3; *the high places were not taken away*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:6; *the Asherah also remained in Samaria*.
+- [[Amaziah King of Judah]] — 2 Kings 14:4; *the high places were not taken away*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

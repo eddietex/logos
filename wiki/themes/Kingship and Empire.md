@@ -1780,6 +1780,18 @@ formula ahead of its narrative (13:12; 14:8–14), and his closing is given twic
 throne*, in the verb of the promise to Jehu (10:30). See [[To the Fourth Generation - 2 Kings 10.30 and 15.12]].
 Source: stored WEB 2 Kings 10:30; 13:1–13; 14:8–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Yet not like David his father* — 2 Kings 14:1–22
+
+Amaziah's frame applies two measures in one verse, David, whom he does not reach, and *Joash his father*, whom he
+matches *according to all* (14:3). When *the kingdom was established in his hand* he punishes his father's killers
+within the law (14:5–6). His challenge to the king of Israel is answered with a fable and a diagnosis, *your heart has
+lifted you up* (14:10), and he becomes the first king of Judah taken alive in war (14:13); the victor takes treasure and
+hostages and leaves him on the throne. Jehoash's reign is closed a second time, after the war it named (14:15–16).
+Amaziah is killed by a conspiracy whose members are not named, and *all the people of Judah* make his son king (14:19–21)
+— the people, not the conspirators, choose the heir, as they will at Amon's and Josiah's deaths (21:24; 23:30). See
+[[Amaziah King of Judah]] and [[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]].
+Source: stored WEB 2 Kings 14:1–22; 21:24; 23:30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2162,6 +2174,7 @@ Source: stored WEB 2 Kings 10:30; 13:1–13; 14:8–16. Hebrew WLC (OpenScriptur
 - [[The End of Joash's Reign]] — 2 Kings 12:17–21; a king who pays rather than fights; killed by his servants; *Amaziah his
   son reigned in his place*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–13; two frames; *his might*; *Jeroboam sat on his throne*.
+- [[Amaziah King of Judah]] — 2 Kings 14:1–22; two measures; a king taken alive; a second closing; *all the people of Judah* make the king.
 
 ## Related themes
 

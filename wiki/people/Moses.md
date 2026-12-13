@@ -2451,6 +2451,9 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:56; not present; *his good promise, which he promised by Moses his
   servant* — the rest of Deuteronomy 12:9.
 - [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
+- [[Amaziah King of Judah]] — 2 Kings 14:6; not present; *written in the book of the law of Moses*, with Deuteronomy
+  24:16 quoted.
+- [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]]
 
 ## Related people
 

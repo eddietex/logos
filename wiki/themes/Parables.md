@@ -33,7 +33,7 @@ See [[Jotham's Fable]] and
 ## Development across Scripture
 
 The second plant fable is Jehoash's to Amaziah: *The thistle that was in Lebanon sent to the cedar that
-was in Lebanon* (2 Kings 14:9, WEB checked at bible-api.com; not yet ingested). Nathan's parable of the
+was in Lebanon* (2 Kings 14:9), now ingested below. Nathan's parable of the
 poor man's lamb makes David judge himself (2 Samuel 12), now ingested below; its fourfold is on file in
 [[Fourfold Restitution - Exodus 22, Nathan's Parable, and Zacchaeus]]. The prophets use the form, and
 the Gospels make it Jesus' common way of teaching. Those will be written up here as they are ingested.
@@ -70,11 +70,21 @@ the wound is real, and the disguise hides the teller, not the facts. See [[A Pro
 [[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]. Source: stored WEB 1
 Kings 20:35–43.
 
+### The thistle and the cedar — 2 Kings 14:9–10
+
+Jehoash's answer to Amaziah's challenge is the second plant fable: *The thistle that was in Lebanon sent to the cedar
+that was in Lebanon, saying, "Give your daughter to my son as wife." Then a wild animal that was in Lebanon passed by,
+and trampled down the thistle* (14:9). The teller applies it at once, *your heart has lifted you up* (14:10); the hearer
+does not listen. It is the only fable in Kings, and the only one spoken by a king; the wild animal is not decoded. See
+[[Amaziah King of Judah]] and [[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]]. Source: stored
+WEB 2 Kings 14:9–11.
+
 ## Key passages
 - [[A Prophet Condemns Ahab]] — 1 Kings 20:39–42; the lost prisoner; *You yourself have decided it*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:4–13; the widow's two sons; the oath; *his banished one*.
 - [[Nathan's Parable]] — 2 Samuel 12:1–7; the rich man, the poor man's lamb, and *You are the man*.
 - [[Jotham's Fable]] — Judges 9:7–21; the trees, the bramble, and the fire.
+- [[Amaziah King of Judah]] — 2 Kings 14:9–10; the thistle, the cedar, and the wild animal; *stay at home*.
 
 ## Related themes
 - [[Wisdom]] — the *māšāl* as a saying.

@@ -11,10 +11,9 @@ tags: [connection]
   over us.' The bramble said to the trees, 'If in truth you anoint me king over you, then come and take
   refuge in my shade; and if not, let fire come out of the bramble, and devour the cedars of
   Lebanon.'* (stored WEB)
-- **2 Kings 14:9** — *Jehoash the king of Israel sent to Amaziah king of Judah, saying, "The thistle
+- [[Amaziah King of Judah]] — **2 Kings 14:9** — *Jehoash the king of Israel sent to Amaziah king of Judah, saying, "The thistle
   that was in Lebanon sent to the cedar that was in Lebanon, saying, 'Give your daughter to my son as
-  wife.' Then a wild animal that was in Lebanon passed by, and trampled down the thistle.* (WEB checked
-  at bible-api.com, 2026-11-15; not yet ingested)
+  wife.' Then a wild animal that was in Lebanon passed by, and trampled down the thistle.* (stored WEB)
 
 ## Analysis
 
@@ -38,7 +37,7 @@ throne in one, a royal marriage in the other.
 
 Each teller applies the fable himself. Jotham does not decode the good trees, only the bramble's
 conditions (Judges 9:16–20). Jehoash's application is plainer: *You have indeed struck Edom, and your
-heart has lifted you up* (2 Kings 14:10, WEB checked at bible-api.com; not yet ingested).
+heart has lifted you up* (2 Kings 14:10).
 
 ## Significance
 
@@ -53,3 +52,15 @@ Sources: Judges 9:14–20 from stored WEB; 2 Kings 14:9–10 checked at bible-ap
 Hebrew of Judges 9:14–15 and 2 Kings 14:9 from the WLC (OpenScriptures morphhb), freshly downloaded
 2026-11-15. The claim that these are the Hebrew Bible's only plant fables is the common scholarly view,
 reported, not checked by a search of the whole Hebrew Bible.
+
+### 2 Kings 14:9–10 now ingested
+
+In [[Amaziah King of Judah]] the fable answers a challenge, *Come, let us look one another in the face* (14:8), and the
+outcome follows the fable's ending: *Amaziah would not listen*, and Judah *was defeated by Israel* at Beth Shemesh
+(14:11–12). Jehoash's application has three parts, the diagnosis (*your heart has lifted you up*), the counsel (*Enjoy
+the glory of it, and stay at home*), and the warning (*that you fall, even you, and Judah with you*) (14:10). The
+thistle's request is a marriage between the houses, *Give your daughter to my son as wife*; the beast that tramples it
+is *ḥayyaṯ haśśāḏeh*, *the animal of the field*, passing by, and Jehoash does not say who it is. Both fables are
+proved: Jotham's within its chapter, Jehoash's within three verses. Chronicles keeps the fable whole (2 Chronicles
+25:18–19). See [[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]]. Source:
+stored WEB 2 Kings 14:8–12. WEB 2 Chronicles 25:18–19 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

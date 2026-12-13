@@ -155,6 +155,14 @@ buried *in David's city among the kings* (24:16). Flagged on
 Source: stored WEB 2 Kings 12:21. WEB 2 Chronicles 21:20; 24:16, 25 checked at bible-api.com (`translation=web`),
 2026-12-12 and 2026-12-13.
 
+### Amaziah buried — 2 Kings 14:20
+
+*They brought him on horses, and he was buried at Jerusalem with his fathers in David's city* (14:20) — the second king
+of Judah in succession killed by a conspiracy and buried *with his fathers* without *slept with his fathers*; Kings
+uses *slept* of him two verses later (14:22). Chronicles has *in the City of Judah* (2 Chronicles 25:28). Flagged on
+[[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]], not resolved. See [[Amaziah King of Judah]]. Source: stored
+WEB 2 Kings 14:20–22. WEB 2 Chronicles 25:28 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -178,6 +186,7 @@ Source: stored WEB 2 Kings 12:21. WEB 2 Chronicles 21:20; 24:16, 25 checked at b
 - [[Jehoram King of Judah]] — 2 Kings 8:24; *buried with his fathers in David's city*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:28; *buried him in his tomb with his fathers in David's city*.
 - [[The End of Joash's Reign]] — 2 Kings 12:21; *buried him with his fathers in David's city*.
+- [[Amaziah King of Judah]] — 2 Kings 14:20; *buried at Jerusalem with his fathers in David's city*.
 
 ## Related places
 
@@ -207,3 +216,4 @@ Source: stored WEB 2 Kings 12:21. WEB 2 Chronicles 21:20; 24:16, 25 checked at b
 - Ahaziah of Judah buried *in his tomb with his fathers in David's city* — 2 Kings 9:28,
   [[Jehu Kills Joram and Ahaziah]].
 - Joash of Judah buried *with his fathers in David's city* — 2 Kings 12:21, [[The End of Joash's Reign]].
+- Amaziah buried there — 2 Kings 14:20, [[Amaziah King of Judah]]

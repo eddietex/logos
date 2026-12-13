@@ -134,6 +134,7 @@ to Yahweh's house, in a reign of one year. See [[The End of Joash's Reign]] and
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–2; *her son was dead*; *Joash the son of Ahaziah*.
 - [[The End of Joash's Reign]] — 2 Kings 12:18; *the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers …
   had dedicated*.
+- [[Amaziah King of Judah]] — 2 Kings 14:13; *Amaziah king of Judah, the son of Jehoash the son of Ahaziah*.
 
 ## Related people
 

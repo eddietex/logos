@@ -45,7 +45,7 @@ and devour the cedars of Lebanon* (9:15). In Genesis–Judges it is the only ver
 Lebanon; elsewhere in those books cedar, *ʾerez*, is the wood of the cleansing rites (Leviticus 14;
 Numbers 19) and Balaam's *cedar trees beside the waters* (Numbers 24:6) (WLC). Lebanon is an image
 here, not a place anyone goes. Jehoash's fable uses the same picture, *the cedar that was in Lebanon*
-(2 Kings 14:9, WEB checked at bible-api.com; not yet ingested). See [[Jotham's Fable]] and
+(2 Kings 14:9; see [[Amaziah King of Judah]]). See [[Jotham's Fable]] and
 [[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]]. Source: stored WEB Judges
 9:15; Numbers 24:6; Hebrew WLC (OpenScriptures morphhb), 2026-11-15.
 
@@ -145,6 +145,15 @@ Source: stored WEB Song of Solomon 6:11–7:9.
 
 **Joshua 12:1–24 — the list of kings.** *The valley of Lebanon* locates Baal Gad, the western list's northern limit (12:7). See [[The Kings Struck Down]].
 
+### *The thistle that was in Lebanon sent to the cedar that was in Lebanon* — 2 Kings 14:9
+
+Jehoash king of Israel answers Amaziah's challenge with a fable set entirely in Lebanon: *The thistle that was in
+Lebanon sent to the cedar that was in Lebanon … Then a wild animal that was in Lebanon passed by, and trampled down the
+thistle* (14:9). Three times *in Lebanon*, and nobody goes there; as in Jotham's fable (Judges 9:15), Lebanon is the
+place of cedars and of the image, not of the event, which is fought at Beth Shemesh. See [[Amaziah King of Judah]] and
+[[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]]. Source: stored WEB Judges 9:15; 2 Kings
+14:9–11.
+
 ## Appears in
 - [[Jotham's Fable]] — Judges 9:15; *the cedars of Lebanon*, in the bramble's threat.
 - [[The Nations Left to Test Israel]] — Judges 3:3; *Mount Lebanon*, home of the Hivites.
@@ -168,6 +177,7 @@ Source: stored WEB Song of Solomon 6:11–7:9.
   Lebanon* in monthly shifts.
 - [[Solomon's Palace]] — 1 Kings 7:2–12; *the House of the Forest of Lebanon*; cedar in every building.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:19; *that which Solomon desired to build … in Lebanon*.
+- [[Amaziah King of Judah]] — 2 Kings 14:9; the thistle, the cedar, and the wild animal, all *in Lebanon*.
 
 ## Related places
 
@@ -188,3 +198,4 @@ listed within the land Israel is told to possess ([[Leave Horeb and Possess the 
   1 Kings 5:6–14, [[Solomon's Treaty with Hiram]].
 - Its cedar becomes Solomon's hall of pillars, *the House of the Forest of Lebanon* — 1 Kings 7:2, [[Solomon's Palace]].
 - Among the places of Solomon's desired building — 1 Kings 9:19, [[Solomon's Cities, Forced Labor, and Fleet]].
+- The scene of Jehoash's fable of the thistle and the cedar — 2 Kings 14:9, [[Amaziah King of Judah]]

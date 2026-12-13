@@ -936,6 +936,14 @@ neither praises nor blames the payment. See [[The End of Joash's Reign]] and
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15, 18; 2 Kings
 12:4–18.
 
+### *All the vessels that were found in Yahweh's house* — 2 Kings 14:14
+
+The vessels of Yahweh's house go to Samaria with the king's treasures and the hostages (14:14) — the only time in Kings
+the temple's treasures are taken to Israel's capital. The house Joash repaired (12:4–16) and stripped for Hazael (12:18)
+is stripped again in his son's reign. Chronicles adds that they were *with Obed-Edom* (2 Chronicles 25:24). See
+[[Amaziah King of Judah]] and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB
+2 Kings 12:4–18; 14:14. WEB 2 Chronicles 25:24 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1118,6 +1126,7 @@ neither praises nor blames the payment. See [[The End of Joash's Reign]] and
 - [[Abijam and Asa of Judah]] — 1 Kings 15:15, 18; the dedicated things brought in, and the treasures sent to Ben Hadad.
 - [[Joash Repairs the Temple]] — 2 Kings 12:4–16; *repair the damage to the house*; the chest beside the altar; no new vessels made.
 - [[The End of Joash's Reign]] — 2 Kings 12:18; the dedicated things and the gold of Yahweh's house sent to Hazael.
+- [[Amaziah King of Judah]] — 2 Kings 14:14; the vessels of Yahweh's house taken to Samaria.
 
 ## Related themes
 

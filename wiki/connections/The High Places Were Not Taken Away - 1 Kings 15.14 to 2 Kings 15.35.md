@@ -12,7 +12,7 @@ tags: [connection]
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — Jehoshaphat: *However the high places were not taken away. The
   people still sacrificed and burned incense on the high places*
 - [[Joash Repairs the Temple]] — **2 Kings 12:3** — Joash; the sentence as below
-- **2 Kings 14:4; 15:4, 35** *(not yet ingested; WEB checked)* — Amaziah, Azariah, Jotham: *However the
+- [[Amaziah King of Judah]] — **2 Kings 14:4**; and **15:4, 35** *(not yet ingested; WEB checked)* — Amaziah, Azariah, Jotham: *However the
   high places were not taken away. The people still sacrificed and burned incense in the high places*
 - **2 Kings 18:4, 22** *(not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
   Assyrian taunts him for it
@@ -91,3 +91,11 @@ itself limited: *all his days in which Jehoiada the priest instructed him* (12:2
 people broke down the house of Baal in Jerusalem (11:18) leaves the high places of Yahweh standing; Kings does not say
 that any of them were Baal's. Source: stored WEB 1 Kings 22:43; 2 Kings 11:18; 12:2–3. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 14:4 — Amaziah
+
+In [[Amaziah King of Judah]] the clause is word for word Joash's (12:3), and it follows a verdict with two measures,
+*yet not like David his father* and *according to all that Joash his father had done* (14:3): Amaziah matches his father
+in the exception too. Chronicles' verdict for him has no high places, only *but not with a perfect heart* (2 Chronicles
+25:2). Source: stored WEB 2 Kings 12:3; 14:3–4. WEB 2 Chronicles 25:2 checked at bible-api.com (`translation=web`),
+2026-12-13.

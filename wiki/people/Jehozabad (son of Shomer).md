@@ -24,17 +24,25 @@ Chronicles keeps his name and changes his parent: *Jehozabad the son of Shimrith
 a mother, not a father, and a Moabite. **Flagged:** recorded on
 [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], not reconciled.
 
+### *He killed his servants who had slain the king his father* — 2 Kings 14:5–6
+
+When the kingdom was established in Amaziah's hand, *he killed his servants who had slain the king his father, but the
+children of the murderers he didn't put to death*, by the law of Deuteronomy 24:16 (14:5–6). Kings does not name the
+two there. See [[Amaziah King of Judah]].
+
 Source: stored WEB 2 Kings 12:20–21; 14:5. WEB 1 Chronicles 7:32; 26:4; 2 Chronicles 17:18; 24:25–26 checked at
 bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 - With Jozacar, strikes Joash at the house of Millo, and he dies — 2 Kings 12:20–21, [[The End of Joash's Reign]]
-- *(Not yet ingested)* Amaziah kills the servants who killed his father — 2 Kings 14:5
+- Killed by Amaziah, who spares the children — 2 Kings 14:5–6, [[Amaziah King of Judah]]
 
 ## Appears in
 - [[The End of Joash's Reign]] — 2 Kings 12:21; *Jehozabad the son of Shomer*.
 - [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
+- [[Amaziah King of Judah]] — 2 Kings 14:5–6; *his servants who had slain the king his father*, executed; their
+  children spared.
 
 ## Related people
 - [[Jozacar (son of Shimeath)]] — his fellow conspirator (12:21)
@@ -43,3 +51,4 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah killed by his servants (12:20–21)
+- [[Retribution]] — executed for the murder; their children spared (14:5–6)

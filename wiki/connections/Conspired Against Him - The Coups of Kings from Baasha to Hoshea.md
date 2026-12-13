@@ -21,7 +21,8 @@ tags: [connection]
   Hoshea against Pekah
 - **2 Kings 17:4** *(not yet ingested; WEB checked)* — *The king of Assyria found conspiracy in Hoshea*
 - [[The End of Joash's Reign]] — **2 Kings 12:20–21** — *His servants arose, and made a conspiracy, and struck Joash*
-- **2 Kings 14:19; 21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Amaziah and Amon of Judah
+- [[Amaziah King of Judah]] — **2 Kings 14:19**; and **21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Amaziah and
+  Amon of Judah
 - **Amos 7:10** *(not yet ingested; WEB checked)* — *Amos has conspired against you in the middle of the house of
   Israel*
 
@@ -139,3 +140,14 @@ and a place, *on his bed* (2 Chronicles 24:25); Kings gives a place, *the house 
 [[Jehozabad (son of Shomer)]]. Source: stored WEB 1 Kings 16:9, 20; 2 Kings 11:14; 12:20–21; 14:5, 19; 15:15, 30;
 21:23. WEB 2 Chronicles 24:25 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 14:19 now ingested — Amaziah
+
+In [[Amaziah King of Judah]], *They made a conspiracy against him in Jerusalem, and he fled to Lachish; but they sent
+after him to Lachish, and killed him there* (14:19). Unlike his father's killers, these are not named and not called
+*servants*; the subject is only *they*. The king who executed his father's conspirators (14:5) is killed by a new one,
+and again the throne goes to the son: *all the people of Judah took Azariah … and made him king in the place of his
+father* (14:21). The judgment on the table above holds for the second time running. Chronicles dates the conspiracy
+*from the time that Amaziah turned away from following Yahweh* (2 Chronicles 25:27); Kings gives no cause. See
+[[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]. Source: stored WEB 2 Kings 14:5, 19–21. WEB 2 Chronicles
+25:27 checked at bible-api.com (`translation=web`), 2026-12-13.

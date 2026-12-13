@@ -11,7 +11,8 @@ tags: [connection]
 - 1 Chronicles 18:12–13 *(not yet ingested)* — *Abishai the son of Zeruiah struck eighteen thousand of the Edomites*.
 - Psalm 60, title (WLC 60:1–2) *(not yet ingested)* — *when Joab returned, and struck of Edom in the Valley of Salt
   twelve thousand*.
-- 2 Kings 14:7; 2 Chronicles 25:11 *(not yet ingested)* — Amaziah's ten thousand Edomites.
+- [[Amaziah King of Judah]] — 2 Kings 14:7; Amaziah's ten thousand Edomites; *took Sela by war*. 2 Chronicles 25:11–12 *(not yet
+  ingested; WEB checked)* — *the children of Seir*, and ten thousand more thrown from the rock.
 - [[Solomon's Adversaries]] — 1 Kings 11:15–16; *Joab the captain of the army had gone up to bury the slain, and had
   struck every male in Edom* — six months. Stored WEB.
 
@@ -68,3 +69,12 @@ over Syria* (*ʾărām*), and the Greek is reported to read *Edom* (recalled, no
   later (2 Kings 14:7).
 - **Kings sides with the psalm title.** Joab commands in Edom (1 Kings 11:15–16), and the six months there are what
   produce Solomon's first adversary.
+
+### 2 Kings 14:7 now ingested
+
+In [[Amaziah King of Judah]] the WLC writes *bəḡê-hammelaḥ*, *the Valley of the Salt*, and reads *melaḥ*, the form of
+the other four verses. The verse opens with an emphatic *hûʾ*, *he*. Amaziah's battle is the one that, in Jehoash's words, lifted his heart (14:10). The enemy is Edom, as in
+Chronicles and Psalm 60; the number, ten thousand, stands against eighteen thousand (Samuel, Chronicles) and twelve thousand (the psalm). Chronicles adds a second ten
+thousand, taken alive and thrown *from the top of the rock* (2 Chronicles 25:12), and calls the dead *the children of
+Seir*. See [[Sela]] and [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]. Source: stored WEB 2 Kings 14:7–10.
+WEB 2 Chronicles 25:11–12 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

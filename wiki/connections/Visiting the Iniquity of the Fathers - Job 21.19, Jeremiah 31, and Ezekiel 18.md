@@ -19,7 +19,7 @@ tags: [connection]
   *Yahweh struck the child that Uriah's wife bore to David … On the seventh day, the child died*
 - [[Naboth's Vineyard]] — **1 Kings 21:27–29** — Ahab humbles himself: *I will not bring the evil in his days;
   but I will bring the evil on his house in his son's day*
-- **2 Kings 14:5–6** — Amaziah executes his father's assassins and spares their sons, *"according to
+- [[Amaziah King of Judah]] — **2 Kings 14:5–6** — Amaziah executes his father's assassins and spares their sons, *"according to
   that which is written in the book of the law of Moses"*, quoting Deuteronomy 24:16
 - **Job 5:4** — Eliphaz on the foolish man: *"His children are far from safety"* —
   [[Eliphaz's First Speech]]
@@ -177,3 +177,14 @@ rather than a new one. Job's *Let him recompense it to himself* (Job 21:19) is n
 [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]] and
 [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]. Source: stored WEB 1 Kings 21:21–29;
 Job 21:19.
+
+### 2 Kings 14:5–6 now ingested
+
+In [[Amaziah King of Judah]] the citation is introduced as writing — *according to that which is written in the book of
+the law of Moses, as Yahweh commanded* — and the words follow nearly exactly. Deuteronomy's *every man shall be put to
+death for his own sin* (*yûmāṯû*) becomes in Kings *but every man shall die for his own sin*, written *yāmûṯ* and read
+*yûmāṯ* (WLC): the written form says *die*, the read form keeps the law's judicial passive. Kings has just told sons
+killed for fathers by human hands (Jehu's seventy, 10:1–11; Athaliah's massacre, 11:1); Amaziah's restraint is the
+first act in Kings said to keep this law. The question this page records — the human court bound, God's visitation
+not — is not raised by Kings. See [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]].
+Source: stored WEB Deuteronomy 24:16; 2 Kings 10:1–11; 11:1; 14:5–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

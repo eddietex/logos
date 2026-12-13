@@ -70,6 +70,7 @@ Source: stored WEB 2 Kings 10:30–35; 13:1–25; 23:30–31. Exodus 3:9; 32:11;
 - [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]
 - [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]
 - [[The Death of Elisha]] — 2 Kings 13:22, 25; *all the days of Jehoahaz*; *out of the hand of Jehoahaz his father*.
+- [[Amaziah King of Judah]] — 2 Kings 14:1, 8, 17; *Joash son of Joahaz*; named as Jehoash's father.
 
 ## Related people
 - [[Jehu (son of Nimshi)]] — his father (10:35)

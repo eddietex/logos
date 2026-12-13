@@ -1542,6 +1542,18 @@ cities of Israel* (13:25), the cities lost *by war* under his father. See [[The 
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *Come, let us look one another in the face* — 2 Kings 14:7–14
+
+Two wars in eight verses. Amaziah kills ten thousand Edomites in the Valley of Salt and takes Sela (14:7). Then he
+challenges Israel, *Come, let us look one another in the face* — the hithpael of *rāʾâ* with *pānîm*, in the WLC only in
+this exchange — and is told to *stay at home; for why should you meddle to your harm?* (14:8–10). The kings meet at Beth
+Shemesh in Judah; *Judah was defeated by Israel; and each man fled to his tent*, the end of a lost battle (1 Samuel
+4:10; 2 Samuel 18:17; 2 Kings 8:21); the king is taken, four hundred cubits of Jerusalem's wall broken down, the
+treasures and hostages carried off (14:11–14). It is the first battle between Judah and Israel that Kings narrates after
+the division — the wars of Rehoboam, Abijam, and Asa with Israel are named, not told (1 Kings 14:30; 15:7, 16) — and
+Judah's king starts it. See [[Amaziah King of Judah]] and
+[[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 1 Kings 14:30; 15:7, 16; 2 Kings 14:1–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1838,6 +1850,7 @@ files, 2026-12-13.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:7; fifty horsemen, ten chariots, ten thousand footmen; *like the dust in threshing*.
 - [[The Death of Elisha]] — 2 Kings 13:17–25; *the arrow of victory over Syria*; Moabite bands; *recovered the cities of
   Israel*.
+- [[Amaziah King of Judah]] — 2 Kings 14:7–14; the Valley of Salt; *let us look one another in the face*; Beth Shemesh; the wall broken.
 
 ## Related themes
 

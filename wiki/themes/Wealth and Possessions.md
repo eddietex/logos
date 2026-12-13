@@ -1264,6 +1264,14 @@ Hazael (12:18). What was dedicated over four reigns buys one withdrawal. The hol
 house as repair; the holy things that had been given go out as tribute. See [[The End of Joash's Reign]] and
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 2 Kings 12:4–18.
 
+### *All the gold and silver* — 2 Kings 14:14
+
+After Beth Shemesh, Jehoash *took all the gold and silver, and all the vessels that were found in Yahweh's house and in
+the treasures of the king's house, the hostages also, and returned to Samaria* (14:14). A generation earlier the same
+treasuries had been emptied to Hazael (12:18); now they are taken by a king of Israel. *Bənê hattaʿărûḇôṯ*, *sons of
+pledges*, the hostages, is in the WLC only here and in Chronicles' copy. See [[Amaziah King of Judah]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 2 Kings 12:18; 14:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1641,6 +1649,7 @@ house as repair; the holy things that had been given go out as tribute. See [[Th
 - [[Joash Repairs the Temple]] — 2 Kings 12:4–16; three streams of silver; the chest; *much money*; counted, weighed, paid out; no vessels made.
 - [[The End of Joash's Reign]] — 2 Kings 12:18; the holy things of four kings and *all the gold that was found*, sent to
   Hazael.
+- [[Amaziah King of Judah]] — 2 Kings 14:14; *all the gold and silver, and all the vessels*; the hostages.
 
 ## Related themes
 

@@ -36,7 +36,7 @@ language of deliverance — from the Egyptians (Exodus 18:10), from Pharaoh (2 K
 phrase Israel uses for its own freedom is used of Edom's freedom from Judah.
 
 **To this day.** The narrator's present. Kings does not say how long Edom stayed free; Amaziah will strike Edom in the
-Valley of Salt and take Sela (2 Kings 14:7), and Elath will be built and lost (14:22; 16:6), none of it yet ingested.
+Valley of Salt and take Sela (2 Kings 14:7), and Elath will be built and lost (14:22; 16:6); see the section below.
 
 ## Significance
 
@@ -54,3 +54,11 @@ Sources: stored WEB Exodus 18:10; 1 Kings 11:11–13; 12:15, 19; 2 Kings 1:1; 3:
 morphhb), all 39 files, 2026-12-12: lemma 6586 with 5704 and 2088 at 1 Kings 12:19; 2 Kings 8:22; 2 Chronicles 10:19;
 21:10; Ezekiel 2:3; lemma 6586 with 123 only at 2 Kings 8:20, 22; 2 Chronicles 21:8, 10; *mtḥt yd* at Exodus 18:10;
 2 Kings 8:20, 22; 13:5; 17:7; 2 Chronicles 21:8, 10.
+
+### 2 Kings 14:7, 22 now ingested — Edom struck, Elath restored
+
+In [[Amaziah King of Judah]] Amaziah *killed ten thousand Edomites in the Valley of Salt, and took Sela by war, and called
+its name Joktheel, to this day* (14:7), and his son *built Elath, and restored it to Judah* (14:22). The narrator's *to
+this day* now stands twice in the book over Edom: its revolt (8:22) and its renamed city (14:7). Kings does not say Edom
+was brought back *under the hand of Judah*; a victory, a city, and a port are recovered, and the revolt is not said to
+end. Source: stored WEB 2 Kings 8:22; 14:7, 22.

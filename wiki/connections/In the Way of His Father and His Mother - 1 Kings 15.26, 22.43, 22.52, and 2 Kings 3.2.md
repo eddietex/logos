@@ -15,8 +15,8 @@ tags: [connection]
   and in the way of Jeroboam the son of Nebat … in all the ways that his father had done so.*
 - [[Jehoram King of Israel]] — **2 Kings 3:2** — Jehoram son of Ahab: *He did that which was evil in Yahweh's sight, but
   not like his father, and like his mother, for he put away the pillar of Baal that his father had made.*
-- **2 Kings 14:3; 15:3, 34; 21:21; 22:2; 23:32; 24:9** *(not yet ingested; WEB checked)* — the son measured by the
-  father, for good and for evil
+- [[Amaziah King of Judah]] — **2 Kings 14:3**; and **15:3, 34; 21:21; 22:2; 23:32; 24:9** *(not yet ingested; WEB
+  checked)* — the son measured by the father, for good and for evil
 - **2 Chronicles 22:3** *(not yet ingested; WEB checked)* — Ahaziah of Judah: *He also walked in the ways of Ahab's
   house, because his mother was his counselor in acting wickedly.*
 
@@ -43,11 +43,10 @@ condemns; what it measures is continuity.
 the mother of most kings of Judah in the opening frame, and never the mother of a king of Israel; here, in a northern
 verdict, a mother is named by her relation alone. The next king of Israel, Ahaziah's brother, is measured by both
 parents and separated from both: evil, *but not like his father, and like his mother* (2 Kings 3:2). Jehu names the
-mother of that brother, *the prostitution of your mother Jezebel* (2 Kings 9:22). Chronicles gives the same charge to the
-other Ahaziah, of Judah, whose mother is Athaliah, *the daughter of Omri* (2 Kings 8:26; 2 Chronicles 22:2), married
+mother of that brother, *the prostitution of your mother Jezebel* (2 Kings 9:22). Chronicles gives the same charge to
+the other Ahaziah, of Judah, whose mother is Athaliah, *the daughter of Omri* (2 Kings 8:26; 2 Chronicles 22:2), married
 to Jehoram of Judah as *Ahab's daughter* (2 Kings 8:18): *his mother was his counselor in acting wickedly* (2 Chronicles
-22:3). In both kingdoms the mother
-measured beside the father is of Ahab's house.
+22:3). In both kingdoms the mother measured beside the father is of Ahab's house.
 
 **What the text does not say.** Kings does not name Ahaziah's mother, and does not say what *the way of his mother* was.
 That it was Jezebel's way, and that Jezebel is meant, is the natural reading of 16:31, 21:25, and 2 Kings 3:2; 9:22,
@@ -85,13 +84,13 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 ### 2 Kings 8:18 — the way of the kings of Israel
 
 In [[Jehoram King of Judah]] a king of Judah is measured by neither David nor his father, though his father was
-Jehoshaphat, who *walked in all the way of Asa his father* (1 Kings 22:43). *He walked in the way of the kings of Israel,
-as did Ahab's house; for he married Ahab's daughter* (8:18). The standard is his wife's father's house. *Bəḏereḵ malḵê
-yiśrāʾēl* is in the WLC only at 8:18 and Ahaz (16:3), and in Chronicles (2 Chronicles 21:6, 13; *ways*, 28:2); with Ahaz
-he is also the one king of Judah in 2 Kings whose opening frame names no mother. The next king, whose mother is that
-daughter, is measured *in the way of Ahab's house* (8:27). See [[Athaliah (daughter of Ahab)]]. Source: stored WEB 1 Kings
-22:43; 2 Kings 8:17–18, 27; 16:2–3. WEB 2 Chronicles 21:6, 13; 28:2 checked at bible-api.com (`translation=web`),
-2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+Jehoshaphat, who *walked in all the way of Asa his father* (1 Kings 22:43). *He walked in the way of the kings of
+Israel, as did Ahab's house; for he married Ahab's daughter* (8:18). The standard is his wife's father's house. *Bəḏereḵ
+malḵê yiśrāʾēl* is in the WLC only at 8:18 and Ahaz (16:3), and in Chronicles (2 Chronicles 21:6, 13; *ways*, 28:2);
+with Ahaz he is also the one king of Judah in 2 Kings whose opening frame names no mother. The next king, whose mother
+is that daughter, is measured *in the way of Ahab's house* (8:27). See [[Athaliah (daughter of Ahab)]]. Source: stored
+WEB 1 Kings 22:43; 2 Kings 8:17–18, 27; 16:2–3. WEB 2 Chronicles 21:6, 13; 28:2 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ### 2 Kings 8:27 — the way of Ahab's house
 
@@ -104,3 +103,13 @@ mother's father's house, and in Chronicles by his mother. See
 [[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]. Source: stored WEB 2 Kings 8:18,
 26–27. WEB 2 Chronicles 22:3 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 14:3 — Amaziah, measured by David and by Joash
+
+In [[Amaziah King of Judah]] the two measures stand in one verse: *He did that which was right in Yahweh's eyes, yet not
+like David his father. He did according to all that Joash his father had done* (14:3). *Raq lōʾ kəḏāwiḏ ʾāḇîw* is in the
+WLC only here. Asa was measured by David, and Jehoshaphat by Asa his father (1 Kings 15:11; 22:43); Amaziah is the first
+king of Judah of whom Kings says he did *according to all that* his father *had done* (Jehoshaphat is said instead to
+have *walked in all the way of Asa his father*, 1 Kings 22:43), and Azariah and Jotham will be measured the same way
+(15:3, 34). Whether *all that Joash had done* includes the payment to Hazael (12:18) is not said. Source: stored WEB 1
+Kings 15:11; 22:43; 2 Kings 12:2, 18; 14:3; 15:3, 34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

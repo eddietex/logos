@@ -303,6 +303,20 @@ yoke from off your neck* (Genesis 27:40) is the only text that foretells it; Kin
 8:14; 1 Kings 12:19; 22:47; 2 Kings 1:1; 3:5, 7; 8:20–22; 13:5; 17:7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+### *You have indeed struck Edom* — 2 Kings 14:7, 10, 22
+
+A generation after the revolt *to this day* (8:22), Amaziah *killed ten thousand Edomites in the Valley of Salt, and
+took Sela by war, and called its name Joktheel, to this day* (14:7) — the narrator's *to this day* twice over, once for
+Edom's freedom and once for its lost city. Kings does not say Edom was brought back under Judah. The victory is what
+Jehoash names in his warning, *You have indeed struck Edom, and your heart has lifted you up* (14:10), with a verb for
+*meddle* (*hiṯgārâ*) that is Moses' word for what Israel must not do to Edom, *Don't contend with them* (Deuteronomy
+2:5); whether the echo is meant is not said. Azariah then *built Elath, and restored it to Judah* (14:22). Chronicles
+adds that Amaziah brought back *the gods of the children of Seir* and worshiped them (2 Chronicles 25:14), and makes his
+defeat judgment for it (25:20); Kings has no gods. See [[Amaziah King of Judah]], [[Sela]], [[Elath]], and
+[[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]. Source: stored WEB Deuteronomy 2:5; 2 Kings 8:22; 14:7–10,
+22. WEB 2 Chronicles 25:11–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13–14; *all the Edomites became servants to David*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18, 22; *Doeg the Edomite* reports to Saul and kills the priests of Nob.
@@ -365,6 +379,8 @@ yoke from off your neck* (Genesis 27:40) is the only text that foretells it; Kin
 - [[The Campaign Against Moab]] — 2 Kings 3:8–26; *the way of the wilderness of Edom*; *the king of Edom*; water *by
   the way of Edom*.
 - [[Jehoram King of Judah]] — 2 Kings 8:20–22; *Edom revolted from under the hand of Judah, and made a king over themselves*.
+- [[Amaziah King of Judah]] — 2 Kings 14:7, 10, 22; ten thousand struck; Sela taken; *You have indeed struck Edom*; Elath restored.
+- [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
 
 ## Related places
 
@@ -384,6 +400,7 @@ yoke from off your neck* (Genesis 27:40) is the only text that foretells it; Kin
   the chapter records
 - [[Kir Hareseth]] — the Moabite city whose king tried to break through to Edom's (2 Kings 3:26)
 - [[Zair]] — where Jehoram of Judah crossed against it (2 Kings 8:21)
+- [[Sela]] — taken by Amaziah and renamed Joktheel (2 Kings 14:7)
 
 ## Events here
 
@@ -413,3 +430,4 @@ yoke from off your neck* (Genesis 27:40) is the only text that foretells it; Kin
   3:8–20).
 - Revolts from Judah and makes its own king; Jehoram's night breakout at Zair; free *to this day* — 2 Kings 8:20–22,
   [[Jehoram King of Judah]].
+- Ten thousand Edomites struck in the Valley of Salt; Sela taken — 2 Kings 14:7, [[Amaziah King of Judah]]

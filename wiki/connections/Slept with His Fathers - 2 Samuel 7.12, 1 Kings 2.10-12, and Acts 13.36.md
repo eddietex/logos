@@ -120,7 +120,7 @@ flagged on [[Jehoram King of Judah]], not resolved. Source: stored WEB 1 Kings 2
 **Bears on the section on 1 Kings 22:40.** [[The End of Joash's Reign]] gives a king of Judah killed by conspirators
 the burial and the succession, but not the formula: *they buried him with his fathers in David's city; and Amaziah his
 son reigned in his place* (12:21), with no *wayyiškaḇ*. Amaziah, also killed by a conspiracy, is likewise *buried at
-Jerusalem with his fathers in David's city* and not said to sleep (14:20, stored WEB; not yet ingested). The note on 1
+Jerusalem with his fathers in David's city* and not said to sleep (14:20; see the section below). The note on 1
 Kings 22:40 concluded that the formula marks the passing of the throne to a son, not the manner of death. Joash's son
 does take the throne, and the formula is withheld; Ahab is killed by an enemy and given it. Both cases are kept: the
 formula is withheld from the kings of Judah so far killed by their own servants, and given to Ahab, killed in battle;
@@ -137,3 +137,14 @@ Samaria with the kings of Israel* (13:13). *With the kings of Israel* is new: wi
 and at 14:16, the same king's second closing, and his son *slept with his fathers, even with the kings of Israel*
 (14:29). It names the company of the dead as the kings, not the fathers; Jehu's house had no royal fathers before Jehu.
 That this is why the phrase appears is reported, not adopted. Source: stored WEB 2 Kings 13:9, 13; 14:16, 29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 14:16, 20, 22 — Amaziah, and Jehoash's second closing
+
+[[Amaziah King of Judah]] bears out the 12:21 section above: Amaziah, killed by a conspiracy at Lachish, is *buried at
+Jerusalem with his fathers in David's city* without *wayyiškaḇ* (14:20). Two verses later *after that the king slept
+with his fathers* (14:22) dates Azariah's building of Elath, and on the usual reading *the king* is Amaziah: the formula
+withheld at the burial is used as a date. That the verse belongs to Amaziah's account and *the king* is Azariah is
+another reading, reported, not adopted. *ʾAḥărê šəḵaḇ-hammeleḵ ʿim-ʾăḇōṯāyw* is in the WLC only here and in
+Chronicles' copy (2 Chronicles 26:2). In the same chapter Jehoash of Israel *slept with his fathers, and was buried in
+Samaria with the kings of Israel* a second time (14:16; 13:13). Source: stored WEB 2 Kings 12:21; 13:13; 14:16–22. WEB
+2 Chronicles 26:2 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -33,6 +33,15 @@ Source: stored WEB Joshua 10:1–15. No modern identification is assigned.
 
 **Joshua 12:1–24 — the list of kings.** Its king is counted (12:11), one of the coalition cities of 10:3. See [[The Kings Struck Down]].
 
+### *He fled to Lachish* — 2 Kings 14:19
+
+*They made a conspiracy against him in Jerusalem, and he fled to Lachish; but they sent after him to Lachish, and killed
+him there* (14:19). It is the city's first appearance in Kings, and the conspirators reach it; Kings gives no reason
+for the choice. It appears next as the camp from which Sennacherib sends to Hezekiah (18:14, 17; 19:8). See
+[[Amaziah King of Judah]] and [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB
+2 Kings 14:19; 18:14, 17; 19:8. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: *Lāḵîš* in Kings at
+2 Kings 14:19; 18:14, 17; 19:8 only.
+
 ## Appears in
 
 - [[The Cities of Judah]] — Joshua 15:20–63.
@@ -42,14 +51,17 @@ Source: stored WEB Joshua 10:1–15. No modern identification is assigned.
 
 - [[The Sun Stands Still at Gibeon]] — Joshua 10:1–15.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
+- [[Amaziah King of Judah]] — 2 Kings 14:19; Amaziah flees there and is killed.
 
 ## Related places
 
 - [[Gibeon]]
 - [[Gilgal]]
+- [[Jerusalem]] — from which Amaziah flees, and to which he is brought back on horses (14:19–20)
 
 ## Events here
 
 - Japhia’s royal city, whose army joins the attack on Gibeon (3–5). Its later siege is outside this
 unit.
 - Its king counted (12:11).
+- Amaziah, fleeing a conspiracy, is killed there — 2 Kings 14:19, [[Amaziah King of Judah]]

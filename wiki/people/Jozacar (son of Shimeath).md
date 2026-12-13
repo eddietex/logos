@@ -23,21 +23,28 @@ name in the same verse, *Yəhôzāḇāḏ*; that it is a copying slip is report
 Chronicles: *These are those who conspired against him: Zabad the son of Shimeath the Ammonitess and Jehozabad the son
 of Shimrith the Moabitess* (2 Chronicles 24:26). It makes Shimeath his mother, and an Ammonite, and gives the conspiracy
 a reason, *for the blood of the sons of Jehoiada the priest* (24:25). **Flagged:** the name, the parent, and the motive
-differ; recorded on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], not reconciled. What became of
-him is not told in Kings; the next king *killed his servants who had slain the king his father* (14:5, stored WEB; not
-yet ingested).
+differ; recorded on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], not reconciled.
+
+### *He killed his servants who had slain the king his father* — 2 Kings 14:5–6
+
+What became of him Kings tells only without his name. When the kingdom was established in Amaziah's hand, *he killed
+his servants who had slain the king his father, but the children of the murderers he didn't put to death*, by the law
+of Deuteronomy 24:16 (14:5–6). He is a *striker* (*hammakkîm*) of the king, in the verb of 12:21. See
+[[Amaziah King of Judah]].
 
 Source: stored WEB 2 Kings 12:20–21; 14:5. WEB 2 Chronicles 24:25–26 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 - With Jehozabad, strikes Joash at the house of Millo, and he dies — 2 Kings 12:20–21, [[The End of Joash's Reign]]
-- *(Not yet ingested)* Amaziah kills the servants who killed his father — 2 Kings 14:5
+- Killed by Amaziah, who spares the children — 2 Kings 14:5–6, [[Amaziah King of Judah]]
 
 ## Appears in
 - [[The End of Joash's Reign]] — 2 Kings 12:21; *Jozacar the son of Shimeath*.
 - [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
+- [[Amaziah King of Judah]] — 2 Kings 14:5–6; *his servants who had slain the king his father*, executed; their
+  children spared.
 
 ## Related people
 - [[Jehozabad (son of Shomer)]] — his fellow conspirator (12:21)
@@ -46,3 +53,4 @@ Source: stored WEB 2 Kings 12:20–21; 14:5. WEB 2 Chronicles 24:25–26 checked
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah killed by his servants (12:20–21)
+- [[Retribution]] — executed for the murder; their children spared (14:5–6)

@@ -17,7 +17,7 @@ tags: [connection]
 - **2 Chronicles 20:35–37** *(not yet ingested; WEB checked)* — *Jehoshaphat king of Judah joined himself with Ahaziah
   king of Israel … to make ships to go to Tarshish. They made the ships in Ezion Geber … "Because you have joined
   yourself with Ahaziah, Yahweh has destroyed your works." The ships were wrecked*
-- **2 Kings 14:22; 16:6** *(not yet ingested; WEB checked)* — Elath built and restored to Judah; then lost to Rezin,
+- [[Amaziah King of Judah]] — **2 Kings 14:22**; and **16:6** *(not yet ingested; WEB checked)* — Elath built and restored to Judah; then lost to Rezin,
   *to this day*
 
 ## Analysis
@@ -75,3 +75,9 @@ stays flagged above. Source: stored WEB 1 Kings 5:6; 9:26–27; 22:47–49. WEB 
 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+### 2 Kings 14:22 now ingested
+
+In [[Amaziah King of Judah]], *He built Elath, and restored it to Judah. After that the king slept with his fathers*
+(14:22). The verse opens with an emphatic *hûʾ*, as does Amaziah's victory over Edom (14:7), and it is dated, on the
+usual reading, after Amaziah's death: Azariah's first act, told before his own frame (15:1). No ships are mentioned. See
+[[Azariah (son of Amaziah)]] and [[Elath]]. Source: stored WEB 2 Kings 14:7, 21–22; 15:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

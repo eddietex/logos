@@ -46,18 +46,32 @@ districts, under Ben Deker (4:9); see [[Solomon's Twelve Officers]]. The company
 fits the Beth Shemesh of the ark's return, and the wiki files it here rather than with [[Beth Shemesh (Issachar)]] or
 [[Beth Shemesh (Naphtali)]]. Source: stored WEB 1 Kings 4:9.
 
+### *Beth Shemesh, which belongs to Judah* — 2 Kings 14:11–13
+
+The battle between Jehoash of Israel and Amaziah of Judah is fought here: *he and Amaziah king of Judah looked one
+another in the face at Beth Shemesh, which belongs to Judah. Judah was defeated by Israel; and each man fled to his
+tent*, and Jehoash *took Amaziah king of Judah … at Beth Shemesh* (14:11–13). The town where the ark came home from the
+Philistines (1 Samuel 6:12–15), on Judah's border toward Dan (Joshua 15:10), is where a king of Judah is taken alive by
+a king of Israel. *Which belongs to Judah* (*ʾăšer lîhûḏâ*) marks the war as fought on Judah's ground, and distinguishes
+it from the Beth Shemeshes of Issachar and Naphtali. See [[Amaziah King of Judah]]. Source: stored WEB Joshua 15:10;
+1 Samuel 6:12–15; 2 Kings 14:11–13.
+
 ## Appears in
 
 - [[The Ark Returns to Israel]] — 1 Samuel 6:9–21; the ark received with joy, the men struck for looking.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Borders of Judah]] — Joshua 15:1–12.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:9; in Ben Deker's district.
+- [[Amaziah King of Judah]] — 2 Kings 14:11–13; the battle; Amaziah taken.
+- [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
 
 ## Related places
 - [[The Salt Sea]] and [[The Great Sea]] — eastern and western limits of the allotment.
 - [[Makaz]], [[Shaalabbin]], [[Elon Beth Hanan]] — the district's other towns (1 Kings 4:9)
+- [[Jerusalem]] — where Jehoash goes from here to break down the wall (14:13)
 
 ## Events here
 - Named in Judah’s boundary; no new battle or settlement event is narrated here.
 - The ark arrives on the Philistine cart; burnt offering on the great stone; the men struck — 1 Samuel 6:12–20, [[The Ark Returns to Israel]]
 - In Solomon's second provisioning district — 1 Kings 4:9
+- Judah defeated by Israel; Amaziah taken by Jehoash — 2 Kings 14:11–13, [[Amaziah King of Judah]]

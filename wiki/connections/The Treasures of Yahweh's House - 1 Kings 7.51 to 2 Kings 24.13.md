@@ -18,7 +18,7 @@ tags: [connection]
   from it
 - [[The End of Joash's Reign]] — **2 Kings 12:18** — Jehoash of Judah sent the holy things and *all the gold that was
   found in the treasures of Yahweh's house, and of the king's house* to Hazael.
-- **2 Kings 14:14** *(not yet ingested; WEB checked)* — Jehoash of Israel *took all the gold and silver, and all the
+- [[Amaziah King of Judah]] — **2 Kings 14:14** — Jehoash of Israel *took all the gold and silver, and all the
   vessels that were found in Yahweh's house and in the treasures of the king's house*.
 - **2 Kings 16:8** *(not yet ingested; WEB checked)* — Ahaz sent *the silver and gold that was found in Yahweh's house,
   and in the treasures of the king's house* to the king of Assyria.
@@ -100,3 +100,13 @@ empties. Chronicles has no payment: a Syrian army defeats Judah and sends *all t
 Chronicles 24:23); flagged on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]. Source: stored WEB 1
 Kings 15:15–19; 2 Kings 12:13–18. WEB 2 Chronicles 24:23 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 14:14 now ingested — taken by a king of Israel
+
+In [[Amaziah King of Judah]] the treasures leave by force for the second time and go north: *He took all the gold and
+silver, and all the vessels that were found in Yahweh's house and in the treasures of the king's house, the hostages
+also, and returned to Samaria* (14:14). It is the only removal in the list that goes to Israel, and the only one with
+hostages, *bənê hattaʿărûḇôṯ*, *sons of pledges*, a phrase in the WLC only here and in Chronicles' copy. Under Joash the
+same two treasuries were emptied to Hazael (12:18); his son loses them in battle. Chronicles adds *with Obed-Edom*
+(2 Chronicles 25:24). Source: stored WEB 2 Kings 12:18; 14:14. WEB 2 Chronicles 25:24 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

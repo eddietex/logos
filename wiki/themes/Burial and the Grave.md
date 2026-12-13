@@ -519,6 +519,17 @@ Elisha's bones, he revived* (13:21). The Torah made a man who touched *a bone of
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *They brought him on horses* — 2 Kings 14:20, 22
+
+Amaziah is killed at Lachish, and *they brought him on horses, and he was buried at Jerusalem with his fathers in David's
+city* (14:20). *ʿAl-hassûsîm* is in the WLC only here and in Chronicles' copy. Like his father, also killed by a
+conspiracy, he is buried *with his fathers* without *slept with his fathers* (12:21); *after that the king slept with
+his fathers* follows two verses later (14:22), read as dating Azariah's work after his death. Jehoash of Israel *slept
+with his fathers, and was buried in Samaria with the kings of Israel* (14:16). Chronicles buries Amaziah *in the City
+of Judah* (2 Chronicles 25:28), flagged. See [[Amaziah King of Judah]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Kings 12:21;
+14:16–22. WEB 2 Chronicles 25:28 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -680,6 +691,7 @@ files, 2026-12-13.
   them; *not in the tombs of the kings* (2 Chronicles 24:25).
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:9, 13; *buried in Samaria with the kings of Israel*.
 - [[The Death of Elisha]] — 2 Kings 13:20–21; *they buried him*; *Elisha's tomb*; *touched Elisha's bones*.
+- [[Amaziah King of Judah]] — 2 Kings 14:16, 20, 22; brought back on horses; buried with his fathers, with no *slept*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

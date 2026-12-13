@@ -11,8 +11,8 @@ tags: [connection]
   died as the man of God had said* (7:17). (stored WEB)
 - [[The Death of Jezebel]] — **2 Kings 9:33** — *So they threw her down; and some of her blood was sprinkled on the
   wall, and on the horses. Then he trampled her under foot.* (stored WEB)
-- **2 Kings 14:9** — *Then a wild animal that was in Lebanon passed by, and trampled down the thistle.* (stored WEB; not
-  yet ingested; repeated at 2 Chronicles 25:18)
+- [[Amaziah King of Judah]] — **2 Kings 14:9** — *Then a wild animal that was in Lebanon passed by, and trampled down the thistle.* (stored WEB;
+  repeated at 2 Chronicles 25:18)
 
 ## Analysis
 
@@ -43,3 +43,10 @@ my anger, and trampled them in my wrath. Their lifeblood is sprinkled on my garm
 prophet's word is named as fulfilled three verses later, *by his servant Elijah the Tishbite* (9:36). Source: stored WEB
 2 Kings 9:33–36. WEB Isaiah 63:3 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 14:9 now ingested
+
+In [[Amaziah King of Judah]] the trampling is a figure, and it is fulfilled without the verb: the thistle is trampled in
+the fable, and Judah *was defeated by Israel* in the event (14:12). Of the three, this is the one where no one dies under
+foot; the king it pictures is taken alive (14:13) and dies fifteen years later by conspiracy (14:17–19). Source: stored
+WEB 2 Kings 14:9–19.

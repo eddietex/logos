@@ -232,6 +232,7 @@ Source: stored WEB 2 Kings 10:30; 13:1–13.
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
 - [[Joash Repairs the Temple]] — 2 Kings 12:1; *in the seventh year of Jehu*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1; *Jehoahaz the son of Jehu*.
+- [[Amaziah King of Judah]] — 2 Kings 14:8; *Jehoash, the son of Jehoahaz son of Jehu*.
 
 ## Related people
 

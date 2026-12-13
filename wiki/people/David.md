@@ -1569,6 +1569,14 @@ the promise of 2 Samuel 7:12. See [[Athaliah Overthrown and Joash Crowned]] and
 [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]. Source: stored WEB 2 Samuel 7:12; 8:7; 2 Kings
 11:1, 10; Song of Solomon 4:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Yet not like David his father* — 2 Kings 14:3, 20
+
+Amaziah is *right in Yahweh's eyes, yet not like David his father* (14:3) — *raq lōʾ kəḏāwiḏ ʾāḇîw*, in the WLC only
+here — and measured in the same verse by his own father, Joash. David is now nine generations back. Amaziah is buried
+*at Jerusalem with his fathers in David's city* (14:20), where Chronicles has *the City of Judah* (2 Chronicles 25:28).
+See [[Amaziah King of Judah]]. Source: stored WEB 2 Kings 14:3, 20. WEB 2 Chronicles 25:28 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1969,6 +1977,7 @@ the promise of 2 Samuel 7:12. See [[Athaliah Overthrown and Joash Crowned]] and
 - [[Jehoram King of Judah]] — 2 Kings 8:19, 24; *for David his servant's sake*; the lamp; *David's city*.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:10; *the spears and shields that had been king David's*.
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
+- [[Amaziah King of Judah]] — 2 Kings 14:3, 20; *yet not like David his father*; *David's city*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

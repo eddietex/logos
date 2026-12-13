@@ -44,10 +44,22 @@ cities of Israel* (13:25) — the count Elisha gave. The cities are those lost u
 Jordan lost under Jehu (10:32–33) is not said to be among them. See [[The Death of Elisha]] and
 [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]].
 
-**Ahead — not yet ingested (stored WEB).** Amaziah challenges him, *Come, let us look
-one another in the face*, and he answers with the fable of the thistle and the cedar, defeats Judah at Beth Shemesh,
-breaks down the wall of Jerusalem, and carries off the treasures and hostages (14:8–14); his reign is closed a second
-time (14:15–16).
+### *The thistle that was in Lebanon* — 2 Kings 14:8–16
+
+When Amaziah of Judah, fresh from his victory over Edom, sends *Come, let us look one another in the face*, Jehoash
+answers with a fable: *The thistle that was in Lebanon sent to the cedar that was in Lebanon, saying, "Give your daughter
+to my son as wife." Then a wild animal that was in Lebanon passed by, and trampled down the thistle* — and applies it
+himself, *You have indeed struck Edom, and your heart has lifted you up. Enjoy the glory of it, and stay at home; for why
+should you meddle to your harm …?* (14:8–10). It is the second plant fable in Scripture, after Jotham's (Judges 9:8–15),
+and the only one spoken by a king. The warning is true, and Amaziah does not listen: Jehoash *went up*, defeats Judah at
+Beth Shemesh, takes Amaziah, breaks down four hundred cubits of Jerusalem's wall from the gate of Ephraim to the corner
+gate, and returns to Samaria with *all the gold and silver, and all the vessels … in Yahweh's house and in the treasures
+of the king's house, the hostages also* (14:11–14). He is the only king of Israel in Kings to take Jerusalem's treasures;
+he leaves Amaziah on the throne. His reign is then closed a second time, in nearly the words of 13:12–13, with *Jeroboam
+his son reigned in his place* (14:15–16), and Amaziah *lived after the death of Jehoash … fifteen years* (14:17). Kings
+does not judge the war: the evil verdict of 13:11 stands, and the victory is not called Yahweh's. See
+[[Amaziah King of Judah]], [[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]], and
+[[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]].
 
 Source: stored WEB 2 Kings 10:30; 13:1–25; 14:8–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
@@ -57,7 +69,8 @@ Source: stored WEB 2 Kings 10:30; 13:1–25; 14:8–16. Hebrew WLC (OpenScriptur
   *with the kings of Israel* — 2 Kings 13:10–13, [[Jehoahaz and Jehoash of Israel]]
 - Weeps over the dying Elisha; shoots the arrow of victory; strikes the ground three times and stops; recovers the
   cities from Ben Hadad in three victories — 2 Kings 13:14–19, 25, [[The Death of Elisha]]
-- *(Not yet ingested)* The war with Amaziah; Jerusalem's wall broken down; the second closing — 2 Kings 14:8–16
+- Answers Amaziah with the fable of the thistle; defeats and takes him at Beth Shemesh; breaks down Jerusalem's wall and
+  carries off the treasures and hostages; his reign closed a second time — 2 Kings 14:8–16, [[Amaziah King of Judah]]
 
 ## Appears in
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:9–13; *Jehoash the son of Jehoahaz*; *Jeroboam sat on his throne*.
@@ -66,13 +79,20 @@ Source: stored WEB 2 Kings 10:30; 13:1–25; 14:8–16. Hebrew WLC (OpenScriptur
 - [[The Death of Elisha]] — 2 Kings 13:14–19, 25; *My father, my father*; *he struck three times, and stopped*; *recovered
   the cities of Israel*.
 - [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]] — the cry over Elisha
+- [[Amaziah King of Judah]] — 2 Kings 14:8–17; *The thistle that was in Lebanon*; Beth Shemesh; the wall and the
+  treasures; *Jeroboam his son reigned in his place*.
+- [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
+- [[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]] — the teller of the second fable
+- [[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]]
+- [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]
+- [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]] — 14:14
 
 ## Related people
 - [[Jehoahaz (son of Jehu)]] — his father (13:9–10)
 - [[Jehu (son of Nimshi)]] — his grandfather (13:10; 14:8)
 - [[Jeroboam (son of Joash)]] — his son, who *sat on his throne* (13:13)
 - [[Joash (son of Ahaziah)]] — king of Judah, his namesake, by whose thirty-seventh year he is dated (13:10)
-- [[Amaziah (son of Joash)]] — king of Judah, against whom he fought (13:12)
+- [[Amaziah (son of Joash)]] — king of Judah, against whom he fought, and whom he took at Beth Shemesh (13:12; 14:8–17)
 - [[Jeroboam (son of Nebat)]] — whose sins he did not depart from (13:11)
 - [[Ben Hadad (son of Hazael)]] — from whom he recovers the cities (13:25)
 - [[Elisha]] — over whom he weeps, and under whose hands he shoots (13:14–19)
