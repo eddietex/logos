@@ -12,7 +12,7 @@ tags: [connection]
   the battle; for I am severely wounded." … The blood ran out of the wound into the bottom of the chariot.*
 - [[Ahaziah King of Judah]] — **2 Kings 8:28–29** — *the Syrians wounded Joram. King Joram returned to be healed in
   Jezreel from the wounds which the Syrians had given him at Ramah … because he was sick.*
-- **2 Kings 9:14–15, 24** *(stored WEB; not yet ingested)* — the wound repeated; and Jehu's arrow, *between his arms*
+- [[Jehu Kills Joram and Ahaziah]] — **2 Kings 9:14–15, 24** — the wound repeated; and Jehu's arrow, *between his arms*
 - **2 Chronicles 18:33; 22:5–6** *(not yet ingested; WEB checked)* — Chronicles' copies of both
 
 ## Analysis
@@ -61,3 +61,14 @@ See [[The Battle at Ramoth Gilead - 1 Kings 22.29-40 and 2 Chronicles 18.28-34]]
 Sources: stored WEB 1 Kings 20:21; 21:29; 22:29–38; 2 Kings 1:2; 8:7, 28–29; 9:14–15, 24–26; 13:4, 14; 20:1, 12. WEB
 2 Chronicles 18:33; 22:5–6 checked at bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12: 4347 and 2470 in Kings as listed.
+
+### 2 Kings 9:14–15, 24 now ingested
+
+In [[Jehu Kills Joram and Ahaziah]] the wound is told a second time, nearly word for word, to set the scene: *king Joram
+had returned to be healed in Jezreel of the wounds which the Syrians had given him, when he fought with Hazael king of
+Syria* (9:15); *bəhillāḥămô*, *when he fought*, stands where 8:29 had *at Ramah*. The repetition adds that Israel is
+*keeping* Ramoth Gilead, *he and all Israel* (9:14). The son who left Ramoth Gilead wounded and alive is struck a second
+time, in his chariot, at Jezreel, by his own captain: *the arrow went out at his heart* (9:24). The father died of the
+wound taken at Ramoth Gilead; the son survives his and dies of the second. See
+[[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB 2 Kings 8:28–29; 9:14–15, 24. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

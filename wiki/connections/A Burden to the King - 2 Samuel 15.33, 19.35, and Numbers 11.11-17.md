@@ -50,3 +50,14 @@ See [[Hushai]], [[Barzillai (the Gileadite)]], [[David]], and [[Hospitality]].
 Sources: stored WEB Numbers 11:11–17; Deuteronomy 1:12; 2 Samuel 15:30–37 (15:32 for Hushai's coat); 19:31–40. Hebrew from the WLC
 (OpenScriptures morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`,
 `Jer`, `Ezek`, `Hos`, `Amos`, `Nah`, and `Zeph`, 2026-12-09; occurrence claims cover those files only.
+
+### 2 Kings 9:25 — the burden laid on a king
+
+*Maśśāʾ*, the *burden* of Hushai and Barzillai, changes sense in Jehu's mouth: *Yahweh laid this burden on him*, *WaYHWH
+nāśāʾ ʿālāyw ʾeṯ-hammaśśāʾ hazzeh* (2 Kings 9:25). The verb and noun are the pair of Numbers 11:17, *they shall bear the
+burden of the people with you*; here what is lifted onto the king is a sentence against him. In the WLC every earlier
+*maśśāʾ* is a load; this is the first that is a prophet's word, the sense of the oracle titles from Isaiah 13:1, *The
+burden of Babylon*, onward. Hushai would have been *a burden to* the king; the burden of 9:25 is laid *on* him by
+Yahweh. See [[Jehu Kills Joram and Ahaziah]]. Source: stored WEB Numbers 11:17; 2 Samuel 15:33; 2 Kings 9:25. WEB Isaiah
+13:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.

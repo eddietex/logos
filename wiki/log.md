@@ -38865,3 +38865,91 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Hosea 1:4; 9:7; Jeremiah 29:26; Psalm 93:1; Isaiah 52:7; Matthew 21:7–9; Mark
 11:7–10; Luke 19:35–38; John 10:20; Acts 26:24; Revelation 2:20; 6:10; 19:1–2 checked at bible-api.com; nothing fetched
 into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 9.14-29 — Jehu Kills Joram and Ahaziah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 9:14–29.
+Created [[Jehu Kills Joram and Ahaziah]]. WLC checks: the *hiṯpaʿēl* of *qāšar* (7194) only 2 Kings 9:14; 2 Chronicles
+24:25, 26; Job 38:31; 39:10; *ʾim-yēš nap̄šəḵem* only Genesis 23:8; 2 Kings 9:15; *pālîṭ* with *ʿîr* only Joshua 8:22; 2
+Kings 9:15; Ezekiel 33:21; *rāḵaḇ*, *hālaḵ*, and Jezreel together only 1 Kings 18:45; 2 Kings 9:16; *šip̄ʿâ* (8229) only
+2 Kings 9:17; Job 22:11; 38:34; Isaiah 60:6; Ezekiel 26:10; *haṣṣōp̄eh* at 2 Samuel 13:34; 18:24–27; 2 Kings 9:17–20;
+Ezekiel 33:6; *mah-ləḵā ûləšālôm* only 2 Kings 9:18, 19; *minhāḡ* (4491) only 9:20; *šiggāʿôn* (7697) only Deuteronomy
+28:28; 2 Kings 9:20; Zechariah 12:4; *ʾāsar* with *reḵeḇ* only Exodus 14:6; 2 Kings 9:21; *ḥelqâ* with Naboth only 2
+Kings 9:21, 25, 26; *zənûnîm* (2183) in ten verses, *kəšāp̄îm* (3785) only 2 Kings 9:22; Isaiah 47:9, 12; Micah 5:11;
+Nahum 3:4, the two together only 2 Kings 9:22; Nahum 3:4; *mirmâ* (4820) in Kings only 9:23; *mālēʾ* with *yāḏ* and
+*qešeṯ* only 9:24; *bên zərōʿāyw* only 9:24; *kāraʿ* with *reḵeḇ* only 9:24; *Biḏqar* (920) only 9:25; *šālîš* (7991,
+officer) as listed on the passage page; *maśśāʾ* (4853) a load in every verse before 2 Kings 9:25; *ʾemeš* (570) only
+Genesis 19:34; 31:29, 42; 2 Kings 9:26; Job 30:3; *nəʾum YHWH* in Kings only 2 Kings 9:26; 19:33; 22:19; *Gûr* (1483)
+only 9:27; hiphil *rāḵaḇ* with Jerusalem and *qāḇar* only 2 Kings 9:28; 23:30; 2 Chronicles 35:24.
+
+New: person [[Bidkar]]; places [[The Garden House]] and [[The Ascent of Gur]]; connections
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]] (`verbal-parallel`) and
+[[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]] (`word-study`). No new themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Judgment, Kingship and
+Empire, and Retribution extended, Blood added; key people Jehoram (son of Ahab), Hazael, Ahaziah (son of Jehoram), Jehu
+(son of Nimshi), Ahab (son of Omri), and Jezebel (daughter of Ethbaal) extended, Bidkar and Naboth the Jezreelite added;
+key places Ramoth, Jezreel, Jerusalem, and Zion extended, The Garden House, The Ascent of Gur, Ibleam, and Megiddo
+added); people [[Jehu (son of Nimshi)]] ("ahead" paragraph replaced by a section; a new "ahead" for 9:30–10:30),
+[[Ahaziah (son of Jehoram)]] ("ahead" paragraph replaced by a section and the two accounts of his death written out),
+[[Jehoram (son of Ahab)]], [[Naboth the Jezreelite]] (the "ahead" timeline line replaced),
+[[Jezebel (daughter of Ethbaal)]], [[Ahab (son of Omri)]], and [[Hazael]] (a section each); places [[Jezreel]],
+[[Ramoth]], [[Megiddo]], [[Ibleam]], [[Engannim]], and [[Zion]] (a section each), and [[Jerusalem]] (appears-in and
+event lines); themes [[Kingship and Empire]], [[Judgment]], [[Retribution]], [[Prophecy and Vision]], and [[Blood]] (a
+section and key passage each); connections [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]],
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]],
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]], and
+[[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]] (passage entry linked where it was plain text, and a
+section each); [[This Mad Fellow - 1 Samuel 21.14-15, 2 Kings 9.11, Jeremiah 29.26, and Hosea 9.7]] (passage entry
+added, and a section); [[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]],
+[[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]], and
+[[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]] (a section each);
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]] (a stale *not yet ingested* replaced by the link);
+passages [[Ahaziah King of Judah]] and [[Jehu Anointed King]] (the plain-text 9:14–29 cross-reference linked); stale
+*not yet ingested* notes on [[Naboth the Jezreelite]] and [[Blood]] pointed at the new sections. Indexes:
+[[books/index|Books]] (2 Kings 22 / 58); people (Bidkar new in A–E; Ahab and Ahaziah (son of Jehoram) extended in A–E;
+Jehu, Jehoram (son of Ahab), Jezebel, and Hazael in F–M; Naboth in N–Z); places (The Ascent of Gur and The Garden House
+new; Jezreel, Ramoth, Megiddo, Ibleam, Engannim, Jerusalem, and Zion extended); themes (the five above); connections
+(Carried in a Chariot new in A–C, Prostitution and Witchcraft new in O–S; the ten above extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 648 passages, 609 people, 694 places, 88 themes, 1411
+connections).
+
+Judgment calls: boundary kept as planned, 9:14–29 — the conspiracy, the ride, the two kings' deaths, Ahaziah's burial
+and displaced accession date; 9:30 turns to Jezebel. 9:14–15's repetition of 8:28–29 kept here, where it opens the ride.
+Title kept from the plan; no collision. [[Bidkar]] given a person page (named, addressed, and a witness of the sentence
+on Ahab); no pages for the watchman, the two horsemen, or Ahaziah's servants. *Bêṯ haggān* given a place page under the
+WEB's rendering, [[The Garden House]], with its identification with [[Engannim]] reported, not adopted; *maʿălēh-gûr*
+filed as [[The Ascent of Gur]] on the pattern of the other *ascent* pages. *David's city* filed on [[Zion]], as at 8:24.
+[[Elijah the Tishbite]] not revised: he is not named in 9:14–29 (Jehu names him at 9:36); listed on the passage page as
+*not named*. [[Josiah (son of Amon)]] not revised: his death at Megiddo (23:29–30) is not yet ingested; he is named on
+the new connection page. [[God]] not revised, following the practice of the 2 Kings ingests so far. Themes chosen:
+Kingship and Empire, Judgment, Retribution, Prophecy and Vision, Blood. Given connection pages: the two kings carried
+dead from Megiddo; *zənûnîm* and *kəšāp̄îm*. Kept on the passage page rather than given connection pages: *ʾim-yēš
+nap̄šəḵem*; *šip̄ʿâ*; *mah-ləḵā ûləšālôm*; *ʾāsar* with *reḵeḇ*; *millēʾ yāḏ* with the bow; *ṣəmāḏîm*; *ʾemeš*; *nəʾum
+YHWH*; *maśśāʾ* (written as a section on the existing *A Burden to the King* page instead).
+
+Contradiction flagged and corrected in the open: none found against existing pages. Recorded, not resolved: Ahaziah's
+death — wounded near Ibleam and dead at Megiddo, buried in David's city (9:27–28), or taken in Samaria and killed before
+Jehu, buried without a place named (2 Chronicles 22:9) — written out on
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]; his accession in Joram's eleventh year (9:29)
+or twelfth (8:25), the existing flag carried; Jehu's quotation of Yahweh's word (9:26) against Elijah's (1 Kings 21:19)
+— *the blood of his sons*, *yesterday*, *repay*, *this plot*, none in 1 Kings 21, and no dogs; whose blood is avenged,
+the prophets' (9:7) or Naboth's (9:26).
+
+Flagged, recorded, and left open: when Israel took Ramoth Gilead back (9:14 says only that it holds it); why Ahaziah of
+Judah is killed (unstated in Kings; *of God*, 2 Chronicles 22:7); whether Joram's body was left for the dogs. Reported,
+not adopted: *šālîš* as *the third man* in a chariot; *bêṯ haggān* as Beth Haggan / Engannim; *prostitution* and
+*witchcraft* as the prophets' figure for idolatry; harmonizations of Ahaziah's two deaths; two ways of counting an
+accession year; Naboth's sons' deaths as the reason the field fell to the king; Zechariah 12:11's mourning as Josiah's.
+
+Ketiv/Qere at 9:15 (*lgyd*, read *ləhaggîḏ*) and 9:25 (*šlšh*, read *šālišô*); the WEB follows both Qere. WEB and WLC
+agree in versification. At 9:27 the Hebrew has no verb for Ahaziah's striking after Jehu's command; the WEB supplies
+*They struck him*. Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 13:9; 22:7–9; 24:25; 35:22–24; Isaiah 13:1; 21:6–9; 47:9, 12; 60:6;
+Jeremiah 23:33; Ezekiel 26:10; 33:21; Hosea 1:2, 4; 4:12; Micah 5:12; Nahum 3:4; Zechariah 9:13; 12:4, 11; Revelation
+2:20; 16:16; 18:23 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
+(baseline 50 not-yet-started book pages).

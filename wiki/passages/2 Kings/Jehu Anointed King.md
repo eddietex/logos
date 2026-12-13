@@ -241,7 +241,8 @@ since Baasha's (1 Kings 15:27); see [[Conspired Against Him - The Coups of Kings
 - [[Solomon Anointed at Gihon]] (1 Kings 1:34, 39) — the horn and *Long live king Solomon*
 - [[Ahaziah King of Judah]] (2 Kings 8:28–29) — Joram wounded and in Jezreel
 - [[The Song of Moses]] (Deuteronomy 32:43) — *he will avenge the blood of his servants*
-- 2 Kings 9:14–37; 10:30 *(stored WEB; not yet ingested)*; Hosea 1:4; 9:7; Jeremiah 29:26; Psalm 79:3; 93:1; Isaiah
+- [[Jehu Kills Joram and Ahaziah]] (2 Kings 9:14–29) — the ride to Jezreel; *the blood of Naboth, and the blood of his sons*
+- 2 Kings 9:30–37; 10:30 *(stored WEB; not yet ingested)*; Hosea 1:4; 9:7; Jeremiah 29:26; Psalm 79:3; 93:1; Isaiah
   52:7; Matthew 21:7–9; Mark 11:7–10; Luke 19:35–38; Revelation 2:20; 19:2 *(WEB checked)*
 
 ## Notes

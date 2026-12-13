@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[Ahaziah King of Judah]] — **2 Kings 8:25–29** — the opening frame, the verdict, and the war with Joram
-- **2 Kings 9:14–16, 21–29** *(stored WEB; not yet ingested)* — Ahaziah in Jezreel, his flight and death in Jehu's
+- [[Jehu Kills Joram and Ahaziah]] — **2 Kings 9:14–16, 21–29** — Ahaziah in Jezreel, his flight and death in Jehu's
   revolt, his burial, and a second date for his accession
 - **2 Chronicles 22:1–9** *(not yet ingested; WEB checked)* — nine verses for the same reign
 - [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]] — the reign before, compared the same way
@@ -79,3 +79,28 @@ buried.
 Sources: stored WEB 2 Kings 1:17; 3:1; 8:16–29; 9:14–16, 21–29; 10:13–14. WEB 2 Chronicles 21:5, 20; 22:1–9 checked at
 bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: 2 Kings 8:25–29 and 2 Chronicles 22:1–6 compared word for word at the points tabled.
+
+### 2 Kings 9:14–29 now ingested — the death
+
+Read in place in [[Jehu Kills Joram and Ahaziah]], the row *Death* is written out. **Kings.** Ahaziah is in Jezreel *to
+see Joram* (9:16); he drives out with him to meet Jehu, each in his own chariot (9:21); when Joram is shot he *fled by
+the way of the garden house*; Jehu *followed after him* and ordered *Strike him also in the chariot!*; he was struck *at
+the ascent of Gur, which is by Ibleam*, *fled to Megiddo, and died there*; his servants carried him to Jerusalem and
+buried him in David's city (9:27–28). The Hebrew has no verb for the striking after the command; the WEB supplies *They
+struck him*. **Chronicles.** *He went out with Jehoram against Jehu* (22:7); Jehu, *executing judgment on Ahab's house*,
+killed *the princes of Judah and the sons of the brothers of Ahaziah* (22:8); then *He sought Ahaziah, and they caught
+him (now he was hiding in Samaria), and they brought him to Jehu, and killed him; and they buried him* (22:9).
+
+**Flagged, not resolved.** The two accounts differ on where he was taken (on the road from Jezreel; in Samaria), how he
+died (wounded in flight, dying at Megiddo; brought to Jehu and killed), and where he was buried (David's city; not
+said). They agree that Jehu's men killed him in the revolt. Harmonizations put a flight to Samaria and a capture between
+Jezreel and the wound, and read Megiddo as where he died of it (reported, not adopted). Kings gives no reason for his
+death; Chronicles gives two, *of God* (22:7) and his presence among Ahab's house. The order also differs: Chronicles
+puts the killing of Ahaziah's kin before his own death (22:8–9), Kings after it, on Jehu's road to Samaria (10:12–14;
+not yet ingested).
+
+**The accession, again.** *In the eleventh year of Joram the son of Ahab, Ahaziah began to reign over Judah* (9:29)
+closes the story in the place where the frame's close should be. The flag on the twelfth and eleventh years stands. See
+also [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB 2
+Kings 8:25; 9:14–29; 10:12–14. WEB 2 Chronicles 22:7–9 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

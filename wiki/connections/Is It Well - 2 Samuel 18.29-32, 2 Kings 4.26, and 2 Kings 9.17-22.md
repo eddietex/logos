@@ -13,7 +13,7 @@ tags: [connection]
   king said, "Is it well with the young man Absalom?"* (18:29, 32). Stored WEB.
 - [[The Shunammite's Son]] — **2 Kings 4:26** — *Please run now to meet her, and ask her, 'Is it well with you? Is
   it well with your husband? Is it well with your child?'" She answered, "It is well."*
-- **2 Kings 9:17–22** *(not yet ingested; WEB checked)* — *Now the watchman was standing on the tower in Jezreel, and he
+- [[Jehu Kills Joram and Ahaziah]] — **2 Kings 9:17–22** — *Now the watchman was standing on the tower in Jezreel, and he
   spied the company of Jehu as he came, and said, "I see a company." Joram said, "Take a horseman, and send to meet them,
   and let him say, 'Is it peace?'"* … *The driving is like the driving of Jehu the son of Nimshi, for he drives
   furiously* (9:20) … *When Joram saw Jehu, he said, "Is it peace, Jehu?" He answered, "What peace, so long as the
@@ -103,3 +103,19 @@ you?* (9:11). Jehu does not answer *šālôm*; he deflects, *You know the man an
 been anointed king (9:11–12). The question is asked, as at the Shunammite's door and on Naaman's road, of one who has
 something to hide; and the answer, when it comes, is the start of a death. The other four (9:17, 18, 22, 31) are not yet
 ingested. Source: stored WEB 2 Kings 9:11–12, 17–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 9:17–22 now ingested
+
+Read in place in [[Jehu Kills Joram and Ahaziah]], the table above stands. Three things the scene adds. **The answer
+refused.** Jehu does not answer *šālôm* or deny it; he takes the word from the messenger: *mah-ləḵā ûləšālôm*, *What do
+you have to do with peace?* — in the WLC only in his two answers (9:18, 19), bending the idiom *mah-lî wālāḵ*, *what
+have I to do with you?* (1 Kings 17:18; 2 Kings 3:13). Each messenger is turned, *sōḇ ʾel-ʾaḥăray*, *Fall in behind me*,
+and *isn't coming back* (9:18, 20). **The motion.** Ahimaaz was known by his running (2 Samuel 18:27); Jehu by his
+driving, *bəšiggāʿôn*, *in madness*, the root of the officers' *this mad fellow* (9:11, 20); see
+[[This Mad Fellow - 1 Samuel 21.14-15, 2 Kings 9.11, Jeremiah 29.26, and Hosea 9.7]]. **The last question.** The king
+goes out himself and asks to the face, *Hăšālôm yēhûʾ*, *Is it peace, Jehu?*, and the answer is not a death reported but
+one about to be done: *What peace, so long as the prostitution of your mother Jezebel and her witchcraft abound?*
+(9:22); see [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]]. At Mahanaim the father asked
+after the son; at Jezreel the son is asked about the mother. Joram's *mirmâ*, *deceit* (9:23), is the word for what the
+question had hidden. The fifth question, Jezebel's *Is it peace, Zimri?* (9:31), is not yet ingested. Source: stored WEB
+1 Kings 17:18; 2 Samuel 18:27; 2 Kings 3:13; 9:11–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

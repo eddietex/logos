@@ -17,10 +17,10 @@ tags: [connection]
 ## Analysis
 
 **The name as a verdict.** *Hăšālôm zimrî hōrēḡ ʾăḏōnāyw* (2 Kings 9:31, WLC): *Is it peace, Zimri, killer of his
-master?* Jehu son of Nimshi has just killed Joram son of Ahab and Ahaziah of Judah (2 Kings 9:24, 27, not yet
-ingested), and Jezebel greets him from the window by another man's name. The name is Zimri's, who killed Elah son of
-Baasha, *his servant … captain of half his chariots* (1 Kings 16:9). In the WLC the name *Zimri* for this man stands
-only in 1 Kings 16:9–20 and at 2 Kings 9:31.
+master?* Jehu son of Nimshi has just killed Joram son of Ahab and Ahaziah of Judah (2 Kings 9:24, 27;
+[[Jehu Kills Joram and Ahaziah]]), and Jezebel greets him from the window by another man's name. The name is Zimri's,
+who killed Elah son of Baasha, *his servant … captain of half his chariots* (1 Kings 16:9). In the WLC the name *Zimri*
+for this man stands only in 1 Kings 16:9–20 and at 2 Kings 9:31.
 
 **What the name carries.** Both men are officers who kill the king they serve and destroy his house. Zimri was
 *ʿaḇdô*, *his servant*; Jezebel's *ʾăḏōnāyw*, *his master*, puts the same relation from the other side. Both are said

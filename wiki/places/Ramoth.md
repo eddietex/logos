@@ -84,6 +84,13 @@ See [[Jehu Anointed King]]. Source: stored WEB 1 Kings 22:20; 2 Kings 9:1–15.
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Jehu Anointed King]] — 2 Kings 9:1–13; *go to Ramoth Gilead*; the captains of the army; Jehu anointed and acclaimed.
 
+### *Joram was keeping Ramoth Gilead* — 2 Kings 9:14–15
+
+*Now Joram was keeping Ramoth Gilead, he and all Israel, because of Hazael king of Syria* (9:14). *Šōmēr*, *keeping*,
+*guarding*: Israel holds the city that Ahab died trying to take back (1 Kings 22:3). Kings has not told when it changed
+hands. Jehu, made king here, orders *let no one escape and go out of the city* (9:15), and leaves for Jezreel. See
+[[Jehu Kills Joram and Ahaziah]]. Source: stored WEB 1 Kings 22:3; 2 Kings 9:14–16.
+
 ## Related places
 - [[Gilead]] · [[The Jordan]]
 - [[Ramoth of the South]] — David's gift town in the Negev (1 Samuel 30:27); not this city.
@@ -104,3 +111,5 @@ See [[Jehu Anointed King]]. Source: stored WEB 1 Kings 22:20; 2 Kings 9:1–15.
   [[Ahaziah King of Judah]]
 - Jehu anointed in an inner room by a young prophet Elisha sends, and acclaimed king by the captains of the army —
   2 Kings 9:1–13, [[Jehu Anointed King]]
+- Held by Israel against Hazael; sealed by Jehu so the news will not reach Jezreel — 2 Kings 9:14–15,
+  [[Jehu Kills Joram and Ahaziah]]

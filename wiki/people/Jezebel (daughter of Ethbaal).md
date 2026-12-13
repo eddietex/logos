@@ -116,6 +116,19 @@ great prostitute, in the book that names a Jezebel at Thyatira (2:20). See [[Jeh
 18:4, 13; 21:23; 2 Kings 9:7, 10. WEB Revelation 2:20; 19:2 checked at bible-api.com, 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The prostitution of your mother Jezebel and her witchcraft* — 2 Kings 9:22
+
+Joram asks *Is it peace, Jehu?*, and Jehu answers with her: *What peace, so long as the prostitution of your mother
+Jezebel and her witchcraft abound?* (9:22). *Zənûnîm* and *kəšāp̄îm* stand together in the WLC only here and in Nahum's
+oracle on Nineveh, *the alluring prostitute, the mistress of witchcraft* (Nahum 3:4); *kəšāp̄îm* is otherwise Babylon's
+*sorceries* (Isaiah 47:9, 12) and the *witchcraft* of Micah 5:12. Kings narrates neither of her; it narrates Baal, the
+prophets' deaths, and Naboth (1 Kings 16:31; 18:4; 21:7–15). The reading of the charge as the prophets' figure for
+idolatry is reported, not adopted. *Your mother*: the one place where Kings has Joram's mother named to him. She is in
+the palace while her son dies on Naboth's plot; her own death is the next pericope (9:30–37). See
+[[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]] and [[Jehu Kills Joram and Ahaziah]].
+Source: stored WEB 1 Kings 16:31; 18:4; 21:7–15; 2 Kings 9:22, 30. WEB Isaiah 47:9, 12; Micah 5:12; Nahum 3:4 checked at
+bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
@@ -129,6 +142,8 @@ great prostitute, in the book that names a Jezebel at Thyatira (2:20). See [[Jeh
   [[Jehoram King of Israel]]
 - Named in the oracle over Jehu: the prophets' blood avenged *at the hand of Jezebel*; the dogs to eat her on the plot
   of Jezreel — 2 Kings 9:7, 10, [[Jehu Anointed King]]
+- Named by Jehu to her son as the reason there is no peace: *the prostitution of your mother Jezebel and her witchcraft*
+  — 2 Kings 9:22, [[Jehu Kills Joram and Ahaziah]]
 
 ## Appears in
 
@@ -151,6 +166,9 @@ great prostitute, in the book that names a Jezebel at Thyatira (2:20). See [[Jeh
 - [[The Campaign Against Moab]] — 2 Kings 3:13; *the prophets of your mother*, unnamed.
 - [[Jehu Anointed King]] — 2 Kings 9:7, 10; *at the hand of Jezebel*; *the dogs will eat Jezebel*.
 - [[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]]
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:22; *What peace, so long as the prostitution of your mother Jezebel and
+  her witchcraft abound?*
+- [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]]
 
 ## Related people
 

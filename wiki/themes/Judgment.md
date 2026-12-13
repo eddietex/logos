@@ -1503,6 +1503,14 @@ blood of my servants the prophets* (9:7). See [[Jehu Anointed King]] and
 [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]. Source: stored WEB 1 Kings 21:21–29; 2
 Kings 9:7–10.
 
+### *In his son's day* — 2 Kings 9:24–26
+
+The evil Ahab's repentance put off *in his son's day* (1 Kings 21:29) falls on the son, on the land of the man Ahab
+killed for it. Jehu's arrow takes Joram in his chariot, and the body is thrown *in the plot of the field of Naboth the
+Jezreelite … according to Yahweh's word* (9:24–26). The sentence of 9:8, *the whole house of Ahab will perish*, begins
+with its head; Ahaziah of Judah, Ahab's grandson, dies the same day (9:27). See [[Jehu Kills Joram and Ahaziah]] and
+[[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB 1 Kings 21:29; 2 Kings 9:8, 24–27.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1989,6 +1997,7 @@ Kings 9:7–10.
   prophet.
 - [[Jehu Anointed King]] — 2 Kings 9:7–10; Elijah's sentence on Ahab's house and Jezebel repeated over the man anointed to carry it
   out.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:24–27; Ahab's son thrown on Naboth's plot, *according to Yahweh's word*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

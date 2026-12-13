@@ -179,6 +179,25 @@ oracle over Jehu does not name him: it names *your master Ahab's house*, *the wh
 is the head, and his mother Jezebel (9:7, 10). The next verse names him: *So Jehu … conspired against Joram* (9:14). See
 [[Jehu Anointed King]]. Source: stored WEB 2 Kings 8:29; 9:1–14.
 
+### *Is it peace, Jehu?* — 2 Kings 9:14–26
+
+The narrator repeats his wound to set the scene: *Joram was keeping Ramoth Gilead, he and all Israel, because of Hazael
+king of Syria*, and had gone back to Jezreel *to be healed* (9:14–15; 8:28–29). It is the one statement that Israel
+holds Ramoth Gilead in his day; Kings had last left it *in the hand of the king of Syria* (1 Kings 22:3). From his bed
+he sends a horseman to the riders the watchman sees, with *Is it peace?*, then a second, and neither comes back
+(9:17–20). Then he gives his father's order, *ʾĕsōr*, *Get ready!* — what Elijah told Ahab on Carmel (1 Kings 18:44) —
+and drives out with his nephew Ahaziah, each in his chariot, and they meet Jehu *on Naboth the Jezreelite's land*
+(9:21). His last question is the same, *Is it peace, Jehu?*, and Jehu's answer names his mother, *the prostitution of
+your mother Jezebel and her witchcraft* (9:22). He *turned his hands, and fled*, crying *mirmâ*, *deceit* — *This is
+treason, Ahaziah!* — and Jehu's arrow takes him *between his arms*; *the arrow went out at his heart, and he sunk down
+in his chariot* (9:23–24). His father had said to his driver *Turn your hand* with an arrow in him (1 Kings 22:34); the
+son turns his hands, and the arrow follows. The body is thrown *in the plot of the field of Naboth the Jezreelite …
+according to Yahweh's word* (9:25–26): the evil that Ahab's repentance had put off to *his son's day* (1 Kings 21:29).
+Kings gives him no closing formula, no burial, and no successor. The WLC calls him *Yôrām* at 9:14–16 and *Yəhôrām* at
+9:15, 17, 21–24. See [[Jehu Kills Joram and Ahaziah]], [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]],
+and [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 1 Kings 18:44; 21:29;
+22:3, 34; 2 Kings 8:28–29; 9:14–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -201,6 +220,9 @@ is the head, and his mother Jezebel (9:7, 10). The next verse names him: *So Jeh
 - His fifth year the date of Jehoram of Judah's accession — 2 Kings 8:16, [[Jehoram King of Judah]]
 - Wounded by the Syrians at Ramoth Gilead fighting Hazael, with Ahaziah of Judah beside him; returns to Jezreel to be
   healed, and Ahaziah comes down to see him — 2 Kings 8:28–29, [[Ahaziah King of Judah]]
+- Keeping Ramoth Gilead against Hazael, healing in Jezreel; sends two horsemen with *Is it peace?*; drives out with
+  Ahaziah to meet Jehu on Naboth's land; flees, *This is treason, Ahaziah!*; shot through the heart in his chariot; his
+  body thrown on Naboth's plot — 2 Kings 9:14–26, [[Jehu Kills Joram and Ahaziah]]
 
 ## Appears in
 
@@ -237,6 +259,12 @@ is the head, and his mother Jezebel (9:7, 10). The next verse names him: *So Jeh
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 - [[Jehu Anointed King]] — 2 Kings 9:1–13; not named; the head of *Ahab's house*, in Jezreel while Jehu is made king.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–26; *Is it peace, Jehu?*; *This is treason, Ahaziah!*; *he sunk down
+  in his chariot*; thrown on Naboth's plot.
+- [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]
+- [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]
+- [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
+- [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]]
 
 ## Related people
 
@@ -261,6 +289,9 @@ is the head, and his mother Jezebel (9:7, 10). The next verse names him: *So Jeh
 - [[Ahaziah (son of Jehoram)]] — king of Judah, his sister's son, who goes to war with him and visits him wounded
   (8:28–29)
 - [[Hazael]] — king of Syria, against whom he is wounded (8:28–29)
+- [[Jehu (son of Nimshi)]] — his captain, who conspires against him and shoots him in his chariot (9:14, 24)
+- [[Bidkar]] — Jehu's captain, told to throw his body on Naboth's plot (9:25)
+- [[Naboth the Jezreelite]] — on whose plot his body is thrown (9:25–26)
 
 ## Themes associated
 

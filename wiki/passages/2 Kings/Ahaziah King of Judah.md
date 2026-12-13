@@ -192,7 +192,8 @@ explained.
 - [[Naboth's Vineyard]] (1 Kings 21:1, 23, 29) — Jezreel; *in his son's day*
 - [[Hazael Kills Ben Hadad]] (2 Kings 8:12–15) — *the evil that you will do*; *Hazael reigned in his place*
 - [[David Marries Michal]] (1 Samuel 18:18) — *that I should be son-in-law to the king?*
-- 2 Kings 9:14–16, 27–29 *(stored WEB; not yet ingested)*; 2 Chronicles 21:20; 22:1–9; Nehemiah 6:18; 13:28; Matthew
+- [[Jehu Kills Joram and Ahaziah]] (2 Kings 9:14–16, 27–29) — his death; *the eleventh year*
+- 2 Chronicles 21:20; 22:1–9; Nehemiah 6:18; 13:28; Matthew
   1:8 *(WEB checked)*
 
 ## Notes

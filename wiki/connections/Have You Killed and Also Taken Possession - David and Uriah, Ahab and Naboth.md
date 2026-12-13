@@ -67,3 +67,13 @@ left the land* (8:6). Kings does not set it beside Naboth's vineyard, and the wi
 it the point of either story. See [[The Shunammite's Land Restored]] and
 [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]. Source: stored WEB 1 Kings 21:16, 19; 2 Kings
 8:3–6.
+
+### 2 Kings 9:25–26 now ingested — the word quoted
+
+In [[Jehu Kills Joram and Ahaziah]] Jehu quotes the sentence of the vineyard as Yahweh's, over the body of Ahab's son:
+*Surely I have seen yesterday the blood of Naboth, and the blood of his sons,' says Yahweh; 'and I will repay you in
+this plot of ground,' says Yahweh* (9:26). Elijah's question, *Have you killed and also taken possession?*, is not in
+it, nor the dogs; added are *his sons*, *yesterday*, *repay*, and *this plot*. If Naboth's sons died with him, the field
+had no heir, and the taking of possession is explained — a reading, not a statement of the text (reported, not adopted).
+David's sentence fell on his house in his sons (2 Samuel 12:10–14); Ahab's falls on his son. Source: stored WEB 2 Samuel
+12:10–14; 1 Kings 21:15–19; 2 Kings 9:25–26.

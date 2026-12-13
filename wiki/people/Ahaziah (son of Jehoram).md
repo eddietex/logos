@@ -50,16 +50,40 @@ Chronicles says what the visit meant: *the destruction of Ahaziah was of God, in
 8:17–18, 25–29; 9:29. WEB 2 Chronicles 22:1–9 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
-Ahead, not yet ingested: with Joram in Jezreel when Jehu rides there; flees *by the way of the garden house*, struck *at
-the ascent of Gur, which is by Ibleam*, dies at Megiddo, and is buried in David's city (9:16–28); Chronicles has him
-found *hiding in Samaria* and killed before Jehu (2 Chronicles 22:9) — flagged ahead on the parallel page; his brothers,
-forty-two men, killed at the shearing house (10:13–14). Source: stored WEB 2 Kings 9:16–29; 10:13–14.
+### *He fled to Megiddo, and died there* — 2 Kings 9:16–29
+
+He is in Jezreel when Jehu rides in, *come down to see Joram* (9:16, repeating 8:29). He drives out beside Joram, each
+in his own chariot, to meet Jehu on Naboth's land (9:21), and hears Joram's last words, addressed to him: *This is
+treason, Ahaziah!* (9:23). When Joram falls, *he fled by the way of the garden house* — [[The Garden House]], commonly
+identified with Engannim (reported, not adopted) — and Jehu, following, orders *Strike him also in the chariot!*; he is
+struck *at the ascent of Gur, which is by Ibleam*, flees to [[Megiddo]], and dies there (9:27). The Hebrew has the
+command and the place and no verb for the striking; the WEB supplies *They struck him*. Kings gives no reason for his
+death; he is of Ahab's house through his mother (8:26–27). *His servants carried him in a chariot to Jerusalem, and
+buried him in his tomb with his fathers in David's city* (9:28) — the words used again only of Josiah, killed at Megiddo
+and carried home dead (23:29–30); see
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Then, out of place, his
+accession formula: *In the eleventh year of Joram the son of Ahab, Ahaziah began to reign over Judah* (9:29), against
+*the twelfth* of 8:25 — **flagged**, not resolved. No source is cited, he is not said to have *slept with his fathers*,
+and no son reigns in his place; his mother does (11:1–3).
+
+**Flagged, not resolved — two deaths.** Kings: wounded in flight near Ibleam, dead at Megiddo, carried to Jerusalem and
+buried in David's city (9:27–28). Chronicles: *hiding in Samaria*, caught, *brought … to Jehu, and killed*, and buried
+*for they said, "He is the son of Jehoshaphat"*, no place given (2 Chronicles 22:9). Harmonizations that route him
+through Samaria before the wound are reported, not adopted. See
+[[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]] and [[Jehu Kills Joram and Ahaziah]].
+
+Ahead, not yet ingested: his brothers, forty-two men, killed at the shearing house (10:13–14); his mother Athaliah's
+reign (11:1–3). Source: stored WEB 2 Kings 8:25–29; 9:16–29; 10:13–14; 11:1–3; 23:29–30. WEB 2 Chronicles 22:7–9 checked
+at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Timeline / key events
 
 - Succeeds his father Jehoram — 2 Kings 8:24, [[Jehoram King of Judah]]
 - Reigns one year in Jerusalem, *in the way of Ahab's house*; goes to war with Joram at Ramoth Gilead against Hazael,
   and down to Jezreel to see him wounded — 2 Kings 8:25–29, [[Ahaziah King of Judah]]
+- In Jezreel when Jehu rides in; drives out with Joram; flees by the way of the garden house; struck at the ascent of
+  Gur by Ibleam; dies at Megiddo; carried to Jerusalem and buried in David's city; a second accession date — 2 Kings
+  9:16–29, [[Jehu Kills Joram and Ahaziah]]
 
 ## Appears in
 
@@ -70,6 +94,9 @@ forty-two men, killed at the shearing house (10:13–14). Source: stored WEB 2 K
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 - [[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:16, 21, 23, 27–29; *This is treason, Ahaziah!*; *He fled to Megiddo, and
+  died there*; *In the eleventh year of Joram*.
+- [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
 
 ## Related people
 
@@ -82,6 +109,8 @@ forty-two men, killed at the shearing house (10:13–14). Source: stored WEB 2 K
 - [[Ahab (son of Omri)]] — *Ahab's house*, by which he is measured (8:27)
 - [[Hazael]] — king of Syria, against whom he goes to war (8:28)
 - [[Jehoshaphat (son of Asa)]] — his grandfather, who went with Ahab to the same city (1 Kings 22:29)
+- [[Jehu (son of Nimshi)]] — who pursues him and orders *Strike him also* (9:27)
+- [[Josiah (son of Amon)]] — the other king of Judah who dies at Megiddo and is carried home in a chariot (23:29–30)
 
 ## Themes associated
 
@@ -89,3 +118,4 @@ forty-two men, killed at the shearing house (10:13–14). Source: stored WEB 2 K
 - [[Sin]]
 - [[Marriage]]
 - [[War]]
+- [[Judgment]]

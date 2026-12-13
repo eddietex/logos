@@ -115,3 +115,13 @@ makes explicit what the formula implied, the denial of burial (Deuteronomy 28:26
 in the WLC only at Psalm 79:3. The city-and-field half of the formula is not repeated; the dogs are given Jezebel alone.
 Source: stored WEB Deuteronomy 28:26; 1 Kings 21:23–24; 2 Kings 9:10, 36–37. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-12.
+
+### 2 Kings 9:25–26 now ingested — a fulfilment without the dogs
+
+In [[Jehu Kills Joram and Ahaziah]] Ahab's son dies and the dogs are not named. Jehu has the body thrown *in the plot of
+the field of Naboth the Jezreelite*, quoting the word with *I will repay you in this plot of ground* and *according to
+Yahweh's word* (9:25–26). Elijah's word to Ahab had named the dogs and *the place where dogs licked the blood of Naboth*
+(1 Kings 21:19); Jehu's version names the blood of Naboth *and of his sons* and the plot, and not the dogs. Whether the
+body was left there for them, Kings does not say. As with Zimri's fulfilment on Baasha's house (1 Kings 16:11–13), the
+word is said to be done without the formula's animals. The dogs return for Jezebel (9:35–37). Source: stored WEB 1 Kings
+16:11–13; 21:19; 2 Kings 9:25–26, 35–37.

@@ -137,6 +137,14 @@ David's city, but not in the tombs of the kings* (2 Chronicles 21:20); flagged o
 resolved. Source: stored WEB 2 Kings 8:24. WEB 2 Chronicles 21:20 checked at bible-api.com (`translation=web`),
 2026-12-12.
 
+### Ahaziah buried — 2 Kings 9:28
+
+*His servants carried him in a chariot to Jerusalem, and buried him in his tomb with his fathers in David's city*
+(9:28). Chronicles says only *they buried him*, without a place, *for they said, "He is the son of Jehoshaphat"* (2
+Chronicles 22:9, WEB checked); recorded on [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]], not
+resolved. See [[Jehu Kills Joram and Ahaziah]]. Source: stored WEB 2 Kings 9:28. WEB 2 Chronicles 22:9 checked at
+bible-api.com (`translation=web`), 2026-12-12.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -158,6 +166,7 @@ resolved. Source: stored WEB 2 Kings 8:24. WEB 2 Chronicles 21:20 checked at bib
 - [[Abijam and Asa of Judah]] — 1 Kings 15:8, 24; both kings buried in David's city.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
 - [[Jehoram King of Judah]] — 2 Kings 8:24; *buried with his fathers in David's city*.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:28; *buried him in his tomb with his fathers in David's city*.
 
 ## Related places
 
@@ -184,3 +193,5 @@ resolved. Source: stored WEB 2 Kings 8:24. WEB 2 Chronicles 21:20 checked at bib
 - Abijam and Asa buried in David's city — 1 Kings 15:8, 24
 - Jehoshaphat buried *with his fathers in his father David's city* — 1 Kings 22:50, [[Jehoshaphat King of Judah]].
 - Jehoram of Judah buried *with his fathers in David's city* — 2 Kings 8:24, [[Jehoram King of Judah]].
+- Ahaziah of Judah buried *in his tomb with his fathers in David's city* — 2 Kings 9:28,
+  [[Jehu Kills Joram and Ahaziah]].

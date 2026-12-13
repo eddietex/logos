@@ -15,8 +15,8 @@ tags: [connection]
   against him; and Baasha struck him at Gibbethon* (stored WEB)
 - [[Elah, Zimri, and Omri]] — **1 Kings 16:9, 16, 20** — *His servant Zimri, captain of half his chariots,
   conspired against him*; *Zimri had conspired*; *his treason that he committed*
-- **2 Kings 9:14; 10:9** *(not yet ingested; WEB checked)* — *Jehu the son of Jehoshaphat the son of Nimshi conspired
-  against Joram*; *I conspired against my master and killed him*
+- [[Jehu Kills Joram and Ahaziah]] — **2 Kings 9:14** — *Jehu the son of Jehoshaphat the son of Nimshi conspired against Joram*
+- **2 Kings 10:9** *(not yet ingested; WEB checked)* — *I conspired against my master and killed him*
 - **2 Kings 15:10, 25, 30** *(not yet ingested; WEB checked)* — Shallum against Zechariah, Pekah against Pekahiah,
   Hoshea against Pekah
 - **2 Kings 17:4** *(not yet ingested; WEB checked)* — *The king of Assyria found conspiracy in Hoshea*
@@ -91,3 +91,16 @@ committed*, *wəqišrô ʾăšer qāšar* (16:20, WLC) — the formula's place f
 dies in *ʾarmôn bêṯ-hammeleḵ*, *the fortified part of the king's house* (16:18), which in the WLC is named again only
 where Pekah kills Pekahiah (2 Kings 15:25, WEB checked). Source: stored WEB 1 Kings 16:9–20. WEB 2 Kings 9:31; 15:25
 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC, 2026-12-11.
+
+### 2 Kings 9:14 now ingested
+
+In [[Jehu Kills Joram and Ahaziah]] the third conspiracy of the table is the only one with a prophet's oil behind it
+(9:1–13). The verb is the *hiṯpaʿēl*, *wayyiṯqaššēr*; in the WLC the *hiṯpaʿēl* is used of a plot only here and of
+Joash's servants in Chronicles (2 Chronicles 24:25–26). The pattern *conspired … struck … reigned in his place* is not
+completed in this chapter: Jehu strikes (9:24), but Kings never writes *reigned in his place* for him; his closing
+formula gives only *The time that Jehu reigned over Israel in Samaria was twenty-eight years* (10:36). The conspirator
+seals the city — *let no one escape and go out of the city, to go to tell it in Jezreel* (9:15) — and the king's last
+cry names the act from his side with another word, *mirmâ*, *deceit* (9:23), where Athaliah will cry the noun of this
+verb, *qešer qāšer*, *Treason! Treason!* (11:14). Jehu kills two kings, not one; the second, Ahaziah of Judah, is not
+his master. Source: stored WEB 2 Kings 9:14–27; 10:35–36; 11:14. WEB 2 Chronicles 24:25 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

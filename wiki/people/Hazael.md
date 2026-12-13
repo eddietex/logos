@@ -60,6 +60,15 @@ Jerusalem, and is bought off (12:17–18); Yahweh gives Israel into his hand and
 oppresses Israel all the days of Jehoahaz (13:3, 22); Amos: *I will send a fire into the house of Hazael* (Amos 1:4, WEB
 checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22.
 
+### *Because of Hazael king of Syria* — 2 Kings 9:14–15
+
+The scene of Jehu's revolt is set against him: *Joram was keeping Ramoth Gilead, he and all Israel, because of Hazael
+king of Syria; but king Joram had returned to be healed in Jezreel of the wounds which the Syrians had given him, when
+he fought with Hazael king of Syria* (9:14–15). The army that makes Jehu king at Ramoth Gilead is there because of
+Hazael; the first two of the three swords of 1 Kings 19:17 are in the field at once. See
+[[Jehu Kills Joram and Ahaziah]] and [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]].
+Source: stored WEB 1 Kings 19:17; 2 Kings 9:14–15.
+
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Syria, whose sword will fall first — 1 Kings 19:15–17,
@@ -69,6 +78,8 @@ checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22
   place* — 2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]
 - At war with Joram of Israel and Ahaziah of Judah at Ramoth Gilead; *the Syrians wounded Joram* — 2 Kings 8:28–29,
   [[Ahaziah King of Judah]]
+- The enemy against whom Israel keeps Ramoth Gilead when Jehu conspires — 2 Kings 9:14–15,
+  [[Jehu Kills Joram and Ahaziah]]
 
 ## Appears in
 
@@ -82,6 +93,7 @@ checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22
 - [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *Hazael king of Syria*; *the Syrians wounded Joram*.
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–15; *because of Hazael king of Syria*.
 
 ## Related people
 

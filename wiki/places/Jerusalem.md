@@ -452,6 +452,8 @@ burial in David's city (9:28, not yet ingested). See [[Ahaziah King of Judah]]. 
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:42; *he reigned twenty-five years in Jerusalem*.
 - [[Jehoram King of Judah]] — 2 Kings 8:17; *He reigned eight years in Jerusalem*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:26; *he reigned one year in Jerusalem*.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:28; *His servants carried him in a chariot to Jerusalem*.
+- [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
 
 ## Related places
 
@@ -519,3 +521,4 @@ burial in David's city (9:28, not yet ingested). See [[Ahaziah King of Judah]]. 
 - Jehoshaphat reigns twenty-five years — 1 Kings 22:42, [[Jehoshaphat King of Judah]]
 - Jehoram of Judah reigns eight years — 2 Kings 8:17, [[Jehoram King of Judah]]
 - Ahaziah of Judah reigns one year — 2 Kings 8:26, [[Ahaziah King of Judah]]
+- Ahaziah of Judah brought home dead in a chariot from Megiddo — 2 Kings 9:28, [[Jehu Kills Joram and Ahaziah]]

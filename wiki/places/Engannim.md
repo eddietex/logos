@@ -17,6 +17,13 @@ Named in Issachar’s border and city register (18–23), totaling sixteen citie
 
 Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 
+### *The way of the garden house* — 2 Kings 9:27 (identification reported)
+
+Ahaziah of Judah fled from Jezreel *by the way of the garden house*, *dereḵ bêṯ haggān* (2 Kings 9:27). The phrase is
+commonly read as the town *Beth Haggan* and identified with this Engannim, *spring of gardens*, south of Jezreel toward
+Ibleam (reported, not adopted; the WEB renders it as a description). See [[The Garden House]]. Source: stored WEB 2
+Kings 9:27.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -24,6 +31,7 @@ Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 
 ## Related places
 - [[The Jordan]] — see the same tribal register.
+- [[The Garden House]] — *bêṯ haggān*, commonly identified with it (2 Kings 9:27; reported, not adopted)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.

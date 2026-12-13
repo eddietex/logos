@@ -94,6 +94,17 @@ of Israel is lying there wounded (8:29) as the oracle is spoken. See [[Jehu Anoi
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Jehu Anointed King]] — 2 Kings 9:10; *the dogs will eat Jezebel on the plot of ground of Jezreel*.
 
+### *On Naboth the Jezreelite's land* — 2 Kings 9:14–26
+
+The day of Jehu happens here. Joram has come back *to be healed in Jezreel* (9:15); Jehu seals Ramoth Gilead so that no
+one will *tell it in Jezreel* (9:15), and *rode in a chariot and went to Jezreel* (9:16), in the words of Ahab's ride
+from Carmel (1 Kings 18:45). *The watchman was standing on the tower in Jezreel* (9:17), *hammiḡdāl*, and sees *a
+company*; two horsemen go out and do not come back (9:17–20). The two kings drive out and meet Jehu *on Naboth the
+Jezreelite's land* (9:21), where Joram is shot and his body thrown, *in the plot of the field of Naboth the Jezreelite*
+(9:25–26). The palace of 1 Kings 21:1 and the vineyard beside it are now a king's deathplace. Ahaziah flees from here
+*by the way of the garden house* (9:27). Jezebel is still in the city (9:30). See [[Jehu Kills Joram and Ahaziah]].
+Source: stored WEB 1 Kings 18:45; 21:1; 2 Kings 9:14–30.
+
 ## Related places
 - [[The Jordan]] — see the same tribal register.
 - [[The Valley of Jezreel]] — the plain named for it
@@ -103,6 +114,7 @@ of Israel is lying there wounded (8:29) as the oracle is spoken. See [[Jehu Anoi
 - [[Carmel (mountain)]] — from whose top Ahab goes down to it in the rain (1 Kings 18:42–45)
 - [[Samaria]] — Ahab's capital; *Ahab king of Samaria* has a palace in Jezreel (1 Kings 21:1, 18)
 - [[Ramoth]] — Ramoth Gilead, from which Joram returns wounded (2 Kings 8:29)
+- [[The Garden House]] — the road Ahaziah flees by from it (2 Kings 9:27)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
@@ -117,3 +129,5 @@ of Israel is lying there wounded (8:29) as the oracle is spoken. See [[Jehu Anoi
 - Joram returns there wounded to be healed, and Ahaziah of Judah goes down to see him — 2 Kings 8:29,
   [[Ahaziah King of Judah]]
 - Named in the oracle over Jehu as the place where the dogs will eat Jezebel — 2 Kings 9:10, [[Jehu Anointed King]]
+- Jehu rides in; the watchman on the tower; Joram shot on Naboth's land and his body thrown on the plot — 2 Kings
+  9:16–26, [[Jehu Kills Joram and Ahaziah]]

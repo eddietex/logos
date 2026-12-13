@@ -1699,6 +1699,18 @@ your master Ahab's house* (9:7), as Samuel's word to Saul carried *Now go and st
 [[Garments Spread for a King - 2 Kings 9.13, Matthew 21.8, and Luke 19.36]]. Source: stored WEB 1 Samuel 10:1; 15:1–3;
 2 Samuel 15:10; 2 Kings 9:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *This is treason, Ahaziah!* — 2 Kings 9:14–29
+
+Two reigning kings, of Israel and of Judah, die on one day at the hand of a king anointed three verses before. The coup
+has the shape of the others in the north — *conspired … struck* — but a prophet's oil behind it, and the conspirator
+seals the city so that no one can warn the king (9:14–15). The king's question, *Is it peace?*, goes out by messengers
+who are turned and do not come back (9:17–20). Joram's last cry names the act from the king's side, *mirmâ*, *deceit*
+(9:23). The king of Judah, killed without a reason given, is brought home by his servants and buried with his fathers,
+and the formula that should have opened his reign is placed after his burial, with a second date (9:28–29). See
+[[Jehu Kills Joram and Ahaziah]], [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]], and
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB 2 Kings
+9:14–29.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2071,6 +2083,8 @@ your master Ahab's house* (9:7), as Samuel's word to Saul carried *Now go and st
 - [[Jehoram King of Judah]] — 2 Kings 8:16–24; the first full notice of a king of Judah in 2 Kings; Edom *made a king over themselves*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:25–29; a frame opened and not closed; the first queen mother named in 2 Kings.
 - [[Jehu Anointed King]] — 2 Kings 9:1–13; a king anointed in an inner room and acclaimed by the army, *Jehu is king*.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–29; two kings killed in one day; *This is treason, Ahaziah!*; a king
+  of Judah's accession dated after his burial.
 
 ## Related themes
 

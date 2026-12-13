@@ -300,6 +300,19 @@ the house of Jeroboam … like the house of Baasha* (9:8–9; 1 Kings 21:21–22
 [[Jehu Anointed King]] and [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]. Source: stored
 WEB 1 Kings 21:21–22, 29; 2 Kings 9:6–10, 25. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *When you and I rode together after Ahab his father* — 2 Kings 9:16–26
+
+His son dies on the land he took. Jehu *rode … and went to Jezreel* (9:16) in the words of Ahab's own ride from Carmel,
+*Ahab rode, and went to Jezreel* (1 Kings 18:45), the only two verses in the WLC where they stand together; Joram
+harnesses his chariot with the order Elijah sent Ahab, *Get ready* (9:21; 1 Kings 18:44). Jehu, Ahab's former officer,
+tells Bidkar: *remember how, when you and I rode together after Ahab his father, Yahweh laid this burden on him* (9:25)
+— so Ahab's sentence had two of his own riders behind him to hear it, and they are the men who carry it out on his son.
+The word is quoted with *the blood of Naboth, and the blood of his sons* and *I will repay you in this plot of ground*
+(9:26), the evil Ahab's repentance had moved to *his son's day* (1 Kings 21:29). Joram dies by an arrow in his chariot
+as Ahab did, and turns his hands as Ahab told his driver to (9:23–24; 1 Kings 22:34). See
+[[Jehu Kills Joram and Ahaziah]] and [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB
+1 Kings 18:44–45; 21:29; 22:34; 2 Kings 9:16–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -331,6 +344,8 @@ WEB 1 Kings 21:21–22, 29; 2 Kings 9:6–10, 25. Hebrew WLC (OpenScriptures mor
   8:27–29, [[Ahaziah King of Judah]]
 - His house sentenced again in the oracle over Jehu, *the whole house of Ahab will perish* — 2 Kings 9:7–9,
   [[Jehu Anointed King]]
+- His son Joram shot by Jehu, once his rider, and thrown on Naboth's plot; *Yahweh laid this burden on him* — 2 Kings
+  9:16–26, [[Jehu Kills Joram and Ahaziah]]
 
 ## Appears in
 
@@ -403,6 +418,8 @@ WEB 1 Kings 21:21–22, 29; 2 Kings 9:6–10, 25. Hebrew WLC (OpenScriptures mor
 - [[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Jehu Anointed King]] — 2 Kings 9:7–9; *your master Ahab's house*; *the whole house of Ahab will perish*.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:25–26; *when you and I rode together after Ahab his father, Yahweh laid
+  this burden on him*.
 
 ## Related people
 
@@ -435,6 +452,7 @@ WEB 1 Kings 21:21–22, 29; 2 Kings 9:6–10, 25. Hebrew WLC (OpenScriptures mor
 - [[Jehoram (son of Ahab)]] — his second son, who succeeds Ahaziah (2 Kings 1:17; 3:1)
 - [[Athaliah (daughter of Ahab)]] — his daughter, by 2 Kings 8:18; married to Jehoram of Judah
 - [[Jehoram (son of Jehoshaphat)]] — his son-in-law (2 Kings 8:18)
+- [[Bidkar]] — who rode with Jehu behind him, and is told to throw his son's body on Naboth's plot (2 Kings 9:25)
 
 ## Themes associated
 

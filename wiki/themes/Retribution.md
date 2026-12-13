@@ -923,6 +923,15 @@ buy (7:17). The narrator tells the scoff and the sentence again and closes *wayh
 him* (7:20). The measure fits the offence: he would not believe grain could come, and he sees it and does not eat. See
 [[The Lepers and the Lifting of the Siege]] and [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *I will repay you in this plot of ground* — 2 Kings 9:25–26
+
+Jehu quotes Yahweh: *Surely I have seen yesterday the blood of Naboth, and the blood of his sons … and I will repay you
+in this plot of ground* (9:26). *Šillēm*, *repay*, *make whole*, is not in Elijah's word as 1 Kings 21:19 gives it; the
+measure there was the dogs and *the place*. In Jehu's form the repayment is in kind and in place: the blood of a man
+killed for his field, paid with the blood of the king's son on that field. See [[Jehu Kills Joram and Ahaziah]] and
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]. Source: stored WEB 1 Kings 21:19; 2
+Kings 9:25–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1293,6 +1302,7 @@ him* (7:20). The measure fits the offence: he would not believe grain could come
 - [[Naboth's Vineyard]] — 1 Kings 21:19; *dogs will lick your blood, even yours*.
 - [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you and to your offspring forever*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:17–20; *the people trampled over him in the gate, and he died*.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:25–26; *I will repay you in this plot of ground*.
 
 ## Related themes
 

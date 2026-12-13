@@ -747,6 +747,17 @@ later used of prophets by those who would silence them (Jeremiah 29:26; Hosea 9:
 [[This Mad Fellow - 1 Samuel 21.14-15, 2 Kings 9.11, Jeremiah 29.26, and Hosea 9.7]]. Source: stored WEB 2 Kings
 9:1–12. WEB Jeremiah 29:26; Hosea 9:7 checked at bible-api.com, 2026-12-12.
 
+### *Yahweh laid this burden on him* — 2 Kings 9:25–26
+
+*Maśśāʾ*, *burden*, is in every earlier verse of the WLC a load; here, first in the canon's order, it is a prophet's
+word against a king — the sense of Isaiah's *The burden of Babylon* (Isaiah 13:1, WEB checked) and the other oracle
+titles. Jehu remembers hearing it laid on Ahab while he rode behind him, and quotes it in a form 1 Kings 21 does not
+record — *the blood of his sons*, *yesterday*, *repay*, *this plot* — and acts *according to Yahweh's word* (9:25–26).
+The word is fulfilled by a witness who remembers it, and it reaches the reader in a fourth version, after the sentence
+of 1 Kings 21:19–24, the young prophet's oracle (9:7–10), and Jehu's report (9:12). Recorded, not harmonized. See
+[[Jehu Kills Joram and Ahaziah]] and [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]]. Source:
+stored WEB 1 Kings 21:19–24; 2 Kings 9:7–12, 25–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1061,6 +1072,8 @@ later used of prophets by those who would silence them (Jeremiah 29:26; Hosea 9:
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–2; the seven-year famine foretold; *according to the man of God's word*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10–13; *Yahweh has shown me*, twice; a death and a kingdom foretold.
 - [[Jehu Anointed King]] — 2 Kings 9:3, 6–12; the script, the oracle, and the report; *this mad fellow*.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:25–26; *Yahweh laid this burden on him*; the word quoted in a new form
+  and fulfilled *according to Yahweh's word*.
 
 ## Related themes
 

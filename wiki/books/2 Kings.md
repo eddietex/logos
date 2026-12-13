@@ -375,6 +375,26 @@ king is not named. See [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 K
 [[This Mad Fellow - 1 Samuel 21.14-15, 2 Kings 9.11, Jeremiah 29.26, and Hosea 9.7]], and
 [[Garments Spread for a King - 2 Kings 9.13, Matthew 21.8, and Luke 19.36]].
 
+[[Jehu Kills Joram and Ahaziah]] (9:14–29) is the day itself. *So Jehu … conspired against Joram* (9:14): the narrator
+repeats Joram's wound to set the scene, adds that Israel is *keeping Ramoth Gilead … because of Hazael*, and sends Jehu
+to [[Jezreel]] in a chariot, in the words of Ahab's ride from Carmel (9:14–16; 1 Kings 18:45). The watchman sees *a
+company*; the king's two horsemen ask *Is it peace?* and are turned, *What do you have to do with peace? Fall in behind
+me!*; and the driver is known by his driving, *for he drives furiously* — *in madness*, the noun of the officers' *mad
+fellow* (9:17–20). Joram and [[Ahaziah (son of Jehoram)]] drive out and meet him *on Naboth the Jezreelite's land*, and
+to *Is it peace, Jehu?* Jehu answers *What peace, so long as the prostitution of your mother Jezebel and her witchcraft
+abound?* — the pair of nouns Nahum will use of Nineveh (9:21–22). Joram cries *treason* and turns, and Jehu's arrow goes
+through his heart *between his arms* (9:23–24), as an arrow in a chariot ended his father (1 Kings 22:34). Jehu tells
+[[Bidkar]] to throw the body on Naboth's plot, remembering the day the two of them *rode together after Ahab his father*
+and heard Yahweh *lay this burden on him*, and quotes it in a form 1 Kings 21 does not record — *the blood of his sons*,
+*yesterday*, *I will repay you in this plot of ground* (9:25–26). Ahaziah flees *by the way of the garden house*, is
+struck *at the ascent of Gur, which is by Ibleam*, dies at [[Megiddo]], and is carried to Jerusalem in a chariot by his
+servants (9:27–28), as Josiah will be (23:30); Chronicles has him caught in Samaria and killed before Jehu (2 Chronicles
+22:9), flagged. His accession is dated after his burial, *the eleventh year of Joram* (9:29), against the twelfth of
+8:25. See [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]],
+[[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]], and
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -420,7 +440,7 @@ merge, or reorder them freely.
 - [x] [[Jehoram King of Judah]] — 2 Kings 8:16–24
 - [x] [[Ahaziah King of Judah]] — 2 Kings 8:25–29
 - [x] [[Jehu Anointed King]] — 2 Kings 9:1–13
-- [ ] Jehu Kills Joram and Ahaziah — 2 Kings 9:14–29
+- [x] [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–29
 - [ ] The Death of Jezebel — 2 Kings 9:30–37
 - [ ] The Slaughter of Ahab's House — 2 Kings 10:1–17
 - [ ] Jehu Destroys the Worship of Baal — 2 Kings 10:18–36
@@ -466,19 +486,20 @@ merge, or reorder them freely.
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
   spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26); *the words that you speak in your bedroom* (6:12);
   *the sound of his master's feet*; *Tomorrow about this time* (6:32–7:1); *according to Yahweh's word*; *as the man of
-  God had said* (7:16–20); a seven-year famine foretold; *according to the man of God's word* (8:1–2);
-  *Yahweh has shown me*, a death and a kingdom (8:10, 13); the script, the oracle, and the report; *this mad
-  fellow* (9:3–12)
-- [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12); *the whole house of Ahab will
-  perish*; *the dogs will eat Jezebel* (9:8–10)
+  God had said* (7:16–20); a seven-year famine foretold; *according to the man of God's word* (8:1–2); *Yahweh has shown
+  me*, a death and a kingdom (8:10, 13); the script, the oracle, and the report; *this mad fellow* (9:3–12); *Yahweh
+  laid this burden on him*; the word quoted in a fourth form and done *according to Yahweh's word* (9:25–26)
+- [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12); *the whole house of Ahab will perish*;
+  *the dogs will eat Jezebel* (9:8–10); Ahab's son thrown on Naboth's plot (9:24–26)
 - [[Vengeance]] — *that I may avenge the blood of my servants the prophets* (9:7)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
   not strike them* (6:22)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18); *If Yahweh doesn't help you, where could I get help for you?* (6:27); *Restore all that was
-  hers* (8:6); *you will be king over Syria*; *Hazael reigned in his place* (8:13, 15);
-  the first full notice of a king of Judah; Edom *made a king over themselves* (8:16–24); a frame opened and not
-  closed, and the first queen mother named (8:25–29); a king anointed in an inner room; *Jehu is king* (9:1–13)
+  hers* (8:6); *you will be king over Syria*; *Hazael reigned in his place* (8:13, 15); the first full notice of a king
+  of Judah; Edom *made a king over themselves* (8:16–24); a frame opened and not closed, and the first queen mother
+  named (8:25–29); a king anointed in an inner room; *Jehu is king* (9:1–13); two kings killed in one day; *This is
+  treason, Ahaziah!*; an accession dated after a burial (9:14–29)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
@@ -515,7 +536,7 @@ merge, or reorder them freely.
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
   the city* (6:19); *He told me that you would surely recover* (8:14)
 - [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27); *It happened like
-  that to him* (7:20)
+  that to him* (7:20); *I will repay you in this plot of ground* (9:26)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20); *God do so to me* against
   Elisha's head (6:31)
 - [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5)
@@ -534,6 +555,7 @@ merge, or reorder them freely.
 - [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18); *in the way of Ahab's house* (8:27)
 - [[Light and Darkness]] — *a lamp for his children always* (8:19)
 - [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24)
+- [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -543,13 +565,13 @@ merge, or reorder them freely.
 - [[Baal Zebub]] — *the god of Ekron* (1:2)
 - [[Captains of Fifty (of Ahaziah's time)]] — two consumed by fire; the third kneels and is spared (1:9–15)
 - [[Jehoram (son of Ahab)]] — reigns in his brother's place (1:17); twelve years; evil, *but not like his father*; puts
-  away the pillar of Baal (3:1–3); very likely *the king of Israel*, not named, who tears his clothes, *Am I God?* (5:7),
-  and who asks *My father, shall I strike them?* and feasts the Syrians (6:21–23); hears the mothers' case on the wall,
-  wears sackcloth beneath, and swears against Elisha's head (6:26–31); suspects an ambush, *Go and see*; sets the
+  away the pillar of Baal (3:1–3); very likely *the king of Israel*, not named, who tears his clothes, *Am I God?*
+  (5:7), and who asks *My father, shall I strike them?* and feasts the Syrians (6:21–23); hears the mothers' case on the
+  wall, wears sackcloth beneath, and swears against Elisha's head (6:26–31); suspects an ambush, *Go and see*; sets the
   captain over the gate (7:12–17); asks Gehazi for Elisha's *great things*, hears the Shunammite, and restores her land
-  (8:4–6);
-  his fifth year the date of Jehoram of Judah's accession (8:16); his twelfth, of Ahaziah's (8:25); wounded at Ramoth
-  Gilead, *returned to be healed in Jezreel* (8:28–29)
+  (8:4–6); his fifth year the date of Jehoram of Judah's accession (8:16); his twelfth, of Ahaziah's (8:25); wounded at
+  Ramoth Gilead, *returned to be healed in Jezreel* (8:28–29); *Is it peace, Jehu?*; *This is treason, Ahaziah!*; shot
+  in his chariot and thrown on Naboth's plot (9:14–26)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17);
   reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
@@ -586,7 +608,8 @@ merge, or reorder them freely.
 - [[Ben Hadad (of Elisha's time)]] — *gathered all his army, and went up and besieged Samaria* (6:24); not named when
   his army flees (7:6–7); sick in Damascus, inquires of Yahweh, dies (8:7–15)
 - [[Hazael]] — sent with forty camels' burden; *who is but a dog*; told he will be king; *reigned in his place*
-  (8:8–15); *Hazael king of Syria*, at war with Joram and Ahaziah at Ramoth Gilead (8:28–29)
+  (8:8–15); *Hazael king of Syria*, at war with Joram and Ahaziah at Ramoth Gilead (8:28–29); against whom Israel keeps
+  Ramoth Gilead (9:14–15)
 - [[Two Mothers (of Elisha's time)]] — *Help, my lord, O king!*; the boiled son and the hidden one (6:26–29)
 - [[King's Captain (at Samaria)]] — *on whose hand the king leaned*; *if Yahweh made windows in heaven* (7:2); trampled
   in the gate (7:17–20)
@@ -596,16 +619,22 @@ merge, or reorder them freely.
 - [[Jehoshaphat (son of Asa)]] — *I am as you are* (3:7); *Jehoshaphat being king of Judah then* (8:16)
 - [[Athaliah (daughter of Ahab)]] — *Ahab's daughter*, Jehoram of Judah's wife (8:18); *Athaliah the daughter of
   Omri*, Ahaziah's mother (8:26)
-- [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24); one year; *son-in-law of Ahab's
-  house*; with Joram at Ramoth Gilead, and down to Jezreel to see him (8:25–29)
+- [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24); one year; *son-in-law of Ahab's house*;
+  with Joram at Ramoth Gilead, and down to Jezreel to see him (8:25–29); flees, is struck at the ascent of Gur, dies at
+  Megiddo; *the eleventh year* (9:16–29)
 - [[Omri (king of Israel)]] — *Athaliah the daughter of Omri king of Israel* (8:26)
 - [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24)
 - [[Jehu (son of Nimshi)]] — *To which of us all?*; anointed in an inner room at Ramoth Gilead; charged to strike Ahab's
-  house; *Jehu is king* (9:2–13)
+  house; *Jehu is king* (9:2–13); conspires; *he drives furiously*; *What peace?*; shoots Joram; *Strike him also*
+  (9:14–27)
 - [[The Young Prophet (at Ramoth Gilead)]] — *the young man, even the young man, the prophet*; pours the oil, speaks the
   oracle, and flees; *this mad fellow* (9:1–11)
-- [[Ahab (son of Omri)]] — *your master Ahab's house*; *the whole house of Ahab will perish* (9:7–9)
-- [[Jezebel (daughter of Ethbaal)]] — *at the hand of Jezebel*; *the dogs will eat Jezebel* (9:7, 10)
+- [[Ahab (son of Omri)]] — *your master Ahab's house*; *the whole house of Ahab will perish* (9:7–9); *when you and I
+  rode together after Ahab his father* (9:25)
+- [[Jezebel (daughter of Ethbaal)]] — *at the hand of Jezebel*; *the dogs will eat Jezebel* (9:7, 10); *the prostitution
+  of your mother Jezebel and her witchcraft* (9:22)
+- [[Bidkar]] — *Bidkar his captain*, who rode with Jehu behind Ahab (9:25)
+- [[Naboth the Jezreelite]] — *the blood of Naboth, and the blood of his sons*; his plot (9:21–26)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
@@ -632,8 +661,14 @@ merge, or reorder them freely.
 - [[The Land of the Philistines]] — where the Shunammite sojourns seven years (8:2–3)
 - [[Zair]] — where Jehoram crosses against Edom (8:21)
 - [[Libnah (city)]] — revolts *at the same time* (8:22)
-- [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26)
-- [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13)
+- [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26); Ahaziah
+  carried there dead (9:28)
+- [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13);
+  *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
-  Jezreel* (9:10)
-- [[Zion]] — *David's city*, where Jehoram is buried (8:24)
+  Jezreel* (9:10); the watchman on the tower; Naboth's land, where Joram is shot (9:15–26)
+- [[Zion]] — *David's city*, where Jehoram is buried (8:24); Ahaziah buried *in David's city* (9:28)
+- [[The Garden House]] — *the way of the garden house*, Ahaziah's flight (9:27)
+- [[The Ascent of Gur]] — where Ahaziah is struck (9:27)
+- [[Ibleam]] — *which is by Ibleam* (9:27)
+- [[Megiddo]] — *He fled to Megiddo, and died there* (9:27)

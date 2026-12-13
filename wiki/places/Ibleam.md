@@ -18,12 +18,22 @@ notice records forced labor without complete removal (12–13).
 
 Source: stored WEB Joshua 17:1–13.
 
+### *The ascent of Gur, which is by Ibleam* — 2 Kings 9:27
+
+Ahaziah of Judah, fleeing from Jehu, is struck *at the ascent of Gur, which is by Ibleam* (9:27); Ibleam is the landmark
+by which the unknown ascent is placed. He dies at Megiddo, the other of Manasseh's undriven cities named with it (Joshua
+17:11; Judges 1:27). See [[Jehu Kills Joram and Ahaziah]] and [[The Ascent of Gur]]. Source: stored WEB Joshua 17:11;
+Judges 1:27; 2 Kings 9:27.
+
 ## Appears in
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:27; *the ascent of Gur, which is by Ibleam*.
 
 ## Related places
 - [[Dor]] · [[Taanach]] · [[Megiddo]]
+- [[The Ascent of Gur]] — *which is by Ibleam* (2 Kings 9:27) · [[The Garden House]] — the road Ahaziah fled by (9:27)
 
 ## Events here
 - Allotment described in [[The Inheritance of Manasseh]].
+- Ahaziah of Judah struck nearby, at the ascent of Gur — 2 Kings 9:27, [[Jehu Kills Joram and Ahaziah]]

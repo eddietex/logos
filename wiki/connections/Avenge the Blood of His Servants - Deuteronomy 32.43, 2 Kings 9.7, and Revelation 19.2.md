@@ -50,3 +50,12 @@ has Yahweh visit Jezreel's blood on his house.
 Sources: stored WEB Deuteronomy 32:43; 2 Kings 9:7, 22; 10:30. WEB Hosea 1:4; Revelation 2:20; 6:10; 19:1–2 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: lemmas
 5358, 1818, and 5650 together only Deuteronomy 32:43; 2 Kings 9:7.
+
+### 2 Kings 9:26 now ingested — Naboth's blood
+
+The oracle over Jehu named *the blood of my servants the prophets, and the blood of all the servants of Yahweh, at the
+hand of Jezebel* (9:7). When Jehu throws Joram's body on Naboth's plot, the blood he names is Naboth's: *Surely I have
+seen yesterday the blood of Naboth, and the blood of his sons* (9:26). The verb is *šillēm*, *repay*, not *nāqam*. The
+two accounts of whose blood is avenged, recorded on [[Jehu Anointed King]], now stand a chapter apart; Kings does not
+join them. See [[Jehu Kills Joram and Ahaziah]]. Source: stored WEB 2 Kings 9:7, 26. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

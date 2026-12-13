@@ -49,6 +49,15 @@ drive out … the inhabitants of Megiddo* (Judges 1:27); in 1 Kings 4:12 it is i
 builds it. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 12:21; Judges 1:27; 1 Kings
 4:12; 9:15.
 
+### *He fled to Megiddo, and died there* — 2 Kings 9:27
+
+Ahaziah king of Judah, struck in his chariot *at the ascent of Gur, which is by Ibleam*, *fled to Megiddo, and died
+there*, and *his servants carried him in a chariot to Jerusalem* (9:27–28). Kings will use the same words for Josiah,
+killed *at Megiddo* by Pharaoh Necoh and carried home dead (23:29–30): the two kings of Judah who die here. See
+[[Jehu Kills Joram and Ahaziah]] and
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB 2 Kings
+9:27–28; 23:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
@@ -56,12 +65,16 @@ builds it. See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB
 - [[The Song of Deborah]] — Judges 5:19; *by the waters of Megiddo*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15; built by the levy.
+- [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:27; *He fled to Megiddo, and died there*.
+- [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
 
 ## Related places
 - [[Taanach]] — paired with it in the list (12:21) and in 17:11.
+- [[Ibleam]] and [[The Ascent of Gur]] — where Ahaziah is struck before he reaches it (2 Kings 9:27)
 
 ## Events here
 - Its king is struck (12:21); no account of the battle is given.
 - The battle of the kings of Canaan nearby (Judges 5:19).
 - In Solomon's fifth provisioning district — 1 Kings 4:12
 - Built by Solomon's levy — 1 Kings 9:15, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Ahaziah of Judah dies here after Jehu's men strike him — 2 Kings 9:27, [[Jehu Kills Joram and Ahaziah]]
