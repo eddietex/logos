@@ -911,7 +911,7 @@ of Naboth the Jezreelite* and quoting *I will repay you in this plot of ground* 
 The sentence on [[Gehazi]] matches the offense: he took what was Naaman's, and Naaman's leprosy goes with it,
 *to you and to your offspring forever*. *Dāḇaq*, *cling*, with a disease is otherwise only Deuteronomy's curses on a
 disobedient Israel (28:21, 60). The offspring clause extends the sentence past the man; Kings records no children of his
-and no end, and at 8:4–5 he is at the king's court (the order of events is not stated). The text gives the cause
+and no end, and at 8:4–5 he is at the king's court (the order of events is not stated; see [[The Shunammite's Land Restored]]). The text gives the cause
 plainly here, unlike the leprosy of Leviticus 13–14, which has none. See [[Gehazi's Greed]] and
 [[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]. Source: stored WEB Deuteronomy 28:21, 60;
 2 Kings 5:27; 8:4–5. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.

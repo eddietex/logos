@@ -294,6 +294,23 @@ the king came down to him* bears on the speaker of 6:33, left open. See
 [[Do You Stand Still - Judges 18.9, 1 Kings 22.3, and 2 Kings 7.9]], and
 [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]].
 
+[[The Shunammite's Land Restored]] (8:1–6) closes the woman's story and the run of Elisha stories before Damascus. It
+steps back in time: [[Elisha]] *had spoken* to the woman *whose son he had restored to life*, *Yahweh has called for a
+famine. It will also come on the land for seven years* — the call of Psalm 105:16 and the seven years of Joseph's Egypt,
+in the WLC together only here — and told her to *stay for a while wherever you can* (8:1). She sojourns seven years *in
+the land of the Philistines*, where only Abraham is said to have sojourned before her (Genesis 21:34), and comes back
+*to beg the king for her house and for her land* (8:2–3) — *ṣāʿaq*, the cry of the mother on the wall (6:26), from the
+woman who once declined a word to the king (4:13). She arrives as [[Gehazi]] is telling the king, very likely
+[[Jehoram (son of Ahab)]], *all the great things that Elisha has done* — words otherwise said only of God — *and behold,
+the woman*: *this is the woman, and this is her son, whom Elisha restored to life* (8:4–5). The king hears her and has an
+officer *restore all that was hers, and all the fruits of the field since the day that she left the land* (8:6), as
+David restored Saul's land to Mephibosheth (2 Samuel 9:7). Whether the scene comes before or after Gehazi's leprosy
+(5:27) is not stated, and is left open. See
+[[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]],
+[[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]],
+[[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]], and
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -334,7 +351,7 @@ merge, or reorder them freely.
 - [x] [[The Blinded Arameans]] — 2 Kings 6:8–23
 - [x] [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2
 - [x] [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–20
-- [ ] The Shunammite's Land Restored — 2 Kings 8:1–6
+- [x] [[The Shunammite's Land Restored]] — 2 Kings 8:1–6
 - [ ] Hazael Kills Ben Hadad — 2 Kings 8:7–15
 - [ ] Jehoram King of Judah — 2 Kings 8:16–24
 - [ ] Ahaziah King of Judah — 2 Kings 8:25–29
@@ -385,16 +402,17 @@ merge, or reorder them freely.
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
   spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26); *the words that you speak in your bedroom* (6:12);
   *the sound of his master's feet*; *Tomorrow about this time* (6:32–7:1); *according to Yahweh's word*; *as the man of
-  God had said* (7:16–20)
+  God had said* (7:16–20); a seven-year famine foretold; *according to the man of God's word* (8:1–2)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
   not strike them* (6:22)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
-  son* (1:9, 11, 17–18); *If Yahweh doesn't help you, where could I get help for you?* (6:27)
+  son* (1:9, 11, 17–18); *If Yahweh doesn't help you, where could I get help for you?* (6:27); *Restore all that was
+  hers* (8:6)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16)
-- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6)
+- [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6); *all the great things that Elisha has done* (8:4)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
   master! For it was borrowed* (6:5)
@@ -407,14 +425,15 @@ merge, or reorder them freely.
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
 - [[Holiness]] — *a holy man of God* (4:9)
 - [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35); *there is death in the pot!* (4:40); *if they kill us, we
-  will only die* (7:4)
+  will only die* (7:4); *how he had restored to life him who was dead* (8:5)
 - [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33); *Yahweh, please open his eyes*; *strike this
   people with blindness* (6:17–20)
 - [[Mourning and Lament]] — *her soul is troubled within her* (4:27); torn clothes over *sackcloth underneath on his
   body* (6:30)
 - [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
   twenty loaves for a hundred men, *and had some left over* (4:42–44); a donkey's head for eighty pieces of silver;
-  flour for a shekel *tomorrow* (6:25; 7:1), and sold so (7:16)
+  flour for a shekel *tomorrow* (6:25; 7:1), and sold so (7:16); *Yahweh has called for a famine … for seven years*;
+  *all the fruits of the field* restored (8:1, 6)
 - [[Festivals and First Fruits]] — *bread of the first fruits*, brought to the man of God and given to the people (4:42)
 - [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14); *a leper, as white
   as snow* (5:27); four lepers at the gate (7:3)
@@ -434,6 +453,9 @@ merge, or reorder them freely.
 - [[Hope]] — *Why should I wait for Yahweh any longer?* (6:33)
 - [[Faith]] — *if Yahweh made windows in heaven, could this thing be?* (7:2); *They know that we are hungry* (7:12)
 - [[Guilt and Conscience]] — *We aren't doing right … punishment will overtake us* (7:9)
+- [[Land and Sojourning]] — *stay for a while wherever you can*; seven years in the land of the Philistines; *her house
+  and … her land* (8:1–6)
+- [[Providence]] — *as he was telling … behold, the woman* (8:5)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -446,14 +468,16 @@ merge, or reorder them freely.
   away the pillar of Baal (3:1–3); very likely *the king of Israel*, not named, who tears his clothes, *Am I God?* (5:7),
   and who asks *My father, shall I strike them?* and feasts the Syrians (6:21–23); hears the mothers' case on the wall,
   wears sackcloth beneath, and swears against Elisha's head (6:26–31); suspects an ambush, *Go and see*; sets the
-  captain over the gate (7:12–17)
+  captain over the gate (7:12–17); asks Gehazi for Elisha's *great things*, hears the Shunammite, and restores her land
+  (8:4–6)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
   in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
   you?* (5:26); *I will go*; *Where did it fall?*; makes the iron float (6:3–7); warns the king; *Don't be afraid*; prays for sight and
   blindness; *Set bread and water before them* (6:9–22); *this son of a murderer*; *Tomorrow about this time*; *you
-  will see it with your eyes, but will not eat of it* (6:32–7:2); the word fulfilled in his absence (7:16–20)
+  will see it with your eyes, but will not eat of it* (6:32–7:2); the word fulfilled in his absence (7:16–20); warns the
+  Shunammite of seven years of famine; his *great things* told to the king (8:1–5)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
@@ -461,11 +485,14 @@ merge, or reorder them freely.
   sitting before Elisha at Gilgal in the famine, and fed (4:38–41); very likely the hundred men fed (4:43–44); two
   invented by Gehazi (5:22); their place *too small*; beams cut at the Jordan; the borrowed iron (6:1–7)
 - [[Shunammite Woman (of Elisha's time)]] — *a prominent woman*; the roof room; *I dwell among my own people*; *Did I
-  ask you for a son?*; *I will not leave you* (4:8–37)
+  ask you for a son?*; *I will not leave you* (4:8–37); sojourns seven years in the land of the Philistines; cries to
+  the king for her house and land, and has all restored (8:1–6)
 - [[Gehazi]] — Elisha's servant, first named; *she has no son*; the staff that does not wake the child (4:12–36);
   very likely the unnamed servant who sets on the pot (4:38), and who asks *What, should I set this before a hundred
-  men?* (4:43); runs after Naaman, takes two talents by a lie, and goes out *a leper, as white as snow* (5:20–27)
-- [[Shunammite's Son]] — promised, born, dead on his mother's knees, and raised (4:16–37)
+  men?* (4:43); runs after Naaman, takes two talents by a lie, and goes out *a leper, as white as snow* (5:20–27); tells the king *all the great things that Elisha has done*, and
+  speaks for the Shunammite (8:4–5)
+- [[Shunammite's Son]] — promised, born, dead on his mother's knees, and raised (4:16–37); *this is her son, whom Elisha
+  restored to life* (8:5)
 - [[Naaman the Syrian]] — *captain of the army of the king of Syria … but he was a leper*; healed in the Jordan; *See
   now, I know* (5:1–19); gets down from his chariot for Gehazi, and gives him two talents (5:21–23)
 - [[Israelite Maiden (of Naaman's house)]] — *a little maiden*, captive; *the prophet who is in Samaria* (5:2–4)
@@ -490,7 +517,7 @@ merge, or reorder them freely.
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
 - [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
-- [[Shunem]] — where Elisha turns in to eat bread (4:8)
+- [[Shunem]] — where Elisha turns in to eat bread (4:8); the Shunammite's house and field, restored (8:3–6)
 - [[Carmel (mountain)]] — where the Shunammite finds the man of God (4:25)
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
@@ -504,3 +531,4 @@ merge, or reorder them freely.
 - [[House of Rimmon]] — where the king of Syria worships (5:18)
 - [[The Hill Country of Ephraim]] — where Gehazi's invented young men came from (5:22)
 - [[Egypt]] — *the kings of the Egyptians*, imagined (7:6)
+- [[The Land of the Philistines]] — where the Shunammite sojourns seven years (8:2–3)

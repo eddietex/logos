@@ -44,3 +44,12 @@ Source: stored WEB Deuteronomy 32:39; 1 Samuel 2:6; 2 Samuel 8:2; 2 Kings 5:7–
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: hiphil of 4191 with piel or hiphil of 2421 in one verse only Deuteronomy 32:39; 1 Samuel 2:6; 2 Samuel
 8:2; 2 Kings 5:7; 7:4; Ezekiel 13:19.
+
+### *Whose son he had restored to life* — 2 Kings 8:1, 5
+
+The hiphil of *ḥāyâ* comes back three chapters after the king's *Am I God, to kill and to make alive?* (5:7), in the
+clause that names the Shunammite, *the woman whose son he had restored to life* (8:1, 5), and in Gehazi's account to a
+king of Israel of *how he had restored to life him who was dead* (8:5). In Kings the hiphil is only in these verses; with
+*hammēṯ*, *the dead*, as its object it is in the WLC only at 8:5. What the king disclaimed for himself is told to a king
+as the prophet's deed. See [[The Shunammite's Land Restored]]. Source: stored WEB 2 Kings 5:7; 8:1–5. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.

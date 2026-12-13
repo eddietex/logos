@@ -415,6 +415,15 @@ here the enemy is made to hear them. The text does not say whether there was any
 stands alone as the subject, the only time in 2 Kings before 19:23. See [[The Lepers and the Lifting of the Siege]] and
 [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *All the great things that Elisha has done* — 2 Kings 8:4
+
+The king asks Gehazi, *Please tell me all the great things that Elisha has done* (8:4). *Gəḏōlôṯ*, *great things*,
+standing alone as the object of *ʿāśâ* is in seven verses of the WLC, and in the other six it is God who does them
+(Deuteronomy 10:21; Job 5:9; 9:10; 37:5; Psalm 71:19; 106:21). The wonders of chapters 2–7 are now a story told at court,
+and the one the servant is telling — the raising of the dead — is proved by the boy who walks in. See
+[[The Shunammite's Land Restored]]. Source: stored WEB Deuteronomy 10:21; Job 5:9; 9:10; 37:5; 2 Kings 8:4–5. WEB Psalm
+71:19; 106:21 checked at bible-api.com, 2026-12-12. Hebrew WLC, 2026-12-12.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -546,6 +555,7 @@ stands alone as the subject, the only time in 2 Kings before 19:23. See [[The Le
 - [[The Blinded Arameans]] — 2 Kings 6:17–20; the mountain full of horses and chariots of fire; the army blinded and its
   eyes opened.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6; *the Lord had made the army of the Syrians to hear the sound of chariots*.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:4; *all the great things that Elisha has done*.
 
 ## Related themes
 

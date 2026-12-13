@@ -115,6 +115,17 @@ is the Mediterranean as the western limit of the promised border. See [[The Ange
 WLC 5:1). The land that pressed on Saul and David is now one edge of Solomon's rule; [[Gaza]] is its corner (4:24). See
 [[From the River of Egypt to the Euphrates]]. Source: stored WEB 1 Kings 4:21, 24.
 
+### *She lived in the land of the Philistines for seven years* — 2 Kings 8:2–3
+
+Warned by Elisha of a seven-year famine and told to *stay for a while wherever you can*, the Shunammite *went with her
+household, and lived in the land of the Philistines for seven years* (8:2), and *at the end of seven years … returned from
+the land of the Philistines* (8:3). *Gûr*, *sojourn*, with the Philistines is in the WLC only here and in *Abraham lived as
+a foreigner in the land of the Philistines many days* (Genesis 21:34); Isaac too went to the Philistine king at Gerar in a
+famine (Genesis 26:1). The coastal plain was the near refuge from a famine in the hills. The text says nothing of her
+life there. See [[The Shunammite's Land Restored]] and
+[[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]. Source: stored WEB Genesis 21:34;
+26:1; 2 Kings 8:1–3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:1; *the bridle of the mother city* taken *out of the hand of the
@@ -145,6 +156,7 @@ WLC 5:1). The land that pressed on Saul and David is now one edge of Solomon's r
 - [[The Ark Among the Philistines]] — 1 Samuel 5:1–12; the ark in Ashdod, Gath, and Ekron.
 - [[The Ark Returns to Israel]] — 1 Samuel 6:1–18; the seven months end; the trespass offering for the five lordships.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:21; the western limit of Solomon's rule.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:2–3; where the Shunammite sojourns seven years in the famine.
 
 ## Related places
 
@@ -183,3 +195,5 @@ WLC 5:1). The land that pressed on Saul and David is now one edge of Solomon's r
 - The news of Saul's death sent round it, *to the house of their idols, and to the people* —
   1 Samuel 31:9, [[The Death of Saul and His Sons]]
 - A limit of Solomon's dominion — 1 Kings 4:21
+- The Shunammite and her household sojourn here seven years in a famine, at Elisha's word — 2 Kings 8:2–3,
+  [[The Shunammite's Land Restored]]

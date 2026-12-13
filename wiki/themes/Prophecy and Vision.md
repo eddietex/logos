@@ -714,6 +714,16 @@ prophecy and the exchange in full (7:18–19) and closes *It happened like that 
 the prophet, *if the thing … happen* (18:22), shown in detail. See
 [[The Lepers and the Lifting of the Siege]] and [[You Will See It with Your Eyes - Deuteronomy 34.4 and 2 Kings 7.2, 19]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *According to the man of God's word* — 2 Kings 8:1–2
+
+A prophecy given privately, for one household's sake. Elisha tells the Shunammite *Yahweh has called for a famine. It
+will also come on the land for seven years* (8:1); she *did according to the man of God's word* (8:2), the phrase of
+Naaman's obedience (5:14), and lives through it abroad. Joseph's seven years were foretold to a king and prepared for by
+a nation (Genesis 41); this one is foretold to a woman, and the provision is the warning. The fulfilment is not
+narrated; *at the end of seven years* she returns (8:3). See [[The Shunammite's Land Restored]] and
+[[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]. Source: stored WEB Genesis 41; 2 Kings
+5:14; 8:1–3.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1025,6 +1035,7 @@ the prophet, *if the thing … happen* (18:22), shown in detail. See
 - [[Famine in Besieged Samaria]] — 2 Kings 6:32–7:2; the sound of the master's feet; *Hear Yahweh's word*; flour for a shekel
   *tomorrow*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:16–20; *according to Yahweh's word*; *as the man of God had said*; the word repeated in full.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:1–2; the seven-year famine foretold; *according to the man of God's word*.
 
 ## Related themes
 

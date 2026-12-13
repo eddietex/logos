@@ -56,7 +56,7 @@ men (7:3, 8), and Azariah (15:5). The law has the leper *dwell alone. Outside of
 the phrase of 1 Kings 22:10, where the kings of Israel and Judah sat on thrones *at the entrance of the gate of Samaria*
 — the same gate, if it is the same city's, now held by four men no one will let in. Who they were, the text does not
 say; a rabbinic tradition (Babylonian Talmud, Sotah 47a) makes them Gehazi and his sons (reported, not adopted; Gehazi
-speaks with the king at 8:4–5, ahead). See [[Who Is Put Out of the Camp - Numbers 5 and the Purity Laws]],
+speaks with the king at 8:4–5, in [[The Shunammite's Land Restored]]). See [[Who Is Put Out of the Camp - Numbers 5 and the Purity Laws]],
 [[Outside the Camp and Back Again - Leviticus 13 and 14]], and [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]].
 
 **Why do we sit here until we die? (7:3–4).** *Mâ ʾănaḥnû yōšəḇîm pōh ʿaḏ-mōṯnû*. The reasoning is laid out as three

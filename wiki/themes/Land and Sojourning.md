@@ -1319,6 +1319,20 @@ possession* (*yāraš*), the verb of the conquest, and Yahweh's question joins i
 taken possession?* (21:15–19). See [[Naboth's Vineyard]] and [[The Land Is Mine - Pharaoh's Freehold and the Jubilee]].
 Source: stored WEB Leviticus 25:23; Numbers 36:7; Deuteronomy 11:10; 1 Kings 21:1–19. Hebrew WLC, 2026-12-12.
 
+### *Stay for a while wherever you can* — 2 Kings 8:1–6
+
+*Gûrî baʾăšer tāḡûrî*, *sojourn wherever you sojourn* (8:1): the Shunammite is sent abroad by a prophet in a famine, as
+Abram, Jacob's sons, and Elimelech went (Genesis 12:10; 47:4; Ruth 1:1), and lives *in the land of the Philistines* seven
+years, where only Abraham had sojourned before (Genesis 21:34). Coming back, she cannot simply walk onto her land; she
+goes *to beg the king for her house and for her land* (8:3). The king's answer counts the land as hers the whole time —
+*Restore all that was hers, and all the fruits of the field since the day that she left the land, even until now* (8:6)
+— as David restored Saul's field to Mephibosheth (2 Samuel 9:7) and Nehemiah's nobles the mortgaged fields of the poor
+(Nehemiah 5:11). The land is not forfeited by leaving it for a famine. See [[The Shunammite's Land Restored]],
+[[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]], and
+[[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]. Source: stored WEB Genesis 12:10; 21:34;
+47:4; Ruth 1:1; 2 Samuel 9:7; 2 Kings 8:1–6. WEB Nehemiah 5:11 checked at bible-api.com, 2026-12-12. Hebrew WLC,
+2026-12-12.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1825,6 +1839,7 @@ Source: stored WEB Leviticus 25:23; Numbers 36:7; Deuteronomy 11:10; 1 Kings 21:
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; *one of the settlers* (*tôšāḇ*) *of Gilead*.
 - [[Naboth's Vineyard]] — 1 Kings 21:3, 15–19; *the inheritance of my fathers*; *Have you killed and also taken
   possession?*
+- [[The Shunammite's Land Restored]] — 2 Kings 8:1–6; *stay for a while wherever you can*; seven years among the Philistines; *Restore all that was hers*.
 
 ## Related themes
 

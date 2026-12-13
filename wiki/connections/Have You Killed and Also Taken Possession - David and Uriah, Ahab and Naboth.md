@@ -58,3 +58,12 @@ but not whether it falls. See [[Ahab (son of Omri)]], [[David]], [[Naboth the Je
 
 Sources: stored WEB 1 Samuel 8:14; 2 Samuel 11:14–17; 12:1–18; 1 Kings 21:1–29. WEB 2 Kings 9:25–26 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
+### A king of Ahab's house gives a field back — 2 Kings 8:1–6
+
+In 2 Kings 8:3–6 a woman returns from seven years abroad *to beg the king for her house and for her land*, and the king,
+very likely Ahab's son Jehoram, orders *Restore all that was hers, and all the fruits of the field since the day that she
+left the land* (8:6). Kings does not set it beside Naboth's vineyard, and the wiki records the contrast without making
+it the point of either story. See [[The Shunammite's Land Restored]] and
+[[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]. Source: stored WEB 1 Kings 21:16, 19; 2 Kings
+8:3–6.

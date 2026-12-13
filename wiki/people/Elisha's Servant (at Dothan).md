@@ -10,7 +10,7 @@ tags: [person]
 The unnamed young man with [[Elisha]] at [[Dothan]] when the Syrian army surrounds the town: *the servant of the man of
 God*, *məšārēṯ ʾîš-hāʾĕlōhîm* (2 Kings 6:15), *his young man*, *naʿărô* (6:15), and *the young man*, *hannaʿar* (6:17).
 The text does not name him. [[Gehazi]], the servant named in 4:12–5:25, has just gone out from Elisha's presence *a
-leper, as white as snow* (5:27), and is next seen talking with the king (8:4–5); whether this young man is Gehazi, a
+leper, as white as snow* (5:27), and is next seen talking with the king (8:4–5, [[The Shunammite's Land Restored]]); whether this young man is Gehazi, a
 successor, or the unnamed servant of 4:43, the text does not say, and the wiki gives him his own page, qualified by
 the place he appears, after [[Elijah's Servant]] and the schema's rule for unnamed figures.
 

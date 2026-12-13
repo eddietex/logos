@@ -55,3 +55,11 @@ indifference to merit. The three uses are reported side by side; the wiki does n
 Sources: stored WEB 1 Samuel 6:9; 20:26; Ruth 2:3–4, 20; Ecclesiastes 2:14–15; 3:19; 9:2–3, 11. Hebrew and
 lemma search from the Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-17, files `Gen` through
 `2Kgs`, `Ruth`, `Ps`, and `Eccl`.
+
+### *And behold* without *miqreh* — 2 Kings 8:5
+
+2 Kings 8:5 tells a timing as exact as Ruth's and gives it no word at all. As Gehazi is telling the king how Elisha
+raised the Shunammite's son, *behold, the woman, whose son he had restored to life, begged the king for her house and
+for her land* (8:5). Ruth's arrival at Boaz's field is *miqreh*, and Boaz's arrival is *wəhinnēh* (Ruth 2:3–4); Kings has
+only the *wəhinnēh*. Neither text names God as the cause. See [[The Shunammite's Land Restored]] and [[Providence]].
+Source: stored WEB Ruth 2:3–4; 2 Kings 8:4–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

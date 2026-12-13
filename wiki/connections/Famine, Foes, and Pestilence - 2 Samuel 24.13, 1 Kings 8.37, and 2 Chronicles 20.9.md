@@ -49,3 +49,12 @@ Sources: stored WEB 2 Samuel 24:13–14; Leviticus 26:25–26. 1 Chronicles 21:1
 Jeremiah 14:12 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures morphhb),
 files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, `Eccl`, `Isa`, `Jer`, `Lam`, `Ezek`,
 `Hos`, `Amos`, `Mic`, `Nah`, and `Zeph`, 2026-12-10; occurrence claims cover those files only.
+
+### Seven years of famine again — 2 Kings 8:1
+
+Gad's *seven years of famine* (2 Samuel 24:13) has one other match outside Joseph's Egypt: Elisha's word to the
+Shunammite, *Yahweh has called for a famine. It will also come on the land for seven years* (2 Kings 8:1). *Seven years*
+with *famine* is in six verses of the WLC — Genesis 41:27, 30, 36, 54; 2 Samuel 24:13; 2 Kings 8:1. The Chronicler's
+*three years* (1 Chronicles 21:12) is not affected. See [[The Shunammite's Land Restored]] and
+[[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]. Source: stored WEB Genesis 41; 2 Samuel
+24:13; 2 Kings 8:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

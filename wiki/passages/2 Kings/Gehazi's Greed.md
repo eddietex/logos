@@ -137,7 +137,7 @@ his master and goes *out from before* him. *Məṣōrāʿ* with *kaššāleg* is
 
 **Gehazi after this.** The sentence reaches *your offspring forever*; Kings records no children and no end for him. At
 8:4–5 *Gehazi the servant of the man of God* is talking with the king of Israel, telling *all the great things that
-Elisha has done*, when the Shunammite walks in. The text does not say whether that conversation is before or after
+Elisha has done*, when the Shunammite walks in ([[The Shunammite's Land Restored]]). The text does not say whether that conversation is before or after
 5:27 in time. That it comes earlier, since the Elisha stories are not in strict order; or that a leper might speak with a
 king outside the city; or that his leprosy shows him spared further exclusion — are all readings (reported, none
 adopted). The four lepers at Samaria's gate (7:3) show that *ṣāraʿaṯ* kept people outside the city in this period.

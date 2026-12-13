@@ -31,7 +31,7 @@ saw: *no man there, not even a man's voice, but the horses tied, and the donkeys
 
 Who they were, the text does not say. A rabbinic tradition (Babylonian Talmud, Sotah 47a) identifies them with
 [[Gehazi]] and his sons, under the curse *to you and to your offspring forever* (5:27; reported, not adopted). Against it
-in the text as it stands, Gehazi talks with the king in the next chapter (8:4–5); the wiki records the tradition and
+in the text as it stands, Gehazi talks with the king in the next chapter (8:4–5, [[The Shunammite's Land Restored]]); the wiki records the tradition and
 does not file them on his page. Jesus' *many lepers … in Israel in the time of Elisha the prophet* (Luke 4:27) names
 Naaman as the only one cleansed; these four were not. See [[The Lepers and the Lifting of the Siege]],
 [[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]],

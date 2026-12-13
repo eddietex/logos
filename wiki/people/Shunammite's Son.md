@@ -27,8 +27,9 @@ His mother is told *Take up your son*, and carries him out (4:36–37).
 
 He is the second person in Scripture brought back from death, after the widow of Zarephath's son (1 Kings 17:17–24),
 and before the man thrown into Elisha's tomb (2 Kings 13:21). As with the first, it is a return to this life; at 8:5
-he is alive and standing with his mother before the king, *this is her son, whom Elisha restored to life* (stored WEB,
-not yet ingested). The cause of his death is not given; sunstroke is commonly suggested (reported, not adopted). See
+he is alive and standing with his mother before the king, *this is her son, whom Elisha restored to life*, the proof of
+the story Gehazi is telling — see [[The Shunammite's Land Restored]]. He has gone with her into the land of the
+Philistines for seven years (8:1–2), and is not said to speak there either. The cause of his death is not given; sunstroke is commonly suggested (reported, not adopted). See
 [[The Shunammite's Son]], [[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]],
 [[If Two Lie Together - 1 Kings 1.2, 2 Kings 4.34, and Ecclesiastes 4.11]], and
 [[The Hope of Resurrection in the Old Testament]]. Source: stored WEB Genesis 21:2; 1 Kings 17:17–24; 2 Kings 4:14–37;
@@ -42,6 +43,9 @@ not yet ingested). The cause of his death is not given; sunstroke is commonly su
 - *My head! My head!* in the harvest field; dies on his mother's knees at noon — 2 Kings 4:18–20
 - Laid on the man of God's bed; the staff on his face, and no voice — 2 Kings 4:21, 31
 - Warmed, sneezes seven times, opens his eyes; given back to his mother — 2 Kings 4:34–37
+- Goes with his mother's household to the land of the Philistines for seven years — 2 Kings 8:1–2,
+  [[The Shunammite's Land Restored]]
+- Presented to the king: *this is the woman, and this is her son, whom Elisha restored to life* — 2 Kings 8:5
 
 ## Appears in
 
@@ -52,6 +56,7 @@ not yet ingested). The cause of his death is not given; sunstroke is commonly su
 - [[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]]
 - [[He Gave Him to His Mother - 1 Kings 17.23 and Luke 7.15]]
 - [[The Hope of Resurrection in the Old Testament]]
+- [[The Shunammite's Land Restored]] — 2 Kings 8:5; *this is her son, whom Elisha restored to life*.
 
 ## Related people
 

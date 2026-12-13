@@ -418,6 +418,19 @@ was sold for a shekel, and two measures of barley for a shekel, according to Yah
 plunder, by a sound Yahweh made the besiegers hear (7:6), and the man who said it could not happen sees it and does not
 eat (7:17–20). See [[The Lepers and the Lifting of the Siege]] and [[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *Yahweh has called for a famine … for seven years* — 2 Kings 8:1–6
+
+A famine announced ahead and lived through abroad. Elisha tells the Shunammite *Yahweh has called for a famine. It will
+also come on the land for seven years*, and to *stay for a while wherever you can* (8:1). *Qārāʾ* with *rāʿāḇ* is the
+psalm's word for Joseph's famine, *He called for a famine on the land* (Psalm 105:16), and *seven years* of famine are
+Joseph's (Genesis 41:27–54) and Gad's first offer to David (2 Samuel 24:13); only here are the two together in the WLC.
+Joseph's warning filled Egypt's storehouses; Elisha's sends one household to the land of the Philistines. When she comes
+back the king restores her field *and all the fruits of the field since the day that she left the land* (8:6) — seven
+years' yield the famine did not take. See [[The Shunammite's Land Restored]],
+[[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]], and
+[[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]. Source: stored WEB Genesis
+41:27–54; 2 Samuel 24:13; 2 Kings 8:1–6. WEB Psalm 105:16 checked at bible-api.com, 2026-12-12. Hebrew WLC, 2026-12-12.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -531,6 +544,7 @@ eat (7:17–20). See [[The Lepers and the Lifting of the Siege]] and [[Stay and 
 - [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2; *a donkey's head … for eighty pieces of silver*; *So we boiled my son*; *a seah of
   fine flour … for a shekel*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:4, 16; *the famine is in the city*; flour and barley for a shekel *according to Yahweh's word*.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:1–2, 6; *Yahweh has called for a famine … seven years*; *all the fruits of the field* restored.
 
 ## Related themes
 

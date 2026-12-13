@@ -61,12 +61,32 @@ is with the reapers when the boy cries out (4:18–19); sends him home; and asks
 It is not a new moon or a Sabbath* (4:23). He is not told the boy is dead, and is not in the rest of the story. At 8:1–6
 she goes into exile *with her household*, and he is not mentioned.
 
-### Ahead — not yet ingested
+### *Restore all that was hers* — 2 Kings 8:1–6
 
-Elisha warns her of a seven-year famine; she lives in the land of the Philistines, returns *to beg the king for her
-house and for her land*, and arrives while Gehazi is telling the king how Elisha *restored to life him who was dead*;
-the king restores *all that was hers, and all the fruits of the field* (2 Kings 8:1–6, stored WEB). Her refusal at 4:13,
-*I dwell among my own people*, is answered there.
+Her last appearance, told by stepping back: *Now Elisha had spoken to the woman whose son he had restored to life* —
+the clause that names her three times in six verses (8:1, 5). He tells her *Arise, and go, you and your household, and
+stay for a while wherever you can; for Yahweh has called for a famine. It will also come on the land for seven years*
+(8:1). *Gûr*, *sojourn*, with *famine* is Abram's, Jacob's sons', and Elimelech's verb (Genesis 12:10; 47:4; Ruth 1:1);
+but she alone is sent by a prophet, and left to choose the place. She *did according to the man of God's word* — the
+words of Naaman's obedience (5:14) — and *lived in the land of the Philistines for seven years* (8:2), where only Abraham
+is said to have sojourned before (Genesis 21:34). Her husband is not mentioned; the house and the field are *hers*
+(8:3, 5). That she was by now a widow is a common inference (reported, not adopted).
+
+*At the end of seven years* she returns and goes out *to beg the king for her house and for her land* — *liṣʿōq*, *to
+cry out*, the verb of the mother on the wall who cried *Help, my lord, O king!* (6:26). Who had her land, the text does
+not say. The woman who told Elisha *I dwell among my own people* (4:13), declining to be *spoken for to the king*, now
+has to go to the king, and finds herself spoken for after all — by [[Gehazi]], who at that moment is telling the king
+*how he had restored to life him who was dead*: *My lord, O king, this is the woman, and this is her son, whom Elisha
+restored to life* (8:4–5). *When the king asked the woman, she told him* (8:6), and he appoints an officer: *Restore all
+that was hers, and all the fruits of the field since the day that she left the land, even until now* (8:6). She is
+restored, like Mephibosheth (2 Samuel 9:7), by a king's word, and with seven years' produce. Hebrews 11:35 counts
+her among the women who *received their dead by resurrection*; here the son received is the proof of her story. See
+[[The Shunammite's Land Restored]],
+[[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]],
+[[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]], and
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source: stored WEB Genesis 12:10; 21:34; 47:4;
+Ruth 1:1; 2 Samuel 9:7; 2 Kings 4:13; 5:14; 6:26; 8:1–6. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
 
 ## Timeline / key events
 
@@ -78,6 +98,10 @@ the king restores *all that was hers, and all the fruits of the field* (2 Kings 
 - Rides to Carmel; *It is well*; catches Elisha's feet; *Did I ask you for a son?* — 2 Kings 4:22–28
 - *As Yahweh lives … I will not leave you*; Elisha follows her — 2 Kings 4:30
 - *Take up your son*; falls at his feet, and goes out with him — 2 Kings 4:36–37
+- Warned of a seven-year famine and told to sojourn wherever she can; lives seven years in the land of the Philistines —
+  2 Kings 8:1–2, [[The Shunammite's Land Restored]]
+- Returns and cries to the king for her house and land, as Gehazi is telling her story; tells it herself; *Restore all
+  that was hers* — 2 Kings 8:3–6
 
 ## Appears in
 
@@ -90,17 +114,27 @@ the king restores *all that was hers, and all the fruits of the field* (2 Kings 
 - [[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]
 - [[Shut the Door Behind You - Judges 3.23, 2 Kings 4, Isaiah 26.20, and Matthew 6.6]]
 - [[The Barren Matriarchs]]
+- [[The Shunammite's Land Restored]] — 2 Kings 8:1–6; the seven years among the Philistines; *this is the woman*; house,
+  field, and produce restored.
+- [[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]
+- [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]
+- [[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]
+- [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]
 
 ## Related people
 
 - [[Elisha]] — the *holy man of God* she houses, who promises and raises her son (4:9–37)
-- [[Gehazi]] — Elisha's servant, who notices she has no son, runs to meet her, and would thrust her away (4:12–31)
+- [[Gehazi]] — Elisha's servant, who notices she has no son, runs to meet her, and would thrust her away (4:12–31); who
+  speaks for her to the king (8:5)
 - [[Shunammite's Son]] — her son (4:17–37)
 - [[Sarah]] — the promise and the birth in the same words (Genesis 18:10–14; 21:2)
 - [[Hannah]] — *bitter of soul*, and misread by the holy man's house (1 Samuel 1:10–17)
 - [[Abigail (wife of David)]] — *fell at his feet*; *as Yahweh lives, and as your soul lives* (1 Samuel 25:24, 26)
 - [[Widow of Zarephath (of Elijah's time)]] — Elijah's hostess, whose son was also raised (1 Kings 17:17–24)
 - [[Abishag]] — the other *Shunammite* of Kings (1 Kings 1:3)
+- [[Jehoram (son of Ahab)]] — very likely the king who restores her land (8:3–6)
+- [[Two Mothers (of Elisha's time)]] — the other woman who cried to a king of Israel (6:26)
+- [[Mephibosheth (son of Jonathan)]] — the other whose land a king restored (2 Samuel 9:7)
 
 ## Themes associated
 
@@ -110,3 +144,6 @@ the king restores *all that was hers, and all the fruits of the field* (2 Kings 
 - [[Life and Death]]
 - [[Mourning and Lament]]
 - [[Faith]]
+- [[Land and Sojourning]]
+- [[Famine and Plenty]]
+- [[Providence]]

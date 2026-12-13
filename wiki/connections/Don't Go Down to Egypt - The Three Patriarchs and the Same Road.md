@@ -100,3 +100,14 @@ Canaan, and in 46:3–4 God personally escorts the covenant family out of it.** 
 to survive its own suspension**, which is the thing the Exodus will be for and the thing Jacob is told
 in advance so that he can leave without fear. See [[Covenant]], [[Land and Sojourning]] and
 [[Four Hundred Years - The Sojourn and the Exodus]].
+
+### A fourth household sent — 2 Kings 8:1–2
+
+The Shunammite is the one household in the famine stories sent by a prophet: *Arise, and go, you and your household,
+and stay for a while wherever you can; for Yahweh has called for a famine* (2 Kings 8:1). The word names no place, and
+she goes not down to Egypt but to *the land of the Philistines*, Isaac's Gerar country (Genesis 26:1), for seven years.
+She comes back, and her house and field are restored. The verb *gûr* with *famine*, shared by Genesis 12:10, 47:4, Ruth
+1:1, and this verse, is set out at
+[[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]. See
+[[The Shunammite's Land Restored]]. Source: stored WEB Genesis 26:1; 2 Kings 8:1–6. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

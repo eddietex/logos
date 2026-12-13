@@ -133,6 +133,21 @@ recalls that the man of God *spoke when the king came down to him* (7:17), the o
 Elisha's door at 6:33. See [[The Lepers and the Lifting of the Siege]] and [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB Joshua 8:6;
 2 Kings 6:13, 27, 33; 7:11–20.
 
+### *Restore all that was hers* — 2 Kings 8:1–6
+
+Still unnamed, and filed here on the same terms; whether the scene falls in his reign at all depends on when it happened,
+which the text does not say. *The king was talking with Gehazi the servant of the man of God, saying, "Please tell me all
+the great things that Elisha has done"* (8:4). The king who swore *God do so to me … if the head of Elisha … stays on
+him today* (6:31) now asks for the prophet's story; if he is the same king, the text does not mark the change. As Gehazi
+tells of the raised boy, his mother comes in *to beg the king for her house and for her land* — *ṣāʿaq*, the cry the
+woman on the wall raised to him in the siege, when he had no help to give (6:26–27). This time *the king asked the woman,
+she told him*, and he answers with an officer, *a sārîs*, and an order: *Restore all that was hers, and all the fruits of
+the field since the day that she left the land, even until now* (8:6). His father took Naboth's field (1 Kings 21:16);
+he restores a woman's field with seven years' produce. Kings does not compare them. See
+[[The Shunammite's Land Restored]], [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]], and
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source: stored WEB 1 Kings 21:16; 2 Kings
+6:26–31; 8:1–6.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -149,6 +164,9 @@ Elisha's door at 6:33. See [[The Lepers and the Lifting of the Siege]] and [[Tra
   6:26–7:2, [[Famine in Besieged Samaria]]
 - Very likely *the king of Israel*, not named, when the siege lifts: rises at night and suspects an ambush; sends two
   chariots to the Jordan; sets the captain over the gate, where he is trampled — 2 Kings 7:11–17, [[The Lepers and the Lifting of the Siege]]
+- Very likely *the king*, not named: asks Gehazi for Elisha's *great things*; hears the Shunammite's cry and her story;
+  sends an officer to restore her house, field, and seven years' produce — 2 Kings 8:4–6,
+  [[The Shunammite's Land Restored]]
 
 ## Appears in
 
@@ -176,6 +194,9 @@ Elisha's door at 6:33. See [[The Lepers and the Lifting of the Siege]] and [[Tra
 - [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6–17; not named; *They know that we are hungry*; *Go and see*;
   the captain set over the gate.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:3–6; not named; *Please tell me all the great things that Elisha has
+  done*; *Restore all that was hers*.
+- [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]
 
 ## Related people
 

@@ -1322,6 +1322,15 @@ we will only die* (7:4). The pair *keep alive … kill*, *ḥāyâ* and *mûṯ*
 kill and to make alive?* (5:7). Jeremiah gives the same choice to Jerusalem as Yahweh's word (Jeremiah 21:9). See
 [[The Lepers and the Lifting of the Siege]] and [[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *How he had restored to life him who was dead* — 2 Kings 8:5
+
+The raising of 4:32–35 is told again, at court, by Gehazi: *how he had restored to life him who was dead* (8:5). The
+hiphil of *ḥāyâ*, *make alive*, is in Kings only here (8:1, 5) and in the king of Israel's *Am I God, to kill and to make
+alive?* (5:7); with *the dead*, *hammēṯ*, as its object it is in the WLC only at 8:5. The proof is not the telling but
+the boy, standing by his mother: *this is the woman, and this is her son, whom Elisha restored to life* (8:5). See
+[[The Shunammite's Land Restored]] and [[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]].
+Source: stored WEB 2 Kings 4:32–35; 5:7; 8:1–5. Hebrew WLC, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1861,6 +1870,7 @@ kill and to make alive?* (5:7). Jeremiah gives the same choice to Jerusalem as Y
 - [[The Shunammite's Son]] — 2 Kings 4:18–37; dead on his mother's knees; *the child's flesh grew warm*.
 - [[Death in the Pot]] — 2 Kings 4:40–41; *Man of God, there is death in the pot!*; *nothing harmful in the pot*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–4; *Why do we sit here until we die?*; *if they kill us, we will only die*.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:5; *how he had restored to life him who was dead*; the son present before the king.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

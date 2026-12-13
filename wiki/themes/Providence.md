@@ -780,6 +780,17 @@ Absalom's guests, who *went in their simplicity; and they didn't know anything* 
 [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB 2 Samuel 15:11; 1 Kings 22:20,
 31–38. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *As he was telling … behold, the woman* — 2 Kings 8:5
+
+*Wayhî hûʾ məsappēr lammeleḵ … wəhinnēh hāʾiššâ*: as Gehazi tells the king how Elisha raised the dead boy, the boy's
+mother comes in to cry for her house and land, and the son is with her (8:5). The text names no cause and makes no
+comment; the timing is told, not explained. It belongs with Ruth, who *happened* on Boaz's field — *and behold, Boaz
+came* (Ruth 2:3–4) — and with the sleepless king of Esther 6, who has the record of Mordecai's deed read just as Haman
+comes into the court (Esther 6:1–4). In each, a past deed is brought before one who can reward it, and the person it
+concerns arrives. See [[The Shunammite's Land Restored]] and
+[[It Was a Chance - Miqreh in 1 Samuel 6, Ruth 2, and Ecclesiastes]]. Source: stored WEB Ruth 2:3–4; 2 Kings 8:4–6.
+WEB Esther 6:1–4 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1013,6 +1024,7 @@ Absalom's guests, who *went in their simplicity; and they didn't know anything* 
 - [[Elijah at Horeb]] — 1 Kings 19:5–8; *Arise and eat*; the cake and the jar of water; *in the strength of that food forty days and forty nights*.
 - [[The Death of Ahab]] — 1 Kings 22:34; *a certain man drew his bow at random*, *lətummô*; the word fulfilled through
   chance.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:5; *as he was telling … behold, the woman*; the subject of the story arrives as it is told.
 
 ## Related themes
 

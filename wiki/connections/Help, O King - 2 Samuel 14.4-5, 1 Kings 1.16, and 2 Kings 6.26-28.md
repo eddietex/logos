@@ -16,6 +16,8 @@ tags: [connection]
   ʾăḏōnî hammeleḵ … mah-lāḵ* (WLC).
 - [[Solomon Judges Between Two Mothers]] — **1 Kings 3:16–17, 26** — *two women who were prostitutes came to the king, and stood before him. The one
   woman said, "Oh, my lord …"* Stored WEB; *bî ʾăḏōnî* (WLC), not *hôšîʿâ*.
+- [[The Shunammite's Land Restored]] — **2 Kings 8:3–6** — *she went out to beg the king for her house and for her land …
+  "Restore all that was hers."* Stored WEB; *liṣʿōq ʾel-hammeleḵ* (WLC); Gehazi's *ʾăḏōnî hammeleḵ* (8:5).
 - **Psalm 20:9** (20:10 WLC) *(not yet ingested)* — *yhwh hôšîʿâ hammeleḵ*, *Yahweh, save the king*; the WEB divides it
   *Save, Yahweh! Let the King answer us*. WEB checked.
 
@@ -85,3 +87,18 @@ supports the table's reading that the mother who hid her son is the one keeping 
 files), *hôšîʿâ* with *hammeleḵ* is in three verses, the third being Psalm 20:10 (WEB 20:9), as listed above; with
 *ʾăḏōnî hammeleḵ* only 2 Kings 6:26. Source: stored WEB Joshua 6:25; 1 Kings 18:4; 20:39; 2 Kings 6:26–30. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 8:3–6 — the second woman who cried to a king of Israel
+
+Two chapters after the siege, another woman comes to a king of Israel, very likely the same one. The Shunammite *went
+out to beg the king for her house and for her land* — *liṣʿōq ʾel-hammeleḵ*, *to cry to the king*, the verb of 6:26,
+*a woman cried to him* (8:3, 5). *Ṣāʿaq* with *the king* as the one cried to is in the WLC only at 1 Kings 20:39, 2 Kings
+6:26, and 2 Kings 8:3 and 8:5. She does not say *hôšîʿâ*, and the king does not say *mah-lāḵ*; but she is introduced by
+the address the mother used, *ʾăḏōnî hammeleḵ*, *my lord, O king* — in Gehazi's mouth, not hers (8:5) — and *the king
+asked the woman, she told him* (8:6). The difference from 6:26–30 is in the answer: the king who said *If Yahweh doesn't
+help you, where could I get help for you?* now has something to give, and gives it — an officer, the house, the field,
+and seven years' produce. Like the women of Tekoa and of 1 Kings 1, she comes with someone else's words in the room: not
+a script, but Gehazi's account of *all the great things that Elisha has done*, which her arrival interrupts and
+confirms. See [[The Shunammite's Land Restored]], [[Shunammite Woman (of Elisha's time)]], and
+[[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]. Source: stored WEB 1 Kings 20:39; 2 Kings
+6:26–30; 8:1–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

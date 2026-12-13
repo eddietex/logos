@@ -157,3 +157,12 @@ in the next verse, among them a second [[Mephibosheth (son of Saul)]] (21:8). Th
 spared and none for the others beyond the Gibeonites' demand. Where the chapter falls in time is not stated; the wiki does
 not place it before chapter 9. See [[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 20:15, 42; 24:21–22; 2 Samuel 21:6–9. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-09.
+
+### *I will restore to you all the land of Saul* — and the Shunammite's field
+
+David's *wahăšiḇōṯî ləḵā ʾeṯ-kol-śəḏēh šāʾûl* (2 Samuel 9:7) is one of four verses in the WLC with the hiphil of *šûḇ*
+and *śāḏeh*. Another is the king of Israel's order for the Shunammite, *Restore all that was hers, and all the fruits of
+the field* (2 Kings 8:6). Both are a king's word returning land its holder could not recover alone; Mephibosheth's was
+then given to Ziba and divided (16:4; 19:29), the Shunammite's came back with seven years' produce. See
+[[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]] and [[The Shunammite's Land Restored]]. Source:
+stored WEB 2 Samuel 9:7; 16:4; 19:29; 2 Kings 8:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -54,12 +54,22 @@ Source: stored WEB Joshua 19:1–23; 1 Samuel 28:4; 29:1, 11. 1 Kings 1:3 checke
 (`translation=web`), 2026-11-30; 2 Kings 4:8 now from the stored book. Hebrew WLC (OpenScriptures morphhb, `1Sam.xml`), 2026-11-30. No precise modern site is
 assigned.
 
+### *Her house and … her land* — 2 Kings 8:1–6
+
+Shunem is not named in 8:1–6, but the woman is the Shunammite of 4:8, and the *house* and *field* she leaves for seven
+years and comes back to claim are hers there (8:3, 5). She leaves *with her household* at Elisha's warning of famine,
+lives in [[The Land of the Philistines]], and on her return the king orders *all that was hers, and all the fruits of
+the field since the day that she left the land* restored (8:6). The town's fields, where her son fell ill among the
+reapers (4:18), are given back with seven years' produce. See [[The Shunammite's Land Restored]]. Source: stored WEB
+2 Kings 4:8, 18; 8:1–6.
+
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:3; *Abishag the Shunammite*.
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:4; Philistine encampment facing Saul's army at Gilboa.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Death of Adonijah]] — 1 Kings 2:17, 21–22; *Abishag the Shunammite*.
 - [[The Shunammite's Son]] — 2 Kings 4:8–37; Elisha's lodging; the Shunammite's home.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:3–6; not named; the Shunammite's house and field, restored.
 
 ## Related places
 - [[Gilboa]] — the Israelite encampment opposite Shunem (1 Samuel 28:4)
@@ -78,3 +88,5 @@ assigned.
   [[The Death of Adonijah]].
 - Elisha eats bread there whenever he passes, and is given a room on the roof; a son is promised and born, dies, and is
   raised — 2 Kings 4:8–37, [[The Shunammite's Son]].
+- The Shunammite leaves her house and field for seven years of famine, and has them restored with their produce by the
+  king's order — 2 Kings 8:1–6, [[The Shunammite's Land Restored]].

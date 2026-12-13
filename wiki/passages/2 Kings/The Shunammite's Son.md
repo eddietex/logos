@@ -55,7 +55,8 @@ well*, catches hold of Elisha's feet, and reproaches him: *Did I ask you for a s
 staff and it does nothing; the mother will not leave Elisha, and he comes himself. Behind a shut door he prays, lies on
 the child mouth to mouth, walks the house, lies on him again; the child sneezes seven times and opens his eyes. *Take
 up your son.* She falls at his feet and goes out with him. The story will be taken up again at 8:1–6, where the same
-woman's land is restored because Gehazi is telling the king this story when she walks in.
+woman's land is restored because Gehazi is telling the king this story when she walks in; see
+[[The Shunammite's Land Restored]].
 
 **A prominent woman (4:8).** *Wayhî hayyôm*, *one day* — the phrase that opens three scenes in the pericope (4:8, 11,
 18). *ʾIššâ ḡəḏôlâ*, *a great woman*: the pair stands together in the WLC only here and at Nehemiah 5:1, where it is
@@ -105,7 +106,8 @@ rule what this scene tells as a story; the prophet's question is how to pay.
 *Bəṯôḵ ʿammî ʾānōḵî yōšāḇeṯ*, *I dwell among my own people*. She refuses, and it is the refusal of someone who needs
 nothing from the court — she has her people, her land, and her standing. The answer will be tested: at 8:1–6, after
 seven years away, she must go *to beg the king for her house and for her land*, and Gehazi is the one speaking for her
-to the king. The text does not connect the two; the reader of chapter 8 will.
+to the king. The text does not connect the two; the reader of chapter 8 will. See
+[[The Shunammite's Land Restored]].
 
 **She has no son (4:14–17).** *ʾĂḇāl bēn ʾên-lāh wəʾîšāh zāqēn*, *Most certainly she has no son, and her husband is
 old*. *ʾĂḇāl* is a rare particle (eleven verses in the WLC), and with *bēn* it is only here and in God's answer to
@@ -338,6 +340,8 @@ north slope of the hill of Moreh, across it from Shunem (location reported, not 
 - 2 Kings 5:10, 14, 26; 6:12, 17; 8:1–6; 13:21; 18:21 — ahead in this book *(WEB from the stored book)*
 - Psalm 10:1; 23:4; Isaiah 26:19; 38:17; Daniel 12:2; Esther 8:3; Matthew 28:9; Luke 7:11–17; 10:4; Hebrews 11:35
   *(not yet ingested; WEB checked at bible-api.com)*
+- [[The Shunammite's Land Restored]] (2 Kings 8:1–6) — the sequel: the famine, the seven years away, *this is the woman,
+  and this is her son*
 
 ## Notes
 

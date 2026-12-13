@@ -87,14 +87,29 @@ refusal, and takes for himself what the prophet would not take for the prophet's
 [[As White as Snow - Moses' Hand, Miriam, and Gehazi]]. Source: stored WEB 1 Kings 2:36, 42; 19:20; 2 Kings 4:26;
 5:16–27; Deuteronomy 28:21, 60. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
-### Ahead — not yet ingested
+### *Please tell me all the great things that Elisha has done* — 2 Kings 8:4–5
 
-He is at the king's court, *Gehazi the servant of the man of God*, telling *all the great things that Elisha has done*,
-when the Shunammite comes in, and he speaks for her: *this is the woman, and this is her son, whom Elisha restored to
-life* (8:4–5). Whether 8:4–5 comes before or after 5:27 in time the text does not say, and the sentence on his
-*offspring forever* is not followed up anywhere in Kings (stored WEB). The servant of Dothan, *the servant of the man of
-God* (6:15), is not named; whether he is Gehazi, the text does not say, and the wiki gives him his own page,
-[[Elisha's Servant (at Dothan)]].
+His last appearance. *The king was talking with Gehazi the servant of the man of God* — *naʿar ʾîš hāʾĕlōhîm*, in that
+form only here — *saying, "Please tell me all the great things that Elisha has done"* (8:4). *Gəḏōlôṯ* standing alone
+as the object of *ʿāśâ* is in seven verses of the WLC, and in the other six the one who does the great things is God
+(Deuteronomy 10:21; Job 5:9; 9:10; 37:5; Psalm 71:19; 106:21). He is telling *how he had restored to life him who was
+dead* — the raising he had a part in and could not do, when his staff on the boy's face brought *no voice and no
+hearing* (4:31) — *and behold*, the Shunammite comes in to cry to the king for her house and land. Gehazi speaks for
+her: *My lord, O king, this is the woman, and this is her son, whom Elisha restored to life* (8:5). The servant who came
+to *thrust her away* at Carmel (4:27) is her witness at court, and the king restores her land (8:6).
+
+Whether this comes before or after 5:27 in time, the text does not say. If after, the man telling the king of his
+master's wonders is the leper of 5:27, *white as snow*, and the sentence on his *offspring forever* is nowhere followed
+up in Kings. The harmonizations — that the scene precedes chapter 5, since 8:1 itself steps back in time; that the king
+heard him at a distance; that the outcast was sent for because of his story — are reported, not adopted. See
+[[The Shunammite's Land Restored]] and [[Gehazi's Greed]]. Source: stored WEB Deuteronomy 10:21; Job 5:9; 9:10; 37:5;
+2 Kings 4:27, 31; 5:27; 8:1–6. WEB Psalm 71:19; 106:21 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+**Not identified with him.** The servant of Dothan, *the servant of the man of God* (6:15), is not named; whether he is
+Gehazi, the text does not say, and the wiki gives him his own page, [[Elisha's Servant (at Dothan)]]. A rabbinic
+tradition makes Gehazi and his sons the four lepers at the gate of Samaria (Sotah 47a; reported, not adopted); it is
+recorded on [[Four Lepers (at Samaria)]] and not filed here.
 
 ## Timeline / key events
 
@@ -112,6 +127,8 @@ God* (6:15), is not named; whether he is Gehazi, the text does not say, and the 
 - Stores the silver in the house; *Your servant went nowhere* — 2 Kings 5:24–25
 - *Didn't my heart go with you?*; the leprosy of Naaman *will cling to you and to your offspring forever*; goes out *a
   leper, as white as snow* — 2 Kings 5:26–27
+- At the king's court, tells *all the great things that Elisha has done*; *this is the woman, and this is her son, whom
+  Elisha restored to life* — 2 Kings 8:4–5, [[The Shunammite's Land Restored]]
 
 ## Appears in
 
@@ -136,6 +153,8 @@ God* (6:15), is not named; whether he is Gehazi, the text does not say, and the 
 - [[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]
 - [[Not a Thread nor a Sandal Strap]]
 - [[Before Whom I Stand - 1 Kings 17.1, 18.15, 2 Kings 3.14, and 5.16]]
+- [[The Shunammite's Land Restored]] — 2 Kings 8:4–5; *the servant of the man of God*; Elisha's great things told to the
+  king; speaks for the Shunammite.
 
 ## Related people
 
@@ -150,6 +169,7 @@ God* (6:15), is not named; whether he is Gehazi, the text does not say, and the 
 - [[Achan]] — who also took silver and a garment and hid them in his dwelling (Joshua 7:21)
 - [[Miriam]] — the other Israelite made *leprous, as white as snow* for an offense (Numbers 12:10)
 - [[Elisha's Servant (at Dothan)]] — the unnamed servant at Dothan (6:15–17); not identified with him
+- [[Jehoram (son of Ahab)]] — very likely the king who asks him for Elisha's great things (8:4)
 
 ## Themes associated
 

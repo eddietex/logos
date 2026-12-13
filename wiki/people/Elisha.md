@@ -301,6 +301,22 @@ formula names Yahweh's word, not Elisha's, unlike the healing at Jericho, *accor
 [[The Lepers and the Lifting of the Siege]] and [[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]].
 Source: stored WEB 2 Kings 2:22; 6:17; 7:6–20.
 
+### *Arise, and go … for Yahweh has called for a famine* — 2 Kings 8:1–6
+
+Another story in which he is not present. It begins in the past — *Now Elisha had spoken to the woman whose son he had
+restored to life* (8:1) — with a warning: *Arise, and go, you and your household, and stay for a while wherever you
+can; for Yahweh has called for a famine. It will also come on the land for seven years*. *Qārāʾ* with *rāʿāḇ* is the
+psalm's word for Joseph's famine, *He called for a famine on the land* (Psalm 105:16), and the seven years are Joseph's
+(Genesis 41:27–30); only here in the WLC are the two together. Joseph's word went to a king and made a store; Elisha's
+goes to a woman and sends her away. She does *according to the man of God's word* (8:2). Seven years later the king
+asks [[Gehazi]] *Please tell me all the great things that Elisha has done* (8:4) — *gəḏōlôṯ* with *ʿāśâ*, otherwise
+said in the WLC only of God — and as the servant is telling *how he had restored to life him who was dead*, the woman
+and her son come in, and her land is restored (8:5–6). The prophet's earlier work wins the woman her case at court
+without his being there, as his word ended the siege without him (7:16–20). See [[The Shunammite's Land Restored]] and
+[[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]. Source: stored WEB Genesis 41:27–30;
+2 Kings 7:16–20; 8:1–6. WEB Psalm 105:16 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 He tells Hazael he will be king over Syria
@@ -347,6 +363,8 @@ He tells Hazael he will be king over Syria
   captain, *you will see it with your eyes, but will not eat of it* — 2 Kings 6:31–7:2, [[Famine in Besieged Samaria]]
 - His word fulfilled without him: the Syrian camp abandoned, the prices *according to Yahweh's word*, the captain
   trampled *as the man of God had said* — 2 Kings 7:16–20, [[The Lepers and the Lifting of the Siege]]
+- Warns the Shunammite of a seven-year famine, *Yahweh has called for a famine*; his *great things* told to the king by
+  Gehazi as she arrives; her land restored — 2 Kings 8:1–6, [[The Shunammite's Land Restored]]
 
 ## Appears in
 
@@ -445,6 +463,10 @@ He tells Hazael he will be king over Syria
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:16–20; not present; *according to Yahweh's word*; *as the man
   of God had said*.
 - [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]
+- [[The Shunammite's Land Restored]] — 2 Kings 8:1–5; not present; the famine foretold; *all the great things that Elisha
+  has done*.
+- [[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]
+- [[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]
 
 ## Related people
 

@@ -38472,3 +38472,93 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Jeremiah 21:8–9; 37:13; 38:2; Isaiah 40:9; 52:7; 61:1; Psalm 31:22; 48:4–6; 96:2;
 104:7; Esther 4:16; Ezekiel 26:10; Proverbs 28:1; Luke 4:27; 17:12 checked at bible-api.com; nothing fetched into
 `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 8.1-6 — The Shunammite's Land Restored
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 8:1–6.
+Created [[The Shunammite's Land Restored]]. WLC checks: *gûr* + *rāʿāḇ* in seven verses (Genesis 12:10; 47:4; Ruth 1:1;
+2 Kings 8:1; Jeremiah 42:17, 22; 44:12), + *ʾereṣ* in five (Jeremiah 42:17, 22 drop out); *gûr* + *Philistines* only
+Genesis 21:34 and 2 Kings 8:2; *gûr … baʾăšer tāḡûr* only 8:1; *qārāʾ* + *rāʿāḇ* in four verses (2 Kings 8:1; Psalm
+105:16; Ezekiel 36:29; Jeremiah 34:17); *seven* + *years* + *famine* in six (Genesis 41:27, 30, 36, 54; 2 Samuel 24:13;
+2 Kings 8:1), with *qārāʾ* only 8:1; hiphil *ḥāyâ* in twenty verses, in Kings only 2 Kings 5:7; 8:1, 5, with *hammēṯ*
+only 8:5; Ketiv *ʾty* / Qere *ʾatt* in six verses (1 Kings 14:2; 2 Kings 4:16, 23; 8:1; Jeremiah 4:30; Ezekiel 36:13);
+*kiḏḇar ʾîš hāʾĕlōhîm* (consonants) 2 Kings 5:14; 7:18; 8:2; *miqqəṣēh šeḇaʿ šānîm* only 8:3, *miqqēṣ šeḇaʿ šānîm*
+Deuteronomy 15:1; 31:10; Jeremiah 34:14; *ṣāʿaq* + *meleḵ* in six verses, with the king as the one cried to 1 Kings
+20:39; 2 Kings 6:26; 8:3, 5 (2 Kings 3:21 and Jeremiah 49:3 other senses); *naʿar ʾîš hāʾĕlōhîm* only 8:4; *gəḏōlôṯ*
+(feminine plural) + *ʿāśâ* in seventeen verses, as a noun object in seven (Deuteronomy 10:21; Job 5:9; 9:10; 37:5;
+Psalm 71:19; 106:21; 2 Kings 8:4), God the subject in all but 8:4; piel *sāp̄ar* + *gəḏōlôṯ* only 8:4; *ʾăḏōnî hammeleḵ*
+in 2 Kings 6:12, 26; 8:5; *sārîs* in Kings 1 Kings 22:9; 2 Kings 8:6; 9:32; 20:18; 23:11; 24:12, 15; 25:19; hiphil *šûḇ*
++ *śāḏeh* in four verses (2 Samuel 9:7; 2 Kings 8:6; Nehemiah 5:11; Jeremiah 32:44); *šûḇ* + *śāḏeh* + *bayit* only
+2 Kings 8:3 and Nehemiah 5:11; *təḇûʾâ* + *śāḏeh* in seven verses (Genesis 47:24; Leviticus 25:3, 12; Deuteronomy 14:22;
+2 Kings 8:6; 2 Chronicles 31:5; Psalm 107:37).
+
+New: connections [[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]
+(`verbal-parallel`), [[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]] (`verbal-parallel`),
+and [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]] (`verbal-parallel`). No new person, place,
+or theme pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Famine and Plenty, Kingship and Empire,
+Prophecy and Vision, Life and Death, and Signs and Wonders extended, Land and Sojourning and Providence added; key people
+Shunammite Woman (of Elisha's time), Gehazi, Shunammite's Son, Elisha, and Jehoram (son of Ahab) extended; key places
+Shunem extended, The Land of the Philistines added); [[The Shunammite's Son]] (two forward references linked;
+cross-reference added); [[Gehazi's Greed]] and [[The Lepers and the Lifting of the Siege]] (forward reference linked);
+people [[Shunammite Woman (of Elisha's time)]] and [[Gehazi]] ("ahead" sections replaced by full sections; the Dothan
+servant note kept on Gehazi's page, and the Sotah 47a tradition pointed to [[Four Lepers (at Samaria)]]),
+[[Shunammite's Son]] ("not yet ingested" replaced), [[Elisha]] and [[Jehoram (son of Ahab)]] (new section each),
+[[Four Lepers (at Samaria)]] and [[Elisha's Servant (at Dothan)]] (link only); places [[Shunem]] and
+[[The Land of the Philistines]] (new section, appears-in, events); themes [[Famine and Plenty]],
+[[Land and Sojourning]], [[Providence]], [[Kingship and Empire]], [[Prophecy and Vision]], [[Life and Death]], and
+[[Signs and Wonders]] (new section and key passage each), [[Retribution]] (link only); connections
+[[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]] (passage involved and section),
+[[Don't Go Down to Egypt - The Three Patriarchs and the Same Road]],
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
+[[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]],
+[[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]], and
+[[It Was a Chance - Miqreh in 1 Samuel 6, Ruth 2, and Ecclesiastes]] (a section each). Indexes: [[books/index|Books]]
+(2 Kings 17 / 58); people (Elisha in A–E; Gehazi and Jehoram (son of Ahab) in F–M, Gehazi's "Ahead" text replaced;
+Shunammite Woman (of Elisha's time) and Shunammite's Son in N–Z, the woman's "Ahead" text replaced); places (Shunem,
+The Land of the Philistines); themes (the seven above); connections (Restore All the Land and Sojourn Because of the
+Famine new in O–S; Yahweh Called for a Famine new in T–Z; the seven revised pages' rows extended in D–H, I–N, and T–Z);
+and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 643 passages, 605 people, 691 places, 88 themes, 1396
+connections).
+
+Judgment calls: boundary kept as planned, 8:1–6 (8:7, *Elisha came to Damascus*, opens a new scene). Title kept from
+the plan; no collision. The unnamed king filed on [[Jehoram (son of Ahab)]] as *very likely*, as at 5:7, 6:21, 6:26,
+and 7:12, with the note that the scene's date is not given. No pages for the officer (*sārîs ʾeḥāḏ*) or the household.
+[[Shunem]] linked though not named in 8:1–6, since the house and field are the Shunammite's of 4:8; the page says so.
+[[The Philistines]] (people page) not revised; the place page carries the sojourn. Themes chosen: Famine and Plenty,
+Land and Sojourning, Providence, Kingship and Empire, Prophecy and Vision, Life and Death, Signs and Wonders. [[God]] not
+revised, following the practice of the 2 Kings ingests so far. Kept on the passage page rather than given connection
+pages: the release-year phrase (Deuteronomy 15:1; 31:10; Jeremiah 34:14); *gəḏōlôṯ* + *ʿāśâ* elsewhere of God only; the
+*wəhinnēh* timing beside Ruth 2:3–4 and Esther 6:1–4 (added as a section to the *miqreh* page instead); *sārîs* and
+1 Samuel 8:14–15; *ʾăḏōnî hammeleḵ* (6:12, 26). A draft claim that *sārîs* + *nāṯan* is about a field only in 1 Samuel
+8:15 and here was withdrawn: 8:15 is seed and vineyards. Linked from new pages but not revised: [[Abram in Egypt]],
+[[Joseph and the Famine]], [[Famine and Death in Moab]], [[The Treaty at Beersheba]], [[Isaac in Gerar]],
+[[Pharaoh's Dreams and Joseph's Rise]], [[David's Census and the Threshing Floor]],
+[[David's Kindness to Mephibosheth]], [[Naboth's Vineyard]], [[Death in the Pot]], [[Famine in Besieged Samaria]],
+[[The Hope of Resurrection in the Old Testament]], [[The Land Is Mine - Pharaoh's Freehold and the Jubilee]],
+[[Buy It for Yourself - Ruth 4 and Jeremiah 32]],
+[[A Stranger and a Foreigner - The Sojourner's Confession]],
+[[Divide the Field, Divide the Child - 2 Samuel 19.29-30 and 1 Kings 3.25-27]], [[Mephibosheth (son of Jonathan)]],
+[[Two Mothers (of Elisha's time)]], and [[Theft and Restitution]].
+
+Contradiction flagged and corrected in the open: none found against existing pages. The order of 8:4–5 against 5:27,
+already flagged on [[Gehazi]], [[Gehazi's Greed]], [[Retribution]], and [[Four Lepers (at Samaria)]], is kept open on
+the new page in the same terms. The count *ṣāʿaq* + *the king* (1 Kings 20:39; 2 Kings 6:26; 8:3, 5) agrees with
+[[A Prophet Condemns Ahab]].
+
+Flagged, recorded, and left open: the order of 8:4–5 and 5:27; the king's name, and whether he is the king of 6:31;
+whether the seven-year famine is the famine of 4:38; whether the husband was dead; who held the house and land, and by
+what right; why the Philistines. Tension recorded, not resolved: she refused a word to the king (4:13) and then needed
+one; Gehazi, punished for taking, wins her back what was hers. Reported, not adopted: the famine as 4:38's; the
+husband as dead; empty land as the crown's by custom; the scene as earlier than chapter 5, or Gehazi heard at a
+distance; Gehazi as one of the four lepers (Sotah 47a).
+
+Ketiv/Qere at 8:1 (*ʾty* / *ʾatt*). WEB and WLC agree in versification. Translation notes: *stay for a while wherever
+you can* for *gûrî baʾăšer tāḡûrî*; *beg* for *ṣāʿaq* (8:3, 5); *land* for *śāḏeh* (8:3, 5); *officer* for *sārîs*.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Psalm 71:19; 105:16–17; 106:21; Nehemiah 5:1–5, 7, 11; Esther 6:1–4; Jeremiah 32:44;
+34:14, 17; 42:15–17, 22; 44:12; Ezekiel 36:29; Haggai 1:11; 1 Chronicles 21:12 checked at bible-api.com; nothing
+fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

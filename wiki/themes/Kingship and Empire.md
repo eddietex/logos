@@ -1648,6 +1648,16 @@ swears to kill the prophet (6:30–31), and leans on the hand of a captain who d
 [[Famine in Besieged Samaria]] and [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source: stored WEB 2 Samuel
 14:4; 1 Kings 3:16–28; 2 Kings 6:26–7:2.
 
+### *Restore all that was hers* — 2 Kings 8:3–6
+
+A woman cries to a king of Israel, *ṣāʿaq*, as the mother on the wall cried in the siege (6:26) — and this time the king
+answers. He asks Gehazi for *all the great things that Elisha has done* (8:4), asks the woman, hears her, and gives her an
+officer, *sārîs*, with an order to restore her house, her field, and seven years' produce (8:6). Samuel had warned that
+the king *will take your fields … and give them to his servants* (1 Samuel 8:14); Ahab took Naboth's (1 Kings 21:16).
+Here a king of the same house — very likely Ahab's son — gives a field back. See [[The Shunammite's Land Restored]] and
+[[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]. Source: stored WEB 1 Samuel 8:14; 1 Kings
+21:16; 2 Kings 6:26–27; 8:3–6.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2015,6 +2025,7 @@ swears to kill the prophet (6:30–31), and leans on the hand of a captain who d
   successor a brother *because he had no son*.
 - [[Jehoram King of Israel]] — 2 Kings 3:1–3; the frame, *twelve years*; a graded verdict; no closing frame.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:26–31; *If Yahweh doesn't help you, where could I get help for you?*; no verdict.
+- [[The Shunammite's Land Restored]] — 2 Kings 8:3–6; a woman cries to the king, and he restores her house and field.
 
 ## Related themes
 
