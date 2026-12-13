@@ -782,6 +782,17 @@ returns in Jehu's letter (10:6). See [[The Slaughter of Ahab's House]],
 [[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]. Source: stored WEB Joshua 21:45; 1 Kings 8:56;
 19:2; 2 Kings 10:6, 10, 17.
 
+### *Yahweh's arrow of victory* — 2 Kings 13:14–19, 25
+
+Elisha's last prophecy is a sign done with the king's hands and then interpreted: bow, the prophet's hands on the
+king's, the east window, *Shoot!* — *Yahweh's arrow of victory, even the arrow of victory over Syria; for you will strike
+the Syrians in Aphek, until you have consumed them* (13:17). A second act is commanded without an interpretation:
+*Strike the ground*; the king strikes three times and stops, and *the man of God was angry*: *now you will strike Syria
+just three times* (13:18–19). The promise is cut by what the king did, and the cut version is the one fulfilled: *Joash
+struck him three times* (13:25). Kings does not say the king knew the number mattered. See [[The Death of Elisha]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1102,6 +1113,8 @@ returns in Jehu's letter (10:6). See [[The Slaughter of Ahab's House]],
   Tishbite*; the word quoted in a longer form than 1 Kings 21:23.
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:10, 17; *nothing will fall to the earth of Yahweh's word*; *according
   to Yahweh's word, which he spoke to Elijah*.
+- [[The Death of Elisha]] — 2 Kings 13:15–19, 25; *Yahweh's arrow of victory*; *now you will strike Syria just three
+  times*; fulfilled three times.
 
 ## Related themes
 

@@ -11,7 +11,7 @@ tags: [connection]
   cries *My father, my father, the chariots of Israel and its horsemen!* (stored WEB)
 - [[The Blinded Arameans]] — **2 Kings 6:17, 21** — *Yahweh opened the young man's eyes; and he saw: and behold, the
   mountain was full of horses and chariots of fire around Elisha*; *My father, shall I strike them?* (stored WEB)
-- **2 Kings 13:14** *(not yet ingested; stored WEB)* — Elisha's last illness: *Joash the king of Israel came down to
+- [[The Death of Elisha]] — **2 Kings 13:14** — Elisha's last illness: *Joash the king of Israel came down to
   him, and wept over him, and said, "My father, my father, the chariots of Israel and its horsemen!"*
 - Set against the kings' own chariotry: Solomon's *one thousand four hundred chariots, and twelve thousand horsemen*
   (1 Kings 10:26), Ahab *propped up in his chariot* (22:35), and the *fifty horsemen, and ten chariots* left to Jehoahaz
@@ -57,6 +57,16 @@ Elisha's deathbed (13:14). Source: stored WEB 2 Kings 2:11; 6:14–21; 13:14. He
 Samaria the Syrian army is made to *hear* *the sound of chariots, and the sound of horses, even the noise of a great
 army*, and flees. The text does not say they were the same; it puts the two scenes a chapter apart, both Elisha's. See
 [[The Lepers and the Lifting of the Siege]].
+
+### 2 Kings 13:14 now ingested
+
+In [[The Death of Elisha]] the cry comes from [[Joash (son of Jehoahaz)]], a king Kings has just judged *evil* (13:11),
+who *came down to him, and wept over him* (13:14). No chariot is seen; the words name the dying man. What follows turns
+the title into a weapon: Elisha has the king take a bow, lays *his hands on the king's hands*, and calls the shot
+*Yahweh's arrow of victory … over Syria* (13:16–17). *Put your hand on the bow* is *harkēḇ yāḏəḵā*, *make your hand
+ride*, the causative of the verb *rāḵaḇ* from which *reḵeḇ*, *chariot*, comes. The kings' real chariotry stands at ten
+(13:7); the prophet who was *the chariots of Israel* gives the king three victories before he dies (13:19, 25). Source:
+stored WEB 2 Kings 13:7, 11, 14–19, 25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

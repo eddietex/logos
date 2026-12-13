@@ -108,6 +108,18 @@ Hazael* (Amos 1:3–4). See [[Jehoahaz and Jehoash of Israel]], [[Ben Hadad (son
 WEB 1 Kings 19:17–18; 2 Kings 13:3–7, 22. WEB Amos 1:3–4 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Hazael king of Syria died* — 2 Kings 13:22–25
+
+The narrator returns to the oppression after Elisha's death: *Hazael king of Syria oppressed Israel all the days of
+Jehoahaz* (13:22), *lāḥaṣ*, the verb of 13:4. Then the reason Israel was not destroyed under him: *Yahweh was gracious
+to them … because of his covenant with Abraham, Isaac, and Jacob* (13:23). *Hazael king of Syria died; and Benhadad his
+son reigned in his place* (13:24). He came to the throne by a wet cloth over his master's face (8:15), and leaves it by
+the plain formula, with no story; the first of the three swords of Horeb (1 Kings 19:17) is put away without comment.
+The cities he or his son took from Jehoahaz are recovered from his son (13:25). Elisha, who wept over him and told him he
+would be king (8:11–13), dies in the same chapter. See [[The Death of Elisha]] and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:17; 2 Kings
+8:11–15; 13:4, 22–25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Syria, whose sword will fall first — 1 Kings 19:15–17,
@@ -125,6 +137,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
   2 Kings 12:17–18, [[The End of Joash's Reign]]
 - Israel delivered into his hand and his son's *continually* in Jehoahaz's reign; the army left at ten chariots —
   2 Kings 13:3–7, [[Jehoahaz and Jehoash of Israel]]
+- Oppresses Israel all the days of Jehoahaz; dies; his son reigns in his place — 2 Kings 13:22, 24,
+  [[The Death of Elisha]]
 
 ## Appears in
 
@@ -148,6 +162,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3, 7; *into the hand of Hazael king of Syria … continually*; *like the dust in
   threshing*.
 - [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]
+- [[The Death of Elisha]] — 2 Kings 13:22, 24; *oppressed Israel all the days of Jehoahaz*; *Hazael king of Syria
+  died*.
 
 ## Related people
 

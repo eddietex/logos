@@ -760,6 +760,16 @@ Exodus 3:15 has *Jacob*. 2 Kings 17:34 will recall *the children of Jacob, whom 
 [[Elijah on Mount Carmel]] and [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB
 Genesis 35:10; Exodus 3:15; 1 Kings 18:31, 36. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *His covenant with Abraham, Isaac, and Jacob* — 2 Kings 13:23
+
+Kings gives the fathers' covenant as the reason the northern kingdom survived Hazael: *Yahweh was gracious to them, and
+had compassion on them, and had respect for them, because of his covenant with Abraham, Isaac, and Jacob, and would not
+destroy them, and he didn't cast them from his presence as yet* (13:23). The three names with *covenant* in one verse
+are in the WLC only here, at Exodus 2:24, and at Leviticus 26:42. Judah was spared *for David's sake* (8:19); Israel, for
+the fathers. Jacob is recalled, not present. See [[The Death of Elisha]] and
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB
+Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1), not personally present.
@@ -911,6 +921,8 @@ Genesis 35:10; Exodus 3:15; 1 Kings 18:31, 36. Hebrew WLC (OpenScriptures morphh
 
 - Leviticus 26 — Named in *my covenant* to be remembered in exile, first in a reversed list (26:42). [[Covenant Warnings and Remembered Promises]]
 - Numbers 1 — Named as Israel; his descendants mustered. [[The Census in the Wilderness of Sinai]]
+- 2 Kings 13 — Named in *his covenant with Abraham, Isaac, and Jacob*, the reason Israel was not destroyed under Hazael
+  (13:23). [[The Death of Elisha]]
 
 ## Appears in
 
@@ -1174,6 +1186,8 @@ Genesis 35:10; Exodus 3:15; 1 Kings 18:31, 36. Hebrew WLC (OpenScriptures morphh
 - [[Let Me Depart - 1 Kings 11.21-22, Genesis 30.25, and Exodus 2.15]]
 - [[Elijah on Mount Carmel]] — 1 Kings 18:31, 36; *Israel shall be your name*; *the God of Abraham, of Isaac, and of
   Israel*.
+- [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
+- [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
 
 ## Related people
 

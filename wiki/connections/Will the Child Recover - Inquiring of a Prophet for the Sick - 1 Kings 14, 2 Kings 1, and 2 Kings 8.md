@@ -99,3 +99,12 @@ inquires. Joram *returned to be healed in Jezreel*, and Ahaziah of Judah comes d
 above, but it stands beside it: the question *Will I recover?* is not asked, and the answer comes anyway, by Jehu's
 arrow (9:24). Source: stored WEB 2 Kings 1:2; 8:7–10, 29; 9:24. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
+
+### A sick prophet whom no one inquires about — 2 Kings 13:14
+
+*Elisha became sick with the illness of which he died* (13:14). Verb and noun of *sickness* stand together in the WLC in
+five verses, and three of them are in this set's reach: the widow's son (1 Kings 17:17), Ahaziah (2 Kings 1:2), and
+Elisha. The prophet to whom kings sent to ask *Will I recover?* (8:8) is himself sick, and no one asks anything; the
+king who comes weeps and calls him *My father* (13:14). See [[The Death of Elisha]]. Source: stored WEB 1 Kings 17:17;
+2 Kings 1:2; 8:8; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemmas 2470 and 2483 together at
+1 Kings 17:17; 2 Kings 1:2; 13:14; Isaiah 38:9; Jeremiah 10:19.

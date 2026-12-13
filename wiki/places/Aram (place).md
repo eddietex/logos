@@ -181,6 +181,16 @@ destroyed them, and made them like the dust in threshing* (13:7). Amos's oracle 
 kings and the threshing (Amos 1:3–4). See [[Jehoahaz and Jehoash of Israel]] and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB 2 Kings
 13:3–7. WEB Amos 1:3–4 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *The arrow of victory over Syria* — 2 Kings 13:17–25
+
+The dying Elisha names Joash's shot *Yahweh's arrow of victory, even the arrow of victory over Syria*, and promises he
+will strike *the Syrians in Aphek, until you have consumed them* (13:17); after three strikes on the ground, *now you
+will strike Syria just three times* (13:19). *Təšûʿâ*, *victory*, is in Kings otherwise only at Naaman's introduction,
+*by him Yahweh had given victory to Syria* (5:1). *Hazael king of Syria oppressed Israel all the days of Jehoahaz*
+(13:22); Hazael dies and Ben Hadad his son reigns (13:24); Jehoash beats him three times and recovers the cities taken
+from his father (13:25). Syria is not consumed. See [[The Death of Elisha]]. Source: stored WEB 2 Kings 5:1; 13:17–25.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -207,6 +217,8 @@ kings and the threshing (Amos 1:3–4). See [[Jehoahaz and Jehoash of Israel]] a
 - [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *Hazael king of Syria*; *the Syrians wounded Joram*.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–18; *Hazael king of Syria*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3–7; *out from under the hand of the Syrians*; *like the dust in threshing*.
+- [[The Death of Elisha]] — 2 Kings 13:17–25; *the arrow of victory over Syria*; *Hazael king of Syria died*; *recovered
+  the cities of Israel*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -243,3 +255,5 @@ kings and the threshing (Amos 1:3–4). See [[Jehoahaz and Jehoash of Israel]] a
 - Its king Hazael takes Gath and is paid to turn from Jerusalem — 2 Kings 12:17–18, [[The End of Joash's Reign]]
 - Its kings Hazael and Ben Hadad oppress Israel *continually*; Israel goes out from under its hand — 2 Kings 13:3–7,
   [[Jehoahaz and Jehoash of Israel]]
+- The arrow of victory over it shot from Elisha's window; Hazael dies; its king Ben Hadad beaten three times and the
+  cities of Israel recovered — 2 Kings 13:17–25, [[The Death of Elisha]]

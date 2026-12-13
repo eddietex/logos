@@ -1339,6 +1339,17 @@ Jonathan (1 Samuel 14:39), and in Nathan's word on David's child (2 Samuel 12:14
 will not surely recover*. The man who carries the answer is the one who makes the second half true (8:15). See [[Hazael Kills Ben Hadad]].
 Source: stored WEB 2 Kings 8:7–15; 1 Samuel 14:39; 2 Samuel 12:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Elisha became sick with the illness of which he died* — 2 Kings 13:14, 20–21
+
+The prophet who raised the Shunammite's son dies of an illness, the first prophet in Kings whose sickness and death are
+told; his master Elijah was taken without dying (2:11). No one inquires of Yahweh for him and no one prays. *Elisha
+died, and they buried him* (13:20). Then death is undone at his grave: a dead man thrown in among his bones *revived,
+and stood up on his feet* (13:21). See [[The Death of Elisha]],
+[[Can These Bones Live - 2 Kings 13.21 and Ezekiel 37.3-10]], and
+[[The Hope of Resurrection in the Old Testament]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. WEB Ezekiel 37:3–10 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1880,6 +1891,7 @@ Source: stored WEB 2 Kings 8:7–15; 1 Samuel 14:39; 2 Samuel 12:14. Hebrew WLC 
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–4; *Why do we sit here until we die?*; *if they kill us, we will only die*.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:5; *how he had restored to life him who was dead*; the son present before the king.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 15; *You will surely recover … he will surely die*; *so that he died*.
+- [[The Death of Elisha]] — 2 Kings 13:14, 20–21; *the illness of which he died*; *he revived, and stood up on his feet*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

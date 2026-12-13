@@ -39526,3 +39526,74 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Nehemiah 9:27–28; Amos 1:1, 3–5; 7:10–11; Jeremiah 49:27; 2 Chronicles 28:27; 33:12–13;
 Hosea 10:11; Micah 4:13 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
 (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 13.14-25 — The Death of Elisha
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 13:14–25.
+Created [[The Death of Elisha]]. WLC checks: *ḥālâ* with *ḥŏlî* (2470, 2483) in five verses (1 Kings 17:17; 2 Kings 1:2;
+13:14; Isaiah 38:9; Jeremiah 10:19); *bāḵâ* with *pānîm* (1058, 6440, 5921) in seven, first Genesis 50:1; *pāṯaḥ* with
+*ḥallôn* (6605, 2474) only Genesis 8:6 and 2 Kings 13:17; *ḥēṣ* with *təšûʿâ* (2671, 8668) only 13:17, and *təšûʿâ* in
+Kings only 5:1 and 13:17; Aphek (663) in nine verses; *ʿaḏ kallēh* in Kings only 13:17, 19 (otherwise Ezra 9:14; Daniel
+9:27; 11:36); *three times* with *strike* and *pəʿāmîm* only 13:18, 19, 25; *qāṣap̄* in Kings only 5:11 and 13:19, with
+*man of God* as subject only 13:19; *gəḏûḏê Môʾāḇ* only 13:20 and 24:2; *bāʾ šānâ* only 13:20; *ʿeṣem* with *ḥāyâ*
+(6106, 2421) only 2 Kings 13:21 and Ezekiel 37:3, 5; *ḥāyâ* with *reḡel* at 13:21 and Ezekiel 37:10; *ḥānan* with
+*rāḥam* (2603, 7355) in five verses, first Exodus 33:19; *ḥānan* in Kings six verses, Yahweh its subject only 13:23;
+*rāḥam* in Kings only 1 Kings 8:50 and 13:23; *pānâ* with *bərîṯ* (6437, 1285) in five verses, with Yahweh turning to his
+people only Leviticus 26:9 and 13:23; *bərîṯ* with Abraham, Isaac, Jacob (1285, 85, 3327, 3290) only Exodus 2:24;
+Leviticus 26:42; 2 Kings 13:23; Abraham in Kings only 1 Kings 18:36 and 2 Kings 13:23; *hišlîḵ* with *ʿaḏ-ʿāttâ* only
+13:23; *heʿārîm … lāqaḥ … hēšîḇ* (5892, 3947, 7725) at 1 Kings 20:34 and 2 Kings 13:25 among seven verses.
+
+New: passage [[The Death of Elisha]]; connections [[Can These Bones Live - 2 Kings 13.21 and Ezekiel 37.3-10]]
+(`verbal-parallel`) and
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
+(`verbal-parallel`). No new people, places, or themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Signs and Wonders,
+Life and Death, Burial and the Grave, Mourning and Lament, War, Covenant, and Compassion and Mercy extended, Favor and
+Grace added; key people Elisha, Hazael, Jehoahaz, Ben Hadad son of Hazael, and Joash son of Jehoahaz extended, Abraham,
+Isaac, and Jacob added; key places Moab and Aram extended, Aphek added); people [[Elisha]], [[Hazael]],
+[[Abraham]], [[Isaac]], and [[Jacob]] (a section each), [[Joash (son of Jehoahaz)]], [[Ben Hadad (son of Hazael)]], and
+[[Jehoahaz (son of Jehu)]] ("ahead" notes replaced by sections); places [[Aphek]], [[Moab (place)]], and
+[[Aram (place)]] (a section each); themes [[Prophecy and Vision]], [[Signs and Wonders]], [[Life and Death]],
+[[Burial and the Grave]], [[Mourning and Lament]], [[War]], [[Covenant]], [[Favor and Grace]], and
+[[Compassion and Mercy]] (a section and key passage each); connections
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]],
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]], and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]] (*not yet ingested* bullets now linked,
+a section each); [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[God Remembered - Noah, Abraham, Rachel, and Israel]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]],
+[[The Oil That Did Not Fail and the Son Restored - 1 Kings 17 and 2 Kings 4]], and
+[[The Hope of Resurrection in the Old Testament]] (a section each; a passage bullet added to the last). Indexes:
+[[books/index|Books]] (2 Kings 30 / 58); people (Elisha, Hazael, Jehoahaz, Ben Hadad son of Hazael, Joash son of
+Jehoahaz, Abraham, Isaac, Jacob extended; two "ahead" notes replaced); places (Aphek, Moab, Aram extended); themes (the
+nine above); connections (Can These Bones Live new in A–C, His Covenant with Abraham new in D–H; the nine above
+extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 656 passages, 623 people, 697 places, 88
+themes, 1438 connections).
+
+Judgment calls: boundary kept as planned, 13:14–25, because 13:25's *three times* fulfills 13:19 and the narrator's
+return to Hazael (13:22–24) frames it; a split at 13:21 rejected. Title kept from the plan, *The Death of Elisha*; no
+collision. No pages for the dead man revived in the tomb, the Moabite raiders, or the tomb itself — unnamed and seen
+once, following the practice for the unnamed savior of 13:5. Aphek filed on the existing [[Aphek]] page without
+identifying it with 1 Kings 20's. [[God]] not revised, following the practice of the 2 Kings ingests so far; the
+material is on the Favor and Grace, Compassion and Mercy, and Covenant pages and the new covenant connection.
+[[Elijah the Tishbite]] not revised: not named in the pericope; the cry is noted on the passage page and the chariots
+connection. Kept on the passage page rather than given connection pages: *wept over his face* with Genesis 50:1; *open
+the window* with Genesis 8:6; *three times* with Balaam's donkey; *bands of Moab* with 24:2; the cities of 1 Kings
+20:34 and 13:25; *təšûʿâ* at 5:1 and 13:17.
+
+Contradiction flagged, recorded, not resolved: Hazael's oppression *all the days of Jehoahaz* (13:22), with the
+recovery under his son (13:25), against the deliverance given in answer to Jehoahaz's prayer (13:5) — on the passage
+page, [[Jehoahaz (son of Jehu)]], and the savior connection. Recorded and not flagged: *until you have consumed them*
+(13:17) against *just three times* (13:19), which the text itself gives as a correction.
+
+Reported, not adopted: the three strikes as want of zeal or faith; *as yet* (*ʿaḏ-ʿāttâ*) as the wording of a source
+written before 722; a count of Elisha's miracles as double Elijah's, completed by the tomb; Sirach 48:13–14's body that
+prophesied after death; the east window as aimed at Gilead in particular.
+
+Versification: WEB and WLC agree in 13:14–25. Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Ezekiel 37:1–14; Exodus 33:19; Psalm 105:8–10 checked at bible-api.com; nothing fetched
+into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

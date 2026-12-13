@@ -934,6 +934,17 @@ covenant is Hebron's (2 Samuel 5:3). The crowned boy is also given *hāʿēḏû
 [[I Will Take You as My People - The Covenant Formula]]. Source: stored WEB Deuteronomy 27:9; 2 Samuel 5:3; 2 Kings
 11:4, 12, 17. WEB 2 Chronicles 23:16 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Because of his covenant with Abraham, Isaac, and Jacob* — 2 Kings 13:23
+
+Kings gives a covenant as the reason the northern kingdom was not destroyed under Hazael: *because of his covenant with
+Abraham, Isaac, and Jacob, and would not destroy them, and he didn't cast them from his presence as yet* (13:23). The
+three names with *covenant* in one verse are in the WLC only here, at Exodus 2:24, and at Leviticus 26:42, and *had
+respect for them* is Leviticus' covenant blessing, *I will have respect for you … and will establish my covenant with
+you* (Leviticus 26:9). Judah was kept for David's sake (8:19); Israel for the fathers'. See [[The Death of Elisha]] and
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1272,6 +1283,7 @@ covenant is Hebron's (2 Samuel 5:3). The crowned boy is also given *hāʿēḏû
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:34; *So he made a covenant with him, and let him go*.
 - [[Jehoram King of Judah]] — 2 Kings 8:19; *as he promised him to give to him a lamp*; *because of the covenant* (2 Chronicles 21:7).
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:4, 17; *made a covenant with them*; *a covenant between Yahweh and the king and the people, that they should be Yahweh's people*.
+- [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

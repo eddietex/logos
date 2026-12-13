@@ -111,3 +111,14 @@ thousand* (*wəhišʾartî*, 1 Kings 19:18), returns for what Hazael's sword lef
 Jehoahaz of the people any more than fifty horsemen, and ten chariots, and ten thousand footmen* (13:7). Seven thousand
 kept by Yahweh; ten thousand footmen left by the king of Syria. The text does not set the two side by side. See
 [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB 1 Kings 19:17–18; 2 Kings 13:3–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 13:14–25 — the third sword and the first both laid down
+
+Of the three men named at Horeb, Jehu is already dead (10:35); in [[The Death of Elisha]] the other two die within
+eleven verses. Elisha, the last named at Horeb, dies of an illness (13:14, 20); Hazael, the first, dies by the plain formula,
+*Hazael king of Syria died; and Benhadad his son reigned in his place* (13:24). Elisha's last prophecy is about Syria,
+the kingdom whose king he had wept over: Israel will strike it three times (13:19), and does (13:25). Horeb's *him who
+escapes from the sword of Hazael, Jehu will kill; and him who escapes the sword of Jehu, Elisha will kill* (1 Kings
+19:17) is never told as a killing by Elisha; the text does not say how the third sword was fulfilled, and the wiki
+does not supply it. Source: stored WEB 1 Kings 19:17; 2 Kings 13:14–25. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.

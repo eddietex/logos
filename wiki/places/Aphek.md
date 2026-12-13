@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *You will strike the Syrians in Aphek* — 2 Kings 13:17
+
+From his deathbed Elisha has Joash shoot east through the window, and interprets the shot: *Yahweh's arrow of victory,
+even the arrow of victory over Syria; for you will strike the Syrians in Aphek, until you have consumed them* (13:17).
+Aphek is named as a battlefield ahead; Kings tells no battle there in Joash's reign, only that he *struck* Ben Hadad
+*three times, and recovered the cities of Israel* (13:25). It shares its name with the city where Ahab beat a Ben Hadad (1 Kings
+20:26–30), and a battle against Syria at Aphek would fit the earlier site, but the WLC gives every Aphek one lemma
+(*ʾăp̄ēq*, 663) and Kings does not say this is the same place; the notice is filed here on the terms of the others. See
+[[The Death of Elisha]]. Source: stored WEB 1 Kings 20:26–30; 2 Kings 13:17, 25. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-13.
+
 ### *He went up to Aphek* — 1 Kings 20:26–30
 
 *At the return of the year, Ben Hadad mustered the Syrians, and went up to Aphek, to fight against Israel* (20:26). It
@@ -59,6 +70,7 @@ Royal city whose king is counted in Joshua 12:18. No battle is narrated. Joshua 
 Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigned.
 
 ## Appears in
+- [[The Death of Elisha]] — 2 Kings 13:17; *you will strike the Syrians in Aphek, until you have consumed them*.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:26–30; Ben Hadad's muster; the wall falls on the survivors.
 - [[The Philistines Send David Away]] — 1 Samuel 29:1; the Philistine muster; David refused and sent home.
 - [[The Ark Is Captured]] — 1 Samuel 4:1; the Philistine camp.
@@ -80,4 +92,5 @@ Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigne
   [[The Philistines Send David Away]]
 - Ben Hadad musters here the second year; the wall falls on twenty-seven thousand Syrians; Ben Hadad hides in an
   inner room — 1 Kings 20:26–30, [[Ahab's Wars with Ben Hadad]]
+- Named by the dying Elisha as where Joash will strike the Syrians — 2 Kings 13:17, [[The Death of Elisha]]
 

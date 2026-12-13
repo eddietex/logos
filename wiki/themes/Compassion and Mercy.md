@@ -607,6 +607,17 @@ Kings gives the fuller reason at 13:23, *Yahweh was gracious to them, and had co
 covenant with Abraham, Isaac, and Jacob*. See [[Jehoahaz and Jehoash of Israel]] and [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]. Source: stored WEB Exodus 3:9;
 2 Kings 13:4–6, 23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Had compassion on them … would not destroy them* — 2 Kings 13:23
+
+After *Hazael king of Syria oppressed Israel all the days of Jehoahaz* (13:22): *Yahweh was gracious to them, and had
+compassion on them, and had respect for them … and would not destroy them, and he didn't cast them from his presence as
+yet* (13:23). *Raḥam* is in Kings only here and in Solomon's prayer for exiles, *give them compassion before those who
+carried them captive* (1 Kings 8:50). The mercy has a limit, *as yet*, and its reason is the covenant with the fathers,
+not anything Israel did. See [[The Death of Elisha]] and
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -773,6 +784,7 @@ covenant with Abraham, Isaac, and Jacob*. See [[Jehoahaz and Jehoash of Israel]]
   spared.
 - [[The Blinded Arameans]] — 2 Kings 6:21–23; *You shall not strike them*; *Set bread and water before them*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:4; *for he saw the oppression of Israel*.
+- [[The Death of Elisha]] — 2 Kings 13:23; *had compassion on them*; *would not destroy them*; *as yet*.
 
 ## Related themes
 

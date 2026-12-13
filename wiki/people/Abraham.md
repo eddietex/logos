@@ -778,6 +778,16 @@ the calf (33:1). Abraham is a remembered recipient of the oath, not an actor in 
 promise persists even when the terms of divine accompaniment are disputed. See
 [[Show Me Your Glory]].
 
+### *His covenant with Abraham, Isaac, and Jacob* — 2 Kings 13:23
+
+Kings gives the fathers' covenant as the reason the northern kingdom survived Hazael: *Yahweh was gracious to them, and
+had compassion on them, and had respect for them, because of his covenant with Abraham, Isaac, and Jacob, and would not
+destroy them, and he didn't cast them from his presence as yet* (13:23). The three names with *covenant* in one verse
+are in the WLC only here, at Exodus 2:24, and at Leviticus 26:42. Judah was spared *for David's sake* (8:19); Israel, for
+the fathers. Abraham is recalled, not present. See [[The Death of Elisha]] and
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB
+Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1). [[Show Me Your Glory]]
@@ -905,6 +915,8 @@ promise persists even when the terms of divine accompaniment are disputed. See
 - Exodus 32 — Remembered with Isaac and Israel in Moses’ appeal to God’s oath (32:13). [[The Golden Calf]]
 
 - Leviticus 26 — Named in *my covenant* to be remembered in exile, third in a reversed list (26:42). [[Covenant Warnings and Remembered Promises]]
+- 2 Kings 13 — Named in *his covenant with Abraham, Isaac, and Jacob*, the reason Israel was not destroyed under Hazael
+  (13:23). [[The Death of Elisha]]
 
 ## Appears in
 
@@ -1054,6 +1066,8 @@ promise persists even when the terms of divine accompaniment are disputed. See
   to his covenant (Genesis 17:1), and the formula *"to be a God to you"* (17:7–8) is now said to the
   nation — [[I Will Take You as My People - The Covenant Formula]]
 - [[Elijah on Mount Carmel]] — 1 Kings 18:36; *Yahweh, the God of Abraham, of Isaac, and of Israel*.
+- [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
+- [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
 
 ## Related people
 

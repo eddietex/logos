@@ -112,3 +112,11 @@ supply is small and the word comes first: *Yahweh, the God of Israel, says, "The
 17:14), and *Yahweh says, "They will eat, and will have some left over"* (2 Kings 4:43). The difference is in the size of
 the household: a widow, her son, and the prophet at Zarephath; a hundred men in Elisha's company. Source: stored WEB 1
 Kings 17:14–16; 2 Kings 4:42–44. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 13:21 — a third raising, from the grave
+
+Elijah raised one dead child (1 Kings 17:22) and Elisha one in his life (2 Kings 4:35). At Elisha's tomb a dead man
+*touched Elisha's bones, he revived, and stood up on his feet* (13:21): *wayyeḥî*, the verb of 1 Kings 17:22, *and he
+revived*. There is no widow, no upper room, no prayer, and no living prophet; the man is unnamed and no one asks for
+him. See [[The Death of Elisha]] and [[Can These Bones Live - 2 Kings 13.21 and Ezekiel 37.3-10]]. Source: stored WEB 1
+Kings 17:22; 2 Kings 4:35; 13:21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

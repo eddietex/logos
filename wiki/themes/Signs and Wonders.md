@@ -424,6 +424,16 @@ and the one the servant is telling — the raising of the dead — is proved by 
 [[The Shunammite's Land Restored]]. Source: stored WEB Deuteronomy 10:21; Job 5:9; 9:10; 37:5; 2 Kings 8:4–5. WEB Psalm
 71:19; 106:21 checked at bible-api.com, 2026-12-12. Hebrew WLC, 2026-12-12.
 
+### *As soon as the man touched Elisha's bones* — 2 Kings 13:15–21
+
+Two signs close Elisha's life. The arrows are an acted sign with a spoken meaning (13:15–19). The last wonder has no
+word at all: a dead man thrown into Elisha's tomb *touched Elisha's bones, he revived, and stood up on his feet* (13:21),
+the only raising in the Old Testament that no living person brings about. *Bones* with *live* is in the WLC otherwise
+only in Ezekiel's valley (Ezekiel 37:3, 5). See [[The Death of Elisha]] and
+[[Can These Bones Live - 2 Kings 13.21 and Ezekiel 37.3-10]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. WEB Ezekiel 37:3–5 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -556,6 +566,7 @@ and the one the servant is telling — the raising of the dead — is proved by 
   eyes opened.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6; *the Lord had made the army of the Syrians to hear the sound of chariots*.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:4; *all the great things that Elisha has done*.
+- [[The Death of Elisha]] — 2 Kings 13:15–21; the arrow and the three strikes; *he revived, and stood up on his feet*.
 
 ## Related themes
 

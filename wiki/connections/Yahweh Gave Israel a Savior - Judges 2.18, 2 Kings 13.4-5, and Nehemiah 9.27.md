@@ -46,6 +46,17 @@ it is the people's cry. Nehemiah's prayer gives the deliverance to *your manifol
 **Reported, not adopted.** The savior's identity: Joash (13:25), Jeroboam (14:27), Elisha (13:14), or a foreign king
 known from sources outside Scripture.
 
+### 2 Kings 13:14–25 now ingested
+
+[[The Death of Elisha]] tells the rest of the chapter the savior verse sits in. The root of *savior* (*môšîaʿ*, 13:5)
+returns in *Yahweh's arrow of victory* (*ḥēṣ-təšûʿâ*, 13:17), shot by Jehoash under Elisha's hands; and Jehoash *struck*
+Ben Hadad *three times, and recovered the cities of Israel* (13:25). But the narrator also says *Hazael king of Syria
+oppressed Israel all the days of Jehoahaz* (13:22), which seems to put the going out *from under the hand of the
+Syrians* after Jehoahaz's death. **Flagged** on [[The Death of Elisha]] and [[Jehoahaz (son of Jehu)]]: the text
+answers Jehoahaz's prayer within his frame and dates the oppression to the end of his days, and does not reconcile the
+two. The reason given for the mercy in 13:23 — *his covenant with Abraham, Isaac, and Jacob* — is not a savior but the
+fathers. Source: stored WEB 2 Kings 13:4–5, 17, 22–25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Significance
 
 Kings tells the turn of the judges once in its northern history, for the house of Jehu, and leaves its savior without a

@@ -342,6 +342,15 @@ sight, my lord, O king* (16:4). See [[Ziba and Shimei]]. Source: stored WEB 2 Sa
 the last line, *shows loving kindness* (*ḥeseḏ*) *to his anointed* (22:51). See [[David's Song of Deliverance]] and [[David Flees Jerusalem]].
 Source: stored WEB 2 Samuel 22:20, 26, 36, 51; 15:26.
 
+### *Yahweh was gracious to them* — 2 Kings 13:23
+
+*Wayyāḥon YHWH ʾōṯām.* *Ḥānan* is in Kings in six verses, and in the other five it is a person pleading (1 Kings 8:33,
+47, 59; 9:3; 2 Kings 1:13); here alone Yahweh is gracious, to a kingdom that kept Jeroboam's calves. With *raḥam*,
+*had compassion*, the pair is first in the WLC at *I will be gracious to whom I will be gracious, and will show mercy on
+whom I will show mercy* (Exodus 33:19). See [[The Death of Elisha]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. WEB Exodus 33:19 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:20, 26, 51; *because he delighted in me*; *loving kindness to his anointed*.
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *Let me find favor in your sight, my lord, O king*.
@@ -478,6 +487,7 @@ Source: stored WEB 2 Samuel 22:20, 26, 36, 51; 15:26.
 - [[A Good Name]] — Proverbs 22:1, 11; Loving favor above silver; gracious speech wins the king.
 - [[Yahweh Bless You and Keep You]] — Numbers 6:25; grace as the content of a blessing.
 - [[David Anointed King over Judah]] — 2 Samuel 2:5–6; *this kindness* of Jabesh to Saul; *loving kindness and truth*.
+- [[The Death of Elisha]] — 2 Kings 13:23; *Yahweh was gracious to them*.
 
 ## Related themes
 

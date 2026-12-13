@@ -27,6 +27,9 @@ tags: [connection]
 - **2 Kings 4:18–37** — the Shunammite's son: *the child's flesh grew warm … the child sneezed seven times, and the
   child opened his eyes* (4:34–35); the second raising, and like the first a return to this life. See
   [[The Shunammite's Son]].
+- **2 Kings 13:21** — the dead man at Elisha's tomb: *As soon as the man touched Elisha's bones, he revived, and stood
+  up on his feet*. The third raising, and the only one with no living prophet. See [[The Death of Elisha]] and
+  [[Can These Bones Live - 2 Kings 13.21 and Ezekiel 37.3-10]].
 - **Genesis 5:24; 2 Kings 2:11** — Enoch taken, Elijah taken: two men removed from death rather than
   through it. See [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]] and [[Elijah Taken Up to Heaven]], where the man
   who had asked Yahweh to *take away my life* (1 Kings 19:4) is taken up without dying.
@@ -146,3 +149,13 @@ checked) puts the same picture in the Gospel. Source: stored WEB 2 Kings 4:31–
 12:2; John 11:11–14; Hebrews 11:35 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12: 6974 in 22 verses, including 2 Kings 4:31; Isaiah 26:19; Daniel
 12:2; Job 14:12.
+
+### 2 Kings 13:20–21 now ingested
+
+The third raising in Kings happens at a grave. Raiders interrupt a burial; the body is thrown into Elisha's tomb, and
+*as soon as the man touched Elisha's bones, he revived, and stood up on his feet* (13:21). Like the two before it, it is
+a return to this life. Unlike them, no prophet prays or acts: the prophet is dead. *Bones* with *live* is in the WLC
+otherwise only in Ezekiel's valley (37:3, 5), where *lived* and *stood up on their feet* also follow one another (37:10),
+and where Yahweh says *these bones are the whole house of Israel* (37:11). Kings does not read its miracle as a sign of
+anything beyond itself, and the wiki does not. Source: stored WEB 2 Kings 13:20–21. WEB Ezekiel 37:3–11 checked at
+bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

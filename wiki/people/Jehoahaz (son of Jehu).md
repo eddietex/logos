@@ -42,8 +42,14 @@ Samaria; and Joash his son reigned in his place* (13:8–9). See [[Jehoahaz and 
 put his son's in the fortieth; Kings puts it in the thirty-seventh (13:10). Recorded, not resolved; a co-regency is
 reported, not adopted.
 
-**Ahead — not yet ingested (stored WEB).** *Hazael king of Syria oppressed Israel all the days of Jehoahaz* (13:22),
-and the cities taken from him are recovered by his son (13:25).
+### *All the days of Jehoahaz* — 2 Kings 13:22, 25
+
+After Elisha's death the narrator returns to his reign: *Hazael king of Syria oppressed Israel all the days of
+Jehoahaz* (13:22), and his son *took again out of the hand of Benhadad the son of Hazael the cities which he had taken
+out of the hand of Jehoahaz his father by war* (13:25). **Flagged.** 13:5 gives Israel a savior in answer to his prayer,
+*so that they went out from under the hand of the Syrians*; 13:22 says the oppression lasted *all the days of
+Jehoahaz*, and 13:25 puts the recovery under his son. Recorded here and on [[The Death of Elisha]]; the text does not
+reconcile them. Source: stored WEB 2 Kings 13:4–5, 22, 25.
 
 Source: stored WEB 2 Kings 10:30–35; 13:1–25; 23:30–31. Exodus 3:9; 32:11; Judges 2:14; 1 Kings 13:6. WEB 2 Chronicles
 21:17 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
@@ -52,7 +58,8 @@ Source: stored WEB 2 Kings 10:30–35; 13:1–25; 23:30–31. Exodus 3:9; 32:11;
 - Succeeds his father Jehu in Samaria — 2 Kings 10:35, [[Jehu Destroys the Worship of Baal]]
 - Reigns seventeen years; oppressed by Hazael and Ben Hadad; begs Yahweh and is heard; a savior given; his army
   reduced to ten chariots; buried in Samaria — 2 Kings 13:1–9, [[Jehoahaz and Jehoash of Israel]]
-- *(Not yet ingested)* *Hazael … oppressed Israel all the days of Jehoahaz* — 2 Kings 13:22
+- *Hazael … oppressed Israel all the days of Jehoahaz*; the cities taken from him recovered by his son — 2 Kings
+  13:22, 25, [[The Death of Elisha]]
 
 ## Appears in
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:35; *Jehoahaz his son reigned in his place*.
@@ -62,6 +69,7 @@ Source: stored WEB 2 Kings 10:30–35; 13:1–25; 23:30–31. Exodus 3:9; 32:11;
 - [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]
 - [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]
 - [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]
+- [[The Death of Elisha]] — 2 Kings 13:22, 25; *all the days of Jehoahaz*; *out of the hand of Jehoahaz his father*.
 
 ## Related people
 - [[Jehu (son of Nimshi)]] — his father (10:35)

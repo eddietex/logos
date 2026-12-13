@@ -1533,6 +1533,15 @@ in threshing* (13:7). *Thresh* (*dûš*) is Amos's verb for what Damascus did to
 13:5 is told without a battle. See [[Jehoahaz and Jehoash of Israel]] and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB 2 Kings 13:3–7. WEB
 Amos 1:3 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Until you have consumed them* — 2 Kings 13:17–25
+
+The war with Syria is promised at a prophet's deathbed: *you will strike the Syrians in Aphek, until you have consumed
+them* (13:17), cut to *just three times* when the king strikes the ground three times (13:19). Moabite raiding bands
+invade *at the coming in of the year* (13:20). After Hazael's death Jehoash *struck him three times, and recovered the
+cities of Israel* (13:25), the cities lost *by war* under his father. See [[The Death of Elisha]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1827,6 +1836,8 @@ Amos 1:3 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (O
 - [[Ahaziah King of Judah]] — 2 Kings 8:28; Ramoth Gilead against Hazael; *the Syrians wounded Joram*.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–18; Gath taken; *set his face to go up to Jerusalem*; bought off.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:7; fifty horsemen, ten chariots, ten thousand footmen; *like the dust in threshing*.
+- [[The Death of Elisha]] — 2 Kings 13:17–25; *the arrow of victory over Syria*; Moabite bands; *recovered the cities of
+  Israel*.
 
 ## Related themes
 

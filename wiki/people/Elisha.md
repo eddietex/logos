@@ -347,6 +347,27 @@ It is his last act on stage until his deathbed (13:14). See [[Jehu Anointed King
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:16; 2
 Kings 6:12; 9:1–3; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *My father, my father, the chariots of Israel and its horsemen!* — 2 Kings 13:14–21
+
+*Elisha became sick with the illness of which he died* (13:14). He is the first prophet in Kings whose sickness and
+death are told; Elijah, whom he followed, did not die. Between the oil sent to Ramoth Gilead (9:1) and this verse Kings
+has counted Jehu's twenty-eight years and Jehoahaz's seventeen, and it gives him no age. The king of Israel comes down
+to him and weeps over him with the words Elisha cried over Elijah, *My father, my father, the chariots of Israel and its
+horsemen!* (13:14; 2:12). His last act is a sign done with the king's hands: bow and arrows, *Elisha laid his hands on
+the king's hands*, *Open the window eastward*, *Shoot!* — *Yahweh's arrow of victory, even the arrow of victory over
+Syria; for you will strike the Syrians in Aphek, until you have consumed them* (13:15–17). Told to strike the ground, the
+king strikes three times and stops, and *the man of God was angry with him*: five or six would have consumed Syria;
+*now you will strike Syria just three times* (13:18–19), his last words. *Qāṣap̄*, *be angry*, is in Kings only here and
+of Naaman at Elisha's door (5:11). *Elisha died, and they buried him* (13:20); no place is named. A burial party,
+surprised by Moabite raiders, throws its dead man into his tomb, and *as soon as the man touched Elisha's bones, he
+revived, and stood up on his feet* (13:21) — a raising with no word, no prayer, and no living prophet. Elijah raised one
+dead child; Elisha one in his life (4:35) and one from the grave. His word is fulfilled after him: Jehoash *struck him
+three times, and recovered the cities of Israel* (13:25). See [[The Death of Elisha]],
+[[The Chariots of Israel and Its Horsemen - 2 Kings 2.12, 6.17, and 13.14]], and
+[[Can These Bones Live - 2 Kings 13.21 and Ezekiel 37.3-10]]. A count that makes his miracles double Elijah's, the
+double portion of 2:9, with the tomb completing it, is reported, not adopted. Source: stored WEB 1 Kings 17:22; 2 Kings
+2:9–12; 4:35; 5:11; 9:1; 10:36; 13:1, 14–25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Named at Horeb as the prophet Elijah is to anoint in his place; the third sword — 1 Kings 19:16–17,
@@ -394,6 +415,9 @@ Kings 6:12; 9:1–3; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2
   [[Hazael Kills Ben Hadad]]
 - Sends one of the sons of the prophets with a vial of oil to anoint Jehu at Ramoth Gilead — 2 Kings 9:1–3,
   [[Jehu Anointed King]]
+- Sick to death; wept over by Joash king of Israel, *My father, my father, the chariots of Israel and its horsemen!*;
+  the arrow of victory shot from the east window; angry when the king strikes three times; dies and is buried; a dead
+  man thrown into his tomb revives at the touch of his bones — 2 Kings 13:14–21, [[The Death of Elisha]]
 
 ## Appears in
 
@@ -501,6 +525,9 @@ Kings 6:12; 9:1–3; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2
 - [[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]]
 - [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]
 - [[Jehu Anointed King]] — 2 Kings 9:1–3; *Elisha the prophet*; *take this vial of oil in your hand*.
+- [[The Death of Elisha]] — 2 Kings 13:14–21; *My father, my father*; *Yahweh's arrow of victory*; *the man of God was
+  angry with him*; *Elisha died, and they buried him*; *touched Elisha's bones*.
+- [[Can These Bones Live - 2 Kings 13.21 and Ezekiel 37.3-10]]
 
 ## Related people
 
@@ -531,6 +558,7 @@ Kings 6:12; 9:1–3; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2
   (7:2)
 - [[Ben Hadad (of Elisha's time)]] — whose siege of Samaria he sits through, and whose lifting he foretells (6:24–7:1);
   who sends to him from his sickbed, and whose death he foresees (8:7–10)
+- [[Joash (son of Jehoahaz)]] — the king who weeps over him, shoots the arrow, and strikes three times (13:14–19)
 
 ## Themes associated
 
@@ -564,3 +592,4 @@ Kings 6:12; 9:1–3; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2
 - [[Deception]]
 - [[Famine and Plenty]]
 - [[Hope]]
+- [[Burial and the Grave]]

@@ -98,6 +98,15 @@ Hannah his wife*, in the same verse. The rescue the verb turns on here is a birt
 [[Hannah Asks Yahweh for a Son]]. Source: stored WEB Genesis 30:22; 1 Samuel 1:11, 19; Hebrew WLC
 (OpenScriptures morphhb), 2026-11-17.
 
+### 2 Kings 13:23 — the covenant without the word *remembered*
+
+[[The Death of Elisha]] gives the third verse in the WLC that names *covenant* with Abraham, Isaac, and Jacob together
+(Exodus 2:24; Leviticus 26:42; 2 Kings 13:23). Exodus and Leviticus say Yahweh *remembered* or *will remember* it; Kings
+says he *was gracious … had compassion … had respect for them, because of his covenant*. The act is the same kind —
+mercy to a people under an enemy for the fathers' sake — and the verb of memory is absent. See
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB
+Exodus 2:24; Leviticus 26:42; 2 Kings 13:23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Significance
 
 - **It makes the exodus a kept promise rather than a new decision.** Exodus 2:24 grounds everything

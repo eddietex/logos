@@ -620,6 +620,15 @@ At his own deathbed a king of Israel weeps over him (13:14). Jesus *saw the city
 children dashed to the ground (Luke 19:41–44, WEB checked); the New Testament does not cite 2 Kings 8. See [[Hazael Kills Ben Hadad]] and
 [[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]]. Source: stored WEB 2 Kings 8:7–15; 13:14.
 
+### *Wept over him* — 2 Kings 13:14
+
+Joash king of Israel *came down to him, and wept over him* (*wayyēḇk ʿal-pānāyw*, *over his face*), and cried *My
+father, my father, the chariots of Israel and its horsemen!* — Elisha's words over Elijah (2:12). *Weep* with *face* is
+first in the WLC at Joseph over his dead father (Genesis 50:1). Kings has just judged the king *evil* and does not
+reconcile it with his tears. No other mourning for Elisha is told. See [[The Death of Elisha]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -763,6 +772,7 @@ children dashed to the ground (Luke 19:41–44, WEB checked); the New Testament 
 - [[The Shunammite's Son]] — 2 Kings 4:27–28; *her soul is troubled within her*; *Did I ask you for a son?*
 - [[Famine in Besieged Samaria]] — 2 Kings 6:30; *he tore his clothes*; *sackcloth underneath on his body*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:11–12; *the man of God wept*; *Why do you weep, my lord?*
+- [[The Death of Elisha]] — 2 Kings 13:14; *wept over him*; *My father, my father*.
 
 ## Related themes
 

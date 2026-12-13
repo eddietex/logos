@@ -11,7 +11,7 @@ tags: [connection]
   there"* (stored WEB)
 - [[Yahweh Appears to Solomon Again]] — **1 Kings 9:3, 7** — *to put my name there forever*; *I will cut off Israel
   out of the land … and I will cast this house, which I have made holy for my name, out of my sight* (stored WEB)
-- **2 Kings 13:23** *(not yet ingested; WEB checked)* — *he didn't cast them from his presence as yet*
+- [[The Death of Elisha]] — **2 Kings 13:23** — *he didn't cast them from his presence as yet*
 - **2 Kings 17:18–23** *(not yet ingested; WEB checked)* — *Yahweh … removed them out of his sight. There was none left
   but the tribe of Judah only … until Yahweh removed Israel out of his sight, as he said by all his servants the
   prophets*
@@ -56,6 +56,14 @@ whose completion opens 9:1 are named first in 25:9, in the same order.
 **Jeremiah.** Jeremiah's temple sermon uses the same threat with Shiloh as its precedent: *I will do to the house which
 is called by my name, in which you trust … as I did to Shiloh. I will cast you out of my sight* (*wəhišlaḵtî ʾeṯḵem
 mēʿal pānāy*, 7:14–15). See [[Shiloh Forsaken - 1 Samuel 4, Psalm 78.60-64, and Jeremiah 7.12-14]].
+
+### 2 Kings 13:23 now ingested
+
+In [[The Death of Elisha]] the verb is used twice in three verses. A burial party *threw* (*wayyašlîḵû*) its dead man
+into Elisha's tomb, and he lived (13:21); Yahweh *didn't cast them* (*wəlōʾ hišlîḵām*) *from his presence as yet*
+(13:23). *Hišlîḵ*, *until now* (*ʿaḏ-ʿāttâ*), stands in one verse in the WLC only here. The narrator's *now* is before
+the casting-out Kings tells at 17:20; that it preserves a source written before the fall of Samaria is reported, not
+adopted. Source: stored WEB 2 Kings 13:21–23; 17:20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

@@ -509,6 +509,16 @@ king's second closing; his son *slept with his fathers, even with the kings of I
 and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Kings 10:35;
 13:9, 13; 14:16, 29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *They threw the man into Elisha's tomb* — 2 Kings 13:20–21
+
+*Elisha died, and they buried him* (13:20); Kings names no place and no mourners beyond the king's tears. A burial is
+interrupted by Moabite raiders, the body is thrown into *Elisha's tomb* (*qeḇer*), and *as soon as the man touched
+Elisha's bones, he revived* (13:21). The Torah made a man who touched *a bone of a man, or a grave* unclean seven days
+(Numbers 19:16); here the grave gives life. Compare the man of God from Judah's bones, left alone at Bethel (1 Kings
+13:31; 2 Kings 23:18). See [[The Death of Elisha]].
+Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -669,6 +679,7 @@ and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
 - [[The End of Joash's Reign]] — 2 Kings 12:21; *buried him with his fathers in David's city*, not said to sleep with
   them; *not in the tombs of the kings* (2 Chronicles 24:25).
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:9, 13; *buried in Samaria with the kings of Israel*.
+- [[The Death of Elisha]] — 2 Kings 13:20–21; *they buried him*; *Elisha's tomb*; *touched Elisha's bones*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

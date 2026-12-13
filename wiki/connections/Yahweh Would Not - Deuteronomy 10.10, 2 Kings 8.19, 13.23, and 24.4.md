@@ -13,7 +13,7 @@ tags: [connection]
   Stored WEB.
 - [[Jehoram King of Judah]] — **2 Kings 8:19** — *However Yahweh would not destroy Judah, for David his servant's sake*
   (*wəlōʾ-ʾāḇâ YHWH ləhašḥîṯ ʾeṯ-yəhûḏâ*). Stored WEB.
-- **2 Kings 13:23** *(not yet ingested; stored WEB)* — Israel under Jehoahaz: *because of his covenant with Abraham,
+- [[The Death of Elisha]] — **2 Kings 13:23** — Israel under Jehoahaz: *because of his covenant with Abraham,
   Isaac, and Jacob, and would not destroy them, and he didn't cast them from his presence as yet*
 - **2 Kings 24:4** *(not yet ingested; stored WEB)* — Judah under Jehoiakim: *for he filled Jerusalem with innocent
   blood, and Yahweh would not pardon* (*wəlōʾ-ʾāḇâ YHWH lislōaḥ*)
@@ -37,6 +37,15 @@ the curse into a blessing (Deuteronomy 23:5). In Kings its last use turns it rou
 24:4), of Manasseh's sins and the innocent blood he shed. The phrase that kept Judah in Jehoram's day is the phrase that
 gives it up under Jehoiakim. Between them, in the WLC, the formula *for David's sake* is used twice more, for the city
 under Sennacherib (19:34; 20:6), and then not again.
+
+### 2 Kings 13:23 now ingested
+
+In [[The Death of Elisha]] the refusal to destroy is the last of three verbs of favor, *Yahweh was gracious to them, and
+had compassion on them, and had respect for them*, and its reason is *his covenant with Abraham, Isaac, and Jacob*. The
+northern kingdom has no David to be spared for; the reason reaches past David to the fathers both kingdoms share. *As
+yet* marks the limit Kings will reach at 17:18–23. See
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB 2
+Kings 8:19; 13:22–23; 17:18–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

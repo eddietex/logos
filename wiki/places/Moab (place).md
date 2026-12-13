@@ -397,6 +397,15 @@ against Israel*, and the armies go home (3:27). Moab is not retaken: its bands r
 [[Is the Tree of the Field Man - Deuteronomy 20.19, 2 Kings 3, and Jeremiah 6]]. Source: stored WEB Deuteronomy 2:9; 2
 Kings 3:4–27; 13:20; 24:2.
 
+### *The bands of the Moabites invaded the land* — 2 Kings 13:20
+
+*Elisha died, and they buried him. Now the bands of the Moabites invaded the land at the coming in of the year* (13:20).
+A burial party sees one of these raiding bands, throws its dead man into Elisha's tomb, and the man revives (13:21).
+*Bands of Moab* (*gəḏûḏê Môʾāḇ*) is in the WLC only here and at 24:2, where Yahweh sends them with Chaldean, Syrian,
+and Ammonite bands against Judah. The Moab Israel ruined but did not take (3:25–27) is raiding Israel's land in
+Jehoash's reign. *At the coming in of the year* (*bāʾ šānâ*) is in the WLC only here. See [[The Death of Elisha]].
+Source: stored WEB 2 Kings 3:25–27; 13:20–21; 24:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 7; Moabite wives; *Chemosh the abomination of Moab*.
 - [[David's Mighty Men]] — 2 Samuel 23:20; *the two sons of Ariel of Moab* (WEB; no *sons* in the Hebrew).
@@ -476,6 +485,7 @@ Kings 3:4–27; 13:20; 24:2.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Chemosh the god of Moab*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1; *Moab rebelled against Israel after the death of Ahab*.
 - [[The Campaign Against Moab]] — 2 Kings 3:4–27; the tribute and rebellion; the rout; the land ruined; Kir Hareseth.
+- [[The Death of Elisha]] — 2 Kings 13:20–21; *the bands of the Moabites invaded the land at the coming in of the year*.
 
 ## Related places
 
@@ -511,3 +521,5 @@ Kings 3:4–27; 13:20; 24:2.
 - Rebels against Israel after Ahab's death — 2 Kings 1:1, [[Ahaziah Inquires of Baal Zebub]]
 - [[The Campaign Against Moab]] — Israel, Judah, and Edom invade; Moab routed and its land ruined; the king's son
   offered on the wall; the armies withdraw (2 Kings 3:4–27).
+- Its raiding bands invade Israel the year Elisha dies; one interrupts a burial at his tomb — 2 Kings 13:20–21,
+  [[The Death of Elisha]]
