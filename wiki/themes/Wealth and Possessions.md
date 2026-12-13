@@ -1272,6 +1272,16 @@ treasuries had been emptied to Hazael (12:18); now they are taken by a king of I
 pledges*, the hostages, is in the WLC only here and in Chronicles' copy. See [[Amaziah King of Judah]] and
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 2 Kings 12:18; 14:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *From each man fifty shekels of silver* — 2 Kings 15:19–20
+
+[[Menahem]] pays [[Pul (king of Assyria)]] *one thousand talents of silver*, and raises it by a levy on *all the mighty
+men of wealth*, *from each man fifty shekels of silver* (15:19–20). Where earlier kings stripped the temple and the
+palace treasuries to buy off an enemy (1 Kings 15:18; 2 Kings 12:18), Menahem taxes the men of Israel by head. *Fifty
+shekels of silver* is the law's valuation of a man between twenty and sixty years old (Leviticus 27:3). *A thousand
+talents of silver* is the sum Hanun of Ammon paid to hire Aramean chariots against David (1 Chronicles 19:6). The text
+does not judge the tax. See [[Menahem, Pekahiah, and Pekah]]. Source: stored WEB Leviticus 27:3; 1 Kings 15:18; 2 Kings 12:18; 15:19–20. WEB 1
+Chronicles 19:6 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1650,6 +1660,7 @@ pledges*, the hostages, is in the WLC only here and in Chronicles' copy. See [[A
 - [[The End of Joash's Reign]] — 2 Kings 12:18; the holy things of four kings and *all the gold that was found*, sent to
   Hazael.
 - [[Amaziah King of Judah]] — 2 Kings 14:14; *all the gold and silver, and all the vessels*; the hostages.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20; a thousand talents to Pul; fifty shekels a man.
 
 ## Related themes
 
@@ -1678,3 +1689,4 @@ pledges*, the hostages, is in the WLC only here and in Chronicles' copy. See [[A
 - [[Laban (person)]] — who reads his own prosperity correctly and detains its cause
 - [[Job (person)]] — introduced by his possessions, stripped of them, and given twice as many back
 - [[Elihu the Buzite]] — *"Would your wealth sustain you in distress?"* (Job 36:19)
+- [[Menahem]] — who taxed the mighty men of wealth to pay Assyria (2 Kings 15:20)

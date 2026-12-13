@@ -43,6 +43,12 @@ Hazor, *the head of all those kingdoms* (Joshua 11:10–13); Judges gives it a k
 reigned in Hazor* (Judges 4:2); now Israel's king builds it. Kings does not describe the work. See
 [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 11:10–13; Judges 4:2; 1 Kings 9:15.
 
+### *Came and took* — 2 Kings 15:29
+
+*Tiglath Pileser king of Assyria came and took Ijon, Abel Beth Maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all
+the land of Naphtali; and he carried them captive to Assyria* (15:29). A Hazor is taken in the list of the north. The text does not say whether it is Jabin's city (Joshua 11; Judges 4:2) or the one Solomon built (1 Kings 9:15); the list's sum, *all the land of Naphtali*, places it in Naphtali's land, as Joshua 19:36 does. See [[Menahem, Pekahiah, and Pekah]] and [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 2 Kings 15:29 and the verses cited. WEB Isaiah 9:1; Matthew
+4:13–16 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[Jael and Sisera]] — Judges 4:17; *Jabin the king of Hazor*.
 - [[Deborah and Barak]] — Judges 4:2; Jabin *reigned in Hazor*.
@@ -51,6 +57,7 @@ reigned in Hazor* (Judges 4:2); now Israel's king builds it. Kings does not desc
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:9; *Sisera, captain of the army of Hazor*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15; built by the levy.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; taken by Tiglath Pileser
 
 ## Related places
 - [[Hermon]] · [[Sidon (city)]]
@@ -60,3 +67,4 @@ reigned in Hazor* (Judges 4:2); now Israel's king builds it. Kings does not desc
 - Its king counted (12:19).
 - Its king Jabin at peace with Heber's house, then subdued and destroyed (Judges 4:17, 23–24).
 - Built by Solomon's levy — 1 Kings 9:15, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Taken by Tiglath Pileser, and its people carried to Assyria — 2 Kings 15:29

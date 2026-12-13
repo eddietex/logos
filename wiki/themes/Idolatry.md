@@ -980,6 +980,13 @@ didn't depart from the sins of Jeroboam the son of Nebat* (15:9). Shallum, after
 [[Zechariah and Shallum]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings
 15:9, 13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He didn't depart all his days* — 2 Kings 15:18, 24, 28
+
+The refrain of the sins of Jeroboam is said of three kings in fifteen verses: Menahem, *all his days* — *kol-yāmāyw*,
+which closes the refrain in the WLC only here (15:18) — Pekahiah (15:24), and Pekah (15:28). Nothing else in the three
+verdicts distinguishes the kings. See [[Menahem, Pekahiah, and Pekah]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 15:17–31. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1175,6 +1182,7 @@ didn't depart from the sins of Jeroboam the son of Nebat* (15:9). Shallum, after
 - [[Amaziah King of Judah]] — 2 Kings 14:4; *the high places were not taken away*.
 - [[Azariah King of Judah]] — 2 Kings 15:4; *the high places were not taken away*.
 - [[Zechariah and Shallum]] — 2 Kings 15:9; *as his fathers had done*; *the sins of Jeroboam the son of Nebat*.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:18, 24, 28; the refrain three times; *all his days*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

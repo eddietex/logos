@@ -19,7 +19,8 @@ tags: [connection]
 - **2 Kings 10:9** *(not yet ingested; WEB checked)* — *I conspired against my master and killed him*
 - [[Zechariah and Shallum]] — **2 Kings 15:10, 15** — *Shallum the son of Jabesh conspired against him*; *his
   conspiracy which he made*
-- **2 Kings 15:25, 30** *(not yet ingested; WEB checked)* — Pekah against Pekahiah, Hoshea against Pekah
+- [[Menahem, Pekahiah, and Pekah]] — **2 Kings 15:25, 30** — *Pekah the son of Remaliah, his captain, conspired against him*; *Hoshea the son of
+  Elah made a conspiracy against Pekah*
 - **2 Kings 17:4** *(not yet ingested; WEB checked)* — *The king of Assyria found conspiracy in Hoshea*
 - [[The End of Joash's Reign]] — **2 Kings 12:20–21** — *His servants arose, and made a conspiracy, and struck Joash*
 - [[Amaziah King of Judah]] — **2 Kings 14:19**; and **21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Amaziah and
@@ -164,3 +165,16 @@ conspiracy — keeps the throne a month; his formula names his coup as his one a
 conspirator. See [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]], [[Shallum (son of Jabesh)]], and
 [[Menahem]]. Source: stored WEB 1 Kings 16:20; 2 Kings 15:10–15, 25, 30. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
+
+### 2 Kings 15:25, 30 now ingested — Pekah, and Hoshea
+
+In [[Menahem, Pekahiah, and Pekah]] the last two northern lines of the table are given. *Pekah the son of Remaliah, his captain, conspired
+against him and attacked him in Samaria, in the fortress of the king's house … He killed him, and reigned in his place*
+(15:25): an officer, as Zimri and Jehu were, killing a king's son in his second year, as Baasha and Zimri did. *Hoshea
+the son of Elah made a conspiracy against Pekah … attacked him, killed him, and reigned in his place* (15:30), with
+the verb and its own noun, *wayyiqšor-qešer*, found in the WLC elsewhere only at 12:20 (WLC 12:21), of Joash's
+servants in Judah. Of the six kings from Zechariah to Hoshea, four are killed by the next; Menahem, between them, dies
+in peace. Hoshea is the last king of Israel to come to the throne by conspiracy, and the next conspiracy named in the
+north is his own, found out by Assyria (17:4). See [[Pekah]], [[Pekahiah]], [[Hoshea (son of Elah)]], and
+[[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]. Source: stored WEB 2 Kings 12:20; 15:22–30;
+17:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -51,12 +51,20 @@ Source: stored WEB Genesis 12:17; 1 Kings 9:26; 2 Kings 14:17–22; 15:1–7, 13
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma 5838 in forty-four verses; lemma 5818 in
 twenty-six, among them 2 Kings 15:13, 30, 32, 34; Isaiah 1:1; 6:1; 7:1; Hosea 1:1; Amos 1:1; Zechariah 14:5.
 
+### *In the fiftieth year … in the fifty-second year of Azariah* — 2 Kings 15:17–27
+
+Three more northern accessions are dated by him: Menahem's in his thirty-ninth year (15:17), Pekahiah's in his fiftieth
+(15:23), and Pekah's in his fifty-second (15:27), the last of his fifty-two (15:2). Within the pericope the figures
+agree; the problem with 15:8 against chapter 14 stands (flagged on [[Zechariah and Shallum]]). Hoshea's coup is dated
+*in the twentieth year of Jotham the son of Uzziah* (15:30), the patronymic using his other name. See [[Menahem, Pekahiah, and Pekah]]. Source: stored WEB 2 Kings 15:2, 17–30.
+
 ## Timeline / key events
 - Made king at sixteen by *all the people of Judah* after his father's murder — 2 Kings 14:21, [[Amaziah King of Judah]]
 - Builds Elath and restores it to Judah — 2 Kings 14:22, [[Amaziah King of Judah]]
 - Reigns fifty-two years in Jerusalem; right, as his father; the high places left — 2 Kings 15:1–4, [[Azariah King of Judah]]
 - Struck by Yahweh with leprosy to the day of his death; lives in a separate house; Jotham over the household — 2 Kings 15:5, [[Azariah King of Judah]]
 - Sleeps with his fathers; buried in David's city; Jotham reigns — 2 Kings 15:7, [[Azariah King of Judah]]
+- Menahem's, Pekahiah's, and Pekah's accessions dated by his thirty-ninth, fiftieth, and fifty-second years — 2 Kings 15:17, 23, 27
 
 ## Appears in
 - [[Amaziah King of Judah]] — 2 Kings 14:21–22; *All the people of Judah took Azariah*; *He built Elath*.
@@ -68,6 +76,7 @@ twenty-six, among them 2 Kings 15:13, 30, 32, 34; Isaiah 1:1; 6:1; 7:1; Hosea 1:
 - [[To the Day of His Death - Judges 13.7, 1 Samuel 15.35, 2 Samuel 6.23, and 2 Kings 15.5]]
 - [[Zechariah and Shallum]] — 2 Kings 15:8, 13; *Azariah king of Judah*, and the first *Uzziah king of Judah* in Kings,
   in the synchronisms of Zechariah and Shallum.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17, 23, 27, 30; the synchronisms
 
 ## Related people
 - [[Amaziah (son of Joash)]] — his father (14:21)

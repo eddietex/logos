@@ -305,6 +305,8 @@ begins with the next verse.
   bible-api.com)*
 - [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]] — Zimri's formula and Shallum's; Omri goes up to
   Tirzah, Menahem from it
+- [[Menahem, Pekahiah, and Pekah]] (2 Kings 15:25) — Pekahiah killed *in the fortress of the king's house*, the phrase of 16:18
+- [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]
 
 ## Notes
 

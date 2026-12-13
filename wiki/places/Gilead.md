@@ -273,6 +273,15 @@ Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
 
 Here: named twice in the verse; Amos remembers that Syria *threshed Gilead with threshing instruments of iron* (Amos 1:3, WEB checked).
 
+### *Fifty men of the Gileadites* … *Gilead* taken — 2 Kings 15:25, 29
+
+Pekah kills Pekahiah *with fifty men of the Gileadites* (15:25), *mibbənê Gilʿāḏîm*, the word for Jair, Jephthah, and
+Barzillai; and four verses later Gilead is among the lands Tiglath Pileser takes, *and he carried them captive to
+Assyria* (15:29). Hazael had taken *all the land of Gilead* in Jehu's days (10:33); now Assyria takes it. Chronicles
+names the tribes of Gilead carried away by *Pul … and Tilgath Pilneser* (1 Chronicles 5:26). See [[Menahem, Pekahiah, and Pekah]] and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 2 Kings 10:33; 15:25, 29. WEB 1
+Chronicles 5:26 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *the sons of Barzillai the Gileadite*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; a station on the census route.
@@ -327,6 +336,7 @@ Here: named twice in the verse; Amos remembers that Syria *threshed Gilead with 
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13, 19; Ramoth Gilead; *the land of Gilead*.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; Elijah *one of the settlers of Gilead*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:25, 29; the fifty Gileadites; Gilead taken by Tiglath Pileser
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)
@@ -361,4 +371,5 @@ Here: named twice in the verse; Amos remembers that Syria *threshed Gilead with 
 - Elijah the Tishbite, *one of the settlers of Gilead*, swears the drought to Ahab — 1 Kings 17:1,
   [[Elijah Fed by Ravens]]
 - Taken by Hazael, with the whole land east of the Jordan — 2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]
-
+- Fifty Gileadites with Pekah against Pekahiah — 2 Kings 15:25
+- Taken by Tiglath Pileser, its people carried to Assyria — 2 Kings 15:29

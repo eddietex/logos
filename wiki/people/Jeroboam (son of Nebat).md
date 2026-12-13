@@ -241,6 +241,11 @@ Kings, the first was against this Jeroboam's house (1 Kings 14:10); the last des
 [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]. Source: stored WEB 1 Kings 14:10;
 2 Kings 14:23–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### Menahem, Pekahiah, and Pekah — 2 Kings 15:18, 24, 28
+
+Three verdicts in fifteen verses measure three kings by him, and the first adds *all his days* (15:18). See [[Menahem, Pekahiah, and Pekah]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 15:18, 24, 28.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -315,6 +320,7 @@ Kings, the first was against this Jeroboam's house (1 Kings 14:10); the last des
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:24; *the sins of Jeroboam the son of Nebat*, in his namesake's verdict.
 - [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]
 - [[Zechariah and Shallum]] — 2 Kings 15:9; *the sins of Jeroboam the son of Nebat*, in Zechariah's verdict.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:18, 24, 28; the refrain for Menahem, Pekahiah, and Pekah
 
 ## Related people
 

@@ -51,6 +51,13 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31; 15:25; Micah 6:16 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *The fortress of the king's house* — 2 Kings 15:25
+
+The *ʾarmôn bêṯ-hammeleḵ* into which Zimri went to die (1 Kings 16:18) is named again in the WLC only once: Pekah, *his
+captain*, kills Pekahiah *in Samaria, in the fortress of the king's house* (15:25). Zimri was an officer who killed his
+king; Pekah is another. See [[Menahem, Pekahiah, and Pekah]] and [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]. Source:
+stored WEB 1 Kings 16:9, 18; 2 Kings 15:25.
+
 ## Timeline / key events
 
 - Captain of half Elah's chariots; conspires and kills Elah in Arza's house in Tirzah — 1 Kings 16:9–10,
@@ -73,6 +80,8 @@ Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31
 - [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]]
 - [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]] — *his treason that he committed*, and Shallum's
   formula in the same words
+- [[Menahem, Pekahiah, and Pekah]] — the fortress of the king's house (2 Kings 15:25)
+- [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]
 
 ## Related people
 
@@ -85,6 +94,7 @@ Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31
 - [[Jezebel (daughter of Ethbaal)]] — who calls Jehu by his name (2 Kings 9:31)
 - [[Jehu (son of Nimshi)]] — the officer she names after him (2 Kings 9:31)
 - [[Shallum (son of Jabesh)]] — the other conspirator whose formula names only his conspiracy (2 Kings 15:15)
+- [[Pekah]] — another officer who killed his king, in the same room's name (2 Kings 15:25)
 
 ## Themes associated
 

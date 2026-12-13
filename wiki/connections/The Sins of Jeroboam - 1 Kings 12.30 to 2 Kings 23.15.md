@@ -177,3 +177,10 @@ the sins of Jeroboam the son of Nebat, with which he made Israel to sin* (15:9),
 fathers*, plural. His killer Shallum, who reigns a month, is the one king of Israel whose reign Kings measures and gives
 neither the refrain nor any verdict (15:13–15). Source: stored WEB 2 Kings 15:9–15. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-13.
+
+### 2 Kings 15:18, 24, 28 — Menahem, Pekahiah, and Pekah
+
+In [[Menahem, Pekahiah, and Pekah]] the refrain is said three times in fifteen verses, in its plain form for Pekahiah and Pekah (15:24, 28) and with
+*all his days*, *kol-yāmāyw*, for Menahem (15:18) — the only time in the WLC those words close it. That *in his days*
+belongs to the next verse, as some Greek witnesses read, is reported, not adopted. Source: stored WEB 2 Kings 15:18–19,
+24, 28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

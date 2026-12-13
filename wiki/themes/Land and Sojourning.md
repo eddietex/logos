@@ -1343,6 +1343,16 @@ Jeroboam's border, Damascus, and Hamath (14:25, 28). Amos turns the span into th
 [[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *He carried them captive to Assyria* — 2 Kings 15:29
+
+The first deportation of Israel in Kings: *wayyaglēm ʾaššûrâ*, *and he carried them captive to Assyria* (15:29), after
+[[Tiglath Pileser]] took the north and Gilead. Jeroboam son of Joash had *restored the border of Israel* (14:25); within
+two reigns the north of that border is gone, and its people with it. Chronicles names the eastern tribes carried away
+*to this day* (1 Chronicles 5:26); Isaiah names *the land of Zebulun and the land of Naphtali* brought into contempt and
+promised glory (Isaiah 9:1). See [[Menahem, Pekahiah, and Pekah]], [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]], and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 2 Kings 14:25; 15:29. WEB 1
+Chronicles 5:26; Isaiah 9:1 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1851,6 +1861,7 @@ Jeroboam's border, Damascus, and Hamath (14:25, 28). Amos turns the span into th
   possession?*
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–6; *stay for a while wherever you can*; seven years among the Philistines; *Restore all that was hers*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *he restored the border of Israel from the entrance of Hamath to the sea of the Arabah*.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the first deportation to Assyria.
 
 ## Related themes
 

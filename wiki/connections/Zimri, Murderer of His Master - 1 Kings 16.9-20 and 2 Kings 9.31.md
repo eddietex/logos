@@ -76,3 +76,10 @@ parallel is set out on [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 King
 founder of Jehu's house a Zimri; it is the man who ends that house whose record reads like Zimri's. Kings does not draw
 the line. See [[Zechariah and Shallum]]. Source: stored WEB 1 Kings 16:20; 2 Kings 9:31; 15:10–15. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 15:25 — the fortress of the king's house
+
+The *ʾarmôn bêṯ-hammeleḵ*, where Zimri burned the palace over himself (1 Kings 16:18), is named again in the WLC only
+when Pekah, *his captain*, kills Pekahiah in it (15:25). See [[Menahem, Pekahiah, and Pekah]] and
+[[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]. Source: stored WEB 1 Kings 16:18; 2 Kings
+15:25.

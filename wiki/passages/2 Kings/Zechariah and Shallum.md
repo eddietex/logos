@@ -215,7 +215,8 @@ Israelite town, if Tiphsah is one, and the narrator moves straight on to his acc
 - [[Elah, Zimri, and Omri]] (1 Kings 16:8–23) — Zimri's seven days; Omri goes up against Tirzah
 - [[Azariah King of Judah]] (15:1–7) — the king of Judah by whose years the reigns are dated
 - [[Hazael Kills Ben Hadad]] (8:12) — *rip up their pregnant women*, foretold with tears
-- 2 Kings 15:17–31 *(stored WEB; not yet ingested)* — Menahem's reign, and the three that follow; Deuteronomy 20:10–14
+- [[Menahem, Pekahiah, and Pekah]] (15:17–31) — Menahem's reign, and the two that follow
+- Deuteronomy 20:10–14
   and 21:13 *(stored WEB)*; Hosea 1:1, 4; 7:7; 8:4; 13:16; Amos 1:13; 7:9–11 *(WEB checked)*
 
 ## Notes

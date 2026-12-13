@@ -194,6 +194,16 @@ and his father a man of Tyre (1 Kings 7:14). Naphtali's lot lay in the north, in
 Chronicles makes the mother *a woman of the daughters of Dan* (2 Chronicles 2:14, WEB checked), and the two are
 recorded, not resolved. See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]]. Source: stored WEB Joshua 19:29, 32–39; 1 Kings 7:14.
 
+### *All the land of Naphtali* — 2 Kings 15:29
+
+*Tiglath Pileser king of Assyria came and took Ijon, Abel Beth Maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all
+the land of Naphtali; and he carried them captive to Assyria* (15:29): the tribe's land is the first of Israel's to be
+deported. Ben Hadad had struck *all the land of Naphtali* for Asa (1 Kings 15:20); Assyria takes it. Isaiah names it as
+the land brought into contempt *in the former time* and made glorious *in the latter* (Isaiah 9:1), and Matthew
+quotes him when Jesus settles *in the region of Zebulun and Naphtali* (Matthew 4:13–15). See [[Menahem, Pekahiah, and Pekah]] and
+[[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings
+15:29. WEB Isaiah 9:1; Matthew 4:13–15 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Timeline / key events
 
 - Born to [[Bilhah]] and named by [[Rachel]]; *"I have wrestled with my sister… and have prevailed"* —
@@ -213,6 +223,7 @@ recorded, not resolved. See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]
 - Numbers 7:78–83 — Naphtali gives twelfth at the altar's dedication, through Ahira. [[The Offerings of the Twelve Princes]]
 - Numbers 10:27 — Naphtali marches in Dan's camp, last named. [[The March from Sinai]]
 - 1 Kings 15:20 — *all the land of Naphtali* struck by Ben Hadad's captains, at Asa's request. [[Abijam and Asa of Judah]]
+- *All the land of Naphtali* taken by Tiglath Pileser and deported — 2 Kings 15:29
 
 ## Appears in
 
@@ -286,6 +297,8 @@ recorded, not resolved. See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:15; a provisioning district under one of the twelve officers.
 - [[Hiram's Bronze Work]] — 1 Kings 7:14; the tribe of the bronze worker's mother.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:20; *all Chinneroth, with all the land of Naphtali*.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29
+- [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]
 
 ## Related people
 

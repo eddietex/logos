@@ -39905,3 +39905,80 @@ people* for the hapax *qāḇāl-ʿām*; *a month* for *yeraḥ-yāmîm*; *his c
 Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
 above. WEB from the stored books; Hosea 1:1, 4; 7:7; 8:4; 13:16; Amos 1:13; 7:9, 11; Genesis 29:14; Numbers 11:20
 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 15.17-31 — Menahem, Pekahiah, and Pekah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 15:17–31.
+Created [[Menahem, Pekahiah, and Pekah]]. WLC checks: lemma 6322 (*Pul*) only 2 Kings 15:19; 1 Chronicles 5:26; Isaiah
+66:19 (a people there); lemma 8407 (*Tiglath Pileser*) in six verses; lemma 6494 (*Pekahiah*) only 2 Kings 15:22–26;
+lemma 6492 (*Pekah*) in eleven verses, one man; lemma 7425 (*Remaliah*) in thirteen; lemma 709 (*Argob*) only
+Deuteronomy 3:4, 13–14; 1 Kings 4:13; 2 Kings 15:25; lemma 745 (*Arieh*) only 15:25; lemma 1954 (*Hoshea*) in fifteen
+verses, several men; lemma 3239 (*Janoah*) only Joshua 16:6–7 and 2 Kings 15:29; lemma 1551 (*Galil*) in six verses;
+*ʾarmôn bêṯ-hammeleḵ* only 1 Kings 16:18 and 2 Kings 15:25; *ʾelep̄ kikkar-kesep̄* in four verses, *one thousand*
+exactly only 1 Chronicles 19:6 and 2 Kings 15:19; *ḥāzaq* with *mamlāḵâ* in five verses (2 Kings 14:5; 15:19; 2
+Chronicles 13:8; 21:4; 25:3); *gibbôr ḥayil* in forty-one verses; *ḥămiššîm šəqālîm* at Leviticus 27:3, 16; Joshua 7:21;
+2 Kings 15:20; *kol-yāmāyw* closing the Jeroboam refrain only 15:18; *wəlōʾ-ʿāmaḏ šām* only 15:20; *qāšar* with *qešer*
+only 12:21 (WEB 12:20) and 15:30; *gālâ* and *Assyria* in one verse in nine; *hēʿîr* with *rûaḥ* in nine; one
+written/read variant in the pericope (15:25, *mlk* / *hammeleḵ*).
+
+New: passage [[Menahem, Pekahiah, and Pekah]]; people [[Pekahiah]], [[Pekah]], [[Pul (king of Assyria)]],
+[[Tiglath Pileser]], and [[Hoshea (son of Elah)]]; place [[Janoah (Naphtali)]]; connections
+[[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]] (`verbal-parallel`),
+[[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]] (`prophecy-fulfillment`), and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] (`parallel`).
+
+Renamed: `Janoah.md` → [[Janoah (Ephraim)]], with its inbound links fixed in [[The Inheritance of Ephraim]],
+[[Ataroth (Ephraim)]], [[Taanath Shiloh]], and the places index.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Kingship and Empire, War, Wealth
+and Possessions, The Nations, and Land and Sojourning extended; key people Menahem, Azariah, Jotham, and Jeroboam son of
+Nebat extended, Pekahiah, Pekah, Pul, Tiglath Pileser, Hoshea, and Naphtali added; key places Samaria extended, Assyria,
+the six northern towns, Gilead, and Argob added); people [[Menahem]] (the "ahead" note replaced by a section; timeline,
+appears-in, related people, themes), [[Azariah (son of Amaziah)]], [[Jotham (son of Azariah)]] (the 15:30 flag),
+[[Jeroboam (son of Nebat)]], [[Naphtali]], and [[Zimri (king of Israel)]] (a section each); places [[Samaria]],
+[[Assyria]], [[Ijon]] and [[Abel Beth Maacah]] ("not yet ingested" events replaced), [[Kedesh]], [[Hazor]],
+[[Gilead]], [[Galilee]], and [[Argob]] (a section each); themes [[Kingship and Empire]], [[The Nations]],
+[[Wealth and Possessions]], [[Idolatry]], [[War]], and [[Land and Sojourning]] (a section and key passage each);
+connections [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] and
+[[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]] ("not yet ingested" bullets linked; a section
+each), [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]], and
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]] (a section each); passages
+[[Zechariah and Shallum]] ("not yet ingested" cross-reference linked), [[Elah, Zimri, and Omri]],
+[[Abijam and Asa of Judah]], and [[Amaziah King of Judah]] (a cross-reference each). Indexes: [[books/index|Books]]
+(2 Kings 35 / 58); people (Hoshea new in F–M; Pekah, Pekahiah, Pul, Tiglath Pileser new in N–Z; Menahem, Jotham,
+Jeroboam son of Nebat, Azariah, Naphtali, Zimri extended); places (Janoah (Naphtali) new, Janoah (Ephraim) renamed;
+nine extended); themes (the six above); connections (three new, in D–H, I–N, and O–S; five extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 661 passages, 636 people, 701 places, 88 themes, 1451
+connections).
+
+Judgment calls: boundary kept as planned, 15:17–31; Hoshea's coup (15:30) kept in Pekah's frame, where Kings sets it.
+Title kept from the plan; no collision. Pekah and Pekahiah unqualified, one man each. Pul qualified `(king of Assyria)`
+because *Pul* is a people or land at Isaiah 66:19, so a place page will come; the title stands in for `(person)`, after
+`Zimri (king of Israel)`. Pul and Tiglath Pileser kept as two pages, as Kings and Chronicles name them; their
+identification reported on both, not adopted. Tiglath Pileser in the WEB's Kings spelling, *Tilgath Pilneser* as an
+alias. Hoshea qualified by patronymic (lemma 1954 also names Joshua, the prophet Hosea, and others). No pages for Argob
+and Arieh — actors here, but given nothing beyond the names, and *Argob* would collide with the region; noted on
+[[Argob]]. No pages for Remaliah, Gadi, or Hoshea's father Elah, named only as fathers. Janoah split into two qualified
+pages, since the Janoah of 15:29 stands in a list summed as *all the land of Naphtali*. Kedesh and Hazor of 15:29 filed
+on the existing pages without asserting which town of each name is meant. Hosea's Assyria oracles (5:13; 7:11; 8:9) kept
+on the passage page and themes rather than given a connection page. [[God]] not revised, following the practice of the 2
+Kings ingests.
+
+Contradictions flagged, recorded, not resolved: Hoshea's accession dated *in the twentieth year of Jotham* (15:30)
+against Jotham's sixteen years (15:33) and *the twelfth year of Ahaz* (17:1) (on the passage page,
+[[Jotham (son of Azariah)]], [[Pekah]], and [[Hoshea (son of Elah)]]); the synchronism of 15:8 against chapter 14
+(already flagged).
+
+Reported, not adopted: *in his days* moved from 15:18 to 15:19; Argob and Arieh as places, a gloss, or Pekahiah's
+guards; a rival reign of Pekah in Gilead; Pul and Tiglath Pileser as one king, Menahem's tribute and Hoshea's
+appointment as recorded in Assyrian inscriptions.
+
+Versification: WEB and WLC agree in 15:17–31. Translation notes (*all his days*; *to confirm the kingdom in his hand*
+against *established in his hand* at 14:5; *mighty men of wealth*; *the fortress of the king's house* against *the
+fortified part of the king's house* at 1 Kings 16:18; *made a conspiracy*) on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 1 Chronicles 5:6, 25–26; 19:6; 2 Chronicles 28:5–6, 20; Isaiah 7:1–9; 8:6; 9:1–2;
+66:19; Hosea 5:13; 7:11; 8:9–10; 10:6; Matthew 4:12–16 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

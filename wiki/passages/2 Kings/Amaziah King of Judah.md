@@ -327,6 +327,7 @@ the usual proposal, reported, not adopted.
 - 2 Kings 14:23–29; 15:1–7, 13, 19, 30–34; 16:6; 18:14–17; 19:8; 23:30; 25:6, 10 *(stored WEB; not yet ingested)*;
   2 Chronicles 25; 26:1–23; Nehemiah 1:3; 8:1, 16; 12:39; Jeremiah 31:29–30, 38; Ezekiel 18:20; Isaiah 16:1; 42:11;
   Obadiah 3 *(WEB checked)*
+- [[Menahem, Pekahiah, and Pekah]] (15:19) — *to confirm the kingdom in his hand*, the phrase of 14:5, with Assyria's hand
 
 ## Notes
 

@@ -334,6 +334,7 @@ word. Chronicles, telling the same reign, sends a seer to say the word, and the 
 - 2 Kings 8:19; 10:13; 12:2–3, 18; 14:3–4; 15:3–4, 29, 34–35; 16:8; 18:3–4, 15, 22; 22:2; 23:4, 6, 12; 2 Chronicles
   11:20–22; 13:1–16:14; 21:7; 29:16; 30:14; Psalm 132:17; Jeremiah 13:18; 29:2; 41:9; Matthew 1:7–8 *(not yet
   ingested; WEB checked at bible-api.com, except 2 Kings 12:2; 14:3; 15:3, 34; 18:3; 22:2, WLC only)*
+- [[Menahem, Pekahiah, and Pekah]] (2 Kings 15:29) — Ijon, Abel Beth Maacah, and *all the land of Naphtali* taken again, by Tiglath Pileser
 
 ## Notes
 

@@ -20,8 +20,14 @@ assigned here. See [[Abijam and Asa of Judah]].
 Source: stored WEB 1 Kings 15:20. WEB 2 Chronicles 16:4; 2 Kings 15:29 checked at bible-api.com (`translation=web`),
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Came and took* — 2 Kings 15:29
+
+*Tiglath Pileser king of Assyria came and took Ijon, Abel Beth Maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all
+the land of Naphtali; and he carried them captive to Assyria* (15:29). Ijon stands first, as it did in Ben Hadad's list (1 Kings 15:20): the far north is where both invasions begin. See [[Menahem, Pekahiah, and Pekah]] and [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings 15:29.
+
 ## Appears in
 - [[Abijam and Asa of Judah]] — 1 Kings 15:20; struck by Ben Hadad's captains.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; taken by Tiglath Pileser
 
 ## Related places
 - [[Dan (city)]] · [[Abel Beth Maacah]] · [[Chinneroth]] — struck with it (15:20)
@@ -29,4 +35,4 @@ Source: stored WEB 1 Kings 15:20. WEB 2 Chronicles 16:4; 2 Kings 15:29 checked a
 
 ## Events here
 - Struck by Ben Hadad's captains at Asa's request — 1 Kings 15:20
-- *(Not yet ingested.)* Taken by Tiglath Pileser — 2 Kings 15:29
+- Taken by Tiglath Pileser, and its people carried to Assyria — 2 Kings 15:29, [[Menahem, Pekahiah, and Pekah]]

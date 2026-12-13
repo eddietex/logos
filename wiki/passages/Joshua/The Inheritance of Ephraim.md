@@ -55,7 +55,7 @@ Full pericope, copied from the stored WEB:
 - [[Ataroth Addar]]
 - [[Michmethath]]
 - [[Taanath Shiloh]]
-- [[Janoah]]
+- [[Janoah (Ephraim)]]
 - [[Naarah]]
 - [[Tappuah (Ephraim)]]
 - [[The Brook of Kanah]]

@@ -1826,6 +1826,17 @@ line: *All their kings have fallen* (Hosea 7:7). See [[Zechariah and Shallum]] a
 15:8–16. WEB Hosea 7:7 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-13.
 
+### *To confirm the kingdom in his hand* — 2 Kings 15:17–31
+
+Three reigns of Israel, two of them ended by the next king's sword. [[Menahem]] reigns ten years and dies in peace, the
+only one of the last six kings of Israel to do so; he holds the throne by paying [[Pul (king of Assyria)]] a thousand
+talents of silver *that his hand might be with him to confirm the kingdom in his hand* (15:19) — the phrase used of
+Amaziah's kingdom *established in his hand* (14:5), here with a foreign hand doing the confirming. [[Pekahiah]] reigns
+two years and is killed by [[Pekah]], *his captain*, in the fortress of the king's house (15:25); Pekah reigns twenty
+and is killed by [[Hoshea (son of Elah)]], who *made a conspiracy* (15:30). A king of Israel's throne is now held at
+Assyria's pleasure. See [[Menahem, Pekahiah, and Pekah]] and [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]. Source: stored WEB 2 Kings 15:17–31.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2213,6 +2224,7 @@ all 39 files, 2026-12-13.
   named.
 - [[Azariah King of Judah]] — 2 Kings 15:1–7; fifty-two years; the king a leper in a separate house; the king's son over the household and judging.
 - [[Zechariah and Shallum]] — 2 Kings 15:8–15; six months and a month; two kings killed in Samaria; the end of Jehu's house.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17–31; Menahem's kingdom confirmed by Pul's hand; Pekahiah killed by his captain; Pekah by Hoshea.
 
 ## Related themes
 
@@ -2243,3 +2255,5 @@ all 39 files, 2026-12-13.
 - [[Ham]]
 - [[Noah]]
 - [[Elihu the Buzite]] — the fourth speaker in Job (32–37), unanswered
+- [[Pekah]] and [[Pekahiah]] — the captain who killed his king, and the king (2 Kings 15:25)
+- [[Pul (king of Assyria)]] and [[Tiglath Pileser]] — the first kings of Assyria in Israel's history (2 Kings 15:19, 29)

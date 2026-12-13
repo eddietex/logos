@@ -1015,6 +1015,16 @@ house of David pays him to go (12:18). Gath, one of the five Philistine cities s
 time in Kings as his conquest. See [[The End of Joash's Reign]] and [[Gath]]. Source: stored WEB 2 Kings 10:32–33;
 12:17–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Pul the king of Assyria came against the land* — 2 Kings 15:19–29
+
+[[Assyria]] enters the history of Israel. [[Pul (king of Assyria)]] *came against the land* and was paid to leave, and
+to support the king who paid him (15:19–20); in Pekah's days [[Tiglath Pileser]] *came and took* the north and Gilead,
+*and he carried them captive to Assyria* (15:29). Kings gives neither a cause. Chronicles gives both: *the God of Israel
+stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath Pilneser* (1 Chronicles 5:26). Hosea, in the
+same years, describes Israel's side: *Ephraim went to Assyria, and sent to king Jareb* (Hosea 5:13); *Ephraim has hired
+lovers for himself* (8:9). See [[Menahem, Pekahiah, and Pekah]] and [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 2 Kings 15:17–31. WEB 1
+Chronicles 5:26; Hosea 5:13; 8:9 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1409,6 +1419,7 @@ time in Kings as his conquest. See [[The End of Joash's Reign]] and [[Gath]]. So
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:8–13; the king of Syria inquires of Yahweh; *you will be king over Syria*.
 - [[Jehoram King of Judah]] — 2 Kings 8:20–22; Edom *made a king over themselves*, free *to this day*.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–18; the king of Syria at Gath and at Jerusalem.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20, 29; Pul paid; Tiglath Pileser takes the north and deports its people.
 
 ## Related themes
 
@@ -1433,3 +1444,4 @@ time in Kings as his conquest. See [[The End of Joash's Reign]] and [[Gath]]. So
 - [[Peleg]]
 - [[Canaan (son of Ham)]]
 - [[Esau]] — Edom, forecast as a nation before birth and named from a meal
+- [[Pul (king of Assyria)]] and [[Tiglath Pileser]] — kings of Assyria (2 Kings 15:19, 29)

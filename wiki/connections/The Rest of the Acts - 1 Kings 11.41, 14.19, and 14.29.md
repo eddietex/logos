@@ -150,3 +150,10 @@ Zechariah, Shallum, Pekahiah, and Pekah (15:11, 15, 26, 31) — while Menahem's 
 he made* (15:15), as Zimri's did (1 Kings 16:20). See
 [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]]. Source: stored WEB 1 Kings 14:19; 16:20; 2 Kings
 15:11–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 15:21, 26, 31 — Menahem, Pekahiah, and Pekah
+
+[[Menahem, Pekahiah, and Pekah]] gives the three remaining formulas of the chapter's northern run. Menahem's asks *aren't they written?* (15:21);
+Pekahiah's and Pekah's say *behold, they are written* (15:26, 31), as Zechariah's and Shallum's did. All three have *and
+all that he did*. Menahem's is followed by the only peaceful death of the run, *Menahem slept with his fathers* (15:22),
+without a burial; Pekahiah's and Pekah's follow their murders. Source: stored WEB 2 Kings 15:11–31.

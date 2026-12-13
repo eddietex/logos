@@ -33,21 +33,31 @@ Source: stored WEB 1 Kings 3:9; 4:6; 18:3; 2 Kings 15:5, 7, 30, 32–38; Exodus 
 Isaiah 1:1; Hosea 1:1 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-13.
 
+### *In the twentieth year of Jotham* — 2 Kings 15:30
+
+Hoshea's coup against Pekah is dated *in the twentieth year of Jotham the son of Uzziah* (15:30), before Jotham's own
+frame opens. **Flagged:** that frame gives him *sixteen years* (15:33), and Hoshea's own dates his accession *in the
+twelfth year of Ahaz* (17:1). Recorded on [[Menahem, Pekahiah, and Pekah]], not reconciled; co-regency proposals reported, not adopted. Source:
+stored WEB 2 Kings 15:30–33; 17:1.
+
 ## Timeline / key events
 - Over the household and judging the people while his father is a leper — 2 Kings 15:5, [[Azariah King of Judah]]
 - Reigns in his father's place — 2 Kings 15:7, [[Azariah King of Judah]]
 - *(Not yet ingested)* His own reign of sixteen years — 2 Kings 15:32–38
+- Hoshea's coup dated *in the twentieth year of Jotham* (flagged against his sixteen years) — 2 Kings 15:30
 
 ## Appears in
 - [[Azariah King of Judah]] — 2 Kings 15:5, 7; *Jotham, the king's son was over the household, judging the people of the
   land*; *Jotham his son reigned in his place*.
 - [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:30; *the twentieth year of Jotham*
 
 ## Related people
 - [[Azariah (son of Amaziah)]] — his father (15:5, 7)
 - [[Jecoliah]] — his grandmother (15:2)
 - [[Amaziah (son of Joash)]] — his grandfather
 - [[Ahishar]] — the first *over the household* (1 Kings 4:6)
+- [[Hoshea (son of Elah)]] — whose coup is dated by his years (15:30)
 
 ## Themes associated
 - [[Kingship and Empire]] — the king's son as regent (15:5)

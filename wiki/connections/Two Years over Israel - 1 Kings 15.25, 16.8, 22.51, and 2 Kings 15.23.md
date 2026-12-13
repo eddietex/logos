@@ -13,7 +13,7 @@ tags: [connection]
   years.*
 - [[Ahaziah King of Israel]] — **1 Kings 22:51** — *Ahaziah the son of Ahab began to reign over Israel in Samaria … and
   he reigned two years over Israel.*
-- **2 Kings 15:23** *(not yet ingested; WEB checked)* — *Pekahiah the son of Menahem began to reign over Israel in
+- [[Menahem, Pekahiah, and Pekah]] — **2 Kings 15:23** — *Pekahiah the son of Menahem began to reign over Israel in
   Samaria for two years.*
 - Compare [[Ishbosheth Made King over Israel]] — **2 Samuel 2:10** — *Ishbosheth, Saul's son … reigned two years.*
 
@@ -70,3 +70,10 @@ burial (1:18). Source: stored WEB 2 Kings 1:17–18.
 The son who succeeded his father and reigned less than the four of the table is now [[Zechariah and Shallum]]: *six
 months* (15:8), killed by a conspirator who *reigned in his place* (15:10). He is the fifth king of his house, not the
 second, and the house ends with him all the same. Source: stored WEB 2 Kings 15:8–10.
+
+### 2 Kings 15:23–26 now ingested — Pekahiah
+
+The fourth line of the table is now [[Menahem, Pekahiah, and Pekah]]: [[Pekahiah]] succeeds his father in peace (15:22), reigns *two years*
+(15:23), and is killed by Pekah *his captain* in the fortress of the king's house, who *reigned in his place* (15:25).
+His father's house ends with him, as Jeroboam's and Baasha's ended with Nadab and Elah. Source: stored WEB 2 Kings
+15:22–26.

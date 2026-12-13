@@ -234,6 +234,13 @@ Samaria*, and [[Menahem]] *went up from Tirzah, came to Samaria, struck Shallum 
 — the city named three times in two verses. The capital Omri built from Tirzah (1 Kings 16:23–24) is taken from Tirzah.
 See [[Zechariah and Shallum]]. Source: stored WEB 1 Kings 16:23–24; 2 Kings 15:8–14.
 
+### *In the fortress of the king's house* — 2 Kings 15:17–31
+
+Menahem reigns ten years in Samaria (15:17), Pekahiah two (15:23), and Pekah twenty (15:27). Pekahiah is killed *in
+Samaria, in the fortress of the king's house* (15:25), the *ʾarmôn* named elsewhere in the WLC only in Tirzah, where
+Zimri died (1 Kings 16:18). See [[Menahem, Pekahiah, and Pekah]] and [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]].
+Source: stored WEB 1 Kings 16:18; 2 Kings 15:17–27.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -271,6 +278,7 @@ See [[Zechariah and Shallum]]. Source: stored WEB 1 Kings 16:23–24; 2 Kings 15
 - [[Amaziah King of Judah]] — 2 Kings 14:14, 16; the treasures and hostages brought there; Jehoash buried there.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23; Jeroboam reigns there forty-one years.
 - [[Zechariah and Shallum]] — 2 Kings 15:8–14; Zechariah's six months and Shallum's month; both killed there.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17–27; three reigns; Pekahiah killed in the fortress of the king's house
 
 ## Related places
 
@@ -326,3 +334,4 @@ See [[Zechariah and Shallum]]. Source: stored WEB 1 Kings 16:23–24; 2 Kings 15
 - Jeroboam son of Joash reigns forty-one years — 2 Kings 14:23, [[Jeroboam the Son of Joash]]
 - Zechariah reigns six months and is killed by Shallum; Shallum reigns a month and is killed there by Menahem — 2 Kings
   15:8–14, [[Zechariah and Shallum]]
+- Pekahiah killed by Pekah in the fortress of the king's house — 2 Kings 15:25

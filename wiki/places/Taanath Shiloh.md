@@ -15,7 +15,7 @@ Source: stored WEB Joshua 16:1–10.
 - [[The Inheritance of Ephraim]] — Joshua 16:1–10.
 
 ## Related places
-- [[Michmethath]] · [[Janoah]]
+- [[Michmethath]] · [[Janoah (Ephraim)]]
 
 ## Events here
 - Boundary description in [[The Inheritance of Ephraim]]; no local action is narrated.

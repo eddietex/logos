@@ -29,11 +29,19 @@ at Isaiah 9:1 (WLC 8:23), *Galilee of the nations*. This is the first time the r
 See [[Solomon's Cities, Forced Labor, and Fleet]] and [[Cabul]]. Source: stored WEB 1 Kings 9:11–13. WEB 2 Kings 15:29;
 2 Chronicles 8:2; Isaiah 9:1 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Came and took* — 2 Kings 15:29
+
+*Tiglath Pileser king of Assyria came and took Ijon, Abel Beth Maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all
+the land of Naphtali; and he carried them captive to Assyria* (15:29). *Haggālîlâ*, *the Galilee*, is the whole region here, summed as *all the land of Naphtali*. Isaiah names it next as *Galilee of the nations*, the land *brought into contempt* in the former time and made glorious in the latter (Isaiah 9:1), and Matthew quotes him when Jesus settles in Capernaum (Matthew 4:13–16). See [[Menahem, Pekahiah, and Pekah]] and [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 2 Kings 15:29 and the verses cited. WEB Isaiah 9:1; Matthew
+4:13–16 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:11; twenty cities given to Hiram.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; taken by Tiglath Pileser
+- [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]
 
 ## Related places
 - [[Kedesh]]
@@ -41,3 +49,4 @@ See [[Solomon's Cities, Forced Labor, and Fleet]] and [[Cabul]]. Source: stored 
 ## Events here
 - Kedesh is set apart for refuge; no individual asylum case is narrated.
 - Twenty of its cities given by Solomon to Hiram, and rejected — 1 Kings 9:11–13, [[Solomon's Cities, Forced Labor, and Fleet]].
+- Taken by Tiglath Pileser, and its people carried to Assyria — 2 Kings 15:29

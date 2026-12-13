@@ -15,7 +15,7 @@ Source: stored WEB Joshua 16:1–10.
 - [[The Inheritance of Ephraim]] — Joshua 16:1–10.
 
 ## Related places
-- [[Ataroth]] · [[Ataroth Addar]] · [[Janoah]] · [[Naarah]]
+- [[Ataroth]] · [[Ataroth Addar]] · [[Janoah (Ephraim)]] · [[Naarah]]
 
 ## Events here
 - Boundary description in [[The Inheritance of Ephraim]]; no local action is narrated.

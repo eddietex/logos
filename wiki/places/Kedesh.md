@@ -39,6 +39,12 @@ Royal city whose king is counted in Joshua 12:22, among the northern cities of t
 
 Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigned.
 
+### *Came and took* — 2 Kings 15:29
+
+*Tiglath Pileser king of Assyria came and took Ijon, Abel Beth Maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all
+the land of Naphtali; and he carried them captive to Assyria* (15:29). A Kedesh is taken in the list of the north. The text does not qualify it; the list's sum, *all the land of Naphtali*, places it with Kedesh Naphtali (Judges 4:6) and *Kedesh in Galilee in the hill country of Naphtali* (Joshua 20:7), without asserting which. See [[Menahem, Pekahiah, and Pekah]] and [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 2 Kings 15:29 and the verses cited. WEB Isaiah 9:1; Matthew
+4:13–16 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 
 - [[Deborah and Barak]] — Judges 4:6, 9–11; *Kedesh Naphtali*, Barak's town and the muster.
@@ -46,6 +52,7 @@ Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigne
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48; in Naphtali’s list.
 - [[The Kings Struck Down]] — Joshua 12:1–24
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; taken by Tiglath Pileser
 
 ## Related places
 - [[The Oak in Zaanannim]] — *by Kedesh* (Judges 4:11).
@@ -54,3 +61,4 @@ Source: stored WEB Joshua 12–21 at the verses cited. No modern site is assigne
 ## Events here
 - Barak musters Zebulun and Naphtali; Deborah goes with him (Judges 4:9–10).
 - Its king is struck (12:22); no account of the battle is given.
+- Taken by Tiglath Pileser, and its people carried to Assyria — 2 Kings 15:29

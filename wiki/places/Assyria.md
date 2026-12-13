@@ -51,6 +51,16 @@ itself the agent (Isaiah 10:5–19). Nahum's three chapters are its funeral. Jon
 capital and resents being sent. And Isaiah 19:23–25 ends with the most unexpected sentence about it in
 the Bible: *"Blessed be Egypt my people, Assyria the work of my hands, and Israel my inheritance."*
 
+### *Pul the king of Assyria came against the land* — 2 Kings 15:19–29
+
+The first kings of Assyria in the history of Israel. *Pul the king of Assyria came against the land*, was paid a
+thousand talents by Menahem, *that his hand might be with him to confirm the kingdom in his hand*, and *turned back*
+(15:19–20). In Pekah's days *Tiglath Pileser king of Assyria came and took* the north and Gilead, *and he carried them
+captive to Assyria* (15:29) — *ʾaššûrâ*, *to Assyria*, the first deportation of Israel there. Hosea, in the same years:
+*Ephraim went to Assyria* (Hosea 5:13); *They go to Assyria* (7:11). See [[Menahem, Pekahiah, and Pekah]],
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], [[Pul (king of Assyria)]], and [[Tiglath Pileser]].
+Source: stored WEB 2 Kings 15:19–29. WEB Hosea 5:13; 7:11 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -59,6 +69,8 @@ the Bible: *"Blessed be Egypt my people, Assyria the work of my hands, and Israe
 - [[The Table of Nations]] — Genesis 10:11 as a land, 10:22 as a son of Shem
 - [[The Death of Abraham and the Line of Ishmael]] — Genesis 25:18; a bearing rather than a place —
   Ishmaelite territory runs from Havilah to Shur *"as you go toward Assyria"*
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20, 29; Pul paid; Tiglath Pileser takes the north
+- [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]
 
 ## Related places
 
@@ -73,3 +85,5 @@ the Bible: *"Blessed be Egypt my people, Assyria the work of my hands, and Israe
 ## Events here
 
 - Nineveh, Rehoboth Ir, Calah, and Resen are built — Genesis 10:11–12, [[The Table of Nations]]
+- Pul paid by Menahem — 2 Kings 15:19–20
+- The north of Israel deported to Assyria — 2 Kings 15:29

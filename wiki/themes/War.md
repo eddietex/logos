@@ -1571,6 +1571,13 @@ judgment. See [[Zechariah and Shallum]] and
 [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB Deuteronomy 20:10–14;
 2 Kings 8:12; 15:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Came and took* — 2 Kings 15:29
+
+*Tiglath Pileser king of Assyria came and took Ijon, Abel Beth Maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all
+the land of Naphtali* (15:29). The north lost in a verse, with no battle described and no king of Israel named as
+fighting; the first two towns are those Ben Hadad struck for Asa (1 Kings 15:20). See [[Menahem, Pekahiah, and Pekah]] and
+[[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings 15:29.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1870,6 +1877,7 @@ judgment. See [[Zechariah and Shallum]] and
 - [[Amaziah King of Judah]] — 2 Kings 14:7–14; the Valley of Salt; *let us look one another in the face*; Beth Shemesh; the wall broken.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:28; *his might, how he fought*; Damascus and Hamath recovered.
 - [[Zechariah and Shallum]] — 2 Kings 15:16; Tiphsah struck *because they didn't open*.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the north and Gilead taken by Tiglath Pileser.
 
 ## Related themes
 

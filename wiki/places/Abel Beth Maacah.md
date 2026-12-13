@@ -37,10 +37,16 @@ Third in the list of towns Ben Hadad's captains strike when Asa pays him to brea
 city that gave up Sheba's head to save itself from Joab (2 Samuel 20:22) is taken by a foreign army that Judah hired.
 Chronicles reads *Abel Maim* (2 Chronicles 16:4, WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:20.
 
+### *Came and took* — 2 Kings 15:29
+
+*Tiglath Pileser king of Assyria came and took Ijon, Abel Beth Maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, all
+the land of Naphtali; and he carried them captive to Assyria* (15:29). It stands second, after Ijon, as in Ben Hadad's list (1 Kings 15:20). See [[Menahem, Pekahiah, and Pekah]] and [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings 15:29.
+
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:14–22; *Abel of Beth Maacah*; *They shall surely ask counsel at Abel*; *a city and a
   mother in Israel*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:20; struck by Ben Hadad's captains.
+- [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; taken by Tiglath Pileser
 
 ## Related places
 - [[Maacath]] — the land whose name it carries; not connected in the text
@@ -50,4 +56,4 @@ Chronicles reads *Abel Maim* (2 Chronicles 16:4, WEB checked). See [[Abijam and 
 ## Events here
 - Sheba besieged; the wise woman parleys with Joab; Sheba's head thrown over the wall — 2 Samuel 20:14–22
 - Struck by Ben Hadad's captains, at Asa's request — 1 Kings 15:20
-- *(Not yet ingested.)* Taken by Tiglath Pileser — 2 Kings 15:29
+- Taken by Tiglath Pileser, and its people carried to Assyria — 2 Kings 15:29, [[Menahem, Pekahiah, and Pekah]]
