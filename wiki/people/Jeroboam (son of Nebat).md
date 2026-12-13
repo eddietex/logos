@@ -314,6 +314,7 @@ Kings, the first was against this Jeroboam's house (1 Kings 14:10); the last des
 - [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:24; *the sins of Jeroboam the son of Nebat*, in his namesake's verdict.
 - [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]
+- [[Zechariah and Shallum]] — 2 Kings 15:9; *the sins of Jeroboam the son of Nebat*, in Zechariah's verdict.
 
 ## Related people
 

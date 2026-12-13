@@ -39836,3 +39836,72 @@ above. WEB from the stored books; 2 Chronicles 26:1–23; 27:1–2; 32:32; Isaia
 14:5; Psalm 88:5; Jeremiah 52:11, 34; 2 Samuel 20:3; Leviticus 13:45–46; Numbers 12:10–15; Genesis 12:17; 2 Kings 21:1
 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 15.8-16 — Zechariah and Shallum
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 15:8–16.
+Created [[Zechariah and Shallum]]. WLC checks: lemma 6905 (*qāḇāl*) only 2 Kings 15:10; lemma 4505 (*Menahem*) only 2
+Kings 15:14–23; lemma 1424 (*Gadi*) only 15:14, 17; lemma 3003 in twenty-one verses, a man's name only in 15:10–14;
+lemma 7967 (*Shallum*) in twenty-six verses; lemma 8607 (*Tiphsah*) only 1 Kings 5:4 (WEB 4:24) and 2 Kings 15:16;
+*yeraḥ yāmîm* only Deuteronomy 21:13 and 2 Kings 15:13, *ḥōḏeš yāmîm* in five verses; *šiššâ ḥŏḏāšîm* in six verses;
+*kaʾăšer ʿāśû ʾăḇōṯāyw* in thirteen verses, in a king's verdict with plural *fathers* only 15:9; 23:32, 37;
+*dəḇar-YHWH ʾăšer dibber* in sixteen verses, *hûʾ dəḇar-YHWH* only 15:12; *wayhî-ḵēn* in twelve verses, in Kings only
+15:12; *wəqišrô ʾăšer qāšar* only 1 Kings 16:20 and 2 Kings 15:15; *hinnām kəṯûḇîm* in Kings only 1 Kings 14:19; 2 Kings
+15:11, 15, 26, 31; *wayəmîṯēhû wayyimlōḵ taḥtāyw* only 2 Kings 15:10, 14, 25, 30; lemmas 5927 and 8656 in one verse only
+1 Kings 16:17 and 2 Kings 15:14; *bāqaʿ* with *hārôṯ* only 2 Kings 8:12; 15:16; Hosea 13:16 (WLC 14:1); Amos 1:13;
+lemma 5818 with *king of Judah* only 2 Kings 15:13, 32; Isaiah 7:1; Amos 1:1; Zechariah 14:5.
+
+New: passage [[Zechariah and Shallum]]; people [[Shallum (son of Jabesh)]] and [[Menahem]]; connection
+[[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, Prophecy and Vision,
+Idolatry, War, and The Poor and the Vulnerable extended; key people Zechariah and Jehu extended, Shallum and Menahem
+added; key places Samaria extended, Tirzah and Tiphsah added); people [[Zechariah (son of Jeroboam)]] ("ahead" note
+replaced by a section; timeline, appears-in, related people, themes), [[Jehu (son of Nimshi)]] ("ahead" note replaced by
+a section; timeline, appears-in, related people), [[Jeroboam (son of Joash)]], [[Jeroboam (son of Nebat)]],
+[[Azariah (son of Amaziah)]], [[Zimri (king of Israel)]], [[Omri (king of Israel)]], and [[Hazael]] (appears-in or
+related-people bullets); places [[Samaria]], [[Tirzah (city)]], [[Tiphsah]] (the "to be decided" note settled; a
+section), [[Jabesh Gilead]] (Jabesh as a man's name), and [[Tappuah (Ephraim)]] (the proposed reading); themes
+[[Kingship and Empire]], [[Prophecy and Vision]], [[Idolatry]], [[War]], and [[The Poor and the Vulnerable]] (a section
+and key passage each); connections [[To the Fourth Generation - 2 Kings 10.30 and 15.12]],
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]], and
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]] ("not yet ingested" bullets linked; a
+section each), [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]],
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]],
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]], and
+[[Two Years over Israel - 1 Kings 15.25, 16.8, 22.51, and 2 Kings 15.23]] (a section each); passages
+[[Jeroboam the Son of Joash]], [[Jehu Destroys the Worship of Baal]], and [[Elah, Zimri, and Omri]] (a cross-reference
+each). Indexes: [[books/index|Books]] (2 Kings 34 / 58); people (Menahem new in F–M, Shallum son of Jabesh new in N–Z;
+Zechariah, Jehu, Jeroboam son of Joash, Jeroboam son of Nebat, Azariah, Zimri extended); places (Samaria, Tirzah,
+Tiphsah, Jabesh Gilead, Tappuah (Ephraim) extended); themes (the five above); connections (His Conspiracy Which He Made
+new in D–H; the nine above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 660 passages, 631
+people, 700 places, 88 themes, 1448 connections).
+
+Judgment calls: boundary kept as planned, 15:8–16; Menahem's strike on Tiphsah (15:16) kept here, since Kings sets it
+after his coup and before his opening frame (15:17), which begins the next pericope. Title kept from the plan; no
+collision. Shallum qualified by patronymic (`Shallum (son of Jabesh)`), lemma 7967 naming many men, Huldah's husband and
+Josiah's son among those ahead. Menahem unqualified, the one man of the name. No pages for Jabesh or Gadi, named only as
+fathers, following Nimshi, Remaliah, Shimeath, and Shomer. [[Tiphsah]] kept as one page for both occurrences — the
+question the page left open for this ingest — rather than split into a second, qualified page on a conjecture; the
+geographic tension is flagged there and on the passage page. The likeness of Shallum's formula to Zimri's given its
+own connection page, since the four Hebrew words occur only in those two formulas; Deuteronomy 21:13 (*yeraḥ yāmîm*),
+Genesis 1 (*wayhî-ḵēn*), and Deuteronomy 20:10–14 (*pāṯaḥ*) kept on the passage page and themes rather than given
+connection pages. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Contradictions flagged, recorded, not resolved: the synchronism of 15:8 against 14:2, 23 and 15:1 (already flagged;
+repeated on the passage page and [[Zechariah (son of Jeroboam)]]); Amos's sword against the house against the priest's
+report of it (already flagged on [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]);
+Tiphsah of 2 Kings 15:16 against Tiphsah on the Euphrates (on [[Tiphsah]]).
+
+Reported, not adopted: *in Ibleam* for *before the people*; *son of Jabesh* as *a man of Jabesh*; *son of Gadi* as *the
+Gadite*; *Tappuah* for *Tiphsah*, or a second Tiphsah; co-regencies, or a gap after Jeroboam.
+
+Versification: WEB and WLC agree in 15:8–16; no written/read variants in the pericope. Translation notes (*before the
+people* for the hapax *qāḇāl-ʿām*; *a month* for *yeraḥ-yāmîm*; *his conspiracy which he made* and, at 1 Kings 16:20,
+*his treason that he committed* for one Hebrew phrase; *their gates* supplied at 15:16) on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Hosea 1:1, 4; 7:7; 8:4; 13:16; Amos 1:13; 7:9, 11; Genesis 29:14; Numbers 11:20
+checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

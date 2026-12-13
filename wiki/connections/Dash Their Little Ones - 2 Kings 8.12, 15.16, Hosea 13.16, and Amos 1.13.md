@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Hazael Kills Ben Hadad]] — **2 Kings 8:12** — Elisha to Hazael: *You will set their strongholds on fire, and you
   will kill their young men with the sword, and will dash their little ones in pieces, and rip up their pregnant women.*
-- **2 Kings 15:16** — *Then Menahem attacked Tiphsah … and he ripped up all their women who were with child* *(stored
-  WEB; not yet ingested)*
+- [[Zechariah and Shallum]] — **2 Kings 15:16** — *Then Menahem attacked Tiphsah … and he ripped up all their women who
+  were with child*
 - **Hosea 10:14** — *as Shalman destroyed Beth Arbel in the day of battle. The mother was dashed in pieces with her
   children* *(WEB checked)*
 - **Hosea 13:16** (WLC 14:1) — *Samaria will bear her guilt … They will fall by the sword. Their infants will be dashed
@@ -65,3 +65,13 @@ struck them in all the borders of Israel* (10:32), the whole east bank from Aroe
 details of the fighting, and none of the four acts of 8:12 is narrated there; Amos's *threshed Gilead with threshing
 instruments of iron* (Amos 1:3) names the region. Source: stored WEB 2 Kings 8:12; 10:32–33. WEB Amos 1:3 checked at
 bible-api.com, 2026-12-13.
+
+### 2 Kings 15:16 now ingested — Menahem at Tiphsah
+
+In [[Zechariah and Shallum]] the act is done by [[Menahem]] in the weeks between his coup (15:14) and his accession
+formula (15:17), to a town struck *from Tirzah* — which may or may not be the Tiphsah of 1 Kings 4:24 (see [[Tiphsah]]).
+The reason given is *because they didn't open* (*kî lōʾ p̄āṯaḥ*), the verb the law of war uses for the city that
+submits: *if it makes you answer of peace, and opens to you*, its people serve; if not, *strike every male … but the
+women, the little ones … you shall take for plunder* (Deuteronomy 20:11–14). The women the law spares are the ones
+killed. The table above stands: narrated, without comment. Source: stored WEB Deuteronomy 20:10–14; 2 Kings 15:14–17.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

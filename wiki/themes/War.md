@@ -1561,6 +1561,16 @@ fought, and how he recovered Damascus, and Hamath*. No battle is narrated. The r
 of Jehu's long losses to Hazael (10:32–33; 13:3, 22). See [[Jeroboam the Son of Joash]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Because they didn't open* — 2 Kings 15:16
+
+Menahem, not yet counted as king, *attacked Tiphsah, and all who were in it, and its border areas, from Tirzah … because
+they didn't open … and he ripped up all their women who were with child* (15:16). The law of war uses the same verb for
+the city that submits — *if it … opens to you* — and spares the women of the city that does not (Deuteronomy
+20:10–14). Kings narrates a king of Israel doing what Elisha wept to foresee from Hazael (8:12), and passes no
+judgment. See [[Zechariah and Shallum]] and
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB Deuteronomy 20:10–14;
+2 Kings 8:12; 15:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1859,6 +1869,7 @@ of Jehu's long losses to Hazael (10:32–33; 13:3, 22). See [[Jeroboam the Son o
   Israel*.
 - [[Amaziah King of Judah]] — 2 Kings 14:7–14; the Valley of Salt; *let us look one another in the face*; Beth Shemesh; the wall broken.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:28; *his might, how he fought*; Damascus and Hamath recovered.
+- [[Zechariah and Shallum]] — 2 Kings 15:16; Tiphsah struck *because they didn't open*.
 
 ## Related themes
 

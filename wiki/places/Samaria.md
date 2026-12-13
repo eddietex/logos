@@ -226,6 +226,14 @@ stored WEB 2 Kings 14:14–16.
 His closing has *slept with his fathers, even with the kings of Israel* (14:29), the phrase that at 13:13 and 14:16 went
 with burial *in Samaria*; here no burial is told. See [[Jeroboam the Son of Joash]]. Source: stored WEB 2 Kings 13:13; 14:16, 23–29.
 
+### *Six months … a month in Samaria* — 2 Kings 15:8–16
+
+Two kings reign in Samaria in seven months and both die there. [[Zechariah (son of Jeroboam)]] *reigned over Israel in
+Samaria six months* and is struck *before the people* (15:8, 10); [[Shallum (son of Jabesh)]] *reigned for a month in
+Samaria*, and [[Menahem]] *went up from Tirzah, came to Samaria, struck Shallum the son of Jabesh in Samaria* (15:13–14)
+— the city named three times in two verses. The capital Omri built from Tirzah (1 Kings 16:23–24) is taken from Tirzah.
+See [[Zechariah and Shallum]]. Source: stored WEB 1 Kings 16:23–24; 2 Kings 15:8–14.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -262,6 +270,7 @@ with burial *in Samaria*; here no burial is told. See [[Jeroboam the Son of Joas
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–13; two reigns and two burials; *the Asherah also remained in Samaria*.
 - [[Amaziah King of Judah]] — 2 Kings 14:14, 16; the treasures and hostages brought there; Jehoash buried there.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23; Jeroboam reigns there forty-one years.
+- [[Zechariah and Shallum]] — 2 Kings 15:8–14; Zechariah's six months and Shallum's month; both killed there.
 
 ## Related places
 
@@ -315,3 +324,5 @@ with burial *in Samaria*; here no burial is told. See [[Jeroboam the Son of Joas
   [[Jehoahaz and Jehoash of Israel]]
 - The treasures of Yahweh's house and hostages from Jerusalem brought there — 2 Kings 14:14, [[Amaziah King of Judah]]
 - Jeroboam son of Joash reigns forty-one years — 2 Kings 14:23, [[Jeroboam the Son of Joash]]
+- Zechariah reigns six months and is killed by Shallum; Shallum reigns a month and is killed there by Menahem — 2 Kings
+  15:8–14, [[Zechariah and Shallum]]

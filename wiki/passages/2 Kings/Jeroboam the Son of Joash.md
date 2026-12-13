@@ -225,6 +225,7 @@ saved, are of judgment. The texts are set side by side on
 - [[The Fleece]] (Judges 6:36–37) — *save Israel by my hand*
 - 2 Kings 15:1, 8–12; 17:18, 23; 21:13 *(stored WEB; not yet ingested)*; Jonah 1:1–3; Hosea 1:1; Amos 1:1; 6:13–14;
   7:9–11; Psalm 72:12; Lamentations 1:7; Isaiah 63:5; Matthew 12:39–41; Luke 11:29–30 *(WEB checked)*
+- [[Zechariah and Shallum]] (15:8–16) — the son's six months; the house ends; *So it came to pass*
 
 ## Notes
 

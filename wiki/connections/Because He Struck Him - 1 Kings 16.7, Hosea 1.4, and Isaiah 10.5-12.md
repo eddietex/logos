@@ -91,3 +91,12 @@ avenge the blood of Jezreel on the house of Jehu* (Hosea 1:4) still stands outsi
 out are unchanged; the commendation is now in the stored text, and none of them is adopted. See
 [[To the Fourth Generation - 2 Kings 10.30 and 15.12]]. Source: stored WEB 1 Kings 8:18; 16:7; 2 Kings 10:29–31. WEB
 Hosea 1:4 checked at bible-api.com, 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 15:12 — the reward's end
+
+At the death of Jehu's fourth generation Kings quotes only the promise and its keeping: *This was Yahweh's word which he
+spoke to Jehu … So it came to pass* (15:12). The commendation behind the promise (10:30) is not repeated, and Hosea's
+*I will avenge the blood of Jezreel on the house of Jehu* (Hosea 1:4) is not mentioned. In Kings the house ends because
+its term is up; in Hosea, because of Jezreel. The readings above are unchanged, and none is adopted. See
+[[Zechariah and Shallum]]. Source: stored WEB 2 Kings 10:30; 15:8–12. WEB Hosea 1:4 checked at bible-api.com
+(`translation=web`), 2026-12-13.

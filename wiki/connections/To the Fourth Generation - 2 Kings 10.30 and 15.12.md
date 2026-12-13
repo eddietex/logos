@@ -11,7 +11,7 @@ tags: [connection]
   executing that which is right in my eyes, and have done to Ahab's house according to all that was in my heart, your
   descendants shall sit on the throne of Israel to the fourth generation."* — *bənê rəḇîʿîm yēšəḇû ləḵā ʿal-kissēʾ
   yiśrāʾēl* (stored WEB; WLC)
-- **2 Kings 15:8–12** *(not yet ingested; stored WEB)* — *Zechariah the son of Jeroboam reigned over Israel in Samaria
+- [[Zechariah and Shallum]] — **2 Kings 15:8–12** — *Zechariah the son of Jeroboam reigned over Israel in Samaria
   six months … Shallum the son of Jabesh conspired against him, and struck him before the people, and killed him …
   This was Yahweh's word which he spoke to Jehu, saying, "Your sons to the fourth generation shall sit on the throne of
   Israel." So it came to pass.*
@@ -72,3 +72,14 @@ name the fourth, *Zechariah his son reigned in his place* (14:29); see [[Zechari
 *against the house of Jeroboam with the sword* (Amos 7:9, WEB checked) falls in this reign and will be borne out in the
 fourth generation (15:10). Source: stored WEB 2 Kings 10:30; 14:23–29; 15:8–12. WEB Amos 7:9 checked at bible-api.com
 (`translation=web`), 2026-12-13.
+
+### 2 Kings 15:8–12 — the fourth generation, and the word quoted
+
+[[Zechariah and Shallum]] completes the pair. The quotation is the last clause of 10:30 word for word, *bənê rəḇîʿîm
+yēšəḇû ləḵā ʿal-kissēʾ Yiśrāʾēl*, without the reason that preceded it there. Two things in the frame are found nowhere
+else in Kings: the fulfilment formula opened with *hûʾ*, *This was Yahweh's word* (in the WLC *hûʾ dəḇar-YHWH* only
+here), and closed with *wayhî-ḵēn*, *So it came to pass*, the *and it was so* of Genesis 1. Zechariah's verdict is the
+one in Kings that measures a king of Israel by *his fathers*, plural (15:9). He is struck *before the people*
+(*qāḇāl-ʿām*, the word only here in the WLC); the reading *in Ibleam*, noted above, is still reported, not adopted. The
+four generations are kept exactly, and the fifth king of the house is killed in public after six months. Source: stored
+WEB Genesis 1:7–30; 2 Kings 10:30; 15:8–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

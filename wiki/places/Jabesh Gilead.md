@@ -74,6 +74,13 @@ does not say. See [[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 S
 See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1–11; 31:11–13; 2 Samuel
 2:4–7 from bible-api.com (WEB), 2026-11-17; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+**2 Kings 15:10–14 — Jabesh as a man's name.** *Shallum the son of Jabesh* (*ben-Yāḇēš*) is the only place in the WLC
+where the name *Yāḇēš* is not the town; all its other occurrences are Jabesh of Gilead (Judges 21; 1 Samuel 11; 31; 2
+Samuel 2; 21; 1 Chronicles 10). That *son of Jabesh* means *a man of Jabesh*, and Shallum a Gileadite, is reported,
+not adopted; the text gives it as his father's name. See [[Shallum (son of Jabesh)]] and [[Zechariah and Shallum]].
+Source: stored WEB 2 Kings 15:10–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma 3003 in
+twenty-one verses.
+
 ## Appears in
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; not named; its region, Gilead, is the first Abner gives Ishbosheth.
 - [[David Anointed King over Judah]] — 2 Samuel 2:4–7; its men, who buried Saul, blessed by David and told that Judah has a king.
@@ -82,6 +89,7 @@ See [[Wives for Benjamin]]. Source: stored WEB Judges 21:5–14; 1 Samuel 11:1�
 - [[Wives for Benjamin]] — Judges 21:8–14; absent from Mizpah, destroyed, four hundred taken.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:12; *the men of Jabesh Gilead, who had stolen them from the street of Beth
   Shan*.
+- [[Zechariah and Shallum]] — 2 Kings 15:10–14; not the town: *Shallum the son of Jabesh*, the one man of the name.
 
 ## Related places
 - [[Gilead]] — the region it belongs to.

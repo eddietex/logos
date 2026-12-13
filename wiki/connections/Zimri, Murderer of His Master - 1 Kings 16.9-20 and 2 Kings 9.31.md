@@ -66,3 +66,13 @@ Jehu's *I conspired against my master and killed him* (10:9), anticipated above,
 all the house of Baasha, according to Yahweh's word* (1 Kings 16:12); Jehu *struck all who remained to Ahab in Samaria,
 until he had destroyed him, according to Yahweh's word* (2 Kings 10:17). Zimri's seven days are not repeated; the
 taunt's prediction stays unfulfilled. Source: stored WEB 1 Kings 16:12; 2 Kings 10:9, 17.
+
+### 2 Kings 15:15 — Shallum's formula in Zimri's words
+
+The conspirator whose reign most resembles Zimri's is Shallum son of Jabesh, who kills the last of Jehu's house and
+reigns a month (2 Kings 15:10–13). His closing formula has *his conspiracy which he made*, *wəqišrô ʾăšer qāšar* (15:15)
+— the four words of Zimri's, *his treason that he committed* (1 Kings 16:20), found in the WLC only in these two. The
+parallel is set out on [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]]. Jezebel's taunt called the
+founder of Jehu's house a Zimri; it is the man who ends that house whose record reads like Zimri's. Kings does not draw
+the line. See [[Zechariah and Shallum]]. Source: stored WEB 1 Kings 16:20; 2 Kings 9:31; 15:10–15. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

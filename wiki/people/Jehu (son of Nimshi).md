@@ -150,8 +150,14 @@ wiki. See [[Jehu Destroys the Worship of Baal]], [[A Great Sacrifice - Judges 16
 [[To the Fourth Generation - 2 Kings 10.30 and 15.12]]. Source: stored WEB Genesis 27:36; Deuteronomy 3:12; 1 Kings
 8:18; 2 Kings 10:18–36; 15:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
-**Ahead — not yet ingested (stored WEB).** The fourth generation, Zechariah son of Jeroboam, killed after six months:
-*This was Yahweh's word which he spoke to Jehu … So it came to pass* (15:8–12).
+### *This was Yahweh's word which he spoke to Jehu* — 2 Kings 15:8–12
+
+The fourth generation, [[Zechariah (son of Jeroboam)]], reigns six months and is killed *before the people* by Shallum
+the son of Jabesh (15:8–10), and the narrator quotes the promise back at its end: *This was Yahweh's word which he spoke
+to Jehu, saying, "Your sons to the fourth generation shall sit on the throne of Israel." So it came to pass* (15:12) —
+the last clause of 10:30 word for word, without the reason given there. The house he founded with a conspiracy ends by
+one. See [[Zechariah and Shallum]]. Source: stored WEB 2 Kings 10:30; 15:8–12. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-13.
 
 ### *In the seventh year of Jehu* — 2 Kings 12:1
 
@@ -185,6 +191,8 @@ Source: stored WEB 2 Kings 10:30; 13:1–13.
   promised four generations; *took no heed … with all his heart*; loses the east to Hazael; dies after twenty-eight
   years and is buried in Samaria — 2 Kings 10:18–36, [[Jehu Destroys the Worship of Baal]]
 - His son and grandson reign, the first two of the four generations — 2 Kings 13:1–13, [[Jehoahaz and Jehoash of Israel]]
+- His house ends with his great-great-grandson Zechariah, killed by Shallum after six months; *So it came to pass* —
+  2 Kings 15:8–12, [[Zechariah and Shallum]]
 
 ## Appears in
 
@@ -235,6 +243,7 @@ Source: stored WEB 2 Kings 10:30; 13:1–13.
 - [[Amaziah King of Judah]] — 2 Kings 14:8; *Jehoash, the son of Jehoahaz son of Jehu*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23–29; the third generation's reign, and the fourth named,
   *Zechariah his son reigned in his place* (14:29).
+- [[Zechariah and Shallum]] — 2 Kings 15:12; *This was Yahweh's word which he spoke to Jehu*.
 
 ## Related people
 
@@ -261,6 +270,8 @@ Source: stored WEB 2 Kings 10:30; 13:1–13.
 - [[Jehoahaz (son of Jehu)]] — his son, who reigns after him (10:35)
 - [[Joash (son of Jehoahaz)]] — his grandson, the second generation (13:9–10)
 - [[Jeroboam (son of Joash)]] — his great-grandson, the third (13:13)
+- [[Zechariah (son of Jeroboam)]] — his great-great-grandson, the fourth generation and the last (15:8–12)
+- [[Shallum (son of Jabesh)]] — who ends his house (15:10)
 
 ## Themes associated
 

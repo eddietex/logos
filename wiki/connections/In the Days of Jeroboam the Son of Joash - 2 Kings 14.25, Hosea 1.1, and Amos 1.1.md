@@ -54,3 +54,13 @@ See [[Jeroboam (son of Joash)]], [[Prophecy and Vision]], [[Judgment]], and
 Sources: stored WEB 2 Kings 14:23–29; 15:8–12; 17:18. WEB Hosea 1:1, 4; Amos 1:1; 6:13–14; 7:9–11 checked at
 bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma
 3379 directly followed by 1121 and 3101 at 2 Kings 14:23, 27; Hosea 1:1; Amos 1:1 only.
+
+### 2 Kings 15:8–12 — the house of Jeroboam and the sword
+
+[[Zechariah and Shallum]] gives the end of the house: Jeroboam's son reigns six months and is struck down by Shallum
+*before the people* (15:8–10). Amos's word as Amos gives it, *I will rise against the house of Jeroboam with the sword*
+(Amos 7:9), is borne out in the house; the priest's report of it, *Jeroboam will die by the sword* (7:11), is not, since
+Jeroboam *slept with his fathers* (14:29). The flag above stands. Kings attributes the end to the word spoken to Jehu
+(15:12), not to Amos, and does not name Amos. Hosea's *All their kings have fallen* (Hosea 7:7) and *They have set up
+kings, but not by me* (8:4) are the prophets' view of the years that follow. Source: stored WEB 2 Kings 14:29; 15:8–12.
+WEB Amos 7:9–11; Hosea 7:7; 8:4 checked at bible-api.com (`translation=web`), 2026-12-13.

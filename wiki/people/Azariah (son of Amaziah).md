@@ -66,6 +66,8 @@ twenty-six, among them 2 Kings 15:13, 30, 32, 34; Isaiah 1:1; 6:1; 7:1; Hosea 1:
 - [[Azariah King of Judah]] — 2 Kings 15:1–7; *Yahweh struck the king, so that he was a leper to the day of his death*.
 - [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]
 - [[To the Day of His Death - Judges 13.7, 1 Samuel 15.35, 2 Samuel 6.23, and 2 Kings 15.5]]
+- [[Zechariah and Shallum]] — 2 Kings 15:8, 13; *Azariah king of Judah*, and the first *Uzziah king of Judah* in Kings,
+  in the synchronisms of Zechariah and Shallum.
 
 ## Related people
 - [[Amaziah (son of Joash)]] — his father (14:21)

@@ -176,6 +176,7 @@ would be king (8:11–13), dies in the same chapter. See [[The Death of Elisha]]
 - [[Joash (son of Ahaziah)]] — the king of Judah who pays him to go away (12:17–18)
 - [[Jehoahaz (son of Jehu)]] — who inherits the loss, and whom he oppresses all his days (10:35; 13:22)
 - [[Ben Hadad (son of Hazael)]] — his son, named with him (13:3) and his successor (13:24)
+- [[Menahem]] — the king of Israel who does what Elisha foresaw of Hazael (2 Kings 15:16; 8:12)
 
 ## Themes associated
 

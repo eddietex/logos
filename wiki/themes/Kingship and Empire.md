@@ -1814,6 +1814,18 @@ sixteen years (15:33) it covers. The verdict on the king is his father's, the me
 (15:3; 14:3). See [[Azariah King of Judah]] and [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored
 WEB 2 Kings 14:3; 15:1–7, 33. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Six months … a month* — 2 Kings 15:8–16
+
+Three kings of Israel in seven months, two of them killed by the next. [[Zechariah (son of Jeroboam)]], the fourth
+generation of Jehu, reigns six months and is killed *before the people*; [[Shallum (son of Jabesh)]] reigns a month and
+is killed by [[Menahem]], who comes up from the old capital, Tirzah (15:8–14). The longest dynasty of the north ends in
+its shortest reign, and Shallum's is the one reign of Israel that Kings measures and does not judge. His source formula
+records only *his conspiracy which he made* (15:15), as Zimri's did. Hosea, dated to the same years, says it in one
+line: *All their kings have fallen* (Hosea 7:7). See [[Zechariah and Shallum]] and
+[[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]]. Source: stored WEB 1 Kings 16:15–20; 2 Kings
+15:8–16. WEB Hosea 7:7 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2200,6 +2212,7 @@ WEB 2 Kings 14:3; 15:1–7, 33. Hebrew WLC (OpenScriptures morphhb), all 39 file
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23–29; forty-one years; the border restored; *by the hand of Jeroboam*; the fourth generation
   named.
 - [[Azariah King of Judah]] — 2 Kings 15:1–7; fifty-two years; the king a leper in a separate house; the king's son over the household and judging.
+- [[Zechariah and Shallum]] — 2 Kings 15:8–15; six months and a month; two kings killed in Samaria; the end of Jehu's house.
 
 ## Related themes
 

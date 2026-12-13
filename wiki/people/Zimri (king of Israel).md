@@ -71,6 +71,8 @@ Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
 - [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]]
+- [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]] — *his treason that he committed*, and Shallum's
+  formula in the same words
 
 ## Related people
 
@@ -82,6 +84,7 @@ Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31
 - [[Zimri (son of Salu)]] — the Simeonite of Numbers 25; not the same man
 - [[Jezebel (daughter of Ethbaal)]] — who calls Jehu by his name (2 Kings 9:31)
 - [[Jehu (son of Nimshi)]] — the officer she names after him (2 Kings 9:31)
+- [[Shallum (son of Jabesh)]] — the other conspirator whose formula names only his conspiracy (2 Kings 15:15)
 
 ## Themes associated
 

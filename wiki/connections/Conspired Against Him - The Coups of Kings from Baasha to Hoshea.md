@@ -17,8 +17,9 @@ tags: [connection]
   conspired against him*; *Zimri had conspired*; *his treason that he committed*
 - [[Jehu Kills Joram and Ahaziah]] — **2 Kings 9:14** — *Jehu the son of Jehoshaphat the son of Nimshi conspired against Joram*
 - **2 Kings 10:9** *(not yet ingested; WEB checked)* — *I conspired against my master and killed him*
-- **2 Kings 15:10, 25, 30** *(not yet ingested; WEB checked)* — Shallum against Zechariah, Pekah against Pekahiah,
-  Hoshea against Pekah
+- [[Zechariah and Shallum]] — **2 Kings 15:10, 15** — *Shallum the son of Jabesh conspired against him*; *his
+  conspiracy which he made*
+- **2 Kings 15:25, 30** *(not yet ingested; WEB checked)* — Pekah against Pekahiah, Hoshea against Pekah
 - **2 Kings 17:4** *(not yet ingested; WEB checked)* — *The king of Assyria found conspiracy in Hoshea*
 - [[The End of Joash's Reign]] — **2 Kings 12:20–21** — *His servants arose, and made a conspiracy, and struck Joash*
 - [[Amaziah King of Judah]] — **2 Kings 14:19**; and **21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Amaziah and
@@ -151,3 +152,15 @@ father* (14:21). The judgment on the table above holds for the second time runni
 *from the time that Amaziah turned away from following Yahweh* (2 Chronicles 25:27); Kings gives no cause. See
 [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]. Source: stored WEB 2 Kings 14:5, 19–21. WEB 2 Chronicles
 25:27 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 15:10–15 now ingested — Shallum, and Menahem
+
+In [[Zechariah and Shallum]] the fourth line of the table is given in the pattern's fullest form: *conspired against
+him, and struck him before the people, and killed him, and reigned in his place* (15:10). The pair *killed him … and
+reigned in his place* (*wayəmîṯēhû wayyimlōḵ taḥtāyw*) is in the WLC four times, all in this chapter: Shallum (15:10),
+Menahem (15:14), Pekah (15:25), and Hoshea (15:30). The conspirator who ends Jehu's house — itself founded by a
+conspiracy — keeps the throne a month; his formula names his coup as his one act, *his conspiracy which he made*
+(*wəqišrô ʾăšer qāšar*, 15:15), in the words of Zimri's (1 Kings 16:20). Menahem, who kills him, is not called a
+conspirator. See [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]], [[Shallum (son of Jabesh)]], and
+[[Menahem]]. Source: stored WEB 1 Kings 16:20; 2 Kings 15:10–15, 25, 30. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.

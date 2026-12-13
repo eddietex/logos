@@ -94,6 +94,8 @@ daughter* (8:18); *daughter* read as *granddaughter* is the usual reading (repor
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 - [[Ahab King over Israel]] — 1 Kings 16:29–30; *Ahab the son of Omri*, three times.
 - [[Ahaziah King of Judah]] — 2 Kings 8:26; *Athaliah the daughter of Omri king of Israel*.
+- [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]] — *went up from Gibbethon* against Zimri in
+  Tirzah, as Menahem goes up from Tirzah
 
 ## Related people
 

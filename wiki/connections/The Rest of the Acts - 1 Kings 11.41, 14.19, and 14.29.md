@@ -140,3 +140,13 @@ the annals: *the rest of the acts of Uzziah, first and last, Isaiah the prophet,
 26:22), and it fills the reign with wars and building (26:6–15). See
 [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB 2 Kings 15:6. WEB 2 Chronicles 26:6–15, 22
 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 15:11, 15 — Zechariah and Shallum
+
+In [[Zechariah and Shallum]] both formulas have the rarer *behold, they are written* (*hinnām kəṯûḇîm*). In Kings that
+form is used of Jeroboam son of Nebat (1 Kings 14:19) and of four of the five northern reigns of 2 Kings 15 —
+Zechariah, Shallum, Pekahiah, and Pekah (15:11, 15, 26, 31) — while Menahem's has the usual *aren't they written?*
+(15:21). Zechariah's has no *all that he did*, for six months; Shallum's puts in the deeds' place *his conspiracy which
+he made* (15:15), as Zimri's did (1 Kings 16:20). See
+[[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]]. Source: stored WEB 1 Kings 14:19; 16:20; 2 Kings
+15:11–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -64,3 +64,9 @@ which Elijah had spoken. Jehoram began to reign in his place … because he had 
 the four who is not killed by the man who succeeds him, and his successor is his brother, [[Jehoram (son of Ahab)]].
 The closing formula refers *the rest of the acts of Ahaziah* to the chronicles of the kings of Israel and gives no
 burial (1:18). Source: stored WEB 2 Kings 1:17–18.
+
+### 2 Kings 15:8 — Zechariah's six months
+
+The son who succeeded his father and reigned less than the four of the table is now [[Zechariah and Shallum]]: *six
+months* (15:8), killed by a conspirator who *reigned in his place* (15:10). He is the fifth king of his house, not the
+second, and the house ends with him all the same. Source: stored WEB 2 Kings 15:8–10.

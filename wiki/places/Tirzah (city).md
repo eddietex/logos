@@ -52,6 +52,14 @@ twice more, when Menahem *went up from Tirzah* to kill Shallum in Samaria and th
 See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings 14:17; 16:8–24. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-11.
 
+**2 Kings 15:14, 16 — Menahem goes up from it.** *Menahem the son of Gadi went up from Tirzah, came to Samaria, struck
+Shallum the son of Jabesh in Samaria, killed him, and reigned in his place* (15:14), and *attacked Tiphsah … from
+Tirzah* (15:16). The old royal city, unnamed in Kings since Omri left it (1 Kings 16:23–24), is where the next king
+comes from. When Zimri held it, Omri went up against it (16:17); now Menahem goes up from it against the usurper in
+Samaria — *ʿālâ* and Tirzah in one verse in the WLC only at those two places. Kings does not say what Menahem was doing
+there. See [[Zechariah and Shallum]] and [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]]. Source:
+stored WEB 1 Kings 16:17–24; 2 Kings 15:14–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[My Dove Is Unique]] — Song of Solomon 6:4; a comparison for beauty.
@@ -61,12 +69,15 @@ files, 2026-12-11.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:33; 16:6; Baasha reigns and is buried there.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:8–23; Elah killed there; Zimri's seven days; the king's house burned; Omri's
   six years.
+- [[Zechariah and Shallum]] — 2 Kings 15:14, 16; Menahem goes up from it, and strikes Tiphsah from it.
+- [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]] — Omri goes up to it; Menahem goes up from it.
 
 ## Related places
 
 - [[Jerusalem]] — paired with Tirzah in the same line of praise (Song 6:4).
 - [[Shechem (city)]] — Jeroboam's first seat (1 Kings 12:25), before Tirzah.
 - [[Samaria]] — the capital that succeeds it (1 Kings 16:23–24).
+- [[Tiphsah]] — struck by Menahem *from Tirzah* (2 Kings 15:16).
 
 ## Events here
 
@@ -79,3 +90,5 @@ files, 2026-12-11.
 - Elah killed in Arza's house; Zimri reigns seven days — 1 Kings 16:8–15, [[Elah, Zimri, and Omri]]
 - Besieged and taken by Omri; Zimri burns the king's house over himself — 16:17–18
 - Omri reigns six years there before building Samaria — 16:23–24
+- Menahem goes up from it to Samaria and kills Shallum; strikes Tiphsah from it — 2 Kings 15:14–16,
+  [[Zechariah and Shallum]]

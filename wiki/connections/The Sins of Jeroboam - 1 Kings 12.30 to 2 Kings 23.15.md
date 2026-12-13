@@ -169,3 +169,11 @@ Jeroboam the son of Nebat* (14:24), with the *mikkol*, *from all*, of his father
 words are not a punishment but a deliverance: the border restored, Israel saved *by the hand of Jeroboam* (14:25–27).
 As at 13:5–6, the sins and the saving stand side by side, and Kings does not relate them. Source: stored WEB 2 Kings
 13:5–11; 14:24–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 15:9 — Zechariah
+
+In [[Zechariah and Shallum]] the refrain is said of the last of Jehu's house in its plain form, *He didn't depart from
+the sins of Jeroboam the son of Nebat, with which he made Israel to sin* (15:9), after a verdict measured by *his
+fathers*, plural. His killer Shallum, who reigns a month, is the one king of Israel whose reign Kings measures and gives
+neither the refrain nor any verdict (15:13–15). Source: stored WEB 2 Kings 15:9–15. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-13.

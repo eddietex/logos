@@ -303,6 +303,8 @@ begins with the next verse.
 - [[The Death of Jezebel]] (2 Kings 9:31) — *Do you come in peace, Zimri, you murderer of your master?*
 - 2 Kings 5:23; 8:26; 15:13, 25; 21:11; Jeremiah 8:19; Joel 1:5; Micah 6:16 *(not yet ingested; WEB checked at
   bible-api.com)*
+- [[His Conspiracy Which He Made - 1 Kings 16.20 and 2 Kings 15.15]] — Zimri's formula and Shallum's; Omri goes up to
+  Tirzah, Menahem from it
 
 ## Notes
 

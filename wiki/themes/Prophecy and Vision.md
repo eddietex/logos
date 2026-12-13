@@ -804,6 +804,15 @@ Hosea and Amos (Hosea 1:1; Amos 1:1), and neither is named in Kings. See [[Jerob
 [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *This was Yahweh's word which he spoke to Jehu … So it came to pass* — 2 Kings 15:12
+
+The narrator interrupts the frame to name a fulfilment: the promise of 10:30, *Your sons to the fourth generation shall
+sit on the throne of Israel*, is quoted word for word at the death of the fourth. *Hûʾ*, *This was*, opens Kings'
+fulfilment formula only here, and *wayhî-ḵēn*, *So it came to pass*, closes it only here — the phrase of the days of
+creation, *and it was so* (Genesis 1:7–30). The word fulfilled was a limit as much as a reward: four generations, and
+then the sword. See [[Zechariah and Shallum]] and [[To the Fourth Generation - 2 Kings 10.30 and 15.12]]. Source:
+stored WEB Genesis 1:7–30; 2 Kings 10:30; 15:8–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1127,6 +1136,7 @@ Hosea and Amos (Hosea 1:1; Amos 1:1), and neither is named in Kings. See [[Jerob
 - [[The Death of Elisha]] — 2 Kings 13:15–19, 25; *Yahweh's arrow of victory*; *now you will strike Syria just three
   times*; fulfilled three times.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *according to Yahweh … word, which he spoke by his servant Jonah*.
+- [[Zechariah and Shallum]] — 2 Kings 15:12; *This was Yahweh's word which he spoke to Jehu … So it came to pass*.
 
 ## Related themes
 

@@ -693,6 +693,15 @@ wonders meet it at the scale of one household or one tool. See [[The Floating Ax
 [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB Exodus 22:14; 2 Kings 4:1,
 38–44; 6:5.
 
+### *All their women who were with child* — 2 Kings 15:16
+
+The pregnant women of Tiphsah are the victims of one clause, and of the only act Kings narrates of Menahem before his
+reign begins: *he ripped up all their women who were with child* (15:16). The law spares *the women, the little ones*
+of a besieged city (Deuteronomy 20:14); Amos counts the same act against Ammon (Amos 1:13). Kings records it and moves
+on to the accession formula. See [[Zechariah and Shallum]] and
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB Deuteronomy 20:14; 2
+Kings 15:16. WEB Amos 1:13 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -822,6 +831,7 @@ wonders meet it at the scale of one household or one tool. See [[The Floating Ax
 - [[The Widow of Zarephath]] — 1 Kings 17:9–24; a foreign widow at her last meal; her only son revived.
 - [[The Widow's Oil]] — 2 Kings 4:1–7; a prophet's widow, her two sons, and the creditor; the debt paid in oil.
 - [[The Floating Axe Head]] — 2 Kings 6:5; *Alas, my master! For it was borrowed*.
+- [[Zechariah and Shallum]] — 2 Kings 15:16; *he ripped up all their women who were with child*.
 
 ## Related themes
 
