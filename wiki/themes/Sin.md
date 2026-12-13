@@ -995,6 +995,15 @@ the way of Ahab's house, and did that which was evil in Yahweh's sight, as did A
 his counselor in acting wickedly* (2 Chronicles 22:3). See [[Ahaziah King of Judah]]. Source: stored WEB 2 Kings 8:18,
 27. WEB 2 Chronicles 22:3–4 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *The sins of the house of Jeroboam* — 2 Kings 13:2, 6, 11
+
+The northern refrain three times in eleven verses: Jehoahaz *followed the sins of Jeroboam … He didn't depart from it*
+(13:2); the people *didn't depart from the sins of the house of Jeroboam … but walked in them* (13:6); Jehoash *didn't
+depart from all the sins of Jeroboam* (13:11). The second comes in the middle of a deliverance, with *Nevertheless*
+(*ʾaḵ*): the savior is given and the sin is kept. *Sin … of the house of Jeroboam* is otherwise in the WLC only at 1
+Kings 13:34. See [[Jehoahaz and Jehoash of Israel]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1
+Kings 13:34; 2 Kings 13:2–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1330,6 +1339,7 @@ his counselor in acting wickedly* (2 Chronicles 22:3). See [[Ahaziah King of Jud
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam … He didn't depart from them*.
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *He did that which was evil in Yahweh's sight*; *in the way of the kings of Israel*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:27; *did that which was evil in Yahweh's sight, as did Ahab's house*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:2, 6, 11; *the sins of the house of Jeroboam*; *Nevertheless they didn't depart*.
 
 ## Related themes
 

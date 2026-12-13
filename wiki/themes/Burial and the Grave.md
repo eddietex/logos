@@ -501,6 +501,14 @@ See [[The End of Joash's Reign]] and
 WEB 2 Chronicles 21:20; 24:16, 25 checked at bible-api.com (`translation=web`), 2026-12-12 and 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Buried in Samaria with the kings of Israel* — 2 Kings 13:9, 13
+
+Jehoahaz is buried in Samaria (13:9), as Jehu was (10:35). Joash *slept with his fathers … Joash was buried in Samaria
+with the kings of Israel* (13:13). *Buried … with the kings of Israel* is in the WLC only here and at 14:16, the same
+king's second closing; his son *slept with his fathers, even with the kings of Israel* (14:29). See [[Jehoahaz and Jehoash of Israel]]
+and [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Kings 10:35;
+13:9, 13; 14:16, 29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -660,6 +668,7 @@ WEB 2 Chronicles 21:20; 24:16, 25 checked at bible-api.com (`translation=web`), 
   they won't say, "This is Jezebel"*.
 - [[The End of Joash's Reign]] — 2 Kings 12:21; *buried him with his fathers in David's city*, not said to sleep with
   them; *not in the tombs of the kings* (2 Chronicles 24:25).
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:9, 13; *buried in Samaria with the kings of Israel*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

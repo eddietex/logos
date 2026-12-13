@@ -102,6 +102,15 @@ to Mount Carmel* (18:20), and from then on only *the prophets of Baal* are count
 and seized and killed (18:40). Whether these four hundred came, and what became of them, the text does not say.
 Recorded on [[Elijah on Mount Carmel]]; not resolved. Source: stored WEB 1 Kings 18:19–40.
 
+### *The Asherah also remained in Samaria* — 2 Kings 13:6
+
+Jehu broke down the house of Baal and its pillar (2 Kings 10:26–27); a generation later, in the middle of a deliverance,
+*Nevertheless they didn't depart from the sins of the house of Jeroboam … and the Asherah also remained in Samaria*
+(13:6). *Asherah* and *Samaria* in one verse is in the WLC only here. *Hāʾăšērâ*, with the article, as at 1 Kings 16:33,
+*Ahab made the Asherah*; whether it is the same object the text does not say. See [[Jehoahaz and Jehoash of Israel]] and
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB 1 Kings
+16:33; 2 Kings 10:26–27; 13:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -114,6 +123,7 @@ Recorded on [[Elijah on Mount Carmel]]; not resolved. Source: stored WEB 1 Kings
 - **1 Kings 16:33** — *Ahab made the Asherah*.
 - **1 Kings 18:19** — *four hundred of the prophets of the Asherah, who eat at Jezebel's table*.
 - **1 Kings 18:20–40** — the prophets of the Asherah not named at the contest.
+- **2 Kings 13:6** — *the Asherah also remained in Samaria*, after Jehu.
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -130,6 +140,7 @@ Recorded on [[Elijah on Mount Carmel]]; not resolved. Source: stored WEB 1 Kings
 - [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]
 - [[Elijah and Obadiah]] — 1 Kings 18:19; *four hundred of the prophets of the Asherah*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; her prophets, summoned in 18:19, not named at the contest.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:6; *the Asherah also remained in Samaria*.
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.
@@ -140,6 +151,7 @@ Recorded on [[Elijah on Mount Carmel]]; not resolved. Source: stored WEB 1 Kings
 - [[Ahab (son of Omri)]] — who *made the Asherah* in Samaria (16:33)
 - [[Prophets of Baal (of Elijah's time)]] — summoned with her four hundred prophets (18:19)
 - [[Jezebel (daughter of Ethbaal)]] — at whose table her prophets eat (18:19)
+- [[Jehoahaz (son of Jehu)]] — in whose reign it still stands (13:6)
 
 ## Themes associated
 - [[Idolatry]]

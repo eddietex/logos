@@ -1547,6 +1547,15 @@ no heed to walk in the law of Yahweh … with all his heart* (10:31) and does no
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB Deuteronomy 3:12–13;
 2 Kings 10:25–33.
 
+### *Yahweh's anger burned against Israel* — 2 Kings 13:3
+
+*Yahweh's anger burned against Israel, and he delivered them into the hand of Hazael king of Syria, and into the hand of
+Benhadad the son of Hazael, continually* (13:3). The phrase *Yahweh's anger burned against Israel* is in Kings only
+here, and with *delivered them into the hand* the WLC has it otherwise only at Judges 2:14, the programme of the judges.
+The judgment is handed to a foreign king, whose own work Amos judges as a transgression (Amos 1:3–4). See
+[[Jehoahaz and Jehoash of Israel]], [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]], and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB Judges 2:14; 2 Kings 13:3. WEB Amos
+1:3–4 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2039,6 +2048,7 @@ no heed to walk in the law of Yahweh … with all his heart* (10:31) and does no
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; Ahab's seventy sons, his court, and *all who remained to Ahab*
   destroyed; forty-two of Judah's kin slaughtered at Beth Eked.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:25, 32–33; the worshipers of Baal struck; *Yahweh began to cut away parts of Israel*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3; *Yahweh's anger burned against Israel, and he delivered them into the hand*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -21,28 +21,60 @@ cut away parts of Israel*, and [[Hazael]] had taken everything east of the Jorda
 a dynasty promised the throne *to the fourth generation* (10:30), of which he is the first. See
 [[Jehu Destroys the Worship of Baal]] and [[To the Fourth Generation - 2 Kings 10.30 and 15.12]].
 
-**Ahead — not yet ingested (stored WEB).** His reign of seventeen years in Samaria (13:1): he *followed the sins of
-Jeroboam the son of Nebat*; Yahweh *delivered them into the hand of Hazael king of Syria, and into the hand of
-Benhadad the son of Hazael, continually*; *Jehoahaz begged Yahweh, and Yahweh listened to him*, and *gave Israel a
-savior* (13:2–5); his army left at *fifty horsemen, and ten chariots, and ten thousand footmen*, *like the dust in
-threshing* (13:7); *Hazael king of Syria oppressed Israel all the days of Jehoahaz* (13:22); burial in Samaria, and
-Joash his son after him (13:9).
+### *Jehoahaz begged Yahweh, and Yahweh listened to him* — 2 Kings 13:1–9
 
-Source: stored WEB 2 Kings 10:30–35; 13:1–9, 22; 23:30–31. WEB 2 Chronicles 21:17 checked at bible-api.com
-(`translation=web`), 2026-12-13.
+*In the twenty-third year of Joash the son of Ahaziah, king of Judah, Jehoahaz the son of Jehu began to reign over Israel
+in Samaria for seventeen years* (13:1). The verdict is the northern one: *evil in Yahweh's sight*, following *the sins
+of Jeroboam the son of Nebat … He didn't depart from it* (13:2). Then Kings tells, for the only time in the frame of a
+northern reign, the turn of the book of Judges. *Yahweh's anger burned against Israel, and he delivered them into the
+hand of Hazael king of Syria, and into the hand of Benhadad the son of Hazael, continually* (13:3) — the opening of
+Judges 2:14 word for word. *Jehoahaz begged Yahweh* (*wayḥal … ʾeṯ-pənê YHWH*), the idiom of Moses after the calf and
+of the man of God at Bethel's altar (Exodus 32:11; 1 Kings 13:6), *and Yahweh listened to him; for he saw the
+oppression of Israel* — noun and verb of *laḥaṣ* together, as only at the bush (Exodus 3:9). *Yahweh gave Israel a
+savior, so that they went out from under the hand of the Syrians* (13:4–5). The savior is not named. *Nevertheless they
+didn't depart from the sins of the house of Jeroboam … and the Asherah also remained in Samaria* (13:6). The king of
+Syria left him *fifty horsemen, and ten chariots, and ten thousand footmen*, and *made them like the dust in threshing*
+(13:7). The source formula credits him with *his might*; *Jehoahaz slept with his fathers; and they buried him in
+Samaria; and Joash his son reigned in his place* (13:8–9). See [[Jehoahaz and Jehoash of Israel]],
+[[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]], [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]], and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]].
+
+**The synchronism. Flagged.** His accession in Joash of Judah's twenty-third year with seventeen years' reign would
+put his son's in the fortieth; Kings puts it in the thirty-seventh (13:10). Recorded, not resolved; a co-regency is
+reported, not adopted.
+
+**Ahead — not yet ingested (stored WEB).** *Hazael king of Syria oppressed Israel all the days of Jehoahaz* (13:22),
+and the cities taken from him are recovered by his son (13:25).
+
+Source: stored WEB 2 Kings 10:30–35; 13:1–25; 23:30–31. Exodus 3:9; 32:11; Judges 2:14; 1 Kings 13:6. WEB 2 Chronicles
+21:17 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 - Succeeds his father Jehu in Samaria — 2 Kings 10:35, [[Jehu Destroys the Worship of Baal]]
-- *(Not yet ingested)* Reigns seventeen years; oppressed by Hazael; begs Yahweh and is heard — 2 Kings 13:1–9
+- Reigns seventeen years; oppressed by Hazael and Ben Hadad; begs Yahweh and is heard; a savior given; his army
+  reduced to ten chariots; buried in Samaria — 2 Kings 13:1–9, [[Jehoahaz and Jehoash of Israel]]
+- *(Not yet ingested)* *Hazael … oppressed Israel all the days of Jehoahaz* — 2 Kings 13:22
 
 ## Appears in
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:35; *Jehoahaz his son reigned in his place*.
 - [[To the Fourth Generation - 2 Kings 10.30 and 15.12]] — the first of the four
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–9; *Jehoahaz begged Yahweh, and Yahweh listened to him*; *Yahweh gave Israel a
+  savior*.
+- [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]
+- [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]
+- [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]
 
 ## Related people
 - [[Jehu (son of Nimshi)]] — his father (10:35)
 - [[Hazael]] — who had taken the east before his reign, and oppresses Israel all his days (10:32–33; 13:22)
 - [[Ahaziah (son of Jehoram)]] — king of Judah, called *Jehoahaz* once in Chronicles (2 Chronicles 21:17); not this man
+- [[Ben Hadad (son of Hazael)]] — Hazael's son, named with him as the hand Israel is given into (13:3)
+- [[Joash (son of Jehoahaz)]] — his son, who reigns in his place (13:9)
+- [[Joash (son of Ahaziah)]] — king of Judah, by whose twenty-third year his reign is dated (13:1)
+- [[Jeroboam (son of Nebat)]] — whose sins he followed (13:2)
 
 ## Themes associated
 - [[Kingship and Empire]] — the first of Jehu's four generations (10:30, 35)
+- [[Prayer]] — *Jehoahaz begged Yahweh* (13:4)
+- [[Redemption]] — *Yahweh gave Israel a savior* (13:5)
+- [[Sin]] — *the sins of Jeroboam … He didn't depart from it* (13:2)
+- [[War]] — *like the dust in threshing* (13:7)

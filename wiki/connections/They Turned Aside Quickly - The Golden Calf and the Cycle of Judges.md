@@ -76,3 +76,10 @@ for the first time (10:10), Yahweh refuses (10:13–14), and Israel acts: *They 
 from among them, and served Yahweh* (10:16). The verb of *again*, *yāsap*, *to add*, returns in Yahweh's
 refusal, *lōʾ-ʾôsîp ləhôšîaʿ*, *I will save you no more* (10:13, WLC). Sources: stored WEB Judges 10:6–16.
 Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-15.
+
+### 2 Kings 13:3–6 — the cycle once in Kings
+
+[[Jehoahaz and Jehoash of Israel]] tells the turn of Judges once for the northern kingdom: anger, Israel given into a foreign hand, a
+plea, a hearing, a savior (13:3–5), opening with the words of Judges 2:14. The repentance the cycle assumes is absent:
+*Nevertheless they didn't depart from the sins of the house of Jeroboam* (13:6), the sins being Jeroboam's calves
+(10:29), the calf again. See [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]. Source: stored WEB Judges 2:14; 2 Kings 10:29; 13:3–6.

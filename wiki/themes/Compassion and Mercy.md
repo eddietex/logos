@@ -598,6 +598,15 @@ taken captive with your sword and with your bow?* — for the king did not take 
 (1 Kings 20:42); a prophet forbids Ahab's son to kill Ben Hadad's men. See [[The Blinded Arameans]] and
 [[Help for an Enemy - Exodus 23, Proverbs 25, and Matthew 5]]. Source: stored WEB 1 Kings 20:42; 2 Kings 6:21–23.
 
+### *For he saw the oppression of Israel* — 2 Kings 13:4–5
+
+Yahweh listens to Jehoahaz *for he saw the oppression of Israel, how the king of Syria oppressed them* (13:4) — noun and
+verb of *laḥaṣ* together, as otherwise in the WLC only at the bush, *I have seen the oppression with which the
+Egyptians oppress them* (Exodus 3:9). The mercy is not conditioned on reform: *Nevertheless they didn't depart* (13:6).
+Kings gives the fuller reason at 13:23, *Yahweh was gracious to them, and had compassion on them … because of his
+covenant with Abraham, Isaac, and Jacob*. See [[Jehoahaz and Jehoash of Israel]] and [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]. Source: stored WEB Exodus 3:9;
+2 Kings 13:4–6, 23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -763,6 +772,7 @@ taken captive with your sword and with your bow?* — for the king did not take 
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:13–15; *let my life … be precious in your sight*; the third captain
   spared.
 - [[The Blinded Arameans]] — 2 Kings 6:21–23; *You shall not strike them*; *Set bread and water before them*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:4; *for he saw the oppression of Israel*.
 
 ## Related themes
 

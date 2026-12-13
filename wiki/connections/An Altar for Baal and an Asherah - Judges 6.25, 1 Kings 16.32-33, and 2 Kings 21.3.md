@@ -32,7 +32,8 @@ copies, and the comparison is made at the reign Kings will hold responsible for 
 
 **Outliving the house.** Jehu breaks down the house of Baal (2 Kings 10:27), and the Asherah is still standing a
 generation later: *Nevertheless they didn't depart from the sins of the house of Jeroboam … and the Asherah also
-remained in Samaria* (2 Kings 13:6, WEB checked). Kings does not say whether it is the same Asherah Ahab made.
+remained in Samaria* (2 Kings 13:6, now ingested in [[Jehoahaz and Jehoash of Israel]]). Kings does not say whether it is the same
+Asherah Ahab made.
 
 **What the text does not say.** Kings does not describe Ahab's Asherah or say where in Samaria it stood. *Hāʾăšērâ*,
 with the article, can be read as a cult object or as the goddess' image; the text does not settle it here.
@@ -47,3 +48,11 @@ Sources: stored WEB Deuteronomy 16:21; Judges 6:25–26; 1 Kings 16:32–33. WEB
 bible-api.com (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all
 39 files, 2026-12-11: lemmas 1168 and 842 (Baal, Asherah) in one verse at Judges 3:7; 6:25, 28, 30; 1 Kings 18:19;
 2 Kings 17:16; 21:3; 23:4; 2 Chronicles 33:3; 34:4.
+
+### 2 Kings 13:6 now ingested
+
+In [[Jehoahaz and Jehoash of Israel]] the Asherah's survival is told inside a deliverance: *Yahweh gave Israel a savior … Nevertheless
+they didn't depart from the sins of the house of Jeroboam, with which he made Israel to sin, but walked in them; and the
+Asherah also remained in Samaria* (13:5–6). *Asherah* and *Samaria* in one verse is in the WLC only here. Baal's altar
+is not named: the pair of 1 Kings 16:32–33 is broken, Baal's half destroyed by Jehu (10:27) and the Asherah left. Source:
+stored WEB 1 Kings 16:32–33; 2 Kings 10:27; 13:5–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

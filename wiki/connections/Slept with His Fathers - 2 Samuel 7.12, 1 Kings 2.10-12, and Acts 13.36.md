@@ -128,3 +128,12 @@ whether *by their own servants* is the line, the later cases (Amon, 21:23–26) 
 *the tombs of the kings* (2 Chronicles 24:25), as it did Jehoram, who in Kings *slept with his fathers* (8:24). Source:
 stored WEB 1 Kings 22:40; 2 Kings 8:24; 12:21; 14:20; 21:23–26. WEB 2 Chronicles 24:25 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 13:9, 13 — Jehoahaz and Joash, and *the kings of Israel*
+
+[[Jehoahaz and Jehoash of Israel]] gives the formula to both of Jehu's first successors, who die without violence reported: *Jehoahaz
+slept with his fathers; and they buried him in Samaria* (13:9); *Joash slept with his fathers … Joash was buried in
+Samaria with the kings of Israel* (13:13). *With the kings of Israel* is new: with *buried* it is in the WLC only here
+and at 14:16, the same king's second closing, and his son *slept with his fathers, even with the kings of Israel*
+(14:29). It names the company of the dead as the kings, not the fathers; Jehu's house had no royal fathers before Jehu.
+That this is why the phrase appears is reported, not adopted. Source: stored WEB 2 Kings 13:9, 13; 14:16, 29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

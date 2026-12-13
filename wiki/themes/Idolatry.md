@@ -947,6 +947,14 @@ people still sacrificed and burned incense in the high places* (12:3), Jehoshaph
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 1 Kings 22:43; 2 Kings
 11:18; 12:3.
 
+### *The Asherah also remained in Samaria* — 2 Kings 13:6
+
+Jehu *destroyed Baal out of Israel* (10:28) and kept the calves (10:29); the next generation is told that the Asherah,
+too, was still standing in the capital: *and the Asherah also remained in Samaria* (13:6), after a deliverance and with
+no reform. Ahab made one there (1 Kings 16:33); whether this is it, the text does not say. See [[Jehoahaz and Jehoash of Israel]],
+[[Asherah]], and [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored
+WEB 1 Kings 16:33; 2 Kings 10:28–29; 13:6.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1138,6 +1146,7 @@ people still sacrificed and burned incense in the high places* (12:3), Jehoshaph
   Israel*; the golden calves kept.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *All the people of the land went to the house of Baal, and broke it down*.
 - [[Joash Repairs the Temple]] — 2 Kings 12:3; *the high places were not taken away*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:6; *the Asherah also remained in Samaria*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

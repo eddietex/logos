@@ -150,3 +150,13 @@ against Baal kept Jeroboam's calves, as Jehoram did on a smaller scale (3:2–3)
 *Jehu took no heed to walk in the law of Yahweh … He didn't depart from the sins of Jeroboam* (10:31). Source: stored
 WEB Exodus 32:24; 1 Kings 12:28–29; 2 Kings 3:2–3; 10:28–31. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
+
+### 2 Kings 13:2, 6, 11 now ingested — the house of Jeroboam
+
+[[Jehoahaz and Jehoash of Israel]] gives the refrain three times, in three forms. Jehoahaz *followed the sin of Jeroboam … He didn't
+depart from it* (13:2, *ḥaṭṭōʾṯ*, singular, and *mimmennâ*, *from it*); the people *didn't depart from the sins of the
+house of Jeroboam … but walked in them* (13:6); Jehoash *didn't depart from all the sins of Jeroboam* (13:11).
+*Sin(s) of the house of Jeroboam* is in the WLC only at 13:6 and 1 Kings 13:34, *This thing became sin to the house of
+Jeroboam*, where the refrain's language first attaches to his house. The second use interrupts a deliverance: a savior is
+given, *Nevertheless* the sins remain. Jehoahaz begs Yahweh in the idiom Jeroboam asked the man of God to use (1 Kings
+13:6); see [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]. Source: stored WEB 1 Kings 13:6, 34; 2 Kings 13:2–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -173,6 +173,14 @@ Syria's king takes Gath in Philistia and turns toward Jerusalem, and is sent hom
 and of the king's house (12:17–18) — the second time a king of Judah has sent those treasures to a king of Syria (1
 Kings 15:18). See [[The End of Joash's Reign]]. Source: stored WEB 1 Kings 15:18; 2 Kings 12:17–18.
 
+### *Out from under the hand of the Syrians* — 2 Kings 13:3–7
+
+Under Hazael and his son Ben Hadad, Syria is the hand Israel is given into *continually* (13:3); *the king of Syria
+oppressed them* (13:4); a savior brings Israel *out from under the hand of the Syrians* (13:5); and *the king of Syria
+destroyed them, and made them like the dust in threshing* (13:7). Amos's oracle against Damascus names the same two
+kings and the threshing (Amos 1:3–4). See [[Jehoahaz and Jehoash of Israel]] and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB 2 Kings
+13:3–7. WEB Amos 1:3–4 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -198,6 +206,7 @@ Kings 15:18). See [[The End of Joash's Reign]]. Source: stored WEB 1 Kings 15:18
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15; *Benhadad the king of Syria*; *you will be king over Syria*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *Hazael king of Syria*; *the Syrians wounded Joram*.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–18; *Hazael king of Syria*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3–7; *out from under the hand of the Syrians*; *like the dust in threshing*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -232,3 +241,5 @@ Kings 15:18). See [[The End of Joash's Reign]]. Source: stored WEB 1 Kings 15:18
 - Its king Hazael at war with Joram and Ahaziah at Ramoth Gilead; Joram wounded — 2 Kings 8:28–29,
   [[Ahaziah King of Judah]]
 - Its king Hazael takes Gath and is paid to turn from Jerusalem — 2 Kings 12:17–18, [[The End of Joash's Reign]]
+- Its kings Hazael and Ben Hadad oppress Israel *continually*; Israel goes out from under its hand — 2 Kings 13:3–7,
+  [[Jehoahaz and Jehoash of Israel]]

@@ -76,6 +76,14 @@ His son is measured by him (14:3) and kills his killers (14:5). See [[The End of
 Source: stored WEB 1 Kings 15:18; 2 Kings 11:14; 12:17–21; 14:3, 5. WEB 2 Chronicles 24:15–27 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *In the twenty-third year … in the thirty-seventh year of Joash king of Judah* — 2 Kings 13:1, 10
+
+After his death Kings turns north and dates two reigns of Israel by his years: Jehoahaz *in the twenty-third year of
+Joash the son of Ahaziah, king of Judah*, for seventeen years (13:1), and Jehoash *in the thirty-seventh year of Joash
+king of Judah* (13:10). The numbers do not add: twenty-three and seventeen make forty. **Flagged** on
+[[Jehoahaz and Jehoash of Israel]], not resolved. For those years a *Jehoash* or *Joash* sat on each throne; Kings uses both forms for
+both kings. See [[Joash (son of Jehoahaz)]]. Source: stored WEB 2 Kings 13:1, 9–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - Saved from Athaliah's massacre by Jehosheba; hidden six years in Yahweh's house — 2 Kings 11:1–3,
   [[Athaliah Overthrown and Joash Crowned]]
@@ -85,6 +93,8 @@ Source: stored WEB 1 Kings 15:18; 2 Kings 11:14; 12:17–21; 14:3, 5. WEB 2 Chro
   temple repaired — 2 Kings 12:1–16, [[Joash Repairs the Temple]]
 - Buys off Hazael with the holy things and the gold; killed by Jozacar and Jehozabad at the house of Millo; buried in
   David's city — 2 Kings 12:17–21, [[The End of Joash's Reign]]
+- Jehoahaz and Jehoash of Israel dated by his twenty-third and thirty-seventh years — 2 Kings 13:1, 10,
+  [[Jehoahaz and Jehoash of Israel]]
 
 ## Appears in
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–21; *Joash the son of Ahaziah*; *Long live the king!*; *Jehoash
@@ -110,6 +120,7 @@ Source: stored WEB 1 Kings 15:18; 2 Kings 11:14; 12:17–21; 14:3, 5. WEB 2 Chro
 - [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1, 10; the synchronisms.
 
 ## Related people
 - [[Ahaziah (son of Jehoram)]] — his father (11:2)
@@ -124,6 +135,7 @@ Source: stored WEB 1 Kings 15:18; 2 Kings 11:14; 12:17–21; 14:3, 5. WEB 2 Chro
 - [[Amaziah (son of Joash)]] — his son, who reigned in his place (12:21)
 - [[Jehoshaphat (son of Asa)]] — his great-grandfather, whose dedicated things he sends away (12:18)
 - [[Joash (father of Gideon)]] — not this man
+- [[Joash (son of Jehoahaz)]] — king of Israel, his namesake, dated by his thirty-seventh year (13:10)
 
 ## Themes associated
 - [[Kingship and Empire]] — the hidden heir crowned (11:12)

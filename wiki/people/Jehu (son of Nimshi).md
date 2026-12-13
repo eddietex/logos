@@ -159,6 +159,14 @@ Judah's next king is dated by his reign: *Jehoash began to reign in the seventh 
 agrees with the chapter before — Jehu and Athaliah came to power in the same year, and Athaliah reigned six (9:27; 11:1–4).
 See [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings 9:27; 11:1–4; 12:1.
 
+### *Jehoahaz the son of Jehu* — 2 Kings 13:1–13
+
+The first two of the four generations promised him (10:30) reign in thirteen verses. His son
+[[Jehoahaz (son of Jehu)]] keeps Jeroboam's sins and Israel goes on under Hazael's hand (13:1–7); his grandson
+[[Joash (son of Jehoahaz)]] likewise (13:10–11); and *Jeroboam sat on his throne* (13:13), the verb of the promise,
+*shall sit on the throne of Israel*. See [[Jehoahaz and Jehoash of Israel]] and [[To the Fourth Generation - 2 Kings 10.30 and 15.12]].
+Source: stored WEB 2 Kings 10:30; 13:1–13.
+
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Israel; the second sword — 1 Kings 19:16–17,
@@ -176,6 +184,7 @@ See [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings 9:27; 11:1–4; 12:
   breaks down the house and makes it a latrine; *destroyed Baal out of Israel*; keeps the calves at Bethel and Dan;
   promised four generations; *took no heed … with all his heart*; loses the east to Hazael; dies after twenty-eight
   years and is buried in Samaria — 2 Kings 10:18–36, [[Jehu Destroys the Worship of Baal]]
+- His son and grandson reign, the first two of the four generations — 2 Kings 13:1–13, [[Jehoahaz and Jehoash of Israel]]
 
 ## Appears in
 
@@ -222,6 +231,7 @@ See [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings 9:27; 11:1–4; 12:
 - [[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
 - [[Joash Repairs the Temple]] — 2 Kings 12:1; *in the seventh year of Jehu*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1; *Jehoahaz the son of Jehu*.
 
 ## Related people
 
@@ -246,6 +256,8 @@ See [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings 9:27; 11:1–4; 12:
 - [[Baal (deity)]] — whom he claims he *will serve … much*, and destroys *out of Israel* (10:18, 28)
 - [[Jeroboam (son of Nebat)]] — whose sins he did not depart from (10:29, 31)
 - [[Jehoahaz (son of Jehu)]] — his son, who reigns after him (10:35)
+- [[Joash (son of Jehoahaz)]] — his grandson, the second generation (13:9–10)
+- [[Jeroboam (son of Joash)]] — his great-grandson, the third (13:13)
 
 ## Themes associated
 

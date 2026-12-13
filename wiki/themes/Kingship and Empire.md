@@ -1769,6 +1769,17 @@ around the killing. See [[The End of Joash's Reign]],
 [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]], and
 [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]. Source: stored WEB 2 Kings 12:17–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Jeroboam sat on his throne* — 2 Kings 13:1–13
+
+Two reigns of Israel framed in thirteen verses, both dated by one king of Judah: Jehoahaz *in the twenty-third year of
+Joash*, for seventeen years, and Jehoash *in the thirty-seventh year* (13:1, 10) — numbers that do not add up, flagged
+on [[Jehoahaz and Jehoash of Israel]]. The source formula gives Jehoahaz *his might* in the verse after his army is counted at ten
+chariots (13:7–8). Jehoash's reign is closed before anything in it is told, with a war against Amaziah named in the
+formula ahead of its narrative (13:12; 14:8–14), and his closing is given twice (13:12–13; 14:15–16). In the first,
+*Jeroboam sat on his throne* (13:13), the only closing in the WLC that joins *slept with his fathers* to *sat on his
+throne*, in the verb of the promise to Jehu (10:30). See [[To the Fourth Generation - 2 Kings 10.30 and 15.12]].
+Source: stored WEB 2 Kings 10:30; 13:1–13; 14:8–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2150,6 +2161,7 @@ around the killing. See [[The End of Joash's Reign]],
 - [[Joash Repairs the Temple]] — 2 Kings 12:1–8; forty years; *all his days in which Jehoiada the priest instructed him*; the king calls the priests to account.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–21; a king who pays rather than fights; killed by his servants; *Amaziah his
   son reigned in his place*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–13; two frames; *his might*; *Jeroboam sat on his throne*.
 
 ## Related themes
 

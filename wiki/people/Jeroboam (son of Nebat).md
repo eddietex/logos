@@ -221,6 +221,16 @@ is gone from Israel and Jeroboam's gods remain, as under Jehoram (3:2–3). See 
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus 32:24; 1 Kings 12:28–29; 2 Kings
 3:2–3; 10:28–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The sins of the house of Jeroboam* — 2 Kings 13:2, 6, 11
+
+Both of Jehu's first successors are measured by him. Jehoahaz *followed the sins of Jeroboam the son of Nebat … He
+didn't depart from it* (13:2); the people *didn't depart from the sins of the house of Jeroboam* (13:6), a phrase the WLC
+has otherwise only at 1 Kings 13:34, *This thing became sin to the house of Jeroboam*; Jehoash *didn't depart from all the
+sins of Jeroboam the son of Nebat … but he walked in them* (13:11). His name passes to Jehoash's son,
+[[Jeroboam (son of Joash)]], who *sat on his throne* (13:13). See [[Jehoahaz and Jehoash of Israel]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 13:34; 2 Kings 13:2, 6, 11, 13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -242,6 +252,8 @@ is gone from Israel and Jeroboam's gods remain, as under Jehoram (3:2–3). See 
 - His house destroyed by Baasha, *according to the saying of Yahweh* by Ahijah; his way becomes the measure of the
   kings of Israel — 1 Kings 15:25–16:7, [[Nadab and Baasha of Israel]]
 - His sins *held to* by Jehoram, the first *didn't depart* verdict — 2 Kings 3:3, [[Jehoram King of Israel]]
+- His sins the measure of Jehoahaz and Jehoash; *the sins of the house of Jeroboam* — 2 Kings 13:2, 6, 11,
+  [[Jehoahaz and Jehoash of Israel]]
 
 ## Appears in
 
@@ -288,6 +300,8 @@ is gone from Israel and Jeroboam's gods remain, as under Jehoram (3:2–3). See 
 - [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
 - [[Jehu Anointed King]] — 2 Kings 9:9; *like the house of Jeroboam the son of Nebat*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29, 31; *Jehu didn't depart from the sins of Jeroboam*; the golden calves in Bethel and Dan.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:2, 6, 11; *the sins of the house of Jeroboam*.
+- [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]
 
 ## Related people
 
@@ -307,6 +321,8 @@ is gone from Israel and Jeroboam's gods remain, as under Jehoram (3:2–3). See 
 - [[Jeroboam's Wife]] — sent in disguise to Ahijah (14:2–17)
 - [[Abijah (son of Jeroboam)]] — the son who fell sick and died, *some good thing toward Yahweh* (14:1, 13)
 - [[Nadab (son of Jeroboam)]] — *reigned in his place* (14:20)
+- [[Jehoahaz (son of Jehu)]] and [[Joash (son of Jehoahaz)]] — kings measured by his sins (2 Kings 13:2, 11)
+- [[Jeroboam (son of Joash)]] — who bears his name (13:13)
 
 ## Themes associated
 

@@ -39456,3 +39456,73 @@ above. WEB from the stored books; 2 Chronicles 16:2–3; 24:15–27; 26:6; 1 Chr
 17:18; Ezekiel 21:2; Luke 9:51–53, 57; 13:22, 33; Daniel 11:17; Jeremiah 21:2; 25:20; 42:15–17; 44:12; Amos 1:6–8;
 6:2; Micah 1:10; Zephaniah 2:4; Zechariah 9:5–6 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 13.1-13 — Jehoahaz and Jehoash of Israel
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 13:1–13.
+Created [[Jehoahaz and Jehoash of Israel]]. WLC checks: *ḥārâ ʾap̄ YHWH bəYiśrāʾēl* (2734, 639, 3068, 3478) in nine
+verses, only 13:3 in Kings, and with *nātan bəyaḏ* only Judges 2:14 and 2 Kings 13:3; *ḥillâ ʾeṯ-pənê* (2470 with 6440)
+in eighteen verses, fifteen of them the idiom (2 Kings 13:14; Nehemiah 2:2; Malachi 1:8 are *ḥālâ*, *be sick*), in
+Kings only 1 Kings 13:6 and 2 Kings 13:4, in the Torah only Exodus 32:11; *laḥaṣ* noun (3906) and verb (3905) together
+only Exodus 3:9 and 2 Kings 13:4; *môšîaʿ* with *nātan* (3467, 5414) as *gave a savior* only 2 Kings 13:5 and Nehemiah
+9:27, with *hēqîm* (6965) at Judges 2:16, 18; 3:9, 15; *mittaḥaṯ yaḏ* with *yāṣāʾ* only 13:5; *kiṯmôl šilšôm* in
+nineteen verses, in Kings only 13:5; *ḥaṭṭōʾṯ bêṯ-Yārāḇʿām* only 1 Kings 13:34 and 2 Kings 13:6; Asherah (842) with
+Samaria (8111) only 13:6; *dûš* (1758) in thirteen verses, with *ʿāp̄ār* only 13:7; *hišʾîr* at 13:7 and 1 Kings 19:18;
+Hazael with Ben Hadad (2371, 1130) at 2 Kings 8:9; 13:3, 24, 25; Amos 1:4; *gəḇûrâ* in the source formula in ten verses
+of Kings and Esther 10:2; *slept* with *sat on his throne* only 13:13; *buried … with the kings of Israel* only 13:13 and
+14:16; *Yôʾāš* and *Yəhôʾāš* used of both kings.
+
+New: passage [[Jehoahaz and Jehoash of Israel]]; people [[Joash (son of Jehoahaz)]], [[Ben Hadad (son of Hazael)]],
+and [[Jeroboam (son of Joash)]]; connections
+[[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]] (`thread`),
+[[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]] (`verbal-parallel`), and
+[[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]] (`verbal-parallel`). No new places or themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Judgment, Compassion and Mercy,
+Kingship and Empire, War, Prayer, Sin, and Burial and the Grave extended, Redemption added; key people Hazael, Jeroboam
+son of Nebat, Jehoahaz, Joash son of Ahaziah, Amaziah, and Jehu extended, Ben Hadad son of Hazael, Joash son of
+Jehoahaz, Jeroboam son of Joash, and Asherah added; key places Samaria and Aram extended); people
+[[Jehoahaz (son of Jehu)]] (its "ahead" paragraph replaced by a section), [[Hazael]], [[Jeroboam (son of Nebat)]],
+[[Joash (son of Ahaziah)]], [[Amaziah (son of Joash)]], [[Jehu (son of Nimshi)]], and [[Asherah]] (a section each);
+places [[Samaria]] and [[Aram (place)]] (a section each); themes [[Kingship and Empire]], [[Sin]], [[Idolatry]],
+[[Judgment]], [[Prayer]], [[Compassion and Mercy]], [[Redemption]], [[War]], and [[Burial and the Grave]] (a section and
+key passage each); connections [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]] (its *WEB checked* note now a
+link), [[To the Fourth Generation - 2 Kings 10.30 and 15.12]] (Jehoash and Jeroboam now linked),
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]], and
+[[They Turned Aside Quickly - The Golden Calf and the Cycle of Judges]] (a section each). Indexes:
+[[books/index|Books]] (2 Kings 29 / 58); people (Ben Hadad son of Hazael new in A–E; Jeroboam son of Joash and Joash
+son of Jehoahaz new in F–M; Jehoahaz's "ahead" note replaced; Amaziah, Asherah, Hazael, Jeroboam son of Nebat, Joash son
+of Ahaziah, and Jehu extended); places (Samaria, Aram extended); themes (the nine above); connections (Begged Yahweh new
+in A–C, Threshed Gilead and Yahweh Gave Israel a Savior new in T–Z; the six above extended); and [[index|Wiki Index]]
+counts (16 / 66 started, 15 complete; 655 passages, 623 people, 697 places, 88 themes, 1436 connections).
+
+Judgment calls: boundary kept as planned, 13:1–13, both northern frames together, because Jehoash's closes before his
+reign is told; a split at 13:9 rejected. Title kept from the plan, *Jehoash* as in the son's accession, *of Israel* to
+separate the two from Judah's Jehoahaz and Jehoash. Israel's king filed as [[Joash (son of Jehoahaz)]], matching
+[[Joash (son of Ahaziah)]] and the pericope's majority form (four to one), and the qualifier Joash son of Ahaziah's page
+already named. Hazael's son given a page qualified by the patronymic the text gives, matching
+[[Ben Hadad (son of Tabrimmon)]], and not identified with the other Ben Hadads. Jeroboam son of Joash given a page now
+with an "ahead" note, as Amaziah was last run. No page for the unnamed savior, or for the tents. [[God]] not revised,
+following the practice of the 2 Kings ingests so far, though Yahweh is the subject of five verbs here (13:3–5); the
+material is on the Prayer, Compassion and Mercy, Redemption, and Judgment pages and the savior connection. Themes chosen:
+Kingship and Empire, Sin, Idolatry, Judgment, Prayer, Compassion and Mercy, Redemption, War, Burial and the Grave.
+[[Elisha]] not revised: not named in the pericope; his silence is noted on the passage page. Kept on the passage page
+rather than given connection pages: *his might* in the source formula; *kiṯmôl šilšôm*; *from under the hand* (8:20).
+
+Contradiction flagged, recorded, not resolved: Jehoahaz's accession in Joash of Judah's twenty-third year with
+seventeen years' reign, against Jehoash's accession in Joash's thirty-seventh (13:1, 10) — on the passage page and both
+kings' pages.
+
+Reported, not adopted: a co-regency of Jehoash with his father; the savior as Joash (13:25), Jeroboam (14:27), Elisha
+(13:14), or a foreign king known from sources outside Scripture; the doubled closing of Joash (13:12–13; 14:15–16) as
+the result of an editorial arrangement; Amos's *threshing instruments of iron* as Hazael's campaigns; *with the kings of
+Israel* as marking a dynasty without royal fathers before its founder.
+
+Versification: WEB and WLC agree in 13:1–13. Ketiv/qere at 13:6 noted. Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Nehemiah 9:27–28; Amos 1:1, 3–5; 7:10–11; Jeremiah 49:27; 2 Chronicles 28:27; 33:12–13;
+Hosea 10:11; Micah 4:13 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
+(baseline 50 not-yet-started book pages).

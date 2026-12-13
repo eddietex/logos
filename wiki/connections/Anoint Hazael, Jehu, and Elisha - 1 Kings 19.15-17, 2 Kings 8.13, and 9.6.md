@@ -102,3 +102,12 @@ and *set his face to go up to Jerusalem* (12:17). The commission at Horeb was ag
 it; Judah's king pays the holy things and the gold, *and he went away from Jerusalem* (12:18). See
 [[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]. Source: stored WEB 1 Kings 19:15–17;
 2 Kings 12:17–18.
+
+### 2 Kings 13:3–7 — the first sword into the next generation
+
+In [[Jehoahaz and Jehoash of Israel]] Hazael's sword outlasts Jehu: Israel is given *into the hand of Hazael king of Syria, and into the
+hand of Benhadad the son of Hazael, continually* (13:3). The verb of Yahweh's remnant at Horeb, *I reserved seven
+thousand* (*wəhišʾartî*, 1 Kings 19:18), returns for what Hazael's sword left: *he didn't leave* (*lōʾ hišʾîr*) *to
+Jehoahaz of the people any more than fifty horsemen, and ten chariots, and ten thousand footmen* (13:7). Seven thousand
+kept by Yahweh; ten thousand footmen left by the king of Syria. The text does not set the two side by side. See
+[[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB 1 Kings 19:17–18; 2 Kings 13:3–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

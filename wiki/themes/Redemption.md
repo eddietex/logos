@@ -520,6 +520,15 @@ the WLC files checked *pāḏâ* with *ṣārâ* is otherwise only Psalm 25:22, 
 Source: stored WEB 1 Kings 1:29; 2 Samuel 4:9. Psalm 25:22 checked at bible-api.com (`translation=web`), 2026-12-10.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Yahweh gave Israel a savior* — 2 Kings 13:5
+
+*Yahweh gave Israel a savior, so that they went out from under the hand of the Syrians; and the children of Israel
+lived in their tents as before* (13:5). *Môšîaʿ*, the title of Othniel and Ehud (Judges 3:9, 15), but *given*
+(*nātan*), not *raised up*, and never named. *Gave … saviors* is otherwise only Nehemiah 9:27, *according to your
+manifold mercies you gave them saviors*. Who he was is not told; Joash (13:25), Jeroboam (14:27), and Elisha (13:14) are
+reported, not adopted. See [[Jehoahaz and Jehoash of Israel]] and [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]. Source: stored WEB Judges 3:9, 15; 2 Kings 13:5,
+14, 25; 14:27. WEB Nehemiah 9:27 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -610,6 +619,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[The Birth of Obed]] — Ruth 4:14; *who has not left you today without a near kinsman* — the *gōʾēl* is the newborn.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10–11, 21; Yahweh delivers; *tōhû* cannot.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:29; *As Yahweh lives, who has redeemed my soul out of all adversity*.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:5; *Yahweh gave Israel a savior*, unnamed.
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

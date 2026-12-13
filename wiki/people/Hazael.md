@@ -95,6 +95,19 @@ army* (2 Chronicles 24:23–24); flagged on [[The End of Joash - 2 Kings 12.17-2
 reconciled. See [[The End of Joash's Reign]]. Source: stored WEB 1 Kings 19:17; 2 Kings 10:32–33; 12:17–18; 13:24.
 WEB Ezekiel 21:2; 2 Chronicles 24:23–24 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Into the hand of Hazael king of Syria … continually* — 2 Kings 13:3–7
+
+Under Jehu's son the sword continues. *Yahweh's anger burned against Israel, and he delivered them into the hand of
+Hazael king of Syria, and into the hand of Benhadad the son of Hazael, continually* (13:3), *all the days*
+(*kol-hayyāmîm*), as 13:22 will say, *all the days of Jehoahaz*. Kings now names Hazael's son beside him for the first
+time. Jehoahaz's plea is heard *for he saw the oppression of Israel, how the king of Syria oppressed them* (13:4), and
+the king of Syria leaves him *fifty horsemen, and ten chariots, and ten thousand footmen*, *like the dust in threshing*
+(13:7). *Hišʾîr*, *left*, is the verb of Yahweh's *I reserved seven thousand* in the speech that named Hazael's sword (1
+Kings 19:18). Amos's oracle against Damascus, *because they have threshed Gilead*, sends its fire on *the house of
+Hazael* (Amos 1:3–4). See [[Jehoahaz and Jehoash of Israel]], [[Ben Hadad (son of Hazael)]], and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored
+WEB 1 Kings 19:17–18; 2 Kings 13:3–7, 22. WEB Amos 1:3–4 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Syria, whose sword will fall first — 1 Kings 19:15–17,
@@ -110,6 +123,8 @@ WEB Ezekiel 21:2; 2 Chronicles 24:23–24 checked at bible-api.com (`translation
   2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]
 - Takes Gath, sets his face to go up to Jerusalem, is paid with the holy things and the gold, and goes away —
   2 Kings 12:17–18, [[The End of Joash's Reign]]
+- Israel delivered into his hand and his son's *continually* in Jehoahaz's reign; the army left at ten chariots —
+  2 Kings 13:3–7, [[Jehoahaz and Jehoash of Israel]]
 
 ## Appears in
 
@@ -130,6 +145,9 @@ WEB Ezekiel 21:2; 2 Chronicles 24:23–24 checked at bible-api.com (`translation
 - [[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]
 - [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]
 - [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3, 7; *into the hand of Hazael king of Syria … continually*; *like the dust in
+  threshing*.
+- [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]
 
 ## Related people
 
@@ -141,6 +159,7 @@ WEB Ezekiel 21:2; 2 Chronicles 24:23–24 checked at bible-api.com (`translation
   Gilead (2 Kings 8:28–29)
 - [[Joash (son of Ahaziah)]] — the king of Judah who pays him to go away (12:17–18)
 - [[Jehoahaz (son of Jehu)]] — who inherits the loss, and whom he oppresses all his days (10:35; 13:22)
+- [[Ben Hadad (son of Hazael)]] — his son, named with him (13:3) and his successor (13:24)
 
 ## Themes associated
 

@@ -24,8 +24,8 @@ tags: [connection]
 
 **Promise and fulfilment.** *Bənê rəḇîʿîm*, *sons of the fourth*, is used of generations in the WLC only at 2 Kings
 10:30 and 15:12. The narrator quotes the promise back at its end, with the formula of fulfilment, *So it came to pass*
-(*wayhî-ḵēn*). The four after Jehu, as Kings names them: [[Jehoahaz (son of Jehu)]] (10:35; 13:1), Jehoash his son
-(13:9–10), Jeroboam son of Joash (14:16, 23), and Zechariah son of Jeroboam (14:29; 15:8). Zechariah reigns six months
+(*wayhî-ḵēn*). The four after Jehu, as Kings names them: [[Jehoahaz (son of Jehu)]] (10:35; 13:1), [[Joash (son of Jehoahaz)]]
+(13:9–10), [[Jeroboam (son of Joash)]] (13:13; 14:16, 23), and Zechariah son of Jeroboam (14:29; 15:8). Zechariah reigns six months
 and is killed by a conspirator (15:8–10). The promise is kept exactly and no further: the throne for four generations,
 then the sword.
 
@@ -53,3 +53,13 @@ Sources: stored WEB Exodus 20:5; 34:7; Numbers 14:18; Deuteronomy 5:9; 2 Samuel 
 9–10; 14:16, 23, 29; 15:8–12. WEB Hosea 1:1, 4 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma 1121 with 7243 in twenty-four verses, of generations only 2
 Kings 10:30; 15:12; lemma 7256 at Exodus 20:5; 34:7; Numbers 14:18; Deuteronomy 5:9.
+
+### 2 Kings 13:1–13 — the first and second generations
+
+[[Jehoahaz and Jehoash of Israel]] gives the first two reigns. Neither is said to be shortened or lengthened by the promise; both are
+evil by the northern measure (13:2, 11), and in the first Israel is given into Hazael's hand *continually* (13:3). The
+third generation's accession is told in the promise's own verb: *Jeroboam sat on his throne* (*yāšaḇ ʿal-kisʾô*, 13:13),
+against 10:30's *your descendants shall sit on the throne of Israel* (*yēšəḇû … ʿal-kissēʾ*). It is the only closing
+formula in the WLC that joins *slept with his fathers* to *sat on his throne*; the second closing of the same reign uses
+the usual *reigned in his place* (14:16). Whether the narrator chose the verb for the promise is not said. Source:
+stored WEB 2 Kings 10:30; 13:1–13; 14:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

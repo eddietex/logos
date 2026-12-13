@@ -1525,6 +1525,14 @@ Asa's war was bought from Ben Hadad with the same treasures (1 Kings 15:18–19)
 [[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]. Source: stored WEB 1 Kings 15:18–19;
 2 Kings 12:17–18. WEB 2 Chronicles 24:23–24 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Like the dust in threshing* — 2 Kings 13:3, 7
+
+Israel's army under Jehoahaz is counted after the defeat: *he didn't leave to Jehoahaz of the people any more than fifty
+horsemen, and ten chariots, and ten thousand footmen; for the king of Syria destroyed them, and made them like the dust
+in threshing* (13:7). *Thresh* (*dûš*) is Amos's verb for what Damascus did to Gilead (Amos 1:3). The deliverance of
+13:5 is told without a battle. See [[Jehoahaz and Jehoash of Israel]] and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB 2 Kings 13:3–7. WEB
+Amos 1:3 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1818,6 +1826,7 @@ Asa's war was bought from Ben Hadad with the same treasures (1 Kings 15:18–19)
 - [[Jehoram King of Judah]] — 2 Kings 8:21; surrounded at Zair; a night breakout; *the people fled to their tents*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:28; Ramoth Gilead against Hazael; *the Syrians wounded Joram*.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–18; Gath taken; *set his face to go up to Jerusalem*; bought off.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:7; fifty horsemen, ten chariots, ten thousand footmen; *like the dust in threshing*.
 
 ## Related themes
 

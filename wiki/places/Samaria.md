@@ -205,6 +205,14 @@ temple by the sword. Jehu, who came to Samaria as a usurper, is buried there as 
 [[Jehu Destroys the Worship of Baal]] and [[House of Baal (Samaria)]]. Source: stored WEB 1 Kings 16:32; 2 Kings
 10:18–36.
 
+### *Over Israel in Samaria* — 2 Kings 13:1–13
+
+Jehu's son and grandson reign *over Israel in Samaria* (13:1, 10) and are buried there, *as* their father was (10:35);
+the grandson *with the kings of Israel* (13:9, 13), a phrase in the WLC only here and at 14:16. Between the two frames,
+*the Asherah also remained in Samaria* (13:6), the only verse in the WLC that names them together, outlasting Jehu's
+destruction of the house of Baal in the same city (10:27). See [[Jehoahaz and Jehoash of Israel]] and [[Asherah]]. Source: stored WEB 2
+Kings 10:27, 35; 13:1–13; 14:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -238,6 +246,7 @@ temple by the sword. Jehu, who came to Samaria as a usurper, is buried there as 
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; Ahab's seventy sons there; its leaders submit by letter; Jehu
   destroys the rest of Ahab's house in it.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36; the house of Baal destroyed there; Jehu buried there after twenty-eight years.
+- [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–13; two reigns and two burials; *the Asherah also remained in Samaria*.
 
 ## Related places
 
@@ -287,3 +296,5 @@ temple by the sword. Jehu, who came to Samaria as a usurper, is buried there as 
   of Ahab's house there — 2 Kings 10:1–17, [[The Slaughter of Ahab's House]]
 - Jehu's assembly for Baal; the worshipers killed in the house of Baal; the house broken down; Jehu buried — 2 Kings
   10:18–36, [[Jehu Destroys the Worship of Baal]]
+- Jehoahaz and Jehoash reign and are buried; the Asherah remains — 2 Kings 13:1–13,
+  [[Jehoahaz and Jehoash of Israel]]
