@@ -300,7 +300,8 @@ begins with the next verse.
 - [[Ahab King over Israel]] (1 Kings 16:29–33) — Ahab's reign opened
 - [[Elijah and Obadiah]] (1 Kings 18:3) — Obadiah *over the household* under Ahab
 - [[Ahab's Wars with Ben Hadad]] (1 Kings 20:16) — Ben Hadad *drinking himself drunk in the pavilions*
-- 2 Kings 5:23; 8:26; 9:31; 15:13, 25; 21:11; Jeremiah 8:19; Joel 1:5; Micah 6:16 *(not yet ingested; WEB checked at
+- [[The Death of Jezebel]] (2 Kings 9:31) — *Do you come in peace, Zimri, you murderer of your master?*
+- 2 Kings 5:23; 8:26; 15:13, 25; 21:11; Jeremiah 8:19; Joel 1:5; Micah 6:16 *(not yet ingested; WEB checked at
   bible-api.com)*
 
 ## Notes

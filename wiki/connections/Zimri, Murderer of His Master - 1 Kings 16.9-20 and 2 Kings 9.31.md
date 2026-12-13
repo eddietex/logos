@@ -10,7 +10,7 @@ tags: [connection]
 - [[Elah, Zimri, and Omri]] — **1 Kings 16:9–10, 18, 20** — *His servant Zimri, captain of half his chariots,
   conspired against him … and Zimri went in and struck him, and killed him*; *burned the king's house over him with
   fire, and died*; *his treason that he committed* (stored WEB)
-- **2 Kings 9:30–31** *(not yet ingested; WEB checked)* — *Jezebel heard of it; and she painted her eyes, and adorned
+- [[The Death of Jezebel]] — **2 Kings 9:30–31** — *Jezebel heard of it; and she painted her eyes, and adorned
   her head, and looked out at the window. As Jehu entered in at the gate, she said, "Do you come in peace, Zimri, you
   murderer of your master?"*
 
@@ -27,13 +27,13 @@ for this man stands only in 1 Kings 16:9–20 and at 2 Kings 9:31.
 to fulfil a prophet's word: Zimri *according to Yahweh's word, which he spoke against Baasha by Jehu the prophet*
 (16:12), and Jehu son of Nimshi by the word of the young prophet Elisha sends, which names the house Zimri destroyed:
 *I will make Ahab's house like the house of Jeroboam the son of Nebat, and like the house of Baasha the son of Ahijah*
-(2 Kings 9:9, WEB checked; not yet ingested). Zimri reigned *seven days*
+(2 Kings 9:9, [[Jehu Anointed King]]). Zimri reigned *seven days*
 (16:15) and died in the fire of the king's house when the army came against him (16:18). The taunt is a prophecy of
 its own kind: a usurper's reign ends as Zimri's did. It is not fulfilled — Jehu reigns twenty-eight years and his
 house four generations (2 Kings 10:30, 36, WEB checked) — and the next verses are Jezebel's own death.
 
-**Do you come in peace.** *Hăšālôm*, *Is it peace?*, is the question of 2 Kings 9 throughout (9:17–22, not yet
-ingested) and the question Bethlehem's elders put to Samuel and Bathsheba to Adonijah (1 Samuel 16:4; 1 Kings 2:13).
+**Do you come in peace.** *Hăšālôm*, *Is it peace?*, is the question of 2 Kings 9 throughout (9:17–22,
+[[Jehu Kills Joram and Ahaziah]]) and the question Bethlehem's elders put to Samuel and Bathsheba to Adonijah (1 Samuel 16:4; 1 Kings 2:13).
 See [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]].
 
 ## Significance
@@ -49,3 +49,12 @@ bible-api.com
 (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files,
 2026-12-11: *Zimri* (2174) at Numbers 25:14; 1 Kings 16:9, 10, 12, 15, 16, 18, 20; 2 Kings 9:31; 1 Chronicles 2:6;
 8:36; 9:42; Jeremiah 25:25.
+
+### 2 Kings 9:31 now ingested
+
+In [[The Death of Jezebel]] the taunt is the last word Jezebel speaks, and Jehu does not answer it; he asks the house
+*Who is on my side?* and has her thrown down (9:32–33). The WEB's *Do you come in peace* draws *come* from the
+narrator's *bāʾ*, *coming in*; her question is *hăšālôm*, the fifth *Is it peace?* of the chapter (9:11, 17–22, 31).
+Jehu will describe his own act in Zimri's terms, *I conspired against my master, and killed him* (10:9) — *qāšar*, the
+verb of Zimri's conspiracy (1 Kings 16:9), and *hāraḡ*, the verb of Jezebel's *hōrēḡ*. Source: stored WEB 1 Kings 16:9;
+2 Kings 9:31–33; 10:9. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

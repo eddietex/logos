@@ -16,9 +16,10 @@ tags: [connection]
   descendants who die in the city; and he who dies of his in the field, the birds of the sky will eat*
 - [[Naboth's Vineyard]] — **1 Kings 21:19, 23–24** — against Jezebel and Ahab: *The dogs will eat he who dies of
   Ahab in the city; and the birds of the sky will eat he who dies in the field*
-- [[Jehu Anointed King]] — **2 Kings 9:10, 36** *(9:10 ingested; 9:36 stored WEB, not yet ingested)* — *The dogs will eat Jezebel on the plot of ground of
-  Jezreel,
-  and there shall be no one to bury her*; and its fulfilment, *This is Yahweh's word*
+- [[Jehu Anointed King]] — **2 Kings 9:10** — *The dogs will eat Jezebel on the plot of ground of Jezreel, and there
+  shall be no one to bury her*
+- [[The Death of Jezebel]] — **2 Kings 9:35–37** — the fulfilment: *This is Yahweh's word, which he spoke by his servant
+  Elijah the Tishbite, saying, 'The dogs will eat the flesh of Jezebel on the plot of Jezreel'*
 - **Jeremiah 15:3; 16:4** *(not yet ingested; WEB checked)* — *the dogs to tear, the birds of the sky*; *they will not
   be
   lamented, neither will they be buried. They will be as dung*
@@ -74,7 +75,7 @@ Jehu son of Hanani's word against Baasha said *The dogs will eat Baasha's descen
 dies of his in the field, the birds of the sky will eat* (16:4). The fulfilment notice reports the house destroyed
 *according to Yahweh's word* (16:12) and says nothing of dogs or birds; Elah is killed in Tirzah and is given no
 burial (16:9–14). As with Jeroboam's house (15:29), the dogs of the oracle are not narrated; the first fulfilment that
-names them is Jezebel's (2 Kings 9:36, not yet ingested). See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings
+names them is Jezebel's (2 Kings 9:36, [[The Death of Jezebel]]). See [[Elah, Zimri, and Omri]]. Source: stored WEB 1 Kings
 15:29; 16:4, 9–14.
 
 ### 1 Kings 21 now ingested — the dogs named twice
@@ -125,3 +126,18 @@ Yahweh's word* (9:25–26). Elijah's word to Ahab had named the dogs and *the pl
 body was left there for them, Kings does not say. As with Zimri's fulfilment on Baasha's house (1 Kings 16:11–13), the
 word is said to be done without the formula's animals. The dogs return for Jezebel (9:35–37). Source: stored WEB 1 Kings
 16:11–13; 21:19; 2 Kings 9:25–26, 35–37.
+
+### 2 Kings 9:30–37 now ingested — the dogs and the flesh
+
+In [[The Death of Jezebel]] the formula's last fulfilment in Kings is narrated by what is missing. The men sent to bury
+her *found no more of her than the skull, the feet, and the palms of her hands* (9:35); the dogs themselves are not seen,
+only named in Jehu's report of the word: *The dogs will eat the flesh of Jezebel on the plot of Jezreel* (9:36). His
+form differs from Elijah's (1 Kings 21:23) in three ways: *bəḥēleq*, *on the plot*, as at 9:10, for *bəḥēl*, *by the
+rampart*; *the flesh*, *bəśar*, which 21:23 does not have — dogs and *bāśār* stand in one verse in the WLC only here and
+in the law of torn meat, *You shall cast it to the dogs* (Exodus 22:31, WLC 22:30); and a second clause with no
+counterpart in 1 Kings 21, *the body of Jezebel will be as dung on the face of the field … so that they won't say,
+"This is Jezebel"* (9:37). Flagged on the passage page, not resolved. The burial the formula denies is here ordered and
+cannot be given, *for she is a king's daughter* (9:34). Of the four houses and persons the dogs were promised —
+Jeroboam's, Baasha's, Ahab's, and Jezebel — hers is the only one where Kings reports what the dogs left. See
+[[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]]. Source: stored WEB
+Exodus 22:31; 1 Kings 21:23; 2 Kings 9:10, 34–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -758,6 +758,18 @@ of 1 Kings 21:19–24, the young prophet's oracle (9:7–10), and Jehu's report 
 [[Jehu Kills Joram and Ahaziah]] and [[A Burden to the King - 2 Samuel 15.33, 19.35, and Numbers 11.11-17]]. Source:
 stored WEB 1 Kings 21:19–24; 2 Kings 9:7–12, 25–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Which he spoke by his servant Elijah* — 2 Kings 9:36–37
+
+Over Jezebel's remains Jehu names the prophet he did not name over Joram: *This is Yahweh's word, which he spoke by his
+servant Elijah the Tishbite* (9:36; *his servant Elijah* in the WLC only here and at 10:10). The word is the fifth
+version of the sentence on her house and the longest on her: Elijah's *The dogs will eat Jezebel by the rampart of
+Jezreel* (1 Kings 21:23); the young prophet's *on the plot of ground of Jezreel, and there shall be no one to bury her*
+(9:10); and now *the flesh of Jezebel*, *as dung on the face of the field*, *so that they won't say, "This is Jezebel"*
+(9:36–37). Twice in one chapter the executor of the word is its only reporter, and quotes it in a form Kings did not
+record before (9:26, 36–37); the narrator neither corrects nor confirms him. Recorded, not harmonized. See
+[[The Death of Jezebel]]. Source: stored WEB 1 Kings 21:23; 2 Kings 9:10, 25–26, 36–37; 10:10. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1074,6 +1086,8 @@ stored WEB 1 Kings 21:19–24; 2 Kings 9:7–12, 25–26. Hebrew WLC (OpenScript
 - [[Jehu Anointed King]] — 2 Kings 9:3, 6–12; the script, the oracle, and the report; *this mad fellow*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:25–26; *Yahweh laid this burden on him*; the word quoted in a new form
   and fulfilled *according to Yahweh's word*.
+- [[The Death of Jezebel]] — 2 Kings 9:36–37; *This is Yahweh's word, which he spoke by his servant Elijah the
+  Tishbite*; the word quoted in a longer form than 1 Kings 21:23.
 
 ## Related themes
 

@@ -289,7 +289,9 @@ and only at Jezebel's death will he name *his servant Elijah the Tishbite* (9:36
 - [[David Mourns for Absalom]] (2 Samuel 18:24–32) — the watchman, the runner known by his running, *Is it well?*
 - [[The Song of Deborah]] (Judges 5:19, 27) — *the waters of Megiddo*; Sisera *bowed*
 - [[The Inheritance of Manasseh]] (Joshua 17:11) — Ibleam and Megiddo
-- 2 Kings 9:30–37; 10:9, 13–14; 11:1–3, 14; 23:29–30 *(stored WEB; not yet ingested)*; 2 Chronicles 22:7–9; 35:22–24;
+- [[The Death of Jezebel]] (9:30–37) — Jezebel at the window; *This is Yahweh's word, which he spoke by his servant
+  Elijah the Tishbite*
+- 2 Kings 10:9, 13–14; 11:1–3, 14; 23:29–30 *(stored WEB; not yet ingested)*; 2 Chronicles 22:7–9; 35:22–24;
   Isaiah 13:1; 47:9, 12; Micah 5:12; Nahum 3:4; Zechariah 12:4, 11; Revelation 2:20; 16:16; 18:23 *(WEB checked)*
 
 ## Notes

@@ -45,3 +45,14 @@ alludes to Samuel. See [[Samuel]], [[Adonijah]], [[Bathsheba]], [[Strife and Pea
 
 Sources: stored WEB 1 Samuel 15:33; 16:1–13; 1 Kings 1:50; 2:12–22; Genesis 29:6; 2 Samuel 20:9. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, checked 2026-12-10; occurrence claims cover those files only.
+
+### 2 Kings 9:31 — *Do you come in peace* in the WEB, not in the Hebrew
+
+The WEB gives Jezebel's greeting to Jehu as *Do you come in peace, Zimri, you murderer of your master?* (9:31). The
+Hebrew is *hăšālôm zimrî*, *Is it peace, Zimri?*, without *bōʾeḵā*; *come* is drawn from the narrator's clause before
+it, *wəyēhûʾ bāʾ ḇaššaʿar*, *as Jehu entered in at the gate*. So the WLC count above stands — *peace* with *your coming*
+only in 1 Samuel 16:4 and 1 Kings 2:13 — and 9:31 belongs to the chapter's *hăšālôm* (9:11, 17–22). The scene has the
+shape of these two all the same: a visitor arriving at a change of king, asked at the threshold whether his coming is
+peace. Samuel answers *Peaceably*; Adonijah answers *Peaceably*; Jehu does not answer. See [[The Death of Jezebel]] and
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 1 Samuel 16:4; 1 Kings 2:13;
+2 Kings 9:31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

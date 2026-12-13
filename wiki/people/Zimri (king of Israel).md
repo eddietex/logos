@@ -36,8 +36,17 @@ agent of the word against Baasha's house is not given the throne it cleared. See
 [[Draw Your Sword - The Deaths of Abimelech and Saul]].
 
 **His name as a byword.** When Jehu son of Nimshi, who has just killed Joram, enters Jezreel, Jezebel calls to him
-from the window, *Do you come in peace, Zimri, you murderer of your master?* (2 Kings 9:31, WEB checked; not yet
-ingested). See [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]].
+from the window, *Do you come in peace, Zimri, you murderer of your master?* (2 Kings 9:31). See
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]].
+
+### *Zimri, you murderer of your master* — 2 Kings 9:31
+
+Now ingested in [[The Death of Jezebel]]. *Hăšālôm zimrî hōrēḡ ʾăḏōnāyw*: the name stands for the act — an officer
+who kills the king he serves — and for its end, seven days and a burning house (1 Kings 16:15–18). Jehu does not
+answer. His own word for the deed will be *I conspired against my master, and killed him* (2 Kings 10:9), *hāraḡ*, the
+verb of Jezebel's *hōrēḡ*. The taunt's prediction is not fulfilled: Jehu reigns twenty-eight years (10:36). In the WLC
+the name for this man is only in 1 Kings 16:9–20 and here. Source: stored WEB 1 Kings 16:9–20; 2 Kings 9:31; 10:9, 36.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31; 15:25; Micah 6:16 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
@@ -48,11 +57,12 @@ Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31
   [[Elah, Zimri, and Omri]]
 - Destroys all the house of Baasha, *according to Yahweh's word* by Jehu — 16:11–13
 - Reigns seven days in Tirzah; besieged by Omri; burns the king's house over himself — 16:15–18
-- Named as a byword by Jezebel — 2 Kings 9:31 *(not yet ingested)*
+- Named as a byword by Jezebel — 2 Kings 9:31, [[The Death of Jezebel]]
 
 ## Appears in
 
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:9–20; *Zimri reigned seven days in Tirzah*.
+- [[The Death of Jezebel]] — 2 Kings 9:31; *Do you come in peace, Zimri, you murderer of your master?*
 - [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
 - [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]
@@ -70,6 +80,8 @@ Source: stored WEB 1 Kings 14:9–11; 15:25–16:34. WEB 2 Kings 8:26; 9:30–31
 - [[Omri (king of Israel)]] — the army's king, who besieges him (16:16–18)
 - [[Arza]] — in whose house Elah is killed (16:9)
 - [[Zimri (son of Salu)]] — the Simeonite of Numbers 25; not the same man
+- [[Jezebel (daughter of Ethbaal)]] — who calls Jehu by his name (2 Kings 9:31)
+- [[Jehu (son of Nimshi)]] — the officer she names after him (2 Kings 9:31)
 
 ## Themes associated
 

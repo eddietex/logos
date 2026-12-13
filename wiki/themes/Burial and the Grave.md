@@ -476,6 +476,19 @@ buried him in David's city, but not in the tombs of the kings* (2 Chronicles 21:
 [[Jehoram King of Judah]], not resolved. Source: stored WEB 1 Kings 22:50; 2 Kings 8:24. WEB 2 Chronicles 21:19–20
 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *Bury her; for she is a king's daughter* — 2 Kings 9:34–37
+
+The oracle had denied Jezebel burial, *there shall be no one to bury her* (9:10). Jehu, after the meal, orders it — *See
+now to this cursed woman, and bury her; for she is a king's daughter* (9:34) — and the order fails for want of a body:
+*they found no more of her than the skull, the feet, and the palms of her hands* (9:35). The word as Jehu gives it ends
+on the grave that will not exist: *the body of Jezebel will be as dung on the face of the field … so that they won't
+say, "This is Jezebel"* (9:37). A grave is the place where a name is said over the dead; without one there is nowhere
+to say it. *Dōmen*, *dung*, is in the WLC only of the unburied dead (2 Kings 9:37; Psalm 83:10; Jeremiah 8:2; 9:22;
+16:4; 25:33). See [[The Death of Jezebel]] and
+[[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]]. Source: stored
+WEB 2 Kings 9:10, 34–37. WEB Psalm 83:10; Jeremiah 8:2; 9:22; 16:4; 25:33 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -631,6 +644,8 @@ checked at bible-api.com (`translation=web`), 2026-12-12.
   *slept with his fathers*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
 - [[Jehoram King of Judah]] — 2 Kings 8:24; *buried with his fathers in David's city*; *not in the tombs of the kings* (2 Chronicles 21:20).
+- [[The Death of Jezebel]] — 2 Kings 9:34–37; *bury her; for she is a king's daughter*; nothing left to bury; *so that
+  they won't say, "This is Jezebel"*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

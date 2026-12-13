@@ -54,3 +54,13 @@ Nahum 3:4; Hosea 1:2; 4:12; Revelation 2:20; 18:23 checked at bible-api.com (`tr
 Ezekiel 23:11, 29; Hosea 2:4, 6; 5:4 from the WLC only. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12:
 lemma 3785 only 2 Kings 9:22; Isaiah 47:9, 12; Micah 5:11; Nahum 3:4; lemma 2183 in ten verses as listed; both only 2
 Kings 9:22; Nahum 3:4.
+
+### 2 Kings 9:30 — the painted eyes
+
+Eight verses after the charge, Jezebel *painted her eyes* (9:30). *Pûḵ* on a woman's eyes is in the WLC otherwise only
+in Jeremiah's figure of Jerusalem dressing in vain for *lovers* who *seek your life* (Jeremiah 4:30), and Ezekiel's
+sisters paint their eyes with another verb for men sent for from afar (Ezekiel 23:40); both are the prophets' harlotry
+figure for a city. Kings does not say why she painted them. See [[The Death of Jezebel]] and
+[[She Painted Her Eyes - 2 Kings 9.30, Jeremiah 4.30, and Ezekiel 23.40]]. Source: stored WEB 2 Kings 9:22, 30. WEB
+Jeremiah 4:30; Ezekiel 23:40 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

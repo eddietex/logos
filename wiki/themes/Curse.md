@@ -522,6 +522,15 @@ scene names the curse; the king answers with torn clothes, sackcloth, and an oat
 [[The Staff of Bread - Leviticus 26.26-29, Deuteronomy 28, and Ezekiel 4-5]]. Source: stored WEB Leviticus 26:29;
 Deuteronomy 28:53–57; 2 Kings 6:28–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *This cursed woman* — 2 Kings 9:34
+
+*Piqdû-nāʾ ʾeṯ-hāʾărûrâ hazzōʾṯ*, *See now to this cursed woman* (9:34). The feminine participle of *ʾārar* is in the WLC
+only here and at *the ground is cursed for your sake* (Genesis 3:17); of a person, only
+here. Kings has narrated no curse on Jezebel with this verb; the sentence on her was the dogs (1 Kings 21:23; 2 Kings
+9:10). Jehu calls her *cursed* and in the same breath gives her the honor of a king's daughter's burial, *for she is a
+king's daughter*. What the curse leaves is what the dogs leave (9:35–37). See [[The Death of Jezebel]]. Source: stored
+WEB Genesis 3:17; 1 Kings 21:23; 2 Kings 9:10, 34–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:21–23; *because he cursed Yahweh's anointed*; the curser sworn his life.
 - [[Ziba and Shimei]] — 2 Samuel 16:5–13; Shimei curses the king; *Leave him alone, and let him curse*; *good for the
@@ -646,6 +655,8 @@ Deuteronomy 28:53–57; 2 Kings 6:28–31. Hebrew WLC (OpenScriptures morphhb), 
   curse's words not given.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:28–29; *Give your son, that we may eat him today*; the curse of Deuteronomy 28:53–57
   told as a case.
+- [[The Death of Jezebel]] — 2 Kings 9:34; *See now to this cursed woman*, the feminine participle otherwise only of the
+  ground (Genesis 3:17).
 
 ## Related themes
 

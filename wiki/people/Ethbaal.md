@@ -23,14 +23,23 @@ rests on it.
 See [[Ahab King over Israel]] and [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source: stored WEB
 1 Kings 5:1; 16:31. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma 856, 2026-12-11.
 
+### *For she is a king's daughter* — 2 Kings 9:34
+
+Not named, but his rank is the reason given for his daughter's burial. Jehu, having had her thrown down, eats and
+drinks and says *See now to this cursed woman, and bury her; for she is a king's daughter* (*kî ḇaṯ-meleḵ hîʾ*, 9:34).
+The king is her father: Kings has called her *the daughter of Ethbaal king of the Sidonians* (1 Kings 16:31). The burial is not carried out; nothing is found but the skull, the feet, and the palms of her
+hands (9:35). See [[The Death of Jezebel]]. Source: stored WEB 1 Kings 16:31; 2 Kings 9:34–35.
+
 ## Timeline / key events
 
 - His daughter married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
+- His rank named as the reason for her burial, *she is a king's daughter* — 2 Kings 9:34, [[The Death of Jezebel]]
 
 ## Appears in
 
 - [[Ahab King over Israel]] — 1 Kings 16:31; *Jezebel the daughter of Ethbaal king of the Sidonians*.
 - [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]
+- [[The Death of Jezebel]] — 2 Kings 9:34; *for she is a king's daughter*, unnamed.
 
 ## Related people
 

@@ -90,3 +90,15 @@ Gerar Abimelech saw Isaac *caressing* Rebekah, *məṣaḥēq*, which morphhb ta
 window-watcher in the set sees something, and of Michal alone the narrator reports the heart: *she despised him in her
 heart* (6:16). Source: stored WEB Genesis 26:8; Judges 5:28; 2 Samuel 6:16, 20. WEB 1 Chronicles 15:29; 2 Kings 9:30–32
 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 2 Kings 9:30–32 ingested — Jezebel at the window
+
+With [[The Death of Jezebel]] ingested and all 39 WLC files checked, *šāqap̄* and *ḥallôn* stand in one verse in seven
+places: Genesis 26:8; Judges 5:28; 2 Samuel 6:16; 1 Chronicles 15:29; 2 Kings 9:30, 32; and Proverbs 7:6. Jezebel
+*painted her eyes, and adorned her head, and looked out at the window* (*wattašqēp̄ bəʿaḏ haḥallôn*, 9:30), the
+construction of Abimelech's window at Gerar (Genesis 26:8). Two things set her scene apart. She is seen as well as
+seeing: Jehu *lifted up his face to the window* and calls up to the house (9:32). And the verb comes back on the other
+side of her: *two or three eunuchs looked out at him* (*wayyašqîp̄û ʾēlāyw*, 9:32), from the same window, and at his word
+throw her down. Like Sisera's mother (Judges 5:28) she is a mother at a window on the day her son has died; like Michal (2 Samuel 6:16) she is a woman of a falling house looking down on the man who replaces it.
+Source: stored WEB Genesis 26:8; Judges 5:28; 2 Samuel 6:16; 2 Kings 9:21–33; Proverbs 7:6. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-12.

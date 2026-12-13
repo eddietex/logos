@@ -273,6 +273,18 @@ Carmel's hour (1 Kings 18:29, 36). See [[The Campaign Against Moab]] and
 [[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]]. Source: stored WEB 1 Kings 18:15, 29, 36; 2
 Kings 3:11–20.
 
+### *His servant Elijah the Tishbite* — 2 Kings 9:36
+
+Elijah is named again in 2 Kings 9 only at its end, by Jehu, over what is left of Jezebel: *This is Yahweh's word,
+which he spoke by his servant Elijah the Tishbite* (9:36). *His servant Elijah*, *ʿaḇdô ʾēliyyāhû*, is in the WLC only
+here and at 10:10. The sentence he carried to Naboth's vineyard, *The dogs will eat Jezebel by the rampart of Jezreel*
+(1 Kings 21:23), is quoted in a longer form — *the plot*, *the flesh*, *as dung on the face of the field*, *so that
+they won't say, "This is Jezebel"* (9:36–37) — none of which 1 Kings 21 records; flagged on [[The Death of Jezebel]].
+The woman who swore by the gods to have his life *by tomorrow about this time* (1 Kings 19:2) dies by his word years
+after he has been taken up (2:11). See
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]]. Source: stored WEB 1 Kings 19:2; 21:23; 2 Kings
+2:11; 9:36–37; 10:10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
 Malachi closes the prophets with
@@ -319,6 +331,8 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
   part the two; his mantle falls to Elisha — 2 Kings 2:1–14, [[Elijah Taken Up to Heaven]]
 - His spirit confessed to rest on Elisha; searched for three days by fifty men of the sons of the prophets, and not
   found — 2 Kings 2:15–18, [[Elisha Heals the Waters of Jericho]]
+- His word against Jezebel named by Jehu as fulfilled, *which he spoke by his servant Elijah the Tishbite* — 2 Kings
+  9:36–37, [[The Death of Jezebel]]
 
 ## Appears in
 
@@ -392,6 +406,7 @@ posture without words. Both recorded on [[Elijah Fed by Ravens]] and [[The Droug
 - [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]]
 - [[The Campaign Against Moab]] — 2 Kings 3:11; *who poured water on the hands of Elijah*.
 - [[At the Time of the Offering - 1 Kings 18.29-45 and 2 Kings 3.17-20]]
+- [[The Death of Jezebel]] — 2 Kings 9:36; *This is Yahweh's word, which he spoke by his servant Elijah the Tishbite*.
 
 ## Related people
 

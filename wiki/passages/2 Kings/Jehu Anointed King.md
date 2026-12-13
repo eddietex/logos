@@ -242,7 +242,8 @@ since Baasha's (1 Kings 15:27); see [[Conspired Against Him - The Coups of Kings
 - [[Ahaziah King of Judah]] (2 Kings 8:28–29) — Joram wounded and in Jezreel
 - [[The Song of Moses]] (Deuteronomy 32:43) — *he will avenge the blood of his servants*
 - [[Jehu Kills Joram and Ahaziah]] (2 Kings 9:14–29) — the ride to Jezreel; *the blood of Naboth, and the blood of his sons*
-- 2 Kings 9:30–37; 10:30 *(stored WEB; not yet ingested)*; Hosea 1:4; 9:7; Jeremiah 29:26; Psalm 79:3; 93:1; Isaiah
+- [[The Death of Jezebel]] (2 Kings 9:30–37) — the dogs, the plot of Jezreel, and no one to bury her, fulfilled
+- 2 Kings 10:30 *(stored WEB; not yet ingested)*; Hosea 1:4; 9:7; Jeremiah 29:26; Psalm 79:3; 93:1; Isaiah
   52:7; Matthew 21:7–9; Mark 11:7–10; Luke 19:35–38; Revelation 2:20; 19:2 *(WEB checked)*
 
 ## Notes

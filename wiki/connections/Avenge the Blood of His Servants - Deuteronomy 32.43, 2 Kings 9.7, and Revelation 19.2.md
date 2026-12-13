@@ -59,3 +59,12 @@ seen yesterday the blood of Naboth, and the blood of his sons* (9:26). The verb 
 two accounts of whose blood is avenged, recorded on [[Jehu Anointed King]], now stand a chapter apart; Kings does not
 join them. See [[Jehu Kills Joram and Ahaziah]]. Source: stored WEB 2 Kings 9:7, 26. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 9:30–37 now ingested — *at the hand of Jezebel*
+
+The oracle named the blood of the prophets avenged *at the hand of Jezebel* (9:7). Her death is told in
+[[The Death of Jezebel]], and neither *nāqam* nor the prophets' blood is named in it; the word Jehu says is fulfilled
+is the dogs' (9:36–37). The only blood in the scene is hers, on the wall and the horses (9:33). Revelation, which
+judges the prostitute and *avenged the blood of his servants at her hand* (19:2), also names a woman at Thyatira
+*Jezebel* (2:20); see [[That Woman Jezebel - 2 Kings 9.30-37 and Revelation 2.20-23]]. Source: stored WEB 2 Kings 9:7,
+33–37. WEB Revelation 2:20; 19:2 checked at bible-api.com (`translation=web`), 2026-12-12.

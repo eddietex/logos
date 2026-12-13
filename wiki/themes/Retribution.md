@@ -932,6 +932,14 @@ killed for his field, paid with the blood of the king's son on that field. See [
 [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]. Source: stored WEB 1 Kings 21:19; 2
 Kings 9:25–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *As dung on the face of the field* — 2 Kings 9:33–37
+
+The measure for Jezebel is in place and in kind, as Joram's was (9:26). She wrote the letters that had Naboth stoned so
+that Ahab could have his field for *a garden of herbs* (1 Kings 21:2, 8–15); her body, in Jehu's form of the word, is
+*as dung on the face of the field on Jezreel's land* (9:37). The oath she swore against Elijah's life *by tomorrow
+about this time* (1 Kings 19:2) was not kept; his word against hers is, *by his servant Elijah the Tishbite* (9:36). See
+[[The Death of Jezebel]]. Source: stored WEB 1 Kings 19:2; 21:2, 8–15, 23; 2 Kings 9:26, 33–37.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1303,6 +1311,8 @@ Kings 9:25–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you and to your offspring forever*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:17–20; *the people trampled over him in the gate, and he died*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:25–26; *I will repay you in this plot of ground*.
+- [[The Death of Jezebel]] — 2 Kings 9:33–37; thrown down and trampled; *as dung on the face of the field on Jezreel's
+  land*.
 
 ## Related themes
 

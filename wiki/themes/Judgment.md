@@ -1511,6 +1511,18 @@ Jezreelite … according to Yahweh's word* (9:24–26). The sentence of 9:8, *th
 with its head; Ahaziah of Judah, Ahab's grandson, dies the same day (9:27). See [[Jehu Kills Joram and Ahaziah]] and
 [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB 1 Kings 21:29; 2 Kings 9:8, 24–27.
 
+### *This is Yahweh's word* — 2 Kings 9:30–37
+
+The sentence Elijah spoke on Jezebel (1 Kings 21:23), repeated over Jehu with *there shall be no one to bury her*
+(9:10), is carried out the same day as Joram's: thrown from a window by her own eunuchs, her blood on the wall and the
+horses, trampled (9:33), and nothing left for burial but *the skull, the feet, and the palms of her hands* (9:35). Jehu
+names it *Yahweh's word, which he spoke by his servant Elijah the Tishbite* (9:36). The judgment's last clause is on
+her name: *so that they won't say, "This is Jezebel"* (9:37). The burial is ordered — *for she is a king's daughter*
+(9:34) — and cannot be done; the oracle's *no one to bury her* is kept by the dogs, not by a refusal. See
+[[The Death of Jezebel]] and
+[[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]]. Source: stored
+WEB 1 Kings 21:23; 2 Kings 9:10, 30–37.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1998,6 +2010,8 @@ with its head; Ahaziah of Judah, Ahab's grandson, dies the same day (9:27). See 
 - [[Jehu Anointed King]] — 2 Kings 9:7–10; Elijah's sentence on Ahab's house and Jezebel repeated over the man anointed to carry it
   out.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:24–27; Ahab's son thrown on Naboth's plot, *according to Yahweh's word*.
+- [[The Death of Jezebel]] — 2 Kings 9:30–37; Jezebel thrown down and trampled; *the dogs will eat the flesh of
+  Jezebel*; *so that they won't say, "This is Jezebel"*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

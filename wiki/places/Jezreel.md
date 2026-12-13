@@ -93,6 +93,8 @@ of Israel is lying there wounded (8:29) as the oracle is spoken. See [[Jehu Anoi
   Jezreel*.
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Jehu Anointed King]] — 2 Kings 9:10; *the dogs will eat Jezebel on the plot of ground of Jezreel*.
+- [[The Death of Jezebel]] — 2 Kings 9:30–37; the gate, the window, the wall; *the plot of Jezreel*; *the field on
+  Jezreel's land*.
 
 ### *On Naboth the Jezreelite's land* — 2 Kings 9:14–26
 
@@ -104,6 +106,18 @@ Jezreelite's land* (9:21), where Joram is shot and his body thrown, *in the plot
 (9:25–26). The palace of 1 Kings 21:1 and the vineyard beside it are now a king's deathplace. Ahaziah flees from here
 *by the way of the garden house* (9:27). Jezebel is still in the city (9:30). See [[Jehu Kills Joram and Ahaziah]].
 Source: stored WEB 1 Kings 18:45; 21:1; 2 Kings 9:14–30.
+
+### *On the plot of Jezreel* — 2 Kings 9:30–37
+
+*When Jehu had come to Jezreel* (9:30), the ride of 9:16 arrives. The town's gate, a window, and a wall are named:
+Jezebel looks down *at the window* as Jehu *entered in at the gate* (9:30–31), and when she is thrown down her blood
+spatters *the wall* and the horses (9:33). Jehu goes in and eats (9:34). The oracle of 9:10 is reported fulfilled on
+the town's land: *The dogs will eat the flesh of Jezebel on the plot of Jezreel, and the body of Jezebel will be as
+dung on the face of the field on Jezreel's land* (9:36–37) — *ḥēleq*, *plot*, where Elijah's word had *ḥēl*,
+*rampart* (1 Kings 21:23); *ḥēleq* with Jezreel is in the WLC only at 9:10, 36, 37. Ahab's palace stood beside
+Naboth's vineyard here (1 Kings 21:1); by the end of the chapter Ahab's son and Ahab's wife have both been left on the
+town's ground. See [[The Death of Jezebel]]. Source: stored WEB 1 Kings 21:1, 23; 2 Kings 9:10, 16, 30–37. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Related places
 - [[The Jordan]] — see the same tribal register.
@@ -131,3 +145,6 @@ Source: stored WEB 1 Kings 18:45; 21:1; 2 Kings 9:14–30.
 - Named in the oracle over Jehu as the place where the dogs will eat Jezebel — 2 Kings 9:10, [[Jehu Anointed King]]
 - Jehu rides in; the watchman on the tower; Joram shot on Naboth's land and his body thrown on the plot — 2 Kings
   9:16–26, [[Jehu Kills Joram and Ahaziah]]
+- Jezebel looks down from a window as Jehu enters the gate; thrown down, her blood on the wall; Jehu eats; her body
+  found as the skull, the feet, and the palms of the hands, the word fulfilled *on the plot of Jezreel* — 2 Kings
+  9:30–37, [[The Death of Jezebel]]

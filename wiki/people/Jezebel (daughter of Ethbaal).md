@@ -129,6 +129,43 @@ the palace while her son dies on Naboth's plot; her own death is the next perico
 Source: stored WEB 1 Kings 16:31; 18:4; 21:7–15; 2 Kings 9:22, 30. WEB Isaiah 47:9, 12; Micah 5:12; Nahum 3:4 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Throw her down!* — 2 Kings 9:30–37
+
+Her last scene, and the first since Naboth's in which she is on stage. She hears that Jehu has come to Jezreel, *painted
+her eyes, and adorned her head, and looked out at the window* (9:30) — *pûḵ*, *antimony*, on a woman's eyes in the WLC
+only here and in Jeremiah's figure of Jerusalem dressing in vain for lovers who *seek your life* (Jeremiah 4:30, WEB
+checked). Why she does it Kings does not say; that she meets death as a queen, and that she means to meet Jehu as a
+woman, are both reported, not adopted. Her last words are a question and a name: *Do you come in peace, Zimri, you
+murderer of your master?* (9:31) — the officer who killed his king and reigned seven days (1 Kings 16:9–18). It is the
+chapter's question, *Is it peace?*, asked a fifth time; Jehu does not answer her. He asks the house *Who is on my side?
+Who?*, and *two or three eunuchs*, her own household, look out and throw her down at his word (9:32–33). Her blood
+spatters the wall and the horses — *nāzâ*, otherwise with blood only of the priest's sprinkling, and with *the wall*
+only in the sin offering (Leviticus 5:9) — and he tramples her (9:33).
+
+He eats and drinks, and then: *See now to this cursed woman, and bury her; for she is a king's daughter* (9:34).
+*Hāʾărûrâ*: the feminine participle of *ʾārar* is in the WLC only here and in *the ground is cursed for your sake*
+(Genesis 3:17). The reason for burial is her father's rank (1 Kings 16:31). They find *no more of her than the skull,
+the feet, and the palms of her hands* (9:35), and Jehu names the word: *This is Yahweh's word, which he spoke by his
+servant Elijah the Tishbite, saying, "The dogs will eat the flesh of Jezebel on the plot of Jezreel, and the body of
+Jezebel will be as dung on the face of the field on Jezreel's land, so that they won't say, 'This is Jezebel'"*
+(9:36–37). **Flagged, not resolved:** the word as Kings recorded it was *The dogs will eat Jezebel by the rampart of
+Jezreel* (1 Kings 21:23); *plot*, *flesh*, *as dung*, and *This is Jezebel* are first heard from Jehu, as his
+quotation over Joram was longer than Elijah's (9:26). *Dōmen*, *dung*, is in the WLC only of the unburied dead. The
+woman who wrote the letters that took a man's field for a garden (1 Kings 21:2, 8–15) is left on the face of the field,
+with no grave at which anyone could say her name.
+
+Revelation gives a woman at Thyatira her name, *Jezebel, who calls herself a prophetess*, and a judgment with the shape
+of this one, *I will throw her into a bed … I will kill her children with Death*, with what Kings does not narrate, *I
+gave her time to repent* (Revelation 2:20–23, WEB checked). See [[The Death of Jezebel]],
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]],
+[[She Painted Her Eyes - 2 Kings 9.30, Jeremiah 4.30, and Ezekiel 23.40]],
+[[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]],
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]], and
+[[That Woman Jezebel - 2 Kings 9.30-37 and Revelation 2.20-23]]. Source: stored WEB Genesis 3:17; Leviticus 5:9; 1
+Kings 16:9–18, 31; 21:2–23; 2 Kings 9:22–37. WEB Jeremiah 4:30; Revelation 2:20–23 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
@@ -144,6 +181,9 @@ bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphh
   of Jezreel — 2 Kings 9:7, 10, [[Jehu Anointed King]]
 - Named by Jehu to her son as the reason there is no peace: *the prostitution of your mother Jezebel and her witchcraft*
   — 2 Kings 9:22, [[Jehu Kills Joram and Ahaziah]]
+- Paints her eyes and looks down from a window; greets Jehu as *Zimri, you murderer of your master*; thrown down by
+  her eunuchs at his word and trampled; *this cursed woman … a king's daughter*; found as the skull, the feet, and the
+  palms of the hands; the word named as Elijah's — 2 Kings 9:30–37, [[The Death of Jezebel]]
 
 ## Appears in
 
@@ -169,6 +209,14 @@ bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphh
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:22; *What peace, so long as the prostitution of your mother Jezebel and
   her witchcraft abound?*
 - [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]]
+- [[The Death of Jezebel]] — 2 Kings 9:30–37; *Do you come in peace, Zimri, you murderer of your master?*; *Throw her
+  down!*; *for she is a king's daughter*; *so that they won't say, "This is Jezebel"*.
+- [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]
+- [[She Painted Her Eyes - 2 Kings 9.30, Jeremiah 4.30, and Ezekiel 23.40]]
+- [[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]]
+- [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]
+- [[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]]
+- [[That Woman Jezebel - 2 Kings 9.30-37 and Revelation 2.20-23]]
 
 ## Related people
 
@@ -184,7 +232,9 @@ bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphh
 - [[Ahaziah (son of Ahab)]] — Ahab's son, who walked *in the way of his mother* (22:52); her son is not stated
 - [[Jehoram (son of Ahab)]] — her son, *your mother Jezebel* (2 Kings 9:22); *not like his father, and like his
   mother* (3:2)
-- [[Jehu (son of Nimshi)]] — anointed to avenge the prophets' blood *at the hand of Jezebel* (2 Kings 9:7)
+- [[Jehu (son of Nimshi)]] — anointed to avenge the prophets' blood *at the hand of Jezebel* (2 Kings 9:7); *Throw her
+  down!* (9:33)
+- [[Zimri (king of Israel)]] — the name she calls Jehu, *you murderer of your master* (2 Kings 9:31)
 
 ## Themes associated
 
@@ -194,3 +244,5 @@ bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphh
 - [[Deception]]
 - [[Judgment]]
 - [[Kingship and Empire]]
+- [[Burial and the Grave]]
+- [[Curse]]

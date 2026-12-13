@@ -117,5 +117,15 @@ goes out himself and asks to the face, *Hăšālôm yēhûʾ*, *Is it peace, Jeh
 one about to be done: *What peace, so long as the prostitution of your mother Jezebel and her witchcraft abound?*
 (9:22); see [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]]. At Mahanaim the father asked
 after the son; at Jezreel the son is asked about the mother. Joram's *mirmâ*, *deceit* (9:23), is the word for what the
-question had hidden. The fifth question, Jezebel's *Is it peace, Zimri?* (9:31), is not yet ingested. Source: stored WEB
+question had hidden. The fifth question, Jezebel's *Is it peace, Zimri?* (9:31), is below. Source: stored WEB
 1 Kings 17:18; 2 Samuel 18:27; 2 Kings 3:13; 9:11–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 9:31 now ingested — the question without an answer
+
+In [[The Death of Jezebel]] the question is asked a last time, from a window: *hăšālôm zimrî hōrēḡ ʾăḏōnāyw*, *Is it
+peace, Zimri, murderer of his master?* (9:31). Every earlier asking in the chapter was answered — *What do you have to do
+with peace?* twice, *What peace, so long as …?* once (9:18–22). This one is not. Jehu looks up and asks his own
+question, *Who is on my side? Who?* (9:32). At Mahanaim the watchman's *Is it well?* waited on news of a son (2 Samuel
+18:29, 32); at Jezreel the mother does not ask after her son at all. See
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]. Source: stored WEB 2 Samuel 18:29, 32; 2 Kings
+9:17–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

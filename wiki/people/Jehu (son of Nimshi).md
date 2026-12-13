@@ -74,11 +74,33 @@ not resolved, on [[Jehu Kills Joram and Ahaziah]]. Then he pursues Ahaziah of Ju
 [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]], and
 [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]].
 
-**Ahead — not yet ingested.** Jezebel thrown down (9:30–37); *I conspired against my master and killed him* (10:9);
-Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the blood of Jezreel on the house of Jehu*
-(Hosea 1:4, WEB checked). Source: stored WEB Genesis 23:8; 1 Samuel 10:1; 15:1–3; 2 Samuel 15:10; 1 Kings 18:45;
+Source: stored WEB Genesis 23:8; 1 Samuel 10:1; 15:1–3; 2 Samuel 15:10; 1 Kings 18:45;
 21:16–23; 2 Kings 8:29; 9:1–37; 10:9, 30. WEB 2 Chronicles 22:7–9; 24:25; Nahum 3:4 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### *Who is on my side? Who?* — 2 Kings 9:30–37
+
+He comes in at the gate of Jezreel, and Jezebel greets him from a window with the chapter's question and a dead man's
+name: *Do you come in peace, Zimri, you murderer of your master?* (9:31). Zimri killed his king and lasted seven days
+(1 Kings 16:9–18); Jehu will call his own act *I conspired against my master, and killed him* (10:9), with the same
+verb, *hāraḡ*. He does not answer her. He looks up and asks the house, *Who is on my side? Who?* (9:32) — the question
+he will put in writing to Samaria, *If you are on my side* (10:6) — and when two or three eunuchs look out, *Throw her
+down!* (9:33). *Wayyirməsennā*, *he trampled her*: the verb is singular, and the horses are in the clause before.
+
+*When he had come in, he ate and drank* (9:34). Then the order, *See now to this cursed woman, and bury her; for she is
+a king's daughter*, and when they find only the skull, the feet, and the palms of her hands (9:35), the word: *This is
+Yahweh's word, which he spoke by his servant Elijah the Tishbite* (9:36). Over Joram he had said *Yahweh laid this
+burden on him* without naming the prophet (9:25); here he names Elijah, as again at 10:10. The word he quotes — the
+dogs, *the flesh of Jezebel*, *the plot of Jezreel*, *as dung on the face of the field*, *so that they won't say, "This
+is Jezebel"* (9:36–37) — is longer than the word 1 Kings 21:23 records; flagged on [[The Death of Jezebel]], with his
+quotation of 9:26. Twice in one day the man who carries out the word is the one who reports it. See
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]] and
+[[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]. Source: stored WEB Exodus 32:26; 1 Kings 16:9–18; 21:23; 2 Kings
+9:25–37; 10:6, 9–10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+**Ahead — not yet ingested.** Ahab's seventy sons (10:1–11); *I conspired against my master and killed him* (10:9);
+Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the blood of Jezreel on the house of Jehu*
+(Hosea 1:4, WEB checked).
 
 ## Timeline / key events
 
@@ -88,6 +110,8 @@ Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the
   the captains, *Jehu is king* — 2 Kings 9:1–13, [[Jehu Anointed King]]
 - Conspires against Joram; rides to Jezreel; shoots Joram on Naboth's plot and has the body thrown there, *according to
   Yahweh's word*; has Ahaziah of Judah struck in flight — 2 Kings 9:14–27, [[Jehu Kills Joram and Ahaziah]]
+- Called *Zimri* by Jezebel at the window; *Who is on my side?*; has her thrown down and tramples her; eats and drinks;
+  orders her burial, and names the word as Elijah's — 2 Kings 9:30–37, [[The Death of Jezebel]]
 
 ## Appears in
 
@@ -110,6 +134,10 @@ Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the
 - [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]]
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 - [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
+- [[The Death of Jezebel]] — 2 Kings 9:30–37; *Who is on my side? Who?*; *Throw her down!*; *See now to this cursed
+  woman*; *This is Yahweh's word, which he spoke by his servant Elijah the Tishbite*.
+- [[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]]
+- [[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]]
 
 ## Related people
 
@@ -120,7 +148,9 @@ Yahweh tells him *you have done well* (10:30), and Hosea says *I will avenge the
   to strike (2 Kings 9:7)
 - [[Jehu (son of Hanani)]] — the prophet of the same name; not connected by the text
 - [[The Young Prophet (at Ramoth Gilead)]] — who anoints him (9:6)
-- [[Jezebel (daughter of Ethbaal)]] — *at the hand of Jezebel*; *the dogs will eat Jezebel* (9:7, 10)
+- [[Jezebel (daughter of Ethbaal)]] — *at the hand of Jezebel*; *the dogs will eat Jezebel* (9:7, 10); calls him
+  *Zimri*; thrown down at his word (9:31–33)
+- [[Zimri (king of Israel)]] — the name Jezebel gives him, *you murderer of your master* (9:31)
 - [[Jehoram (son of Ahab)]] — the reigning king, in Jezreel, against whom he is made king (9:14); whom he shoots in his
   chariot on Naboth's plot (9:24)
 - [[Bidkar]] — his captain, who rode with him behind Ahab (9:25)

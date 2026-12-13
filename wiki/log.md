@@ -38953,3 +38953,79 @@ above. WEB from the stored books; 2 Chronicles 13:9; 22:7–9; 24:25; 35:22–24
 Jeremiah 23:33; Ezekiel 26:10; 33:21; Hosea 1:2, 4; 4:12; Micah 5:12; Nahum 3:4; Zechariah 9:13; 12:4, 11; Revelation
 2:20; 16:16; 18:23 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
 (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 9.30-37 — The Death of Jezebel
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 9:30–37.
+Created [[The Death of Jezebel]]. WLC checks: *pûḵ* (6320) only 2 Kings 9:30; Isaiah 54:11; Jeremiah 4:30; 1 Chronicles
+29:2, with *ʿayin* only 2 Kings 9:30; Jeremiah 4:30; *kāḥal* (3583) only Ezekiel 23:40; hiphil *yāṭaḇ* with *rōʾš* only
+9:30; *šāqap̄* with *ḥallôn* only Genesis 26:8; Judges 5:28; 2 Samuel 6:16; 1 Chronicles 15:29; 2 Kings 9:30, 32;
+Proverbs 7:6; *Zimri* (2174) as on the existing connection page; *sārîs* (5631) in Kings at 1 Kings 22:9; 2 Kings 8:6;
+9:32; 20:18; 23:11; 24:12, 15; 25:19; *šāmaṭ* (8058) only Exodus 23:11; Deuteronomy 15:2, 3; 2 Samuel 6:6; 1 Chronicles
+13:9; 2 Kings 9:33; Jeremiah 17:4; Psalm 141:6; *nāzâ* (5137) in 22 verses, with *dām* in 12, all but 9:33 in Exodus,
+Leviticus, and Numbers; *nāzâ* with *qîr* and *dām* only Leviticus 5:9; 2 Kings 9:33; *nāzâ* with *rāmas* only 2 Kings
+9:33; Isaiah 63:3; *rāmas* (7429) in 19 verses; the feminine participle of *ʾārar* (779) only Genesis 3:17; 2 Kings
+9:34; *gulgōleṯ* (1538) in 12 verses, a skull only Judges 9:53; 2 Kings 9:35; 1 Chronicles 10:10; *ʿaḇdô ʾēliyyāhû*
+only 2 Kings 9:36; 10:10; *keleḇ* with *bāśār* only Exodus 22:30 (WLC); 2 Kings 9:36; *ḥēleq* with Jezreel only 2 Kings
+9:10, 36, 37; *dōmen* (1828) only 2 Kings 9:37; Psalm 83:11; Jeremiah 8:2; 9:21; 16:4; 25:33, with *śāḏeh* only 2 Kings
+9:37; Jeremiah 9:21; *hāraḡ* in 10:9 for Jezebel's *hōrēḡ*.
+
+New: connections [[She Painted Her Eyes - 2 Kings 9.30, Jeremiah 4.30, and Ezekiel 23.40]] (`verbal-parallel`),
+[[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]]
+(`verbal-parallel`), and [[That Woman Jezebel - 2 Kings 9.30-37 and Revelation 2.20-23]] (`typology`). No new people,
+places, or themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Judgment, Retribution,
+Curse, and Burial and the Grave extended; key people Elijah the Tishbite, Jehu (son of Nimshi), and Jezebel (daughter of
+Ethbaal) extended, Zimri (king of Israel) and Ethbaal added; key places Jezreel extended); people
+[[Jezebel (daughter of Ethbaal)]], [[Jehu (son of Nimshi)]] ("ahead" paragraph replaced by a section; a new "ahead" for
+10:1–30), [[Elijah the Tishbite]], [[Zimri (king of Israel)]] (the *not yet ingested* byword note linked), and
+[[Ethbaal]] (a section each); place [[Jezreel]] (a section); themes [[Judgment]], [[Prophecy and Vision]],
+[[Burial and the Grave]], [[Retribution]], and [[Curse]] (a section and key passage each); connections
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]], and
+[[Trampled - 2 Kings 7.17-20, 9.33, and 14.9]] (passage entry linked where it was plain text, stale *not yet ingested*
+notes corrected, and a section each); [[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]] (the
+*šāqap̄*–*ḥallôn* count restated over all 39 files, and a section);
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]],
+[[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]],
+[[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]], and
+[[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]] (a section each); passages
+[[Jehu Anointed King]], [[Jehu Kills Joram and Ahaziah]], and [[Elah, Zimri, and Omri]] (the plain-text 9:30–37 or
+9:31 cross-reference linked). Indexes: [[books/index|Books]] (2 Kings 23 / 58); people (Elijah and Ethbaal in A–E, the
+Ethbaal row's *named only here* made *named only at 1 Kings 16:31*; Jehu and Jezebel in F–M; Zimri (king of Israel) in
+N–Z); places (Jezreel); themes (the five above); connections (As Dung new in A–C, She Painted Her Eyes new in O–S, That
+Woman Jezebel new in T–Z; the eight above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete;
+649 passages, 609 people, 694 places, 88 themes, 1414 connections).
+
+Judgment calls: boundary kept as planned, 9:30–37 — Jehu's entry into Jezreel to the word named over Jezebel's
+remains; 10:1 turns to Ahab's sons in Samaria. Title kept from the plan; no collision. No page for the eunuchs
+(unnamed, *two or three*, one act); the gate, window, and wall filed on [[Jezreel]]. *For she is a king's daughter*
+filed as a section on [[Ethbaal]], whose rank it names, though he is not named in the verse. [[Sisera's Mother]] and
+[[Michal]] not revised: not in the pericope; the window parallel is carried on the existing connection page. [[God]]
+not revised, following the practice of the 2 Kings ingests so far. Themes chosen: Judgment, Prophecy and Vision,
+Burial and the Grave, Retribution, Curse. Given connection pages: painted eyes; *dōmen*; the Revelation 2 Jezebel as a
+typology (no Greek claim made; the Greek was not checked against an edition). Kept on the passage page rather than
+given connection pages: *šāmaṭ* and Psalm 141:6; *nāzâ* with *qîr* (Leviticus 5:9); *gulgōleṯ* (Judges 9:53; 1
+Chronicles 10:10) and *kappôṯ yāḏāyim* (1 Samuel 5:4); *mî ʾittî* and Exodus 32:26; *hāʾărûrâ*; *ʿaḇdô ʾēliyyāhû*.
+
+Contradiction flagged and corrected in the open: none found against existing pages. The *Through the Window* page's
+count of *šāqap̄* with *ḥallôn* was made over a partial file set; restated over all 39 files (adds 2 Kings 9:32 and
+Proverbs 7:6), not contradicting the earlier statement, which named its scope. Recorded, not resolved: Jehu's quotation
+of Elijah's word on Jezebel (9:36–37) against 1 Kings 21:23 — *plot* for *rampart*, *the flesh*, and all of 9:37 (*as
+dung on the face of the field*, *so that they won't say, "This is Jezebel"*) — carried with the parallel flag on 9:26;
+Jezebel called *cursed* (9:34) where no curse on her by that word is narrated; Zimri's taunt of a seven-day reign
+against Jehu's twenty-eight years (10:36).
+
+Flagged, recorded, and left open: why Jezebel painted her eyes; whether she knew Joram was dead; who the eunuchs were;
+whether the dogs are narrated or only reported. Reported, not adopted: the painting as preparation for death, and as an
+attempt to meet Jehu as a woman; *sārîsîm* as eunuchs in the literal sense, and as court officers; a play on Jezebel's
+name in 9:37; the Thyatira name as given rather than borne.
+
+Ketiv/Qere at 9:33 (*šmṭhw*, masculine, read *šimṭûhā*) and 9:37 (*whyt*, read *wəhāyəṯâ*); the WEB follows both Qere.
+WEB and WLC agree in versification. Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Psalm 83:9–10; 141:6; Isaiah 54:11; 63:3; Jeremiah 4:30; 8:2; 9:22; 16:4; 25:33;
+Ezekiel 23:40; 1 Chronicles 10:10; 29:2; Revelation 2:20–23 checked at bible-api.com; nothing fetched into `raw/` this
+run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

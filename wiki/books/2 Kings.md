@@ -395,6 +395,21 @@ servants (9:27–28), as Josiah will be (23:30); Chronicles has him caught in Sa
 [[Prostitution and Witchcraft - 2 Kings 9.22, Isaiah 47.9-12, and Nahum 3.4]], and
 [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]].
 
+[[The Death of Jezebel]] (9:30–37) ends the day. [[Jezebel (daughter of Ethbaal)]] hears that Jehu has come to
+[[Jezreel]], *painted her eyes, and adorned her head, and looked out at the window* (9:30) — painted eyes in the WLC
+only here and in the prophets' figure of the city dressing for lovers who destroy her (Jeremiah 4:30; Ezekiel 23:40).
+She greets him at the gate with the chapter's question and a dead usurper's name, *Do you come in peace, Zimri, you
+murderer of your master?* (9:31). He does not answer; he calls up *Who is on my side? Who?*, and two or three eunuchs
+throw her down at his word; her blood spatters the wall and the horses, and he tramples her (9:32–33). He goes in, eats
+and drinks, and orders her buried, *for she is a king's daughter*, calling her *this cursed woman* (9:34); they find
+*the skull, the feet, and the palms of her hands* (9:35). Jehu names the word *by his servant Elijah the Tishbite* and
+quotes it longer than 1 Kings 21:23 recorded it — *the flesh of Jezebel*, *as dung on the face of the field*, *so that
+they won't say, "This is Jezebel"* (9:36–37) — flagged, as his quotation over Joram was. See
+[[Zimri, Murderer of His Master - 1 Kings 16.9-20 and 2 Kings 9.31]],
+[[She Painted Her Eyes - 2 Kings 9.30, Jeremiah 4.30, and Ezekiel 23.40]],
+[[As Dung on the Face of the Field - 2 Kings 9.37, Psalm 83.10, and Jeremiah 8.2, 9.22, 16.4, 25.33]], and
+[[That Woman Jezebel - 2 Kings 9.30-37 and Revelation 2.20-23]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -441,7 +456,7 @@ merge, or reorder them freely.
 - [x] [[Ahaziah King of Judah]] — 2 Kings 8:25–29
 - [x] [[Jehu Anointed King]] — 2 Kings 9:1–13
 - [x] [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–29
-- [ ] The Death of Jezebel — 2 Kings 9:30–37
+- [x] [[The Death of Jezebel]] — 2 Kings 9:30–37
 - [ ] The Slaughter of Ahab's House — 2 Kings 10:1–17
 - [ ] Jehu Destroys the Worship of Baal — 2 Kings 10:18–36
 - [ ] Athaliah Overthrown and Joash Crowned — 2 Kings 11:1–21
@@ -488,9 +503,11 @@ merge, or reorder them freely.
   *the sound of his master's feet*; *Tomorrow about this time* (6:32–7:1); *according to Yahweh's word*; *as the man of
   God had said* (7:16–20); a seven-year famine foretold; *according to the man of God's word* (8:1–2); *Yahweh has shown
   me*, a death and a kingdom (8:10, 13); the script, the oracle, and the report; *this mad fellow* (9:3–12); *Yahweh
-  laid this burden on him*; the word quoted in a fourth form and done *according to Yahweh's word* (9:25–26)
+  laid this burden on him*; the word quoted in a fourth form and done *according to Yahweh's word* (9:25–26); *This is
+  Yahweh's word, which he spoke by his servant Elijah the Tishbite* (9:36)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12); *the whole house of Ahab will perish*;
-  *the dogs will eat Jezebel* (9:8–10); Ahab's son thrown on Naboth's plot (9:24–26)
+  *the dogs will eat Jezebel* (9:8–10); Ahab's son thrown on Naboth's plot (9:24–26); Jezebel thrown down; *the skull,
+  the feet, and the palms of her hands* (9:33–37)
 - [[Vengeance]] — *that I may avenge the blood of my servants the prophets* (9:7)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
   not strike them* (6:22)
@@ -536,14 +553,14 @@ merge, or reorder them freely.
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
   the city* (6:19); *He told me that you would surely recover* (8:14)
 - [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27); *It happened like
-  that to him* (7:20); *I will repay you in this plot of ground* (9:26)
+  that to him* (7:20); *I will repay you in this plot of ground* (9:26); *as dung on the face of the field* (9:37)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20); *God do so to me* against
   Elisha's head (6:31)
 - [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5)
 - [[Theft and Restitution]] — a borrowed iron lost in the owner's absence (6:5; Exodus 22:14)
 - [[Seeing and Being Seen]] — *Go and see where he is*; *open his eyes, that he may see*; *in the middle of Samaria*
   (6:13–20)
-- [[Curse]] — *Give your son, that we may eat him today* (6:28–29; Deuteronomy 28:53–57)
+- [[Curse]] — *Give your son, that we may eat him today* (6:28–29; Deuteronomy 28:53–57); *this cursed woman* (9:34)
 - [[Hope]] — *Why should I wait for Yahweh any longer?* (6:33)
 - [[Faith]] — *if Yahweh made windows in heaven, could this thing be?* (7:2); *They know that we are hungry* (7:12)
 - [[Guilt and Conscience]] — *We aren't doing right … punishment will overtake us* (7:9)
@@ -554,13 +571,14 @@ merge, or reorder them freely.
 - [[Marriage]] — *for he married Ahab's daughter* (8:18); *for he was the son-in-law of Ahab's house* (8:27)
 - [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18); *in the way of Ahab's house* (8:27)
 - [[Light and Darkness]] — *a lamp for his children always* (8:19)
-- [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24)
+- [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24); *bury her; for she is a king's
+  daughter*; *so that they won't say, "This is Jezebel"* (9:34–37)
 - [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
 - [[Elijah the Tishbite]] — *a hairy man … a leather belt*; calls down fire; gives the sentence to the king's face
-  (1:3–16)
+  (1:3–16); *his servant Elijah the Tishbite*, whose word on Jezebel Jehu names (9:36)
 - [[The Angel of Yahweh]] — sends Elijah to the messengers, and down with the third captain (1:3, 15)
 - [[Baal Zebub]] — *the god of Ekron* (1:2)
 - [[Captains of Fifty (of Ahaziah's time)]] — two consumed by fire; the third kneels and is spared (1:9–15)
@@ -626,13 +644,16 @@ merge, or reorder them freely.
 - [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24)
 - [[Jehu (son of Nimshi)]] — *To which of us all?*; anointed in an inner room at Ramoth Gilead; charged to strike Ahab's
   house; *Jehu is king* (9:2–13); conspires; *he drives furiously*; *What peace?*; shoots Joram; *Strike him also*
-  (9:14–27)
+  (9:14–27); *Who is on my side?*; *Throw her down!*; *This is Yahweh's word* (9:32–36)
 - [[The Young Prophet (at Ramoth Gilead)]] — *the young man, even the young man, the prophet*; pours the oil, speaks the
   oracle, and flees; *this mad fellow* (9:1–11)
 - [[Ahab (son of Omri)]] — *your master Ahab's house*; *the whole house of Ahab will perish* (9:7–9); *when you and I
   rode together after Ahab his father* (9:25)
 - [[Jezebel (daughter of Ethbaal)]] — *at the hand of Jezebel*; *the dogs will eat Jezebel* (9:7, 10); *the prostitution
-  of your mother Jezebel and her witchcraft* (9:22)
+  of your mother Jezebel and her witchcraft* (9:22); paints her eyes; *Do you come in peace, Zimri?*; thrown down;
+  *this cursed woman … a king's daughter* (9:30–37)
+- [[Zimri (king of Israel)]] — *Zimri, you murderer of your master* (9:31)
+- [[Ethbaal]] — *for she is a king's daughter*, unnamed (9:34)
 - [[Bidkar]] — *Bidkar his captain*, who rode with Jehu behind Ahab (9:25)
 - [[Naboth the Jezreelite]] — *the blood of Naboth, and the blood of his sons*; his plot (9:21–26)
 
@@ -666,7 +687,8 @@ merge, or reorder them freely.
 - [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13);
   *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
-  Jezreel* (9:10); the watchman on the tower; Naboth's land, where Joram is shot (9:15–26)
+  Jezreel* (9:10); the watchman on the tower; Naboth's land, where Joram is shot (9:15–26); the gate, the window, and
+  the wall; *the plot of Jezreel*, where Jezebel's body is left (9:30–37)
 - [[Zion]] — *David's city*, where Jehoram is buried (8:24); Ahaziah buried *in David's city* (9:28)
 - [[The Garden House]] — *the way of the garden house*, Ahaziah's flight (9:27)
 - [[The Ascent of Gur]] — where Ahaziah is struck (9:27)
