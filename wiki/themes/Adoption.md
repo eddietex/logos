@@ -80,7 +80,7 @@ See [[A Holy People and Its Food]]. Source: stored WEB Deuteronomy 1:31; 8:5; 14
   royal house, and the reverse direction of Genesis 48.**
 - **[[Genubath]]** in Egypt (1 Kings 11:20; [[Solomon's Adversaries]]), **Esther by Mordecai** — *"took her for his
   own daughter"*
-  (Esther 2:7, 15) — **and Jehosheba hiding Joash** (2 Kings 11:2). **All outside the land or outside
+  (Esther 2:7, 15) — **and Jehosheba hiding Joash** (2 Kings 11:2; [[Athaliah Overthrown and Joash Crowned]]). **All outside the land or outside
   the law, and all narrated without legal machinery.**
 - **The king as God's son** — *"You are my son. Today I have become your father"* (Psalm 2:7);
   *"I will be his father, and he will be my son"* (2 Samuel 7:14). **A declaratory formula of exactly
@@ -125,6 +125,15 @@ son (28:6). See [[Yahweh's Covenant with David]] and
 [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:1–17; Proverbs 3:12. WEB 1 Chronicles
 17:13; 28:6 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
 
+### *He was with her hidden in Yahweh's house six years* — 2 Kings 11:2–3
+
+[[Jehosheba]], *the daughter of king Joram*, takes her infant nephew *and his nurse*, hides him, and keeps him *with
+her* six years (11:2–3). As with Pharaoh's daughter and Moses (Exodus 2:5–10), a king's daughter keeps a child not her
+own against the killing of children; unlike Exodus 2:10, no *he became her son* is said, and Kings names no legal act.
+Chronicles makes her the priest's wife (2 Chronicles 22:11). See [[Athaliah Overthrown and Joash Crowned]] and
+[[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored WEB Exodus 2:5–10; 2 Kings 11:2–3. WEB 2
+Chronicles 22:11 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:14; *I will be his father, and he will be my son*, with the rod of discipline.
@@ -155,6 +164,7 @@ son (28:6). See [[Yahweh's Covenant with David]] and
 - [[A Holy People and Its Food]] — Deuteronomy 14:1; *"You are the children of Yahweh your God"*.
 - [[The Birth of Obed]] — Ruth 4:16; Naomi lays the child in her bosom and becomes his nurse — read by some as adoption (cf. Genesis 30:3; 50:23); the page records the reading without adopting it.
 - [[Solomon's Adversaries]] — 1 Kings 11:20; Genubath *in Pharaoh's house among the sons of Pharaoh*.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–3; Jehosheba hides and keeps her nephew Joash.
 
 ## Related themes
 

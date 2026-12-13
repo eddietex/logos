@@ -88,3 +88,12 @@ of 11:36 and 15:4 is named for the last time in Kings. Chronicles' copy replaces
 *lōʾ-ʾāḇâ YHWH ləhašḥîṯ*, is traced on [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source:
 stored WEB 1 Kings 11:36; 15:4; 2 Kings 8:18–19. WEB 2 Chronicles 21:7 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 11:1–3 now ingested — the lamp nearly out
+
+Three chapters after the last *lamp* for David (8:19), Athaliah *destroyed all the royal offspring* (11:1) — *zeraʿ
+hammamlāḵâ*, words that share a verse in the WLC only with the promise *I will set up your offspring after you … and I
+will establish his kingdom* (2 Samuel 7:12). One son survives, hidden six years (11:2–3). The phrase *for David's sake*
+is not used in the chapter, and Yahweh is the subject of no verb in it; the promise is kept, and Kings does not say so.
+See [[Athaliah Overthrown and Joash Crowned]] and [[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored WEB 2 Samuel 7:12; 2 Kings
+8:19; 11:1–3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

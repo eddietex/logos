@@ -1559,6 +1559,16 @@ now *Judah*, not a king's line. Chronicles writes *because of the covenant that 
 [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source: stored WEB 1 Kings 11:36; 15:4;
 2 Kings 8:18–24. WEB 2 Chronicles 21:7 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *The spears and shields that had been king David's* — 2 Kings 11:10
+
+When Jehoiada arms the captains to crown the last surviving son of David's line, he gives them *the spears and shields
+that had been king David's, which were in Yahweh's house* (11:10). *Šəlāṭîm*, *shields*, is the word of the gold
+shields David took from Hadadezer's servants (2 Samuel 8:7) and of the thousand shields on *David's tower* (Song of
+Solomon 4:4). The massacre aimed at *the seed of the kingdom* (11:1), words that share a verse in the WLC only with
+the promise of 2 Samuel 7:12. See [[Athaliah Overthrown and Joash Crowned]] and
+[[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]. Source: stored WEB 2 Samuel 7:12; 8:7; 2 Kings
+11:1, 10; Song of Solomon 4:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1764,6 +1774,7 @@ now *Judah*, not a king's line. Chronicles writes *because of the covenant that 
   come — 1 Kings 11:15–24, [[Solomon's Adversaries]]
 - Dead; Solomon buried in *his father David's city* after forty years, as his own were — 1 Kings 11:42–43,
   [[The Death of Solomon]].
+- 2 Kings 11:10 — his spears and shields, kept in Yahweh's house, arm the guard that crowns Joash. [[Athaliah Overthrown and Joash Crowned]]
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -1956,6 +1967,8 @@ now *Judah*, not a king's line. Chronicles writes *because of the covenant that 
 - [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
 - [[Jehoram King of Judah]] — 2 Kings 8:19, 24; *for David his servant's sake*; the lamp; *David's city*.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:10; *the spears and shields that had been king David's*.
+- [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

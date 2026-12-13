@@ -298,6 +298,15 @@ end of the day of his flight. No Sabbath is named in 2 Samuel 16. See [[Ziba and
 [[He Refreshed Himself - Exodus 23.12, 31.17, and 2 Samuel 16.14]]. Source: stored WEB Exodus 23:12; 31:17; 2 Samuel
 16:14. Hebrew WLC, 2026-12-09.
 
+### *Who come in on the Sabbath … who go out on the Sabbath* — 2 Kings 11:5–9
+
+Jehoiada's coup is timed to the Sabbath change of the guard. *Bāʾê haššabbāṯ*, *those coming in on the Sabbath*, and
+*yōṣəʾê haššabbāṯ*, *those going out on the Sabbath*, are in the WLC only here and in Chronicles' copy (2 Chronicles
+23:4, 8): the incoming shift holds the palace and two gates, and the outgoing shift, kept on, guards the king in
+the temple (11:5–9). The day of rest supplies the hour when both companies are under arms. The Sabbath is otherwise
+named in Kings only at 4:23 and 16:18. See [[Athaliah Overthrown and Joash Crowned]]. Source: stored WEB 2 Kings 4:23; 11:5–9; 16:18. WEB 2 Chronicles
+23:4, 8 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[Ziba and Shimei]] — 2 Samuel 16:14; *he refreshed himself there*, the Sabbath's verb.
@@ -382,6 +391,7 @@ end of the day of his flight. No Sabbath is named in 2 Samuel 16. See [[Ziba and
 - [[The Offerings of the Appointed Feasts]] — Numbers 29:6–7; the seventh month's new moon, and the Day of Atonement's Sabbath-like rest
 - [[The Year of Release and the Open Hand]] — Deuteronomy 15:1–11; the seventh-year *šəmiṭṭâ* applied to debts.
 - [[Plucking a Neighbor's Grain - Deuteronomy 23.24-25 and the Sabbath Grain Fields]] — Deuteronomy 23:25 as the permission behind the disciples' plucking; the objection recorded is the Sabbath alone (Matthew 12:1–2; Mark 2:23–24).
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:5–9; *a third of you, who come in on the Sabbath*; *all who go out on the Sabbath*.
 
 ## Related themes
 

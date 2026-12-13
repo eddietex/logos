@@ -114,3 +114,12 @@ all these?* — a confession that makes the people, who had no part in his consp
 killed the seventy at his order unnamed. The dynasty-ending follows the pattern of Baasha's and Zimri's, *until he had
 destroyed him, according to Yahweh's word* (10:17; 1 Kings 15:29; 16:12). Source: stored WEB 1 Kings 15:29; 16:12;
 2 Kings 9:31; 10:9, 17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 11:14 now ingested — *Treason! Treason!*
+
+In [[Athaliah Overthrown and Joash Crowned]] the noun is cried by the one ruler in Kings who took the throne by killing its heirs. *Qešer qāšer* —
+the noun doubled — is in the WLC only here and in Chronicles' copy (2 Chronicles 23:13), with *she tore her clothes*.
+What she calls a conspiracy is a priest's covenant with the guard (11:4) to crown the surviving son of the dynasty;
+Kings does not use the verb *qāšar* of Jehoiada. The boy crowned that day dies by one: *His servants arose, and made a
+conspiracy, and struck Joash* (12:20, stored WEB; not yet ingested). Source: stored WEB 2 Kings 11:4, 14; 12:20. WEB 2
+Chronicles 23:13 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

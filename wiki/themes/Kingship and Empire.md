@@ -1734,6 +1734,18 @@ in the chronicles of the kings of Israel, burial in Samaria, [[Jehoahaz (son of 
 Source: stored WEB 2 Samuel 7:16; 2 Kings 10:30–36; 15:12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Long live the king!* — 2 Kings 11:1–21
+
+A queen who *reigned over the land* six years without a regnal frame, and a king made in one verse with every rite
+Kings knows: *he brought out the king's son, and put the crown on him, and gave him the covenant; and they made him
+king, and anointed him; and they clapped their hands, and said, "Long live the king!"* (11:12). Athaliah's massacre
+aimed at *zeraʿ hammamlāḵâ*, *the seed of the kingdom* (11:1), the words of the promise to David (2 Samuel 7:12); the
+boy survives, stands *by the pillar, as the tradition was* (11:14), is bound in covenant with Yahweh and with the people
+(11:17), and *sat on the throne of the kings* at seven (11:19, 21). See [[Athaliah Overthrown and Joash Crowned]],
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]], and
+[[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]]. Source: stored WEB 2 Samuel 7:12; 2 Kings 11:1–21.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2111,6 +2123,7 @@ Source: stored WEB 2 Samuel 7:16; 2 Kings 10:30–36; 15:12. Hebrew WLC (OpenScr
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; *We will not make any man king*; the heirs killed by their
   guardians; the court purged.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:30, 34–36; *your descendants shall sit on the throne of Israel to the fourth generation*.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:3, 12, 19–21; *while Athaliah reigned over the land*; *Long live the king!*; *He sat on the throne of the kings*.
 
 ## Related themes
 

@@ -451,6 +451,24 @@ flagged. See [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]],
 [[From One End to Another - 2 Kings 10.21 and 21.16]], and
 [[To the Fourth Generation - 2 Kings 10.30 and 15.12]].
 
+[[Athaliah Overthrown and Joash Crowned]] (11:1–21) turns to Judah. When Ahaziah is dead, [[Athaliah (daughter of Ahab)]]
+*destroyed all the royal offspring* — *zeraʿ hammamlāḵâ*, words that share a verse in the WLC only with the promise to
+David (2 Samuel 7:12) — and *reigned over the land* six years, the only woman of whom Kings says *reigned*, with no
+regnal frame (11:1–3). [[Jehosheba]], *the daughter of king Joram*, steals [[Joash (son of Ahaziah)]] away with his
+nurse, as a king's daughter and a nurse saved Moses (Exodus 2:5–9), and he is hidden in Yahweh's house. In the seventh
+year [[Jehoiada (priest)]] binds the captains of [[The Carites]] and the guard by covenant and oath, sets the Sabbath
+shifts, arms them with *the spears and shields that had been king David's*, and brings out the king's son: crown,
+testimony, making king, anointing, applause, *Long live the king!* (11:4–12). Athaliah sees the boy *by the pillar, as
+the tradition was*, cries *Treason! Treason!*, and is killed outside the temple at *the horses' entry* (11:13–16).
+Jehoiada makes a covenant *between Yahweh and the king and the people, that they should be Yahweh's people*; the
+people break down the [[House of Baal (Jerusalem)]] and kill [[Mattan (priest of Baal)]] before its altars; and the
+boy, seven years old, sits *on the throne of the kings*, *and the city was quiet* (11:17–21). No prophet speaks and
+Yahweh is the subject of no verb. The parallel in Chronicles, with Levites for the guard, is tabled. See
+[[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]],
+[[Hidden from the Slaughter - Moses, Joash, and Jesus]],
+[[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]], and
+[[The King by the Pillar - 2 Kings 11.14 and 23.3]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -500,7 +518,7 @@ merge, or reorder them freely.
 - [x] [[The Death of Jezebel]] — 2 Kings 9:30–37
 - [x] [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17
 - [x] [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36
-- [ ] Athaliah Overthrown and Joash Crowned — 2 Kings 11:1–21
+- [x] [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–21
 - [ ] Joash Repairs the Temple — 2 Kings 12:1–16
 - [ ] The End of Joash's Reign — 2 Kings 12:17–21
 - [ ] Jehoahaz and Jehoash of Israel — 2 Kings 13:1–13
@@ -537,7 +555,7 @@ merge, or reorder them freely.
 ## Key themes
 - [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
   6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18);
-  *Thus Jehu destroyed Baal out of Israel*; the golden calves kept (10:28–29)
+  *Thus Jehu destroyed Baal out of Israel*; the golden calves kept (10:28–29); the house of Baal in Jerusalem broken down; Mattan killed (11:18)
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
   *his flesh was restored like the flesh of a little child* (5:3–14); *Will I recover from this sickness?* (8:8); *returned to be healed in Jezreel* (8:29)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
@@ -564,7 +582,8 @@ merge, or reorder them freely.
   named (8:25–29); a king anointed in an inner room; *Jehu is king* (9:1–13); two kings killed in one day; *This is
   treason, Ahaziah!*; an accession dated after a burial (9:14–29); *We will not make any man king*; a dynasty ended by
   letter (10:1–17);
-  *to the fourth generation*; *all his might*; twenty-eight years (10:30, 34–36)
+  *to the fourth generation*; *all his might*; twenty-eight years (10:30, 34–36); a queen with no frame; the hidden heir crowned, anointed, and acclaimed, *Long live the king!*; *He sat on the
+  throne of the kings* (11:3, 12, 19)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
@@ -615,8 +634,8 @@ merge, or reorder them freely.
 - [[Guilt and Conscience]] — *We aren't doing right … punishment will overtake us* (7:9)
 - [[Land and Sojourning]] — *stay for a while wherever you can*; seven years in the land of the Philistines; *her house
   and … her land* (8:1–6)
-- [[Providence]] — *as he was telling … behold, the woman* (8:5)
-- [[Covenant]] — *for David his servant's sake, as he promised him to give to him a lamp* (8:19)
+- [[Providence]] — *as he was telling … behold, the woman* (8:5); *they hid him from Athaliah, so that he was not slain* (11:2)
+- [[Covenant]] — *for David his servant's sake, as he promised him to give to him a lamp* (8:19); *a covenant between Yahweh and the king and the people, that they should be Yahweh's people* (11:4, 17)
 - [[Marriage]] — *for he married Ahab's daughter* (8:18); *for he was the son-in-law of Ahab's house* (8:27)
 - [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18); *in the way of Ahab's house* (8:27)
 - [[Light and Darkness]] — *a lamp for his children always* (8:19)
@@ -624,6 +643,9 @@ merge, or reorder them freely.
   daughter*; *so that they won't say, "This is Jezebel"* (9:34–37)
 - [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
 - [[Law and Obedience]] — *Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31)
+- [[Priesthood]] — *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; officers over the house (11:9–18)
+- [[Sabbath]] — *who come in on the Sabbath … who go out on the Sabbath* (11:5–9)
+- [[Adoption]] — Jehosheba hides and keeps her nephew (11:2–3)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -641,7 +663,7 @@ merge, or reorder them freely.
   Ramoth Gilead, *returned to be healed in Jezreel* (8:28–29); *Is it peace, Jehu?*; *This is treason, Ahaziah!*; shot
   in his chariot and thrown on Naboth's plot (9:14–26); *I conspired against my master and killed him* (10:9)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17);
-  reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24)
+  reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24); *Jehosheba, the daughter of king Joram* (11:2)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
   in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
@@ -687,12 +709,13 @@ merge, or reorder them freely.
 - [[The Hittites]] — *the kings of the Hittites*, imagined as hired against Syria (7:6)
 - [[Jehoshaphat (son of Asa)]] — *I am as you are* (3:7); *Jehoshaphat being king of Judah then* (8:16)
 - [[Athaliah (daughter of Ahab)]] — *Ahab's daughter*, Jehoram of Judah's wife (8:18); *Athaliah the daughter of
-  Omri*, Ahaziah's mother (8:26)
+  Omri*, Ahaziah's mother (8:26); *destroyed all the royal offspring*; reigns six years; *Treason! Treason!*; killed at the horses' entry
+  (11:1–20)
 - [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24); one year; *son-in-law of Ahab's house*;
   with Joram at Ramoth Gilead, and down to Jezreel to see him (8:25–29); flees, is struck at the ascent of Gur, dies at
-  Megiddo; *the eleventh year* (9:16–29); *the brothers of Ahaziah*, forty-two, killed at Beth Eked (10:13–14)
+  Megiddo; *the eleventh year* (9:16–29); *the brothers of Ahaziah*, forty-two, killed at Beth Eked (10:13–14); *her son was dead*; *Joash the son of Ahaziah* (11:1–2)
 - [[Omri (king of Israel)]] — *Athaliah the daughter of Omri king of Israel* (8:26)
-- [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24)
+- [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24); *the spears and shields that had been king David's* (11:10)
 - [[Jehu (son of Nimshi)]] — *To which of us all?*; anointed in an inner room at Ramoth Gilead; charged to strike Ahab's
   house; *Jehu is king* (9:2–13); conspires; *he drives furiously*; *What peace?*; shoots Joram; *Strike him also*
   (9:14–27); *Who is on my side?*; *Throw her down!*; *This is Yahweh's word* (9:32–36); two letters to Samaria; *You
@@ -713,11 +736,17 @@ merge, or reorder them freely.
 - [[Ethbaal]] — *for she is a king's daughter*, unnamed (9:34)
 - [[Bidkar]] — *Bidkar his captain*, who rode with Jehu behind Ahab (9:25)
 - [[Naboth the Jezreelite]] — *the blood of Naboth, and the blood of his sons*; his plot (9:21–26)
-- [[Baal (deity)]] — his prophets, worshipers, and priests gathered and killed; *destroyed … out of Israel* (10:18–28)
+- [[Baal (deity)]] — his prophets, worshipers, and priests gathered and killed; *destroyed … out of Israel* (10:18–28); his house, altars, images, and priest in Jerusalem (11:18)
 - [[Jeroboam (son of Nebat)]] — *the sins of Jeroboam*, the golden calves in Bethel and Dan (10:29, 31)
 - [[Jehoahaz (son of Jehu)]] — *reigned in his place* (10:35)
 - [[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh]] — *the Gadites, and the Reubenites, and the Manassites*, whose
   land Hazael takes (10:33)
+- [[Jehosheba]] — *the daughter of king Joram, sister of Ahaziah*; steals Joash away and hides him (11:2–3)
+- [[Joash (son of Ahaziah)]] — hidden six years; crowned, anointed, enthroned at seven (11:2–21)
+- [[Jehoiada (priest)]] — the covenant, the guard, the crowning, Athaliah's death, the covenant of king and people
+  (11:4–19)
+- [[The Carites]] — with the guard, under the captains (11:4, 19)
+- [[Mattan (priest of Baal)]] — killed before the altars (11:18)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
@@ -748,7 +777,7 @@ merge, or reorder them freely.
 - [[Zair]] — where Jehoram crosses against Edom (8:21)
 - [[Libnah (city)]] — revolts *at the same time* (8:22)
 - [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26); Ahaziah
-  carried there dead (9:28)
+  carried there dead (9:28); *the city was quiet* (11:20)
 - [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13);
   *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
@@ -765,3 +794,5 @@ merge, or reorder them freely.
 - [[Bethel]] and [[Dan (city)]] — *the golden calves that were in Bethel and that were in Dan* (10:29)
 - [[Gilead]], [[Aroer]], [[The Arnon]], and [[Bashan]] — *from Aroer, which is by the valley of the Arnon, even Gilead
   and Bashan* (10:33)
+- [[House of Baal (Jerusalem)]] — broken down by the people of the land (11:18)
+- [[Jachin and Boaz]] — *the king stood by the pillar, as the tradition was* (11:14)

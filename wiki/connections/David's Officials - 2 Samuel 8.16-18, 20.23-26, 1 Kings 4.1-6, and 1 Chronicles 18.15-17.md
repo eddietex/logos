@@ -76,3 +76,10 @@ covering the reign's whole course, an older roll uncorrected, a title kept witho
 passage page and on [[Abiathar]], and none is decided. **Adoniram.** *Adoniram the son of Abda* (4:6) is taken as the
 *Adoram* of 2 Samuel 20:24 and 1 Kings 12:18; see [[Adoram (over the forced labor)]]. Source: stored WEB 2 Samuel
 8:15–18; 15:37; 16:16; 20:23–26; 1 Kings 2:26–27, 35; 4:1–7; 12:18. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 2 Kings 11:4, 19 now ingested — the Carites
+
+The *Carites* whose name stands in the written text of 2 Samuel 20:23 now have a page, [[The Carites]], from
+[[Athaliah Overthrown and Joash Crowned]], where they serve with *the guard* in the coup that crowns Joash (11:4, 19). Whether they are the
+Cherethites under another spelling remains reported, not adopted. Source: stored WEB 2 Samuel 20:23; 2 Kings 11:4, 19.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -15,8 +15,8 @@ tags: [connection]
   drinking before him, and saying, 'Long live king Adonijah!'* (stored WEB)
 - [[Solomon Anointed at Gihon]] — **1 Kings 1:34, 39** — *Blow the trumpet, and say, 'Long live king Solomon!'*; *all the
   people said, "Long live king Solomon!"* (stored WEB)
-- **2 Kings 11:12; 2 Chronicles 23:11** — Joash crowned in the temple: *they clapped their hands, and said, "Long live
-  the king!"* (WEB checked)
+- [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:12**; 2 Chronicles 23:11 — Joash crowned in the temple: *they clapped their hands,
+  and said, "Long live the king!"*
 
 ## Analysis
 
@@ -66,3 +66,16 @@ Sources: stored WEB 1 Samuel 10:24; 2 Samuel 16:16–18; 17:17. WEB 1 Kings 1:9,
 bible-api.com (`translation=web`), 2026-12-09; 2 Chronicles 23:11 from the WLC. Hebrew from the WLC (OpenScriptures
 morphhb), files `Gen` through `2Kgs`, `1Chr`, `2Chr`, and the poetic and prophetic files listed on
 [[The Counsel of Ahithophel and Hushai]]; the occurrence count covers those files only.
+
+### 2 Kings 11:12 now ingested
+
+Read in place, the last row of the table is the fullest king-making in Kings: *he brought out the king's son, and put the
+crown on him, and gave him the covenant; and they made him king, and anointed him; and they clapped their hands, and said,
+"Long live the king!"* (11:12). Crown, testimony, making king, anointing, applause, and acclamation in one verse — and the
+king is seven (11:21). *Wayyakkû-kāp̄*, *they struck the palm*, is applause in the WLC only here; Ezekiel's striking of the
+hands is in judgment (Ezekiel 6:11; 21:14, 17; 22:13). As at Mizpah, the cry names no one: the boy has only just been
+brought out, and the people have not been told his name in the text. As at Gihon, trumpets follow (11:14; 1 Kings 1:39),
+and as with Adonijah's feast a rival hears the noise — here Athaliah, whose answer is *Treason! Treason!* (11:14). See
+[[Athaliah Overthrown and Joash Crowned]] and [[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]]. Source: stored WEB 1 Samuel 10:24;
+1 Kings 1:39–41; 2 Kings 11:12–14, 21. WEB Ezekiel 21:14–17 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

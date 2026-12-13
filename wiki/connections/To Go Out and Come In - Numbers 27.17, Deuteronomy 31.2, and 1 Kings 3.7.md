@@ -58,3 +58,11 @@ Sources: stored WEB Numbers 27:17; Deuteronomy 31:2; Joshua 14:10–11; 1 Samuel
 1:10 and Psalm 121:8 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-10; a lemma search for the pair, so a construction with the verbs further apart (as in
 Numbers 27:17) is not counted.
+
+### 2 Kings 11:8–9 now ingested
+
+In [[Athaliah Overthrown and Joash Crowned]] the idiom is said of a seven-year-old king who does not lead but is led: *Be with the king when he goes
+out, and when he comes in* (*bəṣēʾṯô ûḇəḇōʾô*, 11:8), and the guard is made up of *those who were to come in on the
+Sabbath, with those who were to go out on the Sabbath* (11:9) — the pair used of the shifts. Solomon had called himself
+*just a little child* who did not *know how to go out or come in* (1 Kings 3:7); Joash, a child, has armed men to go out
+and come in with him. Source: stored WEB 1 Kings 3:7; 2 Kings 11:8–9.

@@ -147,6 +147,16 @@ as Ahab king of Israel did* (21:3). See [[Jehu Destroys the Worship of Baal]],
 [[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]]. Source: stored WEB 2 Kings 10:18–29; 11:18; 13:6;
 21:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *All the people of the land went to the house of Baal* — 2 Kings 11:18
+
+In Jerusalem, on the day Athaliah falls, *All the people of the land went to the house of Baal, and broke it down; his
+altars and his images broke they in pieces thoroughly, and killed Mattan the priest of Baal before the altars* (11:18).
+The second house of Baal in Kings stands in Judah's capital, with altars, images (*ṣəlāmîm*), and the only named priest
+of Baal in the WLC, [[Mattan (priest of Baal)]]. Kings does not say who built it. The act is the people's, not a
+king's or a prophet's. See [[Athaliah Overthrown and Joash Crowned]], [[House of Baal (Jerusalem)]], and
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB 2 Kings 11:18. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -166,6 +176,8 @@ as Ahab king of Israel did* (21:3). See [[Jehu Destroys the Worship of Baal]],
 - His pillar, made by Ahab, put away by Jehoram — 2 Kings 3:2, [[Jehoram King of Israel]]
 - His prophets, worshipers, and priests gathered by Jehu's ruse into the house of Baal and killed; the house broken
   down and made a latrine; *destroyed … out of Israel* — 2 Kings 10:18–28, [[Jehu Destroys the Worship of Baal]]
+- His house in Jerusalem broken down by the people of the land; Mattan his priest killed — 2 Kings 11:18,
+  [[Athaliah Overthrown and Joash Crowned]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -194,6 +206,7 @@ as Ahab king of Israel did* (21:3). See [[Jehu Destroys the Worship of Baal]],
 - [[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]]
 - [[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]]
 - [[From One End to Another - 2 Kings 10.21 and 21.16]]
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *the house of Baal*; *Mattan the priest of Baal*.
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).

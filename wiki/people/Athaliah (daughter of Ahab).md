@@ -46,14 +46,35 @@ the only verse in Kings that names her before her son's death. See [[Ahaziah Kin
 11:1. WEB 2 Chronicles 22:2–3 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
 
-Ahead, not yet ingested: when Ahaziah is dead, *she arose and destroyed all the royal
-offspring*, and reigns over the land six years while Joash is hidden in the temple (11:1–3); killed when Jehoiada crowns
-Joash (11:13–16). A house of Baal stands in Jerusalem in her reign (11:18).
+### *She arose and destroyed all the royal offspring* — 2 Kings 11:1–20
+
+*Now when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the royal offspring*
+(11:1). *Zeraʿ hammamlāḵâ*, *the seed of the kingdom*, is in the WLC only here and in Chronicles' copy; *zeraʿ* and
+*mamlāḵâ* otherwise share a verse only in the promise to David, *I will set up your offspring after you … and I will
+establish his kingdom* (2 Samuel 7:12). Kings gives no motive. The dead are her grandsons by 8:26; one, Joash, is
+stolen away by [[Jehosheba]] and hidden six years *while Athaliah reigned over the land* (11:2–3). *Mōleḵeṯ*, *reigning*,
+the qal of *mālaḵ* in a feminine form, is in the WLC in five verses — this, Chronicles' copy, Esther 2:4, and the trees'
+*Come and reign over us* to the fig tree and the vine (Judges 9:10, 12). She is the only woman of whom Kings says
+*reigned*, and she has no regnal frame: no accession, no age, no verdict, no source formula, no burial.
+
+In the seventh year she hears *the noise of the guard and of the people*, comes into Yahweh's house — the only time she
+is in it — and sees the boy *by the pillar, as the tradition was*. *Then Athaliah tore her clothes, and cried, "Treason!
+Treason!"* (11:13–14) — *qešer qāšer*, the noun doubled only here and in Chronicles. [[Jehoiada (priest)]] will not have her
+killed in the temple; she goes out *by the way of the horses' entry to the king's house, and she was slain there*
+(11:15–16, 20). The [[House of Baal (Jerusalem)]] is broken down the same day (11:18); Kings does not say she built it
+or worshiped in it. Jezebel's blood was sprinkled on the horses at Jezreel (9:33); Athaliah dies at the horses' entry.
+Kings draws no line between them. See [[Athaliah Overthrown and Joash Crowned]],
+[[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]], and
+[[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored WEB Judges 9:10, 12; 2 Samuel 7:12; 2 Kings 8:26;
+9:33; 11:1–20. WEB 2 Chronicles 22:10–23:21 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 
 - Married to Jehoram son of Jehoshaphat; the reason given for his verdict — 2 Kings 8:18, [[Jehoram King of Judah]]
 - Named as Ahaziah's mother, *the daughter of Omri king of Israel* — 2 Kings 8:26, [[Ahaziah King of Judah]]
+- Destroys the royal offspring; reigns six years; *Treason! Treason!*; killed at the horses' entry — 2 Kings 11:1–20,
+  [[Athaliah Overthrown and Joash Crowned]]
 
 ## Appears in
 
@@ -62,6 +83,10 @@ Joash (11:13–16). A house of Baal stands in Jerusalem in her reign (11:18).
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 - [[Ahaziah King of Judah]] — 2 Kings 8:26; *His mother's name was Athaliah the daughter of Omri king of Israel*.
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–20; *she arose and destroyed all the royal offspring*; *Treason! Treason!*.
+- [[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]]
+- [[Hidden from the Slaughter - Moses, Joash, and Jesus]]
+- [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 
 ## Related people
 
@@ -71,8 +96,13 @@ Joash (11:13–16). A house of Baal stands in Jerusalem in her reign (11:18).
 - [[Ahaziah (son of Jehoram)]] — her son, by 8:26
 - [[Jehoshaphat (son of Asa)]] — her husband's father, whose *peace with the king of Israel* lies behind the marriage
 - [[Jehoram (son of Ahab)]] and [[Ahaziah (son of Ahab)]] — kings of Israel; her brothers, by 8:18
+- [[Joash (son of Ahaziah)]] — her grandson, hidden from her and crowned against her (11:2–12)
+- [[Jehosheba]] — her husband's daughter, who hid Joash (11:2)
+- [[Jehoiada (priest)]] — who overthrew her (11:4–16)
+- [[Mattan (priest of Baal)]] — priest of the house of Baal in Jerusalem in her reign (11:18)
 
 ## Themes associated
 
 - [[Marriage]]
 - [[Kingship and Empire]]
+- [[Idolatry]]

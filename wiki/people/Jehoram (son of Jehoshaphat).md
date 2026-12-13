@@ -71,6 +71,12 @@ son older than the father, **flagged** on [[Ahaziah King of Judah]]. The son's v
 his was *the way of the kings of Israel, as did Ahab's house* (8:18), the son's *the way of Ahab's house* (8:27). Source:
 stored WEB 2 Kings 8:17–18, 25–29. WEB 2 Chronicles 22:2 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *Jehosheba, the daughter of king Joram* — 2 Kings 11:2
+
+Named as a father once more, in the WLC *hammeleḵ Yôrām*, *king Joram*: his daughter [[Jehosheba]] saves his grandson
+Joash from Athaliah, his wife (11:2). Kings does not say whether Jehosheba was Athaliah's daughter. The lamp promised
+*for his children always* (8:19) is kept through his daughter. See [[Athaliah Overthrown and Joash Crowned]]. Source: stored WEB 2 Kings 8:19; 11:2.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoshaphat — 1 Kings 22:50, [[Jehoshaphat King of Judah]]
@@ -90,6 +96,7 @@ stored WEB 2 Kings 8:17–18, 25–29. WEB 2 Chronicles 22:2 checked at bible-ap
 - [[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]
 - [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]
 - [[Ahaziah King of Judah]] — 2 Kings 8:25, 29; *Ahaziah the son of Jehoram king of Judah*.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2; *Jehosheba, the daughter of king Joram*.
 
 ## Related people
 
@@ -100,6 +107,8 @@ stored WEB 2 Kings 8:17–18, 25–29. WEB 2 Chronicles 22:2 checked at bible-ap
 - [[Jehoram (son of Ahab)]] — king of Israel, his namesake; whose accession is dated by his second year (2 Kings 1:17)
 - [[Athaliah (daughter of Ahab)]] — his wife, *Ahab's daughter* (8:18), by 8:26
 - [[Ahaziah (son of Jehoram)]] — his son and successor (8:24)
+- [[Jehosheba]] — his daughter (11:2)
+- [[Joash (son of Ahaziah)]] — his grandson (11:2)
 
 ## Themes associated
 

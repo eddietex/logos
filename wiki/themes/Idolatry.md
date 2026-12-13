@@ -928,6 +928,16 @@ remains in Samaria (13:6). See [[Jehu Destroys the Worship of Baal]],
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Deuteronomy 7:5; 12:2–3; 2 Kings
 10:18–29; 13:6.
 
+### *All the people of the land went to the house of Baal* — 2 Kings 11:18
+
+The worship Jehu destroyed *out of Israel* (10:28) stands in Judah's capital: a [[House of Baal (Jerusalem)]], with
+altars, images, and a priest. *All the people of the land went to the house of Baal, and broke it down; his altars and
+his images broke they in pieces thoroughly, and killed Mattan the priest of Baal before the altars* (11:18). *Ṣelem*,
+the image, with *šāḇar*, *break*, is in the WLC only here and in Chronicles' copy; *šibbərû hêṭēḇ*, *broke them well*,
+only here. No king orders it and no prophet foretold it; it follows the covenant *that they should be Yahweh's people*
+(11:17). See [[Athaliah Overthrown and Joash Crowned]] and [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB
+2 Kings 10:28; 11:17–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1117,6 +1127,7 @@ remains in Samaria (13:6). See [[Jehu Destroys the Worship of Baal]],
   myself in the house of Rimmon*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–29; *Ahab served Baal a little; but Jehu will serve him much*; *Thus Jehu destroyed Baal out of
   Israel*; the golden calves kept.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *All the people of the land went to the house of Baal, and broke it down*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

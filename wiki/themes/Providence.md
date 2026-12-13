@@ -791,6 +791,14 @@ concerns arrives. See [[The Shunammite's Land Restored]] and
 [[It Was a Chance - Miqreh in 1 Samuel 6, Ruth 2, and Ecclesiastes]]. Source: stored WEB Ruth 2:3–4; 2 Kings 8:4–6.
 WEB Esther 6:1–4 checked at bible-api.com, 2026-12-12.
 
+### *So that he was not slain* — 2 Kings 11:1–3
+
+David's line, promised *a lamp for his children always* (8:19), is reduced to one infant, and kept by people: a king's
+daughter who *stole him away*, a nurse, an unnamed *they* who *hid him*, and six years in Yahweh's house (11:2–3). No
+word or act of Yahweh is narrated in the chapter. As with Moses — hidden, then saved by a king's daughter with a nurse
+at hand (Exodus 2:1–10) — the rescue is worked by those the killer does not suspect. See [[Athaliah Overthrown and Joash Crowned]] and
+[[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored WEB Exodus 2:1–10; 2 Kings 8:19; 11:1–3.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1025,6 +1033,7 @@ WEB Esther 6:1–4 checked at bible-api.com, 2026-12-12.
 - [[The Death of Ahab]] — 1 Kings 22:34; *a certain man drew his bow at random*, *lətummô*; the word fulfilled through
   chance.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:5; *as he was telling … behold, the woman*; the subject of the story arrives as it is told.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–3; *they hid him from Athaliah, so that he was not slain*; the lamp of David kept without a narrated word of Yahweh.
 
 ## Related themes
 

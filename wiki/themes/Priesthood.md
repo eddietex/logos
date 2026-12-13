@@ -1058,6 +1058,17 @@ to anyone who wants it. The man of God had foretold these *priests of the high p
 (13:2). See [[The Man of God from Judah]] and
 [[Filling the Hand - Aaron's Sons, the Levites at the Calf, and Micah's Priests]]. Source: stored WEB 1 Kings 13:1–34.
 
+### *Jehoiada the priest* — 2 Kings 11:4–18
+
+A priest makes a king. [[Jehoiada (priest)]] brings the captains into the temple, binds them by covenant and oath,
+arms them from the temple store, brings out the king's son, crowns him, and gives him the testimony (11:4–12). He keeps
+bloodshed out of the house — *Don't let her be slain in Yahweh's house* (11:15) — and afterwards *appointed officers
+over Yahweh's house* (*pəquddōṯ*, 11:18), the word of Eleazar's *oversight* of the sanctuary (Numbers 3:32). The same day
+the people kill [[Mattan (priest of Baal)]] *before the altars* of Baal (11:18). Chronicles has *Jehoiada and his sons*
+anoint the king and Levites guard him (2 Chronicles 23:7, 11). See [[Athaliah Overthrown and Joash Crowned]] and
+[[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]]. Source: stored WEB Numbers 3:32; 2 Kings 11:4–18. WEB
+2 Chronicles 23:7, 11 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1316,6 +1327,7 @@ to anyone who wants it. The man of God had foretold these *priests of the high p
   incense.
 -  [[The Man of God from Judah]] — 1 Kings 13:2, 33; *the priests of the high places*; *whoever wanted to, he
   consecrated him*.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:9–18; *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; *The priest appointed officers over Yahweh's house*.
 
 ## Related themes
 

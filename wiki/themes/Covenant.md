@@ -922,6 +922,18 @@ of his covenant with Abraham, Isaac, and Jacob* (2 Kings 13:23). See [[Jehoram K
 [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source: stored WEB 2 Kings 8:19; 13:23. WEB
 2 Chronicles 21:7 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *That they should be Yahweh's people* — 2 Kings 11:4, 17
+
+Two covenants frame the coup. Before it, Jehoiada *made a covenant with them* — the captains — *and made them swear in
+Yahweh's house* (11:4, Hebrew *wayyašbaʿ*). After it, *Jehoiada made a covenant between Yahweh and the king and the
+people, that they should be Yahweh's people; also between the king and the people* (11:17): a covenant of three parties,
+in the WLC only here and in Chronicles' copy, which names *himself, all the people, and the king* (2 Chronicles 23:16).
+*To be a people to Yahweh* is the people's half of the covenant formula (Deuteronomy 27:9); the king-and-people
+covenant is Hebron's (2 Samuel 5:3). The crowned boy is also given *hāʿēḏûṯ*, *the testimony* — the WEB's *covenant*
+(11:12). See [[Athaliah Overthrown and Joash Crowned]], [[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]], and
+[[I Will Take You as My People - The Covenant Formula]]. Source: stored WEB Deuteronomy 27:9; 2 Samuel 5:3; 2 Kings
+11:4, 12, 17. WEB 2 Chronicles 23:16 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1259,6 +1271,7 @@ of his covenant with Abraham, Isaac, and Jacob* (2 Kings 13:23). See [[Jehoram K
 - [[Elijah at Horeb]] — 1 Kings 19:10, 14; *the children of Israel have forsaken your covenant*, said at Horeb.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:34; *So he made a covenant with him, and let him go*.
 - [[Jehoram King of Judah]] — 2 Kings 8:19; *as he promised him to give to him a lamp*; *because of the covenant* (2 Chronicles 21:7).
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:4, 17; *made a covenant with them*; *a covenant between Yahweh and the king and the people, that they should be Yahweh's people*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

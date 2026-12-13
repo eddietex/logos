@@ -14,12 +14,12 @@ tags: [connection]
   youngest son of Jerubbaal was left; for he hid himself.* (stored WEB)
 - [[The Fall of Abimelech]] — **Judges 9:56** — *Thus God repaid the wickedness of Abimelech, which he did
   to his father, in killing his seventy brothers* (stored WEB)
-- **2 Kings 10:1, 6–7** — *Now Ahab had seventy sons in Samaria.* … *they took the king's sons and
-  killed them, even seventy people, and put their heads in baskets, and sent them to him to Jezreel.*
-  (WEB checked at bible-api.com, 2026-11-15; not yet ingested)
-- **2 Kings 11:1–2** — *Athaliah … destroyed all the royal offspring. But Jehosheba … took Joash the son
-  of Ahaziah, and stole him away from among the king's sons who were slain … and they hid him from
-  Athaliah, so that he was not slain.* (WEB checked at bible-api.com, 2026-11-15; not yet ingested)
+- [[The Slaughter of Ahab's House]] — **2 Kings 10:1, 6–7** — *Now Ahab had seventy sons in Samaria.* … *they took
+  the king's sons and killed them, even seventy people, and put their heads in baskets, and sent them to him to
+  Jezreel.*
+- [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:1–3** — *Athaliah … destroyed all the royal offspring. But Jehosheba … took Joash
+  the son of Ahaziah, and stole him away from among the king's sons who were slain … and they hid him from Athaliah,
+  so that he was not slain.*
 
 ## Analysis
 
@@ -82,3 +82,18 @@ people *who killed all these?* (10:9). Then *he left him no one remaining* (*ś�
 son of this account is a generation on and in Judah — Joash, hidden from Athaliah (11:2), himself a grandson of Ahab's
 house through his grandmother. Source: stored WEB Judges 9:4–5; 2 Kings 10:1–11; 11:1–2. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 11:1–3 now ingested — the one hidden, and a correction
+
+In [[Athaliah Overthrown and Joash Crowned]] the third column is read in the Hebrew. **Corrected in the open.** The Analysis above says that Jotham
+hides himself (*ḥāḇāʾ*) and Joash is hidden by others (*sāṯar*), *the two verbs are different, so the parallel is in the
+event, not the wording*. That holds for 11:2, *wayyastirû ʾōṯô*, *they hid him*; but 11:3 goes on, *He was with her
+hidden in Yahweh's house six years* — *mitḥabbēʾ*, the hithpael of *ḥāḇāʾ*, the root of Jotham's *for he hid himself*
+(*neḥbāʾ*, Judges 9:5). The two scenes do share the verb, in different stems; the earlier sentence read only 11:2. A
+second link has surfaced: *mōleḵeṯ*, Athaliah *reigning* (11:3), is the qal of *mālaḵ* in a feminine form, which the WLC
+has otherwise only in Chronicles' copy, Esther 2:4, and Jotham's fable, where the trees say to the fig tree and the vine
+*Come and reign over us* (Judges 9:10, 12); and *māšaḥ* with *mālaḵ* in one verse (11:12) stands also in the fable's
+first line, *The trees set out to anoint a king over themselves* (9:8). The survivor of Judges 9 tells a fable about the
+making of a king; the survivor of 2 Kings 11 is made one. Kings does not cite Judges, and the wiki claims no dependence.
+See [[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored WEB Judges 9:5–15; 2 Kings 11:1–3, 12.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

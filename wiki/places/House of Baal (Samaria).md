@@ -53,6 +53,7 @@ a destruction told across ten (2 Kings 10:18–27). See [[Jehu Destroys the Wors
 
 - [[Samaria]] — the city it stood in (16:32)
 - [[High Places of Baal]] — the earlier Baal site named in Numbers (22:41)
+- [[House of Baal (Jerusalem)]] — the second house of Baal in Kings, broken down with Athaliah (2 Kings 11:18)
 
 ## Events here
 

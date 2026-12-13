@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Two Silver Trumpets]] — Numbers 10:1–10
 - [[The War Against Midian]] — Numbers 31:6, *the trumpets for the alarm* with Phinehas
-- 2 Kings 11:14 — trumpets at the crowning of Joash *(WEB checked, not yet ingested)*
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:14 — trumpets at the crowning of Joash
 - 2 Kings 12:13 — trumpets among the temple vessels *(WEB checked, not yet ingested)*
 - 1 Chronicles 15:24; 16:6 — priests blow before the ark *(WEB checked, not yet ingested)*
 - 2 Chronicles 5:12–13 — 120 priests, and the cloud fills the house *(WEB checked, not yet ingested)*
@@ -71,3 +71,11 @@ outside Numbers checked at bible-api.com, 2026-11-01. No commentary consulted.
 
 See [[Priesthood]], [[War]], [[Sacrifice and Offering]], [[Praise and Song]], and
 [[Trumpet and Ram's Horn - Two Instruments, One English Word]].
+
+### 2 Kings 11:14 now ingested
+
+Read in place in [[Athaliah Overthrown and Joash Crowned]]: *the captains and the trumpets by the king; and all the people of the land rejoiced, and
+blew trumpets* (11:14). The trumpets stand with the captains, not with the priests, and the people blow them; Jehoiada
+is in the scene but is not said to sound them. The open question above, who may blow, stands. Chronicles adds singers
+with instruments (2 Chronicles 23:13). Source: stored WEB Numbers 10:8; 2 Kings 11:14. WEB 2 Chronicles 23:13 checked at
+bible-api.com (`translation=web`), 2026-12-13.

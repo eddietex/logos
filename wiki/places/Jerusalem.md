@@ -90,9 +90,10 @@ side by side. See [[David's Kindness to Mephibosheth]] and
 
 *David took the shields of gold that were on the servants of Hadadezer, and brought them to Jerusalem* (8:7), the first
 spoil brought to the new capital. Generations later the priest Jehoiada arms the captains with *the spears and shields
-that had been king David's, which were in Yahweh's house* (2 Kings 11:10, WEB checked; not yet ingested). See
-[[David's Victories and Officials]]. Source: stored WEB 2 Samuel 8:7. WEB 2 Kings 11:10 checked at bible-api.com,
-2026-12-01.
+that had been king David's, which were in Yahweh's house* (2 Kings 11:10; now ingested in [[Athaliah Overthrown and Joash Crowned]]). See
+[[David's Victories and Officials]] and
+[[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]. Source: stored WEB 2 Samuel 8:7;
+2 Kings 11:10.
 
 ### Taken from the Jebusites — 2 Samuel 5:6–16
 
@@ -373,6 +374,17 @@ Ramoth Gilead and then *down* to Jezreel (8:28–29). Kings brings him back to i
 burial in David's city (9:28, not yet ingested). See [[Ahaziah King of Judah]]. Source: stored WEB 2 Kings 8:26–29;
 9:28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The city was quiet* — 2 Kings 11:1–20
+
+For six years Athaliah *reigned over the land* from Jerusalem while the last son of David's line was hidden in
+Yahweh's house (11:3). The coup that ends her reign is fought inside the city's two royal houses: the guard holds the
+king's house, the gate Sur, the gate behind the guard, and the temple *from the right side of the house to the left*
+(11:5–11); Athaliah is taken out *by the way of the horses' entry to the king's house* and killed (11:16); the
+[[House of Baal (Jerusalem)]] is broken down (11:18); the king is brought *by the way of the gate of the guard to the
+king's house* (11:19). Then *all the people of the land rejoiced, and the city was quiet* (11:20) — *šāqaṭ*, the
+judges' verb for the land at rest (Judges 3:11), used in Kings only here. The city is not named in the chapter. See
+[[Athaliah Overthrown and Joash Crowned]]. Source: stored WEB Judges 3:11; 2 Kings 11:1–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -454,6 +466,8 @@ burial in David's city (9:28, not yet ingested). See [[Ahaziah King of Judah]]. 
 - [[Ahaziah King of Judah]] — 2 Kings 8:26; *he reigned one year in Jerusalem*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:28; *His servants carried him in a chariot to Jerusalem*.
 - [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–20; *the city was quiet*.
+- [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 
 ## Related places
 
@@ -463,6 +477,7 @@ burial in David's city (9:28, not yet ingested). See [[Ahaziah King of Judah]]. 
 - [[Zion]] — its hill, and its name in poetry; *"daughters of Zion"* beside *"daughters of Jerusalem"* (Song 3:10–11).
 - [[Lebanon]] — source of the timber for Solomon's buildings (1 Kings 5:6; 7:2) and his carriage (Song 3:9).
 - [[Tirzah (city)]] — paired measures of the beloved's beauty (Song 6:4).
+- [[House of Baal (Jerusalem)]] — the temple of Baal in the city (2 Kings 11:18)
 
 ## Events here
 

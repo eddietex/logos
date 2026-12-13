@@ -72,8 +72,7 @@ buried in David's city (9:27–28). Chronicles: *hiding in Samaria*, caught, *br
 through Samaria before the wound are reported, not adopted. See
 [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]] and [[Jehu Kills Joram and Ahaziah]].
 
-Ahead, not yet ingested: his brothers, forty-two men, killed at the shearing house (10:13–14); his mother Athaliah's
-reign (11:1–3). Source: stored WEB 2 Kings 8:25–29; 9:16–29; 10:13–14; 11:1–3; 23:29–30. WEB 2 Chronicles 22:7–9 checked
+His brothers' deaths at the shearing house (10:13–14) and his mother Athaliah's reign (11:1–3) follow below. Source: stored WEB 2 Kings 8:25–29; 9:16–29; 10:13–14; 11:1–3; 23:29–30. WEB 2 Chronicles 22:7–9 checked
 at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ### *We are the brothers of Ahaziah* — 2 Kings 10:4, 13–14
@@ -88,6 +87,13 @@ Ahaziah* and says his brothers were already dead (2 Chronicles 21:17; 22:1, 8, W
 stored WEB 2 Kings 8:26; 10:4, 13–14. WEB 2 Chronicles 21:17; 22:1, 8 checked at bible-api.com (`translation=web`),
 2026-12-12.
 
+### *When Athaliah the mother of Ahaziah saw that her son was dead* — 2 Kings 11:1–2
+
+His death sets off his mother's massacre: *she arose and destroyed all the royal offspring* (11:1) — his own sons among
+them. One son is saved, *Joash the son of Ahaziah*, stolen away by Ahaziah's sister [[Jehosheba]] (11:2), and crowned
+in the seventh year (11:12). Ahaziah is named only as the relation of others: *the mother of Ahaziah*, *sister of
+Ahaziah*, *the son of Ahaziah*. See [[Athaliah Overthrown and Joash Crowned]] and [[Joash (son of Ahaziah)]]. Source: stored WEB 2 Kings 11:1–2, 12.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoram — 2 Kings 8:24, [[Jehoram King of Judah]]
@@ -98,6 +104,8 @@ stored WEB 2 Kings 8:26; 10:4, 13–14. WEB 2 Chronicles 21:17; 22:1, 8 checked 
   9:16–29, [[Jehu Kills Joram and Ahaziah]]
 - One of *the two kings* who did not stand; his forty-two kinsmen slaughtered at Beth Eked on their way to greet the
   royal house — 2 Kings 10:4, 13–14, [[The Slaughter of Ahab's House]]
+- His death the occasion of his mother's massacre; his son Joash saved by his sister — 2 Kings 11:1–2,
+  [[Athaliah Overthrown and Joash Crowned]]
 
 ## Appears in
 
@@ -113,6 +121,7 @@ stored WEB 2 Kings 8:26; 10:4, 13–14. WEB 2 Chronicles 21:17; 22:1, 8 checked 
 - [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:4, 13–14; *the two kings*; *the brothers of Ahaziah*.
 - [[Slaughtered at the Pit - 2 Kings 10.14 and Jeremiah 41.7]]
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–2; *her son was dead*; *Joash the son of Ahaziah*.
 
 ## Related people
 
@@ -127,6 +136,8 @@ stored WEB 2 Kings 8:26; 10:4, 13–14. WEB 2 Chronicles 21:17; 22:1, 8 checked 
 - [[Jehoshaphat (son of Asa)]] — his grandfather, who went with Ahab to the same city (1 Kings 22:29)
 - [[Jehu (son of Nimshi)]] — who pursues him and orders *Strike him also* (9:27)
 - [[Josiah (son of Amon)]] — the other king of Judah who dies at Megiddo and is carried home in a chariot (23:29–30)
+- [[Joash (son of Ahaziah)]] — his son, the survivor (11:2)
+- [[Jehosheba]] — his sister (11:2)
 
 ## Themes associated
 

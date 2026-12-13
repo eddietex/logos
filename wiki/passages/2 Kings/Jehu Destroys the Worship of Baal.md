@@ -157,7 +157,8 @@ pillar and a house. *The pillar of Baal* is the object Jehoram *put away* (3:2);
 *Pillar* page, not resolved here. The Ketiv is *ləmaḥărāʾôṯ*, *for privies*, a noun found nowhere else in the WLC; the
 Qere, the word to be read aloud, is *ləmôṣāʾôṯ*, *for outgoings* — the reader's euphemism. Both are recorded. *ʿAḏ
 hayyôm*, *to this day*: the narrator's present, and the last word on Ahab's temple. The house of Baal in Jerusalem
-falls next, with Athaliah (11:18, WEB checked). See [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]].
+falls next, with Athaliah (11:18), in
+[[Athaliah Overthrown and Joash Crowned]]. See [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]].
 
 **Thus Jehu destroyed Baal out of Israel (10:28).** *Wayyašmēḏ yēhûʾ ʾeṯ-habbaʿal miyyiśrāʾēl.* *Šāmaḏ* with *Baal* is in
 the WLC only here. It is the verdict of the chapter's first half. In the stored WEB of 2 Kings 11–17, Baal is named again only

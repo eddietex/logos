@@ -52,7 +52,7 @@ Kings, and Jeremiah WEB checked at bible-api.com, 2026-12-10; none yet ingested.
 
 Twice in Kings a king stands *by the pillar*: Joash at his crowning, *the king stood by the pillar, as the tradition
 was* (2 Kings 11:14), and Josiah at the covenant, *The king stood by the pillar, and made a covenant before Yahweh* (2
-Kings 23:3) (WEB checked, not yet ingested). Chronicles' parallel to Joash has *the king stood by his pillar at the
+Kings 23:3). The first is now ingested in [[Athaliah Overthrown and Joash Crowned]]; the second is stored WEB, not yet ingested. Chronicles' parallel to Joash has *the king stood by his pillar at the
 entrance* (2 Chronicles 23:13, WEB checked). Which pillar is meant, and whether it is one of these two, the text does
 not say. That the king's place in the temple court was by Jachin or Boaz is a reading.
 
@@ -68,8 +68,20 @@ Source: stored WEB Genesis 46:10; Ruth 2:1; 4:21–22; 2 Samuel 7:13; 1 Kings 2:
 3:15–17; 4:12–13; 2 Kings 11:14; 23:3; 25:13–17; 2 Chronicles 23:13; Jeremiah 27:19–22; 52:17–23 checked at
 bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The king stood by the pillar, as the tradition was* — 2 Kings 11:14
+
+Read in place: *she looked, and behold, the king stood by the pillar, as the tradition was, with the captains and the
+trumpets by the king* (11:14). *ʿAl-hāʿammûḏ kammišpāṭ*: *the pillar*, with the article, and *according to the custom*,
+so the place was a king's by usage. *ʿĀmaḏ* with *ʿammûḏ* of a king is in the WLC only here, in Chronicles' copy
+(*by his pillar at the entrance*, 2 Chronicles 23:13), and at Josiah's covenant (23:3). The text still does not say
+which pillar; the identification with Jachin or Boaz remains a reading, reported, not adopted. See
+[[Athaliah Overthrown and Joash Crowned]] and [[The King by the Pillar - 2 Kings 11.14 and 23.3]]. Source: stored WEB 2 Kings 11:14; 23:3. WEB 2
+Chronicles 23:13 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Hiram's Bronze Work]] — 1 Kings 7:15–22, 41–42; cast by Hiram, set up at the porch, and named.
+- [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:14; *the king stood by the pillar, as the tradition was*.
+- [[The King by the Pillar - 2 Kings 11.14 and 23.3]]
 
 ## Related places
 - [[Jerusalem]] — the city of the temple whose porch they stood at
@@ -78,5 +90,6 @@ bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphh
 
 ## Events here
 - Cast, set up at the porch of the temple, and named Jachin and Boaz — 1 Kings 7:15–22, [[Hiram's Bronze Work]].
-- A king stands *by the pillar* at his crowning, and at the covenant — 2 Kings 11:14; 23:3 *(not yet ingested)*.
+- A king stands *by the pillar* at his crowning — 2 Kings 11:14, [[Athaliah Overthrown and Joash Crowned]].
+- A king stands *by the pillar* at the covenant — 2 Kings 23:3 *(not yet ingested)*.
 - Broken up by the Chaldeans and carried to Babylon — 2 Kings 25:13–17; Jeremiah 52:17–23 *(not yet ingested)*.

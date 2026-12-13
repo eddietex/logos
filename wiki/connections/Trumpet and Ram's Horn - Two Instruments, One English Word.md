@@ -167,3 +167,10 @@ the Psalms. WEB outside Genesis to Numbers checked at bible-api.com, 2026-11-01.
 descriptions come only from the verses cited, not from archaeology or lexicons.
 
 See [[Festivals and First Fruits]], [[War]], and [[Remembrance]].
+
+### 2 Kings 11:14 now ingested
+
+The *ḥăṣōṣərâ* returns after Numbers 31:6 in [[Athaliah Overthrown and Joash Crowned]], twice in one verse: *the captains and the trumpets
+(haḥăṣōṣərôṯ) by the king*, and the people *blew trumpets* (*tōqēaʿ baḥăṣōṣərôṯ*). It is the silver trumpet, not the
+*šôp̄ār* blown at Solomon's anointing (1 Kings 1:34, 39) or Jehu's (2 Kings 9:13). Source: stored WEB 1 Kings 1:34, 39;
+2 Kings 9:13; 11:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -63,3 +63,10 @@ Exodus 1's decree is the template for the persecuting king who tries to kill a p
 children. Matthew uses it to say that Jesus recapitulates Israel's story from its beginning — and,
 with Rachel weeping (Matthew 2:18), that Israel's mothers mourn under their own king as they did
 under Pharaoh. See [[Kingship and Empire]] and [[Life and Death]].
+
+### A third massacre — 2 Kings 11:1–3
+
+Between Pharaoh and Herod, Kings has a ruler of Judah who kills the royal children: Athaliah *destroyed all the royal
+offspring*, and one son, Joash, was saved by *the daughter of king Joram* with *his nurse* (11:1–2) — a king's daughter
+and a *mêneqeṯ*, as in Exodus 2:5–9. Traced on [[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored
+WEB Exodus 2:5–9; 2 Kings 11:1–2.

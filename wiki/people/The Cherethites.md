@@ -55,6 +55,13 @@ the Pelethites; and they have caused him to ride on the king's mule* (1:44) — 
 feast. See [[Adonijah Takes Hold of the Altar]].
 Source: stored WEB 1 Kings 1:38, 44.
 
+### The Carites — 2 Kings 11:4, 19
+
+The written text of 2 Samuel 20:23 has *hakkārî*, read aloud as *hakkərēṯî*; *kārî* stands in the WLC otherwise only at
+2 Kings 11:4, 19, where [[The Carites]] and *the guard* are the captains' men in the coup that crowns Joash. Whether the
+Carites are the Cherethites under another spelling is reported, not adopted. See [[Athaliah Overthrown and Joash Crowned]]. Source: stored WEB 2 Samuel
+20:23; 2 Kings 11:4, 19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - Their part of the South raided by the Amalekites — 1 Samuel 30:14, [[David Recovers the Captives of Ziklag]]
 - Under Benaiah with the Pelethites, David's guard — 2 Samuel 8:18, [[David's Victories and Officials]]
@@ -81,6 +88,7 @@ Source: stored WEB 1 Kings 1:38, 44.
 - [[The Pelethites]] — always named with them in David's guard
 - [[Benaiah (son of Jehoiada)]] — their commander (2 Samuel 8:18)
 - [[Solomon]] — whom they escort to Gihon (1 Kings 1:38)
+- [[The Carites]] — the *kārî* of 2 Kings 11:4, 19, and of the Ketiv at 2 Samuel 20:23
 
 ## Themes associated
 - [[The Nations]]

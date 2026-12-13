@@ -39205,3 +39205,95 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Joel 1:14; 2:15; Amos 1:3; 5:21; Isaiah 1:13; Jeremiah 9:2–4; 41:5; Hosea 1:1, 4;
 12:3; Psalm 78:9–10; Ezekiel 39:17; Nehemiah 12:43; 2 Chronicles 21:17; 23:17 checked at bible-api.com; nothing
 fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 11.1-21 — Athaliah Overthrown and Joash Crowned
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 11:1–21.
+Created [[Athaliah Overthrown and Joash Crowned]]. WLC checks: *zeraʿ hammamlāḵâ* only 2 Kings 11:1; 2 Chronicles
+22:10, and *zeraʿ* (2233) with *mamlāḵâ* (4467) otherwise only 2 Samuel 7:12; *baṯ-hammeleḵ* as a phrase in nine
+verses, among them 2 Kings 9:34; *mêneqeṯ* (3243) at Exodus 2:7, 9 and 2 Kings 11:2; *ḥăḏar hammiṭṭôṯ* only Exodus
+7:28 (WEB 8:3); 2 Samuel 4:7; 2 Kings 11:2; 2 Chronicles 22:11; *gānaḇ* (1589) in thirty-six verses; hithpael *ḥāḇāʾ*
+(2244) at 11:3, niphal at Judges 9:5; qal feminine of *mālaḵ* (4427) only 2 Kings 11:3; 2 Chronicles 22:12; Esther 2:4;
+Judges 9:10, 12; *kārî* (3746) only 2 Samuel 20:23 (Ketiv); 2 Kings 11:4, 19; *šabbāṯ* in Kings only 4:23; 11:5, 7, 9;
+16:18; *šaʿar sûr*, *massāḥ*, *šaʿar hārāṣîm*, and *šibbərû hêṭēḇ* each only in 2 Kings 11; *hiqqîp̄ ʿal-hammeleḵ* and
+*śəḏērôṯ* (in this sense) only here and in Chronicles; *šeleṭ* (7982) in seven verses; *keṯep̄ habbayiṯ* in five;
+*nēzer* (5145) in twenty-two; *ʿēḏûṯ* (5715) with *meleḵ* in six; *mālaḵ* with *māšaḥ* in five, among them Judges 9:8;
+hiphil *nāḵâ* with *kap̄* in eight, applause only here; *ʿāmaḏ* with *ʿammûḏ* in ten, of a king only 2 Kings 11:14;
+23:3; 2 Chronicles 23:13; *qešer* (7195) in thirteen, doubled only here and 2 Chronicles 23:13; *qāraʿ bəḡāḏîm* with
+*qārāʾ* only 2 Kings 5:7; 11:14; *ʿam hāʾāreṣ* (singular) in Kings first at 11:14; covenant *bên YHWH … hammeleḵ …
+hāʿām* only here and 2 Chronicles 23:16; *ṣelem* with *šāḇar* only here and 2 Chronicles 23:17; *kōhēn habbaʿal* only
+here and 2 Chronicles 23:17; *Mattān* (4977) also Jeremiah 38:1; *šāqaṭ* (8252) in Kings only 11:20; *rāṣîm* in
+twenty-one verses.
+
+New: passage [[Athaliah Overthrown and Joash Crowned]]; people [[Jehosheba]], [[Joash (son of Ahaziah)]],
+[[Jehoiada (priest)]], [[Mattan (priest of Baal)]], and [[The Carites]]; place [[House of Baal (Jerusalem)]];
+connections [[Athaliah and Joash - 2 Kings 11 and 2 Chronicles 22.10-23.21]] (`parallel`),
+[[Hidden from the Slaughter - Moses, Joash, and Jesus]] (`typology`),
+[[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]] (`verbal-parallel`), and
+[[The King by the Pillar - 2 Kings 11.14 and 23.3]] (`verbal-parallel`). No new themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, Covenant, Providence,
+and Idolatry extended, Priesthood, Sabbath, and Adoption added; key people Athaliah, Ahaziah (son of Jehoram), Jehoram
+(son of Jehoshaphat), David, and Baal (deity) extended, the five new people added; key places Jerusalem extended, House
+of Baal (Jerusalem) and Jachin and Boaz added); people [[Athaliah (daughter of Ahab)]] (her "ahead" paragraph replaced by
+a section), [[Ahaziah (son of Jehoram)]] (its "ahead" clause revised; a section), [[Jehoram (son of Jehoshaphat)]],
+[[David]], [[Baal (deity)]], [[The Cherethites]] (a section each), and [[Benaiah (son of Jehoiada)]] (the unchecked
+note on the priest Jehoiada replaced by a link); places [[Jerusalem]] (its *not yet ingested* note on 11:10 replaced; a
+section), [[Jachin and Boaz]] (marker replaced; a section), and [[House of Baal (Samaria)]] (related place); themes
+[[Kingship and Empire]], [[Covenant]], [[Providence]], [[Priesthood]], [[Idolatry]], [[Sabbath]], and [[Adoption]] (a
+section and key passage each; Adoption's Jehosheba line linked); connections
+[[Long Live the King - Saul, Absalom, Adonijah, Solomon, and Joash]],
+[[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]],
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]],
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]], and
+[[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]] (markers replaced by links; a section each),
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]],
+[[To Go Out and Come In - Numbers 27.17, Deuteronomy 31.2, and 1 Kings 3.7]],
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]],
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]],
+[[I Will Take You as My People - The Covenant Formula]], and
+[[Every Son Who Is Born - Pharaoh's Decree and Herod's]] (a section each); passage
+[[Jehu Destroys the Worship of Baal]] (its forward note on 11:18 linked). Indexes: [[books/index|Books]] (2 Kings 26 /
+58); people (Athaliah, Ahaziah (son of Jehoram), Baal (deity), The Cherethites, Benaiah, David extended and The Carites
+new in A–E; Jehoram (son of Jehoshaphat) extended and Jehoiada (priest), Jehosheba, Joash (son of Ahaziah), Mattan
+(priest of Baal) new in F–M); places (Jerusalem, Jachin and Boaz, House of Baal (Samaria) extended, House of Baal
+(Jerusalem) new); themes (the seven above); connections (Athaliah and Joash new in A–C, Hidden from the Slaughter new
+in D–H, The King by the Pillar new in I–N, The Shields of David new in O–S; the twelve above extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 652 passages, 616 people, 696 places, 88 themes, 1428
+connections).
+
+Judgment calls: boundary kept as planned, 11:1–21, with 11:21 (WLC 12:1) kept in this pericope as the English chapter
+has it; the next box begins at 12:1. Title kept from the plan; no collision now — Chronicles' parallel will need a
+`(Book)` qualifier when ingested. Joash qualified by patronymic, *Joash (son of Ahaziah)*, against
+[[Joash (father of Gideon)]] and Joash/Jehoash son of Jehoahaz of Israel (13:9–10); the page title follows 11:2, with
+*Jehoash* as an alias. Jehoiada qualified by office, *(priest)*, against Benaiah's father; Mattan by office against the
+father of Shephatiah (Jeremiah 38:1); Jehosheba unqualified, one woman of the name. The Carites given a group page like
+[[The Cherethites]]. No page for Yahweh's house as a place, following the earlier temple pericopes, which file it under
+[[The Dwelling of God]]; no pages for the nurse, the captains, the guard, the people of the land, the gates, the
+horses' entry, or the king's house. [[God]] not revised: Yahweh is the subject of no verb in the chapter. Themes
+chosen: Kingship and Empire, Covenant, Providence, Priesthood, Idolatry, Sabbath, Adoption. Kept on the passage page
+rather than given connection pages: *gānaḇ* of persons; *ḥăḏar hammiṭṭôṯ* and Ishbosheth; Benaiah son of Jehoiada and
+Joab at the altar against *Don't let her be slain in Yahweh's house*; *šāqaṭ* and the judges' refrain; Jezebel and the
+horses; *nēzer* and Saul's crown; *ʿam hāʾāreṣ*.
+
+Contradiction flagged and corrected in the open: [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]] said that
+Jotham's *ḥāḇāʾ* and Joash's *sāṯar* are different verbs, so the parallel was in the event only; 11:3 uses *ḥāḇāʾ*
+(hithpael), Jotham's root. The earlier sentence stands as true of 11:2, and the new section says so. Recorded, not
+resolved: Kings' Carites and guard against Chronicles' Levites; Jehosheba's marriage to Jehoiada (Chronicles only);
+the covenant's parties; the gates; *they* anointed against *Jehoiada and his sons* — all tabled on the parallel page.
+
+Flagged, recorded, and left open: why Athaliah killed the royal offspring; whether Jehosheba was her daughter; who
+built the house of Baal in Jerusalem and whether Athaliah worshiped there; what *the testimony* was; which pillar; how
+the child was kept hidden six years. Reported, not adopted: *the bedroom* a storeroom for bedding; the Carites as Carians
+or as the Cherethites; the testimony as a law-book, covenant document, or royal protocol; the pillar as Jachin or Boaz;
+*made way for her* as *laid hands on her*; the horses' entry as the Horse Gate; *the people of the land* as Judah's
+landed men; the shields as Hadadezer's; the Jerusalem house of Baal as Athaliah's import.
+
+Versification: WLC numbers 11:21 as 12:1, so WEB 12:1–21 is WLC 12:2–22. Ketiv/Qere at 11:1, 2, 4, 9, 10, 15, 18, 20.
+Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 22:10–12; 23:1–21; 24:1–3, 6–7, 20; Matthew 2:13–18; Psalm 132:17–18;
+Ezekiel 21:14–17; Isaiah 49:23 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

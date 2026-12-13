@@ -88,3 +88,10 @@ David's house: *the house of your servant David will be established before you* 
 formula a filial form for the king, *I will be his father, and he will be my son* (7:14). See [[David's Prayer Before Yahweh]] and
 [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:12–26.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 2 Kings 11:17 — the people's half, by covenant
+
+In [[Athaliah Overthrown and Joash Crowned]] the people's half of the formula is the stated content of a covenant: *Jehoiada made a covenant between
+Yahweh and the king and the people, that they should be Yahweh's people* (*lihyôṯ ləʿām laYHWH*, 11:17), as Moses and the
+Levitical priests said at Ebal's charge, *Today you have become the people of Yahweh your God* (Deuteronomy 27:9). God's
+half, *I will be their God*, is not spoken in the chapter. Source: stored WEB Deuteronomy 27:9; 2 Kings 11:17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

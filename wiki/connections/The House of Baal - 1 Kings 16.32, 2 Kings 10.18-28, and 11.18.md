@@ -14,7 +14,7 @@ tags: [connection]
 - [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:18–28** — *Ahab served Baal a little; but Jehu will serve him much*;
   *the house of Baal was filled from one end to another*; *they … broke down the house of Baal, and made it a latrine,
   to this day. Thus Jehu destroyed Baal out of Israel.*
-- **2 Kings 11:18** *(not yet ingested; WEB checked)* — in Jerusalem: *All the people of the land went to the house of
+- [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:18** — in Jerusalem: *All the people of the land went to the house of
   Baal, and broke it down; his altars and his images broke they in pieces thoroughly, and killed Mattan the priest of
   Baal before the altars.* Parallel at 2 Chronicles 23:17.
 - [[Abimelech Made King at Shechem]] — **Judges 9:4** — *the house of Baal Berith*, from which Abimelech's silver came
@@ -71,3 +71,12 @@ for altars (10:27; Deuteronomy 12:3); and the Ketiv calls what it became *maḥ�
 The stored WEB confirms the wording the analysis above checked online. The Jerusalem house (11:18) is still ahead. See [[From One End to Another - 2 Kings 10.21 and 21.16]] and
 [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]]. Source: stored WEB Deuteronomy 12:3; 2 Kings 10:18–28;
 21:16.
+
+### 2 Kings 11:18 now ingested
+
+The second house is now on [[Athaliah Overthrown and Joash Crowned]] and [[House of Baal (Jerusalem)]]. It falls on the day Athaliah dies, after the
+covenant *that they should be Yahweh's people* (11:17), at the hands of *all the people of the land* — not a king, as
+in Samaria. It had altars (plural), *images* (*ṣəlāmîm*), and a named priest, Mattan, killed *before the altars*; the
+verb of its breaking is *nāṯaṣ*, as at 10:27. Kings still does not say who built it; the reading that it came with the
+marriage into Ahab's house stands as a reading. The wording checked online above agrees with the stored WEB. See
+[[Mattan (priest of Baal)]]. Source: stored WEB 2 Kings 10:27; 11:17–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

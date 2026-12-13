@@ -13,7 +13,7 @@ tags: [connection]
   king, that they may make a covenant with you.* (stored WEB)
 - [[David King over All Israel]] — **2 Samuel 5:3** — *king David made a covenant with them in Hebron before Yahweh; and
   they anointed David king over Israel.* (stored WEB)
-- **2 Kings 11:17** *(not yet ingested)* — *Jehoiada made a covenant between Yahweh and the king and the people, that they
+- [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:17** — *Jehoiada made a covenant between Yahweh and the king and the people, that they
   should be Yahweh's people; also between the king and the people.* (WEB checked)
 - **2 Kings 23:3** *(not yet ingested)* — *The king stood by the pillar, and made a covenant before Yahweh, to walk after
   Yahweh, and to keep his commandments … and all the people agreed to the covenant.* (WEB checked)
@@ -63,3 +63,13 @@ Sources: stored WEB 1 Samuel 23:16–18; 31:2; 2 Samuel 3:21; 5:2–3. WEB 2 Kin
 `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01;
 occurrence claims cover those files only. The location of Josiah's covenant *by the pillar* in the temple court and the
 extent of the purge that follows are from 2 Kings 23:2–20, of which only 23:2–4 was checked.
+
+### 2 Kings 11:17 now ingested
+
+In [[Athaliah Overthrown and Joash Crowned]] the covenant of king and people is read in place. A covenant *bên YHWH ûḇên hammeleḵ ûḇên hāʿām*, of three
+parties, is in the WLC only here and in Chronicles' copy, which names *himself, all the people, and the king* (2
+Chronicles 23:16). Its content is stated, *that they should be Yahweh's people*; the second covenant, *between the king
+and the people*, has no content stated, as at Hebron. A third covenant opens the chapter: Jehoiada *made a covenant with
+them* — the captains — and *made them swear in Yahweh's house* (11:4). And the king, as at Josiah's covenant, stands *by
+the pillar* (11:14; 23:3). See [[The King by the Pillar - 2 Kings 11.14 and 23.3]]. Source: stored WEB 2 Samuel 5:3;
+2 Kings 11:4, 14, 17; 23:3. WEB 2 Chronicles 23:16 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
