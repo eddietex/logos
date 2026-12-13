@@ -14,7 +14,7 @@ tags: [connection]
   and Asherah poles on every high hill and under every green tree.* Stored WEB.
 - [[Ahaz King of Judah]] — **2 Kings 16:4**; 2 Chronicles 28:4 *(not yet ingested; WEB checked)* — Ahaz *sacrificed and burned incense in the
   high places, on the hills, and under every green tree.*
-- **2 Kings 17:10** *(not yet ingested; WEB checked)* — the indictment of the northern kingdom: *they set up for
+- [[Why Israel Was Exiled]] — **2 Kings 17:10** — the indictment of the northern kingdom: *they set up for
   themselves pillars and Asherah poles on every high hill, and under every green tree.*
 - **Isaiah 57:5** *(not yet ingested; WEB checked)* — *you who inflame yourselves among the oaks, under every green
   tree.*
@@ -70,3 +70,11 @@ four reigns Kings had *the people* sacrificing at the high places while the king
 word (2 Chronicles 28:4) and adds high places *in every city of Judah* (28:25). See [[Ahaz King of Judah]]. Source:
 stored WEB Deuteronomy 12:2; 1 Kings 14:23; 2 Kings 12:3; 14:4; 15:4, 35; 16:4. WEB 2 Chronicles 28:4, 25 checked at
 bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 17:10 now ingested — Israel
+
+In [[Why Israel Was Exiled]] the phrase is the charge against the northern kingdom, in its longer form, *on every high
+hill, and under every green tree* (17:10), with the pillars and Asherah poles of 1 Kings 14:23 and the incense of 2
+Kings 16:4, and the comparison Deuteronomy 12 began with: *as the nations whom Yahweh carried away before them did*
+(17:11). Said first of Judah (1 Kings 14:23), then of a king of Judah (16:4), it is said of Israel only at its end.
+Source: stored WEB Deuteronomy 12:2; 1 Kings 14:23; 2 Kings 16:4; 17:10–11.

@@ -813,6 +813,18 @@ creation, *and it was so* (Genesis 1:7–30). The word fulfilled was a limit as 
 then the sword. See [[Zechariah and Shallum]] and [[To the Fourth Generation - 2 Kings 10.30 and 15.12]]. Source:
 stored WEB Genesis 1:7–30; 2 Kings 10:30; 15:8–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *By every prophet, and every seer* — 2 Kings 17:13, 23
+
+Kings gives its own account of what the prophets were for: *Yahweh testified to Israel, and to Judah, by every prophet,
+and every seer, saying, "Turn from your evil ways …"* (17:13), and of how they were vindicated: *until Yahweh removed
+Israel out of his sight, as he said by all his servants the prophets* (17:23). No prophet is named. The warning
+summarizes the preaching of the writing prophets, which is outside Kings, and its words are Jeremiah's and Zechariah's
+(Jeremiah 25:4–5; Zechariah 1:4–6). *My servants the prophets* is in Kings only at 9:7; 17:13, 23; 21:10; 24:2, at the
+turns of judgment. The written text of 17:13 has *his prophet*, the margin *the prophets of*. See
+[[Why Israel Was Exiled]] and [[Turn from Your Evil Ways - 2 Kings 17.13, Jeremiah 25.4-5, and Zechariah 1.4-6]].
+Source: stored WEB 2 Kings 9:7; 17:13, 23; 21:10; 24:2. WEB Jeremiah 25:4–5; Zechariah 1:4–6 checked at bible-api.com
+(`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1137,6 +1149,7 @@ stored WEB Genesis 1:7–30; 2 Kings 10:30; 15:8–12. Hebrew WLC (OpenScripture
   times*; fulfilled three times.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *according to Yahweh … word, which he spoke by his servant Jonah*.
 - [[Zechariah and Shallum]] — 2 Kings 15:12; *This was Yahweh's word which he spoke to Jehu … So it came to pass*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:13, 23; the prophets' warning to both kingdoms, and its fulfilment.
 
 ## Related themes
 

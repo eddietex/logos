@@ -97,6 +97,7 @@ are named here and in the second telling (18:11). See [[The Fall of Samaria]] an
 - [[The Fall of Samaria]] — 2 Kings 17:3–6; Shalmaneser; *carried Israel away to Assyria*.
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
+- [[Why Israel Was Exiled]] — 2 Kings 17:23; *carried away out of their own land to Assyria to this day*
 
 ## Related places
 
@@ -117,3 +118,4 @@ are named here and in the second telling (18:11). See [[The Fall of Samaria]] an
 - The north of Israel deported to Assyria — 2 Kings 15:29
 - Ahaz hires its king; Damascus taken; changes to Yahweh's house *because of the king of Assyria* — 2 Kings 16:7–18, [[Ahaz King of Judah]]
 - Hoshea made Shalmaneser's servant; imprisoned; Samaria taken; Israel deported to Halah, the Habor, Gozan, and the cities of the Medes — 2 Kings 17:3–6, [[The Fall of Samaria]]
+- Israel in Assyria *to this day* — 2 Kings 17:23, [[Why Israel Was Exiled]]

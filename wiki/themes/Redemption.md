@@ -540,6 +540,13 @@ Israel from under the sky* — and so it is a reprieve: *as yet* (13:23), until 
 [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Who brought them up out of the land of Egypt* — 2 Kings 17:7
+
+The explanation of the fall begins with the Exodus: *the children of Israel had sinned against Yahweh their God, who
+brought them up out of the land of Egypt from under the hand of Pharaoh king of Egypt* (17:7). *From under the hand*
+with Egypt is Jethro's phrase (Exodus 18:10). The deliverance is the ground of the charge; Kings narrates no redemption
+from Assyria. See [[Why Israel Was Exiled]]. Source: stored WEB Exodus 18:10; 2 Kings 17:7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -632,6 +639,7 @@ Israel from under the sky* — and so it is a reprieve: *as yet* (13:23), until 
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:29; *As Yahweh lives, who has redeemed my soul out of all adversity*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:5; *Yahweh gave Israel a savior*, unnamed.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *he saved them by the hand of Jeroboam the son of Joash*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:7; the Exodus as the ground of the charge.
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

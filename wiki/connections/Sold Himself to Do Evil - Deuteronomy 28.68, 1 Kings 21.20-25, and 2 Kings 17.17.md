@@ -12,7 +12,7 @@ tags: [connection]
 - [[Naboth's Vineyard]] — **1 Kings 21:20** — *I have found you, because you have sold yourself to do that which is evil
   in Yahweh's sight*; and **21:25** — *there was no one like Ahab, who sold himself to do that which was evil in Yahweh's
   sight, whom Jezebel his wife stirred up*
-- **2 Kings 17:17** *(not yet ingested; WEB checked)* — of the northern kingdom at its fall: *They caused their sons and
+- [[Why Israel Was Exiled]] — **2 Kings 17:17** — of the northern kingdom at its fall: *They caused their sons and
   their daughters to pass through the fire, used divination and enchantments, and sold themselves to do that which was
   evil in Yahweh's sight, to provoke him to anger*
 
@@ -40,3 +40,11 @@ covenant. See [[Ahab (son of Omri)]], [[Slavery and Servitude]], and
 Sources: stored WEB Leviticus 25:23; Deuteronomy 28:68; 1 Kings 21:2–3, 20, 25. WEB 2 Kings 17:17 checked at
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12:
 *māḵar* (4376) hithpael only Deuteronomy 28:68; 1 Kings 21:20, 25; 2 Kings 17:17.
+
+### 2 Kings 17:17 now ingested
+
+In [[Why Israel Was Exiled]] the verb closes a list that reads Deuteronomy 18:10 back to Israel — sons and daughters
+through the fire, divination, enchantments — and then gives Ahab's sentence to the people: *and sold themselves to do
+that which was evil in Yahweh's sight, to provoke him to anger* (17:17). The king's sin of 1 Kings 21:20, 25 has become
+the nation's, and the sale ends where Deuteronomy 28:68 put it, outside the land (17:23). Source: stored WEB Deuteronomy
+18:10; 28:68; 1 Kings 21:20, 25; 2 Kings 17:17, 23.

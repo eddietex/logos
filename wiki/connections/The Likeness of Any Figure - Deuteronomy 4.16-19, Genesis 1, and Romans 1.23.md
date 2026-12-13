@@ -15,6 +15,7 @@ tags: [connection]
   creature, then the sun, moon, and stars.
 - Romans 1:22–25 — glory exchanged for the likeness of man, birds, four-footed animals, and creeping
   things; not yet ingested (WEB verified via bible-api.com, 2026-11-05).
+- [[Why Israel Was Exiled]] — **2 Kings 17:16** — *worshiped all the army of the sky*
 
 ## Analysis
 
@@ -90,3 +91,9 @@ bible-api.com's WEB (`Romans 1:20` and `Romans 1:22-25`, `?translation=web`) on 
   can be seen in creation. The two reach the same verdict from different starting points.
 - See also [[The Voice Out of the Fire - Exodus 19-20 and Deuteronomy 4]] for the formless voice on
   which Deuteronomy 4:15 rests.
+
+### 2 Kings 17:16 now ingested
+
+The warning of Deuteronomy 4:19, *lest you … see the sun and the moon and the stars, even all the army of the sky, you
+are drawn away and worship them*, is the charge of [[Why Israel Was Exiled]]: *and worshiped all the army of the sky*
+(17:16), the first time Kings lays it against anyone. Source: stored WEB Deuteronomy 4:19; 2 Kings 17:16.

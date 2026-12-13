@@ -1824,6 +1824,15 @@ two that quote it are Joshua's altar of uncut stones and this. The law kept here
 stored WEB Deuteronomy 24:16; Joshua 8:31; 23:6; 2 Kings 14:5–6. WEB Nehemiah 8:1 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Keep my commandments and my statutes, according to all the law* — 2 Kings 17:13–19
+
+The prophets' message to both kingdoms is summed as obedience to the law: *Turn from your evil ways, and keep my
+commandments and my statutes, according to all the law which I commanded your fathers* (17:13). The answer is the
+vocabulary of the law reversed: they *rejected his statutes*, *abandoned all the commandments*, and walked in *the
+statutes of the nations* and *the statutes of Israel* (17:8, 15–16, 19). *Statutes* (*ḥuqqôṯ*) are Yahweh's in 17:13, 15
+and the nations' and the kings' in 17:8, 19. Judah is charged in the same terms: *Also Judah didn't keep the
+commandments of Yahweh their God* (17:19). See [[Why Israel Was Exiled]]. Source: stored WEB 2 Kings 17:8–19.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2226,6 +2235,7 @@ stored WEB Deuteronomy 24:16; Joshua 8:31; 23:6; 2 Kings 14:5–6. WEB Nehemiah 
   go.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:31; *Jehu took no heed to walk in the law of Yahweh, the God of Israel, with all his heart*.
 - [[Amaziah King of Judah]] — 2 Kings 14:6; *written in the book of the law of Moses*; Deuteronomy 24:16 quoted.
+- [[Why Israel Was Exiled]] — 2 Kings 17:13–19; *according to all the law*; the statutes of the nations against Yahweh's.
 
 ## Related themes
 

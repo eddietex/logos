@@ -14,6 +14,7 @@ tags: [connection]
   this, but not forever.*
 - **Psalm 132:1, 8** *(not yet ingested; WEB checked)* — *Yahweh, remember David and all his affliction* (*ʾēṯ
   kol-ʿunnôṯô*) …; *Arise, Yahweh, into your resting place; you, and the ark of your strength.*
+- [[Why Israel Was Exiled]] — **2 Kings 17:20** — *Yahweh rejected all the offspring of Israel, afflicted them*
 
 ## Analysis
 
@@ -54,7 +55,13 @@ all 39 files, checked 2026-12-10 (lemma 6031 in the same verse as *David*; lemma
 
 In [[Ahijah's Torn Garment]] the limit *ʾaḵ lōʾ ḵol-hayyāmîm*, *not all the days*, answers the *lamp always*,
 *kol-hayyāmîm*, of 11:36 three verses earlier. *ʿĀnâ* with *zeraʿ* (*offspring*) shares a verse in the WLC only at 1
-Kings 11:39, Genesis 15:13 (Abram's offspring afflicted four hundred years), and 2 Kings 17:20 (the offspring of Israel
-afflicted, not yet ingested). Psalm 132 has a lamp as well as an affliction: at 132:17 the WLC has *nēr*, a lamp, for *my
+Kings 11:39, Genesis 15:13 (Abram's offspring afflicted four hundred years), and 2 Kings 17:20 (the offspring of Israel afflicted, in [[Why Israel Was Exiled]]). Psalm 132 has a lamp as well as an affliction: at 132:17 the WLC has *nēr*, a lamp, for *my
 anointed* (WEB not checked). Source: stored WEB
 Genesis 15:13; 1 Kings 11:36, 39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 17:20 now ingested
+
+In [[Why Israel Was Exiled]] the verb is said of *all the offspring of Israel*: *Yahweh rejected all the offspring of
+Israel, afflicted them, and delivered them into the hands of raiders, until he had cast them out of his sight* (17:20).
+1 Kings 11:39 had said *I will afflict the offspring of David … but not forever*; for the offspring of Israel Kings
+gives no *but*. Source: stored WEB 1 Kings 11:39; 2 Kings 17:20.

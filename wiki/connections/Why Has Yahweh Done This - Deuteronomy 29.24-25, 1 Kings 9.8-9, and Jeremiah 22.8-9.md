@@ -18,6 +18,7 @@ tags: [connection]
   covenant of Yahweh their God, worshiped other gods, and served them."*
 - **Jeremiah 19:8; 49:17; 50:13; Lamentations 2:15** *(not yet ingested; WEB checked)* — *Everyone who passes by it
   will be astonished and hiss*
+- [[Why Israel Was Exiled]] — **2 Kings 17:7–23** — the question answered in Kings' own voice for the northern kingdom
 
 ## Analysis
 
@@ -56,3 +57,12 @@ when its fall is near. The interpretation of the exile is given in advance, and 
 Sources: stored WEB Deuteronomy 29:22–28; 1 Kings 9:8–9. WEB 2 Chronicles 7:21–22; Jeremiah 19:8; 22:8–9; 49:17;
 50:13; Lamentations 2:15 checked at bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 17:7–23 now ingested — the answer without the question
+
+Deuteronomy 29 and 1 Kings 9 imagine passers-by asking *Why has Yahweh done this?* and give the answer: *because they
+forsook the covenant* (Deuteronomy 29:24–25; 1 Kings 9:8–9). [[Why Israel Was Exiled]] gives the answer for Israel with
+no one asking: *It was so because the children of Israel had sinned against Yahweh their God, who brought them up out of
+the land of Egypt* (17:7), and runs through the same terms — the covenant with the fathers rejected, other gods served
+(17:15–16) — to Deuteronomy 29:28's ending, *carried away out of their own land … to this day* (17:23). Source: stored
+WEB Deuteronomy 29:24–28; 1 Kings 9:8–9; 2 Kings 17:7–23.

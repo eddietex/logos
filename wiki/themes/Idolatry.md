@@ -1009,6 +1009,20 @@ Damascus* (2 Chronicles 28:23). See [[Ahaz King of Judah]],
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 2 Kings 8:18; 12:3; 14:4;
 15:4, 35; 16:3–4, 10–16. WEB 2 Chronicles 28:23 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *It was so because … they had feared other gods* — 2 Kings 17:7–17
+
+Kings explains the fall of Samaria in its own voice, and the explanation is a catalogue of idolatry, charged to the
+people rather than to a king: they *feared other gods*, *walked in the statutes of the nations*, built high places in
+every town, set up *pillars and Asherah poles on every high hill, and under every green tree*, *served idols, of which
+Yahweh had said to them, "You shall not do this thing"*, made *two calves*, *worshiped all the army of the sky, and
+served Baal*, passed their children through the fire, and practised divination (17:7–17). Nearly every item has been
+charged before to a particular king, of Israel or of Judah; here they are summed as one history. *Served idols* uses
+*gillûlîm*, a word of contempt, in Kings only six times (1 Kings 15:12; 21:26; 2 Kings 17:12; 21:11, 21; 23:24).
+*Followed vanity, and became vain* (17:15) says that the worshiper becomes like what is worshiped. See
+[[Why Israel Was Exiled]], [[Followed Vanity and Became Vain - 2 Kings 17.15, Jeremiah 2.5, and Job 27.12]], and
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]. Source: stored WEB 1 Kings 15:12;
+21:26; 2 Kings 17:7–17; 21:11, 21; 23:24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1207,6 +1221,7 @@ Damascus* (2 Chronicles 28:23). See [[Ahaz King of Judah]],
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:18, 24, 28; the refrain three times; *all his days*.
 - [[Jotham King of Judah]] — 2 Kings 15:35; *the high places were not taken away*, the last time.
 - [[Ahaz King of Judah]] — 2 Kings 16:3–4; the way of the kings of Israel; a son through the fire; the king in the high places.
+- [[Why Israel Was Exiled]] — 2 Kings 17:7–17; the catalogue of the reasons for the fall.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

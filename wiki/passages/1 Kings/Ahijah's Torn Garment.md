@@ -201,7 +201,7 @@ The unit does not say what Jeroboam answered; the next time he is seen he is in 
 ʾaḵ lōʾ ḵol-hayyāmîm*. *Not forever* is *not all the days*, the phrase of the lamp *always* (*kol-hayyāmîm*) three verses
 before: the lamp is for all the days, the affliction is not. *ʿĀnâ* with *zeraʿ* stands in the WLC only here, in the word
 to Abram, *your offspring … will afflict them four hundred years* (Genesis 15:13), and in Kings' verdict on the north, where
-Yahweh rejects *all the offspring of Israel* and afflicts them (*wayʿannēm*, 2 Kings 17:20; WLC, not yet ingested), and
+Yahweh rejects *all the offspring of Israel* and afflicts them (*wayʿannēm*, 2 Kings 17:20, [[Why Israel Was Exiled]]), and
 the next verse is *kî-qāraʿ yiśrāʾēl mēʿal bêṯ dāwiḏ wayyamlîḵû ʾeṯ-yārāḇʿām ben-nəḇāṭ*, *for he tore Israel from the
 house of David, and they made Jeroboam the son of Nebat king* (17:21; the wiki's gloss). The affliction
 of David's line is set as temporary in the verse that sets up the house whose affliction will not be. See

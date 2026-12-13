@@ -26,6 +26,7 @@ tags: [connection]
 - 2 Kings 21:6 — Manasseh *"made his son to pass through the fire, practiced sorcery, used enchantments,
   and dealt with those who had familiar spirits, and with wizards"* (WEB, checked at bible-api.com; not
   yet ingested).
+- [[Why Israel Was Exiled]] — **2 Kings 17:17** — *used divination and enchantments*
 
 ## Analysis
 
@@ -96,3 +97,11 @@ Numbers 22:7; 23:23; 24:1; Deuteronomy 18:9–18. 1 Samuel 28:3 and 2 Kings 21:6
 (`translation=web`), 2026-11-07; 1 Samuel 28:7 cited by reference only. Hebrew from WLC (morphhb,
 openscriptures, GitHub), retrieved 2026-11-07, lemma searches across Genesis–Deuteronomy for 178, 2266,
 2267, 3049, 3784, 5172, 5173, 6049, 7080, 7081.
+
+### 2 Kings 17:17 now ingested
+
+[[Why Israel Was Exiled]] charges Israel with two of Deuteronomy 18:10's arts, *wayyiqsəmû qəsāmîm wayənaḥēšû*, *used
+divination and enchantments* (17:17), beside the passing of sons and daughters through the fire that opens the same
+verse of Deuteronomy. *Qesem* (7081) and *nāḥaš* (5172) stand together in the WLC only at Deuteronomy 18:10 and 2 Kings
+17:17. Source: stored WEB Deuteronomy 18:10; 2 Kings 17:17. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.

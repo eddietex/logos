@@ -654,7 +654,7 @@ Egypt's part in the fall of Samaria is one clause: *The king of Assyria found co
 messengers to So king of Egypt, and offered no tribute to the king of Assyria* (17:4). Kings does not say whether Egypt
 answered. Hosea had described the same movement between the two powers: *They call to Egypt. They go to Assyria* (Hosea
 7:11); *They make a covenant with Assyria, and oil is carried into Egypt* (12:1). The next verse of Kings names Egypt
-again, as the land Yahweh *brought them up out of* (17:7, not yet ingested). See [[So (king of Egypt)]],
+again, as the land Yahweh *brought them up out of* (17:7, [[Why Israel Was Exiled]]). See [[So (king of Egypt)]],
 [[The Fall of Samaria]], and [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]. Source: stored WEB 2 Kings
 17:4–7. WEB Hosea 7:11; 12:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 
@@ -1027,6 +1027,7 @@ again, as the land Yahweh *brought them up out of* (17:7, not yet ingested). See
 - [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]]
 - [[The Fall of Samaria]] — 2 Kings 17:4; *he had sent messengers to So king of Egypt*.
 - [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
+- [[Why Israel Was Exiled]] — 2 Kings 17:7; *who brought them up out of the land of Egypt from under the hand of Pharaoh king of Egypt*, the ground of the charge
 
 ## Related places
 
@@ -1150,3 +1151,4 @@ again, as the land Yahweh *brought them up out of* (17:7, not yet ingested). See
 - Shishak goes up from Egypt against Jerusalem and carries off its treasures — 1 Kings 14:25–26,
   [[Rehoboam's Reign in Judah]]
 - Hoshea sends messengers to So king of Egypt, and is imprisoned by the king of Assyria — 2 Kings 17:4, [[The Fall of Samaria]]
+- The Exodus remembered at the head of the reasons for the fall of Samaria — 2 Kings 17:7, [[Why Israel Was Exiled]]

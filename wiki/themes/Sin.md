@@ -1013,6 +1013,17 @@ measure of obedience, turned. The verdict does not stop the deliverance that fol
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Made them sin a great sin* — 2 Kings 17:7–23
+
+The explanation of the fall opens with sin as its whole cause, *It was so because the children of Israel had sinned
+against Yahweh their God* (17:7), and ends with sin as a single inheritance: *Jeroboam … made them sin a great sin. The
+children of Israel walked in all the sins of Jeroboam which he did; they didn't depart from them* (17:21–22). *A great
+sin*, *ḥăṭāʾâ ḡəḏōlâ*, is the golden calf's phrase (Exodus 32:21, 30–31; elsewhere only Genesis 20:9). The northern
+verdict's refrain, said of king after king, is now said of the people. Between the two, Kings adds that Judah too
+*didn't keep the commandments* (17:19). See [[Why Israel Was Exiled]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Genesis 20:9; Exodus 32:21, 30–31; 2 Kings
+17:7, 19–22.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1350,6 +1361,7 @@ measure of obedience, turned. The verdict does not stop the deliverance that fol
 - [[Ahaziah King of Judah]] — 2 Kings 8:27; *did that which was evil in Yahweh's sight, as did Ahab's house*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:2, 6, 11; *the sins of the house of Jeroboam*; *Nevertheless they didn't depart*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:24; *he didn't depart from all the sins of Jeroboam the son of Nebat*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:7, 21–22; *had sinned*; *a great sin*; the people in *all the sins of Jeroboam*.
 
 ## Related themes
 

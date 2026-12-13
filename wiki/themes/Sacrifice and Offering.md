@@ -1192,6 +1192,14 @@ by*. The service itself is Israel's; the altar is copied from Damascus. See [[Ah
 [[Child Sacrifice and the Redemption of the Firstborn]], and [[The Bronze Altar]]. Source: stored WEB 2 Kings 16:3,
 12–15. WEB 2 Chronicles 28:3 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *They caused their sons and their daughters to pass through the fire* — 2 Kings 17:17
+
+In Kings' explanation of the fall the people are charged with what had been said only of Ahaz: *They caused their sons
+and their daughters to pass through the fire* (17:17; 16:3), together with divination and enchantment, the list of
+Deuteronomy 18:10. Kings names no god for the rite and does not say what it was. It also charges incense *in all the
+high places, as the nations … did* (17:11). See [[Why Israel Was Exiled]] and
+[[Child Sacrifice and the Redemption of the Firstborn]]. Source: stored WEB Deuteronomy 18:10; 2 Kings 16:3; 17:11, 17.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1503,6 +1511,7 @@ by*. The service itself is Israel's; the altar is copied from Damascus. See [[Ah
 - [[Azariah King of Judah]] — 2 Kings 15:4; *the people still sacrificed and burned incense in the high places*.
 - [[Jotham King of Judah]] — 2 Kings 15:35; *the people still sacrificed and burned incense in the high places*.
 - [[Ahaz King of Judah]] — 2 Kings 16:3, 12–15; a son through the fire; the king's offerings; the daily service moved to *the great altar*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:11, 17; children through the fire; incense in the high places.
 
 ## Related themes
 

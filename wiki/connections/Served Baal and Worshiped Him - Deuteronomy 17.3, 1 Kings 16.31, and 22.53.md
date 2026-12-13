@@ -16,6 +16,7 @@ tags: [connection]
   gods, and worshiped them*
 - **Jeremiah 16:11** *(not yet ingested; WEB checked)* — *have walked after other gods, have served them, have
   worshiped them, have forsaken me*
+- [[Why Israel Was Exiled]] — **2 Kings 17:16** — *worshiped all the army of the sky, and served Baal*
 
 ## Analysis
 
@@ -80,3 +81,11 @@ worshipers, *ʿōḇəḏê habbaʿal*, *Baal's servers*, against *ʿaḇdê YHW
 Ahab's service *a little*; *worshiped* (*hištaḥăwâ*), the pair's other verb, is not used in the chapter. Source: stored
 WEB 2 Kings 10:18–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemmas 5647 and 1168 in one
 verse as listed.
+
+### 2 Kings 17:16 now ingested
+
+[[Why Israel Was Exiled]] has both verbs of Deuteronomy 17:3 in one verse with different objects: *worshiped all the
+army of the sky, and served Baal* (17:16). *Worshiped all the army of the sky* is in the WLC in eight verses
+(Deuteronomy 4:19; 17:3; 2 Kings 17:16; 21:3; 2 Chronicles 33:3; Jeremiah 8:2; Zephaniah 1:5; Nehemiah 9:6); this is its
+first charge in Kings, and Manasseh's the second. Source: stored WEB Deuteronomy 4:19; 17:3; 2 Kings 17:16; 21:3. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

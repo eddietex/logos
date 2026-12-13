@@ -1582,10 +1582,24 @@ and [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]. Source: stored WEB
 The end of the kingdom of Israel is narrated in 17:1–6 without a word of judgment: the verdict on its last king is
 softened (17:2), and what follows is a king of Assyria's acts — come up, find conspiracy, imprison, besiege, take, carry
 away (17:3–6). The judgment is given after the event, as its explanation: *It was so because the children of Israel had
-sinned against Yahweh their God* (17:7, stored WEB; not yet ingested), and in the second telling in one sentence,
+sinned against Yahweh their God* (17:7, [[Why Israel Was Exiled]]), and in the second telling in one sentence,
 *because they didn't obey Yahweh their God's voice* (18:12). Kings lets the event stand before it names the cause. See
 [[The Fall of Samaria]] and [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings 17:1–7;
 18:9–12.
+
+### *Removed them out of his sight* — 2 Kings 17:18–23
+
+Kings' verdict on the northern kingdom: *Therefore Yahweh was very angry with Israel, and removed them out of his sight.
+There was none left but the tribe of Judah only* (17:18); *Yahweh rejected all the offspring of Israel, afflicted them,
+and delivered them into the hands of raiders, until he had cast them out of his sight* (17:20); *until Yahweh removed
+Israel out of his sight, as he said by all his servants the prophets* (17:23). *Delivered them into the hands of
+raiders* is in the WLC only here and at Judges 2:14, where the next verse raised up judges; here there is none. The *as
+yet* of 13:23 ends. And one verse warns of the next judgment: *Also Judah didn't keep the commandments* (17:19).
+**Flagged:** *rejected all the offspring of Israel* against Leviticus 26:44 and Jeremiah 31:37. See
+[[Why Israel Was Exiled]], [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]], and
+[[Rejected All the Offspring of Israel - Leviticus 26.44, 2 Kings 17.20, and Jeremiah 31.37]]. Source: stored WEB
+Leviticus 26:44; Judges 2:14–16; 2 Kings 13:23; 17:18–23. WEB Jeremiah 31:37 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
@@ -2083,6 +2097,7 @@ sinned against Yahweh their God* (17:7, stored WEB; not yet ingested), and in th
 - [[Azariah King of Judah]] — 2 Kings 15:5; *Yahweh struck the king*, with no cause given.
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Yahweh began to send*, with no cause given.
 - [[The Fall of Samaria]] — 2 Kings 17:1–6; the end of Israel narrated before its cause is given (17:7; 18:12).
+- [[Why Israel Was Exiled]] — 2 Kings 17:18–23; Israel removed out of Yahweh's sight; Judah warned.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

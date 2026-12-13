@@ -13,6 +13,7 @@ tags: [connection]
   the land of Egypt!*
 - **Nehemiah 9:18** *(not yet ingested; WEB checked)* — *This is your God who brought you up out of Egypt*
 - **Psalm 106:19–20; Acts 7:40–41** *(not yet ingested; WEB checked)* — the Sinai calf retold, without the sentence
+- [[Why Israel Was Exiled]] — **2 Kings 17:7, 16** — *who brought them up out of the land of Egypt*; *made molten images for themselves, even two calves*
 
 ## Analysis
 
@@ -54,3 +55,13 @@ keep both in view. See [[The Golden Calf Retold - Deuteronomy 9, Psalm 106, and 
 Sources: stored WEB Exodus 32:4–8, 24; 1 Kings 12:28–33. WEB Nehemiah 9:18; Psalm 106:19–20; Hosea 8:5–6; Acts
 7:40–41 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11:
 lemmas 430 + 3478 + 5927 (hiphil) + 4714 at Exodus 32:4, 8; Judges 6:8; 1 Samuel 10:18; 1 Kings 12:28; 2 Kings 17:7.
+
+### 2 Kings 17:7, 16 now ingested
+
+[[Why Israel Was Exiled]] opens with the claim the calves usurped, *Yahweh their God, who brought them up out of the
+land of Egypt from under the hand of Pharaoh king of Egypt* (17:7), and names the calves with Sinai's word: *massēḵâ*,
+*molten*, *even two calves* (17:16). *Massēḵâ* with *ʿēḡel* is in the WLC in seven verses — Exodus 32:4, 8; Deuteronomy
+9:16; Nehemiah 9:18; Psalm 106:19; Hosea 13:2; and 2 Kings 17:16 — and *two calves* only here, 1 Kings 12:28, and
+Jeremiah 34:18. Jeroboam's sin is then called *a great sin*, Moses' words to Aaron (17:21; Exodus 32:21). Source: stored
+WEB Exodus 32:4, 8, 21; Deuteronomy 9:16; 1 Kings 12:28; 2 Kings 17:7, 16, 21. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-13.

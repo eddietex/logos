@@ -30,7 +30,7 @@ tags: [connection]
   built by Judah in its first reign
 - [[Jehoram King of Israel]] — 2 Kings 3:2; *he put away the pillar of Baal that his father had made*, the only pillar in
   the WLC that is *put away* (*hēsîr*) rather than broken
-- 2 Kings 17:10; 18:4; 23:14 — the pillars Israel keeps putting up and the kings who break them
+- [[Why Israel Was Exiled]] (2 Kings 17:10); 18:4; 23:14 — the pillars Israel keeps putting up and the kings who break them
 - Hosea 3:4; 10:1–2 — pillars as both loss and indictment
 - Isaiah 19:19 — *"a pillar at its border to Yahweh"*, in Egypt
 
@@ -147,3 +147,12 @@ is broken down a reign later by Jehu (10:27). This is the forbidden kind of pill
 page records for Jacob's: it belongs to another god by name. See [[Jehoram King of Israel]] and
 [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB Deuteronomy 7:5; 12:3;
 2 Kings 3:2; 10:26–27; 18:4; 23:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 17:10 now ingested
+
+[[Why Israel Was Exiled]] names the pillars once among the reasons for the fall: *they set up for themselves pillars and
+Asherah poles on every high hill, and under every green tree* (17:10) — *wayyaṣṣiḇû lāhem maṣṣēḇôṯ*. The causative of
+*nāṣaḇ* with *maṣṣēḇâ* is in the WLC only here and at Genesis 35:14, 20: Jacob's pillar at Bethel, *in the place where
+he spoke with him*, and the pillar on Rachel's grave. The pillars Jacob set up and the pillars Israel set up *for
+themselves* share the verb and differ in the dative. Source: stored WEB Genesis 35:14, 20; 2 Kings 17:10. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

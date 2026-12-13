@@ -16,6 +16,7 @@ tags: [connection]
 - **2 Kings 13:6** *(not yet ingested; WEB checked)* — *and the Asherah also remained in Samaria*
 - **2 Kings 21:3** *(not yet ingested; WEB checked)* — Manasseh *raised up altars for Baal, and made an Asherah, as
   Ahab king of Israel did*
+- [[Why Israel Was Exiled]] — **2 Kings 17:10, 16** — *pillars and Asherah poles*; *made an Asherah … and served Baal*
 
 ## Analysis
 
@@ -56,3 +57,10 @@ they didn't depart from the sins of the house of Jeroboam, with which he made Is
 Asherah also remained in Samaria* (13:5–6). *Asherah* and *Samaria* in one verse is in the WLC only here. Baal's altar
 is not named: the pair of 1 Kings 16:32–33 is broken, Baal's half destroyed by Jehu (10:27) and the Asherah left. Source:
 stored WEB 1 Kings 16:32–33; 2 Kings 10:27; 13:5–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 17:16 now ingested
+
+In [[Why Israel Was Exiled]] the pair returns in one verse as the people's sin: *made an Asherah, and worshiped all the
+army of the sky, and served Baal* (17:16). It is said of Israel after Baal's half was destroyed by Jehu (10:27–28) and
+the Asherah left in Samaria (13:6), so the list is a history of the kingdom, not a picture of its last day. Manasseh's
+verse (21:3) repeats it of Judah, *as Ahab king of Israel did*. Source: stored WEB 2 Kings 10:27–28; 13:6; 17:16; 21:3.

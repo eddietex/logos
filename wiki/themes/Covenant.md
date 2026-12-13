@@ -945,6 +945,19 @@ you* (Leviticus 26:9). Judah was kept for David's sake (8:19); Israel for the fa
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *They rejected his statutes, and his covenant* — 2 Kings 17:15–20
+
+Kings names the covenant among the reasons for the fall: *They rejected his statutes, and his covenant that he made with
+their fathers, and his testimonies which he testified to them* (17:15). The verb, *māʾas*, returns with Yahweh as
+subject five verses later, *Yahweh rejected all the offspring of Israel* (17:20). With *bərîṯ*, *māʾas* is in the WLC
+only at Leviticus 26:15, 44, here, and Isaiah 33:8, and Leviticus' second use is a promise: *I will not reject them … to
+break my covenant with them* (26:44). **Flagged:** Kings' *rejected all the offspring of Israel* against Leviticus 26:44
+and Jeremiah 31:37, recorded and not resolved, on
+[[Rejected All the Offspring of Israel - Leviticus 26.44, 2 Kings 17.20, and Jeremiah 31.37]]. The covenant with the
+fathers that held off the end *as yet* (13:23) no longer does. See [[Why Israel Was Exiled]]. Source: stored WEB
+Leviticus 26:15, 44; 2 Kings 13:23; 17:15, 20. WEB Isaiah 33:8; Jeremiah 31:37 checked at bible-api.com
+(`translation=web`), 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1284,6 +1297,7 @@ files, 2026-12-13.
 - [[Jehoram King of Judah]] — 2 Kings 8:19; *as he promised him to give to him a lamp*; *because of the covenant* (2 Chronicles 21:7).
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:4, 17; *made a covenant with them*; *a covenant between Yahweh and the king and the people, that they should be Yahweh's people*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:15, 20; the covenant rejected; *Yahweh rejected all the offspring of Israel*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

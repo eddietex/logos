@@ -1577,6 +1577,15 @@ here — and measured in the same verse by his own father, Joash. David is now n
 See [[Amaziah King of Judah]]. Source: stored WEB 2 Kings 14:3, 20. WEB 2 Chronicles 25:28 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He tore Israel from David's house* — 2 Kings 17:21
+
+In Kings' explanation of the fall of Samaria David's house is the point the northern kingdom left: *For he tore Israel
+from David's house; and they made Jeroboam the son of Nebat king* (17:21). *None left but the tribe of Judah only*
+(17:18) is the sentence of the division, *There was no one who followed David's house, except for the tribe of Judah
+only* (1 Kings 12:20). The verse after it, *Also Judah didn't keep the commandments* (17:19), leaves the house of David
+without the promise invoked for it at 8:19. See [[Why Israel Was Exiled]]. Source: stored WEB 1 Kings 12:20; 2 Kings
+8:19; 17:18–21.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1978,6 +1987,7 @@ See [[Amaziah King of Judah]]. Source: stored WEB 2 Kings 14:3, 20. WEB 2 Chroni
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:10; *the spears and shields that had been king David's*.
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 - [[Amaziah King of Judah]] — 2 Kings 14:3, 20; *yet not like David his father*; *David's city*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:21; *he tore Israel from David's house*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

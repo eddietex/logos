@@ -365,7 +365,7 @@ WEB 1 Samuel 22:23; 1 Kings 2:26. Hebrew WLC, 2026-12-10.
 
 The oracle ends on affliction with a limit: *wəʾaʿanneh ʾeṯ-zeraʿ dāwiḏ … ʾaḵ lōʾ ḵol-hayyāmîm* (11:39). *ʿĀnâ* with
 *zeraʿ* stands in the WLC also in the word to Abram, *They will afflict them four hundred years* (Genesis 15:13), and of
-the north's end (2 Kings 17:20, not yet ingested). *Not all the days* answers the lamp that is for *all the days*
+the north's end (2 Kings 17:20, [[Why Israel Was Exiled]]). *Not all the days* answers the lamp that is for *all the days*
 (11:36). See [[Ahijah's Torn Garment]] and [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]. Source: stored WEB Genesis 15:13; 1 Kings 11:36, 39. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ### The cheek and the prison — 1 Kings 22:24–27

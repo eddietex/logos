@@ -26,7 +26,7 @@ tags: [connection]
   the golden calves that were in Bethel and that were in Dan* (stored WEB)
 - **2 Kings 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(13:2–11 in [[Jehoahaz and Jehoash of Israel]]; 14:24 in
   [[Jeroboam the Son of Joash]]; the rest not yet ingested; WEB checked for all but 15:24, 28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
-- **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
+- [[Why Israel Was Exiled]] — **2 Kings 17:21–22** — *Jeroboam drove Israel from following Yahweh, and made them
   sin a great sin*
 - **2 Kings 23:15** *(not yet ingested; WEB checked)* — *the altar that was at Bethel … which Jeroboam the son of
   Nebat, who made Israel to sin, had made*
@@ -184,3 +184,16 @@ In [[Menahem, Pekahiah, and Pekah]] the refrain is said three times in fifteen v
 *all his days*, *kol-yāmāyw*, for Menahem (15:18) — the only time in the WLC those words close it. That *in his days*
 belongs to the next verse, as some Greek witnesses read, is reported, not adopted. Source: stored WEB 2 Kings 15:18–19,
 24, 28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 17:21–22 now ingested — the people's refrain
+
+In [[Why Israel Was Exiled]] the refrain is said for the last time of Israel, and of the people rather than a king:
+*Jeroboam drove Israel from following Yahweh, and made them sin a great sin. The children of Israel walked in all the
+sins of Jeroboam which he did; they didn't depart from them until Yahweh removed Israel out of his sight* (17:21–23).
+Three things are new. The kingdom's beginning is told again as the cause of its end, *he tore Israel from David's house;
+and they made Jeroboam the son of Nebat king* — *qāraʿ* with *the house of David* is in the WLC only here and at
+Ahijah's word, 1 Kings 14:8. The sin is named with the golden calf's phrase, *ḥăṭāʾâ ḡəḏōlâ*, *a great sin* (Exodus
+32:21, 30–31; elsewhere only Genesis 20:9). And the verdict's verb is answered by the sentence's: they did not *turn
+aside* (*sûr*) from it, so Yahweh *turned them aside* (*hēsîr*) out of his sight. The written text has *wayyaddēʾ*, the
+margin *wayyaddaḥ*, *drove away*. Source: stored WEB Genesis 20:9; Exodus 32:21, 30–31; 1 Kings 14:8; 2 Kings 17:21–23.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

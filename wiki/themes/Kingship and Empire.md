@@ -1869,6 +1869,15 @@ king* over Jeroboam (1 Kings 12:20) ends with its king in a foreign prison and i
 [[The Fall of Samaria]], [[Hoshea (son of Elah)]], and [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source:
 stored WEB 2 Kings 17:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He tore Israel from David's house* — 2 Kings 17:21
+
+At its end Kings tells the northern kingdom's beginning again as the cause: *For he tore Israel from David's house; and
+they made Jeroboam the son of Nebat king; and Jeroboam drove Israel from following Yahweh* (17:21). The verb is
+Ahijah's, *I … tore the kingdom away from David's house* (1 Kings 14:8); the subject is not stated, and the WEB reads it
+as Yahweh. The kings of Israel appear in the charge only as makers of *statutes* the people walked in (17:8). *None left
+but the tribe of Judah only* (17:18) repeats the words of the division (1 Kings 12:20). See [[Why Israel Was Exiled]].
+Source: stored WEB 1 Kings 12:20; 14:8; 2 Kings 17:8, 18, 21.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2260,6 +2269,7 @@ stored WEB 2 Kings 17:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 
 - [[Jotham King of Judah]] — 2 Kings 15:32–38; the regent reigns sixteen years; measured by his father; the upper gate; Rezin and Pekah sent.
 - [[Ahaz King of Judah]] — 2 Kings 16:1–20; not right like David; *I am your servant and your son*; *king Ahaz* commands the altar.
 - [[The Fall of Samaria]] — 2 Kings 17:1–6; the last king of Israel, a vassal; *found conspiracy*; *bound him in prison*; the frame never closed.
+- [[Why Israel Was Exiled]] — 2 Kings 17:21; the kingdom torn from David's house, told as the cause of its end.
 
 ## Related themes
 

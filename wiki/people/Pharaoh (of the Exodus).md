@@ -224,6 +224,13 @@ speaker**, and it never calls Pharaoh king: the only one who *"shall reign"* is 
 chariots, the *merkābâ* of Joseph's honour** (Genesis 41:43; 46:29; WLC), go down *"like a stone"* (15:5).
 See [[The Song of the Sea]].
 
+### *From under the hand of Pharaoh king of Egypt* — 2 Kings 17:7
+
+Kings names him once more, as the hand Israel was brought up from: *the children of Israel had sinned against Yahweh
+their God, who brought them up out of the land of Egypt from under the hand of Pharaoh king of Egypt* (17:7), at the
+head of its explanation of the fall of Samaria. *From under the hand* is Jethro's phrase (Exodus 18:10). See
+[[Why Israel Was Exiled]]. Source: stored WEB Exodus 18:10; 2 Kings 17:7.
+
 ## Timeline / key events
 
 - Named as the king to whom Moses is sent; his refusal foretold, and his compulsion by God's hand —
@@ -317,6 +324,7 @@ See [[The Song of the Sea]].
 - [[The King's Heart]] — Proverbs 21:1; **comparison only.** *"The king's heart is in Yahweh's hand"* states as a
   principle what Exodus narrates of him, while Exodus 9:34 still calls his hardening his own sin. See
   [[The King's Heart in Yahweh's Hand - Proverbs 21.1, Exodus, and Ezra 6.22]]
+- [[Why Israel Was Exiled]] — 2 Kings 17:7; *from under the hand of Pharaoh king of Egypt*.
 
 ## Related people
 

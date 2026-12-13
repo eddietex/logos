@@ -1053,6 +1053,16 @@ Egypt as the house of bondage Yahweh brought Israel out of (17:7). See [[The Fal
 [[So (king of Egypt)]], and [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]. Source: stored WEB 2 Kings
 17:3–7. WEB Hosea 7:11 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *The statutes of the nations whom Yahweh cast out* — 2 Kings 17:8–15
+
+Kings measures Israel's end by the nations it replaced: they *walked in the statutes of the nations whom Yahweh cast out
+from before the children of Israel* (17:8), burned incense *as the nations whom Yahweh carried away before them did*
+(17:11), and *followed the nations that were around them, concerning whom Yahweh had commanded them that they should not
+do like them* (17:15). The verb for the nations' removal, *hiḡlâ*, *carried away* (17:11), is the verb of Israel's own
+deportation (17:6, 23). The people who were given the land on the nations' removal are removed from it for doing as the
+nations did. See [[Why Israel Was Exiled]] and [[Like All the Nations - Deuteronomy 17.14 and 1 Samuel 8.5, 20]].
+Source: stored WEB 2 Kings 17:6–15, 23.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1451,6 +1461,7 @@ Egypt as the house of bondage Yahweh brought Israel out of (17:7). See [[The Fal
 - [[Jotham King of Judah]] — 2 Kings 15:37; Rezin the king of Syria, sent by Yahweh against Judah.
 - [[Ahaz King of Judah]] — 2 Kings 16:3, 7–10; *the abominations of the nations*; Assyria hired; an altar from Damascus.
 - [[The Fall of Samaria]] — 2 Kings 17:3–6; Assyria takes Samaria; Egypt courted; Israel settled among the Medes.
+- [[Why Israel Was Exiled]] — 2 Kings 17:8–15; the nations cast out, and Israel carried away as they were.
 
 ## Related themes
 

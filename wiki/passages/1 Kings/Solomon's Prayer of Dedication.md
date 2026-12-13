@@ -344,7 +344,8 @@ fire from heaven (7:1). Kings has no fire. See [[Solomon's Prayer - 1 Kings 8.22
 - [[Elijah Fed by Ravens]] (1 Kings 17:1) and [[The Drought Ends]] (1 Kings 18:42) — the shut sky under Ahab, and
   its end
 - [[The Fall of Samaria]] (2 Kings 17:6) — Israel carried away to Assyria
-- 2 Kings 17:7; 23:25; 25:21 *(not yet ingested; WEB checked)*
+- [[Why Israel Was Exiled]] (2 Kings 17:7)
+- 2 Kings 23:25; 25:21 *(not yet ingested; WEB checked)*
 - 2 Chronicles 2:6; 6:12–42; 7:1–3, 12–15; 20:5–9; Ezra 9:5; Nehemiah 1:5–6, 11; 9:6; 13:26; Psalm 106:6, 44–47;
   148:4; Isaiah 56:6–7; 66:1; Jeremiah 11:4; Daniel 1:9; 6:10; 9:4–5; Jonah 2:4, 7; Mark 11:17; John 4:21–23; Acts
   1:24; 7:47–50; 17:24 *(not yet ingested; WEB checked)*

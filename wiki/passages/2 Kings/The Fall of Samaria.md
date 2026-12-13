@@ -38,7 +38,7 @@ when *all Israel … made him king* over against the house of David (1 Kings 12:
 left; Kings says so twelve verses on: *There was none left but the tribe of Judah only* (17:18).
 
 The pericope gives no reason. The reason is the next pericope, and it is long: *It was so because the children of Israel
-had sinned against Yahweh their God, who brought them up out of the land of Egypt* (17:7, stored WEB; not yet ingested),
+had sinned against Yahweh their God, who brought them up out of the land of Egypt* (17:7, [[Why Israel Was Exiled]]),
 and sixteen verses after it. Kings also tells the fall twice. At 18:9–12, inside Hezekiah's reign and dated by his
 years, it repeats the siege and the deportation almost word for word, names Shalmaneser as the besieger, and gives the
 reason in one sentence, *because they didn't obey Yahweh their God's voice* (18:12). The two tellings are set side by
@@ -217,7 +217,8 @@ who sit in Samaria* (Amos 3:12). Kings' fulfilment formula for them is *as he sa
 - [[David's Victories and Officials]] (2 Samuel 8:2, 6) — *became servants to David, and brought tribute*
 - [[Micaiah Prophesies Against Ahab]] (1 Kings 22:27) — *Put this fellow in the prison*
 - [[Ahijah's Word Against Jeroboam]] (1 Kings 14:15) — *scatter them beyond the River*
-- 2 Kings 17:7–23; 18:1, 9–12; 19:12; 23:33; 24:1, 20; 25:7, 27–29 *(stored WEB; not yet ingested)*; 1 Chronicles 5:26; 2 Chronicles 33:11; 36:6; Psalm 72:10; Isaiah 8:4; 20:1; 37:12; Jeremiah 11:9; 52:11; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel 8:20 *(WEB checked)*
+- [[Why Israel Was Exiled]] (2 Kings 17:7–23) — the reasons for the fall
+- 2 Kings 18:1, 9–12; 19:12; 23:33; 24:1, 20; 25:7, 27–29 *(stored WEB; not yet ingested)*; 1 Chronicles 5:26; 2 Chronicles 33:11; 36:6; Psalm 72:10; Isaiah 8:4; 20:1; 37:12; Jeremiah 11:9; 52:11; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel 8:20 *(WEB checked)*
 
 ## Notes
 

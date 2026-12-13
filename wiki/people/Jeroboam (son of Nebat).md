@@ -246,6 +246,18 @@ Kings, the first was against this Jeroboam's house (1 Kings 14:10); the last des
 Three verdicts in fifteen verses measure three kings by him, and the first adds *all his days* (15:18). See [[Menahem, Pekahiah, and Pekah]] and
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 15:18, 24, 28.
 
+### *Jeroboam drove Israel from following Yahweh* — 2 Kings 17:21–22
+
+Kings' explanation of the fall of Samaria ends with him. *For he tore Israel from David's house; and they made Jeroboam
+the son of Nebat king; and Jeroboam drove Israel from following Yahweh, and made them sin a great sin. The children of
+Israel walked in all the sins of Jeroboam which he did; they didn't depart from them until Yahweh removed Israel out of
+his sight* (17:21–23). The refrain of the northern verdicts is said of the people, and its last word is the exile. *A
+great sin* is Moses' word for Aaron's calf (Exodus 32:21); *the two calves* are among the reasons given (17:16). *Drove*
+is the margin's *wayyaddaḥ*; the written text has *wayyaddēʾ*. Ahijah's sentence, *he will root up Israel out of this
+good land … because of the sins of Jeroboam* (1 Kings 14:15–16), is fulfilled in Kings' own telling. See
+[[Why Israel Was Exiled]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus
+32:21; 1 Kings 14:15–16; 2 Kings 17:16, 21–23.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -269,6 +281,7 @@ Three verdicts in fifteen verses measure three kings by him, and the first adds 
 - His sins *held to* by Jehoram, the first *didn't depart* verdict — 2 Kings 3:3, [[Jehoram King of Israel]]
 - His sins the measure of Jehoahaz and Jehoash; *the sins of the house of Jeroboam* — 2 Kings 13:2, 6, 11,
   [[Jehoahaz and Jehoash of Israel]]
+- His sins the people's, to the exile; *drove Israel from following Yahweh* — 2 Kings 17:21–22, [[Why Israel Was Exiled]]
 
 ## Appears in
 
@@ -321,6 +334,7 @@ Three verdicts in fifteen verses measure three kings by him, and the first adds 
 - [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]
 - [[Zechariah and Shallum]] — 2 Kings 15:9; *the sins of Jeroboam the son of Nebat*, in Zechariah's verdict.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:18, 24, 28; the refrain for Menahem, Pekahiah, and Pekah
+- [[Why Israel Was Exiled]] — 2 Kings 17:21–22; made king when Israel was torn from David's house; *made them sin a great sin*; the people in *all the sins of Jeroboam* to the exile.
 
 ## Related people
 

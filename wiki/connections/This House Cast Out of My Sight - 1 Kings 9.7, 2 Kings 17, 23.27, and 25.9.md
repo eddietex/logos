@@ -12,7 +12,7 @@ tags: [connection]
 - [[Yahweh Appears to Solomon Again]] — **1 Kings 9:3, 7** — *to put my name there forever*; *I will cut off Israel
   out of the land … and I will cast this house, which I have made holy for my name, out of my sight* (stored WEB)
 - [[The Death of Elisha]] — **2 Kings 13:23** — *he didn't cast them from his presence as yet*
-- **2 Kings 17:18–23** *(not yet ingested; WEB checked)* — *Yahweh … removed them out of his sight. There was none left
+- [[Why Israel Was Exiled]] — **2 Kings 17:18–23** — *Yahweh … removed them out of his sight. There was none left
   but the tribe of Judah only … until Yahweh removed Israel out of his sight, as he said by all his servants the
   prophets*
 - **2 Kings 21:7–8** *(not yet ingested; WEB checked)* — Manasseh's image *in the house of which Yahweh said … "In this
@@ -76,3 +76,15 @@ two together. 2 Kings is not ingested; when it is, its pages should link back he
 Sources: stored WEB 1 Kings 8:29; 9:1, 3, 7. WEB 2 Kings 13:23; 17:18–23; 21:7–8; 23:26–27; 24:3, 20; 25:9; 2
 Chronicles 7:20; Jeremiah 7:12–15; 15:1 checked at bible-api.com (`translation=web`), 2026-12-11; not stored.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 17:18–23 now ingested
+
+In [[Why Israel Was Exiled]] the sentence on Israel is given twice, at the start and the end of the summary: *Yahweh was
+very angry with Israel, and removed them out of his sight* (17:18) and *until Yahweh removed Israel out of his sight, as
+he said by all his servants the prophets* (17:23). Between them a third verb, *until he had cast them out of his sight*
+(*hišlîḵām mippānāyw*, 17:20), ends the *as yet* of 13:23. The first sentence is followed at once by *There was none
+left but the tribe of Judah only* and *Also Judah didn't keep the commandments of Yahweh their God* (17:18–19), so the
+table's later rows, Judah's (23:27; 24:3, 20), are already in view. *Hēsîr … mēʿal pānāyw* is in Kings only at 17:18,
+23; 23:27; 24:3; Jeremiah 32:31 has it of Jerusalem. Source: stored WEB 2 Kings 13:23; 17:18–23; 23:27; 24:3, 20. WEB
+Jeremiah 32:31 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.

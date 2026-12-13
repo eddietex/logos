@@ -40209,3 +40209,93 @@ above. WEB from the stored books; 1 Chronicles 5:26; 2 Chronicles 33:11, 13; 36:
 42:7; Jeremiah 11:9; 37:15; 52:11; Ezekiel 17:15; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel
 8:20; Obadiah 20 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline
 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 17.7-23 — Why Israel Was Exiled
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 17:7–23.
+Created [[Why Israel Was Exiled]]. WLC checks: lemma 2644 (*ḥāpāʾ*) only 17:9; *mimmiḡdal nôṣərîm* only 17:9; 18:8;
+*ḥuqqôṯ haggôyim* only 17:8; lemmas 3423, 1471, 6440, 3478 in six verses (1 Kings 14:24; 2 Kings 16:3; 17:8; 21:2; 2
+Chronicles 28:3; 33:2); lemma 1544 in Kings at six verses, with *ʿāḇaḏ* only 17:12; 21:21; Ezekiel 20:39; lemmas 7725,
+1870, 7451 in fifteen verses; *servants the prophets* (plural) in Kings only 9:7; 17:13, 23; 21:10; 24:2; lemmas 7185
+and 6203 in eleven verses, 7186 and 6203 in eight; lemma 539 with Yahweh and a negative at nine verses; lemmas 3988 and
+1285 only Leviticus 26:15, 44; 2 Kings 17:15; Isaiah 33:8; lemma 1891 in five verses, with 1892 in three (2 Kings 17:15;
+Jeremiah 2:5; Job 27:12); lemmas 4541 and 5695 in seven verses; *two calves* only 1 Kings 12:28; 2 Kings 17:16; Jeremiah
+34:18; lemmas 6635, 8064, 7812 in eight; lemmas 5674 and 784 with a son in eight; lemmas 7080 and 5172 only Deuteronomy
+18:10; 2 Kings 17:17; *hēsîr … mēʿal pānāyw* in Kings only 17:18, 23; 23:27; 24:3, and Jeremiah 32:31; *šēḇeṭ Yəhûḏâ
+ləḇaddô* only 1 Kings 12:20; 2 Kings 17:18; *gam Yəhûḏâ lōʾ šāmar* only 17:19; lemmas 3988 and 2233 only 2 Kings 17:20;
+Jeremiah 31:37; 33:26; lemmas 5414, 3027, 8154 only Judges 2:14; 2 Kings 17:20; lemmas 7993, 6440, 5704 at five verses
+including 13:23; 17:20; 24:20; lemmas 7167, 1004, 1732 only 1 Kings 14:8; 2 Kings 17:21; lemmas 2401 and 1419 only
+Genesis 20:9; Exodus 32:21, 30, 31; 2 Kings 17:21; lemma 5077 only 17:21 (ketiv); Amos 6:3; Isaiah 66:5; lemmas 8478,
+3027, 4714 only Genesis 47:29; Exodus 18:10; 2 Kings 17:7; lemmas 5324 and 4676 only Genesis 35:14, 20; 2 Kings 17:10.
+Written/read variants at 17:13, 16, 21.
+
+New: passage [[Why Israel Was Exiled]]; connections
+[[Turn from Your Evil Ways - 2 Kings 17.13, Jeremiah 25.4-5, and Zechariah 1.4-6]] (`thread`),
+[[Hardened Their Neck - Exodus 32.9, Deuteronomy 10.16, 2 Kings 17.14, and Jeremiah 7.26]] (`thread`),
+[[Followed Vanity and Became Vain - 2 Kings 17.15, Jeremiah 2.5, and Job 27.12]] (`parallel`), and
+[[Rejected All the Offspring of Israel - Leviticus 26.44, 2 Kings 17.20, and Jeremiah 31.37]] (`thread`). No new person
+or place pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Prophecy and Vision, Judgment,
+Kingship and Empire, The Nations, Land and Sojourning, Covenant, Sin, Law and Obedience, Sacrifice and Offering, Faith,
+and Redemption extended, Hardening of the Heart and Vanity added; key people Jeroboam son of Nebat, David, Baal, and
+Asherah extended, Pharaoh of the Exodus added; key places Egypt and Assyria extended); people
+[[Jeroboam (son of Nebat)]], [[David]], [[Pharaoh (of the Exodus)]], [[Baal (deity)]], and [[Asherah]] (a section and
+appears-in each; timeline for Jeroboam); places [[Egypt]] and [[Assyria]] (appears-in and event; Egypt's "not yet
+ingested" reference linked); themes [[Idolatry]], [[Sin]], [[Covenant]], [[Law and Obedience]], [[Prophecy and Vision]],
+[[Hardening of the Heart]], [[Vanity]], [[Faith]], [[The Nations]], [[Sacrifice and Offering]], [[Judgment]],
+[[Land and Sojourning]], [[Kingship and Empire]], and [[Redemption]] (a section and key passage each), and [[Suffering]]
+and [[Judgment]] ("not yet ingested" references linked); connections
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]],
+[[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]],
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]], and
+[[The Pillar Jacob Raised and the Pillars the Law Forbids]] ("not yet ingested" bullet linked; a section each), and
+[[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]],
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]],
+[[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]],
+[[Child Sacrifice and the Redemption of the Firstborn]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]],
+[[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]],
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]],
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]], and
+[[The Likeness of Any Figure - Deuteronomy 4.16-19, Genesis 1, and Romans 1.23]] (a bullet and a section each); passages
+[[The Fall of Samaria]], [[Ahaz King of Judah]], [[The Death of Elisha]], [[Jeroboam the Son of Joash]],
+[[Jehu Destroys the Worship of Baal]], [[Solomon's Prayer of Dedication]], and [[Ahijah's Torn Garment]] ("not yet
+ingested" cross-references linked). Indexes: [[books/index|Books]] (2 Kings 39 / 58); people (five rows extended);
+places (Egypt, Assyria); themes (the fourteen above); connections (two new in D–H, one in O–S, one in T–Z; sixteen
+extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 665 passages, 642 people, 708 places, 88
+themes, 1466 connections).
+
+Judgment calls: boundary kept as planned, 17:7–23, from *wayhî kî* to the summary *to this day*; 17:24 opens the
+resettlement and stays with the next box. Title kept from the plan; no collision. No new person or place pages: every
+figure named already has one; the unnamed prophets and seers are filed under [[Prophecy and Vision]]. [[Molech]] linked
+but not revised, as the pericope does not name him; [[God]] not revised, following the practice of the 2 Kings ingests.
+Four connections created rather than folded into existing pages: the *turn from your evil ways* / *servants the
+prophets* thread, the stiff neck thread, the *hebel … hāḇal* parallel, and the *māʾas* thread, none of which had a page.
+The *two calves* and *army of the sky* threads were added to existing pages
+([[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+[[The Likeness of Any Figure - Deuteronomy 4.16-19, Genesis 1, and Romans 1.23]]) rather than given new ones. Judah,
+Israel, and the prophets as groups filed under themes, not given pages.
+
+Contradictions flagged, recorded, not resolved: *Yahweh rejected all the offspring of Israel* (17:20) against *I will
+not reject them* (Leviticus 26:44) and Jeremiah 31:37; 33:26. Recorded as a difference, not a contradiction: *none left
+but the tribe of Judah only* (17:18) against Benjamin's place with Judah (1 Kings 11:13, 32; 12:21).
+
+Reported, not adopted: *the kings of Israel, which they made* (17:8) as *whom they made*; *wayḥappəʾû* as *covered* or
+*attributed falsely*; *pass through the fire* as burning or as dedication; Israel, not Yahweh, as the subject of *tore*
+(17:21); 17:19 and *and to Judah* (17:13) as exilic additions; the pericope as Deuteronomistic; Kings and Jeremiah 2:5
+as quoting one another or a shared idiom.
+
+Versification: WEB and WLC agree in 17:7–23. Psalm 62:10 is WLC 62:11; Deuteronomy 13:5 is WLC 13:6; Deuteronomy 29:28
+is WLC 29:27. Ketiv/qere at 17:13 (*nəḇîʾô*/*nəḇîʾê*), 17:16 (*šənayim*/*šənê*), 17:21 (*wayyaddēʾ*/*wayyaddaḥ*) on the
+passage page, with translation notes.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 7:14; 30:8; 36:13–16; Nehemiah 9:16–17, 29–30; Psalm 62:10; 115:8; Isaiah
+33:8; 48:4; Jeremiah 2:5, 11; 7:25–26; 17:23; 18:11; 19:15; 23:16; 25:4–5; 31:37; 32:31; 33:24–26; 35:15; 44:4; Ezekiel
+33:11; Amos 3:7; Jonah 3:8–10; Zechariah 1:4–6 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

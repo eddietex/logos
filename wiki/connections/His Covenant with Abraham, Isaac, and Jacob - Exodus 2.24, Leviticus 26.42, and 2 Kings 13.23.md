@@ -18,6 +18,7 @@ tags: [connection]
   destroy them, and he didn't cast them from his presence as yet*. Stored WEB.
 - [[Elijah on Mount Carmel]] — **1 Kings 18:36** — *Yahweh, the God of Abraham, of Isaac, and of Israel*: the only other
   verse in Kings that names Abraham. Stored WEB.
+- [[Why Israel Was Exiled]] — **2 Kings 17:15, 20** — *his covenant that he made with their fathers*; *until he had cast them out of his sight*
 
 ## Analysis
 
@@ -64,3 +65,13 @@ Sources: stored WEB Exodus 2:23–25; Leviticus 26:9, 42–45; 1 Kings 18:36; 2 
 2026-12-13: lemmas 1285 (*bərîṯ*), 85, 3327, 3290 in one verse only Exodus 2:24; Leviticus 26:42; 2 Kings 13:23; lemmas
 6437 (*pānâ*) and 1285 in one verse at Leviticus 26:9; Deuteronomy 9:15; 31:20; 2 Kings 13:23; Malachi 3:1; lemma 85 in
 Kings only 1 Kings 18:36; 2 Kings 13:23.
+
+### 2 Kings 17:15, 20 now ingested — *as yet* ended
+
+In [[Why Israel Was Exiled]] the covenant appears as what Israel rejected, *his covenant that he made with their
+fathers* (17:15), and the limit of 13:23 is reached in the same words: *until he had cast them out of his sight* (*ʿaḏ
+ʾăšer hišlîḵām mippānāyw*, 17:20), against *he didn't cast them from his presence as yet* (*wəlōʾ-hišlîḵām mēʿal-pānāyw
+ʿaḏ-ʿāttâ*, 13:23). Kings still does not take up Leviticus 26:44, *I will not reject them*; it says *Yahweh rejected all
+the offspring of Israel* (17:20). The contrast is recorded on
+[[Rejected All the Offspring of Israel - Leviticus 26.44, 2 Kings 17.20, and Jeremiah 31.37]]. Source: stored WEB
+Leviticus 26:42–44; 2 Kings 13:23; 17:15, 20.

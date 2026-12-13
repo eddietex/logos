@@ -14,6 +14,7 @@ tags: [connection]
   Israel, to anger with their vanities* (stored WEB)
 - **Jeremiah 8:19** *(not yet ingested; WEB checked)* — *Why have they provoked me to anger with their engraved
   images, and with foreign idols?*
+- [[Why Israel Was Exiled]] — **2 Kings 17:11, 15, 17** — *they did wicked things to provoke Yahweh to anger*; *they followed vanity, and became vain*
 
 ## Analysis
 
@@ -53,3 +54,12 @@ Sources: stored WEB Deuteronomy 32:21; Ecclesiastes 1:2; 1 Kings 14:9, 15; 15:30
 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), all 39 files, 2026-12-11: *heḇel* (1892) with *kāʿas* (3707) only at Deuteronomy 32:21; 1 Kings 16:13, 26;
 Jeremiah 8:19.
+
+### 2 Kings 17 now ingested
+
+[[Why Israel Was Exiled]] keeps both halves of the pairing, in separate verses. The provocation is said of the people
+twice, *to provoke Yahweh to anger* (17:11, 17), and the vanity once, as a verb: *they followed vanity, and became vain*
+(*wayyēləḵû ʾaḥărê hahebel wayyehbālû*, 17:15), the words of Jeremiah 2:5. The Song's measure for measure is not quoted,
+but the people who served *no-gods* are given into the hands of raiders and carried to Assyria (17:20, 23). See
+[[Followed Vanity and Became Vain - 2 Kings 17.15, Jeremiah 2.5, and Job 27.12]]. Source: stored WEB Deuteronomy 32:21;
+2 Kings 17:11–23.

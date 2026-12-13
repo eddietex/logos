@@ -13,7 +13,7 @@ tags: [connection]
 - **Micah 1:6** *(not yet ingested; WEB checked)* — *Therefore I will make Samaria like a rubble heap of the field, like places for planting vineyards; and I will pour down its stones into the valley, and I will uncover its foundations.*
 - **Amos 3:12** *(not yet ingested; WEB checked)* — *As the shepherd rescues out of the mouth of the lion two legs, or a piece of an ear, so shall the children of Israel be rescued who sit in Samaria*
 - [[The Fall of Samaria]] — **2 Kings 17:5–6** — *besieged it three years. In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away to Assyria*
-- **2 Kings 17:23** *(not yet ingested; stored WEB)* — *until Yahweh removed Israel out of his sight, as he said by all his servants the prophets. So Israel was carried away out of their own land to Assyria to this day.*
+- [[Why Israel Was Exiled]] — **2 Kings 17:23** — *until Yahweh removed Israel out of his sight, as he said by all his servants the prophets. So Israel was carried away out of their own land to Assyria to this day.*
 
 ## Analysis
 
@@ -52,3 +52,12 @@ This page collects the four nearest to the event for when those books are ingest
 Sources: stored WEB 1 Kings 14:15; 2 Kings 16:9; 17:4–6, 13, 23. WEB Isaiah 8:4; Hosea 10:5–7; 13:16; Micah 1:6; Amos
 3:12 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
+
+### 2 Kings 17:13, 23 now ingested
+
+[[Why Israel Was Exiled]] gives Kings' two summaries of the prophets: before, *Yahweh testified to Israel, and to Judah,
+by every prophet, and every seer, saying, "Turn from your evil ways"* (17:13), and after, *until Yahweh removed Israel
+out of his sight, as he said by all his servants the prophets* (17:23). Kings names none of the four prophets on this
+page, and quotes none; the fulfilment formula is general. The call of 17:13 is the one Jeremiah and Zechariah give in
+the same words; see [[Turn from Your Evil Ways - 2 Kings 17.13, Jeremiah 25.4-5, and Zechariah 1.4-6]]. Source: stored
+WEB 2 Kings 17:13, 23.

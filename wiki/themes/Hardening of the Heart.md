@@ -191,6 +191,18 @@ nothing about God causing it. The bodily image is neck, not heart, in the WEB.
 See [[Where There Is No Vision]]. Source: stored WEB Proverbs 29:1; the passage page records the cross-reference
 sources and interpretive limits.
 
+### *They hardened their neck, like the neck of their fathers* — 2 Kings 17:14
+
+Kings gives the fall of Samaria the calf's diagnosis: *they would not listen, but hardened their neck, like the neck of
+their fathers, who didn't believe in Yahweh their God* (17:14). The adjective *stiff-necked* is Yahweh's word for the
+people at Sinai (Exodus 32:9; 33:3, 5; 34:9; Deuteronomy 9:6, 13); the verb, *to harden the neck*, begins with Moses'
+*be no more stiff-necked* (Deuteronomy 10:16) and runs through Kings, Jeremiah, Nehemiah, and Chronicles, eleven verses
+in all. In each use from Kings on it stands beside a refusal to listen. Where the heart is hardened in Exodus, the neck
+is hardened here: the image is of an animal that will not bend to the yoke or be turned. See [[Why Israel Was Exiled]]
+and [[Hardened Their Neck - Exodus 32.9, Deuteronomy 10.16, 2 Kings 17.14, and Jeremiah 7.26]]. Source: stored WEB
+Exodus 32:9; 33:3, 5; 34:9; Deuteronomy 9:6, 13; 10:16; 2 Kings 17:14. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 
 - [[The Ark Returns to Israel]] — 1 Samuel 6:6; *as the Egyptians and Pharaoh hardened their hearts*.
@@ -279,6 +291,7 @@ sources and interpretive limits.
   the quarrel and the test with the verb of Pharaoh's heart (7:3; 13:15), and Hebrews 3:8 preaches on it
 - [[Wisdom Calls in the Street]] — Proverbs 1:24–30; a call refused until the refusers' own call goes unanswered
 - [[The Year of Release and the Open Hand]] — Deuteronomy 15:1–11; *ʾāmaṣ* the heart and shut the hand against the poor brother (7).
+- [[Why Israel Was Exiled]] — 2 Kings 17:14; the stiff neck of the fathers.
 
 ## Related themes
 

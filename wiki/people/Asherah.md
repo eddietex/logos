@@ -111,6 +111,15 @@ Jehu broke down the house of Baal and its pillar (2 Kings 10:26–27); a generat
 [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB 1 Kings
 16:33; 2 Kings 10:26–27; 13:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Pillars and Asherah poles … and made an Asherah* — 2 Kings 17:10, 16
+
+Kings' explanation of the fall names the poles twice: *they set up for themselves pillars and Asherah poles on every
+high hill, and under every green tree* (17:10), and *made an Asherah* (17:16), singular, beside the calves and Baal —
+very likely the one *the Asherah also remained in Samaria* (13:6), though the text does not say so. Ahijah had given the
+poles as the reason Israel would be scattered *beyond the River* (1 Kings 14:15). See [[Why Israel Was Exiled]] and
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB 1 Kings
+14:15; 2 Kings 13:6; 17:10, 16.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -141,6 +150,7 @@ Jehu broke down the house of Baal and its pillar (2 Kings 10:26–27); a generat
 - [[Elijah and Obadiah]] — 1 Kings 18:19; *four hundred of the prophets of the Asherah*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; her prophets, summoned in 18:19, not named at the contest.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:6; *the Asherah also remained in Samaria*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:10, 16; *pillars and Asherah poles*; *made an Asherah*.
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.

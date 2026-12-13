@@ -309,7 +309,8 @@ well* names *Ahab's house*, not the house of Baal (10:30).
 - [[Jeroboam's Golden Calves]] (1 Kings 12:28–29) — Bethel and Dan
 - [[The Death of Samson]] (Judges 16:23–30) — a great sacrifice to Dagon
 - [[Hazael Kills Ben Hadad]] (8:12) — *the evil that you will do to the children of Israel*
-- 2 Kings 11:18; 13:1–9; 15:12; 17:16; 21:3, 16 *(stored WEB; not yet ingested)*; Joel 1:14; 2:15; Amos 1:3; 5:21;
+- [[Why Israel Was Exiled]] (2 Kings 17:16) — *and served Baal*
+- 2 Kings 11:18; 13:1–9; 15:12; 21:3, 16 *(stored WEB; not yet ingested)*; Joel 1:14; 2:15; Amos 1:3; 5:21;
   Isaiah 1:13; Jeremiah 9:2–4; 41:5–7; Hosea 1:4; 12:3; Psalm 78:9–10; Ezekiel 39:17; Nehemiah 12:43; 2 Chronicles
   23:17 *(WEB checked)*
 - [[Zechariah and Shallum]] (15:8–12) — the fourth generation, and the promise quoted at its end

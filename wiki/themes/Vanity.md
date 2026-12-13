@@ -199,6 +199,16 @@ place: breath that cannot answer. See [[Elah, Zimri, and Omri]] and
 [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]. Source: stored
 WEB 1 Kings 16:8–28.
 
+### *They followed vanity, and became vain* — 2 Kings 17:15
+
+The word of Ecclesiastes is used in Kings for idolatry: *they followed vanity, and became vain, and followed the nations
+that were around them* (17:15) — *wayyēləḵû ʾaḥărê hahebel wayyehbālû*, the same four Hebrew words as Jeremiah 2:5. The
+verb from *hebel* is in the WLC in five verses. Where Ecclesiastes says all is *hebel* under the sun, Kings says Israel
+chose *hebel* and became it, and Moses' song had already called the other gods *their vanities* (Deuteronomy 32:21). See
+[[Why Israel Was Exiled]] and [[Followed Vanity and Became Vain - 2 Kings 17.15, Jeremiah 2.5, and Job 27.12]]. Source:
+stored WEB Deuteronomy 32:21; 2 Kings 17:15; Ecclesiastes 1:2. WEB Jeremiah 2:5 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[The End of the Matter]] — Ecclesiastes 12:9–14; The refrain remains beside truthful teaching, obedience, and judgment.
@@ -239,6 +249,7 @@ WEB 1 Kings 16:8–28.
 - [[Vanity of Vanities]] — Ecclesiastes 1:1–11; the opening verdict and its illustrations.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:21; *tōhû*, *which can't profit or deliver*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:13, 26; *heḇel* as a name for idols.
+- [[Why Israel Was Exiled]] — 2 Kings 17:15; *followed vanity, and became vain*.
 
 ## Related themes
 

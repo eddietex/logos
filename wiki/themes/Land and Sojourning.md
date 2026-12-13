@@ -1365,6 +1365,14 @@ fathers, and will scatter them beyond the River* (1 Kings 14:15). See [[The Fall
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Kings 14:15; 2 Kings 15:29; 17:6,
 23; 18:11; 19:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Carried away out of their own land … to this day* — 2 Kings 17:23
+
+The summary of the fall ends on the land: *So Israel was carried away out of their own land to Assyria to this day*
+(17:23), *mēʿal ʾaḏmāṯô*, *from upon its ground*. The nations had been *cast out* and *carried away* before Israel
+(17:8, 11); now Israel goes the same way, as Deuteronomy 29:28 had put it, *thrust them into another land, as it is
+today*. *To this day* sets the writer after the deportation, with the exile unfinished. See [[Why Israel Was Exiled]].
+Source: stored WEB Deuteronomy 29:28; 2 Kings 17:8, 11, 23.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1875,6 +1883,7 @@ fathers, and will scatter them beyond the River* (1 Kings 14:15). See [[The Fall
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *he restored the border of Israel from the entrance of Hamath to the sea of the Arabah*.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the first deportation to Assyria.
 - [[The Fall of Samaria]] — 2 Kings 17:6; Israel carried to Assyria and settled in Halah, on the Habor, and in the cities of the Medes.
+- [[Why Israel Was Exiled]] — 2 Kings 17:23; *out of their own land … to this day*.
 
 ## Related themes
 

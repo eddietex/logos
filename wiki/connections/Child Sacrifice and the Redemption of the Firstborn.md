@@ -29,6 +29,7 @@ tags: [connection]
 - **Jeremiah 7:31; 19:5; 32:35** — *"which I didn't command, nor did it come into my mind"*
 - **Ezekiel 20:25–26** — *"I gave them statutes that were not good"*
 - **Micah 6:6–8** — *"Shall I give my firstborn for my disobedience?"*
+- [[Why Israel Was Exiled]] — **2 Kings 17:17** — *They caused their sons and their daughters to pass through the fire*
 
 ## Analysis
 
@@ -237,3 +238,12 @@ the same or a rite short of death is not settled here, as above. The table row f
 [[Ahaz King of Judah]]. Source: stored WEB Deuteronomy 18:10; 2 Kings 3:27; 16:3; 17:17; 21:6; 23:10. WEB 2 Chronicles
 28:3; 33:6; Ezekiel 20:31 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-13.
+
+### 2 Kings 17:17 now ingested — the people
+
+In [[Why Israel Was Exiled]] the practice is charged for the first time against a people, not a king: *They caused their
+sons and their daughters to pass through the fire, used divination and enchantments* (17:17). The three together are
+Deuteronomy 18:10's list; *qesem* and *nāḥaš* stand together in the WLC only there and here. *Daughters* are named with
+sons, as in Deuteronomy 18:10 and 12:31. Kings had said it only of Ahaz before (16:3); it will say it of Manasseh
+(21:6). Source: stored WEB Deuteronomy 12:31; 18:10; 2 Kings 16:3; 17:17; 21:6. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-13.

@@ -157,6 +157,13 @@ king's or a prophet's. See [[Athaliah Overthrown and Joash Crowned]], [[House of
 [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB 2 Kings 11:18. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *And served Baal* — 2 Kings 17:16
+
+In Kings' explanation of the fall of Samaria the service of Baal is one item among many: *made an Asherah, and worshiped
+all the army of the sky, and served Baal* (17:16). Jehu had *destroyed Baal out of Israel* (10:28); the list is the
+kingdom's whole history, not its last reign. See [[Why Israel Was Exiled]] and
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source: stored WEB 2 Kings 10:28; 17:16.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -207,6 +214,7 @@ king's or a prophet's. See [[Athaliah Overthrown and Joash Crowned]], [[House of
 - [[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]]
 - [[From One End to Another - 2 Kings 10.21 and 21.16]]
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *the house of Baal*; *Mattan the priest of Baal*.
+- [[Why Israel Was Exiled]] — 2 Kings 17:16; *served Baal*, among the reasons for the fall.
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).
