@@ -16,7 +16,7 @@ tags: [connection]
   who sits above the cherubim*.
 - **1 Chronicles 13:6** *(not yet ingested; WEB checked)* — *God Yahweh's ark that sits above the cherubim, that is
   called by the Name*.
-- **2 Kings 19:15** and **Isaiah 37:16** *(not yet ingested; WEB checked)* — Hezekiah's prayer: *Yahweh, the God of
+- [[Hezekiah's Prayer]] — **2 Kings 19:15**, and **Isaiah 37:16** *(not yet ingested; WEB checked)* — Hezekiah's prayer: *Yahweh, the God of
   Israel, who sit above the cherubim, you are the God, even you alone, of all the kingdoms of the earth*.
 - [[David's Song of Deliverance]] — **2 Samuel 22:11** — *He rode on a cherub, and flew* (*wayyirkaḇ ʿal-kərûḇ*). Stored WEB.
 - **Psalm 80:1** and **99:1** *(not yet ingested; WEB checked)* — *you who sit above the cherubim, shine out*; *Yahweh
@@ -68,3 +68,12 @@ overlaid with gold, *each ten cubits high*, stand side by side in the twenty-cub
 touching the walls and their inner wings touching *in the middle of the house* (6:23–28). The ark, with its own two
 cherubim, will be brought *under the cherubim's wings* (8:6). The phrase *who sits above the cherubim* is not used in
 1 Kings 6. See [[The Building of the Temple]] and [[Cherubim]]. Source: stored WEB 1 Kings 6:23–28; 8:6.
+
+### 2 Kings 19:15 now ingested
+
+The title's last use in the Former Prophets is in a king's prayer, inside the house where the ark stands, and not on
+an ark carried out. At Aphek the elders brought the ark *that it may come among us, and save us* (1 Samuel 4:3), and
+it was taken. Hezekiah brings a letter to the ark's room instead, and asks the one who sits above the cherubim to *save
+us* (19:19). Kings has *Yahweh, the God of Israel*; Isaiah 37:16 has *Yahweh of Armies, the God of Israel*, the full
+form of 1 Samuel 4:4 and 2 Samuel 6:2. See [[Hezekiah's Prayer]]. Source: stored WEB 1 Samuel 4:3–4; 2 Samuel 6:2; 2 Kings 19:14–19. WEB Isaiah 37:16 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

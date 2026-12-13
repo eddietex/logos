@@ -9,10 +9,12 @@ tags: [connection]
 
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:13–37** — the cities taken; the submission and tribute; the Rabshakeh at the conduit; the two speeches; silence and torn clothes
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–7** — sackcloth and the temple; the embassy to Isaiah; *Don't be afraid*; the spirit, the news, and the sword
-- **2 Kings 19:8–20:19** *(not yet ingested; stored WEB)* — the letter and the prayer; Isaiah's answer and the angel; the illness and the sign; the envoys from Babylon
+- [[Hezekiah's Prayer]] — **2 Kings 19:8–19** — the Rabshakeh's return; Tirhakah; the letter; the letter spread before Yahweh; the prayer
+- **2 Kings 19:20–20:19** *(not yet ingested; stored WEB)* — Isaiah's answer and the angel; the illness and the sign; the envoys from Babylon
 - **Isaiah 36:1–22** *(not yet ingested; WEB checked)* — the same scene, without the submission and tribute
 - **Isaiah 37:1–7** *(not yet ingested; WEB checked)* — the same scene
-- **Isaiah 37:8–39:8** *(not yet ingested)* — the rest of the account, with Hezekiah's psalm in his illness (38:9–20), which Kings does not have
+- **Isaiah 37:8–20** *(not yet ingested; WEB checked)* — the letter and the prayer
+- **Isaiah 37:21–39:8** *(not yet ingested)* — the rest of the account, with Hezekiah's psalm in his illness (38:9–20), which Kings does not have
 
 ## Analysis
 
@@ -56,6 +58,29 @@ few spellings and particles.
 submission and tribute of 2 Kings 18:14–16 were. See [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7.
 WEB Isaiah 37:1–7 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-13, compared word by word.
+
+### The letter and the prayer — 2 Kings 19:8–19 and Isaiah 37:8–20
+
+More small differences than in 19:1–7, and still none of substance.
+
+| | 2 Kings 19:8–19 | Isaiah 37:8–20 |
+|---|---|---|
+| The second message | *he sent messengers again*, *wayyāšāḇ wayyišlaḥ* (19:9) | *when he heard it, he sent*, *wayyišmaʿ wayyišlaḥ* (37:9) |
+| Tirhakah's report | *Behold, he has come out* (19:9) | without *Behold* (37:9) |
+| *My fathers have destroyed* | *šiḥăṯû* (19:12) | *hišḥîṯû* (37:12) |
+| *Where is* | *ʾayyô* (19:13) | *ʾayyê* (37:13) |
+| The letter | *read them*, plural (19:14) | *read it*, singular (37:14) |
+| The prayer begins | *prayed before Yahweh, and said* (19:15) | *prayed to Yahweh, saying* (37:15) |
+| The title | *Yahweh, the God of Israel, who sit above the cherubim* (19:15) | *Yahweh of Armies, the God of Israel* (37:16) |
+| Sennacherib's words | *the words of Sennacherib, which he has sent* (19:16) | *all the words of Sennacherib, who has sent* (37:17) |
+| Laid waste | *the nations and their lands* (19:17) | *all the countries and their land* (37:18) |
+| The request | *save us, I beg you*, with *nāʾ* (19:19) | *save us*, without it (37:20) |
+| The end | *that you, Yahweh, are God alone* (19:19) | *that you are Yahweh, even you only* (37:20) |
+
+**What it means.** Isaiah's *Yahweh of Armies* is the full form of the ark's title in 1 Samuel 4:4 and 2 Samuel 6:2;
+Kings has the shorter. At the end, Isaiah's kingdoms are to know the name, Kings' that Yahweh is God. See
+[[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13., compared word by word.
 
 ## Significance
 

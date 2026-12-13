@@ -791,6 +791,15 @@ inciting Ahab (1 Kings 21:25). The speaker who calls the king a deceiver offers 
 own land*, *until I come and take you away* (18:31–32). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2
 Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Don't let your God … deceive you* — 2 Kings 19:10
+
+The Rabshakeh said *Don't let Hezekiah deceive you* to the people (18:29). The letter says *Don't let your God … deceive
+you* to the king (19:10). The charge of deception moves from the king to God, and the promise said to deceive is the
+same, *Jerusalem will not be given into the hand of the king of Assyria* (18:30; 19:10). In Chronicles the people are
+told *don't let Hezekiah deceive you* (2 Chronicles 32:15). See [[Hezekiah's Prayer]].
+Source: stored WEB 2 Kings 18:29–30; 19:10. WEB Isaiah 37:10; 2 Chronicles 32:15 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -1072,6 +1081,7 @@ Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 14; *Go, tell him, "You will surely recover"*; *He told me that you would surely recover*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:19; *But Jehu did deceptively, intending to destroy the worshipers of Baal*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:29–32; *Don't let Hezekiah deceive you*; *when he persuades you*.
+- [[Hezekiah's Prayer]] — 2 Kings 19:10; the charge of deception made against God.
 
 ## Related themes
 

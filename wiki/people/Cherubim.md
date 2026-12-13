@@ -125,6 +125,16 @@ cherubim (6:23–28), whose wings reached from wall to wall; under them the ark 
 mercy seat (Exodus 25:18–20). Two pairs, one over the other. See [[The Ark Brought into the Temple]]. Source: stored WEB Exodus 25:18–20; 1 Kings
 6:23–28; 8:6–7.
 
+### *Who sit above the cherubim* — 2 Kings 19:15
+
+The title of 1 Samuel 4:4 and 2 Samuel 6:2 opens Hezekiah's prayer: *Yahweh, the God of Israel, who sit above the
+cherubim* (19:15). In Samuel it was said of the ark carried out to battle and lost, and of the ark brought up to
+Jerusalem; here a king says it in the house where the ark stands under the cherubim of 1 Kings 6:23–28 and 8:6–7, with
+no ark carried out. Isaiah 37:16 reads *Yahweh of Armies*, as Samuel does. See [[Hezekiah's Prayer]] and
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]. Source: stored WEB 1 Samuel 4:4;
+2 Samuel 6:2; 1 Kings 6:23–28; 8:6–7; 2 Kings 19:15. WEB Isaiah 37:16 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Figures made on the curtains and inner veil (36:8, 35).
@@ -170,6 +180,7 @@ mercy seat (Exodus 25:18–20). Two pairs, one over the other. See [[The Ark Bro
   trees and open flowers.
 - [[Hiram's Bronze Work]] — 1 Kings 7:29, 36; on the bronze bases, with lions, oxen, and palm trees.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:6–7; Solomon's cherubim cover the ark and its poles.
+- [[Hezekiah's Prayer]] — 2 Kings 19:15; *who sit above the cherubim*
 
 ## Related people
 

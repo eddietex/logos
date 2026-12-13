@@ -19,10 +19,15 @@ Damascus and Hamath (Ezekiel 47:16); both are reported, not adopted. The *Sephar
 Source: stored WEB 2 Kings 17:24, 31; 18:34; 19:13. WEB Isaiah 36:19; 37:13; Ezekiel 47:16 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+**2 Kings 19:13, now ingested.** *The king of the city of Sepharvaim* (19:13): of the five names in the list it alone
+is called *ʿîr*, *a city*. Its people's gods in Samaria (17:31) and its own gods (18:34) are joined now by its king, all
+cited as gone. See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 17:31; 18:34; 19:13. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 31
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Where are the gods of Sepharvaim?*
-- *(Not yet ingested)* 2 Kings 19:13 — its king, in Assyria's message
+- [[Hezekiah's Prayer]] — 2 Kings 19:13; *the king of the city of Sepharvaim*, in Assyria's letter
 
 ## Related places
 - [[Babel]], [[Cuthah]], [[Avva]], and [[Hamath]] — the other places of 17:24
@@ -33,3 +38,4 @@ Source: stored WEB 2 Kings 17:24, 31; 18:34; 19:13. WEB Isaiah 36:19; 37:13; Eze
 - Men from Sepharvaim are settled in the cities of Samaria, and burn their children to Adrammelech and Anammelech —
   2 Kings 17:24, 31, [[The Resettlement of Samaria]]
 - Its gods named among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]
+- Its king named among those that are gone — 2 Kings 19:13, [[Hezekiah's Prayer]]

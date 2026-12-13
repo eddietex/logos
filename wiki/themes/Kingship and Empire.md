@@ -1898,6 +1898,16 @@ treasuries (18:14–16). The empire's herald speaks in the prophet's form, *Thus
 household, scribe, and recorder (18:18). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Where is the king of Hamath?* — 2 Kings 19:8–19
+
+The letter is an empire's argument from its record: *what the kings of Assyria have done to all lands*, *my fathers*,
+and kings who are gone, *Where is the king of Hamath, the king of Arpad …?* (19:11–13). A third king appears at the
+edge, *Tirhakah king of Ethiopia* (19:9). Hezekiah's prayer sets all of them under one claim, Yahweh God *alone, of all
+the kingdoms of the earth* (19:15). His father had asked the king of Assyria to save him (16:7); he asks Yahweh to save
+him from the king of Assyria (19:19). See [[Hezekiah's Prayer]] and [[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]].
+Source: stored WEB 2 Kings 16:7; 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2292,6 +2302,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Why Israel Was Exiled]] — 2 Kings 17:21; the kingdom torn from David's house, told as the cause of its end.
 - [[Hezekiah King of Judah]] — 2 Kings 18:1–8; the last synchronism; David's full measure; none like him; rebellion against Assyria.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–19; *I have offended you*; the tribute; *the great king, the king of Assyria*.
+- [[Hezekiah's Prayer]] — 2 Kings 19:8–19; the kings of Assyria, the kings that are gone, and *all the kingdoms of the earth*.
 
 ## Related themes
 

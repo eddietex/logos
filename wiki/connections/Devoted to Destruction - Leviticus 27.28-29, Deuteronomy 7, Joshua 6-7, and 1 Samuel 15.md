@@ -263,3 +263,13 @@ resolve it. *Šillaḥtā*, *you let go*, takes up the last word of the treaty s
 (20:34). See [[A Prophet Condemns Ahab]] and [[Agag]]. Source: stored WEB Deuteronomy 7:2; 1 Samuel 15:3, 19; 28:18;
 1 Kings 20:13, 28, 34–42. WEB Isaiah 34:5 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-12.
+
+### 2 Kings 19:11 — the ban in Assyria's mouth
+
+*Behold, you have heard what the kings of Assyria have done to all lands, by destroying them utterly*, *ləhaḥărîmām*
+(19:11). In Kings *ḥāram* is at 1 Kings 9:21, the peoples Israel *were not able utterly to destroy*, and here only. The
+Assyrian's use of it is also at Isaiah 37:11 and 2 Chronicles 32:14, *the gods of those nations which my fathers utterly
+destroyed*. The word that named Israel's war at Jericho and against Amalek names Assyria's conquests, in a letter that
+says Judah will be next. Hezekiah's prayer grants the record and says what it proves: the gods were *no gods* (19:18).
+See [[Hezekiah's Prayer]]. Source: stored WEB 1 Kings 9:21; 2 Kings 19:11, 18. WEB Isaiah 37:11; 2 Chronicles 32:14 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

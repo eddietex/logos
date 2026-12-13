@@ -444,6 +444,18 @@ verses. Twice he says *Yahweh your God* to the prophet (19:4). See [[Hezekiah Se
 [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]]. Source: stored WEB 1 Samuel 17:26, 36; 2 Kings 18:33–35;
 19:1–7, 16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Who sit above the cherubim … Yahweh our God* — 2 Kings 19:15–19
+
+Hezekiah's prayer opens with the ark's title, *Yahweh, the God of Israel, who sit above the cherubim* (19:15), in the
+WLC in seven verses; Isaiah 37:16 adds *of Armies*, as 1 Samuel 4:4 and 2 Samuel 6:2 have it. *You are the God*,
+*ʾattâ-hûʾ hāʾĕlōhîm*, is David's in 2 Samuel 7:28, and in the WLC in those four verses only (with 1 Chronicles 17:26
+and Isaiah 37:16). He keeps *the living God* (19:16), and where he said *Yahweh your God* to the prophet (19:4), he says
+*Yahweh our God* to God (19:19), the phrase the Rabshakeh had put in Judah's mouth (18:22). The letter he answers calls
+Yahweh only *your God in whom you trust* (19:10). See [[Hezekiah's Prayer]] and
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]].
+Source: stored WEB 1 Samuel 4:4; 2 Samuel 6:2; 7:28; 2 Kings 18:22; 19:1–19. WEB Isaiah 37:16; 1 Chronicles 17:26 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -701,6 +713,7 @@ verses. Twice he says *Yahweh your God* to the prophet (19:4). See [[Hezekiah Se
   of Israel*; *Yahweh, he is God!*
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:13, 28; *you will know that I am Yahweh*; *Yahweh is a god of the hills*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *to defy the living God*, *ʾĕlōhîm ḥay*; *Yahweh your God*.
+- [[Hezekiah's Prayer]] — 2 Kings 19:15–19; *who sit above the cherubim*; *you are the God, even you alone*; *Yahweh our God*.
 
 ## Related themes
 

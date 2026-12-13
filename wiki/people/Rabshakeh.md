@@ -24,7 +24,7 @@ one man. It is commonly read as the Assyrian title *rab šāqê*, *chief cupbear
 versions, renders it as a name. The page is unqualified, following the decision recorded on [[The Chief Cupbearer]]: no
 other holder of the title is in Scripture, so no collision is foreseeable. Isaiah's copy sends him alone, without Tartan
 and Rabsaris (Isaiah 36:2). Chronicles does not name him: *Sennacherib king of Assyria sent his servants to Jerusalem*
-(2 Chronicles 32:9). He returns to the king at Libnah (19:8; not yet ingested). Source: stored WEB 2 Kings 18:13–37;
+(2 Chronicles 32:9). He returns to the king at Libnah (19:8). Source: stored WEB 2 Kings 18:13–37;
 19:1–37. WEB Isaiah 36:1–22; 2 Chronicles 32:1–23 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
@@ -36,10 +36,19 @@ which Yahweh *has heard* (19:4), and Isaiah's oracle calls him and his company *
 blasphemed me* (19:6). See [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *So Rabshakeh returned* — 2 Kings 19:8
+
+He goes back to his master and finds him *warring against Libnah; for he had heard that he had departed from Lachish*
+(19:8), and is not named again in Kings. *Wayyāšāḇ*, *returned*, is the verb of the oracle a verse earlier, *he will
+… return to his own land* (19:7): the envoy returns, but to the king, not to Assyria. His argument outlives him: the
+letter that follows repeats *deceive*, *trust*, *deliver*, and the list of cities, now addressed to Hezekiah and with
+God as the deceiver (19:10–13). See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 18:17–37; 19:7–13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - Speaks for the king of Assyria at the conduit of the upper pool, to the officials and then to the wall — 2 Kings 18:17–37, [[Sennacherib Threatens Jerusalem]]
 - His words named as defiance of *the living God* and blasphemy — 2 Kings 19:4–6, [[Hezekiah Sends to Isaiah]]
-- 2 Kings 19:8 *(not yet ingested)* — he returns to the king at Libnah
+- Returns to the king at Libnah — 2 Kings 19:8, [[Hezekiah's Prayer]]
 
 ## Appears in
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:17–37
@@ -50,6 +59,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]]
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4, 6
 - [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]]
+- [[Hezekiah's Prayer]] — 2 Kings 19:8; his return to Libnah
 
 ## Related people
 - [[Sennacherib]] — his king (18:17)

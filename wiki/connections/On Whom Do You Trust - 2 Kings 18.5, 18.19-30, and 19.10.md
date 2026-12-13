@@ -10,7 +10,7 @@ tags: [connection]
 - [[Hezekiah King of Judah]] — **2 Kings 18:5** — the narrator: *He trusted in Yahweh, the God of Israel; so that after him was no one like him among all the kings of Judah, nor among them that were before him.*
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:19–24** — the Rabshakeh: *What confidence is this in which you trust? … Now on whom do you trust, that you have rebelled against me? … you trust in the staff of this bruised reed, even in Egypt … But if you tell me, "We trust in Yahweh our God;" isn't that he whose high places and whose altars Hezekiah has taken away …?*
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:30** — *Don't let Hezekiah make you trust in Yahweh, saying, "Yahweh will surely deliver us."*
-- **2 Kings 19:10** *(not yet ingested; stored WEB)* — Sennacherib's message: *Don't let your God in whom you trust deceive you.*
+- [[Hezekiah's Prayer]] — **2 Kings 19:10** — Sennacherib's message: *Don't let your God in whom you trust deceive you.*
 - **Isaiah 36:4–7, 15; 37:10** *(not yet ingested; 36:4–7 WEB checked)* — the same speeches in Isaiah's copy
 - **Jeremiah 17:5–7** *(not yet ingested; WEB checked)* — *Cursed is the man who trusts in man … and whose heart departs from Yahweh … Blessed is the man who trusts in Yahweh.*
 
@@ -67,3 +67,13 @@ Sources: stored WEB 2 Kings 18:4–7, 19–30; 19:10, 32–37. WEB Isaiah 36:4�
 bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13: lemma 982 in 117 verses, in Kings only 2 Kings 18:5, 19, 20, 21, 22, 24, 30; 19:10; lemma 986 only 2 Kings
 18:19; Ecclesiastes 9:4; Isaiah 36:4; lemmas 982 and 3068 in forty-four verses.
+
+### 2 Kings 19:10 now ingested
+
+The last *trust* of the Assyrian crisis is in a letter to the king: *Don't let your God in whom you trust deceive you,
+saying, Jerusalem will not be given into the hand of the king of Assyria* (19:10). Lemmas 5377 and 982 together are in
+the WLC only here and Isaiah 37:10. The Rabshakeh had warned the people against Hezekiah (18:29–30); the letter warns
+Hezekiah against God, and gives God the promise it had given Hezekiah. Kings gives Hezekiah no reply to the letter. He
+answers in the prayer that follows, asking Yahweh to *save us … that all the kingdoms of the earth may know* (19:19).
+See [[Hezekiah's Prayer]] and [[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]]. Source: stored WEB 2 Kings 18:29–30; 19:8–19. WEB Isaiah 37:10 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -470,6 +470,15 @@ is left*, *that is found* (19:4), is Jerusalem after *all the fortified cities o
 [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Jerusalem will not be given into the hand of the king of Assyria* — 2 Kings 19:10–19
+
+The letter attributes to Hezekiah's God the promise the Rabshakeh had attributed to Hezekiah, *this city shall not be
+given into the hand of the king of Assyria* (18:30; 19:10). The king *went up to Yahweh's house* a second time (19:1,
+14), spread the letter there, and prayed, as Solomon had asked that prayer made in and toward the house should be heard
+(1 Kings 8:29–30). See [[Hezekiah's Prayer]] and [[Toward This Place - 1 Kings 8.29-48, Jonah 2.4-7, and Daniel 6.10]].
+Source: stored WEB 2 Kings 1 Kings 8:29–30; 2 Kings 18:30; 19:1–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -564,6 +573,7 @@ is left*, *that is found* (19:4), is Jerusalem after *all the fortified cities o
 - [[Hezekiah King of Judah]] — 2 Kings 18:2; Hezekiah reigns twenty-nine years
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:17–37; the army at the conduit; *this altar in Jerusalem*; *that Yahweh should deliver Jerusalem*
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–4; *went into Yahweh's house*; *the remnant that is left*
+- [[Hezekiah's Prayer]] — 2 Kings 19:10, 14; *Jerusalem will not be given*; the letter spread in Yahweh's house
 
 ## Related places
 
@@ -646,3 +656,4 @@ is left*, *that is found* (19:4), is Jerusalem after *all the fortified cities o
 - Besieged by Rezin and Pekah, who *could not overcome* Ahaz — 2 Kings 16:5, [[Ahaz King of Judah]]
 - The Rabshakeh speaks to Hezekiah's officials and to the people on the wall, who answer not a word — 2 Kings 18:17–37, [[Sennacherib Threatens Jerusalem]]
 - Hezekiah in sackcloth goes into Yahweh's house and sends to Isaiah — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
+- Hezekiah spreads Sennacherib's letter before Yahweh in the temple and prays — 2 Kings 19:14–19, [[Hezekiah's Prayer]]

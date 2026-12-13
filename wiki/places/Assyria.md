@@ -116,6 +116,15 @@ to fall by the sword in his own land* (19:7). The Rabshakeh had promised Judah *
 See [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *What the kings of Assyria have done to all lands* — 2 Kings 19:8–19
+
+The letter states the empire's case: *you have heard what the kings of Assyria have done to all lands, by destroying
+them utterly* (19:11), with *ḥāram*, the verb of the ban; the peoples *my fathers have destroyed*, Gozan, Haran, Rezeph,
+and the children of Eden in Telassar (19:12); and the kings that are gone (19:13). Hezekiah's prayer grants it, *Truly,
+Yahweh, the kings of Assyria have laid waste the nations and their lands*, and reads it otherwise: the gods they burned
+*were no gods* (19:17–18). See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -135,6 +144,7 @@ files, 2026-12-13.
 - [[Hezekiah King of Judah]] — 2 Kings 18:7, 9–11; the rebellion; Samaria taken and Israel carried away
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37; Sennacherib's campaign; *the great king, the king of Assyria*
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *his own land*
+- [[Hezekiah's Prayer]] — 2 Kings 19:11–17; *what the kings of Assyria have done*; *Truly, Yahweh*
 
 ## Related places
 
@@ -147,6 +157,7 @@ files, 2026-12-13.
   political life
 - [[Kir]] — where its king carried the people of Damascus (2 Kings 16:9)
 - [[Halah]], [[Habor]], [[Gozan]], and [[Media]] — where its king settled Israel (2 Kings 17:6)
+- [[Rezeph]] and [[Telassar]] — destroyed by its kings (2 Kings 19:12)
 
 ## Events here
 

@@ -95,6 +95,13 @@ whose men *made Ashima* in Samaria (17:30) is cited as one whose gods did not de
 Source: stored WEB 2 Kings 18:13–37. WEB Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Where is the king of Hamath?* — 2 Kings 19:13
+
+The letter repeats the list of 18:34 with *king* for *gods*: *Where is the king of Hamath, the king of Arpad, and the king of the city of Sepharvaim, of Hena, and Ivvah?* (19:13).
+In the Hebrew *ʾayyê ʾĕlōhê* becomes *ʾayyô meleḵ*. Hamath stands first in both lists. See [[Hezekiah's Prayer]].
+Source: stored WEB 2 Kings 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25, 28; the north end of the restored border; *Hamath, which had belonged to
   Judah*, recovered.
@@ -108,6 +115,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The Twelve Spies]] — Numbers 13:21; *the entrance of Hamath*
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; settlers from Hamath; *the men of Hamath made Ashima*
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Where are the gods of Hamath, and of Arpad?*
+- [[Hezekiah's Prayer]] — 2 Kings 19:13; *Where is the king of Hamath?*
 
 ## Related places
 
@@ -125,3 +133,4 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
   [[Jeroboam the Son of Joash]]
 - Its men are settled in the cities of Samaria, and make Ashima — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]
 - Its gods named first among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]
+- Its king named among those that are gone — 2 Kings 19:13, [[Hezekiah's Prayer]]

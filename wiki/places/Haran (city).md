@@ -52,6 +52,13 @@ So the line that received the promise takes its wives, for three generations, fr
 stayed at the place the journey stopped. Deuteronomy 26:5 keeps the memory in Israel's own confession:
 *"My father was a Syrian ready to perish."*
 
+### *Gozan, Haran, Rezeph* — 2 Kings 19:12
+
+The city where Terah and Abram *came … and lived* (Genesis 11:31), and which Abram left at Yahweh's word (12:4), is
+named in Sennacherib's letter among the peoples *my fathers have destroyed*, whose gods did not deliver them (19:12).
+Kings makes no comment on the name; the reader of Genesis knows it. See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 11:31; 12:4; 2 Kings 19:12. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[From Shem to Abram]] — Genesis 11:31–32; where the journey to Canaan stops and Terah dies
@@ -74,6 +81,7 @@ stayed at the place the journey stopped. Deuteronomy 26:5 keeps the memory in Is
   land of the children of the east*. The next question settles it: *"Do you know Laban?"* *"We know
   him."* **The town that Abraham was called out of and Rebekah was fetched from is, for the next
   twenty years, simply where Jacob lives**
+- [[Hezekiah's Prayer]] — 2 Kings 19:12; among the peoples Sennacherib's fathers destroyed
 
 ## Related places
 
@@ -84,6 +92,7 @@ stayed at the place the journey stopped. Deuteronomy 26:5 keeps the memory in Is
 - [[Assyria]] — the empire whose last capital it became
 - [[Nineveh]] — the Assyrian capital whose fall in 612 BC left Haran holding the remnant
 - [[Shechem (city)]] — four hundred miles south-west, and the first place Abram stops after leaving here
+- [[Gozan]], [[Rezeph]], and [[Telassar]] — named with it in Sennacherib's letter (2 Kings 19:12)
 
 ## Events here
 
@@ -94,3 +103,4 @@ stayed at the place the journey stopped. Deuteronomy 26:5 keeps the memory in Is
   [[A Wife for Isaac]]
 - Jacob is sent there to escape Esau's threat — Genesis 27:43, [[The Stolen Blessing]]
 - Jacob serves Laban twenty years and marries Leah and Rachel — Genesis 29–31 *(not yet ingested)*
+- Named among the peoples Assyria's kings destroyed — 2 Kings 19:12, [[Hezekiah's Prayer]]

@@ -967,6 +967,16 @@ Damascus, where the tabernacle's had come from the mountain (Exodus 25:9, 40). S
 [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB Exodus
 25:9, 40; 1 Kings 7:23–39; 2 Kings 16:8–18.
 
+### *He went up to Yahweh's house, and spread it before Yahweh* — 2 Kings 19:14–15
+
+Hezekiah goes into the house twice in the chapter, in sackcloth (19:1) and with the letter (19:14). The second time he
+prays there, and addresses Yahweh as the one *who sit above the cherubim* (19:15), the title of the ark, now inside
+the house under Solomon's cherubim (1 Kings 6:23–28; 8:6–7). The house serves the purpose Solomon asked of it, a place
+toward which, and in which, a king in danger prays (1 Kings 8:29–30, 44–45). See [[Hezekiah's Prayer]] and
+[[Toward This Place - 1 Kings 8.29-48, Jonah 2.4-7, and Daniel 6.10]].
+Source: stored WEB 1 Kings 6:23–28; 8:6–7, 29–30, 44–45; 2 Kings 19:1, 14–15. WEB Isaiah 37:14–16 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1152,6 +1162,7 @@ Damascus, where the tabernacle's had come from the mountain (Exodus 25:9, 40). S
 - [[Amaziah King of Judah]] — 2 Kings 14:14; the vessels of Yahweh's house taken to Samaria.
 - [[Jotham King of Judah]] — 2 Kings 15:35; *He built the upper gate of Yahweh's house*.
 - [[Ahaz King of Judah]] — 2 Kings 16:8, 10–18; the treasuries; the altar from Damascus; the bronze altar moved; the bases and the sea.
+- [[Hezekiah's Prayer]] — 2 Kings 19:14–15; the letter spread in Yahweh's house; *who sit above the cherubim*.
 
 ## Related themes
 

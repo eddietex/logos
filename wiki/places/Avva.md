@@ -21,7 +21,7 @@ Source: stored WEB Joshua 13:3; 2 Kings 17:24, 31; 18:34; 19:13. WEB Isaiah 37:1
 ## Appears in
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 31
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Ivvah*, among the cities whose gods did not deliver them
-- *(Not yet ingested)* 2 Kings 19:13 — *Ivvah* again, in the king of Assyria's message
+- [[Hezekiah's Prayer]] — 2 Kings 19:13; *Ivvah* again, in the king of Assyria's letter
 
 ## Related places
 - [[Babel]], [[Cuthah]], [[Hamath]], and [[Sepharvaim]] — the other places of 17:24
@@ -32,3 +32,4 @@ Source: stored WEB Joshua 13:3; 2 Kings 17:24, 31; 18:34; 19:13. WEB Isaiah 37:1
 - Men from Avva are settled in the cities of Samaria, and make Nibhaz and Tartak — 2 Kings 17:24, 31,
   [[The Resettlement of Samaria]]
 - As *Ivvah*, its gods named among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]
+- As *Ivvah*, named again in the letter, *Where is the king … of Ivvah?* — 2 Kings 19:13, [[Hezekiah's Prayer]]

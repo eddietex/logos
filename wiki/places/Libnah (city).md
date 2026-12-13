@@ -35,6 +35,13 @@ mother of Jehoahaz and Zedekiah, is *of Libnah* (23:31; 24:18). See [[Jehoram Ki
 [[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]. Source: stored WEB Joshua 15:42; 21:13; 2 Kings 8:22; 19:8;
 23:31; 24:18. WEB 2 Chronicles 21:10 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *Warring against Libnah* — 2 Kings 19:8
+
+The Rabshakeh *found the king of Assyria warring against Libnah; for he had heard that he had departed from Lachish*
+(19:8). The city that *revolted at the same time* as Edom in Jehoram's day (8:22) is a city of Judah again, under
+Assyrian attack. Kings does not say whether it fell. See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 8:22; 19:8. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -42,12 +49,15 @@ mother of Jehoahaz and Zedekiah, is *of Libnah* (23:31; 24:18). See [[Jehoram Ki
 - [[The Southern Cities Taken]] — Joshua 10:28–43.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[Jehoram King of Judah]] — 2 Kings 8:22; *Then Libnah revolted at the same time*.
+- [[Hezekiah's Prayer]] — 2 Kings 19:8; the king of Assyria fighting against it.
 
 ## Related places
 - [[Makkedah]]
 - [[Edom]] — revolts in the same season (2 Kings 8:20–22)
+- [[Lachish]] — which the king of Assyria left for it (2 Kings 19:8)
 
 ## Events here
 - [[The Southern Cities Taken]] — The city attacked after Makkedah and before Lachish (29–31). Yahweh delivers it and its unnamed king; Israel kills its inhabitants. It is kept distinct from [[Libnah (wilderness camp)]] in Numbers 33, since this passage does not identify the two.
 - Its king counted (12:15).
 - Revolts from Judah in Jehoram's reign — 2 Kings 8:22, [[Jehoram King of Judah]].
+- The king of Assyria fights against it — 2 Kings 19:8, [[Hezekiah's Prayer]].

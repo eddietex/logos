@@ -12,7 +12,7 @@ tags: [connection]
 - **2 Chronicles 20:5–9** *(not yet ingested; WEB checked)* — Jehoshaphat in Yahweh's house: *we will stand before
   this house, and before you (for your name is in this house), and cry to you in our affliction, and you will hear and
   save*
-- **2 Kings 19:15–19** *(not yet ingested; WEB checked)* — Hezekiah's prayer in the house: *Open your eyes, Yahweh,
+- [[Hezekiah's Prayer]] — **2 Kings 19:14–19** — Hezekiah's prayer in the house: *Open your eyes, Yahweh,
   and see … that all the kingdoms of the earth may know that you, Yahweh, are God alone*
 - **Jonah 2:4, 7** *(not yet ingested; WEB checked)* — *yet I will look again toward your holy temple*; *My prayer
   came in to you, into your holy temple*
@@ -68,3 +68,15 @@ of the thread, not as a reading of 1 Kings 8.
 
 Sources: stored WEB 1 Kings 8:22–60. 2 Chronicles 20:5–9; 2 Kings 19:15–19; Jonah 2:4, 7; Daniel 6:10; John 4:21–23
 checked at bible-api.com (`translation=web`), 2026-12-10; not stored.
+
+### 2 Kings 19:14–19 now ingested
+
+Hezekiah's prayer is the case Solomon's prayer provided for: a king in war, praying in the house (1 Kings 8:44–45).
+Three things in it are Solomon's. The gesture: Solomon *spread out his hands toward heaven* before the altar (8:22, 54);
+Hezekiah *spread* the letter *before Yahweh* (19:14) — lemmas 6566, 6440, and 3068 together in the WLC in five verses,
+those two, 2 Chronicles 6:12, and here and Isaiah 37:14. The eyes: *that your eyes may be open toward this house*
+(8:29, 52); *Open your eyes, Yahweh, and see* (19:16). The purpose: *that all the peoples of the earth may know that
+Yahweh himself is God. There is no one else* (8:60); *that all the kingdoms of the earth may know that you, Yahweh, are
+God alone* (19:19). Kings does not cite the dedication; the three correspondences are the wiki's. See
+[[Hezekiah's Prayer]]. Source: stored WEB 1 Kings 8:22–60; 2 Kings 19:14–19. WEB Isaiah 37:14–20; 2 Chronicles 6:12 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

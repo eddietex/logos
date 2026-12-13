@@ -46,11 +46,18 @@ for the choice. It appears next as the camp from which Sennacherib sends to Heze
 
 Sennacherib is at Lachish when Hezekiah sends his submission, *I have offended you* (18:14), and the army and the three
 officers are sent *from Lachish* to Jerusalem (18:17). Kings does not tell its siege; the Rabshakeh will find the king
-gone from it to Libnah (19:8; not yet ingested), and Chronicles has him *before Lachish, and all his power with him* (2
+gone from it to Libnah (19:8), and Chronicles has him *before Lachish, and all his power with him* (2
 Chronicles 32:9). **Outside the text.** Reliefs of the siege and capture of Lachish decorated Sennacherib's palace at
 Nineveh; reported, not adopted. See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37. WEB Isaiah
 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
+
+### *He had departed from Lachish* — 2 Kings 19:8
+
+The Rabshakeh comes back to find the king gone: *he had heard that he had departed from Lachish* (19:8). That is the
+last time Kings names the city. *Lāḵîš* is in Kings at 14:19; 18:14, 17; 19:8 only. Whether it was taken, Kings does
+not say. See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 14:19; 18:14, 17; 19:8. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Appears in
 
@@ -63,6 +70,7 @@ Nineveh; reported, not adopted. See [[Sennacherib Threatens Jerusalem]]. Source:
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[Amaziah King of Judah]] — 2 Kings 14:19; Amaziah flees there and is killed.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:14, 17; Sennacherib's headquarters, where Hezekiah's submission is sent
+- [[Hezekiah's Prayer]] — 2 Kings 19:8; *he had departed from Lachish*.
 
 ## Related places
 

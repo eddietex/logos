@@ -15,7 +15,8 @@ tags: [connection]
   WEB)
 - [[The Blinded Arameans]] — **2 Kings 6:17, 20** — *Yahweh, please open his eyes, that he may see*; *Yahweh, open these
   men's eyes, that they may see* (stored WEB)
-- **2 Kings 19:16** *(not yet ingested; stored WEB)* — Hezekiah: *Open your eyes, Yahweh, and see.*
+- [[Hezekiah's Prayer]] — **2 Kings 19:16** — Hezekiah: *Incline your ear, Yahweh, and hear. Open your eyes, Yahweh, and see.*
+- **Daniel 9:18** *(not yet ingested; WEB checked)* — *My God, turn your ear, and hear. Open your eyes, and see our desolations*
 
 ## Analysis
 
@@ -49,3 +50,14 @@ of their own doing and shows them themselves; at Dothan it is asked for and show
 
 Source: stored WEB Genesis 3:5, 7; 21:15–20; 2 Kings 4:35; 6:15–20; 19:16. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-12; occurrence claims cover those files.
+
+### 2 Kings 19:16 now ingested
+
+The prayer reverses the direction of the Dothan prayer: there a man asked Yahweh to open another man's eyes (6:17, 20);
+here a king asks Yahweh to open his own, *Open your eyes, Yahweh, and see* (19:16). *Pāqaḥ* with *ʿayin* and *Yahweh*
+is in five verses: 2 Kings 6:17, 20; 19:16; Isaiah 37:17; Zechariah 12:4. *Incline the ear* and *open the eyes*
+together are in three: here, Isaiah 37:17, and Daniel 9:18. What Yahweh is asked to see is a letter and an army; two
+verses later the gods of the nations are *wood and stone*, which by Deuteronomy 4:28 *neither see, nor hear*. See
+[[Hezekiah's Prayer]] and [[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]].
+Source: stored WEB Deuteronomy 4:28; 2 Kings 6:17–20; 19:16–18. WEB Isaiah 37:17; Daniel 9:18 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -78,3 +78,14 @@ Job of their not waking (Job 14:12); Elijah's taunt on Carmel used the related *
 staff is Elisha's own, carried by his servant, and it is silent as Baal was; the answer comes when the prophet *prayed
 to Yahweh* behind a shut door (4:33). The text does not say the staff was wrong to send. See [[Gehazi]] and
 [[Shunammite's Son]]. Source: stored WEB 1 Kings 18:26–29; 2 Kings 4:20, 29–35; Job 14:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 19:16–18 — Hezekiah's prayer
+
+The contrast of Psalm 115 is made in Kings by the order of a prayer: *Incline your ear, Yahweh, and hear. Open your
+eyes, Yahweh, and see* (19:16), and then the nations' gods, *no gods, but the work of men's hands, wood and stone*
+(19:18), Deuteronomy's gods *which neither see, nor hear* (4:28). At Carmel the god who did not answer was shown up by
+the one who did (1 Kings 18:26–39); here the gods who could not deliver are in the fire, and the answer is asked of
+Yahweh, not yet given. See [[Hezekiah's Prayer]] and
+[[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]].
+Source: stored WEB Deuteronomy 4:28; 1 Kings 18:26–39; 2 Kings 19:16–18. WEB Psalm 115:4–8; Isaiah 37:17–19 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

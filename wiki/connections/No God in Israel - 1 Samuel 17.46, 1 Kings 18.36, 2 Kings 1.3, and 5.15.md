@@ -17,6 +17,7 @@ tags: [connection]
 - Compare [[The Crossing of the Sea]] — **Exodus 14:11** — *Because there were no graves in Egypt, have you taken us away
   to die in the wilderness?* (stored WEB)
 - [[Elijah Taken Up to Heaven]] — **2 Kings 2:14** — *Where is Yahweh, the God of Elijah?* (stored WEB)
+- [[Hezekiah's Prayer]] — **2 Kings 19:19** — *that all the kingdoms of the earth may know that you, Yahweh, are God alone* (stored WEB)
 
 ## Analysis
 
@@ -70,3 +71,13 @@ know*; the first of *all the earth* in Kings to say it is a Syrian. Ahaziah, a k
 were no God in Israel (1:3); a king of Israel, in 5:7, says rightly what God does and does not think of the prophet;
 the foreigner comes to Samaria and goes home knowing. See [[Naaman the Syrian]]. Source: stored WEB 1 Samuel 17:46;
 2 Kings 1:3; 5:7–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12. *Yēš* directly before *nāḇîʾ* only 2 Kings 5:8.
+
+### 2 Kings 19:19 now ingested
+
+The thread's recognition formula, last heard from Naaman, *I know that there is no God in all the earth, but in Israel*
+(5:15), is asked for by a king of Judah at the end of his prayer: *that all the kingdoms of the earth may know that
+you, Yahweh, are God alone* (19:19). Its first form in the thread was David's to Goliath, *that all the earth may know
+that there is a God in Israel* (1 Samuel 17:46), in a scene Hezekiah's crisis echoes in *to defy the living God*
+(19:4, 16). See [[Hezekiah's Prayer]] and [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]].
+Source: stored WEB 1 Samuel 17:46; 2 Kings 5:15; 19:4, 16, 19. WEB Isaiah 37:20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -289,6 +289,16 @@ is recorded on [[Finished Work, Seeing, and Blessing - Creation and the Tabernac
 Source: stored WEB Genesis 2:2, 21–22; Exodus 40:33; 1 Kings 6:5–38. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
 
+### *You have made heaven and earth* — 2 Kings 19:15
+
+Hezekiah's prayer grounds Yahweh's claim on *all the kingdoms of the earth* in creation: *You have made heaven and
+earth* (19:15), with *ʿāśâ*, the verb of Genesis 1:7, 16, 25, 31 and 2:4. The same root turns twice more in the passage:
+*what the kings of Assyria have done*, *ʿāśû* (19:11), and gods that were *the work*, *maʿăśê*, *of men's hands*
+(19:18). The pairing of the three is the wiki's reading. Nehemiah 9:6 joins *you alone* and *You have made heaven* in
+one confession. See [[Hezekiah's Prayer]].
+Source: stored WEB Genesis 1:7–2:4; 2 Kings 19:8–19. WEB Isaiah 37:16; Nehemiah 9:6 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[The Song of Hannah]] — 1 Samuel 2:8; *the pillars of the earth are Yahweh's*.
@@ -455,6 +465,7 @@ Source: stored WEB Genesis 2:2, 21–22; Exodus 40:33; 1 Kings 6:5–38. Hebrew 
 - [[Through Wisdom a House Is Built]] — Proverbs 24:3–4; The house built with creation's three gifts.
 - [[Solomon's Wisdom]] — 1 Kings 4:33; trees from cedar to hyssop; beasts, birds, creeping things, and fish.
 - [[The Building of the Temple]] — 1 Kings 6:9, 14, 18, 29, 38; *finished*; seven years; carved trees and flowers.
+- [[Hezekiah's Prayer]] — 2 Kings 19:15; *You have made heaven and earth*.
 
 ## Related themes
 

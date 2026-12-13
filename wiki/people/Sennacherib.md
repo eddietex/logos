@@ -41,10 +41,24 @@ ingested), in the house of Nisroch his god. Which *news* is meant, Tirhakah (19:
 left open. See [[Hezekiah Sends to Isaiah]] and [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]].
 Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Hear the words of Sennacherib* — 2 Kings 19:8–19
+
+He has moved from Lachish to fight *against Libnah* when the Rabshakeh comes back (19:8). Hearing that *Tirhakah king
+of Ethiopia … has come out to fight against you*, he sends messengers to Hezekiah again (19:9), and the message is a
+letter (19:14): *Don't let your God in whom you trust deceive you* (19:10); *you have heard what the kings of Assyria
+have done to all lands, by destroying them utterly*, *ləhaḥărîmām*, the verb of the ban (19:11); the peoples *my
+fathers have destroyed*, *Gozan, Haran, Rezeph, and the children of Eden who were in Telassar* (19:12); *Where is the
+king of Hamath …?* (19:13). Hezekiah's prayer is the first speech in Kings to call him by name, *Hear the words of
+Sennacherib, which he has sent to defy the living God* (19:16); the narrator named him once (18:13). He does not go
+home on hearing the report, so whether it is the *news* of 19:7 is still open. See [[Hezekiah's Prayer]] and
+[[Tirhakah]]. Source: stored WEB 2 Kings 16:7; 18:22, 29–30; 19:8–19. WEB Isaiah 37:8–20; 2 Chronicles 32:17–20 checked at
+bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - Takes the fortified cities of Judah; receives Hezekiah's submission and tribute at Lachish; sends the Rabshakeh to Jerusalem — 2 Kings 18:13–17, [[Sennacherib Threatens Jerusalem]]
 - The oracle against him: a spirit, news, the return, the sword in his own land — 2 Kings 19:7, [[Hezekiah Sends to Isaiah]]
-- 2 Kings 19:8–37; Isaiah 36–37; 2 Chronicles 32 *(not yet ingested)* — Libnah, the letter, the angel, Nineveh, and his death
+- Fights against Libnah; hears of Tirhakah; sends the letter, *Don't let your God in whom you trust deceive you*; named in Hezekiah's prayer — 2 Kings 19:8–19, [[Hezekiah's Prayer]]
+- 2 Kings 19:20–37; Isaiah 36–37; 2 Chronicles 32 *(not yet ingested)* — Isaiah's answer, the angel, Nineveh, and his death
 
 ## Appears in
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37
@@ -52,12 +66,14 @@ Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39
 - [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]
 - [[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]]
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4, 7
+- [[Hezekiah's Prayer]] — 2 Kings 19:8–19; the letter; *Hear the words of Sennacherib*
 
 ## Related people
 - [[Hezekiah]] — the king of Judah who submits and pays (18:14–16)
 - [[Rabshakeh]], [[Tartan (of Hezekiah's time)]], and [[Rabsaris (of Hezekiah's time)]] — his officers (18:17)
 - [[Shalmaneser]] and [[Tiglath Pileser]] — earlier kings of Assyria in Kings
 - [[Isaiah (person)]] — whose oracle is against him (19:7)
+- [[Tirhakah]] — *king of Ethiopia*, who *has come out to fight against you* (19:9)
 
 ## Themes associated
 - [[Kingship and Empire]] — *the great king, the king of Assyria*; the tribute (18:14, 19)

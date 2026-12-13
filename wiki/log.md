@@ -40641,3 +40641,82 @@ morphhb files, from a cached copy of the OpenScriptures download), as listed abo
 9:18; Ezekiel 20:27; 35:12; Jonah 3:6, 8; Esther 4:1; 1 Chronicles 21:16; 2 Chronicles 26:22; 32:20–22 checked at
 bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
 pages).
+
+## [2026-12-13] ingest | 2 Kings 19.8-19 — Hezekiah's Prayer
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 19:8–19.
+Created [[Hezekiah's Prayer]]. WLC checks: lemma 8640 (*Tirhakah*) only 2 Kings 19:9; Isaiah 37:9; lemmas 5377 and 982
+together only 2 Kings 19:10; Isaiah 37:10; lemma 2763 (*ḥāram*) in forty-eight verses, in Kings only 1 Kings 9:21 and
+2 Kings 19:11, with Assyria's use also at Isaiah 37:11 and 2 Chronicles 32:14; lemma 5729 (*the children of Eden*) only
+2 Kings 19:12; Isaiah 37:12; Ezekiel 27:23 (not 5731, the garden); lemmas 7530 (*Rezeph*) and 8515 (*Telassar*) each
+only 2 Kings 19:12; Isaiah 37:12; lemmas 6566, 6440, 3068 together in five verses (1 Kings 8:22, 54; 2 Chronicles 6:12;
+2 Kings 19:14; Isaiah 37:14); lemmas 3427 and 3742 in seven (1 Samuel 4:4; 2 Samuel 6:2; 1 Chronicles 13:6; 2 Kings
+19:15; Isaiah 37:16; Psalm 80:2 WLC; 99:1); *ʾattâ-hûʾ hāʾĕlōhîm* in four (2 Samuel 7:28; 1 Chronicles 17:26; 2 Kings
+19:15; Isaiah 37:16); lemmas 5186, 241, 6491, 5869 together only 2 Kings 19:16; Isaiah 37:17; Daniel 9:18; lemmas 6491,
+5869, 3068 in five (2 Kings 6:17, 20; 19:16; Isaiah 37:17; Zechariah 12:4); lemmas 4639, 3027, 6086, 68 together only
+Deuteronomy 4:28; 2 Kings 19:18; Isaiah 37:19; lemma 3467 in 2 Kings at 6:26–27; 13:5; 14:27; 16:7; 19:19, 34;
+*ʾĕlōhênû* in 2 Kings only 18:22; 19:19; lemma 5576 (*Sennacherib*) in 2 Kings at 18:13; 19:16, 20, 36; 2 Kings 19:8–19
+and Isaiah 37:8–20 compared word by word.
+
+Created: passage [[Hezekiah's Prayer]]; person [[Tirhakah]]; places [[Rezeph]] and [[Telassar]]; connections
+[[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]] (`verbal-parallel`) and
+[[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Kingship and Empire, Prayer, The
+Nations, Deception, Seeing and Being Seen, Faith, The Dwelling of God, and The Names of God extended, Creation added;
+key people Hezekiah, Sennacherib, and Rabshakeh extended, Tirhakah added; key places Libnah, Jerusalem, Lachish,
+Hamath, Assyria, Sepharvaim, and Arpad/Hena extended, Cush and Gozan/Haran/Rezeph/Telassar added); persons
+[[Hezekiah]], [[Sennacherib]], [[Rabshakeh]], [[Pharaoh (of Hezekiah's time)]], and [[Cherubim]] (a section each;
+*not yet ingested* lines split and linked); places [[Gozan]], [[Haran (city)]], [[Libnah (city)]], [[Lachish]],
+[[Cush]], [[Hamath]], [[Arpad]], [[Sepharvaim]], [[Hena]], [[Avva]], [[Jerusalem]], and [[Assyria]] (a section or
+note, appears-in, and events; *not yet ingested* lines linked); themes [[Prayer]], [[Idolatry]], [[The Names of God]],
+[[The Nations]], [[Faith]], [[Deception]], [[Creation]], [[Seeing and Being Seen]], [[The Dwelling of God]], and
+[[Kingship and Empire]] (a section and key passage each); connections
+[[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]] and
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (bullets split and linked; a comparison table each),
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]],
+[[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]],
+[[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]] (Daniel 9:18 added),
+[[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]],
+[[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]],
+[[Toward This Place - 1 Kings 8.29-48, Jonah 2.4-7, and Daniel 6.10]],
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]],
+[[No Voice and No Answer - 1 Kings 18.26-29, 2 Kings 4.31, Psalm 115, and Isaiah 46.7]],
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]], and
+[[Devoted to Destruction - Leviticus 27.28-29, Deuteronomy 7, Joshua 6-7, and 1 Samuel 15]] (a passage bullet linked
+or added, and a section each). Indexes: [[books/index|Books]] (2 Kings 44 / 58); people (one new in N–Z; Hezekiah,
+Sennacherib, Rabshakeh, Pharaoh of Hezekiah's time, and Cherubim extended); places (two new; twelve extended); themes
+(ten extended); connections (one new each in O–S and T–Z; twelve extended); and [[index|Wiki Index]] counts (16 / 66
+started, 15 complete; 670 passages, 662 people, 716 places, 88 themes, 1481 connections).
+
+Judgment calls: boundary kept as planned, 19:8–19, the letter and the prayer together because the prayer answers the
+letter; 19:20 opens Isaiah's answer. Title kept from the plan; no collision now, but Isaiah 37:8–20, and the writing of
+Hezekiah at Isaiah 38:9–20, could take the same title, and then both pages need the *(Book)* qualifier. New pages for
+[[Tirhakah]], [[Rezeph]], and [[Telassar]], following the practice of giving pages to places named only in these lists
+(as [[Hena]]). *The children of Eden* get no page: their lemma (5729) is not the garden's (5731), a page named *Eden*
+would collide with [[Eden]], and *Beth Eden* (Amos 1:5) is a third lemma not certainly the same people; they are kept on
+[[Telassar]]. *Ethiopia* is the existing [[Cush]]. No pages for the messengers, *my fathers*, or the five kings of
+19:13. Two connections created for the two pairings with rare-phrase evidence (*the work of men's hands, wood and
+stone*, three verses; Ahaz's and Hezekiah's *save … out of the hand*); the other echoes — the cherubim title, *you
+alone*, *open your eyes*, *that all the kingdoms of the earth may know*, *ḥāram*, Solomon's dedication — added to
+existing pages instead. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Flagged, recorded, not resolved: Tirhakah's title against the Egyptian dating of Taharqa's reign (from about 690 BC,
+after the usual 701 BC date of the campaign); the three usual answers reported, none adopted; the tension is between
+Kings and the outside record, not between Kings and Isaiah. The [[Cush]] overview had stated the Taharqa identification
+flatly; a new section on that page marks it as reported, a refinement rather than a contradiction. Chronicles gives the
+verdict of 19:18 to its narrator (2 Chronicles 32:19) and has no text of the prayer: recorded as a difference. Left for
+later ingests: whether *the news* of 19:7 is the report of Tirhakah, which the king hears without going home, or the
+loss of the army (19:35); what became of Tirhakah; and, carried over, Chronicles' *you remain under siege* (32:10)
+against *nor cast up a mound against it* (19:32).
+
+Reported, not adopted: Tirhakah as Taharqa; *the children of Eden* as Bit-Adini and Amos 1:5's *house of Eden*;
+Rezeph as Rasappa; Telassar as *mound of Asshur*. Marked on the pages as the wiki's readings: the three *makings* of
+19:11, 15, 18; the Assyrian burning of gods set against Deuteronomy 7:5, 25; the comparison of Ahaz's and Hezekiah's
+requests; the three correspondences with Solomon's dedication.
+
+Versification: WEB and WLC agree in 19:8–19; no written/read variants. Lexical claims checked in the WLC (all 39
+morphhb files, from a cached copy of the OpenScriptures download), as listed above. WEB from the stored books; Isaiah
+36:18–20; 37:8–20, 38; Daniel 9:18–19; Psalm 83:18; 86:10; 115:4–7; Nehemiah 9:6; Ezekiel 27:23; Amos 1:5; 1 Chronicles
+14:12; 2 Chronicles 12:8; 32:13–20 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

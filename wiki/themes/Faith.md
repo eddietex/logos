@@ -500,6 +500,16 @@ Isaiah gave Ahaz at the same conduit (Isaiah 7:4), when Ahaz's answer was to sen
 [[Hezekiah Sends to Isaiah]] and [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]]. Source: stored
 WEB 2 Kings 16:7; 18:19; 19:1–7. WEB Isaiah 7:4 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Your God in whom you trust* — 2 Kings 19:10
+
+The last turn of the Assyrian argument on trust. At the wall, *Don't let Hezekiah make you trust in Yahweh* (18:30);
+in the letter, *Don't let your God in whom you trust deceive you* (19:10). *Deceive*, lemma 5377, with *trust*, lemma
+982, is in the WLC only here and Isaiah 37:10. Kings does not show Hezekiah answering the charge. He takes it into the
+temple, and his prayer asks Yahweh to act so that the trust is shown true. See [[Hezekiah's Prayer]] and
+[[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]].
+Source: stored WEB 2 Kings 18:19–30; 19:8–19. WEB Isaiah 37:10 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -692,6 +702,7 @@ WEB 2 Kings 16:7; 18:19; 19:1–7. WEB Isaiah 7:4 checked at bible-api.com (`tra
 - [[Hezekiah King of Judah]] — 2 Kings 18:5; *He trusted in Yahweh, the God of Israel*; the only use of *bāṭaḥ* in Kings outside the Assyrian speeches.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:19–30; *What confidence is this in which you trust?*; the grounds of trust named and denied.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:6; *Don't be afraid of the words that you have heard*.
+- [[Hezekiah's Prayer]] — 2 Kings 19:10; *Don't let your God in whom you trust deceive you*.
 
 ## Related themes
 

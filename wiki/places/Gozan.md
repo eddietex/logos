@@ -19,10 +19,13 @@ adopted. Unqualified: no other place or person has the name.
 river of Gozan*, as the last of four places (1 Chronicles 5:26). See [[Habor]], [[The Fall of Samaria]], and
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]].
 
-**Ahead — not yet ingested (stored WEB).** In Sennacherib's message to Hezekiah the name returns as a conquered people:
+### *Which my fathers have destroyed* — 2 Kings 19:12
+
+In Sennacherib's letter to Hezekiah the name returns as a conquered people:
 *Have the gods of the nations delivered them, which my fathers have destroyed, Gozan, Haran, Rezeph, and the children of
 Eden who were in Telassar?* (19:12; Isaiah 37:12). The place where Israel was settled is listed among the lands whose
-gods could not save them.
+gods could not save them. Kings does not say whether *Gozan* here is the district or its people; *the children of
+Eden* beside it are a people. See [[Hezekiah's Prayer]].
 
 Source: stored WEB 2 Kings 17:6; 18:11; 19:12. WEB 1 Chronicles 5:26; Isaiah 37:12 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
@@ -32,13 +35,14 @@ Source: stored WEB 2 Kings 17:6; 18:11; 19:12. WEB 1 Chronicles 5:26; Isaiah 37:
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] — 1 Chronicles 5:26.
 - [[Hezekiah King of Judah]] — 2 Kings 18:11; the second telling
+- [[Hezekiah's Prayer]] — 2 Kings 19:12; in Sennacherib's letter
 
 ## Related places
 - [[Habor]] — the river named with it (17:6)
 - [[Halah]] and [[Media]] — named with it (17:6; 18:11)
-- [[Haran (city)]] — named with it in Sennacherib's list (19:12)
+- [[Haran (city)]], [[Rezeph]], and [[Telassar]] — named with it in Sennacherib's list (19:12)
 - [[Assyria]] — the empire that settled Israel there
 
 ## Events here
 - Israel settled on its river after the fall of Samaria — 2 Kings 17:6; 18:11
-- *(Not yet ingested)* Named among the nations Sennacherib's fathers destroyed — 2 Kings 19:12; Isaiah 37:12
+- Named among the nations Sennacherib's fathers destroyed — 2 Kings 19:12, [[Hezekiah's Prayer]]; Isaiah 37:12

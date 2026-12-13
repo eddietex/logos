@@ -1056,6 +1056,18 @@ Assyrian asks it to make Yahweh one of them. See [[Sennacherib Threatens Jerusal
 [[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]]. Source: stored WEB 2 Kings 18:13–37.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *They were no gods, but the work of men's hands* — 2 Kings 19:17–18
+
+Hezekiah's answer to *Where are the gods of Hamath …?* (18:34; 19:13): *the kings of Assyria … have cast their gods
+into the fire; for they were no gods, but the work of men's hands, wood and stone. Therefore they have destroyed them*
+(19:17–18). He does not deny the record; he denies it was a contest between gods. *The work of men's hands, wood and
+stone* is the phrase of Deuteronomy 4:28, the gods Israel would serve in exile, *which neither see, nor hear*, and the
+four lemmas together are in the WLC there, here, and Isaiah 37:19 only. Chronicles gives the same verdict in the
+narrator's voice (2 Chronicles 32:19). See [[Hezekiah's Prayer]] and
+[[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]].
+Source: stored WEB Deuteronomy 4:28; 2 Kings 18:34; 19:8–19. WEB Isaiah 37:19; 2 Chronicles 32:19 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1258,6 +1270,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The Resettlement of Samaria]] — 2 Kings 17:29–41; every nation's gods in the houses of the high places; *served their engraved images*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; the high places removed; the bronze serpent broken; *Nehushtan*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *Where are the gods of Hamath …?*; Yahweh counted among the gods of the lands.
+- [[Hezekiah's Prayer]] — 2 Kings 19:17–18; *they were no gods, but the work of men's hands, wood and stone*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

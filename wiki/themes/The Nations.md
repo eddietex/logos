@@ -1082,6 +1082,17 @@ and offers Judah a place in it, deported to *a land like your own land* (18:32).
 ally (18:21). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *All the kingdoms of the earth* — 2 Kings 19:8–19
+
+The letter speaks of *all lands* and *the gods of the nations* (19:11–12); the prayer speaks of *all the kingdoms of
+the earth*, twice, at its start and at its end (19:15, 19). Yahweh is God *alone, of all the kingdoms of the earth*,
+and the prayer's purpose is that they should *know* it. Judah's rescue is asked for the nations' sake as well as its
+own, as David's victory was to be, *that all the earth may know that there is a God in Israel* (1 Samuel 17:46), and
+as Solomon asked, *that all the peoples of the earth may know that Yahweh himself is God* (1 Kings 8:60). See
+[[Hezekiah's Prayer]] and [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]].
+Source: stored WEB 1 Samuel 17:46; 1 Kings 8:43, 60; 2 Kings 19:8–19. WEB Isaiah 37:16, 20; Psalm 83:18 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1483,6 +1494,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[Why Israel Was Exiled]] — 2 Kings 17:8–15; the nations cast out, and Israel carried away as they were.
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–41; five nations settled in Samaria; *these nations feared Yahweh, and also served their engraved images*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *the gods of the nations*; Judah offered a place among the conquered.
+- [[Hezekiah's Prayer]] — 2 Kings 19:15, 19; *you are the God … of all the kingdoms of the earth*; *that all the kingdoms of the earth may know*.
 
 ## Related themes
 

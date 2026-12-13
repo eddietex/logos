@@ -15,7 +15,7 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 
 ## Appears in
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34
-- 2 Kings 19:13 *(not yet ingested)* — *the king of … Hena*
+- [[Hezekiah's Prayer]] — 2 Kings 19:13; *the king of … Hena*
 
 ## Related places
 - [[Sepharvaim]] and [[Avva]] — named with it (18:34; 19:13)
@@ -23,3 +23,4 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 
 ## Events here
 - Its gods named among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]
+- Named again in the king of Assyria's letter, *Where is the king … of Hena?* — 2 Kings 19:13, [[Hezekiah's Prayer]]

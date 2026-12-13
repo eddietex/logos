@@ -17,8 +17,7 @@ tags: [connection]
   the armies of the living God.* Stored WEB.
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:4** — *It may be Yahweh your God will hear all the words of Rabshakeh,
   whom the king of Assyria his master has sent to defy the living God.* Stored WEB; Isaiah 37:4 the same.
-- **2 Kings 19:16** — *Hear the words of Sennacherib, which he has sent to defy the living God.* WEB checked at
-  bible-api.com; stored since; not yet ingested.
+- [[Hezekiah's Prayer]] — **2 Kings 19:16** — *Hear the words of Sennacherib, which he has sent to defy the living God.* Stored WEB.
 
 ## Analysis
 
@@ -62,3 +61,14 @@ Sources: stored WEB Deuteronomy 5:26; Joshua 3:10; 1 Samuel 17:10, 26, 36, 43, 4
 bible-api.com (`translation=web`), 2026-11-21, not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb), files `Gen` through `2Sam` and `Ruth`, downloaded 2026-11-21; occurrence claims cover only those files. The
 Hebrew of 2 Kings was not checked.
+
+### 2 Kings 19:16–19 now ingested
+
+The phrase Hezekiah sent to the prophet (19:4) he now says to God, *Hear the words of Sennacherib, which he has sent to
+defy the living God* (19:16), and the likeness to 1 Samuel 17 runs on past it. David told Goliath what the outcome was
+for, *that all the earth may know that there is a God in Israel* (1 Samuel 17:46); Hezekiah asks for the outcome *that
+all the kingdoms of the earth may know that you, Yahweh, are God alone* (19:19). Both defiances end in a request that
+the world should *know*. David said it to the enemy, before the stone; Hezekiah says it to God, before any answer. See
+[[Hezekiah's Prayer]] and [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]].
+Source: stored WEB 1 Samuel 17:45–47; 2 Kings 19:4, 16–19. WEB Isaiah 37:17, 20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

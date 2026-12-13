@@ -656,6 +656,17 @@ says what. The opening of eyes adds nothing that was not there — as with Hagar
 [[Struck with Blindness - Genesis 19.11 and 2 Kings 6.18]]. Source: stored WEB Genesis 19:11; 21:19; 2 Kings 6:8–23.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Open your eyes, Yahweh, and see* — 2 Kings 19:16
+
+At Dothan Elisha prayed *Yahweh, please open his eyes*, for his servant (6:17). Hezekiah asks Yahweh to open his own,
+*Open your eyes, Yahweh, and see* (19:16), after *Incline your ear … and hear*. Two verses later the gods of the nations
+are *wood and stone*, the gods of Deuteronomy 4:28 *which neither see, nor hear*. The prayer asks of Yahweh exactly
+what those gods cannot do. Daniel 9:18 is the only other verse in the WLC with both requests. See
+[[Hezekiah's Prayer]], [[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]], and
+[[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]].
+Source: stored WEB Deuteronomy 4:28; 2 Kings 6:17–20; 19:16–18. WEB Isaiah 37:17; Daniel 9:18 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
   them*; *Ahithophel saw*.
@@ -1035,6 +1046,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:10–12; *If you see me when I am taken*; *Elisha saw it*; *He saw him no more*.
 - [[The Blinded Arameans]] — 2 Kings 6:13–21; *Go and see where he is*; *open his eyes, that he may see*; *strike this
   people with blindness*; *in the middle of Samaria*.
+- [[Hezekiah's Prayer]] — 2 Kings 19:16; *Open your eyes, Yahweh, and see*; set against gods that *neither see, nor hear*.
 
 ## Related themes
 

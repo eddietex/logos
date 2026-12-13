@@ -35,10 +35,22 @@ opposite reasons; the observation is the wiki's.
 
 ## Significance
 
-- **The answer** comes in Hezekiah's prayer, *they have cast their gods into the fire; for they were no gods* (19:18; not yet ingested).
+- **The answer** comes in Hezekiah's prayer, *they have cast their gods into the fire; for they were no gods* (19:18; [[Hezekiah's Prayer]]).
 - See [[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]], the question asked of Yahweh himself, and [[Idolatry]], [[The Nations]], [[Hamath]], [[Arpad]], [[Sepharvaim]], [[Hena]], and [[Avva]].
 
 Sources: stored WEB Deuteronomy 32:37–38; 2 Kings 17:24–31; 18:12, 33–35; 19:18. WEB Jeremiah 2:28; Psalm 79:10; Isaiah
 36:18–20; 2 Chronicles 32:19 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13: *ʾyh ʾlhy-* in eight verses as listed; *ʾy ʾlhymw* only Deuteronomy
 32:37.
+
+### 2 Kings 19:12–18 now ingested
+
+The letter asks the question again with *king* for *gods*: *Where is the king of Hamath, the king of Arpad, and the
+king of the city of Sepharvaim, of Hena, and Ivvah?* (19:13), *ʾayyô meleḵ* for *ʾayyê ʾĕlōhê*; and adds the peoples
+*my fathers have destroyed*, *Gozan, Haran, Rezeph, and the children of Eden who were in Telassar* (19:12). Hezekiah's
+prayer gives the answer the question never expected: the gods are in the fire, *for they were no gods, but the work of
+men's hands, wood and stone* (19:18). Deuteronomy 32:37 asked *Where are their gods?* of Israel's idols in the day of
+judgment; here the same question, put by Assyria about the nations' gods, is answered from Deuteronomy 4:28. See
+[[Hezekiah's Prayer]] and [[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]].
+Source: stored WEB Deuteronomy 4:28; 32:37; 2 Kings 18:34; 19:12–18. WEB Isaiah 37:12–19 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -39,6 +39,16 @@ than the most precious thing from the furthest place the poet can name.
 eponym has no person page of his own. If a later pass makes one for Ham's son, the person/place rule
 in `AGENTS.md` applies and both pages take a qualifier.
 
+### *Tirhakah king of Ethiopia* — 2 Kings 19:9, now ingested
+
+The king of Assyria *heard it said of Tirhakah king of Ethiopia, "Behold, he has come out to fight against you"* (19:9).
+*Meleḵ-kûš* is the whole of his title in Kings; *Egypt* is not named in the verse. The overview above calls him Taharqa,
+*one of the Nubian pharaohs*. That is the usual identification, and the wiki now marks it as reported, not adopted, with
+the dating question it carries: Taharqa's reign is usually dated from about 690 BC, after the 701 BC campaign. The page
+for him, [[Tirhakah]], sets out the usual answers. Recorded as a refinement of the claim above, not a contradiction of
+it. See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 19:9. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[The Garden of Eden]] — Genesis 2:13, the Gihon flowing *"through the whole land of Cush"*.
@@ -48,6 +58,7 @@ in `AGENTS.md` applies and both pages take a qualifier.
 - [[Miriam and Aaron Against Moses]] — Numbers 12:1; only as the origin of *the Cushite woman*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:21–32; only as the origin of *the Cushite* whom Joab sends to David. See
   [[Cushite Messenger (at Mahanaim)]].
+- [[Hezekiah's Prayer]] — 2 Kings 19:9; *Tirhakah king of Ethiopia*. See [[Tirhakah]].
 
 ## Related places
 

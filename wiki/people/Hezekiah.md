@@ -118,13 +118,31 @@ recorded as a difference. See [[Hezekiah Sends to Isaiah]] and
 19:1–7. WEB 2 Chronicles 32:20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *He spread it before Yahweh* — 2 Kings 19:8–19
+
+The king of Assyria writes to him a second time, after word of *Tirhakah king of Ethiopia*: *Don't let your God in
+whom you trust deceive you* (19:9–10). At the wall it was *Don't let Hezekiah deceive you* (18:29); now the deceiver
+named is God. Hezekiah *received the letter … and read it. Then Hezekiah went up to Yahweh's house, and spread it
+before Yahweh* (19:14), and Kings gives his first prayer in his own words (19:15–19). It is addressed to *Yahweh, the
+God of Israel, who sit above the cherubim*, God *alone, of all the kingdoms of the earth*, who *made heaven and earth*;
+it asks him to *hear* and *see*, grants the record of Assyria, *Truly, Yahweh*, and reads it otherwise: the burned gods
+*were no gods, but the work of men's hands, wood and stone* (Deuteronomy 4:28). To the prophet he said *Yahweh your
+God* (19:4); here, *Yahweh our God, save us*. His father asked the king of Assyria to *save me out of the hand* of his
+enemies (16:7); he asks Yahweh to save him out of the king of Assyria's. The prayer ends on a purpose beyond Judah,
+*that all the kingdoms of the earth may know that you, Yahweh, are God alone* (19:19). Chronicles has no text of the
+prayer (2 Chronicles 32:20); recorded as a difference. See [[Hezekiah's Prayer]],
+[[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]], and
+[[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]]. Source: stored WEB 2 Kings 16:7; 18:22, 29–30; 19:8–19. WEB Isaiah 37:8–20; 2 Chronicles 32:17–20 checked at
+bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
 - Begins to reign in Hoshea's third year; right *according to all that David his father had done*; removes the high places; breaks Nehushtan; *He trusted in Yahweh*; rebels against Assyria; strikes the Philistines; Samaria falls in his sixth year — 2 Kings 18:1–12, [[Hezekiah King of Judah]]
 - Submits to Sennacherib at Lachish and pays the tribute; strips the temple doors; the Rabshakeh's two speeches; *Don't answer him* — 2 Kings 18:13–37, [[Sennacherib Threatens Jerusalem]]
 - Tears his clothes and puts on sackcloth; goes into Yahweh's house; sends to Isaiah, *lift up your prayer for the remnant that is left* — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
-- 2 Kings 19:8–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, the letter, the prayer and the deliverance, his illness and recovery, the envoys from Babylon.
+- Receives the king of Assyria's letter, spreads it before Yahweh, and prays, *that all the kingdoms of the earth may know that you, Yahweh, are God alone* — 2 Kings 19:8–19, [[Hezekiah's Prayer]]
+- 2 Kings 19:20–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, Isaiah's answer and the deliverance, his illness and recovery, the envoys from Babylon.
 - Proverbs 25:1 — his men copy out the second collection of Solomon's proverbs.
   [[The Glory of Kings]]
 
@@ -151,6 +169,11 @@ morphhb), all 39 files, 2026-12-13.
 - [[The Children Have Come to the Birth - 2 Kings 19.3, Hosea 13.13, and Isaiah 66.9]]
 - [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]]
 - [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
+- [[Hezekiah's Prayer]] — 2 Kings 19:8–19; the letter spread before Yahweh; his prayer, *you are the God, even you alone*; *save us*.
+- [[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]]
+- [[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]]
+- [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]
+- [[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
@@ -164,6 +187,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[Rabshakeh]] — who questions his trust (18:19–35)
 - [[Eliakim (son of Hilkiah)]], [[Shebna]], and [[Joah (son of Asaph)]] — his officials (18:18, 37)
 - [[Isaiah (person)]] — the prophet he sends to (19:2)
+- [[Tirhakah]] — *king of Ethiopia*, whose coming prompts the letter (19:9)
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah, named in a book that begins with kings (25:2–7)
@@ -175,3 +199,6 @@ morphhb), all 39 files, 2026-12-13.
 - [[Language and Speech]] — *Don't answer him* (18:36)
 - [[Mourning and Lament]] — torn clothes and sackcloth (19:1)
 - [[Prayer]] — *lift up your prayer for the remnant that is left* (19:4)
+- [[Idolatry]] — *they were no gods, but the work of men's hands, wood and stone* (19:18)
+- [[The Names of God]] — *who sit above the cherubim*; *Yahweh our God* (19:15, 19)
+- [[The Nations]] — *that all the kingdoms of the earth may know* (19:19)

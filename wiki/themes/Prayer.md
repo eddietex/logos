@@ -750,6 +750,19 @@ heaven* (2 Chronicles 32:20). See [[Hezekiah Sends to Isaiah]] and
 7:16; 11:14; 2 Chronicles 32:20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *Hezekiah prayed before Yahweh* — 2 Kings 19:14–19
+
+The first prayer Kings gives Hezekiah in his own words. He takes the king of Assyria's letter into Yahweh's house and
+*spread it before Yahweh* (19:14), where Solomon *spread out his hands* (1 Kings 8:22, 54): lemmas 6566, 6440, and 3068
+together are in the WLC in five verses, those two, 2 Chronicles 6:12, and here and Isaiah 37:14. The prayer has the
+shape of a plea in court. It names the one addressed, *who sit above the cherubim … you alone … You have made heaven
+and earth* (19:15). It asks him to attend, *Incline your ear … and hear. Open your eyes … and see* (19:16; Daniel 9:18
+alone shares the pair). It sets out the facts, granting the enemy's, *Truly, Yahweh* (19:17–18). It asks, *save us*,
+and gives a reason beyond the one praying, *that all the kingdoms of the earth may know* (19:19). See
+[[Hezekiah's Prayer]] and [[Toward This Place - 1 Kings 8.29-48, Jonah 2.4-7, and Daniel 6.10]].
+Source: stored WEB 1 Kings 8:22, 54; 2 Kings 19:8–19. WEB Isaiah 37:14–20; Daniel 9:18; 2 Chronicles 6:12 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1012,6 +1025,7 @@ morphhb), all 39 files, 2026-12-13.
   blindness*; *open these men's eyes*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:4; *Jehoahaz begged Yahweh, and Yahweh listened to him*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *It may be Yahweh your God will hear*; *lift up your prayer for the remnant that is left*.
+- [[Hezekiah's Prayer]] — 2 Kings 19:14–19; the letter spread before Yahweh; *Incline your ear … Open your eyes*; *save us … that all the kingdoms of the earth may know*.
 
 ## Related themes
 
